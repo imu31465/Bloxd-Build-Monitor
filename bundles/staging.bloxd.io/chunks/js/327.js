@@ -1,157 +1,157 @@
-/*! For license information please see 03psyh.327.58ffe437.chunk.js.LICENSE.txt */
+/*! For license information please see g2svyd.327.85b472b3.chunk.js.LICENSE.txt */
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  44027: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Hb,
-      i: () => Kb,
-      m: () => nb,
-      o: () => Fv
+  44054: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => KP,
+      g: () => RP,
+      j: () => LP,
+      m: () => qz
     });
-    var Ps, as = Object.defineProperty,
-      Ys = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? as(ss, Ms, {
+    var ks, os = Object.defineProperty,
+      Es = (ss, Cs, ts) => ((ss, Cs, ts) => Cs in ss ? os(ss, Cs, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: qs
-      }) : ss[Ms] = qs)(ss, "symbol" !== typeof Ms ? Ms + "" : Ms, qs),
-      bs = Object.defineProperty,
-      gs = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? bs(ss, Ms, {
+        value: ts
+      }) : ss[Cs] = ts)(ss, "symbol" !== typeof Cs ? Cs + "" : Cs, ts),
+      Ps = Object.defineProperty,
+      Os = (ss, Cs, ts) => ((ss, Cs, ts) => Cs in ss ? Ps(ss, Cs, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: qs
-      }) : ss[Ms] = qs)(ss, "symbol" !== typeof Ms ? Ms + "" : Ms, qs),
-      vs = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(vs || {});
-    const Fs = {
+        value: ts
+      }) : ss[Cs] = ts)(ss, "symbol" !== typeof Cs ? Cs + "" : Cs, ts),
+      zs = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(zs || {});
+    const hs = {
         Node: ["childNodes", "parentNode", "parentElement", "textContent", "ownerDocument", "firstChild", "lastChild", "nextSibling", "previousSibling"],
         ShadowRoot: ["host", "styleSheets"],
         Element: ["shadowRoot", "querySelector", "querySelectorAll"],
         MutationObserver: []
       },
-      zs = {
+      ps = {
         Node: ["contains", "getRootNode"],
         ShadowRoot: ["getSelection"],
         Element: [],
         MutationObserver: ["constructor"]
       },
-      Xs = {},
-      ds = {};
+      xs = {},
+      Ds = {};
 
-    function os(ss) {
-      if (Xs[ss]) return Xs[ss];
-      const Ms = globalThis[ss],
-        qs = Ms.prototype,
-        Ps = ss in Fs ? Fs[ss] : void 0,
-        as = Boolean(Ps && Ps.every((ss => {
-          var Ms, Ps;
-          return Boolean(null == (Ps = null == (Ms = Object.getOwnPropertyDescriptor(qs, ss)) ? void 0 : Ms.get) ? void 0 : Ps.toString().includes("[native code]"))
+    function qs(ss) {
+      if (xs[ss]) return xs[ss];
+      const Cs = globalThis[ss],
+        ts = Cs.prototype,
+        ks = ss in hs ? hs[ss] : void 0,
+        os = Boolean(ks && ks.every((ss => {
+          var Cs, ks;
+          return Boolean(null == (ks = null == (Cs = Object.getOwnPropertyDescriptor(ts, ss)) ? void 0 : Cs.get) ? void 0 : ks.toString().includes("[native code]"))
         }))),
-        Ys = ss in zs ? zs[ss] : void 0,
-        bs = Boolean(Ys && Ys.every((ss => {
-          var Ms;
-          return "function" === typeof qs[ss] && (null == (Ms = qs[ss]) ? void 0 : Ms.toString().includes("[native code]"))
+        Es = ss in ps ? ps[ss] : void 0,
+        Ps = Boolean(Es && Es.every((ss => {
+          var Cs;
+          return "function" === typeof ts[ss] && (null == (Cs = ts[ss]) ? void 0 : Cs.toString().includes("[native code]"))
         })));
-      if (as && bs && !globalThis.Zone) return Xs[ss] = Ms.prototype, Ms.prototype;
+      if (os && Ps && !globalThis.Zone) return xs[ss] = Cs.prototype, Cs.prototype;
       try {
-        const Ps = document.createElement("iframe");
-        Ps.style.display = "none", document.body.appendChild(Ps);
-        const as = Ps.contentWindow;
-        if (!as) return Ms.prototype;
-        const Ys = as[ss].prototype;
-        if (!Ys) return Ps.remove(), qs;
-        const bs = navigator.userAgent;
-        return bs.includes("Safari") && !bs.includes("Chrome") ? (Ps.classList.add("rr-block"), Ps.setAttribute("__rrwebUntaintedMutationObserver", ""), ds[ss] = () => Ps.remove()) : Ps.remove(), Xs[ss] = Ys
+        const ks = document.createElement("iframe");
+        ks.style.display = "none", document.body.appendChild(ks);
+        const os = ks.contentWindow;
+        if (!os) return Cs.prototype;
+        const Es = os[ss].prototype;
+        if (!Es) return ks.remove(), ts;
+        const Ps = navigator.userAgent;
+        return Ps.includes("Safari") && !Ps.includes("Chrome") ? (ks.classList.add("rr-block"), ks.setAttribute("__rrwebUntaintedMutationObserver", ""), Ds[ss] = () => ks.remove()) : ks.remove(), xs[ss] = Es
       } catch {
-        return qs
+        return ts
       }
     }
-    const Bs = {};
+    const fs = {};
 
-    function Os(ss, Ms, qs) {
-      var Ps, as;
-      const Ys = null == (Ps = Bs[ss]) ? void 0 : Ps[qs];
-      if (Ys) return Ys.call(Ms);
-      const bs = os(ss),
-        gs = null == (as = Object.getOwnPropertyDescriptor(bs, qs)) ? void 0 : as.get;
-      return gs ? ((Bs[ss] || (Bs[ss] = {}))[qs] = gs, gs.call(Ms)) : Ms[qs]
+    function Hs(ss, Cs, ts) {
+      var ks, os;
+      const Es = null == (ks = fs[ss]) ? void 0 : ks[ts];
+      if (Es) return Es.call(Cs);
+      const Ps = qs(ss),
+        Os = null == (os = Object.getOwnPropertyDescriptor(Ps, ts)) ? void 0 : os.get;
+      return Os ? ((fs[ss] || (fs[ss] = {}))[ts] = Os, Os.call(Cs)) : Cs[ts]
     }
-    const is = {};
+    const Ts = {};
 
-    function Ds(ss, Ms, qs) {
-      const Ps = `${ss}.${String(qs)}`;
-      if (is[Ps]) return is[Ps].bind(Ms);
-      const as = os(ss)[qs];
-      return "function" !== typeof as ? Ms[qs] : (is[Ps] = as, as.bind(Ms))
+    function Ms(ss, Cs, ts) {
+      const ks = `${ss}.${String(ts)}`;
+      if (Ts[ks]) return Ts[ks].bind(Cs);
+      const os = qs(ss)[ts];
+      return "function" !== typeof os ? Cs[ts] : (Ts[ks] = os, os.bind(Cs))
     }
-    let ts = Date.now;
-    /[1-9][0-9]{12}/.test(Date.now().toString()) || (ts = () => (new Date).getTime());
-    const Gs = {
+    let ws = Date.now;
+    /[1-9][0-9]{12}/.test(Date.now().toString()) || (ws = () => (new Date).getTime());
+    const Xs = {
       ownerDocument: function(ss) {
-        return Os("Node", ss, "ownerDocument")
+        return Hs("Node", ss, "ownerDocument")
       },
       childNodes: function(ss) {
-        return Os("Node", ss, "childNodes")
+        return Hs("Node", ss, "childNodes")
       },
       parentNode: function(ss) {
-        return Os("Node", ss, "parentNode")
+        return Hs("Node", ss, "parentNode")
       },
       parentElement: function(ss) {
-        return Os("Node", ss, "parentElement")
+        return Hs("Node", ss, "parentElement")
       },
       textContent: function(ss) {
-        return Os("Node", ss, "textContent")
+        return Hs("Node", ss, "textContent")
       },
       firstChild: function(ss) {
-        return Os("Node", ss, "firstChild")
+        return Hs("Node", ss, "firstChild")
       },
       lastChild: function(ss) {
-        return Os("Node", ss, "lastChild")
+        return Hs("Node", ss, "lastChild")
       },
       nextSibling: function(ss) {
-        return Os("Node", ss, "nextSibling")
+        return Hs("Node", ss, "nextSibling")
       },
       previousSibling: function(ss) {
-        return Os("Node", ss, "previousSibling")
+        return Hs("Node", ss, "previousSibling")
       },
-      contains: function(ss, Ms) {
-        return Ds("Node", ss, "contains")(Ms)
+      contains: function(ss, Cs) {
+        return Ms("Node", ss, "contains")(Cs)
       },
       getRootNode: function(ss) {
-        return Ds("Node", ss, "getRootNode")()
+        return Ms("Node", ss, "getRootNode")()
       },
       host: function(ss) {
-        return ss && "host" in ss ? Os("ShadowRoot", ss, "host") : null
+        return ss && "host" in ss ? Hs("ShadowRoot", ss, "host") : null
       },
       styleSheets: function(ss) {
         return ss.styleSheets
       },
       shadowRoot: function(ss) {
-        return ss && "shadowRoot" in ss ? Os("Element", ss, "shadowRoot") : null
+        return ss && "shadowRoot" in ss ? Hs("Element", ss, "shadowRoot") : null
       },
-      querySelector: function(ss, Ms) {
-        return Os("Element", ss, "querySelector")(Ms)
+      querySelector: function(ss, Cs) {
+        return Hs("Element", ss, "querySelector")(Cs)
       },
-      querySelectorAll: function(ss, Ms) {
-        return Os("Element", ss, "querySelectorAll")(Ms)
+      querySelectorAll: function(ss, Cs) {
+        return Hs("Element", ss, "querySelectorAll")(Cs)
       },
-      nowTimestamp: ts,
+      nowTimestamp: ws,
       mutationObserverCtor: function() {
-        return [os("MutationObserver").constructor, ds.MutationObserver ?? (() => {})]
+        return [qs("MutationObserver").constructor, Ds.MutationObserver ?? (() => {})]
       },
-      patch: function(ss, Ms, qs) {
+      patch: function(ss, Cs, ts) {
         try {
-          if (!(Ms in ss)) return () => {};
-          const Ps = ss[Ms],
-            as = qs(Ps);
-          return "function" === typeof as && (as.prototype = as.prototype || {}, Object.defineProperties(as, {
+          if (!(Cs in ss)) return () => {};
+          const ks = ss[Cs],
+            os = ts(ks);
+          return "function" === typeof os && (os.prototype = os.prototype || {}, Object.defineProperties(os, {
             __rrweb_original__: {
               enumerable: !1,
-              value: Ps
+              value: ks
             }
-          })), ss[Ms] = as, () => {
-            ss[Ms] = Ps
+          })), ss[Cs] = os, () => {
+            ss[Cs] = ks
           }
         } catch {
           return () => {}
@@ -159,71 +159,71 @@ export const modules = {
       }
     };
 
-    function Zs(ss) {
+    function As(ss) {
       return ss.nodeType === ss.ELEMENT_NODE
     }
 
-    function Us(ss) {
-      const Ms = ss && "host" in ss && "mode" in ss && Gs.host(ss) || null;
-      return Boolean(Ms && "shadowRoot" in Ms && Gs.shadowRoot(Ms) === ss)
+    function Ss(ss) {
+      const Cs = ss && "host" in ss && "mode" in ss && Xs.host(ss) || null;
+      return Boolean(Cs && "shadowRoot" in Cs && Xs.shadowRoot(Cs) === ss)
     }
 
-    function Qs(ss) {
+    function us(ss) {
       return "[object ShadowRoot]" === Object.prototype.toString.call(ss)
     }
 
-    function Ws(ss) {
+    function ns(ss) {
       try {
-        const qs = ss.rules || ss.cssRules;
-        if (!qs) return null;
-        let Ps = ss.href;
-        !Ps && ss.ownerNode && (Ps = ss.ownerNode.baseURI);
-        const as = Array.from(qs, (ss => Es(ss, Ps))).join("");
-        return (Ms = as).includes(" background-clip: text;") && !Ms.includes(" -webkit-background-clip: text;") && (Ms = Ms.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), Ms
-      } catch (qs) {
+        const ts = ss.rules || ss.cssRules;
+        if (!ts) return null;
+        let ks = ss.href;
+        !ks && ss.ownerNode && (ks = ss.ownerNode.baseURI);
+        const os = Array.from(ts, (ss => vs(ss, ks))).join("");
+        return (Cs = os).includes(" background-clip: text;") && !Cs.includes(" -webkit-background-clip: text;") && (Cs = Cs.replace(/\sbackground-clip:\s*text;/g, " -webkit-background-clip: text; background-clip: text;")), Cs
+      } catch (ts) {
         return null
       }
-      var Ms
+      var Cs
     }
 
-    function Es(ss, Ms) {
+    function vs(ss, Cs) {
       if (function(ss) {
           return "styleSheet" in ss
         }(ss)) {
-        let Ms;
+        let Cs;
         try {
-          Ms = Ws(ss.styleSheet) || function(ss) {
+          Cs = ns(ss.styleSheet) || function(ss) {
             const {
-              cssText: Ms
+              cssText: Cs
             } = ss;
-            if (Ms.split('"').length < 3) return Ms;
-            const qs = ["@import", `url(${JSON.stringify(ss.href)})`];
-            return "" === ss.layerName ? qs.push("layer") : ss.layerName && qs.push(`layer(${ss.layerName})`), ss.supportsText && qs.push(`supports(${ss.supportsText})`), ss.media.length && qs.push(ss.media.mediaText), qs.join(" ") + ";"
+            if (Cs.split('"').length < 3) return Cs;
+            const ts = ["@import", `url(${JSON.stringify(ss.href)})`];
+            return "" === ss.layerName ? ts.push("layer") : ss.layerName && ts.push(`layer(${ss.layerName})`), ss.supportsText && ts.push(`supports(${ss.supportsText})`), ss.media.length && ts.push(ss.media.mediaText), ts.join(" ") + ";"
           }(ss)
-        } catch (qs) {
-          Ms = ss.cssText
+        } catch (ts) {
+          Cs = ss.cssText
         }
-        return ss.styleSheet.href ? ls(Ms, ss.styleSheet.href) : Ms
+        return ss.styleSheet.href ? gs(Cs, ss.styleSheet.href) : Cs
       } {
-        let qs = ss.cssText;
+        let ts = ss.cssText;
         return function(ss) {
           return "selectorText" in ss
-        }(ss) && ss.selectorText.includes(":") && (qs = function(ss) {
-          const Ms = /(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm;
-          return ss.replace(Ms, "$1\\$2")
-        }(qs)), Ms ? ls(qs, Ms) : qs
+        }(ss) && ss.selectorText.includes(":") && (ts = function(ss) {
+          const Cs = /(\[(?:[\w-]+)[^\\])(:(?:[\w-]+)\])/gm;
+          return ss.replace(Cs, "$1\\$2")
+        }(ts)), Cs ? gs(ts, Cs) : ts
       }
     }
-    class cs {
+    class ls {
       constructor() {
-        gs(this, "idNodeMap", new Map), gs(this, "nodeMetaMap", new WeakMap)
+        Os(this, "idNodeMap", new Map), Os(this, "nodeMetaMap", new WeakMap)
       }
       getId(ss) {
-        var Ms;
+        var Cs;
         if (!ss) return -1;
-        return (null == (Ms = this.getMeta(ss)) ? void 0 : Ms.id) ?? -1
+        return (null == (Cs = this.getMeta(ss)) ? void 0 : Cs.id) ?? -1
       }
-      Gbs(ss) {
+      RPs(ss) {
         return this.idNodeMap.get(ss) || null
       }
       getIds() {
@@ -233,8 +233,8 @@ export const modules = {
         return this.nodeMetaMap.get(ss) || null
       }
       removeNodeFromMap(ss) {
-        const Ms = this.getId(ss);
-        this.idNodeMap.delete(Ms), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
+        const Cs = this.getId(ss);
+        this.idNodeMap.delete(Cs), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
       has(ss) {
         return this.idNodeMap.has(ss)
@@ -242,464 +242,464 @@ export const modules = {
       hasNode(ss) {
         return this.nodeMetaMap.has(ss)
       }
-      add(ss, Ms) {
-        const qs = Ms.id;
-        this.idNodeMap.set(qs, ss), this.nodeMetaMap.set(ss, Ms)
+      add(ss, Cs) {
+        const ts = Cs.id;
+        this.idNodeMap.set(ts, ss), this.nodeMetaMap.set(ss, Cs)
       }
-      replace(ss, Ms) {
-        const qs = this.Gbs(ss);
-        if (qs) {
-          const ss = this.nodeMetaMap.get(qs);
-          ss && this.nodeMetaMap.set(Ms, ss)
+      replace(ss, Cs) {
+        const ts = this.RPs(ss);
+        if (ts) {
+          const ss = this.nodeMetaMap.get(ts);
+          ss && this.nodeMetaMap.set(Cs, ss)
         }
-        this.idNodeMap.set(ss, Ms)
+        this.idNodeMap.set(ss, Cs)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     }
 
-    function Ss() {
-      return new cs
+    function Vs() {
+      return new ls
     }
 
-    function ps(ss) {
+    function Gs(ss) {
       let {
-        element: Ms,
-        maskInputOptions: qs,
-        tagName: Ps,
-        type: as,
-        value: Ys,
-        maskInputFn: bs
-      } = ss, gs = Ys || "";
-      const vs = as && Hs(as);
-      return (qs[Ps.toLowerCase()] || vs && qs[vs]) && (gs = bs ? bs(gs, Ms) : "*".repeat(gs.length)), gs
+        element: Cs,
+        maskInputOptions: ts,
+        tagName: ks,
+        type: os,
+        value: Es,
+        maskInputFn: Ps
+      } = ss, Os = Es || "";
+      const zs = os && as(os);
+      return (ts[ks.toLowerCase()] || zs && ts[zs]) && (Os = Ps ? Ps(Os, Cs) : "*".repeat(Os.length)), Os
     }
 
-    function Hs(ss) {
+    function as(ss) {
       return ss.toLowerCase()
     }
-    const Ks = "__rrweb_original__";
+    const Fs = "__rrweb_original__";
 
-    function ns(ss) {
-      const Ms = ss.type;
-      return ss.hasAttribute("data-rr-is-password") ? "password" : Ms ? Hs(Ms) : null
+    function Bs(ss) {
+      const Cs = ss.type;
+      return ss.hasAttribute("data-rr-is-password") ? "password" : Cs ? as(Cs) : null
     }
 
-    function Is(ss, Ms) {
-      let qs;
+    function bs(ss, Cs) {
+      let ts;
       try {
-        qs = new URL(ss, Ms ?? window.location.href)
-      } catch (as) {
+        ts = new URL(ss, Cs ?? window.location.href)
+      } catch (os) {
         return null
       }
-      const Ps = qs.pathname.match(/\.([0-9a-z]+)(?:$)/i);
-      return (null == Ps ? void 0 : Ps[1]) ?? null
+      const ks = ts.pathname.match(/\.([0-9a-z]+)(?:$)/i);
+      return (null == ks ? void 0 : ks[1]) ?? null
     }
-    const ks = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
-      xs = /^(?:[a-z+]+:)?\/\//i,
-      Ls = /^www\..*/i,
-      Ts = /^(data:)([^,]*),(.*)/i;
+    const cs = /url\((?:(')([^']*)'|(")(.*?)"|([^)]*))\)/gm,
+      Ks = /^(?:[a-z+]+:)?\/\//i,
+      Rs = /^www\..*/i,
+      Ls = /^(data:)([^,]*),(.*)/i;
 
-    function ls(ss, Ms) {
-      return (ss || "").replace(ks, ((ss, qs, Ps, as, Ys, bs) => {
-        const gs = Ps || Ys || bs,
-          vs = qs || as || "";
-        if (!gs) return ss;
-        if (xs.test(gs) || Ls.test(gs)) return `url(${vs}${gs}${vs})`;
-        if (Ts.test(gs)) return `url(${vs}${gs}${vs})`;
-        if ("/" === gs[0]) return `url(${vs}${function(ss){let Ms="";return Ms=ss.indexOf("//")>-1?ss.split("/").slice(0,3).join("/"):ss.split("/")[0],Ms=Ms.split("?")[0],Ms}(Ms)+gs}${vs})`;
-        const Fs = gs.split("#")[0],
-          zs = gs.substring(Fs.length),
-          Xs = Ms.split("#")[0].split("/"),
-          ds = Fs.split("/");
-        Xs.pop();
-        for (const Ms of ds) "." !== Ms && (".." === Ms ? Xs.pop() : Xs.push(Ms));
-        return `url(${vs}${Xs.join("/")}${zs}${vs})`
+    function gs(ss, Cs) {
+      return (ss || "").replace(cs, ((ss, ts, ks, os, Es, Ps) => {
+        const Os = ks || Es || Ps,
+          zs = ts || os || "";
+        if (!Os) return ss;
+        if (Ks.test(Os) || Rs.test(Os)) return `url(${zs}${Os}${zs})`;
+        if (Ls.test(Os)) return `url(${zs}${Os}${zs})`;
+        if ("/" === Os[0]) return `url(${zs}${function(ss){let Cs="";return Cs=ss.indexOf("//")>-1?ss.split("/").slice(0,3).join("/"):ss.split("/")[0],Cs=Cs.split("?")[0],Cs}(Cs)+Os}${zs})`;
+        const hs = Os.split("#")[0],
+          ps = Os.substring(hs.length),
+          xs = Cs.split("#")[0].split("/"),
+          Ds = hs.split("/");
+        xs.pop();
+        for (const Cs of Ds) "." !== Cs && (".." === Cs ? xs.pop() : xs.push(Cs));
+        return `url(${zs}${xs.join("/")}${ps}${zs})`
       }))
     }
-    const As = "(?:/\\*[^*]*\\*/)|[\\s;]",
-      fs = new RegExp(`${As}|\\b(0)px?`, "g"),
-      Rs = new RegExp(As, "g");
+    const Us = "(?:/\\*[^*]*\\*/)|[\\s;]",
+      ys = new RegExp(`${Us}|\\b(0)px?`, "g"),
+      Ws = new RegExp(Us, "g");
 
-    function ys(ss) {
-      return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? ss.replace(Rs, "") : ss.replace(fs, "$1")
+    function is(ss) {
+      return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? ss.replace(Ws, "") : ss.replace(ys, "$1")
     }
 
-    function Cs(ss, Ms) {
-      return function(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Ps = Array.from(Ms.childNodes),
-          as = [];
-        let Ys = 0;
-        if (Ps.length > 1 && ss && "string" === typeof ss) {
-          let Ms = ys(ss, qs);
-          const bs = Ms.length / ss.length;
-          for (let gs = 1; gs < Ps.length; gs++)
-            if (Ps[gs].textContent && "string" === typeof Ps[gs].textContent) {
-              const vs = ys(Ps[gs].textContent, qs),
-                Fs = 100;
-              let zs = 3;
-              for (; zs < vs.length && (vs[zs].match(/[a-zA-Z0-9]/) || -1 !== vs.indexOf(vs.substring(0, zs), 1)); zs++);
-              for (; zs < vs.length; zs++) {
-                let Xs = vs.substring(0, zs),
-                  ds = Ms.split(Xs),
-                  os = -1;
-                if (2 === ds.length) os = ds[0].length;
-                else if (ds.length > 2 && "" === ds[0] && "" !== Ps[gs - 1].textContent) os = Ms.indexOf(Xs, 1);
-                else if (1 === ds.length) {
-                  if (Xs = Xs.substring(0, Xs.length - 1), ds = Ms.split(Xs), ds.length <= 1) return as.push(ss), as;
-                  zs = Fs + 1
-                } else zs === vs.length - 1 && (os = Ms.indexOf(Xs));
-                if (ds.length >= 2 && zs > Fs) {
-                  const ss = Ps[gs - 1].textContent;
+    function rs(ss, Cs) {
+      return function(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const ks = Array.from(Cs.childNodes),
+          os = [];
+        let Es = 0;
+        if (ks.length > 1 && ss && "string" === typeof ss) {
+          let Cs = is(ss, ts);
+          const Ps = Cs.length / ss.length;
+          for (let Os = 1; Os < ks.length; Os++)
+            if (ks[Os].textContent && "string" === typeof ks[Os].textContent) {
+              const zs = is(ks[Os].textContent, ts),
+                hs = 100;
+              let ps = 3;
+              for (; ps < zs.length && (zs[ps].match(/[a-zA-Z0-9]/) || -1 !== zs.indexOf(zs.substring(0, ps), 1)); ps++);
+              for (; ps < zs.length; ps++) {
+                let xs = zs.substring(0, ps),
+                  Ds = Cs.split(xs),
+                  qs = -1;
+                if (2 === Ds.length) qs = Ds[0].length;
+                else if (Ds.length > 2 && "" === Ds[0] && "" !== ks[Os - 1].textContent) qs = Cs.indexOf(xs, 1);
+                else if (1 === Ds.length) {
+                  if (xs = xs.substring(0, xs.length - 1), Ds = Cs.split(xs), Ds.length <= 1) return os.push(ss), os;
+                  ps = hs + 1
+                } else ps === zs.length - 1 && (qs = Cs.indexOf(xs));
+                if (Ds.length >= 2 && ps > hs) {
+                  const ss = ks[Os - 1].textContent;
                   if (ss && "string" === typeof ss) {
-                    const qs = ys(ss).length;
-                    os = Ms.indexOf(Xs, qs)
-                  } - 1 === os && (os = ds[0].length)
+                    const ts = is(ss).length;
+                    qs = Cs.indexOf(xs, ts)
+                  } - 1 === qs && (qs = Ds[0].length)
                 }
-                if (-1 !== os) {
-                  let gs = Math.floor(os / bs);
-                  for (; gs > 0 && gs < ss.length;) {
-                    if (Ys += 1, Ys > 50 * Ps.length) return as.push(ss), as;
-                    const vs = ys(ss.substring(0, gs), qs);
-                    if (vs.length === os) {
-                      as.push(ss.substring(0, gs)), ss = ss.substring(gs), Ms = Ms.substring(os);
+                if (-1 !== qs) {
+                  let Os = Math.floor(qs / Ps);
+                  for (; Os > 0 && Os < ss.length;) {
+                    if (Es += 1, Es > 50 * ks.length) return os.push(ss), os;
+                    const zs = is(ss.substring(0, Os), ts);
+                    if (zs.length === qs) {
+                      os.push(ss.substring(0, Os)), ss = ss.substring(Os), Cs = Cs.substring(qs);
                       break
                     }
-                    vs.length < os ? gs += Math.max(1, Math.floor((os - vs.length) / bs)) : gs -= Math.max(1, Math.floor((vs.length - os) * bs))
+                    zs.length < qs ? Os += Math.max(1, Math.floor((qs - zs.length) / Ps)) : Os -= Math.max(1, Math.floor((zs.length - qs) * Ps))
                   }
                   break
                 }
               }
             }
         }
-        return as.push(ss), as
-      }(ss, Ms).join("/* rr_split */")
+        return os.push(ss), os
+      }(ss, Cs).join("/* rr_split */")
     }
-    let es = 1;
-    const hs = new RegExp("[^a-z0-9-_:]");
+    let Zs = 1;
+    const Qs = new RegExp("[^a-z0-9-_:]");
 
-    function Ns() {
-      return es++
+    function Is() {
+      return Zs++
     }
-    let us, Vs;
-    const ws = /^[^ \t\n\r\u000c]+/,
-      rs = /^[, \t\n\r\u000c]+/;
+    let Ys, ds;
+    const es = /^[^ \t\n\r\u000c]+/,
+      Ns = /^[, \t\n\r\u000c]+/;
     const ms = new WeakMap;
 
-    function sM(ss, Ms) {
-      return Ms && "" !== Ms.trim() ? qM(ss, Ms) : Ms
+    function sC(ss, Cs) {
+      return Cs && "" !== Cs.trim() ? tC(ss, Cs) : Cs
     }
 
-    function MM(ss) {
+    function CC(ss) {
       return Boolean("svg" === ss.tagName || ss.ownerSVGElement)
     }
 
-    function qM(ss, Ms) {
-      let qs = ms.get(ss);
-      if (qs || (qs = ss.createElement("a"), ms.set(ss, qs)), Ms) {
-        if (Ms.startsWith("blob:") || Ms.startsWith("data:")) return Ms
-      } else Ms = "";
-      return qs.setAttribute("href", Ms), qs.href
+    function tC(ss, Cs) {
+      let ts = ms.get(ss);
+      if (ts || (ts = ss.createElement("a"), ms.set(ss, ts)), Cs) {
+        if (Cs.startsWith("blob:") || Cs.startsWith("data:")) return Cs
+      } else Cs = "";
+      return ts.setAttribute("href", Cs), ts.href
     }
 
-    function PM(ss, Ms, qs, Ps) {
-      return Ps ? "src" === qs || "href" === qs && ("use" !== Ms || "#" !== Ps[0]) || "xlink:href" === qs && "#" !== Ps[0] || "background" === qs && ["table", "td", "th"].includes(Ms) ? sM(ss, Ps) : "srcset" === qs ? function(ss, Ms) {
-        if ("" === Ms.trim()) return Ms;
-        let qs = 0;
+    function kC(ss, Cs, ts, ks) {
+      return ks ? "src" === ts || "href" === ts && ("use" !== Cs || "#" !== ks[0]) || "xlink:href" === ts && "#" !== ks[0] || "background" === ts && ["table", "td", "th"].includes(Cs) ? sC(ss, ks) : "srcset" === ts ? function(ss, Cs) {
+        if ("" === Cs.trim()) return Cs;
+        let ts = 0;
 
-        function Ps(ss) {
-          let Ps;
-          const as = ss.exec(Ms.substring(qs));
-          return as ? (Ps = as[0], qs += Ps.length, Ps) : ""
+        function ks(ss) {
+          let ks;
+          const os = ss.exec(Cs.substring(ts));
+          return os ? (ks = os[0], ts += ks.length, ks) : ""
         }
-        const as = [];
-        for (; Ps(rs), !(qs >= Ms.length);) {
-          let Ys = Ps(ws);
-          if ("," === Ys.slice(-1)) Ys = sM(ss, Ys.substring(0, Ys.length - 1)), as.push(Ys);
+        const os = [];
+        for (; ks(Ns), !(ts >= Cs.length);) {
+          let Es = ks(es);
+          if ("," === Es.slice(-1)) Es = sC(ss, Es.substring(0, Es.length - 1)), os.push(Es);
           else {
-            let Ps = "";
-            Ys = sM(ss, Ys);
-            let bs = !1;
+            let ks = "";
+            Es = sC(ss, Es);
+            let Ps = !1;
             for (;;) {
-              const ss = Ms.charAt(qs);
+              const ss = Cs.charAt(ts);
               if ("" === ss) {
-                as.push((Ys + Ps).trim());
+                os.push((Es + ks).trim());
                 break
               }
-              if (bs) ")" === ss && (bs = !1);
+              if (Ps) ")" === ss && (Ps = !1);
               else {
                 if ("," === ss) {
-                  qs += 1, as.push((Ys + Ps).trim());
+                  ts += 1, os.push((Es + ks).trim());
                   break
                 }
-                "(" === ss && (bs = !0)
+                "(" === ss && (Ps = !0)
               }
-              Ps += ss, qs += 1
+              ks += ss, ts += 1
             }
           }
         }
-        return as.join(", ")
-      }(ss, Ps) : "style" === qs ? ls(Ps, qM(ss)) : "object" === Ms && "data" === qs ? sM(ss, Ps) : Ps : Ps
+        return os.join(", ")
+      }(ss, ks) : "style" === ts ? gs(ks, tC(ss)) : "object" === Cs && "data" === ts ? sC(ss, ks) : ks : ks
     }
 
-    function aM(ss, Ms, qs) {
-      return ["video", "audio"].includes(ss) && "autoplay" === Hs(Ms)
+    function oC(ss, Cs, ts) {
+      return ["video", "audio"].includes(ss) && "autoplay" === as(Cs)
     }
 
-    function YM(ss, Ms, qs) {
+    function EC(ss, Cs, ts) {
       if (!ss) return !1;
-      if (ss.nodeType !== ss.ELEMENT_NODE) return !!qs && YM(Gs.parentNode(ss), Ms, qs);
-      for (let Ps = ss.classList.length; Ps--;) {
-        const qs = ss.classList[Ps];
-        if (Ms.test(qs)) return !0
+      if (ss.nodeType !== ss.ELEMENT_NODE) return !!ts && EC(Xs.parentNode(ss), Cs, ts);
+      for (let ks = ss.classList.length; ks--;) {
+        const ts = ss.classList[ks];
+        if (Cs.test(ts)) return !0
       }
-      return !!qs && YM(Gs.parentNode(ss), Ms, qs)
+      return !!ts && EC(Xs.parentNode(ss), Cs, ts)
     }
 
-    function bM(ss, Ms, qs, Ps) {
-      let as;
-      if (Zs(ss)) {
-        if (as = ss, !Gs.childNodes(as).length) return !1
+    function PC(ss, Cs, ts, ks) {
+      let os;
+      if (As(ss)) {
+        if (os = ss, !Xs.childNodes(os).length) return !1
       } else {
-        if (null === Gs.parentElement(ss)) return !1;
-        as = Gs.parentElement(ss)
+        if (null === Xs.parentElement(ss)) return !1;
+        os = Xs.parentElement(ss)
       }
       try {
-        if ("string" === typeof Ms) {
-          if (Ps) {
-            if (as.closest(`.${Ms}`)) return !0
-          } else if (as.classList.contains(Ms)) return !0
-        } else if (YM(as, Ms, Ps)) return !0;
-        if (qs)
-          if (Ps) {
-            if (as.closest(qs)) return !0
-          } else if (as.matches(qs)) return !0
-      } catch (Ys) {}
+        if ("string" === typeof Cs) {
+          if (ks) {
+            if (os.closest(`.${Cs}`)) return !0
+          } else if (os.classList.contains(Cs)) return !0
+        } else if (EC(os, Cs, ks)) return !0;
+        if (ts)
+          if (ks) {
+            if (os.closest(ts)) return !0
+          } else if (os.matches(ts)) return !0
+      } catch (Es) {}
       return !1
     }
 
-    function gM(ss, Ms) {
+    function OC(ss, Cs) {
       const {
-        doc: qs,
-        mirror: Ps,
-        blockClass: as,
-        blockSelector: Ys,
-        needsMask: bs,
-        inlineStylesheet: gs,
-        maskInputOptions: Fs = {},
-        maskTextFn: zs,
-        maskInputFn: Xs,
-        dataURLOptions: ds = {},
-        inlineImages: os,
-        recordCanvas: Bs,
-        keepIframeSrcFn: Os,
-        newlyAddedElement: is = !1,
-        cssCaptured: Ds = !1
-      } = Ms, ts = function(ss, Ms) {
-        if (!Ms.hasNode(ss)) return;
-        const qs = Ms.getId(ss);
-        return 1 === qs ? void 0 : qs
-      }(qs, Ps);
+        doc: ts,
+        mirror: ks,
+        blockClass: os,
+        blockSelector: Es,
+        needsMask: Ps,
+        inlineStylesheet: Os,
+        maskInputOptions: hs = {},
+        maskTextFn: ps,
+        maskInputFn: xs,
+        dataURLOptions: Ds = {},
+        inlineImages: qs,
+        recordCanvas: fs,
+        keepIframeSrcFn: Hs,
+        newlyAddedElement: Ts = !1,
+        cssCaptured: Ms = !1
+      } = Cs, ws = function(ss, Cs) {
+        if (!Cs.hasNode(ss)) return;
+        const ts = Cs.getId(ss);
+        return 1 === ts ? void 0 : ts
+      }(ts, ks);
       switch (ss.nodeType) {
         case ss.DOCUMENT_NODE:
           return "CSS1Compat" !== ss.compatMode ? {
-            type: vs.Document,
+            type: zs.Document,
             childNodes: [],
             compatMode: ss.compatMode
           } : {
-            type: vs.Document,
+            type: zs.Document,
             childNodes: []
           };
         case ss.DOCUMENT_TYPE_NODE:
           return {
-            type: vs.DocumentType, name: ss.name, publicId: ss.publicId, systemId: ss.systemId, rootId: ts
+            type: zs.DocumentType, name: ss.name, publicId: ss.publicId, systemId: ss.systemId, rootId: ws
           };
         case ss.ELEMENT_NODE:
-          return function(ss, Ms) {
+          return function(ss, Cs) {
             const {
-              doc: qs,
-              blockClass: Ps,
-              blockSelector: as,
-              inlineStylesheet: Ys,
-              maskInputOptions: bs = {},
-              maskInputFn: gs,
-              dataURLOptions: Fs = {},
-              inlineImages: zs,
-              recordCanvas: Xs,
-              keepIframeSrcFn: ds,
-              newlyAddedElement: os = !1,
-              rootId: Bs
-            } = Ms, Os = function(ss, Ms, qs) {
+              doc: ts,
+              blockClass: ks,
+              blockSelector: os,
+              inlineStylesheet: Es,
+              maskInputOptions: Ps = {},
+              maskInputFn: Os,
+              dataURLOptions: hs = {},
+              inlineImages: ps,
+              recordCanvas: xs,
+              keepIframeSrcFn: Ds,
+              newlyAddedElement: qs = !1,
+              rootId: fs
+            } = Cs, Hs = function(ss, Cs, ts) {
               try {
-                if ("string" === typeof Ms) {
-                  if (ss.classList.contains(Ms)) return !0
+                if ("string" === typeof Cs) {
+                  if (ss.classList.contains(Cs)) return !0
                 } else
-                  for (let qs = ss.classList.length; qs--;) {
-                    const Ps = ss.classList[qs];
-                    if (Ms.test(Ps)) return !0
+                  for (let ts = ss.classList.length; ts--;) {
+                    const ks = ss.classList[ts];
+                    if (Cs.test(ks)) return !0
                   }
-                if (qs) return ss.matches(qs)
-              } catch (Ps) {}
+                if (ts) return ss.matches(ts)
+              } catch (ks) {}
               return !1
-            }(ss, Ps, as), is = function(ss) {
+            }(ss, ks, os), Ts = function(ss) {
               if (ss instanceof HTMLFormElement) return "form";
-              const Ms = Hs(ss.tagName);
-              return hs.test(Ms) ? "div" : Ms
+              const Cs = as(ss.tagName);
+              return Qs.test(Cs) ? "div" : Cs
             }(ss);
-            let Ds = {};
-            const ts = ss.attributes.length;
-            for (let vs = 0; vs < ts; vs++) {
-              const Ms = ss.attributes[vs];
-              aM(is, Ms.name, Ms.value) || (Ds[Ms.name] = PM(qs, is, Hs(Ms.name), Ms.value))
+            let Ms = {};
+            const ws = ss.attributes.length;
+            for (let zs = 0; zs < ws; zs++) {
+              const Cs = ss.attributes[zs];
+              oC(Ts, Cs.name, Cs.value) || (Ms[Cs.name] = kC(ts, Ts, as(Cs.name), Cs.value))
             }
-            if ("link" === is && Ys) {
-              const Ms = Array.from(qs.styleSheets).find((Ms => Ms.href === ss.href));
-              let Ps = null;
-              Ms && (Ps = Ws(Ms)), Ps && (delete Ds.rel, delete Ds.href, Ds._cssText = Ps)
+            if ("link" === Ts && Es) {
+              const Cs = Array.from(ts.styleSheets).find((Cs => Cs.href === ss.href));
+              let ks = null;
+              Cs && (ks = ns(Cs)), ks && (delete Ms.rel, delete Ms.href, Ms._cssText = ks)
             }
-            if ("style" === is && ss.sheet) {
-              let Ms = Ws(ss.sheet);
-              Ms && (ss.childNodes.length > 1 && (Ms = Cs(Ms, ss)), Ds._cssText = Ms)
+            if ("style" === Ts && ss.sheet) {
+              let Cs = ns(ss.sheet);
+              Cs && (ss.childNodes.length > 1 && (Cs = rs(Cs, ss)), Ms._cssText = Cs)
             }
-            if (["input", "textarea", "select"].includes(is)) {
-              const Ms = ss.value,
-                qs = ss.checked;
-              "radio" !== Ds.type && "checkbox" !== Ds.type && "submit" !== Ds.type && "button" !== Ds.type && Ms ? Ds.value = ps({
+            if (["input", "textarea", "select"].includes(Ts)) {
+              const Cs = ss.value,
+                ts = ss.checked;
+              "radio" !== Ms.type && "checkbox" !== Ms.type && "submit" !== Ms.type && "button" !== Ms.type && Cs ? Ms.value = Gs({
                 element: ss,
-                type: ns(ss),
-                tagName: is,
-                value: Ms,
-                maskInputOptions: bs,
-                maskInputFn: gs
-              }) : qs && (Ds.checked = qs)
+                type: Bs(ss),
+                tagName: Ts,
+                value: Cs,
+                maskInputOptions: Ps,
+                maskInputFn: Os
+              }) : ts && (Ms.checked = ts)
             }
-            "option" === is && (ss.selected && !bs.select ? Ds.selected = !0 : delete Ds.selected);
-            "dialog" === is && ss.open && (Ds.rr_open_mode = ss.matches("dialog:modal") ? "modal" : "non-modal");
-            if ("canvas" === is && Xs)
+            "option" === Ts && (ss.selected && !Ps.select ? Ms.selected = !0 : delete Ms.selected);
+            "dialog" === Ts && ss.open && (Ms.rr_open_mode = ss.matches("dialog:modal") ? "modal" : "non-modal");
+            if ("canvas" === Ts && xs)
               if ("2d" === ss.__context)(function(ss) {
-                const Ms = ss.getContext("2d");
-                if (!Ms) return !0;
-                for (let qs = 0; qs < ss.width; qs += 50)
-                  for (let Ps = 0; Ps < ss.height; Ps += 50) {
-                    const as = Ms.getImageData,
-                      Ys = Ks in as ? as[Ks] : as;
-                    if (new Uint32Array(Ys.call(Ms, qs, Ps, Math.min(50, ss.width - qs), Math.min(50, ss.height - Ps)).data.buffer).some((ss => 0 !== ss))) return !1
+                const Cs = ss.getContext("2d");
+                if (!Cs) return !0;
+                for (let ts = 0; ts < ss.width; ts += 50)
+                  for (let ks = 0; ks < ss.height; ks += 50) {
+                    const os = Cs.getImageData,
+                      Es = Fs in os ? os[Fs] : os;
+                    if (new Uint32Array(Es.call(Cs, ts, ks, Math.min(50, ss.width - ts), Math.min(50, ss.height - ks)).data.buffer).some((ss => 0 !== ss))) return !1
                   }
                 return !0
-              })(ss) || (Ds.rr_dataURL = ss.toDataURL(Fs.type, Fs.quality));
+              })(ss) || (Ms.rr_dataURL = ss.toDataURL(hs.type, hs.quality));
               else if (!("__context" in ss)) {
-              const Ms = ss.toDataURL(Fs.type, Fs.quality),
-                Ps = qs.createElement("canvas");
-              Ps.width = ss.width, Ps.height = ss.height;
-              Ms !== Ps.toDataURL(Fs.type, Fs.quality) && (Ds.rr_dataURL = Ms)
+              const Cs = ss.toDataURL(hs.type, hs.quality),
+                ks = ts.createElement("canvas");
+              ks.width = ss.width, ks.height = ss.height;
+              Cs !== ks.toDataURL(hs.type, hs.quality) && (Ms.rr_dataURL = Cs)
             }
-            if ("img" === is && zs) {
-              us || (us = qs.createElement("canvas"), Vs = us.getContext("2d"));
-              const Ms = ss,
-                Ps = Ms.currentSrc || Ms.getAttribute("src") || "<unknown-src>",
-                as = Ms.crossOrigin,
-                Ys = () => {
-                  Ms.removeEventListener("load", Ys);
+            if ("img" === Ts && ps) {
+              Ys || (Ys = ts.createElement("canvas"), ds = Ys.getContext("2d"));
+              const Cs = ss,
+                ks = Cs.currentSrc || Cs.getAttribute("src") || "<unknown-src>",
+                os = Cs.crossOrigin,
+                Es = () => {
+                  Cs.removeEventListener("load", Es);
                   try {
-                    us.width = Ms.naturalWidth, us.height = Ms.naturalHeight, Vs.drawImage(Ms, 0, 0), Ds.rr_dataURL = us.toDataURL(Fs.type, Fs.quality)
+                    Ys.width = Cs.naturalWidth, Ys.height = Cs.naturalHeight, ds.drawImage(Cs, 0, 0), Ms.rr_dataURL = Ys.toDataURL(hs.type, hs.quality)
                   } catch (ss) {
-                    if ("anonymous" !== Ms.crossOrigin) return Ms.crossOrigin = "anonymous", void(Ms.complete && 0 !== Ms.naturalWidth ? Ys() : Ms.addEventListener("load", Ys));
-                    console.warn(`Cannot inline img src=${Ps}! Error: ${ss}`)
+                    if ("anonymous" !== Cs.crossOrigin) return Cs.crossOrigin = "anonymous", void(Cs.complete && 0 !== Cs.naturalWidth ? Es() : Cs.addEventListener("load", Es));
+                    console.warn(`Cannot inline img src=${ks}! Error: ${ss}`)
                   }
-                  "anonymous" === Ms.crossOrigin && (as ? Ds.crossOrigin = as : Ms.removeAttribute("crossorigin"))
+                  "anonymous" === Cs.crossOrigin && (os ? Ms.crossOrigin = os : Cs.removeAttribute("crossorigin"))
                 };
-              Ms.complete && 0 !== Ms.naturalWidth ? Ys() : Ms.addEventListener("load", Ys)
+              Cs.complete && 0 !== Cs.naturalWidth ? Es() : Cs.addEventListener("load", Es)
             }
-            if (["audio", "video"].includes(is)) {
-              const Ms = Ds;
-              Ms.rr_mediaState = ss.paused ? "paused" : "played", Ms.rr_mediaCurrentTime = ss.currentTime, Ms.rr_mediaPlaybackRate = ss.playbackRate, Ms.rr_mediaMuted = ss.muted, Ms.rr_mediaLoop = ss.loop, Ms.rr_mediaVolume = ss.volume
+            if (["audio", "video"].includes(Ts)) {
+              const Cs = Ms;
+              Cs.rr_mediaState = ss.paused ? "paused" : "played", Cs.rr_mediaCurrentTime = ss.currentTime, Cs.rr_mediaPlaybackRate = ss.playbackRate, Cs.rr_mediaMuted = ss.muted, Cs.rr_mediaLoop = ss.loop, Cs.rr_mediaVolume = ss.volume
             }
-            os || (ss.scrollLeft && (Ds.rr_scrollLeft = ss.scrollLeft), ss.scrollTop && (Ds.rr_scrollTop = ss.scrollTop));
-            if (Os) {
+            qs || (ss.scrollLeft && (Ms.rr_scrollLeft = ss.scrollLeft), ss.scrollTop && (Ms.rr_scrollTop = ss.scrollTop));
+            if (Hs) {
               const {
-                width: Ms,
-                height: qs
+                width: Cs,
+                height: ts
               } = ss.getBoundingClientRect();
-              Ds = {
-                class: Ds.class,
-                rr_width: `${Ms}px`,
-                rr_height: `${qs}px`
+              Ms = {
+                class: Ms.class,
+                rr_width: `${Cs}px`,
+                rr_height: `${ts}px`
               }
             }
-            "iframe" !== is || ds(Ds.src) || (ss.contentDocument || (Ds.rr_src = Ds.src), delete Ds.src);
-            let Gs;
+            "iframe" !== Ts || Ds(Ms.src) || (ss.contentDocument || (Ms.rr_src = Ms.src), delete Ms.src);
+            let Xs;
             try {
-              customElements.get(is) && (Gs = !0)
-            } catch (Zs) {}
+              customElements.get(Ts) && (Xs = !0)
+            } catch (As) {}
             return {
-              type: vs.Element,
-              tagName: is,
-              attributes: Ds,
+              type: zs.Element,
+              tagName: Ts,
+              attributes: Ms,
               childNodes: [],
-              isSVG: MM(ss) || void 0,
-              needBlock: Os,
-              rootId: Bs,
-              isCustom: Gs
+              isSVG: CC(ss) || void 0,
+              needBlock: Hs,
+              rootId: fs,
+              isCustom: Xs
             }
           }(ss, {
-            doc: qs,
-            blockClass: as,
-            blockSelector: Ys,
-            inlineStylesheet: gs,
-            maskInputOptions: Fs,
-            maskInputFn: Xs,
-            dataURLOptions: ds,
-            inlineImages: os,
-            recordCanvas: Bs,
-            keepIframeSrcFn: Os,
-            newlyAddedElement: is,
-            rootId: ts
+            doc: ts,
+            blockClass: os,
+            blockSelector: Es,
+            inlineStylesheet: Os,
+            maskInputOptions: hs,
+            maskInputFn: xs,
+            dataURLOptions: Ds,
+            inlineImages: qs,
+            recordCanvas: fs,
+            keepIframeSrcFn: Hs,
+            newlyAddedElement: Ts,
+            rootId: ws
           });
         case ss.TEXT_NODE:
-          return function(ss, Ms) {
+          return function(ss, Cs) {
             const {
-              needsMask: qs,
-              maskTextFn: Ps,
-              rootId: as,
-              cssCaptured: Ys
-            } = Ms, bs = Gs.parentNode(ss), gs = bs && bs.tagName;
-            let Fs = "";
-            const zs = "STYLE" === gs || void 0,
-              Xs = "SCRIPT" === gs || void 0;
-            Xs ? Fs = "SCRIPT_PLACEHOLDER" : Ys || (Fs = Gs.textContent(ss), zs && Fs && (Fs = ls(Fs, qM(Ms.doc))));
-            !zs && !Xs && Fs && qs && (Fs = Ps ? Ps(Fs, Gs.parentElement(ss)) : Fs.replace(/[\S]/g, "*"));
+              needsMask: ts,
+              maskTextFn: ks,
+              rootId: os,
+              cssCaptured: Es
+            } = Cs, Ps = Xs.parentNode(ss), Os = Ps && Ps.tagName;
+            let hs = "";
+            const ps = "STYLE" === Os || void 0,
+              xs = "SCRIPT" === Os || void 0;
+            xs ? hs = "SCRIPT_PLACEHOLDER" : Es || (hs = Xs.textContent(ss), ps && hs && (hs = gs(hs, tC(Cs.doc))));
+            !ps && !xs && hs && ts && (hs = ks ? ks(hs, Xs.parentElement(ss)) : hs.replace(/[\S]/g, "*"));
             return {
-              type: vs.Text,
-              textContent: Fs || "",
-              rootId: as
+              type: zs.Text,
+              textContent: hs || "",
+              rootId: os
             }
           }(ss, {
-            doc: qs,
-            needsMask: bs,
-            maskTextFn: zs,
-            rootId: ts,
-            cssCaptured: Ds
+            doc: ts,
+            needsMask: Ps,
+            maskTextFn: ps,
+            rootId: ws,
+            cssCaptured: Ms
           });
         case ss.CDATA_SECTION_NODE:
           return {
-            type: vs.CDATA, textContent: "", rootId: ts
+            type: zs.CDATA, textContent: "", rootId: ws
           };
         case ss.COMMENT_NODE:
           return {
-            type: vs.Comment, textContent: Gs.textContent(ss) || "", rootId: ts
+            type: zs.Comment, textContent: Xs.textContent(ss) || "", rootId: ws
           };
         default:
           return !1
       }
     }
 
-    function vM(ss) {
+    function zC(ss) {
       return void 0 === ss || null === ss ? "" : ss.toLowerCase()
     }
 
-    function FM(ss) {
+    function hC(ss) {
       return !0 === ss || "all" === ss ? {
         script: !0,
         comment: !0,
@@ -715,283 +715,283 @@ export const modules = {
       } : ss || {}
     }
 
-    function zM(ss, Ms) {
+    function pC(ss, Cs) {
       const {
-        doc: qs,
-        mirror: Ps,
-        blockClass: as,
-        blockSelector: Ys,
-        maskTextClass: bs,
-        maskTextSelector: gs,
-        skipChild: Fs = !1,
-        inlineStylesheet: zs = !0,
-        maskInputOptions: Xs = {},
-        maskTextFn: ds,
-        maskInputFn: os,
-        slimDOMOptions: Bs,
-        dataURLOptions: Os = {},
-        inlineImages: is = !1,
-        recordCanvas: Ds = !1,
-        onSerialize: ts,
-        onIframeLoad: Ws,
-        iframeLoadTimeout: Es = 5e3,
-        onStylesheetLoad: cs,
-        stylesheetLoadTimeout: Ss = 5e3,
-        keepIframeSrcFn: ps = () => !1,
-        newlyAddedElement: Hs = !1,
-        cssCaptured: Ks = !1
-      } = Ms;
+        doc: ts,
+        mirror: ks,
+        blockClass: os,
+        blockSelector: Es,
+        maskTextClass: Ps,
+        maskTextSelector: Os,
+        skipChild: hs = !1,
+        inlineStylesheet: ps = !0,
+        maskInputOptions: xs = {},
+        maskTextFn: Ds,
+        maskInputFn: qs,
+        slimDOMOptions: fs,
+        dataURLOptions: Hs = {},
+        inlineImages: Ts = !1,
+        recordCanvas: Ms = !1,
+        onSerialize: ws,
+        onIframeLoad: ns,
+        iframeLoadTimeout: vs = 5e3,
+        onStylesheetLoad: ls,
+        stylesheetLoadTimeout: Vs = 5e3,
+        keepIframeSrcFn: Gs = () => !1,
+        newlyAddedElement: as = !1,
+        cssCaptured: Fs = !1
+      } = Cs;
       let {
-        needsMask: ns
-      } = Ms, {
-        preserveWhiteSpace: ks = !0
-      } = Ms;
-      if (!ns) {
-        ns = bM(ss, bs, gs, void 0 === ns)
+        needsMask: Bs
+      } = Cs, {
+        preserveWhiteSpace: cs = !0
+      } = Cs;
+      if (!Bs) {
+        Bs = PC(ss, Ps, Os, void 0 === Bs)
       }
-      const xs = gM(ss, {
-        doc: qs,
-        mirror: Ps,
-        blockClass: as,
-        blockSelector: Ys,
-        needsMask: ns,
-        inlineStylesheet: zs,
-        maskInputOptions: Xs,
-        maskTextFn: ds,
-        maskInputFn: os,
-        dataURLOptions: Os,
-        inlineImages: is,
-        recordCanvas: Ds,
-        keepIframeSrcFn: ps,
-        newlyAddedElement: Hs,
-        cssCaptured: Ks
+      const Ks = OC(ss, {
+        doc: ts,
+        mirror: ks,
+        blockClass: os,
+        blockSelector: Es,
+        needsMask: Bs,
+        inlineStylesheet: ps,
+        maskInputOptions: xs,
+        maskTextFn: Ds,
+        maskInputFn: qs,
+        dataURLOptions: Hs,
+        inlineImages: Ts,
+        recordCanvas: Ms,
+        keepIframeSrcFn: Gs,
+        newlyAddedElement: as,
+        cssCaptured: Fs
       });
-      if (!xs) return console.warn(ss, "not serialized"), null;
-      let Ls;
-      Ls = Ps.hasNode(ss) ? Ps.getId(ss) : function(ss, Ms) {
-        if (Ms.comment && ss.type === vs.Comment) return !0;
-        if (ss.type === vs.Element) {
-          if (Ms.script && ("script" === ss.tagName || "link" === ss.tagName && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === ss.tagName && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === Is(ss.attributes.href))) return !0;
-          if (Ms.headFavicon && ("link" === ss.tagName && "shortcut icon" === ss.attributes.rel || "meta" === ss.tagName && (vM(ss.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === vM(ss.attributes.name) || "icon" === vM(ss.attributes.rel) || "apple-touch-icon" === vM(ss.attributes.rel) || "shortcut icon" === vM(ss.attributes.rel)))) return !0;
+      if (!Ks) return console.warn(ss, "not serialized"), null;
+      let Rs;
+      Rs = ks.hasNode(ss) ? ks.getId(ss) : function(ss, Cs) {
+        if (Cs.comment && ss.type === zs.Comment) return !0;
+        if (ss.type === zs.Element) {
+          if (Cs.script && ("script" === ss.tagName || "link" === ss.tagName && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === ss.tagName && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === bs(ss.attributes.href))) return !0;
+          if (Cs.headFavicon && ("link" === ss.tagName && "shortcut icon" === ss.attributes.rel || "meta" === ss.tagName && (zC(ss.attributes.name).match(/^msapplication-tile(image|color)$/) || "application-name" === zC(ss.attributes.name) || "icon" === zC(ss.attributes.rel) || "apple-touch-icon" === zC(ss.attributes.rel) || "shortcut icon" === zC(ss.attributes.rel)))) return !0;
           if ("meta" === ss.tagName) {
-            if (Ms.headMetaDescKeywords && vM(ss.attributes.name).match(/^description|keywords$/)) return !0;
-            if (Ms.headMetaSocial && (vM(ss.attributes.property).match(/^(og|twitter|fb):/) || vM(ss.attributes.name).match(/^(og|twitter):/) || "pinterest" === vM(ss.attributes.name))) return !0;
-            if (Ms.headMetaRobots && ("robots" === vM(ss.attributes.name) || "googlebot" === vM(ss.attributes.name) || "bingbot" === vM(ss.attributes.name))) return !0;
-            if (Ms.headMetaHttpEquiv && void 0 !== ss.attributes["http-equiv"]) return !0;
-            if (Ms.headMetaAuthorship && ("author" === vM(ss.attributes.name) || "generator" === vM(ss.attributes.name) || "framework" === vM(ss.attributes.name) || "publisher" === vM(ss.attributes.name) || "progid" === vM(ss.attributes.name) || vM(ss.attributes.property).match(/^article:/) || vM(ss.attributes.property).match(/^product:/))) return !0;
-            if (Ms.headMetaVerification && ("google-site-verification" === vM(ss.attributes.name) || "yandex-verification" === vM(ss.attributes.name) || "csrf-token" === vM(ss.attributes.name) || "p:domain_verify" === vM(ss.attributes.name) || "verify-v1" === vM(ss.attributes.name) || "verification" === vM(ss.attributes.name) || "shopify-checkout-api-token" === vM(ss.attributes.name))) return !0
+            if (Cs.headMetaDescKeywords && zC(ss.attributes.name).match(/^description|keywords$/)) return !0;
+            if (Cs.headMetaSocial && (zC(ss.attributes.property).match(/^(og|twitter|fb):/) || zC(ss.attributes.name).match(/^(og|twitter):/) || "pinterest" === zC(ss.attributes.name))) return !0;
+            if (Cs.headMetaRobots && ("robots" === zC(ss.attributes.name) || "googlebot" === zC(ss.attributes.name) || "bingbot" === zC(ss.attributes.name))) return !0;
+            if (Cs.headMetaHttpEquiv && void 0 !== ss.attributes["http-equiv"]) return !0;
+            if (Cs.headMetaAuthorship && ("author" === zC(ss.attributes.name) || "generator" === zC(ss.attributes.name) || "framework" === zC(ss.attributes.name) || "publisher" === zC(ss.attributes.name) || "progid" === zC(ss.attributes.name) || zC(ss.attributes.property).match(/^article:/) || zC(ss.attributes.property).match(/^product:/))) return !0;
+            if (Cs.headMetaVerification && ("google-site-verification" === zC(ss.attributes.name) || "yandex-verification" === zC(ss.attributes.name) || "csrf-token" === zC(ss.attributes.name) || "p:domain_verify" === zC(ss.attributes.name) || "verify-v1" === zC(ss.attributes.name) || "verification" === zC(ss.attributes.name) || "shopify-checkout-api-token" === zC(ss.attributes.name))) return !0
           }
         }
         return !1
-      }(xs, Bs) || !ks && xs.type === vs.Text && !xs.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : Ns();
-      const Ts = Object.assign(xs, {
-        id: Ls
+      }(Ks, fs) || !cs && Ks.type === zs.Text && !Ks.textContent.replace(/^\s+|\s+$/gm, "").length ? -2 : Is();
+      const Ls = Object.assign(Ks, {
+        id: Rs
       });
-      if (Ps.add(ss, Ts), -2 === Ls) return null;
-      ts && ts(ss);
-      let ls = !Fs;
-      if (Ts.type === vs.Element) {
-        ls = ls && !Ts.needBlock, delete Ts.needBlock;
-        const Ms = Gs.shadowRoot(ss);
-        Ms && Qs(Ms) && (Ts.isShadowHost = !0)
+      if (ks.add(ss, Ls), -2 === Rs) return null;
+      ws && ws(ss);
+      let gs = !hs;
+      if (Ls.type === zs.Element) {
+        gs = gs && !Ls.needBlock, delete Ls.needBlock;
+        const Cs = Xs.shadowRoot(ss);
+        Cs && us(Cs) && (Ls.isShadowHost = !0)
       }
-      if ((Ts.type === vs.Document || Ts.type === vs.Element) && ls) {
-        Bs.headWhitespace && Ts.type === vs.Element && "head" === Ts.tagName && (ks = !1);
-        const Ms = {
-          doc: qs,
-          mirror: Ps,
-          blockClass: as,
-          blockSelector: Ys,
-          needsMask: ns,
-          maskTextClass: bs,
-          maskTextSelector: gs,
-          skipChild: Fs,
-          inlineStylesheet: zs,
-          maskInputOptions: Xs,
-          maskTextFn: ds,
-          maskInputFn: os,
-          slimDOMOptions: Bs,
-          dataURLOptions: Os,
-          inlineImages: is,
-          recordCanvas: Ds,
-          preserveWhiteSpace: ks,
-          onSerialize: ts,
-          onIframeLoad: Ws,
-          iframeLoadTimeout: Es,
-          onStylesheetLoad: cs,
-          stylesheetLoadTimeout: Ss,
-          keepIframeSrcFn: ps,
+      if ((Ls.type === zs.Document || Ls.type === zs.Element) && gs) {
+        fs.headWhitespace && Ls.type === zs.Element && "head" === Ls.tagName && (cs = !1);
+        const Cs = {
+          doc: ts,
+          mirror: ks,
+          blockClass: os,
+          blockSelector: Es,
+          needsMask: Bs,
+          maskTextClass: Ps,
+          maskTextSelector: Os,
+          skipChild: hs,
+          inlineStylesheet: ps,
+          maskInputOptions: xs,
+          maskTextFn: Ds,
+          maskInputFn: qs,
+          slimDOMOptions: fs,
+          dataURLOptions: Hs,
+          inlineImages: Ts,
+          recordCanvas: Ms,
+          preserveWhiteSpace: cs,
+          onSerialize: ws,
+          onIframeLoad: ns,
+          iframeLoadTimeout: vs,
+          onStylesheetLoad: ls,
+          stylesheetLoadTimeout: Vs,
+          keepIframeSrcFn: Gs,
           cssCaptured: !1
         };
-        if (Ts.type === vs.Element && "textarea" === Ts.tagName && void 0 !== Ts.attributes.value);
+        if (Ls.type === zs.Element && "textarea" === Ls.tagName && void 0 !== Ls.attributes.value);
         else {
-          Ts.type === vs.Element && void 0 !== Ts.attributes._cssText && "string" === typeof Ts.attributes._cssText && (Ms.cssCaptured = !0);
-          for (const qs of Array.from(Gs.childNodes(ss))) {
-            const ss = zM(qs, Ms);
-            ss && Ts.childNodes.push(ss)
+          Ls.type === zs.Element && void 0 !== Ls.attributes._cssText && "string" === typeof Ls.attributes._cssText && (Cs.cssCaptured = !0);
+          for (const ts of Array.from(Xs.childNodes(ss))) {
+            const ss = pC(ts, Cs);
+            ss && Ls.childNodes.push(ss)
           }
         }
-        let Us = null;
-        if (Zs(ss) && (Us = Gs.shadowRoot(ss)))
-          for (const ss of Array.from(Gs.childNodes(Us))) {
-            const qs = zM(ss, Ms);
-            qs && (Qs(Us) && (qs.isShadow = !0), Ts.childNodes.push(qs))
+        let Ss = null;
+        if (As(ss) && (Ss = Xs.shadowRoot(ss)))
+          for (const ss of Array.from(Xs.childNodes(Ss))) {
+            const ts = pC(ss, Cs);
+            ts && (us(Ss) && (ts.isShadow = !0), Ls.childNodes.push(ts))
           }
       }
-      const As = Gs.parentNode(ss);
-      return As && Us(As) && Qs(As) && (Ts.isShadow = !0), Ts.type === vs.Element && "iframe" === Ts.tagName && function(ss, Ms, qs) {
-        const Ps = ss.contentWindow;
-        if (!Ps) return;
-        let as, Ys = !1;
+      const Us = Xs.parentNode(ss);
+      return Us && Ss(Us) && us(Us) && (Ls.isShadow = !0), Ls.type === zs.Element && "iframe" === Ls.tagName && function(ss, Cs, ts) {
+        const ks = ss.contentWindow;
+        if (!ks) return;
+        let os, Es = !1;
         try {
-          as = Ps.document.readyState
-        } catch (gs) {
+          os = ks.document.readyState
+        } catch (Os) {
           return
         }
-        if ("complete" !== as) {
-          const Ps = setTimeout((() => {
-            Ys || (Ms(), Ys = !0)
-          }), qs);
+        if ("complete" !== os) {
+          const ks = setTimeout((() => {
+            Es || (Cs(), Es = !0)
+          }), ts);
           return void ss.addEventListener("load", (() => {
-            clearTimeout(Ps), Ys = !0, Ms()
+            clearTimeout(ks), Es = !0, Cs()
           }))
         }
-        const bs = "about:blank";
-        if (Ps.location.href !== bs || ss.src === bs || "" === ss.src) return setTimeout(Ms, 0), ss.addEventListener("load", Ms);
-        ss.addEventListener("load", Ms)
+        const Ps = "about:blank";
+        if (ks.location.href !== Ps || ss.src === Ps || "" === ss.src) return setTimeout(Cs, 0), ss.addEventListener("load", Cs);
+        ss.addEventListener("load", Cs)
       }(ss, (() => {
-        const Ms = ss.contentDocument;
-        if (Ms && Ws) {
-          const qs = zM(Ms, {
-            doc: Ms,
-            mirror: Ps,
-            blockClass: as,
-            blockSelector: Ys,
-            needsMask: ns,
-            maskTextClass: bs,
-            maskTextSelector: gs,
+        const Cs = ss.contentDocument;
+        if (Cs && ns) {
+          const ts = pC(Cs, {
+            doc: Cs,
+            mirror: ks,
+            blockClass: os,
+            blockSelector: Es,
+            needsMask: Bs,
+            maskTextClass: Ps,
+            maskTextSelector: Os,
             skipChild: !1,
-            inlineStylesheet: zs,
-            maskInputOptions: Xs,
-            maskTextFn: ds,
-            maskInputFn: os,
-            slimDOMOptions: Bs,
-            dataURLOptions: Os,
-            inlineImages: is,
-            recordCanvas: Ds,
-            preserveWhiteSpace: ks,
-            onSerialize: ts,
-            onIframeLoad: Ws,
-            iframeLoadTimeout: Es,
-            onStylesheetLoad: cs,
-            stylesheetLoadTimeout: Ss,
-            keepIframeSrcFn: ps
+            inlineStylesheet: ps,
+            maskInputOptions: xs,
+            maskTextFn: Ds,
+            maskInputFn: qs,
+            slimDOMOptions: fs,
+            dataURLOptions: Hs,
+            inlineImages: Ts,
+            recordCanvas: Ms,
+            preserveWhiteSpace: cs,
+            onSerialize: ws,
+            onIframeLoad: ns,
+            iframeLoadTimeout: vs,
+            onStylesheetLoad: ls,
+            stylesheetLoadTimeout: Vs,
+            keepIframeSrcFn: Gs
           });
-          qs && Ws(ss, qs)
+          ts && ns(ss, ts)
         }
-      }), Es), Ts.type === vs.Element && "link" === Ts.tagName && "string" === typeof Ts.attributes.rel && ("stylesheet" === Ts.attributes.rel || "preload" === Ts.attributes.rel && "string" === typeof Ts.attributes.href && "css" === Is(Ts.attributes.href)) && function(ss, Ms, qs) {
-        let Ps, as = !1;
+      }), vs), Ls.type === zs.Element && "link" === Ls.tagName && "string" === typeof Ls.attributes.rel && ("stylesheet" === Ls.attributes.rel || "preload" === Ls.attributes.rel && "string" === typeof Ls.attributes.href && "css" === bs(Ls.attributes.href)) && function(ss, Cs, ts) {
+        let ks, os = !1;
         try {
-          Ps = ss.sheet
-        } catch (bs) {
+          ks = ss.sheet
+        } catch (Ps) {
           return
         }
-        if (Ps) return;
-        const Ys = setTimeout((() => {
-          as || (Ms(), as = !0)
-        }), qs);
+        if (ks) return;
+        const Es = setTimeout((() => {
+          os || (Cs(), os = !0)
+        }), ts);
         ss.addEventListener("load", (() => {
-          clearTimeout(Ys), as = !0, Ms()
+          clearTimeout(Es), os = !0, Cs()
         }))
       }(ss, (() => {
-        if (cs) {
-          const Ms = zM(ss, {
-            doc: qs,
-            mirror: Ps,
-            blockClass: as,
-            blockSelector: Ys,
-            needsMask: ns,
-            maskTextClass: bs,
-            maskTextSelector: gs,
+        if (ls) {
+          const Cs = pC(ss, {
+            doc: ts,
+            mirror: ks,
+            blockClass: os,
+            blockSelector: Es,
+            needsMask: Bs,
+            maskTextClass: Ps,
+            maskTextSelector: Os,
             skipChild: !1,
-            inlineStylesheet: zs,
-            maskInputOptions: Xs,
-            maskTextFn: ds,
-            maskInputFn: os,
-            slimDOMOptions: Bs,
-            dataURLOptions: Os,
-            inlineImages: is,
-            recordCanvas: Ds,
-            preserveWhiteSpace: ks,
-            onSerialize: ts,
-            onIframeLoad: Ws,
-            iframeLoadTimeout: Es,
-            onStylesheetLoad: cs,
-            stylesheetLoadTimeout: Ss,
-            keepIframeSrcFn: ps
+            inlineStylesheet: ps,
+            maskInputOptions: xs,
+            maskTextFn: Ds,
+            maskInputFn: qs,
+            slimDOMOptions: fs,
+            dataURLOptions: Hs,
+            inlineImages: Ts,
+            recordCanvas: Ms,
+            preserveWhiteSpace: cs,
+            onSerialize: ws,
+            onIframeLoad: ns,
+            iframeLoadTimeout: vs,
+            onStylesheetLoad: ls,
+            stylesheetLoadTimeout: Vs,
+            keepIframeSrcFn: Gs
           });
-          Ms && cs(ss, Ms)
+          Cs && ls(ss, Cs)
         }
-      }), Ss), Ts
+      }), Vs), Ls
     }
-    const XM = new RegExp(/(max|min)-device-(width|height)/.source, "g"),
-      dM = {
+    const xC = new RegExp(/(max|min)-device-(width|height)/.source, "g"),
+      DC = {
         postcssPlugin: "postcss-custom-selectors",
         prepare: () => ({
           postcssPlugin: "postcss-custom-selectors",
           AtRule: function(ss) {
-            ss.params.match(XM) && (ss.params = ss.params.replace(XM, "$1-$2"))
+            ss.params.match(xC) && (ss.params = ss.params.replace(xC, "$1-$2"))
           }
         })
       },
-      oM = {
+      qC = {
         postcssPlugin: "postcss-hover-classes",
         prepare: function() {
           const ss = [];
           return {
-            Rule: function(Ms) {
-              -1 === ss.indexOf(Ms) && (ss.push(Ms), Ms.selectors.forEach((function(ss) {
-                ss.includes(":hover") && (Ms.selector += ",\n" + ss.replace(/:hover/g, ".\\:hover"))
+            Rule: function(Cs) {
+              -1 === ss.indexOf(Cs) && (ss.push(Cs), Cs.selectors.forEach((function(ss) {
+                ss.includes(":hover") && (Cs.selector += ",\n" + ss.replace(/:hover/g, ".\\:hover"))
               })))
             }
           }
         }
       };
 
-    function BM(ss) {
+    function fC(ss) {
       return ss && ss.__esModule && Object.prototype.hasOwnProperty.call(ss, "default") ? ss.default : ss
     }
 
-    function OM(ss) {
+    function HC(ss) {
       if (ss.__esModule) return ss;
-      var Ms = ss.default;
-      if ("function" == typeof Ms) {
-        var qs = function ss() {
-          return this instanceof ss ? Reflect.construct(Ms, arguments, this.constructor) : Ms.apply(this, arguments)
+      var Cs = ss.default;
+      if ("function" == typeof Cs) {
+        var ts = function ss() {
+          return this instanceof ss ? Reflect.construct(Cs, arguments, this.constructor) : Cs.apply(this, arguments)
         };
-        qs.prototype = Ms.prototype
-      } else qs = {};
-      return Object.defineProperty(qs, "__esModule", {
+        ts.prototype = Cs.prototype
+      } else ts = {};
+      return Object.defineProperty(ts, "__esModule", {
         value: !0
-      }), Object.keys(ss).forEach((function(Ms) {
-        var Ps = Object.getOwnPropertyDescriptor(ss, Ms);
-        Object.defineProperty(qs, Ms, Ps.get ? Ps : {
+      }), Object.keys(ss).forEach((function(Cs) {
+        var ks = Object.getOwnPropertyDescriptor(ss, Cs);
+        Object.defineProperty(ts, Cs, ks.get ? ks : {
           enumerable: !0,
           get: function() {
-            return ss[Ms]
+            return ss[Cs]
           }
         })
-      })), qs
+      })), ts
     }
-    var JM, iM = {
+    var TC, MC = {
       exports: {}
     };
 
-    function DM() {
-      if (JM) return iM.exports;
-      JM = 1;
+    function wC() {
+      if (TC) return MC.exports;
+      TC = 1;
       var ss = String,
-        Ms = function() {
+        Cs = function() {
           return {
             isColorSupported: !1,
             reset: ss,
@@ -1021,52 +1021,52 @@ export const modules = {
             bgWhite: ss
           }
         };
-      return iM.exports = Ms(), iM.exports.createColors = Ms, iM.exports
+      return MC.exports = Cs(), MC.exports.createColors = Cs, MC.exports
     }
-    const tM = OM(Object.freeze(Object.defineProperty({
+    const XC = HC(Object.freeze(Object.defineProperty({
       __proto__: null,
       default: {}
     }, Symbol.toStringTag, {
       value: "Module"
     })));
-    var GM, ZM;
+    var AC, SC;
 
-    function UM() {
-      if (ZM) return GM;
-      ZM = 1;
-      let ss = DM(),
-        Ms = tM;
-      class qs extends Error {
-        constructor(ss, Ms, Ps, as, Ys, bs) {
-          super(ss), this.name = "CssSyntaxError", this.reason = ss, Ys && (this.file = Ys), as && (this.source = as), bs && (this.plugin = bs), "undefined" !== typeof Ms && "undefined" !== typeof Ps && ("number" === typeof Ms ? (this.line = Ms, this.column = Ps) : (this.line = Ms.line, this.column = Ms.column, this.endLine = Ps.line, this.endColumn = Ps.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, qs)
+    function uC() {
+      if (SC) return AC;
+      SC = 1;
+      let ss = wC(),
+        Cs = XC;
+      class ts extends Error {
+        constructor(ss, Cs, ks, os, Es, Ps) {
+          super(ss), this.name = "CssSyntaxError", this.reason = ss, Es && (this.file = Es), os && (this.source = os), Ps && (this.plugin = Ps), "undefined" !== typeof Cs && "undefined" !== typeof ks && ("number" === typeof Cs ? (this.line = Cs, this.column = ks) : (this.line = Cs.line, this.column = Cs.column, this.endLine = ks.line, this.endColumn = ks.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, ts)
         }
         setMessage() {
           this.message = this.plugin ? this.plugin + ": " : "", this.message += this.file ? this.file : "<css input>", "undefined" !== typeof this.line && (this.message += ":" + this.line + ":" + this.column), this.message += ": " + this.reason
         }
-        showSourceCode(qs) {
+        showSourceCode(ts) {
           if (!this.source) return "";
-          let Ps = this.source;
-          null == qs && (qs = ss.isColorSupported), Ms && qs && (Ps = Ms(Ps));
-          let as, Ys, bs = Ps.split(/\r?\n/),
-            gs = Math.max(this.line - 3, 0),
-            vs = Math.min(this.line + 2, bs.length),
-            Fs = String(vs).length;
-          if (qs) {
+          let ks = this.source;
+          null == ts && (ts = ss.isColorSupported), Cs && ts && (ks = Cs(ks));
+          let os, Es, Ps = ks.split(/\r?\n/),
+            Os = Math.max(this.line - 3, 0),
+            zs = Math.min(this.line + 2, Ps.length),
+            hs = String(zs).length;
+          if (ts) {
             let {
-              bold: Ms,
-              gray: qs,
-              red: Ps
+              bold: Cs,
+              gray: ts,
+              red: ks
             } = ss.createColors(!0);
-            as = ss => Ms(Ps(ss)), Ys = ss => qs(ss)
-          } else as = Ys = ss => ss;
-          return bs.slice(gs, vs).map(((ss, Ms) => {
-            let qs = gs + 1 + Ms,
-              Ps = " " + (" " + qs).slice(-Fs) + " | ";
-            if (qs === this.line) {
-              let Ms = Ys(Ps.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
-              return as(">") + Ys(Ps) + ss + "\n " + Ms + as("^")
+            os = ss => Cs(ks(ss)), Es = ss => ts(ss)
+          } else os = Es = ss => ss;
+          return Ps.slice(Os, zs).map(((ss, Cs) => {
+            let ts = Os + 1 + Cs,
+              ks = " " + (" " + ts).slice(-hs) + " | ";
+            if (ts === this.line) {
+              let Cs = Es(ks.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
+              return os(">") + Es(ks) + ss + "\n " + Cs + os("^")
             }
-            return " " + Ys(Ps) + ss
+            return " " + Es(ks) + ss
           })).join("\n")
         }
         toString() {
@@ -1074,17 +1074,17 @@ export const modules = {
           return ss && (ss = "\n\n" + ss + "\n"), this.name + ": " + this.message + ss
         }
       }
-      return GM = qs, qs.default = qs, GM
+      return AC = ts, ts.default = ts, AC
     }
-    var QM, WM, EM, cM, SM, pM, HM, KM, nM, IM, kM, xM, LM, TM, lM, AM, fM, RM, yM, CM, eM, hM, NM, uM, VM, wM, rM, jM, mM, sq, Mq, qq, Pq, aq, Yq, bq, gq, vq, Fq, zq, Xq, dq, oq, Bq, Oq, Jq, iq, Dq, tq, Gq, Zq, Uq, Qq, Wq = {};
+    var nC, vC, lC, VC, GC, aC, FC, BC, bC, cC, KC, RC, LC, gC, UC, yC, WC, iC, rC, ZC, QC, JC, IC, YC, dC, eC, NC, mC, jC, st, Ct, tt, kt, ot, Et, Pt, Ot, zt, ht, pt, xt, Dt, qt, ft, Ht, Tt, Mt, wt, Xt, At, St, ut, nt, vt = {};
 
-    function Eq() {
-      return QM || (QM = 1, Wq.isClean = Symbol("isClean"), Wq.my = Symbol("my")), Wq
+    function lt() {
+      return nC || (nC = 1, vt.isClean = Symbol("isClean"), vt.my = Symbol("my")), vt
     }
 
-    function cq() {
-      if (EM) return WM;
-      EM = 1;
+    function Vt() {
+      if (lC) return vC;
+      lC = 1;
       const ss = {
         after: "\n",
         beforeClose: "\n",
@@ -1099,143 +1099,143 @@ export const modules = {
         indent: "    ",
         semicolon: !1
       };
-      class Ms {
+      class Cs {
         constructor(ss) {
           this.builder = ss
         }
-        atrule(ss, Ms) {
-          let qs = "@" + ss.name,
-            Ps = ss.params ? this.rawValue(ss, "params") : "";
-          if ("undefined" !== typeof ss.raws.afterName ? qs += ss.raws.afterName : Ps && (qs += " "), ss.nodes) this.block(ss, qs + Ps);
+        atrule(ss, Cs) {
+          let ts = "@" + ss.name,
+            ks = ss.params ? this.rawValue(ss, "params") : "";
+          if ("undefined" !== typeof ss.raws.afterName ? ts += ss.raws.afterName : ks && (ts += " "), ss.nodes) this.block(ss, ts + ks);
           else {
-            let as = (ss.raws.between || "") + (Ms ? ";" : "");
-            this.builder(qs + Ps + as, ss)
+            let os = (ss.raws.between || "") + (Cs ? ";" : "");
+            this.builder(ts + ks + os, ss)
           }
         }
-        beforeAfter(ss, Ms) {
-          let qs;
-          qs = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === Ms ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
-          let Ps = ss.parent,
-            as = 0;
-          for (; Ps && "root" !== Ps.type;) as += 1, Ps = Ps.parent;
-          if (qs.includes("\n")) {
-            let Ms = this.raw(ss, null, "indent");
-            if (Ms.length)
-              for (let ss = 0; ss < as; ss++) qs += Ms
+        beforeAfter(ss, Cs) {
+          let ts;
+          ts = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === Cs ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
+          let ks = ss.parent,
+            os = 0;
+          for (; ks && "root" !== ks.type;) os += 1, ks = ks.parent;
+          if (ts.includes("\n")) {
+            let Cs = this.raw(ss, null, "indent");
+            if (Cs.length)
+              for (let ss = 0; ss < os; ss++) ts += Cs
           }
-          return qs
+          return ts
         }
-        block(ss, Ms) {
-          let qs, Ps = this.raw(ss, "between", "beforeOpen");
-          this.builder(Ms + Ps + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), qs = this.raw(ss, "after")) : qs = this.raw(ss, "after", "emptyBody"), qs && this.builder(qs), this.builder("}", ss, "end")
+        block(ss, Cs) {
+          let ts, ks = this.raw(ss, "between", "beforeOpen");
+          this.builder(Cs + ks + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), ts = this.raw(ss, "after")) : ts = this.raw(ss, "after", "emptyBody"), ts && this.builder(ts), this.builder("}", ss, "end")
         }
         body(ss) {
-          let Ms = ss.nodes.length - 1;
-          for (; Ms > 0 && "comment" === ss.nodes[Ms].type;) Ms -= 1;
-          let qs = this.raw(ss, "semicolon");
-          for (let Ps = 0; Ps < ss.nodes.length; Ps++) {
-            let as = ss.nodes[Ps],
-              Ys = this.raw(as, "before");
-            Ys && this.builder(Ys), this.stringify(as, Ms !== Ps || qs)
+          let Cs = ss.nodes.length - 1;
+          for (; Cs > 0 && "comment" === ss.nodes[Cs].type;) Cs -= 1;
+          let ts = this.raw(ss, "semicolon");
+          for (let ks = 0; ks < ss.nodes.length; ks++) {
+            let os = ss.nodes[ks],
+              Es = this.raw(os, "before");
+            Es && this.builder(Es), this.stringify(os, Cs !== ks || ts)
           }
         }
         comment(ss) {
-          let Ms = this.raw(ss, "left", "commentLeft"),
-            qs = this.raw(ss, "right", "commentRight");
-          this.builder("/*" + Ms + ss.text + qs + "*/", ss)
+          let Cs = this.raw(ss, "left", "commentLeft"),
+            ts = this.raw(ss, "right", "commentRight");
+          this.builder("/*" + Cs + ss.text + ts + "*/", ss)
         }
-        decl(ss, Ms) {
-          let qs = this.raw(ss, "between", "colon"),
-            Ps = ss.prop + qs + this.rawValue(ss, "value");
-          ss.important && (Ps += ss.raws.important || " !important"), Ms && (Ps += ";"), this.builder(Ps, ss)
+        decl(ss, Cs) {
+          let ts = this.raw(ss, "between", "colon"),
+            ks = ss.prop + ts + this.rawValue(ss, "value");
+          ss.important && (ks += ss.raws.important || " !important"), Cs && (ks += ";"), this.builder(ks, ss)
         }
         document(ss) {
           this.body(ss)
         }
-        raw(Ms, qs, Ps) {
-          let as;
-          if (Ps || (Ps = qs), qs && (as = Ms.raws[qs], "undefined" !== typeof as)) return as;
-          let Ys = Ms.parent;
-          if ("before" === Ps) {
-            if (!Ys || "root" === Ys.type && Ys.first === Ms) return "";
-            if (Ys && "document" === Ys.type) return ""
+        raw(Cs, ts, ks) {
+          let os;
+          if (ks || (ks = ts), ts && (os = Cs.raws[ts], "undefined" !== typeof os)) return os;
+          let Es = Cs.parent;
+          if ("before" === ks) {
+            if (!Es || "root" === Es.type && Es.first === Cs) return "";
+            if (Es && "document" === Es.type) return ""
           }
-          if (!Ys) return ss[Ps];
-          let bs = Ms.root();
-          if (bs.rawCache || (bs.rawCache = {}), "undefined" !== typeof bs.rawCache[Ps]) return bs.rawCache[Ps];
-          if ("before" === Ps || "after" === Ps) return this.beforeAfter(Ms, Ps);
+          if (!Es) return ss[ks];
+          let Ps = Cs.root();
+          if (Ps.rawCache || (Ps.rawCache = {}), "undefined" !== typeof Ps.rawCache[ks]) return Ps.rawCache[ks];
+          if ("before" === ks || "after" === ks) return this.beforeAfter(Cs, ks);
           {
-            let ss = "raw" + ((gs = Ps)[0].toUpperCase() + gs.slice(1));
-            this[ss] ? as = this[ss](bs, Ms) : bs.walk((ss => {
-              if (as = ss.raws[qs], "undefined" !== typeof as) return !1
+            let ss = "raw" + ((Os = ks)[0].toUpperCase() + Os.slice(1));
+            this[ss] ? os = this[ss](Ps, Cs) : Ps.walk((ss => {
+              if (os = ss.raws[ts], "undefined" !== typeof os) return !1
             }))
           }
-          var gs;
-          return "undefined" === typeof as && (as = ss[Ps]), bs.rawCache[Ps] = as, as
+          var Os;
+          return "undefined" === typeof os && (os = ss[ks]), Ps.rawCache[ks] = os, os
         }
         rawBeforeClose(ss) {
-          let Ms;
+          let Cs;
           return ss.walk((ss => {
-            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return Ms = ss.raws.after, Ms.includes("\n") && (Ms = Ms.replace(/[^\n]+$/, "")), !1
-          })), Ms && (Ms = Ms.replace(/\S/g, "")), Ms
+            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return Cs = ss.raws.after, Cs.includes("\n") && (Cs = Cs.replace(/[^\n]+$/, "")), !1
+          })), Cs && (Cs = Cs.replace(/\S/g, "")), Cs
         }
-        rawBeforeComment(ss, Ms) {
-          let qs;
+        rawBeforeComment(ss, Cs) {
+          let ts;
           return ss.walkComments((ss => {
-            if ("undefined" !== typeof ss.raws.before) return qs = ss.raws.before, qs.includes("\n") && (qs = qs.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof qs ? qs = this.raw(Ms, null, "beforeDecl") : qs && (qs = qs.replace(/\S/g, "")), qs
+            if ("undefined" !== typeof ss.raws.before) return ts = ss.raws.before, ts.includes("\n") && (ts = ts.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof ts ? ts = this.raw(Cs, null, "beforeDecl") : ts && (ts = ts.replace(/\S/g, "")), ts
         }
-        rawBeforeDecl(ss, Ms) {
-          let qs;
+        rawBeforeDecl(ss, Cs) {
+          let ts;
           return ss.walkDecls((ss => {
-            if ("undefined" !== typeof ss.raws.before) return qs = ss.raws.before, qs.includes("\n") && (qs = qs.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof qs ? qs = this.raw(Ms, null, "beforeRule") : qs && (qs = qs.replace(/\S/g, "")), qs
+            if ("undefined" !== typeof ss.raws.before) return ts = ss.raws.before, ts.includes("\n") && (ts = ts.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof ts ? ts = this.raw(Cs, null, "beforeRule") : ts && (ts = ts.replace(/\S/g, "")), ts
         }
         rawBeforeOpen(ss) {
-          let Ms;
+          let Cs;
           return ss.walk((ss => {
-            if ("decl" !== ss.type && (Ms = ss.raws.between, "undefined" !== typeof Ms)) return !1
-          })), Ms
+            if ("decl" !== ss.type && (Cs = ss.raws.between, "undefined" !== typeof Cs)) return !1
+          })), Cs
         }
         rawBeforeRule(ss) {
-          let Ms;
-          return ss.walk((qs => {
-            if (qs.nodes && (qs.parent !== ss || ss.first !== qs) && "undefined" !== typeof qs.raws.before) return Ms = qs.raws.before, Ms.includes("\n") && (Ms = Ms.replace(/[^\n]+$/, "")), !1
-          })), Ms && (Ms = Ms.replace(/\S/g, "")), Ms
+          let Cs;
+          return ss.walk((ts => {
+            if (ts.nodes && (ts.parent !== ss || ss.first !== ts) && "undefined" !== typeof ts.raws.before) return Cs = ts.raws.before, Cs.includes("\n") && (Cs = Cs.replace(/[^\n]+$/, "")), !1
+          })), Cs && (Cs = Cs.replace(/\S/g, "")), Cs
         }
         rawColon(ss) {
-          let Ms;
+          let Cs;
           return ss.walkDecls((ss => {
-            if ("undefined" !== typeof ss.raws.between) return Ms = ss.raws.between.replace(/[^\s:]/g, ""), !1
-          })), Ms
+            if ("undefined" !== typeof ss.raws.between) return Cs = ss.raws.between.replace(/[^\s:]/g, ""), !1
+          })), Cs
         }
         rawEmptyBody(ss) {
-          let Ms;
+          let Cs;
           return ss.walk((ss => {
-            if (ss.nodes && 0 === ss.nodes.length && (Ms = ss.raws.after, "undefined" !== typeof Ms)) return !1
-          })), Ms
+            if (ss.nodes && 0 === ss.nodes.length && (Cs = ss.raws.after, "undefined" !== typeof Cs)) return !1
+          })), Cs
         }
         rawIndent(ss) {
           if (ss.raws.indent) return ss.raws.indent;
-          let Ms;
-          return ss.walk((qs => {
-            let Ps = qs.parent;
-            if (Ps && Ps !== ss && Ps.parent && Ps.parent === ss && "undefined" !== typeof qs.raws.before) {
-              let ss = qs.raws.before.split("\n");
-              return Ms = ss[ss.length - 1], Ms = Ms.replace(/\S/g, ""), !1
+          let Cs;
+          return ss.walk((ts => {
+            let ks = ts.parent;
+            if (ks && ks !== ss && ks.parent && ks.parent === ss && "undefined" !== typeof ts.raws.before) {
+              let ss = ts.raws.before.split("\n");
+              return Cs = ss[ss.length - 1], Cs = Cs.replace(/\S/g, ""), !1
             }
-          })), Ms
+          })), Cs
         }
         rawSemicolon(ss) {
-          let Ms;
+          let Cs;
           return ss.walk((ss => {
-            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (Ms = ss.raws.semicolon, "undefined" !== typeof Ms)) return !1
-          })), Ms
+            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (Cs = ss.raws.semicolon, "undefined" !== typeof Cs)) return !1
+          })), Cs
         }
-        rawValue(ss, Ms) {
-          let qs = ss[Ms],
-            Ps = ss.raws[Ms];
-          return Ps && Ps.value === qs ? Ps.raw : qs
+        rawValue(ss, Cs) {
+          let ts = ss[Cs],
+            ks = ss.raws[Cs];
+          return ks && ks.value === ts ? ks.raw : ts
         }
         root(ss) {
           this.body(ss), ss.raws.after && this.builder(ss.raws.after)
@@ -1243,58 +1243,58 @@ export const modules = {
         rule(ss) {
           this.block(ss, this.rawValue(ss, "selector")), ss.raws.ownSemicolon && this.builder(ss.raws.ownSemicolon, ss, "end")
         }
-        stringify(ss, Ms) {
+        stringify(ss, Cs) {
           if (!this[ss.type]) throw new Error("Unknown AST node type " + ss.type + ". Maybe you need to change PostCSS stringifier.");
-          this[ss.type](ss, Ms)
+          this[ss.type](ss, Cs)
         }
       }
-      return WM = Ms, Ms.default = Ms, WM
+      return vC = Cs, Cs.default = Cs, vC
     }
 
-    function Sq() {
-      if (SM) return cM;
-      SM = 1;
-      let ss = cq();
+    function Gt() {
+      if (GC) return VC;
+      GC = 1;
+      let ss = Vt();
 
-      function Ms(Ms, qs) {
-        new ss(qs).stringify(Ms)
+      function Cs(Cs, ts) {
+        new ss(ts).stringify(Cs)
       }
-      return cM = Ms, Ms.default = Ms, cM
+      return VC = Cs, Cs.default = Cs, VC
     }
 
-    function pq() {
-      if (HM) return pM;
-      HM = 1;
+    function Ft() {
+      if (FC) return aC;
+      FC = 1;
       let {
         isClean: ss,
-        my: Ms
-      } = Eq(), qs = UM(), Ps = cq(), as = Sq();
+        my: Cs
+      } = lt(), ts = uC(), ks = Vt(), os = Gt();
 
-      function Ys(ss, Ms) {
-        let qs = new ss.constructor;
-        for (let Ps in ss) {
-          if (!Object.prototype.hasOwnProperty.call(ss, Ps)) continue;
-          if ("proxyCache" === Ps) continue;
-          let as = ss[Ps],
-            bs = typeof as;
-          "parent" === Ps && "object" === bs ? Ms && (qs[Ps] = Ms) : "source" === Ps ? qs[Ps] = as : Array.isArray(as) ? qs[Ps] = as.map((ss => Ys(ss, qs))) : ("object" === bs && null !== as && (as = Ys(as)), qs[Ps] = as)
+      function Es(ss, Cs) {
+        let ts = new ss.constructor;
+        for (let ks in ss) {
+          if (!Object.prototype.hasOwnProperty.call(ss, ks)) continue;
+          if ("proxyCache" === ks) continue;
+          let os = ss[ks],
+            Ps = typeof os;
+          "parent" === ks && "object" === Ps ? Cs && (ts[ks] = Cs) : "source" === ks ? ts[ks] = os : Array.isArray(os) ? ts[ks] = os.map((ss => Es(ss, ts))) : ("object" === Ps && null !== os && (os = Es(os)), ts[ks] = os)
         }
-        return qs
+        return ts
       }
-      class bs {
+      class Ps {
         constructor() {
-          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.raws = {}, this[ss] = !1, this[Ms] = !0;
-          for (let ss in qs)
+          let ts = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          this.raws = {}, this[ss] = !1, this[Cs] = !0;
+          for (let ss in ts)
             if ("nodes" === ss) {
               this.nodes = [];
-              for (let Ms of qs[ss]) "function" === typeof Ms.clone ? this.append(Ms.clone()) : this.append(Ms)
-            } else this[ss] = qs[ss]
+              for (let Cs of ts[ss]) "function" === typeof Cs.clone ? this.append(Cs.clone()) : this.append(Cs)
+            } else this[ss] = ts[ss]
         }
         addToError(ss) {
           if (ss.postcssNode = this, ss.stack && this.source && /\n\s{4}at /.test(ss.stack)) {
-            let Ms = this.source;
-            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${Ms.input.from}:${Ms.start.line}:${Ms.start.column}$&`)
+            let Cs = this.source;
+            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${Cs.input.from}:${Cs.start.line}:${Cs.start.column}$&`)
           }
           return ss
         }
@@ -1303,7 +1303,7 @@ export const modules = {
         }
         assign() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          for (let Ms in ss) this[Ms] = ss[Ms];
+          for (let Cs in ss) this[Cs] = ss[Cs];
           return this
         }
         before(ss) {
@@ -1314,48 +1314,48 @@ export const modules = {
         }
         clone() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            Ms = Ys(this);
-          for (let qs in ss) Ms[qs] = ss[qs];
-          return Ms
+            Cs = Es(this);
+          for (let ts in ss) Cs[ts] = ss[ts];
+          return Cs
         }
         cloneAfter() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            Ms = this.clone(ss);
-          return this.parent.insertAfter(this, Ms), Ms
+            Cs = this.clone(ss);
+          return this.parent.insertAfter(this, Cs), Cs
         }
         cloneBefore() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            Ms = this.clone(ss);
-          return this.parent.insertBefore(this, Ms), Ms
+            Cs = this.clone(ss);
+          return this.parent.insertBefore(this, Cs), Cs
         }
         error(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (this.source) {
             let {
-              end: qs,
-              start: Ps
-            } = this.rangeBy(Ms);
+              end: ts,
+              start: ks
+            } = this.rangeBy(Cs);
             return this.source.input.error(ss, {
-              column: Ps.column,
-              line: Ps.line
+              column: ks.column,
+              line: ks.line
             }, {
-              column: qs.column,
-              line: qs.line
-            }, Ms)
+              column: ts.column,
+              line: ts.line
+            }, Cs)
           }
-          return new qs(ss)
+          return new ts(ss)
         }
         getProxyProcessor() {
           return {
-            get: (ss, Ms) => "proxyOf" === Ms ? ss : "root" === Ms ? () => ss.root().toProxy() : ss[Ms],
-            set: (ss, Ms, qs) => (ss[Ms] === qs || (ss[Ms] = qs, "prop" !== Ms && "value" !== Ms && "name" !== Ms && "params" !== Ms && "important" !== Ms && "text" !== Ms || ss.markDirty()), !0)
+            get: (ss, Cs) => "proxyOf" === Cs ? ss : "root" === Cs ? () => ss.root().toProxy() : ss[Cs],
+            set: (ss, Cs, ts) => (ss[Cs] === ts || (ss[Cs] = ts, "prop" !== Cs && "value" !== Cs && "name" !== Cs && "params" !== Cs && "important" !== Cs && "text" !== Cs || ss.markDirty()), !0)
           }
         }
         markDirty() {
           if (this[ss]) {
             this[ss] = !1;
-            let Ms = this;
-            for (; Ms = Ms.parent;) Ms[ss] = !1
+            let Cs = this;
+            for (; Cs = Cs.parent;) Cs[ss] = !1
           }
         }
         next() {
@@ -1363,22 +1363,22 @@ export const modules = {
           let ss = this.parent.index(this);
           return this.parent.nodes[ss + 1]
         }
-        positionBy(ss, Ms) {
-          let qs = this.source.start;
-          if (ss.index) qs = this.positionInside(ss.index, Ms);
+        positionBy(ss, Cs) {
+          let ts = this.source.start;
+          if (ss.index) ts = this.positionInside(ss.index, Cs);
           else if (ss.word) {
-            let Ps = (Ms = this.toString()).indexOf(ss.word); - 1 !== Ps && (qs = this.positionInside(Ps, Ms))
+            let ks = (Cs = this.toString()).indexOf(ss.word); - 1 !== ks && (ts = this.positionInside(ks, Cs))
           }
-          return qs
+          return ts
         }
-        positionInside(ss, Ms) {
-          let qs = Ms || this.toString(),
-            Ps = this.source.start.column,
-            as = this.source.start.line;
-          for (let Ys = 0; Ys < ss; Ys++) "\n" === qs[Ys] ? (Ps = 1, as += 1) : Ps += 1;
+        positionInside(ss, Cs) {
+          let ts = Cs || this.toString(),
+            ks = this.source.start.column,
+            os = this.source.start.line;
+          for (let Es = 0; Es < ss; Es++) "\n" === ts[Es] ? (ks = 1, os += 1) : ks += 1;
           return {
-            column: Ps,
-            line: as
+            column: ks,
+            line: os
           }
         }
         prev() {
@@ -1387,48 +1387,48 @@ export const modules = {
           return this.parent.nodes[ss - 1]
         }
         rangeBy(ss) {
-          let Ms = {
+          let Cs = {
               column: this.source.start.column,
               line: this.source.start.line
             },
-            qs = this.source.end ? {
+            ts = this.source.end ? {
               column: this.source.end.column + 1,
               line: this.source.end.line
             } : {
-              column: Ms.column + 1,
-              line: Ms.line
+              column: Cs.column + 1,
+              line: Cs.line
             };
           if (ss.word) {
-            let Ps = this.toString(),
-              as = Ps.indexOf(ss.word); - 1 !== as && (Ms = this.positionInside(as, Ps), qs = this.positionInside(as + ss.word.length, Ps))
-          } else ss.start ? Ms = {
+            let ks = this.toString(),
+              os = ks.indexOf(ss.word); - 1 !== os && (Cs = this.positionInside(os, ks), ts = this.positionInside(os + ss.word.length, ks))
+          } else ss.start ? Cs = {
             column: ss.start.column,
             line: ss.start.line
-          } : ss.index && (Ms = this.positionInside(ss.index)), ss.end ? qs = {
+          } : ss.index && (Cs = this.positionInside(ss.index)), ss.end ? ts = {
             column: ss.end.column,
             line: ss.end.line
-          } : "number" === typeof ss.endIndex ? qs = this.positionInside(ss.endIndex) : ss.index && (qs = this.positionInside(ss.index + 1));
-          return (qs.line < Ms.line || qs.line === Ms.line && qs.column <= Ms.column) && (qs = {
-            column: Ms.column + 1,
-            line: Ms.line
+          } : "number" === typeof ss.endIndex ? ts = this.positionInside(ss.endIndex) : ss.index && (ts = this.positionInside(ss.index + 1));
+          return (ts.line < Cs.line || ts.line === Cs.line && ts.column <= Cs.column) && (ts = {
+            column: Cs.column + 1,
+            line: Cs.line
           }), {
-            end: qs,
-            start: Ms
+            end: ts,
+            start: Cs
           }
         }
-        raw(ss, Ms) {
-          return (new Ps).raw(this, ss, Ms)
+        raw(ss, Cs) {
+          return (new ks).raw(this, ss, Cs)
         }
         remove() {
           return this.parent && this.parent.removeChild(this), this.parent = void 0, this
         }
         replaceWith() {
           if (this.parent) {
-            let Ps = this,
-              as = !1;
-            for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-            for (let ss of Ms) ss === this ? as = !0 : as ? (this.parent.insertAfter(Ps, ss), Ps = ss) : this.parent.insertBefore(Ps, ss);
-            as || this.remove()
+            let ks = this,
+              os = !1;
+            for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+            for (let ss of Cs) ss === this ? os = !0 : os ? (this.parent.insertAfter(ks, ss), ks = ss) : this.parent.insertBefore(ks, ss);
+            os || this.remove()
           }
           return this
         }
@@ -1437,58 +1437,58 @@ export const modules = {
           for (; ss.parent && "document" !== ss.parent.type;) ss = ss.parent;
           return ss
         }
-        toJSON(ss, Ms) {
-          let qs = {},
-            Ps = null == Ms;
-          Ms = Ms || new Map;
-          let as = 0;
-          for (let Ys in this) {
-            if (!Object.prototype.hasOwnProperty.call(this, Ys)) continue;
-            if ("parent" === Ys || "proxyCache" === Ys) continue;
-            let ss = this[Ys];
-            if (Array.isArray(ss)) qs[Ys] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, Ms) : ss));
-            else if ("object" === typeof ss && ss.toJSON) qs[Ys] = ss.toJSON(null, Ms);
-            else if ("source" === Ys) {
-              let Ps = Ms.get(ss.input);
-              null == Ps && (Ps = as, Ms.set(ss.input, as), as++), qs[Ys] = {
+        toJSON(ss, Cs) {
+          let ts = {},
+            ks = null == Cs;
+          Cs = Cs || new Map;
+          let os = 0;
+          for (let Es in this) {
+            if (!Object.prototype.hasOwnProperty.call(this, Es)) continue;
+            if ("parent" === Es || "proxyCache" === Es) continue;
+            let ss = this[Es];
+            if (Array.isArray(ss)) ts[Es] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, Cs) : ss));
+            else if ("object" === typeof ss && ss.toJSON) ts[Es] = ss.toJSON(null, Cs);
+            else if ("source" === Es) {
+              let ks = Cs.get(ss.input);
+              null == ks && (ks = os, Cs.set(ss.input, os), os++), ts[Es] = {
                 end: ss.end,
-                inputId: Ps,
+                inputId: ks,
                 start: ss.start
               }
-            } else qs[Ys] = ss
+            } else ts[Es] = ss
           }
-          return Ps && (qs.inputs = [...Ms.keys()].map((ss => ss.toJSON()))), qs
+          return ks && (ts.inputs = [...Cs.keys()].map((ss => ss.toJSON()))), ts
         }
         toProxy() {
           return this.proxyCache || (this.proxyCache = new Proxy(this, this.getProxyProcessor())), this.proxyCache
         }
         toString() {
-          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : as;
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : os;
           ss.stringify && (ss = ss.stringify);
-          let Ms = "";
+          let Cs = "";
           return ss(this, (ss => {
-            Ms += ss
-          })), Ms
+            Cs += ss
+          })), Cs
         }
-        warn(ss, Ms, qs) {
-          let Ps = {
+        warn(ss, Cs, ts) {
+          let ks = {
             node: this
           };
-          for (let as in qs) Ps[as] = qs[as];
-          return ss.warn(Ms, Ps)
+          for (let os in ts) ks[os] = ts[os];
+          return ss.warn(Cs, ks)
         }
         get proxyOf() {
           return this
         }
       }
-      return pM = bs, bs.default = bs, pM
+      return aC = Ps, Ps.default = Ps, aC
     }
 
-    function Hq() {
-      if (nM) return KM;
-      nM = 1;
-      let ss = pq();
-      class Ms extends ss {
+    function Bt() {
+      if (bC) return BC;
+      bC = 1;
+      let ss = Ft();
+      class Cs extends ss {
         constructor(ss) {
           ss && "undefined" !== typeof ss.value && "string" !== typeof ss.value && (ss = {
             ...ss,
@@ -1499,61 +1499,61 @@ export const modules = {
           return this.prop.startsWith("--") || "$" === this.prop[0]
         }
       }
-      return KM = Ms, Ms.default = Ms, KM
+      return BC = Cs, Cs.default = Cs, BC
     }
 
-    function Kq() {
-      if (kM) return IM;
-      kM = 1;
-      return IM = {
+    function bt() {
+      if (KC) return cC;
+      KC = 1;
+      return cC = {
         nanoid: function() {
           let ss = "",
-            Ms = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
-          for (; Ms--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
+            Cs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
+          for (; Cs--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
           return ss
         },
         customAlphabet: function(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
           return function() {
-            let qs = "",
-              Ps = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ms;
-            for (; Ps--;) qs += ss[Math.random() * ss.length | 0];
-            return qs
+            let ts = "",
+              ks = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cs;
+            for (; ks--;) ts += ss[Math.random() * ss.length | 0];
+            return ts
           }
         }
-      }, IM
+      }, cC
     }
 
-    function nq() {
-      if (LM) return xM;
-      LM = 1;
+    function ct() {
+      if (LC) return RC;
+      LC = 1;
       let {
         SourceMapConsumer: ss,
-        SourceMapGenerator: Ms
-      } = tM, {
-        existsSync: qs,
-        readFileSync: Ps
-      } = tM, {
-        dirname: as,
-        join: Ys
-      } = tM;
-      class bs {
-        constructor(ss, Ms) {
-          if (!1 === Ms.map) return;
+        SourceMapGenerator: Cs
+      } = XC, {
+        existsSync: ts,
+        readFileSync: ks
+      } = XC, {
+        dirname: os,
+        join: Es
+      } = XC;
+      class Ps {
+        constructor(ss, Cs) {
+          if (!1 === Cs.map) return;
           this.loadAnnotation(ss), this.inline = this.startWith(this.annotation, "data:");
-          let qs = Ms.map ? Ms.map.prev : void 0,
-            Ps = this.loadMap(Ms.from, qs);
-          !this.mapFile && Ms.from && (this.mapFile = Ms.from), this.mapFile && (this.root = as(this.mapFile)), Ps && (this.text = Ps)
+          let ts = Cs.map ? Cs.map.prev : void 0,
+            ks = this.loadMap(Cs.from, ts);
+          !this.mapFile && Cs.from && (this.mapFile = Cs.from), this.mapFile && (this.root = os(this.mapFile)), ks && (this.text = ks)
         }
         consumer() {
           return this.consumerCache || (this.consumerCache = new ss(this.text)), this.consumerCache
         }
         decodeInline(ss) {
           if (/^data:application\/json;charset=utf-?8,/.test(ss) || /^data:application\/json,/.test(ss)) return decodeURIComponent(ss.substr(RegExp.lastMatch.length));
-          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return Ms = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(Ms, "base64").toString() : window.atob(Ms);
-          var Ms;
-          let qs = ss.match(/data:application\/json;([^,]+),/)[1];
-          throw new Error("Unsupported source map encoding " + qs)
+          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return Cs = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(Cs, "base64").toString() : window.atob(Cs);
+          var Cs;
+          let ts = ss.match(/data:application\/json;([^,]+),/)[1];
+          throw new Error("Unsupported source map encoding " + ts)
         }
         getAnnotationURL(ss) {
           return ss.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
@@ -1562,179 +1562,179 @@ export const modules = {
           return "object" === typeof ss && ("string" === typeof ss.mappings || "string" === typeof ss._mappings || Array.isArray(ss.sections))
         }
         loadAnnotation(ss) {
-          let Ms = ss.match(/\/\*\s*# sourceMappingURL=/gm);
-          if (!Ms) return;
-          let qs = ss.lastIndexOf(Ms.pop()),
-            Ps = ss.indexOf("*/", qs);
-          qs > -1 && Ps > -1 && (this.annotation = this.getAnnotationURL(ss.substring(qs, Ps)))
+          let Cs = ss.match(/\/\*\s*# sourceMappingURL=/gm);
+          if (!Cs) return;
+          let ts = ss.lastIndexOf(Cs.pop()),
+            ks = ss.indexOf("*/", ts);
+          ts > -1 && ks > -1 && (this.annotation = this.getAnnotationURL(ss.substring(ts, ks)))
         }
         loadFile(ss) {
-          if (this.root = as(ss), qs(ss)) return this.mapFile = ss, Ps(ss, "utf-8").toString().trim()
+          if (this.root = os(ss), ts(ss)) return this.mapFile = ss, ks(ss, "utf-8").toString().trim()
         }
-        loadMap(qs, Ps) {
-          if (!1 === Ps) return !1;
-          if (Ps) {
-            if ("string" === typeof Ps) return Ps;
-            if ("function" !== typeof Ps) {
-              if (Ps instanceof ss) return Ms.fromSourceMap(Ps).toString();
-              if (Ps instanceof Ms) return Ps.toString();
-              if (this.isMap(Ps)) return JSON.stringify(Ps);
-              throw new Error("Unsupported previous source map format: " + Ps.toString())
+        loadMap(ts, ks) {
+          if (!1 === ks) return !1;
+          if (ks) {
+            if ("string" === typeof ks) return ks;
+            if ("function" !== typeof ks) {
+              if (ks instanceof ss) return Cs.fromSourceMap(ks).toString();
+              if (ks instanceof Cs) return ks.toString();
+              if (this.isMap(ks)) return JSON.stringify(ks);
+              throw new Error("Unsupported previous source map format: " + ks.toString())
             } {
-              let ss = Ps(qs);
+              let ss = ks(ts);
               if (ss) {
-                let Ms = this.loadFile(ss);
-                if (!Ms) throw new Error("Unable to load previous source map: " + ss.toString());
-                return Ms
+                let Cs = this.loadFile(ss);
+                if (!Cs) throw new Error("Unable to load previous source map: " + ss.toString());
+                return Cs
               }
             }
           } else {
             if (this.inline) return this.decodeInline(this.annotation);
             if (this.annotation) {
               let ss = this.annotation;
-              return qs && (ss = Ys(as(qs), ss)), this.loadFile(ss)
+              return ts && (ss = Es(os(ts), ss)), this.loadFile(ss)
             }
           }
         }
-        startWith(ss, Ms) {
-          return !!ss && ss.substr(0, Ms.length) === Ms
+        startWith(ss, Cs) {
+          return !!ss && ss.substr(0, Cs.length) === Cs
         }
         withContent() {
           return !!(this.consumer().sourcesContent && this.consumer().sourcesContent.length > 0)
         }
       }
-      return xM = bs, bs.default = bs, xM
+      return RC = Ps, Ps.default = Ps, RC
     }
 
-    function Iq() {
-      if (lM) return TM;
-      lM = 1;
+    function Kt() {
+      if (UC) return gC;
+      UC = 1;
       let {
         SourceMapConsumer: ss,
-        SourceMapGenerator: Ms
-      } = tM, {
-        fileURLToPath: qs,
-        pathToFileURL: Ps
-      } = tM, {
-        isAbsolute: as,
-        resolve: Ys
-      } = tM, {
-        nanoid: bs
-      } = Kq(), gs = tM, vs = UM(), Fs = nq(), zs = Symbol("fromOffsetCache"), Xs = Boolean(ss && Ms), ds = Boolean(Ys && as);
-      class os {
+        SourceMapGenerator: Cs
+      } = XC, {
+        fileURLToPath: ts,
+        pathToFileURL: ks
+      } = XC, {
+        isAbsolute: os,
+        resolve: Es
+      } = XC, {
+        nanoid: Ps
+      } = bt(), Os = XC, zs = uC(), hs = ct(), ps = Symbol("fromOffsetCache"), xs = Boolean(ss && Cs), Ds = Boolean(Es && os);
+      class qs {
         constructor(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (null === ss || "undefined" === typeof ss || "object" === typeof ss && !ss.toString) throw new Error(`PostCSS received ${ss} instead of CSS string`);
-          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, Ms.from && (!ds || /^\w+:\/\//.test(Ms.from) || as(Ms.from) ? this.file = Ms.from : this.file = Ys(Ms.from)), ds && Xs) {
-            let ss = new Fs(this.css, Ms);
+          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, Cs.from && (!Ds || /^\w+:\/\//.test(Cs.from) || os(Cs.from) ? this.file = Cs.from : this.file = Es(Cs.from)), Ds && xs) {
+            let ss = new hs(this.css, Cs);
             if (ss.text) {
               this.map = ss;
-              let Ms = ss.consumer().file;
-              !this.file && Ms && (this.file = this.mapResolve(Ms))
+              let Cs = ss.consumer().file;
+              !this.file && Cs && (this.file = this.mapResolve(Cs))
             }
           }
-          this.file || (this.id = "<input css " + bs(6) + ">"), this.map && (this.map.file = this.from)
+          this.file || (this.id = "<input css " + Ps(6) + ">"), this.map && (this.map.file = this.from)
         }
-        error(ss, Ms, qs) {
-          let as, Ys, bs, gs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-          if (Ms && "object" === typeof Ms) {
-            let ss = Ms,
-              Ps = qs;
+        error(ss, Cs, ts) {
+          let os, Es, Ps, Os = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+          if (Cs && "object" === typeof Cs) {
+            let ss = Cs,
+              ks = ts;
             if ("number" === typeof ss.offset) {
-              let Ps = this.fromOffset(ss.offset);
-              Ms = Ps.line, qs = Ps.col
-            } else Ms = ss.line, qs = ss.column;
-            if ("number" === typeof Ps.offset) {
-              let ss = this.fromOffset(Ps.offset);
-              Ys = ss.line, bs = ss.col
-            } else Ys = Ps.line, bs = Ps.column
-          } else if (!qs) {
-            let ss = this.fromOffset(Ms);
-            Ms = ss.line, qs = ss.col
+              let ks = this.fromOffset(ss.offset);
+              Cs = ks.line, ts = ks.col
+            } else Cs = ss.line, ts = ss.column;
+            if ("number" === typeof ks.offset) {
+              let ss = this.fromOffset(ks.offset);
+              Es = ss.line, Ps = ss.col
+            } else Es = ks.line, Ps = ks.column
+          } else if (!ts) {
+            let ss = this.fromOffset(Cs);
+            Cs = ss.line, ts = ss.col
           }
-          let Fs = this.origin(Ms, qs, Ys, bs);
-          return as = Fs ? new vs(ss, void 0 === Fs.endLine ? Fs.line : {
-            column: Fs.column,
-            line: Fs.line
-          }, void 0 === Fs.endLine ? Fs.column : {
-            column: Fs.endColumn,
-            line: Fs.endLine
-          }, Fs.source, Fs.file, gs.plugin) : new vs(ss, void 0 === Ys ? Ms : {
-            column: qs,
-            line: Ms
-          }, void 0 === Ys ? qs : {
-            column: bs,
-            line: Ys
-          }, this.css, this.file, gs.plugin), as.input = {
-            column: qs,
-            endColumn: bs,
-            endLine: Ys,
-            line: Ms,
+          let hs = this.origin(Cs, ts, Es, Ps);
+          return os = hs ? new zs(ss, void 0 === hs.endLine ? hs.line : {
+            column: hs.column,
+            line: hs.line
+          }, void 0 === hs.endLine ? hs.column : {
+            column: hs.endColumn,
+            line: hs.endLine
+          }, hs.source, hs.file, Os.plugin) : new zs(ss, void 0 === Es ? Cs : {
+            column: ts,
+            line: Cs
+          }, void 0 === Es ? ts : {
+            column: Ps,
+            line: Es
+          }, this.css, this.file, Os.plugin), os.input = {
+            column: ts,
+            endColumn: Ps,
+            endLine: Es,
+            line: Cs,
             source: this.css
-          }, this.file && (Ps && (as.input.url = Ps(this.file).toString()), as.input.file = this.file), as
+          }, this.file && (ks && (os.input.url = ks(this.file).toString()), os.input.file = this.file), os
         }
         fromOffset(ss) {
-          let Ms, qs;
-          if (this[zs]) qs = this[zs];
+          let Cs, ts;
+          if (this[ps]) ts = this[ps];
           else {
             let ss = this.css.split("\n");
-            qs = new Array(ss.length);
-            let Ms = 0;
-            for (let Ps = 0, as = ss.length; Ps < as; Ps++) qs[Ps] = Ms, Ms += ss[Ps].length + 1;
-            this[zs] = qs
+            ts = new Array(ss.length);
+            let Cs = 0;
+            for (let ks = 0, os = ss.length; ks < os; ks++) ts[ks] = Cs, Cs += ss[ks].length + 1;
+            this[ps] = ts
           }
-          Ms = qs[qs.length - 1];
-          let Ps = 0;
-          if (ss >= Ms) Ps = qs.length - 1;
+          Cs = ts[ts.length - 1];
+          let ks = 0;
+          if (ss >= Cs) ks = ts.length - 1;
           else {
-            let Ms, as = qs.length - 2;
-            for (; Ps < as;)
-              if (Ms = Ps + (as - Ps >> 1), ss < qs[Ms]) as = Ms - 1;
+            let Cs, os = ts.length - 2;
+            for (; ks < os;)
+              if (Cs = ks + (os - ks >> 1), ss < ts[Cs]) os = Cs - 1;
               else {
-                if (!(ss >= qs[Ms + 1])) {
-                  Ps = Ms;
+                if (!(ss >= ts[Cs + 1])) {
+                  ks = Cs;
                   break
                 }
-                Ps = Ms + 1
+                ks = Cs + 1
               }
           }
           return {
-            col: ss - qs[Ps] + 1,
-            line: Ps + 1
+            col: ss - ts[ks] + 1,
+            line: ks + 1
           }
         }
         mapResolve(ss) {
-          return /^\w+:\/\//.test(ss) ? ss : Ys(this.map.consumer().sourceRoot || this.map.root || ".", ss)
+          return /^\w+:\/\//.test(ss) ? ss : Es(this.map.consumer().sourceRoot || this.map.root || ".", ss)
         }
-        origin(ss, Ms, Ys, bs) {
+        origin(ss, Cs, Es, Ps) {
           if (!this.map) return !1;
-          let gs, vs, Fs = this.map.consumer(),
-            zs = Fs.originalPositionFor({
-              column: Ms,
+          let Os, zs, hs = this.map.consumer(),
+            ps = hs.originalPositionFor({
+              column: Cs,
               line: ss
             });
-          if (!zs.source) return !1;
-          "number" === typeof Ys && (gs = Fs.originalPositionFor({
-            column: bs,
-            line: Ys
-          })), vs = as(zs.source) ? Ps(zs.source) : new URL(zs.source, this.map.consumer().sourceRoot || Ps(this.map.mapFile));
-          let Xs = {
-            column: zs.column,
-            endColumn: gs && gs.column,
-            endLine: gs && gs.line,
-            line: zs.line,
-            url: vs.toString()
+          if (!ps.source) return !1;
+          "number" === typeof Es && (Os = hs.originalPositionFor({
+            column: Ps,
+            line: Es
+          })), zs = os(ps.source) ? ks(ps.source) : new URL(ps.source, this.map.consumer().sourceRoot || ks(this.map.mapFile));
+          let xs = {
+            column: ps.column,
+            endColumn: Os && Os.column,
+            endLine: Os && Os.line,
+            line: ps.line,
+            url: zs.toString()
           };
-          if ("file:" === vs.protocol) {
-            if (!qs) throw new Error("file: protocol is not available in this PostCSS build");
-            Xs.file = qs(vs)
+          if ("file:" === zs.protocol) {
+            if (!ts) throw new Error("file: protocol is not available in this PostCSS build");
+            xs.file = ts(zs)
           }
-          let ds = Fs.sourceContentFor(zs.source);
-          return ds && (Xs.source = ds), Xs
+          let Ds = hs.sourceContentFor(ps.source);
+          return Ds && (xs.source = Ds), xs
         }
         toJSON() {
           let ss = {};
-          for (let Ms of ["hasBOM", "css", "file", "id"]) null != this[Ms] && (ss[Ms] = this[Ms]);
+          for (let Cs of ["hasBOM", "css", "file", "id"]) null != this[Cs] && (ss[Cs] = this[Cs]);
           return this.map && (ss.map = {
             ...this.map
           }, ss.map.consumerCache && (ss.map.consumerCache = void 0)), ss
@@ -1743,53 +1743,53 @@ export const modules = {
           return this.file || this.id
         }
       }
-      return TM = os, os.default = os, gs && gs.registerInput && gs.registerInput(os), TM
+      return gC = qs, qs.default = qs, Os && Os.registerInput && Os.registerInput(qs), gC
     }
 
-    function kq() {
-      if (fM) return AM;
-      fM = 1;
+    function Rt() {
+      if (WC) return yC;
+      WC = 1;
       let {
         SourceMapConsumer: ss,
-        SourceMapGenerator: Ms
-      } = tM, {
-        dirname: qs,
-        relative: Ps,
-        resolve: as,
-        sep: Ys
-      } = tM, {
-        pathToFileURL: bs
-      } = tM, gs = Iq(), vs = Boolean(ss && Ms), Fs = Boolean(qs && as && Ps && Ys);
-      return AM = class {
-        constructor(ss, Ms, qs, Ps) {
-          this.stringify = ss, this.mapOpts = qs.map || {}, this.root = Ms, this.opts = qs, this.css = Ps, this.originalCSS = Ps, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
+        SourceMapGenerator: Cs
+      } = XC, {
+        dirname: ts,
+        relative: ks,
+        resolve: os,
+        sep: Es
+      } = XC, {
+        pathToFileURL: Ps
+      } = XC, Os = Kt(), zs = Boolean(ss && Cs), hs = Boolean(ts && os && ks && Es);
+      return yC = class {
+        constructor(ss, Cs, ts, ks) {
+          this.stringify = ss, this.mapOpts = ts.map || {}, this.root = Cs, this.opts = ts, this.css = ks, this.originalCSS = ks, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
         }
         addAnnotation() {
           let ss;
           ss = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
-          let Ms = "\n";
-          this.css.includes("\r\n") && (Ms = "\r\n"), this.css += Ms + "/*# sourceMappingURL=" + ss + " */"
+          let Cs = "\n";
+          this.css.includes("\r\n") && (Cs = "\r\n"), this.css += Cs + "/*# sourceMappingURL=" + ss + " */"
         }
         applyPrevMaps() {
-          for (let Ms of this.previous()) {
-            let Ps, as = this.toUrl(this.path(Ms.file)),
-              Ys = Ms.root || qs(Ms.file);
-            !1 === this.mapOpts.sourcesContent ? (Ps = new ss(Ms.text), Ps.sourcesContent && (Ps.sourcesContent = null)) : Ps = Ms.consumer(), this.map.applySourceMap(Ps, as, this.toUrl(this.path(Ys)))
+          for (let Cs of this.previous()) {
+            let ks, os = this.toUrl(this.path(Cs.file)),
+              Es = Cs.root || ts(Cs.file);
+            !1 === this.mapOpts.sourcesContent ? (ks = new ss(Cs.text), ks.sourcesContent && (ks.sourcesContent = null)) : ks = Cs.consumer(), this.map.applySourceMap(ks, os, this.toUrl(this.path(Es)))
           }
         }
         clearAnnotation() {
           if (!1 !== this.mapOpts.annotation)
             if (this.root) {
               let ss;
-              for (let Ms = this.root.nodes.length - 1; Ms >= 0; Ms--) ss = this.root.nodes[Ms], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(Ms)
+              for (let Cs = this.root.nodes.length - 1; Cs >= 0; Cs--) ss = this.root.nodes[Cs], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(Cs)
             } else this.css && (this.css = this.css.replace(/\n*?\/\*#[\S\s]*?\*\/$/gm, ""))
         }
         generate() {
-          if (this.clearAnnotation(), Fs && vs && this.isMap()) return this.generateMap();
+          if (this.clearAnnotation(), hs && zs && this.isMap()) return this.generateMap();
           {
             let ss = "";
-            return this.stringify(this.root, (Ms => {
-              ss += Ms
+            return this.stringify(this.root, (Cs => {
+              ss += Cs
             })), [ss]
           }
         }
@@ -1797,10 +1797,10 @@ export const modules = {
           if (this.root) this.generateString();
           else if (1 === this.previous().length) {
             let ss = this.previous()[0].consumer();
-            ss.file = this.outputFile(), this.map = Ms.fromSourceMap(ss, {
+            ss.file = this.outputFile(), this.map = Cs.fromSourceMap(ss, {
               ignoreInvalidMapping: !0
             })
-          } else this.map = new Ms({
+          } else this.map = new Cs({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           }), this.map.addMapping({
@@ -1817,14 +1817,14 @@ export const modules = {
           return this.isSourcesContent() && this.setSourcesContent(), this.root && this.previous().length > 0 && this.applyPrevMaps(), this.isAnnotation() && this.addAnnotation(), this.isInline() ? [this.css] : [this.css, this.map]
         }
         generateString() {
-          this.css = "", this.map = new Ms({
+          this.css = "", this.map = new Cs({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           });
-          let ss, qs, Ps = 1,
-            as = 1,
-            Ys = "<no source>",
-            bs = {
+          let ss, ts, ks = 1,
+            os = 1,
+            Es = "<no source>",
+            Ps = {
               generated: {
                 column: 0,
                 line: 0
@@ -1835,12 +1835,12 @@ export const modules = {
               },
               source: ""
             };
-          this.stringify(this.root, ((Ms, gs, vs) => {
-            if (this.css += Ms, gs && "end" !== vs && (bs.generated.line = Ps, bs.generated.column = as - 1, gs.source && gs.source.start ? (bs.source = this.sourcePath(gs), bs.original.line = gs.source.start.line, bs.original.column = gs.source.start.column - 1, this.map.addMapping(bs)) : (bs.source = Ys, bs.original.line = 1, bs.original.column = 0, this.map.addMapping(bs))), ss = Ms.match(/\n/g), ss ? (Ps += ss.length, qs = Ms.lastIndexOf("\n"), as = Ms.length - qs) : as += Ms.length, gs && "start" !== vs) {
-              let ss = gs.parent || {
+          this.stringify(this.root, ((Cs, Os, zs) => {
+            if (this.css += Cs, Os && "end" !== zs && (Ps.generated.line = ks, Ps.generated.column = os - 1, Os.source && Os.source.start ? (Ps.source = this.sourcePath(Os), Ps.original.line = Os.source.start.line, Ps.original.column = Os.source.start.column - 1, this.map.addMapping(Ps)) : (Ps.source = Es, Ps.original.line = 1, Ps.original.column = 0, this.map.addMapping(Ps))), ss = Cs.match(/\n/g), ss ? (ks += ss.length, ts = Cs.lastIndexOf("\n"), os = Cs.length - ts) : os += Cs.length, Os && "start" !== zs) {
+              let ss = Os.parent || {
                 raws: {}
               };
-              ("decl" === gs.type || "atrule" === gs.type && !gs.nodes) && gs === ss.last && !ss.raws.semicolon || (gs.source && gs.source.end ? (bs.source = this.sourcePath(gs), bs.original.line = gs.source.end.line, bs.original.column = gs.source.end.column - 1, bs.generated.line = Ps, bs.generated.column = as - 2, this.map.addMapping(bs)) : (bs.source = Ys, bs.original.line = 1, bs.original.column = 0, bs.generated.line = Ps, bs.generated.column = as - 1, this.map.addMapping(bs)))
+              ("decl" === Os.type || "atrule" === Os.type && !Os.nodes) && Os === ss.last && !ss.raws.semicolon || (Os.source && Os.source.end ? (Ps.source = this.sourcePath(Os), Ps.original.line = Os.source.end.line, Ps.original.column = Os.source.end.column - 1, Ps.generated.line = ks, Ps.generated.column = os - 2, this.map.addMapping(Ps)) : (Ps.source = Es, Ps.original.line = 1, Ps.original.column = 0, Ps.generated.line = ks, Ps.generated.column = os - 1, this.map.addMapping(Ps)))
             }
           }))
         }
@@ -1865,35 +1865,35 @@ export const modules = {
           if (this.mapOpts.absolute) return ss;
           if (60 === ss.charCodeAt(0)) return ss;
           if (/^\w+:\/\//.test(ss)) return ss;
-          let Ms = this.memoizedPaths.get(ss);
-          if (Ms) return Ms;
-          let Ys = this.opts.to ? qs(this.opts.to) : ".";
-          "string" === typeof this.mapOpts.annotation && (Ys = qs(as(Ys, this.mapOpts.annotation)));
-          let bs = Ps(Ys, ss);
-          return this.memoizedPaths.set(ss, bs), bs
+          let Cs = this.memoizedPaths.get(ss);
+          if (Cs) return Cs;
+          let Es = this.opts.to ? ts(this.opts.to) : ".";
+          "string" === typeof this.mapOpts.annotation && (Es = ts(os(Es, this.mapOpts.annotation)));
+          let Ps = ks(Es, ss);
+          return this.memoizedPaths.set(ss, Ps), Ps
         }
         previous() {
           if (!this.previousMaps)
             if (this.previousMaps = [], this.root) this.root.walk((ss => {
               if (ss.source && ss.source.input.map) {
-                let Ms = ss.source.input.map;
-                this.previousMaps.includes(Ms) || this.previousMaps.push(Ms)
+                let Cs = ss.source.input.map;
+                this.previousMaps.includes(Cs) || this.previousMaps.push(Cs)
               }
             }));
             else {
-              let ss = new gs(this.originalCSS, this.opts);
+              let ss = new Os(this.originalCSS, this.opts);
               ss.map && this.previousMaps.push(ss.map)
             } return this.previousMaps
         }
         setSourcesContent() {
           let ss = {};
-          if (this.root) this.root.walk((Ms => {
-            if (Ms.source) {
-              let qs = Ms.source.input.from;
-              if (qs && !ss[qs]) {
-                ss[qs] = !0;
-                let Ps = this.usesFileUrls ? this.toFileUrl(qs) : this.toUrl(this.path(qs));
-                this.map.setSourceContent(Ps, Ms.source.input.css)
+          if (this.root) this.root.walk((Cs => {
+            if (Cs.source) {
+              let ts = Cs.source.input.from;
+              if (ts && !ss[ts]) {
+                ss[ts] = !0;
+                let ks = this.usesFileUrls ? this.toFileUrl(ts) : this.toUrl(this.path(ts));
+                this.map.setSourceContent(ks, Cs.source.input.css)
               }
             }
           }));
@@ -1909,73 +1909,73 @@ export const modules = {
           return Buffer ? Buffer.from(ss).toString("base64") : window.btoa(unescape(encodeURIComponent(ss)))
         }
         toFileUrl(ss) {
-          let Ms = this.memoizedFileURLs.get(ss);
-          if (Ms) return Ms;
-          if (bs) {
-            let Ms = bs(ss).toString();
-            return this.memoizedFileURLs.set(ss, Ms), Ms
+          let Cs = this.memoizedFileURLs.get(ss);
+          if (Cs) return Cs;
+          if (Ps) {
+            let Cs = Ps(ss).toString();
+            return this.memoizedFileURLs.set(ss, Cs), Cs
           }
           throw new Error("`map.absolute` option is not available in this PostCSS build")
         }
         toUrl(ss) {
-          let Ms = this.memoizedURLs.get(ss);
-          if (Ms) return Ms;
-          "\\" === Ys && (ss = ss.replace(/\\/g, "/"));
-          let qs = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
-          return this.memoizedURLs.set(ss, qs), qs
+          let Cs = this.memoizedURLs.get(ss);
+          if (Cs) return Cs;
+          "\\" === Es && (ss = ss.replace(/\\/g, "/"));
+          let ts = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
+          return this.memoizedURLs.set(ss, ts), ts
         }
       }
     }
 
-    function xq() {
-      if (yM) return RM;
-      yM = 1;
-      let ss = pq();
-      class Ms extends ss {
+    function Lt() {
+      if (rC) return iC;
+      rC = 1;
+      let ss = Ft();
+      class Cs extends ss {
         constructor(ss) {
           super(ss), this.type = "comment"
         }
       }
-      return RM = Ms, Ms.default = Ms, RM
+      return iC = Cs, Cs.default = Cs, iC
     }
 
-    function Lq() {
-      if (eM) return CM;
-      eM = 1;
-      let ss, Ms, qs, Ps, {
-          isClean: as,
-          my: Ys
-        } = Eq(),
-        bs = Hq(),
-        gs = xq(),
-        vs = pq();
+    function gt() {
+      if (QC) return ZC;
+      QC = 1;
+      let ss, Cs, ts, ks, {
+          isClean: os,
+          my: Es
+        } = lt(),
+        Ps = Bt(),
+        Os = Lt(),
+        zs = Ft();
 
-      function Fs(ss) {
-        return ss.map((ss => (ss.nodes && (ss.nodes = Fs(ss.nodes)), delete ss.source, ss)))
+      function hs(ss) {
+        return ss.map((ss => (ss.nodes && (ss.nodes = hs(ss.nodes)), delete ss.source, ss)))
       }
 
-      function zs(ss) {
-        if (ss[as] = !1, ss.proxyOf.nodes)
-          for (let Ms of ss.proxyOf.nodes) zs(Ms)
+      function ps(ss) {
+        if (ss[os] = !1, ss.proxyOf.nodes)
+          for (let Cs of ss.proxyOf.nodes) ps(Cs)
       }
-      class Xs extends vs {
+      class xs extends zs {
         append() {
-          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-          for (let Ps of Ms) {
-            let ss = this.normalize(Ps, this.last);
-            for (let Ms of ss) this.proxyOf.nodes.push(Ms)
+          for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+          for (let ks of Cs) {
+            let ss = this.normalize(ks, this.last);
+            for (let Cs of ss) this.proxyOf.nodes.push(Cs)
           }
           return this.markDirty(), this
         }
         cleanRaws(ss) {
           if (super.cleanRaws(ss), this.nodes)
-            for (let Ms of this.nodes) Ms.cleanRaws(ss)
+            for (let Cs of this.nodes) Cs.cleanRaws(ss)
         }
         each(ss) {
           if (!this.proxyOf.nodes) return;
-          let Ms, qs, Ps = this.getIterator();
-          for (; this.indexes[Ps] < this.proxyOf.nodes.length && (Ms = this.indexes[Ps], qs = ss(this.proxyOf.nodes[Ms], Ms), !1 !== qs);) this.indexes[Ps] += 1;
-          return delete this.indexes[Ps], qs
+          let Cs, ts, ks = this.getIterator();
+          for (; this.indexes[ks] < this.proxyOf.nodes.length && (Cs = this.indexes[ks], ts = ss(this.proxyOf.nodes[Cs], Cs), !1 !== ts);) this.indexes[ks] += 1;
+          return delete this.indexes[ks], ts
         }
         every(ss) {
           return this.nodes.every(ss)
@@ -1987,64 +1987,64 @@ export const modules = {
         }
         getProxyProcessor() {
           return {
-            get: (ss, Ms) => "proxyOf" === Ms ? ss : ss[Ms] ? "each" === Ms || "string" === typeof Ms && Ms.startsWith("walk") ? function() {
-              for (var qs = arguments.length, Ps = new Array(qs), as = 0; as < qs; as++) Ps[as] = arguments[as];
-              return ss[Ms](...Ps.map((ss => "function" === typeof ss ? (Ms, qs) => ss(Ms.toProxy(), qs) : ss)))
-            } : "every" === Ms || "some" === Ms ? qs => ss[Ms]((function(ss) {
-              for (var Ms = arguments.length, Ps = new Array(Ms > 1 ? Ms - 1 : 0), as = 1; as < Ms; as++) Ps[as - 1] = arguments[as];
-              return qs(ss.toProxy(), ...Ps)
-            })) : "root" === Ms ? () => ss.root().toProxy() : "nodes" === Ms ? ss.nodes.map((ss => ss.toProxy())) : "first" === Ms || "last" === Ms ? ss[Ms].toProxy() : ss[Ms] : ss[Ms],
-            set: (ss, Ms, qs) => (ss[Ms] === qs || (ss[Ms] = qs, "name" !== Ms && "params" !== Ms && "selector" !== Ms || ss.markDirty()), !0)
+            get: (ss, Cs) => "proxyOf" === Cs ? ss : ss[Cs] ? "each" === Cs || "string" === typeof Cs && Cs.startsWith("walk") ? function() {
+              for (var ts = arguments.length, ks = new Array(ts), os = 0; os < ts; os++) ks[os] = arguments[os];
+              return ss[Cs](...ks.map((ss => "function" === typeof ss ? (Cs, ts) => ss(Cs.toProxy(), ts) : ss)))
+            } : "every" === Cs || "some" === Cs ? ts => ss[Cs]((function(ss) {
+              for (var Cs = arguments.length, ks = new Array(Cs > 1 ? Cs - 1 : 0), os = 1; os < Cs; os++) ks[os - 1] = arguments[os];
+              return ts(ss.toProxy(), ...ks)
+            })) : "root" === Cs ? () => ss.root().toProxy() : "nodes" === Cs ? ss.nodes.map((ss => ss.toProxy())) : "first" === Cs || "last" === Cs ? ss[Cs].toProxy() : ss[Cs] : ss[Cs],
+            set: (ss, Cs, ts) => (ss[Cs] === ts || (ss[Cs] = ts, "name" !== Cs && "params" !== Cs && "selector" !== Cs || ss.markDirty()), !0)
           }
         }
         index(ss) {
           return "number" === typeof ss ? ss : (ss.proxyOf && (ss = ss.proxyOf), this.proxyOf.nodes.indexOf(ss))
         }
-        insertAfter(ss, Ms) {
-          let qs, Ps = this.index(ss),
-            as = this.normalize(Ms, this.proxyOf.nodes[Ps]).reverse();
-          Ps = this.index(ss);
-          for (let Ys of as) this.proxyOf.nodes.splice(Ps + 1, 0, Ys);
-          for (let Ys in this.indexes) qs = this.indexes[Ys], Ps < qs && (this.indexes[Ys] = qs + as.length);
+        insertAfter(ss, Cs) {
+          let ts, ks = this.index(ss),
+            os = this.normalize(Cs, this.proxyOf.nodes[ks]).reverse();
+          ks = this.index(ss);
+          for (let Es of os) this.proxyOf.nodes.splice(ks + 1, 0, Es);
+          for (let Es in this.indexes) ts = this.indexes[Es], ks < ts && (this.indexes[Es] = ts + os.length);
           return this.markDirty(), this
         }
-        insertBefore(ss, Ms) {
-          let qs, Ps = this.index(ss),
-            as = 0 === Ps && "prepend",
-            Ys = this.normalize(Ms, this.proxyOf.nodes[Ps], as).reverse();
-          Ps = this.index(ss);
-          for (let bs of Ys) this.proxyOf.nodes.splice(Ps, 0, bs);
-          for (let bs in this.indexes) qs = this.indexes[bs], Ps <= qs && (this.indexes[bs] = qs + Ys.length);
+        insertBefore(ss, Cs) {
+          let ts, ks = this.index(ss),
+            os = 0 === ks && "prepend",
+            Es = this.normalize(Cs, this.proxyOf.nodes[ks], os).reverse();
+          ks = this.index(ss);
+          for (let Ps of Es) this.proxyOf.nodes.splice(ks, 0, Ps);
+          for (let Ps in this.indexes) ts = this.indexes[Ps], ks <= ts && (this.indexes[Ps] = ts + Es.length);
           return this.markDirty(), this
         }
-        normalize(Ps, vs) {
-          if ("string" === typeof Ps) Ps = Fs(ss(Ps).nodes);
-          else if ("undefined" === typeof Ps) Ps = [];
-          else if (Array.isArray(Ps)) {
-            Ps = Ps.slice(0);
-            for (let ss of Ps) ss.parent && ss.parent.removeChild(ss, "ignore")
-          } else if ("root" === Ps.type && "document" !== this.type) {
-            Ps = Ps.nodes.slice(0);
-            for (let ss of Ps) ss.parent && ss.parent.removeChild(ss, "ignore")
-          } else if (Ps.type) Ps = [Ps];
-          else if (Ps.prop) {
-            if ("undefined" === typeof Ps.value) throw new Error("Value field is missed in node creation");
-            "string" !== typeof Ps.value && (Ps.value = String(Ps.value)), Ps = [new bs(Ps)]
-          } else if (Ps.selector) Ps = [new Ms(Ps)];
-          else if (Ps.name) Ps = [new qs(Ps)];
+        normalize(ks, zs) {
+          if ("string" === typeof ks) ks = hs(ss(ks).nodes);
+          else if ("undefined" === typeof ks) ks = [];
+          else if (Array.isArray(ks)) {
+            ks = ks.slice(0);
+            for (let ss of ks) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if ("root" === ks.type && "document" !== this.type) {
+            ks = ks.nodes.slice(0);
+            for (let ss of ks) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if (ks.type) ks = [ks];
+          else if (ks.prop) {
+            if ("undefined" === typeof ks.value) throw new Error("Value field is missed in node creation");
+            "string" !== typeof ks.value && (ks.value = String(ks.value)), ks = [new Ps(ks)]
+          } else if (ks.selector) ks = [new Cs(ks)];
+          else if (ks.name) ks = [new ts(ks)];
           else {
-            if (!Ps.text) throw new Error("Unknown node type in node creation");
-            Ps = [new gs(Ps)]
+            if (!ks.text) throw new Error("Unknown node type in node creation");
+            ks = [new Os(ks)]
           }
-          return Ps.map((ss => (ss[Ys] || Xs.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[as] && zs(ss), "undefined" === typeof ss.raws.before && vs && "undefined" !== typeof vs.raws.before && (ss.raws.before = vs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
+          return ks.map((ss => (ss[Es] || xs.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[os] && ps(ss), "undefined" === typeof ss.raws.before && zs && "undefined" !== typeof zs.raws.before && (ss.raws.before = zs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
         }
         prepend() {
-          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-          Ms = Ms.reverse();
-          for (let Ps of Ms) {
-            let ss = this.normalize(Ps, this.first, "prepend").reverse();
-            for (let Ms of ss) this.proxyOf.nodes.unshift(Ms);
-            for (let Ms in this.indexes) this.indexes[Ms] = this.indexes[Ms] + ss.length
+          for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+          Cs = Cs.reverse();
+          for (let ks of Cs) {
+            let ss = this.normalize(ks, this.first, "prepend").reverse();
+            for (let Cs of ss) this.proxyOf.nodes.unshift(Cs);
+            for (let Cs in this.indexes) this.indexes[Cs] = this.indexes[Cs] + ss.length
           }
           return this.markDirty(), this
         }
@@ -2056,60 +2056,60 @@ export const modules = {
           return this.proxyOf.nodes = [], this.markDirty(), this
         }
         removeChild(ss) {
-          let Ms;
+          let Cs;
           ss = this.index(ss), this.proxyOf.nodes[ss].parent = void 0, this.proxyOf.nodes.splice(ss, 1);
-          for (let qs in this.indexes) Ms = this.indexes[qs], Ms >= ss && (this.indexes[qs] = Ms - 1);
+          for (let ts in this.indexes) Cs = this.indexes[ts], Cs >= ss && (this.indexes[ts] = Cs - 1);
           return this.markDirty(), this
         }
-        replaceValues(ss, Ms, qs) {
-          return qs || (qs = Ms, Ms = {}), this.walkDecls((Ps => {
-            Ms.props && !Ms.props.includes(Ps.prop) || Ms.fast && !Ps.value.includes(Ms.fast) || (Ps.value = Ps.value.replace(ss, qs))
+        replaceValues(ss, Cs, ts) {
+          return ts || (ts = Cs, Cs = {}), this.walkDecls((ks => {
+            Cs.props && !Cs.props.includes(ks.prop) || Cs.fast && !ks.value.includes(Cs.fast) || (ks.value = ks.value.replace(ss, ts))
           })), this.markDirty(), this
         }
         some(ss) {
           return this.nodes.some(ss)
         }
         walk(ss) {
-          return this.each(((Ms, qs) => {
-            let Ps;
+          return this.each(((Cs, ts) => {
+            let ks;
             try {
-              Ps = ss(Ms, qs)
-            } catch (as) {
-              throw Ms.addToError(as)
+              ks = ss(Cs, ts)
+            } catch (os) {
+              throw Cs.addToError(os)
             }
-            return !1 !== Ps && Ms.walk && (Ps = Ms.walk(ss)), Ps
+            return !1 !== ks && Cs.walk && (ks = Cs.walk(ss)), ks
           }))
         }
-        walkAtRules(ss, Ms) {
-          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
-            if ("atrule" === qs.type && ss.test(qs.name)) return Ms(qs, Ps)
-          })) : this.walk(((qs, Ps) => {
-            if ("atrule" === qs.type && qs.name === ss) return Ms(qs, Ps)
-          })) : (Ms = ss, this.walk(((ss, qs) => {
-            if ("atrule" === ss.type) return Ms(ss, qs)
+        walkAtRules(ss, Cs) {
+          return Cs ? ss instanceof RegExp ? this.walk(((ts, ks) => {
+            if ("atrule" === ts.type && ss.test(ts.name)) return Cs(ts, ks)
+          })) : this.walk(((ts, ks) => {
+            if ("atrule" === ts.type && ts.name === ss) return Cs(ts, ks)
+          })) : (Cs = ss, this.walk(((ss, ts) => {
+            if ("atrule" === ss.type) return Cs(ss, ts)
           })))
         }
         walkComments(ss) {
-          return this.walk(((Ms, qs) => {
-            if ("comment" === Ms.type) return ss(Ms, qs)
+          return this.walk(((Cs, ts) => {
+            if ("comment" === Cs.type) return ss(Cs, ts)
           }))
         }
-        walkDecls(ss, Ms) {
-          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
-            if ("decl" === qs.type && ss.test(qs.prop)) return Ms(qs, Ps)
-          })) : this.walk(((qs, Ps) => {
-            if ("decl" === qs.type && qs.prop === ss) return Ms(qs, Ps)
-          })) : (Ms = ss, this.walk(((ss, qs) => {
-            if ("decl" === ss.type) return Ms(ss, qs)
+        walkDecls(ss, Cs) {
+          return Cs ? ss instanceof RegExp ? this.walk(((ts, ks) => {
+            if ("decl" === ts.type && ss.test(ts.prop)) return Cs(ts, ks)
+          })) : this.walk(((ts, ks) => {
+            if ("decl" === ts.type && ts.prop === ss) return Cs(ts, ks)
+          })) : (Cs = ss, this.walk(((ss, ts) => {
+            if ("decl" === ss.type) return Cs(ss, ts)
           })))
         }
-        walkRules(ss, Ms) {
-          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
-            if ("rule" === qs.type && ss.test(qs.selector)) return Ms(qs, Ps)
-          })) : this.walk(((qs, Ps) => {
-            if ("rule" === qs.type && qs.selector === ss) return Ms(qs, Ps)
-          })) : (Ms = ss, this.walk(((ss, qs) => {
-            if ("rule" === ss.type) return Ms(ss, qs)
+        walkRules(ss, Cs) {
+          return Cs ? ss instanceof RegExp ? this.walk(((ts, ks) => {
+            if ("rule" === ts.type && ss.test(ts.selector)) return Cs(ts, ks)
+          })) : this.walk(((ts, ks) => {
+            if ("rule" === ts.type && ts.selector === ss) return Cs(ts, ks)
+          })) : (Cs = ss, this.walk(((ss, ts) => {
+            if ("rule" === ss.type) return Cs(ss, ts)
           })))
         }
         get first() {
@@ -2119,26 +2119,26 @@ export const modules = {
           if (this.proxyOf.nodes) return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
         }
       }
-      return Xs.registerParse = Ms => {
-        ss = Ms
-      }, Xs.registerRule = ss => {
-        Ms = ss
-      }, Xs.registerAtRule = ss => {
-        qs = ss
-      }, Xs.registerRoot = ss => {
-        Ps = ss
-      }, CM = Xs, Xs.default = Xs, Xs.rebuild = ss => {
-        "atrule" === ss.type ? Object.setPrototypeOf(ss, qs.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, Ms.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, bs.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, gs.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, Ps.prototype), ss[Ys] = !0, ss.nodes && ss.nodes.forEach((ss => {
-          Xs.rebuild(ss)
+      return xs.registerParse = Cs => {
+        ss = Cs
+      }, xs.registerRule = ss => {
+        Cs = ss
+      }, xs.registerAtRule = ss => {
+        ts = ss
+      }, xs.registerRoot = ss => {
+        ks = ss
+      }, ZC = xs, xs.default = xs, xs.rebuild = ss => {
+        "atrule" === ss.type ? Object.setPrototypeOf(ss, ts.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, Cs.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, Ps.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, Os.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, ks.prototype), ss[Es] = !0, ss.nodes && ss.nodes.forEach((ss => {
+          xs.rebuild(ss)
         }))
-      }, CM
+      }, ZC
     }
 
-    function Tq() {
-      if (NM) return hM;
-      NM = 1;
-      let ss, Ms, qs = Lq();
-      class Ps extends qs {
+    function Ut() {
+      if (IC) return JC;
+      IC = 1;
+      let ss, Cs, ts = gt();
+      class ks extends ts {
         constructor(ss) {
           super({
             type: "document",
@@ -2146,37 +2146,37 @@ export const modules = {
           }), this.nodes || (this.nodes = [])
         }
         toResult() {
-          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new ss(new Ms, this, qs).stringify()
+          let ts = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new Cs, this, ts).stringify()
         }
       }
-      return Ps.registerLazyResult = Ms => {
-        ss = Ms
-      }, Ps.registerProcessor = ss => {
-        Ms = ss
-      }, hM = Ps, Ps.default = Ps, hM
+      return ks.registerLazyResult = Cs => {
+        ss = Cs
+      }, ks.registerProcessor = ss => {
+        Cs = ss
+      }, JC = ks, ks.default = ks, JC
     }
 
-    function lq() {
-      if (VM) return uM;
-      VM = 1;
+    function yt() {
+      if (dC) return YC;
+      dC = 1;
       let ss = {};
-      return uM = function(Ms) {
-        ss[Ms] || (ss[Ms] = !0, "undefined" !== typeof console && console.warn && console.warn(Ms))
+      return YC = function(Cs) {
+        ss[Cs] || (ss[Cs] = !0, "undefined" !== typeof console && console.warn && console.warn(Cs))
       }
     }
 
-    function Aq() {
-      if (rM) return wM;
-      rM = 1;
+    function Wt() {
+      if (NC) return eC;
+      NC = 1;
       class ss {
         constructor(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.type = "warning", this.text = ss, Ms.node && Ms.node.source) {
-            let ss = Ms.node.rangeBy(Ms);
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (this.type = "warning", this.text = ss, Cs.node && Cs.node.source) {
+            let ss = Cs.node.rangeBy(Cs);
             this.line = ss.start.line, this.column = ss.start.column, this.endLine = ss.end.line, this.endColumn = ss.end.column
           }
-          for (let qs in Ms) this[qs] = Ms[qs]
+          for (let ts in Cs) this[ts] = Cs[ts]
         }
         toString() {
           return this.node ? this.node.error(this.text, {
@@ -2186,25 +2186,25 @@ export const modules = {
           }).message : this.plugin ? this.plugin + ": " + this.text : this.text
         }
       }
-      return wM = ss, ss.default = ss, wM
+      return eC = ss, ss.default = ss, eC
     }
 
-    function fq() {
-      if (mM) return jM;
-      mM = 1;
-      let ss = Aq();
-      class Ms {
-        constructor(ss, Ms, qs) {
-          this.processor = ss, this.messages = [], this.root = Ms, this.opts = qs, this.css = void 0, this.map = void 0
+    function it() {
+      if (jC) return mC;
+      jC = 1;
+      let ss = Wt();
+      class Cs {
+        constructor(ss, Cs, ts) {
+          this.processor = ss, this.messages = [], this.root = Cs, this.opts = ts, this.css = void 0, this.map = void 0
         }
         toString() {
           return this.css
         }
-        warn(Ms) {
-          let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          qs.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (qs.plugin = this.lastPlugin.postcssPlugin);
-          let Ps = new ss(Ms, qs);
-          return this.messages.push(Ps), Ps
+        warn(Cs) {
+          let ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          ts.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (ts.plugin = this.lastPlugin.postcssPlugin);
+          let ks = new ss(Cs, ts);
+          return this.messages.push(ks), ks
         }
         warnings() {
           return this.messages.filter((ss => "warning" === ss.type))
@@ -2213,14 +2213,14 @@ export const modules = {
           return this.css
         }
       }
-      return jM = Ms, Ms.default = Ms, jM
+      return mC = Cs, Cs.default = Cs, mC
     }
 
-    function Rq() {
-      if (Pq) return qq;
-      Pq = 1;
-      let ss = Lq();
-      class Ms extends ss {
+    function rt() {
+      if (kt) return tt;
+      kt = 1;
+      let ss = gt();
+      class Cs extends ss {
         constructor(ss) {
           super(ss), this.type = "atrule"
         }
@@ -2231,223 +2231,223 @@ export const modules = {
           return this.proxyOf.nodes || (this.nodes = []), super.prepend(...arguments)
         }
       }
-      return qq = Ms, Ms.default = Ms, ss.registerAtRule(Ms), qq
+      return tt = Cs, Cs.default = Cs, ss.registerAtRule(Cs), tt
     }
 
-    function yq() {
-      if (Yq) return aq;
-      Yq = 1;
-      let ss, Ms, qs = Lq();
-      class Ps extends qs {
+    function Zt() {
+      if (Et) return ot;
+      Et = 1;
+      let ss, Cs, ts = gt();
+      class ks extends ts {
         constructor(ss) {
           super(ss), this.type = "root", this.nodes || (this.nodes = [])
         }
-        normalize(ss, Ms, qs) {
-          let Ps = super.normalize(ss);
-          if (Ms)
-            if ("prepend" === qs) this.nodes.length > 1 ? Ms.raws.before = this.nodes[1].raws.before : delete Ms.raws.before;
-            else if (this.first !== Ms)
-            for (let as of Ps) as.raws.before = Ms.raws.before;
-          return Ps
+        normalize(ss, Cs, ts) {
+          let ks = super.normalize(ss);
+          if (Cs)
+            if ("prepend" === ts) this.nodes.length > 1 ? Cs.raws.before = this.nodes[1].raws.before : delete Cs.raws.before;
+            else if (this.first !== Cs)
+            for (let os of ks) os.raws.before = Cs.raws.before;
+          return ks
         }
-        removeChild(ss, Ms) {
-          let qs = this.index(ss);
-          return !Ms && 0 === qs && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[qs].raws.before), super.removeChild(ss)
+        removeChild(ss, Cs) {
+          let ts = this.index(ss);
+          return !Cs && 0 === ts && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[ts].raws.before), super.removeChild(ss)
         }
         toResult() {
-          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new ss(new Ms, this, qs).stringify()
+          let ts = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new Cs, this, ts).stringify()
         }
       }
-      return Ps.registerLazyResult = Ms => {
-        ss = Ms
-      }, Ps.registerProcessor = ss => {
-        Ms = ss
-      }, aq = Ps, Ps.default = Ps, qs.registerRoot(Ps), aq
+      return ks.registerLazyResult = Cs => {
+        ss = Cs
+      }, ks.registerProcessor = ss => {
+        Cs = ss
+      }, ot = ks, ks.default = ks, ts.registerRoot(ks), ot
     }
 
-    function Cq() {
-      if (gq) return bq;
-      gq = 1;
+    function Qt() {
+      if (Ot) return Pt;
+      Ot = 1;
       let ss = {
-        comma: Ms => ss.split(Ms, [","], !0),
-        space: Ms => ss.split(Ms, [" ", "\n", "\t"]),
-        split(ss, Ms, qs) {
-          let Ps = [],
-            as = "",
-            Ys = !1,
-            bs = 0,
-            gs = !1,
-            vs = "",
-            Fs = !1;
-          for (let zs of ss) Fs ? Fs = !1 : "\\" === zs ? Fs = !0 : gs ? zs === vs && (gs = !1) : '"' === zs || "'" === zs ? (gs = !0, vs = zs) : "(" === zs ? bs += 1 : ")" === zs ? bs > 0 && (bs -= 1) : 0 === bs && Ms.includes(zs) && (Ys = !0), Ys ? ("" !== as && Ps.push(as.trim()), as = "", Ys = !1) : as += zs;
-          return (qs || "" !== as) && Ps.push(as.trim()), Ps
+        comma: Cs => ss.split(Cs, [","], !0),
+        space: Cs => ss.split(Cs, [" ", "\n", "\t"]),
+        split(ss, Cs, ts) {
+          let ks = [],
+            os = "",
+            Es = !1,
+            Ps = 0,
+            Os = !1,
+            zs = "",
+            hs = !1;
+          for (let ps of ss) hs ? hs = !1 : "\\" === ps ? hs = !0 : Os ? ps === zs && (Os = !1) : '"' === ps || "'" === ps ? (Os = !0, zs = ps) : "(" === ps ? Ps += 1 : ")" === ps ? Ps > 0 && (Ps -= 1) : 0 === Ps && Cs.includes(ps) && (Es = !0), Es ? ("" !== os && ks.push(os.trim()), os = "", Es = !1) : os += ps;
+          return (ts || "" !== os) && ks.push(os.trim()), ks
         }
       };
-      return bq = ss, ss.default = ss, bq
+      return Pt = ss, ss.default = ss, Pt
     }
 
-    function eq() {
-      if (Fq) return vq;
-      Fq = 1;
-      let ss = Lq(),
-        Ms = Cq();
-      class qs extends ss {
+    function Jt() {
+      if (ht) return zt;
+      ht = 1;
+      let ss = gt(),
+        Cs = Qt();
+      class ts extends ss {
         constructor(ss) {
           super(ss), this.type = "rule", this.nodes || (this.nodes = [])
         }
         get selectors() {
-          return Ms.comma(this.selector)
+          return Cs.comma(this.selector)
         }
         set selectors(ss) {
-          let Ms = this.selector ? this.selector.match(/,\s*/) : null,
-            qs = Ms ? Ms[0] : "," + this.raw("between", "beforeOpen");
-          this.selector = ss.join(qs)
+          let Cs = this.selector ? this.selector.match(/,\s*/) : null,
+            ts = Cs ? Cs[0] : "," + this.raw("between", "beforeOpen");
+          this.selector = ss.join(ts)
         }
       }
-      return vq = qs, qs.default = qs, ss.registerRule(qs), vq
+      return zt = ts, ts.default = ts, ss.registerRule(ts), zt
     }
 
-    function hq() {
-      if (Xq) return zq;
-      Xq = 1;
-      let ss = Hq(),
-        Ms = function() {
-          if (Mq) return sq;
-          Mq = 1;
+    function It() {
+      if (xt) return pt;
+      xt = 1;
+      let ss = Bt(),
+        Cs = function() {
+          if (Ct) return st;
+          Ct = 1;
           const ss = "'".charCodeAt(0),
-            Ms = '"'.charCodeAt(0),
-            qs = "\\".charCodeAt(0),
-            Ps = "/".charCodeAt(0),
-            as = "\n".charCodeAt(0),
-            Ys = " ".charCodeAt(0),
-            bs = "\f".charCodeAt(0),
-            gs = "\t".charCodeAt(0),
-            vs = "\r".charCodeAt(0),
-            Fs = "[".charCodeAt(0),
-            zs = "]".charCodeAt(0),
-            Xs = "(".charCodeAt(0),
-            ds = ")".charCodeAt(0),
-            os = "{".charCodeAt(0),
-            Bs = "}".charCodeAt(0),
-            Os = ";".charCodeAt(0),
-            is = "*".charCodeAt(0),
-            Ds = ":".charCodeAt(0),
-            ts = "@".charCodeAt(0),
-            Gs = /[\t\n\f\r "#'()/;[\\\]{}]/g,
-            Zs = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
-            Us = /.[\r\n"'(/\\]/,
-            Qs = /[\da-f]/i;
-          return sq = function(Ws) {
-            let Es, cs, Ss, ps, Hs, Ks, ns, Is, ks, xs, Ls = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-              Ts = Ws.css.valueOf(),
-              ls = Ls.ignoreErrors,
-              As = Ts.length,
-              fs = 0,
-              Rs = [],
-              ys = [];
+            Cs = '"'.charCodeAt(0),
+            ts = "\\".charCodeAt(0),
+            ks = "/".charCodeAt(0),
+            os = "\n".charCodeAt(0),
+            Es = " ".charCodeAt(0),
+            Ps = "\f".charCodeAt(0),
+            Os = "\t".charCodeAt(0),
+            zs = "\r".charCodeAt(0),
+            hs = "[".charCodeAt(0),
+            ps = "]".charCodeAt(0),
+            xs = "(".charCodeAt(0),
+            Ds = ")".charCodeAt(0),
+            qs = "{".charCodeAt(0),
+            fs = "}".charCodeAt(0),
+            Hs = ";".charCodeAt(0),
+            Ts = "*".charCodeAt(0),
+            Ms = ":".charCodeAt(0),
+            ws = "@".charCodeAt(0),
+            Xs = /[\t\n\f\r "#'()/;[\\\]{}]/g,
+            As = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
+            Ss = /.[\r\n"'(/\\]/,
+            us = /[\da-f]/i;
+          return st = function(ns) {
+            let vs, ls, Vs, Gs, as, Fs, Bs, bs, cs, Ks, Rs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+              Ls = ns.css.valueOf(),
+              gs = Rs.ignoreErrors,
+              Us = Ls.length,
+              ys = 0,
+              Ws = [],
+              is = [];
 
-            function Cs(ss) {
-              throw Ws.error("Unclosed " + ss, fs)
+            function rs(ss) {
+              throw ns.error("Unclosed " + ss, ys)
             }
             return {
               back: function(ss) {
-                ys.push(ss)
+                is.push(ss)
               },
               endOfFile: function() {
-                return 0 === ys.length && fs >= As
+                return 0 === is.length && ys >= Us
               },
-              nextToken: function(Ws) {
-                if (ys.length) return ys.pop();
-                if (fs >= As) return;
-                let Ls = !!Ws && Ws.ignoreUnclosed;
-                switch (Es = Ts.charCodeAt(fs), Es) {
-                  case as:
-                  case Ys:
-                  case gs:
-                  case vs:
-                  case bs:
-                    cs = fs;
-                    do {
-                      cs += 1, Es = Ts.charCodeAt(cs)
-                    } while (Es === Ys || Es === as || Es === gs || Es === vs || Es === bs);
-                    xs = ["space", Ts.slice(fs, cs)], fs = cs - 1;
-                    break;
-                  case Fs:
-                  case zs:
+              nextToken: function(ns) {
+                if (is.length) return is.pop();
+                if (ys >= Us) return;
+                let Rs = !!ns && ns.ignoreUnclosed;
+                switch (vs = Ls.charCodeAt(ys), vs) {
                   case os:
-                  case Bs:
-                  case Ds:
+                  case Es:
                   case Os:
-                  case ds: {
-                    let ss = String.fromCharCode(Es);
-                    xs = [ss, ss, fs];
+                  case zs:
+                  case Ps:
+                    ls = ys;
+                    do {
+                      ls += 1, vs = Ls.charCodeAt(ls)
+                    } while (vs === Es || vs === os || vs === Os || vs === zs || vs === Ps);
+                    Ks = ["space", Ls.slice(ys, ls)], ys = ls - 1;
+                    break;
+                  case hs:
+                  case ps:
+                  case qs:
+                  case fs:
+                  case Ms:
+                  case Hs:
+                  case Ds: {
+                    let ss = String.fromCharCode(vs);
+                    Ks = [ss, ss, ys];
                     break
                   }
-                  case Xs:
-                    if (Is = Rs.length ? Rs.pop()[1] : "", ks = Ts.charCodeAt(fs + 1), "url" === Is && ks !== ss && ks !== Ms && ks !== Ys && ks !== as && ks !== gs && ks !== bs && ks !== vs) {
-                      cs = fs;
+                  case xs:
+                    if (bs = Ws.length ? Ws.pop()[1] : "", cs = Ls.charCodeAt(ys + 1), "url" === bs && cs !== ss && cs !== Cs && cs !== Es && cs !== os && cs !== Os && cs !== Ps && cs !== zs) {
+                      ls = ys;
                       do {
-                        if (Ks = !1, cs = Ts.indexOf(")", cs + 1), -1 === cs) {
-                          if (ls || Ls) {
-                            cs = fs;
+                        if (Fs = !1, ls = Ls.indexOf(")", ls + 1), -1 === ls) {
+                          if (gs || Rs) {
+                            ls = ys;
                             break
                           }
-                          Cs("bracket")
+                          rs("bracket")
                         }
-                        for (ns = cs; Ts.charCodeAt(ns - 1) === qs;) ns -= 1, Ks = !Ks
-                      } while (Ks);
-                      xs = ["brackets", Ts.slice(fs, cs + 1), fs, cs], fs = cs
-                    } else cs = Ts.indexOf(")", fs + 1), ps = Ts.slice(fs, cs + 1), -1 === cs || Us.test(ps) ? xs = ["(", "(", fs] : (xs = ["brackets", ps, fs, cs], fs = cs);
+                        for (Bs = ls; Ls.charCodeAt(Bs - 1) === ts;) Bs -= 1, Fs = !Fs
+                      } while (Fs);
+                      Ks = ["brackets", Ls.slice(ys, ls + 1), ys, ls], ys = ls
+                    } else ls = Ls.indexOf(")", ys + 1), Gs = Ls.slice(ys, ls + 1), -1 === ls || Ss.test(Gs) ? Ks = ["(", "(", ys] : (Ks = ["brackets", Gs, ys, ls], ys = ls);
                     break;
                   case ss:
-                  case Ms:
-                    Ss = Es === ss ? "'" : '"', cs = fs;
+                  case Cs:
+                    Vs = vs === ss ? "'" : '"', ls = ys;
                     do {
-                      if (Ks = !1, cs = Ts.indexOf(Ss, cs + 1), -1 === cs) {
-                        if (ls || Ls) {
-                          cs = fs + 1;
+                      if (Fs = !1, ls = Ls.indexOf(Vs, ls + 1), -1 === ls) {
+                        if (gs || Rs) {
+                          ls = ys + 1;
                           break
                         }
-                        Cs("string")
+                        rs("string")
                       }
-                      for (ns = cs; Ts.charCodeAt(ns - 1) === qs;) ns -= 1, Ks = !Ks
-                    } while (Ks);
-                    xs = ["string", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
+                      for (Bs = ls; Ls.charCodeAt(Bs - 1) === ts;) Bs -= 1, Fs = !Fs
+                    } while (Fs);
+                    Ks = ["string", Ls.slice(ys, ls + 1), ys, ls], ys = ls;
+                    break;
+                  case ws:
+                    Xs.lastIndex = ys + 1, Xs.test(Ls), ls = 0 === Xs.lastIndex ? Ls.length - 1 : Xs.lastIndex - 2, Ks = ["at-word", Ls.slice(ys, ls + 1), ys, ls], ys = ls;
                     break;
                   case ts:
-                    Gs.lastIndex = fs + 1, Gs.test(Ts), cs = 0 === Gs.lastIndex ? Ts.length - 1 : Gs.lastIndex - 2, xs = ["at-word", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
-                    break;
-                  case qs:
-                    for (cs = fs, Hs = !0; Ts.charCodeAt(cs + 1) === qs;) cs += 1, Hs = !Hs;
-                    if (Es = Ts.charCodeAt(cs + 1), Hs && Es !== Ps && Es !== Ys && Es !== as && Es !== gs && Es !== vs && Es !== bs && (cs += 1, Qs.test(Ts.charAt(cs)))) {
-                      for (; Qs.test(Ts.charAt(cs + 1));) cs += 1;
-                      Ts.charCodeAt(cs + 1) === Ys && (cs += 1)
+                    for (ls = ys, as = !0; Ls.charCodeAt(ls + 1) === ts;) ls += 1, as = !as;
+                    if (vs = Ls.charCodeAt(ls + 1), as && vs !== ks && vs !== Es && vs !== os && vs !== Os && vs !== zs && vs !== Ps && (ls += 1, us.test(Ls.charAt(ls)))) {
+                      for (; us.test(Ls.charAt(ls + 1));) ls += 1;
+                      Ls.charCodeAt(ls + 1) === Es && (ls += 1)
                     }
-                    xs = ["word", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
+                    Ks = ["word", Ls.slice(ys, ls + 1), ys, ls], ys = ls;
                     break;
                   default:
-                    Es === Ps && Ts.charCodeAt(fs + 1) === is ? (cs = Ts.indexOf("*/", fs + 2) + 1, 0 === cs && (ls || Ls ? cs = Ts.length : Cs("comment")), xs = ["comment", Ts.slice(fs, cs + 1), fs, cs], fs = cs) : (Zs.lastIndex = fs + 1, Zs.test(Ts), cs = 0 === Zs.lastIndex ? Ts.length - 1 : Zs.lastIndex - 2, xs = ["word", Ts.slice(fs, cs + 1), fs, cs], Rs.push(xs), fs = cs)
+                    vs === ks && Ls.charCodeAt(ys + 1) === Ts ? (ls = Ls.indexOf("*/", ys + 2) + 1, 0 === ls && (gs || Rs ? ls = Ls.length : rs("comment")), Ks = ["comment", Ls.slice(ys, ls + 1), ys, ls], ys = ls) : (As.lastIndex = ys + 1, As.test(Ls), ls = 0 === As.lastIndex ? Ls.length - 1 : As.lastIndex - 2, Ks = ["word", Ls.slice(ys, ls + 1), ys, ls], Ws.push(Ks), ys = ls)
                 }
-                return fs++, xs
+                return ys++, Ks
               },
               position: function() {
-                return fs
+                return ys
               }
             }
-          }, sq
+          }, st
         }(),
-        qs = xq(),
-        Ps = Rq(),
-        as = yq(),
-        Ys = eq();
-      const bs = {
+        ts = Lt(),
+        ks = rt(),
+        os = Zt(),
+        Es = Jt();
+      const Ps = {
         empty: !0,
         space: !0
       };
-      return zq = class {
+      return pt = class {
         constructor(ss) {
-          this.input = ss, this.root = new as, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
+          this.input = ss, this.root = new os, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
             input: ss,
             start: {
               column: 1,
@@ -2457,121 +2457,121 @@ export const modules = {
           }
         }
         atrule(ss) {
-          let Ms, qs, as, Ys = new Ps;
-          Ys.name = ss[1].slice(1), "" === Ys.name && this.unnamedAtrule(Ys, ss), this.init(Ys, ss[2]);
-          let bs = !1,
-            gs = !1,
-            vs = [],
-            Fs = [];
+          let Cs, ts, os, Es = new ks;
+          Es.name = ss[1].slice(1), "" === Es.name && this.unnamedAtrule(Es, ss), this.init(Es, ss[2]);
+          let Ps = !1,
+            Os = !1,
+            zs = [],
+            hs = [];
           for (; !this.tokenizer.endOfFile();) {
-            if (Ms = (ss = this.tokenizer.nextToken())[0], "(" === Ms || "[" === Ms ? Fs.push("(" === Ms ? ")" : "]") : "{" === Ms && Fs.length > 0 ? Fs.push("}") : Ms === Fs[Fs.length - 1] && Fs.pop(), 0 === Fs.length) {
-              if (";" === Ms) {
-                Ys.source.end = this.wG(ss[2]), Ys.source.end.offset++, this.semicolon = !0;
+            if (Cs = (ss = this.tokenizer.nextToken())[0], "(" === Cs || "[" === Cs ? hs.push("(" === Cs ? ")" : "]") : "{" === Cs && hs.length > 0 ? hs.push("}") : Cs === hs[hs.length - 1] && hs.pop(), 0 === hs.length) {
+              if (";" === Cs) {
+                Es.source.end = this.cV(ss[2]), Es.source.end.offset++, this.semicolon = !0;
                 break
               }
-              if ("{" === Ms) {
-                gs = !0;
+              if ("{" === Cs) {
+                Os = !0;
                 break
               }
-              if ("}" === Ms) {
-                if (vs.length > 0) {
-                  for (as = vs.length - 1, qs = vs[as]; qs && "space" === qs[0];) qs = vs[--as];
-                  qs && (Ys.source.end = this.wG(qs[3] || qs[2]), Ys.source.end.offset++)
+              if ("}" === Cs) {
+                if (zs.length > 0) {
+                  for (os = zs.length - 1, ts = zs[os]; ts && "space" === ts[0];) ts = zs[--os];
+                  ts && (Es.source.end = this.cV(ts[3] || ts[2]), Es.source.end.offset++)
                 }
                 this.end(ss);
                 break
               }
-              vs.push(ss)
-            } else vs.push(ss);
+              zs.push(ss)
+            } else zs.push(ss);
             if (this.tokenizer.endOfFile()) {
-              bs = !0;
+              Ps = !0;
               break
             }
           }
-          Ys.raws.between = this.spacesAndCommentsFromEnd(vs), vs.length ? (Ys.raws.afterName = this.spacesAndCommentsFromStart(vs), this.raw(Ys, "params", vs), bs && (ss = vs[vs.length - 1], Ys.source.end = this.wG(ss[3] || ss[2]), Ys.source.end.offset++, this.spaces = Ys.raws.between, Ys.raws.between = "")) : (Ys.raws.afterName = "", Ys.params = ""), gs && (Ys.nodes = [], this.current = Ys)
+          Es.raws.between = this.spacesAndCommentsFromEnd(zs), zs.length ? (Es.raws.afterName = this.spacesAndCommentsFromStart(zs), this.raw(Es, "params", zs), Ps && (ss = zs[zs.length - 1], Es.source.end = this.cV(ss[3] || ss[2]), Es.source.end.offset++, this.spaces = Es.raws.between, Es.raws.between = "")) : (Es.raws.afterName = "", Es.params = ""), Os && (Es.nodes = [], this.current = Es)
         }
         checkMissedSemicolon(ss) {
-          let Ms = this.colon(ss);
-          if (!1 === Ms) return;
-          let qs, Ps = 0;
-          for (let as = Ms - 1; as >= 0 && (qs = ss[as], "space" === qs[0] || (Ps += 1, 2 !== Ps)); as--);
-          throw this.input.error("Missed semicolon", "word" === qs[0] ? qs[3] + 1 : qs[2])
+          let Cs = this.colon(ss);
+          if (!1 === Cs) return;
+          let ts, ks = 0;
+          for (let os = Cs - 1; os >= 0 && (ts = ss[os], "space" === ts[0] || (ks += 1, 2 !== ks)); os--);
+          throw this.input.error("Missed semicolon", "word" === ts[0] ? ts[3] + 1 : ts[2])
         }
         colon(ss) {
-          let Ms, qs, Ps, as = 0;
-          for (let [Ys, bs] of ss.entries()) {
-            if (Ms = bs, qs = Ms[0], "(" === qs && (as += 1), ")" === qs && (as -= 1), 0 === as && ":" === qs) {
-              if (Ps) {
-                if ("word" === Ps[0] && "progid" === Ps[1]) continue;
-                return Ys
+          let Cs, ts, ks, os = 0;
+          for (let [Es, Ps] of ss.entries()) {
+            if (Cs = Ps, ts = Cs[0], "(" === ts && (os += 1), ")" === ts && (os -= 1), 0 === os && ":" === ts) {
+              if (ks) {
+                if ("word" === ks[0] && "progid" === ks[1]) continue;
+                return Es
               }
-              this.doubleColon(Ms)
+              this.doubleColon(Cs)
             }
-            Ps = Ms
+            ks = Cs
           }
           return !1
         }
         comment(ss) {
-          let Ms = new qs;
-          this.init(Ms, ss[2]), Ms.source.end = this.wG(ss[3] || ss[2]), Ms.source.end.offset++;
-          let Ps = ss[1].slice(2, -2);
-          if (/^\s*$/.test(Ps)) Ms.text = "", Ms.raws.left = Ps, Ms.raws.right = "";
+          let Cs = new ts;
+          this.init(Cs, ss[2]), Cs.source.end = this.cV(ss[3] || ss[2]), Cs.source.end.offset++;
+          let ks = ss[1].slice(2, -2);
+          if (/^\s*$/.test(ks)) Cs.text = "", Cs.raws.left = ks, Cs.raws.right = "";
           else {
-            let ss = Ps.match(/^(\s*)([^]*\S)(\s*)$/);
-            Ms.text = ss[2], Ms.raws.left = ss[1], Ms.raws.right = ss[3]
+            let ss = ks.match(/^(\s*)([^]*\S)(\s*)$/);
+            Cs.text = ss[2], Cs.raws.left = ss[1], Cs.raws.right = ss[3]
           }
         }
         createTokenizer() {
-          this.tokenizer = Ms(this.input)
+          this.tokenizer = Cs(this.input)
         }
-        decl(Ms, qs) {
-          let Ps = new ss;
-          this.init(Ps, Ms[0][2]);
-          let as, Ys = Ms[Ms.length - 1];
-          for (";" === Ys[0] && (this.semicolon = !0, Ms.pop()), Ps.source.end = this.wG(Ys[3] || Ys[2] || function(ss) {
-              for (let Ms = ss.length - 1; Ms >= 0; Ms--) {
-                let qs = ss[Ms],
-                  Ps = qs[3] || qs[2];
-                if (Ps) return Ps
+        decl(Cs, ts) {
+          let ks = new ss;
+          this.init(ks, Cs[0][2]);
+          let os, Es = Cs[Cs.length - 1];
+          for (";" === Es[0] && (this.semicolon = !0, Cs.pop()), ks.source.end = this.cV(Es[3] || Es[2] || function(ss) {
+              for (let Cs = ss.length - 1; Cs >= 0; Cs--) {
+                let ts = ss[Cs],
+                  ks = ts[3] || ts[2];
+                if (ks) return ks
               }
-            }(Ms)), Ps.source.end.offset++;
-            "word" !== Ms[0][0];) 1 === Ms.length && this.unknownWord(Ms), Ps.raws.before += Ms.shift()[1];
-          for (Ps.source.start = this.wG(Ms[0][2]), Ps.prop = ""; Ms.length;) {
-            let ss = Ms[0][0];
+            }(Cs)), ks.source.end.offset++;
+            "word" !== Cs[0][0];) 1 === Cs.length && this.unknownWord(Cs), ks.raws.before += Cs.shift()[1];
+          for (ks.source.start = this.cV(Cs[0][2]), ks.prop = ""; Cs.length;) {
+            let ss = Cs[0][0];
             if (":" === ss || "space" === ss || "comment" === ss) break;
-            Ps.prop += Ms.shift()[1]
+            ks.prop += Cs.shift()[1]
           }
-          for (Ps.raws.between = ""; Ms.length;) {
-            if (as = Ms.shift(), ":" === as[0]) {
-              Ps.raws.between += as[1];
+          for (ks.raws.between = ""; Cs.length;) {
+            if (os = Cs.shift(), ":" === os[0]) {
+              ks.raws.between += os[1];
               break
             }
-            "word" === as[0] && /\w/.test(as[1]) && this.unknownWord([as]), Ps.raws.between += as[1]
+            "word" === os[0] && /\w/.test(os[1]) && this.unknownWord([os]), ks.raws.between += os[1]
           }
-          "_" !== Ps.prop[0] && "*" !== Ps.prop[0] || (Ps.raws.before += Ps.prop[0], Ps.prop = Ps.prop.slice(1));
-          let bs, gs = [];
-          for (; Ms.length && (bs = Ms[0][0], "space" === bs || "comment" === bs);) gs.push(Ms.shift());
-          this.precheckMissedSemicolon(Ms);
-          for (let ss = Ms.length - 1; ss >= 0; ss--) {
-            if (as = Ms[ss], "!important" === as[1].toLowerCase()) {
-              Ps.important = !0;
-              let qs = this.stringFrom(Ms, ss);
-              qs = this.spacesFromEnd(Ms) + qs, " !important" !== qs && (Ps.raws.important = qs);
+          "_" !== ks.prop[0] && "*" !== ks.prop[0] || (ks.raws.before += ks.prop[0], ks.prop = ks.prop.slice(1));
+          let Ps, Os = [];
+          for (; Cs.length && (Ps = Cs[0][0], "space" === Ps || "comment" === Ps);) Os.push(Cs.shift());
+          this.precheckMissedSemicolon(Cs);
+          for (let ss = Cs.length - 1; ss >= 0; ss--) {
+            if (os = Cs[ss], "!important" === os[1].toLowerCase()) {
+              ks.important = !0;
+              let ts = this.stringFrom(Cs, ss);
+              ts = this.spacesFromEnd(Cs) + ts, " !important" !== ts && (ks.raws.important = ts);
               break
             }
-            if ("important" === as[1].toLowerCase()) {
-              let qs = Ms.slice(0),
-                as = "";
-              for (let Ms = ss; Ms > 0; Ms--) {
-                let ss = qs[Ms][0];
-                if (0 === as.trim().indexOf("!") && "space" !== ss) break;
-                as = qs.pop()[1] + as
+            if ("important" === os[1].toLowerCase()) {
+              let ts = Cs.slice(0),
+                os = "";
+              for (let Cs = ss; Cs > 0; Cs--) {
+                let ss = ts[Cs][0];
+                if (0 === os.trim().indexOf("!") && "space" !== ss) break;
+                os = ts.pop()[1] + os
               }
-              0 === as.trim().indexOf("!") && (Ps.important = !0, Ps.raws.important = as, Ms = qs)
+              0 === os.trim().indexOf("!") && (ks.important = !0, ks.raws.important = os, Cs = ts)
             }
-            if ("space" !== as[0] && "comment" !== as[0]) break
+            if ("space" !== os[0] && "comment" !== os[0]) break
           }
-          Ms.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (Ps.raws.between += gs.map((ss => ss[1])).join(""), gs = []), this.raw(Ps, "value", gs.concat(Ms), qs), Ps.value.includes(":") && !qs && this.checkMissedSemicolon(Ms)
+          Cs.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (ks.raws.between += Os.map((ss => ss[1])).join(""), Os = []), this.raw(ks, "value", Os.concat(Cs), ts), ks.value.includes(":") && !ts && this.checkMissedSemicolon(Cs)
         }
         doubleColon(ss) {
           throw this.input.error("Double colon", {
@@ -2581,14 +2581,14 @@ export const modules = {
           })
         }
         emptyRule(ss) {
-          let Ms = new Ys;
-          this.init(Ms, ss[2]), Ms.selector = "", Ms.raws.between = "", this.current = Ms
+          let Cs = new Es;
+          this.init(Cs, ss[2]), Cs.selector = "", Cs.raws.between = "", this.current = Cs
         }
         end(ss) {
-          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.wG(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
+          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.cV(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
         }
         endFile() {
-          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.wG(this.tokenizer.position())
+          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.cV(this.tokenizer.position())
         }
         freeSemicolon(ss) {
           if (this.spaces += ss[1], this.current.nodes) {
@@ -2596,51 +2596,51 @@ export const modules = {
             ss && "rule" === ss.type && !ss.raws.ownSemicolon && (ss.raws.ownSemicolon = this.spaces, this.spaces = "")
           }
         }
-        wG(ss) {
-          let Ms = this.input.fromOffset(ss);
+        cV(ss) {
+          let Cs = this.input.fromOffset(ss);
           return {
-            column: Ms.col,
-            line: Ms.line,
+            column: Cs.col,
+            line: Cs.line,
             offset: ss
           }
         }
-        init(ss, Ms) {
+        init(ss, Cs) {
           this.current.push(ss), ss.source = {
             input: this.input,
-            start: this.wG(Ms)
+            start: this.cV(Cs)
           }, ss.raws.before = this.spaces, this.spaces = "", "comment" !== ss.type && (this.semicolon = !1)
         }
         other(ss) {
-          let Ms = !1,
-            qs = null,
-            Ps = !1,
-            as = null,
-            Ys = [],
-            bs = ss[1].startsWith("--"),
-            gs = [],
-            vs = ss;
-          for (; vs;) {
-            if (qs = vs[0], gs.push(vs), "(" === qs || "[" === qs) as || (as = vs), Ys.push("(" === qs ? ")" : "]");
-            else if (bs && Ps && "{" === qs) as || (as = vs), Ys.push("}");
-            else if (0 === Ys.length) {
-              if (";" === qs) {
-                if (Ps) return void this.decl(gs, bs);
+          let Cs = !1,
+            ts = null,
+            ks = !1,
+            os = null,
+            Es = [],
+            Ps = ss[1].startsWith("--"),
+            Os = [],
+            zs = ss;
+          for (; zs;) {
+            if (ts = zs[0], Os.push(zs), "(" === ts || "[" === ts) os || (os = zs), Es.push("(" === ts ? ")" : "]");
+            else if (Ps && ks && "{" === ts) os || (os = zs), Es.push("}");
+            else if (0 === Es.length) {
+              if (";" === ts) {
+                if (ks) return void this.decl(Os, Ps);
                 break
               }
-              if ("{" === qs) return void this.rule(gs);
-              if ("}" === qs) {
-                this.tokenizer.back(gs.pop()), Ms = !0;
+              if ("{" === ts) return void this.rule(Os);
+              if ("}" === ts) {
+                this.tokenizer.back(Os.pop()), Cs = !0;
                 break
               }
-              ":" === qs && (Ps = !0)
-            } else qs === Ys[Ys.length - 1] && (Ys.pop(), 0 === Ys.length && (as = null));
-            vs = this.tokenizer.nextToken()
+              ":" === ts && (ks = !0)
+            } else ts === Es[Es.length - 1] && (Es.pop(), 0 === Es.length && (os = null));
+            zs = this.tokenizer.nextToken()
           }
-          if (this.tokenizer.endOfFile() && (Ms = !0), Ys.length > 0 && this.unclosedBracket(as), Ms && Ps) {
-            if (!bs)
-              for (; gs.length && (vs = gs[gs.length - 1][0], "space" === vs || "comment" === vs);) this.tokenizer.back(gs.pop());
-            this.decl(gs, bs)
-          } else this.unknownWord(gs)
+          if (this.tokenizer.endOfFile() && (Cs = !0), Es.length > 0 && this.unclosedBracket(os), Cs && ks) {
+            if (!Ps)
+              for (; Os.length && (zs = Os[Os.length - 1][0], "space" === zs || "comment" === zs);) this.tokenizer.back(Os.pop());
+            this.decl(Os, Ps)
+          } else this.unknownWord(Os)
         }
         parse() {
           let ss;
@@ -2669,44 +2669,44 @@ export const modules = {
           this.endFile()
         }
         precheckMissedSemicolon() {}
-        raw(ss, Ms, qs, Ps) {
-          let as, Ys, gs, vs, Fs = qs.length,
-            zs = "",
-            Xs = !0;
-          for (let ds = 0; ds < Fs; ds += 1) as = qs[ds], Ys = as[0], "space" !== Ys || ds !== Fs - 1 || Ps ? "comment" === Ys ? (vs = qs[ds - 1] ? qs[ds - 1][0] : "empty", gs = qs[ds + 1] ? qs[ds + 1][0] : "empty", bs[vs] || bs[gs] || "," === zs.slice(-1) ? Xs = !1 : zs += as[1]) : zs += as[1] : Xs = !1;
-          if (!Xs) {
-            let Ps = qs.reduce(((ss, Ms) => ss + Ms[1]), "");
-            ss.raws[Ms] = {
-              raw: Ps,
-              value: zs
+        raw(ss, Cs, ts, ks) {
+          let os, Es, Os, zs, hs = ts.length,
+            ps = "",
+            xs = !0;
+          for (let Ds = 0; Ds < hs; Ds += 1) os = ts[Ds], Es = os[0], "space" !== Es || Ds !== hs - 1 || ks ? "comment" === Es ? (zs = ts[Ds - 1] ? ts[Ds - 1][0] : "empty", Os = ts[Ds + 1] ? ts[Ds + 1][0] : "empty", Ps[zs] || Ps[Os] || "," === ps.slice(-1) ? xs = !1 : ps += os[1]) : ps += os[1] : xs = !1;
+          if (!xs) {
+            let ks = ts.reduce(((ss, Cs) => ss + Cs[1]), "");
+            ss.raws[Cs] = {
+              raw: ks,
+              value: ps
             }
           }
-          ss[Ms] = zs
+          ss[Cs] = ps
         }
         rule(ss) {
           ss.pop();
-          let Ms = new Ys;
-          this.init(Ms, ss[0][2]), Ms.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(Ms, "selector", ss), this.current = Ms
+          let Cs = new Es;
+          this.init(Cs, ss[0][2]), Cs.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(Cs, "selector", ss), this.current = Cs
         }
         spacesAndCommentsFromEnd(ss) {
-          let Ms, qs = "";
-          for (; ss.length && (Ms = ss[ss.length - 1][0], "space" === Ms || "comment" === Ms);) qs = ss.pop()[1] + qs;
-          return qs
+          let Cs, ts = "";
+          for (; ss.length && (Cs = ss[ss.length - 1][0], "space" === Cs || "comment" === Cs);) ts = ss.pop()[1] + ts;
+          return ts
         }
         spacesAndCommentsFromStart(ss) {
-          let Ms, qs = "";
-          for (; ss.length && (Ms = ss[0][0], "space" === Ms || "comment" === Ms);) qs += ss.shift()[1];
-          return qs
+          let Cs, ts = "";
+          for (; ss.length && (Cs = ss[0][0], "space" === Cs || "comment" === Cs);) ts += ss.shift()[1];
+          return ts
         }
         spacesFromEnd(ss) {
-          let Ms, qs = "";
-          for (; ss.length && (Ms = ss[ss.length - 1][0], "space" === Ms);) qs = ss.pop()[1] + qs;
-          return qs
+          let Cs, ts = "";
+          for (; ss.length && (Cs = ss[ss.length - 1][0], "space" === Cs);) ts = ss.pop()[1] + ts;
+          return ts
         }
-        stringFrom(ss, Ms) {
-          let qs = "";
-          for (let Ps = Ms; Ps < ss.length; Ps++) qs += ss[Ps][1];
-          return ss.splice(Ms, ss.length - Ms), qs
+        stringFrom(ss, Cs) {
+          let ts = "";
+          for (let ks = Cs; ks < ss.length; ks++) ts += ss[ks][1];
+          return ss.splice(Cs, ss.length - Cs), ts
         }
         unclosedBlock() {
           let ss = this.current.source.start;
@@ -2733,44 +2733,44 @@ export const modules = {
             offset: ss[0][2] + ss[0][1].length
           })
         }
-        unnamedAtrule(ss, Ms) {
+        unnamedAtrule(ss, Cs) {
           throw this.input.error("At-rule without name", {
-            offset: Ms[2]
+            offset: Cs[2]
           }, {
-            offset: Ms[2] + Ms[1].length
+            offset: Cs[2] + Cs[1].length
           })
         }
       }
     }
 
-    function Nq() {
-      if (oq) return dq;
-      oq = 1;
-      let ss = Lq(),
-        Ms = hq(),
-        qs = Iq();
+    function Yt() {
+      if (qt) return Dt;
+      qt = 1;
+      let ss = gt(),
+        Cs = It(),
+        ts = Kt();
 
-      function Ps(ss, Ps) {
-        let as = new qs(ss, Ps),
-          Ys = new Ms(as);
+      function ks(ss, ks) {
+        let os = new ts(ss, ks),
+          Es = new Cs(os);
         try {
-          Ys.parse()
-        } catch (bs) {
-          throw bs
+          Es.parse()
+        } catch (Ps) {
+          throw Ps
         }
-        return Ys.root
+        return Es.root
       }
-      return dq = Ps, Ps.default = Ps, ss.registerParse(Ps), dq
+      return Dt = ks, ks.default = ks, ss.registerParse(ks), Dt
     }
 
-    function uq() {
-      if (Oq) return Bq;
-      Oq = 1;
+    function dt() {
+      if (Ht) return ft;
+      Ht = 1;
       let {
         isClean: ss,
-        my: Ms
-      } = Eq(), qs = kq(), Ps = Sq(), as = Lq(), Ys = Tq(), bs = (lq(), fq()), gs = Nq(), vs = yq();
-      const Fs = {
+        my: Cs
+      } = lt(), ts = Rt(), ks = Gt(), os = gt(), Es = Ut(), Ps = (yt(), it()), Os = Yt(), zs = Zt();
+      const hs = {
           atrule: "AtRule",
           comment: "Comment",
           decl: "Declaration",
@@ -2778,7 +2778,7 @@ export const modules = {
           root: "Root",
           rule: "Rule"
         },
-        zs = {
+        ps = {
           AtRule: !0,
           AtRuleExit: !0,
           Comment: !0,
@@ -2796,27 +2796,27 @@ export const modules = {
           Rule: !0,
           RuleExit: !0
         },
-        Xs = {
+        xs = {
           Once: !0,
           postcssPlugin: !0,
           prepare: !0
         };
 
-      function ds(ss) {
+      function Ds(ss) {
         return "object" === typeof ss && "function" === typeof ss.then
       }
 
-      function os(ss) {
-        let Ms = !1,
-          qs = Fs[ss.type];
-        return "decl" === ss.type ? Ms = ss.prop.toLowerCase() : "atrule" === ss.type && (Ms = ss.name.toLowerCase()), Ms && ss.append ? [qs, qs + "-" + Ms, 0, qs + "Exit", qs + "Exit-" + Ms] : Ms ? [qs, qs + "-" + Ms, qs + "Exit", qs + "Exit-" + Ms] : ss.append ? [qs, 0, qs + "Exit"] : [qs, qs + "Exit"]
+      function qs(ss) {
+        let Cs = !1,
+          ts = hs[ss.type];
+        return "decl" === ss.type ? Cs = ss.prop.toLowerCase() : "atrule" === ss.type && (Cs = ss.name.toLowerCase()), Cs && ss.append ? [ts, ts + "-" + Cs, 0, ts + "Exit", ts + "Exit-" + Cs] : Cs ? [ts, ts + "-" + Cs, ts + "Exit", ts + "Exit-" + Cs] : ss.append ? [ts, 0, ts + "Exit"] : [ts, ts + "Exit"]
       }
 
-      function Bs(ss) {
-        let Ms;
-        return Ms = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : os(ss), {
+      function fs(ss) {
+        let Cs;
+        return Cs = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : qs(ss), {
           eventIndex: 0,
-          events: Ms,
+          events: Cs,
           iterator: 0,
           node: ss,
           visitorIndex: 0,
@@ -2824,29 +2824,29 @@ export const modules = {
         }
       }
 
-      function Os(Ms) {
-        return Ms[ss] = !1, Ms.nodes && Ms.nodes.forEach((ss => Os(ss))), Ms
+      function Hs(Cs) {
+        return Cs[ss] = !1, Cs.nodes && Cs.nodes.forEach((ss => Hs(ss))), Cs
       }
-      let is = {};
-      class Ds {
-        constructor(ss, qs, Ps) {
-          let Ys;
-          if (this.stringified = !1, this.processed = !1, "object" !== typeof qs || null === qs || "root" !== qs.type && "document" !== qs.type)
-            if (qs instanceof Ds || qs instanceof bs) Ys = Os(qs.root), qs.map && ("undefined" === typeof Ps.map && (Ps.map = {}), Ps.map.inline || (Ps.map.inline = !1), Ps.map.prev = qs.map);
+      let Ts = {};
+      class Ms {
+        constructor(ss, ts, ks) {
+          let Es;
+          if (this.stringified = !1, this.processed = !1, "object" !== typeof ts || null === ts || "root" !== ts.type && "document" !== ts.type)
+            if (ts instanceof Ms || ts instanceof Ps) Es = Hs(ts.root), ts.map && ("undefined" === typeof ks.map && (ks.map = {}), ks.map.inline || (ks.map.inline = !1), ks.map.prev = ts.map);
             else {
-              let ss = gs;
-              Ps.syntax && (ss = Ps.syntax.parse), Ps.parser && (ss = Ps.parser), ss.parse && (ss = ss.parse);
+              let ss = Os;
+              ks.syntax && (ss = ks.syntax.parse), ks.parser && (ss = ks.parser), ss.parse && (ss = ss.parse);
               try {
-                Ys = ss(qs, Ps)
-              } catch (vs) {
-                this.processed = !0, this.error = vs
+                Es = ss(ts, ks)
+              } catch (zs) {
+                this.processed = !0, this.error = zs
               }
-              Ys && !Ys[Ms] && as.rebuild(Ys)
+              Es && !Es[Cs] && os.rebuild(Es)
             }
-          else Ys = Os(qs);
-          this.result = new bs(ss, Ys, Ps), this.helpers = {
-            ...is,
-            postcss: is,
+          else Es = Hs(ts);
+          this.result = new Ps(ss, Es, ks), this.helpers = {
+            ...Ts,
+            postcss: Ts,
             result: this.result
           }, this.plugins = this.processor.plugins.map((ss => "object" === typeof ss && ss.prepare ? {
             ...ss,
@@ -2863,67 +2863,67 @@ export const modules = {
         getAsyncError() {
           throw new Error("Use process(css).then(cb) to work with async plugins")
         }
-        handleError(ss, Ms) {
-          let qs = this.result.lastPlugin;
+        handleError(ss, Cs) {
+          let ts = this.result.lastPlugin;
           try {
-            Ms && Ms.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? qs.postcssVersion : (ss.plugin = qs.postcssPlugin, ss.setMessage())
-          } catch (Ps) {
-            console && console.error && console.error(Ps)
+            Cs && Cs.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? ts.postcssVersion : (ss.plugin = ts.postcssPlugin, ss.setMessage())
+          } catch (ks) {
+            console && console.error && console.error(ks)
           }
           return ss
         }
         prepareVisitors() {
           this.listeners = {};
-          let ss = (ss, Ms, qs) => {
-            this.listeners[Ms] || (this.listeners[Ms] = []), this.listeners[Ms].push([ss, qs])
+          let ss = (ss, Cs, ts) => {
+            this.listeners[Cs] || (this.listeners[Cs] = []), this.listeners[Cs].push([ss, ts])
           };
-          for (let Ms of this.plugins)
-            if ("object" === typeof Ms)
-              for (let qs in Ms) {
-                if (!zs[qs] && /^[A-Z]/.test(qs)) throw new Error(`Unknown event ${qs} in ${Ms.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
-                if (!Xs[qs])
-                  if ("object" === typeof Ms[qs])
-                    for (let Ps in Ms[qs]) ss(Ms, "*" === Ps ? qs : qs + "-" + Ps.toLowerCase(), Ms[qs][Ps]);
-                  else "function" === typeof Ms[qs] && ss(Ms, qs, Ms[qs])
+          for (let Cs of this.plugins)
+            if ("object" === typeof Cs)
+              for (let ts in Cs) {
+                if (!ps[ts] && /^[A-Z]/.test(ts)) throw new Error(`Unknown event ${ts} in ${Cs.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
+                if (!xs[ts])
+                  if ("object" === typeof Cs[ts])
+                    for (let ks in Cs[ts]) ss(Cs, "*" === ks ? ts : ts + "-" + ks.toLowerCase(), Cs[ts][ks]);
+                  else "function" === typeof Cs[ts] && ss(Cs, ts, Cs[ts])
               }
           this.hasListener = Object.keys(this.listeners).length > 0
         }
         async runAsync() {
           this.plugin = 0;
           for (let ss = 0; ss < this.plugins.length; ss++) {
-            let qs = this.plugins[ss],
-              Ps = this.runOnRoot(qs);
-            if (ds(Ps)) try {
-              await Ps
-            } catch (Ms) {
-              throw this.handleError(Ms)
+            let ts = this.plugins[ss],
+              ks = this.runOnRoot(ts);
+            if (Ds(ks)) try {
+              await ks
+            } catch (Cs) {
+              throw this.handleError(Cs)
             }
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let Ms = this.result.root;
-            for (; !Ms[ss];) {
-              Ms[ss] = !0;
-              let Ps = [Bs(Ms)];
-              for (; Ps.length > 0;) {
-                let ss = this.visitTick(Ps);
-                if (ds(ss)) try {
+            let Cs = this.result.root;
+            for (; !Cs[ss];) {
+              Cs[ss] = !0;
+              let ks = [fs(Cs)];
+              for (; ks.length > 0;) {
+                let ss = this.visitTick(ks);
+                if (Ds(ss)) try {
                   await ss
-                } catch (qs) {
-                  let ss = Ps[Ps.length - 1].node;
-                  throw this.handleError(qs, ss)
+                } catch (ts) {
+                  let ss = ks[ks.length - 1].node;
+                  throw this.handleError(ts, ss)
                 }
               }
             }
             if (this.listeners.OnceExit)
-              for (let [ss, Ps] of this.listeners.OnceExit) {
+              for (let [ss, ks] of this.listeners.OnceExit) {
                 this.result.lastPlugin = ss;
                 try {
-                  if ("document" === Ms.type) {
-                    let ss = Ms.nodes.map((ss => Ps(ss, this.helpers)));
+                  if ("document" === Cs.type) {
+                    let ss = Cs.nodes.map((ss => ks(ss, this.helpers)));
                     await Promise.all(ss)
-                  } else await Ps(Ms, this.helpers)
-                } catch (qs) {
-                  throw this.handleError(qs)
+                  } else await ks(Cs, this.helpers)
+                } catch (ts) {
+                  throw this.handleError(ts)
                 }
               }
           }
@@ -2934,14 +2934,14 @@ export const modules = {
           try {
             if ("object" === typeof ss && ss.Once) {
               if ("document" === this.result.root.type) {
-                let Ms = this.result.root.nodes.map((Ms => ss.Once(Ms, this.helpers)));
-                return ds(Ms[0]) ? Promise.all(Ms) : Ms
+                let Cs = this.result.root.nodes.map((Cs => ss.Once(Cs, this.helpers)));
+                return Ds(Cs[0]) ? Promise.all(Cs) : Cs
               }
               return ss.Once(this.result.root, this.helpers)
             }
             if ("function" === typeof ss) return ss(this.result.root, this.result)
-          } catch (Ms) {
-            throw this.handleError(Ms)
+          } catch (Cs) {
+            throw this.handleError(Cs)
           }
         }
         stringify() {
@@ -2949,87 +2949,87 @@ export const modules = {
           if (this.stringified) return this.result;
           this.stringified = !0, this.sync();
           let ss = this.result.opts,
-            Ms = Ps;
-          ss.syntax && (Ms = ss.syntax.stringify), ss.stringifier && (Ms = ss.stringifier), Ms.stringify && (Ms = Ms.stringify);
-          let as = new qs(Ms, this.result.root, this.result.opts).generate();
-          return this.result.css = as[0], this.result.map = as[1], this.result
+            Cs = ks;
+          ss.syntax && (Cs = ss.syntax.stringify), ss.stringifier && (Cs = ss.stringifier), Cs.stringify && (Cs = Cs.stringify);
+          let os = new ts(Cs, this.result.root, this.result.opts).generate();
+          return this.result.css = os[0], this.result.map = os[1], this.result
         }
         sync() {
           if (this.error) throw this.error;
           if (this.processed) return this.result;
           if (this.processed = !0, this.processing) throw this.getAsyncError();
           for (let ss of this.plugins) {
-            if (ds(this.runOnRoot(ss))) throw this.getAsyncError()
+            if (Ds(this.runOnRoot(ss))) throw this.getAsyncError()
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let Ms = this.result.root;
-            for (; !Ms[ss];) Ms[ss] = !0, this.walkSync(Ms);
+            let Cs = this.result.root;
+            for (; !Cs[ss];) Cs[ss] = !0, this.walkSync(Cs);
             if (this.listeners.OnceExit)
-              if ("document" === Ms.type)
-                for (let ss of Ms.nodes) this.visitSync(this.listeners.OnceExit, ss);
-              else this.visitSync(this.listeners.OnceExit, Ms)
+              if ("document" === Cs.type)
+                for (let ss of Cs.nodes) this.visitSync(this.listeners.OnceExit, ss);
+              else this.visitSync(this.listeners.OnceExit, Cs)
           }
           return this.result
         }
-        then(ss, Ms) {
-          return this.async().then(ss, Ms)
+        then(ss, Cs) {
+          return this.async().then(ss, Cs)
         }
         toString() {
           return this.css
         }
-        visitSync(ss, Ms) {
-          for (let [Ps, as] of ss) {
+        visitSync(ss, Cs) {
+          for (let [ks, os] of ss) {
             let ss;
-            this.result.lastPlugin = Ps;
+            this.result.lastPlugin = ks;
             try {
-              ss = as(Ms, this.helpers)
-            } catch (qs) {
-              throw this.handleError(qs, Ms.proxyOf)
+              ss = os(Cs, this.helpers)
+            } catch (ts) {
+              throw this.handleError(ts, Cs.proxyOf)
             }
-            if ("root" !== Ms.type && "document" !== Ms.type && !Ms.parent) return !0;
-            if (ds(ss)) throw this.getAsyncError()
+            if ("root" !== Cs.type && "document" !== Cs.type && !Cs.parent) return !0;
+            if (Ds(ss)) throw this.getAsyncError()
           }
         }
-        visitTick(Ms) {
-          let qs = Ms[Ms.length - 1],
+        visitTick(Cs) {
+          let ts = Cs[Cs.length - 1],
             {
-              node: Ps,
-              visitors: as
-            } = qs;
-          if ("root" !== Ps.type && "document" !== Ps.type && !Ps.parent) return void Ms.pop();
-          if (as.length > 0 && qs.visitorIndex < as.length) {
-            let [ss, Ms] = as[qs.visitorIndex];
-            qs.visitorIndex += 1, qs.visitorIndex === as.length && (qs.visitors = [], qs.visitorIndex = 0), this.result.lastPlugin = ss;
+              node: ks,
+              visitors: os
+            } = ts;
+          if ("root" !== ks.type && "document" !== ks.type && !ks.parent) return void Cs.pop();
+          if (os.length > 0 && ts.visitorIndex < os.length) {
+            let [ss, Cs] = os[ts.visitorIndex];
+            ts.visitorIndex += 1, ts.visitorIndex === os.length && (ts.visitors = [], ts.visitorIndex = 0), this.result.lastPlugin = ss;
             try {
-              return Ms(Ps.toProxy(), this.helpers)
-            } catch (bs) {
-              throw this.handleError(bs, Ps)
+              return Cs(ks.toProxy(), this.helpers)
+            } catch (Ps) {
+              throw this.handleError(Ps, ks)
             }
           }
-          if (0 !== qs.iterator) {
-            let as, Ys = qs.iterator;
-            for (; as = Ps.nodes[Ps.indexes[Ys]];)
-              if (Ps.indexes[Ys] += 1, !as[ss]) return as[ss] = !0, void Ms.push(Bs(as));
-            qs.iterator = 0, delete Ps.indexes[Ys]
+          if (0 !== ts.iterator) {
+            let os, Es = ts.iterator;
+            for (; os = ks.nodes[ks.indexes[Es]];)
+              if (ks.indexes[Es] += 1, !os[ss]) return os[ss] = !0, void Cs.push(fs(os));
+            ts.iterator = 0, delete ks.indexes[Es]
           }
-          let Ys = qs.events;
-          for (; qs.eventIndex < Ys.length;) {
-            let Ms = Ys[qs.eventIndex];
-            if (qs.eventIndex += 1, 0 === Ms) return void(Ps.nodes && Ps.nodes.length && (Ps[ss] = !0, qs.iterator = Ps.getIterator()));
-            if (this.listeners[Ms]) return void(qs.visitors = this.listeners[Ms])
+          let Es = ts.events;
+          for (; ts.eventIndex < Es.length;) {
+            let Cs = Es[ts.eventIndex];
+            if (ts.eventIndex += 1, 0 === Cs) return void(ks.nodes && ks.nodes.length && (ks[ss] = !0, ts.iterator = ks.getIterator()));
+            if (this.listeners[Cs]) return void(ts.visitors = this.listeners[Cs])
           }
-          Ms.pop()
+          Cs.pop()
         }
-        walkSync(Ms) {
-          Ms[ss] = !0;
-          let qs = os(Ms);
-          for (let Ps of qs)
-            if (0 === Ps) Ms.nodes && Ms.each((Ms => {
-              Ms[ss] || this.walkSync(Ms)
+        walkSync(Cs) {
+          Cs[ss] = !0;
+          let ts = qs(Cs);
+          for (let ks of ts)
+            if (0 === ks) Cs.nodes && Cs.each((Cs => {
+              Cs[ss] || this.walkSync(Cs)
             }));
             else {
-              let ss = this.listeners[Ps];
-              if (ss && this.visitSync(ss, Ms.toProxy())) return
+              let ss = this.listeners[ks];
+              if (ss && this.visitSync(ss, Cs.toProxy())) return
             }
         }
         warnings() {
@@ -3060,36 +3060,36 @@ export const modules = {
           return "LazyResult"
         }
       }
-      return Ds.registerPostcss = ss => {
-        is = ss
-      }, Bq = Ds, Ds.default = Ds, vs.registerLazyResult(Ds), Ys.registerLazyResult(Ds), Bq
+      return Ms.registerPostcss = ss => {
+        Ts = ss
+      }, ft = Ms, Ms.default = Ms, zs.registerLazyResult(Ms), Es.registerLazyResult(Ms), ft
     }
 
-    function Vq() {
-      if (tq) return Dq;
-      tq = 1;
+    function et() {
+      if (Xt) return wt;
+      Xt = 1;
       let ss = function() {
-          if (iq) return Jq;
-          iq = 1;
-          let ss = kq(),
-            Ms = Sq(),
-            qs = (lq(), Nq());
-          const Ps = fq();
-          class as {
-            constructor(qs, as, Ys) {
-              let bs;
-              as = as.toString(), this.stringified = !1, this._processor = qs, this._css = as, this._opts = Ys, this._map = void 0;
-              let gs = Ms;
-              this.result = new Ps(this._processor, bs, this._opts), this.result.css = as;
-              let vs = this;
+          if (Mt) return Tt;
+          Mt = 1;
+          let ss = Rt(),
+            Cs = Gt(),
+            ts = (yt(), Yt());
+          const ks = it();
+          class os {
+            constructor(ts, os, Es) {
+              let Ps;
+              os = os.toString(), this.stringified = !1, this._processor = ts, this._css = os, this._opts = Es, this._map = void 0;
+              let Os = Cs;
+              this.result = new ks(this._processor, Ps, this._opts), this.result.css = os;
+              let zs = this;
               Object.defineProperty(this.result, "root", {
-                get: () => vs.root
+                get: () => zs.root
               });
-              let Fs = new ss(gs, bs, this._opts, as);
-              if (Fs.isMap()) {
-                let [ss, Ms] = Fs.generate();
-                ss && (this.result.css = ss), Ms && (this.result.map = Ms)
-              } else Fs.clearAnnotation(), this.result.css = Fs.css
+              let hs = new ss(Os, Ps, this._opts, os);
+              if (hs.isMap()) {
+                let [ss, Cs] = hs.generate();
+                ss && (this.result.css = ss), Cs && (this.result.map = Cs)
+              } else hs.clearAnnotation(), this.result.css = hs.css
             }
             async () {
               return this.error ? Promise.reject(this.error) : Promise.resolve(this.result)
@@ -3102,8 +3102,8 @@ export const modules = {
               if (this.error) throw this.error;
               return this.result
             }
-            then(ss, Ms) {
-              return this.async().then(ss, Ms)
+            then(ss, Cs) {
+              return this.async().then(ss, Cs)
             }
             toString() {
               return this._css
@@ -3131,11 +3131,11 @@ export const modules = {
             }
             get root() {
               if (this._root) return this._root;
-              let ss, Ms = qs;
+              let ss, Cs = ts;
               try {
-                ss = Ms(this._css, this._opts)
-              } catch (Ps) {
-                this.error = Ps
+                ss = Cs(this._css, this._opts)
+              } catch (ks) {
+                this.error = ks
               }
               if (this.error) throw this.error;
               return this._root = ss, ss
@@ -3144,113 +3144,113 @@ export const modules = {
               return "NoWorkResult"
             }
           }
-          return Jq = as, as.default = as, Jq
+          return Tt = os, os.default = os, Tt
         }(),
-        Ms = uq(),
-        qs = Tq(),
-        Ps = yq();
-      class as {
+        Cs = dt(),
+        ts = Ut(),
+        ks = Zt();
+      class os {
         constructor() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
           this.version = "8.4.38", this.plugins = this.normalize(ss)
         }
         normalize(ss) {
-          let Ms = [];
-          for (let qs of ss)
-            if (!0 === qs.postcss ? qs = qs() : qs.postcss && (qs = qs.postcss), "object" === typeof qs && Array.isArray(qs.plugins)) Ms = Ms.concat(qs.plugins);
-            else if ("object" === typeof qs && qs.postcssPlugin) Ms.push(qs);
-          else if ("function" === typeof qs) Ms.push(qs);
+          let Cs = [];
+          for (let ts of ss)
+            if (!0 === ts.postcss ? ts = ts() : ts.postcss && (ts = ts.postcss), "object" === typeof ts && Array.isArray(ts.plugins)) Cs = Cs.concat(ts.plugins);
+            else if ("object" === typeof ts && ts.postcssPlugin) Cs.push(ts);
+          else if ("function" === typeof ts) Cs.push(ts);
           else {
-            if ("object" !== typeof qs || !qs.parse && !qs.stringify) throw new Error(qs + " is not a PostCSS plugin")
+            if ("object" !== typeof ts || !ts.parse && !ts.stringify) throw new Error(ts + " is not a PostCSS plugin")
           }
-          return Ms
+          return Cs
         }
-        process(qs) {
-          let Ps = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return this.plugins.length || Ps.parser || Ps.stringifier || Ps.syntax ? new Ms(this, qs, Ps) : new ss(this, qs, Ps)
+        process(ts) {
+          let ks = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return this.plugins.length || ks.parser || ks.stringifier || ks.syntax ? new Cs(this, ts, ks) : new ss(this, ts, ks)
         }
         use(ss) {
           return this.plugins = this.plugins.concat(this.normalize([ss])), this
         }
       }
-      return Dq = as, as.default = as, Ps.registerProcessor(as), qs.registerProcessor(as), Dq
+      return wt = os, os.default = os, ks.registerProcessor(os), ts.registerProcessor(os), wt
     }
-    const wq = BM(function() {
-      if (Qq) return Uq;
-      Qq = 1;
-      let ss = UM(),
-        Ms = Hq(),
-        qs = uq(),
-        Ps = Lq(),
-        as = Vq(),
-        Ys = Sq(),
-        bs = function() {
-          if (Zq) return Gq;
-          Zq = 1;
-          let ss = Hq(),
-            Ms = nq(),
-            qs = xq(),
-            Ps = Rq(),
-            as = Iq(),
-            Ys = yq(),
-            bs = eq();
+    const Nt = fC(function() {
+      if (nt) return ut;
+      nt = 1;
+      let ss = uC(),
+        Cs = Bt(),
+        ts = dt(),
+        ks = gt(),
+        os = et(),
+        Es = Gt(),
+        Ps = function() {
+          if (St) return At;
+          St = 1;
+          let ss = Bt(),
+            Cs = ct(),
+            ts = Lt(),
+            ks = rt(),
+            os = Kt(),
+            Es = Zt(),
+            Ps = Jt();
 
-          function gs(vs, Fs) {
-            if (Array.isArray(vs)) return vs.map((ss => gs(ss)));
+          function Os(zs, hs) {
+            if (Array.isArray(zs)) return zs.map((ss => Os(ss)));
             let {
-              inputs: zs,
-              ...Xs
-            } = vs;
-            if (zs) {
-              Fs = [];
-              for (let ss of zs) {
-                let qs = {
+              inputs: ps,
+              ...xs
+            } = zs;
+            if (ps) {
+              hs = [];
+              for (let ss of ps) {
+                let ts = {
                   ...ss,
-                  __proto__: as.prototype
+                  __proto__: os.prototype
                 };
-                qs.map && (qs.map = {
-                  ...qs.map,
-                  __proto__: Ms.prototype
-                }), Fs.push(qs)
+                ts.map && (ts.map = {
+                  ...ts.map,
+                  __proto__: Cs.prototype
+                }), hs.push(ts)
               }
             }
-            if (Xs.nodes && (Xs.nodes = vs.nodes.map((ss => gs(ss, Fs)))), Xs.source) {
+            if (xs.nodes && (xs.nodes = zs.nodes.map((ss => Os(ss, hs)))), xs.source) {
               let {
                 inputId: ss,
-                ...Ms
-              } = Xs.source;
-              Xs.source = Ms, null != ss && (Xs.source.input = Fs[ss])
+                ...Cs
+              } = xs.source;
+              xs.source = Cs, null != ss && (xs.source.input = hs[ss])
             }
-            if ("root" === Xs.type) return new Ys(Xs);
-            if ("decl" === Xs.type) return new ss(Xs);
-            if ("rule" === Xs.type) return new bs(Xs);
-            if ("comment" === Xs.type) return new qs(Xs);
-            if ("atrule" === Xs.type) return new Ps(Xs);
-            throw new Error("Unknown node type: " + vs.type)
+            if ("root" === xs.type) return new Es(xs);
+            if ("decl" === xs.type) return new ss(xs);
+            if ("rule" === xs.type) return new Ps(xs);
+            if ("comment" === xs.type) return new ts(xs);
+            if ("atrule" === xs.type) return new ks(xs);
+            throw new Error("Unknown node type: " + zs.type)
           }
-          return Gq = gs, gs.default = gs, Gq
+          return At = Os, Os.default = Os, At
         }(),
-        gs = Tq(),
-        vs = Aq(),
-        Fs = xq(),
-        zs = Rq(),
-        Xs = fq(),
-        ds = Iq(),
-        os = Nq(),
-        Bs = Cq(),
-        Os = eq(),
-        is = yq(),
-        Ds = pq();
+        Os = Ut(),
+        zs = Wt(),
+        hs = Lt(),
+        ps = rt(),
+        xs = it(),
+        Ds = Kt(),
+        qs = Yt(),
+        fs = Qt(),
+        Hs = Jt(),
+        Ts = Zt(),
+        Ms = Ft();
 
-      function ts() {
-        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-        return 1 === Ms.length && Array.isArray(Ms[0]) && (Ms = Ms[0]), new as(Ms)
+      function ws() {
+        for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+        return 1 === Cs.length && Array.isArray(Cs[0]) && (Cs = Cs[0]), new os(Cs)
       }
-      return ts.plugin = function(ss, Ms) {
-        let qs, Ps = !1;
+      return ws.plugin = function(ss, Cs) {
+        let ts, ks = !1;
 
-        function Ys() {
-          console && console.warn && !Ps && (Ps = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
+        function Es() {
+          console && console.warn && !ks && (ks = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
             NODE_ENV: "production",
             PUBLIC_URL: "",
             WDS_SOCKET_HOST: void 0,
@@ -3267,18 +3267,18 @@ export const modules = {
             FAST_REFRESH: !0,
             REACT_APP_DEV_URLS: "false"
           }.LANG.startsWith("cn") && console.warn(ss + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
-          let qs = Ms(...arguments);
-          return qs.postcssPlugin = ss, qs.postcssVersion = (new as).version, qs
+          let ts = Cs(...arguments);
+          return ts.postcssPlugin = ss, ts.postcssVersion = (new os).version, ts
         }
-        return Object.defineProperty(Ys, "postcss", {
-          get: () => (qs || (qs = Ys()), qs)
-        }), Ys.process = function(ss, Ms, qs) {
-          return ts([Ys(qs)]).process(ss, Ms)
-        }, Ys
-      }, ts.stringify = Ys, ts.parse = os, ts.fromJSON = bs, ts.list = Bs, ts.comment = ss => new Fs(ss), ts.atRule = ss => new zs(ss), ts.decl = ss => new Ms(ss), ts.rule = ss => new Os(ss), ts.root = ss => new is(ss), ts.document = ss => new gs(ss), ts.CssSyntaxError = ss, ts.Declaration = Ms, ts.Wm = Ps, ts.Processor = as, ts.Document = gs, ts.Comment = Fs, ts.Warning = vs, ts.AtRule = zs, ts.Result = Xs, ts.Input = ds, ts.Rule = Os, ts.Root = is, ts.Node = Ds, qs.registerPostcss(ts), Uq = ts, ts.default = ts, Uq
+        return Object.defineProperty(Es, "postcss", {
+          get: () => (ts || (ts = Es()), ts)
+        }), Es.process = function(ss, Cs, ts) {
+          return ws([Es(ts)]).process(ss, Cs)
+        }, Es
+      }, ws.stringify = Es, ws.parse = qs, ws.fromJSON = Ps, ws.list = fs, ws.comment = ss => new hs(ss), ws.atRule = ss => new ps(ss), ws.decl = ss => new Cs(ss), ws.rule = ss => new Hs(ss), ws.root = ss => new Ts(ss), ws.document = ss => new Os(ss), ws.CssSyntaxError = ss, ws.Declaration = Cs, ws.p_ = ks, ws.Processor = os, ws.Document = Os, ws.Comment = hs, ws.Warning = zs, ws.AtRule = ps, ws.Result = xs, ws.Input = Ds, ws.Rule = Hs, ws.Root = Ts, ws.Node = Ms, ts.registerPostcss(ws), ut = ws, ws.default = ws, ut
     }());
-    wq.stringify, wq.fromJSON, wq.plugin, wq.parse, wq.list, wq.document, wq.comment, wq.atRule, wq.rule, wq.decl, wq.root, wq.CssSyntaxError, wq.Declaration, wq.Wm, wq.Processor, wq.Document, wq.Comment, wq.Warning, wq.AtRule, wq.Result, wq.Input, wq.Rule, wq.Root, wq.Node;
-    const rq = {
+    Nt.stringify, Nt.fromJSON, Nt.plugin, Nt.parse, Nt.list, Nt.document, Nt.comment, Nt.atRule, Nt.rule, Nt.decl, Nt.root, Nt.CssSyntaxError, Nt.Declaration, Nt.p_, Nt.Processor, Nt.Document, Nt.Comment, Nt.Warning, Nt.AtRule, Nt.Result, Nt.Input, Nt.Rule, Nt.Root, Nt.Node;
+    const mt = {
       script: "noscript",
       altglyph: "altGlyph",
       altglyphdef: "altGlyphDef",
@@ -3318,272 +3318,272 @@ export const modules = {
       radialgradient: "radialGradient"
     };
 
-    function jq(ss, Ms) {
-      const qs = null == Ms ? void 0 : Ms.stylesWithHoverClass.get(ss);
-      if (qs) return qs;
-      let Ps = ss;
+    function jt(ss, Cs) {
+      const ts = null == Cs ? void 0 : Cs.stylesWithHoverClass.get(ss);
+      if (ts) return ts;
+      let ks = ss;
       try {
-        Ps = wq([dM, oM]).process(ss).css
-      } catch (as) {
-        console.warn("Failed to adapt css for replay", as)
+        ks = Nt([DC, qC]).process(ss).css
+      } catch (os) {
+        console.warn("Failed to adapt css for replay", os)
       }
-      return null == Ms || Ms.stylesWithHoverClass.set(ss, Ps), Ps
+      return null == Cs || Cs.stylesWithHoverClass.set(ss, ks), ks
     }
 
-    function mq() {
+    function sk() {
       return {
         stylesWithHoverClass: new Map
       }
     }
-    const sP = "rrweb-snapshot.createSandboxedIframe() requires root to be connected to a document before creating a sandboxed iframe.",
-      MP = new WeakSet;
+    const Ck = "rrweb-snapshot.createSandboxedIframe() requires root to be connected to a document before creating a sandboxed iframe.",
+      tk = new WeakSet;
 
-    function qP(ss) {
+    function kk(ss) {
       if (ss.UNSAFE_allowUnprotectedRebuild) return;
-      const Ms = ss.doc.defaultView;
-      if (Ms && (!MP.has(ss.doc) || ! function(ss) {
+      const Cs = ss.doc.defaultView;
+      if (Cs && (!tk.has(ss.doc) || ! function(ss) {
           if (!ss || "IFRAME" !== ss.tagName) return !1;
           if (!("sandbox" in ss)) return !1;
-          const Ms = Array.from(ss.sandbox);
-          return 1 === Ms.length && "allow-same-origin" === Ms[0]
-        }(Ms.frameElement))) throw new Error("rrweb-snapshot.rebuild() cannot rebuild into an unprotected browser document. Use rebuildIntoSandboxedIframe() or set UNSAFE_allowUnprotectedRebuild: true only when you accept the script-execution risk.")
+          const Cs = Array.from(ss.sandbox);
+          return 1 === Cs.length && "allow-same-origin" === Cs[0]
+        }(Cs.frameElement))) throw new Error("rrweb-snapshot.rebuild() cannot rebuild into an unprotected browser document. Use rebuildIntoSandboxedIframe() or set UNSAFE_allowUnprotectedRebuild: true only when you accept the script-execution risk.")
     }
 
-    function PP(ss, Ms, qs, Ps) {
+    function Ek(ss, Cs, ts, ks) {
       const {
-        doc: as,
-        hackCss: Ys,
-        cache: bs
-      } = Ps;
-      ss.childNodes.length ? function(ss, Ms, qs, Ps) {
-        const as = [];
-        for (const zs of ss.childNodes) zs.type === vs.Text && as.push(zs);
-        const Ys = Ms.split("/* rr_split */");
-        for (; Ys.length > 1 && Ys.length > as.length;) Ys.splice(-2, 2, Ys.slice(-2).join(""));
-        let bs = "";
-        qs && (bs = jq(Ys.join(""), Ps));
-        let gs = 0,
-          Fs = -1;
-        for (let vs = 0; vs < as.length && vs !== Ys.length; vs++) {
-          const ss = as[vs];
-          let Ms = Ys[vs];
-          const Ps = vs < Ys.length - 1 ? Ys[vs + 1] : null;
-          if (qs && Ps) {
-            let ss = gs,
-              qs = Ps.length;
-            qs = Math.min(qs, 30);
-            let as = !1;
-            for (; qs > 2; qs--) {
-              const Ms = Ps.substring(0, qs),
-                Ys = bs.substring(gs).indexOf(Ms);
-              if (as = -1 !== Ys, as) {
-                ss += Ys;
+        doc: os,
+        hackCss: Es,
+        cache: Ps
+      } = ks;
+      ss.childNodes.length ? function(ss, Cs, ts, ks) {
+        const os = [];
+        for (const ps of ss.childNodes) ps.type === zs.Text && os.push(ps);
+        const Es = Cs.split("/* rr_split */");
+        for (; Es.length > 1 && Es.length > os.length;) Es.splice(-2, 2, Es.slice(-2).join(""));
+        let Ps = "";
+        ts && (Ps = jt(Es.join(""), ks));
+        let Os = 0,
+          hs = -1;
+        for (let zs = 0; zs < os.length && zs !== Es.length; zs++) {
+          const ss = os[zs];
+          let Cs = Es[zs];
+          const ks = zs < Es.length - 1 ? Es[zs + 1] : null;
+          if (ts && ks) {
+            let ss = Os,
+              ts = ks.length;
+            ts = Math.min(ts, 30);
+            let os = !1;
+            for (; ts > 2; ts--) {
+              const Cs = ks.substring(0, ts),
+                Es = Ps.substring(Os).indexOf(Cs);
+              if (os = -1 !== Es, os) {
+                ss += Es;
                 break
               }
             }
-            as || (ss += Ms.length), Ms = bs.substring(gs, ss), gs = ss
-          } else qs && (Ms = bs.substring(gs)); - 1 !== Fs && (Ms = Ms.substring(Fs)), Ps && (-1 !== Fs || Ms.endsWith("0p") && Ps.startsWith("x")) && (Fs = Ps.indexOf("}"), -1 !== Fs && (Fs += 1, Ms += Ps.substring(0, Fs))), ss.textContent = Ms
+            os || (ss += Cs.length), Cs = Ps.substring(Os, ss), Os = ss
+          } else ts && (Cs = Ps.substring(Os)); - 1 !== hs && (Cs = Cs.substring(hs)), ks && (-1 !== hs || Cs.endsWith("0p") && ks.startsWith("x")) && (hs = ks.indexOf("}"), -1 !== hs && (hs += 1, Cs += ks.substring(0, hs))), ss.textContent = Cs
         }
-      }(ss, qs, Ys, bs) : (Ys && (qs = jq(qs, bs)), Ms.appendChild(as.createTextNode(qs)))
+      }(ss, ts, Es, Ps) : (Es && (ts = jt(ts, Ps)), Cs.appendChild(os.createTextNode(ts)))
     }
 
-    function aP(ss, Ms) {
-      var qs;
+    function Pk(ss, Cs) {
+      var ts;
       const {
-        doc: Ps,
-        hackCss: as,
-        cache: Ys
-      } = Ms;
+        doc: ks,
+        hackCss: os,
+        cache: Es
+      } = Cs;
       switch (ss.type) {
-        case vs.Document:
-          return Ps.implementation.createDocument(null, "", null);
-        case vs.DocumentType:
-          return Ps.implementation.createDocumentType(ss.name || "html", ss.publicId, ss.systemId);
-        case vs.Element: {
-          const as = function(ss) {
-            let Ms = rq[ss.tagName] ? rq[ss.tagName] : ss.tagName;
-            return "link" === Ms && ss.attributes._cssText && (Ms = "style"), Ms
+        case zs.Document:
+          return ks.implementation.createDocument(null, "", null);
+        case zs.DocumentType:
+          return ks.implementation.createDocumentType(ss.name || "html", ss.publicId, ss.systemId);
+        case zs.Element: {
+          const os = function(ss) {
+            let Cs = mt[ss.tagName] ? mt[ss.tagName] : ss.tagName;
+            return "link" === Cs && ss.attributes._cssText && (Cs = "style"), Cs
           }(ss);
-          let Ys;
-          ss.isSVG ? Ys = Ps.createElementNS("http://www.w3.org/2000/svg", as) : (ss.isCustom && (null == (qs = Ps.defaultView) ? void 0 : qs.customElements) && !Ps.defaultView.customElements.get(ss.tagName) && Ps.defaultView.customElements.define(ss.tagName, class extends Ps.defaultView.HTMLElement {}), Ys = Ps.createElement(as));
-          const gs = {};
-          for (const qs in ss.attributes) {
-            if (!Object.prototype.hasOwnProperty.call(ss.attributes, qs)) continue;
-            let vs = ss.attributes[qs];
-            if (("option" !== as || "selected" !== qs || !1 !== vs) && null !== vs)
-              if (!0 === vs && (vs = ""), qs.startsWith("rr_")) gs[qs] = vs;
+          let Es;
+          ss.isSVG ? Es = ks.createElementNS("http://www.w3.org/2000/svg", os) : (ss.isCustom && (null == (ts = ks.defaultView) ? void 0 : ts.customElements) && !ks.defaultView.customElements.get(ss.tagName) && ks.defaultView.customElements.define(ss.tagName, class extends ks.defaultView.HTMLElement {}), Es = ks.createElement(os));
+          const Os = {};
+          for (const ts in ss.attributes) {
+            if (!Object.prototype.hasOwnProperty.call(ss.attributes, ts)) continue;
+            let zs = ss.attributes[ts];
+            if (("option" !== os || "selected" !== ts || !1 !== zs) && null !== zs)
+              if (!0 === zs && (zs = ""), ts.startsWith("rr_")) Os[ts] = zs;
               else {
-                if ("string" !== typeof vs);
+                if ("string" !== typeof zs);
                 else {
-                  if ("style" === as && "_cssText" === qs) {
-                    PP(ss, Ys, vs, Ms);
+                  if ("style" === os && "_cssText" === ts) {
+                    Ek(ss, Es, zs, Cs);
                     continue
                   }
-                  if ("textarea" === as && "value" === qs) {
-                    Ys.appendChild(Ps.createTextNode(vs)), ss.childNodes = [];
+                  if ("textarea" === os && "value" === ts) {
+                    Es.appendChild(ks.createTextNode(zs)), ss.childNodes = [];
                     continue
                   }
                 }
                 try {
-                  if (ss.isSVG && "xlink:href" === qs) Ys.setAttributeNS("http://www.w3.org/1999/xlink", qs, vs.toString());
-                  else if ("onload" === qs || "onclick" === qs || "onmouse" === qs.substring(0, 7)) Ys.setAttribute("_" + qs, vs.toString());
+                  if (ss.isSVG && "xlink:href" === ts) Es.setAttributeNS("http://www.w3.org/1999/xlink", ts, zs.toString());
+                  else if ("onload" === ts || "onclick" === ts || "onmouse" === ts.substring(0, 7)) Es.setAttribute("_" + ts, zs.toString());
                   else {
-                    if ("meta" === as && "Content-Security-Policy" === ss.attributes["http-equiv"] && "content" === qs) {
-                      Ys.setAttribute("csp-content", vs.toString());
+                    if ("meta" === os && "Content-Security-Policy" === ss.attributes["http-equiv"] && "content" === ts) {
+                      Es.setAttribute("csp-content", zs.toString());
                       continue
                     }
-                    "link" === as && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === as && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === Is(ss.attributes.href) || ("img" === as && ss.attributes.srcset && ss.attributes.rr_dataURL ? Ys.setAttribute("rrweb-original-srcset", ss.attributes.srcset) : Ys.setAttribute(qs, vs.toString()))
+                    "link" === os && ("preload" === ss.attributes.rel && "script" === ss.attributes.as || "modulepreload" === ss.attributes.rel) || "link" === os && "prefetch" === ss.attributes.rel && "string" === typeof ss.attributes.href && "js" === bs(ss.attributes.href) || ("img" === os && ss.attributes.srcset && ss.attributes.rr_dataURL ? Es.setAttribute("rrweb-original-srcset", ss.attributes.srcset) : Es.setAttribute(ts, zs.toString()))
                   }
-                } catch (bs) {}
+                } catch (Ps) {}
               }
           }
-          for (const Ms in gs) {
-            const qs = gs[Ms];
-            if ("canvas" === as && "rr_dataURL" === Ms) {
-              const ss = Ps.createElement("img");
+          for (const Cs in Os) {
+            const ts = Os[Cs];
+            if ("canvas" === os && "rr_dataURL" === Cs) {
+              const ss = ks.createElement("img");
               ss.onload = () => {
-                const Ms = Ys.getContext("2d");
-                Ms && Ms.drawImage(ss, 0, 0, ss.width, ss.height)
-              }, ss.src = qs.toString(), Ys.RRNodeType && (Ys.rr_dataURL = qs.toString())
-            } else if ("img" === as && "rr_dataURL" === Ms) {
-              const Ms = Ys;
-              Ms.currentSrc.startsWith("data:") || (Ms.setAttribute("rrweb-original-src", ss.attributes.src), Ms.src = qs.toString())
+                const Cs = Es.getContext("2d");
+                Cs && Cs.drawImage(ss, 0, 0, ss.width, ss.height)
+              }, ss.src = ts.toString(), Es.RRNodeType && (Es.rr_dataURL = ts.toString())
+            } else if ("img" === os && "rr_dataURL" === Cs) {
+              const Cs = Es;
+              Cs.currentSrc.startsWith("data:") || (Cs.setAttribute("rrweb-original-src", ss.attributes.src), Cs.src = ts.toString())
             }
-            if ("rr_width" === Ms) Ys.style.setProperty("width", qs.toString());
-            else if ("rr_height" === Ms) Ys.style.setProperty("height", qs.toString());
-            else if ("rr_mediaCurrentTime" === Ms && "number" === typeof qs) Ys.currentTime = qs;
-            else if ("rr_mediaState" === Ms) switch (qs) {
+            if ("rr_width" === Cs) Es.style.setProperty("width", ts.toString());
+            else if ("rr_height" === Cs) Es.style.setProperty("height", ts.toString());
+            else if ("rr_mediaCurrentTime" === Cs && "number" === typeof ts) Es.currentTime = ts;
+            else if ("rr_mediaState" === Cs) switch (ts) {
               case "played":
-                Ys.play().catch((ss => console.warn("media playback error", ss)));
+                Es.play().catch((ss => console.warn("media playback error", ss)));
                 break;
               case "paused":
-                Ys.pause()
-            } else "rr_mediaPlaybackRate" === Ms && "number" === typeof qs ? Ys.playbackRate = qs : "rr_mediaMuted" === Ms && "boolean" === typeof qs ? Ys.muted = qs : "rr_mediaLoop" === Ms && "boolean" === typeof qs ? Ys.loop = qs : "rr_mediaVolume" === Ms && "number" === typeof qs ? Ys.volume = qs : "rr_open_mode" === Ms && Ys.setAttribute("rr_open_mode", qs)
+                Es.pause()
+            } else "rr_mediaPlaybackRate" === Cs && "number" === typeof ts ? Es.playbackRate = ts : "rr_mediaMuted" === Cs && "boolean" === typeof ts ? Es.muted = ts : "rr_mediaLoop" === Cs && "boolean" === typeof ts ? Es.loop = ts : "rr_mediaVolume" === Cs && "number" === typeof ts ? Es.volume = ts : "rr_open_mode" === Cs && Es.setAttribute("rr_open_mode", ts)
           }
           if (ss.isShadowHost)
-            if (Ys.shadowRoot)
-              for (; Ys.shadowRoot.firstChild;) Ys.shadowRoot.removeChild(Ys.shadowRoot.firstChild);
-            else Ys.attachShadow({
+            if (Es.shadowRoot)
+              for (; Es.shadowRoot.firstChild;) Es.shadowRoot.removeChild(Es.shadowRoot.firstChild);
+            else Es.attachShadow({
               mode: "open"
             });
-          return "input" !== as && "textarea" !== as || Ys.setAttribute("autocomplete", "off"), Ys
+          return "input" !== os && "textarea" !== os || Es.setAttribute("autocomplete", "off"), Es
         }
-        case vs.Text:
-          return ss.isStyle && as ? Ps.createTextNode(jq(ss.textContent, Ys)) : Ps.createTextNode(ss.textContent);
-        case vs.CDATA:
-          return Ps.createCDATASection(ss.textContent);
-        case vs.Comment:
-          return Ps.createComment(ss.textContent);
+        case zs.Text:
+          return ss.isStyle && os ? ks.createTextNode(jt(ss.textContent, Es)) : ks.createTextNode(ss.textContent);
+        case zs.CDATA:
+          return ks.createCDATASection(ss.textContent);
+        case zs.Comment:
+          return ks.createComment(ss.textContent);
         default:
           return null
       }
     }
 
-    function YP(ss, Ms) {
+    function Ok(ss, Cs) {
       const {
-        doc: qs,
-        mirror: Ps,
-        skipChild: as = !1,
-        hackCss: Ys = !0,
-        afterAppend: bs,
-        cache: gs
-      } = Ms;
-      if (Ps.has(ss.id)) {
-        const Ms = Ps.Gbs(ss.id),
-          qs = Ps.getMeta(Ms);
-        if (zs = ss, (Fs = qs) && zs && Fs.type === zs.type && (Fs.type === vs.Document ? Fs.compatMode === zs.compatMode : Fs.type === vs.DocumentType ? Fs.name === zs.name && Fs.publicId === zs.publicId && Fs.systemId === zs.systemId : Fs.type === vs.Comment || Fs.type === vs.Text || Fs.type === vs.CDATA ? Fs.textContent === zs.textContent : Fs.type === vs.Element && Fs.tagName === zs.tagName && JSON.stringify(Fs.attributes) === JSON.stringify(zs.attributes) && Fs.isSVG === zs.isSVG && Fs.needBlock === zs.needBlock)) return Ps.Gbs(ss.id)
+        doc: ts,
+        mirror: ks,
+        skipChild: os = !1,
+        hackCss: Es = !0,
+        afterAppend: Ps,
+        cache: Os
+      } = Cs;
+      if (ks.has(ss.id)) {
+        const Cs = ks.RPs(ss.id),
+          ts = ks.getMeta(Cs);
+        if (ps = ss, (hs = ts) && ps && hs.type === ps.type && (hs.type === zs.Document ? hs.compatMode === ps.compatMode : hs.type === zs.DocumentType ? hs.name === ps.name && hs.publicId === ps.publicId && hs.systemId === ps.systemId : hs.type === zs.Comment || hs.type === zs.Text || hs.type === zs.CDATA ? hs.textContent === ps.textContent : hs.type === zs.Element && hs.tagName === ps.tagName && JSON.stringify(hs.attributes) === JSON.stringify(ps.attributes) && hs.isSVG === ps.isSVG && hs.needBlock === ps.needBlock)) return ks.RPs(ss.id)
       }
-      var Fs, zs;
-      let Xs = aP(ss, {
-        doc: qs,
-        hackCss: Ys,
-        cache: gs
+      var hs, ps;
+      let xs = Pk(ss, {
+        doc: ts,
+        hackCss: Es,
+        cache: Os
       });
-      if (!Xs) return null;
-      if (ss.rootId && Ps.Gbs(ss.rootId) !== qs && Ps.replace(ss.rootId, qs), ss.type === vs.Document && (qs.close(), qs.open(), "BackCompat" === ss.compatMode && ss.childNodes && ss.childNodes[0].type !== vs.DocumentType && (ss.childNodes[0].type === vs.Element && "xmlns" in ss.childNodes[0].attributes && "http://www.w3.org/1999/xhtml" === ss.childNodes[0].attributes.xmlns ? qs.write('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">') : qs.write('<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">')), Xs = qs), Ps.add(Xs, ss), (ss.type === vs.Document || ss.type === vs.Element) && !as)
-        for (const ds of ss.childNodes) {
-          const Ms = YP(ds, {
-            doc: qs,
-            mirror: Ps,
+      if (!xs) return null;
+      if (ss.rootId && ks.RPs(ss.rootId) !== ts && ks.replace(ss.rootId, ts), ss.type === zs.Document && (ts.close(), ts.open(), "BackCompat" === ss.compatMode && ss.childNodes && ss.childNodes[0].type !== zs.DocumentType && (ss.childNodes[0].type === zs.Element && "xmlns" in ss.childNodes[0].attributes && "http://www.w3.org/1999/xhtml" === ss.childNodes[0].attributes.xmlns ? ts.write('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">') : ts.write('<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">')), xs = ts), ks.add(xs, ss), (ss.type === zs.Document || ss.type === zs.Element) && !os)
+        for (const Ds of ss.childNodes) {
+          const Cs = Ok(Ds, {
+            doc: ts,
+            mirror: ks,
             skipChild: !1,
-            hackCss: Ys,
-            afterAppend: bs,
-            cache: gs
+            hackCss: Es,
+            afterAppend: Ps,
+            cache: Os
           });
-          if (Ms) {
-            if (ds.isShadow && Zs(Xs) && Xs.shadowRoot) Xs.shadowRoot.appendChild(Ms);
-            else if (ss.type === vs.Document && ds.type == vs.Element) {
-              const ss = Ms;
-              let qs = null;
+          if (Cs) {
+            if (Ds.isShadow && As(xs) && xs.shadowRoot) xs.shadowRoot.appendChild(Cs);
+            else if (ss.type === zs.Document && Ds.type == zs.Element) {
+              const ss = Cs;
+              let ts = null;
               ss.childNodes.forEach((ss => {
-                "BODY" === ss.nodeName && (qs = ss)
-              })), qs ? (ss.removeChild(qs), Xs.appendChild(Ms), ss.appendChild(qs)) : Xs.appendChild(Ms)
-            } else Xs.appendChild(Ms);
-            bs && bs(Ms, ds.id)
-          } else console.warn("Failed to rebuild", ds)
+                "BODY" === ss.nodeName && (ts = ss)
+              })), ts ? (ss.removeChild(ts), xs.appendChild(Cs), ss.appendChild(ts)) : xs.appendChild(Cs)
+            } else xs.appendChild(Cs);
+            Ps && Ps(Cs, Ds.id)
+          } else console.warn("Failed to rebuild", Ds)
         }
-      return Xs
+      return xs
     }
 
-    function bP(ss, Ms) {
-      qP(Ms);
+    function zk(ss, Cs) {
+      kk(Cs);
       const {
-        doc: qs,
-        onVisit: Ps,
-        hackCss: as = !0,
-        afterAppend: Ys,
-        cache: bs,
-        mirror: gs = new cs
-      } = Ms, Fs = YP(ss, {
-        doc: qs,
-        mirror: gs,
+        doc: ts,
+        onVisit: ks,
+        hackCss: os = !0,
+        afterAppend: Es,
+        cache: Ps,
+        mirror: Os = new ls
+      } = Cs, hs = Ok(ss, {
+        doc: ts,
+        mirror: Os,
         skipChild: !1,
-        hackCss: as,
-        afterAppend: Ys,
-        cache: bs
+        hackCss: os,
+        afterAppend: Es,
+        cache: Ps
       });
-      return function(ss, Ms) {
-        for (const Ps of ss.getIds()) ss.has(Ps) && (qs = ss.Gbs(Ps), Ms(qs));
-        var qs
-      }(gs, (ss => {
-        Ps && Ps(ss),
-          function(ss, Ms) {
-            const qs = Ms.getMeta(ss);
-            if ((null == qs ? void 0 : qs.type) !== vs.Element) return;
-            const Ps = ss;
-            for (const as in qs.attributes) {
-              if (!Object.prototype.hasOwnProperty.call(qs.attributes, as) || !as.startsWith("rr_")) continue;
-              const ss = qs.attributes[as];
-              "rr_scrollLeft" === as && (Ps.scrollLeft = ss), "rr_scrollTop" === as && (Ps.scrollTop = ss)
+      return function(ss, Cs) {
+        for (const ks of ss.getIds()) ss.has(ks) && (ts = ss.RPs(ks), Cs(ts));
+        var ts
+      }(Os, (ss => {
+        ks && ks(ss),
+          function(ss, Cs) {
+            const ts = Cs.getMeta(ss);
+            if ((null == ts ? void 0 : ts.type) !== zs.Element) return;
+            const ks = ss;
+            for (const os in ts.attributes) {
+              if (!Object.prototype.hasOwnProperty.call(ts.attributes, os) || !os.startsWith("rr_")) continue;
+              const ss = ts.attributes[os];
+              "rr_scrollLeft" === os && (ks.scrollLeft = ss), "rr_scrollTop" === os && (ks.scrollTop = ss)
             }
-          }(ss, gs)
-      })), Fs
+          }(ss, Os)
+      })), hs
     }
-    var gP = Object.defineProperty,
-      vP = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? gP(ss, Ms, {
+    var hk = Object.defineProperty,
+      pk = (ss, Cs, ts) => ((ss, Cs, ts) => Cs in ss ? hk(ss, Cs, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: qs
-      }) : ss[Ms] = qs)(ss, "symbol" !== typeof Ms ? Ms + "" : Ms, qs),
-      FP = Object.defineProperty,
-      zP = (ss, Ms, qs) => ((ss, Ms, qs) => Ms in ss ? FP(ss, Ms, {
+        value: ts
+      }) : ss[Cs] = ts)(ss, "symbol" !== typeof Cs ? Cs + "" : Cs, ts),
+      xk = Object.defineProperty,
+      Dk = (ss, Cs, ts) => ((ss, Cs, ts) => Cs in ss ? xk(ss, Cs, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: qs
-      }) : ss[Ms] = qs)(ss, "symbol" !== typeof Ms ? Ms + "" : Ms, qs);
+        value: ts
+      }) : ss[Cs] = ts)(ss, "symbol" !== typeof Cs ? Cs + "" : Cs, ts);
     Date.now().toString();
-    let XP = class {
+    let qk = class {
       constructor() {
-        zP(this, "idNodeMap", new Map), zP(this, "nodeMetaMap", new WeakMap)
+        Dk(this, "idNodeMap", new Map), Dk(this, "nodeMetaMap", new WeakMap)
       }
       getId(ss) {
-        var Ms;
+        var Cs;
         if (!ss) return -1;
-        return (null == (Ms = this.getMeta(ss)) ? void 0 : Ms.id) ?? -1
+        return (null == (Cs = this.getMeta(ss)) ? void 0 : Cs.id) ?? -1
       }
-      Gbs(ss) {
+      RPs(ss) {
         return this.idNodeMap.get(ss) || null
       }
       getIds() {
@@ -3593,8 +3593,8 @@ export const modules = {
         return this.nodeMetaMap.get(ss) || null
       }
       removeNodeFromMap(ss) {
-        const Ms = this.getId(ss);
-        this.idNodeMap.delete(Ms), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
+        const Cs = this.getId(ss);
+        this.idNodeMap.delete(Cs), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
       has(ss) {
         return this.idNodeMap.has(ss)
@@ -3602,57 +3602,57 @@ export const modules = {
       hasNode(ss) {
         return this.nodeMetaMap.has(ss)
       }
-      add(ss, Ms) {
-        const qs = Ms.id;
-        this.idNodeMap.set(qs, ss), this.nodeMetaMap.set(ss, Ms)
+      add(ss, Cs) {
+        const ts = Cs.id;
+        this.idNodeMap.set(ts, ss), this.nodeMetaMap.set(ss, Cs)
       }
-      replace(ss, Ms) {
-        const qs = this.Gbs(ss);
-        if (qs) {
-          const ss = this.nodeMetaMap.get(qs);
-          ss && this.nodeMetaMap.set(Ms, ss)
+      replace(ss, Cs) {
+        const ts = this.RPs(ss);
+        if (ts) {
+          const ss = this.nodeMetaMap.get(ts);
+          ss && this.nodeMetaMap.set(Cs, ss)
         }
-        this.idNodeMap.set(ss, Ms)
+        this.idNodeMap.set(ss, Cs)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     };
 
-    function dP(ss) {
+    function fk(ss) {
       return ss && ss.__esModule && Object.prototype.hasOwnProperty.call(ss, "default") ? ss.default : ss
     }
 
-    function oP(ss) {
+    function Hk(ss) {
       if (ss.__esModule) return ss;
-      var Ms = ss.default;
-      if ("function" == typeof Ms) {
-        var qs = function ss() {
-          return this instanceof ss ? Reflect.construct(Ms, arguments, this.constructor) : Ms.apply(this, arguments)
+      var Cs = ss.default;
+      if ("function" == typeof Cs) {
+        var ts = function ss() {
+          return this instanceof ss ? Reflect.construct(Cs, arguments, this.constructor) : Cs.apply(this, arguments)
         };
-        qs.prototype = Ms.prototype
-      } else qs = {};
-      return Object.defineProperty(qs, "__esModule", {
+        ts.prototype = Cs.prototype
+      } else ts = {};
+      return Object.defineProperty(ts, "__esModule", {
         value: !0
-      }), Object.keys(ss).forEach((function(Ms) {
-        var Ps = Object.getOwnPropertyDescriptor(ss, Ms);
-        Object.defineProperty(qs, Ms, Ps.get ? Ps : {
+      }), Object.keys(ss).forEach((function(Cs) {
+        var ks = Object.getOwnPropertyDescriptor(ss, Cs);
+        Object.defineProperty(ts, Cs, ks.get ? ks : {
           enumerable: !0,
           get: function() {
-            return ss[Ms]
+            return ss[Cs]
           }
         })
-      })), qs
+      })), ts
     }
-    var BP, OP = {
+    var Tk, Mk = {
       exports: {}
     };
 
-    function JP() {
-      if (BP) return OP.exports;
-      BP = 1;
+    function wk() {
+      if (Tk) return Mk.exports;
+      Tk = 1;
       var ss = String,
-        Ms = function() {
+        Cs = function() {
           return {
             isColorSupported: !1,
             reset: ss,
@@ -3682,52 +3682,52 @@ export const modules = {
             bgWhite: ss
           }
         };
-      return OP.exports = Ms(), OP.exports.createColors = Ms, OP.exports
+      return Mk.exports = Cs(), Mk.exports.createColors = Cs, Mk.exports
     }
-    const iP = oP(Object.freeze(Object.defineProperty({
+    const Xk = Hk(Object.freeze(Object.defineProperty({
       __proto__: null,
       default: {}
     }, Symbol.toStringTag, {
       value: "Module"
     })));
-    var DP, tP;
+    var Ak, Sk;
 
-    function GP() {
-      if (tP) return DP;
-      tP = 1;
-      let ss = JP(),
-        Ms = iP;
-      class qs extends Error {
-        constructor(ss, Ms, Ps, as, Ys, bs) {
-          super(ss), this.name = "CssSyntaxError", this.reason = ss, Ys && (this.file = Ys), as && (this.source = as), bs && (this.plugin = bs), "undefined" !== typeof Ms && "undefined" !== typeof Ps && ("number" === typeof Ms ? (this.line = Ms, this.column = Ps) : (this.line = Ms.line, this.column = Ms.column, this.endLine = Ps.line, this.endColumn = Ps.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, qs)
+    function uk() {
+      if (Sk) return Ak;
+      Sk = 1;
+      let ss = wk(),
+        Cs = Xk;
+      class ts extends Error {
+        constructor(ss, Cs, ks, os, Es, Ps) {
+          super(ss), this.name = "CssSyntaxError", this.reason = ss, Es && (this.file = Es), os && (this.source = os), Ps && (this.plugin = Ps), "undefined" !== typeof Cs && "undefined" !== typeof ks && ("number" === typeof Cs ? (this.line = Cs, this.column = ks) : (this.line = Cs.line, this.column = Cs.column, this.endLine = ks.line, this.endColumn = ks.column)), this.setMessage(), Error.captureStackTrace && Error.captureStackTrace(this, ts)
         }
         setMessage() {
           this.message = this.plugin ? this.plugin + ": " : "", this.message += this.file ? this.file : "<css input>", "undefined" !== typeof this.line && (this.message += ":" + this.line + ":" + this.column), this.message += ": " + this.reason
         }
-        showSourceCode(qs) {
+        showSourceCode(ts) {
           if (!this.source) return "";
-          let Ps = this.source;
-          null == qs && (qs = ss.isColorSupported), Ms && qs && (Ps = Ms(Ps));
-          let as, Ys, bs = Ps.split(/\r?\n/),
-            gs = Math.max(this.line - 3, 0),
-            vs = Math.min(this.line + 2, bs.length),
-            Fs = String(vs).length;
-          if (qs) {
+          let ks = this.source;
+          null == ts && (ts = ss.isColorSupported), Cs && ts && (ks = Cs(ks));
+          let os, Es, Ps = ks.split(/\r?\n/),
+            Os = Math.max(this.line - 3, 0),
+            zs = Math.min(this.line + 2, Ps.length),
+            hs = String(zs).length;
+          if (ts) {
             let {
-              bold: Ms,
-              gray: qs,
-              red: Ps
+              bold: Cs,
+              gray: ts,
+              red: ks
             } = ss.createColors(!0);
-            as = ss => Ms(Ps(ss)), Ys = ss => qs(ss)
-          } else as = Ys = ss => ss;
-          return bs.slice(gs, vs).map(((ss, Ms) => {
-            let qs = gs + 1 + Ms,
-              Ps = " " + (" " + qs).slice(-Fs) + " | ";
-            if (qs === this.line) {
-              let Ms = Ys(Ps.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
-              return as(">") + Ys(Ps) + ss + "\n " + Ms + as("^")
+            os = ss => Cs(ks(ss)), Es = ss => ts(ss)
+          } else os = Es = ss => ss;
+          return Ps.slice(Os, zs).map(((ss, Cs) => {
+            let ts = Os + 1 + Cs,
+              ks = " " + (" " + ts).slice(-hs) + " | ";
+            if (ts === this.line) {
+              let Cs = Es(ks.replace(/\d/g, " ")) + ss.slice(0, this.column - 1).replace(/[^\t]/g, " ");
+              return os(">") + Es(ks) + ss + "\n " + Cs + os("^")
             }
-            return " " + Ys(Ps) + ss
+            return " " + Es(ks) + ss
           })).join("\n")
         }
         toString() {
@@ -3735,17 +3735,17 @@ export const modules = {
           return ss && (ss = "\n\n" + ss + "\n"), this.name + ": " + this.message + ss
         }
       }
-      return DP = qs, qs.default = qs, DP
+      return Ak = ts, ts.default = ts, Ak
     }
-    var ZP, UP, QP, WP, EP, cP, SP, pP, HP, KP, nP, IP, kP, xP, LP, TP, lP, AP, fP, RP, yP, CP, eP, hP, NP, uP, VP, wP, rP, jP, mP, sa, Ma, qa, Pa, aa, Ya, ba, ga, va, Fa, za, Xa, da, oa, Ba, Oa, Ja, ia, Da, ta, Ga, Za, Ua = {};
+    var nk, vk, lk, Vk, Gk, ak, Fk, Bk, bk, ck, Kk, Rk, Lk, gk, Uk, yk, Wk, ik, rk, Zk, Qk, Jk, Ik, Yk, dk, ek, Nk, mk, jk, so, Co, to, ko, oo, Eo, Po, Oo, zo, ho, po, xo, Do, qo, fo, Ho, To, Mo, wo, Xo, Ao, So, uo, no, vo = {};
 
-    function Qa() {
-      return ZP || (ZP = 1, Ua.isClean = Symbol("isClean"), Ua.my = Symbol("my")), Ua
+    function Vo() {
+      return nk || (nk = 1, vo.isClean = Symbol("isClean"), vo.my = Symbol("my")), vo
     }
 
-    function Wa() {
-      if (QP) return UP;
-      QP = 1;
+    function Go() {
+      if (lk) return vk;
+      lk = 1;
       const ss = {
         after: "\n",
         beforeClose: "\n",
@@ -3760,143 +3760,143 @@ export const modules = {
         indent: "    ",
         semicolon: !1
       };
-      class Ms {
+      class Cs {
         constructor(ss) {
           this.builder = ss
         }
-        atrule(ss, Ms) {
-          let qs = "@" + ss.name,
-            Ps = ss.params ? this.rawValue(ss, "params") : "";
-          if ("undefined" !== typeof ss.raws.afterName ? qs += ss.raws.afterName : Ps && (qs += " "), ss.nodes) this.block(ss, qs + Ps);
+        atrule(ss, Cs) {
+          let ts = "@" + ss.name,
+            ks = ss.params ? this.rawValue(ss, "params") : "";
+          if ("undefined" !== typeof ss.raws.afterName ? ts += ss.raws.afterName : ks && (ts += " "), ss.nodes) this.block(ss, ts + ks);
           else {
-            let as = (ss.raws.between || "") + (Ms ? ";" : "");
-            this.builder(qs + Ps + as, ss)
+            let os = (ss.raws.between || "") + (Cs ? ";" : "");
+            this.builder(ts + ks + os, ss)
           }
         }
-        beforeAfter(ss, Ms) {
-          let qs;
-          qs = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === Ms ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
-          let Ps = ss.parent,
-            as = 0;
-          for (; Ps && "root" !== Ps.type;) as += 1, Ps = Ps.parent;
-          if (qs.includes("\n")) {
-            let Ms = this.raw(ss, null, "indent");
-            if (Ms.length)
-              for (let ss = 0; ss < as; ss++) qs += Ms
+        beforeAfter(ss, Cs) {
+          let ts;
+          ts = "decl" === ss.type ? this.raw(ss, null, "beforeDecl") : "comment" === ss.type ? this.raw(ss, null, "beforeComment") : "before" === Cs ? this.raw(ss, null, "beforeRule") : this.raw(ss, null, "beforeClose");
+          let ks = ss.parent,
+            os = 0;
+          for (; ks && "root" !== ks.type;) os += 1, ks = ks.parent;
+          if (ts.includes("\n")) {
+            let Cs = this.raw(ss, null, "indent");
+            if (Cs.length)
+              for (let ss = 0; ss < os; ss++) ts += Cs
           }
-          return qs
+          return ts
         }
-        block(ss, Ms) {
-          let qs, Ps = this.raw(ss, "between", "beforeOpen");
-          this.builder(Ms + Ps + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), qs = this.raw(ss, "after")) : qs = this.raw(ss, "after", "emptyBody"), qs && this.builder(qs), this.builder("}", ss, "end")
+        block(ss, Cs) {
+          let ts, ks = this.raw(ss, "between", "beforeOpen");
+          this.builder(Cs + ks + "{", ss, "start"), ss.nodes && ss.nodes.length ? (this.body(ss), ts = this.raw(ss, "after")) : ts = this.raw(ss, "after", "emptyBody"), ts && this.builder(ts), this.builder("}", ss, "end")
         }
         body(ss) {
-          let Ms = ss.nodes.length - 1;
-          for (; Ms > 0 && "comment" === ss.nodes[Ms].type;) Ms -= 1;
-          let qs = this.raw(ss, "semicolon");
-          for (let Ps = 0; Ps < ss.nodes.length; Ps++) {
-            let as = ss.nodes[Ps],
-              Ys = this.raw(as, "before");
-            Ys && this.builder(Ys), this.stringify(as, Ms !== Ps || qs)
+          let Cs = ss.nodes.length - 1;
+          for (; Cs > 0 && "comment" === ss.nodes[Cs].type;) Cs -= 1;
+          let ts = this.raw(ss, "semicolon");
+          for (let ks = 0; ks < ss.nodes.length; ks++) {
+            let os = ss.nodes[ks],
+              Es = this.raw(os, "before");
+            Es && this.builder(Es), this.stringify(os, Cs !== ks || ts)
           }
         }
         comment(ss) {
-          let Ms = this.raw(ss, "left", "commentLeft"),
-            qs = this.raw(ss, "right", "commentRight");
-          this.builder("/*" + Ms + ss.text + qs + "*/", ss)
+          let Cs = this.raw(ss, "left", "commentLeft"),
+            ts = this.raw(ss, "right", "commentRight");
+          this.builder("/*" + Cs + ss.text + ts + "*/", ss)
         }
-        decl(ss, Ms) {
-          let qs = this.raw(ss, "between", "colon"),
-            Ps = ss.prop + qs + this.rawValue(ss, "value");
-          ss.important && (Ps += ss.raws.important || " !important"), Ms && (Ps += ";"), this.builder(Ps, ss)
+        decl(ss, Cs) {
+          let ts = this.raw(ss, "between", "colon"),
+            ks = ss.prop + ts + this.rawValue(ss, "value");
+          ss.important && (ks += ss.raws.important || " !important"), Cs && (ks += ";"), this.builder(ks, ss)
         }
         document(ss) {
           this.body(ss)
         }
-        raw(Ms, qs, Ps) {
-          let as;
-          if (Ps || (Ps = qs), qs && (as = Ms.raws[qs], "undefined" !== typeof as)) return as;
-          let Ys = Ms.parent;
-          if ("before" === Ps) {
-            if (!Ys || "root" === Ys.type && Ys.first === Ms) return "";
-            if (Ys && "document" === Ys.type) return ""
+        raw(Cs, ts, ks) {
+          let os;
+          if (ks || (ks = ts), ts && (os = Cs.raws[ts], "undefined" !== typeof os)) return os;
+          let Es = Cs.parent;
+          if ("before" === ks) {
+            if (!Es || "root" === Es.type && Es.first === Cs) return "";
+            if (Es && "document" === Es.type) return ""
           }
-          if (!Ys) return ss[Ps];
-          let bs = Ms.root();
-          if (bs.rawCache || (bs.rawCache = {}), "undefined" !== typeof bs.rawCache[Ps]) return bs.rawCache[Ps];
-          if ("before" === Ps || "after" === Ps) return this.beforeAfter(Ms, Ps);
+          if (!Es) return ss[ks];
+          let Ps = Cs.root();
+          if (Ps.rawCache || (Ps.rawCache = {}), "undefined" !== typeof Ps.rawCache[ks]) return Ps.rawCache[ks];
+          if ("before" === ks || "after" === ks) return this.beforeAfter(Cs, ks);
           {
-            let ss = "raw" + ((gs = Ps)[0].toUpperCase() + gs.slice(1));
-            this[ss] ? as = this[ss](bs, Ms) : bs.walk((ss => {
-              if (as = ss.raws[qs], "undefined" !== typeof as) return !1
+            let ss = "raw" + ((Os = ks)[0].toUpperCase() + Os.slice(1));
+            this[ss] ? os = this[ss](Ps, Cs) : Ps.walk((ss => {
+              if (os = ss.raws[ts], "undefined" !== typeof os) return !1
             }))
           }
-          var gs;
-          return "undefined" === typeof as && (as = ss[Ps]), bs.rawCache[Ps] = as, as
+          var Os;
+          return "undefined" === typeof os && (os = ss[ks]), Ps.rawCache[ks] = os, os
         }
         rawBeforeClose(ss) {
-          let Ms;
+          let Cs;
           return ss.walk((ss => {
-            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return Ms = ss.raws.after, Ms.includes("\n") && (Ms = Ms.replace(/[^\n]+$/, "")), !1
-          })), Ms && (Ms = Ms.replace(/\S/g, "")), Ms
+            if (ss.nodes && ss.nodes.length > 0 && "undefined" !== typeof ss.raws.after) return Cs = ss.raws.after, Cs.includes("\n") && (Cs = Cs.replace(/[^\n]+$/, "")), !1
+          })), Cs && (Cs = Cs.replace(/\S/g, "")), Cs
         }
-        rawBeforeComment(ss, Ms) {
-          let qs;
+        rawBeforeComment(ss, Cs) {
+          let ts;
           return ss.walkComments((ss => {
-            if ("undefined" !== typeof ss.raws.before) return qs = ss.raws.before, qs.includes("\n") && (qs = qs.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof qs ? qs = this.raw(Ms, null, "beforeDecl") : qs && (qs = qs.replace(/\S/g, "")), qs
+            if ("undefined" !== typeof ss.raws.before) return ts = ss.raws.before, ts.includes("\n") && (ts = ts.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof ts ? ts = this.raw(Cs, null, "beforeDecl") : ts && (ts = ts.replace(/\S/g, "")), ts
         }
-        rawBeforeDecl(ss, Ms) {
-          let qs;
+        rawBeforeDecl(ss, Cs) {
+          let ts;
           return ss.walkDecls((ss => {
-            if ("undefined" !== typeof ss.raws.before) return qs = ss.raws.before, qs.includes("\n") && (qs = qs.replace(/[^\n]+$/, "")), !1
-          })), "undefined" === typeof qs ? qs = this.raw(Ms, null, "beforeRule") : qs && (qs = qs.replace(/\S/g, "")), qs
+            if ("undefined" !== typeof ss.raws.before) return ts = ss.raws.before, ts.includes("\n") && (ts = ts.replace(/[^\n]+$/, "")), !1
+          })), "undefined" === typeof ts ? ts = this.raw(Cs, null, "beforeRule") : ts && (ts = ts.replace(/\S/g, "")), ts
         }
         rawBeforeOpen(ss) {
-          let Ms;
+          let Cs;
           return ss.walk((ss => {
-            if ("decl" !== ss.type && (Ms = ss.raws.between, "undefined" !== typeof Ms)) return !1
-          })), Ms
+            if ("decl" !== ss.type && (Cs = ss.raws.between, "undefined" !== typeof Cs)) return !1
+          })), Cs
         }
         rawBeforeRule(ss) {
-          let Ms;
-          return ss.walk((qs => {
-            if (qs.nodes && (qs.parent !== ss || ss.first !== qs) && "undefined" !== typeof qs.raws.before) return Ms = qs.raws.before, Ms.includes("\n") && (Ms = Ms.replace(/[^\n]+$/, "")), !1
-          })), Ms && (Ms = Ms.replace(/\S/g, "")), Ms
+          let Cs;
+          return ss.walk((ts => {
+            if (ts.nodes && (ts.parent !== ss || ss.first !== ts) && "undefined" !== typeof ts.raws.before) return Cs = ts.raws.before, Cs.includes("\n") && (Cs = Cs.replace(/[^\n]+$/, "")), !1
+          })), Cs && (Cs = Cs.replace(/\S/g, "")), Cs
         }
         rawColon(ss) {
-          let Ms;
+          let Cs;
           return ss.walkDecls((ss => {
-            if ("undefined" !== typeof ss.raws.between) return Ms = ss.raws.between.replace(/[^\s:]/g, ""), !1
-          })), Ms
+            if ("undefined" !== typeof ss.raws.between) return Cs = ss.raws.between.replace(/[^\s:]/g, ""), !1
+          })), Cs
         }
         rawEmptyBody(ss) {
-          let Ms;
+          let Cs;
           return ss.walk((ss => {
-            if (ss.nodes && 0 === ss.nodes.length && (Ms = ss.raws.after, "undefined" !== typeof Ms)) return !1
-          })), Ms
+            if (ss.nodes && 0 === ss.nodes.length && (Cs = ss.raws.after, "undefined" !== typeof Cs)) return !1
+          })), Cs
         }
         rawIndent(ss) {
           if (ss.raws.indent) return ss.raws.indent;
-          let Ms;
-          return ss.walk((qs => {
-            let Ps = qs.parent;
-            if (Ps && Ps !== ss && Ps.parent && Ps.parent === ss && "undefined" !== typeof qs.raws.before) {
-              let ss = qs.raws.before.split("\n");
-              return Ms = ss[ss.length - 1], Ms = Ms.replace(/\S/g, ""), !1
+          let Cs;
+          return ss.walk((ts => {
+            let ks = ts.parent;
+            if (ks && ks !== ss && ks.parent && ks.parent === ss && "undefined" !== typeof ts.raws.before) {
+              let ss = ts.raws.before.split("\n");
+              return Cs = ss[ss.length - 1], Cs = Cs.replace(/\S/g, ""), !1
             }
-          })), Ms
+          })), Cs
         }
         rawSemicolon(ss) {
-          let Ms;
+          let Cs;
           return ss.walk((ss => {
-            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (Ms = ss.raws.semicolon, "undefined" !== typeof Ms)) return !1
-          })), Ms
+            if (ss.nodes && ss.nodes.length && "decl" === ss.last.type && (Cs = ss.raws.semicolon, "undefined" !== typeof Cs)) return !1
+          })), Cs
         }
-        rawValue(ss, Ms) {
-          let qs = ss[Ms],
-            Ps = ss.raws[Ms];
-          return Ps && Ps.value === qs ? Ps.raw : qs
+        rawValue(ss, Cs) {
+          let ts = ss[Cs],
+            ks = ss.raws[Cs];
+          return ks && ks.value === ts ? ks.raw : ts
         }
         root(ss) {
           this.body(ss), ss.raws.after && this.builder(ss.raws.after)
@@ -3904,58 +3904,58 @@ export const modules = {
         rule(ss) {
           this.block(ss, this.rawValue(ss, "selector")), ss.raws.ownSemicolon && this.builder(ss.raws.ownSemicolon, ss, "end")
         }
-        stringify(ss, Ms) {
+        stringify(ss, Cs) {
           if (!this[ss.type]) throw new Error("Unknown AST node type " + ss.type + ". Maybe you need to change PostCSS stringifier.");
-          this[ss.type](ss, Ms)
+          this[ss.type](ss, Cs)
         }
       }
-      return UP = Ms, Ms.default = Ms, UP
+      return vk = Cs, Cs.default = Cs, vk
     }
 
-    function Ea() {
-      if (EP) return WP;
-      EP = 1;
-      let ss = Wa();
+    function ao() {
+      if (Gk) return Vk;
+      Gk = 1;
+      let ss = Go();
 
-      function Ms(Ms, qs) {
-        new ss(qs).stringify(Ms)
+      function Cs(Cs, ts) {
+        new ss(ts).stringify(Cs)
       }
-      return WP = Ms, Ms.default = Ms, WP
+      return Vk = Cs, Cs.default = Cs, Vk
     }
 
-    function ca() {
-      if (SP) return cP;
-      SP = 1;
+    function Fo() {
+      if (Fk) return ak;
+      Fk = 1;
       let {
         isClean: ss,
-        my: Ms
-      } = Qa(), qs = GP(), Ps = Wa(), as = Ea();
+        my: Cs
+      } = Vo(), ts = uk(), ks = Go(), os = ao();
 
-      function Ys(ss, Ms) {
-        let qs = new ss.constructor;
-        for (let Ps in ss) {
-          if (!Object.prototype.hasOwnProperty.call(ss, Ps)) continue;
-          if ("proxyCache" === Ps) continue;
-          let as = ss[Ps],
-            bs = typeof as;
-          "parent" === Ps && "object" === bs ? Ms && (qs[Ps] = Ms) : "source" === Ps ? qs[Ps] = as : Array.isArray(as) ? qs[Ps] = as.map((ss => Ys(ss, qs))) : ("object" === bs && null !== as && (as = Ys(as)), qs[Ps] = as)
+      function Es(ss, Cs) {
+        let ts = new ss.constructor;
+        for (let ks in ss) {
+          if (!Object.prototype.hasOwnProperty.call(ss, ks)) continue;
+          if ("proxyCache" === ks) continue;
+          let os = ss[ks],
+            Ps = typeof os;
+          "parent" === ks && "object" === Ps ? Cs && (ts[ks] = Cs) : "source" === ks ? ts[ks] = os : Array.isArray(os) ? ts[ks] = os.map((ss => Es(ss, ts))) : ("object" === Ps && null !== os && (os = Es(os)), ts[ks] = os)
         }
-        return qs
+        return ts
       }
-      class bs {
+      class Ps {
         constructor() {
-          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          this.raws = {}, this[ss] = !1, this[Ms] = !0;
-          for (let ss in qs)
+          let ts = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          this.raws = {}, this[ss] = !1, this[Cs] = !0;
+          for (let ss in ts)
             if ("nodes" === ss) {
               this.nodes = [];
-              for (let Ms of qs[ss]) "function" === typeof Ms.clone ? this.append(Ms.clone()) : this.append(Ms)
-            } else this[ss] = qs[ss]
+              for (let Cs of ts[ss]) "function" === typeof Cs.clone ? this.append(Cs.clone()) : this.append(Cs)
+            } else this[ss] = ts[ss]
         }
         addToError(ss) {
           if (ss.postcssNode = this, ss.stack && this.source && /\n\s{4}at /.test(ss.stack)) {
-            let Ms = this.source;
-            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${Ms.input.from}:${Ms.start.line}:${Ms.start.column}$&`)
+            let Cs = this.source;
+            ss.stack = ss.stack.replace(/\n\s{4}at /, `$&${Cs.input.from}:${Cs.start.line}:${Cs.start.column}$&`)
           }
           return ss
         }
@@ -3964,7 +3964,7 @@ export const modules = {
         }
         assign() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          for (let Ms in ss) this[Ms] = ss[Ms];
+          for (let Cs in ss) this[Cs] = ss[Cs];
           return this
         }
         before(ss) {
@@ -3975,48 +3975,48 @@ export const modules = {
         }
         clone() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            Ms = Ys(this);
-          for (let qs in ss) Ms[qs] = ss[qs];
-          return Ms
+            Cs = Es(this);
+          for (let ts in ss) Cs[ts] = ss[ts];
+          return Cs
         }
         cloneAfter() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            Ms = this.clone(ss);
-          return this.parent.insertAfter(this, Ms), Ms
+            Cs = this.clone(ss);
+          return this.parent.insertAfter(this, Cs), Cs
         }
         cloneBefore() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            Ms = this.clone(ss);
-          return this.parent.insertBefore(this, Ms), Ms
+            Cs = this.clone(ss);
+          return this.parent.insertBefore(this, Cs), Cs
         }
         error(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (this.source) {
             let {
-              end: qs,
-              start: Ps
-            } = this.rangeBy(Ms);
+              end: ts,
+              start: ks
+            } = this.rangeBy(Cs);
             return this.source.input.error(ss, {
-              column: Ps.column,
-              line: Ps.line
+              column: ks.column,
+              line: ks.line
             }, {
-              column: qs.column,
-              line: qs.line
-            }, Ms)
+              column: ts.column,
+              line: ts.line
+            }, Cs)
           }
-          return new qs(ss)
+          return new ts(ss)
         }
         getProxyProcessor() {
           return {
-            get: (ss, Ms) => "proxyOf" === Ms ? ss : "root" === Ms ? () => ss.root().toProxy() : ss[Ms],
-            set: (ss, Ms, qs) => (ss[Ms] === qs || (ss[Ms] = qs, "prop" !== Ms && "value" !== Ms && "name" !== Ms && "params" !== Ms && "important" !== Ms && "text" !== Ms || ss.markDirty()), !0)
+            get: (ss, Cs) => "proxyOf" === Cs ? ss : "root" === Cs ? () => ss.root().toProxy() : ss[Cs],
+            set: (ss, Cs, ts) => (ss[Cs] === ts || (ss[Cs] = ts, "prop" !== Cs && "value" !== Cs && "name" !== Cs && "params" !== Cs && "important" !== Cs && "text" !== Cs || ss.markDirty()), !0)
           }
         }
         markDirty() {
           if (this[ss]) {
             this[ss] = !1;
-            let Ms = this;
-            for (; Ms = Ms.parent;) Ms[ss] = !1
+            let Cs = this;
+            for (; Cs = Cs.parent;) Cs[ss] = !1
           }
         }
         next() {
@@ -4024,22 +4024,22 @@ export const modules = {
           let ss = this.parent.index(this);
           return this.parent.nodes[ss + 1]
         }
-        positionBy(ss, Ms) {
-          let qs = this.source.start;
-          if (ss.index) qs = this.positionInside(ss.index, Ms);
+        positionBy(ss, Cs) {
+          let ts = this.source.start;
+          if (ss.index) ts = this.positionInside(ss.index, Cs);
           else if (ss.word) {
-            let Ps = (Ms = this.toString()).indexOf(ss.word); - 1 !== Ps && (qs = this.positionInside(Ps, Ms))
+            let ks = (Cs = this.toString()).indexOf(ss.word); - 1 !== ks && (ts = this.positionInside(ks, Cs))
           }
-          return qs
+          return ts
         }
-        positionInside(ss, Ms) {
-          let qs = Ms || this.toString(),
-            Ps = this.source.start.column,
-            as = this.source.start.line;
-          for (let Ys = 0; Ys < ss; Ys++) "\n" === qs[Ys] ? (Ps = 1, as += 1) : Ps += 1;
+        positionInside(ss, Cs) {
+          let ts = Cs || this.toString(),
+            ks = this.source.start.column,
+            os = this.source.start.line;
+          for (let Es = 0; Es < ss; Es++) "\n" === ts[Es] ? (ks = 1, os += 1) : ks += 1;
           return {
-            column: Ps,
-            line: as
+            column: ks,
+            line: os
           }
         }
         prev() {
@@ -4048,48 +4048,48 @@ export const modules = {
           return this.parent.nodes[ss - 1]
         }
         rangeBy(ss) {
-          let Ms = {
+          let Cs = {
               column: this.source.start.column,
               line: this.source.start.line
             },
-            qs = this.source.end ? {
+            ts = this.source.end ? {
               column: this.source.end.column + 1,
               line: this.source.end.line
             } : {
-              column: Ms.column + 1,
-              line: Ms.line
+              column: Cs.column + 1,
+              line: Cs.line
             };
           if (ss.word) {
-            let Ps = this.toString(),
-              as = Ps.indexOf(ss.word); - 1 !== as && (Ms = this.positionInside(as, Ps), qs = this.positionInside(as + ss.word.length, Ps))
-          } else ss.start ? Ms = {
+            let ks = this.toString(),
+              os = ks.indexOf(ss.word); - 1 !== os && (Cs = this.positionInside(os, ks), ts = this.positionInside(os + ss.word.length, ks))
+          } else ss.start ? Cs = {
             column: ss.start.column,
             line: ss.start.line
-          } : ss.index && (Ms = this.positionInside(ss.index)), ss.end ? qs = {
+          } : ss.index && (Cs = this.positionInside(ss.index)), ss.end ? ts = {
             column: ss.end.column,
             line: ss.end.line
-          } : "number" === typeof ss.endIndex ? qs = this.positionInside(ss.endIndex) : ss.index && (qs = this.positionInside(ss.index + 1));
-          return (qs.line < Ms.line || qs.line === Ms.line && qs.column <= Ms.column) && (qs = {
-            column: Ms.column + 1,
-            line: Ms.line
+          } : "number" === typeof ss.endIndex ? ts = this.positionInside(ss.endIndex) : ss.index && (ts = this.positionInside(ss.index + 1));
+          return (ts.line < Cs.line || ts.line === Cs.line && ts.column <= Cs.column) && (ts = {
+            column: Cs.column + 1,
+            line: Cs.line
           }), {
-            end: qs,
-            start: Ms
+            end: ts,
+            start: Cs
           }
         }
-        raw(ss, Ms) {
-          return (new Ps).raw(this, ss, Ms)
+        raw(ss, Cs) {
+          return (new ks).raw(this, ss, Cs)
         }
         remove() {
           return this.parent && this.parent.removeChild(this), this.parent = void 0, this
         }
         replaceWith() {
           if (this.parent) {
-            let Ps = this,
-              as = !1;
-            for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-            for (let ss of Ms) ss === this ? as = !0 : as ? (this.parent.insertAfter(Ps, ss), Ps = ss) : this.parent.insertBefore(Ps, ss);
-            as || this.remove()
+            let ks = this,
+              os = !1;
+            for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+            for (let ss of Cs) ss === this ? os = !0 : os ? (this.parent.insertAfter(ks, ss), ks = ss) : this.parent.insertBefore(ks, ss);
+            os || this.remove()
           }
           return this
         }
@@ -4098,58 +4098,58 @@ export const modules = {
           for (; ss.parent && "document" !== ss.parent.type;) ss = ss.parent;
           return ss
         }
-        toJSON(ss, Ms) {
-          let qs = {},
-            Ps = null == Ms;
-          Ms = Ms || new Map;
-          let as = 0;
-          for (let Ys in this) {
-            if (!Object.prototype.hasOwnProperty.call(this, Ys)) continue;
-            if ("parent" === Ys || "proxyCache" === Ys) continue;
-            let ss = this[Ys];
-            if (Array.isArray(ss)) qs[Ys] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, Ms) : ss));
-            else if ("object" === typeof ss && ss.toJSON) qs[Ys] = ss.toJSON(null, Ms);
-            else if ("source" === Ys) {
-              let Ps = Ms.get(ss.input);
-              null == Ps && (Ps = as, Ms.set(ss.input, as), as++), qs[Ys] = {
+        toJSON(ss, Cs) {
+          let ts = {},
+            ks = null == Cs;
+          Cs = Cs || new Map;
+          let os = 0;
+          for (let Es in this) {
+            if (!Object.prototype.hasOwnProperty.call(this, Es)) continue;
+            if ("parent" === Es || "proxyCache" === Es) continue;
+            let ss = this[Es];
+            if (Array.isArray(ss)) ts[Es] = ss.map((ss => "object" === typeof ss && ss.toJSON ? ss.toJSON(null, Cs) : ss));
+            else if ("object" === typeof ss && ss.toJSON) ts[Es] = ss.toJSON(null, Cs);
+            else if ("source" === Es) {
+              let ks = Cs.get(ss.input);
+              null == ks && (ks = os, Cs.set(ss.input, os), os++), ts[Es] = {
                 end: ss.end,
-                inputId: Ps,
+                inputId: ks,
                 start: ss.start
               }
-            } else qs[Ys] = ss
+            } else ts[Es] = ss
           }
-          return Ps && (qs.inputs = [...Ms.keys()].map((ss => ss.toJSON()))), qs
+          return ks && (ts.inputs = [...Cs.keys()].map((ss => ss.toJSON()))), ts
         }
         toProxy() {
           return this.proxyCache || (this.proxyCache = new Proxy(this, this.getProxyProcessor())), this.proxyCache
         }
         toString() {
-          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : as;
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : os;
           ss.stringify && (ss = ss.stringify);
-          let Ms = "";
+          let Cs = "";
           return ss(this, (ss => {
-            Ms += ss
-          })), Ms
+            Cs += ss
+          })), Cs
         }
-        warn(ss, Ms, qs) {
-          let Ps = {
+        warn(ss, Cs, ts) {
+          let ks = {
             node: this
           };
-          for (let as in qs) Ps[as] = qs[as];
-          return ss.warn(Ms, Ps)
+          for (let os in ts) ks[os] = ts[os];
+          return ss.warn(Cs, ks)
         }
         get proxyOf() {
           return this
         }
       }
-      return cP = bs, bs.default = bs, cP
+      return ak = Ps, Ps.default = Ps, ak
     }
 
-    function Sa() {
-      if (HP) return pP;
-      HP = 1;
-      let ss = ca();
-      class Ms extends ss {
+    function Bo() {
+      if (bk) return Bk;
+      bk = 1;
+      let ss = Fo();
+      class Cs extends ss {
         constructor(ss) {
           ss && "undefined" !== typeof ss.value && "string" !== typeof ss.value && (ss = {
             ...ss,
@@ -4160,61 +4160,61 @@ export const modules = {
           return this.prop.startsWith("--") || "$" === this.prop[0]
         }
       }
-      return pP = Ms, Ms.default = Ms, pP
+      return Bk = Cs, Cs.default = Cs, Bk
     }
 
-    function pa() {
-      if (nP) return KP;
-      nP = 1;
-      return KP = {
+    function bo() {
+      if (Kk) return ck;
+      Kk = 1;
+      return ck = {
         nanoid: function() {
           let ss = "",
-            Ms = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
-          for (; Ms--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
+            Cs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 21;
+          for (; Cs--;) ss += "useandom-26T198340PX75pxJACKVERYMINDBUSHWOLF_GQZbfghjklqvwyzrict" [64 * Math.random() | 0];
           return ss
         },
         customAlphabet: function(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 21;
           return function() {
-            let qs = "",
-              Ps = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ms;
-            for (; Ps--;) qs += ss[Math.random() * ss.length | 0];
-            return qs
+            let ts = "",
+              ks = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cs;
+            for (; ks--;) ts += ss[Math.random() * ss.length | 0];
+            return ts
           }
         }
-      }, KP
+      }, ck
     }
 
-    function Ha() {
-      if (kP) return IP;
-      kP = 1;
+    function co() {
+      if (Lk) return Rk;
+      Lk = 1;
       let {
         SourceMapConsumer: ss,
-        SourceMapGenerator: Ms
-      } = iP, {
-        existsSync: qs,
-        readFileSync: Ps
-      } = iP, {
-        dirname: as,
-        join: Ys
-      } = iP;
-      class bs {
-        constructor(ss, Ms) {
-          if (!1 === Ms.map) return;
+        SourceMapGenerator: Cs
+      } = Xk, {
+        existsSync: ts,
+        readFileSync: ks
+      } = Xk, {
+        dirname: os,
+        join: Es
+      } = Xk;
+      class Ps {
+        constructor(ss, Cs) {
+          if (!1 === Cs.map) return;
           this.loadAnnotation(ss), this.inline = this.startWith(this.annotation, "data:");
-          let qs = Ms.map ? Ms.map.prev : void 0,
-            Ps = this.loadMap(Ms.from, qs);
-          !this.mapFile && Ms.from && (this.mapFile = Ms.from), this.mapFile && (this.root = as(this.mapFile)), Ps && (this.text = Ps)
+          let ts = Cs.map ? Cs.map.prev : void 0,
+            ks = this.loadMap(Cs.from, ts);
+          !this.mapFile && Cs.from && (this.mapFile = Cs.from), this.mapFile && (this.root = os(this.mapFile)), ks && (this.text = ks)
         }
         consumer() {
           return this.consumerCache || (this.consumerCache = new ss(this.text)), this.consumerCache
         }
         decodeInline(ss) {
           if (/^data:application\/json;charset=utf-?8,/.test(ss) || /^data:application\/json,/.test(ss)) return decodeURIComponent(ss.substr(RegExp.lastMatch.length));
-          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return Ms = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(Ms, "base64").toString() : window.atob(Ms);
-          var Ms;
-          let qs = ss.match(/data:application\/json;([^,]+),/)[1];
-          throw new Error("Unsupported source map encoding " + qs)
+          if (/^data:application\/json;charset=utf-?8;base64,/.test(ss) || /^data:application\/json;base64,/.test(ss)) return Cs = ss.substr(RegExp.lastMatch.length), Buffer ? Buffer.from(Cs, "base64").toString() : window.atob(Cs);
+          var Cs;
+          let ts = ss.match(/data:application\/json;([^,]+),/)[1];
+          throw new Error("Unsupported source map encoding " + ts)
         }
         getAnnotationURL(ss) {
           return ss.replace(/^\/\*\s*# sourceMappingURL=/, "").trim()
@@ -4223,179 +4223,179 @@ export const modules = {
           return "object" === typeof ss && ("string" === typeof ss.mappings || "string" === typeof ss._mappings || Array.isArray(ss.sections))
         }
         loadAnnotation(ss) {
-          let Ms = ss.match(/\/\*\s*# sourceMappingURL=/gm);
-          if (!Ms) return;
-          let qs = ss.lastIndexOf(Ms.pop()),
-            Ps = ss.indexOf("*/", qs);
-          qs > -1 && Ps > -1 && (this.annotation = this.getAnnotationURL(ss.substring(qs, Ps)))
+          let Cs = ss.match(/\/\*\s*# sourceMappingURL=/gm);
+          if (!Cs) return;
+          let ts = ss.lastIndexOf(Cs.pop()),
+            ks = ss.indexOf("*/", ts);
+          ts > -1 && ks > -1 && (this.annotation = this.getAnnotationURL(ss.substring(ts, ks)))
         }
         loadFile(ss) {
-          if (this.root = as(ss), qs(ss)) return this.mapFile = ss, Ps(ss, "utf-8").toString().trim()
+          if (this.root = os(ss), ts(ss)) return this.mapFile = ss, ks(ss, "utf-8").toString().trim()
         }
-        loadMap(qs, Ps) {
-          if (!1 === Ps) return !1;
-          if (Ps) {
-            if ("string" === typeof Ps) return Ps;
-            if ("function" !== typeof Ps) {
-              if (Ps instanceof ss) return Ms.fromSourceMap(Ps).toString();
-              if (Ps instanceof Ms) return Ps.toString();
-              if (this.isMap(Ps)) return JSON.stringify(Ps);
-              throw new Error("Unsupported previous source map format: " + Ps.toString())
+        loadMap(ts, ks) {
+          if (!1 === ks) return !1;
+          if (ks) {
+            if ("string" === typeof ks) return ks;
+            if ("function" !== typeof ks) {
+              if (ks instanceof ss) return Cs.fromSourceMap(ks).toString();
+              if (ks instanceof Cs) return ks.toString();
+              if (this.isMap(ks)) return JSON.stringify(ks);
+              throw new Error("Unsupported previous source map format: " + ks.toString())
             } {
-              let ss = Ps(qs);
+              let ss = ks(ts);
               if (ss) {
-                let Ms = this.loadFile(ss);
-                if (!Ms) throw new Error("Unable to load previous source map: " + ss.toString());
-                return Ms
+                let Cs = this.loadFile(ss);
+                if (!Cs) throw new Error("Unable to load previous source map: " + ss.toString());
+                return Cs
               }
             }
           } else {
             if (this.inline) return this.decodeInline(this.annotation);
             if (this.annotation) {
               let ss = this.annotation;
-              return qs && (ss = Ys(as(qs), ss)), this.loadFile(ss)
+              return ts && (ss = Es(os(ts), ss)), this.loadFile(ss)
             }
           }
         }
-        startWith(ss, Ms) {
-          return !!ss && ss.substr(0, Ms.length) === Ms
+        startWith(ss, Cs) {
+          return !!ss && ss.substr(0, Cs.length) === Cs
         }
         withContent() {
           return !!(this.consumer().sourcesContent && this.consumer().sourcesContent.length > 0)
         }
       }
-      return IP = bs, bs.default = bs, IP
+      return Rk = Ps, Ps.default = Ps, Rk
     }
 
-    function Ka() {
-      if (LP) return xP;
-      LP = 1;
+    function Ko() {
+      if (Uk) return gk;
+      Uk = 1;
       let {
         SourceMapConsumer: ss,
-        SourceMapGenerator: Ms
-      } = iP, {
-        fileURLToPath: qs,
-        pathToFileURL: Ps
-      } = iP, {
-        isAbsolute: as,
-        resolve: Ys
-      } = iP, {
-        nanoid: bs
-      } = pa(), gs = iP, vs = GP(), Fs = Ha(), zs = Symbol("fromOffsetCache"), Xs = Boolean(ss && Ms), ds = Boolean(Ys && as);
-      class os {
+        SourceMapGenerator: Cs
+      } = Xk, {
+        fileURLToPath: ts,
+        pathToFileURL: ks
+      } = Xk, {
+        isAbsolute: os,
+        resolve: Es
+      } = Xk, {
+        nanoid: Ps
+      } = bo(), Os = Xk, zs = uk(), hs = co(), ps = Symbol("fromOffsetCache"), xs = Boolean(ss && Cs), Ds = Boolean(Es && os);
+      class qs {
         constructor(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
           if (null === ss || "undefined" === typeof ss || "object" === typeof ss && !ss.toString) throw new Error(`PostCSS received ${ss} instead of CSS string`);
-          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, Ms.from && (!ds || /^\w+:\/\//.test(Ms.from) || as(Ms.from) ? this.file = Ms.from : this.file = Ys(Ms.from)), ds && Xs) {
-            let ss = new Fs(this.css, Ms);
+          if (this.css = ss.toString(), "\ufeff" === this.css[0] || "\ufffe" === this.css[0] ? (this.hasBOM = !0, this.css = this.css.slice(1)) : this.hasBOM = !1, Cs.from && (!Ds || /^\w+:\/\//.test(Cs.from) || os(Cs.from) ? this.file = Cs.from : this.file = Es(Cs.from)), Ds && xs) {
+            let ss = new hs(this.css, Cs);
             if (ss.text) {
               this.map = ss;
-              let Ms = ss.consumer().file;
-              !this.file && Ms && (this.file = this.mapResolve(Ms))
+              let Cs = ss.consumer().file;
+              !this.file && Cs && (this.file = this.mapResolve(Cs))
             }
           }
-          this.file || (this.id = "<input css " + bs(6) + ">"), this.map && (this.map.file = this.from)
+          this.file || (this.id = "<input css " + Ps(6) + ">"), this.map && (this.map.file = this.from)
         }
-        error(ss, Ms, qs) {
-          let as, Ys, bs, gs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-          if (Ms && "object" === typeof Ms) {
-            let ss = Ms,
-              Ps = qs;
+        error(ss, Cs, ts) {
+          let os, Es, Ps, Os = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+          if (Cs && "object" === typeof Cs) {
+            let ss = Cs,
+              ks = ts;
             if ("number" === typeof ss.offset) {
-              let Ps = this.fromOffset(ss.offset);
-              Ms = Ps.line, qs = Ps.col
-            } else Ms = ss.line, qs = ss.column;
-            if ("number" === typeof Ps.offset) {
-              let ss = this.fromOffset(Ps.offset);
-              Ys = ss.line, bs = ss.col
-            } else Ys = Ps.line, bs = Ps.column
-          } else if (!qs) {
-            let ss = this.fromOffset(Ms);
-            Ms = ss.line, qs = ss.col
+              let ks = this.fromOffset(ss.offset);
+              Cs = ks.line, ts = ks.col
+            } else Cs = ss.line, ts = ss.column;
+            if ("number" === typeof ks.offset) {
+              let ss = this.fromOffset(ks.offset);
+              Es = ss.line, Ps = ss.col
+            } else Es = ks.line, Ps = ks.column
+          } else if (!ts) {
+            let ss = this.fromOffset(Cs);
+            Cs = ss.line, ts = ss.col
           }
-          let Fs = this.origin(Ms, qs, Ys, bs);
-          return as = Fs ? new vs(ss, void 0 === Fs.endLine ? Fs.line : {
-            column: Fs.column,
-            line: Fs.line
-          }, void 0 === Fs.endLine ? Fs.column : {
-            column: Fs.endColumn,
-            line: Fs.endLine
-          }, Fs.source, Fs.file, gs.plugin) : new vs(ss, void 0 === Ys ? Ms : {
-            column: qs,
-            line: Ms
-          }, void 0 === Ys ? qs : {
-            column: bs,
-            line: Ys
-          }, this.css, this.file, gs.plugin), as.input = {
-            column: qs,
-            endColumn: bs,
-            endLine: Ys,
-            line: Ms,
+          let hs = this.origin(Cs, ts, Es, Ps);
+          return os = hs ? new zs(ss, void 0 === hs.endLine ? hs.line : {
+            column: hs.column,
+            line: hs.line
+          }, void 0 === hs.endLine ? hs.column : {
+            column: hs.endColumn,
+            line: hs.endLine
+          }, hs.source, hs.file, Os.plugin) : new zs(ss, void 0 === Es ? Cs : {
+            column: ts,
+            line: Cs
+          }, void 0 === Es ? ts : {
+            column: Ps,
+            line: Es
+          }, this.css, this.file, Os.plugin), os.input = {
+            column: ts,
+            endColumn: Ps,
+            endLine: Es,
+            line: Cs,
             source: this.css
-          }, this.file && (Ps && (as.input.url = Ps(this.file).toString()), as.input.file = this.file), as
+          }, this.file && (ks && (os.input.url = ks(this.file).toString()), os.input.file = this.file), os
         }
         fromOffset(ss) {
-          let Ms, qs;
-          if (this[zs]) qs = this[zs];
+          let Cs, ts;
+          if (this[ps]) ts = this[ps];
           else {
             let ss = this.css.split("\n");
-            qs = new Array(ss.length);
-            let Ms = 0;
-            for (let Ps = 0, as = ss.length; Ps < as; Ps++) qs[Ps] = Ms, Ms += ss[Ps].length + 1;
-            this[zs] = qs
+            ts = new Array(ss.length);
+            let Cs = 0;
+            for (let ks = 0, os = ss.length; ks < os; ks++) ts[ks] = Cs, Cs += ss[ks].length + 1;
+            this[ps] = ts
           }
-          Ms = qs[qs.length - 1];
-          let Ps = 0;
-          if (ss >= Ms) Ps = qs.length - 1;
+          Cs = ts[ts.length - 1];
+          let ks = 0;
+          if (ss >= Cs) ks = ts.length - 1;
           else {
-            let Ms, as = qs.length - 2;
-            for (; Ps < as;)
-              if (Ms = Ps + (as - Ps >> 1), ss < qs[Ms]) as = Ms - 1;
+            let Cs, os = ts.length - 2;
+            for (; ks < os;)
+              if (Cs = ks + (os - ks >> 1), ss < ts[Cs]) os = Cs - 1;
               else {
-                if (!(ss >= qs[Ms + 1])) {
-                  Ps = Ms;
+                if (!(ss >= ts[Cs + 1])) {
+                  ks = Cs;
                   break
                 }
-                Ps = Ms + 1
+                ks = Cs + 1
               }
           }
           return {
-            col: ss - qs[Ps] + 1,
-            line: Ps + 1
+            col: ss - ts[ks] + 1,
+            line: ks + 1
           }
         }
         mapResolve(ss) {
-          return /^\w+:\/\//.test(ss) ? ss : Ys(this.map.consumer().sourceRoot || this.map.root || ".", ss)
+          return /^\w+:\/\//.test(ss) ? ss : Es(this.map.consumer().sourceRoot || this.map.root || ".", ss)
         }
-        origin(ss, Ms, Ys, bs) {
+        origin(ss, Cs, Es, Ps) {
           if (!this.map) return !1;
-          let gs, vs, Fs = this.map.consumer(),
-            zs = Fs.originalPositionFor({
-              column: Ms,
+          let Os, zs, hs = this.map.consumer(),
+            ps = hs.originalPositionFor({
+              column: Cs,
               line: ss
             });
-          if (!zs.source) return !1;
-          "number" === typeof Ys && (gs = Fs.originalPositionFor({
-            column: bs,
-            line: Ys
-          })), vs = as(zs.source) ? Ps(zs.source) : new URL(zs.source, this.map.consumer().sourceRoot || Ps(this.map.mapFile));
-          let Xs = {
-            column: zs.column,
-            endColumn: gs && gs.column,
-            endLine: gs && gs.line,
-            line: zs.line,
-            url: vs.toString()
+          if (!ps.source) return !1;
+          "number" === typeof Es && (Os = hs.originalPositionFor({
+            column: Ps,
+            line: Es
+          })), zs = os(ps.source) ? ks(ps.source) : new URL(ps.source, this.map.consumer().sourceRoot || ks(this.map.mapFile));
+          let xs = {
+            column: ps.column,
+            endColumn: Os && Os.column,
+            endLine: Os && Os.line,
+            line: ps.line,
+            url: zs.toString()
           };
-          if ("file:" === vs.protocol) {
-            if (!qs) throw new Error("file: protocol is not available in this PostCSS build");
-            Xs.file = qs(vs)
+          if ("file:" === zs.protocol) {
+            if (!ts) throw new Error("file: protocol is not available in this PostCSS build");
+            xs.file = ts(zs)
           }
-          let ds = Fs.sourceContentFor(zs.source);
-          return ds && (Xs.source = ds), Xs
+          let Ds = hs.sourceContentFor(ps.source);
+          return Ds && (xs.source = Ds), xs
         }
         toJSON() {
           let ss = {};
-          for (let Ms of ["hasBOM", "css", "file", "id"]) null != this[Ms] && (ss[Ms] = this[Ms]);
+          for (let Cs of ["hasBOM", "css", "file", "id"]) null != this[Cs] && (ss[Cs] = this[Cs]);
           return this.map && (ss.map = {
             ...this.map
           }, ss.map.consumerCache && (ss.map.consumerCache = void 0)), ss
@@ -4404,53 +4404,53 @@ export const modules = {
           return this.file || this.id
         }
       }
-      return xP = os, os.default = os, gs && gs.registerInput && gs.registerInput(os), xP
+      return gk = qs, qs.default = qs, Os && Os.registerInput && Os.registerInput(qs), gk
     }
 
-    function na() {
-      if (lP) return TP;
-      lP = 1;
+    function Ro() {
+      if (Wk) return yk;
+      Wk = 1;
       let {
         SourceMapConsumer: ss,
-        SourceMapGenerator: Ms
-      } = iP, {
-        dirname: qs,
-        relative: Ps,
-        resolve: as,
-        sep: Ys
-      } = iP, {
-        pathToFileURL: bs
-      } = iP, gs = Ka(), vs = Boolean(ss && Ms), Fs = Boolean(qs && as && Ps && Ys);
-      return TP = class {
-        constructor(ss, Ms, qs, Ps) {
-          this.stringify = ss, this.mapOpts = qs.map || {}, this.root = Ms, this.opts = qs, this.css = Ps, this.originalCSS = Ps, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
+        SourceMapGenerator: Cs
+      } = Xk, {
+        dirname: ts,
+        relative: ks,
+        resolve: os,
+        sep: Es
+      } = Xk, {
+        pathToFileURL: Ps
+      } = Xk, Os = Ko(), zs = Boolean(ss && Cs), hs = Boolean(ts && os && ks && Es);
+      return yk = class {
+        constructor(ss, Cs, ts, ks) {
+          this.stringify = ss, this.mapOpts = ts.map || {}, this.root = Cs, this.opts = ts, this.css = ks, this.originalCSS = ks, this.usesFileUrls = !this.mapOpts.from && this.mapOpts.absolute, this.memoizedFileURLs = new Map, this.memoizedPaths = new Map, this.memoizedURLs = new Map
         }
         addAnnotation() {
           let ss;
           ss = this.isInline() ? "data:application/json;base64," + this.toBase64(this.map.toString()) : "string" === typeof this.mapOpts.annotation ? this.mapOpts.annotation : "function" === typeof this.mapOpts.annotation ? this.mapOpts.annotation(this.opts.to, this.root) : this.outputFile() + ".map";
-          let Ms = "\n";
-          this.css.includes("\r\n") && (Ms = "\r\n"), this.css += Ms + "/*# sourceMappingURL=" + ss + " */"
+          let Cs = "\n";
+          this.css.includes("\r\n") && (Cs = "\r\n"), this.css += Cs + "/*# sourceMappingURL=" + ss + " */"
         }
         applyPrevMaps() {
-          for (let Ms of this.previous()) {
-            let Ps, as = this.toUrl(this.path(Ms.file)),
-              Ys = Ms.root || qs(Ms.file);
-            !1 === this.mapOpts.sourcesContent ? (Ps = new ss(Ms.text), Ps.sourcesContent && (Ps.sourcesContent = null)) : Ps = Ms.consumer(), this.map.applySourceMap(Ps, as, this.toUrl(this.path(Ys)))
+          for (let Cs of this.previous()) {
+            let ks, os = this.toUrl(this.path(Cs.file)),
+              Es = Cs.root || ts(Cs.file);
+            !1 === this.mapOpts.sourcesContent ? (ks = new ss(Cs.text), ks.sourcesContent && (ks.sourcesContent = null)) : ks = Cs.consumer(), this.map.applySourceMap(ks, os, this.toUrl(this.path(Es)))
           }
         }
         clearAnnotation() {
           if (!1 !== this.mapOpts.annotation)
             if (this.root) {
               let ss;
-              for (let Ms = this.root.nodes.length - 1; Ms >= 0; Ms--) ss = this.root.nodes[Ms], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(Ms)
+              for (let Cs = this.root.nodes.length - 1; Cs >= 0; Cs--) ss = this.root.nodes[Cs], "comment" === ss.type && 0 === ss.text.indexOf("# sourceMappingURL=") && this.root.removeChild(Cs)
             } else this.css && (this.css = this.css.replace(/\n*?\/\*#[\S\s]*?\*\/$/gm, ""))
         }
         generate() {
-          if (this.clearAnnotation(), Fs && vs && this.isMap()) return this.generateMap();
+          if (this.clearAnnotation(), hs && zs && this.isMap()) return this.generateMap();
           {
             let ss = "";
-            return this.stringify(this.root, (Ms => {
-              ss += Ms
+            return this.stringify(this.root, (Cs => {
+              ss += Cs
             })), [ss]
           }
         }
@@ -4458,10 +4458,10 @@ export const modules = {
           if (this.root) this.generateString();
           else if (1 === this.previous().length) {
             let ss = this.previous()[0].consumer();
-            ss.file = this.outputFile(), this.map = Ms.fromSourceMap(ss, {
+            ss.file = this.outputFile(), this.map = Cs.fromSourceMap(ss, {
               ignoreInvalidMapping: !0
             })
-          } else this.map = new Ms({
+          } else this.map = new Cs({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           }), this.map.addMapping({
@@ -4478,14 +4478,14 @@ export const modules = {
           return this.isSourcesContent() && this.setSourcesContent(), this.root && this.previous().length > 0 && this.applyPrevMaps(), this.isAnnotation() && this.addAnnotation(), this.isInline() ? [this.css] : [this.css, this.map]
         }
         generateString() {
-          this.css = "", this.map = new Ms({
+          this.css = "", this.map = new Cs({
             file: this.outputFile(),
             ignoreInvalidMapping: !0
           });
-          let ss, qs, Ps = 1,
-            as = 1,
-            Ys = "<no source>",
-            bs = {
+          let ss, ts, ks = 1,
+            os = 1,
+            Es = "<no source>",
+            Ps = {
               generated: {
                 column: 0,
                 line: 0
@@ -4496,12 +4496,12 @@ export const modules = {
               },
               source: ""
             };
-          this.stringify(this.root, ((Ms, gs, vs) => {
-            if (this.css += Ms, gs && "end" !== vs && (bs.generated.line = Ps, bs.generated.column = as - 1, gs.source && gs.source.start ? (bs.source = this.sourcePath(gs), bs.original.line = gs.source.start.line, bs.original.column = gs.source.start.column - 1, this.map.addMapping(bs)) : (bs.source = Ys, bs.original.line = 1, bs.original.column = 0, this.map.addMapping(bs))), ss = Ms.match(/\n/g), ss ? (Ps += ss.length, qs = Ms.lastIndexOf("\n"), as = Ms.length - qs) : as += Ms.length, gs && "start" !== vs) {
-              let ss = gs.parent || {
+          this.stringify(this.root, ((Cs, Os, zs) => {
+            if (this.css += Cs, Os && "end" !== zs && (Ps.generated.line = ks, Ps.generated.column = os - 1, Os.source && Os.source.start ? (Ps.source = this.sourcePath(Os), Ps.original.line = Os.source.start.line, Ps.original.column = Os.source.start.column - 1, this.map.addMapping(Ps)) : (Ps.source = Es, Ps.original.line = 1, Ps.original.column = 0, this.map.addMapping(Ps))), ss = Cs.match(/\n/g), ss ? (ks += ss.length, ts = Cs.lastIndexOf("\n"), os = Cs.length - ts) : os += Cs.length, Os && "start" !== zs) {
+              let ss = Os.parent || {
                 raws: {}
               };
-              ("decl" === gs.type || "atrule" === gs.type && !gs.nodes) && gs === ss.last && !ss.raws.semicolon || (gs.source && gs.source.end ? (bs.source = this.sourcePath(gs), bs.original.line = gs.source.end.line, bs.original.column = gs.source.end.column - 1, bs.generated.line = Ps, bs.generated.column = as - 2, this.map.addMapping(bs)) : (bs.source = Ys, bs.original.line = 1, bs.original.column = 0, bs.generated.line = Ps, bs.generated.column = as - 1, this.map.addMapping(bs)))
+              ("decl" === Os.type || "atrule" === Os.type && !Os.nodes) && Os === ss.last && !ss.raws.semicolon || (Os.source && Os.source.end ? (Ps.source = this.sourcePath(Os), Ps.original.line = Os.source.end.line, Ps.original.column = Os.source.end.column - 1, Ps.generated.line = ks, Ps.generated.column = os - 2, this.map.addMapping(Ps)) : (Ps.source = Es, Ps.original.line = 1, Ps.original.column = 0, Ps.generated.line = ks, Ps.generated.column = os - 1, this.map.addMapping(Ps)))
             }
           }))
         }
@@ -4526,35 +4526,35 @@ export const modules = {
           if (this.mapOpts.absolute) return ss;
           if (60 === ss.charCodeAt(0)) return ss;
           if (/^\w+:\/\//.test(ss)) return ss;
-          let Ms = this.memoizedPaths.get(ss);
-          if (Ms) return Ms;
-          let Ys = this.opts.to ? qs(this.opts.to) : ".";
-          "string" === typeof this.mapOpts.annotation && (Ys = qs(as(Ys, this.mapOpts.annotation)));
-          let bs = Ps(Ys, ss);
-          return this.memoizedPaths.set(ss, bs), bs
+          let Cs = this.memoizedPaths.get(ss);
+          if (Cs) return Cs;
+          let Es = this.opts.to ? ts(this.opts.to) : ".";
+          "string" === typeof this.mapOpts.annotation && (Es = ts(os(Es, this.mapOpts.annotation)));
+          let Ps = ks(Es, ss);
+          return this.memoizedPaths.set(ss, Ps), Ps
         }
         previous() {
           if (!this.previousMaps)
             if (this.previousMaps = [], this.root) this.root.walk((ss => {
               if (ss.source && ss.source.input.map) {
-                let Ms = ss.source.input.map;
-                this.previousMaps.includes(Ms) || this.previousMaps.push(Ms)
+                let Cs = ss.source.input.map;
+                this.previousMaps.includes(Cs) || this.previousMaps.push(Cs)
               }
             }));
             else {
-              let ss = new gs(this.originalCSS, this.opts);
+              let ss = new Os(this.originalCSS, this.opts);
               ss.map && this.previousMaps.push(ss.map)
             } return this.previousMaps
         }
         setSourcesContent() {
           let ss = {};
-          if (this.root) this.root.walk((Ms => {
-            if (Ms.source) {
-              let qs = Ms.source.input.from;
-              if (qs && !ss[qs]) {
-                ss[qs] = !0;
-                let Ps = this.usesFileUrls ? this.toFileUrl(qs) : this.toUrl(this.path(qs));
-                this.map.setSourceContent(Ps, Ms.source.input.css)
+          if (this.root) this.root.walk((Cs => {
+            if (Cs.source) {
+              let ts = Cs.source.input.from;
+              if (ts && !ss[ts]) {
+                ss[ts] = !0;
+                let ks = this.usesFileUrls ? this.toFileUrl(ts) : this.toUrl(this.path(ts));
+                this.map.setSourceContent(ks, Cs.source.input.css)
               }
             }
           }));
@@ -4570,73 +4570,73 @@ export const modules = {
           return Buffer ? Buffer.from(ss).toString("base64") : window.btoa(unescape(encodeURIComponent(ss)))
         }
         toFileUrl(ss) {
-          let Ms = this.memoizedFileURLs.get(ss);
-          if (Ms) return Ms;
-          if (bs) {
-            let Ms = bs(ss).toString();
-            return this.memoizedFileURLs.set(ss, Ms), Ms
+          let Cs = this.memoizedFileURLs.get(ss);
+          if (Cs) return Cs;
+          if (Ps) {
+            let Cs = Ps(ss).toString();
+            return this.memoizedFileURLs.set(ss, Cs), Cs
           }
           throw new Error("`map.absolute` option is not available in this PostCSS build")
         }
         toUrl(ss) {
-          let Ms = this.memoizedURLs.get(ss);
-          if (Ms) return Ms;
-          "\\" === Ys && (ss = ss.replace(/\\/g, "/"));
-          let qs = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
-          return this.memoizedURLs.set(ss, qs), qs
+          let Cs = this.memoizedURLs.get(ss);
+          if (Cs) return Cs;
+          "\\" === Es && (ss = ss.replace(/\\/g, "/"));
+          let ts = encodeURI(ss).replace(/[#?]/g, encodeURIComponent);
+          return this.memoizedURLs.set(ss, ts), ts
         }
       }
     }
 
-    function Ia() {
-      if (fP) return AP;
-      fP = 1;
-      let ss = ca();
-      class Ms extends ss {
+    function Lo() {
+      if (rk) return ik;
+      rk = 1;
+      let ss = Fo();
+      class Cs extends ss {
         constructor(ss) {
           super(ss), this.type = "comment"
         }
       }
-      return AP = Ms, Ms.default = Ms, AP
+      return ik = Cs, Cs.default = Cs, ik
     }
 
-    function ka() {
-      if (yP) return RP;
-      yP = 1;
-      let ss, Ms, qs, Ps, {
-          isClean: as,
-          my: Ys
-        } = Qa(),
-        bs = Sa(),
-        gs = Ia(),
-        vs = ca();
+    function go() {
+      if (Qk) return Zk;
+      Qk = 1;
+      let ss, Cs, ts, ks, {
+          isClean: os,
+          my: Es
+        } = Vo(),
+        Ps = Bo(),
+        Os = Lo(),
+        zs = Fo();
 
-      function Fs(ss) {
-        return ss.map((ss => (ss.nodes && (ss.nodes = Fs(ss.nodes)), delete ss.source, ss)))
+      function hs(ss) {
+        return ss.map((ss => (ss.nodes && (ss.nodes = hs(ss.nodes)), delete ss.source, ss)))
       }
 
-      function zs(ss) {
-        if (ss[as] = !1, ss.proxyOf.nodes)
-          for (let Ms of ss.proxyOf.nodes) zs(Ms)
+      function ps(ss) {
+        if (ss[os] = !1, ss.proxyOf.nodes)
+          for (let Cs of ss.proxyOf.nodes) ps(Cs)
       }
-      class Xs extends vs {
+      class xs extends zs {
         append() {
-          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-          for (let Ps of Ms) {
-            let ss = this.normalize(Ps, this.last);
-            for (let Ms of ss) this.proxyOf.nodes.push(Ms)
+          for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+          for (let ks of Cs) {
+            let ss = this.normalize(ks, this.last);
+            for (let Cs of ss) this.proxyOf.nodes.push(Cs)
           }
           return this.markDirty(), this
         }
         cleanRaws(ss) {
           if (super.cleanRaws(ss), this.nodes)
-            for (let Ms of this.nodes) Ms.cleanRaws(ss)
+            for (let Cs of this.nodes) Cs.cleanRaws(ss)
         }
         each(ss) {
           if (!this.proxyOf.nodes) return;
-          let Ms, qs, Ps = this.getIterator();
-          for (; this.indexes[Ps] < this.proxyOf.nodes.length && (Ms = this.indexes[Ps], qs = ss(this.proxyOf.nodes[Ms], Ms), !1 !== qs);) this.indexes[Ps] += 1;
-          return delete this.indexes[Ps], qs
+          let Cs, ts, ks = this.getIterator();
+          for (; this.indexes[ks] < this.proxyOf.nodes.length && (Cs = this.indexes[ks], ts = ss(this.proxyOf.nodes[Cs], Cs), !1 !== ts);) this.indexes[ks] += 1;
+          return delete this.indexes[ks], ts
         }
         every(ss) {
           return this.nodes.every(ss)
@@ -4648,64 +4648,64 @@ export const modules = {
         }
         getProxyProcessor() {
           return {
-            get: (ss, Ms) => "proxyOf" === Ms ? ss : ss[Ms] ? "each" === Ms || "string" === typeof Ms && Ms.startsWith("walk") ? function() {
-              for (var qs = arguments.length, Ps = new Array(qs), as = 0; as < qs; as++) Ps[as] = arguments[as];
-              return ss[Ms](...Ps.map((ss => "function" === typeof ss ? (Ms, qs) => ss(Ms.toProxy(), qs) : ss)))
-            } : "every" === Ms || "some" === Ms ? qs => ss[Ms]((function(ss) {
-              for (var Ms = arguments.length, Ps = new Array(Ms > 1 ? Ms - 1 : 0), as = 1; as < Ms; as++) Ps[as - 1] = arguments[as];
-              return qs(ss.toProxy(), ...Ps)
-            })) : "root" === Ms ? () => ss.root().toProxy() : "nodes" === Ms ? ss.nodes.map((ss => ss.toProxy())) : "first" === Ms || "last" === Ms ? ss[Ms].toProxy() : ss[Ms] : ss[Ms],
-            set: (ss, Ms, qs) => (ss[Ms] === qs || (ss[Ms] = qs, "name" !== Ms && "params" !== Ms && "selector" !== Ms || ss.markDirty()), !0)
+            get: (ss, Cs) => "proxyOf" === Cs ? ss : ss[Cs] ? "each" === Cs || "string" === typeof Cs && Cs.startsWith("walk") ? function() {
+              for (var ts = arguments.length, ks = new Array(ts), os = 0; os < ts; os++) ks[os] = arguments[os];
+              return ss[Cs](...ks.map((ss => "function" === typeof ss ? (Cs, ts) => ss(Cs.toProxy(), ts) : ss)))
+            } : "every" === Cs || "some" === Cs ? ts => ss[Cs]((function(ss) {
+              for (var Cs = arguments.length, ks = new Array(Cs > 1 ? Cs - 1 : 0), os = 1; os < Cs; os++) ks[os - 1] = arguments[os];
+              return ts(ss.toProxy(), ...ks)
+            })) : "root" === Cs ? () => ss.root().toProxy() : "nodes" === Cs ? ss.nodes.map((ss => ss.toProxy())) : "first" === Cs || "last" === Cs ? ss[Cs].toProxy() : ss[Cs] : ss[Cs],
+            set: (ss, Cs, ts) => (ss[Cs] === ts || (ss[Cs] = ts, "name" !== Cs && "params" !== Cs && "selector" !== Cs || ss.markDirty()), !0)
           }
         }
         index(ss) {
           return "number" === typeof ss ? ss : (ss.proxyOf && (ss = ss.proxyOf), this.proxyOf.nodes.indexOf(ss))
         }
-        insertAfter(ss, Ms) {
-          let qs, Ps = this.index(ss),
-            as = this.normalize(Ms, this.proxyOf.nodes[Ps]).reverse();
-          Ps = this.index(ss);
-          for (let Ys of as) this.proxyOf.nodes.splice(Ps + 1, 0, Ys);
-          for (let Ys in this.indexes) qs = this.indexes[Ys], Ps < qs && (this.indexes[Ys] = qs + as.length);
+        insertAfter(ss, Cs) {
+          let ts, ks = this.index(ss),
+            os = this.normalize(Cs, this.proxyOf.nodes[ks]).reverse();
+          ks = this.index(ss);
+          for (let Es of os) this.proxyOf.nodes.splice(ks + 1, 0, Es);
+          for (let Es in this.indexes) ts = this.indexes[Es], ks < ts && (this.indexes[Es] = ts + os.length);
           return this.markDirty(), this
         }
-        insertBefore(ss, Ms) {
-          let qs, Ps = this.index(ss),
-            as = 0 === Ps && "prepend",
-            Ys = this.normalize(Ms, this.proxyOf.nodes[Ps], as).reverse();
-          Ps = this.index(ss);
-          for (let bs of Ys) this.proxyOf.nodes.splice(Ps, 0, bs);
-          for (let bs in this.indexes) qs = this.indexes[bs], Ps <= qs && (this.indexes[bs] = qs + Ys.length);
+        insertBefore(ss, Cs) {
+          let ts, ks = this.index(ss),
+            os = 0 === ks && "prepend",
+            Es = this.normalize(Cs, this.proxyOf.nodes[ks], os).reverse();
+          ks = this.index(ss);
+          for (let Ps of Es) this.proxyOf.nodes.splice(ks, 0, Ps);
+          for (let Ps in this.indexes) ts = this.indexes[Ps], ks <= ts && (this.indexes[Ps] = ts + Es.length);
           return this.markDirty(), this
         }
-        normalize(Ps, vs) {
-          if ("string" === typeof Ps) Ps = Fs(ss(Ps).nodes);
-          else if ("undefined" === typeof Ps) Ps = [];
-          else if (Array.isArray(Ps)) {
-            Ps = Ps.slice(0);
-            for (let ss of Ps) ss.parent && ss.parent.removeChild(ss, "ignore")
-          } else if ("root" === Ps.type && "document" !== this.type) {
-            Ps = Ps.nodes.slice(0);
-            for (let ss of Ps) ss.parent && ss.parent.removeChild(ss, "ignore")
-          } else if (Ps.type) Ps = [Ps];
-          else if (Ps.prop) {
-            if ("undefined" === typeof Ps.value) throw new Error("Value field is missed in node creation");
-            "string" !== typeof Ps.value && (Ps.value = String(Ps.value)), Ps = [new bs(Ps)]
-          } else if (Ps.selector) Ps = [new Ms(Ps)];
-          else if (Ps.name) Ps = [new qs(Ps)];
+        normalize(ks, zs) {
+          if ("string" === typeof ks) ks = hs(ss(ks).nodes);
+          else if ("undefined" === typeof ks) ks = [];
+          else if (Array.isArray(ks)) {
+            ks = ks.slice(0);
+            for (let ss of ks) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if ("root" === ks.type && "document" !== this.type) {
+            ks = ks.nodes.slice(0);
+            for (let ss of ks) ss.parent && ss.parent.removeChild(ss, "ignore")
+          } else if (ks.type) ks = [ks];
+          else if (ks.prop) {
+            if ("undefined" === typeof ks.value) throw new Error("Value field is missed in node creation");
+            "string" !== typeof ks.value && (ks.value = String(ks.value)), ks = [new Ps(ks)]
+          } else if (ks.selector) ks = [new Cs(ks)];
+          else if (ks.name) ks = [new ts(ks)];
           else {
-            if (!Ps.text) throw new Error("Unknown node type in node creation");
-            Ps = [new gs(Ps)]
+            if (!ks.text) throw new Error("Unknown node type in node creation");
+            ks = [new Os(ks)]
           }
-          return Ps.map((ss => (ss[Ys] || Xs.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[as] && zs(ss), "undefined" === typeof ss.raws.before && vs && "undefined" !== typeof vs.raws.before && (ss.raws.before = vs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
+          return ks.map((ss => (ss[Es] || xs.rebuild(ss), (ss = ss.proxyOf).parent && ss.parent.removeChild(ss), ss[os] && ps(ss), "undefined" === typeof ss.raws.before && zs && "undefined" !== typeof zs.raws.before && (ss.raws.before = zs.raws.before.replace(/\S/g, "")), ss.parent = this.proxyOf, ss)))
         }
         prepend() {
-          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-          Ms = Ms.reverse();
-          for (let Ps of Ms) {
-            let ss = this.normalize(Ps, this.first, "prepend").reverse();
-            for (let Ms of ss) this.proxyOf.nodes.unshift(Ms);
-            for (let Ms in this.indexes) this.indexes[Ms] = this.indexes[Ms] + ss.length
+          for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+          Cs = Cs.reverse();
+          for (let ks of Cs) {
+            let ss = this.normalize(ks, this.first, "prepend").reverse();
+            for (let Cs of ss) this.proxyOf.nodes.unshift(Cs);
+            for (let Cs in this.indexes) this.indexes[Cs] = this.indexes[Cs] + ss.length
           }
           return this.markDirty(), this
         }
@@ -4717,60 +4717,60 @@ export const modules = {
           return this.proxyOf.nodes = [], this.markDirty(), this
         }
         removeChild(ss) {
-          let Ms;
+          let Cs;
           ss = this.index(ss), this.proxyOf.nodes[ss].parent = void 0, this.proxyOf.nodes.splice(ss, 1);
-          for (let qs in this.indexes) Ms = this.indexes[qs], Ms >= ss && (this.indexes[qs] = Ms - 1);
+          for (let ts in this.indexes) Cs = this.indexes[ts], Cs >= ss && (this.indexes[ts] = Cs - 1);
           return this.markDirty(), this
         }
-        replaceValues(ss, Ms, qs) {
-          return qs || (qs = Ms, Ms = {}), this.walkDecls((Ps => {
-            Ms.props && !Ms.props.includes(Ps.prop) || Ms.fast && !Ps.value.includes(Ms.fast) || (Ps.value = Ps.value.replace(ss, qs))
+        replaceValues(ss, Cs, ts) {
+          return ts || (ts = Cs, Cs = {}), this.walkDecls((ks => {
+            Cs.props && !Cs.props.includes(ks.prop) || Cs.fast && !ks.value.includes(Cs.fast) || (ks.value = ks.value.replace(ss, ts))
           })), this.markDirty(), this
         }
         some(ss) {
           return this.nodes.some(ss)
         }
         walk(ss) {
-          return this.each(((Ms, qs) => {
-            let Ps;
+          return this.each(((Cs, ts) => {
+            let ks;
             try {
-              Ps = ss(Ms, qs)
-            } catch (as) {
-              throw Ms.addToError(as)
+              ks = ss(Cs, ts)
+            } catch (os) {
+              throw Cs.addToError(os)
             }
-            return !1 !== Ps && Ms.walk && (Ps = Ms.walk(ss)), Ps
+            return !1 !== ks && Cs.walk && (ks = Cs.walk(ss)), ks
           }))
         }
-        walkAtRules(ss, Ms) {
-          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
-            if ("atrule" === qs.type && ss.test(qs.name)) return Ms(qs, Ps)
-          })) : this.walk(((qs, Ps) => {
-            if ("atrule" === qs.type && qs.name === ss) return Ms(qs, Ps)
-          })) : (Ms = ss, this.walk(((ss, qs) => {
-            if ("atrule" === ss.type) return Ms(ss, qs)
+        walkAtRules(ss, Cs) {
+          return Cs ? ss instanceof RegExp ? this.walk(((ts, ks) => {
+            if ("atrule" === ts.type && ss.test(ts.name)) return Cs(ts, ks)
+          })) : this.walk(((ts, ks) => {
+            if ("atrule" === ts.type && ts.name === ss) return Cs(ts, ks)
+          })) : (Cs = ss, this.walk(((ss, ts) => {
+            if ("atrule" === ss.type) return Cs(ss, ts)
           })))
         }
         walkComments(ss) {
-          return this.walk(((Ms, qs) => {
-            if ("comment" === Ms.type) return ss(Ms, qs)
+          return this.walk(((Cs, ts) => {
+            if ("comment" === Cs.type) return ss(Cs, ts)
           }))
         }
-        walkDecls(ss, Ms) {
-          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
-            if ("decl" === qs.type && ss.test(qs.prop)) return Ms(qs, Ps)
-          })) : this.walk(((qs, Ps) => {
-            if ("decl" === qs.type && qs.prop === ss) return Ms(qs, Ps)
-          })) : (Ms = ss, this.walk(((ss, qs) => {
-            if ("decl" === ss.type) return Ms(ss, qs)
+        walkDecls(ss, Cs) {
+          return Cs ? ss instanceof RegExp ? this.walk(((ts, ks) => {
+            if ("decl" === ts.type && ss.test(ts.prop)) return Cs(ts, ks)
+          })) : this.walk(((ts, ks) => {
+            if ("decl" === ts.type && ts.prop === ss) return Cs(ts, ks)
+          })) : (Cs = ss, this.walk(((ss, ts) => {
+            if ("decl" === ss.type) return Cs(ss, ts)
           })))
         }
-        walkRules(ss, Ms) {
-          return Ms ? ss instanceof RegExp ? this.walk(((qs, Ps) => {
-            if ("rule" === qs.type && ss.test(qs.selector)) return Ms(qs, Ps)
-          })) : this.walk(((qs, Ps) => {
-            if ("rule" === qs.type && qs.selector === ss) return Ms(qs, Ps)
-          })) : (Ms = ss, this.walk(((ss, qs) => {
-            if ("rule" === ss.type) return Ms(ss, qs)
+        walkRules(ss, Cs) {
+          return Cs ? ss instanceof RegExp ? this.walk(((ts, ks) => {
+            if ("rule" === ts.type && ss.test(ts.selector)) return Cs(ts, ks)
+          })) : this.walk(((ts, ks) => {
+            if ("rule" === ts.type && ts.selector === ss) return Cs(ts, ks)
+          })) : (Cs = ss, this.walk(((ss, ts) => {
+            if ("rule" === ss.type) return Cs(ss, ts)
           })))
         }
         get first() {
@@ -4780,26 +4780,26 @@ export const modules = {
           if (this.proxyOf.nodes) return this.proxyOf.nodes[this.proxyOf.nodes.length - 1]
         }
       }
-      return Xs.registerParse = Ms => {
-        ss = Ms
-      }, Xs.registerRule = ss => {
-        Ms = ss
-      }, Xs.registerAtRule = ss => {
-        qs = ss
-      }, Xs.registerRoot = ss => {
-        Ps = ss
-      }, RP = Xs, Xs.default = Xs, Xs.rebuild = ss => {
-        "atrule" === ss.type ? Object.setPrototypeOf(ss, qs.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, Ms.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, bs.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, gs.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, Ps.prototype), ss[Ys] = !0, ss.nodes && ss.nodes.forEach((ss => {
-          Xs.rebuild(ss)
+      return xs.registerParse = Cs => {
+        ss = Cs
+      }, xs.registerRule = ss => {
+        Cs = ss
+      }, xs.registerAtRule = ss => {
+        ts = ss
+      }, xs.registerRoot = ss => {
+        ks = ss
+      }, Zk = xs, xs.default = xs, xs.rebuild = ss => {
+        "atrule" === ss.type ? Object.setPrototypeOf(ss, ts.prototype) : "rule" === ss.type ? Object.setPrototypeOf(ss, Cs.prototype) : "decl" === ss.type ? Object.setPrototypeOf(ss, Ps.prototype) : "comment" === ss.type ? Object.setPrototypeOf(ss, Os.prototype) : "root" === ss.type && Object.setPrototypeOf(ss, ks.prototype), ss[Es] = !0, ss.nodes && ss.nodes.forEach((ss => {
+          xs.rebuild(ss)
         }))
-      }, RP
+      }, Zk
     }
 
-    function xa() {
-      if (eP) return CP;
-      eP = 1;
-      let ss, Ms, qs = ka();
-      class Ps extends qs {
+    function Uo() {
+      if (Ik) return Jk;
+      Ik = 1;
+      let ss, Cs, ts = go();
+      class ks extends ts {
         constructor(ss) {
           super({
             type: "document",
@@ -4807,37 +4807,37 @@ export const modules = {
           }), this.nodes || (this.nodes = [])
         }
         toResult() {
-          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new ss(new Ms, this, qs).stringify()
+          let ts = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new Cs, this, ts).stringify()
         }
       }
-      return Ps.registerLazyResult = Ms => {
-        ss = Ms
-      }, Ps.registerProcessor = ss => {
-        Ms = ss
-      }, CP = Ps, Ps.default = Ps, CP
+      return ks.registerLazyResult = Cs => {
+        ss = Cs
+      }, ks.registerProcessor = ss => {
+        Cs = ss
+      }, Jk = ks, ks.default = ks, Jk
     }
 
-    function La() {
-      if (NP) return hP;
-      NP = 1;
+    function yo() {
+      if (dk) return Yk;
+      dk = 1;
       let ss = {};
-      return hP = function(Ms) {
-        ss[Ms] || (ss[Ms] = !0, "undefined" !== typeof console && console.warn && console.warn(Ms))
+      return Yk = function(Cs) {
+        ss[Cs] || (ss[Cs] = !0, "undefined" !== typeof console && console.warn && console.warn(Cs))
       }
     }
 
-    function Ta() {
-      if (VP) return uP;
-      VP = 1;
+    function Wo() {
+      if (Nk) return ek;
+      Nk = 1;
       class ss {
         constructor(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (this.type = "warning", this.text = ss, Ms.node && Ms.node.source) {
-            let ss = Ms.node.rangeBy(Ms);
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          if (this.type = "warning", this.text = ss, Cs.node && Cs.node.source) {
+            let ss = Cs.node.rangeBy(Cs);
             this.line = ss.start.line, this.column = ss.start.column, this.endLine = ss.end.line, this.endColumn = ss.end.column
           }
-          for (let qs in Ms) this[qs] = Ms[qs]
+          for (let ts in Cs) this[ts] = Cs[ts]
         }
         toString() {
           return this.node ? this.node.error(this.text, {
@@ -4847,25 +4847,25 @@ export const modules = {
           }).message : this.plugin ? this.plugin + ": " + this.text : this.text
         }
       }
-      return uP = ss, ss.default = ss, uP
+      return ek = ss, ss.default = ss, ek
     }
 
-    function la() {
-      if (rP) return wP;
-      rP = 1;
-      let ss = Ta();
-      class Ms {
-        constructor(ss, Ms, qs) {
-          this.processor = ss, this.messages = [], this.root = Ms, this.opts = qs, this.css = void 0, this.map = void 0
+    function io() {
+      if (jk) return mk;
+      jk = 1;
+      let ss = Wo();
+      class Cs {
+        constructor(ss, Cs, ts) {
+          this.processor = ss, this.messages = [], this.root = Cs, this.opts = ts, this.css = void 0, this.map = void 0
         }
         toString() {
           return this.css
         }
-        warn(Ms) {
-          let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          qs.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (qs.plugin = this.lastPlugin.postcssPlugin);
-          let Ps = new ss(Ms, qs);
-          return this.messages.push(Ps), Ps
+        warn(Cs) {
+          let ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          ts.plugin || this.lastPlugin && this.lastPlugin.postcssPlugin && (ts.plugin = this.lastPlugin.postcssPlugin);
+          let ks = new ss(Cs, ts);
+          return this.messages.push(ks), ks
         }
         warnings() {
           return this.messages.filter((ss => "warning" === ss.type))
@@ -4874,14 +4874,14 @@ export const modules = {
           return this.css
         }
       }
-      return wP = Ms, Ms.default = Ms, wP
+      return mk = Cs, Cs.default = Cs, mk
     }
 
-    function Aa() {
-      if (Ma) return sa;
-      Ma = 1;
-      let ss = ka();
-      class Ms extends ss {
+    function ro() {
+      if (ko) return to;
+      ko = 1;
+      let ss = go();
+      class Cs extends ss {
         constructor(ss) {
           super(ss), this.type = "atrule"
         }
@@ -4892,223 +4892,223 @@ export const modules = {
           return this.proxyOf.nodes || (this.nodes = []), super.prepend(...arguments)
         }
       }
-      return sa = Ms, Ms.default = Ms, ss.registerAtRule(Ms), sa
+      return to = Cs, Cs.default = Cs, ss.registerAtRule(Cs), to
     }
 
-    function fa() {
-      if (Pa) return qa;
-      Pa = 1;
-      let ss, Ms, qs = ka();
-      class Ps extends qs {
+    function Zo() {
+      if (Eo) return oo;
+      Eo = 1;
+      let ss, Cs, ts = go();
+      class ks extends ts {
         constructor(ss) {
           super(ss), this.type = "root", this.nodes || (this.nodes = [])
         }
-        normalize(ss, Ms, qs) {
-          let Ps = super.normalize(ss);
-          if (Ms)
-            if ("prepend" === qs) this.nodes.length > 1 ? Ms.raws.before = this.nodes[1].raws.before : delete Ms.raws.before;
-            else if (this.first !== Ms)
-            for (let as of Ps) as.raws.before = Ms.raws.before;
-          return Ps
+        normalize(ss, Cs, ts) {
+          let ks = super.normalize(ss);
+          if (Cs)
+            if ("prepend" === ts) this.nodes.length > 1 ? Cs.raws.before = this.nodes[1].raws.before : delete Cs.raws.before;
+            else if (this.first !== Cs)
+            for (let os of ks) os.raws.before = Cs.raws.before;
+          return ks
         }
-        removeChild(ss, Ms) {
-          let qs = this.index(ss);
-          return !Ms && 0 === qs && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[qs].raws.before), super.removeChild(ss)
+        removeChild(ss, Cs) {
+          let ts = this.index(ss);
+          return !Cs && 0 === ts && this.nodes.length > 1 && (this.nodes[1].raws.before = this.nodes[ts].raws.before), super.removeChild(ss)
         }
         toResult() {
-          let qs = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return new ss(new Ms, this, qs).stringify()
+          let ts = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return new ss(new Cs, this, ts).stringify()
         }
       }
-      return Ps.registerLazyResult = Ms => {
-        ss = Ms
-      }, Ps.registerProcessor = ss => {
-        Ms = ss
-      }, qa = Ps, Ps.default = Ps, qs.registerRoot(Ps), qa
+      return ks.registerLazyResult = Cs => {
+        ss = Cs
+      }, ks.registerProcessor = ss => {
+        Cs = ss
+      }, oo = ks, ks.default = ks, ts.registerRoot(ks), oo
     }
 
-    function Ra() {
-      if (Ya) return aa;
-      Ya = 1;
+    function Qo() {
+      if (Oo) return Po;
+      Oo = 1;
       let ss = {
-        comma: Ms => ss.split(Ms, [","], !0),
-        space: Ms => ss.split(Ms, [" ", "\n", "\t"]),
-        split(ss, Ms, qs) {
-          let Ps = [],
-            as = "",
-            Ys = !1,
-            bs = 0,
-            gs = !1,
-            vs = "",
-            Fs = !1;
-          for (let zs of ss) Fs ? Fs = !1 : "\\" === zs ? Fs = !0 : gs ? zs === vs && (gs = !1) : '"' === zs || "'" === zs ? (gs = !0, vs = zs) : "(" === zs ? bs += 1 : ")" === zs ? bs > 0 && (bs -= 1) : 0 === bs && Ms.includes(zs) && (Ys = !0), Ys ? ("" !== as && Ps.push(as.trim()), as = "", Ys = !1) : as += zs;
-          return (qs || "" !== as) && Ps.push(as.trim()), Ps
+        comma: Cs => ss.split(Cs, [","], !0),
+        space: Cs => ss.split(Cs, [" ", "\n", "\t"]),
+        split(ss, Cs, ts) {
+          let ks = [],
+            os = "",
+            Es = !1,
+            Ps = 0,
+            Os = !1,
+            zs = "",
+            hs = !1;
+          for (let ps of ss) hs ? hs = !1 : "\\" === ps ? hs = !0 : Os ? ps === zs && (Os = !1) : '"' === ps || "'" === ps ? (Os = !0, zs = ps) : "(" === ps ? Ps += 1 : ")" === ps ? Ps > 0 && (Ps -= 1) : 0 === Ps && Cs.includes(ps) && (Es = !0), Es ? ("" !== os && ks.push(os.trim()), os = "", Es = !1) : os += ps;
+          return (ts || "" !== os) && ks.push(os.trim()), ks
         }
       };
-      return aa = ss, ss.default = ss, aa
+      return Po = ss, ss.default = ss, Po
     }
 
-    function ya() {
-      if (ga) return ba;
-      ga = 1;
-      let ss = ka(),
-        Ms = Ra();
-      class qs extends ss {
+    function Jo() {
+      if (ho) return zo;
+      ho = 1;
+      let ss = go(),
+        Cs = Qo();
+      class ts extends ss {
         constructor(ss) {
           super(ss), this.type = "rule", this.nodes || (this.nodes = [])
         }
         get selectors() {
-          return Ms.comma(this.selector)
+          return Cs.comma(this.selector)
         }
         set selectors(ss) {
-          let Ms = this.selector ? this.selector.match(/,\s*/) : null,
-            qs = Ms ? Ms[0] : "," + this.raw("between", "beforeOpen");
-          this.selector = ss.join(qs)
+          let Cs = this.selector ? this.selector.match(/,\s*/) : null,
+            ts = Cs ? Cs[0] : "," + this.raw("between", "beforeOpen");
+          this.selector = ss.join(ts)
         }
       }
-      return ba = qs, qs.default = qs, ss.registerRule(qs), ba
+      return zo = ts, ts.default = ts, ss.registerRule(ts), zo
     }
 
-    function Ca() {
-      if (Fa) return va;
-      Fa = 1;
-      let ss = Sa(),
-        Ms = function() {
-          if (mP) return jP;
-          mP = 1;
+    function Io() {
+      if (xo) return po;
+      xo = 1;
+      let ss = Bo(),
+        Cs = function() {
+          if (Co) return so;
+          Co = 1;
           const ss = "'".charCodeAt(0),
-            Ms = '"'.charCodeAt(0),
-            qs = "\\".charCodeAt(0),
-            Ps = "/".charCodeAt(0),
-            as = "\n".charCodeAt(0),
-            Ys = " ".charCodeAt(0),
-            bs = "\f".charCodeAt(0),
-            gs = "\t".charCodeAt(0),
-            vs = "\r".charCodeAt(0),
-            Fs = "[".charCodeAt(0),
-            zs = "]".charCodeAt(0),
-            Xs = "(".charCodeAt(0),
-            ds = ")".charCodeAt(0),
-            os = "{".charCodeAt(0),
-            Bs = "}".charCodeAt(0),
-            Os = ";".charCodeAt(0),
-            is = "*".charCodeAt(0),
-            Ds = ":".charCodeAt(0),
-            ts = "@".charCodeAt(0),
-            Gs = /[\t\n\f\r "#'()/;[\\\]{}]/g,
-            Zs = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
-            Us = /.[\r\n"'(/\\]/,
-            Qs = /[\da-f]/i;
-          return jP = function(Ws) {
-            let Es, cs, Ss, ps, Hs, Ks, ns, Is, ks, xs, Ls = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-              Ts = Ws.css.valueOf(),
-              ls = Ls.ignoreErrors,
-              As = Ts.length,
-              fs = 0,
-              Rs = [],
-              ys = [];
+            Cs = '"'.charCodeAt(0),
+            ts = "\\".charCodeAt(0),
+            ks = "/".charCodeAt(0),
+            os = "\n".charCodeAt(0),
+            Es = " ".charCodeAt(0),
+            Ps = "\f".charCodeAt(0),
+            Os = "\t".charCodeAt(0),
+            zs = "\r".charCodeAt(0),
+            hs = "[".charCodeAt(0),
+            ps = "]".charCodeAt(0),
+            xs = "(".charCodeAt(0),
+            Ds = ")".charCodeAt(0),
+            qs = "{".charCodeAt(0),
+            fs = "}".charCodeAt(0),
+            Hs = ";".charCodeAt(0),
+            Ts = "*".charCodeAt(0),
+            Ms = ":".charCodeAt(0),
+            ws = "@".charCodeAt(0),
+            Xs = /[\t\n\f\r "#'()/;[\\\]{}]/g,
+            As = /[\t\n\f\r !"#'():;@[\\\]{}]|\/(?=\*)/g,
+            Ss = /.[\r\n"'(/\\]/,
+            us = /[\da-f]/i;
+          return so = function(ns) {
+            let vs, ls, Vs, Gs, as, Fs, Bs, bs, cs, Ks, Rs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+              Ls = ns.css.valueOf(),
+              gs = Rs.ignoreErrors,
+              Us = Ls.length,
+              ys = 0,
+              Ws = [],
+              is = [];
 
-            function Cs(ss) {
-              throw Ws.error("Unclosed " + ss, fs)
+            function rs(ss) {
+              throw ns.error("Unclosed " + ss, ys)
             }
             return {
               back: function(ss) {
-                ys.push(ss)
+                is.push(ss)
               },
               endOfFile: function() {
-                return 0 === ys.length && fs >= As
+                return 0 === is.length && ys >= Us
               },
-              nextToken: function(Ws) {
-                if (ys.length) return ys.pop();
-                if (fs >= As) return;
-                let Ls = !!Ws && Ws.ignoreUnclosed;
-                switch (Es = Ts.charCodeAt(fs), Es) {
-                  case as:
-                  case Ys:
-                  case gs:
-                  case vs:
-                  case bs:
-                    cs = fs;
-                    do {
-                      cs += 1, Es = Ts.charCodeAt(cs)
-                    } while (Es === Ys || Es === as || Es === gs || Es === vs || Es === bs);
-                    xs = ["space", Ts.slice(fs, cs)], fs = cs - 1;
-                    break;
-                  case Fs:
-                  case zs:
+              nextToken: function(ns) {
+                if (is.length) return is.pop();
+                if (ys >= Us) return;
+                let Rs = !!ns && ns.ignoreUnclosed;
+                switch (vs = Ls.charCodeAt(ys), vs) {
                   case os:
-                  case Bs:
-                  case Ds:
+                  case Es:
                   case Os:
-                  case ds: {
-                    let ss = String.fromCharCode(Es);
-                    xs = [ss, ss, fs];
+                  case zs:
+                  case Ps:
+                    ls = ys;
+                    do {
+                      ls += 1, vs = Ls.charCodeAt(ls)
+                    } while (vs === Es || vs === os || vs === Os || vs === zs || vs === Ps);
+                    Ks = ["space", Ls.slice(ys, ls)], ys = ls - 1;
+                    break;
+                  case hs:
+                  case ps:
+                  case qs:
+                  case fs:
+                  case Ms:
+                  case Hs:
+                  case Ds: {
+                    let ss = String.fromCharCode(vs);
+                    Ks = [ss, ss, ys];
                     break
                   }
-                  case Xs:
-                    if (Is = Rs.length ? Rs.pop()[1] : "", ks = Ts.charCodeAt(fs + 1), "url" === Is && ks !== ss && ks !== Ms && ks !== Ys && ks !== as && ks !== gs && ks !== bs && ks !== vs) {
-                      cs = fs;
+                  case xs:
+                    if (bs = Ws.length ? Ws.pop()[1] : "", cs = Ls.charCodeAt(ys + 1), "url" === bs && cs !== ss && cs !== Cs && cs !== Es && cs !== os && cs !== Os && cs !== Ps && cs !== zs) {
+                      ls = ys;
                       do {
-                        if (Ks = !1, cs = Ts.indexOf(")", cs + 1), -1 === cs) {
-                          if (ls || Ls) {
-                            cs = fs;
+                        if (Fs = !1, ls = Ls.indexOf(")", ls + 1), -1 === ls) {
+                          if (gs || Rs) {
+                            ls = ys;
                             break
                           }
-                          Cs("bracket")
+                          rs("bracket")
                         }
-                        for (ns = cs; Ts.charCodeAt(ns - 1) === qs;) ns -= 1, Ks = !Ks
-                      } while (Ks);
-                      xs = ["brackets", Ts.slice(fs, cs + 1), fs, cs], fs = cs
-                    } else cs = Ts.indexOf(")", fs + 1), ps = Ts.slice(fs, cs + 1), -1 === cs || Us.test(ps) ? xs = ["(", "(", fs] : (xs = ["brackets", ps, fs, cs], fs = cs);
+                        for (Bs = ls; Ls.charCodeAt(Bs - 1) === ts;) Bs -= 1, Fs = !Fs
+                      } while (Fs);
+                      Ks = ["brackets", Ls.slice(ys, ls + 1), ys, ls], ys = ls
+                    } else ls = Ls.indexOf(")", ys + 1), Gs = Ls.slice(ys, ls + 1), -1 === ls || Ss.test(Gs) ? Ks = ["(", "(", ys] : (Ks = ["brackets", Gs, ys, ls], ys = ls);
                     break;
                   case ss:
-                  case Ms:
-                    Ss = Es === ss ? "'" : '"', cs = fs;
+                  case Cs:
+                    Vs = vs === ss ? "'" : '"', ls = ys;
                     do {
-                      if (Ks = !1, cs = Ts.indexOf(Ss, cs + 1), -1 === cs) {
-                        if (ls || Ls) {
-                          cs = fs + 1;
+                      if (Fs = !1, ls = Ls.indexOf(Vs, ls + 1), -1 === ls) {
+                        if (gs || Rs) {
+                          ls = ys + 1;
                           break
                         }
-                        Cs("string")
+                        rs("string")
                       }
-                      for (ns = cs; Ts.charCodeAt(ns - 1) === qs;) ns -= 1, Ks = !Ks
-                    } while (Ks);
-                    xs = ["string", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
+                      for (Bs = ls; Ls.charCodeAt(Bs - 1) === ts;) Bs -= 1, Fs = !Fs
+                    } while (Fs);
+                    Ks = ["string", Ls.slice(ys, ls + 1), ys, ls], ys = ls;
+                    break;
+                  case ws:
+                    Xs.lastIndex = ys + 1, Xs.test(Ls), ls = 0 === Xs.lastIndex ? Ls.length - 1 : Xs.lastIndex - 2, Ks = ["at-word", Ls.slice(ys, ls + 1), ys, ls], ys = ls;
                     break;
                   case ts:
-                    Gs.lastIndex = fs + 1, Gs.test(Ts), cs = 0 === Gs.lastIndex ? Ts.length - 1 : Gs.lastIndex - 2, xs = ["at-word", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
-                    break;
-                  case qs:
-                    for (cs = fs, Hs = !0; Ts.charCodeAt(cs + 1) === qs;) cs += 1, Hs = !Hs;
-                    if (Es = Ts.charCodeAt(cs + 1), Hs && Es !== Ps && Es !== Ys && Es !== as && Es !== gs && Es !== vs && Es !== bs && (cs += 1, Qs.test(Ts.charAt(cs)))) {
-                      for (; Qs.test(Ts.charAt(cs + 1));) cs += 1;
-                      Ts.charCodeAt(cs + 1) === Ys && (cs += 1)
+                    for (ls = ys, as = !0; Ls.charCodeAt(ls + 1) === ts;) ls += 1, as = !as;
+                    if (vs = Ls.charCodeAt(ls + 1), as && vs !== ks && vs !== Es && vs !== os && vs !== Os && vs !== zs && vs !== Ps && (ls += 1, us.test(Ls.charAt(ls)))) {
+                      for (; us.test(Ls.charAt(ls + 1));) ls += 1;
+                      Ls.charCodeAt(ls + 1) === Es && (ls += 1)
                     }
-                    xs = ["word", Ts.slice(fs, cs + 1), fs, cs], fs = cs;
+                    Ks = ["word", Ls.slice(ys, ls + 1), ys, ls], ys = ls;
                     break;
                   default:
-                    Es === Ps && Ts.charCodeAt(fs + 1) === is ? (cs = Ts.indexOf("*/", fs + 2) + 1, 0 === cs && (ls || Ls ? cs = Ts.length : Cs("comment")), xs = ["comment", Ts.slice(fs, cs + 1), fs, cs], fs = cs) : (Zs.lastIndex = fs + 1, Zs.test(Ts), cs = 0 === Zs.lastIndex ? Ts.length - 1 : Zs.lastIndex - 2, xs = ["word", Ts.slice(fs, cs + 1), fs, cs], Rs.push(xs), fs = cs)
+                    vs === ks && Ls.charCodeAt(ys + 1) === Ts ? (ls = Ls.indexOf("*/", ys + 2) + 1, 0 === ls && (gs || Rs ? ls = Ls.length : rs("comment")), Ks = ["comment", Ls.slice(ys, ls + 1), ys, ls], ys = ls) : (As.lastIndex = ys + 1, As.test(Ls), ls = 0 === As.lastIndex ? Ls.length - 1 : As.lastIndex - 2, Ks = ["word", Ls.slice(ys, ls + 1), ys, ls], Ws.push(Ks), ys = ls)
                 }
-                return fs++, xs
+                return ys++, Ks
               },
               position: function() {
-                return fs
+                return ys
               }
             }
-          }, jP
+          }, so
         }(),
-        qs = Ia(),
-        Ps = Aa(),
-        as = fa(),
-        Ys = ya();
-      const bs = {
+        ts = Lo(),
+        ks = ro(),
+        os = Zo(),
+        Es = Jo();
+      const Ps = {
         empty: !0,
         space: !0
       };
-      return va = class {
+      return po = class {
         constructor(ss) {
-          this.input = ss, this.root = new as, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
+          this.input = ss, this.root = new os, this.current = this.root, this.spaces = "", this.semicolon = !1, this.createTokenizer(), this.root.source = {
             input: ss,
             start: {
               column: 1,
@@ -5118,121 +5118,121 @@ export const modules = {
           }
         }
         atrule(ss) {
-          let Ms, qs, as, Ys = new Ps;
-          Ys.name = ss[1].slice(1), "" === Ys.name && this.unnamedAtrule(Ys, ss), this.init(Ys, ss[2]);
-          let bs = !1,
-            gs = !1,
-            vs = [],
-            Fs = [];
+          let Cs, ts, os, Es = new ks;
+          Es.name = ss[1].slice(1), "" === Es.name && this.unnamedAtrule(Es, ss), this.init(Es, ss[2]);
+          let Ps = !1,
+            Os = !1,
+            zs = [],
+            hs = [];
           for (; !this.tokenizer.endOfFile();) {
-            if (Ms = (ss = this.tokenizer.nextToken())[0], "(" === Ms || "[" === Ms ? Fs.push("(" === Ms ? ")" : "]") : "{" === Ms && Fs.length > 0 ? Fs.push("}") : Ms === Fs[Fs.length - 1] && Fs.pop(), 0 === Fs.length) {
-              if (";" === Ms) {
-                Ys.source.end = this.wG(ss[2]), Ys.source.end.offset++, this.semicolon = !0;
+            if (Cs = (ss = this.tokenizer.nextToken())[0], "(" === Cs || "[" === Cs ? hs.push("(" === Cs ? ")" : "]") : "{" === Cs && hs.length > 0 ? hs.push("}") : Cs === hs[hs.length - 1] && hs.pop(), 0 === hs.length) {
+              if (";" === Cs) {
+                Es.source.end = this.cV(ss[2]), Es.source.end.offset++, this.semicolon = !0;
                 break
               }
-              if ("{" === Ms) {
-                gs = !0;
+              if ("{" === Cs) {
+                Os = !0;
                 break
               }
-              if ("}" === Ms) {
-                if (vs.length > 0) {
-                  for (as = vs.length - 1, qs = vs[as]; qs && "space" === qs[0];) qs = vs[--as];
-                  qs && (Ys.source.end = this.wG(qs[3] || qs[2]), Ys.source.end.offset++)
+              if ("}" === Cs) {
+                if (zs.length > 0) {
+                  for (os = zs.length - 1, ts = zs[os]; ts && "space" === ts[0];) ts = zs[--os];
+                  ts && (Es.source.end = this.cV(ts[3] || ts[2]), Es.source.end.offset++)
                 }
                 this.end(ss);
                 break
               }
-              vs.push(ss)
-            } else vs.push(ss);
+              zs.push(ss)
+            } else zs.push(ss);
             if (this.tokenizer.endOfFile()) {
-              bs = !0;
+              Ps = !0;
               break
             }
           }
-          Ys.raws.between = this.spacesAndCommentsFromEnd(vs), vs.length ? (Ys.raws.afterName = this.spacesAndCommentsFromStart(vs), this.raw(Ys, "params", vs), bs && (ss = vs[vs.length - 1], Ys.source.end = this.wG(ss[3] || ss[2]), Ys.source.end.offset++, this.spaces = Ys.raws.between, Ys.raws.between = "")) : (Ys.raws.afterName = "", Ys.params = ""), gs && (Ys.nodes = [], this.current = Ys)
+          Es.raws.between = this.spacesAndCommentsFromEnd(zs), zs.length ? (Es.raws.afterName = this.spacesAndCommentsFromStart(zs), this.raw(Es, "params", zs), Ps && (ss = zs[zs.length - 1], Es.source.end = this.cV(ss[3] || ss[2]), Es.source.end.offset++, this.spaces = Es.raws.between, Es.raws.between = "")) : (Es.raws.afterName = "", Es.params = ""), Os && (Es.nodes = [], this.current = Es)
         }
         checkMissedSemicolon(ss) {
-          let Ms = this.colon(ss);
-          if (!1 === Ms) return;
-          let qs, Ps = 0;
-          for (let as = Ms - 1; as >= 0 && (qs = ss[as], "space" === qs[0] || (Ps += 1, 2 !== Ps)); as--);
-          throw this.input.error("Missed semicolon", "word" === qs[0] ? qs[3] + 1 : qs[2])
+          let Cs = this.colon(ss);
+          if (!1 === Cs) return;
+          let ts, ks = 0;
+          for (let os = Cs - 1; os >= 0 && (ts = ss[os], "space" === ts[0] || (ks += 1, 2 !== ks)); os--);
+          throw this.input.error("Missed semicolon", "word" === ts[0] ? ts[3] + 1 : ts[2])
         }
         colon(ss) {
-          let Ms, qs, Ps, as = 0;
-          for (let [Ys, bs] of ss.entries()) {
-            if (Ms = bs, qs = Ms[0], "(" === qs && (as += 1), ")" === qs && (as -= 1), 0 === as && ":" === qs) {
-              if (Ps) {
-                if ("word" === Ps[0] && "progid" === Ps[1]) continue;
-                return Ys
+          let Cs, ts, ks, os = 0;
+          for (let [Es, Ps] of ss.entries()) {
+            if (Cs = Ps, ts = Cs[0], "(" === ts && (os += 1), ")" === ts && (os -= 1), 0 === os && ":" === ts) {
+              if (ks) {
+                if ("word" === ks[0] && "progid" === ks[1]) continue;
+                return Es
               }
-              this.doubleColon(Ms)
+              this.doubleColon(Cs)
             }
-            Ps = Ms
+            ks = Cs
           }
           return !1
         }
         comment(ss) {
-          let Ms = new qs;
-          this.init(Ms, ss[2]), Ms.source.end = this.wG(ss[3] || ss[2]), Ms.source.end.offset++;
-          let Ps = ss[1].slice(2, -2);
-          if (/^\s*$/.test(Ps)) Ms.text = "", Ms.raws.left = Ps, Ms.raws.right = "";
+          let Cs = new ts;
+          this.init(Cs, ss[2]), Cs.source.end = this.cV(ss[3] || ss[2]), Cs.source.end.offset++;
+          let ks = ss[1].slice(2, -2);
+          if (/^\s*$/.test(ks)) Cs.text = "", Cs.raws.left = ks, Cs.raws.right = "";
           else {
-            let ss = Ps.match(/^(\s*)([^]*\S)(\s*)$/);
-            Ms.text = ss[2], Ms.raws.left = ss[1], Ms.raws.right = ss[3]
+            let ss = ks.match(/^(\s*)([^]*\S)(\s*)$/);
+            Cs.text = ss[2], Cs.raws.left = ss[1], Cs.raws.right = ss[3]
           }
         }
         createTokenizer() {
-          this.tokenizer = Ms(this.input)
+          this.tokenizer = Cs(this.input)
         }
-        decl(Ms, qs) {
-          let Ps = new ss;
-          this.init(Ps, Ms[0][2]);
-          let as, Ys = Ms[Ms.length - 1];
-          for (";" === Ys[0] && (this.semicolon = !0, Ms.pop()), Ps.source.end = this.wG(Ys[3] || Ys[2] || function(ss) {
-              for (let Ms = ss.length - 1; Ms >= 0; Ms--) {
-                let qs = ss[Ms],
-                  Ps = qs[3] || qs[2];
-                if (Ps) return Ps
+        decl(Cs, ts) {
+          let ks = new ss;
+          this.init(ks, Cs[0][2]);
+          let os, Es = Cs[Cs.length - 1];
+          for (";" === Es[0] && (this.semicolon = !0, Cs.pop()), ks.source.end = this.cV(Es[3] || Es[2] || function(ss) {
+              for (let Cs = ss.length - 1; Cs >= 0; Cs--) {
+                let ts = ss[Cs],
+                  ks = ts[3] || ts[2];
+                if (ks) return ks
               }
-            }(Ms)), Ps.source.end.offset++;
-            "word" !== Ms[0][0];) 1 === Ms.length && this.unknownWord(Ms), Ps.raws.before += Ms.shift()[1];
-          for (Ps.source.start = this.wG(Ms[0][2]), Ps.prop = ""; Ms.length;) {
-            let ss = Ms[0][0];
+            }(Cs)), ks.source.end.offset++;
+            "word" !== Cs[0][0];) 1 === Cs.length && this.unknownWord(Cs), ks.raws.before += Cs.shift()[1];
+          for (ks.source.start = this.cV(Cs[0][2]), ks.prop = ""; Cs.length;) {
+            let ss = Cs[0][0];
             if (":" === ss || "space" === ss || "comment" === ss) break;
-            Ps.prop += Ms.shift()[1]
+            ks.prop += Cs.shift()[1]
           }
-          for (Ps.raws.between = ""; Ms.length;) {
-            if (as = Ms.shift(), ":" === as[0]) {
-              Ps.raws.between += as[1];
+          for (ks.raws.between = ""; Cs.length;) {
+            if (os = Cs.shift(), ":" === os[0]) {
+              ks.raws.between += os[1];
               break
             }
-            "word" === as[0] && /\w/.test(as[1]) && this.unknownWord([as]), Ps.raws.between += as[1]
+            "word" === os[0] && /\w/.test(os[1]) && this.unknownWord([os]), ks.raws.between += os[1]
           }
-          "_" !== Ps.prop[0] && "*" !== Ps.prop[0] || (Ps.raws.before += Ps.prop[0], Ps.prop = Ps.prop.slice(1));
-          let bs, gs = [];
-          for (; Ms.length && (bs = Ms[0][0], "space" === bs || "comment" === bs);) gs.push(Ms.shift());
-          this.precheckMissedSemicolon(Ms);
-          for (let ss = Ms.length - 1; ss >= 0; ss--) {
-            if (as = Ms[ss], "!important" === as[1].toLowerCase()) {
-              Ps.important = !0;
-              let qs = this.stringFrom(Ms, ss);
-              qs = this.spacesFromEnd(Ms) + qs, " !important" !== qs && (Ps.raws.important = qs);
+          "_" !== ks.prop[0] && "*" !== ks.prop[0] || (ks.raws.before += ks.prop[0], ks.prop = ks.prop.slice(1));
+          let Ps, Os = [];
+          for (; Cs.length && (Ps = Cs[0][0], "space" === Ps || "comment" === Ps);) Os.push(Cs.shift());
+          this.precheckMissedSemicolon(Cs);
+          for (let ss = Cs.length - 1; ss >= 0; ss--) {
+            if (os = Cs[ss], "!important" === os[1].toLowerCase()) {
+              ks.important = !0;
+              let ts = this.stringFrom(Cs, ss);
+              ts = this.spacesFromEnd(Cs) + ts, " !important" !== ts && (ks.raws.important = ts);
               break
             }
-            if ("important" === as[1].toLowerCase()) {
-              let qs = Ms.slice(0),
-                as = "";
-              for (let Ms = ss; Ms > 0; Ms--) {
-                let ss = qs[Ms][0];
-                if (0 === as.trim().indexOf("!") && "space" !== ss) break;
-                as = qs.pop()[1] + as
+            if ("important" === os[1].toLowerCase()) {
+              let ts = Cs.slice(0),
+                os = "";
+              for (let Cs = ss; Cs > 0; Cs--) {
+                let ss = ts[Cs][0];
+                if (0 === os.trim().indexOf("!") && "space" !== ss) break;
+                os = ts.pop()[1] + os
               }
-              0 === as.trim().indexOf("!") && (Ps.important = !0, Ps.raws.important = as, Ms = qs)
+              0 === os.trim().indexOf("!") && (ks.important = !0, ks.raws.important = os, Cs = ts)
             }
-            if ("space" !== as[0] && "comment" !== as[0]) break
+            if ("space" !== os[0] && "comment" !== os[0]) break
           }
-          Ms.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (Ps.raws.between += gs.map((ss => ss[1])).join(""), gs = []), this.raw(Ps, "value", gs.concat(Ms), qs), Ps.value.includes(":") && !qs && this.checkMissedSemicolon(Ms)
+          Cs.some((ss => "space" !== ss[0] && "comment" !== ss[0])) && (ks.raws.between += Os.map((ss => ss[1])).join(""), Os = []), this.raw(ks, "value", Os.concat(Cs), ts), ks.value.includes(":") && !ts && this.checkMissedSemicolon(Cs)
         }
         doubleColon(ss) {
           throw this.input.error("Double colon", {
@@ -5242,14 +5242,14 @@ export const modules = {
           })
         }
         emptyRule(ss) {
-          let Ms = new Ys;
-          this.init(Ms, ss[2]), Ms.selector = "", Ms.raws.between = "", this.current = Ms
+          let Cs = new Es;
+          this.init(Cs, ss[2]), Cs.selector = "", Cs.raws.between = "", this.current = Cs
         }
         end(ss) {
-          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.wG(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
+          this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.semicolon = !1, this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.spaces = "", this.current.parent ? (this.current.source.end = this.cV(ss[2]), this.current.source.end.offset++, this.current = this.current.parent) : this.unexpectedClose(ss)
         }
         endFile() {
-          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.wG(this.tokenizer.position())
+          this.current.parent && this.unclosedBlock(), this.current.nodes && this.current.nodes.length && (this.current.raws.semicolon = this.semicolon), this.current.raws.after = (this.current.raws.after || "") + this.spaces, this.root.source.end = this.cV(this.tokenizer.position())
         }
         freeSemicolon(ss) {
           if (this.spaces += ss[1], this.current.nodes) {
@@ -5257,51 +5257,51 @@ export const modules = {
             ss && "rule" === ss.type && !ss.raws.ownSemicolon && (ss.raws.ownSemicolon = this.spaces, this.spaces = "")
           }
         }
-        wG(ss) {
-          let Ms = this.input.fromOffset(ss);
+        cV(ss) {
+          let Cs = this.input.fromOffset(ss);
           return {
-            column: Ms.col,
-            line: Ms.line,
+            column: Cs.col,
+            line: Cs.line,
             offset: ss
           }
         }
-        init(ss, Ms) {
+        init(ss, Cs) {
           this.current.push(ss), ss.source = {
             input: this.input,
-            start: this.wG(Ms)
+            start: this.cV(Cs)
           }, ss.raws.before = this.spaces, this.spaces = "", "comment" !== ss.type && (this.semicolon = !1)
         }
         other(ss) {
-          let Ms = !1,
-            qs = null,
-            Ps = !1,
-            as = null,
-            Ys = [],
-            bs = ss[1].startsWith("--"),
-            gs = [],
-            vs = ss;
-          for (; vs;) {
-            if (qs = vs[0], gs.push(vs), "(" === qs || "[" === qs) as || (as = vs), Ys.push("(" === qs ? ")" : "]");
-            else if (bs && Ps && "{" === qs) as || (as = vs), Ys.push("}");
-            else if (0 === Ys.length) {
-              if (";" === qs) {
-                if (Ps) return void this.decl(gs, bs);
+          let Cs = !1,
+            ts = null,
+            ks = !1,
+            os = null,
+            Es = [],
+            Ps = ss[1].startsWith("--"),
+            Os = [],
+            zs = ss;
+          for (; zs;) {
+            if (ts = zs[0], Os.push(zs), "(" === ts || "[" === ts) os || (os = zs), Es.push("(" === ts ? ")" : "]");
+            else if (Ps && ks && "{" === ts) os || (os = zs), Es.push("}");
+            else if (0 === Es.length) {
+              if (";" === ts) {
+                if (ks) return void this.decl(Os, Ps);
                 break
               }
-              if ("{" === qs) return void this.rule(gs);
-              if ("}" === qs) {
-                this.tokenizer.back(gs.pop()), Ms = !0;
+              if ("{" === ts) return void this.rule(Os);
+              if ("}" === ts) {
+                this.tokenizer.back(Os.pop()), Cs = !0;
                 break
               }
-              ":" === qs && (Ps = !0)
-            } else qs === Ys[Ys.length - 1] && (Ys.pop(), 0 === Ys.length && (as = null));
-            vs = this.tokenizer.nextToken()
+              ":" === ts && (ks = !0)
+            } else ts === Es[Es.length - 1] && (Es.pop(), 0 === Es.length && (os = null));
+            zs = this.tokenizer.nextToken()
           }
-          if (this.tokenizer.endOfFile() && (Ms = !0), Ys.length > 0 && this.unclosedBracket(as), Ms && Ps) {
-            if (!bs)
-              for (; gs.length && (vs = gs[gs.length - 1][0], "space" === vs || "comment" === vs);) this.tokenizer.back(gs.pop());
-            this.decl(gs, bs)
-          } else this.unknownWord(gs)
+          if (this.tokenizer.endOfFile() && (Cs = !0), Es.length > 0 && this.unclosedBracket(os), Cs && ks) {
+            if (!Ps)
+              for (; Os.length && (zs = Os[Os.length - 1][0], "space" === zs || "comment" === zs);) this.tokenizer.back(Os.pop());
+            this.decl(Os, Ps)
+          } else this.unknownWord(Os)
         }
         parse() {
           let ss;
@@ -5330,44 +5330,44 @@ export const modules = {
           this.endFile()
         }
         precheckMissedSemicolon() {}
-        raw(ss, Ms, qs, Ps) {
-          let as, Ys, gs, vs, Fs = qs.length,
-            zs = "",
-            Xs = !0;
-          for (let ds = 0; ds < Fs; ds += 1) as = qs[ds], Ys = as[0], "space" !== Ys || ds !== Fs - 1 || Ps ? "comment" === Ys ? (vs = qs[ds - 1] ? qs[ds - 1][0] : "empty", gs = qs[ds + 1] ? qs[ds + 1][0] : "empty", bs[vs] || bs[gs] || "," === zs.slice(-1) ? Xs = !1 : zs += as[1]) : zs += as[1] : Xs = !1;
-          if (!Xs) {
-            let Ps = qs.reduce(((ss, Ms) => ss + Ms[1]), "");
-            ss.raws[Ms] = {
-              raw: Ps,
-              value: zs
+        raw(ss, Cs, ts, ks) {
+          let os, Es, Os, zs, hs = ts.length,
+            ps = "",
+            xs = !0;
+          for (let Ds = 0; Ds < hs; Ds += 1) os = ts[Ds], Es = os[0], "space" !== Es || Ds !== hs - 1 || ks ? "comment" === Es ? (zs = ts[Ds - 1] ? ts[Ds - 1][0] : "empty", Os = ts[Ds + 1] ? ts[Ds + 1][0] : "empty", Ps[zs] || Ps[Os] || "," === ps.slice(-1) ? xs = !1 : ps += os[1]) : ps += os[1] : xs = !1;
+          if (!xs) {
+            let ks = ts.reduce(((ss, Cs) => ss + Cs[1]), "");
+            ss.raws[Cs] = {
+              raw: ks,
+              value: ps
             }
           }
-          ss[Ms] = zs
+          ss[Cs] = ps
         }
         rule(ss) {
           ss.pop();
-          let Ms = new Ys;
-          this.init(Ms, ss[0][2]), Ms.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(Ms, "selector", ss), this.current = Ms
+          let Cs = new Es;
+          this.init(Cs, ss[0][2]), Cs.raws.between = this.spacesAndCommentsFromEnd(ss), this.raw(Cs, "selector", ss), this.current = Cs
         }
         spacesAndCommentsFromEnd(ss) {
-          let Ms, qs = "";
-          for (; ss.length && (Ms = ss[ss.length - 1][0], "space" === Ms || "comment" === Ms);) qs = ss.pop()[1] + qs;
-          return qs
+          let Cs, ts = "";
+          for (; ss.length && (Cs = ss[ss.length - 1][0], "space" === Cs || "comment" === Cs);) ts = ss.pop()[1] + ts;
+          return ts
         }
         spacesAndCommentsFromStart(ss) {
-          let Ms, qs = "";
-          for (; ss.length && (Ms = ss[0][0], "space" === Ms || "comment" === Ms);) qs += ss.shift()[1];
-          return qs
+          let Cs, ts = "";
+          for (; ss.length && (Cs = ss[0][0], "space" === Cs || "comment" === Cs);) ts += ss.shift()[1];
+          return ts
         }
         spacesFromEnd(ss) {
-          let Ms, qs = "";
-          for (; ss.length && (Ms = ss[ss.length - 1][0], "space" === Ms);) qs = ss.pop()[1] + qs;
-          return qs
+          let Cs, ts = "";
+          for (; ss.length && (Cs = ss[ss.length - 1][0], "space" === Cs);) ts = ss.pop()[1] + ts;
+          return ts
         }
-        stringFrom(ss, Ms) {
-          let qs = "";
-          for (let Ps = Ms; Ps < ss.length; Ps++) qs += ss[Ps][1];
-          return ss.splice(Ms, ss.length - Ms), qs
+        stringFrom(ss, Cs) {
+          let ts = "";
+          for (let ks = Cs; ks < ss.length; ks++) ts += ss[ks][1];
+          return ss.splice(Cs, ss.length - Cs), ts
         }
         unclosedBlock() {
           let ss = this.current.source.start;
@@ -5394,44 +5394,44 @@ export const modules = {
             offset: ss[0][2] + ss[0][1].length
           })
         }
-        unnamedAtrule(ss, Ms) {
+        unnamedAtrule(ss, Cs) {
           throw this.input.error("At-rule without name", {
-            offset: Ms[2]
+            offset: Cs[2]
           }, {
-            offset: Ms[2] + Ms[1].length
+            offset: Cs[2] + Cs[1].length
           })
         }
       }
     }
 
-    function ea() {
-      if (Xa) return za;
-      Xa = 1;
-      let ss = ka(),
-        Ms = Ca(),
-        qs = Ka();
+    function Yo() {
+      if (qo) return Do;
+      qo = 1;
+      let ss = go(),
+        Cs = Io(),
+        ts = Ko();
 
-      function Ps(ss, Ps) {
-        let as = new qs(ss, Ps),
-          Ys = new Ms(as);
+      function ks(ss, ks) {
+        let os = new ts(ss, ks),
+          Es = new Cs(os);
         try {
-          Ys.parse()
-        } catch (bs) {
-          throw bs
+          Es.parse()
+        } catch (Ps) {
+          throw Ps
         }
-        return Ys.root
+        return Es.root
       }
-      return za = Ps, Ps.default = Ps, ss.registerParse(Ps), za
+      return Do = ks, ks.default = ks, ss.registerParse(ks), Do
     }
 
-    function ha() {
-      if (oa) return da;
-      oa = 1;
+    function eo() {
+      if (Ho) return fo;
+      Ho = 1;
       let {
         isClean: ss,
-        my: Ms
-      } = Qa(), qs = na(), Ps = Ea(), as = ka(), Ys = xa(), bs = (La(), la()), gs = ea(), vs = fa();
-      const Fs = {
+        my: Cs
+      } = Vo(), ts = Ro(), ks = ao(), os = go(), Es = Uo(), Ps = (yo(), io()), Os = Yo(), zs = Zo();
+      const hs = {
           atrule: "AtRule",
           comment: "Comment",
           decl: "Declaration",
@@ -5439,7 +5439,7 @@ export const modules = {
           root: "Root",
           rule: "Rule"
         },
-        zs = {
+        ps = {
           AtRule: !0,
           AtRuleExit: !0,
           Comment: !0,
@@ -5457,27 +5457,27 @@ export const modules = {
           Rule: !0,
           RuleExit: !0
         },
-        Xs = {
+        xs = {
           Once: !0,
           postcssPlugin: !0,
           prepare: !0
         };
 
-      function ds(ss) {
+      function Ds(ss) {
         return "object" === typeof ss && "function" === typeof ss.then
       }
 
-      function os(ss) {
-        let Ms = !1,
-          qs = Fs[ss.type];
-        return "decl" === ss.type ? Ms = ss.prop.toLowerCase() : "atrule" === ss.type && (Ms = ss.name.toLowerCase()), Ms && ss.append ? [qs, qs + "-" + Ms, 0, qs + "Exit", qs + "Exit-" + Ms] : Ms ? [qs, qs + "-" + Ms, qs + "Exit", qs + "Exit-" + Ms] : ss.append ? [qs, 0, qs + "Exit"] : [qs, qs + "Exit"]
+      function qs(ss) {
+        let Cs = !1,
+          ts = hs[ss.type];
+        return "decl" === ss.type ? Cs = ss.prop.toLowerCase() : "atrule" === ss.type && (Cs = ss.name.toLowerCase()), Cs && ss.append ? [ts, ts + "-" + Cs, 0, ts + "Exit", ts + "Exit-" + Cs] : Cs ? [ts, ts + "-" + Cs, ts + "Exit", ts + "Exit-" + Cs] : ss.append ? [ts, 0, ts + "Exit"] : [ts, ts + "Exit"]
       }
 
-      function Bs(ss) {
-        let Ms;
-        return Ms = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : os(ss), {
+      function fs(ss) {
+        let Cs;
+        return Cs = "document" === ss.type ? ["Document", 0, "DocumentExit"] : "root" === ss.type ? ["Root", 0, "RootExit"] : qs(ss), {
           eventIndex: 0,
-          events: Ms,
+          events: Cs,
           iterator: 0,
           node: ss,
           visitorIndex: 0,
@@ -5485,29 +5485,29 @@ export const modules = {
         }
       }
 
-      function Os(Ms) {
-        return Ms[ss] = !1, Ms.nodes && Ms.nodes.forEach((ss => Os(ss))), Ms
+      function Hs(Cs) {
+        return Cs[ss] = !1, Cs.nodes && Cs.nodes.forEach((ss => Hs(ss))), Cs
       }
-      let is = {};
-      class Ds {
-        constructor(ss, qs, Ps) {
-          let Ys;
-          if (this.stringified = !1, this.processed = !1, "object" !== typeof qs || null === qs || "root" !== qs.type && "document" !== qs.type)
-            if (qs instanceof Ds || qs instanceof bs) Ys = Os(qs.root), qs.map && ("undefined" === typeof Ps.map && (Ps.map = {}), Ps.map.inline || (Ps.map.inline = !1), Ps.map.prev = qs.map);
+      let Ts = {};
+      class Ms {
+        constructor(ss, ts, ks) {
+          let Es;
+          if (this.stringified = !1, this.processed = !1, "object" !== typeof ts || null === ts || "root" !== ts.type && "document" !== ts.type)
+            if (ts instanceof Ms || ts instanceof Ps) Es = Hs(ts.root), ts.map && ("undefined" === typeof ks.map && (ks.map = {}), ks.map.inline || (ks.map.inline = !1), ks.map.prev = ts.map);
             else {
-              let ss = gs;
-              Ps.syntax && (ss = Ps.syntax.parse), Ps.parser && (ss = Ps.parser), ss.parse && (ss = ss.parse);
+              let ss = Os;
+              ks.syntax && (ss = ks.syntax.parse), ks.parser && (ss = ks.parser), ss.parse && (ss = ss.parse);
               try {
-                Ys = ss(qs, Ps)
-              } catch (vs) {
-                this.processed = !0, this.error = vs
+                Es = ss(ts, ks)
+              } catch (zs) {
+                this.processed = !0, this.error = zs
               }
-              Ys && !Ys[Ms] && as.rebuild(Ys)
+              Es && !Es[Cs] && os.rebuild(Es)
             }
-          else Ys = Os(qs);
-          this.result = new bs(ss, Ys, Ps), this.helpers = {
-            ...is,
-            postcss: is,
+          else Es = Hs(ts);
+          this.result = new Ps(ss, Es, ks), this.helpers = {
+            ...Ts,
+            postcss: Ts,
             result: this.result
           }, this.plugins = this.processor.plugins.map((ss => "object" === typeof ss && ss.prepare ? {
             ...ss,
@@ -5524,67 +5524,67 @@ export const modules = {
         getAsyncError() {
           throw new Error("Use process(css).then(cb) to work with async plugins")
         }
-        handleError(ss, Ms) {
-          let qs = this.result.lastPlugin;
+        handleError(ss, Cs) {
+          let ts = this.result.lastPlugin;
           try {
-            Ms && Ms.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? qs.postcssVersion : (ss.plugin = qs.postcssPlugin, ss.setMessage())
-          } catch (Ps) {
-            console && console.error && console.error(Ps)
+            Cs && Cs.addToError(ss), this.error = ss, "CssSyntaxError" !== ss.name || ss.plugin ? ts.postcssVersion : (ss.plugin = ts.postcssPlugin, ss.setMessage())
+          } catch (ks) {
+            console && console.error && console.error(ks)
           }
           return ss
         }
         prepareVisitors() {
           this.listeners = {};
-          let ss = (ss, Ms, qs) => {
-            this.listeners[Ms] || (this.listeners[Ms] = []), this.listeners[Ms].push([ss, qs])
+          let ss = (ss, Cs, ts) => {
+            this.listeners[Cs] || (this.listeners[Cs] = []), this.listeners[Cs].push([ss, ts])
           };
-          for (let Ms of this.plugins)
-            if ("object" === typeof Ms)
-              for (let qs in Ms) {
-                if (!zs[qs] && /^[A-Z]/.test(qs)) throw new Error(`Unknown event ${qs} in ${Ms.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
-                if (!Xs[qs])
-                  if ("object" === typeof Ms[qs])
-                    for (let Ps in Ms[qs]) ss(Ms, "*" === Ps ? qs : qs + "-" + Ps.toLowerCase(), Ms[qs][Ps]);
-                  else "function" === typeof Ms[qs] && ss(Ms, qs, Ms[qs])
+          for (let Cs of this.plugins)
+            if ("object" === typeof Cs)
+              for (let ts in Cs) {
+                if (!ps[ts] && /^[A-Z]/.test(ts)) throw new Error(`Unknown event ${ts} in ${Cs.postcssPlugin}. Try to update PostCSS (${this.processor.version} now).`);
+                if (!xs[ts])
+                  if ("object" === typeof Cs[ts])
+                    for (let ks in Cs[ts]) ss(Cs, "*" === ks ? ts : ts + "-" + ks.toLowerCase(), Cs[ts][ks]);
+                  else "function" === typeof Cs[ts] && ss(Cs, ts, Cs[ts])
               }
           this.hasListener = Object.keys(this.listeners).length > 0
         }
         async runAsync() {
           this.plugin = 0;
           for (let ss = 0; ss < this.plugins.length; ss++) {
-            let qs = this.plugins[ss],
-              Ps = this.runOnRoot(qs);
-            if (ds(Ps)) try {
-              await Ps
-            } catch (Ms) {
-              throw this.handleError(Ms)
+            let ts = this.plugins[ss],
+              ks = this.runOnRoot(ts);
+            if (Ds(ks)) try {
+              await ks
+            } catch (Cs) {
+              throw this.handleError(Cs)
             }
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let Ms = this.result.root;
-            for (; !Ms[ss];) {
-              Ms[ss] = !0;
-              let Ps = [Bs(Ms)];
-              for (; Ps.length > 0;) {
-                let ss = this.visitTick(Ps);
-                if (ds(ss)) try {
+            let Cs = this.result.root;
+            for (; !Cs[ss];) {
+              Cs[ss] = !0;
+              let ks = [fs(Cs)];
+              for (; ks.length > 0;) {
+                let ss = this.visitTick(ks);
+                if (Ds(ss)) try {
                   await ss
-                } catch (qs) {
-                  let ss = Ps[Ps.length - 1].node;
-                  throw this.handleError(qs, ss)
+                } catch (ts) {
+                  let ss = ks[ks.length - 1].node;
+                  throw this.handleError(ts, ss)
                 }
               }
             }
             if (this.listeners.OnceExit)
-              for (let [ss, Ps] of this.listeners.OnceExit) {
+              for (let [ss, ks] of this.listeners.OnceExit) {
                 this.result.lastPlugin = ss;
                 try {
-                  if ("document" === Ms.type) {
-                    let ss = Ms.nodes.map((ss => Ps(ss, this.helpers)));
+                  if ("document" === Cs.type) {
+                    let ss = Cs.nodes.map((ss => ks(ss, this.helpers)));
                     await Promise.all(ss)
-                  } else await Ps(Ms, this.helpers)
-                } catch (qs) {
-                  throw this.handleError(qs)
+                  } else await ks(Cs, this.helpers)
+                } catch (ts) {
+                  throw this.handleError(ts)
                 }
               }
           }
@@ -5595,14 +5595,14 @@ export const modules = {
           try {
             if ("object" === typeof ss && ss.Once) {
               if ("document" === this.result.root.type) {
-                let Ms = this.result.root.nodes.map((Ms => ss.Once(Ms, this.helpers)));
-                return ds(Ms[0]) ? Promise.all(Ms) : Ms
+                let Cs = this.result.root.nodes.map((Cs => ss.Once(Cs, this.helpers)));
+                return Ds(Cs[0]) ? Promise.all(Cs) : Cs
               }
               return ss.Once(this.result.root, this.helpers)
             }
             if ("function" === typeof ss) return ss(this.result.root, this.result)
-          } catch (Ms) {
-            throw this.handleError(Ms)
+          } catch (Cs) {
+            throw this.handleError(Cs)
           }
         }
         stringify() {
@@ -5610,87 +5610,87 @@ export const modules = {
           if (this.stringified) return this.result;
           this.stringified = !0, this.sync();
           let ss = this.result.opts,
-            Ms = Ps;
-          ss.syntax && (Ms = ss.syntax.stringify), ss.stringifier && (Ms = ss.stringifier), Ms.stringify && (Ms = Ms.stringify);
-          let as = new qs(Ms, this.result.root, this.result.opts).generate();
-          return this.result.css = as[0], this.result.map = as[1], this.result
+            Cs = ks;
+          ss.syntax && (Cs = ss.syntax.stringify), ss.stringifier && (Cs = ss.stringifier), Cs.stringify && (Cs = Cs.stringify);
+          let os = new ts(Cs, this.result.root, this.result.opts).generate();
+          return this.result.css = os[0], this.result.map = os[1], this.result
         }
         sync() {
           if (this.error) throw this.error;
           if (this.processed) return this.result;
           if (this.processed = !0, this.processing) throw this.getAsyncError();
           for (let ss of this.plugins) {
-            if (ds(this.runOnRoot(ss))) throw this.getAsyncError()
+            if (Ds(this.runOnRoot(ss))) throw this.getAsyncError()
           }
           if (this.prepareVisitors(), this.hasListener) {
-            let Ms = this.result.root;
-            for (; !Ms[ss];) Ms[ss] = !0, this.walkSync(Ms);
+            let Cs = this.result.root;
+            for (; !Cs[ss];) Cs[ss] = !0, this.walkSync(Cs);
             if (this.listeners.OnceExit)
-              if ("document" === Ms.type)
-                for (let ss of Ms.nodes) this.visitSync(this.listeners.OnceExit, ss);
-              else this.visitSync(this.listeners.OnceExit, Ms)
+              if ("document" === Cs.type)
+                for (let ss of Cs.nodes) this.visitSync(this.listeners.OnceExit, ss);
+              else this.visitSync(this.listeners.OnceExit, Cs)
           }
           return this.result
         }
-        then(ss, Ms) {
-          return this.async().then(ss, Ms)
+        then(ss, Cs) {
+          return this.async().then(ss, Cs)
         }
         toString() {
           return this.css
         }
-        visitSync(ss, Ms) {
-          for (let [Ps, as] of ss) {
+        visitSync(ss, Cs) {
+          for (let [ks, os] of ss) {
             let ss;
-            this.result.lastPlugin = Ps;
+            this.result.lastPlugin = ks;
             try {
-              ss = as(Ms, this.helpers)
-            } catch (qs) {
-              throw this.handleError(qs, Ms.proxyOf)
+              ss = os(Cs, this.helpers)
+            } catch (ts) {
+              throw this.handleError(ts, Cs.proxyOf)
             }
-            if ("root" !== Ms.type && "document" !== Ms.type && !Ms.parent) return !0;
-            if (ds(ss)) throw this.getAsyncError()
+            if ("root" !== Cs.type && "document" !== Cs.type && !Cs.parent) return !0;
+            if (Ds(ss)) throw this.getAsyncError()
           }
         }
-        visitTick(Ms) {
-          let qs = Ms[Ms.length - 1],
+        visitTick(Cs) {
+          let ts = Cs[Cs.length - 1],
             {
-              node: Ps,
-              visitors: as
-            } = qs;
-          if ("root" !== Ps.type && "document" !== Ps.type && !Ps.parent) return void Ms.pop();
-          if (as.length > 0 && qs.visitorIndex < as.length) {
-            let [ss, Ms] = as[qs.visitorIndex];
-            qs.visitorIndex += 1, qs.visitorIndex === as.length && (qs.visitors = [], qs.visitorIndex = 0), this.result.lastPlugin = ss;
+              node: ks,
+              visitors: os
+            } = ts;
+          if ("root" !== ks.type && "document" !== ks.type && !ks.parent) return void Cs.pop();
+          if (os.length > 0 && ts.visitorIndex < os.length) {
+            let [ss, Cs] = os[ts.visitorIndex];
+            ts.visitorIndex += 1, ts.visitorIndex === os.length && (ts.visitors = [], ts.visitorIndex = 0), this.result.lastPlugin = ss;
             try {
-              return Ms(Ps.toProxy(), this.helpers)
-            } catch (bs) {
-              throw this.handleError(bs, Ps)
+              return Cs(ks.toProxy(), this.helpers)
+            } catch (Ps) {
+              throw this.handleError(Ps, ks)
             }
           }
-          if (0 !== qs.iterator) {
-            let as, Ys = qs.iterator;
-            for (; as = Ps.nodes[Ps.indexes[Ys]];)
-              if (Ps.indexes[Ys] += 1, !as[ss]) return as[ss] = !0, void Ms.push(Bs(as));
-            qs.iterator = 0, delete Ps.indexes[Ys]
+          if (0 !== ts.iterator) {
+            let os, Es = ts.iterator;
+            for (; os = ks.nodes[ks.indexes[Es]];)
+              if (ks.indexes[Es] += 1, !os[ss]) return os[ss] = !0, void Cs.push(fs(os));
+            ts.iterator = 0, delete ks.indexes[Es]
           }
-          let Ys = qs.events;
-          for (; qs.eventIndex < Ys.length;) {
-            let Ms = Ys[qs.eventIndex];
-            if (qs.eventIndex += 1, 0 === Ms) return void(Ps.nodes && Ps.nodes.length && (Ps[ss] = !0, qs.iterator = Ps.getIterator()));
-            if (this.listeners[Ms]) return void(qs.visitors = this.listeners[Ms])
+          let Es = ts.events;
+          for (; ts.eventIndex < Es.length;) {
+            let Cs = Es[ts.eventIndex];
+            if (ts.eventIndex += 1, 0 === Cs) return void(ks.nodes && ks.nodes.length && (ks[ss] = !0, ts.iterator = ks.getIterator()));
+            if (this.listeners[Cs]) return void(ts.visitors = this.listeners[Cs])
           }
-          Ms.pop()
+          Cs.pop()
         }
-        walkSync(Ms) {
-          Ms[ss] = !0;
-          let qs = os(Ms);
-          for (let Ps of qs)
-            if (0 === Ps) Ms.nodes && Ms.each((Ms => {
-              Ms[ss] || this.walkSync(Ms)
+        walkSync(Cs) {
+          Cs[ss] = !0;
+          let ts = qs(Cs);
+          for (let ks of ts)
+            if (0 === ks) Cs.nodes && Cs.each((Cs => {
+              Cs[ss] || this.walkSync(Cs)
             }));
             else {
-              let ss = this.listeners[Ps];
-              if (ss && this.visitSync(ss, Ms.toProxy())) return
+              let ss = this.listeners[ks];
+              if (ss && this.visitSync(ss, Cs.toProxy())) return
             }
         }
         warnings() {
@@ -5721,36 +5721,36 @@ export const modules = {
           return "LazyResult"
         }
       }
-      return Ds.registerPostcss = ss => {
-        is = ss
-      }, da = Ds, Ds.default = Ds, vs.registerLazyResult(Ds), Ys.registerLazyResult(Ds), da
+      return Ms.registerPostcss = ss => {
+        Ts = ss
+      }, fo = Ms, Ms.default = Ms, zs.registerLazyResult(Ms), Es.registerLazyResult(Ms), fo
     }
 
-    function Na() {
-      if (ia) return Ja;
-      ia = 1;
+    function No() {
+      if (Xo) return wo;
+      Xo = 1;
       let ss = function() {
-          if (Oa) return Ba;
-          Oa = 1;
-          let ss = na(),
-            Ms = Ea(),
-            qs = (La(), ea());
-          const Ps = la();
-          class as {
-            constructor(qs, as, Ys) {
-              let bs;
-              as = as.toString(), this.stringified = !1, this._processor = qs, this._css = as, this._opts = Ys, this._map = void 0;
-              let gs = Ms;
-              this.result = new Ps(this._processor, bs, this._opts), this.result.css = as;
-              let vs = this;
+          if (Mo) return To;
+          Mo = 1;
+          let ss = Ro(),
+            Cs = ao(),
+            ts = (yo(), Yo());
+          const ks = io();
+          class os {
+            constructor(ts, os, Es) {
+              let Ps;
+              os = os.toString(), this.stringified = !1, this._processor = ts, this._css = os, this._opts = Es, this._map = void 0;
+              let Os = Cs;
+              this.result = new ks(this._processor, Ps, this._opts), this.result.css = os;
+              let zs = this;
               Object.defineProperty(this.result, "root", {
-                get: () => vs.root
+                get: () => zs.root
               });
-              let Fs = new ss(gs, bs, this._opts, as);
-              if (Fs.isMap()) {
-                let [ss, Ms] = Fs.generate();
-                ss && (this.result.css = ss), Ms && (this.result.map = Ms)
-              } else Fs.clearAnnotation(), this.result.css = Fs.css
+              let hs = new ss(Os, Ps, this._opts, os);
+              if (hs.isMap()) {
+                let [ss, Cs] = hs.generate();
+                ss && (this.result.css = ss), Cs && (this.result.map = Cs)
+              } else hs.clearAnnotation(), this.result.css = hs.css
             }
             async () {
               return this.error ? Promise.reject(this.error) : Promise.resolve(this.result)
@@ -5763,8 +5763,8 @@ export const modules = {
               if (this.error) throw this.error;
               return this.result
             }
-            then(ss, Ms) {
-              return this.async().then(ss, Ms)
+            then(ss, Cs) {
+              return this.async().then(ss, Cs)
             }
             toString() {
               return this._css
@@ -5792,11 +5792,11 @@ export const modules = {
             }
             get root() {
               if (this._root) return this._root;
-              let ss, Ms = qs;
+              let ss, Cs = ts;
               try {
-                ss = Ms(this._css, this._opts)
-              } catch (Ps) {
-                this.error = Ps
+                ss = Cs(this._css, this._opts)
+              } catch (ks) {
+                this.error = ks
               }
               if (this.error) throw this.error;
               return this._root = ss, ss
@@ -5805,113 +5805,113 @@ export const modules = {
               return "NoWorkResult"
             }
           }
-          return Ba = as, as.default = as, Ba
+          return To = os, os.default = os, To
         }(),
-        Ms = ha(),
-        qs = xa(),
-        Ps = fa();
-      class as {
+        Cs = eo(),
+        ts = Uo(),
+        ks = Zo();
+      class os {
         constructor() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
           this.version = "8.4.38", this.plugins = this.normalize(ss)
         }
         normalize(ss) {
-          let Ms = [];
-          for (let qs of ss)
-            if (!0 === qs.postcss ? qs = qs() : qs.postcss && (qs = qs.postcss), "object" === typeof qs && Array.isArray(qs.plugins)) Ms = Ms.concat(qs.plugins);
-            else if ("object" === typeof qs && qs.postcssPlugin) Ms.push(qs);
-          else if ("function" === typeof qs) Ms.push(qs);
+          let Cs = [];
+          for (let ts of ss)
+            if (!0 === ts.postcss ? ts = ts() : ts.postcss && (ts = ts.postcss), "object" === typeof ts && Array.isArray(ts.plugins)) Cs = Cs.concat(ts.plugins);
+            else if ("object" === typeof ts && ts.postcssPlugin) Cs.push(ts);
+          else if ("function" === typeof ts) Cs.push(ts);
           else {
-            if ("object" !== typeof qs || !qs.parse && !qs.stringify) throw new Error(qs + " is not a PostCSS plugin")
+            if ("object" !== typeof ts || !ts.parse && !ts.stringify) throw new Error(ts + " is not a PostCSS plugin")
           }
-          return Ms
+          return Cs
         }
-        process(qs) {
-          let Ps = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return this.plugins.length || Ps.parser || Ps.stringifier || Ps.syntax ? new Ms(this, qs, Ps) : new ss(this, qs, Ps)
+        process(ts) {
+          let ks = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return this.plugins.length || ks.parser || ks.stringifier || ks.syntax ? new Cs(this, ts, ks) : new ss(this, ts, ks)
         }
         use(ss) {
           return this.plugins = this.plugins.concat(this.normalize([ss])), this
         }
       }
-      return Ja = as, as.default = as, Ps.registerProcessor(as), qs.registerProcessor(as), Ja
+      return wo = os, os.default = os, ks.registerProcessor(os), ts.registerProcessor(os), wo
     }
-    const ua = dP(function() {
-      if (Za) return Ga;
-      Za = 1;
-      let ss = GP(),
-        Ms = Sa(),
-        qs = ha(),
-        Ps = ka(),
-        as = Na(),
-        Ys = Ea(),
-        bs = function() {
-          if (ta) return Da;
-          ta = 1;
-          let ss = Sa(),
-            Ms = Ha(),
-            qs = Ia(),
-            Ps = Aa(),
-            as = Ka(),
-            Ys = fa(),
-            bs = ya();
+    const mo = fk(function() {
+      if (no) return uo;
+      no = 1;
+      let ss = uk(),
+        Cs = Bo(),
+        ts = eo(),
+        ks = go(),
+        os = No(),
+        Es = ao(),
+        Ps = function() {
+          if (So) return Ao;
+          So = 1;
+          let ss = Bo(),
+            Cs = co(),
+            ts = Lo(),
+            ks = ro(),
+            os = Ko(),
+            Es = Zo(),
+            Ps = Jo();
 
-          function gs(vs, Fs) {
-            if (Array.isArray(vs)) return vs.map((ss => gs(ss)));
+          function Os(zs, hs) {
+            if (Array.isArray(zs)) return zs.map((ss => Os(ss)));
             let {
-              inputs: zs,
-              ...Xs
-            } = vs;
-            if (zs) {
-              Fs = [];
-              for (let ss of zs) {
-                let qs = {
+              inputs: ps,
+              ...xs
+            } = zs;
+            if (ps) {
+              hs = [];
+              for (let ss of ps) {
+                let ts = {
                   ...ss,
-                  __proto__: as.prototype
+                  __proto__: os.prototype
                 };
-                qs.map && (qs.map = {
-                  ...qs.map,
-                  __proto__: Ms.prototype
-                }), Fs.push(qs)
+                ts.map && (ts.map = {
+                  ...ts.map,
+                  __proto__: Cs.prototype
+                }), hs.push(ts)
               }
             }
-            if (Xs.nodes && (Xs.nodes = vs.nodes.map((ss => gs(ss, Fs)))), Xs.source) {
+            if (xs.nodes && (xs.nodes = zs.nodes.map((ss => Os(ss, hs)))), xs.source) {
               let {
                 inputId: ss,
-                ...Ms
-              } = Xs.source;
-              Xs.source = Ms, null != ss && (Xs.source.input = Fs[ss])
+                ...Cs
+              } = xs.source;
+              xs.source = Cs, null != ss && (xs.source.input = hs[ss])
             }
-            if ("root" === Xs.type) return new Ys(Xs);
-            if ("decl" === Xs.type) return new ss(Xs);
-            if ("rule" === Xs.type) return new bs(Xs);
-            if ("comment" === Xs.type) return new qs(Xs);
-            if ("atrule" === Xs.type) return new Ps(Xs);
-            throw new Error("Unknown node type: " + vs.type)
+            if ("root" === xs.type) return new Es(xs);
+            if ("decl" === xs.type) return new ss(xs);
+            if ("rule" === xs.type) return new Ps(xs);
+            if ("comment" === xs.type) return new ts(xs);
+            if ("atrule" === xs.type) return new ks(xs);
+            throw new Error("Unknown node type: " + zs.type)
           }
-          return Da = gs, gs.default = gs, Da
+          return Ao = Os, Os.default = Os, Ao
         }(),
-        gs = xa(),
-        vs = Ta(),
-        Fs = Ia(),
-        zs = Aa(),
-        Xs = la(),
-        ds = Ka(),
-        os = ea(),
-        Bs = Ra(),
-        Os = ya(),
-        is = fa(),
-        Ds = ca();
+        Os = Uo(),
+        zs = Wo(),
+        hs = Lo(),
+        ps = ro(),
+        xs = io(),
+        Ds = Ko(),
+        qs = Yo(),
+        fs = Qo(),
+        Hs = Jo(),
+        Ts = Zo(),
+        Ms = Fo();
 
-      function ts() {
-        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-        return 1 === Ms.length && Array.isArray(Ms[0]) && (Ms = Ms[0]), new as(Ms)
+      function ws() {
+        for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+        return 1 === Cs.length && Array.isArray(Cs[0]) && (Cs = Cs[0]), new os(Cs)
       }
-      return ts.plugin = function(ss, Ms) {
-        let qs, Ps = !1;
+      return ws.plugin = function(ss, Cs) {
+        let ts, ks = !1;
 
-        function Ys() {
-          console && console.warn && !Ps && (Ps = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
+        function Es() {
+          console && console.warn && !ks && (ks = !0, console.warn(ss + ": postcss.plugin was deprecated. Migration guide:\nhttps://evilmartians.com/chronicles/postcss-8-plugin-migration"), {
             NODE_ENV: "production",
             PUBLIC_URL: "",
             WDS_SOCKET_HOST: void 0,
@@ -5928,46 +5928,46 @@ export const modules = {
             FAST_REFRESH: !0,
             REACT_APP_DEV_URLS: "false"
           }.LANG.startsWith("cn") && console.warn(ss + ": \u91cc\u9762 postcss.plugin \u88ab\u5f03\u7528. \u8fc1\u79fb\u6307\u5357:\nhttps://www.w3ctech.com/topic/2226"));
-          let qs = Ms(...arguments);
-          return qs.postcssPlugin = ss, qs.postcssVersion = (new as).version, qs
+          let ts = Cs(...arguments);
+          return ts.postcssPlugin = ss, ts.postcssVersion = (new os).version, ts
         }
-        return Object.defineProperty(Ys, "postcss", {
-          get: () => (qs || (qs = Ys()), qs)
-        }), Ys.process = function(ss, Ms, qs) {
-          return ts([Ys(qs)]).process(ss, Ms)
-        }, Ys
-      }, ts.stringify = Ys, ts.parse = os, ts.fromJSON = bs, ts.list = Bs, ts.comment = ss => new Fs(ss), ts.atRule = ss => new zs(ss), ts.decl = ss => new Ms(ss), ts.rule = ss => new Os(ss), ts.root = ss => new is(ss), ts.document = ss => new gs(ss), ts.CssSyntaxError = ss, ts.Declaration = Ms, ts.Wm = Ps, ts.Processor = as, ts.Document = gs, ts.Comment = Fs, ts.Warning = vs, ts.AtRule = zs, ts.Result = Xs, ts.Input = ds, ts.Rule = Os, ts.Root = is, ts.Node = Ds, qs.registerPostcss(ts), Ga = ts, ts.default = ts, Ga
+        return Object.defineProperty(Es, "postcss", {
+          get: () => (ts || (ts = Es()), ts)
+        }), Es.process = function(ss, Cs, ts) {
+          return ws([Es(ts)]).process(ss, Cs)
+        }, Es
+      }, ws.stringify = Es, ws.parse = qs, ws.fromJSON = Ps, ws.list = fs, ws.comment = ss => new hs(ss), ws.atRule = ss => new ps(ss), ws.decl = ss => new Cs(ss), ws.rule = ss => new Hs(ss), ws.root = ss => new Ts(ss), ws.document = ss => new Os(ss), ws.CssSyntaxError = ss, ws.Declaration = Cs, ws.p_ = ks, ws.Processor = os, ws.Document = Os, ws.Comment = hs, ws.Warning = zs, ws.AtRule = ps, ws.Result = xs, ws.Input = Ds, ws.Rule = Hs, ws.Root = Ts, ws.Node = Ms, ts.registerPostcss(ws), uo = ws, ws.default = ws, uo
     }());
-    ua.stringify, ua.fromJSON, ua.plugin, ua.parse, ua.list, ua.document, ua.comment, ua.atRule, ua.rule, ua.decl, ua.root, ua.CssSyntaxError, ua.Declaration, ua.Wm, ua.Processor, ua.Document, ua.Comment, ua.Warning, ua.AtRule, ua.Result, ua.Input, ua.Rule, ua.Root, ua.Node;
-    var Va = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(Va || {});
+    mo.stringify, mo.fromJSON, mo.plugin, mo.parse, mo.list, mo.document, mo.comment, mo.atRule, mo.rule, mo.decl, mo.root, mo.CssSyntaxError, mo.Declaration, mo.p_, mo.Processor, mo.Document, mo.Comment, mo.Warning, mo.AtRule, mo.Result, mo.Input, mo.Rule, mo.Root, mo.Node;
+    var jo = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(jo || {});
 
-    function wa(ss) {
-      const Ms = [];
-      for (const qs in ss) {
-        const Ps = ss[qs];
-        if ("string" !== typeof Ps) continue;
-        const as = MY(qs);
-        Ms.push(`${as}: ${Ps};`)
+    function sE(ss) {
+      const Cs = [];
+      for (const ts in ss) {
+        const ks = ss[ts];
+        if ("string" !== typeof ks) continue;
+        const os = EE(ts);
+        Cs.push(`${os}: ${ks};`)
       }
-      return Ms.join(" ")
+      return Cs.join(" ")
     }
-    const ra = /-([a-z])/g,
-      ja = /^--[a-zA-Z0-9-]+$/,
-      ma = ss => ja.test(ss) ? ss : ss.replace(ra, ((ss, Ms) => Ms ? Ms.toUpperCase() : "")),
-      sY = /\B([A-Z])/g,
-      MY = ss => ss.replace(sY, "-$1").toLowerCase();
-    class qY {
+    const CE = /-([a-z])/g,
+      tE = /^--[a-zA-Z0-9-]+$/,
+      kE = ss => tE.test(ss) ? ss : ss.replace(CE, ((ss, Cs) => Cs ? Cs.toUpperCase() : "")),
+      oE = /\B([A-Z])/g,
+      EE = ss => ss.replace(oE, "-$1").toLowerCase();
+    class PE {
       constructor() {
-        vP(this, "parentElement", null), vP(this, "parentNode", null), vP(this, "ownerDocument"), vP(this, "firstChild", null), vP(this, "lastChild", null), vP(this, "previousSibling", null), vP(this, "nextSibling", null), vP(this, "ELEMENT_NODE", 1), vP(this, "TEXT_NODE", 3), vP(this, "nodeType"), vP(this, "nodeName"), vP(this, "RRNodeType")
+        pk(this, "parentElement", null), pk(this, "parentNode", null), pk(this, "ownerDocument"), pk(this, "firstChild", null), pk(this, "lastChild", null), pk(this, "previousSibling", null), pk(this, "nextSibling", null), pk(this, "ELEMENT_NODE", 1), pk(this, "TEXT_NODE", 3), pk(this, "nodeType"), pk(this, "nodeName"), pk(this, "RRNodeType")
       }
       get childNodes() {
         const ss = [];
-        let Ms = this.firstChild;
-        for (; Ms;) ss.push(Ms), Ms = Ms.nextSibling;
+        let Cs = this.firstChild;
+        for (; Cs;) ss.push(Cs), Cs = Cs.nextSibling;
         return ss
       }
       contains(ss) {
-        if (!(ss instanceof qY)) return !1;
+        if (!(ss instanceof PE)) return !1;
         if (ss.ownerDocument !== this.ownerDocument) return !1;
         if (ss === this) return !0;
         for (; ss.parentNode;) {
@@ -5979,7 +5979,7 @@ export const modules = {
       appendChild(ss) {
         throw new Error("RRDomException: Failed to execute 'appendChild' on 'RRNode': This RRNode type does not support this method.")
       }
-      insertBefore(ss, Ms) {
+      insertBefore(ss, Cs) {
         throw new Error("RRDomException: Failed to execute 'insertBefore' on 'RRNode': This RRNode type does not support this method.")
       }
       removeChild(ss) {
@@ -5989,21 +5989,21 @@ export const modules = {
         return "RRNode"
       }
     }
-    class PY extends qY {
+    class OE extends PE {
       constructor() {
-        for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-        super(Ms), vP(this, "nodeType", 9), vP(this, "nodeName", "#document"), vP(this, "compatMode", "CSS1Compat"), vP(this, "RRNodeType", Va.Document), vP(this, "textContent", null), this.ownerDocument = this
+        for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+        super(Cs), pk(this, "nodeType", 9), pk(this, "nodeName", "#document"), pk(this, "compatMode", "CSS1Compat"), pk(this, "RRNodeType", jo.Document), pk(this, "textContent", null), this.ownerDocument = this
       }
       get documentElement() {
-        return this.childNodes.find((ss => ss.RRNodeType === Va.Element && "HTML" === ss.tagName)) || null
+        return this.childNodes.find((ss => ss.RRNodeType === jo.Element && "HTML" === ss.tagName)) || null
       }
       get body() {
         var ss;
-        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === Va.Element && "BODY" === ss.tagName))) || null
+        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === jo.Element && "BODY" === ss.tagName))) || null
       }
       get head() {
         var ss;
-        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === Va.Element && "HEAD" === ss.tagName))) || null
+        return (null == (ss = this.documentElement) ? void 0 : ss.childNodes.find((ss => ss.RRNodeType === jo.Element && "HEAD" === ss.tagName))) || null
       }
       get implementation() {
         return this
@@ -6012,82 +6012,82 @@ export const modules = {
         return this.documentElement
       }
       appendChild(ss) {
-        const Ms = ss.RRNodeType;
-        if ((Ms === Va.Element || Ms === Va.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === Ms))) throw new Error(`RRDomException: Failed to execute 'appendChild' on 'RRNode': Only one ${Ms===Va.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
-        const qs = dY(this, ss);
-        return qs.parentElement = null, qs
+        const Cs = ss.RRNodeType;
+        if ((Cs === jo.Element || Cs === jo.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === Cs))) throw new Error(`RRDomException: Failed to execute 'appendChild' on 'RRNode': Only one ${Cs===jo.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
+        const ts = TE(this, ss);
+        return ts.parentElement = null, ts
       }
-      insertBefore(ss, Ms) {
-        const qs = ss.RRNodeType;
-        if ((qs === Va.Element || qs === Va.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === qs))) throw new Error(`RRDomException: Failed to execute 'insertBefore' on 'RRNode': Only one ${qs===Va.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
-        const Ps = oY(this, ss, Ms);
-        return Ps.parentElement = null, Ps
+      insertBefore(ss, Cs) {
+        const ts = ss.RRNodeType;
+        if ((ts === jo.Element || ts === jo.DocumentType) && this.childNodes.some((ss => ss.RRNodeType === ts))) throw new Error(`RRDomException: Failed to execute 'insertBefore' on 'RRNode': Only one ${ts===jo.Element?"RRElement":"RRDoctype"} on RRDocument allowed.`);
+        const ks = ME(this, ss, Cs);
+        return ks.parentElement = null, ks
       }
       removeChild(ss) {
-        return BY(this, ss)
+        return wE(this, ss)
       }
       open() {
         this.firstChild = null, this.lastChild = null
       }
       close() {}
       write(ss) {
-        let Ms;
-        if ('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">' === ss ? Ms = "-//W3C//DTD XHTML 1.0 Transitional//EN" : '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">' === ss && (Ms = "-//W3C//DTD HTML 4.0 Transitional//EN"), Ms) {
-          const ss = this.createDocumentType("html", Ms, "");
+        let Cs;
+        if ('<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "">' === ss ? Cs = "-//W3C//DTD XHTML 1.0 Transitional//EN" : '<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" "">' === ss && (Cs = "-//W3C//DTD HTML 4.0 Transitional//EN"), Cs) {
+          const ss = this.createDocumentType("html", Cs, "");
           this.open(), this.appendChild(ss)
         }
       }
-      createDocument(ss, Ms, qs) {
-        return new PY
+      createDocument(ss, Cs, ts) {
+        return new OE
       }
-      createDocumentType(ss, Ms, qs) {
-        const Ps = new aY(ss, Ms, qs);
-        return Ps.ownerDocument = this, Ps
+      createDocumentType(ss, Cs, ts) {
+        const ks = new zE(ss, Cs, ts);
+        return ks.ownerDocument = this, ks
       }
       createElement(ss) {
-        const Ms = new YY(ss);
-        return Ms.ownerDocument = this, Ms
+        const Cs = new hE(ss);
+        return Cs.ownerDocument = this, Cs
       }
-      createElementNS(ss, Ms) {
-        return this.createElement(Ms)
+      createElementNS(ss, Cs) {
+        return this.createElement(Cs)
       }
       createTextNode(ss) {
-        const Ms = new vY(ss);
-        return Ms.ownerDocument = this, Ms
+        const Cs = new DE(ss);
+        return Cs.ownerDocument = this, Cs
       }
       createComment(ss) {
-        const Ms = new FY(ss);
-        return Ms.ownerDocument = this, Ms
+        const Cs = new qE(ss);
+        return Cs.ownerDocument = this, Cs
       }
       createCDATASection(ss) {
-        const Ms = new zY(ss);
-        return Ms.ownerDocument = this, Ms
+        const Cs = new fE(ss);
+        return Cs.ownerDocument = this, Cs
       }
       toString() {
         return "RRDocument"
       }
     }
-    class aY extends qY {
-      constructor(ss, Ms, qs) {
-        super(), vP(this, "nodeType", 10), vP(this, "RRNodeType", Va.DocumentType), vP(this, "name"), vP(this, "publicId"), vP(this, "systemId"), vP(this, "textContent", null), this.name = ss, this.publicId = Ms, this.systemId = qs, this.nodeName = ss
+    class zE extends PE {
+      constructor(ss, Cs, ts) {
+        super(), pk(this, "nodeType", 10), pk(this, "RRNodeType", jo.DocumentType), pk(this, "name"), pk(this, "publicId"), pk(this, "systemId"), pk(this, "textContent", null), this.name = ss, this.publicId = Cs, this.systemId = ts, this.nodeName = ss
       }
       toString() {
         return "RRDocumentType"
       }
     }
-    class YY extends qY {
+    class hE extends PE {
       constructor(ss) {
-        super(), vP(this, "nodeType", 1), vP(this, "RRNodeType", Va.Element), vP(this, "tagName"), vP(this, "attributes", {}), vP(this, "shadowRoot", null), vP(this, "scrollLeft"), vP(this, "scrollTop"), this.tagName = ss.toUpperCase(), this.nodeName = ss.toUpperCase()
+        super(), pk(this, "nodeType", 1), pk(this, "RRNodeType", jo.Element), pk(this, "tagName"), pk(this, "attributes", {}), pk(this, "shadowRoot", null), pk(this, "scrollLeft"), pk(this, "scrollTop"), this.tagName = ss.toUpperCase(), this.nodeName = ss.toUpperCase()
       }
       get textContent() {
         let ss = "";
-        return this.childNodes.forEach((Ms => ss += Ms.textContent)), ss
+        return this.childNodes.forEach((Cs => ss += Cs.textContent)), ss
       }
       set textContent(ss) {
         this.firstChild = null, this.lastChild = null, this.appendChild(this.ownerDocument.createTextNode(ss))
       }
       get classList() {
-        return new XY(this.attributes.class, (ss => {
+        return new HE(this.attributes.class, (ss => {
           this.attributes.class = ss
         }))
       }
@@ -6099,64 +6099,64 @@ export const modules = {
       }
       get style() {
         const ss = this.attributes.style ? function(ss) {
-            const Ms = {},
-              qs = /:(.+)/;
+            const Cs = {},
+              ts = /:(.+)/;
             return ss.replace(/\/\*.*?\*\//g, "").split(/;(?![^(]*\))/g).forEach((function(ss) {
               if (ss) {
-                const Ps = ss.split(qs);
-                Ps.length > 1 && (Ms[ma(Ps[0].trim())] = Ps[1].trim())
+                const ks = ss.split(ts);
+                ks.length > 1 && (Cs[kE(ks[0].trim())] = ks[1].trim())
               }
-            })), Ms
+            })), Cs
           }(this.attributes.style) : {},
-          Ms = /\B([A-Z])/g;
-        return ss.setProperty = (qs, Ps, as) => {
-          if (Ms.test(qs)) return;
-          const Ys = ma(qs);
-          Ps ? ss[Ys] = Ps : delete ss[Ys], "important" === as && (ss[Ys] += " !important"), this.attributes.style = wa(ss)
-        }, ss.removeProperty = qs => {
-          if (Ms.test(qs)) return "";
-          const Ps = ma(qs),
-            as = ss[Ps] || "";
-          return delete ss[Ps], this.attributes.style = wa(ss), as
+          Cs = /\B([A-Z])/g;
+        return ss.setProperty = (ts, ks, os) => {
+          if (Cs.test(ts)) return;
+          const Es = kE(ts);
+          ks ? ss[Es] = ks : delete ss[Es], "important" === os && (ss[Es] += " !important"), this.attributes.style = sE(ss)
+        }, ss.removeProperty = ts => {
+          if (Cs.test(ts)) return "";
+          const ks = kE(ts),
+            os = ss[ks] || "";
+          return delete ss[ks], this.attributes.style = sE(ss), os
         }, ss
       }
       getAttribute(ss) {
         return void 0 === this.attributes[ss] ? null : this.attributes[ss]
       }
-      setAttribute(ss, Ms) {
-        this.attributes[ss] = Ms
+      setAttribute(ss, Cs) {
+        this.attributes[ss] = Cs
       }
-      setAttributeNS(ss, Ms, qs) {
-        this.setAttribute(Ms, qs)
+      setAttributeNS(ss, Cs, ts) {
+        this.setAttribute(Cs, ts)
       }
       removeAttribute(ss) {
         delete this.attributes[ss]
       }
       appendChild(ss) {
-        return dY(this, ss)
+        return TE(this, ss)
       }
-      insertBefore(ss, Ms) {
-        return oY(this, ss, Ms)
+      insertBefore(ss, Cs) {
+        return ME(this, ss, Cs)
       }
       removeChild(ss) {
-        return BY(this, ss)
+        return wE(this, ss)
       }
       attachShadow(ss) {
-        const Ms = this.ownerDocument.createElement("SHADOWROOT");
-        return this.shadowRoot = Ms, Ms
+        const Cs = this.ownerDocument.createElement("SHADOWROOT");
+        return this.shadowRoot = Cs, Cs
       }
       dispatchEvent(ss) {
         return !0
       }
       toString() {
         let ss = "";
-        for (const Ms in this.attributes) ss += `${Ms}="${this.attributes[Ms]}" `;
+        for (const Cs in this.attributes) ss += `${Cs}="${this.attributes[Cs]}" `;
         return `${this.tagName} ${ss}`
       }
     }
-    class bY extends YY {
+    class pE extends hE {
       constructor() {
-        super(...arguments), vP(this, "currentTime"), vP(this, "volume"), vP(this, "paused"), vP(this, "muted"), vP(this, "playbackRate"), vP(this, "loop")
+        super(...arguments), pk(this, "currentTime"), pk(this, "volume"), pk(this, "paused"), pk(this, "muted"), pk(this, "playbackRate"), pk(this, "loop")
       }
       attachShadow(ss) {
         throw new Error("RRDomException: Failed to execute 'attachShadow' on 'RRElement': This RRElement does not support attachShadow")
@@ -6168,9 +6168,9 @@ export const modules = {
         this.paused = !0
       }
     }
-    class gY extends YY {
+    class xE extends hE {
       constructor() {
-        super(...arguments), vP(this, "tagName", "DIALOG"), vP(this, "nodeName", "DIALOG")
+        super(...arguments), pk(this, "tagName", "DIALOG"), pk(this, "nodeName", "DIALOG")
       }
       get isModal() {
         return "modal" === this.getAttribute("rr_open_mode")
@@ -6188,9 +6188,9 @@ export const modules = {
         this.setAttribute("open", ""), this.setAttribute("rr_open_mode", "modal")
       }
     }
-    class vY extends qY {
+    class DE extends PE {
       constructor(ss) {
-        super(), vP(this, "nodeType", 3), vP(this, "nodeName", "#text"), vP(this, "RRNodeType", Va.Text), vP(this, "data"), this.data = ss
+        super(), pk(this, "nodeType", 3), pk(this, "nodeName", "#text"), pk(this, "RRNodeType", jo.Text), pk(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
@@ -6202,9 +6202,9 @@ export const modules = {
         return `RRText text=${JSON.stringify(this.data)}`
       }
     }
-    class FY extends qY {
+    class qE extends PE {
       constructor(ss) {
-        super(), vP(this, "nodeType", 8), vP(this, "nodeName", "#comment"), vP(this, "RRNodeType", Va.Comment), vP(this, "data"), this.data = ss
+        super(), pk(this, "nodeType", 8), pk(this, "nodeName", "#comment"), pk(this, "RRNodeType", jo.Comment), pk(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
@@ -6216,9 +6216,9 @@ export const modules = {
         return `RRComment text=${JSON.stringify(this.data)}`
       }
     }
-    class zY extends qY {
+    class fE extends PE {
       constructor(ss) {
-        super(), vP(this, "nodeName", "#cdata-section"), vP(this, "nodeType", 4), vP(this, "RRNodeType", Va.CDATA), vP(this, "data"), this.data = ss
+        super(), pk(this, "nodeName", "#cdata-section"), pk(this, "nodeType", 4), pk(this, "RRNodeType", jo.CDATA), pk(this, "data"), this.data = ss
       }
       get textContent() {
         return this.data
@@ -6230,48 +6230,48 @@ export const modules = {
         return `RRCDATASection data=${JSON.stringify(this.data)}`
       }
     }
-    class XY {
-      constructor(ss, Ms) {
-        var qs = this;
-        if (vP(this, "onChange"), vP(this, "classes", []), vP(this, "add", (function() {
-            for (var ss = arguments.length, Ms = new Array(ss), Ps = 0; Ps < ss; Ps++) Ms[Ps] = arguments[Ps];
-            for (const as of Ms) {
-              const ss = String(as);
-              qs.classes.indexOf(ss) >= 0 || qs.classes.push(ss)
+    class HE {
+      constructor(ss, Cs) {
+        var ts = this;
+        if (pk(this, "onChange"), pk(this, "classes", []), pk(this, "add", (function() {
+            for (var ss = arguments.length, Cs = new Array(ss), ks = 0; ks < ss; ks++) Cs[ks] = arguments[ks];
+            for (const os of Cs) {
+              const ss = String(os);
+              ts.classes.indexOf(ss) >= 0 || ts.classes.push(ss)
             }
-            qs.onChange && qs.onChange(qs.classes.join(" "))
-          })), vP(this, "remove", (function() {
-            for (var ss = arguments.length, Ms = new Array(ss), Ps = 0; Ps < ss; Ps++) Ms[Ps] = arguments[Ps];
-            qs.classes = qs.classes.filter((ss => -1 === Ms.indexOf(ss))), qs.onChange && qs.onChange(qs.classes.join(" "))
+            ts.onChange && ts.onChange(ts.classes.join(" "))
+          })), pk(this, "remove", (function() {
+            for (var ss = arguments.length, Cs = new Array(ss), ks = 0; ks < ss; ks++) Cs[ks] = arguments[ks];
+            ts.classes = ts.classes.filter((ss => -1 === Cs.indexOf(ss))), ts.onChange && ts.onChange(ts.classes.join(" "))
           })), ss) {
-          const Ms = ss.trim().split(/\s+/);
-          this.classes.push(...Ms)
+          const Cs = ss.trim().split(/\s+/);
+          this.classes.push(...Cs)
         }
-        this.onChange = Ms
+        this.onChange = Cs
       }
     }
 
-    function dY(ss, Ms) {
-      return Ms.parentNode && Ms.parentNode.removeChild(Ms), ss.lastChild ? (ss.lastChild.nextSibling = Ms, Ms.previousSibling = ss.lastChild) : (ss.firstChild = Ms, Ms.previousSibling = null), ss.lastChild = Ms, Ms.nextSibling = null, Ms.parentNode = ss, Ms.parentElement = ss, Ms.ownerDocument = ss.ownerDocument, Ms
+    function TE(ss, Cs) {
+      return Cs.parentNode && Cs.parentNode.removeChild(Cs), ss.lastChild ? (ss.lastChild.nextSibling = Cs, Cs.previousSibling = ss.lastChild) : (ss.firstChild = Cs, Cs.previousSibling = null), ss.lastChild = Cs, Cs.nextSibling = null, Cs.parentNode = ss, Cs.parentElement = ss, Cs.ownerDocument = ss.ownerDocument, Cs
     }
 
-    function oY(ss, Ms, qs) {
-      if (!qs) return dY(ss, Ms);
-      if (qs.parentNode !== ss) throw new Error("Failed to execute 'insertBefore' on 'RRNode': The RRNode before which the new node is to be inserted is not a child of this RRNode.");
-      return Ms === qs || (Ms.parentNode && Ms.parentNode.removeChild(Ms), Ms.previousSibling = qs.previousSibling, qs.previousSibling = Ms, Ms.nextSibling = qs, Ms.previousSibling ? Ms.previousSibling.nextSibling = Ms : ss.firstChild = Ms, Ms.parentElement = ss, Ms.parentNode = ss, Ms.ownerDocument = ss.ownerDocument), Ms
+    function ME(ss, Cs, ts) {
+      if (!ts) return TE(ss, Cs);
+      if (ts.parentNode !== ss) throw new Error("Failed to execute 'insertBefore' on 'RRNode': The RRNode before which the new node is to be inserted is not a child of this RRNode.");
+      return Cs === ts || (Cs.parentNode && Cs.parentNode.removeChild(Cs), Cs.previousSibling = ts.previousSibling, ts.previousSibling = Cs, Cs.nextSibling = ts, Cs.previousSibling ? Cs.previousSibling.nextSibling = Cs : ss.firstChild = Cs, Cs.parentElement = ss, Cs.parentNode = ss, Cs.ownerDocument = ss.ownerDocument), Cs
     }
 
-    function BY(ss, Ms) {
-      if (Ms.parentNode !== ss) throw new Error("Failed to execute 'removeChild' on 'RRNode': The RRNode to be removed is not a child of this RRNode.");
-      return Ms.previousSibling ? Ms.previousSibling.nextSibling = Ms.nextSibling : ss.firstChild = Ms.nextSibling, Ms.nextSibling ? Ms.nextSibling.previousSibling = Ms.previousSibling : ss.lastChild = Ms.previousSibling, Ms.previousSibling = null, Ms.nextSibling = null, Ms.parentElement = null, Ms.parentNode = null, Ms
+    function wE(ss, Cs) {
+      if (Cs.parentNode !== ss) throw new Error("Failed to execute 'removeChild' on 'RRNode': The RRNode to be removed is not a child of this RRNode.");
+      return Cs.previousSibling ? Cs.previousSibling.nextSibling = Cs.nextSibling : ss.firstChild = Cs.nextSibling, Cs.nextSibling ? Cs.nextSibling.previousSibling = Cs.previousSibling : ss.lastChild = Cs.previousSibling, Cs.previousSibling = null, Cs.nextSibling = null, Cs.parentElement = null, Cs.parentNode = null, Cs
     }
-    var OY = (ss => (ss[ss.PLACEHOLDER = 0] = "PLACEHOLDER", ss[ss.ELEMENT_NODE = 1] = "ELEMENT_NODE", ss[ss.ATTRIBUTE_NODE = 2] = "ATTRIBUTE_NODE", ss[ss.TEXT_NODE = 3] = "TEXT_NODE", ss[ss.CDATA_SECTION_NODE = 4] = "CDATA_SECTION_NODE", ss[ss.ENTITY_REFERENCE_NODE = 5] = "ENTITY_REFERENCE_NODE", ss[ss.ENTITY_NODE = 6] = "ENTITY_NODE", ss[ss.PROCESSING_INSTRUCTION_NODE = 7] = "PROCESSING_INSTRUCTION_NODE", ss[ss.COMMENT_NODE = 8] = "COMMENT_NODE", ss[ss.DOCUMENT_NODE = 9] = "DOCUMENT_NODE", ss[ss.DOCUMENT_TYPE_NODE = 10] = "DOCUMENT_TYPE_NODE", ss[ss.DOCUMENT_FRAGMENT_NODE = 11] = "DOCUMENT_FRAGMENT_NODE", ss))(OY || {});
-    const JY = {
+    var XE = (ss => (ss[ss.PLACEHOLDER = 0] = "PLACEHOLDER", ss[ss.ELEMENT_NODE = 1] = "ELEMENT_NODE", ss[ss.ATTRIBUTE_NODE = 2] = "ATTRIBUTE_NODE", ss[ss.TEXT_NODE = 3] = "TEXT_NODE", ss[ss.CDATA_SECTION_NODE = 4] = "CDATA_SECTION_NODE", ss[ss.ENTITY_REFERENCE_NODE = 5] = "ENTITY_REFERENCE_NODE", ss[ss.ENTITY_NODE = 6] = "ENTITY_NODE", ss[ss.PROCESSING_INSTRUCTION_NODE = 7] = "PROCESSING_INSTRUCTION_NODE", ss[ss.COMMENT_NODE = 8] = "COMMENT_NODE", ss[ss.DOCUMENT_NODE = 9] = "DOCUMENT_NODE", ss[ss.DOCUMENT_TYPE_NODE = 10] = "DOCUMENT_TYPE_NODE", ss[ss.DOCUMENT_FRAGMENT_NODE = 11] = "DOCUMENT_FRAGMENT_NODE", ss))(XE || {});
+    const AE = {
         svg: "http://www.w3.org/2000/svg",
         "xlink:href": "http://www.w3.org/1999/xlink",
         xmlns: "http://www.w3.org/2000/xmlns/"
       },
-      iY = {
+      SE = {
         altglyph: "altGlyph",
         altglyphdef: "altGlyphDef",
         altglyphitem: "altGlyphItem",
@@ -6309,314 +6309,314 @@ export const modules = {
         lineargradient: "linearGradient",
         radialgradient: "radialGradient"
       };
-    let DY = null;
+    let uE = null;
 
-    function tY(ss, Ms, qs) {
-      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ms.mirror || Ms.ownerDocument.mirror;
-      ss = function(ss, Ms, qs, Ps) {
-          var as;
-          qs.afterAppend && !DY && (DY = new WeakSet, setTimeout((() => {
-            DY = null
+    function nE(ss, Cs, ts) {
+      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Cs.mirror || Cs.ownerDocument.mirror;
+      ss = function(ss, Cs, ts, ks) {
+          var os;
+          ts.afterAppend && !uE && (uE = new WeakSet, setTimeout((() => {
+            uE = null
           }), 0));
-          if (!UY(ss, Ms)) {
-            const Ys = ZY(Ms, qs.mirror, Ps);
-            null == (as = ss.parentNode) || as.replaceChild(Ys, ss), ss = Ys
+          if (!VE(ss, Cs)) {
+            const Es = lE(Cs, ts.mirror, ks);
+            null == (os = ss.parentNode) || os.replaceChild(Es, ss), ss = Es
           }
-          switch (Ms.RRNodeType) {
-            case Va.Document:
-              if (!QY(ss, Ms, qs.mirror, Ps)) {
-                const as = Ps.getMeta(Ms);
-                as && (qs.mirror.removeNodeFromMap(ss), ss.close(), ss.open(), qs.mirror.add(ss, as), null == DY || DY.add(ss))
+          switch (Cs.RRNodeType) {
+            case jo.Document:
+              if (!GE(ss, Cs, ts.mirror, ks)) {
+                const os = ks.getMeta(Cs);
+                os && (ts.mirror.removeNodeFromMap(ss), ss.close(), ss.open(), ts.mirror.add(ss, os), null == uE || uE.add(ss))
               }
               break;
-            case Va.Element: {
-              const as = ss,
-                Ys = Ms;
-              switch (Ys.tagName) {
+            case jo.Element: {
+              const os = ss,
+                Es = Cs;
+              switch (Es.tagName) {
                 case "IFRAME": {
-                  const as = ss.contentDocument;
-                  if (!as) break;
-                  tY(as, Ms.contentDocument, qs, Ps);
+                  const os = ss.contentDocument;
+                  if (!os) break;
+                  nE(os, Cs.contentDocument, ts, ks);
                   break
                 }
               }
-              Ys.shadowRoot && (as.shadowRoot || as.attachShadow({
+              Es.shadowRoot && (os.shadowRoot || os.attachShadow({
                   mode: "open"
-                }), GY(as.shadowRoot, Ys.shadowRoot, qs, Ps)),
-                function(ss, Ms, qs) {
-                  const Ps = ss.attributes,
-                    as = Ms.attributes;
-                  for (const bs in as) {
-                    const Ps = as[bs],
-                      gs = qs.getMeta(Ms);
-                    if ((null == gs ? void 0 : gs.isSVG) && JY[bs]) ss.setAttributeNS(JY[bs], bs, Ps);
-                    else if ("CANVAS" === Ms.tagName && "rr_dataURL" === bs) {
-                      const Ms = document.createElement("img");
-                      Ms.src = Ps, Ms.onload = () => {
-                        const qs = ss.getContext("2d");
-                        qs && qs.drawImage(Ms, 0, 0, Ms.width, Ms.height)
+                }), vE(os.shadowRoot, Es.shadowRoot, ts, ks)),
+                function(ss, Cs, ts) {
+                  const ks = ss.attributes,
+                    os = Cs.attributes;
+                  for (const Ps in os) {
+                    const ks = os[Ps],
+                      Os = ts.getMeta(Cs);
+                    if ((null == Os ? void 0 : Os.isSVG) && AE[Ps]) ss.setAttributeNS(AE[Ps], Ps, ks);
+                    else if ("CANVAS" === Cs.tagName && "rr_dataURL" === Ps) {
+                      const Cs = document.createElement("img");
+                      Cs.src = ks, Cs.onload = () => {
+                        const ts = ss.getContext("2d");
+                        ts && ts.drawImage(Cs, 0, 0, Cs.width, Cs.height)
                       }
                     } else {
-                      if ("IFRAME" === Ms.tagName && "srcdoc" === bs) continue;
+                      if ("IFRAME" === Cs.tagName && "srcdoc" === Ps) continue;
                       try {
-                        ss.setAttribute(bs, Ps)
-                      } catch (Ys) {
-                        console.warn(Ys)
+                        ss.setAttribute(Ps, ks)
+                      } catch (Es) {
+                        console.warn(Es)
                       }
                     }
                   }
                   for (const {
-                      name: bs
+                      name: Ps
                     }
-                    of Array.from(Ps)) bs in as || ss.removeAttribute(bs);
-                  Ms.scrollLeft && (ss.scrollLeft = Ms.scrollLeft), Ms.scrollTop && (ss.scrollTop = Ms.scrollTop)
-                }(as, Ys, Ps);
+                    of Array.from(ks)) Ps in os || ss.removeAttribute(Ps);
+                  Cs.scrollLeft && (ss.scrollLeft = Cs.scrollLeft), Cs.scrollTop && (ss.scrollTop = Cs.scrollTop)
+                }(os, Es, ks);
               break
             }
           }
           return ss
-        }(ss, Ms, qs, Ps), GY(ss, Ms, qs, Ps),
-        function(ss, Ms, qs) {
-          var Ps;
-          switch (Ms.RRNodeType) {
-            case Va.Document: {
-              const ss = Ms.scrollData;
-              ss && qs.applyScroll(ss, !0);
+        }(ss, Cs, ts, ks), vE(ss, Cs, ts, ks),
+        function(ss, Cs, ts) {
+          var ks;
+          switch (Cs.RRNodeType) {
+            case jo.Document: {
+              const ss = Cs.scrollData;
+              ss && ts.applyScroll(ss, !0);
               break
             }
-            case Va.Element: {
-              const Ps = ss,
-                Ys = Ms;
-              switch (Ys.scrollData && qs.applyScroll(Ys.scrollData, !0), Ys.inputData && qs.applyInput(Ys.inputData), Ys.tagName) {
+            case jo.Element: {
+              const ks = ss,
+                Es = Cs;
+              switch (Es.scrollData && ts.applyScroll(Es.scrollData, !0), Es.inputData && ts.applyInput(Es.inputData), Es.tagName) {
                 case "AUDIO":
                 case "VIDEO": {
-                  const Ms = ss,
-                    qs = Ys;
-                  void 0 !== qs.paused && (qs.paused ? Ms.pause() : Ms.play()), void 0 !== qs.muted && (Ms.muted = qs.muted), void 0 !== qs.volume && (Ms.volume = qs.volume), void 0 !== qs.currentTime && (Ms.currentTime = qs.currentTime), void 0 !== qs.playbackRate && (Ms.playbackRate = qs.playbackRate), void 0 !== qs.loop && (Ms.loop = qs.loop);
+                  const Cs = ss,
+                    ts = Es;
+                  void 0 !== ts.paused && (ts.paused ? Cs.pause() : Cs.play()), void 0 !== ts.muted && (Cs.muted = ts.muted), void 0 !== ts.volume && (Cs.volume = ts.volume), void 0 !== ts.currentTime && (Cs.currentTime = ts.currentTime), void 0 !== ts.playbackRate && (Cs.playbackRate = ts.playbackRate), void 0 !== ts.loop && (Cs.loop = ts.loop);
                   break
                 }
                 case "CANVAS": {
-                  const as = Ms;
-                  if (null !== as.rr_dataURL) {
+                  const os = Cs;
+                  if (null !== os.rr_dataURL) {
                     const ss = document.createElement("img");
                     ss.onload = () => {
-                      const Ms = Ps.getContext("2d");
-                      Ms && Ms.drawImage(ss, 0, 0, ss.width, ss.height)
-                    }, ss.src = as.rr_dataURL
+                      const Cs = ks.getContext("2d");
+                      Cs && Cs.drawImage(ss, 0, 0, ss.width, ss.height)
+                    }, ss.src = os.rr_dataURL
                   }
-                  as.canvasMutations.forEach((Ms => qs.applyCanvas(Ms.event, Ms.mutation, ss)));
+                  os.canvasMutations.forEach((Cs => ts.applyCanvas(Cs.event, Cs.mutation, ss)));
                   break
                 }
                 case "STYLE": {
-                  const ss = Ps.sheet;
-                  ss && Ms.rules.forEach((Ms => qs.applyStyleSheetMutation(Ms, ss)));
+                  const ss = ks.sheet;
+                  ss && Cs.rules.forEach((Cs => ts.applyStyleSheetMutation(Cs, ss)));
                   break
                 }
                 case "DIALOG": {
-                  const ss = Ps,
-                    Ms = Ys,
-                    qs = ss.open,
-                    bs = ss.matches("dialog:modal"),
-                    gs = Ms.open,
-                    vs = Ms.isModal,
-                    Fs = bs !== vs,
-                    zs = qs !== gs;
-                  if ((Fs || qs && zs) && ss.close(), gs && (zs || Fs)) try {
-                    vs ? ss.showModal() : ss.show()
-                  } catch (as) {
-                    console.warn(as)
+                  const ss = ks,
+                    Cs = Es,
+                    ts = ss.open,
+                    Ps = ss.matches("dialog:modal"),
+                    Os = Cs.open,
+                    zs = Cs.isModal,
+                    hs = Ps !== zs,
+                    ps = ts !== Os;
+                  if ((hs || ts && ps) && ss.close(), Os && (ps || hs)) try {
+                    zs ? ss.showModal() : ss.show()
+                  } catch (os) {
+                    console.warn(os)
                   }
                   break
                 }
               }
               break
             }
-            case Va.Text:
-            case Va.Comment:
-            case Va.CDATA:
-              ss.textContent !== Ms.data && (ss.textContent = Ms.data)
-          }(null == DY ? void 0 : DY.has(ss)) && (DY.delete(ss), null == (Ps = qs.afterAppend) || Ps.call(qs, ss, qs.mirror.getId(ss)))
-        }(ss, Ms, qs)
+            case jo.Text:
+            case jo.Comment:
+            case jo.CDATA:
+              ss.textContent !== Cs.data && (ss.textContent = Cs.data)
+          }(null == uE ? void 0 : uE.has(ss)) && (uE.delete(ss), null == (ks = ts.afterAppend) || ks.call(ts, ss, ts.mirror.getId(ss)))
+        }(ss, Cs, ts)
     }
 
-    function GY(ss, Ms, qs, Ps) {
-      const as = Array.from(ss.childNodes),
-        Ys = Ms.childNodes;
-      if (0 === as.length && 0 === Ys.length) return;
-      let bs, gs, vs = 0,
-        Fs = as.length - 1,
-        zs = 0,
-        Xs = Ys.length - 1,
-        ds = as[vs],
-        os = as[Fs],
-        Bs = Ys[zs],
-        Os = Ys[Xs];
-      for (; vs <= Fs && zs <= Xs;)
-        if (void 0 === ds) ds = as[++vs];
-        else if (void 0 === os) os = as[--Fs];
-      else if (QY(ds, Bs, qs.mirror, Ps)) ds = as[++vs], Bs = Ys[++zs];
-      else if (QY(os, Os, qs.mirror, Ps)) os = as[--Fs], Os = Ys[--Xs];
-      else if (QY(ds, Os, qs.mirror, Ps)) {
+    function vE(ss, Cs, ts, ks) {
+      const os = Array.from(ss.childNodes),
+        Es = Cs.childNodes;
+      if (0 === os.length && 0 === Es.length) return;
+      let Ps, Os, zs = 0,
+        hs = os.length - 1,
+        ps = 0,
+        xs = Es.length - 1,
+        Ds = os[zs],
+        qs = os[hs],
+        fs = Es[ps],
+        Hs = Es[xs];
+      for (; zs <= hs && ps <= xs;)
+        if (void 0 === Ds) Ds = os[++zs];
+        else if (void 0 === qs) qs = os[--hs];
+      else if (GE(Ds, fs, ts.mirror, ks)) Ds = os[++zs], fs = Es[++ps];
+      else if (GE(qs, Hs, ts.mirror, ks)) qs = os[--hs], Hs = Es[--xs];
+      else if (GE(Ds, Hs, ts.mirror, ks)) {
         try {
-          ss.insertBefore(ds, os.nextSibling)
-        } catch (ts) {
-          console.warn(ts)
+          ss.insertBefore(Ds, qs.nextSibling)
+        } catch (ws) {
+          console.warn(ws)
         }
-        ds = as[++vs], Os = Ys[--Xs]
-      } else if (QY(os, Bs, qs.mirror, Ps)) {
+        Ds = os[++zs], Hs = Es[--xs]
+      } else if (GE(qs, fs, ts.mirror, ks)) {
         try {
-          ss.insertBefore(os, ds)
-        } catch (ts) {
-          console.warn(ts)
+          ss.insertBefore(qs, Ds)
+        } catch (ws) {
+          console.warn(ws)
         }
-        os = as[--Fs], Bs = Ys[++zs]
+        qs = os[--hs], fs = Es[++ps]
       } else {
-        if (!bs) {
-          bs = {};
-          for (let ss = vs; ss <= Fs; ss++) {
-            const Ms = as[ss];
-            Ms && qs.mirror.hasNode(Ms) && (bs[qs.mirror.getId(Ms)] = ss)
+        if (!Ps) {
+          Ps = {};
+          for (let ss = zs; ss <= hs; ss++) {
+            const Cs = os[ss];
+            Cs && ts.mirror.hasNode(Cs) && (Ps[ts.mirror.getId(Cs)] = ss)
           }
         }
-        gs = bs[Ps.getId(Bs)];
-        const Ms = as[gs];
-        if (void 0 !== gs && Ms && QY(Ms, Bs, qs.mirror, Ps)) {
+        Os = Ps[ks.getId(fs)];
+        const Cs = os[Os];
+        if (void 0 !== Os && Cs && GE(Cs, fs, ts.mirror, ks)) {
           try {
-            ss.insertBefore(Ms, ds)
-          } catch (ts) {
-            console.warn(ts)
+            ss.insertBefore(Cs, Ds)
+          } catch (ws) {
+            console.warn(ws)
           }
-          as[gs] = void 0
+          os[Os] = void 0
         } else {
-          const Ms = ZY(Bs, qs.mirror, Ps);
-          "#document" === ss.nodeName && ds && (Ms.nodeType === Ms.DOCUMENT_TYPE_NODE && ds.nodeType === ds.DOCUMENT_TYPE_NODE || Ms.nodeType === Ms.ELEMENT_NODE && ds.nodeType === ds.ELEMENT_NODE) && (ss.removeChild(ds), qs.mirror.removeNodeFromMap(ds), ds = as[++vs]);
+          const Cs = lE(fs, ts.mirror, ks);
+          "#document" === ss.nodeName && Ds && (Cs.nodeType === Cs.DOCUMENT_TYPE_NODE && Ds.nodeType === Ds.DOCUMENT_TYPE_NODE || Cs.nodeType === Cs.ELEMENT_NODE && Ds.nodeType === Ds.ELEMENT_NODE) && (ss.removeChild(Ds), ts.mirror.removeNodeFromMap(Ds), Ds = os[++zs]);
           try {
-            ss.insertBefore(Ms, ds || null)
-          } catch (ts) {
-            console.warn(ts)
+            ss.insertBefore(Cs, Ds || null)
+          } catch (ws) {
+            console.warn(ws)
           }
         }
-        Bs = Ys[++zs]
+        fs = Es[++ps]
       }
-      if (vs > Fs) {
-        const Ms = Ys[Xs + 1];
-        let as = null;
-        for (Ms && (as = qs.mirror.Gbs(Ps.getId(Ms))); zs <= Xs; ++zs) {
-          const Ms = ZY(Ys[zs], qs.mirror, Ps);
+      if (zs > hs) {
+        const Cs = Es[xs + 1];
+        let os = null;
+        for (Cs && (os = ts.mirror.RPs(ks.getId(Cs))); ps <= xs; ++ps) {
+          const Cs = lE(Es[ps], ts.mirror, ks);
           try {
-            ss.insertBefore(Ms, as)
-          } catch (ts) {
-            console.warn(ts)
+            ss.insertBefore(Cs, os)
+          } catch (ws) {
+            console.warn(ws)
           }
         }
-      } else if (zs > Xs)
-        for (; vs <= Fs; vs++) {
-          const Ms = as[vs];
-          if (Ms && Ms.parentNode === ss) try {
-            ss.removeChild(Ms), qs.mirror.removeNodeFromMap(Ms)
-          } catch (ts) {
-            console.warn(ts)
+      } else if (ps > xs)
+        for (; zs <= hs; zs++) {
+          const Cs = os[zs];
+          if (Cs && Cs.parentNode === ss) try {
+            ss.removeChild(Cs), ts.mirror.removeNodeFromMap(Cs)
+          } catch (ws) {
+            console.warn(ws)
           }
         }
-      let is = ss.firstChild,
-        Ds = Ms.firstChild;
-      for (; null !== is && null !== Ds;) tY(is, Ds, qs, Ps), is = is.nextSibling, Ds = Ds.nextSibling
+      let Ts = ss.firstChild,
+        Ms = Cs.firstChild;
+      for (; null !== Ts && null !== Ms;) nE(Ts, Ms, ts, ks), Ts = Ts.nextSibling, Ms = Ms.nextSibling
     }
 
-    function ZY(ss, Ms, qs) {
-      const Ps = qs.getId(ss),
-        as = qs.getMeta(ss);
-      let Ys = null;
-      if (Ps > -1 && (Ys = Ms.Gbs(Ps)), null !== Ys && UY(Ys, ss)) return Ys;
+    function lE(ss, Cs, ts) {
+      const ks = ts.getId(ss),
+        os = ts.getMeta(ss);
+      let Es = null;
+      if (ks > -1 && (Es = Cs.RPs(ks)), null !== Es && VE(Es, ss)) return Es;
       switch (ss.RRNodeType) {
-        case Va.Document:
-          Ys = new Document;
+        case jo.Document:
+          Es = new Document;
           break;
-        case Va.DocumentType:
-          Ys = document.implementation.createDocumentType(ss.name, ss.publicId, ss.systemId);
+        case jo.DocumentType:
+          Es = document.implementation.createDocumentType(ss.name, ss.publicId, ss.systemId);
           break;
-        case Va.Element: {
-          let Ms = ss.tagName.toLowerCase();
-          Ms = iY[Ms] || Ms, Ys = as && "isSVG" in as && (null == as ? void 0 : as.isSVG) ? document.createElementNS(JY.svg, Ms) : document.createElement(ss.tagName);
+        case jo.Element: {
+          let Cs = ss.tagName.toLowerCase();
+          Cs = SE[Cs] || Cs, Es = os && "isSVG" in os && (null == os ? void 0 : os.isSVG) ? document.createElementNS(AE.svg, Cs) : document.createElement(ss.tagName);
           break
         }
-        case Va.Text:
-          Ys = document.createTextNode(ss.data);
+        case jo.Text:
+          Es = document.createTextNode(ss.data);
           break;
-        case Va.Comment:
-          Ys = document.createComment(ss.data);
+        case jo.Comment:
+          Es = document.createComment(ss.data);
           break;
-        case Va.CDATA:
-          Ys = document.createCDATASection(ss.data)
+        case jo.CDATA:
+          Es = document.createCDATASection(ss.data)
       }
-      as && Ms.add(Ys, {
-        ...as
+      os && Cs.add(Es, {
+        ...os
       });
       try {
-        null == DY || DY.add(Ys)
-      } catch (bs) {}
-      return Ys
+        null == uE || uE.add(Es)
+      } catch (Ps) {}
+      return Es
     }
 
-    function UY(ss, Ms) {
-      return ss.nodeType === Ms.nodeType && (ss.nodeType !== ss.ELEMENT_NODE || ss.tagName.toUpperCase() === Ms.tagName)
+    function VE(ss, Cs) {
+      return ss.nodeType === Cs.nodeType && (ss.nodeType !== ss.ELEMENT_NODE || ss.tagName.toUpperCase() === Cs.tagName)
     }
 
-    function QY(ss, Ms, qs, Ps) {
-      const as = qs.getId(ss),
-        Ys = Ps.getId(Ms);
-      return -1 !== as && as === Ys && UY(ss, Ms)
+    function GE(ss, Cs, ts, ks) {
+      const os = ts.getId(ss),
+        Es = ks.getId(Cs);
+      return -1 !== os && os === Es && VE(ss, Cs)
     }
-    class WY extends PY {
+    class aE extends OE {
       constructor(ss) {
-        super(), vP(this, "UNSERIALIZED_STARTING_ID", -2), vP(this, "_unserializedId", this.UNSERIALIZED_STARTING_ID), vP(this, "mirror", new lY), vP(this, "scrollData", null), ss && (this.mirror = ss)
+        super(), pk(this, "UNSERIALIZED_STARTING_ID", -2), pk(this, "_unserializedId", this.UNSERIALIZED_STARTING_ID), pk(this, "mirror", new rE), pk(this, "scrollData", null), ss && (this.mirror = ss)
       }
       get unserializedId() {
         return this._unserializedId--
       }
-      createDocument(ss, Ms, qs) {
-        return new WY
+      createDocument(ss, Cs, ts) {
+        return new aE
       }
-      createDocumentType(ss, Ms, qs) {
-        const Ps = new EY(ss, Ms, qs);
-        return Ps.ownerDocument = this, Ps
+      createDocumentType(ss, Cs, ts) {
+        const ks = new FE(ss, Cs, ts);
+        return ks.ownerDocument = this, ks
       }
       createElement(ss) {
-        const Ms = ss.toUpperCase();
-        let qs;
-        switch (Ms) {
+        const Cs = ss.toUpperCase();
+        let ts;
+        switch (Cs) {
           case "AUDIO":
           case "VIDEO":
-            qs = new SY(Ms);
+            ts = new bE(Cs);
             break;
           case "IFRAME":
-            qs = new nY(Ms, this.mirror);
+            ts = new LE(Cs, this.mirror);
             break;
           case "CANVAS":
-            qs = new HY(Ms);
+            ts = new KE(Cs);
             break;
           case "STYLE":
-            qs = new KY(Ms);
+            ts = new RE(Cs);
             break;
           case "DIALOG":
-            qs = new pY(Ms);
+            ts = new cE(Cs);
             break;
           default:
-            qs = new cY(Ms)
+            ts = new BE(Cs)
         }
-        return qs.ownerDocument = this, qs
+        return ts.ownerDocument = this, ts
       }
       createComment(ss) {
-        const Ms = new kY(ss);
-        return Ms.ownerDocument = this, Ms
+        const Cs = new UE(ss);
+        return Cs.ownerDocument = this, Cs
       }
       createCDATASection(ss) {
-        const Ms = new xY(ss);
-        return Ms.ownerDocument = this, Ms
+        const Cs = new yE(ss);
+        return Cs.ownerDocument = this, Cs
       }
       createTextNode(ss) {
-        const Ms = new IY(ss);
-        return Ms.ownerDocument = this, Ms
+        const Cs = new gE(ss);
+        return Cs.ownerDocument = this, Cs
       }
       destroyTree() {
         this.firstChild = null, this.lastChild = null, this.mirror.reset()
@@ -6625,106 +6625,106 @@ export const modules = {
         super.open(), this._unserializedId = this.UNSERIALIZED_STARTING_ID
       }
     }
-    const EY = aY;
-    class cY extends YY {
+    const FE = zE;
+    class BE extends hE {
       constructor() {
-        super(...arguments), vP(this, "inputData", null), vP(this, "scrollData", null)
+        super(...arguments), pk(this, "inputData", null), pk(this, "scrollData", null)
       }
     }
-    class SY extends bY {}
-    class pY extends gY {}
-    class HY extends cY {
+    class bE extends pE {}
+    class cE extends xE {}
+    class KE extends BE {
       constructor() {
-        super(...arguments), vP(this, "rr_dataURL", null), vP(this, "canvasMutations", [])
+        super(...arguments), pk(this, "rr_dataURL", null), pk(this, "canvasMutations", [])
       }
       getContext() {
         return null
       }
     }
-    class KY extends cY {
+    class RE extends BE {
       constructor() {
-        super(...arguments), vP(this, "rules", [])
+        super(...arguments), pk(this, "rules", [])
       }
     }
-    class nY extends cY {
-      constructor(ss, Ms) {
-        super(ss), vP(this, "contentDocument", new WY), this.contentDocument.mirror = Ms
+    class LE extends BE {
+      constructor(ss, Cs) {
+        super(ss), pk(this, "contentDocument", new aE), this.contentDocument.mirror = Cs
       }
     }
-    const IY = vY,
-      kY = FY,
-      xY = zY;
+    const gE = DE,
+      UE = qE,
+      yE = fE;
 
-    function LY(ss, Ms, qs, Ps) {
-      let as;
+    function WE(ss, Cs, ts, ks) {
+      let os;
       switch (ss.nodeType) {
-        case OY.DOCUMENT_NODE:
-          Ps && "IFRAME" === Ps.nodeName ? as = Ps.contentDocument : (as = Ms, as.compatMode = ss.compatMode);
+        case XE.DOCUMENT_NODE:
+          ks && "IFRAME" === ks.nodeName ? os = ks.contentDocument : (os = Cs, os.compatMode = ss.compatMode);
           break;
-        case OY.DOCUMENT_TYPE_NODE: {
-          const qs = ss;
-          as = Ms.createDocumentType(qs.name, qs.publicId, qs.systemId);
+        case XE.DOCUMENT_TYPE_NODE: {
+          const ts = ss;
+          os = Cs.createDocumentType(ts.name, ts.publicId, ts.systemId);
           break
         }
-        case OY.ELEMENT_NODE: {
-          const qs = ss,
-            Ps = (Ys = qs) instanceof HTMLFormElement ? "FORM" : Ys.tagName.toUpperCase();
-          as = Ms.createElement(Ps);
-          const bs = as;
+        case XE.ELEMENT_NODE: {
+          const ts = ss,
+            ks = (Es = ts) instanceof HTMLFormElement ? "FORM" : Es.tagName.toUpperCase();
+          os = Cs.createElement(ks);
+          const Ps = os;
           for (const {
               name: ss,
-              value: Ms
+              value: Cs
             }
-            of Array.from(qs.attributes)) bs.attributes[ss] = Ms;
-          qs.scrollLeft && (bs.scrollLeft = qs.scrollLeft), qs.scrollTop && (bs.scrollTop = qs.scrollTop);
+            of Array.from(ts.attributes)) Ps.attributes[ss] = Cs;
+          ts.scrollLeft && (Ps.scrollLeft = ts.scrollLeft), ts.scrollTop && (Ps.scrollTop = ts.scrollTop);
           break
         }
-        case OY.TEXT_NODE:
-          as = Ms.createTextNode(ss.textContent || "");
+        case XE.TEXT_NODE:
+          os = Cs.createTextNode(ss.textContent || "");
           break;
-        case OY.CDATA_SECTION_NODE:
-          as = Ms.createCDATASection(ss.data);
+        case XE.CDATA_SECTION_NODE:
+          os = Cs.createCDATASection(ss.data);
           break;
-        case OY.COMMENT_NODE:
-          as = Ms.createComment(ss.textContent || "");
+        case XE.COMMENT_NODE:
+          os = Cs.createComment(ss.textContent || "");
           break;
-        case OY.DOCUMENT_FRAGMENT_NODE:
-          as = Ps.attachShadow({
+        case XE.DOCUMENT_FRAGMENT_NODE:
+          os = ks.attachShadow({
             mode: "open"
           });
           break;
         default:
           return null
       }
-      var Ys;
-      let bs = qs.getMeta(ss);
-      return Ms instanceof WY && (bs || (bs = AY(as, Ms.unserializedId), qs.add(ss, bs)), Ms.mirror.add(as, {
-        ...bs
-      })), as
+      var Es;
+      let Ps = ts.getMeta(ss);
+      return Cs instanceof aE && (Ps || (Ps = ZE(os, Cs.unserializedId), ts.add(ss, Ps)), Cs.mirror.add(os, {
+        ...Ps
+      })), os
     }
 
-    function TY(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new XP,
-        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new WY;
-      return function ss(Ps, as) {
-        const Ys = LY(Ps, qs, Ms, as);
-        if (null !== Ys)
-          if ("IFRAME" !== (null == as ? void 0 : as.nodeName) && Ps.nodeType !== OY.DOCUMENT_FRAGMENT_NODE && (null == as || as.appendChild(Ys), Ys.parentNode = as, Ys.parentElement = as), "IFRAME" === Ps.nodeName) {
-            const Ms = Ps.contentDocument;
-            Ms && ss(Ms, Ys)
-          } else Ps.nodeType !== OY.DOCUMENT_NODE && Ps.nodeType !== OY.ELEMENT_NODE && Ps.nodeType !== OY.DOCUMENT_FRAGMENT_NODE || (Ps.nodeType === OY.ELEMENT_NODE && Ps.shadowRoot && ss(Ps.shadowRoot, Ys), Ps.childNodes.forEach((Ms => ss(Ms, Ys))))
-      }(ss, null), qs
+    function iE(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new qk,
+        ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new aE;
+      return function ss(ks, os) {
+        const Es = WE(ks, ts, Cs, os);
+        if (null !== Es)
+          if ("IFRAME" !== (null == os ? void 0 : os.nodeName) && ks.nodeType !== XE.DOCUMENT_FRAGMENT_NODE && (null == os || os.appendChild(Es), Es.parentNode = os, Es.parentElement = os), "IFRAME" === ks.nodeName) {
+            const Cs = ks.contentDocument;
+            Cs && ss(Cs, Es)
+          } else ks.nodeType !== XE.DOCUMENT_NODE && ks.nodeType !== XE.ELEMENT_NODE && ks.nodeType !== XE.DOCUMENT_FRAGMENT_NODE || (ks.nodeType === XE.ELEMENT_NODE && ks.shadowRoot && ss(ks.shadowRoot, Es), ks.childNodes.forEach((Cs => ss(Cs, Es))))
+      }(ss, null), ts
     }
-    class lY {
+    class rE {
       constructor() {
-        vP(this, "idNodeMap", new Map), vP(this, "nodeMetaMap", new WeakMap)
+        pk(this, "idNodeMap", new Map), pk(this, "nodeMetaMap", new WeakMap)
       }
       getId(ss) {
-        var Ms;
+        var Cs;
         if (!ss) return -1;
-        return (null == (Ms = this.getMeta(ss)) ? void 0 : Ms.id) ?? -1
+        return (null == (Cs = this.getMeta(ss)) ? void 0 : Cs.id) ?? -1
       }
-      Gbs(ss) {
+      RPs(ss) {
         return this.idNodeMap.get(ss) || null
       }
       getIds() {
@@ -6734,8 +6734,8 @@ export const modules = {
         return this.nodeMetaMap.get(ss) || null
       }
       removeNodeFromMap(ss) {
-        const Ms = this.getId(ss);
-        this.idNodeMap.delete(Ms), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
+        const Cs = this.getId(ss);
+        this.idNodeMap.delete(Cs), ss.childNodes && ss.childNodes.forEach((ss => this.removeNodeFromMap(ss)))
       }
       has(ss) {
         return this.idNodeMap.has(ss)
@@ -6743,406 +6743,406 @@ export const modules = {
       hasNode(ss) {
         return this.nodeMetaMap.has(ss)
       }
-      add(ss, Ms) {
-        const qs = Ms.id;
-        this.idNodeMap.set(qs, ss), this.nodeMetaMap.set(ss, Ms)
+      add(ss, Cs) {
+        const ts = Cs.id;
+        this.idNodeMap.set(ts, ss), this.nodeMetaMap.set(ss, Cs)
       }
-      replace(ss, Ms) {
-        const qs = this.Gbs(ss);
-        if (qs) {
-          const ss = this.nodeMetaMap.get(qs);
-          ss && this.nodeMetaMap.set(Ms, ss)
+      replace(ss, Cs) {
+        const ts = this.RPs(ss);
+        if (ts) {
+          const ss = this.nodeMetaMap.get(ts);
+          ss && this.nodeMetaMap.set(Cs, ss)
         }
-        this.idNodeMap.set(ss, Ms)
+        this.idNodeMap.set(ss, Cs)
       }
       reset() {
         this.idNodeMap = new Map, this.nodeMetaMap = new WeakMap
       }
     }
 
-    function AY(ss, Ms) {
+    function ZE(ss, Cs) {
       switch (ss.RRNodeType) {
-        case Va.Document:
+        case jo.Document:
           return {
-            id: Ms, type: ss.RRNodeType, childNodes: []
+            id: Cs, type: ss.RRNodeType, childNodes: []
           };
-        case Va.DocumentType: {
-          const qs = ss;
+        case jo.DocumentType: {
+          const ts = ss;
           return {
-            id: Ms,
+            id: Cs,
             type: ss.RRNodeType,
-            name: qs.name,
-            publicId: qs.publicId,
-            systemId: qs.systemId
+            name: ts.name,
+            publicId: ts.publicId,
+            systemId: ts.systemId
           }
         }
-        case Va.Element:
+        case jo.Element:
           return {
-            id: Ms, type: ss.RRNodeType, tagName: ss.tagName.toLowerCase(), attributes: {}, childNodes: []
+            id: Cs, type: ss.RRNodeType, tagName: ss.tagName.toLowerCase(), attributes: {}, childNodes: []
           };
-        case Va.Text:
-        case Va.Comment:
+        case jo.Text:
+        case jo.Comment:
           return {
-            id: Ms, type: ss.RRNodeType, textContent: ss.textContent || ""
+            id: Cs, type: ss.RRNodeType, textContent: ss.textContent || ""
           };
-        case Va.CDATA:
+        case jo.CDATA:
           return {
-            id: Ms, type: ss.RRNodeType, textContent: ""
+            id: Cs, type: ss.RRNodeType, textContent: ""
           }
       }
     }
-    const fY = {
+    const QE = {
         Node: ["childNodes", "parentNode", "parentElement", "textContent", "ownerDocument", "firstChild", "lastChild", "nextSibling", "previousSibling"],
         ShadowRoot: ["host", "styleSheets"],
         Element: ["shadowRoot", "querySelector", "querySelectorAll"],
         MutationObserver: []
       },
-      RY = {
+      JE = {
         Node: ["contains", "getRootNode"],
         ShadowRoot: ["getSelection"],
         Element: [],
         MutationObserver: ["constructor"]
       },
-      yY = {},
-      CY = {};
+      IE = {},
+      YE = {};
 
-    function eY(ss) {
-      if (yY[ss]) return yY[ss];
-      const Ms = globalThis[ss],
-        qs = Ms.prototype,
-        Ps = ss in fY ? fY[ss] : void 0,
-        as = Boolean(Ps && Ps.every((ss => {
-          var Ms, Ps;
-          return Boolean(null == (Ps = null == (Ms = Object.getOwnPropertyDescriptor(qs, ss)) ? void 0 : Ms.get) ? void 0 : Ps.toString().includes("[native code]"))
+    function dE(ss) {
+      if (IE[ss]) return IE[ss];
+      const Cs = globalThis[ss],
+        ts = Cs.prototype,
+        ks = ss in QE ? QE[ss] : void 0,
+        os = Boolean(ks && ks.every((ss => {
+          var Cs, ks;
+          return Boolean(null == (ks = null == (Cs = Object.getOwnPropertyDescriptor(ts, ss)) ? void 0 : Cs.get) ? void 0 : ks.toString().includes("[native code]"))
         }))),
-        Ys = ss in RY ? RY[ss] : void 0,
-        bs = Boolean(Ys && Ys.every((ss => {
-          var Ms;
-          return "function" === typeof qs[ss] && (null == (Ms = qs[ss]) ? void 0 : Ms.toString().includes("[native code]"))
+        Es = ss in JE ? JE[ss] : void 0,
+        Ps = Boolean(Es && Es.every((ss => {
+          var Cs;
+          return "function" === typeof ts[ss] && (null == (Cs = ts[ss]) ? void 0 : Cs.toString().includes("[native code]"))
         })));
-      if (as && bs && !globalThis.Zone) return yY[ss] = Ms.prototype, Ms.prototype;
+      if (os && Ps && !globalThis.Zone) return IE[ss] = Cs.prototype, Cs.prototype;
       try {
-        const Ps = document.createElement("iframe");
-        Ps.style.display = "none", document.body.appendChild(Ps);
-        const as = Ps.contentWindow;
-        if (!as) return Ms.prototype;
-        const Ys = as[ss].prototype;
-        if (!Ys) return Ps.remove(), qs;
-        const bs = navigator.userAgent;
-        return bs.includes("Safari") && !bs.includes("Chrome") ? (Ps.classList.add("rr-block"), Ps.setAttribute("__rrwebUntaintedMutationObserver", ""), CY[ss] = () => Ps.remove()) : Ps.remove(), yY[ss] = Ys
+        const ks = document.createElement("iframe");
+        ks.style.display = "none", document.body.appendChild(ks);
+        const os = ks.contentWindow;
+        if (!os) return Cs.prototype;
+        const Es = os[ss].prototype;
+        if (!Es) return ks.remove(), ts;
+        const Ps = navigator.userAgent;
+        return Ps.includes("Safari") && !Ps.includes("Chrome") ? (ks.classList.add("rr-block"), ks.setAttribute("__rrwebUntaintedMutationObserver", ""), YE[ss] = () => ks.remove()) : ks.remove(), IE[ss] = Es
       } catch {
-        return qs
+        return ts
       }
     }
-    const hY = {};
+    const eE = {};
 
-    function NY(ss, Ms, qs) {
-      var Ps, as;
-      const Ys = null == (Ps = hY[ss]) ? void 0 : Ps[qs];
-      if (Ys) return Ys.call(Ms);
-      const bs = eY(ss),
-        gs = null == (as = Object.getOwnPropertyDescriptor(bs, qs)) ? void 0 : as.get;
-      return gs ? ((hY[ss] || (hY[ss] = {}))[qs] = gs, gs.call(Ms)) : Ms[qs]
+    function NE(ss, Cs, ts) {
+      var ks, os;
+      const Es = null == (ks = eE[ss]) ? void 0 : ks[ts];
+      if (Es) return Es.call(Cs);
+      const Ps = dE(ss),
+        Os = null == (os = Object.getOwnPropertyDescriptor(Ps, ts)) ? void 0 : os.get;
+      return Os ? ((eE[ss] || (eE[ss] = {}))[ts] = Os, Os.call(Cs)) : Cs[ts]
     }
-    const uY = {};
+    const mE = {};
 
-    function VY(ss, Ms, qs) {
-      const Ps = `${ss}.${String(qs)}`;
-      if (uY[Ps]) return uY[Ps].bind(Ms);
-      const as = eY(ss)[qs];
-      return "function" !== typeof as ? Ms[qs] : (uY[Ps] = as, as.bind(Ms))
+    function jE(ss, Cs, ts) {
+      const ks = `${ss}.${String(ts)}`;
+      if (mE[ks]) return mE[ks].bind(Cs);
+      const os = dE(ss)[ts];
+      return "function" !== typeof os ? Cs[ts] : (mE[ks] = os, os.bind(Cs))
     }
 
-    function wY() {
-      return [eY("MutationObserver").constructor, CY.MutationObserver ?? (() => {})]
+    function sP() {
+      return [dE("MutationObserver").constructor, YE.MutationObserver ?? (() => {})]
     }
-    let rY = Date.now;
+    let CP = Date.now;
 
-    function jY(ss, Ms, qs) {
+    function tP(ss, Cs, ts) {
       try {
-        if (!(Ms in ss)) return () => {};
-        const Ps = ss[Ms],
-          as = qs(Ps);
-        return "function" === typeof as && (as.prototype = as.prototype || {}, Object.defineProperties(as, {
+        if (!(Cs in ss)) return () => {};
+        const ks = ss[Cs],
+          os = ts(ks);
+        return "function" === typeof os && (os.prototype = os.prototype || {}, Object.defineProperties(os, {
           __rrweb_original__: {
             enumerable: !1,
-            value: Ps
+            value: ks
           }
-        })), ss[Ms] = as, () => {
-          ss[Ms] = Ps
+        })), ss[Cs] = os, () => {
+          ss[Cs] = ks
         }
       } catch {
         return () => {}
       }
     }
-    /[1-9][0-9]{12}/.test(Date.now().toString()) || (rY = () => (new Date).getTime());
-    const mY = {
+    /[1-9][0-9]{12}/.test(Date.now().toString()) || (CP = () => (new Date).getTime());
+    const kP = {
       ownerDocument: function(ss) {
-        return NY("Node", ss, "ownerDocument")
+        return NE("Node", ss, "ownerDocument")
       },
       childNodes: function(ss) {
-        return NY("Node", ss, "childNodes")
+        return NE("Node", ss, "childNodes")
       },
       parentNode: function(ss) {
-        return NY("Node", ss, "parentNode")
+        return NE("Node", ss, "parentNode")
       },
       parentElement: function(ss) {
-        return NY("Node", ss, "parentElement")
+        return NE("Node", ss, "parentElement")
       },
       textContent: function(ss) {
-        return NY("Node", ss, "textContent")
+        return NE("Node", ss, "textContent")
       },
       firstChild: function(ss) {
-        return NY("Node", ss, "firstChild")
+        return NE("Node", ss, "firstChild")
       },
       lastChild: function(ss) {
-        return NY("Node", ss, "lastChild")
+        return NE("Node", ss, "lastChild")
       },
       nextSibling: function(ss) {
-        return NY("Node", ss, "nextSibling")
+        return NE("Node", ss, "nextSibling")
       },
       previousSibling: function(ss) {
-        return NY("Node", ss, "previousSibling")
+        return NE("Node", ss, "previousSibling")
       },
-      contains: function(ss, Ms) {
-        return VY("Node", ss, "contains")(Ms)
+      contains: function(ss, Cs) {
+        return jE("Node", ss, "contains")(Cs)
       },
       getRootNode: function(ss) {
-        return VY("Node", ss, "getRootNode")()
+        return jE("Node", ss, "getRootNode")()
       },
       host: function(ss) {
-        return ss && "host" in ss ? NY("ShadowRoot", ss, "host") : null
+        return ss && "host" in ss ? NE("ShadowRoot", ss, "host") : null
       },
       styleSheets: function(ss) {
         return ss.styleSheets
       },
       shadowRoot: function(ss) {
-        return ss && "shadowRoot" in ss ? NY("Element", ss, "shadowRoot") : null
+        return ss && "shadowRoot" in ss ? NE("Element", ss, "shadowRoot") : null
       },
-      querySelector: function(ss, Ms) {
-        return NY("Element", ss, "querySelector")(Ms)
+      querySelector: function(ss, Cs) {
+        return NE("Element", ss, "querySelector")(Cs)
       },
-      querySelectorAll: function(ss, Ms) {
-        return NY("Element", ss, "querySelectorAll")(Ms)
+      querySelectorAll: function(ss, Cs) {
+        return NE("Element", ss, "querySelectorAll")(Cs)
       },
-      nowTimestamp: rY,
-      mutationObserverCtor: wY,
-      patch: jY
+      nowTimestamp: CP,
+      mutationObserverCtor: sP,
+      patch: tP
     };
 
-    function sb(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
-      const Ps = {
+    function oP(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : document;
+      const ks = {
         capture: !0,
         passive: !0
       };
-      return qs.addEventListener(ss, Ms, Ps), () => qs.removeEventListener(ss, Ms, Ps)
+      return ts.addEventListener(ss, Cs, ks), () => ts.removeEventListener(ss, Cs, ks)
     }
-    const Mb = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.";
-    let qb = {
+    const EP = "Please stop import mirror directly. Instead of that,\r\nnow you can use replayer.getMirror() to access the mirror instance of a replayer,\r\nor you can use record.mirror to access the mirror instance during recording.";
+    let PP = {
       map: {},
-      getId: () => (console.error(Mb), -1),
-      Gbs: () => (console.error(Mb), null),
+      getId: () => (console.error(EP), -1),
+      RPs: () => (console.error(EP), null),
       removeNodeFromMap() {
-        console.error(Mb)
+        console.error(EP)
       },
-      has: () => (console.error(Mb), !1),
+      has: () => (console.error(EP), !1),
       reset() {
-        console.error(Mb)
+        console.error(EP)
       }
     };
 
-    function Pb(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        Ps = null,
-        as = 0;
+    function OP(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        ks = null,
+        os = 0;
       return function() {
-        for (var Ys = arguments.length, bs = new Array(Ys), gs = 0; gs < Ys; gs++) bs[gs] = arguments[gs];
-        const vs = Date.now();
-        as || !1 !== qs.leading || (as = vs);
-        const Fs = Ms - (vs - as),
-          zs = this;
-        Fs <= 0 || Fs > Ms ? (Ps && (clearTimeout(Ps), Ps = null), as = vs, ss.apply(zs, bs)) : Ps || !1 === qs.trailing || (Ps = setTimeout((() => {
-          as = !1 === qs.leading ? 0 : Date.now(), Ps = null, ss.apply(zs, bs)
-        }), Fs))
+        for (var Es = arguments.length, Ps = new Array(Es), Os = 0; Os < Es; Os++) Ps[Os] = arguments[Os];
+        const zs = Date.now();
+        os || !1 !== ts.leading || (os = zs);
+        const hs = Cs - (zs - os),
+          ps = this;
+        hs <= 0 || hs > Cs ? (ks && (clearTimeout(ks), ks = null), os = zs, ss.apply(ps, Ps)) : ks || !1 === ts.trailing || (ks = setTimeout((() => {
+          os = !1 === ts.leading ? 0 : Date.now(), ks = null, ss.apply(ps, Ps)
+        }), hs))
       }
     }
 
-    function ab(ss, Ms, qs, Ps) {
-      let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
-      const Ys = as.Object.getOwnPropertyDescriptor(ss, Ms);
-      return as.Object.defineProperty(ss, Ms, Ps ? qs : {
+    function zP(ss, Cs, ts, ks) {
+      let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : window;
+      const Es = os.Object.getOwnPropertyDescriptor(ss, Cs);
+      return os.Object.defineProperty(ss, Cs, ks ? ts : {
         set(ss) {
           setTimeout((() => {
-            qs.set.call(this, ss)
-          }), 0), Ys && Ys.set && Ys.set.call(this, ss)
+            ts.set.call(this, ss)
+          }), 0), Es && Es.set && Es.set.call(this, ss)
         }
-      }), () => ab(ss, Ms, Ys || {}, !0)
+      }), () => zP(ss, Cs, Es || {}, !0)
     }
 
-    function Yb(ss) {
-      var Ms, qs, Ps, as;
-      const Ys = ss.document;
+    function hP(ss) {
+      var Cs, ts, ks, os;
+      const Es = ss.document;
       return {
-        left: Ys.scrollingElement ? Ys.scrollingElement.scrollLeft : void 0 !== ss.pageXOffset ? ss.pageXOffset : Ys.documentElement.scrollLeft || (null == Ys ? void 0 : Ys.body) && (null == (Ms = mY.parentElement(Ys.body)) ? void 0 : Ms.scrollLeft) || (null == (qs = null == Ys ? void 0 : Ys.body) ? void 0 : qs.scrollLeft) || 0,
-        top: Ys.scrollingElement ? Ys.scrollingElement.scrollTop : void 0 !== ss.pageYOffset ? ss.pageYOffset : (null == Ys ? void 0 : Ys.documentElement.scrollTop) || (null == Ys ? void 0 : Ys.body) && (null == (Ps = mY.parentElement(Ys.body)) ? void 0 : Ps.scrollTop) || (null == (as = null == Ys ? void 0 : Ys.body) ? void 0 : as.scrollTop) || 0
+        left: Es.scrollingElement ? Es.scrollingElement.scrollLeft : void 0 !== ss.pageXOffset ? ss.pageXOffset : Es.documentElement.scrollLeft || (null == Es ? void 0 : Es.body) && (null == (Cs = kP.parentElement(Es.body)) ? void 0 : Cs.scrollLeft) || (null == (ts = null == Es ? void 0 : Es.body) ? void 0 : ts.scrollLeft) || 0,
+        top: Es.scrollingElement ? Es.scrollingElement.scrollTop : void 0 !== ss.pageYOffset ? ss.pageYOffset : (null == Es ? void 0 : Es.documentElement.scrollTop) || (null == Es ? void 0 : Es.body) && (null == (ks = kP.parentElement(Es.body)) ? void 0 : ks.scrollTop) || (null == (os = null == Es ? void 0 : Es.body) ? void 0 : os.scrollTop) || 0
       }
     }
 
-    function bb() {
+    function pP() {
       return window.innerHeight || document.documentElement && document.documentElement.clientHeight || document.body && document.body.clientHeight
     }
 
-    function gb() {
+    function xP() {
       return window.innerWidth || document.documentElement && document.documentElement.clientWidth || document.body && document.body.clientWidth
     }
 
-    function vb(ss) {
+    function DP(ss) {
       if (!ss) return null;
-      return ss.nodeType === ss.ELEMENT_NODE ? ss : mY.parentElement(ss)
+      return ss.nodeType === ss.ELEMENT_NODE ? ss : kP.parentElement(ss)
     }
 
-    function Fb(ss, Ms, qs, Ps) {
+    function qP(ss, Cs, ts, ks) {
       if (!ss) return !1;
-      const as = vb(ss);
-      if (!as) return !1;
+      const os = DP(ss);
+      if (!os) return !1;
       try {
-        if ("string" === typeof Ms) {
-          if (as.classList.contains(Ms)) return !0;
-          if (Ps && null !== as.closest("." + Ms)) return !0
-        } else if (YM(as, Ms, Ps)) return !0
-      } catch (Ys) {}
-      if (qs) {
-        if (as.matches(qs)) return !0;
-        if (Ps && null !== as.closest(qs)) return !0
+        if ("string" === typeof Cs) {
+          if (os.classList.contains(Cs)) return !0;
+          if (ks && null !== os.closest("." + Cs)) return !0
+        } else if (EC(os, Cs, ks)) return !0
+      } catch (Es) {}
+      if (ts) {
+        if (os.matches(ts)) return !0;
+        if (ks && null !== os.closest(ts)) return !0
       }
       return !1
     }
 
-    function zb(ss, Ms) {
-      return -1 !== Ms.getId(ss)
+    function fP(ss, Cs) {
+      return -1 !== Cs.getId(ss)
     }
 
-    function Xb(ss, Ms, qs) {
-      return !("TITLE" !== ss.tagName || !qs.headTitleMutations) || -2 === Ms.getId(ss)
+    function HP(ss, Cs, ts) {
+      return !("TITLE" !== ss.tagName || !ts.headTitleMutations) || -2 === Cs.getId(ss)
     }
 
-    function db(ss, Ms) {
-      if (Us(ss)) return !1;
-      const qs = Ms.getId(ss);
-      if (!Ms.has(qs)) return !0;
-      const Ps = mY.parentNode(ss);
-      return (!Ps || Ps.nodeType !== ss.DOCUMENT_NODE) && (!Ps || db(Ps, Ms))
+    function TP(ss, Cs) {
+      if (Ss(ss)) return !1;
+      const ts = Cs.getId(ss);
+      if (!Cs.has(ts)) return !0;
+      const ks = kP.parentNode(ss);
+      return (!ks || ks.nodeType !== ss.DOCUMENT_NODE) && (!ks || TP(ks, Cs))
     }
 
-    function ob(ss) {
+    function MP(ss) {
       return Boolean(ss.changedTouches)
     }
 
-    function Bb() {
+    function wP() {
       let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
       "NodeList" in ss && !ss.NodeList.prototype.forEach && (ss.NodeList.prototype.forEach = Array.prototype.forEach), "DOMTokenList" in ss && !ss.DOMTokenList.prototype.forEach && (ss.DOMTokenList.prototype.forEach = Array.prototype.forEach)
     }
 
-    function Ob(ss) {
-      const Ms = {},
-        qs = (ss, qs) => {
-          const Ps = {
+    function XP(ss) {
+      const Cs = {},
+        ts = (ss, ts) => {
+          const ks = {
             value: ss,
-            parent: qs,
+            parent: ts,
             children: []
           };
-          return Ms[ss.node.id] = Ps, Ps
+          return Cs[ss.node.id] = ks, ks
         },
-        Ps = [];
-      for (const as of ss) {
+        ks = [];
+      for (const os of ss) {
         const {
           nextId: ss,
-          parentId: Ys
-        } = as;
-        if (ss && ss in Ms) {
-          const Ys = Ms[ss];
-          if (Ys.parent) {
-            const ss = Ys.parent.children.indexOf(Ys);
-            Ys.parent.children.splice(ss, 0, qs(as, Ys.parent))
+          parentId: Es
+        } = os;
+        if (ss && ss in Cs) {
+          const Es = Cs[ss];
+          if (Es.parent) {
+            const ss = Es.parent.children.indexOf(Es);
+            Es.parent.children.splice(ss, 0, ts(os, Es.parent))
           } else {
-            const ss = Ps.indexOf(Ys);
-            Ps.splice(ss, 0, qs(as, null))
+            const ss = ks.indexOf(Es);
+            ks.splice(ss, 0, ts(os, null))
           }
-        } else if (Ys in Ms) {
-          const ss = Ms[Ys];
-          ss.children.push(qs(as, ss))
-        } else Ps.push(qs(as, null))
+        } else if (Es in Cs) {
+          const ss = Cs[Es];
+          ss.children.push(ts(os, ss))
+        } else ks.push(ts(os, null))
       }
-      return Ps
+      return ks
     }
 
-    function Jb(ss, Ms) {
-      Ms(ss.value);
-      for (let qs = ss.children.length - 1; qs >= 0; qs--) Jb(ss.children[qs], Ms)
+    function AP(ss, Cs) {
+      Cs(ss.value);
+      for (let ts = ss.children.length - 1; ts >= 0; ts--) AP(ss.children[ts], Cs)
     }
 
-    function ib(ss, Ms) {
-      return Boolean("IFRAME" === ss.nodeName && Ms.getMeta(ss))
+    function SP(ss, Cs) {
+      return Boolean("IFRAME" === ss.nodeName && Cs.getMeta(ss))
     }
 
-    function Db(ss, Ms) {
-      return Boolean("LINK" === ss.nodeName && ss.nodeType === ss.ELEMENT_NODE && ss.getAttribute && "stylesheet" === ss.getAttribute("rel") && Ms.getMeta(ss))
+    function uP(ss, Cs) {
+      return Boolean("LINK" === ss.nodeName && ss.nodeType === ss.ELEMENT_NODE && ss.getAttribute && "stylesheet" === ss.getAttribute("rel") && Cs.getMeta(ss))
     }
 
-    function tb(ss, Ms) {
-      var qs, Ps;
-      const as = null == (Ps = null == (qs = ss.ownerDocument) ? void 0 : qs.defaultView) ? void 0 : Ps.frameElement;
-      if (!as || as === Ms) return {
+    function nP(ss, Cs) {
+      var ts, ks;
+      const os = null == (ks = null == (ts = ss.ownerDocument) ? void 0 : ts.defaultView) ? void 0 : ks.frameElement;
+      if (!os || os === Cs) return {
         x: 0,
         y: 0,
         relativeScale: 1,
         absoluteScale: 1
       };
-      const Ys = as.getBoundingClientRect(),
-        bs = tb(as, Ms),
-        gs = Ys.height / as.clientHeight;
+      const Es = os.getBoundingClientRect(),
+        Ps = nP(os, Cs),
+        Os = Es.height / os.clientHeight;
       return {
-        x: Ys.x * bs.relativeScale + bs.x,
-        y: Ys.y * bs.relativeScale + bs.y,
-        relativeScale: gs,
-        absoluteScale: bs.absoluteScale * gs
+        x: Es.x * Ps.relativeScale + Ps.x,
+        y: Es.y * Ps.relativeScale + Ps.y,
+        relativeScale: Os,
+        absoluteScale: Ps.absoluteScale * Os
       }
     }
 
-    function Gb(ss) {
-      return !!ss && (ss instanceof qY && "shadowRoot" in ss ? Boolean(ss.shadowRoot) : Boolean(mY.shadowRoot(ss)))
+    function vP(ss) {
+      return !!ss && (ss instanceof PE && "shadowRoot" in ss ? Boolean(ss.shadowRoot) : Boolean(kP.shadowRoot(ss)))
     }
 
-    function Zb(ss, Ms) {
-      const qs = null == ss ? void 0 : ss[Ms[0]];
-      return qs ? 1 === Ms.length ? qs : Zb(qs.cssRules, Ms.slice(1)) : null
+    function lP(ss, Cs) {
+      const ts = null == ss ? void 0 : ss[Cs[0]];
+      return ts ? 1 === Cs.length ? ts : lP(ts.cssRules, Cs.slice(1)) : null
     }
 
-    function Ub(ss) {
-      const Ms = [...ss],
-        qs = Ms.pop();
+    function VP(ss) {
+      const Cs = [...ss],
+        ts = Cs.pop();
       return {
-        positions: Ms,
-        index: qs
+        positions: Cs,
+        index: ts
       }
     }
 
-    function Qb(ss) {
-      const Ms = new Set,
-        qs = [];
-      for (let Ps = ss.length; Ps--;) {
-        const as = ss[Ps];
-        Ms.has(as.id) || (qs.push(as), Ms.add(as.id))
+    function GP(ss) {
+      const Cs = new Set,
+        ts = [];
+      for (let ks = ss.length; ks--;) {
+        const os = ss[ks];
+        Cs.has(os.id) || (ts.push(os), Cs.add(os.id))
       }
-      return qs
+      return ts
     }
-    "undefined" !== typeof window && window.Proxy && window.Reflect && (qb = new Proxy(qb, {
-      get: (ss, Ms, qs) => ("map" === Ms && console.error(Mb), Reflect.get(ss, Ms, qs))
+    "undefined" !== typeof window && window.Proxy && window.Reflect && (PP = new Proxy(PP, {
+      get: (ss, Cs, ts) => ("map" === Cs && console.error(EP), Reflect.get(ss, Cs, ts))
     }));
-    class Wb {
+    class aP {
       constructor() {
-        Ys(this, "id", 1), Ys(this, "styleIDMap", new WeakMap), Ys(this, "idStyleMap", new Map)
+        Es(this, "id", 1), Es(this, "styleIDMap", new WeakMap), Es(this, "idStyleMap", new Map)
       }
       getId(ss) {
         return this.styleIDMap.get(ss) ?? -1
@@ -7150,10 +7150,10 @@ export const modules = {
       has(ss) {
         return this.styleIDMap.has(ss)
       }
-      add(ss, Ms) {
+      add(ss, Cs) {
         if (this.has(ss)) return this.getId(ss);
-        let qs;
-        return qs = void 0 === Ms ? this.id++ : Ms, this.styleIDMap.set(ss, qs), this.idStyleMap.set(qs, ss), qs
+        let ts;
+        return ts = void 0 === Cs ? this.id++ : Cs, this.styleIDMap.set(ss, ts), this.idStyleMap.set(ts, ss), ts
       }
       getStyle(ss) {
         return this.idStyleMap.get(ss) || null
@@ -7166,96 +7166,96 @@ export const modules = {
       }
     }
 
-    function Eb(ss) {
-      var Ms;
-      let qs = null;
-      return "getRootNode" in ss && (null == (Ms = mY.getRootNode(ss)) ? void 0 : Ms.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && mY.host(mY.getRootNode(ss)) && (qs = mY.host(mY.getRootNode(ss))), qs
+    function FP(ss) {
+      var Cs;
+      let ts = null;
+      return "getRootNode" in ss && (null == (Cs = kP.getRootNode(ss)) ? void 0 : Cs.nodeType) === Node.DOCUMENT_FRAGMENT_NODE && kP.host(kP.getRootNode(ss)) && (ts = kP.host(kP.getRootNode(ss))), ts
     }
 
-    function cb(ss) {
-      let Ms, qs = ss;
-      for (; Ms = Eb(qs);) qs = Ms;
-      return qs
+    function BP(ss) {
+      let Cs, ts = ss;
+      for (; Cs = FP(ts);) ts = Cs;
+      return ts
     }
 
-    function Sb(ss) {
-      const Ms = mY.ownerDocument(ss);
-      if (!Ms) return !1;
-      const qs = cb(ss);
-      return mY.contains(Ms, qs)
+    function bP(ss) {
+      const Cs = kP.ownerDocument(ss);
+      if (!Cs) return !1;
+      const ts = BP(ss);
+      return kP.contains(Cs, ts)
     }
 
-    function pb(ss) {
-      const Ms = mY.ownerDocument(ss);
-      return !!Ms && (mY.contains(Ms, ss) || Sb(ss))
+    function cP(ss) {
+      const Cs = kP.ownerDocument(ss);
+      return !!Cs && (kP.contains(Cs, ss) || bP(ss))
     }
     Symbol.toStringTag;
-    var Hb = (ss => (ss[ss.DomContentLoaded = 0] = "DomContentLoaded", ss[ss.Load = 1] = "Load", ss[ss.FullSnapshot = 2] = "FullSnapshot", ss[ss.IncrementalSnapshot = 3] = "IncrementalSnapshot", ss[ss.Meta = 4] = "Meta", ss[ss.Custom = 5] = "Custom", ss[ss.Plugin = 6] = "Plugin", ss[ss.Asset = 7] = "Asset", ss))(Hb || {}),
-      Kb = (ss => (ss[ss.Mutation = 0] = "Mutation", ss[ss.MouseMove = 1] = "MouseMove", ss[ss.MouseInteraction = 2] = "MouseInteraction", ss[ss.Scroll = 3] = "Scroll", ss[ss.ViewportResize = 4] = "ViewportResize", ss[ss.Input = 5] = "Input", ss[ss.TouchMove = 6] = "TouchMove", ss[ss.MediaInteraction = 7] = "MediaInteraction", ss[ss.StyleSheetRule = 8] = "StyleSheetRule", ss[ss.CanvasMutation = 9] = "CanvasMutation", ss[ss.Font = 10] = "Font", ss[ss.Log = 11] = "Log", ss[ss.Drag = 12] = "Drag", ss[ss.StyleDeclaration = 13] = "StyleDeclaration", ss[ss.Selection = 14] = "Selection", ss[ss.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", ss[ss.CustomElement = 16] = "CustomElement", ss))(Kb || {}),
-      nb = (ss => (ss[ss.MouseUp = 0] = "MouseUp", ss[ss.MouseDown = 1] = "MouseDown", ss[ss.Click = 2] = "Click", ss[ss.ContextMenu = 3] = "ContextMenu", ss[ss.DblClick = 4] = "DblClick", ss[ss.Focus = 5] = "Focus", ss[ss.Blur = 6] = "Blur", ss[ss.TouchStart = 7] = "TouchStart", ss[ss.TouchMove_Departed = 8] = "TouchMove_Departed", ss[ss.TouchEnd = 9] = "TouchEnd", ss[ss.TouchCancel = 10] = "TouchCancel", ss))(nb || {}),
-      Ib = (ss => (ss[ss.Mouse = 0] = "Mouse", ss[ss.Pen = 1] = "Pen", ss[ss.Touch = 2] = "Touch", ss))(Ib || {}),
-      kb = (ss => (ss[ss["2D"] = 0] = "2D", ss[ss.WebGL = 1] = "WebGL", ss[ss.WebGL2 = 2] = "WebGL2", ss))(kb || {}),
-      xb = (ss => (ss[ss.Play = 0] = "Play", ss[ss.Pause = 1] = "Pause", ss[ss.Seeked = 2] = "Seeked", ss[ss.VolumeChange = 3] = "VolumeChange", ss[ss.RateChange = 4] = "RateChange", ss))(xb || {}),
-      Lb = (ss => (ss.Start = "start", ss.Pause = "pause", ss.Resume = "resume", ss.Resize = "resize", ss.Finish = "finish", ss.FullsnapshotRebuilded = "fullsnapshot-rebuilded", ss.LoadStylesheetStart = "load-stylesheet-start", ss.LoadStylesheetEnd = "load-stylesheet-end", ss.SkipStart = "skip-start", ss.SkipEnd = "skip-end", ss.MouseInteraction = "mouse-interaction", ss.EventCast = "event-cast", ss.CustomEvent = "custom-event", ss.Flush = "flush", ss.StateChange = "state-change", ss.PlayBack = "play-back", ss.Destroy = "destroy", ss))(Lb || {}),
-      Tb = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(Tb || {});
-    const lb = (ss, Ms) => `${ss}@${Ms}`;
-    class Ab {
+    var KP = (ss => (ss[ss.DomContentLoaded = 0] = "DomContentLoaded", ss[ss.Load = 1] = "Load", ss[ss.FullSnapshot = 2] = "FullSnapshot", ss[ss.IncrementalSnapshot = 3] = "IncrementalSnapshot", ss[ss.Meta = 4] = "Meta", ss[ss.Custom = 5] = "Custom", ss[ss.Plugin = 6] = "Plugin", ss[ss.Asset = 7] = "Asset", ss))(KP || {}),
+      RP = (ss => (ss[ss.Mutation = 0] = "Mutation", ss[ss.MouseMove = 1] = "MouseMove", ss[ss.MouseInteraction = 2] = "MouseInteraction", ss[ss.Scroll = 3] = "Scroll", ss[ss.ViewportResize = 4] = "ViewportResize", ss[ss.Input = 5] = "Input", ss[ss.TouchMove = 6] = "TouchMove", ss[ss.MediaInteraction = 7] = "MediaInteraction", ss[ss.StyleSheetRule = 8] = "StyleSheetRule", ss[ss.CanvasMutation = 9] = "CanvasMutation", ss[ss.Font = 10] = "Font", ss[ss.Log = 11] = "Log", ss[ss.Drag = 12] = "Drag", ss[ss.StyleDeclaration = 13] = "StyleDeclaration", ss[ss.Selection = 14] = "Selection", ss[ss.AdoptedStyleSheet = 15] = "AdoptedStyleSheet", ss[ss.CustomElement = 16] = "CustomElement", ss))(RP || {}),
+      LP = (ss => (ss[ss.MouseUp = 0] = "MouseUp", ss[ss.MouseDown = 1] = "MouseDown", ss[ss.Click = 2] = "Click", ss[ss.ContextMenu = 3] = "ContextMenu", ss[ss.DblClick = 4] = "DblClick", ss[ss.Focus = 5] = "Focus", ss[ss.Blur = 6] = "Blur", ss[ss.TouchStart = 7] = "TouchStart", ss[ss.TouchMove_Departed = 8] = "TouchMove_Departed", ss[ss.TouchEnd = 9] = "TouchEnd", ss[ss.TouchCancel = 10] = "TouchCancel", ss))(LP || {}),
+      gP = (ss => (ss[ss.Mouse = 0] = "Mouse", ss[ss.Pen = 1] = "Pen", ss[ss.Touch = 2] = "Touch", ss))(gP || {}),
+      UP = (ss => (ss[ss["2D"] = 0] = "2D", ss[ss.WebGL = 1] = "WebGL", ss[ss.WebGL2 = 2] = "WebGL2", ss))(UP || {}),
+      yP = (ss => (ss[ss.Play = 0] = "Play", ss[ss.Pause = 1] = "Pause", ss[ss.Seeked = 2] = "Seeked", ss[ss.VolumeChange = 3] = "VolumeChange", ss[ss.RateChange = 4] = "RateChange", ss))(yP || {}),
+      WP = (ss => (ss.Start = "start", ss.Pause = "pause", ss.Resume = "resume", ss.Resize = "resize", ss.Finish = "finish", ss.FullsnapshotRebuilded = "fullsnapshot-rebuilded", ss.LoadStylesheetStart = "load-stylesheet-start", ss.LoadStylesheetEnd = "load-stylesheet-end", ss.SkipStart = "skip-start", ss.SkipEnd = "skip-end", ss.MouseInteraction = "mouse-interaction", ss.EventCast = "event-cast", ss.CustomEvent = "custom-event", ss.Flush = "flush", ss.StateChange = "state-change", ss.PlayBack = "play-back", ss.Destroy = "destroy", ss))(WP || {}),
+      iP = (ss => (ss[ss.Document = 0] = "Document", ss[ss.DocumentType = 1] = "DocumentType", ss[ss.Element = 2] = "Element", ss[ss.Text = 3] = "Text", ss[ss.CDATA = 4] = "CDATA", ss[ss.Comment = 5] = "Comment", ss))(iP || {});
+    const rP = (ss, Cs) => `${ss}@${Cs}`;
+    class ZP {
       constructor() {
-        Ys(this, "frozen", !1), Ys(this, "locked", !1), Ys(this, "texts", []), Ys(this, "attributes", []), Ys(this, "attributeMap", new WeakMap), Ys(this, "removes", []), Ys(this, "mapRemoves", []), Ys(this, "movedMap", {}), Ys(this, "addedSet", new Set), Ys(this, "movedSet", new Set), Ys(this, "droppedSet", new Set), Ys(this, "removesSubTreeCache", new Set), Ys(this, "mutationCb"), Ys(this, "blockClass"), Ys(this, "blockSelector"), Ys(this, "maskTextClass"), Ys(this, "maskTextSelector"), Ys(this, "inlineStylesheet"), Ys(this, "maskInputOptions"), Ys(this, "maskTextFn"), Ys(this, "maskInputFn"), Ys(this, "keepIframeSrcFn"), Ys(this, "recordCanvas"), Ys(this, "inlineImages"), Ys(this, "slimDOMOptions"), Ys(this, "dataURLOptions"), Ys(this, "doc"), Ys(this, "mirror"), Ys(this, "iframeManager"), Ys(this, "stylesheetManager"), Ys(this, "shadowDomManager"), Ys(this, "canvasManager"), Ys(this, "processedNodeManager"), Ys(this, "unattachedDoc"), Ys(this, "processMutations", (ss => {
+        Es(this, "frozen", !1), Es(this, "locked", !1), Es(this, "texts", []), Es(this, "attributes", []), Es(this, "attributeMap", new WeakMap), Es(this, "removes", []), Es(this, "mapRemoves", []), Es(this, "movedMap", {}), Es(this, "addedSet", new Set), Es(this, "movedSet", new Set), Es(this, "droppedSet", new Set), Es(this, "removesSubTreeCache", new Set), Es(this, "mutationCb"), Es(this, "blockClass"), Es(this, "blockSelector"), Es(this, "maskTextClass"), Es(this, "maskTextSelector"), Es(this, "inlineStylesheet"), Es(this, "maskInputOptions"), Es(this, "maskTextFn"), Es(this, "maskInputFn"), Es(this, "keepIframeSrcFn"), Es(this, "recordCanvas"), Es(this, "inlineImages"), Es(this, "slimDOMOptions"), Es(this, "dataURLOptions"), Es(this, "doc"), Es(this, "mirror"), Es(this, "iframeManager"), Es(this, "stylesheetManager"), Es(this, "shadowDomManager"), Es(this, "canvasManager"), Es(this, "processedNodeManager"), Es(this, "unattachedDoc"), Es(this, "processMutations", (ss => {
           ss.forEach(this.processMutation), this.emit()
-        })), Ys(this, "emit", (() => {
+        })), Es(this, "emit", (() => {
           if (this.frozen || this.locked) return;
           const ss = [],
-            Ms = new Set;
+            Cs = new Set;
           for (; this.mapRemoves.length;) this.mirror.removeNodeFromMap(this.mapRemoves.shift());
-          for (const Xs of this.movedSet) {
-            const ss = mY.parentNode(Xs);
-            this.removesSubTreeCache.has(ss) && !this.movedSet.has(ss) || this.addedSet.add(Xs)
+          for (const xs of this.movedSet) {
+            const ss = kP.parentNode(xs);
+            this.removesSubTreeCache.has(ss) && !this.movedSet.has(ss) || this.addedSet.add(xs)
           }
-          let qs = null,
-            Ps = null,
-            as = -1,
-            Ys = null,
-            bs = !1;
-          const gs = new Set,
-            vs = this.addedSet.values();
-          let Fs = vs.next();
+          let ts = null,
+            ks = null,
+            os = -1,
+            Es = null,
+            Ps = !1;
+          const Os = new Set,
+            zs = this.addedSet.values();
+          let hs = zs.next();
           for (; this.addedSet.size;) {
-            if (null !== qs && this.addedSet.has(mY.previousSibling(qs))) Ys = qs, qs = mY.previousSibling(qs);
+            if (null !== ts && this.addedSet.has(kP.previousSibling(ts))) Es = ts, ts = kP.previousSibling(ts);
             else {
-              for (this.addedSet.has(Fs.value) || (Fs = vs.next()), qs = Fs.value; Ps = mY.parentNode(qs), this.addedSet.has(Ps);) qs = Ps;
-              if (gs.has(Ps)) Ps = null;
-              else if (Ps) {
-                if (pb(Ps) ? (bs = Rb(this.droppedSet, Ps) || this.removesSubTreeCache.has(Ps), bs && Rb(this.movedSet, qs) && (bs = !1)) : bs = !0, this.addedSet.has(mY.lastChild(Ps))) qs = mY.lastChild(Ps), Ys = null;
+              for (this.addedSet.has(hs.value) || (hs = zs.next()), ts = hs.value; ks = kP.parentNode(ts), this.addedSet.has(ks);) ts = ks;
+              if (Os.has(ks)) ks = null;
+              else if (ks) {
+                if (cP(ks) ? (Ps = JP(this.droppedSet, ks) || this.removesSubTreeCache.has(ks), Ps && JP(this.movedSet, ts) && (Ps = !1)) : Ps = !0, this.addedSet.has(kP.lastChild(ks))) ts = kP.lastChild(ks), Es = null;
                 else
-                  for (; Ys = mY.nextSibling(qs), this.addedSet.has(Ys);) qs = Ys;
-                if (as = Us(Ps) ? this.mirror.getId(Eb(qs)) : this.mirror.getId(Ps), -1 === as && Ps.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
-                  const ss = mY.host(Ps);
-                  as = this.mirror.getId(ss)
+                  for (; Es = kP.nextSibling(ts), this.addedSet.has(Es);) ts = Es;
+                if (os = Ss(ks) ? this.mirror.getId(FP(ts)) : this.mirror.getId(ks), -1 === os && ks.nodeType === Node.DOCUMENT_FRAGMENT_NODE) {
+                  const ss = kP.host(ks);
+                  os = this.mirror.getId(ss)
                 }
               }
             }
-            if (this.addedSet.delete(qs), !Ps || -1 === as) {
-              gs.add(qs);
+            if (this.addedSet.delete(ts), !ks || -1 === os) {
+              Os.add(ts);
               continue
             }
-            if (bs) {
-              this.droppedSet.add(qs);
+            if (Ps) {
+              this.droppedSet.add(ts);
               continue
             }
-            let zs = !1;
-            if (qs.nodeType === Node.TEXT_NODE) {
-              const ss = Ps.tagName;
+            let ps = !1;
+            if (ts.nodeType === Node.TEXT_NODE) {
+              const ss = ks.tagName;
               if ("TEXTAREA" === ss) continue;
-              "STYLE" === ss && Ms.has(as) && (zs = !0)
+              "STYLE" === ss && Cs.has(os) && (ps = !0)
             }
-            let Xs = Ys ? this.mirror.getId(Ys) : null;
-            for (; - 2 === Xs;) Ys = Ys && mY.nextSibling(Ys), Xs = Ys && this.mirror.getId(Ys);
-            if (-1 === Xs) {
-              console.warn("Couldn't record new node. Couldn't find mirror id for nextSibling:", Ys), qs = null;
+            let xs = Es ? this.mirror.getId(Es) : null;
+            for (; - 2 === xs;) Es = Es && kP.nextSibling(Es), xs = Es && this.mirror.getId(Es);
+            if (-1 === xs) {
+              console.warn("Couldn't record new node. Couldn't find mirror id for nextSibling:", Es), ts = null;
               continue
             }
-            const ds = zM(qs, {
+            const Ds = pC(ts, {
               doc: this.doc,
               mirror: this.mirror,
               blockClass: this.blockClass,
@@ -7273,157 +7273,157 @@ export const modules = {
               recordCanvas: this.recordCanvas,
               inlineImages: this.inlineImages,
               onSerialize: ss => {
-                ib(ss, this.mirror) && this.iframeManager.addIframe(ss), Db(ss, this.mirror) && this.stylesheetManager.trackLinkElement(ss), Gb(qs) && this.shadowDomManager.addShadowRoot(mY.shadowRoot(qs), this.doc)
+                SP(ss, this.mirror) && this.iframeManager.addIframe(ss), uP(ss, this.mirror) && this.stylesheetManager.trackLinkElement(ss), vP(ts) && this.shadowDomManager.addShadowRoot(kP.shadowRoot(ts), this.doc)
               },
-              onIframeLoad: (ss, Ms) => {
-                this.iframeManager.attachIframe(ss, Ms), this.shadowDomManager.observeAttachShadow(ss)
+              onIframeLoad: (ss, Cs) => {
+                this.iframeManager.attachIframe(ss, Cs), this.shadowDomManager.observeAttachShadow(ss)
               },
-              onStylesheetLoad: (ss, Ms) => {
-                this.stylesheetManager.attachLinkElement(ss, Ms)
+              onStylesheetLoad: (ss, Cs) => {
+                this.stylesheetManager.attachLinkElement(ss, Cs)
               },
-              cssCaptured: zs
+              cssCaptured: ps
             });
-            ds && (ss.push({
-              parentId: as,
-              nextId: Xs,
-              node: ds
-            }), Ms.add(ds.id))
+            Ds && (ss.push({
+              parentId: os,
+              nextId: xs,
+              node: Ds
+            }), Cs.add(Ds.id))
           }
-          const zs = {
+          const ps = {
             texts: this.texts.map((ss => {
-              const Ms = ss.node,
-                qs = mY.parentNode(Ms);
-              return qs && "TEXTAREA" === qs.tagName && this.genTextAreaValueMutation(qs), {
-                id: this.mirror.getId(Ms),
+              const Cs = ss.node,
+                ts = kP.parentNode(Cs);
+              return ts && "TEXTAREA" === ts.tagName && this.genTextAreaValueMutation(ts), {
+                id: this.mirror.getId(Cs),
                 value: ss.value
               }
-            })).filter((ss => !Ms.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
+            })).filter((ss => !Cs.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
             attributes: this.attributes.map((ss => {
               const {
-                attributes: Ms
+                attributes: Cs
               } = ss;
-              if ("string" === typeof Ms.style) {
-                const qs = JSON.stringify(ss.styleDiff),
-                  Ps = JSON.stringify(ss._unchangedStyles);
-                qs.length < Ms.style.length && (qs + Ps).split("var(").length === Ms.style.split("var(").length && (Ms.style = ss.styleDiff)
+              if ("string" === typeof Cs.style) {
+                const ts = JSON.stringify(ss.styleDiff),
+                  ks = JSON.stringify(ss._unchangedStyles);
+                ts.length < Cs.style.length && (ts + ks).split("var(").length === Cs.style.split("var(").length && (Cs.style = ss.styleDiff)
               }
               return {
                 id: this.mirror.getId(ss.node),
-                attributes: Ms
+                attributes: Cs
               }
-            })).filter((ss => !Ms.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
+            })).filter((ss => !Cs.has(ss.id))).filter((ss => this.mirror.has(ss.id))),
             removes: this.removes,
             adds: ss
           };
-          (zs.texts.length || zs.attributes.length || zs.removes.length || zs.adds.length) && (this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, this.mutationCb(zs))
-        })), Ys(this, "genTextAreaValueMutation", (ss => {
-          let Ms = this.attributeMap.get(ss);
-          Ms || (Ms = {
+          (ps.texts.length || ps.attributes.length || ps.removes.length || ps.adds.length) && (this.texts = [], this.attributes = [], this.attributeMap = new WeakMap, this.removes = [], this.addedSet = new Set, this.movedSet = new Set, this.droppedSet = new Set, this.removesSubTreeCache = new Set, this.movedMap = {}, this.mutationCb(ps))
+        })), Es(this, "genTextAreaValueMutation", (ss => {
+          let Cs = this.attributeMap.get(ss);
+          Cs || (Cs = {
             node: ss,
             attributes: {},
             styleDiff: {},
             _unchangedStyles: {}
-          }, this.attributes.push(Ms), this.attributeMap.set(ss, Ms));
-          const qs = Array.from(mY.childNodes(ss), (ss => mY.textContent(ss) || "")).join("");
-          Ms.attributes.value = ps({
+          }, this.attributes.push(Cs), this.attributeMap.set(ss, Cs));
+          const ts = Array.from(kP.childNodes(ss), (ss => kP.textContent(ss) || "")).join("");
+          Cs.attributes.value = Gs({
             element: ss,
             maskInputOptions: this.maskInputOptions,
             tagName: ss.tagName,
-            type: ns(ss),
-            value: qs,
+            type: Bs(ss),
+            value: ts,
             maskInputFn: this.maskInputFn
           })
-        })), Ys(this, "processMutation", (ss => {
-          if (!Xb(ss.target, this.mirror, this.slimDOMOptions)) switch (ss.type) {
+        })), Es(this, "processMutation", (ss => {
+          if (!HP(ss.target, this.mirror, this.slimDOMOptions)) switch (ss.type) {
             case "characterData": {
-              const Ms = mY.textContent(ss.target);
-              Fb(ss.target, this.blockClass, this.blockSelector, !1) || Ms === ss.oldValue || this.texts.push({
-                value: bM(ss.target, this.maskTextClass, this.maskTextSelector, !0) && Ms ? this.maskTextFn ? this.maskTextFn(Ms, vb(ss.target)) : Ms.replace(/[\S]/g, "*") : Ms,
+              const Cs = kP.textContent(ss.target);
+              qP(ss.target, this.blockClass, this.blockSelector, !1) || Cs === ss.oldValue || this.texts.push({
+                value: PC(ss.target, this.maskTextClass, this.maskTextSelector, !0) && Cs ? this.maskTextFn ? this.maskTextFn(Cs, DP(ss.target)) : Cs.replace(/[\S]/g, "*") : Cs,
                 node: ss.target
               });
               break
             }
             case "attributes": {
-              const qs = ss.target,
-                Ps = Hs(qs.tagName);
-              let as = ss.attributeName,
-                Ys = ss.target.getAttribute(as);
-              if ("value" === as) {
-                const ss = ns(qs);
-                Ys = ps({
-                  element: qs,
+              const ts = ss.target,
+                ks = as(ts.tagName);
+              let os = ss.attributeName,
+                Es = ss.target.getAttribute(os);
+              if ("value" === os) {
+                const ss = Bs(ts);
+                Es = Gs({
+                  element: ts,
                   maskInputOptions: this.maskInputOptions,
-                  tagName: qs.tagName,
+                  tagName: ts.tagName,
                   type: ss,
-                  value: Ys,
+                  value: Es,
                   maskInputFn: this.maskInputFn
                 })
               }
-              if (Fb(ss.target, this.blockClass, this.blockSelector, !1) || Ys === ss.oldValue) return;
-              let bs = this.attributeMap.get(ss.target);
-              if ("iframe" === Ps && "src" === as && !this.keepIframeSrcFn(Ys)) {
-                if (qs.contentDocument) return;
-                as = "rr_src"
+              if (qP(ss.target, this.blockClass, this.blockSelector, !1) || Es === ss.oldValue) return;
+              let Ps = this.attributeMap.get(ss.target);
+              if ("iframe" === ks && "src" === os && !this.keepIframeSrcFn(Es)) {
+                if (ts.contentDocument) return;
+                os = "rr_src"
               }
-              if (bs || (bs = {
+              if (Ps || (Ps = {
                   node: ss.target,
                   attributes: {},
                   styleDiff: {},
                   _unchangedStyles: {}
-                }, this.attributes.push(bs), this.attributeMap.set(ss.target, bs)), "type" === as && "input" === Ps && "password" === (ss.oldValue || "").toLowerCase() && qs.setAttribute("data-rr-is-password", "true"), !aM(Ps, as))
-                if (bs.attributes[as] = PM(this.doc, Ps, Hs(as), Ys), "style" === as) {
+                }, this.attributes.push(Ps), this.attributeMap.set(ss.target, Ps)), "type" === os && "input" === ks && "password" === (ss.oldValue || "").toLowerCase() && ts.setAttribute("data-rr-is-password", "true"), !oC(ks, os))
+                if (Ps.attributes[os] = kC(this.doc, ks, as(os), Es), "style" === os) {
                   if (!this.unattachedDoc) try {
                     this.unattachedDoc = document.implementation.createHTMLDocument()
-                  } catch (Ms) {
+                  } catch (Cs) {
                     this.unattachedDoc = this.doc
                   }
-                  const Ps = this.unattachedDoc.createElement("span");
-                  ss.oldValue && Ps.setAttribute("style", ss.oldValue);
-                  for (const ss of Array.from(qs.style)) {
-                    const Ms = qs.style.getPropertyValue(ss),
-                      as = qs.style.getPropertyPriority(ss);
-                    Ms !== Ps.style.getPropertyValue(ss) || as !== Ps.style.getPropertyPriority(ss) ? bs.styleDiff[ss] = "" === as ? Ms : [Ms, as] : bs._unchangedStyles[ss] = [Ms, as]
+                  const ks = this.unattachedDoc.createElement("span");
+                  ss.oldValue && ks.setAttribute("style", ss.oldValue);
+                  for (const ss of Array.from(ts.style)) {
+                    const Cs = ts.style.getPropertyValue(ss),
+                      os = ts.style.getPropertyPriority(ss);
+                    Cs !== ks.style.getPropertyValue(ss) || os !== ks.style.getPropertyPriority(ss) ? Ps.styleDiff[ss] = "" === os ? Cs : [Cs, os] : Ps._unchangedStyles[ss] = [Cs, os]
                   }
-                  for (const ss of Array.from(Ps.style)) "" === qs.style.getPropertyValue(ss) && (bs.styleDiff[ss] = !1)
-                } else "open" === as && "DIALOG" === qs.tagName && (qs.matches("dialog:modal") ? bs.attributes.rr_open_mode = "modal" : bs.attributes.rr_open_mode = "non-modal");
+                  for (const ss of Array.from(ks.style)) "" === ts.style.getPropertyValue(ss) && (Ps.styleDiff[ss] = !1)
+                } else "open" === os && "DIALOG" === ts.tagName && (ts.matches("dialog:modal") ? Ps.attributes.rr_open_mode = "modal" : Ps.attributes.rr_open_mode = "non-modal");
               break
             }
             case "childList":
-              if (Fb(ss.target, this.blockClass, this.blockSelector, !0)) return;
+              if (qP(ss.target, this.blockClass, this.blockSelector, !0)) return;
               if ("TEXTAREA" === ss.target.tagName) return void this.genTextAreaValueMutation(ss.target);
-              ss.addedNodes.forEach((Ms => this.genAdds(Ms, ss.target))), ss.removedNodes.forEach((Ms => {
-                const qs = this.mirror.getId(Ms),
-                  Ps = Us(ss.target) ? this.mirror.getId(mY.host(ss.target)) : this.mirror.getId(ss.target);
-                Fb(ss.target, this.blockClass, this.blockSelector, !1) || Xb(Ms, this.mirror, this.slimDOMOptions) || !zb(Ms, this.mirror) || (this.addedSet.has(Ms) ? (fb(this.addedSet, Ms), this.droppedSet.add(Ms)) : this.addedSet.has(ss.target) && -1 === qs || db(ss.target, this.mirror) || (this.movedSet.has(Ms) && this.movedMap[lb(qs, Ps)] ? fb(this.movedSet, Ms) : (this.removes.push({
-                  parentId: Ps,
-                  id: qs,
-                  isShadow: !(!Us(ss.target) || !Qs(ss.target)) || void 0
-                }), function(ss, Ms) {
-                  const qs = [ss];
-                  for (; qs.length;) {
-                    const ss = qs.pop();
-                    Ms.has(ss) || (Ms.add(ss), mY.childNodes(ss).forEach((ss => qs.push(ss))))
+              ss.addedNodes.forEach((Cs => this.genAdds(Cs, ss.target))), ss.removedNodes.forEach((Cs => {
+                const ts = this.mirror.getId(Cs),
+                  ks = Ss(ss.target) ? this.mirror.getId(kP.host(ss.target)) : this.mirror.getId(ss.target);
+                qP(ss.target, this.blockClass, this.blockSelector, !1) || HP(Cs, this.mirror, this.slimDOMOptions) || !fP(Cs, this.mirror) || (this.addedSet.has(Cs) ? (QP(this.addedSet, Cs), this.droppedSet.add(Cs)) : this.addedSet.has(ss.target) && -1 === ts || TP(ss.target, this.mirror) || (this.movedSet.has(Cs) && this.movedMap[rP(ts, ks)] ? QP(this.movedSet, Cs) : (this.removes.push({
+                  parentId: ks,
+                  id: ts,
+                  isShadow: !(!Ss(ss.target) || !us(ss.target)) || void 0
+                }), function(ss, Cs) {
+                  const ts = [ss];
+                  for (; ts.length;) {
+                    const ss = ts.pop();
+                    Cs.has(ss) || (Cs.add(ss), kP.childNodes(ss).forEach((ss => ts.push(ss))))
                   }
-                }(Ms, this.removesSubTreeCache))), this.mapRemoves.push(Ms))
+                }(Cs, this.removesSubTreeCache))), this.mapRemoves.push(Cs))
               }))
           }
-        })), Ys(this, "genAdds", ((ss, Ms) => {
+        })), Es(this, "genAdds", ((ss, Cs) => {
           if (!this.processedNodeManager.inOtherBuffer(ss, this) && !this.addedSet.has(ss) && !this.movedSet.has(ss)) {
             if (this.mirror.hasNode(ss)) {
-              if (Xb(ss, this.mirror, this.slimDOMOptions)) return;
+              if (HP(ss, this.mirror, this.slimDOMOptions)) return;
               this.movedSet.add(ss);
-              let qs = null;
-              Ms && this.mirror.hasNode(Ms) && (qs = this.mirror.getId(Ms)), qs && -1 !== qs && (this.movedMap[lb(this.mirror.getId(ss), qs)] = !0)
+              let ts = null;
+              Cs && this.mirror.hasNode(Cs) && (ts = this.mirror.getId(Cs)), ts && -1 !== ts && (this.movedMap[rP(this.mirror.getId(ss), ts)] = !0)
             } else this.addedSet.add(ss), this.droppedSet.delete(ss);
-            Fb(ss, this.blockClass, this.blockSelector, !1) || (mY.childNodes(ss).forEach((ss => this.genAdds(ss))), Gb(ss) && mY.childNodes(mY.shadowRoot(ss)).forEach((Ms => {
-              this.processedNodeManager.add(Ms, this), this.genAdds(Ms, ss)
+            qP(ss, this.blockClass, this.blockSelector, !1) || (kP.childNodes(ss).forEach((ss => this.genAdds(ss))), vP(ss) && kP.childNodes(kP.shadowRoot(ss)).forEach((Cs => {
+              this.processedNodeManager.add(Cs, this), this.genAdds(Cs, ss)
             })))
           }
         }))
       }
       init(ss) {
-        ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "keepIframeSrcFn", "recordCanvas", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((Ms => {
-          this[Ms] = ss[Ms]
+        ["mutationCb", "blockClass", "blockSelector", "maskTextClass", "maskTextSelector", "inlineStylesheet", "maskInputOptions", "maskTextFn", "maskInputFn", "keepIframeSrcFn", "recordCanvas", "inlineImages", "slimDOMOptions", "dataURLOptions", "doc", "mirror", "iframeManager", "stylesheetManager", "shadowDomManager", "canvasManager", "processedNodeManager"].forEach((Cs => {
+          this[Cs] = ss[Cs]
         }))
       }
       freeze() {
@@ -7446,764 +7446,764 @@ export const modules = {
       }
     }
 
-    function fb(ss, Ms) {
-      ss.delete(Ms), mY.childNodes(Ms).forEach((Ms => fb(ss, Ms)))
+    function QP(ss, Cs) {
+      ss.delete(Cs), kP.childNodes(Cs).forEach((Cs => QP(ss, Cs)))
     }
 
-    function Rb(ss, Ms) {
-      return 0 !== ss.size && yb(ss, Ms)
+    function JP(ss, Cs) {
+      return 0 !== ss.size && IP(ss, Cs)
     }
 
-    function yb(ss, Ms) {
-      if (ss.has(Ms)) return !0;
-      const qs = mY.parentNode(Ms);
-      return !!qs && yb(ss, qs)
+    function IP(ss, Cs) {
+      if (ss.has(Cs)) return !0;
+      const ts = kP.parentNode(Cs);
+      return !!ts && IP(ss, ts)
     }
-    let Cb;
-    const eb = ss => {
-        if (!Cb) return ss;
+    let YP;
+    const dP = ss => {
+        if (!YP) return ss;
         return function() {
           try {
             return ss(...arguments)
-          } catch (Ms) {
-            if (Cb && !0 === Cb(Ms)) return;
-            throw Ms
+          } catch (Cs) {
+            if (YP && !0 === YP(Cs)) return;
+            throw Cs
           }
         }
       },
-      hb = [];
+      eP = [];
 
-    function Nb(ss) {
+    function NP(ss) {
       try {
         if ("composedPath" in ss) {
-          const Ms = ss.composedPath();
-          if (Ms.length) return Ms[0]
+          const Cs = ss.composedPath();
+          if (Cs.length) return Cs[0]
         } else if ("path" in ss && ss.path.length) return ss.path[0]
       } catch {}
       return ss && ss.target
     }
 
-    function ub(ss, Ms) {
-      const qs = new Ab;
-      hb.push(qs), qs.init(ss);
-      const [Ps, as] = wY(), Ys = new Ps(eb(qs.processMutations.bind(qs)));
-      return Ys.observe(Ms, {
+    function mP(ss, Cs) {
+      const ts = new ZP;
+      eP.push(ts), ts.init(ss);
+      const [ks, os] = sP(), Es = new ks(dP(ts.processMutations.bind(ts)));
+      return Es.observe(Cs, {
         attributes: !0,
         attributeOldValue: !0,
         characterData: !0,
         characterDataOldValue: !0,
         childList: !0,
         subtree: !0
-      }), [Ys, as]
+      }), [Es, os]
     }
 
-    function Vb(ss) {
+    function jP(ss) {
       let {
-        mouseInteractionCb: Ms,
-        doc: qs,
-        mirror: Ps,
-        blockClass: as,
-        blockSelector: Ys,
-        sampling: bs
+        mouseInteractionCb: Cs,
+        doc: ts,
+        mirror: ks,
+        blockClass: os,
+        blockSelector: Es,
+        sampling: Ps
       } = ss;
-      if (!1 === bs.mouseInteraction) return () => {};
-      const gs = !0 === bs.mouseInteraction || void 0 === bs.mouseInteraction ? {} : bs.mouseInteraction,
-        vs = [];
-      let Fs = null;
-      return Object.keys(nb).filter((ss => Number.isNaN(Number(ss)) && !ss.endsWith("_Departed") && !1 !== gs[ss])).forEach((ss => {
-        let bs = Hs(ss);
-        const gs = (ss => qs => {
-          const bs = Nb(qs);
-          if (Fb(bs, as, Ys, !0)) return;
-          let gs = null,
-            vs = ss;
-          if ("pointerType" in qs) {
-            switch (qs.pointerType) {
+      if (!1 === Ps.mouseInteraction) return () => {};
+      const Os = !0 === Ps.mouseInteraction || void 0 === Ps.mouseInteraction ? {} : Ps.mouseInteraction,
+        zs = [];
+      let hs = null;
+      return Object.keys(LP).filter((ss => Number.isNaN(Number(ss)) && !ss.endsWith("_Departed") && !1 !== Os[ss])).forEach((ss => {
+        let Ps = as(ss);
+        const Os = (ss => ts => {
+          const Ps = NP(ts);
+          if (qP(Ps, os, Es, !0)) return;
+          let Os = null,
+            zs = ss;
+          if ("pointerType" in ts) {
+            switch (ts.pointerType) {
               case "mouse":
-                gs = Ib.Mouse;
+                Os = gP.Mouse;
                 break;
               case "touch":
-                gs = Ib.Touch;
+                Os = gP.Touch;
                 break;
               case "pen":
-                gs = Ib.Pen
+                Os = gP.Pen
             }
-            gs === Ib.Touch ? nb[ss] === nb.MouseDown ? vs = "TouchStart" : nb[ss] === nb.MouseUp && (vs = "TouchEnd") : Ib.Pen
-          } else ob(qs) && (gs = Ib.Touch);
-          null !== gs ? (Fs = gs, (vs.startsWith("Touch") && gs === Ib.Touch || vs.startsWith("Mouse") && gs === Ib.Mouse) && (gs = null)) : nb[ss] === nb.Click && (gs = Fs, Fs = null);
-          const zs = ob(qs) ? qs.changedTouches[0] : qs;
-          if (!zs) return;
-          const Xs = Ps.getId(bs),
+            Os === gP.Touch ? LP[ss] === LP.MouseDown ? zs = "TouchStart" : LP[ss] === LP.MouseUp && (zs = "TouchEnd") : gP.Pen
+          } else MP(ts) && (Os = gP.Touch);
+          null !== Os ? (hs = Os, (zs.startsWith("Touch") && Os === gP.Touch || zs.startsWith("Mouse") && Os === gP.Mouse) && (Os = null)) : LP[ss] === LP.Click && (Os = hs, hs = null);
+          const ps = MP(ts) ? ts.changedTouches[0] : ts;
+          if (!ps) return;
+          const xs = ks.getId(Ps),
             {
-              clientX: ds,
-              clientY: os
-            } = zs;
-          eb(Ms)({
-            type: nb[vs],
-            id: Xs,
-            x: ds,
-            y: os,
-            ...null !== gs && {
-              pointerType: gs
+              clientX: Ds,
+              clientY: qs
+            } = ps;
+          dP(Cs)({
+            type: LP[zs],
+            id: xs,
+            x: Ds,
+            y: qs,
+            ...null !== Os && {
+              pointerType: Os
             }
           })
         })(ss);
-        if (window.PointerEvent) switch (nb[ss]) {
-          case nb.MouseDown:
-          case nb.MouseUp:
-            bs = bs.replace("mouse", "pointer");
+        if (window.PointerEvent) switch (LP[ss]) {
+          case LP.MouseDown:
+          case LP.MouseUp:
+            Ps = Ps.replace("mouse", "pointer");
             break;
-          case nb.TouchStart:
-          case nb.TouchEnd:
+          case LP.TouchStart:
+          case LP.TouchEnd:
             return
         }
-        vs.push(sb(bs, gs, qs))
-      })), eb((() => {
-        vs.forEach((ss => ss()))
+        zs.push(oP(Ps, Os, ts))
+      })), dP((() => {
+        zs.forEach((ss => ss()))
       }))
     }
 
-    function wb(ss) {
+    function sO(ss) {
       let {
-        scrollCb: Ms,
-        doc: qs,
-        mirror: Ps,
-        blockClass: as,
-        blockSelector: Ys,
-        sampling: bs
+        scrollCb: Cs,
+        doc: ts,
+        mirror: ks,
+        blockClass: os,
+        blockSelector: Es,
+        sampling: Ps
       } = ss;
-      const gs = eb(Pb(eb((ss => {
-        const bs = Nb(ss);
-        if (!bs || Fb(bs, as, Ys, !0)) return;
-        const gs = Ps.getId(bs);
-        if (bs === qs && qs.defaultView) {
-          const ss = Yb(qs.defaultView);
-          Ms({
-            id: gs,
+      const Os = dP(OP(dP((ss => {
+        const Ps = NP(ss);
+        if (!Ps || qP(Ps, os, Es, !0)) return;
+        const Os = ks.getId(Ps);
+        if (Ps === ts && ts.defaultView) {
+          const ss = hP(ts.defaultView);
+          Cs({
+            id: Os,
             x: ss.left,
             y: ss.top
           })
-        } else Ms({
-          id: gs,
-          x: bs.scrollLeft,
-          y: bs.scrollTop
+        } else Cs({
+          id: Os,
+          x: Ps.scrollLeft,
+          y: Ps.scrollTop
         })
-      })), bs.scroll || 100));
-      return sb("scroll", gs, qs)
+      })), Ps.scroll || 100));
+      return oP("scroll", Os, ts)
     }
-    const rb = ["INPUT", "TEXTAREA", "SELECT"],
-      jb = new WeakMap;
+    const CO = ["INPUT", "TEXTAREA", "SELECT"],
+      tO = new WeakMap;
 
-    function mb(ss) {
-      return function ss(Ms, qs) {
-        if (Pg("CSSGroupingRule") && Ms.parentRule instanceof CSSGroupingRule || Pg("CSSMediaRule") && Ms.parentRule instanceof CSSMediaRule || Pg("CSSSupportsRule") && Ms.parentRule instanceof CSSSupportsRule || Pg("CSSConditionRule") && Ms.parentRule instanceof CSSConditionRule) {
-          const Ps = Array.from(Ms.parentRule.cssRules).indexOf(Ms);
-          return qs.unshift(Ps), ss(Ms.parentRule, qs)
+    function kO(ss) {
+      return function ss(Cs, ts) {
+        if (OO("CSSGroupingRule") && Cs.parentRule instanceof CSSGroupingRule || OO("CSSMediaRule") && Cs.parentRule instanceof CSSMediaRule || OO("CSSSupportsRule") && Cs.parentRule instanceof CSSSupportsRule || OO("CSSConditionRule") && Cs.parentRule instanceof CSSConditionRule) {
+          const ks = Array.from(Cs.parentRule.cssRules).indexOf(Cs);
+          return ts.unshift(ks), ss(Cs.parentRule, ts)
         }
-        if (Ms.parentStyleSheet) {
-          const ss = Array.from(Ms.parentStyleSheet.cssRules).indexOf(Ms);
-          qs.unshift(ss)
+        if (Cs.parentStyleSheet) {
+          const ss = Array.from(Cs.parentStyleSheet.cssRules).indexOf(Cs);
+          ts.unshift(ss)
         }
-        return qs
+        return ts
       }(ss, [])
     }
 
-    function sg(ss, Ms, qs) {
-      let Ps, as;
-      return ss ? (ss.ownerNode ? Ps = Ms.getId(ss.ownerNode) : as = qs.getId(ss), {
-        styleId: as,
-        id: Ps
+    function oO(ss, Cs, ts) {
+      let ks, os;
+      return ss ? (ss.ownerNode ? ks = Cs.getId(ss.ownerNode) : os = ts.getId(ss), {
+        styleId: os,
+        id: ks
       }) : {}
     }
 
-    function Mg(ss, Ms) {
+    function EO(ss, Cs) {
       let {
-        mirror: qs,
-        stylesheetManager: Ps
+        mirror: ts,
+        stylesheetManager: ks
       } = ss;
-      var as, Ys, bs;
-      let gs = null;
-      gs = "#document" === Ms.nodeName ? qs.getId(Ms) : qs.getId(mY.host(Ms));
-      const vs = "#document" === Ms.nodeName ? null == (as = Ms.defaultView) ? void 0 : as.Document : null == (bs = null == (Ys = Ms.ownerDocument) ? void 0 : Ys.defaultView) ? void 0 : bs.ShadowRoot,
-        Fs = (null == vs ? void 0 : vs.prototype) ? Object.getOwnPropertyDescriptor(null == vs ? void 0 : vs.prototype, "adoptedStyleSheets") : void 0;
-      return null !== gs && -1 !== gs && vs && Fs ? (Object.defineProperty(Ms, "adoptedStyleSheets", {
-        configurable: Fs.configurable,
-        enumerable: Fs.enumerable,
+      var os, Es, Ps;
+      let Os = null;
+      Os = "#document" === Cs.nodeName ? ts.getId(Cs) : ts.getId(kP.host(Cs));
+      const zs = "#document" === Cs.nodeName ? null == (os = Cs.defaultView) ? void 0 : os.Document : null == (Ps = null == (Es = Cs.ownerDocument) ? void 0 : Es.defaultView) ? void 0 : Ps.ShadowRoot,
+        hs = (null == zs ? void 0 : zs.prototype) ? Object.getOwnPropertyDescriptor(null == zs ? void 0 : zs.prototype, "adoptedStyleSheets") : void 0;
+      return null !== Os && -1 !== Os && zs && hs ? (Object.defineProperty(Cs, "adoptedStyleSheets", {
+        configurable: hs.configurable,
+        enumerable: hs.enumerable,
         get() {
           var ss;
-          return null == (ss = Fs.get) ? void 0 : ss.call(this)
+          return null == (ss = hs.get) ? void 0 : ss.call(this)
         },
         set(ss) {
-          var Ms;
-          const qs = null == (Ms = Fs.set) ? void 0 : Ms.call(this, ss);
-          if (null !== gs && -1 !== gs) try {
-            Ps.adoptStyleSheets(ss, gs)
-          } catch (as) {}
-          return qs
+          var Cs;
+          const ts = null == (Cs = hs.set) ? void 0 : Cs.call(this, ss);
+          if (null !== Os && -1 !== Os) try {
+            ks.adoptStyleSheets(ss, Os)
+          } catch (os) {}
+          return ts
         }
-      }), eb((() => {
-        Object.defineProperty(Ms, "adoptedStyleSheets", {
-          configurable: Fs.configurable,
-          enumerable: Fs.enumerable,
-          get: Fs.get,
-          set: Fs.set
+      }), dP((() => {
+        Object.defineProperty(Cs, "adoptedStyleSheets", {
+          configurable: hs.configurable,
+          enumerable: hs.enumerable,
+          get: hs.get,
+          set: hs.set
         })
       }))) : () => {}
     }
 
-    function qg(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const qs = ss.doc.defaultView;
-      if (!qs) return () => {};
-      let Ps;
-      ! function(ss, Ms) {
+    function PO(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const ts = ss.doc.defaultView;
+      if (!ts) return () => {};
+      let ks;
+      ! function(ss, Cs) {
         const {
-          mutationCb: qs,
-          mousemoveCb: Ps,
-          mouseInteractionCb: as,
-          scrollCb: Ys,
-          viewportResizeCb: bs,
-          inputCb: gs,
-          mediaInteractionCb: vs,
-          styleSheetRuleCb: Fs,
-          styleDeclarationCb: zs,
-          canvasMutationCb: Xs,
-          fontCb: ds,
-          selectionCb: os,
-          customElementCb: Bs
+          mutationCb: ts,
+          mousemoveCb: ks,
+          mouseInteractionCb: os,
+          scrollCb: Es,
+          viewportResizeCb: Ps,
+          inputCb: Os,
+          mediaInteractionCb: zs,
+          styleSheetRuleCb: hs,
+          styleDeclarationCb: ps,
+          canvasMutationCb: xs,
+          fontCb: Ds,
+          selectionCb: qs,
+          customElementCb: fs
         } = ss;
         ss.mutationCb = function() {
-          Ms.mutation && Ms.mutation(...arguments), qs(...arguments)
+          Cs.mutation && Cs.mutation(...arguments), ts(...arguments)
         }, ss.mousemoveCb = function() {
-          Ms.mousemove && Ms.mousemove(...arguments), Ps(...arguments)
+          Cs.mousemove && Cs.mousemove(...arguments), ks(...arguments)
         }, ss.mouseInteractionCb = function() {
-          Ms.mouseInteraction && Ms.mouseInteraction(...arguments), as(...arguments)
+          Cs.mouseInteraction && Cs.mouseInteraction(...arguments), os(...arguments)
         }, ss.scrollCb = function() {
-          Ms.scroll && Ms.scroll(...arguments), Ys(...arguments)
+          Cs.scroll && Cs.scroll(...arguments), Es(...arguments)
         }, ss.viewportResizeCb = function() {
-          Ms.viewportResize && Ms.viewportResize(...arguments), bs(...arguments)
+          Cs.viewportResize && Cs.viewportResize(...arguments), Ps(...arguments)
         }, ss.inputCb = function() {
-          Ms.input && Ms.input(...arguments), gs(...arguments)
+          Cs.input && Cs.input(...arguments), Os(...arguments)
         }, ss.mediaInteractionCb = function() {
-          Ms.mediaInteaction && Ms.mediaInteaction(...arguments), vs(...arguments)
+          Cs.mediaInteaction && Cs.mediaInteaction(...arguments), zs(...arguments)
         }, ss.styleSheetRuleCb = function() {
-          Ms.styleSheetRule && Ms.styleSheetRule(...arguments), Fs(...arguments)
+          Cs.styleSheetRule && Cs.styleSheetRule(...arguments), hs(...arguments)
         }, ss.styleDeclarationCb = function() {
-          Ms.styleDeclaration && Ms.styleDeclaration(...arguments), zs(...arguments)
+          Cs.styleDeclaration && Cs.styleDeclaration(...arguments), ps(...arguments)
         }, ss.canvasMutationCb = function() {
-          Ms.canvasMutation && Ms.canvasMutation(...arguments), Xs(...arguments)
+          Cs.canvasMutation && Cs.canvasMutation(...arguments), xs(...arguments)
         }, ss.fontCb = function() {
-          Ms.font && Ms.font(...arguments), ds(...arguments)
+          Cs.font && Cs.font(...arguments), Ds(...arguments)
         }, ss.selectionCb = function() {
-          Ms.selection && Ms.selection(...arguments), os(...arguments)
+          Cs.selection && Cs.selection(...arguments), qs(...arguments)
         }, ss.customElementCb = function() {
-          Ms.customElement && Ms.customElement(...arguments), Bs(...arguments)
+          Cs.customElement && Cs.customElement(...arguments), fs(...arguments)
         }
-      }(ss, Ms);
-      let as = () => {};
-      ss.recordDOM && ([Ps, as] = ub(ss, ss.doc));
-      const Ys = function(ss) {
+      }(ss, Cs);
+      let os = () => {};
+      ss.recordDOM && ([ks, os] = mP(ss, ss.doc));
+      const Es = function(ss) {
           let {
-            mousemoveCb: Ms,
-            sampling: qs,
-            doc: Ps,
-            mirror: as
+            mousemoveCb: Cs,
+            sampling: ts,
+            doc: ks,
+            mirror: os
           } = ss;
-          if (!1 === qs.mousemove) return () => {};
-          const Ys = "number" === typeof qs.mousemove ? qs.mousemove : 50,
-            bs = "number" === typeof qs.mousemoveCallback ? qs.mousemoveCallback : 500;
-          let gs, vs = [];
-          const Fs = Pb(eb((ss => {
-              const qs = Date.now() - gs;
-              Ms(vs.map((ss => (ss.timeOffset -= qs, ss))), ss), vs = [], gs = null
-            })), bs),
-            zs = eb(Pb(eb((ss => {
-              const Ms = Nb(ss),
+          if (!1 === ts.mousemove) return () => {};
+          const Es = "number" === typeof ts.mousemove ? ts.mousemove : 50,
+            Ps = "number" === typeof ts.mousemoveCallback ? ts.mousemoveCallback : 500;
+          let Os, zs = [];
+          const hs = OP(dP((ss => {
+              const ts = Date.now() - Os;
+              Cs(zs.map((ss => (ss.timeOffset -= ts, ss))), ss), zs = [], Os = null
+            })), Ps),
+            ps = dP(OP(dP((ss => {
+              const Cs = NP(ss),
                 {
-                  clientX: qs,
-                  clientY: Ps
-                } = ob(ss) ? ss.changedTouches[0] : ss;
-              gs || (gs = rY()), vs.push({
-                x: qs,
-                y: Ps,
-                id: as.getId(Ms),
-                timeOffset: rY() - gs
-              }), Fs("undefined" !== typeof DragEvent && ss instanceof DragEvent ? Kb.Drag : ss instanceof MouseEvent ? Kb.MouseMove : Kb.TouchMove)
-            })), Ys, {
+                  clientX: ts,
+                  clientY: ks
+                } = MP(ss) ? ss.changedTouches[0] : ss;
+              Os || (Os = CP()), zs.push({
+                x: ts,
+                y: ks,
+                id: os.getId(Cs),
+                timeOffset: CP() - Os
+              }), hs("undefined" !== typeof DragEvent && ss instanceof DragEvent ? RP.Drag : ss instanceof MouseEvent ? RP.MouseMove : RP.TouchMove)
+            })), Es, {
               trailing: !1
             })),
-            Xs = [sb("mousemove", zs, Ps), sb("touchmove", zs, Ps), sb("drag", zs, Ps)];
-          return eb((() => {
-            Xs.forEach((ss => ss()))
+            xs = [oP("mousemove", ps, ks), oP("touchmove", ps, ks), oP("drag", ps, ks)];
+          return dP((() => {
+            xs.forEach((ss => ss()))
           }))
         }(ss),
-        bs = Vb(ss),
-        gs = wb(ss),
-        vs = function(ss, Ms) {
+        Ps = jP(ss),
+        Os = sO(ss),
+        zs = function(ss, Cs) {
           let {
-            viewportResizeCb: qs
+            viewportResizeCb: ts
           } = ss, {
-            win: Ps
-          } = Ms, as = -1, Ys = -1;
-          return sb("resize", eb(Pb(eb((() => {
-            const ss = bb(),
-              Ms = gb();
-            as === ss && Ys === Ms || (qs({
-              width: Number(Ms),
+            win: ks
+          } = Cs, os = -1, Es = -1;
+          return oP("resize", dP(OP(dP((() => {
+            const ss = pP(),
+              Cs = xP();
+            os === ss && Es === Cs || (ts({
+              width: Number(Cs),
               height: Number(ss)
-            }), as = ss, Ys = Ms)
-          })), 200)), Ps)
+            }), os = ss, Es = Cs)
+          })), 200)), ks)
         }(ss, {
-          win: qs
+          win: ts
         }),
-        Fs = function(ss) {
+        hs = function(ss) {
           let {
-            inputCb: Ms,
-            doc: qs,
-            mirror: Ps,
-            blockClass: as,
-            blockSelector: Ys,
-            ignoreClass: bs,
-            ignoreSelector: gs,
-            maskInputOptions: vs,
-            maskInputFn: Fs,
-            sampling: zs,
-            userTriggeredOnInput: Xs
+            inputCb: Cs,
+            doc: ts,
+            mirror: ks,
+            blockClass: os,
+            blockSelector: Es,
+            ignoreClass: Ps,
+            ignoreSelector: Os,
+            maskInputOptions: zs,
+            maskInputFn: hs,
+            sampling: ps,
+            userTriggeredOnInput: xs
           } = ss;
 
-          function ds(ss) {
-            let Ms = Nb(ss);
-            const Ps = ss.isTrusted,
-              zs = Ms && Ms.tagName;
-            if (Ms && "OPTION" === zs && (Ms = mY.parentElement(Ms)), !Ms || !zs || rb.indexOf(zs) < 0 || Fb(Ms, as, Ys, !0)) return;
-            if (Ms.classList.contains(bs) || gs && Ms.matches(gs)) return;
-            let ds = Ms.value,
-              Bs = !1;
-            const Os = ns(Ms) || "";
-            "radio" === Os || "checkbox" === Os ? Bs = Ms.checked : (vs[zs.toLowerCase()] || vs[Os]) && (ds = ps({
-              element: Ms,
-              maskInputOptions: vs,
-              tagName: zs,
-              type: Os,
-              value: ds,
-              maskInputFn: Fs
-            })), os(Ms, Xs ? {
-              text: ds,
-              isChecked: Bs,
-              userTriggered: Ps
+          function Ds(ss) {
+            let Cs = NP(ss);
+            const ks = ss.isTrusted,
+              ps = Cs && Cs.tagName;
+            if (Cs && "OPTION" === ps && (Cs = kP.parentElement(Cs)), !Cs || !ps || CO.indexOf(ps) < 0 || qP(Cs, os, Es, !0)) return;
+            if (Cs.classList.contains(Ps) || Os && Cs.matches(Os)) return;
+            let Ds = Cs.value,
+              fs = !1;
+            const Hs = Bs(Cs) || "";
+            "radio" === Hs || "checkbox" === Hs ? fs = Cs.checked : (zs[ps.toLowerCase()] || zs[Hs]) && (Ds = Gs({
+              element: Cs,
+              maskInputOptions: zs,
+              tagName: ps,
+              type: Hs,
+              value: Ds,
+              maskInputFn: hs
+            })), qs(Cs, xs ? {
+              text: Ds,
+              isChecked: fs,
+              userTriggered: ks
             } : {
-              text: ds,
-              isChecked: Bs
+              text: Ds,
+              isChecked: fs
             });
-            const is = Ms.name;
-            "radio" === Os && is && Bs && qs.querySelectorAll(`input[type="radio"][name="${is}"]`).forEach((ss => {
-              if (ss !== Ms) {
-                const Ms = ss.value;
-                os(ss, Xs ? {
-                  text: Ms,
-                  isChecked: !Bs,
+            const Ts = Cs.name;
+            "radio" === Hs && Ts && fs && ts.querySelectorAll(`input[type="radio"][name="${Ts}"]`).forEach((ss => {
+              if (ss !== Cs) {
+                const Cs = ss.value;
+                qs(ss, xs ? {
+                  text: Cs,
+                  isChecked: !fs,
                   userTriggered: !1
                 } : {
-                  text: Ms,
-                  isChecked: !Bs
+                  text: Cs,
+                  isChecked: !fs
                 })
               }
             }))
           }
 
-          function os(ss, qs) {
-            const as = jb.get(ss);
-            if (!as || as.text !== qs.text || as.isChecked !== qs.isChecked) {
-              jb.set(ss, qs);
-              const as = Ps.getId(ss);
-              eb(Ms)({
-                ...qs,
-                id: as
+          function qs(ss, ts) {
+            const os = tO.get(ss);
+            if (!os || os.text !== ts.text || os.isChecked !== ts.isChecked) {
+              tO.set(ss, ts);
+              const os = ks.getId(ss);
+              dP(Cs)({
+                ...ts,
+                id: os
               })
             }
           }
-          const Bs = ("last" === zs.input ? ["change"] : ["input", "change"]).map((ss => sb(ss, eb(ds), qs))),
-            Os = qs.defaultView;
-          if (!Os) return () => {
-            Bs.forEach((ss => ss()))
+          const fs = ("last" === ps.input ? ["change"] : ["input", "change"]).map((ss => oP(ss, dP(Ds), ts))),
+            Hs = ts.defaultView;
+          if (!Hs) return () => {
+            fs.forEach((ss => ss()))
           };
-          const is = Os.Object.getOwnPropertyDescriptor(Os.HTMLInputElement.prototype, "value"),
-            Ds = [
-              [Os.HTMLInputElement.prototype, "value"],
-              [Os.HTMLInputElement.prototype, "checked"],
-              [Os.HTMLSelectElement.prototype, "value"],
-              [Os.HTMLTextAreaElement.prototype, "value"],
-              [Os.HTMLSelectElement.prototype, "selectedIndex"],
-              [Os.HTMLOptionElement.prototype, "selected"]
+          const Ts = Hs.Object.getOwnPropertyDescriptor(Hs.HTMLInputElement.prototype, "value"),
+            Ms = [
+              [Hs.HTMLInputElement.prototype, "value"],
+              [Hs.HTMLInputElement.prototype, "checked"],
+              [Hs.HTMLSelectElement.prototype, "value"],
+              [Hs.HTMLTextAreaElement.prototype, "value"],
+              [Hs.HTMLSelectElement.prototype, "selectedIndex"],
+              [Hs.HTMLOptionElement.prototype, "selected"]
             ];
-          return is && is.set && Bs.push(...Ds.map((ss => ab(ss[0], ss[1], {
+          return Ts && Ts.set && fs.push(...Ms.map((ss => zP(ss[0], ss[1], {
             set() {
-              eb(ds)({
+              dP(Ds)({
                 target: this,
                 isTrusted: !1
               })
             }
-          }, !1, Os)))), eb((() => {
-            Bs.forEach((ss => ss()))
+          }, !1, Hs)))), dP((() => {
+            fs.forEach((ss => ss()))
           }))
         }(ss),
-        zs = function(ss) {
+        ps = function(ss) {
           let {
-            mediaInteractionCb: Ms,
-            blockClass: qs,
-            blockSelector: Ps,
-            mirror: as,
-            sampling: Ys,
-            doc: bs
+            mediaInteractionCb: Cs,
+            blockClass: ts,
+            blockSelector: ks,
+            mirror: os,
+            sampling: Es,
+            doc: Ps
           } = ss;
-          const gs = eb((ss => Pb(eb((Ys => {
-              const bs = Nb(Ys);
-              if (!bs || Fb(bs, qs, Ps, !0)) return;
+          const Os = dP((ss => OP(dP((Es => {
+              const Ps = NP(Es);
+              if (!Ps || qP(Ps, ts, ks, !0)) return;
               const {
-                currentTime: gs,
-                volume: vs,
-                muted: Fs,
-                playbackRate: zs,
-                loop: Xs
-              } = bs;
-              Ms({
+                currentTime: Os,
+                volume: zs,
+                muted: hs,
+                playbackRate: ps,
+                loop: xs
+              } = Ps;
+              Cs({
                 type: ss,
-                id: as.getId(bs),
-                currentTime: gs,
-                volume: vs,
-                muted: Fs,
-                playbackRate: zs,
-                loop: Xs
+                id: os.getId(Ps),
+                currentTime: Os,
+                volume: zs,
+                muted: hs,
+                playbackRate: ps,
+                loop: xs
               })
-            })), Ys.media || 500))),
-            vs = [sb("play", gs(xb.Play), bs), sb("pause", gs(xb.Pause), bs), sb("seeked", gs(xb.Seeked), bs), sb("volumechange", gs(xb.VolumeChange), bs), sb("ratechange", gs(xb.RateChange), bs)];
-          return eb((() => {
-            vs.forEach((ss => ss()))
+            })), Es.media || 500))),
+            zs = [oP("play", Os(yP.Play), Ps), oP("pause", Os(yP.Pause), Ps), oP("seeked", Os(yP.Seeked), Ps), oP("volumechange", Os(yP.VolumeChange), Ps), oP("ratechange", Os(yP.RateChange), Ps)];
+          return dP((() => {
+            zs.forEach((ss => ss()))
           }))
         }(ss);
-      let Xs = () => {},
-        ds = () => {},
-        os = () => {},
-        Bs = () => {};
-      ss.recordDOM && (Xs = function(ss, Ms) {
+      let xs = () => {},
+        Ds = () => {},
+        qs = () => {},
+        fs = () => {};
+      ss.recordDOM && (xs = function(ss, Cs) {
         let {
-          styleSheetRuleCb: qs,
-          mirror: Ps,
-          stylesheetManager: as
+          styleSheetRuleCb: ts,
+          mirror: ks,
+          stylesheetManager: os
         } = ss, {
-          win: Ys
-        } = Ms;
-        if (!Ys.CSSStyleSheet || !Ys.CSSStyleSheet.prototype) return () => {};
-        const bs = Ys.CSSStyleSheet.prototype.insertRule;
-        Ys.CSSStyleSheet.prototype.insertRule = new Proxy(bs, {
-          apply: eb(((ss, Ms, Ys) => {
-            const [bs, gs] = Ys, {
-              id: vs,
-              styleId: Fs
-            } = sg(Ms, Ps, as.styleMirror);
-            return (vs && -1 !== vs || Fs && -1 !== Fs) && qs({
-              id: vs,
-              styleId: Fs,
+          win: Es
+        } = Cs;
+        if (!Es.CSSStyleSheet || !Es.CSSStyleSheet.prototype) return () => {};
+        const Ps = Es.CSSStyleSheet.prototype.insertRule;
+        Es.CSSStyleSheet.prototype.insertRule = new Proxy(Ps, {
+          apply: dP(((ss, Cs, Es) => {
+            const [Ps, Os] = Es, {
+              id: zs,
+              styleId: hs
+            } = oO(Cs, ks, os.styleMirror);
+            return (zs && -1 !== zs || hs && -1 !== hs) && ts({
+              id: zs,
+              styleId: hs,
               adds: [{
-                rule: bs,
-                index: gs
+                rule: Ps,
+                index: Os
               }]
-            }), ss.apply(Ms, Ys)
+            }), ss.apply(Cs, Es)
           }))
-        }), Ys.CSSStyleSheet.prototype.addRule = function(ss, Ms) {
-          let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
-          const Ps = `${ss} { ${Ms} }`;
-          return Ys.CSSStyleSheet.prototype.insertRule.apply(this, [Ps, qs])
+        }), Es.CSSStyleSheet.prototype.addRule = function(ss, Cs) {
+          let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.cssRules.length;
+          const ks = `${ss} { ${Cs} }`;
+          return Es.CSSStyleSheet.prototype.insertRule.apply(this, [ks, ts])
         };
-        const gs = Ys.CSSStyleSheet.prototype.deleteRule;
-        let vs, Fs;
-        Ys.CSSStyleSheet.prototype.deleteRule = new Proxy(gs, {
-          apply: eb(((ss, Ms, Ys) => {
-            const [bs] = Ys, {
-              id: gs,
-              styleId: vs
-            } = sg(Ms, Ps, as.styleMirror);
-            return (gs && -1 !== gs || vs && -1 !== vs) && qs({
-              id: gs,
-              styleId: vs,
+        const Os = Es.CSSStyleSheet.prototype.deleteRule;
+        let zs, hs;
+        Es.CSSStyleSheet.prototype.deleteRule = new Proxy(Os, {
+          apply: dP(((ss, Cs, Es) => {
+            const [Ps] = Es, {
+              id: Os,
+              styleId: zs
+            } = oO(Cs, ks, os.styleMirror);
+            return (Os && -1 !== Os || zs && -1 !== zs) && ts({
+              id: Os,
+              styleId: zs,
               removes: [{
-                index: bs
+                index: Ps
               }]
-            }), ss.apply(Ms, Ys)
+            }), ss.apply(Cs, Es)
           }))
-        }), Ys.CSSStyleSheet.prototype.removeRule = function(ss) {
-          return Ys.CSSStyleSheet.prototype.deleteRule.apply(this, [ss])
-        }, Ys.CSSStyleSheet.prototype.replace && (vs = Ys.CSSStyleSheet.prototype.replace, Ys.CSSStyleSheet.prototype.replace = new Proxy(vs, {
-          apply: eb(((ss, Ms, Ys) => {
-            const [bs] = Ys, {
-              id: gs,
-              styleId: vs
-            } = sg(Ms, Ps, as.styleMirror);
-            return (gs && -1 !== gs || vs && -1 !== vs) && qs({
-              id: gs,
-              styleId: vs,
-              replace: bs
-            }), ss.apply(Ms, Ys)
+        }), Es.CSSStyleSheet.prototype.removeRule = function(ss) {
+          return Es.CSSStyleSheet.prototype.deleteRule.apply(this, [ss])
+        }, Es.CSSStyleSheet.prototype.replace && (zs = Es.CSSStyleSheet.prototype.replace, Es.CSSStyleSheet.prototype.replace = new Proxy(zs, {
+          apply: dP(((ss, Cs, Es) => {
+            const [Ps] = Es, {
+              id: Os,
+              styleId: zs
+            } = oO(Cs, ks, os.styleMirror);
+            return (Os && -1 !== Os || zs && -1 !== zs) && ts({
+              id: Os,
+              styleId: zs,
+              replace: Ps
+            }), ss.apply(Cs, Es)
           }))
-        })), Ys.CSSStyleSheet.prototype.replaceSync && (Fs = Ys.CSSStyleSheet.prototype.replaceSync, Ys.CSSStyleSheet.prototype.replaceSync = new Proxy(Fs, {
-          apply: eb(((ss, Ms, Ys) => {
-            const [bs] = Ys, {
-              id: gs,
-              styleId: vs
-            } = sg(Ms, Ps, as.styleMirror);
-            return (gs && -1 !== gs || vs && -1 !== vs) && qs({
-              id: gs,
-              styleId: vs,
-              replaceSync: bs
-            }), ss.apply(Ms, Ys)
+        })), Es.CSSStyleSheet.prototype.replaceSync && (hs = Es.CSSStyleSheet.prototype.replaceSync, Es.CSSStyleSheet.prototype.replaceSync = new Proxy(hs, {
+          apply: dP(((ss, Cs, Es) => {
+            const [Ps] = Es, {
+              id: Os,
+              styleId: zs
+            } = oO(Cs, ks, os.styleMirror);
+            return (Os && -1 !== Os || zs && -1 !== zs) && ts({
+              id: Os,
+              styleId: zs,
+              replaceSync: Ps
+            }), ss.apply(Cs, Es)
           }))
         }));
-        const zs = {};
-        ag("CSSGroupingRule") ? zs.CSSGroupingRule = Ys.CSSGroupingRule : (ag("CSSMediaRule") && (zs.CSSMediaRule = Ys.CSSMediaRule), ag("CSSConditionRule") && (zs.CSSConditionRule = Ys.CSSConditionRule), ag("CSSSupportsRule") && (zs.CSSSupportsRule = Ys.CSSSupportsRule));
-        const Xs = {};
-        return Object.entries(zs).forEach((ss => {
-          let [Ms, Ys] = ss;
-          Xs[Ms] = {
-            insertRule: Ys.prototype.insertRule,
-            deleteRule: Ys.prototype.deleteRule
-          }, Ys.prototype.insertRule = new Proxy(Xs[Ms].insertRule, {
-            apply: eb(((ss, Ms, Ys) => {
-              const [bs, gs] = Ys, {
-                id: vs,
-                styleId: Fs
-              } = sg(Ms.parentStyleSheet, Ps, as.styleMirror);
-              return (vs && -1 !== vs || Fs && -1 !== Fs) && qs({
-                id: vs,
-                styleId: Fs,
+        const ps = {};
+        zO("CSSGroupingRule") ? ps.CSSGroupingRule = Es.CSSGroupingRule : (zO("CSSMediaRule") && (ps.CSSMediaRule = Es.CSSMediaRule), zO("CSSConditionRule") && (ps.CSSConditionRule = Es.CSSConditionRule), zO("CSSSupportsRule") && (ps.CSSSupportsRule = Es.CSSSupportsRule));
+        const xs = {};
+        return Object.entries(ps).forEach((ss => {
+          let [Cs, Es] = ss;
+          xs[Cs] = {
+            insertRule: Es.prototype.insertRule,
+            deleteRule: Es.prototype.deleteRule
+          }, Es.prototype.insertRule = new Proxy(xs[Cs].insertRule, {
+            apply: dP(((ss, Cs, Es) => {
+              const [Ps, Os] = Es, {
+                id: zs,
+                styleId: hs
+              } = oO(Cs.parentStyleSheet, ks, os.styleMirror);
+              return (zs && -1 !== zs || hs && -1 !== hs) && ts({
+                id: zs,
+                styleId: hs,
                 adds: [{
-                  rule: bs,
-                  index: [...mb(Ms), gs || 0]
+                  rule: Ps,
+                  index: [...kO(Cs), Os || 0]
                 }]
-              }), ss.apply(Ms, Ys)
+              }), ss.apply(Cs, Es)
             }))
-          }), Ys.prototype.deleteRule = new Proxy(Xs[Ms].deleteRule, {
-            apply: eb(((ss, Ms, Ys) => {
-              const [bs] = Ys, {
-                id: gs,
-                styleId: vs
-              } = sg(Ms.parentStyleSheet, Ps, as.styleMirror);
-              return (gs && -1 !== gs || vs && -1 !== vs) && qs({
-                id: gs,
-                styleId: vs,
+          }), Es.prototype.deleteRule = new Proxy(xs[Cs].deleteRule, {
+            apply: dP(((ss, Cs, Es) => {
+              const [Ps] = Es, {
+                id: Os,
+                styleId: zs
+              } = oO(Cs.parentStyleSheet, ks, os.styleMirror);
+              return (Os && -1 !== Os || zs && -1 !== zs) && ts({
+                id: Os,
+                styleId: zs,
                 removes: [{
-                  index: [...mb(Ms), bs]
+                  index: [...kO(Cs), Ps]
                 }]
-              }), ss.apply(Ms, Ys)
+              }), ss.apply(Cs, Es)
             }))
           })
-        })), eb((() => {
-          Ys.CSSStyleSheet.prototype.insertRule = bs, Ys.CSSStyleSheet.prototype.deleteRule = gs, vs && (Ys.CSSStyleSheet.prototype.replace = vs), Fs && (Ys.CSSStyleSheet.prototype.replaceSync = Fs), Object.entries(zs).forEach((ss => {
-            let [Ms, qs] = ss;
-            qs.prototype.insertRule = Xs[Ms].insertRule, qs.prototype.deleteRule = Xs[Ms].deleteRule
+        })), dP((() => {
+          Es.CSSStyleSheet.prototype.insertRule = Ps, Es.CSSStyleSheet.prototype.deleteRule = Os, zs && (Es.CSSStyleSheet.prototype.replace = zs), hs && (Es.CSSStyleSheet.prototype.replaceSync = hs), Object.entries(ps).forEach((ss => {
+            let [Cs, ts] = ss;
+            ts.prototype.insertRule = xs[Cs].insertRule, ts.prototype.deleteRule = xs[Cs].deleteRule
           }))
         }))
       }(ss, {
-        win: qs
-      }), ds = Mg(ss, ss.doc), os = function(ss, Ms) {
+        win: ts
+      }), Ds = EO(ss, ss.doc), qs = function(ss, Cs) {
         let {
-          styleDeclarationCb: qs,
-          mirror: Ps,
-          ignoreCSSAttributes: as,
-          stylesheetManager: Ys
+          styleDeclarationCb: ts,
+          mirror: ks,
+          ignoreCSSAttributes: os,
+          stylesheetManager: Es
         } = ss, {
-          win: bs
-        } = Ms;
-        const gs = bs.CSSStyleDeclaration.prototype.setProperty;
-        bs.CSSStyleDeclaration.prototype.setProperty = new Proxy(gs, {
-          apply: eb(((ss, Ms, bs) => {
-            var vs;
-            const [Fs, zs, Xs] = bs;
-            if (as.has(Fs)) return gs.apply(Ms, [Fs, zs, Xs]);
+          win: Ps
+        } = Cs;
+        const Os = Ps.CSSStyleDeclaration.prototype.setProperty;
+        Ps.CSSStyleDeclaration.prototype.setProperty = new Proxy(Os, {
+          apply: dP(((ss, Cs, Ps) => {
+            var zs;
+            const [hs, ps, xs] = Ps;
+            if (os.has(hs)) return Os.apply(Cs, [hs, ps, xs]);
             const {
-              id: ds,
-              styleId: os
-            } = sg(null == (vs = Ms.parentRule) ? void 0 : vs.parentStyleSheet, Ps, Ys.styleMirror);
-            return (ds && -1 !== ds || os && -1 !== os) && qs({
-              id: ds,
-              styleId: os,
+              id: Ds,
+              styleId: qs
+            } = oO(null == (zs = Cs.parentRule) ? void 0 : zs.parentStyleSheet, ks, Es.styleMirror);
+            return (Ds && -1 !== Ds || qs && -1 !== qs) && ts({
+              id: Ds,
+              styleId: qs,
               set: {
-                property: Fs,
-                value: zs,
-                priority: Xs
+                property: hs,
+                value: ps,
+                priority: xs
               },
-              index: mb(Ms.parentRule)
-            }), ss.apply(Ms, bs)
+              index: kO(Cs.parentRule)
+            }), ss.apply(Cs, Ps)
           }))
         });
-        const vs = bs.CSSStyleDeclaration.prototype.removeProperty;
-        return bs.CSSStyleDeclaration.prototype.removeProperty = new Proxy(vs, {
-          apply: eb(((ss, Ms, bs) => {
-            var gs;
-            const [Fs] = bs;
-            if (as.has(Fs)) return vs.apply(Ms, [Fs]);
+        const zs = Ps.CSSStyleDeclaration.prototype.removeProperty;
+        return Ps.CSSStyleDeclaration.prototype.removeProperty = new Proxy(zs, {
+          apply: dP(((ss, Cs, Ps) => {
+            var Os;
+            const [hs] = Ps;
+            if (os.has(hs)) return zs.apply(Cs, [hs]);
             const {
-              id: zs,
-              styleId: Xs
-            } = sg(null == (gs = Ms.parentRule) ? void 0 : gs.parentStyleSheet, Ps, Ys.styleMirror);
-            return (zs && -1 !== zs || Xs && -1 !== Xs) && qs({
-              id: zs,
-              styleId: Xs,
+              id: ps,
+              styleId: xs
+            } = oO(null == (Os = Cs.parentRule) ? void 0 : Os.parentStyleSheet, ks, Es.styleMirror);
+            return (ps && -1 !== ps || xs && -1 !== xs) && ts({
+              id: ps,
+              styleId: xs,
               remove: {
-                property: Fs
+                property: hs
               },
-              index: mb(Ms.parentRule)
-            }), ss.apply(Ms, bs)
+              index: kO(Cs.parentRule)
+            }), ss.apply(Cs, Ps)
           }))
-        }), eb((() => {
-          bs.CSSStyleDeclaration.prototype.setProperty = gs, bs.CSSStyleDeclaration.prototype.removeProperty = vs
+        }), dP((() => {
+          Ps.CSSStyleDeclaration.prototype.setProperty = Os, Ps.CSSStyleDeclaration.prototype.removeProperty = zs
         }))
       }(ss, {
-        win: qs
-      }), ss.collectFonts && (Bs = function(ss) {
+        win: ts
+      }), ss.collectFonts && (fs = function(ss) {
         let {
-          fontCb: Ms,
-          doc: qs
+          fontCb: Cs,
+          doc: ts
         } = ss;
-        const Ps = qs.defaultView;
-        if (!Ps) return () => {};
-        const as = [],
-          Ys = new WeakMap,
-          bs = Ps.FontFace;
-        Ps.FontFace = function(ss, Ms, qs) {
-          const Ps = new bs(ss, Ms, qs);
-          return Ys.set(Ps, {
+        const ks = ts.defaultView;
+        if (!ks) return () => {};
+        const os = [],
+          Es = new WeakMap,
+          Ps = ks.FontFace;
+        ks.FontFace = function(ss, Cs, ts) {
+          const ks = new Ps(ss, Cs, ts);
+          return Es.set(ks, {
             family: ss,
-            buffer: "string" !== typeof Ms,
-            descriptors: qs,
-            fontSource: "string" === typeof Ms ? Ms : JSON.stringify(Array.from(new Uint8Array(Ms)))
-          }), Ps
+            buffer: "string" !== typeof Cs,
+            descriptors: ts,
+            fontSource: "string" === typeof Cs ? Cs : JSON.stringify(Array.from(new Uint8Array(Cs)))
+          }), ks
         };
-        const gs = jY(qs.fonts, "add", (function(ss) {
-          return function(qs) {
-            return setTimeout(eb((() => {
-              const ss = Ys.get(qs);
-              ss && (Ms(ss), Ys.delete(qs))
-            })), 0), ss.apply(this, [qs])
+        const Os = tP(ts.fonts, "add", (function(ss) {
+          return function(ts) {
+            return setTimeout(dP((() => {
+              const ss = Es.get(ts);
+              ss && (Cs(ss), Es.delete(ts))
+            })), 0), ss.apply(this, [ts])
           }
         }));
-        return as.push((() => {
-          Ps.FontFace = bs
-        })), as.push(gs), eb((() => {
-          as.forEach((ss => ss()))
+        return os.push((() => {
+          ks.FontFace = Ps
+        })), os.push(Os), dP((() => {
+          os.forEach((ss => ss()))
         }))
       }(ss)));
-      const Os = function(ss) {
+      const Hs = function(ss) {
           const {
-            doc: Ms,
-            mirror: qs,
-            blockClass: Ps,
-            blockSelector: as,
-            selectionCb: Ys
+            doc: Cs,
+            mirror: ts,
+            blockClass: ks,
+            blockSelector: os,
+            selectionCb: Es
           } = ss;
-          let bs = !0;
-          const gs = eb((() => {
-            const ss = Ms.getSelection();
-            if (!ss || bs && (null == ss ? void 0 : ss.isCollapsed)) return;
-            bs = ss.isCollapsed || !1;
-            const gs = [],
-              vs = ss.rangeCount || 0;
-            for (let Ms = 0; Ms < vs; Ms++) {
-              const Ys = ss.getRangeAt(Ms),
+          let Ps = !0;
+          const Os = dP((() => {
+            const ss = Cs.getSelection();
+            if (!ss || Ps && (null == ss ? void 0 : ss.isCollapsed)) return;
+            Ps = ss.isCollapsed || !1;
+            const Os = [],
+              zs = ss.rangeCount || 0;
+            for (let Cs = 0; Cs < zs; Cs++) {
+              const Es = ss.getRangeAt(Cs),
                 {
-                  startContainer: bs,
-                  startOffset: vs,
-                  endContainer: Fs,
-                  endOffset: zs
-                } = Ys;
-              Fb(bs, Ps, as, !0) || Fb(Fs, Ps, as, !0) || gs.push({
-                start: qs.getId(bs),
-                startOffset: vs,
-                end: qs.getId(Fs),
-                endOffset: zs
+                  startContainer: Ps,
+                  startOffset: zs,
+                  endContainer: hs,
+                  endOffset: ps
+                } = Es;
+              qP(Ps, ks, os, !0) || qP(hs, ks, os, !0) || Os.push({
+                start: ts.getId(Ps),
+                startOffset: zs,
+                end: ts.getId(hs),
+                endOffset: ps
               })
             }
-            Ys({
-              GJ: gs
+            Es({
+              LT: Os
             })
           }));
-          return gs(), sb("selectionchange", gs)
+          return Os(), oP("selectionchange", Os)
         }(ss),
-        is = function(ss) {
+        Ts = function(ss) {
           let {
-            doc: Ms,
-            customElementCb: qs
+            doc: Cs,
+            customElementCb: ts
           } = ss;
-          const Ps = Ms.defaultView;
-          return Ps && Ps.customElements ? jY(Ps.customElements, "define", (function(ss) {
-            return function(Ms, Ps, as) {
+          const ks = Cs.defaultView;
+          return ks && ks.customElements ? tP(ks.customElements, "define", (function(ss) {
+            return function(Cs, ks, os) {
               try {
-                qs({
+                ts({
                   define: {
-                    name: Ms
+                    name: Cs
                   }
                 })
-              } catch (Ys) {
-                console.warn(`Custom element callback failed for ${Ms}`)
+              } catch (Es) {
+                console.warn(`Custom element callback failed for ${Cs}`)
               }
-              return ss.apply(this, [Ms, Ps, as])
+              return ss.apply(this, [Cs, ks, os])
             }
           })) : () => {}
         }(ss),
-        Ds = [];
-      for (const ts of ss.plugins) Ds.push(ts.observer(ts.callback, qs, ts.options));
-      return eb((() => {
-        hb.forEach((ss => ss.reset())), null == Ps || Ps.disconnect(), as(), Ys(), bs(), gs(), vs(), Fs(), zs(), Xs(), ds(), os(), Bs(), Os(), is(), Ds.forEach((ss => ss()))
+        Ms = [];
+      for (const ws of ss.plugins) Ms.push(ws.observer(ws.callback, ts, ws.options));
+      return dP((() => {
+        eP.forEach((ss => ss.reset())), null == ks || ks.disconnect(), os(), Es(), Ps(), Os(), zs(), hs(), ps(), xs(), Ds(), qs(), fs(), Hs(), Ts(), Ms.forEach((ss => ss()))
       }))
     }
 
-    function Pg(ss) {
+    function OO(ss) {
       return "undefined" !== typeof window[ss]
     }
 
-    function ag(ss) {
+    function zO(ss) {
       return Boolean("undefined" !== typeof window[ss] && window[ss].prototype && "insertRule" in window[ss].prototype && "deleteRule" in window[ss].prototype)
     }
-    class Yg {
+    class hO {
       constructor(ss) {
-        Ys(this, "iframeIdToRemoteIdMap", new WeakMap), Ys(this, "iframeRemoteIdToIdMap", new WeakMap), this.generateIdFn = ss
+        Es(this, "iframeIdToRemoteIdMap", new WeakMap), Es(this, "iframeRemoteIdToIdMap", new WeakMap), this.generateIdFn = ss
       }
-      getId(ss, Ms, qs, Ps) {
-        const as = qs || this.getIdToRemoteIdMap(ss),
-          Ys = Ps || this.getRemoteIdToIdMap(ss);
-        let bs = as.get(Ms);
-        return bs || (bs = this.generateIdFn(), as.set(Ms, bs), Ys.set(bs, Ms)), bs
+      getId(ss, Cs, ts, ks) {
+        const os = ts || this.getIdToRemoteIdMap(ss),
+          Es = ks || this.getRemoteIdToIdMap(ss);
+        let Ps = os.get(Cs);
+        return Ps || (Ps = this.generateIdFn(), os.set(Cs, Ps), Es.set(Ps, Cs)), Ps
       }
-      getIds(ss, Ms) {
-        const qs = this.getIdToRemoteIdMap(ss),
-          Ps = this.getRemoteIdToIdMap(ss);
-        return Ms.map((Ms => this.getId(ss, Ms, qs, Ps)))
+      getIds(ss, Cs) {
+        const ts = this.getIdToRemoteIdMap(ss),
+          ks = this.getRemoteIdToIdMap(ss);
+        return Cs.map((Cs => this.getId(ss, Cs, ts, ks)))
       }
-      getRemoteId(ss, Ms, qs) {
-        const Ps = qs || this.getRemoteIdToIdMap(ss);
-        if ("number" !== typeof Ms) return Ms;
-        const as = Ps.get(Ms);
-        return as || -1
+      getRemoteId(ss, Cs, ts) {
+        const ks = ts || this.getRemoteIdToIdMap(ss);
+        if ("number" !== typeof Cs) return Cs;
+        const os = ks.get(Cs);
+        return os || -1
       }
-      getRemoteIds(ss, Ms) {
-        const qs = this.getRemoteIdToIdMap(ss);
-        return Ms.map((Ms => this.getRemoteId(ss, Ms, qs)))
+      getRemoteIds(ss, Cs) {
+        const ts = this.getRemoteIdToIdMap(ss);
+        return Cs.map((Cs => this.getRemoteId(ss, Cs, ts)))
       }
       reset(ss) {
         if (!ss) return this.iframeIdToRemoteIdMap = new WeakMap, void(this.iframeRemoteIdToIdMap = new WeakMap);
         this.iframeIdToRemoteIdMap.delete(ss), this.iframeRemoteIdToIdMap.delete(ss)
       }
       getIdToRemoteIdMap(ss) {
-        let Ms = this.iframeIdToRemoteIdMap.get(ss);
-        return Ms || (Ms = new Map, this.iframeIdToRemoteIdMap.set(ss, Ms)), Ms
+        let Cs = this.iframeIdToRemoteIdMap.get(ss);
+        return Cs || (Cs = new Map, this.iframeIdToRemoteIdMap.set(ss, Cs)), Cs
       }
       getRemoteIdToIdMap(ss) {
-        let Ms = this.iframeRemoteIdToIdMap.get(ss);
-        return Ms || (Ms = new Map, this.iframeRemoteIdToIdMap.set(ss, Ms)), Ms
+        let Cs = this.iframeRemoteIdToIdMap.get(ss);
+        return Cs || (Cs = new Map, this.iframeRemoteIdToIdMap.set(ss, Cs)), Cs
       }
     }
-    class bg {
+    class pO {
       constructor(ss) {
-        Ys(this, "iframes", new WeakMap), Ys(this, "crossOriginIframeMap", new WeakMap), Ys(this, "crossOriginIframeMirror", new Yg(Ns)), Ys(this, "crossOriginIframeStyleMirror"), Ys(this, "crossOriginIframeRootIdMap", new WeakMap), Ys(this, "mirror"), Ys(this, "mutationCb"), Ys(this, "wrappedEmit"), Ys(this, "loadListener"), Ys(this, "stylesheetManager"), Ys(this, "recordCrossOriginIframes"), this.mutationCb = ss.mutationCb, this.wrappedEmit = ss.wrappedEmit, this.stylesheetManager = ss.stylesheetManager, this.recordCrossOriginIframes = ss.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new Yg(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = ss.mirror, this.recordCrossOriginIframes && window.addEventListener("message", this.handleMessage.bind(this))
+        Es(this, "iframes", new WeakMap), Es(this, "crossOriginIframeMap", new WeakMap), Es(this, "crossOriginIframeMirror", new hO(Is)), Es(this, "crossOriginIframeStyleMirror"), Es(this, "crossOriginIframeRootIdMap", new WeakMap), Es(this, "mirror"), Es(this, "mutationCb"), Es(this, "wrappedEmit"), Es(this, "loadListener"), Es(this, "stylesheetManager"), Es(this, "recordCrossOriginIframes"), this.mutationCb = ss.mutationCb, this.wrappedEmit = ss.wrappedEmit, this.stylesheetManager = ss.stylesheetManager, this.recordCrossOriginIframes = ss.recordCrossOriginIframes, this.crossOriginIframeStyleMirror = new hO(this.stylesheetManager.styleMirror.generateId.bind(this.stylesheetManager.styleMirror)), this.mirror = ss.mirror, this.recordCrossOriginIframes && window.addEventListener("message", this.handleMessage.bind(this))
       }
       addIframe(ss) {
         this.iframes.set(ss, !0), ss.contentWindow && this.crossOriginIframeMap.set(ss.contentWindow, ss)
@@ -8211,44 +8211,44 @@ export const modules = {
       addLoadListener(ss) {
         this.loadListener = ss
       }
-      attachIframe(ss, Ms) {
-        var qs, Ps;
+      attachIframe(ss, Cs) {
+        var ts, ks;
         this.mutationCb({
           adds: [{
             parentId: this.mirror.getId(ss),
             nextId: null,
-            node: Ms
+            node: Cs
           }],
           removes: [],
           texts: [],
           attributes: [],
           isAttachIframe: !0
-        }), this.recordCrossOriginIframes && (null == (qs = ss.contentWindow) || qs.addEventListener("message", this.handleMessage.bind(this))), null == (Ps = this.loadListener) || Ps.call(this, ss), ss.contentDocument && ss.contentDocument.adoptedStyleSheets && ss.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(ss.contentDocument.adoptedStyleSheets, this.mirror.getId(ss.contentDocument))
+        }), this.recordCrossOriginIframes && (null == (ts = ss.contentWindow) || ts.addEventListener("message", this.handleMessage.bind(this))), null == (ks = this.loadListener) || ks.call(this, ss), ss.contentDocument && ss.contentDocument.adoptedStyleSheets && ss.contentDocument.adoptedStyleSheets.length > 0 && this.stylesheetManager.adoptStyleSheets(ss.contentDocument.adoptedStyleSheets, this.mirror.getId(ss.contentDocument))
       }
       handleMessage(ss) {
-        const Ms = ss;
-        if ("rrweb" !== Ms.data.type || Ms.origin !== Ms.data.origin) return;
+        const Cs = ss;
+        if ("rrweb" !== Cs.data.type || Cs.origin !== Cs.data.origin) return;
         if (!ss.source) return;
-        const qs = this.crossOriginIframeMap.get(ss.source);
-        if (!qs) return;
-        const Ps = this.transformCrossOriginEvent(qs, Ms.data.event);
-        Ps && this.wrappedEmit(Ps, Ms.data.isCheckout)
+        const ts = this.crossOriginIframeMap.get(ss.source);
+        if (!ts) return;
+        const ks = this.transformCrossOriginEvent(ts, Cs.data.event);
+        ks && this.wrappedEmit(ks, Cs.data.isCheckout)
       }
-      transformCrossOriginEvent(ss, Ms) {
-        var qs;
-        switch (Ms.type) {
-          case Hb.FullSnapshot: {
-            this.crossOriginIframeMirror.reset(ss), this.crossOriginIframeStyleMirror.reset(ss), this.replaceIdOnNode(Ms.data.node, ss);
-            const qs = Ms.data.node.id;
-            return this.crossOriginIframeRootIdMap.set(ss, qs), this.patchRootIdOnNode(Ms.data.node, qs), {
-              timestamp: Ms.timestamp,
-              type: Hb.IncrementalSnapshot,
+      transformCrossOriginEvent(ss, Cs) {
+        var ts;
+        switch (Cs.type) {
+          case KP.FullSnapshot: {
+            this.crossOriginIframeMirror.reset(ss), this.crossOriginIframeStyleMirror.reset(ss), this.replaceIdOnNode(Cs.data.node, ss);
+            const ts = Cs.data.node.id;
+            return this.crossOriginIframeRootIdMap.set(ss, ts), this.patchRootIdOnNode(Cs.data.node, ts), {
+              timestamp: Cs.timestamp,
+              type: KP.IncrementalSnapshot,
               data: {
-                source: Kb.Mutation,
+                source: RP.Mutation,
                 adds: [{
                   parentId: this.mirror.getId(ss),
                   nextId: null,
-                  node: Ms.data.node
+                  node: Cs.data.node
                 }],
                 removes: [],
                 texts: [],
@@ -8257,105 +8257,105 @@ export const modules = {
               }
             }
           }
-          case Hb.Meta:
-          case Hb.Load:
-          case Hb.DomContentLoaded:
+          case KP.Meta:
+          case KP.Load:
+          case KP.DomContentLoaded:
             return !1;
-          case Hb.Plugin:
-            return Ms;
-          case Hb.Custom:
-            return this.replaceIds(Ms.data.payload, ss, ["id", "parentId", "previousId", "nextId"]), Ms;
-          case Hb.IncrementalSnapshot:
-            switch (Ms.data.source) {
-              case Kb.Mutation:
-                return Ms.data.adds.forEach((Ms => {
-                  this.replaceIds(Ms, ss, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(Ms.node, ss);
-                  const qs = this.crossOriginIframeRootIdMap.get(ss);
-                  qs && this.patchRootIdOnNode(Ms.node, qs)
-                })), Ms.data.removes.forEach((Ms => {
-                  this.replaceIds(Ms, ss, ["parentId", "id"])
-                })), Ms.data.attributes.forEach((Ms => {
-                  this.replaceIds(Ms, ss, ["id"])
-                })), Ms.data.texts.forEach((Ms => {
-                  this.replaceIds(Ms, ss, ["id"])
-                })), Ms;
-              case Kb.Drag:
-              case Kb.TouchMove:
-              case Kb.MouseMove:
-                return Ms.data.positions.forEach((Ms => {
-                  this.replaceIds(Ms, ss, ["id"])
-                })), Ms;
-              case Kb.ViewportResize:
+          case KP.Plugin:
+            return Cs;
+          case KP.Custom:
+            return this.replaceIds(Cs.data.payload, ss, ["id", "parentId", "previousId", "nextId"]), Cs;
+          case KP.IncrementalSnapshot:
+            switch (Cs.data.source) {
+              case RP.Mutation:
+                return Cs.data.adds.forEach((Cs => {
+                  this.replaceIds(Cs, ss, ["parentId", "nextId", "previousId"]), this.replaceIdOnNode(Cs.node, ss);
+                  const ts = this.crossOriginIframeRootIdMap.get(ss);
+                  ts && this.patchRootIdOnNode(Cs.node, ts)
+                })), Cs.data.removes.forEach((Cs => {
+                  this.replaceIds(Cs, ss, ["parentId", "id"])
+                })), Cs.data.attributes.forEach((Cs => {
+                  this.replaceIds(Cs, ss, ["id"])
+                })), Cs.data.texts.forEach((Cs => {
+                  this.replaceIds(Cs, ss, ["id"])
+                })), Cs;
+              case RP.Drag:
+              case RP.TouchMove:
+              case RP.MouseMove:
+                return Cs.data.positions.forEach((Cs => {
+                  this.replaceIds(Cs, ss, ["id"])
+                })), Cs;
+              case RP.ViewportResize:
                 return !1;
-              case Kb.MediaInteraction:
-              case Kb.MouseInteraction:
-              case Kb.Scroll:
-              case Kb.CanvasMutation:
-              case Kb.Input:
-                return this.replaceIds(Ms.data, ss, ["id"]), Ms;
-              case Kb.StyleSheetRule:
-              case Kb.StyleDeclaration:
-                return this.replaceIds(Ms.data, ss, ["id"]), this.replaceStyleIds(Ms.data, ss, ["styleId"]), Ms;
-              case Kb.Font:
-                return Ms;
-              case Kb.Selection:
-                return Ms.data.GJ.forEach((Ms => {
-                  this.replaceIds(Ms, ss, ["start", "end"])
-                })), Ms;
-              case Kb.AdoptedStyleSheet:
-                return this.replaceIds(Ms.data, ss, ["id"]), this.replaceStyleIds(Ms.data, ss, ["styleIds"]), null == (qs = Ms.data.styles) || qs.forEach((Ms => {
-                  this.replaceStyleIds(Ms, ss, ["styleId"])
-                })), Ms
+              case RP.MediaInteraction:
+              case RP.MouseInteraction:
+              case RP.Scroll:
+              case RP.CanvasMutation:
+              case RP.Input:
+                return this.replaceIds(Cs.data, ss, ["id"]), Cs;
+              case RP.StyleSheetRule:
+              case RP.StyleDeclaration:
+                return this.replaceIds(Cs.data, ss, ["id"]), this.replaceStyleIds(Cs.data, ss, ["styleId"]), Cs;
+              case RP.Font:
+                return Cs;
+              case RP.Selection:
+                return Cs.data.LT.forEach((Cs => {
+                  this.replaceIds(Cs, ss, ["start", "end"])
+                })), Cs;
+              case RP.AdoptedStyleSheet:
+                return this.replaceIds(Cs.data, ss, ["id"]), this.replaceStyleIds(Cs.data, ss, ["styleIds"]), null == (ts = Cs.data.styles) || ts.forEach((Cs => {
+                  this.replaceStyleIds(Cs, ss, ["styleId"])
+                })), Cs
             }
         }
         return !1
       }
-      replace(ss, Ms, qs, Ps) {
-        for (const as of Ps)(Array.isArray(Ms[as]) || "number" === typeof Ms[as]) && (Array.isArray(Ms[as]) ? Ms[as] = ss.getIds(qs, Ms[as]) : Ms[as] = ss.getId(qs, Ms[as]));
-        return Ms
+      replace(ss, Cs, ts, ks) {
+        for (const os of ks)(Array.isArray(Cs[os]) || "number" === typeof Cs[os]) && (Array.isArray(Cs[os]) ? Cs[os] = ss.getIds(ts, Cs[os]) : Cs[os] = ss.getId(ts, Cs[os]));
+        return Cs
       }
-      replaceIds(ss, Ms, qs) {
-        return this.replace(this.crossOriginIframeMirror, ss, Ms, qs)
+      replaceIds(ss, Cs, ts) {
+        return this.replace(this.crossOriginIframeMirror, ss, Cs, ts)
       }
-      replaceStyleIds(ss, Ms, qs) {
-        return this.replace(this.crossOriginIframeStyleMirror, ss, Ms, qs)
+      replaceStyleIds(ss, Cs, ts) {
+        return this.replace(this.crossOriginIframeStyleMirror, ss, Cs, ts)
       }
-      replaceIdOnNode(ss, Ms) {
-        this.replaceIds(ss, Ms, ["id", "rootId"]), "childNodes" in ss && ss.childNodes.forEach((ss => {
-          this.replaceIdOnNode(ss, Ms)
+      replaceIdOnNode(ss, Cs) {
+        this.replaceIds(ss, Cs, ["id", "rootId"]), "childNodes" in ss && ss.childNodes.forEach((ss => {
+          this.replaceIdOnNode(ss, Cs)
         }))
       }
-      patchRootIdOnNode(ss, Ms) {
-        ss.type === Tb.Document || ss.rootId || (ss.rootId = Ms), "childNodes" in ss && ss.childNodes.forEach((ss => {
-          this.patchRootIdOnNode(ss, Ms)
+      patchRootIdOnNode(ss, Cs) {
+        ss.type === iP.Document || ss.rootId || (ss.rootId = Cs), "childNodes" in ss && ss.childNodes.forEach((ss => {
+          this.patchRootIdOnNode(ss, Cs)
         }))
       }
     }
-    class gg {
+    class xO {
       constructor(ss) {
-        Ys(this, "shadowDoms", new WeakSet), Ys(this, "mutationCb"), Ys(this, "scrollCb"), Ys(this, "bypassOptions"), Ys(this, "mirror"), Ys(this, "restoreHandlers", []), this.mutationCb = ss.mutationCb, this.scrollCb = ss.scrollCb, this.bypassOptions = ss.bypassOptions, this.mirror = ss.mirror, this.init()
+        Es(this, "shadowDoms", new WeakSet), Es(this, "mutationCb"), Es(this, "scrollCb"), Es(this, "bypassOptions"), Es(this, "mirror"), Es(this, "restoreHandlers", []), this.mutationCb = ss.mutationCb, this.scrollCb = ss.scrollCb, this.bypassOptions = ss.bypassOptions, this.mirror = ss.mirror, this.init()
       }
       init() {
         this.reset(), this.patchAttachShadow(Element, document)
       }
-      addShadowRoot(ss, Ms) {
-        if (!Qs(ss)) return;
+      addShadowRoot(ss, Cs) {
+        if (!us(ss)) return;
         if (this.shadowDoms.has(ss)) return;
         this.shadowDoms.add(ss);
-        const [qs] = ub({
+        const [ts] = mP({
           ...this.bypassOptions,
-          doc: Ms,
+          doc: Cs,
           mutationCb: this.mutationCb,
           mirror: this.mirror,
           shadowDomManager: this
         }, ss);
-        this.restoreHandlers.push((() => qs.disconnect())), this.restoreHandlers.push(wb({
+        this.restoreHandlers.push((() => ts.disconnect())), this.restoreHandlers.push(sO({
           ...this.bypassOptions,
           scrollCb: this.scrollCb,
           doc: ss,
           mirror: this.mirror
         })), setTimeout((() => {
-          ss.adoptedStyleSheets && ss.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(ss.adoptedStyleSheets, this.mirror.getId(mY.host(ss))), this.restoreHandlers.push(Mg({
+          ss.adoptedStyleSheets && ss.adoptedStyleSheets.length > 0 && this.bypassOptions.stylesheetManager.adoptStyleSheets(ss.adoptedStyleSheets, this.mirror.getId(kP.host(ss))), this.restoreHandlers.push(EO({
             mirror: this.mirror,
             stylesheetManager: this.bypassOptions.stylesheetManager
           }, ss))
@@ -8364,13 +8364,13 @@ export const modules = {
       observeAttachShadow(ss) {
         ss.contentWindow && ss.contentDocument && this.patchAttachShadow(ss.contentWindow.Element, ss.contentDocument)
       }
-      patchAttachShadow(ss, Ms) {
-        const qs = this;
-        this.restoreHandlers.push(jY(ss.prototype, "attachShadow", (function(ss) {
-          return function(Ps) {
-            const as = ss.call(this, Ps),
-              Ys = mY.shadowRoot(this);
-            return Ys && pb(this) && qs.addShadowRoot(Ys, Ms), as
+      patchAttachShadow(ss, Cs) {
+        const ts = this;
+        this.restoreHandlers.push(tP(ss.prototype, "attachShadow", (function(ss) {
+          return function(ks) {
+            const os = ss.call(this, ks),
+              Es = kP.shadowRoot(this);
+            return Es && cP(this) && ts.addShadowRoot(Es, Cs), os
           }
         })))
       }
@@ -8378,24 +8378,24 @@ export const modules = {
         this.restoreHandlers.forEach((ss => {
           try {
             ss()
-          } catch (Ms) {}
+          } catch (Cs) {}
         })), this.restoreHandlers = [], this.shadowDoms = new WeakSet
       }
     }
-    for (var vg = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", Fg = "undefined" === typeof Uint8Array ? [] : new Uint8Array(256), zg = 0; zg < 64; zg++) Fg[vg.charCodeAt(zg)] = zg;
-    const Xg = new Map;
-    const dg = (ss, Ms, qs) => {
-      if (!ss || !Og(ss, Ms) && "object" !== typeof ss) return;
-      const Ps = function(ss, Ms) {
-        let qs = Xg.get(ss);
-        return qs || (qs = new Map, Xg.set(ss, qs)), qs.has(Ms) || qs.set(Ms, []), qs.get(Ms)
-      }(qs, ss.constructor.name);
-      let as = Ps.indexOf(ss);
-      return -1 === as && (as = Ps.length, Ps.push(ss)), as
+    for (var DO = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", qO = "undefined" === typeof Uint8Array ? [] : new Uint8Array(256), fO = 0; fO < 64; fO++) qO[DO.charCodeAt(fO)] = fO;
+    const HO = new Map;
+    const TO = (ss, Cs, ts) => {
+      if (!ss || !XO(ss, Cs) && "object" !== typeof ss) return;
+      const ks = function(ss, Cs) {
+        let ts = HO.get(ss);
+        return ts || (ts = new Map, HO.set(ss, ts)), ts.has(Cs) || ts.set(Cs, []), ts.get(Cs)
+      }(ts, ss.constructor.name);
+      let os = ks.indexOf(ss);
+      return -1 === os && (os = ks.length, ks.push(ss)), os
     };
 
-    function og(ss, Ms, qs) {
-      if (ss instanceof Array) return ss.map((ss => og(ss, Ms, qs)));
+    function MO(ss, Cs, ts) {
+      if (ss instanceof Array) return ss.map((ss => MO(ss, Cs, ts)));
       if (null === ss) return ss;
       if (ss instanceof Float32Array || ss instanceof Float64Array || ss instanceof Int32Array || ss instanceof Uint32Array || ss instanceof Uint8Array || ss instanceof Uint16Array || ss instanceof Int16Array || ss instanceof Int8Array || ss instanceof Uint8ClampedArray) {
         return {
@@ -8407,28 +8407,28 @@ export const modules = {
         return {
           rr_type: ss.constructor.name,
           base64: function(ss) {
-            var Ms, qs = new Uint8Array(ss),
-              Ps = qs.length,
-              as = "";
-            for (Ms = 0; Ms < Ps; Ms += 3) as += vg[qs[Ms] >> 2], as += vg[(3 & qs[Ms]) << 4 | qs[Ms + 1] >> 4], as += vg[(15 & qs[Ms + 1]) << 2 | qs[Ms + 2] >> 6], as += vg[63 & qs[Ms + 2]];
-            return Ps % 3 === 2 ? as = as.substring(0, as.length - 1) + "=" : Ps % 3 === 1 && (as = as.substring(0, as.length - 2) + "=="), as
+            var Cs, ts = new Uint8Array(ss),
+              ks = ts.length,
+              os = "";
+            for (Cs = 0; Cs < ks; Cs += 3) os += DO[ts[Cs] >> 2], os += DO[(3 & ts[Cs]) << 4 | ts[Cs + 1] >> 4], os += DO[(15 & ts[Cs + 1]) << 2 | ts[Cs + 2] >> 6], os += DO[63 & ts[Cs + 2]];
+            return ks % 3 === 2 ? os = os.substring(0, os.length - 1) + "=" : ks % 3 === 1 && (os = os.substring(0, os.length - 2) + "=="), os
           }(ss)
         }
       }
       if (ss instanceof DataView) {
         return {
           rr_type: ss.constructor.name,
-          args: [og(ss.buffer, Ms, qs), ss.byteOffset, ss.byteLength]
+          args: [MO(ss.buffer, Cs, ts), ss.byteOffset, ss.byteLength]
         }
       }
       if (ss instanceof HTMLImageElement) {
-        const Ms = ss.constructor.name,
+        const Cs = ss.constructor.name,
           {
-            src: qs
+            src: ts
           } = ss;
         return {
-          rr_type: Ms,
-          src: qs
+          rr_type: Cs,
+          src: ts
         }
       }
       if (ss instanceof HTMLCanvasElement) {
@@ -8440,132 +8440,132 @@ export const modules = {
       if (ss instanceof ImageData) {
         return {
           rr_type: ss.constructor.name,
-          args: [og(ss.data, Ms, qs), ss.width, ss.height]
+          args: [MO(ss.data, Cs, ts), ss.width, ss.height]
         }
       }
-      if (Og(ss, Ms) || "object" === typeof ss) {
+      if (XO(ss, Cs) || "object" === typeof ss) {
         return {
           rr_type: ss.constructor.name,
-          index: dg(ss, Ms, qs)
+          index: TO(ss, Cs, ts)
         }
       }
       return ss
     }
-    const Bg = (ss, Ms, qs) => ss.map((ss => og(ss, Ms, qs))),
-      Og = (ss, Ms) => {
-        const qs = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((ss => "function" === typeof Ms[ss]));
-        return Boolean(qs.find((qs => ss instanceof Ms[qs])))
+    const wO = (ss, Cs, ts) => ss.map((ss => MO(ss, Cs, ts))),
+      XO = (ss, Cs) => {
+        const ts = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject", "WebGLVertexArrayObjectOES"].filter((ss => "function" === typeof Cs[ss]));
+        return Boolean(ts.find((ts => ss instanceof Cs[ts])))
       };
 
-    function Jg(ss, Ms, qs, Ps) {
-      const as = [];
+    function AO(ss, Cs, ts, ks) {
+      const os = [];
       try {
-        const Ys = jY(ss.HTMLCanvasElement.prototype, "getContext", (function(ss) {
-          return function(as) {
-            for (var Ys = arguments.length, bs = new Array(Ys > 1 ? Ys - 1 : 0), gs = 1; gs < Ys; gs++) bs[gs - 1] = arguments[gs];
-            if (!Fb(this, Ms, qs, !0)) {
+        const Es = tP(ss.HTMLCanvasElement.prototype, "getContext", (function(ss) {
+          return function(os) {
+            for (var Es = arguments.length, Ps = new Array(Es > 1 ? Es - 1 : 0), Os = 1; Os < Es; Os++) Ps[Os - 1] = arguments[Os];
+            if (!qP(this, Cs, ts, !0)) {
               const ss = function(ss) {
                 return "experimental-webgl" === ss ? "webgl" : ss
-              }(as);
-              if ("__context" in this || (this.__context = ss), Ps && ["webgl", "webgl2"].includes(ss))
-                if (bs[0] && "object" === typeof bs[0]) {
-                  const ss = bs[0];
+              }(os);
+              if ("__context" in this || (this.__context = ss), ks && ["webgl", "webgl2"].includes(ss))
+                if (Ps[0] && "object" === typeof Ps[0]) {
+                  const ss = Ps[0];
                   ss.preserveDrawingBuffer || (ss.preserveDrawingBuffer = !0)
-                } else bs.splice(0, 1, {
+                } else Ps.splice(0, 1, {
                   preserveDrawingBuffer: !0
                 })
             }
-            return ss.apply(this, [as, ...bs])
+            return ss.apply(this, [os, ...Ps])
           }
         }));
-        as.push(Ys)
+        os.push(Es)
       } catch {
         console.error("failed to patch HTMLCanvasElement.prototype.getContext")
       }
       return () => {
-        as.forEach((ss => ss()))
+        os.forEach((ss => ss()))
       }
     }
 
-    function ig(ss, Ms, qs, Ps, as, Ys) {
-      const bs = [],
-        gs = Object.getOwnPropertyNames(ss);
-      for (const vs of gs)
-        if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(vs)) try {
-          if ("function" !== typeof ss[vs]) continue;
-          const gs = jY(ss, vs, (function(ss) {
+    function SO(ss, Cs, ts, ks, os, Es) {
+      const Ps = [],
+        Os = Object.getOwnPropertyNames(ss);
+      for (const zs of Os)
+        if (!["isContextLost", "canvas", "drawingBufferWidth", "drawingBufferHeight"].includes(zs)) try {
+          if ("function" !== typeof ss[zs]) continue;
+          const Os = tP(ss, zs, (function(ss) {
             return function() {
-              for (var bs = arguments.length, gs = new Array(bs), Fs = 0; Fs < bs; Fs++) gs[Fs] = arguments[Fs];
-              const zs = ss.apply(this, gs);
-              if (dg(zs, Ys, this), "tagName" in this.canvas && !Fb(this.canvas, Ps, as, !0)) {
-                const ss = Bg(gs, Ys, this),
-                  Ps = {
-                    type: Ms,
-                    property: vs,
+              for (var Ps = arguments.length, Os = new Array(Ps), hs = 0; hs < Ps; hs++) Os[hs] = arguments[hs];
+              const ps = ss.apply(this, Os);
+              if (TO(ps, Es, this), "tagName" in this.canvas && !qP(this.canvas, ks, os, !0)) {
+                const ss = wO(Os, Es, this),
+                  ks = {
+                    type: Cs,
+                    property: zs,
                     args: ss
                   };
-                qs(this.canvas, Ps)
+                ts(this.canvas, ks)
               }
-              return zs
+              return ps
             }
           }));
-          bs.push(gs)
+          Ps.push(Os)
         } catch {
-          const Ps = ab(ss, vs, {
+          const ks = zP(ss, zs, {
             set(ss) {
-              qs(this.canvas, {
-                type: Ms,
-                property: vs,
+              ts(this.canvas, {
+                type: Cs,
+                property: zs,
                 args: [ss],
                 setter: !0
               })
             }
           });
-          bs.push(Ps)
+          Ps.push(ks)
         }
-      return bs
+      return Ps
     }
-    const Dg = '(function() {\n  "use strict";\n  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n  var lookup = typeof Uint8Array === "undefined" ? [] : new Uint8Array(256);\n  for (var i = 0; i < chars.length; i++) {\n    lookup[chars.charCodeAt(i)] = i;\n  }\n  var encode = function(arraybuffer) {\n    var bytes = new Uint8Array(arraybuffer), i2, len = bytes.length, base64 = "";\n    for (i2 = 0; i2 < len; i2 += 3) {\n      base64 += chars[bytes[i2] >> 2];\n      base64 += chars[(bytes[i2] & 3) << 4 | bytes[i2 + 1] >> 4];\n      base64 += chars[(bytes[i2 + 1] & 15) << 2 | bytes[i2 + 2] >> 6];\n      base64 += chars[bytes[i2 + 2] & 63];\n    }\n    if (len % 3 === 2) {\n      base64 = base64.substring(0, base64.length - 1) + "=";\n    } else if (len % 3 === 1) {\n      base64 = base64.substring(0, base64.length - 2) + "==";\n    }\n    return base64;\n  };\n  const lastBlobMap = /* @__PURE__ */ new Map();\n  const transparentBlobMap = /* @__PURE__ */ new Map();\n  async function getTransparentBlobFor(width, height, dataURLOptions) {\n    const id = `${width}-${height}`;\n    if ("OffscreenCanvas" in globalThis) {\n      if (transparentBlobMap.has(id)) return transparentBlobMap.get(id);\n      const offscreen = new OffscreenCanvas(width, height);\n      offscreen.getContext("2d");\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      transparentBlobMap.set(id, base64);\n      return base64;\n    } else {\n      return "";\n    }\n  }\n  const worker = self;\n  worker.onmessage = async function(e) {\n    if ("OffscreenCanvas" in globalThis) {\n      const { id, bitmap, width, height, dataURLOptions } = e.data;\n      const transparentBase64 = getTransparentBlobFor(\n        width,\n        height,\n        dataURLOptions\n      );\n      const offscreen = new OffscreenCanvas(width, height);\n      const ctx = offscreen.getContext("2d");\n      ctx.drawImage(bitmap, 0, 0);\n      bitmap.close();\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const type = blob.type;\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      if (!lastBlobMap.has(id) && await transparentBase64 === base64) {\n        lastBlobMap.set(id, base64);\n        return worker.postMessage({ id });\n      }\n      if (lastBlobMap.get(id) === base64) return worker.postMessage({ id });\n      worker.postMessage({\n        id,\n        type,\n        base64,\n        width,\n        height\n      });\n      lastBlobMap.set(id, base64);\n    } else {\n      return worker.postMessage({ id: e.data.id });\n    }\n  };\n})();\n//# sourceMappingURL=image-bitmap-data-url-worker-IJpC7g_b.js.map\n',
-      tg = "undefined" !== typeof self && self.Blob && new Blob([Dg], {
+    const uO = '(function() {\n  "use strict";\n  var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";\n  var lookup = typeof Uint8Array === "undefined" ? [] : new Uint8Array(256);\n  for (var i = 0; i < chars.length; i++) {\n    lookup[chars.charCodeAt(i)] = i;\n  }\n  var encode = function(arraybuffer) {\n    var bytes = new Uint8Array(arraybuffer), i2, len = bytes.length, base64 = "";\n    for (i2 = 0; i2 < len; i2 += 3) {\n      base64 += chars[bytes[i2] >> 2];\n      base64 += chars[(bytes[i2] & 3) << 4 | bytes[i2 + 1] >> 4];\n      base64 += chars[(bytes[i2 + 1] & 15) << 2 | bytes[i2 + 2] >> 6];\n      base64 += chars[bytes[i2 + 2] & 63];\n    }\n    if (len % 3 === 2) {\n      base64 = base64.substring(0, base64.length - 1) + "=";\n    } else if (len % 3 === 1) {\n      base64 = base64.substring(0, base64.length - 2) + "==";\n    }\n    return base64;\n  };\n  const lastBlobMap = /* @__PURE__ */ new Map();\n  const transparentBlobMap = /* @__PURE__ */ new Map();\n  async function getTransparentBlobFor(width, height, dataURLOptions) {\n    const id = `${width}-${height}`;\n    if ("OffscreenCanvas" in globalThis) {\n      if (transparentBlobMap.has(id)) return transparentBlobMap.get(id);\n      const offscreen = new OffscreenCanvas(width, height);\n      offscreen.getContext("2d");\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      transparentBlobMap.set(id, base64);\n      return base64;\n    } else {\n      return "";\n    }\n  }\n  const worker = self;\n  worker.onmessage = async function(e) {\n    if ("OffscreenCanvas" in globalThis) {\n      const { id, bitmap, width, height, dataURLOptions } = e.data;\n      const transparentBase64 = getTransparentBlobFor(\n        width,\n        height,\n        dataURLOptions\n      );\n      const offscreen = new OffscreenCanvas(width, height);\n      const ctx = offscreen.getContext("2d");\n      ctx.drawImage(bitmap, 0, 0);\n      bitmap.close();\n      const blob = await offscreen.convertToBlob(dataURLOptions);\n      const type = blob.type;\n      const arrayBuffer = await blob.arrayBuffer();\n      const base64 = encode(arrayBuffer);\n      if (!lastBlobMap.has(id) && await transparentBase64 === base64) {\n        lastBlobMap.set(id, base64);\n        return worker.postMessage({ id });\n      }\n      if (lastBlobMap.get(id) === base64) return worker.postMessage({ id });\n      worker.postMessage({\n        id,\n        type,\n        base64,\n        width,\n        height\n      });\n      lastBlobMap.set(id, base64);\n    } else {\n      return worker.postMessage({ id: e.data.id });\n    }\n  };\n})();\n//# sourceMappingURL=image-bitmap-data-url-worker-IJpC7g_b.js.map\n',
+      nO = "undefined" !== typeof self && self.Blob && new Blob([uO], {
         type: "text/javascript;charset=utf-8"
       });
 
-    function Gg(ss) {
-      let Ms;
+    function vO(ss) {
+      let Cs;
       try {
-        if (Ms = tg && (self.URL || self.webkitURL).createObjectURL(tg), !Ms) throw "";
-        const qs = new Worker(Ms, {
+        if (Cs = nO && (self.URL || self.webkitURL).createObjectURL(nO), !Cs) throw "";
+        const ts = new Worker(Cs, {
           name: null == ss ? void 0 : ss.name
         });
-        return qs.addEventListener("error", (() => {
-          (self.URL || self.webkitURL).revokeObjectURL(Ms)
-        })), qs
-      } catch (qs) {
-        return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(Dg), {
+        return ts.addEventListener("error", (() => {
+          (self.URL || self.webkitURL).revokeObjectURL(Cs)
+        })), ts
+      } catch (ts) {
+        return new Worker("data:text/javascript;charset=utf-8," + encodeURIComponent(uO), {
           name: null == ss ? void 0 : ss.name
         })
       } finally {
-        Ms && (self.URL || self.webkitURL).revokeObjectURL(Ms)
+        Cs && (self.URL || self.webkitURL).revokeObjectURL(Cs)
       }
     }
-    class Zg {
+    class lO {
       constructor(ss) {
-        Ys(this, "pendingCanvasMutations", new Map), Ys(this, "rafStamps", {
+        Es(this, "pendingCanvasMutations", new Map), Es(this, "rafStamps", {
           latestId: 0,
           invokeId: null
-        }), Ys(this, "mirror"), Ys(this, "mutationCb"), Ys(this, "resetObservers"), Ys(this, "frozen", !1), Ys(this, "locked", !1), Ys(this, "processMutation", ((ss, Ms) => {
-          !(this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId) && this.rafStamps.invokeId || (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(ss) || this.pendingCanvasMutations.set(ss, []), this.pendingCanvasMutations.get(ss).push(Ms)
+        }), Es(this, "mirror"), Es(this, "mutationCb"), Es(this, "resetObservers"), Es(this, "frozen", !1), Es(this, "locked", !1), Es(this, "processMutation", ((ss, Cs) => {
+          !(this.rafStamps.invokeId && this.rafStamps.latestId !== this.rafStamps.invokeId) && this.rafStamps.invokeId || (this.rafStamps.invokeId = this.rafStamps.latestId), this.pendingCanvasMutations.has(ss) || this.pendingCanvasMutations.set(ss, []), this.pendingCanvasMutations.get(ss).push(Cs)
         }));
         const {
-          sampling: Ms = "all",
-          win: qs,
-          blockClass: Ps,
-          blockSelector: as,
-          recordCanvas: bs,
-          dataURLOptions: gs
+          sampling: Cs = "all",
+          win: ts,
+          blockClass: ks,
+          blockSelector: os,
+          recordCanvas: Ps,
+          dataURLOptions: Os
         } = ss;
-        this.mutationCb = ss.mutationCb, this.mirror = ss.mirror, bs && "all" === Ms && this.initCanvasMutationObserver(qs, Ps, as), bs && "number" === typeof Ms && this.initCanvasFPSObserver(Ms, qs, Ps, as, {
-          dataURLOptions: gs
+        this.mutationCb = ss.mutationCb, this.mirror = ss.mirror, Ps && "all" === Cs && this.initCanvasMutationObserver(ts, ks, os), Ps && "number" === typeof Cs && this.initCanvasFPSObserver(Cs, ts, ks, os, {
+          dataURLOptions: Os
         })
       }
       reset() {
@@ -8583,27 +8583,27 @@ export const modules = {
       unlock() {
         this.locked = !1
       }
-      initCanvasFPSObserver(ss, Ms, qs, Ps, as) {
-        const Ys = Jg(Ms, qs, Ps, !0),
-          bs = new Map,
-          gs = new Gg;
-        gs.onmessage = ss => {
+      initCanvasFPSObserver(ss, Cs, ts, ks, os) {
+        const Es = AO(Cs, ts, ks, !0),
+          Ps = new Map,
+          Os = new vO;
+        Os.onmessage = ss => {
           const {
-            id: Ms
+            id: Cs
           } = ss.data;
-          if (bs.set(Ms, !1), !("base64" in ss.data)) return;
+          if (Ps.set(Cs, !1), !("base64" in ss.data)) return;
           const {
-            base64: qs,
-            type: Ps,
-            width: as,
-            height: Ys
+            base64: ts,
+            type: ks,
+            width: os,
+            height: Es
           } = ss.data;
           this.mutationCb({
-            id: Ms,
-            type: kb["2D"],
+            id: Cs,
+            type: UP["2D"],
             commands: [{
               property: "clearRect",
-              args: [0, 0, as, Ys]
+              args: [0, 0, os, Es]
             }, {
               property: "drawImage",
               args: [{
@@ -8612,245 +8612,245 @@ export const modules = {
                   rr_type: "Blob",
                   data: [{
                     rr_type: "ArrayBuffer",
-                    base64: qs
+                    base64: ts
                   }],
-                  type: Ps
+                  type: ks
                 }]
               }, 0, 0]
             }]
           })
         };
-        const vs = 1e3 / ss;
-        let Fs, zs = 0;
-        const Xs = ss => {
-          zs && ss - zs < vs || (zs = ss, (() => {
+        const zs = 1e3 / ss;
+        let hs, ps = 0;
+        const xs = ss => {
+          ps && ss - ps < zs || (ps = ss, (() => {
             const ss = [];
-            return Ms.document.querySelectorAll("canvas").forEach((Ms => {
-              Fb(Ms, qs, Ps, !0) || ss.push(Ms)
+            return Cs.document.querySelectorAll("canvas").forEach((Cs => {
+              qP(Cs, ts, ks, !0) || ss.push(Cs)
             })), ss
           })().forEach((async ss => {
-            var Ms;
-            const qs = this.mirror.getId(ss);
-            if (bs.get(qs)) return;
+            var Cs;
+            const ts = this.mirror.getId(ss);
+            if (Ps.get(ts)) return;
             if (0 === ss.width || 0 === ss.height) return;
-            if (bs.set(qs, !0), ["webgl", "webgl2"].includes(ss.__context)) {
-              const qs = ss.getContext(ss.__context);
-              !1 === (null == (Ms = null == qs ? void 0 : qs.getContextAttributes()) ? void 0 : Ms.preserveDrawingBuffer) && qs.clear(qs.COLOR_BUFFER_BIT)
+            if (Ps.set(ts, !0), ["webgl", "webgl2"].includes(ss.__context)) {
+              const ts = ss.getContext(ss.__context);
+              !1 === (null == (Cs = null == ts ? void 0 : ts.getContextAttributes()) ? void 0 : Cs.preserveDrawingBuffer) && ts.clear(ts.COLOR_BUFFER_BIT)
             }
-            const Ps = await createImageBitmap(ss);
-            gs.postMessage({
-              id: qs,
-              bitmap: Ps,
+            const ks = await createImageBitmap(ss);
+            Os.postMessage({
+              id: ts,
+              bitmap: ks,
               width: ss.width,
               height: ss.height,
-              dataURLOptions: as.dataURLOptions
-            }, [Ps])
-          }))), Fs = requestAnimationFrame(Xs)
+              dataURLOptions: os.dataURLOptions
+            }, [ks])
+          }))), hs = requestAnimationFrame(xs)
         };
-        Fs = requestAnimationFrame(Xs), this.resetObservers = () => {
-          Ys(), cancelAnimationFrame(Fs)
+        hs = requestAnimationFrame(xs), this.resetObservers = () => {
+          Es(), cancelAnimationFrame(hs)
         }
       }
-      initCanvasMutationObserver(ss, Ms, qs) {
+      initCanvasMutationObserver(ss, Cs, ts) {
         this.startRAFTimestamping(), this.startPendingCanvasMutationFlusher();
-        const Ps = Jg(ss, Ms, qs, !1),
-          as = function(ss, Ms, qs, Ps) {
-            const as = [],
-              Ys = Object.getOwnPropertyNames(Ms.CanvasRenderingContext2D.prototype);
-            for (const bs of Ys) try {
-              if ("function" !== typeof Ms.CanvasRenderingContext2D.prototype[bs]) continue;
-              const Ys = jY(Ms.CanvasRenderingContext2D.prototype, bs, (function(as) {
+        const ks = AO(ss, Cs, ts, !1),
+          os = function(ss, Cs, ts, ks) {
+            const os = [],
+              Es = Object.getOwnPropertyNames(Cs.CanvasRenderingContext2D.prototype);
+            for (const Ps of Es) try {
+              if ("function" !== typeof Cs.CanvasRenderingContext2D.prototype[Ps]) continue;
+              const Es = tP(Cs.CanvasRenderingContext2D.prototype, Ps, (function(os) {
                 return function() {
-                  for (var Ys = arguments.length, gs = new Array(Ys), vs = 0; vs < Ys; vs++) gs[vs] = arguments[vs];
-                  return Fb(this.canvas, qs, Ps, !0) || setTimeout((() => {
-                    const qs = Bg(gs, Ms, this);
+                  for (var Es = arguments.length, Os = new Array(Es), zs = 0; zs < Es; zs++) Os[zs] = arguments[zs];
+                  return qP(this.canvas, ts, ks, !0) || setTimeout((() => {
+                    const ts = wO(Os, Cs, this);
                     ss(this.canvas, {
-                      type: kb["2D"],
-                      property: bs,
-                      args: qs
+                      type: UP["2D"],
+                      property: Ps,
+                      args: ts
                     })
-                  }), 0), as.apply(this, gs)
+                  }), 0), os.apply(this, Os)
                 }
               }));
-              as.push(Ys)
+              os.push(Es)
             } catch {
-              const qs = ab(Ms.CanvasRenderingContext2D.prototype, bs, {
-                set(Ms) {
+              const ts = zP(Cs.CanvasRenderingContext2D.prototype, Ps, {
+                set(Cs) {
                   ss(this.canvas, {
-                    type: kb["2D"],
-                    property: bs,
-                    args: [Ms],
+                    type: UP["2D"],
+                    property: Ps,
+                    args: [Cs],
                     setter: !0
                   })
                 }
               });
-              as.push(qs)
+              os.push(ts)
             }
             return () => {
-              as.forEach((ss => ss()))
+              os.forEach((ss => ss()))
             }
-          }(this.processMutation.bind(this), ss, Ms, qs),
-          Ys = function(ss, Ms, qs, Ps) {
-            const as = [];
-            return "undefined" !== typeof Ms.WebGLRenderingContext && as.push(...ig(Ms.WebGLRenderingContext.prototype, kb.WebGL, ss, qs, Ps, Ms)), "undefined" !== typeof Ms.WebGL2RenderingContext && as.push(...ig(Ms.WebGL2RenderingContext.prototype, kb.WebGL2, ss, qs, Ps, Ms)), () => {
-              as.forEach((ss => ss()))
+          }(this.processMutation.bind(this), ss, Cs, ts),
+          Es = function(ss, Cs, ts, ks) {
+            const os = [];
+            return "undefined" !== typeof Cs.WebGLRenderingContext && os.push(...SO(Cs.WebGLRenderingContext.prototype, UP.WebGL, ss, ts, ks, Cs)), "undefined" !== typeof Cs.WebGL2RenderingContext && os.push(...SO(Cs.WebGL2RenderingContext.prototype, UP.WebGL2, ss, ts, ks, Cs)), () => {
+              os.forEach((ss => ss()))
             }
-          }(this.processMutation.bind(this), ss, Ms, qs);
+          }(this.processMutation.bind(this), ss, Cs, ts);
         this.resetObservers = () => {
-          Ps(), as(), Ys()
+          ks(), os(), Es()
         }
       }
       startPendingCanvasMutationFlusher() {
         requestAnimationFrame((() => this.flushPendingCanvasMutations()))
       }
       startRAFTimestamping() {
-        const ss = Ms => {
-          this.rafStamps.latestId = Ms, requestAnimationFrame(ss)
+        const ss = Cs => {
+          this.rafStamps.latestId = Cs, requestAnimationFrame(ss)
         };
         requestAnimationFrame(ss)
       }
       flushPendingCanvasMutations() {
-        this.pendingCanvasMutations.forEach(((ss, Ms) => {
-          const qs = this.mirror.getId(Ms);
-          this.flushPendingCanvasMutationFor(Ms, qs)
+        this.pendingCanvasMutations.forEach(((ss, Cs) => {
+          const ts = this.mirror.getId(Cs);
+          this.flushPendingCanvasMutationFor(Cs, ts)
         })), requestAnimationFrame((() => this.flushPendingCanvasMutations()))
       }
-      flushPendingCanvasMutationFor(ss, Ms) {
+      flushPendingCanvasMutationFor(ss, Cs) {
         if (this.frozen || this.locked) return;
-        const qs = this.pendingCanvasMutations.get(ss);
-        if (!qs || -1 === Ms) return;
-        const Ps = qs.map((ss => {
+        const ts = this.pendingCanvasMutations.get(ss);
+        if (!ts || -1 === Cs) return;
+        const ks = ts.map((ss => {
             const {
-              type: Ms,
-              ...qs
+              type: Cs,
+              ...ts
             } = ss;
-            return qs
+            return ts
           })),
           {
-            type: as
-          } = qs[0];
+            type: os
+          } = ts[0];
         this.mutationCb({
-          id: Ms,
-          type: as,
-          commands: Ps
+          id: Cs,
+          type: os,
+          commands: ks
         }), this.pendingCanvasMutations.delete(ss)
       }
     }
-    class Ug {
+    class VO {
       constructor(ss) {
-        Ys(this, "trackedLinkElements", new WeakSet), Ys(this, "mutationCb"), Ys(this, "adoptedStyleSheetCb"), Ys(this, "styleMirror", new Wb), this.mutationCb = ss.mutationCb, this.adoptedStyleSheetCb = ss.adoptedStyleSheetCb
+        Es(this, "trackedLinkElements", new WeakSet), Es(this, "mutationCb"), Es(this, "adoptedStyleSheetCb"), Es(this, "styleMirror", new aP), this.mutationCb = ss.mutationCb, this.adoptedStyleSheetCb = ss.adoptedStyleSheetCb
       }
-      attachLinkElement(ss, Ms) {
-        "_cssText" in Ms.attributes && this.mutationCb({
+      attachLinkElement(ss, Cs) {
+        "_cssText" in Cs.attributes && this.mutationCb({
           adds: [],
           removes: [],
           texts: [],
           attributes: [{
-            id: Ms.id,
-            attributes: Ms.attributes
+            id: Cs.id,
+            attributes: Cs.attributes
           }]
         }), this.trackLinkElement(ss)
       }
       trackLinkElement(ss) {
         this.trackedLinkElements.has(ss) || (this.trackedLinkElements.add(ss), this.trackStylesheetInLinkElement(ss))
       }
-      adoptStyleSheets(ss, Ms) {
+      adoptStyleSheets(ss, Cs) {
         if (0 === ss.length) return;
-        const qs = {
-            id: Ms,
+        const ts = {
+            id: Cs,
             styleIds: []
           },
-          Ps = [];
-        for (const as of ss) {
+          ks = [];
+        for (const os of ss) {
           let ss;
-          this.styleMirror.has(as) ? ss = this.styleMirror.getId(as) : (ss = this.styleMirror.add(as), Ps.push({
+          this.styleMirror.has(os) ? ss = this.styleMirror.getId(os) : (ss = this.styleMirror.add(os), ks.push({
             styleId: ss,
-            rules: Array.from(as.rules || CSSRule, ((ss, Ms) => ({
-              rule: Es(ss, as.href),
-              index: Ms
+            rules: Array.from(os.rules || CSSRule, ((ss, Cs) => ({
+              rule: vs(ss, os.href),
+              index: Cs
             })))
-          })), qs.styleIds.push(ss)
+          })), ts.styleIds.push(ss)
         }
-        Ps.length > 0 && (qs.styles = Ps), this.adoptedStyleSheetCb(qs)
+        ks.length > 0 && (ts.styles = ks), this.adoptedStyleSheetCb(ts)
       }
       reset() {
         this.styleMirror.reset(), this.trackedLinkElements = new WeakSet
       }
       trackStylesheetInLinkElement(ss) {}
     }
-    class Qg {
+    class GO {
       constructor() {
-        Ys(this, "nodeMap", new WeakMap), Ys(this, "active", !1)
+        Es(this, "nodeMap", new WeakMap), Es(this, "active", !1)
       }
-      inOtherBuffer(ss, Ms) {
-        const qs = this.nodeMap.get(ss);
-        return qs && Array.from(qs).some((ss => ss !== Ms))
+      inOtherBuffer(ss, Cs) {
+        const ts = this.nodeMap.get(ss);
+        return ts && Array.from(ts).some((ss => ss !== Cs))
       }
-      add(ss, Ms) {
+      add(ss, Cs) {
         this.active || (this.active = !0, requestAnimationFrame((() => {
           this.nodeMap = new WeakMap, this.active = !1
-        }))), this.nodeMap.set(ss, (this.nodeMap.get(ss) || new Set).add(Ms))
+        }))), this.nodeMap.set(ss, (this.nodeMap.get(ss) || new Set).add(Cs))
       }
       destroy() {}
     }
-    let Wg, Eg, cg, Sg = !1;
+    let aO, FO, BO, bO = !1;
     try {
       if (2 !== Array.from([1], (ss => 2 * ss))[0]) {
         const ss = document.createElement("iframe");
-        document.body.appendChild(ss), Array.from = (null == (Ps = ss.contentWindow) ? void 0 : Ps.Array.from) || Array.from, document.body.removeChild(ss)
+        document.body.appendChild(ss), Array.from = (null == (ks = ss.contentWindow) ? void 0 : ks.Array.from) || Array.from, document.body.removeChild(ss)
       }
-    } catch (ov) {
-      console.debug("Unable to override Array.from", ov)
+    } catch (Mz) {
+      console.debug("Unable to override Array.from", Mz)
     }
-    const pg = Ss();
+    const cO = Vs();
 
-    function Hg() {
+    function KO() {
       let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
       const {
-        emit: Ms,
-        checkoutEveryNms: qs,
-        checkoutEveryNth: Ps,
-        blockClass: as = "rr-block",
-        blockSelector: Ys = null,
-        ignoreClass: bs = "rr-ignore",
-        ignoreSelector: gs = null,
-        maskTextClass: vs = "rr-mask",
-        maskTextSelector: Fs = null,
-        inlineStylesheet: zs = !0,
-        maskAllInputs: Xs,
-        maskInputOptions: ds,
-        slimDOMOptions: os,
-        maskInputFn: Bs,
-        maskTextFn: Os,
-        hooks: is,
-        packFn: Ds,
-        sampling: ts = {},
-        dataURLOptions: Gs = {},
-        mousemoveWait: Zs,
-        recordDOM: Us = !0,
-        recordCanvas: Qs = !1,
-        recordCrossOriginIframes: Ws = !1,
-        recordAfter: Es = ("DOMContentLoaded" === ss.recordAfter ? ss.recordAfter : "load"),
-        userTriggeredOnInput: Ss = !1,
-        collectFonts: ps = !1,
-        inlineImages: Hs = !1,
-        plugins: Ks,
-        keepIframeSrcFn: ns = () => !1,
-        ignoreCSSAttributes: Is = new Set([]),
-        errorHandler: ks
+        emit: Cs,
+        checkoutEveryNms: ts,
+        checkoutEveryNth: ks,
+        blockClass: os = "rr-block",
+        blockSelector: Es = null,
+        ignoreClass: Ps = "rr-ignore",
+        ignoreSelector: Os = null,
+        maskTextClass: zs = "rr-mask",
+        maskTextSelector: hs = null,
+        inlineStylesheet: ps = !0,
+        maskAllInputs: xs,
+        maskInputOptions: Ds,
+        slimDOMOptions: qs,
+        maskInputFn: fs,
+        maskTextFn: Hs,
+        hooks: Ts,
+        packFn: Ms,
+        sampling: ws = {},
+        dataURLOptions: Xs = {},
+        mousemoveWait: As,
+        recordDOM: Ss = !0,
+        recordCanvas: us = !1,
+        recordCrossOriginIframes: ns = !1,
+        recordAfter: vs = ("DOMContentLoaded" === ss.recordAfter ? ss.recordAfter : "load"),
+        userTriggeredOnInput: Vs = !1,
+        collectFonts: Gs = !1,
+        inlineImages: as = !1,
+        plugins: Fs,
+        keepIframeSrcFn: Bs = () => !1,
+        ignoreCSSAttributes: bs = new Set([]),
+        errorHandler: cs
       } = ss;
-      Cb = ks;
-      const xs = !Ws || window.parent === window;
-      let Ls = !1;
-      if (!xs) try {
-        window.parent.document && (Ls = !1)
-      } catch (ws) {
-        Ls = !0
+      YP = cs;
+      const Ks = !ns || window.parent === window;
+      let Rs = !1;
+      if (!Ks) try {
+        window.parent.document && (Rs = !1)
+      } catch (es) {
+        Rs = !0
       }
-      if (xs && !Ms) throw new Error("emit function is required");
-      if (!xs && !Ls) return () => {};
-      void 0 !== Zs && void 0 === ts.mousemove && (ts.mousemove = Zs), pg.reset();
-      const Ts = !0 === Xs ? {
+      if (Ks && !Cs) throw new Error("emit function is required");
+      if (!Ks && !Rs) return () => {};
+      void 0 !== As && void 0 === ws.mousemove && (ws.mousemove = As), cO.reset();
+      const Ls = !0 === xs ? {
           color: !0,
           date: !0,
           "datetime-local": !0,
@@ -8867,164 +8867,164 @@ export const modules = {
           textarea: !0,
           select: !0,
           password: !0
-        } : void 0 !== ds ? ds : {
+        } : void 0 !== Ds ? Ds : {
           password: !0
         },
-        ls = FM(os);
-      let As;
-      Bb();
-      let fs = 0;
-      const Rs = ss => {
-        for (const Ms of Ks || []) Ms.eventProcessor && (ss = Ms.eventProcessor(ss));
-        return Ds && !Ls && (ss = Ds(ss)), ss
+        gs = hC(qs);
+      let Us;
+      wP();
+      let ys = 0;
+      const Ws = ss => {
+        for (const Cs of Fs || []) Cs.eventProcessor && (ss = Cs.eventProcessor(ss));
+        return Ms && !Rs && (ss = Ms(ss)), ss
       };
-      Wg = (ss, as) => {
-        var Ys;
-        const bs = ss;
-        if (bs.timestamp = rY(), !(null == (Ys = hb[0]) ? void 0 : Ys.isFrozen()) || bs.type === Hb.FullSnapshot || bs.type === Hb.IncrementalSnapshot && bs.data.source === Kb.Mutation || hb.forEach((ss => ss.unfreeze())), xs) null == Ms || Ms(Rs(bs), as);
-        else if (Ls) {
+      aO = (ss, os) => {
+        var Es;
+        const Ps = ss;
+        if (Ps.timestamp = CP(), !(null == (Es = eP[0]) ? void 0 : Es.isFrozen()) || Ps.type === KP.FullSnapshot || Ps.type === KP.IncrementalSnapshot && Ps.data.source === RP.Mutation || eP.forEach((ss => ss.unfreeze())), Ks) null == Cs || Cs(Ws(Ps), os);
+        else if (Rs) {
           const ss = {
             type: "rrweb",
-            event: Rs(bs),
+            event: Ws(Ps),
             origin: window.location.origin,
-            isCheckout: as
+            isCheckout: os
           };
           window.parent.postMessage(ss, "*")
         }
-        if (bs.type === Hb.FullSnapshot) As = bs, fs = 0;
-        else if (bs.type === Hb.IncrementalSnapshot) {
-          if (bs.data.source === Kb.Mutation && bs.data.isAttachIframe) return;
-          fs++;
-          const ss = Ps && fs >= Ps,
-            Ms = qs && bs.timestamp - As.timestamp > qs;
-          (ss || Ms) && Eg(!0)
+        if (Ps.type === KP.FullSnapshot) Us = Ps, ys = 0;
+        else if (Ps.type === KP.IncrementalSnapshot) {
+          if (Ps.data.source === RP.Mutation && Ps.data.isAttachIframe) return;
+          ys++;
+          const ss = ks && ys >= ks,
+            Cs = ts && Ps.timestamp - Us.timestamp > ts;
+          (ss || Cs) && FO(!0)
         }
       };
-      const ys = ss => {
-          Wg({
-            type: Hb.IncrementalSnapshot,
+      const is = ss => {
+          aO({
+            type: KP.IncrementalSnapshot,
             data: {
-              source: Kb.Mutation,
+              source: RP.Mutation,
               ...ss
             }
           })
         },
-        Cs = ss => Wg({
-          type: Hb.IncrementalSnapshot,
+        rs = ss => aO({
+          type: KP.IncrementalSnapshot,
           data: {
-            source: Kb.Scroll,
+            source: RP.Scroll,
             ...ss
           }
         }),
-        es = ss => Wg({
-          type: Hb.IncrementalSnapshot,
+        Zs = ss => aO({
+          type: KP.IncrementalSnapshot,
           data: {
-            source: Kb.CanvasMutation,
+            source: RP.CanvasMutation,
             ...ss
           }
         }),
-        hs = new Ug({
-          mutationCb: ys,
-          adoptedStyleSheetCb: ss => Wg({
-            type: Hb.IncrementalSnapshot,
+        Qs = new VO({
+          mutationCb: is,
+          adoptedStyleSheetCb: ss => aO({
+            type: KP.IncrementalSnapshot,
             data: {
-              source: Kb.AdoptedStyleSheet,
+              source: RP.AdoptedStyleSheet,
               ...ss
             }
           })
         }),
-        Ns = new bg({
-          mirror: pg,
-          mutationCb: ys,
-          stylesheetManager: hs,
-          recordCrossOriginIframes: Ws,
-          wrappedEmit: Wg
+        Is = new pO({
+          mirror: cO,
+          mutationCb: is,
+          stylesheetManager: Qs,
+          recordCrossOriginIframes: ns,
+          wrappedEmit: aO
         });
-      for (const cs of Ks || []) cs.getMirror && cs.getMirror({
-        nodeMirror: pg,
-        crossOriginIframeMirror: Ns.crossOriginIframeMirror,
-        crossOriginIframeStyleMirror: Ns.crossOriginIframeStyleMirror
+      for (const ls of Fs || []) ls.getMirror && ls.getMirror({
+        nodeMirror: cO,
+        crossOriginIframeMirror: Is.crossOriginIframeMirror,
+        crossOriginIframeStyleMirror: Is.crossOriginIframeStyleMirror
       });
-      const us = new Qg;
-      cg = new Zg({
-        recordCanvas: Qs,
-        mutationCb: es,
+      const Ys = new GO;
+      BO = new lO({
+        recordCanvas: us,
+        mutationCb: Zs,
         win: window,
-        blockClass: as,
-        blockSelector: Ys,
-        mirror: pg,
-        sampling: ts.canvas,
-        dataURLOptions: Gs
+        blockClass: os,
+        blockSelector: Es,
+        mirror: cO,
+        sampling: ws.canvas,
+        dataURLOptions: Xs
       });
-      const Vs = new gg({
-        mutationCb: ys,
-        scrollCb: Cs,
+      const ds = new xO({
+        mutationCb: is,
+        scrollCb: rs,
         bypassOptions: {
-          blockClass: as,
-          blockSelector: Ys,
-          maskTextClass: vs,
-          maskTextSelector: Fs,
-          inlineStylesheet: zs,
-          maskInputOptions: Ts,
-          dataURLOptions: Gs,
-          maskTextFn: Os,
-          maskInputFn: Bs,
-          recordCanvas: Qs,
-          inlineImages: Hs,
-          sampling: ts,
-          slimDOMOptions: ls,
-          iframeManager: Ns,
-          stylesheetManager: hs,
-          canvasManager: cg,
-          keepIframeSrcFn: ns,
-          processedNodeManager: us
+          blockClass: os,
+          blockSelector: Es,
+          maskTextClass: zs,
+          maskTextSelector: hs,
+          inlineStylesheet: ps,
+          maskInputOptions: Ls,
+          dataURLOptions: Xs,
+          maskTextFn: Hs,
+          maskInputFn: fs,
+          recordCanvas: us,
+          inlineImages: as,
+          sampling: ws,
+          slimDOMOptions: gs,
+          iframeManager: Is,
+          stylesheetManager: Qs,
+          canvasManager: BO,
+          keepIframeSrcFn: Bs,
+          processedNodeManager: Ys
         },
-        mirror: pg
+        mirror: cO
       });
-      Eg = function() {
+      FO = function() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (!Us) return;
-        Wg({
-          type: Hb.Meta,
+        if (!Ss) return;
+        aO({
+          type: KP.Meta,
           data: {
             href: window.location.href,
-            width: gb(),
-            height: bb()
+            width: xP(),
+            height: pP()
           }
-        }, ss), hs.reset(), Vs.init(), hb.forEach((ss => ss.lock()));
-        const Ms = function(ss, Ms) {
+        }, ss), Qs.reset(), ds.init(), eP.forEach((ss => ss.lock()));
+        const Cs = function(ss, Cs) {
           const {
-            mirror: qs = new cs,
-            blockClass: Ps = "rr-block",
-            blockSelector: as = null,
-            maskTextClass: Ys = "rr-mask",
-            maskTextSelector: bs = null,
-            inlineStylesheet: gs = !0,
-            inlineImages: vs = !1,
-            recordCanvas: Fs = !1,
-            maskAllInputs: zs = !1,
-            maskTextFn: Xs,
-            maskInputFn: ds,
-            slimDOM: os = !1,
-            dataURLOptions: Bs,
-            preserveWhiteSpace: Os,
-            onSerialize: is,
-            onIframeLoad: Ds,
-            iframeLoadTimeout: ts,
-            onStylesheetLoad: Gs,
-            stylesheetLoadTimeout: Zs,
-            keepIframeSrcFn: Us = () => !1
-          } = Ms;
-          return zM(ss, {
+            mirror: ts = new ls,
+            blockClass: ks = "rr-block",
+            blockSelector: os = null,
+            maskTextClass: Es = "rr-mask",
+            maskTextSelector: Ps = null,
+            inlineStylesheet: Os = !0,
+            inlineImages: zs = !1,
+            recordCanvas: hs = !1,
+            maskAllInputs: ps = !1,
+            maskTextFn: xs,
+            maskInputFn: Ds,
+            slimDOM: qs = !1,
+            dataURLOptions: fs,
+            preserveWhiteSpace: Hs,
+            onSerialize: Ts,
+            onIframeLoad: Ms,
+            iframeLoadTimeout: ws,
+            onStylesheetLoad: Xs,
+            stylesheetLoadTimeout: As,
+            keepIframeSrcFn: Ss = () => !1
+          } = Cs;
+          return pC(ss, {
             doc: ss,
-            mirror: qs,
-            blockClass: Ps,
-            blockSelector: as,
-            maskTextClass: Ys,
-            maskTextSelector: bs,
+            mirror: ts,
+            blockClass: ks,
+            blockSelector: os,
+            maskTextClass: Es,
+            maskTextSelector: Ps,
             skipChild: !1,
-            inlineStylesheet: gs,
-            maskInputOptions: !0 === zs ? {
+            inlineStylesheet: Os,
+            maskInputOptions: !0 === ps ? {
               color: !0,
               date: !0,
               "datetime-local": !0,
@@ -9041,340 +9041,340 @@ export const modules = {
               textarea: !0,
               select: !0,
               password: !0
-            } : !1 === zs ? {
+            } : !1 === ps ? {
               password: !0
-            } : zs,
-            maskTextFn: Xs,
-            maskInputFn: ds,
-            slimDOMOptions: FM(os),
-            dataURLOptions: Bs,
-            inlineImages: vs,
-            recordCanvas: Fs,
-            preserveWhiteSpace: Os,
-            onSerialize: is,
-            onIframeLoad: Ds,
-            iframeLoadTimeout: ts,
-            onStylesheetLoad: Gs,
-            stylesheetLoadTimeout: Zs,
-            keepIframeSrcFn: Us,
+            } : ps,
+            maskTextFn: xs,
+            maskInputFn: Ds,
+            slimDOMOptions: hC(qs),
+            dataURLOptions: fs,
+            inlineImages: zs,
+            recordCanvas: hs,
+            preserveWhiteSpace: Hs,
+            onSerialize: Ts,
+            onIframeLoad: Ms,
+            iframeLoadTimeout: ws,
+            onStylesheetLoad: Xs,
+            stylesheetLoadTimeout: As,
+            keepIframeSrcFn: Ss,
             newlyAddedElement: !1
           })
         }(document, {
-          mirror: pg,
-          blockClass: as,
-          blockSelector: Ys,
-          maskTextClass: vs,
-          maskTextSelector: Fs,
-          inlineStylesheet: zs,
-          maskAllInputs: Ts,
-          maskTextFn: Os,
-          maskInputFn: Bs,
-          slimDOM: ls,
-          dataURLOptions: Gs,
-          recordCanvas: Qs,
-          inlineImages: Hs,
+          mirror: cO,
+          blockClass: os,
+          blockSelector: Es,
+          maskTextClass: zs,
+          maskTextSelector: hs,
+          inlineStylesheet: ps,
+          maskAllInputs: Ls,
+          maskTextFn: Hs,
+          maskInputFn: fs,
+          slimDOM: gs,
+          dataURLOptions: Xs,
+          recordCanvas: us,
+          inlineImages: as,
           onSerialize: ss => {
-            ib(ss, pg) && Ns.addIframe(ss), Db(ss, pg) && hs.trackLinkElement(ss), Gb(ss) && Vs.addShadowRoot(mY.shadowRoot(ss), document)
+            SP(ss, cO) && Is.addIframe(ss), uP(ss, cO) && Qs.trackLinkElement(ss), vP(ss) && ds.addShadowRoot(kP.shadowRoot(ss), document)
           },
-          onIframeLoad: (ss, Ms) => {
-            Ns.attachIframe(ss, Ms), Vs.observeAttachShadow(ss)
+          onIframeLoad: (ss, Cs) => {
+            Is.attachIframe(ss, Cs), ds.observeAttachShadow(ss)
           },
-          onStylesheetLoad: (ss, Ms) => {
-            hs.attachLinkElement(ss, Ms)
+          onStylesheetLoad: (ss, Cs) => {
+            Qs.attachLinkElement(ss, Cs)
           },
-          keepIframeSrcFn: ns
+          keepIframeSrcFn: Bs
         });
-        if (!Ms) return console.warn("Failed to snapshot the document");
-        Wg({
-          type: Hb.FullSnapshot,
+        if (!Cs) return console.warn("Failed to snapshot the document");
+        aO({
+          type: KP.FullSnapshot,
           data: {
-            node: Ms,
-            initialOffset: Yb(window)
+            node: Cs,
+            initialOffset: hP(window)
           }
-        }, ss), hb.forEach((ss => ss.unlock())), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && hs.adoptStyleSheets(document.adoptedStyleSheets, pg.getId(document))
+        }, ss), eP.forEach((ss => ss.unlock())), document.adoptedStyleSheets && document.adoptedStyleSheets.length > 0 && Qs.adoptStyleSheets(document.adoptedStyleSheets, cO.getId(document))
       };
       try {
         const ss = [],
-          Ms = ss => {
-            var Ms;
-            return eb(qg)({
-              mutationCb: ys,
-              mousemoveCb: (ss, Ms) => Wg({
-                type: Hb.IncrementalSnapshot,
+          Cs = ss => {
+            var Cs;
+            return dP(PO)({
+              mutationCb: is,
+              mousemoveCb: (ss, Cs) => aO({
+                type: KP.IncrementalSnapshot,
                 data: {
-                  source: Ms,
+                  source: Cs,
                   positions: ss
                 }
               }),
-              mouseInteractionCb: ss => Wg({
-                type: Hb.IncrementalSnapshot,
+              mouseInteractionCb: ss => aO({
+                type: KP.IncrementalSnapshot,
                 data: {
-                  source: Kb.MouseInteraction,
+                  source: RP.MouseInteraction,
                   ...ss
                 }
               }),
-              scrollCb: Cs,
-              viewportResizeCb: ss => Wg({
-                type: Hb.IncrementalSnapshot,
+              scrollCb: rs,
+              viewportResizeCb: ss => aO({
+                type: KP.IncrementalSnapshot,
                 data: {
-                  source: Kb.ViewportResize,
+                  source: RP.ViewportResize,
                   ...ss
                 }
               }),
-              inputCb: ss => Wg({
-                type: Hb.IncrementalSnapshot,
+              inputCb: ss => aO({
+                type: KP.IncrementalSnapshot,
                 data: {
-                  source: Kb.Input,
+                  source: RP.Input,
                   ...ss
                 }
               }),
-              mediaInteractionCb: ss => Wg({
-                type: Hb.IncrementalSnapshot,
+              mediaInteractionCb: ss => aO({
+                type: KP.IncrementalSnapshot,
                 data: {
-                  source: Kb.MediaInteraction,
+                  source: RP.MediaInteraction,
                   ...ss
                 }
               }),
-              styleSheetRuleCb: ss => Wg({
-                type: Hb.IncrementalSnapshot,
+              styleSheetRuleCb: ss => aO({
+                type: KP.IncrementalSnapshot,
                 data: {
-                  source: Kb.StyleSheetRule,
+                  source: RP.StyleSheetRule,
                   ...ss
                 }
               }),
-              styleDeclarationCb: ss => Wg({
-                type: Hb.IncrementalSnapshot,
+              styleDeclarationCb: ss => aO({
+                type: KP.IncrementalSnapshot,
                 data: {
-                  source: Kb.StyleDeclaration,
+                  source: RP.StyleDeclaration,
                   ...ss
                 }
               }),
-              canvasMutationCb: es,
-              fontCb: ss => Wg({
-                type: Hb.IncrementalSnapshot,
+              canvasMutationCb: Zs,
+              fontCb: ss => aO({
+                type: KP.IncrementalSnapshot,
                 data: {
-                  source: Kb.Font,
+                  source: RP.Font,
                   ...ss
                 }
               }),
               selectionCb: ss => {
-                Wg({
-                  type: Hb.IncrementalSnapshot,
+                aO({
+                  type: KP.IncrementalSnapshot,
                   data: {
-                    source: Kb.Selection,
+                    source: RP.Selection,
                     ...ss
                   }
                 })
               },
               customElementCb: ss => {
-                Wg({
-                  type: Hb.IncrementalSnapshot,
+                aO({
+                  type: KP.IncrementalSnapshot,
                   data: {
-                    source: Kb.CustomElement,
+                    source: RP.CustomElement,
                     ...ss
                   }
                 })
               },
-              blockClass: as,
-              ignoreClass: bs,
-              ignoreSelector: gs,
-              maskTextClass: vs,
-              maskTextSelector: Fs,
-              maskInputOptions: Ts,
-              inlineStylesheet: zs,
-              sampling: ts,
-              recordDOM: Us,
-              recordCanvas: Qs,
-              inlineImages: Hs,
-              userTriggeredOnInput: Ss,
-              collectFonts: ps,
+              blockClass: os,
+              ignoreClass: Ps,
+              ignoreSelector: Os,
+              maskTextClass: zs,
+              maskTextSelector: hs,
+              maskInputOptions: Ls,
+              inlineStylesheet: ps,
+              sampling: ws,
+              recordDOM: Ss,
+              recordCanvas: us,
+              inlineImages: as,
+              userTriggeredOnInput: Vs,
+              collectFonts: Gs,
               doc: ss,
-              maskInputFn: Bs,
-              maskTextFn: Os,
-              keepIframeSrcFn: ns,
-              blockSelector: Ys,
-              slimDOMOptions: ls,
-              dataURLOptions: Gs,
-              mirror: pg,
-              iframeManager: Ns,
-              stylesheetManager: hs,
-              shadowDomManager: Vs,
-              processedNodeManager: us,
-              canvasManager: cg,
-              ignoreCSSAttributes: Is,
-              plugins: (null == (Ms = null == Ks ? void 0 : Ks.filter((ss => ss.observer))) ? void 0 : Ms.map((ss => ({
+              maskInputFn: fs,
+              maskTextFn: Hs,
+              keepIframeSrcFn: Bs,
+              blockSelector: Es,
+              slimDOMOptions: gs,
+              dataURLOptions: Xs,
+              mirror: cO,
+              iframeManager: Is,
+              stylesheetManager: Qs,
+              shadowDomManager: ds,
+              processedNodeManager: Ys,
+              canvasManager: BO,
+              ignoreCSSAttributes: bs,
+              plugins: (null == (Cs = null == Fs ? void 0 : Fs.filter((ss => ss.observer))) ? void 0 : Cs.map((ss => ({
                 observer: ss.observer,
                 options: ss.options,
-                callback: Ms => Wg({
-                  type: Hb.Plugin,
+                callback: Cs => aO({
+                  type: KP.Plugin,
                   data: {
                     plugin: ss.name,
-                    payload: Ms
+                    payload: Cs
                   }
                 })
               })))) || []
-            }, is)
+            }, Ts)
           };
-        Ns.addLoadListener((qs => {
+        Is.addLoadListener((ts => {
           try {
-            ss.push(Ms(qs.contentDocument))
-          } catch (Ps) {
-            console.warn(Ps)
+            ss.push(Cs(ts.contentDocument))
+          } catch (ks) {
+            console.warn(ks)
           }
         }));
-        const qs = () => {
-          Eg(), ss.push(Ms(document)), Sg = !0
+        const ts = () => {
+          FO(), ss.push(Cs(document)), bO = !0
         };
-        return ["interactive", "complete"].includes(document.readyState) ? qs() : (ss.push(sb("DOMContentLoaded", (() => {
-          Wg({
-            type: Hb.DomContentLoaded,
+        return ["interactive", "complete"].includes(document.readyState) ? ts() : (ss.push(oP("DOMContentLoaded", (() => {
+          aO({
+            type: KP.DomContentLoaded,
             data: {}
-          }), "DOMContentLoaded" === Es && qs()
-        }))), ss.push(sb("load", (() => {
-          Wg({
-            type: Hb.Load,
+          }), "DOMContentLoaded" === vs && ts()
+        }))), ss.push(oP("load", (() => {
+          aO({
+            type: KP.Load,
             data: {}
-          }), "load" === Es && qs()
+          }), "load" === vs && ts()
         }), window))), () => {
           ss.forEach((ss => {
             try {
               ss()
-            } catch (Ms) {
-              String(Ms).toLowerCase().includes("cross-origin") || console.warn(Ms)
+            } catch (Cs) {
+              String(Cs).toLowerCase().includes("cross-origin") || console.warn(Cs)
             }
-          })), us.destroy(), Sg = !1, Cb = void 0
+          })), Ys.destroy(), bO = !1, YP = void 0
         }
-      } catch (rs) {
-        console.warn(rs)
+      } catch (Ns) {
+        console.warn(Ns)
       }
     }
 
-    function Kg() {
+    function RO() {
       let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window,
-        Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : document;
-      if ("scrollBehavior" in Ms.documentElement.style && !0 !== ss.__forceSmoothScrollPolyfill__) return;
-      const qs = ss.HTMLElement || ss.Element,
-        Ps = {
+        Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : document;
+      if ("scrollBehavior" in Cs.documentElement.style && !0 !== ss.__forceSmoothScrollPolyfill__) return;
+      const ts = ss.HTMLElement || ss.Element,
+        ks = {
           scroll: ss.scroll || ss.scrollTo,
           scrollBy: ss.scrollBy,
-          elementScroll: qs.prototype.scroll || gs,
-          scrollIntoView: qs.prototype.scrollIntoView
+          elementScroll: ts.prototype.scroll || Os,
+          scrollIntoView: ts.prototype.scrollIntoView
         },
-        as = ss.performance && ss.performance.now ? ss.performance.now.bind(ss.performance) : Date.now;
-      const Ys = (bs = ss.navigator.userAgent, new RegExp(["MSIE ", "Trident/", "Edge/"].join("|")).test(bs) ? 1 : 0);
-      var bs;
+        os = ss.performance && ss.performance.now ? ss.performance.now.bind(ss.performance) : Date.now;
+      const Es = (Ps = ss.navigator.userAgent, new RegExp(["MSIE ", "Trident/", "Edge/"].join("|")).test(Ps) ? 1 : 0);
+      var Ps;
 
-      function gs(ss, Ms) {
-        this.scrollLeft = ss, this.scrollTop = Ms
+      function Os(ss, Cs) {
+        this.scrollLeft = ss, this.scrollTop = Cs
       }
 
-      function vs(ss) {
+      function zs(ss) {
         if (null === ss || "object" !== typeof ss || void 0 === ss.behavior || "auto" === ss.behavior || "instant" === ss.behavior) return !0;
         if ("object" === typeof ss && "smooth" === ss.behavior) return !1;
         throw new TypeError("behavior member of ScrollOptions " + ss.behavior + " is not a valid value for enumeration ScrollBehavior.")
       }
 
-      function Fs(ss, Ms) {
-        return "Y" === Ms ? ss.clientHeight + Ys < ss.scrollHeight : "X" === Ms ? ss.clientWidth + Ys < ss.scrollWidth : void 0
+      function hs(ss, Cs) {
+        return "Y" === Cs ? ss.clientHeight + Es < ss.scrollHeight : "X" === Cs ? ss.clientWidth + Es < ss.scrollWidth : void 0
       }
 
-      function zs(Ms, qs) {
-        const Ps = ss.getComputedStyle(Ms, null)["overflow" + qs];
-        return "auto" === Ps || "scroll" === Ps
+      function ps(Cs, ts) {
+        const ks = ss.getComputedStyle(Cs, null)["overflow" + ts];
+        return "auto" === ks || "scroll" === ks
       }
 
-      function Xs(ss) {
-        const Ms = Fs(ss, "Y") && zs(ss, "Y"),
-          qs = Fs(ss, "X") && zs(ss, "X");
-        return Ms || qs
+      function xs(ss) {
+        const Cs = hs(ss, "Y") && ps(ss, "Y"),
+          ts = hs(ss, "X") && ps(ss, "X");
+        return Cs || ts
       }
 
-      function ds(Ms) {
-        let qs, Ps, Ys, bs = (as() - Ms.startTime) / 468;
-        var gs;
-        bs = bs > 1 ? 1 : bs, gs = bs, qs = .5 * (1 - Math.cos(Math.PI * gs)), Ps = Ms.startX + (Ms.x - Ms.startX) * qs, Ys = Ms.startY + (Ms.y - Ms.startY) * qs, Ms.method.call(Ms.scrollable, Ps, Ys), Ps === Ms.x && Ys === Ms.y || ss.requestAnimationFrame(ds.bind(ss, Ms))
+      function Ds(Cs) {
+        let ts, ks, Es, Ps = (os() - Cs.startTime) / 468;
+        var Os;
+        Ps = Ps > 1 ? 1 : Ps, Os = Ps, ts = .5 * (1 - Math.cos(Math.PI * Os)), ks = Cs.startX + (Cs.x - Cs.startX) * ts, Es = Cs.startY + (Cs.y - Cs.startY) * ts, Cs.method.call(Cs.scrollable, ks, Es), ks === Cs.x && Es === Cs.y || ss.requestAnimationFrame(Ds.bind(ss, Cs))
       }
 
-      function os(qs, Ys, bs) {
-        let vs, Fs, zs, Xs;
-        const os = as();
-        qs === Ms.body ? (vs = ss, Fs = ss.scrollX || ss.pageXOffset, zs = ss.scrollY || ss.pageYOffset, Xs = Ps.scroll) : (vs = qs, Fs = qs.scrollLeft, zs = qs.scrollTop, Xs = gs), ds({
-          scrollable: vs,
-          method: Xs,
-          startTime: os,
-          startX: Fs,
-          startY: zs,
-          x: Ys,
-          y: bs
+      function qs(ts, Es, Ps) {
+        let zs, hs, ps, xs;
+        const qs = os();
+        ts === Cs.body ? (zs = ss, hs = ss.scrollX || ss.pageXOffset, ps = ss.scrollY || ss.pageYOffset, xs = ks.scroll) : (zs = ts, hs = ts.scrollLeft, ps = ts.scrollTop, xs = Os), Ds({
+          scrollable: zs,
+          method: xs,
+          startTime: qs,
+          startX: hs,
+          startY: ps,
+          x: Es,
+          y: Ps
         })
       }
       ss.scroll = ss.scrollTo = function() {
-        void 0 !== arguments[0] && (!0 !== vs(arguments[0]) ? os.call(ss, Ms.body, void 0 !== arguments[0].left ? ~~arguments[0].left : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? ~~arguments[0].top : ss.scrollY || ss.pageYOffset) : Ps.scroll.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : ss.scrollY || ss.pageYOffset))
+        void 0 !== arguments[0] && (!0 !== zs(arguments[0]) ? qs.call(ss, Cs.body, void 0 !== arguments[0].left ? ~~arguments[0].left : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? ~~arguments[0].top : ss.scrollY || ss.pageYOffset) : ks.scroll.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : ss.scrollX || ss.pageXOffset, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : ss.scrollY || ss.pageYOffset))
       }, ss.scrollBy = function() {
-        void 0 !== arguments[0] && (vs(arguments[0]) ? Ps.scrollBy.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : 0, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : 0) : os.call(ss, Ms.body, ~~arguments[0].left + (ss.scrollX || ss.pageXOffset), ~~arguments[0].top + (ss.scrollY || ss.pageYOffset)))
-      }, qs.prototype.scroll = qs.prototype.scrollTo = function() {
+        void 0 !== arguments[0] && (zs(arguments[0]) ? ks.scrollBy.call(ss, void 0 !== arguments[0].left ? arguments[0].left : "object" !== typeof arguments[0] ? arguments[0] : 0, void 0 !== arguments[0].top ? arguments[0].top : void 0 !== arguments[1] ? arguments[1] : 0) : qs.call(ss, Cs.body, ~~arguments[0].left + (ss.scrollX || ss.pageXOffset), ~~arguments[0].top + (ss.scrollY || ss.pageYOffset)))
+      }, ts.prototype.scroll = ts.prototype.scrollTo = function() {
         if (void 0 === arguments[0]) return;
-        if (!0 === vs(arguments[0])) {
+        if (!0 === zs(arguments[0])) {
           if ("number" === typeof arguments[0] && void 0 === arguments[1]) throw new SyntaxError("Value could not be converted");
-          return void Ps.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left : "object" !== typeof arguments[0] ? ~~arguments[0] : this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top : void 0 !== arguments[1] ? ~~arguments[1] : this.scrollTop)
+          return void ks.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left : "object" !== typeof arguments[0] ? ~~arguments[0] : this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top : void 0 !== arguments[1] ? ~~arguments[1] : this.scrollTop)
         }
         const ss = arguments[0].left,
-          Ms = arguments[0].top;
-        os.call(this, this, "undefined" === typeof ss ? this.scrollLeft : ~~ss, "undefined" === typeof Ms ? this.scrollTop : ~~Ms)
-      }, qs.prototype.scrollBy = function() {
-        void 0 !== arguments[0] && (!0 !== vs(arguments[0]) ? this.scroll({
+          Cs = arguments[0].top;
+        qs.call(this, this, "undefined" === typeof ss ? this.scrollLeft : ~~ss, "undefined" === typeof Cs ? this.scrollTop : ~~Cs)
+      }, ts.prototype.scrollBy = function() {
+        void 0 !== arguments[0] && (!0 !== zs(arguments[0]) ? this.scroll({
           left: ~~arguments[0].left + this.scrollLeft,
           top: ~~arguments[0].top + this.scrollTop,
           behavior: arguments[0].behavior
-        }) : Ps.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left + this.scrollLeft : ~~arguments[0] + this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top + this.scrollTop : ~~arguments[1] + this.scrollTop))
-      }, qs.prototype.scrollIntoView = function() {
-        if (!0 === vs(arguments[0])) return void Ps.scrollIntoView.call(this, void 0 === arguments[0] || arguments[0]);
-        const qs = function(ss) {
-            for (; ss !== Ms.body && !1 === Xs(ss);) ss = ss.parentNode || ss.host;
+        }) : ks.elementScroll.call(this, void 0 !== arguments[0].left ? ~~arguments[0].left + this.scrollLeft : ~~arguments[0] + this.scrollLeft, void 0 !== arguments[0].top ? ~~arguments[0].top + this.scrollTop : ~~arguments[1] + this.scrollTop))
+      }, ts.prototype.scrollIntoView = function() {
+        if (!0 === zs(arguments[0])) return void ks.scrollIntoView.call(this, void 0 === arguments[0] || arguments[0]);
+        const ts = function(ss) {
+            for (; ss !== Cs.body && !1 === xs(ss);) ss = ss.parentNode || ss.host;
             return ss
           }(this),
-          as = qs.getBoundingClientRect(),
-          Ys = this.getBoundingClientRect();
-        qs !== Ms.body ? (os.call(this, qs, qs.scrollLeft + Ys.left - as.left, qs.scrollTop + Ys.top - as.top), "fixed" !== ss.getComputedStyle(qs).position && ss.scrollBy({
-          left: as.left,
-          top: as.top,
+          os = ts.getBoundingClientRect(),
+          Es = this.getBoundingClientRect();
+        ts !== Cs.body ? (qs.call(this, ts, ts.scrollLeft + Es.left - os.left, ts.scrollTop + Es.top - os.top), "fixed" !== ss.getComputedStyle(ts).position && ss.scrollBy({
+          left: os.left,
+          top: os.top,
           behavior: "smooth"
         })) : ss.scrollBy({
-          left: Ys.left,
-          top: Ys.top,
+          left: Es.left,
+          top: Es.top,
           behavior: "smooth"
         })
       }
     }
-    Hg.addCustomEvent = (ss, Ms) => {
-      if (!Sg) throw new Error("please add custom event after start recording");
-      Wg({
-        type: Hb.Custom,
+    KO.addCustomEvent = (ss, Cs) => {
+      if (!bO) throw new Error("please add custom event after start recording");
+      aO({
+        type: KP.Custom,
         data: {
           tag: ss,
-          payload: Ms
+          payload: Cs
         }
       })
-    }, Hg.freezePage = () => {
-      hb.forEach((ss => ss.freeze()))
-    }, Hg.takeFullSnapshot = ss => {
-      if (!Sg) throw new Error("please take full snapshot after start recording");
-      Eg(ss)
-    }, Hg.mirror = pg;
-    class ng {
+    }, KO.freezePage = () => {
+      eP.forEach((ss => ss.freeze()))
+    }, KO.takeFullSnapshot = ss => {
+      if (!bO) throw new Error("please take full snapshot after start recording");
+      FO(ss)
+    }, KO.mirror = cO;
+    class LO {
       constructor() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          Ms = arguments.length > 1 ? arguments[1] : void 0;
-        Ys(this, "timeOffset", 0), Ys(this, "speed"), Ys(this, "actions"), Ys(this, "raf", null), Ys(this, "lastTimestamp"), this.actions = ss, this.speed = Ms.speed
+          Cs = arguments.length > 1 ? arguments[1] : void 0;
+        Es(this, "timeOffset", 0), Es(this, "speed"), Es(this, "actions"), Es(this, "raf", null), Es(this, "lastTimestamp"), this.actions = ss, this.speed = Cs.speed
       }
       addAction(ss) {
-        const Ms = !0 === this.raf;
+        const Cs = !0 === this.raf;
         if (!this.actions.length || this.actions[this.actions.length - 1].delay <= ss.delay) this.actions.push(ss);
         else {
-          const Ms = this.findActionIndex(ss);
-          this.actions.splice(Ms, 0, ss)
+          const Cs = this.findActionIndex(ss);
+          this.actions.splice(Cs, 0, ss)
         }
-        Ms && (this.raf = requestAnimationFrame(this.rafCheck.bind(this)))
+        Cs && (this.raf = requestAnimationFrame(this.rafCheck.bind(this)))
       }
       start() {
         this.timeOffset = 0, this.lastTimestamp = performance.now(), this.raf = requestAnimationFrame(this.rafCheck.bind(this))
@@ -9401,69 +9401,69 @@ export const modules = {
         return null !== this.raf
       }
       findActionIndex(ss) {
-        let Ms = 0,
-          qs = this.actions.length - 1;
-        for (; Ms <= qs;) {
-          const Ps = Math.floor((Ms + qs) / 2);
-          if (this.actions[Ps].delay < ss.delay) Ms = Ps + 1;
+        let Cs = 0,
+          ts = this.actions.length - 1;
+        for (; Cs <= ts;) {
+          const ks = Math.floor((Cs + ts) / 2);
+          if (this.actions[ks].delay < ss.delay) Cs = ks + 1;
           else {
-            if (!(this.actions[Ps].delay > ss.delay)) return Ps + 1;
-            qs = Ps - 1
+            if (!(this.actions[ks].delay > ss.delay)) return ks + 1;
+            ts = ks - 1
           }
         }
-        return Ms
+        return Cs
       }
     }
 
-    function Ig(ss, Ms) {
-      if (ss.type === Hb.IncrementalSnapshot && ss.data.source === Kb.MouseMove && ss.data.positions && ss.data.positions.length) {
-        const qs = ss.data.positions[0].timeOffset,
-          Ps = ss.timestamp + qs;
-        return ss.delay = Ps - Ms, Ps - Ms
+    function gO(ss, Cs) {
+      if (ss.type === KP.IncrementalSnapshot && ss.data.source === RP.MouseMove && ss.data.positions && ss.data.positions.length) {
+        const ts = ss.data.positions[0].timeOffset,
+          ks = ss.timestamp + ts;
+        return ss.delay = ks - Cs, ks - Cs
       }
-      return ss.delay = ss.timestamp - Ms, ss.delay
+      return ss.delay = ss.timestamp - Cs, ss.delay
     }
 
-    function kg(ss, Ms) {
-      var qs = "function" == typeof Symbol && ss[Symbol.iterator];
-      if (!qs) return ss;
-      var Ps, as, Ys = qs.call(ss),
-        bs = [];
+    function UO(ss, Cs) {
+      var ts = "function" == typeof Symbol && ss[Symbol.iterator];
+      if (!ts) return ss;
+      var ks, os, Es = ts.call(ss),
+        Ps = [];
       try {
         for (;
-          (void 0 === Ms || Ms-- > 0) && !(Ps = Ys.next()).done;) bs.push(Ps.value)
-      } catch (gs) {
-        as = {
-          error: gs
+          (void 0 === Cs || Cs-- > 0) && !(ks = Es.next()).done;) Ps.push(ks.value)
+      } catch (Os) {
+        os = {
+          error: Os
         }
       } finally {
         try {
-          Ps && !Ps.done && (qs = Ys.return) && qs.call(Ys)
+          ks && !ks.done && (ts = Es.return) && ts.call(Es)
         } finally {
-          if (as) throw as.error
+          if (os) throw os.error
         }
       }
-      return bs
+      return Ps
     }
-    var xg, Lg;
-    (Lg = xg || (xg = {}))[Lg.NotStarted = 0] = "NotStarted", Lg[Lg.Running = 1] = "Running", Lg[Lg.Stopped = 2] = "Stopped";
-    var Tg = {
+    var yO, WO;
+    (WO = yO || (yO = {}))[WO.NotStarted = 0] = "NotStarted", WO[WO.Running = 1] = "Running", WO[WO.Stopped = 2] = "Stopped";
+    var iO = {
       type: "xstate.init"
     };
 
-    function lg(ss) {
+    function rO(ss) {
       return void 0 === ss ? [] : [].concat(ss)
     }
 
-    function Ag(ss) {
+    function ZO(ss) {
       return {
         type: "xstate.assign",
         assignment: ss
       }
     }
 
-    function fg(ss, Ms) {
-      return "string" == typeof(ss = "string" == typeof ss && Ms && Ms[ss] ? Ms[ss] : ss) ? {
+    function QO(ss, Cs) {
+      return "string" == typeof(ss = "string" == typeof ss && Cs && Cs[ss] ? Cs[ss] : ss) ? {
         type: ss
       } : "function" == typeof ss ? {
         type: ss.name,
@@ -9471,197 +9471,197 @@ export const modules = {
       } : ss
     }
 
-    function Rg(ss) {
-      return function(Ms) {
-        return ss === Ms
+    function JO(ss) {
+      return function(Cs) {
+        return ss === Cs
       }
     }
 
-    function yg(ss) {
+    function IO(ss) {
       return "string" == typeof ss ? {
         type: ss
       } : ss
     }
 
-    function Cg(ss, Ms) {
+    function YO(ss, Cs) {
       return {
         value: ss,
-        context: Ms,
+        context: Cs,
         actions: [],
         changed: !1,
-        matches: Rg(ss)
+        matches: JO(ss)
       }
     }
 
-    function eg(ss, Ms, qs) {
-      var Ps = Ms,
-        as = !1;
+    function dO(ss, Cs, ts) {
+      var ks = Cs,
+        os = !1;
       return [ss.filter((function(ss) {
         if ("xstate.assign" === ss.type) {
-          as = !0;
-          var Ms = Object.assign({}, Ps);
-          return "function" == typeof ss.assignment ? Ms = ss.assignment(Ps, qs) : Object.keys(ss.assignment).forEach((function(as) {
-            Ms[as] = "function" == typeof ss.assignment[as] ? ss.assignment[as](Ps, qs) : ss.assignment[as]
-          })), Ps = Ms, !1
+          os = !0;
+          var Cs = Object.assign({}, ks);
+          return "function" == typeof ss.assignment ? Cs = ss.assignment(ks, ts) : Object.keys(ss.assignment).forEach((function(os) {
+            Cs[os] = "function" == typeof ss.assignment[os] ? ss.assignment[os](ks, ts) : ss.assignment[os]
+          })), ks = Cs, !1
         }
         return !0
-      })), Ps, as]
+      })), ks, os]
     }
 
-    function hg(ss, Ms) {
-      void 0 === Ms && (Ms = {});
-      var qs = kg(eg(lg(ss.states[ss.initial].entry).map((function(ss) {
-          return fg(ss, Ms.actions)
-        })), ss.context, Tg), 2),
-        Ps = qs[0],
-        as = qs[1],
-        Ys = {
+    function eO(ss, Cs) {
+      void 0 === Cs && (Cs = {});
+      var ts = UO(dO(rO(ss.states[ss.initial].entry).map((function(ss) {
+          return QO(ss, Cs.actions)
+        })), ss.context, iO), 2),
+        ks = ts[0],
+        os = ts[1],
+        Es = {
           config: ss,
-          _options: Ms,
+          _options: Cs,
           initialState: {
             value: ss.initial,
-            actions: Ps,
-            context: as,
-            matches: Rg(ss.initial)
+            actions: ks,
+            context: os,
+            matches: JO(ss.initial)
           },
-          transition: function(Ms, qs) {
-            var Ps, as, bs = "string" == typeof Ms ? {
-                value: Ms,
+          transition: function(Cs, ts) {
+            var ks, os, Ps = "string" == typeof Cs ? {
+                value: Cs,
                 context: ss.context
-              } : Ms,
-              gs = bs.value,
-              vs = bs.context,
-              Fs = yg(qs),
-              zs = ss.states[gs];
-            if (zs.on) {
-              var Xs = lg(zs.on[Fs.type]);
+              } : Cs,
+              Os = Ps.value,
+              zs = Ps.context,
+              hs = IO(ts),
+              ps = ss.states[Os];
+            if (ps.on) {
+              var xs = rO(ps.on[hs.type]);
               try {
-                for (var ds = function(ss) {
-                    var Ms = "function" == typeof Symbol && Symbol.iterator,
-                      qs = Ms && ss[Ms],
-                      Ps = 0;
-                    if (qs) return qs.call(ss);
+                for (var Ds = function(ss) {
+                    var Cs = "function" == typeof Symbol && Symbol.iterator,
+                      ts = Cs && ss[Cs],
+                      ks = 0;
+                    if (ts) return ts.call(ss);
                     if (ss && "number" == typeof ss.length) return {
                       next: function() {
-                        return ss && Ps >= ss.length && (ss = void 0), {
-                          value: ss && ss[Ps++],
+                        return ss && ks >= ss.length && (ss = void 0), {
+                          value: ss && ss[ks++],
                           done: !ss
                         }
                       }
                     };
-                    throw new TypeError(Ms ? "Object is not iterable." : "Symbol.iterator is not defined.")
-                  }(Xs), os = ds.next(); !os.done; os = ds.next()) {
-                  var Bs = os.value;
-                  if (void 0 === Bs) return Cg(gs, vs);
-                  var Os = "string" == typeof Bs ? {
-                      target: Bs
-                    } : Bs,
-                    is = Os.target,
-                    Ds = Os.actions,
-                    ts = void 0 === Ds ? [] : Ds,
-                    Gs = Os.cond,
-                    Zs = void 0 === Gs ? function() {
+                    throw new TypeError(Cs ? "Object is not iterable." : "Symbol.iterator is not defined.")
+                  }(xs), qs = Ds.next(); !qs.done; qs = Ds.next()) {
+                  var fs = qs.value;
+                  if (void 0 === fs) return YO(Os, zs);
+                  var Hs = "string" == typeof fs ? {
+                      target: fs
+                    } : fs,
+                    Ts = Hs.target,
+                    Ms = Hs.actions,
+                    ws = void 0 === Ms ? [] : Ms,
+                    Xs = Hs.cond,
+                    As = void 0 === Xs ? function() {
                       return !0
-                    } : Gs,
-                    Us = void 0 === is,
-                    Qs = null != is ? is : gs,
-                    Ws = ss.states[Qs];
-                  if (Zs(vs, Fs)) {
-                    var Es = kg(eg((Us ? lg(ts) : [].concat(zs.exit, ts, Ws.entry).filter((function(ss) {
+                    } : Xs,
+                    Ss = void 0 === Ts,
+                    us = null != Ts ? Ts : Os,
+                    ns = ss.states[us];
+                  if (As(zs, hs)) {
+                    var vs = UO(dO((Ss ? rO(ws) : [].concat(ps.exit, ws, ns.entry).filter((function(ss) {
                         return ss
                       }))).map((function(ss) {
-                        return fg(ss, Ys._options.actions)
-                      })), vs, Fs), 3),
-                      cs = Es[0],
-                      Ss = Es[1],
-                      ps = Es[2],
-                      Hs = null != is ? is : gs;
+                        return QO(ss, Es._options.actions)
+                      })), zs, hs), 3),
+                      ls = vs[0],
+                      Vs = vs[1],
+                      Gs = vs[2],
+                      as = null != Ts ? Ts : Os;
                     return {
-                      value: Hs,
-                      context: Ss,
-                      actions: cs,
-                      changed: is !== gs || cs.length > 0 || ps,
-                      matches: Rg(Hs)
+                      value: as,
+                      context: Vs,
+                      actions: ls,
+                      changed: Ts !== Os || ls.length > 0 || Gs,
+                      matches: JO(as)
                     }
                   }
                 }
-              } catch (Lg) {
-                Ps = {
-                  error: Lg
+              } catch (WO) {
+                ks = {
+                  error: WO
                 }
               } finally {
                 try {
-                  os && !os.done && (as = ds.return) && as.call(ds)
+                  qs && !qs.done && (os = Ds.return) && os.call(Ds)
                 } finally {
-                  if (Ps) throw Ps.error
+                  if (ks) throw ks.error
                 }
               }
             }
-            return Cg(gs, vs)
+            return YO(Os, zs)
           }
         };
-      return Ys
+      return Es
     }
-    var Ng = function(ss, Ms) {
-      return ss.actions.forEach((function(qs) {
-        var Ps = qs.exec;
-        return Ps && Ps(ss.context, Ms)
+    var NO = function(ss, Cs) {
+      return ss.actions.forEach((function(ts) {
+        var ks = ts.exec;
+        return ks && ks(ss.context, Cs)
       }))
     };
 
-    function ug(ss) {
-      var Ms = ss.initialState,
-        qs = xg.NotStarted,
-        Ps = new Set,
-        as = {
+    function mO(ss) {
+      var Cs = ss.initialState,
+        ts = yO.NotStarted,
+        ks = new Set,
+        os = {
           _machine: ss,
-          send: function(as) {
-            qs === xg.Running && (Ms = ss.transition(Ms, as), Ng(Ms, yg(as)), Ps.forEach((function(ss) {
-              return ss(Ms)
+          send: function(os) {
+            ts === yO.Running && (Cs = ss.transition(Cs, os), NO(Cs, IO(os)), ks.forEach((function(ss) {
+              return ss(Cs)
             })))
           },
           subscribe: function(ss) {
-            return Ps.add(ss), ss(Ms), {
+            return ks.add(ss), ss(Cs), {
               unsubscribe: function() {
-                return Ps.delete(ss)
+                return ks.delete(ss)
               }
             }
           },
-          start: function(Ps) {
-            if (Ps) {
-              var Ys = "object" == typeof Ps ? Ps : {
+          start: function(ks) {
+            if (ks) {
+              var Es = "object" == typeof ks ? ks : {
                 context: ss.config.context,
-                value: Ps
+                value: ks
               };
-              Ms = {
-                value: Ys.value,
+              Cs = {
+                value: Es.value,
                 actions: [],
-                context: Ys.context,
-                matches: Rg(Ys.value)
+                context: Es.context,
+                matches: JO(Es.value)
               }
             }
-            return qs = xg.Running, Ng(Ms, Tg), as
+            return ts = yO.Running, NO(Cs, iO), os
           },
           stop: function() {
-            return qs = xg.Stopped, Ps.clear(), as
+            return ts = yO.Stopped, ks.clear(), os
           },
           get state() {
-            return Ms
+            return Cs
           },
           get status() {
-            return qs
+            return ts
           }
         };
-      return as
+      return os
     }
 
-    function Vg(ss, Ms) {
+    function jO(ss, Cs) {
       let {
-        getCastFn: qs,
-        applyEventsSynchronously: Ps,
-        emitter: as
-      } = Ms;
-      return ug(hg({
+        getCastFn: ts,
+        applyEventsSynchronously: ks,
+        emitter: os
+      } = Cs;
+      return mO(eO({
         id: "player",
         context: ss,
         initial: "paused",
@@ -9721,251 +9721,251 @@ export const modules = {
         }
       }, {
         actions: {
-          castEvent: Ag({
-            lastPlayedEvent: (ss, Ms) => "CAST_EVENT" === Ms.type ? Ms.payload.event : ss.lastPlayedEvent
+          castEvent: ZO({
+            lastPlayedEvent: (ss, Cs) => "CAST_EVENT" === Cs.type ? Cs.payload.event : ss.lastPlayedEvent
           }),
-          recordTimeOffset: Ag(((ss, Ms) => {
-            let qs = ss.timeOffset;
-            return "payload" in Ms && "timeOffset" in Ms.payload && (qs = Ms.payload.timeOffset), {
+          recordTimeOffset: ZO(((ss, Cs) => {
+            let ts = ss.timeOffset;
+            return "payload" in Cs && "timeOffset" in Cs.payload && (ts = Cs.payload.timeOffset), {
               ...ss,
-              timeOffset: qs,
-              baselineTime: ss.events[0].timestamp + qs
+              timeOffset: ts,
+              baselineTime: ss.events[0].timestamp + ts
             }
           })),
           play(ss) {
-            var Ms;
+            var Cs;
             const {
-              timer: Ys,
-              events: bs,
-              baselineTime: gs,
-              lastPlayedEvent: vs
+              timer: Es,
+              events: Ps,
+              baselineTime: Os,
+              lastPlayedEvent: zs
             } = ss;
-            Ys.clear();
-            for (const qs of bs) Ig(qs, gs);
-            const Fs = function(ss, Ms) {
-              for (let qs = ss.length - 1; qs >= 0; qs--) {
-                const Ps = ss[qs];
-                if (Ps.type === Hb.Meta && Ps.timestamp <= Ms) return ss.slice(qs)
+            Es.clear();
+            for (const ts of Ps) gO(ts, Os);
+            const hs = function(ss, Cs) {
+              for (let ts = ss.length - 1; ts >= 0; ts--) {
+                const ks = ss[ts];
+                if (ks.type === KP.Meta && ks.timestamp <= Cs) return ss.slice(ts)
               }
               return ss
-            }(bs, gs);
-            let zs = null == vs ? void 0 : vs.timestamp;
-            (null == vs ? void 0 : vs.type) === Hb.IncrementalSnapshot && vs.data.source === Kb.MouseMove && (zs = vs.timestamp + (null == (Ms = vs.data.positions[0]) ? void 0 : Ms.timeOffset)), gs < (zs || 0) && as.emit(Lb.PlayBack);
-            const Xs = new Array;
-            for (const Ps of Fs)
-              if (!(zs && zs < gs && (Ps.timestamp <= zs || Ps === vs)))
-                if (Ps.timestamp < gs) Xs.push(Ps);
+            }(Ps, Os);
+            let ps = null == zs ? void 0 : zs.timestamp;
+            (null == zs ? void 0 : zs.type) === KP.IncrementalSnapshot && zs.data.source === RP.MouseMove && (ps = zs.timestamp + (null == (Cs = zs.data.positions[0]) ? void 0 : Cs.timeOffset)), Os < (ps || 0) && os.emit(WP.PlayBack);
+            const xs = new Array;
+            for (const ks of hs)
+              if (!(ps && ps < Os && (ks.timestamp <= ps || ks === zs)))
+                if (ks.timestamp < Os) xs.push(ks);
                 else {
-                  const ss = qs(Ps, !1);
-                  Ys.addAction({
+                  const ss = ts(ks, !1);
+                  Es.addAction({
                     doAction: () => {
                       ss()
                     },
-                    delay: Ps.delay
+                    delay: ks.delay
                   })
-                } Ps(Xs), as.emit(Lb.Flush), Ys.start()
+                } ks(xs), os.emit(WP.Flush), Es.start()
           },
           pause(ss) {
             ss.timer.clear()
           },
-          resetLastPlayedEvent: Ag((ss => ({
+          resetLastPlayedEvent: ZO((ss => ({
             ...ss,
             lastPlayedEvent: null
           }))),
-          startLive: Ag({
-            baselineTime: (ss, Ms) => (ss.timer.start(), "TO_LIVE" === Ms.type && Ms.payload.baselineTime ? Ms.payload.baselineTime : Date.now())
+          startLive: ZO({
+            baselineTime: (ss, Cs) => (ss.timer.start(), "TO_LIVE" === Cs.type && Cs.payload.baselineTime ? Cs.payload.baselineTime : Date.now())
           }),
-          addEvent: Ag(((ss, Ms) => {
+          addEvent: ZO(((ss, Cs) => {
             const {
-              baselineTime: Ps,
-              timer: as,
-              events: Ys
+              baselineTime: ks,
+              timer: os,
+              events: Es
             } = ss;
-            if ("ADD_EVENT" === Ms.type) {
+            if ("ADD_EVENT" === Cs.type) {
               const {
                 event: ss
-              } = Ms.payload;
-              Ig(ss, Ps);
-              let bs = Ys.length - 1;
-              if (!Ys[bs] || Ys[bs].timestamp <= ss.timestamp) Ys.push(ss);
+              } = Cs.payload;
+              gO(ss, ks);
+              let Ps = Es.length - 1;
+              if (!Es[Ps] || Es[Ps].timestamp <= ss.timestamp) Es.push(ss);
               else {
-                let Ms = -1,
-                  qs = 0;
-                for (; qs <= bs;) {
-                  const Ms = Math.floor((qs + bs) / 2);
-                  Ys[Ms].timestamp <= ss.timestamp ? qs = Ms + 1 : bs = Ms - 1
-                } - 1 === Ms && (Ms = qs), Ys.splice(Ms, 0, ss)
+                let Cs = -1,
+                  ts = 0;
+                for (; ts <= Ps;) {
+                  const Cs = Math.floor((ts + Ps) / 2);
+                  Es[Cs].timestamp <= ss.timestamp ? ts = Cs + 1 : Ps = Cs - 1
+                } - 1 === Cs && (Cs = ts), Es.splice(Cs, 0, ss)
               }
-              const gs = ss.timestamp < Ps,
-                vs = qs(ss, gs);
-              gs ? vs() : as.isActive() && as.addAction({
+              const Os = ss.timestamp < ks,
+                zs = ts(ss, Os);
+              Os ? zs() : os.isActive() && os.addAction({
                 doAction: () => {
-                  vs()
+                  zs()
                 },
                 delay: ss.delay
               })
             }
             return {
               ...ss,
-              events: Ys
+              events: Es
             }
           }))
         }
       }))
     }
-    const wg = new Map;
+    const sz = new Map;
 
-    function rg(ss, Ms) {
-      let qs = wg.get(ss);
-      return qs || (qs = new Map, wg.set(ss, qs)), qs.has(Ms) || qs.set(Ms, []), qs.get(Ms)
+    function Cz(ss, Cs) {
+      let ts = sz.get(ss);
+      return ts || (ts = new Map, sz.set(ss, ts)), ts.has(Cs) || ts.set(Cs, []), ts.get(Cs)
     }
 
-    function jg(ss, Ms, qs) {
-      return async Ps => {
-        if (Ps && "object" === typeof Ps && "rr_type" in Ps) {
-          if (qs && (qs.isUnchanged = !1), "ImageBitmap" === Ps.rr_type && "args" in Ps) {
-            const as = await jg(ss, Ms, qs)(Ps.args);
-            return await createImageBitmap.apply(null, as)
+    function tz(ss, Cs, ts) {
+      return async ks => {
+        if (ks && "object" === typeof ks && "rr_type" in ks) {
+          if (ts && (ts.isUnchanged = !1), "ImageBitmap" === ks.rr_type && "args" in ks) {
+            const os = await tz(ss, Cs, ts)(ks.args);
+            return await createImageBitmap.apply(null, os)
           }
-          if ("index" in Ps) {
-            if (qs || null === Ms) return Ps;
+          if ("index" in ks) {
+            if (ts || null === Cs) return ks;
             const {
               rr_type: ss,
-              index: as
-            } = Ps;
-            return rg(Ms, ss)[as]
+              index: os
+            } = ks;
+            return Cz(Cs, ss)[os]
           }
-          if ("args" in Ps) {
+          if ("args" in ks) {
             const {
-              rr_type: as,
-              args: Ys
-            } = Ps;
-            return new(0, window[as])(...await Promise.all(Ys.map(jg(ss, Ms, qs))))
+              rr_type: os,
+              args: Es
+            } = ks;
+            return new(0, window[os])(...await Promise.all(Es.map(tz(ss, Cs, ts))))
           }
-          if ("base64" in Ps) return function(ss) {
-            var Ms, qs, Ps, as, Ys, bs = .75 * ss.length,
-              gs = ss.length,
-              vs = 0;
-            "=" === ss[ss.length - 1] && (bs--, "=" === ss[ss.length - 2] && bs--);
-            var Fs = new ArrayBuffer(bs),
-              zs = new Uint8Array(Fs);
-            for (Ms = 0; Ms < gs; Ms += 4) qs = Fg[ss.charCodeAt(Ms)], Ps = Fg[ss.charCodeAt(Ms + 1)], as = Fg[ss.charCodeAt(Ms + 2)], Ys = Fg[ss.charCodeAt(Ms + 3)], zs[vs++] = qs << 2 | Ps >> 4, zs[vs++] = (15 & Ps) << 4 | as >> 2, zs[vs++] = (3 & as) << 6 | 63 & Ys;
-            return Fs
-          }(Ps.base64);
-          if ("src" in Ps) {
-            const Ms = ss.get(Ps.src);
-            if (Ms) return Ms;
+          if ("base64" in ks) return function(ss) {
+            var Cs, ts, ks, os, Es, Ps = .75 * ss.length,
+              Os = ss.length,
+              zs = 0;
+            "=" === ss[ss.length - 1] && (Ps--, "=" === ss[ss.length - 2] && Ps--);
+            var hs = new ArrayBuffer(Ps),
+              ps = new Uint8Array(hs);
+            for (Cs = 0; Cs < Os; Cs += 4) ts = qO[ss.charCodeAt(Cs)], ks = qO[ss.charCodeAt(Cs + 1)], os = qO[ss.charCodeAt(Cs + 2)], Es = qO[ss.charCodeAt(Cs + 3)], ps[zs++] = ts << 2 | ks >> 4, ps[zs++] = (15 & ks) << 4 | os >> 2, ps[zs++] = (3 & os) << 6 | 63 & Es;
+            return hs
+          }(ks.base64);
+          if ("src" in ks) {
+            const Cs = ss.get(ks.src);
+            if (Cs) return Cs;
             {
-              const Ms = new Image;
-              return Ms.src = Ps.src, ss.set(Ps.src, Ms), Ms
+              const Cs = new Image;
+              return Cs.src = ks.src, ss.set(ks.src, Cs), Cs
             }
           }
-          if ("data" in Ps && "Blob" === Ps.rr_type) {
-            const as = await Promise.all(Ps.data.map(jg(ss, Ms, qs)));
-            return new Blob(as, {
-              type: Ps.type
+          if ("data" in ks && "Blob" === ks.rr_type) {
+            const os = await Promise.all(ks.data.map(tz(ss, Cs, ts)));
+            return new Blob(os, {
+              type: ks.type
             })
           }
-        } else if (Array.isArray(Ps)) {
-          return await Promise.all(Ps.map(jg(ss, Ms, qs)))
+        } else if (Array.isArray(ks)) {
+          return await Promise.all(ks.map(tz(ss, Cs, ts)))
         }
-        return Ps
+        return ks
       }
     }
-    const mg = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject"];
-    async function sv(ss) {
+    const kz = ["WebGLActiveInfo", "WebGLBuffer", "WebGLFramebuffer", "WebGLProgram", "WebGLRenderbuffer", "WebGLShader", "WebGLShaderPrecisionFormat", "WebGLTexture", "WebGLUniformLocation", "WebGLVertexArrayObject"];
+    async function oz(ss) {
       let {
-        mutation: Ms,
-        target: qs,
-        type: Ps,
-        imageMap: as,
-        errorHandler: Ys
+        mutation: Cs,
+        target: ts,
+        type: ks,
+        imageMap: os,
+        errorHandler: Es
       } = ss;
       try {
-        const ss = function(ss, Ms) {
+        const ss = function(ss, Cs) {
           try {
-            return Ms === kb.WebGL ? ss.getContext("webgl") || ss.getContext("experimental-webgl") : ss.getContext("webgl2")
-          } catch (qs) {
+            return Cs === UP.WebGL ? ss.getContext("webgl") || ss.getContext("experimental-webgl") : ss.getContext("webgl2")
+          } catch (ts) {
             return null
           }
-        }(qs, Ps);
+        }(ts, ks);
         if (!ss) return;
-        if (Ms.setter) return void(ss[Ms.property] = Ms.args[0]);
-        const Ys = ss[Ms.property],
-          bs = await Promise.all(Ms.args.map(jg(as, ss)));
-        ! function(ss, Ms) {
-          if (!(null == Ms ? void 0 : Ms.constructor)) return;
+        if (Cs.setter) return void(ss[Cs.property] = Cs.args[0]);
+        const Es = ss[Cs.property],
+          Ps = await Promise.all(Cs.args.map(tz(os, ss)));
+        ! function(ss, Cs) {
+          if (!(null == Cs ? void 0 : Cs.constructor)) return;
           const {
-            name: qs
-          } = Ms.constructor;
-          if (!mg.includes(qs)) return;
-          const Ps = rg(ss, qs);
-          Ps.includes(Ms) || Ps.push(Ms)
-        }(ss, Ys.apply(ss, bs))
-      } catch (bs) {
-        Ys(Ms, bs)
+            name: ts
+          } = Cs.constructor;
+          if (!kz.includes(ts)) return;
+          const ks = Cz(ss, ts);
+          ks.includes(Cs) || ks.push(Cs)
+        }(ss, Es.apply(ss, Ps))
+      } catch (Ps) {
+        Es(Cs, Ps)
       }
     }
-    async function Mv(ss) {
+    async function Ez(ss) {
       let {
-        event: Ms,
-        mutation: qs,
-        target: Ps,
-        imageMap: as,
-        canvasEventMap: Ys,
-        errorHandler: bs
+        event: Cs,
+        mutation: ts,
+        target: ks,
+        imageMap: os,
+        canvasEventMap: Es,
+        errorHandler: Ps
       } = ss;
       try {
-        const ss = Ys.get(Ms) || qs,
-          gs = "commands" in ss ? ss.commands : [ss];
-        if ([kb.WebGL, kb.WebGL2].includes(qs.type)) {
-          for (let ss = 0; ss < gs.length; ss++) {
-            const Ms = gs[ss];
-            await sv({
-              mutation: Ms,
-              type: qs.type,
-              target: Ps,
-              imageMap: as,
-              errorHandler: bs
+        const ss = Es.get(Cs) || ts,
+          Os = "commands" in ss ? ss.commands : [ss];
+        if ([UP.WebGL, UP.WebGL2].includes(ts.type)) {
+          for (let ss = 0; ss < Os.length; ss++) {
+            const Cs = Os[ss];
+            await oz({
+              mutation: Cs,
+              type: ts.type,
+              target: ks,
+              imageMap: os,
+              errorHandler: Ps
             })
           }
           return
         }
         await async function(ss) {
           let {
-            event: Ms,
-            mutations: qs,
-            target: Ps,
-            imageMap: as,
-            errorHandler: Ys
+            event: Cs,
+            mutations: ts,
+            target: ks,
+            imageMap: os,
+            errorHandler: Es
           } = ss;
-          const bs = Ps.getContext("2d");
-          if (!bs) return void Ys(qs[0], new Error("Canvas context is null"));
-          const gs = qs.map((async ss => Promise.all(ss.args.map(jg(as, bs)))));
-          (await Promise.all(gs)).forEach(((ss, Ps) => {
-            const gs = qs[Ps];
+          const Ps = ks.getContext("2d");
+          if (!Ps) return void Es(ts[0], new Error("Canvas context is null"));
+          const Os = ts.map((async ss => Promise.all(ss.args.map(tz(os, Ps)))));
+          (await Promise.all(Os)).forEach(((ss, ks) => {
+            const Os = ts[ks];
             try {
-              if (gs.setter) return void(bs[gs.property] = gs.args[0]);
-              const qs = bs[gs.property];
-              "drawImage" === gs.property && "string" === typeof gs.args[0] ? (as.get(Ms), qs.apply(bs, gs.args)) : qs.apply(bs, ss)
-            } catch (vs) {
-              Ys(gs, vs)
+              if (Os.setter) return void(Ps[Os.property] = Os.args[0]);
+              const ts = Ps[Os.property];
+              "drawImage" === Os.property && "string" === typeof Os.args[0] ? (os.get(Cs), ts.apply(Ps, Os.args)) : ts.apply(Ps, ss)
+            } catch (zs) {
+              Es(Os, zs)
             }
           }))
         }({
-          event: Ms,
-          mutations: gs,
-          target: Ps,
-          imageMap: as,
-          errorHandler: bs
+          event: Cs,
+          mutations: Os,
+          target: ks,
+          imageMap: os,
+          errorHandler: Ps
         })
-      } catch (gs) {
-        bs(qs, gs)
+      } catch (Os) {
+        Ps(ts, Os)
       }
     }
-    class qv {
+    class Pz {
       constructor(ss) {
-        Ys(this, "mediaMap", new Map), Ys(this, "warn"), Ys(this, "service"), Ys(this, "speedService"), Ys(this, "emitter"), Ys(this, "getCurrentTime"), Ys(this, "metadataCallbackMap", new Map), this.warn = ss.warn, this.service = ss.service, this.speedService = ss.speedService, this.emitter = ss.emitter, this.getCurrentTime = ss.getCurrentTime, this.emitter.on(Lb.Start, this.start.bind(this)), this.emitter.on(Lb.SkipStart, this.start.bind(this)), this.emitter.on(Lb.Pause, this.pause.bind(this)), this.emitter.on(Lb.Finish, this.pause.bind(this)), this.speedService.subscribe((() => {
+        Es(this, "mediaMap", new Map), Es(this, "warn"), Es(this, "service"), Es(this, "speedService"), Es(this, "emitter"), Es(this, "getCurrentTime"), Es(this, "metadataCallbackMap", new Map), this.warn = ss.warn, this.service = ss.service, this.speedService = ss.speedService, this.emitter = ss.emitter, this.getCurrentTime = ss.getCurrentTime, this.emitter.on(WP.Start, this.start.bind(this)), this.emitter.on(WP.SkipStart, this.start.bind(this)), this.emitter.on(WP.Pause, this.pause.bind(this)), this.emitter.on(WP.Finish, this.pause.bind(this)), this.speedService.subscribe((() => {
           this.syncAllMediaElements()
         }))
       }
@@ -9973,8 +9973,8 @@ export const modules = {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           pause: !1
         };
-        this.mediaMap.forEach(((Ms, qs) => {
-          this.syncTargetWithState(qs), ss.pause && qs.pause()
+        this.mediaMap.forEach(((Cs, ts) => {
+          this.syncTargetWithState(ts), ss.pause && ts.pause()
         }))
       }
       start() {
@@ -9987,117 +9987,117 @@ export const modules = {
       }
       seekTo(ss) {
         let {
-          time: Ms,
-          target: qs,
-          mediaState: Ps
+          time: Cs,
+          target: ts,
+          mediaState: ks
         } = ss;
-        if (Ps.isPlaying) {
-          const ss = (Ms - Ps.lastInteractionTimeOffset) / 1e3 * Ps.playbackRate,
-            as = "duration" in qs && qs.duration;
-          if (Number.isNaN(as)) return void this.waitForMetadata(qs);
-          let Ys = Ps.currentTimeAtLastInteraction + ss;
-          qs.loop && !1 !== as && (Ys %= as), qs.currentTime = Ys
-        } else qs.pause(), qs.currentTime = Ps.currentTimeAtLastInteraction
+        if (ks.isPlaying) {
+          const ss = (Cs - ks.lastInteractionTimeOffset) / 1e3 * ks.playbackRate,
+            os = "duration" in ts && ts.duration;
+          if (Number.isNaN(os)) return void this.waitForMetadata(ts);
+          let Es = ks.currentTimeAtLastInteraction + ss;
+          ts.loop && !1 !== os && (Es %= os), ts.currentTime = Es
+        } else ts.pause(), ts.currentTime = ks.currentTimeAtLastInteraction
       }
       waitForMetadata(ss) {
         if (this.metadataCallbackMap.has(ss)) return;
         if (!("addEventListener" in ss)) return;
-        const Ms = () => {
+        const Cs = () => {
           this.metadataCallbackMap.delete(ss);
-          const Ms = this.mediaMap.get(ss);
-          Ms && this.seekTo({
+          const Cs = this.mediaMap.get(ss);
+          Cs && this.seekTo({
             time: this.getCurrentTime(),
             target: ss,
-            mediaState: Ms
+            mediaState: Cs
           })
         };
-        this.metadataCallbackMap.set(ss, Ms), ss.addEventListener("loadedmetadata", Ms, {
+        this.metadataCallbackMap.set(ss, Cs), ss.addEventListener("loadedmetadata", Cs, {
           once: !0
         })
       }
       getMediaStateFromMutation(ss) {
         let {
-          target: Ms,
-          timeOffset: qs,
-          mutation: Ps
+          target: Cs,
+          timeOffset: ts,
+          mutation: ks
         } = ss;
-        const as = this.mediaMap.get(Ms),
+        const os = this.mediaMap.get(Cs),
           {
-            type: Ys,
-            playbackRate: bs,
-            currentTime: gs,
-            muted: vs,
-            volume: Fs,
-            loop: zs
-          } = Ps;
+            type: Es,
+            playbackRate: Ps,
+            currentTime: Os,
+            muted: zs,
+            volume: hs,
+            loop: ps
+          } = ks;
         return {
-          isPlaying: Ys === xb.Play || Ys !== xb.Pause && ((null == as ? void 0 : as.isPlaying) || null !== Ms.getAttribute("autoplay")),
-          currentTimeAtLastInteraction: gs ?? (null == as ? void 0 : as.currentTimeAtLastInteraction) ?? 0,
-          lastInteractionTimeOffset: qs,
-          playbackRate: bs ?? (null == as ? void 0 : as.playbackRate) ?? 1,
-          volume: Fs ?? (null == as ? void 0 : as.volume) ?? 1,
-          muted: vs ?? (null == as ? void 0 : as.muted) ?? null === Ms.getAttribute("muted"),
-          loop: zs ?? (null == as ? void 0 : as.loop) ?? null === Ms.getAttribute("loop")
+          isPlaying: Es === yP.Play || Es !== yP.Pause && ((null == os ? void 0 : os.isPlaying) || null !== Cs.getAttribute("autoplay")),
+          currentTimeAtLastInteraction: Os ?? (null == os ? void 0 : os.currentTimeAtLastInteraction) ?? 0,
+          lastInteractionTimeOffset: ts,
+          playbackRate: Ps ?? (null == os ? void 0 : os.playbackRate) ?? 1,
+          volume: hs ?? (null == os ? void 0 : os.volume) ?? 1,
+          muted: zs ?? (null == os ? void 0 : os.muted) ?? null === Cs.getAttribute("muted"),
+          loop: ps ?? (null == os ? void 0 : os.loop) ?? null === Cs.getAttribute("loop")
         }
       }
       syncTargetWithState(ss) {
-        const Ms = this.mediaMap.get(ss);
-        if (!Ms) return;
+        const Cs = this.mediaMap.get(ss);
+        if (!Cs) return;
         const {
-          muted: qs,
-          loop: Ps,
-          volume: as,
-          isPlaying: Ys
-        } = Ms, bs = this.service.state.matches("paused"), gs = Ms.playbackRate * this.speedService.state.context.timer.speed;
+          muted: ts,
+          loop: ks,
+          volume: os,
+          isPlaying: Es
+        } = Cs, Ps = this.service.state.matches("paused"), Os = Cs.playbackRate * this.speedService.state.context.timer.speed;
         try {
           this.seekTo({
             time: this.getCurrentTime(),
             target: ss,
-            mediaState: Ms
-          }), ss.volume !== as && (ss.volume = as), ss.muted = qs, ss.loop = Ps, ss.playbackRate !== gs && (ss.playbackRate = gs), Ys && !bs ? ss.play() : ss.pause()
-        } catch (vs) {
-          this.warn(`Failed to replay media interactions: ${vs.message||vs}`)
+            mediaState: Cs
+          }), ss.volume !== os && (ss.volume = os), ss.muted = ts, ss.loop = ks, ss.playbackRate !== Os && (ss.playbackRate = Os), Es && !Ps ? ss.play() : ss.pause()
+        } catch (zs) {
+          this.warn(`Failed to replay media interactions: ${zs.message||zs}`)
         }
       }
-      addMediaElements(ss, Ms, qs) {
+      addMediaElements(ss, Cs, ts) {
         if (!["AUDIO", "VIDEO"].includes(ss.nodeName)) return;
-        const Ps = ss,
-          as = qs.getMeta(Ps);
-        if (!as || !("attributes" in as)) return;
-        const Ys = this.service.state.matches("paused"),
-          bs = as.attributes;
-        let gs = !1;
-        gs = bs.rr_mediaState ? "played" === bs.rr_mediaState : null !== Ps.getAttribute("autoplay"), gs && Ys && Ps.pause();
-        let vs = 1;
-        "number" === typeof bs.rr_mediaPlaybackRate && (vs = bs.rr_mediaPlaybackRate);
-        let Fs = !1;
-        Fs = "boolean" === typeof bs.rr_mediaMuted ? bs.rr_mediaMuted : null !== Ps.getAttribute("muted");
-        let zs = !1;
-        zs = "boolean" === typeof bs.rr_mediaLoop ? bs.rr_mediaLoop : null !== Ps.getAttribute("loop");
-        let Xs = 1;
-        "number" === typeof bs.rr_mediaVolume && (Xs = bs.rr_mediaVolume);
-        let ds = 0;
-        "number" === typeof bs.rr_mediaCurrentTime && (ds = bs.rr_mediaCurrentTime), this.mediaMap.set(Ps, {
-          isPlaying: gs,
-          currentTimeAtLastInteraction: ds,
-          lastInteractionTimeOffset: Ms,
-          playbackRate: vs,
-          volume: Xs,
-          muted: Fs,
-          loop: zs
-        }), this.syncTargetWithState(Ps)
+        const ks = ss,
+          os = ts.getMeta(ks);
+        if (!os || !("attributes" in os)) return;
+        const Es = this.service.state.matches("paused"),
+          Ps = os.attributes;
+        let Os = !1;
+        Os = Ps.rr_mediaState ? "played" === Ps.rr_mediaState : null !== ks.getAttribute("autoplay"), Os && Es && ks.pause();
+        let zs = 1;
+        "number" === typeof Ps.rr_mediaPlaybackRate && (zs = Ps.rr_mediaPlaybackRate);
+        let hs = !1;
+        hs = "boolean" === typeof Ps.rr_mediaMuted ? Ps.rr_mediaMuted : null !== ks.getAttribute("muted");
+        let ps = !1;
+        ps = "boolean" === typeof Ps.rr_mediaLoop ? Ps.rr_mediaLoop : null !== ks.getAttribute("loop");
+        let xs = 1;
+        "number" === typeof Ps.rr_mediaVolume && (xs = Ps.rr_mediaVolume);
+        let Ds = 0;
+        "number" === typeof Ps.rr_mediaCurrentTime && (Ds = Ps.rr_mediaCurrentTime), this.mediaMap.set(ks, {
+          isPlaying: Os,
+          currentTimeAtLastInteraction: Ds,
+          lastInteractionTimeOffset: Cs,
+          playbackRate: zs,
+          volume: xs,
+          muted: hs,
+          loop: ps
+        }), this.syncTargetWithState(ks)
       }
       mediaMutation(ss) {
         let {
-          target: Ms,
-          timeOffset: qs,
-          mutation: Ps
+          target: Cs,
+          timeOffset: ts,
+          mutation: ks
         } = ss;
-        this.mediaMap.set(Ms, this.getMediaStateFromMutation({
-          target: Ms,
-          timeOffset: qs,
-          mutation: Ps
-        })), this.syncTargetWithState(Ms)
+        this.mediaMap.set(Cs, this.getMediaStateFromMutation({
+          target: Cs,
+          timeOffset: ts,
+          mutation: ks
+        })), this.syncTargetWithState(Cs)
       }
       isSupportedMediaElement(ss) {
         return ["AUDIO", "VIDEO"].includes(ss.nodeName)
@@ -10107,142 +10107,142 @@ export const modules = {
       }
     }
 
-    function Pv(ss, Ms) {
-      if ("DIALOG" !== ss.nodeName || ss instanceof qY) return;
-      const qs = ss,
-        Ps = qs.open,
-        as = Ps && qs.matches("dialog:modal"),
-        Ys = qs.getAttribute("rr_open_mode"),
-        bs = "string" === typeof(null == Ms ? void 0 : Ms.attributes.open) || "string" === typeof qs.getAttribute("open"),
-        gs = "modal" === Ys;
-      Ps && !(as && "non-modal" === Ys || !as && gs) || (qs.isConnected ? (Ps && qs.close(), bs && (gs ? qs.showModal() : qs.show())) : console.warn("dialog is not attached to the dom", qs))
+    function Oz(ss, Cs) {
+      if ("DIALOG" !== ss.nodeName || ss instanceof PE) return;
+      const ts = ss,
+        ks = ts.open,
+        os = ks && ts.matches("dialog:modal"),
+        Es = ts.getAttribute("rr_open_mode"),
+        Ps = "string" === typeof(null == Cs ? void 0 : Cs.attributes.open) || "string" === typeof ts.getAttribute("open"),
+        Os = "modal" === Es;
+      ks && !(os && "non-modal" === Es || !os && Os) || (ts.isConnected ? (ks && ts.close(), Ps && (Os ? ts.showModal() : ts.show())) : console.warn("dialog is not attached to the dom", ts))
     }
 
-    function av(ss, Ms) {
-      if ("DIALOG" !== ss.nodeName || ss instanceof qY) return;
-      const qs = ss;
-      qs.isConnected ? null === Ms.attributes.open && (qs.removeAttribute("open"), qs.removeAttribute("rr_open_mode")) : console.warn("dialog is not attached to the dom", qs)
+    function zz(ss, Cs) {
+      if ("DIALOG" !== ss.nodeName || ss instanceof PE) return;
+      const ts = ss;
+      ts.isConnected ? null === Cs.attributes.open && (ts.removeAttribute("open"), ts.removeAttribute("rr_open_mode")) : console.warn("dialog is not attached to the dom", ts)
     }
-    const Yv = function(ss) {
+    const hz = function(ss) {
         return {
           all: ss = ss || new Map,
-          on: function(Ms, qs) {
-            var Ps = ss.get(Ms);
-            Ps ? Ps.push(qs) : ss.set(Ms, [qs])
+          on: function(Cs, ts) {
+            var ks = ss.get(Cs);
+            ks ? ks.push(ts) : ss.set(Cs, [ts])
           },
-          off: function(Ms, qs) {
-            var Ps = ss.get(Ms);
-            Ps && (qs ? Ps.splice(Ps.indexOf(qs) >>> 0, 1) : ss.set(Ms, []))
+          off: function(Cs, ts) {
+            var ks = ss.get(Cs);
+            ks && (ts ? ks.splice(ks.indexOf(ts) >>> 0, 1) : ss.set(Cs, []))
           },
-          emit: function(Ms, qs) {
-            var Ps = ss.get(Ms);
-            Ps && Ps.slice().map((function(ss) {
-              ss(qs)
-            })), (Ps = ss.get("*")) && Ps.slice().map((function(ss) {
-              ss(Ms, qs)
+          emit: function(Cs, ts) {
+            var ks = ss.get(Cs);
+            ks && ks.slice().map((function(ss) {
+              ss(ts)
+            })), (ks = ss.get("*")) && ks.slice().map((function(ss) {
+              ss(Cs, ts)
             }))
           }
         }
       },
-      bv = "[replayer]",
-      gv = {
+      pz = "[replayer]",
+      xz = {
         duration: 500,
         lineCap: "round",
         lineWidth: 3,
         strokeStyle: "red"
       };
 
-    function vv(ss) {
-      return ss.type == Hb.IncrementalSnapshot && (ss.data.source == Kb.TouchMove || ss.data.source == Kb.MouseInteraction && ss.data.type == nb.TouchStart)
+    function Dz(ss) {
+      return ss.type == KP.IncrementalSnapshot && (ss.data.source == RP.TouchMove || ss.data.source == RP.MouseInteraction && ss.data.type == LP.TouchStart)
     }
-    class Fv {
-      constructor(ss, Ms) {
-        var qs = this;
-        if (Ys(this, "wrapper"), Ys(this, "iframe"), Ys(this, "UNSAFE_replayCanvas", !1), Ys(this, "service"), Ys(this, "speedService"), Ys(this, "config"), Ys(this, "usingVirtualDom", !1), Ys(this, "virtualDom", new WY), Ys(this, "mouse"), Ys(this, "mouseTail", null), Ys(this, "tailPositions", []), Ys(this, "emitter", Yv()), Ys(this, "nextUserInteractionEvent"), Ys(this, "legacy_missingNodeRetryMap", {}), Ys(this, "cache", mq()), Ys(this, "imageMap", new Map), Ys(this, "canvasEventMap", new Map), Ys(this, "mirror", Ss()), Ys(this, "styleMirror", new Wb), Ys(this, "mediaManager"), Ys(this, "firstFullSnapshot", null), Ys(this, "newDocumentQueue", []), Ys(this, "mousePos", null), Ys(this, "touchActive", null), Ys(this, "lastMouseDownEvent", null), Ys(this, "lastHoveredRootNode"), Ys(this, "lastSelectionData", null), Ys(this, "constructedStyleMutations", []), Ys(this, "adoptedStyleSheets", []), Ys(this, "handleResize", (ss => {
+    class qz {
+      constructor(ss, Cs) {
+        var ts = this;
+        if (Es(this, "wrapper"), Es(this, "iframe"), Es(this, "UNSAFE_replayCanvas", !1), Es(this, "service"), Es(this, "speedService"), Es(this, "config"), Es(this, "usingVirtualDom", !1), Es(this, "virtualDom", new aE), Es(this, "mouse"), Es(this, "mouseTail", null), Es(this, "tailPositions", []), Es(this, "emitter", hz()), Es(this, "nextUserInteractionEvent"), Es(this, "legacy_missingNodeRetryMap", {}), Es(this, "cache", sk()), Es(this, "imageMap", new Map), Es(this, "canvasEventMap", new Map), Es(this, "mirror", Vs()), Es(this, "styleMirror", new aP), Es(this, "mediaManager"), Es(this, "firstFullSnapshot", null), Es(this, "newDocumentQueue", []), Es(this, "mousePos", null), Es(this, "touchActive", null), Es(this, "lastMouseDownEvent", null), Es(this, "lastHoveredRootNode"), Es(this, "lastSelectionData", null), Es(this, "constructedStyleMutations", []), Es(this, "adoptedStyleSheets", []), Es(this, "handleResize", (ss => {
             this.iframe.style.display = "inherit";
-            for (const Ms of [this.mouseTail, this.iframe]) Ms && (Ms.setAttribute("width", String(ss.width)), Ms.setAttribute("height", String(ss.height)))
-          })), Ys(this, "applyEventsSynchronously", (ss => {
-            for (const Ms of ss) {
-              switch (Ms.type) {
-                case Hb.DomContentLoaded:
-                case Hb.Load:
+            for (const Cs of [this.mouseTail, this.iframe]) Cs && (Cs.setAttribute("width", String(ss.width)), Cs.setAttribute("height", String(ss.height)))
+          })), Es(this, "applyEventsSynchronously", (ss => {
+            for (const Cs of ss) {
+              switch (Cs.type) {
+                case KP.DomContentLoaded:
+                case KP.Load:
                   continue;
-                case Hb.FullSnapshot:
-                case Hb.Meta:
-                case Hb.Plugin:
-                case Hb.IncrementalSnapshot:
+                case KP.FullSnapshot:
+                case KP.Meta:
+                case KP.Plugin:
+                case KP.IncrementalSnapshot:
               }
-              this.getCastFn(Ms, !0)()
+              this.getCastFn(Cs, !0)()
             }
-          })), Ys(this, "getCastFn", (function(ss) {
-            let Ms, Ps = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          })), Es(this, "getCastFn", (function(ss) {
+            let Cs, ks = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
             switch (ss.type) {
-              case Hb.DomContentLoaded:
-              case Hb.Load:
+              case KP.DomContentLoaded:
+              case KP.Load:
                 break;
-              case Hb.Custom:
-                Ms = () => {
-                  qs.emitter.emit(Lb.CustomEvent, ss)
+              case KP.Custom:
+                Cs = () => {
+                  ts.emitter.emit(WP.CustomEvent, ss)
                 };
                 break;
-              case Hb.Meta:
-                Ms = () => qs.emitter.emit(Lb.Resize, {
+              case KP.Meta:
+                Cs = () => ts.emitter.emit(WP.Resize, {
                   width: ss.data.width,
                   height: ss.data.height
                 });
                 break;
-              case Hb.FullSnapshot:
-                Ms = () => {
-                  var Ms;
-                  if (qs.firstFullSnapshot) {
-                    if (qs.firstFullSnapshot === ss) return void(qs.firstFullSnapshot = !0)
-                  } else qs.firstFullSnapshot = !0;
-                  qs.mediaManager.reset(), qs.styleMirror.reset(), qs.rebuildFullSnapshot(ss, Ps), null == (Ms = qs.iframe.contentWindow) || Ms.scrollTo(ss.data.initialOffset)
+              case KP.FullSnapshot:
+                Cs = () => {
+                  var Cs;
+                  if (ts.firstFullSnapshot) {
+                    if (ts.firstFullSnapshot === ss) return void(ts.firstFullSnapshot = !0)
+                  } else ts.firstFullSnapshot = !0;
+                  ts.mediaManager.reset(), ts.styleMirror.reset(), ts.rebuildFullSnapshot(ss, ks), null == (Cs = ts.iframe.contentWindow) || Cs.scrollTo(ss.data.initialOffset)
                 };
                 break;
-              case Hb.IncrementalSnapshot:
-                Ms = () => {
-                  if (qs.applyIncremental(ss, Ps), !Ps && (ss === qs.nextUserInteractionEvent && (qs.nextUserInteractionEvent = null, qs.backToNormal()), qs.config.skipInactive && !qs.nextUserInteractionEvent)) {
-                    for (const Ms of qs.service.state.context.events)
-                      if (!(Ms.timestamp <= ss.timestamp) && qs.isUserInteraction(Ms)) {
-                        Ms.delay - ss.delay > qs.config.inactivePeriodThreshold * qs.speedService.state.context.timer.speed && (qs.nextUserInteractionEvent = Ms);
+              case KP.IncrementalSnapshot:
+                Cs = () => {
+                  if (ts.applyIncremental(ss, ks), !ks && (ss === ts.nextUserInteractionEvent && (ts.nextUserInteractionEvent = null, ts.backToNormal()), ts.config.skipInactive && !ts.nextUserInteractionEvent)) {
+                    for (const Cs of ts.service.state.context.events)
+                      if (!(Cs.timestamp <= ss.timestamp) && ts.isUserInteraction(Cs)) {
+                        Cs.delay - ss.delay > ts.config.inactivePeriodThreshold * ts.speedService.state.context.timer.speed && (ts.nextUserInteractionEvent = Cs);
                         break
-                      } if (qs.nextUserInteractionEvent) {
-                      const Ms = qs.nextUserInteractionEvent.delay - ss.delay,
-                        Ps = {
-                          speed: Math.min(Math.round(Ms / 5e3), qs.config.maxSpeed)
+                      } if (ts.nextUserInteractionEvent) {
+                      const Cs = ts.nextUserInteractionEvent.delay - ss.delay,
+                        ks = {
+                          speed: Math.min(Math.round(Cs / 5e3), ts.config.maxSpeed)
                         };
-                      qs.speedService.send({
+                      ts.speedService.send({
                         type: "FAST_FORWARD",
-                        payload: Ps
-                      }), qs.emitter.emit(Lb.SkipStart, Ps)
+                        payload: ks
+                      }), ts.emitter.emit(WP.SkipStart, ks)
                     }
                   }
                 }
             }
             return () => {
-              Ms && Ms();
-              for (const Ms of qs.config.plugins || []) Ms.handler && Ms.handler(ss, Ps, {
-                replayer: qs
+              Cs && Cs();
+              for (const Cs of ts.config.plugins || []) Cs.handler && Cs.handler(ss, ks, {
+                replayer: ts
               });
-              qs.service.send({
+              ts.service.send({
                 type: "CAST_EVENT",
                 payload: {
                   event: ss
                 }
               });
-              const as = qs.service.state.context.events.length - 1;
-              if (!qs.config.liveMode && ss === qs.service.state.context.events[as]) {
-                const Ms = () => {
-                  as < qs.service.state.context.events.length - 1 || (qs.backToNormal(), qs.service.send("END"), qs.emitter.emit(Lb.Finish))
+              const os = ts.service.state.context.events.length - 1;
+              if (!ts.config.liveMode && ss === ts.service.state.context.events[os]) {
+                const Cs = () => {
+                  os < ts.service.state.context.events.length - 1 || (ts.backToNormal(), ts.service.send("END"), ts.emitter.emit(WP.Finish))
                 };
-                let Ps = 50;
-                ss.type === Hb.IncrementalSnapshot && ss.data.source === Kb.MouseMove && ss.data.positions.length && (Ps += Math.max(0, -ss.data.positions[0].timeOffset)), setTimeout(Ms, Ps)
+                let ks = 50;
+                ss.type === KP.IncrementalSnapshot && ss.data.source === RP.MouseMove && ss.data.positions.length && (ks += Math.max(0, -ss.data.positions[0].timeOffset)), setTimeout(Cs, ks)
               }
-              qs.emitter.emit(Lb.EventCast, ss)
+              ts.emitter.emit(WP.EventCast, ss)
             }
-          })), !(null == Ms ? void 0 : Ms.liveMode) && ss.length < 2) throw new Error("Replayer need at least 2 events.");
-        const Ps = {
+          })), !(null == Cs ? void 0 : Cs.liveMode) && ss.length < 2) throw new Error("Replayer need at least 2 events.");
+        const ks = {
           speed: 1,
           maxSpeed: 360,
           root: document.body,
@@ -10257,23 +10257,23 @@ export const modules = {
           triggerFocus: !0,
           UNSAFE_replayCanvas: !1,
           pauseAnimation: !0,
-          mouseTail: gv,
+          mouseTail: xz,
           useVirtualDom: !0,
           logger: console
         };
-        this.config = Object.assign({}, Ps, Ms), this.handleResize = this.handleResize.bind(this), this.getCastFn = this.getCastFn.bind(this), this.applyEventsSynchronously = this.applyEventsSynchronously.bind(this), this.emitter.on(Lb.Resize, this.handleResize), this.setupDom();
-        for (const Ys of this.config.plugins || []) Ys.getMirror && Ys.getMirror({
+        this.config = Object.assign({}, ks, Cs), this.handleResize = this.handleResize.bind(this), this.getCastFn = this.getCastFn.bind(this), this.applyEventsSynchronously = this.applyEventsSynchronously.bind(this), this.emitter.on(WP.Resize, this.handleResize), this.setupDom();
+        for (const Es of this.config.plugins || []) Es.getMirror && Es.getMirror({
           nodeMirror: this.mirror
         });
-        this.emitter.on(Lb.Flush, (() => {
+        this.emitter.on(WP.Flush, (() => {
           if (this.usingVirtualDom) {
-            const qs = {
+            const ts = {
               mirror: this.mirror,
-              applyCanvas: (ss, Ms, qs) => {
-                Mv({
+              applyCanvas: (ss, Cs, ts) => {
+                Ez({
                   event: ss,
-                  mutation: Ms,
-                  target: qs,
+                  mutation: Cs,
+                  target: ts,
                   imageMap: this.imageMap,
                   canvasEventMap: this.canvasEventMap,
                   errorHandler: this.warnCanvasMutationFailed.bind(this)
@@ -10281,28 +10281,28 @@ export const modules = {
               },
               applyInput: this.applyInput.bind(this),
               applyScroll: this.applyScroll.bind(this),
-              applyStyleSheetMutation: (ss, Ms) => {
-                ss.source === Kb.StyleSheetRule ? this.applyStyleSheetRule(ss, Ms) : ss.source === Kb.StyleDeclaration && this.applyStyleDeclaration(ss, Ms)
+              applyStyleSheetMutation: (ss, Cs) => {
+                ss.source === RP.StyleSheetRule ? this.applyStyleSheetRule(ss, Cs) : ss.source === RP.StyleDeclaration && this.applyStyleDeclaration(ss, Cs)
               },
-              afterAppend: (ss, Ms) => {
-                for (const qs of this.config.plugins || []) qs.onBuild && qs.onBuild(ss, {
-                  id: Ms,
+              afterAppend: (ss, Cs) => {
+                for (const ts of this.config.plugins || []) ts.onBuild && ts.onBuild(ss, {
+                  id: Cs,
                   replayer: this
                 })
               }
             };
             if (this.iframe.contentDocument) try {
-              tY(this.iframe.contentDocument, this.virtualDom, qs, this.virtualDom.mirror)
+              nE(this.iframe.contentDocument, this.virtualDom, ts, this.virtualDom.mirror)
             } catch (ss) {
               this.warn(ss)
             }
             if (this.virtualDom.destroyTree(), this.usingVirtualDom = !1, Object.keys(this.legacy_missingNodeRetryMap).length)
               for (const ss in this.legacy_missingNodeRetryMap) try {
-                const Ms = this.legacy_missingNodeRetryMap[ss],
-                  Ps = ZY(Ms.node, this.mirror, this.virtualDom.mirror);
-                tY(Ps, Ms.node, qs, this.virtualDom.mirror), Ms.node = Ps
-              } catch (Ms) {
-                this.warn(Ms)
+                const Cs = this.legacy_missingNodeRetryMap[ss],
+                  ks = lE(Cs.node, this.mirror, this.virtualDom.mirror);
+                nE(ks, Cs.node, ts, this.virtualDom.mirror), Cs.node = ks
+              } catch (Cs) {
+                this.warn(Cs)
               }
             this.constructedStyleMutations.forEach((ss => {
               this.applyStyleSheetMutation(ss)
@@ -10311,19 +10311,19 @@ export const modules = {
             })), this.adoptedStyleSheets = []
           }
           if (this.mousePos && (this.moveAndHover(this.mousePos.x, this.mousePos.y, this.mousePos.id, !0, this.mousePos.debugData), this.mousePos = null), !0 === this.touchActive ? this.mouse.classList.add("touch-active") : !1 === this.touchActive && this.mouse.classList.remove("touch-active"), this.touchActive = null, this.lastMouseDownEvent) {
-            const [ss, Ms] = this.lastMouseDownEvent;
-            ss.dispatchEvent(Ms)
+            const [ss, Cs] = this.lastMouseDownEvent;
+            ss.dispatchEvent(Cs)
           }
           this.lastMouseDownEvent = null, this.lastSelectionData && (this.applySelection(this.lastSelectionData), this.lastSelectionData = null)
-        })), this.emitter.on(Lb.PlayBack, (() => {
+        })), this.emitter.on(WP.PlayBack, (() => {
           this.firstFullSnapshot = null, this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset()
         }));
-        const as = new ng([], {
+        const os = new LO([], {
           speed: this.config.speed
         });
-        this.service = Vg({
-          events: ss.map((ss => Ms && Ms.unpackFn ? Ms.unpackFn(ss) : ss)).sort(((ss, Ms) => ss.timestamp - Ms.timestamp)),
-          timer: as,
+        this.service = jO({
+          events: ss.map((ss => Cs && Cs.unpackFn ? Cs.unpackFn(ss) : ss)).sort(((ss, Cs) => ss.timestamp - Cs.timestamp)),
+          timer: os,
           timeOffset: 0,
           baselineTime: 0,
           lastPlayedEvent: null
@@ -10332,14 +10332,14 @@ export const modules = {
           applyEventsSynchronously: this.applyEventsSynchronously,
           emitter: this.emitter
         }), this.service.start(), this.service.subscribe((ss => {
-          this.emitter.emit(Lb.StateChange, {
+          this.emitter.emit(WP.StateChange, {
             player: ss
           })
-        })), this.speedService = ug(hg({
+        })), this.speedService = mO(eO({
           id: "speed",
           context: {
             normalSpeed: -1,
-            timer: as
+            timer: os
           },
           initial: "normal",
           states: {
@@ -10370,10 +10370,10 @@ export const modules = {
           }
         }, {
           actions: {
-            setSpeed: (ss, Ms) => {
-              "payload" in Ms && ss.timer.setSpeed(Ms.payload.speed)
+            setSpeed: (ss, Cs) => {
+              "payload" in Cs && ss.timer.setSpeed(Cs.payload.speed)
             },
-            recordSpeed: Ag({
+            recordSpeed: ZO({
               normalSpeed: ss => ss.timer.speed
             }),
             restoreSpeed: ss => {
@@ -10381,47 +10381,47 @@ export const modules = {
             }
           }
         })), this.speedService.start(), this.speedService.subscribe((ss => {
-          this.emitter.emit(Lb.StateChange, {
+          this.emitter.emit(WP.StateChange, {
             speed: ss
           })
-        })), this.mediaManager = new qv({
+        })), this.mediaManager = new Pz({
           warn: this.warn.bind(this),
           service: this.service,
           speedService: this.speedService,
           emitter: this.emitter,
           getCurrentTime: this.getCurrentTime.bind(this)
         });
-        const bs = this.service.state.context.events.find((ss => ss.type === Hb.Meta)),
-          gs = this.service.state.context.events.find((ss => ss.type === Hb.FullSnapshot));
-        if (bs) {
+        const Ps = this.service.state.context.events.find((ss => ss.type === KP.Meta)),
+          Os = this.service.state.context.events.find((ss => ss.type === KP.FullSnapshot));
+        if (Ps) {
           const {
             width: ss,
-            height: Ms
-          } = bs.data;
+            height: Cs
+          } = Ps.data;
           setTimeout((() => {
-            this.emitter.emit(Lb.Resize, {
+            this.emitter.emit(WP.Resize, {
               width: ss,
-              height: Ms
+              height: Cs
             })
           }), 0)
         }
-        gs && setTimeout((() => {
+        Os && setTimeout((() => {
           var ss;
-          this.firstFullSnapshot || (this.firstFullSnapshot = gs, this.rebuildFullSnapshot(gs), null == (ss = this.iframe.contentWindow) || ss.scrollTo(gs.data.initialOffset))
-        }), 1), this.service.state.context.events.find(vv) && this.mouse.classList.add("touch-device")
+          this.firstFullSnapshot || (this.firstFullSnapshot = Os, this.rebuildFullSnapshot(Os), null == (ss = this.iframe.contentWindow) || ss.scrollTo(Os.data.initialOffset))
+        }), 1), this.service.state.context.events.find(Dz) && this.mouse.classList.add("touch-device")
       }
       get timer() {
         return this.service.state.context.timer
       }
-      on(ss, Ms) {
-        return this.emitter.on(ss, Ms), this
+      on(ss, Cs) {
+        return this.emitter.on(ss, Cs), this
       }
-      off(ss, Ms) {
-        return this.emitter.off(ss, Ms), this
+      off(ss, Cs) {
+        return this.emitter.off(ss, Cs), this
       }
       setConfig(ss) {
-        Object.keys(ss).forEach((Ms => {
-          ss[Ms], this.config[Ms] = ss[Ms]
+        Object.keys(ss).forEach((Cs => {
+          ss[Cs], this.config[Cs] = ss[Cs]
         })), this.config.skipInactive || this.backToNormal(), "undefined" !== typeof ss.speed && this.speedService.send({
           type: "SET_SPEED",
           payload: {
@@ -10431,11 +10431,11 @@ export const modules = {
       }
       getMetaData() {
         const ss = this.service.state.context.events[0],
-          Ms = this.service.state.context.events[this.service.state.context.events.length - 1];
+          Cs = this.service.state.context.events[this.service.state.context.events.length - 1];
         return {
           startTime: ss.timestamp,
-          endTime: Ms.timestamp,
-          totalTime: Ms.timestamp - ss.timestamp
+          endTime: Cs.timestamp,
+          totalTime: Cs.timestamp - ss.timestamp
         }
       }
       getCurrentTime() {
@@ -10444,16 +10444,16 @@ export const modules = {
       getTimeOffset() {
         const {
           baselineTime: ss,
-          events: Ms
+          events: Cs
         } = this.service.state.context;
-        return ss - Ms[0].timestamp
+        return ss - Cs[0].timestamp
       }
       getMirror() {
         return this.mirror
       }
       play() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        var Ms, qs;
+        var Cs, ts;
         this.service.state.matches("paused") || this.service.send({
           type: "PAUSE"
         }), this.service.send({
@@ -10461,22 +10461,22 @@ export const modules = {
           payload: {
             timeOffset: ss
           }
-        }), null == (qs = null == (Ms = this.iframe.contentDocument) ? void 0 : Ms.getElementsByTagName("html")[0]) || qs.classList.remove("rrweb-paused"), this.emitter.emit(Lb.Start)
+        }), null == (ts = null == (Cs = this.iframe.contentDocument) ? void 0 : Cs.getElementsByTagName("html")[0]) || ts.classList.remove("rrweb-paused"), this.emitter.emit(WP.Start)
       }
       pause(ss) {
-        var Ms, qs;
+        var Cs, ts;
         void 0 === ss && this.service.state.matches("playing") && this.service.send({
           type: "PAUSE"
         }), "number" === typeof ss && (this.play(ss), this.service.send({
           type: "PAUSE"
-        })), null == (qs = null == (Ms = this.iframe.contentDocument) ? void 0 : Ms.getElementsByTagName("html")[0]) || qs.classList.add("rrweb-paused"), this.emitter.emit(Lb.Pause)
+        })), null == (ts = null == (Cs = this.iframe.contentDocument) ? void 0 : Cs.getElementsByTagName("html")[0]) || ts.classList.add("rrweb-paused"), this.emitter.emit(WP.Pause)
       }
       resume() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        this.warn("The 'resume' was deprecated in 1.0. Please use 'play' method which has the same interface."), this.play(ss), this.emitter.emit(Lb.Resume)
+        this.warn("The 'resume' was deprecated in 1.0. Please use 'play' method which has the same interface."), this.play(ss), this.emitter.emit(WP.Resume)
       }
       destroy() {
-        this.pause(), this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset(), this.config.root.removeChild(this.wrapper), this.emitter.emit(Lb.Destroy)
+        this.pause(), this.mirror.reset(), this.styleMirror.reset(), this.mediaManager.reset(), this.config.root.removeChild(this.wrapper), this.emitter.emit(WP.Destroy)
       }
       startLive(ss) {
         this.service.send({
@@ -10487,11 +10487,11 @@ export const modules = {
         })
       }
       addEvent(ss) {
-        const Ms = this.config.unpackFn ? this.config.unpackFn(ss) : ss;
-        vv(Ms) && this.mouse.classList.add("touch-device"), Promise.resolve().then((() => this.service.send({
+        const Cs = this.config.unpackFn ? this.config.unpackFn(ss) : ss;
+        Dz(Cs) && this.mouse.classList.add("touch-device"), Promise.resolve().then((() => this.service.send({
           type: "ADD_EVENT",
           payload: {
-            event: Ms
+            event: Cs
           }
         })))
       }
@@ -10502,751 +10502,751 @@ export const modules = {
         this.iframe.setAttribute("scrolling", "no"), this.iframe.style.pointerEvents = "none"
       }
       resetCache() {
-        this.cache = mq()
+        this.cache = sk()
       }
       setupDom() {
         this.wrapper = document.createElement("div"), this.wrapper.classList.add("replayer-wrapper"), this.config.root.appendChild(this.wrapper), this.mouse = document.createElement("div"), this.mouse.classList.add("replayer-mouse"), this.wrapper.appendChild(this.mouse), !1 !== this.config.mouseTail && (this.mouseTail = document.createElement("canvas"), this.mouseTail.classList.add("replayer-mouse-tail"), this.mouseTail.style.display = "inherit", this.wrapper.appendChild(this.mouseTail)), this.config.UNSAFE_replayCanvas ? (this.iframe = document.createElement("iframe"), this.iframe.setAttribute("sandbox", "allow-same-origin allow-scripts"), this.wrapper.appendChild(this.iframe), this.UNSAFE_replayCanvas = !0) : (this.iframe = function(ss) {
-          var Ms;
-          if (!ss.root.isConnected) throw new Error(sP);
-          const qs = ss.root.ownerDocument.createElement("iframe");
-          for (const [as, Ys] of Object.entries(ss.iframeAttributes || {})) "sandbox" !== as && qs.setAttribute(as, Ys);
-          qs.setAttribute("sandbox", "allow-same-origin"), ss.root.appendChild(qs);
-          const Ps = qs.contentDocument;
-          if (!Ps || !qs.contentWindow) throw null == (Ms = qs.parentNode) || Ms.removeChild(qs), new Error(sP);
-          return MP.add(Ps), qs
+          var Cs;
+          if (!ss.root.isConnected) throw new Error(Ck);
+          const ts = ss.root.ownerDocument.createElement("iframe");
+          for (const [os, Es] of Object.entries(ss.iframeAttributes || {})) "sandbox" !== os && ts.setAttribute(os, Es);
+          ts.setAttribute("sandbox", "allow-same-origin"), ss.root.appendChild(ts);
+          const ks = ts.contentDocument;
+          if (!ks || !ts.contentWindow) throw null == (Cs = ts.parentNode) || Cs.removeChild(ts), new Error(Ck);
+          return tk.add(ks), ts
         }({
           root: this.wrapper
-        }), this.UNSAFE_replayCanvas = !1), this.iframe.style.display = "none", this.disableInteract(), this.iframe.contentWindow && this.iframe.contentDocument && (Kg(this.iframe.contentWindow, this.iframe.contentDocument), Bb(this.iframe.contentWindow))
+        }), this.UNSAFE_replayCanvas = !1), this.iframe.style.display = "none", this.disableInteract(), this.iframe.contentWindow && this.iframe.contentDocument && (RO(this.iframe.contentWindow, this.iframe.contentDocument), wP(this.iframe.contentWindow))
       }
       rebuildFullSnapshot(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
         if (!this.iframe.contentDocument) return this.warn("Looks like your replayer has been destroyed.");
         Object.keys(this.legacy_missingNodeRetryMap).length && this.warn("Found unresolved missing node map", this.legacy_missingNodeRetryMap), this.legacy_missingNodeRetryMap = {};
-        const qs = [],
-          Ps = new Set,
-          as = (Ms, as) => {
-            if ("DIALOG" === Ms.nodeName && Ps.add(Ms), this.collectIframeAndAttachDocument(qs, Ms), this.mediaManager.isSupportedMediaElement(Ms)) {
+        const ts = [],
+          ks = new Set,
+          os = (Cs, os) => {
+            if ("DIALOG" === Cs.nodeName && ks.add(Cs), this.collectIframeAndAttachDocument(ts, Cs), this.mediaManager.isSupportedMediaElement(Cs)) {
               const {
-                events: qs
+                events: ts
               } = this.service.state.context;
-              this.mediaManager.addMediaElements(Ms, ss.timestamp - qs[0].timestamp, this.mirror)
+              this.mediaManager.addMediaElements(Cs, ss.timestamp - ts[0].timestamp, this.mirror)
             }
-            for (const ss of this.config.plugins || []) ss.onBuild && ss.onBuild(Ms, {
-              id: as,
+            for (const ss of this.config.plugins || []) ss.onBuild && ss.onBuild(Cs, {
+              id: os,
               replayer: this
             })
           };
-        this.usingVirtualDom && (this.virtualDom.destroyTree(), this.usingVirtualDom = !1), this.mirror.reset(), bP(ss.data.node, {
+        this.usingVirtualDom && (this.virtualDom.destroyTree(), this.usingVirtualDom = !1), this.mirror.reset(), zk(ss.data.node, {
           doc: this.iframe.contentDocument,
-          afterAppend: as,
+          afterAppend: os,
           cache: this.cache,
           mirror: this.mirror,
           UNSAFE_allowUnprotectedRebuild: this.UNSAFE_replayCanvas
-        }), as(this.iframe.contentDocument, ss.data.node.id);
+        }), os(this.iframe.contentDocument, ss.data.node.id);
         for (const {
-            mutationInQueue: gs,
-            builtNode: vs
+            mutationInQueue: Os,
+            builtNode: zs
           }
-          of qs) this.attachDocumentToIframe(gs, vs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== gs));
+          of ts) this.attachDocumentToIframe(Os, zs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Os));
         const {
-          documentElement: Ys,
-          head: bs
+          documentElement: Es,
+          head: Ps
         } = this.iframe.contentDocument;
-        this.insertStyleRules(Ys, bs), Ps.forEach((ss => Pv(ss))), this.service.state.matches("playing") || this.iframe.contentDocument.getElementsByTagName("html")[0].classList.add("rrweb-paused"), this.emitter.emit(Lb.FullsnapshotRebuilded, ss), Ms || this.waitForStylesheetLoad(), this.config.UNSAFE_replayCanvas && this.preloadAllImages()
+        this.insertStyleRules(Es, Ps), ks.forEach((ss => Oz(ss))), this.service.state.matches("playing") || this.iframe.contentDocument.getElementsByTagName("html")[0].classList.add("rrweb-paused"), this.emitter.emit(WP.FullsnapshotRebuilded, ss), Cs || this.waitForStylesheetLoad(), this.config.UNSAFE_replayCanvas && this.preloadAllImages()
       }
-      insertStyleRules(ss, Ms) {
-        var qs;
-        const Ps = (as = this.config.blockClass, [`.${as} { background: currentColor }`, "noscript { display: none !important; }"]).concat(this.config.insertStyleRules);
-        var as;
-        if (this.config.pauseAnimation && Ps.push("html.rrweb-paused *, html.rrweb-paused *:before, html.rrweb-paused *:after { animation-play-state: paused !important; }"), Ps.length)
+      insertStyleRules(ss, Cs) {
+        var ts;
+        const ks = (os = this.config.blockClass, [`.${os} { background: currentColor }`, "noscript { display: none !important; }"]).concat(this.config.insertStyleRules);
+        var os;
+        if (this.config.pauseAnimation && ks.push("html.rrweb-paused *, html.rrweb-paused *:before, html.rrweb-paused *:after { animation-play-state: paused !important; }"), ks.length)
           if (this.usingVirtualDom) {
-            const qs = this.virtualDom.createElement("style");
-            this.virtualDom.mirror.add(qs, AY(qs, this.virtualDom.unserializedId)), ss.insertBefore(qs, Ms), qs.rules.push({
-              source: Kb.StyleSheetRule,
-              adds: Ps.map(((ss, Ms) => ({
+            const ts = this.virtualDom.createElement("style");
+            this.virtualDom.mirror.add(ts, ZE(ts, this.virtualDom.unserializedId)), ss.insertBefore(ts, Cs), ts.rules.push({
+              source: RP.StyleSheetRule,
+              adds: ks.map(((ss, Cs) => ({
                 rule: ss,
-                index: Ms
+                index: Cs
               })))
             })
           } else {
-            const as = document.createElement("style");
-            ss.insertBefore(as, Ms);
-            for (let ss = 0; ss < Ps.length; ss++) null == (qs = as.sheet) || qs.insertRule(Ps[ss], ss)
+            const os = document.createElement("style");
+            ss.insertBefore(os, Cs);
+            for (let ss = 0; ss < ks.length; ss++) null == (ts = os.sheet) || ts.insertRule(ks[ss], ss)
           }
       }
-      attachDocumentToIframe(ss, Ms) {
-        const qs = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror,
-          Ps = [],
-          as = new Set,
-          Ys = (ss, Ys) => {
-            "DIALOG" === ss.nodeName && as.add(ss), this.collectIframeAndAttachDocument(Ps, ss);
-            const bs = qs.getMeta(ss);
-            if ((null == bs ? void 0 : bs.type) === Tb.Element && "HTML" === (null == bs ? void 0 : bs.tagName.toUpperCase())) {
+      attachDocumentToIframe(ss, Cs) {
+        const ts = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror,
+          ks = [],
+          os = new Set,
+          Es = (ss, Es) => {
+            "DIALOG" === ss.nodeName && os.add(ss), this.collectIframeAndAttachDocument(ks, ss);
+            const Ps = ts.getMeta(ss);
+            if ((null == Ps ? void 0 : Ps.type) === iP.Element && "HTML" === (null == Ps ? void 0 : Ps.tagName.toUpperCase())) {
               const {
                 documentElement: ss,
-                head: qs
-              } = Ms.contentDocument;
-              this.insertStyleRules(ss, qs)
+                head: ts
+              } = Cs.contentDocument;
+              this.insertStyleRules(ss, ts)
             }
             if (!this.usingVirtualDom)
-              for (const Ms of this.config.plugins || []) Ms.onBuild && Ms.onBuild(ss, {
-                id: Ys,
+              for (const Cs of this.config.plugins || []) Cs.onBuild && Cs.onBuild(ss, {
+                id: Es,
                 replayer: this
               })
           };
-        YP(ss.node, {
-          doc: Ms.contentDocument,
-          mirror: qs,
+        Ok(ss.node, {
+          doc: Cs.contentDocument,
+          mirror: ts,
           hackCss: !0,
           skipChild: !1,
-          afterAppend: Ys,
+          afterAppend: Es,
           cache: this.cache
-        }), Ys(Ms.contentDocument, ss.node.id);
+        }), Es(Cs.contentDocument, ss.node.id);
         for (const {
-            mutationInQueue: bs,
-            builtNode: gs
+            mutationInQueue: Ps,
+            builtNode: Os
           }
-          of Ps) this.attachDocumentToIframe(bs, gs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== bs));
-        as.forEach((ss => Pv(ss)))
+          of ks) this.attachDocumentToIframe(Ps, Os), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Ps));
+        os.forEach((ss => Oz(ss)))
       }
-      collectIframeAndAttachDocument(ss, Ms) {
-        if (ib(Ms, this.mirror)) {
-          const qs = this.newDocumentQueue.find((ss => ss.parentId === this.mirror.getId(Ms)));
-          qs && ss.push({
-            mutationInQueue: qs,
-            builtNode: Ms
+      collectIframeAndAttachDocument(ss, Cs) {
+        if (SP(Cs, this.mirror)) {
+          const ts = this.newDocumentQueue.find((ss => ss.parentId === this.mirror.getId(Cs)));
+          ts && ss.push({
+            mutationInQueue: ts,
+            builtNode: Cs
           })
         }
       }
       waitForStylesheetLoad() {
         var ss;
-        const Ms = null == (ss = this.iframe.contentDocument) ? void 0 : ss.head;
-        if (Ms) {
+        const Cs = null == (ss = this.iframe.contentDocument) ? void 0 : ss.head;
+        if (Cs) {
           const ss = new Set;
-          let qs, Ps = this.service.state;
-          const as = () => {
-            Ps = this.service.state
+          let ts, ks = this.service.state;
+          const os = () => {
+            ks = this.service.state
           };
-          this.emitter.on(Lb.Start, as), this.emitter.on(Lb.Pause, as);
-          const Ys = () => {
-            this.emitter.off(Lb.Start, as), this.emitter.off(Lb.Pause, as)
+          this.emitter.on(WP.Start, os), this.emitter.on(WP.Pause, os);
+          const Es = () => {
+            this.emitter.off(WP.Start, os), this.emitter.off(WP.Pause, os)
           };
-          Ms.querySelectorAll('link[rel="stylesheet"]').forEach((Ms => {
-            Ms.sheet || (ss.add(Ms), Ms.addEventListener("load", (() => {
-              ss.delete(Ms), 0 === ss.size && -1 !== qs && (Ps.matches("playing") && this.play(this.getCurrentTime()), this.emitter.emit(Lb.LoadStylesheetEnd), qs && clearTimeout(qs), Ys())
+          Cs.querySelectorAll('link[rel="stylesheet"]').forEach((Cs => {
+            Cs.sheet || (ss.add(Cs), Cs.addEventListener("load", (() => {
+              ss.delete(Cs), 0 === ss.size && -1 !== ts && (ks.matches("playing") && this.play(this.getCurrentTime()), this.emitter.emit(WP.LoadStylesheetEnd), ts && clearTimeout(ts), Es())
             })))
           })), ss.size > 0 && (this.service.send({
             type: "PAUSE"
-          }), this.emitter.emit(Lb.LoadStylesheetStart), qs = setTimeout((() => {
-            Ps.matches("playing") && this.play(this.getCurrentTime()), qs = -1, Ys()
+          }), this.emitter.emit(WP.LoadStylesheetStart), ts = setTimeout((() => {
+            ks.matches("playing") && this.play(this.getCurrentTime()), ts = -1, Es()
           }), this.config.loadTimeout))
         }
       }
       async preloadAllImages() {
         const ss = [];
-        for (const Ms of this.service.state.context.events)
-          if (Ms.type === Hb.IncrementalSnapshot && Ms.data.source === Kb.CanvasMutation) {
-            ss.push(this.deserializeAndPreloadCanvasEvents(Ms.data, Ms));
-            ("commands" in Ms.data ? Ms.data.commands : [Ms.data]).forEach((ss => {
-              this.preloadImages(ss, Ms)
+        for (const Cs of this.service.state.context.events)
+          if (Cs.type === KP.IncrementalSnapshot && Cs.data.source === RP.CanvasMutation) {
+            ss.push(this.deserializeAndPreloadCanvasEvents(Cs.data, Cs));
+            ("commands" in Cs.data ? Cs.data.commands : [Cs.data]).forEach((ss => {
+              this.preloadImages(ss, Cs)
             }))
           } return Promise.all(ss)
       }
-      preloadImages(ss, Ms) {
-        if ("drawImage" === ss.property && "string" === typeof ss.args[0] && !this.imageMap.has(Ms)) {
+      preloadImages(ss, Cs) {
+        if ("drawImage" === ss.property && "string" === typeof ss.args[0] && !this.imageMap.has(Cs)) {
           const ss = document.createElement("canvas"),
-            Ms = ss.getContext("2d"),
-            qs = null == Ms ? void 0 : Ms.createImageData(ss.width, ss.height);
-          null == Ms || Ms.putImageData(qs, 0, 0)
+            Cs = ss.getContext("2d"),
+            ts = null == Cs ? void 0 : Cs.createImageData(ss.width, ss.height);
+          null == Cs || Cs.putImageData(ts, 0, 0)
         }
       }
-      async deserializeAndPreloadCanvasEvents(ss, Ms) {
-        if (!this.canvasEventMap.has(Ms)) {
-          const qs = {
+      async deserializeAndPreloadCanvasEvents(ss, Cs) {
+        if (!this.canvasEventMap.has(Cs)) {
+          const ts = {
             isUnchanged: !0
           };
           if ("commands" in ss) {
-            const Ps = await Promise.all(ss.commands.map((async ss => {
-              const Ms = await Promise.all(ss.args.map(jg(this.imageMap, null, qs)));
+            const ks = await Promise.all(ss.commands.map((async ss => {
+              const Cs = await Promise.all(ss.args.map(tz(this.imageMap, null, ts)));
               return {
                 ...ss,
-                args: Ms
+                args: Cs
               }
             })));
-            !1 === qs.isUnchanged && this.canvasEventMap.set(Ms, {
+            !1 === ts.isUnchanged && this.canvasEventMap.set(Cs, {
               ...ss,
-              commands: Ps
+              commands: ks
             })
           } else {
-            const Ps = await Promise.all(ss.args.map(jg(this.imageMap, null, qs)));
-            !1 === qs.isUnchanged && this.canvasEventMap.set(Ms, {
+            const ks = await Promise.all(ss.args.map(tz(this.imageMap, null, ts)));
+            !1 === ts.isUnchanged && this.canvasEventMap.set(Cs, {
               ...ss,
-              args: Ps
+              args: ks
             })
           }
         }
       }
-      applyIncremental(ss, Ms) {
-        var qs, Ps, as;
+      applyIncremental(ss, Cs) {
+        var ts, ks, os;
         const {
-          data: Ys
+          data: Es
         } = ss;
-        switch (Ys.source) {
-          case Kb.Mutation:
+        switch (Es.source) {
+          case RP.Mutation:
             try {
-              this.applyMutation(Ys, Ms)
-            } catch (bs) {
-              this.warn(`Exception in mutation ${bs.message||bs}`, Ys)
+              this.applyMutation(Es, Cs)
+            } catch (Ps) {
+              this.warn(`Exception in mutation ${Ps.message||Ps}`, Es)
             }
             break;
-          case Kb.Drag:
-          case Kb.TouchMove:
-          case Kb.MouseMove:
-            if (Ms) {
-              const ss = Ys.positions[Ys.positions.length - 1];
+          case RP.Drag:
+          case RP.TouchMove:
+          case RP.MouseMove:
+            if (Cs) {
+              const ss = Es.positions[Es.positions.length - 1];
               this.mousePos = {
                 x: ss.x,
                 y: ss.y,
                 id: ss.id,
-                debugData: Ys
+                debugData: Es
               }
-            } else Ys.positions.forEach((qs => {
-              const Ps = {
+            } else Es.positions.forEach((ts => {
+              const ks = {
                 doAction: () => {
-                  this.moveAndHover(qs.x, qs.y, qs.id, Ms, Ys)
+                  this.moveAndHover(ts.x, ts.y, ts.id, Cs, Es)
                 },
-                delay: qs.timeOffset + ss.timestamp - this.service.state.context.baselineTime
+                delay: ts.timeOffset + ss.timestamp - this.service.state.context.baselineTime
               };
-              this.timer.addAction(Ps)
+              this.timer.addAction(ks)
             })), this.timer.addAction({
               doAction() {},
-              delay: ss.delay - (null == (qs = Ys.positions[0]) ? void 0 : qs.timeOffset)
+              delay: ss.delay - (null == (ts = Es.positions[0]) ? void 0 : ts.timeOffset)
             });
             break;
-          case Kb.MouseInteraction: {
-            if (-1 === Ys.id) break;
-            const ss = new Event(Hs(nb[Ys.type])),
-              qs = this.mirror.Gbs(Ys.id);
-            if (!qs) return this.debugNodeNotFound(Ys, Ys.id);
-            this.emitter.emit(Lb.MouseInteraction, {
-              type: Ys.type,
-              target: qs
+          case RP.MouseInteraction: {
+            if (-1 === Es.id) break;
+            const ss = new Event(as(LP[Es.type])),
+              ts = this.mirror.RPs(Es.id);
+            if (!ts) return this.debugNodeNotFound(Es, Es.id);
+            this.emitter.emit(WP.MouseInteraction, {
+              type: Es.type,
+              target: ts
             });
             const {
-              triggerFocus: Ps
+              triggerFocus: ks
             } = this.config;
-            switch (Ys.type) {
-              case nb.Blur:
-                "blur" in qs && qs.blur();
+            switch (Es.type) {
+              case LP.Blur:
+                "blur" in ts && ts.blur();
                 break;
-              case nb.Focus:
-                Ps && qs.focus && qs.focus({
+              case LP.Focus:
+                ks && ts.focus && ts.focus({
                   preventScroll: !0
                 });
                 break;
-              case nb.Click:
-              case nb.TouchStart:
-              case nb.TouchEnd:
-              case nb.MouseDown:
-              case nb.MouseUp:
-                Ms ? (Ys.type === nb.TouchStart ? this.touchActive = !0 : Ys.type === nb.TouchEnd && (this.touchActive = !1), Ys.type === nb.MouseDown ? this.lastMouseDownEvent = [qs, ss] : Ys.type === nb.MouseUp && (this.lastMouseDownEvent = null), this.mousePos = {
-                  x: Ys.x || 0,
-                  y: Ys.y || 0,
-                  id: Ys.id,
-                  debugData: Ys
-                }) : (Ys.type === nb.TouchStart && (this.tailPositions.length = 0), this.moveAndHover(Ys.x || 0, Ys.y || 0, Ys.id, Ms, Ys), Ys.type === nb.Click ? (this.mouse.classList.remove("active"), this.mouse.offsetWidth, this.mouse.classList.add("active")) : Ys.type === nb.TouchStart ? (this.mouse.offsetWidth, this.mouse.classList.add("touch-active")) : Ys.type === nb.TouchEnd ? this.mouse.classList.remove("touch-active") : qs.dispatchEvent(ss));
+              case LP.Click:
+              case LP.TouchStart:
+              case LP.TouchEnd:
+              case LP.MouseDown:
+              case LP.MouseUp:
+                Cs ? (Es.type === LP.TouchStart ? this.touchActive = !0 : Es.type === LP.TouchEnd && (this.touchActive = !1), Es.type === LP.MouseDown ? this.lastMouseDownEvent = [ts, ss] : Es.type === LP.MouseUp && (this.lastMouseDownEvent = null), this.mousePos = {
+                  x: Es.x || 0,
+                  y: Es.y || 0,
+                  id: Es.id,
+                  debugData: Es
+                }) : (Es.type === LP.TouchStart && (this.tailPositions.length = 0), this.moveAndHover(Es.x || 0, Es.y || 0, Es.id, Cs, Es), Es.type === LP.Click ? (this.mouse.classList.remove("active"), this.mouse.offsetWidth, this.mouse.classList.add("active")) : Es.type === LP.TouchStart ? (this.mouse.offsetWidth, this.mouse.classList.add("touch-active")) : Es.type === LP.TouchEnd ? this.mouse.classList.remove("touch-active") : ts.dispatchEvent(ss));
                 break;
-              case nb.TouchCancel:
-                Ms ? this.touchActive = !1 : this.mouse.classList.remove("touch-active");
+              case LP.TouchCancel:
+                Cs ? this.touchActive = !1 : this.mouse.classList.remove("touch-active");
                 break;
               default:
-                qs.dispatchEvent(ss)
+                ts.dispatchEvent(ss)
             }
             break
           }
-          case Kb.Scroll:
-            if (-1 === Ys.id) break;
+          case RP.Scroll:
+            if (-1 === Es.id) break;
             if (this.usingVirtualDom) {
-              const ss = this.virtualDom.mirror.Gbs(Ys.id);
-              if (!ss) return this.debugNodeNotFound(Ys, Ys.id);
-              ss.scrollData = Ys;
+              const ss = this.virtualDom.mirror.RPs(Es.id);
+              if (!ss) return this.debugNodeNotFound(Es, Es.id);
+              ss.scrollData = Es;
               break
             }
-            this.applyScroll(Ys, Ms);
+            this.applyScroll(Es, Cs);
             break;
-          case Kb.ViewportResize:
-            this.emitter.emit(Lb.Resize, {
-              width: Ys.width,
-              height: Ys.height
+          case RP.ViewportResize:
+            this.emitter.emit(WP.Resize, {
+              width: Es.width,
+              height: Es.height
             });
             break;
-          case Kb.Input:
-            if (-1 === Ys.id) break;
+          case RP.Input:
+            if (-1 === Es.id) break;
             if (this.usingVirtualDom) {
-              const ss = this.virtualDom.mirror.Gbs(Ys.id);
-              if (!ss) return this.debugNodeNotFound(Ys, Ys.id);
-              ss.inputData = Ys;
+              const ss = this.virtualDom.mirror.RPs(Es.id);
+              if (!ss) return this.debugNodeNotFound(Es, Es.id);
+              ss.inputData = Es;
               break
             }
-            this.applyInput(Ys);
+            this.applyInput(Es);
             break;
-          case Kb.MediaInteraction: {
-            const Ms = this.usingVirtualDom ? this.virtualDom.mirror.Gbs(Ys.id) : this.mirror.Gbs(Ys.id);
-            if (!Ms) return this.debugNodeNotFound(Ys, Ys.id);
-            const qs = Ms,
+          case RP.MediaInteraction: {
+            const Cs = this.usingVirtualDom ? this.virtualDom.mirror.RPs(Es.id) : this.mirror.RPs(Es.id);
+            if (!Cs) return this.debugNodeNotFound(Es, Es.id);
+            const ts = Cs,
               {
-                events: Ps
+                events: ks
               } = this.service.state.context;
             this.mediaManager.mediaMutation({
-              target: qs,
-              timeOffset: ss.timestamp - Ps[0].timestamp,
-              mutation: Ys
+              target: ts,
+              timeOffset: ss.timestamp - ks[0].timestamp,
+              mutation: Es
             });
             break
           }
-          case Kb.StyleSheetRule:
-          case Kb.StyleDeclaration:
-            this.usingVirtualDom ? Ys.styleId ? this.constructedStyleMutations.push(Ys) : Ys.id && (null == (Ps = this.virtualDom.mirror.Gbs(Ys.id)) || Ps.rules.push(Ys)) : this.applyStyleSheetMutation(Ys);
+          case RP.StyleSheetRule:
+          case RP.StyleDeclaration:
+            this.usingVirtualDom ? Es.styleId ? this.constructedStyleMutations.push(Es) : Es.id && (null == (ks = this.virtualDom.mirror.RPs(Es.id)) || ks.rules.push(Es)) : this.applyStyleSheetMutation(Es);
             break;
-          case Kb.CanvasMutation:
+          case RP.CanvasMutation:
             if (!this.config.UNSAFE_replayCanvas) return;
             if (this.usingVirtualDom) {
-              const Ms = this.virtualDom.mirror.Gbs(Ys.id);
-              if (!Ms) return this.debugNodeNotFound(Ys, Ys.id);
-              Ms.canvasMutations.push({
+              const Cs = this.virtualDom.mirror.RPs(Es.id);
+              if (!Cs) return this.debugNodeNotFound(Es, Es.id);
+              Cs.canvasMutations.push({
                 event: ss,
-                mutation: Ys
+                mutation: Es
               })
             } else {
-              const Ms = this.mirror.Gbs(Ys.id);
-              if (!Ms) return this.debugNodeNotFound(Ys, Ys.id);
-              Mv({
+              const Cs = this.mirror.RPs(Es.id);
+              if (!Cs) return this.debugNodeNotFound(Es, Es.id);
+              Ez({
                 event: ss,
-                mutation: Ys,
-                target: Ms,
+                mutation: Es,
+                target: Cs,
                 imageMap: this.imageMap,
                 canvasEventMap: this.canvasEventMap,
                 errorHandler: this.warnCanvasMutationFailed.bind(this)
               })
             }
             break;
-          case Kb.Font:
+          case RP.Font:
             try {
-              const ss = new FontFace(Ys.family, Ys.buffer ? new Uint8Array(JSON.parse(Ys.fontSource)) : Ys.fontSource, Ys.descriptors);
-              null == (as = this.iframe.contentDocument) || as.fonts.add(ss)
-            } catch (bs) {
-              this.warn(bs)
+              const ss = new FontFace(Es.family, Es.buffer ? new Uint8Array(JSON.parse(Es.fontSource)) : Es.fontSource, Es.descriptors);
+              null == (os = this.iframe.contentDocument) || os.fonts.add(ss)
+            } catch (Ps) {
+              this.warn(Ps)
             }
             break;
-          case Kb.Selection:
-            if (Ms) {
-              this.lastSelectionData = Ys;
+          case RP.Selection:
+            if (Cs) {
+              this.lastSelectionData = Es;
               break
             }
-            this.applySelection(Ys);
+            this.applySelection(Es);
             break;
-          case Kb.AdoptedStyleSheet:
-            this.usingVirtualDom ? this.adoptedStyleSheets.push(Ys) : this.applyAdoptedStyleSheet(Ys)
+          case RP.AdoptedStyleSheet:
+            this.usingVirtualDom ? this.adoptedStyleSheets.push(Es) : this.applyAdoptedStyleSheet(Es)
         }
       }
-      applyMutation(ss, Ms) {
-        if (this.config.useVirtualDom && !this.usingVirtualDom && Ms && (this.usingVirtualDom = !0, TY(this.iframe.contentDocument, this.mirror, this.virtualDom), Object.keys(this.legacy_missingNodeRetryMap).length))
-          for (const vs in this.legacy_missingNodeRetryMap) try {
-            const ss = this.legacy_missingNodeRetryMap[vs],
-              Ms = LY(ss.node, this.virtualDom, this.mirror);
-            Ms && (ss.node = Ms)
-          } catch (gs) {
-            this.warn(gs)
+      applyMutation(ss, Cs) {
+        if (this.config.useVirtualDom && !this.usingVirtualDom && Cs && (this.usingVirtualDom = !0, iE(this.iframe.contentDocument, this.mirror, this.virtualDom), Object.keys(this.legacy_missingNodeRetryMap).length))
+          for (const zs in this.legacy_missingNodeRetryMap) try {
+            const ss = this.legacy_missingNodeRetryMap[zs],
+              Cs = WE(ss.node, this.virtualDom, this.mirror);
+            Cs && (ss.node = Cs)
+          } catch (Os) {
+            this.warn(Os)
           }
-        const qs = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror;
-        ss.removes = ss.removes.filter((Ms => !!qs.Gbs(Ms.id) || (this.warnNodeNotFound(ss, Ms.id), !1))), ss.removes.forEach((Ms => {
-          var Ps;
-          const as = qs.Gbs(Ms.id);
-          if (!as) return;
-          let Ys = qs.Gbs(Ms.parentId);
-          if (!Ys) return this.warnNodeNotFound(ss, Ms.parentId);
-          if (Ms.isShadow && Gb(Ys) && (Ys = Ys.shadowRoot), qs.removeNodeFromMap(as), Ys) try {
-            Ys.removeChild(as), this.usingVirtualDom && "#text" === as.nodeName && "STYLE" === Ys.nodeName && (null == (Ps = Ys.rules) ? void 0 : Ps.length) > 0 && (Ys.rules = [])
-          } catch (gs) {
-            if (!(gs instanceof DOMException)) throw gs;
-            this.warn("parent could not remove child in mutation", Ys, as, ss)
+        const ts = this.usingVirtualDom ? this.virtualDom.mirror : this.mirror;
+        ss.removes = ss.removes.filter((Cs => !!ts.RPs(Cs.id) || (this.warnNodeNotFound(ss, Cs.id), !1))), ss.removes.forEach((Cs => {
+          var ks;
+          const os = ts.RPs(Cs.id);
+          if (!os) return;
+          let Es = ts.RPs(Cs.parentId);
+          if (!Es) return this.warnNodeNotFound(ss, Cs.parentId);
+          if (Cs.isShadow && vP(Es) && (Es = Es.shadowRoot), ts.removeNodeFromMap(os), Es) try {
+            Es.removeChild(os), this.usingVirtualDom && "#text" === os.nodeName && "STYLE" === Es.nodeName && (null == (ks = Es.rules) ? void 0 : ks.length) > 0 && (Es.rules = [])
+          } catch (Os) {
+            if (!(Os instanceof DOMException)) throw Os;
+            this.warn("parent could not remove child in mutation", Es, os, ss)
           }
         }));
-        const Ps = {
+        const ks = {
             ...this.legacy_missingNodeRetryMap
           },
-          as = [],
-          Ys = ss => {
-            var Ms, Ys;
+          os = [],
+          Es = ss => {
+            var Cs, Es;
             if (!this.iframe.contentDocument) return this.warn("Looks like your replayer has been destroyed.");
-            let bs = qs.Gbs(ss.parentId);
-            if (!bs) return ss.node.type === Tb.Document ? this.newDocumentQueue.push(ss) : as.push(ss);
-            ss.node.isShadow && (Gb(bs) || bs.attachShadow({
+            let Ps = ts.RPs(ss.parentId);
+            if (!Ps) return ss.node.type === iP.Document ? this.newDocumentQueue.push(ss) : os.push(ss);
+            ss.node.isShadow && (vP(Ps) || Ps.attachShadow({
               mode: "open"
-            }), bs = bs.shadowRoot);
-            let gs = null,
-              vs = null;
-            if (ss.previousId && (gs = qs.Gbs(ss.previousId)), ss.nextId && (vs = qs.Gbs(ss.nextId)), (ss => {
-                let Ms = null;
-                return ss.nextId && (Ms = qs.Gbs(ss.nextId)), null !== ss.nextId && void 0 !== ss.nextId && -1 !== ss.nextId && !Ms
-              })(ss)) return as.push(ss);
-            if (ss.node.rootId && !qs.Gbs(ss.node.rootId)) return;
-            const Fs = ss.node.rootId ? qs.Gbs(ss.node.rootId) : this.usingVirtualDom ? this.virtualDom : this.iframe.contentDocument;
-            if (ib(bs, qs)) return void this.attachDocumentToIframe(ss, bs);
-            const zs = (ss, Ms) => {
+            }), Ps = Ps.shadowRoot);
+            let Os = null,
+              zs = null;
+            if (ss.previousId && (Os = ts.RPs(ss.previousId)), ss.nextId && (zs = ts.RPs(ss.nextId)), (ss => {
+                let Cs = null;
+                return ss.nextId && (Cs = ts.RPs(ss.nextId)), null !== ss.nextId && void 0 !== ss.nextId && -1 !== ss.nextId && !Cs
+              })(ss)) return os.push(ss);
+            if (ss.node.rootId && !ts.RPs(ss.node.rootId)) return;
+            const hs = ss.node.rootId ? ts.RPs(ss.node.rootId) : this.usingVirtualDom ? this.virtualDom : this.iframe.contentDocument;
+            if (SP(Ps, ts)) return void this.attachDocumentToIframe(ss, Ps);
+            const ps = (ss, Cs) => {
                 if (!this.usingVirtualDom) {
-                  Pv(ss);
-                  for (const qs of this.config.plugins || []) qs.onBuild && qs.onBuild(ss, {
-                    id: Ms,
+                  Oz(ss);
+                  for (const ts of this.config.plugins || []) ts.onBuild && ts.onBuild(ss, {
+                    id: Cs,
                     replayer: this
                   })
                 }
               },
-              Xs = YP(ss.node, {
-                doc: Fs,
-                mirror: qs,
+              xs = Ok(ss.node, {
+                doc: hs,
+                mirror: ts,
                 skipChild: !0,
                 hackCss: !0,
                 cache: this.cache,
-                afterAppend: zs
+                afterAppend: ps
               });
-            if (-1 === ss.previousId || -1 === ss.nextId) return void(Ps[ss.node.id] = {
-              node: Xs,
+            if (-1 === ss.previousId || -1 === ss.nextId) return void(ks[ss.node.id] = {
+              node: xs,
               mutation: ss
             });
-            const ds = qs.getMeta(bs);
-            if (ds && ds.type === Tb.Element && ss.node.type === Tb.Text) {
-              const ss = Array.isArray(bs.childNodes) ? bs.childNodes : Array.from(bs.childNodes);
-              if ("textarea" === ds.tagName)
-                for (const Ms of ss) Ms.nodeType === bs.TEXT_NODE && bs.removeChild(Ms);
-              else if ("style" === ds.tagName && 1 === ss.length)
-                for (const Ms of ss) Ms.nodeType !== bs.TEXT_NODE || qs.hasNode(Ms) || (Xs.textContent = Ms.textContent, bs.removeChild(Ms))
-            } else if ((null == ds ? void 0 : ds.type) === Tb.Document) {
-              const qs = bs;
-              ss.node.type === Tb.DocumentType && (null == (Ms = qs.childNodes[0]) ? void 0 : Ms.nodeType) === Node.DOCUMENT_TYPE_NODE && qs.removeChild(qs.childNodes[0]), "HTML" === Xs.nodeName && qs.documentElement && qs.removeChild(qs.documentElement)
+            const Ds = ts.getMeta(Ps);
+            if (Ds && Ds.type === iP.Element && ss.node.type === iP.Text) {
+              const ss = Array.isArray(Ps.childNodes) ? Ps.childNodes : Array.from(Ps.childNodes);
+              if ("textarea" === Ds.tagName)
+                for (const Cs of ss) Cs.nodeType === Ps.TEXT_NODE && Ps.removeChild(Cs);
+              else if ("style" === Ds.tagName && 1 === ss.length)
+                for (const Cs of ss) Cs.nodeType !== Ps.TEXT_NODE || ts.hasNode(Cs) || (xs.textContent = Cs.textContent, Ps.removeChild(Cs))
+            } else if ((null == Ds ? void 0 : Ds.type) === iP.Document) {
+              const ts = Ps;
+              ss.node.type === iP.DocumentType && (null == (Cs = ts.childNodes[0]) ? void 0 : Cs.nodeType) === Node.DOCUMENT_TYPE_NODE && ts.removeChild(ts.childNodes[0]), "HTML" === xs.nodeName && ts.documentElement && ts.removeChild(ts.documentElement)
             }
-            if (gs && gs.nextSibling && gs.nextSibling.parentNode ? bs.insertBefore(Xs, gs.nextSibling) : vs && vs.parentNode ? bs.contains(vs) ? bs.insertBefore(Xs, vs) : bs.insertBefore(Xs, null) : bs.appendChild(Xs), zs(Xs, ss.node.id), this.usingVirtualDom && "#text" === Xs.nodeName && "STYLE" === bs.nodeName && (null == (Ys = bs.rules) ? void 0 : Ys.length) > 0 && (bs.rules = []), ib(Xs, this.mirror)) {
-              const ss = this.mirror.getId(Xs),
-                Ms = this.newDocumentQueue.find((Ms => Ms.parentId === ss));
-              Ms && (this.attachDocumentToIframe(Ms, Xs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Ms)))
-            }(ss.previousId || ss.nextId) && this.legacy_resolveMissingNode(Ps, bs, Xs, ss)
+            if (Os && Os.nextSibling && Os.nextSibling.parentNode ? Ps.insertBefore(xs, Os.nextSibling) : zs && zs.parentNode ? Ps.contains(zs) ? Ps.insertBefore(xs, zs) : Ps.insertBefore(xs, null) : Ps.appendChild(xs), ps(xs, ss.node.id), this.usingVirtualDom && "#text" === xs.nodeName && "STYLE" === Ps.nodeName && (null == (Es = Ps.rules) ? void 0 : Es.length) > 0 && (Ps.rules = []), SP(xs, this.mirror)) {
+              const ss = this.mirror.getId(xs),
+                Cs = this.newDocumentQueue.find((Cs => Cs.parentId === ss));
+              Cs && (this.attachDocumentToIframe(Cs, xs), this.newDocumentQueue = this.newDocumentQueue.filter((ss => ss !== Cs)))
+            }(ss.previousId || ss.nextId) && this.legacy_resolveMissingNode(ks, Ps, xs, ss)
           };
         ss.adds.forEach((ss => {
-          Ys(ss)
+          Es(ss)
         }));
-        const bs = Date.now();
-        for (; as.length;) {
-          const ss = Ob(as);
-          if (as.length = 0, Date.now() - bs > 500) {
+        const Ps = Date.now();
+        for (; os.length;) {
+          const ss = XP(os);
+          if (os.length = 0, Date.now() - Ps > 500) {
             this.warn("Timeout in the loop, please check the resolve tree data:", ss);
             break
           }
-          for (const Ms of ss) {
-            qs.Gbs(Ms.value.parentId) ? Jb(Ms, (ss => {
-              Ys(ss)
-            })) : this.debug("Drop resolve tree since there is no parent for the root node.", Ms)
+          for (const Cs of ss) {
+            ts.RPs(Cs.value.parentId) ? AP(Cs, (ss => {
+              Es(ss)
+            })) : this.debug("Drop resolve tree since there is no parent for the root node.", Cs)
           }
         }
-        Object.keys(Ps).length && Object.assign(this.legacy_missingNodeRetryMap, Ps), Qb(ss.texts).forEach((Ms => {
-          var Ps;
-          const as = qs.Gbs(Ms.id);
-          if (!as) {
-            if (ss.removes.find((ss => ss.id === Ms.id))) return;
-            return this.warnNodeNotFound(ss, Ms.id)
+        Object.keys(ks).length && Object.assign(this.legacy_missingNodeRetryMap, ks), GP(ss.texts).forEach((Cs => {
+          var ks;
+          const os = ts.RPs(Cs.id);
+          if (!os) {
+            if (ss.removes.find((ss => ss.id === Cs.id))) return;
+            return this.warnNodeNotFound(ss, Cs.id)
           }
-          const Ys = as.parentElement;
-          if (Ms.value && Ys && "STYLE" === Ys.tagName ? as.textContent = jq(Ms.value, this.cache) : as.textContent = Ms.value, this.usingVirtualDom) {
-            const ss = as.parentNode;
-            (null == (Ps = null == ss ? void 0 : ss.rules) ? void 0 : Ps.length) > 0 && (ss.rules = [])
+          const Es = os.parentElement;
+          if (Cs.value && Es && "STYLE" === Es.tagName ? os.textContent = jt(Cs.value, this.cache) : os.textContent = Cs.value, this.usingVirtualDom) {
+            const ss = os.parentNode;
+            (null == (ks = null == ss ? void 0 : ss.rules) ? void 0 : ks.length) > 0 && (ss.rules = [])
           }
-        })), ss.attributes.forEach((Ms => {
-          var Ps;
-          const as = qs.Gbs(Ms.id);
-          if (!as) {
-            if (ss.removes.find((ss => ss.id === Ms.id))) return;
-            return this.warnNodeNotFound(ss, Ms.id)
+        })), ss.attributes.forEach((Cs => {
+          var ks;
+          const os = ts.RPs(Cs.id);
+          if (!os) {
+            if (ss.removes.find((ss => ss.id === Cs.id))) return;
+            return this.warnNodeNotFound(ss, Cs.id)
           }
-          for (const ss in Ms.attributes)
+          for (const ss in Cs.attributes)
             if ("string" === typeof ss) {
-              const bs = Ms.attributes[ss];
-              if (null === bs) as.removeAttribute(ss), "open" === ss && av(as, Ms);
-              else if ("string" === typeof bs) try {
-                if ("_cssText" === ss && ("LINK" === as.nodeName || "STYLE" === as.nodeName)) try {
-                  const ss = qs.getMeta(as),
-                    Ps = YP({
+              const Ps = Cs.attributes[ss];
+              if (null === Ps) os.removeAttribute(ss), "open" === ss && zz(os, Cs);
+              else if ("string" === typeof Ps) try {
+                if ("_cssText" === ss && ("LINK" === os.nodeName || "STYLE" === os.nodeName)) try {
+                  const ss = ts.getMeta(os),
+                    ks = Ok({
                       ...ss,
                       attributes: {
                         ...ss.attributes,
-                        ...Ms.attributes
+                        ...Cs.attributes
                       }
                     }, {
-                      doc: as.ownerDocument,
-                      mirror: qs,
+                      doc: os.ownerDocument,
+                      mirror: ts,
                       skipChild: !0,
                       hackCss: !0,
                       cache: this.cache
                     });
-                  Object.assign(ss.attributes, Ms.attributes);
-                  const Ys = as.nextSibling,
-                    bs = as.parentNode;
-                  if (Ps && bs) {
-                    bs.removeChild(as), bs.insertBefore(Ps, Ys), qs.replace(Ms.id, Ps);
+                  Object.assign(ss.attributes, Cs.attributes);
+                  const Es = os.nextSibling,
+                    Ps = os.parentNode;
+                  if (ks && Ps) {
+                    Ps.removeChild(os), Ps.insertBefore(ks, Es), ts.replace(Cs.id, ks);
                     break
                   }
-                } catch (Ys) {}
-                if ("value" === ss && "TEXTAREA" === as.nodeName) {
-                  const ss = as;
-                  ss.childNodes.forEach((Ms => ss.removeChild(Ms)));
-                  const Ms = null == (Ps = as.ownerDocument) ? void 0 : Ps.createTextNode(bs);
-                  Ms && ss.appendChild(Ms)
-                } else as.setAttribute(ss, bs);
-                "rr_open_mode" === ss && "DIALOG" === as.nodeName && Pv(as, Ms)
-              } catch (gs) {
-                this.warn("An error occurred may due to the checkout feature.", gs)
+                } catch (Es) {}
+                if ("value" === ss && "TEXTAREA" === os.nodeName) {
+                  const ss = os;
+                  ss.childNodes.forEach((Cs => ss.removeChild(Cs)));
+                  const Cs = null == (ks = os.ownerDocument) ? void 0 : ks.createTextNode(Ps);
+                  Cs && ss.appendChild(Cs)
+                } else os.setAttribute(ss, Ps);
+                "rr_open_mode" === ss && "DIALOG" === os.nodeName && Oz(os, Cs)
+              } catch (Os) {
+                this.warn("An error occurred may due to the checkout feature.", Os)
               } else if ("style" === ss) {
-                const ss = bs,
-                  Ms = as;
-                for (const qs in ss)
-                  if (!1 === ss[qs]) Ms.style.removeProperty(qs);
-                  else if (ss[qs] instanceof Array) {
-                  const Ps = ss[qs];
-                  Ms.style.setProperty(qs, Ps[0], Ps[1])
+                const ss = Ps,
+                  Cs = os;
+                for (const ts in ss)
+                  if (!1 === ss[ts]) Cs.style.removeProperty(ts);
+                  else if (ss[ts] instanceof Array) {
+                  const ks = ss[ts];
+                  Cs.style.setProperty(ts, ks[0], ks[1])
                 } else {
-                  const Ps = ss[qs];
-                  Ms.style.setProperty(qs, Ps)
+                  const ks = ss[ts];
+                  Cs.style.setProperty(ts, ks)
                 }
               }
             }
         }))
       }
-      applyScroll(ss, Ms) {
-        var qs, Ps;
-        const as = this.mirror.Gbs(ss.id);
-        if (!as) return this.debugNodeNotFound(ss, ss.id);
-        const Ys = this.mirror.getMeta(as);
-        if (as === this.iframe.contentDocument) null == (qs = this.iframe.contentWindow) || qs.scrollTo({
+      applyScroll(ss, Cs) {
+        var ts, ks;
+        const os = this.mirror.RPs(ss.id);
+        if (!os) return this.debugNodeNotFound(ss, ss.id);
+        const Es = this.mirror.getMeta(os);
+        if (os === this.iframe.contentDocument) null == (ts = this.iframe.contentWindow) || ts.scrollTo({
           top: ss.y,
           left: ss.x,
-          behavior: Ms ? "auto" : "smooth"
+          behavior: Cs ? "auto" : "smooth"
         });
-        else if ((null == Ys ? void 0 : Ys.type) === Tb.Document) null == (Ps = as.defaultView) || Ps.scrollTo({
+        else if ((null == Es ? void 0 : Es.type) === iP.Document) null == (ks = os.defaultView) || ks.scrollTo({
           top: ss.y,
           left: ss.x,
-          behavior: Ms ? "auto" : "smooth"
+          behavior: Cs ? "auto" : "smooth"
         });
         else try {
-          as.scrollTo({
+          os.scrollTo({
             top: ss.y,
             left: ss.x,
-            behavior: Ms ? "auto" : "smooth"
+            behavior: Cs ? "auto" : "smooth"
           })
-        } catch (bs) {}
+        } catch (Ps) {}
       }
       applyInput(ss) {
-        const Ms = this.mirror.Gbs(ss.id);
-        if (!Ms) return this.debugNodeNotFound(ss, ss.id);
+        const Cs = this.mirror.RPs(ss.id);
+        if (!Cs) return this.debugNodeNotFound(ss, ss.id);
         try {
-          Ms.checked = ss.isChecked, Ms.value = ss.text
-        } catch (qs) {}
+          Cs.checked = ss.isChecked, Cs.value = ss.text
+        } catch (ts) {}
       }
       applySelection(ss) {
         try {
-          const Ms = new Set,
-            qs = ss.GJ.map((ss => {
+          const Cs = new Set,
+            ts = ss.LT.map((ss => {
               let {
-                start: qs,
-                startOffset: Ps,
-                end: as,
-                endOffset: Ys
+                start: ts,
+                startOffset: ks,
+                end: os,
+                endOffset: Es
               } = ss;
-              const bs = this.mirror.Gbs(qs),
-                gs = this.mirror.Gbs(as);
-              if (!bs || !gs) return;
-              const vs = new Range;
-              vs.setStart(bs, Ps), vs.setEnd(gs, Ys);
-              const Fs = bs.ownerDocument,
-                zs = null == Fs ? void 0 : Fs.getSelection();
-              return zs && Ms.add(zs), {
-                range: vs,
-                selection: zs
+              const Ps = this.mirror.RPs(ts),
+                Os = this.mirror.RPs(os);
+              if (!Ps || !Os) return;
+              const zs = new Range;
+              zs.setStart(Ps, ks), zs.setEnd(Os, Es);
+              const hs = Ps.ownerDocument,
+                ps = null == hs ? void 0 : hs.getSelection();
+              return ps && Cs.add(ps), {
+                range: zs,
+                selection: ps
               }
             }));
-          Ms.forEach((ss => ss.removeAllRanges())), qs.forEach((ss => {
-            var Ms;
-            return ss && (null == (Ms = ss.selection) ? void 0 : Ms.addRange(ss.range))
+          Cs.forEach((ss => ss.removeAllRanges())), ts.forEach((ss => {
+            var Cs;
+            return ss && (null == (Cs = ss.selection) ? void 0 : Cs.addRange(ss.range))
           }))
-        } catch (Ms) {}
+        } catch (Cs) {}
       }
       applyStyleSheetMutation(ss) {
-        var Ms;
-        let qs = null;
-        ss.styleId ? qs = this.styleMirror.getStyle(ss.styleId) : ss.id && (qs = (null == (Ms = this.mirror.Gbs(ss.id)) ? void 0 : Ms.sheet) || null), qs && (ss.source === Kb.StyleSheetRule ? this.applyStyleSheetRule(ss, qs) : ss.source === Kb.StyleDeclaration && this.applyStyleDeclaration(ss, qs))
+        var Cs;
+        let ts = null;
+        ss.styleId ? ts = this.styleMirror.getStyle(ss.styleId) : ss.id && (ts = (null == (Cs = this.mirror.RPs(ss.id)) ? void 0 : Cs.sheet) || null), ts && (ss.source === RP.StyleSheetRule ? this.applyStyleSheetRule(ss, ts) : ss.source === RP.StyleDeclaration && this.applyStyleDeclaration(ss, ts))
       }
-      applyStyleSheetRule(ss, Ms) {
-        var qs, Ps, as, Ys;
-        if (null == (qs = ss.adds) || qs.forEach((ss => {
+      applyStyleSheetRule(ss, Cs) {
+        var ts, ks, os, Es;
+        if (null == (ts = ss.adds) || ts.forEach((ss => {
             let {
-              rule: qs,
-              index: Ps
+              rule: ts,
+              index: ks
             } = ss;
             try {
-              if (Array.isArray(Ps)) {
+              if (Array.isArray(ks)) {
                 const {
                   positions: ss,
-                  index: as
-                } = Ub(Ps), Ys = Zb(Ms.cssRules, ss);
-                null == Ys || Ys.insertRule(qs, as)
+                  index: os
+                } = VP(ks), Es = lP(Cs.cssRules, ss);
+                null == Es || Es.insertRule(ts, os)
               } else {
-                const ss = void 0 === Ps ? void 0 : Math.min(Ps, Ms.cssRules.length);
-                null == Ms || Ms.insertRule(qs, ss)
+                const ss = void 0 === ks ? void 0 : Math.min(ks, Cs.cssRules.length);
+                null == Cs || Cs.insertRule(ts, ss)
               }
-            } catch (as) {}
-          })), null == (Ps = ss.removes) || Ps.forEach((ss => {
+            } catch (os) {}
+          })), null == (ks = ss.removes) || ks.forEach((ss => {
             let {
-              index: qs
+              index: ts
             } = ss;
             try {
-              if (Array.isArray(qs)) {
+              if (Array.isArray(ts)) {
                 const {
                   positions: ss,
-                  index: Ps
-                } = Ub(qs), as = Zb(Ms.cssRules, ss);
-                null == as || as.deleteRule(Ps || 0)
-              } else null == Ms || Ms.deleteRule(qs)
-            } catch (Ps) {}
+                  index: ks
+                } = VP(ts), os = lP(Cs.cssRules, ss);
+                null == os || os.deleteRule(ks || 0)
+              } else null == Cs || Cs.deleteRule(ts)
+            } catch (ks) {}
           })), "string" === typeof ss.replace) try {
-          null == (as = Ms.replace) || as.call(Ms, ss.replace)
-        } catch (bs) {}
+          null == (os = Cs.replace) || os.call(Cs, ss.replace)
+        } catch (Ps) {}
         if ("string" === typeof ss.replaceSync) try {
-          null == (Ys = Ms.replaceSync) || Ys.call(Ms, ss.replaceSync)
-        } catch (bs) {}
+          null == (Es = Cs.replaceSync) || Es.call(Cs, ss.replaceSync)
+        } catch (Ps) {}
       }
-      applyStyleDeclaration(ss, Ms) {
+      applyStyleDeclaration(ss, Cs) {
         if (ss.set) {
-          const qs = Zb(Ms.rules, ss.index);
-          (null == qs ? void 0 : qs.style) && qs.style.setProperty(ss.set.property, ss.set.value, ss.set.priority)
+          const ts = lP(Cs.rules, ss.index);
+          (null == ts ? void 0 : ts.style) && ts.style.setProperty(ss.set.property, ss.set.value, ss.set.priority)
         }
         if (ss.remove) {
-          const qs = Zb(Ms.rules, ss.index);
-          (null == qs ? void 0 : qs.style) && qs.style.removeProperty(ss.remove.property)
+          const ts = lP(Cs.rules, ss.index);
+          (null == ts ? void 0 : ts.style) && ts.style.removeProperty(ss.remove.property)
         }
       }
       applyAdoptedStyleSheet(ss) {
-        var Ms;
-        const qs = this.mirror.Gbs(ss.id);
-        if (!qs) return;
-        null == (Ms = ss.styles) || Ms.forEach((ss => {
-          var Ms;
-          let Ps = null,
-            as = null;
-          if (Gb(qs) ? as = (null == (Ms = qs.ownerDocument) ? void 0 : Ms.defaultView) || null : "#document" === qs.nodeName && (as = qs.defaultView), as) try {
-            Ps = new as.CSSStyleSheet, this.styleMirror.add(Ps, ss.styleId), this.applyStyleSheetRule({
-              source: Kb.StyleSheetRule,
+        var Cs;
+        const ts = this.mirror.RPs(ss.id);
+        if (!ts) return;
+        null == (Cs = ss.styles) || Cs.forEach((ss => {
+          var Cs;
+          let ks = null,
+            os = null;
+          if (vP(ts) ? os = (null == (Cs = ts.ownerDocument) ? void 0 : Cs.defaultView) || null : "#document" === ts.nodeName && (os = ts.defaultView), os) try {
+            ks = new os.CSSStyleSheet, this.styleMirror.add(ks, ss.styleId), this.applyStyleSheetRule({
+              source: RP.StyleSheetRule,
               adds: ss.rules
-            }, Ps)
-          } catch (Ys) {}
+            }, ks)
+          } catch (Es) {}
         }));
-        let Ps = 0;
-        const as = (ss, Ms) => {
-          const qs = Ms.map((ss => this.styleMirror.getStyle(ss))).filter((ss => null !== ss));
-          Gb(ss) ? ss.shadowRoot.adoptedStyleSheets = qs : "#document" === ss.nodeName && (ss.adoptedStyleSheets = qs), qs.length !== Ms.length && Ps < 10 && (setTimeout((() => as(ss, Ms)), 0 + 100 * Ps), Ps++)
+        let ks = 0;
+        const os = (ss, Cs) => {
+          const ts = Cs.map((ss => this.styleMirror.getStyle(ss))).filter((ss => null !== ss));
+          vP(ss) ? ss.shadowRoot.adoptedStyleSheets = ts : "#document" === ss.nodeName && (ss.adoptedStyleSheets = ts), ts.length !== Cs.length && ks < 10 && (setTimeout((() => os(ss, Cs)), 0 + 100 * ks), ks++)
         };
-        as(qs, ss.styleIds)
+        os(ts, ss.styleIds)
       }
-      legacy_resolveMissingNode(ss, Ms, qs, Ps) {
+      legacy_resolveMissingNode(ss, Cs, ts, ks) {
         const {
-          previousId: as,
-          nextId: Ys
-        } = Ps, bs = as && ss[as], gs = Ys && ss[Ys];
-        if (bs) {
+          previousId: os,
+          nextId: Es
+        } = ks, Ps = os && ss[os], Os = Es && ss[Es];
+        if (Ps) {
           const {
-            node: Ps,
-            mutation: as
-          } = bs;
-          Ms.insertBefore(Ps, qs), delete ss[as.node.id], delete this.legacy_missingNodeRetryMap[as.node.id], (as.previousId || as.nextId) && this.legacy_resolveMissingNode(ss, Ms, Ps, as)
+            node: ks,
+            mutation: os
+          } = Ps;
+          Cs.insertBefore(ks, ts), delete ss[os.node.id], delete this.legacy_missingNodeRetryMap[os.node.id], (os.previousId || os.nextId) && this.legacy_resolveMissingNode(ss, Cs, ks, os)
         }
-        if (gs) {
+        if (Os) {
           const {
-            node: Ps,
-            mutation: as
-          } = gs;
-          Ms.insertBefore(Ps, qs.nextSibling), delete ss[as.node.id], delete this.legacy_missingNodeRetryMap[as.node.id], (as.previousId || as.nextId) && this.legacy_resolveMissingNode(ss, Ms, Ps, as)
+            node: ks,
+            mutation: os
+          } = Os;
+          Cs.insertBefore(ks, ts.nextSibling), delete ss[os.node.id], delete this.legacy_missingNodeRetryMap[os.node.id], (os.previousId || os.nextId) && this.legacy_resolveMissingNode(ss, Cs, ks, os)
         }
       }
-      moveAndHover(ss, Ms, qs, Ps, as) {
-        const Ys = this.mirror.Gbs(qs);
-        if (!Ys) return this.debugNodeNotFound(as, qs);
-        const bs = tb(Ys, this.iframe),
-          gs = ss * bs.absoluteScale + bs.x,
-          vs = Ms * bs.absoluteScale + bs.y;
-        this.mouse.style.left = `${gs}px`, this.mouse.style.top = `${vs}px`, Ps || this.drawMouseTail({
-          x: gs,
-          y: vs
-        }), this.hoverElements(Ys)
+      moveAndHover(ss, Cs, ts, ks, os) {
+        const Es = this.mirror.RPs(ts);
+        if (!Es) return this.debugNodeNotFound(os, ts);
+        const Ps = nP(Es, this.iframe),
+          Os = ss * Ps.absoluteScale + Ps.x,
+          zs = Cs * Ps.absoluteScale + Ps.y;
+        this.mouse.style.left = `${Os}px`, this.mouse.style.top = `${zs}px`, ks || this.drawMouseTail({
+          x: Os,
+          y: zs
+        }), this.hoverElements(Es)
       }
       drawMouseTail(ss) {
         if (!this.mouseTail) return;
         const {
-          lineCap: Ms,
-          lineWidth: qs,
-          strokeStyle: Ps,
-          duration: as
-        } = !0 === this.config.mouseTail ? gv : Object.assign({}, gv, this.config.mouseTail), Ys = () => {
+          lineCap: Cs,
+          lineWidth: ts,
+          strokeStyle: ks,
+          duration: os
+        } = !0 === this.config.mouseTail ? xz : Object.assign({}, xz, this.config.mouseTail), Es = () => {
           if (!this.mouseTail) return;
           const ss = this.mouseTail.getContext("2d");
-          ss && this.tailPositions.length && (ss.clearRect(0, 0, this.mouseTail.width, this.mouseTail.height), ss.beginPath(), ss.lineWidth = qs, ss.lineCap = Ms, ss.strokeStyle = Ps, ss.moveTo(this.tailPositions[0].x, this.tailPositions[0].y), this.tailPositions.forEach((Ms => ss.lineTo(Ms.x, Ms.y))), ss.stroke())
+          ss && this.tailPositions.length && (ss.clearRect(0, 0, this.mouseTail.width, this.mouseTail.height), ss.beginPath(), ss.lineWidth = ts, ss.lineCap = Cs, ss.strokeStyle = ks, ss.moveTo(this.tailPositions[0].x, this.tailPositions[0].y), this.tailPositions.forEach((Cs => ss.lineTo(Cs.x, Cs.y))), ss.stroke())
         };
-        this.tailPositions.push(ss), Ys(), setTimeout((() => {
-          this.tailPositions = this.tailPositions.filter((Ms => Ms !== ss)), Ys()
-        }), as / this.speedService.state.context.timer.speed)
+        this.tailPositions.push(ss), Es(), setTimeout((() => {
+          this.tailPositions = this.tailPositions.filter((Cs => Cs !== ss)), Es()
+        }), os / this.speedService.state.context.timer.speed)
       }
       hoverElements(ss) {
-        var Ms;
-        null == (Ms = this.lastHoveredRootNode || this.iframe.contentDocument) || Ms.querySelectorAll(".\\:hover").forEach((ss => {
+        var Cs;
+        null == (Cs = this.lastHoveredRootNode || this.iframe.contentDocument) || Cs.querySelectorAll(".\\:hover").forEach((ss => {
           ss.classList.remove(":hover")
         })), this.lastHoveredRootNode = ss.getRootNode();
-        let qs = ss;
-        for (; qs;) qs.classList && qs.classList.add(":hover"), qs = qs.parentElement
+        let ts = ss;
+        for (; ts;) ts.classList && ts.classList.add(":hover"), ts = ts.parentElement
       }
       isUserInteraction(ss) {
-        return ss.type === Hb.IncrementalSnapshot && (ss.data.source > Kb.Mutation && ss.data.source <= Kb.Input)
+        return ss.type === KP.IncrementalSnapshot && (ss.data.source > RP.Mutation && ss.data.source <= RP.Input)
       }
       backToNormal() {
         this.nextUserInteractionEvent = null, this.speedService.state.matches("normal") || (this.speedService.send({
           type: "BACK_TO_NORMAL"
-        }), this.emitter.emit(Lb.SkipEnd, {
+        }), this.emitter.emit(WP.SkipEnd, {
           speed: this.speedService.state.context.normalSpeed
         }))
       }
-      warnNodeNotFound(ss, Ms) {
-        this.warn(`Node with id '${Ms}' not found. `, ss)
+      warnNodeNotFound(ss, Cs) {
+        this.warn(`Node with id '${Cs}' not found. `, ss)
       }
-      warnCanvasMutationFailed(ss, Ms) {
-        this.warn("Has error on canvas update", Ms, "canvas mutation:", ss)
+      warnCanvasMutationFailed(ss, Cs) {
+        this.warn("Has error on canvas update", Cs, "canvas mutation:", ss)
       }
-      debugNodeNotFound(ss, Ms) {
-        this.debug(`Node with id '${Ms}' not found. `, ss)
+      debugNodeNotFound(ss, Cs) {
+        this.debug(`Node with id '${Cs}' not found. `, ss)
       }
       warn() {
         if (this.config.showWarning) {
-          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-          this.config.logger.warn(bv, ...Ms)
+          for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+          this.config.logger.warn(pz, ...Cs)
         }
       }
       debug() {
         if (this.config.showDebug) {
-          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-          this.config.logger.log(bv, ...Ms)
+          for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+          this.config.logger.log(pz, ...Cs)
         }
       }
     }
     const {
-      addCustomEvent: zv
-    } = Hg, {
-      freezePage: Xv
-    } = Hg, {
-      takeFullSnapshot: dv
-    } = Hg
+      addCustomEvent: fz
+    } = KO, {
+      freezePage: Hz
+    } = KO, {
+      takeFullSnapshot: Tz
+    } = KO
   }
 };
 Object.freeze(modules);

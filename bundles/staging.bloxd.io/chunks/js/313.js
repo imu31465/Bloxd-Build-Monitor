@@ -1,36 +1,36 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  43680: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => gs,
+  43716: (ss, Cs, ts) => {
+    ts.d(Cs, {
       e: () => Os,
-      f: () => Fs,
-      g: () => vs
+      g: () => Hs,
+      k: () => hs,
+      m: () => zs
     });
-    var Ps = qs(43445),
-      as = qs(41789),
-      Ys = qs(43604),
-      bs = qs(43502);
-    class gs {
-      get WK() {
+    var ks = ts(43519),
+      os = ts(41872),
+      Es = ts(43659),
+      Ps = ts(43550);
+    class Os {
+      get gR() {
         return this._isDisposed
       }
-      constructor(ss, Ms, qs) {
-        let as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          gs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          vs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          Fs = arguments.length > 7 ? arguments[7] : void 0,
-          zs = arguments.length > 8 ? arguments[8] : void 0;
-        this._isAlreadyOwned = !1, this._isDisposed = !1, (0, bs.e)(), ss && ss.kN ? this._engine = ss.kN().hB() : this._engine = ss, this._updatable = qs, this._instanced = gs, this._divisor = Fs || 1, this._label = zs, Ms instanceof Ps.e ? (this._data = null, this._buffer = Ms) : (this._data = Ms, this._buffer = null), this.byteStride = vs ? as : as * Float32Array.BYTES_PER_ELEMENT, Ys || this.create()
+      constructor(ss, Cs, ts) {
+        let os = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          Es = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Os = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          zs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          hs = arguments.length > 7 ? arguments[7] : void 0,
+          ps = arguments.length > 8 ? arguments[8] : void 0;
+        this._isAlreadyOwned = !1, this._isDisposed = !1, (0, Ps.e)(), ss && ss.JY ? this._engine = ss.JY().zH() : this._engine = ss, this._updatable = ts, this._instanced = Os, this._divisor = hs || 1, this._label = ps, Cs instanceof ks.b ? (this._data = null, this._buffer = Cs) : (this._data = Cs, this._buffer = null), this.byteStride = zs ? os : os * Float32Array.BYTES_PER_ELEMENT, Es || this.create()
       }
-      createVertexBuffer(ss, Ms, qs, Ps, as) {
-        let Ys = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          bs = arguments.length > 6 ? arguments[6] : void 0;
-        const gs = Ys ? Ms : Ms * Float32Array.BYTES_PER_ELEMENT,
-          Fs = Ps ? Ys ? Ps : Ps * Float32Array.BYTES_PER_ELEMENT : this.byteStride;
-        return new vs(this._engine, this, ss, this._updatable, !0, Fs, void 0 === as ? this._instanced : as, gs, qs, void 0, void 0, !0, this._divisor || bs)
+      createVertexBuffer(ss, Cs, ts, ks, os) {
+        let Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          Ps = arguments.length > 6 ? arguments[6] : void 0;
+        const Os = Es ? Cs : Cs * Float32Array.BYTES_PER_ELEMENT,
+          hs = ks ? Es ? ks : ks * Float32Array.BYTES_PER_ELEMENT : this.byteStride;
+        return new zs(this._engine, this, ss, this._updatable, !0, hs, void 0 === os ? this._instanced : os, Os, ts, void 0, void 0, !0, this._divisor || Ps)
       }
       isUpdatable() {
         return this._updatable
@@ -53,15 +53,15 @@ export const modules = {
         else {
           if (!this._buffer) return;
           if (this._buffer.capacity > 0) return void(this._updatable ? this._buffer = this._engine.createDynamicVertexBuffer(this._buffer.capacity, this._label) : this._buffer = this._engine.createVertexBuffer(this._buffer.capacity, void 0, this._label));
-          as.e.Warn(`Missing data for buffer "${this._label}" ${this._buffer?"(uniqueId: "+this._buffer.uniqueId+")":""}. Buffer reconstruction failed.`), this._buffer = null
+          os.e.Warn(`Missing data for buffer "${this._label}" ${this._buffer?"(uniqueId: "+this._buffer.uniqueId+")":""}. Buffer reconstruction failed.`), this._buffer = null
         }
       }
       update(ss) {
         this.create(ss)
       }
-      updateDirectly(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        this._buffer && this._updatable && (this._engine.updateDynamicVertexBuffer(this._buffer, ss, Ps ? Ms : Ms * Float32Array.BYTES_PER_ELEMENT, qs ? qs * this.byteStride : void 0), this._data = 0 === Ms && void 0 === qs ? ss : null)
+      updateDirectly(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this._buffer && this._updatable && (this._engine.updateDynamicVertexBuffer(this._buffer, ss, ks ? Cs : Cs * Float32Array.BYTES_PER_ELEMENT, ts ? ts * this.byteStride : void 0), this._data = 0 === Cs && void 0 === ts ? ss : null)
       }
       _increaseReferences() {
         this._buffer && (this._isAlreadyOwned ? this._buffer.references++ : this._isAlreadyOwned = !0)
@@ -70,57 +70,57 @@ export const modules = {
         this._buffer && this._engine._releaseBuffer(this._buffer) && (this._isDisposed = !0, this._data = null, this._buffer = null)
       }
     }
-    class vs {
-      get WK() {
+    class zs {
+      get gR() {
         return this._isDisposed
       }
       get instanceDivisor() {
         return this._instanceDivisor
       }
       set instanceDivisor(ss) {
-        const Ms = 0 != ss;
-        this._instanceDivisor = ss, Ms !== this._instanced && (this._instanced = Ms, this._computeHashCode())
+        const Cs = 0 != ss;
+        this._instanceDivisor = ss, Cs !== this._instanced && (this._instanced = Cs, this._computeHashCode())
       }
       get _maxVerticesCount() {
         const ss = this.getData();
         return ss ? Array.isArray(ss) ? ss.length / (this.byteStride / 4) - this.byteOffset / 4 : (ss.byteLength - this.byteOffset) / this.byteStride : 0
       }
-      constructor(ss, Ms, qs, Ps, as, bs, Xs, ds, os, Bs) {
-        let Os, is = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-          Ds = arguments.length > 11 && void 0 !== arguments[11] && arguments[11],
-          ts = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 1,
-          Gs = arguments.length > 13 && void 0 !== arguments[13] && arguments[13];
-        if (this._isDisposed = !1, this.engine = ss, "object" === typeof Ps && null !== Ps ? (Os = Ps.updatable ?? !1, as = Ps.postponeInternalCreation, bs = Ps.stride, Xs = Ps.instanced, ds = Ps.offset, os = Ps.size, Bs = Ps.type, is = Ps.normalized ?? !1, Ds = Ps.useBytes ?? !1, ts = Ps.divisor ?? 1, Gs = Ps.takeBufferOwnership ?? !1, this._label = Ps.label) : Os = !!Ps, Ms instanceof gs ? (this._buffer = Ms, this._ownsBuffer = Gs) : (this._buffer = new gs(ss, Ms, Os, bs, as, Xs, Ds, ts, this._label), this._ownsBuffer = !0), this.uniqueId = vs._Counter++, this._kind = qs, void 0 === Bs) {
+      constructor(ss, Cs, ts, ks, os, Ps, xs, Ds, qs, fs) {
+        let Hs, Ts = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+          Ms = arguments.length > 11 && void 0 !== arguments[11] && arguments[11],
+          ws = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 1,
+          Xs = arguments.length > 13 && void 0 !== arguments[13] && arguments[13];
+        if (this._isDisposed = !1, this.engine = ss, "object" === typeof ks && null !== ks ? (Hs = ks.updatable ?? !1, os = ks.postponeInternalCreation, Ps = ks.stride, xs = ks.instanced, Ds = ks.offset, qs = ks.size, fs = ks.type, Ts = ks.normalized ?? !1, Ms = ks.useBytes ?? !1, ws = ks.divisor ?? 1, Xs = ks.takeBufferOwnership ?? !1, this._label = ks.label) : Hs = !!ks, Cs instanceof Os ? (this._buffer = Cs, this._ownsBuffer = Xs) : (this._buffer = new Os(ss, Cs, Hs, Ps, os, xs, Ms, ws, this._label), this._ownsBuffer = !0), this.uniqueId = zs._Counter++, this._kind = ts, void 0 === fs) {
           const ss = this.getData();
-          this.type = ss ? zs(ss) : vs.FLOAT
-        } else this.type = Bs;
-        const Zs = (0, Ys.q)(this.type);
-        Ds ? (this._size = os || (bs ? bs / Zs : Fs(qs)), this.byteStride = bs || this._buffer.byteStride || this._size * Zs, this.byteOffset = ds || 0) : (this._size = os || bs || Fs(qs), this.byteStride = bs ? bs * Zs : this._buffer.byteStride || this._size * Zs, this.byteOffset = (ds || 0) * Zs), this.normalized = is, this._instanced = void 0 !== Xs && Xs, this._instanceDivisor = Xs ? ts : 0, this._alignBuffer(), this._computeHashCode()
+          this.type = ss ? ps(ss) : zs.FLOAT
+        } else this.type = fs;
+        const As = (0, Es.q)(this.type);
+        Ms ? (this._size = qs || (Ps ? Ps / As : hs(ts)), this.byteStride = Ps || this._buffer.byteStride || this._size * As, this.byteOffset = Ds || 0) : (this._size = qs || Ps || hs(ts), this.byteStride = Ps ? Ps * As : this._buffer.byteStride || this._size * As, this.byteOffset = (Ds || 0) * As), this.normalized = Ts, this._instanced = void 0 !== xs && xs, this._instanceDivisor = xs ? ws : 0, this._alignBuffer(), this._computeHashCode()
       }
       static _GetTypeHashIndex(ss) {
         switch (ss) {
-          case vs.BYTE:
+          case zs.BYTE:
             return 0;
-          case vs.UNSIGNED_BYTE:
+          case zs.UNSIGNED_BYTE:
             return 1;
-          case vs.SHORT:
+          case zs.SHORT:
             return 2;
-          case vs.UNSIGNED_SHORT:
+          case zs.UNSIGNED_SHORT:
             return 3;
-          case vs.INT:
+          case zs.INT:
             return 4;
-          case vs.UNSIGNED_INT:
+          case zs.UNSIGNED_INT:
             return 5;
-          case vs.FLOAT:
+          case zs.FLOAT:
             return 6;
-          case vs.HALF_FLOAT:
+          case zs.HALF_FLOAT:
             return 7;
           default:
             throw new Error(`Invalid vertex buffer type '${ss}'`)
         }
       }
       _computeHashCode() {
-        this.hashCode = (vs._GetTypeHashIndex(this.type) | 0) + ((this.normalized ? 1 : 0) << 3) + (this._size - 1 << 4) + ((this._instanced ? 1 : 0) << 6) + (this.byteStride << 12)
+        this.hashCode = (zs._GetTypeHashIndex(this.type) | 0) + ((this.normalized ? 1 : 0) << 3) + (this._size - 1 << 4) + ((this._instanced ? 1 : 0) << 6) + (this.byteStride << 12)
       }
       _rebuild() {
         this._buffer?._rebuild()
@@ -134,9 +134,9 @@ export const modules = {
       getData() {
         return this._buffer.getData()
       }
-      getFloatData(ss, Ms) {
-        const qs = this.getData();
-        return qs ? (0, Ys.m)(qs, this._size, this.type, this.byteOffset, this.byteStride, this.normalized, ss, Ms) : null
+      getFloatData(ss, Cs) {
+        const ts = this.getData();
+        return ts ? (0, Es.o)(ts, this._size, this.type, this.byteOffset, this.byteStride, this.normalized, ss, Cs) : null
       }
       getBuffer() {
         return this._buffer.getBuffer()
@@ -145,13 +145,13 @@ export const modules = {
         return this._buffer
       }
       getStrideSize() {
-        return this.byteStride / (0, Ys.q)(this.type)
+        return this.byteStride / (0, Es.q)(this.type)
       }
-      lYs() {
-        return this.byteOffset / (0, Ys.q)(this.type)
+      tPs() {
+        return this.byteOffset / (0, Es.q)(this.type)
       }
       getSize() {
-        return arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? this._size * (0, Ys.q)(this.type) : this._size
+        return arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? this._size * (0, Es.q)(this.type) : this._size
       }
       getIsInstanced() {
         return this._instanced
@@ -165,180 +165,180 @@ export const modules = {
       update(ss) {
         this._buffer.update(ss), this._alignBuffer()
       }
-      updateDirectly(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this._buffer.updateDirectly(ss, Ms, void 0, qs), this._alignBuffer()
+      updateDirectly(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._buffer.updateDirectly(ss, Cs, void 0, ts), this._alignBuffer()
       }
       dispose() {
         this._ownsBuffer && this._buffer.dispose(), this._isDisposed = !0
       }
-      forEach(ss, Ms) {
-        (0, Ys.g)(this._buffer.getData(), this.byteOffset, this.byteStride, this._size, this.type, ss, this.normalized, ((ss, qs) => {
-          for (let Ps = 0; Ps < this._size; Ps++) Ms(ss[Ps], qs + Ps)
+      forEach(ss, Cs) {
+        (0, Es.i)(this._buffer.getData(), this.byteOffset, this.byteStride, this._size, this.type, ss, this.normalized, ((ss, ts) => {
+          for (let ks = 0; ks < this._size; ks++) Cs(ss[ks], ts + ks)
         }))
       }
       _alignBuffer() {}
     }
 
-    function Fs(ss) {
+    function hs(ss) {
       switch (ss) {
-        case vs.UVKind:
-        case vs.UV2Kind:
-        case vs.UV3Kind:
-        case vs.UV4Kind:
-        case vs.UV5Kind:
-        case vs.UV6Kind:
+        case zs.UVKind:
+        case zs.UV2Kind:
+        case zs.UV3Kind:
+        case zs.UV4Kind:
+        case zs.UV5Kind:
+        case zs.UV6Kind:
           return 2;
-        case vs.NormalKind:
-        case vs.PositionKind:
+        case zs.NormalKind:
+        case zs.PositionKind:
           return 3;
-        case vs.ColorKind:
-        case vs.ColorInstanceKind:
-        case vs.MatricesIndicesKind:
-        case vs.MatricesIndicesExtraKind:
-        case vs.MatricesWeightsKind:
-        case vs.MatricesWeightsExtraKind:
-        case vs.TangentKind:
+        case zs.ColorKind:
+        case zs.ColorInstanceKind:
+        case zs.MatricesIndicesKind:
+        case zs.MatricesIndicesExtraKind:
+        case zs.MatricesWeightsKind:
+        case zs.MatricesWeightsExtraKind:
+        case zs.TangentKind:
           return 4;
         default:
           throw new Error("Invalid kind '" + ss + "'")
       }
     }
 
-    function zs(ss) {
-      return ss instanceof Int8Array ? vs.BYTE : ss instanceof Uint8Array ? vs.UNSIGNED_BYTE : ss instanceof Int16Array ? vs.SHORT : ss instanceof Uint16Array ? vs.UNSIGNED_SHORT : ss instanceof Int32Array ? vs.INT : ss instanceof Uint32Array ? vs.UNSIGNED_INT : vs.FLOAT
+    function ps(ss) {
+      return ss instanceof Int8Array ? zs.BYTE : ss instanceof Uint8Array ? zs.UNSIGNED_BYTE : ss instanceof Int16Array ? zs.SHORT : ss instanceof Uint16Array ? zs.UNSIGNED_SHORT : ss instanceof Int32Array ? zs.INT : ss instanceof Uint32Array ? zs.UNSIGNED_INT : zs.FLOAT
     }
 
-    function Xs(ss) {
-      return (0, Ys.q)(ss)
+    function xs(ss) {
+      return (0, Es.q)(ss)
     }
 
-    function ds(ss, Ms, qs, Ps, as, bs, gs, vs) {
-      (0, Ys.g)(ss, Ms, qs, Ps, as, bs, gs, ((ss, Ms) => {
-        for (let qs = 0; qs < Ps; qs++) vs(ss[qs], Ms + qs)
+    function Ds(ss, Cs, ts, ks, os, Ps, Os, zs) {
+      (0, Es.i)(ss, Cs, ts, ks, os, Ps, Os, ((ss, Cs) => {
+        for (let ts = 0; ts < ks; ts++) zs(ss[ts], Cs + ts)
       }))
     }
 
-    function os(ss, Ms, qs, Ps, as, bs, gs, vs) {
-      return (0, Ys.m)(ss, Ms, qs, Ps, as, bs, gs, vs)
+    function qs(ss, Cs, ts, ks, os, Ps, Os, zs) {
+      return (0, Es.o)(ss, Cs, ts, ks, os, Ps, Os, zs)
     }
-    vs._Counter = 0, vs.BYTE = 5120, vs.UNSIGNED_BYTE = 5121, vs.SHORT = 5122, vs.UNSIGNED_SHORT = 5123, vs.INT = 5124, vs.UNSIGNED_INT = 5125, vs.FLOAT = 5126, vs.HALF_FLOAT = 5131, vs.PositionKind = "position", vs.NormalKind = "normal", vs.TangentKind = "tangent", vs.UVKind = "uv", vs.UV2Kind = "uv2", vs.UV3Kind = "uv3", vs.UV4Kind = "uv4", vs.UV5Kind = "uv5", vs.UV6Kind = "uv6", vs.ColorKind = "color", vs.ColorInstanceKind = "instanceColor", vs.MatricesIndicesKind = "matricesIndices", vs.MatricesWeightsKind = "matricesWeights", vs.MatricesIndicesExtraKind = "matricesIndicesExtra", vs.MatricesWeightsExtraKind = "matricesWeightsExtra";
-    let Bs = !1;
+    zs._Counter = 0, zs.BYTE = 5120, zs.UNSIGNED_BYTE = 5121, zs.SHORT = 5122, zs.UNSIGNED_SHORT = 5123, zs.INT = 5124, zs.UNSIGNED_INT = 5125, zs.FLOAT = 5126, zs.HALF_FLOAT = 5131, zs.PositionKind = "position", zs.NormalKind = "normal", zs.TangentKind = "tangent", zs.UVKind = "uv", zs.UV2Kind = "uv2", zs.UV3Kind = "uv3", zs.UV4Kind = "uv4", zs.UV5Kind = "uv5", zs.UV6Kind = "uv6", zs.ColorKind = "color", zs.ColorInstanceKind = "instanceColor", zs.MatricesIndicesKind = "matricesIndices", zs.MatricesWeightsKind = "matricesWeights", zs.MatricesIndicesExtraKind = "matricesIndicesExtra", zs.MatricesWeightsExtraKind = "matricesWeightsExtra";
+    let fs = !1;
 
-    function Os() {
-      Bs || (Bs = !0, vs.DeduceStride = Fs, vs.GetDataType = zs, vs.GetTypeByteLength = Xs, vs.ForEach = ds, vs.GetFloatData = os)
+    function Hs() {
+      fs || (fs = !0, zs.DeduceStride = hs, zs.GetDataType = ps, zs.GetTypeByteLength = xs, zs.ForEach = Ds, zs.GetFloatData = qs)
     }
   },
-  43445: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ps
+  43519: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => ks
     });
-    class Ps {
+    class ks {
       get underlyingResource() {
         return null
       }
       constructor() {
-        this.references = 0, this.capacity = 0, this.is32Bits = !1, this.uniqueId = Ps._Counter++
+        this.references = 0, this.capacity = 0, this.is32Bits = !1, this.uniqueId = ks._Counter++
       }
     }
-    Ps._Counter = 0
+    ks._Counter = 0
   },
-  43677: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys
+  43714: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es
     });
-    var Ps = qs(40067),
-      as = qs(43680);
-    class Ys {
+    var ks = ts(40170),
+      os = ts(43716);
+    class Es {
       constructor() {
         this.hit = !1, this.distance = 0, this.pickedPoint = null, this.pickedMesh = null, this.bu = 0, this.bv = 0, this.faceId = -1, this.subMeshFaceId = -1, this.subMeshId = 0, this.pickedSprite = null, this.thinInstanceIndex = -1, this.ray = null, this.originMesh = null, this.aimTransform = null, this.gripTransform = null
       }
       getNormal() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!this.pickedMesh || Ms && !this.pickedMesh.isVerticesDataPresent(as.g.NormalKind)) return null;
-        let qs, Ys = this.pickedMesh.Mgs();
-        0 === Ys?.length && (Ys = null);
-        const bs = Ps.i.uB[0],
-          gs = Ps.i.uB[1],
-          vs = Ps.i.uB[2];
-        if (Ms) {
-          const ss = this.pickedMesh.getVerticesData(as.g.NormalKind);
-          let Ms = Ys ? Ps.l.FromArrayToRef(ss, 3 * Ys[3 * this.faceId], bs) : bs.BPs(ss[3 * this.faceId * 3], ss[3 * this.faceId * 3 + 1], ss[3 * this.faceId * 3 + 2]),
-            Fs = Ys ? Ps.l.FromArrayToRef(ss, 3 * Ys[3 * this.faceId + 1], gs) : gs.BPs(ss[3 * (3 * this.faceId + 1)], ss[3 * (3 * this.faceId + 1) + 1], ss[3 * (3 * this.faceId + 1) + 2]),
-            zs = Ys ? Ps.l.FromArrayToRef(ss, 3 * Ys[3 * this.faceId + 2], vs) : vs.BPs(ss[3 * (3 * this.faceId + 2)], ss[3 * (3 * this.faceId + 2) + 1], ss[3 * (3 * this.faceId + 2) + 2]);
-          Ms = Ms.scale(this.bu), Fs = Fs.scale(this.bv), zs = zs.scale(1 - this.bu - this.bv), qs = new Ps.l(Ms.x + Fs.x + zs.x, Ms.y + Fs.y + zs.y, Ms.z + Fs.z + zs.z)
+          Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!this.pickedMesh || Cs && !this.pickedMesh.isVerticesDataPresent(os.m.NormalKind)) return null;
+        let ts, Es = this.pickedMesh.DOs();
+        0 === Es?.length && (Es = null);
+        const Ps = ks.j.pH[0],
+          Os = ks.j.pH[1],
+          zs = ks.j.pH[2];
+        if (Cs) {
+          const ss = this.pickedMesh.getVerticesData(os.m.NormalKind);
+          let Cs = Es ? ks.r.FromArrayToRef(ss, 3 * Es[3 * this.faceId], Ps) : Ps.Bks(ss[3 * this.faceId * 3], ss[3 * this.faceId * 3 + 1], ss[3 * this.faceId * 3 + 2]),
+            hs = Es ? ks.r.FromArrayToRef(ss, 3 * Es[3 * this.faceId + 1], Os) : Os.Bks(ss[3 * (3 * this.faceId + 1)], ss[3 * (3 * this.faceId + 1) + 1], ss[3 * (3 * this.faceId + 1) + 2]),
+            ps = Es ? ks.r.FromArrayToRef(ss, 3 * Es[3 * this.faceId + 2], zs) : zs.Bks(ss[3 * (3 * this.faceId + 2)], ss[3 * (3 * this.faceId + 2) + 1], ss[3 * (3 * this.faceId + 2) + 2]);
+          Cs = Cs.scale(this.bu), hs = hs.scale(this.bv), ps = ps.scale(1 - this.bu - this.bv), ts = new ks.r(Cs.x + hs.x + ps.x, Cs.y + hs.y + ps.y, Cs.z + hs.z + ps.z)
         } else {
-          const ss = this.pickedMesh.getVerticesData(as.g.PositionKind),
-            Ms = Ys ? Ps.l.FromArrayToRef(ss, 3 * Ys[3 * this.faceId], bs) : bs.BPs(ss[3 * this.faceId * 3], ss[3 * this.faceId * 3 + 1], ss[3 * this.faceId * 3 + 2]),
-            Fs = Ys ? Ps.l.FromArrayToRef(ss, 3 * Ys[3 * this.faceId + 1], gs) : gs.BPs(ss[3 * (3 * this.faceId + 1)], ss[3 * (3 * this.faceId + 1) + 1], ss[3 * (3 * this.faceId + 1) + 2]),
-            zs = Ys ? Ps.l.FromArrayToRef(ss, 3 * Ys[3 * this.faceId + 2], vs) : vs.BPs(ss[3 * (3 * this.faceId + 2)], ss[3 * (3 * this.faceId + 2) + 1], ss[3 * (3 * this.faceId + 2) + 2]),
-            Xs = Ms.subtract(Fs),
-            ds = zs.subtract(Fs);
-          qs = Ps.l.Cross(Xs, ds)
+          const ss = this.pickedMesh.getVerticesData(os.m.PositionKind),
+            Cs = Es ? ks.r.FromArrayToRef(ss, 3 * Es[3 * this.faceId], Ps) : Ps.Bks(ss[3 * this.faceId * 3], ss[3 * this.faceId * 3 + 1], ss[3 * this.faceId * 3 + 2]),
+            hs = Es ? ks.r.FromArrayToRef(ss, 3 * Es[3 * this.faceId + 1], Os) : Os.Bks(ss[3 * (3 * this.faceId + 1)], ss[3 * (3 * this.faceId + 1) + 1], ss[3 * (3 * this.faceId + 1) + 2]),
+            ps = Es ? ks.r.FromArrayToRef(ss, 3 * Es[3 * this.faceId + 2], zs) : zs.Bks(ss[3 * (3 * this.faceId + 2)], ss[3 * (3 * this.faceId + 2) + 1], ss[3 * (3 * this.faceId + 2) + 2]),
+            xs = Cs.subtract(hs),
+            Ds = ps.subtract(hs);
+          ts = ks.r.Cross(xs, Ds)
         }
-        const Fs = (ss, Ms) => {
+        const hs = (ss, Cs) => {
           if (-1 !== this.thinInstanceIndex) {
-            const qs = ss._thinInstanceDataStorage.matrixData,
-              as = this.thinInstanceIndex << 4;
-            if (qs && qs.length > as) {
-              const ss = Ps.i.Matrix[0];
-              Ps.c.FromArrayToRef(qs, as, ss), Ps.l.TransformNormalToRef(Ms, ss, Ms)
+            const ts = ss._thinInstanceDataStorage.matrixData,
+              os = this.thinInstanceIndex << 4;
+            if (ts && ts.length > os) {
+              const ss = ks.j.Matrix[0];
+              ks.b.FromArrayToRef(ts, os, ss), ks.r.TransformNormalToRef(Cs, ss, Cs)
             }
           }
-          let qs = ss.getWorldMatrix();
-          ss.nonUniformScaling && (Ps.i.Matrix[0].uL(qs), qs = Ps.i.Matrix[0], qs.setTranslationFromFloats(0, 0, 0), qs.invert(), qs.transposeToRef(Ps.i.Matrix[1]), qs = Ps.i.Matrix[1]), Ps.l.TransformNormalToRef(Ms, qs, Ms)
+          let ts = ss.getWorldMatrix();
+          ss.nonUniformScaling && (ks.j.Matrix[0].UW(ts), ts = ks.j.Matrix[0], ts.setTranslationFromFloats(0, 0, 0), ts.invert(), ts.transposeToRef(ks.j.Matrix[1]), ts = ks.j.Matrix[1]), ks.r.TransformNormalToRef(Cs, ts, Cs)
         };
-        if (ss && Fs(this.pickedMesh, qs), this.ray) {
-          const Ms = Ps.i.uB[0].uL(qs);
-          ss || Fs(this.pickedMesh, Ms), Ps.l.Dot(Ms, this.ray.direction) > 0 && qs.negateInPlace()
+        if (ss && hs(this.pickedMesh, ts), this.ray) {
+          const Cs = ks.j.pH[0].UW(ts);
+          ss || hs(this.pickedMesh, Cs), ks.r.Dot(Cs, this.ray.direction) > 0 && ts.negateInPlace()
         }
-        return qs.normalize(), qs
+        return ts.normalize(), ts
       }
       getTextureCoordinates() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : as.g.UVKind;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : os.m.UVKind;
         if (!this.pickedMesh || !this.pickedMesh.isVerticesDataPresent(ss)) return null;
-        const Ms = this.pickedMesh.Mgs();
-        if (!Ms) return null;
-        const qs = this.pickedMesh.getVerticesData(ss);
-        if (!qs) return null;
-        let Ys = Ps.k.FromArray(qs, 2 * Ms[3 * this.faceId]),
-          bs = Ps.k.FromArray(qs, 2 * Ms[3 * this.faceId + 1]),
-          gs = Ps.k.FromArray(qs, 2 * Ms[3 * this.faceId + 2]);
-        return Ys = Ys.scale(this.bu), bs = bs.scale(this.bv), gs = gs.scale(1 - this.bu - this.bv), new Ps.k(Ys.x + bs.x + gs.x, Ys.y + bs.y + gs.y)
+        const Cs = this.pickedMesh.DOs();
+        if (!Cs) return null;
+        const ts = this.pickedMesh.getVerticesData(ss);
+        if (!ts) return null;
+        let Es = ks.n.FromArray(ts, 2 * Cs[3 * this.faceId]),
+          Ps = ks.n.FromArray(ts, 2 * Cs[3 * this.faceId + 1]),
+          Os = ks.n.FromArray(ts, 2 * Cs[3 * this.faceId + 2]);
+        return Es = Es.scale(this.bu), Ps = Ps.scale(this.bv), Os = Os.scale(1 - this.bu - this.bv), new ks.n(Es.x + Ps.x + Os.x, Es.y + Ps.y + Os.y)
       }
     }
   },
-  43502: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ys
+  43550: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Es
     });
-    var Ps = qs(43364);
-    let as = !1;
+    var ks = ts(43433);
+    let os = !1;
 
-    function Ys() {
-      as || (as = !0, Ps.ThinEngine.prototype.updateDynamicIndexBuffer = function(ss, Ms) {
-        let qs;
-        this._currentBoundBuffer[this._gl.ELEMENT_ARRAY_BUFFER] = null, this.bindIndexBuffer(ss), qs = ss.is32Bits ? Ms instanceof Uint32Array ? Ms : new Uint32Array(Ms) : Ms instanceof Uint16Array ? Ms : new Uint16Array(Ms), this._gl.bufferData(this._gl.ELEMENT_ARRAY_BUFFER, qs, this._gl.DYNAMIC_DRAW), this._resetIndexBufferBinding()
-      }, Ps.ThinEngine.prototype.updateDynamicVertexBuffer = function(ss, Ms, qs, Ps) {
-        this.bindArrayBuffer(ss), void 0 === qs && (qs = 0);
-        const as = Ms.byteLength || Ms.length;
-        void 0 === Ps || Ps >= as && 0 === qs ? Ms instanceof Array ? this._gl.bufferSubData(this._gl.ARRAY_BUFFER, qs, new Float32Array(Ms)) : this._gl.bufferSubData(this._gl.ARRAY_BUFFER, qs, Ms) : Ms instanceof Array ? this._gl.bufferSubData(this._gl.ARRAY_BUFFER, qs, new Float32Array(Ms).subarray(0, Ps / 4)) : (Ms = ArrayBuffer.isView(Ms) ? new Uint8Array(Ms.buffer, Ms.byteOffset, Ps) : new Uint8Array(Ms, 0, Ps), this._gl.bufferSubData(this._gl.ARRAY_BUFFER, qs, Ms)), this._resetVertexBufferBinding()
+    function Es() {
+      os || (os = !0, ks.ThinEngine.prototype.updateDynamicIndexBuffer = function(ss, Cs) {
+        let ts;
+        this._currentBoundBuffer[this._gl.ELEMENT_ARRAY_BUFFER] = null, this.bindIndexBuffer(ss), ts = ss.is32Bits ? Cs instanceof Uint32Array ? Cs : new Uint32Array(Cs) : Cs instanceof Uint16Array ? Cs : new Uint16Array(Cs), this._gl.bufferData(this._gl.ELEMENT_ARRAY_BUFFER, ts, this._gl.DYNAMIC_DRAW), this._resetIndexBufferBinding()
+      }, ks.ThinEngine.prototype.updateDynamicVertexBuffer = function(ss, Cs, ts, ks) {
+        this.bindArrayBuffer(ss), void 0 === ts && (ts = 0);
+        const os = Cs.byteLength || Cs.length;
+        void 0 === ks || ks >= os && 0 === ts ? Cs instanceof Array ? this._gl.bufferSubData(this._gl.ARRAY_BUFFER, ts, new Float32Array(Cs)) : this._gl.bufferSubData(this._gl.ARRAY_BUFFER, ts, Cs) : Cs instanceof Array ? this._gl.bufferSubData(this._gl.ARRAY_BUFFER, ts, new Float32Array(Cs).subarray(0, ks / 4)) : (Cs = ArrayBuffer.isView(Cs) ? new Uint8Array(Cs.buffer, Cs.byteOffset, ks) : new Uint8Array(Cs, 0, ks), this._gl.bufferSubData(this._gl.ARRAY_BUFFER, ts, Cs)), this._resetVertexBufferBinding()
       })
     }
   },
-  43461: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps
+  43529: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks
     });
-    class Ps {
+    class ks {
       get underlyingResource() {
         return this._webGLTexture
       }
       constructor() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          Ms = arguments.length > 1 ? arguments[1] : void 0;
-        if (this._MSAARenderBuffers = null, this._context = Ms, !ss && (ss = Ms.createTexture(), !ss)) throw new Error("Unable to create webGL texture");
+          Cs = arguments.length > 1 ? arguments[1] : void 0;
+        if (this._MSAARenderBuffers = null, this._context = Cs, !ss && (ss = Cs.createTexture(), !ss)) throw new Error("Unable to create webGL texture");
         this.set(ss)
       }
       setUsage() {}
@@ -366,17 +366,17 @@ export const modules = {
       }
     }
   },
-  43425: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => ts
+  43484: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ws
     });
-    var Ps = qs(40093),
-      as = qs(43372),
-      Ys = qs(40091),
-      bs = qs(41789),
-      gs = qs(40086),
-      vs = qs(43434);
-    class Fs {
+    var ks = ts(40199),
+      os = ts(43435),
+      Es = ts(40194),
+      Ps = ts(41872),
+      Os = ts(40187),
+      zs = ts(43492);
+    class hs {
       constructor() {
         let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
         this._isDepthTestDirty = !1, this._isDepthMaskDirty = !1, this._isDepthFuncDirty = !1, this._isCullFaceDirty = !1, this._isCullDirty = !1, this._isZOffsetDirty = !1, this._isFrontFaceDirty = !1, ss && this.reset()
@@ -439,7 +439,7 @@ export const modules = {
         this.isDirty && (this._isCullDirty && (this.cull ? ss.enable(ss.CULL_FACE) : ss.disable(ss.CULL_FACE), this._isCullDirty = !1), this._isCullFaceDirty && (ss.cullFace(this.cullFace), this._isCullFaceDirty = !1), this._isDepthMaskDirty && (ss.depthMask(this.depthMask), this._isDepthMaskDirty = !1), this._isDepthTestDirty && (this.depthTest ? ss.enable(ss.DEPTH_TEST) : ss.disable(ss.DEPTH_TEST), this._isDepthTestDirty = !1), this._isDepthFuncDirty && (ss.depthFunc(this.depthFunc), this._isDepthFuncDirty = !1), this._isZOffsetDirty && (this.zOffset || this.zOffsetUnits ? (ss.enable(ss.POLYGON_OFFSET_FILL), ss.polygonOffset(this.zOffset, this.zOffsetUnits)) : ss.disable(ss.POLYGON_OFFSET_FILL), this._isZOffsetDirty = !1), this._isFrontFaceDirty && (ss.frontFace(this.frontFace), this._isFrontFaceDirty = !1))
       }
     }
-    class zs {
+    class ps {
       get isDirty() {
         return this._isStencilTestDirty || this._isStencilMaskDirty || this._isStencilFuncDirty || this._isStencilOpDirty
       }
@@ -524,16 +524,16 @@ export const modules = {
       }
       apply(ss) {
         if (!ss) return;
-        const Ms = !this.useStencilGlobalOnly && !!this.stencilMaterial?.enabled;
-        this.enabled = Ms ? this.stencilMaterial.enabled : this.stencilGlobal.enabled, this.func = Ms ? this.stencilMaterial.func : this.stencilGlobal.func, this.backFunc = Ms ? this.stencilMaterial.backFunc : this.stencilGlobal.backFunc, this.funcRef = Ms ? this.stencilMaterial.funcRef : this.stencilGlobal.funcRef, this.funcMask = Ms ? this.stencilMaterial.funcMask : this.stencilGlobal.funcMask, this.opStencilFail = Ms ? this.stencilMaterial.opStencilFail : this.stencilGlobal.opStencilFail, this.opDepthFail = Ms ? this.stencilMaterial.opDepthFail : this.stencilGlobal.opDepthFail, this.opStencilDepthPass = Ms ? this.stencilMaterial.opStencilDepthPass : this.stencilGlobal.opStencilDepthPass, this.backOpStencilFail = Ms ? this.stencilMaterial.backOpStencilFail : this.stencilGlobal.backOpStencilFail, this.backOpDepthFail = Ms ? this.stencilMaterial.backOpDepthFail : this.stencilGlobal.backOpDepthFail, this.backOpStencilDepthPass = Ms ? this.stencilMaterial.backOpStencilDepthPass : this.stencilGlobal.backOpStencilDepthPass, this.mask = Ms ? this.stencilMaterial.mask : this.stencilGlobal.mask, this.isDirty && (this._isStencilTestDirty && (this.enabled ? ss.enable(ss.STENCIL_TEST) : ss.disable(ss.STENCIL_TEST), this._isStencilTestDirty = !1), this._isStencilMaskDirty && (ss.stencilMask(this.mask), this._isStencilMaskDirty = !1), this._isStencilFuncDirty && (ss.stencilFuncSeparate(ss.FRONT, this.func, this.funcRef, this.funcMask), ss.stencilFuncSeparate(ss.BACK, this.backFunc, this.funcRef, this.funcMask), this._isStencilFuncDirty = !1), this._isStencilOpDirty && (ss.stencilOpSeparate(ss.FRONT, this.opStencilFail, this.opDepthFail, this.opStencilDepthPass), ss.stencilOpSeparate(ss.BACK, this.backOpStencilFail, this.backOpDepthFail, this.backOpStencilDepthPass), this._isStencilOpDirty = !1))
+        const Cs = !this.useStencilGlobalOnly && !!this.stencilMaterial?.enabled;
+        this.enabled = Cs ? this.stencilMaterial.enabled : this.stencilGlobal.enabled, this.func = Cs ? this.stencilMaterial.func : this.stencilGlobal.func, this.backFunc = Cs ? this.stencilMaterial.backFunc : this.stencilGlobal.backFunc, this.funcRef = Cs ? this.stencilMaterial.funcRef : this.stencilGlobal.funcRef, this.funcMask = Cs ? this.stencilMaterial.funcMask : this.stencilGlobal.funcMask, this.opStencilFail = Cs ? this.stencilMaterial.opStencilFail : this.stencilGlobal.opStencilFail, this.opDepthFail = Cs ? this.stencilMaterial.opDepthFail : this.stencilGlobal.opDepthFail, this.opStencilDepthPass = Cs ? this.stencilMaterial.opStencilDepthPass : this.stencilGlobal.opStencilDepthPass, this.backOpStencilFail = Cs ? this.stencilMaterial.backOpStencilFail : this.stencilGlobal.backOpStencilFail, this.backOpDepthFail = Cs ? this.stencilMaterial.backOpDepthFail : this.stencilGlobal.backOpDepthFail, this.backOpStencilDepthPass = Cs ? this.stencilMaterial.backOpStencilDepthPass : this.stencilGlobal.backOpStencilDepthPass, this.mask = Cs ? this.stencilMaterial.mask : this.stencilGlobal.mask, this.isDirty && (this._isStencilTestDirty && (this.enabled ? ss.enable(ss.STENCIL_TEST) : ss.disable(ss.STENCIL_TEST), this._isStencilTestDirty = !1), this._isStencilMaskDirty && (ss.stencilMask(this.mask), this._isStencilMaskDirty = !1), this._isStencilFuncDirty && (ss.stencilFuncSeparate(ss.FRONT, this.func, this.funcRef, this.funcMask), ss.stencilFuncSeparate(ss.BACK, this.backFunc, this.funcRef, this.funcMask), this._isStencilFuncDirty = !1), this._isStencilOpDirty && (ss.stencilOpSeparate(ss.FRONT, this.opStencilFail, this.opDepthFail, this.opStencilDepthPass), ss.stencilOpSeparate(ss.BACK, this.backOpStencilFail, this.backOpDepthFail, this.backOpStencilDepthPass), this._isStencilOpDirty = !1))
       }
     }
-    class Xs {
+    class xs {
       constructor() {
         this.reset()
       }
       reset() {
-        this.enabled = !1, this.mask = 255, this.funcRef = 1, this.funcMask = 255, this.func = Xs.ALWAYS, this.opStencilFail = Xs.KEEP, this.opDepthFail = Xs.KEEP, this.opStencilDepthPass = Xs.REPLACE, this.backFunc = Xs.ALWAYS, this.backOpStencilFail = Xs.KEEP, this.backOpDepthFail = Xs.KEEP, this.backOpStencilDepthPass = Xs.REPLACE
+        this.enabled = !1, this.mask = 255, this.funcRef = 1, this.funcMask = 255, this.func = xs.ALWAYS, this.opStencilFail = xs.KEEP, this.opDepthFail = xs.KEEP, this.opStencilDepthPass = xs.REPLACE, this.backFunc = xs.ALWAYS, this.backOpStencilFail = xs.KEEP, this.backOpDepthFail = xs.KEEP, this.backOpStencilDepthPass = xs.REPLACE
       }
       get stencilFunc() {
         return this.func
@@ -608,29 +608,29 @@ export const modules = {
         this.enabled = ss
       }
     }
-    Xs.ALWAYS = 519, Xs.KEEP = 7680, Xs.REPLACE = 7681;
-    var ds = qs(43436),
-      os = qs(43408),
-      Bs = qs(43358),
-      Os = qs(43395),
-      is = qs(43404);
+    xs.ALWAYS = 519, xs.KEEP = 7680, xs.REPLACE = 7681;
+    var Ds = ts(43497),
+      qs = ts(43468),
+      fs = ts(43417),
+      Hs = ts(43456),
+      Ts = ts(43463);
 
-    function Ds(ss, Ms) {
-      if (Ms) {
+    function Ms(ss, Cs) {
+      if (Cs) {
         const {
-          requestAnimationFrame: qs
-        } = Ms;
-        if ("function" === typeof qs) return qs(ss)
+          requestAnimationFrame: ts
+        } = Cs;
+        if ("function" === typeof ts) return ts(ss)
       }
-      if ((0, Os.j)()) {
+      if ((0, Hs.h)()) {
         const {
-          requestAnimationFrame: qs
-        } = Ms || window;
-        if ("function" === typeof qs) return qs(ss)
+          requestAnimationFrame: ts
+        } = Cs || window;
+        if ("function" === typeof ts) return ts(ss)
       } else if ("function" === typeof requestAnimationFrame) return requestAnimationFrame(ss);
       return setTimeout(ss, 16)
     }
-    class ts {
+    class ws {
       get frameId() {
         return this._frameId
       }
@@ -649,10 +649,10 @@ export const modules = {
       _clearEmptyResources() {
         this._emptyTexture = null, this._emptyCubeTexture = null, this._emptyTexture3D = null, this._emptyTexture2DArray = null
       }
-      get wbs() {
+      get hOs() {
         return this._useReverseDepthBuffer
       }
-      set wbs(ss) {
+      set hOs(ss) {
         ss !== this._useReverseDepthBuffer && (this._useReverseDepthBuffer = ss, this._depthCullingState.depthFunc = ss ? 518 : 515)
       }
       setColorWrite(ss) {
@@ -674,44 +674,44 @@ export const modules = {
         return this._stencilStateComposer
       }
       _getGlobalDefines(ss) {
-        if (ss) return this.isNDCHalfZRange ? ss.IS_NDC_HALF_ZRANGE = "" : delete ss.IS_NDC_HALF_ZRANGE, this.wbs ? ss.USE_REVERSE_DEPTHBUFFER = "" : delete ss.USE_REVERSE_DEPTHBUFFER, void(this.useExactSrgbConversions ? ss.USE_EXACT_SRGB_CONVERSIONS = "" : delete ss.USE_EXACT_SRGB_CONVERSIONS);
+        if (ss) return this.isNDCHalfZRange ? ss.IS_NDC_HALF_ZRANGE = "" : delete ss.IS_NDC_HALF_ZRANGE, this.hOs ? ss.USE_REVERSE_DEPTHBUFFER = "" : delete ss.USE_REVERSE_DEPTHBUFFER, void(this.useExactSrgbConversions ? ss.USE_EXACT_SRGB_CONVERSIONS = "" : delete ss.USE_EXACT_SRGB_CONVERSIONS);
         {
           let ss = "";
-          return this.isNDCHalfZRange && (ss += "#define IS_NDC_HALF_ZRANGE"), this.wbs && (ss && (ss += "\n"), ss += "#define USE_REVERSE_DEPTHBUFFER"), this.useExactSrgbConversions && (ss && (ss += "\n"), ss += "#define USE_EXACT_SRGB_CONVERSIONS"), ss
+          return this.isNDCHalfZRange && (ss += "#define IS_NDC_HALF_ZRANGE"), this.hOs && (ss && (ss += "\n"), ss += "#define USE_REVERSE_DEPTHBUFFER"), this.useExactSrgbConversions && (ss && (ss += "\n"), ss += "#define USE_EXACT_SRGB_CONVERSIONS"), ss
         }
       }
       _rebuildInternalTextures() {
         const ss = this._internalTexturesCache.slice();
-        for (const Ms of ss) Ms._rebuild()
+        for (const Cs of ss) Cs._rebuild()
       }
       _rebuildRenderTargetWrappers() {
         const ss = this._renderTargetWrapperCache.slice();
-        for (const Ms of ss) Ms.textures?.some((ss => 15 === ss.source)) || Ms._rebuild()
+        for (const Cs of ss) Cs.textures?.some((ss => 15 === ss.source)) || Cs._rebuild()
       }
       _rebuildEffects() {
         for (const ss in this._compiledEffects) {
-          const Ms = this._compiledEffects[ss];
-          Ms._pipelineContext = null, Ms._prepareEffect()
+          const Cs = this._compiledEffects[ss];
+          Cs._pipelineContext = null, Cs._prepareEffect()
         }
-        as.e.ResetCache()
+        os.d.ResetCache()
       }
       _rebuildGraphicsResources() {
         this.wipeCaches(!0), this._rebuildEffects(), this._rebuildComputeEffects?.(), this._rebuildBuffers(), this._rebuildInternalTextures(), this._rebuildTextures(), this._rebuildRenderTargetWrappers(), this.wipeCaches(!0)
       }
       _flagContextRestored() {
-        bs.e.Warn(this.name + " context successfully restored."), this.eB.notifyObservers(this), this._contextWasLost = !1
+        Ps.e.Warn(this.name + " context successfully restored."), this.OH.notifyObservers(this), this._contextWasLost = !1
       }
       _restoreEngineAfterContextLost(ss) {
         setTimeout((() => {
           this._clearEmptyResources();
-          const Ms = this._depthCullingState.depthTest,
-            qs = this._depthCullingState.depthFunc,
-            Ps = this._depthCullingState.depthMask,
-            as = this._stencilState.stencilTest;
-          ss(), this._rebuildGraphicsResources(), this._depthCullingState.depthTest = Ms, this._depthCullingState.depthFunc = qs, this._depthCullingState.depthMask = Ps, this._stencilState.stencilTest = as, this._flagContextRestored()
+          const Cs = this._depthCullingState.depthTest,
+            ts = this._depthCullingState.depthFunc,
+            ks = this._depthCullingState.depthMask,
+            os = this._stencilState.stencilTest;
+          ss(), this._rebuildGraphicsResources(), this._depthCullingState.depthTest = Cs, this._depthCullingState.depthFunc = ts, this._depthCullingState.depthMask = ks, this._stencilState.stencilTest = os, this._flagContextRestored()
         }), 0)
       }
-      get WK() {
+      get gR() {
         return this._isDisposed
       }
       get snapshotRendering() {
@@ -737,8 +737,8 @@ export const modules = {
       get emptyCubeTexture() {
         if (!this._emptyCubeTexture) {
           const ss = new Uint8Array(4),
-            Ms = [ss, ss, ss, ss, ss, ss];
-          this._emptyCubeTexture = this.createRawCubeTexture(Ms, 1, 5, 0, !1, !1, 1)
+            Cs = [ss, ss, ss, ss, ss, ss];
+          this._emptyCubeTexture = this.createRawCubeTexture(Cs, 1, 5, 0, !1, !1, 1)
         }
         return this._emptyCubeTexture
       }
@@ -750,8 +750,8 @@ export const modules = {
       }
       stopRenderLoop(ss) {
         if (!ss) return this._activeRenderLoops.length = 0, void this._cancelFrame();
-        const Ms = this._activeRenderLoops.indexOf(ss);
-        Ms >= 0 && (this._activeRenderLoops.splice(Ms, 1), 0 == this._activeRenderLoops.length && this._cancelFrame())
+        const Cs = this._activeRenderLoops.indexOf(ss);
+        Cs >= 0 && (this._activeRenderLoops.splice(Cs, 1), 0 == this._activeRenderLoops.length && this._cancelFrame())
       }
       _cancelFrame() {
         if (this.customAnimationFrameRequester) {
@@ -760,23 +760,23 @@ export const modules = {
             const {
               cancelAnimationFrame: ss
             } = this.customAnimationFrameRequester;
-            ss && ss(this.customAnimationFrameRequester.VB), delete this.customAnimationFrameRequester.VB
+            ss && ss(this.customAnimationFrameRequester.xH), delete this.customAnimationFrameRequester.xH
           }
         } else if (0 !== this._frameHandler) {
           const ss = this._frameHandler;
-          if (this._frameHandler = 0, (0, Os.j)()) {
+          if (this._frameHandler = 0, (0, Hs.h)()) {
             const {
-              cancelAnimationFrame: Ms
+              cancelAnimationFrame: Cs
             } = this.getHostWindow() || window;
-            if ("function" === typeof Ms) return Ms(ss)
+            if ("function" === typeof Cs) return Cs(ss)
           } else if ("function" === typeof cancelAnimationFrame) return cancelAnimationFrame(ss);
           return clearTimeout(ss)
         }
       }
-      yE() {
+      qB() {
         this.onBeginFrameObservable.notifyObservers(this)
       }
-      dX() {
+      mx() {
         this._frameId++, this.onEndFrameObservable.notifyObservers(this)
       }
       get maxFPS() {
@@ -787,13 +787,13 @@ export const modules = {
       }
       _isOverFrameTime(ss) {
         if (!ss || void 0 === this._maxFPS) return !1;
-        const Ms = ss - this._lastFrameTime;
-        return this._lastFrameTime = ss, this._renderAccumulator += Ms, this._renderAccumulator < this._minFrameTime || (this._renderAccumulator -= this._minFrameTime, this._renderAccumulator > this._minFrameTime && (this._renderAccumulator = this._minFrameTime), !1)
+        const Cs = ss - this._lastFrameTime;
+        return this._lastFrameTime = ss, this._renderAccumulator += Cs, this._renderAccumulator < this._minFrameTime || (this._renderAccumulator -= this._minFrameTime, this._renderAccumulator > this._minFrameTime && (this._renderAccumulator = this._minFrameTime), !1)
       }
       _processFrame(ss) {
         if (this._frameHandler = 0, !this._contextWasLost && !this._isOverFrameTime(ss)) {
           let ss = !0;
-          (this.WK || !this.renderEvenInBackground && this._windowIsBackground) && (ss = !1), ss && (this.yE(), this.skipFrameRender || this._renderViews() || this._renderFrame(), this.dX())
+          (this.gR || !this.renderEvenInBackground && this._windowIsBackground) && (ss = !1), ss && (this.qB(), this.skipFrameRender || this._renderViews() || this._renderFrame(), this.mx())
         }
       }
       _renderLoop(ss) {
@@ -807,11 +807,11 @@ export const modules = {
       _renderViews() {
         return !1
       }
-      _queueNewFrame(ss, Ms) {
-        return Ds(ss, Ms)
+      _queueNewFrame(ss, Cs) {
+        return Ms(ss, Cs)
       }
       _queueNewFrameForRenderLoop() {
-        this.customAnimationFrameRequester ? (this.customAnimationFrameRequester.VB = this._queueNewFrame(this.customAnimationFrameRequester.renderFunction || this._boundRenderFunction, this.customAnimationFrameRequester), this._frameHandler = this.customAnimationFrameRequester.VB) : this._frameHandler = this._queueNewFrame(this._boundRenderFunction, this.getHostWindow())
+        this.customAnimationFrameRequester ? (this.customAnimationFrameRequester.xH = this._queueNewFrame(this.customAnimationFrameRequester.renderFunction || this._boundRenderFunction, this.customAnimationFrameRequester), this._frameHandler = this.customAnimationFrameRequester.xH) : this._frameHandler = this._queueNewFrame(this._boundRenderFunction, this.getHostWindow())
       }
       runRenderLoop(ss) {
         -1 === this._activeRenderLoops.indexOf(ss) && (this._activeRenderLoops.push(ss), 1 === this._activeRenderLoops.length && 0 === this._frameHandler && this._queueNewFrameForRenderLoop())
@@ -823,21 +823,21 @@ export const modules = {
         this._depthCullingState.depthTest = ss
       }
       setZOffset(ss) {
-        this._depthCullingState.zOffset = this.wbs ? -ss : ss
+        this._depthCullingState.zOffset = this.hOs ? -ss : ss
       }
       getZOffset() {
         const ss = this._depthCullingState.zOffset;
-        return this.wbs ? -ss : ss
+        return this.hOs ? -ss : ss
       }
       setZOffsetUnits(ss) {
-        this._depthCullingState.zOffsetUnits = this.wbs ? -ss : ss
+        this._depthCullingState.zOffsetUnits = this.hOs ? -ss : ss
       }
       getZOffsetUnits() {
         const ss = this._depthCullingState.zOffsetUnits;
-        return this.wbs ? -ss : ss
+        return this.hOs ? -ss : ss
       }
       getHostWindow() {
-        return (0, Os.j)() ? this._renderingCanvas && this._renderingCanvas.ownerDocument && this._renderingCanvas.ownerDocument.defaultView ? this._renderingCanvas.ownerDocument.defaultView : window : null
+        return (0, Hs.h)() ? this._renderingCanvas && this._renderingCanvas.ownerDocument && this._renderingCanvas.ownerDocument.defaultView ? this._renderingCanvas.ownerDocument.defaultView : window : null
       }
       get compatibilityMode() {
         return this._compatibilityMode
@@ -850,17 +850,17 @@ export const modules = {
         for (const ss of this._virtualScenes) ss._rebuildTextures()
       }
       _releaseRenderTargetWrapper(ss) {
-        const Ms = this._renderTargetWrapperCache.indexOf(ss); - 1 !== Ms && this._renderTargetWrapperCache.splice(Ms, 1)
+        const Cs = this._renderTargetWrapperCache.indexOf(ss); - 1 !== Cs && this._renderTargetWrapperCache.splice(Cs, 1)
       }
       get currentViewport() {
         return this._cachedViewport
       }
-      setViewport(ss, Ms, qs) {
-        const Ps = Ms || this.getRenderWidth(),
-          as = qs || this.getRenderHeight(),
-          Ys = ss.x || 0,
-          bs = ss.y || 0;
-        this._cachedViewport = ss, this._viewport(Ys * Ps, bs * as, Ps * ss.width, as * ss.height)
+      setViewport(ss, Cs, ts) {
+        const ks = Cs || this.getRenderWidth(),
+          os = ts || this.getRenderHeight(),
+          Es = ss.x || 0,
+          Ps = ss.y || 0;
+        this._cachedViewport = ss, this._viewport(Es * ks, Ps * os, ks * ss.width, os * ss.height)
       }
       createCanvasImage() {
         return document.createElement("img")
@@ -872,77 +872,77 @@ export const modules = {
         let ss = this.name + this.version;
         return this._caps.parallelShaderCompile && (ss += " - Parallel shader compilation"), ss
       }
-      _createTextureBase(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          vs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-          Fs = arguments.length > 7 ? arguments[7] : void 0,
-          zs = arguments.length > 8 ? arguments[8] : void 0,
-          Xs = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-          ds = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : null,
-          os = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
-          Os = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
-          is = arguments.length > 13 ? arguments[13] : void 0,
-          Ds = arguments.length > 14 ? arguments[14] : void 0,
-          Gs = arguments.length > 15 ? arguments[15] : void 0;
-        const Zs = "data:" === (ss = ss || "").substring(0, 5),
-          Us = "blob:" === ss.substring(0, 5),
-          Qs = Zs && -1 !== ss.indexOf(";base64,"),
-          Ws = ds || new Bs.e(this, 1);
-        Ws !== ds && (Ws.label = ss.substring(0, 60));
-        const Es = ss;
-        !this._transformTextureUrl || Qs || ds || Xs || (ss = this._transformTextureUrl(ss)), Es !== ss && (Ws._originalUrl = Es);
-        const cs = ss.lastIndexOf(".");
-        let Ss = Os || (cs > -1 ? ss.substring(cs).toLowerCase() : "");
-        Ss.indexOf("?") > -1 && (Ss = Ss.split("?")[0]);
-        const ps = ts.GetCompatibleTextureLoader(Ss, is);
-        Ps && Ps.addPendingData(Ws), Ws.url = ss, Ws.generateMipMaps = !Ms, Ws.samplingMode = as, Ws.invertY = qs, Ws._useSRGBBuffer = this._getUseSRGBBuffer(!!Gs, Ms), this._doNotHandleContextLost || (Ws._buffer = Xs);
-        let Hs = null;
-        gs && !ds && (Hs = Ws.onLoadedObservable.add(gs)), ds || this._internalTexturesCache.push(Ws);
-        const Ks = (qs, ds) => {
-          Ps && Ps.removePendingData(Ws), ss === Es ? (Hs && Ws.onLoadedObservable.remove(Hs), Ys.d.UseFallbackTexture && ss !== Ys.d.FallbackTexture && this._createTextureBase(Ys.d.FallbackTexture, Ms, Ws.invertY, Ps, as, null, vs, Fs, zs, Xs, Ws), qs = (qs || "Unknown error") + (Ys.d.UseFallbackTexture ? " - Fallback texture was used" : ""), Ws.onErrorObservable.notifyObservers({
-            message: qs,
-            exception: ds
-          }), vs && vs(qs, ds)) : (bs.e.Warn(`Failed to load ${ss}, falling back to ${Es}`), this._createTextureBase(Es, Ms, Ws.invertY, Ps, as, gs, vs, Fs, zs, Xs, Ws, os, Os, is, Ds, Gs))
+      _createTextureBase(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          Os = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          zs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+          hs = arguments.length > 7 ? arguments[7] : void 0,
+          ps = arguments.length > 8 ? arguments[8] : void 0,
+          xs = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+          Ds = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : null,
+          qs = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+          Hs = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+          Ts = arguments.length > 13 ? arguments[13] : void 0,
+          Ms = arguments.length > 14 ? arguments[14] : void 0,
+          Xs = arguments.length > 15 ? arguments[15] : void 0;
+        const As = "data:" === (ss = ss || "").substring(0, 5),
+          Ss = "blob:" === ss.substring(0, 5),
+          us = As && -1 !== ss.indexOf(";base64,"),
+          ns = Ds || new fs.e(this, 1);
+        ns !== Ds && (ns.label = ss.substring(0, 60));
+        const vs = ss;
+        !this._transformTextureUrl || us || Ds || xs || (ss = this._transformTextureUrl(ss)), vs !== ss && (ns._originalUrl = vs);
+        const ls = ss.lastIndexOf(".");
+        let Vs = Hs || (ls > -1 ? ss.substring(ls).toLowerCase() : "");
+        Vs.indexOf("?") > -1 && (Vs = Vs.split("?")[0]);
+        const Gs = ws.GetCompatibleTextureLoader(Vs, Ts);
+        ks && ks.addPendingData(ns), ns.url = ss, ns.generateMipMaps = !Cs, ns.samplingMode = os, ns.invertY = ts, ns._useSRGBBuffer = this._getUseSRGBBuffer(!!Xs, Cs), this._doNotHandleContextLost || (ns._buffer = xs);
+        let as = null;
+        Os && !Ds && (as = ns.onLoadedObservable.add(Os)), Ds || this._internalTexturesCache.push(ns);
+        const Fs = (ts, Ds) => {
+          ks && ks.removePendingData(ns), ss === vs ? (as && ns.onLoadedObservable.remove(as), Es.e.UseFallbackTexture && ss !== Es.e.FallbackTexture && this._createTextureBase(Es.e.FallbackTexture, Cs, ns.invertY, ks, os, null, zs, hs, ps, xs, ns), ts = (ts || "Unknown error") + (Es.e.UseFallbackTexture ? " - Fallback texture was used" : ""), ns.onErrorObservable.notifyObservers({
+            message: ts,
+            exception: Ds
+          }), zs && zs(ts, Ds)) : (Ps.e.Warn(`Failed to load ${ss}, falling back to ${vs}`), this._createTextureBase(vs, Cs, ns.invertY, ks, os, Os, zs, hs, ps, xs, ns, qs, Hs, Ts, Ms, Xs))
         };
-        if (ps) {
-          const Ms = async ss => {
-            (await ps).loadData(ss, Ws, ((ss, Ms, qs, Ys, bs, gs) => {
-              gs ? Ks("TextureLoader failed to load data") : Fs(Ws, Ss, Ps, {
+        if (Gs) {
+          const Cs = async ss => {
+            (await Gs).loadData(ss, ns, ((ss, Cs, ts, Es, Ps, Os) => {
+              Os ? Fs("TextureLoader failed to load data") : hs(ns, Vs, ks, {
                 width: ss,
-                height: Ms
-              }, Ws.invertY, !qs, Ys, (() => (bs(), !1)), as)
-            }), Ds)
+                height: Cs
+              }, ns.invertY, !ts, Es, (() => (Ps(), !1)), os)
+            }), Ms)
           };
-          if (Xs) {
+          if (xs) {
             const ss = async ss => {
               try {
-                await Ms(ss)
-              } catch (qs) {
-                Ks("Failed to parse texture data", qs)
+                await Cs(ss)
+              } catch (ts) {
+                Fs("Failed to parse texture data", ts)
               }
             };
-            Xs instanceof ArrayBuffer ? ss(new Uint8Array(Xs)) : ArrayBuffer.isView(Xs) ? ss(Xs) : vs && vs("Unable to load: only ArrayBuffer or ArrayBufferView is supported", null)
+            xs instanceof ArrayBuffer ? ss(new Uint8Array(xs)) : ArrayBuffer.isView(xs) ? ss(xs) : zs && zs("Unable to load: only ArrayBuffer or ArrayBufferView is supported", null)
           } else this._loadFile(ss, (async ss => {
             try {
-              await Ms(new Uint8Array(ss))
-            } catch (qs) {
-              Ks("Failed to parse texture data", qs)
+              await Cs(new Uint8Array(ss))
+            } catch (ts) {
+              Fs("Failed to parse texture data", ts)
             }
-          }), void 0, Ps ? Ps.offlineProvider : void 0, !0, ((ss, Ms) => {
-            Ks("Unable to load " + (ss && ss.responseURL, Ms))
+          }), void 0, ks ? ks.offlineProvider : void 0, !0, ((ss, Cs) => {
+            Fs("Unable to load " + (ss && ss.responseURL, Cs))
           }))
         } else {
-          const qs = ss => {
-            Us && !this._doNotHandleContextLost && (Ws._buffer = ss), Fs(Ws, Ss, Ps, ss, Ws.invertY, Ms, !1, zs, as)
+          const ts = ss => {
+            Ss && !this._doNotHandleContextLost && (ns._buffer = ss), hs(ns, Vs, ks, ss, ns.invertY, Cs, !1, ps, os)
           };
-          !Zs || Qs ? Xs && ("string" === typeof Xs.decoding || Xs.close) ? qs(Xs) : ts._FileToolsLoadImage(ss || "", qs, Ks, Ps ? Ps.offlineProvider : null, is, Ws.invertY && this._features.needsInvertingBitmap ? {
+          !As || us ? xs && ("string" === typeof xs.decoding || xs.close) ? ts(xs) : ws._FileToolsLoadImage(ss || "", ts, Fs, ks ? ks.offlineProvider : null, Ts, ns.invertY && this._features.needsInvertingBitmap ? {
             imageOrientation: "flipY"
-          } : void 0, this) : "string" === typeof Xs || Xs instanceof ArrayBuffer || ArrayBuffer.isView(Xs) || Xs instanceof Blob ? ts._FileToolsLoadImage(Xs, qs, Ks, Ps ? Ps.offlineProvider : null, is, Ws.invertY && this._features.needsInvertingBitmap ? {
+          } : void 0, this) : "string" === typeof xs || xs instanceof ArrayBuffer || ArrayBuffer.isView(xs) || xs instanceof Blob ? ws._FileToolsLoadImage(xs, ts, Fs, ks ? ks.offlineProvider : null, Ts, ns.invertY && this._features.needsInvertingBitmap ? {
             imageOrientation: "flipY"
-          } : void 0, this) : Xs && qs(Xs)
+          } : void 0, this) : xs && ts(xs)
         }
-        return Ws
+        return ns
       }
       _rebuildBuffers() {
         for (const ss of this._uniformBuffers) ss._rebuildAfterContextLost()
@@ -951,7 +951,7 @@ export const modules = {
         return !(!this._caps.highPrecisionShaderSupported || !this._highPrecisionShadersAllowed)
       }
       getHostDocument() {
-        return this._renderingCanvas && this._renderingCanvas.ownerDocument ? this._renderingCanvas.ownerDocument : (0, Os.d)() ? document : null
+        return this._renderingCanvas && this._renderingCanvas.ownerDocument ? this._renderingCanvas.ownerDocument : (0, Hs.d)() ? document : null
       }
       getLoadedTexturesCache() {
         return this._internalTexturesCache
@@ -1005,60 +1005,60 @@ export const modules = {
       getCreationOptions() {
         return this._creationOptions
       }
-      constructor(ss, Ms, qs) {
-        this._colorWrite = !0, this._colorWriteChanged = !0, this._depthCullingState = new Fs, this._stencilStateComposer = new zs, this._stencilState = new Xs, this._alphaState = new ds.d(!1), this._alphaMode = Array(8).fill(-1), this._alphaEquation = Array(8).fill(-1), this._activeRequests = [], this._badOS = !1, this._badDesktopOS = !1, this._compatibilityMode = !0, this._internalTexturesCache = new Array, this._currentRenderTarget = null, this._boundTexturesCache = {}, this._activeChannel = 0, this._currentTextureChannel = -1, this._viewportCached = {
+      constructor(ss, Cs, ts) {
+        this._colorWrite = !0, this._colorWriteChanged = !0, this._depthCullingState = new hs, this._stencilStateComposer = new ps, this._stencilState = new xs, this._alphaState = new Ds.c(!1), this._alphaMode = Array(8).fill(-1), this._alphaEquation = Array(8).fill(-1), this._activeRequests = [], this._badOS = !1, this._badDesktopOS = !1, this._compatibilityMode = !0, this._internalTexturesCache = new Array, this._currentRenderTarget = null, this._boundTexturesCache = {}, this._activeChannel = 0, this._currentTextureChannel = -1, this._viewportCached = {
           x: 0,
           y: 0,
           z: 0,
           w: 0
-        }, this._isWebGPU = !1, this._enableGPUDebugMarkers = !1, this.onCanvasBlurObservable = new Ps.d, this.onCanvasFocusObservable = new Ps.d, this.onNewSceneAddedObservable = new Ps.d, this.onResizeObservable = new Ps.d, this.onCanvasPointerOutObservable = new Ps.d, this.onEffectErrorObservable = new Ps.d, this.disablePerformanceMonitorInBackground = !1, this.disableVertexArrayObjects = !1, this._frameId = 0, this.hostInformation = {
+        }, this._isWebGPU = !1, this._enableGPUDebugMarkers = !1, this.onCanvasBlurObservable = new ks.e, this.onCanvasFocusObservable = new ks.e, this.onNewSceneAddedObservable = new ks.e, this.onResizeObservable = new ks.e, this.onCanvasPointerOutObservable = new ks.e, this.onEffectErrorObservable = new ks.e, this.disablePerformanceMonitorInBackground = !1, this.disableVertexArrayObjects = !1, this._frameId = 0, this.hostInformation = {
           isMobile: !1
-        }, this.isFullscreen = !1, this.enableOfflineSupport = !1, this.disableManifestCheck = !1, this.disableContextMenu = !0, this.currentRenderPassId = 0, this.isPointerLock = !1, this.postProcesses = [], this.canvasTabIndex = 1, this._contextWasLost = !1, this._useReverseDepthBuffer = !1, this.isNDCHalfZRange = !1, this.hasOriginBottomLeft = !0, this._renderTargetWrapperCache = new Array, this._compiledEffects = {}, this._isDisposed = !1, this.scenes = [], this._virtualScenes = new Array, this.onBeforeTextureInitObservable = new Ps.d, this.renderEvenInBackground = !0, this.preventCacheWipeBetweenFrames = !1, this._frameHandler = 0, this._activeRenderLoops = new Array, this.customAnimationFrameRequester = null, this._windowIsBackground = !1, this._boundRenderFunction = ss => this._renderLoop(ss), this._lastFrameTime = 0, this._renderAccumulator = 0, this.skipFrameRender = !1, this.onBeforeShaderCompilationObservable = new Ps.d, this.onAfterShaderCompilationObservable = new Ps.d, this.onBeginFrameObservable = new Ps.d, this.onEndFrameObservable = new Ps.d, this._transformTextureUrl = null, this._uniformBuffers = new Array, this._storageBuffers = new Array, this._highPrecisionShadersAllowed = !0, this.onContextLostObservable = new Ps.d, this.eB = new Ps.d, this._name = "", this.premultipliedAlpha = !0, this.adaptToDeviceRatio = !1, this._lastDevicePixelRatio = 1, this._doNotHandleContextLost = !1, this.cullBackFaces = null, this._renderPassNames = ["main"], this._onReleaseRenderPassObservable = null, this._fps = 60, this._deltaTime = 0, this._deterministicLockstep = !1, this._lockstepMaxSteps = 4, this._timeStep = 1 / 60, this.lN = new Ps.d, this.onReleaseEffectsObservable = new Ps.d, Ys.d.Instances.push(this), this.startTime = vs.b.Now, this._stencilStateComposer.stencilGlobal = this._stencilState, gs.d.SetMatrixPrecision(!!Ms.useLargeWorldRendering || !!Ms.useHighPrecisionMatrix), (0, Os.h)() && navigator.userAgent && (this._badOS = /iPad/i.test(navigator.userAgent) || /iPhone/i.test(navigator.userAgent), this._badDesktopOS = /^((?!chrome|android).)*safari/i.test(navigator.userAgent)), Ms.antialias = ss ?? Ms.antialias, Ms.deterministicLockstep = Ms.deterministicLockstep ?? !1, Ms.lockstepMaxSteps = Ms.lockstepMaxSteps ?? 4, Ms.timeStep = Ms.timeStep ?? 1 / 60, Ms.stencil = Ms.stencil ?? !0, this._audioContext = Ms.audioEngineOptions?.audioContext ?? null, this._audioDestination = Ms.audioEngineOptions?.audioDestination ?? null, this.premultipliedAlpha = Ms.premultipliedAlpha ?? !0, this._doNotHandleContextLost = !!Ms.doNotHandleContextLost, this._isStencilEnable = !!Ms.stencil, this.useExactSrgbConversions = Ms.useExactSrgbConversions ?? !1, this.canvasTabIndex = Ms.canvasTabIndex ?? this.canvasTabIndex;
-        const as = (0, Os.j)() && window.devicePixelRatio || 1,
-          bs = Ms.limitDeviceRatio || as;
-        qs = qs || Ms.adaptToDeviceRatio || !1, this.adaptToDeviceRatio = qs, this._hardwareScalingLevel = qs ? 1 / Math.min(bs, as) : 1, this._lastDevicePixelRatio = as, this._creationOptions = Ms
+        }, this.isFullscreen = !1, this.enableOfflineSupport = !1, this.disableManifestCheck = !1, this.disableContextMenu = !0, this.currentRenderPassId = 0, this.isPointerLock = !1, this.postProcesses = [], this.canvasTabIndex = 1, this._contextWasLost = !1, this._useReverseDepthBuffer = !1, this.isNDCHalfZRange = !1, this.hasOriginBottomLeft = !0, this._renderTargetWrapperCache = new Array, this._compiledEffects = {}, this._isDisposed = !1, this.scenes = [], this._virtualScenes = new Array, this.onBeforeTextureInitObservable = new ks.e, this.renderEvenInBackground = !0, this.preventCacheWipeBetweenFrames = !1, this._frameHandler = 0, this._activeRenderLoops = new Array, this.customAnimationFrameRequester = null, this._windowIsBackground = !1, this._boundRenderFunction = ss => this._renderLoop(ss), this._lastFrameTime = 0, this._renderAccumulator = 0, this.skipFrameRender = !1, this.onBeforeShaderCompilationObservable = new ks.e, this.onAfterShaderCompilationObservable = new ks.e, this.onBeginFrameObservable = new ks.e, this.onEndFrameObservable = new ks.e, this._transformTextureUrl = null, this._uniformBuffers = new Array, this._storageBuffers = new Array, this._highPrecisionShadersAllowed = !0, this.onContextLostObservable = new ks.e, this.OH = new ks.e, this._name = "", this.premultipliedAlpha = !0, this.adaptToDeviceRatio = !1, this._lastDevicePixelRatio = 1, this._doNotHandleContextLost = !1, this.cullBackFaces = null, this._renderPassNames = ["main"], this._onReleaseRenderPassObservable = null, this._fps = 60, this._deltaTime = 0, this._deterministicLockstep = !1, this._lockstepMaxSteps = 4, this._timeStep = 1 / 60, this.mY = new ks.e, this.onReleaseEffectsObservable = new ks.e, Es.e.Instances.push(this), this.startTime = zs.b.Now, this._stencilStateComposer.stencilGlobal = this._stencilState, Os.c.SetMatrixPrecision(!!Cs.useLargeWorldRendering || !!Cs.useHighPrecisionMatrix), (0, Hs.e)() && navigator.userAgent && (this._badOS = /iPad/i.test(navigator.userAgent) || /iPhone/i.test(navigator.userAgent), this._badDesktopOS = /^((?!chrome|android).)*safari/i.test(navigator.userAgent)), Cs.antialias = ss ?? Cs.antialias, Cs.deterministicLockstep = Cs.deterministicLockstep ?? !1, Cs.lockstepMaxSteps = Cs.lockstepMaxSteps ?? 4, Cs.timeStep = Cs.timeStep ?? 1 / 60, Cs.stencil = Cs.stencil ?? !0, this._audioContext = Cs.audioEngineOptions?.audioContext ?? null, this._audioDestination = Cs.audioEngineOptions?.audioDestination ?? null, this.premultipliedAlpha = Cs.premultipliedAlpha ?? !0, this._doNotHandleContextLost = !!Cs.doNotHandleContextLost, this._isStencilEnable = !!Cs.stencil, this.useExactSrgbConversions = Cs.useExactSrgbConversions ?? !1, this.canvasTabIndex = Cs.canvasTabIndex ?? this.canvasTabIndex;
+        const os = (0, Hs.h)() && window.devicePixelRatio || 1,
+          Ps = Cs.limitDeviceRatio || os;
+        ts = ts || Cs.adaptToDeviceRatio || !1, this.adaptToDeviceRatio = ts, this._hardwareScalingLevel = ts ? 1 / Math.min(Ps, os) : 1, this._lastDevicePixelRatio = os, this._creationOptions = Cs
       }
       resize() {
-        let ss, Ms, qs = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let ss, Cs, ts = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (this.adaptToDeviceRatio) {
-          const ss = (0, Os.j)() && window.devicePixelRatio || 1,
-            Ms = this._lastDevicePixelRatio / ss;
-          this._lastDevicePixelRatio = ss, this._hardwareScalingLevel *= Ms
+          const ss = (0, Hs.h)() && window.devicePixelRatio || 1,
+            Cs = this._lastDevicePixelRatio / ss;
+          this._lastDevicePixelRatio = ss, this._hardwareScalingLevel *= Cs
         }
-        if ((0, Os.j)() && (0, Os.d)())
+        if ((0, Hs.h)() && (0, Hs.d)())
           if (this._renderingCanvas) {
-            const qs = this._renderingCanvas.getBoundingClientRect?.();
-            ss = this._renderingCanvas.clientWidth || qs?.width || this._renderingCanvas.width * this._hardwareScalingLevel || 100, Ms = this._renderingCanvas.clientHeight || qs?.height || this._renderingCanvas.height * this._hardwareScalingLevel || 100
-          } else ss = window.innerWidth, Ms = window.innerHeight;
-        else ss = this._renderingCanvas ? this._renderingCanvas.width : 100, Ms = this._renderingCanvas ? this._renderingCanvas.height : 100;
-        this.setSize(ss / this._hardwareScalingLevel, Ms / this._hardwareScalingLevel, qs)
+            const ts = this._renderingCanvas.getBoundingClientRect?.();
+            ss = this._renderingCanvas.clientWidth || ts?.width || this._renderingCanvas.width * this._hardwareScalingLevel || 100, Cs = this._renderingCanvas.clientHeight || ts?.height || this._renderingCanvas.height * this._hardwareScalingLevel || 100
+          } else ss = window.innerWidth, Cs = window.innerHeight;
+        else ss = this._renderingCanvas ? this._renderingCanvas.width : 100, Cs = this._renderingCanvas ? this._renderingCanvas.height : 100;
+        this.setSize(ss / this._hardwareScalingLevel, Cs / this._hardwareScalingLevel, ts)
       }
-      setSize(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      setSize(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
         if (!this._renderingCanvas) return !1;
-        if (ss |= 0, Ms |= 0, !qs && this._renderingCanvas.width === ss && this._renderingCanvas.height === Ms) return !1;
-        if (this._renderingCanvas.width = ss, this._renderingCanvas.height = Ms, this.scenes) {
+        if (ss |= 0, Cs |= 0, !ts && this._renderingCanvas.width === ss && this._renderingCanvas.height === Cs) return !1;
+        if (this._renderingCanvas.width = ss, this._renderingCanvas.height = Cs, this.scenes) {
           for (let ss = 0; ss < this.scenes.length; ss++) {
-            const Ms = this.scenes[ss];
-            for (let ss = 0; ss < Ms.cameras.length; ss++) {
-              Ms.cameras[ss]._currentRenderId = 0
+            const Cs = this.scenes[ss];
+            for (let ss = 0; ss < Cs.cameras.length; ss++) {
+              Cs.cameras[ss]._currentRenderId = 0
             }
           }
           this.onResizeObservable.hasObservers() && this.onResizeObservable.notifyObservers(this)
         }
         return !0
       }
-      createRawTexture(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs, zs, Xs) {
-        throw (0, os.m)("engine.rawTexture")
+      createRawTexture(ss, Cs, ts, ks, os, Es, Ps, Os, zs, hs, ps, xs) {
+        throw (0, qs.j)("engine.rawTexture")
       }
-      createRawCubeTexture(ss, Ms, qs, Ps, as, Ys, bs, gs) {
-        throw (0, os.m)("engine.rawTexture")
+      createRawCubeTexture(ss, Cs, ts, ks, os, Es, Ps, Os) {
+        throw (0, qs.j)("engine.rawTexture")
       }
-      createRawTexture3D(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs, zs) {
-        throw (0, os.m)("engine.rawTexture")
+      createRawTexture3D(ss, Cs, ts, ks, os, Es, Ps, Os, zs, hs, ps) {
+        throw (0, qs.j)("engine.rawTexture")
       }
-      createRawTexture2DArray(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs, zs, Xs) {
-        throw (0, os.m)("engine.rawTexture")
+      createRawTexture2DArray(ss, Cs, ts, ks, os, Es, Ps, Os, zs, hs, ps, xs) {
+        throw (0, qs.j)("engine.rawTexture")
       }
       _sharedInit(ss) {
         this._renderingCanvas = ss
@@ -1066,8 +1066,8 @@ export const modules = {
       _setupMobileChecks() {
         navigator && navigator.userAgent && (this._checkForMobile = () => {
           const ss = navigator.userAgent;
-          this.hostInformation.isMobile = -1 !== ss.indexOf("Mobile") || -1 !== ss.indexOf("Mac") && (0, Os.d)() && "ontouchend" in document
-        }, this._checkForMobile(), (0, Os.j)() && window.addEventListener("resize", this._checkForMobile))
+          this.hostInformation.isMobile = -1 !== ss.indexOf("Mobile") || -1 !== ss.indexOf("Mac") && (0, Hs.d)() && "ontouchend" in document
+        }, this._checkForMobile(), (0, Hs.h)() && window.addEventListener("resize", this._checkForMobile))
       }
       createVideoElement(ss) {
         return document.createElement("video")
@@ -1091,97 +1091,97 @@ export const modules = {
       getTimeStep() {
         return 1e3 * this._timeStep
       }
-      _createImageBitmapFromSource(ss, Ms) {
+      _createImageBitmapFromSource(ss, Cs) {
         throw new Error("createImageBitmapFromSource is not implemented")
       }
-      createImageBitmap(ss, Ms) {
-        return createImageBitmap(ss, Ms)
+      createImageBitmap(ss, Cs) {
+        return createImageBitmap(ss, Cs)
       }
-      resizeImageBitmap(ss, Ms, qs) {
+      resizeImageBitmap(ss, Cs, ts) {
         throw new Error("resizeImageBitmap is not implemented")
       }
       getFontOffset(ss) {
         throw new Error("getFontOffset is not implemented")
       }
-      static _CreateCanvas(ss, Ms) {
-        if ("undefined" === typeof document) return new OffscreenCanvas(ss, Ms);
-        const qs = document.createElement("canvas");
-        return qs.width = ss, qs.height = Ms, qs
+      static _CreateCanvas(ss, Cs) {
+        if ("undefined" === typeof document) return new OffscreenCanvas(ss, Cs);
+        const ts = document.createElement("canvas");
+        return ts.width = ss, ts.height = Cs, ts
       }
-      createCanvas(ss, Ms) {
-        return ts._CreateCanvas(ss, Ms)
+      createCanvas(ss, Cs) {
+        return ws._CreateCanvas(ss, Cs)
       }
-      static _FileToolsLoadImage(ss, Ms, qs, Ps, as, Ys, bs) {
-        if (!is.c.loadImage) throw (0, os.m)("FileTools");
-        return is.c.loadImage(ss, Ms, qs, Ps, as, Ys, bs)
+      static _FileToolsLoadImage(ss, Cs, ts, ks, os, Es, Ps) {
+        if (!Ts.b.loadImage) throw (0, qs.j)("FileTools");
+        return Ts.b.loadImage(ss, Cs, ts, ks, os, Es, Ps)
       }
-      _loadFile(ss, Ms, qs, Ps, as, Ys) {
-        const bs = (0, is.i)(ss, Ms, qs, Ps, as, Ys);
-        return this._activeRequests.push(bs), bs.onCompleteObservable.add((() => {
-          const ss = this._activeRequests.indexOf(bs); - 1 !== ss && this._activeRequests.splice(ss, 1)
-        })), bs
+      _loadFile(ss, Cs, ts, ks, os, Es) {
+        const Ps = (0, Ts.i)(ss, Cs, ts, ks, os, Es);
+        return this._activeRequests.push(Ps), Ps.onCompleteObservable.add((() => {
+          const ss = this._activeRequests.indexOf(Ps); - 1 !== ss && this._activeRequests.splice(ss, 1)
+        })), Ps
       }
-      static _FileToolsLoadFile(ss, Ms, qs, Ps, as, Ys) {
-        if (is.c.loadFile) return is.c.loadFile(ss, Ms, qs, Ps, as, Ys);
-        throw (0, os.m)("FileTools")
+      static _FileToolsLoadFile(ss, Cs, ts, ks, os, Es) {
+        if (Ts.b.loadFile) return Ts.b.loadFile(ss, Cs, ts, ks, os, Es);
+        throw (0, qs.j)("FileTools")
       }
       dispose() {
         for (this.releaseEffects(), this._isDisposed = !0, this.stopRenderLoop(), this._emptyTexture && (this._releaseTexture(this._emptyTexture), this._emptyTexture = null), this._emptyCubeTexture && (this._releaseTexture(this._emptyCubeTexture), this._emptyCubeTexture = null), this._renderingCanvas = null, this.onBeforeTextureInitObservable && this.onBeforeTextureInitObservable.clear(); this.postProcesses.length;) this.postProcesses[0].dispose();
         for (; this.scenes.length;) this.scenes[0].dispose();
         for (; this._virtualScenes.length;) this._virtualScenes[0].dispose();
-        this.releaseComputeEffects?.(), as.e.ResetCache();
-        for (const Ms of this._activeRequests) Ms.abort();
-        this._boundRenderFunction = null, this.lN.notifyObservers(this), this.lN.clear(), this.onResizeObservable.clear(), this.onCanvasBlurObservable.clear(), this.onCanvasFocusObservable.clear(), this.onCanvasPointerOutObservable.clear(), this.onNewSceneAddedObservable.clear(), this.onEffectErrorObservable.clear(), (0, Os.j)() && window.removeEventListener("resize", this._checkForMobile);
-        const ss = Ys.d.Instances.indexOf(this);
-        ss >= 0 && Ys.d.Instances.splice(ss, 1), Ys.d.Instances.length || (Ys.d.OnEnginesDisposedObservable.notifyObservers(this), Ys.d.OnEnginesDisposedObservable.clear()), this.onBeginFrameObservable.clear(), this.onEndFrameObservable.clear(), this._onReleaseRenderPassObservable?.clear(), this._onReleaseRenderPassObservable = null
+        this.releaseComputeEffects?.(), os.d.ResetCache();
+        for (const Cs of this._activeRequests) Cs.abort();
+        this._boundRenderFunction = null, this.mY.notifyObservers(this), this.mY.clear(), this.onResizeObservable.clear(), this.onCanvasBlurObservable.clear(), this.onCanvasFocusObservable.clear(), this.onCanvasPointerOutObservable.clear(), this.onNewSceneAddedObservable.clear(), this.onEffectErrorObservable.clear(), (0, Hs.h)() && window.removeEventListener("resize", this._checkForMobile);
+        const ss = Es.e.Instances.indexOf(this);
+        ss >= 0 && Es.e.Instances.splice(ss, 1), Es.e.Instances.length || (Es.e.OnEnginesDisposedObservable.notifyObservers(this), Es.e.OnEnginesDisposedObservable.clear()), this.onBeginFrameObservable.clear(), this.onEndFrameObservable.clear(), this._onReleaseRenderPassObservable?.clear(), this._onReleaseRenderPassObservable = null
       }
       static DefaultLoadingScreenFactory(ss) {
-        throw (0, os.m)("LoadingScreen")
+        throw (0, qs.j)("LoadingScreen")
       }
-      static MarkAllMaterialsAsDirty(ss, Ms) {
-        for (let qs = 0; qs < Ys.d.Instances.length; qs++) {
-          const Ps = Ys.d.Instances[qs];
-          for (let qs = 0; qs < Ps.scenes.length; qs++) Ps.scenes[qs].markAllMaterialsAsDirty(ss, Ms)
+      static MarkAllMaterialsAsDirty(ss, Cs) {
+        for (let ts = 0; ts < Es.e.Instances.length; ts++) {
+          const ks = Es.e.Instances[ts];
+          for (let ts = 0; ts < ks.scenes.length; ts++) ks.scenes[ts].markAllMaterialsAsDirty(ss, Cs)
         }
       }
-      static GetCompatibleTextureLoader(ss, Ms) {
+      static GetCompatibleTextureLoader(ss, Cs) {
         return null
       }
     }
-    ts._RenderPassIdCounter = 0, ts._RescalePostProcessFactory = null, ts.CollisionsEpsilon = .001, ts.QueueNewFrame = Ds
+    ws._RenderPassIdCounter = 0, ws._RescalePostProcessFactory = null, ws.CollisionsEpsilon = .001, ws.QueueNewFrame = Ms
   },
-  43379: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ps
+  43442: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    class Ps {
+    class ks {
       static GetShadersRepository() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? Ps.ShadersRepository : Ps.ShadersRepositoryWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? ks.ShadersRepository : ks.ShadersRepositoryWGSL
       }
       static GetShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? Ps.ShadersStore : Ps.ShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? ks.ShadersStore : ks.ShadersStoreWGSL
       }
       static GetIncludesShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? Ps.IncludesShadersStore : Ps.IncludesShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? ks.IncludesShadersStore : ks.IncludesShadersStoreWGSL
       }
     }
-    Ps.ShadersRepository = "src/Shaders/", Ps.ShadersStore = {}, Ps.IncludesShadersStore = {}, Ps.ShadersRepositoryWGSL = "src/ShadersWGSL/", Ps.ShadersStoreWGSL = {}, Ps.IncludesShadersStoreWGSL = {}
+    ks.ShadersRepository = "src/Shaders/", ks.ShadersStore = {}, ks.IncludesShadersStore = {}, ks.ShadersRepositoryWGSL = "src/ShadersWGSL/", ks.ShadersStoreWGSL = {}, ks.IncludesShadersStoreWGSL = {}
   },
-  43402: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => ds,
-      f: () => Gs,
-      h: () => Bs,
-      k: () => os,
-      n: () => Os,
-      q: () => ts,
-      r: () => Xs,
-      u: () => Fs,
-      w: () => zs,
-      z: () => vs,
-      C: () => gs
+  43460: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ds,
+      d: () => Xs,
+      e: () => fs,
+      f: () => qs,
+      i: () => Hs,
+      l: () => ws,
+      p: () => xs,
+      t: () => hs,
+      x: () => ps,
+      z: () => zs,
+      A: () => Os
     });
-    class Ps {
+    class ks {
       constructor() {
         this._valueCache = {}, this._matrixValueCache = {}, this.vertexCompilationError = null, this.fragmentCompilationError = null, this.programLinkError = null, this.programValidationError = null, this._isDisposed = !1
       }
@@ -1197,165 +1197,165 @@ export const modules = {
       setEngine(ss) {
         this.engine = ss
       }
-      _fillEffectInformation(ss, Ms, qs, Ps, as, Ys, bs, gs) {
-        const vs = this.engine;
-        if (vs.supportsUniformBuffers)
-          for (const zs in Ms) ss.bindUniformBlock(zs, Ms[zs]);
-        let Fs;
-        for (this.engine.getUniforms(this, qs).forEach(((ss, Ms) => {
-            Ps[qs[Ms]] = ss
-          })), this._uniforms = Ps, Fs = 0; Fs < as.length; Fs++) {
-          null == ss.getUniform(as[Fs]) && (as.splice(Fs, 1), Fs--)
+      _fillEffectInformation(ss, Cs, ts, ks, os, Es, Ps, Os) {
+        const zs = this.engine;
+        if (zs.supportsUniformBuffers)
+          for (const ps in Cs) ss.bindUniformBlock(ps, Cs[ps]);
+        let hs;
+        for (this.engine.getUniforms(this, ts).forEach(((ss, Cs) => {
+            ks[ts[Cs]] = ss
+          })), this._uniforms = ks, hs = 0; hs < os.length; hs++) {
+          null == ss.getUniform(os[hs]) && (os.splice(hs, 1), hs--)
         }
-        as.forEach(((ss, Ms) => {
-          Ys[ss] = Ms
+        os.forEach(((ss, Cs) => {
+          Es[ss] = Cs
         }));
-        for (const zs of vs.getAttributes(this, bs)) gs.push(zs)
+        for (const ps of zs.getAttributes(this, Ps)) Os.push(ps)
       }
       dispose() {
         this._uniforms = {}, this._isDisposed = !0
       }
-      _cacheMatrix(ss, Ms) {
-        const qs = this._valueCache[ss],
-          Ps = Ms.updateFlag;
-        if (void 0 !== qs && qs === Ps) return !1;
-        const as = Ms.mbs();
-        let Ys = this._matrixValueCache[ss];
-        if (void 0 !== qs && null !== qs && void 0 !== Ys) {
-          let Ms = !0;
+      _cacheMatrix(ss, Cs) {
+        const ts = this._valueCache[ss],
+          ks = Cs.updateFlag;
+        if (void 0 !== ts && ts === ks) return !1;
+        const os = Cs.xOs();
+        let Es = this._matrixValueCache[ss];
+        if (void 0 !== ts && null !== ts && void 0 !== Es) {
+          let Cs = !0;
           for (let ss = 15; ss >= 0; ss--)
-            if (Ys[ss] !== as[ss]) {
-              Ms = !1;
+            if (Es[ss] !== os[ss]) {
+              Cs = !1;
               break
-            } if (Ms) return this._valueCache[ss] = Ps, !1
+            } if (Cs) return this._valueCache[ss] = ks, !1
         }
-        return void 0 === Ys && (Ys = this._matrixValueCache[ss] = new Float32Array(16)), Ys.set(as), this._valueCache[ss] = Ps, !0
+        return void 0 === Es && (Es = this._matrixValueCache[ss] = new Float32Array(16)), Es.set(os), this._valueCache[ss] = ks, !0
       }
-      _cacheFloat2(ss, Ms, qs) {
-        let Ps = this._valueCache[ss];
-        if (!Ps || 2 !== Ps.length) return Ps = [Ms, qs], this._valueCache[ss] = Ps, !0;
-        let as = !1;
-        return Ps[0] !== Ms && (Ps[0] = Ms, as = !0), Ps[1] !== qs && (Ps[1] = qs, as = !0), as
+      _cacheFloat2(ss, Cs, ts) {
+        let ks = this._valueCache[ss];
+        if (!ks || 2 !== ks.length) return ks = [Cs, ts], this._valueCache[ss] = ks, !0;
+        let os = !1;
+        return ks[0] !== Cs && (ks[0] = Cs, os = !0), ks[1] !== ts && (ks[1] = ts, os = !0), os
       }
-      _cacheFloat3(ss, Ms, qs, Ps) {
-        let as = this._valueCache[ss];
-        if (!as || 3 !== as.length) return as = [Ms, qs, Ps], this._valueCache[ss] = as, !0;
-        let Ys = !1;
-        return as[0] !== Ms && (as[0] = Ms, Ys = !0), as[1] !== qs && (as[1] = qs, Ys = !0), as[2] !== Ps && (as[2] = Ps, Ys = !0), Ys
+      _cacheFloat3(ss, Cs, ts, ks) {
+        let os = this._valueCache[ss];
+        if (!os || 3 !== os.length) return os = [Cs, ts, ks], this._valueCache[ss] = os, !0;
+        let Es = !1;
+        return os[0] !== Cs && (os[0] = Cs, Es = !0), os[1] !== ts && (os[1] = ts, Es = !0), os[2] !== ks && (os[2] = ks, Es = !0), Es
       }
-      _cacheFloat4(ss, Ms, qs, Ps, as) {
-        let Ys = this._valueCache[ss];
-        if (!Ys || 4 !== Ys.length) return Ys = [Ms, qs, Ps, as], this._valueCache[ss] = Ys, !0;
-        let bs = !1;
-        return Ys[0] !== Ms && (Ys[0] = Ms, bs = !0), Ys[1] !== qs && (Ys[1] = qs, bs = !0), Ys[2] !== Ps && (Ys[2] = Ps, bs = !0), Ys[3] !== as && (Ys[3] = as, bs = !0), bs
+      _cacheFloat4(ss, Cs, ts, ks, os) {
+        let Es = this._valueCache[ss];
+        if (!Es || 4 !== Es.length) return Es = [Cs, ts, ks, os], this._valueCache[ss] = Es, !0;
+        let Ps = !1;
+        return Es[0] !== Cs && (Es[0] = Cs, Ps = !0), Es[1] !== ts && (Es[1] = ts, Ps = !0), Es[2] !== ks && (Es[2] = ks, Ps = !0), Es[3] !== os && (Es[3] = os, Ps = !0), Ps
       }
-      setInt(ss, Ms) {
-        const qs = this._valueCache[ss];
-        void 0 !== qs && qs === Ms || this.engine.setInt(this._uniforms[ss], Ms) && (this._valueCache[ss] = Ms)
+      setInt(ss, Cs) {
+        const ts = this._valueCache[ss];
+        void 0 !== ts && ts === Cs || this.engine.setInt(this._uniforms[ss], Cs) && (this._valueCache[ss] = Cs)
       }
-      setInt2(ss, Ms, qs) {
-        this._cacheFloat2(ss, Ms, qs) && (this.engine.setInt2(this._uniforms[ss], Ms, qs) || (this._valueCache[ss] = null))
+      setInt2(ss, Cs, ts) {
+        this._cacheFloat2(ss, Cs, ts) && (this.engine.setInt2(this._uniforms[ss], Cs, ts) || (this._valueCache[ss] = null))
       }
-      setInt3(ss, Ms, qs, Ps) {
-        this._cacheFloat3(ss, Ms, qs, Ps) && (this.engine.setInt3(this._uniforms[ss], Ms, qs, Ps) || (this._valueCache[ss] = null))
+      setInt3(ss, Cs, ts, ks) {
+        this._cacheFloat3(ss, Cs, ts, ks) && (this.engine.setInt3(this._uniforms[ss], Cs, ts, ks) || (this._valueCache[ss] = null))
       }
-      setInt4(ss, Ms, qs, Ps, as) {
-        this._cacheFloat4(ss, Ms, qs, Ps, as) && (this.engine.setInt4(this._uniforms[ss], Ms, qs, Ps, as) || (this._valueCache[ss] = null))
+      setInt4(ss, Cs, ts, ks, os) {
+        this._cacheFloat4(ss, Cs, ts, ks, os) && (this.engine.setInt4(this._uniforms[ss], Cs, ts, ks, os) || (this._valueCache[ss] = null))
       }
-      setIntArray(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setIntArray(this._uniforms[ss], Ms)
+      setIntArray(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setIntArray(this._uniforms[ss], Cs)
       }
-      setIntArray2(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setIntArray2(this._uniforms[ss], Ms)
+      setIntArray2(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setIntArray2(this._uniforms[ss], Cs)
       }
-      setIntArray3(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setIntArray3(this._uniforms[ss], Ms)
+      setIntArray3(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setIntArray3(this._uniforms[ss], Cs)
       }
-      setIntArray4(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setIntArray4(this._uniforms[ss], Ms)
+      setIntArray4(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setIntArray4(this._uniforms[ss], Cs)
       }
-      setUInt(ss, Ms) {
-        const qs = this._valueCache[ss];
-        void 0 !== qs && qs === Ms || this.engine.setUInt(this._uniforms[ss], Ms) && (this._valueCache[ss] = Ms)
+      setUInt(ss, Cs) {
+        const ts = this._valueCache[ss];
+        void 0 !== ts && ts === Cs || this.engine.setUInt(this._uniforms[ss], Cs) && (this._valueCache[ss] = Cs)
       }
-      setUInt2(ss, Ms, qs) {
-        this._cacheFloat2(ss, Ms, qs) && (this.engine.setUInt2(this._uniforms[ss], Ms, qs) || (this._valueCache[ss] = null))
+      setUInt2(ss, Cs, ts) {
+        this._cacheFloat2(ss, Cs, ts) && (this.engine.setUInt2(this._uniforms[ss], Cs, ts) || (this._valueCache[ss] = null))
       }
-      setUInt3(ss, Ms, qs, Ps) {
-        this._cacheFloat3(ss, Ms, qs, Ps) && (this.engine.setUInt3(this._uniforms[ss], Ms, qs, Ps) || (this._valueCache[ss] = null))
+      setUInt3(ss, Cs, ts, ks) {
+        this._cacheFloat3(ss, Cs, ts, ks) && (this.engine.setUInt3(this._uniforms[ss], Cs, ts, ks) || (this._valueCache[ss] = null))
       }
-      setUInt4(ss, Ms, qs, Ps, as) {
-        this._cacheFloat4(ss, Ms, qs, Ps, as) && (this.engine.setUInt4(this._uniforms[ss], Ms, qs, Ps, as) || (this._valueCache[ss] = null))
+      setUInt4(ss, Cs, ts, ks, os) {
+        this._cacheFloat4(ss, Cs, ts, ks, os) && (this.engine.setUInt4(this._uniforms[ss], Cs, ts, ks, os) || (this._valueCache[ss] = null))
       }
-      setUIntArray(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setUIntArray(this._uniforms[ss], Ms)
+      setUIntArray(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setUIntArray(this._uniforms[ss], Cs)
       }
-      setUIntArray2(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setUIntArray2(this._uniforms[ss], Ms)
+      setUIntArray2(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setUIntArray2(this._uniforms[ss], Cs)
       }
-      setUIntArray3(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setUIntArray3(this._uniforms[ss], Ms)
+      setUIntArray3(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setUIntArray3(this._uniforms[ss], Cs)
       }
-      setUIntArray4(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setUIntArray4(this._uniforms[ss], Ms)
+      setUIntArray4(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setUIntArray4(this._uniforms[ss], Cs)
       }
-      setArray(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setArray(this._uniforms[ss], Ms)
+      setArray(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setArray(this._uniforms[ss], Cs)
       }
-      setArray2(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setArray2(this._uniforms[ss], Ms)
+      setArray2(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setArray2(this._uniforms[ss], Cs)
       }
-      setArray3(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setArray3(this._uniforms[ss], Ms)
+      setArray3(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setArray3(this._uniforms[ss], Cs)
       }
-      setArray4(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setArray4(this._uniforms[ss], Ms)
+      setArray4(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setArray4(this._uniforms[ss], Cs)
       }
-      setMatrices(ss, Ms) {
-        Ms && (this._valueCache[ss] = null, this.engine.setMatrices(this._uniforms[ss], Ms))
+      setMatrices(ss, Cs) {
+        Cs && (this._valueCache[ss] = null, this.engine.setMatrices(this._uniforms[ss], Cs))
       }
-      setMatrix(ss, Ms) {
-        this._cacheMatrix(ss, Ms) && (this.engine.setMatrices(this._uniforms[ss], Ms.mbs()) || (this._valueCache[ss] = null))
+      setMatrix(ss, Cs) {
+        this._cacheMatrix(ss, Cs) && (this.engine.setMatrices(this._uniforms[ss], Cs.xOs()) || (this._valueCache[ss] = null))
       }
-      setMatrix3x3(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setMatrix3x3(this._uniforms[ss], Ms)
+      setMatrix3x3(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setMatrix3x3(this._uniforms[ss], Cs)
       }
-      setMatrix2x2(ss, Ms) {
-        this._valueCache[ss] = null, this.engine.setMatrix2x2(this._uniforms[ss], Ms)
+      setMatrix2x2(ss, Cs) {
+        this._valueCache[ss] = null, this.engine.setMatrix2x2(this._uniforms[ss], Cs)
       }
-      setFloat(ss, Ms) {
-        const qs = this._valueCache[ss];
-        void 0 !== qs && qs === Ms || this.engine.setFloat(this._uniforms[ss], Ms) && (this._valueCache[ss] = Ms)
+      setFloat(ss, Cs) {
+        const ts = this._valueCache[ss];
+        void 0 !== ts && ts === Cs || this.engine.setFloat(this._uniforms[ss], Cs) && (this._valueCache[ss] = Cs)
       }
-      setVector2(ss, Ms) {
-        this._cacheFloat2(ss, Ms.x, Ms.y) && (this.engine.setFloat2(this._uniforms[ss], Ms.x, Ms.y) || (this._valueCache[ss] = null))
+      setVector2(ss, Cs) {
+        this._cacheFloat2(ss, Cs.x, Cs.y) && (this.engine.setFloat2(this._uniforms[ss], Cs.x, Cs.y) || (this._valueCache[ss] = null))
       }
-      setFloat2(ss, Ms, qs) {
-        this._cacheFloat2(ss, Ms, qs) && (this.engine.setFloat2(this._uniforms[ss], Ms, qs) || (this._valueCache[ss] = null))
+      setFloat2(ss, Cs, ts) {
+        this._cacheFloat2(ss, Cs, ts) && (this.engine.setFloat2(this._uniforms[ss], Cs, ts) || (this._valueCache[ss] = null))
       }
-      setVector3(ss, Ms) {
-        this._cacheFloat3(ss, Ms.x, Ms.y, Ms.z) && (this.engine.setFloat3(this._uniforms[ss], Ms.x, Ms.y, Ms.z) || (this._valueCache[ss] = null))
+      setVector3(ss, Cs) {
+        this._cacheFloat3(ss, Cs.x, Cs.y, Cs.z) && (this.engine.setFloat3(this._uniforms[ss], Cs.x, Cs.y, Cs.z) || (this._valueCache[ss] = null))
       }
-      setFloat3(ss, Ms, qs, Ps) {
-        this._cacheFloat3(ss, Ms, qs, Ps) && (this.engine.setFloat3(this._uniforms[ss], Ms, qs, Ps) || (this._valueCache[ss] = null))
+      setFloat3(ss, Cs, ts, ks) {
+        this._cacheFloat3(ss, Cs, ts, ks) && (this.engine.setFloat3(this._uniforms[ss], Cs, ts, ks) || (this._valueCache[ss] = null))
       }
-      setVector4(ss, Ms) {
-        this._cacheFloat4(ss, Ms.x, Ms.y, Ms.z, Ms.w) && (this.engine.setFloat4(this._uniforms[ss], Ms.x, Ms.y, Ms.z, Ms.w) || (this._valueCache[ss] = null))
+      setVector4(ss, Cs) {
+        this._cacheFloat4(ss, Cs.x, Cs.y, Cs.z, Cs.w) && (this.engine.setFloat4(this._uniforms[ss], Cs.x, Cs.y, Cs.z, Cs.w) || (this._valueCache[ss] = null))
       }
-      setQuaternion(ss, Ms) {
-        this._cacheFloat4(ss, Ms.x, Ms.y, Ms.z, Ms.w) && (this.engine.setFloat4(this._uniforms[ss], Ms.x, Ms.y, Ms.z, Ms.w) || (this._valueCache[ss] = null))
+      setQuaternion(ss, Cs) {
+        this._cacheFloat4(ss, Cs.x, Cs.y, Cs.z, Cs.w) && (this.engine.setFloat4(this._uniforms[ss], Cs.x, Cs.y, Cs.z, Cs.w) || (this._valueCache[ss] = null))
       }
-      setFloat4(ss, Ms, qs, Ps, as) {
-        this._cacheFloat4(ss, Ms, qs, Ps, as) && (this.engine.setFloat4(this._uniforms[ss], Ms, qs, Ps, as) || (this._valueCache[ss] = null))
+      setFloat4(ss, Cs, ts, ks, os) {
+        this._cacheFloat4(ss, Cs, ts, ks, os) && (this.engine.setFloat4(this._uniforms[ss], Cs, ts, ks, os) || (this._valueCache[ss] = null))
       }
-      setColor3(ss, Ms) {
-        this._cacheFloat3(ss, Ms.r, Ms.g, Ms.b) && (this.engine.setFloat3(this._uniforms[ss], Ms.r, Ms.g, Ms.b) || (this._valueCache[ss] = null))
+      setColor3(ss, Cs) {
+        this._cacheFloat3(ss, Cs.r, Cs.g, Cs.b) && (this.engine.setFloat3(this._uniforms[ss], Cs.r, Cs.g, Cs.b) || (this._valueCache[ss] = null))
       }
-      setColor4(ss, Ms, qs) {
-        this._cacheFloat4(ss, Ms.r, Ms.g, Ms.b, qs) && (this.engine.setFloat4(this._uniforms[ss], Ms.r, Ms.g, Ms.b, qs) || (this._valueCache[ss] = null))
+      setColor4(ss, Cs, ts) {
+        this._cacheFloat4(ss, Cs.r, Cs.g, Cs.b, ts) && (this.engine.setFloat4(this._uniforms[ss], Cs.r, Cs.g, Cs.b, ts) || (this._valueCache[ss] = null))
       }
-      setDirectColor4(ss, Ms) {
-        this._cacheFloat4(ss, Ms.r, Ms.g, Ms.b, Ms.a) && (this.engine.setFloat4(this._uniforms[ss], Ms.r, Ms.g, Ms.b, Ms.a) || (this._valueCache[ss] = null))
+      setDirectColor4(ss, Cs) {
+        this._cacheFloat4(ss, Cs.r, Cs.g, Cs.b, Cs.a) && (this.engine.setFloat4(this._uniforms[ss], Cs.r, Cs.g, Cs.b, Cs.a) || (this._valueCache[ss] = null))
       }
       _getVertexShaderCode() {
         return this.vertexShader ? this.engine._getShaderSource(this.vertexShader) : null
@@ -1364,191 +1364,191 @@ export const modules = {
         return this.fragmentShader ? this.engine._getShaderSource(this.fragmentShader) : null
       }
     }
-    var as = qs(43404);
-    const Ys = new WeakMap,
-      bs = {
+    var os = ts(43463);
+    const Es = new WeakMap,
+      Ps = {
         _webGLVersion: 2,
         cachedPipelines: {}
       };
 
-    function gs(ss) {
-      let Ms = Ys.get(ss);
-      if (!Ms) {
-        if (!ss) return bs;
-        Ms = {
+    function Os(ss) {
+      let Cs = Es.get(ss);
+      if (!Cs) {
+        if (!ss) return Ps;
+        Cs = {
           _webGLVersion: ss.TEXTURE_BINDING_3D ? 2 : 1,
           _context: ss,
           parallelShaderCompile: ss.getExtension("KHR_parallel_shader_compile") || void 0,
           cachedPipelines: {}
-        }, Ys.set(ss, Ms)
+        }, Es.set(ss, Cs)
       }
-      return Ms
+      return Cs
     }
 
-    function vs(ss) {
-      Ys.delete(ss)
+    function zs(ss) {
+      Es.delete(ss)
     }
 
-    function Fs(ss, Ms, qs, Ps, as, Ys) {
-      const bs = gs(Ps);
-      Ys || (Ys = bs._createShaderProgramInjection ?? ds);
-      return Ys(ss, Ds(Ms, "vertex", Ps, bs._contextWasLost), Ds(qs, "fragment", Ps, bs._contextWasLost), Ps, as, bs.validateShaderPrograms)
+    function hs(ss, Cs, ts, ks, os, Es) {
+      const Ps = Os(ks);
+      Es || (Es = Ps._createShaderProgramInjection ?? Ds);
+      return Es(ss, Ms(Cs, "vertex", ks, Ps._contextWasLost), Ms(ts, "fragment", ks, Ps._contextWasLost), ks, os, Ps.validateShaderPrograms)
     }
 
-    function zs(ss, Ms, qs, Ps, as) {
-      let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-        bs = arguments.length > 6 ? arguments[6] : void 0;
-      const vs = gs(as);
-      bs || (bs = vs._createShaderProgramInjection ?? ds);
-      const Fs = vs._webGLVersion > 1 ? "#version 300 es\n#define WEBGL2 \n" : "";
-      return bs(ss, is(Ms, "vertex", Ps, Fs, as, vs._contextWasLost), is(qs, "fragment", Ps, Fs, as, vs._contextWasLost), as, Ys, vs.validateShaderPrograms)
+    function ps(ss, Cs, ts, ks, os) {
+      let Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+        Ps = arguments.length > 6 ? arguments[6] : void 0;
+      const zs = Os(os);
+      Ps || (Ps = zs._createShaderProgramInjection ?? Ds);
+      const hs = zs._webGLVersion > 1 ? "#version 300 es\n#define WEBGL2 \n" : "";
+      return Ps(ss, Ts(Cs, "vertex", ks, hs, os, zs._contextWasLost), Ts(ts, "fragment", ks, hs, os, zs._contextWasLost), os, Es, zs.validateShaderPrograms)
     }
 
-    function Xs(ss, Ms) {
-      const qs = new Ps,
-        as = gs(ss);
-      return as.parallelShaderCompile && !as.disableParallelShaderCompile && (qs.isParallelCompiled = !0), qs.context = as._context, qs
+    function xs(ss, Cs) {
+      const ts = new ks,
+        os = Os(ss);
+      return os.parallelShaderCompile && !os.disableParallelShaderCompile && (ts.isParallelCompiled = !0), ts.context = os._context, ts
     }
 
-    function ds(ss, Ms, qs, Ps) {
-      let as = arguments.length > 5 ? arguments[5] : void 0;
-      const Ys = Ps.createProgram();
-      if (ss.program = Ys, !Ys) throw new Error("Unable to create program");
-      return Ps.attachShader(Ys, Ms), Ps.attachShader(Ys, qs), Ps.linkProgram(Ys), ss.context = Ps, ss.vertexShader = Ms, ss.fragmentShader = qs, ss.isParallelCompiled || Bs(ss, Ps, as), Ys
+    function Ds(ss, Cs, ts, ks) {
+      let os = arguments.length > 5 ? arguments[5] : void 0;
+      const Es = ks.createProgram();
+      if (ss.program = Es, !Es) throw new Error("Unable to create program");
+      return ks.attachShader(Es, Cs), ks.attachShader(Es, ts), ks.linkProgram(Es), ss.context = ks, ss.vertexShader = Cs, ss.fragmentShader = ts, ss.isParallelCompiled || fs(ss, ks, os), Es
     }
 
-    function os(ss, Ms, qs) {
-      const Ps = ss;
-      if (Ps._isDisposed) return !1;
-      const as = gs(Ms);
-      return !!(as && as.parallelShaderCompile && as.parallelShaderCompile.COMPLETION_STATUS_KHR && Ps.program && Ms.getProgramParameter(Ps.program, as.parallelShaderCompile.COMPLETION_STATUS_KHR)) && (Bs(Ps, Ms, qs), !0)
+    function qs(ss, Cs, ts) {
+      const ks = ss;
+      if (ks._isDisposed) return !1;
+      const os = Os(Cs);
+      return !!(os && os.parallelShaderCompile && os.parallelShaderCompile.COMPLETION_STATUS_KHR && ks.program && Cs.getProgramParameter(ks.program, os.parallelShaderCompile.COMPLETION_STATUS_KHR)) && (fs(ks, Cs, ts), !0)
     }
 
-    function Bs(ss, Ms, qs) {
-      const Ps = ss.context,
-        as = ss.vertexShader,
-        Ys = ss.fragmentShader,
-        bs = ss.program;
-      if (!Ps.getProgramParameter(bs, Ps.LINK_STATUS)) {
-        if (!Ms.getShaderParameter(as, Ms.COMPILE_STATUS)) {
-          const qs = Ms.getShaderInfoLog(as);
-          if (qs) throw ss.vertexCompilationError = qs, new Error("VERTEX SHADER " + qs)
+    function fs(ss, Cs, ts) {
+      const ks = ss.context,
+        os = ss.vertexShader,
+        Es = ss.fragmentShader,
+        Ps = ss.program;
+      if (!ks.getProgramParameter(Ps, ks.LINK_STATUS)) {
+        if (!Cs.getShaderParameter(os, Cs.COMPILE_STATUS)) {
+          const ts = Cs.getShaderInfoLog(os);
+          if (ts) throw ss.vertexCompilationError = ts, new Error("VERTEX SHADER " + ts)
         }
-        if (!Ms.getShaderParameter(Ys, Ms.COMPILE_STATUS)) {
-          const qs = Ms.getShaderInfoLog(Ys);
-          if (qs) throw ss.fragmentCompilationError = qs, new Error("FRAGMENT SHADER " + qs)
+        if (!Cs.getShaderParameter(Es, Cs.COMPILE_STATUS)) {
+          const ts = Cs.getShaderInfoLog(Es);
+          if (ts) throw ss.fragmentCompilationError = ts, new Error("FRAGMENT SHADER " + ts)
         }
-        const qs = Ps.getProgramInfoLog(bs);
-        if (qs) throw ss.programLinkError = qs, new Error(qs)
+        const ts = ks.getProgramInfoLog(Ps);
+        if (ts) throw ss.programLinkError = ts, new Error(ts)
       }
-      if (qs) {
-        Ps.validateProgram(bs);
-        if (!Ps.getProgramParameter(bs, Ps.VALIDATE_STATUS)) {
-          const Ms = Ps.getProgramInfoLog(bs);
-          if (Ms) throw ss.programValidationError = Ms, new Error(Ms)
+      if (ts) {
+        ks.validateProgram(Ps);
+        if (!ks.getProgramParameter(Ps, ks.VALIDATE_STATUS)) {
+          const Cs = ks.getProgramInfoLog(Ps);
+          if (Cs) throw ss.programValidationError = Cs, new Error(Cs)
         }
       }
-      Ps.deleteShader(as), Ps.deleteShader(Ys), ss.vertexShader = void 0, ss.fragmentShader = void 0, ss.onCompiled && (ss.onCompiled(), ss.onCompiled = void 0)
+      ks.deleteShader(os), ks.deleteShader(Es), ss.vertexShader = void 0, ss.fragmentShader = void 0, ss.onCompiled && (ss.onCompiled(), ss.onCompiled = void 0)
     }
 
-    function Os(ss, Ms, qs, Ps, as, Ys, bs, vs, Xs) {
-      let ds = arguments.length > 10 ? arguments[10] : void 0,
-        os = arguments.length > 11 ? arguments[11] : void 0,
-        Bs = arguments.length > 12 ? arguments[12] : void 0;
-      const Os = gs(ss.context);
-      os || (os = Os.createRawShaderProgramInjection ?? Fs), Bs || (Bs = Os.createShaderProgramInjection ?? zs);
-      const is = ss;
-      is.program = Ps ? os(is, Ms, qs, is.context, Xs) : Bs(is, Ms, qs, vs, is.context, Xs), is.program.__SPECTOR_rebuildProgram = bs, ds()
+    function Hs(ss, Cs, ts, ks, os, Es, Ps, zs, xs) {
+      let Ds = arguments.length > 10 ? arguments[10] : void 0,
+        qs = arguments.length > 11 ? arguments[11] : void 0,
+        fs = arguments.length > 12 ? arguments[12] : void 0;
+      const Hs = Os(ss.context);
+      qs || (qs = Hs.createRawShaderProgramInjection ?? hs), fs || (fs = Hs.createShaderProgramInjection ?? ps);
+      const Ts = ss;
+      Ts.program = ks ? qs(Ts, Cs, ts, Ts.context, xs) : fs(Ts, Cs, ts, zs, Ts.context, xs), Ts.program.__SPECTOR_rebuildProgram = Ps, Ds()
     }
 
-    function is(ss, Ms, qs, Ps, Ys, bs) {
-      return Ds((0, as.e)(ss, qs, Ps), Ms, Ys, bs)
+    function Ts(ss, Cs, ts, ks, Es, Ps) {
+      return Ms((0, os.e)(ss, ts, ks), Cs, Es, Ps)
     }
 
-    function Ds(ss, Ms, qs, Ps) {
-      const as = qs.createShader("vertex" === Ms ? qs.VERTEX_SHADER : qs.FRAGMENT_SHADER);
-      if (!as) {
-        let ss, as = qs.NO_ERROR;
+    function Ms(ss, Cs, ts, ks) {
+      const os = ts.createShader("vertex" === Cs ? ts.VERTEX_SHADER : ts.FRAGMENT_SHADER);
+      if (!os) {
+        let ss, os = ts.NO_ERROR;
         for (;
-          (ss = qs.getError()) !== qs.NO_ERROR;) as = ss;
-        throw new Error(`Something went wrong while creating a gl ${Ms} shader object. gl error=${as}, gl isContextLost=${qs.isContextLost()}, _contextWasLost=${Ps}`)
+          (ss = ts.getError()) !== ts.NO_ERROR;) os = ss;
+        throw new Error(`Something went wrong while creating a gl ${Cs} shader object. gl error=${os}, gl isContextLost=${ts.isContextLost()}, _contextWasLost=${ks}`)
       }
-      return qs.shaderSource(as, ss), qs.compileShader(as), as
+      return ts.shaderSource(os, ss), ts.compileShader(os), os
     }
 
-    function ts(ss, Ms) {
-      Ms.useProgram(ss)
+    function ws(ss, Cs) {
+      Cs.useProgram(ss)
     }
 
-    function Gs(ss, Ms) {
-      const qs = ss;
-      if (!qs.isParallelCompiled) return void Ms(ss);
-      const Ps = qs.onCompiled;
-      qs.onCompiled = () => {
-        Ps?.(), Ms(ss)
+    function Xs(ss, Cs) {
+      const ts = ss;
+      if (!ts.isParallelCompiled) return void Cs(ss);
+      const ks = ts.onCompiled;
+      ts.onCompiled = () => {
+        ks?.(), Cs(ss)
       }
     }
   },
-  43364: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      ThinEngine: () => Us
+  43433: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      ThinEngine: () => Ss
     });
-    var Ps = qs(43372),
-      as = qs(43402),
-      Ys = qs(43425),
-      bs = qs(43440),
-      gs = qs(41789),
-      vs = qs(43395);
-    class Fs {
+    var ks = ts(43435),
+      os = ts(43460),
+      Es = ts(43484),
+      Ps = ts(43505),
+      Os = ts(41872),
+      zs = ts(43456);
+    class hs {
       constructor() {
         this.shaderLanguage = 0
       }
-      postProcessor(ss, Ms, qs, Ps, as) {
-        if (as.drawBuffersExtensionDisabled) {
-          const Ms = /#extension.+GL_EXT_draw_buffers.+(enable|require)/g;
-          ss = ss.replace(Ms, "")
+      postProcessor(ss, Cs, ts, ks, os) {
+        if (os.drawBuffersExtensionDisabled) {
+          const Cs = /#extension.+GL_EXT_draw_buffers.+(enable|require)/g;
+          ss = ss.replace(Cs, "")
         }
         return ss
       }
     }
-    const zs = /(flat\s)?\s*varying\s*.*/;
-    class Xs {
+    const ps = /(flat\s)?\s*varying\s*.*/;
+    class xs {
       constructor() {
         this.shaderLanguage = 0
       }
       attributeProcessor(ss) {
         return ss.replace("attribute", "in")
       }
-      varyingCheck(ss, Ms) {
-        return zs.test(ss)
+      varyingCheck(ss, Cs) {
+        return ps.test(ss)
       }
-      varyingProcessor(ss, Ms) {
-        return ss.replace("varying", Ms ? "in" : "out")
+      varyingProcessor(ss, Cs) {
+        return ss.replace("varying", Cs ? "in" : "out")
       }
-      postProcessor(ss, Ms, qs) {
-        const Ps = -1 !== ss.search(/#extension.+GL_EXT_draw_buffers.+require/);
-        if (ss = (ss = ss.replace(/#extension.+(GL_OVR_multiview2|GL_OES_standard_derivatives|GL_EXT_shader_texture_lod|GL_EXT_frag_depth|GL_EXT_draw_buffers).+(enable|require)/g, "")).replace(/texture2D\s*\(/g, "texture("), qs) {
-          const qs = -1 !== ss.search(/layout *\(location *= *0\) *out/g),
-            as = -1 !== Ms.indexOf("#define DUAL_SOURCE_BLENDING"),
-            Ys = as ? "layout(location = 0, index = 0) out vec4 glFragColor;\nlayout(location = 0, index = 1) out vec4 glFragColor2;\n" : "layout(location = 0) out vec4 glFragColor;\n";
-          as && (ss = "#extension GL_EXT_blend_func_extended : require\n" + ss), ss = (ss = (ss = (ss = (ss = (ss = (ss = ss.replace(/texture2DLodEXT\s*\(/g, "textureLod(")).replace(/textureCubeLodEXT\s*\(/g, "textureLod(")).replace(/textureCube\s*\(/g, "texture(")).replace(/gl_FragDepthEXT/g, "gl_FragDepth")).replace(/gl_FragColor/g, "glFragColor")).replace(/gl_FragData/g, "glFragData")).replace(/void\s+?main\s*\(/g, (Ps || qs ? "" : Ys) + "void main(")
+      postProcessor(ss, Cs, ts) {
+        const ks = -1 !== ss.search(/#extension.+GL_EXT_draw_buffers.+require/);
+        if (ss = (ss = ss.replace(/#extension.+(GL_OVR_multiview2|GL_OES_standard_derivatives|GL_EXT_shader_texture_lod|GL_EXT_frag_depth|GL_EXT_draw_buffers).+(enable|require)/g, "")).replace(/texture2D\s*\(/g, "texture("), ts) {
+          const ts = -1 !== ss.search(/layout *\(location *= *0\) *out/g),
+            os = -1 !== Cs.indexOf("#define DUAL_SOURCE_BLENDING"),
+            Es = os ? "layout(location = 0, index = 0) out vec4 glFragColor;\nlayout(location = 0, index = 1) out vec4 glFragColor2;\n" : "layout(location = 0) out vec4 glFragColor;\n";
+          os && (ss = "#extension GL_EXT_blend_func_extended : require\n" + ss), ss = (ss = (ss = (ss = (ss = (ss = (ss = ss.replace(/texture2DLodEXT\s*\(/g, "textureLod(")).replace(/textureCubeLodEXT\s*\(/g, "textureLod(")).replace(/textureCube\s*\(/g, "texture(")).replace(/gl_FragDepthEXT/g, "gl_FragDepth")).replace(/gl_FragColor/g, "glFragColor")).replace(/gl_FragData/g, "glFragData")).replace(/void\s+?main\s*\(/g, (ks || ts ? "" : Es) + "void main(")
         } else {
-          Ms.indexOf("#define VERTEXOUTPUT_INVARIANT") >= 0 && (ss = "invariant gl_Position;\n" + ss);
-          if (-1 !== Ms.indexOf("#define MULTIVIEW")) return "#extension GL_OVR_multiview2 : require\nlayout (num_views = 2) in;\n" + ss
+          Cs.indexOf("#define VERTEXOUTPUT_INVARIANT") >= 0 && (ss = "invariant gl_Position;\n" + ss);
+          if (-1 !== Cs.indexOf("#define MULTIVIEW")) return "#extension GL_OVR_multiview2 : require\nlayout (num_views = 2) in;\n" + ss
         }
         return ss
       }
     }
-    var ds = qs(43443),
-      os = qs(43453),
-      Bs = qs(43461),
-      Os = qs(43358),
-      is = qs(43404),
-      Ds = qs(43386),
-      ts = qs(43466),
-      Gs = qs(43436);
-    class Zs {}
-    class Us extends Ys.d {
+    var Ds = ts(43511),
+      qs = ts(43524),
+      fs = ts(43529),
+      Hs = ts(43417),
+      Ts = ts(43463),
+      Ms = ts(43447),
+      ws = ts(43531),
+      Xs = ts(43497);
+    class As {}
+    class Ss extends Es.d {
       get name() {
         return this._name
       }
@@ -1559,13 +1559,13 @@ export const modules = {
         return this._webGLVersion
       }
       static get ShadersRepository() {
-        return Ps.e.ShadersRepository
+        return ks.d.ShadersRepository
       }
       static set ShadersRepository(ss) {
-        Ps.e.ShadersRepository = ss
+        ks.d.ShadersRepository = ss
       }
       get supportsUniformBuffers() {
-        return this.tO > 1 && !this.disableUniformBuffers
+        return this.LH > 1 && !this.disableUniformBuffers
       }
       get needPOTTextures() {
         return this._webGLVersion < 2 || this.forcePOTTextures
@@ -1576,26 +1576,26 @@ export const modules = {
       snapshotRenderingReset() {
         this.snapshotRendering = !1
       }
-      constructor(ss, Ms, qs, Ps) {
-        if (qs = qs || {}, super(Ms ?? qs.antialias, qs, Ps), this._name = "WebGL", this.forcePOTTextures = !1, this.validateShaderPrograms = !1, this.disableUniformBuffers = !1, this._webGLVersion = 1, this._integerMRTAttachmentsMask = 0, this._vertexAttribArraysEnabled = [], this._uintIndicesCurrentlySet = !1, this._currentBoundBuffer = new Array, this._currentFramebuffer = null, this._dummyFramebuffer = null, this._currentBufferPointers = new Array, this._currentInstanceLocations = new Array, this._currentInstanceBuffers = new Array, this._vaoRecordInProgress = !1, this._mustWipeVertexAttributes = !1, this._nextFreeTextureSlots = new Array, this._maxSimultaneousTextures = 0, this._maxMSAASamplesOverride = null, this._unpackFlipYCached = null, this.enableUnpackFlipYCached = !0, this._boundUniforms = {}, !ss) return;
-        let Ys;
+      constructor(ss, Cs, ts, ks) {
+        if (ts = ts || {}, super(Cs ?? ts.antialias, ts, ks), this._name = "WebGL", this.forcePOTTextures = !1, this.validateShaderPrograms = !1, this.disableUniformBuffers = !1, this._webGLVersion = 1, this._integerMRTAttachmentsMask = 0, this._vertexAttribArraysEnabled = [], this._uintIndicesCurrentlySet = !1, this._currentBoundBuffer = new Array, this._currentFramebuffer = null, this._dummyFramebuffer = null, this._currentBufferPointers = new Array, this._currentInstanceLocations = new Array, this._currentInstanceBuffers = new Array, this._vaoRecordInProgress = !1, this._mustWipeVertexAttributes = !1, this._nextFreeTextureSlots = new Array, this._maxSimultaneousTextures = 0, this._maxMSAASamplesOverride = null, this._unpackFlipYCached = null, this.enableUnpackFlipYCached = !0, this._boundUniforms = {}, !ss) return;
+        let Es;
         if (ss.getContext) {
-          if (Ys = ss, void 0 === qs.preserveDrawingBuffer && (qs.preserveDrawingBuffer = !1), void 0 === qs.xrCompatible && (qs.xrCompatible = !1), navigator && navigator.userAgent) {
+          if (Es = ss, void 0 === ts.preserveDrawingBuffer && (ts.preserveDrawingBuffer = !1), void 0 === ts.xrCompatible && (ts.xrCompatible = !1), navigator && navigator.userAgent) {
             this._setupMobileChecks();
             const ss = navigator.userAgent;
-            for (const Ms of Us.ExceptionList) {
-              const Ps = Ms.key,
-                as = Ms.targets;
-              if (new RegExp(Ps).test(ss)) {
-                if (Ms.capture && Ms.captureConstraint) {
-                  const qs = Ms.capture,
-                    Ps = Ms.captureConstraint,
-                    as = new RegExp(qs).exec(ss);
-                  if (as && as.length > 0) {
-                    if (parseInt(as[as.length - 1]) >= Ps) continue
+            for (const Cs of Ss.ExceptionList) {
+              const ks = Cs.key,
+                os = Cs.targets;
+              if (new RegExp(ks).test(ss)) {
+                if (Cs.capture && Cs.captureConstraint) {
+                  const ts = Cs.capture,
+                    ks = Cs.captureConstraint,
+                    os = new RegExp(ts).exec(ss);
+                  if (os && os.length > 0) {
+                    if (parseInt(os[os.length - 1]) >= ks) continue
                   }
                 }
-                for (const ss of as) switch (ss) {
+                for (const ss of os) switch (ss) {
                   case "uniformBuffer":
                     this.disableUniformBuffers = !0;
                     break;
@@ -1603,7 +1603,7 @@ export const modules = {
                     this.disableVertexArrayObjects = !0;
                     break;
                   case "antialias":
-                    qs.antialias = !1;
+                    ts.antialias = !1;
                     break;
                   case "maxMSAASamples":
                     this._maxMSAASamplesOverride = 1
@@ -1612,37 +1612,37 @@ export const modules = {
             }
           }
           if (this._doNotHandleContextLost ? this._onContextLost = () => {
-              (0, as.z)(this._gl)
+              (0, os.z)(this._gl)
             } : (this._onContextLost = ss => {
-              ss.preventDefault(), this._contextWasLost = !0, (0, as.z)(this._gl), gs.e.Warn("WebGL context lost."), this.onContextLostObservable.notifyObservers(this)
+              ss.preventDefault(), this._contextWasLost = !0, (0, os.z)(this._gl), Os.e.Warn("WebGL context lost."), this.onContextLostObservable.notifyObservers(this)
             }, this._onContextRestored = () => {
               this._restoreEngineAfterContextLost((() => this._initGLContext()))
-            }, Ys.addEventListener("webglcontextrestored", this._onContextRestored, !1), qs.powerPreference = qs.powerPreference || "high-performance"), Ys.addEventListener("webglcontextlost", this._onContextLost, !1), this._badDesktopOS && (qs.xrCompatible = !1), !qs.disableWebGL2Support) try {
-            this._gl = Ys.getContext("webgl2", qs) || Ys.getContext("experimental-webgl2", qs), this._gl && (this._webGLVersion = 2, this._shaderPlatformName = "WEBGL2", this._gl.deleteQuery || (this._webGLVersion = 1, this._shaderPlatformName = "WEBGL1"))
-          } catch (zs) {}
+            }, Es.addEventListener("webglcontextrestored", this._onContextRestored, !1), ts.powerPreference = ts.powerPreference || "high-performance"), Es.addEventListener("webglcontextlost", this._onContextLost, !1), this._badDesktopOS && (ts.xrCompatible = !1), !ts.disableWebGL2Support) try {
+            this._gl = Es.getContext("webgl2", ts) || Es.getContext("experimental-webgl2", ts), this._gl && (this._webGLVersion = 2, this._shaderPlatformName = "WEBGL2", this._gl.deleteQuery || (this._webGLVersion = 1, this._shaderPlatformName = "WEBGL1"))
+          } catch (ps) {}
           if (!this._gl) {
-            if (!Ys) throw new Error("The provided canvas is null or undefined.");
+            if (!Es) throw new Error("The provided canvas is null or undefined.");
             try {
-              this._gl = Ys.getContext("webgl", qs) || Ys.getContext("experimental-webgl", qs)
-            } catch (zs) {
+              this._gl = Es.getContext("webgl", ts) || Es.getContext("experimental-webgl", ts)
+            } catch (ps) {
               throw new Error("WebGL not supported", {
-                cause: zs
+                cause: ps
               })
             }
           }
           if (!this._gl) throw new Error("WebGL not supported")
         } else {
-          this._gl = ss, Ys = this._gl.canvas, this._gl.renderbufferStorageMultisample ? (this._webGLVersion = 2, this._shaderPlatformName = "WEBGL2") : this._shaderPlatformName = "WEBGL1";
-          const Ms = this._gl.getContextAttributes();
-          Ms && (qs.stencil = Ms.stencil)
+          this._gl = ss, Es = this._gl.canvas, this._gl.renderbufferStorageMultisample ? (this._webGLVersion = 2, this._shaderPlatformName = "WEBGL2") : this._shaderPlatformName = "WEBGL1";
+          const Cs = this._gl.getContextAttributes();
+          Cs && (ts.stencil = Cs.stencil)
         }
-        this._sharedInit(Ys), this._gl.pixelStorei(this._gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, this._gl.NONE), void 0 !== qs.useHighPrecisionFloats && (this._highPrecisionShadersAllowed = qs.useHighPrecisionFloats), this.resize(), this._initGLContext(), this._initFeatures();
-        for (let as = 0; as < this._caps.maxVertexAttribs; as++) this._currentBufferPointers[as] = new Zs;
-        this._shaderProcessor = this.tO > 1 ? new Xs : new Fs;
-        const bs = `Babylon.js v${Us.Version}`;
-        gs.e.Log(bs + ` - ${this.description}`), this._renderingCanvas && this._renderingCanvas.setAttribute && this._renderingCanvas.setAttribute("data-engine", bs);
-        const vs = (0, as.C)(this._gl);
-        vs.validateShaderPrograms = this.validateShaderPrograms, vs.parallelShaderCompile = this._caps.parallelShaderCompile
+        this._sharedInit(Es), this._gl.pixelStorei(this._gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, this._gl.NONE), void 0 !== ts.useHighPrecisionFloats && (this._highPrecisionShadersAllowed = ts.useHighPrecisionFloats), this.resize(), this._initGLContext(), this._initFeatures();
+        for (let os = 0; os < this._caps.maxVertexAttribs; os++) this._currentBufferPointers[os] = new As;
+        this._shaderProcessor = this.LH > 1 ? new xs : new hs;
+        const Ps = `Babylon.js v${Ss.Version}`;
+        Os.e.Log(Ps + ` - ${this.description}`), this._renderingCanvas && this._renderingCanvas.setAttribute && this._renderingCanvas.setAttribute("data-engine", Ps);
+        const zs = (0, os.A)(this._gl);
+        zs.validateShaderPrograms = this.validateShaderPrograms, zs.parallelShaderCompile = this._caps.parallelShaderCompile
       }
       _clearEmptyResources() {
         this._dummyFramebuffer = null, super._clearEmptyResources()
@@ -1723,13 +1723,13 @@ export const modules = {
         }, this._caps.supportFloatTexturesResolve = this._caps.colorBufferFloat, this._caps.rg11b10ufColorRenderable = this._caps.colorBufferFloat, this._glVersion = this._gl.getParameter(this._gl.VERSION);
         const ss = this._gl.getExtension("WEBGL_debug_renderer_info");
         null != ss && (this._glRenderer = this._gl.getParameter(ss.UNMASKED_RENDERER_WEBGL), this._glVendor = this._gl.getParameter(ss.UNMASKED_VENDOR_WEBGL)), this._glVendor || (this._glVendor = this._gl.getParameter(this._gl.VENDOR) || "Unknown vendor"), this._glRenderer || (this._glRenderer = this._gl.getParameter(this._gl.RENDERER) || "Unknown renderer"), 36193 !== this._gl.HALF_FLOAT_OES && (this._gl.HALF_FLOAT_OES = 36193), 34842 !== this._gl.RGBA16F && (this._gl.RGBA16F = 34842), 34836 !== this._gl.RGBA32F && (this._gl.RGBA32F = 34836), 35056 !== this._gl.DEPTH24_STENCIL8 && (this._gl.DEPTH24_STENCIL8 = 35056), this._caps.timerQuery && (1 === this._webGLVersion && (this._gl.getQuery = this._caps.timerQuery.getQueryEXT.bind(this._caps.timerQuery)), this._caps.canUseTimestampForTimerQuery = (this._gl.getQuery(this._caps.timerQuery.TIMESTAMP_EXT, this._caps.timerQuery.QUERY_COUNTER_BITS_EXT) ?? 0) > 0), this._caps.maxAnisotropy = this._caps.textureAnisotropicFilterExtension ? this._gl.getParameter(this._caps.textureAnisotropicFilterExtension.MAX_TEXTURE_MAX_ANISOTROPY_EXT) : 0, this._caps.textureFloatLinearFiltering = !(!this._caps.textureFloat || !this._gl.getExtension("OES_texture_float_linear")), this._caps.textureFloatRender = !(!this._caps.textureFloat || !this._canRenderToFloatFramebuffer()), this._caps.textureHalfFloatLinearFiltering = !!(this._webGLVersion > 1 || this._caps.textureHalfFloat && this._gl.getExtension("OES_texture_half_float_linear")), this._caps.textureNorm16 && (this._gl.R16_EXT = 33322, this._gl.RG16_EXT = 33324, this._gl.RGB16_EXT = 32852, this._gl.RGBA16_EXT = 32859, this._gl.R16_SNORM_EXT = 36760, this._gl.RG16_SNORM_EXT = 36761, this._gl.RGB16_SNORM_EXT = 36762, this._gl.RGBA16_SNORM_EXT = 36763);
-        const Ms = this._gl.getExtension("OES_draw_buffers_indexed");
-        if (this._caps.blendParametersPerTarget = !!Ms, this._alphaState = new Gs.d(this._caps.blendParametersPerTarget), Ms && (this._gl.blendEquationSeparateIndexed = Ms.blendEquationSeparateiOES.bind(Ms), this._gl.blendEquationIndexed = Ms.blendEquationiOES.bind(Ms), this._gl.blendFuncSeparateIndexed = Ms.blendFuncSeparateiOES.bind(Ms), this._gl.blendFuncIndexed = Ms.blendFunciOES.bind(Ms), this._gl.colorMaskIndexed = Ms.colorMaskiOES.bind(Ms), this._gl.disableIndexed = Ms.disableiOES.bind(Ms), this._gl.enableIndexed = Ms.enableiOES.bind(Ms)), this._caps.dualSourceBlending = !!this._gl.getExtension("WEBGL_blend_func_extended"), this._caps.astc && (this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR), this._caps.bptc && (this._gl.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT = this._caps.bptc.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT), this._caps.s3tc_srgb && (this._gl.COMPRESSED_SRGB_S3TC_DXT1_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_S3TC_DXT1_EXT, this._gl.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT, this._gl.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT), this._caps.etc2 && (this._gl.COMPRESSED_SRGB8_ETC2 = this._caps.etc2.COMPRESSED_SRGB8_ETC2, this._gl.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = this._caps.etc2.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC), this._webGLVersion > 1 && 5131 !== this._gl.HALF_FLOAT_OES && (this._gl.HALF_FLOAT_OES = 5131), this._caps.textureHalfFloatRender = this._caps.textureHalfFloat && this._canRenderToHalfFloatFramebuffer(), this._webGLVersion > 1) this._caps.drawBuffersExtension = !0, this._caps.maxMSAASamples = null !== this._maxMSAASamplesOverride ? this._maxMSAASamplesOverride : this._gl.getParameter(this._gl.MAX_SAMPLES), this._caps.maxDrawBuffers = this._gl.getParameter(this._gl.MAX_DRAW_BUFFERS);
+        const Cs = this._gl.getExtension("OES_draw_buffers_indexed");
+        if (this._caps.blendParametersPerTarget = !!Cs, this._alphaState = new Xs.c(this._caps.blendParametersPerTarget), Cs && (this._gl.blendEquationSeparateIndexed = Cs.blendEquationSeparateiOES.bind(Cs), this._gl.blendEquationIndexed = Cs.blendEquationiOES.bind(Cs), this._gl.blendFuncSeparateIndexed = Cs.blendFuncSeparateiOES.bind(Cs), this._gl.blendFuncIndexed = Cs.blendFunciOES.bind(Cs), this._gl.colorMaskIndexed = Cs.colorMaskiOES.bind(Cs), this._gl.disableIndexed = Cs.disableiOES.bind(Cs), this._gl.enableIndexed = Cs.enableiOES.bind(Cs)), this._caps.dualSourceBlending = !!this._gl.getExtension("WEBGL_blend_func_extended"), this._caps.astc && (this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR, this._gl.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = this._caps.astc.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR), this._caps.bptc && (this._gl.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT = this._caps.bptc.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT), this._caps.s3tc_srgb && (this._gl.COMPRESSED_SRGB_S3TC_DXT1_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_S3TC_DXT1_EXT, this._gl.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT, this._gl.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = this._caps.s3tc_srgb.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT), this._caps.etc2 && (this._gl.COMPRESSED_SRGB8_ETC2 = this._caps.etc2.COMPRESSED_SRGB8_ETC2, this._gl.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = this._caps.etc2.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC), this._webGLVersion > 1 && 5131 !== this._gl.HALF_FLOAT_OES && (this._gl.HALF_FLOAT_OES = 5131), this._caps.textureHalfFloatRender = this._caps.textureHalfFloat && this._canRenderToHalfFloatFramebuffer(), this._webGLVersion > 1) this._caps.drawBuffersExtension = !0, this._caps.maxMSAASamples = null !== this._maxMSAASamplesOverride ? this._maxMSAASamplesOverride : this._gl.getParameter(this._gl.MAX_SAMPLES), this._caps.maxDrawBuffers = this._gl.getParameter(this._gl.MAX_DRAW_BUFFERS);
         else {
           const ss = this._gl.getExtension("WEBGL_draw_buffers");
           if (null !== ss) {
             this._caps.drawBuffersExtension = !0, this._gl.drawBuffers = ss.drawBuffersWEBGL.bind(ss), this._caps.maxDrawBuffers = this._gl.getParameter(ss.MAX_DRAW_BUFFERS_WEBGL), this._gl.DRAW_FRAMEBUFFER = this._gl.FRAMEBUFFER;
-            for (let Ms = 0; Ms < 16; Ms++) this._gl["COLOR_ATTACHMENT" + Ms + "_WEBGL"] = ss["COLOR_ATTACHMENT" + Ms + "_WEBGL"]
+            for (let Cs = 0; Cs < 16; Cs++) this._gl["COLOR_ATTACHMENT" + Cs + "_WEBGL"] = ss["COLOR_ATTACHMENT" + Cs + "_WEBGL"]
           }
         }
         if (this._webGLVersion > 1) this._caps.depthTextureExtension = !0;
@@ -1750,11 +1750,11 @@ export const modules = {
         }
         if (this._gl.getShaderPrecisionFormat) {
           const ss = this._gl.getShaderPrecisionFormat(this._gl.VERTEX_SHADER, this._gl.HIGH_FLOAT),
-            Ms = this._gl.getShaderPrecisionFormat(this._gl.FRAGMENT_SHADER, this._gl.HIGH_FLOAT);
-          if (ss && Ms && (this._caps.highPrecisionShaderSupported = 0 !== ss.precision && 0 !== Ms.precision, this._caps.shaderFloatPrecision = Math.min(ss.precision, Ms.precision)), !this._shouldUseHighPrecisionShader) {
+            Cs = this._gl.getShaderPrecisionFormat(this._gl.FRAGMENT_SHADER, this._gl.HIGH_FLOAT);
+          if (ss && Cs && (this._caps.highPrecisionShaderSupported = 0 !== ss.precision && 0 !== Cs.precision, this._caps.shaderFloatPrecision = Math.min(ss.precision, Cs.precision)), !this._shouldUseHighPrecisionShader) {
             const ss = this._gl.getShaderPrecisionFormat(this._gl.VERTEX_SHADER, this._gl.MEDIUM_FLOAT),
-              Ms = this._gl.getShaderPrecisionFormat(this._gl.FRAGMENT_SHADER, this._gl.MEDIUM_FLOAT);
-            ss && Ms && (this._caps.shaderFloatPrecision = Math.min(ss.precision, Ms.precision))
+              Cs = this._gl.getShaderPrecisionFormat(this._gl.FRAGMENT_SHADER, this._gl.MEDIUM_FLOAT);
+            ss && Cs && (this._caps.shaderFloatPrecision = Math.min(ss.precision, Cs.precision))
           }
           this._caps.shaderFloatPrecision < 10 && (this._caps.shaderFloatPrecision = 10)
         }
@@ -1783,7 +1783,7 @@ export const modules = {
           }
         }
         this._depthCullingState.depthTest = !0, this._depthCullingState.depthFunc = this._gl.LEQUAL, this._depthCullingState.depthMask = !0, this._maxSimultaneousTextures = this._caps.maxCombinedTexturesImageUnits;
-        for (let qs = 0; qs < this._maxSimultaneousTextures; qs++) this._nextFreeTextureSlots.push(qs);
+        for (let ts = 0; ts < this._maxSimultaneousTextures; ts++) this._nextFreeTextureSlots.push(ts);
         "Mali-G72" === this._glRenderer && (this._caps.disableMorphTargetTexture = !0)
       }
       _initFeatures() {
@@ -1816,7 +1816,7 @@ export const modules = {
           _checkNonFloatVertexBuffersDontRecreatePipelineContext: !1
         }
       }
-      get tO() {
+      get LH() {
         return this._webGLVersion
       }
       getClassName() {
@@ -1848,79 +1848,79 @@ export const modules = {
       getRenderHeight() {
         return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && this._currentRenderTarget ? this._currentRenderTarget.height : this._framebufferDimensionsObject ? this._framebufferDimensionsObject.framebufferHeight : this._gl.drawingBufferHeight
       }
-      clear(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-        const Ys = this.stencilStateComposer.useStencilGlobalOnly;
-        this.stencilStateComposer.useStencilGlobalOnly = !0, this.applyStates(), this.stencilStateComposer.useStencilGlobalOnly = Ys;
-        let bs = 0;
-        if (Ms && ss) {
-          let Ms = !0;
+      clear(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+        const Es = this.stencilStateComposer.useStencilGlobalOnly;
+        this.stencilStateComposer.useStencilGlobalOnly = !0, this.applyStates(), this.stencilStateComposer.useStencilGlobalOnly = Es;
+        let Ps = 0;
+        if (Cs && ss) {
+          let Cs = !0;
           if (this._currentRenderTarget) {
-            const qs = this._currentRenderTarget.texture?.format;
-            if (void 0 !== qs && (0, ts.h)(qs)) {
-              const qs = this._currentRenderTarget.texture?.type;
-              void 0 !== qs && (0, ts.j)(qs) ? (Us._TempClearColorUint32[0] = 255 * ss.r, Us._TempClearColorUint32[1] = 255 * ss.g, Us._TempClearColorUint32[2] = 255 * ss.b, Us._TempClearColorUint32[3] = 255 * ss.a, this._gl.clearBufferuiv(this._gl.COLOR, 0, Us._TempClearColorUint32), Ms = !1) : (Us._TempClearColorInt32[0] = 255 * ss.r, Us._TempClearColorInt32[1] = 255 * ss.g, Us._TempClearColorInt32[2] = 255 * ss.b, Us._TempClearColorInt32[3] = 255 * ss.a, this._gl.clearBufferiv(this._gl.COLOR, 0, Us._TempClearColorInt32), Ms = !1)
+            const ts = this._currentRenderTarget.texture?.format;
+            if (void 0 !== ts && (0, ws.l)(ts)) {
+              const ts = this._currentRenderTarget.texture?.type;
+              void 0 !== ts && (0, ws.n)(ts) ? (Ss._TempClearColorUint32[0] = 255 * ss.r, Ss._TempClearColorUint32[1] = 255 * ss.g, Ss._TempClearColorUint32[2] = 255 * ss.b, Ss._TempClearColorUint32[3] = 255 * ss.a, this._gl.clearBufferuiv(this._gl.COLOR, 0, Ss._TempClearColorUint32), Cs = !1) : (Ss._TempClearColorInt32[0] = 255 * ss.r, Ss._TempClearColorInt32[1] = 255 * ss.g, Ss._TempClearColorInt32[2] = 255 * ss.b, Ss._TempClearColorInt32[3] = 255 * ss.a, this._gl.clearBufferiv(this._gl.COLOR, 0, Ss._TempClearColorInt32), Cs = !1)
             }
           }
-          Ms && (this._gl.clearColor(ss.r, ss.g, ss.b, void 0 !== ss.a ? ss.a : 1), bs |= this._gl.COLOR_BUFFER_BIT)
+          Cs && (this._gl.clearColor(ss.r, ss.g, ss.b, void 0 !== ss.a ? ss.a : 1), Ps |= this._gl.COLOR_BUFFER_BIT)
         }
-        qs && (this.wbs ? (this._depthCullingState.depthFunc = this._gl.GEQUAL, this._gl.clearDepth(0)) : this._gl.clearDepth(1), bs |= this._gl.DEPTH_BUFFER_BIT), Ps && (this._gl.clearStencil(as), bs |= this._gl.STENCIL_BUFFER_BIT), this._gl.clear(bs)
+        ts && (this.hOs ? (this._depthCullingState.depthFunc = this._gl.GEQUAL, this._gl.clearDepth(0)) : this._gl.clearDepth(1), Ps |= this._gl.DEPTH_BUFFER_BIT), ks && (this._gl.clearStencil(os), Ps |= this._gl.STENCIL_BUFFER_BIT), this._gl.clear(Ps)
       }
-      _clearColorAttachment(ss, Ms, qs, Ps) {
-        if ((0, ts.h)(qs)) {
-          const qs = (0, ts.j)(Ps),
-            as = qs ? Us._TempClearColorUint32 : Us._TempClearColorInt32;
-          return as[0] = Ms.r, as[1] = Ms.g, as[2] = Ms.b, as[3] = Ms.a, void(qs ? this._gl.clearBufferuiv(this._gl.COLOR, ss, as) : this._gl.clearBufferiv(this._gl.COLOR, ss, as))
+      _clearColorAttachment(ss, Cs, ts, ks) {
+        if ((0, ws.l)(ts)) {
+          const ts = (0, ws.n)(ks),
+            os = ts ? Ss._TempClearColorUint32 : Ss._TempClearColorInt32;
+          return os[0] = Cs.r, os[1] = Cs.g, os[2] = Cs.b, os[3] = Cs.a, void(ts ? this._gl.clearBufferuiv(this._gl.COLOR, ss, os) : this._gl.clearBufferiv(this._gl.COLOR, ss, os))
         }
-        Us._TempClearColorFloat32[0] = Ms.r, Us._TempClearColorFloat32[1] = Ms.g, Us._TempClearColorFloat32[2] = Ms.b, Us._TempClearColorFloat32[3] = Ms.a, this._gl.clearBufferfv(this._gl.COLOR, ss, Us._TempClearColorFloat32)
+        Ss._TempClearColorFloat32[0] = Cs.r, Ss._TempClearColorFloat32[1] = Cs.g, Ss._TempClearColorFloat32[2] = Cs.b, Ss._TempClearColorFloat32[3] = Cs.a, this._gl.clearBufferfv(this._gl.COLOR, ss, Ss._TempClearColorFloat32)
       }
-      _viewport(ss, Ms, qs, Ps) {
-        ss === this._viewportCached.x && Ms === this._viewportCached.y && qs === this._viewportCached.z && Ps === this._viewportCached.w || (this._viewportCached.x = ss, this._viewportCached.y = Ms, this._viewportCached.z = qs, this._viewportCached.w = Ps, this._gl.viewport(ss, Ms, qs, Ps))
+      _viewport(ss, Cs, ts, ks) {
+        ss === this._viewportCached.x && Cs === this._viewportCached.y && ts === this._viewportCached.z && ks === this._viewportCached.w || (this._viewportCached.x = ss, this._viewportCached.y = Cs, this._viewportCached.z = ts, this._viewportCached.w = ks, this._gl.viewport(ss, Cs, ts, ks))
       }
-      dX() {
-        super.dX(), this._badOS && this.flushFramebuffer()
+      mx() {
+        super.mx(), this._badOS && this.flushFramebuffer()
       }
       get performanceMonitor() {
         throw new Error("Not Supported by ThinEngine")
       }
       bindFramebuffer(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          qs = arguments.length > 2 ? arguments[2] : void 0,
-          Ps = arguments.length > 3 ? arguments[3] : void 0,
-          as = arguments.length > 4 ? arguments[4] : void 0,
-          Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        const vs = ss;
-        this._currentRenderTarget && this._resolveAndGenerateMipMapsFramebuffer(this._currentRenderTarget), this._currentRenderTarget = ss, this._integerMRTAttachmentsMask = !ss.isMulti && ss.texture && (0, ts.h)(ss.texture.format) ? 1 : 0, this._bindUnboundFramebuffer(vs._framebuffer);
-        const Fs = this._gl;
-        ss.isMulti || (ss.is2DArray || ss.is3D ? (Fs.framebufferTextureLayer(Fs.FRAMEBUFFER, Fs.COLOR_ATTACHMENT0, ss.texture._hardwareTexture?.underlyingResource, Ys, bs), vs._currentLOD = Ys) : ss.isCube ? Fs.framebufferTexture2D(Fs.FRAMEBUFFER, Fs.COLOR_ATTACHMENT0, Fs.TEXTURE_CUBE_MAP_POSITIVE_X + Ms, ss.texture._hardwareTexture?.underlyingResource, Ys) : vs._currentLOD !== Ys && (Fs.framebufferTexture2D(Fs.FRAMEBUFFER, Fs.COLOR_ATTACHMENT0, Fs.TEXTURE_2D, ss.texture._hardwareTexture?.underlyingResource, Ys), vs._currentLOD = Ys));
-        const zs = ss._depthStencilTexture;
-        if (zs) {
-          ss.is3D && (ss.texture.width === zs.width && ss.texture.height === zs.height && ss.texture.depth === zs.depth || gs.e.Warn("Depth/Stencil attachment for 3D target must have same dimensions as color attachment"));
-          const qs = ss._depthStencilTextureWithStencil ? Fs.DEPTH_STENCIL_ATTACHMENT : Fs.DEPTH_ATTACHMENT;
-          ss.is2DArray || ss.is3D ? Fs.framebufferTextureLayer(Fs.FRAMEBUFFER, qs, zs._hardwareTexture?.underlyingResource, Ys, bs) : ss.isCube ? Fs.framebufferTexture2D(Fs.FRAMEBUFFER, qs, Fs.TEXTURE_CUBE_MAP_POSITIVE_X + Ms, zs._hardwareTexture?.underlyingResource, Ys) : Fs.framebufferTexture2D(Fs.FRAMEBUFFER, qs, Fs.TEXTURE_2D, zs._hardwareTexture?.underlyingResource, Ys)
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          ts = arguments.length > 2 ? arguments[2] : void 0,
+          ks = arguments.length > 3 ? arguments[3] : void 0,
+          os = arguments.length > 4 ? arguments[4] : void 0,
+          Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Ps = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+        const zs = ss;
+        this._currentRenderTarget && this._resolveAndGenerateMipMapsFramebuffer(this._currentRenderTarget), this._currentRenderTarget = ss, this._integerMRTAttachmentsMask = !ss.isMulti && ss.texture && (0, ws.l)(ss.texture.format) ? 1 : 0, this._bindUnboundFramebuffer(zs._framebuffer);
+        const hs = this._gl;
+        ss.isMulti || (ss.is2DArray || ss.is3D ? (hs.framebufferTextureLayer(hs.FRAMEBUFFER, hs.COLOR_ATTACHMENT0, ss.texture._hardwareTexture?.underlyingResource, Es, Ps), zs._currentLOD = Es) : ss.isCube ? hs.framebufferTexture2D(hs.FRAMEBUFFER, hs.COLOR_ATTACHMENT0, hs.TEXTURE_CUBE_MAP_POSITIVE_X + Cs, ss.texture._hardwareTexture?.underlyingResource, Es) : zs._currentLOD !== Es && (hs.framebufferTexture2D(hs.FRAMEBUFFER, hs.COLOR_ATTACHMENT0, hs.TEXTURE_2D, ss.texture._hardwareTexture?.underlyingResource, Es), zs._currentLOD = Es));
+        const ps = ss._depthStencilTexture;
+        if (ps) {
+          ss.is3D && (ss.texture.width === ps.width && ss.texture.height === ps.height && ss.texture.depth === ps.depth || Os.e.Warn("Depth/Stencil attachment for 3D target must have same dimensions as color attachment"));
+          const ts = ss._depthStencilTextureWithStencil ? hs.DEPTH_STENCIL_ATTACHMENT : hs.DEPTH_ATTACHMENT;
+          ss.is2DArray || ss.is3D ? hs.framebufferTextureLayer(hs.FRAMEBUFFER, ts, ps._hardwareTexture?.underlyingResource, Es, Ps) : ss.isCube ? hs.framebufferTexture2D(hs.FRAMEBUFFER, ts, hs.TEXTURE_CUBE_MAP_POSITIVE_X + Cs, ps._hardwareTexture?.underlyingResource, Es) : hs.framebufferTexture2D(hs.FRAMEBUFFER, ts, hs.TEXTURE_2D, ps._hardwareTexture?.underlyingResource, Es)
         }
-        vs._MSAAFramebuffer && this._bindUnboundFramebuffer(vs._MSAAFramebuffer), this._cachedViewport && !as ? this.setViewport(this._cachedViewport, qs, Ps) : (qs || (qs = ss.width, Ys && (qs /= Math.pow(2, Ys))), Ps || (Ps = ss.height, Ys && (Ps /= Math.pow(2, Ys))), this._viewport(0, 0, qs, Ps)), this.wipeCaches()
+        zs._MSAAFramebuffer && this._bindUnboundFramebuffer(zs._MSAAFramebuffer), this._cachedViewport && !os ? this.setViewport(this._cachedViewport, ts, ks) : (ts || (ts = ss.width, Es && (ts /= Math.pow(2, Es))), ks || (ks = ss.height, Es && (ks /= Math.pow(2, Es))), this._viewport(0, 0, ts, ks)), this.wipeCaches()
       }
-      setStateCullFaceType(ss, Ms) {
-        const qs = this.cullBackFaces ?? ss ?? 1 ? this._gl.BACK : this._gl.FRONT;
-        (this._depthCullingState.cullFace !== qs || Ms) && (this._depthCullingState.cullFace = qs)
+      setStateCullFaceType(ss, Cs) {
+        const ts = this.cullBackFaces ?? ss ?? 1 ? this._gl.BACK : this._gl.FRONT;
+        (this._depthCullingState.cullFace !== ts || Cs) && (this._depthCullingState.cullFace = ts)
       }
       setState(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          qs = arguments.length > 2 ? arguments[2] : void 0,
-          Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          as = arguments.length > 4 ? arguments[4] : void 0,
-          Ys = arguments.length > 5 ? arguments[5] : void 0,
-          bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        (this._depthCullingState.cull !== ss || qs) && (this._depthCullingState.cull = ss), this.setStateCullFaceType(as, qs), this.setZOffset(Ms), this.setZOffsetUnits(bs);
-        const gs = Ps ? this._gl.CW : this._gl.CCW;
-        (this._depthCullingState.frontFace !== gs || qs) && (this._depthCullingState.frontFace = gs), this._stencilStateComposer.stencilMaterial = Ys
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          ts = arguments.length > 2 ? arguments[2] : void 0,
+          ks = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          os = arguments.length > 4 ? arguments[4] : void 0,
+          Es = arguments.length > 5 ? arguments[5] : void 0,
+          Ps = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+        (this._depthCullingState.cull !== ss || ts) && (this._depthCullingState.cull = ss), this.setStateCullFaceType(os, ts), this.setZOffset(Cs), this.setZOffsetUnits(Ps);
+        const Os = ks ? this._gl.CW : this._gl.CCW;
+        (this._depthCullingState.frontFace !== Os || ts) && (this._depthCullingState.frontFace = Os), this._stencilStateComposer.stencilMaterial = Es
       }
       _resolveAndGenerateMipMapsFramebuffer(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        ss.disableAutomaticMSAAResolve || (ss.isMulti ? this.resolveMultiFramebuffer(ss) : this.resolveFramebuffer(ss)), Ms || (ss.isMulti ? this.generateMipMapsMultiFramebuffer(ss) : this.generateMipMapsFramebuffer(ss))
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        ss.disableAutomaticMSAAResolve || (ss.isMulti ? this.resolveMultiFramebuffer(ss) : this.resolveFramebuffer(ss)), Cs || (ss.isMulti ? this.generateMipMapsMultiFramebuffer(ss) : this.generateMipMapsFramebuffer(ss))
       }
       _bindUnboundFramebuffer(ss) {
         this._currentFramebuffer !== ss && (this._gl.bindFramebuffer(this._gl.FRAMEBUFFER, ss), this._currentFramebuffer = ss)
@@ -1929,22 +1929,22 @@ export const modules = {
         return null === this._currentFramebuffer
       }
       generateMipmaps(ss) {
-        const Ms = this._getTextureTarget(ss);
-        this._bindTextureDirectly(Ms, ss, !0), this._gl.generateMipmap(Ms), this._bindTextureDirectly(Ms, null)
+        const Cs = this._getTextureTarget(ss);
+        this._bindTextureDirectly(Cs, ss, !0), this._gl.generateMipmap(Cs), this._bindTextureDirectly(Cs, null)
       }
-      unBindFramebuffer(ss, Ms, qs) {
-        const Ps = ss;
-        this._currentRenderTarget = null, this._integerMRTAttachmentsMask = 0, this._resolveAndGenerateMipMapsFramebuffer(ss, Ms), qs && (Ps._MSAAFramebuffer && this._bindUnboundFramebuffer(Ps._framebuffer), qs()), this._bindUnboundFramebuffer(null)
+      unBindFramebuffer(ss, Cs, ts) {
+        const ks = ss;
+        this._currentRenderTarget = null, this._integerMRTAttachmentsMask = 0, this._resolveAndGenerateMipMapsFramebuffer(ss, Cs), ts && (ks._MSAAFramebuffer && this._bindUnboundFramebuffer(ks._framebuffer), ts()), this._bindUnboundFramebuffer(null)
       }
       generateMipMapsFramebuffer(ss) {
         ss.isMulti || !ss.texture?.generateMipMaps || ss.isCube || this.generateMipmaps(ss.texture)
       }
       resolveFramebuffer(ss) {
-        const Ms = ss,
-          qs = this._gl;
-        if (!Ms._MSAAFramebuffer || Ms.isMulti) return;
-        let Ps = Ms.resolveMSAAColors ? qs.COLOR_BUFFER_BIT : 0;
-        Ps |= Ms._generateDepthBuffer && Ms.resolveMSAADepth ? qs.DEPTH_BUFFER_BIT : 0, Ps |= Ms._generateStencilBuffer && Ms.resolveMSAAStencil ? qs.STENCIL_BUFFER_BIT : 0, qs.bindFramebuffer(qs.READ_FRAMEBUFFER, Ms._MSAAFramebuffer), qs.bindFramebuffer(qs.DRAW_FRAMEBUFFER, Ms._framebuffer), qs.blitFramebuffer(0, 0, ss.width, ss.height, 0, 0, ss.width, ss.height, Ps, qs.NEAREST)
+        const Cs = ss,
+          ts = this._gl;
+        if (!Cs._MSAAFramebuffer || Cs.isMulti) return;
+        let ks = Cs.resolveMSAAColors ? ts.COLOR_BUFFER_BIT : 0;
+        ks |= Cs._generateDepthBuffer && Cs.resolveMSAADepth ? ts.DEPTH_BUFFER_BIT : 0, ks |= Cs._generateStencilBuffer && Cs.resolveMSAAStencil ? ts.STENCIL_BUFFER_BIT : 0, ts.bindFramebuffer(ts.READ_FRAMEBUFFER, Cs._MSAAFramebuffer), ts.bindFramebuffer(ts.DRAW_FRAMEBUFFER, Cs._framebuffer), ts.blitFramebuffer(0, 0, ss.width, ss.height, 0, 0, ss.width, ss.height, ks, ts.NEAREST)
       }
       flushFramebuffer() {
         this._gl.flush()
@@ -1955,35 +1955,35 @@ export const modules = {
       _resetVertexBufferBinding() {
         this.bindArrayBuffer(null), this._cachedVertexBuffers = null
       }
-      createVertexBuffer(ss, Ms, qs) {
+      createVertexBuffer(ss, Cs, ts) {
         return this._createVertexBuffer(ss, this._gl.STATIC_DRAW)
       }
-      _createVertexBuffer(ss, Ms) {
-        const qs = this._gl.createBuffer();
-        if (!qs) throw new Error("Unable to create vertex buffer");
-        const Ps = new ds.d(qs);
-        return this.bindArrayBuffer(Ps), "number" !== typeof ss ? ss instanceof Array ? (this._gl.bufferData(this._gl.ARRAY_BUFFER, new Float32Array(ss), Ms), Ps.capacity = 4 * ss.length) : (this._gl.bufferData(this._gl.ARRAY_BUFFER, ss, Ms), Ps.capacity = ss.byteLength) : (this._gl.bufferData(this._gl.ARRAY_BUFFER, new Uint8Array(ss), Ms), Ps.capacity = ss), this._resetVertexBufferBinding(), Ps.references = 1, Ps
+      _createVertexBuffer(ss, Cs) {
+        const ts = this._gl.createBuffer();
+        if (!ts) throw new Error("Unable to create vertex buffer");
+        const ks = new Ds.b(ts);
+        return this.bindArrayBuffer(ks), "number" !== typeof ss ? ss instanceof Array ? (this._gl.bufferData(this._gl.ARRAY_BUFFER, new Float32Array(ss), Cs), ks.capacity = 4 * ss.length) : (this._gl.bufferData(this._gl.ARRAY_BUFFER, ss, Cs), ks.capacity = ss.byteLength) : (this._gl.bufferData(this._gl.ARRAY_BUFFER, new Uint8Array(ss), Cs), ks.capacity = ss), this._resetVertexBufferBinding(), ks.references = 1, ks
       }
-      createDynamicVertexBuffer(ss, Ms) {
+      createDynamicVertexBuffer(ss, Cs) {
         return this._createVertexBuffer(ss, this._gl.DYNAMIC_DRAW)
       }
       _resetIndexBufferBinding() {
         this.bindIndexBuffer(null), this._cachedIndexBuffer = null
       }
-      createIndexBuffer(ss, Ms, qs) {
-        const Ps = this._gl.createBuffer(),
-          as = new ds.d(Ps);
-        if (!Ps) throw new Error("Unable to create index buffer");
-        this.bindIndexBuffer(as);
-        const Ys = this._normalizeIndexData(ss);
-        return this._gl.bufferData(this._gl.ELEMENT_ARRAY_BUFFER, Ys, Ms ? this._gl.DYNAMIC_DRAW : this._gl.STATIC_DRAW), this._resetIndexBufferBinding(), as.references = 1, as.is32Bits = 4 === Ys.BYTES_PER_ELEMENT, as
+      createIndexBuffer(ss, Cs, ts) {
+        const ks = this._gl.createBuffer(),
+          os = new Ds.b(ks);
+        if (!ks) throw new Error("Unable to create index buffer");
+        this.bindIndexBuffer(os);
+        const Es = this._normalizeIndexData(ss);
+        return this._gl.bufferData(this._gl.ELEMENT_ARRAY_BUFFER, Es, Cs ? this._gl.DYNAMIC_DRAW : this._gl.STATIC_DRAW), this._resetIndexBufferBinding(), os.references = 1, os.is32Bits = 4 === Es.BYTES_PER_ELEMENT, os
       }
       _normalizeIndexData(ss) {
         if (2 === ss.BYTES_PER_ELEMENT) return ss;
         if (this._caps.uintIndices) {
           if (ss instanceof Uint32Array) return ss;
-          for (let Ms = 0; Ms < ss.length; Ms++)
-            if (ss[Ms] >= 65535) return new Uint32Array(ss);
+          for (let Cs = 0; Cs < ss.length; Cs++)
+            if (ss[Cs] >= 65535) return new Uint32Array(ss);
           return new Uint16Array(ss)
         }
         return new Uint16Array(ss)
@@ -1991,79 +1991,79 @@ export const modules = {
       bindArrayBuffer(ss) {
         this._vaoRecordInProgress || this._unbindVertexArrayObject(), this._bindBuffer(ss, this._gl.ARRAY_BUFFER)
       }
-      bindUniformBlock(ss, Ms, qs) {
-        const Ps = ss.program,
-          as = this._gl.getUniformBlockIndex(Ps, Ms);
-        this._gl.uniformBlockBinding(Ps, as, qs)
+      bindUniformBlock(ss, Cs, ts) {
+        const ks = ss.program,
+          os = this._gl.getUniformBlockIndex(ks, Cs);
+        this._gl.uniformBlockBinding(ks, os, ts)
       }
       bindIndexBuffer(ss) {
         this._vaoRecordInProgress || this._unbindVertexArrayObject(), this._bindBuffer(ss, this._gl.ELEMENT_ARRAY_BUFFER)
       }
-      _bindBuffer(ss, Ms) {
-        (this._vaoRecordInProgress || this._currentBoundBuffer[Ms] !== ss) && (this._gl.bindBuffer(Ms, ss ? ss.underlyingResource : null), this._currentBoundBuffer[Ms] = ss)
+      _bindBuffer(ss, Cs) {
+        (this._vaoRecordInProgress || this._currentBoundBuffer[Cs] !== ss) && (this._gl.bindBuffer(Cs, ss ? ss.underlyingResource : null), this._currentBoundBuffer[Cs] = ss)
       }
       updateArrayBuffer(ss) {
         this._gl.bufferSubData(this._gl.ARRAY_BUFFER, 0, ss)
       }
-      _vertexAttribPointer(ss, Ms, qs, Ps, as, Ys, bs) {
-        const gs = this._currentBufferPointers[Ms];
-        if (!gs) return;
-        let vs = !1;
-        gs.active ? (gs.buffer !== ss && (gs.buffer = ss, vs = !0), gs.size !== qs && (gs.size = qs, vs = !0), gs.type !== Ps && (gs.type = Ps, vs = !0), gs.normalized !== as && (gs.normalized = as, vs = !0), gs.stride !== Ys && (gs.stride = Ys, vs = !0), gs.offset !== bs && (gs.offset = bs, vs = !0)) : (vs = !0, gs.active = !0, gs.index = Ms, gs.size = qs, gs.type = Ps, gs.normalized = as, gs.stride = Ys, gs.offset = bs, gs.buffer = ss), (vs || this._vaoRecordInProgress) && (this.bindArrayBuffer(ss), Ps === this._gl.UNSIGNED_INT || Ps === this._gl.INT ? this._gl.vertexAttribIPointer(Ms, qs, Ps, Ys, bs) : this._gl.vertexAttribPointer(Ms, qs, Ps, as, Ys, bs))
+      _vertexAttribPointer(ss, Cs, ts, ks, os, Es, Ps) {
+        const Os = this._currentBufferPointers[Cs];
+        if (!Os) return;
+        let zs = !1;
+        Os.active ? (Os.buffer !== ss && (Os.buffer = ss, zs = !0), Os.size !== ts && (Os.size = ts, zs = !0), Os.type !== ks && (Os.type = ks, zs = !0), Os.normalized !== os && (Os.normalized = os, zs = !0), Os.stride !== Es && (Os.stride = Es, zs = !0), Os.offset !== Ps && (Os.offset = Ps, zs = !0)) : (zs = !0, Os.active = !0, Os.index = Cs, Os.size = ts, Os.type = ks, Os.normalized = os, Os.stride = Es, Os.offset = Ps, Os.buffer = ss), (zs || this._vaoRecordInProgress) && (this.bindArrayBuffer(ss), ks === this._gl.UNSIGNED_INT || ks === this._gl.INT ? this._gl.vertexAttribIPointer(Cs, ts, ks, Es, Ps) : this._gl.vertexAttribPointer(Cs, ts, ks, os, Es, Ps))
       }
       _bindIndexBufferWithCache(ss) {
         null != ss && this._cachedIndexBuffer !== ss && (this._cachedIndexBuffer = ss, this.bindIndexBuffer(ss), this._uintIndicesCurrentlySet = ss.is32Bits)
       }
-      _bindVertexBuffersAttributes(ss, Ms, qs) {
-        const Ps = Ms.getAttributesNames();
+      _bindVertexBuffersAttributes(ss, Cs, ts) {
+        const ks = Cs.getAttributesNames();
         this._vaoRecordInProgress || this._unbindVertexArrayObject(), this.unbindAllAttributes();
-        for (let as = 0; as < Ps.length; as++) {
-          const Ys = Ms.getAttributeLocation(as);
-          if (Ys >= 0) {
-            const Ms = Ps[as];
-            let bs = null;
-            if (qs && (bs = qs[Ms]), bs || (bs = ss[Ms]), !bs) continue;
-            this._gl.enableVertexAttribArray(Ys), this._vaoRecordInProgress || (this._vertexAttribArraysEnabled[Ys] = !0);
-            const gs = bs.getBuffer();
-            gs && (this._vertexAttribPointer(gs, Ys, bs.getSize(), bs.type, bs.normalized, bs.byteStride, bs.byteOffset), bs.getIsInstanced() && (this._gl.vertexAttribDivisor(Ys, bs.getInstanceDivisor()), this._vaoRecordInProgress || (this._currentInstanceLocations.push(Ys), this._currentInstanceBuffers.push(gs))))
+        for (let os = 0; os < ks.length; os++) {
+          const Es = Cs.getAttributeLocation(os);
+          if (Es >= 0) {
+            const Cs = ks[os];
+            let Ps = null;
+            if (ts && (Ps = ts[Cs]), Ps || (Ps = ss[Cs]), !Ps) continue;
+            this._gl.enableVertexAttribArray(Es), this._vaoRecordInProgress || (this._vertexAttribArraysEnabled[Es] = !0);
+            const Os = Ps.getBuffer();
+            Os && (this._vertexAttribPointer(Os, Es, Ps.getSize(), Ps.type, Ps.normalized, Ps.byteStride, Ps.byteOffset), Ps.getIsInstanced() && (this._gl.vertexAttribDivisor(Es, Ps.getInstanceDivisor()), this._vaoRecordInProgress || (this._currentInstanceLocations.push(Es), this._currentInstanceBuffers.push(Os))))
           }
         }
       }
-      recordVertexArrayObject(ss, Ms, qs, Ps) {
-        const as = this._gl.createVertexArray();
-        if (!as) throw new Error("Unable to create VAO");
-        return this._vaoRecordInProgress = !0, this._gl.bindVertexArray(as), this._mustWipeVertexAttributes = !0, this._bindVertexBuffersAttributes(ss, qs, Ps), this.bindIndexBuffer(Ms), this._vaoRecordInProgress = !1, this._gl.bindVertexArray(null), as
+      recordVertexArrayObject(ss, Cs, ts, ks) {
+        const os = this._gl.createVertexArray();
+        if (!os) throw new Error("Unable to create VAO");
+        return this._vaoRecordInProgress = !0, this._gl.bindVertexArray(os), this._mustWipeVertexAttributes = !0, this._bindVertexBuffersAttributes(ss, ts, ks), this.bindIndexBuffer(Cs), this._vaoRecordInProgress = !1, this._gl.bindVertexArray(null), os
       }
-      bindVertexArrayObject(ss, Ms) {
-        this._cachedVertexArrayObject !== ss && (this._cachedVertexArrayObject = ss, this._gl.bindVertexArray(ss), this._cachedVertexBuffers = null, this._cachedIndexBuffer = null, this._uintIndicesCurrentlySet = null != Ms && Ms.is32Bits, this._mustWipeVertexAttributes = !0)
+      bindVertexArrayObject(ss, Cs) {
+        this._cachedVertexArrayObject !== ss && (this._cachedVertexArrayObject = ss, this._gl.bindVertexArray(ss), this._cachedVertexBuffers = null, this._cachedIndexBuffer = null, this._uintIndicesCurrentlySet = null != Cs && Cs.is32Bits, this._mustWipeVertexAttributes = !0)
       }
-      bindBuffersDirectly(ss, Ms, qs, Ps, as) {
-        if (this._cachedVertexBuffers !== ss || this._cachedEffectForVertexBuffers !== as) {
-          this._cachedVertexBuffers = ss, this._cachedEffectForVertexBuffers = as;
-          const Ms = as.getAttributesCount();
+      bindBuffersDirectly(ss, Cs, ts, ks, os) {
+        if (this._cachedVertexBuffers !== ss || this._cachedEffectForVertexBuffers !== os) {
+          this._cachedVertexBuffers = ss, this._cachedEffectForVertexBuffers = os;
+          const Cs = os.getAttributesCount();
           this._unbindVertexArrayObject(), this.unbindAllAttributes();
-          let Ys = 0;
-          for (let bs = 0; bs < Ms; bs++)
-            if (bs < qs.length) {
-              const Ms = as.getAttributeLocation(bs);
-              Ms >= 0 && (this._gl.enableVertexAttribArray(Ms), this._vertexAttribArraysEnabled[Ms] = !0, this._vertexAttribPointer(ss, Ms, qs[bs], this._gl.FLOAT, !1, Ps, Ys)), Ys += 4 * qs[bs]
+          let Es = 0;
+          for (let Ps = 0; Ps < Cs; Ps++)
+            if (Ps < ts.length) {
+              const Cs = os.getAttributeLocation(Ps);
+              Cs >= 0 && (this._gl.enableVertexAttribArray(Cs), this._vertexAttribArraysEnabled[Cs] = !0, this._vertexAttribPointer(ss, Cs, ts[Ps], this._gl.FLOAT, !1, ks, Es)), Es += 4 * ts[Ps]
             }
         }
-        this._bindIndexBufferWithCache(Ms)
+        this._bindIndexBufferWithCache(Cs)
       }
       _unbindVertexArrayObject() {
         this._cachedVertexArrayObject && (this._cachedVertexArrayObject = null, this._gl.bindVertexArray(null))
       }
-      bindBuffers(ss, Ms, qs, Ps) {
-        this._cachedVertexBuffers === ss && this._cachedEffectForVertexBuffers === qs || (this._cachedVertexBuffers = ss, this._cachedEffectForVertexBuffers = qs, this._bindVertexBuffersAttributes(ss, qs, Ps)), this._bindIndexBufferWithCache(Ms)
+      bindBuffers(ss, Cs, ts, ks) {
+        this._cachedVertexBuffers === ss && this._cachedEffectForVertexBuffers === ts || (this._cachedVertexBuffers = ss, this._cachedEffectForVertexBuffers = ts, this._bindVertexBuffersAttributes(ss, ts, ks)), this._bindIndexBufferWithCache(Cs)
       }
       unbindInstanceAttributes() {
         let ss;
-        for (let Ms = 0, qs = this._currentInstanceLocations.length; Ms < qs; Ms++) {
-          const qs = this._currentInstanceBuffers[Ms];
-          ss != qs && qs.references && (ss = qs, this.bindArrayBuffer(qs));
-          const Ps = this._currentInstanceLocations[Ms];
-          this._gl.vertexAttribDivisor(Ps, 0)
+        for (let Cs = 0, ts = this._currentInstanceLocations.length; Cs < ts; Cs++) {
+          const ts = this._currentInstanceBuffers[Cs];
+          ss != ts && ts.references && (ss = ts, this.bindArrayBuffer(ts));
+          const ks = this._currentInstanceLocations[Cs];
+          this._gl.vertexAttribDivisor(ks, 0)
         }
         this._currentInstanceBuffers.length = 0, this._currentInstanceLocations.length = 0
       }
@@ -2076,60 +2076,60 @@ export const modules = {
       _deleteBuffer(ss) {
         this._gl.deleteBuffer(ss.underlyingResource)
       }
-      updateAndBindInstancesBuffer(ss, Ms, qs) {
-        if (this.bindArrayBuffer(ss), Ms && this._gl.bufferSubData(this._gl.ARRAY_BUFFER, 0, Ms), void 0 !== qs[0].index) this.bindInstancesBuffer(ss, qs, !0);
+      updateAndBindInstancesBuffer(ss, Cs, ts) {
+        if (this.bindArrayBuffer(ss), Cs && this._gl.bufferSubData(this._gl.ARRAY_BUFFER, 0, Cs), void 0 !== ts[0].index) this.bindInstancesBuffer(ss, ts, !0);
         else
-          for (let Ps = 0; Ps < 4; Ps++) {
-            const Ms = qs[Ps];
-            this._vertexAttribArraysEnabled[Ms] || (this._gl.enableVertexAttribArray(Ms), this._vertexAttribArraysEnabled[Ms] = !0), this._vertexAttribPointer(ss, Ms, 4, this._gl.FLOAT, !1, 64, 16 * Ps), this._gl.vertexAttribDivisor(Ms, 1), this._currentInstanceLocations.push(Ms), this._currentInstanceBuffers.push(ss)
+          for (let ks = 0; ks < 4; ks++) {
+            const Cs = ts[ks];
+            this._vertexAttribArraysEnabled[Cs] || (this._gl.enableVertexAttribArray(Cs), this._vertexAttribArraysEnabled[Cs] = !0), this._vertexAttribPointer(ss, Cs, 4, this._gl.FLOAT, !1, 64, 16 * ks), this._gl.vertexAttribDivisor(Cs, 1), this._currentInstanceLocations.push(Cs), this._currentInstanceBuffers.push(ss)
           }
       }
-      bindInstancesBuffer(ss, Ms) {
-        let qs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      bindInstancesBuffer(ss, Cs) {
+        let ts = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
         this.bindArrayBuffer(ss);
-        let Ps = 0;
-        if (qs)
-          for (let as = 0; as < Ms.length; as++) {
-            Ps += 4 * Ms[as].attributeSize
+        let ks = 0;
+        if (ts)
+          for (let os = 0; os < Cs.length; os++) {
+            ks += 4 * Cs[os].attributeSize
           }
-        for (let as = 0; as < Ms.length; as++) {
-          const qs = Ms[as];
-          void 0 === qs.index && (qs.index = this._currentEffect.getAttributeLocationByName(qs.attributeName)), qs.index < 0 || (this._vertexAttribArraysEnabled[qs.index] || (this._gl.enableVertexAttribArray(qs.index), this._vertexAttribArraysEnabled[qs.index] = !0), this._vertexAttribPointer(ss, qs.index, qs.attributeSize, qs.attributeType || this._gl.FLOAT, qs.normalized || !1, Ps, qs.offset), this._gl.vertexAttribDivisor(qs.index, void 0 === qs.divisor ? 1 : qs.divisor), this._currentInstanceLocations.push(qs.index), this._currentInstanceBuffers.push(ss))
+        for (let os = 0; os < Cs.length; os++) {
+          const ts = Cs[os];
+          void 0 === ts.index && (ts.index = this._currentEffect.getAttributeLocationByName(ts.attributeName)), ts.index < 0 || (this._vertexAttribArraysEnabled[ts.index] || (this._gl.enableVertexAttribArray(ts.index), this._vertexAttribArraysEnabled[ts.index] = !0), this._vertexAttribPointer(ss, ts.index, ts.attributeSize, ts.attributeType || this._gl.FLOAT, ts.normalized || !1, ks, ts.offset), this._gl.vertexAttribDivisor(ts.index, void 0 === ts.divisor ? 1 : ts.divisor), this._currentInstanceLocations.push(ts.index), this._currentInstanceBuffers.push(ss))
         }
       }
       disableInstanceAttributeByName(ss) {
         if (!this._currentEffect) return;
-        const Ms = this._currentEffect.getAttributeLocationByName(ss);
-        this.disableInstanceAttribute(Ms)
+        const Cs = this._currentEffect.getAttributeLocationByName(ss);
+        this.disableInstanceAttribute(Cs)
       }
       disableInstanceAttribute(ss) {
-        let Ms, qs = !1;
-        for (; - 1 !== (Ms = this._currentInstanceLocations.indexOf(ss));) this._currentInstanceLocations.splice(Ms, 1), this._currentInstanceBuffers.splice(Ms, 1), qs = !0;
-        qs && (this._gl.vertexAttribDivisor(ss, 0), this.disableAttributeByIndex(ss))
+        let Cs, ts = !1;
+        for (; - 1 !== (Cs = this._currentInstanceLocations.indexOf(ss));) this._currentInstanceLocations.splice(Cs, 1), this._currentInstanceBuffers.splice(Cs, 1), ts = !0;
+        ts && (this._gl.vertexAttribDivisor(ss, 0), this.disableAttributeByIndex(ss))
       }
       disableAttributeByIndex(ss) {
         this._gl.disableVertexAttribArray(ss), this._vertexAttribArraysEnabled[ss] = !1, this._currentBufferPointers[ss].active = !1
       }
-      draw(ss, Ms, qs, Ps) {
-        this.drawElementsType(ss ? 0 : 1, Ms, qs, Ps)
+      draw(ss, Cs, ts, ks) {
+        this.drawElementsType(ss ? 0 : 1, Cs, ts, ks)
       }
-      drawPointClouds(ss, Ms, qs) {
-        this.drawArraysType(2, ss, Ms, qs)
+      drawPointClouds(ss, Cs, ts) {
+        this.drawArraysType(2, ss, Cs, ts)
       }
-      drawUnIndexed(ss, Ms, qs, Ps) {
-        this.drawArraysType(ss ? 0 : 1, Ms, qs, Ps)
+      drawUnIndexed(ss, Cs, ts, ks) {
+        this.drawArraysType(ss ? 0 : 1, Cs, ts, ks)
       }
-      drawElementsType(ss, Ms, qs, Ps) {
+      drawElementsType(ss, Cs, ts, ks) {
         this.applyStates(), this._reportDrawCall();
-        const as = this._drawMode(ss),
-          Ys = this._uintIndicesCurrentlySet ? this._gl.UNSIGNED_INT : this._gl.UNSIGNED_SHORT,
-          bs = this._uintIndicesCurrentlySet ? 4 : 2;
-        Ps ? this._gl.drawElementsInstanced(as, qs, Ys, Ms * bs, Ps) : this._gl.drawElements(as, qs, Ys, Ms * bs)
+        const os = this._drawMode(ss),
+          Es = this._uintIndicesCurrentlySet ? this._gl.UNSIGNED_INT : this._gl.UNSIGNED_SHORT,
+          Ps = this._uintIndicesCurrentlySet ? 4 : 2;
+        ks ? this._gl.drawElementsInstanced(os, ts, Es, Cs * Ps, ks) : this._gl.drawElements(os, ts, Es, Cs * Ps)
       }
-      drawArraysType(ss, Ms, qs, Ps) {
+      drawArraysType(ss, Cs, ts, ks) {
         this.applyStates(), this._reportDrawCall();
-        const as = this._drawMode(ss);
-        Ps ? this._gl.drawArraysInstanced(as, Ms, qs, Ps) : this._gl.drawArrays(as, Ms, qs)
+        const os = this._drawMode(ss);
+        ks ? this._gl.drawArraysInstanced(os, Cs, ts, ks) : this._gl.drawArrays(os, Cs, ts)
       }
       _drawMode(ss) {
         switch (ss) {
@@ -2154,175 +2154,175 @@ export const modules = {
       }
       _releaseEffect(ss) {
         this._compiledEffects[ss._key] && delete this._compiledEffects[ss._key];
-        const Ms = ss.getPipelineContext();
-        Ms && this._deletePipelineContext(Ms)
+        const Cs = ss.getPipelineContext();
+        Cs && this._deletePipelineContext(Cs)
       }
       _deletePipelineContext(ss) {
-        const Ms = ss;
-        Ms && Ms.program && (Ms.program.__SPECTOR_rebuildProgram = null, (0, Ds.j)(Ms), this._gl && (this._currentProgram === Ms.program && this._setProgram(null), this._gl.deleteProgram(Ms.program)))
+        const Cs = ss;
+        Cs && Cs.program && (Cs.program.__SPECTOR_rebuildProgram = null, (0, Ms.j)(Cs), this._gl && (this._currentProgram === Cs.program && this._setProgram(null), this._gl.deleteProgram(Cs.program)))
       }
       _getGlobalDefines(ss) {
-        return (0, is.f)(ss, this.isNDCHalfZRange, this.wbs, this.useExactSrgbConversions)
+        return (0, Ts.h)(ss, this.isNDCHalfZRange, this.hOs, this.useExactSrgbConversions)
       }
-      createEffect(ss, Ms, qs, Ys, bs, gs, vs, Fs, zs) {
-        let Xs = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-          ds = arguments.length > 10 ? arguments[10] : void 0;
-        const os = "string" === typeof ss ? ss : ss.vertexToken || ss.vertexSource || ss.vertexElement || ss.vertex,
-          Bs = "string" === typeof ss ? ss : ss.fragmentToken || ss.fragmentSource || ss.fragmentElement || ss.fragment,
-          Os = this._getGlobalDefines(),
-          is = void 0 !== Ms.attributes;
-        let Ds = bs ?? Ms.defines ?? "";
-        Os && (Ds += Os);
-        const ts = os + "+" + Bs + "@" + Ds;
-        if (this._compiledEffects[ts]) {
-          const ss = this._compiledEffects[ts];
-          return vs && ss.isReady() && vs(ss), ss._refCount++, ss
+      createEffect(ss, Cs, ts, Es, Ps, Os, zs, hs, ps) {
+        let xs = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          Ds = arguments.length > 10 ? arguments[10] : void 0;
+        const qs = "string" === typeof ss ? ss : ss.vertexToken || ss.vertexSource || ss.vertexElement || ss.vertex,
+          fs = "string" === typeof ss ? ss : ss.fragmentToken || ss.fragmentSource || ss.fragmentElement || ss.fragment,
+          Hs = this._getGlobalDefines(),
+          Ts = void 0 !== Cs.attributes;
+        let Ms = Ps ?? Cs.defines ?? "";
+        Hs && (Ms += Hs);
+        const ws = qs + "+" + fs + "@" + Ms;
+        if (this._compiledEffects[ws]) {
+          const ss = this._compiledEffects[ws];
+          return zs && ss.isReady() && zs(ss), ss._refCount++, ss
         }
-        this._gl && (0, as.C)(this._gl);
-        const Gs = new Ps.e(ss, Ms, is ? this : qs, Ys, this, bs, gs, vs, Fs, zs, ts, Ms.shaderLanguage ?? Xs, Ms.extraInitializationsAsync ?? ds);
-        return this._compiledEffects[ts] = Gs, Gs
+        this._gl && (0, os.A)(this._gl);
+        const Xs = new ks.d(ss, Cs, Ts ? this : ts, Es, this, Ps, Os, zs, hs, ps, ws, Cs.shaderLanguage ?? xs, Cs.extraInitializationsAsync ?? Ds);
+        return this._compiledEffects[ws] = Xs, Xs
       }
       _getShaderSource(ss) {
         return this._gl.getShaderSource(ss)
       }
-      createRawShaderProgram(ss, Ms, qs, Ps) {
-        let Ys = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        const bs = (0, as.C)(this._gl);
-        return bs._contextWasLost = this._contextWasLost, bs.validateShaderPrograms = this.validateShaderPrograms, (0, as.u)(ss, Ms, qs, Ps || this._gl, Ys)
+      createRawShaderProgram(ss, Cs, ts, ks) {
+        let Es = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        const Ps = (0, os.A)(this._gl);
+        return Ps._contextWasLost = this._contextWasLost, Ps.validateShaderPrograms = this.validateShaderPrograms, (0, os.t)(ss, Cs, ts, ks || this._gl, Es)
       }
-      createShaderProgram(ss, Ms, qs, Ps, Ys) {
-        let bs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-        const gs = (0, as.C)(this._gl);
-        return gs._contextWasLost = this._contextWasLost, gs.validateShaderPrograms = this.validateShaderPrograms, (0, as.w)(ss, Ms, qs, Ps, Ys || this._gl, bs)
+      createShaderProgram(ss, Cs, ts, ks, Es) {
+        let Ps = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+        const Os = (0, os.A)(this._gl);
+        return Os._contextWasLost = this._contextWasLost, Os.validateShaderPrograms = this.validateShaderPrograms, (0, os.x)(ss, Cs, ts, ks, Es || this._gl, Ps)
       }
       inlineShaderCode(ss) {
         return ss
       }
       createPipelineContext(ss) {
         if (this._gl) {
-          (0, as.C)(this._gl).parallelShaderCompile = this._caps.parallelShaderCompile
+          (0, os.A)(this._gl).parallelShaderCompile = this._caps.parallelShaderCompile
         }
-        const Ms = (0, as.r)(this._gl, ss);
-        return Ms.engine = this, Ms
+        const Cs = (0, os.p)(this._gl, ss);
+        return Cs.engine = this, Cs
       }
       createMaterialContext() {}
       createDrawContext() {}
       _finalizePipelineContext(ss) {
-        return (0, as.h)(ss, this._gl, this.validateShaderPrograms)
+        return (0, os.e)(ss, this._gl, this.validateShaderPrograms)
       }
-      _preparePipelineContextAsync(ss, Ms, qs, Ps, Ys, bs, gs, vs, Fs, zs, Xs) {
-        const ds = (0, as.C)(this._gl);
-        return ds._contextWasLost = this._contextWasLost, ds.validateShaderPrograms = this.validateShaderPrograms, ds._createShaderProgramInjection = this._createShaderProgram.bind(this), ds.createRawShaderProgramInjection = this.createRawShaderProgram.bind(this), ds.createShaderProgramInjection = this.createShaderProgram.bind(this), ds.loadFileInjection = this._loadFile.bind(this), (0, as.n)(ss, Ms, qs, Ps, Ys, bs, gs, vs, Fs, zs, Xs)
+      _preparePipelineContextAsync(ss, Cs, ts, ks, Es, Ps, Os, zs, hs, ps, xs) {
+        const Ds = (0, os.A)(this._gl);
+        return Ds._contextWasLost = this._contextWasLost, Ds.validateShaderPrograms = this.validateShaderPrograms, Ds._createShaderProgramInjection = this._createShaderProgram.bind(this), Ds.createRawShaderProgramInjection = this.createRawShaderProgram.bind(this), Ds.createShaderProgramInjection = this.createShaderProgram.bind(this), Ds.loadFileInjection = this._loadFile.bind(this), (0, os.i)(ss, Cs, ts, ks, Es, Ps, Os, zs, hs, ps, xs)
       }
-      _createShaderProgram(ss, Ms, qs, Ps) {
-        let Ys = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        return (0, as.b)(ss, Ms, qs, Ps, Ys)
+      _createShaderProgram(ss, Cs, ts, ks) {
+        let Es = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        return (0, os.b)(ss, Cs, ts, ks, Es)
       }
       _isRenderingStateCompiled(ss) {
-        return !this._isDisposed && (0, as.k)(ss, this._gl, this.validateShaderPrograms)
+        return !this._isDisposed && (0, os.f)(ss, this._gl, this.validateShaderPrograms)
       }
-      _executeWhenRenderingStateIsCompiled(ss, Ms) {
-        (0, as.f)(ss, Ms)
+      _executeWhenRenderingStateIsCompiled(ss, Cs) {
+        (0, os.d)(ss, Cs)
       }
-      getUniforms(ss, Ms) {
-        const qs = new Array,
-          Ps = ss;
-        for (let as = 0; as < Ms.length; as++) qs.push(this._gl.getUniformLocation(Ps.program, Ms[as]));
-        return qs
+      getUniforms(ss, Cs) {
+        const ts = new Array,
+          ks = ss;
+        for (let os = 0; os < Cs.length; os++) ts.push(this._gl.getUniformLocation(ks.program, Cs[os]));
+        return ts
       }
-      getAttributes(ss, Ms) {
-        const qs = [],
-          Ps = ss;
-        for (let Ys = 0; Ys < Ms.length; Ys++) try {
-          qs.push(this._gl.getAttribLocation(Ps.program, Ms[Ys]))
-        } catch (as) {
-          qs.push(-1)
+      getAttributes(ss, Cs) {
+        const ts = [],
+          ks = ss;
+        for (let Es = 0; Es < Cs.length; Es++) try {
+          ts.push(this._gl.getAttribLocation(ks.program, Cs[Es]))
+        } catch (os) {
+          ts.push(-1)
         }
-        return qs
+        return ts
       }
       enableEffect(ss) {
-        (ss = null !== ss && (0, bs.d)(ss) ? ss.effect : ss) && ss !== this._currentEffect && (this._stencilStateComposer.stencilMaterial = void 0, this.bindSamplers(ss), this._currentEffect = ss, ss.onBind && ss.onBind(ss), ss._onBindObservable && ss._onBindObservable.notifyObservers(ss))
+        (ss = null !== ss && (0, Ps.d)(ss) ? ss.effect : ss) && ss !== this._currentEffect && (this._stencilStateComposer.stencilMaterial = void 0, this.bindSamplers(ss), this._currentEffect = ss, ss.onBind && ss.onBind(ss), ss._onBindObservable && ss._onBindObservable.notifyObservers(ss))
       }
-      setInt(ss, Ms) {
-        return !!ss && (this._gl.uniform1i(ss, Ms), !0)
+      setInt(ss, Cs) {
+        return !!ss && (this._gl.uniform1i(ss, Cs), !0)
       }
-      setInt2(ss, Ms, qs) {
-        return !!ss && (this._gl.uniform2i(ss, Ms, qs), !0)
+      setInt2(ss, Cs, ts) {
+        return !!ss && (this._gl.uniform2i(ss, Cs, ts), !0)
       }
-      setInt3(ss, Ms, qs, Ps) {
-        return !!ss && (this._gl.uniform3i(ss, Ms, qs, Ps), !0)
+      setInt3(ss, Cs, ts, ks) {
+        return !!ss && (this._gl.uniform3i(ss, Cs, ts, ks), !0)
       }
-      setInt4(ss, Ms, qs, Ps, as) {
-        return !!ss && (this._gl.uniform4i(ss, Ms, qs, Ps, as), !0)
+      setInt4(ss, Cs, ts, ks, os) {
+        return !!ss && (this._gl.uniform4i(ss, Cs, ts, ks, os), !0)
       }
-      setIntArray(ss, Ms) {
-        return !!ss && (this._gl.uniform1iv(ss, Ms), !0)
+      setIntArray(ss, Cs) {
+        return !!ss && (this._gl.uniform1iv(ss, Cs), !0)
       }
-      setIntArray2(ss, Ms) {
-        return !(!ss || Ms.length % 2 !== 0) && (this._gl.uniform2iv(ss, Ms), !0)
+      setIntArray2(ss, Cs) {
+        return !(!ss || Cs.length % 2 !== 0) && (this._gl.uniform2iv(ss, Cs), !0)
       }
-      setIntArray3(ss, Ms) {
-        return !(!ss || Ms.length % 3 !== 0) && (this._gl.uniform3iv(ss, Ms), !0)
+      setIntArray3(ss, Cs) {
+        return !(!ss || Cs.length % 3 !== 0) && (this._gl.uniform3iv(ss, Cs), !0)
       }
-      setIntArray4(ss, Ms) {
-        return !(!ss || Ms.length % 4 !== 0) && (this._gl.uniform4iv(ss, Ms), !0)
+      setIntArray4(ss, Cs) {
+        return !(!ss || Cs.length % 4 !== 0) && (this._gl.uniform4iv(ss, Cs), !0)
       }
-      setUInt(ss, Ms) {
-        return !!ss && (this._gl.uniform1ui(ss, Ms), !0)
+      setUInt(ss, Cs) {
+        return !!ss && (this._gl.uniform1ui(ss, Cs), !0)
       }
-      setUInt2(ss, Ms, qs) {
-        return !!ss && (this._gl.uniform2ui(ss, Ms, qs), !0)
+      setUInt2(ss, Cs, ts) {
+        return !!ss && (this._gl.uniform2ui(ss, Cs, ts), !0)
       }
-      setUInt3(ss, Ms, qs, Ps) {
-        return !!ss && (this._gl.uniform3ui(ss, Ms, qs, Ps), !0)
+      setUInt3(ss, Cs, ts, ks) {
+        return !!ss && (this._gl.uniform3ui(ss, Cs, ts, ks), !0)
       }
-      setUInt4(ss, Ms, qs, Ps, as) {
-        return !!ss && (this._gl.uniform4ui(ss, Ms, qs, Ps, as), !0)
+      setUInt4(ss, Cs, ts, ks, os) {
+        return !!ss && (this._gl.uniform4ui(ss, Cs, ts, ks, os), !0)
       }
-      setUIntArray(ss, Ms) {
-        return !!ss && (this._gl.uniform1uiv(ss, Ms), !0)
+      setUIntArray(ss, Cs) {
+        return !!ss && (this._gl.uniform1uiv(ss, Cs), !0)
       }
-      setUIntArray2(ss, Ms) {
-        return !(!ss || Ms.length % 2 !== 0) && (this._gl.uniform2uiv(ss, Ms), !0)
+      setUIntArray2(ss, Cs) {
+        return !(!ss || Cs.length % 2 !== 0) && (this._gl.uniform2uiv(ss, Cs), !0)
       }
-      setUIntArray3(ss, Ms) {
-        return !(!ss || Ms.length % 3 !== 0) && (this._gl.uniform3uiv(ss, Ms), !0)
+      setUIntArray3(ss, Cs) {
+        return !(!ss || Cs.length % 3 !== 0) && (this._gl.uniform3uiv(ss, Cs), !0)
       }
-      setUIntArray4(ss, Ms) {
-        return !(!ss || Ms.length % 4 !== 0) && (this._gl.uniform4uiv(ss, Ms), !0)
+      setUIntArray4(ss, Cs) {
+        return !(!ss || Cs.length % 4 !== 0) && (this._gl.uniform4uiv(ss, Cs), !0)
       }
-      setArray(ss, Ms) {
-        return !!ss && (!(Ms.length < 1) && (this._gl.uniform1fv(ss, Ms), !0))
+      setArray(ss, Cs) {
+        return !!ss && (!(Cs.length < 1) && (this._gl.uniform1fv(ss, Cs), !0))
       }
-      setArray2(ss, Ms) {
-        return !(!ss || Ms.length % 2 !== 0) && (this._gl.uniform2fv(ss, Ms), !0)
+      setArray2(ss, Cs) {
+        return !(!ss || Cs.length % 2 !== 0) && (this._gl.uniform2fv(ss, Cs), !0)
       }
-      setArray3(ss, Ms) {
-        return !(!ss || Ms.length % 3 !== 0) && (this._gl.uniform3fv(ss, Ms), !0)
+      setArray3(ss, Cs) {
+        return !(!ss || Cs.length % 3 !== 0) && (this._gl.uniform3fv(ss, Cs), !0)
       }
-      setArray4(ss, Ms) {
-        return !(!ss || Ms.length % 4 !== 0) && (this._gl.uniform4fv(ss, Ms), !0)
+      setArray4(ss, Cs) {
+        return !(!ss || Cs.length % 4 !== 0) && (this._gl.uniform4fv(ss, Cs), !0)
       }
-      setMatrices(ss, Ms) {
-        return !!ss && (this._gl.uniformMatrix4fv(ss, !1, Ms), !0)
+      setMatrices(ss, Cs) {
+        return !!ss && (this._gl.uniformMatrix4fv(ss, !1, Cs), !0)
       }
-      setMatrix3x3(ss, Ms) {
-        return !!ss && (this._gl.uniformMatrix3fv(ss, !1, Ms), !0)
+      setMatrix3x3(ss, Cs) {
+        return !!ss && (this._gl.uniformMatrix3fv(ss, !1, Cs), !0)
       }
-      setMatrix2x2(ss, Ms) {
-        return !!ss && (this._gl.uniformMatrix2fv(ss, !1, Ms), !0)
+      setMatrix2x2(ss, Cs) {
+        return !!ss && (this._gl.uniformMatrix2fv(ss, !1, Cs), !0)
       }
-      setFloat(ss, Ms) {
-        return !!ss && (this._gl.uniform1f(ss, Ms), !0)
+      setFloat(ss, Cs) {
+        return !!ss && (this._gl.uniform1f(ss, Cs), !0)
       }
-      setFloat2(ss, Ms, qs) {
-        return !!ss && (this._gl.uniform2f(ss, Ms, qs), !0)
+      setFloat2(ss, Cs, ts) {
+        return !!ss && (this._gl.uniform2f(ss, Cs, ts), !0)
       }
-      setFloat3(ss, Ms, qs, Ps) {
-        return !!ss && (this._gl.uniform3f(ss, Ms, qs, Ps), !0)
+      setFloat3(ss, Cs, ts, ks) {
+        return !!ss && (this._gl.uniform3f(ss, Cs, ts, ks), !0)
       }
-      setFloat4(ss, Ms, qs, Ps, as) {
-        return !!ss && (this._gl.uniform4f(ss, Ms, qs, Ps, as), !0)
+      setFloat4(ss, Cs, ts, ks, os) {
+        return !!ss && (this._gl.uniform4f(ss, Cs, ts, ks, os), !0)
       }
       _applyColorWriteState() {
         if (this._colorWriteChanged) {
@@ -2337,52 +2337,52 @@ export const modules = {
       wipeCaches(ss) {
         this.preventCacheWipeBetweenFrames && !ss || (this._currentEffect = null, this._viewportCached.x = 0, this._viewportCached.y = 0, this._viewportCached.z = 0, this._viewportCached.w = 0, this._unbindVertexArrayObject(), ss && (this._currentProgram = null, this.resetTextureCache(), this._stencilStateComposer.reset(), this._depthCullingState.reset(), this._depthCullingState.depthFunc = this._gl.LEQUAL, this._alphaState.reset(), this._resetAlphaMode(), this._colorWrite = !0, this._colorWriteChanged = !0, this._unpackFlipYCached = null, this._gl.pixelStorei(this._gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, this._gl.NONE), this._gl.pixelStorei(this._gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), this._mustWipeVertexAttributes = !0, this.unbindAllAttributes()), this._resetVertexBufferBinding(), this._cachedIndexBuffer = null, this._cachedEffectForVertexBuffers = null, this.bindIndexBuffer(null))
       }
-      _getSamplingParameters(ss, Ms) {
-        const qs = this._gl;
-        let Ps = qs.NEAREST,
-          as = qs.NEAREST,
-          Ys = !1;
+      _getSamplingParameters(ss, Cs) {
+        const ts = this._gl;
+        let ks = ts.NEAREST,
+          os = ts.NEAREST,
+          Es = !1;
         switch (ss) {
           case 11:
-            Ps = qs.LINEAR, as = Ms ? qs.LINEAR_MIPMAP_NEAREST : qs.LINEAR;
+            ks = ts.LINEAR, os = Cs ? ts.LINEAR_MIPMAP_NEAREST : ts.LINEAR;
             break;
           case 3:
-            Ps = qs.LINEAR, Ys = !0, as = Ms ? qs.LINEAR_MIPMAP_LINEAR : qs.LINEAR;
+            ks = ts.LINEAR, Es = !0, os = Cs ? ts.LINEAR_MIPMAP_LINEAR : ts.LINEAR;
             break;
           case 8:
-            Ys = !0, Ps = qs.NEAREST, as = Ms ? qs.NEAREST_MIPMAP_LINEAR : qs.NEAREST;
+            Es = !0, ks = ts.NEAREST, os = Cs ? ts.NEAREST_MIPMAP_LINEAR : ts.NEAREST;
             break;
           case 4:
-            Ps = qs.NEAREST, as = Ms ? qs.NEAREST_MIPMAP_NEAREST : qs.NEAREST;
+            ks = ts.NEAREST, os = Cs ? ts.NEAREST_MIPMAP_NEAREST : ts.NEAREST;
             break;
           case 5:
-            Ps = qs.NEAREST, as = Ms ? qs.LINEAR_MIPMAP_NEAREST : qs.LINEAR;
+            ks = ts.NEAREST, os = Cs ? ts.LINEAR_MIPMAP_NEAREST : ts.LINEAR;
             break;
           case 6:
-            Ys = !0, Ps = qs.NEAREST, as = Ms ? qs.LINEAR_MIPMAP_LINEAR : qs.LINEAR;
+            Es = !0, ks = ts.NEAREST, os = Cs ? ts.LINEAR_MIPMAP_LINEAR : ts.LINEAR;
             break;
           case 7:
-            Ps = qs.NEAREST, as = qs.LINEAR;
+            ks = ts.NEAREST, os = ts.LINEAR;
             break;
           case 1:
-            Ps = qs.NEAREST, as = qs.NEAREST;
+            ks = ts.NEAREST, os = ts.NEAREST;
             break;
           case 9:
-            Ps = qs.LINEAR, as = Ms ? qs.NEAREST_MIPMAP_NEAREST : qs.NEAREST;
+            ks = ts.LINEAR, os = Cs ? ts.NEAREST_MIPMAP_NEAREST : ts.NEAREST;
             break;
           case 10:
-            Ys = !0, Ps = qs.LINEAR, as = Ms ? qs.NEAREST_MIPMAP_LINEAR : qs.NEAREST;
+            Es = !0, ks = ts.LINEAR, os = Cs ? ts.NEAREST_MIPMAP_LINEAR : ts.NEAREST;
             break;
           case 2:
-            Ps = qs.LINEAR, as = qs.LINEAR;
+            ks = ts.LINEAR, os = ts.LINEAR;
             break;
           case 12:
-            Ps = qs.LINEAR, as = qs.NEAREST
+            ks = ts.LINEAR, os = ts.NEAREST
         }
         return {
-          min: as,
-          mag: Ps,
-          hasMipMaps: Ys
+          min: os,
+          mag: ks,
+          hasMipMaps: Es
         }
       }
       _createTexture() {
@@ -2391,93 +2391,93 @@ export const modules = {
         return ss
       }
       _createHardwareTexture() {
-        return new Bs.d(this._createTexture(), this._gl)
+        return new fs.d(this._createTexture(), this._gl)
       }
-      _createInternalTexture(ss, Ms) {
-        let qs, Ps, as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Ys = !1,
-          bs = 0,
-          vs = 3,
-          Fs = 5,
-          zs = !1,
-          Xs = 1,
-          ds = !1,
-          os = 0,
-          Bs = !1;
-        void 0 !== Ms && "object" === typeof Ms ? (qs = !!Ms.generateMipMaps, Ys = !!Ms.createMipMaps, bs = void 0 === Ms.type ? 0 : Ms.type, vs = void 0 === Ms.samplingMode ? 3 : Ms.samplingMode, Fs = void 0 === Ms.format ? 5 : Ms.format, zs = void 0 !== Ms.useSRGBBuffer && Ms.useSRGBBuffer, Xs = Ms.samples ?? 1, Ps = Ms.label, ds = !!Ms.createMSAATexture, os = Ms.comparisonFunction || 0, Bs = !!Ms.isCube) : qs = !!Ms, zs && (zs = this._caps.supportSRGBBuffers && (this.tO > 1 || this.isWebGPU)), (1 !== bs || this._caps.textureFloatLinearFiltering) && (2 !== bs || this._caps.textureHalfFloatLinearFiltering) || (vs = 1), 1 !== bs || this._caps.textureFloat || (bs = 0, gs.e.Warn("Float textures are not supported. Type forced to TEXTURETYPE_UNSIGNED_BYTE"));
-        const is = (0, ts.e)(Fs),
-          Ds = (0, ts.b)(Fs),
-          Gs = this._gl,
-          Zs = new Os.e(this, as),
-          Us = ss.width || ss,
-          Qs = ss.height || ss,
-          Ws = ss.depth || 0,
-          Es = ss.layers || 0,
-          cs = this._getSamplingParameters(vs, (qs || Ys) && !is),
-          Ss = 0 !== Es ? Gs.TEXTURE_2D_ARRAY : 0 !== Ws ? Gs.TEXTURE_3D : Bs ? Gs.TEXTURE_CUBE_MAP : Gs.TEXTURE_2D,
-          ps = is ? this._getInternalFormatFromDepthTextureFormat(Fs, !0, Ds) : this._getRGBABufferInternalSizedFormat(bs, Fs, zs),
-          Hs = is ? Ds ? Gs.DEPTH_STENCIL : Gs.DEPTH_COMPONENT : this._getInternalFormat(Fs),
-          Ks = is ? this._getWebGLTextureTypeFromDepthTextureFormat(Fs) : this._getWebGLTextureType(bs);
-        if (this._bindTextureDirectly(Ss, Zs), 0 !== Es) Zs.is2DArray = !0, Gs.texImage3D(Ss, 0, ps, Us, Qs, Es, 0, Hs, Ks, null);
-        else if (0 !== Ws) Zs.is3D = !0, Gs.texImage3D(Ss, 0, ps, Us, Qs, Ws, 0, Hs, Ks, null);
-        else if (Bs) {
-          Zs.isCube = !0;
-          for (let ss = 0; ss < 6; ss++) Gs.texImage2D(Gs.TEXTURE_CUBE_MAP_POSITIVE_X + ss, 0, ps, Us, Qs, 0, Hs, Ks, null)
-        } else Gs.texImage2D(Ss, 0, ps, Us, Qs, 0, Hs, Ks, null);
-        if (Gs.texParameteri(Ss, Gs.TEXTURE_MAG_FILTER, cs.mag), Gs.texParameteri(Ss, Gs.TEXTURE_MIN_FILTER, cs.min), Gs.texParameteri(Ss, Gs.TEXTURE_WRAP_S, Gs.CLAMP_TO_EDGE), Gs.texParameteri(Ss, Gs.TEXTURE_WRAP_T, Gs.CLAMP_TO_EDGE), is && this.tO > 1 && (0 === os ? (Gs.texParameteri(Ss, Gs.TEXTURE_COMPARE_FUNC, 515), Gs.texParameteri(Ss, Gs.TEXTURE_COMPARE_MODE, Gs.NONE)) : (Gs.texParameteri(Ss, Gs.TEXTURE_COMPARE_FUNC, os), Gs.texParameteri(Ss, Gs.TEXTURE_COMPARE_MODE, Gs.COMPARE_REF_TO_TEXTURE))), (qs || Ys) && this._gl.generateMipmap(Ss), this._bindTextureDirectly(Ss, null), Zs._useSRGBBuffer = zs, Zs.baseWidth = Us, Zs.baseHeight = Qs, Zs.width = Us, Zs.height = Qs, Zs.depth = Es || Ws, Zs.isReady = !0, Zs.samples = Xs, Zs.generateMipMaps = qs, Zs.samplingMode = vs, Zs.type = bs, Zs.format = Fs, Zs.label = Ps, Zs.comparisonFunction = os, this._internalTexturesCache.push(Zs), ds) {
+      _createInternalTexture(ss, Cs) {
+        let ts, ks, os = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          Es = !1,
+          Ps = 0,
+          zs = 3,
+          hs = 5,
+          ps = !1,
+          xs = 1,
+          Ds = !1,
+          qs = 0,
+          fs = !1;
+        void 0 !== Cs && "object" === typeof Cs ? (ts = !!Cs.generateMipMaps, Es = !!Cs.createMipMaps, Ps = void 0 === Cs.type ? 0 : Cs.type, zs = void 0 === Cs.samplingMode ? 3 : Cs.samplingMode, hs = void 0 === Cs.format ? 5 : Cs.format, ps = void 0 !== Cs.useSRGBBuffer && Cs.useSRGBBuffer, xs = Cs.samples ?? 1, ks = Cs.label, Ds = !!Cs.createMSAATexture, qs = Cs.comparisonFunction || 0, fs = !!Cs.isCube) : ts = !!Cs, ps && (ps = this._caps.supportSRGBBuffers && (this.LH > 1 || this.isWebGPU)), (1 !== Ps || this._caps.textureFloatLinearFiltering) && (2 !== Ps || this._caps.textureHalfFloatLinearFiltering) || (zs = 1), 1 !== Ps || this._caps.textureFloat || (Ps = 0, Os.e.Warn("Float textures are not supported. Type forced to TEXTURETYPE_UNSIGNED_BYTE"));
+        const Ts = (0, ws.i)(hs),
+          Ms = (0, ws.e)(hs),
+          Xs = this._gl,
+          As = new Hs.e(this, os),
+          Ss = ss.width || ss,
+          us = ss.height || ss,
+          ns = ss.depth || 0,
+          vs = ss.layers || 0,
+          ls = this._getSamplingParameters(zs, (ts || Es) && !Ts),
+          Vs = 0 !== vs ? Xs.TEXTURE_2D_ARRAY : 0 !== ns ? Xs.TEXTURE_3D : fs ? Xs.TEXTURE_CUBE_MAP : Xs.TEXTURE_2D,
+          Gs = Ts ? this._getInternalFormatFromDepthTextureFormat(hs, !0, Ms) : this._getRGBABufferInternalSizedFormat(Ps, hs, ps),
+          as = Ts ? Ms ? Xs.DEPTH_STENCIL : Xs.DEPTH_COMPONENT : this._getInternalFormat(hs),
+          Fs = Ts ? this._getWebGLTextureTypeFromDepthTextureFormat(hs) : this._getWebGLTextureType(Ps);
+        if (this._bindTextureDirectly(Vs, As), 0 !== vs) As.is2DArray = !0, Xs.texImage3D(Vs, 0, Gs, Ss, us, vs, 0, as, Fs, null);
+        else if (0 !== ns) As.is3D = !0, Xs.texImage3D(Vs, 0, Gs, Ss, us, ns, 0, as, Fs, null);
+        else if (fs) {
+          As.isCube = !0;
+          for (let ss = 0; ss < 6; ss++) Xs.texImage2D(Xs.TEXTURE_CUBE_MAP_POSITIVE_X + ss, 0, Gs, Ss, us, 0, as, Fs, null)
+        } else Xs.texImage2D(Vs, 0, Gs, Ss, us, 0, as, Fs, null);
+        if (Xs.texParameteri(Vs, Xs.TEXTURE_MAG_FILTER, ls.mag), Xs.texParameteri(Vs, Xs.TEXTURE_MIN_FILTER, ls.min), Xs.texParameteri(Vs, Xs.TEXTURE_WRAP_S, Xs.CLAMP_TO_EDGE), Xs.texParameteri(Vs, Xs.TEXTURE_WRAP_T, Xs.CLAMP_TO_EDGE), Ts && this.LH > 1 && (0 === qs ? (Xs.texParameteri(Vs, Xs.TEXTURE_COMPARE_FUNC, 515), Xs.texParameteri(Vs, Xs.TEXTURE_COMPARE_MODE, Xs.NONE)) : (Xs.texParameteri(Vs, Xs.TEXTURE_COMPARE_FUNC, qs), Xs.texParameteri(Vs, Xs.TEXTURE_COMPARE_MODE, Xs.COMPARE_REF_TO_TEXTURE))), (ts || Es) && this._gl.generateMipmap(Vs), this._bindTextureDirectly(Vs, null), As._useSRGBBuffer = ps, As.baseWidth = Ss, As.baseHeight = us, As.width = Ss, As.height = us, As.depth = vs || ns, As.isReady = !0, As.samples = xs, As.generateMipMaps = ts, As.samplingMode = zs, As.type = Ps, As.format = hs, As.label = ks, As.comparisonFunction = qs, this._internalTexturesCache.push(As), Ds) {
           let ss;
-          if (ss = (0, ts.e)(Zs.format) ? this._setupFramebufferDepthAttachments((0, ts.b)(Zs.format), 19 !== Zs.format, Zs.width, Zs.height, Xs, Zs.format, !0) : this._createRenderBuffer(Zs.width, Zs.height, Xs, -1, this._getRGBABufferInternalSizedFormat(Zs.type, Zs.format, Zs._useSRGBBuffer), -1), !ss) throw new Error("Unable to create render buffer");
-          Zs._autoMSAAManagement = !0;
-          let Ms = Zs._hardwareTexture;
-          Ms || (Ms = Zs._hardwareTexture = this._createHardwareTexture()), Ms.addMSAARenderBuffer(ss)
+          if (ss = (0, ws.i)(As.format) ? this._setupFramebufferDepthAttachments((0, ws.e)(As.format), 19 !== As.format, As.width, As.height, xs, As.format, !0) : this._createRenderBuffer(As.width, As.height, xs, -1, this._getRGBABufferInternalSizedFormat(As.type, As.format, As._useSRGBBuffer), -1), !ss) throw new Error("Unable to create render buffer");
+          As._autoMSAAManagement = !0;
+          let Cs = As._hardwareTexture;
+          Cs || (Cs = As._hardwareTexture = this._createHardwareTexture()), Cs.addMSAARenderBuffer(ss)
         }
-        return Zs
+        return As
       }
-      _getUseSRGBBuffer(ss, Ms) {
-        return ss && this._caps.supportSRGBBuffers && (this.tO > 1 || Ms)
+      _getUseSRGBBuffer(ss, Cs) {
+        return ss && this._caps.supportSRGBBuffers && (this.LH > 1 || Cs)
       }
-      createTexture(ss, Ms, qs, Ps) {
-        var as = this;
-        let Ys = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          bs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          gs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-          vs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-          Fs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-          zs = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-          Xs = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : null,
-          ds = arguments.length > 11 ? arguments[11] : void 0,
-          os = arguments.length > 12 ? arguments[12] : void 0,
-          Bs = arguments.length > 13 ? arguments[13] : void 0,
-          is = arguments.length > 14 ? arguments[14] : void 0;
-        return this._createTextureBase(ss, Ms, qs, Ps, Ys, bs, gs, (function() {
-          for (var ss = arguments.length, Ms = new Array(ss), qs = 0; qs < ss; qs++) Ms[qs] = arguments[qs];
-          return as._prepareWebGLTexture(...Ms, zs)
-        }), ((ss, Ms, qs, as, Ys, bs) => {
-          const gs = this._gl,
-            vs = qs.width === ss && qs.height === Ms;
-          Ys._creationFlags = Bs ?? 0;
-          const Fs = this._getTexImageParametersForCreateTexture(Ys.format, Ys._useSRGBBuffer);
-          if (vs) return gs.texImage2D(gs.TEXTURE_2D, 0, Fs.internalFormat, Fs.format, Fs.type, qs), !1;
-          const zs = this._caps.maxTextureSize;
-          if (qs.width > zs || qs.height > zs || !this._supportsHardwareTextureRescaling) return this._prepareWorkingCanvas(), !(!this._workingCanvas || !this._workingContext) && (this._workingCanvas.width = ss, this._workingCanvas.height = Ms, this._workingContext.drawImage(qs, 0, 0, qs.width, qs.height, 0, 0, ss, Ms), gs.texImage2D(gs.TEXTURE_2D, 0, Fs.internalFormat, Fs.format, Fs.type, this._workingCanvas), Ys.width = ss, Ys.height = Ms, !1);
+      createTexture(ss, Cs, ts, ks) {
+        var os = this;
+        let Es = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          Ps = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          Os = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+          zs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+          hs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+          ps = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+          xs = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : null,
+          Ds = arguments.length > 11 ? arguments[11] : void 0,
+          qs = arguments.length > 12 ? arguments[12] : void 0,
+          fs = arguments.length > 13 ? arguments[13] : void 0,
+          Ts = arguments.length > 14 ? arguments[14] : void 0;
+        return this._createTextureBase(ss, Cs, ts, ks, Es, Ps, Os, (function() {
+          for (var ss = arguments.length, Cs = new Array(ss), ts = 0; ts < ss; ts++) Cs[ts] = arguments[ts];
+          return os._prepareWebGLTexture(...Cs, ps)
+        }), ((ss, Cs, ts, os, Es, Ps) => {
+          const Os = this._gl,
+            zs = ts.width === ss && ts.height === Cs;
+          Es._creationFlags = fs ?? 0;
+          const hs = this._getTexImageParametersForCreateTexture(Es.format, Es._useSRGBBuffer);
+          if (zs) return Os.texImage2D(Os.TEXTURE_2D, 0, hs.internalFormat, hs.format, hs.type, ts), !1;
+          const ps = this._caps.maxTextureSize;
+          if (ts.width > ps || ts.height > ps || !this._supportsHardwareTextureRescaling) return this._prepareWorkingCanvas(), !(!this._workingCanvas || !this._workingContext) && (this._workingCanvas.width = ss, this._workingCanvas.height = Cs, this._workingContext.drawImage(ts, 0, 0, ts.width, ts.height, 0, 0, ss, Cs), Os.texImage2D(Os.TEXTURE_2D, 0, hs.internalFormat, hs.format, hs.type, this._workingCanvas), Es.width = ss, Es.height = Cs, !1);
           {
-            const ss = new Os.e(this, 2);
-            this._bindTextureDirectly(gs.TEXTURE_2D, ss, !0), gs.texImage2D(gs.TEXTURE_2D, 0, Fs.internalFormat, Fs.format, Fs.type, qs), this._rescaleTexture(ss, Ys, Ps, Fs.format, (() => {
-              this._releaseTexture(ss), this._bindTextureDirectly(gs.TEXTURE_2D, Ys, !0), bs()
+            const ss = new Hs.e(this, 2);
+            this._bindTextureDirectly(Os.TEXTURE_2D, ss, !0), Os.texImage2D(Os.TEXTURE_2D, 0, hs.internalFormat, hs.format, hs.type, ts), this._rescaleTexture(ss, Es, ks, hs.format, (() => {
+              this._releaseTexture(ss), this._bindTextureDirectly(Os.TEXTURE_2D, Es, !0), Ps()
             }))
           }
           return !0
-        }), vs, Fs, zs, Xs, ds, os, is)
+        }), zs, hs, ps, xs, Ds, qs, Ts)
       }
-      _getTexImageParametersForCreateTexture(ss, Ms) {
-        let qs, Ps;
-        return 1 === this.tO ? (qs = this._getInternalFormat(ss, Ms), Ps = qs) : (qs = this._getInternalFormat(ss, !1), Ps = this._getRGBABufferInternalSizedFormat(0, ss, Ms)), {
-          internalFormat: Ps,
-          format: qs,
+      _getTexImageParametersForCreateTexture(ss, Cs) {
+        let ts, ks;
+        return 1 === this.LH ? (ts = this._getInternalFormat(ss, Cs), ks = ts) : (ts = this._getInternalFormat(ss, !1), ks = this._getRGBABufferInternalSizedFormat(0, ss, Cs)), {
+          internalFormat: ks,
+          format: ts,
           type: this._gl.UNSIGNED_BYTE
         }
       }
-      _rescaleTexture(ss, Ms, qs, Ps, as) {}
+      _rescaleTexture(ss, Cs, ts, ks, os) {}
       _unpackFlipY(ss) {
         this._unpackFlipYCached !== ss && (this._gl.pixelStorei(this._gl.UNPACK_FLIP_Y_WEBGL, ss ? 1 : 0), this.enableUnpackFlipYCached && (this._unpackFlipYCached = ss))
       }
@@ -2487,226 +2487,226 @@ export const modules = {
       _getTextureTarget(ss) {
         return ss.isCube ? this._gl.TEXTURE_CUBE_MAP : ss.is3D ? this._gl.TEXTURE_3D : ss.is2DArray || ss.isMultiview ? this._gl.TEXTURE_2D_ARRAY : this._gl.TEXTURE_2D
       }
-      updateTextureSamplingMode(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Ps = this._getTextureTarget(Ms),
-          as = this._getSamplingParameters(ss, Ms.useMipMaps || qs);
-        this._setTextureParameterInteger(Ps, this._gl.TEXTURE_MAG_FILTER, as.mag, Ms), this._setTextureParameterInteger(Ps, this._gl.TEXTURE_MIN_FILTER, as.min), qs && as.hasMipMaps && (Ms.generateMipMaps = !0, this._gl.generateMipmap(Ps)), this._bindTextureDirectly(Ps, null), Ms.samplingMode = ss
+      updateTextureSamplingMode(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const ks = this._getTextureTarget(Cs),
+          os = this._getSamplingParameters(ss, Cs.useMipMaps || ts);
+        this._setTextureParameterInteger(ks, this._gl.TEXTURE_MAG_FILTER, os.mag, Cs), this._setTextureParameterInteger(ks, this._gl.TEXTURE_MIN_FILTER, os.min), ts && os.hasMipMaps && (Cs.generateMipMaps = !0, this._gl.generateMipmap(ks)), this._bindTextureDirectly(ks, null), Cs.samplingMode = ss
       }
-      updateTextureDimensions(ss, Ms, qs) {}
-      updateTextureWrappingMode(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        const as = this._getTextureTarget(ss);
-        null !== Ms && (this._setTextureParameterInteger(as, this._gl.TEXTURE_WRAP_S, this._getTextureWrapMode(Ms), ss), ss._cachedWrapU = Ms), null !== qs && (this._setTextureParameterInteger(as, this._gl.TEXTURE_WRAP_T, this._getTextureWrapMode(qs), ss), ss._cachedWrapV = qs), (ss.is2DArray || ss.is3D) && null !== Ps && (this._setTextureParameterInteger(as, this._gl.TEXTURE_WRAP_R, this._getTextureWrapMode(Ps), ss), ss._cachedWrapR = Ps), this._bindTextureDirectly(as, null)
+      updateTextureDimensions(ss, Cs, ts) {}
+      updateTextureWrappingMode(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        const os = this._getTextureTarget(ss);
+        null !== Cs && (this._setTextureParameterInteger(os, this._gl.TEXTURE_WRAP_S, this._getTextureWrapMode(Cs), ss), ss._cachedWrapU = Cs), null !== ts && (this._setTextureParameterInteger(os, this._gl.TEXTURE_WRAP_T, this._getTextureWrapMode(ts), ss), ss._cachedWrapV = ts), (ss.is2DArray || ss.is3D) && null !== ks && (this._setTextureParameterInteger(os, this._gl.TEXTURE_WRAP_R, this._getTextureWrapMode(ks), ss), ss._cachedWrapR = ks), this._bindTextureDirectly(os, null)
       }
-      _uploadCompressedDataToTextureDirectly(ss, Ms, qs, Ps, as) {
-        let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        const gs = this._gl;
-        let vs = gs.TEXTURE_2D;
-        if (ss.isCube && (vs = gs.TEXTURE_CUBE_MAP_POSITIVE_X + Ys), ss._useSRGBBuffer) switch (Ms) {
+      _uploadCompressedDataToTextureDirectly(ss, Cs, ts, ks, os) {
+        let Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Ps = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+        const Os = this._gl;
+        let zs = Os.TEXTURE_2D;
+        if (ss.isCube && (zs = Os.TEXTURE_CUBE_MAP_POSITIVE_X + Es), ss._useSRGBBuffer) switch (Cs) {
           case 37492:
           case 36196:
-            this._caps.etc2 ? Ms = gs.COMPRESSED_SRGB8_ETC2 : ss._useSRGBBuffer = !1;
+            this._caps.etc2 ? Cs = Os.COMPRESSED_SRGB8_ETC2 : ss._useSRGBBuffer = !1;
             break;
           case 37496:
-            this._caps.etc2 ? Ms = gs.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC : ss._useSRGBBuffer = !1;
+            this._caps.etc2 ? Cs = Os.COMPRESSED_SRGB8_ALPHA8_ETC2_EAC : ss._useSRGBBuffer = !1;
             break;
           case 36492:
-            Ms = gs.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT;
+            Cs = Os.COMPRESSED_SRGB_ALPHA_BPTC_UNORM_EXT;
             break;
           case 37808:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR;
             break;
           case 37809:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR;
             break;
           case 37810:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR;
             break;
           case 37811:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR;
             break;
           case 37812:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR;
             break;
           case 37813:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR;
             break;
           case 37814:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR;
             break;
           case 37815:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR;
             break;
           case 37816:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR;
             break;
           case 37817:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR;
             break;
           case 37818:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR;
             break;
           case 37819:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR;
             break;
           case 37820:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR;
             break;
           case 37821:
-            Ms = gs.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR;
+            Cs = Os.COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR;
             break;
           case 33776:
-            this._caps.s3tc_srgb ? Ms = gs.COMPRESSED_SRGB_S3TC_DXT1_EXT : ss._useSRGBBuffer = !1;
+            this._caps.s3tc_srgb ? Cs = Os.COMPRESSED_SRGB_S3TC_DXT1_EXT : ss._useSRGBBuffer = !1;
             break;
           case 33777:
-            this._caps.s3tc_srgb ? Ms = gs.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT : ss._useSRGBBuffer = !1;
+            this._caps.s3tc_srgb ? Cs = Os.COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT : ss._useSRGBBuffer = !1;
             break;
           case 33779:
-            this._caps.s3tc_srgb ? Ms = gs.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT : ss._useSRGBBuffer = !1;
+            this._caps.s3tc_srgb ? Cs = Os.COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT : ss._useSRGBBuffer = !1;
             break;
           default:
             ss._useSRGBBuffer = !1
         }
         if (ss.generateMipMaps) {
-          const Ys = ss._hardwareTexture;
-          Ys.memoryAllocated || (gs.texStorage2D(ss.isCube ? gs.TEXTURE_CUBE_MAP : gs.TEXTURE_2D, Math.floor(Math.log2(Math.max(qs, Ps))) + 1, Ms, ss.width, ss.height), Ys.memoryAllocated = !0), this._gl.compressedTexSubImage2D(vs, bs, 0, 0, qs, Ps, Ms, as)
-        } else this._gl.compressedTexImage2D(vs, bs, Ms, qs, Ps, 0, as)
+          const Es = ss._hardwareTexture;
+          Es.memoryAllocated || (Os.texStorage2D(ss.isCube ? Os.TEXTURE_CUBE_MAP : Os.TEXTURE_2D, Math.floor(Math.log2(Math.max(ts, ks))) + 1, Cs, ss.width, ss.height), Es.memoryAllocated = !0), this._gl.compressedTexSubImage2D(zs, Ps, 0, 0, ts, ks, Cs, os)
+        } else this._gl.compressedTexImage2D(zs, Ps, Cs, ts, ks, 0, os)
       }
-      _uploadDataToTextureDirectly(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          as = arguments.length > 4 ? arguments[4] : void 0,
-          Ys = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const bs = this._gl,
-          gs = this._getWebGLTextureType(ss.type),
-          vs = this._getInternalFormat(ss.format),
-          Fs = void 0 === as ? this._getRGBABufferInternalSizedFormat(ss.type, ss.format, ss._useSRGBBuffer) : this._getInternalFormat(as, ss._useSRGBBuffer);
+      _uploadDataToTextureDirectly(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          os = arguments.length > 4 ? arguments[4] : void 0,
+          Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const Ps = this._gl,
+          Os = this._getWebGLTextureType(ss.type),
+          zs = this._getInternalFormat(ss.format),
+          hs = void 0 === os ? this._getRGBABufferInternalSizedFormat(ss.type, ss.format, ss._useSRGBBuffer) : this._getInternalFormat(os, ss._useSRGBBuffer);
         this._unpackFlipY(ss.invertY);
-        let zs = bs.TEXTURE_2D;
-        ss.isCube && (zs = bs.TEXTURE_CUBE_MAP_POSITIVE_X + qs);
-        const Xs = Math.round(Math.log(ss.width) * Math.LOG2E),
-          ds = Math.round(Math.log(ss.height) * Math.LOG2E),
-          os = Ys ? ss.width : Math.pow(2, Math.max(Xs - Ps, 0)),
-          Bs = Ys ? ss.height : Math.pow(2, Math.max(ds - Ps, 0));
-        bs.texImage2D(zs, Ps, Fs, os, Bs, 0, vs, gs, Ms)
+        let ps = Ps.TEXTURE_2D;
+        ss.isCube && (ps = Ps.TEXTURE_CUBE_MAP_POSITIVE_X + ts);
+        const xs = Math.round(Math.log(ss.width) * Math.LOG2E),
+          Ds = Math.round(Math.log(ss.height) * Math.LOG2E),
+          qs = Es ? ss.width : Math.pow(2, Math.max(xs - ks, 0)),
+          fs = Es ? ss.height : Math.pow(2, Math.max(Ds - ks, 0));
+        Ps.texImage2D(ps, ks, hs, qs, fs, 0, zs, Os, Cs)
       }
-      updateTextureData(ss, Ms, qs, Ps, as, Ys) {
-        let bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
-          gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          vs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const Fs = this._gl,
-          zs = this._getWebGLTextureType(ss.type),
-          Xs = this._getInternalFormat(ss.format);
+      updateTextureData(ss, Cs, ts, ks, os, Es) {
+        let Ps = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
+          Os = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          zs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const hs = this._gl,
+          ps = this._getWebGLTextureType(ss.type),
+          xs = this._getInternalFormat(ss.format);
         this._unpackFlipY(ss.invertY);
-        let ds = Fs.TEXTURE_2D,
-          os = Fs.TEXTURE_2D;
-        ss.isCube && (os = Fs.TEXTURE_CUBE_MAP_POSITIVE_X + bs, ds = Fs.TEXTURE_CUBE_MAP), this._bindTextureDirectly(ds, ss, !0), Fs.texSubImage2D(os, gs, qs, Ps, as, Ys, Xs, zs, Ms), vs && this._gl.generateMipmap(os), this._bindTextureDirectly(ds, null)
+        let Ds = hs.TEXTURE_2D,
+          qs = hs.TEXTURE_2D;
+        ss.isCube && (qs = hs.TEXTURE_CUBE_MAP_POSITIVE_X + Ps, Ds = hs.TEXTURE_CUBE_MAP), this._bindTextureDirectly(Ds, ss, !0), hs.texSubImage2D(qs, Os, ts, ks, os, Es, xs, ps, Cs), zs && this._gl.generateMipmap(qs), this._bindTextureDirectly(Ds, null)
       }
-      _uploadArrayBufferViewToTexture(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const as = this._gl,
-          Ys = ss.isCube ? as.TEXTURE_CUBE_MAP : as.TEXTURE_2D;
-        this._bindTextureDirectly(Ys, ss, !0), this._uploadDataToTextureDirectly(ss, Ms, qs, Ps), this._bindTextureDirectly(Ys, null, !0)
+      _uploadArrayBufferViewToTexture(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const os = this._gl,
+          Es = ss.isCube ? os.TEXTURE_CUBE_MAP : os.TEXTURE_2D;
+        this._bindTextureDirectly(Es, ss, !0), this._uploadDataToTextureDirectly(ss, Cs, ts, ks), this._bindTextureDirectly(Es, null, !0)
       }
-      _prepareWebGLTextureContinuation(ss, Ms, qs, Ps, as) {
-        const Ys = this._gl;
-        if (!Ys) return;
-        const bs = this._getSamplingParameters(as, !qs);
-        Ys.texParameteri(Ys.TEXTURE_2D, Ys.TEXTURE_MAG_FILTER, bs.mag), Ys.texParameteri(Ys.TEXTURE_2D, Ys.TEXTURE_MIN_FILTER, bs.min), qs || Ps || Ys.generateMipmap(Ys.TEXTURE_2D), this._bindTextureDirectly(Ys.TEXTURE_2D, null), Ms && Ms.removePendingData(ss), ss.onLoadedObservable.notifyObservers(ss), ss.onLoadedObservable.clear()
+      _prepareWebGLTextureContinuation(ss, Cs, ts, ks, os) {
+        const Es = this._gl;
+        if (!Es) return;
+        const Ps = this._getSamplingParameters(os, !ts);
+        Es.texParameteri(Es.TEXTURE_2D, Es.TEXTURE_MAG_FILTER, Ps.mag), Es.texParameteri(Es.TEXTURE_2D, Es.TEXTURE_MIN_FILTER, Ps.min), ts || ks || Es.generateMipmap(Es.TEXTURE_2D), this._bindTextureDirectly(Es.TEXTURE_2D, null), Cs && Cs.removePendingData(ss), ss.onLoadedObservable.notifyObservers(ss), ss.onLoadedObservable.clear()
       }
-      _prepareWebGLTexture(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs) {
-        const zs = this.getCaps().maxTextureSize,
-          Xs = Math.min(zs, this.needPOTTextures ? (0, os.e)(Ps.width, zs) : Ps.width),
-          ds = Math.min(zs, this.needPOTTextures ? (0, os.e)(Ps.height, zs) : Ps.height),
-          Bs = this._gl;
-        Bs && (ss._hardwareTexture ? (this._bindTextureDirectly(Bs.TEXTURE_2D, ss, !0), this._unpackFlipY(void 0 === as || !!as), ss.baseWidth = Ps.width, ss.baseHeight = Ps.height, ss.width = Xs, ss.height = ds, ss.isReady = !0, ss.type = -1 !== ss.type ? ss.type : 0, ss.format = -1 !== ss.format ? ss.format : Fs ?? (".jpg" !== Ms || ss._useSRGBBuffer ? 5 : 4), gs(Xs, ds, Ps, Ms, ss, (() => {
-          this._prepareWebGLTextureContinuation(ss, qs, Ys, bs, vs)
-        })) || this._prepareWebGLTextureContinuation(ss, qs, Ys, bs, vs)) : qs && qs.removePendingData(ss))
+      _prepareWebGLTexture(ss, Cs, ts, ks, os, Es, Ps, Os, zs, hs) {
+        const ps = this.getCaps().maxTextureSize,
+          xs = Math.min(ps, this.needPOTTextures ? (0, qs.e)(ks.width, ps) : ks.width),
+          Ds = Math.min(ps, this.needPOTTextures ? (0, qs.e)(ks.height, ps) : ks.height),
+          fs = this._gl;
+        fs && (ss._hardwareTexture ? (this._bindTextureDirectly(fs.TEXTURE_2D, ss, !0), this._unpackFlipY(void 0 === os || !!os), ss.baseWidth = ks.width, ss.baseHeight = ks.height, ss.width = xs, ss.height = Ds, ss.isReady = !0, ss.type = -1 !== ss.type ? ss.type : 0, ss.format = -1 !== ss.format ? ss.format : hs ?? (".jpg" !== Cs || ss._useSRGBBuffer ? 5 : 4), Os(xs, Ds, ks, Cs, ss, (() => {
+          this._prepareWebGLTextureContinuation(ss, ts, Es, Ps, zs)
+        })) || this._prepareWebGLTextureContinuation(ss, ts, Es, Ps, zs)) : ts && ts.removePendingData(ss))
       }
-      _getInternalFormatFromDepthTextureFormat(ss, Ms, qs) {
-        const Ps = this._gl;
-        if (!Ms) return Ps.STENCIL_INDEX8;
-        let as = qs ? Ps.DEPTH_STENCIL : Ps.DEPTH_COMPONENT;
-        return this.tO > 1 ? 15 === ss ? as = Ps.DEPTH_COMPONENT16 : 16 === ss ? as = Ps.DEPTH_COMPONENT24 : 17 === ss || 13 === ss ? as = qs ? Ps.DEPTH24_STENCIL8 : Ps.DEPTH_COMPONENT24 : 14 === ss ? as = Ps.DEPTH_COMPONENT32F : 18 === ss && (as = qs ? Ps.DEPTH32F_STENCIL8 : Ps.DEPTH_COMPONENT32F) : as = Ps.DEPTH_COMPONENT16, as
+      _getInternalFormatFromDepthTextureFormat(ss, Cs, ts) {
+        const ks = this._gl;
+        if (!Cs) return ks.STENCIL_INDEX8;
+        let os = ts ? ks.DEPTH_STENCIL : ks.DEPTH_COMPONENT;
+        return this.LH > 1 ? 15 === ss ? os = ks.DEPTH_COMPONENT16 : 16 === ss ? os = ks.DEPTH_COMPONENT24 : 17 === ss || 13 === ss ? os = ts ? ks.DEPTH24_STENCIL8 : ks.DEPTH_COMPONENT24 : 14 === ss ? os = ks.DEPTH_COMPONENT32F : 18 === ss && (os = ts ? ks.DEPTH32F_STENCIL8 : ks.DEPTH_COMPONENT32F) : os = ks.DEPTH_COMPONENT16, os
       }
       _getWebGLTextureTypeFromDepthTextureFormat(ss) {
-        const Ms = this._gl;
-        let qs = Ms.UNSIGNED_INT;
-        return 15 === ss ? qs = Ms.UNSIGNED_SHORT : 17 === ss || 13 === ss ? qs = Ms.UNSIGNED_INT_24_8 : 14 === ss ? qs = Ms.FLOAT : 18 === ss ? qs = Ms.FLOAT_32_UNSIGNED_INT_24_8_REV : 19 === ss && (qs = Ms.UNSIGNED_BYTE), qs
+        const Cs = this._gl;
+        let ts = Cs.UNSIGNED_INT;
+        return 15 === ss ? ts = Cs.UNSIGNED_SHORT : 17 === ss || 13 === ss ? ts = Cs.UNSIGNED_INT_24_8 : 14 === ss ? ts = Cs.FLOAT : 18 === ss ? ts = Cs.FLOAT_32_UNSIGNED_INT_24_8_REV : 19 === ss && (ts = Cs.UNSIGNED_BYTE), ts
       }
-      _setupFramebufferDepthAttachments(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-          Ys = arguments.length > 5 ? arguments[5] : void 0,
-          bs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const gs = this._gl;
-        Ys = Ys ?? (ss ? 13 : 14);
-        const vs = this._getInternalFormatFromDepthTextureFormat(Ys, Ms, ss);
-        return ss && Ms ? this._createRenderBuffer(qs, Ps, as, gs.DEPTH_STENCIL, vs, bs ? -1 : gs.DEPTH_STENCIL_ATTACHMENT) : Ms ? this._createRenderBuffer(qs, Ps, as, vs, vs, bs ? -1 : gs.DEPTH_ATTACHMENT) : ss ? this._createRenderBuffer(qs, Ps, as, vs, vs, bs ? -1 : gs.STENCIL_ATTACHMENT) : null
+      _setupFramebufferDepthAttachments(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+          Es = arguments.length > 5 ? arguments[5] : void 0,
+          Ps = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const Os = this._gl;
+        Es = Es ?? (ss ? 13 : 14);
+        const zs = this._getInternalFormatFromDepthTextureFormat(Es, Cs, ss);
+        return ss && Cs ? this._createRenderBuffer(ts, ks, os, Os.DEPTH_STENCIL, zs, Ps ? -1 : Os.DEPTH_STENCIL_ATTACHMENT) : Cs ? this._createRenderBuffer(ts, ks, os, zs, zs, Ps ? -1 : Os.DEPTH_ATTACHMENT) : ss ? this._createRenderBuffer(ts, ks, os, zs, zs, Ps ? -1 : Os.STENCIL_ATTACHMENT) : null
       }
-      _createRenderBuffer(ss, Ms, qs, Ps, as, Ys) {
-        let bs = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-        const gs = this._gl.createRenderbuffer();
-        return this._updateRenderBuffer(gs, ss, Ms, qs, Ps, as, Ys, bs)
+      _createRenderBuffer(ss, Cs, ts, ks, os, Es) {
+        let Ps = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+        const Os = this._gl.createRenderbuffer();
+        return this._updateRenderBuffer(Os, ss, Cs, ts, ks, os, Es, Ps)
       }
-      _updateRenderBuffer(ss, Ms, qs, Ps, as, Ys, bs) {
-        let gs = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
-        const vs = this._gl;
-        return vs.bindRenderbuffer(vs.RENDERBUFFER, ss), Ps > 1 && vs.renderbufferStorageMultisample ? vs.renderbufferStorageMultisample(vs.RENDERBUFFER, Ps, Ys, Ms, qs) : vs.renderbufferStorage(vs.RENDERBUFFER, as, Ms, qs), -1 !== bs && vs.framebufferRenderbuffer(vs.FRAMEBUFFER, bs, vs.RENDERBUFFER, ss), gs && vs.bindRenderbuffer(vs.RENDERBUFFER, null), ss
+      _updateRenderBuffer(ss, Cs, ts, ks, os, Es, Ps) {
+        let Os = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const zs = this._gl;
+        return zs.bindRenderbuffer(zs.RENDERBUFFER, ss), ks > 1 && zs.renderbufferStorageMultisample ? zs.renderbufferStorageMultisample(zs.RENDERBUFFER, ks, Es, Cs, ts) : zs.renderbufferStorage(zs.RENDERBUFFER, os, Cs, ts), -1 !== Ps && zs.framebufferRenderbuffer(zs.FRAMEBUFFER, Ps, zs.RENDERBUFFER, ss), Os && zs.bindRenderbuffer(zs.RENDERBUFFER, null), ss
       }
       _releaseTexture(ss) {
         this._deleteTexture(ss._hardwareTexture), this.unbindAllTextures();
-        const Ms = this._internalTexturesCache.indexOf(ss); - 1 !== Ms && this._internalTexturesCache.splice(Ms, 1), ss._lodTextureHigh && ss._lodTextureHigh.dispose(), ss._lodTextureMid && ss._lodTextureMid.dispose(), ss._lodTextureLow && ss._lodTextureLow.dispose(), ss._irradianceTexture && ss._irradianceTexture.dispose()
+        const Cs = this._internalTexturesCache.indexOf(ss); - 1 !== Cs && this._internalTexturesCache.splice(Cs, 1), ss._lodTextureHigh && ss._lodTextureHigh.dispose(), ss._lodTextureMid && ss._lodTextureMid.dispose(), ss._lodTextureLow && ss._lodTextureLow.dispose(), ss._irradianceTexture && ss._irradianceTexture.dispose()
       }
       _deleteTexture(ss) {
         ss?.release()
       }
       _setProgram(ss) {
-        this._currentProgram !== ss && ((0, as.q)(ss, this._gl), this._currentProgram = ss)
+        this._currentProgram !== ss && ((0, os.l)(ss, this._gl), this._currentProgram = ss)
       }
       bindSamplers(ss) {
-        const Ms = ss.getPipelineContext();
-        this._setProgram(Ms.program);
-        const qs = ss.getSamplers();
-        for (let Ps = 0; Ps < qs.length; Ps++) {
-          const Ms = ss.getUniform(qs[Ps]);
-          Ms && (this._boundUniforms[Ps] = Ms)
+        const Cs = ss.getPipelineContext();
+        this._setProgram(Cs.program);
+        const ts = ss.getSamplers();
+        for (let ks = 0; ks < ts.length; ks++) {
+          const Cs = ss.getUniform(ts[ks]);
+          Cs && (this._boundUniforms[ks] = Cs)
         }
         this._currentEffect = null
       }
       _activateCurrentTexture() {
         this._currentTextureChannel !== this._activeChannel && (this._gl.activeTexture(this._gl.TEXTURE0 + this._activeChannel), this._currentTextureChannel = this._activeChannel)
       }
-      _bindTextureDirectly(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          as = !1;
-        const Ys = Ms && Ms._associatedChannel > -1;
-        qs && Ys && (this._activeChannel = Ms._associatedChannel);
-        if (this._boundTexturesCache[this._activeChannel] !== Ms || Ps) {
-          if (this._activateCurrentTexture(), Ms && Ms.isMultiview) throw gs.e.Error(["_bindTextureDirectly called with a multiview texture!", ss, Ms]), "_bindTextureDirectly called with a multiview texture!";
-          this._gl.bindTexture(ss, Ms?._hardwareTexture?.underlyingResource ?? null), this._boundTexturesCache[this._activeChannel] = Ms, Ms && (Ms._associatedChannel = this._activeChannel)
-        } else qs && (as = !0, this._activateCurrentTexture());
-        return Ys && !qs && this._bindSamplerUniformToChannel(Ms._associatedChannel, this._activeChannel), as
+      _bindTextureDirectly(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          ks = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          os = !1;
+        const Es = Cs && Cs._associatedChannel > -1;
+        ts && Es && (this._activeChannel = Cs._associatedChannel);
+        if (this._boundTexturesCache[this._activeChannel] !== Cs || ks) {
+          if (this._activateCurrentTexture(), Cs && Cs.isMultiview) throw Os.e.Error(["_bindTextureDirectly called with a multiview texture!", ss, Cs]), "_bindTextureDirectly called with a multiview texture!";
+          this._gl.bindTexture(ss, Cs?._hardwareTexture?.underlyingResource ?? null), this._boundTexturesCache[this._activeChannel] = Cs, Cs && (Cs._associatedChannel = this._activeChannel)
+        } else ts && (os = !0, this._activateCurrentTexture());
+        return Es && !ts && this._bindSamplerUniformToChannel(Cs._associatedChannel, this._activeChannel), os
       }
-      _bindTexture(ss, Ms, qs) {
+      _bindTexture(ss, Cs, ts) {
         if (void 0 === ss) return;
-        Ms && (Ms._associatedChannel = ss), this._activeChannel = ss;
-        const Ps = Ms ? this._getTextureTarget(Ms) : this._gl.TEXTURE_2D;
-        this._bindTextureDirectly(Ps, Ms)
+        Cs && (Cs._associatedChannel = ss), this._activeChannel = ss;
+        const ks = Cs ? this._getTextureTarget(Cs) : this._gl.TEXTURE_2D;
+        this._bindTextureDirectly(ks, Cs)
       }
       unbindAllTextures() {
-        for (let ss = 0; ss < this._maxSimultaneousTextures; ss++) this._activeChannel = ss, this._bindTextureDirectly(this._gl.TEXTURE_2D, null), this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null), this.tO > 1 && (this._bindTextureDirectly(this._gl.TEXTURE_3D, null), this._bindTextureDirectly(this._gl.TEXTURE_2D_ARRAY, null))
+        for (let ss = 0; ss < this._maxSimultaneousTextures; ss++) this._activeChannel = ss, this._bindTextureDirectly(this._gl.TEXTURE_2D, null), this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null), this.LH > 1 && (this._bindTextureDirectly(this._gl.TEXTURE_3D, null), this._bindTextureDirectly(this._gl.TEXTURE_2D_ARRAY, null))
       }
-      setTexture(ss, Ms, qs, Ps) {
-        void 0 !== ss && (Ms && (this._boundUniforms[ss] = Ms), this._setTexture(ss, qs))
+      setTexture(ss, Cs, ts, ks) {
+        void 0 !== ss && (Cs && (this._boundUniforms[ss] = Cs), this._setTexture(ss, ts))
       }
-      _bindSamplerUniformToChannel(ss, Ms) {
-        const qs = this._boundUniforms[ss];
-        qs && qs._currentState !== Ms && (this._gl.uniform1i(qs, Ms), qs._currentState = Ms)
+      _bindSamplerUniformToChannel(ss, Cs) {
+        const ts = this._boundUniforms[ss];
+        ts && ts._currentState !== Cs && (this._gl.uniform1i(ts, Cs), ts._currentState = Cs)
       }
       _getTextureWrapMode(ss) {
         switch (ss) {
@@ -2719,62 +2719,62 @@ export const modules = {
         }
         return this._gl.REPEAT
       }
-      _setTexture(ss, Ms) {
-        let qs, Ps = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          as = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (!Ms) return null != this._boundTexturesCache[ss] && (this._activeChannel = ss, this._bindTextureDirectly(this._gl.TEXTURE_2D, null), this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null), this.tO > 1 && (this._bindTextureDirectly(this._gl.TEXTURE_3D, null), this._bindTextureDirectly(this._gl.TEXTURE_2D_ARRAY, null))), !1;
-        if (Ms.video) {
+      _setTexture(ss, Cs) {
+        let ts, ks = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          os = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (!Cs) return null != this._boundTexturesCache[ss] && (this._activeChannel = ss, this._bindTextureDirectly(this._gl.TEXTURE_2D, null), this._bindTextureDirectly(this._gl.TEXTURE_CUBE_MAP, null), this.LH > 1 && (this._bindTextureDirectly(this._gl.TEXTURE_3D, null), this._bindTextureDirectly(this._gl.TEXTURE_2D_ARRAY, null))), !1;
+        if (Cs.video) {
           this._activeChannel = ss;
-          const qs = Ms.getInternalTexture();
-          qs && (qs._associatedChannel = ss), Ms.update()
-        } else if (4 === Ms.delayLoadState) return Ms.delayLoad(), !1;
-        qs = as ? Ms.depthStencilTexture : Ms.isReady() ? Ms.getInternalTexture() : Ms.isCube ? this.emptyCubeTexture : Ms.is3D ? this.emptyTexture3D : Ms.is2DArray ? this.emptyTexture2DArray : this.emptyTexture, !Ps && qs && (qs._associatedChannel = ss);
-        let Ys = !0;
-        this._boundTexturesCache[ss] === qs && (Ps || this._bindSamplerUniformToChannel(qs._associatedChannel, ss), Ys = !1), this._activeChannel = ss;
-        const bs = this._getTextureTarget(qs);
-        if (Ys && this._bindTextureDirectly(bs, qs, Ps), qs && !qs.isMultiview) {
-          if (qs.isCube && qs._cachedCoordinatesMode !== Ms.coordinatesMode) {
-            qs._cachedCoordinatesMode = Ms.coordinatesMode;
-            const ss = 3 !== Ms.coordinatesMode && 5 !== Ms.coordinatesMode ? 1 : 0;
-            Ms.wrapU = ss, Ms.wrapV = ss
+          const ts = Cs.getInternalTexture();
+          ts && (ts._associatedChannel = ss), Cs.update()
+        } else if (4 === Cs.delayLoadState) return Cs.delayLoad(), !1;
+        ts = os ? Cs.depthStencilTexture : Cs.isReady() ? Cs.getInternalTexture() : Cs.isCube ? this.emptyCubeTexture : Cs.is3D ? this.emptyTexture3D : Cs.is2DArray ? this.emptyTexture2DArray : this.emptyTexture, !ks && ts && (ts._associatedChannel = ss);
+        let Es = !0;
+        this._boundTexturesCache[ss] === ts && (ks || this._bindSamplerUniformToChannel(ts._associatedChannel, ss), Es = !1), this._activeChannel = ss;
+        const Ps = this._getTextureTarget(ts);
+        if (Es && this._bindTextureDirectly(Ps, ts, ks), ts && !ts.isMultiview) {
+          if (ts.isCube && ts._cachedCoordinatesMode !== Cs.coordinatesMode) {
+            ts._cachedCoordinatesMode = Cs.coordinatesMode;
+            const ss = 3 !== Cs.coordinatesMode && 5 !== Cs.coordinatesMode ? 1 : 0;
+            Cs.wrapU = ss, Cs.wrapV = ss
           }
-          qs._cachedWrapU !== Ms.wrapU && (qs._cachedWrapU = Ms.wrapU, this._setTextureParameterInteger(bs, this._gl.TEXTURE_WRAP_S, this._getTextureWrapMode(Ms.wrapU), qs)), qs._cachedWrapV !== Ms.wrapV && (qs._cachedWrapV = Ms.wrapV, this._setTextureParameterInteger(bs, this._gl.TEXTURE_WRAP_T, this._getTextureWrapMode(Ms.wrapV), qs)), qs.is3D && qs._cachedWrapR !== Ms.wrapR && (qs._cachedWrapR = Ms.wrapR, this._setTextureParameterInteger(bs, this._gl.TEXTURE_WRAP_R, this._getTextureWrapMode(Ms.wrapR), qs)), this._setAnisotropicLevel(bs, qs, Ms.anisotropicFilteringLevel)
+          ts._cachedWrapU !== Cs.wrapU && (ts._cachedWrapU = Cs.wrapU, this._setTextureParameterInteger(Ps, this._gl.TEXTURE_WRAP_S, this._getTextureWrapMode(Cs.wrapU), ts)), ts._cachedWrapV !== Cs.wrapV && (ts._cachedWrapV = Cs.wrapV, this._setTextureParameterInteger(Ps, this._gl.TEXTURE_WRAP_T, this._getTextureWrapMode(Cs.wrapV), ts)), ts.is3D && ts._cachedWrapR !== Cs.wrapR && (ts._cachedWrapR = Cs.wrapR, this._setTextureParameterInteger(Ps, this._gl.TEXTURE_WRAP_R, this._getTextureWrapMode(Cs.wrapR), ts)), this._setAnisotropicLevel(Ps, ts, Cs.anisotropicFilteringLevel)
         }
         return !0
       }
-      setTextureArray(ss, Ms, qs, Ps) {
-        if (void 0 !== ss && Ms) {
-          this._textureUnits && this._textureUnits.length === qs.length || (this._textureUnits = new Int32Array(qs.length));
-          for (let Ms = 0; Ms < qs.length; Ms++) {
-            const Ps = qs[Ms].getInternalTexture();
-            Ps ? (this._textureUnits[Ms] = ss + Ms, Ps._associatedChannel = ss + Ms) : this._textureUnits[Ms] = -1
+      setTextureArray(ss, Cs, ts, ks) {
+        if (void 0 !== ss && Cs) {
+          this._textureUnits && this._textureUnits.length === ts.length || (this._textureUnits = new Int32Array(ts.length));
+          for (let Cs = 0; Cs < ts.length; Cs++) {
+            const ks = ts[Cs].getInternalTexture();
+            ks ? (this._textureUnits[Cs] = ss + Cs, ks._associatedChannel = ss + Cs) : this._textureUnits[Cs] = -1
           }
-          this._gl.uniform1iv(Ms, this._textureUnits);
-          for (let ss = 0; ss < qs.length; ss++) this._setTexture(this._textureUnits[ss], qs[ss], !0)
+          this._gl.uniform1iv(Cs, this._textureUnits);
+          for (let ss = 0; ss < ts.length; ss++) this._setTexture(this._textureUnits[ss], ts[ss], !0)
         }
       }
-      _setAnisotropicLevel(ss, Ms, qs) {
-        const Ps = this._caps.textureAnisotropicFilterExtension;
-        11 !== Ms.samplingMode && 3 !== Ms.samplingMode && 2 !== Ms.samplingMode && (qs = 1), Ps && Ms._cachedAnisotropicFilteringLevel !== qs && (this._setTextureParameterFloat(ss, Ps.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(qs, this._caps.maxAnisotropy), Ms), Ms._cachedAnisotropicFilteringLevel = qs)
+      _setAnisotropicLevel(ss, Cs, ts) {
+        const ks = this._caps.textureAnisotropicFilterExtension;
+        11 !== Cs.samplingMode && 3 !== Cs.samplingMode && 2 !== Cs.samplingMode && (ts = 1), ks && Cs._cachedAnisotropicFilteringLevel !== ts && (this._setTextureParameterFloat(ss, ks.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(ts, this._caps.maxAnisotropy), Cs), Cs._cachedAnisotropicFilteringLevel = ts)
       }
-      _setTextureParameterFloat(ss, Ms, qs, Ps) {
-        this._bindTextureDirectly(ss, Ps, !0, !0), this._gl.texParameterf(ss, Ms, qs)
+      _setTextureParameterFloat(ss, Cs, ts, ks) {
+        this._bindTextureDirectly(ss, ks, !0, !0), this._gl.texParameterf(ss, Cs, ts)
       }
-      _setTextureParameterInteger(ss, Ms, qs, Ps) {
-        Ps && this._bindTextureDirectly(ss, Ps, !0, !0), this._gl.texParameteri(ss, Ms, qs)
+      _setTextureParameterInteger(ss, Cs, ts, ks) {
+        ks && this._bindTextureDirectly(ss, ks, !0, !0), this._gl.texParameteri(ss, Cs, ts)
       }
       unbindAllAttributes() {
         if (this._mustWipeVertexAttributes) {
           this._mustWipeVertexAttributes = !1;
           for (let ss = 0; ss < this._caps.maxVertexAttribs; ss++) this.disableAttributeByIndex(ss)
         } else
-          for (let ss = 0, Ms = this._vertexAttribArraysEnabled.length; ss < Ms; ss++) ss >= this._caps.maxVertexAttribs || !this._vertexAttribArraysEnabled[ss] || this.disableAttributeByIndex(ss)
+          for (let ss = 0, Cs = this._vertexAttribArraysEnabled.length; ss < Cs; ss++) ss >= this._caps.maxVertexAttribs || !this._vertexAttribArraysEnabled[ss] || this.disableAttributeByIndex(ss)
       }
       releaseEffects() {
         this._compiledEffects = {}, this.onReleaseEffectsObservable.notifyObservers(this)
       }
       dispose() {
-        (0, vs.j)() && this._renderingCanvas && (this._renderingCanvas.removeEventListener("webglcontextlost", this._onContextLost), this._onContextRestored && this._renderingCanvas.removeEventListener("webglcontextrestored", this._onContextRestored)), super.dispose(), this._dummyFramebuffer && this._gl.deleteFramebuffer(this._dummyFramebuffer), this.unbindAllAttributes(), this._boundUniforms = {}, this._workingCanvas = null, this._workingContext = null, this._currentBufferPointers.length = 0, this._currentProgram = null, this._creationOptions.loseContextOnDispose && this._gl.getExtension("WEBGL_lose_context")?.loseContext(), (0, as.z)(this._gl)
+        (0, zs.h)() && this._renderingCanvas && (this._renderingCanvas.removeEventListener("webglcontextlost", this._onContextLost), this._onContextRestored && this._renderingCanvas.removeEventListener("webglcontextrestored", this._onContextRestored)), super.dispose(), this._dummyFramebuffer && this._gl.deleteFramebuffer(this._dummyFramebuffer), this.unbindAllAttributes(), this._boundUniforms = {}, this._workingCanvas = null, this._workingContext = null, this._currentBufferPointers.length = 0, this._currentProgram = null, this._creationOptions.loseContextOnDispose && this._gl.getExtension("WEBGL_lose_context")?.loseContext(), (0, os.z)(this._gl)
       }
       attachContextLostEvent(ss) {
         this._renderingCanvas && this._renderingCanvas.addEventListener("webglcontextlost", ss, !1)
@@ -2792,23 +2792,23 @@ export const modules = {
         return this._webGLVersion > 1 ? this._caps.colorBufferFloat : this._canRenderToFramebuffer(2)
       }
       _canRenderToFramebuffer(ss) {
-        const Ms = this._gl;
-        for (; Ms.getError() !== Ms.NO_ERROR;);
-        let qs = !0;
-        const Ps = Ms.createTexture();
-        Ms.bindTexture(Ms.TEXTURE_2D, Ps), Ms.texImage2D(Ms.TEXTURE_2D, 0, this._getRGBABufferInternalSizedFormat(ss), 1, 1, 0, Ms.RGBA, this._getWebGLTextureType(ss), null), Ms.texParameteri(Ms.TEXTURE_2D, Ms.TEXTURE_MIN_FILTER, Ms.NEAREST), Ms.texParameteri(Ms.TEXTURE_2D, Ms.TEXTURE_MAG_FILTER, Ms.NEAREST);
-        const as = Ms.createFramebuffer();
-        Ms.bindFramebuffer(Ms.FRAMEBUFFER, as), Ms.framebufferTexture2D(Ms.FRAMEBUFFER, Ms.COLOR_ATTACHMENT0, Ms.TEXTURE_2D, Ps, 0);
-        const Ys = Ms.checkFramebufferStatus(Ms.FRAMEBUFFER);
-        if (qs = qs && Ys === Ms.FRAMEBUFFER_COMPLETE, qs = qs && Ms.getError() === Ms.NO_ERROR, qs && (Ms.clear(Ms.COLOR_BUFFER_BIT), qs = qs && Ms.getError() === Ms.NO_ERROR), qs) {
-          Ms.bindFramebuffer(Ms.FRAMEBUFFER, null);
-          const ss = Ms.RGBA,
-            Ps = Ms.UNSIGNED_BYTE,
-            as = new Uint8Array(4);
-          Ms.readPixels(0, 0, 1, 1, ss, Ps, as), qs = qs && Ms.getError() === Ms.NO_ERROR
+        const Cs = this._gl;
+        for (; Cs.getError() !== Cs.NO_ERROR;);
+        let ts = !0;
+        const ks = Cs.createTexture();
+        Cs.bindTexture(Cs.TEXTURE_2D, ks), Cs.texImage2D(Cs.TEXTURE_2D, 0, this._getRGBABufferInternalSizedFormat(ss), 1, 1, 0, Cs.RGBA, this._getWebGLTextureType(ss), null), Cs.texParameteri(Cs.TEXTURE_2D, Cs.TEXTURE_MIN_FILTER, Cs.NEAREST), Cs.texParameteri(Cs.TEXTURE_2D, Cs.TEXTURE_MAG_FILTER, Cs.NEAREST);
+        const os = Cs.createFramebuffer();
+        Cs.bindFramebuffer(Cs.FRAMEBUFFER, os), Cs.framebufferTexture2D(Cs.FRAMEBUFFER, Cs.COLOR_ATTACHMENT0, Cs.TEXTURE_2D, ks, 0);
+        const Es = Cs.checkFramebufferStatus(Cs.FRAMEBUFFER);
+        if (ts = ts && Es === Cs.FRAMEBUFFER_COMPLETE, ts = ts && Cs.getError() === Cs.NO_ERROR, ts && (Cs.clear(Cs.COLOR_BUFFER_BIT), ts = ts && Cs.getError() === Cs.NO_ERROR), ts) {
+          Cs.bindFramebuffer(Cs.FRAMEBUFFER, null);
+          const ss = Cs.RGBA,
+            ks = Cs.UNSIGNED_BYTE,
+            os = new Uint8Array(4);
+          Cs.readPixels(0, 0, 1, 1, ss, ks, os), ts = ts && Cs.getError() === Cs.NO_ERROR
         }
-        for (Ms.deleteTexture(Ps), Ms.deleteFramebuffer(as), Ms.bindFramebuffer(Ms.FRAMEBUFFER, null); !qs && Ms.getError() !== Ms.NO_ERROR;);
-        return qs
+        for (Cs.deleteTexture(ks), Cs.deleteFramebuffer(os), Cs.bindFramebuffer(Cs.FRAMEBUFFER, null); !ts && Cs.getError() !== Cs.NO_ERROR;);
+        return ts
       }
       _getWebGLTextureType(ss) {
         if (1 === this._webGLVersion) {
@@ -2865,57 +2865,57 @@ export const modules = {
         return this._gl.UNSIGNED_BYTE
       }
       _getInternalFormat(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          qs = Ms ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA;
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          ts = Cs ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA;
         switch (ss) {
           case 0:
-            qs = this._gl.ALPHA;
+            ts = this._gl.ALPHA;
             break;
           case 1:
-            qs = this._gl.LUMINANCE;
+            ts = this._gl.LUMINANCE;
             break;
           case 2:
-            qs = this._gl.LUMINANCE_ALPHA;
+            ts = this._gl.LUMINANCE_ALPHA;
             break;
           case 6:
           case 33322:
           case 36760:
-            qs = this._gl.RED;
+            ts = this._gl.RED;
             break;
           case 7:
           case 33324:
           case 36761:
-            qs = this._gl.RG;
+            ts = this._gl.RG;
             break;
           case 4:
           case 32852:
           case 36762:
-            qs = Ms ? this._glSRGBExtensionValues.SRGB : this._gl.RGB;
+            ts = Cs ? this._glSRGBExtensionValues.SRGB : this._gl.RGB;
             break;
           case 5:
           case 32859:
           case 36763:
-            qs = Ms ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA
+            ts = Cs ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA
         }
         if (this._webGLVersion > 1) switch (ss) {
           case 8:
-            qs = this._gl.RED_INTEGER;
+            ts = this._gl.RED_INTEGER;
             break;
           case 9:
-            qs = this._gl.RG_INTEGER;
+            ts = this._gl.RG_INTEGER;
             break;
           case 10:
-            qs = this._gl.RGB_INTEGER;
+            ts = this._gl.RGB_INTEGER;
             break;
           case 11:
-            qs = this._gl.RGBA_INTEGER
+            ts = this._gl.RGBA_INTEGER
         }
-        return qs
+        return ts
       }
-      _getRGBABufferInternalSizedFormat(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      _getRGBABufferInternalSizedFormat(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
         if (1 === this._webGLVersion) {
-          if (void 0 !== Ms) switch (Ms) {
+          if (void 0 !== Cs) switch (Cs) {
             case 0:
               return this._gl.ALPHA;
             case 1:
@@ -2923,13 +2923,13 @@ export const modules = {
             case 2:
               return this._gl.LUMINANCE_ALPHA;
             case 4:
-              return qs ? this._glSRGBExtensionValues.SRGB : this._gl.RGB
+              return ts ? this._glSRGBExtensionValues.SRGB : this._gl.RGB
           }
           return this._gl.RGBA
         }
         switch (ss) {
           case 3:
-            switch (Ms) {
+            switch (Cs) {
               case 6:
                 return this._gl.R8_SNORM;
               case 7:
@@ -2948,15 +2948,15 @@ export const modules = {
                 return this._gl.RGBA8_SNORM
             }
           case 0:
-            switch (Ms) {
+            switch (Cs) {
               case 6:
                 return this._gl.R8;
               case 7:
                 return this._gl.RG8;
               case 4:
-                return qs ? this._glSRGBExtensionValues.SRGB8 : this._gl.RGB8;
+                return ts ? this._glSRGBExtensionValues.SRGB8 : this._gl.RGB8;
               case 5:
-                return qs ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA8;
+                return ts ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA8;
               case 8:
                 return this._gl.R8UI;
               case 9:
@@ -2975,7 +2975,7 @@ export const modules = {
                 return this._gl.RGBA8
             }
           case 4:
-            switch (Ms) {
+            switch (Cs) {
               case 8:
                 return this._gl.R16I;
               case 36760:
@@ -2994,7 +2994,7 @@ export const modules = {
                 return this._gl.RGBA16I
             }
           case 5:
-            switch (Ms) {
+            switch (Cs) {
               case 8:
                 return this._gl.R16UI;
               case 33322:
@@ -3013,7 +3013,7 @@ export const modules = {
                 return this._gl.RGBA16UI
             }
           case 6:
-            switch (Ms) {
+            switch (Cs) {
               case 8:
                 return this._gl.R32I;
               case 9:
@@ -3024,7 +3024,7 @@ export const modules = {
                 return this._gl.RGBA32I
             }
           case 7:
-            switch (Ms) {
+            switch (Cs) {
               case 8:
                 return this._gl.R32UI;
               case 9:
@@ -3035,7 +3035,7 @@ export const modules = {
                 return this._gl.RGBA32UI
             }
           case 1:
-            switch (Ms) {
+            switch (Cs) {
               case 6:
                 return this._gl.R32F;
               case 7:
@@ -3046,7 +3046,7 @@ export const modules = {
                 return this._gl.RGBA32F
             }
           case 2:
-            switch (Ms) {
+            switch (Cs) {
               case 6:
                 return this._gl.R16F;
               case 7:
@@ -3067,7 +3067,7 @@ export const modules = {
           case 9:
             return this._gl.RGB5_A1;
           case 11:
-            switch (Ms) {
+            switch (Cs) {
               case 5:
               default:
                 return this._gl.RGB10_A2;
@@ -3075,19 +3075,19 @@ export const modules = {
                 return this._gl.RGB10_A2UI
             }
         }
-        return qs ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA8
+        return ts ? this._glSRGBExtensionValues.SRGB8_ALPHA8 : this._gl.RGBA8
       }
-      readPixels(ss, Ms, qs, Ps) {
-        let as = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Ys = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
-        const vs = as ? 4 : 3,
-          Fs = as ? this._gl.RGBA : this._gl.RGB,
-          zs = qs * Ps * vs;
-        if (bs) {
-          if (bs.length < zs) return gs.e.Error(`Data buffer is too small to store the read pixels (${bs.length} should be more than ${zs})`), Promise.resolve(bs)
-        } else bs = new Uint8Array(zs);
-        return Ys && this.flushFramebuffer(), this._gl.readPixels(ss, Ms, qs, Ps, Fs, this._gl.UNSIGNED_BYTE, bs), Promise.resolve(bs)
+      readPixels(ss, Cs, ts, ks) {
+        let os = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          Es = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Ps = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
+        const zs = os ? 4 : 3,
+          hs = os ? this._gl.RGBA : this._gl.RGB,
+          ps = ts * ks * zs;
+        if (Ps) {
+          if (Ps.length < ps) return Os.e.Error(`Data buffer is too small to store the read pixels (${Ps.length} should be more than ${ps})`), Promise.resolve(Ps)
+        } else Ps = new Uint8Array(ps);
+        return Es && this.flushFramebuffer(), this._gl.readPixels(ss, Cs, ts, ks, hs, this._gl.UNSIGNED_BYTE, Ps), Promise.resolve(Ps)
       }
       static get IsSupportedAsync() {
         return Promise.resolve(this.isSupported())
@@ -3098,9 +3098,9 @@ export const modules = {
       static isSupported() {
         if (null !== this._HasMajorPerformanceCaveat) return !this._HasMajorPerformanceCaveat;
         if (null === this._IsSupported) try {
-          const ss = Ys.d._CreateCanvas(1, 1),
-            Ms = ss.getContext("webgl") || ss.getContext("experimental-webgl");
-          this._IsSupported = null != Ms && !!globalThis.WebGLRenderingContext
+          const ss = Es.d._CreateCanvas(1, 1),
+            Cs = ss.getContext("webgl") || ss.getContext("experimental-webgl");
+          this._IsSupported = null != Cs && !!globalThis.WebGLRenderingContext
         } catch (ss) {
           this._IsSupported = !1
         }
@@ -3108,20 +3108,20 @@ export const modules = {
       }
       static get HasMajorPerformanceCaveat() {
         if (null === this._HasMajorPerformanceCaveat) try {
-          const ss = Ys.d._CreateCanvas(1, 1),
-            Ms = ss.getContext("webgl", {
+          const ss = Es.d._CreateCanvas(1, 1),
+            Cs = ss.getContext("webgl", {
               failIfMajorPerformanceCaveat: !0
             }) || ss.getContext("experimental-webgl", {
               failIfMajorPerformanceCaveat: !0
             });
-          this._HasMajorPerformanceCaveat = !Ms
+          this._HasMajorPerformanceCaveat = !Cs
         } catch (ss) {
           this._HasMajorPerformanceCaveat = !1
         }
         return this._HasMajorPerformanceCaveat
       }
     }
-    Us._TempClearColorUint32 = new Uint32Array(4), Us._TempClearColorInt32 = new Int32Array(4), Us._TempClearColorFloat32 = new Float32Array(4), Us.ExceptionList = [{
+    Ss._TempClearColorUint32 = new Uint32Array(4), Ss._TempClearColorInt32 = new Int32Array(4), Ss._TempClearColorFloat32 = new Float32Array(4), Ss.ExceptionList = [{
       key: "Chrome/63.0",
       capture: "63\\.0\\.3239\\.(\\d+)",
       captureConstraint: 108,
@@ -3181,97 +3181,97 @@ export const modules = {
       capture: null,
       captureConstraint: null,
       targets: ["antialias", "maxMSAASamples"]
-    }], Us._ConcatenateShader = is.e, Us._IsSupported = null, Us._HasMajorPerformanceCaveat = null
+    }], Ss._ConcatenateShader = Ts.e, Ss._IsSupported = null, Ss._HasMajorPerformanceCaveat = null
   },
-  43726: (ss, Ms, qs) => {
-    var Ps;
-    qs.d(Ms, {
-        d: () => as
+  43756: (ss, Cs, ts) => {
+    var ks;
+    ts.d(Cs, {
+        b: () => os
       }),
       function(ss) {
         ss[ss.PointerMove = 0] = "PointerMove", ss[ss.PointerDown = 1] = "PointerDown", ss[ss.PointerUp = 2] = "PointerUp"
-      }(Ps || (Ps = {}));
-    class as {}
-    as.DOM_DELTA_PIXEL = 0, as.DOM_DELTA_LINE = 1, as.DOM_DELTA_PAGE = 2
+      }(ks || (ks = {}));
+    class os {}
+    os.DOM_DELTA_PIXEL = 0, os.DOM_DELTA_LINE = 1, os.DOM_DELTA_PAGE = 2
   },
-  43723: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps,
-      e: () => Ys,
-      g: () => as
+  43752: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks,
+      f: () => Es,
+      i: () => os
     });
-    class Ps {}
-    Ps.KEYDOWN = 1, Ps.KEYUP = 2;
-    class as {
-      constructor(ss, Ms) {
-        this.type = ss, this.event = Ms
+    class ks {}
+    ks.KEYDOWN = 1, ks.KEYUP = 2;
+    class os {
+      constructor(ss, Cs) {
+        this.type = ss, this.event = Cs
       }
     }
-    class Ys extends as {
+    class Es extends os {
       get skipOnPointerObservable() {
         return this.skipOnKeyboardObservable
       }
       set skipOnPointerObservable(ss) {
         this.skipOnKeyboardObservable = ss
       }
-      constructor(ss, Ms) {
-        super(ss, Ms), this.type = ss, this.event = Ms, this.skipOnKeyboardObservable = !1
+      constructor(ss, Cs) {
+        super(ss, Cs), this.type = ss, this.event = Cs, this.skipOnKeyboardObservable = !1
       }
     }
   },
-  43720: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => as,
-      i: () => bs,
-      l: () => gs
+  43744: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => os,
+      g: () => Ps,
+      h: () => Os
     });
-    var Ps = qs(40067);
-    class as {}
-    as.POINTERDOWN = 1, as.POINTERUP = 2, as.POINTERMOVE = 4, as.POINTERWHEEL = 8, as.POINTERPICK = 16, as.POINTERTAP = 32, as.POINTERDOUBLETAP = 64;
-    class Ys {
-      constructor(ss, Ms) {
-        this.type = ss, this.event = Ms
+    var ks = ts(40170);
+    class os {}
+    os.POINTERDOWN = 1, os.POINTERUP = 2, os.POINTERMOVE = 4, os.POINTERWHEEL = 8, os.POINTERPICK = 16, os.POINTERTAP = 32, os.POINTERDOUBLETAP = 64;
+    class Es {
+      constructor(ss, Cs) {
+        this.type = ss, this.event = Cs
       }
     }
-    class bs extends Ys {
-      constructor(ss, Ms, qs, as) {
-        super(ss, Ms), this.ray = null, this.originalPickingInfo = null, this.skipOnPointerObservable = !1, this.localPosition = new Ps.k(qs, as)
+    class Ps extends Es {
+      constructor(ss, Cs, ts, os) {
+        super(ss, Cs), this.ray = null, this.originalPickingInfo = null, this.skipOnPointerObservable = !1, this.localPosition = new ks.n(ts, os)
       }
     }
-    class gs extends Ys {
+    class Os extends Es {
       get pickInfo() {
         return this._pickInfo || this._generatePickInfo(), this._pickInfo
       }
-      constructor(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        super(ss, Ms), this._pickInfo = qs, this._inputManager = Ps
+      constructor(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        super(ss, Cs), this._pickInfo = ts, this._inputManager = ks
       }
       _generatePickInfo() {
         this._inputManager && (this._pickInfo = this._inputManager._pickMove(this.event), this._inputManager._setRayOnPointerInfo(this._pickInfo, this.event), this._inputManager = null)
       }
     }
   },
-  43736: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ps
+  43765: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks
     });
-    class Ps {
-      static CompareLightsPriority(ss, Ms) {
-        return ss.shadowEnabled !== Ms.shadowEnabled ? (Ms.shadowEnabled ? 1 : 0) - (ss.shadowEnabled ? 1 : 0) : Ms.renderPriority - ss.renderPriority
+    class ks {
+      static CompareLightsPriority(ss, Cs) {
+        return ss.shadowEnabled !== Cs.shadowEnabled ? (Cs.shadowEnabled ? 1 : 0) - (ss.shadowEnabled ? 1 : 0) : Cs.renderPriority - ss.renderPriority
       }
     }
-    Ps.FALLOFF_DEFAULT = 0, Ps.FALLOFF_PHYSICAL = 1, Ps.FALLOFF_GLTF = 2, Ps.FALLOFF_STANDARD = 3, Ps.LIGHTMAP_DEFAULT = 0, Ps.LIGHTMAP_SPECULAR = 1, Ps.LIGHTMAP_SHADOWSONLY = 2, Ps.INTENSITYMODE_AUTOMATIC = 0, Ps.INTENSITYMODE_LUMINOUSPOWER = 1, Ps.INTENSITYMODE_LUMINOUSINTENSITY = 2, Ps.INTENSITYMODE_ILLUMINANCE = 3, Ps.INTENSITYMODE_LUMINANCE = 4, Ps.LIGHTTYPEID_POINTLIGHT = 0, Ps.LIGHTTYPEID_DIRECTIONALLIGHT = 1, Ps.LIGHTTYPEID_SPOTLIGHT = 2, Ps.LIGHTTYPEID_HEMISPHERICLIGHT = 3, Ps.LIGHTTYPEID_RECT_AREALIGHT = 4, Ps.LIGHTTYPEID_CLUSTERED_CONTAINER = 5
+    ks.FALLOFF_DEFAULT = 0, ks.FALLOFF_PHYSICAL = 1, ks.FALLOFF_GLTF = 2, ks.FALLOFF_STANDARD = 3, ks.LIGHTMAP_DEFAULT = 0, ks.LIGHTMAP_SPECULAR = 1, ks.LIGHTMAP_SHADOWSONLY = 2, ks.INTENSITYMODE_AUTOMATIC = 0, ks.INTENSITYMODE_LUMINOUSPOWER = 1, ks.INTENSITYMODE_LUMINOUSINTENSITY = 2, ks.INTENSITYMODE_ILLUMINANCE = 3, ks.INTENSITYMODE_LUMINANCE = 4, ks.LIGHTTYPEID_POINTLIGHT = 0, ks.LIGHTTYPEID_DIRECTIONALLIGHT = 1, ks.LIGHTTYPEID_SPOTLIGHT = 2, ks.LIGHTTYPEID_HEMISPHERICLIGHT = 3, ks.LIGHTTYPEID_RECT_AREALIGHT = 4, ks.LIGHTTYPEID_CLUSTERED_CONTAINER = 5
   },
-  43358: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => bs
+  43417: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ps
     });
-    var Ps, as = qs(40093),
-      Ys = qs(43360);
+    var ks, os = ts(40199),
+      Es = ts(43425);
     ! function(ss) {
       ss[ss.Unknown = 0] = "Unknown", ss[ss.Url = 1] = "Url", ss[ss.Temp = 2] = "Temp", ss[ss.Raw = 3] = "Raw", ss[ss.Dynamic = 4] = "Dynamic", ss[ss.RenderTarget = 5] = "RenderTarget", ss[ss.MultiRenderTarget = 6] = "MultiRenderTarget", ss[ss.Cube = 7] = "Cube", ss[ss.CubeRaw = 8] = "CubeRaw", ss[ss.CubePrefiltered = 9] = "CubePrefiltered", ss[ss.Raw3D = 10] = "Raw3D", ss[ss.Raw2DArray = 11] = "Raw2DArray", ss[ss.DepthStencil = 12] = "DepthStencil", ss[ss.CubeRawRGBD = 13] = "CubeRawRGBD", ss[ss.Depth = 14] = "Depth", ss[ss.External = 15] = "External"
-    }(Ps || (Ps = {}));
-    class bs extends Ys.b {
+    }(ks || (ks = {}));
+    class Ps extends Es.c {
       get useMipMaps() {
         return null === this._useMipMaps ? this.generateMipMaps : this._useMipMaps
       }
@@ -3284,30 +3284,30 @@ export const modules = {
       _setUniqueId(ss) {
         this._uniqueId = ss
       }
-      hB() {
+      zH() {
         return this._engine
       }
       get source() {
         return this._source
       }
-      constructor(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(), this.isReady = !1, this.isCube = !1, this.is3D = !1, this.is2DArray = !1, this.isMultiview = !1, this.url = "", this.generateMipMaps = !1, this._useMipMaps = null, this.mipLevelCount = 1, this.samples = 0, this.type = -1, this.format = -1, this.onLoadedObservable = new as.d, this.onErrorObservable = new as.d, this.onRebuildCallback = null, this.width = 0, this.height = 0, this.depth = 0, this.baseWidth = 0, this.baseHeight = 0, this.baseDepth = 0, this.invertY = !1, this._invertVScale = !1, this._associatedChannel = -1, this._source = 0, this._buffer = null, this._bufferView = null, this._bufferViewArray = null, this._bufferViewArrayArray = null, this._size = 0, this._extension = "", this._files = null, this._workingCanvas = null, this._workingContext = null, this._cachedCoordinatesMode = null, this._isDisabled = !1, this._compression = null, this._sphericalPolynomial = null, this._sphericalPolynomialPromise = null, this._sphericalPolynomialComputed = !1, this._lodGenerationScale = 0, this._lodGenerationOffset = 0, this._useSRGBBuffer = !1, this._creationFlags = 0, this._lodTextureHigh = null, this._lodTextureMid = null, this._lodTextureLow = null, this._isRGBD = !1, this._linearSpecularLOD = !1, this._irradianceTexture = null, this._hardwareTexture = null, this._maxLodLevel = null, this._references = 1, this._gammaSpace = null, this._premulAlpha = !1, this._dynamicTextureSource = null, this._autoMSAAManagement = !1, this._engine = ss, this._source = Ms, this._uniqueId = bs._Counter++, qs || (this._hardwareTexture = ss._createHardwareTexture())
+      constructor(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(), this.isReady = !1, this.isCube = !1, this.is3D = !1, this.is2DArray = !1, this.isMultiview = !1, this.url = "", this.generateMipMaps = !1, this._useMipMaps = null, this.mipLevelCount = 1, this.samples = 0, this.type = -1, this.format = -1, this.onLoadedObservable = new os.e, this.onErrorObservable = new os.e, this.onRebuildCallback = null, this.width = 0, this.height = 0, this.depth = 0, this.baseWidth = 0, this.baseHeight = 0, this.baseDepth = 0, this.invertY = !1, this._invertVScale = !1, this._associatedChannel = -1, this._source = 0, this._buffer = null, this._bufferView = null, this._bufferViewArray = null, this._bufferViewArrayArray = null, this._size = 0, this._extension = "", this._files = null, this._workingCanvas = null, this._workingContext = null, this._cachedCoordinatesMode = null, this._isDisabled = !1, this._compression = null, this._sphericalPolynomial = null, this._sphericalPolynomialPromise = null, this._sphericalPolynomialComputed = !1, this._lodGenerationScale = 0, this._lodGenerationOffset = 0, this._useSRGBBuffer = !1, this._creationFlags = 0, this._lodTextureHigh = null, this._lodTextureMid = null, this._lodTextureLow = null, this._isRGBD = !1, this._linearSpecularLOD = !1, this._irradianceTexture = null, this._hardwareTexture = null, this._maxLodLevel = null, this._references = 1, this._gammaSpace = null, this._premulAlpha = !1, this._dynamicTextureSource = null, this._autoMSAAManagement = !1, this._engine = ss, this._source = Cs, this._uniqueId = Ps._Counter++, ts || (this._hardwareTexture = ss._createHardwareTexture())
       }
       incrementReferences() {
         this._references++
       }
-      updateSize(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-        this._engine.updateTextureDimensions(this, ss, Ms, qs), this.width = ss, this.height = Ms, this.depth = qs, this.baseWidth = ss, this.baseHeight = Ms, this.baseDepth = qs, this._size = ss * Ms * qs
+      updateSize(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+        this._engine.updateTextureDimensions(this, ss, Cs, ts), this.width = ss, this.height = Cs, this.depth = ts, this.baseWidth = ss, this.baseHeight = Cs, this.baseDepth = ts, this._size = ss * Cs * ts
       }
       _rebuild() {
         if (this.isReady = !1, this._cachedCoordinatesMode = null, this._cachedWrapU = null, this._cachedWrapV = null, this._cachedWrapR = null, this._cachedAnisotropicFilteringLevel = null, this.onRebuildCallback) {
           const ss = this.onRebuildCallback(this),
-            Ms = Ms => {
-              Ms._swapAndDie(this, !1), this.isReady = ss.isReady
+            Cs = Cs => {
+              Cs._swapAndDie(this, !1), this.isReady = ss.isReady
             };
-          return void(ss.isAsync ? ss.proxy.then(Ms) : Ms(ss.proxy))
+          return void(ss.isAsync ? ss.proxy.then(Cs) : Cs(ss.proxy))
         }
         let ss;
         switch (this.source) {
@@ -3323,8 +3323,8 @@ export const modules = {
           case 3:
             if (ss = this._engine.createRawTexture(this._bufferView, this.baseWidth, this.baseHeight, this.format, this.generateMipMaps, this.invertY, this.samplingMode, this._compression, this.type, this._creationFlags, this._useSRGBBuffer, this.mipLevelCount), ss._swapAndDie(this, !1), this._bufferViewArray)
               for (let ss = 0; ss < this._bufferViewArray.length; ss++) {
-                const Ms = this._bufferViewArray[ss];
-                Ms && this._engine.updateRawTexture(this, Ms, this.format, this.invertY, this._compression, this.type, this._useSRGBBuffer, ss)
+                const Cs = this._bufferViewArray[ss];
+                Cs && this._engine.updateRawTexture(this, Cs, this.format, this.invertY, this._compression, this.type, this._useSRGBBuffer, ss)
               }
             this.isReady = !0;
             break;
@@ -3334,8 +3334,8 @@ export const modules = {
           case 11:
             if (ss = this._engine.createRawTexture2DArray(this._bufferView, this.baseWidth, this.baseHeight, this.baseDepth, this.format, this.generateMipMaps, this.invertY, this.samplingMode, this._compression, this.type, this._creationFlags, this.mipLevelCount), ss._swapAndDie(this, !1), this._bufferViewArray)
               for (let ss = 0; ss < this._bufferViewArray.length; ss++) {
-                const Ms = this._bufferViewArray[ss];
-                Ms && this._engine.updateRawTexture2DArray(this, Ms, this.format, this.invertY, this._compression, this.type, ss)
+                const Cs = this._bufferViewArray[ss];
+                Cs && this._engine.updateRawTexture2DArray(this, Cs, this.format, this.invertY, this._compression, this.type, ss)
               }
             this.isReady = !0;
             break;
@@ -3358,45 +3358,45 @@ export const modules = {
         }
       }
       _swapAndDie(ss) {
-        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._hardwareTexture?.setUsage(ss._source, this.generateMipMaps, this.is2DArray, this.isCube, this.is3D, this.width, this.height, this.depth), ss._hardwareTexture = this._hardwareTexture, ss._setUniqueId(bs._Counter++), Ms && (ss._isRGBD = this._isRGBD), this._lodTextureHigh && (ss._lodTextureHigh && ss._lodTextureHigh.dispose(), ss._lodTextureHigh = this._lodTextureHigh), this._lodTextureMid && (ss._lodTextureMid && ss._lodTextureMid.dispose(), ss._lodTextureMid = this._lodTextureMid), this._lodTextureLow && (ss._lodTextureLow && ss._lodTextureLow.dispose(), ss._lodTextureLow = this._lodTextureLow), this._irradianceTexture && (ss._irradianceTexture && ss._irradianceTexture.dispose(), ss._irradianceTexture = this._irradianceTexture);
-        const qs = this._engine.getLoadedTexturesCache();
-        let Ps = qs.indexOf(this); - 1 !== Ps && qs.splice(Ps, 1), Ps = qs.indexOf(ss), -1 === Ps && qs.push(ss)
+        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        this._hardwareTexture?.setUsage(ss._source, this.generateMipMaps, this.is2DArray, this.isCube, this.is3D, this.width, this.height, this.depth), ss._hardwareTexture = this._hardwareTexture, ss._setUniqueId(Ps._Counter++), Cs && (ss._isRGBD = this._isRGBD), this._lodTextureHigh && (ss._lodTextureHigh && ss._lodTextureHigh.dispose(), ss._lodTextureHigh = this._lodTextureHigh), this._lodTextureMid && (ss._lodTextureMid && ss._lodTextureMid.dispose(), ss._lodTextureMid = this._lodTextureMid), this._lodTextureLow && (ss._lodTextureLow && ss._lodTextureLow.dispose(), ss._lodTextureLow = this._lodTextureLow), this._irradianceTexture && (ss._irradianceTexture && ss._irradianceTexture.dispose(), ss._irradianceTexture = this._irradianceTexture);
+        const ts = this._engine.getLoadedTexturesCache();
+        let ks = ts.indexOf(this); - 1 !== ks && ts.splice(ks, 1), ks = ts.indexOf(ss), -1 === ks && ts.push(ss)
       }
       dispose() {
         this._references--, 0 === this._references && (this.onLoadedObservable.clear(), this.onErrorObservable.clear(), this._engine._releaseTexture(this), this._hardwareTexture = null, this._dynamicTextureSource = null)
       }
     }
-    bs._Counter = 0
+    Ps._Counter = 0
   },
-  43466: (ss, Ms, qs) => {
-    function Ps(ss) {
+  43531: (ss, Cs, ts) => {
+    function ks(ss) {
       return 13 === ss || 14 === ss || 15 === ss || 16 === ss || 17 === ss || 18 === ss || 19 === ss
     }
 
-    function as(ss) {
+    function os(ss) {
       return 8 === ss || 9 === ss || 10 === ss || 11 === ss
     }
 
-    function Ys(ss) {
+    function Es(ss) {
       return 0 === ss || 5 === ss || 7 === ss || 11 === ss
     }
 
-    function bs(ss) {
+    function Ps(ss) {
       return 13 === ss || 17 === ss || 18 === ss || 19 === ss
     }
-    qs.d(Ms, {
-      b: () => bs,
+    ts.d(Cs, {
       e: () => Ps,
-      h: () => as,
-      j: () => Ys
+      i: () => ks,
+      l: () => os,
+      n: () => Es
     })
   },
-  43360: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps
+  43425: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ks
     });
-    class Ps {
+    class ks {
       get wrapU() {
         return this._cachedWrapU
       }
@@ -3438,58 +3438,58 @@ export const modules = {
       }
       setParameters() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2,
-          Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        return this._cachedWrapU = ss, this._cachedWrapV = Ms, this._cachedWrapR = qs, this._cachedAnisotropicFilteringLevel = Ps, this.samplingMode = as, this._comparisonFunction = Ys, this
+          Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2,
+          Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        return this._cachedWrapU = ss, this._cachedWrapV = Cs, this._cachedWrapR = ts, this._cachedAnisotropicFilteringLevel = ks, this.samplingMode = os, this._comparisonFunction = Es, this
       }
       compareSampler(ss) {
         return this._cachedWrapU === ss._cachedWrapU && this._cachedWrapV === ss._cachedWrapV && this._cachedWrapR === ss._cachedWrapR && this._cachedAnisotropicFilteringLevel === ss._cachedAnisotropicFilteringLevel && this.samplingMode === ss.samplingMode && this._comparisonFunction === ss._comparisonFunction && this._useMipMaps === ss._useMipMaps
       }
     }
   },
-  43660: (ss, Ms, qs) => {
-    function Ps(ss) {
+  43704: (ss, Cs, ts) => {
+    function ks(ss) {
       ss.push("vCameraColorCurveNeutral", "vCameraColorCurvePositive", "vCameraColorCurveNegative")
     }
-    qs.d(Ms, {
-      b: () => Ps
+    ts.d(Cs, {
+      c: () => ks
     })
   },
-  43440: (ss, Ms, qs) => {
-    function Ps(ss) {
+  43505: (ss, Cs, ts) => {
+    function ks(ss) {
       return void 0 === ss.getPipelineContext
     }
-    qs.d(Ms, {
-      d: () => Ps
+    ts.d(Cs, {
+      d: () => ks
     })
   },
-  43863: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as
+  43875: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => os
     });
-    var Ps = qs(43419);
-    class as {
+    var ks = ts(43478);
+    class os {
       static GetEffect(ss) {
         return void 0 === ss.getPipelineContext ? ss.effect : ss
       }
       constructor(ss) {
-        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._wasPreviouslyReady = !1, this._forceRebindOnNextCall = !0, this._wasPreviouslyUsingInstances = null, this.effect = null, this.defines = null, this.drawContext = ss.createDrawContext(), Ms && (this.materialContext = ss.createMaterialContext())
+        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        this._wasPreviouslyReady = !1, this._forceRebindOnNextCall = !0, this._wasPreviouslyUsingInstances = null, this.effect = null, this.defines = null, this.drawContext = ss.createDrawContext(), Cs && (this.materialContext = ss.createMaterialContext())
       }
-      setEffect(ss, Ms) {
-        let qs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        qs || this.effect === ss || this.drawContext?._releaseUniformBufferSlots?.(), this.effect = ss, void 0 !== Ms && (this.defines = Ms), qs && this.drawContext?.reset()
+      setEffect(ss, Cs) {
+        let ts = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        ts || this.effect === ss || this.drawContext?._releaseUniformBufferSlots?.(), this.effect = ss, void 0 !== Cs && (this.defines = Cs), ts && this.drawContext?.reset()
       }
       dispose() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (this.effect) {
-          const Ms = this.effect;
-          ss ? Ms.dispose() : Ps.c.SetImmediate((() => {
-            Ms.hB().onEndFrameObservable.addOnce((() => {
-              Ms.dispose()
+          const Cs = this.effect;
+          ss ? Cs.dispose() : ks.b.SetImmediate((() => {
+            Cs.zH().onEndFrameObservable.addOnce((() => {
+              Cs.dispose()
             }))
           })), this.effect = null
         }
@@ -3497,180 +3497,180 @@ export const modules = {
       }
     }
   },
-  43386: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Xs,
-      f: () => os,
-      i: () => Fs,
-      j: () => zs
+  43447: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => xs,
+      g: () => qs,
+      i: () => hs,
+      j: () => ps
     });
-    var Ps = qs(43395),
-      as = qs(43402),
-      Ys = qs(43379),
-      bs = qs(41789),
-      gs = qs(43413),
-      vs = qs(43404);
+    var ks = ts(43456),
+      os = ts(43460),
+      Es = ts(43442),
+      Ps = ts(41872),
+      Os = ts(43476),
+      zs = ts(43463);
 
-    function Fs(ss, Ms) {
-      return (0, as.C)(Ms).cachedPipelines[ss]
+    function hs(ss, Cs) {
+      return (0, os.A)(Cs).cachedPipelines[ss]
     }
 
-    function zs(ss) {
-      const Ms = ss._name,
-        qs = ss.context;
-      if (Ms && qs) {
-        const ss = (0, as.C)(qs),
-          Ps = ss.cachedPipelines[Ms];
-        Ps?.dispose(), delete ss.cachedPipelines[Ms]
+    function ps(ss) {
+      const Cs = ss._name,
+        ts = ss.context;
+      if (Cs && ts) {
+        const ss = (0, os.A)(ts),
+          ks = ss.cachedPipelines[Cs];
+        ks?.dispose(), delete ss.cachedPipelines[Cs]
       }
     }
 
-    function Xs(ss, Ms, qs, as, Ys, bs, vs) {
-      let Fs, zs;
-      const Xs = (0, Ps.j)() ? bs?.getHostDocument() : null;
-      Fs = "string" === typeof Ms ? Ms : "string" === typeof Ms.vertexSource ? "source:" + Ms.vertexSource : "string" === typeof Ms.vertexElement ? Xs?.getElementById(Ms.vertexElement) || Ms.vertexElement : Ms.vertex || Ms, zs = "string" === typeof Ms ? Ms : "string" === typeof Ms.fragmentSource ? "source:" + Ms.fragmentSource : "string" === typeof Ms.fragmentElement ? Xs?.getElementById(Ms.fragmentElement) || Ms.fragmentElement : Ms.fragment || Ms;
-      const os = [void 0, void 0],
-        Bs = () => {
-          if (os[0] && os[1]) {
-            const [Ps, Fs] = os;
-            (0, gs.f)(ss), (0, gs.k)(Ps, ss, ((Ps, zs) => {
-              vs && (vs._vertexSourceCodeBeforeMigration = zs), qs && (Ps = qs("vertex", Ps)), ss.isFragment = !0, (0, gs.k)(Fs, ss, ((bs, Fs) => {
-                vs && (vs._fragmentSourceCodeBeforeMigration = Fs), qs && (bs = qs("fragment", bs));
-                const zs = (0, gs.e)(Ps, bs, ss);
+    function xs(ss, Cs, ts, os, Es, Ps, zs) {
+      let hs, ps;
+      const xs = (0, ks.h)() ? Ps?.getHostDocument() : null;
+      hs = "string" === typeof Cs ? Cs : "string" === typeof Cs.vertexSource ? "source:" + Cs.vertexSource : "string" === typeof Cs.vertexElement ? xs?.getElementById(Cs.vertexElement) || Cs.vertexElement : Cs.vertex || Cs, ps = "string" === typeof Cs ? Cs : "string" === typeof Cs.fragmentSource ? "source:" + Cs.fragmentSource : "string" === typeof Cs.fragmentElement ? xs?.getElementById(Cs.fragmentElement) || Cs.fragmentElement : Cs.fragment || Cs;
+      const qs = [void 0, void 0],
+        fs = () => {
+          if (qs[0] && qs[1]) {
+            const [ks, hs] = qs;
+            (0, Os.h)(ss), (0, Os.k)(ks, ss, ((ks, ps) => {
+              zs && (zs._vertexSourceCodeBeforeMigration = ps), ts && (ks = ts("vertex", ks)), ss.isFragment = !0, (0, Os.k)(hs, ss, ((Ps, hs) => {
+                zs && (zs._fragmentSourceCodeBeforeMigration = hs), ts && (Ps = ts("fragment", Ps));
+                const ps = (0, Os.e)(ks, Ps, ss);
                 ss = null;
-                const Xs = function(ss, Ms, qs, Ps) {
-                  if (qs) {
+                const xs = function(ss, Cs, ts, ks) {
+                  if (ts) {
                     return {
-                      vertexSourceCode: (1 === Ps ? "//" : "") + "#define SHADER_NAME vertex:" + (qs.vertexElement || qs.vertex || qs.spectorName || qs) + "\n" + ss,
-                      fragmentSourceCode: (1 === Ps ? "//" : "") + "#define SHADER_NAME fragment:" + (qs.fragmentElement || qs.fragment || qs.spectorName || qs) + "\n" + Ms
+                      vertexSourceCode: (1 === ks ? "//" : "") + "#define SHADER_NAME vertex:" + (ts.vertexElement || ts.vertex || ts.spectorName || ts) + "\n" + ss,
+                      fragmentSourceCode: (1 === ks ? "//" : "") + "#define SHADER_NAME fragment:" + (ts.fragmentElement || ts.fragment || ts.spectorName || ts) + "\n" + Cs
                     }
                   }
                   return {
                     vertexSourceCode: ss,
-                    fragmentSourceCode: Ms
+                    fragmentSourceCode: Cs
                   }
-                }(zs.vertexCode, zs.fragmentCode, Ms, Ys);
-                as?.(Xs.vertexSourceCode, Xs.fragmentSourceCode)
-              }), bs)
-            }), bs)
+                }(ps.vertexCode, ps.fragmentCode, Cs, Es);
+                os?.(xs.vertexSourceCode, xs.fragmentSourceCode)
+              }), Ps)
+            }), Ps)
           }
         };
-      ds(Fs, "Vertex", "", (ss => {
-        vs && (vs._rawVertexSourceCode = ss), os[0] = ss, Bs()
-      }), Ys), ds(zs, "Fragment", "Pixel", (ss => {
-        vs && (vs._rawFragmentSourceCode = ss), os[1] = ss, Bs()
-      }), Ys)
+      Ds(hs, "Vertex", "", (ss => {
+        zs && (zs._rawVertexSourceCode = ss), qs[0] = ss, fs()
+      }), Es), Ds(ps, "Fragment", "Pixel", (ss => {
+        zs && (zs._rawFragmentSourceCode = ss), qs[1] = ss, fs()
+      }), Es)
     }
 
-    function ds(ss, Ms, qs, as, bs, gs) {
+    function Ds(ss, Cs, ts, os, Ps, Os) {
       if ("undefined" !== typeof HTMLElement && ss instanceof HTMLElement) {
-        return void as((0, Ps.b)(ss))
+        return void os((0, ks.c)(ss))
       }
-      if ("source:" === ss.substring(0, 7)) return void as(ss.substring(7));
+      if ("source:" === ss.substring(0, 7)) return void os(ss.substring(7));
       if ("base64:" === ss.substring(0, 7)) {
-        return void as(window.atob(ss.substring(7)))
+        return void os(window.atob(ss.substring(7)))
       }
-      const Fs = Ys.e.GetShadersStore(bs);
-      if (Fs[ss + Ms + "Shader"]) return void as(Fs[ss + Ms + "Shader"]);
-      if (qs && Fs[ss + qs + "Shader"]) return void as(Fs[ss + qs + "Shader"]);
-      let zs;
-      if (zs = "." === ss[0] || "/" === ss[0] || ss.indexOf("http") > -1 ? ss : Ys.e.GetShadersRepository(bs) + ss, !(gs = gs || vs.i)) throw new Error("loadFileInjection is not defined");
-      gs(zs + "." + Ms.toLowerCase() + ".fx", as)
+      const hs = Es.e.GetShadersStore(Ps);
+      if (hs[ss + Cs + "Shader"]) return void os(hs[ss + Cs + "Shader"]);
+      if (ts && hs[ss + ts + "Shader"]) return void os(hs[ss + ts + "Shader"]);
+      let ps;
+      if (ps = "." === ss[0] || "/" === ss[0] || ss.indexOf("http") > -1 ? ss : Es.e.GetShadersRepository(Ps) + ss, !(Os = Os || zs.i)) throw new Error("loadFileInjection is not defined");
+      Os(ps + "." + Cs.toLowerCase() + ".fx", os)
     }
-    const os = (ss, Ms, qs, Ps) => {
+    const qs = (ss, Cs, ts, ks) => {
       try {
-        const Ys = ss.context ? (0, as.C)(ss.context) : null;
-        Ys && (Ys.disableParallelShaderCompile = ss.disableParallelCompilation);
-        const bs = ss.existingPipelineContext || Ms(ss.shaderProcessingContext);
-        return bs._name = ss.name, ss.name && Ys && (Ys.cachedPipelines[ss.name] = bs), qs(bs, ss.vertex, ss.fragment, !!ss.createAsRaw, "", "", ss.rebuildRebind, ss.defines, ss.transformFeedbackVaryings, "", (() => {
-          Ps(bs, (() => {
-            ss.onRenderingStateCompiled?.(bs)
+        const Es = ss.context ? (0, os.A)(ss.context) : null;
+        Es && (Es.disableParallelShaderCompile = ss.disableParallelCompilation);
+        const Ps = ss.existingPipelineContext || Cs(ss.shaderProcessingContext);
+        return Ps._name = ss.name, ss.name && Es && (Es.cachedPipelines[ss.name] = Ps), ts(Ps, ss.vertex, ss.fragment, !!ss.createAsRaw, "", "", ss.rebuildRebind, ss.defines, ss.transformFeedbackVaryings, "", (() => {
+          ks(Ps, (() => {
+            ss.onRenderingStateCompiled?.(Ps)
           }))
-        })), bs
-      } catch (Ys) {
-        throw bs.e.Error("Error compiling effect"), Ys
+        })), Ps
+      } catch (Es) {
+        throw Ps.e.Error("Error compiling effect"), Es
       }
     }
   },
-  43372: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => vs
+  43435: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => zs
     });
-    var Ps = qs(40093),
-      as = qs(41789),
-      Ys = qs(43379),
-      bs = qs(43386),
-      gs = qs(43419);
-    class vs {
+    var ks = ts(40199),
+      os = ts(41872),
+      Es = ts(43442),
+      Ps = ts(43447),
+      Os = ts(43478);
+    class zs {
       static get ShadersRepository() {
-        return Ys.e.ShadersRepository
+        return Es.e.ShadersRepository
       }
       static set ShadersRepository(ss) {
-        Ys.e.ShadersRepository = ss
+        Es.e.ShadersRepository = ss
       }
-      get WK() {
+      get gR() {
         return this._isDisposed
       }
       get onBindObservable() {
-        return this._onBindObservable || (this._onBindObservable = new Ps.d), this._onBindObservable
+        return this._onBindObservable || (this._onBindObservable = new ks.e), this._onBindObservable
       }
       get shaderLanguage() {
         return this._shaderLanguage
       }
-      constructor(ss, Ms, qs) {
-        let as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Ys = arguments.length > 4 ? arguments[4] : void 0,
-          gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          Fs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-          zs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-          Xs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-          ds = arguments.length > 9 ? arguments[9] : void 0,
-          os = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : "",
-          Bs = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 0,
-          Os = arguments.length > 12 ? arguments[12] : void 0;
-        this.defines = "", this.onCompiled = null, this.onError = null, this.onBind = null, this.uniqueId = 0, this.onCompileObservable = new Ps.d, this.onErrorObservable = new Ps.d, this._onBindObservable = null, this._isDisposed = !1, this._refCount = 1, this._bonesComputationForcedToCPU = !1, this._uniformBuffersNames = {}, this._multiTarget = !1, this._samplers = {}, this._isReady = !1, this._compilationError = "", this._allFallbacksProcessed = !1, this._uniforms = {}, this._key = "", this._fallbacks = null, this._vertexSourceCodeOverride = "", this._fragmentSourceCodeOverride = "", this._transformFeedbackVaryings = null, this._disableParallelShaderCompilation = !1, this._pipelineContext = null, this._vertexSourceCode = "", this._fragmentSourceCode = "", this._vertexSourceCodeBeforeMigration = "", this._fragmentSourceCodeBeforeMigration = "", this._rawVertexSourceCode = "", this._rawFragmentSourceCode = "", this._processCodeAfterIncludes = void 0, this._processFinalCode = null, this._onReleaseEffectsObserver = null, this.name = ss, this._key = os;
-        const is = this._key.replace(/\r/g, "").replace(/\n/g, "|");
-        let Ds;
-        if (Ms.attributes) {
-          const ss = Ms;
-          if (this._engine = qs, this._attributesNames = ss.attributes, this._uniformsNames = ss.uniformsNames.concat(ss.samplers), this._samplerList = ss.samplers.slice(), this.defines = ss.defines, this.onError = ss.onError, this.onCompiled = ss.onCompiled, this._fallbacks = ss.fallbacks, this._indexParameters = ss.indexParameters, this._transformFeedbackVaryings = ss.transformFeedbackVaryings || null, this._multiTarget = !!ss.multiTarget, this._shaderLanguage = ss.shaderLanguage ?? 0, this._disableParallelShaderCompilation = !!ss.disableParallelShaderCompilation, ss.uniformBuffersNames) {
+      constructor(ss, Cs, ts) {
+        let os = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Es = arguments.length > 4 ? arguments[4] : void 0,
+          Os = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          hs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+          ps = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+          xs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+          Ds = arguments.length > 9 ? arguments[9] : void 0,
+          qs = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : "",
+          fs = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 0,
+          Hs = arguments.length > 12 ? arguments[12] : void 0;
+        this.defines = "", this.onCompiled = null, this.onError = null, this.onBind = null, this.uniqueId = 0, this.onCompileObservable = new ks.e, this.onErrorObservable = new ks.e, this._onBindObservable = null, this._isDisposed = !1, this._refCount = 1, this._bonesComputationForcedToCPU = !1, this._uniformBuffersNames = {}, this._multiTarget = !1, this._samplers = {}, this._isReady = !1, this._compilationError = "", this._allFallbacksProcessed = !1, this._uniforms = {}, this._key = "", this._fallbacks = null, this._vertexSourceCodeOverride = "", this._fragmentSourceCodeOverride = "", this._transformFeedbackVaryings = null, this._disableParallelShaderCompilation = !1, this._pipelineContext = null, this._vertexSourceCode = "", this._fragmentSourceCode = "", this._vertexSourceCodeBeforeMigration = "", this._fragmentSourceCodeBeforeMigration = "", this._rawVertexSourceCode = "", this._rawFragmentSourceCode = "", this._processCodeAfterIncludes = void 0, this._processFinalCode = null, this._onReleaseEffectsObserver = null, this.name = ss, this._key = qs;
+        const Ts = this._key.replace(/\r/g, "").replace(/\n/g, "|");
+        let Ms;
+        if (Cs.attributes) {
+          const ss = Cs;
+          if (this._engine = ts, this._attributesNames = ss.attributes, this._uniformsNames = ss.uniformsNames.concat(ss.samplers), this._samplerList = ss.samplers.slice(), this.defines = ss.defines, this.onError = ss.onError, this.onCompiled = ss.onCompiled, this._fallbacks = ss.fallbacks, this._indexParameters = ss.indexParameters, this._transformFeedbackVaryings = ss.transformFeedbackVaryings || null, this._multiTarget = !!ss.multiTarget, this._shaderLanguage = ss.shaderLanguage ?? 0, this._disableParallelShaderCompilation = !!ss.disableParallelShaderCompilation, ss.uniformBuffersNames) {
             this._uniformBuffersNamesList = ss.uniformBuffersNames.slice();
-            for (let Ms = 0; Ms < ss.uniformBuffersNames.length; Ms++) this._uniformBuffersNames[ss.uniformBuffersNames[Ms]] = Ms
+            for (let Cs = 0; Cs < ss.uniformBuffersNames.length; Cs++) this._uniformBuffersNames[ss.uniformBuffersNames[Cs]] = Cs
           }
-          this._processFinalCode = ss.processFinalCode ?? null, this._processCodeAfterIncludes = ss.processCodeAfterIncludes ?? void 0, Os = ss.extraInitializationsAsync, Ds = ss.existingPipelineContext
-        } else this._engine = Ys, this.defines = null == gs ? "" : gs, this._uniformsNames = qs.concat(as), this._samplerList = as ? as.slice() : [], this._attributesNames = Ms, this._uniformBuffersNamesList = [], this._shaderLanguage = Bs, this.onError = Xs, this.onCompiled = zs, this._indexParameters = ds, this._fallbacks = Fs;
-        "WEBGL2" === this._engine.shaderPlatformName && (Ds = (0, bs.i)(is, this._engine._gl) ?? Ds), this._attributeLocationByName = {}, this.uniqueId = vs._UniqueIdSeed++, Ds ? (this._pipelineContext = Ds, this._pipelineContext.setEngine(this._engine), this._onRenderingStateCompiled(this._pipelineContext), this._pipelineContext.program && (this._pipelineContext.program.__SPECTOR_rebuildProgram = this._rebuildProgram.bind(this))) : this._processShaderCodeAsync(null, !1, null, Os).catch((ss => {
-          const Ms = ss?.message ?? String(ss),
-            qs = new Error(`Effect async shader preparation failed for "${String(this.name)}": ${Ms}`);
-          ss && "string" === typeof ss.stack && (qs.stack = `${qs.message}\nCaused by: ${ss.stack}`), this._processCompilationErrors(qs)
+          this._processFinalCode = ss.processFinalCode ?? null, this._processCodeAfterIncludes = ss.processCodeAfterIncludes ?? void 0, Hs = ss.extraInitializationsAsync, Ms = ss.existingPipelineContext
+        } else this._engine = Es, this.defines = null == Os ? "" : Os, this._uniformsNames = ts.concat(os), this._samplerList = os ? os.slice() : [], this._attributesNames = Cs, this._uniformBuffersNamesList = [], this._shaderLanguage = fs, this.onError = xs, this.onCompiled = ps, this._indexParameters = Ds, this._fallbacks = hs;
+        "WEBGL2" === this._engine.shaderPlatformName && (Ms = (0, Ps.i)(Ts, this._engine._gl) ?? Ms), this._attributeLocationByName = {}, this.uniqueId = zs._UniqueIdSeed++, Ms ? (this._pipelineContext = Ms, this._pipelineContext.setEngine(this._engine), this._onRenderingStateCompiled(this._pipelineContext), this._pipelineContext.program && (this._pipelineContext.program.__SPECTOR_rebuildProgram = this._rebuildProgram.bind(this))) : this._processShaderCodeAsync(null, !1, null, Hs).catch((ss => {
+          const Cs = ss?.message ?? String(ss),
+            ts = new Error(`Effect async shader preparation failed for "${String(this.name)}": ${Cs}`);
+          ss && "string" === typeof ss.stack && (ts.stack = `${ts.message}\nCaused by: ${ss.stack}`), this._processCompilationErrors(ts)
         })), this._onReleaseEffectsObserver = this._engine.onReleaseEffectsObservable.addOnce((() => {
-          this._onReleaseEffectsObserver = null, this.WK || this.dispose(!0)
+          this._onReleaseEffectsObserver = null, this.gR || this.dispose(!0)
         }))
       }
       async _processShaderCodeAsync() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Ps = arguments.length > 3 ? arguments[3] : void 0;
-        Ps && await Ps(), this._processingContext = qs || this._engine._getShaderProcessingContext(this._shaderLanguage, !1);
-        const as = {
+          Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          ks = arguments.length > 3 ? arguments[3] : void 0;
+        ks && await ks(), this._processingContext = ts || this._engine._getShaderProcessingContext(this._shaderLanguage, !1);
+        const os = {
           defines: this.defines.split("\n"),
           indexParameters: this._indexParameters,
           isFragment: !1,
           shouldUseHighPrecisionShader: this._engine._shouldUseHighPrecisionShader,
           processor: ss ?? this._engine._getShaderProcessor(this._shaderLanguage),
           supportsUniformBuffers: this._engine.supportsUniformBuffers,
-          shadersRepository: Ys.e.GetShadersRepository(this._shaderLanguage),
-          includesShadersStore: Ys.e.GetIncludesShadersStore(this._shaderLanguage),
+          shadersRepository: Es.e.GetShadersRepository(this._shaderLanguage),
+          includesShadersStore: Es.e.GetIncludesShadersStore(this._shaderLanguage),
           version: (100 * this._engine.version).toString(),
           platformName: this._engine.shaderPlatformName,
           processingContext: this._processingContext,
           isNDCHalfZRange: this._engine.isNDCHalfZRange,
-          wbs: this._engine.wbs,
+          hOs: this._engine.hOs,
           processCodeAfterIncludes: this._processCodeAfterIncludes
         };
-        (0, bs.b)(as, this.name, this._processFinalCode, ((ss, qs) => {
-          this._vertexSourceCode = ss, this._fragmentSourceCode = qs, this._prepareEffect(Ms)
+        (0, Ps.e)(os, this.name, this._processFinalCode, ((ss, ts) => {
+          this._vertexSourceCode = ss, this._fragmentSourceCode = ts, this._prepareEffect(Cs)
         }), this._shaderLanguage, this._engine, this)
       }
       get key() {
@@ -3684,9 +3684,9 @@ export const modules = {
         }
       }
       _isReadyInternal() {
-        return !!this._engine.WK || (!!this._isReady || !!this._pipelineContext && this._pipelineContext.isReady)
+        return !!this._engine.gR || (!!this._isReady || !!this._pipelineContext && this._pipelineContext.isReady)
       }
-      hB() {
+      zH() {
         return this._engine
       }
       getPipelineContext() {
@@ -3734,13 +3734,13 @@ export const modules = {
         }))
       }
       executeWhenCompiled(ss) {
-        this.isReady() ? ss(this) : (this.onCompileObservable.add((Ms => {
-          ss(Ms)
+        this.isReady() ? ss(this) : (this.onCompileObservable.add((Cs => {
+          ss(Cs)
         })), this._pipelineContext && !this._pipelineContext.isAsync || this._checkIsReady(null))
       }
       _checkIsReady(ss) {
-        (0, gs.g)((() => this._isReadyInternal() || this._isDisposed), (() => {}), (Ms => {
-          this._processCompilationErrors(Ms, ss)
+        (0, Os.e)((() => this._isReadyInternal() || this._isDisposed), (() => {}), (Cs => {
+          this._processCompilationErrors(Cs, ss)
         }), 16, 12e4, !0, ` - Effect: ${"string"===typeof this.name?this.name:this.key}`)
       }
       get vertexSourceCode() {
@@ -3772,7 +3772,7 @@ export const modules = {
           extendedProcessingOptions: {
             indexParameters: this._indexParameters,
             isNDCHalfZRange: this._engine.isNDCHalfZRange,
-            wbs: this._engine.wbs,
+            hOs: this._engine.hOs,
             supportsUniformBuffers: this._engine.supportsUniformBuffers
           },
           extendedCreatePipelineOptions: {
@@ -3781,234 +3781,234 @@ export const modules = {
           }
         }
       }
-      _rebuildProgram(ss, Ms, qs, Ps) {
-        this._isReady = !1, this._vertexSourceCodeOverride = ss, this._fragmentSourceCodeOverride = Ms, this.onError = (ss, Ms) => {
-          Ps && Ps(Ms)
+      _rebuildProgram(ss, Cs, ts, ks) {
+        this._isReady = !1, this._vertexSourceCodeOverride = ss, this._fragmentSourceCodeOverride = Cs, this.onError = (ss, Cs) => {
+          ks && ks(Cs)
         }, this.onCompiled = () => {
-          const ss = this.hB().scenes;
+          const ss = this.zH().scenes;
           if (ss)
-            for (let Ms = 0; Ms < ss.length; Ms++) ss[Ms].markAllMaterialsAsDirty(127);
-          this._pipelineContext._handlesSpectorRebuildCallback?.(qs)
+            for (let Cs = 0; Cs < ss.length; Cs++) ss[Cs].markAllMaterialsAsDirty(127);
+          this._pipelineContext._handlesSpectorRebuildCallback?.(ts)
         }, this._fallbacks = null, this._prepareEffect()
       }
       _onRenderingStateCompiled(ss) {
         if (this._pipelineContext = ss, this._pipelineContext.setEngine(this._engine), this._attributes = [], this._pipelineContext._fillEffectInformation(this, this._uniformBuffersNames, this._uniformsNames, this._uniforms, this._samplerList, this._samplers, this._attributesNames, this._attributes), this._attributesNames)
-          for (let Ms = 0; Ms < this._attributesNames.length; Ms++) {
-            const ss = this._attributesNames[Ms];
-            this._attributeLocationByName[ss] = this._attributes[Ms]
+          for (let Cs = 0; Cs < this._attributesNames.length; Cs++) {
+            const ss = this._attributesNames[Cs];
+            this._attributeLocationByName[ss] = this._attributes[Cs]
           }
-        this._engine.bindSamplers(this), this._compilationError = "", this._isReady = !0, this.onCompiled && this.onCompiled(this), this.onCompileObservable.notifyObservers(this), this.onCompileObservable.clear(), this._fallbacks && this._fallbacks.unBindMesh(), vs.AutomaticallyClearCodeCache && this.clearCodeCache()
+        this._engine.bindSamplers(this), this._compilationError = "", this._isReady = !0, this.onCompiled && this.onCompiled(this), this.onCompileObservable.notifyObservers(this), this.onCompileObservable.clear(), this._fallbacks && this._fallbacks.unBindMesh(), zs.AutomaticallyClearCodeCache && this.clearCodeCache()
       }
       _prepareEffect() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Ms = this._pipelineContext;
+        const Cs = this._pipelineContext;
         this._isReady = !1;
         try {
-          const qs = !(!this._vertexSourceCodeOverride || !this._fragmentSourceCodeOverride),
-            Ps = qs ? null : this.defines,
-            as = qs ? this._vertexSourceCodeOverride : this._vertexSourceCode,
-            Ys = qs ? this._fragmentSourceCodeOverride : this._fragmentSourceCode,
-            gs = this._engine;
-          this._pipelineContext = (0, bs.f)({
-            existingPipelineContext: ss ? Ms : null,
-            vertex: as,
-            fragment: Ys,
-            context: "WEBGL2" === gs.shaderPlatformName || "WEBGL1" === gs.shaderPlatformName ? gs._gl : void 0,
-            rebuildRebind: (ss, Ms, qs, Ps) => this._rebuildProgram(ss, Ms, qs, Ps),
-            defines: Ps,
+          const ts = !(!this._vertexSourceCodeOverride || !this._fragmentSourceCodeOverride),
+            ks = ts ? null : this.defines,
+            os = ts ? this._vertexSourceCodeOverride : this._vertexSourceCode,
+            Es = ts ? this._fragmentSourceCodeOverride : this._fragmentSourceCode,
+            Os = this._engine;
+          this._pipelineContext = (0, Ps.g)({
+            existingPipelineContext: ss ? Cs : null,
+            vertex: os,
+            fragment: Es,
+            context: "WEBGL2" === Os.shaderPlatformName || "WEBGL1" === Os.shaderPlatformName ? Os._gl : void 0,
+            rebuildRebind: (ss, Cs, ts, ks) => this._rebuildProgram(ss, Cs, ts, ks),
+            defines: ks,
             transformFeedbackVaryings: this._transformFeedbackVaryings,
             name: this._key.replace(/\r/g, "").replace(/\n/g, "|"),
-            createAsRaw: qs,
+            createAsRaw: ts,
             disableParallelCompilation: this._disableParallelShaderCompilation,
             shaderProcessingContext: this._processingContext,
-            onRenderingStateCompiled: qs => {
-              Ms && !ss && this._engine._deletePipelineContext(Ms), qs && this._onRenderingStateCompiled(qs)
+            onRenderingStateCompiled: ts => {
+              Cs && !ss && this._engine._deletePipelineContext(Cs), ts && this._onRenderingStateCompiled(ts)
             }
-          }, this._engine.createPipelineContext.bind(this._engine), this._engine._preparePipelineContextAsync.bind(this._engine), this._engine._executeWhenRenderingStateIsCompiled.bind(this._engine)), this._pipelineContext.isAsync && this._checkIsReady(Ms)
-        } catch (qs) {
-          this._processCompilationErrors(qs, Ms)
+          }, this._engine.createPipelineContext.bind(this._engine), this._engine._preparePipelineContextAsync.bind(this._engine), this._engine._executeWhenRenderingStateIsCompiled.bind(this._engine)), this._pipelineContext.isAsync && this._checkIsReady(Cs)
+        } catch (ts) {
+          this._processCompilationErrors(ts, Cs)
         }
       }
-      _getShaderCodeAndErrorLine(ss, Ms, qs) {
-        const Ps = qs ? /FRAGMENT SHADER ERROR: 0:(\d+?):/ : /VERTEX SHADER ERROR: 0:(\d+?):/;
-        let as = null;
-        if (Ms && ss) {
-          const Ys = Ms.match(Ps);
-          if (Ys && 2 === Ys.length) {
-            const Ms = parseInt(Ys[1]),
-              Ps = ss.split("\n", -1);
-            Ps.length >= Ms && (as = `Offending line [${Ms}] in ${qs?"fragment":"vertex"} code: ${Ps[Ms-1]}`)
+      _getShaderCodeAndErrorLine(ss, Cs, ts) {
+        const ks = ts ? /FRAGMENT SHADER ERROR: 0:(\d+?):/ : /VERTEX SHADER ERROR: 0:(\d+?):/;
+        let os = null;
+        if (Cs && ss) {
+          const Es = Cs.match(ks);
+          if (Es && 2 === Es.length) {
+            const Cs = parseInt(Es[1]),
+              ks = ss.split("\n", -1);
+            ks.length >= Cs && (os = `Offending line [${Cs}] in ${ts?"fragment":"vertex"} code: ${ks[Cs-1]}`)
           }
         }
-        return [ss, as]
+        return [ss, os]
       }
       _processCompilationErrors(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         this._compilationError = "string" === typeof ss?.stack ? ss.stack : ss?.message ?? String(ss);
-        const qs = this._attributesNames,
-          Ps = this._fallbacks;
-        if (as.e.Error("Unable to compile effect:"), as.e.Error(`Uniforms: ${this._uniformsNames.join(" ")}`), as.e.Error(`Attributes: ${qs.join(" ")}`), as.e.Error("Defines:\n" + this.defines), vs.LogShaderCodeOnCompilationError) {
-          let ss, Ms = null,
-            qs = null;
-          this._pipelineContext?._getVertexShaderCode() && ([ss, Ms] = this._getShaderCodeAndErrorLine(this._pipelineContext._getVertexShaderCode(), this._compilationError, !1), ss && (as.e.Error("Vertex code:"), as.e.Error(ss))), this._pipelineContext?._getFragmentShaderCode() && ([ss, qs] = this._getShaderCodeAndErrorLine(this._pipelineContext?._getFragmentShaderCode(), this._compilationError, !0), ss && (as.e.Error("Fragment code:"), as.e.Error(ss))), Ms && as.e.Error(Ms), qs && as.e.Error(qs)
+        const ts = this._attributesNames,
+          ks = this._fallbacks;
+        if (os.e.Error("Unable to compile effect:"), os.e.Error(`Uniforms: ${this._uniformsNames.join(" ")}`), os.e.Error(`Attributes: ${ts.join(" ")}`), os.e.Error("Defines:\n" + this.defines), zs.LogShaderCodeOnCompilationError) {
+          let ss, Cs = null,
+            ts = null;
+          this._pipelineContext?._getVertexShaderCode() && ([ss, Cs] = this._getShaderCodeAndErrorLine(this._pipelineContext._getVertexShaderCode(), this._compilationError, !1), ss && (os.e.Error("Vertex code:"), os.e.Error(ss))), this._pipelineContext?._getFragmentShaderCode() && ([ss, ts] = this._getShaderCodeAndErrorLine(this._pipelineContext?._getFragmentShaderCode(), this._compilationError, !0), ss && (os.e.Error("Fragment code:"), os.e.Error(ss))), Cs && os.e.Error(Cs), ts && os.e.Error(ts)
         }
-        as.e.Error("Error: " + this._compilationError);
-        const Ys = () => {
+        os.e.Error("Error: " + this._compilationError);
+        const Es = () => {
           this.onError && this.onError(this, this._compilationError), this.onErrorObservable.notifyObservers(this), this._engine.onEffectErrorObservable.notifyObservers({
             effect: this,
             errors: this._compilationError
           })
         };
-        Ms && (this._pipelineContext = Ms, this._isReady = !0, Ys()), Ps ? (this._pipelineContext = null, Ps.hasMoreFallbacks ? (this._allFallbacksProcessed = !1, as.e.Error("Trying next fallback."), this.defines = Ps.reduce(this.defines, this), this._prepareEffect()) : (this._allFallbacksProcessed = !0, Ys(), this.onErrorObservable.clear(), this._fallbacks && this._fallbacks.unBindMesh())) : (this._allFallbacksProcessed = !0, Ms || Ys())
+        Cs && (this._pipelineContext = Cs, this._isReady = !0, Es()), ks ? (this._pipelineContext = null, ks.hasMoreFallbacks ? (this._allFallbacksProcessed = !1, os.e.Error("Trying next fallback."), this.defines = ks.reduce(this.defines, this), this._prepareEffect()) : (this._allFallbacksProcessed = !0, Es(), this.onErrorObservable.clear(), this._fallbacks && this._fallbacks.unBindMesh())) : (this._allFallbacksProcessed = !0, Cs || Es())
       }
       get isSupported() {
         return "" === this._compilationError
       }
-      _bindTexture(ss, Ms) {
-        this._engine._bindTexture(this._samplers[ss], Ms, ss)
+      _bindTexture(ss, Cs) {
+        this._engine._bindTexture(this._samplers[ss], Cs, ss)
       }
-      setTexture(ss, Ms) {
-        this._engine.setTexture(this._samplers[ss], this._uniforms[ss], Ms, ss)
+      setTexture(ss, Cs) {
+        this._engine.setTexture(this._samplers[ss], this._uniforms[ss], Cs, ss)
       }
-      setTextureArray(ss, Ms) {
-        const qs = ss + "Ex";
-        if (-1 === this._samplerList.indexOf(qs + "0")) {
-          const Ps = this._samplerList.indexOf(ss);
-          for (let ss = 1; ss < Ms.length; ss++) {
-            const Ms = qs + (ss - 1).toString();
-            this._samplerList.splice(Ps + ss, 0, Ms)
+      setTextureArray(ss, Cs) {
+        const ts = ss + "Ex";
+        if (-1 === this._samplerList.indexOf(ts + "0")) {
+          const ks = this._samplerList.indexOf(ss);
+          for (let ss = 1; ss < Cs.length; ss++) {
+            const Cs = ts + (ss - 1).toString();
+            this._samplerList.splice(ks + ss, 0, Cs)
           }
-          let as = 0;
-          for (const ss of this._samplerList) this._samplers[ss] = as, as += 1
+          let os = 0;
+          for (const ss of this._samplerList) this._samplers[ss] = os, os += 1
         }
-        this._engine.setTextureArray(this._samplers[ss], this._uniforms[ss], Ms, ss)
+        this._engine.setTextureArray(this._samplers[ss], this._uniforms[ss], Cs, ss)
       }
-      bindUniformBuffer(ss, Ms) {
-        const qs = this._uniformBuffersNames[Ms];
-        void 0 === qs || vs._BaseCache[qs] === ss && this._engine._features.useUBOBindingCache || (vs._BaseCache[qs] = ss, this._engine.bindUniformBufferBase(ss, qs, Ms))
+      bindUniformBuffer(ss, Cs) {
+        const ts = this._uniformBuffersNames[Cs];
+        void 0 === ts || zs._BaseCache[ts] === ss && this._engine._features.useUBOBindingCache || (zs._BaseCache[ts] = ss, this._engine.bindUniformBufferBase(ss, ts, Cs))
       }
-      bindUniformBlock(ss, Ms) {
-        this._engine.bindUniformBlock(this._pipelineContext, ss, Ms)
+      bindUniformBlock(ss, Cs) {
+        this._engine.bindUniformBlock(this._pipelineContext, ss, Cs)
       }
-      setInt(ss, Ms) {
-        return this._pipelineContext.setInt(ss, Ms), this
+      setInt(ss, Cs) {
+        return this._pipelineContext.setInt(ss, Cs), this
       }
-      setInt2(ss, Ms, qs) {
-        return this._pipelineContext.setInt2(ss, Ms, qs), this
+      setInt2(ss, Cs, ts) {
+        return this._pipelineContext.setInt2(ss, Cs, ts), this
       }
-      setInt3(ss, Ms, qs, Ps) {
-        return this._pipelineContext.setInt3(ss, Ms, qs, Ps), this
+      setInt3(ss, Cs, ts, ks) {
+        return this._pipelineContext.setInt3(ss, Cs, ts, ks), this
       }
-      setInt4(ss, Ms, qs, Ps, as) {
-        return this._pipelineContext.setInt4(ss, Ms, qs, Ps, as), this
+      setInt4(ss, Cs, ts, ks, os) {
+        return this._pipelineContext.setInt4(ss, Cs, ts, ks, os), this
       }
-      setIntArray(ss, Ms) {
-        return this._pipelineContext.setIntArray(ss, Ms), this
+      setIntArray(ss, Cs) {
+        return this._pipelineContext.setIntArray(ss, Cs), this
       }
-      setIntArray2(ss, Ms) {
-        return this._pipelineContext.setIntArray2(ss, Ms), this
+      setIntArray2(ss, Cs) {
+        return this._pipelineContext.setIntArray2(ss, Cs), this
       }
-      setIntArray3(ss, Ms) {
-        return this._pipelineContext.setIntArray3(ss, Ms), this
+      setIntArray3(ss, Cs) {
+        return this._pipelineContext.setIntArray3(ss, Cs), this
       }
-      setIntArray4(ss, Ms) {
-        return this._pipelineContext.setIntArray4(ss, Ms), this
+      setIntArray4(ss, Cs) {
+        return this._pipelineContext.setIntArray4(ss, Cs), this
       }
-      setUInt(ss, Ms) {
-        return this._pipelineContext.setUInt(ss, Ms), this
+      setUInt(ss, Cs) {
+        return this._pipelineContext.setUInt(ss, Cs), this
       }
-      setUInt2(ss, Ms, qs) {
-        return this._pipelineContext.setUInt2(ss, Ms, qs), this
+      setUInt2(ss, Cs, ts) {
+        return this._pipelineContext.setUInt2(ss, Cs, ts), this
       }
-      setUInt3(ss, Ms, qs, Ps) {
-        return this._pipelineContext.setUInt3(ss, Ms, qs, Ps), this
+      setUInt3(ss, Cs, ts, ks) {
+        return this._pipelineContext.setUInt3(ss, Cs, ts, ks), this
       }
-      setUInt4(ss, Ms, qs, Ps, as) {
-        return this._pipelineContext.setUInt4(ss, Ms, qs, Ps, as), this
+      setUInt4(ss, Cs, ts, ks, os) {
+        return this._pipelineContext.setUInt4(ss, Cs, ts, ks, os), this
       }
-      setUIntArray(ss, Ms) {
-        return this._pipelineContext.setUIntArray(ss, Ms), this
+      setUIntArray(ss, Cs) {
+        return this._pipelineContext.setUIntArray(ss, Cs), this
       }
-      setUIntArray2(ss, Ms) {
-        return this._pipelineContext.setUIntArray2(ss, Ms), this
+      setUIntArray2(ss, Cs) {
+        return this._pipelineContext.setUIntArray2(ss, Cs), this
       }
-      setUIntArray3(ss, Ms) {
-        return this._pipelineContext.setUIntArray3(ss, Ms), this
+      setUIntArray3(ss, Cs) {
+        return this._pipelineContext.setUIntArray3(ss, Cs), this
       }
-      setUIntArray4(ss, Ms) {
-        return this._pipelineContext.setUIntArray4(ss, Ms), this
+      setUIntArray4(ss, Cs) {
+        return this._pipelineContext.setUIntArray4(ss, Cs), this
       }
-      setFloatArray(ss, Ms) {
-        return this._pipelineContext.setArray(ss, Ms), this
+      setFloatArray(ss, Cs) {
+        return this._pipelineContext.setArray(ss, Cs), this
       }
-      setFloatArray2(ss, Ms) {
-        return this._pipelineContext.setArray2(ss, Ms), this
+      setFloatArray2(ss, Cs) {
+        return this._pipelineContext.setArray2(ss, Cs), this
       }
-      setFloatArray3(ss, Ms) {
-        return this._pipelineContext.setArray3(ss, Ms), this
+      setFloatArray3(ss, Cs) {
+        return this._pipelineContext.setArray3(ss, Cs), this
       }
-      setFloatArray4(ss, Ms) {
-        return this._pipelineContext.setArray4(ss, Ms), this
+      setFloatArray4(ss, Cs) {
+        return this._pipelineContext.setArray4(ss, Cs), this
       }
-      setArray(ss, Ms) {
-        return this._pipelineContext.setArray(ss, Ms), this
+      setArray(ss, Cs) {
+        return this._pipelineContext.setArray(ss, Cs), this
       }
-      setArray2(ss, Ms) {
-        return this._pipelineContext.setArray2(ss, Ms), this
+      setArray2(ss, Cs) {
+        return this._pipelineContext.setArray2(ss, Cs), this
       }
-      setArray3(ss, Ms) {
-        return this._pipelineContext.setArray3(ss, Ms), this
+      setArray3(ss, Cs) {
+        return this._pipelineContext.setArray3(ss, Cs), this
       }
-      setArray4(ss, Ms) {
-        return this._pipelineContext.setArray4(ss, Ms), this
+      setArray4(ss, Cs) {
+        return this._pipelineContext.setArray4(ss, Cs), this
       }
-      setMatrices(ss, Ms) {
-        return this._pipelineContext.setMatrices(ss, Ms), this
+      setMatrices(ss, Cs) {
+        return this._pipelineContext.setMatrices(ss, Cs), this
       }
-      setMatrix(ss, Ms) {
-        return this._pipelineContext.setMatrix(ss, Ms), this
+      setMatrix(ss, Cs) {
+        return this._pipelineContext.setMatrix(ss, Cs), this
       }
-      setMatrix3x3(ss, Ms) {
-        return this._pipelineContext.setMatrix3x3(ss, Ms), this
+      setMatrix3x3(ss, Cs) {
+        return this._pipelineContext.setMatrix3x3(ss, Cs), this
       }
-      setMatrix2x2(ss, Ms) {
-        return this._pipelineContext.setMatrix2x2(ss, Ms), this
+      setMatrix2x2(ss, Cs) {
+        return this._pipelineContext.setMatrix2x2(ss, Cs), this
       }
-      setFloat(ss, Ms) {
-        return this._pipelineContext.setFloat(ss, Ms), this
+      setFloat(ss, Cs) {
+        return this._pipelineContext.setFloat(ss, Cs), this
       }
-      setBool(ss, Ms) {
-        return this._pipelineContext.setInt(ss, Ms ? 1 : 0), this
+      setBool(ss, Cs) {
+        return this._pipelineContext.setInt(ss, Cs ? 1 : 0), this
       }
-      setVector2(ss, Ms) {
-        return this._pipelineContext.setVector2(ss, Ms), this
+      setVector2(ss, Cs) {
+        return this._pipelineContext.setVector2(ss, Cs), this
       }
-      setFloat2(ss, Ms, qs) {
-        return this._pipelineContext.setFloat2(ss, Ms, qs), this
+      setFloat2(ss, Cs, ts) {
+        return this._pipelineContext.setFloat2(ss, Cs, ts), this
       }
-      setVector3(ss, Ms) {
-        return this._pipelineContext.setVector3(ss, Ms), this
+      setVector3(ss, Cs) {
+        return this._pipelineContext.setVector3(ss, Cs), this
       }
-      setFloat3(ss, Ms, qs, Ps) {
-        return this._pipelineContext.setFloat3(ss, Ms, qs, Ps), this
+      setFloat3(ss, Cs, ts, ks) {
+        return this._pipelineContext.setFloat3(ss, Cs, ts, ks), this
       }
-      setVector4(ss, Ms) {
-        return this._pipelineContext.setVector4(ss, Ms), this
+      setVector4(ss, Cs) {
+        return this._pipelineContext.setVector4(ss, Cs), this
       }
-      setQuaternion(ss, Ms) {
-        return this._pipelineContext.setQuaternion(ss, Ms), this
+      setQuaternion(ss, Cs) {
+        return this._pipelineContext.setQuaternion(ss, Cs), this
       }
-      setFloat4(ss, Ms, qs, Ps, as) {
-        return this._pipelineContext.setFloat4(ss, Ms, qs, Ps, as), this
+      setFloat4(ss, Cs, ts, ks, os) {
+        return this._pipelineContext.setFloat4(ss, Cs, ts, ks, os), this
       }
-      setColor3(ss, Ms) {
-        return this._pipelineContext.setColor3(ss, Ms), this
+      setColor3(ss, Cs) {
+        return this._pipelineContext.setColor3(ss, Cs), this
       }
-      setColor4(ss, Ms, qs) {
-        return this._pipelineContext.setColor4(ss, Ms, qs), this
+      setColor4(ss, Cs, ts) {
+        return this._pipelineContext.setColor4(ss, Cs, ts), this
       }
-      setDirectColor4(ss, Ms) {
-        return this._pipelineContext.setDirectColor4(ss, Ms), this
+      setDirectColor4(ss, Cs) {
+        return this._pipelineContext.setDirectColor4(ss, Cs), this
       }
       clearCodeCache() {
         this._vertexSourceCode = "", this._fragmentSourceCode = "", this._fragmentSourceCodeBeforeMigration = "", this._vertexSourceCodeBeforeMigration = ""
@@ -4016,142 +4016,142 @@ export const modules = {
       dispose() {
         if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) this._refCount = 0;
         else {
-          if (vs.PersistentMode) return;
+          if (zs.PersistentMode) return;
           this._refCount--
         }
-        this._refCount > 0 || this._isDisposed || (this._onReleaseEffectsObserver && (this._engine.onReleaseEffectsObservable.remove(this._onReleaseEffectsObserver), this._onReleaseEffectsObserver = null), this._pipelineContext && (0, bs.j)(this._pipelineContext), this._engine._releaseEffect(this), this.clearCodeCache(), this._isDisposed = !0)
+        this._refCount > 0 || this._isDisposed || (this._onReleaseEffectsObserver && (this._engine.onReleaseEffectsObservable.remove(this._onReleaseEffectsObserver), this._onReleaseEffectsObserver = null), this._pipelineContext && (0, Ps.j)(this._pipelineContext), this._engine._releaseEffect(this), this.clearCodeCache(), this._isDisposed = !0)
       }
-      static RegisterShader(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        Ms && (Ys.e.GetShadersStore(Ps)[`${ss}PixelShader`] = Ms), qs && (Ys.e.GetShadersStore(Ps)[`${ss}VertexShader`] = qs)
+      static RegisterShader(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        Cs && (Es.e.GetShadersStore(ks)[`${ss}PixelShader`] = Cs), ts && (Es.e.GetShadersStore(ks)[`${ss}VertexShader`] = ts)
       }
       static ResetCache() {
-        vs._BaseCache = {}
+        zs._BaseCache = {}
       }
     }
-    vs.LogShaderCodeOnCompilationError = !0, vs.PersistentMode = !1, vs.AutomaticallyClearCodeCache = !1, vs._UniqueIdSeed = 0, vs._BaseCache = {}, vs.ShadersStore = Ys.e.ShadersStore, vs.IncludesShadersStore = Ys.e.IncludesShadersStore
+    zs.LogShaderCodeOnCompilationError = !0, zs.PersistentMode = !1, zs.AutomaticallyClearCodeCache = !1, zs._UniqueIdSeed = 0, zs._BaseCache = {}, zs.ShadersStore = Es.e.ShadersStore, zs.IncludesShadersStore = Es.e.IncludesShadersStore
   },
-  43693: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => zs,
-      c: () => Ws,
-      d: () => Qs
+  43726: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ps,
+      d: () => ns,
+      g: () => us
     });
-    var Ps = qs(43372),
-      as = qs(40067),
-      Ys = qs(40110),
-      bs = qs(43671);
-    const gs = new as.c,
-      vs = new as.c,
-      Fs = new as.c,
-      zs = {
-        kN: () => {},
+    var ks = ts(43435),
+      os = ts(40170),
+      Es = ts(40213),
+      Ps = ts(43710);
+    const Os = new os.b,
+      zs = new os.b,
+      hs = new os.b,
+      ps = {
+        JY: () => {},
         eyeAtCamera: !0
       };
 
-    function Xs(ss, Ms, qs) {
-      const Ps = qs.mbs(),
-        as = Ms.mbs();
-      for (let Ys = 0; Ys < 16; Ys++) Ps[Ys] = as[Ys];
-      return Ps[12] -= ss.x, Ps[13] -= ss.y, Ps[14] -= ss.z, qs.markAsUpdated(), qs
+    function xs(ss, Cs, ts) {
+      const ks = ts.xOs(),
+        os = Cs.xOs();
+      for (let Es = 0; Es < 16; Es++) ks[Es] = os[Es];
+      return ks[12] -= ss.x, ks[13] -= ss.y, ks[14] -= ss.z, ts.markAsUpdated(), ts
     }
 
-    function ds(ss, Ms, qs) {
-      return (0, Ys.i)(Ms, vs), Xs(ss, vs, Fs), (0, Ys.i)(Fs, qs), qs
+    function Ds(ss, Cs, ts) {
+      return (0, Es.h)(Cs, zs), xs(ss, zs, hs), (0, Es.h)(hs, ts), ts
     }
 
-    function os(ss, Ms, qs) {
-      if (!zs.eyeAtCamera) return ds(ss, Ms, qs);
-      const Ps = qs.mbs(),
-        as = Ms.mbs();
-      for (let Ys = 0; Ys < 16; Ys++) Ps[Ys] = as[Ys];
-      return Ps[12] = 0, Ps[13] = 0, Ps[14] = 0, qs.markAsUpdated(), qs
+    function qs(ss, Cs, ts) {
+      if (!ps.eyeAtCamera) return Ds(ss, Cs, ts);
+      const ks = ts.xOs(),
+        os = Cs.xOs();
+      for (let Es = 0; Es < 16; Es++) ks[Es] = os[Es];
+      return ks[12] = 0, ks[13] = 0, ks[14] = 0, ts.markAsUpdated(), ts
     }
 
-    function Bs(ss, Ms, qs, Ps) {
-      return (0, Ys.q)(os(ss, Ms, Ps), qs, Ps), Ps
+    function fs(ss, Cs, ts, ks) {
+      return (0, Es.q)(qs(ss, Cs, ks), ts, ks), ks
     }
 
-    function Os(ss, Ms, qs, Ps) {
-      return (0, Ys.i)(qs, vs), (0, Ys.q)(Ms, vs, Fs), Xs(ss, Fs, vs), os(ss, qs, Fs), (0, Ys.q)(vs, Fs, Ps), Ps
+    function Hs(ss, Cs, ts, ks) {
+      return (0, Es.h)(ts, zs), (0, Es.q)(Cs, zs, hs), xs(ss, hs, zs), qs(ss, ts, hs), (0, Es.q)(zs, hs, ks), ks
     }
 
-    function is(ss, Ms, qs, Ps, as, bs) {
-      return (0, Ys.i)(qs, vs), (0, Ys.q)(Ms, vs, Fs), Xs(ss, Fs, vs), Bs(ss, Ps, as, Fs), (0, Ys.q)(vs, Fs, bs), bs
+    function Ts(ss, Cs, ts, ks, os, Ps) {
+      return (0, Es.h)(ts, zs), (0, Es.q)(Cs, zs, hs), xs(ss, hs, zs), fs(ss, ks, os, hs), (0, Es.q)(zs, hs, Ps), Ps
     }
 
-    function Ds(ss, Ms) {
-      const qs = zs.kN();
-      if (!qs || gs === Ms) return Ms;
-      gs.updateFlag = Ms.updateFlag;
-      const Ps = qs.floatingOriginOffset;
+    function Ms(ss, Cs) {
+      const ts = ps.JY();
+      if (!ts || Os === Cs) return Cs;
+      Os.updateFlag = Cs.updateFlag;
+      const ks = ts.floatingOriginOffset;
       switch (ss) {
         case "world":
-          return Xs(Ps, Ms, gs);
+          return xs(ks, Cs, Os);
         case "view":
-          return os(Ps, Ms, gs);
+          return qs(ks, Cs, Os);
         case "worldView":
-          return Os(Ps, Ms, qs.getViewMatrix(), gs);
+          return Hs(ks, Cs, ts.getViewMatrix(), Os);
         case "viewProjection":
-          return Bs(Ps, qs.getViewMatrix(), qs.getProjectionMatrix(), gs);
+          return fs(ks, ts.getViewMatrix(), ts.getProjectionMatrix(), Os);
         case "worldViewProjection":
-          return is(Ps, Ms, qs.getTransformMatrix(), qs.getViewMatrix(), qs.getProjectionMatrix(), gs);
+          return Ts(ks, Cs, ts.getTransformMatrix(), ts.getViewMatrix(), ts.getProjectionMatrix(), Os);
         default:
           if (ss.startsWith("u_")) {
-            const as = ss.toLowerCase();
-            if (as.startsWith("u_worldviewprojection")) return is(Ps, Ms, qs.getTransformMatrix(), qs.getViewMatrix(), qs.getProjectionMatrix(), gs);
-            if (as.startsWith("u_viewprojection")) return Bs(Ps, qs.getViewMatrix(), qs.getProjectionMatrix(), gs);
-            if (as.startsWith("u_worldview")) return Os(Ps, Ms, qs.getViewMatrix(), gs);
-            if (as.startsWith("u_world")) return Xs(Ps, Ms, gs);
-            if (as.startsWith("u_view")) return os(Ps, Ms, gs)
+            const os = ss.toLowerCase();
+            if (os.startsWith("u_worldviewprojection")) return Ts(ks, Cs, ts.getTransformMatrix(), ts.getViewMatrix(), ts.getProjectionMatrix(), Os);
+            if (os.startsWith("u_viewprojection")) return fs(ks, ts.getViewMatrix(), ts.getProjectionMatrix(), Os);
+            if (os.startsWith("u_worldview")) return Hs(ks, Cs, ts.getViewMatrix(), Os);
+            if (os.startsWith("u_world")) return xs(ks, Cs, Os);
+            if (os.startsWith("u_view")) return qs(ks, Cs, Os)
           }
-          return Ms
+          return Cs
       }
     }
-    const ts = bs.c,
-      Gs = Ps.e,
-      Zs = ts.prototype._updateMatrixForUniform,
-      Us = Ps.e.prototype.setMatrix;
+    const ws = Ps.e,
+      Xs = ks.d,
+      As = ws.prototype._updateMatrixForUniform,
+      Ss = ks.d.prototype.setMatrix;
 
-    function Qs() {
-      Ps.e.prototype.setMatrix = Us, Gs._setMatrixOverride = void 0, ts.prototype._updateMatrixForUniform = Zs, ts.prototype._updateMatrixForUniformOverride = void 0
+    function us() {
+      ks.d.prototype.setMatrix = Ss, Xs._setMatrixOverride = void 0, ws.prototype._updateMatrixForUniform = As, ws.prototype._updateMatrixForUniformOverride = void 0
     }
 
-    function Ws() {
-      Gs.prototype._setMatrixOverride = Us, Gs.prototype.setMatrix = function(ss, Ms) {
-        return this._setMatrixOverride(ss, Ds(ss, Ms)), this
-      }, ts.prototype._updateMatrixForUniformOverride = Zs, ts.prototype._updateMatrixForUniform = function(ss, Ms) {
-        this._updateMatrixForUniformOverride(ss, Ds(ss, Ms))
+    function ns() {
+      Xs.prototype._setMatrixOverride = Ss, Xs.prototype.setMatrix = function(ss, Cs) {
+        return this._setMatrixOverride(ss, Ms(ss, Cs)), this
+      }, ws.prototype._updateMatrixForUniformOverride = As, ws.prototype._updateMatrixForUniform = function(ss, Cs) {
+        this._updateMatrixForUniformOverride(ss, Ms(ss, Cs))
       }
     }
   },
-  43663: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ys,
-      h: () => as
+  43707: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es,
+      g: () => os
     });
-    var Ps = qs(43660);
+    var ks = ts(43704);
 
-    function as(ss, Ms) {
-      Ms.WHITEBALANCE && ss.push("whiteBalanceMatrix"), Ms.EXPOSURE && ss.push("exposureLinear"), Ms.CONTRAST && ss.push("contrast"), Ms.COLORGRADING && ss.push("colorTransformSettings"), (Ms.VIGNETTE || Ms.DITHER) && ss.push("vInverseScreenSize"), Ms.VIGNETTE && (ss.push("vignetteSettings1"), ss.push("vignetteSettings2")), Ms.COLORCURVES && (0, Ps.b)(ss), Ms.DITHER && ss.push("ditherIntensity")
+    function os(ss, Cs) {
+      Cs.WHITEBALANCE && ss.push("whiteBalanceMatrix"), Cs.EXPOSURE && ss.push("exposureLinear"), Cs.CONTRAST && ss.push("contrast"), Cs.COLORGRADING && ss.push("colorTransformSettings"), (Cs.VIGNETTE || Cs.DITHER) && ss.push("vInverseScreenSize"), Cs.VIGNETTE && (ss.push("vignetteSettings1"), ss.push("vignetteSettings2")), Cs.COLORCURVES && (0, ks.c)(ss), Cs.DITHER && ss.push("ditherIntensity")
     }
 
-    function Ys(ss, Ms) {
-      Ms.COLORGRADING && ss.push("txColorTransform")
+    function Es(ss, Cs) {
+      Cs.COLORGRADING && ss.push("txColorTransform")
     }
   },
-  43652: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Hs,
-      d: () => Is
+  43697: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => as,
+      i: () => bs
     });
-    var Ps = qs(43529),
-      as = qs(43533),
-      Ys = qs(40093),
-      bs = qs(40196),
-      gs = qs(40101),
-      vs = qs(40067);
-    const Fs = [
+    var ks = ts(43585),
+      os = ts(43588),
+      Es = ts(40199),
+      Ps = ts(40282),
+      Os = ts(40206),
+      zs = ts(40170);
+    const hs = [
         [0, .18006, .26352, -.24341],
         [10, .18066, .26589, -.25479],
         [20, .18133, .26846, -.26876],
@@ -4184,82 +4184,82 @@ export const modules = {
         [575, .32931, .36038, -40.77],
         [600, .33724, .36051, -116.45]
       ],
-      zs = 1e6 / Fs[Fs.length - 1][0],
-      Xs = 150;
+      ps = 1e6 / hs[hs.length - 1][0],
+      xs = 150;
 
-    function ds(ss, Ms) {
-      const qs = Number.isNaN(ss) ? zs : Math.max(ss, zs),
-        Ps = (0, gs.Clamp)(1e6 / qs, Fs[0][0], Fs[Fs.length - 1][0]);
-      let as = 0,
-        Ys = Fs.length - 1;
-      for (; Ys - as > 1;) {
-        const ss = as + Ys >> 1;
-        Fs[ss][0] <= Ps ? as = ss : Ys = ss
+    function Ds(ss, Cs) {
+      const ts = Number.isNaN(ss) ? ps : Math.max(ss, ps),
+        ks = (0, Os.Clamp)(1e6 / ts, hs[0][0], hs[hs.length - 1][0]);
+      let os = 0,
+        Es = hs.length - 1;
+      for (; Es - os > 1;) {
+        const ss = os + Es >> 1;
+        hs[ss][0] <= ks ? os = ss : Es = ss
       }
-      const bs = as,
-        [ds, os, Bs, Os] = Fs[bs],
-        [is, Ds, ts, Gs] = Fs[bs + 1],
-        Zs = (Ps - ds) / (is - ds),
-        Us = vs.k.Lerp(new vs.k(os, Bs), new vs.k(Ds, ts), Zs),
-        Qs = vs.k.Normalize(new vs.k(1, Os)),
-        Ws = vs.k.Normalize(new vs.k(1, Gs)),
-        Es = vs.k.Normalize(vs.k.Lerp(Qs, Ws, Zs)),
-        cs = (0, gs.Clamp)(Ms, -150, Xs);
-      Us.Mzs(Es.scale(cs / 3e3));
-      const Ss = 2 * Us.x - 8 * Us.y + 4,
-        ps = 3 * Us.x / Ss,
-        Hs = 2 * Us.y / Ss;
-      return new vs.l(ps / Hs, 1, (1 - ps - Hs) / Hs)
+      const Ps = os,
+        [Ds, qs, fs, Hs] = hs[Ps],
+        [Ts, Ms, ws, Xs] = hs[Ps + 1],
+        As = (ks - Ds) / (Ts - Ds),
+        Ss = zs.n.Lerp(new zs.n(qs, fs), new zs.n(Ms, ws), As),
+        us = zs.n.Normalize(new zs.n(1, Hs)),
+        ns = zs.n.Normalize(new zs.n(1, Xs)),
+        vs = zs.n.Normalize(zs.n.Lerp(us, ns, As)),
+        ls = (0, Os.Clamp)(Cs, -150, xs);
+      Ss.Sps(vs.scale(ls / 3e3));
+      const Vs = 2 * Ss.x - 8 * Ss.y + 4,
+        Gs = 3 * Ss.x / Vs,
+        as = 2 * Ss.y / Vs;
+      return new zs.r(Gs / as, 1, (1 - Gs - as) / as)
     }
-    const os = vs.c.FromArray([.8951, -.7502, .0389, 0, .2664, 1.7135, -.0685, 0, -.1614, .0367, 1.0296, 0, 0, 0, 0, 1]),
-      Bs = vs.c.Invert(os);
+    const qs = zs.b.FromArray([.8951, -.7502, .0389, 0, .2664, 1.7135, -.0685, 0, -.1614, .0367, 1.0296, 0, 0, 0, 0, 1]),
+      fs = zs.b.Invert(qs);
 
-    function Os(ss, Ms) {
-      const qs = Ms > 0 ? ss / Ms : 10;
-      return (0, gs.Clamp)(qs, .1, 10)
+    function Hs(ss, Cs) {
+      const ts = Cs > 0 ? ss / Cs : 10;
+      return (0, Os.Clamp)(ts, .1, 10)
     }
 
-    function is(ss, Ms) {
-      const qs = vs.l.TransformNormal(ss, os),
-        Ps = vs.l.TransformNormal(Ms, os),
-        as = vs.c.FromArray([Os(Ps.x, qs.x), 0, 0, 0, 0, Os(Ps.y, qs.y), 0, 0, 0, 0, Os(Ps.z, qs.z), 0, 0, 0, 0, 1]);
-      return os.multiply(as).multiply(Bs)
+    function Ts(ss, Cs) {
+      const ts = zs.r.TransformNormal(ss, qs),
+        ks = zs.r.TransformNormal(Cs, qs),
+        os = zs.b.FromArray([Hs(ks.x, ts.x), 0, 0, 0, 0, Hs(ks.y, ts.y), 0, 0, 0, 0, Hs(ks.z, ts.z), 0, 0, 0, 0, 1]);
+      return qs.multiply(os).multiply(fs)
     }
-    const Ds = new vs.l(.95047, 1, 1.08883),
-      ts = vs.c.FromArray([.4124564, .2126729, .0193339, 0, .3575761, .7151522, .119192, 0, .1804375, .072175, .9503041, 0, 0, 0, 0, 1]).multiply(is(Ds, ds(6500, 0))),
-      Gs = vs.c.Invert(ts),
-      Zs = vs.l.TransformNormal(new vs.l(1, 1, 1), ts);
-    var Us = qs(43552),
-      Qs = qs(43660);
-    let Ws = (() => {
+    const Ms = new zs.r(.95047, 1, 1.08883),
+      ws = zs.b.FromArray([.4124564, .2126729, .0193339, 0, .3575761, .7151522, .119192, 0, .1804375, .072175, .9503041, 0, 0, 0, 0, 1]).multiply(Ts(Ms, Ds(6500, 0))),
+      Xs = zs.b.Invert(ws),
+      As = zs.r.TransformNormal(new zs.r(1, 1, 1), ws);
+    var Ss = ts(43608),
+      us = ts(43704);
+    let ns = (() => {
       var ss;
-      let Ms, qs, Ys, gs, vs, Fs, zs, Xs, ds, os, Bs, Os, is = [],
-        Ds = [],
-        ts = [],
-        Gs = [],
-        Zs = [],
-        Ws = [],
-        Es = [],
-        cs = [],
-        Ss = [],
-        ps = [],
-        Hs = [],
-        Ks = [],
-        ns = [],
-        Is = [],
-        ks = [],
-        xs = [],
-        Ls = [],
-        Ts = [],
-        ls = [],
+      let Cs, ts, Es, Os, zs, hs, ps, xs, Ds, qs, fs, Hs, Ts = [],
+        Ms = [],
+        ws = [],
+        Xs = [],
         As = [],
-        fs = [],
+        ns = [],
+        vs = [],
+        ls = [],
+        Vs = [],
+        Gs = [],
+        as = [],
+        Fs = [],
+        Bs = [],
+        bs = [],
+        cs = [],
+        Ks = [],
         Rs = [],
+        Ls = [],
+        gs = [],
+        Us = [],
         ys = [],
-        Cs = [];
+        Ws = [],
+        is = [],
+        rs = [];
       return ss = class {
         constructor() {
-          this._dirty = !0, this._tempColor = new bs.f(0, 0, 0, 0), this._globalCurve = new bs.f(0, 0, 0, 0), this._highlightsCurve = new bs.f(0, 0, 0, 0), this._midtonesCurve = new bs.f(0, 0, 0, 0), this._shadowsCurve = new bs.f(0, 0, 0, 0), this._positiveCurve = new bs.f(0, 0, 0, 0), this._negativeCurve = new bs.f(0, 0, 0, 0), this._globalHue = (0, Ps.m)(this, is, 30), this._globalDensity = ((0, Ps.m)(this, Ds), (0, Ps.m)(this, ts, 0)), this._globalSaturation = ((0, Ps.m)(this, Gs), (0, Ps.m)(this, Zs, 0)), this._globalExposure = ((0, Ps.m)(this, Ws), (0, Ps.m)(this, Es, 0)), this._highlightsHue = ((0, Ps.m)(this, cs), (0, Ps.m)(this, Ss, 30)), this._highlightsDensity = ((0, Ps.m)(this, ps), (0, Ps.m)(this, Hs, 0)), this._highlightsSaturation = ((0, Ps.m)(this, Ks), (0, Ps.m)(this, ns, 0)), this._highlightsExposure = ((0, Ps.m)(this, Is), (0, Ps.m)(this, ks, 0)), this._midtonesHue = ((0, Ps.m)(this, xs), (0, Ps.m)(this, Ls, 30)), this._midtonesDensity = ((0, Ps.m)(this, Ts), (0, Ps.m)(this, ls, 0)), this._midtonesSaturation = ((0, Ps.m)(this, As), (0, Ps.m)(this, fs, 0)), this._midtonesExposure = ((0, Ps.m)(this, Rs), (0, Ps.m)(this, ys, 0)), this._shadowsHue = ((0, Ps.m)(this, Cs), 30), this._shadowsDensity = 0, this._shadowsSaturation = 0, this._shadowsExposure = 0
+          this._dirty = !0, this._tempColor = new Ps.f(0, 0, 0, 0), this._globalCurve = new Ps.f(0, 0, 0, 0), this._highlightsCurve = new Ps.f(0, 0, 0, 0), this._midtonesCurve = new Ps.f(0, 0, 0, 0), this._shadowsCurve = new Ps.f(0, 0, 0, 0), this._positiveCurve = new Ps.f(0, 0, 0, 0), this._negativeCurve = new Ps.f(0, 0, 0, 0), this._globalHue = (0, ks.k)(this, Ts, 30), this._globalDensity = ((0, ks.k)(this, Ms), (0, ks.k)(this, ws, 0)), this._globalSaturation = ((0, ks.k)(this, Xs), (0, ks.k)(this, As, 0)), this._globalExposure = ((0, ks.k)(this, ns), (0, ks.k)(this, vs, 0)), this._highlightsHue = ((0, ks.k)(this, ls), (0, ks.k)(this, Vs, 30)), this._highlightsDensity = ((0, ks.k)(this, Gs), (0, ks.k)(this, as, 0)), this._highlightsSaturation = ((0, ks.k)(this, Fs), (0, ks.k)(this, Bs, 0)), this._highlightsExposure = ((0, ks.k)(this, bs), (0, ks.k)(this, cs, 0)), this._midtonesHue = ((0, ks.k)(this, Ks), (0, ks.k)(this, Rs, 30)), this._midtonesDensity = ((0, ks.k)(this, Ls), (0, ks.k)(this, gs, 0)), this._midtonesSaturation = ((0, ks.k)(this, Us), (0, ks.k)(this, ys, 0)), this._midtonesExposure = ((0, ks.k)(this, Ws), (0, ks.k)(this, is, 0)), this._shadowsHue = ((0, ks.k)(this, rs), 30), this._shadowsDensity = 0, this._shadowsSaturation = 0, this._shadowsExposure = 0
         }
         get globalHue() {
           return this._globalHue
@@ -4360,66 +4360,66 @@ export const modules = {
         getClassName() {
           return "ColorCurves"
         }
-        _getColorGradingDataToRef(Ms, qs, Ps, as, Ys) {
-          null != Ms && (Ms = ss._Clamp(Ms, 0, 360), qs = ss._Clamp(qs, -100, 100), Ps = ss._Clamp(Ps, -100, 100), as = ss._Clamp(as, -100, 100), qs = ss._ApplyColorGradingSliderNonlinear(qs), qs *= .5, as = ss._ApplyColorGradingSliderNonlinear(as), qs < 0 && (qs *= -1, Ms = (Ms + 180) % 360), ss._FromHSBToRef(Ms, qs, 50 + .25 * as, Ys), Ys.scaleToRef(2, Ys), Ys.a = 1 + .01 * Ps)
+        _getColorGradingDataToRef(Cs, ts, ks, os, Es) {
+          null != Cs && (Cs = ss._Clamp(Cs, 0, 360), ts = ss._Clamp(ts, -100, 100), ks = ss._Clamp(ks, -100, 100), os = ss._Clamp(os, -100, 100), ts = ss._ApplyColorGradingSliderNonlinear(ts), ts *= .5, os = ss._ApplyColorGradingSliderNonlinear(os), ts < 0 && (ts *= -1, Cs = (Cs + 180) % 360), ss._FromHSBToRef(Cs, ts, 50 + .25 * os, Es), Es.scaleToRef(2, Es), Es.a = 1 + .01 * ks)
         }
         static _ApplyColorGradingSliderNonlinear(ss) {
           ss /= 100;
-          let Ms = Math.abs(ss);
-          return Ms = Math.pow(Ms, 2), ss < 0 && (Ms *= -1), Ms *= 100, Ms
+          let Cs = Math.abs(ss);
+          return Cs = Math.pow(Cs, 2), ss < 0 && (Cs *= -1), Cs *= 100, Cs
         }
-        static _FromHSBToRef(Ms, qs, Ps, as) {
-          let Ys = ss._Clamp(Ms, 0, 360);
-          const bs = ss._Clamp(qs / 100, 0, 1),
-            gs = ss._Clamp(Ps / 100, 0, 1);
-          if (0 === bs) as.r = gs, as.g = gs, as.b = gs;
+        static _FromHSBToRef(Cs, ts, ks, os) {
+          let Es = ss._Clamp(Cs, 0, 360);
+          const Ps = ss._Clamp(ts / 100, 0, 1),
+            Os = ss._Clamp(ks / 100, 0, 1);
+          if (0 === Ps) os.r = Os, os.g = Os, os.b = Os;
           else {
-            Ys /= 60;
-            const ss = Math.floor(Ys),
-              Ms = Ys - ss,
-              qs = gs * (1 - bs),
-              Ps = gs * (1 - bs * Ms),
-              vs = gs * (1 - bs * (1 - Ms));
+            Es /= 60;
+            const ss = Math.floor(Es),
+              Cs = Es - ss,
+              ts = Os * (1 - Ps),
+              ks = Os * (1 - Ps * Cs),
+              zs = Os * (1 - Ps * (1 - Cs));
             switch (ss) {
               case 0:
-                as.r = gs, as.g = vs, as.b = qs;
+                os.r = Os, os.g = zs, os.b = ts;
                 break;
               case 1:
-                as.r = Ps, as.g = gs, as.b = qs;
+                os.r = ks, os.g = Os, os.b = ts;
                 break;
               case 2:
-                as.r = qs, as.g = gs, as.b = vs;
+                os.r = ts, os.g = Os, os.b = zs;
                 break;
               case 3:
-                as.r = qs, as.g = Ps, as.b = gs;
+                os.r = ts, os.g = ks, os.b = Os;
                 break;
               case 4:
-                as.r = vs, as.g = qs, as.b = gs;
+                os.r = zs, os.g = ts, os.b = Os;
                 break;
               default:
-                as.r = gs, as.g = qs, as.b = Ps
+                os.r = Os, os.g = ts, os.b = ks
             }
           }
-          as.a = 1
+          os.a = 1
         }
-        static _Clamp(ss, Ms, qs) {
-          return Math.min(Math.max(ss, Ms), qs)
+        static _Clamp(ss, Cs, ts) {
+          return Math.min(Math.max(ss, Cs), ts)
         }
         clone() {
-          return Us.e.Clone((() => new ss), this)
+          return Ss.c.Clone((() => new ss), this)
         }
         serialize() {
-          return Us.e.Serialize(this)
+          return Ss.c.Serialize(this)
         }
         _bind(ss) {
-          let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "vCameraColorCurvePositive",
-            qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "vCameraColorCurveNeutral",
-            Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "vCameraColorCurveNegative";
-          this._dirty && (this._dirty = !1, this._getColorGradingDataToRef(this._globalHue, this._globalDensity, this._globalSaturation, this._globalExposure, this._globalCurve), this._getColorGradingDataToRef(this._highlightsHue, this._highlightsDensity, this._highlightsSaturation, this._highlightsExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._highlightsCurve), this._getColorGradingDataToRef(this._midtonesHue, this._midtonesDensity, this._midtonesSaturation, this._midtonesExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._midtonesCurve), this._getColorGradingDataToRef(this._shadowsHue, this._shadowsDensity, this._shadowsSaturation, this._shadowsExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._shadowsCurve), this._highlightsCurve.subtractToRef(this._midtonesCurve, this._positiveCurve), this._midtonesCurve.subtractToRef(this._shadowsCurve, this._negativeCurve)), ss && (ss.setFloat4(Ms, this._positiveCurve.r, this._positiveCurve.g, this._positiveCurve.b, this._positiveCurve.a), ss.setFloat4(qs, this._midtonesCurve.r, this._midtonesCurve.g, this._midtonesCurve.b, this._midtonesCurve.a), ss.setFloat4(Ps, this._negativeCurve.r, this._negativeCurve.g, this._negativeCurve.b, this._negativeCurve.a))
+          let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "vCameraColorCurvePositive",
+            ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "vCameraColorCurveNeutral",
+            ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "vCameraColorCurveNegative";
+          this._dirty && (this._dirty = !1, this._getColorGradingDataToRef(this._globalHue, this._globalDensity, this._globalSaturation, this._globalExposure, this._globalCurve), this._getColorGradingDataToRef(this._highlightsHue, this._highlightsDensity, this._highlightsSaturation, this._highlightsExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._highlightsCurve), this._getColorGradingDataToRef(this._midtonesHue, this._midtonesDensity, this._midtonesSaturation, this._midtonesExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._midtonesCurve), this._getColorGradingDataToRef(this._shadowsHue, this._shadowsDensity, this._shadowsSaturation, this._shadowsExposure, this._tempColor), this._tempColor.multiplyToRef(this._globalCurve, this._shadowsCurve), this._highlightsCurve.subtractToRef(this._midtonesCurve, this._positiveCurve), this._midtonesCurve.subtractToRef(this._shadowsCurve, this._negativeCurve)), ss && (ss.setFloat4(Cs, this._positiveCurve.r, this._positiveCurve.g, this._positiveCurve.b, this._positiveCurve.a), ss.setFloat4(ts, this._midtonesCurve.r, this._midtonesCurve.g, this._midtonesCurve.b, this._midtonesCurve.a), ss.setFloat4(ks, this._negativeCurve.r, this._negativeCurve.g, this._negativeCurve.b, this._negativeCurve.a))
         }
       }, (() => {
-        const bs = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Ms = [(0, as.M)()], qs = [(0, as.M)()], Ys = [(0, as.M)()], gs = [(0, as.M)()], vs = [(0, as.M)()], Fs = [(0, as.M)()], zs = [(0, as.M)()], Xs = [(0, as.M)()], ds = [(0, as.M)()], os = [(0, as.M)()], Bs = [(0, as.M)()], Os = [(0, as.M)()], (0, Ps.i)(null, null, Ms, {
+        const Ps = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Cs = [(0, os.C)()], ts = [(0, os.C)()], Es = [(0, os.C)()], Os = [(0, os.C)()], zs = [(0, os.C)()], hs = [(0, os.C)()], ps = [(0, os.C)()], xs = [(0, os.C)()], Ds = [(0, os.C)()], qs = [(0, os.C)()], fs = [(0, os.C)()], Hs = [(0, os.C)()], (0, ks.h)(null, null, Cs, {
           kind: "field",
           name: "_globalHue",
           static: !1,
@@ -4427,12 +4427,12 @@ export const modules = {
           access: {
             has: ss => "_globalHue" in ss,
             get: ss => ss._globalHue,
-            set: (ss, Ms) => {
-              ss._globalHue = Ms
+            set: (ss, Cs) => {
+              ss._globalHue = Cs
             }
           },
-          metadata: bs
-        }, is, Ds), (0, Ps.i)(null, null, qs, {
+          metadata: Ps
+        }, Ts, Ms), (0, ks.h)(null, null, ts, {
           kind: "field",
           name: "_globalDensity",
           static: !1,
@@ -4440,12 +4440,12 @@ export const modules = {
           access: {
             has: ss => "_globalDensity" in ss,
             get: ss => ss._globalDensity,
-            set: (ss, Ms) => {
-              ss._globalDensity = Ms
+            set: (ss, Cs) => {
+              ss._globalDensity = Cs
             }
           },
-          metadata: bs
-        }, ts, Gs), (0, Ps.i)(null, null, Ys, {
+          metadata: Ps
+        }, ws, Xs), (0, ks.h)(null, null, Es, {
           kind: "field",
           name: "_globalSaturation",
           static: !1,
@@ -4453,12 +4453,12 @@ export const modules = {
           access: {
             has: ss => "_globalSaturation" in ss,
             get: ss => ss._globalSaturation,
-            set: (ss, Ms) => {
-              ss._globalSaturation = Ms
+            set: (ss, Cs) => {
+              ss._globalSaturation = Cs
             }
           },
-          metadata: bs
-        }, Zs, Ws), (0, Ps.i)(null, null, gs, {
+          metadata: Ps
+        }, As, ns), (0, ks.h)(null, null, Os, {
           kind: "field",
           name: "_globalExposure",
           static: !1,
@@ -4466,12 +4466,12 @@ export const modules = {
           access: {
             has: ss => "_globalExposure" in ss,
             get: ss => ss._globalExposure,
-            set: (ss, Ms) => {
-              ss._globalExposure = Ms
+            set: (ss, Cs) => {
+              ss._globalExposure = Cs
             }
           },
-          metadata: bs
-        }, Es, cs), (0, Ps.i)(null, null, vs, {
+          metadata: Ps
+        }, vs, ls), (0, ks.h)(null, null, zs, {
           kind: "field",
           name: "_highlightsHue",
           static: !1,
@@ -4479,12 +4479,12 @@ export const modules = {
           access: {
             has: ss => "_highlightsHue" in ss,
             get: ss => ss._highlightsHue,
-            set: (ss, Ms) => {
-              ss._highlightsHue = Ms
+            set: (ss, Cs) => {
+              ss._highlightsHue = Cs
             }
           },
-          metadata: bs
-        }, Ss, ps), (0, Ps.i)(null, null, Fs, {
+          metadata: Ps
+        }, Vs, Gs), (0, ks.h)(null, null, hs, {
           kind: "field",
           name: "_highlightsDensity",
           static: !1,
@@ -4492,12 +4492,12 @@ export const modules = {
           access: {
             has: ss => "_highlightsDensity" in ss,
             get: ss => ss._highlightsDensity,
-            set: (ss, Ms) => {
-              ss._highlightsDensity = Ms
+            set: (ss, Cs) => {
+              ss._highlightsDensity = Cs
             }
           },
-          metadata: bs
-        }, Hs, Ks), (0, Ps.i)(null, null, zs, {
+          metadata: Ps
+        }, as, Fs), (0, ks.h)(null, null, ps, {
           kind: "field",
           name: "_highlightsSaturation",
           static: !1,
@@ -4505,12 +4505,12 @@ export const modules = {
           access: {
             has: ss => "_highlightsSaturation" in ss,
             get: ss => ss._highlightsSaturation,
-            set: (ss, Ms) => {
-              ss._highlightsSaturation = Ms
+            set: (ss, Cs) => {
+              ss._highlightsSaturation = Cs
             }
           },
-          metadata: bs
-        }, ns, Is), (0, Ps.i)(null, null, Xs, {
+          metadata: Ps
+        }, Bs, bs), (0, ks.h)(null, null, xs, {
           kind: "field",
           name: "_highlightsExposure",
           static: !1,
@@ -4518,12 +4518,12 @@ export const modules = {
           access: {
             has: ss => "_highlightsExposure" in ss,
             get: ss => ss._highlightsExposure,
-            set: (ss, Ms) => {
-              ss._highlightsExposure = Ms
+            set: (ss, Cs) => {
+              ss._highlightsExposure = Cs
             }
           },
-          metadata: bs
-        }, ks, xs), (0, Ps.i)(null, null, ds, {
+          metadata: Ps
+        }, cs, Ks), (0, ks.h)(null, null, Ds, {
           kind: "field",
           name: "_midtonesHue",
           static: !1,
@@ -4531,12 +4531,12 @@ export const modules = {
           access: {
             has: ss => "_midtonesHue" in ss,
             get: ss => ss._midtonesHue,
-            set: (ss, Ms) => {
-              ss._midtonesHue = Ms
+            set: (ss, Cs) => {
+              ss._midtonesHue = Cs
             }
           },
-          metadata: bs
-        }, Ls, Ts), (0, Ps.i)(null, null, os, {
+          metadata: Ps
+        }, Rs, Ls), (0, ks.h)(null, null, qs, {
           kind: "field",
           name: "_midtonesDensity",
           static: !1,
@@ -4544,12 +4544,12 @@ export const modules = {
           access: {
             has: ss => "_midtonesDensity" in ss,
             get: ss => ss._midtonesDensity,
-            set: (ss, Ms) => {
-              ss._midtonesDensity = Ms
+            set: (ss, Cs) => {
+              ss._midtonesDensity = Cs
             }
           },
-          metadata: bs
-        }, ls, As), (0, Ps.i)(null, null, Bs, {
+          metadata: Ps
+        }, gs, Us), (0, ks.h)(null, null, fs, {
           kind: "field",
           name: "_midtonesSaturation",
           static: !1,
@@ -4557,12 +4557,12 @@ export const modules = {
           access: {
             has: ss => "_midtonesSaturation" in ss,
             get: ss => ss._midtonesSaturation,
-            set: (ss, Ms) => {
-              ss._midtonesSaturation = Ms
+            set: (ss, Cs) => {
+              ss._midtonesSaturation = Cs
             }
           },
-          metadata: bs
-        }, fs, Rs), (0, Ps.i)(null, null, Os, {
+          metadata: Ps
+        }, ys, Ws), (0, ks.h)(null, null, Hs, {
           kind: "field",
           name: "_midtonesExposure",
           static: !1,
@@ -4570,90 +4570,90 @@ export const modules = {
           access: {
             has: ss => "_midtonesExposure" in ss,
             get: ss => ss._midtonesExposure,
-            set: (ss, Ms) => {
-              ss._midtonesExposure = Ms
+            set: (ss, Cs) => {
+              ss._midtonesExposure = Cs
             }
           },
-          metadata: bs
-        }, ys, Cs), bs && Object.defineProperty(ss, Symbol.metadata, {
+          metadata: Ps
+        }, is, rs), Ps && Object.defineProperty(ss, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: bs
+          value: Ps
         })
-      })(), ss.PrepareUniforms = Qs.b, ss
+      })(), ss.PrepareUniforms = us.c, ss
     })();
 
-    function Es(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "vCameraColorCurvePositive",
-        Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "vCameraColorCurveNeutral",
-        as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "vCameraColorCurveNegative";
-      ss._bind(Ms, qs, Ps, as)
+    function vs(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "vCameraColorCurvePositive",
+        ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "vCameraColorCurveNeutral",
+        os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "vCameraColorCurveNegative";
+      ss._bind(Cs, ts, ks, os)
     }
-    var cs = qs(43453),
-      Ss = qs(43663),
-      ps = qs(40115);
-    let Hs = (() => {
+    var ls = ts(43524),
+      Vs = ts(43707),
+      Gs = ts(40220);
+    let as = (() => {
         var ss;
-        let Ms, qs, Fs, os, Bs, Os, Ds, Qs, ps, Hs, Ks, ns, Is, ks, xs, Ls, Ts, ls, As, fs, Rs, ys, Cs, es, hs, Ns, us, Vs, ws = [],
-          rs = [],
+        let Cs, ts, hs, qs, fs, Hs, Ms, us, Gs, as, Fs, Bs, bs, cs, Ks, Rs, Ls, gs, Us, ys, Ws, is, rs, Zs, Qs, Is, Ys, ds, es = [],
+          Ns = [],
           ms = [],
-          sM = [],
-          MM = [],
-          qM = [],
-          PM = [],
-          aM = [],
-          YM = [],
-          bM = [],
-          gM = [],
-          vM = [],
-          FM = [],
-          zM = [],
-          XM = [],
-          dM = [],
-          oM = [],
-          BM = [],
-          OM = [],
-          JM = [],
-          iM = [],
-          DM = [],
-          tM = [],
-          GM = [],
-          ZM = [],
-          UM = [],
-          QM = [],
-          WM = [],
-          EM = [],
-          cM = [],
-          SM = [],
-          pM = [],
-          HM = [],
-          KM = [],
-          nM = [],
-          IM = [],
-          kM = [],
-          xM = [],
-          LM = [],
-          TM = [],
-          lM = [],
-          AM = [],
-          fM = [],
-          RM = [],
-          yM = [],
-          CM = [],
-          eM = [],
-          hM = [],
-          NM = [],
-          uM = [],
-          VM = [],
-          wM = [],
-          rM = [],
-          jM = [],
-          mM = [],
-          sq = [];
+          sC = [],
+          CC = [],
+          tC = [],
+          kC = [],
+          oC = [],
+          EC = [],
+          PC = [],
+          OC = [],
+          zC = [],
+          hC = [],
+          pC = [],
+          xC = [],
+          DC = [],
+          qC = [],
+          fC = [],
+          HC = [],
+          TC = [],
+          MC = [],
+          wC = [],
+          XC = [],
+          AC = [],
+          SC = [],
+          uC = [],
+          nC = [],
+          vC = [],
+          lC = [],
+          VC = [],
+          GC = [],
+          aC = [],
+          FC = [],
+          BC = [],
+          bC = [],
+          cC = [],
+          KC = [],
+          RC = [],
+          LC = [],
+          gC = [],
+          UC = [],
+          yC = [],
+          WC = [],
+          iC = [],
+          rC = [],
+          ZC = [],
+          QC = [],
+          JC = [],
+          IC = [],
+          YC = [],
+          dC = [],
+          eC = [],
+          NC = [],
+          mC = [],
+          jC = [],
+          st = [];
         return ss = class {
           constructor() {
-            this.colorCurves = (0, Ps.m)(this, ws, new Ws), this._colorCurvesEnabled = ((0, Ps.m)(this, rs), (0, Ps.m)(this, ms, !1)), this._colorGradingTexture = ((0, Ps.m)(this, sM), (0, Ps.m)(this, MM, void 0)), this._colorGradingEnabled = ((0, Ps.m)(this, qM), (0, Ps.m)(this, PM, !1)), this._colorGradingWithGreenDepth = ((0, Ps.m)(this, aM), (0, Ps.m)(this, YM, !0)), this._colorGradingBGR = ((0, Ps.m)(this, bM), (0, Ps.m)(this, gM, !0)), this._exposure = ((0, Ps.m)(this, vM), (0, Ps.m)(this, FM, 1)), this._toneMappingEnabled = ((0, Ps.m)(this, zM), (0, Ps.m)(this, XM, !1)), this._toneMappingType = ((0, Ps.m)(this, dM), (0, Ps.m)(this, oM, ss.TONEMAPPING_STANDARD)), this._contrast = ((0, Ps.m)(this, BM), (0, Ps.m)(this, OM, 1)), this._whiteBalanceEnabled = ((0, Ps.m)(this, JM), (0, Ps.m)(this, iM, !1)), this._temperature = ((0, Ps.m)(this, DM), (0, Ps.m)(this, tM, 6500)), this._tint = ((0, Ps.m)(this, GM), (0, Ps.m)(this, ZM, 0)), this._whiteBalanceMatrix = ((0, Ps.m)(this, UM), null), this._whiteBalanceMatrixTemperature = null, this._whiteBalanceMatrixTint = null, this.vignetteStretch = (0, Ps.m)(this, QM, 0), this.vignetteCenterX = ((0, Ps.m)(this, WM), (0, Ps.m)(this, EM, 0)), this.vignetteCenterY = ((0, Ps.m)(this, cM), (0, Ps.m)(this, SM, 0)), this.vignetteWeight = ((0, Ps.m)(this, pM), (0, Ps.m)(this, HM, 1.5)), this.vignetteColor = ((0, Ps.m)(this, KM), (0, Ps.m)(this, nM, new bs.f(0, 0, 0, 0))), this.vignetteCameraFov = ((0, Ps.m)(this, IM), (0, Ps.m)(this, kM, .5)), this._vignetteBlendMode = ((0, Ps.m)(this, xM), (0, Ps.m)(this, LM, ss.VIGNETTEMODE_MULTIPLY)), this._vignetteEnabled = ((0, Ps.m)(this, TM), (0, Ps.m)(this, lM, !1)), this._ditheringEnabled = ((0, Ps.m)(this, AM), (0, Ps.m)(this, fM, !1)), this._ditheringIntensity = ((0, Ps.m)(this, RM), (0, Ps.m)(this, yM, 1 / 255)), this._skipFinalColorClamp = ((0, Ps.m)(this, CM), (0, Ps.m)(this, eM, !1)), this._applyByPostProcess = ((0, Ps.m)(this, hM), (0, Ps.m)(this, NM, !1)), this._isEnabled = ((0, Ps.m)(this, uM), (0, Ps.m)(this, VM, !0)), this.outputTextureWidth = ((0, Ps.m)(this, wM), (0, Ps.m)(this, rM, 0)), this.outputTextureHeight = ((0, Ps.m)(this, jM), (0, Ps.m)(this, mM, 0)), this.onUpdateParameters = ((0, Ps.m)(this, sq), new Ys.d)
+            this.colorCurves = (0, ks.k)(this, es, new ns), this._colorCurvesEnabled = ((0, ks.k)(this, Ns), (0, ks.k)(this, ms, !1)), this._colorGradingTexture = ((0, ks.k)(this, sC), (0, ks.k)(this, CC, void 0)), this._colorGradingEnabled = ((0, ks.k)(this, tC), (0, ks.k)(this, kC, !1)), this._colorGradingWithGreenDepth = ((0, ks.k)(this, oC), (0, ks.k)(this, EC, !0)), this._colorGradingBGR = ((0, ks.k)(this, PC), (0, ks.k)(this, OC, !0)), this._exposure = ((0, ks.k)(this, zC), (0, ks.k)(this, hC, 1)), this._toneMappingEnabled = ((0, ks.k)(this, pC), (0, ks.k)(this, xC, !1)), this._toneMappingType = ((0, ks.k)(this, DC), (0, ks.k)(this, qC, ss.TONEMAPPING_STANDARD)), this._contrast = ((0, ks.k)(this, fC), (0, ks.k)(this, HC, 1)), this._whiteBalanceEnabled = ((0, ks.k)(this, TC), (0, ks.k)(this, MC, !1)), this._temperature = ((0, ks.k)(this, wC), (0, ks.k)(this, XC, 6500)), this._tint = ((0, ks.k)(this, AC), (0, ks.k)(this, SC, 0)), this._whiteBalanceMatrix = ((0, ks.k)(this, uC), null), this._whiteBalanceMatrixTemperature = null, this._whiteBalanceMatrixTint = null, this.vignetteStretch = (0, ks.k)(this, nC, 0), this.vignetteCenterX = ((0, ks.k)(this, vC), (0, ks.k)(this, lC, 0)), this.vignetteCenterY = ((0, ks.k)(this, VC), (0, ks.k)(this, GC, 0)), this.vignetteWeight = ((0, ks.k)(this, aC), (0, ks.k)(this, FC, 1.5)), this.vignetteColor = ((0, ks.k)(this, BC), (0, ks.k)(this, bC, new Ps.f(0, 0, 0, 0))), this.vignetteCameraFov = ((0, ks.k)(this, cC), (0, ks.k)(this, KC, .5)), this._vignetteBlendMode = ((0, ks.k)(this, RC), (0, ks.k)(this, LC, ss.VIGNETTEMODE_MULTIPLY)), this._vignetteEnabled = ((0, ks.k)(this, gC), (0, ks.k)(this, UC, !1)), this._ditheringEnabled = ((0, ks.k)(this, yC), (0, ks.k)(this, WC, !1)), this._ditheringIntensity = ((0, ks.k)(this, iC), (0, ks.k)(this, rC, 1 / 255)), this._skipFinalColorClamp = ((0, ks.k)(this, ZC), (0, ks.k)(this, QC, !1)), this._applyByPostProcess = ((0, ks.k)(this, JC), (0, ks.k)(this, IC, !1)), this._isEnabled = ((0, ks.k)(this, YC), (0, ks.k)(this, dC, !0)), this.outputTextureWidth = ((0, ks.k)(this, eC), (0, ks.k)(this, NC, 0)), this.outputTextureHeight = ((0, ks.k)(this, mC), (0, ks.k)(this, jC, 0)), this.onUpdateParameters = ((0, ks.k)(this, st), new Es.e)
           }
           get colorCurvesEnabled() {
             return this._colorCurvesEnabled
@@ -4719,19 +4719,19 @@ export const modules = {
             return this._temperature
           }
           set temperature(ss) {
-            ss = Number.isNaN(ss) ? zs : Math.max(ss, zs), this._temperature !== ss && (this._temperature = ss, this._updateParameters())
+            ss = Number.isNaN(ss) ? ps : Math.max(ss, ps), this._temperature !== ss && (this._temperature = ss, this._updateParameters())
           }
           get tint() {
             return this._tint
           }
           set tint(ss) {
-            ss = (0, gs.Clamp)(ss, -150, Xs), this._tint !== ss && (this._tint = ss, this._updateParameters())
+            ss = (0, Os.Clamp)(ss, -150, xs), this._tint !== ss && (this._tint = ss, this._updateParameters())
           }
           _getWhiteBalanceMatrix() {
-            return null !== this._whiteBalanceMatrix && this._whiteBalanceMatrixTemperature === this._temperature && this._whiteBalanceMatrixTint === this._tint || (this._whiteBalanceMatrixTemperature = this._temperature, this._whiteBalanceMatrixTint = this._tint, this._whiteBalanceMatrix = function(ss, Ms) {
-              const qs = is(ds(ss, Ms), Zs),
-                Ps = ts.multiply(qs).multiply(Gs);
-              return vs.c.GetAsMatrix3x3(Ps)
+            return null !== this._whiteBalanceMatrix && this._whiteBalanceMatrixTemperature === this._temperature && this._whiteBalanceMatrixTint === this._tint || (this._whiteBalanceMatrixTemperature = this._temperature, this._whiteBalanceMatrixTint = this._tint, this._whiteBalanceMatrix = function(ss, Cs) {
+              const ts = Ts(Ds(ss, Cs), As),
+                ks = ws.multiply(ts).multiply(Xs);
+              return zs.b.GetAsMatrix3x3(ks)
             }(this._temperature, this._tint)), this._whiteBalanceMatrix
           }
           get vignetteCentreY() {
@@ -4794,48 +4794,48 @@ export const modules = {
           getClassName() {
             return "ImageProcessingConfiguration"
           }
-          prepareDefines(Ms) {
-            if ((arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) !== this.applyByPostProcess || !this._isEnabled) return Ms.WHITEBALANCE = !1, Ms.VIGNETTE = !1, Ms.TONEMAPPING = 0, Ms.CONTRAST = !1, Ms.EXPOSURE = !1, Ms.COLORCURVES = !1, Ms.COLORGRADING = !1, Ms.COLORGRADING3D = !1, Ms.DITHER = !1, Ms.IMAGEPROCESSING = !1, Ms.SKIPFINALCOLORCLAMP = this.skipFinalColorClamp, void(Ms.IMAGEPROCESSINGPOSTPROCESS = this.applyByPostProcess && this._isEnabled);
-            if (Ms.WHITEBALANCE = this._whiteBalanceEnabled, Ms.VIGNETTE = this.vignetteEnabled, Ms.VIGNETTEBLENDMODEMULTIPLY = this.vignetteBlendMode === ss._VIGNETTEMODE_MULTIPLY, Ms.VIGNETTEBLENDMODEOPAQUE = !Ms.VIGNETTEBLENDMODEMULTIPLY, this._toneMappingEnabled) switch (this._toneMappingType) {
+          prepareDefines(Cs) {
+            if ((arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) !== this.applyByPostProcess || !this._isEnabled) return Cs.WHITEBALANCE = !1, Cs.VIGNETTE = !1, Cs.TONEMAPPING = 0, Cs.CONTRAST = !1, Cs.EXPOSURE = !1, Cs.COLORCURVES = !1, Cs.COLORGRADING = !1, Cs.COLORGRADING3D = !1, Cs.DITHER = !1, Cs.IMAGEPROCESSING = !1, Cs.SKIPFINALCOLORCLAMP = this.skipFinalColorClamp, void(Cs.IMAGEPROCESSINGPOSTPROCESS = this.applyByPostProcess && this._isEnabled);
+            if (Cs.WHITEBALANCE = this._whiteBalanceEnabled, Cs.VIGNETTE = this.vignetteEnabled, Cs.VIGNETTEBLENDMODEMULTIPLY = this.vignetteBlendMode === ss._VIGNETTEMODE_MULTIPLY, Cs.VIGNETTEBLENDMODEOPAQUE = !Cs.VIGNETTEBLENDMODEMULTIPLY, this._toneMappingEnabled) switch (this._toneMappingType) {
               case ss.TONEMAPPING_KHR_PBR_NEUTRAL:
-                Ms.TONEMAPPING = 3;
+                Cs.TONEMAPPING = 3;
                 break;
               case ss.TONEMAPPING_ACES:
-                Ms.TONEMAPPING = 2;
+                Cs.TONEMAPPING = 2;
                 break;
               default:
-                Ms.TONEMAPPING = 1
-            } else Ms.TONEMAPPING = 0;
-            Ms.CONTRAST = 1 !== this.contrast, Ms.EXPOSURE = 1 !== this.exposure, Ms.COLORCURVES = this.colorCurvesEnabled && !!this.colorCurves, Ms.COLORGRADING = this.colorGradingEnabled && !!this.colorGradingTexture, Ms.COLORGRADING ? Ms.COLORGRADING3D = this.colorGradingTexture.is3D : Ms.COLORGRADING3D = !1, Ms.SAMPLER3DGREENDEPTH = this.colorGradingWithGreenDepth, Ms.SAMPLER3DBGRMAP = this.colorGradingBGR, Ms.DITHER = this._ditheringEnabled, Ms.IMAGEPROCESSINGPOSTPROCESS = this.applyByPostProcess, Ms.SKIPFINALCOLORCLAMP = this.skipFinalColorClamp, Ms.IMAGEPROCESSING = Ms.WHITEBALANCE || Ms.VIGNETTE || !!Ms.TONEMAPPING || Ms.CONTRAST || Ms.EXPOSURE || Ms.COLORCURVES || Ms.COLORGRADING || Ms.DITHER
+                Cs.TONEMAPPING = 1
+            } else Cs.TONEMAPPING = 0;
+            Cs.CONTRAST = 1 !== this.contrast, Cs.EXPOSURE = 1 !== this.exposure, Cs.COLORCURVES = this.colorCurvesEnabled && !!this.colorCurves, Cs.COLORGRADING = this.colorGradingEnabled && !!this.colorGradingTexture, Cs.COLORGRADING ? Cs.COLORGRADING3D = this.colorGradingTexture.is3D : Cs.COLORGRADING3D = !1, Cs.SAMPLER3DGREENDEPTH = this.colorGradingWithGreenDepth, Cs.SAMPLER3DBGRMAP = this.colorGradingBGR, Cs.DITHER = this._ditheringEnabled, Cs.IMAGEPROCESSINGPOSTPROCESS = this.applyByPostProcess, Cs.SKIPFINALCOLORCLAMP = this.skipFinalColorClamp, Cs.IMAGEPROCESSING = Cs.WHITEBALANCE || Cs.VIGNETTE || !!Cs.TONEMAPPING || Cs.CONTRAST || Cs.EXPOSURE || Cs.COLORCURVES || Cs.COLORGRADING || Cs.DITHER
           }
           isReady() {
             return !this.colorGradingEnabled || !this.colorGradingTexture || this.colorGradingTexture.isReady()
           }
-          bind(ss, Ms) {
-            if (this._whiteBalanceEnabled && ss.setMatrix3x3("whiteBalanceMatrix", this._getWhiteBalanceMatrix()), this._colorCurvesEnabled && this.colorCurves && Es(this.colorCurves, ss), this._vignetteEnabled || this._ditheringEnabled) {
-              const qs = 1 / (this.outputTextureWidth || ss.hB().getRenderWidth()),
-                Ps = 1 / (this.outputTextureHeight || ss.hB().getRenderHeight());
-              if (ss.setFloat2("vInverseScreenSize", qs, Ps), this._ditheringEnabled && ss.setFloat("ditherIntensity", .5 * this._ditheringIntensity), this._vignetteEnabled) {
-                const as = null != Ms ? Ms : Ps / qs;
-                let Ys = Math.tan(.5 * this.vignetteCameraFov),
-                  bs = Ys * as;
-                const gs = Math.sqrt(bs * Ys);
-                bs = (0, cs.g)(bs, gs, this.vignetteStretch), Ys = (0, cs.g)(Ys, gs, this.vignetteStretch), ss.setFloat4("vignetteSettings1", bs, Ys, -bs * this.vignetteCenterX, -Ys * this.vignetteCenterY);
-                const vs = -2 * this.vignetteWeight;
-                ss.setFloat4("vignetteSettings2", this.vignetteColor.r, this.vignetteColor.g, this.vignetteColor.b, vs)
+          bind(ss, Cs) {
+            if (this._whiteBalanceEnabled && ss.setMatrix3x3("whiteBalanceMatrix", this._getWhiteBalanceMatrix()), this._colorCurvesEnabled && this.colorCurves && vs(this.colorCurves, ss), this._vignetteEnabled || this._ditheringEnabled) {
+              const ts = 1 / (this.outputTextureWidth || ss.zH().getRenderWidth()),
+                ks = 1 / (this.outputTextureHeight || ss.zH().getRenderHeight());
+              if (ss.setFloat2("vInverseScreenSize", ts, ks), this._ditheringEnabled && ss.setFloat("ditherIntensity", .5 * this._ditheringIntensity), this._vignetteEnabled) {
+                const os = null != Cs ? Cs : ks / ts;
+                let Es = Math.tan(.5 * this.vignetteCameraFov),
+                  Ps = Es * os;
+                const Os = Math.sqrt(Ps * Es);
+                Ps = (0, ls.i)(Ps, Os, this.vignetteStretch), Es = (0, ls.i)(Es, Os, this.vignetteStretch), ss.setFloat4("vignetteSettings1", Ps, Es, -Ps * this.vignetteCenterX, -Es * this.vignetteCenterY);
+                const zs = -2 * this.vignetteWeight;
+                ss.setFloat4("vignetteSettings2", this.vignetteColor.r, this.vignetteColor.g, this.vignetteColor.b, zs)
               }
             }
             if (ss.setFloat("exposureLinear", this.exposure), ss.setFloat("contrast", this.contrast), this.colorGradingTexture) {
               ss.setTexture("txColorTransform", this.colorGradingTexture);
-              const Ms = this.colorGradingTexture.getSize().height;
-              ss.setFloat4("colorTransformSettings", (Ms - 1) / Ms, .5 / Ms, Ms, this.colorGradingTexture.level)
+              const Cs = this.colorGradingTexture.getSize().height;
+              ss.setFloat4("colorTransformSettings", (Cs - 1) / Cs, .5 / Cs, Cs, this.colorGradingTexture.level)
             }
           }
           clone() {
-            return Us.e.Clone((() => new ss), this)
+            return Ss.c.Clone((() => new ss), this)
           }
           serialize() {
-            return Us.e.Serialize(this)
+            return Ss.c.Serialize(this)
           }
           static get VIGNETTEMODE_MULTIPLY() {
             return this._VIGNETTEMODE_MULTIPLY
@@ -4844,8 +4844,8 @@ export const modules = {
             return this._VIGNETTEMODE_OPAQUE
           }
         }, (() => {
-          const Ys = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          Ms = [(0, as.n)()], qs = [(0, as.M)()], Fs = [(0, as.G)("colorGradingTexture")], os = [(0, as.M)()], Bs = [(0, as.M)()], Os = [(0, as.M)()], Ds = [(0, as.M)()], Qs = [(0, as.M)()], ps = [(0, as.M)()], Hs = [(0, as.M)()], Ks = [(0, as.M)()], ns = [(0, as.M)()], Is = [(0, as.M)()], ks = [(0, as.M)()], xs = [(0, as.M)()], Ls = [(0, as.M)()], Ts = [(0, as.M)()], ls = [(0, as.s)()], As = [(0, as.M)()], fs = [(0, as.M)()], Rs = [(0, as.M)()], ys = [(0, as.M)()], Cs = [(0, as.M)()], es = [(0, as.M)()], hs = [(0, as.M)()], Ns = [(0, as.M)()], us = [(0, as.M)()], Vs = [(0, as.M)()], (0, Ps.i)(null, null, Ms, {
+          const Es = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          Cs = [(0, os.e)()], ts = [(0, os.C)()], hs = [(0, os.t)("colorGradingTexture")], qs = [(0, os.C)()], fs = [(0, os.C)()], Hs = [(0, os.C)()], Ms = [(0, os.C)()], us = [(0, os.C)()], Gs = [(0, os.C)()], as = [(0, os.C)()], Fs = [(0, os.C)()], Bs = [(0, os.C)()], bs = [(0, os.C)()], cs = [(0, os.C)()], Ks = [(0, os.C)()], Rs = [(0, os.C)()], Ls = [(0, os.C)()], gs = [(0, os.g)()], Us = [(0, os.C)()], ys = [(0, os.C)()], Ws = [(0, os.C)()], is = [(0, os.C)()], rs = [(0, os.C)()], Zs = [(0, os.C)()], Qs = [(0, os.C)()], Is = [(0, os.C)()], Ys = [(0, os.C)()], ds = [(0, os.C)()], (0, ks.h)(null, null, Cs, {
             kind: "field",
             name: "colorCurves",
             static: !1,
@@ -4853,12 +4853,12 @@ export const modules = {
             access: {
               has: ss => "colorCurves" in ss,
               get: ss => ss.colorCurves,
-              set: (ss, Ms) => {
-                ss.colorCurves = Ms
+              set: (ss, Cs) => {
+                ss.colorCurves = Cs
               }
             },
-            metadata: Ys
-          }, ws, rs), (0, Ps.i)(null, null, qs, {
+            metadata: Es
+          }, es, Ns), (0, ks.h)(null, null, ts, {
             kind: "field",
             name: "_colorCurvesEnabled",
             static: !1,
@@ -4866,12 +4866,12 @@ export const modules = {
             access: {
               has: ss => "_colorCurvesEnabled" in ss,
               get: ss => ss._colorCurvesEnabled,
-              set: (ss, Ms) => {
-                ss._colorCurvesEnabled = Ms
+              set: (ss, Cs) => {
+                ss._colorCurvesEnabled = Cs
               }
             },
-            metadata: Ys
-          }, ms, sM), (0, Ps.i)(null, null, Fs, {
+            metadata: Es
+          }, ms, sC), (0, ks.h)(null, null, hs, {
             kind: "field",
             name: "_colorGradingTexture",
             static: !1,
@@ -4879,12 +4879,12 @@ export const modules = {
             access: {
               has: ss => "_colorGradingTexture" in ss,
               get: ss => ss._colorGradingTexture,
-              set: (ss, Ms) => {
-                ss._colorGradingTexture = Ms
+              set: (ss, Cs) => {
+                ss._colorGradingTexture = Cs
               }
             },
-            metadata: Ys
-          }, MM, qM), (0, Ps.i)(null, null, os, {
+            metadata: Es
+          }, CC, tC), (0, ks.h)(null, null, qs, {
             kind: "field",
             name: "_colorGradingEnabled",
             static: !1,
@@ -4892,12 +4892,12 @@ export const modules = {
             access: {
               has: ss => "_colorGradingEnabled" in ss,
               get: ss => ss._colorGradingEnabled,
-              set: (ss, Ms) => {
-                ss._colorGradingEnabled = Ms
+              set: (ss, Cs) => {
+                ss._colorGradingEnabled = Cs
               }
             },
-            metadata: Ys
-          }, PM, aM), (0, Ps.i)(null, null, Bs, {
+            metadata: Es
+          }, kC, oC), (0, ks.h)(null, null, fs, {
             kind: "field",
             name: "_colorGradingWithGreenDepth",
             static: !1,
@@ -4905,12 +4905,12 @@ export const modules = {
             access: {
               has: ss => "_colorGradingWithGreenDepth" in ss,
               get: ss => ss._colorGradingWithGreenDepth,
-              set: (ss, Ms) => {
-                ss._colorGradingWithGreenDepth = Ms
+              set: (ss, Cs) => {
+                ss._colorGradingWithGreenDepth = Cs
               }
             },
-            metadata: Ys
-          }, YM, bM), (0, Ps.i)(null, null, Os, {
+            metadata: Es
+          }, EC, PC), (0, ks.h)(null, null, Hs, {
             kind: "field",
             name: "_colorGradingBGR",
             static: !1,
@@ -4918,12 +4918,12 @@ export const modules = {
             access: {
               has: ss => "_colorGradingBGR" in ss,
               get: ss => ss._colorGradingBGR,
-              set: (ss, Ms) => {
-                ss._colorGradingBGR = Ms
+              set: (ss, Cs) => {
+                ss._colorGradingBGR = Cs
               }
             },
-            metadata: Ys
-          }, gM, vM), (0, Ps.i)(null, null, Ds, {
+            metadata: Es
+          }, OC, zC), (0, ks.h)(null, null, Ms, {
             kind: "field",
             name: "_exposure",
             static: !1,
@@ -4931,12 +4931,12 @@ export const modules = {
             access: {
               has: ss => "_exposure" in ss,
               get: ss => ss._exposure,
-              set: (ss, Ms) => {
-                ss._exposure = Ms
+              set: (ss, Cs) => {
+                ss._exposure = Cs
               }
             },
-            metadata: Ys
-          }, FM, zM), (0, Ps.i)(null, null, Qs, {
+            metadata: Es
+          }, hC, pC), (0, ks.h)(null, null, us, {
             kind: "field",
             name: "_toneMappingEnabled",
             static: !1,
@@ -4944,12 +4944,12 @@ export const modules = {
             access: {
               has: ss => "_toneMappingEnabled" in ss,
               get: ss => ss._toneMappingEnabled,
-              set: (ss, Ms) => {
-                ss._toneMappingEnabled = Ms
+              set: (ss, Cs) => {
+                ss._toneMappingEnabled = Cs
               }
             },
-            metadata: Ys
-          }, XM, dM), (0, Ps.i)(null, null, ps, {
+            metadata: Es
+          }, xC, DC), (0, ks.h)(null, null, Gs, {
             kind: "field",
             name: "_toneMappingType",
             static: !1,
@@ -4957,12 +4957,12 @@ export const modules = {
             access: {
               has: ss => "_toneMappingType" in ss,
               get: ss => ss._toneMappingType,
-              set: (ss, Ms) => {
-                ss._toneMappingType = Ms
+              set: (ss, Cs) => {
+                ss._toneMappingType = Cs
               }
             },
-            metadata: Ys
-          }, oM, BM), (0, Ps.i)(null, null, Hs, {
+            metadata: Es
+          }, qC, fC), (0, ks.h)(null, null, as, {
             kind: "field",
             name: "_contrast",
             static: !1,
@@ -4970,12 +4970,12 @@ export const modules = {
             access: {
               has: ss => "_contrast" in ss,
               get: ss => ss._contrast,
-              set: (ss, Ms) => {
-                ss._contrast = Ms
+              set: (ss, Cs) => {
+                ss._contrast = Cs
               }
             },
-            metadata: Ys
-          }, OM, JM), (0, Ps.i)(null, null, Ks, {
+            metadata: Es
+          }, HC, TC), (0, ks.h)(null, null, Fs, {
             kind: "field",
             name: "_whiteBalanceEnabled",
             static: !1,
@@ -4983,12 +4983,12 @@ export const modules = {
             access: {
               has: ss => "_whiteBalanceEnabled" in ss,
               get: ss => ss._whiteBalanceEnabled,
-              set: (ss, Ms) => {
-                ss._whiteBalanceEnabled = Ms
+              set: (ss, Cs) => {
+                ss._whiteBalanceEnabled = Cs
               }
             },
-            metadata: Ys
-          }, iM, DM), (0, Ps.i)(null, null, ns, {
+            metadata: Es
+          }, MC, wC), (0, ks.h)(null, null, Bs, {
             kind: "field",
             name: "_temperature",
             static: !1,
@@ -4996,12 +4996,12 @@ export const modules = {
             access: {
               has: ss => "_temperature" in ss,
               get: ss => ss._temperature,
-              set: (ss, Ms) => {
-                ss._temperature = Ms
+              set: (ss, Cs) => {
+                ss._temperature = Cs
               }
             },
-            metadata: Ys
-          }, tM, GM), (0, Ps.i)(null, null, Is, {
+            metadata: Es
+          }, XC, AC), (0, ks.h)(null, null, bs, {
             kind: "field",
             name: "_tint",
             static: !1,
@@ -5009,12 +5009,12 @@ export const modules = {
             access: {
               has: ss => "_tint" in ss,
               get: ss => ss._tint,
-              set: (ss, Ms) => {
-                ss._tint = Ms
+              set: (ss, Cs) => {
+                ss._tint = Cs
               }
             },
-            metadata: Ys
-          }, ZM, UM), (0, Ps.i)(null, null, ks, {
+            metadata: Es
+          }, SC, uC), (0, ks.h)(null, null, cs, {
             kind: "field",
             name: "vignetteStretch",
             static: !1,
@@ -5022,12 +5022,12 @@ export const modules = {
             access: {
               has: ss => "vignetteStretch" in ss,
               get: ss => ss.vignetteStretch,
-              set: (ss, Ms) => {
-                ss.vignetteStretch = Ms
+              set: (ss, Cs) => {
+                ss.vignetteStretch = Cs
               }
             },
-            metadata: Ys
-          }, QM, WM), (0, Ps.i)(null, null, xs, {
+            metadata: Es
+          }, nC, vC), (0, ks.h)(null, null, Ks, {
             kind: "field",
             name: "vignetteCenterX",
             static: !1,
@@ -5035,12 +5035,12 @@ export const modules = {
             access: {
               has: ss => "vignetteCenterX" in ss,
               get: ss => ss.vignetteCenterX,
-              set: (ss, Ms) => {
-                ss.vignetteCenterX = Ms
+              set: (ss, Cs) => {
+                ss.vignetteCenterX = Cs
               }
             },
-            metadata: Ys
-          }, EM, cM), (0, Ps.i)(null, null, Ls, {
+            metadata: Es
+          }, lC, VC), (0, ks.h)(null, null, Rs, {
             kind: "field",
             name: "vignetteCenterY",
             static: !1,
@@ -5048,12 +5048,12 @@ export const modules = {
             access: {
               has: ss => "vignetteCenterY" in ss,
               get: ss => ss.vignetteCenterY,
-              set: (ss, Ms) => {
-                ss.vignetteCenterY = Ms
+              set: (ss, Cs) => {
+                ss.vignetteCenterY = Cs
               }
             },
-            metadata: Ys
-          }, SM, pM), (0, Ps.i)(null, null, Ts, {
+            metadata: Es
+          }, GC, aC), (0, ks.h)(null, null, Ls, {
             kind: "field",
             name: "vignetteWeight",
             static: !1,
@@ -5061,12 +5061,12 @@ export const modules = {
             access: {
               has: ss => "vignetteWeight" in ss,
               get: ss => ss.vignetteWeight,
-              set: (ss, Ms) => {
-                ss.vignetteWeight = Ms
+              set: (ss, Cs) => {
+                ss.vignetteWeight = Cs
               }
             },
-            metadata: Ys
-          }, HM, KM), (0, Ps.i)(null, null, ls, {
+            metadata: Es
+          }, FC, BC), (0, ks.h)(null, null, gs, {
             kind: "field",
             name: "vignetteColor",
             static: !1,
@@ -5074,12 +5074,12 @@ export const modules = {
             access: {
               has: ss => "vignetteColor" in ss,
               get: ss => ss.vignetteColor,
-              set: (ss, Ms) => {
-                ss.vignetteColor = Ms
+              set: (ss, Cs) => {
+                ss.vignetteColor = Cs
               }
             },
-            metadata: Ys
-          }, nM, IM), (0, Ps.i)(null, null, As, {
+            metadata: Es
+          }, bC, cC), (0, ks.h)(null, null, Us, {
             kind: "field",
             name: "vignetteCameraFov",
             static: !1,
@@ -5087,12 +5087,12 @@ export const modules = {
             access: {
               has: ss => "vignetteCameraFov" in ss,
               get: ss => ss.vignetteCameraFov,
-              set: (ss, Ms) => {
-                ss.vignetteCameraFov = Ms
+              set: (ss, Cs) => {
+                ss.vignetteCameraFov = Cs
               }
             },
-            metadata: Ys
-          }, kM, xM), (0, Ps.i)(null, null, fs, {
+            metadata: Es
+          }, KC, RC), (0, ks.h)(null, null, ys, {
             kind: "field",
             name: "_vignetteBlendMode",
             static: !1,
@@ -5100,12 +5100,12 @@ export const modules = {
             access: {
               has: ss => "_vignetteBlendMode" in ss,
               get: ss => ss._vignetteBlendMode,
-              set: (ss, Ms) => {
-                ss._vignetteBlendMode = Ms
+              set: (ss, Cs) => {
+                ss._vignetteBlendMode = Cs
               }
             },
-            metadata: Ys
-          }, LM, TM), (0, Ps.i)(null, null, Rs, {
+            metadata: Es
+          }, LC, gC), (0, ks.h)(null, null, Ws, {
             kind: "field",
             name: "_vignetteEnabled",
             static: !1,
@@ -5113,12 +5113,12 @@ export const modules = {
             access: {
               has: ss => "_vignetteEnabled" in ss,
               get: ss => ss._vignetteEnabled,
-              set: (ss, Ms) => {
-                ss._vignetteEnabled = Ms
+              set: (ss, Cs) => {
+                ss._vignetteEnabled = Cs
               }
             },
-            metadata: Ys
-          }, lM, AM), (0, Ps.i)(null, null, ys, {
+            metadata: Es
+          }, UC, yC), (0, ks.h)(null, null, is, {
             kind: "field",
             name: "_ditheringEnabled",
             static: !1,
@@ -5126,12 +5126,12 @@ export const modules = {
             access: {
               has: ss => "_ditheringEnabled" in ss,
               get: ss => ss._ditheringEnabled,
-              set: (ss, Ms) => {
-                ss._ditheringEnabled = Ms
+              set: (ss, Cs) => {
+                ss._ditheringEnabled = Cs
               }
             },
-            metadata: Ys
-          }, fM, RM), (0, Ps.i)(null, null, Cs, {
+            metadata: Es
+          }, WC, iC), (0, ks.h)(null, null, rs, {
             kind: "field",
             name: "_ditheringIntensity",
             static: !1,
@@ -5139,12 +5139,12 @@ export const modules = {
             access: {
               has: ss => "_ditheringIntensity" in ss,
               get: ss => ss._ditheringIntensity,
-              set: (ss, Ms) => {
-                ss._ditheringIntensity = Ms
+              set: (ss, Cs) => {
+                ss._ditheringIntensity = Cs
               }
             },
-            metadata: Ys
-          }, yM, CM), (0, Ps.i)(null, null, es, {
+            metadata: Es
+          }, rC, ZC), (0, ks.h)(null, null, Zs, {
             kind: "field",
             name: "_skipFinalColorClamp",
             static: !1,
@@ -5152,12 +5152,12 @@ export const modules = {
             access: {
               has: ss => "_skipFinalColorClamp" in ss,
               get: ss => ss._skipFinalColorClamp,
-              set: (ss, Ms) => {
-                ss._skipFinalColorClamp = Ms
+              set: (ss, Cs) => {
+                ss._skipFinalColorClamp = Cs
               }
             },
-            metadata: Ys
-          }, eM, hM), (0, Ps.i)(null, null, hs, {
+            metadata: Es
+          }, QC, JC), (0, ks.h)(null, null, Qs, {
             kind: "field",
             name: "_applyByPostProcess",
             static: !1,
@@ -5165,12 +5165,12 @@ export const modules = {
             access: {
               has: ss => "_applyByPostProcess" in ss,
               get: ss => ss._applyByPostProcess,
-              set: (ss, Ms) => {
-                ss._applyByPostProcess = Ms
+              set: (ss, Cs) => {
+                ss._applyByPostProcess = Cs
               }
             },
-            metadata: Ys
-          }, NM, uM), (0, Ps.i)(null, null, Ns, {
+            metadata: Es
+          }, IC, YC), (0, ks.h)(null, null, Is, {
             kind: "field",
             name: "_isEnabled",
             static: !1,
@@ -5178,12 +5178,12 @@ export const modules = {
             access: {
               has: ss => "_isEnabled" in ss,
               get: ss => ss._isEnabled,
-              set: (ss, Ms) => {
-                ss._isEnabled = Ms
+              set: (ss, Cs) => {
+                ss._isEnabled = Cs
               }
             },
-            metadata: Ys
-          }, VM, wM), (0, Ps.i)(null, null, us, {
+            metadata: Es
+          }, dC, eC), (0, ks.h)(null, null, Ys, {
             kind: "field",
             name: "outputTextureWidth",
             static: !1,
@@ -5191,12 +5191,12 @@ export const modules = {
             access: {
               has: ss => "outputTextureWidth" in ss,
               get: ss => ss.outputTextureWidth,
-              set: (ss, Ms) => {
-                ss.outputTextureWidth = Ms
+              set: (ss, Cs) => {
+                ss.outputTextureWidth = Cs
               }
             },
-            metadata: Ys
-          }, rM, jM), (0, Ps.i)(null, null, Vs, {
+            metadata: Es
+          }, NC, mC), (0, ks.h)(null, null, ds, {
             kind: "field",
             name: "outputTextureHeight",
             static: !1,
@@ -5204,43 +5204,43 @@ export const modules = {
             access: {
               has: ss => "outputTextureHeight" in ss,
               get: ss => ss.outputTextureHeight,
-              set: (ss, Ms) => {
-                ss.outputTextureHeight = Ms
+              set: (ss, Cs) => {
+                ss.outputTextureHeight = Cs
               }
             },
-            metadata: Ys
-          }, mM, sq), Ys && Object.defineProperty(ss, Symbol.metadata, {
+            metadata: Es
+          }, jC, st), Es && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Ys
+            value: Es
           })
-        })(), ss.TONEMAPPING_STANDARD = 0, ss.TONEMAPPING_ACES = 1, ss.TONEMAPPING_KHR_PBR_NEUTRAL = 2, ss.PrepareUniforms = Ss.h, ss.PrepareSamplers = Ss.e, ss._VIGNETTEMODE_MULTIPLY = 0, ss._VIGNETTEMODE_OPAQUE = 1, ss
+        })(), ss.TONEMAPPING_STANDARD = 0, ss.TONEMAPPING_ACES = 1, ss.TONEMAPPING_KHR_PBR_NEUTRAL = 2, ss.PrepareUniforms = Vs.g, ss.PrepareSamplers = Vs.d, ss._VIGNETTEMODE_MULTIPLY = 0, ss._VIGNETTEMODE_OPAQUE = 1, ss
       })(),
-      Ks = !1;
+      Fs = !1;
 
-    function ns(ss) {
-      const Ms = Us.e.Parse((() => new Hs), ss, null, null);
-      return void 0 !== ss.vignetteCentreX && (Ms.vignetteCenterX = ss.vignetteCentreX), void 0 !== ss.vignetteCentreY && (Ms.vignetteCenterY = ss.vignetteCentreY), Ms
+    function Bs(ss) {
+      const Cs = Ss.c.Parse((() => new as), ss, null, null);
+      return void 0 !== ss.vignetteCentreX && (Cs.vignetteCenterX = ss.vignetteCentreX), void 0 !== ss.vignetteCentreY && (Cs.vignetteCenterY = ss.vignetteCentreY), Cs
     }
 
-    function Is() {
-      Ks || (Ks = !0, Hs.Parse = ns, Us.e._ImageProcessingConfigurationParser = ns, (0, ps.e)("BABYLON.ImageProcessingConfiguration", Hs))
+    function bs() {
+      Fs || (Fs = !0, as.Parse = Bs, Ss.c._ImageProcessingConfigurationParser = Bs, (0, Gs.g)("BABYLON.ImageProcessingConfiguration", as))
     }
   },
-  43671: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys
+  43710: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Es
     });
-    var Ps = qs(41789),
-      as = qs(43637);
-    class Ys {
-      constructor(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Ps = arguments.length > 3 ? arguments[3] : void 0,
-          as = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Ys = arguments.length > 5 ? arguments[5] : void 0;
-        this._uniformNames = [], this._valueCache = {}, this._engine = ss, this._noUBO = !ss.supportsUniformBuffers || as, this._dynamic = qs, this._name = Ps ?? "no-name", this._data = Ms || [], this._uniformLocations = {}, this._uniformSizes = {}, this._uniformArraySizes = {}, this._uniformLocationPointer = 0, this._needSync = !1, this._dataGeneration = 0, this._trackUBOsInFrame = !1, (void 0 === Ys && this._engine._features.trackUbosInFrame || !0 === Ys) && (this._buffers = [], this._bufferIndex = -1, this._bufferUpdatedLastFrame = !1, this._createBufferOnWrite = !1, this._currentFrameId = 0, this._trackUBOsInFrame = !0, this._resetOwnerSlots()), this._noUBO ? (this.updateMatrix3x3 = this._updateMatrix3x3ForEffect, this.updateMatrix2x2 = this._updateMatrix2x2ForEffect, this.updateFloat = this._updateFloatForEffect, this.updateFloat2 = this._updateFloat2ForEffect, this.updateFloat3 = this._updateFloat3ForEffect, this.updateFloat4 = this._updateFloat4ForEffect, this.updateFloatArray = this._updateFloatArrayForEffect, this.updateArray = this._updateArrayForEffect, this.updateIntArray = this._updateIntArrayForEffect, this.updateUIntArray = this._updateUIntArrayForEffect, this.jqs = this._updateMatrixForEffect, this.updateMatrices = this._updateMatricesForEffect, this.updateVector3 = this._updateVector3ForEffect, this.updateVector4 = this._updateVector4ForEffect, this.updateColor3 = this._updateColor3ForEffect, this.updateColor4 = this._updateColor4ForEffect, this.updateDirectColor4 = this._updateDirectColor4ForEffect, this.updateInt = this._updateIntForEffect, this.updateInt2 = this._updateInt2ForEffect, this.updateInt3 = this._updateInt3ForEffect, this.updateInt4 = this._updateInt4ForEffect, this.updateUInt = this._updateUIntForEffect, this.updateUInt2 = this._updateUInt2ForEffect, this.updateUInt3 = this._updateUInt3ForEffect, this.updateUInt4 = this._updateUInt4ForEffect) : (this._engine._uniformBuffers.push(this), this.updateMatrix3x3 = this._updateMatrix3x3ForUniform, this.updateMatrix2x2 = this._updateMatrix2x2ForUniform, this.updateFloat = this._updateFloatForUniform, this.updateFloat2 = this._updateFloat2ForUniform, this.updateFloat3 = this._updateFloat3ForUniform, this.updateFloat4 = this._updateFloat4ForUniform, this.updateFloatArray = this._updateFloatArrayForUniform, this.updateArray = this._updateArrayForUniform, this.updateIntArray = this._updateIntArrayForUniform, this.updateUIntArray = this._updateUIntArrayForUniform, this.jqs = this._updateMatrixForUniform, this.updateMatrices = this._updateMatricesForUniform, this.updateVector3 = this._updateVector3ForUniform, this.updateVector4 = this._updateVector4ForUniform, this.updateColor3 = this._updateColor3ForUniform, this.updateColor4 = this._updateColor4ForUniform, this.updateDirectColor4 = this._updateDirectColor4ForUniform, this.updateInt = this._updateIntForUniform, this.updateInt2 = this._updateInt2ForUniform, this.updateInt3 = this._updateInt3ForUniform, this.updateInt4 = this._updateInt4ForUniform, this.updateUInt = this._updateUIntForUniform, this.updateUInt2 = this._updateUInt2ForUniform, this.updateUInt3 = this._updateUInt3ForUniform, this.updateUInt4 = this._updateUInt4ForUniform)
+    var ks = ts(41872),
+      os = ts(43686);
+    class Es {
+      constructor(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          ks = arguments.length > 3 ? arguments[3] : void 0,
+          os = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Es = arguments.length > 5 ? arguments[5] : void 0;
+        this._uniformNames = [], this._valueCache = {}, this._engine = ss, this._noUBO = !ss.supportsUniformBuffers || os, this._dynamic = ts, this._name = ks ?? "no-name", this._data = Cs || [], this._uniformLocations = {}, this._uniformSizes = {}, this._uniformArraySizes = {}, this._uniformLocationPointer = 0, this._needSync = !1, this._dataGeneration = 0, this._trackUBOsInFrame = !1, (void 0 === Es && this._engine._features.trackUbosInFrame || !0 === Es) && (this._buffers = [], this._bufferIndex = -1, this._bufferUpdatedLastFrame = !1, this._createBufferOnWrite = !1, this._currentFrameId = 0, this._trackUBOsInFrame = !0, this._resetOwnerSlots()), this._noUBO ? (this.updateMatrix3x3 = this._updateMatrix3x3ForEffect, this.updateMatrix2x2 = this._updateMatrix2x2ForEffect, this.updateFloat = this._updateFloatForEffect, this.updateFloat2 = this._updateFloat2ForEffect, this.updateFloat3 = this._updateFloat3ForEffect, this.updateFloat4 = this._updateFloat4ForEffect, this.updateFloatArray = this._updateFloatArrayForEffect, this.updateArray = this._updateArrayForEffect, this.updateIntArray = this._updateIntArrayForEffect, this.updateUIntArray = this._updateUIntArrayForEffect, this.Hks = this._updateMatrixForEffect, this.updateMatrices = this._updateMatricesForEffect, this.updateVector3 = this._updateVector3ForEffect, this.updateVector4 = this._updateVector4ForEffect, this.updateColor3 = this._updateColor3ForEffect, this.updateColor4 = this._updateColor4ForEffect, this.updateDirectColor4 = this._updateDirectColor4ForEffect, this.updateInt = this._updateIntForEffect, this.updateInt2 = this._updateInt2ForEffect, this.updateInt3 = this._updateInt3ForEffect, this.updateInt4 = this._updateInt4ForEffect, this.updateUInt = this._updateUIntForEffect, this.updateUInt2 = this._updateUInt2ForEffect, this.updateUInt3 = this._updateUInt3ForEffect, this.updateUInt4 = this._updateUInt4ForEffect) : (this._engine._uniformBuffers.push(this), this.updateMatrix3x3 = this._updateMatrix3x3ForUniform, this.updateMatrix2x2 = this._updateMatrix2x2ForUniform, this.updateFloat = this._updateFloatForUniform, this.updateFloat2 = this._updateFloat2ForUniform, this.updateFloat3 = this._updateFloat3ForUniform, this.updateFloat4 = this._updateFloat4ForUniform, this.updateFloatArray = this._updateFloatArrayForUniform, this.updateArray = this._updateArrayForUniform, this.updateIntArray = this._updateIntArrayForUniform, this.updateUIntArray = this._updateUIntArrayForUniform, this.Hks = this._updateMatrixForUniform, this.updateMatrices = this._updateMatricesForUniform, this.updateVector3 = this._updateVector3ForUniform, this.updateVector4 = this._updateVector4ForUniform, this.updateColor3 = this._updateColor3ForUniform, this.updateColor4 = this._updateColor4ForUniform, this.updateDirectColor4 = this._updateDirectColor4ForUniform, this.updateInt = this._updateIntForUniform, this.updateInt2 = this._updateInt2ForUniform, this.updateInt3 = this._updateInt3ForUniform, this.updateInt4 = this._updateInt4ForUniform, this.updateUInt = this._updateUIntForUniform, this.updateUInt2 = this._updateUInt2ForUniform, this.updateUInt3 = this._updateUInt3ForUniform, this.updateUInt4 = this._updateUInt4ForUniform)
       }
       get useUbo() {
         return !this._noUBO
@@ -5261,63 +5261,63 @@ export const modules = {
         return this._uniformNames
       }
       _fillAlignment(ss) {
-        let Ms;
-        if (Ms = ss <= 2 ? ss : 4, this._uniformLocationPointer % Ms !== 0) {
+        let Cs;
+        if (Cs = ss <= 2 ? ss : 4, this._uniformLocationPointer % Cs !== 0) {
           const ss = this._uniformLocationPointer;
-          this._uniformLocationPointer += Ms - this._uniformLocationPointer % Ms;
-          const qs = this._uniformLocationPointer - ss;
-          for (let Ms = 0; Ms < qs; Ms++) this._data.push(0)
+          this._uniformLocationPointer += Cs - this._uniformLocationPointer % Cs;
+          const ts = this._uniformLocationPointer - ss;
+          for (let Cs = 0; Cs < ts; Cs++) this._data.push(0)
         }
       }
-      addUniform(ss, Ms) {
-        let qs, Ps = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (Ps > 0 && "number" === typeof Ms && (this._uniformArraySizes[ss] = {
-            strideSize: Ms,
-            arraySize: Ps
+      addUniform(ss, Cs) {
+        let ts, ks = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (ks > 0 && "number" === typeof Cs && (this._uniformArraySizes[ss] = {
+            strideSize: Cs,
+            arraySize: ks
           }), void 0 === this._uniformLocations[ss] && (this._uniformNames.push(ss), !this._noUBO)) {
-          if (Ps > 0) {
-            if (Ms instanceof Array) throw "addUniform should not be use with Array in UBO: " + ss;
-            if (this._fillAlignment(4), 16 == Ms) Ms *= Ps;
+          if (ks > 0) {
+            if (Cs instanceof Array) throw "addUniform should not be use with Array in UBO: " + ss;
+            if (this._fillAlignment(4), 16 == Cs) Cs *= ks;
             else {
-              Ms = Ms * Ps + (4 - Ms) * Ps
+              Cs = Cs * ks + (4 - Cs) * ks
             }
-            qs = [];
-            for (let ss = 0; ss < Ms; ss++) qs.push(0)
+            ts = [];
+            for (let ss = 0; ss < Cs; ss++) ts.push(0)
           } else {
-            if (Ms instanceof Array) qs = Ms, Ms = qs.length;
+            if (Cs instanceof Array) ts = Cs, Cs = ts.length;
             else {
-              qs = [];
-              for (let ss = 0; ss < Ms; ss++) qs.push(0)
+              ts = [];
+              for (let ss = 0; ss < Cs; ss++) ts.push(0)
             }
-            this._fillAlignment(Ms)
+            this._fillAlignment(Cs)
           }
-          this._uniformSizes[ss] = Ms, this._uniformLocations[ss] = this._uniformLocationPointer, this._uniformLocationPointer += Ms;
-          for (let ss = 0; ss < Ms; ss++) this._data.push(qs[ss]);
+          this._uniformSizes[ss] = Cs, this._uniformLocations[ss] = this._uniformLocationPointer, this._uniformLocationPointer += Cs;
+          for (let ss = 0; ss < Cs; ss++) this._data.push(ts[ss]);
           this._needSync = !0
         }
       }
-      addMatrix(ss, Ms) {
-        this.addUniform(ss, Array.prototype.slice.call(Ms.mbs()))
+      addMatrix(ss, Cs) {
+        this.addUniform(ss, Array.prototype.slice.call(Cs.xOs()))
       }
-      addFloat2(ss, Ms, qs) {
-        const Ps = [Ms, qs];
-        this.addUniform(ss, Ps)
+      addFloat2(ss, Cs, ts) {
+        const ks = [Cs, ts];
+        this.addUniform(ss, ks)
       }
-      addFloat3(ss, Ms, qs, Ps) {
-        const as = [Ms, qs, Ps];
-        this.addUniform(ss, as)
+      addFloat3(ss, Cs, ts, ks) {
+        const os = [Cs, ts, ks];
+        this.addUniform(ss, os)
       }
-      addColor3(ss, Ms) {
-        const qs = [Ms.r, Ms.g, Ms.b];
-        this.addUniform(ss, qs)
+      addColor3(ss, Cs) {
+        const ts = [Cs.r, Cs.g, Cs.b];
+        this.addUniform(ss, ts)
       }
-      addColor4(ss, Ms, qs) {
-        const Ps = [Ms.r, Ms.g, Ms.b, qs];
-        this.addUniform(ss, Ps)
+      addColor4(ss, Cs, ts) {
+        const ks = [Cs.r, Cs.g, Cs.b, ts];
+        this.addUniform(ss, ks)
       }
-      addVector3(ss, Ms) {
-        const qs = [Ms.x, Ms.y, Ms.z];
-        this.addUniform(ss, qs)
+      addVector3(ss, Cs) {
+        const ts = [Cs.x, Cs.y, Cs.z];
+        this.addUniform(ss, ts)
       }
       addMatrix3x3(ss) {
         this.addUniform(ss, 12)
@@ -5330,9 +5330,9 @@ export const modules = {
       }
       _getNamesDebug() {
         const ss = [];
-        let Ms = 0;
-        for (const qs in this._uniformLocations)
-          if (ss.push(qs), 10 === ++Ms) break;
+        let Cs = 0;
+        for (const ts in this._uniformLocations)
+          if (ss.push(ts), 10 === ++Cs) break;
         return ss.join(",")
       }
       _rebuild() {
@@ -5361,13 +5361,13 @@ export const modules = {
       get currentEffect() {
         return this._currentEffect
       }
-      _buffersEqual(ss, Ms) {
-        for (let qs = 0; qs < ss.length; ++qs)
-          if (ss[qs] !== Ms[qs]) return !1;
+      _buffersEqual(ss, Cs) {
+        for (let ts = 0; ts < ss.length; ++ts)
+          if (ss[ts] !== Cs[ts]) return !1;
         return !0
       }
-      _copyBuffer(ss, Ms) {
-        for (let qs = 0; qs < ss.length; ++qs) Ms[qs] = ss[qs]
+      _copyBuffer(ss, Cs) {
+        for (let ts = 0; ts < ss.length; ++ts) Cs[ts] = ss[ts]
       }
       update() {
         if (!this._noUBO)
@@ -5384,31 +5384,31 @@ export const modules = {
       _updateOwnerKeyed(ss) {
         if (this._noUBO || !this._trackUBOsInFrame) return void this.update();
         this._buffer || this.create(), this._checkNewFrame();
-        let Ms = this._slotByOwner.get(ss);
-        if (void 0 === Ms && (Ms = 0 === this._ownerCount && 1 === this._buffers.length && 0 === this._freeSlots.length ? 0 : this._takeFreeSlot(!0), this._slotByOwner.set(ss, Ms), this._ownerCount++, ss._uniformBuffersWithOwnedSlot || (ss._uniformBuffersWithOwnedSlot = []), ss._uniformBuffersWithOwnedSlot.push(this), this._ownerListsBySlot.set(Ms, ss._uniformBuffersWithOwnedSlot)), this._slotGeneration[Ms] === this._dataGeneration) return this._bufferIndex = Ms, this._buffer = this._buffers[Ms][0], this.bindUniformBuffer(), this._slotFrameId[Ms] = this._currentFrameId, this._needSync = !1, void(this._createBufferOnWrite = !1);
-        const qs = this._buffers[Ms][1];
-        this._slotFrameId[Ms] === this._currentFrameId && qs && !this._buffersEqual(this._bufferData, qs) && (Ms = this._takeFreeSlot(!1)), this._bufferIndex = Ms, this._buffer = this._buffers[Ms][0], this.bindUniformBuffer();
-        const Ps = this._buffers[Ms][1];
-        Ps && this._buffersEqual(this._bufferData, Ps) || (Ps && this._copyBuffer(this._bufferData, Ps), this._bufferUpdatedLastFrame = !0, this._engine.updateUniformBuffer(this._buffer, this._bufferData)), this._slotFrameId[Ms] = this._currentFrameId, this._slotGeneration[Ms] = this._dataGeneration, this._needSync = !1, this._createBufferOnWrite = !1
+        let Cs = this._slotByOwner.get(ss);
+        if (void 0 === Cs && (Cs = 0 === this._ownerCount && 1 === this._buffers.length && 0 === this._freeSlots.length ? 0 : this._takeFreeSlot(!0), this._slotByOwner.set(ss, Cs), this._ownerCount++, ss._uniformBuffersWithOwnedSlot || (ss._uniformBuffersWithOwnedSlot = []), ss._uniformBuffersWithOwnedSlot.push(this), this._ownerListsBySlot.set(Cs, ss._uniformBuffersWithOwnedSlot)), this._slotGeneration[Cs] === this._dataGeneration) return this._bufferIndex = Cs, this._buffer = this._buffers[Cs][0], this.bindUniformBuffer(), this._slotFrameId[Cs] = this._currentFrameId, this._needSync = !1, void(this._createBufferOnWrite = !1);
+        const ts = this._buffers[Cs][1];
+        this._slotFrameId[Cs] === this._currentFrameId && ts && !this._buffersEqual(this._bufferData, ts) && (Cs = this._takeFreeSlot(!1)), this._bufferIndex = Cs, this._buffer = this._buffers[Cs][0], this.bindUniformBuffer();
+        const ks = this._buffers[Cs][1];
+        ks && this._buffersEqual(this._bufferData, ks) || (ks && this._copyBuffer(this._bufferData, ks), this._bufferUpdatedLastFrame = !0, this._engine.updateUniformBuffer(this._buffer, this._bufferData)), this._slotFrameId[Cs] = this._currentFrameId, this._slotGeneration[Cs] = this._dataGeneration, this._needSync = !1, this._createBufferOnWrite = !1
       }
       _takeFreeSlot(ss) {
-        for (let qs = 0; qs < this._freeSlots.length; ++qs) {
-          const Ms = this._freeSlots[qs];
-          if (this._slotFrameId[Ms] !== this._currentFrameId) return ss && (this._freeSlots[qs] = this._freeSlots[this._freeSlots.length - 1], this._freeSlots.pop()), Ms
+        for (let ts = 0; ts < this._freeSlots.length; ++ts) {
+          const Cs = this._freeSlots[ts];
+          if (this._slotFrameId[Cs] !== this._currentFrameId) return ss && (this._freeSlots[ts] = this._freeSlots[this._freeSlots.length - 1], this._freeSlots.pop()), Cs
         }
         this._rebuild();
-        const Ms = this._buffers.length - 1;
-        return ss || this._freeSlots.push(Ms), Ms
+        const Cs = this._buffers.length - 1;
+        return ss || this._freeSlots.push(Cs), Cs
       }
       _releaseOwnerSlot(ss) {
-        const Ms = this._slotByOwner?.get(ss);
-        if (void 0 === Ms) return;
+        const Cs = this._slotByOwner?.get(ss);
+        if (void 0 === Cs) return;
         this._slotByOwner.delete(ss);
-        const qs = this._ownerListsBySlot.get(Ms);
-        qs && (this._removeOwnerBacklink(qs), this._ownerListsBySlot.delete(Ms)), this._ownerCount--, this._freeSlots.push(Ms)
+        const ts = this._ownerListsBySlot.get(Cs);
+        ts && (this._removeOwnerBacklink(ts), this._ownerListsBySlot.delete(Cs)), this._ownerCount--, this._freeSlots.push(Cs)
       }
       _removeOwnerBacklink(ss) {
-        const Ms = ss.indexOf(this); - 1 !== Ms && (ss[Ms] = ss[ss.length - 1], ss.pop())
+        const Cs = ss.indexOf(this); - 1 !== Cs && (ss[Cs] = ss[ss.length - 1], ss.pop())
       }
       _createNewBuffer() {
         this._bufferIndex + 1 < this._buffers.length ? (this._bufferIndex++, this._buffer = this._buffers[this._bufferIndex][0], this._createBufferOnWrite = !1, this._needSync = !0) : this._rebuild()
@@ -5416,242 +5416,242 @@ export const modules = {
       _checkNewFrame() {
         this._trackUBOsInFrame && this._currentFrameId !== this._engine.frameId && (this._currentFrameId = this._engine.frameId, this._createBufferOnWrite = !1, this._buffers && this._buffers.length > 0 ? (1 === this._buffers.length ? this._needSync = !this._bufferUpdatedLastFrame : this._needSync = 0 !== this._bufferIndex, this._bufferIndex = 0, this._buffer = this._buffers[this._bufferIndex][0]) : this._bufferIndex = -1)
       }
-      updateUniform(ss, Ms, qs) {
+      updateUniform(ss, Cs, ts) {
         this._checkNewFrame();
-        let as = this._uniformLocations[ss];
-        if (void 0 === as) {
-          if (this._buffer) return void Ps.e.Error("Cannot add an uniform after UBO has been created. uniformName=" + ss);
-          this.addUniform(ss, qs), as = this._uniformLocations[ss]
+        let os = this._uniformLocations[ss];
+        if (void 0 === os) {
+          if (this._buffer) return void ks.e.Error("Cannot add an uniform after UBO has been created. uniformName=" + ss);
+          this.addUniform(ss, ts), os = this._uniformLocations[ss]
         }
         if (this._buffer || this.create(), this._dynamic) {
-          for (let ss = 0; ss < qs; ss++) this._bufferData[as + ss] = Ms[ss];
+          for (let ss = 0; ss < ts; ss++) this._bufferData[os + ss] = Cs[ss];
           this._dataGeneration++
         } else {
           let ss = !1;
-          for (let Ps = 0; Ps < qs; Ps++)(16 === qs && !this._engine._features.uniformBufferHardCheckMatrix || this._bufferData[as + Ps] !== Math.fround(Ms[Ps])) && (ss = !0, this._createBufferOnWrite && this._createNewBuffer(), this._bufferData[as + Ps] = Ms[Ps]);
+          for (let ks = 0; ks < ts; ks++)(16 === ts && !this._engine._features.uniformBufferHardCheckMatrix || this._bufferData[os + ks] !== Math.fround(Cs[ks])) && (ss = !0, this._createBufferOnWrite && this._createNewBuffer(), this._bufferData[os + ks] = Cs[ks]);
           this._needSync = this._needSync || ss, ss && this._dataGeneration++
         }
       }
-      updateUniformArray(ss, Ms, qs) {
+      updateUniformArray(ss, Cs, ts) {
         this._checkNewFrame();
-        const Ys = this._uniformLocations[ss];
-        if (void 0 === Ys) return void Ps.e.Error("Cannot add an uniform Array dynamically. Please, add it using addUniform and make sure that uniform buffers are supported by the current engine.");
+        const Es = this._uniformLocations[ss];
+        if (void 0 === Es) return void ks.e.Error("Cannot add an uniform Array dynamically. Please, add it using addUniform and make sure that uniform buffers are supported by the current engine.");
         this._buffer || this.create();
-        const bs = this._uniformArraySizes[ss];
+        const Ps = this._uniformArraySizes[ss];
         if (this._dynamic) {
-          for (let ss = 0; ss < qs; ss++) this._bufferData[Ys + ss] = Ms[ss];
+          for (let ss = 0; ss < ts; ss++) this._bufferData[Es + ss] = Cs[ss];
           this._dataGeneration++
         } else {
           let ss = !1,
-            Ps = 0,
-            gs = 0;
-          for (let vs = 0; vs < qs; vs++)
-            if (this._bufferData[Ys + 4 * gs + Ps] !== as.j.FloatRound(Ms[vs]) && (ss = !0, this._createBufferOnWrite && this._createNewBuffer(), this._bufferData[Ys + 4 * gs + Ps] = Ms[vs]), Ps++, Ps === bs.strideSize) {
-              for (; Ps < 4; Ps++) this._bufferData[Ys + 4 * gs + Ps] = 0;
-              Ps = 0, gs++
+            ks = 0,
+            Os = 0;
+          for (let zs = 0; zs < ts; zs++)
+            if (this._bufferData[Es + 4 * Os + ks] !== os.h.FloatRound(Cs[zs]) && (ss = !0, this._createBufferOnWrite && this._createNewBuffer(), this._bufferData[Es + 4 * Os + ks] = Cs[zs]), ks++, ks === Ps.strideSize) {
+              for (; ks < 4; ks++) this._bufferData[Es + 4 * Os + ks] = 0;
+              ks = 0, Os++
             } this._needSync = this._needSync || ss, ss && this._dataGeneration++
         }
       }
-      _cacheMatrix(ss, Ms) {
+      _cacheMatrix(ss, Cs) {
         this._checkNewFrame();
-        const qs = this._valueCache[ss],
-          Ps = Ms.updateFlag;
-        return (void 0 === qs || qs !== Ps) && (this._valueCache[ss] = Ps, !0)
+        const ts = this._valueCache[ss],
+          ks = Cs.updateFlag;
+        return (void 0 === ts || ts !== ks) && (this._valueCache[ss] = ks, !0)
       }
-      _updateMatrix3x3ForUniform(ss, Ms) {
-        for (let qs = 0; qs < 3; qs++) Ys._TempBuffer[4 * qs] = Ms[3 * qs], Ys._TempBuffer[4 * qs + 1] = Ms[3 * qs + 1], Ys._TempBuffer[4 * qs + 2] = Ms[3 * qs + 2], Ys._TempBuffer[4 * qs + 3] = 0;
-        this.updateUniform(ss, Ys._TempBuffer, 12)
+      _updateMatrix3x3ForUniform(ss, Cs) {
+        for (let ts = 0; ts < 3; ts++) Es._TempBuffer[4 * ts] = Cs[3 * ts], Es._TempBuffer[4 * ts + 1] = Cs[3 * ts + 1], Es._TempBuffer[4 * ts + 2] = Cs[3 * ts + 2], Es._TempBuffer[4 * ts + 3] = 0;
+        this.updateUniform(ss, Es._TempBuffer, 12)
       }
-      _updateMatrix3x3ForEffect(ss, Ms) {
-        this._currentEffect.setMatrix3x3(ss, Ms)
+      _updateMatrix3x3ForEffect(ss, Cs) {
+        this._currentEffect.setMatrix3x3(ss, Cs)
       }
-      _updateMatrix2x2ForEffect(ss, Ms) {
-        this._currentEffect.setMatrix2x2(ss, Ms)
+      _updateMatrix2x2ForEffect(ss, Cs) {
+        this._currentEffect.setMatrix2x2(ss, Cs)
       }
-      _updateMatrix2x2ForUniform(ss, Ms) {
-        for (let qs = 0; qs < 2; qs++) Ys._TempBuffer[4 * qs] = Ms[2 * qs], Ys._TempBuffer[4 * qs + 1] = Ms[2 * qs + 1], Ys._TempBuffer[4 * qs + 2] = 0, Ys._TempBuffer[4 * qs + 3] = 0;
-        this.updateUniform(ss, Ys._TempBuffer, 8)
+      _updateMatrix2x2ForUniform(ss, Cs) {
+        for (let ts = 0; ts < 2; ts++) Es._TempBuffer[4 * ts] = Cs[2 * ts], Es._TempBuffer[4 * ts + 1] = Cs[2 * ts + 1], Es._TempBuffer[4 * ts + 2] = 0, Es._TempBuffer[4 * ts + 3] = 0;
+        this.updateUniform(ss, Es._TempBuffer, 8)
       }
-      _updateFloatForEffect(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setFloat(ss + qs, Ms)
+      _updateFloatForEffect(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+        this._currentEffect.setFloat(ss + ts, Cs)
       }
-      _updateFloatForUniform(ss, Ms) {
-        Ys._TempBuffer[0] = Ms, this.updateUniform(ss, Ys._TempBuffer, 1)
+      _updateFloatForUniform(ss, Cs) {
+        Es._TempBuffer[0] = Cs, this.updateUniform(ss, Es._TempBuffer, 1)
       }
-      _updateFloat2ForEffect(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-        this._currentEffect.setFloat2(ss + Ps, Ms, qs)
+      _updateFloat2ForEffect(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
+        this._currentEffect.setFloat2(ss + ks, Cs, ts)
       }
-      _updateFloat2ForUniform(ss, Ms, qs) {
-        Ys._TempBuffer[0] = Ms, Ys._TempBuffer[1] = qs, this.updateUniform(ss, Ys._TempBuffer, 2)
+      _updateFloat2ForUniform(ss, Cs, ts) {
+        Es._TempBuffer[0] = Cs, Es._TempBuffer[1] = ts, this.updateUniform(ss, Es._TempBuffer, 2)
       }
-      _updateFloat3ForEffect(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        this._currentEffect.setFloat3(ss + as, Ms, qs, Ps)
+      _updateFloat3ForEffect(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        this._currentEffect.setFloat3(ss + os, Cs, ts, ks)
       }
-      _updateFloat3ForUniform(ss, Ms, qs, Ps) {
-        Ys._TempBuffer[0] = Ms, Ys._TempBuffer[1] = qs, Ys._TempBuffer[2] = Ps, this.updateUniform(ss, Ys._TempBuffer, 3)
+      _updateFloat3ForUniform(ss, Cs, ts, ks) {
+        Es._TempBuffer[0] = Cs, Es._TempBuffer[1] = ts, Es._TempBuffer[2] = ks, this.updateUniform(ss, Es._TempBuffer, 3)
       }
-      _updateFloat4ForEffect(ss, Ms, qs, Ps, as) {
-        let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
-        this._currentEffect.setFloat4(ss + Ys, Ms, qs, Ps, as)
+      _updateFloat4ForEffect(ss, Cs, ts, ks, os) {
+        let Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
+        this._currentEffect.setFloat4(ss + Es, Cs, ts, ks, os)
       }
-      _updateFloat4ForUniform(ss, Ms, qs, Ps, as) {
-        Ys._TempBuffer[0] = Ms, Ys._TempBuffer[1] = qs, Ys._TempBuffer[2] = Ps, Ys._TempBuffer[3] = as, this.updateUniform(ss, Ys._TempBuffer, 4)
+      _updateFloat4ForUniform(ss, Cs, ts, ks, os) {
+        Es._TempBuffer[0] = Cs, Es._TempBuffer[1] = ts, Es._TempBuffer[2] = ks, Es._TempBuffer[3] = os, this.updateUniform(ss, Es._TempBuffer, 4)
       }
-      _updateFloatArrayForEffect(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      _updateFloatArrayForEffect(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
         switch (this._uniformArraySizes[ss]?.strideSize) {
           case 2:
-            this._currentEffect.setFloatArray2(ss + qs, Ms);
+            this._currentEffect.setFloatArray2(ss + ts, Cs);
             break;
           case 3:
-            this._currentEffect.setFloatArray3(ss + qs, Ms);
+            this._currentEffect.setFloatArray3(ss + ts, Cs);
             break;
           case 4:
-            this._currentEffect.setFloatArray4(ss + qs, Ms);
+            this._currentEffect.setFloatArray4(ss + ts, Cs);
             break;
           default:
-            this._currentEffect.setFloatArray(ss + qs, Ms)
+            this._currentEffect.setFloatArray(ss + ts, Cs)
         }
       }
-      _updateFloatArrayForUniform(ss, Ms) {
-        this.updateUniformArray(ss, Ms, Ms.length)
+      _updateFloatArrayForUniform(ss, Cs) {
+        this.updateUniformArray(ss, Cs, Cs.length)
       }
-      _updateArrayForEffect(ss, Ms) {
-        this._currentEffect.setArray(ss, Ms)
+      _updateArrayForEffect(ss, Cs) {
+        this._currentEffect.setArray(ss, Cs)
       }
-      _updateArrayForUniform(ss, Ms) {
-        this.updateUniformArray(ss, Ms, Ms.length)
+      _updateArrayForUniform(ss, Cs) {
+        this.updateUniformArray(ss, Cs, Cs.length)
       }
-      _updateIntArrayForEffect(ss, Ms) {
-        this._currentEffect.setIntArray(ss, Ms)
+      _updateIntArrayForEffect(ss, Cs) {
+        this._currentEffect.setIntArray(ss, Cs)
       }
-      _updateIntArrayForUniform(ss, Ms) {
-        Ys._TempBufferInt32View.set(Ms), this.updateUniformArray(ss, Ys._TempBuffer, Ms.length)
+      _updateIntArrayForUniform(ss, Cs) {
+        Es._TempBufferInt32View.set(Cs), this.updateUniformArray(ss, Es._TempBuffer, Cs.length)
       }
-      _updateUIntArrayForEffect(ss, Ms) {
-        this._currentEffect.setUIntArray(ss, Ms)
+      _updateUIntArrayForEffect(ss, Cs) {
+        this._currentEffect.setUIntArray(ss, Cs)
       }
-      _updateUIntArrayForUniform(ss, Ms) {
-        Ys._TempBufferUInt32View.set(Ms), this.updateUniformArray(ss, Ys._TempBuffer, Ms.length)
+      _updateUIntArrayForUniform(ss, Cs) {
+        Es._TempBufferUInt32View.set(Cs), this.updateUniformArray(ss, Es._TempBuffer, Cs.length)
       }
-      _updateMatrixForEffect(ss, Ms) {
-        this._currentEffect.setMatrix(ss, Ms)
+      _updateMatrixForEffect(ss, Cs) {
+        this._currentEffect.setMatrix(ss, Cs)
       }
-      _updateMatrixForUniform(ss, Ms) {
-        this._cacheMatrix(ss, Ms) && this.updateUniform(ss, Ms.mbs(), 16)
+      _updateMatrixForUniform(ss, Cs) {
+        this._cacheMatrix(ss, Cs) && this.updateUniform(ss, Cs.xOs(), 16)
       }
-      _updateMatricesForEffect(ss, Ms) {
-        this._currentEffect.setMatrices(ss, Ms)
+      _updateMatricesForEffect(ss, Cs) {
+        this._currentEffect.setMatrices(ss, Cs)
       }
-      _updateMatricesForUniform(ss, Ms) {
-        this.updateUniform(ss, Ms, Ms.length)
+      _updateMatricesForUniform(ss, Cs) {
+        this.updateUniform(ss, Cs, Cs.length)
       }
-      _updateVector3ForEffect(ss, Ms) {
-        this._currentEffect.setVector3(ss, Ms)
+      _updateVector3ForEffect(ss, Cs) {
+        this._currentEffect.setVector3(ss, Cs)
       }
-      _updateVector3ForUniform(ss, Ms) {
-        Ys._TempBuffer[0] = Ms.x, Ys._TempBuffer[1] = Ms.y, Ys._TempBuffer[2] = Ms.z, this.updateUniform(ss, Ys._TempBuffer, 3)
+      _updateVector3ForUniform(ss, Cs) {
+        Es._TempBuffer[0] = Cs.x, Es._TempBuffer[1] = Cs.y, Es._TempBuffer[2] = Cs.z, this.updateUniform(ss, Es._TempBuffer, 3)
       }
-      _updateVector4ForEffect(ss, Ms) {
-        this._currentEffect.setVector4(ss, Ms)
+      _updateVector4ForEffect(ss, Cs) {
+        this._currentEffect.setVector4(ss, Cs)
       }
-      _updateVector4ForUniform(ss, Ms) {
-        Ys._TempBuffer[0] = Ms.x, Ys._TempBuffer[1] = Ms.y, Ys._TempBuffer[2] = Ms.z, Ys._TempBuffer[3] = Ms.w, this.updateUniform(ss, Ys._TempBuffer, 4)
+      _updateVector4ForUniform(ss, Cs) {
+        Es._TempBuffer[0] = Cs.x, Es._TempBuffer[1] = Cs.y, Es._TempBuffer[2] = Cs.z, Es._TempBuffer[3] = Cs.w, this.updateUniform(ss, Es._TempBuffer, 4)
       }
-      _updateColor3ForEffect(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setColor3(ss + qs, Ms)
+      _updateColor3ForEffect(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+        this._currentEffect.setColor3(ss + ts, Cs)
       }
-      _updateColor3ForUniform(ss, Ms) {
-        Ys._TempBuffer[0] = Ms.r, Ys._TempBuffer[1] = Ms.g, Ys._TempBuffer[2] = Ms.b, this.updateUniform(ss, Ys._TempBuffer, 3)
+      _updateColor3ForUniform(ss, Cs) {
+        Es._TempBuffer[0] = Cs.r, Es._TempBuffer[1] = Cs.g, Es._TempBuffer[2] = Cs.b, this.updateUniform(ss, Es._TempBuffer, 3)
       }
-      _updateColor4ForEffect(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-        this._currentEffect.setColor4(ss + Ps, Ms, qs)
+      _updateColor4ForEffect(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
+        this._currentEffect.setColor4(ss + ks, Cs, ts)
       }
-      _updateDirectColor4ForEffect(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setDirectColor4(ss + qs, Ms)
+      _updateDirectColor4ForEffect(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+        this._currentEffect.setDirectColor4(ss + ts, Cs)
       }
-      _updateColor4ForUniform(ss, Ms, qs) {
-        Ys._TempBuffer[0] = Ms.r, Ys._TempBuffer[1] = Ms.g, Ys._TempBuffer[2] = Ms.b, Ys._TempBuffer[3] = qs, this.updateUniform(ss, Ys._TempBuffer, 4)
+      _updateColor4ForUniform(ss, Cs, ts) {
+        Es._TempBuffer[0] = Cs.r, Es._TempBuffer[1] = Cs.g, Es._TempBuffer[2] = Cs.b, Es._TempBuffer[3] = ts, this.updateUniform(ss, Es._TempBuffer, 4)
       }
-      _updateDirectColor4ForUniform(ss, Ms) {
-        Ys._TempBuffer[0] = Ms.r, Ys._TempBuffer[1] = Ms.g, Ys._TempBuffer[2] = Ms.b, Ys._TempBuffer[3] = Ms.a, this.updateUniform(ss, Ys._TempBuffer, 4)
+      _updateDirectColor4ForUniform(ss, Cs) {
+        Es._TempBuffer[0] = Cs.r, Es._TempBuffer[1] = Cs.g, Es._TempBuffer[2] = Cs.b, Es._TempBuffer[3] = Cs.a, this.updateUniform(ss, Es._TempBuffer, 4)
       }
-      _updateIntForEffect(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setInt(ss + qs, Ms)
+      _updateIntForEffect(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+        this._currentEffect.setInt(ss + ts, Cs)
       }
-      _updateIntForUniform(ss, Ms) {
-        Ys._TempBufferInt32View[0] = Ms, this.updateUniform(ss, Ys._TempBuffer, 1)
+      _updateIntForUniform(ss, Cs) {
+        Es._TempBufferInt32View[0] = Cs, this.updateUniform(ss, Es._TempBuffer, 1)
       }
-      _updateInt2ForEffect(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-        this._currentEffect.setInt2(ss + Ps, Ms, qs)
+      _updateInt2ForEffect(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
+        this._currentEffect.setInt2(ss + ks, Cs, ts)
       }
-      _updateInt2ForUniform(ss, Ms, qs) {
-        Ys._TempBufferInt32View[0] = Ms, Ys._TempBufferInt32View[1] = qs, this.updateUniform(ss, Ys._TempBuffer, 2)
+      _updateInt2ForUniform(ss, Cs, ts) {
+        Es._TempBufferInt32View[0] = Cs, Es._TempBufferInt32View[1] = ts, this.updateUniform(ss, Es._TempBuffer, 2)
       }
-      _updateInt3ForEffect(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        this._currentEffect.setInt3(ss + as, Ms, qs, Ps)
+      _updateInt3ForEffect(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        this._currentEffect.setInt3(ss + os, Cs, ts, ks)
       }
-      _updateInt3ForUniform(ss, Ms, qs, Ps) {
-        Ys._TempBufferInt32View[0] = Ms, Ys._TempBufferInt32View[1] = qs, Ys._TempBufferInt32View[2] = Ps, this.updateUniform(ss, Ys._TempBuffer, 3)
+      _updateInt3ForUniform(ss, Cs, ts, ks) {
+        Es._TempBufferInt32View[0] = Cs, Es._TempBufferInt32View[1] = ts, Es._TempBufferInt32View[2] = ks, this.updateUniform(ss, Es._TempBuffer, 3)
       }
-      _updateInt4ForEffect(ss, Ms, qs, Ps, as) {
-        let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
-        this._currentEffect.setInt4(ss + Ys, Ms, qs, Ps, as)
+      _updateInt4ForEffect(ss, Cs, ts, ks, os) {
+        let Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
+        this._currentEffect.setInt4(ss + Es, Cs, ts, ks, os)
       }
-      _updateInt4ForUniform(ss, Ms, qs, Ps, as) {
-        Ys._TempBufferInt32View[0] = Ms, Ys._TempBufferInt32View[1] = qs, Ys._TempBufferInt32View[2] = Ps, Ys._TempBufferInt32View[3] = as, this.updateUniform(ss, Ys._TempBuffer, 4)
+      _updateInt4ForUniform(ss, Cs, ts, ks, os) {
+        Es._TempBufferInt32View[0] = Cs, Es._TempBufferInt32View[1] = ts, Es._TempBufferInt32View[2] = ks, Es._TempBufferInt32View[3] = os, this.updateUniform(ss, Es._TempBuffer, 4)
       }
-      _updateUIntForEffect(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-        this._currentEffect.setUInt(ss + qs, Ms)
+      _updateUIntForEffect(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+        this._currentEffect.setUInt(ss + ts, Cs)
       }
-      _updateUIntForUniform(ss, Ms) {
-        Ys._TempBufferUInt32View[0] = Ms, this.updateUniform(ss, Ys._TempBuffer, 1)
+      _updateUIntForUniform(ss, Cs) {
+        Es._TempBufferUInt32View[0] = Cs, this.updateUniform(ss, Es._TempBuffer, 1)
       }
-      _updateUInt2ForEffect(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-        this._currentEffect.setUInt2(ss + Ps, Ms, qs)
+      _updateUInt2ForEffect(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
+        this._currentEffect.setUInt2(ss + ks, Cs, ts)
       }
-      _updateUInt2ForUniform(ss, Ms, qs) {
-        Ys._TempBufferUInt32View[0] = Ms, Ys._TempBufferUInt32View[1] = qs, this.updateUniform(ss, Ys._TempBuffer, 2)
+      _updateUInt2ForUniform(ss, Cs, ts) {
+        Es._TempBufferUInt32View[0] = Cs, Es._TempBufferUInt32View[1] = ts, this.updateUniform(ss, Es._TempBuffer, 2)
       }
-      _updateUInt3ForEffect(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        this._currentEffect.setUInt3(ss + as, Ms, qs, Ps)
+      _updateUInt3ForEffect(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        this._currentEffect.setUInt3(ss + os, Cs, ts, ks)
       }
-      _updateUInt3ForUniform(ss, Ms, qs, Ps) {
-        Ys._TempBufferUInt32View[0] = Ms, Ys._TempBufferUInt32View[1] = qs, Ys._TempBufferUInt32View[2] = Ps, this.updateUniform(ss, Ys._TempBuffer, 3)
+      _updateUInt3ForUniform(ss, Cs, ts, ks) {
+        Es._TempBufferUInt32View[0] = Cs, Es._TempBufferUInt32View[1] = ts, Es._TempBufferUInt32View[2] = ks, this.updateUniform(ss, Es._TempBuffer, 3)
       }
-      _updateUInt4ForEffect(ss, Ms, qs, Ps, as) {
-        let Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
-        this._currentEffect.setUInt4(ss + Ys, Ms, qs, Ps, as)
+      _updateUInt4ForEffect(ss, Cs, ts, ks, os) {
+        let Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : "";
+        this._currentEffect.setUInt4(ss + Es, Cs, ts, ks, os)
       }
-      _updateUInt4ForUniform(ss, Ms, qs, Ps, as) {
-        Ys._TempBufferUInt32View[0] = Ms, Ys._TempBufferUInt32View[1] = qs, Ys._TempBufferUInt32View[2] = Ps, Ys._TempBufferUInt32View[3] = as, this.updateUniform(ss, Ys._TempBuffer, 4)
+      _updateUInt4ForUniform(ss, Cs, ts, ks, os) {
+        Es._TempBufferUInt32View[0] = Cs, Es._TempBufferUInt32View[1] = ts, Es._TempBufferUInt32View[2] = ks, Es._TempBufferUInt32View[3] = os, this.updateUniform(ss, Es._TempBuffer, 4)
       }
-      setTexture(ss, Ms) {
-        this._currentEffect.setTexture(ss, Ms)
+      setTexture(ss, Cs) {
+        this._currentEffect.setTexture(ss, Cs)
       }
-      setTextureArray(ss, Ms) {
-        this._currentEffect.setTextureArray(ss, Ms)
+      setTextureArray(ss, Cs) {
+        this._currentEffect.setTextureArray(ss, Cs)
       }
-      bindTexture(ss, Ms) {
-        this._currentEffect._bindTexture(ss, Ms)
+      bindTexture(ss, Cs) {
+        this._currentEffect._bindTexture(ss, Cs)
       }
-      updateUniformDirectly(ss, Ms) {
-        this.updateUniform(ss, Ms, Ms.length), this.update()
+      updateUniformDirectly(ss, Cs) {
+        this.updateUniform(ss, Cs, Cs.length), this.update()
       }
-      bindToEffect(ss, Ms) {
-        this._currentEffect = ss, this._currentEffectName = Ms
+      bindToEffect(ss, Cs) {
+        this._currentEffect = ss, this._currentEffectName = Cs
       }
       bindUniformBuffer() {
         !this._noUBO && this._buffer && this._currentEffect && this._currentEffect.bindUniformBuffer(this._buffer, this._currentEffectName)
@@ -5661,8 +5661,8 @@ export const modules = {
       }
       setDataBuffer(ss) {
         if (!this._buffers) return this._buffer === ss;
-        for (let Ms = 0; Ms < this._buffers.length; ++Ms) {
-          if (this._buffers[Ms][0] === ss) return this._bufferIndex = Ms, this._buffer = ss, this._createBufferOnWrite = !1, this._currentEffect = void 0, this._buffers.length > 1 && this._buffers[Ms][1] && (this._bufferData.set(this._buffers[Ms][1]), this._dataGeneration++), this._valueCache = {}, this._currentFrameId = this._engine.frameId, !0
+        for (let Cs = 0; Cs < this._buffers.length; ++Cs) {
+          if (this._buffers[Cs][0] === ss) return this._bufferIndex = Cs, this._buffer = ss, this._createBufferOnWrite = !1, this._currentEffect = void 0, this._buffers.length > 1 && this._buffers[Cs][1] && (this._bufferData.set(this._buffers[Cs][1]), this._dataGeneration++), this._valueCache = {}, this._currentFrameId = this._engine.frameId, !0
         }
         return !1
       }
@@ -5672,25 +5672,25 @@ export const modules = {
       dispose() {
         if (this._noUBO) return;
         const ss = this._engine._uniformBuffers,
-          Ms = ss.indexOf(this);
-        if (-1 !== Ms && (ss[Ms] = ss[ss.length - 1], ss.pop()), this._trackUBOsInFrame && this._buffers) {
+          Cs = ss.indexOf(this);
+        if (-1 !== Cs && (ss[Cs] = ss[ss.length - 1], ss.pop()), this._trackUBOsInFrame && this._buffers) {
           this._resetOwnerSlots();
           for (let ss = 0; ss < this._buffers.length; ++ss) {
-            const Ms = this._buffers[ss][0];
-            this._engine._releaseBuffer(Ms)
+            const Cs = this._buffers[ss][0];
+            this._engine._releaseBuffer(Cs)
           }
           this._buffers = [], this._buffer = null, this._bufferIndex = -1
         } else this._buffer && this._engine._releaseBuffer(this._buffer) && (this._buffer = null)
       }
     }
-    Ys._MAX_UNIFORM_SIZE = 256, Ys._TempBuffer = new Float32Array(Ys._MAX_UNIFORM_SIZE), Ys._TempBufferInt32View = new Int32Array(Ys._TempBuffer.buffer), Ys._TempBufferUInt32View = new Uint32Array(Ys._TempBuffer.buffer)
+    Es._MAX_UNIFORM_SIZE = 256, Es._TempBuffer = new Float32Array(Es._MAX_UNIFORM_SIZE), Es._TempBufferInt32View = new Int32Array(Es._TempBuffer.buffer), Es._TempBufferUInt32View = new Uint32Array(Es._TempBuffer.buffer)
   },
-  43443: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => as
+  43511: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => os
     });
-    var Ps = qs(43445);
-    class as extends Ps.e {
+    var ks = ts(43519);
+    class os extends ks.b {
       constructor(ss) {
         super(), this._buffer = ss
       }
@@ -5699,18 +5699,18 @@ export const modules = {
       }
     }
   },
-  43535: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => vs,
-      h: () => Fs
+  43596: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => zs,
+      e: () => hs
     });
-    const Ps = "__bjs_serializable__",
-      as = new WeakMap;
+    const ks = "__bjs_serializable__",
+      os = new WeakMap;
 
-    function Ys(ss, Ms) {
-      return Object.prototype.hasOwnProperty.call(ss, Ms)
+    function Es(ss, Cs) {
+      return Object.prototype.hasOwnProperty.call(ss, Cs)
     }
-    const bs = function() {
+    const Ps = function() {
       let ss = Symbol.metadata;
       return ss || (ss = Symbol("Symbol.metadata"), Object.defineProperty(Symbol, "metadata", {
         configurable: !0,
@@ -5719,195 +5719,195 @@ export const modules = {
       })), ss
     }();
 
-    function gs(ss) {
+    function Os(ss) {
       return "function" === typeof ss ? ss : ss?.constructor
     }
 
-    function vs(ss) {
-      if (!ss) throw new Error(`Decorator metadata is unavailable; the Symbol.metadata (${String(bs)}) polyfill must run before decorated classes are evaluated.`);
-      return Ys(ss, Ps) || (ss[Ps] = {}), ss[Ps]
+    function zs(ss) {
+      if (!ss) throw new Error(`Decorator metadata is unavailable; the Symbol.metadata (${String(Ps)}) polyfill must run before decorated classes are evaluated.`);
+      return Es(ss, ks) || (ss[ks] = {}), ss[ks]
     }
 
-    function Fs(ss) {
-      const Ms = gs(ss),
-        qs = Ms ? Ms[bs] : void 0;
-      if (!qs) return {};
-      const vs = as.get(qs);
-      if (vs) return vs;
-      const Fs = {},
-        zs = [];
-      let Xs = qs;
-      for (; Xs;) zs.push(Xs), Xs = Object.getPrototypeOf(Xs);
-      for (const as of zs)
-        if (Ys(as, Ps)) {
-          const ss = as[Ps];
-          for (const Ms in ss) Fs[Ms] = ss[Ms]
-        } return as.set(qs, Fs), Fs
+    function hs(ss) {
+      const Cs = Os(ss),
+        ts = Cs ? Cs[Ps] : void 0;
+      if (!ts) return {};
+      const zs = os.get(ts);
+      if (zs) return zs;
+      const hs = {},
+        ps = [];
+      let xs = ts;
+      for (; xs;) ps.push(xs), xs = Object.getPrototypeOf(xs);
+      for (const os of ps)
+        if (Es(os, ks)) {
+          const ss = os[ks];
+          for (const Cs in ss) hs[Cs] = ss[Cs]
+        } return os.set(ts, hs), hs
     }
   },
-  43533: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      A: () => ds,
-      E: () => Os,
-      G: () => gs,
-      I: () => zs,
-      L: () => Xs,
-      M: () => bs,
-      c: () => Gs,
-      g: () => Ys,
-      k: () => ts,
-      n: () => os,
-      o: () => vs,
-      s: () => Bs,
-      v: () => Fs,
-      y: () => is
+  43588: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      A: () => xs,
+      C: () => Ps,
+      b: () => Xs,
+      c: () => Es,
+      d: () => ws,
+      e: () => qs,
+      f: () => zs,
+      g: () => fs,
+      h: () => hs,
+      l: () => Ts,
+      o: () => Ds,
+      p: () => Hs,
+      t: () => Os,
+      x: () => ps
     });
-    var Ps = qs(43535);
+    var ks = ts(43596);
 
-    function as(ss, Ms) {
-      return (qs, as) => {
-        if (!as.metadata) return;
-        const Ys = String(as.name),
-          bs = (0, Ps.e)(as.metadata);
-        bs[Ys] || (bs[Ys] = {
+    function os(ss, Cs) {
+      return (ts, os) => {
+        if (!os.metadata) return;
+        const Es = String(os.name),
+          Ps = (0, ks.c)(os.metadata);
+        Ps[Es] || (Ps[Es] = {
           type: ss,
-          sourceName: Ms
+          sourceName: Cs
         })
       }
     }
 
-    function Ys(ss) {
+    function Es(ss) {
       return function(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        return (qs, Ps) => {
-          const as = Ms || "_" + String(Ps.name);
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        return (ts, ks) => {
+          const os = Cs || "_" + String(ks.name);
           return {
             init(ss) {
-              return void 0 === ss && as in this || (this[as] = ss), ss
+              return void 0 === ss && os in this || (this[os] = ss), ss
             },
             get() {
-              return this[as]
+              return this[os]
             },
-            set(Ms) {
-              "function" === typeof this[as]?.equals && this[as].equals(Ms) || this[as] !== Ms && (this[as] = Ms, this[ss]())
+            set(Cs) {
+              "function" === typeof this[os]?.equals && this[os].equals(Cs) || this[os] !== Cs && (this[os] = Cs, this[ss]())
             }
           }
         }
       }(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
     }
 
-    function bs(ss) {
-      return as(0, ss)
-    }
-
-    function gs(ss) {
-      return as(1, ss)
-    }
-
-    function vs(ss) {
-      return as(2, ss)
-    }
-
-    function Fs(ss) {
-      return as(3, ss)
-    }
-
-    function zs(ss) {
-      return as(4, ss)
-    }
-
-    function Xs(ss) {
-      return as(5, ss)
-    }
-
-    function ds(ss) {
-      return as(6, ss)
-    }
-
-    function os(ss) {
-      return as(7, ss)
-    }
-
-    function Bs(ss) {
-      return as(8, ss)
+    function Ps(ss) {
+      return os(0, ss)
     }
 
     function Os(ss) {
-      return as(10, ss)
+      return os(1, ss)
     }
 
-    function is(ss) {
-      return as(12, ss)
+    function zs(ss) {
+      return os(2, ss)
     }
 
-    function Ds(ss, Ms, qs) {
-      const Ps = String(Ms.name);
-      let as = null;
-      const Ys = function() {
-        if (null === as) {
-          as = ss, "undefined" !== typeof _native && _native[Ps] && (as = qs(_native[Ps], ss));
-          const bs = this && (Ms.static ? this : Object.getPrototypeOf(this));
-          bs?.[Ps] === Ys && (bs[Ps] = as)
+    function hs(ss) {
+      return os(3, ss)
+    }
+
+    function ps(ss) {
+      return os(4, ss)
+    }
+
+    function xs(ss) {
+      return os(5, ss)
+    }
+
+    function Ds(ss) {
+      return os(6, ss)
+    }
+
+    function qs(ss) {
+      return os(7, ss)
+    }
+
+    function fs(ss) {
+      return os(8, ss)
+    }
+
+    function Hs(ss) {
+      return os(10, ss)
+    }
+
+    function Ts(ss) {
+      return os(12, ss)
+    }
+
+    function Ms(ss, Cs, ts) {
+      const ks = String(Cs.name);
+      let os = null;
+      const Es = function() {
+        if (null === os) {
+          os = ss, "undefined" !== typeof _native && _native[ks] && (os = ts(_native[ks], ss));
+          const Ps = this && (Cs.static ? this : Object.getPrototypeOf(this));
+          Ps?.[ks] === Es && (Ps[ks] = os)
         }
-        for (var bs = arguments.length, gs = new Array(bs), vs = 0; vs < bs; vs++) gs[vs] = arguments[vs];
-        return as.apply(this, gs)
+        for (var Ps = arguments.length, Os = new Array(Ps), zs = 0; zs < Ps; zs++) Os[zs] = arguments[zs];
+        return os.apply(this, Os)
       };
-      return Ys
+      return Es
     }
 
-    function ts(ss, Ms) {
-      return Ds(ss, Ms, (ss => ss))
+    function ws(ss, Cs) {
+      return Ms(ss, Cs, (ss => ss))
     }
 
-    function Gs(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return (qs, Ps) => {
-        const as = Ms || "_" + String(Ps.name);
+    function Xs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return (ts, ks) => {
+        const os = Cs || "_" + String(ks.name);
         return {
           get() {
-            return this[as]?.value
+            return this[os]?.value
           },
-          set(Ms) {
-            "function" === typeof this[as]?.value?.equals && this[as].value.equals(Ms) || this[as].value !== Ms && (this[as].value = Ms, this[ss]())
+          set(Cs) {
+            "function" === typeof this[os]?.value?.equals && this[os].value.equals(Cs) || this[os].value !== Cs && (this[os].value = Cs, this[ss]())
           }
         }
       }
     }
-    ts.filter = function(ss) {
-      return (Ms, qs) => Ds(Ms, qs, ((Ms, qs) => function() {
-        for (var Ps = arguments.length, as = new Array(Ps), Ys = 0; Ys < Ps; Ys++) as[Ys] = arguments[Ys];
-        return ss(...as) ? Ms(...as) : qs.apply(this, as)
+    ws.filter = function(ss) {
+      return (Cs, ts) => Ms(Cs, ts, ((Cs, ts) => function() {
+        for (var ks = arguments.length, os = new Array(ks), Es = 0; Es < ks; Es++) os[Es] = arguments[Es];
+        return ss(...os) ? Cs(...os) : ts.apply(this, os)
       }))
     }
   },
-  43552: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Fs
+  43608: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => hs
     });
-    var Ps = qs(43408),
-      as = qs(43561),
-      Ys = qs(40196),
-      bs = qs(40067),
-      gs = qs(43535);
-    const vs = function(ss, Ms, qs) {
-      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Ys = ss();
-      as.d && as.d.HasTags(Ms) && as.d.AddTagsTo(Ys, as.d.GetTags(Ms, !0));
-      const bs = (0, gs.h)(Ys),
-        vs = {};
-      for (const as in bs) {
-        const ss = bs[as],
-          gs = Ms[as],
-          zs = ss.type;
-        if (void 0 !== gs && null !== gs && ("uniqueId" !== as || Fs.AllowLoadingUniqueId)) switch (zs) {
+    var ks = ts(43468),
+      os = ts(43616),
+      Es = ts(40282),
+      Ps = ts(40170),
+      Os = ts(43596);
+    const zs = function(ss, Cs, ts) {
+      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const Es = ss();
+      os.b && os.b.HasTags(Cs) && os.b.AddTagsTo(Es, os.b.GetTags(Cs, !0));
+      const Ps = (0, Os.e)(Es),
+        zs = {};
+      for (const os in Ps) {
+        const ss = Ps[os],
+          Os = Cs[os],
+          ps = ss.type;
+        if (void 0 !== Os && null !== Os && ("uniqueId" !== os || hs.AllowLoadingUniqueId)) switch (ps) {
           case 0:
           case 6:
           case 9:
           case 11:
-            "function" === typeof gs.slice ? Ys[as] = gs.slice() : Ys[as] = gs;
+            "function" === typeof Os.slice ? Es[os] = Os.slice() : Es[os] = Os;
             break;
           case 1:
-            Ps.cloneTexturesOnlyOnce && vs[gs.uniqueId] ? Ys[as] = vs[gs.uniqueId] : (Ys[as] = qs || gs.isRenderTarget ? gs : gs.clone(), vs[gs.uniqueId] = Ys[as]);
+            ks.cloneTexturesOnlyOnce && zs[Os.uniqueId] ? Es[os] = zs[Os.uniqueId] : (Es[os] = ts || Os.isRenderTarget ? Os : Os.clone(), zs[Os.uniqueId] = Es[os]);
             break;
           case 2:
           case 3:
@@ -5918,38 +5918,38 @@ export const modules = {
           case 10:
           case 12:
           case 13:
-            Ys[as] = qs ? gs : gs.clone()
+            Es[os] = ts ? Os : Os.clone()
         }
       }
-      return Ys
+      return Es
     };
-    class Fs {
-      static AppendSerializedAnimations(ss, Ms) {
+    class hs {
+      static AppendSerializedAnimations(ss, Cs) {
         if (ss.animations) {
-          Ms.animations = [];
-          for (let qs = 0; qs < ss.animations.length; qs++) {
-            const Ps = ss.animations[qs];
-            Ms.animations.push(Ps.serialize())
+          Cs.animations = [];
+          for (let ts = 0; ts < ss.animations.length; ts++) {
+            const ks = ss.animations[ts];
+            Cs.animations.push(ks.serialize())
           }
         }
       }
-      static Serialize(ss, Ms) {
-        Ms || (Ms = {}), as.d && (Ms.tags = as.d.GetTags(ss));
-        const qs = (0, gs.h)(ss);
-        for (const Ps in qs) {
-          const as = qs[Ps],
-            Ys = as.sourceName || Ps,
-            bs = as.type,
-            gs = ss[Ps];
-          if (void 0 !== gs && null !== gs && ("uniqueId" !== Ps || Fs.AllowLoadingUniqueId)) switch (bs) {
+      static Serialize(ss, Cs) {
+        Cs || (Cs = {}), os.b && (Cs.tags = os.b.GetTags(ss));
+        const ts = (0, Os.e)(ss);
+        for (const ks in ts) {
+          const os = ts[ks],
+            Es = os.sourceName || ks,
+            Ps = os.type,
+            Os = ss[ks];
+          if (void 0 !== Os && null !== Os && ("uniqueId" !== ks || hs.AllowLoadingUniqueId)) switch (Ps) {
             case 0:
-              Array.isArray(gs) ? Ms[Ys] = gs.slice() : Ms[Ys] = gs;
+              Array.isArray(Os) ? Cs[Es] = Os.slice() : Cs[Es] = Os;
               break;
             case 1:
             case 3:
             case 7:
             case 9:
-              Ms[Ys] = gs.serialize();
+              Cs[Es] = Os.serialize();
               break;
             case 2:
             case 4:
@@ -5958,98 +5958,98 @@ export const modules = {
             case 10:
             case 12:
             case 13:
-              Ms[Ys] = gs.mbs();
+              Cs[Es] = Os.xOs();
               break;
             case 6:
             case 11:
-              Ms[Ys] = gs.id
+              Cs[Es] = Os.id
           }
         }
-        return Ms
+        return Cs
       }
-      static ParseProperties(ss, Ms, qs, Ps) {
-        Ps || (Ps = "");
-        const as = (0, gs.h)(Ms);
-        for (const gs in as) {
-          const vs = as[gs],
-            zs = ss[vs.sourceName || gs],
-            Xs = vs.type;
-          if (void 0 !== zs && null !== zs && ("uniqueId" !== gs || Fs.AllowLoadingUniqueId)) {
-            const ss = Ms;
-            switch (Xs) {
+      static ParseProperties(ss, Cs, ts, ks) {
+        ks || (ks = "");
+        const os = (0, Os.e)(Cs);
+        for (const Os in os) {
+          const zs = os[Os],
+            ps = ss[zs.sourceName || Os],
+            xs = zs.type;
+          if (void 0 !== ps && null !== ps && ("uniqueId" !== Os || hs.AllowLoadingUniqueId)) {
+            const ss = Cs;
+            switch (xs) {
               case 0:
-                ss[gs] = zs;
+                ss[Os] = ps;
                 break;
               case 1:
-                qs && (ss[gs] = Fs._TextureParser(zs, qs, Ps));
+                ts && (ss[Os] = hs._TextureParser(ps, ts, ks));
                 break;
               case 2:
-                ss[gs] = Ys.c.FromArray(zs);
+                ss[Os] = Es.c.FromArray(ps);
                 break;
               case 3:
-                ss[gs] = Fs._FresnelParametersParser(zs);
+                ss[Os] = hs._FresnelParametersParser(ps);
                 break;
               case 4:
-                ss[gs] = bs.k.FromArray(zs);
+                ss[Os] = Ps.n.FromArray(ps);
                 break;
               case 5:
-                ss[gs] = bs.l.FromArray(zs);
+                ss[Os] = Ps.r.FromArray(ps);
                 break;
               case 6:
-                qs && (ss[gs] = qs.getLastMeshById(zs));
+                ts && (ss[Os] = ts.getLastMeshById(ps));
                 break;
               case 7:
-                ss[gs] = Fs._ColorCurvesParser(zs);
+                ss[Os] = hs._ColorCurvesParser(ps);
                 break;
               case 8:
-                ss[gs] = Ys.f.FromArray(zs);
+                ss[Os] = Es.f.FromArray(ps);
                 break;
               case 9:
-                ss[gs] = Fs._ImageProcessingConfigurationParser(zs);
+                ss[Os] = hs._ImageProcessingConfigurationParser(ps);
                 break;
               case 10:
-                ss[gs] = bs.f.FromArray(zs);
+                ss[Os] = Ps.d.FromArray(ps);
                 break;
               case 11:
-                qs && (ss[gs] = qs.getCameraById(zs));
+                ts && (ss[Os] = ts.getCameraById(ps));
                 break;
               case 12:
-                ss[gs] = bs.c.FromArray(zs);
+                ss[Os] = Ps.b.FromArray(ps);
                 break;
               case 13:
-                ss[gs] = bs.o.FromArray(zs)
+                ss[Os] = Ps.u.FromArray(ps)
             }
           }
         }
       }
-      static Parse(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        const Ys = ss();
-        return as.d && as.d.AddTagsTo(Ys, Ms.tags), Fs.ParseProperties(Ms, Ys, qs, Ps), Ys
+      static Parse(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        const Es = ss();
+        return os.b && os.b.AddTagsTo(Es, Cs.tags), hs.ParseProperties(Cs, Es, ts, ks), Es
       }
-      static Clone(ss, Ms) {
-        return vs(ss, Ms, !1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {})
+      static Clone(ss, Cs) {
+        return zs(ss, Cs, !1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {})
       }
-      static Instanciate(ss, Ms) {
-        return vs(ss, Ms, !0)
+      static Instanciate(ss, Cs) {
+        return zs(ss, Cs, !0)
       }
     }
-    Fs.AllowLoadingUniqueId = !1, Fs._ImageProcessingConfigurationParser = ss => {
-      throw (0, Ps.m)("ImageProcessingConfiguration")
-    }, Fs._FresnelParametersParser = ss => {
-      throw (0, Ps.m)("FresnelParameters")
-    }, Fs._ColorCurvesParser = ss => {
-      throw (0, Ps.m)("ColorCurves")
-    }, Fs._TextureParser = (ss, Ms, qs) => {
-      throw (0, Ps.m)("Texture")
+    hs.AllowLoadingUniqueId = !1, hs._ImageProcessingConfigurationParser = ss => {
+      throw (0, ks.j)("ImageProcessingConfiguration")
+    }, hs._FresnelParametersParser = ss => {
+      throw (0, ks.j)("FresnelParameters")
+    }, hs._ColorCurvesParser = ss => {
+      throw (0, ks.j)("ColorCurves")
+    }, hs._TextureParser = (ss, Cs, ts) => {
+      throw (0, ks.j)("Texture")
     }
   },
-  43473: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => as
+  43538: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => os
     });
-    var Ps = qs(43434);
-    class as {
+    var ks = ts(43492);
+    class os {
       get min() {
         return this._min
       }
@@ -6075,47 +6075,47 @@ export const modules = {
         this._startMonitoringTime = 0, this._min = 0, this._max = 0, this._hasResult = !1, this._hasCurrentValue = !1, this._average = 0, this._lastSecAverage = 0, this._current = 0, this._totalValueCount = 0, this._totalAccumulated = 0, this._lastSecAccumulated = 0, this._lastSecTime = 0, this._lastSecValueCount = 0
       }
       fetchNewFrame() {
-        this._totalValueCount++, this._current = 0, this._hasCurrentValue = as.Enabled, this._lastSecValueCount++
+        this._totalValueCount++, this._current = 0, this._hasCurrentValue = os.Enabled, this._lastSecValueCount++
       }
-      addCount(ss, Ms) {
-        as.Enabled && (this._current += ss, this._hasCurrentValue = !0, Ms && this._fetchResult())
+      addCount(ss, Cs) {
+        os.Enabled && (this._current += ss, this._hasCurrentValue = !0, Cs && this._fetchResult())
       }
       beginMonitoring() {
-        as.Enabled && (this._startMonitoringTime = Ps.b.Now)
+        os.Enabled && (this._startMonitoringTime = ks.b.Now)
       }
       endMonitoring() {
         let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        if (!as.Enabled) return;
+        if (!os.Enabled) return;
         ss && this.fetchNewFrame();
-        const Ms = Ps.b.Now;
-        this._current = Ms - this._startMonitoringTime, this._hasCurrentValue = !0, ss && this._fetchResult()
+        const Cs = ks.b.Now;
+        this._current = Cs - this._startMonitoringTime, this._hasCurrentValue = !0, ss && this._fetchResult()
       }
-      dX() {
+      mx() {
         this._fetchResult()
       }
       _fetchResult() {
         if (!this._hasCurrentValue) return;
         this._totalAccumulated += this._current, this._lastSecAccumulated += this._current, this._hasResult ? (this._min = Math.min(this._min, this._current), this._max = Math.max(this._max, this._current)) : (this._min = this._current, this._max = this._current, this._hasResult = !0), this._average = this._totalAccumulated / this._totalValueCount;
-        const ss = Ps.b.Now;
+        const ss = ks.b.Now;
         ss - this._lastSecTime > 1e3 && (this._lastSecAverage = this._lastSecAccumulated / this._lastSecValueCount, this._lastSecTime = ss, this._lastSecAccumulated = 0, this._lastSecValueCount = 0)
       }
     }
-    as.Enabled = !0
+    os.Enabled = !0
   },
-  43646: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => as,
-      e: () => Ps
+  43692: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => os,
+      d: () => ks
     });
-    class Ps {
+    class ks {
       constructor(ss) {
-        this.length = 0, this.data = new Array(ss), this._id = Ps._GlobalId++
+        this.length = 0, this.data = new Array(ss), this._id = ks._GlobalId++
       }
       push(ss) {
         this.data[this.length++] = ss, this.length > this.data.length && (this.data.length *= 2)
       }
       forEach(ss) {
-        for (let Ms = 0; Ms < this.length; Ms++) ss(this.data[Ms])
+        for (let Cs = 0; Cs < this.length; Cs++) ss(this.data[Cs])
       }
       sort(ss) {
         this.data.sort(ss)
@@ -6129,19 +6129,19 @@ export const modules = {
       concat(ss) {
         if (0 !== ss.length) {
           this.length + ss.length > this.data.length && (this.data.length = 2 * (this.length + ss.length));
-          for (let Ms = 0; Ms < ss.length; Ms++) this.data[this.length++] = (ss.data || ss)[Ms]
+          for (let Cs = 0; Cs < ss.length; Cs++) this.data[this.length++] = (ss.data || ss)[Cs]
         }
       }
       indexOf(ss) {
-        const Ms = this.data.indexOf(ss);
-        return Ms >= this.length ? -1 : Ms
+        const Cs = this.data.indexOf(ss);
+        return Cs >= this.length ? -1 : Cs
       }
       contains(ss) {
         return -1 !== this.indexOf(ss)
       }
     }
-    Ps._GlobalId = 0;
-    class as extends Ps {
+    ks._GlobalId = 0;
+    class os extends ks {
       constructor() {
         super(...arguments), this._duplicateId = 0
       }
@@ -6157,322 +6157,322 @@ export const modules = {
       concatWithNoDuplicate(ss) {
         if (0 !== ss.length) {
           this.length + ss.length > this.data.length && (this.data.length = 2 * (this.length + ss.length));
-          for (let Ms = 0; Ms < ss.length; Ms++) {
-            const qs = (ss.data || ss)[Ms];
-            this.pushNoDuplicate(qs)
+          for (let Cs = 0; Cs < ss.length; Cs++) {
+            const ts = (ss.data || ss)[Cs];
+            this.pushNoDuplicate(ts)
           }
         }
       }
     }
   },
-  43561: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => as
+  43616: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => os
     });
-    class Ps {
-      static Eval(ss, Ms) {
-        return "true" === (ss = ss.match(/\([^()]*\)/g) ? ss.replace(/\([^()]*\)/g, (ss => (ss = ss.slice(1, ss.length - 1), Ps._HandleParenthesisContent(ss, Ms)))) : Ps._HandleParenthesisContent(ss, Ms)) || "false" !== ss && Ps.Eval(ss, Ms)
+    class ks {
+      static Eval(ss, Cs) {
+        return "true" === (ss = ss.match(/\([^()]*\)/g) ? ss.replace(/\([^()]*\)/g, (ss => (ss = ss.slice(1, ss.length - 1), ks._HandleParenthesisContent(ss, Cs)))) : ks._HandleParenthesisContent(ss, Cs)) || "false" !== ss && ks.Eval(ss, Cs)
       }
-      static _HandleParenthesisContent(ss, Ms) {
-        let qs;
-        Ms = Ms || (ss => "true" === ss);
-        const as = ss.split("||");
-        for (const Ys in as)
-          if (Object.prototype.hasOwnProperty.call(as, Ys)) {
-            let ss = Ps._SimplifyNegation(as[Ys].trim());
-            const bs = ss.split("&&");
-            if (bs.length > 1)
-              for (let as = 0; as < bs.length; ++as) {
-                const Ys = Ps._SimplifyNegation(bs[as].trim());
-                if (qs = "true" !== Ys && "false" !== Ys ? "!" === Ys[0] ? !Ms(Ys.substring(1)) : Ms(Ys) : "true" === Ys, !qs) {
+      static _HandleParenthesisContent(ss, Cs) {
+        let ts;
+        Cs = Cs || (ss => "true" === ss);
+        const os = ss.split("||");
+        for (const Es in os)
+          if (Object.prototype.hasOwnProperty.call(os, Es)) {
+            let ss = ks._SimplifyNegation(os[Es].trim());
+            const Ps = ss.split("&&");
+            if (Ps.length > 1)
+              for (let os = 0; os < Ps.length; ++os) {
+                const Es = ks._SimplifyNegation(Ps[os].trim());
+                if (ts = "true" !== Es && "false" !== Es ? "!" === Es[0] ? !Cs(Es.substring(1)) : Cs(Es) : "true" === Es, !ts) {
                   ss = "false";
                   break
                 }
               }
-            if (qs || "true" === ss) {
-              qs = !0;
+            if (ts || "true" === ss) {
+              ts = !0;
               break
             }
-            qs = "true" !== ss && "false" !== ss ? "!" === ss[0] ? !Ms(ss.substring(1)) : Ms(ss) : "true" === ss
-          } return qs ? "true" : "false"
+            ts = "true" !== ss && "false" !== ss ? "!" === ss[0] ? !Cs(ss.substring(1)) : Cs(ss) : "true" === ss
+          } return ts ? "true" : "false"
       }
       static _SimplifyNegation(ss) {
         return "!true" === (ss = (ss = ss.replace(/^[\s!]+/, (ss => (ss = ss.replace(/[\s]/g, (() => ""))).length % 2 ? "!" : ""))).trim()) ? ss = "false" : "!false" === ss && (ss = "true"), ss
       }
     }
-    class as {
+    class os {
       static EnableFor(ss) {
-        ss._tags = ss._tags || {}, ss.hasTags = () => as.HasTags(ss), ss.addTags = Ms => as.AddTagsTo(ss, Ms), ss.removeTags = Ms => as.RemoveTagsFrom(ss, Ms), ss.matchesTagsQuery = Ms => as.MatchesQuery(ss, Ms)
+        ss._tags = ss._tags || {}, ss.hasTags = () => os.HasTags(ss), ss.addTags = Cs => os.AddTagsTo(ss, Cs), ss.removeTags = Cs => os.RemoveTagsFrom(ss, Cs), ss.matchesTagsQuery = Cs => os.MatchesQuery(ss, Cs)
       }
       static DisableFor(ss) {
         delete ss._tags, delete ss.hasTags, delete ss.addTags, delete ss.removeTags, delete ss.matchesTagsQuery
       }
       static HasTags(ss) {
         if (!ss._tags) return !1;
-        const Ms = ss._tags;
-        for (const qs in Ms)
-          if (Object.prototype.hasOwnProperty.call(Ms, qs)) return !0;
+        const Cs = ss._tags;
+        for (const ts in Cs)
+          if (Object.prototype.hasOwnProperty.call(Cs, ts)) return !0;
         return !1
       }
       static GetTags(ss) {
-        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
         if (!ss._tags) return null;
-        if (Ms) {
-          const Ms = [];
-          for (const qs in ss._tags) Object.prototype.hasOwnProperty.call(ss._tags, qs) && !0 === ss._tags[qs] && Ms.push(qs);
-          return Ms.join(" ")
+        if (Cs) {
+          const Cs = [];
+          for (const ts in ss._tags) Object.prototype.hasOwnProperty.call(ss._tags, ts) && !0 === ss._tags[ts] && Cs.push(ts);
+          return Cs.join(" ")
         }
         return ss._tags
       }
-      static AddTagsTo(ss, Ms) {
-        if (!Ms) return;
-        if ("string" !== typeof Ms) return;
-        const qs = Ms.split(" ");
-        for (const Ps of qs) as._AddTagTo(ss, Ps)
+      static AddTagsTo(ss, Cs) {
+        if (!Cs) return;
+        if ("string" !== typeof Cs) return;
+        const ts = Cs.split(" ");
+        for (const ks of ts) os._AddTagTo(ss, ks)
       }
-      static _AddTagTo(ss, Ms) {
-        "" !== (Ms = Ms.trim()) && "true" !== Ms && "false" !== Ms && (Ms.match(/[\s]/) || Ms.match(/^([!]|([|]|[&]){2})/) || (as.EnableFor(ss), ss._tags[Ms] = !0))
+      static _AddTagTo(ss, Cs) {
+        "" !== (Cs = Cs.trim()) && "true" !== Cs && "false" !== Cs && (Cs.match(/[\s]/) || Cs.match(/^([!]|([|]|[&]){2})/) || (os.EnableFor(ss), ss._tags[Cs] = !0))
       }
-      static RemoveTagsFrom(ss, Ms) {
-        if (!as.HasTags(ss)) return;
-        const qs = Ms.split(" ");
-        for (const Ps in qs) as._RemoveTagFrom(ss, qs[Ps])
+      static RemoveTagsFrom(ss, Cs) {
+        if (!os.HasTags(ss)) return;
+        const ts = Cs.split(" ");
+        for (const ks in ts) os._RemoveTagFrom(ss, ts[ks])
       }
-      static _RemoveTagFrom(ss, Ms) {
-        delete ss._tags[Ms]
+      static _RemoveTagFrom(ss, Cs) {
+        delete ss._tags[Cs]
       }
-      static MatchesQuery(ss, Ms) {
-        return void 0 === Ms || ("" === Ms ? as.HasTags(ss) : Ps.Eval(Ms, (Ms => as.HasTags(ss) && ss._tags[Ms])))
+      static MatchesQuery(ss, Cs) {
+        return void 0 === Cs || ("" === Cs ? os.HasTags(ss) : ks.Eval(Cs, (Cs => os.HasTags(ss) && ss._tags[Cs])))
       }
     }
   },
-  43686: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ys
+  43722: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es
     });
-    var Ps = qs(43680),
-      as = qs(40093);
-    class Ys {
+    var ks = ts(43716),
+      os = ts(40199);
+    class Es {
       constructor(ss) {
-        this._vertexBuffers = {}, this._activePostProcesses = [], this.onBeforeRenderObservable = new as.d, this._scene = ss
+        this._vertexBuffers = {}, this._activePostProcesses = [], this.onBeforeRenderObservable = new os.e, this._scene = ss
       }
       _prepareBuffers() {
-        if (this._vertexBuffers[Ps.g.PositionKind]) return;
+        if (this._vertexBuffers[ks.m.PositionKind]) return;
         const ss = [];
-        ss.push(1, 1), ss.push(-1, 1), ss.push(-1, -1), ss.push(1, -1), this._vertexBuffers[Ps.g.PositionKind] = new Ps.g(this._scene.hB(), ss, Ps.g.PositionKind, !1, !1, 2), this._buildIndexBuffer()
+        ss.push(1, 1), ss.push(-1, 1), ss.push(-1, -1), ss.push(1, -1), this._vertexBuffers[ks.m.PositionKind] = new ks.m(this._scene.zH(), ss, ks.m.PositionKind, !1, !1, 2), this._buildIndexBuffer()
       }
       _buildIndexBuffer() {
         const ss = [];
-        ss.push(0), ss.push(1), ss.push(2), ss.push(0), ss.push(2), ss.push(3), this._indexBuffer = this._scene.hB().createIndexBuffer(ss)
+        ss.push(0), ss.push(1), ss.push(2), ss.push(0), ss.push(2), ss.push(3), this._indexBuffer = this._scene.zH().createIndexBuffer(ss)
       }
       _getActivePostProcesses(ss) {
-        const Ms = this._activePostProcesses;
-        Ms.length = 0;
-        for (let qs = 0; qs < ss.length; qs++) {
-          const Ps = ss[qs];
-          Ps && Ms.push(Ps)
+        const Cs = this._activePostProcesses;
+        Cs.length = 0;
+        for (let ts = 0; ts < ss.length; ts++) {
+          const ks = ss[ts];
+          ks && Cs.push(ks)
         }
-        return Ms
+        return Cs
       }
       _rebuild() {
-        const ss = this._vertexBuffers[Ps.g.PositionKind];
+        const ss = this._vertexBuffers[ks.m.PositionKind];
         ss && (ss._rebuild(), this._buildIndexBuffer())
       }
       _prepareFrame() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const qs = this._scene.activeCamera;
-        return !!qs && (Ms = Ms || this._getActivePostProcesses(qs._postProcesses), !(!Ms || 0 === Ms.length || !this._scene.postProcessesEnabled) && (Ms[0].activate(qs, ss, null !== Ms && void 0 !== Ms), !0))
+          Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const ts = this._scene.activeCamera;
+        return !!ts && (Cs = Cs || this._getActivePostProcesses(ts._postProcesses), !(!Cs || 0 === Cs.length || !this._scene.postProcessesEnabled) && (Cs[0].activate(ts, ss, null !== Cs && void 0 !== Cs), !0))
       }
       directRender(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
-          Ys = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : ss.length;
-        const gs = this._scene.hB();
-        for (let vs = 0; vs < bs; vs++) {
-          vs < ss.length - 1 ? ss[vs + 1].activate(this._scene.activeCamera || this._scene, Ms?.texture) : (Ms ? gs.bindFramebuffer(Ms, Ps, void 0, void 0, qs, as) : Ys || gs.restoreDefaultFramebuffer(), gs._debugInsertMarker?.(`post process ${ss[vs].name} output`));
-          const bs = ss[vs],
-            Fs = bs.apply();
-          Fs && (bs.onBeforeRenderObservable.notifyObservers(Fs), this._prepareBuffers(), gs.bindBuffers(this._vertexBuffers, this._indexBuffer, Fs), gs.drawElementsType(0, 0, 6), bs.onAfterRenderObservable.notifyObservers(Fs))
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
+          Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          Ps = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : ss.length;
+        const Os = this._scene.zH();
+        for (let zs = 0; zs < Ps; zs++) {
+          zs < ss.length - 1 ? ss[zs + 1].activate(this._scene.activeCamera || this._scene, Cs?.texture) : (Cs ? Os.bindFramebuffer(Cs, ks, void 0, void 0, ts, os) : Es || Os.restoreDefaultFramebuffer(), Os._debugInsertMarker?.(`post process ${ss[zs].name} output`));
+          const Ps = ss[zs],
+            hs = Ps.apply();
+          hs && (Ps.onBeforeRenderObservable.notifyObservers(hs), this._prepareBuffers(), Os.bindBuffers(this._vertexBuffers, this._indexBuffer, hs), Os.drawElementsType(0, 0, 6), Ps.onAfterRenderObservable.notifyObservers(hs))
         }
-        gs.setDepthBuffer(!0), gs.setDepthWrite(!0)
+        Os.setDepthBuffer(!0), Os.setDepthWrite(!0)
       }
-      _finalizeFrame(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Ys = this._scene.activeCamera;
-        if (!Ys) return;
-        if (this.onBeforeRenderObservable.notifyObservers(this), 0 === (Ps = Ps || this._getActivePostProcesses(Ys._postProcesses)).length || !this._scene.postProcessesEnabled) return;
-        const bs = this._scene.hB();
-        for (let gs = 0, vs = Ps.length; gs < vs; gs++) {
-          const Fs = Ps[gs];
-          if (gs < vs - 1 ? Fs._outputTexture = Ps[gs + 1].activate(Ys, Ms?.texture) : (Ms ? (bs.bindFramebuffer(Ms, qs, void 0, void 0, as), Fs._outputTexture = Ms) : (bs.restoreDefaultFramebuffer(), Fs._outputTexture = null), bs._debugInsertMarker?.(`post process ${Ps[gs].name} output`)), ss) break;
-          const zs = Fs.apply();
-          zs && (Fs.onBeforeRenderObservable.notifyObservers(zs), this._prepareBuffers(), bs.bindBuffers(this._vertexBuffers, this._indexBuffer, zs), bs.drawElementsType(0, 0, 6), Fs.onAfterRenderObservable.notifyObservers(zs))
+      _finalizeFrame(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Es = this._scene.activeCamera;
+        if (!Es) return;
+        if (this.onBeforeRenderObservable.notifyObservers(this), 0 === (ks = ks || this._getActivePostProcesses(Es._postProcesses)).length || !this._scene.postProcessesEnabled) return;
+        const Ps = this._scene.zH();
+        for (let Os = 0, zs = ks.length; Os < zs; Os++) {
+          const hs = ks[Os];
+          if (Os < zs - 1 ? hs._outputTexture = ks[Os + 1].activate(Es, Cs?.texture) : (Cs ? (Ps.bindFramebuffer(Cs, ts, void 0, void 0, os), hs._outputTexture = Cs) : (Ps.restoreDefaultFramebuffer(), hs._outputTexture = null), Ps._debugInsertMarker?.(`post process ${ks[Os].name} output`)), ss) break;
+          const ps = hs.apply();
+          ps && (hs.onBeforeRenderObservable.notifyObservers(ps), this._prepareBuffers(), Ps.bindBuffers(this._vertexBuffers, this._indexBuffer, ps), Ps.drawElementsType(0, 0, 6), hs.onAfterRenderObservable.notifyObservers(ps))
         }
-        bs.setDepthBuffer(!0), bs.setDepthWrite(!0), bs.setAlphaMode(0)
+        Ps.setDepthBuffer(!0), Ps.setDepthWrite(!0), Ps.setAlphaMode(0)
       }
       dispose() {
-        const ss = this._vertexBuffers[Ps.g.PositionKind];
-        ss && (ss.dispose(), this._vertexBuffers[Ps.g.PositionKind] = null), this._indexBuffer && (this._scene.hB()._releaseBuffer(this._indexBuffer), this._indexBuffer = null)
+        const ss = this._vertexBuffers[ks.m.PositionKind];
+        ss && (ss.dispose(), this._vertexBuffers[ks.m.PositionKind] = null), this._indexBuffer && (this._scene.zH()._releaseBuffer(this._indexBuffer), this._indexBuffer = null)
       }
     }
   },
-  43705: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Fs
+  43734: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => hs
     });
-    var Ps = qs(43646),
-      as = qs(40067);
-    const Ys = [],
-      bs = [];
-    let gs = !1;
+    var ks = ts(43692),
+      os = ts(40170);
+    const Es = [],
+      Ps = [];
+    let Os = !1;
 
-    function vs(ss, Ms) {
-      for (; ss.length < Ms;) ss.push(void 0)
+    function zs(ss, Cs) {
+      for (; ss.length < Cs;) ss.push(void 0)
     }
-    class Fs {
+    class hs {
       set opaqueSortCompareFn(ss) {
-        this._opaqueSortCompareFn = ss || Fs.PainterSortCompare, this._renderOpaque = this._renderOpaqueSorted
+        this._opaqueSortCompareFn = ss || hs.PainterSortCompare, this._renderOpaque = this._renderOpaqueSorted
       }
       set alphaTestSortCompareFn(ss) {
-        this._alphaTestSortCompareFn = ss || Fs.PainterSortCompare, this._renderAlphaTest = this._renderAlphaTestSorted
+        this._alphaTestSortCompareFn = ss || hs.PainterSortCompare, this._renderAlphaTest = this._renderAlphaTestSorted
       }
       set transparentSortCompareFn(ss) {
-        this._transparentSortCompareFn = ss || Fs.defaultTransparentSortCompare, this._renderTransparent = this._renderTransparentSorted
+        this._transparentSortCompareFn = ss || hs.defaultTransparentSortCompare, this._renderTransparent = this._renderTransparentSorted
       }
-      constructor(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Ys = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        this.index = ss, this._opaqueSubMeshes = new Ps.e(256), this._transparentSubMeshes = new Ps.e(256), this._alphaTestSubMeshes = new Ps.e(256), this._depthOnlySubMeshes = new Ps.e(256), this._particleSystems = new Ps.e(256), this._spriteManagers = new Ps.e(256), this._empty = !0, this._edgesRenderers = new Ps.b(16), this.disableDepthPrePass = !1, this._scene = Ms, this.opaqueSortCompareFn = qs, this.alphaTestSortCompareFn = as, this.transparentSortCompareFn = Ys
+      constructor(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          os = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Es = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        this.index = ss, this._opaqueSubMeshes = new ks.d(256), this._transparentSubMeshes = new ks.d(256), this._alphaTestSubMeshes = new ks.d(256), this._depthOnlySubMeshes = new ks.d(256), this._particleSystems = new ks.d(256), this._spriteManagers = new ks.d(256), this._empty = !0, this._edgesRenderers = new ks.c(16), this.disableDepthPrePass = !1, this._scene = Cs, this.opaqueSortCompareFn = ts, this.alphaTestSortCompareFn = os, this.transparentSortCompareFn = Es
       }
-      render(ss, Ms, qs, Ps) {
-        let as = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Ys = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          bs = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          gs = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          vs = arguments.length > 8 ? arguments[8] : void 0;
+      render(ss, Cs, ts, ks) {
+        let os = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          Es = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Ps = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          Os = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          zs = arguments.length > 8 ? arguments[8] : void 0;
         if (ss) return void ss(this._opaqueSubMeshes, this._alphaTestSubMeshes, this._transparentSubMeshes, this._depthOnlySubMeshes);
-        const Fs = this._scene.hB();
-        as && 0 !== this._depthOnlySubMeshes.length && (Fs.setColorWrite(!1), this._renderAlphaTest(this._depthOnlySubMeshes), Fs.setColorWrite(!0)), Ys && 0 !== this._opaqueSubMeshes.length && this._renderOpaque(this._opaqueSubMeshes), bs && 0 !== this._alphaTestSubMeshes.length && this._renderAlphaTest(this._alphaTestSubMeshes);
-        const zs = Fs.getStencilBuffer();
-        if (Fs.setStencilBuffer(!1), Ms && this._renderSprites(), qs && this._renderParticles(Ps), this.onBeforeTransparentRendering && this.onBeforeTransparentRendering(), gs && (vs || 0 !== this._transparentSubMeshes.length || this._scene.useOrderIndependentTransparency)) {
-          if (Fs.setStencilBuffer(zs), vs) vs(this._transparentSubMeshes, this);
+        const hs = this._scene.zH();
+        os && 0 !== this._depthOnlySubMeshes.length && (hs.setColorWrite(!1), this._renderAlphaTest(this._depthOnlySubMeshes), hs.setColorWrite(!0)), Es && 0 !== this._opaqueSubMeshes.length && this._renderOpaque(this._opaqueSubMeshes), Ps && 0 !== this._alphaTestSubMeshes.length && this._renderAlphaTest(this._alphaTestSubMeshes);
+        const ps = hs.getStencilBuffer();
+        if (hs.setStencilBuffer(!1), Cs && this._renderSprites(), ts && this._renderParticles(ks), this.onBeforeTransparentRendering && this.onBeforeTransparentRendering(), Os && (zs || 0 !== this._transparentSubMeshes.length || this._scene.useOrderIndependentTransparency)) {
+          if (hs.setStencilBuffer(ps), zs) zs(this._transparentSubMeshes, this);
           else if (this._scene.useOrderIndependentTransparency) {
             const ss = this._scene.depthPeelingRenderer.render(this._transparentSubMeshes);
             ss.length && this._renderTransparent(ss)
           } else this._renderTransparent(this._transparentSubMeshes);
-          Fs.setAlphaMode(0)
+          hs.setAlphaMode(0)
         }
-        if (Fs.setStencilBuffer(!1), Ys && this._edgesRenderers.length) {
+        if (hs.setStencilBuffer(!1), Es && this._edgesRenderers.length) {
           for (let ss = 0; ss < this._edgesRenderers.length; ss++) this._edgesRenderers.data[ss].render();
-          Fs.setAlphaMode(0)
+          hs.setAlphaMode(0)
         }
-        Fs.setStencilBuffer(zs)
+        hs.setStencilBuffer(ps)
       }
       _renderOpaqueSorted(ss) {
-        Fs._RenderSorted(ss, this._opaqueSortCompareFn, this._scene.activeCamera, !1, this.disableDepthPrePass)
+        hs._RenderSorted(ss, this._opaqueSortCompareFn, this._scene.activeCamera, !1, this.disableDepthPrePass)
       }
       _renderAlphaTestSorted(ss) {
-        Fs._RenderSorted(ss, this._alphaTestSortCompareFn, this._scene.activeCamera, !1, this.disableDepthPrePass)
+        hs._RenderSorted(ss, this._alphaTestSortCompareFn, this._scene.activeCamera, !1, this.disableDepthPrePass)
       }
       _renderTransparentSorted(ss) {
-        Fs._RenderSorted(ss, this._transparentSortCompareFn, this._scene.activeCamera, !0, this.disableDepthPrePass)
+        hs._RenderSorted(ss, this._transparentSortCompareFn, this._scene.activeCamera, !0, this.disableDepthPrePass)
       }
-      static _RenderSorted(ss, Ms, qs, Ps, Ys) {
-        let zs, Xs = 0;
-        const ds = qs ? qs.globalPosition : Fs._ZeroVector;
-        if (Ps && Ms !== Fs.PainterSortCompare)
-          for (; Xs < ss.length; Xs++) zs = ss.data[Xs], zs._alphaIndex = zs.getMesh().alphaIndex, zs._distanceToCamera = as.l.Distance(zs.mw().Yzs.centerWorld, ds);
-        const os = ss.length;
-        let Bs = ss.data;
-        const Os = os !== Bs.length && !gs;
-        if (Os) {
-          for (gs = !0, vs(bs, os), Xs = 0; Xs < os; Xs++) bs[Xs] = Bs[Xs];
-          Bs = bs
-        } else os !== Bs.length && (Bs = Bs.slice(0, os));
+      static _RenderSorted(ss, Cs, ts, ks, Es) {
+        let ps, xs = 0;
+        const Ds = ts ? ts.globalPosition : hs._ZeroVector;
+        if (ks && Cs !== hs.PainterSortCompare)
+          for (; xs < ss.length; xs++) ps = ss.data[xs], ps._alphaIndex = ps.getMesh().alphaIndex, ps._distanceToCamera = os.r.Distance(ps.P_().Vps.centerWorld, Ds);
+        const qs = ss.length;
+        let fs = ss.data;
+        const Hs = qs !== fs.length && !Os;
+        if (Hs) {
+          for (Os = !0, zs(Ps, qs), xs = 0; xs < qs; xs++) Ps[xs] = fs[xs];
+          fs = Ps
+        } else qs !== fs.length && (fs = fs.slice(0, qs));
         try {
-          Ms && Fs._StableSort(Bs, os, Ms), Fs._DrawSorted(Bs, os, Ps, Ys)
+          Cs && hs._StableSort(fs, qs, Cs), hs._DrawSorted(fs, qs, ks, Es)
         } finally {
-          Os && (bs.fill(void 0, 0, os), gs = !1)
+          Hs && (Ps.fill(void 0, 0, qs), Os = !1)
         }
       }
-      static _DrawSorted(ss, Ms, qs, Ps) {
-        let as;
-        const Ys = ss[0].getMesh().kN();
-        for (let bs = 0; bs < Ms; bs++) {
-          if (as = ss[bs], Ys._activeMeshesFrozenButKeepClipping && !as.isInFrustum(Ys._frustumPlanes)) continue;
-          let Ms = !1;
-          if (qs) {
-            const ss = as.rB();
-            if (ss && ss.needDepthPrePass && !Ps) {
-              Ms = !0;
-              const qs = ss.kN().hB();
-              qs.setColorWrite(!1), qs.setAlphaMode(0), as.render(!1), qs.setColorWrite(!0)
+      static _DrawSorted(ss, Cs, ts, ks) {
+        let os;
+        const Es = ss[0].getMesh().JY();
+        for (let Ps = 0; Ps < Cs; Ps++) {
+          if (os = ss[Ps], Es._activeMeshesFrozenButKeepClipping && !os.isInFrustum(Es._frustumPlanes)) continue;
+          let Cs = !1;
+          if (ts) {
+            const ss = os.qH();
+            if (ss && ss.needDepthPrePass && !ks) {
+              Cs = !0;
+              const ts = ss.JY().zH();
+              ts.setColorWrite(!1), ts.setAlphaMode(0), os.render(!1), ts.setColorWrite(!0)
             }
           }
-          const gs = as._renderingMesh;
-          !Ms && gs._renderRunFollower(as, qs) || as.render(qs)
+          const Os = os._renderingMesh;
+          !Cs && Os._renderRunFollower(os, ts) || os.render(ts)
         }
       }
-      static _StableSort(ss, Ms, qs) {
-        for (let Ps = 0; Ps < Ms; Ps += 16) {
-          const as = Math.min(Ps + 16, Ms);
-          for (let Ms = Ps + 1; Ms < as; Ms++) {
-            const as = ss[Ms];
-            let Ys = Ps,
-              bs = Ms;
-            for (; Ys < bs;) {
-              const Ms = Ys + bs >>> 1;
-              qs(as, ss[Ms]) < 0 ? bs = Ms : Ys = Ms + 1
+      static _StableSort(ss, Cs, ts) {
+        for (let ks = 0; ks < Cs; ks += 16) {
+          const os = Math.min(ks + 16, Cs);
+          for (let Cs = ks + 1; Cs < os; Cs++) {
+            const os = ss[Cs];
+            let Es = ks,
+              Ps = Cs;
+            for (; Es < Ps;) {
+              const Cs = Es + Ps >>> 1;
+              ts(os, ss[Cs]) < 0 ? Ps = Cs : Es = Cs + 1
             }
-            for (let qs = Ms; qs > Ys; qs--) ss[qs] = ss[qs - 1];
-            ss[Ys] = as
+            for (let ts = Cs; ts > Es; ts--) ss[ts] = ss[ts - 1];
+            ss[Es] = os
           }
         }
-        if (!(Ms <= 16)) {
-          vs(Ys, Ms);
+        if (!(Cs <= 16)) {
+          zs(Es, Cs);
           try {
-            let Ps = ss,
-              as = Ys;
-            for (let ss = 16; ss < Ms; ss *= 2) {
-              for (let bs = 0; bs < Ms; bs += 2 * ss) {
-                const Ys = Math.min(bs + ss, Ms),
-                  gs = Math.min(bs + 2 * ss, Ms);
-                let vs = bs,
-                  Fs = Ys,
-                  zs = bs;
-                if (Ys < gs && qs(Ps[Ys], Ps[Ys - 1]) < 0)
-                  for (; vs < Ys && Fs < gs;) as[zs++] = qs(Ps[Fs], Ps[vs]) < 0 ? Ps[Fs++] : Ps[vs++];
-                for (; vs < Ys;) as[zs++] = Ps[vs++];
-                for (; Fs < gs;) as[zs++] = Ps[Fs++]
+            let ks = ss,
+              os = Es;
+            for (let ss = 16; ss < Cs; ss *= 2) {
+              for (let Ps = 0; Ps < Cs; Ps += 2 * ss) {
+                const Es = Math.min(Ps + ss, Cs),
+                  Os = Math.min(Ps + 2 * ss, Cs);
+                let zs = Ps,
+                  hs = Es,
+                  ps = Ps;
+                if (Es < Os && ts(ks[Es], ks[Es - 1]) < 0)
+                  for (; zs < Es && hs < Os;) os[ps++] = ts(ks[hs], ks[zs]) < 0 ? ks[hs++] : ks[zs++];
+                for (; zs < Es;) os[ps++] = ks[zs++];
+                for (; hs < Os;) os[ps++] = ks[hs++]
               }
-              const Ys = as;
-              as = Ps, Ps = Ys
+              const Es = os;
+              os = ks, ks = Es
             }
-            if (Ps !== ss)
-              for (let qs = 0; qs < Ms; qs++) ss[qs] = Ps[qs]
+            if (ks !== ss)
+              for (let ts = 0; ts < Cs; ts++) ss[ts] = ks[ts]
           } finally {
-            Ys.fill(void 0, 0, Ms)
+            Es.fill(void 0, 0, Cs)
           }
         }
       }
-      static defaultTransparentSortCompare(ss, Ms) {
-        return ss._alphaIndex > Ms._alphaIndex ? 1 : ss._alphaIndex < Ms._alphaIndex ? -1 : Fs.backToFrontSortCompare(ss, Ms)
+      static defaultTransparentSortCompare(ss, Cs) {
+        return ss._alphaIndex > Cs._alphaIndex ? 1 : ss._alphaIndex < Cs._alphaIndex ? -1 : hs.backToFrontSortCompare(ss, Cs)
       }
-      static backToFrontSortCompare(ss, Ms) {
-        return ss._distanceToCamera < Ms._distanceToCamera ? 1 : ss._distanceToCamera > Ms._distanceToCamera ? -1 : 0
+      static backToFrontSortCompare(ss, Cs) {
+        return ss._distanceToCamera < Cs._distanceToCamera ? 1 : ss._distanceToCamera > Cs._distanceToCamera ? -1 : 0
       }
-      static frontToBackSortCompare(ss, Ms) {
-        return ss._distanceToCamera < Ms._distanceToCamera ? -1 : ss._distanceToCamera > Ms._distanceToCamera ? 1 : 0
+      static frontToBackSortCompare(ss, Cs) {
+        return ss._distanceToCamera < Cs._distanceToCamera ? -1 : ss._distanceToCamera > Cs._distanceToCamera ? 1 : 0
       }
-      static PainterSortCompare(ss, Ms) {
-        const qs = ss.getMesh(),
-          Ps = Ms.getMesh();
-        return qs.material && Ps.material ? qs.material.uniqueId - Ps.material.uniqueId : qs.uniqueId - Ps.uniqueId
+      static PainterSortCompare(ss, Cs) {
+        const ts = ss.getMesh(),
+          ks = Cs.getMesh();
+        return ts.material && ks.material ? ts.material.uniqueId - ks.material.uniqueId : ts.uniqueId - ks.uniqueId
       }
       prepare() {
         this._opaqueSubMeshes.reset(), this._transparentSubMeshes.reset(), this._alphaTestSubMeshes.reset(), this._depthOnlySubMeshes.reset(), this._particleSystems.reset(), this.prepareSprites(), this._edgesRenderers.reset(), this._empty = !0
@@ -6483,8 +6483,8 @@ export const modules = {
       dispose() {
         this._opaqueSubMeshes.dispose(), this._transparentSubMeshes.dispose(), this._alphaTestSubMeshes.dispose(), this._depthOnlySubMeshes.dispose(), this._particleSystems.dispose(), this._spriteManagers.dispose(), this._edgesRenderers.dispose()
       }
-      dispatch(ss, Ms, qs) {
-        void 0 === Ms && (Ms = ss.getMesh()), void 0 === qs && (qs = ss.rB()), null !== qs && void 0 !== qs && (qs.needAlphaBlendingForMesh(Ms) ? this._transparentSubMeshes.push(ss) : qs.needAlphaTestingForMesh(Ms) ? (qs.needDepthPrePass && !this.disableDepthPrePass && this._depthOnlySubMeshes.push(ss), this._alphaTestSubMeshes.push(ss)) : (qs.needDepthPrePass && !this.disableDepthPrePass && this._depthOnlySubMeshes.push(ss), this._opaqueSubMeshes.push(ss)), Ms._renderingGroup = this, Ms._edgesRenderer && Ms.isEnabled() && Ms.isVisible && Ms._edgesRenderer.isEnabled && this._edgesRenderers.pushNoDuplicate(Ms._edgesRenderer), this._empty = !1)
+      dispatch(ss, Cs, ts) {
+        void 0 === Cs && (Cs = ss.getMesh()), void 0 === ts && (ts = ss.qH()), null !== ts && void 0 !== ts && (ts.needAlphaBlendingForMesh(Cs) ? this._transparentSubMeshes.push(ss) : ts.needAlphaTestingForMesh(Cs) ? (ts.needDepthPrePass && !this.disableDepthPrePass && this._depthOnlySubMeshes.push(ss), this._alphaTestSubMeshes.push(ss)) : (ts.needDepthPrePass && !this.disableDepthPrePass && this._depthOnlySubMeshes.push(ss), this._opaqueSubMeshes.push(ss)), Cs._renderingGroup = this, Cs._edgesRenderer && Cs.isEnabled() && Cs.isVisible && Cs._edgesRenderer.isEnabled && this._edgesRenderers.pushNoDuplicate(Cs._edgesRenderer), this._empty = !1)
       }
       dispatchSprites(ss) {
         this._spriteManagers.push(ss), this._empty = !1
@@ -6494,13 +6494,13 @@ export const modules = {
       }
       _renderParticles(ss) {
         if (0 === this._particleSystems.length) return;
-        const Ms = this._scene.activeCamera;
+        const Cs = this._scene.activeCamera;
         this._scene.onBeforeParticlesRenderingObservable.notifyObservers(this._scene);
-        for (let qs = 0; qs < this._particleSystems.length; qs++) {
-          const Ps = this._particleSystems.data[qs];
-          if (0 === (Ms && Ms.layerMask & Ps.layerMask)) continue;
-          const as = Ps.emitter;
-          as.position && ss && -1 === ss.indexOf(as) || this._scene._activeParticles.addCount(Ps.render(), !1)
+        for (let ts = 0; ts < this._particleSystems.length; ts++) {
+          const ks = this._particleSystems.data[ts];
+          if (0 === (Cs && Cs.layerMask & ks.layerMask)) continue;
+          const os = ks.emitter;
+          os.position && ss && -1 === ss.indexOf(os) || this._scene._activeParticles.addCount(ks.render(), !1)
         }
         this._scene.onAfterParticlesRenderingObservable.notifyObservers(this._scene)
       }
@@ -6508,28 +6508,28 @@ export const modules = {
         if (!this._scene.spritesEnabled || 0 === this._spriteManagers.length) return;
         const ss = this._scene.activeCamera;
         this._scene.onBeforeSpritesRenderingObservable.notifyObservers(this._scene);
-        for (let Ms = 0; Ms < this._spriteManagers.length; Ms++) {
-          const qs = this._spriteManagers.data[Ms];
-          0 !== (ss && ss.layerMask & qs.layerMask) && qs.render()
+        for (let Cs = 0; Cs < this._spriteManagers.length; Cs++) {
+          const ts = this._spriteManagers.data[Cs];
+          0 !== (ss && ss.layerMask & ts.layerMask) && ts.render()
         }
         this._scene.onAfterSpritesRenderingObservable.notifyObservers(this._scene)
       }
     }
-    Fs._ZeroVector = as.l.Zero()
+    hs._ZeroVector = os.r.Zero()
   },
-  43696: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys
+  43729: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Es
     });
-    var Ps = qs(43705);
-    class as {}
-    class Ys {
+    var ks = ts(43734);
+    class os {}
+    class Es {
       get disableDepthPrePass() {
         return this._disableDepthPrePass
       }
       set disableDepthPrePass(ss) {
         this._disableDepthPrePass = ss;
-        for (const Ms of this._renderingGroups) Ms.disableDepthPrePass = ss
+        for (const Cs of this._renderingGroups) Cs.disableDepthPrePass = ss
       }
       get maintainStateBetweenFrames() {
         return this._maintainStateBetweenFrames
@@ -6539,15 +6539,15 @@ export const modules = {
       }
       restoreDispachedFlags() {
         for (const ss of this._scene.meshes)
-          if (ss.iH)
-            for (const Ms of ss.iH) Ms._wasDispatched = !1;
+          if (ss.sK)
+            for (const Cs of ss.sK) Cs._wasDispatched = !1;
         if (this._scene.spriteManagers)
           for (const ss of this._scene.spriteManagers) ss._wasDispatched = !1;
-        for (const ss of this._scene.DH) ss._wasDispatched = !1
+        for (const ss of this._scene.zK) ss._wasDispatched = !1
       }
       constructor(ss) {
-        this._useSceneAutoClearSetup = !1, this._disableDepthPrePass = !1, this._renderingGroups = new Array, this._autoClearDepthStencil = {}, this._customOpaqueSortCompareFn = {}, this._customAlphaTestSortCompareFn = {}, this._customTransparentSortCompareFn = {}, this._renderingGroupInfo = new as, this._maintainStateBetweenFrames = !1, this._scene = ss;
-        for (let Ms = Ys.MIN_RENDERINGGROUPS; Ms < Ys.MAX_RENDERINGGROUPS; Ms++) this._autoClearDepthStencil[Ms] = {
+        this._useSceneAutoClearSetup = !1, this._disableDepthPrePass = !1, this._renderingGroups = new Array, this._autoClearDepthStencil = {}, this._customOpaqueSortCompareFn = {}, this._customAlphaTestSortCompareFn = {}, this._customTransparentSortCompareFn = {}, this._renderingGroupInfo = new os, this._maintainStateBetweenFrames = !1, this._scene = ss;
+        for (let Cs = Es.MIN_RENDERINGGROUPS; Cs < Es.MAX_RENDERINGGROUPS; Cs++) this._autoClearDepthStencil[Cs] = {
           autoClear: !0,
           depth: !0,
           stencil: !0
@@ -6557,73 +6557,73 @@ export const modules = {
         return this._renderingGroups
       }
       getRenderingGroup(ss) {
-        const Ms = ss || 0;
-        return this._prepareRenderingGroup(Ms), this._renderingGroups[Ms]
+        const Cs = ss || 0;
+        return this._prepareRenderingGroup(Cs), this._renderingGroups[Cs]
       }
       _clearDepthStencilBuffer() {
         let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._depthStencilBufferAlreadyCleaned || (this._scene.hB().clear(null, !1, ss, Ms), this._depthStencilBufferAlreadyCleaned = !0)
+          Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        this._depthStencilBufferAlreadyCleaned || (this._scene.zH().clear(null, !1, ss, Cs), this._depthStencilBufferAlreadyCleaned = !0)
       }
-      render(ss, Ms, qs, Ps) {
-        let as = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          bs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          gs = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          vs = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          Fs = arguments.length > 8 ? arguments[8] : void 0,
-          zs = arguments.length > 9 ? arguments[9] : void 0;
-        const Xs = this._renderingGroupInfo;
-        Xs.mO = this._scene, Xs.camera = this._scene.activeCamera, Xs.renderingManager = this;
-        const ds = zs ?? this._scene.spriteManagers;
-        if (ds && Ps)
-          for (let Ys = 0; Ys < ds.length; Ys++) {
-            const ss = ds[Ys];
+      render(ss, Cs, ts, ks) {
+        let os = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          Ps = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Os = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          zs = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          hs = arguments.length > 8 ? arguments[8] : void 0,
+          ps = arguments.length > 9 ? arguments[9] : void 0;
+        const xs = this._renderingGroupInfo;
+        xs.fT = this._scene, xs.camera = this._scene.activeCamera, xs.renderingManager = this;
+        const Ds = ps ?? this._scene.spriteManagers;
+        if (Ds && ks)
+          for (let Es = 0; Es < Ds.length; Es++) {
+            const ss = Ds[Es];
             this.dispatchSprites(ss)
           }
-        for (let os = Ys.MIN_RENDERINGGROUPS; os < Ys.MAX_RENDERINGGROUPS; os++) {
-          this._depthStencilBufferAlreadyCleaned = os === Ys.MIN_RENDERINGGROUPS;
-          const zs = this._renderingGroups[os];
-          if (!zs || zs._empty) continue;
-          const ds = 1 << os;
-          if (Xs.renderingGroupId = os, this._scene.onBeforeRenderingGroupObservable.notifyObservers(Xs, ds), Ys.AUTOCLEAR) {
-            const ss = this._useSceneAutoClearSetup ? this._scene.getAutoClearDepthStencilSetup(os) : this._autoClearDepthStencil[os];
+        for (let qs = Es.MIN_RENDERINGGROUPS; qs < Es.MAX_RENDERINGGROUPS; qs++) {
+          this._depthStencilBufferAlreadyCleaned = qs === Es.MIN_RENDERINGGROUPS;
+          const ps = this._renderingGroups[qs];
+          if (!ps || ps._empty) continue;
+          const Ds = 1 << qs;
+          if (xs.renderingGroupId = qs, this._scene.onBeforeRenderingGroupObservable.notifyObservers(xs, Ds), Es.AUTOCLEAR) {
+            const ss = this._useSceneAutoClearSetup ? this._scene.getAutoClearDepthStencilSetup(qs) : this._autoClearDepthStencil[qs];
             ss && ss.autoClear && this._clearDepthStencilBuffer(ss.depth, ss.stencil)
           }
-          for (let ss = 0, Ms = this._scene._beforeRenderingGroupDrawStage; ss < Ms.length; ss++) {
-            Ms[ss].action(os)
+          for (let ss = 0, Cs = this._scene._beforeRenderingGroupDrawStage; ss < Cs.length; ss++) {
+            Cs[ss].action(qs)
           }
-          zs.render(ss, Ps, qs, Ms, as, bs, gs, vs, Fs);
-          for (let ss = 0, Ms = this._scene._afterRenderingGroupDrawStage; ss < Ms.length; ss++) {
-            Ms[ss].action(os)
+          ps.render(ss, ks, ts, Cs, os, Ps, Os, zs, hs);
+          for (let ss = 0, Cs = this._scene._afterRenderingGroupDrawStage; ss < Cs.length; ss++) {
+            Cs[ss].action(qs)
           }
-          this._scene.onAfterRenderingGroupObservable.notifyObservers(Xs, ds)
+          this._scene.onAfterRenderingGroupObservable.notifyObservers(xs, Ds)
         }
       }
       reset() {
         if (!this.maintainStateBetweenFrames)
-          for (let ss = Ys.MIN_RENDERINGGROUPS; ss < Ys.MAX_RENDERINGGROUPS; ss++) {
-            const Ms = this._renderingGroups[ss];
-            Ms && Ms.prepare()
+          for (let ss = Es.MIN_RENDERINGGROUPS; ss < Es.MAX_RENDERINGGROUPS; ss++) {
+            const Cs = this._renderingGroups[ss];
+            Cs && Cs.prepare()
           }
       }
       resetSprites() {
         if (!this.maintainStateBetweenFrames)
-          for (let ss = Ys.MIN_RENDERINGGROUPS; ss < Ys.MAX_RENDERINGGROUPS; ss++) {
-            const Ms = this._renderingGroups[ss];
-            Ms && Ms.prepareSprites()
+          for (let ss = Es.MIN_RENDERINGGROUPS; ss < Es.MAX_RENDERINGGROUPS; ss++) {
+            const Cs = this._renderingGroups[ss];
+            Cs && Cs.prepareSprites()
           }
       }
       dispose() {
         this.freeRenderingGroups(), this._renderingGroups.length = 0, this._renderingGroupInfo = null
       }
       freeRenderingGroups() {
-        for (let ss = Ys.MIN_RENDERINGGROUPS; ss < Ys.MAX_RENDERINGGROUPS; ss++) {
-          const Ms = this._renderingGroups[ss];
-          Ms && Ms.dispose()
+        for (let ss = Es.MIN_RENDERINGGROUPS; ss < Es.MAX_RENDERINGGROUPS; ss++) {
+          const Cs = this._renderingGroups[ss];
+          Cs && Cs.dispose()
         }
       }
       _prepareRenderingGroup(ss) {
-        void 0 === this._renderingGroups[ss] && (this._renderingGroups[ss] = new Ps.e(ss, this._scene, this._customOpaqueSortCompareFn[ss], this._customAlphaTestSortCompareFn[ss], this._customTransparentSortCompareFn[ss]), this._renderingGroups[ss].disableDepthPrePass = this._disableDepthPrePass)
+        void 0 === this._renderingGroups[ss] && (this._renderingGroups[ss] = new ks.d(ss, this._scene, this._customOpaqueSortCompareFn[ss], this._customAlphaTestSortCompareFn[ss], this._customTransparentSortCompareFn[ss]), this._renderingGroups[ss].disableDepthPrePass = this._disableDepthPrePass)
       }
       dispatchSprites(ss) {
         this.maintainStateBetweenFrames && ss._wasDispatched || (ss._wasDispatched = !0, this.getRenderingGroup(ss.renderingGroupId).dispatchSprites(ss))
@@ -6631,38 +6631,38 @@ export const modules = {
       dispatchParticles(ss) {
         this.maintainStateBetweenFrames && ss._wasDispatched || (ss._wasDispatched = !0, this.getRenderingGroup(ss.renderingGroupId).dispatchParticles(ss))
       }
-      dispatch(ss, Ms, qs) {
-        void 0 === Ms && (Ms = ss.getMesh()), this.maintainStateBetweenFrames && ss._wasDispatched || (ss._wasDispatched = !0, this.getRenderingGroup(Ms.renderingGroupId).dispatch(ss, Ms, qs))
+      dispatch(ss, Cs, ts) {
+        void 0 === Cs && (Cs = ss.getMesh()), this.maintainStateBetweenFrames && ss._wasDispatched || (ss._wasDispatched = !0, this.getRenderingGroup(Cs.renderingGroupId).dispatch(ss, Cs, ts))
       }
       setRenderingOrder(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        if (this._customOpaqueSortCompareFn[ss] = Ms, this._customAlphaTestSortCompareFn[ss] = qs, this._customTransparentSortCompareFn[ss] = Ps, this._renderingGroups[ss]) {
-          const Ms = this._renderingGroups[ss];
-          Ms.opaqueSortCompareFn = this._customOpaqueSortCompareFn[ss], Ms.alphaTestSortCompareFn = this._customAlphaTestSortCompareFn[ss], Ms.transparentSortCompareFn = this._customTransparentSortCompareFn[ss]
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        if (this._customOpaqueSortCompareFn[ss] = Cs, this._customAlphaTestSortCompareFn[ss] = ts, this._customTransparentSortCompareFn[ss] = ks, this._renderingGroups[ss]) {
+          const Cs = this._renderingGroups[ss];
+          Cs.opaqueSortCompareFn = this._customOpaqueSortCompareFn[ss], Cs.alphaTestSortCompareFn = this._customAlphaTestSortCompareFn[ss], Cs.transparentSortCompareFn = this._customTransparentSortCompareFn[ss]
         }
       }
-      setRenderingAutoClearDepthStencil(ss, Ms) {
-        let qs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          Ps = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      setRenderingAutoClearDepthStencil(ss, Cs) {
+        let ts = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+          ks = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
         this._autoClearDepthStencil[ss] = {
-          autoClear: Ms,
-          depth: qs,
-          stencil: Ps
+          autoClear: Cs,
+          depth: ts,
+          stencil: ks
         }
       }
       getAutoClearDepthStencilSetup(ss) {
         return this._autoClearDepthStencil[ss]
       }
     }
-    Ys.MAX_RENDERINGGROUPS = 4, Ys.MIN_RENDERINGGROUPS = 0, Ys.AUTOCLEAR = !0
+    Es.MAX_RENDERINGGROUPS = 4, Es.MIN_RENDERINGGROUPS = 0, Es.AUTOCLEAR = !0
   },
-  43436: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps
+  43497: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ks
     });
-    class Ps {
+    class ks {
       constructor(ss) {
         this._supportBlendParametersPerTarget = ss, this._blendFunctionParameters = new Array(32), this._blendEquationParameters = new Array(16), this._blendConstants = new Array(4), this._isBlendConstantsDirty = !1, this._alphaBlend = Array(8).fill(!1), this._numTargetEnabled = 0, this._isAlphaBlendDirty = !1, this._isBlendFunctionParametersDirty = !1, this._isBlendEquationParametersDirty = !1, this._blendDisabledTargetsMask = 0, this._numTargets = 1, this.reset()
       }
@@ -6676,175 +6676,175 @@ export const modules = {
         this.setAlphaBlend(ss)
       }
       setAlphaBlend(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this._alphaBlend[Ms] !== ss && (ss ? this._numTargetEnabled++ : this._numTargetEnabled--, this._alphaBlend[Ms] = ss, this._isAlphaBlendDirty = !0)
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this._alphaBlend[Cs] !== ss && (ss ? this._numTargetEnabled++ : this._numTargetEnabled--, this._alphaBlend[Cs] = ss, this._isAlphaBlendDirty = !0)
       }
-      setAlphaBlendConstants(ss, Ms, qs, Ps) {
-        this._blendConstants[0] === ss && this._blendConstants[1] === Ms && this._blendConstants[2] === qs && this._blendConstants[3] === Ps || (this._blendConstants[0] = ss, this._blendConstants[1] = Ms, this._blendConstants[2] = qs, this._blendConstants[3] = Ps, this._isBlendConstantsDirty = !0)
+      setAlphaBlendConstants(ss, Cs, ts, ks) {
+        this._blendConstants[0] === ss && this._blendConstants[1] === Cs && this._blendConstants[2] === ts && this._blendConstants[3] === ks || (this._blendConstants[0] = ss, this._blendConstants[1] = Cs, this._blendConstants[2] = ts, this._blendConstants[3] = ks, this._isBlendConstantsDirty = !0)
       }
-      setAlphaBlendFunctionParameters(ss, Ms, qs, Ps) {
-        const as = 4 * (arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0);
-        this._blendFunctionParameters[as + 0] === ss && this._blendFunctionParameters[as + 1] === Ms && this._blendFunctionParameters[as + 2] === qs && this._blendFunctionParameters[as + 3] === Ps || (this._blendFunctionParameters[as + 0] = ss, this._blendFunctionParameters[as + 1] = Ms, this._blendFunctionParameters[as + 2] = qs, this._blendFunctionParameters[as + 3] = Ps, this._isBlendFunctionParametersDirty = !0)
+      setAlphaBlendFunctionParameters(ss, Cs, ts, ks) {
+        const os = 4 * (arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0);
+        this._blendFunctionParameters[os + 0] === ss && this._blendFunctionParameters[os + 1] === Cs && this._blendFunctionParameters[os + 2] === ts && this._blendFunctionParameters[os + 3] === ks || (this._blendFunctionParameters[os + 0] = ss, this._blendFunctionParameters[os + 1] = Cs, this._blendFunctionParameters[os + 2] = ts, this._blendFunctionParameters[os + 3] = ks, this._isBlendFunctionParametersDirty = !0)
       }
-      setAlphaEquationParameters(ss, Ms) {
-        const qs = 2 * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0);
-        this._blendEquationParameters[qs + 0] === ss && this._blendEquationParameters[qs + 1] === Ms || (this._blendEquationParameters[qs + 0] = ss, this._blendEquationParameters[qs + 1] = Ms, this._isBlendEquationParametersDirty = !0)
+      setAlphaEquationParameters(ss, Cs) {
+        const ts = 2 * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0);
+        this._blendEquationParameters[ts + 0] === ss && this._blendEquationParameters[ts + 1] === Cs || (this._blendEquationParameters[ts + 0] = ss, this._blendEquationParameters[ts + 1] = Cs, this._isBlendEquationParametersDirty = !0)
       }
       reset() {
         this._alphaBlend.fill(!1), this._numTargetEnabled = 0, this._blendFunctionParameters.fill(null), this._blendEquationParameters.fill(null), this._blendConstants[0] = null, this._blendConstants[1] = null, this._blendConstants[2] = null, this._blendConstants[3] = null, this._isAlphaBlendDirty = !0, this._isBlendFunctionParametersDirty = !1, this._isBlendEquationParametersDirty = !1, this._isBlendConstantsDirty = !1, this._blendDisabledTargetsMask = 0, this._numTargets = 1
       }
       apply(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (this._numTargets !== Ms && (this._numTargets = Ms, this._isAlphaBlendDirty = !0), this._blendDisabledTargetsMask !== qs && (this._blendDisabledTargetsMask = qs, this._isAlphaBlendDirty = !0), !this.isDirty) return;
-        if (this._isBlendConstantsDirty && (ss.blendColor(this._blendConstants[0], this._blendConstants[1], this._blendConstants[2], this._blendConstants[3]), this._isBlendConstantsDirty = !1), 1 === Ms || !this._supportBlendParametersPerTarget) {
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (this._numTargets !== Cs && (this._numTargets = Cs, this._isAlphaBlendDirty = !0), this._blendDisabledTargetsMask !== ts && (this._blendDisabledTargetsMask = ts, this._isAlphaBlendDirty = !0), !this.isDirty) return;
+        if (this._isBlendConstantsDirty && (ss.blendColor(this._blendConstants[0], this._blendConstants[1], this._blendConstants[2], this._blendConstants[3]), this._isBlendConstantsDirty = !1), 1 === Cs || !this._supportBlendParametersPerTarget) {
           if (this._isAlphaBlendDirty) {
-            if (Ms > 1 && 0 !== qs && this.alphaBlend) throw new Error("AlphaState: blending with integer MRT attachments requires per-target blend parameters");
-            this._alphaBlend[0] && 0 === (1 & qs) ? ss.enable(ss.BLEND) : ss.disable(ss.BLEND), this._isAlphaBlendDirty = !1
+            if (Cs > 1 && 0 !== ts && this.alphaBlend) throw new Error("AlphaState: blending with integer MRT attachments requires per-target blend parameters");
+            this._alphaBlend[0] && 0 === (1 & ts) ? ss.enable(ss.BLEND) : ss.disable(ss.BLEND), this._isAlphaBlendDirty = !1
           }
           return this._isBlendFunctionParametersDirty && (ss.blendFuncSeparate(this._blendFunctionParameters[0], this._blendFunctionParameters[1], this._blendFunctionParameters[2], this._blendFunctionParameters[3]), this._isBlendFunctionParametersDirty = !1), void(this._isBlendEquationParametersDirty && (ss.blendEquationSeparate(this._blendEquationParameters[0], this._blendEquationParameters[1]), this._isBlendEquationParametersDirty = !1))
         }
-        const Ps = ss;
+        const ks = ss;
         if (this._isAlphaBlendDirty) {
-          for (let as = 0; as < Ms; as++) {
-            const Ms = as < this._numTargetEnabled ? as : 0;
-            this._alphaBlend[Ms] && 0 === (qs & 1 << as) ? Ps.enableIndexed(ss.BLEND, as) : Ps.disableIndexed(ss.BLEND, as)
+          for (let os = 0; os < Cs; os++) {
+            const Cs = os < this._numTargetEnabled ? os : 0;
+            this._alphaBlend[Cs] && 0 === (ts & 1 << os) ? ks.enableIndexed(ss.BLEND, os) : ks.disableIndexed(ss.BLEND, os)
           }
           this._isAlphaBlendDirty = !1
         }
         if (this._isBlendFunctionParametersDirty) {
-          for (let ss = 0; ss < Ms; ss++) {
-            const Ms = ss < this._numTargetEnabled ? 4 * ss : 0;
-            Ps.blendFuncSeparateIndexed(ss, this._blendFunctionParameters[Ms + 0], this._blendFunctionParameters[Ms + 1], this._blendFunctionParameters[Ms + 2], this._blendFunctionParameters[Ms + 3])
+          for (let ss = 0; ss < Cs; ss++) {
+            const Cs = ss < this._numTargetEnabled ? 4 * ss : 0;
+            ks.blendFuncSeparateIndexed(ss, this._blendFunctionParameters[Cs + 0], this._blendFunctionParameters[Cs + 1], this._blendFunctionParameters[Cs + 2], this._blendFunctionParameters[Cs + 3])
           }
           this._isBlendFunctionParametersDirty = !1
         }
         if (this._isBlendEquationParametersDirty) {
-          for (let ss = 0; ss < Ms; ss++) {
-            const Ms = ss < this._numTargetEnabled ? 2 * ss : 0;
-            Ps.blendEquationSeparateIndexed(ss, this._blendEquationParameters[Ms + 0], this._blendEquationParameters[Ms + 1])
+          for (let ss = 0; ss < Cs; ss++) {
+            const Cs = ss < this._numTargetEnabled ? 2 * ss : 0;
+            ks.blendEquationSeparateIndexed(ss, this._blendEquationParameters[Cs + 0], this._blendEquationParameters[Cs + 1])
           }
           this._isBlendEquationParametersDirty = !1
         }
       }
-      setAlphaMode(ss, Ms) {
-        let qs = 32774;
+      setAlphaMode(ss, Cs) {
+        let ts = 32774;
         switch (ss) {
           case 0:
             break;
           case 7:
-            this.setAlphaBlendFunctionParameters(1, 771, 1, 1, Ms);
+            this.setAlphaBlendFunctionParameters(1, 771, 1, 1, Cs);
             break;
           case 8:
           case 14:
-            this.setAlphaBlendFunctionParameters(1, 771, 1, 771, Ms);
+            this.setAlphaBlendFunctionParameters(1, 771, 1, 771, Cs);
             break;
           case 2:
-            this.setAlphaBlendFunctionParameters(770, 771, 1, 1, Ms);
+            this.setAlphaBlendFunctionParameters(770, 771, 1, 1, Cs);
             break;
           case 6:
-            this.setAlphaBlendFunctionParameters(1, 1, 0, 1, Ms);
+            this.setAlphaBlendFunctionParameters(1, 1, 0, 1, Cs);
             break;
           case 1:
-            this.setAlphaBlendFunctionParameters(770, 1, 0, 1, Ms);
+            this.setAlphaBlendFunctionParameters(770, 1, 0, 1, Cs);
             break;
           case 3:
-            this.setAlphaBlendFunctionParameters(0, 769, 1, 1, Ms);
+            this.setAlphaBlendFunctionParameters(0, 769, 1, 1, Cs);
             break;
           case 4:
-            this.setAlphaBlendFunctionParameters(774, 0, 1, 1, Ms);
+            this.setAlphaBlendFunctionParameters(774, 0, 1, 1, Cs);
             break;
           case 5:
-            this.setAlphaBlendFunctionParameters(770, 769, 1, 1, Ms);
+            this.setAlphaBlendFunctionParameters(770, 769, 1, 1, Cs);
             break;
           case 9:
-            this.setAlphaBlendFunctionParameters(32769, 32770, 32771, 32772, Ms);
+            this.setAlphaBlendFunctionParameters(32769, 32770, 32771, 32772, Cs);
             break;
           case 10:
-            this.setAlphaBlendFunctionParameters(1, 769, 1, 771, Ms);
+            this.setAlphaBlendFunctionParameters(1, 769, 1, 771, Cs);
             break;
           case 11:
-            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, Ms);
+            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, Cs);
             break;
           case 12:
-            this.setAlphaBlendFunctionParameters(772, 1, 0, 0, Ms);
+            this.setAlphaBlendFunctionParameters(772, 1, 0, 0, Cs);
             break;
           case 13:
-            this.setAlphaBlendFunctionParameters(775, 769, 773, 771, Ms);
+            this.setAlphaBlendFunctionParameters(775, 769, 773, 771, Cs);
             break;
           case 15:
-            this.setAlphaBlendFunctionParameters(1, 1, 1, 0, Ms);
+            this.setAlphaBlendFunctionParameters(1, 1, 1, 0, Cs);
             break;
           case 16:
-            this.setAlphaBlendFunctionParameters(775, 769, 0, 1, Ms);
+            this.setAlphaBlendFunctionParameters(775, 769, 0, 1, Cs);
             break;
           case 17:
-            this.setAlphaBlendFunctionParameters(770, 771, 1, 771, Ms);
+            this.setAlphaBlendFunctionParameters(770, 771, 1, 771, Cs);
             break;
           case 18:
-            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, Ms), qs = 32775;
+            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, Cs), ts = 32775;
             break;
           case 19:
-            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, Ms), qs = 32776;
+            this.setAlphaBlendFunctionParameters(1, 1, 1, 1, Cs), ts = 32776;
             break;
           case 20:
-            this.setAlphaBlendFunctionParameters(1, 35065, 0, 1, Ms);
+            this.setAlphaBlendFunctionParameters(1, 35065, 0, 1, Cs);
             break;
           case 21:
-            this.setAlphaBlendFunctionParameters(1, 0, 1, 771, Ms)
+            this.setAlphaBlendFunctionParameters(1, 0, 1, 771, Cs)
         }
-        this.setAlphaEquationParameters(qs, qs, Ms)
+        this.setAlphaEquationParameters(ts, ts, Cs)
       }
     }
   },
-  43734: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps
+  43758: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks
     });
-    class Ps {}
-    Ps._IsPickingAvailable = !1
+    class ks {}
+    ks._IsPickingAvailable = !1
   },
-  43633: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Fq,
-      g: () => gq
+  43680: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ht,
+      h: () => Ot
     });
-    var Ps = qs(43637),
-      as = qs(43419),
-      Ys = qs(43434),
-      bs = qs(40093),
-      gs = qs(43646);
-    class vs {
+    var ks = ts(43686),
+      os = ts(43478),
+      Es = ts(43492),
+      Ps = ts(40199),
+      Os = ts(43692);
+    class zs {
       constructor() {
         this._count = 0, this._data = {}
       }
-      uL(ss) {
-        this.clear(), ss.forEach(((ss, Ms) => this.add(ss, Ms)))
+      UW(ss) {
+        this.clear(), ss.forEach(((ss, Cs) => this.add(ss, Cs)))
       }
       get(ss) {
-        const Ms = this._data[ss];
-        if (void 0 !== Ms) return Ms
+        const Cs = this._data[ss];
+        if (void 0 !== Cs) return Cs
       }
-      getOrAddWithFactory(ss, Ms) {
-        let qs = this.get(ss);
-        return void 0 !== qs || (qs = Ms(ss), qs && this.add(ss, qs)), qs
+      getOrAddWithFactory(ss, Cs) {
+        let ts = this.get(ss);
+        return void 0 !== ts || (ts = Cs(ss), ts && this.add(ss, ts)), ts
       }
-      getOrAdd(ss, Ms) {
-        const qs = this.get(ss);
-        return void 0 !== qs ? qs : (this.add(ss, Ms), Ms)
+      getOrAdd(ss, Cs) {
+        const ts = this.get(ss);
+        return void 0 !== ts ? ts : (this.add(ss, Cs), Cs)
       }
       contains(ss) {
         return void 0 !== this._data[ss]
       }
-      add(ss, Ms) {
-        return void 0 === this._data[ss] && (this._data[ss] = Ms, ++this._count, !0)
+      add(ss, Cs) {
+        return void 0 === this._data[ss] && (this._data[ss] = Cs, ++this._count, !0)
       }
-      set(ss, Ms) {
-        return void 0 !== this._data[ss] && (this._data[ss] = Ms, !0)
+      set(ss, Cs) {
+        return void 0 !== this._data[ss] && (this._data[ss] = Cs, !0)
       }
       getAndRemove(ss) {
-        const Ms = this.get(ss);
-        return void 0 !== Ms ? (delete this._data[ss], --this._count, Ms) : null
+        const Cs = this.get(ss);
+        return void 0 !== Cs ? (delete this._data[ss], --this._count, Cs) : null
       }
       remove(ss) {
         return !!this.contains(ss) && (delete this._data[ss], --this._count, !0)
@@ -6856,166 +6856,166 @@ export const modules = {
         return this._count
       }
       forEach(ss) {
-        for (const Ms in this._data) {
-          ss(Ms, this._data[Ms])
+        for (const Cs in this._data) {
+          ss(Cs, this._data[Cs])
         }
       }
       first(ss) {
-        for (const Ms in this._data) {
-          const qs = ss(Ms, this._data[Ms]);
-          if (qs) return qs
+        for (const Cs in this._data) {
+          const ts = ss(Cs, this._data[Cs]);
+          if (ts) return ts
         }
         return null
       }
     }
-    var Fs = qs(43561),
-      zs = qs(40067),
-      Xs = qs(43652),
-      ds = qs(43671),
-      os = qs(43677);
-    class Bs {
-      constructor(ss, Ms, qs, Ps, as, Ys) {
-        this.source = ss, this.pointerX = Ms, this.pointerY = qs, this.meshUnderPointer = Ps, this.sourceEvent = as, this.additionalData = Ys
+    var hs = ts(43616),
+      ps = ts(40170),
+      xs = ts(43697),
+      Ds = ts(43710),
+      qs = ts(43714);
+    class fs {
+      constructor(ss, Cs, ts, ks, os, Es) {
+        this.source = ss, this.pointerX = Cs, this.pointerY = ts, this.meshUnderPointer = ks, this.sourceEvent = os, this.additionalData = Es
       }
-      static CreateNew(ss, Ms, qs) {
-        const Ps = ss.kN();
-        return new Bs(ss, Ps.pointerX, Ps.pointerY, Ps.meshUnderPointer || ss, Ms, qs)
+      static CreateNew(ss, Cs, ts) {
+        const ks = ss.JY();
+        return new fs(ss, ks.pointerX, ks.pointerY, ks.meshUnderPointer || ss, Cs, ts)
       }
-      static CreateNewFromSprite(ss, Ms, qs, Ps) {
-        return new Bs(ss, Ms.pointerX, Ms.pointerY, Ms.meshUnderPointer, qs, Ps)
+      static CreateNewFromSprite(ss, Cs, ts, ks) {
+        return new fs(ss, Cs.pointerX, Cs.pointerY, Cs.meshUnderPointer, ts, ks)
       }
-      static CreateNewFromScene(ss, Ms) {
-        return new Bs(null, ss.pointerX, ss.pointerY, ss.meshUnderPointer, Ms)
+      static CreateNewFromScene(ss, Cs) {
+        return new fs(null, ss.pointerX, ss.pointerY, ss.meshUnderPointer, Cs)
       }
-      static CreateNewFromPrimitive(ss, Ms, qs, Ps) {
-        return new Bs(ss, Ms.x, Ms.y, null, qs, Ps)
+      static CreateNewFromPrimitive(ss, Cs, ts, ks) {
+        return new fs(ss, Cs.x, Cs.y, null, ts, ks)
       }
     }
-    var Os = qs(43686),
-      is = qs(43693),
-      Ds = qs(43696),
-      ts = qs(43711),
-      Gs = qs(43395),
-      Zs = qs(40091),
-      Us = qs(43408),
-      Qs = qs(43720);
-    class Ws {
+    var Hs = ts(43722),
+      Ts = ts(43726),
+      Ms = ts(43729),
+      ws = ts(43738),
+      Xs = ts(43456),
+      As = ts(40194),
+      Ss = ts(43468),
+      us = ts(43744);
+    class ns {
       constructor() {
         this.hoverCursor = "", this.actions = [], this.isRecursive = !1, this.disposeWhenUnowned = !0
       }
       static get HasTriggers() {
-        for (const ss in Ws.Triggers)
-          if (Object.prototype.hasOwnProperty.call(Ws.Triggers, ss)) return !0;
+        for (const ss in ns.Triggers)
+          if (Object.prototype.hasOwnProperty.call(ns.Triggers, ss)) return !0;
         return !1
       }
       static get HasPickTriggers() {
-        for (const ss in Ws.Triggers)
-          if (Object.prototype.hasOwnProperty.call(Ws.Triggers, ss)) {
-            const Ms = parseInt(ss);
-            if (Ms >= 1 && Ms <= 7) return !0
+        for (const ss in ns.Triggers)
+          if (Object.prototype.hasOwnProperty.call(ns.Triggers, ss)) {
+            const Cs = parseInt(ss);
+            if (Cs >= 1 && Cs <= 7) return !0
           } return !1
       }
       static HasSpecificTrigger(ss) {
-        for (const Ms in Ws.Triggers)
-          if (Object.prototype.hasOwnProperty.call(Ws.Triggers, Ms)) {
-            if (parseInt(Ms) === ss) return !0
+        for (const Cs in ns.Triggers)
+          if (Object.prototype.hasOwnProperty.call(ns.Triggers, Cs)) {
+            if (parseInt(Cs) === ss) return !0
           } return !1
       }
     }
-    Ws.Triggers = {};
-    var Es, cs, Ss, ps, Hs, Ks, ns, Is = qs(43723);
+    ns.Triggers = {};
+    var vs, ls, Vs, Gs, as, Fs, Bs, bs = ts(43752);
     ! function(ss) {
       ss[ss.Generic = 0] = "Generic", ss[ss.Keyboard = 1] = "Keyboard", ss[ss.Mouse = 2] = "Mouse", ss[ss.Touch = 3] = "Touch", ss[ss.DualShock = 4] = "DualShock", ss[ss.Xbox = 5] = "Xbox", ss[ss.Switch = 6] = "Switch", ss[ss.DualSense = 7] = "DualSense"
-    }(Es || (Es = {})),
+    }(vs || (vs = {})),
     function(ss) {
       ss[ss.Horizontal = 0] = "Horizontal", ss[ss.Vertical = 1] = "Vertical", ss[ss.LeftClick = 2] = "LeftClick", ss[ss.MiddleClick = 3] = "MiddleClick", ss[ss.RightClick = 4] = "RightClick", ss[ss.BrowserBack = 5] = "BrowserBack", ss[ss.BrowserForward = 6] = "BrowserForward", ss[ss.MouseWheelX = 7] = "MouseWheelX", ss[ss.MouseWheelY = 8] = "MouseWheelY", ss[ss.MouseWheelZ = 9] = "MouseWheelZ", ss[ss.Move = 12] = "Move"
-    }(cs || (cs = {})),
+    }(ls || (ls = {})),
     function(ss) {
       ss[ss.Horizontal = 0] = "Horizontal", ss[ss.Vertical = 1] = "Vertical", ss[ss.LeftClick = 2] = "LeftClick", ss[ss.MiddleClick = 3] = "MiddleClick", ss[ss.RightClick = 4] = "RightClick", ss[ss.BrowserBack = 5] = "BrowserBack", ss[ss.BrowserForward = 6] = "BrowserForward", ss[ss.MouseWheelX = 7] = "MouseWheelX", ss[ss.MouseWheelY = 8] = "MouseWheelY", ss[ss.MouseWheelZ = 9] = "MouseWheelZ", ss[ss.DeltaHorizontal = 10] = "DeltaHorizontal", ss[ss.DeltaVertical = 11] = "DeltaVertical"
-    }(Ss || (Ss = {})),
+    }(Vs || (Vs = {})),
     function(ss) {
       ss[ss.Cross = 0] = "Cross", ss[ss.Circle = 1] = "Circle", ss[ss.Square = 2] = "Square", ss[ss.Triangle = 3] = "Triangle", ss[ss.L1 = 4] = "L1", ss[ss.R1 = 5] = "R1", ss[ss.L2 = 6] = "L2", ss[ss.R2 = 7] = "R2", ss[ss.Share = 8] = "Share", ss[ss.Options = 9] = "Options", ss[ss.L3 = 10] = "L3", ss[ss.R3 = 11] = "R3", ss[ss.DPadUp = 12] = "DPadUp", ss[ss.DPadDown = 13] = "DPadDown", ss[ss.DPadLeft = 14] = "DPadLeft", ss[ss.DPadRight = 15] = "DPadRight", ss[ss.Home = 16] = "Home", ss[ss.TouchPad = 17] = "TouchPad", ss[ss.LStickXAxis = 18] = "LStickXAxis", ss[ss.LStickYAxis = 19] = "LStickYAxis", ss[ss.RStickXAxis = 20] = "RStickXAxis", ss[ss.RStickYAxis = 21] = "RStickYAxis"
-    }(ps || (ps = {})),
+    }(Gs || (Gs = {})),
     function(ss) {
       ss[ss.Cross = 0] = "Cross", ss[ss.Circle = 1] = "Circle", ss[ss.Square = 2] = "Square", ss[ss.Triangle = 3] = "Triangle", ss[ss.L1 = 4] = "L1", ss[ss.R1 = 5] = "R1", ss[ss.L2 = 6] = "L2", ss[ss.R2 = 7] = "R2", ss[ss.Create = 8] = "Create", ss[ss.Options = 9] = "Options", ss[ss.L3 = 10] = "L3", ss[ss.R3 = 11] = "R3", ss[ss.DPadUp = 12] = "DPadUp", ss[ss.DPadDown = 13] = "DPadDown", ss[ss.DPadLeft = 14] = "DPadLeft", ss[ss.DPadRight = 15] = "DPadRight", ss[ss.Home = 16] = "Home", ss[ss.TouchPad = 17] = "TouchPad", ss[ss.LStickXAxis = 18] = "LStickXAxis", ss[ss.LStickYAxis = 19] = "LStickYAxis", ss[ss.RStickXAxis = 20] = "RStickXAxis", ss[ss.RStickYAxis = 21] = "RStickYAxis"
-    }(Hs || (Hs = {})),
+    }(as || (as = {})),
     function(ss) {
       ss[ss.A = 0] = "A", ss[ss.B = 1] = "B", ss[ss.X = 2] = "X", ss[ss.Y = 3] = "Y", ss[ss.LB = 4] = "LB", ss[ss.RB = 5] = "RB", ss[ss.LT = 6] = "LT", ss[ss.RT = 7] = "RT", ss[ss.Back = 8] = "Back", ss[ss.Start = 9] = "Start", ss[ss.LS = 10] = "LS", ss[ss.RS = 11] = "RS", ss[ss.DPadUp = 12] = "DPadUp", ss[ss.DPadDown = 13] = "DPadDown", ss[ss.DPadLeft = 14] = "DPadLeft", ss[ss.DPadRight = 15] = "DPadRight", ss[ss.Home = 16] = "Home", ss[ss.LStickXAxis = 17] = "LStickXAxis", ss[ss.LStickYAxis = 18] = "LStickYAxis", ss[ss.RStickXAxis = 19] = "RStickXAxis", ss[ss.RStickYAxis = 20] = "RStickYAxis"
-    }(Ks || (Ks = {})),
+    }(Fs || (Fs = {})),
     function(ss) {
       ss[ss.B = 0] = "B", ss[ss.A = 1] = "A", ss[ss.Y = 2] = "Y", ss[ss.X = 3] = "X", ss[ss.L = 4] = "L", ss[ss.R = 5] = "R", ss[ss.ZL = 6] = "ZL", ss[ss.ZR = 7] = "ZR", ss[ss.Minus = 8] = "Minus", ss[ss.Plus = 9] = "Plus", ss[ss.LS = 10] = "LS", ss[ss.RS = 11] = "RS", ss[ss.DPadUp = 12] = "DPadUp", ss[ss.DPadDown = 13] = "DPadDown", ss[ss.DPadLeft = 14] = "DPadLeft", ss[ss.DPadRight = 15] = "DPadRight", ss[ss.Home = 16] = "Home", ss[ss.Capture = 17] = "Capture", ss[ss.LStickXAxis = 18] = "LStickXAxis", ss[ss.LStickYAxis = 19] = "LStickYAxis", ss[ss.RStickXAxis = 20] = "RStickXAxis", ss[ss.RStickYAxis = 21] = "RStickYAxis"
-    }(ns || (ns = {}));
-    var ks = qs(43726);
-    class xs {
-      static CreateDeviceEvent(ss, Ms, qs, Ps, as, Ys, bs) {
+    }(Bs || (Bs = {}));
+    var cs = ts(43756);
+    class Ks {
+      static CreateDeviceEvent(ss, Cs, ts, ks, os, Es, Ps) {
         switch (ss) {
-          case Es.Keyboard:
-            return this._CreateKeyboardEvent(qs, Ps, as, Ys);
-          case Es.Mouse:
-            if (qs === cs.MouseWheelX || qs === cs.MouseWheelY || qs === cs.MouseWheelZ) return this._CreateWheelEvent(ss, Ms, qs, Ps, as, Ys);
-          case Es.Touch:
-            return this._CreatePointerEvent(ss, Ms, qs, Ps, as, Ys, bs);
+          case vs.Keyboard:
+            return this._CreateKeyboardEvent(ts, ks, os, Es);
+          case vs.Mouse:
+            if (ts === ls.MouseWheelX || ts === ls.MouseWheelY || ts === ls.MouseWheelZ) return this._CreateWheelEvent(ss, Cs, ts, ks, os, Es);
+          case vs.Touch:
+            return this._CreatePointerEvent(ss, Cs, ts, ks, os, Es, Ps);
           default:
-            throw `Unable to generate event for device ${Es[ss]}`
+            throw `Unable to generate event for device ${vs[ss]}`
         }
       }
-      static _CreatePointerEvent(ss, Ms, qs, Ps, as, Ys, bs) {
-        const gs = this._CreateMouseEvent(ss, Ms, qs, Ps, as, Ys);
-        ss === Es.Mouse ? (gs.deviceType = Es.Mouse, gs.pointerId = 1, gs.pointerType = "mouse") : (gs.deviceType = Es.Touch, gs.pointerId = bs ?? Ms, gs.pointerType = "touch");
-        let vs = 0;
-        return vs += as.pollInput(ss, Ms, cs.LeftClick), vs += 2 * as.pollInput(ss, Ms, cs.RightClick), vs += 4 * as.pollInput(ss, Ms, cs.MiddleClick), gs.buttons = vs, qs === cs.Move ? gs.type = "pointermove" : qs >= cs.LeftClick && qs <= cs.RightClick && (gs.type = 1 === Ps ? "pointerdown" : "pointerup", gs.button = qs - 2), gs
+      static _CreatePointerEvent(ss, Cs, ts, ks, os, Es, Ps) {
+        const Os = this._CreateMouseEvent(ss, Cs, ts, ks, os, Es);
+        ss === vs.Mouse ? (Os.deviceType = vs.Mouse, Os.pointerId = 1, Os.pointerType = "mouse") : (Os.deviceType = vs.Touch, Os.pointerId = Ps ?? Cs, Os.pointerType = "touch");
+        let zs = 0;
+        return zs += os.pollInput(ss, Cs, ls.LeftClick), zs += 2 * os.pollInput(ss, Cs, ls.RightClick), zs += 4 * os.pollInput(ss, Cs, ls.MiddleClick), Os.buttons = zs, ts === ls.Move ? Os.type = "pointermove" : ts >= ls.LeftClick && ts <= ls.RightClick && (Os.type = 1 === ks ? "pointerdown" : "pointerup", Os.button = ts - 2), Os
       }
-      static _CreateWheelEvent(ss, Ms, qs, Ps, as, Ys) {
-        const bs = this._CreateMouseEvent(ss, Ms, qs, Ps, as, Ys);
-        switch (bs.pointerId = 1, bs.type = "wheel", bs.deltaMode = ks.d.DOM_DELTA_PIXEL, bs.deltaX = 0, bs.deltaY = 0, bs.deltaZ = 0, qs) {
-          case cs.MouseWheelX:
-            bs.deltaX = Ps;
+      static _CreateWheelEvent(ss, Cs, ts, ks, os, Es) {
+        const Ps = this._CreateMouseEvent(ss, Cs, ts, ks, os, Es);
+        switch (Ps.pointerId = 1, Ps.type = "wheel", Ps.deltaMode = cs.b.DOM_DELTA_PIXEL, Ps.deltaX = 0, Ps.deltaY = 0, Ps.deltaZ = 0, ts) {
+          case ls.MouseWheelX:
+            Ps.deltaX = ks;
             break;
-          case cs.MouseWheelY:
-            bs.deltaY = Ps;
+          case ls.MouseWheelY:
+            Ps.deltaY = ks;
             break;
-          case cs.MouseWheelZ:
-            bs.deltaZ = Ps
+          case ls.MouseWheelZ:
+            Ps.deltaZ = ks
         }
-        return bs
+        return Ps
       }
-      static _CreateMouseEvent(ss, Ms, qs, Ps, as, Ys) {
-        const bs = this._CreateEvent(Ys),
-          gs = as.pollInput(ss, Ms, cs.Horizontal),
-          vs = as.pollInput(ss, Ms, cs.Vertical);
-        return Ys ? (bs.movementX = 0, bs.movementY = 0, bs.offsetX = bs.movementX - Ys.getBoundingClientRect().x, bs.offsetY = bs.movementY - Ys.getBoundingClientRect().y) : (bs.movementX = as.pollInput(ss, Ms, 10), bs.movementY = as.pollInput(ss, Ms, 11), bs.offsetX = 0, bs.offsetY = 0), this._CheckNonCharacterKeys(bs, as), bs.clientX = gs, bs.clientY = vs, bs.x = gs, bs.y = vs, bs.deviceType = ss, bs.deviceSlot = Ms, bs.inputIndex = qs, bs
+      static _CreateMouseEvent(ss, Cs, ts, ks, os, Es) {
+        const Ps = this._CreateEvent(Es),
+          Os = os.pollInput(ss, Cs, ls.Horizontal),
+          zs = os.pollInput(ss, Cs, ls.Vertical);
+        return Es ? (Ps.movementX = 0, Ps.movementY = 0, Ps.offsetX = Ps.movementX - Es.getBoundingClientRect().x, Ps.offsetY = Ps.movementY - Es.getBoundingClientRect().y) : (Ps.movementX = os.pollInput(ss, Cs, 10), Ps.movementY = os.pollInput(ss, Cs, 11), Ps.offsetX = 0, Ps.offsetY = 0), this._CheckNonCharacterKeys(Ps, os), Ps.clientX = Os, Ps.clientY = zs, Ps.x = Os, Ps.y = zs, Ps.deviceType = ss, Ps.deviceSlot = Cs, Ps.inputIndex = ts, Ps
       }
-      static _CreateKeyboardEvent(ss, Ms, qs, Ps) {
-        const as = this._CreateEvent(Ps);
-        return this._CheckNonCharacterKeys(as, qs), as.deviceType = Es.Keyboard, as.deviceSlot = 0, as.inputIndex = ss, as.type = 1 === Ms ? "keydown" : "keyup", as.key = String.fromCharCode(ss), as.keyCode = ss, as
+      static _CreateKeyboardEvent(ss, Cs, ts, ks) {
+        const os = this._CreateEvent(ks);
+        return this._CheckNonCharacterKeys(os, ts), os.deviceType = vs.Keyboard, os.deviceSlot = 0, os.inputIndex = ss, os.type = 1 === Cs ? "keydown" : "keyup", os.key = String.fromCharCode(ss), os.keyCode = ss, os
       }
-      static _CheckNonCharacterKeys(ss, Ms) {
-        const qs = Ms.isDeviceAvailable(Es.Keyboard),
-          Ps = qs && 1 === Ms.pollInput(Es.Keyboard, 0, 18),
-          as = qs && 1 === Ms.pollInput(Es.Keyboard, 0, 17),
-          Ys = qs && (1 === Ms.pollInput(Es.Keyboard, 0, 91) || 1 === Ms.pollInput(Es.Keyboard, 0, 92) || 1 === Ms.pollInput(Es.Keyboard, 0, 93)),
-          bs = qs && 1 === Ms.pollInput(Es.Keyboard, 0, 16);
-        ss.altKey = Ps, ss.ctrlKey = as, ss.metaKey = Ys, ss.shiftKey = bs
+      static _CheckNonCharacterKeys(ss, Cs) {
+        const ts = Cs.isDeviceAvailable(vs.Keyboard),
+          ks = ts && 1 === Cs.pollInput(vs.Keyboard, 0, 18),
+          os = ts && 1 === Cs.pollInput(vs.Keyboard, 0, 17),
+          Es = ts && (1 === Cs.pollInput(vs.Keyboard, 0, 91) || 1 === Cs.pollInput(vs.Keyboard, 0, 92) || 1 === Cs.pollInput(vs.Keyboard, 0, 93)),
+          Ps = ts && 1 === Cs.pollInput(vs.Keyboard, 0, 16);
+        ss.altKey = ks, ss.ctrlKey = os, ss.metaKey = Es, ss.shiftKey = Ps
       }
       static _CreateEvent(ss) {
-        const Ms = {
+        const Cs = {
           preventDefault: () => {}
         };
-        return Ms.target = ss, Ms
+        return Cs.target = ss, Cs
       }
     }
-    class Ls {
-      constructor(ss, Ms, qs) {
-        this._nativeInput = _native.DeviceInputSystem ? new _native.DeviceInputSystem(ss, Ms, ((ss, Ms, Ps, as) => {
-          const Ys = xs.CreateDeviceEvent(ss, Ms, Ps, as, this);
-          qs(ss, Ms, Ys)
+    class Rs {
+      constructor(ss, Cs, ts) {
+        this._nativeInput = _native.DeviceInputSystem ? new _native.DeviceInputSystem(ss, Cs, ((ss, Cs, ks, os) => {
+          const Es = Ks.CreateDeviceEvent(ss, Cs, ks, os, this);
+          ts(ss, Cs, Es)
         })) : this._createDummyNativeInput()
       }
-      pollInput(ss, Ms, qs) {
-        return this._nativeInput.pollInput(ss, Ms, qs)
+      pollInput(ss, Cs, ts) {
+        return this._nativeInput.pollInput(ss, Cs, ts)
       }
       isDeviceAvailable(ss) {
-        return ss === Es.Mouse || ss === Es.Touch
+        return ss === vs.Mouse || ss === vs.Touch
       }
       dispose() {
         this._nativeInput.dispose()
@@ -7028,20 +7028,20 @@ export const modules = {
         }
       }
     }
-    const Ts = Object.keys(cs).length / 2;
-    class ls {
-      constructor(ss, Ms, qs, as) {
-        this._inputs = [], this._keyboardActive = !1, this._pointerActive = !1, this._usingSafari = Ps.j.IsSafari(), this._usingMacOs = (0, Gs.h)() && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform), this._keyboardDownEvent = ss => {}, this._keyboardUpEvent = ss => {}, this._keyboardBlurEvent = ss => {}, this._pointerMoveEvent = ss => {}, this._pointerDownEvent = ss => {}, this._pointerUpEvent = ss => {}, this._pointerCancelEvent = ss => {}, this._pointerCancelTouch = ss => {}, this._pointerLeaveEvent = ss => {}, this._pointerWheelEvent = ss => {}, this._pointerBlurEvent = ss => {}, this._pointerMacOsChromeOutEvent = ss => {}, this._eventsAttached = !1, this._mouseId = -1, this._isUsingFirefox = (0, Gs.h)() && navigator.userAgent && -1 !== navigator.userAgent.indexOf("Firefox"), this._isUsingChromium = (0, Gs.h)() && navigator.userAgent && -1 !== navigator.userAgent.indexOf("Chrome"), this._maxTouchPoints = 0, this._pointerInputClearObserver = null, this._gamepadConnectedEvent = ss => {}, this._gamepadDisconnectedEvent = ss => {}, this._eventPrefix = Ps.j.GetPointerPrefix(ss), this._engine = ss, this._onDeviceConnected = Ms, this._onDeviceDisconnected = qs, this._onInputChanged = as, this._mouseId = this._isUsingFirefox ? 0 : 1, this._enableEvents(), this._usingMacOs && (this._metaKeys = []), this._engine._onEngineViewChanged || (this._engine._onEngineViewChanged = () => {
+    const Ls = Object.keys(ls).length / 2;
+    class gs {
+      constructor(ss, Cs, ts, os) {
+        this._inputs = [], this._keyboardActive = !1, this._pointerActive = !1, this._usingSafari = ks.h.IsSafari(), this._usingMacOs = (0, Xs.e)() && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform), this._keyboardDownEvent = ss => {}, this._keyboardUpEvent = ss => {}, this._keyboardBlurEvent = ss => {}, this._pointerMoveEvent = ss => {}, this._pointerDownEvent = ss => {}, this._pointerUpEvent = ss => {}, this._pointerCancelEvent = ss => {}, this._pointerCancelTouch = ss => {}, this._pointerLeaveEvent = ss => {}, this._pointerWheelEvent = ss => {}, this._pointerBlurEvent = ss => {}, this._pointerMacOsChromeOutEvent = ss => {}, this._eventsAttached = !1, this._mouseId = -1, this._isUsingFirefox = (0, Xs.e)() && navigator.userAgent && -1 !== navigator.userAgent.indexOf("Firefox"), this._isUsingChromium = (0, Xs.e)() && navigator.userAgent && -1 !== navigator.userAgent.indexOf("Chrome"), this._maxTouchPoints = 0, this._pointerInputClearObserver = null, this._gamepadConnectedEvent = ss => {}, this._gamepadDisconnectedEvent = ss => {}, this._eventPrefix = ks.h.GetPointerPrefix(ss), this._engine = ss, this._onDeviceConnected = Cs, this._onDeviceDisconnected = ts, this._onInputChanged = os, this._mouseId = this._isUsingFirefox ? 0 : 1, this._enableEvents(), this._usingMacOs && (this._metaKeys = []), this._engine._onEngineViewChanged || (this._engine._onEngineViewChanged = () => {
           this._enableEvents()
         })
       }
-      pollInput(ss, Ms, qs) {
-        const as = this._inputs[ss][Ms];
-        if (!as) throw `Unable to find device ${Es[ss]}`;
-        ss >= Es.DualShock && ss <= Es.DualSense && this._updateDevice(ss, Ms, qs);
-        const Ys = as[qs];
-        if (void 0 === Ys) throw `Unable to find input ${qs} for device ${Es[ss]} in slot ${Ms}`;
-        return qs === cs.Move && Ps.j.Warn("Unable to provide information for PointerInput.Move.  Try using PointerInput.Horizontal or PointerInput.Vertical for move data."), Ys
+      pollInput(ss, Cs, ts) {
+        const os = this._inputs[ss][Cs];
+        if (!os) throw `Unable to find device ${vs[ss]}`;
+        ss >= vs.DualShock && ss <= vs.DualSense && this._updateDevice(ss, Cs, ts);
+        const Es = os[ts];
+        if (void 0 === Es) throw `Unable to find input ${ts} for device ${vs[ss]} in slot ${Cs}`;
+        return ts === ls.Move && ks.h.Warn("Unable to provide information for PointerInput.Move.  Try using PointerInput.Horizontal or PointerInput.Vertical for move data."), Es
       }
       isDeviceAvailable(ss) {
         return void 0 !== this._inputs[ss]
@@ -7055,10 +7055,10 @@ export const modules = {
           if (this._disableEvents(), this._inputs)
             for (const ss of this._inputs)
               if (ss)
-                for (const Ms in ss) {
-                  const qs = ss[+Ms];
-                  if (qs)
-                    for (let ss = 0; ss < qs.length; ss++) qs[ss] = 0
+                for (const Cs in ss) {
+                  const ts = ss[+Cs];
+                  if (ts)
+                    for (let ss = 0; ss < ts.length; ss++) ts[ss] = 0
                 }
           this._elementToAttachTo = ss, this._elementToAttachTo.tabIndex = -1 !== this._elementToAttachTo.tabIndex ? this._elementToAttachTo.tabIndex : this._engine.canvasTabIndex, this._handleKeyActions(), this._handlePointerActions(), this._handleGamepadActions(), this._eventsAttached = !0, this._checkForConnectedDevices()
         }
@@ -7069,194 +7069,194 @@ export const modules = {
       _checkForConnectedDevices() {
         if (navigator.getGamepads) {
           const ss = navigator.getGamepads();
-          for (const Ms of ss) Ms && this._addGamePad(Ms)
+          for (const Cs of ss) Cs && this._addGamePad(Cs)
         }
-        "function" === typeof matchMedia && matchMedia("(pointer:fine)").matches && this._addPointerDevice(Es.Mouse, 0, 0, 0)
+        "function" === typeof matchMedia && matchMedia("(pointer:fine)").matches && this._addPointerDevice(vs.Mouse, 0, 0, 0)
       }
       _addGamePad(ss) {
-        const Ms = this._getGamepadDeviceType(ss.id),
-          qs = ss.index;
-        this._gamepads = this._gamepads || new Array(ss.index + 1), this._registerDevice(Ms, qs, ss.buttons.length + ss.axes.length), this._gamepads[qs] = Ms
+        const Cs = this._getGamepadDeviceType(ss.id),
+          ts = ss.index;
+        this._gamepads = this._gamepads || new Array(ss.index + 1), this._registerDevice(Cs, ts, ss.buttons.length + ss.axes.length), this._gamepads[ts] = Cs
       }
-      _addPointerDevice(ss, Ms, qs, Ps) {
-        this._pointerActive || (this._pointerActive = !0), this._registerDevice(ss, Ms, Ts);
-        const as = this._inputs[ss][Ms];
-        as[0] = qs, as[1] = Ps
+      _addPointerDevice(ss, Cs, ts, ks) {
+        this._pointerActive || (this._pointerActive = !0), this._registerDevice(ss, Cs, Ls);
+        const os = this._inputs[ss][Cs];
+        os[0] = ts, os[1] = ks
       }
-      _registerDevice(ss, Ms, qs) {
-        if (void 0 === Ms) throw `Unable to register device ${Es[ss]} to undefined slot.`;
-        if (this._inputs[ss] || (this._inputs[ss] = {}), !this._inputs[ss][Ms]) {
-          const Ps = new Array(qs);
-          Ps.fill(0), this._inputs[ss][Ms] = Ps, this._onDeviceConnected(ss, Ms)
+      _registerDevice(ss, Cs, ts) {
+        if (void 0 === Cs) throw `Unable to register device ${vs[ss]} to undefined slot.`;
+        if (this._inputs[ss] || (this._inputs[ss] = {}), !this._inputs[ss][Cs]) {
+          const ks = new Array(ts);
+          ks.fill(0), this._inputs[ss][Cs] = ks, this._onDeviceConnected(ss, Cs)
         }
       }
-      _unregisterDevice(ss, Ms) {
-        this._inputs[ss][Ms] && (delete this._inputs[ss][Ms], this._onDeviceDisconnected(ss, Ms))
+      _unregisterDevice(ss, Cs) {
+        this._inputs[ss][Cs] && (delete this._inputs[ss][Cs], this._onDeviceDisconnected(ss, Cs))
       }
       _handleKeyActions() {
         this._keyboardDownEvent = ss => {
-          this._keyboardActive || (this._keyboardActive = !0, this._registerDevice(Es.Keyboard, 0, 255));
-          const Ms = this._inputs[Es.Keyboard][0];
-          if (Ms) {
-            Ms[ss.keyCode] = 1;
-            const qs = ss;
-            qs.inputIndex = ss.keyCode, this._usingMacOs && ss.metaKey && "Meta" !== ss.key && (this._metaKeys.includes(ss.keyCode) || this._metaKeys.push(ss.keyCode)), this._onInputChanged(Es.Keyboard, 0, qs)
+          this._keyboardActive || (this._keyboardActive = !0, this._registerDevice(vs.Keyboard, 0, 255));
+          const Cs = this._inputs[vs.Keyboard][0];
+          if (Cs) {
+            Cs[ss.keyCode] = 1;
+            const ts = ss;
+            ts.inputIndex = ss.keyCode, this._usingMacOs && ss.metaKey && "Meta" !== ss.key && (this._metaKeys.includes(ss.keyCode) || this._metaKeys.push(ss.keyCode)), this._onInputChanged(vs.Keyboard, 0, ts)
           }
         }, this._keyboardUpEvent = ss => {
-          this._keyboardActive || (this._keyboardActive = !0, this._registerDevice(Es.Keyboard, 0, 255));
-          const Ms = this._inputs[Es.Keyboard][0];
-          if (Ms) {
-            Ms[ss.keyCode] = 0;
-            const qs = ss;
-            if (qs.inputIndex = ss.keyCode, this._usingMacOs && "Meta" === ss.key && this._metaKeys.length > 0) {
+          this._keyboardActive || (this._keyboardActive = !0, this._registerDevice(vs.Keyboard, 0, 255));
+          const Cs = this._inputs[vs.Keyboard][0];
+          if (Cs) {
+            Cs[ss.keyCode] = 0;
+            const ts = ss;
+            if (ts.inputIndex = ss.keyCode, this._usingMacOs && "Meta" === ss.key && this._metaKeys.length > 0) {
               for (const ss of this._metaKeys) {
-                const qs = xs.CreateDeviceEvent(Es.Keyboard, 0, ss, 0, this, this._elementToAttachTo);
-                Ms[ss] = 0, this._onInputChanged(Es.Keyboard, 0, qs)
+                const ts = Ks.CreateDeviceEvent(vs.Keyboard, 0, ss, 0, this, this._elementToAttachTo);
+                Cs[ss] = 0, this._onInputChanged(vs.Keyboard, 0, ts)
               }
               this._metaKeys.splice(0, this._metaKeys.length)
             }
-            this._onInputChanged(Es.Keyboard, 0, qs)
+            this._onInputChanged(vs.Keyboard, 0, ts)
           }
         }, this._keyboardBlurEvent = () => {
           if (this._keyboardActive) {
-            const ss = this._inputs[Es.Keyboard][0];
-            for (let Ms = 0; Ms < ss.length; Ms++)
-              if (0 !== ss[Ms]) {
-                ss[Ms] = 0;
-                const qs = xs.CreateDeviceEvent(Es.Keyboard, 0, Ms, 0, this, this._elementToAttachTo);
-                this._onInputChanged(Es.Keyboard, 0, qs)
+            const ss = this._inputs[vs.Keyboard][0];
+            for (let Cs = 0; Cs < ss.length; Cs++)
+              if (0 !== ss[Cs]) {
+                ss[Cs] = 0;
+                const ts = Ks.CreateDeviceEvent(vs.Keyboard, 0, Cs, 0, this, this._elementToAttachTo);
+                this._onInputChanged(vs.Keyboard, 0, ts)
               } this._usingMacOs && this._metaKeys.splice(0, this._metaKeys.length)
           }
         }, this._elementToAttachTo.addEventListener("keydown", this._keyboardDownEvent), this._elementToAttachTo.addEventListener("keyup", this._keyboardUpEvent), this._elementToAttachTo.addEventListener("blur", this._keyboardBlurEvent)
       }
       _handlePointerActions() {
-        this._maxTouchPoints = (0, Gs.h)() && navigator.maxTouchPoints || 2, this._activeTouchIds || (this._activeTouchIds = new Array(this._maxTouchPoints));
-        for (let Ps = 0; Ps < this._maxTouchPoints; Ps++) this._activeTouchIds[Ps] = -1;
+        this._maxTouchPoints = (0, Xs.e)() && navigator.maxTouchPoints || 2, this._activeTouchIds || (this._activeTouchIds = new Array(this._maxTouchPoints));
+        for (let ks = 0; ks < this._maxTouchPoints; ks++) this._activeTouchIds[ks] = -1;
         this._pointerMoveEvent = ss => {
-          const Ms = this._getPointerType(ss);
-          let qs = Ms === Es.Mouse ? 0 : this._activeTouchIds.indexOf(ss.pointerId);
-          if (Ms === Es.Touch && -1 === qs) {
+          const Cs = this._getPointerType(ss);
+          let ts = Cs === vs.Mouse ? 0 : this._activeTouchIds.indexOf(ss.pointerId);
+          if (Cs === vs.Touch && -1 === ts) {
             if (0 === ss.buttons) return;
-            const as = this._activeTouchIds.indexOf(-1);
-            if (!(as >= 0)) return void Ps.j.Warn(`Max number of touches exceeded.  Ignoring touches in excess of ${this._maxTouchPoints}`);
-            qs = as, this._activeTouchIds[as] = ss.pointerId, this._onDeviceConnected(Ms, qs)
+            const os = this._activeTouchIds.indexOf(-1);
+            if (!(os >= 0)) return void ks.h.Warn(`Max number of touches exceeded.  Ignoring touches in excess of ${this._maxTouchPoints}`);
+            ts = os, this._activeTouchIds[os] = ss.pointerId, this._onDeviceConnected(Cs, ts)
           }
-          this._inputs[Ms] || (this._inputs[Ms] = {}), this._inputs[Ms][qs] || this._addPointerDevice(Ms, qs, ss.clientX, ss.clientY);
-          const as = this._inputs[Ms][qs];
-          if (as) {
-            const Ps = ss;
-            Ps.inputIndex = cs.Move, as[cs.Horizontal] = ss.clientX, as[cs.Vertical] = ss.clientY, Ms === Es.Touch && 0 === as[cs.LeftClick] && (as[cs.LeftClick] = 1), void 0 === ss.pointerId && (ss.pointerId = this._mouseId), this._onInputChanged(Ms, qs, Ps), this._usingSafari || -1 === ss.button || (Ps.inputIndex = ss.button + 2, as[ss.button + 2] = as[ss.button + 2] ? 0 : 1, this._onInputChanged(Ms, qs, Ps))
+          this._inputs[Cs] || (this._inputs[Cs] = {}), this._inputs[Cs][ts] || this._addPointerDevice(Cs, ts, ss.clientX, ss.clientY);
+          const os = this._inputs[Cs][ts];
+          if (os) {
+            const ks = ss;
+            ks.inputIndex = ls.Move, os[ls.Horizontal] = ss.clientX, os[ls.Vertical] = ss.clientY, Cs === vs.Touch && 0 === os[ls.LeftClick] && (os[ls.LeftClick] = 1), void 0 === ss.pointerId && (ss.pointerId = this._mouseId), this._onInputChanged(Cs, ts, ks), this._usingSafari || -1 === ss.button || (ks.inputIndex = ss.button + 2, os[ss.button + 2] = os[ss.button + 2] ? 0 : 1, this._onInputChanged(Cs, ts, ks))
           }
         }, this._pointerDownEvent = ss => {
-          const Ms = this._getPointerType(ss);
-          let qs = Ms === Es.Mouse ? 0 : ss.pointerId;
-          if (Ms === Es.Touch) {
-            let Ms = this._activeTouchIds.indexOf(ss.pointerId);
-            if (-1 === Ms && (Ms = this._activeTouchIds.indexOf(-1)), !(Ms >= 0)) return void Ps.j.Warn(`Max number of touches exceeded.  Ignoring touches in excess of ${this._maxTouchPoints}`);
-            qs = Ms, this._activeTouchIds[Ms] = ss.pointerId
+          const Cs = this._getPointerType(ss);
+          let ts = Cs === vs.Mouse ? 0 : ss.pointerId;
+          if (Cs === vs.Touch) {
+            let Cs = this._activeTouchIds.indexOf(ss.pointerId);
+            if (-1 === Cs && (Cs = this._activeTouchIds.indexOf(-1)), !(Cs >= 0)) return void ks.h.Warn(`Max number of touches exceeded.  Ignoring touches in excess of ${this._maxTouchPoints}`);
+            ts = Cs, this._activeTouchIds[Cs] = ss.pointerId
           }
-          this._inputs[Ms] || (this._inputs[Ms] = {}), this._inputs[Ms][qs] ? Ms === Es.Touch && this._onDeviceConnected(Ms, qs) : this._addPointerDevice(Ms, qs, ss.clientX, ss.clientY);
-          const as = this._inputs[Ms][qs];
-          if (as) {
-            const Ps = as[cs.Horizontal],
-              bs = as[cs.Vertical];
-            if (Ms === Es.Mouse) {
+          this._inputs[Cs] || (this._inputs[Cs] = {}), this._inputs[Cs][ts] ? Cs === vs.Touch && this._onDeviceConnected(Cs, ts) : this._addPointerDevice(Cs, ts, ss.clientX, ss.clientY);
+          const os = this._inputs[Cs][ts];
+          if (os) {
+            const ks = os[ls.Horizontal],
+              Ps = os[ls.Vertical];
+            if (Cs === vs.Mouse) {
               if (void 0 === ss.pointerId && (ss.pointerId = this._mouseId), !document.pointerLockElement) try {
                 this._elementToAttachTo.setPointerCapture(this._mouseId)
-              } catch (Ys) {}
+              } catch (Es) {}
             } else if (ss.pointerId && !document.pointerLockElement) try {
               this._elementToAttachTo.setPointerCapture(ss.pointerId)
-            } catch (Ys) {}
-            as[cs.Horizontal] = ss.clientX, as[cs.Vertical] = ss.clientY, as[ss.button + 2] = 1;
-            const gs = ss;
-            gs.inputIndex = ss.button + 2, this._onInputChanged(Ms, qs, gs), Ps === ss.clientX && bs === ss.clientY || (gs.inputIndex = cs.Move, this._onInputChanged(Ms, qs, gs))
+            } catch (Es) {}
+            os[ls.Horizontal] = ss.clientX, os[ls.Vertical] = ss.clientY, os[ss.button + 2] = 1;
+            const Os = ss;
+            Os.inputIndex = ss.button + 2, this._onInputChanged(Cs, ts, Os), ks === ss.clientX && Ps === ss.clientY || (Os.inputIndex = ls.Move, this._onInputChanged(Cs, ts, Os))
           }
         }, this._pointerUpEvent = ss => {
-          const Ms = this._getPointerType(ss),
-            qs = Ms === Es.Mouse ? 0 : this._activeTouchIds.indexOf(ss.pointerId);
-          if (Ms === Es.Touch) {
-            if (-1 === qs) return;
-            this._activeTouchIds[qs] = -1
+          const Cs = this._getPointerType(ss),
+            ts = Cs === vs.Mouse ? 0 : this._activeTouchIds.indexOf(ss.pointerId);
+          if (Cs === vs.Touch) {
+            if (-1 === ts) return;
+            this._activeTouchIds[ts] = -1
           }
-          const Ps = this._inputs[Ms]?.[qs];
-          let as = ss.button,
-            Ys = Ps && 0 !== Ps[as + 2];
-          if (!Ys && this._isUsingFirefox && this._usingMacOs && Ps && (as = 2 === as ? 0 : 2, Ys = 0 !== Ps[as + 2]), Ys) {
-            const Ys = Ps[cs.Horizontal],
-              bs = Ps[cs.Vertical];
-            Ps[cs.Horizontal] = ss.clientX, Ps[cs.Vertical] = ss.clientY, Ps[as + 2] = 0;
-            const gs = ss;
-            void 0 === ss.pointerId && (ss.pointerId = this._mouseId), Ys === ss.clientX && bs === ss.clientY || (gs.inputIndex = cs.Move, this._onInputChanged(Ms, qs, gs)), gs.inputIndex = as + 2, Ms === Es.Mouse && this._mouseId >= 0 && this._elementToAttachTo.hasPointerCapture?.(this._mouseId) ? this._elementToAttachTo.releasePointerCapture(this._mouseId) : ss.pointerId && this._elementToAttachTo.hasPointerCapture?.(ss.pointerId) && this._elementToAttachTo.releasePointerCapture(ss.pointerId), this._onInputChanged(Ms, qs, gs), Ms === Es.Touch && this._onDeviceDisconnected(Ms, qs)
+          const ks = this._inputs[Cs]?.[ts];
+          let os = ss.button,
+            Es = ks && 0 !== ks[os + 2];
+          if (!Es && this._isUsingFirefox && this._usingMacOs && ks && (os = 2 === os ? 0 : 2, Es = 0 !== ks[os + 2]), Es) {
+            const Es = ks[ls.Horizontal],
+              Ps = ks[ls.Vertical];
+            ks[ls.Horizontal] = ss.clientX, ks[ls.Vertical] = ss.clientY, ks[os + 2] = 0;
+            const Os = ss;
+            void 0 === ss.pointerId && (ss.pointerId = this._mouseId), Es === ss.clientX && Ps === ss.clientY || (Os.inputIndex = ls.Move, this._onInputChanged(Cs, ts, Os)), Os.inputIndex = os + 2, Cs === vs.Mouse && this._mouseId >= 0 && this._elementToAttachTo.hasPointerCapture?.(this._mouseId) ? this._elementToAttachTo.releasePointerCapture(this._mouseId) : ss.pointerId && this._elementToAttachTo.hasPointerCapture?.(ss.pointerId) && this._elementToAttachTo.releasePointerCapture(ss.pointerId), this._onInputChanged(Cs, ts, Os), Cs === vs.Touch && this._onDeviceDisconnected(Cs, ts)
           }
         }, this._pointerCancelTouch = ss => {
-          const Ms = this._activeTouchIds.indexOf(ss);
-          if (-1 === Ms) return;
-          this._elementToAttachTo.hasPointerCapture?.(ss) && this._elementToAttachTo.releasePointerCapture(ss), this._inputs[Es.Touch][Ms][cs.LeftClick] = 0;
-          const qs = xs.CreateDeviceEvent(Es.Touch, Ms, cs.LeftClick, 0, this, this._elementToAttachTo, ss);
-          this._onInputChanged(Es.Touch, Ms, qs), this._activeTouchIds[Ms] = -1, this._onDeviceDisconnected(Es.Touch, Ms)
+          const Cs = this._activeTouchIds.indexOf(ss);
+          if (-1 === Cs) return;
+          this._elementToAttachTo.hasPointerCapture?.(ss) && this._elementToAttachTo.releasePointerCapture(ss), this._inputs[vs.Touch][Cs][ls.LeftClick] = 0;
+          const ts = Ks.CreateDeviceEvent(vs.Touch, Cs, ls.LeftClick, 0, this, this._elementToAttachTo, ss);
+          this._onInputChanged(vs.Touch, Cs, ts), this._activeTouchIds[Cs] = -1, this._onDeviceDisconnected(vs.Touch, Cs)
         }, this._pointerCancelEvent = ss => {
           if ("mouse" === ss.pointerType) {
-            const ss = this._inputs[Es.Mouse][0];
+            const ss = this._inputs[vs.Mouse][0];
             this._mouseId >= 0 && this._elementToAttachTo.hasPointerCapture?.(this._mouseId) && this._elementToAttachTo.releasePointerCapture(this._mouseId);
-            for (let Ms = cs.LeftClick; Ms <= cs.BrowserForward; Ms++)
-              if (1 === ss[Ms]) {
-                ss[Ms] = 0;
-                const qs = xs.CreateDeviceEvent(Es.Mouse, 0, Ms, 0, this, this._elementToAttachTo);
-                this._onInputChanged(Es.Mouse, 0, qs)
+            for (let Cs = ls.LeftClick; Cs <= ls.BrowserForward; Cs++)
+              if (1 === ss[Cs]) {
+                ss[Cs] = 0;
+                const ts = Ks.CreateDeviceEvent(vs.Mouse, 0, Cs, 0, this, this._elementToAttachTo);
+                this._onInputChanged(vs.Mouse, 0, ts)
               }
           } else this._pointerCancelTouch(ss.pointerId)
         }, this._pointerLeaveEvent = ss => {
           "pen" === ss.pointerType && this._pointerCancelTouch(ss.pointerId)
         }, this._wheelEventName = "onwheel" in document.createElement("div") ? "wheel" : void 0 !== document.onmousewheel ? "mousewheel" : "DOMMouseScroll";
         let ss = !1;
-        const Ms = function() {};
+        const Cs = function() {};
         try {
-          const qs = Object.defineProperty({}, "passive", {
+          const ts = Object.defineProperty({}, "passive", {
             get: function() {
               ss = !0
             }
           });
-          this._elementToAttachTo.addEventListener("test", Ms, qs), this._elementToAttachTo.removeEventListener("test", Ms, qs)
-        } catch (qs) {}
+          this._elementToAttachTo.addEventListener("test", Cs, ts), this._elementToAttachTo.removeEventListener("test", Cs, ts)
+        } catch (ts) {}
         this._pointerBlurEvent = () => {
-          if (this.isDeviceAvailable(Es.Mouse)) {
-            const ss = this._inputs[Es.Mouse][0];
+          if (this.isDeviceAvailable(vs.Mouse)) {
+            const ss = this._inputs[vs.Mouse][0];
             this._mouseId >= 0 && this._elementToAttachTo.hasPointerCapture?.(this._mouseId) && this._elementToAttachTo.releasePointerCapture(this._mouseId);
-            for (let Ms = cs.LeftClick; Ms <= cs.BrowserForward; Ms++)
-              if (1 === ss[Ms]) {
-                ss[Ms] = 0;
-                const qs = xs.CreateDeviceEvent(Es.Mouse, 0, Ms, 0, this, this._elementToAttachTo);
-                this._onInputChanged(Es.Mouse, 0, qs)
+            for (let Cs = ls.LeftClick; Cs <= ls.BrowserForward; Cs++)
+              if (1 === ss[Cs]) {
+                ss[Cs] = 0;
+                const ts = Ks.CreateDeviceEvent(vs.Mouse, 0, Cs, 0, this, this._elementToAttachTo);
+                this._onInputChanged(vs.Mouse, 0, ts)
               }
           }
-          if (this.isDeviceAvailable(Es.Touch)) {
-            const ss = this._inputs[Es.Touch];
-            for (let Ms = 0; Ms < this._activeTouchIds.length; Ms++) {
-              const qs = this._activeTouchIds[Ms];
-              if (this._elementToAttachTo.hasPointerCapture?.(qs) && this._elementToAttachTo.releasePointerCapture(qs), -1 !== qs && 1 === ss[Ms]?.[cs.LeftClick]) {
-                ss[Ms][cs.LeftClick] = 0;
-                const Ps = xs.CreateDeviceEvent(Es.Touch, Ms, cs.LeftClick, 0, this, this._elementToAttachTo, qs);
-                this._onInputChanged(Es.Touch, Ms, Ps), this._activeTouchIds[Ms] = -1, this._onDeviceDisconnected(Es.Touch, Ms)
+          if (this.isDeviceAvailable(vs.Touch)) {
+            const ss = this._inputs[vs.Touch];
+            for (let Cs = 0; Cs < this._activeTouchIds.length; Cs++) {
+              const ts = this._activeTouchIds[Cs];
+              if (this._elementToAttachTo.hasPointerCapture?.(ts) && this._elementToAttachTo.releasePointerCapture(ts), -1 !== ts && 1 === ss[Cs]?.[ls.LeftClick]) {
+                ss[Cs][ls.LeftClick] = 0;
+                const ks = Ks.CreateDeviceEvent(vs.Touch, Cs, ls.LeftClick, 0, this, this._elementToAttachTo, ts);
+                this._onInputChanged(vs.Touch, Cs, ks), this._activeTouchIds[Cs] = -1, this._onDeviceDisconnected(vs.Touch, Cs)
               }
             }
           }
         }, this._pointerWheelEvent = ss => {
-          const Ms = Es.Mouse;
-          this._inputs[Ms] || (this._inputs[Ms] = []), this._inputs[Ms][0] || (this._pointerActive = !0, this._registerDevice(Ms, 0, Ts));
-          const qs = this._inputs[Ms][0];
-          if (qs) {
-            qs[cs.MouseWheelX] = ss.deltaX || 0, qs[cs.MouseWheelY] = ss.deltaY || ss.wheelDelta || 0, qs[cs.MouseWheelZ] = ss.deltaZ || 0;
-            const Ps = ss;
-            void 0 === ss.pointerId && (ss.pointerId = this._mouseId), 0 !== qs[cs.MouseWheelX] && (Ps.inputIndex = cs.MouseWheelX, this._onInputChanged(Ms, 0, Ps)), 0 !== qs[cs.MouseWheelY] && (Ps.inputIndex = cs.MouseWheelY, this._onInputChanged(Ms, 0, Ps)), 0 !== qs[cs.MouseWheelZ] && (Ps.inputIndex = cs.MouseWheelZ, this._onInputChanged(Ms, 0, Ps))
+          const Cs = vs.Mouse;
+          this._inputs[Cs] || (this._inputs[Cs] = []), this._inputs[Cs][0] || (this._pointerActive = !0, this._registerDevice(Cs, 0, Ls));
+          const ts = this._inputs[Cs][0];
+          if (ts) {
+            ts[ls.MouseWheelX] = ss.deltaX || 0, ts[ls.MouseWheelY] = ss.deltaY || ss.wheelDelta || 0, ts[ls.MouseWheelZ] = ss.deltaZ || 0;
+            const ks = ss;
+            void 0 === ss.pointerId && (ss.pointerId = this._mouseId), 0 !== ts[ls.MouseWheelX] && (ks.inputIndex = ls.MouseWheelX, this._onInputChanged(Cs, 0, ks)), 0 !== ts[ls.MouseWheelY] && (ks.inputIndex = ls.MouseWheelY, this._onInputChanged(Cs, 0, ks)), 0 !== ts[ls.MouseWheelZ] && (ks.inputIndex = ls.MouseWheelZ, this._onInputChanged(Cs, 0, ks))
           }
         }, this._usingMacOs && this._isUsingChromium && (this._pointerMacOsChromeOutEvent = ss => {
           ss.buttons > 1 && this._pointerCancelEvent(ss)
         }, this._elementToAttachTo.addEventListener("lostpointercapture", this._pointerMacOsChromeOutEvent)), this._elementToAttachTo.addEventListener(this._eventPrefix + "move", this._pointerMoveEvent), this._elementToAttachTo.addEventListener(this._eventPrefix + "down", this._pointerDownEvent), this._elementToAttachTo.addEventListener(this._eventPrefix + "up", this._pointerUpEvent), this._elementToAttachTo.addEventListener(this._eventPrefix + "cancel", this._pointerCancelEvent), this._elementToAttachTo.addEventListener(this._eventPrefix + "leave", this._pointerLeaveEvent), this._elementToAttachTo.addEventListener("blur", this._pointerBlurEvent), this._elementToAttachTo.addEventListener(this._wheelEventName, this._pointerWheelEvent, !!ss && {
           passive: !1
         }), this._pointerInputClearObserver = this._engine.onEndFrameObservable.add((() => {
-          if (this.isDeviceAvailable(Es.Mouse)) {
-            const ss = this._inputs[Es.Mouse][0];
-            ss[cs.MouseWheelX] = 0, ss[cs.MouseWheelY] = 0, ss[cs.MouseWheelZ] = 0
+          if (this.isDeviceAvailable(vs.Mouse)) {
+            const ss = this._inputs[vs.Mouse][0];
+            ss[ls.MouseWheelX] = 0, ss[ls.MouseWheelY] = 0, ss[ls.MouseWheelZ] = 0
           }
         }))
       }
@@ -7265,141 +7265,141 @@ export const modules = {
           this._addGamePad(ss.gamepad)
         }, this._gamepadDisconnectedEvent = ss => {
           if (this._gamepads) {
-            const Ms = this._getGamepadDeviceType(ss.gamepad.id),
-              qs = ss.gamepad.index;
-            this._unregisterDevice(Ms, qs), delete this._gamepads[qs]
+            const Cs = this._getGamepadDeviceType(ss.gamepad.id),
+              ts = ss.gamepad.index;
+            this._unregisterDevice(Cs, ts), delete this._gamepads[ts]
           }
         }, window.addEventListener("gamepadconnected", this._gamepadConnectedEvent), window.addEventListener("gamepaddisconnected", this._gamepadDisconnectedEvent)
       }
-      _updateDevice(ss, Ms, qs) {
-        const Ps = navigator.getGamepads()[Ms];
-        if (Ps && ss === this._gamepads[Ms]) {
-          const as = this._inputs[ss][Ms];
-          qs >= Ps.buttons.length ? as[qs] = Ps.axes[qs - Ps.buttons.length].valueOf() : as[qs] = Ps.buttons[qs].value
+      _updateDevice(ss, Cs, ts) {
+        const ks = navigator.getGamepads()[Cs];
+        if (ks && ss === this._gamepads[Cs]) {
+          const os = this._inputs[ss][Cs];
+          ts >= ks.buttons.length ? os[ts] = ks.axes[ts - ks.buttons.length].valueOf() : os[ts] = ks.buttons[ts].value
         }
       }
       _getGamepadDeviceType(ss) {
-        return -1 !== ss.indexOf("054c") ? -1 !== ss.indexOf("0ce6") ? Es.DualSense : Es.DualShock : -1 !== ss.indexOf("Xbox One") || -1 !== ss.search("Xbox 360") || -1 !== ss.search("xinput") || -1 !== ss.indexOf("045e") && -1 === ss.indexOf("Surface Dock") ? Es.Xbox : -1 !== ss.indexOf("057e") ? Es.Switch : Es.Generic
+        return -1 !== ss.indexOf("054c") ? -1 !== ss.indexOf("0ce6") ? vs.DualSense : vs.DualShock : -1 !== ss.indexOf("Xbox One") || -1 !== ss.search("Xbox 360") || -1 !== ss.search("xinput") || -1 !== ss.indexOf("045e") && -1 === ss.indexOf("Surface Dock") ? vs.Xbox : -1 !== ss.indexOf("057e") ? vs.Switch : vs.Generic
       }
       _getPointerType(ss) {
-        let Ms = Es.Mouse;
-        return ("touch" === ss.pointerType || "pen" === ss.pointerType || ss.touches) && (Ms = Es.Touch), Ms
+        let Cs = vs.Mouse;
+        return ("touch" === ss.pointerType || "pen" === ss.pointerType || ss.touches) && (Cs = vs.Touch), Cs
       }
     }
-    class As {
-      constructor(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.deviceType = Ms, this.deviceSlot = qs, this.onInputChangedObservable = new bs.d, this._deviceInputSystem = ss
+    class Us {
+      constructor(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.deviceType = Cs, this.deviceSlot = ts, this.onInputChangedObservable = new Ps.e, this._deviceInputSystem = ss
       }
       getInput(ss) {
         return this._deviceInputSystem.pollInput(this.deviceType, this.deviceSlot, ss)
       }
     }
-    class fs {
+    class ys {
       constructor(ss) {
         this._registeredManagers = new Array, this._refCount = 0, this.registerManager = ss => {
-          for (let Ms = 0; Ms < this._devices.length; Ms++) {
-            const qs = this._devices[Ms];
-            for (const Ps in qs) {
-              const qs = +Ps;
-              ss._addDevice(new As(this._deviceInputSystem, Ms, qs))
+          for (let Cs = 0; Cs < this._devices.length; Cs++) {
+            const ts = this._devices[Cs];
+            for (const ks in ts) {
+              const ts = +ks;
+              ss._addDevice(new Us(this._deviceInputSystem, Cs, ts))
             }
           }
           this._registeredManagers.push(ss)
         }, this.unregisterManager = ss => {
-          const Ms = this._registeredManagers.indexOf(ss);
-          Ms > -1 && this._registeredManagers.splice(Ms, 1)
+          const Cs = this._registeredManagers.indexOf(ss);
+          Cs > -1 && this._registeredManagers.splice(Cs, 1)
         };
-        const Ms = Object.keys(Es).length / 2;
-        this._devices = new Array(Ms);
-        const qs = (ss, Ms) => {
-            this._devices[ss] || (this._devices[ss] = new Array), this._devices[ss][Ms] || (this._devices[ss][Ms] = Ms);
-            for (const qs of this._registeredManagers) {
-              const Ps = new As(this._deviceInputSystem, ss, Ms);
-              qs._addDevice(Ps)
+        const Cs = Object.keys(vs).length / 2;
+        this._devices = new Array(Cs);
+        const ts = (ss, Cs) => {
+            this._devices[ss] || (this._devices[ss] = new Array), this._devices[ss][Cs] || (this._devices[ss][Cs] = Cs);
+            for (const ts of this._registeredManagers) {
+              const ks = new Us(this._deviceInputSystem, ss, Cs);
+              ts._addDevice(ks)
             }
           },
-          Ps = (ss, Ms) => {
-            this._devices[ss]?.[Ms] && delete this._devices[ss][Ms];
-            for (const qs of this._registeredManagers) qs._removeDevice(ss, Ms)
+          ks = (ss, Cs) => {
+            this._devices[ss]?.[Cs] && delete this._devices[ss][Cs];
+            for (const ts of this._registeredManagers) ts._removeDevice(ss, Cs)
           },
-          as = (ss, Ms, qs) => {
-            if (qs)
-              for (const Ps of this._registeredManagers) Ps._onInputChanged(ss, Ms, qs)
+          os = (ss, Cs, ts) => {
+            if (ts)
+              for (const ks of this._registeredManagers) ks._onInputChanged(ss, Cs, ts)
           };
-        "undefined" !== typeof _native ? this._deviceInputSystem = new Ls(qs, Ps, as) : this._deviceInputSystem = new ls(ss, qs, Ps, as)
+        "undefined" !== typeof _native ? this._deviceInputSystem = new Rs(ts, ks, os) : this._deviceInputSystem = new gs(ss, ts, ks, os)
       }
       dispose() {
         this._deviceInputSystem.dispose()
       }
     }
-    class Rs {
-      getDeviceSource(ss, Ms) {
-        if (void 0 === Ms) {
+    class Ws {
+      getDeviceSource(ss, Cs) {
+        if (void 0 === Cs) {
           if (void 0 === this._firstDevice[ss]) return null;
-          Ms = this._firstDevice[ss]
+          Cs = this._firstDevice[ss]
         }
-        return this._devices[ss] && void 0 !== this._devices[ss][Ms] ? this._devices[ss][Ms] : null
+        return this._devices[ss] && void 0 !== this._devices[ss][Cs] ? this._devices[ss][Cs] : null
       }
       getDeviceSources(ss) {
         return this._devices[ss] ? this._devices[ss].filter((ss => !!ss)) : []
       }
       constructor(ss) {
-        const Ms = Object.keys(Es).length / 2;
-        this._devices = new Array(Ms), this._firstDevice = new Array(Ms), this._engine = ss, this._engine._deviceSourceManager || (this._engine._deviceSourceManager = new fs(ss)), this._engine._deviceSourceManager._refCount++, this.onDeviceConnectedObservable = new bs.d((ss => {
-          for (const Ms of this._devices)
-            if (Ms)
-              for (const qs of Ms) qs && this.onDeviceConnectedObservable.notifyObserver(ss, qs)
-        })), this.onDeviceDisconnectedObservable = new bs.d, this._engine._deviceSourceManager.registerManager(this), this._onDisposeObserver = ss.lN.add((() => {
+        const Cs = Object.keys(vs).length / 2;
+        this._devices = new Array(Cs), this._firstDevice = new Array(Cs), this._engine = ss, this._engine._deviceSourceManager || (this._engine._deviceSourceManager = new ys(ss)), this._engine._deviceSourceManager._refCount++, this.onDeviceConnectedObservable = new Ps.e((ss => {
+          for (const Cs of this._devices)
+            if (Cs)
+              for (const ts of Cs) ts && this.onDeviceConnectedObservable.notifyObserver(ss, ts)
+        })), this.onDeviceDisconnectedObservable = new Ps.e, this._engine._deviceSourceManager.registerManager(this), this._onDisposeObserver = ss.mY.add((() => {
           this.dispose()
         }))
       }
       dispose() {
-        this.onDeviceConnectedObservable.clear(), this.onDeviceDisconnectedObservable.clear(), this._engine._deviceSourceManager && (this._engine._deviceSourceManager.unregisterManager(this), --this._engine._deviceSourceManager._refCount < 1 && (this._engine._deviceSourceManager.dispose(), delete this._engine._deviceSourceManager)), this._engine.lN.remove(this._onDisposeObserver)
+        this.onDeviceConnectedObservable.clear(), this.onDeviceDisconnectedObservable.clear(), this._engine._deviceSourceManager && (this._engine._deviceSourceManager.unregisterManager(this), --this._engine._deviceSourceManager._refCount < 1 && (this._engine._deviceSourceManager.dispose(), delete this._engine._deviceSourceManager)), this._engine.mY.remove(this._onDisposeObserver)
       }
       _addDevice(ss) {
         this._devices[ss.deviceType] || (this._devices[ss.deviceType] = []), this._devices[ss.deviceType][ss.deviceSlot] || (this._devices[ss.deviceType][ss.deviceSlot] = ss, this._updateFirstDevices(ss.deviceType)), this.onDeviceConnectedObservable.notifyObservers(ss)
       }
-      _removeDevice(ss, Ms) {
-        const qs = this._devices[ss]?.[Ms];
-        this.onDeviceDisconnectedObservable.notifyObservers(qs), this._devices[ss]?.[Ms] && delete this._devices[ss][Ms], this._updateFirstDevices(ss)
+      _removeDevice(ss, Cs) {
+        const ts = this._devices[ss]?.[Cs];
+        this.onDeviceDisconnectedObservable.notifyObservers(ts), this._devices[ss]?.[Cs] && delete this._devices[ss][Cs], this._updateFirstDevices(ss)
       }
-      _onInputChanged(ss, Ms, qs) {
-        this._devices[ss]?.[Ms]?.onInputChangedObservable.notifyObservers(qs)
+      _onInputChanged(ss, Cs, ts) {
+        this._devices[ss]?.[Cs]?.onInputChangedObservable.notifyObservers(ts)
       }
       _updateFirstDevices(ss) {
         switch (ss) {
-          case Es.Keyboard:
-          case Es.Mouse:
+          case vs.Keyboard:
+          case vs.Mouse:
             this._firstDevice[ss] = 0;
             break;
-          case Es.Touch:
-          case Es.DualSense:
-          case Es.DualShock:
-          case Es.Xbox:
-          case Es.Switch:
-          case Es.Generic: {
+          case vs.Touch:
+          case vs.DualSense:
+          case vs.DualShock:
+          case vs.Xbox:
+          case vs.Switch:
+          case vs.Generic: {
             delete this._firstDevice[ss];
-            const Ms = this._devices[ss];
-            if (Ms)
-              for (let qs = 0; qs < Ms.length; qs++)
-                if (Ms[qs]) {
-                  this._firstDevice[ss] = qs;
+            const Cs = this._devices[ss];
+            if (Cs)
+              for (let ts = 0; ts < Cs.length; ts++)
+                if (Cs[ts]) {
+                  this._firstDevice[ss] = ts;
                   break
                 } break
           }
         }
       }
     }
-    var ys = qs(43734);
-    class Cs {
+    var is = ts(43758);
+    class rs {
       constructor() {
         this._singleClick = !1, this._doubleClick = !1, this._hasSwiped = !1, this._ignore = !1
       }
       get singleClick() {
         return this._singleClick
       }
-      get kz() {
+      get qx() {
         return this._doubleClick
       }
       get hasSwiped() {
@@ -7411,7 +7411,7 @@ export const modules = {
       set singleClick(ss) {
         this._singleClick = ss
       }
-      set kz(ss) {
+      set qx(ss) {
         this._doubleClick = ss
       }
       set hasSwiped(ss) {
@@ -7421,9 +7421,9 @@ export const modules = {
         this._ignore = ss
       }
     }
-    class es {
+    class Zs {
       constructor(ss) {
-        this._alreadyAttached = !1, this._meshPickProceed = !1, this._currentPickResult = null, this._previousPickResult = null, this._activePointerIds = new Array, this._activePointerIdsCount = 0, this._doubleClickOccured = !1, this._isSwiping = !1, this._swipeButtonPressed = -1, this._skipPointerTap = !1, this._isMultiTouchGesture = !1, this._pointerX = 0, this._pointerY = 0, this._startingPointerPosition = new zs.k(0, 0), this._previousStartingPointerPosition = new zs.k(0, 0), this._startingPointerTime = 0, this._previousStartingPointerTime = 0, this._pointerCaptures = {}, this._meshUnderPointerId = {}, this._movePointerInfo = null, this._latestPointerMoveEvents = new Map, this._cameraObserverCount = 0, this._delayedClicks = [null, null, null, null, null], this._deviceSourceManager = null, this._scene = ss || Zs.d.LastCreatedScene, this._scene
+        this._alreadyAttached = !1, this._meshPickProceed = !1, this._currentPickResult = null, this._previousPickResult = null, this._activePointerIds = new Array, this._activePointerIdsCount = 0, this._doubleClickOccured = !1, this._isSwiping = !1, this._swipeButtonPressed = -1, this._skipPointerTap = !1, this._isMultiTouchGesture = !1, this._pointerX = 0, this._pointerY = 0, this._startingPointerPosition = new ps.n(0, 0), this._previousStartingPointerPosition = new ps.n(0, 0), this._startingPointerTime = 0, this._previousStartingPointerTime = 0, this._pointerCaptures = {}, this._meshUnderPointerId = {}, this._movePointerInfo = null, this._latestPointerMoveEvents = new Map, this._cameraObserverCount = 0, this._delayedClicks = [null, null, null, null, null], this._deviceSourceManager = null, this._scene = ss || As.e.LastCreatedScene, this._scene
       }
       get meshUnderPointer() {
         return this._movePointerInfo && (this._movePointerInfo._generatePickInfo(), this._movePointerInfo = null), this._pointerOverMesh
@@ -7432,7 +7432,7 @@ export const modules = {
         return this._meshUnderPointerId[ss] || null
       }
       get unTranslatedPointer() {
-        return new zs.k(this._unTranslatedPointerX, this._unTranslatedPointerY)
+        return new ps.n(this._unTranslatedPointerX, this._unTranslatedPointerY)
       }
       get pointerX() {
         return this._pointerX
@@ -7447,29 +7447,29 @@ export const modules = {
         this._pointerY = ss
       }
       _updatePointerPosition(ss) {
-        const Ms = this._scene.hB().getInputElementClientRect();
-        Ms && (this._pointerX = ss.clientX - Ms.left, this._pointerY = ss.clientY - Ms.top, this._unTranslatedPointerX = this._pointerX, this._unTranslatedPointerY = this._pointerY)
+        const Cs = this._scene.zH().getInputElementClientRect();
+        Cs && (this._pointerX = ss.clientX - Cs.left, this._pointerY = ss.clientY - Cs.top, this._unTranslatedPointerX = this._pointerX, this._unTranslatedPointerY = this._pointerY)
       }
-      _processPointerMove(ss, Ms) {
-        const qs = this._scene,
-          Ps = qs.hB(),
-          as = Ps.getInputElement();
-        as && (as.tabIndex = Ps.canvasTabIndex, qs.doNotHandleCursors || (as.style.cursor = qs.defaultCursor)), this._setCursorAndPointerOverMesh(ss, Ms, qs);
-        for (const gs of qs._pointerMoveStage) {
-          ss = ss || this._pickMove(Ms);
-          const qs = !!ss?.pickedMesh;
-          ss = gs.action(this._unTranslatedPointerX, this._unTranslatedPointerY, ss, qs, as)
+      _processPointerMove(ss, Cs) {
+        const ts = this._scene,
+          ks = ts.zH(),
+          os = ks.getInputElement();
+        os && (os.tabIndex = ks.canvasTabIndex, ts.doNotHandleCursors || (os.style.cursor = ts.defaultCursor)), this._setCursorAndPointerOverMesh(ss, Cs, ts);
+        for (const Os of ts._pointerMoveStage) {
+          ss = ss || this._pickMove(Cs);
+          const ts = !!ss?.pickedMesh;
+          ss = Os.action(this._unTranslatedPointerX, this._unTranslatedPointerY, ss, ts, os)
         }
-        const Ys = Ms.inputIndex >= cs.MouseWheelX && Ms.inputIndex <= cs.MouseWheelZ ? Qs.e.POINTERWHEEL : Qs.e.POINTERMOVE;
-        let bs;
-        qs.onPointerMove && (ss = ss || this._pickMove(Ms), qs.onPointerMove(Ms, ss, Ys)), ss ? (bs = new Qs.l(Ys, Ms, ss), this._setRayOnPointerInfo(ss, Ms)) : (bs = new Qs.l(Ys, Ms, null, this), this._movePointerInfo = bs), qs.onPointerObservable.hasObservers() && qs.onPointerObservable.notifyObservers(bs, Ys)
+        const Es = Cs.inputIndex >= ls.MouseWheelX && Cs.inputIndex <= ls.MouseWheelZ ? us.c.POINTERWHEEL : us.c.POINTERMOVE;
+        let Ps;
+        ts.onPointerMove && (ss = ss || this._pickMove(Cs), ts.onPointerMove(Cs, ss, Es)), ss ? (Ps = new us.h(Es, Cs, ss), this._setRayOnPointerInfo(ss, Cs)) : (Ps = new us.h(Es, Cs, null, this), this._movePointerInfo = Ps), ts.onPointerObservable.hasObservers() && ts.onPointerObservable.notifyObservers(Ps, Es)
       }
-      _setRayOnPointerInfo(ss, Ms) {
-        const qs = this._scene;
-        ss && ys.d._IsPickingAvailable && (ss.ray || (ss.ray = qs.createPickingRay(Ms.offsetX, Ms.offsetY, zs.c.Identity(), qs.activeCamera)))
+      _setRayOnPointerInfo(ss, Cs) {
+        const ts = this._scene;
+        ss && is.d._IsPickingAvailable && (ss.ray || (ss.ray = ts.createPickingRay(Cs.offsetX, Cs.offsetY, ps.b.Identity(), ts.activeCamera)))
       }
-      _addCameraPointerObserver(ss, Ms) {
-        return this._cameraObserverCount++, this._scene.onPointerObservable.add(ss, Ms)
+      _addCameraPointerObserver(ss, Cs) {
+        return this._cameraObserverCount++, this._scene.onPointerObservable.add(ss, Cs)
       }
       _removeCameraPointerObserver(ss) {
         return this._cameraObserverCount--, this._scene.onPointerObservable.remove(ss)
@@ -7477,111 +7477,111 @@ export const modules = {
       _checkForPicking() {
         return !!(this._scene.onPointerObservable.observers.length > this._cameraObserverCount || this._scene.onPointerPick)
       }
-      _checkPrePointerObservable(ss, Ms, qs) {
-        const Ps = this._scene,
-          as = new Qs.i(qs, Ms, this._unTranslatedPointerX, this._unTranslatedPointerY);
-        return ss && (as.originalPickingInfo = ss, as.ray = ss.ray, "xr-near" === Ms.pointerType && ss.originMesh && (as.nearInteractionPickingInfo = ss)), Ps.onPrePointerObservable.notifyObservers(as, qs), !!as.skipOnPointerObservable
+      _checkPrePointerObservable(ss, Cs, ts) {
+        const ks = this._scene,
+          os = new us.g(ts, Cs, this._unTranslatedPointerX, this._unTranslatedPointerY);
+        return ss && (os.originalPickingInfo = ss, os.ray = ss.ray, "xr-near" === Cs.pointerType && ss.originMesh && (os.nearInteractionPickingInfo = ss)), ks.onPrePointerObservable.notifyObservers(os, ts), !!os.skipOnPointerObservable
       }
       _pickMove(ss) {
-        const Ms = this._scene,
-          qs = Ms.Jo(this._unTranslatedPointerX, this._unTranslatedPointerY, Ms.pointerMovePredicate, Ms.pointerMoveFastCheck, Ms.cameraToUseForPointers, Ms.pointerMoveTrianglePredicate);
-        return this._setCursorAndPointerOverMesh(qs, ss, Ms), qs
+        const Cs = this._scene,
+          ts = Cs.Uq(this._unTranslatedPointerX, this._unTranslatedPointerY, Cs.pointerMovePredicate, Cs.pointerMoveFastCheck, Cs.cameraToUseForPointers, Cs.pointerMoveTrianglePredicate);
+        return this._setCursorAndPointerOverMesh(ts, ss, Cs), ts
       }
       _updateMeshUnderPointer() {
         const ss = this._scene;
         if (!ss.constantlyUpdateMeshUnderPointer || 0 === this._latestPointerMoveEvents.size || ss.skipPointerMovePicking || !ss.cameraToUseForPointers && !ss.activeCamera) return;
         this._ensurePointerMovePredicate();
-        const Ms = this._pointerX,
-          qs = this._pointerY,
-          Ps = this._unTranslatedPointerX,
-          as = this._unTranslatedPointerY;
-        for (const Ys of this._latestPointerMoveEvents.values()) this._pointerX = Ys.pointerX, this._pointerY = Ys.pointerY, this._unTranslatedPointerX = Ys.unTranslatedPointerX, this._unTranslatedPointerY = Ys.unTranslatedPointerY, this._pickMove(Ys.event);
-        this._pointerX = Ms, this._pointerY = qs, this._unTranslatedPointerX = Ps, this._unTranslatedPointerY = as
+        const Cs = this._pointerX,
+          ts = this._pointerY,
+          ks = this._unTranslatedPointerX,
+          os = this._unTranslatedPointerY;
+        for (const Es of this._latestPointerMoveEvents.values()) this._pointerX = Es.pointerX, this._pointerY = Es.pointerY, this._unTranslatedPointerX = Es.unTranslatedPointerX, this._unTranslatedPointerY = Es.unTranslatedPointerY, this._pickMove(Es.event);
+        this._pointerX = Cs, this._pointerY = ts, this._unTranslatedPointerX = ks, this._unTranslatedPointerY = os
       }
       _ensurePointerMovePredicate() {
         const ss = this._scene;
-        ss.pointerMovePredicate || (ss.pointerMovePredicate = Ms => (Ms._isPointerMovePickable ?? Ms.MJ) && Ms.isVisible && Ms.isReady() && Ms.isEnabled() && (Ms.enablePointerMoveEvents || ss.constantlyUpdateMeshUnderPointer || null !== Ms._getActionManagerForTrigger()) && (!ss.cameraToUseForPointers || 0 !== (ss.cameraToUseForPointers.layerMask & Ms.layerMask)))
+        ss.pointerMovePredicate || (ss.pointerMovePredicate = Cs => (Cs._isPointerMovePickable ?? Cs.TT) && Cs.isVisible && Cs.isReady() && Cs.isEnabled() && (Cs.enablePointerMoveEvents || ss.constantlyUpdateMeshUnderPointer || null !== Cs._getActionManagerForTrigger()) && (!ss.cameraToUseForPointers || 0 !== (ss.cameraToUseForPointers.layerMask & Cs.layerMask)))
       }
-      _setCursorAndPointerOverMesh(ss, Ms, qs) {
-        const Ps = qs.hB().getInputElement();
+      _setCursorAndPointerOverMesh(ss, Cs, ts) {
+        const ks = ts.zH().getInputElement();
         if (ss?.pickedMesh) {
-          if (this.setPointerOverMesh(ss.pickedMesh, Ms.pointerId, ss, Ms), !qs.doNotHandleCursors && Ps && this._pointerOverMesh) {
+          if (this.setPointerOverMesh(ss.pickedMesh, Cs.pointerId, ss, Cs), !ts.doNotHandleCursors && ks && this._pointerOverMesh) {
             const ss = this._pointerOverMesh._getActionManagerForTrigger();
-            ss && ss.hasPointerTriggers && (Ps.style.cursor = ss.hoverCursor || qs.hoverCursor)
+            ss && ss.hasPointerTriggers && (ks.style.cursor = ss.hoverCursor || ts.hoverCursor)
           }
-        } else this.setPointerOverMesh(null, Ms.pointerId, ss, Ms)
+        } else this.setPointerOverMesh(null, Cs.pointerId, ss, Cs)
       }
-      simulatePointerMove(ss, Ms) {
-        const qs = new PointerEvent("pointermove", Ms);
-        qs.inputIndex = cs.Move, this._checkPrePointerObservable(ss, qs, Qs.e.POINTERMOVE) || this._processPointerMove(ss, qs)
+      simulatePointerMove(ss, Cs) {
+        const ts = new PointerEvent("pointermove", Cs);
+        ts.inputIndex = ls.Move, this._checkPrePointerObservable(ss, ts, us.c.POINTERMOVE) || this._processPointerMove(ss, ts)
       }
-      simulatePointerDown(ss, Ms) {
-        const qs = new PointerEvent("pointerdown", Ms);
-        qs.inputIndex = qs.button + 2, this._checkPrePointerObservable(ss, qs, Qs.e.POINTERDOWN) || this._processPointerDown(ss, qs)
+      simulatePointerDown(ss, Cs) {
+        const ts = new PointerEvent("pointerdown", Cs);
+        ts.inputIndex = ts.button + 2, this._checkPrePointerObservable(ss, ts, us.c.POINTERDOWN) || this._processPointerDown(ss, ts)
       }
-      _processPointerDown(ss, Ms) {
-        const qs = this._scene;
+      _processPointerDown(ss, Cs) {
+        const ts = this._scene;
         if (ss?.pickedMesh) {
           this._pickedDownMesh = ss.pickedMesh;
-          const Ps = ss.pickedMesh._getActionManagerForTrigger();
-          if (Ps) {
-            if (Ps.hasPickTriggers) switch (Ps.processTrigger(5, new Bs(ss.pickedMesh, qs.pointerX, qs.pointerY, ss.pickedMesh, Ms, ss)), Ms.button) {
+          const ks = ss.pickedMesh._getActionManagerForTrigger();
+          if (ks) {
+            if (ks.hasPickTriggers) switch (ks.processTrigger(5, new fs(ss.pickedMesh, ts.pointerX, ts.pointerY, ss.pickedMesh, Cs, ss)), Cs.button) {
               case 0:
-                Ps.processTrigger(2, new Bs(ss.pickedMesh, qs.pointerX, qs.pointerY, ss.pickedMesh, Ms, ss));
+                ks.processTrigger(2, new fs(ss.pickedMesh, ts.pointerX, ts.pointerY, ss.pickedMesh, Cs, ss));
                 break;
               case 1:
-                Ps.processTrigger(4, new Bs(ss.pickedMesh, qs.pointerX, qs.pointerY, ss.pickedMesh, Ms, ss));
+                ks.processTrigger(4, new fs(ss.pickedMesh, ts.pointerX, ts.pointerY, ss.pickedMesh, Cs, ss));
                 break;
               case 2:
-                Ps.processTrigger(3, new Bs(ss.pickedMesh, qs.pointerX, qs.pointerY, ss.pickedMesh, Ms, ss))
+                ks.processTrigger(3, new fs(ss.pickedMesh, ts.pointerX, ts.pointerY, ss.pickedMesh, Cs, ss))
             }
-            Ps.hasSpecificTrigger(8) && window.setTimeout((() => {
-              const ss = qs.Jo(this._unTranslatedPointerX, this._unTranslatedPointerY, (ss => ss.MJ && ss.isVisible && ss.isReady() && ss.actionManager && ss.actionManager.hasSpecificTrigger(8) && ss === this._pickedDownMesh), !1, qs.cameraToUseForPointers);
-              ss?.pickedMesh && Ps && 0 !== this._activePointerIdsCount && Date.now() - this._startingPointerTime > es.LongPressDelay && !this._isPointerSwiping() && (this._startingPointerTime = 0, Ps.processTrigger(8, Bs.CreateNew(ss.pickedMesh, Ms)))
-            }), es.LongPressDelay)
+            ks.hasSpecificTrigger(8) && window.setTimeout((() => {
+              const ss = ts.Uq(this._unTranslatedPointerX, this._unTranslatedPointerY, (ss => ss.TT && ss.isVisible && ss.isReady() && ss.actionManager && ss.actionManager.hasSpecificTrigger(8) && ss === this._pickedDownMesh), !1, ts.cameraToUseForPointers);
+              ss?.pickedMesh && ks && 0 !== this._activePointerIdsCount && Date.now() - this._startingPointerTime > Zs.LongPressDelay && !this._isPointerSwiping() && (this._startingPointerTime = 0, ks.processTrigger(8, fs.CreateNew(ss.pickedMesh, Cs)))
+            }), Zs.LongPressDelay)
           }
         } else
-          for (const Ys of qs._pointerDownStage) ss = Ys.action(this._unTranslatedPointerX, this._unTranslatedPointerY, ss, Ms, !1);
-        let Ps;
-        const as = Qs.e.POINTERDOWN;
-        ss ? (qs.onPointerDown && qs.onPointerDown(Ms, ss, as), Ps = new Qs.l(as, Ms, ss), this._setRayOnPointerInfo(ss, Ms)) : Ps = new Qs.l(as, Ms, null, this), qs.onPointerObservable.hasObservers() && qs.onPointerObservable.notifyObservers(Ps, as)
+          for (const Es of ts._pointerDownStage) ss = Es.action(this._unTranslatedPointerX, this._unTranslatedPointerY, ss, Cs, !1);
+        let ks;
+        const os = us.c.POINTERDOWN;
+        ss ? (ts.onPointerDown && ts.onPointerDown(Cs, ss, os), ks = new us.h(os, Cs, ss), this._setRayOnPointerInfo(ss, Cs)) : ks = new us.h(os, Cs, null, this), ts.onPointerObservable.hasObservers() && ts.onPointerObservable.notifyObservers(ks, os)
       }
       _isPointerSwiping() {
         return this._isSwiping
       }
-      simulatePointerUp(ss, Ms, qs) {
-        const Ps = new PointerEvent("pointerup", Ms);
-        Ps.inputIndex = cs.Move;
-        const as = new Cs;
-        qs ? as.kz = !0 : as.singleClick = !0, this._checkPrePointerObservable(ss, Ps, Qs.e.POINTERUP) || this._processPointerUp(ss, Ps, as)
+      simulatePointerUp(ss, Cs, ts) {
+        const ks = new PointerEvent("pointerup", Cs);
+        ks.inputIndex = ls.Move;
+        const os = new rs;
+        ts ? os.qx = !0 : os.singleClick = !0, this._checkPrePointerObservable(ss, ks, us.c.POINTERUP) || this._processPointerUp(ss, ks, os)
       }
-      _processPointerUp(ss, Ms, qs) {
-        const Ps = this._scene;
+      _processPointerUp(ss, Cs, ts) {
+        const ks = this._scene;
         if (ss?.pickedMesh) {
-          if (this._pickedUpMesh = ss.pickedMesh, this._pickedDownMesh === this._pickedUpMesh && (Ps.onPointerPick && Ps.onPointerPick(Ms, ss), qs.singleClick && !qs.ignore && Ps.onPointerObservable.observers.length > this._cameraObserverCount)) {
-            const qs = Qs.e.POINTERPICK,
-              as = new Qs.l(qs, Ms, ss);
-            this._setRayOnPointerInfo(ss, Ms), Ps.onPointerObservable.notifyObservers(as, qs)
+          if (this._pickedUpMesh = ss.pickedMesh, this._pickedDownMesh === this._pickedUpMesh && (ks.onPointerPick && ks.onPointerPick(Cs, ss), ts.singleClick && !ts.ignore && ks.onPointerObservable.observers.length > this._cameraObserverCount)) {
+            const ts = us.c.POINTERPICK,
+              os = new us.h(ts, Cs, ss);
+            this._setRayOnPointerInfo(ss, Cs), ks.onPointerObservable.notifyObservers(os, ts)
           }
-          const as = ss.pickedMesh._getActionManagerForTrigger();
-          if (as && !qs.ignore) {
-            as.processTrigger(7, Bs.CreateNew(ss.pickedMesh, Ms, ss)), !qs.hasSwiped && qs.singleClick && as.processTrigger(1, Bs.CreateNew(ss.pickedMesh, Ms, ss));
-            const Ps = ss.pickedMesh._getActionManagerForTrigger(6);
-            qs.kz && Ps && Ps.processTrigger(6, Bs.CreateNew(ss.pickedMesh, Ms, ss))
+          const os = ss.pickedMesh._getActionManagerForTrigger();
+          if (os && !ts.ignore) {
+            os.processTrigger(7, fs.CreateNew(ss.pickedMesh, Cs, ss)), !ts.hasSwiped && ts.singleClick && os.processTrigger(1, fs.CreateNew(ss.pickedMesh, Cs, ss));
+            const ks = ss.pickedMesh._getActionManagerForTrigger(6);
+            ts.qx && ks && ks.processTrigger(6, fs.CreateNew(ss.pickedMesh, Cs, ss))
           }
-        } else if (!qs.ignore)
-          for (const as of Ps._pointerUpStage) ss = as.action(this._unTranslatedPointerX, this._unTranslatedPointerY, ss, Ms, qs.kz);
+        } else if (!ts.ignore)
+          for (const os of ks._pointerUpStage) ss = os.action(this._unTranslatedPointerX, this._unTranslatedPointerY, ss, Cs, ts.qx);
         if (this._pickedDownMesh && this._pickedDownMesh !== this._pickedUpMesh) {
           const ss = this._pickedDownMesh._getActionManagerForTrigger(16);
-          ss && ss.processTrigger(16, Bs.CreateNew(this._pickedDownMesh, Ms))
+          ss && ss.processTrigger(16, fs.CreateNew(this._pickedDownMesh, Cs))
         }
-        if (!qs.ignore) {
-          const as = new Qs.l(Qs.e.POINTERUP, Ms, ss);
-          if (this._setRayOnPointerInfo(ss, Ms), Ps.onPointerObservable.notifyObservers(as, Qs.e.POINTERUP), Ps.onPointerUp && Ps.onPointerUp(Ms, ss, Qs.e.POINTERUP), !qs.hasSwiped && !this._skipPointerTap && !this._isMultiTouchGesture) {
-            let as = 0;
-            if (qs.singleClick ? as = Qs.e.POINTERTAP : qs.kz && (as = Qs.e.POINTERDOUBLETAP), as) {
-              const qs = new Qs.l(as, Ms, ss);
-              Ps.onPointerObservable.hasObservers() && Ps.onPointerObservable.hasSpecificMask(as) && Ps.onPointerObservable.notifyObservers(qs, as)
+        if (!ts.ignore) {
+          const os = new us.h(us.c.POINTERUP, Cs, ss);
+          if (this._setRayOnPointerInfo(ss, Cs), ks.onPointerObservable.notifyObservers(os, us.c.POINTERUP), ks.onPointerUp && ks.onPointerUp(Cs, ss, us.c.POINTERUP), !ts.hasSwiped && !this._skipPointerTap && !this._isMultiTouchGesture) {
+            let os = 0;
+            if (ts.singleClick ? os = us.c.POINTERTAP : ts.qx && (os = us.c.POINTERDOUBLETAP), os) {
+              const ts = new us.h(os, Cs, ss);
+              ks.onPointerObservable.hasObservers() && ks.onPointerObservable.hasSpecificMask(os) && ks.onPointerObservable.notifyObservers(ts, os)
             }
           }
         }
@@ -7592,49 +7592,49 @@ export const modules = {
       }
       attachControl() {
         let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          qs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        const as = this._scene,
-          Ys = as.hB();
-        Ps || (Ps = Ys.getInputElement()), this._alreadyAttached && this.detachControl(), Ps && (this._alreadyAttachedTo = Ps), this._deviceSourceManager = new Rs(Ys), this._initActionManager = ss => {
+          Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          ts = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        const os = this._scene,
+          Es = os.zH();
+        ks || (ks = Es.getInputElement()), this._alreadyAttached && this.detachControl(), ks && (this._alreadyAttachedTo = ks), this._deviceSourceManager = new Ws(Es), this._initActionManager = ss => {
           if (!this._meshPickProceed) {
-            const Ms = as.skipPointerUpPicking || 0 === as._registeredActions && !this._checkForPicking() && !as.onPointerUp ? null : as.Jo(this._unTranslatedPointerX, this._unTranslatedPointerY, as.pointerUpPredicate, as.pointerUpFastCheck, as.cameraToUseForPointers, as.pointerUpTrianglePredicate);
-            this._currentPickResult = Ms, Ms && (ss = Ms.hit && Ms.pickedMesh ? Ms.pickedMesh._getActionManagerForTrigger() : null), this._meshPickProceed = !0
+            const Cs = os.skipPointerUpPicking || 0 === os._registeredActions && !this._checkForPicking() && !os.onPointerUp ? null : os.Uq(this._unTranslatedPointerX, this._unTranslatedPointerY, os.pointerUpPredicate, os.pointerUpFastCheck, os.cameraToUseForPointers, os.pointerUpTrianglePredicate);
+            this._currentPickResult = Cs, Cs && (ss = Cs.hit && Cs.pickedMesh ? Cs.pickedMesh._getActionManagerForTrigger() : null), this._meshPickProceed = !0
           }
           return ss
-        }, this._delayedSimpleClick = (ss, Ms, qs) => {
-          if ((Date.now() - this._previousStartingPointerTime > es.DoubleClickDelay && !this._doubleClickOccured || ss !== this._previousButtonPressed) && (this._doubleClickOccured = !1, Ms.singleClick = !0, Ms.ignore = !1, this._delayedClicks[ss])) {
-            const Ms = this._delayedClicks[ss].evt,
-              qs = Qs.e.POINTERTAP,
-              Ps = new Qs.l(qs, Ms, this._currentPickResult);
-            as.onPointerObservable.hasObservers() && as.onPointerObservable.hasSpecificMask(qs) && as.onPointerObservable.notifyObservers(Ps, qs), this._delayedClicks[ss] = null
+        }, this._delayedSimpleClick = (ss, Cs, ts) => {
+          if ((Date.now() - this._previousStartingPointerTime > Zs.DoubleClickDelay && !this._doubleClickOccured || ss !== this._previousButtonPressed) && (this._doubleClickOccured = !1, Cs.singleClick = !0, Cs.ignore = !1, this._delayedClicks[ss])) {
+            const Cs = this._delayedClicks[ss].evt,
+              ts = us.c.POINTERTAP,
+              ks = new us.h(ts, Cs, this._currentPickResult);
+            os.onPointerObservable.hasObservers() && os.onPointerObservable.hasSpecificMask(ts) && os.onPointerObservable.notifyObservers(ks, ts), this._delayedClicks[ss] = null
           }
-        }, this._initClickEvent = (ss, Ms, qs, Ps) => {
-          const as = new Cs;
+        }, this._initClickEvent = (ss, Cs, ts, ks) => {
+          const os = new rs;
           this._currentPickResult = null;
-          let Ys = null,
-            bs = ss.hasSpecificMask(Qs.e.POINTERPICK) || Ms.hasSpecificMask(Qs.e.POINTERPICK) || ss.hasSpecificMask(Qs.e.POINTERTAP) || Ms.hasSpecificMask(Qs.e.POINTERTAP) || ss.hasSpecificMask(Qs.e.POINTERDOUBLETAP) || Ms.hasSpecificMask(Qs.e.POINTERDOUBLETAP);
-          !bs && Ws && (Ys = this._initActionManager(Ys, as), Ys && (bs = Ys.hasPickTriggers));
-          let gs = !1;
-          if (bs = bs && !this._isMultiTouchGesture, bs) {
-            const bs = qs.button;
-            if (as.hasSwiped = this._isPointerSwiping(), !as.hasSwiped) {
-              let vs = !es.ExclusiveDoubleClickMode;
-              if (vs || (vs = !ss.hasSpecificMask(Qs.e.POINTERDOUBLETAP) && !Ms.hasSpecificMask(Qs.e.POINTERDOUBLETAP), vs && !Ws.HasSpecificTrigger(6) && (Ys = this._initActionManager(Ys, as), Ys && (vs = !Ys.hasSpecificTrigger(6)))), vs)(Date.now() - this._previousStartingPointerTime > es.DoubleClickDelay || bs !== this._previousButtonPressed) && (as.singleClick = !0, Ps(as, this._currentPickResult), gs = !0);
+          let Es = null,
+            Ps = ss.hasSpecificMask(us.c.POINTERPICK) || Cs.hasSpecificMask(us.c.POINTERPICK) || ss.hasSpecificMask(us.c.POINTERTAP) || Cs.hasSpecificMask(us.c.POINTERTAP) || ss.hasSpecificMask(us.c.POINTERDOUBLETAP) || Cs.hasSpecificMask(us.c.POINTERDOUBLETAP);
+          !Ps && ns && (Es = this._initActionManager(Es, os), Es && (Ps = Es.hasPickTriggers));
+          let Os = !1;
+          if (Ps = Ps && !this._isMultiTouchGesture, Ps) {
+            const Ps = ts.button;
+            if (os.hasSwiped = this._isPointerSwiping(), !os.hasSwiped) {
+              let zs = !Zs.ExclusiveDoubleClickMode;
+              if (zs || (zs = !ss.hasSpecificMask(us.c.POINTERDOUBLETAP) && !Cs.hasSpecificMask(us.c.POINTERDOUBLETAP), zs && !ns.HasSpecificTrigger(6) && (Es = this._initActionManager(Es, os), Es && (zs = !Es.hasSpecificTrigger(6)))), zs)(Date.now() - this._previousStartingPointerTime > Zs.DoubleClickDelay || Ps !== this._previousButtonPressed) && (os.singleClick = !0, ks(os, this._currentPickResult), Os = !0);
               else {
                 const ss = {
-                  evt: qs,
-                  clickInfo: as,
-                  timeoutId: window.setTimeout(this._delayedSimpleClick.bind(this, bs, as, Ps), es.DoubleClickDelay)
+                  evt: ts,
+                  clickInfo: os,
+                  timeoutId: window.setTimeout(this._delayedSimpleClick.bind(this, Ps, os, ks), Zs.DoubleClickDelay)
                 };
-                this._delayedClicks[bs] = ss
+                this._delayedClicks[Ps] = ss
               }
-              let Fs = ss.hasSpecificMask(Qs.e.POINTERDOUBLETAP) || Ms.hasSpecificMask(Qs.e.POINTERDOUBLETAP);
-              !Fs && Ws.HasSpecificTrigger(6) && (Ys = this._initActionManager(Ys, as), Ys && (Fs = Ys.hasSpecificTrigger(6))), Fs && (bs === this._previousButtonPressed && Date.now() - this._previousStartingPointerTime < es.DoubleClickDelay && !this._doubleClickOccured ? (as.hasSwiped || this._isPointerSwiping() ? (this._doubleClickOccured = !1, this._previousStartingPointerTime = this._startingPointerTime, this._previousStartingPointerPosition.x = this._startingPointerPosition.x, this._previousStartingPointerPosition.y = this._startingPointerPosition.y, this._previousButtonPressed = bs, es.ExclusiveDoubleClickMode ? (this._delayedClicks[bs] && (clearTimeout(this._delayedClicks[bs]?.timeoutId), this._delayedClicks[bs] = null), Ps(as, this._previousPickResult)) : Ps(as, this._currentPickResult)) : (this._previousStartingPointerTime = 0, this._doubleClickOccured = !0, as.kz = !0, as.ignore = !1, es.ExclusiveDoubleClickMode && this._delayedClicks[bs] && (clearTimeout(this._delayedClicks[bs]?.timeoutId), this._delayedClicks[bs] = null), Ps(as, this._currentPickResult)), gs = !0) : (this._doubleClickOccured = !1, this._previousStartingPointerTime = this._startingPointerTime, this._previousStartingPointerPosition.x = this._startingPointerPosition.x, this._previousStartingPointerPosition.y = this._startingPointerPosition.y, this._previousButtonPressed = bs))
+              let hs = ss.hasSpecificMask(us.c.POINTERDOUBLETAP) || Cs.hasSpecificMask(us.c.POINTERDOUBLETAP);
+              !hs && ns.HasSpecificTrigger(6) && (Es = this._initActionManager(Es, os), Es && (hs = Es.hasSpecificTrigger(6))), hs && (Ps === this._previousButtonPressed && Date.now() - this._previousStartingPointerTime < Zs.DoubleClickDelay && !this._doubleClickOccured ? (os.hasSwiped || this._isPointerSwiping() ? (this._doubleClickOccured = !1, this._previousStartingPointerTime = this._startingPointerTime, this._previousStartingPointerPosition.x = this._startingPointerPosition.x, this._previousStartingPointerPosition.y = this._startingPointerPosition.y, this._previousButtonPressed = Ps, Zs.ExclusiveDoubleClickMode ? (this._delayedClicks[Ps] && (clearTimeout(this._delayedClicks[Ps]?.timeoutId), this._delayedClicks[Ps] = null), ks(os, this._previousPickResult)) : ks(os, this._currentPickResult)) : (this._previousStartingPointerTime = 0, this._doubleClickOccured = !0, os.qx = !0, os.ignore = !1, Zs.ExclusiveDoubleClickMode && this._delayedClicks[Ps] && (clearTimeout(this._delayedClicks[Ps]?.timeoutId), this._delayedClicks[Ps] = null), ks(os, this._currentPickResult)), Os = !0) : (this._doubleClickOccured = !1, this._previousStartingPointerTime = this._startingPointerTime, this._previousStartingPointerPosition.x = this._startingPointerPosition.x, this._previousStartingPointerPosition.y = this._startingPointerPosition.y, this._previousButtonPressed = Ps))
             }
           }
-          gs || Ps(as, this._currentPickResult)
+          Os || ks(os, this._currentPickResult)
         }, this._onPointerMove = ss => {
           if (this._updatePointerPosition(ss), this._latestPointerMoveEvents.set(ss.pointerId, {
               event: ss,
@@ -7642,65 +7642,65 @@ export const modules = {
               pointerY: this._pointerY,
               unTranslatedPointerX: this._unTranslatedPointerX,
               unTranslatedPointerY: this._unTranslatedPointerY
-            }), this._isSwiping || -1 === this._swipeButtonPressed || (this._isSwiping = Math.abs(this._startingPointerPosition.x - this._pointerX) > es.DragMovementThreshold || Math.abs(this._startingPointerPosition.y - this._pointerY) > es.DragMovementThreshold), Ys.isPointerLock && Ys._verifyPointerLock(), this._checkPrePointerObservable(null, ss, ss.inputIndex >= cs.MouseWheelX && ss.inputIndex <= cs.MouseWheelZ ? Qs.e.POINTERWHEEL : Qs.e.POINTERMOVE)) return;
-          if (!as.cameraToUseForPointers && !as.activeCamera) return;
-          if (as.skipPointerMovePicking) return void this._processPointerMove(new os.b, ss);
+            }), this._isSwiping || -1 === this._swipeButtonPressed || (this._isSwiping = Math.abs(this._startingPointerPosition.x - this._pointerX) > Zs.DragMovementThreshold || Math.abs(this._startingPointerPosition.y - this._pointerY) > Zs.DragMovementThreshold), Es.isPointerLock && Es._verifyPointerLock(), this._checkPrePointerObservable(null, ss, ss.inputIndex >= ls.MouseWheelX && ss.inputIndex <= ls.MouseWheelZ ? us.c.POINTERWHEEL : us.c.POINTERMOVE)) return;
+          if (!os.cameraToUseForPointers && !os.activeCamera) return;
+          if (os.skipPointerMovePicking) return void this._processPointerMove(new qs.c, ss);
           this._ensurePointerMovePredicate();
-          const Ms = as._registeredActions > 0 || as.constantlyUpdateMeshUnderPointer ? this._pickMove(ss) : null;
-          this._processPointerMove(Ms, ss)
+          const Cs = os._registeredActions > 0 || os.constantlyUpdateMeshUnderPointer ? this._pickMove(ss) : null;
+          this._processPointerMove(Cs, ss)
         }, this._onPointerDown = ss => {
-          const Ms = this._activePointerIds.indexOf(-1);
-          if (-1 === Ms ? this._activePointerIds.push(ss.pointerId) : this._activePointerIds[Ms] = ss.pointerId, this._activePointerIdsCount++, this._pickedDownMesh = null, this._meshPickProceed = !1, es.ExclusiveDoubleClickMode)
-            for (let Ps = 0; Ps < this._delayedClicks.length; Ps++)
-              if (this._delayedClicks[Ps])
-                if (ss.button === Ps) clearTimeout(this._delayedClicks[Ps]?.timeoutId);
+          const Cs = this._activePointerIds.indexOf(-1);
+          if (-1 === Cs ? this._activePointerIds.push(ss.pointerId) : this._activePointerIds[Cs] = ss.pointerId, this._activePointerIdsCount++, this._pickedDownMesh = null, this._meshPickProceed = !1, Zs.ExclusiveDoubleClickMode)
+            for (let ks = 0; ks < this._delayedClicks.length; ks++)
+              if (this._delayedClicks[ks])
+                if (ss.button === ks) clearTimeout(this._delayedClicks[ks]?.timeoutId);
                 else {
-                  const ss = this._delayedClicks[Ps].clickInfo;
+                  const ss = this._delayedClicks[ks].clickInfo;
                   this._doubleClickOccured = !1, ss.singleClick = !0, ss.ignore = !1;
-                  const Ms = this._delayedClicks[Ps].evt,
-                    qs = Qs.e.POINTERTAP,
-                    Ys = new Qs.l(qs, Ms, this._currentPickResult);
-                  as.onPointerObservable.hasObservers() && as.onPointerObservable.hasSpecificMask(qs) && as.onPointerObservable.notifyObservers(Ys, qs), this._delayedClicks[Ps] = null
-                } if (this._updatePointerPosition(ss), -1 === this._swipeButtonPressed && (this._swipeButtonPressed = ss.button), as.preventDefaultOnPointerDown && Ps && (ss.preventDefault(), Ps.focus()), this._startingPointerPosition.x = this._pointerX, this._startingPointerPosition.y = this._pointerY, this._startingPointerTime = Date.now(), this._checkPrePointerObservable(null, ss, Qs.e.POINTERDOWN)) return;
-          if (!as.cameraToUseForPointers && !as.activeCamera) return;
-          let qs;
-          this._pointerCaptures[ss.pointerId] = !0, as.pointerDownPredicate || (as.pointerDownPredicate = ss => ss.MJ && ss.isVisible && ss.isReady() && ss.isEnabled() && (!as.cameraToUseForPointers || 0 !== (as.cameraToUseForPointers.layerMask & ss.layerMask))), this._pickedDownMesh = null, qs = as.skipPointerDownPicking || 0 === as._registeredActions && !this._checkForPicking() && !as.onPointerDown ? new os.b : as.Jo(this._unTranslatedPointerX, this._unTranslatedPointerY, as.pointerDownPredicate, as.pointerDownFastCheck, as.cameraToUseForPointers, as.pointerDownTrianglePredicate), this._processPointerDown(qs, ss)
+                  const Cs = this._delayedClicks[ks].evt,
+                    ts = us.c.POINTERTAP,
+                    Es = new us.h(ts, Cs, this._currentPickResult);
+                  os.onPointerObservable.hasObservers() && os.onPointerObservable.hasSpecificMask(ts) && os.onPointerObservable.notifyObservers(Es, ts), this._delayedClicks[ks] = null
+                } if (this._updatePointerPosition(ss), -1 === this._swipeButtonPressed && (this._swipeButtonPressed = ss.button), os.preventDefaultOnPointerDown && ks && (ss.preventDefault(), ks.focus()), this._startingPointerPosition.x = this._pointerX, this._startingPointerPosition.y = this._pointerY, this._startingPointerTime = Date.now(), this._checkPrePointerObservable(null, ss, us.c.POINTERDOWN)) return;
+          if (!os.cameraToUseForPointers && !os.activeCamera) return;
+          let ts;
+          this._pointerCaptures[ss.pointerId] = !0, os.pointerDownPredicate || (os.pointerDownPredicate = ss => ss.TT && ss.isVisible && ss.isReady() && ss.isEnabled() && (!os.cameraToUseForPointers || 0 !== (os.cameraToUseForPointers.layerMask & ss.layerMask))), this._pickedDownMesh = null, ts = os.skipPointerDownPicking || 0 === os._registeredActions && !this._checkForPicking() && !os.onPointerDown ? new qs.c : os.Uq(this._unTranslatedPointerX, this._unTranslatedPointerY, os.pointerDownPredicate, os.pointerDownFastCheck, os.cameraToUseForPointers, os.pointerDownTrianglePredicate), this._processPointerDown(ts, ss)
         }, this._onPointerUp = ss => {
-          const Ms = this._activePointerIds.indexOf(ss.pointerId); - 1 !== Ms && (this._activePointerIds[Ms] = -1, this._activePointerIdsCount--, "touch" === ss.pointerType && this._latestPointerMoveEvents.delete(ss.pointerId), this._pickedUpMesh = null, this._meshPickProceed = !1, this._updatePointerPosition(ss), as.preventDefaultOnPointerUp && Ps && (ss.preventDefault(), Ps.focus()), this._initClickEvent(as.onPrePointerObservable, as.onPointerObservable, ss, ((Ms, qs) => {
-            if (as.onPrePointerObservable.hasObservers() && (this._skipPointerTap = !1, !Ms.ignore)) {
-              if (this._checkPrePointerObservable(null, ss, Qs.e.POINTERUP)) return this._swipeButtonPressed === ss.button && (this._isSwiping = !1, this._swipeButtonPressed = -1), void(0 === ss.buttons && (this._pointerCaptures[ss.pointerId] = !1));
-              Ms.hasSwiped || (Ms.singleClick && as.onPrePointerObservable.hasSpecificMask(Qs.e.POINTERTAP) && this._checkPrePointerObservable(null, ss, Qs.e.POINTERTAP) && (this._skipPointerTap = !0), Ms.kz && as.onPrePointerObservable.hasSpecificMask(Qs.e.POINTERDOUBLETAP) && this._checkPrePointerObservable(null, ss, Qs.e.POINTERDOUBLETAP) && (this._skipPointerTap = !0))
+          const Cs = this._activePointerIds.indexOf(ss.pointerId); - 1 !== Cs && (this._activePointerIds[Cs] = -1, this._activePointerIdsCount--, "touch" === ss.pointerType && this._latestPointerMoveEvents.delete(ss.pointerId), this._pickedUpMesh = null, this._meshPickProceed = !1, this._updatePointerPosition(ss), os.preventDefaultOnPointerUp && ks && (ss.preventDefault(), ks.focus()), this._initClickEvent(os.onPrePointerObservable, os.onPointerObservable, ss, ((Cs, ts) => {
+            if (os.onPrePointerObservable.hasObservers() && (this._skipPointerTap = !1, !Cs.ignore)) {
+              if (this._checkPrePointerObservable(null, ss, us.c.POINTERUP)) return this._swipeButtonPressed === ss.button && (this._isSwiping = !1, this._swipeButtonPressed = -1), void(0 === ss.buttons && (this._pointerCaptures[ss.pointerId] = !1));
+              Cs.hasSwiped || (Cs.singleClick && os.onPrePointerObservable.hasSpecificMask(us.c.POINTERTAP) && this._checkPrePointerObservable(null, ss, us.c.POINTERTAP) && (this._skipPointerTap = !0), Cs.qx && os.onPrePointerObservable.hasSpecificMask(us.c.POINTERDOUBLETAP) && this._checkPrePointerObservable(null, ss, us.c.POINTERDOUBLETAP) && (this._skipPointerTap = !0))
             }
-            this._pointerCaptures[ss.pointerId] ? (0 === ss.buttons && (this._pointerCaptures[ss.pointerId] = !1), (as.cameraToUseForPointers || as.activeCamera) && (as.pointerUpPredicate || (as.pointerUpPredicate = ss => ss.MJ && ss.isVisible && ss.isReady() && ss.isEnabled() && (!as.cameraToUseForPointers || 0 !== (as.cameraToUseForPointers.layerMask & ss.layerMask))), !this._meshPickProceed && (Ws && Ws.HasTriggers || this._checkForPicking() || as.onPointerUp) && this._initActionManager(null, Ms), qs || (qs = this._currentPickResult), this._processPointerUp(qs, ss, Ms), this._previousPickResult = this._currentPickResult, this._swipeButtonPressed === ss.button && (this._isSwiping = !1, this._swipeButtonPressed = -1))) : this._swipeButtonPressed === ss.button && (this._isSwiping = !1, this._swipeButtonPressed = -1)
+            this._pointerCaptures[ss.pointerId] ? (0 === ss.buttons && (this._pointerCaptures[ss.pointerId] = !1), (os.cameraToUseForPointers || os.activeCamera) && (os.pointerUpPredicate || (os.pointerUpPredicate = ss => ss.TT && ss.isVisible && ss.isReady() && ss.isEnabled() && (!os.cameraToUseForPointers || 0 !== (os.cameraToUseForPointers.layerMask & ss.layerMask))), !this._meshPickProceed && (ns && ns.HasTriggers || this._checkForPicking() || os.onPointerUp) && this._initActionManager(null, Cs), ts || (ts = this._currentPickResult), this._processPointerUp(ts, ss, Cs), this._previousPickResult = this._currentPickResult, this._swipeButtonPressed === ss.button && (this._isSwiping = !1, this._swipeButtonPressed = -1))) : this._swipeButtonPressed === ss.button && (this._isSwiping = !1, this._swipeButtonPressed = -1)
           })))
         }, this._onKeyDown = ss => {
-          const Ms = Is.b.KEYDOWN;
-          if (as.onPreKeyboardObservable.hasObservers()) {
-            const qs = new Is.e(Ms, ss);
-            if (as.onPreKeyboardObservable.notifyObservers(qs, Ms), qs.skipOnKeyboardObservable) return
+          const Cs = bs.d.KEYDOWN;
+          if (os.onPreKeyboardObservable.hasObservers()) {
+            const ts = new bs.f(Cs, ss);
+            if (os.onPreKeyboardObservable.notifyObservers(ts, Cs), ts.skipOnKeyboardObservable) return
           }
-          if (as.onKeyboardObservable.hasObservers()) {
-            const qs = new Is.g(Ms, ss);
-            as.onKeyboardObservable.notifyObservers(qs, Ms)
+          if (os.onKeyboardObservable.hasObservers()) {
+            const ts = new bs.i(Cs, ss);
+            os.onKeyboardObservable.notifyObservers(ts, Cs)
           }
-          as.actionManager && as.actionManager.processTrigger(14, Bs.CreateNewFromScene(as, ss))
+          os.actionManager && os.actionManager.processTrigger(14, fs.CreateNewFromScene(os, ss))
         }, this._onKeyUp = ss => {
-          const Ms = Is.b.KEYUP;
-          if (as.onPreKeyboardObservable.hasObservers()) {
-            const qs = new Is.e(Ms, ss);
-            if (as.onPreKeyboardObservable.notifyObservers(qs, Ms), qs.skipOnKeyboardObservable) return
+          const Cs = bs.d.KEYUP;
+          if (os.onPreKeyboardObservable.hasObservers()) {
+            const ts = new bs.f(Cs, ss);
+            if (os.onPreKeyboardObservable.notifyObservers(ts, Cs), ts.skipOnKeyboardObservable) return
           }
-          if (as.onKeyboardObservable.hasObservers()) {
-            const qs = new Is.g(Ms, ss);
-            as.onKeyboardObservable.notifyObservers(qs, Ms)
+          if (os.onKeyboardObservable.hasObservers()) {
+            const ts = new bs.i(Cs, ss);
+            os.onKeyboardObservable.notifyObservers(ts, Cs)
           }
-          as.actionManager && as.actionManager.processTrigger(15, Bs.CreateNewFromScene(as, ss))
-        }, this._deviceSourceManager.onDeviceConnectedObservable.add((Ps => {
-          Ps.deviceType === Es.Mouse ? Ps.onInputChangedObservable.add((as => {
-            this._originMouseEvent = as, as.inputIndex === cs.LeftClick || as.inputIndex === cs.MiddleClick || as.inputIndex === cs.RightClick || as.inputIndex === cs.BrowserBack || as.inputIndex === cs.BrowserForward ? Ms && 1 === Ps.getInput(as.inputIndex) ? this._onPointerDown(as) : ss && 0 === Ps.getInput(as.inputIndex) && this._onPointerUp(as) : qs && (as.inputIndex === cs.Move ? this._onPointerMove(as) : as.inputIndex !== cs.MouseWheelX && as.inputIndex !== cs.MouseWheelY && as.inputIndex !== cs.MouseWheelZ || this._onPointerMove(as))
-          })) : Ps.deviceType === Es.Touch ? Ps.onInputChangedObservable.add((as => {
-            as.inputIndex === cs.LeftClick && (Ms && 1 === Ps.getInput(as.inputIndex) ? (this._onPointerDown(as), this._activePointerIdsCount > 1 && (this._isMultiTouchGesture = !0)) : ss && 0 === Ps.getInput(as.inputIndex) && (this._onPointerUp(as), 0 === this._activePointerIdsCount && (this._isMultiTouchGesture = !1))), qs && as.inputIndex === cs.Move && this._onPointerMove(as)
-          })) : Ps.deviceType === Es.Keyboard && Ps.onInputChangedObservable.add((ss => {
+          os.actionManager && os.actionManager.processTrigger(15, fs.CreateNewFromScene(os, ss))
+        }, this._deviceSourceManager.onDeviceConnectedObservable.add((ks => {
+          ks.deviceType === vs.Mouse ? ks.onInputChangedObservable.add((os => {
+            this._originMouseEvent = os, os.inputIndex === ls.LeftClick || os.inputIndex === ls.MiddleClick || os.inputIndex === ls.RightClick || os.inputIndex === ls.BrowserBack || os.inputIndex === ls.BrowserForward ? Cs && 1 === ks.getInput(os.inputIndex) ? this._onPointerDown(os) : ss && 0 === ks.getInput(os.inputIndex) && this._onPointerUp(os) : ts && (os.inputIndex === ls.Move ? this._onPointerMove(os) : os.inputIndex !== ls.MouseWheelX && os.inputIndex !== ls.MouseWheelY && os.inputIndex !== ls.MouseWheelZ || this._onPointerMove(os))
+          })) : ks.deviceType === vs.Touch ? ks.onInputChangedObservable.add((os => {
+            os.inputIndex === ls.LeftClick && (Cs && 1 === ks.getInput(os.inputIndex) ? (this._onPointerDown(os), this._activePointerIdsCount > 1 && (this._isMultiTouchGesture = !0)) : ss && 0 === ks.getInput(os.inputIndex) && (this._onPointerUp(os), 0 === this._activePointerIdsCount && (this._isMultiTouchGesture = !1))), ts && os.inputIndex === ls.Move && this._onPointerMove(os)
+          })) : ks.deviceType === vs.Keyboard && ks.onInputChangedObservable.add((ss => {
             "keydown" === ss.type ? this._onKeyDown(ss) : "keyup" === ss.type && this._onKeyUp(ss)
           }))
         })), this._alreadyAttached = !0
@@ -7709,20 +7709,20 @@ export const modules = {
         this._alreadyAttached && (this._deviceSourceManager.dispose(), this._deviceSourceManager = null, this._alreadyAttachedTo && !this._scene.doNotHandleCursors && (this._alreadyAttachedTo.style.cursor = this._scene.defaultCursor), this._alreadyAttached = !1, this._alreadyAttachedTo = null, this._latestPointerMoveEvents.clear())
       }
       setPointerOverMesh(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          qs = arguments.length > 2 ? arguments[2] : void 0,
-          Ps = arguments.length > 3 ? arguments[3] : void 0;
-        if (this._meshUnderPointerId[Ms] === ss && (!ss || !ss._internalAbstractMeshDataInfo._pointerOverDisableMeshTesting)) return;
-        const as = this._meshUnderPointerId[Ms];
-        let Ys;
-        as && (Ys = as._getActionManagerForTrigger(10), Ys && Ys.processTrigger(10, new Bs(as, this._pointerX, this._pointerY, ss, Ps, {
-          pointerId: Ms
-        }))), ss ? (this._meshUnderPointerId[Ms] = ss, this._pointerOverMesh = ss, Ys = ss._getActionManagerForTrigger(9), Ys && Ys.processTrigger(9, new Bs(ss, this._pointerX, this._pointerY, ss, Ps, {
-          pointerId: Ms,
-          pickResult: qs
-        }))) : (delete this._meshUnderPointerId[Ms], this._pointerOverMesh = null), this._scene.onMeshUnderPointerUpdatedObservable.hasObservers() && this._scene.onMeshUnderPointerUpdatedObservable.notifyObservers({
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          ts = arguments.length > 2 ? arguments[2] : void 0,
+          ks = arguments.length > 3 ? arguments[3] : void 0;
+        if (this._meshUnderPointerId[Cs] === ss && (!ss || !ss._internalAbstractMeshDataInfo._pointerOverDisableMeshTesting)) return;
+        const os = this._meshUnderPointerId[Cs];
+        let Es;
+        os && (Es = os._getActionManagerForTrigger(10), Es && Es.processTrigger(10, new fs(os, this._pointerX, this._pointerY, ss, ks, {
+          pointerId: Cs
+        }))), ss ? (this._meshUnderPointerId[Cs] = ss, this._pointerOverMesh = ss, Es = ss._getActionManagerForTrigger(9), Es && Es.processTrigger(9, new fs(ss, this._pointerX, this._pointerY, ss, ks, {
+          pointerId: Cs,
+          pickResult: ts
+        }))) : (delete this._meshUnderPointerId[Cs], this._pointerOverMesh = null), this._scene.onMeshUnderPointerUpdatedObservable.hasObservers() && this._scene.onMeshUnderPointerUpdatedObservable.notifyObservers({
           mesh: ss,
-          pointerId: Ms
+          pointerId: Cs
         })
       }
       getPointerOverMesh() {
@@ -7730,42 +7730,42 @@ export const modules = {
       }
       _invalidateMesh(ss) {
         this._pointerOverMesh === ss && (this._pointerOverMesh = null), this._pickedDownMesh === ss && (this._pickedDownMesh = null), this._pickedUpMesh === ss && (this._pickedUpMesh = null);
-        for (const Ms in this._meshUnderPointerId) this._meshUnderPointerId[Ms] === ss && delete this._meshUnderPointerId[Ms]
+        for (const Cs in this._meshUnderPointerId) this._meshUnderPointerId[Cs] === ss && delete this._meshUnderPointerId[Cs]
       }
     }
-    es.DragMovementThreshold = 10, es.LongPressDelay = 500, es.DoubleClickDelay = 300, es.ExclusiveDoubleClickMode = !1;
-    var hs = qs(43473),
-      Ns = qs(40196),
-      us = qs(40801);
-    class Vs {
+    Zs.DragMovementThreshold = 10, Zs.LongPressDelay = 500, Zs.DoubleClickDelay = 300, Zs.ExclusiveDoubleClickMode = !1;
+    var Qs = ts(43538),
+      Is = ts(40282),
+      Ys = ts(40833);
+    class ds {
       static get UniqueId() {
         const ss = this._UniqueIdCounter;
         return this._UniqueIdCounter++, ss
       }
     }
-    Vs._UniqueIdCounter = 1;
-    var ws = qs(43580),
-      rs = qs(43736),
-      ms = qs(40078);
-    class sM {
+    ds._UniqueIdCounter = 1;
+    var es = ts(43632),
+      Ns = ts(43765),
+      ms = ts(40182);
+    class sC {
       constructor() {
         this.pointerDownFastCheck = !1, this.pointerUpFastCheck = !1, this.pointerMoveFastCheck = !1, this.skipPointerMovePicking = !1, this.skipPointerDownPicking = !1, this.skipPointerUpPicking = !1
       }
     }
-    var MM, qM, PM, aM, YM, bM, gM, vM, FM, zM, XM, dM, oM, BM, OM, JM, iM, DM, tM, GM, ZM, UM, QM, WM, EM, cM, SM, pM, HM, KM, nM, IM, kM, xM, LM, TM, lM, AM, fM, RM, yM, CM, eM, hM, NM, uM, VM, wM, rM, jM, mM, sq, Mq, qq = qs(41789),
-      Pq = qs(40115);
-    const aq = new zs.o,
-      Yq = new zs.o;
-    var bq;
+    var CC, tC, kC, oC, EC, PC, OC, zC, hC, pC, xC, DC, qC, fC, HC, TC, MC, wC, XC, AC, SC, uC, nC, vC, lC, VC, GC, aC, FC, BC, bC, cC, KC, RC, LC, gC, UC, yC, WC, iC, rC, ZC, QC, JC, IC, YC, dC, eC, NC, mC, jC, st, Ct, tt = ts(41872),
+      kt = ts(40220);
+    const ot = new ps.u,
+      Et = new ps.u;
+    var Pt;
     ! function(ss) {
       ss[ss.BackwardCompatible = 0] = "BackwardCompatible", ss[ss.Intermediate = 1] = "Intermediate", ss[ss.Aggressive = 2] = "Aggressive"
-    }(bq || (bq = {}));
-    class gq {
+    }(Pt || (Pt = {}));
+    class Ot {
       static DefaultMaterialFactory(ss) {
-        throw (0, Us.m)("StandardMaterial")
+        throw (0, Ss.j)("StandardMaterial")
       }
       static CollisionCoordinatorFactory() {
-        throw (0, Us.m)("DefaultCollisionCoordinator")
+        throw (0, Ss.j)("DefaultCollisionCoordinator")
       }
       get clearColor() {
         return this._clearColor
@@ -7821,7 +7821,7 @@ export const modules = {
       getNodes() {
         let ss = [];
         ss = ss.concat(this.meshes), ss = ss.concat(this.lights), ss = ss.concat(this.cameras), ss = ss.concat(this.transformNodes);
-        for (const Ms of this.skeletons) ss = ss.concat(Ms.bones);
+        for (const Cs of this.skeletons) ss = ss.concat(Cs.bones);
         return ss
       }
       get animationPropertiesOverride() {
@@ -7831,7 +7831,7 @@ export const modules = {
         this._animationPropertiesOverride = ss
       }
       set onDispose(ss) {
-        this._onDisposeObserver && this.lN.remove(this._onDisposeObserver), this._onDisposeObserver = this.lN.add(ss)
+        this._onDisposeObserver && this.mY.remove(this._onDisposeObserver), this._onDisposeObserver = this.mY.add(ss)
       }
       set beforeRender(ss) {
         this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), ss && (this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(ss))
@@ -7903,47 +7903,47 @@ export const modules = {
         return this._inputManager.unTranslatedPointer
       }
       static get DragMovementThreshold() {
-        return es.DragMovementThreshold
+        return Zs.DragMovementThreshold
       }
       static set DragMovementThreshold(ss) {
-        es.DragMovementThreshold = ss
+        Zs.DragMovementThreshold = ss
       }
       static get LongPressDelay() {
-        return es.LongPressDelay
+        return Zs.LongPressDelay
       }
       static set LongPressDelay(ss) {
-        es.LongPressDelay = ss
+        Zs.LongPressDelay = ss
       }
       static get DoubleClickDelay() {
-        return es.DoubleClickDelay
+        return Zs.DoubleClickDelay
       }
       static set DoubleClickDelay(ss) {
-        es.DoubleClickDelay = ss
+        Zs.DoubleClickDelay = ss
       }
       static get ExclusiveDoubleClickMode() {
-        return es.ExclusiveDoubleClickMode
+        return Zs.ExclusiveDoubleClickMode
       }
       static set ExclusiveDoubleClickMode(ss) {
-        es.ExclusiveDoubleClickMode = ss
+        Zs.ExclusiveDoubleClickMode = ss
       }
       get _eyePosition() {
-        return this._forcedViewPosition ?? this.activeCamera?.globalPosition ?? zs.l.ZeroReadOnly
+        return this._forcedViewPosition ?? this.activeCamera?.globalPosition ?? ps.r.ZeroReadOnly
       }
       bindEyePosition(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "vEyePosition",
-          qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Ps = this._eyePosition,
-          as = this.useRightHandedSystem === (null != this._mirroredCameraPosition),
-          Ys = this.floatingOriginOffset,
-          bs = aq.set(Ps.x, Ps.y, Ps.z, as ? -1 : 1),
-          gs = bs.subtractFromFloatsToRef(Ys.x, Ys.y, Ys.z, 0, Yq);
-        return ss && (qs ? ss.setFloat3(Ms, gs.x, gs.y, gs.z) : ss.setVector4(Ms, gs)), bs
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "vEyePosition",
+          ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const ks = this._eyePosition,
+          os = this.useRightHandedSystem === (null != this._mirroredCameraPosition),
+          Es = this.floatingOriginOffset,
+          Ps = ot.set(ks.x, ks.y, ks.z, os ? -1 : 1),
+          Os = Ps.subtractFromFloatsToRef(Es.x, Es.y, Es.z, 0, Et);
+        return ss && (ts ? ss.setFloat3(Cs, Os.x, Os.y, Os.z) : ss.setVector4(Cs, Os)), Ps
       }
       finalizeSceneUbo() {
         const ss = this.getSceneUniformBuffer(),
-          Ms = this.bindEyePosition(null),
-          qs = this.floatingOriginOffset;
-        return ss.updateFloat4("vEyePosition", Ms.x - qs.x, Ms.y - qs.y, Ms.z - qs.z, Ms.w), ss.update(), ss
+          Cs = this.bindEyePosition(null),
+          ts = this.floatingOriginOffset;
+        return ss.updateFloat4("vEyePosition", Cs.x - ts.x, Cs.y - ts.y, Cs.z - ts.z, Cs.w), ss.update(), ss
       }
       set useRightHandedSystem(ss) {
         this._useRightHandedSystem !== ss && (this._useRightHandedSystem = ss, this.markAllMaterialsAsDirty(16))
@@ -7991,7 +7991,7 @@ export const modules = {
         return this._activeCameras
       }
       set activeCameras(ss) {
-        this._unObserveActiveCameras && (this._unObserveActiveCameras(), this._unObserveActiveCameras = null), ss && (this._unObserveActiveCameras = (0, ms.g)(ss, (() => {
+        this._unObserveActiveCameras && (this._unObserveActiveCameras(), this._unObserveActiveCameras = null), ss && (this._unObserveActiveCameras = (0, ms.d)(ss, (() => {
           this.onActiveCamerasChanged.notifyObservers(this)
         }))), this._activeCameras = ss
       }
@@ -8002,10 +8002,10 @@ export const modules = {
         ss !== this._activeCamera && (this._activeCamera = ss, this.onActiveCameraChanged.notifyObservers(this))
       }
       get _hasDefaultMaterial() {
-        return gq.DefaultMaterialFactory !== gq._OriginalDefaultMaterialFactory
+        return Ot.DefaultMaterialFactory !== Ot._OriginalDefaultMaterialFactory
       }
       get defaultMaterial() {
-        return this._defaultMaterial || (this._defaultMaterial = gq.DefaultMaterialFactory(this)), this._defaultMaterial
+        return this._defaultMaterial || (this._defaultMaterial = Ot.DefaultMaterialFactory(this)), this._defaultMaterial
       }
       set defaultMaterial(ss) {
         this._defaultMaterial = ss
@@ -8030,7 +8030,7 @@ export const modules = {
         return this._skeletonsEnabled
       }
       get collisionCoordinator() {
-        return this._collisionCoordinator || (this._collisionCoordinator = gq.CollisionCoordinatorFactory(), this._collisionCoordinator.init(this)), this._collisionCoordinator
+        return this._collisionCoordinator || (this._collisionCoordinator = Ot.CollisionCoordinatorFactory(), this._collisionCoordinator.init(this)), this._collisionCoordinator
       }
       get renderingManager() {
         return this._renderingManager
@@ -8044,37 +8044,37 @@ export const modules = {
           this._transientComponents.length = 0
         }
       }
-      Ebs(ss) {
+      WPs(ss) {
         this._components.push(ss), this._transientComponents.push(ss);
-        const Ms = ss;
-        Ms.addFromContainer && Ms.serialize && this._serializableComponents.push(Ms)
+        const Cs = ss;
+        Cs.addFromContainer && Cs.serialize && this._serializableComponents.push(Cs)
       }
       _getComponent(ss) {
-        for (const Ms of this._components)
-          if (Ms.name === ss) return Ms;
+        for (const Cs of this._components)
+          if (Cs.name === ss) return Cs;
         return null
       }
       get uniqueId() {
         return this._uniqueId
       }
-      constructor(ss, Ms) {
-        this._inputManager = new es(this), this.cameraToUseForPointers = null, this._isScene = !0, this._blockEntityCollection = !1, this.autoClear = !0, this.autoClearDepthAndStencil = !0, this._clearColor = new Ns.f(.2, .2, .3, 1), this.onClearColorChangedObservable = new bs.d, this.ambientColor = new Ns.c(0, 0, 0), this.environmentIntensity = 1, this.iblIntensity = 1, this._performancePriority = 0, this.onScenePerformancePriorityChangedObservable = new bs.d, this._forceWireframe = !1, this._skipFrustumClipping = !1, this._forcePointsCloud = !1, this.rootNodes = [], this.cameras = [], this.lights = [], this.meshes = [], this.skeletons = [], this.DH = [], this.animations = [], this.animationGroups = [], this.multiMaterials = [], this.materials = [], this.morphTargetManagers = [], this.geometries = [], this.transformNodes = [], this.actionManagers = [], this.objectRenderers = [], this.textures = [], this._environmentTexture = null, this.postProcesses = [], this.effectLayers = [], this.sounds = null, this.layers = [], this.lensFlareSystems = [], this.proceduralTextures = [], this.animationsEnabled = !0, this._animationPropertiesOverride = null, this.useConstantAnimationDeltaTime = !1, this.constantlyUpdateMeshUnderPointer = !1, this.hoverCursor = "pointer", this.defaultCursor = "", this.doNotHandleCursors = !1, this.preventDefaultOnPointerDown = !0, this.preventDefaultOnPointerUp = !0, this.metadata = null, this.reservedDataStore = null, this.disableOfflineSupportExceptionRules = [], this.lN = new bs.d, this._onDisposeObserver = null, this.onBeforeRenderObservable = new bs.d, this._onBeforeRenderObserver = null, this.onAfterRenderObservable = new bs.d, this.onAfterRenderCameraObservable = new bs.d, this._onAfterRenderObserver = null, this.onBeforeAnimationsObservable = new bs.d, this.onAfterAnimationsObservable = new bs.d, this.onBeforeDrawPhaseObservable = new bs.d, this.onAfterDrawPhaseObservable = new bs.d, this.onReadyObservable = new bs.d, this.onBeforeCameraRenderObservable = new bs.d, this._onBeforeCameraRenderObserver = null, this.onAfterCameraRenderObservable = new bs.d, this._onAfterCameraRenderObserver = null, this.onBeforeActiveMeshesEvaluationObservable = new bs.d, this.onAfterActiveMeshesEvaluationObservable = new bs.d, this.onBeforeParticlesRenderingObservable = new bs.d, this.onAfterParticlesRenderingObservable = new bs.d, this.onDataLoadedObservable = new bs.d, this.onNewCameraAddedObservable = new bs.d, this.onCameraRemovedObservable = new bs.d, this.onNewLightAddedObservable = new bs.d, this.onLightRemovedObservable = new bs.d, this.onNewGeometryAddedObservable = new bs.d, this.onGeometryRemovedObservable = new bs.d, this.onNewTransformNodeAddedObservable = new bs.d, this.onTransformNodeRemovedObservable = new bs.d, this.onNewMeshAddedObservable = new bs.d, this.onMeshRemovedObservable = new bs.d, this.onNewSkeletonAddedObservable = new bs.d, this.onSkeletonRemovedObservable = new bs.d, this.onNewParticleSystemAddedObservable = new bs.d, this.onParticleSystemRemovedObservable = new bs.d, this.onNewAnimationGroupAddedObservable = new bs.d, this.onAnimationGroupRemovedObservable = new bs.d, this.onNewMaterialAddedObservable = new bs.d, this.onNewMultiMaterialAddedObservable = new bs.d, this.onMaterialRemovedObservable = new bs.d, this.onMultiMaterialRemovedObservable = new bs.d, this.onNewTextureAddedObservable = new bs.d, this.onTextureRemovedObservable = new bs.d, this.onNewFrameGraphAddedObservable = new bs.d, this.onFrameGraphRemovedObservable = new bs.d, this.onNewObjectRendererAddedObservable = new bs.d, this.onObjectRendererRemovedObservable = new bs.d, this.onNewPostProcessAddedObservable = new bs.d, this.onPostProcessRemovedObservable = new bs.d, this.onNewEffectLayerAddedObservable = new bs.d, this.onEffectLayerRemovedObservable = new bs.d, this.onBeforeRenderTargetsRenderObservable = new bs.d, this.onAfterRenderTargetsRenderObservable = new bs.d, this.onBeforeStepObservable = new bs.d, this.onAfterStepObservable = new bs.d, this.onActiveCameraChanged = new bs.d, this.onActiveCamerasChanged = new bs.d, this.onBeforeRenderingGroupObservable = new bs.d, this.onAfterRenderingGroupObservable = new bs.d, this.onMeshImportedObservable = new bs.d, this.onAnimationFileImportedObservable = new bs.d, this.onEnvironmentTextureChangedObservable = new bs.d, this.onMeshUnderPointerUpdatedObservable = new bs.d, this._registeredForLateAnimationBindings = new gs.b(256), this._pointerPickingConfiguration = new sM, this.onPrePointerObservable = new bs.d, this.onPointerObservable = new bs.d, this.onPreKeyboardObservable = new bs.d, this.onKeyboardObservable = new bs.d, this._useRightHandedSystem = !1, this._timeAccumulator = 0, this._currentStepId = 0, this._currentInternalStep = 0, this._fogEnabled = !0, this._fogMode = gq.FOGMODE_NONE, this.fogColor = new Ns.c(.2, .2, .3), this.fogDensity = .1, this.fogStart = 0, this.fogEnd = 1e3, this.needsPreviousWorldMatrices = !1, this._shadowsEnabled = !0, this._lightsEnabled = !0, this._unObserveActiveCameras = null, this._texturesEnabled = !0, this._frameGraph = null, this.frameGraphs = [], this.Q_ = !0, this.particlesEnabled = !0, this.spritesEnabled = !0, this._skeletonsEnabled = !0, this.lensFlaresEnabled = !0, this.collisionsEnabled = !0, this.gravity = new zs.l(0, -9.807, 0), this.postProcessesEnabled = !0, this.renderTargetsEnabled = !0, this.dumpNextRenderTargets = !1, this.customRenderTargets = [], this.importedMeshesFiles = [], this.probesEnabled = !0, this._meshesForIntersections = new gs.b(256), this.proceduralTexturesEnabled = !0, this._totalVertices = new hs.d, this._activeIndices = new hs.d, this._activeParticles = new hs.d, this._activeBones = new hs.d, this._animationTime = 0, this.animationTimeScale = 1, this._renderId = 0, this._frameId = 0, this._renderingMeshEvaluationDepth = 0, this._executeWhenReadyTimeoutId = null, this._intermediateRendering = !1, this._defaultFrameBufferCleared = !1, this._viewUpdateFlag = -1, this._projectionUpdateFlag = -1, this._toBeDisposed = new Array(256), this._activeRequests = new Array, this._delayedFileRequests = null, this._pendingData = [], this._isDisposed = !1, this._isDisposing = !1, this._isReadyChecks = [], this.dispatchAllSubMeshesOfActiveMeshes = !1, this._activeMeshes = new gs.e(256), this._processedMaterials = new gs.e(256), this._renderTargets = new gs.b(256), this._materialsRenderTargets = new gs.b(256), this._activeParticleSystems = new gs.e(256), this._activeSkeletons = new gs.b(32), this._softwareSkinnedMeshes = new gs.b(32), this._activeAnimatables = new Array, this._animationWrites = new Array, this._animationWriteCount = 0, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, this._transformMatrix = zs.c.Zero(), this.requireLightSorting = !1, this._components = [], this._serializableComponents = [], this._transientComponents = [], this._beforeCameraUpdateStage = ts.g.Create(), this._beforeClearStage = ts.g.Create(), this._beforeRenderTargetClearStage = ts.g.Create(), this._gatherRenderTargetsStage = ts.g.Create(), this._gatherActiveCameraRenderTargetsStage = ts.g.Create(), this._isReadyForMeshStage = ts.g.Create(), this._beforeEvaluateActiveMeshStage = ts.g.Create(), this._evaluateSubMeshStage = ts.g.Create(), this._preActiveMeshStage = ts.g.Create(), this._cameraDrawRenderTargetStage = ts.g.Create(), this._beforeCameraDrawStage = ts.g.Create(), this._beforeRenderTargetDrawStage = ts.g.Create(), this._beforeRenderingGroupDrawStage = ts.g.Create(), this._beforeRenderingMeshStage = ts.g.Create(), this._afterRenderingMeshStage = ts.g.Create(), this._afterRenderingGroupDrawStage = ts.g.Create(), this._afterCameraDrawStage = ts.g.Create(), this._afterCameraPostProcessStage = ts.g.Create(), this._afterRenderTargetDrawStage = ts.g.Create(), this._afterRenderTargetPostProcessStage = ts.g.Create(), this._afterRenderStage = ts.g.Create(), this._pointerMoveStage = ts.g.Create(), this._pointerDownStage = ts.g.Create(), this._pointerUpStage = ts.g.Create(), this._geometriesByUniqueId = null, this._uniqueId = 0, this._defaultMeshCandidates = {
+      constructor(ss, Cs) {
+        this._inputManager = new Zs(this), this.cameraToUseForPointers = null, this._isScene = !0, this._blockEntityCollection = !1, this.autoClear = !0, this.autoClearDepthAndStencil = !0, this._clearColor = new Is.f(.2, .2, .3, 1), this.onClearColorChangedObservable = new Ps.e, this.ambientColor = new Is.c(0, 0, 0), this.environmentIntensity = 1, this.iblIntensity = 1, this._performancePriority = 0, this.onScenePerformancePriorityChangedObservable = new Ps.e, this._forceWireframe = !1, this._skipFrustumClipping = !1, this._forcePointsCloud = !1, this.rootNodes = [], this.cameras = [], this.lights = [], this.meshes = [], this.skeletons = [], this.zK = [], this.animations = [], this.animationGroups = [], this.multiMaterials = [], this.materials = [], this.morphTargetManagers = [], this.geometries = [], this.transformNodes = [], this.actionManagers = [], this.objectRenderers = [], this.textures = [], this._environmentTexture = null, this.postProcesses = [], this.effectLayers = [], this.sounds = null, this.layers = [], this.lensFlareSystems = [], this.proceduralTextures = [], this.animationsEnabled = !0, this._animationPropertiesOverride = null, this.useConstantAnimationDeltaTime = !1, this.constantlyUpdateMeshUnderPointer = !1, this.hoverCursor = "pointer", this.defaultCursor = "", this.doNotHandleCursors = !1, this.preventDefaultOnPointerDown = !0, this.preventDefaultOnPointerUp = !0, this.metadata = null, this.reservedDataStore = null, this.disableOfflineSupportExceptionRules = [], this.mY = new Ps.e, this._onDisposeObserver = null, this.onBeforeRenderObservable = new Ps.e, this._onBeforeRenderObserver = null, this.onAfterRenderObservable = new Ps.e, this.onAfterRenderCameraObservable = new Ps.e, this._onAfterRenderObserver = null, this.onBeforeAnimationsObservable = new Ps.e, this.onAfterAnimationsObservable = new Ps.e, this.onBeforeDrawPhaseObservable = new Ps.e, this.onAfterDrawPhaseObservable = new Ps.e, this.onReadyObservable = new Ps.e, this.onBeforeCameraRenderObservable = new Ps.e, this._onBeforeCameraRenderObserver = null, this.onAfterCameraRenderObservable = new Ps.e, this._onAfterCameraRenderObserver = null, this.onBeforeActiveMeshesEvaluationObservable = new Ps.e, this.onAfterActiveMeshesEvaluationObservable = new Ps.e, this.onBeforeParticlesRenderingObservable = new Ps.e, this.onAfterParticlesRenderingObservable = new Ps.e, this.onDataLoadedObservable = new Ps.e, this.onNewCameraAddedObservable = new Ps.e, this.onCameraRemovedObservable = new Ps.e, this.onNewLightAddedObservable = new Ps.e, this.onLightRemovedObservable = new Ps.e, this.onNewGeometryAddedObservable = new Ps.e, this.onGeometryRemovedObservable = new Ps.e, this.onNewTransformNodeAddedObservable = new Ps.e, this.onTransformNodeRemovedObservable = new Ps.e, this.onNewMeshAddedObservable = new Ps.e, this.onMeshRemovedObservable = new Ps.e, this.onNewSkeletonAddedObservable = new Ps.e, this.onSkeletonRemovedObservable = new Ps.e, this.onNewParticleSystemAddedObservable = new Ps.e, this.onParticleSystemRemovedObservable = new Ps.e, this.onNewAnimationGroupAddedObservable = new Ps.e, this.onAnimationGroupRemovedObservable = new Ps.e, this.onNewMaterialAddedObservable = new Ps.e, this.onNewMultiMaterialAddedObservable = new Ps.e, this.onMaterialRemovedObservable = new Ps.e, this.onMultiMaterialRemovedObservable = new Ps.e, this.onNewTextureAddedObservable = new Ps.e, this.onTextureRemovedObservable = new Ps.e, this.onNewFrameGraphAddedObservable = new Ps.e, this.onFrameGraphRemovedObservable = new Ps.e, this.onNewObjectRendererAddedObservable = new Ps.e, this.onObjectRendererRemovedObservable = new Ps.e, this.onNewPostProcessAddedObservable = new Ps.e, this.onPostProcessRemovedObservable = new Ps.e, this.onNewEffectLayerAddedObservable = new Ps.e, this.onEffectLayerRemovedObservable = new Ps.e, this.onBeforeRenderTargetsRenderObservable = new Ps.e, this.onAfterRenderTargetsRenderObservable = new Ps.e, this.onBeforeStepObservable = new Ps.e, this.onAfterStepObservable = new Ps.e, this.onActiveCameraChanged = new Ps.e, this.onActiveCamerasChanged = new Ps.e, this.onBeforeRenderingGroupObservable = new Ps.e, this.onAfterRenderingGroupObservable = new Ps.e, this.onMeshImportedObservable = new Ps.e, this.onAnimationFileImportedObservable = new Ps.e, this.onEnvironmentTextureChangedObservable = new Ps.e, this.onMeshUnderPointerUpdatedObservable = new Ps.e, this._registeredForLateAnimationBindings = new Os.c(256), this._pointerPickingConfiguration = new sC, this.onPrePointerObservable = new Ps.e, this.onPointerObservable = new Ps.e, this.onPreKeyboardObservable = new Ps.e, this.onKeyboardObservable = new Ps.e, this._useRightHandedSystem = !1, this._timeAccumulator = 0, this._currentStepId = 0, this._currentInternalStep = 0, this._fogEnabled = !0, this._fogMode = Ot.FOGMODE_NONE, this.fogColor = new Is.c(.2, .2, .3), this.fogDensity = .1, this.fogStart = 0, this.fogEnd = 1e3, this.needsPreviousWorldMatrices = !1, this._shadowsEnabled = !0, this._lightsEnabled = !0, this._unObserveActiveCameras = null, this._texturesEnabled = !0, this._frameGraph = null, this.frameGraphs = [], this.Y5 = !0, this.particlesEnabled = !0, this.spritesEnabled = !0, this._skeletonsEnabled = !0, this.lensFlaresEnabled = !0, this.collisionsEnabled = !0, this.gravity = new ps.r(0, -9.807, 0), this.postProcessesEnabled = !0, this.renderTargetsEnabled = !0, this.dumpNextRenderTargets = !1, this.customRenderTargets = [], this.importedMeshesFiles = [], this.probesEnabled = !0, this._meshesForIntersections = new Os.c(256), this.proceduralTexturesEnabled = !0, this._totalVertices = new Qs.b, this._activeIndices = new Qs.b, this._activeParticles = new Qs.b, this._activeBones = new Qs.b, this._animationTime = 0, this.animationTimeScale = 1, this._renderId = 0, this._frameId = 0, this._renderingMeshEvaluationDepth = 0, this._executeWhenReadyTimeoutId = null, this._intermediateRendering = !1, this._defaultFrameBufferCleared = !1, this._viewUpdateFlag = -1, this._projectionUpdateFlag = -1, this._toBeDisposed = new Array(256), this._activeRequests = new Array, this._delayedFileRequests = null, this._pendingData = [], this._isDisposed = !1, this._isDisposing = !1, this._isReadyChecks = [], this.dispatchAllSubMeshesOfActiveMeshes = !1, this._activeMeshes = new Os.d(256), this._processedMaterials = new Os.d(256), this._renderTargets = new Os.c(256), this._materialsRenderTargets = new Os.c(256), this._activeParticleSystems = new Os.d(256), this._activeSkeletons = new Os.c(32), this._softwareSkinnedMeshes = new Os.c(32), this._activeAnimatables = new Array, this._animationWrites = new Array, this._animationWriteCount = 0, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, this._transformMatrix = ps.b.Zero(), this.requireLightSorting = !1, this._components = [], this._serializableComponents = [], this._transientComponents = [], this._beforeCameraUpdateStage = ws.e.Create(), this._beforeClearStage = ws.e.Create(), this._beforeRenderTargetClearStage = ws.e.Create(), this._gatherRenderTargetsStage = ws.e.Create(), this._gatherActiveCameraRenderTargetsStage = ws.e.Create(), this._isReadyForMeshStage = ws.e.Create(), this._beforeEvaluateActiveMeshStage = ws.e.Create(), this._evaluateSubMeshStage = ws.e.Create(), this._preActiveMeshStage = ws.e.Create(), this._cameraDrawRenderTargetStage = ws.e.Create(), this._beforeCameraDrawStage = ws.e.Create(), this._beforeRenderTargetDrawStage = ws.e.Create(), this._beforeRenderingGroupDrawStage = ws.e.Create(), this._beforeRenderingMeshStage = ws.e.Create(), this._afterRenderingMeshStage = ws.e.Create(), this._afterRenderingGroupDrawStage = ws.e.Create(), this._afterCameraDrawStage = ws.e.Create(), this._afterCameraPostProcessStage = ws.e.Create(), this._afterRenderTargetDrawStage = ws.e.Create(), this._afterRenderTargetPostProcessStage = ws.e.Create(), this._afterRenderStage = ws.e.Create(), this._pointerMoveStage = ws.e.Create(), this._pointerDownStage = ws.e.Create(), this._pointerUpStage = ws.e.Create(), this._geometriesByUniqueId = null, this._uniqueId = 0, this._defaultMeshCandidates = {
           data: [],
           length: 0
         }, this._defaultSubMeshCandidates = {
           data: [],
           length: 0
-        }, this.onReadyTimeoutObservable = new bs.d, this.onReadyTimeoutDuration = 12e4, this._timeoutChecksStartTime = 0, this._floatingOriginScene = void 0, this._preventFreeActiveMeshesAndRenderingGroups = !1, this._activeMeshesFrozen = !1, this._activeMeshesFrozenButKeepClipping = !1, this._skipEvaluateActiveMeshesCompletely = !1, this._freezeActiveMeshesCancel = null, this._useCurrentFrameBuffer = !1, this._allowPostProcessClearColor = !0, this.getDeterministicFrameTime = () => this._engine.getTimeStep(), this._getFloatingOriginScene = () => this._floatingOriginScene, this._registeredActions = 0, this._blockMaterialDirtyMechanism = !1, this._perfCollector = null, this.activeCameras = [], this._uniqueId = this.getUniqueId();
-        const qs = {
+        }, this.onReadyTimeoutObservable = new Ps.e, this.onReadyTimeoutDuration = 12e4, this._timeoutChecksStartTime = 0, this._floatingOriginScene = void 0, this._preventFreeActiveMeshesAndRenderingGroups = !1, this._activeMeshesFrozen = !1, this._activeMeshesFrozenButKeepClipping = !1, this._skipEvaluateActiveMeshesCompletely = !1, this._freezeActiveMeshesCancel = null, this._useCurrentFrameBuffer = !1, this._allowPostProcessClearColor = !0, this.getDeterministicFrameTime = () => this._engine.getTimeStep(), this._getFloatingOriginScene = () => this._floatingOriginScene, this._registeredActions = 0, this._blockMaterialDirtyMechanism = !1, this._perfCollector = null, this.activeCameras = [], this._uniqueId = this.getUniqueId();
+        const ts = {
           useGeometryUniqueIdsMap: !0,
           useMaterialMeshMap: !0,
           useClonedMeshMap: !0,
           virtual: !1,
           defaultCameraLayerMask: 268435455,
           defaultRenderableLayerMask: 268435455,
-          ...Ms
+          ...Cs
         };
-        this.defaultCameraLayerMask = qs.defaultCameraLayerMask, this.defaultRenderableLayerMask = qs.defaultRenderableLayerMask, ss = this._engine = ss || Zs.d.LastCreatedEngine, qs.virtual ? ss._virtualScenes.push(this) : (Zs.d._LastCreatedScene = this, ss.scenes.push(this)), (ss.getCreationOptions().useLargeWorldRendering || Ms?.useFloatingOrigin) && ((0, is.c)(), this._floatingOriginScene = this, is.b.kN = this._getFloatingOriginScene), this._uid = null, this._renderingManager = new Ds.c(this), Os.e && (this.postProcessManager = new Os.e(this)), (0, Gs.j)() && this.attachControl(), this._createUbo(), Xs.b && (this._imageProcessingConfiguration = new Xs.b), this.setDefaultCandidateProviders(), qs.useGeometryUniqueIdsMap && (this._geometriesByUniqueId = {}), this.useMaterialMeshMap = qs.useMaterialMeshMap, this.useClonedMeshMap = qs.useClonedMeshMap, Ms && Ms.virtual || ss.onNewSceneAddedObservable.notifyObservers(this)
+        this.defaultCameraLayerMask = ts.defaultCameraLayerMask, this.defaultRenderableLayerMask = ts.defaultRenderableLayerMask, ss = this._engine = ss || As.e.LastCreatedEngine, ts.virtual ? ss._virtualScenes.push(this) : (As.e._LastCreatedScene = this, ss.scenes.push(this)), (ss.getCreationOptions().useLargeWorldRendering || Cs?.useFloatingOrigin) && ((0, Ts.d)(), this._floatingOriginScene = this, Ts.c.JY = this._getFloatingOriginScene), this._uid = null, this._renderingManager = new Ms.e(this), Hs.c && (this.postProcessManager = new Hs.c(this)), (0, Xs.h)() && this.attachControl(), this._createUbo(), xs.e && (this._imageProcessingConfiguration = new xs.e), this.setDefaultCandidateProviders(), ts.useGeometryUniqueIdsMap && (this._geometriesByUniqueId = {}), this.useMaterialMeshMap = ts.useMaterialMeshMap, this.useClonedMeshMap = ts.useClonedMeshMap, Cs && Cs.virtual || ss.onNewSceneAddedObservable.notifyObservers(this)
       }
       getClassName() {
         return "Scene"
@@ -8083,10 +8083,10 @@ export const modules = {
         return this._defaultMeshCandidates.data = this.meshes, this._defaultMeshCandidates.length = this.meshes.length, this._defaultMeshCandidates
       }
       _getDefaultSubMeshCandidates(ss) {
-        return this._defaultSubMeshCandidates.data = ss.iH, this._defaultSubMeshCandidates.length = ss.iH.length, this._defaultSubMeshCandidates
+        return this._defaultSubMeshCandidates.data = ss.sK, this._defaultSubMeshCandidates.length = ss.sK.length, this._defaultSubMeshCandidates
       }
       setDefaultCandidateProviders() {
-        this.getActiveMeshCandidates = () => this._getDefaultMeshCandidates(), this.getActiveSubMeshCandidates = ss => this._getDefaultSubMeshCandidates(ss), this.getIntersectingSubMeshCandidates = (ss, Ms) => this._getDefaultSubMeshCandidates(ss), this.getCollidingSubMeshCandidates = (ss, Ms) => this._getDefaultSubMeshCandidates(ss)
+        this.getActiveMeshCandidates = () => this._getDefaultMeshCandidates(), this.getActiveSubMeshCandidates = ss => this._getDefaultSubMeshCandidates(ss), this.getIntersectingSubMeshCandidates = (ss, Cs) => this._getDefaultSubMeshCandidates(ss), this.getCollidingSubMeshCandidates = (ss, Cs) => this._getDefaultSubMeshCandidates(ss)
       }
       get meshUnderPointer() {
         return this._inputManager.meshUnderPointer
@@ -8112,11 +8112,11 @@ export const modules = {
       getCachedVisibility() {
         return this._cachedVisibility
       }
-      isCachedMaterialInvalid(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-        return this._cachedEffect !== Ms || this._cachedMaterial !== ss || this._cachedVisibility !== qs
+      isCachedMaterialInvalid(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+        return this._cachedEffect !== Cs || this._cachedMaterial !== ss || this._cachedVisibility !== ts
       }
-      hB() {
+      zH() {
         return this._engine
       }
       getTotalVertices() {
@@ -8161,14 +8161,14 @@ export const modules = {
       _createUbo() {
         this.setSceneUniformBuffer(this.createSceneUniformBuffer())
       }
-      simulatePointerMove(ss, Ms) {
-        return this._inputManager.simulatePointerMove(ss, Ms), this
+      simulatePointerMove(ss, Cs) {
+        return this._inputManager.simulatePointerMove(ss, Cs), this
       }
-      simulatePointerDown(ss, Ms) {
-        return this._inputManager.simulatePointerDown(ss, Ms), this
+      simulatePointerDown(ss, Cs) {
+        return this._inputManager.simulatePointerDown(ss, Cs), this
       }
-      simulatePointerUp(ss, Ms, qs) {
-        return this._inputManager.simulatePointerUp(ss, Ms, qs), this
+      simulatePointerUp(ss, Cs, ts) {
+        return this._inputManager.simulatePointerUp(ss, Cs, ts), this
       }
       isPointerCaptured() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
@@ -8176,63 +8176,63 @@ export const modules = {
       }
       attachControl() {
         let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          qs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this._inputManager.attachControl(ss, Ms, qs)
+          Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          ts = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this._inputManager.attachControl(ss, Cs, ts)
       }
       detachControl() {
         this._inputManager.detachControl()
       }
       isReady() {
-        let ss, Ms = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        let ss, Cs = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
         if (this._isDisposed) return !1;
-        const qs = this.hB(),
-          Ps = qs.currentRenderPassId;
-        qs.currentRenderPassId = this.activeCamera?.renderPassId ?? Ps;
-        let as = !0;
-        for (this._pendingData.length > 0 && (as = !1), this.prePassRenderer?.update(), this.useOrderIndependentTransparency && this.depthPeelingRenderer && as && (as = this.depthPeelingRenderer.isReady()), Ms && (this._processedMaterials.reset(), this._materialsRenderTargets.reset()), ss = 0; ss < this.meshes.length; ss++) {
-          const Ps = this.meshes[ss];
-          if (!Ps.iH || 0 === Ps.iH.length) continue;
-          if (!Ps.isReady(!0)) {
-            as = !1;
+        const ts = this.zH(),
+          ks = ts.currentRenderPassId;
+        ts.currentRenderPassId = this.activeCamera?.renderPassId ?? ks;
+        let os = !0;
+        for (this._pendingData.length > 0 && (os = !1), this.prePassRenderer?.update(), this.useOrderIndependentTransparency && this.depthPeelingRenderer && os && (os = this.depthPeelingRenderer.isReady()), Cs && (this._processedMaterials.reset(), this._materialsRenderTargets.reset()), ss = 0; ss < this.meshes.length; ss++) {
+          const ks = this.meshes[ss];
+          if (!ks.sK || 0 === ks.sK.length) continue;
+          if (!ks.isReady(!0)) {
+            os = !1;
             continue
           }
-          const Ys = Ps.hasThinInstances || "InstancedMesh" === Ps.getClassName() || "InstancedLinesMesh" === Ps.getClassName() || qs.getCaps().instancedArrays && Ps.instances.length > 0;
-          for (let ss = 0, Ms = this._isReadyForMeshStage; ss < Ms.length; ss++) {
-            Ms[ss].action(Ps, Ys) || (as = !1)
+          const Es = ks.hasThinInstances || "InstancedMesh" === ks.getClassName() || "InstancedLinesMesh" === ks.getClassName() || ts.getCaps().instancedArrays && ks.instances.length > 0;
+          for (let ss = 0, Cs = this._isReadyForMeshStage; ss < Cs.length; ss++) {
+            Cs[ss].action(ks, Es) || (os = !1)
           }
-          if (!Ms) continue;
-          const bs = Ps.material || this.defaultMaterial;
-          if (bs)
-            if (bs._storeEffectOnSubMeshes)
-              for (const ss of Ps.iH) {
-                const Ms = ss.rB();
-                Ms && Ms.hasRenderTargetTextures && null != Ms.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(Ms) && (this._processedMaterials.push(Ms), this._materialsRenderTargets.concatWithNoDuplicate(Ms.getRenderTargetTextures()))
-              } else bs.hasRenderTargetTextures && null != bs.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(bs) && (this._processedMaterials.push(bs), this._materialsRenderTargets.concatWithNoDuplicate(bs.getRenderTargetTextures()))
+          if (!Cs) continue;
+          const Ps = ks.material || this.defaultMaterial;
+          if (Ps)
+            if (Ps._storeEffectOnSubMeshes)
+              for (const ss of ks.sK) {
+                const Cs = ss.qH();
+                Cs && Cs.hasRenderTargetTextures && null != Cs.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(Cs) && (this._processedMaterials.push(Cs), this._materialsRenderTargets.concatWithNoDuplicate(Cs.getRenderTargetTextures()))
+              } else Ps.hasRenderTargetTextures && null != Ps.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(Ps) && (this._processedMaterials.push(Ps), this._materialsRenderTargets.concatWithNoDuplicate(Ps.getRenderTargetTextures()))
         }
-        if (Ms) {
+        if (Cs) {
           for (ss = 0; ss < this._materialsRenderTargets.length; ++ss) {
-            this._materialsRenderTargets.data[ss].isReadyForRendering() || (as = !1)
+            this._materialsRenderTargets.data[ss].isReadyForRendering() || (os = !1)
           }
           for (ss = 0; ss < this.customRenderTargets.length; ++ss) {
-            this.customRenderTargets[ss].isReadyForRendering() || (as = !1)
+            this.customRenderTargets[ss].isReadyForRendering() || (os = !1)
           }
         }
         for (ss = 0; ss < this.geometries.length; ss++) {
-          2 === this.geometries[ss].delayLoadState && (as = !1)
+          2 === this.geometries[ss].delayLoadState && (os = !1)
         }
         if (this.activeCameras && this.activeCameras.length > 0)
-          for (const Ys of this.activeCameras) Ys.isReady(!0) || (as = !1);
-        else this.activeCamera && (this.activeCamera.isReady(!0) || (as = !1));
-        for (const Ys of this.DH) Ys.isReady() || (as = !1);
+          for (const Es of this.activeCameras) Es.isReady(!0) || (os = !1);
+        else this.activeCamera && (this.activeCamera.isReady(!0) || (os = !1));
+        for (const Es of this.zK) Es.isReady() || (os = !1);
         if (this.proceduralTexturesEnabled)
-          for (const Ys of this.proceduralTextures) Ys.isReady() || (as = !1);
+          for (const Es of this.proceduralTextures) Es.isReady() || (os = !1);
         if (this.layers)
-          for (const Ys of this.layers) Ys.isReady() || (as = !1);
+          for (const Es of this.layers) Es.isReady() || (os = !1);
         if (this.effectLayers)
-          for (const Ys of this.effectLayers) Ys.isLayerReady() || (as = !1);
-        for (const Ys of this._isReadyChecks) Ys.isReady() || (as = !1);
-        return qs.areAllEffectsReady() || (as = !1), qs.currentRenderPassId = Ps, as
+          for (const Es of this.effectLayers) Es.isLayerReady() || (os = !1);
+        for (const Es of this._isReadyChecks) Es.isReady() || (os = !1);
+        return ts.areAllEffectsReady() || (os = !1), ts.currentRenderPassId = ks, os
       }
       resetCachedMaterial() {
         this._cachedMaterial = null, this._cachedEffect = null, this._cachedVisibility = null
@@ -8250,24 +8250,24 @@ export const modules = {
         this.onAfterRenderObservable.removeCallback(ss)
       }
       _executeOnceBeforeRender(ss) {
-        const Ms = () => {
+        const Cs = () => {
           ss(), setTimeout((() => {
-            this.unregisterBeforeRender(Ms)
+            this.unregisterBeforeRender(Cs)
           }))
         };
-        this.registerBeforeRender(Ms)
+        this.registerBeforeRender(Cs)
       }
-      executeOnceBeforeRender(ss, Ms) {
-        void 0 !== Ms ? setTimeout((() => {
+      executeOnceBeforeRender(ss, Cs) {
+        void 0 !== Cs ? setTimeout((() => {
           this._executeOnceBeforeRender(ss)
-        }), Ms) : this._executeOnceBeforeRender(ss)
+        }), Cs) : this._executeOnceBeforeRender(ss)
       }
       addPendingData(ss) {
         this._pendingData.push(ss)
       }
       removePendingData(ss) {
-        const Ms = this.isLoading,
-          qs = this._pendingData.indexOf(ss); - 1 !== qs && this._pendingData.splice(qs, 1), Ms && !this.isLoading && this.onDataLoadedObservable.notifyObservers(this)
+        const Cs = this.isLoading,
+          ts = this._pendingData.indexOf(ss); - 1 !== ts && this._pendingData.splice(ts, 1), Cs && !this.isLoading && this.onDataLoadedObservable.notifyObservers(this)
       }
       getWaitingItemsCount() {
         return this._pendingData.length
@@ -8279,17 +8279,17 @@ export const modules = {
         -1 === this._isReadyChecks.indexOf(ss) && this._isReadyChecks.push(ss)
       }
       removeIsReadyCheck(ss) {
-        const Ms = this._isReadyChecks.indexOf(ss); - 1 !== Ms && this._isReadyChecks.splice(Ms, 1)
+        const Cs = this._isReadyChecks.indexOf(ss); - 1 !== Cs && this._isReadyChecks.splice(Cs, 1)
       }
       executeWhenReady(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.onReadyObservable.addOnce(ss), null === this._executeWhenReadyTimeoutId && this._checkIsReady(Ms)
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.onReadyObservable.addOnce(ss), null === this._executeWhenReadyTimeoutId && this._checkIsReady(Cs)
       }
       async whenReadyAsync() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        return await new Promise((Ms => {
+        return await new Promise((Cs => {
           this.executeWhenReady((() => {
-            Ms()
+            Cs()
           }), ss)
         }))
       }
@@ -8298,8 +8298,8 @@ export const modules = {
       }
       _checkIsReady() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (this._registerTransientComponents(), 0 === this._timeoutChecksStartTime) this._timeoutChecksStartTime = Ys.b.Now;
-        else if (this.onReadyTimeoutDuration > 0 && Ys.b.Now - this._timeoutChecksStartTime > this.onReadyTimeoutDuration) return this.onReadyTimeoutObservable.notifyObservers(this), void this._clearReadynessChecksData();
+        if (this._registerTransientComponents(), 0 === this._timeoutChecksStartTime) this._timeoutChecksStartTime = Es.b.Now;
+        else if (this.onReadyTimeoutDuration > 0 && Es.b.Now - this._timeoutChecksStartTime > this.onReadyTimeoutDuration) return this.onReadyTimeoutObservable.notifyObservers(this), void this._clearReadynessChecksData();
         if (this.isReady(ss)) return this.onReadyObservable.notifyObservers(this), void this._clearReadynessChecksData();
         this._isDisposed ? this._clearReadynessChecksData() : this._executeWhenReadyTimeoutId = setTimeout((() => {
           this.incrementRenderId(), this._checkIsReady(ss)
@@ -8309,7 +8309,7 @@ export const modules = {
         return this._activeAnimatables
       }
       resetLastAnimationTimeFrame() {
-        this._animationTimeLast = Ys.b.Now
+        this._animationTimeLast = Es.b.Now
       }
       getViewMatrix() {
         return this._viewMatrix
@@ -8323,16 +8323,16 @@ export const modules = {
       getTransformMatrix() {
         return this._transformMatrix
       }
-      setTransformMatrix(ss, Ms, qs, Ps) {
-        this._multiviewSceneUboIsActive = !!(qs && Ps && this._multiviewSceneUbo), this._viewUpdateFlag === ss.updateFlag && this._projectionUpdateFlag === Ms.updateFlag || (this._viewUpdateFlag = ss.updateFlag, this._projectionUpdateFlag = Ms.updateFlag, this._viewMatrix = ss, this._projectionMatrix = Ms, this._inverseProjectionMatrix || (this._inverseProjectionMatrix = new zs.c), this._projectionMatrix.invertToRef(this._inverseProjectionMatrix), this._viewMatrix.multiplyToRef(this._projectionMatrix, this._transformMatrix), this._frustumPlanes ? us.d.GetPlanesToRef(this._transformMatrix, this._frustumPlanes) : this._frustumPlanes = us.d.GetPlanes(this._transformMatrix), this._multiviewSceneUboIsActive && this._multiviewSceneUbo.useUbo ? this._updateMultiviewUbo(qs, Ps) : this._sceneUbo.useUbo && (this._sceneUbo.jqs("viewProjection", this._transformMatrix), this._sceneUbo.jqs("view", this._viewMatrix), this._sceneUbo.jqs("projection", this._projectionMatrix), this._sceneUbo.jqs("inverseProjection", this._inverseProjectionMatrix)))
+      setTransformMatrix(ss, Cs, ts, ks) {
+        this._multiviewSceneUboIsActive = !!(ts && ks && this._multiviewSceneUbo), this._viewUpdateFlag === ss.updateFlag && this._projectionUpdateFlag === Cs.updateFlag || (this._viewUpdateFlag = ss.updateFlag, this._projectionUpdateFlag = Cs.updateFlag, this._viewMatrix = ss, this._projectionMatrix = Cs, this._inverseProjectionMatrix || (this._inverseProjectionMatrix = new ps.b), this._projectionMatrix.invertToRef(this._inverseProjectionMatrix), this._viewMatrix.multiplyToRef(this._projectionMatrix, this._transformMatrix), this._frustumPlanes ? Ys.e.GetPlanesToRef(this._transformMatrix, this._frustumPlanes) : this._frustumPlanes = Ys.e.GetPlanes(this._transformMatrix), this._multiviewSceneUboIsActive && this._multiviewSceneUbo.useUbo ? this._updateMultiviewUbo(ts, ks) : this._sceneUbo.useUbo && (this._sceneUbo.Hks("viewProjection", this._transformMatrix), this._sceneUbo.Hks("view", this._viewMatrix), this._sceneUbo.Hks("projection", this._projectionMatrix), this._sceneUbo.Hks("inverseProjection", this._inverseProjectionMatrix)))
       }
       getSceneUniformBuffer() {
         return this._multiviewSceneUboIsActive && this._multiviewSceneUbo ? this._multiviewSceneUbo : this._sceneUbo
       }
-      createSceneUniformBuffer(ss, Ms) {
-        const qs = "boolean" === typeof Ms ? Ms : Ms?.trackUBOsInFrame,
-          Ps = new ds.c(this._engine, void 0, !1, ss ?? "mO", void 0, qs);
-        return Ps.addUniform("viewProjection", 16), Ps.addUniform("view", 16), Ps.addUniform("projection", 16), Ps.addUniform("vEyePosition", 4), Ps.addUniform("inverseProjection", 16), Ps
+      createSceneUniformBuffer(ss, Cs) {
+        const ts = "boolean" === typeof Cs ? Cs : Cs?.trackUBOsInFrame,
+          ks = new Ds.e(this._engine, void 0, !1, ss ?? "fT", void 0, ts);
+        return ks.addUniform("viewProjection", 16), ks.addUniform("view", 16), ks.addUniform("projection", 16), ks.addUniform("vEyePosition", 4), ks.addUniform("inverseProjection", 16), ks
       }
       setSceneUniformBuffer(ss) {
         this._sceneUbo = ss, this._viewUpdateFlag = -1, this._projectionUpdateFlag = -1
@@ -8341,142 +8341,142 @@ export const modules = {
         return void 0 !== this._floatingOriginScene
       }
       get floatingOriginOffset() {
-        return this.floatingOriginMode ? this._eyePosition : zs.l.ZeroReadOnly
+        return this.floatingOriginMode ? this._eyePosition : ps.r.ZeroReadOnly
       }
       getUniqueId() {
-        return Vs.UniqueId
+        return ds.UniqueId
       }
-      Vbs(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (!this._blockEntityCollection && (this.meshes.push(ss), ss._resyncLightSources(), ss.parent || ss._addToSceneRootNodes(), as.c.SetImmediate((() => {
+      zOs(ss) {
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (!this._blockEntityCollection && (this.meshes.push(ss), ss._resyncLightSources(), ss.parent || ss._addToSceneRootNodes(), os.b.SetImmediate((() => {
             this.onNewMeshAddedObservable.notifyObservers(ss)
-          })), Ms)) {
-          const Ms = ss.getChildMeshes();
-          for (const ss of Ms) this.Vbs(ss)
+          })), Cs)) {
+          const Cs = ss.getChildMeshes();
+          for (const ss of Cs) this.zOs(ss)
         }
       }
-      tV(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const qs = this.meshes.indexOf(ss);
-        if (-1 !== qs && (this.meshes.splice(qs, 1), ss.parent || ss._removeFromSceneRootNodes()), this._inputManager._invalidateMesh(ss), this.onMeshRemovedObservable.notifyObservers(ss), Ms) {
-          const Ms = ss.getChildMeshes();
-          for (const ss of Ms) this.tV(ss)
+      lN(ss) {
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const ts = this.meshes.indexOf(ss);
+        if (-1 !== ts && (this.meshes.splice(ts, 1), ss.parent || ss._removeFromSceneRootNodes()), this._inputManager._invalidateMesh(ss), this.onMeshRemovedObservable.notifyObservers(ss), Cs) {
+          const Cs = ss.getChildMeshes();
+          for (const ss of Cs) this.lN(ss)
         }
-        return qs
+        return ts
       }
       addTransformNode(ss) {
-        this._blockEntityCollection || ss.kN() === this && -1 !== ss._indexInSceneTransformNodesArray || (ss._indexInSceneTransformNodesArray = this.transformNodes.length, this.transformNodes.push(ss), ss.parent || ss._addToSceneRootNodes(), this.onNewTransformNodeAddedObservable.notifyObservers(ss))
+        this._blockEntityCollection || ss.JY() === this && -1 !== ss._indexInSceneTransformNodesArray || (ss._indexInSceneTransformNodesArray = this.transformNodes.length, this.transformNodes.push(ss), ss.parent || ss._addToSceneRootNodes(), this.onNewTransformNodeAddedObservable.notifyObservers(ss))
       }
       removeTransformNode(ss) {
-        const Ms = ss._indexInSceneTransformNodesArray;
-        if (-1 !== Ms) {
-          if (Ms !== this.transformNodes.length - 1) {
+        const Cs = ss._indexInSceneTransformNodesArray;
+        if (-1 !== Cs) {
+          if (Cs !== this.transformNodes.length - 1) {
             const ss = this.transformNodes[this.transformNodes.length - 1];
-            this.transformNodes[Ms] = ss, ss._indexInSceneTransformNodesArray = Ms
+            this.transformNodes[Cs] = ss, ss._indexInSceneTransformNodesArray = Cs
           }
           ss._indexInSceneTransformNodesArray = -1, this.transformNodes.pop(), ss.parent || ss._removeFromSceneRootNodes()
         }
-        return this.onTransformNodeRemovedObservable.notifyObservers(ss), Ms
+        return this.onTransformNodeRemovedObservable.notifyObservers(ss), Cs
       }
       removeSkeleton(ss) {
-        const Ms = this.skeletons.indexOf(ss);
-        return -1 !== Ms && (this.skeletons.splice(Ms, 1), this.onSkeletonRemovedObservable.notifyObservers(ss), this._executeActiveContainerCleanup(this._activeSkeletons)), Ms
+        const Cs = this.skeletons.indexOf(ss);
+        return -1 !== Cs && (this.skeletons.splice(Cs, 1), this.onSkeletonRemovedObservable.notifyObservers(ss), this._executeActiveContainerCleanup(this._activeSkeletons)), Cs
       }
       removeMorphTargetManager(ss) {
-        const Ms = this.morphTargetManagers.indexOf(ss);
-        return -1 !== Ms && this.morphTargetManagers.splice(Ms, 1), Ms
+        const Cs = this.morphTargetManagers.indexOf(ss);
+        return -1 !== Cs && this.morphTargetManagers.splice(Cs, 1), Cs
       }
       removeLight(ss) {
-        const Ms = this.lights.indexOf(ss);
-        if (-1 !== Ms) {
-          for (const Ms of this.meshes) Ms._removeLightSource(ss, !1);
-          this.lights.splice(Ms, 1), this.sortLightsByPriority(), ss.parent || ss._removeFromSceneRootNodes(), this.onLightRemovedObservable.notifyObservers(ss)
+        const Cs = this.lights.indexOf(ss);
+        if (-1 !== Cs) {
+          for (const Cs of this.meshes) Cs._removeLightSource(ss, !1);
+          this.lights.splice(Cs, 1), this.sortLightsByPriority(), ss.parent || ss._removeFromSceneRootNodes(), this.onLightRemovedObservable.notifyObservers(ss)
         }
-        return Ms
+        return Cs
       }
       removeCamera(ss) {
-        const Ms = this.cameras.indexOf(ss);
-        if (-1 !== Ms && (this.cameras.splice(Ms, 1), ss.parent || ss._removeFromSceneRootNodes()), this.activeCameras) {
-          const Ms = this.activeCameras.indexOf(ss); - 1 !== Ms && this.activeCameras.splice(Ms, 1)
+        const Cs = this.cameras.indexOf(ss);
+        if (-1 !== Cs && (this.cameras.splice(Cs, 1), ss.parent || ss._removeFromSceneRootNodes()), this.activeCameras) {
+          const Cs = this.activeCameras.indexOf(ss); - 1 !== Cs && this.activeCameras.splice(Cs, 1)
         }
-        return this.activeCamera === ss && (this.cameras.length > 0 ? this.activeCamera = this.cameras[0] : this.activeCamera = null), this.onCameraRemovedObservable.notifyObservers(ss), Ms
+        return this.activeCamera === ss && (this.cameras.length > 0 ? this.activeCamera = this.cameras[0] : this.activeCamera = null), this.onCameraRemovedObservable.notifyObservers(ss), Cs
       }
       removeParticleSystem(ss) {
-        const Ms = this.DH.indexOf(ss);
-        return -1 !== Ms && (this.DH.splice(Ms, 1), this._executeActiveContainerCleanup(this._activeParticleSystems)), this.onParticleSystemRemovedObservable.notifyObservers(ss), Ms
+        const Cs = this.zK.indexOf(ss);
+        return -1 !== Cs && (this.zK.splice(Cs, 1), this._executeActiveContainerCleanup(this._activeParticleSystems)), this.onParticleSystemRemovedObservable.notifyObservers(ss), Cs
       }
       removeAnimation(ss) {
-        const Ms = this.animations.indexOf(ss);
-        return -1 !== Ms && this.animations.splice(Ms, 1), Ms
+        const Cs = this.animations.indexOf(ss);
+        return -1 !== Cs && this.animations.splice(Cs, 1), Cs
       }
-      stopAnimation(ss, Ms, qs) {}
+      stopAnimation(ss, Cs, ts) {}
       removeAnimationGroup(ss) {
-        const Ms = this.animationGroups.indexOf(ss);
-        return -1 !== Ms && this.animationGroups.splice(Ms, 1), this.onAnimationGroupRemovedObservable.notifyObservers(ss), Ms
+        const Cs = this.animationGroups.indexOf(ss);
+        return -1 !== Cs && this.animationGroups.splice(Cs, 1), this.onAnimationGroupRemovedObservable.notifyObservers(ss), Cs
       }
       removeMultiMaterial(ss) {
-        const Ms = this.multiMaterials.indexOf(ss);
-        return -1 !== Ms && this.multiMaterials.splice(Ms, 1), this.onMultiMaterialRemovedObservable.notifyObservers(ss), Ms
+        const Cs = this.multiMaterials.indexOf(ss);
+        return -1 !== Cs && this.multiMaterials.splice(Cs, 1), this.onMultiMaterialRemovedObservable.notifyObservers(ss), Cs
       }
       removeMaterial(ss) {
-        const Ms = ss._indexInSceneMaterialArray;
-        if (-1 !== Ms && Ms < this.materials.length) {
-          if (Ms !== this.materials.length - 1) {
+        const Cs = ss._indexInSceneMaterialArray;
+        if (-1 !== Cs && Cs < this.materials.length) {
+          if (Cs !== this.materials.length - 1) {
             const ss = this.materials[this.materials.length - 1];
-            this.materials[Ms] = ss, ss._indexInSceneMaterialArray = Ms
+            this.materials[Cs] = ss, ss._indexInSceneMaterialArray = Cs
           }
           ss._indexInSceneMaterialArray = -1, this.materials.pop()
         }
-        return this.onMaterialRemovedObservable.notifyObservers(ss), Ms
+        return this.onMaterialRemovedObservable.notifyObservers(ss), Cs
       }
       removeActionManager(ss) {
-        const Ms = this.actionManagers.indexOf(ss);
-        return -1 !== Ms && this.actionManagers.splice(Ms, 1), Ms
+        const Cs = this.actionManagers.indexOf(ss);
+        return -1 !== Cs && this.actionManagers.splice(Cs, 1), Cs
       }
       removeTexture(ss) {
-        const Ms = this.textures.indexOf(ss);
-        return -1 !== Ms && this.textures.splice(Ms, 1), this.onTextureRemovedObservable.notifyObservers(ss), Ms
+        const Cs = this.textures.indexOf(ss);
+        return -1 !== Cs && this.textures.splice(Cs, 1), this.onTextureRemovedObservable.notifyObservers(ss), Cs
       }
       removeFrameGraph(ss) {
-        const Ms = this.frameGraphs.indexOf(ss);
-        return -1 !== Ms && this.frameGraphs.splice(Ms, 1), this.onFrameGraphRemovedObservable.notifyObservers(ss), Ms
+        const Cs = this.frameGraphs.indexOf(ss);
+        return -1 !== Cs && this.frameGraphs.splice(Cs, 1), this.onFrameGraphRemovedObservable.notifyObservers(ss), Cs
       }
       removeObjectRenderer(ss) {
-        const Ms = this.objectRenderers.indexOf(ss);
-        return -1 !== Ms && this.objectRenderers.splice(Ms, 1), this.onObjectRendererRemovedObservable.notifyObservers(ss), Ms
+        const Cs = this.objectRenderers.indexOf(ss);
+        return -1 !== Cs && this.objectRenderers.splice(Cs, 1), this.onObjectRendererRemovedObservable.notifyObservers(ss), Cs
       }
       removePostProcess(ss) {
-        const Ms = this.postProcesses.indexOf(ss);
-        return -1 !== Ms && this.postProcesses.splice(Ms, 1), this.onPostProcessRemovedObservable.notifyObservers(ss), Ms
+        const Cs = this.postProcesses.indexOf(ss);
+        return -1 !== Cs && this.postProcesses.splice(Cs, 1), this.onPostProcessRemovedObservable.notifyObservers(ss), Cs
       }
       removeEffectLayer(ss) {
-        const Ms = this.effectLayers.indexOf(ss);
-        return -1 !== Ms && this.effectLayers.splice(Ms, 1), this.onEffectLayerRemovedObservable.notifyObservers(ss), Ms
+        const Cs = this.effectLayers.indexOf(ss);
+        return -1 !== Cs && this.effectLayers.splice(Cs, 1), this.onEffectLayerRemovedObservable.notifyObservers(ss), Cs
       }
       addLight(ss) {
         if (!this._blockEntityCollection) {
           this.lights.push(ss), this.sortLightsByPriority(), ss.parent || ss._addToSceneRootNodes();
-          for (const Ms of this.meshes) - 1 === Ms.lightSources.indexOf(ss) && (Ms.lightSources.push(ss), Ms._resyncLightSources());
-          as.c.SetImmediate((() => {
+          for (const Cs of this.meshes) - 1 === Cs.lightSources.indexOf(ss) && (Cs.lightSources.push(ss), Cs._resyncLightSources());
+          os.b.SetImmediate((() => {
             this.onNewLightAddedObservable.notifyObservers(ss)
           }))
         }
       }
       sortLightsByPriority() {
-        this.requireLightSorting && this.lights.sort(rs.c.CompareLightsPriority)
+        this.requireLightSorting && this.lights.sort(Ns.d.CompareLightsPriority)
       }
       addCamera(ss) {
-        this._blockEntityCollection || (this.cameras.push(ss), as.c.SetImmediate((() => {
+        this._blockEntityCollection || (this.cameras.push(ss), os.b.SetImmediate((() => {
           this.onNewCameraAddedObservable.notifyObservers(ss)
         })), ss.parent || ss._addToSceneRootNodes())
       }
       addSkeleton(ss) {
-        this._blockEntityCollection || (this.skeletons.push(ss), as.c.SetImmediate((() => {
+        this._blockEntityCollection || (this.skeletons.push(ss), os.b.SetImmediate((() => {
           this.onNewSkeletonAddedObservable.notifyObservers(ss)
         })))
       }
       addParticleSystem(ss) {
-        this._blockEntityCollection || (this.DH.push(ss), as.c.SetImmediate((() => {
+        this._blockEntityCollection || (this.zK.push(ss), os.b.SetImmediate((() => {
           this.onNewParticleSystemAddedObservable.notifyObservers(ss)
         })))
       }
@@ -8484,17 +8484,17 @@ export const modules = {
         this._blockEntityCollection || this.animations.push(ss)
       }
       addAnimationGroup(ss) {
-        this._blockEntityCollection || (this.animationGroups.push(ss), as.c.SetImmediate((() => {
+        this._blockEntityCollection || (this.animationGroups.push(ss), os.b.SetImmediate((() => {
           this.onNewAnimationGroupAddedObservable.notifyObservers(ss)
         })))
       }
       addMultiMaterial(ss) {
-        this._blockEntityCollection || (this.multiMaterials.push(ss), as.c.SetImmediate((() => {
+        this._blockEntityCollection || (this.multiMaterials.push(ss), os.b.SetImmediate((() => {
           this.onNewMultiMaterialAddedObservable.notifyObservers(ss)
         })))
       }
       addMaterial(ss) {
-        this._blockEntityCollection || ss.kN() === this && -1 !== ss._indexInSceneMaterialArray || (ss._indexInSceneMaterialArray = this.materials.length, this.materials.push(ss), as.c.SetImmediate((() => {
+        this._blockEntityCollection || ss.JY() === this && -1 !== ss._indexInSceneMaterialArray || (ss._indexInSceneMaterialArray = this.materials.length, this.materials.push(ss), os.b.SetImmediate((() => {
           this.onNewMaterialAddedObservable.notifyObservers(ss)
         })))
       }
@@ -8511,172 +8511,172 @@ export const modules = {
         this._blockEntityCollection || (this.textures.push(ss), this.onNewTextureAddedObservable.notifyObservers(ss))
       }
       addFrameGraph(ss) {
-        this.frameGraphs.push(ss), as.c.SetImmediate((() => {
+        this.frameGraphs.push(ss), os.b.SetImmediate((() => {
           this.onNewFrameGraphAddedObservable.notifyObservers(ss)
         }))
       }
       addObjectRenderer(ss) {
-        this.objectRenderers.push(ss), as.c.SetImmediate((() => {
+        this.objectRenderers.push(ss), os.b.SetImmediate((() => {
           this.onNewObjectRendererAddedObservable.notifyObservers(ss)
         }))
       }
       addPostProcess(ss) {
-        this._blockEntityCollection || (this.postProcesses.push(ss), as.c.SetImmediate((() => {
+        this._blockEntityCollection || (this.postProcesses.push(ss), os.b.SetImmediate((() => {
           this.onNewPostProcessAddedObservable.notifyObservers(ss)
         })))
       }
       addEffectLayer(ss) {
-        this._blockEntityCollection || (this.effectLayers.push(ss), as.c.SetImmediate((() => {
+        this._blockEntityCollection || (this.effectLayers.push(ss), os.b.SetImmediate((() => {
           this.onNewEffectLayerAddedObservable.notifyObservers(ss)
         })))
       }
       switchActiveCamera(ss) {
-        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._engine.getInputElement() && (this.activeCamera && this.activeCamera.detachControl(), this.activeCamera = ss, Ms && ss.attachControl())
+        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        this._engine.getInputElement() && (this.activeCamera && this.activeCamera.detachControl(), this.activeCamera = ss, Cs && ss.attachControl())
       }
       setActiveCameraById(ss) {
-        const Ms = this.getCameraById(ss);
-        return Ms ? (this.activeCamera = Ms, Ms) : null
+        const Cs = this.getCameraById(ss);
+        return Cs ? (this.activeCamera = Cs, Cs) : null
       }
       setActiveCameraByName(ss) {
-        const Ms = this.getCameraByName(ss);
-        return Ms ? (this.activeCamera = Ms, Ms) : null
+        const Cs = this.getCameraByName(ss);
+        return Cs ? (this.activeCamera = Cs, Cs) : null
       }
       getAnimationGroupByName(ss) {
-        for (let Ms = 0; Ms < this.animationGroups.length; Ms++)
-          if (this.animationGroups[Ms].name === ss) return this.animationGroups[Ms];
+        for (let Cs = 0; Cs < this.animationGroups.length; Cs++)
+          if (this.animationGroups[Cs].name === ss) return this.animationGroups[Cs];
         return null
       }
-      _getMaterial(ss, Ms) {
-        for (let qs = 0; qs < this.materials.length; qs++) {
-          const ss = this.materials[qs];
-          if (Ms(ss)) return ss
+      _getMaterial(ss, Cs) {
+        for (let ts = 0; ts < this.materials.length; ts++) {
+          const ss = this.materials[ts];
+          if (Cs(ss)) return ss
         }
         if (ss)
-          for (let qs = 0; qs < this.multiMaterials.length; qs++) {
-            const ss = this.multiMaterials[qs];
-            if (Ms(ss)) return ss
+          for (let ts = 0; ts < this.multiMaterials.length; ts++) {
+            const ss = this.multiMaterials[ts];
+            if (Cs(ss)) return ss
           }
         return null
       }
       getMaterialByUniqueID(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.getMaterialByUniqueId(ss, Ms)
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.getMaterialByUniqueId(ss, Cs)
       }
       getMaterialByUniqueId(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this._getMaterial(Ms, (Ms => Ms.uniqueId === ss))
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this._getMaterial(Cs, (Cs => Cs.uniqueId === ss))
       }
       getMaterialById(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this._getMaterial(Ms, (Ms => Ms.id === ss))
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this._getMaterial(Cs, (Cs => Cs.id === ss))
       }
       getMaterialByName(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this._getMaterial(Ms, (Ms => Ms.name === ss))
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this._getMaterial(Cs, (Cs => Cs.name === ss))
       }
       getLastMaterialById(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        for (let qs = this.materials.length - 1; qs >= 0; qs--)
-          if (this.materials[qs].id === ss) return this.materials[qs];
-        if (Ms)
-          for (let qs = this.multiMaterials.length - 1; qs >= 0; qs--)
-            if (this.multiMaterials[qs].id === ss) return this.multiMaterials[qs];
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        for (let ts = this.materials.length - 1; ts >= 0; ts--)
+          if (this.materials[ts].id === ss) return this.materials[ts];
+        if (Cs)
+          for (let ts = this.multiMaterials.length - 1; ts >= 0; ts--)
+            if (this.multiMaterials[ts].id === ss) return this.multiMaterials[ts];
         return null
       }
       getTextureByUniqueId(ss) {
-        for (let Ms = 0; Ms < this.textures.length; Ms++)
-          if (this.textures[Ms].uniqueId === ss) return this.textures[Ms];
+        for (let Cs = 0; Cs < this.textures.length; Cs++)
+          if (this.textures[Cs].uniqueId === ss) return this.textures[Cs];
         return null
       }
       getTextureByName(ss) {
-        for (let Ms = 0; Ms < this.textures.length; Ms++)
-          if (this.textures[Ms].name === ss) return this.textures[Ms];
+        for (let Cs = 0; Cs < this.textures.length; Cs++)
+          if (this.textures[Cs].name === ss) return this.textures[Cs];
         return null
       }
       getCameraById(ss) {
-        for (let Ms = 0; Ms < this.cameras.length; Ms++)
-          if (this.cameras[Ms].id === ss) return this.cameras[Ms];
+        for (let Cs = 0; Cs < this.cameras.length; Cs++)
+          if (this.cameras[Cs].id === ss) return this.cameras[Cs];
         return null
       }
       getCameraByUniqueId(ss) {
-        for (let Ms = 0; Ms < this.cameras.length; Ms++)
-          if (this.cameras[Ms].uniqueId === ss) return this.cameras[Ms];
+        for (let Cs = 0; Cs < this.cameras.length; Cs++)
+          if (this.cameras[Cs].uniqueId === ss) return this.cameras[Cs];
         return null
       }
       getCameraByName(ss) {
-        for (let Ms = 0; Ms < this.cameras.length; Ms++)
-          if (this.cameras[Ms].name === ss) return this.cameras[Ms];
+        for (let Cs = 0; Cs < this.cameras.length; Cs++)
+          if (this.cameras[Cs].name === ss) return this.cameras[Cs];
         return null
       }
       getBoneById(ss) {
-        for (let Ms = 0; Ms < this.skeletons.length; Ms++) {
-          const qs = this.skeletons[Ms];
-          for (let Ms = 0; Ms < qs.bones.length; Ms++)
-            if (qs.bones[Ms].id === ss) return qs.bones[Ms]
+        for (let Cs = 0; Cs < this.skeletons.length; Cs++) {
+          const ts = this.skeletons[Cs];
+          for (let Cs = 0; Cs < ts.bones.length; Cs++)
+            if (ts.bones[Cs].id === ss) return ts.bones[Cs]
         }
         return null
       }
       getBoneByName(ss) {
-        for (let Ms = 0; Ms < this.skeletons.length; Ms++) {
-          const qs = this.skeletons[Ms];
-          for (let Ms = 0; Ms < qs.bones.length; Ms++)
-            if (qs.bones[Ms].name === ss) return qs.bones[Ms]
+        for (let Cs = 0; Cs < this.skeletons.length; Cs++) {
+          const ts = this.skeletons[Cs];
+          for (let Cs = 0; Cs < ts.bones.length; Cs++)
+            if (ts.bones[Cs].name === ss) return ts.bones[Cs]
         }
         return null
       }
       getLightByName(ss) {
-        for (let Ms = 0; Ms < this.lights.length; Ms++)
-          if (this.lights[Ms].name === ss) return this.lights[Ms];
+        for (let Cs = 0; Cs < this.lights.length; Cs++)
+          if (this.lights[Cs].name === ss) return this.lights[Cs];
         return null
       }
       getLightById(ss) {
-        for (let Ms = 0; Ms < this.lights.length; Ms++)
-          if (this.lights[Ms].id === ss) return this.lights[Ms];
+        for (let Cs = 0; Cs < this.lights.length; Cs++)
+          if (this.lights[Cs].id === ss) return this.lights[Cs];
         return null
       }
       getLightByUniqueId(ss) {
-        for (let Ms = 0; Ms < this.lights.length; Ms++)
-          if (this.lights[Ms].uniqueId === ss) return this.lights[Ms];
+        for (let Cs = 0; Cs < this.lights.length; Cs++)
+          if (this.lights[Cs].uniqueId === ss) return this.lights[Cs];
         return null
       }
       getParticleSystemById(ss) {
-        for (let Ms = 0; Ms < this.DH.length; Ms++)
-          if (this.DH[Ms].id === ss) return this.DH[Ms];
+        for (let Cs = 0; Cs < this.zK.length; Cs++)
+          if (this.zK[Cs].id === ss) return this.zK[Cs];
         return null
       }
       getGeometryById(ss) {
-        for (let Ms = 0; Ms < this.geometries.length; Ms++)
-          if (this.geometries[Ms].id === ss) return this.geometries[Ms];
+        for (let Cs = 0; Cs < this.geometries.length; Cs++)
+          if (this.geometries[Cs].id === ss) return this.geometries[Cs];
         return null
       }
       _getGeometryByUniqueId(ss) {
         if (this._geometriesByUniqueId) {
-          const Ms = this._geometriesByUniqueId[ss];
-          if (void 0 !== Ms) return this.geometries[Ms]
+          const Cs = this._geometriesByUniqueId[ss];
+          if (void 0 !== Cs) return this.geometries[Cs]
         } else
-          for (let Ms = 0; Ms < this.geometries.length; Ms++)
-            if (this.geometries[Ms].uniqueId === ss) return this.geometries[Ms];
+          for (let Cs = 0; Cs < this.geometries.length; Cs++)
+            if (this.geometries[Cs].uniqueId === ss) return this.geometries[Cs];
         return null
       }
       getFrameGraphByName(ss) {
-        for (let Ms = 0; Ms < this.frameGraphs.length; Ms++)
-          if (this.frameGraphs[Ms].name === ss) return this.frameGraphs[Ms];
+        for (let Cs = 0; Cs < this.frameGraphs.length; Cs++)
+          if (this.frameGraphs[Cs].name === ss) return this.frameGraphs[Cs];
         return null
       }
-      pushGeometry(ss, Ms) {
-        return !(!Ms && this._getGeometryByUniqueId(ss.uniqueId)) && (this.addGeometry(ss), as.c.SetImmediate((() => {
+      pushGeometry(ss, Cs) {
+        return !(!Cs && this._getGeometryByUniqueId(ss.uniqueId)) && (this.addGeometry(ss), os.b.SetImmediate((() => {
           this.onNewGeometryAddedObservable.notifyObservers(ss)
         })), !0)
       }
       removeGeometry(ss) {
-        let Ms;
+        let Cs;
         if (this._geometriesByUniqueId) {
-          if (Ms = this._geometriesByUniqueId[ss.uniqueId], void 0 === Ms) return !1
-        } else if (Ms = this.geometries.indexOf(ss), Ms < 0) return !1;
-        if (Ms !== this.geometries.length - 1) {
+          if (Cs = this._geometriesByUniqueId[ss.uniqueId], void 0 === Cs) return !1
+        } else if (Cs = this.geometries.indexOf(ss), Cs < 0) return !1;
+        if (Cs !== this.geometries.length - 1) {
           const ss = this.geometries[this.geometries.length - 1];
-          ss && (this.geometries[Ms] = ss, this._geometriesByUniqueId && (this._geometriesByUniqueId[ss.uniqueId] = Ms))
+          ss && (this.geometries[Cs] = ss, this._geometriesByUniqueId && (this._geometriesByUniqueId[ss.uniqueId] = Cs))
         }
         return this._geometriesByUniqueId && (this._geometriesByUniqueId[ss.uniqueId] = void 0), this.geometries.pop(), this.onGeometryRemovedObservable.notifyObservers(ss), !0
       }
@@ -8684,145 +8684,145 @@ export const modules = {
         return this.geometries
       }
       getMeshById(ss) {
-        for (let Ms = 0; Ms < this.meshes.length; Ms++)
-          if (this.meshes[Ms].id === ss) return this.meshes[Ms];
+        for (let Cs = 0; Cs < this.meshes.length; Cs++)
+          if (this.meshes[Cs].id === ss) return this.meshes[Cs];
         return null
       }
       getMeshesById(ss) {
-        return this.meshes.filter((function(Ms) {
-          return Ms.id === ss
+        return this.meshes.filter((function(Cs) {
+          return Cs.id === ss
         }))
       }
       getTransformNodeById(ss) {
-        for (let Ms = 0; Ms < this.transformNodes.length; Ms++)
-          if (this.transformNodes[Ms].id === ss) return this.transformNodes[Ms];
+        for (let Cs = 0; Cs < this.transformNodes.length; Cs++)
+          if (this.transformNodes[Cs].id === ss) return this.transformNodes[Cs];
         return null
       }
       getTransformNodeByUniqueId(ss) {
-        for (let Ms = 0; Ms < this.transformNodes.length; Ms++)
-          if (this.transformNodes[Ms].uniqueId === ss) return this.transformNodes[Ms];
+        for (let Cs = 0; Cs < this.transformNodes.length; Cs++)
+          if (this.transformNodes[Cs].uniqueId === ss) return this.transformNodes[Cs];
         return null
       }
       getTransformNodesById(ss) {
-        return this.transformNodes.filter((function(Ms) {
-          return Ms.id === ss
+        return this.transformNodes.filter((function(Cs) {
+          return Cs.id === ss
         }))
       }
       getMeshByUniqueId(ss) {
-        for (let Ms = 0; Ms < this.meshes.length; Ms++)
-          if (this.meshes[Ms].uniqueId === ss) return this.meshes[Ms];
+        for (let Cs = 0; Cs < this.meshes.length; Cs++)
+          if (this.meshes[Cs].uniqueId === ss) return this.meshes[Cs];
         return null
       }
       getLastMeshById(ss) {
-        for (let Ms = this.meshes.length - 1; Ms >= 0; Ms--)
-          if (this.meshes[Ms].id === ss) return this.meshes[Ms];
+        for (let Cs = this.meshes.length - 1; Cs >= 0; Cs--)
+          if (this.meshes[Cs].id === ss) return this.meshes[Cs];
         return null
       }
       getLastTransformNodeById(ss) {
-        for (let Ms = this.transformNodes.length - 1; Ms >= 0; Ms--)
-          if (this.transformNodes[Ms].id === ss) return this.transformNodes[Ms];
+        for (let Cs = this.transformNodes.length - 1; Cs >= 0; Cs--)
+          if (this.transformNodes[Cs].id === ss) return this.transformNodes[Cs];
         return null
       }
       getLastEntryById(ss) {
-        let Ms;
-        for (Ms = this.meshes.length - 1; Ms >= 0; Ms--)
-          if (this.meshes[Ms].id === ss) return this.meshes[Ms];
-        for (Ms = this.transformNodes.length - 1; Ms >= 0; Ms--)
-          if (this.transformNodes[Ms].id === ss) return this.transformNodes[Ms];
-        for (Ms = this.cameras.length - 1; Ms >= 0; Ms--)
-          if (this.cameras[Ms].id === ss) return this.cameras[Ms];
-        for (Ms = this.lights.length - 1; Ms >= 0; Ms--)
-          if (this.lights[Ms].id === ss) return this.lights[Ms];
-        for (Ms = this.skeletons.length - 1; Ms >= 0; Ms--) {
-          const qs = this.skeletons[Ms];
-          for (let Ms = qs.bones.length - 1; Ms >= 0; Ms--)
-            if (qs.bones[Ms].id === ss) return qs.bones[Ms]
+        let Cs;
+        for (Cs = this.meshes.length - 1; Cs >= 0; Cs--)
+          if (this.meshes[Cs].id === ss) return this.meshes[Cs];
+        for (Cs = this.transformNodes.length - 1; Cs >= 0; Cs--)
+          if (this.transformNodes[Cs].id === ss) return this.transformNodes[Cs];
+        for (Cs = this.cameras.length - 1; Cs >= 0; Cs--)
+          if (this.cameras[Cs].id === ss) return this.cameras[Cs];
+        for (Cs = this.lights.length - 1; Cs >= 0; Cs--)
+          if (this.lights[Cs].id === ss) return this.lights[Cs];
+        for (Cs = this.skeletons.length - 1; Cs >= 0; Cs--) {
+          const ts = this.skeletons[Cs];
+          for (let Cs = ts.bones.length - 1; Cs >= 0; Cs--)
+            if (ts.bones[Cs].id === ss) return ts.bones[Cs]
         }
         return null
       }
       getNodeById(ss) {
-        const Ms = this.getMeshById(ss);
-        if (Ms) return Ms;
-        const qs = this.getTransformNodeById(ss);
-        if (qs) return qs;
-        const Ps = this.getLightById(ss);
-        if (Ps) return Ps;
-        const as = this.getCameraById(ss);
-        if (as) return as;
-        const Ys = this.getBoneById(ss);
-        return Ys || null
+        const Cs = this.getMeshById(ss);
+        if (Cs) return Cs;
+        const ts = this.getTransformNodeById(ss);
+        if (ts) return ts;
+        const ks = this.getLightById(ss);
+        if (ks) return ks;
+        const os = this.getCameraById(ss);
+        if (os) return os;
+        const Es = this.getBoneById(ss);
+        return Es || null
       }
       getNodeByName(ss) {
-        const Ms = this.getMeshByName(ss);
-        if (Ms) return Ms;
-        const qs = this.getTransformNodeByName(ss);
-        if (qs) return qs;
-        const Ps = this.getLightByName(ss);
-        if (Ps) return Ps;
-        const as = this.getCameraByName(ss);
-        if (as) return as;
-        const Ys = this.getBoneByName(ss);
-        return Ys || null
+        const Cs = this.getMeshByName(ss);
+        if (Cs) return Cs;
+        const ts = this.getTransformNodeByName(ss);
+        if (ts) return ts;
+        const ks = this.getLightByName(ss);
+        if (ks) return ks;
+        const os = this.getCameraByName(ss);
+        if (os) return os;
+        const Es = this.getBoneByName(ss);
+        return Es || null
       }
       getMeshByName(ss) {
-        for (let Ms = 0; Ms < this.meshes.length; Ms++)
-          if (this.meshes[Ms].name === ss) return this.meshes[Ms];
+        for (let Cs = 0; Cs < this.meshes.length; Cs++)
+          if (this.meshes[Cs].name === ss) return this.meshes[Cs];
         return null
       }
       getTransformNodeByName(ss) {
-        for (let Ms = 0; Ms < this.transformNodes.length; Ms++)
-          if (this.transformNodes[Ms].name === ss) return this.transformNodes[Ms];
+        for (let Cs = 0; Cs < this.transformNodes.length; Cs++)
+          if (this.transformNodes[Cs].name === ss) return this.transformNodes[Cs];
         return null
       }
       getLastSkeletonById(ss) {
-        for (let Ms = this.skeletons.length - 1; Ms >= 0; Ms--)
-          if (this.skeletons[Ms].id === ss) return this.skeletons[Ms];
+        for (let Cs = this.skeletons.length - 1; Cs >= 0; Cs--)
+          if (this.skeletons[Cs].id === ss) return this.skeletons[Cs];
         return null
       }
       getSkeletonByUniqueId(ss) {
-        for (let Ms = 0; Ms < this.skeletons.length; Ms++)
-          if (this.skeletons[Ms].uniqueId === ss) return this.skeletons[Ms];
+        for (let Cs = 0; Cs < this.skeletons.length; Cs++)
+          if (this.skeletons[Cs].uniqueId === ss) return this.skeletons[Cs];
         return null
       }
       getSkeletonById(ss) {
-        for (let Ms = 0; Ms < this.skeletons.length; Ms++)
-          if (this.skeletons[Ms].id === ss) return this.skeletons[Ms];
+        for (let Cs = 0; Cs < this.skeletons.length; Cs++)
+          if (this.skeletons[Cs].id === ss) return this.skeletons[Cs];
         return null
       }
       getSkeletonByName(ss) {
-        for (let Ms = 0; Ms < this.skeletons.length; Ms++)
-          if (this.skeletons[Ms].name === ss) return this.skeletons[Ms];
+        for (let Cs = 0; Cs < this.skeletons.length; Cs++)
+          if (this.skeletons[Cs].name === ss) return this.skeletons[Cs];
         return null
       }
       getMorphTargetManagerById(ss) {
-        for (let Ms = 0; Ms < this.morphTargetManagers.length; Ms++)
-          if (this.morphTargetManagers[Ms].uniqueId === ss) return this.morphTargetManagers[Ms];
+        for (let Cs = 0; Cs < this.morphTargetManagers.length; Cs++)
+          if (this.morphTargetManagers[Cs].uniqueId === ss) return this.morphTargetManagers[Cs];
         return null
       }
       getMorphTargetById(ss) {
-        for (let Ms = 0; Ms < this.morphTargetManagers.length; ++Ms) {
-          const qs = this.morphTargetManagers[Ms];
-          for (let Ms = 0; Ms < qs.numTargets; ++Ms) {
-            const Ps = qs.getTarget(Ms);
-            if (Ps.id === ss) return Ps
+        for (let Cs = 0; Cs < this.morphTargetManagers.length; ++Cs) {
+          const ts = this.morphTargetManagers[Cs];
+          for (let Cs = 0; Cs < ts.numTargets; ++Cs) {
+            const ks = ts.getTarget(Cs);
+            if (ks.id === ss) return ks
           }
         }
         return null
       }
       getMorphTargetByName(ss) {
-        for (let Ms = 0; Ms < this.morphTargetManagers.length; ++Ms) {
-          const qs = this.morphTargetManagers[Ms];
-          for (let Ms = 0; Ms < qs.numTargets; ++Ms) {
-            const Ps = qs.getTarget(Ms);
-            if (Ps.name === ss) return Ps
+        for (let Cs = 0; Cs < this.morphTargetManagers.length; ++Cs) {
+          const ts = this.morphTargetManagers[Cs];
+          for (let Cs = 0; Cs < ts.numTargets; ++Cs) {
+            const ks = ts.getTarget(Cs);
+            if (ks.name === ss) return ks
           }
         }
         return null
       }
       getPostProcessByName(ss) {
-        for (let Ms = 0; Ms < this.postProcesses.length; ++Ms) {
-          const qs = this.postProcesses[Ms];
-          if (qs.name === ss) return qs
+        for (let Cs = 0; Cs < this.postProcesses.length; ++Cs) {
+          const ts = this.postProcesses[Cs];
+          if (ts.name === ss) return ts
         }
         return null
       }
@@ -8830,27 +8830,27 @@ export const modules = {
         return -1 !== this._activeMeshes.indexOf(ss)
       }
       get uid() {
-        return this._uid || (this._uid = Ps.j.RandomId()), this._uid
+        return this._uid || (this._uid = ks.h.RandomId()), this._uid
       }
-      addExternalData(ss, Ms) {
-        return this._externalData || (this._externalData = new vs), this._externalData.add(ss, Ms)
+      addExternalData(ss, Cs) {
+        return this._externalData || (this._externalData = new zs), this._externalData.add(ss, Cs)
       }
       getExternalData(ss) {
         return this._externalData ? this._externalData.get(ss) : null
       }
-      getOrAddExternalDataWithFactory(ss, Ms) {
-        return this._externalData || (this._externalData = new vs), this._externalData.getOrAddWithFactory(ss, Ms)
+      getOrAddExternalDataWithFactory(ss, Cs) {
+        return this._externalData || (this._externalData = new zs), this._externalData.getOrAddWithFactory(ss, Cs)
       }
       removeExternalData(ss) {
         return this._externalData.remove(ss)
       }
-      _evaluateSubMesh(ss, Ms, qs, Ps) {
-        if (Ps || ss.isInFrustum(this._frustumPlanes)) {
-          for (let Ps = 0, as = this._evaluateSubMeshStage; Ps < as.length; Ps++) {
-            as[Ps].action(Ms, ss)
+      _evaluateSubMesh(ss, Cs, ts, ks) {
+        if (ks || ss.isInFrustum(this._frustumPlanes)) {
+          for (let ks = 0, os = this._evaluateSubMeshStage; ks < os.length; ks++) {
+            os[ks].action(Cs, ss)
           }
-          const qs = ss.rB();
-          null !== qs && void 0 !== qs && (qs.hasRenderTargetTextures && null != qs.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(qs) && (this._processedMaterials.push(qs), this._materialsRenderTargets.concatWithNoDuplicate(qs.getRenderTargetTextures())), this._renderingManager.dispatch(ss, Ms, qs))
+          const ts = ss.qH();
+          null !== ts && void 0 !== ts && (ts.hasRenderTargetTextures && null != ts.getRenderTargetTextures && -1 === this._processedMaterials.indexOf(ts) && (this._processedMaterials.push(ts), this._materialsRenderTargets.concatWithNoDuplicate(ts.getRenderTargetTextures())), this._renderingManager.dispatch(ss, Cs, ts))
         }
       }
       freeProcessedMaterials() {
@@ -8865,15 +8865,15 @@ export const modules = {
       freeActiveMeshes() {
         if (!this.blockfreeActiveMeshesAndRenderingGroups && (this._activeMeshes.dispose(), this.activeCamera && this.activeCamera._activeMeshes && this.activeCamera._activeMeshes.dispose(), this.activeCameras))
           for (let ss = 0; ss < this.activeCameras.length; ss++) {
-            const Ms = this.activeCameras[ss];
-            Ms && Ms._activeMeshes && Ms._activeMeshes.dispose()
+            const Cs = this.activeCameras[ss];
+            Cs && Cs._activeMeshes && Cs._activeMeshes.dispose()
           }
       }
       freeRenderingGroups() {
         if (!this.blockfreeActiveMeshesAndRenderingGroups && (this._renderingManager && this._renderingManager.freeRenderingGroups(), this.textures))
           for (let ss = 0; ss < this.textures.length; ss++) {
-            const Ms = this.textures[ss];
-            Ms && Ms.renderList && Ms.freeRenderingGroups()
+            const Cs = this.textures[ss];
+            Cs && Cs.renderList && Cs.freeRenderingGroups()
           }
       }
       _isInIntermediateRendering() {
@@ -8884,49 +8884,49 @@ export const modules = {
       }
       freezeActiveMeshes() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Ms = arguments.length > 1 ? arguments[1] : void 0,
-          qs = arguments.length > 2 ? arguments[2] : void 0,
-          Ps = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-          Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+          Cs = arguments.length > 1 ? arguments[1] : void 0,
+          ts = arguments.length > 2 ? arguments[2] : void 0,
+          ks = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+          Es = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         if (this.frameGraph) {
           this._renderWithFrameGraph(!0, !1, !0);
-          const bs = this.frameGraph.getTasksByClassName(["FrameGraphObjectRendererTask", "FrameGraphGeometryRendererTask"]);
-          for (const ss of bs) ss.objectRenderer._freezeActiveMeshes(Ps);
-          return this._freezeActiveMeshesCancel = (0, as.g)((() => {
+          const Ps = this.frameGraph.getTasksByClassName(["FrameGraphObjectRendererTask", "FrameGraphGeometryRendererTask"]);
+          for (const ss of Ps) ss.objectRenderer._freezeActiveMeshes(ks);
+          return this._freezeActiveMeshesCancel = (0, os.e)((() => {
             let ss = !0,
-              Ms = !0;
-            for (const qs of bs) ss && (ss = qs.objectRenderer._isFrozen), Ms && (Ms = null !== qs.objectRenderer._freezeActiveMeshesCancel);
+              Cs = !0;
+            for (const ts of Ps) ss && (ss = ts.objectRenderer._isFrozen), Cs && (Cs = null !== ts.objectRenderer._freezeActiveMeshesCancel);
             if (ss) return !0;
-            if (!Ms) throw new Error("Freezing active meshes was cancelled");
+            if (!Cs) throw new Error("Freezing active meshes was cancelled");
             return !1
           }), (() => {
-            this._freezeActiveMeshesCancel = null, this._activeMeshesFrozen = !0, this._activeMeshesFrozenButKeepClipping = Ys, this._skipEvaluateActiveMeshesCompletely = ss, Ms?.()
-          }), ((ss, Ms) => {
-            if (this._freezeActiveMeshesCancel = null, this.unfreezeActiveMeshes(), Ms) {
-              const Ms = "Scene: Timeout while waiting for meshes to be frozen.";
-              qs ? qs(Ms) : (qq.e.Error(Ms), ss && qq.e.Error(ss))
+            this._freezeActiveMeshesCancel = null, this._activeMeshesFrozen = !0, this._activeMeshesFrozenButKeepClipping = Es, this._skipEvaluateActiveMeshesCompletely = ss, Cs?.()
+          }), ((ss, Cs) => {
+            if (this._freezeActiveMeshesCancel = null, this.unfreezeActiveMeshes(), Cs) {
+              const Cs = "Scene: Timeout while waiting for meshes to be frozen.";
+              ts ? ts(Cs) : (tt.e.Error(Cs), ss && tt.e.Error(ss))
             } else {
-              const Ms = "Scene: An unexpected error occurred while trying to freeze active meshes.";
-              qs ? qs(Ms) : (qq.e.Error(Ms), ss && (qq.e.Error(ss), ss.stack && qq.e.Error(ss.stack)))
+              const Cs = "Scene: An unexpected error occurred while trying to freeze active meshes.";
+              ts ? ts(Cs) : (tt.e.Error(Cs), ss && (tt.e.Error(ss), ss.stack && tt.e.Error(ss.stack)))
             }
           })), this
         }
         return this.executeWhenReady((() => {
           if (this.activeCamera) {
-            if (this._frustumPlanes || this.updateTransformMatrix(), this._evaluateActiveMeshes(), this._activeMeshesFrozen = !0, this._activeMeshesFrozenButKeepClipping = Ys, this._skipEvaluateActiveMeshesCompletely = ss, Ps)
+            if (this._frustumPlanes || this.updateTransformMatrix(), this._evaluateActiveMeshes(), this._activeMeshesFrozen = !0, this._activeMeshesFrozenButKeepClipping = Es, this._skipEvaluateActiveMeshesCompletely = ss, ks)
               for (let ss = 0; ss < this._activeMeshes.length; ss++) this._activeMeshes.data[ss]._freeze();
-            Ms && Ms()
-          } else qs && qs("No active camera found")
+            Cs && Cs()
+          } else ts && ts("No active camera found")
         })), this
       }
       unfreezeActiveMeshes() {
         for (let ss = 0; ss < this.meshes.length; ss++) {
-          const Ms = this.meshes[ss];
-          Ms._internalAbstractMeshDataInfo && (Ms._internalAbstractMeshDataInfo._isActive = !1)
+          const Cs = this.meshes[ss];
+          Cs._internalAbstractMeshDataInfo && (Cs._internalAbstractMeshDataInfo._isActive = !1)
         }
         if (this._freezeActiveMeshesCancel?.(), this._freezeActiveMeshesCancel = null, this.frameGraph) {
           const ss = this.frameGraph.getTasksByClassName(["FrameGraphObjectRendererTask", "FrameGraphGeometryRendererTask"]);
-          for (const Ms of ss) Ms.objectRenderer._unfreezeActiveMeshes()
+          for (const Cs of ss) Cs.objectRenderer._unfreezeActiveMeshes()
         } else
           for (let ss = 0; ss < this._activeMeshes.length; ss++) this._activeMeshes.data[ss]._unFreeze();
         return this._activeMeshesFrozen = !1, this
@@ -8939,48 +8939,48 @@ export const modules = {
         if (this._activeMeshesFrozen && this._activeMeshes.length) {
           if (!this._skipEvaluateActiveMeshesCompletely) {
             const ss = this._activeMeshes.length;
-            for (let Ms = 0; Ms < ss; Ms++) {
-              this._activeMeshes.data[Ms].computeWorldMatrix()
+            for (let Cs = 0; Cs < ss; Cs++) {
+              this._activeMeshes.data[Cs].computeWorldMatrix()
             }
           }
           if (this._activeParticleSystems) {
             const ss = this._activeParticleSystems.length;
-            for (let Ms = 0; Ms < ss; Ms++) this._activeParticleSystems.data[Ms].animate()
+            for (let Cs = 0; Cs < ss; Cs++) this._activeParticleSystems.data[Cs].animate()
           }
           return void this._renderingManager.resetSprites()
         }
         if (!this.activeCamera) return;
         this.onBeforeActiveMeshesEvaluationObservable.notifyObservers(this), this.activeCamera._activeMeshes.reset(), this._activeMeshes.reset(), this._renderingManager.reset(), this._processedMaterials.reset(), this._activeParticleSystems.reset(), this._activeSkeletons.reset(), this._softwareSkinnedMeshes.reset(), this._materialsRenderTargets.reset();
-        for (let as = 0, Ys = this._beforeEvaluateActiveMeshStage; as < Ys.length; as++) {
-          Ys[as].action()
+        for (let os = 0, Es = this._beforeEvaluateActiveMeshStage; os < Es.length; os++) {
+          Es[os].action()
         }
         const ss = this.getActiveMeshCandidates(),
-          Ms = ss.length,
-          qs = hs.d.Enabled,
-          Ps = this.customLODSelector;
-        for (let as = 0; as < Ms; as++) {
-          const Ms = ss.data[as],
-            Ys = !Ps && !Ms.yN && !Ms._internalMeshDataInfo?._LODLevels.length;
-          let bs, gs;
-          if ((Ys || (bs = Ms._internalAbstractMeshDataInfo._currentLOD.get(this.activeCamera), bs ? bs[1] = -1 : (bs = [Ms, -1], Ms._internalAbstractMeshDataInfo._currentLOD.set(this.activeCamera, bs))), !Ms.isBlocked) && (qs && this._totalVertices.addCount(Ms.getTotalVertices(), !1), Ms.isReady() && Ms.isEnabled() && !Ms.oX.hasAZeroComponent)) {
-            if (Ms.computeWorldMatrix(), Ms.actionManager && Ms.actionManager.hasSpecificTriggers2(12, 13) && this._meshesForIntersections.pushNoDuplicate(Ms), Ys) gs = Ms;
-            else if (gs = Ps ? Ps(Ms, this.activeCamera) : Ms.getLOD(this.activeCamera), bs[0] = gs, bs[1] = this._frameId, void 0 === gs || null === gs) continue;
-            if (gs !== Ms && 0 !== gs.billboardMode && gs.computeWorldMatrix(), Ms._preActivate(), Ms.isVisible && Ms.visibility > 0 && 0 !== (Ms.layerMask & this.activeCamera.layerMask) && (this._skipFrustumClipping || Ms.NB || Ms.isInFrustum(this._frustumPlanes))) {
-              this._activeMeshes.push(Ms), this.activeCamera._activeMeshes.push(Ms), gs !== Ms && gs._activate(this._renderId, !1);
-              for (let ss = 0, qs = this._preActiveMeshStage; ss < qs.length; ss++) {
-                qs[ss].action(Ms)
+          Cs = ss.length,
+          ts = Qs.b.Enabled,
+          ks = this.customLODSelector;
+        for (let os = 0; os < Cs; os++) {
+          const Cs = ss.data[os],
+            Es = !ks && !Cs.kN && !Cs._internalMeshDataInfo?._LODLevels.length;
+          let Ps, Os;
+          if ((Es || (Ps = Cs._internalAbstractMeshDataInfo._currentLOD.get(this.activeCamera), Ps ? Ps[1] = -1 : (Ps = [Cs, -1], Cs._internalAbstractMeshDataInfo._currentLOD.set(this.activeCamera, Ps))), !Cs.isBlocked) && (ts && this._totalVertices.addCount(Cs.getTotalVertices(), !1), Cs.isReady() && Cs.isEnabled() && !Cs.jx.hasAZeroComponent)) {
+            if (Cs.computeWorldMatrix(), Cs.actionManager && Cs.actionManager.hasSpecificTriggers2(12, 13) && this._meshesForIntersections.pushNoDuplicate(Cs), Es) Os = Cs;
+            else if (Os = ks ? ks(Cs, this.activeCamera) : Cs.getLOD(this.activeCamera), Ps[0] = Os, Ps[1] = this._frameId, void 0 === Os || null === Os) continue;
+            if (Os !== Cs && 0 !== Os.billboardMode && Os.computeWorldMatrix(), Cs._preActivate(), Cs.isVisible && Cs.visibility > 0 && 0 !== (Cs.layerMask & this.activeCamera.layerMask) && (this._skipFrustumClipping || Cs.hH || Cs.isInFrustum(this._frustumPlanes))) {
+              this._activeMeshes.push(Cs), this.activeCamera._activeMeshes.push(Cs), Os !== Cs && Os._activate(this._renderId, !1);
+              for (let ss = 0, ts = this._preActiveMeshStage; ss < ts.length; ss++) {
+                ts[ss].action(Cs)
               }
-              Ms._activate(this._renderId, !1) && (Ms.yN ? Ms._internalAbstractMeshDataInfo._actAsRegularMesh && (gs = Ms) : gs._internalAbstractMeshDataInfo._onlyForInstances = !1, gs._internalAbstractMeshDataInfo._isActive = !0, this._activeMesh(Ms, gs)), Ms._postActivate()
+              Cs._activate(this._renderId, !1) && (Cs.kN ? Cs._internalAbstractMeshDataInfo._actAsRegularMesh && (Os = Cs) : Os._internalAbstractMeshDataInfo._onlyForInstances = !1, Os._internalAbstractMeshDataInfo._isActive = !0, this._activeMesh(Cs, Os)), Cs._postActivate()
             }
           }
         }
         if (this.onAfterActiveMeshesEvaluationObservable.notifyObservers(this), this.particlesEnabled) {
           this.onBeforeParticlesRenderingObservable.notifyObservers(this);
-          for (let ss = 0; ss < this.DH.length; ss++) {
-            const Ms = this.DH[ss];
-            if (!Ms.isStarted() || !Ms.emitter) continue;
-            const qs = Ms.emitter;
-            qs.position && !qs.isEnabled() || (this._activeParticleSystems.push(Ms), Ms.animate(), this._renderingManager.dispatchParticles(Ms))
+          for (let ss = 0; ss < this.zK.length; ss++) {
+            const Cs = this.zK[ss];
+            if (!Cs.isStarted() || !Cs.emitter) continue;
+            const ts = Cs.emitter;
+            ts.position && !ts.isEnabled() || (this._activeParticleSystems.push(Cs), Cs.animate(), this._renderingManager.dispatchParticles(Cs))
           }
           this.onAfterParticlesRenderingObservable.notifyObservers(this)
         }
@@ -8988,127 +8988,127 @@ export const modules = {
       _prepareSkeleton(ss) {
         this._skeletonsEnabled && ss.skeleton && (this._activeSkeletons.pushNoDuplicate(ss.skeleton) && (ss.skeleton.prepare(), this._activeBones.addCount(ss.skeleton.bones.length, !1)), ss.computeBonesUsingShaders || this._softwareSkinnedMeshes.pushNoDuplicate(ss) && this.frameGraph && ss.applySkeleton(ss.skeleton))
       }
-      _activeMesh(ss, Ms) {
-        this._prepareSkeleton(Ms);
-        let qs = ss.czs || ss.yN || this.dispatchAllSubMeshesOfActiveMeshes || this._skipFrustumClipping || Ms.NB;
-        if (Ms && Ms.iH && Ms.iH.length > 0) {
-          const Ps = this.getActiveSubMeshCandidates(Ms),
-            as = Ps.length;
-          qs = qs || 1 === as;
-          for (let Ys = 0; Ys < as; Ys++) {
-            const as = Ps.data[Ys];
-            this._evaluateSubMesh(as, Ms, ss, qs)
+      _activeMesh(ss, Cs) {
+        this._prepareSkeleton(Cs);
+        let ts = ss.mps || ss.kN || this.dispatchAllSubMeshesOfActiveMeshes || this._skipFrustumClipping || Cs.hH;
+        if (Cs && Cs.sK && Cs.sK.length > 0) {
+          const ks = this.getActiveSubMeshCandidates(Cs),
+            os = ks.length;
+          ts = ts || 1 === os;
+          for (let Es = 0; Es < os; Es++) {
+            const os = ks.data[Es];
+            this._evaluateSubMesh(os, Cs, ss, ts)
           }
         }
       }
       updateTransformMatrix(ss) {
-        const Ms = this.activeCamera;
-        if (Ms)
-          if (Ms._renderingMultiview) {
-            const qs = Ms._rigCameras[0],
-              Ps = Ms._rigCameras[1];
-            this.setTransformMatrix(qs.getViewMatrix(), qs.getProjectionMatrix(ss), Ps.getViewMatrix(), Ps.getProjectionMatrix(ss))
-          } else this.setTransformMatrix(Ms.getViewMatrix(), Ms.getProjectionMatrix(ss))
+        const Cs = this.activeCamera;
+        if (Cs)
+          if (Cs._renderingMultiview) {
+            const ts = Cs._rigCameras[0],
+              ks = Cs._rigCameras[1];
+            this.setTransformMatrix(ts.getViewMatrix(), ts.getProjectionMatrix(ss), ks.getViewMatrix(), ks.getProjectionMatrix(ss))
+          } else this.setTransformMatrix(Cs.getViewMatrix(), Cs.getProjectionMatrix(ss))
       }
       _bindFrameBuffer(ss) {
-        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        this._useCurrentFrameBuffer || (ss && ss._multiviewTexture ? ss._multiviewTexture._bindFrameBuffer() : ss && ss.outputRenderTarget ? ss.outputRenderTarget._bindFrameBuffer() : this._engine._currentFrameBufferIsDefaultFrameBuffer() || this._engine.restoreDefaultFramebuffer()), Ms && this._clearFrameBuffer(ss)
+        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        this._useCurrentFrameBuffer || (ss && ss._multiviewTexture ? ss._multiviewTexture._bindFrameBuffer() : ss && ss.outputRenderTarget ? ss.outputRenderTarget._bindFrameBuffer() : this._engine._currentFrameBufferIsDefaultFrameBuffer() || this._engine.restoreDefaultFramebuffer()), Cs && this._clearFrameBuffer(ss)
       }
       _clearFrameBuffer(ss) {
         if (ss && ss._multiviewTexture);
         else if (ss && ss.outputRenderTarget && !ss._renderingMultiview) {
-          const Ms = ss.outputRenderTarget;
-          Ms.onClearObservable.hasObservers() ? Ms.onClearObservable.notifyObservers(this._engine) : Ms.skipInitialClear || ss.isRightCamera || (this.autoClear && this._engine.clear(Ms.clearColor || this._clearColor, !Ms._cleared, !0, !0), Ms._cleared = !0)
+          const Cs = ss.outputRenderTarget;
+          Cs.onClearObservable.hasObservers() ? Cs.onClearObservable.notifyObservers(this._engine) : Cs.skipInitialClear || ss.isRightCamera || (this.autoClear && this._engine.clear(Cs.clearColor || this._clearColor, !Cs._cleared, !0, !0), Cs._cleared = !0)
         } else this._defaultFrameBufferCleared ? this._engine.clear(null, !1, !0, !0) : (this._defaultFrameBufferCleared = !0, this._clear())
       }
-      _renderForCamera(ss, Ms) {
-        let qs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      _renderForCamera(ss, Cs) {
+        let ts = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
         if (ss && ss._skipRendering) return;
-        const as = this._engine;
+        const os = this._engine;
         if (this._activeCamera = ss, !this.activeCamera) throw new Error("Active camera not set");
-        if (as.setViewport(this.activeCamera.viewport), this.resetCachedMaterial(), this._renderId++, !this.prePass && qs) {
-          let Ms = !0;
-          ss._renderingMultiview && ss.outputRenderTarget && (Ms = ss.outputRenderTarget.skipInitialClear, this.autoClear && (this._defaultFrameBufferCleared = !1, ss.outputRenderTarget.skipInitialClear = !1)), this._bindFrameBuffer(this._activeCamera), ss._renderingMultiview && ss.outputRenderTarget && (ss.outputRenderTarget.skipInitialClear = Ms)
+        if (os.setViewport(this.activeCamera.viewport), this.resetCachedMaterial(), this._renderId++, !this.prePass && ts) {
+          let Cs = !0;
+          ss._renderingMultiview && ss.outputRenderTarget && (Cs = ss.outputRenderTarget.skipInitialClear, this.autoClear && (this._defaultFrameBufferCleared = !1, ss.outputRenderTarget.skipInitialClear = !1)), this._bindFrameBuffer(this._activeCamera), ss._renderingMultiview && ss.outputRenderTarget && (ss.outputRenderTarget.skipInitialClear = Cs)
         }
         this.updateTransformMatrix(), this.onBeforeCameraRenderObservable.notifyObservers(this.activeCamera), this._engine.currentRenderPassId = ss.outputRenderTarget?.renderPassId ?? ss.renderPassId ?? 0, this._evaluateActiveMeshes();
-        for (let Ps = 0; Ps < this._softwareSkinnedMeshes.length; Ps++) {
-          const ss = this._softwareSkinnedMeshes.data[Ps];
+        for (let ks = 0; ks < this._softwareSkinnedMeshes.length; ks++) {
+          const ss = this._softwareSkinnedMeshes.data[ks];
           ss.applySkeleton(ss.skeleton)
         }
-        this.onBeforeRenderTargetsRenderObservable.notifyObservers(this), this._renderTargets.concatWithNoDuplicate(this._materialsRenderTargets), ss.customRenderTargets && ss.customRenderTargets.length > 0 && this._renderTargets.concatWithNoDuplicate(ss.customRenderTargets), Ms && Ms.customRenderTargets && Ms.customRenderTargets.length > 0 && this._renderTargets.concatWithNoDuplicate(Ms.customRenderTargets), this.environmentTexture && this.environmentTexture.isRenderTarget && this._renderTargets.pushNoDuplicate(this.environmentTexture);
-        for (let Ps = 0, gs = this._gatherActiveCameraRenderTargetsStage; Ps < gs.length; Ps++) {
-          gs[Ps].action(this._renderTargets)
+        this.onBeforeRenderTargetsRenderObservable.notifyObservers(this), this._renderTargets.concatWithNoDuplicate(this._materialsRenderTargets), ss.customRenderTargets && ss.customRenderTargets.length > 0 && this._renderTargets.concatWithNoDuplicate(ss.customRenderTargets), Cs && Cs.customRenderTargets && Cs.customRenderTargets.length > 0 && this._renderTargets.concatWithNoDuplicate(Cs.customRenderTargets), this.environmentTexture && this.environmentTexture.isRenderTarget && this._renderTargets.pushNoDuplicate(this.environmentTexture);
+        for (let ks = 0, Os = this._gatherActiveCameraRenderTargetsStage; ks < Os.length; ks++) {
+          Os[ks].action(this._renderTargets)
         }
-        let Ys = !1;
+        let Es = !1;
         if (this.renderTargetsEnabled) {
           let ss;
           if (this._intermediateRendering = !0, this._renderTargets.length > 0) {
-            Ps.j.StartPerformanceCounter("Render targets", this._renderTargets.length > 0);
-            const Ms = this.getBoundingBoxRenderer?.();
-            for (let qs = 0; qs < this._renderTargets.length; qs++) {
-              const Ps = this._renderTargets.data[qs];
-              if (Ps._shouldRender()) {
+            ks.h.StartPerformanceCounter("Render targets", this._renderTargets.length > 0);
+            const Cs = this.getBoundingBoxRenderer?.();
+            for (let ts = 0; ts < this._renderTargets.length; ts++) {
+              const ks = this._renderTargets.data[ts];
+              if (ks._shouldRender()) {
                 this._renderId++;
-                const qs = Ps.activeCamera && Ps.activeCamera !== this.activeCamera;
-                Ms && !ss && (ss = Ms.renderList.length > 0 ? Ms.renderList.data.slice() : [], ss.length = Ms.renderList.length), Ps.render(qs, this.dumpNextRenderTargets), Ys = !0
+                const ts = ks.activeCamera && ks.activeCamera !== this.activeCamera;
+                Cs && !ss && (ss = Cs.renderList.length > 0 ? Cs.renderList.data.slice() : [], ss.length = Cs.renderList.length), ks.render(ts, this.dumpNextRenderTargets), Es = !0
               }
             }
-            Ms && ss && (Ms.renderList.data = ss, Ms.renderList.length = ss.length), Ps.j.EndPerformanceCounter("Render targets", this._renderTargets.length > 0), this._renderId++
+            Cs && ss && (Cs.renderList.data = ss, Cs.renderList.length = ss.length), ks.h.EndPerformanceCounter("Render targets", this._renderTargets.length > 0), this._renderId++
           }
           if (this._cameraDrawRenderTargetStage.length > 0) {
-            const Ms = this.getBoundingBoxRenderer?.();
-            Ms && !ss && (ss = Ms.renderList.length > 0 ? Ms.renderList.data.slice() : [], ss.length = Ms.renderList.length);
-            for (let ss = 0, qs = this._cameraDrawRenderTargetStage; ss < qs.length; ss++) {
-              Ys = qs[ss].action(this.activeCamera) || Ys
+            const Cs = this.getBoundingBoxRenderer?.();
+            Cs && !ss && (ss = Cs.renderList.length > 0 ? Cs.renderList.data.slice() : [], ss.length = Cs.renderList.length);
+            for (let ss = 0, ts = this._cameraDrawRenderTargetStage; ss < ts.length; ss++) {
+              Es = ts[ss].action(this.activeCamera) || Es
             }
-            Ms && ss && (Ms.renderList.data = ss, Ms.renderList.length = ss.length)
+            Cs && ss && (Cs.renderList.data = ss, Cs.renderList.length = ss.length)
           }
           this._intermediateRendering = !1
         }
-        Ys && !this.prePass && (this._bindFrameBuffer(this._activeCamera, !1), this.updateTransformMatrix()), this.onAfterRenderTargetsRenderObservable.notifyObservers(this), !this.postProcessManager || ss._multiviewTexture || this.prePass || this.postProcessManager._prepareFrame();
-        for (let Ps = 0, gs = this._beforeCameraDrawStage; Ps < gs.length; Ps++) {
-          gs[Ps].action(this.activeCamera)
+        Es && !this.prePass && (this._bindFrameBuffer(this._activeCamera, !1), this.updateTransformMatrix()), this.onAfterRenderTargetsRenderObservable.notifyObservers(this), !this.postProcessManager || ss._multiviewTexture || this.prePass || this.postProcessManager._prepareFrame();
+        for (let ks = 0, Os = this._beforeCameraDrawStage; ks < Os.length; ks++) {
+          Os[ks].action(this.activeCamera)
         }
         this.onBeforeDrawPhaseObservable.notifyObservers(this);
-        const bs = as.snapshotRendering && 1 === as.snapshotRenderingMode;
-        bs && this.finalizeSceneUbo(), this._renderingManager.render(null, null, !0, !bs), this.onAfterDrawPhaseObservable.notifyObservers(this);
-        for (let Ps = 0, gs = this._afterCameraDrawStage; Ps < gs.length; Ps++) {
-          gs[Ps].action(this.activeCamera)
+        const Ps = os.snapshotRendering && 1 === os.snapshotRenderingMode;
+        Ps && this.finalizeSceneUbo(), this._renderingManager.render(null, null, !0, !Ps), this.onAfterDrawPhaseObservable.notifyObservers(this);
+        for (let ks = 0, Os = this._afterCameraDrawStage; ks < Os.length; ks++) {
+          Os[ks].action(this.activeCamera)
         }
         if (this.postProcessManager && !ss._multiviewTexture) {
-          const Ms = ss.outputRenderTarget ? ss.outputRenderTarget.renderTarget : void 0;
-          this.postProcessManager._finalizeFrame(ss.isIntermediate, Ms)
+          const Cs = ss.outputRenderTarget ? ss.outputRenderTarget.renderTarget : void 0;
+          this.postProcessManager._finalizeFrame(ss.isIntermediate, Cs)
         }
-        for (let Ps = 0, gs = this._afterCameraPostProcessStage; Ps < gs.length; Ps++) {
-          gs[Ps].action(this.activeCamera)
+        for (let ks = 0, Os = this._afterCameraPostProcessStage; ks < Os.length; ks++) {
+          Os[ks].action(this.activeCamera)
         }
         this._renderTargets.reset(), this.onAfterCameraRenderObservable.notifyObservers(this.activeCamera)
       }
       _processSubCameras(ss) {
-        let Ms = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (0 === ss.cameraRigMode || ss._renderingMultiview) return ss._renderingMultiview && !this._multiviewSceneUbo && this._createMultiviewUbo(), this._renderForCamera(ss, void 0, Ms), void this.onAfterRenderCameraObservable.notifyObservers(ss);
+        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (0 === ss.cameraRigMode || ss._renderingMultiview) return ss._renderingMultiview && !this._multiviewSceneUbo && this._createMultiviewUbo(), this._renderForCamera(ss, void 0, Cs), void this.onAfterRenderCameraObservable.notifyObservers(ss);
         if (ss._useMultiviewToSingleView) this._renderMultiviewToSingleView(ss);
         else {
           this.onBeforeCameraRenderObservable.notifyObservers(ss);
-          for (let Ms = 0; Ms < ss._rigCameras.length; Ms++) this._renderForCamera(ss._rigCameras[Ms], ss)
+          for (let Cs = 0; Cs < ss._rigCameras.length; Cs++) this._renderForCamera(ss._rigCameras[Cs], ss)
         }
         this._activeCamera = ss, this.updateTransformMatrix(), this.onAfterRenderCameraObservable.notifyObservers(ss)
       }
       _checkIntersections() {
         for (let ss = 0; ss < this._meshesForIntersections.length; ss++) {
-          const Ms = this._meshesForIntersections.data[ss];
-          if (Ms.actionManager)
-            for (let ss = 0; Ms.actionManager && ss < Ms.actionManager.actions.length; ss++) {
-              const qs = Ms.actionManager.actions[ss];
-              if (12 === qs.trigger || 13 === qs.trigger) {
-                const ss = qs.getTriggerParameter(),
-                  Ps = ss.mesh ? ss.mesh : ss,
-                  as = Ps.Uzs(Ms, ss.usePreciseIntersection),
-                  Ys = Ms._intersectionsInProgress.indexOf(Ps);
-                as && -1 === Ys ? 12 === qs.trigger ? (qs._executeCurrent(Bs.CreateNew(Ms, void 0, Ps)), Ms._intersectionsInProgress.push(Ps)) : 13 === qs.trigger && Ms._intersectionsInProgress.push(Ps) : !as && Ys > -1 && (13 === qs.trigger && qs._executeCurrent(Bs.CreateNew(Ms, void 0, Ps)), Ms.actionManager.hasSpecificTrigger(13, (ss => {
-                  const Ms = ss.mesh ? ss.mesh : ss;
-                  return Ps === Ms
-                })) && 13 !== qs.trigger || Ms._intersectionsInProgress.splice(Ys, 1))
+          const Cs = this._meshesForIntersections.data[ss];
+          if (Cs.actionManager)
+            for (let ss = 0; Cs.actionManager && ss < Cs.actionManager.actions.length; ss++) {
+              const ts = Cs.actionManager.actions[ss];
+              if (12 === ts.trigger || 13 === ts.trigger) {
+                const ss = ts.getTriggerParameter(),
+                  ks = ss.mesh ? ss.mesh : ss,
+                  os = ks.Jps(Cs, ss.usePreciseIntersection),
+                  Es = Cs._intersectionsInProgress.indexOf(ks);
+                os && -1 === Es ? 12 === ts.trigger ? (ts._executeCurrent(fs.CreateNew(Cs, void 0, ks)), Cs._intersectionsInProgress.push(ks)) : 13 === ts.trigger && Cs._intersectionsInProgress.push(ks) : !os && Es > -1 && (13 === ts.trigger && ts._executeCurrent(fs.CreateNew(Cs, void 0, ks)), Cs.actionManager.hasSpecificTrigger(13, (ss => {
+                  const Cs = ss.mesh ? ss.mesh : ss;
+                  return ks === Cs
+                })) && 13 !== ts.trigger || Cs._intersectionsInProgress.splice(Es, 1))
               }
             }
         }
@@ -9117,17 +9117,17 @@ export const modules = {
       _animate(ss) {}
       animate() {
         if (this._engine.isDeterministicLockStep()) {
-          let ss = Math.max(gq.MinDeltaTime, Math.min(this._engine.getDeltaTime(), gq.MaxDeltaTime)) + this._timeAccumulator;
-          const Ms = this._engine.getTimeStep(),
-            qs = 1e3 / Ms / 1e3;
-          let Ps = 0;
-          const as = this._engine.getLockstepMaxSteps();
-          let Ys = Math.floor(ss / Ms);
-          for (Ys = Math.min(Ys, as); ss > 0 && Ps < Ys;) this.onBeforeStepObservable.notifyObservers(this), this._animationRatio = Ms * qs, this._animate(Ms), this.onAfterAnimationsObservable.notifyObservers(this), this.Q_ && this._advancePhysicsEngineStep(Ms), this.onAfterStepObservable.notifyObservers(this), this._currentStepId++, Ps++, ss -= Ms;
+          let ss = Math.max(Ot.MinDeltaTime, Math.min(this._engine.getDeltaTime(), Ot.MaxDeltaTime)) + this._timeAccumulator;
+          const Cs = this._engine.getTimeStep(),
+            ts = 1e3 / Cs / 1e3;
+          let ks = 0;
+          const os = this._engine.getLockstepMaxSteps();
+          let Es = Math.floor(ss / Cs);
+          for (Es = Math.min(Es, os); ss > 0 && ks < Es;) this.onBeforeStepObservable.notifyObservers(this), this._animationRatio = Cs * ts, this._animate(Cs), this.onAfterAnimationsObservable.notifyObservers(this), this.Y5 && this._advancePhysicsEngineStep(Cs), this.onAfterStepObservable.notifyObservers(this), this._currentStepId++, ks++, ss -= Cs;
           this._timeAccumulator = ss < 0 ? 0 : ss
         } else {
-          const ss = this.useConstantAnimationDeltaTime ? 16 : Math.max(gq.MinDeltaTime, Math.min(this._engine.getDeltaTime(), gq.MaxDeltaTime));
-          this._animationRatio = .06 * ss, this._animate(), this.onAfterAnimationsObservable.notifyObservers(this), this.Q_ && this._advancePhysicsEngineStep(ss)
+          const ss = this.useConstantAnimationDeltaTime ? 16 : Math.max(Ot.MinDeltaTime, Math.min(this._engine.getDeltaTime(), Ot.MaxDeltaTime));
+          this._animationRatio = .06 * ss, this._animate(), this.onAfterAnimationsObservable.notifyObservers(this), this.Y5 && this._advancePhysicsEngineStep(ss)
         }
       }
       _clear() {
@@ -9135,147 +9135,147 @@ export const modules = {
       }
       _checkCameraRenderTarget(ss) {
         if (ss?.outputRenderTarget && !ss?.isRigCamera && (ss.outputRenderTarget._cleared = !1), ss?.rigCameras?.length)
-          for (let Ms = 0; Ms < ss.rigCameras.length; ++Ms) {
-            const qs = ss.rigCameras[Ms].outputRenderTarget;
-            qs && (qs._cleared = !1)
+          for (let Cs = 0; Cs < ss.rigCameras.length; ++Cs) {
+            const ts = ss.rigCameras[Cs].outputRenderTarget;
+            ts && (ts._cleared = !1)
           }
       }
       resetDrawCache(ss) {
         if (this.meshes)
-          for (const Ms of this.meshes) Ms.resetDrawCache(ss)
+          for (const Cs of this.meshes) Cs.resetDrawCache(ss)
       }
       _renderWithFrameGraph() {
         let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          Ms = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          Cs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
         if (this.activeCamera = null, this.activeCameras = null, ss)
-          for (const qs of this.cameras)
-            if (qs.update(), 0 !== qs.cameraRigMode)
-              for (let ss = 0; ss < qs._rigCameras.length; ss++) qs._rigCameras[ss].update();
+          for (const ts of this.cameras)
+            if (ts.update(), 0 !== ts.cameraRigMode)
+              for (let ss = 0; ss < ts._rigCameras.length; ss++) ts._rigCameras[ss].update();
         this.onBeforeRenderObservable.notifyObservers(this), this._renderingMeshEvaluationDepth++;
         try {
-          this._renderWithFrameGraphAfterBeforeRender(Ms)
+          this._renderWithFrameGraphAfterBeforeRender(Cs)
         } finally {
           this._renderingMeshEvaluationDepth--
         }
       }
       _renderWithFrameGraphAfterBeforeRender(ss) {
         this.onBeforeRenderTargetsRenderObservable.notifyObservers(this), this._renderTargets.reset();
-        const Ms = this._frameGraph?.findMainCamera() ?? null;
+        const Cs = this._frameGraph?.findMainCamera() ?? null;
         if (this.renderTargetsEnabled) {
-          this.environmentTexture && this.environmentTexture.isRenderTarget && this._renderTargets.pushNoDuplicate(this.environmentTexture), this._renderTargets.concatWithNoDuplicate(this.customRenderTargets), Ps.j.StartPerformanceCounter("Custom render targets", this._renderTargets.length > 0);
+          this.environmentTexture && this.environmentTexture.isRenderTarget && this._renderTargets.pushNoDuplicate(this.environmentTexture), this._renderTargets.concatWithNoDuplicate(this.customRenderTargets), ks.h.StartPerformanceCounter("Custom render targets", this._renderTargets.length > 0);
           for (let ss = 0; ss < this._renderTargets.length; ss++) {
-            const qs = this._renderTargets.data[ss],
-              Ps = qs.activeCamera || Ms;
-            this._renderRenderTarget(qs, Ps, !0, this.dumpNextRenderTargets)
+            const ts = this._renderTargets.data[ss],
+              ks = ts.activeCamera || Cs;
+            this._renderRenderTarget(ts, ks, !0, this.dumpNextRenderTargets)
           }
-          Ps.j.EndPerformanceCounter("Custom render targets", this._renderTargets.length > 0), this._renderId++
+          ks.h.EndPerformanceCounter("Custom render targets", this._renderTargets.length > 0), this._renderId++
         }
         this.onAfterRenderTargetsRenderObservable.notifyObservers(this);
-        for (let qs = 0, Ps = this._beforeClearStage; qs < Ps.length; qs++) {
-          Ps[qs].action()
+        for (let ts = 0, ks = this._beforeClearStage; ts < ks.length; ts++) {
+          ks[ts].action()
         }
         if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) this._activeParticleSystems.reset(), this._activeSkeletons.reset(), this._softwareSkinnedMeshes.reset();
         else {
-          const Ms = this.getActiveMeshCandidates(),
-            qs = Ms.length;
+          const Cs = this.getActiveMeshCandidates(),
+            ts = Cs.length;
           if (this._activeMeshesFrozen) {
             if (!this._skipEvaluateActiveMeshesCompletely)
-              for (let ss = 0; ss < qs; ss++) {
-                const qs = Ms.data[ss];
-                qs._internalAbstractMeshDataInfo._wasActiveLastFrame && qs.computeWorldMatrix()
+              for (let ss = 0; ss < ts; ss++) {
+                const ts = Cs.data[ss];
+                ts._internalAbstractMeshDataInfo._wasActiveLastFrame && ts.computeWorldMatrix()
               }
             if (this.particlesEnabled) {
               const ss = this._activeParticleSystems.length;
-              for (let Ms = 0; Ms < ss; Ms++) this._activeParticleSystems.data[Ms].animate()
+              for (let Cs = 0; Cs < ss; Cs++) this._activeParticleSystems.data[Cs].animate()
             }
           } else {
             this._activeParticleSystems.reset(), this._activeSkeletons.reset(), this._softwareSkinnedMeshes.reset();
-            for (let Ps = 0; Ps < qs; Ps++) {
-              const qs = Ms.data[Ps];
-              qs._internalAbstractMeshDataInfo._wasActiveLastFrame = !1, qs.isBlocked || (this._totalVertices.addCount(qs.getTotalVertices(), !1), qs.isReady() && qs.isEnabled() && !qs.oX.hasAZeroComponent && (qs.computeWorldMatrix(ss), qs.actionManager && qs.actionManager.hasSpecificTriggers2(12, 13) && this._meshesForIntersections.pushNoDuplicate(qs)))
+            for (let ks = 0; ks < ts; ks++) {
+              const ts = Cs.data[ks];
+              ts._internalAbstractMeshDataInfo._wasActiveLastFrame = !1, ts.isBlocked || (this._totalVertices.addCount(ts.getTotalVertices(), !1), ts.isReady() && ts.isEnabled() && !ts.jx.hasAZeroComponent && (ts.computeWorldMatrix(ss), ts.actionManager && ts.actionManager.hasSpecificTriggers2(12, 13) && this._meshesForIntersections.pushNoDuplicate(ts)))
             }
             if (this.particlesEnabled)
-              for (let ss = 0; ss < this.DH.length; ss++) {
-                const Ms = this.DH[ss];
-                if (!Ms.isStarted() || !Ms.emitter) continue;
-                const qs = Ms.emitter;
-                qs.position && !qs.isEnabled() || (this._activeParticleSystems.push(Ms), Ms.animate())
+              for (let ss = 0; ss < this.zK.length; ss++) {
+                const Cs = this.zK[ss];
+                if (!Cs.isStarted() || !Cs.emitter) continue;
+                const ts = Cs.emitter;
+                ts.position && !ts.isEnabled() || (this._activeParticleSystems.push(Cs), Cs.animate())
               }
           }
         }
         this.frameGraph?.execute()
       }
-      _renderRenderTarget(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Ps = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      _renderRenderTarget(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          ks = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
         if (this._intermediateRendering = !0, ss._shouldRender()) {
-          if (this._renderId++, this.activeCamera = Ms, !this.activeCamera) throw new Error("Active camera not set");
-          this._engine.setViewport(this.activeCamera.viewport), this.updateTransformMatrix(), ss.render(qs, Ps)
+          if (this._renderId++, this.activeCamera = Cs, !this.activeCamera) throw new Error("Active camera not set");
+          this._engine.setViewport(this.activeCamera.viewport), this.updateTransformMatrix(), ss.render(ts, ks)
         }
         this._intermediateRendering = !1
       }
       render() {
         let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.WK) return;
-        const qs = this._renderingMeshEvaluationDepth;
+          Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.gR) return;
+        const ts = this._renderingMeshEvaluationDepth;
         try {
-          this._renderFrame(ss, Ms)
+          this._renderFrame(ss, Cs)
         } finally {
-          this._renderingMeshEvaluationDepth = qs
+          this._renderingMeshEvaluationDepth = ts
         }
       }
-      _renderFrame(ss, Ms) {
-        if (this.onReadyObservable.hasObservers() && null === this._executeWhenReadyTimeoutId && this._checkIsReady(), is.b.kN = this._getFloatingOriginScene, this._frameId++, this._defaultFrameBufferCleared = !1, this._checkCameraRenderTarget(this.activeCamera), this.activeCameras?.length)
-          for (const qs of this.activeCameras) this._checkCameraRenderTarget(qs);
-        this._registerTransientComponents(), this._activeParticles.fetchNewFrame(), this._totalVertices.fetchNewFrame(), this._activeIndices.fetchNewFrame(), this._activeBones.fetchNewFrame(), this._meshesForIntersections.reset(), this.resetCachedMaterial(), this.onBeforeAnimationsObservable.notifyObservers(this), this.actionManager && this.actionManager.processTrigger(11), Ms || this.animate();
-        for (let qs = 0, Ps = this._beforeCameraUpdateStage; qs < Ps.length; qs++) {
-          Ps[qs].action()
+      _renderFrame(ss, Cs) {
+        if (this.onReadyObservable.hasObservers() && null === this._executeWhenReadyTimeoutId && this._checkIsReady(), Ts.c.JY = this._getFloatingOriginScene, this._frameId++, this._defaultFrameBufferCleared = !1, this._checkCameraRenderTarget(this.activeCamera), this.activeCameras?.length)
+          for (const ts of this.activeCameras) this._checkCameraRenderTarget(ts);
+        this._registerTransientComponents(), this._activeParticles.fetchNewFrame(), this._totalVertices.fetchNewFrame(), this._activeIndices.fetchNewFrame(), this._activeBones.fetchNewFrame(), this._meshesForIntersections.reset(), this.resetCachedMaterial(), this.onBeforeAnimationsObservable.notifyObservers(this), this.actionManager && this.actionManager.processTrigger(11), Cs || this.animate();
+        for (let ts = 0, ks = this._beforeCameraUpdateStage; ts < ks.length; ts++) {
+          ks[ts].action()
         }
         if (ss)
           if (this.activeCameras && this.activeCameras.length > 0)
-            for (let qs = 0; qs < this.activeCameras.length; qs++) {
-              const ss = this.activeCameras[qs];
+            for (let ts = 0; ts < this.activeCameras.length; ts++) {
+              const ss = this.activeCameras[ts];
               if (ss.update(), 0 !== ss.cameraRigMode)
-                for (let Ms = 0; Ms < ss._rigCameras.length; Ms++) ss._rigCameras[Ms].update()
+                for (let Cs = 0; Cs < ss._rigCameras.length; Cs++) ss._rigCameras[Cs].update()
             } else if (this.activeCamera && (this.activeCamera.update(), 0 !== this.activeCamera.cameraRigMode))
-              for (let qs = 0; qs < this.activeCamera._rigCameras.length; qs++) this.activeCamera._rigCameras[qs].update();
-        if (this.customRenderFunction) this._renderId++, this._engine.currentRenderPassId = 0, this._renderingMeshEvaluationDepth++, this.customRenderFunction(ss, Ms);
+              for (let ts = 0; ts < this.activeCamera._rigCameras.length; ts++) this.activeCamera._rigCameras[ts].update();
+        if (this.customRenderFunction) this._renderId++, this._engine.currentRenderPassId = 0, this._renderingMeshEvaluationDepth++, this.customRenderFunction(ss, Cs);
         else {
           this.onBeforeRenderObservable.notifyObservers(this), this._renderingMeshEvaluationDepth++, this.onBeforeRenderTargetsRenderObservable.notifyObservers(this);
           const ss = this.activeCameras?.length ? this.activeCameras[0] : this.activeCamera;
           if (this.renderTargetsEnabled) {
-            Ps.j.StartPerformanceCounter("Custom render targets", this.customRenderTargets.length > 0);
-            for (let Ms = 0; Ms < this.customRenderTargets.length; Ms++) {
-              const qs = this.customRenderTargets[Ms],
-                Ps = qs.activeCamera || this.activeCamera;
-              this._renderRenderTarget(qs, Ps, ss !== Ps, this.dumpNextRenderTargets)
+            ks.h.StartPerformanceCounter("Custom render targets", this.customRenderTargets.length > 0);
+            for (let Cs = 0; Cs < this.customRenderTargets.length; Cs++) {
+              const ts = this.customRenderTargets[Cs],
+                ks = ts.activeCamera || this.activeCamera;
+              this._renderRenderTarget(ts, ks, ss !== ks, this.dumpNextRenderTargets)
             }
-            Ps.j.EndPerformanceCounter("Custom render targets", this.customRenderTargets.length > 0), this._renderId++
+            ks.h.EndPerformanceCounter("Custom render targets", this.customRenderTargets.length > 0), this._renderId++
           }
           this._engine.currentRenderPassId = ss?.renderPassId ?? 0, this.activeCamera = ss, this._activeCamera && 22 !== this._activeCamera.cameraRigMode && !this.prePass && this._bindFrameBuffer(this._activeCamera, !1), this.onAfterRenderTargetsRenderObservable.notifyObservers(this);
-          for (let Ms = 0, qs = this._beforeClearStage; Ms < qs.length; Ms++) {
-            qs[Ms].action()
+          for (let Cs = 0, ts = this._beforeClearStage; Cs < ts.length; Cs++) {
+            ts[Cs].action()
           }
           this._clearFrameBuffer(this.activeCamera);
-          for (let Ms = 0, qs = this._gatherRenderTargetsStage; Ms < qs.length; Ms++) {
-            qs[Ms].action(this._renderTargets)
+          for (let Cs = 0, ts = this._gatherRenderTargetsStage; Cs < ts.length; Cs++) {
+            ts[Cs].action(this._renderTargets)
           }
           if (this.activeCameras && this.activeCameras.length > 0)
-            for (let Ms = 0; Ms < this.activeCameras.length; Ms++) this._processSubCameras(this.activeCameras[Ms], Ms > 0);
+            for (let Cs = 0; Cs < this.activeCameras.length; Cs++) this._processSubCameras(this.activeCameras[Cs], Cs > 0);
           else {
             if (!this.activeCamera) throw new Error("No camera defined");
             this._processSubCameras(this.activeCamera, !!this.activeCamera.outputRenderTarget)
           }
         }
         this._inputManager._updateMeshUnderPointer(), this._checkIntersections();
-        for (let qs = 0, Ps = this._afterRenderStage; qs < Ps.length; qs++) {
-          Ps[qs].action()
+        for (let ts = 0, ks = this._afterRenderStage; ts < ks.length; ts++) {
+          ks[ts].action()
         }
         if (this.afterRender && this.afterRender(), this.onAfterRenderObservable.notifyObservers(this), this._toBeDisposed.length) {
           for (let ss = 0; ss < this._toBeDisposed.length; ss++) {
-            const Ms = this._toBeDisposed[ss];
-            Ms && Ms.dispose()
+            const Cs = this._toBeDisposed[ss];
+            Cs && Cs.dispose()
           }
           this._toBeDisposed.length = 0
         }
@@ -9288,55 +9288,55 @@ export const modules = {
         for (let ss = 0; ss < this.materials.length; ss++) this.materials[ss].unfreeze()
       }
       dispose() {
-        if (this.WK) return;
-        if (this._isDisposing = !0, this.beforeRender = null, this.afterRender = null, this.metadata = null, this.skeletons.length = 0, this.morphTargetManagers.length = 0, this._transientComponents.length = 0, this._isReadyForMeshStage.clear(), this._beforeEvaluateActiveMeshStage.clear(), this._evaluateSubMeshStage.clear(), this._preActiveMeshStage.clear(), this._cameraDrawRenderTargetStage.clear(), this._beforeCameraDrawStage.clear(), this._beforeRenderTargetDrawStage.clear(), this._beforeRenderingGroupDrawStage.clear(), this._beforeRenderingMeshStage.clear(), this._afterRenderingMeshStage.clear(), this._afterRenderingGroupDrawStage.clear(), this._afterCameraDrawStage.clear(), this._afterRenderTargetDrawStage.clear(), this._afterRenderStage.clear(), this._beforeCameraUpdateStage.clear(), this._beforeClearStage.clear(), this._gatherRenderTargetsStage.clear(), this._gatherActiveCameraRenderTargetsStage.clear(), this._pointerMoveStage.clear(), this._pointerDownStage.clear(), this._pointerUpStage.clear(), this._isReadyChecks.length = 0, this.importedMeshesFiles = [], this._activeAnimatables && (0, Us.e)(this.stopAllAnimations)) {
+        if (this.gR) return;
+        if (this._isDisposing = !0, this.beforeRender = null, this.afterRender = null, this.metadata = null, this.skeletons.length = 0, this.morphTargetManagers.length = 0, this._transientComponents.length = 0, this._isReadyForMeshStage.clear(), this._beforeEvaluateActiveMeshStage.clear(), this._evaluateSubMeshStage.clear(), this._preActiveMeshStage.clear(), this._cameraDrawRenderTargetStage.clear(), this._beforeCameraDrawStage.clear(), this._beforeRenderTargetDrawStage.clear(), this._beforeRenderingGroupDrawStage.clear(), this._beforeRenderingMeshStage.clear(), this._afterRenderingMeshStage.clear(), this._afterRenderingGroupDrawStage.clear(), this._afterCameraDrawStage.clear(), this._afterRenderTargetDrawStage.clear(), this._afterRenderStage.clear(), this._beforeCameraUpdateStage.clear(), this._beforeClearStage.clear(), this._gatherRenderTargetsStage.clear(), this._gatherActiveCameraRenderTargetsStage.clear(), this._pointerMoveStage.clear(), this._pointerDownStage.clear(), this._pointerUpStage.clear(), this._isReadyChecks.length = 0, this.importedMeshesFiles = [], this._activeAnimatables && (0, Ss.c)(this.stopAllAnimations)) {
           for (const ss of this._activeAnimatables) ss.onAnimationEndObservable.clear(), ss.onAnimationEnd = null;
           this.stopAllAnimations()
         }
         this.resetCachedMaterial(), this.activeCamera && (this.activeCamera._activeMeshes.dispose(), this.activeCamera = null), this.activeCameras = null, this._activeMeshes.dispose(), this._renderingManager.dispose(), this._processedMaterials.dispose(), this._activeParticleSystems.dispose(), this._activeSkeletons.dispose(), this._softwareSkinnedMeshes.dispose(), this._renderTargets.dispose(), this._materialsRenderTargets.dispose(), this._registeredForLateAnimationBindings.dispose(), this._animationWrites.length = 0, this._animationWriteCount = 0, this._animationStepWriteCount = 0, this._meshesForIntersections.dispose(), this._toBeDisposed.length = 0;
         const ss = this._activeRequests.slice();
-        for (const Ys of ss) Ys.abort();
+        for (const Es of ss) Es.abort();
         this._activeRequests.length = 0;
         try {
-          this.lN.notifyObservers(this)
-        } catch (as) {
-          qq.e.Error("An error occurred while calling onDisposeObservable!", as)
+          this.mY.notifyObservers(this)
+        } catch (os) {
+          tt.e.Error("An error occurred while calling onDisposeObservable!", os)
         }
         this.detachControl();
-        const Ms = this._engine.getInputElement?.();
-        if (Ms)
-          for (let Ys = 0; Ys < this.cameras.length; Ys++) this.cameras[Ys].detachControl();
+        const Cs = this._engine.getInputElement?.();
+        if (Cs)
+          for (let Es = 0; Es < this.cameras.length; Es++) this.cameras[Es].detachControl();
         this._disposeList(this.animationGroups), this._disposeList(this.lights), this._defaultMaterial && this._defaultMaterial.dispose(), this._disposeList(this.multiMaterials), this._disposeList(this.materials), this._disposeList(this.meshes, (ss => ss.dispose(!0))), this._disposeList(this.transformNodes, (ss => ss.dispose(!0)));
-        const qs = this.cameras;
-        this._disposeList(qs), this._disposeList(this.DH), this._disposeList(this.postProcesses), this._disposeList(this.textures), this._disposeList(this.morphTargetManagers), this._disposeList(this.frameGraphs), this._sceneUbo.dispose(), this._multiviewSceneUbo && this._multiviewSceneUbo.dispose(), this.postProcessManager.dispose(), this._disposeList(this._components);
-        let Ps = this._engine.scenes.indexOf(this);
-        if (Ps > -1 && this._engine.scenes.splice(Ps, 1), this._floatingOriginScene = void 0, 0 === this._engine.scenes.length && (0, is.d)(), Zs.d._LastCreatedScene === this) {
-          Zs.d._LastCreatedScene = null;
-          let ss = Zs.d.Instances.length - 1;
+        const ts = this.cameras;
+        this._disposeList(ts), this._disposeList(this.zK), this._disposeList(this.postProcesses), this._disposeList(this.textures), this._disposeList(this.morphTargetManagers), this._disposeList(this.frameGraphs), this._sceneUbo.dispose(), this._multiviewSceneUbo && this._multiviewSceneUbo.dispose(), this.postProcessManager.dispose(), this._disposeList(this._components);
+        let ks = this._engine.scenes.indexOf(this);
+        if (ks > -1 && this._engine.scenes.splice(ks, 1), this._floatingOriginScene = void 0, 0 === this._engine.scenes.length && (0, Ts.g)(), As.e._LastCreatedScene === this) {
+          As.e._LastCreatedScene = null;
+          let ss = As.e.Instances.length - 1;
           for (; ss >= 0;) {
-            const Ms = Zs.d.Instances[ss];
-            if (Ms.scenes.length > 0) {
-              Zs.d._LastCreatedScene = Ms.scenes[this._engine.scenes.length - 1];
+            const Cs = As.e.Instances[ss];
+            if (Cs.scenes.length > 0) {
+              As.e._LastCreatedScene = Cs.scenes[this._engine.scenes.length - 1];
               break
             }
             ss--
           }
         }
-        Ps = this._engine._virtualScenes.indexOf(this), Ps > -1 && this._engine._virtualScenes.splice(Ps, 1), this._engine.wipeCaches(!0), this.lN.clear(), this.onBeforeRenderObservable.clear(), this.onAfterRenderObservable.clear(), this.onBeforeRenderTargetsRenderObservable.clear(), this.onAfterRenderTargetsRenderObservable.clear(), this.onAfterStepObservable.clear(), this.onBeforeStepObservable.clear(), this.onBeforeActiveMeshesEvaluationObservable.clear(), this.onAfterActiveMeshesEvaluationObservable.clear(), this.onBeforeParticlesRenderingObservable.clear(), this.onAfterParticlesRenderingObservable.clear(), this.onBeforeDrawPhaseObservable.clear(), this.onAfterDrawPhaseObservable.clear(), this.onBeforeAnimationsObservable.clear(), this.onAfterAnimationsObservable.clear(), this.onDataLoadedObservable.clear(), this.onBeforeRenderingGroupObservable.clear(), this.onAfterRenderingGroupObservable.clear(), this.onMeshImportedObservable.clear(), this.onBeforeCameraRenderObservable.clear(), this.onAfterCameraRenderObservable.clear(), this.onAfterRenderCameraObservable.clear(), this.onReadyObservable.clear(), this.onNewCameraAddedObservable.clear(), this.onCameraRemovedObservable.clear(), this.onNewLightAddedObservable.clear(), this.onLightRemovedObservable.clear(), this.onNewGeometryAddedObservable.clear(), this.onGeometryRemovedObservable.clear(), this.onNewTransformNodeAddedObservable.clear(), this.onTransformNodeRemovedObservable.clear(), this.onNewMeshAddedObservable.clear(), this.onMeshRemovedObservable.clear(), this.onNewSkeletonAddedObservable.clear(), this.onSkeletonRemovedObservable.clear(), this.onNewMaterialAddedObservable.clear(), this.onNewMultiMaterialAddedObservable.clear(), this.onMaterialRemovedObservable.clear(), this.onMultiMaterialRemovedObservable.clear(), this.onNewTextureAddedObservable.clear(), this.onTextureRemovedObservable.clear(), this.onNewFrameGraphAddedObservable.clear(), this.onFrameGraphRemovedObservable.clear(), this.onNewObjectRendererAddedObservable.clear(), this.onObjectRendererRemovedObservable.clear(), this.onPrePointerObservable.clear(), this.onPointerObservable.clear(), this.onPreKeyboardObservable.clear(), this.onKeyboardObservable.clear(), this.onActiveCameraChanged.clear(), this.onScenePerformancePriorityChangedObservable.clear(), this.onClearColorChangedObservable.clear(), this.onEnvironmentTextureChangedObservable.clear(), this.onMeshUnderPointerUpdatedObservable.clear(), this._isDisposed = !0
+        ks = this._engine._virtualScenes.indexOf(this), ks > -1 && this._engine._virtualScenes.splice(ks, 1), this._engine.wipeCaches(!0), this.mY.clear(), this.onBeforeRenderObservable.clear(), this.onAfterRenderObservable.clear(), this.onBeforeRenderTargetsRenderObservable.clear(), this.onAfterRenderTargetsRenderObservable.clear(), this.onAfterStepObservable.clear(), this.onBeforeStepObservable.clear(), this.onBeforeActiveMeshesEvaluationObservable.clear(), this.onAfterActiveMeshesEvaluationObservable.clear(), this.onBeforeParticlesRenderingObservable.clear(), this.onAfterParticlesRenderingObservable.clear(), this.onBeforeDrawPhaseObservable.clear(), this.onAfterDrawPhaseObservable.clear(), this.onBeforeAnimationsObservable.clear(), this.onAfterAnimationsObservable.clear(), this.onDataLoadedObservable.clear(), this.onBeforeRenderingGroupObservable.clear(), this.onAfterRenderingGroupObservable.clear(), this.onMeshImportedObservable.clear(), this.onBeforeCameraRenderObservable.clear(), this.onAfterCameraRenderObservable.clear(), this.onAfterRenderCameraObservable.clear(), this.onReadyObservable.clear(), this.onNewCameraAddedObservable.clear(), this.onCameraRemovedObservable.clear(), this.onNewLightAddedObservable.clear(), this.onLightRemovedObservable.clear(), this.onNewGeometryAddedObservable.clear(), this.onGeometryRemovedObservable.clear(), this.onNewTransformNodeAddedObservable.clear(), this.onTransformNodeRemovedObservable.clear(), this.onNewMeshAddedObservable.clear(), this.onMeshRemovedObservable.clear(), this.onNewSkeletonAddedObservable.clear(), this.onSkeletonRemovedObservable.clear(), this.onNewMaterialAddedObservable.clear(), this.onNewMultiMaterialAddedObservable.clear(), this.onMaterialRemovedObservable.clear(), this.onMultiMaterialRemovedObservable.clear(), this.onNewTextureAddedObservable.clear(), this.onTextureRemovedObservable.clear(), this.onNewFrameGraphAddedObservable.clear(), this.onFrameGraphRemovedObservable.clear(), this.onNewObjectRendererAddedObservable.clear(), this.onObjectRendererRemovedObservable.clear(), this.onPrePointerObservable.clear(), this.onPointerObservable.clear(), this.onPreKeyboardObservable.clear(), this.onKeyboardObservable.clear(), this.onActiveCameraChanged.clear(), this.onScenePerformancePriorityChangedObservable.clear(), this.onClearColorChangedObservable.clear(), this.onEnvironmentTextureChangedObservable.clear(), this.onMeshUnderPointerUpdatedObservable.clear(), this._isDisposed = !0
       }
-      _disposeList(ss, Ms) {
-        const qs = ss.slice(0);
-        Ms = Ms ?? (ss => ss.dispose());
-        for (const Ps of qs) Ms(Ps);
+      _disposeList(ss, Cs) {
+        const ts = ss.slice(0);
+        Cs = Cs ?? (ss => ss.dispose());
+        for (const ks of ts) Cs(ks);
         ss.length = 0
       }
-      get WK() {
+      get gR() {
         return this._isDisposed
       }
       clearCachedVertexData() {
         for (let ss = 0; ss < this.meshes.length; ss++) {
-          const Ms = this.meshes[ss].geometry;
-          Ms && Ms.clearCachedData()
+          const Cs = this.meshes[ss].geometry;
+          Cs && Cs.clearCachedData()
         }
       }
       cleanCachedTextureBuffer() {
@@ -9345,56 +9345,56 @@ export const modules = {
         }
       }
       getWorldExtends(ss) {
-        const Ms = new zs.l(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-          qs = new zs.l(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+        const Cs = new ps.r(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
+          ts = new ps.r(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
         ss = ss || (() => !0);
-        const Ps = this.meshes.filter(ss);
-        for (const as of Ps) {
-          if (as.computeWorldMatrix(!0), !as.iH || 0 === as.iH.length || as.infiniteDistance) continue;
-          const ss = as.mw(),
-            Ps = ss.boundingBox.minimumWorld,
-            Ys = ss.boundingBox.maximumWorld;
-          zs.l.CheckExtends(Ps, Ms, qs), zs.l.CheckExtends(Ys, Ms, qs)
+        const ks = this.meshes.filter(ss);
+        for (const os of ks) {
+          if (os.computeWorldMatrix(!0), !os.sK || 0 === os.sK.length || os.infiniteDistance) continue;
+          const ss = os.P_(),
+            ks = ss.boundingBox.minimumWorld,
+            Es = ss.boundingBox.maximumWorld;
+          ps.r.CheckExtends(ks, Cs, ts), ps.r.CheckExtends(Es, Cs, ts)
         }
-        return Ms.x === Number.MAX_VALUE ? {
-          min: zs.l.Zero(),
-          max: zs.l.Zero()
+        return Cs.x === Number.MAX_VALUE ? {
+          min: ps.r.Zero(),
+          max: ps.r.Zero()
         } : {
-          min: Ms,
-          max: qs
+          min: Cs,
+          max: ts
         }
       }
-      createPickingRay(ss, Ms, qs, Ps) {
-        throw (0, Us.m)("Ray")
+      createPickingRay(ss, Cs, ts, ks) {
+        throw (0, Ss.j)("Ray")
       }
-      createPickingRayToRef(ss, Ms, qs, Ps, as) {
-        throw (0, Us.m)("Ray")
+      createPickingRayToRef(ss, Cs, ts, ks, os) {
+        throw (0, Ss.j)("Ray")
       }
-      createPickingRayInCameraSpace(ss, Ms, qs) {
-        throw (0, Us.m)("Ray")
+      createPickingRayInCameraSpace(ss, Cs, ts) {
+        throw (0, Ss.j)("Ray")
       }
-      createPickingRayInCameraSpaceToRef(ss, Ms, qs, Ps) {
-        throw (0, Us.m)("Ray")
+      createPickingRayInCameraSpaceToRef(ss, Cs, ts, ks) {
+        throw (0, Ss.j)("Ray")
       }
-      Jo(ss, Ms, qs, Ps, as, Ys) {
-        const bs = (0, Us.m)("Ray", !0);
-        return bs && qq.e.Warn(bs), new os.b
+      Uq(ss, Cs, ts, ks, os, Es) {
+        const Ps = (0, Ss.j)("Ray", !0);
+        return Ps && tt.e.Warn(Ps), new qs.c
       }
-      pickWithBoundingInfo(ss, Ms, qs, Ps, as) {
-        const Ys = (0, Us.m)("Ray", !0);
-        return Ys && qq.e.Warn(Ys), new os.b
+      pickWithBoundingInfo(ss, Cs, ts, ks, os) {
+        const Es = (0, Ss.j)("Ray", !0);
+        return Es && tt.e.Warn(Es), new qs.c
       }
-      pickWithRay(ss, Ms, qs, Ps) {
-        throw (0, Us.m)("Ray")
+      pickWithRay(ss, Cs, ts, ks) {
+        throw (0, Ss.j)("Ray")
       }
-      multiPick(ss, Ms, qs, Ps, as) {
-        throw (0, Us.m)("Ray")
+      multiPick(ss, Cs, ts, ks, os) {
+        throw (0, Ss.j)("Ray")
       }
-      multiPickWithRay(ss, Ms, qs) {
-        throw (0, Us.m)("Ray")
+      multiPickWithRay(ss, Cs, ts) {
+        throw (0, Ss.j)("Ray")
       }
-      setPointerOverMesh(ss, Ms, qs) {
-        this._inputManager.setPointerOverMesh(ss, Ms, qs)
+      setPointerOverMesh(ss, Cs, ts) {
+        this._inputManager.setPointerOverMesh(ss, Cs, ts)
       }
       getPointerOverMesh() {
         return this._inputManager.getPointerOverMesh()
@@ -9404,7 +9404,7 @@ export const modules = {
         for (const ss of this.meshes) ss._rebuild();
         this.postProcessManager && this.postProcessManager._rebuild();
         for (const ss of this._components) ss.rebuild();
-        for (const ss of this.DH) ss.rebuild();
+        for (const ss of this.zK) ss.rebuild();
         if (this.spriteManagers)
           for (const ss of this.spriteManagers) ss.rebuild()
       }
@@ -9412,40 +9412,40 @@ export const modules = {
         for (const ss of this.textures) ss._rebuild(!0);
         this.markAllMaterialsAsDirty(1)
       }
-      _getByTags(ss, Ms, qs) {
-        if (void 0 === Ms) return ss;
-        const Ps = [];
-        for (const as in ss) {
-          const Ys = ss[as];
-          Fs.d && Fs.d.MatchesQuery(Ys, Ms) && (!qs || qs(Ys)) && Ps.push(Ys)
+      _getByTags(ss, Cs, ts) {
+        if (void 0 === Cs) return ss;
+        const ks = [];
+        for (const os in ss) {
+          const Es = ss[os];
+          hs.b && hs.b.MatchesQuery(Es, Cs) && (!ts || ts(Es)) && ks.push(Es)
         }
-        return Ps
+        return ks
       }
-      getMeshesByTags(ss, Ms) {
-        return this._getByTags(this.meshes, ss, Ms)
+      getMeshesByTags(ss, Cs) {
+        return this._getByTags(this.meshes, ss, Cs)
       }
-      getCamerasByTags(ss, Ms) {
-        return this._getByTags(this.cameras, ss, Ms)
+      getCamerasByTags(ss, Cs) {
+        return this._getByTags(this.cameras, ss, Cs)
       }
-      getLightsByTags(ss, Ms) {
-        return this._getByTags(this.lights, ss, Ms)
+      getLightsByTags(ss, Cs) {
+        return this._getByTags(this.lights, ss, Cs)
       }
-      getMaterialByTags(ss, Ms) {
-        return this._getByTags(this.materials, ss, Ms).concat(this._getByTags(this.multiMaterials, ss, Ms))
+      getMaterialByTags(ss, Cs) {
+        return this._getByTags(this.materials, ss, Cs).concat(this._getByTags(this.multiMaterials, ss, Cs))
       }
-      getTransformNodesByTags(ss, Ms) {
-        return this._getByTags(this.transformNodes, ss, Ms)
+      getTransformNodesByTags(ss, Cs) {
+        return this._getByTags(this.transformNodes, ss, Cs)
       }
       setRenderingOrder(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this._renderingManager.setRenderingOrder(ss, Ms, qs, Ps)
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this._renderingManager.setRenderingOrder(ss, Cs, ts, ks)
       }
-      setRenderingAutoClearDepthStencil(ss, Ms) {
-        let qs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          Ps = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._renderingManager.setRenderingAutoClearDepthStencil(ss, Ms, qs, Ps)
+      setRenderingAutoClearDepthStencil(ss, Cs) {
+        let ts = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+          ks = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._renderingManager.setRenderingAutoClearDepthStencil(ss, Cs, ts, ks)
       }
       getAutoClearDepthStencilSetup(ss) {
         return this._renderingManager.getAutoClearDepthStencilSetup(ss)
@@ -9459,73 +9459,73 @@ export const modules = {
       set blockMaterialDirtyMechanism(ss) {
         this._blockMaterialDirtyMechanism !== ss && (this._blockMaterialDirtyMechanism = ss, ss || this.markAllMaterialsAsDirty(127))
       }
-      markAllMaterialsAsDirty(ss, Ms) {
+      markAllMaterialsAsDirty(ss, Cs) {
         if (!this._blockMaterialDirtyMechanism)
-          for (const qs of this.materials) Ms && !Ms(qs) || qs.dYs(ss)
+          for (const ts of this.materials) Cs && !Cs(ts) || ts.FEs(ss)
       }
-      _loadFile(ss, Ms, qs, Ps, as, Ys, bs) {
-        const gs = (0, ws.n)(ss, Ms, qs, Ps ? this.offlineProvider : void 0, as, Ys, bs);
-        return this._activeRequests.push(gs), gs.onCompleteObservable.add((ss => {
+      _loadFile(ss, Cs, ts, ks, os, Es, Ps) {
+        const Os = (0, es.n)(ss, Cs, ts, ks ? this.offlineProvider : void 0, os, Es, Ps);
+        return this._activeRequests.push(Os), Os.onCompleteObservable.add((ss => {
           this._activeRequests.splice(this._activeRequests.indexOf(ss), 1)
-        })), gs
+        })), Os
       }
-      async _loadFileAsync(ss, Ms, qs, Ps, as) {
-        return await new Promise(((Ys, bs) => {
+      async _loadFileAsync(ss, Cs, ts, ks, os) {
+        return await new Promise(((Es, Ps) => {
           this._loadFile(ss, (ss => {
-            Ys(ss)
-          }), Ms, qs, Ps, ((ss, Ms) => {
-            bs(Ms)
-          }), as)
+            Es(ss)
+          }), Cs, ts, ks, ((ss, Cs) => {
+            Ps(Cs)
+          }), os)
         }))
       }
-      async _loadDelayedFileAsync(ss, Ms, qs) {
+      async _loadDelayedFileAsync(ss, Cs, ts) {
         this._delayedFileRequests || (this._delayedFileRequests = new Map);
-        const Ps = `${ss}|${Ms?"binary":"string"}`;
-        let as = this._delayedFileRequests.get(Ps);
-        if (!as) {
-          as = Ms ? this._loadFileAsync(ss, void 0, qs, !0) : this._loadFileAsync(ss, void 0, qs, !1);
-          const Ys = as;
+        const ks = `${ss}|${Cs?"binary":"string"}`;
+        let os = this._delayedFileRequests.get(ks);
+        if (!os) {
+          os = Cs ? this._loadFileAsync(ss, void 0, ts, !0) : this._loadFileAsync(ss, void 0, ts, !1);
+          const Es = os;
           (async () => {
             try {
-              await Ys
+              await Es
             } catch {}
-            this._delayedFileRequests?.delete(Ps)
-          })(), this._delayedFileRequests.set(Ps, as)
+            this._delayedFileRequests?.delete(ks)
+          })(), this._delayedFileRequests.set(ks, os)
         }
-        return await as
+        return await os
       }
-      _requestFile(ss, Ms, qs, Ps, as, Ys, bs) {
-        const gs = (0, ws.x)(ss, Ms, qs, Ps ? this.offlineProvider : void 0, as, Ys, bs);
-        return this._activeRequests.push(gs), gs.onCompleteObservable.add((ss => {
+      _requestFile(ss, Cs, ts, ks, os, Es, Ps) {
+        const Os = (0, es.x)(ss, Cs, ts, ks ? this.offlineProvider : void 0, os, Es, Ps);
+        return this._activeRequests.push(Os), Os.onCompleteObservable.add((ss => {
           this._activeRequests.splice(this._activeRequests.indexOf(ss), 1)
-        })), gs
+        })), Os
       }
-      async _requestFileAsync(ss, Ms, qs, Ps, as) {
-        return await new Promise(((Ys, bs) => {
+      async _requestFileAsync(ss, Cs, ts, ks, os) {
+        return await new Promise(((Es, Ps) => {
           this._requestFile(ss, (ss => {
-            Ys(ss)
-          }), Ms, qs, Ps, (ss => {
-            bs(ss)
-          }), as)
+            Es(ss)
+          }), Cs, ts, ks, (ss => {
+            Ps(ss)
+          }), os)
         }))
       }
-      _readFile(ss, Ms, qs, Ps, as) {
-        const Ys = (0, ws.s)(ss, Ms, qs, Ps, as);
-        return this._activeRequests.push(Ys), Ys.onCompleteObservable.add((ss => {
+      _readFile(ss, Cs, ts, ks, os) {
+        const Es = (0, es.r)(ss, Cs, ts, ks, os);
+        return this._activeRequests.push(Es), Es.onCompleteObservable.add((ss => {
           this._activeRequests.splice(this._activeRequests.indexOf(ss), 1)
-        })), Ys
+        })), Es
       }
-      async _readFileAsync(ss, Ms, qs) {
-        return await new Promise(((Ps, as) => {
+      async _readFileAsync(ss, Cs, ts) {
+        return await new Promise(((ks, os) => {
           this._readFile(ss, (ss => {
-            Ps(ss)
-          }), Ms, qs, (ss => {
-            as(ss)
+            ks(ss)
+          }), Cs, ts, (ss => {
+            os(ss)
           }))
         }))
       }
       getPerfCollector() {
-        throw (0, Us.m)("performanceViewerSceneExtension")
+        throw (0, Ss.j)("performanceViewerSceneExtension")
       }
       setActiveCameraByID(ss) {
         return this.setActiveCameraById(ss)
@@ -9591,36 +9591,36 @@ export const modules = {
         return this.getLastSkeletonById(ss)
       }
     }
-    gq.FOGMODE_NONE = 0, gq.FOGMODE_EXP = 1, gq.FOGMODE_EXP2 = 2, gq.FOGMODE_LINEAR = 3, gq.MinDeltaTime = 1, gq.MaxDeltaTime = 1e3, gq._OriginalDefaultMaterialFactory = gq.DefaultMaterialFactory;
-    let vq = !1;
+    Ot.FOGMODE_NONE = 0, Ot.FOGMODE_EXP = 1, Ot.FOGMODE_EXP2 = 2, Ot.FOGMODE_LINEAR = 3, Ot.MinDeltaTime = 1, Ot.MaxDeltaTime = 1e3, Ot._OriginalDefaultMaterialFactory = Ot.DefaultMaterialFactory;
+    let zt = !1;
 
-    function Fq() {
-      vq || (vq = !0, (0, Pq.e)("BABYLON.Scene", gq))
-    }(MM = gq.prototype).sortActiveAnimatables ?? (MM.sortActiveAnimatables = (0, Us.k)("Scene", "sortActiveAnimatables")), (qM = gq.prototype).beginWeightedAnimation ?? (qM.beginWeightedAnimation = (0, Us.k)("Scene", "beginWeightedAnimation")), (PM = gq.prototype).beginAnimation ?? (PM.beginAnimation = (0, Us.k)("Scene", "beginAnimation")), (aM = gq.prototype).beginHierarchyAnimation ?? (aM.beginHierarchyAnimation = (0, Us.k)("Scene", "beginHierarchyAnimation")), (YM = gq.prototype).beginDirectAnimation ?? (YM.beginDirectAnimation = (0, Us.k)("Scene", "beginDirectAnimation")), (bM = gq.prototype).beginDirectHierarchyAnimation ?? (bM.beginDirectHierarchyAnimation = (0, Us.k)("Scene", "beginDirectHierarchyAnimation")), (gM = gq.prototype).getAnimatableByTarget ?? (gM.getAnimatableByTarget = (0, Us.k)("Scene", "getAnimatableByTarget")), (vM = gq.prototype).getAllAnimatablesByTarget ?? (vM.getAllAnimatablesByTarget = (0, Us.k)("Scene", "getAllAnimatablesByTarget")), (FM = gq.prototype).stopAllAnimations ?? (FM.stopAllAnimations = (0, Us.k)("Scene", "stopAllAnimations")), (zM = gq.prototype).getSoundByName ?? (zM.getSoundByName = (0, Us.k)("Scene", "getSoundByName")), (XM = gq.prototype).createOrUpdateSelectionOctree ?? (XM.createOrUpdateSelectionOctree = (0, Us.k)("Scene", "createOrUpdateSelectionOctree")), (dM = gq.prototype).createDefaultLight ?? (dM.createDefaultLight = (0, Us.k)("Scene", "createDefaultLight")), (oM = gq.prototype).createDefaultCamera ?? (oM.createDefaultCamera = (0, Us.k)("Scene", "createDefaultCamera")), (BM = gq.prototype).createDefaultCameraOrLight ?? (BM.createDefaultCameraOrLight = (0, Us.k)("Scene", "createDefaultCameraOrLight")), (OM = gq.prototype).createDefaultSkybox ?? (OM.createDefaultSkybox = (0, Us.k)("Scene", "createDefaultSkybox")), (JM = gq.prototype).createDefaultEnvironment ?? (JM.createDefaultEnvironment = (0, Us.k)("Scene", "createDefaultEnvironment")), (iM = gq.prototype).createDefaultVRExperience ?? (iM.createDefaultVRExperience = (0, Us.k)("Scene", "createDefaultVRExperience")), (DM = gq.prototype).createDefaultXRExperienceAsync ?? (DM.createDefaultXRExperienceAsync = (0, Us.k)("Scene", "createDefaultXRExperienceAsync")), (tM = gq.prototype).getGlowLayerByName ?? (tM.getGlowLayerByName = (0, Us.k)("Scene", "getGlowLayerByName")), (GM = gq.prototype).getHighlightLayerByName ?? (GM.getHighlightLayerByName = (0, Us.k)("Scene", "getHighlightLayerByName")), (ZM = gq.prototype).getSelectionOutlineLayerByName ?? (ZM.getSelectionOutlineLayerByName = (0, Us.k)("Scene", "getSelectionOutlineLayerByName")), (UM = gq.prototype).removeLensFlareSystem ?? (UM.removeLensFlareSystem = (0, Us.k)("Scene", "removeLensFlareSystem")), (QM = gq.prototype).addLensFlareSystem ?? (QM.addLensFlareSystem = (0, Us.k)("Scene", "addLensFlareSystem")), (WM = gq.prototype).getLensFlareSystemByName ?? (WM.getLensFlareSystemByName = (0, Us.k)("Scene", "getLensFlareSystemByName")), (EM = gq.prototype).getLensFlareSystemByID ?? (EM.getLensFlareSystemByID = (0, Us.k)("Scene", "getLensFlareSystemByID")), (cM = gq.prototype).getLensFlareSystemById ?? (cM.getLensFlareSystemById = (0, Us.k)("Scene", "getLensFlareSystemById")), (SM = gq.prototype).getPhysicsEngine ?? (SM.getPhysicsEngine = (0, Us.k)("Scene", "getPhysicsEngine")), (pM = gq.prototype).enablePhysics ?? (pM.enablePhysics = (0, Us.k)("Scene", "enablePhysics")), (HM = gq.prototype).disablePhysicsEngine ?? (HM.disablePhysicsEngine = (0, Us.k)("Scene", "disablePhysicsEngine")), (KM = gq.prototype).isPhysicsEnabled ?? (KM.isPhysicsEnabled = (0, Us.k)("Scene", "isPhysicsEnabled")), (nM = gq.prototype).deleteCompoundImpostor ?? (nM.deleteCompoundImpostor = (0, Us.k)("Scene", "deleteCompoundImpostor")), (IM = gq.prototype).removeReflectionProbe ?? (IM.removeReflectionProbe = (0, Us.k)("Scene", "removeReflectionProbe")), (kM = gq.prototype).addReflectionProbe ?? (kM.addReflectionProbe = (0, Us.k)("Scene", "addReflectionProbe")), (xM = gq.prototype).getBoundingBoxRenderer ?? (xM.getBoundingBoxRenderer = (0, Us.k)("Scene", "getBoundingBoxRenderer")), (LM = gq.prototype).enableDepthRenderer ?? (LM.enableDepthRenderer = (0, Us.k)("Scene", "enableDepthRenderer")), (TM = gq.prototype).disableDepthRenderer ?? (TM.disableDepthRenderer = (0, Us.k)("Scene", "disableDepthRenderer")), (lM = gq.prototype).enableFluidRenderer ?? (lM.enableFluidRenderer = (0, Us.k)("Scene", "enableFluidRenderer")), (AM = gq.prototype).disableFluidRenderer ?? (AM.disableFluidRenderer = (0, Us.k)("Scene", "disableFluidRenderer")), (fM = gq.prototype).enableGeometryBufferRenderer ?? (fM.enableGeometryBufferRenderer = (0, Us.k)("Scene", "enableGeometryBufferRenderer")), (RM = gq.prototype).disableGeometryBufferRenderer ?? (RM.disableGeometryBufferRenderer = (0, Us.k)("Scene", "disableGeometryBufferRenderer")), (yM = gq.prototype).enableIblCdfGenerator ?? (yM.enableIblCdfGenerator = (0, Us.k)("Scene", "enableIblCdfGenerator")), (CM = gq.prototype).disableIblCdfGenerator ?? (CM.disableIblCdfGenerator = (0, Us.k)("Scene", "disableIblCdfGenerator")), (eM = gq.prototype).getOutlineRenderer ?? (eM.getOutlineRenderer = (0, Us.k)("Scene", "getOutlineRenderer")), (hM = gq.prototype).enablePrePassRenderer ?? (hM.enablePrePassRenderer = (0, Us.k)("Scene", "enablePrePassRenderer")), (NM = gq.prototype).disablePrePassRenderer ?? (NM.disablePrePassRenderer = (0, Us.k)("Scene", "disablePrePassRenderer")), (uM = gq.prototype).enableSubSurfaceForPrePass ?? (uM.enableSubSurfaceForPrePass = (0, Us.k)("Scene", "enableSubSurfaceForPrePass")), (VM = gq.prototype).disableSubSurfaceForPrePass ?? (VM.disableSubSurfaceForPrePass = (0, Us.k)("Scene", "disableSubSurfaceForPrePass")), (wM = gq.prototype).pickSprite ?? (wM.pickSprite = (0, Us.k)("Scene", "pickSprite")), (rM = gq.prototype).pickSpriteWithRay ?? (rM.pickSpriteWithRay = (0, Us.k)("Scene", "pickSpriteWithRay")), (jM = gq.prototype).multiPickSprite ?? (jM.multiPickSprite = (0, Us.k)("Scene", "multiPickSprite")), (mM = gq.prototype).multiPickSpriteWithRay ?? (mM.multiPickSpriteWithRay = (0, Us.k)("Scene", "multiPickSpriteWithRay")), (sq = gq.prototype).setPointerOverSprite ?? (sq.setPointerOverSprite = (0, Us.k)("Scene", "setPointerOverSprite")), (Mq = gq.prototype).getPointerOverSprite ?? (Mq.getPointerOverSprite = (0, Us.k)("Scene", "getPointerOverSprite")), Object.getOwnPropertyDescriptor(gq.prototype, "mainSoundTrack") || Object.defineProperty(gq.prototype, "mainSoundTrack", (0, Us.g)("Scene", "mainSoundTrack")), Object.getOwnPropertyDescriptor(gq.prototype, "soundTracks") || Object.defineProperty(gq.prototype, "soundTracks", (0, Us.g)("Scene", "soundTracks")), Object.getOwnPropertyDescriptor(gq.prototype, "audioEnabled") || Object.defineProperty(gq.prototype, "audioEnabled", (0, Us.g)("Scene", "audioEnabled")), Object.getOwnPropertyDescriptor(gq.prototype, "headphone") || Object.defineProperty(gq.prototype, "headphone", (0, Us.g)("Scene", "headphone")), Object.getOwnPropertyDescriptor(gq.prototype, "audioListenerPositionProvider") || Object.defineProperty(gq.prototype, "audioListenerPositionProvider", (0, Us.g)("Scene", "audioListenerPositionProvider")), Object.getOwnPropertyDescriptor(gq.prototype, "audioListenerRotationProvider") || Object.defineProperty(gq.prototype, "audioListenerRotationProvider", (0, Us.g)("Scene", "audioListenerRotationProvider")), Object.getOwnPropertyDescriptor(gq.prototype, "audioPositioningRefreshRate") || Object.defineProperty(gq.prototype, "audioPositioningRefreshRate", (0, Us.g)("Scene", "audioPositioningRefreshRate")), Object.getOwnPropertyDescriptor(gq.prototype, "selectionOctree") || Object.defineProperty(gq.prototype, "selectionOctree", (0, Us.g)("Scene", "selectionOctree")), Object.getOwnPropertyDescriptor(gq.prototype, "debugLayer") || Object.defineProperty(gq.prototype, "debugLayer", (0, Us.g)("Scene", "debugLayer")), Object.getOwnPropertyDescriptor(gq.prototype, "gamepadManager") || Object.defineProperty(gq.prototype, "gamepadManager", (0, Us.g)("Scene", "gamepadManager")), Object.getOwnPropertyDescriptor(gq.prototype, "simplificationQueue") || Object.defineProperty(gq.prototype, "simplificationQueue", (0, Us.g)("Scene", "simplificationQueue")), Object.getOwnPropertyDescriptor(gq.prototype, "onBeforePhysicsObservable") || Object.defineProperty(gq.prototype, "onBeforePhysicsObservable", (0, Us.g)("Scene", "onBeforePhysicsObservable")), Object.getOwnPropertyDescriptor(gq.prototype, "onAfterPhysicsObservable") || Object.defineProperty(gq.prototype, "onAfterPhysicsObservable", (0, Us.g)("Scene", "onAfterPhysicsObservable")), Object.getOwnPropertyDescriptor(gq.prototype, "reflectionProbes") || Object.defineProperty(gq.prototype, "reflectionProbes", (0, Us.g)("Scene", "reflectionProbes")), Object.getOwnPropertyDescriptor(gq.prototype, "forceShowBoundingBoxes") || Object.defineProperty(gq.prototype, "forceShowBoundingBoxes", (0, Us.g)("Scene", "forceShowBoundingBoxes")), Object.getOwnPropertyDescriptor(gq.prototype, "depthPeelingRenderer") || Object.defineProperty(gq.prototype, "depthPeelingRenderer", (0, Us.g)("Scene", "depthPeelingRenderer")), Object.getOwnPropertyDescriptor(gq.prototype, "useOrderIndependentTransparency") || Object.defineProperty(gq.prototype, "useOrderIndependentTransparency", (0, Us.g)("Scene", "useOrderIndependentTransparency")), Object.getOwnPropertyDescriptor(gq.prototype, "fluidRenderer") || Object.defineProperty(gq.prototype, "fluidRenderer", (0, Us.g)("Scene", "fluidRenderer")), Object.getOwnPropertyDescriptor(gq.prototype, "geometryBufferRenderer") || Object.defineProperty(gq.prototype, "geometryBufferRenderer", (0, Us.g)("Scene", "geometryBufferRenderer")), Object.getOwnPropertyDescriptor(gq.prototype, "iblCdfGenerator") || Object.defineProperty(gq.prototype, "iblCdfGenerator", (0, Us.g)("Scene", "iblCdfGenerator")), Object.getOwnPropertyDescriptor(gq.prototype, "prePassRenderer") || Object.defineProperty(gq.prototype, "prePassRenderer", (0, Us.g)("Scene", "prePassRenderer")), Object.getOwnPropertyDescriptor(gq.prototype, "subSurfaceConfiguration") || Object.defineProperty(gq.prototype, "subSurfaceConfiguration", (0, Us.g)("Scene", "subSurfaceConfiguration")), Object.getOwnPropertyDescriptor(gq.prototype, "spriteManagers") || Object.defineProperty(gq.prototype, "spriteManagers", (0, Us.g)("Scene", "spriteManagers")), Object.getOwnPropertyDescriptor(gq.prototype, "onBeforeSpritesRenderingObservable") || Object.defineProperty(gq.prototype, "onBeforeSpritesRenderingObservable", (0, Us.g)("Scene", "onBeforeSpritesRenderingObservable")), Object.getOwnPropertyDescriptor(gq.prototype, "onAfterSpritesRenderingObservable") || Object.defineProperty(gq.prototype, "onAfterSpritesRenderingObservable", (0, Us.g)("Scene", "onAfterSpritesRenderingObservable"))
+    function ht() {
+      zt || (zt = !0, (0, kt.g)("BABYLON.Scene", Ot))
+    }(CC = Ot.prototype).sortActiveAnimatables ?? (CC.sortActiveAnimatables = (0, Ss.i)("Scene", "sortActiveAnimatables")), (tC = Ot.prototype).beginWeightedAnimation ?? (tC.beginWeightedAnimation = (0, Ss.i)("Scene", "beginWeightedAnimation")), (kC = Ot.prototype).beginAnimation ?? (kC.beginAnimation = (0, Ss.i)("Scene", "beginAnimation")), (oC = Ot.prototype).beginHierarchyAnimation ?? (oC.beginHierarchyAnimation = (0, Ss.i)("Scene", "beginHierarchyAnimation")), (EC = Ot.prototype).beginDirectAnimation ?? (EC.beginDirectAnimation = (0, Ss.i)("Scene", "beginDirectAnimation")), (PC = Ot.prototype).beginDirectHierarchyAnimation ?? (PC.beginDirectHierarchyAnimation = (0, Ss.i)("Scene", "beginDirectHierarchyAnimation")), (OC = Ot.prototype).getAnimatableByTarget ?? (OC.getAnimatableByTarget = (0, Ss.i)("Scene", "getAnimatableByTarget")), (zC = Ot.prototype).getAllAnimatablesByTarget ?? (zC.getAllAnimatablesByTarget = (0, Ss.i)("Scene", "getAllAnimatablesByTarget")), (hC = Ot.prototype).stopAllAnimations ?? (hC.stopAllAnimations = (0, Ss.i)("Scene", "stopAllAnimations")), (pC = Ot.prototype).getSoundByName ?? (pC.getSoundByName = (0, Ss.i)("Scene", "getSoundByName")), (xC = Ot.prototype).createOrUpdateSelectionOctree ?? (xC.createOrUpdateSelectionOctree = (0, Ss.i)("Scene", "createOrUpdateSelectionOctree")), (DC = Ot.prototype).createDefaultLight ?? (DC.createDefaultLight = (0, Ss.i)("Scene", "createDefaultLight")), (qC = Ot.prototype).createDefaultCamera ?? (qC.createDefaultCamera = (0, Ss.i)("Scene", "createDefaultCamera")), (fC = Ot.prototype).createDefaultCameraOrLight ?? (fC.createDefaultCameraOrLight = (0, Ss.i)("Scene", "createDefaultCameraOrLight")), (HC = Ot.prototype).createDefaultSkybox ?? (HC.createDefaultSkybox = (0, Ss.i)("Scene", "createDefaultSkybox")), (TC = Ot.prototype).createDefaultEnvironment ?? (TC.createDefaultEnvironment = (0, Ss.i)("Scene", "createDefaultEnvironment")), (MC = Ot.prototype).createDefaultVRExperience ?? (MC.createDefaultVRExperience = (0, Ss.i)("Scene", "createDefaultVRExperience")), (wC = Ot.prototype).createDefaultXRExperienceAsync ?? (wC.createDefaultXRExperienceAsync = (0, Ss.i)("Scene", "createDefaultXRExperienceAsync")), (XC = Ot.prototype).getGlowLayerByName ?? (XC.getGlowLayerByName = (0, Ss.i)("Scene", "getGlowLayerByName")), (AC = Ot.prototype).getHighlightLayerByName ?? (AC.getHighlightLayerByName = (0, Ss.i)("Scene", "getHighlightLayerByName")), (SC = Ot.prototype).getSelectionOutlineLayerByName ?? (SC.getSelectionOutlineLayerByName = (0, Ss.i)("Scene", "getSelectionOutlineLayerByName")), (uC = Ot.prototype).removeLensFlareSystem ?? (uC.removeLensFlareSystem = (0, Ss.i)("Scene", "removeLensFlareSystem")), (nC = Ot.prototype).addLensFlareSystem ?? (nC.addLensFlareSystem = (0, Ss.i)("Scene", "addLensFlareSystem")), (vC = Ot.prototype).getLensFlareSystemByName ?? (vC.getLensFlareSystemByName = (0, Ss.i)("Scene", "getLensFlareSystemByName")), (lC = Ot.prototype).getLensFlareSystemByID ?? (lC.getLensFlareSystemByID = (0, Ss.i)("Scene", "getLensFlareSystemByID")), (VC = Ot.prototype).getLensFlareSystemById ?? (VC.getLensFlareSystemById = (0, Ss.i)("Scene", "getLensFlareSystemById")), (GC = Ot.prototype).getPhysicsEngine ?? (GC.getPhysicsEngine = (0, Ss.i)("Scene", "getPhysicsEngine")), (aC = Ot.prototype).enablePhysics ?? (aC.enablePhysics = (0, Ss.i)("Scene", "enablePhysics")), (FC = Ot.prototype).disablePhysicsEngine ?? (FC.disablePhysicsEngine = (0, Ss.i)("Scene", "disablePhysicsEngine")), (BC = Ot.prototype).isPhysicsEnabled ?? (BC.isPhysicsEnabled = (0, Ss.i)("Scene", "isPhysicsEnabled")), (bC = Ot.prototype).deleteCompoundImpostor ?? (bC.deleteCompoundImpostor = (0, Ss.i)("Scene", "deleteCompoundImpostor")), (cC = Ot.prototype).removeReflectionProbe ?? (cC.removeReflectionProbe = (0, Ss.i)("Scene", "removeReflectionProbe")), (KC = Ot.prototype).addReflectionProbe ?? (KC.addReflectionProbe = (0, Ss.i)("Scene", "addReflectionProbe")), (RC = Ot.prototype).getBoundingBoxRenderer ?? (RC.getBoundingBoxRenderer = (0, Ss.i)("Scene", "getBoundingBoxRenderer")), (LC = Ot.prototype).enableDepthRenderer ?? (LC.enableDepthRenderer = (0, Ss.i)("Scene", "enableDepthRenderer")), (gC = Ot.prototype).disableDepthRenderer ?? (gC.disableDepthRenderer = (0, Ss.i)("Scene", "disableDepthRenderer")), (UC = Ot.prototype).enableFluidRenderer ?? (UC.enableFluidRenderer = (0, Ss.i)("Scene", "enableFluidRenderer")), (yC = Ot.prototype).disableFluidRenderer ?? (yC.disableFluidRenderer = (0, Ss.i)("Scene", "disableFluidRenderer")), (WC = Ot.prototype).enableGeometryBufferRenderer ?? (WC.enableGeometryBufferRenderer = (0, Ss.i)("Scene", "enableGeometryBufferRenderer")), (iC = Ot.prototype).disableGeometryBufferRenderer ?? (iC.disableGeometryBufferRenderer = (0, Ss.i)("Scene", "disableGeometryBufferRenderer")), (rC = Ot.prototype).enableIblCdfGenerator ?? (rC.enableIblCdfGenerator = (0, Ss.i)("Scene", "enableIblCdfGenerator")), (ZC = Ot.prototype).disableIblCdfGenerator ?? (ZC.disableIblCdfGenerator = (0, Ss.i)("Scene", "disableIblCdfGenerator")), (QC = Ot.prototype).getOutlineRenderer ?? (QC.getOutlineRenderer = (0, Ss.i)("Scene", "getOutlineRenderer")), (JC = Ot.prototype).enablePrePassRenderer ?? (JC.enablePrePassRenderer = (0, Ss.i)("Scene", "enablePrePassRenderer")), (IC = Ot.prototype).disablePrePassRenderer ?? (IC.disablePrePassRenderer = (0, Ss.i)("Scene", "disablePrePassRenderer")), (YC = Ot.prototype).enableSubSurfaceForPrePass ?? (YC.enableSubSurfaceForPrePass = (0, Ss.i)("Scene", "enableSubSurfaceForPrePass")), (dC = Ot.prototype).disableSubSurfaceForPrePass ?? (dC.disableSubSurfaceForPrePass = (0, Ss.i)("Scene", "disableSubSurfaceForPrePass")), (eC = Ot.prototype).pickSprite ?? (eC.pickSprite = (0, Ss.i)("Scene", "pickSprite")), (NC = Ot.prototype).pickSpriteWithRay ?? (NC.pickSpriteWithRay = (0, Ss.i)("Scene", "pickSpriteWithRay")), (mC = Ot.prototype).multiPickSprite ?? (mC.multiPickSprite = (0, Ss.i)("Scene", "multiPickSprite")), (jC = Ot.prototype).multiPickSpriteWithRay ?? (jC.multiPickSpriteWithRay = (0, Ss.i)("Scene", "multiPickSpriteWithRay")), (st = Ot.prototype).setPointerOverSprite ?? (st.setPointerOverSprite = (0, Ss.i)("Scene", "setPointerOverSprite")), (Ct = Ot.prototype).getPointerOverSprite ?? (Ct.getPointerOverSprite = (0, Ss.i)("Scene", "getPointerOverSprite")), Object.getOwnPropertyDescriptor(Ot.prototype, "mainSoundTrack") || Object.defineProperty(Ot.prototype, "mainSoundTrack", (0, Ss.g)("Scene", "mainSoundTrack")), Object.getOwnPropertyDescriptor(Ot.prototype, "soundTracks") || Object.defineProperty(Ot.prototype, "soundTracks", (0, Ss.g)("Scene", "soundTracks")), Object.getOwnPropertyDescriptor(Ot.prototype, "audioEnabled") || Object.defineProperty(Ot.prototype, "audioEnabled", (0, Ss.g)("Scene", "audioEnabled")), Object.getOwnPropertyDescriptor(Ot.prototype, "headphone") || Object.defineProperty(Ot.prototype, "headphone", (0, Ss.g)("Scene", "headphone")), Object.getOwnPropertyDescriptor(Ot.prototype, "audioListenerPositionProvider") || Object.defineProperty(Ot.prototype, "audioListenerPositionProvider", (0, Ss.g)("Scene", "audioListenerPositionProvider")), Object.getOwnPropertyDescriptor(Ot.prototype, "audioListenerRotationProvider") || Object.defineProperty(Ot.prototype, "audioListenerRotationProvider", (0, Ss.g)("Scene", "audioListenerRotationProvider")), Object.getOwnPropertyDescriptor(Ot.prototype, "audioPositioningRefreshRate") || Object.defineProperty(Ot.prototype, "audioPositioningRefreshRate", (0, Ss.g)("Scene", "audioPositioningRefreshRate")), Object.getOwnPropertyDescriptor(Ot.prototype, "selectionOctree") || Object.defineProperty(Ot.prototype, "selectionOctree", (0, Ss.g)("Scene", "selectionOctree")), Object.getOwnPropertyDescriptor(Ot.prototype, "debugLayer") || Object.defineProperty(Ot.prototype, "debugLayer", (0, Ss.g)("Scene", "debugLayer")), Object.getOwnPropertyDescriptor(Ot.prototype, "gamepadManager") || Object.defineProperty(Ot.prototype, "gamepadManager", (0, Ss.g)("Scene", "gamepadManager")), Object.getOwnPropertyDescriptor(Ot.prototype, "simplificationQueue") || Object.defineProperty(Ot.prototype, "simplificationQueue", (0, Ss.g)("Scene", "simplificationQueue")), Object.getOwnPropertyDescriptor(Ot.prototype, "onBeforePhysicsObservable") || Object.defineProperty(Ot.prototype, "onBeforePhysicsObservable", (0, Ss.g)("Scene", "onBeforePhysicsObservable")), Object.getOwnPropertyDescriptor(Ot.prototype, "onAfterPhysicsObservable") || Object.defineProperty(Ot.prototype, "onAfterPhysicsObservable", (0, Ss.g)("Scene", "onAfterPhysicsObservable")), Object.getOwnPropertyDescriptor(Ot.prototype, "reflectionProbes") || Object.defineProperty(Ot.prototype, "reflectionProbes", (0, Ss.g)("Scene", "reflectionProbes")), Object.getOwnPropertyDescriptor(Ot.prototype, "forceShowBoundingBoxes") || Object.defineProperty(Ot.prototype, "forceShowBoundingBoxes", (0, Ss.g)("Scene", "forceShowBoundingBoxes")), Object.getOwnPropertyDescriptor(Ot.prototype, "depthPeelingRenderer") || Object.defineProperty(Ot.prototype, "depthPeelingRenderer", (0, Ss.g)("Scene", "depthPeelingRenderer")), Object.getOwnPropertyDescriptor(Ot.prototype, "useOrderIndependentTransparency") || Object.defineProperty(Ot.prototype, "useOrderIndependentTransparency", (0, Ss.g)("Scene", "useOrderIndependentTransparency")), Object.getOwnPropertyDescriptor(Ot.prototype, "fluidRenderer") || Object.defineProperty(Ot.prototype, "fluidRenderer", (0, Ss.g)("Scene", "fluidRenderer")), Object.getOwnPropertyDescriptor(Ot.prototype, "geometryBufferRenderer") || Object.defineProperty(Ot.prototype, "geometryBufferRenderer", (0, Ss.g)("Scene", "geometryBufferRenderer")), Object.getOwnPropertyDescriptor(Ot.prototype, "iblCdfGenerator") || Object.defineProperty(Ot.prototype, "iblCdfGenerator", (0, Ss.g)("Scene", "iblCdfGenerator")), Object.getOwnPropertyDescriptor(Ot.prototype, "prePassRenderer") || Object.defineProperty(Ot.prototype, "prePassRenderer", (0, Ss.g)("Scene", "prePassRenderer")), Object.getOwnPropertyDescriptor(Ot.prototype, "subSurfaceConfiguration") || Object.defineProperty(Ot.prototype, "subSurfaceConfiguration", (0, Ss.g)("Scene", "subSurfaceConfiguration")), Object.getOwnPropertyDescriptor(Ot.prototype, "spriteManagers") || Object.defineProperty(Ot.prototype, "spriteManagers", (0, Ss.g)("Scene", "spriteManagers")), Object.getOwnPropertyDescriptor(Ot.prototype, "onBeforeSpritesRenderingObservable") || Object.defineProperty(Ot.prototype, "onBeforeSpritesRenderingObservable", (0, Ss.g)("Scene", "onBeforeSpritesRenderingObservable")), Object.getOwnPropertyDescriptor(Ot.prototype, "onAfterSpritesRenderingObservable") || Object.defineProperty(Ot.prototype, "onAfterSpritesRenderingObservable", (0, Ss.g)("Scene", "onAfterSpritesRenderingObservable"))
   },
-  43711: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps,
-      g: () => as
+  43738: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ks,
+      e: () => os
     });
-    class Ps {}
-    Ps.NAME_EFFECTLAYER = "EffectLayer", Ps.NAME_LAYER = "Layer", Ps.NAME_LENSFLARESYSTEM = "LensFlareSystem", Ps.NAME_BOUNDINGBOXRENDERER = "BoundingBoxRenderer", Ps.NAME_PARTICLESYSTEM = "ParticleSystem", Ps.NAME_GAMEPAD = "Gamepad", Ps.NAME_SIMPLIFICATIONQUEUE = "SimplificationQueue", Ps.NAME_GEOMETRYBUFFERRENDERER = "GeometryBufferRenderer", Ps.NAME_PREPASSRENDERER = "PrePassRenderer", Ps.NAME_DEPTHRENDERER = "DepthRenderer", Ps.NAME_DEPTHPEELINGRENDERER = "DepthPeelingRenderer", Ps.NAME_POSTPROCESSRENDERPIPELINEMANAGER = "PostProcessRenderPipelineManager", Ps.NAME_SPRITE = "Sprite", Ps.NAME_SUBSURFACE = "SubSurface", Ps.NAME_OUTLINERENDERER = "Outline", Ps.NAME_PROCEDURALTEXTURE = "ProceduralTexture", Ps.NAME_SHADOWGENERATOR = "ShadowGenerator", Ps.NAME_OCTREE = "hFs", Ps.NAME_PHYSICSENGINE = "PhysicsEngine", Ps.NAME_AUDIO = "Audio", Ps.NAME_FLUIDRENDERER = "FluidRenderer", Ps.NAME_IBLCDFGENERATOR = "iblCDFGenerator", Ps.NAME_CLUSTEREDLIGHTING = "ClusteredLighting", Ps.STEP_ISREADYFORMESH_EFFECTLAYER = 0, Ps.STEP_ISREADYFORMESH_DEPTHRENDERER = 1, Ps.STEP_BEFOREEVALUATEACTIVEMESH_BOUNDINGBOXRENDERER = 0, Ps.STEP_EVALUATESUBMESH_BOUNDINGBOXRENDERER = 0, Ps.STEP_PREACTIVEMESH_BOUNDINGBOXRENDERER = 0, Ps.STEP_CAMERADRAWRENDERTARGET_EFFECTLAYER = 1, Ps.STEP_BEFORECAMERADRAW_PREPASS = 0, Ps.STEP_BEFORECAMERADRAW_EFFECTLAYER = 1, Ps.STEP_BEFORECAMERADRAW_LAYER = 2, Ps.STEP_BEFORERENDERTARGETDRAW_PREPASS = 0, Ps.STEP_BEFORERENDERTARGETDRAW_LAYER = 1, Ps.STEP_BEFORERENDERINGMESH_PREPASS = 0, Ps.STEP_BEFORERENDERINGMESH_OUTLINE = 1, Ps.STEP_AFTERRENDERINGMESH_PREPASS = 0, Ps.STEP_AFTERRENDERINGMESH_OUTLINE = 1, Ps.STEP_AFTERRENDERINGGROUPDRAW_EFFECTLAYER_DRAW = 0, Ps.STEP_AFTERRENDERINGGROUPDRAW_BOUNDINGBOXRENDERER = 1, Ps.STEP_BEFORECAMERAUPDATE_SIMPLIFICATIONQUEUE = 0, Ps.STEP_BEFORECLEAR_PROCEDURALTEXTURE = 0, Ps.STEP_BEFORECLEAR_PREPASS = 1, Ps.STEP_BEFORERENDERTARGETCLEAR_PREPASS = 0, Ps.STEP_AFTERRENDERTARGETDRAW_PREPASS = 0, Ps.STEP_AFTERRENDERTARGETDRAW_LAYER = 1, Ps.STEP_AFTERCAMERADRAW_PREPASS = 0, Ps.STEP_AFTERCAMERADRAW_EFFECTLAYER = 1, Ps.STEP_AFTERCAMERADRAW_LENSFLARESYSTEM = 2, Ps.STEP_AFTERCAMERADRAW_EFFECTLAYER_DRAW = 3, Ps.STEP_AFTERCAMERADRAW_LAYER = 4, Ps.STEP_AFTERCAMERADRAW_FLUIDRENDERER = 5, Ps.STEP_AFTERCAMERAPOSTPROCESS_LAYER = 0, Ps.STEP_AFTERRENDERTARGETPOSTPROCESS_LAYER = 0, Ps.STEP_AFTERRENDER_AUDIO = 0, Ps.STEP_GATHERRENDERTARGETS_DEPTHRENDERER = 0, Ps.STEP_GATHERRENDERTARGETS_GEOMETRYBUFFERRENDERER = 1, Ps.STEP_GATHERRENDERTARGETS_SHADOWGENERATOR = 2, Ps.STEP_GATHERRENDERTARGETS_POSTPROCESSRENDERPIPELINEMANAGER = 3, Ps.STEP_GATHERACTIVECAMERARENDERTARGETS_DEPTHRENDERER = 0, Ps.STEP_GATHERACTIVECAMERARENDERTARGETS_FLUIDRENDERER = 1, Ps.STEP_GATHERACTIVECAMERARENDERTARGETS_CLUSTEREDLIGHTING = 2, Ps.STEP_POINTERMOVE_SPRITE = 0, Ps.STEP_POINTERDOWN_SPRITE = 0, Ps.STEP_POINTERUP_SPRITE = 0;
-    class as extends Array {
+    class ks {}
+    ks.NAME_EFFECTLAYER = "EffectLayer", ks.NAME_LAYER = "Layer", ks.NAME_LENSFLARESYSTEM = "LensFlareSystem", ks.NAME_BOUNDINGBOXRENDERER = "BoundingBoxRenderer", ks.NAME_PARTICLESYSTEM = "ParticleSystem", ks.NAME_GAMEPAD = "Gamepad", ks.NAME_SIMPLIFICATIONQUEUE = "SimplificationQueue", ks.NAME_GEOMETRYBUFFERRENDERER = "GeometryBufferRenderer", ks.NAME_PREPASSRENDERER = "PrePassRenderer", ks.NAME_DEPTHRENDERER = "DepthRenderer", ks.NAME_DEPTHPEELINGRENDERER = "DepthPeelingRenderer", ks.NAME_POSTPROCESSRENDERPIPELINEMANAGER = "PostProcessRenderPipelineManager", ks.NAME_SPRITE = "Sprite", ks.NAME_SUBSURFACE = "SubSurface", ks.NAME_OUTLINERENDERER = "Outline", ks.NAME_PROCEDURALTEXTURE = "ProceduralTexture", ks.NAME_SHADOWGENERATOR = "ShadowGenerator", ks.NAME_OCTREE = "xps", ks.NAME_PHYSICSENGINE = "PhysicsEngine", ks.NAME_AUDIO = "Audio", ks.NAME_FLUIDRENDERER = "FluidRenderer", ks.NAME_IBLCDFGENERATOR = "iblCDFGenerator", ks.NAME_CLUSTEREDLIGHTING = "ClusteredLighting", ks.STEP_ISREADYFORMESH_EFFECTLAYER = 0, ks.STEP_ISREADYFORMESH_DEPTHRENDERER = 1, ks.STEP_BEFOREEVALUATEACTIVEMESH_BOUNDINGBOXRENDERER = 0, ks.STEP_EVALUATESUBMESH_BOUNDINGBOXRENDERER = 0, ks.STEP_PREACTIVEMESH_BOUNDINGBOXRENDERER = 0, ks.STEP_CAMERADRAWRENDERTARGET_EFFECTLAYER = 1, ks.STEP_BEFORECAMERADRAW_PREPASS = 0, ks.STEP_BEFORECAMERADRAW_EFFECTLAYER = 1, ks.STEP_BEFORECAMERADRAW_LAYER = 2, ks.STEP_BEFORERENDERTARGETDRAW_PREPASS = 0, ks.STEP_BEFORERENDERTARGETDRAW_LAYER = 1, ks.STEP_BEFORERENDERINGMESH_PREPASS = 0, ks.STEP_BEFORERENDERINGMESH_OUTLINE = 1, ks.STEP_AFTERRENDERINGMESH_PREPASS = 0, ks.STEP_AFTERRENDERINGMESH_OUTLINE = 1, ks.STEP_AFTERRENDERINGGROUPDRAW_EFFECTLAYER_DRAW = 0, ks.STEP_AFTERRENDERINGGROUPDRAW_BOUNDINGBOXRENDERER = 1, ks.STEP_BEFORECAMERAUPDATE_SIMPLIFICATIONQUEUE = 0, ks.STEP_BEFORECLEAR_PROCEDURALTEXTURE = 0, ks.STEP_BEFORECLEAR_PREPASS = 1, ks.STEP_BEFORERENDERTARGETCLEAR_PREPASS = 0, ks.STEP_AFTERRENDERTARGETDRAW_PREPASS = 0, ks.STEP_AFTERRENDERTARGETDRAW_LAYER = 1, ks.STEP_AFTERCAMERADRAW_PREPASS = 0, ks.STEP_AFTERCAMERADRAW_EFFECTLAYER = 1, ks.STEP_AFTERCAMERADRAW_LENSFLARESYSTEM = 2, ks.STEP_AFTERCAMERADRAW_EFFECTLAYER_DRAW = 3, ks.STEP_AFTERCAMERADRAW_LAYER = 4, ks.STEP_AFTERCAMERADRAW_FLUIDRENDERER = 5, ks.STEP_AFTERCAMERAPOSTPROCESS_LAYER = 0, ks.STEP_AFTERRENDERTARGETPOSTPROCESS_LAYER = 0, ks.STEP_AFTERRENDER_AUDIO = 0, ks.STEP_GATHERRENDERTARGETS_DEPTHRENDERER = 0, ks.STEP_GATHERRENDERTARGETS_GEOMETRYBUFFERRENDERER = 1, ks.STEP_GATHERRENDERTARGETS_SHADOWGENERATOR = 2, ks.STEP_GATHERRENDERTARGETS_POSTPROCESSRENDERPIPELINEMANAGER = 3, ks.STEP_GATHERACTIVECAMERARENDERTARGETS_DEPTHRENDERER = 0, ks.STEP_GATHERACTIVECAMERARENDERTARGETS_FLUIDRENDERER = 1, ks.STEP_GATHERACTIVECAMERARENDERTARGETS_CLUSTEREDLIGHTING = 2, ks.STEP_POINTERMOVE_SPRITE = 0, ks.STEP_POINTERDOWN_SPRITE = 0, ks.STEP_POINTERUP_SPRITE = 0;
+    class os extends Array {
       constructor(ss) {
         super(...ss)
       }
       static Create() {
-        return Object.create(as.prototype)
+        return Object.create(os.prototype)
       }
-      registerStep(ss, Ms, qs) {
-        let Ps, as = 0;
-        for (; as < this.length; as++) {
-          if (Ps = this[as].index, ss < Ps) break
+      registerStep(ss, Cs, ts) {
+        let ks, os = 0;
+        for (; os < this.length; os++) {
+          if (ks = this[os].index, ss < ks) break
         }
-        this.splice(as, 0, {
+        this.splice(os, 0, {
           index: ss,
-          component: Ms,
-          action: qs.bind(Ms)
+          component: Cs,
+          action: ts.bind(Cs)
         })
       }
       clear() {
@@ -9628,66 +9628,66 @@ export const modules = {
       }
     }
   },
-  43529: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => bs,
-      f: () => gs,
-      i: () => Ps,
-      m: () => as,
-      q: () => Ys
+  43585: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Ps,
+      e: () => Os,
+      h: () => ks,
+      k: () => os,
+      o: () => Es
     });
 
-    function Ps(ss, Ms, qs, Ps, as, Ys) {
-      function bs(ss) {
+    function ks(ss, Cs, ts, ks, os, Es) {
+      function Ps(ss) {
         if (void 0 !== ss && "function" !== typeof ss) throw new TypeError("Function expected");
         return ss
       }
-      for (var gs, vs = Ps.kind, Fs = "getter" === vs ? "get" : "setter" === vs ? "set" : "value", zs = !Ms && ss ? Ps.static ? ss : ss.prototype : null, Xs = Ms || (zs ? Object.getOwnPropertyDescriptor(zs, Ps.name) : {}), ds = !1, os = qs.length - 1; os >= 0; os--) {
-        var Bs = {};
-        for (var Os in Ps) Bs[Os] = "access" === Os ? {} : Ps[Os];
-        for (var Os in Ps.access) Bs.access[Os] = Ps.access[Os];
-        Bs.addInitializer = function(ss) {
-          if (ds) throw new TypeError("Cannot add initializers after decoration has completed");
-          Ys.push(bs(ss || null))
+      for (var Os, zs = ks.kind, hs = "getter" === zs ? "get" : "setter" === zs ? "set" : "value", ps = !Cs && ss ? ks.static ? ss : ss.prototype : null, xs = Cs || (ps ? Object.getOwnPropertyDescriptor(ps, ks.name) : {}), Ds = !1, qs = ts.length - 1; qs >= 0; qs--) {
+        var fs = {};
+        for (var Hs in ks) fs[Hs] = "access" === Hs ? {} : ks[Hs];
+        for (var Hs in ks.access) fs.access[Hs] = ks.access[Hs];
+        fs.addInitializer = function(ss) {
+          if (Ds) throw new TypeError("Cannot add initializers after decoration has completed");
+          Es.push(Ps(ss || null))
         };
-        var is = (0, qs[os])("accessor" === vs ? {
-          get: Xs.get,
-          set: Xs.set
-        } : Xs[Fs], Bs);
-        if ("accessor" === vs) {
-          if (void 0 === is) continue;
-          if (null === is || "object" !== typeof is) throw new TypeError("Object expected");
-          (gs = bs(is.get)) && (Xs.get = gs), (gs = bs(is.set)) && (Xs.set = gs), (gs = bs(is.init)) && as.unshift(gs)
-        } else(gs = bs(is)) && ("field" === vs ? as.unshift(gs) : Xs[Fs] = gs)
+        var Ts = (0, ts[qs])("accessor" === zs ? {
+          get: xs.get,
+          set: xs.set
+        } : xs[hs], fs);
+        if ("accessor" === zs) {
+          if (void 0 === Ts) continue;
+          if (null === Ts || "object" !== typeof Ts) throw new TypeError("Object expected");
+          (Os = Ps(Ts.get)) && (xs.get = Os), (Os = Ps(Ts.set)) && (xs.set = Os), (Os = Ps(Ts.init)) && os.unshift(Os)
+        } else(Os = Ps(Ts)) && ("field" === zs ? os.unshift(Os) : xs[hs] = Os)
       }
-      zs && Object.defineProperty(zs, Ps.name, Xs), ds = !0
+      ps && Object.defineProperty(ps, ks.name, xs), Ds = !0
     }
 
-    function as(ss, Ms, qs) {
-      for (var Ps = arguments.length > 2, as = 0; as < Ms.length; as++) qs = Ps ? Ms[as].call(ss, qs) : Ms[as].call(ss);
-      return Ps ? qs : void 0
+    function os(ss, Cs, ts) {
+      for (var ks = arguments.length > 2, os = 0; os < Cs.length; os++) ts = ks ? Cs[os].call(ss, ts) : Cs[os].call(ss);
+      return ks ? ts : void 0
     }
 
-    function Ys(ss, Ms, qs) {
-      return "symbol" === typeof Ms && (Ms = Ms.description ? "[".concat(Ms.description, "]") : ""), Object.defineProperty(ss, "name", {
+    function Es(ss, Cs, ts) {
+      return "symbol" === typeof Cs && (Cs = Cs.description ? "[".concat(Cs.description, "]") : ""), Object.defineProperty(ss, "name", {
         configurable: !0,
-        value: qs ? "".concat(qs, " ", Ms) : Ms
+        value: ts ? "".concat(ts, " ", Cs) : Cs
       })
     }
     Object.create;
     Object.create;
 
-    function bs(ss, Ms, qs, Ps) {
-      if ("a" === qs && !Ps) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof Ms ? ss !== Ms || !Ps : !Ms.has(ss)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === qs ? Ps : "a" === qs ? Ps.call(ss) : Ps ? Ps.value : Ms.get(ss)
+    function Ps(ss, Cs, ts, ks) {
+      if ("a" === ts && !ks) throw new TypeError("Private accessor was defined without a getter");
+      if ("function" === typeof Cs ? ss !== Cs || !ks : !Cs.has(ss)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return "m" === ts ? ks : "a" === ts ? ks.call(ss) : ks ? ks.value : Cs.get(ss)
     }
 
-    function gs(ss, Ms, qs, Ps, as) {
-      if ("m" === Ps) throw new TypeError("Private method is not writable");
-      if ("a" === Ps && !as) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof Ms ? ss !== Ms || !as : !Ms.has(ss)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === Ps ? as.call(ss, qs) : as ? as.value = qs : Ms.set(ss, qs), qs
+    function Os(ss, Cs, ts, ks, os) {
+      if ("m" === ks) throw new TypeError("Private method is not writable");
+      if ("a" === ks && !os) throw new TypeError("Private accessor was defined without a setter");
+      if ("function" === typeof Cs ? ss !== Cs || !os : !Cs.has(ss)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return "a" === ks ? os.call(ss, ts) : os ? os.value = ts : Cs.set(ss, ts), ts
     }
     "function" === typeof SuppressedError && SuppressedError
   }

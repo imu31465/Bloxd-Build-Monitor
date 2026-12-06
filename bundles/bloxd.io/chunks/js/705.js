@@ -1,17 +1,17 @@
 export const id = 705;
 export const ids = [705];
 export const modules = {
-  67280: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      postprocessVertexShader: () => bs
+  67160: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      postprocessVertexShader: () => Ps
     });
-    var Ps = qs(43379);
-    const as = "postprocessVertexShader",
-      Ys = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    Ps.e.ShadersStore[as] || (Ps.e.ShadersStore[as] = Ys);
-    const bs = {
-      name: as,
-      shader: Ys
+    var ks = ts(43442);
+    const os = "postprocessVertexShader",
+      Es = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    ks.e.ShadersStore[os] || (ks.e.ShadersStore[os] = Es);
+    const Ps = {
+      name: os,
+      shader: Es
     }
   }
 };

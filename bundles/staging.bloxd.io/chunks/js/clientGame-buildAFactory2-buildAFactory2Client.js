@@ -1,183 +1,183 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  39585: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => is,
-      g: () => ts,
-      i: () => os,
-      k: () => Zs,
-      m: () => ds,
-      n: () => Gs,
-      q: () => Ds
+  39694: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ts,
+      d: () => ws,
+      g: () => qs,
+      k: () => As,
+      o: () => Ds,
+      s: () => Xs,
+      u: () => Ms
     });
-    var Ps = qs(36418),
-      as = qs(3841),
-      Ys = qs(3844),
-      bs = qs(10662),
-      gs = qs(1777),
-      vs = qs(39587),
-      Fs = qs(60),
-      zs = qs(74),
-      Xs = qs(1552);
+    var ks = ts(36505),
+      os = ts(3865),
+      Es = ts(3873),
+      Ps = ts(10901),
+      Os = ts(1762),
+      zs = ts(39702),
+      hs = ts(49),
+      ps = ts(66),
+      xs = ts(1516);
 
-    function ds() {
+    function Ds() {
       var ss;
-      return (0, gs.i)(as.g, (0, as.z)()), (0, Xs.jsx)(Xs.Fragment, {
-        children: null === (ss = (0, as.z)()) || void 0 === ss ? void 0 : ss.content
+      return (0, Os.g)(os.i, (0, os.E)()), (0, xs.jsx)(xs.Fragment, {
+        children: null === (ss = (0, os.E)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function os(ss) {
-      var Ms;
+    function qs(ss) {
+      var Cs;
       let {
-        show: qs
+        show: ts
       } = ss;
-      (0, gs.i)(as.g, (0, as.z)());
-      const vs = null === (Ms = (0, as.z)()) || void 0 === Ms ? void 0 : Ms.menu;
-      return (0, Fs.useEffect)((() => {
+      (0, Os.g)(os.i, (0, os.E)());
+      const zs = null === (Cs = (0, os.E)()) || void 0 === Cs ? void 0 : Cs.menu;
+      return (0, hs.useEffect)((() => {
         var ss;
-        qs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ys.o)())
-      }), [qs, vs]), (0, Fs.useEffect)((() => qs ? (0, bs.e)(Ys.x, Ys.c) : void 0), [qs]), (0, Xs.jsx)(Ps.b, {
-        showing: qs,
+        ts || (null === zs || void 0 === zs || null === (ss = zs.onClose) || void 0 === ss || ss.call(zs), (0, Es.p)())
+      }), [ts, zs]), (0, hs.useEffect)((() => ts ? (0, Ps.g)(Es.B, Es.f) : void 0), [ts]), (0, xs.jsx)(ks.b, {
+        showing: ts,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vs || void 0 === vs ? void 0 : vs.content
+        children: null === zs || void 0 === zs ? void 0 : zs.content
       })
     }
-    const Bs = new Map;
+    const fs = new Map;
 
-    function Os(ss) {
-      let Ms = Bs.get(ss);
-      return Ms || (Ms = new vs.c, Bs.set(ss, Ms)), Ms
+    function Hs(ss) {
+      let Cs = fs.get(ss);
+      return Cs || (Cs = new zs.c, fs.set(ss, Cs)), Cs
     }
 
-    function is(ss) {
+    function Ts(ss) {
       let {
-        placement: Ms = "bottom"
+        placement: Cs = "bottom"
       } = ss;
-      const qs = (0, Fs.useRef)(null);
-      return (0, Fs.useLayoutEffect)((() => Os(Ms).claim(qs.current)), [Ms]), (0, Xs.jsx)("div", {
-        ref: qs,
-        id: `clientGameHud-${Ms}`,
+      const ts = (0, hs.useRef)(null);
+      return (0, hs.useLayoutEffect)((() => Hs(Cs).claim(ts.current)), [Cs]), (0, xs.jsx)("div", {
+        ref: ts,
+        id: `clientGameHud-${Cs}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ds(ss) {
-      return (0, vs.e)(Os(ss))
+    function Ms(ss) {
+      return (0, zs.d)(Hs(ss))
     }
 
-    function ts(ss) {
+    function ws(ss) {
       let {
-        children: Ms,
-        placement: qs = "bottom"
+        children: Cs,
+        placement: ts = "bottom"
       } = ss;
-      const Ps = Ds(qs);
-      return Ps ? (0, zs.createPortal)(Ms, Ps) : null
+      const ks = Ms(ts);
+      return ks ? (0, ps.createPortal)(Cs, ks) : null
     }
-    const Gs = new vs.c;
+    const Xs = new zs.c;
 
-    function Zs() {
-      const ss = (0, vs.e)(Gs);
-      return (0, Xs.jsx)("div", {
+    function As() {
+      const ss = (0, zs.d)(Xs);
+      return (0, xs.jsx)("div", {
         className: "ClientGameTopCentre",
         style: null === ss ? void 0 : {
           "--top-hud-floor": `${ss}px`
         },
-        children: (0, Xs.jsx)(is, {
+        children: (0, xs.jsx)(Ts, {
           placement: "topCentre"
         })
       })
     }
   },
-  36418: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys
+  36505: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Es
     });
-    var Ps = qs(5879),
-      as = qs(5881);
+    var ks = ts(5974),
+      os = ts(5982);
 
-    function Ys(ss) {
+    function Es(ss) {
       let {
-        children: Ms,
-        showing: qs,
-        globallyUniqueKey: Ys,
-        alwaysMountChildren: bs = !1,
-        doGameplayStartStopOnShow: gs = !0,
-        keepsMovement: vs = !1
+        children: Cs,
+        showing: ts,
+        globallyUniqueKey: Es,
+        alwaysMountChildren: Ps = !1,
+        doGameplayStartStopOnShow: Os = !0,
+        keepsMovement: zs = !1
       } = ss;
-      return (0, as.c)(!0, qs, Ys, vs), (0, Ps.d)(gs, qs), qs || bs ? Ms : null
+      return (0, os.e)(!0, ts, Es, zs), (0, ks.b)(Os, ts), ts || Ps ? Cs : null
     }
   },
-  10662: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys,
-      e: () => as
+  10901: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es,
+      g: () => os
     });
-    let Ps = null;
-    const as = function(ss) {
-        const Ms = {
+    let ks = null;
+    const os = function(ss) {
+        const Cs = {
           cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Ps = Ms, () => {
-          Ps === Ms && (Ps = null)
+        return ks = Cs, () => {
+          ks === Cs && (ks = null)
         }
       },
-      Ys = () => {
+      Es = () => {
         var ss;
-        return null !== (ss = Ps) && void 0 !== ss && ss.canCycle() ? Ps.cycle : null
+        return null !== (ss = ks) && void 0 !== ss && ss.canCycle() ? ks.cycle : null
       }
   },
-  39765: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => as,
-      g: () => Ys
+  39887: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => os,
+      e: () => Es
     });
-    const Ps = new Map;
+    const ks = new Map;
 
-    function as(ss) {
-      var Ms;
-      return null === ss ? null : null !== (Ms = Ps.get(ss)) && void 0 !== Ms ? Ms : null
+    function os(ss) {
+      var Cs;
+      return null === ss ? null : null !== (Cs = ks.get(ss)) && void 0 !== Cs ? Cs : null
     }
 
-    function Ys(ss, Ms) {
-      return Ps.set(ss, Ms), () => {
-        Ps.get(ss) === Ms && Ps.delete(ss)
+    function Es(ss, Cs) {
+      return ks.set(ss, Cs), () => {
+        ks.get(ss) === Cs && ks.delete(ss)
       }
     }
   },
-  41557: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => bs
+  41638: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Ps
     });
-    var Ps = qs(41565);
-    const as = [0, 0, 0];
-    class Ys {
+    var ks = ts(41647);
+    const os = [0, 0, 0];
+    class Es {
       constructor(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : as;
-        this.pool = ss, this.origin = Ms, this.count = 0, this.free = []
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : os;
+        this.pool = ss, this.origin = Cs, this.count = 0, this.free = []
       }
       take() {
         var ss;
-        const Ms = null !== (ss = this.free.pop()) && void 0 !== ss ? ss : this.count++;
-        return Ms >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, Ms + 1)), this.hide(Ms), Ms
+        const Cs = null !== (ss = this.free.pop()) && void 0 !== ss ? ss : this.count++;
+        return Cs >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, Cs + 1)), this.hide(Cs), Cs
       }
       release(ss) {
         this.hide(ss), this.free.push(ss)
       }
-      write(ss, Ms, qs, as) {
+      write(ss, Cs, ts, os) {
         const {
-          records: Ys
+          records: Es
         } = this.pool, {
-          origin: bs
-        } = this, gs = ss * Ps.e;
-        Ys[gs] = Ms - bs[0], Ys[gs + 1] = qs - bs[1], Ys[gs + 2] = as - bs[2], Ys[gs + Ps.f] = 0, this.pool.markDirty(ss)
+          origin: Ps
+        } = this, Os = ss * ks.b;
+        Es[Os] = Cs - Ps[0], Es[Os + 1] = ts - Ps[1], Es[Os + 2] = os - Ps[2], Es[Os + ks.d] = 0, this.pool.markDirty(ss)
       }
       hide(ss) {
-        this.pool.records[ss * Ps.e + Ps.f] = 1, this.pool.markDirty(ss)
+        this.pool.records[ss * ks.b + ks.d] = 1, this.pool.markDirty(ss)
       }
       commit() {
         this.pool.commit(this.count)
@@ -186,28 +186,28 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class bs {
-      constructor(ss, Ms, qs) {
-        this.api = ss, this.model = Ms, this.initialCapacity = qs, this.kinds = new Map, this.origin = [0, 0, 0]
+    class Ps {
+      constructor(ss, Cs, ts) {
+        this.api = ss, this.model = Cs, this.initialCapacity = ts, this.kinds = new Map, this.origin = [0, 0, 0]
       }
       kindOf(ss) {
-        let Ms = this.kinds.get(ss);
-        if (void 0 === Ms) {
-          const qs = this.api.createInstancePool({
+        let Cs = this.kinds.get(ss);
+        if (void 0 === Cs) {
+          const ts = this.api.createInstancePool({
             ...this.model,
             item: ss
           }, this.initialCapacity);
-          null === qs || void 0 === qs || qs.setOrigin(this.origin[0], this.origin[1], this.origin[2]), Ms = qs && new Ys(qs, this.origin), this.kinds.set(ss, Ms)
+          null === ts || void 0 === ts || ts.setOrigin(this.origin[0], this.origin[1], this.origin[2]), Cs = ts && new Es(ts, this.origin), this.kinds.set(ss, Cs)
         }
-        return Ms
+        return Cs
       }
       follow(ss) {
         const {
-          origin: Ms
+          origin: Cs
         } = this;
-        if (Math.abs(ss[0] - Ms[0]) <= 512 && Math.abs(ss[1] - Ms[1]) <= 512 && Math.abs(ss[2] - Ms[2]) <= 512) return !1;
-        Ms[0] = Math.floor(ss[0]), Ms[1] = Math.floor(ss[1]), Ms[2] = Math.floor(ss[2]);
-        for (const qs of this.kinds.values()) null === qs || void 0 === qs || qs.pool.setOrigin(Ms[0], Ms[1], Ms[2]);
+        if (Math.abs(ss[0] - Cs[0]) <= 512 && Math.abs(ss[1] - Cs[1]) <= 512 && Math.abs(ss[2] - Cs[2]) <= 512) return !1;
+        Cs[0] = Math.floor(ss[0]), Cs[1] = Math.floor(ss[1]), Cs[2] = Math.floor(ss[2]);
+        for (const ts of this.kinds.values()) null === ts || void 0 === ts || ts.pool.setOrigin(Cs[0], Cs[1], Cs[2]);
         return !0
       }
       commit() {
@@ -219,13 +219,13 @@ export const modules = {
       }
     }
   },
-  39587: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      e: () => Ys
+  39702: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => os,
+      d: () => Es
     });
-    var Ps = qs(60);
-    class as {
+    var ks = ts(49);
+    class os {
       constructor() {
         this.value = null, this.listeners = new Set
       }
@@ -250,22 +250,22 @@ export const modules = {
       }
     }
 
-    function Ys(ss) {
-      const [Ms, qs] = (0, Ps.useState)((() => ss.get()));
-      return (0, Ps.useEffect)((() => (qs(ss.get()), ss.subscribe((() => {
-        qs(ss.get())
-      })))), [ss]), Ms
+    function Es(ss) {
+      const [Cs, ts] = (0, ks.useState)((() => ss.get()));
+      return (0, ks.useEffect)((() => (ts(ss.get()), ss.subscribe((() => {
+        ts(ss.get())
+      })))), [ss]), Cs
     }
   },
-  41520: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ys,
-      g: () => Bs
+  41576: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Es,
+      f: () => fs
     });
-    var Ps = qs(902),
-      as = qs(40692);
-    const Ys = 1.2,
-      bs = {
+    var ks = ts(831),
+      os = ts(40721);
+    const Es = 1.2,
+      Ps = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -277,10 +277,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Wb: .5,
-        sYs: !1
+        YP: .5,
+        MEs: !1
       },
-      gs = {
+      Os = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -291,24 +291,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Wb: .5,
-        sYs: !1
+        YP: .5,
+        MEs: !1
       },
-      vs = {
+      zs = {
         physicsBodyDimensions: {
-          width: Ps.f.oi,
-          height: Ps.f.Bi
+          width: ks.f.gM,
+          height: ks.f.yM
         },
         hitBoxDimensions: {
-          width: Ps.f.oi + .4,
-          height: Ps.f.Bi + .6
+          width: ks.f.gM + .4,
+          height: ks.f.yM + .6
         },
-        eyeHeight: Ps.f.Bi * Ps.f.playerEyeToHeightRatio,
-        rideHeight: Ps.f.Bi - .3,
-        Wb: .5,
-        sYs: !1
+        eyeHeight: ks.f.yM * ks.f.playerEyeToHeightRatio,
+        rideHeight: ks.f.yM - .3,
+        YP: .5,
+        MEs: !1
       },
-      Fs = {
+      hs = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -319,10 +319,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        Wb: .5,
-        sYs: !1
+        YP: .5,
+        MEs: !1
       },
-      zs = {
+      ps = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -333,10 +333,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        Wb: .5,
-        sYs: !1
+        YP: .5,
+        MEs: !1
       },
-      Xs = {
+      xs = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -347,10 +347,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        Wb: .5,
-        sYs: !1
+        YP: .5,
+        MEs: !1
       },
-      ds = {
+      Ds = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -361,24 +361,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        Wb: .5,
-        sYs: !1
+        YP: .5,
+        MEs: !1
       },
-      os = {
+      qs = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: Ps.f.oi,
-            height: Ps.f.Bi
+            width: ks.f.gM,
+            height: ks.f.yM
           },
           hitBoxDimensions: {
-            width: Ps.f.oi + .4,
-            height: Ps.f.Bi + .6
+            width: ks.f.gM + .4,
+            height: ks.f.yM + .6
           },
-          eyeHeight: Ps.f.Bi * Ps.f.playerEyeToHeightRatio,
-          rideHeight: Ps.f.Bi - .1,
-          Wb: as.f.Wb,
-          sYs: !0
+          eyeHeight: ks.f.yM * ks.f.playerEyeToHeightRatio,
+          rideHeight: ks.f.yM - .1,
+          YP: os.d.YP,
+          MEs: !0
         },
         Pig: {
           poseNameRise: {
@@ -394,8 +394,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -408,8 +408,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -422,8 +422,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -436,23 +436,23 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         Camel: {
-          modelScale: Ys,
+          modelScale: Es,
           physicsBodyDimensions: {
-            width: .5 * Ys,
-            height: 2.1 * Ys
+            width: .5 * Es,
+            height: 2.1 * Es
           },
           hitBoxDimensions: {
-            width: 1.6 * Ys,
-            height: 2.3 * Ys
+            width: 1.6 * Es,
+            height: 2.3 * Es
           },
-          eyeHeight: 2.1 * Ys,
-          rideHeight: 1.5 * Ys,
-          Wb: .5,
-          sYs: !1
+          eyeHeight: 2.1 * Es,
+          rideHeight: 1.5 * Es,
+          YP: .5,
+          MEs: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -465,37 +465,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
-        "Cave Golem": bs,
+        "Cave Golem": Ps,
         "Draugr Zombie": {
-          ...vs,
+          ...zs,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": vs,
-        "Frost Golem": bs,
+        "Draugr Skeleton": zs,
+        "Frost Golem": Ps,
         "Frost Zombie": {
-          ...vs,
+          ...zs,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": vs,
+        "Frost Skeleton": zs,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: Ps.f.oi,
-            height: Ps.f.Bi
+            width: ks.f.gM,
+            height: ks.f.yM
           },
           hitBoxDimensions: {
-            width: Ps.f.oi + .4,
+            width: ks.f.gM + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
-        Wolf: Fs,
-        Bear: zs,
+        Wolf: hs,
+        Bear: ps,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -507,10 +507,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
-        Stag: Xs,
+        Stag: xs,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -522,10 +522,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
-        Gorilla: ds,
+        Gorilla: Ds,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -537,16 +537,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
-        "Draugr Huntress": vs,
-        "Magma Golem": bs,
-        "Spirit Golem": bs,
-        "Spirit Wolf": Fs,
-        "Spirit Bear": zs,
-        "Spirit Stag": Xs,
-        "Spirit Gorilla": ds,
+        "Draugr Huntress": zs,
+        "Magma Golem": Ps,
+        "Spirit Golem": Ps,
+        "Spirit Wolf": hs,
+        "Spirit Bear": ps,
+        "Spirit Stag": xs,
+        "Spirit Gorilla": Ds,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -558,8 +558,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -573,8 +573,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -587,22 +587,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: Ps.f.oi,
-            height: Ps.f.Bi
+            width: ks.f.gM,
+            height: ks.f.yM
           },
           hitBoxDimensions: {
-            width: Ps.f.oi + .4,
-            height: Ps.f.Bi + .6
+            width: ks.f.gM + .4,
+            height: ks.f.yM + .6
           },
-          eyeHeight: Ps.f.Bi * Ps.f.playerEyeToHeightRatio,
-          rideHeight: Ps.f.Bi - .1,
-          Wb: .5,
-          sYs: !1
+          eyeHeight: ks.f.yM * ks.f.playerEyeToHeightRatio,
+          rideHeight: ks.f.yM - .1,
+          YP: .5,
+          MEs: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -615,22 +615,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: Ps.f.oi,
-            height: Ps.f.Bi
+            width: ks.f.gM,
+            height: ks.f.yM
           },
           hitBoxDimensions: {
-            width: Ps.f.oi + .4,
-            height: Ps.f.Bi + .6
+            width: ks.f.gM + .4,
+            height: ks.f.yM + .6
           },
-          eyeHeight: Ps.f.Bi * Ps.f.playerEyeToHeightRatio,
-          rideHeight: Ps.f.Bi - .1,
-          Wb: .5,
-          sYs: !1
+          eyeHeight: ks.f.yM * ks.f.playerEyeToHeightRatio,
+          rideHeight: ks.f.yM - .1,
+          YP: .5,
+          MEs: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -643,8 +643,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -657,8 +657,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -671,8 +671,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -685,8 +685,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -699,8 +699,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -713,8 +713,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -727,8 +727,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -741,16 +741,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         Zombie: {
-          ...vs,
+          ...zs,
           defaultPose: "zombie"
         },
-        Skeleton: vs,
+        Skeleton: zs,
         Mummy: {
-          ...vs,
+          ...zs,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -764,8 +764,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -778,8 +778,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -792,8 +792,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -806,8 +806,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -820,8 +820,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -835,17 +835,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         },
-        "Iron Guardian": gs,
-        "Gold Guardian": gs,
-        "Diamond Guardian": gs,
-        "Moonstone Guardian": gs,
-        "Iron Goofy Golem": gs,
-        "Gold Goofy Golem": gs,
-        "Diamond Goofy Golem": gs,
-        "Moonstone Goofy Golem": gs,
+        "Iron Guardian": Os,
+        "Gold Guardian": Os,
+        "Diamond Guardian": Os,
+        "Moonstone Guardian": Os,
+        "Iron Goofy Golem": Os,
+        "Gold Goofy Golem": Os,
+        "Diamond Goofy Golem": Os,
+        "Moonstone Goofy Golem": Os,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -858,52 +858,52 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          Wb: .5,
-          sYs: !1
+          YP: .5,
+          MEs: !1
         }
       };
 
-    function Bs(ss) {
-      return os[ss]
+    function fs(ss) {
+      return qs[ss]
     }
   },
-  41480: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      D: () => os,
-      F: () => Qs,
-      I: () => Ws,
-      L: () => Us,
-      O: () => Zs,
-      S: () => ds,
-      T: () => Os,
-      U: () => Ds,
-      V: () => as,
-      d: () => zs,
-      h: () => vs,
-      l: () => Gs,
-      p: () => Fs,
-      r: () => gs,
-      v: () => bs,
-      z: () => Ys
+  41533: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      B: () => As,
+      F: () => Ds,
+      I: () => Hs,
+      K: () => Ms,
+      O: () => os,
+      c: () => ps,
+      g: () => zs,
+      h: () => Xs,
+      i: () => hs,
+      l: () => Os,
+      m: () => Ps,
+      o: () => Es,
+      r: () => qs,
+      s: () => us,
+      v: () => ns,
+      x: () => Ss
     });
-    var Ps = qs(11363);
+    var ks = ts(11640);
 
-    function as(ss) {
+    function os(ss) {
       return Math.floor(ss).toLocaleString("en-US")
     }
-    const Ys = 2e3,
-      bs = .005,
-      gs = .001,
-      vs = 2,
-      Fs = "Fluid Tank",
-      zs = "Coolant Mixer",
-      Xs = 144;
+    const Es = 2e3,
+      Ps = .005,
+      Os = .001,
+      zs = 2,
+      hs = "Fluid Tank",
+      ps = "Coolant Mixer",
+      xs = 144;
 
-    function ds(ss) {
-      const Ms = ss.split("|")[0];
-      return (0, Ps.k)(Ms) ? Ms === Ps.b ? "cryo" : "water" : null
+    function Ds(ss) {
+      const Cs = ss.split("|")[0];
+      return (0, ks.i)(Cs) ? Cs === ks.e ? "cryo" : "water" : null
     }
-    const os = [
+    const qs = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -911,43 +911,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Bs = 63;
+      fs = 63;
 
-    function Os(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const qs = Ms ? function(ss, Ms, qs) {
-        const Ps = os.findIndex((Ps => {
-          let [as, Ys, bs] = Ps;
-          return as === ss && Ys === Ms && bs === qs
+    function Hs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const ts = Cs ? function(ss, Cs, ts) {
+        const ks = qs.findIndex((ks => {
+          let [os, Es, Ps] = ks;
+          return os === ss && Es === Cs && Ps === ts
         }));
-        return Ps < 0 ? 0 : 1 << Ps
-      }(Ms[0], Ms[1], Ms[2]) : 0;
+        return ks < 0 ? 0 : 1 << ks
+      }(Cs[0], Cs[1], Cs[2]) : 0;
       return "maker" === ss ? {
         kind: ss,
-        faces: qs
+        faces: ts
       } : "user" === ss ? {
         kind: ss,
-        faces: Bs & ~qs
+        faces: fs & ~ts
       } : {
         kind: ss,
-        faces: Bs
+        faces: fs
       }
     }
 
-    function is(ss) {
+    function Ts(ss) {
       return "pipe" === ss || "tank" === ss || "maker" === ss
     }
 
-    function Ds(ss, Ms, qs) {
-      return 0 !== (ss.faces & 1 << qs) && 0 !== (Ms.faces & 1 << (1 ^ qs)) && (is(ss.kind) || is(Ms.kind))
+    function Ms(ss, Cs, ts) {
+      return 0 !== (ss.faces & 1 << ts) && 0 !== (Cs.faces & 1 << (1 ^ ts)) && (Ts(ss.kind) || Ts(Cs.kind))
     }
-    const ts = (ss, Ms, qs, Ps) => ({
+    const ws = (ss, Cs, ts, ks) => ({
         input: ss,
-        inputAmount: Ps,
-        output: Ms,
-        outputAmount: qs
+        inputAmount: ks,
+        output: Cs,
+        outputAmount: ts
       }),
-      Gs = {
+      Xs = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -966,7 +966,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [ts("Uranium Grit", "Uranium Pellet", 1, 12), ts("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [ws("Uranium Grit", "Uranium Pellet", 1, 12), ws("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -987,32 +987,32 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [ts("Biomass", "", 0, 1)],
+          recipes: [ws("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: Xs,
+          cryoMade: xs,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Zs(ss, Ms) {
-      return 1e3 * (null !== Ms && void 0 !== Ms ? Ms : 0) / ss.opMs
+    function As(ss, Cs) {
+      return 1e3 * (null !== Cs && void 0 !== Cs ? Cs : 0) / ss.opMs
     }
 
-    function Us(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const qs = Zs(Gs["Coolant Mixer"], Xs) * Ms;
-      return ss <= 0 ? 0 : Math.ceil(ss / qs - 1e-9)
+    function Ss(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const ts = As(Xs["Coolant Mixer"], xs) * Cs;
+      return ss <= 0 ? 0 : Math.ceil(ss / ts - 1e-9)
     }
-    const Qs = "baf2Water",
-      Ws = "baf2WaterRequest"
+    const us = "baf2Water",
+      ns = "baf2WaterRequest"
   },
-  40030: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps
+  40139: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    const Ps = {
+    const ks = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1172,35 +1172,35 @@ export const modules = {
       }
     }
   },
-  41477: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => cs,
-      g: () => Zs,
-      k: () => Gs
+  41526: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ls,
+      f: () => As,
+      h: () => Xs
     });
-    var Ps = qs(11282),
-      as = qs(11308),
-      Ys = qs(11363),
-      bs = qs(41480),
-      gs = qs(11354);
-    const vs = (0, bs.T)("pipe"),
-      Fs = (0, bs.T)("tank"),
-      zs = (0, bs.T)("port"),
-      Xs = "Reactor Port";
+    var ks = ts(11557),
+      os = ts(11573),
+      Es = ts(11640),
+      Ps = ts(41533),
+      Os = ts(11631);
+    const zs = (0, Ps.I)("pipe"),
+      hs = (0, Ps.I)("tank"),
+      ps = (0, Ps.I)("port"),
+      xs = "Reactor Port";
 
-    function ds(ss, Ms, qs) {
-      const Ps = new Set([Ys.e, Ys.b, Xs, ...Ms, ...qs, ...ss ? [bs.p] : []]);
+    function Ds(ss, Cs, ts) {
+      const ks = new Set([Es.f, Es.e, xs, ...Cs, ...ts, ...ss ? [Ps.i] : []]);
       return {
-        makers: new Set(Ms),
-        roots: Ps
+        makers: new Set(Cs),
+        roots: ks
       }
     }
-    const os = {
-        water: ds(!0, ["Condenser"], ["Centrifuge", "Synthesizer", bs.d]),
-        cryo: ds(!1, [bs.d], [])
+    const qs = {
+        water: Ds(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Ps.c]),
+        cryo: Ds(!1, [Ps.c], [])
       },
-      Bs = new Set([...os.water.roots, ...os.cryo.roots]),
-      Os = {
+      fs = new Set([...qs.water.roots, ...qs.cryo.roots]),
+      Hs = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -1208,117 +1208,117 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      is = as.g.map((ss => Os[ss])),
-      Ds = is.map((ss => {
-        let [Ms, qs, Ps] = ss;
-        return bs.D.findIndex((ss => {
-          let [as, Ys, bs] = ss;
-          return as === Ms && Ys === qs && bs === Ps
+      Ts = os.f.map((ss => Hs[ss])),
+      Ms = Ts.map((ss => {
+        let [Cs, ts, ks] = ss;
+        return Ps.r.findIndex((ss => {
+          let [os, Es, Ps] = ss;
+          return os === Cs && Es === ts && Ps === ks
         }))
       }));
 
-    function ts(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const qs = Ps.i[ss],
-        as = null === qs || void 0 === qs ? void 0 : qs.meta.rootName,
-        ds = os[Ms];
-      if (!as || !ds.roots.has(as)) return null;
-      if ((0, Ys.k)(as)) return (0, bs.S)(qs.name) === Ms ? vs : null;
-      if (as === bs.p) return Fs;
-      if (as === Xs) return qs.name.endsWith("|Water") ? zs : null;
-      const [Bs, Os] = gs.g[(qs.meta.rot || 1) - 1];
-      return (0, bs.T)(ds.makers.has(as) ? "maker" : "user", [-Bs, 0, -Os])
+    function ws(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const ts = ks.g[ss],
+        os = null === ts || void 0 === ts ? void 0 : ts.meta.rootName,
+        Ds = qs[Cs];
+      if (!os || !Ds.roots.has(os)) return null;
+      if ((0, Es.i)(os)) return (0, Ps.F)(ts.name) === Cs ? zs : null;
+      if (os === Ps.i) return hs;
+      if (os === xs) return ts.name.endsWith("|Water") ? ps : null;
+      const [fs, Hs] = Os.f[(ts.meta.rot || 1) - 1];
+      return (0, Ps.I)(Ds.makers.has(os) ? "maker" : "user", [-fs, 0, -Hs])
     }
 
-    function Gs(ss, Ms, qs, as) {
-      let Ys = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function Xs(ss, Cs, ts, os) {
+      let Es = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: gs
-      } = os[Ys];
-      return is.some(((Fs, zs) => {
-        var Xs, ds;
-        let [os, Bs, Os] = Fs;
-        const is = ss(Ms + os, qs + Bs, as + Os),
-          Gs = ts(is, Ys);
-        return null !== Gs && gs.has(null !== (Xs = null === (ds = Ps.i[is]) || void 0 === ds ? void 0 : ds.meta.rootName) && void 0 !== Xs ? Xs : "") && !(0, bs.U)(vs, Gs, Ds[zs])
+        makers: Os
+      } = qs[Es];
+      return Ts.some(((hs, ps) => {
+        var xs, Ds;
+        let [qs, fs, Hs] = hs;
+        const Ts = ss(Cs + qs, ts + fs, os + Hs),
+          Xs = ws(Ts, Es);
+        return null !== Xs && Os.has(null !== (xs = null === (Ds = ks.g[Ts]) || void 0 === Ds ? void 0 : Ds.meta.rootName) && void 0 !== xs ? xs : "") && !(0, Ps.K)(zs, Xs, Ms[ps])
       }))
     }
 
-    function Zs(ss) {
-      const Ms = Ps.i[ss];
-      return Ms ? (0, bs.S)(Ms.name) : null
+    function As(ss) {
+      const Cs = ks.g[ss];
+      return Cs ? (0, Ps.F)(Cs.name) : null
     }
-    let Us = null;
+    let Ss = null;
 
-    function Qs(ss) {
-      if (!Us) {
-        Us = new Map;
+    function us(ss) {
+      if (!Ss) {
+        Ss = new Map;
         for (const ss of ["water", "cryo"])
-          for (let Ms = 0; Ms < 64; Ms++)
-            for (const qs of [!1, !0]) Us.set((0, Ys.n)(ss, Ms, qs), {
-              Eo: ss,
-              mask: Ms,
-              full: qs
+          for (let Cs = 0; Cs < 64; Cs++)
+            for (const ts of [!1, !0]) Ss.set((0, Es.k)(ss, Cs, ts), {
+              Jq: ss,
+              mask: Cs,
+              full: ts
             })
       }
-      return Us.get(ss)
+      return Ss.get(ss)
     }
-    const Ws = new Map(Array.from({
-      length: Ys.h + 1
-    }, ((ss, Ms) => [(0, Ys.p)(Ms), Ms])));
+    const ns = new Map(Array.from({
+      length: Es.h + 1
+    }, ((ss, Cs) => [(0, Es.n)(Cs), Cs])));
 
-    function Es(ss, Ms, qs, as, Ys, bs) {
-      return is.some(((gs, vs) => {
-        var Fs, zs, Xs;
-        let [ds, os, Bs] = gs;
-        if (0 === (bs >> vs & 1)) return !1;
-        const Os = null !== (Fs = null === (zs = Ps.i[ss(Ms + ds, qs + os, as + Bs)]) || void 0 === zs ? void 0 : zs.name) && void 0 !== Fs ? Fs : "",
-          is = Qs(Os);
-        return is ? is.Eo === Ys && is.full : (null !== (Xs = function(ss) {
-          var Ms;
-          return null !== (Ms = Ws.get(ss)) && void 0 !== Ms ? Ms : null
-        }(Os)) && void 0 !== Xs ? Xs : 0) > 0
+    function vs(ss, Cs, ts, os, Es, Ps) {
+      return Ts.some(((Os, zs) => {
+        var hs, ps, xs;
+        let [Ds, qs, fs] = Os;
+        if (0 === (Ps >> zs & 1)) return !1;
+        const Hs = null !== (hs = null === (ps = ks.g[ss(Cs + Ds, ts + qs, os + fs)]) || void 0 === ps ? void 0 : ps.name) && void 0 !== hs ? hs : "",
+          Ts = us(Hs);
+        return Ts ? Ts.Jq === Es && Ts.full : (null !== (xs = function(ss) {
+          var Cs;
+          return null !== (Cs = ns.get(ss)) && void 0 !== Cs ? Cs : null
+        }(Hs)) && void 0 !== xs ? xs : 0) > 0
       }))
     }
-    class cs {
+    class ls {
       constructor() {
-        this.reshapeOffsets = is
+        this.reshapeOffsets = Ts
       }
       handles(ss) {
-        return null !== Zs(ss)
+        return null !== As(ss)
       }
       affects(ss) {
-        var Ms, qs;
-        return Bs.has(null !== (Ms = null === (qs = Ps.i[ss]) || void 0 === qs ? void 0 : qs.meta.rootName) && void 0 !== Ms ? Ms : "")
+        var Cs, ts;
+        return fs.has(null !== (Cs = null === (ts = ks.g[ss]) || void 0 === ts ? void 0 : ts.meta.rootName) && void 0 !== Cs ? Cs : "")
       }
       placedBy(ss) {
-        var Ms;
-        return (null === (Ms = Ps.i[ss]) || void 0 === Ms ? void 0 : Ms.meta.rootName) === Ys.b ? Ys.e : null
+        var Cs;
+        return (null === (Cs = ks.g[ss]) || void 0 === Cs ? void 0 : Cs.meta.rootName) === Es.e ? Es.f : null
       }
-      shape(ss, Ms, qs, as, gs, Fs) {
-        var zs, Xs, ds;
-        const os = null !== (zs = null === (Xs = Ps.i[gs]) || void 0 === Xs ? void 0 : Xs.name) && void 0 !== zs ? zs : "",
-          Bs = Fs || os !== Ys.e ? null !== (ds = (0, bs.S)(os)) && void 0 !== ds ? ds : "water" : function(ss, Ms, qs, Ps) {
-            return is.some(((as, Ys) => {
-              let [gs, Fs, zs] = as;
-              const Xs = ts(ss(Ms + gs, qs + Fs, Ps + zs), "cryo");
-              return null !== Xs && "port" !== Xs.kind && (0, bs.U)(vs, Xs, Ds[Ys])
+      shape(ss, Cs, ts, os, Os, hs) {
+        var ps, xs, Ds;
+        const qs = null !== (ps = null === (xs = ks.g[Os]) || void 0 === xs ? void 0 : xs.name) && void 0 !== ps ? ps : "",
+          fs = hs || qs !== Es.f ? null !== (Ds = (0, Ps.F)(qs)) && void 0 !== Ds ? Ds : "water" : function(ss, Cs, ts, ks) {
+            return Ts.some(((os, Es) => {
+              let [Os, hs, ps] = os;
+              const xs = ws(ss(Cs + Os, ts + hs, ks + ps), "cryo");
+              return null !== xs && "port" !== xs.kind && (0, Ps.K)(zs, xs, Ms[Es])
             })) ? "cryo" : "water"
-          }(ss, Ms, qs, as),
-          Os = function(ss, Ms, qs, Ps) {
-            let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Ys = 0;
-            return is.forEach(((gs, Fs) => {
-              let [zs, Xs, ds] = gs;
-              const os = ts(ss(Ms + zs, qs + Xs, Ps + ds), as);
-              os && (0, bs.U)(vs, os, Ds[Fs]) && (Ys |= 1 << Fs)
-            })), Ys
-          }(ss, Ms, qs, as, Bs),
-          Gs = Fs ? function(ss) {
-            var Ms;
-            return !0 === (null === (Ms = Qs(ss)) || void 0 === Ms ? void 0 : Ms.full)
-          }(os) : Es(ss, Ms, qs, as, Bs, Os);
-        return (0, Ps.m)((0, Ys.n)(Bs, Os, Gs))
+          }(ss, Cs, ts, os),
+          Hs = function(ss, Cs, ts, ks) {
+            let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Es = 0;
+            return Ts.forEach(((Os, hs) => {
+              let [ps, xs, Ds] = Os;
+              const qs = ws(ss(Cs + ps, ts + xs, ks + Ds), os);
+              qs && (0, Ps.K)(zs, qs, Ms[hs]) && (Es |= 1 << hs)
+            })), Es
+          }(ss, Cs, ts, os, fs),
+          Xs = hs ? function(ss) {
+            var Cs;
+            return !0 === (null === (Cs = us(ss)) || void 0 === Cs ? void 0 : Cs.full)
+          }(qs) : vs(ss, Cs, ts, os, fs, Hs);
+        return (0, ks.k)((0, Es.k)(fs, Hs, Xs))
       }
     }
   }

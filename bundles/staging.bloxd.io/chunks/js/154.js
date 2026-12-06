@@ -1,144 +1,144 @@
 export const id = 154;
 export const ids = [154, 328];
 export const modules = {
-  44034: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => ds,
-      installListedShaderPack: () => Xs
+  44060: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Ds,
+      installListedShaderPack: () => xs
     });
-    var Ps = qs(8277),
-      as = qs(4472),
-      Ys = qs(1480),
-      bs = qs(8328),
-      gs = qs(4464),
-      vs = qs(4458),
-      Fs = qs(8366),
-      zs = qs(8355);
-    async function Xs(ss) {
-      const Ms = await (0, bs.loadPageShaderPackCompiler)();
-      if (null === Ms) return {
+    var ks = ts(8486),
+      os = ts(4560),
+      Es = ts(1438),
+      Ps = ts(8550),
+      Os = ts(4557),
+      zs = ts(4548),
+      hs = ts(8592),
+      ps = ts(8579);
+    async function xs(ss) {
+      const Cs = await (0, Ps.loadPageShaderPackCompiler)();
+      if (null === Cs) return {
         kind: "failed",
         reason: "compiler"
       };
-      const qs = await ds(ss, Ms);
-      return "failed" === qs.kind ? qs : await (0, Fs.saveShaderPack)(qs.stored, Ms) ? ((0, vs.e)(), qs) : {
+      const ts = await Ds(ss, Cs);
+      return "failed" === ts.kind ? ts : await (0, hs.saveShaderPack)(ts.stored, Cs) ? ((0, zs.h)(), ts) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function ds(ss, Ms) {
-      const qs = await async function(ss) {
+    async function Ds(ss, Cs) {
+      const ts = await async function(ss) {
         let {
-          packId: Ms,
-          sourceHash: qs
+          packId: Cs,
+          sourceHash: ts
         } = ss;
         try {
-          const ss = await fetch(`${Ys.clientSideServerUrls.s3Url}/${(0,Ps.Q)(Ms,qs)}`, {
+          const ss = await fetch(`${Es.clientSideServerUrls.s3Url}/${(0,ks.O)(Cs,ts)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!ss.ok) return console.error(`Failed to download shader pack ${Ms} (${ss.status})`), null;
-          const as = await ss.json();
-          return "object" !== typeof as || null === as ? (console.error(`Shader pack ${Ms}'s source isn't an object`), null) : as
-        } catch (as) {
-          return console.error(`Failed to download shader pack ${Ms}`, as), null
+          if (!ss.ok) return console.error(`Failed to download shader pack ${Cs} (${ss.status})`), null;
+          const os = await ss.json();
+          return "object" !== typeof os || null === os ? (console.error(`Shader pack ${Cs}'s source isn't an object`), null) : os
+        } catch (os) {
+          return console.error(`Failed to download shader pack ${Cs}`, os), null
         }
       }(ss);
-      if (null === qs) return {
+      if (null === ts) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: bs,
-        keepCircleShadows: vs
-      } = qs;
-      if (!(0, gs.g)(bs)) return {
+        apiVersion: Ps,
+        keepCircleShadows: zs
+      } = ts;
+      if (!(0, Os.g)(Ps)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const Xs = (0, as.w)(qs.files);
-      if ("string" === typeof Xs) return console.error(`A listed shader pack breaks the pack rules: ${Xs}`), {
+      const xs = (0, os.v)(ts.files);
+      if ("string" === typeof xs) return console.error(`A listed shader pack breaks the pack rules: ${xs}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const ds = await (0, zs.g)(Ms, Xs, !1);
-      if (!1 === (null === ds || void 0 === ds ? void 0 : ds.ok)) return {
+      const Ds = await (0, ps.g)(Cs, xs, !1);
+      if (!1 === (null === Ds || void 0 === Ds ? void 0 : Ds.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const os = {
-        manifest: (0, Ps.p)(ss, {
-          apiVersion: bs,
-          keepCircleShadows: vs
+      const qs = {
+        manifest: (0, ks.q)(ss, {
+          apiVersion: Ps,
+          keepCircleShadows: zs
         }),
-        files: Xs
+        files: xs
       };
       return {
         kind: "loaded",
-        stored: (0, Fs.toStoredShaderPack)(os, ds, {
+        stored: (0, hs.toStoredShaderPack)(qs, Ds, {
           packId: ss.packId,
           sourceHash: ss.sourceHash
         })
       }
     }
   },
-  56027: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      followListingUpdates: () => Bs
+  55981: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      followListingUpdates: () => fs
     });
-    var Ps = qs(110),
-      as = qs(25),
-      Ys = qs(1831),
-      bs = qs(1377),
-      gs = qs(8328),
-      vs = qs(4464),
-      Fs = qs(4458),
-      zs = qs(44034),
-      Xs = qs(8366),
-      ds = qs(4481);
-    const os = ["apiVersion", "invalid", "errors"];
-    async function Bs(ss, Ms) {
-      const qs = await bs.userContextManager.getCurrentUserContext(),
-        Bs = await Ys.e.getShaderPackVersions(qs, [Ms.packId]),
-        Os = function(ss, Ms, qs) {
-          var Ps;
-          if (void 0 === qs || "unlisted" === qs.status) return {
+    var ks = ts(110),
+      os = ts(12),
+      Es = ts(1824),
+      Ps = ts(1350),
+      Os = ts(8550),
+      zs = ts(4557),
+      hs = ts(4548),
+      ps = ts(44060),
+      xs = ts(8592),
+      Ds = ts(4570);
+    const qs = ["apiVersion", "invalid", "errors"];
+    async function fs(ss, Cs) {
+      const ts = await Ps.userContextManager.getCurrentUserContext(),
+        fs = await Es.e.getShaderPackVersions(ts, [Cs.packId]),
+        Hs = function(ss, Cs, ts) {
+          var ks;
+          if (void 0 === ts || "unlisted" === ts.status) return {
             kind: "none"
           };
-          if ("banned" === qs.status) return {
+          if ("banned" === ts.status) return {
             kind: "remove"
           };
-          if (!(0, vs.g)(qs.apiVersion)) return {
+          if (!(0, zs.g)(ts.apiVersion)) return {
             kind: "none"
           };
           const {
-            sourceHash: as,
-            name: Ys,
-            ownerName: bs,
-            description: gs
-          } = qs;
-          return as !== Ms.sourceHash && as !== Ms.rejectedSourceHash ? {
+            sourceHash: os,
+            name: Es,
+            ownerName: Ps,
+            description: Os
+          } = ts;
+          return os !== Cs.sourceHash && os !== Cs.rejectedSourceHash ? {
             kind: "update",
-            sourceHash: as,
-            name: Ys,
-            ownerName: bs,
-            description: gs
-          } : Ys !== ss.manifest.name || bs !== ss.manifest.author || (gs || null) !== (null !== (Ps = ss.manifest.description) && void 0 !== Ps ? Ps : null) ? {
+            sourceHash: os,
+            name: Es,
+            ownerName: Ps,
+            description: Os
+          } : Es !== ss.manifest.name || Ps !== ss.manifest.author || (Os || null) !== (null !== (ks = ss.manifest.description) && void 0 !== ks ? ks : null) ? {
             kind: "rename",
-            name: Ys,
-            ownerName: bs,
-            description: gs
+            name: Es,
+            ownerName: Ps,
+            description: Os
           } : {
             kind: "none"
           }
-        }(ss, Ms, (0, Ps.b)(Bs, Ms.packId));
-      if ("update" === Os.kind && "landingPage" !== as.d.get("gameState")) return !1;
-      const is = "update" === Os.kind || "rename" === Os.kind,
-        Ds = is ? await (0, gs.loadPageShaderPackCompiler)() : null;
-      if (is && null === Ds) return console.warn(`Didn't follow shader pack ${Ms.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const ts = await async function(ss, Ms, qs, Ps) {
-        switch (qs.kind) {
+        }(ss, Cs, (0, ks.b)(fs, Cs.packId));
+      if ("update" === Hs.kind && "landingPage" !== os.c.get("gameState")) return !1;
+      const Ts = "update" === Hs.kind || "rename" === Hs.kind,
+        Ms = Ts ? await (0, Os.loadPageShaderPackCompiler)() : null;
+      if (Ts && null === Ms) return console.warn(`Didn't follow shader pack ${Cs.packId}'s listing: the shader pack compiler couldn't load`), !0;
+      const ws = await async function(ss, Cs, ts, ks) {
+        switch (ts.kind) {
           case "none":
             return;
           case "remove":
@@ -147,64 +147,64 @@ export const modules = {
             return {
               ...ss, manifest: {
                 ...ss.manifest,
-                name: qs.name,
-                author: qs.ownerName,
-                description: qs.description || null
+                name: ts.name,
+                author: ts.ownerName,
+                description: ts.description || null
               }
             };
           case "update": {
-            if (null === Ps) return;
+            if (null === ks) return;
             const {
-              sourceHash: as,
-              name: Ys,
-              ownerName: bs,
-              description: gs
-            } = qs, vs = await (0, zs.e)({
-              packId: Ms.packId,
-              sourceHash: as,
-              name: Ys,
-              ownerName: bs,
-              description: gs
-            }, Ps);
-            if ("loaded" === vs.kind && null !== vs.stored.validation) return vs.stored;
-            const Fs = "failed" === vs.kind ? vs.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${Ms.packId}: ${Fs}`), "failed" === vs.kind && os.includes(vs.reason) ? {
+              sourceHash: os,
+              name: Es,
+              ownerName: Ps,
+              description: Os
+            } = ts, zs = await (0, ps.c)({
+              packId: Cs.packId,
+              sourceHash: os,
+              name: Es,
+              ownerName: Ps,
+              description: Os
+            }, ks);
+            if ("loaded" === zs.kind && null !== zs.stored.validation) return zs.stored;
+            const hs = "failed" === zs.kind ? zs.reason : "no WebGPU device could check it";
+            return console.warn(`Didn't update shader pack ${Cs.packId}: ${hs}`), "failed" === zs.kind && qs.includes(zs.reason) ? {
               ...ss,
               listing: {
-                ...Ms,
-                rejectedSourceHash: as
+                ...Cs,
+                rejectedSourceHash: os
               }
             } : void 0
           }
         }
-      }(ss, Ms, Os, Ds);
-      return void 0 === ts || (await (0, Xs.replaceShaderPack)(ss, ts, Ds) ? (null !== ts && ts.files === ss.files || (0, Fs.e)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, ds.c)()) === JSON.stringify(ss)))
+      }(ss, Cs, Hs, Ms);
+      return void 0 === ws || (await (0, xs.replaceShaderPack)(ss, ws, Ms) ? (null !== ws && ws.files === ss.files || (0, hs.h)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, Ds.g)()) === JSON.stringify(ss)))
     }
   },
-  8277: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      B: () => gs,
-      F: () => bs,
+  8486: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      B: () => us,
+      D: () => Es,
+      F: () => Os,
       G: () => Ps,
-      I: () => ds,
-      M: () => zs,
-      Q: () => Us,
-      T: () => Xs,
-      W: () => Fs,
-      d: () => Os,
-      g: () => Ds,
-      h: () => is,
-      i: () => os,
-      m: () => Zs,
-      p: () => Bs,
-      q: () => Ws,
-      r: () => vs,
-      s: () => as,
-      t: () => Qs,
-      x: () => Ys
+      I: () => ks,
+      L: () => Ds,
+      M: () => ps,
+      O: () => Ss,
+      R: () => xs,
+      S: () => hs,
+      c: () => Hs,
+      e: () => Ms,
+      h: () => Ts,
+      i: () => qs,
+      m: () => As,
+      q: () => fs,
+      s: () => ns,
+      t: () => zs,
+      x: () => os
     });
-    const Ps = ["forest", "desert", "water", "night", "cave"];
-    const as = {
+    const ks = ["forest", "desert", "water", "night", "cave"];
+    const os = {
         full: {
           width: 3840,
           height: 2160
@@ -218,57 +218,57 @@ export const modules = {
           height: 360
         }
       },
-      Ys = ["popular", "updated", "newest"],
-      bs = 3,
-      gs = 32,
-      vs = 300;
+      Es = ["popular", "updated", "newest"],
+      Ps = 3,
+      Os = 32,
+      zs = 300;
 
-    function Fs(ss, Ms) {
-      return ss.slice(0, Ms).replace(/[\uD800-\uDBFF]$/, "")
+    function hs(ss, Cs) {
+      return ss.slice(0, Cs).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const zs = 64,
-      Xs = 512,
-      ds = 18e5;
+    const ps = 64,
+      xs = 512,
+      Ds = 18e5;
 
-    function os(ss) {
-      const Ms = ss,
-        qs = null === Ms || void 0 === Ms ? void 0 : Ms.files;
-      return "number" === typeof(null === Ms || void 0 === Ms ? void 0 : Ms.apiVersion) && "string" === typeof Ms.name && (null === Ms.author || "string" === typeof Ms.author) && (void 0 === Ms.keepCircleShadows || "boolean" === typeof Ms.keepCircleShadows) && "object" === typeof qs && null !== qs && Object.values(qs).every((ss => "string" === typeof ss))
+    function qs(ss) {
+      const Cs = ss,
+        ts = null === Cs || void 0 === Cs ? void 0 : Cs.files;
+      return "number" === typeof(null === Cs || void 0 === Cs ? void 0 : Cs.apiVersion) && "string" === typeof Cs.name && (null === Cs.author || "string" === typeof Cs.author) && (void 0 === Cs.keepCircleShadows || "boolean" === typeof Cs.keepCircleShadows) && "object" === typeof ts && null !== ts && Object.values(ts).every((ss => "string" === typeof ss))
     }
 
-    function Bs(ss, Ms) {
+    function fs(ss, Cs) {
       return {
-        apiVersion: Ms.apiVersion,
+        apiVersion: Cs.apiVersion,
         name: ss.name,
         author: ss.ownerName,
         description: ss.description || null,
-        keepCircleShadows: !0 === Ms.keepCircleShadows
+        keepCircleShadows: !0 === Cs.keepCircleShadows
       }
     }
-    const Os = "Bloxdhub",
-      is = "https://bloxdhub.com/shaders";
+    const Hs = "Bloxdhub",
+      Ts = "https://bloxdhub.com/shaders";
 
-    function Ds(ss) {
+    function Ms(ss) {
       return `https://bloxdhub.com/workshop/${encodeURIComponent(ss)}`
     }
-    const ts = "Screenshot generation failed.",
-      Gs = "Its screenshots couldn't be generated:";
+    const ws = "Screenshot generation failed.",
+      Xs = "Its screenshots couldn't be generated:";
 
-    function Zs(ss) {
-      var Ms;
-      return ss === ts || null !== (Ms = null === ss || void 0 === ss ? void 0 : ss.startsWith(Gs)) && void 0 !== Ms && Ms
+    function As(ss) {
+      var Cs;
+      return ss === ws || null !== (Cs = null === ss || void 0 === ss ? void 0 : ss.startsWith(Xs)) && void 0 !== Cs && Cs
     }
 
-    function Us(ss, Ms) {
-      return `shaderPacks/${ss}/${Ms}.json`
+    function Ss(ss, Cs) {
+      return `shaderPacks/${ss}/${Cs}.json`
     }
 
-    function Qs(ss, Ms, qs, Ps) {
-      return null === Ms.renderId ? Ws(ss, Ms.baselineVersion, qs, Ps) : `${ss}/${function(ss,Ms,qs,Ps){return`shaderPacks/${ss}/${Ms}/${qs}-${Ps}.webp`}(Ms.packId,Ms.renderId,qs,Ps)}`
+    function us(ss, Cs, ts, ks) {
+      return null === Cs.renderId ? ns(ss, Cs.baselineVersion, ts, ks) : `${ss}/${function(ss,Cs,ts,ks){return`shaderPacks/${ss}/${Cs}/${ts}-${ks}.webp`}(Cs.packId,Cs.renderId,ts,ks)}`
     }
 
-    function Ws(ss, Ms, qs, Ps) {
-      return `${ss}/${function(ss,Ms,qs){return`shaderPacks/baseline/${ss}/${Ms}-${qs}.webp`}(Ms,qs,Ps)}`
+    function ns(ss, Cs, ts, ks) {
+      return `${ss}/${function(ss,Cs,ts){return`shaderPacks/baseline/${ss}/${Cs}-${ts}.webp`}(Cs,ts,ks)}`
     }
   }
 };

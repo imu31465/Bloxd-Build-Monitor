@@ -1,233 +1,233 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  44397: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      AchievementsMenuBody: () => Ks,
-      AchievementsTabLabel: () => Ws,
-      AchievementsTabShown: () => ps,
-      default: () => cs
+  44451: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      AchievementsMenuBody: () => Fs,
+      AchievementsTabLabel: () => ns,
+      AchievementsTabShown: () => Gs,
+      default: () => ls
     });
-    qs(39122);
-    var Ps = qs(60),
-      as = qs(436),
-      Ys = qs(25),
-      bs = qs(1467),
-      gs = qs(1814),
-      vs = qs(44400),
-      Fs = qs(44436),
-      zs = qs(44440),
-      Xs = qs(44459),
-      ds = qs(44517),
-      os = qs(1831),
-      Bs = qs(1368);
-    const Os = 6e4;
-    let is = null;
+    ts(39280);
+    var ks = ts(49),
+      os = ts(392),
+      Es = ts(12),
+      Ps = ts(1428),
+      Os = ts(1803),
+      zs = ts(44456),
+      hs = ts(44485),
+      ps = ts(44493),
+      xs = ts(44509),
+      Ds = ts(44564),
+      qs = ts(1824),
+      fs = ts(1343);
+    const Hs = 6e4;
+    let Ts = null;
 
-    function Ds() {
+    function Ms() {
       const {
         userContext: ss,
-        isUserContextUpdating: Ms
-      } = (0, Bs.b)(), [qs, as] = (0, Ps.useState)(null);
-      return (0, Ps.useEffect)((() => {
-        if (Ms) return;
-        let qs = !0;
-        return as(null),
-          function(ss, Ms) {
-            var qs;
-            if ((null === (qs = is) || void 0 === qs ? void 0 : qs.userContext) === ss && Ms - is.requestedAtMs < Os) return is.response;
-            const Ps = os.e.makeSocialApiRequest("/social/get-friends-achievements", ss, {}),
-              as = {
+        isUserContextUpdating: Cs
+      } = (0, fs.b)(), [ts, os] = (0, ks.useState)(null);
+      return (0, ks.useEffect)((() => {
+        if (Cs) return;
+        let ts = !0;
+        return os(null),
+          function(ss, Cs) {
+            var ts;
+            if ((null === (ts = Ts) || void 0 === ts ? void 0 : ts.userContext) === ss && Cs - Ts.requestedAtMs < Hs) return Ts.response;
+            const ks = qs.e.makeSocialApiRequest("/social/get-friends-achievements", ss, {}),
+              os = {
                 userContext: ss,
-                response: Ps,
-                requestedAtMs: Ms
+                response: ks,
+                requestedAtMs: Cs
               };
-            return is = as, Ps.catch((() => {
-              is === as && (is = null)
-            })), Ps
+            return Ts = os, ks.catch((() => {
+              Ts === os && (Ts = null)
+            })), ks
           }(ss, Date.now()).then((ss => {
-            qs && null !== ss.achHeld && as(ss)
+            ts && null !== ss.achHeld && os(ss)
           })).catch((ss => {
             console.error("Failed to load friends' achievements", ss)
           })), () => {
-            qs = !1
+            ts = !1
           }
-      }), [Ms, ss]), qs
+      }), [Cs, ss]), ts
     }
-    var ts = qs(44519),
-      Gs = qs(39184),
-      Zs = qs(44530),
-      Us = qs(1552);
-    const Qs = 9;
+    var ws = ts(44570),
+      Xs = ts(39328),
+      As = ts(44579),
+      Ss = ts(1516);
+    const us = 9;
 
-    function Ws() {
-      var ss, Ms;
+    function ns() {
+      var ss, Cs;
       const {
-        t: qs,
-        selectedLanguage: Ps
-      } = (0, bs.H)(), {
-        claimable: as
-      } = (0, Fs.h)(), gs = (0, Fs.i)(), {
-        openEverythingMenuName: vs
-      } = (0, Ys.p)(["openEverythingMenuName"]), zs = (0, Gs.g)(gs || null === vs ? null : ts.d), Xs = (0, ts.f)("loaded" === zs.status ? zs.response : null, null), ds = gs ? as.length : null !== (ss = null === (Ms = Xs.snapshot) || void 0 === Ms ? void 0 : Ms.claimable.length) && void 0 !== ss ? ss : 0, os = Ps.code;
-      return (0, Us.jsxs)(Us.Fragment, {
-        children: [qs("achievements:tab"), ds > 0 && (0, Us.jsx)("span", {
+        t: ts,
+        selectedLanguage: ks
+      } = (0, Ps.F)(), {
+        claimable: os
+      } = (0, hs.g)(), Os = (0, hs.j)(), {
+        openEverythingMenuName: zs
+      } = (0, Es.j)(["openEverythingMenuName"]), ps = (0, Xs.i)(Os || null === zs ? null : ws.f), xs = (0, ws.g)("loaded" === ps.status ? ps.response : null, null), Ds = Os ? os.length : null !== (ss = null === (Cs = xs.snapshot) || void 0 === Cs ? void 0 : Cs.claimable.length) && void 0 !== ss ? ss : 0, qs = ks.code;
+      return (0, Ss.jsxs)(Ss.Fragment, {
+        children: [ts("achievements:tab"), Ds > 0 && (0, Ss.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": qs("achievements:toClaim", {
-            count: ds.toLocaleString(os)
+          "aria-label": ts("achievements:toClaim", {
+            count: Ds.toLocaleString(qs)
           }),
-          children: ds > Qs ? `${Qs.toLocaleString(os)}+` : ds.toLocaleString(os)
+          children: Ds > us ? `${us.toLocaleString(qs)}+` : Ds.toLocaleString(qs)
         })]
       })
     }
-    const Es = {
+    const vs = {
       claim: async ss => {
-        if (!vs.achievementClientState.claim(ss)) throw new Error("The claim request wasn't sent");
-        (0, Gs.e)()
+        if (!zs.achievementClientState.claim(ss)) throw new Error("The claim request wasn't sent");
+        (0, Xs.g)()
       },
       claimAll: async () => {
-        if (!vs.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, Gs.e)()
+        if (!zs.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, Xs.g)()
       }
     };
 
-    function cs() {
-      const ss = (0, Fs.h)(),
-        Ms = (0, Fs.i)(),
-        qs = Ds(),
-        [as] = (0, Ps.useState)(Zs.i);
-      (0, Ps.useEffect)((() => {
-        (0, gs.reportAnalyticsClick)({
+    function ls() {
+      const ss = (0, hs.g)(),
+        Cs = (0, hs.j)(),
+        ts = Ms(),
+        [os] = (0, ks.useState)(As.f);
+      (0, ks.useEffect)((() => {
+        (0, Os.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, Zs.e)()
+        }), (0, As.c)()
       }), []);
-      const Ys = (0, Gs.g)(Ms ? null : ts.d),
-        bs = (0, ts.f)("loaded" === Ys.status ? Ys.response : null, ts.c);
-      return Ms || null !== bs.snapshot ? (0, Us.jsx)(Ks, {
-        snapshot: Ms ? ss : bs.snapshot,
-        canChange: Ms,
-        saveShowcase: Ms ? Hs : bs.saveShowcase,
-        claims: Ms ? Es : bs.claims,
-        friends: qs,
-        openOnKey: as
-      }) : (0, Us.jsx)(Ss, {
-        failed: "loading" !== Ys.status
+      const Es = (0, Xs.i)(Cs ? null : ws.f),
+        Ps = (0, ws.g)("loaded" === Es.status ? Es.response : null, ws.e);
+      return Cs || null !== Ps.snapshot ? (0, Ss.jsx)(Fs, {
+        snapshot: Cs ? ss : Ps.snapshot,
+        canChange: Cs,
+        saveShowcase: Cs ? as : Ps.saveShowcase,
+        claims: Cs ? vs : Ps.claims,
+        friends: ts,
+        openOnKey: os
+      }) : (0, Ss.jsx)(Vs, {
+        failed: "loading" !== Es.status
       })
     }
 
-    function Ss(ss) {
+    function Vs(ss) {
       let {
-        failed: Ms
+        failed: Cs
       } = ss;
       const {
-        t: qs
-      } = (0, bs.H)();
-      return (0, Us.jsx)("div", {
+        t: ts
+      } = (0, Ps.F)();
+      return (0, Ss.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, Us.jsx)("div", {
+        children: (0, Ss.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, Us.jsx)("div", {
+          children: (0, Ss.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: Ms && (0, Us.jsx)("span", {
+            children: Cs && (0, Ss.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: qs("achievements:loadFailed")
+              children: ts("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function ps(ss) {
+    function Gs(ss) {
       let {
-        children: Ms
+        children: Cs
       } = ss;
       const {
-        hidden: qs
-      } = (0, Fs.h)(), {
-        openEverythingMenuName: bs
-      } = (0, Ys.p)(["openEverythingMenuName"]), gs = !0 === qs && bs === as.D;
-      return (0, Ps.useEffect)((() => {
-        gs && Ys.d.set({
-          openEverythingMenuName: as.q.SETTINGS
+        hidden: ts
+      } = (0, hs.g)(), {
+        openEverythingMenuName: Ps
+      } = (0, Es.j)(["openEverythingMenuName"]), Os = !0 === ts && Ps === os.s;
+      return (0, ks.useEffect)((() => {
+        Os && Es.c.set({
+          openEverythingMenuName: os.l.SETTINGS
         })
-      }), [gs]), !0 === qs ? null : (0, Us.jsx)(Us.Fragment, {
-        children: Ms
+      }), [Os]), !0 === ts ? null : (0, Ss.jsx)(Ss.Fragment, {
+        children: Cs
       })
     }
-    async function Hs(ss) {
-      if (!vs.achievementClientState.setShowcase(ss)) throw new Error("The showcase request wasn't sent")
+    async function as(ss) {
+      if (!zs.achievementClientState.setShowcase(ss)) throw new Error("The showcase request wasn't sent")
     }
 
-    function Ks(ss) {
+    function Fs(ss) {
       let {
-        snapshot: Ms,
-        canChange: qs,
-        saveShowcase: Ps = (qs ? Hs : null),
-        claims: as = (qs ? Es : null),
-        friends: Ys,
-        openOnKey: gs = null
+        snapshot: Cs,
+        canChange: ts,
+        saveShowcase: ks = (ts ? as : null),
+        claims: os = (ts ? vs : null),
+        friends: Es,
+        openOnKey: Os = null
       } = ss;
       const {
-        t: vs
-      } = (0, bs.H)(), os = {
-        claims: as,
-        saveShowcase: Ps,
-        rarities: (0, Fs.e)(),
-        friends: Ys
+        t: zs
+      } = (0, Ps.F)(), qs = {
+        claims: os,
+        saveShowcase: ks,
+        rarities: (0, hs.d)(),
+        friends: Es
       };
-      return (0, Us.jsx)("div", {
+      return (0, Ss.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, Us.jsxs)("div", {
+        children: (0, Ss.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, Us.jsxs)("div", {
+          children: [(0, Ss.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, Us.jsx)(ds.d, {
-              level: Ms.level,
+            children: [(0, Ss.jsx)(Ds.b, {
+              level: Cs.level,
               wide: !0
-            }), as && (0, Us.jsx)(Xs.e, {
-              snapshot: Ms,
-              claims: as,
+            }), os && (0, Ss.jsx)(xs.d, {
+              snapshot: Cs,
+              claims: os,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !Ms.hasRecord && (0, Us.jsx)("span", {
+            }), !Cs.hasRecord && (0, Ss.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: vs("achievements:noRecordYet")
-            }), !qs && 0 === Ms.claimable.length && Ms.unclaimed.length > 0 && (0, Us.jsx)("span", {
+              children: zs("achievements:noRecordYet")
+            }), !ts && 0 === Cs.claimable.length && Cs.unclaimed.length > 0 && (0, Ss.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: vs("achievements:readOnly")
+              children: zs("achievements:readOnly")
             })]
-          }), (0, Us.jsx)(zs.d, {
-            snapshot: Ms,
-            context: os,
-            openOnKey: gs
+          }), (0, Ss.jsx)(ps.c, {
+            snapshot: Cs,
+            context: qs,
+            openOnKey: Os
           })]
         })
       })
     }
   },
-  44530: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      i: () => bs,
-      m: () => Ys
+  44579: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Os,
+      f: () => Ps,
+      j: () => Es
     });
-    const Ps = 5e3;
-    let as = null;
+    const ks = 5e3;
+    let os = null;
 
-    function Ys(ss) {
-      as = {
+    function Es(ss) {
+      os = {
         key: ss,
         atMs: performance.now()
       }
     }
 
-    function bs() {
-      return as && performance.now() - as.atMs < Ps ? as.key : null
+    function Ps() {
+      return os && performance.now() - os.atMs < ks ? os.key : null
     }
 
-    function gs() {
-      as = null
+    function Os() {
+      os = null
     }
   }
 };

@@ -1,12 +1,12 @@
 # WASM module: `bloxd_wasm_bg`
 
-> environment **staging.bloxd.io** · build `03psyh.04fd175c` · analyzed 2026-12-05T02:36:52+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_bg.df4ef86b860d387f91b3.wasm
-> 385,068 bytes (376.0 KB) · sha256 `48be1c4938d3c595…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `g2svyd.62c6887b` · analyzed 2026-12-07T06:03:42+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_bg.09a88a9dd341834fcdab.wasm
+> 385,068 bytes (376.0 KB) · sha256 `03ca560c2028688e…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `613c0c36c994b2d8.2503` → `b49555c4c196ae56.2503` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `b49555c4c196ae56.2503` → `8529713312930f4d.2503` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/159 names kept (identifier names are randomly assigned per build; compare signatures instead)
 
 ## Overview
@@ -21,7 +21,7 @@
 | Data segments / bytes | 25 / 13,529 |
 | Element segments / entries | 1 / 57 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `b49555c4c196ae56.2503` |
+| name-section module id | `8529713312930f4d.2503` |
 | Sections | 12 |
 
 ## Sections
@@ -51,12 +51,12 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `ZJx7.Kw6A` | func | `(i32) -> ()` |
-| 1 | `ZJx7.fWcO` | func | `(i32 i32) -> (i32)` |
-| 2 | `ZJx7.Q9yB` | func | `(i32) -> ()` |
-| 3 | `ZJx7.Oacs` | func | `(i32 i32) -> ()` |
-| 4 | `ZJx7.ZNj0` | func | `() -> (f64)` |
-| 5 | `ZJx7.h3Fy` | func | `(i32 i32) -> ()` |
+| 0 | `D9AQ.FRLZ` | func | `(i32) -> ()` |
+| 1 | `D9AQ.ZHc0` | func | `(i32 i32) -> (i32)` |
+| 2 | `D9AQ.TdTM` | func | `(i32) -> ()` |
+| 3 | `D9AQ.XNHT` | func | `(i32 i32) -> ()` |
+| 4 | `D9AQ.owoq` | func | `() -> (f64)` |
+| 5 | `D9AQ.QtG9` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -64,165 +64,165 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `egg7` | func | 205 | `(i32 i32 i32) -> ()` |
-| `H6Dx` | func | 341 | `(i32 i32) -> (i32 i32)` |
-| `EnFs` | func | 351 | `() -> (i32 i32)` |
-| `jVRI` | func | 87 | `() -> (i32)` |
-| `yKjn` | func | 227 | `(i32 i32) -> ()` |
-| `YUdF` | func | 295 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32)` |
-| `TK2X` | func | 323 | `(i32 i32) -> (i32 i32 i32)` |
-| `MU2x` | func | 301 | `(i32 i32 i32 i32) -> (i32)` |
-| `F6Fg` | func | 347 | `(i32) -> (i32 f64)` |
-| `XEuo` | func | 322 | `(i32 i32) -> (i32 i32 i32)` |
-| `uezo` | func | 340 | `(i32 i32) -> (i32 i32)` |
-| `Ut9O` | func | 236 | `(i32 i32) -> (i32)` |
-| `TY70` | func | 292 | `() -> ()` |
-| `Km8J` | func | 292 | `() -> ()` |
-| `dRZp` | func | 321 | `(i32 i32) -> (i32 i32 i32)` |
-| `WxgV` | func | 109 | `(i32 i32 i32 i32) -> ()` |
-| `VqFY` | func | 174 | `(i32 i32 i32) -> ()` |
-| `VUhT` | func | 211 | `(i32) -> (i32)` |
-| `PC8t` | func | 315 | `(i32 i32 i32) -> (i32 i32 i32)` |
-| `gzWC` | func | 314 | `(i32 i32 i32) -> (i32 i32 i32)` |
-| `SOyI` | func | 392 | `() -> (i32)` |
-| `gD6X` | func | 282 | `() -> (i32)` |
-| `i6DZ` | func | 248 | `(i32) -> (i32)` |
-| `EcV8` | func | 268 | `(i32) -> (i32)` |
-| `JwqD` | func | 332 | `(i32 i32 i32) -> (i32 i32)` |
-| `SHxA` | func | 278 | `(i32) -> (i32)` |
-| `Sv8Z` | func | 104 | `(i32 i32 i32 i32 i32) -> (i32)` |
-| `fQyC` | func | 252 | `(i32) -> (i32)` |
-| `dwPN` | func | 214 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 f64 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `GUs6` | func | 229 | `(i32) -> (i32)` |
-| `c2xQ` | func | 258 | `(i32) -> (i32)` |
-| `qfNu` | func | 29 | `(i32 i32 i32 i32) -> (i32)` |
-| `PXMu` | func | 326 | `(i32 i32) -> (i32 i32 i32)` |
-| `vvJO` | func | 367 | `(i32 i32 i32) -> ()` |
-| `cpzr` | func | 325 | `(i32 i32) -> (i32 i32 i32)` |
-| `sFw1` | func | 116 | `(i32 i32 i32 i32) -> ()` |
-| `I6EE` | func | 168 | `() -> (i32)` |
-| `cPmY` | func | 335 | `(i32) -> (i32 i32 i32)` |
-| `yHM9` | func | 387 | `() -> ()` |
-| `VNDI` | func | 271 | `(i32) -> (i32)` |
-| `JkTB` | func | 152 | `(i32 i32 i32) -> ()` |
-| `rNez` | func | 225 | `(i32) -> (i32)` |
-| `oeK8` | func | 302 | `(i32 i32 i32 i32 f64 f64 f64) -> (i32 i32)` |
-| `fdsL` | func | 338 | `(i32 i32 i32) -> (i32 i32)` |
-| `vVxk` | func | 12 | `(i32) -> (i32)` |
-| `pU4o` | func | 316 | `(i32 i32 i32 i32 i32) -> (i32 i32)` |
-| `PuHp` | func | 257 | `(i32) -> (i32)` |
-| `i3Ja` | func | 349 | `(f64) -> (i32)` |
+| `PVmR` | func | 249 | `(i32) -> (i32)` |
+| `umqs` | func | 312 | `(i32 i32 i32 i32 i32 i32) -> (i32 i32)` |
+| `X4ou` | func | 197 | `() -> (i32)` |
+| `X2Pw` | func | 324 | `(i32 i32) -> (i32 i32 i32)` |
+| `SYFx` | func | 294 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32)` |
+| `RcHd` | func | 260 | `(i32) -> (i32)` |
+| `BWuP` | func | 341 | `(i32 i32) -> (i32 i32)` |
+| `ITOx` | func | 229 | `(i32) -> (i32)` |
+| `G2M2` | func | 248 | `(i32) -> (i32)` |
+| `RORL` | func | 252 | `(i32) -> (i32)` |
+| `OwMw` | func | 350 | `() -> (i32 i32)` |
+| `IQvT` | func | 263 | `(i32) -> (i32)` |
+| `ACcc` | func | 251 | `(i32) -> (i32)` |
+| `IIBq` | func | 270 | `(i32) -> (i32)` |
+| `ghCi` | func | 165 | `(i32 i32) -> ()` |
+| `PxDp` | func | 328 | `(i32 f64) -> (i32 i32 i32)` |
+| `oB01` | func | 177 | `() -> (i32)` |
+| `MgI6` | func | 234 | `(i32) -> ()` |
+| `pp43` | func | 321 | `(i32 i32) -> (i32 i32 i32)` |
+| `yz9r` | func | 36 | `(i32 i32) -> (i32)` |
+| `sxNx` | func | 296 | `(i32 i32) -> (i32)` |
+| `hUgj` | func | 333 | `(i32) -> (i32 i32 i32)` |
+| `aws3` | func | 257 | `(i32) -> (i32)` |
+| `X8H1` | func | 184 | `(i32 i32) -> ()` |
+| `tGxM` | func | 233 | `(i32 i32) -> (i32)` |
+| `BRtU` | func | 268 | `(i32) -> (i32)` |
+| `JO9W` | func | 188 | `(i32 i32) -> ()` |
+| `Haeh` | func | 256 | `(i32) -> (i32)` |
+| `x99z` | func | 225 | `(i32) -> (i32)` |
+| `Tcyu` | func | 240 | `(i32) -> ()` |
+| `gX71` | func | 252 | `(i32) -> (i32)` |
+| `yNT7` | func | 265 | `(i32) -> (i32)` |
+| `OxQ7` | func | 250 | `(i32) -> (i32)` |
+| `yMxf` | func | 138 | `() -> (i32)` |
+| `frXz` | func | 297 | `(i32 i32 f64 i32 i32 i32) -> (i32 i32 i32)` |
+| `vd4f` | func | 295 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32)` |
+| `DKsZ` | func | 10 | `(i32 i32 f64 f64 f64 f64 f64 f64 f64 f64 f64) -> (f64)` |
+| `l57H` | func | 334 | `(i32 i32 i32) -> (i32 i32)` |
+| `lbSD` | func | 318 | `(i32 f64 i32) -> (i32 i32 i32)` |
+| `bJw1` | func | 319 | `(i32 i32 i32 i32) -> (i32 i32)` |
+| `LJsW` | func | 187 | `(i32 i32 i32 i32) -> (i32)` |
+| `A7AX` | func | 331 | `(i32 i32 i32) -> (i32 i32)` |
+| `Dkza` | func | 272 | `(i32) -> (i32)` |
+| `jVjP` | func | 314 | `(i32 i32 i32) -> (i32 i32 i32)` |
+| `Gan3` | func | 110 | `(i32 i32 i32 i32) -> ()` |
+| `D8d9` | global | 2 | `` |
+| `oTKP` | func | 267 | `(i32) -> (i32)` |
+| `SWDu` | func | 168 | `() -> (i32)` |
+| `SchM` | func | 153 | `(i32 i32) -> (i32)` |
+| `uXBR` | func | 227 | `(i32 i32) -> ()` |
+| `JNCn` | func | 211 | `(i32) -> (i32)` |
+| `xtVj` | func | 32 | `(i32 i32 i32) -> (i32)` |
+| `fB3r` | func | 336 | `(i32) -> (i32 i32 i32)` |
+| `VMrR` | func | 301 | `(i32 i32 i32 i32) -> (i32)` |
+| `etux` | func | 355 | `() -> (i32 i32)` |
+| `QtSs` | func | 87 | `() -> (i32)` |
+| `Eipo` | func | 293 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32)` |
+| `LNbE` | func | 190 | `(i32 i32) -> ()` |
+| `b1Fd` | func | 152 | `(i32 i32 i32) -> ()` |
+| `hQsB` | func | 299 | `(i32 i32 f64 i32 i32 i32) -> (i32 i32 i32)` |
+| `BSig` | func | 327 | `(i32 i32) -> (i32 i32 i32)` |
+| `DEwC` | func | 212 | `(i32) -> (i32)` |
+| `yG3g` | func | 352 | `() -> (i32 i32)` |
+| `iWnh` | func | 59 | `(i32 i32 i32 i32) -> ()` |
+| `JVXw` | func | 311 | `(i32 i32) -> (i32 i32 i32 i32)` |
+| `w2Cd` | func | 179 | `(i32 i32) -> ()` |
+| `dTEz` | func | 109 | `(i32 i32 i32 i32) -> ()` |
+| `oSJy` | func | 320 | `(i32 i32 i32 i32) -> (i32 i32)` |
+| `Hqk3` | func | 300 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `Q21w` | func | 258 | `(i32) -> (i32)` |
+| `Nu34` | func | 236 | `(i32 i32) -> (i32)` |
+| `MWPE` | func | 292 | `() -> ()` |
+| `zXTw` | func | 392 | `() -> (i32)` |
+| `VCGx` | func | 189 | `(i32 i32) -> ()` |
+| `lq4P` | func | 353 | `() -> (i32 i32)` |
+| `yN2P` | func | 196 | `() -> (i32)` |
+| `LUV5` | func | 302 | `(i32 i32 i32 i32 f64 f64 f64) -> (i32 i32)` |
+| `rO9Z` | func | 322 | `(i32 i32) -> (i32 i32 i32)` |
+| `MFAR` | func | 385 | `(i32) -> (i32)` |
+| `YWmG` | func | 103 | `(i32 i32 i32) -> ()` |
+| `Forj` | func | 329 | `(i32 i32 i32) -> (i32 i32)` |
+| `wTuF` | func | 262 | `(i32) -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `oUCI` | func | 267 | `(i32) -> (i32)` |
-| `W3Wi` | func | 59 | `(i32 i32 i32 i32) -> ()` |
-| `xbY1` | func | 354 | `() -> (i32 i32)` |
-| `iWZ5` | func | 95 | `(i32 i32 i32 i32 i32) -> ()` |
-| `H4qV` | func | 331 | `(i32 i32 i32) -> (i32 i32)` |
-| `DJsw` | func | 361 | `() -> (i32)` |
-| `IX4N` | func | 187 | `(i32 i32 i32 i32) -> (i32)` |
-| `xFKJ` | func | 353 | `() -> (i32 i32)` |
-| `XoDK` | global | 1 | `` |
-| `pPst` | func | 166 | `(i32 i32) -> ()` |
-| `oiQt` | func | 342 | `(i32 i32) -> (i32 i32)` |
-| `JhZk` | func | 274 | `(i32) -> (i32)` |
-| `omln` | func | 264 | `(i32) -> (i32)` |
-| `b5kr` | func | 320 | `(i32 i32 i32 i32) -> (i32 i32)` |
-| `MpH0` | func | 10 | `(i32 i32 f64 f64 f64 f64 f64 f64 f64 f64 f64) -> (f64)` |
-| `Ah4M` | func | 213 | `(i32) -> (i32)` |
-| `dprY` | func | 329 | `(i32 i32 i32) -> (i32 i32)` |
-| `Qlj5` | func | 293 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32)` |
-| `H3Fu` | func | 254 | `(i32) -> (i32)` |
-| `HpyE` | func | 259 | `(i32) -> (i32)` |
-| `xFoW` | func | 165 | `(i32 i32) -> ()` |
-| `dGNF` | func | 327 | `(i32 i32) -> (i32 i32 i32)` |
-| `HmFm` | func | 336 | `(i32) -> (i32 i32 i32)` |
-| `xbf6` | func | 189 | `(i32 i32) -> ()` |
-| `cUUf` | func | 344 | `(i32) -> (i32 i32)` |
-| `gOmh` | func | 177 | `() -> (i32)` |
-| `jIHN` | func | 250 | `(i32) -> (i32)` |
-| `rghW` | func | 277 | `(i32) -> (i32)` |
-| `WQpb` | func | 334 | `(i32 i32 i32) -> (i32 i32)` |
-| `xijU` | func | 333 | `(i32) -> (i32 i32 i32)` |
-| `Iuzo` | func | 318 | `(i32 f64 i32) -> (i32 i32 i32)` |
-| `iUqk` | global | 2 | `` |
-| `Cn2u` | func | 184 | `(i32 i32) -> ()` |
-| `E37M` | func | 188 | `(i32 i32) -> ()` |
-| `dTsE` | func | 193 | `(i32) -> ()` |
-| `aD3p` | func | 252 | `(i32) -> (i32)` |
-| `Ham2` | func | 276 | `(i32) -> (i32)` |
-| `F8ry` | func | 93 | `(i32 i32 i32 i32) -> (i32)` |
-| `egqh` | func | 190 | `(i32 i32) -> ()` |
-| `DomK` | func | 339 | `(i32 i32 i32) -> (i32 i32)` |
-| `TKfh` | func | 197 | `() -> (i32)` |
-| `lulk` | func | 233 | `(i32 i32) -> (i32)` |
-| `en7g` | func | 240 | `(i32) -> ()` |
-| `CHsk` | func | 272 | `(i32) -> (i32)` |
-| `g2v0` | func | 299 | `(i32 i32 f64 i32 i32 i32) -> (i32 i32 i32)` |
-| `VpxX` | func | 32 | `(i32 i32 i32) -> (i32)` |
-| `WSj0` | func | 319 | `(i32 i32 i32 i32) -> (i32 i32)` |
-| `JZte` | func | 311 | `(i32 i32) -> (i32 i32 i32 i32)` |
-| `WTIx` | func | 256 | `(i32) -> (i32)` |
-| `G9QH` | func | 270 | `(i32) -> (i32)` |
-| `pylx` | func | 294 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32)` |
-| `JIe0` | func | 297 | `(i32 i32 f64 i32 i32 i32) -> (i32 i32 i32)` |
-| `gVFV` | func | 313 | `(i32 f64 i32) -> (i32 i32 i32)` |
-| `bngR` | func | 337 | `(i32 i32 i32) -> (i32 i32)` |
-| `aBSJ` | func | 78 | `(i32) -> ()` |
-| `SjIx` | func | 291 | `(f64 f64 f64 f64 f64 f64 f64 i32) -> (i32 i32 i32)` |
-| `bdCY` | func | 390 | `() -> (i32)` |
-| `eDG4` | func | 345 | `(i32) -> (i32 i32)` |
-| `Gwva` | func | 269 | `(i32) -> (i32)` |
-| `bbQZ` | func | 265 | `(i32) -> (i32)` |
-| `Ky4Z` | func | 312 | `(i32 i32 i32 i32 i32 i32) -> (i32 i32)` |
-| `SHDX` | func | 273 | `(i32) -> (i32)` |
-| `DRJE` | func | 346 | `(i32) -> (i32 i32)` |
-| `WWaZ` | func | 266 | `(i32) -> (i32)` |
-| `V8rm` | func | 386 | `(i32) -> ()` |
-| `lHYK` | func | 350 | `() -> (i32 i32)` |
-| `Now9` | func | 247 | `(i32) -> (i32)` |
-| `CzjH` | func | 225 | `(i32) -> (i32)` |
-| `yVMV` | func | 343 | `(i32) -> (i32 i32)` |
-| `YXKR` | func | 207 | `(i32 i32 i32) -> ()` |
-| `dyYV` | func | 298 | `(i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `z7Bg` | func | 263 | `(i32) -> (i32)` |
-| `vafB` | func | 179 | `(i32 i32) -> ()` |
-| `sVVb` | func | 238 | `(i32 i32) -> ()` |
-| `TSgF` | func | 391 | `() -> (i32)` |
-| `Q7eG` | func | 246 | `(i32) -> (i32)` |
-| `qkWt` | func | 249 | `(i32) -> (i32)` |
-| `MeUo` | func | 285 | `(i32 i32 f64 f64 f64 f64 f64 f64 f64 f64 f64 i32) -> (f64 i32 i32)` |
-| `pjdA` | func | 253 | `(i32) -> (i32)` |
-| `odkO` | func | 251 | `(i32) -> (i32)` |
-| `CD53` | func | 159 | `(i32 i32) -> ()` |
-| `P3T7` | func | 352 | `() -> (i32 i32)` |
-| `g7NO` | func | 34 | `(i32) -> (i32)` |
-| `TdA9` | func | 317 | `(i32 i32 i32) -> (i32 i32 i32)` |
-| `A96r` | func | 296 | `(i32 i32) -> (i32)` |
-| `mCz7` | func | 324 | `(i32 i32) -> (i32 i32 i32)` |
-| `NOpL` | func | 261 | `(i32) -> (i32)` |
-| `oqXg` | func | 103 | `(i32 i32 i32) -> ()` |
-| `F9DI` | func | 153 | `(i32 i32) -> (i32)` |
-| `sm8o` | func | 86 | `() -> (i32)` |
-| `h3oT` | func | 117 | `() -> (i32)` |
-| `MKMg` | func | 234 | `(i32) -> ()` |
-| `Ukck` | func | 196 | `() -> (i32)` |
-| `EpWe` | func | 255 | `(i32) -> (f64)` |
-| `exCj` | func | 212 | `(i32) -> (i32)` |
-| `v501` | func | 138 | `() -> (i32)` |
-| `Exe0` | func | 300 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `CTpO` | func | 262 | `(i32) -> (i32)` |
-| `AMEP` | func | 355 | `() -> (i32 i32)` |
-| `zjhN` | func | 385 | `(i32) -> (i32)` |
-| `GMWT` | func | 110 | `(i32 i32 i32 i32) -> ()` |
-| `lW0M` | func | 303 | `(i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `xVka` | func | 143 | `(i32 i32 i32) -> ()` |
-| `nxt2` | func | 289 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `X7IF` | func | 260 | `(i32) -> (i32)` |
-| `ff1x` | func | 328 | `(i32 f64) -> (i32 i32 i32)` |
-| `cQHj` | func | 348 | `(i32) -> (i32 i32)` |
-| `tWpQ` | func | 330 | `(i32 i32 i32) -> (i32 i32)` |
-| `L5nI` | func | 36 | `(i32 i32) -> (i32)` |
-| `JRxF` | func | 224 | `(i32) -> (i32)` |
+| `g4xe` | func | 12 | `(i32) -> (i32)` |
+| `kOH5` | func | 390 | `() -> (i32)` |
+| `Zk2w` | func | 253 | `(i32) -> (i32)` |
+| `Z4Pr` | func | 93 | `(i32 i32 i32 i32) -> (i32)` |
+| `OHP8` | func | 342 | `(i32 i32) -> (i32 i32)` |
+| `z5YP` | func | 104 | `(i32 i32 i32 i32 i32) -> (i32)` |
+| `iTzg` | func | 345 | `(i32) -> (i32 i32)` |
+| `oPfG` | func | 349 | `(f64) -> (i32)` |
+| `Wv9L` | func | 95 | `(i32 i32 i32 i32 i32) -> ()` |
+| `zJ62` | func | 344 | `(i32) -> (i32 i32)` |
+| `gHVf` | func | 282 | `() -> (i32)` |
+| `BPJJ` | func | 269 | `(i32) -> (i32)` |
+| `B1kE` | func | 214 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 f64 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `pq3P` | func | 340 | `(i32 i32) -> (i32 i32)` |
+| `UZbU` | func | 207 | `(i32 i32 i32) -> ()` |
+| `GDOG` | func | 273 | `(i32) -> (i32)` |
+| `A7oy` | func | 259 | `(i32) -> (i32)` |
+| `daNT` | func | 351 | `() -> (i32 i32)` |
+| `y3LQ` | func | 225 | `(i32) -> (i32)` |
+| `oAF2` | func | 347 | `(i32) -> (i32 f64)` |
+| `ZU7P` | func | 346 | `(i32) -> (i32 i32)` |
+| `DHpm` | func | 78 | `(i32) -> ()` |
+| `dJ0S` | func | 116 | `(i32 i32 i32 i32) -> ()` |
+| `A7uY` | func | 276 | `(i32) -> (i32)` |
+| `g8hj` | func | 292 | `() -> ()` |
+| `H1PH` | func | 323 | `(i32 i32) -> (i32 i32 i32)` |
+| `InHs` | func | 205 | `(i32 i32 i32) -> ()` |
+| `FL09` | func | 303 | `(i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `Np3t` | func | 361 | `() -> (i32)` |
+| `hMyh` | func | 255 | `(i32) -> (f64)` |
+| `Cbaf` | func | 298 | `(i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `e6sP` | func | 246 | `(i32) -> (i32)` |
+| `Rguk` | func | 166 | `(i32 i32) -> ()` |
+| `tEbC` | func | 339 | `(i32 i32 i32) -> (i32 i32)` |
+| `Rg3k` | func | 238 | `(i32 i32) -> ()` |
+| `GkN2` | func | 247 | `(i32) -> (i32)` |
+| `ox4p` | func | 338 | `(i32 i32 i32) -> (i32 i32)` |
+| `seW0` | func | 335 | `(i32) -> (i32 i32 i32)` |
+| `z4U7` | func | 174 | `(i32 i32 i32) -> ()` |
+| `yefM` | func | 317 | `(i32 i32 i32) -> (i32 i32 i32)` |
+| `A7jW` | func | 29 | `(i32 i32 i32 i32) -> (i32)` |
+| `SNnw` | func | 213 | `(i32) -> (i32)` |
+| `mFA0` | func | 348 | `(i32) -> (i32 i32)` |
+| `agQh` | global | 1 | `` |
+| `XpfJ` | func | 271 | `(i32) -> (i32)` |
+| `VbRj` | func | 266 | `(i32) -> (i32)` |
+| `DuYu` | func | 315 | `(i32 i32 i32) -> (i32 i32 i32)` |
+| `vrex` | func | 254 | `(i32) -> (i32)` |
+| `zU4r` | func | 291 | `(f64 f64 f64 f64 f64 f64 f64 i32) -> (i32 i32 i32)` |
+| `hWDM` | func | 367 | `(i32 i32 i32) -> ()` |
+| `ErtZ` | func | 277 | `(i32) -> (i32)` |
+| `fAKt` | func | 326 | `(i32 i32) -> (i32 i32 i32)` |
+| `lsQm` | func | 285 | `(i32 i32 f64 f64 f64 f64 f64 f64 f64 f64 f64 i32) -> (f64 i32 i32)` |
+| `kz3Z` | func | 224 | `(i32) -> (i32)` |
+| `QUuk` | func | 387 | `() -> ()` |
+| `nfUN` | func | 337 | `(i32 i32 i32) -> (i32 i32)` |
+| `zZYD` | func | 343 | `(i32) -> (i32 i32)` |
+| `UZl4` | func | 274 | `(i32) -> (i32)` |
+| `hXT3` | func | 261 | `(i32) -> (i32)` |
+| `T9Df` | func | 193 | `(i32) -> ()` |
+| `FpYY` | func | 354 | `() -> (i32 i32)` |
+| `PDLo` | func | 86 | `() -> (i32)` |
+| `q4Ey` | func | 34 | `(i32) -> (i32)` |
+| `YWLR` | func | 330 | `(i32 i32 i32) -> (i32 i32)` |
+| `R1AG` | func | 316 | `(i32 i32 i32 i32 i32) -> (i32 i32)` |
+| `zw0e` | func | 143 | `(i32 i32 i32) -> ()` |
+| `ccJx` | func | 289 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `pEO0` | func | 332 | `(i32 i32 i32) -> (i32 i32)` |
+| `JiGB` | func | 159 | `(i32 i32) -> ()` |
+| `HTE0` | func | 313 | `(i32 f64 i32) -> (i32 i32 i32)` |
+| `rAjw` | func | 264 | `(i32) -> (i32)` |
+| `L8qZ` | func | 325 | `(i32 i32) -> (i32 i32 i32)` |
+| `WfeS` | func | 391 | `() -> (i32)` |
+| `mM4U` | func | 386 | `(i32) -> ()` |
+| `kZ2R` | func | 117 | `() -> (i32)` |
+| `Hrou` | func | 278 | `(i32) -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

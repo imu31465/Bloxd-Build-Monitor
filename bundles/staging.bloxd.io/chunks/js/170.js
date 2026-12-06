@@ -1,13 +1,13 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  8433: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      CoolMathGamesSdkAdaptor: () => Ys
+  8659: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      CoolMathGamesSdkAdaptor: () => Es
     });
-    var Ps = qs(1647),
-      as = qs(1444);
-    class Ys extends Ps.e {
+    var ks = ts(1614),
+      os = ts(1407);
+    class Es extends ks.e {
       constructor() {
         super(), this.name = "coolmathgames", this.adBreakStartCallback = () => {
           console.error("adBreakStartCallback not set")
@@ -18,15 +18,15 @@ export const modules = {
       doAdBreakStart() {
         this.adBreakStartCallback();
         const ss = document.getElementsByClassName("ads-popup");
-        for (const Ms of ss) Ms instanceof HTMLElement && (Ms.style.position = "fixed")
+        for (const Cs of ss) Cs instanceof HTMLElement && (Cs.style.position = "fixed")
       }
       doAdBreakComplete() {
         this.adBreakCompleteCallback()
       }
       static async setup() {
-        return await (0, as.e)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, as.e)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new Ys
+        return await (0, os.d)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, os.d)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new Es
       }
-      playVideoAd(ss, Ms) {
+      playVideoAd(ss, Cs) {
         this.adBreakStartCallback = () => {
           console.log("CoolMathGames adBreak Started"), window.adStartSoPause(null, {
             preventMovement: !0

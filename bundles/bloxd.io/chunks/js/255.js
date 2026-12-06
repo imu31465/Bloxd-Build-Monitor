@@ -1,165 +1,165 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  36589: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      i: () => Ys,
-      m: () => as
+  36704: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Os,
+      d: () => Es,
+      e: () => os
     });
-    let Ps = "/";
+    let ks = "/";
 
-    function as(ss) {
-      Ps = ss
+    function os(ss) {
+      ks = ss
     }
 
-    function Ys() {
-      return Ps
+    function Es() {
+      return ks
     }
-    let bs = !1;
-    async function gs(ss, Ms) {
-      if (!bs) {
-        bs = !0;
+    let Ps = !1;
+    async function Os(ss, Cs) {
+      if (!Ps) {
+        Ps = !0;
         try {
           const [{
-            reloadBloxd: Ps
+            reloadBloxd: ks
           }, {
-            NotificationProvider: as
-          }] = await Promise.all([Promise.resolve().then((() => qs(2114))), Promise.resolve().then((() => qs(1666)))]);
-          if (!ss || !0 === await as.showPromptPopup({
+            NotificationProvider: os
+          }] = await Promise.all([Promise.resolve().then((() => ts(2083))), Promise.resolve().then((() => ts(1636)))]);
+          if (!ss || !0 === await os.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Ps(Ms)
-        } catch (Ps) {
-          console.error("Leaving the replay failed", Ps)
+            }).getResult()) return void ks(Cs)
+        } catch (ks) {
+          console.error("Leaving the replay failed", ks)
         }
-        bs = !1
+        Ps = !1
       }
     }
   },
-  44271: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => zs,
-      g: () => bs,
-      j: () => vs,
-      m: () => Ys,
-      o: () => gs,
-      p: () => Fs
+  44312: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ps,
+      e: () => Ps,
+      h: () => zs,
+      k: () => Es,
+      m: () => Os,
+      o: () => hs
     });
-    let Ps = null,
-      as = null;
+    let ks = null,
+      os = null;
 
-    function Ys(ss, Ms) {
-      return Ps = ss, as = null, gs(Ms), () => {
-        Ps === ss && (Ps = null, as = null)
+    function Es(ss, Cs) {
+      return ks = ss, os = null, Os(Cs), () => {
+        ks === ss && (ks = null, os = null)
       }
     }
 
-    function bs() {
-      return null === as ? null : {
-        ...as
+    function Ps() {
+      return null === os ? null : {
+        ...os
       }
     }
 
-    function gs(ss) {
-      var Ms;
-      null !== (Ms = Ps) && void 0 !== Ms && Ms(ss) && (as = {
+    function Os(ss) {
+      var Cs;
+      null !== (Cs = ks) && void 0 !== Cs && Cs(ss) && (os = {
         ...ss
       })
     }
 
-    function vs() {
+    function zs() {
       return "undefined" === typeof location ? null : function(ss) {
-        const Ms = new URLSearchParams(ss).get("renderDistanceMax");
-        if (null === Ms || !/^\d{1,2}$/.test(Ms)) return null;
-        const qs = Number(Ms);
-        return qs >= 1 && qs <= 64 ? qs : null
+        const Cs = new URLSearchParams(ss).get("renderDistanceMax");
+        if (null === Cs || !/^\d{1,2}$/.test(Cs)) return null;
+        const ts = Number(Cs);
+        return ts >= 1 && ts <= 64 ? ts : null
       }(location.search)
     }
 
-    function Fs(ss, Ms) {
-      return null === Ms ? ss : {
-        horizontal: Math.min(ss.horizontal, Ms),
+    function hs(ss, Cs) {
+      return null === Cs ? ss : {
+        horizontal: Math.min(ss.horizontal, Cs),
         vertical: ss.vertical
       }
     }
 
-    function zs(ss, Ms) {
-      return null === Ms ? ss : Fs(null !== ss && void 0 !== ss ? ss : {
+    function ps(ss, Cs) {
+      return null === Cs ? ss : hs(null !== ss && void 0 !== ss ? ss : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Ms)
+      }, Cs)
     }
   },
-  44284: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      g: () => Ys
+  44321: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => os,
+      e: () => Es
     });
-    let Ps = null;
+    let ks = null;
 
-    function as(ss, Ms) {
-      Ps = {
+    function os(ss, Cs) {
+      ks = {
         conn: ss,
-        reason: Ms
+        reason: Cs
       }
     }
 
-    function Ys(ss) {
-      var Ms;
-      const qs = (null === (Ms = Ps) || void 0 === Ms ? void 0 : Ms.conn) === ss ? Ps.reason : null;
-      return Ps = null, qs
+    function Es(ss) {
+      var Cs;
+      const ts = (null === (Cs = ks) || void 0 === Cs ? void 0 : Cs.conn) === ss ? ks.reason : null;
+      return ks = null, ts
     }
   },
-  38846: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => zs,
-      f: () => vs,
-      h: () => gs,
-      i: () => Fs
+  39006: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ps,
+      g: () => zs,
+      j: () => Os,
+      n: () => hs
     });
-    var Ps = qs(2389);
-    let as = null,
-      Ys = 0;
-    const bs = new Set;
+    var ks = ts(2360);
+    let os = null,
+      Es = 0;
+    const Ps = new Set;
 
-    function gs() {
-      return as
+    function Os() {
+      return os
     }
 
-    function vs() {
-      return Ys
+    function zs() {
+      return Es
     }
 
-    function Fs(ss) {
-      as = ss, Ys++, (0, Ps.c)();
-      for (const Ms of bs) Ms()
+    function hs(ss) {
+      os = ss, Es++, (0, ks.d)();
+      for (const Cs of Ps) Cs()
     }
 
-    function zs(ss) {
-      bs.add(ss)
+    function ps(ss) {
+      Ps.add(ss)
     }
   },
-  44326: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ys,
-      g: () => as
+  44385: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es,
+      f: () => os
     });
-    let Ps = {
+    let ks = {
       fire: () => {},
       close: () => {}
     };
 
-    function as(ss) {
-      Ps = ss
+    function os(ss) {
+      ks = ss
     }
 
-    function Ys() {
-      return Ps
+    function Es() {
+      return ks
     }
   }
 };

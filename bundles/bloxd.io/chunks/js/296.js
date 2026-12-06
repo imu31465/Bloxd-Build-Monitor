@@ -1,606 +1,606 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  44539: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      noaDevTools: () => Xs
+  44593: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      noaDevTools: () => xs
     });
-    var Ps = qs(40477),
-      as = qs(40456),
-      Ys = qs(2779),
-      bs = qs(2114),
-      gs = qs(44322);
+    var ks = ts(40514),
+      os = ts(40500),
+      Es = ts(2808),
+      Ps = ts(2083),
+      Os = ts(44378);
 
-    function vs(ss) {
+    function zs(ss) {
       const {
-        OX: Ms
-      } = ss, qs = Ms.engine, Ps = {
-        width: qs.getRenderWidth(),
-        height: qs.getRenderHeight()
+        CD: Cs
+      } = ss, ts = Cs.engine, ks = {
+        width: ts.getRenderWidth(),
+        height: ts.getRenderHeight()
       };
       return {
-        canvas: qs.getRenderingCanvas(),
-        maxTextureSize: qs.getCaps().maxTextureSize,
-        XX: () => !ss.JX,
-        resize: (ss, Ms) => {
-          qs.setSize(ss, Ms)
+        canvas: ts.getRenderingCanvas(),
+        maxTextureSize: ts.getCaps().maxTextureSize,
+        Nx: () => !ss.tD,
+        resize: (ss, Cs) => {
+          ts.setSize(ss, Cs)
         },
         restoreSize: () => {
-          qs.setSize(Ps.width, Ps.height), Ms.resize()
+          ts.setSize(ks.width, ks.height), Cs.resize()
         },
-        onFrameDrawn: qs => {
-          const Ps = () => {
-            Ms.Qp && qs()
+        onFrameDrawn: ts => {
+          const ks = () => {
+            Cs.YB && ts()
           };
-          return ss.on("afterRender", Ps), () => {
-            ss.off("afterRender", Ps)
+          return ss.on("afterRender", ks), () => {
+            ss.off("afterRender", ks)
           }
         }
       }
     }
-    var Fs = qs(36286);
+    var hs = ts(36361);
 
-    function zs(ss, Ms) {
+    function ps(ss, Cs) {
       let {
-        width: Fs,
-        height: zs,
-        colouring: Xs
-      } = Ms;
-      const ds = "normals" === Xs,
-        os = "depth" === Xs;
-      return new Promise((Ms => {
+        width: hs,
+        height: ps,
+        colouring: xs
+      } = Cs;
+      const Ds = "normals" === xs,
+        qs = "depth" === xs;
+      return new Promise((Cs => {
         try {
-          const Bs = (0, Ys.h)();
-          if (Bs.OX.dO) return "screenshot" !== ss || null !== Xs ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void Ms()) : void(0, gs.f)(vs(Bs), Fs, zs).finally(Ms);
-          const Os = Bs.OX.engine,
-            is = Bs.OX.kN(),
-            Ds = Fs,
-            ts = zs;
-          Promise.all([Promise.all([qs.e(315), qs.e(316), qs.e(292)]).then((() => qs(67260))), Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(317), qs.e(320), qs.e(663), qs.e(297)]).then((() => qs(67264))), Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(323), qs.e(317), qs.e(325), qs.e(299)]).then((() => qs(67273))), qs.e(704).then((() => qs(67276))), Promise.all([qs.e(290), qs.e(286)]).then((() => qs(40063))), qs.e(314).then((() => qs(67280))), qs.e(295).then((() => qs(67285)))]).then((Ys => {
+          const fs = (0, Es.e)();
+          if (fs.CD.aH) return "screenshot" !== ss || null !== xs ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void Cs()) : void(0, Os.h)(zs(fs), hs, ps).finally(Cs);
+          const Hs = fs.CD.engine,
+            Ts = fs.CD.JY(),
+            Ms = hs,
+            ws = ps;
+          Promise.all([Promise.all([ts.e(315), ts.e(316), ts.e(292)]).then((() => ts(67141))), Promise.all([ts.e(291), ts.e(290), ts.e(315), ts.e(316), ts.e(313), ts.e(317), ts.e(320), ts.e(663), ts.e(297)]).then((() => ts(67145))), Promise.all([ts.e(291), ts.e(290), ts.e(315), ts.e(316), ts.e(313), ts.e(323), ts.e(317), ts.e(325), ts.e(299)]).then((() => ts(67151))), ts.e(704).then((() => ts(67158))), Promise.all([ts.e(290), ts.e(286)]).then((() => ts(40163))), ts.e(314).then((() => ts(67160))), ts.e(295).then((() => ts(67169)))]).then((Es => {
             const {
-              CreateScreenshotUsingRenderTarget: gs
-            } = Ys[1], {
-              ShaderMaterial: vs
-            } = Ys[2], {
-              ShaderLanguage: Fs
-            } = Ys[3], {
-              uB: zs
-            } = Ys[4], {
-              registerDevtoolsShader: Xs
-            } = Ys[6], Bs = Fs.GLSL, Gs = new Map, Zs = is.meshes.filter((ss => ss.material));
-            let Us = !1,
-              Qs = null;
+              CreateScreenshotUsingRenderTarget: Os
+            } = Es[1], {
+              ShaderMaterial: zs
+            } = Es[2], {
+              ShaderLanguage: hs
+            } = Es[3], {
+              pH: ps
+            } = Es[4], {
+              registerDevtoolsShader: xs
+            } = Es[6], fs = hs.GLSL, Xs = new Map, As = Ts.meshes.filter((ss => ss.material));
+            let Ss = !1,
+              us = null;
 
-            function Ws() {
+            function ns() {
               var ss;
-              Us && (Us = !1, (0, Ps.g)(is.meshes, !1)), null === (ss = Qs) || void 0 === ss || ss(), Qs = null, Zs.forEach((ss => {
-                const Ms = Gs.get(ss);
-                Ms && (ss.material = Ms)
+              Ss && (Ss = !1, (0, ks.e)(Ts.meshes, !1)), null === (ss = us) || void 0 === ss || ss(), us = null, As.forEach((ss => {
+                const Cs = Xs.get(ss);
+                Cs && (ss.material = Cs)
               }))
             }
-            if (ds) {
+            if (Ds) {
               const ss = [],
-                Ms = [];
-              Zs.forEach((qs => {
-                const Ps = qs.name.toLowerCase(),
-                  as = qs.mw().boundingBox.center,
-                  Ys = is.activeCamera.position.subtract(as).length();
-                Ps.includes("sky") || Ps.includes("background") || Ps.includes("environment") || Ys > 1e3 ? Ms.push(qs) : ss.push(qs)
-              })), Xs("devtoolsNormal", Bs);
-              const qs = new vs("normalMaterial", is, "devtoolsNormal", {
+                Cs = [];
+              As.forEach((ts => {
+                const ks = ts.name.toLowerCase(),
+                  os = ts.P_().boundingBox.center,
+                  Es = Ts.activeCamera.position.subtract(os).length();
+                ks.includes("sky") || ks.includes("background") || ks.includes("environment") || Es > 1e3 ? Cs.push(ts) : ss.push(ts)
+              })), xs("devtoolsNormal", fs);
+              const ts = new zs("normalMaterial", Ts, "devtoolsNormal", {
                 attributes: ["position", "normal"],
                 uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: Bs
+                shaderLanguage: fs
               });
-              Xs("devtoolsWhite", Bs);
-              const Ps = new vs("whiteMaterial", is, "devtoolsWhite", {
+              xs("devtoolsWhite", fs);
+              const ks = new zs("whiteMaterial", Ts, "devtoolsWhite", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection"],
-                shaderLanguage: Bs
+                shaderLanguage: fs
               });
               ss.forEach((ss => {
-                Gs.set(ss, ss.material), ss.material = qs
-              })), Ms.forEach((ss => {
-                Gs.set(ss, ss.material), ss.material = Ps
+                Xs.set(ss, ss.material), ss.material = ts
+              })), Cs.forEach((ss => {
+                Xs.set(ss, ss.material), ss.material = ks
               }))
-            } else if (os) {
-              Xs("devtoolsDepth", Bs);
-              const ss = is.activeCamera.position;
-              let Ms = 0,
-                qs = 1 / 0;
-              Zs.forEach((Ps => {
-                const as = Ps.name.toLowerCase();
-                if (as.includes("sky") || as.includes("background") || as.includes("environment")) return;
-                const Ys = Ps.mw().boundingBox.center,
-                  bs = zs.TransformCoordinates(Ys, Ps.getWorldMatrix()),
-                  gs = ss.subtract(bs).length();
-                gs > 1e3 || (Ms = Math.max(Ms, gs), qs = Math.min(qs, gs))
+            } else if (qs) {
+              xs("devtoolsDepth", fs);
+              const ss = Ts.activeCamera.position;
+              let Cs = 0,
+                ts = 1 / 0;
+              As.forEach((ks => {
+                const os = ks.name.toLowerCase();
+                if (os.includes("sky") || os.includes("background") || os.includes("environment")) return;
+                const Es = ks.P_().boundingBox.center,
+                  Ps = ps.TransformCoordinates(Es, ks.getWorldMatrix()),
+                  Os = ss.subtract(Ps).length();
+                Os > 1e3 || (Cs = Math.max(Cs, Os), ts = Math.min(ts, Os))
               }));
-              const Ps = Ms - qs;
-              Ms += .1 * Ps, qs = Math.max(0, qs - .1 * Ps), console.log(`Depth range: min=${qs.toFixed(2)}, max=${Ms.toFixed(2)}, range=${Ps.toFixed(2)}`), Ps < 1 && (Ms = qs + 10);
-              const as = new vs("depthMaterial", is, "devtoolsDepth", {
+              const ks = Cs - ts;
+              Cs += .1 * ks, ts = Math.max(0, ts - .1 * ks), console.log(`Depth range: min=${ts.toFixed(2)}, max=${Cs.toFixed(2)}, range=${ks.toFixed(2)}`), ks < 1 && (Cs = ts + 10);
+              const os = new zs("depthMaterial", Ts, "devtoolsDepth", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: Bs
+                shaderLanguage: fs
               });
-              as.setVector3("cameraPosition", ss), as.setFloat("maxDepth", Ms), as.setFloat("minDepth", qs), Zs.forEach((ss => {
-                Gs.set(ss, ss.material), ss.material = as
+              os.setVector3("cameraPosition", ss), os.setFloat("maxDepth", Cs), os.setFloat("minDepth", ts), As.forEach((ss => {
+                Xs.set(ss, ss.material), ss.material = os
               }))
             }
-            if ((0, Ps.g)(is.meshes, !0), Us = !0, "glb" === ss && (Qs = (0, as.d)(is.meshes)), "screenshot" === ss) {
-              let ss = `bloxd-screenshot-${Ds}x${ts}-${Date.now()}.png`;
-              ds ? ss = `bloxd-screenshot-normals-${Ds}x${ts}-${Date.now()}.png` : os && (ss = `bloxd-screenshot-depth-${Ds}x${ts}-${Date.now()}.png`), gs(Os, is.activeCamera, {
-                width: Ds,
-                height: ts
-              }, (function(qs) {
-                Ws(), fetch(qs).then((function(ss) {
+            if ((0, ks.e)(Ts.meshes, !0), Ss = !0, "glb" === ss && (us = (0, os.b)(Ts.meshes)), "screenshot" === ss) {
+              let ss = `bloxd-screenshot-${Ms}x${ws}-${Date.now()}.png`;
+              Ds ? ss = `bloxd-screenshot-normals-${Ms}x${ws}-${Date.now()}.png` : qs && (ss = `bloxd-screenshot-depth-${Ms}x${ws}-${Date.now()}.png`), Os(Hs, Ts.activeCamera, {
+                width: Ms,
+                height: ws
+              }, (function(ts) {
+                ns(), fetch(ts).then((function(ss) {
                   return ss.blob()
-                })).then((function(qs) {
-                  (0, bs.downloadBlob)(qs, ss), Ms()
+                })).then((function(ts) {
+                  (0, Ps.downloadBlob)(ts, ss), Cs()
                 })).catch((function(ss) {
-                  console.error("Error processing screenshot:", ss), Ms()
+                  console.error("Error processing screenshot:", ss), Cs()
                 }))
               }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), Ws(), Ms()
+                console.error("Screenshot timed out"), ns(), Cs()
               }))
             } else {
-              let ss = "mO";
-              ds ? ss = "scene-normals" : os && (ss = "scene-depth"), ds || os ? setTimeout((() => {
+              let ss = "fT";
+              Ds ? ss = "scene-normals" : qs && (ss = "scene-depth"), Ds || qs ? setTimeout((() => {
                 (async function() {
                   const {
                     StandardMaterial: ss
-                  } = await Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(323), qs.e(322), qs.e(298)]).then((() => qs(43793))), {
-                    Color3: Ms
-                  } = await Promise.all([qs.e(291), qs.e(294)]).then((() => qs(40192))), Ps = [], as = [];
-                  if (Zs.forEach((ss => {
-                      const Ms = ss.name.toLowerCase(),
-                        qs = ss.mw().boundingBox.center,
-                        Ys = is.activeCamera.position.subtract(qs).length();
-                      Ms.includes("sky") || Ms.includes("background") || Ms.includes("environment") || Ys > 1e3 ? as.push(ss) : Ps.push(ss)
-                    })), ds) Ps.forEach(((qs, Ps) => {
-                    const as = qs.getVerticesData("normal");
-                    if (as) {
-                      const Ys = [];
-                      for (let ss = 0; ss < as.length; ss += 3) {
-                        const Ms = Math.abs(as[ss]),
-                          qs = Math.abs(as[ss + 1]),
-                          Ps = Math.abs(as[ss + 2]);
-                        Ys.push(Ms, qs, Ps, 1)
+                  } = await Promise.all([ts.e(291), ts.e(290), ts.e(315), ts.e(316), ts.e(313), ts.e(323), ts.e(322), ts.e(298)]).then((() => ts(43819))), {
+                    Color3: Cs
+                  } = await Promise.all([ts.e(291), ts.e(294)]).then((() => ts(40275))), ks = [], os = [];
+                  if (As.forEach((ss => {
+                      const Cs = ss.name.toLowerCase(),
+                        ts = ss.P_().boundingBox.center,
+                        Es = Ts.activeCamera.position.subtract(ts).length();
+                      Cs.includes("sky") || Cs.includes("background") || Cs.includes("environment") || Es > 1e3 ? os.push(ss) : ks.push(ss)
+                    })), Ds) ks.forEach(((ts, ks) => {
+                    const os = ts.getVerticesData("normal");
+                    if (os) {
+                      const Es = [];
+                      for (let ss = 0; ss < os.length; ss += 3) {
+                        const Cs = Math.abs(os[ss]),
+                          ts = Math.abs(os[ss + 1]),
+                          ks = Math.abs(os[ss + 2]);
+                        Es.push(Cs, ts, ks, 1)
                       }
-                      qs.setVerticesData("color", Ys);
-                      const bs = new ss(`vertexColorMat_${Ps}`, is);
-                      bs.disableLighting = !0, bs.emissiveColor = new Ms(1, 1, 1), bs.specularColor = new Ms(0, 0, 0), qs.material = bs
+                      ts.setVerticesData("color", Es);
+                      const Ps = new ss(`vertexColorMat_${ks}`, Ts);
+                      Ps.disableLighting = !0, Ps.emissiveColor = new Cs(1, 1, 1), Ps.specularColor = new Cs(0, 0, 0), ts.material = Ps
                     }
-                  })), as.forEach(((qs, Ps) => {
-                    const as = qs.getVerticesData("position");
-                    if (as) {
-                      const Ys = [],
-                        bs = as.length / 3;
-                      for (let ss = 0; ss < bs; ss++) Ys.push(1, 1, 1, 1);
-                      qs.setVerticesData("color", Ys);
-                      const gs = new ss(`whiteMat_${Ps}`, is);
-                      gs.disableLighting = !0, gs.emissiveColor = new Ms(1, 1, 1), gs.specularColor = new Ms(0, 0, 0), qs.material = gs
+                  })), os.forEach(((ts, ks) => {
+                    const os = ts.getVerticesData("position");
+                    if (os) {
+                      const Es = [],
+                        Ps = os.length / 3;
+                      for (let ss = 0; ss < Ps; ss++) Es.push(1, 1, 1, 1);
+                      ts.setVerticesData("color", Es);
+                      const Os = new ss(`whiteMat_${ks}`, Ts);
+                      Os.disableLighting = !0, Os.emissiveColor = new Cs(1, 1, 1), Os.specularColor = new Cs(0, 0, 0), ts.material = Os
                     }
                   }));
-                  else if (os) {
-                    const qs = is.activeCamera.position;
-                    let as = 0,
-                      Ys = 1 / 0;
-                    Ps.forEach((ss => {
-                      const Ms = ss.mw().boundingBox.center,
-                        Ps = zs.TransformCoordinates(Ms, ss.getWorldMatrix()),
-                        bs = qs.subtract(Ps).length();
-                      as = Math.max(as, bs), Ys = Math.min(Ys, bs)
+                  else if (qs) {
+                    const ts = Ts.activeCamera.position;
+                    let os = 0,
+                      Es = 1 / 0;
+                    ks.forEach((ss => {
+                      const Cs = ss.P_().boundingBox.center,
+                        ks = ps.TransformCoordinates(Cs, ss.getWorldMatrix()),
+                        Ps = ts.subtract(ks).length();
+                      os = Math.max(os, Ps), Es = Math.min(Es, Ps)
                     }));
-                    const bs = as - Ys;
-                    as += .1 * bs, Ys = Math.max(0, Ys - .1 * bs), bs < 1 && (as = Ys + 10), Zs.forEach(((Ps, bs) => {
-                      const gs = Ps.name.toLowerCase(),
-                        vs = Ps.mw().boundingBox.center,
-                        Fs = zs.TransformCoordinates(vs, Ps.getWorldMatrix()),
-                        Xs = qs.subtract(Fs).length();
-                      if (!(gs.includes("sky") || gs.includes("background") || gs.includes("environment") || Xs > 1e3)) {
-                        const qs = 1 - Math.min(Math.max((Xs - Ys) / (as - Ys), 0), 1),
-                          gs = new ss(`depthMat_${bs}`, is);
-                        gs.diffuseColor = new Ms(qs, qs, qs), gs.specularColor = new Ms(0, 0, 0), Ps.material = gs
+                    const Ps = os - Es;
+                    os += .1 * Ps, Es = Math.max(0, Es - .1 * Ps), Ps < 1 && (os = Es + 10), As.forEach(((ks, Ps) => {
+                      const Os = ks.name.toLowerCase(),
+                        zs = ks.P_().boundingBox.center,
+                        hs = ps.TransformCoordinates(zs, ks.getWorldMatrix()),
+                        xs = ts.subtract(hs).length();
+                      if (!(Os.includes("sky") || Os.includes("background") || Os.includes("environment") || xs > 1e3)) {
+                        const ts = 1 - Math.min(Math.max((xs - Es) / (os - Es), 0), 1),
+                          Os = new ss(`depthMat_${Ps}`, Ts);
+                        Os.diffuseColor = new Cs(ts, ts, ts), Os.specularColor = new Cs(0, 0, 0), ks.material = Os
                       }
                     }))
                   }
-                })().then((() => Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(323), qs.e(317), qs.e(322), qs.e(320), qs.e(312), qs.e(325), qs.e(340), qs.e(663), qs.e(303), qs.e(324), qs.e(289)]).then((() => qs(67292))))).then((Ms => Ms.GLTF2Export.GLBAsync(is, ss))).then((ss => {
-                  Ws(), ss.downloadFiles(), Ms()
+                })().then((() => Promise.all([ts.e(291), ts.e(290), ts.e(315), ts.e(316), ts.e(313), ts.e(323), ts.e(317), ts.e(322), ts.e(320), ts.e(312), ts.e(325), ts.e(340), ts.e(663), ts.e(303), ts.e(324), ts.e(289)]).then((() => ts(67174))))).then((Cs => Cs.GLTF2Export.GLBAsync(Ts, ss))).then((ss => {
+                  ns(), ss.downloadFiles(), Cs()
                 })).catch((ss => {
-                  console.error("Error exporting GLB:", ss), Ws(), Ms()
+                  console.error("Error exporting GLB:", ss), ns(), Cs()
                 }))
-              }), 100) : Promise.all([qs.e(291), qs.e(290), qs.e(315), qs.e(316), qs.e(313), qs.e(323), qs.e(317), qs.e(322), qs.e(320), qs.e(312), qs.e(325), qs.e(340), qs.e(663), qs.e(303), qs.e(324), qs.e(289)]).then((() => qs(67292))).then((qs => {
-                qs.GLTF2Export.GLBAsync(is, ss).then((ss => {
-                  Ws(), ss.downloadFiles(), Ms()
+              }), 100) : Promise.all([ts.e(291), ts.e(290), ts.e(315), ts.e(316), ts.e(313), ts.e(323), ts.e(317), ts.e(322), ts.e(320), ts.e(312), ts.e(325), ts.e(340), ts.e(663), ts.e(303), ts.e(324), ts.e(289)]).then((() => ts(67174))).then((ts => {
+                ts.GLTF2Export.GLBAsync(Ts, ss).then((ss => {
+                  ns(), ss.downloadFiles(), Cs()
                 })).catch((ss => {
-                  console.error("Error exporting GLB:", ss), Ws(), Ms()
+                  console.error("Error exporting GLB:", ss), ns(), Cs()
                 }))
               })).catch((ss => {
-                console.error("Error importing serializers:", ss), Ws(), Ms()
+                console.error("Error importing serializers:", ss), ns(), Cs()
               }))
             }
           })).catch((ss => {
-            console.error("Error downloading the scene:", ss), Ms()
+            console.error("Error downloading the scene:", ss), Cs()
           }))
-        } catch (Bs) {
-          console.error("Error taking screenshot:", Bs), Ms()
+        } catch (fs) {
+          console.error("Error taking screenshot:", fs), Cs()
         }
       }))
     }
-    const Xs = new class {
+    const xs = new class {
       constructor() {
-        this.tools = Fs.ALL_DEV_TOOLS
+        this.tools = hs.ALL_DEV_TOOLS
       }
-      downloadScene(ss, Ms) {
-        return zs(ss, Ms)
+      downloadScene(ss, Cs) {
+        return ps(ss, Cs)
       }
       async setAmbientLightIntensity(ss) {
         const {
-          Color3: Ms
-        } = await Promise.all([qs.e(291), qs.e(294)]).then((() => qs(40192)));
-        (0, Ys.h)().OX.kN().ambientColor = Ms.FromArray([ss, ss, ss])
+          Color3: Cs
+        } = await Promise.all([ts.e(291), ts.e(294)]).then((() => ts(40275)));
+        (0, Es.e)().CD.JY().ambientColor = Cs.FromArray([ss, ss, ss])
       }
-      capturePhoto(ss, Ms, qs) {
-        return function(ss, Ms, qs, Ps) {
-          return (0, gs.d)(vs(ss), Ms, qs, Ps)
-        }((0, Ys.h)(), ss, Ms, qs)
+      capturePhoto(ss, Cs, ts) {
+        return function(ss, Cs, ts, ks) {
+          return (0, Os.e)(zs(ss), Cs, ts, ks)
+        }((0, Es.e)(), ss, Cs, ts)
       }
       snapshotNextFrame() {
-        return (0, gs.h)(vs((0, Ys.h)()))
+        return (0, Os.k)(zs((0, Es.e)()))
       }
     }
   },
-  44322: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => gs,
-      f: () => Fs,
-      h: () => vs
+  44378: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Os,
+      h: () => hs,
+      k: () => zs
     });
-    var Ps = qs(2126);
-    const as = 33177600,
-      Ys = 3e4;
-    let bs = !1;
+    var ks = ts(2097);
+    const os = 33177600,
+      Es = 3e4;
+    let Ps = !1;
 
-    function gs(ss, Ms, qs) {
-      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function Os(ss, Cs, ts) {
+      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: gs = 1,
-        type: vs = "image/png",
-        quality: Fs
-      } = Ps;
-      return ss.XX() ? bs ? Promise.reject(new Error("A screenshot is already being taken")) : (bs = !0, new Promise(((Ps, zs) => {
-        let Xs, ds = 2,
-          os = null;
-        const Bs = () => {
-          var Ms;
-          bs = !1, null === (Ms = os) || void 0 === Ms || Ms(), clearTimeout(Xs);
+        scale: Os = 1,
+        type: zs = "image/png",
+        quality: hs
+      } = ks;
+      return ss.Nx() ? Ps ? Promise.reject(new Error("A screenshot is already being taken")) : (Ps = !0, new Promise(((ks, ps) => {
+        let xs, Ds = 2,
+          qs = null;
+        const fs = () => {
+          var Cs;
+          Ps = !1, null === (Cs = qs) || void 0 === Cs || Cs(), clearTimeout(xs);
           try {
             ss.restoreSize()
-          } catch (qs) {
-            console.error("A screenshot couldn't size the canvas back", qs)
+          } catch (ts) {
+            console.error("A screenshot couldn't size the canvas back", ts)
           }
         };
-        Xs = setTimeout((() => {
-          Bs(), zs(new Error("No frame was drawn to capture"))
-        }), Ys);
+        xs = setTimeout((() => {
+          fs(), ps(new Error("No frame was drawn to capture"))
+        }), Es);
         try {
-          const Ps = function(ss, Ms, qs) {
-            const Ps = Math.max(1, ss),
-              Ys = Math.max(1, Ms),
-              bs = Math.min(1, qs / Math.max(Ps, Ys), Math.sqrt(as / (Ps * Ys)));
+          const ks = function(ss, Cs, ts) {
+            const ks = Math.max(1, ss),
+              Es = Math.max(1, Cs),
+              Ps = Math.min(1, ts / Math.max(ks, Es), Math.sqrt(os / (ks * Es)));
             return {
-              width: Math.max(1, Math.floor(Ps * bs)),
-              height: Math.max(1, Math.floor(Ys * bs))
+              width: Math.max(1, Math.floor(ks * Ps)),
+              height: Math.max(1, Math.floor(Es * Ps))
             }
-          }(Ms, qs, ss.maxTextureSize);
-          ss.resize(Ps.width, Ps.height, gs * Ps.width / Math.max(1, Ms))
-        } catch (Os) {
-          return Bs(), void zs(Os)
+          }(Cs, ts, ss.maxTextureSize);
+          ss.resize(ks.width, ks.height, Os * ks.width / Math.max(1, Cs))
+        } catch (Hs) {
+          return fs(), void ps(Hs)
         }
-        os = ss.onFrameDrawn((() => {
-          if (ds--, ds > 0) return;
+        qs = ss.onFrameDrawn((() => {
+          if (Ds--, Ds > 0) return;
           const {
-            canvas: Ms
-          } = ss, qs = {
-            width: Ms.width,
-            height: Ms.height
+            canvas: Cs
+          } = ss, ts = {
+            width: Cs.width,
+            height: Cs.height
           };
           try {
-            "toBlob" in Ms ? Ms.toBlob((ss => {
-              ss ? Ps({
+            "toBlob" in Cs ? Cs.toBlob((ss => {
+              ss ? ks({
                 blob: ss,
-                ...qs
-              }) : zs(new Error("The canvas gave no image"))
-            }), vs, Fs) : Ms.convertToBlob({
-              type: vs,
-              quality: Fs
+                ...ts
+              }) : ps(new Error("The canvas gave no image"))
+            }), zs, hs) : Cs.convertToBlob({
+              type: zs,
+              quality: hs
             }).then((ss => {
-              Ps({
+              ks({
                 blob: ss,
-                ...qs
+                ...ts
               })
-            }), zs)
-          } catch (Os) {
-            zs(Os)
+            }), ps)
+          } catch (Hs) {
+            ps(Hs)
           } finally {
-            Bs()
+            fs()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
 
-    function vs(ss) {
-      return ss.XX() ? new Promise(((Ms, qs) => {
-        let Ps;
-        const as = ss.onFrameDrawn((() => {
-          as(), clearTimeout(Ps), createImageBitmap(ss.canvas).then(Ms, qs)
+    function zs(ss) {
+      return ss.Nx() ? new Promise(((Cs, ts) => {
+        let ks;
+        const os = ss.onFrameDrawn((() => {
+          os(), clearTimeout(ks), createImageBitmap(ss.canvas).then(Cs, ts)
         }));
-        Ps = setTimeout((() => {
-          as(), qs(new Error("No frame was drawn to take"))
-        }), Ys)
+        ks = setTimeout((() => {
+          os(), ts(new Error("No frame was drawn to take"))
+        }), Es)
       })) : Promise.reject(new Error("No game is drawing"))
     }
-    async function Fs(ss, Ms, qs) {
+    async function hs(ss, Cs, ts) {
       try {
-        const as = await gs(ss, Ms, qs);
-        (0, Ps.d)(as.blob, `bloxd-screenshot-${as.width}x${as.height}-${Date.now()}.png`)
-      } catch (as) {
-        console.error("Error taking screenshot:", as)
+        const os = await Os(ss, Cs, ts);
+        (0, ks.c)(os.blob, `bloxd-screenshot-${os.width}x${os.height}-${Date.now()}.png`)
+      } catch (os) {
+        console.error("Error taking screenshot:", os)
       }
     }
   },
-  40477: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Fs,
-      g: () => gs,
-      k: () => bs
+  40514: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => hs,
+      e: () => Os,
+      f: () => Ps
     });
-    var Ps = qs(40470),
-      as = qs(40479);
-    let Ys = 0;
+    var ks = ts(40506),
+      os = ts(40519);
+    let Es = 0;
 
-    function bs(ss, Ms) {
-      const qs = ss;
-      qs._noaFaceGroups = null !== Ms && void 0 !== Ms ? Ms : null, qs._noaFaceEpoch = -1, qs._noaFaceMask = -1, qs._noaFaceCount = -1, qs._noaFaceMaterial = null;
-      const Ps = ss.iH;
-      Ps && 1 === Ps.length && (Ps[0].indexStart = 0, Ps[0].indexCount = ss.getTotalIndices())
+    function Ps(ss, Cs) {
+      const ts = ss;
+      ts._noaFaceGroups = null !== Cs && void 0 !== Cs ? Cs : null, ts._noaFaceEpoch = -1, ts._noaFaceMask = -1, ts._noaFaceCount = -1, ts._noaFaceMaterial = null;
+      const ks = ss.sK;
+      ks && 1 === ks.length && (ks[0].indexStart = 0, ks[0].indexCount = ss.getTotalIndices())
     }
 
-    function gs(ss, Ms) {
-      if (Ms) {
-        Ys++;
-        for (const Ms of ss) {
-          const ss = Ms._noaFaceGroups;
-          ss && bs(Ms, ss)
+    function Os(ss, Cs) {
+      if (Cs) {
+        Es++;
+        for (const Cs of ss) {
+          const ss = Cs._noaFaceGroups;
+          ss && Ps(Cs, ss)
         }
-      } else Ys = Math.max(0, Ys - 1)
+      } else Es = Math.max(0, Es - 1)
     }
 
-    function vs(ss, Ms, qs) {
-      let as = -1,
-        Ys = 0;
-      for (let bs = 0; bs < Ps.f; bs++) {
-        const qs = ss[bs],
-          gs = ss[bs + 1];
-        gs > qs && Ms & 1 << Ps.c[bs] && (as < 0 && (as = qs), Ys = gs)
+    function zs(ss, Cs, ts) {
+      let os = -1,
+        Es = 0;
+      for (let Ps = 0; Ps < ks.d; Ps++) {
+        const ts = ss[Ps],
+          Os = ss[Ps + 1];
+        Os > ts && Cs & 1 << ks.b[Ps] && (os < 0 && (os = ts), Es = Os)
       }
-      return as < 0 ? (qs[0] = 0, qs[1] = 0, 0) : (qs[0] = as, qs[1] = Ys - as, Ys - as)
+      return os < 0 ? (ts[0] = 0, ts[1] = 0, 0) : (ts[0] = os, ts[1] = Es - os, Es - os)
     }
-    class Fs {
-      constructor(ss, Ms) {
-        this.bX = ss, this.engine = Ms, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class hs {
+      constructor(ss, Cs) {
+        this.Zx = ss, this.engine = Cs, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(ss, Ms) {
-        if (!Ms) return;
-        const qs = Ms.getProjectionMatrix().m,
-          bs = 0 === Ys && 0 === qs[15],
-          gs = Ms.globalPosition,
+      apply(ss, Cs) {
+        if (!Cs) return;
+        const ts = Cs.getProjectionMatrix().m,
+          Ps = 0 === Es && 0 === ts[15],
+          Os = Cs.globalPosition,
           {
-            engine: Fs
+            engine: hs
           } = this,
-          zs = bs ? (0, as.d)(qs, Fs.getRenderWidth(), Fs.getRenderHeight()) : 0;
-        gs.x === this.eyeX && gs.y === this.eyeY && gs.z === this.eyeZ && zs === this.focalPx && bs === this.culling || (this.epoch++, this.eyeX = gs.x, this.eyeY = gs.y, this.eyeZ = gs.z, this.focalPx = zs, this.culling = bs);
+          ps = Ps ? (0, os.d)(ts, hs.getRenderWidth(), hs.getRenderHeight()) : 0;
+        Os.x === this.eyeX && Os.y === this.eyeY && Os.z === this.eyeZ && ps === this.focalPx && Ps === this.culling || (this.epoch++, this.eyeX = Os.x, this.eyeY = Os.y, this.eyeZ = Os.z, this.focalPx = ps, this.culling = Ps);
         const {
-          epoch: Xs,
-          range: ds
-        } = this, os = this.bX / 2, Bs = os * Math.sqrt(3), Os = ss.data, is = ss.length;
-        let Ds = 0;
-        for (let Ys = 0; Ys < is; Ys++) {
-          const ss = Os[Ys],
-            Ms = ss._noaFaceGroups;
-          if (Ms && (ss._noaFaceEpoch !== Xs || ss._noaFaceMaterial !== ss.material)) {
-            ss._noaFaceEpoch = Xs, ss._noaFaceMaterial = ss.material;
-            const qs = ss.iH,
-              Ys = qs && 1 === qs.length ? qs[0] : null;
-            let Fs = -1;
-            if (bs && Ys && (0, Ps.v)(ss.material)) {
-              const qs = ss.position,
-                Ps = gs.x - qs.x,
-                Ys = gs.y - qs.y,
-                bs = gs.z - qs.z,
-                vs = Ps - os,
-                Xs = Ys - os,
-                ds = bs - os,
-                Os = Math.sqrt(vs * vs + Xs * Xs + ds * ds) + Bs;
-              Fs = (0, as.g)(Ms, Ps, Ys, bs, (0, as.e)(Os, zs))
+          epoch: xs,
+          range: Ds
+        } = this, qs = this.Zx / 2, fs = qs * Math.sqrt(3), Hs = ss.data, Ts = ss.length;
+        let Ms = 0;
+        for (let Es = 0; Es < Ts; Es++) {
+          const ss = Hs[Es],
+            Cs = ss._noaFaceGroups;
+          if (Cs && (ss._noaFaceEpoch !== xs || ss._noaFaceMaterial !== ss.material)) {
+            ss._noaFaceEpoch = xs, ss._noaFaceMaterial = ss.material;
+            const ts = ss.sK,
+              Es = ts && 1 === ts.length ? ts[0] : null;
+            let hs = -1;
+            if (Ps && Es && (0, ks.l)(ss.material)) {
+              const ts = ss.position,
+                ks = Os.x - ts.x,
+                Es = Os.y - ts.y,
+                Ps = Os.z - ts.z,
+                zs = ks - qs,
+                xs = Es - qs,
+                Ds = Ps - qs,
+                Hs = Math.sqrt(zs * zs + xs * xs + Ds * Ds) + fs;
+              hs = (0, os.k)(Cs, ks, Es, Ps, (0, os.e)(Hs, ps))
             }
-            if (Ys && Fs !== ss._noaFaceMask) {
-              ss._noaFaceMask = Fs;
-              let qs = 0,
-                as = Ms[Ps.f]; - 1 !== Fs && (as = vs(Ms, Fs, ds), qs = ds[0]), ss._noaFaceCount = as, Ys.indexStart = 6 * qs, Ys.indexCount = 6 * as, Ys.setBoundingInfo(ss.mw())
+            if (Es && hs !== ss._noaFaceMask) {
+              ss._noaFaceMask = hs;
+              let ts = 0,
+                os = Cs[ks.d]; - 1 !== hs && (os = zs(Cs, hs, Ds), ts = Ds[0]), ss._noaFaceCount = os, Es.indexStart = 6 * ts, Es.indexCount = 6 * os, Es.setBoundingInfo(ss.P_())
             }
           }
-          Ms && 0 === ss._noaFaceCount || (Os[Ds++] = ss)
+          Cs && 0 === ss._noaFaceCount || (Hs[Ms++] = ss)
         }
-        ss.length = Ds
+        ss.length = Ms
       }
     }
   },
-  40456: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs,
-      f: () => gs
+  40500: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => zs,
+      e: () => Os
     });
-    const Ps = new WeakSet;
-    let as = 0;
-    const Ys = new Set;
+    const ks = new WeakSet;
+    let os = 0;
+    const Es = new Set;
 
-    function bs(ss, Ms) {
-      ss._data = Ms
+    function Ps(ss, Cs) {
+      ss._data = Cs
     }
 
-    function gs(ss) {
-      var Ms, qs;
-      (null !== (Ms = null === (qs = ss.getBuffer()) || void 0 === qs ? void 0 : qs.capacity) && void 0 !== Ms ? Ms : 0) > 0 && (Ps.add(ss), 0 === as ? bs(ss, null) : Ys.add(ss))
+    function Os(ss) {
+      var Cs, ts;
+      (null !== (Cs = null === (ts = ss.getBuffer()) || void 0 === ts ? void 0 : ts.capacity) && void 0 !== Cs ? Cs : 0) > 0 && (ks.add(ss), 0 === os ? Ps(ss, null) : Es.add(ss))
     }
 
-    function vs(ss) {
-      as++;
-      for (const qs of function(ss) {
-          const Ms = new Set;
-          for (const as of ss) {
-            const ss = as.geometry;
-            for (const as of Object.values(null !== (qs = null === ss || void 0 === ss ? void 0 : ss.getVertexBuffers()) && void 0 !== qs ? qs : {})) {
-              var qs;
-              const ss = as.getWrapperBuffer();
-              Ps.has(ss) && Ms.add(ss)
+    function zs(ss) {
+      os++;
+      for (const ts of function(ss) {
+          const Cs = new Set;
+          for (const os of ss) {
+            const ss = os.geometry;
+            for (const os of Object.values(null !== (ts = null === ss || void 0 === ss ? void 0 : ss.getVertexBuffers()) && void 0 !== ts ? ts : {})) {
+              var ts;
+              const ss = os.getWrapperBuffer();
+              ks.has(ss) && Cs.add(ss)
             }
           }
-          return Ms
-        }(ss)) qs.getData() || Fs(qs), Ys.add(qs);
-      let Ms = !0;
+          return Cs
+        }(ss)) ts.getData() || hs(ts), Es.add(ts);
+      let Cs = !0;
       return () => {
-        if (Ms && (Ms = !1, as--, 0 === as)) {
-          for (const ss of Ys) bs(ss, null);
-          Ys.clear()
+        if (Cs && (Cs = !1, os--, 0 === os)) {
+          for (const ss of Es) Ps(ss, null);
+          Es.clear()
         }
       }
     }
 
-    function Fs(ss) {
-      const Ms = ss.getBuffer();
-      if (!Ms || !(Ms.capacity > 0)) return;
-      const qs = ss._engine,
-        Ps = new Uint8Array(Ms.capacity);
-      qs.bindArrayBuffer(Ms), qs._gl.getBufferSubData(qs._gl.ARRAY_BUFFER, 0, Ps), qs._resetVertexBufferBinding(), bs(ss, Ps)
+    function hs(ss) {
+      const Cs = ss.getBuffer();
+      if (!Cs || !(Cs.capacity > 0)) return;
+      const ts = ss._engine,
+        ks = new Uint8Array(Cs.capacity);
+      ts.bindArrayBuffer(Cs), ts._gl.getBufferSubData(ts._gl.ARRAY_BUFFER, 0, ks), ts._resetVertexBufferBinding(), Ps(ss, ks)
     }
   },
-  40470: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => bs,
-      f: () => Ys,
-      h: () => vs,
-      k: () => Ps,
-      n: () => gs,
-      r: () => as,
-      v: () => Fs
+  40506: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ps,
+      d: () => Es,
+      e: () => zs,
+      g: () => ks,
+      j: () => Os,
+      k: () => os,
+      l: () => hs
     });
-    const Ps = 6,
-      as = [0, 2, 4, 1, 3, 5, 0, 2],
-      Ys = 6,
-      bs = [1, 0, 3, 2, 5, 4];
-    for (let zs = Ys; zs < as.length; zs++)
-      if (as[zs] !== as[zs - Ys]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const gs = as.length + 1,
-      vs = (() => {
+    const ks = 6,
+      os = [0, 2, 4, 1, 3, 5, 0, 2],
+      Es = 6,
+      Ps = [1, 0, 3, 2, 5, 4];
+    for (let ps = Es; ps < os.length; ps++)
+      if (os[ps] !== os[ps - Es]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const Os = os.length + 1,
+      zs = (() => {
         const ss = [];
-        for (let Ms = 0; Ms < Ys; Ms++) ss[as[Ms]] = Ms;
+        for (let Cs = 0; Cs < Es; Cs++) ss[os[Cs]] = Cs;
         return ss
       })();
 
-    function Fs(ss) {
+    function hs(ss) {
       return !!ss && ss.backFaceCulling && (0 === ss.transparencyMode || 1 === ss.transparencyMode)
     }
   },
-  40479: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => gs,
-      e: () => vs,
-      f: () => zs,
-      g: () => Fs,
-      j: () => Bs
+  40519: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os,
+      e: () => zs,
+      g: () => ps,
+      k: () => hs,
+      n: () => fs
     });
-    var Ps = qs(40470);
-    const as = 1 / 16,
-      Ys = 1 / 64,
-      bs = 2048;
-    Ps.k;
+    var ks = ts(40506);
+    const os = 1 / 16,
+      Es = 1 / 64,
+      Ps = 2048;
+    ks.g;
 
-    function gs(ss, Ms, qs) {
-      return Math.min(Math.abs(ss[0] * Ms), Math.abs(ss[5] * qs)) / 2
+    function Os(ss, Cs, ts) {
+      return Math.min(Math.abs(ss[0] * Cs), Math.abs(ss[5] * ts)) / 2
     }
 
-    function vs(ss, Ms) {
-      return as + Ys * ss * ss / Ms
+    function zs(ss, Cs) {
+      return os + Es * ss * ss / Cs
     }
 
-    function Fs(ss, Ms, qs, as, Ys) {
-      const bs = Ps.n;
-      return zs(ss[bs], ss[bs + 1], ss[bs + 2], ss[bs + 3], ss[bs + 4], ss[bs + 5], Ms, qs, as, Ys)
+    function hs(ss, Cs, ts, os, Es) {
+      const Ps = ks.j;
+      return ps(ss[Ps], ss[Ps + 1], ss[Ps + 2], ss[Ps + 3], ss[Ps + 4], ss[Ps + 5], Cs, ts, os, Es)
     }
 
-    function zs(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs) {
-      return (bs <= ss - Fs ? 0 : 1) | (bs >= Ms + Fs ? 0 : 2) | (gs <= qs - Fs ? 0 : 4) | (gs >= Ps + Fs ? 0 : 8) | (vs <= as - Fs ? 0 : 16) | (vs >= Ys + Fs ? 0 : 32)
+    function ps(ss, Cs, ts, ks, os, Es, Ps, Os, zs, hs) {
+      return (Ps <= ss - hs ? 0 : 1) | (Ps >= Cs + hs ? 0 : 2) | (Os <= ts - hs ? 0 : 4) | (Os >= ks + hs ? 0 : 8) | (zs <= os - hs ? 0 : 16) | (zs >= Es + hs ? 0 : 32)
     }
-    const Xs = (() => {
+    const xs = (() => {
         const ss = [];
-        for (let Ms = 0; Ms < Ps.r.length; Ms++) {
-          let qs = 0;
-          for (let as = Ms + 1; as <= Ps.r.length; as++) {
-            const Ys = 1 << Ps.r[as - 1];
-            if (qs & Ys) break;
-            qs |= Ys, ss.push({
-              start: Ms,
-              end: as,
-              Ea: qs
+        for (let Cs = 0; Cs < ks.k.length; Cs++) {
+          let ts = 0;
+          for (let os = Cs + 1; os <= ks.k.length; os++) {
+            const Es = 1 << ks.k[os - 1];
+            if (ts & Es) break;
+            ts |= Es, ss.push({
+              start: Cs,
+              end: os,
+              Jo: ts
             })
           }
         }
         return ss
       })(),
-      ds = [];
+      Ds = [];
 
-    function os(ss, Ms) {
-      const qs = Ps.h[Ms];
-      return ss[qs + 1] - ss[qs]
+    function qs(ss, Cs) {
+      const ts = ks.e[Cs];
+      return ss[ts + 1] - ss[ts]
     }
 
-    function Bs(ss, Ms, qs) {
-      let as = 0;
-      for (let bs = 0; bs < Ps.k; bs++) os(ss, bs) > 0 && (as |= 1 << bs);
-      if (0 === (Ms &= as)) return 0;
-      if (Ms === as) return qs[0] = 0, qs[1] = ss[Ps.f], 1;
-      let Ys = null,
-        gs = 1 / 0;
-      for (const Fs of function(ss) {
-          let Ms = ds[ss];
-          if (Ms) return Ms;
-          const qs = new Map,
-            Ps = (ss, Ms) => {
-              const Ps = 4 * ss + Ms.length / 2;
-              qs.has(Ps) || qs.set(Ps, {
-                Ea: ss,
-                windows: Ms
+    function fs(ss, Cs, ts) {
+      let os = 0;
+      for (let Ps = 0; Ps < ks.g; Ps++) qs(ss, Ps) > 0 && (os |= 1 << Ps);
+      if (0 === (Cs &= os)) return 0;
+      if (Cs === os) return ts[0] = 0, ts[1] = ss[ks.d], 1;
+      let Es = null,
+        Os = 1 / 0;
+      for (const hs of function(ss) {
+          let Cs = Ds[ss];
+          if (Cs) return Cs;
+          const ts = new Map,
+            ks = (ss, Cs) => {
+              const ks = 4 * ss + Cs.length / 2;
+              ts.has(ks) || ts.set(ks, {
+                Jo: ss,
+                windows: Cs
               })
             };
-          for (const Ys of Xs)
-            if ((Ys.Ea & ss) === ss && Ps(Ys.Ea, [Ys.start, Ys.end]), 0 !== (Ys.Ea & ss))
-              for (const Ms of Xs) Ms.start < Ys.end || 0 !== (Ys.Ea & Ms.Ea) || 0 === (Ms.Ea & ss) || ((Ys.Ea | Ms.Ea) & ss) !== ss || Ps(Ys.Ea | Ms.Ea, [Ys.start, Ys.end, Ms.start, Ms.end]);
-          const as = [...qs.values()];
-          return Ms = as.filter((ss => !as.some((Ms => Ms !== ss && (Ms.Ea & ss.Ea) === Ms.Ea && Ms.windows.length <= ss.windows.length)))), ds[ss] = Ms, Ms
-        }(Ms)) {
-        let qs = (Fs.windows.length / 2 - 1) * bs;
-        const vs = Fs.Ea & ~Ms & as;
-        for (let Ms = 0; Ms < Ps.k; Ms++) vs & 1 << Ms && (qs += os(ss, Ms));
-        qs < gs && (Ys = Fs, gs = qs)
+          for (const Es of xs)
+            if ((Es.Jo & ss) === ss && ks(Es.Jo, [Es.start, Es.end]), 0 !== (Es.Jo & ss))
+              for (const Cs of xs) Cs.start < Es.end || 0 !== (Es.Jo & Cs.Jo) || 0 === (Cs.Jo & ss) || ((Es.Jo | Cs.Jo) & ss) !== ss || ks(Es.Jo | Cs.Jo, [Es.start, Es.end, Cs.start, Cs.end]);
+          const os = [...ts.values()];
+          return Cs = os.filter((ss => !os.some((Cs => Cs !== ss && (Cs.Jo & ss.Jo) === Cs.Jo && Cs.windows.length <= ss.windows.length)))), Ds[ss] = Cs, Cs
+        }(Cs)) {
+        let ts = (hs.windows.length / 2 - 1) * Ps;
+        const zs = hs.Jo & ~Cs & os;
+        for (let Cs = 0; Cs < ks.g; Cs++) zs & 1 << Cs && (ts += qs(ss, Cs));
+        ts < Os && (Es = hs, Os = ts)
       }
-      const vs = Ys.windows;
-      for (let Ps = 0; Ps < vs.length; Ps += 2) {
-        const Ms = ss[vs[Ps]];
-        qs[Ps] = Ms, qs[Ps + 1] = ss[vs[Ps + 1]] - Ms
+      const zs = Es.windows;
+      for (let ks = 0; ks < zs.length; ks += 2) {
+        const Cs = ss[zs[ks]];
+        ts[ks] = Cs, ts[ks + 1] = ss[zs[ks + 1]] - Cs
       }
-      return vs.length / 2
+      return zs.length / 2
     }
   }
 };

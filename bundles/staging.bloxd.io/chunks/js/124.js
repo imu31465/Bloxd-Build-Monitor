@@ -1,26 +1,26 @@
 export const id = 124;
 export const ids = [124];
 export const modules = {
-  6584: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => Zs
+  6748: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => As
     });
-    var Ps = qs(1867),
-      as = qs(60),
-      Ys = qs(1467),
-      bs = qs(1368),
-      gs = qs(1359),
-      vs = qs(2577),
-      Fs = qs(1855),
-      zs = qs(1796),
-      Xs = qs(1350),
-      ds = qs(25),
-      os = qs(1785),
-      Bs = qs(1713),
-      Os = qs(4104),
-      is = qs(1880),
-      Ds = qs(1552);
-    const ts = [{
+    var ks = ts(1853),
+      os = ts(49),
+      Es = ts(1428),
+      Ps = ts(1343),
+      Os = ts(1334),
+      zs = ts(2568),
+      hs = ts(1839),
+      ps = ts(1778),
+      xs = ts(1331),
+      Ds = ts(12),
+      qs = ts(1766),
+      fs = ts(1679),
+      Hs = ts(4155),
+      Ts = ts(1870),
+      Ms = ts(1516);
+    const ws = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,77 +33,77 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      Gs = {
+      Xs = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function Zs() {
+    function As() {
       const {
         t: ss
-      } = (0, Ys.H)(), Ms = (0, Fs.useNavigatePreserveSearch)(), qs = (0, Ps.y)(), {
-        isUserContextUpdating: Zs
-      } = (0, bs.b)(), Us = (0, vs.d)("studio"), Qs = (0, gs.j)(), Ws = (Es = qs.pathname).startsWith(is.y) ? null : Es.startsWith(Gs.docs) ? "docs" : Es.startsWith(Gs.leaderboard) ? "leaderboard" : "myGames";
-      var Es;
-      const cs = function(ss) {
-        return ss.startsWith(is.y) ? {
+      } = (0, Es.F)(), Cs = (0, hs.useNavigatePreserveSearch)(), ts = (0, ks.r)(), {
+        isUserContextUpdating: As
+      } = (0, Ps.b)(), Ss = (0, zs.e)("studio"), us = (0, Os.k)(), ns = (vs = ts.pathname).startsWith(Ts.t) ? null : vs.startsWith(Xs.docs) ? "docs" : vs.startsWith(Xs.leaderboard) ? "leaderboard" : "myGames";
+      var vs;
+      const ls = function(ss) {
+        return ss.startsWith(Ts.t) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: Gs.myGames
+          to: Xs.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(qs.pathname);
-      return (0, as.useEffect)((() => {
-        ds.d.set({
+      }(ts.pathname);
+      return (0, os.useEffect)((() => {
+        Ds.c.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, Ds.jsxs)("div", {
+      }), []), (0, Ms.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [Us && (0, Ds.jsx)("aside", {
+        children: [Ss && (0, Ms.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, Ds.jsx)(Os.d, {})
-        }), (0, Ds.jsxs)("div", {
+          children: (0, Ms.jsx)(Hs.d, {})
+        }), (0, Ms.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, Ds.jsxs)("div", {
+          children: [(0, Ms.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, Ds.jsx)(Xs.d, {
+            children: [(0, Ms.jsx)(xs.b, {
               show: !0,
-              socialBarIsDocked: Us
-            }), (0, Ds.jsxs)("nav", {
+              socialBarIsDocked: Ss
+            }), (0, Ms.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, Ds.jsx)(os.b, {
-                icon: cs.icon,
+              children: [(0, Ms.jsx)(qs.b, {
+                icon: ls.icon,
                 onClick: () => {
-                  Ms(cs.to)
+                  Cs(ls.to)
                 },
-                children: ss(cs.title)
-              }), (0, Ds.jsx)("div", {
+                children: ss(ls.title)
+              }), (0, Ms.jsx)("div", {
                 className: "StudioNavTabs",
-                children: ts.map((qs => (0, Ds.jsxs)(os.P, {
-                  active: Ws === qs.id,
-                  href: Gs[qs.id],
+                children: ws.map((ts => (0, Ms.jsxs)(qs.P, {
+                  active: ns === ts.id,
+                  href: Xs[ts.id],
                   onClick: () => {
-                    Ms(Gs[qs.id])
+                    Cs(Xs[ts.id])
                   },
-                  children: [(0, Ds.jsx)(Bs.c, {
-                    name: qs.icon
-                  }), !Qs && ss(qs.title)]
-                }, qs.id)))
+                  children: [(0, Ms.jsx)(fs.c, {
+                    name: ts.icon
+                  }), !us && ss(ts.title)]
+                }, ts.id)))
               })]
             })]
-          }), (0, Ds.jsxs)("main", {
+          }), (0, Ms.jsxs)("main", {
             className: "StudioBottom",
-            children: [Zs && (0, Ds.jsx)("div", {
+            children: [As && (0, Ms.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, Ds.jsx)(zs.c, {})
-            }), !Zs && (0, Ds.jsx)("div", {
+              children: (0, Ms.jsx)(ps.b, {})
+            }), !As && (0, Ms.jsx)("div", {
               className: "StudioContent",
-              children: (0, Ds.jsx)(Ps.h, {})
+              children: (0, Ms.jsx)(ks.d, {})
             })]
           })]
         })]

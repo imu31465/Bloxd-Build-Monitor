@@ -1,42 +1,42 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  6691: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => bs,
-      d: () => Ys
+  6861: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ps,
+      e: () => Es
     });
-    var Ps = qs(1480),
-      as = qs(1831);
-    async function Ys(ss, Ms) {
+    var ks = ts(1438),
+      os = ts(1824);
+    async function Es(ss, Cs) {
       try {
-        return await as.e.getGame(ss, Ms, !0)
-      } catch (qs) {
-        if ((0, as.f)(qs)) throw qs;
-        return console.error("Failed to get game, asking again", qs), await as.e.getGame(ss, Ms, !0)
+        return await os.e.getGame(ss, Cs, !0)
+      } catch (ts) {
+        if ((0, os.g)(ts)) throw ts;
+        return console.error("Failed to get game, asking again", ts), await os.e.getGame(ss, Cs, !0)
       }
     }
-    async function bs(ss) {
-      const Ms = await fetch(`${Ps.clientSideServerUrls.s3Url}/${ss}`, {
+    async function Ps(ss) {
+      const Cs = await fetch(`${ks.clientSideServerUrls.s3Url}/${ss}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === Ms.status || 403 === Ms.status) return null;
-      if (!Ms.ok) throw new Error(`Failed to download the texture pack (${Ms.status})`);
-      return await Ms.json()
+      if (404 === Cs.status || 403 === Cs.status) return null;
+      if (!Cs.ok) throw new Error(`Failed to download the texture pack (${Cs.status})`);
+      return await Cs.json()
     }
   },
-  44394: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      gamePackSource: () => as
+  44445: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      gamePackSource: () => os
     });
-    var Ps = qs(6691);
+    var ks = ts(6861);
 
-    function as(ss) {
+    function os(ss) {
       return {
-        packKey: async Ms => (await (0, Ps.d)(ss, Ms)).customTexturePackKey,
-        fetchPack: Ps.b
+        packKey: async Cs => (await (0, ks.e)(ss, Cs)).customTexturePackKey,
+        fetchPack: ks.b
       }
     }
   }

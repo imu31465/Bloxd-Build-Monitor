@@ -1,104 +1,104 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  42345: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      reportShaderPackCouldntRun: () => Xs,
-      reportShaderPackFailedInGame: () => ds,
-      reportShaderPackSession: () => os
+  42410: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      reportShaderPackCouldntRun: () => xs,
+      reportShaderPackFailedInGame: () => Ds,
+      reportShaderPackSession: () => qs
     });
-    var Ps = qs(753),
-      as = qs(891),
-      Ys = qs(1821),
-      bs = qs(2168),
-      gs = qs(1831),
-      vs = qs(39448),
-      Fs = qs(1072),
-      zs = qs(4441);
+    var ks = ts(692),
+      os = ts(818),
+      Es = ts(1813),
+      Ps = ts(2126),
+      Os = ts(1824),
+      zs = ts(39560),
+      hs = ts(1016),
+      ps = ts(4537);
 
-    function Xs(ss) {
-      (0, bs.reportClientError)("matchmake_failed", ss, Ps.h[Ps.h.SHADER_PACK])
+    function xs(ss) {
+      (0, Ps.reportClientError)("matchmake_failed", ss, ks.j[ks.j.SHADER_PACK])
     }
 
-    function ds() {
-      Xs("shaderPack:failedToCompile"), zs.shaderPackPage.loadActive().then((async ss => {
+    function Ds() {
+      xs("shaderPack:failedToCompile"), ps.shaderPackPage.loadActive().then((async ss => {
         if (null !== ss && void 0 !== ss && ss.presetCopy) {
           const {
-            turnOffFailedPreset: Ms
-          } = await qs.e(157).then((() => qs(8360)));
-          await Ms(ss.presetCopy)
+            turnOffFailedPreset: Cs
+          } = await ts.e(157).then((() => ts(8587)));
+          await Cs(ss.presetCopy)
         }
       })).catch((ss => {
         console.error("Failed to turn off the shader pack preset", ss)
       }))
     }
-    async function os(ss, Ms) {
-      var qs;
-      const Ps = null === (qs = await zs.shaderPackPage.preload()) || void 0 === qs ? void 0 : qs.listing,
-        bs = (0, vs.b)();
-      Ps && null !== bs && await gs.e.reportShaderPackSession(ss, {
-        packId: Ps.packId,
-        sourceHash: Ps.sourceHash,
-        game: (0, Ys.g)(Ms, as.p, "other"),
-        playSessionId: bs,
-        visitSessionId: (0, Fs.getVisitSessionId)()
+    async function qs(ss, Cs) {
+      var ts;
+      const ks = null === (ts = await ps.shaderPackPage.preload()) || void 0 === ts ? void 0 : ts.listing,
+        Ps = (0, zs.e)();
+      ks && null !== Ps && await Os.e.reportShaderPackSession(ss, {
+        packId: ks.packId,
+        sourceHash: ks.sourceHash,
+        game: (0, Es.c)(Cs, os.D, "other"),
+        playSessionId: Ps,
+        visitSessionId: (0, hs.getVisitSessionId)()
       })
     }
   },
-  39448: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => ds,
-      e: () => zs,
-      h: () => os,
-      l: () => Xs
+  39560: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ds,
+      g: () => ps,
+      i: () => qs,
+      k: () => xs
     });
-    var Ps = qs(450),
-      as = qs(1065),
-      Ys = qs(1075),
-      bs = qs(36);
-    const gs = {
+    var ks = ts(404),
+      os = ts(1007),
+      Es = ts(1020),
+      Ps = ts(21);
+    const Os = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      vs = "playSessionGameNameWithVariation",
-      Fs = "wasMatchmakePlayer";
+      zs = "playSessionGameNameWithVariation",
+      hs = "wasMatchmakePlayer";
 
-    function zs() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l;
-      (0, Ys.j)(ss, gs)
+    function ps() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m;
+      (0, Es.j)(ss, Os)
     }
 
-    function Xs() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).setItem(Fs, !0)
+    function xs() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m).setItem(hs, !0)
     }
 
-    function ds() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l;
-      return (0, Ys.b)(ss, gs)
+    function Ds() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m;
+      return (0, Es.e)(ss, Os)
     }
 
-    function os(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bs.l;
-      const qs = (0, Ys.b)(Ms, gs),
-        zs = function(ss) {
-          const Ms = ss.getItem(vs);
-          return "string" !== typeof Ms ? null : Ms
-        }(Ms),
-        Xs = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).getItem(Fs)
-        }(Ms);
-      let ds;
-      return ds = null !== qs && null !== zs && (0, Ys.f)(Ms, gs) && function(ss, Ms, qs) {
-          const as = (0, Ps.mc)(ss),
-            Ys = (0, Ps.mc)(Ms),
-            bs = (0, Ps.hc)(ss),
-            gs = (0, Ps.hc)(Ms);
-          return !(as !== Ys || !qs) || as === Ys && bs === gs
-        }(zs, ss, Xs) ? qs : (0, as.f)(), (0, Ys.n)(Ms, gs, ds), Ms.setItem(vs, ss),
+    function qs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.m;
+      const ts = (0, Es.e)(Cs, Os),
+        ps = function(ss) {
+          const Cs = ss.getItem(zs);
+          return "string" !== typeof Cs ? null : Cs
+        }(Cs),
+        xs = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m).getItem(hs)
+        }(Cs);
+      let Ds;
+      return Ds = null !== ts && null !== ps && (0, Es.i)(Cs, Os) && function(ss, Cs, ts) {
+          const os = (0, ks.mc)(ss),
+            Es = (0, ks.mc)(Cs),
+            Ps = (0, ks.ic)(ss),
+            Os = (0, ks.ic)(Cs);
+          return !(os !== Es || !ts) || os === Es && Ps === Os
+        }(ps, ss, xs) ? ts : (0, os.i)(), (0, Es.n)(Cs, Os, Ds), Cs.setItem(zs, ss),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).removeItem(Fs)
-        }(Ms), ds
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m).removeItem(hs)
+        }(Cs), Ds
     }
   }
 };

@@ -1,34 +1,34 @@
 export const id = 654;
 export const ids = [654];
 export const modules = {
-  56417: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      openSeasonPassRewardsCreditedPopup: () => bs
+  56389: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      openSeasonPassRewardsCreditedPopup: () => Ps
     });
-    var Ps = qs(1666),
-      as = qs(1673),
-      Ys = qs(1552);
+    var ks = ts(1636),
+      os = ts(1645),
+      Es = ts(1516);
 
-    function bs(ss) {
-      Ps.NotificationProvider.showCustomPopup({
-        body: Ms => (0, Ys.jsx)(as.i, {
+    function Ps(ss) {
+      ks.NotificationProvider.showCustomPopup({
+        body: Cs => (0, Es.jsx)(os.g, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: Ms
+            onClick: Cs
           },
-          children: (0, Ys.jsx)("ul", {
+          children: (0, Es.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
             children: ss.map((ss => {
               let {
-                name: Ms,
-                amount: qs
+                name: Cs,
+                amount: ts
               } = ss;
-              return (0, Ys.jsx)("li", {
-                children: `+${qs.toLocaleString()} ${Ms}`
-              }, Ms)
+              return (0, Es.jsx)("li", {
+                children: `+${ts.toLocaleString()} ${Cs}`
+              }, Cs)
             }))
           })
         }),

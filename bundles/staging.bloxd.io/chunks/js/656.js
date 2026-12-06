@@ -1,75 +1,75 @@
 export const id = 656;
 export const ids = [656];
 export const modules = {
-  56554: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      installImageBitmapTextureLoader: () => Fs
+  56530: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      installImageBitmapTextureLoader: () => hs
     });
-    var Ps = qs(43404),
-      as = qs(56562),
-      Ys = qs(5046);
+    var ks = ts(43463),
+      os = ts(56536),
+      Es = ts(5144);
 
-    function bs(ss, Ms) {
+    function Ps(ss, Cs) {
       if ("string" === typeof ss) {
-        const qs = (0, Ys.i)(ss);
-        return qs ? new Blob([(0, Ys.c)(qs.base64)], {
-          type: qs.mimeType || Ms
+        const ts = (0, Es.l)(ss);
+        return ts ? new Blob([(0, Es.b)(ts.base64)], {
+          type: ts.mimeType || Cs
         }) : null
       }
       return ss instanceof Blob ? ss : new Blob([ss], {
-        type: Ms
+        type: Cs
       })
     }
-    const gs = function(ss, Ms, qs, Ps) {
-      let Ys, gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        vs = arguments.length > 5 ? arguments[5] : void 0,
-        Fs = arguments.length > 6 ? arguments[6] : void 0;
+    const Os = function(ss, Cs, ts, ks) {
+      let Es, Os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+        zs = arguments.length > 5 ? arguments[5] : void 0,
+        hs = arguments.length > 6 ? arguments[6] : void 0;
       try {
-        Ys = bs(ss, gs)
+        Es = Ps(ss, Os)
       } catch {
-        Ys = null
+        Es = null
       }
-      return Ys ? (createImageBitmap(Ys, {
+      return Es ? (createImageBitmap(Es, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none",
-        ...vs
+        ...zs
       }).then((ss => {
-        Ms(ss)
+        Cs(ss)
       }), (() => {
-        (0, as.e)(ss, Ms, qs, Ps, gs, vs, Fs)
-      })), null) : (0, as.e)(ss, Ms, qs, Ps, gs, vs, Fs)
+        (0, os.c)(ss, Cs, ts, ks, Os, zs, hs)
+      })), null) : (0, os.c)(ss, Cs, ts, ks, Os, zs, hs)
     };
-    let vs = "idle";
+    let zs = "idle";
 
-    function Fs() {
-      "idle" === vs && "function" === typeof createImageBitmap && (vs = "pending", async function() {
+    function hs() {
+      "idle" === zs && "function" === typeof createImageBitmap && (zs = "pending", async function() {
         const ss = document.createElement("canvas");
         ss.width = 1, ss.height = 2;
-        const Ms = ss.getContext("2d");
-        if (!Ms) throw new Error("2d context unavailable");
-        Ms.fillStyle = "#f00", Ms.fillRect(0, 0, 1, 1), Ms.fillStyle = "#0f0", Ms.fillRect(0, 1, 1, 1);
-        const qs = bs(ss.toDataURL(), "");
-        if (!qs) throw new Error("toDataURL did not produce a base64 data URL");
-        const Ps = await createImageBitmap(qs, {
+        const Cs = ss.getContext("2d");
+        if (!Cs) throw new Error("2d context unavailable");
+        Cs.fillStyle = "#f00", Cs.fillRect(0, 0, 1, 1), Cs.fillStyle = "#0f0", Cs.fillRect(0, 1, 1, 1);
+        const ts = Ps(ss.toDataURL(), "");
+        if (!ts) throw new Error("toDataURL did not produce a base64 data URL");
+        const ks = await createImageBitmap(ts, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
           imageOrientation: "flipY"
         });
-        Ms.drawImage(Ps, 0, 0);
-        const as = Ms.getImageData(0, 0, 1, 1).data;
-        return as[1] > as[0]
-      }().catch((() => (vs = "idle", !1))).then((ss => {
-        "pending" === vs && (vs = "concluded"), ss && (Ps.c.loadImage = gs)
+        Cs.drawImage(ks, 0, 0);
+        const os = Cs.getImageData(0, 0, 1, 1).data;
+        return os[1] > os[0]
+      }().catch((() => (zs = "idle", !1))).then((ss => {
+        "pending" === zs && (zs = "concluded"), ss && (ks.b.loadImage = Os)
       })))
     }
   },
-  56562: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps.i,
-      e: () => Ps.p
+  56536: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => ks.j,
+      c: () => ks.q
     });
-    var Ps = qs(43580);
-    (0, Ps.v)()
+    var ks = ts(43632);
+    (0, ks.u)()
   }
 };
 Object.freeze(modules);

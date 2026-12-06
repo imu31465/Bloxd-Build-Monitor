@@ -1,130 +1,130 @@
 export const id = 301;
 export const ids = [301];
 export const modules = {
-  56054: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      PostMatchWinners: () => Bs
+  56005: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      PostMatchWinners: () => fs
     });
-    var Ps = qs(60),
-      as = qs(1345),
-      Ys = qs.n(as),
-      bs = qs(36498),
-      gs = qs(56063),
-      vs = qs(56071),
-      Fs = qs(2431),
-      zs = qs(39602),
-      Xs = qs(39609),
-      ds = qs(1552);
+    var ks = ts(49),
+      os = ts(1325),
+      Es = ts.n(os),
+      Ps = ts(36597),
+      Os = ts(56007),
+      zs = ts(56009),
+      hs = ts(2418),
+      ps = ts(39719),
+      xs = ts(39725),
+      Ds = ts(1516);
 
-    function os(ss) {
-      return bs.h.openMobLineup(ss)
+    function qs(ss) {
+      return Ps.g.openMobLineup(ss)
     }
-    const Bs = (0, Ps.memo)((function(ss) {
-      var Ms, qs;
+    const fs = (0, ks.memo)((function(ss) {
+      var Cs, ts;
       let {
-        view: as
+        view: os
       } = ss;
-      const bs = (0, Fs.h)("players"),
-        Bs = (0, Ps.useRef)(null),
-        Os = as.winners.slice(0, (0, zs.n)(as)),
-        is = as.winners.length - Os.length,
-        Ds = (0, Ps.useMemo)((() => Os.map((ss => ({
-          cosmetics: (0, zs.d)(ss, bs.byId),
+      const Ps = (0, hs.g)("players"),
+        fs = (0, ks.useRef)(null),
+        Hs = os.winners.slice(0, (0, ps.o)(os)),
+        Ts = os.winners.length - Hs.length,
+        Ms = (0, ks.useMemo)((() => Hs.map((ss => ({
+          cosmetics: (0, ps.d)(ss, Ps.byId),
           size: 1.15,
-          XE: null,
-          animation: gs.h
-        })))), [as.mz]),
-        ts = (0, Ps.useMemo)((() => ({
-          figures: Ds,
-          shown: Ds.map((() => !0))
-        })), [Ds]);
-      return (0, vs.e)(Bs, os, ts), (0, ds.jsxs)("div", {
+          uF: null,
+          animation: Os.j
+        })))), [os.Rx]),
+        ws = (0, ks.useMemo)((() => ({
+          figures: Ms,
+          shown: Ms.map((() => !0))
+        })), [Ms]);
+      return (0, zs.d)(fs, qs, ws), (0, Ds.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": Os.length,
-          "--teamColour": null !== (Ms = null === (qs = Os[0]) || void 0 === qs ? void 0 : qs.colour) && void 0 !== Ms ? Ms : void 0
+          "--figures": Hs.length,
+          "--teamColour": null !== (Cs = null === (ts = Hs[0]) || void 0 === ts ? void 0 : ts.colour) && void 0 !== Cs ? Cs : void 0
         },
-        children: [(0, ds.jsx)("div", {
+        children: [(0, Ds.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, ds.jsx)("div", {
+          children: (0, Ds.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: Bs
+            ref: fs
           })
-        }), (0, ds.jsx)("div", {
+        }), (0, Ds.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: Os.map((ss => (0, ds.jsxs)("div", {
-            className: Ys()("PostMatchWinnersName", {
+          children: Hs.map((ss => (0, Ds.jsxs)("div", {
+            className: Es()("PostMatchWinnersName", {
               IsLocal: ss.isLocal
             }),
-            children: [(0, ds.jsx)("span", {
+            children: [(0, Ds.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
               children: ss.name
-            }), (0, ds.jsx)(Xs.b, {
+            }), (0, Ds.jsx)(xs.d, {
               row: ss
             })]
           }, ss.index)))
-        }), is > 0 && (0, ds.jsxs)("div", {
+        }), Ts > 0 && (0, Ds.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", is]
+          children: ["+", Ts]
         })]
       })
     }))
   },
-  56071: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ys
+  56009: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es
     });
-    var Ps = qs(60),
-      as = qs(4409);
+    var ks = ts(49),
+      os = ts(4499);
 
-    function Ys(ss, Ms, qs) {
-      const Ys = (0, Ps.useRef)(null),
+    function Es(ss, Cs, ts) {
+      const Es = (0, ks.useRef)(null),
         {
-          width: bs,
-          height: gs
-        } = (0, as.d)(ss);
-      (0, Ps.useEffect)((() => {
-        const qs = Ms(ss.current);
-        return Ys.current = qs, () => {
-          qs.close(), Ys.current = null
+          width: Ps,
+          height: Os
+        } = (0, os.e)(ss);
+      (0, ks.useEffect)((() => {
+        const ts = Cs(ss.current);
+        return Es.current = ts, () => {
+          ts.close(), Es.current = null
         }
-      }), [ss, Ms]), (0, Ps.useEffect)((() => {
-        bs <= 0 || gs <= 0 || Ys.current.resize(bs, gs)
-      }), [bs, gs]), (0, Ps.useEffect)((() => {
-        Ys.current.show(qs)
-      }), [qs])
+      }), [ss, Cs]), (0, ks.useEffect)((() => {
+        Ps <= 0 || Os <= 0 || Es.current.resize(Ps, Os)
+      }), [Ps, Os]), (0, ks.useEffect)((() => {
+        Es.current.show(ts)
+      }), [ts])
     }
   },
-  56063: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => ds,
-      e: () => Xs,
-      h: () => vs
+  56007: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ds,
+      g: () => xs,
+      j: () => zs
     });
-    var Ps = qs(40142),
-      as = qs(41740);
+    var ks = ts(40230),
+      os = ts(41834);
 
-    function Ys(ss, Ms) {
-      let [qs, Ps, as] = ss;
+    function Es(ss, Cs) {
+      let [ts, ks, os] = ss;
       return [0, .5, 1].map((ss => ({
         timeFraction: ss,
         rotation: {
-          os: "catmull-rom-spline",
-          point: [qs, Ps, as + (.5 === ss ? Ms : 0)]
+          qs: "catmull-rom-spline",
+          point: [ts, ks, os + (.5 === ss ? Cs : 0)]
         }
       })))
     }
 
-    function bs(ss, Ms, qs) {
+    function Ps(ss, Cs, ts) {
       return {
-        vs: 3200,
+        zs: 3200,
         loop: !0,
-        zs: {
+        ps: {
           Root: {
             timeline: [0, .5, 1].map((ss => ({
               timeFraction: ss,
               position: {
-                os: "catmull-rom-spline",
+                qs: "catmull-rom-spline",
                 point: [0, .5 === ss ? .18 : 0, 0]
               }
             })))
@@ -133,41 +133,41 @@ export const modules = {
             timeline: [0, .25, .75, 1].map((ss => ({
               timeFraction: ss,
               rotation: {
-                os: "catmull-rom-spline",
+                qs: "catmull-rom-spline",
                 point: [0, .25 === ss ? .12 : .75 === ss ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: Ys(ss, qs)
+            timeline: Es(ss, ts)
           },
           ArmRightMesh: {
-            timeline: Ys(Ms, -qs)
+            timeline: Es(Cs, -ts)
           }
         }
       }
     }
-    const gs = bs([0, 0, 0], [0, 0, 0], .07),
-      vs = (0, as.d)((0, Ps.c)(gs), "mobIdle"),
-      Fs = bs([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      zs = bs([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      Xs = (0, as.d)((0, Ps.c)(Fs), "gunReady"),
-      ds = (0, as.d)((0, Ps.c)(zs), "gunAimed")
+    const Os = Ps([0, 0, 0], [0, 0, 0], .07),
+      zs = (0, os.e)((0, ks.h)(Os), "mobIdle"),
+      hs = Ps([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      ps = Ps([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      xs = (0, os.e)((0, ks.h)(hs), "gunReady"),
+      Ds = (0, os.e)((0, ks.h)(ps), "gunAimed")
   },
-  41740: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => as,
-      e: () => Ys
+  41834: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => os,
+      f: () => Es
     });
-    const Ps = new WeakMap;
+    const ks = new WeakMap;
 
-    function as(ss, Ms) {
-      return Ps.set(ss, Ms), ss
+    function os(ss, Cs) {
+      return ks.set(ss, Cs), ss
     }
 
-    function Ys(ss) {
-      var Ms;
-      return null !== (Ms = Ps.get(ss)) && void 0 !== Ms ? Ms : null
+    function Es(ss) {
+      var Cs;
+      return null !== (Cs = ks.get(ss)) && void 0 !== Cs ? Cs : null
     }
   }
 };

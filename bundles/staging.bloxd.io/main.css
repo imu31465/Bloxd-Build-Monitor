@@ -12994,6 +12994,7 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
 }
 
 .PremiumCurrencyBundles {
+  container: bundleGrid/inline-size;
   align-items: center;
   display: flex;
   flex-direction: column;
@@ -13003,7 +13004,6 @@ html[data-app-covered] .WholeAppWrapper .CosmeticShopDetail .CosmeticShopPurchas
 
 .PremiumCurrencyBundles .PremiumCurrencyBundleGrid {
   grid-gap: 1rem;
-  container: bundleGrid/inline-size;
   display: grid;
   gap: 1rem;
   grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));

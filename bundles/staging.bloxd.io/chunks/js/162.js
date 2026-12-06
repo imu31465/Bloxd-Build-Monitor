@@ -1,172 +1,172 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  8366: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      forgetOwnShaderPack: () => Zs,
-      forgetShaderPackActiveHint: () => ks,
-      isOtherApiVersion: () => Hs,
-      isShaderPackActive: () => Ss,
-      loadOwnShaderPack: () => Gs,
-      pageShaderPackValidationVersion: () => Ks,
-      reconcileStoredShaderPackHint: () => Is,
-      removeShaderPack: () => cs,
-      replaceShaderPack: () => Qs,
-      restoreOwnShaderPack: () => ts,
-      saveShaderPack: () => is,
-      saveShaderPackIfNone: () => Us,
-      shaderPackNeedsCheck: () => ns,
-      storedPackOutcome: () => ps,
-      storedShaderPackFiles: () => os,
-      switchShaderPack: () => Ds,
-      toStoredShaderPack: () => ds
+  8592: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      forgetOwnShaderPack: () => As,
+      forgetShaderPackActiveHint: () => cs,
+      isOtherApiVersion: () => as,
+      isShaderPackActive: () => Vs,
+      loadOwnShaderPack: () => Xs,
+      pageShaderPackValidationVersion: () => Fs,
+      reconcileStoredShaderPackHint: () => bs,
+      removeShaderPack: () => ls,
+      replaceShaderPack: () => us,
+      restoreOwnShaderPack: () => ws,
+      saveShaderPack: () => Ts,
+      saveShaderPackIfNone: () => Ss,
+      shaderPackNeedsCheck: () => Bs,
+      storedPackOutcome: () => Gs,
+      storedShaderPackFiles: () => qs,
+      switchShaderPack: () => Ms,
+      toStoredShaderPack: () => Ds
     });
-    var Ps = qs(4472),
-      as = qs(4464),
-      Ys = qs(36),
-      bs = qs(1148),
-      gs = qs(4490),
-      vs = qs(4481),
-      Fs = qs(4495);
-    const zs = "shaderPackOwn";
-    let Xs = null;
+    var ks = ts(4560),
+      os = ts(4557),
+      Es = ts(21),
+      Ps = ts(1121),
+      Os = ts(4573),
+      zs = ts(4570),
+      hs = ts(4579);
+    const ps = "shaderPackOwn";
+    let xs = null;
 
-    function ds(ss, Ms, qs) {
+    function Ds(ss, Cs, ts) {
       return {
         manifest: ss.manifest,
-        files: (0, Ps.z)(ss.files),
-        validation: Ms,
-        ...qs && {
-          listing: qs
+        files: (0, ks.x)(ss.files),
+        validation: Cs,
+        ...ts && {
+          listing: ts
         }
       }
     }
 
-    function os(ss) {
-      return Object.keys(ss.files).map((Ms => ({
-        path: Ms,
-        source: ss.files[Ms]
+    function qs(ss) {
+      return Object.keys(ss.files).map((Cs => ({
+        path: Cs,
+        source: ss.files[Cs]
       })))
     }
-    let Bs = Promise.resolve();
+    let fs = Promise.resolve();
 
-    function Os(ss) {
-      const Ms = Bs.then(ss);
-      return Bs = Ms.catch((() => {})), Ms
+    function Hs(ss) {
+      const Cs = fs.then(ss);
+      return fs = Cs.catch((() => {})), Cs
     }
 
-    function is(ss, Ms) {
-      return Os((async () => {
-        const qs = await Ws(ss, Ms);
-        return qs && void 0 === ss.preset && await Ys.f.removeItem(zs), qs
+    function Ts(ss, Cs) {
+      return Hs((async () => {
+        const ts = await ns(ss, Cs);
+        return ts && void 0 === ss.preset && await Es.f.removeItem(ps), ts
       }))
     }
 
-    function Ds(ss, Ms) {
-      return Os((async () => {
-        const qs = await (0, vs.c)(!0);
-        return !(null !== qs && void 0 === qs.preset && !await Ys.f.setItem(zs, qs)) && (null === ss ? (await Es(), !0) : Ws(ss, Ms))
+    function Ms(ss, Cs) {
+      return Hs((async () => {
+        const ts = await (0, zs.g)(!0);
+        return !(null !== ts && void 0 === ts.preset && !await Es.f.setItem(ps, ts)) && (null === ss ? (await vs(), !0) : ns(ss, Cs))
       }))
     }
 
-    function ts(ss) {
-      return Os((async () => {
-        var Ms;
-        const qs = null !== (Ms = await Ys.f.getItem(zs)) && void 0 !== Ms ? Ms : null;
-        return null !== qs && await Ws(qs, ss) ? (await Ys.f.removeItem(zs), qs) : null
+    function ws(ss) {
+      return Hs((async () => {
+        var Cs;
+        const ts = null !== (Cs = await Es.f.getItem(ps)) && void 0 !== Cs ? Cs : null;
+        return null !== ts && await ns(ts, ss) ? (await Es.f.removeItem(ps), ts) : null
       }))
     }
-    async function Gs() {
+    async function Xs() {
       var ss;
-      return null !== (ss = await Ys.f.getItem(zs)) && void 0 !== ss ? ss : null
+      return null !== (ss = await Es.f.getItem(ps)) && void 0 !== ss ? ss : null
     }
 
-    function Zs() {
-      return Os((async () => {
-        await Ys.f.removeItem(zs)
+    function As() {
+      return Hs((async () => {
+        await Es.f.removeItem(ps)
       }))
     }
 
-    function Us(ss, Ms) {
-      return Os((async () => null === await (0, vs.c)(!0) && Ws(ss, Ms)))
+    function Ss(ss, Cs) {
+      return Hs((async () => null === await (0, zs.g)(!0) && ns(ss, Cs)))
     }
 
-    function Qs(ss, Ms, qs) {
-      return Os((async () => JSON.stringify(await (0, vs.c)()) === JSON.stringify(ss) && (null === Ms ? (await Es(), !0) : Ws(Ms, qs))))
+    function us(ss, Cs, ts) {
+      return Hs((async () => JSON.stringify(await (0, zs.g)()) === JSON.stringify(ss) && (null === Cs ? (await vs(), !0) : ns(Cs, ts))))
     }
-    async function Ws(ss, Ms) {
-      const qs = await Ys.f.setItem(vs.b, ss);
-      return qs && xs(ss, Ms), qs
+    async function ns(ss, Cs) {
+      const ts = await Es.f.setItem(zs.e, ss);
+      return ts && Ks(ss, Cs), ts
     }
-    async function Es() {
-      await Ys.f.removeItem(vs.b), Ys.h.removeItem(bs.c)
-    }
-
-    function cs() {
-      return Os(Es)
+    async function vs() {
+      await Es.f.removeItem(zs.e), Es.i.removeItem(Ps.d)
     }
 
-    function Ss(ss, Ms) {
-      return "active" === ps(ss, Ms).kind
+    function ls() {
+      return Hs(vs)
     }
 
-    function ps(ss, Ms) {
-      var qs;
+    function Vs(ss, Cs) {
+      return "active" === Gs(ss, Cs).kind
+    }
+
+    function Gs(ss, Cs) {
+      var ts;
       if (null === ss) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (Hs(ss)) return {
+      if (as(ss)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (qs = ss.validation) || void 0 === qs ? void 0 : qs.ok) && (ss.validation.failedInGame || !ss.validation.fromRecheck)) return {
+      if (!1 === (null === (ts = ss.validation) || void 0 === ts ? void 0 : ts.ok) && (ss.validation.failedInGame || !ss.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Ms) return {
+      if (null === Cs) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const Ps = ns(ss, Ms);
-      return !Ps && ss.validation.ok ? {
+      const ks = Bs(ss, Cs);
+      return !ks && ss.validation.ok ? {
         kind: "active"
       } : void 0 !== ss.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: Ps ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: ks ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Hs(ss) {
-      return !(0, as.g)(ss.manifest.apiVersion)
+    function as(ss) {
+      return !(0, os.g)(ss.manifest.apiVersion)
     }
 
-    function Ks(ss) {
-      return Xs ??= ss.nC((0, Fs.shaderPackTextures)()), Xs
+    function Fs(ss) {
+      return xs ??= ss.EY((0, hs.shaderPackTextures)()), xs
     }
 
-    function ns(ss, Ms) {
-      var qs;
-      return (null === (qs = ss.validation) || void 0 === qs ? void 0 : qs.headerVersion) !== Ks(Ms)
+    function Bs(ss, Cs) {
+      var ts;
+      return (null === (ts = ss.validation) || void 0 === ts ? void 0 : ts.headerVersion) !== Fs(Cs)
     }
 
-    function Is(ss) {
-      return Os((async () => {
-        xs(await (0, vs.c)(!0), ss)
+    function bs(ss) {
+      return Hs((async () => {
+        Ks(await (0, zs.g)(!0), ss)
       }))
     }
 
-    function ks() {
-      return Os((async () => {
-        Ys.h.removeItem(bs.c)
+    function cs() {
+      return Hs((async () => {
+        Es.i.removeItem(Ps.d)
       }))
     }
 
-    function xs(ss, Ms) {
-      null !== ss && Ss(ss, Ms) && !(0, gs.shaderPackPresetTestStopsForcing)(ss) ? Ys.h.setItem(bs.c, !0) : Ys.h.removeItem(bs.c)
+    function Ks(ss, Cs) {
+      null !== ss && Vs(ss, Cs) && !(0, Os.shaderPackPresetTestStopsForcing)(ss) ? Es.i.setItem(Ps.d, !0) : Es.i.removeItem(Ps.d)
     }
   }
 };

@@ -1,18 +1,18 @@
 export const id = 96;
 export const ids = [96];
 export const modules = {
-  40026: (ss, Ms, qs) => {
-    if (qs.d(Ms, {
-        d: () => vs,
-        g: () => as,
-        j: () => bs,
-        m: () => Ys,
-        q: () => Us,
-        t: () => Ds
-      }), 51 == qs.j) var Ps = qs(40030);
-    const as = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      Ys = ["Blade", "Guard", "Handle"],
-      bs = {
+  40135: (ss, Cs, ts) => {
+    if (ts.d(Cs, {
+        e: () => zs,
+        h: () => os,
+        l: () => Ps,
+        o: () => Es,
+        p: () => Ss,
+        s: () => Ms
+      }), 51 == ts.j) var ks = ts(40139);
+    const os = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      Es = ["Blade", "Guard", "Handle"],
+      Ps = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,21 +131,21 @@ export const modules = {
           handleReach: .5
         }
       },
-      gs = 4,
-      vs = "Coal",
-      Fs = {
+      Os = 4,
+      zs = "Coal",
+      hs = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      zs = 1.15,
-      Xs = 1.35,
-      ds = .06,
-      os = {
+      ps = 1.15,
+      xs = 1.35,
+      Ds = .06,
+      qs = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: ss => `${Es(.06*ss)} less damage taken`
+          describe: ss => `${vs(.06*ss)} less damage taken`
         },
         coins: {
           name: "Midas",
@@ -156,34 +156,34 @@ export const modules = {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: ss => `${Es(.12*ss)} chance to strike for +60% damage`
+          describe: ss => `${vs(.12*ss)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: ss => `+${Es(.2*ss)} damage to bosses`
+          describe: ss => `+${vs(.2*ss)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: ss => `${Es(.15*ss)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: ss => `${vs(.15*ss)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: ss => `Heal ${Es(.06*ss)} of the damage you deal`
+          describe: ss => `Heal ${vs(.06*ss)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: ss => `${Es(.1*ss)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: ss => `${vs(.1*ss)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      Bs = {
+      fs = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,118 +225,118 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      Os = 51 == qs.j ? Ps.b : null,
-      is = "skyblock:forged:";
+      Hs = 51 == ts.j ? ks.e : null,
+      Ts = "skyblock:forged:";
 
-    function Ds(ss, Ms) {
-      return `${ss} ${Ms}`
+    function Ms(ss, Cs) {
+      return `${ss} ${Cs}`
     }
-    as.flatMap((ss => Ys.map((Ms => Ds(ss, Ms)))));
+    os.flatMap((ss => Es.map((Cs => Ms(ss, Cs)))));
 
-    function ts(ss) {
+    function ws(ss) {
       let {
-        blade: Ms,
-        guard: qs,
-        handle: Ps
+        blade: Cs,
+        guard: ts,
+        handle: ks
       } = ss;
-      return `${is}${Ms.toLowerCase()}-${qs.toLowerCase()}-${Ps.toLowerCase()}`
+      return `${Ts}${Cs.toLowerCase()}-${ts.toLowerCase()}-${ks.toLowerCase()}`
     }
 
-    function Gs(ss) {
+    function Xs(ss) {
       if (! function(ss) {
-          return "string" === typeof ss && ss.startsWith(is)
+          return "string" === typeof ss && ss.startsWith(Ts)
         }(ss)) return null;
-      const Ms = ss.slice(is.length).split("-").map((ss => as.find((Ms => Ms.toLowerCase() === ss))));
-      return 3 !== Ms.length || Ms.includes(void 0) ? null : {
-        blade: Ms[0],
-        guard: Ms[1],
-        handle: Ms[2]
+      const Cs = ss.slice(Ts.length).split("-").map((ss => os.find((Cs => Cs.toLowerCase() === ss))));
+      return 3 !== Cs.length || Cs.includes(void 0) ? null : {
+        blade: Cs[0],
+        guard: Cs[1],
+        handle: Cs[2]
       }
     }
-    const Zs = new Map;
+    const As = new Map;
 
-    function Us(ss) {
-      var Ms;
-      let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Os;
-      const Ps = "string" === typeof ss ? Gs(ss) : ss;
-      if (null === Ps) return null;
-      const as = ts(Ps),
-        vs = qs === Os ? Zs.get(as) : void 0;
-      if (void 0 !== vs) return vs;
-      const is = function(ss, Ms) {
-        var qs, Ps, as, vs, Os, is, Ds, Gs, Zs;
+    function Ss(ss) {
+      var Cs;
+      let ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hs;
+      const ks = "string" === typeof ss ? Xs(ss) : ss;
+      if (null === ks) return null;
+      const os = ws(ks),
+        zs = ts === Hs ? As.get(os) : void 0;
+      if (void 0 !== zs) return zs;
+      const Ts = function(ss, Cs) {
+        var ts, ks, os, zs, Hs, Ts, Ms, Xs, As;
         const {
-          blade: Us,
-          guard: Ss,
-          handle: ps
-        } = ss, Hs = bs, Ks = Us === Ss && Ss === ps, ns = Ws((1 + Hs[Us].bladeDamage) * (Ks ? 1 + ds : 1)), Is = null !== (qs = Ms.damageMultiplier) && void 0 !== qs ? qs : ns, ks = null !== (Ps = Ms.cooldownMultiplier) && void 0 !== Ps ? Ps : Hs[ps].handleCooldown, xs = null !== (as = Ms.knockbackMultiplier) && void 0 !== as ? as : Ws(1 + Hs[ps].handleKnockback), Ls = null !== (vs = Ms.reachBonus) && void 0 !== vs ? vs : Hs[ps].handleReach, Ts = null !== (Os = Ms.damageReduction) && void 0 !== Os ? Os : Hs[Ss].guardReduction, ls = null !== (is = Ms.traits) && void 0 !== is ? is : function(ss) {
-          const Ms = {},
-            qs = {};
-          for (const gs of Ys) {
-            var Ps, as;
-            const Ys = bs[Qs(ss, gs)].trait;
-            null !== Ys && (Ms[Ys] = (null !== (Ps = Ms[Ys]) && void 0 !== Ps ? Ps : 0) + Fs[gs], qs[Ys] = (null !== (as = qs[Ys]) && void 0 !== as ? as : 0) + 1)
+          blade: Ss,
+          guard: Vs,
+          handle: Gs
+        } = ss, as = Ps, Fs = Ss === Vs && Vs === Gs, Bs = ns((1 + as[Ss].bladeDamage) * (Fs ? 1 + Ds : 1)), bs = null !== (ts = Cs.damageMultiplier) && void 0 !== ts ? ts : Bs, cs = null !== (ks = Cs.cooldownMultiplier) && void 0 !== ks ? ks : as[Gs].handleCooldown, Ks = null !== (os = Cs.knockbackMultiplier) && void 0 !== os ? os : ns(1 + as[Gs].handleKnockback), Rs = null !== (zs = Cs.reachBonus) && void 0 !== zs ? zs : as[Gs].handleReach, Ls = null !== (Hs = Cs.damageReduction) && void 0 !== Hs ? Hs : as[Vs].guardReduction, gs = null !== (Ts = Cs.traits) && void 0 !== Ts ? Ts : function(ss) {
+          const Cs = {},
+            ts = {};
+          for (const Os of Es) {
+            var ks, os;
+            const Es = Ps[us(ss, Os)].trait;
+            null !== Es && (Cs[Es] = (null !== (ks = Cs[Es]) && void 0 !== ks ? ks : 0) + hs[Os], ts[Es] = (null !== (os = ts[Es]) && void 0 !== os ? os : 0) + 1)
           }
-          for (const Ys of Object.keys(Ms)) {
-            const ss = 3 === qs[Ys] ? Xs : 2 === qs[Ys] ? zs : 1;
-            Ms[Ys] = Ws(Ms[Ys] * ss)
+          for (const Es of Object.keys(Cs)) {
+            const ss = 3 === ts[Es] ? xs : 2 === ts[Es] ? ps : 1;
+            Cs[Es] = ns(Cs[Es] * ss)
           }
-          return Ms
-        }(ss), As = null !== (Ds = Ms.ability) && void 0 !== Ds ? Ds : null, fs = void 0 !== Ms.name, Rs = null !== (Gs = Ms.name) && void 0 !== Gs ? Gs : Ks ? `Pure ${Us} Sword` : `${Hs[Ss].epithet} ${Us} Sword`, ys = null !== (Zs = Ms.lore) && void 0 !== Zs ? Zs : `Forged by the Forge Mother from a ${Us.toLowerCase()} blade, ${Ss.toLowerCase()} guard and ${ps.toLowerCase()} handle.`, Cs = function(ss) {
+          return Cs
+        }(ss), Us = null !== (Ms = Cs.ability) && void 0 !== Ms ? Ms : null, ys = void 0 !== Cs.name, Ws = null !== (Xs = Cs.name) && void 0 !== Xs ? Xs : Fs ? `Pure ${Ss} Sword` : `${as[Vs].epithet} ${Ss} Sword`, is = null !== (As = Cs.lore) && void 0 !== As ? As : `Forged by the Forge Mother from a ${Ss.toLowerCase()} blade, ${Vs.toLowerCase()} guard and ${Gs.toLowerCase()} handle.`, rs = function(ss) {
           let {
-            blade: Ms,
-            guard: qs,
-            handle: Ps
+            blade: Cs,
+            guard: ts,
+            handle: ks
           } = ss;
-          const as = bs;
-          return gs * (as[Ms].value + as[qs].value + as[Ps].value)
-        }(ss), es = Hs[Us].value + Hs[Ss].value + Hs[ps].value, hs = fs ? "Tier 5" : es <= 4 ? "Tier 1" : es <= 8 ? "Tier 2" : es <= 14 ? "Tier 3" : es <= 22 ? "Tier 4" : "Tier 5", Ns = [];
-        1 !== Is && Ns.push(`${cs(Is-1)} damage`);
-        1 !== ks && Ns.push(`${Es(1/ks-1)} faster strikes`);
-        1 !== xs && Ns.push(`${cs(xs-1)} knockback`);
-        Ls > 0 && Ns.push(`+${Ls} reach`);
-        Ts > 0 && Ns.push(`${Es(Ts)} less damage taken while held`);
-        const us = [];
-        for (const Ys of Object.keys(ls)) us.push(`${os[Ys].name}: ${os[Ys].describe(ls[Ys])}`);
-        null !== As && us.push(`${Bs[As].name}: ${Bs[As].description}`);
-        return Ns.push(...us), {
-          id: ts(ss),
+          const os = Ps;
+          return Os * (os[Cs].value + os[ts].value + os[ks].value)
+        }(ss), Zs = as[Ss].value + as[Vs].value + as[Gs].value, Qs = ys ? "Tier 5" : Zs <= 4 ? "Tier 1" : Zs <= 8 ? "Tier 2" : Zs <= 14 ? "Tier 3" : Zs <= 22 ? "Tier 4" : "Tier 5", Is = [];
+        1 !== bs && Is.push(`${ls(bs-1)} damage`);
+        1 !== cs && Is.push(`${vs(1/cs-1)} faster strikes`);
+        1 !== Ks && Is.push(`${ls(Ks-1)} knockback`);
+        Rs > 0 && Is.push(`+${Rs} reach`);
+        Ls > 0 && Is.push(`${vs(Ls)} less damage taken while held`);
+        const Ys = [];
+        for (const Es of Object.keys(gs)) Ys.push(`${qs[Es].name}: ${qs[Es].describe(gs[Es])}`);
+        null !== Us && Ys.push(`${fs[Us].name}: ${fs[Us].description}`);
+        return Is.push(...Ys), {
+          id: ws(ss),
           parts: ss,
-          baseSword: Hs[Us].baseSword,
-          displayName: Rs,
-          lore: ys,
-          properties: Ns,
-          effects: us,
-          named: fs,
-          damageMultiplier: Is,
-          cooldownMultiplier: ks,
-          knockbackMultiplier: xs,
-          reachBonus: Ls,
-          damageReduction: Ts,
-          traits: ls,
-          ability: As,
-          coalCost: Cs,
-          enchantmentTier: hs,
-          powerMultiplier: Ws(Is / ks)
+          baseSword: as[Ss].baseSword,
+          displayName: Ws,
+          lore: is,
+          properties: Is,
+          effects: Ys,
+          named: ys,
+          damageMultiplier: bs,
+          cooldownMultiplier: cs,
+          knockbackMultiplier: Ks,
+          reachBonus: Rs,
+          damageReduction: Ls,
+          traits: gs,
+          ability: Us,
+          coalCost: rs,
+          enchantmentTier: Qs,
+          powerMultiplier: ns(bs / cs)
         }
-      }(Ps, null !== (Ms = qs[as]) && void 0 !== Ms ? Ms : {});
-      return qs === Os && Zs.set(as, is), is
+      }(ks, null !== (Cs = ts[os]) && void 0 !== Cs ? Cs : {});
+      return ts === Hs && As.set(os, Ts), Ts
     }
 
-    function Qs(ss, Ms) {
-      return "Blade" === Ms ? ss.blade : "Guard" === Ms ? ss.guard : ss.handle
+    function us(ss, Cs) {
+      return "Blade" === Cs ? ss.blade : "Guard" === Cs ? ss.guard : ss.handle
     }
 
-    function Ws(ss) {
+    function ns(ss) {
       return Math.round(100 * ss) / 100
     }
 
-    function Es(ss) {
+    function vs(ss) {
       return `${Math.round(100*ss)}%`
     }
 
-    function cs(ss) {
-      return `${ss>=0?"+":""}${Es(ss)}`
+    function ls(ss) {
+      return `${ss>=0?"+":""}${vs(ss)}`
     }
   }
 };

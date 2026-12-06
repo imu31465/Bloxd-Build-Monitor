@@ -1,135 +1,135 @@
 export const id = 660;
 export const ids = [660];
 export const modules = {
-  56703: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      _ENVTextureLoader: () => cs
+  56674: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      _ENVTextureLoader: () => ls
     });
-    var Ps = qs(43453),
-      as = qs(40067),
-      Ys = qs(40101),
-      bs = qs(43523),
-      gs = qs(43358),
-      vs = qs(43527),
-      Fs = (qs(43633), qs(56709)),
-      zs = qs(41789),
-      Xs = (qs(56721), qs(56747), qs(43604));
-    const ds = "image/png",
-      os = [134, 22, 135, 150, 246, 214, 150, 54];
+    var ks = ts(43524),
+      os = ts(40170),
+      Es = ts(40206),
+      Ps = ts(43572),
+      Os = ts(43417),
+      zs = ts(43579),
+      hs = (ts(43680), ts(56679)),
+      ps = ts(41872),
+      xs = (ts(56687), ts(56713), ts(43659));
+    const Ds = "image/png",
+      qs = [134, 22, 135, 150, 246, 214, 150, 54];
 
-    function Bs(ss) {
-      const Ms = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
-      let qs = 0;
-      for (let bs = 0; bs < os.length; bs++)
-        if (Ms.getUint8(qs++) !== os[bs]) return zs.e.Error("Not a babylon environment map"), null;
-      let Ps, as = "";
-      for (; Ps = Ms.getUint8(qs++);) as += String.fromCharCode(Ps);
-      let Ys = JSON.parse(as);
-      return Ys = Os(Ys), Ys.binaryDataPosition = qs, Ys.specular && (Ys.specular.lodGenerationScale = Ys.specular.lodGenerationScale || .8), Ys
+    function fs(ss) {
+      const Cs = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+      let ts = 0;
+      for (let Ps = 0; Ps < qs.length; Ps++)
+        if (Cs.getUint8(ts++) !== qs[Ps]) return ps.e.Error("Not a babylon environment map"), null;
+      let ks, os = "";
+      for (; ks = Cs.getUint8(ts++);) os += String.fromCharCode(ks);
+      let Es = JSON.parse(os);
+      return Es = Hs(Es), Es.binaryDataPosition = ts, Es.specular && (Es.specular.lodGenerationScale = Es.specular.lodGenerationScale || .8), Es
     }
 
-    function Os(ss) {
+    function Hs(ss) {
       if (ss.version > 2) throw new Error(`Unsupported babylon environment map version "${ss.version}". Latest supported version is "2".`);
       return 2 === ss.version ? ss : ss = {
         ...ss,
         version: 2,
-        imageType: ds
+        imageType: Ds
       }
     }
 
-    function is(ss, Ms) {
-      const qs = (Ms = Os(Ms)).specular;
-      let Ps = Math.log2(Ms.width);
-      if (Ps = Math.round(Ps) + 1, qs.mipmaps.length !== 6 * Ps) throw new Error(`Unsupported specular mipmaps number "${qs.mipmaps.length}"`);
-      const as = new Array(Ps);
-      for (let Ys = 0; Ys < Ps; Ys++) {
-        as[Ys] = new Array(6);
-        for (let Ps = 0; Ps < 6; Ps++) {
-          const bs = qs.mipmaps[6 * Ys + Ps];
-          as[Ys][Ps] = new Uint8Array(ss.buffer, ss.byteOffset + Ms.binaryDataPosition + bs.position, bs.length)
+    function Ts(ss, Cs) {
+      const ts = (Cs = Hs(Cs)).specular;
+      let ks = Math.log2(Cs.width);
+      if (ks = Math.round(ks) + 1, ts.mipmaps.length !== 6 * ks) throw new Error(`Unsupported specular mipmaps number "${ts.mipmaps.length}"`);
+      const os = new Array(ks);
+      for (let Es = 0; Es < ks; Es++) {
+        os[Es] = new Array(6);
+        for (let ks = 0; ks < 6; ks++) {
+          const Ps = ts.mipmaps[6 * Es + ks];
+          os[Es][ks] = new Uint8Array(ss.buffer, ss.byteOffset + Cs.binaryDataPosition + Ps.position, Ps.length)
         }
       }
-      return as
+      return os
     }
 
-    function Ds(ss, Ms) {
-      Ms = Os(Ms);
-      const qs = new Array(6),
-        Ps = Ms.irradiance?.irradianceTexture;
-      if (Ps) {
-        if (6 !== Ps.faces.length) throw new Error(`Incorrect irradiance texture faces number "${Ps.faces.length}"`);
-        for (let as = 0; as < 6; as++) {
-          const Ys = Ps.faces[as];
-          qs[as] = new Uint8Array(ss.buffer, ss.byteOffset + Ms.binaryDataPosition + Ys.position, Ys.length)
+    function Ms(ss, Cs) {
+      Cs = Hs(Cs);
+      const ts = new Array(6),
+        ks = Cs.irradiance?.irradianceTexture;
+      if (ks) {
+        if (6 !== ks.faces.length) throw new Error(`Incorrect irradiance texture faces number "${ks.faces.length}"`);
+        for (let os = 0; os < 6; os++) {
+          const Es = ks.faces[os];
+          ts[os] = new Uint8Array(ss.buffer, ss.byteOffset + Cs.binaryDataPosition + Es.position, Es.length)
         }
       }
-      return qs
+      return ts
     }
 
-    function ts(ss, Ms, qs) {
-      const Ps = (qs = Os(qs)).specular;
-      if (!Ps) return Promise.resolve([]);
-      ss._lodGenerationScale = Ps.lodGenerationScale;
-      const Ys = [],
-        bs = is(Ms, qs);
-      Ys.push(Zs(ss, bs, qs.imageType));
-      const gs = qs.irradiance?.irradianceTexture;
-      if (gs) {
-        const Ps = Ds(Ms, qs);
-        let bs = null;
-        qs.irradiance?.irradianceTexture?.dominantDirection && (bs = as.l.FromArray(qs.irradiance.irradianceTexture.dominantDirection)), Ys.push(Us(ss, Ps, gs.size, qs.imageType, bs))
+    function ws(ss, Cs, ts) {
+      const ks = (ts = Hs(ts)).specular;
+      if (!ks) return Promise.resolve([]);
+      ss._lodGenerationScale = ks.lodGenerationScale;
+      const Es = [],
+        Ps = Ts(Cs, ts);
+      Es.push(As(ss, Ps, ts.imageType));
+      const Os = ts.irradiance?.irradianceTexture;
+      if (Os) {
+        const ks = Ms(Cs, ts);
+        let Ps = null;
+        ts.irradiance?.irradianceTexture?.dominantDirection && (Ps = os.r.FromArray(ts.irradiance.irradianceTexture.dominantDirection)), Es.push(Ss(ss, ks, Os.size, ts.imageType, Ps))
       }
-      return Promise.all(Ys)
+      return Promise.all(Es)
     }
-    async function Gs(ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs, zs) {
-      return await new Promise(((Xs, ds) => {
-        if (qs) {
-          const qs = Ms.createTexture(null, !0, !0, null, 1, null, (ss => {
-            ds(ss)
+    async function Xs(ss, Cs, ts, ks, os, Es, Ps, Os, zs, hs, ps) {
+      return await new Promise(((xs, Ds) => {
+        if (ts) {
+          const ts = Cs.createTexture(null, !0, !0, null, 1, null, (ss => {
+            Ds(ss)
           }), ss);
-          Ps?.onEffectCreatedObservable.addOnce((gs => {
-            gs.executeWhenCompiled((() => {
-              Ps.externalTextureSamplerBinding = !0, Ps.onApply = Ps => {
-                Ps._bindTexture("textureSampler", qs), Ps.setFloat2("scale", 1, Ms._features.needsInvertingBitmap && ss instanceof ImageBitmap ? -1 : 1)
-              }, Ms.scenes.length && (Ms.scenes[0].postProcessManager.directRender([Ps], Fs, !0, Ys, bs), Ms.restoreDefaultFramebuffer(), qs.dispose(), URL.revokeObjectURL(as), Xs())
+          ks?.onEffectCreatedObservable.addOnce((Os => {
+            Os.executeWhenCompiled((() => {
+              ks.externalTextureSamplerBinding = !0, ks.onApply = ks => {
+                ks._bindTexture("textureSampler", ts), ks.setFloat2("scale", 1, Cs._features.needsInvertingBitmap && ss instanceof ImageBitmap ? -1 : 1)
+              }, Cs.scenes.length && (Cs.scenes[0].postProcessManager.directRender([ks], hs, !0, Es, Ps), Cs.restoreDefaultFramebuffer(), ts.dispose(), URL.revokeObjectURL(os), xs())
             }))
           }))
         } else {
-          if (Ms._uploadImageToTexture(zs, ss, Ys, bs), gs) {
-            const qs = vs[bs];
-            qs && Ms._uploadImageToTexture(qs._texture, ss, Ys, 0)
+          if (Cs._uploadImageToTexture(ps, ss, Es, Ps), Os) {
+            const ts = zs[Ps];
+            ts && Cs._uploadImageToTexture(ts._texture, ss, Es, 0)
           }
-          Xs()
+          xs()
         }
       }))
     }
-    async function Zs(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ds;
-      const Ps = ss.hB();
-      ss.format = 5, ss.type = 0, ss.generateMipMaps = !0, ss._cachedAnisotropicFilteringLevel = null, Ps.updateTextureSamplingMode(3, ss), await Qs(ss, Ms, !0, qs), ss.isReady = !0
+    async function As(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ds;
+      const ks = ss.zH();
+      ss.format = 5, ss.type = 0, ss.generateMipMaps = !0, ss._cachedAnisotropicFilteringLevel = null, ks.updateTextureSamplingMode(3, ss), await us(ss, Cs, !0, ts), ss.isReady = !0
     }
-    async function Us(ss, Ms, qs) {
-      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ds,
-        as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const Ys = ss.hB(),
-        bs = new gs.e(Ys, 5),
-        Fs = new vs.d(Ys, bs);
-      ss._irradianceTexture = Fs, Fs._dominantDirection = as, bs.isCube = !0, bs.format = 5, bs.type = 0, bs.generateMipMaps = !0, bs._cachedAnisotropicFilteringLevel = null, bs.generateMipMaps = !0, bs.width = qs, bs.height = qs, Ys.updateTextureSamplingMode(3, bs), await Qs(bs, [Ms], !1, Ps), Ys.generateMipMapsForCubemap(bs), bs.isReady = !0
+    async function Ss(ss, Cs, ts) {
+      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ds,
+        os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const Es = ss.zH(),
+        Ps = new Os.e(Es, 5),
+        hs = new zs.c(Es, Ps);
+      ss._irradianceTexture = hs, hs._dominantDirection = os, Ps.isCube = !0, Ps.format = 5, Ps.type = 0, Ps.generateMipMaps = !0, Ps._cachedAnisotropicFilteringLevel = null, Ps.generateMipMaps = !0, Ps.width = ts, Ps.height = ts, Es.updateTextureSamplingMode(3, Ps), await us(Ps, [Cs], !1, ks), Es.generateMipMapsForCubemap(Ps), Ps.isReady = !0
     }
-    async function Qs(ss, Ms, as) {
-      let bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ds;
-      if (!(0, Ps.f)(ss.width)) throw new Error("Texture size must be a power of two");
-      const zs = (0, Ys.ILog2)(ss.width) + 1,
-        os = ss.hB();
-      let Bs = !1,
-        Os = !1,
-        is = null,
-        Ds = null,
-        ts = null;
-      const Zs = os.getCaps();
-      Zs.textureLOD ? os._features.supportRenderAndCopyToLodForFloatTextures ? Zs.textureHalfFloatRender && Zs.textureHalfFloatLinearFiltering ? (Bs = !0, ss.type = 2) : Zs.textureFloatRender && Zs.textureFloatLinearFiltering && (Bs = !0, ss.type = 1) : Bs = !1 : (Bs = !1, Os = as);
-      let Us = 0;
-      if (Bs) os.isWebGPU ? (Us = 1, await qs.e(694).then((() => qs(67423)))) : await qs.e(676).then((() => qs(67425))), is = new Fs.d("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, os, !1, void 0, ss.type, void 0, null, !1, void 0, Us), ss._isRGBD = !1, ss.invertY = !1, Ds = os.createRenderTargetCubeTexture(ss.width, {
+    async function us(ss, Cs, os) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ds;
+      if (!(0, ks.h)(ss.width)) throw new Error("Texture size must be a power of two");
+      const ps = (0, Es.ILog2)(ss.width) + 1,
+        qs = ss.zH();
+      let fs = !1,
+        Hs = !1,
+        Ts = null,
+        Ms = null,
+        ws = null;
+      const As = qs.getCaps();
+      As.textureLOD ? qs._features.supportRenderAndCopyToLodForFloatTextures ? As.textureHalfFloatRender && As.textureHalfFloatLinearFiltering ? (fs = !0, ss.type = 2) : As.textureFloatRender && As.textureFloatLinearFiltering && (fs = !0, ss.type = 1) : fs = !1 : (fs = !1, Hs = os);
+      let Ss = 0;
+      if (fs) qs.isWebGPU ? (Ss = 1, await ts.e(694).then((() => ts(67302)))) : await ts.e(676).then((() => ts(67309))), Ts = new hs.d("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, qs, !1, void 0, ss.type, void 0, null, !1, void 0, Ss), ss._isRGBD = !1, ss.invertY = !1, Ms = qs.createRenderTargetCubeTexture(ss.width, {
         generateDepthBuffer: !1,
         generateMipMaps: !0,
         generateStencilBuffer: !1,
@@ -137,130 +137,130 @@ export const modules = {
         type: ss.type,
         format: 5
       });
-      else if (ss._isRGBD = !0, ss.invertY = !0, Os) {
-        const Ms = 3;
-        ts = {};
-        const qs = ss._lodGenerationScale,
-          Ps = ss._lodGenerationOffset;
-        for (let as = 0; as < Ms; as++) {
-          const Ys = (zs - 1) * qs + Ps,
-            bs = Ps + (Ys - Ps) * (1 - as / (Ms - 1)),
-            Fs = Math.round(Math.min(Math.max(bs, 0), Ys)),
-            Xs = new gs.e(os, 2);
-          Xs.isCube = !0, Xs.invertY = !0, Xs.generateMipMaps = !1, os.updateTextureSamplingMode(2, Xs);
-          const ds = new vs.d(null);
-          switch (ds._isCube = !0, ds._texture = Xs, ts[Fs] = ds, as) {
+      else if (ss._isRGBD = !0, ss.invertY = !0, Hs) {
+        const Cs = 3;
+        ws = {};
+        const ts = ss._lodGenerationScale,
+          ks = ss._lodGenerationOffset;
+        for (let os = 0; os < Cs; os++) {
+          const Es = (ps - 1) * ts + ks,
+            Ps = ks + (Es - ks) * (1 - os / (Cs - 1)),
+            hs = Math.round(Math.min(Math.max(Ps, 0), Es)),
+            xs = new Os.e(qs, 2);
+          xs.isCube = !0, xs.invertY = !0, xs.generateMipMaps = !1, qs.updateTextureSamplingMode(2, xs);
+          const Ds = new zs.c(null);
+          switch (Ds._isCube = !0, Ds._texture = xs, ws[hs] = Ds, os) {
             case 0:
-              ss._lodTextureLow = ds;
+              ss._lodTextureLow = Ds;
               break;
             case 1:
-              ss._lodTextureMid = ds;
+              ss._lodTextureMid = Ds;
               break;
             case 2:
-              ss._lodTextureHigh = ds
+              ss._lodTextureHigh = Ds
           }
         }
       }
-      const Qs = [];
-      for (let qs = 0; qs < Ms.length; qs++)
-        for (let Ps = 0; Ps < 6; Ps++) {
-          const as = Ms[qs][Ps],
-            Ys = (0, Xs.i)(as),
-            gs = new Blob([Ys], {
-              type: bs
+      const us = [];
+      for (let ts = 0; ts < Cs.length; ts++)
+        for (let ks = 0; ks < 6; ks++) {
+          const os = Cs[ts][ks],
+            Es = (0, xs.k)(os),
+            Os = new Blob([Es], {
+              type: Ps
             }),
-            vs = URL.createObjectURL(gs);
-          let Fs;
-          if (os._features.forceBitmapOverHTMLImageElement) Fs = os.createImageBitmap(gs, {
+            zs = URL.createObjectURL(Os);
+          let hs;
+          if (qs._features.forceBitmapOverHTMLImageElement) hs = qs.createImageBitmap(Os, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
-          }).then((async Ms => await Gs(Ms, os, Bs, is, vs, Ps, qs, Os, ts, Ds, ss)));
+          }).then((async Cs => await Xs(Cs, qs, fs, Ts, zs, ks, ts, Hs, ws, Ms, ss)));
           else {
-            const Ms = new Image;
-            Ms.src = vs, Fs = new Promise(((as, Ys) => {
-              Ms.onload = () => {
-                Gs(Ms, os, Bs, is, vs, Ps, qs, Os, ts, Ds, ss).then((() => as())).catch((ss => {
-                  Ys(ss)
+            const Cs = new Image;
+            Cs.src = zs, hs = new Promise(((os, Es) => {
+              Cs.onload = () => {
+                Xs(Cs, qs, fs, Ts, zs, ks, ts, Hs, ws, Ms, ss).then((() => os())).catch((ss => {
+                  Es(ss)
                 }))
-              }, Ms.onerror = ss => {
-                Ys(ss)
+              }, Cs.onerror = ss => {
+                Es(ss)
               }
             }))
           }
-          Qs.push(Fs)
+          us.push(hs)
         }
-      if (await Promise.all(Qs), Ms.length < zs) {
-        let qs;
-        const Ps = Math.pow(2, zs - 1 - Ms.length),
-          as = Ps * Ps * 4;
+      if (await Promise.all(us), Cs.length < ps) {
+        let ts;
+        const ks = Math.pow(2, ps - 1 - Cs.length),
+          os = ks * ks * 4;
         switch (ss.type) {
           case 0:
-            qs = new Uint8Array(as);
+            ts = new Uint8Array(os);
             break;
           case 2:
-            qs = new Uint16Array(as);
+            ts = new Uint16Array(os);
             break;
           case 1:
-            qs = new Float32Array(as)
+            ts = new Float32Array(os)
         }
-        for (let Ys = Ms.length; Ys < zs; Ys++)
-          for (let Ms = 0; Ms < 6; Ms++) os._uploadArrayBufferViewToTexture(Ds?.texture || ss, qs, Ms, Ys)
+        for (let Es = Cs.length; Es < ps; Es++)
+          for (let Cs = 0; Cs < 6; Cs++) qs._uploadArrayBufferViewToTexture(Ms?.texture || ss, ts, Cs, Es)
       }
-      if (Ds) {
-        const Ms = ss._irradianceTexture;
-        ss._irradianceTexture = null, os._releaseTexture(ss), Ds._swapAndDie(ss), ss._irradianceTexture = Ms
+      if (Ms) {
+        const Cs = ss._irradianceTexture;
+        ss._irradianceTexture = null, qs._releaseTexture(ss), Ms._swapAndDie(ss), ss._irradianceTexture = Cs
       }
-      is && is.dispose(), Os && (ss._lodTextureHigh && ss._lodTextureHigh._texture && (ss._lodTextureHigh._texture.isReady = !0), ss._lodTextureMid && ss._lodTextureMid._texture && (ss._lodTextureMid._texture.isReady = !0), ss._lodTextureLow && ss._lodTextureLow._texture && (ss._lodTextureLow._texture.isReady = !0))
+      Ts && Ts.dispose(), Hs && (ss._lodTextureHigh && ss._lodTextureHigh._texture && (ss._lodTextureHigh._texture.isReady = !0), ss._lodTextureMid && ss._lodTextureMid._texture && (ss._lodTextureMid._texture.isReady = !0), ss._lodTextureLow && ss._lodTextureLow._texture && (ss._lodTextureLow._texture.isReady = !0))
     }
 
-    function Ws(ss, Ms) {
-      const qs = (Ms = Os(Ms)).irradiance;
-      if (!qs) return;
-      const Ps = new bs.g;
-      as.l.FromArrayToRef(qs.x, 0, Ps.x), as.l.FromArrayToRef(qs.y, 0, Ps.y), as.l.FromArrayToRef(qs.z, 0, Ps.z), as.l.FromArrayToRef(qs.xx, 0, Ps.xx), as.l.FromArrayToRef(qs.yy, 0, Ps.yy), as.l.FromArrayToRef(qs.zz, 0, Ps.zz), as.l.FromArrayToRef(qs.yz, 0, Ps.yz), as.l.FromArrayToRef(qs.zx, 0, Ps.zx), as.l.FromArrayToRef(qs.xy, 0, Ps.xy), ss._sphericalPolynomial = Ps
+    function ns(ss, Cs) {
+      const ts = (Cs = Hs(Cs)).irradiance;
+      if (!ts) return;
+      const ks = new Ps.e;
+      os.r.FromArrayToRef(ts.x, 0, ks.x), os.r.FromArrayToRef(ts.y, 0, ks.y), os.r.FromArrayToRef(ts.z, 0, ks.z), os.r.FromArrayToRef(ts.xx, 0, ks.xx), os.r.FromArrayToRef(ts.yy, 0, ks.yy), os.r.FromArrayToRef(ts.zz, 0, ks.zz), os.r.FromArrayToRef(ts.yz, 0, ks.yz), os.r.FromArrayToRef(ts.zx, 0, ks.zx), os.r.FromArrayToRef(ts.xy, 0, ks.xy), ss._sphericalPolynomial = ks
     }
-    var Es = qs(56751);
-    class cs {
+    var vs = ts(56722);
+    class ls {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(ss, Ms, qs, Ps, as) {
+      loadCubeData(ss, Cs, ts, ks, os) {
         if (Array.isArray(ss)) return;
-        const Ys = Bs(ss);
-        if (Ys) {
-          Ms.width = Ys.width, Ms.height = Ys.width;
+        const Es = fs(ss);
+        if (Es) {
+          Cs.width = Es.width, Cs.height = Es.width;
           try {
-            (0, Es.c)(), Ws(Ms, Ys), ts(Ms, ss, Ys).then((() => {
-              Ms.isReady = !0, Ms.onLoadedObservable.notifyObservers(Ms), Ms.onLoadedObservable.clear(), Ps && Ps()
+            (0, vs.d)(), ns(Cs, Es), ws(Cs, ss, Es).then((() => {
+              Cs.isReady = !0, Cs.onLoadedObservable.notifyObservers(Cs), Cs.onLoadedObservable.clear(), ks && ks()
             }), (ss => {
-              as?.("Can not upload environment levels", ss)
+              os?.("Can not upload environment levels", ss)
             }))
-          } catch (bs) {
-            as?.("Can not upload environment file", bs)
+          } catch (Ps) {
+            os?.("Can not upload environment file", Ps)
           }
-        } else as && as("Can not parse the environment file", null)
+        } else os && os("Can not parse the environment file", null)
       }
       loadData() {
         throw ".env not supported in 2d."
       }
     }
   },
-  56751: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => bs
+  56722: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Ps
     });
-    var Ps = qs(56677),
-      as = qs(43527);
-    let Ys = !1;
+    var ks = ts(56654),
+      os = ts(43579);
+    let Es = !1;
 
-    function bs() {
-      Ys || (Ys = !0, as.d.prototype._sphericalPolynomialTargetSize = 0, as.d.prototype.forceSphericalPolynomialsRecompute = function() {
+    function Ps() {
+      Es || (Es = !0, os.c.prototype._sphericalPolynomialTargetSize = 0, os.c.prototype.forceSphericalPolynomialsRecompute = function() {
         this._texture && (this._texture._sphericalPolynomial = null, this._texture._sphericalPolynomialPromise = null, this._texture._sphericalPolynomialComputed = !1)
-      }, Object.defineProperty(as.d.prototype, "sphericalPolynomial", {
+      }, Object.defineProperty(os.c.prototype, "sphericalPolynomial", {
         get: function() {
           if (this._texture) {
             if (this._texture._sphericalPolynomial || this._texture._sphericalPolynomialComputed) return this._texture._sphericalPolynomial;
-            if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = Ps.d.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((ss => {
+            if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = ks.c.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((ss => {
               this._texture._sphericalPolynomial = ss, this._texture._sphericalPolynomialComputed = !0
             }))), null
           }
@@ -274,191 +274,191 @@ export const modules = {
       }))
     }
   },
-  56677: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Fs
+  56654: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => hs
     });
-    var Ps = qs(40067),
-      as = qs(40101),
-      Ys = qs(43523),
-      bs = qs(40076),
-      gs = qs(40196);
-    class vs {
-      constructor(ss, Ms, qs, Ps) {
-        this.name = ss, this.worldAxisForNormal = Ms, this.worldAxisForFileX = qs, this.worldAxisForFileY = Ps
+    var ks = ts(40170),
+      os = ts(40206),
+      Es = ts(43572),
+      Ps = ts(40179),
+      Os = ts(40282);
+    class zs {
+      constructor(ss, Cs, ts, ks) {
+        this.name = ss, this.worldAxisForNormal = Cs, this.worldAxisForFileX = ts, this.worldAxisForFileY = ks
       }
     }
-    class Fs {
+    class hs {
       static _NearestPow2Floor(ss) {
         return ss <= 1 ? 1 : 1 << Math.floor(Math.log2(ss))
       }
       static ConvertCubeMapTextureToSphericalPolynomial(ss) {
         if (!ss.isCube) return null;
-        ss.kN()?.hB().flushFramebuffer();
-        const Ms = ss.getSize().width,
-          qs = ss._sphericalPolynomialTargetSize,
-          Ps = qs > 0 ? this._NearestPow2Floor(qs) : 0,
-          as = !ss.noMipmap && !0 === ss._texture?.generateMipMaps,
-          Ys = Ps > 0 && Ps < Ms && as,
-          bs = Ys ? Math.max(0, Math.round(Math.log2(Ms / Ps))) : 0,
-          gs = Ys ? Math.max(1, Math.floor(Ms / Math.pow(2, bs))) : Ms,
-          vs = ss.readPixels(0, bs, void 0, !1),
-          Fs = ss.readPixels(1, bs, void 0, !1);
-        let zs, Xs;
-        ss.isRenderTarget ? (zs = ss.readPixels(3, bs, void 0, !1), Xs = ss.readPixels(2, bs, void 0, !1)) : (zs = ss.readPixels(2, bs, void 0, !1), Xs = ss.readPixels(3, bs, void 0, !1));
-        const ds = ss.readPixels(4, bs, void 0, !1),
-          os = ss.readPixels(5, bs, void 0, !1),
-          Bs = ss.gammaSpace,
-          Os = Ps > 0 && Ps < Ms && !Ys;
+        ss.JY()?.zH().flushFramebuffer();
+        const Cs = ss.getSize().width,
+          ts = ss._sphericalPolynomialTargetSize,
+          ks = ts > 0 ? this._NearestPow2Floor(ts) : 0,
+          os = !ss.noMipmap && !0 === ss._texture?.generateMipMaps,
+          Es = ks > 0 && ks < Cs && os,
+          Ps = Es ? Math.max(0, Math.round(Math.log2(Cs / ks))) : 0,
+          Os = Es ? Math.max(1, Math.floor(Cs / Math.pow(2, Ps))) : Cs,
+          zs = ss.readPixels(0, Ps, void 0, !1),
+          hs = ss.readPixels(1, Ps, void 0, !1);
+        let ps, xs;
+        ss.isRenderTarget ? (ps = ss.readPixels(3, Ps, void 0, !1), xs = ss.readPixels(2, Ps, void 0, !1)) : (ps = ss.readPixels(2, Ps, void 0, !1), xs = ss.readPixels(3, Ps, void 0, !1));
+        const Ds = ss.readPixels(4, Ps, void 0, !1),
+          qs = ss.readPixels(5, Ps, void 0, !1),
+          fs = ss.gammaSpace,
+          Hs = ks > 0 && ks < Cs && !Es;
         return new Promise((ss => {
-          Promise.all([Fs, vs, zs, Xs, ds, os]).then((qs => {
-            let [as, Ys, bs, vs, Fs, zs] = qs, Xs = gs;
-            if (Os) {
+          Promise.all([hs, zs, ps, xs, Ds, qs]).then((ts => {
+            let [os, Es, Ps, zs, hs, ps] = ts, xs = Os;
+            if (Hs) {
               const ss = 4;
-              as = this._DownsampleFace(as, Ms, Ps, ss), Ys = this._DownsampleFace(Ys, Ms, Ps, ss), bs = this._DownsampleFace(bs, Ms, Ps, ss), vs = this._DownsampleFace(vs, Ms, Ps, ss), Fs = this._DownsampleFace(Fs, Ms, Ps, ss), zs = this._DownsampleFace(zs, Ms, Ps, ss), Xs = Ps
+              os = this._DownsampleFace(os, Cs, ks, ss), Es = this._DownsampleFace(Es, Cs, ks, ss), Ps = this._DownsampleFace(Ps, Cs, ks, ss), zs = this._DownsampleFace(zs, Cs, ks, ss), hs = this._DownsampleFace(hs, Cs, ks, ss), ps = this._DownsampleFace(ps, Cs, ks, ss), xs = ks
             }
-            const ds = {
-              size: Xs,
-              right: Ys,
-              left: as,
-              up: bs,
-              down: vs,
-              front: Fs,
-              back: zs,
+            const Ds = {
+              size: xs,
+              right: Es,
+              left: os,
+              up: Ps,
+              down: zs,
+              front: hs,
+              back: ps,
               format: 5,
-              type: as instanceof Float32Array ? 1 : 0,
-              gammaSpace: Bs
+              type: os instanceof Float32Array ? 1 : 0,
+              gammaSpace: fs
             };
-            ss(this.ConvertCubeMapToSphericalPolynomial(ds))
+            ss(this.ConvertCubeMapToSphericalPolynomial(Ds))
           }))
         }))
       }
-      static _AreaElement(ss, Ms) {
-        return Math.atan2(ss * Ms, Math.sqrt(ss * ss + Ms * Ms + 1))
+      static _AreaElement(ss, Cs) {
+        return Math.atan2(ss * Cs, Math.sqrt(ss * ss + Cs * Cs + 1))
       }
-      static _DownsampleFace(ss, Ms, qs, Ps) {
-        const as = ss instanceof Float32Array ? ss : Float32Array.from(ss),
-          Ys = qs * qs * Ps,
-          bs = new Float32Array(Ys),
-          gs = Ms / qs,
-          vs = 1 / (gs * gs);
-        for (let zs = 0; zs < qs; zs++) {
-          const ss = Math.floor(zs * gs),
-            Ys = Math.floor((zs + 1) * gs);
-          for (let Fs = 0; Fs < qs; Fs++) {
-            const Xs = Math.floor(Fs * gs),
-              ds = Math.floor((Fs + 1) * gs),
-              os = (zs * qs + Fs) * Ps;
-            for (let qs = 0; qs < Ps; qs++) {
-              let gs = 0;
-              for (let bs = ss; bs < Ys; bs++)
-                for (let ss = Xs; ss < ds; ss++) gs += as[(bs * Ms + ss) * Ps + qs];
-              bs[os + qs] = gs * vs
+      static _DownsampleFace(ss, Cs, ts, ks) {
+        const os = ss instanceof Float32Array ? ss : Float32Array.from(ss),
+          Es = ts * ts * ks,
+          Ps = new Float32Array(Es),
+          Os = Cs / ts,
+          zs = 1 / (Os * Os);
+        for (let ps = 0; ps < ts; ps++) {
+          const ss = Math.floor(ps * Os),
+            Es = Math.floor((ps + 1) * Os);
+          for (let hs = 0; hs < ts; hs++) {
+            const xs = Math.floor(hs * Os),
+              Ds = Math.floor((hs + 1) * Os),
+              qs = (ps * ts + hs) * ks;
+            for (let ts = 0; ts < ks; ts++) {
+              let Os = 0;
+              for (let Ps = ss; Ps < Es; Ps++)
+                for (let ss = xs; ss < Ds; ss++) Os += os[(Ps * Cs + ss) * ks + ts];
+              Ps[qs + ts] = Os * zs
             }
           }
         }
-        if (ss instanceof Float32Array) return bs;
-        const Fs = new(0, ss.constructor)(Ys);
-        for (let zs = 0; zs < Ys; zs++) Fs[zs] = bs[zs] + .5 | 0;
-        return Fs
+        if (ss instanceof Float32Array) return Ps;
+        const hs = new(0, ss.constructor)(Es);
+        for (let ps = 0; ps < Es; ps++) hs[ps] = Ps[ps] + .5 | 0;
+        return hs
       }
       static ConvertCubeMapToSphericalPolynomial(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const qs = Ms > 0 ? this._NearestPow2Floor(Ms) : 0;
-        if (qs > 0 && ss.size > qs) {
-          const Ms = 5 === ss.format ? 4 : 3,
-            Ps = ["right", "left", "up", "down", "front", "back"],
-            as = {};
-          for (const Ys of Ps) as[Ys] = this._DownsampleFace(ss[Ys], ss.size, qs, Ms);
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const ts = Cs > 0 ? this._NearestPow2Floor(Cs) : 0;
+        if (ts > 0 && ss.size > ts) {
+          const Cs = 5 === ss.format ? 4 : 3,
+            ks = ["right", "left", "up", "down", "front", "back"],
+            os = {};
+          for (const Es of ks) os[Es] = this._DownsampleFace(ss[Es], ss.size, ts, Cs);
           ss = {
             ...ss,
-            ...as,
-            size: qs
+            ...os,
+            size: ts
           }
         }
-        const Ps = new Ys.d;
-        let vs = 0;
-        const Fs = 2 / ss.size,
-          zs = Fs,
-          Xs = .5 * Fs,
-          ds = Xs - 1;
-        for (let Ys = 0; Ys < 6; Ys++) {
-          const Ms = this._FileFaces[Ys],
-            qs = ss[Ms.name];
-          let os = ds;
-          const Bs = 5 === ss.format ? 4 : 3;
-          for (let Ys = 0; Ys < ss.size; Ys++) {
-            let Os = ds;
-            for (let zs = 0; zs < ss.size; zs++) {
-              const ds = Ms.worldAxisForFileX.scale(Os).add(Ms.worldAxisForFileY.scale(os)).add(Ms.worldAxisForNormal);
-              ds.normalize();
-              const is = this._AreaElement(Os - Xs, os - Xs) - this._AreaElement(Os - Xs, os + Xs) - this._AreaElement(Os + Xs, os - Xs) + this._AreaElement(Os + Xs, os + Xs);
-              let Ds = qs[Ys * ss.size * Bs + zs * Bs + 0],
-                ts = qs[Ys * ss.size * Bs + zs * Bs + 1],
-                Gs = qs[Ys * ss.size * Bs + zs * Bs + 2];
-              isNaN(Ds) && (Ds = 0), isNaN(ts) && (ts = 0), isNaN(Gs) && (Gs = 0), 0 === ss.type && (Ds /= 255, ts /= 255, Gs /= 255), ss.gammaSpace && (Ds = Math.pow((0, as.Clamp)(Ds), bs.i), ts = Math.pow((0, as.Clamp)(ts), bs.i), Gs = Math.pow((0, as.Clamp)(Gs), bs.i));
-              const Zs = this.MAX_HDRI_VALUE;
+        const ks = new Es.d;
+        let zs = 0;
+        const hs = 2 / ss.size,
+          ps = hs,
+          xs = .5 * hs,
+          Ds = xs - 1;
+        for (let Es = 0; Es < 6; Es++) {
+          const Cs = this._FileFaces[Es],
+            ts = ss[Cs.name];
+          let qs = Ds;
+          const fs = 5 === ss.format ? 4 : 3;
+          for (let Es = 0; Es < ss.size; Es++) {
+            let Hs = Ds;
+            for (let ps = 0; ps < ss.size; ps++) {
+              const Ds = Cs.worldAxisForFileX.scale(Hs).add(Cs.worldAxisForFileY.scale(qs)).add(Cs.worldAxisForNormal);
+              Ds.normalize();
+              const Ts = this._AreaElement(Hs - xs, qs - xs) - this._AreaElement(Hs - xs, qs + xs) - this._AreaElement(Hs + xs, qs - xs) + this._AreaElement(Hs + xs, qs + xs);
+              let Ms = ts[Es * ss.size * fs + ps * fs + 0],
+                ws = ts[Es * ss.size * fs + ps * fs + 1],
+                Xs = ts[Es * ss.size * fs + ps * fs + 2];
+              isNaN(Ms) && (Ms = 0), isNaN(ws) && (ws = 0), isNaN(Xs) && (Xs = 0), 0 === ss.type && (Ms /= 255, ws /= 255, Xs /= 255), ss.gammaSpace && (Ms = Math.pow((0, os.Clamp)(Ms), Ps.h), ws = Math.pow((0, os.Clamp)(ws), Ps.h), Xs = Math.pow((0, os.Clamp)(Xs), Ps.h));
+              const As = this.MAX_HDRI_VALUE;
               if (this.PRESERVE_CLAMPED_COLORS) {
-                const ss = Math.max(Ds, ts, Gs);
-                if (ss > Zs) {
-                  const Ms = Zs / ss;
-                  Ds *= Ms, ts *= Ms, Gs *= Ms
+                const ss = Math.max(Ms, ws, Xs);
+                if (ss > As) {
+                  const Cs = As / ss;
+                  Ms *= Cs, ws *= Cs, Xs *= Cs
                 }
-              } else Ds = (0, as.Clamp)(Ds, 0, Zs), ts = (0, as.Clamp)(ts, 0, Zs), Gs = (0, as.Clamp)(Gs, 0, Zs);
-              const Us = new gs.c(Ds, ts, Gs);
-              Ps.addLight(ds, Us, is), vs += is, Os += Fs
+              } else Ms = (0, os.Clamp)(Ms, 0, As), ws = (0, os.Clamp)(ws, 0, As), Xs = (0, os.Clamp)(Xs, 0, As);
+              const Ss = new Os.c(Ms, ws, Xs);
+              ks.addLight(Ds, Ss, Ts), zs += Ts, Hs += hs
             }
-            os += zs
+            qs += ps
           }
         }
-        const os = 6 * (4 * Math.PI) / 6 / vs;
-        return Ps.scaleInPlace(os), Ps.convertIncidentRadianceToIrradiance(), Ps.convertIrradianceToLambertianRadiance(), Ys.g.FromHarmonics(Ps)
+        const qs = 6 * (4 * Math.PI) / 6 / zs;
+        return ks.scaleInPlace(qs), ks.convertIncidentRadianceToIrradiance(), ks.convertIrradianceToLambertianRadiance(), Es.e.FromHarmonics(ks)
       }
     }
-    Fs._FileFaces = [new vs("right", new Ps.l(1, 0, 0), new Ps.l(0, 0, -1), new Ps.l(0, -1, 0)), new vs("left", new Ps.l(-1, 0, 0), new Ps.l(0, 0, 1), new Ps.l(0, -1, 0)), new vs("up", new Ps.l(0, 1, 0), new Ps.l(1, 0, 0), new Ps.l(0, 0, 1)), new vs("down", new Ps.l(0, -1, 0), new Ps.l(1, 0, 0), new Ps.l(0, 0, -1)), new vs("front", new Ps.l(0, 0, 1), new Ps.l(1, 0, 0), new Ps.l(0, -1, 0)), new vs("back", new Ps.l(0, 0, -1), new Ps.l(-1, 0, 0), new Ps.l(0, -1, 0))], Fs.MAX_HDRI_VALUE = 4096, Fs.PRESERVE_CLAMPED_COLORS = !1
+    hs._FileFaces = [new zs("right", new ks.r(1, 0, 0), new ks.r(0, 0, -1), new ks.r(0, -1, 0)), new zs("left", new ks.r(-1, 0, 0), new ks.r(0, 0, 1), new ks.r(0, -1, 0)), new zs("up", new ks.r(0, 1, 0), new ks.r(1, 0, 0), new ks.r(0, 0, 1)), new zs("down", new ks.r(0, -1, 0), new ks.r(1, 0, 0), new ks.r(0, 0, -1)), new zs("front", new ks.r(0, 0, 1), new ks.r(1, 0, 0), new ks.r(0, -1, 0)), new zs("back", new ks.r(0, 0, -1), new ks.r(-1, 0, 0), new ks.r(0, -1, 0))], hs.MAX_HDRI_VALUE = 4096, hs.PRESERVE_CLAMPED_COLORS = !1
   },
-  56721: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys
+  56687: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es
     });
-    var Ps = qs(56709),
-      as = qs(56727);
-    class Ys {
+    var ks = ts(56679),
+      os = ts(56694);
+    class Es {
       static ExpandRGBDTexture(ss) {
-        const Ms = ss._texture;
-        if (!Ms || !ss.isRGBD) return;
-        const as = Ms.hB(),
-          Ys = as.getCaps(),
-          bs = Ms.isReady;
-        let gs = !1;
-        Ys.textureHalfFloatRender && Ys.textureHalfFloatLinearFiltering ? (gs = !0, Ms.type = 2) : Ys.textureFloatRender && Ys.textureFloatLinearFiltering && (gs = !0, Ms.type = 1), gs && (Ms.isReady = !1, Ms._isRGBD = !1, Ms.invertY = !1);
-        const vs = async () => {
-          const Ys = as.isWebGPU,
-            bs = Ys ? 1 : 0;
-          Ms.isReady = !1, Ys ? await qs.e(694).then((() => qs(67423))) : await qs.e(676).then((() => qs(67425)));
-          const gs = new Ps.d("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, as, !1, void 0, Ms.type, void 0, null, !1, void 0, bs);
-          gs.externalTextureSamplerBinding = !0;
-          const vs = as.createRenderTargetTexture(Ms.width, {
+        const Cs = ss._texture;
+        if (!Cs || !ss.isRGBD) return;
+        const os = Cs.zH(),
+          Es = os.getCaps(),
+          Ps = Cs.isReady;
+        let Os = !1;
+        Es.textureHalfFloatRender && Es.textureHalfFloatLinearFiltering ? (Os = !0, Cs.type = 2) : Es.textureFloatRender && Es.textureFloatLinearFiltering && (Os = !0, Cs.type = 1), Os && (Cs.isReady = !1, Cs._isRGBD = !1, Cs.invertY = !1);
+        const zs = async () => {
+          const Es = os.isWebGPU,
+            Ps = Es ? 1 : 0;
+          Cs.isReady = !1, Es ? await ts.e(694).then((() => ts(67302))) : await ts.e(676).then((() => ts(67309)));
+          const Os = new ks.d("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, os, !1, void 0, Cs.type, void 0, null, !1, void 0, Ps);
+          Os.externalTextureSamplerBinding = !0;
+          const zs = os.createRenderTargetTexture(Cs.width, {
             generateDepthBuffer: !1,
             generateMipMaps: !1,
             generateStencilBuffer: !1,
-            samplingMode: Ms.samplingMode,
-            type: Ms.type,
+            samplingMode: Cs.samplingMode,
+            type: Cs.type,
             format: 5
           });
-          gs.onEffectCreatedObservable.addOnce((qs => {
-            qs.executeWhenCompiled((() => {
-              gs.onApply = ss => {
-                ss._bindTexture("textureSampler", Ms), ss.setFloat2("scale", 1, 1)
-              }, ss.kN()?.postProcessManager.directRender([gs], vs, !0), as.restoreDefaultFramebuffer(), as._releaseTexture(Ms), gs && gs.dispose(), vs._swapAndDie(Ms), Ms.isReady = !0
+          Os.onEffectCreatedObservable.addOnce((ts => {
+            ts.executeWhenCompiled((() => {
+              Os.onApply = ss => {
+                ss._bindTexture("textureSampler", Cs), ss.setFloat2("scale", 1, 1)
+              }, ss.JY()?.postProcessManager.directRender([Os], zs, !0), os.restoreDefaultFramebuffer(), os._releaseTexture(Cs), Os && Os.dispose(), zs._swapAndDie(Cs), Cs.isReady = !0
             }))
           }))
         };
-        gs && (bs ? vs() : ss.onLoadObservable.addOnce(vs))
+        Os && (Ps ? zs() : ss.onLoadObservable.addOnce(zs))
       }
-      static async EncodeTextureToRGBD(ss, Ms) {
-        let Ps = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        return Ms.hB().isWebGPU ? await qs.e(695).then((() => qs(67435))) : await qs.e(677).then((() => qs(67429))), await (0, as.d)("rgbdEncode", ss, Ms, Ps, 1, 5)
+      static async EncodeTextureToRGBD(ss, Cs) {
+        let ks = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        return Cs.zH().isWebGPU ? await ts.e(695).then((() => ts(67319))) : await ts.e(677).then((() => ts(67317))), await (0, os.d)("rgbdEncode", ss, Cs, ks, 1, 5)
       }
     }
   }

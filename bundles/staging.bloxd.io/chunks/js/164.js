@@ -1,147 +1,147 @@
 export const id = 164;
 export const ids = [164];
 export const modules = {
-  8401: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      BloxdDiscordSDK: () => is,
-      DiscordLoginCancelledError: () => Os,
-      discordPopupTimeoutMs: () => Bs
+  8634: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      BloxdDiscordSDK: () => Ts,
+      DiscordLoginCancelledError: () => Hs,
+      discordPopupTimeoutMs: () => fs
     });
-    var Ps = qs(753),
-      as = qs(429),
-      Ys = qs(1377),
-      bs = qs(1397),
-      gs = qs.n(bs),
-      vs = qs(1480),
-      Fs = qs(36),
-      zs = qs(766),
-      Xs = qs(2260),
-      ds = qs(1666),
-      os = qs(1484);
-    const Bs = 6e5;
-    class Os extends Error {
+    var ks = ts(692),
+      os = ts(389),
+      Es = ts(1350),
+      Ps = ts(1366),
+      Os = ts.n(Ps),
+      zs = ts(1438),
+      hs = ts(21),
+      ps = ts(707),
+      xs = ts(2212),
+      Ds = ts(1636),
+      qs = ts(1440);
+    const fs = 6e5;
+    class Hs extends Error {
       constructor() {
-        super(...arguments), this.name = Ys.discordLoginCancelledErrorName
+        super(...arguments), this.name = Es.discordLoginCancelledErrorName
       }
     }
-    class is {
+    class Ts {
       constructor() {
-        this.popupWindowPromise = null, this.popupWindowPromiseResolve = null, this.popupWindowPromiseReject = null, this.popupWindow = null, this.popupWindowCheckInterval = null, this.popupWindowTimeout = null, this.bloxdDiscordRefreshTokenKey = "4PSIDTCPM", this.discordRedirectUrl = as.q[os.b.clientEnvironment];
+        this.popupWindowPromise = null, this.popupWindowPromiseResolve = null, this.popupWindowPromiseReject = null, this.popupWindow = null, this.popupWindowCheckInterval = null, this.popupWindowTimeout = null, this.bloxdDiscordRefreshTokenKey = "4PSIDTCPM", this.discordRedirectUrl = os.u[qs.d.clientEnvironment];
         const ss = new URL(this.discordRedirectUrl).origin;
-        window.addEventListener("message", (Ms => {
-          var qs;
-          if (Ms.origin !== ss || "oauth_authentication_discord" !== (null === (qs = Ms.data) || void 0 === qs ? void 0 : qs.type)) return;
-          if ("string" !== typeof Ms.data.code || !Ms.data.code) return void this.failPopup(new Os("Discord authentication was cancelled on Discord"));
-          const Ps = this.popupWindowPromiseResolve;
-          this.resetPopupState(), null === Ps || void 0 === Ps || Ps(Ms.data.code)
+        window.addEventListener("message", (Cs => {
+          var ts;
+          if (Cs.origin !== ss || "oauth_authentication_discord" !== (null === (ts = Cs.data) || void 0 === ts ? void 0 : ts.type)) return;
+          if ("string" !== typeof Cs.data.code || !Cs.data.code) return void this.failPopup(new Hs("Discord authentication was cancelled on Discord"));
+          const ks = this.popupWindowPromiseResolve;
+          this.resetPopupState(), null === ks || void 0 === ks || ks(Cs.data.code)
         }))
       }
       resetPopupState() {
         null !== this.popupWindowCheckInterval && window.clearInterval(this.popupWindowCheckInterval), null !== this.popupWindowTimeout && window.clearTimeout(this.popupWindowTimeout), this.popupWindowCheckInterval = null, this.popupWindowTimeout = null, this.popupWindowPromiseResolve = null, this.popupWindowPromiseReject = null, this.popupWindowPromise = null, this.popupWindow = null
       }
       failPopup(ss) {
-        var Ms;
-        const qs = this.popupWindowPromiseReject;
-        null === (Ms = this.popupWindow) || void 0 === Ms || Ms.close(), this.resetPopupState(), null === qs || void 0 === qs || qs(ss)
+        var Cs;
+        const ts = this.popupWindowPromiseReject;
+        null === (Cs = this.popupWindow) || void 0 === Cs || Cs.close(), this.resetPopupState(), null === ts || void 0 === ts || ts(ss)
       }
       openDiscordOAuthWindow() {
-        const ss = os.b.discordClientID;
+        const ss = qs.d.discordClientID;
         return window.open(`https://discord.com/oauth2/authorize?response_type=code&client_id=${ss}&scope=identify%20guilds&redirect_uri=${this.discordRedirectUrl}&integration_type=0`, "oauth_authentication", `popup,width=480,height=720,top=${window.screen.height/2-360},left=${window.screen.width/2-240}`)
       }
       async showDiscordAuthPrompt() {
-        return new Promise(((ss, Ms) => {
-          ds.NotificationProvider.showPromptPopup({
+        return new Promise(((ss, Cs) => {
+          Ds.NotificationProvider.showPromptPopup({
             title: "Discord Login Required",
             confirmText: "Continue",
             confirmTooltip: "Open Discord login window",
             cancelText: "Cancel",
             cancelTooltip: "Cancel Discord login"
-          }).getResult().then((qs => {
-            !0 === qs ? ss() : Ms(new Os("Discord login was cancelled"))
-          })).catch(Ms)
+          }).getResult().then((ts => {
+            !0 === ts ? ss() : Cs(new Hs("Discord login was cancelled"))
+          })).catch(Cs)
         }))
       }
       signInWithPopup() {
         if (null !== this.popupWindowPromise) return this.popupWindowPromise;
-        const ss = new Promise(((ss, Ms) => {
-          this.popupWindowPromiseResolve = ss, this.popupWindowPromiseReject = Ms
+        const ss = new Promise(((ss, Cs) => {
+          this.popupWindowPromiseResolve = ss, this.popupWindowPromiseReject = Cs
         }));
-        return this.popupWindowPromise = ss, Fs.e.removeItem(this.bloxdDiscordRefreshTokenKey), this.popupWindowTimeout = window.setTimeout((() => {
+        return this.popupWindowPromise = ss, hs.b.removeItem(this.bloxdDiscordRefreshTokenKey), this.popupWindowTimeout = window.setTimeout((() => {
           this.failPopup(new Error("Discord authentication timed out"))
-        }), Bs), this.openPopup(ss).catch((Ms => {
-          this.popupWindowPromise === ss && this.failPopup(Ms instanceof Error ? Ms : new Error(String(Ms)))
+        }), fs), this.openPopup(ss).catch((Cs => {
+          this.popupWindowPromise === ss && this.failPopup(Cs instanceof Error ? Cs : new Error(String(Cs)))
         })), ss
       }
       async openPopup(ss) {
-        let Ms = this.openDiscordOAuthWindow();
-        if (!Ms) {
+        let Cs = this.openDiscordOAuthWindow();
+        if (!Cs) {
           if (await this.showDiscordAuthPrompt(), this.popupWindowPromise !== ss) return;
-          Ms = this.openDiscordOAuthWindow()
+          Cs = this.openDiscordOAuthWindow()
         }
-        if (console.log("Discord OAuth window opened:", Ms), !Ms) throw new Error("Failed to open Discord authentication popup - popup may have been blocked");
-        this.popupWindow = Ms;
-        const qs = window.setInterval((() => {
-          Ms.closed && this.popupWindowPromise === ss && (window.clearInterval(qs), this.popupWindowCheckInterval = null, window.setTimeout((() => {
-            this.popupWindowPromise === ss && this.failPopup(new Os("Discord authentication was cancelled - popup window was closed"))
+        if (console.log("Discord OAuth window opened:", Cs), !Cs) throw new Error("Failed to open Discord authentication popup - popup may have been blocked");
+        this.popupWindow = Cs;
+        const ts = window.setInterval((() => {
+          Cs.closed && this.popupWindowPromise === ss && (window.clearInterval(ts), this.popupWindowCheckInterval = null, window.setTimeout((() => {
+            this.popupWindowPromise === ss && this.failPopup(new Hs("Discord authentication was cancelled - popup window was closed"))
           }), 1e3))
         }), 200);
-        this.popupWindowCheckInterval = qs
+        this.popupWindowCheckInterval = ts
       }
-      async exchangeAuthorizationCodeForAccessToken(ss, Ms) {
+      async exchangeAuthorizationCodeForAccessToken(ss, Cs) {
         const {
-          accessToken: qs,
-          refreshToken: Ps
-        } = await gs()((async () => await (0, Ys.postJsonWithMetricsCookiesAndJsonResponse)(`${vs.clientSideServerUrls.indexUrl}/index/discord/log-event`, {
+          accessToken: ts,
+          refreshToken: ks
+        } = await Os()((async () => await (0, Es.postJsonWithMetricsCookiesAndJsonResponse)(`${zs.clientSideServerUrls.indexUrl}/index/discord/log-event`, {
           authorizationCode: ss,
-          bloxdClientEnvironment: os.b.clientEnvironment,
+          bloxdClientEnvironment: qs.d.clientEnvironment,
           instanceId: null
         }, {
           retries: 0
-        }, Ms.getMetricsCookies()).catch(Xs.f)), {
+        }, Cs.getMetricsCookies()).catch(xs.g)), {
           retries: 3
         });
-        return Fs.e.setItem(this.bloxdDiscordRefreshTokenKey, Ps), qs
+        return hs.b.setItem(this.bloxdDiscordRefreshTokenKey, ks), ts
       }
       hasCurrentUser() {
-        const ss = Fs.e.getItem(this.bloxdDiscordRefreshTokenKey);
-        return !(0, zs.F)(ss)
+        const ss = hs.b.getItem(this.bloxdDiscordRefreshTokenKey);
+        return !(0, ps.N)(ss)
       }
       async getCurrentUser(ss) {
-        const Ms = Fs.e.getItem(this.bloxdDiscordRefreshTokenKey);
-        if (!Ms) return null;
-        let qs;
+        const Cs = hs.b.getItem(this.bloxdDiscordRefreshTokenKey);
+        if (!Cs) return null;
+        let ts;
         try {
-          const Ps = await gs()((async () => {
+          const ks = await Os()((async () => {
             try {
-              return await (0, Ys.postJsonWithMetricsCookiesAndJsonResponse)(`${vs.clientSideServerUrls.indexUrl}/index/discord/collect-event`, {
-                refreshToken: Ms
+              return await (0, Es.postJsonWithMetricsCookiesAndJsonResponse)(`${zs.clientSideServerUrls.indexUrl}/index/discord/collect-event`, {
+                refreshToken: Cs
               }, {
                 retries: 0
               }, ss.getMetricsCookies())
-            } catch (qs) {
-              if (Ds(qs)) throw new(gs().AbortError)(qs);
-              (0, Xs.f)(qs)
+            } catch (ts) {
+              if (Ms(ts)) throw new(Os().AbortError)(ts);
+              (0, xs.g)(ts)
             }
           }), {
             retries: 3
           });
-          qs = Ps.accessToken, Fs.e.setItem(this.bloxdDiscordRefreshTokenKey, Ps.refreshToken)
-        } catch (Ps) {
-          if (Ds(Ps)) return Fs.e.removeItem(this.bloxdDiscordRefreshTokenKey), null;
-          if ((0, Xs.b)(Ps)) throw Ps;
-          return console.error("Failed to refresh Discord access token:", Ps), null
+          ts = ks.accessToken, hs.b.setItem(this.bloxdDiscordRefreshTokenKey, ks.refreshToken)
+        } catch (ks) {
+          if (Ms(ks)) return hs.b.removeItem(this.bloxdDiscordRefreshTokenKey), null;
+          if ((0, xs.c)(ks)) throw ks;
+          return console.error("Failed to refresh Discord access token:", ks), null
         }
         return {
-          accessToken: qs
+          accessToken: ts
         }
       }
       signOut() {
-        this.failPopup(new Os("Signed out of Discord during login")), Fs.e.removeItem(this.bloxdDiscordRefreshTokenKey)
+        this.failPopup(new Hs("Signed out of Discord during login")), hs.b.removeItem(this.bloxdDiscordRefreshTokenKey)
       }
     }
 
-    function Ds(ss) {
-      return ss instanceof Ps.b && 435 === ss.httpCode && !(0, Xs.b)(ss)
+    function Ms(ss) {
+      return ss instanceof ks.b && 435 === ss.httpCode && !(0, xs.c)(ss)
     }
   }
 };

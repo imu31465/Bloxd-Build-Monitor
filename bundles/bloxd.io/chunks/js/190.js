@@ -1,492 +1,492 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  36563: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => xs,
-      f: () => Ls,
-      g: () => ls,
-      k: () => Ts
+  36664: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ks,
+      h: () => Rs,
+      i: () => gs,
+      l: () => Ls
     });
-    var Ps = qs(60),
-      as = qs(436),
-      Ys = qs(3819),
-      bs = qs(1785),
-      gs = qs(1713),
-      vs = qs(1467),
-      Fs = qs(25),
-      zs = qs(36568),
-      Xs = qs(36571),
-      ds = qs(36595);
-    const os = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var ks = ts(49),
+      os = ts(392),
+      Es = ts(3846),
+      Ps = ts(1766),
+      Os = ts(1679),
+      zs = ts(1428),
+      hs = ts(12),
+      ps = ts(36670),
+      xs = ts(36679),
+      Ds = ts(36706);
+    const qs = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function Bs(ss, Ms) {
-      const qs = 0 === ss.kills ? null : Ms(1 === ss.kills && ss.finalKill ? "postMatch:potgFinalKill" : os[Math.min(ss.kills, os.length - 1)]);
-      if (0 === ss.beds) return null !== qs && void 0 !== qs ? qs : "";
-      if (null === qs) return 1 === ss.beds ? Ms("postMatch:potgBedBreak") : Ms("postMatch:potgBedBreaks", {
+    function fs(ss, Cs) {
+      const ts = 0 === ss.kills ? null : Cs(1 === ss.kills && ss.finalKill ? "postMatch:potgFinalKill" : qs[Math.min(ss.kills, qs.length - 1)]);
+      if (0 === ss.beds) return null !== ts && void 0 !== ts ? ts : "";
+      if (null === ts) return 1 === ss.beds ? Cs("postMatch:potgBedBreak") : Cs("postMatch:potgBedBreaks", {
         count: String(ss.beds)
       });
-      const Ps = 1 === ss.beds ? Ms("postMatch:potgBedBreakJoined") : Ms("postMatch:potgBedBreaks", {
+      const ks = 1 === ss.beds ? Cs("postMatch:potgBedBreakJoined") : Cs("postMatch:potgBedBreaks", {
         count: String(ss.beds)
       });
-      return Ms("postMatch:potgKillsAndBeds", {
-        kills: qs,
-        beds: Ps
+      return Cs("postMatch:potgKillsAndBeds", {
+        kills: ts,
+        beds: ks
       })
     }
-    var Os = qs(36599),
-      is = qs(1777),
-      Ds = qs(36604),
-      ts = qs(3933),
-      Gs = qs(5537),
-      Zs = qs(28);
-    const Us = "--below-hud",
-      Qs = `.InGameUi .${Ds.g}`,
-      Ws = [`${Qs} .UiRequests`, `${Qs} .${Gs.c}`, ".InGameUi .ChatInputWrapper"],
-      Es = [".InGameUi .Chat"],
-      cs = "data-hidden-under-hud";
+    var Hs = ts(36709),
+      Ts = ts(1762),
+      Ms = ts(36715),
+      ws = ts(3959),
+      Xs = ts(5611),
+      As = ts(14);
+    const Ss = "--below-hud",
+      us = `.InGameUi .${Ms.f}`,
+      ns = [`${us} .UiRequests`, `${us} .${Xs.c}`, ".InGameUi .ChatInputWrapper"],
+      vs = [".InGameUi .Chat"],
+      ls = "data-hidden-under-hud";
 
-    function Ss(ss, Ms) {
-      (0, Ps.useLayoutEffect)((() => {
-        const qs = ss.current;
-        if (!Ms || null === qs) return;
-        const Ps = new ResizeObserver((() => {
-          bs()
+    function Vs(ss, Cs) {
+      (0, ks.useLayoutEffect)((() => {
+        const ts = ss.current;
+        if (!Cs || null === ts) return;
+        const ks = new ResizeObserver((() => {
+          Ps()
         }));
-        let as = [];
+        let os = [];
 
-        function Ys(ss) {
+        function Es(ss) {
           return ss.map((ss => document.querySelector(ss))).filter((ss => null !== ss))
         }
 
-        function bs() {
+        function Ps() {
           var ss;
-          const Ms = function() {
-              const ss = Ys(Ws),
-                Ms = [...ss, ...Ys(Es)];
-              for (const qs of Ms) as.includes(qs) || Ps.observe(qs);
-              for (const qs of as) Ms.includes(qs) || Ps.unobserve(qs);
-              return as = Ms, ss
+          const Cs = function() {
+              const ss = Es(ns),
+                Cs = [...ss, ...Es(vs)];
+              for (const ts of Cs) os.includes(ts) || ks.observe(ts);
+              for (const ts of os) Cs.includes(ts) || ks.unobserve(ts);
+              return os = Cs, ss
             }(),
-            bs = qs.offsetParent;
-          if (qs.style.removeProperty(Us), qs.removeAttribute(cs), null === bs) return;
-          const gs = qs.getBoundingClientRect(),
-            vs = bs.getBoundingClientRect(),
-            Fs = function(ss, Ms, qs) {
-              const Ps = Ms.filter((Ms => Ms.height > 0 && Ms.left < ss.right && Ms.right > ss.left));
-              let as = ss.top,
-                Ys = !1;
-              for (let bs = 0; bs <= Ps.length; bs++) {
-                const Ms = as + ss.height,
-                  qs = Ps.filter((ss => ss.top < Ms && ss.bottom + Ds.c > as));
-                if (0 === qs.length) break;
-                as = Math.max(...qs.map((ss => ss.bottom + Ds.c))), Ys = !0
+            Ps = ts.offsetParent;
+          if (ts.style.removeProperty(Ss), ts.removeAttribute(ls), null === Ps) return;
+          const Os = ts.getBoundingClientRect(),
+            zs = Ps.getBoundingClientRect(),
+            hs = function(ss, Cs, ts) {
+              const ks = Cs.filter((Cs => Cs.height > 0 && Cs.left < ss.right && Cs.right > ss.left));
+              let os = ss.top,
+                Es = !1;
+              for (let Ps = 0; Ps <= ks.length; Ps++) {
+                const Cs = os + ss.height,
+                  ts = ks.filter((ss => ss.top < Cs && ss.bottom + Ms.d > os));
+                if (0 === ts.length) break;
+                os = Math.max(...ts.map((ss => ss.bottom + Ms.d))), Es = !0
               }
-              return Ys ? Math.ceil(as - qs.top) : null
-            }(gs, Ms.map((ss => ss.getBoundingClientRect())), vs);
-          if (null === Fs) return;
-          qs.style.setProperty(Us, `${Fs}px`);
-          const zs = null === (ss = document.querySelector(".InGameUi .JoystickBase")) || void 0 === ss ? void 0 : ss.getBoundingClientRect(),
-            Xs = vs.top + Fs;
-          (void 0 !== zs && zs.height > 0 && zs.left < gs.right && zs.right > gs.left && zs.top < Xs + gs.height && zs.bottom > Xs || Fs + gs.height > .5 * vs.height + Ds.c) && qs.setAttribute(cs, "")
+              return Es ? Math.ceil(os - ts.top) : null
+            }(Os, Cs.map((ss => ss.getBoundingClientRect())), zs);
+          if (null === hs) return;
+          ts.style.setProperty(Ss, `${hs}px`);
+          const ps = null === (ss = document.querySelector(".InGameUi .JoystickBase")) || void 0 === ss ? void 0 : ss.getBoundingClientRect(),
+            xs = zs.top + hs;
+          (void 0 !== ps && ps.height > 0 && ps.left < Os.right && ps.right > Os.left && ps.top < xs + Os.height && ps.bottom > xs || hs + Os.height > .5 * zs.height + Ms.d) && ts.setAttribute(ls, "")
         }
-        Ps.observe(qs);
-        const gs = document.querySelector(Qs);
-        null !== gs && Ps.observe(gs), bs();
-        const vs = setInterval(bs, 1e3);
-        window.addEventListener("resize", bs);
-        const Fs = (0, Zs.o)(ts.c, bs);
+        ks.observe(ts);
+        const Os = document.querySelector(us);
+        null !== Os && ks.observe(Os), Ps();
+        const zs = setInterval(Ps, 1e3);
+        window.addEventListener("resize", Ps);
+        const hs = (0, As.l)(ws.g, Ps);
         return () => {
-          Ps.disconnect(), clearInterval(vs), window.removeEventListener("resize", bs), Fs(), qs.style.removeProperty(Us), qs.removeAttribute(cs)
+          ks.disconnect(), clearInterval(zs), window.removeEventListener("resize", Ps), hs(), ts.style.removeProperty(Ss), ts.removeAttribute(ls)
         }
-      }), [ss, Ms])
+      }), [ss, Cs])
     }
-    qs(2345);
-    var ps = qs(1552);
-    let Hs = null;
-    const Ks = new Set;
+    ts(2303);
+    var Gs = ts(1516);
+    let as = null;
+    const Fs = new Set;
 
-    function ns(ss) {
-      Hs = ss;
-      for (const Ms of Ks) Ms()
+    function Bs(ss) {
+      as = ss;
+      for (const Cs of Fs) Cs()
     }
 
-    function Is() {
-      const ss = Ts(),
-        Ms = function() {
-          const [ss, Ms] = (0, Ps.useState)(Hs);
-          return (0, Ps.useEffect)((() => {
+    function bs() {
+      const ss = Ls(),
+        Cs = function() {
+          const [ss, Cs] = (0, ks.useState)(as);
+          return (0, ks.useEffect)((() => {
             const ss = () => {
-              Ms(Hs)
+              Cs(as)
             };
-            return Ks.add(ss), ss(), () => {
-              Ks.delete(ss)
+            return Fs.add(ss), ss(), () => {
+              Fs.delete(ss)
             }
           }), []), ss
         }(),
-        qs = (0, Os.g)(),
-        as = (0, zs.d)(),
+        ts = (0, Hs.k)(),
+        os = (0, ps.c)(),
         {
-          isUiHidden: Ys
-        } = (0, Fs.p)(["isUiHidden"]);
-      return null === ss || Ms === ss.key || qs || as || Ys ? null : ss
+          isUiHidden: Es
+        } = (0, hs.j)(["isUiHidden"]);
+      return null === ss || Cs === ss.key || ts || os || Es ? null : ss
     }
 
-    function ks() {
+    function cs() {
       const {
         isTouchScreen: ss,
-        openEverythingMenuName: Ms
-      } = (0, Fs.p)(["isTouchScreen", "openEverythingMenuName"]);
-      return !ss && null !== Ms && Ms !== as.q.SHOP
+        openEverythingMenuName: Cs
+      } = (0, hs.j)(["isTouchScreen", "openEverythingMenuName"]);
+      return !ss && null !== Cs && Cs !== os.l.SHOP
     }
-    const xs = (0, Ps.memo)((function() {
-      const ss = Is(),
-        Ms = ks(),
-        qs = null !== ss && !Ms,
-        as = (0, Ps.useRef)(null);
-      return Ss(as, qs), qs ? (0, ps.jsx)("div", {
-        ref: as,
+    const Ks = (0, ks.memo)((function() {
+      const ss = bs(),
+        Cs = cs(),
+        ts = null !== ss && !Cs,
+        os = (0, ks.useRef)(null);
+      return Vs(os, ts), ts ? (0, Gs.jsx)("div", {
+        ref: os,
         className: "MatchReplayCardStandalone",
-        children: (0, ps.jsx)(ls, {
+        children: (0, Gs.jsx)(gs, {
           offer: ss,
           escHint: !0,
           close: () => {
-            ns(ss.key)
+            Bs(ss.key)
           }
         })
       }) : null
     }));
 
-    function Ls() {
-      const ss = Is(),
-        Ms = ks(),
+    function Rs() {
+      const ss = bs(),
+        Cs = cs(),
         {
-          crosshairGameView: qs
-        } = (0, Fs.p)(["crosshairGameView"]);
-      return null === ss || !Ms || qs ? null : (0, ps.jsx)("div", {
+          crosshairGameView: ts
+        } = (0, hs.j)(["crosshairGameView"]);
+      return null === ss || !Cs || ts ? null : (0, Gs.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, ps.jsx)(ls, {
+        children: (0, Gs.jsx)(gs, {
           offer: ss,
           close: () => {
-            ns(ss.key)
+            Bs(ss.key)
           }
         })
       })
     }
 
-    function Ts() {
-      const ss = (0, Ys.i)("matchReplay");
-      return null !== ss && (0, Xs.e)(ss.key) ? null : ss
+    function Ls() {
+      const ss = (0, Es.i)("matchReplay");
+      return null !== ss && (0, xs.b)(ss.key) ? null : ss
     }
 
-    function ls(ss) {
+    function gs(ss) {
       let {
-        offer: Ms,
-        close: qs,
-        escHint: Ps = !1
+        offer: Cs,
+        close: ts,
+        escHint: ks = !1
       } = ss;
       const {
-        t: as
-      } = (0, vs.H)(), Ys = (0, is.i)("pointerLockUpdate", Boolean(document.pointerLockElement)), {
-        isTouchScreen: zs
-      } = (0, Fs.p)(["isTouchScreen"]);
-      return (0, ps.jsxs)("div", {
+        t: os
+      } = (0, zs.F)(), Es = (0, Ts.g)("pointerLockUpdate", Boolean(document.pointerLockElement)), {
+        isTouchScreen: ps
+      } = (0, hs.j)(["isTouchScreen"]);
+      return (0, Gs.jsxs)("div", {
         className: "MatchReplayCard",
-        children: [null !== Ms.play && (0, ps.jsxs)("div", {
+        children: [null !== Cs.play && (0, Gs.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, ps.jsx)("div", {
+          children: [(0, Gs.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: as("postMatch:playOfTheGame", {
-              name: Ms.play.name
+            children: os("postMatch:playOfTheGame", {
+              name: Cs.play.name
             })
-          }), (0, ps.jsx)("div", {
+          }), (0, Gs.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: Bs(Ms.play, as)
+            children: fs(Cs.play, os)
           })]
-        }), (0, ps.jsxs)(bs.d, {
+        }), (0, Gs.jsxs)(Ps.d, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            (0, Xs.g)(Ms.key).catch(ds.f)
+            (0, xs.h)(Cs.key).catch(Ds.e)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [Ps && Ys && !zs && (0, ps.jsx)("div", {
+          children: [ks && Es && !ps && (0, Gs.jsx)("div", {
             className: "KeyboardButtonRepresentation MatchReplayCardKey",
             children: "Esc"
-          }), (0, ps.jsx)(gs.c, {
+          }), (0, Gs.jsx)(Os.c, {
             name: "play"
-          }), " ", null !== Ms.play ? as("postMatch:watch") : as("postMatch:watchMatch")]
-        }), void 0 !== qs && (0, ps.jsx)(bs.f, {
+          }), " ", null !== Cs.play ? os("postMatch:watch") : os("postMatch:watchMatch")]
+        }), void 0 !== ts && (0, Gs.jsx)(Ps.e, {
           className: "MatchReplayCardClose",
-          onClick: qs,
+          onClick: ts,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  36599: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Bs,
-      f: () => Os,
-      g: () => vs,
+  36709: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => fs,
+      i: () => Hs,
       k: () => zs,
-      o: () => os
+      n: () => ps,
+      q: () => qs
     });
-    var Ps = qs(60),
-      as = qs(1572),
-      Ys = qs(25);
-    let bs = !1;
-    const gs = new as.c;
+    var ks = ts(49),
+      os = ts(1531),
+      Es = ts(12);
+    let Ps = !1;
+    const Os = new os.b;
 
-    function vs() {
-      const [ss, Ms] = (0, Ps.useState)(bs);
-      return (0, Ps.useEffect)((() => (Ms(bs), gs.add(Ms))), []), ss
+    function zs() {
+      const [ss, Cs] = (0, ks.useState)(Ps);
+      return (0, ks.useEffect)((() => (Cs(Ps), Os.add(Cs))), []), ss
     }
-    const Fs = 800;
+    const hs = 800;
 
-    function zs(ss) {
+    function ps(ss) {
       return function(ss) {
-        const [Ms, qs] = (0, Ps.useState)((() => performance.now() >= ss));
-        return (0, Ps.useEffect)((() => {
-          const Ms = ss - performance.now();
-          if (Ms <= 0) return void qs(!0);
-          const Ps = window.setTimeout((() => {
-            qs(!0)
-          }), Ms);
+        const [Cs, ts] = (0, ks.useState)((() => performance.now() >= ss));
+        return (0, ks.useEffect)((() => {
+          const Cs = ss - performance.now();
+          if (Cs <= 0) return void ts(!0);
+          const ks = window.setTimeout((() => {
+            ts(!0)
+          }), Cs);
           return () => {
-            window.clearTimeout(Ps)
+            window.clearTimeout(ks)
           }
-        }), [ss]), Ms
-      }(ss + Fs)
+        }), [ss]), Cs
+      }(ss + hs)
     }
-    let Xs = 0,
-      ds = 0;
+    let xs = 0,
+      Ds = 0;
 
-    function os(ss) {
-      (0, Ps.useEffect)((() => {
-        if (ss) return is(Xs + 1, ds), () => {
-          is(Xs - 1, ds)
+    function qs(ss) {
+      (0, ks.useEffect)((() => {
+        if (ss) return Ts(xs + 1, Ds), () => {
+          Ts(xs - 1, Ds)
         }
       }), [ss])
     }
 
-    function Bs(ss) {
-      (0, Ps.useEffect)((() => {
-        if (ss) return Ys.d.set({
+    function fs(ss) {
+      (0, ks.useEffect)((() => {
+        if (ss) return Es.c.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          Ys.d.set({
+          Es.c.set({
             isChatFoldedByPostMatch: !1
           })
         }
       }), [ss])
     }
 
-    function Os(ss) {
-      (0, Ps.useEffect)((() => {
-        if (ss) return is(Xs, ds + 1), () => {
-          is(Xs, ds - 1)
+    function Hs(ss) {
+      (0, ks.useEffect)((() => {
+        if (ss) return Ts(xs, Ds + 1), () => {
+          Ts(xs, Ds - 1)
         }
       }), [ss])
     }
 
-    function is(ss, Ms) {
-      Xs = ss, ds = Ms, Ys.d.set({
+    function Ts(ss, Cs) {
+      xs = ss, Ds = Cs, Es.c.set({
         isUiHiddenByPostMatch: ss > 0
       });
-      const qs = ss + Ms > 0;
-      qs !== bs && (bs = qs, gs.forEach((ss => {
-        ss(qs)
+      const ts = ss + Cs > 0;
+      ts !== Ps && (Ps = ts, Os.forEach((ss => {
+        ss(ts)
       })))
     }
   },
-  36584: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys
+  36697: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Es
     });
-    var Ps = qs(2375),
-      as = qs(1666);
-    async function Ys() {
-      if (null === Ps.gameBridge.latest("connectedGame").websocketUrl) return !0;
-      return !0 === await as.NotificationProvider.showPromptPopup({
+    var ks = ts(2347),
+      os = ts(1636);
+    async function Es() {
+      if (null === ks.gameBridge.latest("connectedGame").websocketUrl) return !0;
+      return !0 === await os.NotificationProvider.showPromptPopup({
         title: "Leave current game and play recording?",
         confirmText: "Yes",
         cancelText: "No"
       }).getResult()
     }
   },
-  36595: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys,
-      f: () => gs,
-      h: () => bs
+  36706: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es,
+      e: () => Os,
+      i: () => Ps
     });
-    var Ps = qs(1666),
-      as = qs(10933);
-    const Ys = "Failed to load recording";
+    var ks = ts(1636),
+      os = ts(11169);
+    const Es = "Failed to load recording";
 
-    function bs(ss, Ms, qs) {
-      var Ys;
-      console.error(Ms), Ps.NotificationProvider.showAlertPopup({
+    function Ps(ss, Cs, ts) {
+      var Es;
+      console.error(Cs), ks.NotificationProvider.showAlertPopup({
         title: ss,
-        subtitle: null !== (Ys = (0, as.j)(Ms)) && void 0 !== Ys ? Ys : qs,
+        subtitle: null !== (Es = (0, os.h)(Cs)) && void 0 !== Es ? Es : ts,
         confirmText: "OK"
       })
     }
 
-    function gs(ss) {
-      bs(Ys, ss, as.b.cantOpen.text)
+    function Os(ss) {
+      Ps(Es, ss, os.b.cantOpen.text)
     }
   },
-  36576: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => ds,
-      e: () => Xs,
-      g: () => os
+  36684: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ds,
+      e: () => xs,
+      i: () => qs
     });
-    var Ps = qs(60),
-      as = qs(2375),
-      Ys = qs(36582),
-      bs = qs(450);
-    const gs = "Someone";
-    class vs {
-      constructor(ss, Ms) {
-        this.found = ss, this.scope = Ms, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = ss.me, this.myTeam = null === ss.me ? void 0 : ss.teams.get(ss.me), this.subject = ss.ownRecording || "me" === Ms ? ss.me : null
+    var ks = ts(49),
+      os = ts(2347),
+      Es = ts(36691),
+      Ps = ts(404);
+    const Os = "Someone";
+    class zs {
+      constructor(ss, Cs) {
+        this.found = ss, this.scope = Cs, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = ss.me, this.myTeam = null === ss.me ? void 0 : ss.teams.get(ss.me), this.subject = ss.ownRecording || "me" === Cs ? ss.me : null
       }
       shows(ss) {
         const {
-          me: Ms,
-          myTeam: qs
-        } = this, Ps = "me" === this.scope;
+          me: Cs,
+          myTeam: ts
+        } = this, ks = "me" === this.scope;
         switch (ss.kind) {
           case "kill":
-            return !Ps || ss.killer === Ms || ss.victim === Ms;
+            return !ks || ss.killer === Cs || ss.victim === Cs;
           case "death":
-            return !Ps || ss.victim === Ms;
+            return !ks || ss.victim === Cs;
           case "bed":
-            return !Ps || ss.breaker === Ms || ss.team === qs;
+            return !ks || ss.breaker === Cs || ss.team === ts;
           case "feed":
-            return !Ps || ss.actor === Ms || ss.targetId === Ms;
+            return !ks || ss.actor === Cs || ss.targetId === Cs;
           case "armour":
-            return !Ps && !this.found.ownRecording || ss.player === Ms;
+            return !ks && !this.found.ownRecording || ss.player === Cs;
           case "upgrade":
-            return !Ps && !this.found.ownRecording || ss.team === qs
+            return !ks && !this.found.ownRecording || ss.team === ts
         }
       }
       marker(ss) {
         const {
-          subject: Ms
-        } = this, qs = null === Ms ? void 0 : this.myTeam;
+          subject: Cs
+        } = this, ts = null === Cs ? void 0 : this.myTeam;
         switch (ss.kind) {
           case "kill": {
-            const qs = ss.streak > 0 ? ` \xb7 ${ss.streak} kill streak` : "",
-              Ps = `${ss.finalKill?"Final kill: ":""}${this.name(ss.killer)} eliminated ${this.name(ss.victim,"you")}${qs}`;
-            if (ss.victim === Ms) return {
-              iX: ss.iX,
+            const ts = ss.streak > 0 ? ` \xb7 ${ss.streak} kill streak` : "",
+              ks = `${ss.finalKill?"Final kill: ":""}${this.name(ss.killer)} eliminated ${this.name(ss.victim,"you")}${ts}`;
+            if (ss.victim === Cs) return {
+              kD: ss.kD,
               icon: "skull",
               tone: "bad",
-              label: Ps
+              label: ks
             };
-            const as = ss.finalKill ? "star" : ss.streak > 0 ? "fire" : "swords";
+            const os = ss.finalKill ? "star" : ss.streak > 0 ? "fire" : "swords";
             return {
-              iX: ss.iX,
-              icon: as,
-              tone: ss.killer === Ms ? "good" : "neutral",
-              label: Ps
+              kD: ss.kD,
+              icon: os,
+              tone: ss.killer === Cs ? "good" : "neutral",
+              label: ks
             }
           }
           case "death":
             return {
-              iX: ss.iX, icon: "skull", tone: ss.victim === Ms ? "bad" : "neutral", label: `${this.name(ss.victim)} died`
+              kD: ss.kD, icon: "skull", tone: ss.victim === Cs ? "bad" : "neutral", label: `${this.name(ss.victim)} died`
             };
           case "bed": {
-            var Ps;
-            const as = null === ss.breaker ? null !== (Ps = ss.breakerName) && void 0 !== Ps ? Ps : "Something" : this.name(ss.breaker),
-              Ys = ss.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,bs.O)(ss.team)} bed`,
-              gs = ss.team === qs ? "bad" : ss.breaker === Ms && null !== Ms ? "good" : "neutral";
+            var ks;
+            const os = null === ss.breaker ? null !== (ks = ss.breakerName) && void 0 !== ks ? ks : "Something" : this.name(ss.breaker),
+              Es = ss.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,Ps.P)(ss.team)} bed`,
+              Os = ss.team === ts ? "bad" : ss.breaker === Cs && null !== Cs ? "good" : "neutral";
             return {
-              iX: ss.iX,
+              kD: ss.kD,
               icon: "hammer",
-              tone: gs,
-              label: `${as} broke ${Ys}`
+              tone: Os,
+              label: `${os} broke ${Es}`
             }
           }
           case "feed": {
-            const Ms = null === ss.targetId ? ss.targetName : this.name(ss.targetId, "you"),
-              qs = null === Ms ? "" : ` \u2192 ${Ms}`,
-              Ps = "" === ss.withItem ? "" : ` (${ss.withItem})`;
+            const Cs = null === ss.targetId ? ss.targetName : this.name(ss.targetId, "you"),
+              ts = null === Cs ? "" : ` \u2192 ${Cs}`,
+              ks = "" === ss.withItem ? "" : ` (${ss.withItem})`;
             return {
-              iX: ss.iX,
+              kD: ss.kD,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(ss.actor)}${qs}${Ps}`
+              label: `${this.name(ss.actor)}${ts}${ks}`
             }
           }
           case "armour":
             return {
-              iX: ss.iX, icon: "shield", tone: ss.player === Ms ? "good" : "neutral", label: `${this.name(ss.player)} got ${ss.material} armour`
+              kD: ss.kD, icon: "shield", tone: ss.player === Cs ? "good" : "neutral", label: `${this.name(ss.player)} got ${ss.material} armour`
             };
           case "upgrade": {
-            const Ms = ss.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,bs.O)(ss.team)} team`;
+            const Cs = ss.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,Ps.P)(ss.team)} team`;
             return {
-              iX: ss.iX,
+              kD: ss.kD,
               icon: "angles-up",
-              tone: ss.team === qs ? "good" : "neutral",
-              label: `${Ms} upgraded armour to ${ss.tier}`
+              tone: ss.team === ts ? "good" : "neutral",
+              label: `${Cs} upgraded armour to ${ss.tier}`
             }
           }
         }
       }
       name(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return ss === this.me && this.found.ownRecording ? Ms : this.found.names.get(ss) || gs
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return ss === this.me && this.found.ownRecording ? Cs : this.found.names.get(ss) || Os
       }
     }
-    var Fs = qs(1572);
-    const zs = new class {
-      constructor(ss, Ms, qs) {
-        this.scan = ss, this.replayId = Ms, this.playbackMark = qs, this.listeners = new Fs.c, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var hs = ts(1531);
+    const ps = new class {
+      constructor(ss, Cs, ts) {
+        this.scan = ss, this.replayId = Cs, this.playbackMark = ts, this.listeners = new hs.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(ss, Ms) {
-        var qs, Ps;
-        const as = ++this.opens;
-        this.opening.add(as), this.crop = null;
-        const Ys = this.startScan(ss, as);
+      async open(ss, Cs) {
+        var ts, ks;
+        const os = ++this.opens;
+        this.opening.add(os), this.crop = null;
+        const Es = this.startScan(ss, os);
         try {
-          await Ms()
-        } catch (Fs) {
-          var bs;
-          throw this.opening.delete(as), null === (bs = this.scanning.get(as)) || void 0 === bs || bs.abort(), this.showSettled(), Fs
+          await Cs()
+        } catch (hs) {
+          var Ps;
+          throw this.opening.delete(os), null === (Ps = this.scanning.get(os)) || void 0 === Ps || Ps.abort(), this.showSettled(), hs
         }
-        this.opening.delete(as);
-        const gs = this.replayId(),
-          vs = this.playbackMark();
-        null !== gs && as > (null !== (qs = null === (Ps = this.settled) || void 0 === Ps ? void 0 : Ps.open) && void 0 !== qs ? qs : this.shownOpen) && (this.settled = {
-          open: as,
-          replayId: gs,
-          scan: Ys,
-          openedMark: vs
+        this.opening.delete(os);
+        const Os = this.replayId(),
+          zs = this.playbackMark();
+        null !== Os && os > (null !== (ts = null === (ks = this.settled) || void 0 === ks ? void 0 : ks.open) && void 0 !== ts ? ts : this.shownOpen) && (this.settled = {
+          open: os,
+          replayId: Os,
+          scan: Es,
+          openedMark: zs
         }), this.showSettled()
       }
-      noteCrop(ss, Ms, qs) {
-        var Ps;
-        const as = (null === (Ps = this.shown) || void 0 === Ps ? void 0 : Ps.replayId) === ss ? this.shown : null;
-        this.crop = as && {
+      noteCrop(ss, Cs, ts) {
+        var ks;
+        const os = (null === (ks = this.shown) || void 0 === ks ? void 0 : ks.replayId) === ss ? this.shown : null;
+        this.crop = os && {
           fromId: ss,
-          scan: as.scan,
-          crops: [...as.crops, {
-            start: Ms,
-            end: qs
+          scan: os.scan,
+          crops: [...os.crops, {
+            start: Cs,
+            end: ts
           }]
         }, this.noteReplayId(this.replayId())
       }
       noteReplayId(ss) {
         const {
-          crop: Ms
+          crop: Cs
         } = this;
-        null !== Ms && null !== ss && ss !== Ms.fromId && (this.crop = null, this.show(ss, Ms.scan, Ms.crops, null))
+        null !== Cs && null !== ss && ss !== Cs.fromId && (this.crop = null, this.show(ss, Cs.scan, Cs.crops, null))
       }
       momentsFor(ss) {
         return null !== this.shown && this.shown.replayId === ss ? this.shown.moments : null
@@ -497,54 +497,54 @@ export const modules = {
       openedMarkFor(ss) {
         return null !== this.shown && this.shown.replayId === ss ? this.shown.openedMark : null
       }
-      chooseScope(ss, Ms) {
-        var qs;
-        (null === (qs = this.shown) || void 0 === qs ? void 0 : qs.replayId) === ss && (this.shown.scan.scope = Ms, this.changed())
+      chooseScope(ss, Cs) {
+        var ts;
+        (null === (ts = this.shown) || void 0 === ts ? void 0 : ts.replayId) === ss && (this.shown.scan.scope = Cs, this.changed())
       }
       subscribe(ss) {
         return this.listeners.add(ss)
       }
-      startScan(ss, Ms) {
-        const qs = {
+      startScan(ss, Cs) {
+        const ts = {
             found: null,
             scope: null
           },
-          Ps = new AbortController;
-        return this.scanning.set(Ms, Ps), this.scan(ss, Ps.signal).then((ss => {
-          var Ms;
-          qs.found = ss, (null === (Ms = this.shown) || void 0 === Ms ? void 0 : Ms.scan) === qs && this.show(this.shown.replayId, qs, this.shown.crops, this.shown.openedMark)
+          ks = new AbortController;
+        return this.scanning.set(Cs, ks), this.scan(ss, ks.signal).then((ss => {
+          var Cs;
+          ts.found = ss, (null === (Cs = this.shown) || void 0 === Cs ? void 0 : Cs.scan) === ts && this.show(this.shown.replayId, ts, this.shown.crops, this.shown.openedMark)
         }), (ss => {
           console.error(ss)
         })).finally((() => {
-          this.scanning.delete(Ms)
-        })), qs
+          this.scanning.delete(Cs)
+        })), ts
       }
       showSettled() {
         const {
           settled: ss
         } = this;
-        if (null !== ss && ![...this.opening].some((Ms => Ms > ss.open)) && (this.settled = null, this.replayId() === ss.replayId)) {
-          for (const [Ms, qs] of this.scanning) Ms < ss.open && qs.abort();
+        if (null !== ss && ![...this.opening].some((Cs => Cs > ss.open)) && (this.settled = null, this.replayId() === ss.replayId)) {
+          for (const [Cs, ts] of this.scanning) Cs < ss.open && ts.abort();
           this.shownOpen = ss.open, this.show(ss.replayId, ss.scan, [], ss.openedMark)
         }
       }
-      show(ss, Ms, qs, Ps) {
-        const as = Ms.found && qs.reduce(((ss, Ms) => function(ss, Ms, qs) {
-          const Ps = ss.moments.filter((ss => ss.iX >= Ms && ss.iX <= qs)).map((ss => ({
+      show(ss, Cs, ts, ks) {
+        const os = Cs.found && ts.reduce(((ss, Cs) => function(ss, Cs, ts) {
+          const ks = ss.moments.filter((ss => ss.kD >= Cs && ss.kD <= ts)).map((ss => ({
             ...ss,
-            iX: ss.iX - Ms
+            kD: ss.kD - Cs
           })));
           return {
             ...ss,
-            moments: Ps
+            moments: ks
           }
-        }(ss, Ms.start, Ms.end)), Ms.found);
+        }(ss, Cs.start, Cs.end)), Cs.found);
         this.shown = {
           replayId: ss,
-          scan: Ms,
-          crops: qs,
-          moments: as,
-          openedMark: Ps
+          scan: Cs,
+          crops: ts,
+          moments: os,
+          openedMark: ks
         }, this.changed()
       }
       changed() {
@@ -552,360 +552,360 @@ export const modules = {
           ss()
         }))
       }
-    }((async function(ss, Ms) {
-      var Ps;
-      if (ss.byteLength > (null !== (Ps = (0, Ys.c)().maxBytes) && void 0 !== Ps ? Ps : 1 / 0)) return null;
-      const as = ss.slice(),
-        bs = await qs.e(262).then((() => qs(44667)));
-      if (Ms.aborted) return null;
-      const gs = new bs.default;
-      return new Promise(((ss, qs) => {
-        Ms.addEventListener("abort", (() => {
-          gs.terminate(), ss(null)
-        })), gs.onmessage = Ms => {
-          gs.terminate(), ss(Ms.data)
-        }, gs.onerror = ss => {
-          gs.terminate(), qs(new Error(`Reading the replay's moments failed: ${ss.message}`))
-        }, gs.postMessage(as, [as.buffer])
+    }((async function(ss, Cs) {
+      var ks;
+      if (ss.byteLength > (null !== (ks = (0, Es.e)().maxBytes) && void 0 !== ks ? ks : 1 / 0)) return null;
+      const os = ss.slice(),
+        Ps = await ts.e(262).then((() => ts(44725)));
+      if (Cs.aborted) return null;
+      const Os = new Ps.default;
+      return new Promise(((ss, ts) => {
+        Cs.addEventListener("abort", (() => {
+          Os.terminate(), ss(null)
+        })), Os.onmessage = Cs => {
+          Os.terminate(), ss(Cs.data)
+        }, Os.onerror = ss => {
+          Os.terminate(), ts(new Error(`Reading the replay's moments failed: ${ss.message}`))
+        }, Os.postMessage(os, [os.buffer])
       }))
     }), (() => {
-      var ss, Ms;
-      return null !== (ss = null === (Ms = as.gameBridge.latest("replay")) || void 0 === Ms ? void 0 : Ms.id) && void 0 !== ss ? ss : null
+      var ss, Cs;
+      return null !== (ss = null === (Cs = os.gameBridge.latest("replay")) || void 0 === Cs ? void 0 : Cs.id) && void 0 !== ss ? ss : null
     }), (() => {
-      var ss, Ms;
-      return null !== (ss = null === (Ms = as.gameBridge.latest("replayEdits")) || void 0 === Ms ? void 0 : Ms.playbackMark) && void 0 !== ss ? ss : null
+      var ss, Cs;
+      return null !== (ss = null === (Cs = os.gameBridge.latest("replayEdits")) || void 0 === Cs ? void 0 : Cs.playbackMark) && void 0 !== ss ? ss : null
     }));
 
-    function Xs(ss, Ms) {
-      return zs.open(ss, (() => (0, Ys.c)().open(ss, Ms)))
+    function xs(ss, Cs) {
+      return ps.open(ss, (() => (0, Es.e)().open(ss, Cs)))
     }
 
-    function ds(ss, Ms, qs) {
-      zs.noteCrop(ss, Ms, qs)
+    function Ds(ss, Cs, ts) {
+      ps.noteCrop(ss, Cs, ts)
     }
 
-    function os(ss) {
-      const [, Ms] = (0, Ps.useReducer)((ss => ss + 1), 0);
-      (0, Ps.useEffect)((() => (Ms(), zs.subscribe(Ms))), []), (0, Ps.useEffect)((() => {
-        zs.noteReplayId(ss)
+    function qs(ss) {
+      const [, Cs] = (0, ks.useReducer)((ss => ss + 1), 0);
+      (0, ks.useEffect)((() => (Cs(), ps.subscribe(Cs))), []), (0, ks.useEffect)((() => {
+        ps.noteReplayId(ss)
       }), [ss]);
-      const qs = zs.momentsFor(ss),
-        as = zs.openedMarkFor(ss),
-        Ys = zs.scopeFor(ss),
-        bs = null === qs || null === qs.me ? "all" : null !== Ys && void 0 !== Ys ? Ys : qs.ownRecording ? "me" : "all",
-        Fs = (0, Ps.useMemo)((() => null === qs ? [] : function(ss, Ms) {
-          const qs = new vs(ss, null === ss.me ? "all" : Ms);
-          return ss.moments.filter((ss => qs.shows(ss))).map((ss => qs.marker(ss)))
-        }(qs, bs)), [qs, bs]),
-        Xs = (0, Ps.useCallback)((Ms => {
-          null !== ss && zs.chooseScope(ss, Ms)
+      const ts = ps.momentsFor(ss),
+        os = ps.openedMarkFor(ss),
+        Es = ps.scopeFor(ss),
+        Ps = null === ts || null === ts.me ? "all" : null !== Es && void 0 !== Es ? Es : ts.ownRecording ? "me" : "all",
+        hs = (0, ks.useMemo)((() => null === ts ? [] : function(ss, Cs) {
+          const ts = new zs(ss, null === ss.me ? "all" : Cs);
+          return ss.moments.filter((ss => ts.shows(ss))).map((ss => ts.marker(ss)))
+        }(ts, Ps)), [ts, Ps]),
+        xs = (0, ks.useCallback)((Cs => {
+          null !== ss && ps.chooseScope(ss, Cs)
         }), [ss]);
-      return (0, Ps.useMemo)((() => {
-        if (null === qs || 0 === qs.moments.length) return null;
-        const ss = null === qs.me ? null : qs.ownRecording ? "Me" : qs.names.get(qs.me) || gs,
-          Ms = qs.ownRecording ? null : as;
+      return (0, ks.useMemo)((() => {
+        if (null === ts || 0 === ts.moments.length) return null;
+        const ss = null === ts.me ? null : ts.ownRecording ? "Me" : ts.names.get(ts.me) || Os,
+          Cs = ts.ownRecording ? null : os;
         return {
-          markers: Fs,
+          markers: hs,
           followed: ss,
-          scope: bs,
-          onScopeChange: Xs,
-          gameMark: Ms
+          scope: Ps,
+          onScopeChange: xs,
+          gameMark: Cs
         }
-      }), [qs, Fs, Xs, as, bs])
+      }), [ts, hs, xs, os, Ps])
     }
   },
-  36568: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ys
+  36670: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es
     });
-    var Ps = qs(2431),
-      as = qs(5506);
+    var ks = ts(2418),
+      os = ts(5568);
 
-    function Ys() {
-      const ss = (0, as.m)(),
-        Ms = (0, Ps.f)("replay", (ss => null !== ss));
-      return ss || Ms
+    function Es() {
+      const ss = (0, os.m)(),
+        Cs = (0, ks.d)("replay", (ss => null !== ss));
+      return ss || Cs
     }
   },
-  36571: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Bs,
-      f: () => Os,
-      g: () => is
+  36679: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => fs,
+      d: () => Hs,
+      h: () => Ts
     });
-    var Ps = qs(2375),
-      as = qs(2402),
-      Ys = qs(10926),
-      bs = qs(10933),
-      gs = qs(5506),
-      vs = qs(36576),
-      Fs = qs(36584),
-      zs = qs(36589),
-      Xs = qs(1985);
-    let ds = !1;
-    const os = new Set;
+    var ks = ts(2347),
+      os = ts(2380),
+      Es = ts(11166),
+      Ps = ts(11169),
+      Os = ts(5568),
+      zs = ts(36684),
+      hs = ts(36697),
+      ps = ts(36704),
+      xs = ts(1974);
+    let Ds = !1;
+    const qs = new Set;
 
-    function Bs(ss) {
-      return os.has(ss)
+    function fs(ss) {
+      return qs.has(ss)
     }
-    async function Os(ss) {
-      await Gs(await (0, Ys.d)(ss))
+    async function Hs(ss) {
+      await Xs(await (0, Es.b)(ss))
     }
-    async function is(ss) {
-      if (!ds && Ds(ss)) {
-        ds = !0;
+    async function Ts(ss) {
+      if (!Ds && Ms(ss)) {
+        Ds = !0;
         try {
-          if (!await (0, Fs.b)() || !Ds(ss)) return;
-          const qs = await (0, Ys.d)(ss).catch((Ms => {
-            var qs;
-            Ms instanceof Error && Ms.message === bs.b.matchNotKept.text && (os.add(ss), (null === (qs = as.d.values.matchReplay) || void 0 === qs ? void 0 : qs.key) === ss && as.d.apply({
+          if (!await (0, hs.e)() || !Ms(ss)) return;
+          const ts = await (0, Es.b)(ss).catch((Cs => {
+            var ts;
+            Cs instanceof Error && Cs.message === Ps.b.matchNotKept.text && (qs.add(ss), (null === (ts = os.e.values.matchReplay) || void 0 === ts ? void 0 : ts.key) === ss && os.e.apply({
               matchReplay: null
             }));
-            throw Ms
+            throw Cs
           }));
-          if (!Ds(ss)) return;
-          (0, Xs.f)();
+          if (!Ms(ss)) return;
+          (0, xs.e)();
           const {
-            pathname: Ps,
-            search: gs
+            pathname: ks,
+            search: Os
           } = window.location;
-          Ps.startsWith("/play/") && (0, zs.m)(Ps + gs);
+          ks.startsWith("/play/") && (0, ps.e)(ks + Os);
           try {
-            await Gs(qs)
-          } catch (Ms) {
-            throw ts() && (0, zs.m)("/"), Ms
+            await Xs(ts)
+          } catch (Cs) {
+            throw ws() && (0, ps.e)("/"), Cs
           }
         } finally {
-          ds = !1
+          Ds = !1
         }
       }
     }
 
-    function Ds(ss) {
-      var Ms;
-      return (null === (Ms = as.d.values.matchReplay) || void 0 === Ms ? void 0 : Ms.key) === ss && ts() && !(0, gs.e)()
+    function Ms(ss) {
+      var Cs;
+      return (null === (Cs = os.e.values.matchReplay) || void 0 === Cs ? void 0 : Cs.key) === ss && ws() && !(0, Os.g)()
     }
 
-    function ts() {
+    function ws() {
       const {
         websocketUrl: ss,
-        replay: Ms
-      } = Ps.gameBridge.latest("connectedGame");
-      return null !== ss && !Ms
+        replay: Cs
+      } = ks.gameBridge.latest("connectedGame");
+      return null !== ss && !Cs
     }
-    async function Gs(ss) {
-      (0, gs.i)(!0), await (0, vs.e)(ss.bytes, ss.source), Ps.gameBridge.send("setReplayPlaying", !0)
+    async function Xs(ss) {
+      (0, Os.j)(!0), await (0, zs.e)(ss.bytes, ss.source), ks.gameBridge.send("setReplayPlaying", !0)
     }
   },
-  36418: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys
+  36505: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Es
     });
-    var Ps = qs(5879),
-      as = qs(5881);
+    var ks = ts(5974),
+      os = ts(5982);
 
-    function Ys(ss) {
+    function Es(ss) {
       let {
-        children: Ms,
-        showing: qs,
-        globallyUniqueKey: Ys,
-        alwaysMountChildren: bs = !1,
-        doGameplayStartStopOnShow: gs = !0,
-        keepsMovement: vs = !1
+        children: Cs,
+        showing: ts,
+        globallyUniqueKey: Es,
+        alwaysMountChildren: Ps = !1,
+        doGameplayStartStopOnShow: Os = !0,
+        keepsMovement: zs = !1
       } = ss;
-      return (0, as.c)(!0, qs, Ys, vs), (0, Ps.d)(gs, qs), qs || bs ? Ms : null
+      return (0, os.e)(!0, ts, Es, zs), (0, ks.b)(Os, ts), ts || Ps ? Cs : null
     }
   },
-  36604: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => gs,
-      e: () => vs,
-      g: () => Fs,
-      k: () => zs,
-      o: () => Os
+  36715: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os,
+      e: () => zs,
+      f: () => hs,
+      j: () => ps,
+      l: () => Hs
     });
-    var Ps = qs(60),
-      as = qs(4921),
-      Ys = qs(3933),
-      bs = qs(28);
-    const gs = 8,
-      vs = "InGameHeaderContainer",
-      Fs = "TopRightElements";
+    var ks = ts(49),
+      os = ts(5037),
+      Es = ts(3959),
+      Ps = ts(14);
+    const Os = 8,
+      zs = "InGameHeaderContainer",
+      hs = "TopRightElements";
 
-    function zs(ss) {
-      const [Ms] = (0, as.d)(), [qs, Ys] = (0, Ps.useState)(!1);
-      return (0, Ps.useLayoutEffect)((() => {
+    function ps(ss) {
+      const [Cs] = (0, os.b)(), [ts, Es] = (0, ks.useState)(!1);
+      return (0, ks.useLayoutEffect)((() => {
         if (!ss) return;
-        const Ms = document.querySelector(`.${vs}`),
-          qs = document.querySelector(`.${Fs}`),
-          Ps = () => {
-            const Ps = ss.getBoundingClientRect(),
-              as = Ms ? Ms.getBoundingClientRect().right : 0,
-              bs = qs ? qs.getBoundingClientRect().left : window.innerWidth,
-              vs = Ps.left < as + gs,
-              Fs = Ps.right > bs - gs;
-            Ys(vs || Fs)
+        const Cs = document.querySelector(`.${zs}`),
+          ts = document.querySelector(`.${hs}`),
+          ks = () => {
+            const ks = ss.getBoundingClientRect(),
+              os = Cs ? Cs.getBoundingClientRect().right : 0,
+              Ps = ts ? ts.getBoundingClientRect().left : window.innerWidth,
+              zs = ks.left < os + Os,
+              hs = ks.right > Ps - Os;
+            Es(zs || hs)
           };
-        Ps();
-        const as = new ResizeObserver(Ps);
-        return as.observe(ss), Ms && as.observe(Ms), qs && as.observe(qs), () => {
-          as.disconnect()
+        ks();
+        const os = new ResizeObserver(ks);
+        return os.observe(ss), Cs && os.observe(Cs), ts && os.observe(ts), () => {
+          os.disconnect()
         }
-      }), [ss, Ms]), qs
+      }), [ss, Cs]), ts
     }
-    const Xs = `.InGameUi .${vs}`,
-      ds = [Xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      os = 1e3,
-      Bs = {
+    const xs = `.InGameUi .${zs}`,
+      Ds = [xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      qs = 1e3,
+      fs = {
         top: null,
         bottom: null
       };
 
-    function Os(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
-        qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [as, vs] = (0, Ps.useState)(Bs), Fs = (0, Ps.useRef)(null);
-      return (0, Ps.useLayoutEffect)((() => {
+    function Hs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
+        ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [os, zs] = (0, ks.useState)(fs), hs = (0, ks.useRef)(null);
+      return (0, ks.useLayoutEffect)((() => {
         if (!ss) return;
-        const Ps = new ResizeObserver((() => {
-          Bs()
+        const ks = new ResizeObserver((() => {
+          fs()
         }));
-        Ps.observe(ss), Ms && Ms !== ss && Ps.observe(Ms);
-        let as = [];
+        ks.observe(ss), Cs && Cs !== ss && ks.observe(Cs);
+        let os = [];
 
-        function zs(ss, Ms) {
-          vs((qs => qs.top === ss && qs.bottom === Ms ? qs : {
+        function ps(ss, Cs) {
+          zs((ts => ts.top === ss && ts.bottom === Cs ? ts : {
             top: ss,
-            bottom: Ms
+            bottom: Cs
           }))
         }
 
-        function Bs() {
-          var Ys, bs, vs;
-          const Fs = ss.getBoundingClientRect(),
-            os = Math.ceil(Fs.bottom),
-            Bs = function() {
-              const ss = ds.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
-              for (const Ms of ss) as.includes(Ms) || Ps.observe(Ms);
-              for (const Ms of as) ss.includes(Ms) || Ps.unobserve(Ms);
-              return as = ss, ss
+        function fs() {
+          var Es, Ps, zs;
+          const hs = ss.getBoundingClientRect(),
+            qs = Math.ceil(hs.bottom),
+            fs = function() {
+              const ss = Ds.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
+              for (const Cs of ss) os.includes(Cs) || ks.observe(Cs);
+              for (const Cs of os) ss.includes(Cs) || ks.unobserve(Cs);
+              return os = ss, ss
             }(),
-            Os = Bs.filter((ss => {
-              const Ms = ss.getBoundingClientRect();
-              return Ms.width > 0 && Ms.height > 0 && Fs.left < Ms.right + gs && Fs.right > Ms.left - gs
+            Hs = fs.filter((ss => {
+              const Cs = ss.getBoundingClientRect();
+              return Cs.width > 0 && Cs.height > 0 && hs.left < Cs.right + Os && hs.right > Cs.left - Os
             }));
-          if (0 === Os.length && !qs) return void zs(null, os);
-          const is = Bs.find((ss => ss.matches(Xs))),
-            Ds = Math.max(null !== (Ys = null === is || void 0 === is ? void 0 : is.getBoundingClientRect().bottom) && void 0 !== Ys ? Ys : 0, ...Os.map((ss => ss.getBoundingClientRect().bottom))),
-            ts = null !== (bs = null === Ms || void 0 === Ms || null === (vs = Ms.offsetParent) || void 0 === vs ? void 0 : vs.getBoundingClientRect().top) && void 0 !== bs ? bs : 0;
-          zs(Math.ceil(Ds + gs / 2) - Math.round(ts), os)
+          if (0 === Hs.length && !ts) return void ps(null, qs);
+          const Ts = fs.find((ss => ss.matches(xs))),
+            Ms = Math.max(null !== (Es = null === Ts || void 0 === Ts ? void 0 : Ts.getBoundingClientRect().bottom) && void 0 !== Es ? Es : 0, ...Hs.map((ss => ss.getBoundingClientRect().bottom))),
+            ws = null !== (Ps = null === Cs || void 0 === Cs || null === (zs = Cs.offsetParent) || void 0 === zs ? void 0 : zs.getBoundingClientRect().top) && void 0 !== Ps ? Ps : 0;
+          ps(Math.ceil(Ms + Os / 2) - Math.round(ws), qs)
         }
-        Fs.current = Bs;
-        const Os = setInterval(Bs, os);
-        Bs(), window.addEventListener("resize", Bs);
-        const is = (0, bs.o)(Ys.c, Bs);
+        hs.current = fs;
+        const Hs = setInterval(fs, qs);
+        fs(), window.addEventListener("resize", fs);
+        const Ts = (0, Ps.l)(Es.g, fs);
         return () => {
-          Fs.current = null, Ps.disconnect(), clearInterval(Os), window.removeEventListener("resize", Bs), is()
+          hs.current = null, ks.disconnect(), clearInterval(Hs), window.removeEventListener("resize", fs), Ts()
         }
-      }), [ss, Ms, qs]), (0, Ps.useLayoutEffect)((() => {
+      }), [ss, Cs, ts]), (0, ks.useLayoutEffect)((() => {
         var ss;
-        null === (ss = Fs.current) || void 0 === ss || ss.call(Fs)
-      }), [as.top]), as
+        null === (ss = hs.current) || void 0 === ss || ss.call(hs)
+      }), [os.top]), os
     }
   },
-  10926: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Os,
-      h: () => Bs,
-      j: () => os,
-      l: () => ds
+  11166: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Hs,
+      d: () => fs,
+      h: () => qs,
+      k: () => Ds
     });
-    const Ps = {
+    const ks = {
       reason: "matchNotKept"
     };
-    const as = "replays/m/",
-      Ys = "A-Za-z0-9_",
-      bs = new RegExp(`^${as.replace(/\//g,"\\/")}\\d{8}\\/[${Ys}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var gs = qs(753),
-      vs = qs(1831),
-      Fs = qs(103),
-      zs = qs(1377),
-      Xs = qs(10933);
+    const os = "replays/m/",
+      Es = "A-Za-z0-9_",
+      Ps = new RegExp(`^${os.replace(/\//g,"\\/")}\\d{8}\\/[${Es}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var Os = ts(692),
+      zs = ts(1824),
+      hs = ts(100),
+      ps = ts(1350),
+      xs = ts(11169);
 
-    function ds() {
-      const ss = Fs.currentUrl.getSearchParam(Fs.MATCH_REPLAY_PARAM);
-      return null === ss ? null : (Fs.currentUrl.removeSearchParam(Fs.MATCH_REPLAY_PARAM), function(ss) {
-        return "string" === typeof ss && bs.test(ss)
+    function Ds() {
+      const ss = hs.currentUrl.getSearchParam(hs.MATCH_REPLAY_PARAM);
+      return null === ss ? null : (hs.currentUrl.removeSearchParam(hs.MATCH_REPLAY_PARAM), function(ss) {
+        return "string" === typeof ss && Ps.test(ss)
       }(ss) ? ss : null)
     }
 
-    function os() {
-      return Fs.currentUrl.getSearchParam(Fs.MATCH_REPLAY_PARAM)
+    function qs() {
+      return hs.currentUrl.getSearchParam(hs.MATCH_REPLAY_PARAM)
     }
 
-    function Bs(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : os();
-      if (null === Ms) return ss;
-      const qs = new URL(ss, window.location.origin);
-      return qs.searchParams.set(Fs.MATCH_REPLAY_PARAM, Ms), qs.pathname + qs.search + qs.hash
+    function fs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qs();
+      if (null === Cs) return ss;
+      const ts = new URL(ss, window.location.origin);
+      return ts.searchParams.set(hs.MATCH_REPLAY_PARAM, Cs), ts.pathname + ts.search + ts.hash
     }
-    async function Os(ss) {
-      (0, Xs.i)(Xs.b.matchDownloading);
+    async function Hs(ss) {
+      (0, xs.g)(xs.b.matchDownloading);
       try {
         return {
-          bytes: await vs.e.getMatchReplay(await zs.userContextManager.getCurrentUserContext(), ss),
+          bytes: await zs.e.getMatchReplay(await ps.userContextManager.getCurrentUserContext(), ss),
           source: {
             fileName: ss.slice(ss.lastIndexOf("/") + 1)
           }
         }
-      } catch (qs) {
-        const ss = qs instanceof gs.b && 435 === qs.httpCode && ("object" === typeof(Ms = qs.responseBody) && null !== Ms && Ms.reason === Ps.reason) ? Xs.b.matchNotKept : Xs.b.matchDownloadFailed;
+      } catch (ts) {
+        const ss = ts instanceof Os.b && 435 === ts.httpCode && ("object" === typeof(Cs = ts.responseBody) && null !== Cs && Cs.reason === ks.reason) ? xs.b.matchNotKept : xs.b.matchDownloadFailed;
         throw new Error(ss.text, {
-          cause: qs
+          cause: ts
         })
       } finally {
-        (0, Xs.e)(Xs.b.matchDownloading)
+        (0, xs.f)(xs.b.matchDownloading)
       }
-      var Ms
+      var Cs
     }
   },
-  36589: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      i: () => Ys,
-      m: () => as
+  36704: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Os,
+      d: () => Es,
+      e: () => os
     });
-    let Ps = "/";
+    let ks = "/";
 
-    function as(ss) {
-      Ps = ss
+    function os(ss) {
+      ks = ss
     }
 
-    function Ys() {
-      return Ps
+    function Es() {
+      return ks
     }
-    let bs = !1;
-    async function gs(ss, Ms) {
-      if (!bs) {
-        bs = !0;
+    let Ps = !1;
+    async function Os(ss, Cs) {
+      if (!Ps) {
+        Ps = !0;
         try {
           const [{
-            reloadBloxd: Ps
+            reloadBloxd: ks
           }, {
-            NotificationProvider: as
-          }] = await Promise.all([Promise.resolve().then((() => qs(2114))), Promise.resolve().then((() => qs(1666)))]);
-          if (!ss || !0 === await as.showPromptPopup({
+            NotificationProvider: os
+          }] = await Promise.all([Promise.resolve().then((() => ts(2083))), Promise.resolve().then((() => ts(1636)))]);
+          if (!ss || !0 === await os.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Ps(Ms)
-        } catch (Ps) {
-          console.error("Leaving the replay failed", Ps)
+            }).getResult()) return void ks(Cs)
+        } catch (ks) {
+          console.error("Leaving the replay failed", ks)
         }
-        bs = !1
+        Ps = !1
       }
     }
   }

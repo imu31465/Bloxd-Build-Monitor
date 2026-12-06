@@ -1,16 +1,16 @@
 export const id = 709;
 export const ids = [709];
 export const modules = {
-  67381: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      allocateF64Mat4: () => as
+  67250: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      allocateF64Mat4: () => os
     });
-    var Ps = qs(56656);
+    var ks = ts(56635);
 
-    function as() {
-      return new Ps.e(16)
+    function os() {
+      return new ks.g(16)
     }
-    as["@@MAT4_STORAGE_F64@@"] = !0
+    os["@@MAT4_STORAGE_F64@@"] = !0
   }
 };
 Object.freeze(modules);

@@ -1,157 +1,157 @@
 export const id = 82;
 export const ids = [82, 192];
 export const modules = {
-  39585: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => is,
-      g: () => ts,
-      i: () => os,
-      k: () => Zs,
-      m: () => ds,
-      n: () => Gs,
-      q: () => Ds
+  39694: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ts,
+      d: () => ws,
+      g: () => qs,
+      k: () => As,
+      o: () => Ds,
+      s: () => Xs,
+      u: () => Ms
     });
-    var Ps = qs(36418),
-      as = qs(3841),
-      Ys = qs(3844),
-      bs = qs(10662),
-      gs = qs(1777),
-      vs = qs(39587),
-      Fs = qs(60),
-      zs = qs(74),
-      Xs = qs(1552);
+    var ks = ts(36505),
+      os = ts(3865),
+      Es = ts(3873),
+      Ps = ts(10901),
+      Os = ts(1762),
+      zs = ts(39702),
+      hs = ts(49),
+      ps = ts(66),
+      xs = ts(1516);
 
-    function ds() {
+    function Ds() {
       var ss;
-      return (0, gs.i)(as.g, (0, as.z)()), (0, Xs.jsx)(Xs.Fragment, {
-        children: null === (ss = (0, as.z)()) || void 0 === ss ? void 0 : ss.content
+      return (0, Os.g)(os.i, (0, os.E)()), (0, xs.jsx)(xs.Fragment, {
+        children: null === (ss = (0, os.E)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function os(ss) {
-      var Ms;
+    function qs(ss) {
+      var Cs;
       let {
-        show: qs
+        show: ts
       } = ss;
-      (0, gs.i)(as.g, (0, as.z)());
-      const vs = null === (Ms = (0, as.z)()) || void 0 === Ms ? void 0 : Ms.menu;
-      return (0, Fs.useEffect)((() => {
+      (0, Os.g)(os.i, (0, os.E)());
+      const zs = null === (Cs = (0, os.E)()) || void 0 === Cs ? void 0 : Cs.menu;
+      return (0, hs.useEffect)((() => {
         var ss;
-        qs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ys.o)())
-      }), [qs, vs]), (0, Fs.useEffect)((() => qs ? (0, bs.e)(Ys.x, Ys.c) : void 0), [qs]), (0, Xs.jsx)(Ps.b, {
-        showing: qs,
+        ts || (null === zs || void 0 === zs || null === (ss = zs.onClose) || void 0 === ss || ss.call(zs), (0, Es.p)())
+      }), [ts, zs]), (0, hs.useEffect)((() => ts ? (0, Ps.g)(Es.B, Es.f) : void 0), [ts]), (0, xs.jsx)(ks.b, {
+        showing: ts,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vs || void 0 === vs ? void 0 : vs.content
+        children: null === zs || void 0 === zs ? void 0 : zs.content
       })
     }
-    const Bs = new Map;
+    const fs = new Map;
 
-    function Os(ss) {
-      let Ms = Bs.get(ss);
-      return Ms || (Ms = new vs.c, Bs.set(ss, Ms)), Ms
+    function Hs(ss) {
+      let Cs = fs.get(ss);
+      return Cs || (Cs = new zs.c, fs.set(ss, Cs)), Cs
     }
 
-    function is(ss) {
+    function Ts(ss) {
       let {
-        placement: Ms = "bottom"
+        placement: Cs = "bottom"
       } = ss;
-      const qs = (0, Fs.useRef)(null);
-      return (0, Fs.useLayoutEffect)((() => Os(Ms).claim(qs.current)), [Ms]), (0, Xs.jsx)("div", {
-        ref: qs,
-        id: `clientGameHud-${Ms}`,
+      const ts = (0, hs.useRef)(null);
+      return (0, hs.useLayoutEffect)((() => Hs(Cs).claim(ts.current)), [Cs]), (0, xs.jsx)("div", {
+        ref: ts,
+        id: `clientGameHud-${Cs}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ds(ss) {
-      return (0, vs.e)(Os(ss))
+    function Ms(ss) {
+      return (0, zs.d)(Hs(ss))
     }
 
-    function ts(ss) {
+    function ws(ss) {
       let {
-        children: Ms,
-        placement: qs = "bottom"
+        children: Cs,
+        placement: ts = "bottom"
       } = ss;
-      const Ps = Ds(qs);
-      return Ps ? (0, zs.createPortal)(Ms, Ps) : null
+      const ks = Ms(ts);
+      return ks ? (0, ps.createPortal)(Cs, ks) : null
     }
-    const Gs = new vs.c;
+    const Xs = new zs.c;
 
-    function Zs() {
-      const ss = (0, vs.e)(Gs);
-      return (0, Xs.jsx)("div", {
+    function As() {
+      const ss = (0, zs.d)(Xs);
+      return (0, xs.jsx)("div", {
         className: "ClientGameTopCentre",
         style: null === ss ? void 0 : {
           "--top-hud-floor": `${ss}px`
         },
-        children: (0, Xs.jsx)(is, {
+        children: (0, xs.jsx)(Ts, {
           placement: "topCentre"
         })
       })
     }
   },
-  39631: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Os,
-      h: () => Qs
+  39745: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Hs,
+      d: () => us
     });
-    qs(36387);
-    var Ps = qs(60),
-      as = qs(1777),
-      Ys = qs(2375),
-      bs = qs(2431),
-      gs = qs(25),
-      vs = qs(3819),
-      Fs = qs(39636),
-      zs = qs(39645),
-      Xs = qs(36368),
-      ds = qs(36381),
-      os = qs(36396),
-      Bs = qs(1552);
-    const Os = (0, Ps.memo)((function() {
+    ts(36467);
+    var ks = ts(49),
+      os = ts(1762),
+      Es = ts(2347),
+      Ps = ts(2418),
+      Os = ts(12),
+      zs = ts(3846),
+      hs = ts(39754),
+      ps = ts(39761),
+      xs = ts(36448),
+      Ds = ts(36459),
+      qs = ts(36474),
+      fs = ts(1516);
+    const Hs = (0, ks.memo)((function() {
       var ss;
       const {
-        isTouchScreen: Ms,
-        clientEscMenuOptions: qs,
-        scriptedCameraFacing: Ys,
-        crosshairShownOverride: Os,
-        crosshairGameView: Ds
-      } = (0, gs.p)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), ts = (0, vs.i)("gunshotOrigin"), Gs = (0, Ps.useRef)(null), Zs = (0, Ps.useRef)(!1), [Us, Ws] = (0, Ps.useState)(is);
-      (0, as.f)("cameraZoomSet", Ws), (0, Ps.useEffect)((() => {
-        Ws(is())
+        isTouchScreen: Cs,
+        clientEscMenuOptions: ts,
+        scriptedCameraFacing: Es,
+        crosshairShownOverride: Hs,
+        crosshairGameView: Ms
+      } = (0, Os.j)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), ws = (0, zs.i)("gunshotOrigin"), Xs = (0, ks.useRef)(null), As = (0, ks.useRef)(!1), [Ss, ns] = (0, ks.useState)(Ts);
+      (0, os.e)("cameraZoomSet", ns), (0, ks.useEffect)((() => {
+        ns(Ts())
       }), []);
-      const Es = (0, bs.h)("heldItemAim"),
-        Ss = Es.gun,
-        ps = (0, os.d)(),
-        Hs = (0, Ps.useRef)(ps);
-      Hs.current = ps;
-      const [Ks, ns] = (0, Ps.useState)(!1);
-      (0, Ps.useEffect)((() => (0, zs.i)("crosshairAccuracy", Qs)), []), (0, as.f)("mouseState", (ss => {
+      const vs = (0, Ps.g)("heldItemAim"),
+        Vs = vs.gun,
+        Gs = (0, qs.d)(),
+        as = (0, ks.useRef)(Gs);
+      as.current = Gs;
+      const [Fs, Bs] = (0, ks.useState)(!1);
+      (0, ks.useEffect)((() => (0, ps.g)("crosshairAccuracy", us)), []), (0, os.e)("mouseState", (ss => {
         let {
-          isDown: Ms
+          isDown: Cs
         } = ss;
-        Zs.current = Ms, Gs.current && (Gs.current.style.transform = (0, ds.e)(Ms, Hs.current.growOnClick)), "shapes" === Hs.current.style && ns(Ms)
+        As.current = Cs, Xs.current && (Xs.current.style.transform = (0, Ds.f)(Cs, as.current.growOnClick)), "shapes" === as.current.style && Bs(Cs)
       }));
-      const Is = (0, Xs.e)(Ms, qs.touchActionButtons);
-      return (null !== (ss = (0, Fs.c)(Ds, Os)) && void 0 !== ss ? ss : (0, Fs.h)(Es, Us > 1, Is, ts)) ? "movement" === Ys || "cursor" === Ys ? null : (0, Bs.jsxs)(Bs.Fragment, {
-        children: [Ss && (0, Bs.jsx)(cs, {
-          custom: ps.forGuns && "shapes" === ps.style ? ps : null,
-          touch: Ms
-        }), !Ss && (0, Bs.jsx)(ds.c, {
-          settings: ps,
-          touch: Ms,
-          pressRef: Gs,
-          pressed: "shapes" === ps.style ? Ks : Zs.current
+      const bs = (0, xs.d)(Cs, ts.touchActionButtons);
+      return (null !== (ss = (0, hs.c)(Ms, Hs)) && void 0 !== ss ? ss : (0, hs.h)(vs, Ss > 1, bs, ws)) ? "movement" === Es || "cursor" === Es ? null : (0, fs.jsxs)(fs.Fragment, {
+        children: [Vs && (0, fs.jsx)(ls, {
+          custom: Gs.forGuns && "shapes" === Gs.style ? Gs : null,
+          touch: Cs
+        }), !Vs && (0, fs.jsx)(Ds.d, {
+          settings: Gs,
+          touch: Cs,
+          pressRef: Xs,
+          pressed: "shapes" === Gs.style ? Fs : As.current
         })]
       }) : null
     }));
 
-    function is() {
-      return Ys.gameBridge.lookup("cameraZoom", null)
+    function Ts() {
+      return Es.gameBridge.lookup("cameraZoom", null)
     }
-    const Ds = [{
+    const Ms = [{
         current: null
       }, {
         current: null
@@ -160,318 +160,318 @@ export const modules = {
       }, {
         current: null
       }],
-      ts = {
+      ws = {
         current: null
       },
-      Gs = {
+      Xs = {
         current: null
       };
-    let Zs = 0,
-      Us = 0;
+    let As = 0,
+      Ss = 0;
 
-    function Qs(ss) {
-      Us = ss, Ds[0].current || ts.current || Gs.current ? Es(ss) : Zs = ss
+    function us(ss) {
+      Ss = ss, Ms[0].current || ws.current || Xs.current ? vs(ss) : As = ss
     }
 
-    function Ws(ss) {
-      return ((0, Fs.f)(ss) - (0, Fs.f)(0)) * window.innerHeight / 100
+    function ns(ss) {
+      return ((0, hs.g)(ss) - (0, hs.g)(0)) * window.innerHeight / 100
     }
 
-    function Es(ss) {
-      var Ms;
-      if (null === (Ms = Gs.current) || void 0 === Ms || Ms.call(Gs, Ws(ss)), Ds[0].current) {
-        const Ms = `${(0,Fs.f)(ss)}vh`;
-        Ds[0].current.style.transform = `translateX(calc(0px - ${Ms}))`, Ds[1].current.style.transform = `translateX(calc(0px + ${Ms}))`, Ds[2].current.style.transform = `translateY(calc(0px - ${Ms}))`, Ds[3].current.style.transform = `translateY(calc(0px + ${Ms}))`
+    function vs(ss) {
+      var Cs;
+      if (null === (Cs = Xs.current) || void 0 === Cs || Cs.call(Xs, ns(ss)), Ms[0].current) {
+        const Cs = `${(0,hs.g)(ss)}vh`;
+        Ms[0].current.style.transform = `translateX(calc(0px - ${Cs}))`, Ms[1].current.style.transform = `translateX(calc(0px + ${Cs}))`, Ms[2].current.style.transform = `translateY(calc(0px - ${Cs}))`, Ms[3].current.style.transform = `translateY(calc(0px + ${Cs}))`
       }
-      ts.current && (ts.current.style.filter = `blur(${Math.round(ss/10)}px)`)
+      ws.current && (ws.current.style.filter = `blur(${Math.round(ss/10)}px)`)
     }
 
-    function cs(ss) {
+    function ls(ss) {
       let {
-        custom: Ms,
-        touch: qs
+        custom: Cs,
+        touch: ts
       } = ss;
-      const Ys = (0, as.i)("aimingOverlay", "none"),
-        bs = "1.2vh",
-        gs = "0.3vh";
-      (0, Ps.useEffect)((() => {
-        Zs && Es(Zs)
+      const Es = (0, os.g)("aimingOverlay", "none"),
+        Ps = "1.2vh",
+        Os = "0.3vh";
+      (0, ks.useEffect)((() => {
+        As && vs(As)
       }), []);
-      const vs = (0, Ps.useRef)(null !== Ms);
-      return (0, Ps.useLayoutEffect)((() => {
+      const zs = (0, ks.useRef)(null !== Cs);
+      return (0, ks.useLayoutEffect)((() => {
         var ss;
-        Ms ? null === (ss = Gs.current) || void 0 === ss || ss.call(Gs, Ws(Us)) : vs.current && Es(Us);
-        vs.current = null !== Ms
-      }), [Ms]), (0, Bs.jsxs)(Bs.Fragment, {
-        children: ["sniper" === Ys && (0, Bs.jsxs)("div", {
-          ref: ts,
+        Cs ? null === (ss = Xs.current) || void 0 === ss || ss.call(Xs, ns(Ss)) : zs.current && vs(Ss);
+        zs.current = null !== Cs
+      }), [Cs]), (0, fs.jsxs)(fs.Fragment, {
+        children: ["sniper" === Es && (0, fs.jsxs)("div", {
+          ref: ws,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, Bs.jsx)("div", {
+          children: [(0, fs.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, Bs.jsx)("div", {
+          }), (0, fs.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, Bs.jsx)("div", {
+          }), (0, fs.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, Bs.jsx)("div", {
+          }), (0, fs.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, Bs.jsxs)("div", {
+        }), (0, fs.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === Ys ? 0 : 1
+            opacity: "sniper" === Es ? 0 : 1
           },
-          children: [Ms && (0, Bs.jsx)(ds.c, {
-            settings: Ms,
-            touch: qs,
-            spreadRef: Gs
-          }), !Ms && (0, Bs.jsxs)(Bs.Fragment, {
-            children: [(0, Bs.jsx)("div", {
+          children: [Cs && (0, fs.jsx)(Ds.d, {
+            settings: Cs,
+            touch: ts,
+            spreadRef: Xs
+          }), !Cs && (0, fs.jsxs)(fs.Fragment, {
+            children: [(0, fs.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: bs,
-                height: gs,
+                width: Ps,
+                height: Os,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Ds[0]
-            }), (0, Bs.jsx)("div", {
+              ref: Ms[0]
+            }), (0, fs.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: bs,
-                height: gs,
+                width: Ps,
+                height: Os,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: Ds[1]
-            }), (0, Bs.jsx)("div", {
+              ref: Ms[1]
+            }), (0, fs.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: gs,
-                height: bs,
+                width: Os,
+                height: Ps,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Ds[2]
-            }), (0, Bs.jsx)("div", {
+              ref: Ms[2]
+            }), (0, fs.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: gs,
-                height: bs,
+                width: Os,
+                height: Ps,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: Ds[3]
+              ref: Ms[3]
             })]
           })]
         })]
       })
     }
   },
-  36381: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Os,
-      e: () => Bs
+  36459: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Hs,
+      f: () => fs
     });
-    qs(36387);
-    var Ps = qs(1345),
-      as = qs.n(Ps),
-      Ys = qs(60),
-      bs = qs(36377);
+    ts(36467);
+    var ks = ts(1325),
+      os = ts.n(ks),
+      Es = ts(49),
+      Ps = ts(36453);
 
-    function gs(ss, Ms) {
-      return Math.max(1, Math.round(ss * Ms))
+    function Os(ss, Cs) {
+      return Math.max(1, Math.round(ss * Cs))
     }
 
-    function vs(ss, Ms) {
-      const qs = Ms * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        Ps = function(ss, Ms) {
-          if (ss.lines) return gs(ss.lineThickness, Ms) % 2;
-          if (ss.dot) return gs(ss.dotSize, Ms) % 2;
-          return Fs(ss, Ms) % 2
-        }(ss, Ms),
-        as = zs(ss.lineThickness * qs, Ps),
-        Ys = gs(ss.lineLength, qs),
-        bs = Math.round(ss.gap * qs),
-        vs = ss.outline > 0 ? gs(ss.outline, qs) : 0,
-        ds = [];
-      if (ss.lines && (ds.push({
-          x: as + bs,
+    function zs(ss, Cs) {
+      const ts = Cs * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        ks = function(ss, Cs) {
+          if (ss.lines) return Os(ss.lineThickness, Cs) % 2;
+          if (ss.dot) return Os(ss.dotSize, Cs) % 2;
+          return hs(ss, Cs) % 2
+        }(ss, Cs),
+        os = ps(ss.lineThickness * ts, ks),
+        Es = Os(ss.lineLength, ts),
+        Ps = Math.round(ss.gap * ts),
+        zs = ss.outline > 0 ? Os(ss.outline, ts) : 0,
+        Ds = [];
+      if (ss.lines && (Ds.push({
+          x: os + Ps,
           y: 0,
-          w: Ys,
-          h: as,
+          w: Es,
+          h: os,
           arm: "right"
-        }), ds.push({
-          x: -bs - Ys,
+        }), Ds.push({
+          x: -Ps - Es,
           y: 0,
-          w: Ys,
-          h: as,
+          w: Es,
+          h: os,
           arm: "left"
-        }), ds.push({
+        }), Ds.push({
           x: 0,
-          y: as + bs,
-          w: as,
-          h: Ys,
+          y: os + Ps,
+          w: os,
+          h: Es,
           arm: "down"
-        }), ss.tStyle || ds.push({
+        }), ss.tStyle || Ds.push({
           x: 0,
-          y: -bs - Ys,
-          w: as,
-          h: Ys,
+          y: -Ps - Es,
+          w: os,
+          h: Es,
           arm: "up"
-        }), 0 === bs && ds.push({
+        }), 0 === Ps && Ds.push({
           x: 0,
           y: 0,
-          w: as,
-          h: as
+          w: os,
+          h: os
         })), ss.dot) {
-        const Ms = zs(ss.dotSize * qs, Ps),
-          Ys = ss.lines && 0 === bs && ss.dotSize > ss.lineThickness ? Math.max(Ms, as + 2) : Ms,
-          gs = (as - Ys) / 2;
-        ds.push({
-          x: gs,
-          y: gs,
-          w: Ys,
-          h: Ys
+        const Cs = ps(ss.dotSize * ts, ks),
+          Es = ss.lines && 0 === Ps && ss.dotSize > ss.lineThickness ? Math.max(Cs, os + 2) : Cs,
+          Os = (os - Es) / 2;
+        Ds.push({
+          x: Os,
+          y: Os,
+          w: Es,
+          h: Es
         })
       }
-      const os = ds.map((ss => ({
+      const qs = Ds.map((ss => ({
         ...ss,
-        x: ss.x - vs,
-        y: ss.y - vs,
-        w: ss.w + 2 * vs,
-        h: ss.h + 2 * vs
+        x: ss.x - zs,
+        y: ss.y - zs,
+        w: ss.w + 2 * zs,
+        h: ss.h + 2 * zs
       })));
-      let Bs = null,
-        Os = null;
+      let fs = null,
+        Hs = null;
       if (ss.circle) {
-        const Ms = gs(ss.circleThickness, qs),
-          Ys = function(ss, Ms) {
-            return ss + (ss % 2 === Ms ? 0 : 1)
-          }(Fs(ss, qs), Ps),
-          bs = (as - Ys) / 2;
-        Bs = Xs(bs, Ys, Ms), vs > 0 && (Os = Xs(bs - vs, Ys + 2 * vs, Ms + 2 * vs))
+        const Cs = Os(ss.circleThickness, ts),
+          Es = function(ss, Cs) {
+            return ss + (ss % 2 === Cs ? 0 : 1)
+          }(hs(ss, ts), ks),
+          Ps = (os - Es) / 2;
+        fs = xs(Ps, Es, Cs), zs > 0 && (Hs = xs(Ps - zs, Es + 2 * zs, Cs + 2 * zs))
       }
       return {
-        cell: as,
-        fills: ds,
-        outlines: vs > 0 ? os : [],
-        ring: Bs,
-        ringOutline: Os
+        cell: os,
+        fills: Ds,
+        outlines: zs > 0 ? qs : [],
+        ring: fs,
+        ringOutline: Hs
       }
     }
 
-    function Fs(ss, Ms) {
-      return Math.round(ss.circleRadius * Ms * 2 + gs(ss.circleThickness, Ms))
+    function hs(ss, Cs) {
+      return Math.round(ss.circleRadius * Cs * 2 + Os(ss.circleThickness, Cs))
     }
 
-    function zs(ss, Ms) {
-      return Math.max(2 - Ms, 2 * Math.round((ss - Ms) / 2) + Ms)
+    function ps(ss, Cs) {
+      return Math.max(2 - Cs, 2 * Math.round((ss - Cs) / 2) + Cs)
     }
 
-    function Xs(ss, Ms, qs) {
-      const Ps = 2 * qs >= Ms - 1;
+    function xs(ss, Cs, ts) {
+      const ks = 2 * ts >= Cs - 1;
       return {
         x: ss,
         y: ss,
-        size: Ms,
-        border: Math.min(qs, Math.floor(Ms / 2)),
-        filled: Ps
+        size: Cs,
+        border: Math.min(ts, Math.floor(Cs / 2)),
+        filled: ks
       }
     }
-    var ds = qs(1552);
-    const os = 1.4;
+    var Ds = ts(1516);
+    const qs = 1.4;
 
-    function Bs(ss, Ms) {
-      return ss && Ms ? `scale(${os})` : "scale(1)"
+    function fs(ss, Cs) {
+      return ss && Cs ? `scale(${qs})` : "scale(1)"
     }
 
-    function Os(ss) {
-      return "classic" === ss.settings.style ? (0, ds.jsx)(ts, {
+    function Hs(ss) {
+      return "classic" === ss.settings.style ? (0, Ds.jsx)(ws, {
         ...ss
-      }) : (0, ds.jsx)(cs, {
+      }) : (0, Ds.jsx)(ls, {
         ...ss
       })
     }
-    const is = .125;
+    const Ts = .125;
 
-    function Ds(ss, Ms) {
-      const qs = {};
-      if (ss.color !== bs.e.color && (qs.color = (0, bs.l)(ss.color)), ss.opacity !== bs.e.opacity && (qs.opacity = ss.opacity / 100), ss.outline !== bs.e.outline || ss.outlineColor !== bs.e.outlineColor) {
-        const Ms = ss.outline,
-          Ps = (0, bs.l)(ss.outlineColor);
-        qs.textShadow = Ms > 0 ? `-${Ms}px 0 ${Ps}, 0 ${Ms}px ${Ps}, ${Ms}px 0 ${Ps}, 0 -${Ms}px ${Ps}` : "none"
+    function Ms(ss, Cs) {
+      const ts = {};
+      if (ss.color !== Ps.f.color && (ts.color = (0, Ps.l)(ss.color)), ss.opacity !== Ps.f.opacity && (ts.opacity = ss.opacity / 100), ss.outline !== Ps.f.outline || ss.outlineColor !== Ps.f.outlineColor) {
+        const Cs = ss.outline,
+          ks = (0, Ps.l)(ss.outlineColor);
+        ts.textShadow = Cs > 0 ? `-${Cs}px 0 ${ks}, 0 ${Cs}px ${ks}, ${Cs}px 0 ${ks}, 0 -${Cs}px ${ks}` : "none"
       }
-      if (ss.size !== bs.e.size) {
-        const Ps = ss.size / 100;
-        qs.fontSize = Ms ? `calc(max(1.3rem, 18px) * ${Ps})` : `calc(1.3rem * ${Ps})`, qs.marginTop = `-${is}em`, qs.transformOrigin = `50% calc(50% + ${is}em)`
+      if (ss.size !== Ps.f.size) {
+        const ks = ss.size / 100;
+        ts.fontSize = Cs ? `calc(max(1.3rem, 18px) * ${ks})` : `calc(1.3rem * ${ks})`, ts.marginTop = `-${Ts}em`, ts.transformOrigin = `50% calc(50% + ${Ts}em)`
       }
-      return qs
+      return ts
     }
 
-    function ts(ss) {
+    function ws(ss) {
       let {
-        settings: Ms,
-        touch: qs,
-        inPreview: Ps,
-        inEditor: Ys,
-        pressed: bs = !1,
-        pressRef: gs
+        settings: Cs,
+        touch: ts,
+        inPreview: ks,
+        inEditor: Es,
+        pressed: Ps = !1,
+        pressRef: Os
       } = ss;
-      return (0, ds.jsx)("div", {
-        className: as()("Crosshair", {
-          Touch: qs,
-          CrosshairInPreview: Ps,
-          CrosshairInEditor: Ys || Ps
+      return (0, Ds.jsx)("div", {
+        className: os()("Crosshair", {
+          Touch: ts,
+          CrosshairInPreview: ks,
+          CrosshairInEditor: Es || ks
         }),
-        ref: gs,
+        ref: Os,
         style: {
-          transform: Bs(bs, Ms.growOnClick),
-          ...Ds(Ms, qs)
+          transform: fs(Ps, Cs.growOnClick),
+          ...Ms(Cs, ts)
         },
         children: "+"
       })
     }
 
-    function Gs(ss, Ms) {
-      return ss / Ms + "px"
+    function Xs(ss, Cs) {
+      return ss / Cs + "px"
     }
 
-    function Zs(ss, Ms, qs, Ps) {
+    function As(ss, Cs, ts, ks) {
       return {
-        ...Ws(ss, Ms, qs),
-        width: Gs(ss.w, qs),
-        height: Gs(ss.h, qs),
-        background: Ps
+        ...ns(ss, Cs, ts),
+        width: Xs(ss.w, ts),
+        height: Xs(ss.h, ts),
+        background: ks
       }
     }
 
-    function Us(ss, Ms, qs) {
+    function Ss(ss, Cs, ts) {
       return {
-        left: Gs(ss.x, Ms),
-        top: Gs(ss.y, Ms),
-        width: Gs(ss.size, Ms),
-        height: Gs(ss.size, Ms),
-        borderWidth: Gs(ss.border, Ms),
-        borderColor: qs,
-        background: ss.filled ? qs : void 0
+        left: Xs(ss.x, Cs),
+        top: Xs(ss.y, Cs),
+        width: Xs(ss.size, Cs),
+        height: Xs(ss.size, Cs),
+        borderWidth: Xs(ss.border, Cs),
+        borderColor: ts,
+        background: ss.filled ? ts : void 0
       }
     }
-    const Qs = {
+    const us = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function Ws(ss, Ms, qs) {
-      const [Ps, as] = ss.arm ? Qs[ss.arm] : [0, 0], Ys = Math.round(Ms * qs);
+    function ns(ss, Cs, ts) {
+      const [ks, os] = ss.arm ? us[ss.arm] : [0, 0], Es = Math.round(Cs * ts);
       return {
-        left: Gs(ss.x + Ps * Ys, qs),
-        top: Gs(ss.y + as * Ys, qs)
+        left: Xs(ss.x + ks * Es, ts),
+        top: Xs(ss.y + os * Es, ts)
       }
     }
 
-    function Es(ss) {
+    function vs(ss) {
       return ss.arm ? {
         "data-arm": ss.arm,
         "data-x": ss.x,
@@ -479,21 +479,21 @@ export const modules = {
       } : {}
     }
 
-    function cs(ss) {
+    function ls(ss) {
       let {
-        settings: Ms,
-        inPreview: qs,
-        inEditor: Ps,
-        pressed: gs = !1,
-        spread: Fs,
-        spreadRef: zs
+        settings: Cs,
+        inPreview: ts,
+        inEditor: ks,
+        pressed: Os = !1,
+        spread: hs,
+        spreadRef: ps
       } = ss;
-      const Xs = (0, Ys.useRef)(null),
+      const xs = (0, Es.useRef)(null),
         {
-          box: Bs,
-          dpr: Os
+          box: fs,
+          dpr: Hs
         } = function(ss) {
-          const [Ms, qs] = (0, Ys.useState)({
+          const [Cs, ts] = (0, Es.useState)({
             box: {
               left: 0,
               top: 0,
@@ -502,200 +502,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Ys.useLayoutEffect)((() => {
-            const Ms = ss.current;
-            if (!Ms) return;
-            const Ps = () => {
-              const ss = Ms.getBoundingClientRect(),
-                Ps = window.devicePixelRatio || 1;
-              qs((Ms => Ms.dpr === Ps && Ms.box.left === ss.left && Ms.box.top === ss.top && Ms.box.width === ss.width && Ms.box.height === ss.height ? Ms : {
+          return (0, Es.useLayoutEffect)((() => {
+            const Cs = ss.current;
+            if (!Cs) return;
+            const ks = () => {
+              const ss = Cs.getBoundingClientRect(),
+                ks = window.devicePixelRatio || 1;
+              ts((Cs => Cs.dpr === ks && Cs.box.left === ss.left && Cs.box.top === ss.top && Cs.box.width === ss.width && Cs.box.height === ss.height ? Cs : {
                 box: {
                   left: ss.left,
                   top: ss.top,
                   width: ss.width,
                   height: ss.height
                 },
-                dpr: Ps
+                dpr: ks
               }))
             };
-            Ps();
-            const as = new ResizeObserver(Ps);
-            return as.observe(Ms), window.addEventListener("resize", Ps), window.addEventListener("scroll", Ps, !0), () => {
-              as.disconnect(), window.removeEventListener("resize", Ps), window.removeEventListener("scroll", Ps, !0)
+            ks();
+            const os = new ResizeObserver(ks);
+            return os.observe(Cs), window.addEventListener("resize", ks), window.addEventListener("scroll", ks, !0), () => {
+              os.disconnect(), window.removeEventListener("resize", ks), window.removeEventListener("scroll", ks, !0)
             }
-          }), [ss]), Ms
-        }(Xs),
-        is = (0, Ys.useRef)(Os);
-      is.current = Os;
-      const Ds = vs(Ms, Os, gs && Ms.growOnClick ? os : 1),
-        ts = function(ss, Ms, qs) {
-          const Ps = Math.round((ss.left + ss.width / 2) * qs - Ms / 2),
-            as = Math.round((ss.top + ss.height / 2) * qs - Ms / 2);
+          }), [ss]), Cs
+        }(xs),
+        Ts = (0, Es.useRef)(Hs);
+      Ts.current = Hs;
+      const Ms = zs(Cs, Hs, Os && Cs.growOnClick ? qs : 1),
+        ws = function(ss, Cs, ts) {
+          const ks = Math.round((ss.left + ss.width / 2) * ts - Cs / 2),
+            os = Math.round((ss.top + ss.height / 2) * ts - Cs / 2);
           return {
-            x: Ps / qs - ss.left,
-            y: as / qs - ss.top
+            x: ks / ts - ss.left,
+            y: os / ts - ss.top
           }
-        }(Bs, Ds.cell, Os),
-        Gs = (0, bs.l)(Ms.color),
-        Qs = (0, bs.l)(Ms.outlineColor),
-        cs = (0, Ys.useRef)(0);
-      (0, Ys.useLayoutEffect)((() => {
-        if (zs) return zs.current = ss => {
-          var Ms;
-          cs.current = ss, null === (Ms = Xs.current) || void 0 === Ms || Ms.querySelectorAll("[data-arm]").forEach((Ms => {
-            Object.assign(Ms.style, Ws(function(ss) {
+        }(fs, Ms.cell, Hs),
+        Xs = (0, Ps.l)(Cs.color),
+        us = (0, Ps.l)(Cs.outlineColor),
+        ls = (0, Es.useRef)(0);
+      (0, Es.useLayoutEffect)((() => {
+        if (ps) return ps.current = ss => {
+          var Cs;
+          ls.current = ss, null === (Cs = xs.current) || void 0 === Cs || Cs.querySelectorAll("[data-arm]").forEach((Cs => {
+            Object.assign(Cs.style, ns(function(ss) {
               return {
                 x: Number(ss.dataset.x),
                 y: Number(ss.dataset.y),
                 arm: ss.dataset.arm
               }
-            }(Ms), ss, is.current))
+            }(Cs), ss, Ts.current))
           }))
         }, () => {
-          zs.current = null
+          ps.current = null
         }
-      }), [zs]);
-      const Ss = null !== Fs && void 0 !== Fs ? Fs : cs.current;
-      return (0, ds.jsx)("div", {
-        ref: Xs,
-        className: as()("CrosshairShapes", {
-          CrosshairInPreview: qs,
-          CrosshairInEditor: Ps || qs,
-          CrosshairSpreads: void 0 !== zs
+      }), [ps]);
+      const Vs = null !== hs && void 0 !== hs ? hs : ls.current;
+      return (0, Ds.jsx)("div", {
+        ref: xs,
+        className: os()("CrosshairShapes", {
+          CrosshairInPreview: ts,
+          CrosshairInEditor: ks || ts,
+          CrosshairSpreads: void 0 !== ps
         }),
-        children: (0, ds.jsx)("div", {
+        children: (0, Ds.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: ts.x,
-            top: ts.y,
-            opacity: Ms.opacity / 100
+            left: ws.x,
+            top: ws.y,
+            opacity: Cs.opacity / 100
           },
-          children: (0, ds.jsxs)("div", {
+          children: (0, Ds.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [Ds.ringOutline && (0, ds.jsx)("div", {
+            children: [Ms.ringOutline && (0, Ds.jsx)("div", {
               className: "CrosshairRing",
-              style: Us(Ds.ringOutline, Os, Qs)
-            }), Ds.outlines.map(((ss, Ms) => (0, ds.jsx)("div", {
+              style: Ss(Ms.ringOutline, Hs, us)
+            }), Ms.outlines.map(((ss, Cs) => (0, Ds.jsx)("div", {
               className: "CrosshairPart",
-              ...Es(ss),
-              style: Zs(ss, Ss, Os, Qs)
-            }, `o${Ms}`))), Ds.ring && (0, ds.jsx)("div", {
+              ...vs(ss),
+              style: As(ss, Vs, Hs, us)
+            }, `o${Cs}`))), Ms.ring && (0, Ds.jsx)("div", {
               className: "CrosshairRing",
-              style: Us(Ds.ring, Os, Gs)
-            }), Ds.fills.map(((ss, Ms) => (0, ds.jsx)("div", {
+              style: Ss(Ms.ring, Hs, Xs)
+            }), Ms.fills.map(((ss, Cs) => (0, Ds.jsx)("div", {
               className: "CrosshairPart",
-              ...Es(ss),
-              style: Zs(ss, Ss, Os, Gs)
-            }, `f${Ms}`)))]
+              ...vs(ss),
+              style: As(ss, Vs, Hs, Xs)
+            }, `f${Cs}`)))]
           })
         })
       })
     }
   },
-  36394: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => zs,
-      h: () => is,
-      l: () => Os
+  36470: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ps,
+      g: () => Ts,
+      j: () => Hs
     });
-    var Ps = qs(36377);
-    const as = "XH1-",
-      Ys = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      bs = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      gs = ["color", "outlineColor"],
-      vs = 1 + 3 * gs.length + bs.length + 1,
-      Fs = Math.ceil(8 * vs / Math.log2(62)),
-      zs = as.length + Fs;
+    var ks = ts(36453);
+    const os = "XH1-",
+      Es = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      Ps = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      Os = ["color", "outlineColor"],
+      zs = 1 + 3 * Os.length + Ps.length + 1,
+      hs = Math.ceil(8 * zs / Math.log2(62)),
+      ps = os.length + hs;
 
-    function Xs(ss) {
-      let Ms = 90;
-      for (const qs of ss) Ms = 31 * Ms + qs & 255;
-      return Ms
+    function xs(ss) {
+      let Cs = 90;
+      for (const ts of ss) Cs = 31 * Cs + ts & 255;
+      return Cs
     }
-    const ds = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      os = BigInt(ds.length);
+    const Ds = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      qs = BigInt(Ds.length);
 
-    function Bs(ss, Ms) {
-      let qs = 0n;
-      for (const as of ss) {
-        const ss = ds.indexOf(as);
+    function fs(ss, Cs) {
+      let ts = 0n;
+      for (const os of ss) {
+        const ss = Ds.indexOf(os);
         if (ss < 0) return null;
-        qs = qs * os + BigInt(ss)
+        ts = ts * qs + BigInt(ss)
       }
-      if (qs >> BigInt(8 * Ms) !== 0n) return null;
-      const Ps = [];
-      for (let as = 0; as < Ms; as++) Ps.unshift(Number(0xffn & qs)), qs >>= 8n;
-      return Ps
+      if (ts >> BigInt(8 * Cs) !== 0n) return null;
+      const ks = [];
+      for (let os = 0; os < Cs; os++) ks.unshift(Number(0xffn & ts)), ts >>= 8n;
+      return ks
     }
 
-    function Os(ss) {
-      let Ms = "shapes" === ss.style ? 1 : 0;
-      Ys.forEach(((qs, Ps) => {
-        ss[qs] && (Ms |= 1 << Ps + 1)
+    function Hs(ss) {
+      let Cs = "shapes" === ss.style ? 1 : 0;
+      Es.forEach(((ts, ks) => {
+        ss[ts] && (Cs |= 1 << ks + 1)
       }));
-      const qs = [Ms];
-      for (const as of gs) {
-        const Ms = (0, Ps.h)(as, ss[as]);
-        qs.push(Ms >> 16 & 255, Ms >> 8 & 255, 255 & Ms)
+      const ts = [Cs];
+      for (const os of Os) {
+        const Cs = (0, ks.j)(os, ss[os]);
+        ts.push(Cs >> 16 & 255, Cs >> 8 & 255, 255 & Cs)
       }
-      for (const as of bs) {
+      for (const os of Ps) {
         const {
-          min: Ms,
-          step: Ys
-        } = Ps.d[as];
-        qs.push(Math.round(((0, Ps.h)(as, ss[as]) - Ms) / Ys))
+          min: Cs,
+          step: Es
+        } = ks.d[os];
+        ts.push(Math.round(((0, ks.j)(os, ss[os]) - Cs) / Es))
       }
-      return qs.push(Xs(qs)), as + function(ss, Ms) {
-        let qs = 0n;
-        for (const as of ss) qs = qs << 8n | BigInt(as);
-        let Ps = "";
-        for (let as = 0; as < Ms; as++) Ps = ds[Number(qs % os)] + Ps, qs /= os;
-        return Ps
-      }(qs, Fs)
+      return ts.push(xs(ts)), os + function(ss, Cs) {
+        let ts = 0n;
+        for (const os of ss) ts = ts << 8n | BigInt(os);
+        let ks = "";
+        for (let os = 0; os < Cs; os++) ks = Ds[Number(ts % qs)] + ks, ts /= qs;
+        return ks
+      }(ts, hs)
     }
 
-    function is(ss) {
-      for (const Ms of ss.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Fs}})`, "gi"))) {
-        const ss = Ds(Bs(Ms[1], vs));
+    function Ts(ss) {
+      for (const Cs of ss.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${hs}})`, "gi"))) {
+        const ss = Ms(fs(Cs[1], zs));
         if (ss) return ss
       }
       return null
     }
 
-    function Ds(ss) {
-      if (!ss || ss.length !== vs || Xs(ss.slice(0, -1)) !== ss[ss.length - 1]) return null;
-      const Ms = ss[0],
-        qs = {
-          ...Ps.e,
-          style: 1 & Ms ? "shapes" : "classic"
+    function Ms(ss) {
+      if (!ss || ss.length !== zs || xs(ss.slice(0, -1)) !== ss[ss.length - 1]) return null;
+      const Cs = ss[0],
+        ts = {
+          ...ks.f,
+          style: 1 & Cs ? "shapes" : "classic"
         };
-      Ys.forEach(((ss, Ps) => {
-        qs[ss] = 0 !== (Ms & 1 << Ps + 1)
+      Es.forEach(((ss, ks) => {
+        ts[ss] = 0 !== (Cs & 1 << ks + 1)
       }));
-      let as = 1;
-      for (const Ps of gs) qs[Ps] = ss[as] << 16 | ss[as + 1] << 8 | ss[as + 2], as += 3;
-      for (const Ys of bs) {
+      let os = 1;
+      for (const ks of Os) ts[ks] = ss[os] << 16 | ss[os + 1] << 8 | ss[os + 2], os += 3;
+      for (const Es of Ps) {
         const {
-          min: Ms,
-          step: bs
-        } = Ps.d[Ys];
-        qs[Ys] = (0, Ps.h)(Ys, Ms + ss[as] * bs), as++
+          min: Cs,
+          step: Ps
+        } = ks.d[Es];
+        ts[Es] = (0, ks.j)(Es, Cs + ss[os] * Ps), os++
       }
-      return qs
+      return ts
     }
   },
-  36377: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps,
-      e: () => as,
-      h: () => Ys,
-      l: () => Fs,
-      o: () => vs,
-      p: () => zs,
-      r: () => gs,
-      u: () => bs
+  36453: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks,
+      f: () => os,
+      j: () => Es,
+      l: () => hs,
+      o: () => zs,
+      p: () => ps,
+      t: () => Os,
+      w: () => Ps
     });
-    const Ps = {
+    const ks = {
         opacity: {
           min: 5,
           max: 100,
@@ -752,7 +752,7 @@ export const modules = {
           step: 1
         }
       },
-      as = Object.freeze({
+      os = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -773,447 +773,447 @@ export const modules = {
         forGuns: !1
       });
 
-    function Ys(ss, Ms) {
-      var qs;
+    function Es(ss, Cs) {
+      var ts;
       const {
-        min: Ys,
-        max: bs,
-        step: gs
-      } = Ps[ss];
-      if (!Number.isFinite(Ms)) return as[ss];
-      const vs = (null !== (qs = String(gs).split(".")[1]) && void 0 !== qs ? qs : "").length,
-        Fs = Number((Math.round(Ms / gs) * gs).toFixed(vs));
-      return Math.min(bs, Math.max(Ys, Fs))
+        min: Es,
+        max: Ps,
+        step: Os
+      } = ks[ss];
+      if (!Number.isFinite(Cs)) return os[ss];
+      const zs = (null !== (ts = String(Os).split(".")[1]) && void 0 !== ts ? ts : "").length,
+        hs = Number((Math.round(Cs / Os) * Os).toFixed(zs));
+      return Math.min(Ps, Math.max(Es, hs))
     }
 
-    function bs(ss, Ms, qs) {
-      const Ps = "number" === typeof qs ? Ys(Ms, qs) : qs;
+    function Ps(ss, Cs, ts) {
+      const ks = "number" === typeof ts ? Es(Cs, ts) : ts;
       return {
         ...ss,
-        [Ms]: Ps
+        [Cs]: ks
       }
     }
 
-    function gs(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(as).every((Ps => qs.includes(Ps) || ss[Ps] === Ms[Ps]))
-    }
-
-    function vs(ss) {
-      return gs(ss, as)
-    }
-
-    function Fs(ss) {
-      return `#${ss.toString(16).padStart(6,"0")}`
+    function Os(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(os).every((ks => ts.includes(ks) || ss[ks] === Cs[ks]))
     }
 
     function zs(ss) {
-      const Ms = /^#?([0-9a-f]{6})$/i.exec(ss.trim());
-      return Ms ? parseInt(Ms[1], 16) : null
+      return Os(ss, os)
+    }
+
+    function hs(ss) {
+      return `#${ss.toString(16).padStart(6,"0")}`
+    }
+
+    function ps(ss) {
+      const Cs = /^#?([0-9a-f]{6})$/i.exec(ss.trim());
+      return Cs ? parseInt(Cs[1], 16) : null
     }
   },
-  36396: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Xs,
-      d: () => ds
+  36474: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => xs,
+      d: () => Ds
     });
-    var Ps = qs(60),
-      as = qs(36),
-      Ys = qs(36394),
-      bs = qs(36377);
-    const gs = "crosshairCode";
-    let vs = null;
-    const Fs = new Set;
+    var ks = ts(49),
+      os = ts(21),
+      Es = ts(36470),
+      Ps = ts(36453);
+    const Os = "crosshairCode";
+    let zs = null;
+    const hs = new Set;
 
-    function zs() {
-      if (null === vs) {
+    function ps() {
+      if (null === zs) {
         var ss;
-        const Ms = as.h.getItem(gs);
-        vs = null !== (ss = "string" === typeof Ms ? (0, Ys.h)(Ms) : null) && void 0 !== ss ? ss : bs.e
+        const Cs = os.i.getItem(Os);
+        zs = null !== (ss = "string" === typeof Cs ? (0, Es.g)(Cs) : null) && void 0 !== ss ? ss : Ps.f
       }
-      return vs
+      return zs
     }
 
-    function Xs(ss) {
-      vs = ss, (0, bs.o)(ss) ? as.h.removeItem(gs) : as.h.setItem(gs, (0, Ys.l)(ss));
-      for (const Ms of Fs) Ms()
+    function xs(ss) {
+      zs = ss, (0, Ps.o)(ss) ? os.i.removeItem(Os) : os.i.setItem(Os, (0, Es.j)(ss));
+      for (const Cs of hs) Cs()
     }
 
-    function ds() {
-      const [ss, Ms] = (0, Ps.useState)(zs);
-      return (0, Ps.useEffect)((() => {
+    function Ds() {
+      const [ss, Cs] = (0, ks.useState)(ps);
+      return (0, ks.useEffect)((() => {
         const ss = () => {
-          Ms(zs())
+          Cs(ps())
         };
-        return ss(), qs = ss, Fs.add(qs), () => {
-          Fs.delete(qs)
+        return ss(), ts = ss, hs.add(ts), () => {
+          hs.delete(ts)
         };
-        var qs
+        var ts
       }), []), ss
     }
   },
-  10942: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => as,
-      f: () => bs
+  11178: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => os,
+      f: () => Ps
     });
-    var Ps = qs(891);
-    class as {
+    var ks = ts(818);
+    class os {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
       mark(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(ss) || this.marks.set(ss, Ms)
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(ss) || this.marks.set(ss, Cs)
       }
       marked() {
-        return Ps.F.flatMap((ss => {
-          var Ms;
-          const qs = null !== (Ms = this.marks.get(ss)) && void 0 !== Ms ? Ms : Ys.marks.get(ss);
-          return void 0 === qs ? [] : [
-            [ss, qs]
+        return ks.T.flatMap((ss => {
+          var Cs;
+          const ts = null !== (Cs = this.marks.get(ss)) && void 0 !== Cs ? Cs : Es.marks.get(ss);
+          return void 0 === ts ? [] : [
+            [ss, ts]
           ]
         }))
       }
     }
-    const Ys = new as;
+    const Es = new os;
 
-    function bs(ss) {
-      Ys.mark(ss)
+    function Ps(ss) {
+      Es.mark(ss)
     }
   },
-  39636: (ss, Ms, qs) => {
-    function Ps(ss, Ms, qs, Ps) {
-      return !(qs && !ss.aimable) && (!Ms || ss.gun && "head" !== Ps)
+  39754: (ss, Cs, ts) => {
+    function ks(ss, Cs, ts, ks) {
+      return !(ts && !ss.aimable) && (!Cs || ss.gun && "head" !== ks)
     }
 
-    function as(ss) {
+    function os(ss) {
       return Math.max(.1 * ss, 1)
     }
 
-    function Ys(ss, Ms) {
-      return !ss && Ms
+    function Es(ss, Cs) {
+      return !ss && Cs
     }
-    qs.d(Ms, {
-      c: () => Ys,
-      f: () => as,
-      h: () => Ps
+    ts.d(Cs, {
+      c: () => Es,
+      g: () => os,
+      h: () => ks
     })
   },
-  39645: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      i: () => bs
+  39761: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os,
+      g: () => Ps
     });
-    let Ps = null;
-    const as = {
+    let ks = null;
+    const os = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      Ys = {
+      Es = {
         crosshairAccuracy: ss => {
-          const Ms = as.crosshairAccuracy.at(-1);
-          Ms ? Ms.hook(ss) : Ps = ss
+          const Cs = os.crosshairAccuracy.at(-1);
+          Cs ? Cs.hook(ss) : ks = ss
         },
         turnDamageIndicators: ss => {
-          var Ms;
-          null === (Ms = as.turnDamageIndicators.at(-1)) || void 0 === Ms || Ms.hook(ss)
+          var Cs;
+          null === (Cs = os.turnDamageIndicators.at(-1)) || void 0 === Cs || Cs.hook(ss)
         },
         turnSoundCues: ss => {
-          var Ms;
-          null === (Ms = as.turnSoundCues.at(-1)) || void 0 === Ms || Ms.hook(ss)
+          var Cs;
+          null === (Cs = os.turnSoundCues.at(-1)) || void 0 === Cs || Cs.hook(ss)
         }
       };
 
-    function bs(ss, Ms) {
-      const qs = {
-          hook: Ms
+    function Ps(ss, Cs) {
+      const ts = {
+          hook: Cs
         },
-        bs = as[ss];
-      if (bs.push(qs), "crosshairAccuracy" === ss && null !== Ps) {
-        const ss = Ps;
-        Ps = null, Ys.crosshairAccuracy(ss)
+        Ps = os[ss];
+      if (Ps.push(ts), "crosshairAccuracy" === ss && null !== ks) {
+        const ss = ks;
+        ks = null, Es.crosshairAccuracy(ss)
       }
       return () => {
-        const ss = bs.indexOf(qs); - 1 !== ss && bs.splice(ss, 1)
+        const ss = Ps.indexOf(ts); - 1 !== ss && Ps.splice(ss, 1)
       }
     }
 
-    function gs() {
-      return Ys
+    function Os() {
+      return Es
     }
   },
-  36368: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys,
-      e: () => as
+  36448: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es,
+      d: () => os
     });
-    var Ps = qs(25);
+    var ks = ts(12);
 
-    function as(ss, Ms) {
-      return ss && !Ms
+    function os(ss, Cs) {
+      return ss && !Cs
     }
 
-    function Ys() {
-      return as(Ps.d.get("isTouchScreen"), Ps.d.get("clientEscMenuOptions").touchActionButtons)
+    function Es() {
+      return os(ks.c.get("isTouchScreen"), ks.c.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  10662: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys,
-      e: () => as
+  10901: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es,
+      g: () => os
     });
-    let Ps = null;
-    const as = function(ss) {
-        const Ms = {
+    let ks = null;
+    const os = function(ss) {
+        const Cs = {
           cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Ps = Ms, () => {
-          Ps === Ms && (Ps = null)
+        return ks = Cs, () => {
+          ks === Cs && (ks = null)
         }
       },
-      Ys = () => {
+      Es = () => {
         var ss;
-        return null !== (ss = Ps) && void 0 !== ss && ss.canCycle() ? Ps.cycle : null
+        return null !== (ss = ks) && void 0 !== ss && ss.canCycle() ? ks.cycle : null
       }
   },
-  39268: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ys,
-      i: () => Fs,
-      j: () => bs,
-      m: () => gs
+  39407: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Es,
+      d: () => hs,
+      f: () => Ps,
+      h: () => Os
     });
-    var Ps = qs(766),
-      as = qs(2779);
+    var ks = ts(707),
+      os = ts(2808);
 
-    function Ys(ss) {
-      return ss === (0, as.h)().oN ? (0, as.h)().iN : ss
+    function Es(ss) {
+      return ss === (0, os.e)().bY ? (0, os.e)().RY : ss
     }
 
-    function bs(ss, Ms) {
-      const qs = Ys(Ms);
-      return String(qs) === String(ss.iN) ? ss.iN : qs
+    function Ps(ss, Cs) {
+      const ts = Es(Cs);
+      return String(ts) === String(ss.RY) ? ss.RY : ts
     }
 
-    function gs(ss) {
-      return !(0, Ps.F)(ss) && Ys(ss) === (0, as.h)().iN
+    function Os(ss) {
+      return !(0, ks.N)(ss) && Es(ss) === (0, os.e)().RY
     }
-    const vs = "gravity";
+    const zs = "gravity";
 
-    function Fs() {
-      return (0, as.h)().physics[vs][1]
+    function hs() {
+      return (0, os.e)().physics[zs][1]
     }
   },
-  39398: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      InGameUi: () => Ss.d,
-      LobbyLeaderboard: () => Is.d,
-      loadCharacterCustomisationUI: () => ks,
-      loadCharacterPreview: () => xs,
-      loadGameAheadOfCode: () => ns,
-      matchmakeAndPlay: () => As,
-      matchmakeForAhead: () => vs.f,
-      setUpGame: () => Ls
+  39522: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      InGameUi: () => Vs.c,
+      LobbyLeaderboard: () => bs.b,
+      loadCharacterCustomisationUI: () => cs,
+      loadCharacterPreview: () => Ks,
+      loadGameAheadOfCode: () => Bs,
+      matchmakeAndPlay: () => Us,
+      matchmakeForAhead: () => zs.g,
+      setUpGame: () => Rs
     });
-    var Ps = qs(1504),
-      as = qs(753),
-      Ys = qs(25),
-      bs = qs(39406),
-      gs = qs(39424),
-      vs = qs(39432),
-      Fs = qs(2402),
-      zs = qs(39466);
+    var ks = ts(1455),
+      os = ts(692),
+      Es = ts(12),
+      Ps = ts(39530),
+      Os = ts(39536),
+      zs = ts(39544),
+      hs = ts(2380),
+      ps = ts(39577);
 
-    function Xs() {
-      return !1 !== Fs.d.get("canCustomiseChar")
+    function xs() {
+      return !1 !== hs.e.get("canCustomiseChar")
     }
-    let ds = !1;
-    var os = qs(1654),
-      Bs = qs(6045),
-      Os = qs(1511),
-      is = qs(933),
-      Ds = qs(5384),
-      ts = qs(6038),
-      Gs = qs(39415),
-      Zs = qs(10937);
+    let Ds = !1;
+    var qs = ts(1619),
+      fs = ts(6163),
+      Hs = ts(1464),
+      Ts = ts(857),
+      Ms = ts(5483),
+      ws = ts(6157),
+      Xs = ts(39533),
+      As = ts(11171);
 
-    function Us() {
+    function Ss() {
       return {
-        joinStarted: ts.c,
-        language: Os.f.get().getCurrentLanguageCode()
+        joinStarted: ws.b,
+        language: Hs.g.get().getCurrentLanguageCode()
       }
     }
 
-    function Qs() {
+    function us() {
       return new Promise((ss => {
-        (0, Bs.w)(ss)
+        (0, fs.q)(ss)
       }))
     }
 
-    function Ws() {
-      (0, ts.c)() || (0, Zs.loadWasmPlayAhead)().catch((ss => {
+    function ns() {
+      (0, ws.b)() || (0, As.loadWasmPlayAhead)().catch((ss => {
         console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", ss)
       }))
     }
-    var Es = qs(5257),
-      cs = qs(1259);
-    var Ss = qs(39479),
-      ps = qs(1001),
-      Hs = qs(1617);
-    let Ks = null;
+    var vs = ts(5368),
+      ls = ts(1237);
+    var Vs = ts(39590),
+      Gs = ts(934),
+      as = ts(1580);
+    let Fs = null;
 
-    function ns(ss, Ms) {
-      (Ks ??= (0, Hs.g)(ps.r).then((ss => !0 === ss), (() => !1)), Ks).then((async qs => {
-        if (!qs || !Ms()) return;
-        const Ps = await (0, Zs.loadWasmPlay)();
-        Ms() && Ps.loadGameAheadOfCode(ss, Ms)
+    function Bs(ss, Cs) {
+      (Fs ??= (0, as.k)(Gs.l).then((ss => !0 === ss), (() => !1)), Fs).then((async ts => {
+        if (!ts || !Cs()) return;
+        const ks = await (0, As.loadWasmPlay)();
+        Cs() && ks.loadGameAheadOfCode(ss, Cs)
       })).catch((() => {}))
     }
-    var Is = qs(39971);
+    var bs = ts(40093);
 
-    function ks() {
-      return qs.e(254).then((() => qs(56010)))
+    function cs() {
+      return ts.e(254).then((() => ts(55964)))
     }
 
-    function xs() {
-      return qs.e(644).then((() => qs(56019)))
+    function Ks() {
+      return ts.e(644).then((() => ts(55973)))
     }
-    async function Ls() {
+    async function Rs() {
       return await async function() {
-        if ((0, Bs.e)()) {
-          if ((0, Gs.f)()) try {
-            await (0, Bs.u)("wasm loads ahead");
-            const ss = await (0, Zs.importClientLoad)();
-            await Promise.race([ss.startLoadAheadOfJoin(Us()), Qs()]), await (0, Bs.u)("wasm previews");
+        if ((0, fs.g)()) {
+          if ((0, Xs.g)()) try {
+            await (0, fs.n)("wasm loads ahead");
+            const ss = await (0, As.importClientLoad)();
+            await Promise.race([ss.startLoadAheadOfJoin(Ss()), us()]), await (0, fs.n)("wasm previews");
             const {
-              pagePreviews: Ms
-            } = await Promise.all([qs.e(176), qs.e(99), qs.e(242), qs.e(266), qs.e(160), qs.e(269), qs.e(159), qs.e(102), qs.e(241), qs.e(101), qs.e(55), qs.e(268), qs.e(79)]).then((() => qs(56034)));
-            Ms().prefetch((0, Bs.e)() ? Bs.u : void 0)
+              pagePreviews: Cs
+            } = await Promise.all([ts.e(176), ts.e(99), ts.e(242), ts.e(266), ts.e(160), ts.e(269), ts.e(159), ts.e(102), ts.e(241), ts.e(101), ts.e(55), ts.e(268), ts.e(79)]).then((() => ts(55987)));
+            Cs().prefetch((0, fs.g)() ? fs.n : void 0)
           } catch (ss) {
             console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", ss)
           }
-          await Qs()
+          await us()
         }
-      }(), (0, Zs.loadWasmPreviews)()
+      }(), (0, As.loadWasmPreviews)()
     }
-    ds || (ds = !0, document.addEventListener("keydown", (ss => {
-      (0, zs.e)(ss, Xs)
-    }))), (0, Gs.f)() && (0, Ds.h)((() => {
-      (0, ts.c)() || (0, Zs.importClientLoad)().then((async ss => {
-        if ((0, ts.c)()) return;
-        const Ms = ss.startLoadAheadOfJoin(Us());
-        (0, is.c)((() => {
-          (0, ts.c)() || ss.probeWebgl2AheadOfJoin()
-        })), await Ms, (0, is.c)(Ws)
+    Ds || (Ds = !0, document.addEventListener("keydown", (ss => {
+      (0, ps.b)(ss, xs)
+    }))), (0, Xs.g)() && (0, Ms.f)((() => {
+      (0, ws.b)() || (0, As.importClientLoad)().then((async ss => {
+        if ((0, ws.b)()) return;
+        const Cs = ss.startLoadAheadOfJoin(Ss());
+        (0, Ts.d)((() => {
+          (0, ws.b)() || ss.probeWebgl2AheadOfJoin()
+        })), await Cs, (0, Ts.d)(ns)
       }), (ss => {
         console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", ss)
       }))
     }));
-    const Ts = Ys.d.get("router");
-    null === Ts ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function ss(Ms) {
-      if ((0, cs.g)(Ms.state.location.pathname)) return void(0, Zs.loadWasmPlay)().catch((() => {}));
-      const qs = Ms.subscribe((Ps => {
-        (0, cs.g)(Ps.location.pathname) && (qs(), (0, Es.f)().then((() => {
-          ss(Ms)
+    const Ls = Es.c.get("router");
+    null === Ls ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function ss(Cs) {
+      if ((0, ls.e)(Cs.state.location.pathname)) return void(0, As.loadWasmPlay)().catch((() => {}));
+      const ts = Cs.subscribe((ks => {
+        (0, ls.e)(ks.location.pathname) && (ts(), (0, vs.e)().then((() => {
+          ss(Cs)
         })))
       }))
-    }(Ts), (0, gs.e)(), (0, bs.b)();
-    const ls = (0, vs.c)((async function(ss, Ms) {
+    }(Ls), (0, Os.c)(), (0, Ps.d)();
+    const gs = (0, zs.c)((async function(ss, Cs) {
       let {
-        place: qs,
-        userContext: Ys,
-        direct: bs,
-        matchedAt: gs,
-        rematch: vs
+        place: ts,
+        userContext: Es,
+        direct: Ps,
+        matchedAt: Os,
+        rematch: zs
       } = ss;
-      const Fs = bs ? 1 / 0 : gs;
-      let zs;
+      const hs = Ps ? 1 / 0 : Os;
+      let ps;
       try {
-        zs = await (0, Zs.loadWasmPlay)()
-      } catch (Xs) {
-        return console.error("The wasm client did not load:", Xs), (0, os.s)({
+        ps = await (0, As.loadWasmPlay)()
+      } catch (xs) {
+        return console.error("The wasm client did not load:", xs), (0, qs.p)({
           websocketUrl: null
-        }), Ps.b.errorWithCode(String(Xs), as.h.CONNECT_TO_GAME_SERVER, {
-          error: Xs,
-          severity: Ms.aborted ? "low" : "medium",
-          PM: Ms.aborted
+        }), ks.e.errorWithCode(String(xs), os.j.CONNECT_TO_GAME_SERVER, {
+          error: xs,
+          severity: Cs.aborted ? "low" : "medium",
+          kC: Cs.aborted
         })
       }
-      return zs.playWasmGame({
-        userContext: Ys,
-        place: qs,
-        matchedAt: Fs,
-        rematch: vs
-      }, Ms)
+      return ps.playWasmGame({
+        userContext: Es,
+        place: ts,
+        matchedAt: hs,
+        rematch: zs
+      }, Cs)
     }));
 
-    function As() {
-      return (0, Zs.loadWasmPlay)().catch((() => {})), ls(...arguments)
+    function Us() {
+      return (0, As.loadWasmPlay)().catch((() => {})), gs(...arguments)
     }
   },
-  10937: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      importClientLoad: () => Xs,
-      loadWasmPlay: () => Bs,
-      loadWasmPlayAhead: () => Os,
-      loadWasmPreviews: () => is
+  11171: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      importClientLoad: () => xs,
+      loadWasmPlay: () => fs,
+      loadWasmPlayAhead: () => Hs,
+      loadWasmPreviews: () => Ts
     });
-    var Ps = qs(4989),
-      as = qs(3427),
-      Ys = qs(2694),
-      bs = qs(6013),
-      gs = qs(5353),
-      vs = qs(6038),
-      Fs = qs(10942);
-    let zs = null;
+    var ks = ts(5092),
+      os = ts(3455),
+      Es = ts(2708),
+      Ps = ts(6137),
+      Os = ts(5448),
+      zs = ts(6157),
+      hs = ts(11178);
+    let ps = null;
 
-    function Xs() {
-      return Promise.all([qs.e(99), qs.e(116), qs.e(142), qs.e(266), qs.e(160), qs.e(159), qs.e(271), qs.e(78)]).then((() => qs(44195)))
+    function xs() {
+      return Promise.all([ts.e(99), ts.e(116), ts.e(142), ts.e(266), ts.e(160), ts.e(159), ts.e(271), ts.e(78)]).then((() => ts(44226)))
     }
 
-    function ds() {
-      return Promise.all([qs.e(95), qs.e(99), qs.e(116), qs.e(142), qs.e(266), qs.e(160), qs.e(159), qs.e(241), qs.e(188), qs.e(268), qs.e(114), qs.e(255), qs.e(271), qs.e(83)]).then((() => qs(44217)))
+    function Ds() {
+      return Promise.all([ts.e(95), ts.e(99), ts.e(116), ts.e(142), ts.e(266), ts.e(160), ts.e(159), ts.e(241), ts.e(188), ts.e(268), ts.e(114), ts.e(255), ts.e(271), ts.e(83)]).then((() => ts(44257)))
     }
 
-    function os() {
-      Promise.all([qs.e(92), qs.e(96), qs.e(93), qs.e(97), qs.e(94), qs.e(95), qs.e(116), qs.e(113), qs.e(333), qs.e(334), qs.e(226), qs.e(306), qs.e(255), qs.e(60)]).then((() => qs(44345))).catch((() => {}))
+    function qs() {
+      Promise.all([ts.e(92), ts.e(96), ts.e(93), ts.e(97), ts.e(94), ts.e(95), ts.e(116), ts.e(113), ts.e(333), ts.e(334), ts.e(226), ts.e(306), ts.e(255), ts.e(60)]).then((() => ts(44401))).catch((() => {}))
     }
 
-    function Bs() {
-      return bs.b.cancelDownloadForJoin(), (0, gs.c)(), (0, as.e)(), (0, vs.g)(), (0, Ys.h)(), os(), Xs().then((ss => {
+    function fs() {
+      return Ps.d.cancelDownloadForJoin(), (0, Os.d)(), (0, os.d)(), (0, zs.c)(), (0, Es.h)(), qs(), xs().then((ss => {
         let {
-          startJoinLoad: Ms
+          startJoinLoad: Cs
         } = ss;
-        Ms()
-      }), (() => {})), zs ??= ds().then((ss => ((0, Fs.f)("phase_chunk"), ss.startWasmPlay(), (0, Fs.f)("phase_start"), ss.followPageUiPack((ss => {
-        Ps.b.showGamePack(ss)
+        Cs()
+      }), (() => {})), ps ??= Ds().then((ss => ((0, hs.f)("phase_chunk"), ss.startWasmPlay(), (0, hs.f)("phase_start"), ss.followPageUiPack((ss => {
+        ks.d.showGamePack(ss)
       })), ss)), (ss => {
-        throw zs = null, ss
-      })), zs
+        throw ps = null, ss
+      })), ps
     }
 
-    function Os() {
-      return os(), qs.e(135).then((() => qs(44394))).catch((() => {})), ds().then((() => {
-        (0, Fs.f)("phase_chunk")
+    function Hs() {
+      return qs(), ts.e(135).then((() => ts(44445))).catch((() => {})), Ds().then((() => {
+        (0, hs.f)("phase_chunk")
       }))
     }
 
-    function is() {
-      return ds().then((ss => {
+    function Ts() {
+      return Ds().then((ss => {
         ss.startWasmPreviews(), ss.prefetchWasmPreviews()
       }))
     }
   },
-  39587: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      e: () => Ys
+  39702: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => os,
+      d: () => Es
     });
-    var Ps = qs(60);
-    class as {
+    var ks = ts(49);
+    class os {
       constructor() {
         this.value = null, this.listeners = new Set
       }
@@ -1238,198 +1238,198 @@ export const modules = {
       }
     }
 
-    function Ys(ss) {
-      const [Ms, qs] = (0, Ps.useState)((() => ss.get()));
-      return (0, Ps.useEffect)((() => (qs(ss.get()), ss.subscribe((() => {
-        qs(ss.get())
-      })))), [ss]), Ms
+    function Es(ss) {
+      const [Cs, ts] = (0, ks.useState)((() => ss.get()));
+      return (0, ks.useEffect)((() => (ts(ss.get()), ss.subscribe((() => {
+        ts(ss.get())
+      })))), [ss]), Cs
     }
   },
-  39448: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => ds,
-      e: () => zs,
-      h: () => os,
-      l: () => Xs
+  39560: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ds,
+      g: () => ps,
+      i: () => qs,
+      k: () => xs
     });
-    var Ps = qs(450),
-      as = qs(1065),
-      Ys = qs(1075),
-      bs = qs(36);
-    const gs = {
+    var ks = ts(404),
+      os = ts(1007),
+      Es = ts(1020),
+      Ps = ts(21);
+    const Os = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      vs = "playSessionGameNameWithVariation",
-      Fs = "wasMatchmakePlayer";
+      zs = "playSessionGameNameWithVariation",
+      hs = "wasMatchmakePlayer";
 
-    function zs() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l;
-      (0, Ys.j)(ss, gs)
+    function ps() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m;
+      (0, Es.j)(ss, Os)
     }
 
-    function Xs() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).setItem(Fs, !0)
+    function xs() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m).setItem(hs, !0)
     }
 
-    function ds() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l;
-      return (0, Ys.b)(ss, gs)
+    function Ds() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m;
+      return (0, Es.e)(ss, Os)
     }
 
-    function os(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bs.l;
-      const qs = (0, Ys.b)(Ms, gs),
-        zs = function(ss) {
-          const Ms = ss.getItem(vs);
-          return "string" !== typeof Ms ? null : Ms
-        }(Ms),
-        Xs = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).getItem(Fs)
-        }(Ms);
-      let ds;
-      return ds = null !== qs && null !== zs && (0, Ys.f)(Ms, gs) && function(ss, Ms, qs) {
-          const as = (0, Ps.mc)(ss),
-            Ys = (0, Ps.mc)(Ms),
-            bs = (0, Ps.hc)(ss),
-            gs = (0, Ps.hc)(Ms);
-          return !(as !== Ys || !qs) || as === Ys && bs === gs
-        }(zs, ss, Xs) ? qs : (0, as.f)(), (0, Ys.n)(Ms, gs, ds), Ms.setItem(vs, ss),
+    function qs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.m;
+      const ts = (0, Es.e)(Cs, Os),
+        ps = function(ss) {
+          const Cs = ss.getItem(zs);
+          return "string" !== typeof Cs ? null : Cs
+        }(Cs),
+        xs = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m).getItem(hs)
+        }(Cs);
+      let Ds;
+      return Ds = null !== ts && null !== ps && (0, Es.i)(Cs, Os) && function(ss, Cs, ts) {
+          const os = (0, ks.mc)(ss),
+            Es = (0, ks.mc)(Cs),
+            Ps = (0, ks.ic)(ss),
+            Os = (0, ks.ic)(Cs);
+          return !(os !== Es || !ts) || os === Es && Ps === Os
+        }(ps, ss, xs) ? ts : (0, os.i)(), (0, Es.n)(Cs, Os, Ds), Cs.setItem(zs, ss),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bs.l).removeItem(Fs)
-        }(Ms), ds
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.m).removeItem(hs)
+        }(Cs), Ds
     }
   },
-  39439: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ws,
-      e: () => Es
+  39553: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ns,
+      g: () => vs
     });
-    var Ps = qs(782),
-      as = qs(110),
-      Ys = qs(1018),
-      bs = qs(774),
-      gs = qs(3353),
-      vs = qs(450),
-      Fs = qs(785),
-      zs = qs(1048),
-      Xs = qs(1087),
-      ds = qs(5872),
-      os = qs(90),
-      Bs = qs(830),
-      Os = qs(2114),
-      is = qs(800),
-      Ds = qs(39448),
-      ts = qs(36),
-      Gs = qs(1072),
-      Zs = qs(1027),
-      Us = qs(38915),
-      Qs = qs(1654);
+    var ks = ts(717),
+      os = ts(110),
+      Es = ts(966),
+      Ps = ts(715),
+      Os = ts(3379),
+      zs = ts(404),
+      hs = ts(720),
+      ps = ts(994),
+      xs = ts(1034),
+      Ds = ts(5963),
+      qs = ts(91),
+      fs = ts(763),
+      Hs = ts(2083),
+      Ts = ts(740),
+      Ms = ts(39560),
+      ws = ts(21),
+      Xs = ts(1016),
+      As = ts(968),
+      Ss = ts(39072),
+      us = ts(1619);
 
-    function Ws() {
-      var ss, Ms;
-      return [...null !== (ss = navigator.languages) && void 0 !== ss ? ss : [null !== (Ms = navigator.language) && void 0 !== Ms ? Ms : "none"], "en-gb"]
+    function ns() {
+      var ss, Cs;
+      return [...null !== (ss = navigator.languages) && void 0 !== ss ? ss : [null !== (Cs = navigator.language) && void 0 !== Cs ? Cs : "none"], "en-gb"]
     }
 
-    function Es(ss, Ms, qs, Es, cs) {
-      const Ss = (0, Ps.o)(Ms) ? (0, Ps.u)(Ms) : null,
-        ps = ss.isLoggedIn() && void 0 !== (0, as.b)(Ys.s, Bs.siteUsed) ? (0, Zs.f)() : null,
+    function vs(ss, Cs, ts, vs, ls) {
+      const Vs = (0, ks.j)(Cs) ? (0, ks.p)(Cs) : null,
+        Gs = ss.isLoggedIn() && void 0 !== (0, os.b)(Es.m, fs.siteUsed) ? (0, As.d)() : null,
         {
-          review: Hs
-        } = (0, Qs.e)(),
-        Ks = {
-          cookies: (0, Os.getAllCookiesForGameNameWithVariation)(Ms),
-          isMobile: (0, os.isMobile)(),
-          isUsingCustomGameTexturePack: null !== Ss && cs(Ss),
+          review: as
+        } = (0, us.b)(),
+        Fs = {
+          cookies: (0, Hs.getAllCookiesForGameNameWithVariation)(Cs),
+          isMobile: (0, qs.isMobile)(),
+          isUsingCustomGameTexturePack: null !== Vs && ls(Vs),
           generalCookies: {
-            joinDiscord: !!ts.h.getItem("DiscordPressed"),
-            newGo: ds.b,
+            joinDiscord: !!ws.i.getItem("DiscordPressed"),
+            newGo: Ds.c,
             ...ss.getMetricsCookies(),
-            trafficCode: Es,
-            compliance: os.compliance
+            trafficCode: vs,
+            compliance: qs.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, os.getBrowserName)(),
-            version: (0, os.getBrowserVersion)(),
+            name: (0, qs.getBrowserName)(),
+            version: (0, qs.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, os.getPlatformType)(),
-            deviceType: (0, is.c)()
+            platformType: (0, qs.getPlatformType)(),
+            deviceType: (0, Ts.e)()
           },
           isLoggedIn: ss.isLoggedIn(),
-          lobbyName: qs,
-          languages: Ws(),
-          version: bs.b,
-          siteUsed: Bs.siteUsed,
-          subsiteUsed: Bs.subsiteUsed,
-          playSessionId: (0, Ds.h)(Ms),
-          visitSessionId: (0, Gs.getVisitSessionId)(),
-          clientReason: zs.z.reason,
-          budgetBasis: (0, Us.e)(),
-          utcOffsetMinutes: (0, gs.d)(),
-          ...null !== Xs.m && {
-            diagClaim: Xs.m.claimId
+          lobbyName: ts,
+          languages: ns(),
+          version: Ps.e,
+          siteUsed: fs.siteUsed,
+          subsiteUsed: fs.subsiteUsed,
+          playSessionId: (0, Ms.i)(Cs),
+          visitSessionId: (0, Xs.getVisitSessionId)(),
+          clientReason: ps.t.reason,
+          budgetBasis: (0, Ss.g)(),
+          utcOffsetMinutes: (0, Os.g)(),
+          ...null !== xs.s && {
+            diagClaim: xs.s.claimId
           },
-          ...null !== ps && {
-            webGpuLoss: ps
+          ...null !== Gs && {
+            webGpuLoss: Gs
           },
-          ...null !== Hs && {
-            review: Hs
+          ...null !== as && {
+            review: as
           }
         };
-      return null !== Ss && (0, vs.cd)(Ss) ? (Ks.lobbyName = (0, Ps.m)(Ss, (0, Ps.q)(Ms), qs), {
-        roomName: `classic_${Fs.d}`,
-        joinOptions: Ks
+      return null !== Vs && (0, zs.dd)(Vs) ? (Fs.lobbyName = (0, ks.i)(Vs, (0, ks.n)(Cs), ts), {
+        roomName: `classic_${hs.e}`,
+        joinOptions: Fs
       }) : {
-        roomName: Ms,
-        joinOptions: Ks
+        roomName: Cs,
+        joinOptions: Fs
       }
     }
   },
-  39242: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ss
+  39378: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Vs
     });
-    var Ps = qs(39251),
-      as = qs(902),
-      Ys = qs(6575),
-      bs = qs(39255),
-      gs = qs(39263),
-      vs = qs(39336),
-      Fs = qs(39268),
-      zs = qs(462),
-      Xs = qs.n(zs),
-      ds = qs(2779),
-      os = qs(39329),
-      Bs = qs(28),
-      Os = qs(25),
-      is = qs(39273),
-      Ds = qs(39278),
-      ts = qs(39287),
-      Gs = qs(39292),
-      Zs = qs(39303),
-      Us = qs(39311),
-      Qs = qs(39320);
-    const Ws = new Set(["note"]);
-    const Es = {
-      stop: () => Es,
-      fade: () => Es,
-      rate: () => Es,
+    var ks = ts(39381),
+      os = ts(831),
+      Es = ts(6727),
+      Ps = ts(39390),
+      Os = ts(39399),
+      zs = ts(39471),
+      hs = ts(39407),
+      ps = ts(416),
+      xs = ts.n(ps),
+      Ds = ts(2808),
+      qs = ts(39467),
+      fs = ts(14),
+      Hs = ts(12),
+      Ts = ts(39414),
+      Ms = ts(39421),
+      ws = ts(39427),
+      Xs = ts(39432),
+      As = ts(39447),
+      Ss = ts(39456),
+      us = ts(39462);
+    const ns = new Set(["note"]);
+    const vs = {
+      stop: () => vs,
+      fade: () => vs,
+      rate: () => vs,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => Es,
-      setPannerAttr: () => Es,
-      setPosition: () => Es,
-      setMuffle: () => Es
+      setRelativeVolume: () => vs,
+      setPannerAttr: () => vs,
+      setPosition: () => vs,
+      setMuffle: () => vs
     };
-    class cs {
+    class ls {
       constructor(ss) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new vs.l, this._howl = (0, gs.countDecodesAs)(new Ys.Howl({
-          src: [...(0, Ps.r)(ss).src],
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new zs.h, this._howl = (0, Os.countDecodesAs)(new Es.Howl({
+          src: [...(0, ks.q)(ss).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
@@ -1437,69 +1437,69 @@ export const modules = {
       }
       play() {
         let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Ms = this._howl.play(bs.e);
-        ss && this._howl.loop(!0, Ms);
-        let qs = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Ms);
-        const Ps = {
+        const Cs = this._howl.play(Ps.b);
+        ss && this._howl.loop(!0, Cs);
+        let ts = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Cs);
+        const ks = {
           stop: () => {
             var ss;
-            return null === (ss = this.liveHowl()) || void 0 === ss || ss.stop(Ms), Ps
+            return null === (ss = this.liveHowl()) || void 0 === ss || ss.stop(Cs), ks
           },
-          fade: (ss, qs, as) => {
-            var Ys;
-            return null === (Ys = this.liveHowl()) || void 0 === Ys || Ys.fade(ss, qs, as, Ms), Ps
+          fade: (ss, ts, os) => {
+            var Es;
+            return null === (Es = this.liveHowl()) || void 0 === Es || Es.fade(ss, ts, os, Cs), ks
           },
           rate: ss => {
-            var qs;
-            return null === (qs = this.liveHowl()) || void 0 === qs || qs.rate(ss, Ms), Ps
+            var ts;
+            return null === (ts = this.liveHowl()) || void 0 === ts || ts.rate(ss, Cs), ks
           },
-          stopsAtOnce: () => this._howl.playing(Ms) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(Cs) && !this._howl._playLock,
           isAlive: () => {
-            const ss = this._howl._soundById(Ms);
+            const ss = this._howl._soundById(Cs);
             return !this._loadFailed && !!ss && !ss._ended
           },
-          getDurationMs: () => this._howl._soundById(Ms) ? 1e3 * this._howl.duration(Ms) / this._howl.rate(Ms) : 0,
-          getVolume: () => qs * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => qs,
+          getDurationMs: () => this._howl._soundById(Cs) ? 1e3 * this._howl.duration(Cs) / this._howl.rate(Cs) : 0,
+          getVolume: () => ts * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => ts,
           setRelativeVolume: ss => {
-            var as;
+            var os;
             if (ss > 1) throw new Error("Volume should be <= 1");
-            return qs = Os.d.get("soundOnFromAd") ? ss : 0, null === (as = this.liveHowl()) || void 0 === as || as.volume(Math.min(1, qs * this._volumeMultiplier.getTotalMultipliedVal()), Ms), Ps
+            return ts = Hs.c.get("soundOnFromAd") ? ss : 0, null === (os = this.liveHowl()) || void 0 === os || os.volume(Math.min(1, ts * this._volumeMultiplier.getTotalMultipliedVal()), Cs), ks
           },
           setPannerAttr: ss => {
             let {
-              coneInnerAngle: qs,
-              coneOuterAngle: as = 360,
-              coneOuterGain: Ys,
-              distanceModel: bs,
-              maxDistance: gs,
-              panningModel: vs,
-              refDistance: Fs,
-              rolloffFactor: zs
+              coneInnerAngle: ts,
+              coneOuterAngle: os = 360,
+              coneOuterGain: Es,
+              distanceModel: Ps,
+              maxDistance: Os,
+              panningModel: zs,
+              refDistance: hs,
+              rolloffFactor: ps
             } = ss;
             return this._setPannerAttr({
-              id: Ms,
-              coneInnerAngle: qs,
-              coneOuterAngle: as,
-              coneOuterGain: Ys,
-              distanceModel: bs,
-              maxDistance: gs,
-              panningModel: vs,
-              refDistance: Fs,
-              rolloffFactor: zs
-            }), Ps
+              id: Cs,
+              coneInnerAngle: ts,
+              coneOuterAngle: os,
+              coneOuterGain: Es,
+              distanceModel: Ps,
+              maxDistance: Os,
+              panningModel: zs,
+              refDistance: hs,
+              rolloffFactor: ps
+            }), ks
           },
           setPosition: ss => {
-            var qs;
-            return null === (qs = this.liveHowl()) || void 0 === qs || qs.pos(ss[2], ss[1], ss[0], Ms), Ps
+            var ts;
+            return null === (ts = this.liveHowl()) || void 0 === ts || ts.pos(ss[2], ss[1], ss[0], Cs), ks
           },
           setMuffle: ss => {
-            const qs = this.liveHowl();
-            return qs && (0, Qs.c)(qs, Ms, ss), Ps
+            const ts = this.liveHowl();
+            return ts && (0, us.c)(ts, Cs, ss), ks
           }
         };
-        return Ps
+        return ks
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1508,7 +1508,7 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, bs.f)(this._howl, (() => {
+        (0, Ps.e)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
@@ -1517,153 +1517,153 @@ export const modules = {
       }
       _setPannerAttr(ss) {
         let {
-          id: Ms,
-          coneInnerAngle: qs = 360,
-          coneOuterAngle: Ps = 360,
-          coneOuterGain: as = 0,
-          distanceModel: Ys = "inverse",
-          maxDistance: bs = 1e3,
-          panningModel: gs = "HRTF",
-          refDistance: vs = os.i,
-          rolloffFactor: Fs = 1
+          id: Cs,
+          coneInnerAngle: ts = 360,
+          coneOuterAngle: ks = 360,
+          coneOuterGain: os = 0,
+          distanceModel: Es = "inverse",
+          maxDistance: Ps = 1e3,
+          panningModel: Os = "HRTF",
+          refDistance: zs = qs.j,
+          rolloffFactor: hs = 1
         } = ss;
-        const zs = this.liveHowl();
-        if (null === zs) return;
-        zs.pannerAttr({
-          coneOuterAngle: Ps
-        }, Ms);
-        const Xs = {
-          coneInnerAngle: qs,
-          coneOuterAngle: Ps,
-          coneOuterGain: as,
-          distanceModel: Ys,
-          maxDistance: bs,
-          panningModel: gs,
-          refDistance: vs,
-          rolloffFactor: Fs
+        const ps = this.liveHowl();
+        if (null === ps) return;
+        ps.pannerAttr({
+          coneOuterAngle: ks
+        }, Cs);
+        const xs = {
+          coneInnerAngle: ts,
+          coneOuterAngle: ks,
+          coneOuterGain: os,
+          distanceModel: Es,
+          maxDistance: Ps,
+          panningModel: Os,
+          refDistance: zs,
+          rolloffFactor: hs
         };
-        zs.pannerAttr(Xs, Ms)
+        ps.pannerAttr(xs, Cs)
       }
     }
-    const Ss = new class {
+    const Vs = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new is.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Bs.l.subscribe("appManagerUpdated|soundVolume", (ss => {
-          const Ms = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const qs of Ms) qs.setGlobalVolume(ss)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Ts.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, fs.j.subscribe("appManagerUpdated|soundVolume", (ss => {
+          const Cs = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const ts of Cs) ts.setGlobalVolume(ss)
         }))
       }
-      play(ss, Ms) {
-        var qs;
-        let Ys, bs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (qs = (0, ds.h)()) || void 0 === qs ? void 0 : qs.iN,
-          gs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : os.h,
-          vs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : os.i,
-          zs = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var Bs;
-        (0, ds.h)() ? Ys = !!Array.isArray(bs) || (0, Fs.e)(bs) !== (null === (Bs = (0, ds.h)()) || void 0 === Bs ? void 0 : Bs.iN): Ys = !1;
-        const Os = (0, Ps.i)(ss),
-          Ds = this.loadSound(Ys ? this.spatialSounds : this.stereoSounds, ss);
-        if (!Ys) {
-          const ss = Ds.play(zs);
-          return ss.setRelativeVolume(Ms), ss
+      play(ss, Cs) {
+        var ts;
+        let Es, Ps = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (ts = (0, Ds.e)()) || void 0 === ts ? void 0 : ts.RY,
+          Os = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : qs.f,
+          zs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : qs.j,
+          ps = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var fs;
+        (0, Ds.e)() ? Es = !!Array.isArray(Ps) || (0, hs.b)(Ps) !== (null === (fs = (0, Ds.e)()) || void 0 === fs ? void 0 : fs.RY): Es = !1;
+        const Hs = (0, ks.i)(ss),
+          Ms = this.loadSound(Es ? this.spatialSounds : this.stereoSounds, ss);
+        if (!Es) {
+          const ss = Ms.play(ps);
+          return ss.setRelativeVolume(Cs), ss
         }
-        const ts = (0, ds.h)(),
-          Gs = Array.isArray(bs) ? bs : ts.pE.wG(bs),
-          Zs = ts.pE.wG(ts.iN);
-        if (!Gs || Xs().sqrDist(Gs, Zs) > gs * gs) return Es;
-        let Qs;
-        if (!zs) {
+        const ws = (0, Ds.e)(),
+          Xs = Array.isArray(Ps) ? Ps : ws.jF.cV(Ps),
+          As = ws.jF.cV(ws.RY);
+        if (!Xs || xs().sqrDist(Xs, As) > Os * Os) return vs;
+        let us;
+        if (!ps) {
           if (!this.spatialVoices.admit({
-              group: Ws.has(Os) ? null : (0, is.g)(ss),
-              loudness: (0, is.f)(Ms, Xs().Qz(Gs, Zs), vs),
+              group: ns.has(Hs) ? null : (0, Ts.g)(ss),
+              loudness: (0, Ts.f)(Cs, xs().kx(Xs, As), zs),
               startMs: performance.now(),
               getDurationMs: () => {
-                var ss, Ms;
-                return null !== (ss = null === (Ms = Qs) || void 0 === Ms ? void 0 : Ms.getDurationMs()) && void 0 !== ss ? ss : 0
+                var ss, Cs;
+                return null !== (ss = null === (Cs = us) || void 0 === Cs ? void 0 : Cs.getDurationMs()) && void 0 !== ss ? ss : 0
               },
               isAlive: () => {
-                var ss, Ms;
-                return null !== (ss = null === (Ms = Qs) || void 0 === Ms ? void 0 : Ms.isAlive()) && void 0 !== ss && ss
+                var ss, Cs;
+                return null !== (ss = null === (Cs = us) || void 0 === Cs ? void 0 : Cs.isAlive()) && void 0 !== ss && ss
               },
               canStop: () => {
-                var ss, Ms;
-                return null !== (ss = null === (Ms = Qs) || void 0 === Ms ? void 0 : Ms.stopsAtOnce()) && void 0 !== ss && ss
+                var ss, Cs;
+                return null !== (ss = null === (Cs = us) || void 0 === Cs ? void 0 : Cs.stopsAtOnce()) && void 0 !== ss && ss
               },
               stop: () => {
                 var ss;
-                null === (ss = Qs) || void 0 === ss || ss.stop()
+                null === (ss = us) || void 0 === ss || ss.stop()
               }
-            })) return Es
+            })) return vs
         }
-        return Qs = Ds.play(zs), Qs.setRelativeVolume(Ms), Qs.setPannerAttr({
-          refDistance: vs
-        }), Qs.setPosition([Gs[0], Gs[1] + as.f.Bi * as.f.playerEyeToHeightRatio, Gs[2]]), !zs && (0, Us.g)() && (0, Us.f)(Os, ss, Gs[0] - Zs[0], Gs[2] - Zs[2]), Qs
+        return us = Ms.play(ps), us.setRelativeVolume(Cs), us.setPannerAttr({
+          refDistance: zs
+        }), us.setPosition([Xs[0], Xs[1] + os.f.yM * os.f.playerEyeToHeightRatio, Xs[2]]), !ps && (0, Ss.h)() && (0, Ss.f)(Hs, ss, Xs[0] - As[0], Xs[2] - As[2]), us
       }
       preload(ss) {
-        const Ms = (0, Ps.n)(ss) ? [ss] : (0, Ps.t)(ss);
-        if (0 === Ms.length) throw new Error(`Invalid sound name ${ss} (no sound has it or starts with it)`);
-        for (const qs of Ms) this.loadSound(this.stereoSounds, qs)
+        const Cs = (0, ks.m)(ss) ? [ss] : (0, ks.t)(ss);
+        if (0 === Cs.length) throw new Error(`Invalid sound name ${ss} (no sound has it or starts with it)`);
+        for (const ts of Cs) this.loadSound(this.stereoSounds, ts)
       }
       preloadAtIdle(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gs.c;
-        const qs = ss.filter((ss => !this.idlePreloads.has(ss)));
-        for (const as of qs) this.idlePreloads.add(as);
-        const Ps = this.idlePreloadGeneration;
-        (0, ts.b)(qs, {
-          ...Ms,
-          PM: () => Ps !== this.idlePreloadGeneration,
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xs.b;
+        const ts = ss.filter((ss => !this.idlePreloads.has(ss)));
+        for (const os of ts) this.idlePreloads.add(os);
+        const ks = this.idlePreloadGeneration;
+        (0, ws.c)(ts, {
+          ...Cs,
+          kC: () => ks !== this.idlePreloadGeneration,
           fetchFile: ss => {
             this.idlePreloads.delete(ss);
             try {
               return this.preload(ss), Promise.resolve()
-            } catch (Ms) {
-              return Promise.reject(Ms)
+            } catch (Cs) {
+              return Promise.reject(Cs)
             }
           }
         })
       }
-      loadSound(ss, Ms) {
-        const qs = ss[Ms];
-        if (qs) return qs;
-        const as = this.makeSound(ss, Ms);
-        for (const bs of null !== (Ys = (0, Ps.o)(Ms)) && void 0 !== Ys ? Ys : []) {
-          var Ys;
-          ss[bs] || this.makeSound(ss, bs)
+      loadSound(ss, Cs) {
+        const ts = ss[Cs];
+        if (ts) return ts;
+        const os = this.makeSound(ss, Cs);
+        for (const Ps of null !== (Es = (0, ks.n)(Cs)) && void 0 !== Es ? Es : []) {
+          var Es;
+          ss[Ps] || this.makeSound(ss, Ps)
         }
-        return as
+        return os
       }
-      makeSound(ss, Ms) {
-        (0, Gs.g)(Ms);
-        const qs = new cs(Ms);
-        return qs.setGlobalVolume(Os.d.get("soundVolume")), ss[Ms] = qs, qs
+      makeSound(ss, Cs) {
+        (0, Xs.d)(Cs);
+        const ts = new ls(Cs);
+        return ts.setGlobalVolume(Hs.c.get("soundVolume")), ss[Cs] = ts, ts
       }
       freeSoundsAfterGame() {
-        (0, Zs.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, As.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
         for (const ss of [this.stereoSounds, this.spatialSounds])
-          for (const [Ms, qs] of Object.entries(ss)) !Ds.c.has((0, Ps.i)(Ms)) && qs.loaded() && (qs.unloadOnceIdle(), delete ss[Ms])
+          for (const [Cs, ts] of Object.entries(ss)) !Ms.d.has((0, ks.i)(Cs)) && ts.loaded() && (ts.unloadOnceIdle(), delete ss[Cs])
       }
     }
   },
-  38838: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      C: () => zs,
-      G: () => Xs,
-      H: () => Os,
-      J: () => is,
-      M: () => Ds,
-      O: () => Gs,
-      e: () => as,
-      h: () => os,
-      j: () => bs,
-      l: () => Bs,
-      p: () => ts,
-      q: () => ds,
-      u: () => Zs,
-      y: () => Ys
+  38996: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      C: () => xs,
+      D: () => Hs,
+      H: () => Ts,
+      J: () => Ms,
+      N: () => Xs,
+      e: () => os,
+      f: () => qs,
+      h: () => Ps,
+      l: () => fs,
+      n: () => ws,
+      q: () => Ds,
+      u: () => As,
+      x: () => Es,
+      z: () => ps
     });
-    var Ps = qs(2326);
-    const as = [{
+    var ks = ts(2291);
+    const os = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1680,68 +1680,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function Ys(ss) {
-      return (0, Ps.q)(ss.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function Es(ss) {
+      return (0, ks.v)(ss.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function bs(ss, Ms) {
+    function Ps(ss, Cs) {
       const {
-        numLines: qs,
-        charsPerLine: Ps
-      } = as[Ms];
-      return Us(ss, qs, Ps, !1)
+        numLines: ts,
+        charsPerLine: ks
+      } = os[Cs];
+      return Ss(ss, ts, ks, !1)
     }
-    const gs = 7 / 8,
-      vs = .25,
-      Fs = 8;
+    const Os = 7 / 8,
+      zs = .25,
+      hs = 8;
 
-    function zs(ss, Ms) {
+    function ps(ss, Cs) {
       return {
-        width: Math.min(ss, Fs) - 2 * vs,
-        height: Math.min(Ms, Fs) - 2 * vs
+        width: Math.min(ss, hs) - 2 * zs,
+        height: Math.min(Cs, hs) - 2 * zs
       }
     }
 
-    function Xs(ss, Ms, qs) {
-      const Ps = zs(ss, Ms),
+    function xs(ss, Cs, ts) {
+      const ks = ps(ss, Cs),
         {
-          numLines: Ys,
-          charsPerLine: bs
-        } = as[qs];
+          numLines: Es,
+          charsPerLine: Ps
+        } = os[ts];
       return {
-        numLines: Math.max(1, Math.floor(Ys / gs * Ps.height)),
-        charsPerLine: Math.max(1, Math.floor(bs * Ps.width))
+        numLines: Math.max(1, Math.floor(Es / Os * ks.height)),
+        charsPerLine: Math.max(1, Math.floor(Ps * ks.width))
       }
     }
 
-    function ds(ss, Ms, qs, Ps) {
+    function Ds(ss, Cs, ts, ks) {
       const {
-        numLines: as,
-        charsPerLine: Ys
-      } = Xs(qs, Ps, Ms);
-      return Us(ss, as, Ys, !1)
+        numLines: os,
+        charsPerLine: Es
+      } = xs(ts, ks, Cs);
+      return Ss(ss, os, Es, !1)
     }
-    const os = 32e3;
+    const qs = 32e3;
 
-    function Bs(ss) {
-      return ss.slice(0, os)
+    function fs(ss) {
+      return ss.slice(0, qs)
     }
-    const Os = 512e3,
-      is = 64,
-      Ds = Os;
+    const Hs = 512e3,
+      Ts = 64,
+      Ms = Hs;
 
-    function ts(ss, Ms) {
-      const qs = Math.max(0, Ds - Ms),
-        Ps = Math.min(Os, qs);
-      return ss.slice(0, Ps)
+    function ws(ss, Cs) {
+      const ts = Math.max(0, Ms - Cs),
+        ks = Math.min(Hs, ts);
+      return ss.slice(0, ks)
     }
-    const Gs = {
+    const Xs = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      Mg: {
+      vO: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1753,120 +1753,120 @@ export const modules = {
       }
     };
 
-    function Zs(ss, Ms) {
+    function As(ss, Cs) {
       const {
-        numLines: qs,
-        charsPerLine: Ps
-      } = Gs[Ms];
-      return Us(ss, qs, Ps, !1)
+        numLines: ts,
+        charsPerLine: ks
+      } = Xs[Cs];
+      return Ss(ss, ts, ks, !1)
     }
 
-    function Us(ss, Ms, qs, Ps, as) {
-      (as || Ps) && (ss = ss.slice(0, null !== as && void 0 !== as ? as : Ms * qs));
-      const Ys = ss.split("\n");
-      if (Ys.length > Ms && Ys.splice(Ms, Ys.length - Ms), !Ps)
-        for (let bs = 0; bs < Ys.length; bs++) {
-          const ss = Ys[bs];
-          ss.length > qs && (Ys[bs] = ss.substring(0, qs), Ys.length < Ms && Ys.splice(bs + 1, 0, ss.substring(qs)))
+    function Ss(ss, Cs, ts, ks, os) {
+      (os || ks) && (ss = ss.slice(0, null !== os && void 0 !== os ? os : Cs * ts));
+      const Es = ss.split("\n");
+      if (Es.length > Cs && Es.splice(Cs, Es.length - Cs), !ks)
+        for (let Ps = 0; Ps < Es.length; Ps++) {
+          const ss = Es[Ps];
+          ss.length > ts && (Es[Ps] = ss.substring(0, ts), Es.length < Cs && Es.splice(Ps + 1, 0, ss.substring(ts)))
         }
-      return Ys.join("\n")
+      return Es.join("\n")
     }
   },
-  39781: (ss, Ms, qs) => {
-    function Ps(ss, Ms) {
-      var qs, Ps, as, Ys, bs, gs, vs, Fs;
-      return ss.name === Ms.name && ((null === (qs = ss.attributes) || void 0 === qs || null === (Ps = qs.customAttributes) || void 0 === Ps ? void 0 : Ps.stackKey) === (null === (as = Ms.attributes) || void 0 === as || null === (Ys = as.customAttributes) || void 0 === Ys ? void 0 : Ys.stackKey) && (!0 !== (null === (bs = ss.attributes) || void 0 === bs || null === (gs = bs.customAttributes) || void 0 === gs ? void 0 : gs.unstackable) && !0 !== (null === (vs = Ms.attributes) || void 0 === vs || null === (Fs = vs.customAttributes) || void 0 === Fs ? void 0 : Fs.unstackable)))
+  39901: (ss, Cs, ts) => {
+    function ks(ss, Cs) {
+      var ts, ks, os, Es, Ps, Os, zs, hs;
+      return ss.name === Cs.name && ((null === (ts = ss.attributes) || void 0 === ts || null === (ks = ts.customAttributes) || void 0 === ks ? void 0 : ks.stackKey) === (null === (os = Cs.attributes) || void 0 === os || null === (Es = os.customAttributes) || void 0 === Es ? void 0 : Es.stackKey) && (!0 !== (null === (Ps = ss.attributes) || void 0 === Ps || null === (Os = Ps.customAttributes) || void 0 === Os ? void 0 : Os.unstackable) && !0 !== (null === (zs = Cs.attributes) || void 0 === zs || null === (hs = zs.customAttributes) || void 0 === hs ? void 0 : hs.unstackable)))
     }
-    qs.d(Ms, {
-      c: () => Ps
+    ts.d(Cs, {
+      e: () => ks
     })
   },
-  11390: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      g: () => Ys
+  11671: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => os,
+      e: () => Es
     });
-    var Ps = qs(11331);
-    const as = "Air",
-      Ys = Object.freeze(new Ps.d(as, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var ks = ts(11597);
+    const os = "Air",
+      Es = Object.freeze(new ks.e(os, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  39919: (ss, Ms, qs) => {
-    function Ps(ss) {
+  40022: (ss, Cs, ts) => {
+    function ks(ss) {
       return ss.includes("Leaf Bed")
     }
 
-    function as(ss) {
-      return / Bed(?: Head)?(?:\||$)/.test(ss) && !Ps(ss)
+    function os(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !ks(ss)
     }
 
-    function Ys(ss) {
+    function Es(ss) {
       return ss.includes(" Strongbed")
     }
 
-    function bs(ss) {
-      return Ps(ss) || as(ss) || Ys(ss)
+    function Ps(ss) {
+      return ks(ss) || os(ss) || Es(ss)
     }
-    qs.d(Ms, {
-      c: () => bs,
+    ts.d(Cs, {
       e: () => Ps,
-      g: () => Ys,
-      k: () => as
+      i: () => ks,
+      k: () => Es,
+      n: () => os
     })
   },
-  39914: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Fs
+  40020: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => hs
     });
-    var Ps = qs(39919),
-      as = qs(11282);
-    const Ys = [],
-      bs = [],
-      gs = [],
-      vs = [];
-    for (const zs of Object.keys(as.q))(0, Ps.e)(zs) ? Ys.push(zs) : (0, Ps.k)(zs) && bs.push(zs), (0, Ps.g)(zs) && gs.push(zs), (zs.includes(" Bed Head") || zs.includes(" Strongbed Head")) && vs.push(zs);
-    const Fs = {
-      leafBeds: Ys,
-      woolBeds: bs,
-      strongBeds: gs,
-      beds: [...Ys, ...bs, ...gs],
-      bedHeads: vs,
+    var ks = ts(40022),
+      os = ts(11557);
+    const Es = [],
+      Ps = [],
+      Os = [],
+      zs = [];
+    for (const ps of Object.keys(os.l))(0, ks.i)(ps) ? Es.push(ps) : (0, ks.n)(ps) && Ps.push(ps), (0, ks.k)(ps) && Os.push(ps), (ps.includes(" Bed Head") || ps.includes(" Strongbed Head")) && zs.push(ps);
+    const hs = {
+      leafBeds: Es,
+      woolBeds: Ps,
+      strongBeds: Os,
+      beds: [...Es, ...Ps, ...Os],
+      bedHeads: zs,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8162: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => bs,
-      g: () => as,
-      i: () => vs,
-      l: () => Ys,
-      m: () => Fs,
-      q: () => Ps,
-      t: () => gs
+  8381: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ps,
+      e: () => os,
+      h: () => zs,
+      l: () => Es,
+      n: () => hs,
+      q: () => ks,
+      t: () => Os
     });
-    let Ps = function(ss) {
+    let ks = function(ss) {
         return ss[ss.DEFAULT = 0] = "DEFAULT", ss[ss.BOAT = 1] = "BOAT", ss[ss.GLIDER = 2] = "GLIDER", ss[ss.BALLOON = 3] = "BALLOON", ss[ss.SLEEPING = 4] = "SLEEPING", ss[ss.RIDING_MOB = 5] = "RIDING_MOB", ss[ss.CAR = 6] = "CAR", ss[ss.HOVERCRAFT = 7] = "HOVERCRAFT", ss
       }({}),
-      as = function(ss) {
+      os = function(ss) {
         return ss[ss.WOOD = 0] = "WOOD", ss[ss.OBSIDIAN = 1] = "OBSIDIAN", ss[ss.SPEED = 2] = "SPEED", ss
       }({}),
-      Ys = function(ss) {
+      Es = function(ss) {
         return ss[ss.WOOD = 0] = "WOOD", ss[ss.IRON = 1] = "IRON", ss[ss.GOLD = 2] = "GOLD", ss[ss.DIAMOND = 3] = "DIAMOND", ss
       }({}),
-      bs = function(ss) {
+      Ps = function(ss) {
         return ss[ss.YELLOW = 0] = "YELLOW", ss[ss.WHITE = 1] = "WHITE", ss[ss.RED = 2] = "RED", ss[ss.PURPLE = 3] = "PURPLE", ss[ss.PINK = 4] = "PINK", ss[ss.ORANGE = 5] = "ORANGE", ss[ss.MAGENTA = 6] = "MAGENTA", ss[ss.LIME = 7] = "LIME", ss[ss.LIGHT_GRAY = 8] = "LIGHT_GRAY", ss[ss.LIGHT_BLUE = 9] = "LIGHT_BLUE", ss[ss.GREEN = 10] = "GREEN", ss[ss.GRAY = 11] = "GRAY", ss[ss.CYAN = 12] = "CYAN", ss[ss.BROWN = 13] = "BROWN", ss[ss.BLUE = 14] = "BLUE", ss[ss.BLACK = 15] = "BLACK", ss
       }({}),
-      gs = function(ss) {
+      Os = function(ss) {
         return ss[ss.ROTATION_1 = 0] = "ROTATION_1", ss[ss.ROTATION_2 = 1] = "ROTATION_2", ss[ss.ROTATION_3 = 2] = "ROTATION_3", ss[ss.ROTATION_4 = 3] = "ROTATION_4", ss
       }({}),
-      vs = function(ss) {
+      zs = function(ss) {
         return ss[ss.KART = 0] = "KART", ss[ss.OFF_ROADER = 1] = "OFF_ROADER", ss[ss.CAR = 2] = "CAR", ss[ss.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ss[ss.ARMORED_CAR = 4] = "ARMORED_CAR", ss[ss.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ss[ss.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ss[ss.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ss
       }({});
-    Ps.DEFAULT, Ps.BOAT, as.SPEED, Ps.GLIDER, Ys.DIAMOND, Ps.BALLOON, bs.BLACK, Ps.SLEEPING, gs.ROTATION_4, Ps.RIDING_MOB, Ps.CAR, vs.MOONSTONE_MINING_DRILL, Ps.HOVERCRAFT;
-    let Fs = function(ss) {
+    ks.DEFAULT, ks.BOAT, os.SPEED, ks.GLIDER, Es.DIAMOND, ks.BALLOON, Ps.BLACK, ks.SLEEPING, Os.ROTATION_4, ks.RIDING_MOB, ks.CAR, zs.MOONSTONE_MINING_DRILL, ks.HOVERCRAFT;
+    let hs = function(ss) {
       return ss[ss.NORMAL = 0] = "NORMAL", ss[ss.GLIDING = 1] = "GLIDING", ss[ss.FLOATING = 2] = "FLOATING", ss
     }({})
   },
-  36387: () => {}
+  36467: () => {}
 };
 Object.freeze(modules);
 for (const ss in modules) Object.freeze(modules[ss]);

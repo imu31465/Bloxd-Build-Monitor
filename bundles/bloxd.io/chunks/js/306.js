@@ -1,498 +1,498 @@
 export const id = 306;
 export const ids = [306];
 export const modules = {
-  44390: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys,
-      f: () => bs
+  44438: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Es,
+      f: () => Ps
     });
-    var Ps = qs(2389);
-    let as = !1;
+    var ks = ts(2360);
+    let os = !1;
 
-    function Ys() {
-      as = !0
+    function Es() {
+      os = !0
     }
 
-    function bs() {
-      as && (as = !1, (0, Ps.c)())
+    function Ps() {
+      os && (os = !1, (0, ks.d)())
     }
   },
-  44381: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => bs,
-      g: () => Ys,
-      j: () => gs
+  44430: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Ps,
+      f: () => Es,
+      g: () => Os
     });
-    var Ps = qs(44116),
-      as = qs(38999);
+    var ks = ts(44137),
+      os = ts(39159);
 
-    function Ys(ss) {
-      if (ss.queries.drawCensus() < Ps.wb.BYTES) return null;
-      const Ms = ss.memoryData(ss.scratch(), Ps.wb.BYTES, 4, "the draw census");
-      return null === Ms ? null : {
-        terrainOpaque: Ps.wb.terrainOpaque(Ms, 0),
-        terrainTransparent: Ps.wb.terrainTransparent(Ms, 0),
-        terrainPack: Ps.wb.terrainPack(Ms, 0),
-        earthSky: Ps.wb.earthSky(Ms, 0),
-        skyMeshes: Ps.wb.skyMeshes(Ms, 0),
-        regular: Ps.wb.regular(Ms, 0),
-        thin: Ps.wb.thin(Ms, 0),
-        line: Ps.wb.line(Ms, 0),
-        text: Ps.wb.text(Ms, 0),
-        particles: Ps.wb.particles(Ms, 0),
-        terrainParts: Ps.wb.terrainParts(Ms, 0),
-        terrainCompiling: Ps.wb.terrainCompiling(Ms, 0),
-        ringCopiesMax: Ps.wb.ringCopiesMax(Ms, 0),
-        ringBusyWrites: Ps.wb.ringBusyWrites(Ms, 0),
-        glCalls: Ps.wb.glCalls(Ms, 0),
-        glDraws: Ps.wb.glDraws(Ms, 0),
-        glBufferBinds: Ps.wb.glBufferBinds(Ms, 0),
-        glRangeBinds: Ps.wb.glRangeBinds(Ms, 0),
-        glAttributes: Ps.wb.glAttributes(Ms, 0),
-        glUniforms: Ps.wb.glUniforms(Ms, 0),
-        glBufferWrites: Ps.wb.glBufferWrites(Ms, 0),
-        glBufferBytes: Ps.wb.glBufferBytes(Ms, 0),
-        glTextureUploads: Ps.wb.glTextureUploads(Ms, 0),
-        glTextureBytes: Ps.wb.glTextureBytes(Ms, 0),
-        glPrograms: Ps.wb.glPrograms(Ms, 0),
-        glTextureBinds: Ps.wb.glTextureBinds(Ms, 0)
+    function Es(ss) {
+      if (ss.queries.drawCensus() < ks.Bb.BYTES) return null;
+      const Cs = ss.memoryData(ss.scratch(), ks.Bb.BYTES, 4, "the draw census");
+      return null === Cs ? null : {
+        terrainOpaque: ks.Bb.terrainOpaque(Cs, 0),
+        terrainTransparent: ks.Bb.terrainTransparent(Cs, 0),
+        terrainPack: ks.Bb.terrainPack(Cs, 0),
+        earthSky: ks.Bb.earthSky(Cs, 0),
+        skyMeshes: ks.Bb.skyMeshes(Cs, 0),
+        regular: ks.Bb.regular(Cs, 0),
+        thin: ks.Bb.thin(Cs, 0),
+        line: ks.Bb.line(Cs, 0),
+        text: ks.Bb.text(Cs, 0),
+        particles: ks.Bb.particles(Cs, 0),
+        terrainParts: ks.Bb.terrainParts(Cs, 0),
+        terrainCompiling: ks.Bb.terrainCompiling(Cs, 0),
+        ringCopiesMax: ks.Bb.ringCopiesMax(Cs, 0),
+        ringBusyWrites: ks.Bb.ringBusyWrites(Cs, 0),
+        glCalls: ks.Bb.glCalls(Cs, 0),
+        glDraws: ks.Bb.glDraws(Cs, 0),
+        glBufferBinds: ks.Bb.glBufferBinds(Cs, 0),
+        glRangeBinds: ks.Bb.glRangeBinds(Cs, 0),
+        glAttributes: ks.Bb.glAttributes(Cs, 0),
+        glUniforms: ks.Bb.glUniforms(Cs, 0),
+        glBufferWrites: ks.Bb.glBufferWrites(Cs, 0),
+        glBufferBytes: ks.Bb.glBufferBytes(Cs, 0),
+        glTextureUploads: ks.Bb.glTextureUploads(Cs, 0),
+        glTextureBytes: ks.Bb.glTextureBytes(Cs, 0),
+        glPrograms: ks.Bb.glPrograms(Cs, 0),
+        glTextureBinds: ks.Bb.glTextureBinds(Cs, 0)
       }
     }
 
-    function bs(ss) {
+    function Ps(ss) {
       const {
-        terrainOpaque: Ms,
-        terrainTransparent: qs,
-        earthSky: Ps,
-        skyMeshes: as,
-        regular: Ys,
-        thin: bs,
-        line: gs,
-        text: vs,
-        particles: Fs
+        terrainOpaque: Cs,
+        terrainTransparent: ts,
+        earthSky: ks,
+        skyMeshes: os,
+        regular: Es,
+        thin: Ps,
+        line: Os,
+        text: zs,
+        particles: hs
       } = ss;
-      return Ms + qs + Ps + as + Ys + bs + gs + vs + Fs
+      return Cs + ts + ks + os + Es + Ps + Os + zs + hs
     }
 
-    function gs() {
-      const ss = (0, as.k)();
+    function Os() {
+      const ss = (0, os.h)();
       return !0 === (null === ss || void 0 === ss ? void 0 : ss.isCoreRunning) ? function(ss) {
-        const Ms = Ys(ss);
-        if (null === Ms) return [];
+        const Cs = Es(ss);
+        if (null === Cs) return [];
         const {
-          terrainOpaque: qs,
-          terrainTransparent: Ps,
-          terrainPack: as,
-          earthSky: gs,
-          skyMeshes: vs,
-          regular: Fs,
-          thin: zs,
-          line: Xs,
-          text: ds,
-          particles: os
-        } = Ms;
+          terrainOpaque: ts,
+          terrainTransparent: ks,
+          terrainPack: os,
+          earthSky: Os,
+          skyMeshes: zs,
+          regular: hs,
+          thin: ps,
+          line: xs,
+          text: Ds,
+          particles: qs
+        } = Cs;
         return [{
           label: "Drawn",
-          value: `${bs(Ms)}`
+          value: `${Ps(Cs)}`
         }, {
           label: "Terrain",
-          value: `${qs} opaque / ${Ps} transparent (${as} shader pack)`
+          value: `${ts} opaque / ${ks} transparent (${os} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${Fs} / ${zs}`
+          value: `${hs} / ${ps}`
         }, {
           label: "Text / Lines",
-          value: `${ds} / ${Xs}`
+          value: `${Ds} / ${xs}`
         }, {
           label: "Sky / Particles",
-          value: `${gs+vs} / ${os}`
+          value: `${Os+zs} / ${qs}`
         }]
       }(ss.api) : []
     }
   },
-  44363: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Bs,
-      g: () => ds,
-      h: () => os
+  44410: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => fs,
+      h: () => Ds,
+      l: () => qs
     });
-    var Ps = qs(2395),
-      as = qs(1572),
-      Ys = qs(38999),
-      bs = qs(44153),
-      gs = qs(44156),
-      vs = qs(44171);
-    const Fs = new as.c;
-    let zs = !1;
+    var ks = ts(2366),
+      os = ts(1531),
+      Es = ts(39159),
+      Ps = ts(44166),
+      Os = ts(44172),
+      zs = ts(44191);
+    const hs = new os.b;
+    let ps = !1;
 
-    function Xs(ss) {
-      const Ms = (0, Ys.k)();
-      return null !== Ms && +ss === Ms.api.localId
+    function xs(ss) {
+      const Cs = (0, Es.h)();
+      return null !== Cs && +ss === Cs.api.localId
     }
 
-    function ds() {
-      zs || (zs = !0, (0, vs.j)(bs.o, (ss => {
-        var Ms, qs;
-        const Ps = (0, gs.f)(bs.o, ss);
-        if (!(0, gs.d)(Ps)) return;
-        const as = Ps;
-        Xs(as.Is) && os(as.ks, {
-          icon: as.tY,
-          level: as.ZY,
-          displayName: null !== (Ms = as.xs) && void 0 !== Ms ? Ms : null,
-          durationMs: null !== (qs = as.GY) && void 0 !== qs ? qs : null
+    function Ds() {
+      ps || (ps = !0, (0, zs.j)(Ps.j, (ss => {
+        var Cs, ts;
+        const ks = (0, Os.e)(Ps.j, ss);
+        if (!(0, Os.b)(ks)) return;
+        const os = ks;
+        xs(os.Ks) && qs(os.Rs, {
+          icon: os.ZE,
+          level: os.JE,
+          displayName: null !== (Cs = os.Ls) && void 0 !== Cs ? Cs : null,
+          durationMs: null !== (ts = os.QE) && void 0 !== ts ? ts : null
         })
-      })), (0, vs.j)(bs.R, (ss => {
-        const Ms = (0, gs.f)(bs.R, ss);
-        if (!(0, gs.d)(Ms)) return;
-        const qs = Ms;
-        Xs(qs.Is) && Ps.e.remove(qs.ks)
-      })), (0, vs.e)((() => {
-        Ps.e.clear()
+      })), (0, zs.j)(Ps.K, (ss => {
+        const Cs = (0, Os.e)(Ps.K, ss);
+        if (!(0, Os.b)(Cs)) return;
+        const ts = Cs;
+        xs(ts.Ks) && ks.b.remove(ts.Rs)
+      })), (0, zs.f)((() => {
+        ks.b.clear()
       })))
     }
 
-    function os(ss, Ms) {
-      Ps.e.update(ss, Ms), Fs.forEach((Ms => {
-        Ms(ss)
+    function qs(ss, Cs) {
+      ks.b.update(ss, Cs), hs.forEach((Cs => {
+        Cs(ss)
       }))
     }
-    const Bs = {
+    const fs = {
       localEffectUpdated: {
-        watch: ss => Fs.add(ss)
+        watch: ss => hs.add(ss)
       }
     }
   },
-  44365: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => zs
+  44416: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ps
     });
-    var Ps = qs(6512),
-      as = qs(6510),
-      Ys = qs(44160),
-      bs = qs(44171);
-    const gs = new Set(Ps.J),
-      vs = Ps.J.map((ss => (new TextEncoder).encode(ss))),
-      Fs = new Map;
+    var ks = ts(6665),
+      os = ts(6656),
+      Es = ts(44181),
+      Ps = ts(44191);
+    const Os = new Set(ks.K),
+      zs = ks.K.map((ss => (new TextEncoder).encode(ss))),
+      hs = new Map;
 
-    function zs(ss, Ms) {
-      var qs;
-      return null === (qs = Fs.get(ss)) || void 0 === qs ? void 0 : qs[Ms]
-    }(0, bs.j)(Ps.$b.NewOtherEntitySettings, (ss => {
-      ss.payloadKind === as.Bc.Msgpack && vs.some((Ms => function(ss, Ms) {
-        const qs = Ms[0];
-        for (let Ps = ss.indexOf(qs); - 1 !== Ps && Ps + Ms.length <= ss.length; Ps = ss.indexOf(qs, Ps + 1)) {
-          let qs = 1;
-          for (; qs < Ms.length && ss[Ps + qs] === Ms[qs];) qs++;
-          if (qs === Ms.length) return !0
+    function ps(ss, Cs) {
+      var ts;
+      return null === (ts = hs.get(ss)) || void 0 === ts ? void 0 : ts[Cs]
+    }(0, Ps.j)(ks.lc.NewOtherEntitySettings, (ss => {
+      ss.payloadKind === os.wc.Msgpack && zs.some((Cs => function(ss, Cs) {
+        const ts = Cs[0];
+        for (let ks = ss.indexOf(ts); - 1 !== ks && ks + Cs.length <= ss.length; ks = ss.indexOf(ts, ks + 1)) {
+          let ts = 1;
+          for (; ts < Cs.length && ss[ks + ts] === Cs[ts];) ts++;
+          if (ts === Cs.length) return !0
         }
         return !1
-      }(ss.payload, Ms))) && function(ss) {
+      }(ss.payload, Cs))) && function(ss) {
         if (null === ss || "object" !== typeof ss || null === ss.settings || "object" !== typeof ss.settings) return;
-        const Ms = String(ss.eId),
-          qs = ss.settings;
-        let Ps = Fs.get(Ms);
-        for (const as in qs) {
-          if (!gs.has(as)) continue;
-          const ss = qs[as];
-          null === ss || void 0 === ss ? Ps && delete Ps[as] : (Ps ??= {}, Ps[as] = ss)
+        const Cs = String(ss.eId),
+          ts = ss.settings;
+        let ks = hs.get(Cs);
+        for (const os in ts) {
+          if (!Os.has(os)) continue;
+          const ss = ts[os];
+          null === ss || void 0 === ss ? ks && delete ks[os] : (ks ??= {}, ks[os] = ss)
         }
-        Ps && Fs.set(Ms, Ps)
-      }((0, Ys.e)(ss.payload))
-    })), (0, bs.e)((() => {
-      Fs.clear()
+        ks && hs.set(Cs, ks)
+      }((0, Es.b)(ss.payload))
+    })), (0, Ps.f)((() => {
+      hs.clear()
     }))
   },
-  44354: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => os,
-      g: () => Fs,
-      i: () => Xs
+  44405: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => qs,
+      f: () => hs,
+      j: () => xs
     });
-    var Ps = qs(42112),
-      as = qs(2380),
-      Ys = qs(1572),
-      bs = qs(44153),
-      gs = qs(44156),
-      vs = qs(44171);
-    const Fs = new Ps.e;
-    let zs = {};
+    var ks = ts(42179),
+      os = ts(2354),
+      Es = ts(1531),
+      Ps = ts(44166),
+      Os = ts(44172),
+      zs = ts(44191);
+    const hs = new ks.d;
+    let ps = {};
 
-    function Xs(ss) {
-      return zs[ss]
+    function xs(ss) {
+      return ps[ss]
     }
-    const ds = new Ys.c;
+    const Ds = new Es.b;
 
-    function os(ss) {
-      return ds.add(ss)
+    function qs(ss) {
+      return Ds.add(ss)
     }
 
-    function Bs(ss) {
-      ds.callEach(ss, "a roster listener")
-    }(0, vs.j)(bs.Z, (ss => {
-      const Ms = (0, gs.f)(bs.Z, ss);
-      if (void 0 === Ms) return;
-      const qs = Ms.WM.some((ss => {
+    function fs(ss) {
+      Ds.callEach(ss, "a roster listener")
+    }(0, zs.j)(Ps.S, (ss => {
+      const Cs = (0, Os.e)(Ps.S, ss);
+      if (void 0 === Cs) return;
+      const ts = Cs.VC.some((ss => {
           let {
-            EM: Ms,
-            cM: qs
+            aC: Cs,
+            FC: ts
           } = ss;
-          return null !== qs && Fs.has(Ms) && Fs.getName(Ms) !== qs
+          return null !== ts && hs.has(Cs) && hs.getName(Cs) !== ts
         })),
         {
-          added: Ps,
-          removed: Ys,
-          settingChanges: vs
-        } = Fs.apply(Ms),
-        zs = new Set;
-      for (const as of vs)
-        for (const ss in as.settings) zs.add(ss);
-      const Xs = qs || Ps.length > 0 || Ys.length > 0;
-      (Xs || zs.has("hideNameSeed")) && function() {
+          added: ks,
+          removed: Es,
+          settingChanges: zs
+        } = hs.apply(Cs),
+        ps = new Set;
+      for (const os of zs)
+        for (const ss in os.settings) ps.add(ss);
+      const xs = ts || ks.length > 0 || Es.length > 0;
+      (xs || ps.has("hideNameSeed")) && function() {
         const ss = new Map;
-        for (const Ms of Fs.ids()) {
-          const qs = Fs.getName(Ms),
-            Ps = Fs.getSetting(Ms, "hideNameSeed");
-          void 0 !== qs && void 0 !== Ps && null !== Ps && ss.set(qs, Ps)
+        for (const Cs of hs.ids()) {
+          const ts = hs.getName(Cs),
+            ks = hs.getSetting(Cs, "hideNameSeed");
+          void 0 !== ts && void 0 !== ks && null !== ks && ss.set(ts, ks)
         }
-        as.c.replaceAll(ss)
-      }(), Bs({
+        os.c.replaceAll(ss)
+      }(), fs({
         kind: "roster",
-        members: Xs,
-        settings: zs
+        members: xs,
+        settings: ps
       })
-    })), (0, vs.j)(bs.O, (ss => {
-      const Ms = (0, gs.f)(bs.O, ss);
-      if (void 0 !== Ms) {
+    })), (0, zs.j)(Ps.I, (ss => {
+      const Cs = (0, Os.e)(Ps.I, ss);
+      if (void 0 !== Cs) {
         for (const {
-            yq: ss,
-            Cq: qs,
-            eq: Ps
+            jt: ss,
+            sk: ts,
+            Ck: ks
           }
-          of Ms) zs[ss] = {
-          ...zs[ss],
-          [qs]: Ps
+          of Cs) ps[ss] = {
+          ...ps[ss],
+          [ts]: ks
         };
-        Bs({
+        fs({
           kind: "cosmetics",
-          updates: Ms
+          updates: Cs
         })
       }
-    })), (0, vs.e)((() => {
-      Fs.clear(), zs = {}, as.c.clear(), Bs({
+    })), (0, zs.f)((() => {
+      hs.clear(), ps = {}, os.c.clear(), fs({
         kind: "reset",
         resume: !1
       })
-    })), (0, vs.h)((() => {
-      Fs.clear(), Bs({
+    })), (0, zs.g)((() => {
+      hs.clear(), fs({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  44374: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => ps,
-      h: () => is,
-      i: () => Is,
-      k: () => ks
+  44425: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Gs,
+      f: () => Ts,
+      i: () => bs,
+      m: () => cs
     });
-    var Ps = qs(1528),
-      as = qs(758),
-      Ys = qs(90),
-      bs = qs(6512),
-      gs = qs(44116),
-      vs = qs(44144),
-      Fs = qs(38999),
-      zs = qs(44365),
-      Xs = qs(44354),
-      ds = qs(44156),
-      os = qs(44171);
+    var ks = ts(1478),
+      os = ts(698),
+      Es = ts(91),
+      Ps = ts(6665),
+      Os = ts(44137),
+      zs = ts(44158),
+      hs = ts(39159),
+      ps = ts(44416),
+      xs = ts(44405),
+      Ds = ts(44172),
+      qs = ts(44191);
 
-    function Bs(ss) {
+    function fs(ss) {
       let {
-        deadEId: Ms,
-        killerEId: qs,
-        killerLifeformType: Ps,
-        withItem: as,
-        killstreak: Ys
+        deadEId: Cs,
+        killerEId: ts,
+        killerLifeformType: ks,
+        withItem: os,
+        killstreak: Es
       } = ss;
       return {
-        killer: Zs({
-          eId: qs,
-          lifeformType: Ps
+        killer: As({
+          eId: ts,
+          lifeformType: ks
         }),
-        victim: Zs({
-          eId: Ms
+        victim: As({
+          eId: Cs
         }),
-        withItem: as,
-        killstreak: Ys
+        withItem: os,
+        killstreak: Es
       }
     }
 
-    function Os(ss) {
+    function Hs(ss) {
       let {
-        killer: Ms,
-        victim: qs,
-        withItem: Ps
+        killer: Cs,
+        victim: ts,
+        withItem: ks
       } = ss;
       return {
-        killer: Zs(Ms),
-        victim: Zs(qs),
-        withItem: Ps,
+        killer: As(Cs),
+        victim: As(ts),
+        withItem: ks,
         killstreak: 0
       }
     }
 
-    function is(ss) {
-      Es && Ss((() => "killed" === ss.kind ? Bs(ss.body) : Os(ss.body)))
+    function Ts(ss) {
+      vs && Vs((() => "killed" === ss.kind ? fs(ss.body) : Hs(ss.body)))
     }
-    const Ds = "#2727f1",
-      ts = "#912c2c";
+    const Ms = "#2727f1",
+      ws = "#912c2c";
 
-    function Gs(ss, Ms) {
-      var qs;
-      return Xs.g.has(ss) ? null === (qs = Xs.g.getSettings(ss)) || void 0 === qs ? void 0 : qs[Ms] : (0, zs.c)(ss, Ms)
+    function Xs(ss, Cs) {
+      var ts;
+      return xs.f.has(ss) ? null === (ts = xs.f.getSettings(ss)) || void 0 === ts ? void 0 : ts[Cs] : (0, ps.e)(ss, Cs)
     }
 
-    function Zs(ss) {
-      var Ms, qs, bs, gs, zs;
+    function As(ss) {
+      var Cs, ts, Ps, Os, ps;
       let {
-        eId: ds,
-        name: os,
-        colour: Bs,
-        lifeformType: Os
+        eId: Ds,
+        name: qs,
+        colour: fs,
+        lifeformType: Hs
       } = ss;
-      if (void 0 === ds || null === ds || "" === ds) {
-        const ss = os || null;
+      if (void 0 === Ds || null === Ds || "" === Ds) {
+        const ss = qs || null;
         return {
           id: null,
           shownName: ss,
-          lifeformType: null === ss && null !== Os && void 0 !== Os ? Os : null,
-          colour: Bs || null,
+          lifeformType: null === ss && null !== Hs && void 0 !== Hs ? Hs : null,
+          colour: fs || null,
           local: !1,
           realName: null
         }
       }
-      const is = String(ds),
-        Zs = null === (Ms = (0, Fs.k)()) || void 0 === Ms ? void 0 : Ms.api,
-        Us = void 0 !== Zs && String(Zs.localId) === is,
-        Qs = null !== (qs = Xs.g.getName(is)) && void 0 !== qs ? qs : null,
-        Ws = null !== (bs = Gs(is, "hideNameSeed")) && void 0 !== bs ? bs : null;
-      let Es = null === Qs ? null : (0, Ps.e)(Qs, !Ys.featureFlags.canSeeRealPlayerNames, Ws) || null,
-        cs = null;
-      if (null === Es && void 0 !== Zs) {
-        const ss = Zs.getEntityType(is);
-        "Player" !== ss && (Es = (0, vs.f)(Zs, +is) || null), cs = as.o.includes(ss) ? ss : null
+      const Ts = String(Ds),
+        As = null === (Cs = (0, hs.h)()) || void 0 === Cs ? void 0 : Cs.api,
+        Ss = void 0 !== As && String(As.localId) === Ts,
+        us = null !== (ts = xs.f.getName(Ts)) && void 0 !== ts ? ts : null,
+        ns = null !== (Ps = Xs(Ts, "hideNameSeed")) && void 0 !== Ps ? Ps : null;
+      let vs = null === us ? null : (0, ks.d)(us, !Es.featureFlags.canSeeRealPlayerNames, ns) || null,
+        ls = null;
+      if (null === vs && void 0 !== As) {
+        const ss = As.getEntityType(Ts);
+        "Player" !== ss && (vs = (0, zs.j)(As, +Ts) || null), ls = os.i.includes(ss) ? ss : null
       }
       return {
-        id: is,
-        shownName: Es,
-        lifeformType: null === Es && null !== (gs = null !== (zs = cs) && void 0 !== zs ? zs : Os) && void 0 !== gs ? gs : null,
-        colour: Bs || Gs(is, "killfeedColour") || (Us ? Ds : ts),
-        local: Us,
-        realName: Qs
+        id: Ts,
+        shownName: vs,
+        lifeformType: null === vs && null !== (Os = null !== (ps = ls) && void 0 !== ps ? ps : Hs) && void 0 !== Os ? Os : null,
+        colour: fs || Xs(Ts, "killfeedColour") || (Ss ? Ms : ws),
+        local: Ss,
+        realName: us
       }
     }
-    const Us = 32;
-    let Qs = [],
-      Ws = null,
-      Es = !1,
-      cs = !1;
+    const Ss = 32;
+    let us = [],
+      ns = null,
+      vs = !1,
+      ls = !1;
 
-    function Ss(ss) {
-      null === Ws ? (Qs.length === Us && Qs.shift(), Qs.push(ss)) : Ws(ss())
+    function Vs(ss) {
+      null === ns ? (us.length === Ss && us.shift(), us.push(ss)) : ns(ss())
     }
 
-    function ps() {
-      cs || (cs = !0, (0, os.j)(bs.$b.PlayerKilled, (ss => {
-        const Ms = (0, ds.g)(ss);
-        (0, ds.d)(Ms) && Ss((() => Bs(Ms)))
-      })), (0, os.j)(bs.$b.CustomKillfeed, (ss => {
-        const Ms = (0, ds.g)(ss);
-        (0, ds.d)(Ms) && (0, ds.d)(Ms.killer) && (0, ds.d)(Ms.victim) && Ss((() => Os(Ms)))
-      })), (0, os.e)((() => {
-        Qs = []
+    function Gs() {
+      ls || (ls = !0, (0, qs.j)(Ps.lc.PlayerKilled, (ss => {
+        const Cs = (0, Ds.i)(ss);
+        (0, Ds.b)(Cs) && Vs((() => fs(Cs)))
+      })), (0, qs.j)(Ps.lc.CustomKillfeed, (ss => {
+        const Cs = (0, Ds.i)(ss);
+        (0, Ds.b)(Cs) && (0, Ds.b)(Cs.killer) && (0, Ds.b)(Cs.victim) && Vs((() => Hs(Cs)))
+      })), (0, qs.f)((() => {
+        us = []
       })))
     }
-    const Hs = Object.freeze([0, 0, 0]),
-      Ks = [0, 0, 0],
-      ns = [0, 0, 0],
-      Is = {
+    const as = Object.freeze([0, 0, 0]),
+      Fs = [0, 0, 0],
+      Bs = [0, 0, 0],
+      bs = {
         kill: {
           watch(ss) {
-            if (Es = !0, 0 === Qs.length) return Ws = ss, () => {
-              Es = !1, Ws = null
+            if (vs = !0, 0 === us.length) return ns = ss, () => {
+              vs = !1, ns = null
             };
-            const Ms = setTimeout((() => {
-              const Ms = Qs;
-              Qs = [], Ws = ss;
-              for (const Ps of Ms) try {
-                ss(Ps())
-              } catch (qs) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", qs)
+            const Cs = setTimeout((() => {
+              const Cs = us;
+              us = [], ns = ss;
+              for (const ks of Cs) try {
+                ss(ks())
+              } catch (ts) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", ts)
               }
             }), 0);
             return () => {
-              clearTimeout(Ms), Es = !1, Ws = null
+              clearTimeout(Cs), vs = !1, ns = null
             }
           }
         }
       },
-      ks = {
+      cs = {
         localPos() {
-          const ss = (0, Fs.k)();
-          if (null === ss) return Hs;
-          const Ms = ss.api.apiView;
-          for (let qs = 0; qs < 3; qs++) Ks[qs] = gs.u.localPos(Ms, 0, qs);
-          return Ks
+          const ss = (0, hs.h)();
+          if (null === ss) return as;
+          const Cs = ss.api.apiView;
+          for (let ts = 0; ts < 3; ts++) Fs[ts] = Os.z.localPos(Cs, 0, ts);
+          return Fs
         },
         targetedBlockPos() {
-          const ss = (0, Fs.k)();
-          if (null === ss || gs.u.targetBlockId(ss.api.apiView, 0) === gs.Qc) return null;
-          for (let Ms = 0; Ms < 3; Ms++) ns[Ms] = gs.u.targetBlock(ss.api.apiView, 0, Ms);
-          return ns
+          const ss = (0, hs.h)();
+          if (null === ss || Os.z.targetBlockId(ss.api.apiView, 0) === Os.Uc) return null;
+          for (let Cs = 0; Cs < 3; Cs++) Bs[Cs] = Os.z.targetBlock(ss.api.apiView, 0, Cs);
+          return Bs
         }
       }
   },
-  42112: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ps
+  42179: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks
     });
-    class Ps {
+    class ks {
       constructor() {
         this.members = new Map
       }
       apply(ss) {
-        const Ms = {
+        const Cs = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Ps of ss.WM) {
-          let ss = this.members.get(Ps.EM);
+        for (const ks of ss.VC) {
+          let ss = this.members.get(ks.aC);
           if (ss || (ss = {
               name: null,
               settings: {}
-            }, this.members.set(Ps.EM, ss), Ms.added.push(Ps.EM)), null !== Ps.cM && (ss.name = Ps.cM), null !== Ps.SM || Ps.pM.length > 0) {
-            const qs = null === Ps.SM ? {} : JSON.parse(Ps.SM);
-            Object.assign(ss.settings, qs);
-            for (const Ms of Ps.pM) delete ss.settings[Ms], qs[Ms] = void 0;
-            Ms.settingChanges.push({
-              playerId: Ps.EM,
-              settings: qs
+            }, this.members.set(ks.aC, ss), Cs.added.push(ks.aC)), null !== ks.FC && (ss.name = ks.FC), null !== ks.BC || ks.bC.length > 0) {
+            const ts = null === ks.BC ? {} : JSON.parse(ks.BC);
+            Object.assign(ss.settings, ts);
+            for (const Cs of ks.bC) delete ss.settings[Cs], ts[Cs] = void 0;
+            Cs.settingChanges.push({
+              playerId: ks.aC,
+              settings: ts
             })
           }
         }
-        for (const Ps of ss.HM) {
-          const ss = this.members.get(Ps);
-          var qs;
-          if (ss) this.members.delete(Ps), Ms.removed.push({
-            playerId: Ps,
-            name: null !== (qs = ss.name) && void 0 !== qs ? qs : void 0
+        for (const ks of ss.cC) {
+          const ss = this.members.get(ks);
+          var ts;
+          if (ss) this.members.delete(ks), Cs.removed.push({
+            playerId: ks,
+            name: null !== (ts = ss.name) && void 0 !== ts ? ts : void 0
           })
         }
-        return Ms
+        return Cs
       }
       has(ss) {
         return this.members.has(ss)
@@ -501,16 +501,16 @@ export const modules = {
         return [...this.members.keys()]
       }
       getName(ss) {
-        var Ms, qs;
-        return null !== (Ms = null === (qs = this.members.get(ss)) || void 0 === qs ? void 0 : qs.name) && void 0 !== Ms ? Ms : void 0
+        var Cs, ts;
+        return null !== (Cs = null === (ts = this.members.get(ss)) || void 0 === ts ? void 0 : ts.name) && void 0 !== Cs ? Cs : void 0
       }
       getSettings(ss) {
-        var Ms;
-        return null === (Ms = this.members.get(ss)) || void 0 === Ms ? void 0 : Ms.settings
+        var Cs;
+        return null === (Cs = this.members.get(ss)) || void 0 === Cs ? void 0 : Cs.settings
       }
-      getSetting(ss, Ms) {
-        var qs;
-        return null === (qs = this.members.get(ss)) || void 0 === qs ? void 0 : qs.settings[Ms]
+      getSetting(ss, Cs) {
+        var ts;
+        return null === (ts = this.members.get(ss)) || void 0 === ts ? void 0 : ts.settings[Cs]
       }
       clear() {
         this.members.clear()

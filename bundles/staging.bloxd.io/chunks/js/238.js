@@ -1,49 +1,49 @@
 export const id = 238;
 export const ids = [238];
 export const modules = {
-  36286: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      ALL_DEV_TOOLS: () => bs,
-      coreDevTools: () => Fs,
-      devTools: () => vs
+  36361: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      ALL_DEV_TOOLS: () => Ps,
+      coreDevTools: () => hs,
+      devTools: () => zs
     });
-    var Ps = qs(1048),
-      as = qs(1576),
-      Ys = qs(36294);
-    const bs = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function gs() {
+    var ks = ts(994),
+      os = ts(1540),
+      Es = ts(36368);
+    const Ps = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function Os() {
       const {
         noaDevTools: ss
-      } = await qs.e(296).then((() => qs(44539)));
+      } = await ts.e(296).then((() => ts(44593)));
       return ss
     }
-    const vs = new class {
+    const zs = new class {
         constructor() {
-          this.loadHost = gs, this.tools = bs
+          this.loadHost = Os, this.tools = Ps
         }
         setHost(ss) {
-          this.tools = null === ss ? bs : ss.tools, this.loadHost = null === ss ? gs : async () => ss
+          this.tools = null === ss ? Ps : ss.tools, this.loadHost = null === ss ? Os : async () => ss
         }
         supports(ss) {
           return this.tools.has(ss)
         }
-        async downloadScene(ss, Ms) {
-          const qs = await this.loadHost();
-          await qs.downloadScene(ss, Ms)
+        async downloadScene(ss, Cs) {
+          const ts = await this.loadHost();
+          await ts.downloadScene(ss, Cs)
         }
         async setAmbientLightIntensity(ss) {
-          const Ms = await this.loadHost();
-          await Ms.setAmbientLightIntensity(ss)
+          const Cs = await this.loadHost();
+          await Cs.setAmbientLightIntensity(ss)
         }
-        async capturePhoto(ss, Ms, qs) {
-          return (await this.loadHost()).capturePhoto(ss, Ms, qs)
+        async capturePhoto(ss, Cs, ts) {
+          return (await this.loadHost()).capturePhoto(ss, Cs, ts)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      Fs = {
-        tools: Ys.c,
+      hs = {
+        tools: Es.b,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -57,8 +57,8 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    Ps.J && vs.setHost(Fs), (0, as.P)((() => {
-      vs.setHost(Fs)
+    ks.G && zs.setHost(hs), (0, os.O)((() => {
+      zs.setHost(hs)
     }))
   }
 };

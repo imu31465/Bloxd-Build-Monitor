@@ -1,170 +1,170 @@
 export const id = 223;
 export const ids = [223];
 export const modules = {
-  42208: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => gs,
-      f: () => Ys
+  42277: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Os,
+      f: () => Es
     });
-    var Ps = qs(3220);
-    let as = null;
+    var ks = ts(3226);
+    let os = null;
 
-    function Ys(ss) {
-      return null !== as && ss === as
+    function Es(ss) {
+      return null !== os && ss === os
     }
 
-    function bs() {
-      this.vss = !1, this.stopPropagation = !1, this.Fss = !1, this.disabled = !1
+    function Ps() {
+      this.Hss = !1, this.stopPropagation = !1, this.Tss = !1, this.disabled = !1
     }
-    class gs {
-      constructor(ss, Ms) {
+    class Os {
+      constructor(ss, Cs) {
         this.version = "0.7.0";
-        var qs = Object.assign({}, new bs, Ms || {});
-        this.element = ss || document, this.vss = !!qs.vss, this.stopPropagation = !!qs.stopPropagation, this.Fss = !!qs.Fss, this.disabled = !!qs.disabled, this.filterEvents = (ss, Ms) => !0, this.ignoreEvent = ss => !1, this.down = new Ps.EventEmitter, this.up = new Ps.EventEmitter, this.state = {}, this.zss = {
+        var ts = Object.assign({}, new Ps, Cs || {});
+        this.element = ss || document, this.Hss = !!ts.Hss, this.stopPropagation = !!ts.stopPropagation, this.Tss = !!ts.Tss, this.disabled = !!ts.disabled, this.filterEvents = (ss, Cs) => !0, this.ignoreEvent = ss => !1, this.down = new ks.EventEmitter, this.up = new ks.EventEmitter, this.state = {}, this.Mss = {
           dx: 0,
           dy: 0,
-          cas: 0,
-          Sas: 0,
-          Kas: 0
+          Nos: 0,
+          jos: 0,
+          sEs: 0
         }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
           lastX: 0,
           lastY: 0,
           currID: null
-        }, "loading" !== document.readyState ? Fs(this) : document.addEventListener("DOMContentLoaded", (ss => {
-          Fs(this)
+        }, "loading" !== document.readyState ? hs(this) : document.addEventListener("DOMContentLoaded", (ss => {
+          hs(this)
         }), {
           once: !0
         })
       }
       bind(ss) {
-        for (var Ms = arguments.length, qs = new Array(Ms > 1 ? Ms - 1 : 0), Ps = 1; Ps < Ms; Ps++) qs[Ps - 1] = arguments[Ps];
-        qs.forEach((Ms => {
-          var qs = this._keyBindmap[Ms] || [];
-          qs.includes(ss) || (qs.push(ss), this._keyBindmap[Ms] = qs)
+        for (var Cs = arguments.length, ts = new Array(Cs > 1 ? Cs - 1 : 0), ks = 1; ks < Cs; ks++) ts[ks - 1] = arguments[ks];
+        ts.forEach((Cs => {
+          var ts = this._keyBindmap[Cs] || [];
+          ts.includes(ss) || (ts.push(ss), this._keyBindmap[Cs] = ts)
         })), this.state[ss] = !!this.state[ss], this.pressCount[ss] = this.pressCount[ss] || 0, this.releaseCount[ss] = this.releaseCount[ss] || 0
       }
       unbind(ss) {
-        for (var Ms in this._keyBindmap) {
-          var qs = this._keyBindmap[Ms],
-            Ps = qs.indexOf(ss);
-          Ps > -1 && qs.splice(Ps, 1)
+        for (var Cs in this._keyBindmap) {
+          var ts = this._keyBindmap[Cs],
+            ks = ts.indexOf(ss);
+          ks > -1 && ts.splice(ks, 1)
         }
       }
       getBindings() {
         var ss = {};
-        for (var Ms in this._keyBindmap) {
-          this._keyBindmap[Ms].forEach((qs => {
-            ss[qs] = ss[qs] || [], ss[qs].push(Ms)
+        for (var Cs in this._keyBindmap) {
+          this._keyBindmap[Cs].forEach((ts => {
+            ss[ts] = ss[ts] || [], ss[ts].push(Cs)
           }))
         }
         return ss
       }
-      iX() {
-        vs(this.zss), vs(this.pressCount), vs(this.releaseCount)
+      kD() {
+        zs(this.Mss), zs(this.pressCount), zs(this.releaseCount)
       }
     }
 
-    function vs(ss) {
-      for (var Ms in ss) ss[Ms] = 0
+    function zs(ss) {
+      for (var Cs in ss) ss[Cs] = 0
     }
 
-    function Fs(ss) {
-      window.addEventListener("keydown", is.bind(null, ss, !0), !1), window.addEventListener("keyup", is.bind(null, ss, !1), !1);
-      var Ms = {
+    function hs(ss) {
+      window.addEventListener("keydown", Ts.bind(null, ss, !0), !1), window.addEventListener("keyup", Ts.bind(null, ss, !1), !1);
+      var Cs = {
         passive: !0
       };
-      ss.element.addEventListener("touchstart", os.bind(void 0, ss), {
+      ss.element.addEventListener("touchstart", qs.bind(void 0, ss), {
         passive: !1
-      }), ss.element.addEventListener("touchend", Os.bind(void 0, ss), Ms), ss.element.addEventListener("mousedown", Ds.bind(null, ss, !0), Ms), window.document.addEventListener("mouseup", Ds.bind(null, ss, !1), Ms), ss.element.addEventListener("touchmove", ts.bind(null, ss), Ms), ss.element.addEventListener("mousemove", ts.bind(null, ss), Ms), window.PointerEvent, ss.element.addEventListener("wheel", Gs.bind(null, ss), Ms), ss.element.addEventListener("contextmenu", Zs.bind(null, ss), !1), window.addEventListener("blur", Ws.bind(null, ss), !1)
+      }), ss.element.addEventListener("touchend", Hs.bind(void 0, ss), Cs), ss.element.addEventListener("mousedown", Ms.bind(null, ss, !0), Cs), window.document.addEventListener("mouseup", Ms.bind(null, ss, !1), Cs), ss.element.addEventListener("touchmove", ws.bind(null, ss), Cs), ss.element.addEventListener("mousemove", ws.bind(null, ss), Cs), window.PointerEvent, ss.element.addEventListener("wheel", Xs.bind(null, ss), Cs), ss.element.addEventListener("contextmenu", As.bind(null, ss), !1), window.addEventListener("blur", ns.bind(null, ss), !1)
     }
-    var zs = 0,
-      Xs = 0,
-      ds = null;
+    var ps = 0,
+      xs = 0,
+      Ds = null;
 
-    function os(ss, Ms) {
-      Ms.preventDefault(), Bs(Ms)
+    function qs(ss, Cs) {
+      Cs.preventDefault(), fs(Cs)
     }
 
-    function Bs(ss) {
-      let Ms = !1;
-      for (let qs = 0; qs < ss.touches.length; ++qs)
-        if (ss.touches[qs].identifier === ds) {
-          Ms = !0;
+    function fs(ss) {
+      let Cs = !1;
+      for (let ts = 0; ts < ss.touches.length; ++ts)
+        if (ss.touches[ts].identifier === Ds) {
+          Cs = !0;
           break
-        } if (!Ms) {
-        const Ms = ss.changedTouches[0];
-        zs = Ms.clientX, Xs = Ms.clientY, ds = Ms.identifier
+        } if (!Cs) {
+        const Cs = ss.changedTouches[0];
+        ps = Cs.clientX, xs = Cs.clientY, Ds = Cs.identifier
       }
     }
 
-    function Os(ss, Ms) {
-      for (var qs = Ms.changedTouches, Ps = 0; Ps < qs.length; ++Ps) qs[Ps].identifier === ds && (ds = null)
+    function Hs(ss, Cs) {
+      for (var ts = Cs.changedTouches, ks = 0; ks < ts.length; ++ks) ts[ks].identifier === Ds && (Ds = null)
     }
 
-    function is(ss, Ms, qs) {
-      if (!ss.ignoreEvent(qs)) try {
-        Es(ss, qs), Ms && qs.isTrusted && !qs.repeat && ss._keyStates[qs.code] && cs(ss, qs.code)
+    function Ts(ss, Cs, ts) {
+      if (!ss.ignoreEvent(ts)) try {
+        vs(ss, ts), Cs && ts.isTrusted && !ts.repeat && ss._keyStates[ts.code] && ls(ss, ts.code)
       } finally {
-        Ss(qs.code, Ms, ss, qs)
+        Vs(ts.code, Cs, ss, ts)
       }
     }
 
-    function Ds(ss, Ms, qs) {
-      if (!ss.ignoreEvent(qs)) try {
-        Es(ss, qs)
+    function Ms(ss, Cs, ts) {
+      if (!ss.ignoreEvent(ts)) try {
+        vs(ss, ts)
       } finally {
-        ! function(ss, Ms, qs) {
-          if ("pointerId" in qs)
-            if (Ms) {
+        ! function(ss, Cs, ts) {
+          if ("pointerId" in ts)
+            if (Cs) {
               if (null !== ss._touches.currID) return;
-              ss._touches.currID = qs.pointerId
+              ss._touches.currID = ts.pointerId
             } else {
-              if (ss._touches.currID !== qs.pointerId) return;
+              if (ss._touches.currID !== ts.pointerId) return;
               ss._touches.currID = null
-            } var Ps = "button" in qs ? qs.button + 1 : 1;
-          Ss("Mouse" + Ps, Ms, ss, qs)
-        }(ss, Ms, qs)
+            } var ks = "button" in ts ? ts.button + 1 : 1;
+          Vs("Mouse" + ks, Cs, ss, ts)
+        }(ss, Cs, ts)
       }
     }
 
-    function ts(ss, Ms) {
-      var qs = Ms.movementX || Ms.mozMovementX || 0,
-        Ps = Ms.movementY || Ms.mozMovementY || 0;
-      if (Ms.touches && 0 === (qs | Ps)) {
-        var as = function(ss) {
-          Bs(ss);
-          for (let Ms = 0; Ms < ss.changedTouches.length; ++Ms)
-            if (ss.changedTouches[Ms].identifier == ds) {
-              const qs = ss.changedTouches[Ms],
-                Ps = [qs.clientX - zs, qs.clientY - Xs];
-              return zs = qs.clientX, Xs = qs.clientY, Ps
-            } return console.error(`Did not find touch id ${ds}`), [0, 0]
-        }(Ms);
-        qs = as[0], Ps = as[1]
+    function ws(ss, Cs) {
+      var ts = Cs.movementX || Cs.mozMovementX || 0,
+        ks = Cs.movementY || Cs.mozMovementY || 0;
+      if (Cs.touches && 0 === (ts | ks)) {
+        var os = function(ss) {
+          fs(ss);
+          for (let Cs = 0; Cs < ss.changedTouches.length; ++Cs)
+            if (ss.changedTouches[Cs].identifier == Ds) {
+              const ts = ss.changedTouches[Cs],
+                ks = [ts.clientX - ps, ts.clientY - xs];
+              return ps = ts.clientX, xs = ts.clientY, ks
+            } return console.error(`Did not find touch id ${Ds}`), [0, 0]
+        }(Cs);
+        ts = os[0], ks = os[1]
       }
-      ss.zss.dx += qs, ss.zss.dy += Ps
+      ss.Mss.dx += ts, ss.Mss.dy += ks
     }
 
-    function Gs(ss, Ms) {
-      Es(ss, Ms);
-      var qs = 1;
-      switch (Ms.deltaMode) {
+    function Xs(ss, Cs) {
+      vs(ss, Cs);
+      var ts = 1;
+      switch (Cs.deltaMode) {
         case 0:
-          qs = 1;
+          ts = 1;
           break;
         case 1:
-          qs = 12;
+          ts = 12;
           break;
         case 2:
-          qs = ss.element.clientHeight || window.innerHeight
+          ts = ss.element.clientHeight || window.innerHeight
       }
-      ss.zss.cas += (Ms.deltaX || 0) * qs, ss.zss.Sas += (Ms.deltaY || 0) * qs, ss.zss.Kas += (Ms.deltaZ || 0) * qs
+      ss.Mss.Nos += (Cs.deltaX || 0) * ts, ss.Mss.jos += (Cs.deltaY || 0) * ts, ss.Mss.sEs += (Cs.deltaZ || 0) * ts
     }
 
-    function Zs(ss, Ms) {
-      if (!ss.Fss) return Ms.preventDefault(), !1
+    function As(ss, Cs) {
+      if (!ss.Tss) return Cs.preventDefault(), !1
     }
-    var Us = {
+    var Ss = {
       AltLeft: "altKey",
       AltRight: "altKey",
       ControlLeft: "ctrlKey",
@@ -175,13 +175,13 @@ export const modules = {
       MetaRight: "metaKey"
     };
 
-    function Qs(ss, Ms) {
-      return !!ss[Us[Ms]] || ("AltRight" === Ms || "ControlLeft" === Ms) && "function" === typeof ss.getModifierState && !0 === ss.getModifierState("AltGraph")
+    function us(ss, Cs) {
+      return !!ss[Ss[Cs]] || ("AltRight" === Cs || "ControlLeft" === Cs) && "function" === typeof ss.getModifierState && !0 === ss.getModifierState("AltGraph")
     }
 
-    function Ws(ss, Ms) {
-      for (var qs in ss._modifiersHeldThroughBlur = {}, Us) ss._keyStates[qs] && (ss._modifiersHeldThroughBlur[qs] = !0);
-      Ms && Ms.isTrusted && function() {
+    function ns(ss, Cs) {
+      for (var ts in ss._modifiersHeldThroughBlur = {}, Ss) ss._keyStates[ts] && (ss._modifiersHeldThroughBlur[ts] = !0);
+      Cs && Cs.isTrusted && function() {
         try {
           return window.self !== window.top
         } catch (ss) {
@@ -189,214 +189,214 @@ export const modules = {
         }
       }() && (clearTimeout(ss._blurRelease), ss._blurRelease = setTimeout((function() {
         if (!document.hasFocus())
-          for (var Ms in ss._modifiersHeldThroughBlur = {}, ss._keyStates) ss._keyStates[Ms] && !/^Mouse\d/.test(Ms) && cs(ss, Ms)
+          for (var Cs in ss._modifiersHeldThroughBlur = {}, ss._keyStates) ss._keyStates[Cs] && !/^Mouse\d/.test(Cs) && ls(ss, Cs)
       }), 0))
     }
 
-    function Es(ss, Ms) {
-      var qs = ss._modifiersHeldThroughBlur;
-      if (qs && Ms.isTrusted && document.hasFocus())
-        for (var Ps in qs) delete qs[Ps], ss._keyStates[Ps] && Ps !== Ms.code && (Qs(Ms, Ps) || cs(ss, Ps))
+    function vs(ss, Cs) {
+      var ts = ss._modifiersHeldThroughBlur;
+      if (ts && Cs.isTrusted && document.hasFocus())
+        for (var ks in ts) delete ts[ks], ss._keyStates[ks] && ks !== Cs.code && (us(Cs, ks) || ls(ss, ks))
     }
 
-    function cs(ss, Ms) {
-      const qs = {
-          code: Ms,
+    function ls(ss, Cs) {
+      const ts = {
+          code: Cs,
           preventDefault: () => {},
           stopPropagation: () => {}
         },
-        Ps = as;
-      as = qs;
+        ks = os;
+      os = ts;
       try {
-        Ss(Ms, !1, ss, qs)
+        Vs(Cs, !1, ss, ts)
       } finally {
-        as = Ps
+        os = ks
       }
     }
 
-    function Ss(ss, Ms, qs, Ps) {
-      var as = qs._keyBindmap[ss];
-      as && (ps(qs._keyStates[ss], Ms) && (qs._keyStates[ss] = Ms, as.forEach((ss => {
-        (!qs.filterEvents || qs.filterEvents(Ps, ss)) && function(ss, Ms, qs, Ps) {
-          var as = Ms ? qs.pressCount : qs.releaseCount;
-          as[ss] = (as[ss] || 0) + 1;
-          var Ys = qs._bindPressCount[ss] || 0;
-          (Ys += Ms ? 1 : -1) < 0 && (Ys = 0);
-          qs._bindPressCount[ss] = Ys;
-          var bs = qs.state[ss];
-          if (ps(bs, Ys)) {
-            qs.state[ss] = Ys > 0;
-            var gs = Ms ? qs.down : qs.up;
-            qs.disabled || gs.emit(ss, Ps)
+    function Vs(ss, Cs, ts, ks) {
+      var os = ts._keyBindmap[ss];
+      os && (Gs(ts._keyStates[ss], Cs) && (ts._keyStates[ss] = Cs, os.forEach((ss => {
+        (!ts.filterEvents || ts.filterEvents(ks, ss)) && function(ss, Cs, ts, ks) {
+          var os = Cs ? ts.pressCount : ts.releaseCount;
+          os[ss] = (os[ss] || 0) + 1;
+          var Es = ts._bindPressCount[ss] || 0;
+          (Es += Cs ? 1 : -1) < 0 && (Es = 0);
+          ts._bindPressCount[ss] = Es;
+          var Ps = ts.state[ss];
+          if (Gs(Ps, Es)) {
+            ts.state[ss] = Es > 0;
+            var Os = Cs ? ts.down : ts.up;
+            ts.disabled || Os.emit(ss, ks)
           }
-        }(ss, Ms, qs, Ps)
-      }))), "button" in Ps || (qs.vss && !Ps.defaultPrevented && Ps.preventDefault(), qs.stopPropagation && Ps.stopPropagation()))
+        }(ss, Cs, ts, ks)
+      }))), "button" in ks || (ts.Hss && !ks.defaultPrevented && ks.preventDefault(), ts.stopPropagation && ks.stopPropagation()))
     }
 
-    function ps(ss, Ms) {
-      return ss ? !Ms : Ms
+    function Gs(ss, Cs) {
+      return ss ? !Cs : Cs
     }
   },
-  39653: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Os,
-      h: () => is
+  39768: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Hs,
+      d: () => Ts
     });
-    var Ps = qs(60),
-      as = qs(1777),
-      Ys = qs(2431),
-      bs = qs(39645),
-      gs = qs(766),
-      vs = qs(1345),
-      Fs = qs.n(vs),
-      zs = qs(1552);
-    const Xs = [ds()];
+    var ks = ts(49),
+      os = ts(1762),
+      Es = ts(2418),
+      Ps = ts(39761),
+      Os = ts(707),
+      zs = ts(1325),
+      hs = ts.n(zs),
+      ps = ts(1516);
+    const xs = [Ds()];
 
-    function ds() {
+    function Ds() {
       return {
         source: null,
         direction: null,
-        q_: null,
+        N_: null,
         timeout: void 0,
         writtenAngle: null
       }
     }
 
-    function os(ss) {
-      return Xs.find((Ms => null !== Ms.source && Ms.source === ss))
+    function qs(ss) {
+      return xs.find((Cs => null !== Cs.source && Cs.source === ss))
     }
 
-    function Bs(ss) {
-      clearTimeout(ss.timeout), ss.source = null, ss.direction = null, ss.writtenAngle = null, ss.q_ && (ss.q_.style.rotate = "")
+    function fs(ss) {
+      clearTimeout(ss.timeout), ss.source = null, ss.direction = null, ss.writtenAngle = null, ss.N_ && (ss.N_.style.rotate = "")
     }
-    const Os = (0, Ps.memo)((function() {
-      const [, ss] = (0, Ps.useReducer)((ss => ss + 1), 0);
-      return (0, as.f)("damagedByOtherPlayer", (Ms => {
+    const Hs = (0, ks.memo)((function() {
+      const [, ss] = (0, ks.useReducer)((ss => ss + 1), 0);
+      return (0, os.e)("damagedByOtherPlayer", (Cs => {
         let {
-          Ua: qs,
-          direction: Ps
-        } = Ms;
-        const as = qs || "nonDirectional",
-          Ys = function(ss) {
-            var Ms;
-            const qs = null !== (Ms = os(ss)) && void 0 !== Ms ? Ms : Xs.find((ss => null === ss.source));
-            if (qs) return qs;
-            const Ps = {
+          ro: ts,
+          direction: ks
+        } = Cs;
+        const os = ts || "nonDirectional",
+          Es = function(ss) {
+            var Cs;
+            const ts = null !== (Cs = qs(ss)) && void 0 !== Cs ? Cs : xs.find((ss => null === ss.source));
+            if (ts) return ts;
+            const ks = {
               source: null,
               direction: null,
-              q_: null,
+              N_: null,
               timeout: void 0,
               writtenAngle: null
             };
-            return Xs.push(Ps), Ps
-          }(as);
-        clearTimeout(Ys.timeout), Ys.source = as, Ys.direction = Ps, Ys.timeout = setTimeout((() => {
-          Bs(Ys), ss()
+            return xs.push(ks), ks
+          }(os);
+        clearTimeout(Es.timeout), Es.source = os, Es.direction = ks, Es.timeout = setTimeout((() => {
+          fs(Es), ss()
         }), 800), ss()
-      })), (0, Ys.c)("kill", (Ms => {
+      })), (0, Es.c)("kill", (Cs => {
         let {
-          killer: qs,
-          victim: Ps
-        } = Ms;
-        const as = qs.local && os(Ps.id);
-        as && (Bs(as), ss())
-      })), (0, Ps.useEffect)((() => {
-        const ss = (0, bs.i)("turnDamageIndicators", is);
+          killer: ts,
+          victim: ks
+        } = Cs;
+        const os = ts.local && qs(ks.id);
+        os && (fs(os), ss())
+      })), (0, ks.useEffect)((() => {
+        const ss = (0, Ps.g)("turnDamageIndicators", Ts);
         return () => {
-          ss(), Xs.forEach(Bs)
+          ss(), xs.forEach(fs)
         }
-      }), []), (0, zs.jsx)("div", {
+      }), []), (0, ps.jsx)("div", {
         className: "DirectionalDamage",
-        children: Xs.map(((ss, Ms) => (0, zs.jsx)("div", {
-          ref: Ms => {
-            ss.q_ = Ms
+        children: xs.map(((ss, Cs) => (0, ps.jsx)("div", {
+          ref: Cs => {
+            ss.N_ = Cs
           },
-          className: Fs()("DamageIndicator", {
-            DamageIndicatorFullCircle: (0, gs.F)(ss.direction),
+          className: hs()("DamageIndicator", {
+            DamageIndicatorFullCircle: (0, Os.N)(ss.direction),
             DamageIndicatorIdle: null === ss.source
           })
-        }, Ms)))
+        }, Cs)))
       })
     }));
 
-    function is(ss) {
-      for (const Ms of Xs) {
-        if (null === Ms.source || (0, gs.F)(Ms.direction)) continue;
-        const qs = Ms.direction - ss;
-        qs !== Ms.writtenAngle && (Ms.writtenAngle = qs, Ms.q_.style.rotate = `${qs}rad`)
+    function Ts(ss) {
+      for (const Cs of xs) {
+        if (null === Cs.source || (0, Os.N)(Cs.direction)) continue;
+        const ts = Cs.direction - ss;
+        ts !== Cs.writtenAngle && (Cs.writtenAngle = ts, Cs.N_.style.rotate = `${ts}rad`)
       }
     }
   },
-  39658: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => ps,
-      e: () => cs
+  39776: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Gs,
+      d: () => ls
     });
-    var Ps = qs(60),
-      as = qs(25),
-      Ys = qs(39645),
-      bs = qs(39661),
-      gs = qs(39311),
-      vs = qs(39494),
-      Fs = qs(2375),
-      zs = qs(2431),
-      Xs = qs(1552);
-    const ds = 20 * Math.PI / 180,
-      os = new Map,
-      Bs = 25 * Math.PI / 180,
-      Os = Array.from({
+    var ks = ts(49),
+      os = ts(12),
+      Es = ts(39761),
+      Ps = ts(39778),
+      Os = ts(39456),
+      zs = ts(39599),
+      hs = ts(2347),
+      ps = ts(2418),
+      xs = ts(1516);
+    const Ds = 20 * Math.PI / 180,
+      qs = new Map,
+      fs = 25 * Math.PI / 180,
+      Hs = Array.from({
         length: 6
       }, (() => ({
         kind: null,
         direction: 0,
         shownAt: 0,
-        q_: null,
+        N_: null,
         fade: null,
         timeout: void 0,
         writtenAngle: null,
         away: !1
       })));
-    let is = null,
-      Ds = null,
-      ts = [];
-    const Gs = 2;
+    let Ts = null,
+      Ms = null,
+      ws = [];
+    const Xs = 2;
 
-    function Zs(ss) {
-      const Ms = "combat" === ss.kind || "explosion" === ss.kind,
-        qs = null !== Ds && null !== ss.writtenAngle && function(ss, Ms, qs, Ps) {
-          const as = Ms.width / 3.8,
-            Ys = (Ps ? .7 : .35) * as + 1,
-            bs = (Ps ? .175 : .1) * as + 1,
-            gs = Ms.width / 2 - bs,
-            vs = Math.sin(ss),
-            Fs = Math.cos(ss),
-            zs = Ms.left + Ms.width / 2 + vs * gs,
-            Xs = Ms.top + Ms.height / 2 - Fs * gs,
-            ds = Math.abs(Fs) * Ys + Math.abs(vs) * bs,
-            os = Math.abs(vs) * Ys + Math.abs(Fs) * bs;
-          return qs.some((ss => zs + ds > ss.left - Gs && zs - ds < ss.right + Gs && Xs + os > ss.top - Gs && Xs - os < ss.bottom + Gs))
-        }(ss.writtenAngle, Ds, ts, Ms);
-      qs !== ss.away && ss.q_ && (ss.away = qs, ss.q_.classList.toggle("SoundCueAway", qs))
+    function As(ss) {
+      const Cs = "combat" === ss.kind || "explosion" === ss.kind,
+        ts = null !== Ms && null !== ss.writtenAngle && function(ss, Cs, ts, ks) {
+          const os = Cs.width / 3.8,
+            Es = (ks ? .7 : .35) * os + 1,
+            Ps = (ks ? .175 : .1) * os + 1,
+            Os = Cs.width / 2 - Ps,
+            zs = Math.sin(ss),
+            hs = Math.cos(ss),
+            ps = Cs.left + Cs.width / 2 + zs * Os,
+            xs = Cs.top + Cs.height / 2 - hs * Os,
+            Ds = Math.abs(hs) * Es + Math.abs(zs) * Ps,
+            qs = Math.abs(zs) * Es + Math.abs(hs) * Ps;
+          return ts.some((ss => ps + Ds > ss.left - Xs && ps - Ds < ss.right + Xs && xs + qs > ss.top - Xs && xs - qs < ss.bottom + Xs))
+        }(ss.writtenAngle, Ms, ws, Cs);
+      ts !== ss.away && ss.N_ && (ss.away = ts, ss.N_.classList.toggle("SoundCueAway", ts))
     }
-    let Us = 0;
+    let Ss = 0;
 
-    function Qs(ss) {
-      var Ms;
-      clearTimeout(ss.timeout), null === (Ms = ss.fade) || void 0 === Ms || Ms.cancel(), ss.fade = null, ss.kind = null, ss.writtenAngle = null, ss.away = !1, ss.q_ && (ss.q_.className = "SoundCue SoundCueIdle", ss.q_.style.rotate = "")
+    function us(ss) {
+      var Cs;
+      clearTimeout(ss.timeout), null === (Cs = ss.fade) || void 0 === Cs || Cs.cancel(), ss.fade = null, ss.kind = null, ss.writtenAngle = null, ss.away = !1, ss.N_ && (ss.N_.className = "SoundCue SoundCueIdle", ss.N_.style.rotate = "")
     }
 
-    function Ws(ss, Ms) {
-      var qs, Ps, as;
-      const Ys = performance.now();
-      if (Math.abs((0, bs.C)(Us, Ms)) < ds || Ys - (null !== (qs = os.get(ss)) && void 0 !== qs ? qs : -1 / 0) < 250) return;
-      os.set(ss, Ys), null === (Ps = is) || void 0 === Ps || Ps();
-      const gs = function(ss, Ms) {
-          const qs = Os.find((qs => qs.kind === ss && Math.abs((0, bs.C)(qs.direction, Ms)) < Bs));
-          if (qs) return qs;
-          return Os.find((ss => null === ss.kind)) || Os.reduce(((ss, Ms) => Ms.shownAt < ss.shownAt ? Ms : ss))
-        }(ss, Ms),
-        vs = gs.q_;
-      vs && (clearTimeout(gs.timeout), null === (as = gs.fade) || void 0 === as || as.cancel(), gs.kind = ss, gs.direction = Ms, gs.shownAt = Ys, vs.className = `SoundCue SoundCue-${ss}`, gs.away = !1, Es(gs, Us), Zs(gs), gs.fade = vs.animate([{
+    function ns(ss, Cs) {
+      var ts, ks, os;
+      const Es = performance.now();
+      if (Math.abs((0, Ps.C)(Ss, Cs)) < Ds || Es - (null !== (ts = qs.get(ss)) && void 0 !== ts ? ts : -1 / 0) < 250) return;
+      qs.set(ss, Es), null === (ks = Ts) || void 0 === ks || ks();
+      const Os = function(ss, Cs) {
+          const ts = Hs.find((ts => ts.kind === ss && Math.abs((0, Ps.C)(ts.direction, Cs)) < fs));
+          if (ts) return ts;
+          return Hs.find((ss => null === ss.kind)) || Hs.reduce(((ss, Cs) => Cs.shownAt < ss.shownAt ? Cs : ss))
+        }(ss, Cs),
+        zs = Os.N_;
+      zs && (clearTimeout(Os.timeout), null === (os = Os.fade) || void 0 === os || os.cancel(), Os.kind = ss, Os.direction = Cs, Os.shownAt = Es, zs.className = `SoundCue SoundCue-${ss}`, Os.away = !1, vs(Os, Ss), As(Os), Os.fade = zs.animate([{
         opacity: 1
       }, {
         opacity: 1,
@@ -406,119 +406,119 @@ export const modules = {
       }], {
         duration: 1200,
         fill: "forwards"
-      }), gs.timeout = setTimeout((() => {
-        Qs(gs)
+      }), Os.timeout = setTimeout((() => {
+        us(Os)
       }), 1200))
     }
 
-    function Es(ss, Ms) {
-      const qs = ss.direction - Ms;
-      qs !== ss.writtenAngle && ss.q_ && (ss.writtenAngle = qs, ss.q_.style.rotate = `${qs}rad`, Zs(ss))
+    function vs(ss, Cs) {
+      const ts = ss.direction - Cs;
+      ts !== ss.writtenAngle && ss.N_ && (ss.writtenAngle = ts, ss.N_.style.rotate = `${ts}rad`, As(ss))
     }
 
-    function cs(ss) {
-      Us = ss;
-      for (const Ms of Os) null !== Ms.kind && Es(Ms, ss)
+    function ls(ss) {
+      Ss = ss;
+      for (const Cs of Hs) null !== Cs.kind && vs(Cs, ss)
     }
-    const Ss = (0, Ps.memo)((function() {
-        const ss = (0, Ps.useRef)(null);
-        return (0, Ps.useEffect)((() => {
-          const Ms = ss.current,
-            qs = () => {
+    const Vs = (0, ks.memo)((function() {
+        const ss = (0, ks.useRef)(null);
+        return (0, ks.useEffect)((() => {
+          const Cs = ss.current,
+            ts = () => {
               const {
                 anywhere: ss,
-                boxes: qs
-              } = (0, vs.d)();
-              Ms.classList.toggle("SoundDirectionsHidden", ss), Ds = Ms.getBoundingClientRect(), ts = qs;
-              for (const Ms of Os) Zs(Ms)
+                boxes: ts
+              } = (0, zs.e)();
+              Cs.classList.toggle("SoundDirectionsHidden", ss), Ms = Cs.getBoundingClientRect(), ws = ts;
+              for (const Cs of Hs) As(Cs)
             };
-          let Ps = 0;
-          const as = () => {
-            cancelAnimationFrame(Ps), Ps = requestAnimationFrame((() => {
-              Ps = requestAnimationFrame(qs)
+          let ks = 0;
+          const os = () => {
+            cancelAnimationFrame(ks), ks = requestAnimationFrame((() => {
+              ks = requestAnimationFrame(ts)
             }))
           };
-          qs(), is = qs, window.addEventListener("resize", as);
-          const Ys = (0, vs.j)(qs),
-            bs = new ResizeObserver(qs);
-          return bs.observe(Ms), () => {
-            bs.disconnect(), Ys(), window.removeEventListener("resize", as), cancelAnimationFrame(Ps), is = null, Ds = null, ts = []
+          ts(), Ts = ts, window.addEventListener("resize", os);
+          const Es = (0, zs.h)(ts),
+            Ps = new ResizeObserver(ts);
+          return Ps.observe(Cs), () => {
+            Ps.disconnect(), Es(), window.removeEventListener("resize", os), cancelAnimationFrame(ks), Ts = null, Ms = null, ws = []
           }
-        }), []), (0, Ps.useEffect)((() => {
-          const ss = (0, Ys.i)("turnSoundCues", cs),
-            Ms = (0, gs.c)(Ws);
+        }), []), (0, ks.useEffect)((() => {
+          const ss = (0, Es.g)("turnSoundCues", ls),
+            Cs = (0, Os.e)(ns);
           return () => {
-            Ms(), ss(), Os.forEach(Qs), os.clear()
+            Cs(), ss(), Hs.forEach(us), qs.clear()
           }
-        }), []), (0, Xs.jsx)("div", {
+        }), []), (0, xs.jsx)("div", {
           ref: ss,
           className: "SoundDirections",
-          children: Os.map(((ss, Ms) => (0, Xs.jsx)("div", {
-            ref: Ms => {
-              ss.q_ = Ms
+          children: Hs.map(((ss, Cs) => (0, xs.jsx)("div", {
+            ref: Cs => {
+              ss.N_ = Cs
             },
             className: "SoundCue SoundCueIdle"
-          }, Ms)))
+          }, Cs)))
         })
       })),
-      ps = (0, Ps.memo)((function() {
+      Gs = (0, ks.memo)((function() {
         const {
           clientEscMenuOptions: ss
-        } = (0, as.p)(["clientEscMenuOptions"]);
-        return ss.showSoundDirections ? (0, Xs.jsxs)(Xs.Fragment, {
-          children: [(0, Xs.jsx)(Ss, {}), (0, Xs.jsx)(Hs, {})]
+        } = (0, os.j)(["clientEscMenuOptions"]);
+        return ss.showSoundDirections ? (0, xs.jsxs)(xs.Fragment, {
+          children: [(0, xs.jsx)(Vs, {}), (0, xs.jsx)(as, {})]
         }) : null
       })),
-      Hs = (0, Ps.memo)((function() {
-        const [ss, Ms] = (0, Ps.useState)((() => {
+      as = (0, ks.memo)((function() {
+        const [ss, Cs] = (0, ks.useState)((() => {
           var ss;
-          return null === (ss = Fs.gameBridge.latest("localPlayerAlive")) || void 0 === ss || ss
+          return null === (ss = hs.gameBridge.latest("localPlayerAlive")) || void 0 === ss || ss
         }));
-        return (0, zs.c)("localPlayerAliveSet", Ms), (0, vs.f)(!ss), null
+        return (0, ps.c)("localPlayerAliveSet", Cs), (0, zs.g)(!ss), null
       }))
   },
-  39494: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs,
-      f: () => gs,
-      j: () => Fs
+  39599: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => zs,
+      g: () => Os,
+      h: () => hs
     });
-    var Ps = qs(60);
-    const as = new Set,
-      Ys = new Set;
+    var ks = ts(49);
+    const os = new Set,
+      Es = new Set;
 
-    function bs() {
-      for (const ss of Ys) ss()
+    function Ps() {
+      for (const ss of Es) ss()
     }
 
-    function gs(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, Ps.useEffect)((() => ss ? function() {
+    function Os(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, ks.useEffect)((() => ss ? function() {
         const ss = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return as.add(ss), bs(), () => {
-          as.delete(ss) && bs()
+        return os.add(ss), Ps(), () => {
+          os.delete(ss) && Ps()
         }
-      }(Ms) : void 0), [ss, Ms]), (0, Ps.useEffect)((() => {
-        ss && bs()
-      }), [ss, qs])
+      }(Cs) : void 0), [ss, Cs]), (0, ks.useEffect)((() => {
+        ss && Ps()
+      }), [ss, ts])
     }
 
-    function vs() {
+    function zs() {
       const ss = [];
       for (const {
-          element: qs
+          element: ts
         }
-        of as) {
-        var Ms;
-        if (null === qs) return {
+        of os) {
+        var Cs;
+        if (null === ts) return {
           anywhere: !0,
           boxes: []
         };
-        const Ps = null === (Ms = qs.current) || void 0 === Ms ? void 0 : Ms.getBoundingClientRect();
-        Ps && Ps.width > 0 && ss.push(Ps)
+        const ks = null === (Cs = ts.current) || void 0 === Cs ? void 0 : Cs.getBoundingClientRect();
+        ks && ks.width > 0 && ss.push(ks)
       }
       return {
         anywhere: !1,
@@ -526,98 +526,98 @@ export const modules = {
       }
     }
 
-    function Fs(ss) {
-      return Ys.add(ss), () => {
-        Ys.delete(ss)
+    function hs(ss) {
+      return Es.add(ss), () => {
+        Es.delete(ss)
       }
     }
   },
-  39474: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => as,
-      f: () => Ys
+  39584: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => os,
+      c: () => Es
     });
-    let Ps = !1;
+    let ks = !1;
 
-    function as() {
-      return Ps
+    function os() {
+      return ks
     }
 
-    function Ys(ss) {
-      return Ps !== ss && (Ps = ss, !0)
+    function Es(ss) {
+      return ks !== ss && (ks = ss, !0)
     }
   },
-  44189: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      startPadGameplay: () => Us
+  44220: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      startPadGameplay: () => Ss
     });
-    qs(44079);
-    var Ps = qs(44084),
-      as = qs(2875),
-      Ys = qs(25),
-      bs = qs(42167),
-      gs = qs(2762),
-      vs = qs(42191),
-      Fs = qs(28),
-      zs = qs(2779),
-      Xs = qs(41489),
-      ds = qs(10808),
-      os = qs(44092);
-    const Bs = {
+    ts(44103);
+    var ks = ts(44109),
+      os = ts(2908),
+      Es = ts(12),
+      Ps = ts(42233),
+      Os = ts(2785),
+      zs = ts(42259),
+      hs = ts(14),
+      ps = ts(2808),
+      xs = ts(41535),
+      Ds = ts(11046),
+      qs = ts(44112);
+    const fs = {
       yawRadPerSec: 0,
       pitchRadPerSec: 0
     };
-    var Os = qs(44111),
-      is = qs(10790),
-      Ds = qs(42199);
-    const ts = ss => ss.padSneakToggled || !!Ys.d.get("clientEscMenuOptions").crouchIsToggle && ss.crouchToggled,
-      Gs = () => {
+    var Hs = ts(44130),
+      Ts = ts(11018),
+      Ms = ts(42268);
+    const ws = ss => ss.padSneakToggled || !!Es.c.get("clientEscMenuOptions").crouchIsToggle && ss.crouchToggled,
+      Xs = () => {
         const ss = (() => {
-          const ss = (0, ds.e)();
-          let Ms = Bs;
-          const qs = new os.d;
-          let Ps = !1,
-            as = 0;
-          const Ys = () => {
-            const qs = performance.now(),
-              Ys = 0 === as ? 0 : qs - as;
-            if (as = qs, !Ps) return ss.discardPending(), null;
-            const bs = (0, os.s)(Ms, Ys),
-              gs = ss.drainLookDelta(),
-              vs = (0, Xs.f)();
+          const ss = (0, Ds.e)();
+          let Cs = fs;
+          const ts = new qs.b;
+          let ks = !1,
+            os = 0;
+          const Es = () => {
+            const ts = performance.now(),
+              Es = 0 === os ? 0 : ts - os;
+            if (os = ts, !ks) return ss.discardPending(), null;
+            const Ps = (0, qs.l)(Cs, Es),
+              Os = ss.drainLookDelta(),
+              zs = (0, xs.e)();
             return {
-              Sy: (bs.Sy + gs.Sy) * vs,
-              Iy: (bs.Iy + gs.Iy) * vs
+              gJ: (Ps.gJ + Os.gJ) * zs,
+              WJ: (Ps.WJ + Os.WJ) * zs
             }
           };
           return {
-            update: (ss, as, bs, gs) => {
-              ss.camera.qMs !== Ys && (ss.camera.qMs = Ys), Ps = !0, Ms = (0, os.t)(qs, as, bs, gs, performance.now())
+            update: (ss, os, Ps, Os) => {
+              ss.camera.hCs !== Es && (ss.camera.hCs = Es), ks = !0, Cs = (0, qs.p)(ts, os, Ps, Os, performance.now())
             },
             release: () => {
-              Ps = !1, Ms = Bs, qs.reset()
+              ks = !1, Cs = fs, ts.reset()
             },
             uninstall: ss => {
-              ss.camera.qMs === Ys && (ss.camera.qMs = null)
+              ss.camera.hCs === Es && (ss.camera.hCs = null)
             }
           }
         })();
         return {
-          update: (Ms, qs, Ps) => {
-            ss.update((0, zs.h)(), Ms, qs, Ps)
+          update: (Cs, ts, ks) => {
+            ss.update((0, ps.e)(), Cs, ts, ks)
           },
           release: ss.release,
           uninstall: () => {
-            const Ms = (0, zs.h)();
-            Ms && ss.uninstall(Ms)
+            const Cs = (0, ps.e)();
+            Cs && ss.uninstall(Cs)
           }
         }
       };
-    var Zs = qs(44109);
-    qs(40733), qs(10678);
-    qs(10697).e;
-    const Us = () => {
-      const ss = (0, Zs.b)((() => {
+    var As = ts(44124);
+    ts(40762), ts(10919);
+    ts(10936).d;
+    const Ss = () => {
+      const ss = (0, As.e)((() => {
           const ss = {
             x: 0,
             y: 0,
@@ -630,24 +630,24 @@ export const modules = {
             sprintHeld: !1
           };
           return {
-            bodies: () => (0, bs.b)(),
-            look: Gs(),
-            move: (Ms, qs) => {
-              const Ps = (0, zs.h)(),
-                as = Ps.pE.QYs();
-              if (ss.x = Ms.x, ss.y = Ms.y, ss.magnitude = Ms.magnitude, ss.headingOffset = Ms.headingOffset, ss.jumpHeld = Ms.jumpHeld, Ms.jumpPressed && (ss.jumpPressedSinceTick = !0), ss.running = Ms.running, ss.sprintHeld = Ms.sprintHeld, qs) {
-                const Ms = (0, Os.h)({
-                  ...qs,
-                  descending: Ps.pE.Zas(Ps.iN).shouldIgnoreCrouchingSpeedReduction(),
-                  canCrouch: !!Ps.eZ.canCrouch,
-                  toggled: ts(as)
+            bodies: () => (0, Ps.d)(),
+            look: Xs(),
+            move: (Cs, ts) => {
+              const ks = (0, ps.e)(),
+                os = ks.jF.iEs();
+              if (ss.x = Cs.x, ss.y = Cs.y, ss.magnitude = Cs.magnitude, ss.headingOffset = Cs.headingOffset, ss.jumpHeld = Cs.jumpHeld, Cs.jumpPressed && (ss.jumpPressedSinceTick = !0), ss.running = Cs.running, ss.sprintHeld = Cs.sprintHeld, ts) {
+                const Cs = (0, Hs.h)({
+                  ...ts,
+                  descending: ks.jF.Qos(ks.RY).shouldIgnoreCrouchingSpeedReduction(),
+                  canCrouch: !!ks.mV.canCrouch,
+                  toggled: ws(os)
                 });
-                ss.crouchHeld = Ms.crouchHeld, as.padSneakToggled = Ms.toggled, as.crouchToggled = !1, (0, is.e)(Ms.toggled)
+                ss.crouchHeld = Cs.crouchHeld, os.padSneakToggled = Cs.toggled, os.crouchToggled = !1, (0, Ts.g)(Cs.toggled)
               }
-              as.gamepad = ss
+              os.gamepad = ss
             },
             stopMoving: () => {
-              var Ms;
+              var Cs;
               Object.assign(ss, {
                 x: 0,
                 y: 0,
@@ -659,345 +659,345 @@ export const modules = {
                 running: !1,
                 sprintHeld: !1
               });
-              const qs = null === (Ms = (0, zs.h)()) || void 0 === Ms ? void 0 : Ms.pE.QYs();
-              (null === qs || void 0 === qs ? void 0 : qs.gamepad) === ss && (qs.gamepad = null)
+              const ts = null === (Cs = (0, ps.e)()) || void 0 === Cs ? void 0 : Cs.jF.iEs();
+              (null === ts || void 0 === ts ? void 0 : ts.gamepad) === ss && (ts.gamepad = null)
             },
             uninstall: () => {},
             deviceChanged: ss => {
-              const Ms = (0, zs.h)(),
-                qs = null === Ms || void 0 === Ms ? void 0 : Ms.pE.QYs();
-              "touch" === ss ? ((0, is.e)(!1), null !== qs && void 0 !== qs && qs.padSneakToggled && (qs.padSneakToggled = !1, qs.isTouchscreen && !qs.gamepad && Ms.pE.Vas(Ms.iN).setCrouching(!!Ms.eZ.canCrouch && qs.touchCrouch))) : "gamepad" === ss && qs && (0, is.e)(ts(qs))
+              const Cs = (0, ps.e)(),
+                ts = null === Cs || void 0 === Cs ? void 0 : Cs.jF.iEs();
+              "touch" === ss ? ((0, Ts.g)(!1), null !== ts && void 0 !== ts && ts.padSneakToggled && (ts.padSneakToggled = !1, ts.isTouchscreen && !ts.gamepad && Cs.jF.qEs(Cs.RY).setCrouching(!!Cs.mV.canCrouch && ts.touchCrouch))) : "gamepad" === ss && ts && (0, Ts.g)(ws(ts))
             },
             hasPlayer: () => {
               var ss;
-              return !(null === (ss = (0, zs.h)()) || void 0 === ss || !ss.iN)
+              return !(null === (ss = (0, ps.e)()) || void 0 === ss || !ss.RY)
             },
             isPlayerDead: () => {
               var ss;
-              const Ms = (0, zs.h)();
-              return !1 === (null === (ss = Ms.pE.JYs(Ms.iN)) || void 0 === ss ? void 0 : ss.isAlive)
+              const Cs = (0, ps.e)();
+              return !1 === (null === (ss = Cs.jF.KEs(Cs.RY)) || void 0 === ss ? void 0 : ss.isAlive)
             },
             isReplayMode: () => {
-              var ss, Ms;
-              return !(null === (ss = (0, zs.e)()) || void 0 === ss || null === (Ms = ss.client) || void 0 === Ms || !Ms.isReplayMode())
+              var ss, Cs;
+              return !(null === (ss = (0, ps.c)()) || void 0 === ss || null === (Cs = ss.client) || void 0 === Cs || !Cs.isReplayMode())
             },
             isFreeCameraOn: () => {
-              var ss, Ms, qs;
-              return !(null === (ss = (0, zs.e)()) || void 0 === ss || null === (Ms = ss.client) || void 0 === Ms || null === (qs = Ms.freeCameraController) || void 0 === qs || !qs.isEnabled())
+              var ss, Cs, ts;
+              return !(null === (ss = (0, ps.c)()) || void 0 === ss || null === (Cs = ss.client) || void 0 === Cs || null === (ts = Cs.freeCameraController) || void 0 === ts || !ts.isEnabled())
             },
-            targetsBlock: () => !!(0, zs.h)().yPs,
+            targetsBlock: () => !!(0, ps.e)().zos,
             selectedSlotEmpty: () => {
               var ss;
-              const Ms = (0, zs.h)();
-              return !(null !== (ss = Ms.pE.jas(Ms.iN)) && void 0 !== ss && ss.getItemAtSelectedSlot())
+              const Cs = (0, ps.e)();
+              return !(null !== (ss = Cs.jF.HEs(Cs.RY)) && void 0 !== ss && ss.getItemAtSelectedSlot())
             },
             pickBlockAllowed: () => {
-              const ss = (0, zs.h)().eZ;
+              const ss = (0, ps.e)().mV;
               return !!ss.creative && !!ss.canPickBlocks
             },
-            zoomAllowed: () => !!(0, zs.h)().eZ.canUseZoomKey,
+            zoomAllowed: () => !!(0, ps.e)().mV.canUseZoomKey,
             scrollHotbar: ss => {
-              Fs.l.ez("ScrollInventorySlot", ss)
+              hs.j.vx("ScrollInventorySlot", ss)
             },
-            hasFullInventory: () => (0, vs.b)((0, zs.h)()),
-            hasLobbyTab: () => (0, Ds.b)((0, zs.h)().eZ),
+            hasFullInventory: () => (0, zs.e)((0, ps.e)()),
+            hasLobbyTab: () => (0, Ms.b)((0, ps.e)().mV),
             contextActionInputs: () => {
-              var ss, Ms, qs, Ps;
-              const as = (0, zs.h)();
+              var ss, Cs, ts, ks;
+              const os = (0, ps.e)();
               return {
-                holdingGun: !(null === (ss = as.pE.iYs(as.iN)) || void 0 === ss || null === (Ms = ss.XE) || void 0 === Ms || !Ms.isGun()),
-                customButtons: null !== (qs = as.eZ.customButtons) && void 0 !== qs ? qs : null,
-                touchscreenActionButton: null !== (Ps = as.eZ.touchscreenActionButton) && void 0 !== Ps ? Ps : null
+                holdingGun: !(null === (ss = os.jF.REs(os.RY)) || void 0 === ss || null === (Cs = ss.uF) || void 0 === Cs || !Cs.isGun()),
+                customButtons: null !== (ts = os.mV.customButtons) && void 0 !== ts ? ts : null,
+                touchscreenActionButton: null !== (ks = os.mV.touchscreenActionButton) && void 0 !== ks ? ks : null
               }
             },
             pressTouchButton: ss => {
-              (0, gs.sendColyMessage)(as.Pj, ss)
+              (0, Os.sendColyMessage)(os.uj, ss)
             }
           }
         })()),
-        Ms = (0, Ps.b)(),
-        qs = null,
-        Ys = null;
+        Cs = (0, ks.c)(),
+        ts = null,
+        Es = null;
       return () => {
-        ss(), Ms(), null === qs || void 0 === qs || qs(), null === Ys || void 0 === Ys || Ys()
+        ss(), Cs(), null === ts || void 0 === ts || ts(), null === Es || void 0 === Es || Es()
       }
     }
   },
-  39661: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      C: () => gs,
-      E: () => zs,
-      c: () => Ps,
-      g: () => os,
-      i: () => ds,
-      m: () => bs,
-      o: () => Os,
-      r: () => Xs,
-      u: () => vs,
-      x: () => is,
-      z: () => Fs
+  39778: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      A: () => hs,
+      C: () => Os,
+      G: () => ps,
+      d: () => ks,
+      f: () => qs,
+      h: () => Ds,
+      i: () => Ps,
+      l: () => Hs,
+      p: () => xs,
+      s: () => zs,
+      w: () => Ts
     });
-    const Ps = Math.PI / 2 - .001,
-      as = 2 * Math.PI,
-      Ys = 1e-9;
+    const ks = Math.PI / 2 - .001,
+      os = 2 * Math.PI,
+      Es = 1e-9;
 
-    function bs(ss, Ms) {
-      Ms.heading = ss.heading, Ms.pitch = ss.pitch
+    function Ps(ss, Cs) {
+      Cs.heading = ss.heading, Cs.pitch = ss.pitch
     }
 
-    function gs(ss, Ms) {
-      const qs = Ms - ss;
-      return qs - as * Math.floor((qs + Math.PI) / as)
+    function Os(ss, Cs) {
+      const ts = Cs - ss;
+      return ts - os * Math.floor((ts + Math.PI) / os)
     }
 
-    function vs(ss, Ms, qs) {
-      return ss + gs(ss, Ms) * qs
+    function zs(ss, Cs, ts) {
+      return ss + Os(ss, Cs) * ts
     }
 
-    function Fs(ss) {
+    function hs(ss) {
       if (!Number.isFinite(ss)) return ss;
-      const Ms = ss - as * Math.floor(ss / as);
-      return Ms < as ? Ms : 0
+      const Cs = ss - os * Math.floor(ss / os);
+      return Cs < os ? Cs : 0
     }
 
-    function zs(ss, Ms) {
-      return ss + gs(ss, Ms)
+    function ps(ss, Cs) {
+      return ss + Os(ss, Cs)
     }
 
-    function Xs(ss) {
+    function xs(ss) {
       return ss < .5 ? 4 * ss * ss * ss : 1 - (-2 * ss + 2) ** 3 / 2
     }
 
-    function ds(ss) {
-      return Math.max(-Ps, Math.min(Ps, ss))
+    function Ds(ss) {
+      return Math.max(-ks, Math.min(ks, ss))
     }
 
-    function os(ss, Ms, qs) {
-      const Ps = Math.cos(Ms);
-      return qs[0] = Ps * Math.sin(ss), qs[1] = -Math.sin(Ms), qs[2] = Ps * Math.cos(ss), qs
+    function qs(ss, Cs, ts) {
+      const ks = Math.cos(Cs);
+      return ts[0] = ks * Math.sin(ss), ts[1] = -Math.sin(Cs), ts[2] = ks * Math.cos(ss), ts
     }
 
-    function Bs(ss, Ms, qs, Ps) {
-      const as = Math.sqrt(ss * ss + qs * qs);
-      return as < Ys && Math.abs(Ms) < Ys || (as >= Ys && (Ps.heading = Math.atan2(ss, qs)), Ps.pitch = ds(Math.atan2(-Ms, as) + 0)), Ps
+    function fs(ss, Cs, ts, ks) {
+      const os = Math.sqrt(ss * ss + ts * ts);
+      return os < Es && Math.abs(Cs) < Es || (os >= Es && (ks.heading = Math.atan2(ss, ts)), ks.pitch = Ds(Math.atan2(-Cs, os) + 0)), ks
     }
 
-    function Os(ss, Ms) {
-      return Bs(ss[0], ss[1], ss[2], Ms)
+    function Hs(ss, Cs) {
+      return fs(ss[0], ss[1], ss[2], Cs)
     }
 
-    function is(ss, Ms, qs) {
-      return Bs(Ms[0] - ss[0], Ms[1] - ss[1], Ms[2] - ss[2], qs)
+    function Ts(ss, Cs, ts) {
+      return fs(Cs[0] - ss[0], Cs[1] - ss[1], Cs[2] - ss[2], ts)
     }
   },
-  39466: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => vs
+  39577: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => zs
     });
-    var Ps = qs(436),
-      as = qs(25),
-      Ys = qs(39474),
-      bs = qs(1985),
-      gs = qs(2348);
+    var ks = ts(392),
+      os = ts(12),
+      Es = ts(39584),
+      Ps = ts(1974),
+      Os = ts(2312);
 
-    function vs(ss, Ms) {
-      var qs, vs, Fs;
-      if (!as.d.get("isKeydownEnabled") || ss.repeat) return;
-      const zs = ss.code;
-      "Escape" === ss.key ? (0, bs.j)(ss) : null !== (qs = gs.z.OpenSettings) && void 0 !== qs && qs.includes(zs) ? (0, bs.P)(ss, Ps.q.SETTINGS) : null !== (vs = gs.z.OpenCharacterCustomization) && void 0 !== vs && vs.includes(zs) ? (0, Ys.e)() || (0, bs.P)(ss, Ps.q.CUSTOMISATION, Ms()) : null !== (Fs = gs.z.ShowDebugOverlay) && void 0 !== Fs && Fs.includes(zs) && as.d.set({
-        showDebugOverlay: !as.d.get("showDebugOverlay")
+    function zs(ss, Cs) {
+      var ts, zs, hs;
+      if (!os.c.get("isKeydownEnabled") || ss.repeat) return;
+      const ps = ss.code;
+      "Escape" === ss.key ? (0, Ps.i)(ss) : null !== (ts = Os.p.OpenSettings) && void 0 !== ts && ts.includes(ps) ? (0, Ps.K)(ss, ks.l.SETTINGS) : null !== (zs = Os.p.OpenCharacterCustomization) && void 0 !== zs && zs.includes(ps) ? (0, Es.b)() || (0, Ps.K)(ss, ks.l.CUSTOMISATION, Cs()) : null !== (hs = Os.p.ShowDebugOverlay) && void 0 !== hs && hs.includes(ps) && os.c.set({
+        showDebugOverlay: !os.c.get("showDebugOverlay")
       })
     }
   },
-  39789: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => os,
-      g: () => ds,
-      h: () => zs,
-      l: () => Xs
+  39904: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => qs,
+      e: () => Ds,
+      g: () => ps,
+      j: () => xs
     });
-    const Ps = "Plugin|SeasonPass|RewardsCredited",
-      as = 40;
-    var Ys = qs(11268),
-      bs = qs(39797),
-      gs = qs(3968),
-      vs = qs(28);
-    let Fs = null;
+    const ks = "Plugin|SeasonPass|RewardsCredited",
+      os = 40;
+    var Es = ts(11547),
+      Ps = ts(39912),
+      Os = ts(3995),
+      zs = ts(14);
+    let hs = null;
 
-    function zs(ss) {
-      Fs = ss
+    function ps(ss) {
+      hs = ss
     }
 
-    function Xs() {
-      const ss = Fs;
-      return Fs = null, ss
+    function xs() {
+      const ss = hs;
+      return hs = null, ss
     }
 
-    function ds(ss) {
+    function Ds(ss) {
       return "refetchCode" === ss || "devDownloadJson" === ss || ss.startsWith("Plugin")
     }
 
-    function os(ss, Ms) {
+    function qs(ss, Cs) {
       if ("refetchCode" !== ss)
         if ("Plugin|WorldBuilder|WorldLinked" !== ss)
           if ("Plugin|MobAiPlugin|ShowPetUi" !== ss)
-            if (ss !== bs.g)
-              if (ss !== Ps)
-                if (ss !== Ys.i) Promise.all([qs.e(130), qs.e(131), qs.e(127), qs.e(128), qs.e(273)]).then((() => qs(56423))).then((qs => {
+            if (ss !== Ps.h)
+              if (ss !== ks)
+                if (ss !== Es.e) Promise.all([ts.e(130), ts.e(131), ts.e(127), ts.e(128), ts.e(273)]).then((() => ts(56394))).then((ts => {
                   let {
-                    runClientGameMessage: Ps
-                  } = qs;
-                  Ps(ss, Ms)
-                })).catch((Ms => {
-                  console.error(`Game message ${ss} failed`, Ms)
+                    runClientGameMessage: ks
+                  } = ts;
+                  ks(ss, Cs)
+                })).catch((Cs => {
+                  console.error(`Game message ${ss} failed`, Cs)
                 }));
                 else {
-                  const Ps = (0, Ys.d)(Ms);
-                  if (null === Ps) return;
-                  Promise.all([qs.e(222), qs.e(221)]).then((() => qs(11245))).then((ss => {
+                  const ks = (0, Es.b)(Cs);
+                  if (null === ks) return;
+                  Promise.all([ts.e(222), ts.e(221)]).then((() => ts(11512))).then((ss => {
                     let {
-                      openRankBenefitPopup: Ms
+                      openRankBenefitPopup: Cs
                     } = ss;
-                    Ms(Ps)
-                  })).catch((Ms => {
-                    console.error(`Game message ${ss} failed`, Ms)
+                    Cs(ks)
+                  })).catch((Cs => {
+                    console.error(`Game message ${ss} failed`, Cs)
                   }))
                 }
       else {
-        const Ps = function(ss) {
+        const ks = function(ss) {
           if (!Array.isArray(ss)) return null;
-          const Ms = ss.filter((ss => "string" === typeof(null === ss || void 0 === ss ? void 0 : ss.name) && "number" === typeof(null === ss || void 0 === ss ? void 0 : ss.amount))).slice(0, as).map((ss => {
+          const Cs = ss.filter((ss => "string" === typeof(null === ss || void 0 === ss ? void 0 : ss.name) && "number" === typeof(null === ss || void 0 === ss ? void 0 : ss.amount))).slice(0, os).map((ss => {
             let {
-              name: Ms,
-              amount: qs
+              name: Cs,
+              amount: ts
             } = ss;
             return {
-              name: Ms,
-              amount: qs
+              name: Cs,
+              amount: ts
             }
           }));
-          return Ms.length > 0 ? Ms : null
-        }(Ms);
-        if (null === Ps) return;
-        qs.e(654).then((() => qs(56417))).then((ss => {
+          return Cs.length > 0 ? Cs : null
+        }(Cs);
+        if (null === ks) return;
+        ts.e(654).then((() => ts(56389))).then((ss => {
           let {
-            openSeasonPassRewardsCreditedPopup: Ms
+            openSeasonPassRewardsCreditedPopup: Cs
           } = ss;
-          Ms(Ps)
-        })).catch((Ms => {
-          console.error(`Game message ${ss} failed`, Ms)
+          Cs(ks)
+        })).catch((Cs => {
+          console.error(`Game message ${ss} failed`, Cs)
         }))
-      } else(0, gs.b)() && Promise.all([qs.e(277), qs.e(336), qs.e(250)]).then((() => qs(44400))).then((ss => {
+      } else(0, Os.c)() && Promise.all([ts.e(277), ts.e(336), ts.e(250)]).then((() => ts(44456))).then((ss => {
         let {
-          achievementClientState: qs
+          achievementClientState: ts
         } = ss;
-        qs.applyServerMessage(Ms)
+        ts.applyServerMessage(Cs)
       })).catch((ss => {
         console.error("Achievements message failed", ss)
       }));
-      else vs.l.ez("showPetUi", Ms);
-      else vs.l.ez("WorldLinkedSchematic", Ms);
-      else vs.l.ez("refetchCode")
+      else zs.j.vx("showPetUi", Cs);
+      else zs.j.vx("WorldLinkedSchematic", Cs);
+      else zs.j.vx("refetchCode")
     }
   },
-  39797: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      g: () => Ps,
-      h: () => gs
+  39912: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => os,
+      h: () => ks,
+      l: () => Os
     });
-    const Ps = "Plugin|Achievements",
-      as = 8,
-      Ys = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const ks = "Plugin|Achievements",
+      os = 8,
+      Es = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function bs(ss) {
+    function Ps(ss) {
       return "object" === typeof ss && null !== ss && !Array.isArray(ss)
     }
 
-    function gs(ss) {
-      return bs(ss) && Ys.includes(ss.achKind) ? ss : (console.warn("Ignored a malformed achievements message"), null)
+    function Os(ss) {
+      return Ps(ss) && Es.includes(ss.achKind) ? ss : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  11268: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs,
-      h: () => bs,
-      i: () => Ps
+  11547: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => zs,
+      c: () => Ps,
+      e: () => ks
     });
-    const Ps = "Plugin|RankBenefits|Popup",
-      as = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      Ys = 32,
-      bs = 4e3,
-      gs = 200;
+    const ks = "Plugin|RankBenefits|Popup",
+      os = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      Es = 32,
+      Ps = 4e3,
+      Os = 200;
 
-    function vs(ss) {
+    function zs(ss) {
       if ("object" !== typeof ss || null === ss) return null;
       const {
-        benefit: Ms,
-        titleKey: qs,
-        textKey: Ps,
-        params: bs,
-        lapsed: vs,
-        textKeyNoPurchase: Fs,
-        details: zs,
-        noteKey: Xs,
-        onlyWhereSold: ds,
-        limitLine: os
+        benefit: Cs,
+        titleKey: ts,
+        textKey: ks,
+        params: Ps,
+        lapsed: zs,
+        textKeyNoPurchase: hs,
+        details: ps,
+        noteKey: xs,
+        onlyWhereSold: Ds,
+        limitLine: qs
       } = ss;
-      if (Bs = Ms, !as.includes(Bs) || "string" !== typeof qs || "string" !== typeof Ps || "boolean" !== typeof vs) return null;
-      var Bs;
-      const Os = {};
-      if ("object" === typeof bs && null !== bs)
-        for (const [as, Ys] of Object.entries(bs)) "string" !== typeof Ys && "number" !== typeof Ys || (Os[as] = Ys);
-      const is = Array.isArray(zs) ? zs.filter((ss => "string" === typeof ss)).slice(0, Ys) : [];
+      if (fs = Cs, !os.includes(fs) || "string" !== typeof ts || "string" !== typeof ks || "boolean" !== typeof zs) return null;
+      var fs;
+      const Hs = {};
+      if ("object" === typeof Ps && null !== Ps)
+        for (const [os, Es] of Object.entries(Ps)) "string" !== typeof Es && "number" !== typeof Es || (Hs[os] = Es);
+      const Ts = Array.isArray(ps) ? ps.filter((ss => "string" === typeof ss)).slice(0, Es) : [];
       return {
-        benefit: Ms,
-        titleKey: qs,
-        textKey: Ps,
-        params: Os,
-        lapsed: vs,
-        ..."string" === typeof Fs ? {
-          textKeyNoPurchase: Fs
+        benefit: Cs,
+        titleKey: ts,
+        textKey: ks,
+        params: Hs,
+        lapsed: zs,
+        ..."string" === typeof hs ? {
+          textKeyNoPurchase: hs
         } : {},
-        ...is.length > 0 ? {
-          details: is
+        ...Ts.length > 0 ? {
+          details: Ts
         } : {},
-        ..."string" === typeof Xs ? {
-          noteKey: Xs
+        ..."string" === typeof xs ? {
+          noteKey: xs
         } : {},
-        ...!0 === ds ? {
-          onlyWhereSold: ds
+        ...!0 === Ds ? {
+          onlyWhereSold: Ds
         } : {},
-        ..."string" === typeof os && "" !== os ? {
-          limitLine: os.slice(0, gs)
+        ..."string" === typeof qs && "" !== qs ? {
+          limitLine: qs.slice(0, Os)
         } : {}
       }
     }
   },
-  42088: (ss, Ms, qs) => {
-    function Ps(ss, Ms, qs, Ps, as) {
-      var Ys = {};
-      return Object.keys(Ps).forEach((function(ss) {
-        Ys[ss] = Ps[ss]
-      })), Ys.enumerable = !!Ys.enumerable, Ys.configurable = !!Ys.configurable, ("value" in Ys || Ys.initializer) && (Ys.writable = !0), Ys = qs.slice().reverse().reduce((function(qs, Ps) {
-        return Ps(ss, Ms, qs) || qs
-      }), Ys), as && void 0 !== Ys.initializer && (Ys.value = Ys.initializer ? Ys.initializer.call(as) : void 0, Ys.initializer = void 0), void 0 === Ys.initializer && (Object.defineProperty(ss, Ms, Ys), Ys = null), Ys
+  42167: (ss, Cs, ts) => {
+    function ks(ss, Cs, ts, ks, os) {
+      var Es = {};
+      return Object.keys(ks).forEach((function(ss) {
+        Es[ss] = ks[ss]
+      })), Es.enumerable = !!Es.enumerable, Es.configurable = !!Es.configurable, ("value" in Es || Es.initializer) && (Es.writable = !0), Es = ts.slice().reverse().reduce((function(ts, ks) {
+        return ks(ss, Cs, ts) || ts
+      }), Es), os && void 0 !== Es.initializer && (Es.value = Es.initializer ? Es.initializer.call(os) : void 0, Es.initializer = void 0), void 0 === Es.initializer && (Object.defineProperty(ss, Cs, Es), Es = null), Es
     }
-    qs.d(Ms, {
-      e: () => Ps
+    ts.d(Cs, {
+      c: () => ks
     })
   },
-  42080: (ss, Ms, qs) => {
-    function Ps(ss, Ms, qs, Ps) {
-      qs && Object.defineProperty(ss, Ms, {
-        enumerable: qs.enumerable,
-        configurable: qs.configurable,
-        writable: qs.writable,
-        value: qs.initializer ? qs.initializer.call(Ps) : void 0
+  42163: (ss, Cs, ts) => {
+    function ks(ss, Cs, ts, ks) {
+      ts && Object.defineProperty(ss, Cs, {
+        enumerable: ts.enumerable,
+        configurable: ts.configurable,
+        writable: ts.writable,
+        value: ts.initializer ? ts.initializer.call(ks) : void 0
       })
     }
-    qs.d(Ms, {
-      e: () => Ps
+    ts.d(Cs, {
+      b: () => ks
     })
   }
 };

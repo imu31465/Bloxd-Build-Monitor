@@ -1,17 +1,17 @@
 export const id = 723;
 export const ids = [723];
 export const modules = {
-  67472: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      passPixelShaderWGSL: () => bs
+  67345: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      passPixelShaderWGSL: () => Ps
     });
-    var Ps = qs(43379);
-    const as = "passPixelShader",
-      Ys = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    Ps.e.ShadersStoreWGSL[as] || (Ps.e.ShadersStoreWGSL[as] = Ys);
-    const bs = {
-      name: as,
-      shader: Ys
+    var ks = ts(43442);
+    const os = "passPixelShader",
+      Es = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
+    ks.e.ShadersStoreWGSL[os] || (ks.e.ShadersStoreWGSL[os] = Es);
+    const Ps = {
+      name: os,
+      shader: Es
     }
   }
 };

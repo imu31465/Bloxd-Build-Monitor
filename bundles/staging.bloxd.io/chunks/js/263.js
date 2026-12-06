@@ -1,157 +1,157 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  56440: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      loadGlbAsset: () => pM,
-      loadGlbTree: () => SM
+  56415: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      loadGlbAsset: () => aC,
+      loadGlbTree: () => GC
     });
-    var Ps = qs(40945),
-      as = qs(830),
-      Ys = qs(1484);
+    var ks = ts(40984),
+      os = ts(763),
+      Es = ts(1440);
 
-    function bs(ss) {
-      return (0, as.isDiscordClient)() ? `https://${Ys.b.discordDomain}/${ss.href}` : ss.href
+    function Ps(ss) {
+      return (0, os.isDiscordClient)() ? `https://${Es.d.discordDomain}/${ss.href}` : ss.href
     }
-    const gs = {
-      scriptUrl: bs(new qs.U(qs(56445))),
-      wasmBinaryUrl: bs(new qs.U(qs(56450)))
+    const Os = {
+      scriptUrl: Ps(new ts.U(ts(56421))),
+      wasmBinaryUrl: Ps(new ts.U(ts(56430)))
     };
-    var vs = qs(2797),
-      Fs = qs(38639),
-      zs = qs.n(Fs);
+    var zs = ts(2829),
+      hs = ts(38790),
+      ps = ts.n(hs);
 
-    function Xs() {
-      return zs()('(()=>{class ss extends Error{}function Ms(Ms,qs){const Ps=Ms._malloc(qs);if(0===Ps)throw new ss(`Draco: the decoder\'s heap refused ${qs} bytes`);return Ps}function qs(qs,Ps,as,Ys){let bs=null,gs=null,vs=null;try{bs=new qs.Decoder,gs=new qs.DecoderBuffer,gs.Init(Ps,Ps.byteLength);let Fs=0;const zs=bs.GetEncodedGeometryType(gs);if(zs===qs.TRIANGULAR_MESH){const Ms=new qs.Mesh;vs=Ms;const Ps=bs.DecodeBufferToMesh(gs,Ms);if(!Ps.ok()||0===Ms.ptr)throw new ss(Ps.error_msg());Fs=3*Ms.num_faces()}else{if(zs!==qs.POINT_CLOUD)throw new ss(`Draco: Cannot decode invalid geometry type ${zs}`);{const Ms=new qs.PointCloud;vs=Ms;const Ps=bs.DecodeBufferToPointCloud(gs,Ms);if(!Ps.ok()||!Ms.ptr)throw new ss(Ps.error_msg())}}const Xs=vs.num_points();if(Xs!==Ys.vertices||Fs!==Ys.indices)throw new ss(`Draco: decoded ${Xs} vertices and ${Fs} indices, the accessors declare ${Ys.vertices} and ${Ys.indices}`);const ds=function(ss){return{[ss.DT_FLOAT32]:Float32Array,[ss.DT_INT8]:Int8Array,[ss.DT_INT16]:Int16Array,[ss.DT_INT32]:Int32Array,[ss.DT_UINT8]:Uint8Array,[ss.DT_UINT16]:Uint16Array,[ss.DT_UINT32]:Uint32Array}}(qs),os=[];for(const Ms of Object.keys(as)){const qs=as[Ms],Ps=Ys.components[Ms],gs=bs.GetAttributeByUniqueId(vs,qs);if(!gs||0===gs.ptr)throw new ss(`Draco: no attribute with id ${qs} (${Ms})`);const Fs=gs.data_type();if(!ds[Fs])throw new ss(`Draco: Cannot decode invalid data type ${Fs}`);if(gs.num_components()!==Ps)throw new ss(`Draco: ${Ms} decodes to ${gs.num_components()} components, its accessor declares ${Ps}`);os.push([Ms,gs,ds[Fs]])}let Bs=null;if(zs===qs.TRIANGULAR_MESH){const ss=4*Fs,Ps=Ms(qs,ss);try{bs.GetTrianglesUInt32Array(vs,ss,Ps),Bs=new Uint32Array(Fs),Bs.set(new Uint32Array(qs.HEAPF32.buffer,Ps,Fs))}finally{qs._free(Ps)}}const Os=[];for(const[ss,Ps,as]of os){const Ys=Ps.num_components(),gs=Xs*Ys,Fs=gs*as.BYTES_PER_ELEMENT,zs=Ms(qs,Fs);try{bs.GetAttributeDataArrayForAllPoints(vs,Ps,Ps.data_type(),Fs,zs),Os.push({kind:ss,data:new as(qs.HEAPF32.buffer,zs,gs).slice(),size:Ys,byteOffset:Ps.byte_offset(),byteStride:Ps.byte_stride(),normalized:Ps.normalized()})}finally{qs._free(zs)}}return{indices:Bs,attributes:Os,totalVertices:Xs}}finally{vs&&qs.destroy(vs),gs&&qs.destroy(gs),bs&&qs.destroy(bs)}}const Ps=self;let as=null;self.onmessage=ss=>{let{data:Ms}=ss;if("init"===Ms.id){try{importScripts(Ms.url),as=DracoDecoderModule({wasmBinary:Ms.wasmBinary}),Ps.postMessage({id:"initDone"})}catch(Fs){Ps.postMessage({id:"initError",message:Fs instanceof Error?Fs.message:String(Fs)})}return}const{seq:Ys,data:bs,attributeIds:gs,expected:vs}=Ms;as?as.then((ss=>{try{const Ms=qs(ss,bs,gs,vs),as=Ms.attributes.map((ss=>ss.data.buffer));Ms.indices&&as.push(Ms.indices.buffer),Ps.postMessage({id:"decoded",seq:Ys,...Ms},as)}catch(Fs){Ps.postMessage({id:"decodeError",seq:Ys,message:Fs instanceof Error?Fs.message:String(Fs)})}}),(ss=>{Ps.postMessage({id:"decodeError",seq:Ys,message:ss instanceof Error?ss.message:String(ss)})})):Ps.postMessage({id:"decodeError",seq:Ys,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, qs.p + "dracoDecode.worker.965d094a.worker.js")
+    function xs() {
+      return ps()('(()=>{class ss extends Error{}function Cs(Cs,ts){const ks=Cs._malloc(ts);if(0===ks)throw new ss(`Draco: the decoder\'s heap refused ${ts} bytes`);return ks}function ts(ts,ks,os,Es){let Ps=null,Os=null,zs=null;try{Ps=new ts.Decoder,Os=new ts.DecoderBuffer,Os.Init(ks,ks.byteLength);let hs=0;const ps=Ps.GetEncodedGeometryType(Os);if(ps===ts.TRIANGULAR_MESH){const Cs=new ts.Mesh;zs=Cs;const ks=Ps.DecodeBufferToMesh(Os,Cs);if(!ks.ok()||0===Cs.ptr)throw new ss(ks.error_msg());hs=3*Cs.num_faces()}else{if(ps!==ts.POINT_CLOUD)throw new ss(`Draco: Cannot decode invalid geometry type ${ps}`);{const Cs=new ts.PointCloud;zs=Cs;const ks=Ps.DecodeBufferToPointCloud(Os,Cs);if(!ks.ok()||!Cs.ptr)throw new ss(ks.error_msg())}}const xs=zs.num_points();if(xs!==Es.vertices||hs!==Es.indices)throw new ss(`Draco: decoded ${xs} vertices and ${hs} indices, the accessors declare ${Es.vertices} and ${Es.indices}`);const Ds=function(ss){return{[ss.DT_FLOAT32]:Float32Array,[ss.DT_INT8]:Int8Array,[ss.DT_INT16]:Int16Array,[ss.DT_INT32]:Int32Array,[ss.DT_UINT8]:Uint8Array,[ss.DT_UINT16]:Uint16Array,[ss.DT_UINT32]:Uint32Array}}(ts),qs=[];for(const Cs of Object.keys(os)){const ts=os[Cs],ks=Es.components[Cs],Os=Ps.GetAttributeByUniqueId(zs,ts);if(!Os||0===Os.ptr)throw new ss(`Draco: no attribute with id ${ts} (${Cs})`);const hs=Os.data_type();if(!Ds[hs])throw new ss(`Draco: Cannot decode invalid data type ${hs}`);if(Os.num_components()!==ks)throw new ss(`Draco: ${Cs} decodes to ${Os.num_components()} components, its accessor declares ${ks}`);qs.push([Cs,Os,Ds[hs]])}let fs=null;if(ps===ts.TRIANGULAR_MESH){const ss=4*hs,ks=Cs(ts,ss);try{Ps.GetTrianglesUInt32Array(zs,ss,ks),fs=new Uint32Array(hs),fs.set(new Uint32Array(ts.HEAPF32.buffer,ks,hs))}finally{ts._free(ks)}}const Hs=[];for(const[ss,ks,os]of qs){const Es=ks.num_components(),Os=xs*Es,hs=Os*os.BYTES_PER_ELEMENT,ps=Cs(ts,hs);try{Ps.GetAttributeDataArrayForAllPoints(zs,ks,ks.data_type(),hs,ps),Hs.push({kind:ss,data:new os(ts.HEAPF32.buffer,ps,Os).slice(),size:Es,byteOffset:ks.byte_offset(),byteStride:ks.byte_stride(),normalized:ks.normalized()})}finally{ts._free(ps)}}return{indices:fs,attributes:Hs,totalVertices:xs}}finally{zs&&ts.destroy(zs),Os&&ts.destroy(Os),Ps&&ts.destroy(Ps)}}const ks=self;let os=null;self.onmessage=ss=>{let{data:Cs}=ss;if("init"===Cs.id){try{importScripts(Cs.url),os=DracoDecoderModule({wasmBinary:Cs.wasmBinary}),ks.postMessage({id:"initDone"})}catch(hs){ks.postMessage({id:"initError",message:hs instanceof Error?hs.message:String(hs)})}return}const{seq:Es,data:Ps,attributeIds:Os,expected:zs}=Cs;os?os.then((ss=>{try{const Cs=ts(ss,Ps,Os,zs),os=Cs.attributes.map((ss=>ss.data.buffer));Cs.indices&&os.push(Cs.indices.buffer),ks.postMessage({id:"decoded",seq:Es,...Cs},os)}catch(hs){ks.postMessage({id:"decodeError",seq:Es,message:hs instanceof Error?hs.message:String(hs)})}}),(ss=>{ks.postMessage({id:"decodeError",seq:Es,message:ss instanceof Error?ss.message:String(ss)})})):ks.postMessage({id:"decodeError",seq:Es,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, ts.p + "dracoDecode.worker.2877b253.worker.js")
     }
-    var ds = qs(90),
-      os = qs(5729),
-      Bs = qs(1003);
-    const Os = 2;
-    const is = 1e3;
-    let Ds = null,
-      ts = null;
-    const Gs = [],
-      Zs = [];
-    let Us = 0;
-    const Qs = {
+    var Ds = ts(91),
+      qs = ts(5801),
+      fs = ts(943);
+    const Hs = 2;
+    const Ts = 1e3;
+    let Ms = null,
+      ws = null;
+    const Xs = [],
+      As = [];
+    let Ss = 0;
+    const us = {
       decodes: 0,
       workersStarted: 0,
       mostWorkers: 0
     };
-    let Ws = null;
+    let ns = null;
 
-    function Es() {
-      if (!Ds) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
+    function vs() {
+      if (!Ms) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
       const {
         scriptUrl: ss,
-        wasmBinaryUrl: Ms
-      } = Ds;
-      return ts ??= (0, vs.G)(Ms), ts.catch((() => {
-        ts = null
-      })), Qs.workersStarted++, Promise.all([ts, (0, Bs.r)()]).then((Ms => {
-        let [qs] = Ms;
-        return new Promise(((Ms, Ps) => {
-          const as = new Xs;
-          as.onerror = ss => {
-            as.onmessage = null, as.onerror = null, as.terminate(), Ps(new Error("Draco: the decode worker failed to start" + (ss.message ? `: ${ss.message}` : " (its script did not load)")))
-          }, as.onmessage = ss => {
+        wasmBinaryUrl: Cs
+      } = Ms;
+      return ws ??= (0, zs.J)(Cs), ws.catch((() => {
+        ws = null
+      })), us.workersStarted++, Promise.all([ws, (0, fs.l)()]).then((Cs => {
+        let [ts] = Cs;
+        return new Promise(((Cs, ks) => {
+          const os = new xs;
+          os.onerror = ss => {
+            os.onmessage = null, os.onerror = null, os.terminate(), ks(new Error("Draco: the decode worker failed to start" + (ss.message ? `: ${ss.message}` : " (its script did not load)")))
+          }, os.onmessage = ss => {
             let {
-              data: qs
+              data: ts
             } = ss;
-            as.onmessage = null, as.onerror = null, "initDone" === qs.id ? Ms(as) : (as.terminate(), Ps(new Error(`Draco: ${"initError"===qs.id?qs.message:"the worker did not start"}`)))
+            os.onmessage = null, os.onerror = null, "initDone" === ts.id ? Cs(os) : (os.terminate(), ks(new Error(`Draco: ${"initError"===ts.id?ts.message:"the worker did not start"}`)))
           };
-          const Ys = qs.slice().buffer,
-            bs = {
+          const Es = ts.slice().buffer,
+            Ps = {
               id: "init",
               url: ss,
-              wasmBinary: Ys
+              wasmBinary: Es
             };
-          as.postMessage(bs, [Ys])
+          os.postMessage(Ps, [Es])
         }))
       }))
     }
 
-    function cs(ss) {
-      const Ms = Gs.indexOf(ss); - 1 !== Ms && Gs.splice(Ms, 1);
-      const qs = Zs.shift();
-      qs && ps(qs)
+    function ls(ss) {
+      const Cs = Xs.indexOf(ss); - 1 !== Cs && Xs.splice(Cs, 1);
+      const ts = As.shift();
+      ts && Gs(ts)
     }
 
-    function Ss(ss, Ms) {
+    function Vs(ss, Cs) {
       ss.busy = !0, ss.releaseTimer && (clearTimeout(ss.releaseTimer), ss.releaseTimer = null);
-      ss.worker.then((qs => {
-        const Ps = Us++;
-        qs.onmessage = as => {
+      ss.worker.then((ts => {
+        const ks = Ss++;
+        ts.onmessage = os => {
           let {
-            data: Ys
-          } = as;
-          if (("decoded" === Ys.id || "decodeError" === Ys.id) && Ys.seq === Ps) {
-            if (qs.onmessage = null, qs.onerror = null, "decoded" === Ys.id) return Qs.decodes++, Ms.resolve({
-              indices: Ys.indices,
-              attributes: Ys.attributes,
-              totalVertices: Ys.totalVertices
+            data: Es
+          } = os;
+          if (("decoded" === Es.id || "decodeError" === Es.id) && Es.seq === ks) {
+            if (ts.onmessage = null, ts.onerror = null, "decoded" === Es.id) return us.decodes++, Cs.resolve({
+              indices: Es.indices,
+              attributes: Es.attributes,
+              totalVertices: Es.totalVertices
             }), void(() => {
-              const Ms = Zs.shift();
-              Ms ? Ss(ss, Ms) : (ss.busy = !1, ss.releaseTimer = setTimeout((() => {
-                const Ms = Gs.indexOf(ss); - 1 !== Ms && Gs.splice(Ms, 1), ss.worker.then((ss => {
+              const Cs = As.shift();
+              Cs ? Vs(ss, Cs) : (ss.busy = !1, ss.releaseTimer = setTimeout((() => {
+                const Cs = Xs.indexOf(ss); - 1 !== Cs && Xs.splice(Cs, 1), ss.worker.then((ss => {
                   ss.terminate()
                 }))
-              }), is))
+              }), Ts))
             })();
-            qs.terminate(), Ms.reject(new Error(Ys.message)), cs(ss)
+            ts.terminate(), Cs.reject(new Error(Es.message)), ls(ss)
           }
-        }, qs.onerror = Ps => {
-          qs.onmessage = null, qs.onerror = null, qs.terminate(), Ms.reject(new Error(`Draco: the decode worker failed: ${Ps.message}`)), cs(ss)
+        }, ts.onerror = ks => {
+          ts.onmessage = null, ts.onerror = null, ts.terminate(), Cs.reject(new Error(`Draco: the decode worker failed: ${ks.message}`)), ls(ss)
         };
-        const as = {
+        const os = {
           id: "decode",
-          seq: Ps,
-          data: Ms.data,
-          attributeIds: Ms.attributeIds,
-          expected: Ms.expected
+          seq: ks,
+          data: Cs.data,
+          attributeIds: Cs.attributeIds,
+          expected: Cs.expected
         };
-        qs.postMessage(as, [Ms.data.buffer])
-      }), (qs => {
-        Ms.reject(qs instanceof Error ? qs : new Error(String(qs))), cs(ss)
+        ts.postMessage(os, [Cs.data.buffer])
+      }), (ts => {
+        Cs.reject(ts instanceof Error ? ts : new Error(String(ts))), ls(ss)
       }))
     }
 
-    function ps(ss) {
-      const Ms = Gs.find((ss => !ss.busy));
-      if (Ms) Ss(Ms, ss);
+    function Gs(ss) {
+      const Cs = Xs.find((ss => !ss.busy));
+      if (Cs) Vs(Cs, ss);
       else {
-        if (Ws ??= (0, os.g)() ? 1 : function(ss, Ms) {
-            const qs = ss ? Math.max(1, Math.min(Math.floor(.5 * ss), 4)) : 1;
-            return Ms ? Math.min(qs, Os) : qs
-          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, ds.isMobile)()), Gs.length < Ws) {
-          const Ms = {
-            worker: Es(),
+        if (ns ??= (0, qs.i)() ? 1 : function(ss, Cs) {
+            const ts = ss ? Math.max(1, Math.min(Math.floor(.5 * ss), 4)) : 1;
+            return Cs ? Math.min(ts, Hs) : ts
+          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, Ds.isMobile)()), Xs.length < ns) {
+          const Cs = {
+            worker: vs(),
             busy: !0,
             releaseTimer: null
           };
-          return Gs.push(Ms), Qs.mostWorkers = Math.max(Qs.mostWorkers, Gs.length), void Ss(Ms, ss)
+          return Xs.push(Cs), us.mostWorkers = Math.max(us.mostWorkers, Xs.length), void Vs(Cs, ss)
         }
-        Zs.push(ss)
+        As.push(ss)
       }
     }
 
-    function Hs(ss, Ms, qs) {
-      return new Promise(((Ps, as) => {
-        ps({
+    function as(ss, Cs, ts) {
+      return new Promise(((ks, os) => {
+        Gs({
           data: new Int8Array(ss.buffer, ss.byteOffset, ss.byteLength).slice(),
-          attributeIds: Ms,
-          expected: qs,
-          resolve: Ps,
-          reject: as
+          attributeIds: Cs,
+          expected: ts,
+          resolve: ks,
+          reject: os
         })
       }))
     }
-    var Ks = qs(40378),
-      ns = qs(40394),
-      Is = qs(36642),
-      ks = qs(36638);
-    const xs = {
+    var Fs = ts(40446),
+      Bs = ts(40451),
+      bs = ts(36747),
+      cs = ts(36742);
+    const Ks = {
       index: -1,
       magFilter: void 0,
       minFilter: void 0,
@@ -159,113 +159,113 @@ export const modules = {
       wrapT: void 0
     };
 
-    function Ls(ss) {
-      const Ms = (0, ks.h)(ss.byteLength);
-      if (Ms) throw new Is.p(Ms);
+    function Rs(ss) {
+      const Cs = (0, cs.l)(ss.byteLength);
+      if (Cs) throw new bs.s(Cs);
       const {
-        json: qs,
-        bin: Ps
-      } = (0, Is.B)(ss), as = (0, ks.f)(qs, Ps);
-      if (as) throw new Is.p(as);
+        json: ts,
+        bin: ks
+      } = (0, bs.C)(ss), os = (0, cs.h)(ts, ks);
+      if (os) throw new bs.s(os);
       try {
-        return function(ss, Ms) {
-          var qs, Ps, as, Ys, bs, gs, vs, Fs, zs, Xs, ds, os, Bs, Os, is;
-          const Ds = new Map,
-            ts = qs => {
-              let Ps = Ds.get(qs);
-              if (!Ps) {
-                var as;
-                const Ys = ss.bufferViews[qs],
-                  bs = null !== (as = Ys.byteOffset) && void 0 !== as ? as : 0;
-                Ps = {
-                  index: qs,
-                  bytes: Ms.subarray(bs, bs + Ys.byteLength),
-                  byteStride: Ys.byteStride
-                }, Ds.set(qs, Ps)
+        return function(ss, Cs) {
+          var ts, ks, os, Es, Ps, Os, zs, hs, ps, xs, Ds, qs, fs, Hs, Ts;
+          const Ms = new Map,
+            ws = ts => {
+              let ks = Ms.get(ts);
+              if (!ks) {
+                var os;
+                const Es = ss.bufferViews[ts],
+                  Ps = null !== (os = Es.byteOffset) && void 0 !== os ? os : 0;
+                ks = {
+                  index: ts,
+                  bytes: Cs.subarray(Ps, Ps + Es.byteLength),
+                  byteStride: Es.byteStride
+                }, Ms.set(ts, ks)
               }
-              return Ps
+              return ks
             },
-            Gs = new Map,
-            Zs = Ms => {
-              let qs = Gs.get(Ms);
-              if (!qs) {
-                var Ps;
-                const as = ss.accessors[Ms];
-                qs = {
-                  index: Ms,
-                  count: as.count,
-                  type: as.type,
-                  numComponents: Is.t[as.type],
-                  componentType: as.componentType,
-                  normalized: null !== (Ps = as.normalized) && void 0 !== Ps && Ps,
-                  byteOffset: as.byteOffset,
-                  bufferView: void 0 === as.bufferView ? null : ts(as.bufferView),
-                  min: as.min,
-                  max: as.max
-                }, Gs.set(Ms, qs)
+            Xs = new Map,
+            As = Cs => {
+              let ts = Xs.get(Cs);
+              if (!ts) {
+                var ks;
+                const os = ss.accessors[Cs];
+                ts = {
+                  index: Cs,
+                  count: os.count,
+                  type: os.type,
+                  numComponents: bs.t[os.type],
+                  componentType: os.componentType,
+                  normalized: null !== (ks = os.normalized) && void 0 !== ks && ks,
+                  byteOffset: os.byteOffset,
+                  bufferView: void 0 === os.bufferView ? null : ws(os.bufferView),
+                  min: os.min,
+                  max: os.max
+                }, Xs.set(Cs, ts)
               }
-              return qs
+              return ts
             },
-            Us = null !== (qs = null === (Ps = ss.extensionsUsed) || void 0 === Ps ? void 0 : Ps.includes("KHR_draco_mesh_compression")) && void 0 !== qs && qs,
-            Qs = (null !== (as = ss.meshes) && void 0 !== as ? as : []).map(((Ms, qs) => {
-              const Ps = Ms.primitives.map(((Ms, qs) => {
-                var Ps, as, Ys;
-                const bs = Us ? null === (Ps = Ms.extensions) || void 0 === Ps ? void 0 : Ps.KHR_draco_mesh_compression : void 0;
-                let gs = null;
-                const vs = [];
-                if (bs) {
-                  const qs = {
-                    vertices: ss.accessors[Ms.attributes.POSITION].count,
-                    indices: void 0 === Ms.indices ? 0 : ss.accessors[Ms.indices].count,
+            Ss = null !== (ts = null === (ks = ss.extensionsUsed) || void 0 === ks ? void 0 : ks.includes("KHR_draco_mesh_compression")) && void 0 !== ts && ts,
+            us = (null !== (os = ss.meshes) && void 0 !== os ? os : []).map(((Cs, ts) => {
+              const ks = Cs.primitives.map(((Cs, ts) => {
+                var ks, os, Es;
+                const Ps = Ss ? null === (ks = Cs.extensions) || void 0 === ks ? void 0 : ks.KHR_draco_mesh_compression : void 0;
+                let Os = null;
+                const zs = [];
+                if (Ps) {
+                  const ts = {
+                    vertices: ss.accessors[Cs.attributes.POSITION].count,
+                    indices: void 0 === Cs.indices ? 0 : ss.accessors[Cs.indices].count,
                     components: {}
                   };
-                  gs = {
-                    bufferView: ts(bs.bufferView),
+                  Os = {
+                    bufferView: ws(Ps.bufferView),
                     attributeIds: {},
                     normalized: {},
-                    expected: qs
+                    expected: ts
                   };
-                  for (const [Ps, as] of Is.i) {
-                    const Ys = bs.attributes[Ps];
-                    if (void 0 === Ys) continue;
-                    gs.attributeIds[as] = Ys;
-                    const vs = Ms.attributes[Ps];
-                    var Fs;
-                    if (void 0 !== vs) gs.normalized[as] = null !== (Fs = ss.accessors[vs].normalized) && void 0 !== Fs && Fs, qs.components[as] = Is.t[ss.accessors[vs].type]
+                  for (const [ks, os] of bs.m) {
+                    const Es = Ps.attributes[ks];
+                    if (void 0 === Es) continue;
+                    Os.attributeIds[os] = Es;
+                    const zs = Cs.attributes[ks];
+                    var hs;
+                    if (void 0 !== zs) Os.normalized[os] = null !== (hs = ss.accessors[zs].normalized) && void 0 !== hs && hs, ts.components[os] = bs.t[ss.accessors[zs].type]
                   }
                 } else
-                  for (const [ss, zs] of Is.i) {
-                    const qs = Ms.attributes[ss];
-                    void 0 !== qs && vs.push({
+                  for (const [ss, ps] of bs.m) {
+                    const ts = Cs.attributes[ss];
+                    void 0 !== ts && zs.push({
                       semantic: ss,
-                      kind: zs,
-                      accessor: Zs(qs)
+                      kind: ps,
+                      accessor: As(ts)
                     })
                   }
                 return {
-                  index: qs,
-                  mode: null !== (as = Ms.mode) && void 0 !== as ? as : 4,
-                  attributes: vs,
-                  indices: bs || void 0 === Ms.indices ? null : Zs(Ms.indices),
-                  position: void 0 === Ms.attributes.POSITION ? null : Zs(Ms.attributes.POSITION),
-                  material: null !== (Ys = Ms.material) && void 0 !== Ys ? Ys : null,
-                  draco: gs
+                  index: ts,
+                  mode: null !== (os = Cs.mode) && void 0 !== os ? os : 4,
+                  attributes: zs,
+                  indices: Ps || void 0 === Cs.indices ? null : As(Cs.indices),
+                  position: void 0 === Cs.attributes.POSITION ? null : As(Cs.attributes.POSITION),
+                  material: null !== (Es = Cs.material) && void 0 !== Es ? Es : null,
+                  draco: Os
                 }
               }));
               return {
-                index: qs,
-                name: Ms.name,
-                primitives: Ps,
-                extras: Ms.extras
+                index: ts,
+                name: Cs.name,
+                primitives: ks,
+                extras: Cs.extras
               }
             })),
-            Ws = (null !== (Ys = ss.nodes) && void 0 !== Ys ? Ys : []).map(((ss, Ms) => {
-              var qs, Ps;
+            ns = (null !== (Es = ss.nodes) && void 0 !== Es ? Es : []).map(((ss, Cs) => {
+              var ts, ks;
               return {
-                index: Ms,
+                index: Cs,
                 name: ss.name,
-                children: null !== (qs = ss.children) && void 0 !== qs ? qs : [],
-                mesh: null !== (Ps = ss.mesh) && void 0 !== Ps ? Ps : null,
+                children: null !== (ts = ss.children) && void 0 !== ts ? ts : [],
+                mesh: null !== (ks = ss.mesh) && void 0 !== ks ? ks : null,
                 translation: ss.translation,
                 rotation: ss.rotation,
                 scale: ss.scale,
@@ -273,209 +273,209 @@ export const modules = {
                 extras: ss.extras
               }
             })),
-            Es = null !== (bs = null === (gs = ss.extensionsUsed) || void 0 === gs ? void 0 : gs.includes("KHR_materials_unlit")) && void 0 !== bs && bs,
-            cs = null !== (vs = null === (Fs = ss.extensionsUsed) || void 0 === Fs ? void 0 : Fs.includes("KHR_texture_transform")) && void 0 !== vs && vs,
-            Ss = (null !== (zs = ss.materials) && void 0 !== zs ? zs : []).map(((ss, Ms) => {
-              var qs, Ps, as, Ys;
-              const bs = ss.pbrMetallicRoughness,
-                gs = null === bs || void 0 === bs ? void 0 : bs.baseColorTexture;
+            vs = null !== (Ps = null === (Os = ss.extensionsUsed) || void 0 === Os ? void 0 : Os.includes("KHR_materials_unlit")) && void 0 !== Ps && Ps,
+            ls = null !== (zs = null === (hs = ss.extensionsUsed) || void 0 === hs ? void 0 : hs.includes("KHR_texture_transform")) && void 0 !== zs && zs,
+            Vs = (null !== (ps = ss.materials) && void 0 !== ps ? ps : []).map(((ss, Cs) => {
+              var ts, ks, os, Es;
+              const Ps = ss.pbrMetallicRoughness,
+                Os = null === Ps || void 0 === Ps ? void 0 : Ps.baseColorTexture;
               return {
-                index: Ms,
+                index: Cs,
                 name: ss.name,
                 extras: ss.extras,
-                unlit: Es && void 0 !== (null === (qs = ss.extensions) || void 0 === qs ? void 0 : qs.KHR_materials_unlit),
-                pbr: bs ? {
-                  baseColorFactor: bs.baseColorFactor,
-                  metallicFactor: bs.metallicFactor,
-                  roughnessFactor: bs.roughnessFactor
+                unlit: vs && void 0 !== (null === (ts = ss.extensions) || void 0 === ts ? void 0 : ts.KHR_materials_unlit),
+                pbr: Ps ? {
+                  baseColorFactor: Ps.baseColorFactor,
+                  metallicFactor: Ps.metallicFactor,
+                  roughnessFactor: Ps.roughnessFactor
                 } : null,
-                baseColorTexture: gs ? {
-                  texture: gs.index,
-                  transform: cs && (null === (Ps = gs.extensions) || void 0 === Ps ? void 0 : Ps.KHR_texture_transform) || null
+                baseColorTexture: Os ? {
+                  texture: Os.index,
+                  transform: ls && (null === (ks = Os.extensions) || void 0 === ks ? void 0 : ks.KHR_texture_transform) || null
                 } : null,
                 emissiveFactor: ss.emissiveFactor,
-                alphaMode: null !== (as = ss.alphaMode) && void 0 !== as ? as : "OPAQUE",
+                alphaMode: null !== (os = ss.alphaMode) && void 0 !== os ? os : "OPAQUE",
                 alphaCutoff: ss.alphaCutoff,
-                doubleSided: null !== (Ys = ss.doubleSided) && void 0 !== Ys && Ys
+                doubleSided: null !== (Es = ss.doubleSided) && void 0 !== Es && Es
               }
             })),
-            ps = (null !== (Xs = ss.textures) && void 0 !== Xs ? Xs : []).map(((Ms, qs) => {
-              var Ps, as;
-              const Ys = void 0 === Ms.sampler ? xs : {
-                index: Ms.sampler,
-                ...null === (Ps = ss.samplers) || void 0 === Ps ? void 0 : Ps[Ms.sampler]
+            Gs = (null !== (xs = ss.textures) && void 0 !== xs ? xs : []).map(((Cs, ts) => {
+              var ks, os;
+              const Es = void 0 === Cs.sampler ? Ks : {
+                index: Cs.sampler,
+                ...null === (ks = ss.samplers) || void 0 === ks ? void 0 : ks[Cs.sampler]
               };
               return {
-                index: qs,
+                index: ts,
                 sampler: {
-                  index: Ys.index,
-                  magFilter: Ys.magFilter,
-                  minFilter: Ys.minFilter,
-                  wrapS: Ys.wrapS,
-                  wrapT: Ys.wrapT
+                  index: Es.index,
+                  magFilter: Es.magFilter,
+                  minFilter: Es.minFilter,
+                  wrapS: Es.wrapS,
+                  wrapT: Es.wrapT
                 },
-                image: null !== (as = Ms.source) && void 0 !== as ? as : -1
+                image: null !== (os = Cs.source) && void 0 !== os ? os : -1
               }
             })),
-            Hs = (null !== (ds = ss.images) && void 0 !== ds ? ds : []).map(((ss, Ms) => ({
-              index: Ms,
+            as = (null !== (Ds = ss.images) && void 0 !== Ds ? Ds : []).map(((ss, Cs) => ({
+              index: Cs,
               name: ss.name,
               mimeType: ss.mimeType,
-              bufferView: ts(ss.bufferView)
+              bufferView: ws(ss.bufferView)
             }))),
-            Ks = null !== (os = (0, Is.A)(ss)) && void 0 !== os ? os : 0;
+            Fs = null !== (qs = (0, bs.A)(ss)) && void 0 !== qs ? qs : 0;
           return {
             json: ss,
-            rootNodes: null !== (Bs = null === (Os = ss.scenes) || void 0 === Os || null === (is = Os[Ks]) || void 0 === is ? void 0 : is.nodes) && void 0 !== Bs ? Bs : [],
-            nodes: Ws,
-            meshes: Qs,
-            materials: Ss,
-            textures: ps,
-            images: Hs
+            rootNodes: null !== (fs = null === (Hs = ss.scenes) || void 0 === Hs || null === (Ts = Hs[Fs]) || void 0 === Ts ? void 0 : Ts.nodes) && void 0 !== fs ? fs : [],
+            nodes: ns,
+            meshes: us,
+            materials: Vs,
+            textures: Gs,
+            images: as
           }
-        }(qs, Ps)
-      } catch (Ys) {
-        throw Ys instanceof Is.m ? Ys : new Is.m(`reading the GLB failed: ${Ys instanceof Error?Ys.message:String(Ys)}`)
+        }(ts, ks)
+      } catch (Es) {
+        throw Es instanceof bs.q ? Es : new bs.q(`reading the GLB failed: ${Es instanceof Error?Es.message:String(Es)}`)
       }
     }
-    async function Ts(ss, Ms) {
-      var qs, Ps;
-      const as = ss.draco;
-      if (!as) throw new Is.m("not a Draco primitive");
-      let Ys;
+    async function Ls(ss, Cs) {
+      var ts, ks;
+      const os = ss.draco;
+      if (!os) throw new bs.q("not a Draco primitive");
+      let Es;
       try {
-        Ys = await Ms(as.bufferView.bytes, as.attributeIds, as.expected)
-      } catch (Fs) {
-        throw new Is.m(`Draco decoding failed: ${Fs instanceof Error?Fs.message:String(Fs)}`)
+        Es = await Cs(os.bufferView.bytes, os.attributeIds, os.expected)
+      } catch (hs) {
+        throw new bs.q(`Draco decoding failed: ${hs instanceof Error?hs.message:String(hs)}`)
       }
       const {
-        vertices: bs,
-        indices: gs,
-        components: vs
-      } = as.expected;
-      if (Ys.totalVertices !== bs || (null !== (qs = null === (Ps = Ys.indices) || void 0 === Ps ? void 0 : Ps.length) && void 0 !== qs ? qs : 0) !== gs || Ys.attributes.some((ss => ss.size !== vs[ss.kind] || ss.data.length !== bs * ss.size))) throw new Is.m("Draco decoding gave other counts than the accessors declare");
-      for (const zs of Ys.attributes) {
-        const ss = as.normalized[zs.kind];
-        void 0 !== ss && (zs.normalized = ss)
+        vertices: Ps,
+        indices: Os,
+        components: zs
+      } = os.expected;
+      if (Es.totalVertices !== Ps || (null !== (ts = null === (ks = Es.indices) || void 0 === ks ? void 0 : ks.length) && void 0 !== ts ? ts : 0) !== Os || Es.attributes.some((ss => ss.size !== zs[ss.kind] || ss.data.length !== Ps * ss.size))) throw new bs.q("Draco decoding gave other counts than the accessors declare");
+      for (const ps of Es.attributes) {
+        const ss = os.normalized[ps.kind];
+        void 0 !== ss && (ps.normalized = ss)
       }
-      return Ys
+      return Es
     }
-    const ls = new WeakMap;
+    const gs = new WeakMap;
 
-    function As(ss, Ms) {
-      var qs;
-      const Ps = null !== (qs = ls.get(ss)) && void 0 !== qs ? qs : Ms(ss);
-      return ls.set(ss, Ps), Ps
-    }
-
-    function fs(ss) {
-      const Ms = ss.bufferView,
-        qs = 5125 === ss.componentType ? Uint32Array : Uint16Array,
-        Ps = Ms.bytes.buffer,
-        as = Ms.bytes.byteOffset + (ss.byteOffset || 0);
-      return as % qs.BYTES_PER_ELEMENT !== 0 ? new qs(Ps.slice(as, as + ss.count * qs.BYTES_PER_ELEMENT), 0) : new qs(Ps, as, ss.count)
-    }
-
-    function Rs(ss, Ms) {
-      if (ss.min && ss.max) return [new Float64Array(ss.min), new Float64Array(ss.max)];
-      const qs = Ms.find((ss => {
-          let {
-            kind: Ms
-          } = ss;
-          return "position" === Ms
-        })),
-        Ps = qs ? (0, ns.d)(qs, ss.count) : new Float32Array(0);
-      return (0, ns.l)(Ps.length / 3, ((ss, Ms) => Ps[3 * ss + Ms]))
+    function Us(ss, Cs) {
+      var ts;
+      const ks = null !== (ts = gs.get(ss)) && void 0 !== ts ? ts : Cs(ss);
+      return gs.set(ss, ks), ks
     }
 
     function ys(ss) {
-      const Ms = ss.attributes.map((ss => {
-          var Ms, qs;
+      const Cs = ss.bufferView,
+        ts = 5125 === ss.componentType ? Uint32Array : Uint16Array,
+        ks = Cs.bytes.buffer,
+        os = Cs.bytes.byteOffset + (ss.byteOffset || 0);
+      return os % ts.BYTES_PER_ELEMENT !== 0 ? new ts(ks.slice(os, os + ss.count * ts.BYTES_PER_ELEMENT), 0) : new ts(ks, os, ss.count)
+    }
+
+    function Ws(ss, Cs) {
+      if (ss.min && ss.max) return [new Float64Array(ss.min), new Float64Array(ss.max)];
+      const ts = Cs.find((ss => {
           let {
-            kind: Ps,
-            accessor: as
+            kind: Cs
+          } = ss;
+          return "position" === Cs
+        })),
+        ks = ts ? (0, Bs.h)(ts, ss.count) : new Float32Array(0);
+      return (0, Bs.u)(ks.length / 3, ((ss, Cs) => ks[3 * ss + Cs]))
+    }
+
+    function is(ss) {
+      const Cs = ss.attributes.map((ss => {
+          var Cs, ts;
+          let {
+            kind: ks,
+            accessor: os
           } = ss;
           const {
-            bufferView: Ys,
-            numComponents: bs
-          } = as;
-          if (!Ys) {
+            bufferView: Es,
+            numComponents: Ps
+          } = os;
+          if (!Es) {
             return {
-              kind: Ps,
-              data: As(as, (() => new Float32Array(bs * as.count))),
+              kind: ks,
+              data: Us(os, (() => new Float32Array(Ps * os.count))),
               offset: 0,
-              stride: 4 * bs,
-              components: bs,
+              stride: 4 * Ps,
+              components: Ps,
               glType: 5126,
               isNormalized: !1
             }
           }
-          const gs = null !== (Ms = Ys.byteStride) && void 0 !== Ms ? Ms : bs * Is.e[as.componentType];
+          const Os = null !== (Cs = Es.byteStride) && void 0 !== Cs ? Cs : Ps * bs.e[os.componentType];
           return {
-            kind: Ps,
-            data: Ys.bytes,
-            offset: null !== (qs = as.byteOffset) && void 0 !== qs ? qs : 0,
-            stride: gs,
-            components: bs,
-            glType: as.componentType,
-            isNormalized: as.normalized
+            kind: ks,
+            data: Es.bytes,
+            offset: null !== (ts = os.byteOffset) && void 0 !== ts ? ts : 0,
+            stride: Os,
+            components: Ps,
+            glType: os.componentType,
+            isNormalized: os.normalized
           }
         })),
-        qs = ss.indices,
-        Ps = qs && As(qs, fs),
-        as = ss.position;
-      return new ns.c(Ms, Ps, as.count, ...Rs(as, Ms))
+        ts = ss.indices,
+        ks = ts && Us(ts, ys),
+        os = ss.position;
+      return new Bs.e(Cs, ks, os.count, ...Ws(os, Cs))
     }
-    const Cs = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
+    const rs = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
 
-    function es(ss, Ms) {
-      const qs = Ms.attributes.map((ss => {
+    function Zs(ss, Cs) {
+      const ts = Cs.attributes.map((ss => {
         let {
-          kind: Ms,
-          data: qs,
-          size: Ps,
-          byteOffset: as,
-          byteStride: Ys,
-          normalized: bs
+          kind: Cs,
+          data: ts,
+          size: ks,
+          byteOffset: os,
+          byteStride: Es,
+          normalized: Ps
         } = ss;
         return {
-          kind: Ms,
-          data: qs,
-          offset: as,
-          stride: Ys,
-          components: Ps,
-          glType: 5120 + Cs.indexOf(qs.constructor),
-          isNormalized: bs
+          kind: Cs,
+          data: ts,
+          offset: os,
+          stride: Es,
+          components: ks,
+          glType: 5120 + rs.indexOf(ts.constructor),
+          isNormalized: Ps
         }
       }));
-      return new ns.c(qs, Ms.indices, Ms.totalVertices, ...Rs(ss.position, qs))
+      return new Bs.e(ts, Cs.indices, Cs.totalVertices, ...Ws(ss.position, ts))
     }
 
-    function hs(ss) {
-      const Ms = ss.lastIndexOf("/");
-      return Ms < 0 ? ss : ss.substring(Ms + 1)
+    function Qs(ss) {
+      const Cs = ss.lastIndexOf("/");
+      return Cs < 0 ? ss : ss.substring(Cs + 1)
     }
 
-    function Ns(ss) {
-      const Ms = ss.lastIndexOf("/");
-      return Ms < 0 ? "" : ss.substring(0, Ms + 1)
+    function Is(ss) {
+      const Cs = ss.lastIndexOf("/");
+      return Cs < 0 ? "" : ss.substring(0, Cs + 1)
     }
 
-    function us(ss) {
+    function Ys(ss) {
       return ss.name || `node${ss.index}`
     }
-    const Vs = {
+    const ds = {
         rotation: [0, 1, 0, 0],
         scale: [1, 1, -1]
       },
-      ws = {
+      es = {
         9728: 12,
         9729: 2,
         9984: 9,
         9985: 11,
         9986: 10
       },
-      rs = {
+      Ns = {
         9728: 1,
         9729: 7,
         9984: 4,
@@ -485,352 +485,352 @@ export const modules = {
       };
 
     function ms(ss) {
-      var Ms, qs, Ps, as;
-      const Ys = null !== (Ms = ss.minFilter) && void 0 !== Ms ? Ms : 9987;
-      return 9729 === (null !== (qs = ss.magFilter) && void 0 !== qs ? qs : 9729) ? null !== (Ps = ws[Ys]) && void 0 !== Ps ? Ps : 3 : null !== (as = rs[Ys]) && void 0 !== as ? as : 4
+      var Cs, ts, ks, os;
+      const Es = null !== (Cs = ss.minFilter) && void 0 !== Cs ? Cs : 9987;
+      return 9729 === (null !== (ts = ss.magFilter) && void 0 !== ts ? ts : 9729) ? null !== (ks = es[Es]) && void 0 !== ks ? ks : 3 : null !== (os = Ns[Es]) && void 0 !== os ? os : 4
     }
-    const sM = {
+    const sC = {
       33071: 0,
       33648: 2
     };
 
-    function MM(ss) {
-      var Ms;
-      return null !== (Ms = sM[null !== ss && void 0 !== ss ? ss : 10497]) && void 0 !== Ms ? Ms : 1
+    function CC(ss) {
+      var Cs;
+      return null !== (Cs = sC[null !== ss && void 0 !== ss ? ss : 10497]) && void 0 !== Cs ? Cs : 1
     }
 
-    function qM(ss) {
+    function tC(ss) {
       return 9728 === ss.minFilter || 9729 === ss.minFilter
     }
 
-    function PM(ss) {
-      var Ms, qs, Ps;
-      const as = Float64Array.from(null !== (Ms = ss.scale) && void 0 !== Ms ? Ms : [1, 1, 1]);
-      return ss.hasCamera && (as[0] = -1), {
-        translation: Float64Array.from(null !== (qs = ss.translation) && void 0 !== qs ? qs : [0, 0, 0]),
-        rotation: Float64Array.from(null !== (Ps = ss.rotation) && void 0 !== Ps ? Ps : [0, 0, 0, 1]),
-        scale: as
+    function kC(ss) {
+      var Cs, ts, ks;
+      const os = Float64Array.from(null !== (Cs = ss.scale) && void 0 !== Cs ? Cs : [1, 1, 1]);
+      return ss.hasCamera && (os[0] = -1), {
+        translation: Float64Array.from(null !== (ts = ss.translation) && void 0 !== ts ? ts : [0, 0, 0]),
+        rotation: Float64Array.from(null !== (ks = ss.rotation) && void 0 !== ks ? ks : [0, 0, 0, 1]),
+        scale: os
       }
     }
 
-    function aM(ss, Ms) {
+    function oC(ss, Cs) {
       let {
-        translation: qs,
-        rotation: Ps,
-        scale: as
+        translation: ts,
+        rotation: ks,
+        scale: os
       } = ss;
-      const Ys = new Float32Array(16);
-      return (0, Ks.e)(as, 0, Ps, 0, qs, 0, Ys), Ms && (0, Ks.m)(Ys, Ms, 0, Ys), Ys
+      const Es = new Float32Array(16);
+      return (0, Fs.b)(os, 0, ks, 0, ts, 0, Es), Cs && (0, Fs.i)(Es, Cs, 0, Es), Es
     }
-    class YM {
-      constructor(ss, Ms, qs, Ps) {
-        this.model = ss, this.decode = Ms, this.fileInfo = qs, this.uniqueRootUrl = Ps, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
-        const as = new Set,
-          Ys = (Ms, qs) => {
-            const Ps = ss.nodes[Ms];
-            if (this.parents.has(Ps)) throw new Is.m(`/nodes/${Ms}: Invalid recursive node hierarchy`);
-            this.parents.set(Ps, qs);
-            const bs = null === Ps.mesh ? [] : ss.meshes[Ps.mesh].primitives,
-              gs = bs.map((ss => {
-                const Ms = bs.length > 1;
+    class EC {
+      constructor(ss, Cs, ts, ks) {
+        this.model = ss, this.decode = Cs, this.fileInfo = ts, this.uniqueRootUrl = ks, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
+        const os = new Set,
+          Es = (Cs, ts) => {
+            const ks = ss.nodes[Cs];
+            if (this.parents.has(ks)) throw new bs.q(`/nodes/${Cs}: Invalid recursive node hierarchy`);
+            this.parents.set(ks, ts);
+            const Ps = null === ks.mesh ? [] : ss.meshes[ks.mesh].primitives,
+              Os = Ps.map((ss => {
+                const Cs = Ps.length > 1;
                 return {
-                  name: Ms ? `${us(Ps)}_primitive${ss.index}` : us(Ps),
-                  node: Ps,
+                  name: Cs ? `${Ys(ks)}_primitive${ss.index}` : Ys(ks),
+                  node: ks,
                   primitive: ss,
-                  part: Ms,
+                  part: Cs,
                   geometry: null
                 }
               }));
-            this.uses.set(Ps, gs);
-            const vs = null !== Ps.mesh && as.has(Ps.mesh);
-            as.add(Ps.mesh), this.own.set(Ps, vs ? [] : gs);
-            for (const ss of Ps.children) Ys(ss, Ps)
+            this.uses.set(ks, Os);
+            const zs = null !== ks.mesh && os.has(ks.mesh);
+            os.add(ks.mesh), this.own.set(ks, zs ? [] : Os);
+            for (const ss of ks.children) Es(ss, ks)
           };
-        for (const bs of ss.rootNodes) Ys(bs, null);
+        for (const Ps of ss.rootNodes) Es(Ps, null);
         this.primitives = ss.nodes.flatMap((ss => {
-          var Ms;
-          return null !== (Ms = this.own.get(ss)) && void 0 !== Ms ? Ms : []
+          var Cs;
+          return null !== (Cs = this.own.get(ss)) && void 0 !== Cs ? Cs : []
         }))
       }
       decodeGeometries() {
         const ss = new Map;
-        return Promise.all(this.primitives.map((async Ms => {
+        return Promise.all(this.primitives.map((async Cs => {
           const {
-            primitive: qs
-          } = Ms, Ps = qs.draco;
-          let as = Ps ? ss.get(Ps.bufferView.index) : Promise.resolve(ys(qs));
-          as || (as = Ts(qs, this.decode).then((ss => es(qs, ss))), ss.set(Ps.bufferView.index, as)), Ms.geometry = await as
+            primitive: ts
+          } = Cs, ks = ts.draco;
+          let os = ks ? ss.get(ks.bufferView.index) : Promise.resolve(is(ts));
+          os || (os = Ls(ts, this.decode).then((ss => Zs(ts, ss))), ss.set(ks.bufferView.index, os)), Cs.geometry = await os
         })))
       }
       parentOf(ss) {
-        var Ms;
-        return null !== (Ms = this.parents.get(ss)) && void 0 !== Ms ? Ms : null
+        var Cs;
+        return null !== (Cs = this.parents.get(ss)) && void 0 !== Cs ? Cs : null
       }
       meshesUnder(ss) {
-        const Ms = this.model.nodes.filter((ss => this.uses.has(ss)));
-        for (const Ps of Ms) {
-          const Ms = this.uses.get(Ps),
-            qs = Ms.find((Ms => Ms.name === ss));
-          if (qs) return 1 === Ms.length ? this.subtree(Ps) : this.own.get(Ps).includes(qs) ? [qs] : []
+        const Cs = this.model.nodes.filter((ss => this.uses.has(ss)));
+        for (const ks of Cs) {
+          const Cs = this.uses.get(ks),
+            ts = Cs.find((Cs => Cs.name === ss));
+          if (ts) return 1 === Cs.length ? this.subtree(ks) : this.own.get(ks).includes(ts) ? [ts] : []
         }
-        const qs = Ms.find((Ms => 1 !== this.uses.get(Ms).length && us(Ms) === ss));
-        return qs ? this.subtree(qs) : null
+        const ts = Cs.find((Cs => 1 !== this.uses.get(Cs).length && Ys(Cs) === ss));
+        return ts ? this.subtree(ts) : null
       }
       subtree(ss) {
         return [...this.own.get(ss), ...ss.children.flatMap((ss => this.subtree(this.model.nodes[ss])))]
       }
-      worldMatrix(ss, Ms, qs) {
-        let Ps = aM(PM(Ms ? Vs : {}), null);
-        const as = [];
-        for (let bs = ss.part ? ss.node : this.parentOf(ss.node); bs; bs = this.parentOf(bs)) as.unshift(bs);
-        for (const bs of as) Ps = aM(PM(bs), Ps);
-        const Ys = PM(ss.part ? {} : ss.node);
-        return void 0 !== qs && Ys.scale.fill(qs), aM(Ys, Ps)
+      worldMatrix(ss, Cs, ts) {
+        let ks = oC(kC(Cs ? ds : {}), null);
+        const os = [];
+        for (let Ps = ss.part ? ss.node : this.parentOf(ss.node); Ps; Ps = this.parentOf(Ps)) os.unshift(Ps);
+        for (const Ps of os) ks = oC(kC(Ps), ks);
+        const Es = kC(ss.part ? {} : ss.node);
+        return void 0 !== ts && Es.scale.fill(ts), oC(Es, ks)
       }
       floats(ss) {
         const {
-          vertexAttributes: Ms,
-          vertexCount: qs
+          vertexAttributes: Cs,
+          vertexCount: ts
         } = ss.geometry;
-        return new Map(Ms.map((ss => [ss.kind, (0, ns.d)(ss, qs)])))
+        return new Map(Cs.map((ss => [ss.kind, (0, Bs.h)(ss, ts)])))
       }
       imageUrl(ss) {
-        return function(ss, Ms, qs) {
+        return function(ss, Cs, ts) {
           let {
-            name: Ps
-          } = Ms;
-          return `data:${ss}${Ps}#image${qs}`
+            name: ks
+          } = Cs;
+          return `data:${ss}${ks}#image${ts}`
         }(this.uniqueRootUrl, this.fileInfo, ss)
       }
-      textureDesc(ss, Ms) {
-        var qs;
+      textureDesc(ss, Cs) {
+        var ts;
         let {
-          texture: Ps,
-          transform: as
+          texture: ks,
+          transform: os
         } = ss;
         const {
-          sampler: Ys,
-          image: bs
-        } = this.model.textures[Ps], {
-          bufferView: gs,
-          mimeType: vs,
-          name: Fs
-        } = this.model.images[bs], zs = as && {
-          ...as.offset ? {
-            uOffset: as.offset[0],
-            vOffset: as.offset[1]
+          sampler: Es,
+          image: Ps
+        } = this.model.textures[ks], {
+          bufferView: Os,
+          mimeType: zs,
+          name: hs
+        } = this.model.images[Ps], ps = os && {
+          ...os.offset ? {
+            uOffset: os.offset[0],
+            vOffset: os.offset[1]
           } : {},
           uRotationCenter: 0,
           vRotationCenter: 0,
-          ...as.rotation ? {
-            wAng: -as.rotation
+          ...os.rotation ? {
+            wAng: -os.rotation
           } : {},
-          ...as.scale ? {
-            uScale: as.scale[0],
-            vScale: as.scale[1]
+          ...os.scale ? {
+            uScale: os.scale[0],
+            vScale: os.scale[1]
           } : {}
         };
         return {
-          url: this.imageUrl(bs),
-          noMipmap: qM(Ys),
+          url: this.imageUrl(Ps),
+          noMipmap: tC(Es),
           invertY: !1,
-          samplingMode: ms(Ys),
+          samplingMode: ms(Es),
           data: {
-            bytes: gs.bytes,
-            mimeType: vs,
-            label: Fs,
-            context: `/textures/${Ps}`
+            bytes: Os.bytes,
+            mimeType: zs,
+            label: hs,
+            context: `/textures/${ks}`
           },
           sets: {
-            wrapU: MM(Ys.wrapS),
-            wrapV: MM(Ys.wrapT),
-            ...zs,
-            coordinatesIndex: null !== (qs = null === as || void 0 === as ? void 0 : as.texCoord) && void 0 !== qs ? qs : 0,
-            hasAlpha: Ms
+            wrapU: CC(Es.wrapS),
+            wrapV: CC(Es.wrapT),
+            ...ps,
+            coordinatesIndex: null !== (ts = null === os || void 0 === os ? void 0 : os.texCoord) && void 0 !== ts ? ts : 0,
+            hasAlpha: Cs
           }
         }
       }
     }
-    async function bM(ss, Ms, qs, Ps, as, Ys) {
-      let bs = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      const gs = function(ss, Ms, qs) {
-          return "string" !== typeof Ms ? {
+    async function PC(ss, Cs, ts, ks, os, Es) {
+      let Ps = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+      const Os = function(ss, Cs, ts) {
+          return "string" !== typeof Cs ? {
             url: "",
             rootUrl: ss,
-            name: qs()
-          } : Ms ? Ms.startsWith("data:") ? {
-            url: Ms,
+            name: ts()
+          } : Cs ? Cs.startsWith("data:") ? {
+            url: Cs,
             rootUrl: ss,
             name: ""
           } : ss ? {
-            url: ss + Ms,
+            url: ss + Cs,
             rootUrl: ss,
-            name: Ms
+            name: Cs
           } : {
-            url: Ms,
-            rootUrl: Ns(Ms),
-            name: hs(Ms)
+            url: Cs,
+            rootUrl: Is(Cs),
+            name: Qs(Cs)
           } : {
             url: ss,
-            rootUrl: Ns(ss),
-            name: hs(ss)
+            rootUrl: Is(ss),
+            name: Qs(ss)
           }
-        }(qs, ss, as),
-        vs = {};
-      Ms.addPendingData(vs);
+        }(ts, ss, os),
+        zs = {};
+      Cs.addPendingData(zs);
       try {
-        const qs = Ls(await async function(ss, Ms) {
-            return "string" !== typeof Ms ? Ms : ss.url.startsWith("data:") ? (0, Is.w)(ss.url) : await (0, Is.y)(ss.url)
-          }(gs, ss)),
-          vs = new YM(qs, Ps, gs, function(ss, Ms) {
+        const ts = Rs(await async function(ss, Cs) {
+            return "string" !== typeof Cs ? Cs : ss.url.startsWith("data:") ? (0, bs.u)(ss.url) : await (0, bs.x)(ss.url)
+          }(Os, ss)),
+          zs = new EC(ts, ks, Os, function(ss, Cs) {
             let {
-              rootUrl: qs,
-              name: Ps
+              rootUrl: ts,
+              name: ks
             } = ss;
-            return !qs.startsWith("file:") && Ps ? qs : `${qs}${Ms()}/`
-          }(gs, as));
-        return await Ys(vs), Ms.importedMeshesFiles && (Ms.loadingPluginName = "JC", bs && Ms.importedMeshesFiles.push(gs.url)), vs
+            return !ts.startsWith("file:") && ks ? ts : `${ts}${Cs()}/`
+          }(Os, os));
+        return await Es(zs), Cs.importedMeshesFiles && (Cs.loadingPluginName = "mJ", Ps && Cs.importedMeshesFiles.push(Os.url)), zs
       } finally {
-        Ms.removePendingData(vs)
+        Cs.removePendingData(zs)
       }
     }
-    var gM = qs(40509),
-      vM = qs(40356),
-      FM = qs(40935);
+    var OC = ts(40556),
+      zC = ts(40413),
+      hC = ts(40966);
 
-    function zM(ss) {
+    function pC(ss) {
       if (null === ss || void 0 === ss || !ss.min || !ss.max) return null;
-      const [Ms, qs, Ps] = ss.min, [as, Ys, bs] = ss.max, {
-        BoundingInfo: gs,
-        uB: vs
-      } = (0, gM.d)();
-      return new gs(new vs(Ms, qs, Ps), new vs(as, Ys, bs))
+      const [Cs, ts, ks] = ss.min, [os, Es, Ps] = ss.max, {
+        BoundingInfo: Os,
+        pH: zs
+      } = (0, OC.d)();
+      return new Os(new zs(Cs, ts, ks), new zs(os, Es, Ps))
     }
 
-    function XM(ss) {
-      (0, vM.e)(ss) || (ss.geometry && ss.geometry.useBoundingInfoFromGeometry ? ss._updateBoundingInfo() : ss.refreshBoundingInfo(!0, !0))
+    function xC(ss) {
+      (0, zC.e)(ss) || (ss.geometry && ss.geometry.useBoundingInfoFromGeometry ? ss._updateBoundingInfo() : ss.refreshBoundingInfo(!0, !0))
     }
-    class dM {
-      constructor(ss, Ms) {
-        this.mO = ss, this.decode = Ms, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
+    class DC {
+      constructor(ss, Cs) {
+        this.fT = ss, this.decode = Cs, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
       }
       viewBytes(ss) {
-        let Ms = this.viewData.get(ss.index);
-        return Ms || (Ms = this.bufferData.then((() => ss.bytes)), this.viewData.set(ss.index, Ms)), Ms
+        let Cs = this.viewData.get(ss.index);
+        return Cs || (Cs = this.bufferData.then((() => ss.bytes)), this.viewData.set(ss.index, Cs)), Cs
       }
       viewBuffer(ss) {
-        let Ms = this.viewBuffers.get(ss.index);
-        return Ms || (Ms = this.viewBytes(ss).then((ss => new((0, gM.d)().hz)(this.mO.hB(), ss, !1))), this.viewBuffers.set(ss.index, Ms)), Ms
+        let Cs = this.viewBuffers.get(ss.index);
+        return Cs || (Cs = this.viewBytes(ss).then((ss => new((0, OC.d)().lx)(this.fT.zH(), ss, !1))), this.viewBuffers.set(ss.index, Cs)), Cs
       }
-      vertexBuffer(ss, Ms) {
+      vertexBuffer(ss, Cs) {
         const {
-          kind: qs,
-          data: Ps
-        } = Ms, as = `${ss.index}:${qs}`;
-        let Ys = this.vertexBuffers.get(as);
-        if (!Ys) {
-          const bs = ss.bufferView;
-          Ys = bs ? this.viewBuffer(bs).then((ss => this.layoutVertexBuffer(ss, Ms))) : Promise.resolve(Ps).then((ss => new((0, gM.d)().VertexBuffer)(this.mO.hB(), ss, qs, !1))), this.vertexBuffers.set(as, Ys)
+          kind: ts,
+          data: ks
+        } = Cs, os = `${ss.index}:${ts}`;
+        let Es = this.vertexBuffers.get(os);
+        if (!Es) {
+          const Ps = ss.bufferView;
+          Es = Ps ? this.viewBuffer(Ps).then((ss => this.layoutVertexBuffer(ss, Cs))) : Promise.resolve(ks).then((ss => new((0, OC.d)().VertexBuffer)(this.fT.zH(), ss, ts, !1))), this.vertexBuffers.set(os, Es)
         }
-        return Ys
+        return Es
       }
-      layoutVertexBuffer(ss, Ms) {
+      layoutVertexBuffer(ss, Cs) {
         let {
-          kind: qs,
-          offset: Ps,
-          stride: as,
-          components: Ys,
-          glType: bs,
-          isNormalized: gs
-        } = Ms;
-        const vs = this.mO.hB();
-        return new((0, gM.d)().VertexBuffer)(vs, ss, qs, !1, void 0, as, void 0, Ps, Ys, bs, gs, !0, void 0, !0)
+          kind: ts,
+          offset: ks,
+          stride: os,
+          components: Es,
+          glType: Ps,
+          isNormalized: Os
+        } = Cs;
+        const zs = this.fT.zH();
+        return new((0, OC.d)().VertexBuffer)(zs, ss, ts, !1, void 0, os, void 0, ks, Es, Ps, Os, !0, void 0, !0)
       }
-      load(ss, Ms, qs) {
-        const Ps = (0, vM.e)(qs),
-          as = ss => {
-            Ps || (qs._delayInfo = qs._delayInfo || [], -1 === qs._delayInfo.indexOf(ss) && qs._delayInfo.push(ss))
+      load(ss, Cs, ts) {
+        const ks = (0, zC.e)(ts),
+          os = ss => {
+            ks || (ts._delayInfo = ts._delayInfo || [], -1 === ts._delayInfo.indexOf(ss) && ts._delayInfo.push(ss))
           },
-          Ys = Ms.draco;
-        if (Ys) {
-          for (const ss in Ys.attributeIds) as(ss);
-          let bs = this.dracoGeometry.get(Ys.bufferView.index);
-          return bs || (bs = this.viewBytes(Ys.bufferView).then((async () => {
-            let as;
+          Es = Cs.draco;
+        if (Es) {
+          for (const ss in Es.attributeIds) os(ss);
+          let Ps = this.dracoGeometry.get(Es.bufferView.index);
+          return Ps || (Ps = this.viewBytes(Es.bufferView).then((async () => {
+            let os;
             try {
-              as = await Ts(Ms, this.decode)
-            } catch (vs) {
-              throw new Is.m(`${ss}: ${vs instanceof Error?vs.message:String(vs)}`)
+              os = await Ls(Cs, this.decode)
+            } catch (zs) {
+              throw new bs.q(`${ss}: ${zs instanceof Error?zs.message:String(zs)}`)
             }
-            const Ys = es(Ms, as);
-            if (Ps) return Ys;
-            const bs = zM(Ms.position),
-              gs = new((0, gM.d)().MirroredGeometry)(qs.name, this.mO);
-            bs && (gs._boundingInfo = bs, gs.useBoundingInfoFromGeometry = !0), Ys.indexData && gs.setIndices(Ys.indexData);
-            for (const ss of Ys.vertexAttributes) gs.setVerticesBuffer(this.layoutVertexBuffer(ss.data, ss), Ys.vertexCount);
-            return gs.link(Ys), gs
-          })), this.dracoGeometry.set(Ys.bufferView.index, bs)), bs
+            const Es = Zs(Cs, os);
+            if (ks) return Es;
+            const Ps = pC(Cs.position),
+              Os = new((0, OC.d)().MirroredGeometry)(ts.name, this.fT);
+            Ps && (Os._boundingInfo = Ps, Os.useBoundingInfoFromGeometry = !0), Es.indexData && Os.setIndices(Es.indexData);
+            for (const ss of Es.vertexAttributes) Os.setVerticesBuffer(this.layoutVertexBuffer(ss.data, ss), Es.vertexCount);
+            return Os.link(Es), Os
+          })), this.dracoGeometry.set(Es.bufferView.index, Ps)), Ps
         }
-        const bs = [],
-          gs = ys(Ms);
-        if (Ps) return qs.isUnIndexed = !gs.indexData, qs.hasVertexAlpha = (0, FM.f)(Ms), Promise.resolve(gs);
-        const vs = new((0, gM.d)().MirroredGeometry)(qs.name, this.mO),
+        const Ps = [],
+          Os = is(Cs);
+        if (ks) return ts.isUnIndexed = !Os.indexData, ts.hasVertexAlpha = (0, hC.h)(Cs), Promise.resolve(Os);
+        const zs = new((0, OC.d)().MirroredGeometry)(ts.name, this.fT),
           {
-            indexData: Fs
-          } = gs;
-        Fs ? bs.push(this.viewBytes(Ms.indices.bufferView).then((() => {
-          vs.setIndices(Fs)
-        }))) : qs.isUnIndexed = !0;
-        for (const [zs, {
-            kind: Xs,
-            accessor: ds
-          }] of Ms.attributes.entries()) as(Xs), bs.push(this.vertexBuffer(ds, gs.vertexAttributes[zs]).then((ss => {
+            indexData: hs
+          } = Os;
+        hs ? Ps.push(this.viewBytes(Cs.indices.bufferView).then((() => {
+          zs.setIndices(hs)
+        }))) : ts.isUnIndexed = !0;
+        for (const [ps, {
+            kind: xs,
+            accessor: Ds
+          }] of Cs.attributes.entries()) os(xs), Ps.push(this.vertexBuffer(Ds, Os.vertexAttributes[ps]).then((ss => {
           if ("position" === ss.getKind()) {
-            const ss = zM(ds);
-            ss && (vs._boundingInfo = ss, vs.useBoundingInfoFromGeometry = !0)
+            const ss = pC(Ds);
+            ss && (zs._boundingInfo = ss, zs.useBoundingInfoFromGeometry = !0)
           }
-          vs.setVerticesBuffer(ss, gs.vertexCount)
+          zs.setVerticesBuffer(ss, Os.vertexCount)
         })));
-        return (0, FM.f)(Ms) && (qs.hasVertexAlpha = !0), Promise.all(bs).then((() => (vs.link(gs), vs)))
+        return (0, hC.h)(Cs) && (ts.hasVertexAlpha = !0), Promise.all(Ps).then((() => (zs.link(Os), zs)))
       }
     }
-    var oM, BM = qs(40291),
-      OM = qs(40063),
-      JM = qs(40940),
-      iM = qs(40185),
-      DM = qs(40267),
-      tM = qs(2779),
-      GM = qs(40234);
+    var qC, fC = ts(40354),
+      HC = ts(40163),
+      TC = ts(40977),
+      MC = ts(40273),
+      wC = ts(40335),
+      XC = ts(2808),
+      AC = ts(40313);
 
-    function ZM(ss, Ms) {
+    function SC(ss, Cs) {
       ss.metadata = ss.metadata || {};
-      const qs = ss._internalMetadata = ss._internalMetadata || {},
-        Ps = qs.JC = qs.JC || {};
-      (Ps.pointers = Ps.pointers || []).push(Ms)
+      const ts = ss._internalMetadata = ss._internalMetadata || {},
+        ks = ts.mJ = ts.mJ || {};
+      (ks.pointers = ks.pointers || []).push(Cs)
     }
 
-    function UM(ss, Ms) {
-      if (Ms && Object.keys(Ms).length > 0) {
-        const qs = ss.metadata = ss.metadata || {};
-        (qs.JC = qs.JC || {}).extras = Ms
+    function uC(ss, Cs) {
+      if (Cs && Object.keys(Cs).length > 0) {
+        const ts = ss.metadata = ss.metadata || {};
+        (ts.mJ = ts.mJ || {}).extras = Cs
       }
     }
 
-    function QM(ss, Ms) {
-      Ms.position = ss.translation ? OM.uB.FromArray(ss.translation) : OM.uB.Zero(), Ms.rotationQuaternion = ss.rotation ? OM.Quaternion.FromArray(ss.rotation) : OM.Quaternion.Identity(), Ms.oX = ss.scale ? OM.uB.FromArray(ss.scale) : OM.uB.One()
+    function nC(ss, Cs) {
+      Cs.position = ss.translation ? HC.pH.FromArray(ss.translation) : HC.pH.Zero(), Cs.rotationQuaternion = ss.rotation ? HC.Quaternion.FromArray(ss.rotation) : HC.Quaternion.Identity(), Cs.jx = ss.scale ? HC.pH.FromArray(ss.scale) : HC.pH.One()
     }
-    class WM {
-      constructor(ss, Ms) {
-        if (this.mO = ss, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, Ms) {
-          const Ms = ss.hB(),
-            qs = ss.lN.add((() => {
+    class vC {
+      constructor(ss, Cs) {
+        if (this.fT = ss, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, Cs) {
+          const Cs = ss.zH(),
+            ts = ss.mY.add((() => {
               this.dispose()
             })),
-            Ps = Ms.eB.add((() => {
+            ks = Cs.OH.add((() => {
               for (const ss of [...this.geometries, ...this.meshes, ...this.textures]) ss._rebuild()
             }));
           this.release = () => {
-            ss.lN.remove(qs), Ms.eB.remove(Ps)
+            ss.mY.remove(ts), Cs.OH.remove(ks)
           }
         }
       }
@@ -840,251 +840,251 @@ export const modules = {
       addAllToScene() {
         if (this.release) {
           this.release(), this.release = null;
-          for (const ss of this.meshes) this.mO.Vbs(ss);
-          for (const ss of this.materials) this.mO.addMaterial(ss);
-          for (const ss of this.geometries) this.mO.addGeometry(ss);
-          for (const ss of this.transformNodes) this.mO.addTransformNode(ss);
-          for (const ss of this.textures) this.mO.addTexture(ss)
+          for (const ss of this.meshes) this.fT.zOs(ss);
+          for (const ss of this.materials) this.fT.addMaterial(ss);
+          for (const ss of this.geometries) this.fT.addGeometry(ss);
+          for (const ss of this.transformNodes) this.fT.addTransformNode(ss);
+          for (const ss of this.textures) this.fT.addTexture(ss)
         }
       }
       dispose() {
         var ss;
-        for (const Ms of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
-          for (const ss of Ms.slice()) ss.dispose();
-          Ms.length = 0
+        for (const Cs of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
+          for (const ss of Cs.slice()) ss.dispose();
+          Cs.length = 0
         }
         null === (ss = this.release) || void 0 === ss || ss.call(this), this.release = null
       }
     }
-    class EM {
-      constructor(ss, Ms, qs, Ps, as, Ys, bs) {
-        this.asset = ss, this.mO = Ms, this.tree = qs, this.geometryData = as, this.materials = Ys, this.lite = bs, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = Ps ? qs : null
+    class lC {
+      constructor(ss, Cs, ts, ks, os, Es, Ps) {
+        this.asset = ss, this.fT = Cs, this.tree = ts, this.geometryData = os, this.materials = Es, this.lite = Ps, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = ks ? ts : null
       }
       create(ss) {
         if (this.lite) return ss();
-        const Ms = this.mO;
-        Ms._blockEntityCollection = !!this.container;
+        const Cs = this.fT;
+        Cs._blockEntityCollection = !!this.container;
         try {
-          const Ms = ss();
-          return this.container && (Ms._parentContainer = this.container), Ms
+          const Cs = ss();
+          return this.container && (Cs._parentContainer = this.container), Cs
         } finally {
-          Ms._blockEntityCollection = !1
+          Cs._blockEntityCollection = !1
         }
       }
-      node(ss, Ms) {
-        return this.create((() => this.lite ? Ms ? (0, JM.g)(this.lite, ss) : (0, JM.p)(this.lite, ss) : Ms ? new((0, gM.d)().Mesh)(ss, this.mO) : new((0, gM.d)().TransformNode)(ss, this.mO)))
+      node(ss, Cs) {
+        return this.create((() => this.lite ? Cs ? (0, TC.g)(this.lite, ss) : (0, TC.q)(this.lite, ss) : Cs ? new((0, OC.d)().Mesh)(ss, this.fT) : new((0, OC.d)().TransformNode)(ss, this.fT)))
       }
       async load() {
         var ss;
         this.asset.model.json.nodes && this.createRoot();
-        const Ms = this.lite ? null : this.mO,
-          qs = null !== (ss = null === Ms || void 0 === Ms ? void 0 : Ms.blockMaterialDirtyMechanism) && void 0 !== ss && ss;
-        let Ps;
-        Ms && (Ms.blockMaterialDirtyMechanism = !0);
+        const Cs = this.lite ? null : this.fT,
+          ts = null !== (ss = null === Cs || void 0 === Cs ? void 0 : Cs.blockMaterialDirtyMechanism) && void 0 !== ss && ss;
+        let ks;
+        Cs && (Cs.blockMaterialDirtyMechanism = !0);
         try {
-          Ps = this.loadScene()
+          ks = this.loadScene()
         } finally {
-          null === Ms || void 0 === Ms || Ms._forceBlockMaterialDirtyMechanism(qs)
+          null === Cs || void 0 === Cs || Cs._forceBlockMaterialDirtyMechanism(ts)
         }
-        await Ps;
+        await ks;
         const {
-          root: as,
-          tree: Ys
+          root: os,
+          tree: Es
         } = this;
-        as && (as.WU(!0), Ys.meshes.push(as), Ys.rootNodes.push(as));
-        for (const gs of this.asset.model.nodes) {
-          const ss = this.nodeObjects.get(gs.index);
-          ss && ["TransformNode", "LiteNode"].includes(ss.getClassName()) && Ys.transformNodes.push(ss);
-          for (const Ms of null !== (bs = this.nodePrimitives.get(gs.index)) && void 0 !== bs ? bs : []) {
-            var bs;
-            Ys.meshes.push(Ms);
-            const ss = Ms.geometry;
-            ss && !Ys.geometries.includes(ss) && Ys.geometries.push(ss)
+        os && (os.wG(!0), Es.meshes.push(os), Es.rootNodes.push(os));
+        for (const Os of this.asset.model.nodes) {
+          const ss = this.nodeObjects.get(Os.index);
+          ss && ["TransformNode", "LiteNode"].includes(ss.getClassName()) && Es.transformNodes.push(ss);
+          for (const Cs of null !== (Ps = this.nodePrimitives.get(Os.index)) && void 0 !== Ps ? Ps : []) {
+            var Ps;
+            Es.meshes.push(Cs);
+            const ss = Cs.geometry;
+            ss && !Es.geometries.includes(ss) && Es.geometries.push(ss)
           }
         }
       }
       createRoot() {
         const ss = this.node("__root__", !0);
-        this.root = ss, ss.WU(!1), this.mO.useRightHandedSystem || QM(Vs, ss)
+        this.root = ss, ss.wG(!1), this.fT.useRightHandedSystem || nC(ds, ss)
       }
       loadScene() {
         const ss = [];
-        for (const Ms of this.asset.model.rootNodes) ss.push(this.loadNode(this.asset.model.nodes[Ms], (ss => {
+        for (const Cs of this.asset.model.rootNodes) ss.push(this.loadNode(this.asset.model.nodes[Cs], (ss => {
           ss.parent = this.root
         })));
         return ss.push(Promise.resolve()), Promise.all(ss).then((() => {}))
       }
-      loadNode(ss, Ms) {
-        const qs = `/nodes/${ss.index}`,
-          Ps = [],
-          as = as => {
-            if (ZM(as, qs), QM(ss, as), ss.hasCamera && !this.mO.useRightHandedSystem) {
+      loadNode(ss, Cs) {
+        const ts = `/nodes/${ss.index}`,
+          ks = [],
+          os = os => {
+            if (SC(os, ts), nC(ss, os), ss.hasCamera && !this.fT.useRightHandedSystem) {
               const {
-                oX: ss
-              } = as;
+                jx: ss
+              } = os;
               ss.set(-1, ss.y, ss.z)
             }
-            for (const Ms of ss.children) Ps.push(this.loadNode(this.asset.model.nodes[Ms], (ss => {
-              ss.parent = as
+            for (const Cs of ss.children) ks.push(this.loadNode(this.asset.model.nodes[Cs], (ss => {
+              ss.parent = os
             })));
-            (qs => {
-              UM(qs, ss.extras), Ms(qs)
-            })(as)
+            (ts => {
+              uC(ts, ss.extras), Cs(ts)
+            })(os)
           };
         if (null === ss.mesh) {
-          const Ms = this.node(us(ss), !1);
-          this.nodeObjects.set(ss.index, Ms), as(Ms)
+          const Cs = this.node(Ys(ss), !1);
+          this.nodeObjects.set(ss.index, Cs), os(Cs)
         } else {
-          const Ms = this.asset.model.meshes[ss.mesh];
-          Ps.push(this.loadMesh(`/meshes/${Ms.index}`, ss, Ms, as))
+          const Cs = this.asset.model.meshes[ss.mesh];
+          ks.push(this.loadMesh(`/meshes/${Cs.index}`, ss, Cs, os))
         }
-        return Promise.all(Ps).then((() => {
-          for (const qs of null !== (Ms = this.nodePrimitives.get(ss.index)) && void 0 !== Ms ? Ms : []) {
-            var Ms;
-            XM(qs)
+        return Promise.all(ks).then((() => {
+          for (const ts of null !== (Cs = this.nodePrimitives.get(ss.index)) && void 0 !== Cs ? Cs : []) {
+            var Cs;
+            xC(ts)
           }
           return this.nodeObjects.get(ss.index)
         }))
       }
-      loadMesh(ss, Ms, qs, Ps) {
-        const as = [],
-          Ys = us(Ms);
-        if (1 === qs.primitives.length) {
-          const Ps = qs.primitives[0];
-          as.push(this.loadPrimitive(`${ss}/primitives/${Ps.index}`, Ys, Ps, (ss => {
-            this.nodeObjects.set(Ms.index, ss), this.nodePrimitives.set(Ms.index, [ss])
+      loadMesh(ss, Cs, ts, ks) {
+        const os = [],
+          Es = Ys(Cs);
+        if (1 === ts.primitives.length) {
+          const ks = ts.primitives[0];
+          os.push(this.loadPrimitive(`${ss}/primitives/${ks.index}`, Es, ks, (ss => {
+            this.nodeObjects.set(Cs.index, ss), this.nodePrimitives.set(Cs.index, [ss])
           })))
         } else {
-          const Ps = this.node(Ys, !1);
-          this.nodeObjects.set(Ms.index, Ps);
-          const bs = [];
-          this.nodePrimitives.set(Ms.index, bs);
-          for (const Ms of qs.primitives) as.push(this.loadPrimitive(`${ss}/primitives/${Ms.index}`, `${Ys}_primitive${Ms.index}`, Ms, (ss => {
-            ss.parent = Ps, bs.push(ss)
+          const ks = this.node(Es, !1);
+          this.nodeObjects.set(Cs.index, ks);
+          const Ps = [];
+          this.nodePrimitives.set(Cs.index, Ps);
+          for (const Cs of ts.primitives) os.push(this.loadPrimitive(`${ss}/primitives/${Cs.index}`, `${Es}_primitive${Cs.index}`, Cs, (ss => {
+            ss.parent = ks, Ps.push(ss)
           })))
         }
-        const bs = this.nodeObjects.get(Ms.index);
-        return Ps(bs), Promise.all(as).then((() => bs))
+        const Ps = this.nodeObjects.get(Cs.index);
+        return ks(Ps), Promise.all(os).then((() => Ps))
       }
-      loadPrimitive(ss, Ms, qs, Ps) {
-        const as = [],
-          Ys = this.node(Ms, !0);
-        if (Ys.sideOrientation = this.mO.useRightHandedSystem ? iM.c.CounterClockWiseSideOrientation : iM.c.ClockWiseSideOrientation, as.push(this.geometryData.load(ss, qs, Ys).then((ss => {
-            if ((0, vM.e)(Ys)) {
-              var Ms, qs;
-              const Ps = ss;
-              Ys.replaceModel(Ps, Int32Array.of(0, null !== (Ms = null === (qs = Ps.indexData) || void 0 === qs ? void 0 : qs.length) && void 0 !== Ms ? Ms : Ps.vertexCount, 0, Ps.vertexCount))
-            } else this.create((() => (ss.applyToMesh(Ys), ss)))
+      loadPrimitive(ss, Cs, ts, ks) {
+        const os = [],
+          Es = this.node(Cs, !0);
+        if (Es.sideOrientation = this.fT.useRightHandedSystem ? MC.c.CounterClockWiseSideOrientation : MC.c.ClockWiseSideOrientation, os.push(this.geometryData.load(ss, ts, Es).then((ss => {
+            if ((0, zC.e)(Es)) {
+              var Cs, ts;
+              const ks = ss;
+              Es.replaceModel(ks, Int32Array.of(0, null !== (Cs = null === (ts = ks.indexData) || void 0 === ts ? void 0 : ts.length) && void 0 !== Cs ? Cs : ks.vertexCount, 0, ks.vertexCount))
+            } else this.create((() => (ss.applyToMesh(Es), ss)))
           }))), this.materials) {
-          const ss = 0 === qs.mode ? iM.c.PointListDrawMode : iM.c.TriangleFillMode,
-            Ms = null === qs.material ? null : this.asset.model.materials[qs.material];
-          as.push(this.loadMaterial(Ms, ss, (ss => {
-            Ys.material = ss
+          const ss = 0 === ts.mode ? MC.c.PointListDrawMode : MC.c.TriangleFillMode,
+            Cs = null === ts.material ? null : this.asset.model.materials[ts.material];
+          os.push(this.loadMaterial(Cs, ss, (ss => {
+            Es.material = ss
           })))
         }
-        return ZM(Ys, ss), Ps(Ys), Promise.all(as).then((() => Ys))
+        return SC(Es, ss), ks(Es), Promise.all(os).then((() => Es))
       }
-      loadMaterial(ss, Ms, qs) {
-        var Ps;
-        const as = `${null!==(Ps=null===ss||void 0===ss?void 0:ss.index)&&void 0!==Ps?Ps:"default"}:${Ms}`;
-        let Ys = this.materialData.get(as);
-        return Ys || (Ys = this.createMaterial(ss, Ms), this.materialData.set(as, Ys)), qs(Ys.material), Ys.promise
+      loadMaterial(ss, Cs, ts) {
+        var ks;
+        const os = `${null!==(ks=null===ss||void 0===ss?void 0:ss.index)&&void 0!==ks?ks:"default"}:${Cs}`;
+        let Es = this.materialData.get(os);
+        return Es || (Es = this.createMaterial(ss, Cs), this.materialData.set(os, Es)), ts(Es.material), Es.promise
       }
-      createMaterial(ss, Ms) {
-        const qs = ss ? ss.name || `material${ss.index}` : "__GLTFLoader._default",
+      createMaterial(ss, Cs) {
+        const ts = ss ? ss.name || `material${ss.index}` : "__GLTFLoader._default",
           {
-            style: Ps,
-            unlit: as
+            style: ks,
+            unlit: os
           } = this.materials;
-        let Ys;
-        const bs = this.create((() => {
-          const bs = (0, GM.b)({
-            name: qs,
-            mO: this.mO,
+        let Es;
+        const Ps = this.create((() => {
+          const Ps = (0, AC.c)({
+            name: ts,
+            fT: this.fT,
             sets: {
-              ...(0, FM.e)(this.asset, ss, Ps, as),
-              fillMode: Ms
+              ...(0, hC.e)(this.asset, ss, ks, os),
+              fillMode: Cs
             },
             unrendered: !0
           });
-          return Ys = bs.model, bs.mirror
+          return Es = Ps.model, Ps.mirror
         }));
-        let gs = Promise.resolve();
+        let Os = Promise.resolve();
         if (ss) {
-          const Ms = `/materials/${ss.index}`,
-            Ps = Ys.diffuseTexture;
-          if (Ps && !Ps.mirror) gs = new Promise((ss => setTimeout(ss)));
-          else if (Ps) {
-            const as = Ps.mirror;
-            as._parentContainer = this.container, as.name = `${qs} (Base Color)`, ZM(as, `${Ms}${ss.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(as), gs = (0, DM.x)(Ps)
+          const Cs = `/materials/${ss.index}`,
+            ks = Es.diffuseTexture;
+          if (ks && !ks.mirror) Os = new Promise((ss => setTimeout(ss)));
+          else if (ks) {
+            const os = ks.mirror;
+            os._parentContainer = this.container, os.name = `${ts} (Base Color)`, SC(os, `${Cs}${ss.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(os), Os = (0, wC.q)(ks)
           }
-          UM(bs, ss.extras), ZM(bs, Ms)
+          uC(Ps, ss.extras), SC(Ps, Cs)
         }
-        return this.tree.materials.push(bs), {
-          material: bs,
-          promise: gs
+        return this.tree.materials.push(Ps), {
+          material: Ps,
+          promise: Os
         }
       }
     }
 
-    function cM() {
-      BM.h.dracoDecodes = Qs.decodes, BM.h.dracoWorkersStarted = Qs.workersStarted, BM.h.dracoMostWorkers = Qs.mostWorkers
+    function VC() {
+      fC.c.dracoDecodes = us.decodes, fC.c.dracoWorkersStarted = us.workersStarted, fC.c.dracoMostWorkers = us.mostWorkers
     }
-    async function SM(ss, Ms, qs, as, Ys) {
+    async function GC(ss, Cs, ts, os, Es) {
       try {
-        return await async function(ss, Ms, qs, as, Ys, bs) {
-          var gs;
-          let vs;
-          const Fs = null === (gs = (0, tM.h)()) || void 0 === gs ? void 0 : gs.OX,
-            zs = null !== Fs && void 0 !== Fs && Fs.dO && Ms === Fs.kN() ? Fs : null,
-            Xs = Ys && !zs;
-          return await bM(ss, Ms, qs, as, Ps.b, (ss => (vs = new WM(Ms, Xs), new EM(ss, Ms, vs, Xs, new dM(Ms, as), bs, zs).load())), !Ys), vs
-        }(ss, Ms, qs, Hs, as, Ys)
+        return await async function(ss, Cs, ts, os, Es, Ps) {
+          var Os;
+          let zs;
+          const hs = null === (Os = (0, XC.e)()) || void 0 === Os ? void 0 : Os.CD,
+            ps = null !== hs && void 0 !== hs && hs.aH && Cs === hs.JY() ? hs : null,
+            xs = Es && !ps;
+          return await PC(ss, Cs, ts, os, ks.d, (ss => (zs = new vC(Cs, xs), new lC(ss, Cs, zs, xs, new DC(Cs, os), Ps, ps).load())), !Es), zs
+        }(ss, Cs, ts, as, os, Es)
       } finally {
-        cM()
+        VC()
       }
     }
-    async function pM(ss, Ms, qs, as) {
+    async function aC(ss, Cs, ts, os) {
       try {
-        return await bM(ss, Ms, qs, Hs, Ps.b, (ss => as(ss, new dM(Ms, Hs))))
+        return await PC(ss, Cs, ts, as, ks.d, (ss => os(ss, new DC(Cs, as))))
       } finally {
-        cM()
+        VC()
       }
     }
-    oM = gs, Ds || (Ds = {
-      scriptUrl: new URL(oM.scriptUrl, location.href).href,
-      wasmBinaryUrl: new URL(oM.wasmBinaryUrl, location.href).href
+    qC = Os, Ms || (Ms = {
+      scriptUrl: new URL(qC.scriptUrl, location.href).href,
+      wasmBinaryUrl: new URL(qC.wasmBinaryUrl, location.href).href
     })
   },
-  38639: ss => {
-    ss.exports = function(ss, Ms, qs, Ps) {
-      var as = self || window;
+  38790: ss => {
+    ss.exports = function(ss, Cs, ts, ks) {
+      var os = self || window;
       try {
         try {
-          var Ys;
+          var Es;
           try {
-            Ys = new as.Blob([ss])
-          } catch (Fs) {
-            (Ys = new(as.BlobBuilder || as.WebKitBlobBuilder || as.MozBlobBuilder || as.MSBlobBuilder)).append(ss), Ys = Ys.getBlob()
+            Es = new os.Blob([ss])
+          } catch (hs) {
+            (Es = new(os.BlobBuilder || os.WebKitBlobBuilder || os.MozBlobBuilder || os.MSBlobBuilder)).append(ss), Es = Es.getBlob()
           }
-          var bs = as.URL || as.webkitURL,
-            gs = bs.createObjectURL(Ys),
-            vs = new as[Ms](gs, qs);
-          return bs.revokeObjectURL(gs), vs
-        } catch (Fs) {
-          return new as[Ms]("data:application/javascript,".concat(encodeURIComponent(ss)), qs)
+          var Ps = os.URL || os.webkitURL,
+            Os = Ps.createObjectURL(Es),
+            zs = new os[Cs](Os, ts);
+          return Ps.revokeObjectURL(Os), zs
+        } catch (hs) {
+          return new os[Cs]("data:application/javascript,".concat(encodeURIComponent(ss)), ts)
         }
-      } catch (Fs) {
-        if (!Ps) throw Error("Inline worker is not supported");
-        return new as[Ms](Ps, qs)
+      } catch (hs) {
+        if (!ks) throw Error("Inline worker is not supported");
+        return new os[Cs](ks, ts)
       }
     }
   },
-  56450: (ss, Ms, qs) => {
-    ss.exports = qs.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  56421: (ss, Cs, ts) => {
+    ss.exports = ts.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
   },
-  56445: (ss, Ms, qs) => {
-    ss.exports = qs.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
+  56430: (ss, Cs, ts) => {
+    ss.exports = ts.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
   }
 };
 Object.freeze(modules);

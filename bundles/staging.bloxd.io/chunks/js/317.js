@@ -1,24 +1,24 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  43967: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps
+  43986: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => ks
     });
-    let Ps = !1
+    let ks = !1
   },
-  43527: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Bs
+  43579: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => fs
     });
-    var Ps = qs(43529),
-      as = qs(43533),
-      Ys = qs(40093),
-      bs = qs(40067),
-      gs = qs(40091),
-      vs = qs(40945),
-      Fs = qs(43544);
-    class zs {
+    var ks = ts(43585),
+      os = ts(43588),
+      Es = ts(40199),
+      Ps = ts(40170),
+      Os = ts(40194),
+      zs = ts(40984),
+      hs = ts(43601);
+    class ps {
       get wrapU() {
         return this._wrapU
       }
@@ -59,7 +59,7 @@ export const modules = {
         return void 0 !== ss?.shareDepth
       }
       constructor(ss) {
-        this._wrapU = 1, this._wrapV = 1, this.wrapR = 1, this.anisotropicFilteringLevel = 4, this.delayLoadState = 0, this._texture = null, this._engine = null, this._cachedSize = Fs.b.Zero(), this._cachedBaseSize = Fs.b.Zero(), this._initialSamplingMode = 2, this._texture = zs._IsRenderTargetWrapper(ss) ? ss.texture : ss, this._texture && (this._engine = this._texture.hB(), this.wrapU = this._texture._cachedWrapU ?? this.wrapU, this.wrapV = this._texture._cachedWrapV ?? this.wrapV, this.wrapR = this._texture._cachedWrapR ?? this.wrapR)
+        this._wrapU = 1, this._wrapV = 1, this.wrapR = 1, this.anisotropicFilteringLevel = 4, this.delayLoadState = 0, this._texture = null, this._engine = null, this._cachedSize = hs.c.Zero(), this._cachedBaseSize = hs.c.Zero(), this._initialSamplingMode = 2, this._texture = ps._IsRenderTargetWrapper(ss) ? ss.texture : ss, this._texture && (this._engine = this._texture.zH(), this.wrapU = this._texture._cachedWrapU ?? this.wrapU, this.wrapV = this._texture._cachedWrapV ?? this.wrapV, this.wrapR = this._texture._cachedWrapR ?? this.wrapR)
       }
       isReady() {
         return 4 === this.delayLoadState ? (this.delayLoad(), !1) : !!this._texture && this._texture.isReady
@@ -82,8 +82,8 @@ export const modules = {
         return this._texture ? this._texture.samplingMode : this._initialSamplingMode
       }
       updateSamplingMode(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this._texture && this._engine && this._engine.updateTextureSamplingMode(ss, this._texture, this._texture.generateMipMaps && Ms)
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._texture && this._engine && this._engine.updateTextureSamplingMode(ss, this._texture, this._texture.generateMipMaps && Cs)
       }
       releaseInternalTexture() {
         this._texture && (this._texture.dispose(), this._texture = null)
@@ -92,43 +92,43 @@ export const modules = {
         this._texture && (this.releaseInternalTexture(), this._engine = null)
       }
     }
-    var Xs, ds = qs(43552),
-      os = qs(43408);
-    let Bs = (() => {
+    var xs, Ds = ts(43608),
+      qs = ts(43468);
+    let fs = (() => {
       var ss;
-      let Ms, qs, Fs, Xs, os, Bs, Os, is, Ds, ts, Gs, Zs, Us, Qs, Ws, Es, cs, Ss, ps, Hs, Ks, ns, Is, ks, xs, Ls = zs,
-        Ts = [],
-        ls = [],
-        As = [],
-        fs = [],
-        Rs = [],
+      let Cs, ts, hs, xs, qs, fs, Hs, Ts, Ms, ws, Xs, As, Ss, us, ns, vs, ls, Vs, Gs, as, Fs, Bs, bs, cs, Ks, Rs = ps,
+        Ls = [],
+        gs = [],
+        Us = [],
         ys = [],
-        Cs = [],
-        es = [],
-        hs = [],
-        Ns = [],
-        us = [],
-        Vs = [],
-        ws = [],
+        Ws = [],
+        is = [],
         rs = [],
+        Zs = [],
+        Qs = [],
+        Is = [],
+        Ys = [],
+        ds = [],
+        es = [],
+        Ns = [],
         ms = [],
-        sM = [],
-        MM = [],
-        qM = [],
-        PM = [],
-        aM = [],
-        YM = [],
-        bM = [],
-        gM = [],
-        vM = [],
-        FM = [],
-        zM = [],
-        XM = [],
-        dM = [],
-        oM = [],
-        BM = [],
-        OM = [];
-      return ss = class extends Ls {
+        sC = [],
+        CC = [],
+        tC = [],
+        kC = [],
+        oC = [],
+        EC = [],
+        PC = [],
+        OC = [],
+        zC = [],
+        hC = [],
+        pC = [],
+        xC = [],
+        DC = [],
+        qC = [],
+        fC = [],
+        HC = [];
+      return ss = class extends Rs {
         set hasAlpha(ss) {
           this._hasAlpha = ss
         }
@@ -194,13 +194,13 @@ export const modules = {
             if (this._gammaSpace === ss) return;
             this._gammaSpace = ss
           }
-          this.kN()?.markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this)))
+          this.JY()?.markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this)))
         }
         get isRGBD() {
           return null != this._texture && this._texture._isRGBD
         }
         set isRGBD(ss) {
-          ss !== this.isRGBD && (this._texture && (this._texture._isRGBD = ss), this.kN()?.markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this))))
+          ss !== this.isRGBD && (this._texture && (this._texture._isRGBD = ss), this.JY()?.markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this))))
         }
         get noMipmap() {
           return !1
@@ -230,7 +230,7 @@ export const modules = {
           this._texture && (this._texture._irradianceTexture = ss)
         }
         get uid() {
-          return this._uid || (this._uid = (0, vs.b)()), this._uid
+          return this._uid || (this._uid = (0, zs.d)()), this._uid
         }
         toString() {
           return this.name
@@ -239,7 +239,7 @@ export const modules = {
           return "BaseTexture"
         }
         set onDispose(ss) {
-          this._onDisposeObserver && this.lN.remove(this._onDisposeObserver), this._onDisposeObserver = this.lN.add(ss)
+          this._onDisposeObserver && this.mY.remove(this._onDisposeObserver), this._onDisposeObserver = this.mY.add(ss)
         }
         get isBlocking() {
           return !0
@@ -250,21 +250,21 @@ export const modules = {
         get errorObject() {
           return this._errorObject
         }
-        constructor(Ms) {
-          let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          super(null), this.uniqueId = ((0, Ps.m)(this, Ts), (0, Ps.m)(this, ls, void 0)), this.name = ((0, Ps.m)(this, As), (0, Ps.m)(this, fs, void 0)), this.displayName = ((0, Ps.m)(this, Rs), (0, Ps.m)(this, ys, void 0)), this.metadata = ((0, Ps.m)(this, Cs), (0, Ps.m)(this, es, null)), this._internalMetadata = (0, Ps.m)(this, hs), this.reservedDataStore = null, this._hasAlpha = (0, Ps.m)(this, Ns, !1), this._getAlphaFromRGB = ((0, Ps.m)(this, us), (0, Ps.m)(this, Vs, !1)), this.level = ((0, Ps.m)(this, ws), (0, Ps.m)(this, rs, 1)), this._coordinatesIndex = ((0, Ps.m)(this, ms), (0, Ps.m)(this, sM, 0)), this.optimizeUVAllocation = ((0, Ps.m)(this, MM), (0, Ps.m)(this, qM, !0)), this._coordinatesMode = ((0, Ps.m)(this, PM), (0, Ps.m)(this, aM, 0)), this.wrapR = ((0, Ps.m)(this, YM), (0, Ps.m)(this, bM, 1)), this.anisotropicFilteringLevel = ((0, Ps.m)(this, gM), (0, Ps.m)(this, vM, ss.DEFAULT_ANISOTROPIC_FILTERING_LEVEL)), this._isCube = ((0, Ps.m)(this, FM), !1), this._gammaSpace = !0, this.invertZ = (0, Ps.m)(this, zM, !1), this.lodLevelInAlpha = ((0, Ps.m)(this, XM), (0, Ps.m)(this, dM, !1)), this._dominantDirection = ((0, Ps.m)(this, oM), null), this.isRenderTarget = (0, Ps.m)(this, BM, !1), this._prefiltered = ((0, Ps.m)(this, OM), !1), this._forceSerialize = !1, this.animations = [], this.lN = new Ys.d, this._onDisposeObserver = null, this._scene = null, this._uid = null, this._parentContainer = null, this._loadingError = !1, Ms ? ss._IsScene(Ms) ? this._scene = Ms : this._engine = Ms : this._scene = gs.d.LastCreatedScene, this._scene && (this.uniqueId = this._scene.getUniqueId(), this._scene.addTexture(this), this._engine = this._scene.hB()), this._texture = qs, this._uid = null
+        constructor(Cs) {
+          let ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          super(null), this.uniqueId = ((0, ks.k)(this, Ls), (0, ks.k)(this, gs, void 0)), this.name = ((0, ks.k)(this, Us), (0, ks.k)(this, ys, void 0)), this.displayName = ((0, ks.k)(this, Ws), (0, ks.k)(this, is, void 0)), this.metadata = ((0, ks.k)(this, rs), (0, ks.k)(this, Zs, null)), this._internalMetadata = (0, ks.k)(this, Qs), this.reservedDataStore = null, this._hasAlpha = (0, ks.k)(this, Is, !1), this._getAlphaFromRGB = ((0, ks.k)(this, Ys), (0, ks.k)(this, ds, !1)), this.level = ((0, ks.k)(this, es), (0, ks.k)(this, Ns, 1)), this._coordinatesIndex = ((0, ks.k)(this, ms), (0, ks.k)(this, sC, 0)), this.optimizeUVAllocation = ((0, ks.k)(this, CC), (0, ks.k)(this, tC, !0)), this._coordinatesMode = ((0, ks.k)(this, kC), (0, ks.k)(this, oC, 0)), this.wrapR = ((0, ks.k)(this, EC), (0, ks.k)(this, PC, 1)), this.anisotropicFilteringLevel = ((0, ks.k)(this, OC), (0, ks.k)(this, zC, ss.DEFAULT_ANISOTROPIC_FILTERING_LEVEL)), this._isCube = ((0, ks.k)(this, hC), !1), this._gammaSpace = !0, this.invertZ = (0, ks.k)(this, pC, !1), this.lodLevelInAlpha = ((0, ks.k)(this, xC), (0, ks.k)(this, DC, !1)), this._dominantDirection = ((0, ks.k)(this, qC), null), this.isRenderTarget = (0, ks.k)(this, fC, !1), this._prefiltered = ((0, ks.k)(this, HC), !1), this._forceSerialize = !1, this.animations = [], this.mY = new Es.e, this._onDisposeObserver = null, this._scene = null, this._uid = null, this._parentContainer = null, this._loadingError = !1, Cs ? ss._IsScene(Cs) ? this._scene = Cs : this._engine = Cs : this._scene = Os.e.LastCreatedScene, this._scene && (this.uniqueId = this._scene.getUniqueId(), this._scene.addTexture(this), this._engine = this._scene.zH()), this._texture = ts, this._uid = null
         }
-        kN() {
+        JY() {
           return this._scene
         }
         _getEngine() {
           return this._engine
         }
         getTextureMatrix() {
-          return bs.c.IdentityReadOnly
+          return Ps.b.IdentityReadOnly
         }
         getReflectionTextureMatrix() {
-          return bs.c.IdentityReadOnly
+          return Ps.b.IdentityReadOnly
         }
         getRefractionTextureMatrix() {
           return this.getReflectionTextureMatrix()
@@ -276,14 +276,14 @@ export const modules = {
         get canRescale() {
           return !1
         }
-        _getFromCache(ss, Ms, qs, Ps, as, Ys) {
-          const bs = this._getEngine();
-          if (!bs) return null;
-          const gs = bs._getUseSRGBBuffer(!!as, Ms),
-            vs = bs.getLoadedTexturesCache();
-          for (let Fs = 0; Fs < vs.length; Fs++) {
-            const bs = vs[Fs];
-            if ((void 0 === as || gs === bs._useSRGBBuffer) && (void 0 === Ps || Ps === bs.invertY) && bs.url === ss && bs.generateMipMaps === !Ms && (!qs || qs === bs.samplingMode) && (void 0 === Ys || Ys === bs.isCube)) return bs.incrementReferences(), bs
+        _getFromCache(ss, Cs, ts, ks, os, Es) {
+          const Ps = this._getEngine();
+          if (!Ps) return null;
+          const Os = Ps._getUseSRGBBuffer(!!os, Cs),
+            zs = Ps.getLoadedTexturesCache();
+          for (let hs = 0; hs < zs.length; hs++) {
+            const Ps = zs[hs];
+            if ((void 0 === os || Os === Ps._useSRGBBuffer) && (void 0 === ks || ks === Ps.invertY) && Ps.url === ss && Ps.generateMipMaps === !Cs && (!ts || ts === Ps.samplingMode) && (void 0 === Es || Es === Ps.isCube)) return Ps.incrementReferences(), Ps
           }
           return null
         }
@@ -298,48 +298,48 @@ export const modules = {
           return this._texture && void 0 !== this._texture.format ? this._texture.format : 5
         }
         _markAllSubMeshesAsTexturesDirty() {
-          const ss = this.kN();
+          const ss = this.JY();
           ss && ss.markAllMaterialsAsDirty(1)
         }
         readPixels() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-            Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-            qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-            Ps = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-            as = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-            Ys = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-            bs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
-            gs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Number.MAX_VALUE,
-            vs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Number.MAX_VALUE;
+            Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            ks = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            os = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+            Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+            Ps = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
+            Os = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Number.MAX_VALUE,
+            zs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Number.MAX_VALUE;
           if (!this._texture) return null;
-          const Fs = this._getEngine();
-          if (!Fs) return null;
-          const zs = this.getSize();
-          let Xs = zs.width,
-            ds = zs.height;
-          0 !== Ms && (Xs /= Math.pow(2, Ms), ds /= Math.pow(2, Ms), Xs = Math.round(Xs), ds = Math.round(ds)), gs = Math.min(Xs, gs), vs = Math.min(ds, vs);
+          const hs = this._getEngine();
+          if (!hs) return null;
+          const ps = this.getSize();
+          let xs = ps.width,
+            Ds = ps.height;
+          0 !== Cs && (xs /= Math.pow(2, Cs), Ds /= Math.pow(2, Cs), xs = Math.round(xs), Ds = Math.round(Ds)), Os = Math.min(xs, Os), zs = Math.min(Ds, zs);
           try {
-            return this._texture.isCube || this._texture.is2DArray ? Fs._readTexturePixels(this._texture, gs, vs, ss, Ms, qs, Ps, as, Ys, bs) : Fs._readTexturePixels(this._texture, gs, vs, -1, Ms, qs, Ps, as, Ys, bs)
-          } catch (os) {
+            return this._texture.isCube || this._texture.is2DArray ? hs._readTexturePixels(this._texture, Os, zs, ss, Cs, ts, ks, os, Es, Ps) : hs._readTexturePixels(this._texture, Os, zs, -1, Cs, ts, ks, os, Es, Ps)
+          } catch (qs) {
             return null
           }
         }
         _readPixelsSync() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-            Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-            qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-            Ps = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-            as = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+            Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            ks = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            os = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
           if (!this._texture) return null;
-          const Ys = this.getSize();
-          let bs = Ys.width,
-            gs = Ys.height;
-          const vs = this._getEngine();
-          if (!vs) return null;
-          0 != Ms && (bs /= Math.pow(2, Ms), gs /= Math.pow(2, Ms), bs = Math.round(bs), gs = Math.round(gs));
+          const Es = this.getSize();
+          let Ps = Es.width,
+            Os = Es.height;
+          const zs = this._getEngine();
+          if (!zs) return null;
+          0 != Cs && (Ps /= Math.pow(2, Cs), Os /= Math.pow(2, Cs), Ps = Math.round(Ps), Os = Math.round(Os));
           try {
-            return this._texture.isCube ? vs._readTexturePixelsSync(this._texture, bs, gs, ss, Ms, qs, Ps, as) : vs._readTexturePixelsSync(this._texture, bs, gs, -1, Ms, qs, Ps, as)
-          } catch (Fs) {
+            return this._texture.isCube ? zs._readTexturePixelsSync(this._texture, Ps, Os, ss, Cs, ts, ks, os) : zs._readTexturePixelsSync(this._texture, Ps, Os, -1, Cs, ts, ks, os)
+          } catch (hs) {
             return null
           }
         }
@@ -361,34 +361,34 @@ export const modules = {
               ss > -1 && this._parentContainer.textures.splice(ss, 1), this._parentContainer = null
             }
           }
-          this.lN.notifyObservers(this), this.lN.clear(), this.metadata = null, super.dispose()
+          this.mY.notifyObservers(this), this.mY.clear(), this.metadata = null, super.dispose()
         }
         serialize() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
           if (!this.name && !ss) return null;
-          const Ms = ds.e.Serialize(this);
-          return ds.e.AppendSerializedAnimations(this, Ms), Ms
+          const Cs = Ds.c.Serialize(this);
+          return Ds.c.AppendSerializedAnimations(this, Cs), Cs
         }
-        static WhenAllReady(ss, Ms) {
-          let qs = ss.length;
-          if (0 !== qs)
-            for (let Ps = 0; Ps < ss.length; Ps++) {
-              const as = ss[Ps];
-              if (as.isReady()) 0 === --qs && Ms();
+        static WhenAllReady(ss, Cs) {
+          let ts = ss.length;
+          if (0 !== ts)
+            for (let ks = 0; ks < ss.length; ks++) {
+              const os = ss[ks];
+              if (os.isReady()) 0 === --ts && Cs();
               else {
-                const ss = as.onLoadObservable;
+                const ss = os.onLoadObservable;
                 ss ? ss.addOnce((() => {
-                  0 === --qs && Ms()
-                })) : 0 === --qs && Ms()
+                  0 === --ts && Cs()
+                })) : 0 === --ts && Cs()
               }
-            } else Ms()
+            } else Cs()
         }
         static _IsScene(ss) {
           return "Scene" === ss.getClassName()
         }
       }, (() => {
-        const Ys = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ls[Symbol.metadata] ?? null) : void 0;
-        Ms = [(0, as.M)()], qs = [(0, as.M)()], Fs = [(0, as.M)()], Xs = [(0, as.M)()], os = [(0, as.M)("hasAlpha")], Bs = [(0, as.M)("getAlphaFromRGB")], Os = [(0, as.M)()], is = [(0, as.M)("coordinatesIndex")], Ds = [(0, as.M)()], ts = [(0, as.M)("coordinatesMode")], Gs = [(0, as.M)()], Zs = [(0, as.M)()], Us = [(0, as.M)()], Qs = [(0, as.M)()], Ws = [(0, as.M)()], Es = [(0, as.M)()], cs = [(0, as.M)()], Ss = [(0, as.M)()], ps = [(0, as.M)()], Hs = [(0, as.M)()], Ks = [(0, as.M)()], ns = [(0, as.M)()], Is = [(0, as.M)()], ks = [(0, as.G)()], xs = [(0, as.M)()], (0, Ps.i)(ss, null, Gs, {
+        const Es = "function" === typeof Symbol && Symbol.metadata ? Object.create(Rs[Symbol.metadata] ?? null) : void 0;
+        Cs = [(0, os.C)()], ts = [(0, os.C)()], hs = [(0, os.C)()], xs = [(0, os.C)()], qs = [(0, os.C)("hasAlpha")], fs = [(0, os.C)("getAlphaFromRGB")], Hs = [(0, os.C)()], Ts = [(0, os.C)("coordinatesIndex")], Ms = [(0, os.C)()], ws = [(0, os.C)("coordinatesMode")], Xs = [(0, os.C)()], As = [(0, os.C)()], Ss = [(0, os.C)()], us = [(0, os.C)()], ns = [(0, os.C)()], vs = [(0, os.C)()], ls = [(0, os.C)()], Vs = [(0, os.C)()], Gs = [(0, os.C)()], as = [(0, os.C)()], Fs = [(0, os.C)()], Bs = [(0, os.C)()], bs = [(0, os.C)()], cs = [(0, os.t)()], Ks = [(0, os.C)()], (0, ks.h)(ss, null, Xs, {
           kind: "getter",
           name: "wrapU",
           static: !1,
@@ -397,8 +397,8 @@ export const modules = {
             has: ss => "wrapU" in ss,
             get: ss => ss.wrapU
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, Zs, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, As, {
           kind: "getter",
           name: "wrapV",
           static: !1,
@@ -407,8 +407,8 @@ export const modules = {
             has: ss => "wrapV" in ss,
             get: ss => ss.wrapV
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, Ws, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, ns, {
           kind: "getter",
           name: "isCube",
           static: !1,
@@ -417,8 +417,8 @@ export const modules = {
             has: ss => "isCube" in ss,
             get: ss => ss.isCube
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, Es, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, vs, {
           kind: "getter",
           name: "is3D",
           static: !1,
@@ -427,8 +427,8 @@ export const modules = {
             has: ss => "is3D" in ss,
             get: ss => ss.is3D
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, cs, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, ls, {
           kind: "getter",
           name: "is2DArray",
           static: !1,
@@ -437,8 +437,8 @@ export const modules = {
             has: ss => "is2DArray" in ss,
             get: ss => ss.is2DArray
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, Ss, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, Vs, {
           kind: "getter",
           name: "gammaSpace",
           static: !1,
@@ -447,8 +447,8 @@ export const modules = {
             has: ss => "gammaSpace" in ss,
             get: ss => ss.gammaSpace
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, Ks, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, Fs, {
           kind: "getter",
           name: "lodGenerationOffset",
           static: !1,
@@ -457,8 +457,8 @@ export const modules = {
             has: ss => "lodGenerationOffset" in ss,
             get: ss => ss.lodGenerationOffset
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, ns, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, Bs, {
           kind: "getter",
           name: "lodGenerationScale",
           static: !1,
@@ -467,8 +467,8 @@ export const modules = {
             has: ss => "lodGenerationScale" in ss,
             get: ss => ss.lodGenerationScale
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, Is, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, bs, {
           kind: "getter",
           name: "linearSpecularLOD",
           static: !1,
@@ -477,8 +477,8 @@ export const modules = {
             has: ss => "linearSpecularLOD" in ss,
             get: ss => ss.linearSpecularLOD
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(ss, null, ks, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(ss, null, cs, {
           kind: "getter",
           name: "irradianceTexture",
           static: !1,
@@ -487,8 +487,8 @@ export const modules = {
             has: ss => "irradianceTexture" in ss,
             get: ss => ss.irradianceTexture
           },
-          metadata: Ys
-        }, null, Ts), (0, Ps.i)(null, null, Ms, {
+          metadata: Es
+        }, null, Ls), (0, ks.h)(null, null, Cs, {
           kind: "field",
           name: "uniqueId",
           static: !1,
@@ -496,12 +496,12 @@ export const modules = {
           access: {
             has: ss => "uniqueId" in ss,
             get: ss => ss.uniqueId,
-            set: (ss, Ms) => {
-              ss.uniqueId = Ms
+            set: (ss, Cs) => {
+              ss.uniqueId = Cs
             }
           },
-          metadata: Ys
-        }, ls, As), (0, Ps.i)(null, null, qs, {
+          metadata: Es
+        }, gs, Us), (0, ks.h)(null, null, ts, {
           kind: "field",
           name: "name",
           static: !1,
@@ -509,12 +509,12 @@ export const modules = {
           access: {
             has: ss => "name" in ss,
             get: ss => ss.name,
-            set: (ss, Ms) => {
-              ss.name = Ms
+            set: (ss, Cs) => {
+              ss.name = Cs
             }
           },
-          metadata: Ys
-        }, fs, Rs), (0, Ps.i)(null, null, Fs, {
+          metadata: Es
+        }, ys, Ws), (0, ks.h)(null, null, hs, {
           kind: "field",
           name: "displayName",
           static: !1,
@@ -522,12 +522,12 @@ export const modules = {
           access: {
             has: ss => "displayName" in ss,
             get: ss => ss.displayName,
-            set: (ss, Ms) => {
-              ss.displayName = Ms
+            set: (ss, Cs) => {
+              ss.displayName = Cs
             }
           },
-          metadata: Ys
-        }, ys, Cs), (0, Ps.i)(null, null, Xs, {
+          metadata: Es
+        }, is, rs), (0, ks.h)(null, null, xs, {
           kind: "field",
           name: "metadata",
           static: !1,
@@ -535,12 +535,12 @@ export const modules = {
           access: {
             has: ss => "metadata" in ss,
             get: ss => ss.metadata,
-            set: (ss, Ms) => {
-              ss.metadata = Ms
+            set: (ss, Cs) => {
+              ss.metadata = Cs
             }
           },
-          metadata: Ys
-        }, es, hs), (0, Ps.i)(null, null, os, {
+          metadata: Es
+        }, Zs, Qs), (0, ks.h)(null, null, qs, {
           kind: "field",
           name: "_hasAlpha",
           static: !1,
@@ -548,12 +548,12 @@ export const modules = {
           access: {
             has: ss => "_hasAlpha" in ss,
             get: ss => ss._hasAlpha,
-            set: (ss, Ms) => {
-              ss._hasAlpha = Ms
+            set: (ss, Cs) => {
+              ss._hasAlpha = Cs
             }
           },
-          metadata: Ys
-        }, Ns, us), (0, Ps.i)(null, null, Bs, {
+          metadata: Es
+        }, Is, Ys), (0, ks.h)(null, null, fs, {
           kind: "field",
           name: "_getAlphaFromRGB",
           static: !1,
@@ -561,12 +561,12 @@ export const modules = {
           access: {
             has: ss => "_getAlphaFromRGB" in ss,
             get: ss => ss._getAlphaFromRGB,
-            set: (ss, Ms) => {
-              ss._getAlphaFromRGB = Ms
+            set: (ss, Cs) => {
+              ss._getAlphaFromRGB = Cs
             }
           },
-          metadata: Ys
-        }, Vs, ws), (0, Ps.i)(null, null, Os, {
+          metadata: Es
+        }, ds, es), (0, ks.h)(null, null, Hs, {
           kind: "field",
           name: "level",
           static: !1,
@@ -574,12 +574,12 @@ export const modules = {
           access: {
             has: ss => "level" in ss,
             get: ss => ss.level,
-            set: (ss, Ms) => {
-              ss.level = Ms
+            set: (ss, Cs) => {
+              ss.level = Cs
             }
           },
-          metadata: Ys
-        }, rs, ms), (0, Ps.i)(null, null, is, {
+          metadata: Es
+        }, Ns, ms), (0, ks.h)(null, null, Ts, {
           kind: "field",
           name: "_coordinatesIndex",
           static: !1,
@@ -587,12 +587,12 @@ export const modules = {
           access: {
             has: ss => "_coordinatesIndex" in ss,
             get: ss => ss._coordinatesIndex,
-            set: (ss, Ms) => {
-              ss._coordinatesIndex = Ms
+            set: (ss, Cs) => {
+              ss._coordinatesIndex = Cs
             }
           },
-          metadata: Ys
-        }, sM, MM), (0, Ps.i)(null, null, Ds, {
+          metadata: Es
+        }, sC, CC), (0, ks.h)(null, null, Ms, {
           kind: "field",
           name: "optimizeUVAllocation",
           static: !1,
@@ -600,12 +600,12 @@ export const modules = {
           access: {
             has: ss => "optimizeUVAllocation" in ss,
             get: ss => ss.optimizeUVAllocation,
-            set: (ss, Ms) => {
-              ss.optimizeUVAllocation = Ms
+            set: (ss, Cs) => {
+              ss.optimizeUVAllocation = Cs
             }
           },
-          metadata: Ys
-        }, qM, PM), (0, Ps.i)(null, null, ts, {
+          metadata: Es
+        }, tC, kC), (0, ks.h)(null, null, ws, {
           kind: "field",
           name: "_coordinatesMode",
           static: !1,
@@ -613,12 +613,12 @@ export const modules = {
           access: {
             has: ss => "_coordinatesMode" in ss,
             get: ss => ss._coordinatesMode,
-            set: (ss, Ms) => {
-              ss._coordinatesMode = Ms
+            set: (ss, Cs) => {
+              ss._coordinatesMode = Cs
             }
           },
-          metadata: Ys
-        }, aM, YM), (0, Ps.i)(null, null, Us, {
+          metadata: Es
+        }, oC, EC), (0, ks.h)(null, null, Ss, {
           kind: "field",
           name: "wrapR",
           static: !1,
@@ -626,12 +626,12 @@ export const modules = {
           access: {
             has: ss => "wrapR" in ss,
             get: ss => ss.wrapR,
-            set: (ss, Ms) => {
-              ss.wrapR = Ms
+            set: (ss, Cs) => {
+              ss.wrapR = Cs
             }
           },
-          metadata: Ys
-        }, bM, gM), (0, Ps.i)(null, null, Qs, {
+          metadata: Es
+        }, PC, OC), (0, ks.h)(null, null, us, {
           kind: "field",
           name: "anisotropicFilteringLevel",
           static: !1,
@@ -639,12 +639,12 @@ export const modules = {
           access: {
             has: ss => "anisotropicFilteringLevel" in ss,
             get: ss => ss.anisotropicFilteringLevel,
-            set: (ss, Ms) => {
-              ss.anisotropicFilteringLevel = Ms
+            set: (ss, Cs) => {
+              ss.anisotropicFilteringLevel = Cs
             }
           },
-          metadata: Ys
-        }, vM, FM), (0, Ps.i)(null, null, ps, {
+          metadata: Es
+        }, zC, hC), (0, ks.h)(null, null, Gs, {
           kind: "field",
           name: "invertZ",
           static: !1,
@@ -652,12 +652,12 @@ export const modules = {
           access: {
             has: ss => "invertZ" in ss,
             get: ss => ss.invertZ,
-            set: (ss, Ms) => {
-              ss.invertZ = Ms
+            set: (ss, Cs) => {
+              ss.invertZ = Cs
             }
           },
-          metadata: Ys
-        }, zM, XM), (0, Ps.i)(null, null, Hs, {
+          metadata: Es
+        }, pC, xC), (0, ks.h)(null, null, as, {
           kind: "field",
           name: "lodLevelInAlpha",
           static: !1,
@@ -665,12 +665,12 @@ export const modules = {
           access: {
             has: ss => "lodLevelInAlpha" in ss,
             get: ss => ss.lodLevelInAlpha,
-            set: (ss, Ms) => {
-              ss.lodLevelInAlpha = Ms
+            set: (ss, Cs) => {
+              ss.lodLevelInAlpha = Cs
             }
           },
-          metadata: Ys
-        }, dM, oM), (0, Ps.i)(null, null, xs, {
+          metadata: Es
+        }, DC, qC), (0, ks.h)(null, null, Ks, {
           kind: "field",
           name: "isRenderTarget",
           static: !1,
@@ -678,115 +678,115 @@ export const modules = {
           access: {
             has: ss => "isRenderTarget" in ss,
             get: ss => ss.isRenderTarget,
-            set: (ss, Ms) => {
-              ss.isRenderTarget = Ms
+            set: (ss, Cs) => {
+              ss.isRenderTarget = Cs
             }
           },
-          metadata: Ys
-        }, BM, OM), Ys && Object.defineProperty(ss, Symbol.metadata, {
+          metadata: Es
+        }, fC, HC), Es && Object.defineProperty(ss, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Ys
+          value: Es
         })
       })(), ss.DEFAULT_ANISOTROPIC_FILTERING_LEVEL = 4, ss
     })();
-    (Xs = Bs.prototype).forceSphericalPolynomialsRecompute ?? (Xs.forceSphericalPolynomialsRecompute = (0, os.k)("BaseTexture", "forceSphericalPolynomialsRecompute")), Object.getOwnPropertyDescriptor(Bs.prototype, "sphericalPolynomial") || Object.defineProperty(Bs.prototype, "sphericalPolynomial", (0, os.g)("BaseTexture", "sphericalPolynomial"))
+    (xs = fs.prototype).forceSphericalPolynomialsRecompute ?? (xs.forceSphericalPolynomialsRecompute = (0, qs.i)("BaseTexture", "forceSphericalPolynomialsRecompute")), Object.getOwnPropertyDescriptor(fs.prototype, "sphericalPolynomial") || Object.defineProperty(fs.prototype, "sphericalPolynomial", (0, qs.g)("BaseTexture", "sphericalPolynomial"))
   },
-  44014: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Us,
-      e: () => Gs
+  44036: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Ss,
+      f: () => Xs
     });
-    var Ps = qs(43529),
-      as = qs(43533),
-      Ys = qs(40093),
-      bs = qs(40067),
-      gs = qs(43527),
-      vs = qs(40115),
-      Fs = qs(43408),
-      zs = qs(43419),
-      Xs = qs(43644),
-      ds = qs(40809),
-      os = qs(43598);
+    var ks = ts(43585),
+      os = ts(43588),
+      Es = ts(40199),
+      Ps = ts(40170),
+      Os = ts(43579),
+      zs = ts(40220),
+      hs = ts(43468),
+      ps = ts(43478),
+      xs = ts(43689),
+      Ds = ts(40841),
+      qs = ts(43652);
 
-    function Bs(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const Ps = Ms.width,
-        as = Ms.height;
+    function fs(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const ks = Cs.width,
+        os = Cs.height;
       if (ss instanceof Float32Array) {
-        let Ms = ss.byteLength / ss.BYTES_PER_ELEMENT;
-        const qs = new Uint8Array(Ms);
-        for (; --Ms >= 0;) {
-          let Ps = ss[Ms];
-          Ps < 0 ? Ps = 0 : Ps > 1 && (Ps = 1), qs[Ms] = 255 * Ps
+        let Cs = ss.byteLength / ss.BYTES_PER_ELEMENT;
+        const ts = new Uint8Array(Cs);
+        for (; --Cs >= 0;) {
+          let ks = ss[Cs];
+          ks < 0 ? ks = 0 : ks > 1 && (ks = 1), ts[Cs] = 255 * ks
         }
-        ss = qs
+        ss = ts
       }
-      const Ys = document.createElement("canvas");
-      Ys.width = Ps, Ys.height = as;
-      const bs = Ys.getContext("2d");
-      if (!bs) return null;
-      const gs = bs.createImageData(Ps, as);
-      if (gs.data.set(ss), bs.putImageData(gs, 0, 0), qs) {
+      const Es = document.createElement("canvas");
+      Es.width = ks, Es.height = os;
+      const Ps = Es.getContext("2d");
+      if (!Ps) return null;
+      const Os = Ps.createImageData(ks, os);
+      if (Os.data.set(ss), Ps.putImageData(Os, 0, 0), ts) {
         const ss = document.createElement("canvas");
-        ss.width = Ps, ss.height = as;
-        const Ms = ss.getContext("2d");
-        return Ms ? (Ms.translate(0, as), Ms.scale(1, -1), Ms.drawImage(Ys, 0, 0), ss.toDataURL("image/png")) : null
+        ss.width = ks, ss.height = os;
+        const Cs = ss.getContext("2d");
+        return Cs ? (Cs.translate(0, os), Cs.scale(1, -1), Cs.drawImage(Es, 0, 0), ss.toDataURL("image/png")) : null
       }
-      return Ys.toDataURL("image/png")
+      return Es.toDataURL("image/png")
     }
 
-    function Os(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const Ps = ss.getInternalTexture();
-      if (!Ps) return null;
-      const as = ss._readPixelsSync(Ms, qs);
-      return as ? Bs(as, ss.getSize(), Ps.invertY) : null
+    function Hs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const ks = ss.getInternalTexture();
+      if (!ks) return null;
+      const os = ss._readPixelsSync(Cs, ts);
+      return os ? fs(os, ss.getSize(), ks.invertY) : null
     }
-    async function is(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const Ps = ss.getInternalTexture();
-      if (!Ps) return null;
-      const as = await ss.readPixels(Ms, qs);
-      return as ? Bs(as, ss.getSize(), Ps.invertY) : null
+    async function Ts(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const ks = ss.getInternalTexture();
+      if (!ks) return null;
+      const os = await ss.readPixels(Cs, ts);
+      return os ? fs(os, ss.getSize(), ks.invertY) : null
     }
-    var Ds = qs(43967),
-      ts = qs(43552);
-    let Gs = (() => {
+    var Ms = ts(43986),
+      ws = ts(43608);
+    let Xs = (() => {
         var ss;
-        let Ms, qs, Bs, Gs, Zs, Us, Qs, Ws, Es, cs, Ss, ps, Hs, Ks = gs.d,
-          ns = [],
-          Is = [],
-          ks = [],
-          xs = [],
-          Ls = [],
-          Ts = [],
-          ls = [],
-          As = [],
-          fs = [],
+        let Cs, ts, fs, Xs, As, Ss, us, ns, vs, ls, Vs, Gs, as, Fs = Os.c,
+          Bs = [],
+          bs = [],
+          cs = [],
+          Ks = [],
           Rs = [],
+          Ls = [],
+          gs = [],
+          Us = [],
           ys = [],
-          Cs = [],
-          es = [],
-          hs = [],
-          Ns = [],
-          us = [],
-          Vs = [],
-          ws = [],
+          Ws = [],
+          is = [],
           rs = [],
+          Zs = [],
+          Qs = [],
+          Is = [],
+          Ys = [],
+          ds = [],
+          es = [],
+          Ns = [],
           ms = [],
-          sM = [],
-          MM = [],
-          qM = [],
-          PM = [],
-          aM = [];
-        return ss = class extends Ks {
-          static _CreateVideoTexture(Ms, qs, Ps) {
+          sC = [],
+          CC = [],
+          tC = [],
+          kC = [],
+          oC = [];
+        return ss = class extends Fs {
+          static _CreateVideoTexture(Cs, ts, ks) {
             arguments.length > 5 && void 0 !== arguments[5] || ss.TRILINEAR_SAMPLINGMODE;
-            throw (0, Fs.m)("VideoTexture")
+            throw (0, hs.j)("VideoTexture")
           }
           get noMipmap() {
             return this._noMipmap
@@ -803,109 +803,109 @@ export const modules = {
           get invertY() {
             return this._invertY
           }
-          constructor(Ms, qs, as, bs) {
-            let gs, vs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ss.TRILINEAR_SAMPLINGMODE,
-              Fs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              Xs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              ds = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              os = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              Bs = arguments.length > 9 ? arguments[9] : void 0,
-              Os = arguments.length > 10 ? arguments[10] : void 0,
-              is = arguments.length > 11 ? arguments[11] : void 0,
-              ts = arguments.length > 12 ? arguments[12] : void 0,
-              Gs = arguments.length > 13 ? arguments[13] : void 0;
-            super(qs), this.url = ((0, Ps.m)(this, ns), (0, Ps.m)(this, Is, null)), this.uOffset = ((0, Ps.m)(this, ks), (0, Ps.m)(this, xs, 0)), this.vOffset = ((0, Ps.m)(this, Ls), (0, Ps.m)(this, Ts, 0)), this.uScale = ((0, Ps.m)(this, ls), (0, Ps.m)(this, As, 1)), this.vScale = ((0, Ps.m)(this, fs), (0, Ps.m)(this, Rs, 1)), this.uAng = ((0, Ps.m)(this, ys), (0, Ps.m)(this, Cs, 0)), this.vAng = ((0, Ps.m)(this, es), (0, Ps.m)(this, hs, 0)), this.wAng = ((0, Ps.m)(this, Ns), (0, Ps.m)(this, us, 0)), this.uRotationCenter = ((0, Ps.m)(this, Vs), (0, Ps.m)(this, ws, .5)), this.vRotationCenter = ((0, Ps.m)(this, rs), (0, Ps.m)(this, ms, .5)), this.wRotationCenter = ((0, Ps.m)(this, sM), (0, Ps.m)(this, MM, .5)), this.homogeneousRotationInUVTransform = ((0, Ps.m)(this, qM), (0, Ps.m)(this, PM, !1)), this.inspectableCustomProperties = ((0, Ps.m)(this, aM), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new Ys.d, this._isBlocking = !0, this.name = Ms || "", this.url = Ms;
-            let Zs = !1,
-              Us = null,
-              Qs = !0;
-            "object" === typeof as && null !== as ? (gs = as.noMipmap ?? !1, bs = as.invertY ?? !Ds.b, vs = as.samplingMode ?? ss.TRILINEAR_SAMPLINGMODE, Fs = as.onLoad ?? null, Xs = as.onError ?? null, ds = as.buffer ?? null, os = as.deleteBuffer ?? !1, Bs = as.format, Os = as.mimeType, is = as.loaderOptions, ts = as.creationFlags, Zs = as.useSRGBBuffer ?? !1, Us = as.internalTexture ?? null, Qs = as.gammaSpace ?? Qs, Gs = as.forcedExtension ?? Gs) : gs = !!as, this._gammaSpace = Qs, this._noMipmap = gs, this._invertY = void 0 === bs ? !Ds.b : bs, this._initialSamplingMode = vs, this._buffer = ds, this._deleteBuffer = os, this._mimeType = Os, this._loaderOptions = is, this._creationFlags = ts, this._useSRGBBuffer = Zs, this._forcedExtension = Gs, void 0 !== Bs && (this._format = Bs);
-            const Ws = this.kN(),
-              Es = this._getEngine();
-            if (!Es) return;
-            Es.onBeforeTextureInitObservable.notifyObservers(this);
-            const cs = () => {
-                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), Fs && Fs(), !this.isBlocking && Ws && Ws.resetCachedMaterial()
+          constructor(Cs, ts, os, Ps) {
+            let Os, zs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ss.TRILINEAR_SAMPLINGMODE,
+              hs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              xs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              Ds = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              qs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              fs = arguments.length > 9 ? arguments[9] : void 0,
+              Hs = arguments.length > 10 ? arguments[10] : void 0,
+              Ts = arguments.length > 11 ? arguments[11] : void 0,
+              ws = arguments.length > 12 ? arguments[12] : void 0,
+              Xs = arguments.length > 13 ? arguments[13] : void 0;
+            super(ts), this.url = ((0, ks.k)(this, Bs), (0, ks.k)(this, bs, null)), this.uOffset = ((0, ks.k)(this, cs), (0, ks.k)(this, Ks, 0)), this.vOffset = ((0, ks.k)(this, Rs), (0, ks.k)(this, Ls, 0)), this.uScale = ((0, ks.k)(this, gs), (0, ks.k)(this, Us, 1)), this.vScale = ((0, ks.k)(this, ys), (0, ks.k)(this, Ws, 1)), this.uAng = ((0, ks.k)(this, is), (0, ks.k)(this, rs, 0)), this.vAng = ((0, ks.k)(this, Zs), (0, ks.k)(this, Qs, 0)), this.wAng = ((0, ks.k)(this, Is), (0, ks.k)(this, Ys, 0)), this.uRotationCenter = ((0, ks.k)(this, ds), (0, ks.k)(this, es, .5)), this.vRotationCenter = ((0, ks.k)(this, Ns), (0, ks.k)(this, ms, .5)), this.wRotationCenter = ((0, ks.k)(this, sC), (0, ks.k)(this, CC, .5)), this.homogeneousRotationInUVTransform = ((0, ks.k)(this, tC), (0, ks.k)(this, kC, !1)), this.inspectableCustomProperties = ((0, ks.k)(this, oC), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new Es.e, this._isBlocking = !0, this.name = Cs || "", this.url = Cs;
+            let As = !1,
+              Ss = null,
+              us = !0;
+            "object" === typeof os && null !== os ? (Os = os.noMipmap ?? !1, Ps = os.invertY ?? !Ms.b, zs = os.samplingMode ?? ss.TRILINEAR_SAMPLINGMODE, hs = os.onLoad ?? null, xs = os.onError ?? null, Ds = os.buffer ?? null, qs = os.deleteBuffer ?? !1, fs = os.format, Hs = os.mimeType, Ts = os.loaderOptions, ws = os.creationFlags, As = os.useSRGBBuffer ?? !1, Ss = os.internalTexture ?? null, us = os.gammaSpace ?? us, Xs = os.forcedExtension ?? Xs) : Os = !!os, this._gammaSpace = us, this._noMipmap = Os, this._invertY = void 0 === Ps ? !Ms.b : Ps, this._initialSamplingMode = zs, this._buffer = Ds, this._deleteBuffer = qs, this._mimeType = Hs, this._loaderOptions = Ts, this._creationFlags = ws, this._useSRGBBuffer = As, this._forcedExtension = Xs, void 0 !== fs && (this._format = fs);
+            const ns = this.JY(),
+              vs = this._getEngine();
+            if (!vs) return;
+            vs.onBeforeTextureInitObservable.notifyObservers(this);
+            const ls = () => {
+                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), hs && hs(), !this.isBlocking && ns && ns.resetCachedMaterial()
               },
-              Ss = (Ms, qs) => {
+              Vs = (Cs, ts) => {
                 this._loadingError = !0, this._errorObject = {
-                  message: Ms,
-                  exception: qs
-                }, Xs && Xs(Ms, qs), ss.OnTextureLoadErrorObservable.notifyObservers(this)
+                  message: Cs,
+                  exception: ts
+                }, xs && xs(Cs, ts), ss.OnTextureLoadErrorObservable.notifyObservers(this)
               };
-            if (!this.url && !Us) return this._delayedOnLoad = cs, void(this._delayedOnError = Ss);
-            if (this._texture = Us ?? this._getFromCache(this.url, gs, vs, this._invertY, Zs, this.isCube), this._texture)
-              if (this._texture.isReady) zs.c.SetImmediate((() => cs()));
+            if (!this.url && !Ss) return this._delayedOnLoad = ls, void(this._delayedOnError = Vs);
+            if (this._texture = Ss ?? this._getFromCache(this.url, Os, zs, this._invertY, As, this.isCube), this._texture)
+              if (this._texture.isReady) ps.b.SetImmediate((() => ls()));
               else {
-                const ss = this._texture.onLoadedObservable.add(cs);
-                this._texture.onErrorObservable.add((Ms => {
-                  Ss(Ms.message, Ms.exception), this._texture?.onLoadedObservable.remove(ss)
+                const ss = this._texture.onLoadedObservable.add(ls);
+                this._texture.onErrorObservable.add((Cs => {
+                  Vs(Cs.message, Cs.exception), this._texture?.onLoadedObservable.remove(ss)
                 }))
               }
-            else if (Ws && Ws.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = cs, this._delayedOnError = Ss;
+            else if (ns && ns.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = ls, this._delayedOnError = Vs;
             else {
               try {
-                this._texture = Es.createTexture(this.url, gs, this._invertY, Ws, vs, cs, Ss, this._buffer, void 0, this._format, this._forcedExtension, Os, is, ts, Zs)
-              } catch (ps) {
-                throw Ss("error loading", ps), ps
+                this._texture = vs.createTexture(this.url, Os, this._invertY, ns, zs, ls, Vs, this._buffer, void 0, this._format, this._forcedExtension, Hs, Ts, ws, As)
+              } catch (Gs) {
+                throw Vs("error loading", Gs), Gs
               }
-              os && (this._buffer = null)
+              qs && (this._buffer = null)
             }
           }
           updateURL(ss) {
-            let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              qs = arguments.length > 2 ? arguments[2] : void 0,
-              Ps = arguments.length > 3 ? arguments[3] : void 0;
-            this.url && (this.releaseInternalTexture(), this.kN().markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = ss), this.url = ss, this._buffer = Ms, this._forcedExtension = Ps, this.delayLoadState = 4;
-            const as = this._delayedOnLoad;
+            let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              ts = arguments.length > 2 ? arguments[2] : void 0,
+              ks = arguments.length > 3 ? arguments[3] : void 0;
+            this.url && (this.releaseInternalTexture(), this.JY().markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = ss), this.url = ss, this._buffer = Cs, this._forcedExtension = ks, this.delayLoadState = 4;
+            const os = this._delayedOnLoad;
             this._delayedOnLoad = () => {
-              as ? as() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), qs && qs()
+              os ? os() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), ts && ts()
             }, this.delayLoad()
           }
           delayLoad() {
             if (4 !== this.delayLoadState) return;
-            const ss = this.kN();
+            const ss = this.JY();
             if (!ss) return;
-            let Ms = this.url;
-            !Ms && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (Ms = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(Ms, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? zs.c.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = ss.hB().createTexture(Ms, this._noMipmap, this._invertY, ss, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
+            let Cs = this.url;
+            !Cs && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (Cs = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(Cs, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? ps.b.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = ss.zH().createTexture(Cs, this._noMipmap, this._invertY, ss, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
           }
-          _prepareRowForTextureGeneration(ss, Ms, qs, Ps) {
-            ss *= this._cachedUScale, Ms *= this._cachedVScale, ss -= this.uRotationCenter * this._cachedUScale, Ms -= this.vRotationCenter * this._cachedVScale, qs -= this.wRotationCenter, bs.l.TransformCoordinatesFromFloatsToRef(ss, Ms, qs, this._rowGenerationMatrix, Ps), Ps.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, Ps.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, Ps.z += this.wRotationCenter
+          _prepareRowForTextureGeneration(ss, Cs, ts, ks) {
+            ss *= this._cachedUScale, Cs *= this._cachedVScale, ss -= this.uRotationCenter * this._cachedUScale, Cs -= this.vRotationCenter * this._cachedVScale, ts -= this.wRotationCenter, Ps.r.TransformCoordinatesFromFloatsToRef(ss, Cs, ts, this._rowGenerationMatrix, ks), ks.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, ks.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, ks.z += this.wRotationCenter
           }
           getTextureMatrix() {
             let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
             if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * ss === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
-            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * ss, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = bs.c.Zero(), this._rowGenerationMatrix = new bs.c, this._t0 = bs.l.Zero(), this._t1 = bs.l.Zero(), this._t2 = bs.l.Zero()), bs.c.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (bs.c.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, bs.i.Matrix[0]), bs.c.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, bs.i.Matrix[1]), bs.c.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, bs.i.Matrix[2]), bs.c.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, bs.i.Matrix[3]), bs.i.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(bs.i.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(bs.i.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(bs.i.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.Mzs(this._t0), this._t2.Mzs(this._t0), bs.c.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
-            const Ms = this.kN();
-            if (!Ms) return this._cachedTextureMatrix;
-            const qs = this._cachedIdentity3x2;
-            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && qs !== this._cachedIdentity3x2 && Ms.markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this))), this._cachedTextureMatrix
+            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * ss, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = Ps.b.Zero(), this._rowGenerationMatrix = new Ps.b, this._t0 = Ps.r.Zero(), this._t1 = Ps.r.Zero(), this._t2 = Ps.r.Zero()), Ps.b.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (Ps.b.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, Ps.j.Matrix[0]), Ps.b.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, Ps.j.Matrix[1]), Ps.b.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, Ps.j.Matrix[2]), Ps.b.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, Ps.j.Matrix[3]), Ps.j.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Ps.j.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Ps.j.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Ps.j.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.Sps(this._t0), this._t2.Sps(this._t0), Ps.b.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
+            const Cs = this.JY();
+            if (!Cs) return this._cachedTextureMatrix;
+            const ts = this._cachedIdentity3x2;
+            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && ts !== this._cachedIdentity3x2 && Cs.markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this))), this._cachedTextureMatrix
           }
           getReflectionTextureMatrix() {
-            const Ms = this.kN();
-            if (!Ms) return this._cachedReflectionTextureMatrix;
+            const Cs = this.JY();
+            if (!Cs) return this._cachedReflectionTextureMatrix;
             if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
               if (this.coordinatesMode !== ss.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
-              if (this._cachedReflectionProjectionMatrixId === Ms.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
+              if (this._cachedReflectionProjectionMatrixId === Cs.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
             }
-            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = bs.c.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = bs.c.Zero());
-            const qs = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
+            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = Ps.b.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = Ps.b.Zero());
+            const ts = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
             switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
               case ss.PLANAR_MODE:
-                bs.c.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
+                Ps.b.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
                 break;
               case ss.PROJECTION_MODE: {
-                bs.c.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
-                const ss = Ms.getProjectionMatrix();
+                Ps.b.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
+                const ss = Cs.getProjectionMatrix();
                 this._cachedReflectionProjectionMatrixId = ss.updateFlag, ss.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
                 break
               }
               default:
-                bs.c.IdentityToRef(this._cachedReflectionTextureMatrix)
+                Ps.b.IdentityToRef(this._cachedReflectionTextureMatrix)
             }
-            return qs && Ms.markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this))), this._cachedReflectionTextureMatrix
+            return ts && Cs.markAllMaterialsAsDirty(1, (ss => ss.hasTexture(this))), this._cachedReflectionTextureMatrix
           }
           clone() {
-            const Ms = {
+            const Cs = {
               noMipmap: this._noMipmap,
               invertY: this._invertY,
               samplingMode: this.samplingMode,
@@ -919,20 +919,20 @@ export const modules = {
               creationFlags: this._creationFlags,
               useSRGBBuffer: this._useSRGBBuffer
             };
-            return ts.e.Clone((() => new ss(this._texture ? this._texture.url : null, this.kN(), Ms)), this)
+            return ws.c.Clone((() => new ss(this._texture ? this._texture.url : null, this.JY(), Cs)), this)
           }
           serialize() {
-            const Ms = this.name;
+            const Cs = this.name;
             ss.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
-            const qs = super.serialize(ss._SerializeInternalTextureUniqueId);
-            if (!qs) return null;
+            const ts = super.serialize(ss._SerializeInternalTextureUniqueId);
+            if (!ts) return null;
             if (ss.SerializeBuffers || ss.ForceSerializeBuffers)
-              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) qs.base64String = this._buffer, qs.name = qs.name.replace("data:", "");
+              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) ts.base64String = this._buffer, ts.name = ts.name.replace("data:", "");
               else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
               const ss = this.mimeType || "image/png";
-              qs.base64String = `data:${ss};base64,${(0,os.i)(this._buffer)}`
-            } else(ss.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (qs.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? Os(this) : is(this));
-            return qs.invertY = this._invertY, qs.samplingMode = this.samplingMode, qs._creationFlags = this._creationFlags, qs._useSRGBBuffer = this._useSRGBBuffer, ss._SerializeInternalTextureUniqueId && (qs.internalTextureUniqueId = this._texture?.uniqueId), qs.internalTextureLabel = this._texture?.label, qs.noMipmap = this._noMipmap, this.name = Ms, qs
+              ts.base64String = `data:${ss};base64,${(0,qs.i)(this._buffer)}`
+            } else(ss.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (ts.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? Hs(this) : Ts(this));
+            return ts.invertY = this._invertY, ts.samplingMode = this.samplingMode, ts._creationFlags = this._creationFlags, ts._useSRGBBuffer = this._useSRGBBuffer, ss._SerializeInternalTextureUniqueId && (ts.internalTextureUniqueId = this._texture?.uniqueId), ts.internalTextureLabel = this._texture?.label, ts.noMipmap = this._noMipmap, this.name = Cs, ts
           }
           getClassName() {
             return "Texture"
@@ -940,112 +940,112 @@ export const modules = {
           dispose() {
             super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
           }
-          static Parse(Ms, qs, Ps) {
-            if (Ms.customType) {
-              const ss = Xs.b.Instantiate(Ms.customType).Parse(Ms, qs, Ps);
-              return Ms.samplingMode && ss.updateSamplingMode && ss._samplingMode && ss._samplingMode !== Ms.samplingMode && ss.updateSamplingMode(Ms.samplingMode), ss
+          static Parse(Cs, ts, ks) {
+            if (Cs.customType) {
+              const ss = xs.c.Instantiate(Cs.customType).Parse(Cs, ts, ks);
+              return Cs.samplingMode && ss.updateSamplingMode && ss._samplingMode && ss._samplingMode !== Cs.samplingMode && ss.updateSamplingMode(Cs.samplingMode), ss
             }
-            if (Ms.isCube && !Ms.isRenderTarget) return ss._CubeTextureParser(Ms, qs, Ps);
-            const as = void 0 !== Ms.internalTextureUniqueId;
-            if (!Ms.name && !Ms.isRenderTarget && !as) return null;
-            let Ys;
-            if (as) {
-              const ss = qs.hB().getLoadedTexturesCache();
-              for (const qs of ss)
-                if (qs.uniqueId === Ms.internalTextureUniqueId) {
-                  Ys = qs;
+            if (Cs.isCube && !Cs.isRenderTarget) return ss._CubeTextureParser(Cs, ts, ks);
+            const os = void 0 !== Cs.internalTextureUniqueId;
+            if (!Cs.name && !Cs.isRenderTarget && !os) return null;
+            let Es;
+            if (os) {
+              const ss = ts.zH().getLoadedTexturesCache();
+              for (const ts of ss)
+                if (ts.uniqueId === Cs.internalTextureUniqueId) {
+                  Es = ts;
                   break
                 }
             }
-            const bs = ss => {
-              if (ss && ss._texture && (ss._texture._cachedWrapU = null, ss._texture._cachedWrapV = null, ss._texture._cachedWrapR = null), Ms.samplingMode) {
-                const qs = Ms.samplingMode;
-                ss && ss.samplingMode !== qs && ss.updateSamplingMode(qs)
+            const Ps = ss => {
+              if (ss && ss._texture && (ss._texture._cachedWrapU = null, ss._texture._cachedWrapV = null, ss._texture._cachedWrapR = null), Cs.samplingMode) {
+                const ts = Cs.samplingMode;
+                ss && ss.samplingMode !== ts && ss.updateSamplingMode(ts)
               }
-              if (ss && Ms.animations)
-                for (let qs = 0; qs < Ms.animations.length; qs++) {
-                  const Ps = Ms.animations[qs],
-                    as = (0, vs.b)("BABYLON.Animation");
-                  as && ss.animations.push(as.Parse(Ps))
+              if (ss && Cs.animations)
+                for (let ts = 0; ts < Cs.animations.length; ts++) {
+                  const ks = Cs.animations[ts],
+                    os = (0, zs.e)("BABYLON.Animation");
+                  os && ss.animations.push(os.Parse(ks))
                 }
-              ss && ss._texture && (as && !Ys && ss._texture._setUniqueId(Ms.internalTextureUniqueId), ss._texture.label = Ms.internalTextureLabel)
+              ss && ss._texture && (os && !Es && ss._texture._setUniqueId(Cs.internalTextureUniqueId), ss._texture.label = Cs.internalTextureLabel)
             };
-            return ts.e.Parse((() => {
-              let as = !0;
-              if (Ms.noMipmap && (as = !1), Ms.mirrorPlane) {
-                const Ps = ss._CreateMirror(Ms.name, Ms.renderTargetSize, qs, as);
-                return Ps._waitingRenderList = Ms.renderList, Ps.mirrorPlane = ds.b.FromArray(Ms.mirrorPlane), bs(Ps), Ps
+            return ws.c.Parse((() => {
+              let os = !0;
+              if (Cs.noMipmap && (os = !1), Cs.mirrorPlane) {
+                const ks = ss._CreateMirror(Cs.name, Cs.renderTargetSize, ts, os);
+                return ks._waitingRenderList = Cs.renderList, ks.mirrorPlane = Ds.c.FromArray(Cs.mirrorPlane), Ps(ks), ks
               }
-              if (Ms.isRenderTarget && !Ms.base64String) {
-                let Ps = null;
-                if (Ms.isCube) {
-                  if (qs.reflectionProbes)
-                    for (let ss = 0; ss < qs.reflectionProbes.length; ss++) {
-                      const Ps = qs.reflectionProbes[ss];
-                      if (Ps.name === Ms.name) return Ps.cubeTexture
+              if (Cs.isRenderTarget && !Cs.base64String) {
+                let ks = null;
+                if (Cs.isCube) {
+                  if (ts.reflectionProbes)
+                    for (let ss = 0; ss < ts.reflectionProbes.length; ss++) {
+                      const ks = ts.reflectionProbes[ss];
+                      if (ks.name === Cs.name) return ks.cubeTexture
                     }
-                } else Ps = ss._CreateRenderTargetTexture(Ms.name, Ms.renderTargetSize, qs, as, Ms._creationFlags ?? 0), Ps._waitingRenderList = Ms.renderList;
-                return bs(Ps), Ps
+                } else ks = ss._CreateRenderTargetTexture(Cs.name, Cs.renderTargetSize, ts, os, Cs._creationFlags ?? 0), ks._waitingRenderList = Cs.renderList;
+                return Ps(ks), ks
               }
-              if (Ms.isVideo) {
-                const Ys = ss._CreateVideoTexture(Ps + (Ms.url || Ms.name), Ps + (Ms.src || Ms.url), qs, as, Ms.invertY, Ms.samplingMode, Ms.settings || {});
-                return bs(Ys), Ys
+              if (Cs.isVideo) {
+                const Es = ss._CreateVideoTexture(ks + (Cs.url || Cs.name), ks + (Cs.src || Cs.url), ts, os, Cs.invertY, Cs.samplingMode, Cs.settings || {});
+                return Ps(Es), Es
               } {
-                let gs;
-                if ("string" === typeof Ms.base64String && Ms.base64String && !Ys) {
-                  const Ps = {
-                      buffer: Ms.base64String,
-                      noMipmap: !as,
-                      invertY: Ms.invertY,
-                      samplingMode: Ms.samplingMode,
-                      useSRGBBuffer: Ms._useSRGBBuffer ?? !1,
-                      creationFlags: Ms._creationFlags ?? 0,
+                let Os;
+                if ("string" === typeof Cs.base64String && Cs.base64String && !Es) {
+                  const ks = {
+                      buffer: Cs.base64String,
+                      noMipmap: !os,
+                      invertY: Cs.invertY,
+                      samplingMode: Cs.samplingMode,
+                      useSRGBBuffer: Cs._useSRGBBuffer ?? !1,
+                      creationFlags: Cs._creationFlags ?? 0,
                       onLoad: () => {
-                        bs(gs)
+                        Ps(Os)
                       }
                     },
-                    Ys = Ms.base64String,
-                    vs = Ys.startsWith("data:") ? Ys.substring(5) : Ys;
-                  gs = ss.CreateFromBase64String("", vs, qs, Ps), gs.name = Ms.name
+                    Es = Cs.base64String,
+                    zs = Es.startsWith("data:") ? Es.substring(5) : Es;
+                  Os = ss.CreateFromBase64String("", zs, ts, ks), Os.name = Cs.name
                 } else {
-                  let vs;
-                  vs = Ms.name && (Ms.name.indexOf("://") > 0 || Ms.name.startsWith("data:")) ? Ms.name : Ps + Ms.name, Ms.url && (Ms.url.startsWith("data:") || ss.UseSerializedUrlIfAny) && (vs = Ms.url);
-                  const Fs = {
-                    noMipmap: !as,
-                    invertY: Ms.invertY,
-                    samplingMode: Ms.samplingMode,
-                    useSRGBBuffer: Ms._useSRGBBuffer ?? !1,
-                    creationFlags: Ms._creationFlags ?? 0,
+                  let zs;
+                  zs = Cs.name && (Cs.name.indexOf("://") > 0 || Cs.name.startsWith("data:")) ? Cs.name : ks + Cs.name, Cs.url && (Cs.url.startsWith("data:") || ss.UseSerializedUrlIfAny) && (zs = Cs.url);
+                  const hs = {
+                    noMipmap: !os,
+                    invertY: Cs.invertY,
+                    samplingMode: Cs.samplingMode,
+                    useSRGBBuffer: Cs._useSRGBBuffer ?? !1,
+                    creationFlags: Cs._creationFlags ?? 0,
                     onLoad: () => {
-                      bs(gs)
+                      Ps(Os)
                     },
-                    internalTexture: Ys
+                    internalTexture: Es
                   };
-                  gs = new ss(vs, qs, Fs)
+                  Os = new ss(zs, ts, hs)
                 }
-                return gs
+                return Os
               }
-            }), Ms, qs)
+            }), Cs, ts)
           }
-          static CreateFromBase64String(Ms, qs, Ps, as, Ys) {
-            let bs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ss.TRILINEAR_SAMPLINGMODE;
-            return new ss("data:" + qs, Ps, as, Ys, bs, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, Ms, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
+          static CreateFromBase64String(Cs, ts, ks, os, Es) {
+            let Ps = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ss.TRILINEAR_SAMPLINGMODE;
+            return new ss("data:" + ts, ks, os, Es, Ps, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, Cs, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
           }
-          static LoadFromDataString(Ms, qs, Ps) {
-            let as = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              Ys = arguments.length > 4 ? arguments[4] : void 0,
-              bs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-              gs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : ss.TRILINEAR_SAMPLINGMODE,
-              vs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              Fs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-              zs = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
-              Xs = arguments.length > 10 ? arguments[10] : void 0,
-              ds = arguments.length > 11 ? arguments[11] : void 0;
-            return "data:" !== Ms.substring(0, 5) && (Ms = "data:" + Ms), new ss(Ms, Ps, Ys, bs, gs, vs, Fs, qs, as, zs, void 0, void 0, Xs, ds)
+          static LoadFromDataString(Cs, ts, ks) {
+            let os = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              Es = arguments.length > 4 ? arguments[4] : void 0,
+              Ps = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+              Os = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : ss.TRILINEAR_SAMPLINGMODE,
+              zs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              hs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+              ps = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
+              xs = arguments.length > 10 ? arguments[10] : void 0,
+              Ds = arguments.length > 11 ? arguments[11] : void 0;
+            return "data:" !== Cs.substring(0, 5) && (Cs = "data:" + Cs), new ss(Cs, ks, Es, Ps, Os, zs, hs, ts, os, ps, void 0, void 0, xs, Ds)
           }
         }, (() => {
-          const Ys = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ks[Symbol.metadata] ?? null) : void 0;
-          Ms = [(0, as.M)()], qs = [(0, as.M)()], Bs = [(0, as.M)()], Gs = [(0, as.M)()], Zs = [(0, as.M)()], Us = [(0, as.M)()], Qs = [(0, as.M)()], Ws = [(0, as.M)()], Es = [(0, as.M)()], cs = [(0, as.M)()], Ss = [(0, as.M)()], ps = [(0, as.M)()], Hs = [(0, as.M)()], (0, Ps.i)(ss, null, Hs, {
+          const Es = "function" === typeof Symbol && Symbol.metadata ? Object.create(Fs[Symbol.metadata] ?? null) : void 0;
+          Cs = [(0, os.C)()], ts = [(0, os.C)()], fs = [(0, os.C)()], Xs = [(0, os.C)()], As = [(0, os.C)()], Ss = [(0, os.C)()], us = [(0, os.C)()], ns = [(0, os.C)()], vs = [(0, os.C)()], ls = [(0, os.C)()], Vs = [(0, os.C)()], Gs = [(0, os.C)()], as = [(0, os.C)()], (0, ks.h)(ss, null, as, {
             kind: "getter",
             name: "isBlocking",
             static: !1,
@@ -1054,8 +1054,8 @@ export const modules = {
               has: ss => "isBlocking" in ss,
               get: ss => ss.isBlocking
             },
-            metadata: Ys
-          }, null, ns), (0, Ps.i)(null, null, Ms, {
+            metadata: Es
+          }, null, Bs), (0, ks.h)(null, null, Cs, {
             kind: "field",
             name: "url",
             static: !1,
@@ -1063,12 +1063,12 @@ export const modules = {
             access: {
               has: ss => "url" in ss,
               get: ss => ss.url,
-              set: (ss, Ms) => {
-                ss.url = Ms
+              set: (ss, Cs) => {
+                ss.url = Cs
               }
             },
-            metadata: Ys
-          }, Is, ks), (0, Ps.i)(null, null, qs, {
+            metadata: Es
+          }, bs, cs), (0, ks.h)(null, null, ts, {
             kind: "field",
             name: "uOffset",
             static: !1,
@@ -1076,12 +1076,12 @@ export const modules = {
             access: {
               has: ss => "uOffset" in ss,
               get: ss => ss.uOffset,
-              set: (ss, Ms) => {
-                ss.uOffset = Ms
+              set: (ss, Cs) => {
+                ss.uOffset = Cs
               }
             },
-            metadata: Ys
-          }, xs, Ls), (0, Ps.i)(null, null, Bs, {
+            metadata: Es
+          }, Ks, Rs), (0, ks.h)(null, null, fs, {
             kind: "field",
             name: "vOffset",
             static: !1,
@@ -1089,12 +1089,12 @@ export const modules = {
             access: {
               has: ss => "vOffset" in ss,
               get: ss => ss.vOffset,
-              set: (ss, Ms) => {
-                ss.vOffset = Ms
+              set: (ss, Cs) => {
+                ss.vOffset = Cs
               }
             },
-            metadata: Ys
-          }, Ts, ls), (0, Ps.i)(null, null, Gs, {
+            metadata: Es
+          }, Ls, gs), (0, ks.h)(null, null, Xs, {
             kind: "field",
             name: "uScale",
             static: !1,
@@ -1102,12 +1102,12 @@ export const modules = {
             access: {
               has: ss => "uScale" in ss,
               get: ss => ss.uScale,
-              set: (ss, Ms) => {
-                ss.uScale = Ms
+              set: (ss, Cs) => {
+                ss.uScale = Cs
               }
             },
-            metadata: Ys
-          }, As, fs), (0, Ps.i)(null, null, Zs, {
+            metadata: Es
+          }, Us, ys), (0, ks.h)(null, null, As, {
             kind: "field",
             name: "vScale",
             static: !1,
@@ -1115,12 +1115,12 @@ export const modules = {
             access: {
               has: ss => "vScale" in ss,
               get: ss => ss.vScale,
-              set: (ss, Ms) => {
-                ss.vScale = Ms
+              set: (ss, Cs) => {
+                ss.vScale = Cs
               }
             },
-            metadata: Ys
-          }, Rs, ys), (0, Ps.i)(null, null, Us, {
+            metadata: Es
+          }, Ws, is), (0, ks.h)(null, null, Ss, {
             kind: "field",
             name: "uAng",
             static: !1,
@@ -1128,12 +1128,12 @@ export const modules = {
             access: {
               has: ss => "uAng" in ss,
               get: ss => ss.uAng,
-              set: (ss, Ms) => {
-                ss.uAng = Ms
+              set: (ss, Cs) => {
+                ss.uAng = Cs
               }
             },
-            metadata: Ys
-          }, Cs, es), (0, Ps.i)(null, null, Qs, {
+            metadata: Es
+          }, rs, Zs), (0, ks.h)(null, null, us, {
             kind: "field",
             name: "vAng",
             static: !1,
@@ -1141,12 +1141,12 @@ export const modules = {
             access: {
               has: ss => "vAng" in ss,
               get: ss => ss.vAng,
-              set: (ss, Ms) => {
-                ss.vAng = Ms
+              set: (ss, Cs) => {
+                ss.vAng = Cs
               }
             },
-            metadata: Ys
-          }, hs, Ns), (0, Ps.i)(null, null, Ws, {
+            metadata: Es
+          }, Qs, Is), (0, ks.h)(null, null, ns, {
             kind: "field",
             name: "wAng",
             static: !1,
@@ -1154,12 +1154,12 @@ export const modules = {
             access: {
               has: ss => "wAng" in ss,
               get: ss => ss.wAng,
-              set: (ss, Ms) => {
-                ss.wAng = Ms
+              set: (ss, Cs) => {
+                ss.wAng = Cs
               }
             },
-            metadata: Ys
-          }, us, Vs), (0, Ps.i)(null, null, Es, {
+            metadata: Es
+          }, Ys, ds), (0, ks.h)(null, null, vs, {
             kind: "field",
             name: "uRotationCenter",
             static: !1,
@@ -1167,12 +1167,12 @@ export const modules = {
             access: {
               has: ss => "uRotationCenter" in ss,
               get: ss => ss.uRotationCenter,
-              set: (ss, Ms) => {
-                ss.uRotationCenter = Ms
+              set: (ss, Cs) => {
+                ss.uRotationCenter = Cs
               }
             },
-            metadata: Ys
-          }, ws, rs), (0, Ps.i)(null, null, cs, {
+            metadata: Es
+          }, es, Ns), (0, ks.h)(null, null, ls, {
             kind: "field",
             name: "vRotationCenter",
             static: !1,
@@ -1180,12 +1180,12 @@ export const modules = {
             access: {
               has: ss => "vRotationCenter" in ss,
               get: ss => ss.vRotationCenter,
-              set: (ss, Ms) => {
-                ss.vRotationCenter = Ms
+              set: (ss, Cs) => {
+                ss.vRotationCenter = Cs
               }
             },
-            metadata: Ys
-          }, ms, sM), (0, Ps.i)(null, null, Ss, {
+            metadata: Es
+          }, ms, sC), (0, ks.h)(null, null, Vs, {
             kind: "field",
             name: "wRotationCenter",
             static: !1,
@@ -1193,12 +1193,12 @@ export const modules = {
             access: {
               has: ss => "wRotationCenter" in ss,
               get: ss => ss.wRotationCenter,
-              set: (ss, Ms) => {
-                ss.wRotationCenter = Ms
+              set: (ss, Cs) => {
+                ss.wRotationCenter = Cs
               }
             },
-            metadata: Ys
-          }, MM, qM), (0, Ps.i)(null, null, ps, {
+            metadata: Es
+          }, CC, tC), (0, ks.h)(null, null, Gs, {
             kind: "field",
             name: "homogeneousRotationInUVTransform",
             static: !1,
@@ -1206,38 +1206,38 @@ export const modules = {
             access: {
               has: ss => "homogeneousRotationInUVTransform" in ss,
               get: ss => ss.homogeneousRotationInUVTransform,
-              set: (ss, Ms) => {
-                ss.homogeneousRotationInUVTransform = Ms
+              set: (ss, Cs) => {
+                ss.homogeneousRotationInUVTransform = Cs
               }
             },
-            metadata: Ys
-          }, PM, aM), Ys && Object.defineProperty(ss, Symbol.metadata, {
+            metadata: Es
+          }, kC, oC), Es && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Ys
+            value: Es
           })
-        })(), ss.SerializeBuffers = !0, ss.ForceSerializeBuffers = !1, ss.OnTextureLoadErrorObservable = new Ys.d, ss._SerializeInternalTextureUniqueId = !1, ss._CubeTextureParser = (ss, Ms, qs) => {
-          throw (0, Fs.m)("CubeTexture")
-        }, ss._CreateMirror = (ss, Ms, qs, Ps) => {
-          throw (0, Fs.m)("MirrorTexture")
-        }, ss._CreateRenderTargetTexture = (ss, Ms, qs, Ps, as) => {
-          throw (0, Fs.m)("RenderTargetTexture")
+        })(), ss.SerializeBuffers = !0, ss.ForceSerializeBuffers = !1, ss.OnTextureLoadErrorObservable = new Es.e, ss._SerializeInternalTextureUniqueId = !1, ss._CubeTextureParser = (ss, Cs, ts) => {
+          throw (0, hs.j)("CubeTexture")
+        }, ss._CreateMirror = (ss, Cs, ts, ks) => {
+          throw (0, hs.j)("MirrorTexture")
+        }, ss._CreateRenderTargetTexture = (ss, Cs, ts, ks, os) => {
+          throw (0, hs.j)("RenderTargetTexture")
         }, ss.NEAREST_SAMPLINGMODE = 1, ss.NEAREST_NEAREST_MIPLINEAR = 8, ss.BILINEAR_SAMPLINGMODE = 2, ss.LINEAR_LINEAR_MIPNEAREST = 11, ss.TRILINEAR_SAMPLINGMODE = 3, ss.LINEAR_LINEAR_MIPLINEAR = 3, ss.NEAREST_NEAREST_MIPNEAREST = 4, ss.NEAREST_LINEAR_MIPNEAREST = 5, ss.NEAREST_LINEAR_MIPLINEAR = 6, ss.NEAREST_LINEAR = 7, ss.NEAREST_NEAREST = 1, ss.LINEAR_NEAREST_MIPNEAREST = 9, ss.LINEAR_NEAREST_MIPLINEAR = 10, ss.LINEAR_LINEAR = 2, ss.LINEAR_NEAREST = 12, ss.EXPLICIT_MODE = 0, ss.SPHERICAL_MODE = 1, ss.PLANAR_MODE = 2, ss.CUBIC_MODE = 3, ss.PROJECTION_MODE = 4, ss.SKYBOX_MODE = 5, ss.INVCUBIC_MODE = 6, ss.EQUIRECTANGULAR_MODE = 7, ss.FIXED_EQUIRECTANGULAR_MODE = 8, ss.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, ss.CLAMP_ADDRESSMODE = 0, ss.WRAP_ADDRESSMODE = 1, ss.MIRROR_ADDRESSMODE = 2, ss.UseSerializedUrlIfAny = !1, ss
       })(),
-      Zs = !1;
+      As = !1;
 
-    function Us() {
-      Zs || (Zs = !0, (0, vs.e)("BABYLON.Texture", Gs), ts.e._TextureParser = Gs.Parse)
+    function Ss() {
+      As || (As = !0, (0, zs.g)("BABYLON.Texture", Xs), ws.c._TextureParser = Xs.Parse)
     }
   },
-  43544: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps
+  43601: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ks
     });
-    class Ps {
-      constructor(ss, Ms) {
-        this.width = ss, this.height = Ms
+    class ks {
+      constructor(ss, Cs) {
+        this.width = ss, this.height = Cs
       }
       toString() {
         return `{W: ${this.width}, H: ${this.height}}`
@@ -1249,20 +1249,20 @@ export const modules = {
         let ss = 0 | this.width;
         return ss = 397 * ss ^ this.height, ss
       }
-      uL(ss) {
+      UW(ss) {
         this.width = ss.width, this.height = ss.height
       }
-      BPs(ss, Ms) {
-        return this.width = ss, this.height = Ms, this
+      Bks(ss, Cs) {
+        return this.width = ss, this.height = Cs, this
       }
-      set(ss, Ms) {
-        return this.BPs(ss, Ms)
+      set(ss, Cs) {
+        return this.Bks(ss, Cs)
       }
-      multiplyByFloats(ss, Ms) {
-        return new Ps(this.width * ss, this.height * Ms)
+      multiplyByFloats(ss, Cs) {
+        return new ks(this.width * ss, this.height * Cs)
       }
       clone() {
-        return new Ps(this.width, this.height)
+        return new ks(this.width, this.height)
       }
       equals(ss) {
         return !!ss && (this.width === ss.width && this.height === ss.height)
@@ -1271,21 +1271,21 @@ export const modules = {
         return this.width * this.height
       }
       static Zero() {
-        return new Ps(0, 0)
+        return new ks(0, 0)
       }
       add(ss) {
-        return new Ps(this.width + ss.width, this.height + ss.height)
+        return new ks(this.width + ss.width, this.height + ss.height)
       }
       subtract(ss) {
-        return new Ps(this.width - ss.width, this.height - ss.height)
+        return new ks(this.width - ss.width, this.height - ss.height)
       }
       scale(ss) {
-        return new Ps(this.width * ss, this.height * ss)
+        return new ks(this.width * ss, this.height * ss)
       }
-      static Lerp(ss, Ms, qs) {
-        const as = ss.width + (Ms.width - ss.width) * qs,
-          Ys = ss.height + (Ms.height - ss.height) * qs;
-        return new Ps(as, Ys)
+      static Lerp(ss, Cs, ts) {
+        const os = ss.width + (Cs.width - ss.width) * ts,
+          Es = ss.height + (Cs.height - ss.height) * ts;
+        return new ks(os, Es)
       }
     }
   }

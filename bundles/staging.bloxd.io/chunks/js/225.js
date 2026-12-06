@@ -1,34 +1,34 @@
 export const id = 225;
 export const ids = [225];
 export const modules = {
-  36222: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      FORMER_BLOCK_IMAGE_NAMES: () => Ps.e,
-      textureAnimationData: () => as.v,
-      textureNameToIndex: () => as.x
+  36296: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      FORMER_BLOCK_IMAGE_NAMES: () => ks.c,
+      textureAnimationData: () => os.t,
+      textureNameToIndex: () => os.w
     });
-    var Ps = qs(36227),
-      as = qs(11282)
+    var ks = ts(36302),
+      os = ts(11557)
   },
-  11390: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      g: () => Ys
+  11671: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => os,
+      e: () => Es
     });
-    var Ps = qs(11331);
-    const as = "Air",
-      Ys = Object.freeze(new Ps.d(as, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var ks = ts(11597);
+    const os = "Air",
+      Es = Object.freeze(new ks.e(os, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  36227: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ps,
-      i: () => as
+  36302: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ks,
+      e: () => os
     });
-    const Ps = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((ss => [ss, `${ss}_block`])));
+    const ks = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((ss => [ss, `${ss}_block`])));
 
-    function as(ss) {
-      var Ms;
-      return null !== (Ms = Ps.get(ss)) && void 0 !== Ms ? Ms : ss
+    function os(ss) {
+      var Cs;
+      return null !== (Cs = ks.get(ss)) && void 0 !== Cs ? Cs : ss
     }
   }
 };

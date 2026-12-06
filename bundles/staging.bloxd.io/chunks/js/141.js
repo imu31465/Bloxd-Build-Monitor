@@ -1,11 +1,11 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  8169: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps
+  8384: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    const Ps = {
+    const ks = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -165,7 +165,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: qs(2409).b,
+      _shopVersion: ts(2389).c,
       _pendingSpawn: null,
       _totalMaxHealth: null,
       _ignoreBasicBoards: !0,

@@ -1,14 +1,14 @@
 export const id = 163;
 export const ids = [163];
 export const modules = {
-  8383: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      encodeBinaryMessageWithMetricsCookies: () => as
+  8610: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      encodeBinaryMessageWithMetricsCookies: () => os
     });
-    var Ps = qs(2875);
+    var ks = ts(2908);
 
-    function as(ss) {
-      return Ps.l.toBuffer(ss)
+    function os(ss) {
+      return ks.p.toBuffer(ss)
     }
   }
 };

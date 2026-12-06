@@ -1,69 +1,69 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  42657: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => as
+  42740: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => os
     });
-    const Ps = .4,
-      as = function(ss, Ms, qs, as) {
-        let Ys, {
-            localPlayerId: bs
-          } = as,
-          gs = !1,
-          vs = null,
-          Fs = null,
+    const ks = .4,
+      os = function(ss, Cs, ts, os) {
+        let Es, {
+            localPlayerId: Ps
+          } = os,
+          Os = !1,
           zs = null,
-          Xs = 1,
-          ds = null,
-          os = 0,
-          Bs = 0;
+          hs = null,
+          ps = null,
+          xs = 1,
+          Ds = null,
+          qs = 0,
+          fs = 0;
 
-        function Os() {
-          if (ds) {
-            const ss = ds;
+        function Hs() {
+          if (Ds) {
+            const ss = Ds;
             ss.fade(ss.getVolume(), 0, 500), setTimeout((() => {
               ss.stop()
-            }), 500), ds = null
+            }), 500), Ds = null
           }
-          Bs = 0
+          fs = 0
         }
 
-        function is(ss) {
-          var Ms;
-          if (!vs || gs || null === Fs) return void(ds && Os());
-          const qs = Date.now();
-          if (!ds || qs - os > 54e3) {
-            if (ds) {
-              const ss = ds;
+        function Ts(ss) {
+          var Cs;
+          if (!zs || Os || null === hs) return void(Ds && Hs());
+          const ts = Date.now();
+          if (!Ds || ts - qs > 54e3) {
+            if (Ds) {
+              const ss = Ds;
               ss.fade(ss.getVolume(), 0, 2e3), setTimeout((() => {
                 ss.stop()
               }), 2e3)
             }
-            ds = Ys.playSound(bs, "crowdAmbience", Ps, 1), os = qs, Bs = Ps
+            Ds = Es.playSound(Ps, "crowdAmbience", ks, 1), qs = ts, fs = ks
           }
-          const as = function() {
-              if (null === Fs || null === zs || !vs) return 0;
-              const ss = Ys.getPositionView(vs);
+          const os = function() {
+              if (null === hs || null === ps || !zs) return 0;
+              const ss = Es.getPositionView(zs);
               if (!ss) return 0;
-              const Ms = Math.abs(ss[2] - Fs),
-                qs = Math.abs(ss[2] - zs),
-                Ps = Math.min(Ms, qs);
-              return Math.max(0, 1 - Ps / Xs)
+              const Cs = Math.abs(ss[2] - hs),
+                ts = Math.abs(ss[2] - ps),
+                ks = Math.min(Cs, ts);
+              return Math.max(0, 1 - ks / xs)
             }(),
-            is = ss / 1e3;
-          Bs += (Ps + .6 * as - Bs) * Math.min(1, 2 * is), null === (Ms = ds) || void 0 === Ms || Ms.setRelativeVolume(Bs)
+            Ts = ss / 1e3;
+          fs += (ks + .6 * os - fs) * Math.min(1, 2 * Ts), null === (Cs = Ds) || void 0 === Cs || Cs.setRelativeVolume(fs)
         }
         return {
           onCreate: ss => {
-            Ys = ss
+            Es = ss
           },
-          onReceivedMessageFromServer: (ss, Ms) => {
-            var qs;
-            "ballState" === ss ? (vs = null !== (qs = Ms.eId) && void 0 !== qs ? qs : null, vs || Os()) : "frozen" === ss ? gs = Ms.frozen : "pitchInfo" === ss && (Fs = Ms.goalZRed, zs = Ms.goalZBlue, Xs = Math.abs(zs - Fs) / 2)
+          onReceivedMessageFromServer: (ss, Cs) => {
+            var ts;
+            "ballState" === ss ? (zs = null !== (ts = Cs.eId) && void 0 !== ts ? ts : null, zs || Hs()) : "frozen" === ss ? Os = Cs.frozen : "pitchInfo" === ss && (hs = Cs.goalZRed, ps = Cs.goalZBlue, xs = Math.abs(ps - hs) / 2)
           },
-          iX: ss => {
-            is(ss)
+          kD: ss => {
+            Ts(ss)
           }
         }
       }

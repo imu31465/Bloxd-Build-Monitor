@@ -1,92 +1,92 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  39636: (ss, Ms, qs) => {
-    function Ps(ss, Ms, qs, Ps) {
-      return !(qs && !ss.aimable) && (!Ms || ss.gun && "head" !== Ps)
+  39754: (ss, Cs, ts) => {
+    function ks(ss, Cs, ts, ks) {
+      return !(ts && !ss.aimable) && (!Cs || ss.gun && "head" !== ks)
     }
 
-    function as(ss) {
+    function os(ss) {
       return Math.max(.1 * ss, 1)
     }
 
-    function Ys(ss, Ms) {
-      return !ss && Ms
+    function Es(ss, Cs) {
+      return !ss && Cs
     }
-    qs.d(Ms, {
-      c: () => Ys,
-      f: () => as,
-      h: () => Ps
+    ts.d(Cs, {
+      c: () => Es,
+      g: () => os,
+      h: () => ks
     })
   },
-  39645: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      i: () => bs
+  39761: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os,
+      g: () => Ps
     });
-    let Ps = null;
-    const as = {
+    let ks = null;
+    const os = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      Ys = {
+      Es = {
         crosshairAccuracy: ss => {
-          const Ms = as.crosshairAccuracy.at(-1);
-          Ms ? Ms.hook(ss) : Ps = ss
+          const Cs = os.crosshairAccuracy.at(-1);
+          Cs ? Cs.hook(ss) : ks = ss
         },
         turnDamageIndicators: ss => {
-          var Ms;
-          null === (Ms = as.turnDamageIndicators.at(-1)) || void 0 === Ms || Ms.hook(ss)
+          var Cs;
+          null === (Cs = os.turnDamageIndicators.at(-1)) || void 0 === Cs || Cs.hook(ss)
         },
         turnSoundCues: ss => {
-          var Ms;
-          null === (Ms = as.turnSoundCues.at(-1)) || void 0 === Ms || Ms.hook(ss)
+          var Cs;
+          null === (Cs = os.turnSoundCues.at(-1)) || void 0 === Cs || Cs.hook(ss)
         }
       };
 
-    function bs(ss, Ms) {
-      const qs = {
-          hook: Ms
+    function Ps(ss, Cs) {
+      const ts = {
+          hook: Cs
         },
-        bs = as[ss];
-      if (bs.push(qs), "crosshairAccuracy" === ss && null !== Ps) {
-        const ss = Ps;
-        Ps = null, Ys.crosshairAccuracy(ss)
+        Ps = os[ss];
+      if (Ps.push(ts), "crosshairAccuracy" === ss && null !== ks) {
+        const ss = ks;
+        ks = null, Es.crosshairAccuracy(ss)
       }
       return () => {
-        const ss = bs.indexOf(qs); - 1 !== ss && bs.splice(ss, 1)
+        const ss = Ps.indexOf(ts); - 1 !== ss && Ps.splice(ss, 1)
       }
     }
 
-    function gs() {
-      return Ys
+    function Os() {
+      return Es
     }
   },
-  36368: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys,
-      e: () => as
+  36448: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es,
+      d: () => os
     });
-    var Ps = qs(25);
+    var ks = ts(12);
 
-    function as(ss, Ms) {
-      return ss && !Ms
+    function os(ss, Cs) {
+      return ss && !Cs
     }
 
-    function Ys() {
-      return as(Ps.d.get("isTouchScreen"), Ps.d.get("clientEscMenuOptions").touchActionButtons)
+    function Es() {
+      return os(ks.c.get("isTouchScreen"), ks.c.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  40851: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Xs,
-      g: () => bs
+  40887: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => xs,
+      g: () => Ps
     });
-    var Ps = qs(11308),
-      as = qs(11282),
-      Ys = qs(450);
-    const bs = {
+    var ks = ts(11573),
+      os = ts(11557),
+      Es = ts(404);
+    const Ps = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -3025,52 +3025,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...gs("White"),
-      ...gs("Orange"),
-      ...gs("Magenta"),
-      ...gs("Light Blue"),
-      ...gs("Yellow"),
-      ...gs("Lime"),
-      ...gs("Pink"),
-      ...gs("Gray"),
-      ...gs("Light Gray"),
-      ...gs("Cyan"),
-      ...gs("Purple"),
-      ...gs("Blue"),
-      ...gs("Brown"),
-      ...gs("Green"),
-      ...gs("Red"),
-      ...gs("Black"),
-      ...gs("Draugr"),
-      ...gs("Skull"),
-      ...gs("Rainbow"),
-      ...vs("Sheep"),
-      ...vs("Cow"),
-      ...vs("Pig"),
-      ...vs("Horse"),
-      ...vs("Camel"),
-      ...vs("Wolf"),
-      ...vs("Deer"),
-      ...vs("Wildcat"),
-      ...Fs("Radar"),
-      ...Fs("Inactive Radar"),
-      ...Fs("Active Radar"),
-      ...zs("Magenta"),
-      ...zs("Light Gray"),
-      ...zs("Red"),
-      ...zs("White"),
-      ...zs("Orange"),
-      ...zs("Light Blue"),
-      ...zs("Yellow"),
-      ...zs("Lime"),
-      ...zs("Pink"),
-      ...zs("Gray"),
-      ...zs("Cyan"),
-      ...zs("Purple"),
-      ...zs("Blue"),
-      ...zs("Brown"),
-      ...zs("Green"),
-      ...zs("Black"),
+      ...Os("White"),
+      ...Os("Orange"),
+      ...Os("Magenta"),
+      ...Os("Light Blue"),
+      ...Os("Yellow"),
+      ...Os("Lime"),
+      ...Os("Pink"),
+      ...Os("Gray"),
+      ...Os("Light Gray"),
+      ...Os("Cyan"),
+      ...Os("Purple"),
+      ...Os("Blue"),
+      ...Os("Brown"),
+      ...Os("Green"),
+      ...Os("Red"),
+      ...Os("Black"),
+      ...Os("Draugr"),
+      ...Os("Skull"),
+      ...Os("Rainbow"),
+      ...zs("Sheep"),
+      ...zs("Cow"),
+      ...zs("Pig"),
+      ...zs("Horse"),
+      ...zs("Camel"),
+      ...zs("Wolf"),
+      ...zs("Deer"),
+      ...zs("Wildcat"),
+      ...hs("Radar"),
+      ...hs("Inactive Radar"),
+      ...hs("Active Radar"),
+      ...ps("Magenta"),
+      ...ps("Light Gray"),
+      ...ps("Red"),
+      ...ps("White"),
+      ...ps("Orange"),
+      ...ps("Light Blue"),
+      ...ps("Yellow"),
+      ...ps("Lime"),
+      ...ps("Pink"),
+      ...ps("Gray"),
+      ...ps("Cyan"),
+      ...ps("Purple"),
+      ...ps("Blue"),
+      ...ps("Brown"),
+      ...ps("Green"),
+      ...ps("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3319,53 +3319,53 @@ export const modules = {
               z: 0
             })
           },
-          Ms = {};
-        for (let qs = 1; qs <= 4; qs++) {
-          const as = 1 === qs ? "" : `|meta|rot${qs}`;
-          Ms[`${Ps.d[0].block}${as}`] = {
-            positions: Ps.d.map((Ms => {
+          Cs = {};
+        for (let ts = 1; ts <= 4; ts++) {
+          const os = 1 === ts ? "" : `|meta|rot${ts}`;
+          Cs[`${ks.c[0].block}${os}`] = {
+            positions: ks.c.map((Cs => {
               let {
-                block: Ps,
-                y: Ys,
-                z: bs
-              } = Ms;
+                block: ks,
+                y: Es,
+                z: Ps
+              } = Cs;
               return {
-                block: `${Ps}${as}`,
-                y: Ys,
-                ...ss[qs](bs)
+                block: `${ks}${os}`,
+                y: Es,
+                ...ss[ts](Ps)
               }
             }))
           }
         }
-        return Ms
+        return Cs
       }(),
       ... function() {
         const ss = {};
-        for (let Ms = 1; Ms <= Ps.n; Ms++) {
-          const qs = (0, Ps._b)(Ms),
-            as = Ps.q[Ms - 1],
-            Ys = [{
-              block: qs,
+        for (let Cs = 1; Cs <= ks.n; Cs++) {
+          const ts = (0, ks.fc)(Cs),
+            os = ks.o[Cs - 1],
+            Es = [{
+              block: ts,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const ss of Ps.j)
-            for (let Ms = 1; Ms <= as; Ms++) {
-              if ("southwest" === ss && 1 === Ms) continue;
+          for (const ss of ks.i)
+            for (let Cs = 1; Cs <= os; Cs++) {
+              if ("southwest" === ss && 1 === Cs) continue;
               const {
-                x: qs,
-                z: as
-              } = Ps.k[ss];
-              Ys.push({
-                block: (0, Ps.Xb)(ss, Ms),
-                x: qs,
-                y: Ms - 1,
-                z: as
+                x: ts,
+                z: os
+              } = ks.m[ss];
+              Es.push({
+                block: (0, ks.ec)(ss, Cs),
+                x: ts,
+                y: Cs - 1,
+                z: os
               })
             }
-          ss[qs] = {
-            positions: Ys
+          ss[ts] = {
+            positions: Es
           }
         }
         return ss
@@ -3482,7 +3482,7 @@ export const modules = {
       }
     };
 
-    function gs(ss) {
+    function Os(ss) {
       return {
         [`${ss} Banner`]: {
           positions: [{
@@ -3643,96 +3643,96 @@ export const modules = {
       }
     }
 
-    function vs(ss) {
-      const Ms = (0, Ys.tc)(ss);
+    function zs(ss) {
+      const Cs = (0, Es.tc)(ss);
       return {
-        [Ms]: {
+        [Cs]: {
           positions: [{
-            block: Ms,
+            block: Cs,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Ms} Top Left`,
+            block: `_${Cs} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Ms} Top Right`,
+            block: `_${Cs} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${Ms} Bottom Right`,
+            block: `_${Cs} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${Ms}|meta|rot2`]: {
+        [`${Cs}|meta|rot2`]: {
           positions: [{
-            block: `${Ms}|meta|rot2`,
+            block: `${Cs}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Ms} Top Left|meta|rot2`,
+            block: `_${Cs} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Ms} Top Right|meta|rot2`,
+            block: `_${Cs} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${Ms} Bottom Right|meta|rot2`,
+            block: `_${Cs} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${Ms}|meta|rot3`]: {
+        [`${Cs}|meta|rot3`]: {
           positions: [{
-            block: `${Ms}|meta|rot3`,
+            block: `${Cs}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Ms} Top Left|meta|rot3`,
+            block: `_${Cs} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Ms} Top Right|meta|rot3`,
+            block: `_${Cs} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${Ms} Bottom Right|meta|rot3`,
+            block: `_${Cs} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${Ms}|meta|rot4`]: {
+        [`${Cs}|meta|rot4`]: {
           positions: [{
-            block: `${Ms}|meta|rot4`,
+            block: `${Cs}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${Ms} Top Left|meta|rot4`,
+            block: `_${Cs} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${Ms} Top Right|meta|rot4`,
+            block: `_${Cs} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${Ms} Bottom Right|meta|rot4`,
+            block: `_${Cs} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3741,9 +3741,9 @@ export const modules = {
       }
     }
 
-    function Fs(ss) {
-      const Ms = `_${ss} Back`,
-        qs = `_${ss} Dish`;
+    function hs(ss) {
+      const Cs = `_${ss} Back`,
+        ts = `_${ss} Dish`;
       return {
         [ss]: {
           positions: [{
@@ -3752,12 +3752,12 @@ export const modules = {
             y: 0,
             z: 0
           }, {
-            block: Ms,
+            block: Cs,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: qs,
+            block: ts,
             x: 0,
             y: 1,
             z: -1
@@ -3770,12 +3770,12 @@ export const modules = {
             y: 0,
             z: 0
           }, {
-            block: `${Ms}|meta|rot2`,
+            block: `${Cs}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${qs}|meta|rot2`,
+            block: `${ts}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
@@ -3788,12 +3788,12 @@ export const modules = {
             y: 0,
             z: 0
           }, {
-            block: `${Ms}|meta|rot3`,
+            block: `${Cs}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${qs}|meta|rot3`,
+            block: `${ts}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
@@ -3806,12 +3806,12 @@ export const modules = {
             y: 0,
             z: 0
           }, {
-            block: `${Ms}|meta|rot4`,
+            block: `${Cs}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${qs}|meta|rot4`,
+            block: `${ts}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3820,12 +3820,12 @@ export const modules = {
       }
     }
 
-    function zs(ss) {
-      const Ms = `Small ${ss} Pod`;
+    function ps(ss) {
+      const Cs = `Small ${ss} Pod`;
       return {
-        [Ms]: {
+        [Cs]: {
           positions: [{
-            block: Ms,
+            block: Cs,
             x: 0,
             y: 0,
             z: 0
@@ -3843,273 +3843,273 @@ export const modules = {
         }
       }
     }
-    for (const ds in bs) {
-      for (const ss of bs[ds].positions)
-        if (ss.id = as.i[ss.block].id, ds === ss.block && (0 !== ss.x || 0 !== ss.y || 0 !== ss.z)) throw new Error(`Multiblock "${ds}" has main block "${ss.block}" at non-origin position (${ss.x}, ${ss.y}, ${ss.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      bs[as.i[ds].id] = bs[ds]
+    for (const Ds in Ps) {
+      for (const ss of Ps[Ds].positions)
+        if (ss.id = os.g[ss.block].id, Ds === ss.block && (0 !== ss.x || 0 !== ss.y || 0 !== ss.z)) throw new Error(`Multiblock "${Ds}" has main block "${ss.block}" at non-origin position (${ss.x}, ${ss.y}, ${ss.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      Ps[os.g[Ds].id] = Ps[Ds]
     }
-    const Xs = {};
-    for (const ds in bs)
+    const xs = {};
+    for (const Ds in Ps)
       for (const {
           block: ss,
-          x: Ms,
-          y: qs,
-          z: Ps
+          x: Cs,
+          y: ts,
+          z: ks
         }
-        of bs[ds].positions) {
-        const Ys = {
-          mainMultiblock: ds,
-          compX: Ms,
-          compY: qs,
-          compZ: Ps
+        of Ps[Ds].positions) {
+        const Es = {
+          mainMultiblock: Ds,
+          compX: Cs,
+          compY: ts,
+          compZ: ks
         };
-        Xs[ss] = Ys, Xs[as.i[ss].id] = Ys
+        xs[ss] = Es, xs[os.g[ss].id] = Es
       }
   },
-  41275: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs,
-      e: () => gs
+  41314: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => zs,
+      g: () => Os
     });
-    var Ps = qs(11282),
-      as = qs(11333),
-      Ys = qs(11341);
-    const bs = as.n.map((ss => {
+    var ks = ts(11557),
+      os = ts(11605),
+      Es = ts(11610);
+    const Ps = os.r.map((ss => {
       let {
-        dx: Ms,
-        dz: qs
+        dx: Cs,
+        dz: ts
       } = ss;
-      return [Ms, 0, qs]
+      return [Cs, 0, ts]
     }));
 
-    function gs(ss) {
-      const Ms = Ps.i[ss];
-      return !!Ms && ss !== Ps.d && !Ms.model && !Ms.Eo && !1 !== Ms.solid && !Ms.ZJ
+    function Os(ss) {
+      const Cs = ks.g[ss];
+      return !!Cs && ss !== ks.d && !Cs.model && !Cs.Jq && !1 !== Cs.solid && !Cs.gT
     }
-    class vs {
+    class zs {
       constructor(ss) {
-        this.model = ss, this.reshapeOffsets = [...bs, [0, -1, 0]]
+        this.model = ss, this.reshapeOffsets = [...Ps, [0, -1, 0]]
       }
       handles(ss) {
-        const Ms = Ps.i[ss];
-        return (null === Ms || void 0 === Ms ? void 0 : Ms.model) === this.model && void 0 !== Ms.attachedTop
+        const Cs = ks.g[ss];
+        return (null === Cs || void 0 === Cs ? void 0 : Cs.model) === this.model && void 0 !== Cs.attachedTop
       }
       affects(ss) {
-        return this.handles(ss) || gs(ss) || (0, Ys.p)(Ps.i[ss])
+        return this.handles(ss) || Os(ss) || (0, Es.u)(ks.g[ss])
       }
-      shape(ss, Ms, qs, bs, vs) {
-        let Fs = this.handles(ss(Ms, qs + 1, bs)) ? as.h : 0;
-        return as.n.forEach(((vs, zs) => {
+      shape(ss, Cs, ts, Ps, zs) {
+        let hs = this.handles(ss(Cs, ts + 1, Ps)) ? os.h : 0;
+        return os.r.forEach(((zs, ps) => {
           let {
-            dx: Xs,
-            dz: ds
-          } = vs;
-          const os = ss(Ms + Xs, qs, bs + ds);
-          (this.handles(os) || gs(os) || function(ss, Ms) {
-            const qs = Ps.i[ss];
-            return (0, Ys.p)(qs) && (0, Ys.l)(qs.meta.rot) === (0 !== as.n[Ms].dx)
-          }(os, zs)) && (Fs |= 1 << zs)
-        })), (0, Ps.m)((0, as.j)(Ps.i[vs].meta.rootName, Fs))
+            dx: xs,
+            dz: Ds
+          } = zs;
+          const qs = ss(Cs + xs, ts, Ps + Ds);
+          (this.handles(qs) || Os(qs) || function(ss, Cs) {
+            const ts = ks.g[ss];
+            return (0, Es.u)(ts) && (0, Es.r)(ts.meta.rot) === (0 !== os.r[Cs].dx)
+          }(qs, ps)) && (hs |= 1 << ps)
+        })), (0, ks.k)((0, os.j)(ks.g[zs].meta.rootName, hs))
       }
     }
   },
-  41030: (ss, Ms, qs) => {
-    function Ps(ss, Ms) {
-      var qs;
-      Ms || (Ms = {});
-      const Ps = null !== (qs = Ms.customAttributes) && void 0 !== qs ? qs : {};
-      var as, Ys, bs;
-      "Gun" === (null === ss || void 0 === ss ? void 0 : ss.type) && (Ps.shotsLeft = null !== (as = null !== (Ys = Ps.shotsLeft) && void 0 !== Ys ? Ys : null === (bs = Ps.gunStats) || void 0 === bs ? void 0 : bs.clipSize) && void 0 !== as ? as : ss.clipSize);
-      if (Ps.enchantmentTier && (Ps.enchantmentTier = Ps.enchantmentTier.toString()), Ps.enchantments)
-        for (const Xs in Ps.enchantments) {
-          const ss = Ps.enchantments[Xs];
+  41076: (ss, Cs, ts) => {
+    function ks(ss, Cs) {
+      var ts;
+      Cs || (Cs = {});
+      const ks = null !== (ts = Cs.customAttributes) && void 0 !== ts ? ts : {};
+      var os, Es, Ps;
+      "Gun" === (null === ss || void 0 === ss ? void 0 : ss.type) && (ks.shotsLeft = null !== (os = null !== (Es = ks.shotsLeft) && void 0 !== Es ? Es : null === (Ps = ks.gunStats) || void 0 === Ps ? void 0 : Ps.clipSize) && void 0 !== os ? os : ss.clipSize);
+      if (ks.enchantmentTier && (ks.enchantmentTier = ks.enchantmentTier.toString()), ks.enchantments)
+        for (const xs in ks.enchantments) {
+          const ss = ks.enchantments[xs];
           if ("number" !== typeof ss) {
-            const Ms = parseInt(ss);
-            isNaN(Ms) || Ms < 0 ? Ps.enchantments[Xs] = void 0 : Ps.enchantments[Xs] = Ms > 1e9 ? 1e9 : Ms
+            const Cs = parseInt(ss);
+            isNaN(Cs) || Cs < 0 ? ks.enchantments[xs] = void 0 : ks.enchantments[xs] = Cs > 1e9 ? 1e9 : Cs
           }
         }
-      if (Ps.enchantmentData)
-        for (const Xs in Ps.enchantmentData) {
-          const ss = Ps.enchantmentData[Xs];
+      if (ks.enchantmentData)
+        for (const xs in ks.enchantmentData) {
+          const ss = ks.enchantmentData[xs];
           if (!ss) continue;
           if ("object" !== typeof ss) {
-            Ps.enchantmentData[Xs] = void 0;
+            ks.enchantmentData[xs] = void 0;
             continue
           }
-          const Ms = ss.icon,
-            qs = ss.description;
-          var gs, vs, Fs, zs;
-          if ("string" !== typeof Ms) Ps.enchantmentData[Xs].icon = null !== (gs = null === Ms || void 0 === Ms || null === (vs = Ms.toString) || void 0 === vs ? void 0 : vs.call(Ms)) && void 0 !== gs ? gs : void 0;
-          if ("string" !== typeof qs) Ps.enchantmentData[Xs].description = null !== (Fs = null === qs || void 0 === qs || null === (zs = qs.toString) || void 0 === zs ? void 0 : zs.call(qs)) && void 0 !== Fs ? Fs : void 0
+          const Cs = ss.icon,
+            ts = ss.description;
+          var Os, zs, hs, ps;
+          if ("string" !== typeof Cs) ks.enchantmentData[xs].icon = null !== (Os = null === Cs || void 0 === Cs || null === (zs = Cs.toString) || void 0 === zs ? void 0 : zs.call(Cs)) && void 0 !== Os ? Os : void 0;
+          if ("string" !== typeof ts) ks.enchantmentData[xs].description = null !== (hs = null === ts || void 0 === ts || null === (ps = ts.toString) || void 0 === ps ? void 0 : ps.call(ts)) && void 0 !== hs ? hs : void 0
         }
-      return Ms.customAttributes = Ps, Ms
+      return Cs.customAttributes = ks, Cs
     }
-    qs.d(Ms, {
-      e: () => Ps
+    ts.d(Cs, {
+      d: () => ks
     })
   },
-  41267: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ws,
-      d: () => Ds,
-      g: () => vs,
-      h: () => Xs,
-      k: () => Es
+  41305: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ns,
+      f: () => Ms,
+      j: () => zs,
+      l: () => xs,
+      o: () => vs
     });
-    var Ps = qs(11282),
-      as = qs(11318),
-      Ys = qs(41275);
-    const bs = (0, Ps.m)("Noticeboard"),
-      gs = (0, Ps.m)("Standing Noticeboard|meta|rot4|lrud");
+    var ks = ts(11557),
+      os = ts(11583),
+      Es = ts(41314);
+    const Ps = (0, ks.k)("Noticeboard"),
+      Os = (0, ks.k)("Standing Noticeboard|meta|rot4|lrud");
 
-    function vs(ss) {
-      return bs <= ss && ss <= gs
+    function zs(ss) {
+      return Ps <= ss && ss <= Os
     }
-    const Fs = new Uint8Array(gs - bs + 1);
-    for (let cs = bs; cs <= gs; cs++) Fs[cs - bs] = (0, as.p)(Ps.i[cs].meta.metaStr);
-    const zs = 64,
-      Xs = zs * zs,
-      [ds, os, Bs, Os] = [0, 1, 2, 3];
+    const hs = new Uint8Array(Os - Ps + 1);
+    for (let ls = Ps; ls <= Os; ls++) hs[ls - Ps] = (0, os.n)(ks.g[ls].meta.metaStr);
+    const ps = 64,
+      xs = ps * ps,
+      [Ds, qs, fs, Hs] = [0, 1, 2, 3];
 
-    function is(ss) {
-      var Ms, qs;
-      return "string" === typeof(null === ss || void 0 === ss || null === (Ms = ss.persisted) || void 0 === Ms || null === (qs = Ms.shared) || void 0 === qs ? void 0 : qs.text)
-    }
-
-    function Ds(ss) {
-      return is(ss) && "" !== ss.persisted.shared.text.trim()
+    function Ts(ss) {
+      var Cs, ts;
+      return "string" === typeof(null === ss || void 0 === ss || null === (Cs = ss.persisted) || void 0 === Cs || null === (ts = Cs.shared) || void 0 === ts ? void 0 : ts.text)
     }
 
-    function ts(ss, Ms) {
-      let [qs, , Ps] = Ms;
-      const [Ys, , bs] = as.s[ss][os];
-      return qs * Ys + Ps * bs
+    function Ms(ss) {
+      return Ts(ss) && "" !== ss.persisted.shared.text.trim()
     }
 
-    function Gs(ss, Ms, qs) {
-      return qs[1] - Ms[1] || ts(ss, Ms) - ts(ss, qs)
+    function ws(ss, Cs) {
+      let [ts, , ks] = Cs;
+      const [Es, , Ps] = os.s[ss][qs];
+      return ts * Es + ks * Ps
     }
 
-    function Zs(ss, Ms, qs, Ys, gs) {
-      var vs;
-      let zs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ss(Ms[0], Ms[1], Ms[2]);
-      if (!(Fs[zs - bs] & 1 << qs)) return null;
-      const [Xs, ds, os] = as.s[gs][qs], Bs = [Ms[0] + Xs, Ms[1] + ds, Ms[2] + os], Os = ss(Bs[0], Bs[1], Bs[2]), is = null === (vs = Ps.i[Os]) || void 0 === vs ? void 0 : vs.meta;
-      return (null === is || void 0 === is ? void 0 : is.rootId) === Ys && is.rot === gs && Fs[Os - bs] & 1 << (1 ^ qs) ? Bs : null
+    function Xs(ss, Cs, ts) {
+      return ts[1] - Cs[1] || ws(ss, Cs) - ws(ss, ts)
     }
 
-    function Us(ss, Ms, qs, Ys) {
-      const bs = ss(Ms, qs, Ys);
-      if (!vs(bs)) return null;
+    function As(ss, Cs, ts, Es, Os) {
+      var zs;
+      let ps = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ss(Cs[0], Cs[1], Cs[2]);
+      if (!(hs[ps - Ps] & 1 << ts)) return null;
+      const [xs, Ds, qs] = os.s[Os][ts], fs = [Cs[0] + xs, Cs[1] + Ds, Cs[2] + qs], Hs = ss(fs[0], fs[1], fs[2]), Ts = null === (zs = ks.g[Hs]) || void 0 === zs ? void 0 : zs.meta;
+      return (null === Ts || void 0 === Ts ? void 0 : Ts.rootId) === Es && Ts.rot === Os && hs[Hs - Ps] & 1 << (1 ^ ts) ? fs : null
+    }
+
+    function Ss(ss, Cs, ts, Es) {
+      const Ps = ss(Cs, ts, Es);
+      if (!zs(Ps)) return null;
       const {
-        rootId: gs,
-        rot: Fs
-      } = Ps.i[bs].meta, Xs = (Ms, qs) => {
-        let Ps = Ms,
-          as = 1;
-        for (let Ys = Zs(ss, Ps, qs, gs, Fs); Ys && as < zs; Ys = Zs(ss, Ps, qs, gs, Fs)) Ps = Ys, as++;
+        rootId: Os,
+        rot: hs
+      } = ks.g[Ps].meta, xs = (Cs, ts) => {
+        let ks = Cs,
+          os = 1;
+        for (let Es = As(ss, ks, ts, Os, hs); Es && os < ps; Es = As(ss, ks, ts, Os, hs)) ks = Es, os++;
         return {
-          end: Ps,
-          cells: as
+          end: ks,
+          cells: os
         }
-      }, is = Xs(Xs([Ms, qs, Ys], ds).end, Bs).end, Ds = Xs(is, os).cells, [ts, , Gs] = as.s[Fs][os];
-      let Us = 1;
-      ss: for (; Us < zs; Us++)
-        for (let Ms = 0; Ms < Ds; Ms++)
-          if (!Zs(ss, [is[0] + ts * Ms, is[1] - Us + 1, is[2] + Gs * Ms], Os, gs, Fs)) break ss;
+      }, Ts = xs(xs([Cs, ts, Es], Ds).end, fs).end, Ms = xs(Ts, qs).cells, [ws, , Xs] = os.s[hs][qs];
+      let Ss = 1;
+      ss: for (; Ss < ps; Ss++)
+        for (let Cs = 0; Cs < Ms; Cs++)
+          if (!As(ss, [Ts[0] + ws * Cs, Ts[1] - Ss + 1, Ts[2] + Xs * Cs], Hs, Os, hs)) break ss;
       return {
-        anchor: is,
-        rootId: gs,
-        rot: Fs,
-        width: Ds,
-        height: Us
+        anchor: Ts,
+        rootId: Os,
+        rot: hs,
+        width: Ms,
+        height: Ss
       }
     }
 
-    function Qs(ss, Ms) {
-      for (const qs of function(ss) {
+    function us(ss, Cs) {
+      for (const ts of function(ss) {
           let {
-            anchor: Ms,
-            rot: qs,
-            width: Ps,
-            height: Ys
+            anchor: Cs,
+            rot: ts,
+            width: ks,
+            height: Es
           } = ss;
-          const [bs, , gs] = as.s[qs][os], vs = [];
-          for (let as = 0; as < Ys; as++)
-            for (let ss = 0; ss < Ps; ss++) vs.push([Ms[0] + bs * ss, Ms[1] - as, Ms[2] + gs * ss]);
-          return vs
+          const [Ps, , Os] = os.s[ts][qs], zs = [];
+          for (let os = 0; os < Es; os++)
+            for (let ss = 0; ss < ks; ss++) zs.push([Cs[0] + Ps * ss, Cs[1] - os, Cs[2] + Os * ss]);
+          return zs
         }(ss))
-        if (is(Ms(qs[0], qs[1], qs[2]))) return qs;
+        if (Ts(Cs(ts[0], ts[1], ts[2]))) return ts;
       return null
     }
 
-    function Ws(ss, Ms, qs, as, Ys) {
-      const bs = ss(qs, as, Ys);
-      if (!vs(bs)) return null;
+    function ns(ss, Cs, ts, os, Es) {
+      const Ps = ss(ts, os, Es);
+      if (!zs(Ps)) return null;
       const {
-        rootId: gs,
-        rot: Fs
-      } = Ps.i[bs].meta, zs = [
-        [qs, as, Ys]
-      ], ds = new Set([zs[0].join()]);
-      let os = zs[0],
-        Bs = null;
-      for (let Ps = 0; Ps < zs.length; Ps++) {
-        const qs = zs[Ps];
-        if (Gs(Fs, qs, os) < 0 && (os = qs), is(Ms(qs[0], qs[1], qs[2]))) {
-          const Ms = Us(ss, qs[0], qs[1], qs[2]);
-          (!Bs || Gs(Fs, Ms.anchor, Bs.anchor) < 0) && (Bs = Ms)
+        rootId: Os,
+        rot: hs
+      } = ks.g[Ps].meta, ps = [
+        [ts, os, Es]
+      ], Ds = new Set([ps[0].join()]);
+      let qs = ps[0],
+        fs = null;
+      for (let ks = 0; ks < ps.length; ks++) {
+        const ts = ps[ks];
+        if (Xs(hs, ts, qs) < 0 && (qs = ts), Ts(Cs(ts[0], ts[1], ts[2]))) {
+          const Cs = Ss(ss, ts[0], ts[1], ts[2]);
+          (!fs || Xs(hs, Cs.anchor, fs.anchor) < 0) && (fs = Cs)
         }
-        for (let Ms = 0; Ms < 4 && zs.length < Xs; Ms++) {
-          const Ps = Zs(ss, qs, Ms, gs, Fs);
-          Ps && !ds.has(Ps.join()) && (ds.add(Ps.join()), zs.push(Ps))
+        for (let Cs = 0; Cs < 4 && ps.length < xs; Cs++) {
+          const ks = As(ss, ts, Cs, Os, hs);
+          ks && !Ds.has(ks.join()) && (Ds.add(ks.join()), ps.push(ks))
         }
       }
-      return Bs ??= Us(ss, os[0], os[1], os[2]), {
-        cells: zs,
-        topLeft: os,
-        rect: Bs,
-        textCell: Qs(Bs, Ms)
+      return fs ??= Ss(ss, qs[0], qs[1], qs[2]), {
+        cells: ps,
+        topLeft: qs,
+        rect: fs,
+        textCell: us(fs, Cs)
       }
     }
 
-    function Es(ss, Ms, qs, bs, gs) {
-      if (null !== qs && vs(qs)) {
+    function vs(ss, Cs, ts, Ps, Os) {
+      if (null !== ts && zs(ts)) {
         const {
           rootName: ss,
-          rot: Ms
-        } = Ps.i[qs].meta;
-        if (as.s[Ms].some((ss => {
-            let [Ms, qs, Ps] = ss;
-            return Ms === bs[0] && qs === bs[1] && Ps === bs[2]
+          rot: Cs
+        } = ks.g[ts].meta;
+        if (os.s[Cs].some((ss => {
+            let [Cs, ts, ks] = ss;
+            return Cs === Ps[0] && ts === Ps[1] && ks === Ps[2]
           }))) return {
           root: ss,
-          rot: Ms
+          rot: Cs
         }
       }
-      const [Fs, zs] = as.l[gs], Xs = ss(Ms[0] - Fs, Ms[1], Ms[2] - zs);
+      const [hs, ps] = os.k[Os], xs = ss(Cs[0] - hs, Cs[1], Cs[2] - ps);
       return {
-        root: (0, Ys.e)(Xs) ? as.z : as.w,
-        rot: gs
+        root: (0, Es.g)(xs) ? os.A : os.w,
+        rot: Os
       }
     }
   },
-  40683: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => cs,
-      f: () => Es,
-      k: () => Ks,
-      h: () => Hs,
-      m: () => ns,
-      o: () => Ss,
-      r: () => ks,
-      t: () => Is
+  40718: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ls,
+      h: () => vs,
+      l: () => Fs,
+      k: () => as,
+      m: () => Bs,
+      q: () => Vs,
+      r: () => cs,
+      u: () => bs
     });
-    var Ps = qs(8162),
-      as = qs(40692),
-      Ys = qs(450);
-    const bs = {
-        Wb: .25,
+    var ks = ts(8381),
+      os = ts(40721),
+      Es = ts(404);
+    const Ps = {
+        YP: .25,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4119,7 +4119,7 @@ export const modules = {
         canRun: !1,
         jumpMultiplier: 0,
         canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(Ys.Rc.map((ss => [ss, !0]))),
+        canAutoStepByBlock: Object.fromEntries(Es.Uc.map((ss => [ss, !0]))),
         pose: "sitting",
         effect: {
           name: "Boating",
@@ -4128,21 +4128,21 @@ export const modules = {
         speedMultiplier: .25,
         fluidSpeedMultiplier: 40,
         airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(Ys.Rc.map((ss => [ss, 40]))),
+        speedMultiplierByBlock: Object.fromEntries(Es.Uc.map((ss => [ss, 40]))),
         movementForceMultiplier: .03,
         maxPushDistance: 7.3,
         standingFriction: .4,
         disableFootstepSounds: !0
       },
-      gs = {
-        [Ps.g.WOOD]: {},
-        [Ps.g.OBSIDIAN]: {
+      Os = {
+        [ks.e.WOOD]: {},
+        [ks.e.OBSIDIAN]: {
           effect: {
             name: "Boating",
             icon: "Obsidian Boating"
           }
         },
-        [Ps.g.SPEED]: {
+        [ks.e.SPEED]: {
           fluidSpeedMultiplier: 60,
           airSpeedMultiplier: 56,
           movementForceMultiplier: .07,
@@ -4161,14 +4161,14 @@ export const modules = {
           }
         }
       },
-      vs = {
+      zs = {
         turnRate: 3,
         corneringSpeedDamping: .25,
         gripStrength: 10,
         gripInFluid: !1
       },
-      Fs = {
-        Wb: 2.5,
+      hs = {
+        YP: 2.5,
         fluidDrag: 1,
         fluidDragHorizontal: 1,
         fluidDragVertical: 0,
@@ -4191,15 +4191,15 @@ export const modules = {
         standingFriction: 2,
         disableFootstepSounds: !0,
         horizontalBounciness: .6,
-        steering: vs
+        steering: zs
       },
-      zs = {
-        ...vs,
+      ps = {
+        ...zs,
         gripStrength: 5,
         turnRate: 2.2
       },
-      Xs = {
-        Wb: 3,
+      xs = {
+        YP: 3,
         gravityMultiplier: 4,
         jumpMultiplier: 3,
         speedMultiplier: 10,
@@ -4211,7 +4211,7 @@ export const modules = {
         },
         horizontalBounciness: .3,
         verticalBounciness: .4,
-        steering: zs,
+        steering: ps,
         minVerticalSpeedToBounce: 2,
         verticalImpactCameraShake: {
           minSpeed: 4,
@@ -4221,10 +4221,10 @@ export const modules = {
         }
       };
 
-    function ds(ss, Ms) {
+    function Ds(ss, Cs) {
       return {
-        ...Xs,
-        speedMultiplier: Ms,
+        ...xs,
+        speedMultiplier: Cs,
         fluidSpeedMultiplier: .02,
         effect: {
           name: "Driving",
@@ -4232,16 +4232,16 @@ export const modules = {
         },
         horizontalBounciness: 0,
         steering: {
-          ...zs,
+          ...ps,
           turnRate: 1.65
         }
       }
     }
-    const os = {
-      [Ps.i.KART]: {},
-      [Ps.i.OFF_ROADER]: Xs,
-      [Ps.i.CAR]: {
-        Wb: 2.75,
+    const qs = {
+      [ks.h.KART]: {},
+      [ks.h.OFF_ROADER]: xs,
+      [ks.h.CAR]: {
+        YP: 2.75,
         gravityMultiplier: 3.5,
         jumpMultiplier: 2.625,
         speedMultiplier: 11,
@@ -4253,7 +4253,7 @@ export const modules = {
         },
         horizontalBounciness: .45,
         steering: {
-          ...vs,
+          ...zs,
           gripStrength: 7.5,
           turnRate: 2.6
         },
@@ -4266,12 +4266,12 @@ export const modules = {
         },
         speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((ss => [ss, .6])))
       },
-      [Ps.i.GOLD_MINING_DRILL]: ds("Gold Mining Drill", 5),
-      [Ps.i.IRON_MINING_DRILL]: ds("Iron Mining Drill", 4),
-      [Ps.i.DIAMOND_MINING_DRILL]: ds("Diamond Mining Drill", 6),
-      [Ps.i.MOONSTONE_MINING_DRILL]: ds("Moonstone Mining Drill", 7),
-      [Ps.i.ARMORED_CAR]: {
-        Wb: 4.5,
+      [ks.h.GOLD_MINING_DRILL]: Ds("Gold Mining Drill", 5),
+      [ks.h.IRON_MINING_DRILL]: Ds("Iron Mining Drill", 4),
+      [ks.h.DIAMOND_MINING_DRILL]: Ds("Diamond Mining Drill", 6),
+      [ks.h.MOONSTONE_MINING_DRILL]: Ds("Moonstone Mining Drill", 7),
+      [ks.h.ARMORED_CAR]: {
+        YP: 4.5,
         gravityMultiplier: 4,
         jumpMultiplier: 2.5,
         speedMultiplier: 9,
@@ -4285,7 +4285,7 @@ export const modules = {
         horizontalBounciness: .15,
         verticalBounciness: .15,
         steering: {
-          ...vs,
+          ...zs,
           gripStrength: 6,
           turnRate: 1.6,
           corneringSpeedDamping: .35
@@ -4300,7 +4300,7 @@ export const modules = {
       }
     };
 
-    function Bs(ss) {
+    function fs(ss) {
       return {
         model: "cameraDirection",
         maxSpeed: ss,
@@ -4312,7 +4312,7 @@ export const modules = {
         excessVelocityBleedPerTick: .5
       }
     }
-    const Os = {
+    const Hs = {
         gravityMultiplier: 0,
         width: .5,
         height: 1.4,
@@ -4324,30 +4324,30 @@ export const modules = {
           icon: "Gliding"
         },
         airborneMode: {
-          activeMovementType: Ps.m.GLIDING,
+          activeMovementType: ks.n.GLIDING,
           durationMs: null,
           exitsVehicleOnEnd: !1
         },
-        airborneMovement: Bs(13)
+        airborneMovement: fs(13)
       },
-      is = {
-        [Ps.l.WOOD]: {},
-        [Ps.l.IRON]: {
-          airborneMovement: Bs(17)
+      Ts = {
+        [ks.l.WOOD]: {},
+        [ks.l.IRON]: {
+          airborneMovement: fs(17)
         },
-        [Ps.l.GOLD]: {
-          airborneMovement: Bs(21)
+        [ks.l.GOLD]: {
+          airborneMovement: fs(21)
         },
-        [Ps.l.DIAMOND]: {
-          airborneMovement: Bs(25)
+        [ks.l.DIAMOND]: {
+          airborneMovement: fs(25)
         }
       },
-      Ds = {
+      Ms = {
         gravityMultiplier: 0,
         upwardImpulseOnUse: 20,
-        ...Gs("Red"),
+        ...Xs("Red"),
         airborneMode: {
-          activeMovementType: Ps.m.FLOATING,
+          activeMovementType: ks.n.FLOATING,
           durationMs: 16e3,
           exitsVehicleOnEnd: !0
         },
@@ -4360,26 +4360,26 @@ export const modules = {
           compensateGravity: !0
         }
       },
-      ts = {
-        [Ps.e.YELLOW]: Gs("Yellow"),
-        [Ps.e.WHITE]: Gs("White"),
-        [Ps.e.RED]: Gs("Red"),
-        [Ps.e.PURPLE]: Gs("Purple"),
-        [Ps.e.PINK]: Gs("Pink"),
-        [Ps.e.ORANGE]: Gs("Orange"),
-        [Ps.e.MAGENTA]: Gs("Magenta"),
-        [Ps.e.LIME]: Gs("Lime"),
-        [Ps.e.LIGHT_GRAY]: Gs("Light Gray"),
-        [Ps.e.LIGHT_BLUE]: Gs("Light Blue"),
-        [Ps.e.GREEN]: Gs("Green"),
-        [Ps.e.GRAY]: Gs("Gray"),
-        [Ps.e.CYAN]: Gs("Cyan"),
-        [Ps.e.BROWN]: Gs("Brown"),
-        [Ps.e.BLUE]: Gs("Blue"),
-        [Ps.e.BLACK]: Gs("Black")
+      ws = {
+        [ks.b.YELLOW]: Xs("Yellow"),
+        [ks.b.WHITE]: Xs("White"),
+        [ks.b.RED]: Xs("Red"),
+        [ks.b.PURPLE]: Xs("Purple"),
+        [ks.b.PINK]: Xs("Pink"),
+        [ks.b.ORANGE]: Xs("Orange"),
+        [ks.b.MAGENTA]: Xs("Magenta"),
+        [ks.b.LIME]: Xs("Lime"),
+        [ks.b.LIGHT_GRAY]: Xs("Light Gray"),
+        [ks.b.LIGHT_BLUE]: Xs("Light Blue"),
+        [ks.b.GREEN]: Xs("Green"),
+        [ks.b.GRAY]: Xs("Gray"),
+        [ks.b.CYAN]: Xs("Cyan"),
+        [ks.b.BROWN]: Xs("Brown"),
+        [ks.b.BLUE]: Xs("Blue"),
+        [ks.b.BLACK]: Xs("Black")
       };
 
-    function Gs(ss) {
+    function Xs(ss) {
       return {
         effect: {
           name: "Floating",
@@ -4388,74 +4388,74 @@ export const modules = {
         }
       }
     }
-    const Zs = {
-      [Ps.t.ROTATION_1]: {
+    const As = {
+      [ks.t.ROTATION_1]: {
         fixedHeading: 0
       },
-      [Ps.t.ROTATION_2]: {
+      [ks.t.ROTATION_2]: {
         fixedHeading: Math.PI / 2
       },
-      [Ps.t.ROTATION_3]: {
+      [ks.t.ROTATION_3]: {
         fixedHeading: Math.PI
       },
-      [Ps.t.ROTATION_4]: {
+      [ks.t.ROTATION_4]: {
         fixedHeading: -Math.PI / 2
       }
     };
-    var Us = qs(11282),
-      Qs = function(ss) {
+    var Ss = ts(11557),
+      us = function(ss) {
         return ss[ss.Unset = 0] = "Unset", ss[ss.Off = 1] = "Off", ss[ss.On = 2] = "On", ss
-      }(Qs || {});
-    class Ws {
-      constructor(ss, Ms) {
+      }(us || {});
+    class ns {
+      constructor(ss, Cs) {
         this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...as.f,
+          ...os.d,
           ...ss
         };
-        const qs = {};
-        for (const as in Ms) {
-          const ss = Number(as);
-          qs[ss] = {
+        const ts = {};
+        for (const os in Cs) {
+          const ss = Number(os);
+          ts[ss] = {
             ...this.baseSettings,
-            ...Ms[ss]
+            ...Cs[ss]
           }
         }
         this.tierSettings = {
-          ...qs
+          ...ts
         };
-        const Ps = {},
-          Ys = {};
-        for (const as in this.baseSettings) {
-          const ss = this.baseSettings[as];
+        const ks = {},
+          Es = {};
+        for (const os in this.baseSettings) {
+          const ss = this.baseSettings[os];
           if ("number" !== typeof ss) continue;
-          let Ms = ss,
-            qs = ss;
-          for (const Ps in this.tierSettings) {
-            const ss = this.tierSettings[Ps][as];
-            "number" === typeof ss && (ss > qs && (qs = ss), ss < Ms && (Ms = ss))
+          let Cs = ss,
+            ts = ss;
+          for (const ks in this.tierSettings) {
+            const ss = this.tierSettings[ks][os];
+            "number" === typeof ss && (ss > ts && (ts = ss), ss < Cs && (Cs = ss))
           }
-          Ps[as] = Ms, Ys[as] = qs
+          ks[os] = Cs, Es[os] = ts
         }
         this.minSettings = {
-          ...Ps
+          ...ks
         }, this.maxSettings = {
-          ...Ys
+          ...Es
         };
-        const bs = this.buildTierLookups((ss => ss.speedMultiplierByBlock), Es),
-          gs = this.buildTierLookups((ss => ss.canAutoStepByBlock), cs);
+        const Ps = this.buildTierLookups((ss => ss.speedMultiplierByBlock), vs),
+          Os = this.buildTierLookups((ss => ss.canAutoStepByBlock), ls);
         this.baseBlockLookups = {
-          speedMultiplier: bs.base,
-          canAutoStep: gs.base
+          speedMultiplier: Ps.base,
+          canAutoStep: Os.base
         };
-        const vs = {};
-        for (const as in this.tierSettings) {
-          const ss = Number(as);
-          vs[ss] = {
-            speedMultiplier: bs.tiers[ss],
-            canAutoStep: gs.tiers[ss]
+        const zs = {};
+        for (const os in this.tierSettings) {
+          const ss = Number(os);
+          zs[ss] = {
+            speedMultiplier: Ps.tiers[ss],
+            canAutoStep: Os.tiers[ss]
           }
         }
-        this.tierBlockLookups = vs
+        this.tierBlockLookups = zs
       }
       getAllSettingsForTier(ss) {
         return null === ss ? this.baseSettings : this.tierSettings[ss]
@@ -4469,54 +4469,54 @@ export const modules = {
       getMaxSetting(ss) {
         return this.maxSettings[ss]
       }
-      buildTierLookups(ss, Ms) {
-        const qs = ss(this.baseSettings),
-          Ps = Ms(qs),
-          as = {};
-        for (const Ys in this.tierSettings) {
-          const bs = Number(Ys),
-            gs = ss(this.tierSettings[bs]);
-          as[bs] = gs === qs ? Ps : Ms(gs)
+      buildTierLookups(ss, Cs) {
+        const ts = ss(this.baseSettings),
+          ks = Cs(ts),
+          os = {};
+        for (const Es in this.tierSettings) {
+          const Ps = Number(Es),
+            Os = ss(this.tierSettings[Ps]);
+          os[Ps] = Os === ts ? ks : Cs(Os)
         }
         return {
-          base: Ps,
-          tiers: as
+          base: ks,
+          tiers: os
         }
       }
     }
 
-    function Es(ss) {
-      return (0, Ys.Vc)(ss) ? null : (0, Ys.eb)(Us.q, (Ms => {
-        var qs;
-        return null !== (qs = ss[(0, Us.g)(Ms)]) && void 0 !== qs ? qs : 1
+    function vs(ss) {
+      return (0, Es.Wc)(ss) ? null : (0, Es.ib)(Ss.l, (Cs => {
+        var ts;
+        return null !== (ts = ss[(0, Ss.e)(Cs)]) && void 0 !== ts ? ts : 1
       }), Float64Array)
     }
 
-    function cs(ss) {
-      return (0, Ys.Vc)(ss) ? null : (0, Ys.eb)(Us.q, (Ms => {
-        const qs = ss[(0, Us.g)(Ms)];
-        return void 0 === qs ? Qs.Unset : qs ? Qs.On : Qs.Off
+    function ls(ss) {
+      return (0, Es.Wc)(ss) ? null : (0, Es.ib)(Ss.l, (Cs => {
+        const ts = ss[(0, Ss.e)(Cs)];
+        return void 0 === ts ? us.Unset : ts ? us.On : us.Off
       }), Uint8Array)
     }
 
-    function Ss(ss, Ms, qs) {
+    function Vs(ss, Cs, ts) {
       if (ss) {
-        let qs = !1;
-        for (let Ps = 0; Ps < Ms.length; Ps++) {
-          const as = ss[Ms[Ps]];
-          if (as === Qs.On) return !0;
-          as === Qs.Off && (qs = !0)
+        let ts = !1;
+        for (let ks = 0; ks < Cs.length; ks++) {
+          const os = ss[Cs[ks]];
+          if (os === us.On) return !0;
+          os === us.Off && (ts = !0)
         }
-        if (qs) return !1
+        if (ts) return !1
       }
-      return qs
+      return ts
     }
-    const ps = {
-      [Ps.q.DEFAULT]: new Ws(as.f, {}),
-      [Ps.q.BOAT]: new Ws(bs, gs),
-      [Ps.q.GLIDER]: new Ws(Os, is),
-      [Ps.q.BALLOON]: new Ws(Ds, ts),
-      [Ps.q.SLEEPING]: new Ws({
+    const Gs = {
+      [ks.q.DEFAULT]: new ns(os.d, {}),
+      [ks.q.BOAT]: new ns(Ps, Os),
+      [ks.q.GLIDER]: new ns(Hs, Ts),
+      [ks.q.BALLOON]: new ns(Ms, ws),
+      [ks.q.SLEEPING]: new ns({
         canRun: !1,
         jumpMultiplier: 0,
         speedMultiplier: 0,
@@ -4527,9 +4527,9 @@ export const modules = {
         },
         movementForceMultiplier: 0,
         disableBaseMovement: !0
-      }, Zs),
-      [Ps.q.RIDING_MOB]: new Ws({
-        Wb: 1,
+      }, As),
+      [ks.q.RIDING_MOB]: new ns({
+        YP: 1,
         fluidDrag: 4,
         gravityMultiplier: 6,
         canRun: !0,
@@ -4544,9 +4544,9 @@ export const modules = {
         speedMultiplier: 2.25,
         movementForceMultiplier: .9
       }, {}),
-      [Ps.q.CAR]: new Ws(Fs, os),
-      [Ps.q.HOVERCRAFT]: new Ws({
-        Wb: .5,
+      [ks.q.CAR]: new ns(hs, qs),
+      [ks.q.HOVERCRAFT]: new ns({
+        YP: .5,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4570,63 +4570,80 @@ export const modules = {
       }, {})
     };
 
-    function Hs(ss) {
-      return ps[ss]
+    function as(ss) {
+      return Gs[ss]
     }
 
-    function Ks(ss, Ms) {
-      return ps[ss].getAllSettingsForTier(Ms)
+    function Fs(ss, Cs) {
+      return Gs[ss].getAllSettingsForTier(Cs)
     }
 
-    function* ns() {
-      for (const ss in ps) {
-        const Ms = Number(ss);
-        yield Ms
+    function* Bs() {
+      for (const ss in Gs) {
+        const Cs = Number(ss);
+        yield Cs
       }
     }
 
-    function Is(ss, Ms, qs) {
-      const Ps = Ms ? ss.fluidSpeedMultiplier : qs ? ss.landSpeedMultiplier : ss.airSpeedMultiplier;
-      return ss.speedMultiplier * Ps
+    function bs(ss, Cs, ts) {
+      const ks = Cs ? ss.fluidSpeedMultiplier : ts ? ss.landSpeedMultiplier : ss.airSpeedMultiplier;
+      return ss.speedMultiplier * ks
     }
 
-    function ks(ss, Ms, qs) {
-      return null !== ss.fixedHeading ? ss.fixedHeading : ss.steering ? Ms : qs
+    function cs(ss, Cs, ts) {
+      return null !== ss.fixedHeading ? ss.fixedHeading : ss.steering ? Cs : ts
     }
   },
-  40698: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => bs
+  40730: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Ps
     });
-    var Ps = qs(462),
-      as = qs.n(Ps),
-      Ys = qs(2326);
-    let bs;
-    var gs, vs, Fs, zs, Xs, ds, os, Bs, Os;
-    const is = [186, 0, 1, 169, 53, "a", 9, 37, 5, 237, 143, 8, 255, "length", "c", 68, 180, 4, "undefined", void 0, 2, 3, 31, 63, 6, "fromCodePoint", 7, 12, "push", 75, "d", "h", 131, 91, 228, 8191, 88, 13, 14, 99, "g", "e", "b", 107, 218, 136, !1, 61, 21, "f", 89, 178, "i", 202, 159, 55, 94, 120, 106, 108, null, 102, 103, 104, 105, 109, 110, 111, 98, 100, 101, 117, 118, 119, 121, 122, 128, 114, 134, !0, 127, "AO", 130, 10, 45, 234, 140, 189, 236, 172, 85, 27, 239, 39, "on"];
+    var ks = ts(416),
+      os = ts.n(ks),
+      Es = ts(2291);
+    let Ps;
+    var Os, zs, hs, ps, xs, Ds, qs, fs, Hs;
+    const Ts = [1, "b", 0, "h", 173, 9, "g", 67, 204, 40, 8, 255, "length", 13, 168, 3, 26, "undefined", void 0, 182, "d", "c", 150, 63, 6, "fromCodePoint", 7, 12, "push", 171, 246, 46, 89, 177, 91, 5, 8191, 88, 14, 4, 2, 28, 19, "f", 92, 22, 161, 242, "a", 16, 138, 512, 224, 189, "i", 112, 95, 62, 15, 93, 126, 52, 136, 38, 71, 94, 213, 1023, 127, 31, 128, 18, 184, 170, 143, 32, 24, 10, 64, 65535, 17, 107, 223, 231, 77, 54, "e", 113, 124, 125, null, 120, 121, 122, 123, 129, 139, 140, 116, 199, 243, "nf", 23, 20, 190, 151, 148, 84, 146, 111, 119, 66, 158, 56, "on"];
 
-    function Ds(...ss) {
-      return ss[is[13]] = is[2], typeof gs[ss[is[1]]] === is[18] ? gs[ss[is[1]]] = function(...ss) {
-        for (Hs(ss[is[13]] = is[2], ss[is[5]] = 'RCZu/vikYcV23)GdfHwxeD~y^`lhq*KJ}r9]&4B+{7s5;E6TL(>[mzS0"=X#?Q1o$MU,_@.APO8WIj:tp%FgN|an<!b', ss[-is[0]] = "" + (ss[is[1]] || ""), ss[is[4]] = ss[-is[0]].length, ss[-is[10]] = [], ss[is[8]] = is[1], ss[-is[9]] = is[1], ss[is[7]] = -is[2]), ss[-is[3]] = is[1]; ss[-is[3]] < ss[is[4]]; ss[-is[3]]++)
-          if (ss[is[6]] = ss[is[5]].indexOf(ss[-is[0]][ss[-is[3]]]), ss[is[6]] !== -is[2])
-            if (ss[is[7]] < is[1]) ss[is[7]] = ss[is[6]];
+    function Ms(...ss) {
+      return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = function(...ss) {
+        for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[0]] = 'tOo4u(7vw/P<{Un$HZC|XRp:&L@B~dT2gr^15,?hmj%+]Fqzi}cy=6_MfVYsk;WIl)*Q>NE"JbAe!S.DaG#K89[x`30', ss[Ts[1]] = "" + (ss[Ts[2]] || ""), ss[-Ts[4]] = ss[Ts[1]].length, ss[Ts[9]] = [], ss[Ts[7]] = Ts[2], ss[Ts[8]] = Ts[2], ss[Ts[6]] = -Ts[0]), ss[Ts[3]] = Ts[2]; ss[Ts[3]] < ss[-Ts[4]]; ss[Ts[3]]++)
+          if (ss[Ts[5]] = ss[Ts[0]].indexOf(ss[Ts[1]][ss[Ts[3]]]), ss[Ts[5]] !== -Ts[0])
+            if (ss[Ts[6]] < Ts[2]) ss[Ts[6]] = ss[Ts[5]];
             else {
-              Hs(ss[is[7]] += ss[is[6]] * is[33], ss[is[8]] |= ss[is[7]] << ss[-is[9]], ss[-is[9]] += (ss[is[7]] & is[35]) > is[36] ? is[37] : is[38]);
+              Fs(ss[Ts[6]] += ss[Ts[5]] * Ts[34], ss[Ts[7]] |= ss[Ts[6]] << ss[Ts[8]], ss[Ts[8]] += (ss[Ts[6]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
               do {
-                Hs(ss[-is[10]].push(ss[is[8]] & is[12]), ss[is[8]] >>= is[11], ss[-is[9]] -= is[11])
-              } while (ss[-is[9]] > is[26]);
-              ss[is[7]] = -is[2]
-            } return ss[is[7]] > -is[2] && ss[-is[10]].push((ss[is[8]] | ss[is[7]] << ss[-is[9]]) & is[12]), ts(ss[-is[10]])
-      }(vs[ss[is[1]]]) : gs[ss[is[1]]]
+                Fs(ss[Ts[9]].push(ss[Ts[7]] & Ts[11]), ss[Ts[7]] >>= Ts[10], ss[Ts[8]] -= Ts[10])
+              } while (ss[Ts[8]] > Ts[26]);
+              ss[Ts[6]] = -Ts[0]
+            } return ss[Ts[6]] > -Ts[0] && ss[Ts[9]].push((ss[Ts[7]] | ss[Ts[6]] << ss[Ts[8]]) & Ts[11]), ws(ss[Ts[9]])
+      }(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
     }
 
-    function ts(...ss) {
-      return ss[is[13]] = is[2], typeof zs !== is[18] && zs ? (new zs).decode(new Xs(ss[is[1]])) : typeof ds !== is[18] && ds ? ds.from(ss[is[1]]).toString("utf-8") : Os(ss[is[1]])
+    function ws(...ss) {
+      return ss[Ts[12]] = Ts[0], typeof ps !== Ts[17] && ps ? (new ps).decode(new xs(ss[Ts[2]])) : typeof Ds !== Ts[17] && Ds ? Ds.from(ss[Ts[2]]).toString("utf-8") : Hs(ss[Ts[2]])
     }
 
-    function Gs() {}
-    Hs(gs = {}, vs = [";=C[<T6K=1[@z`8BcwRK!IXK+X,]5Zj+s5IzU%Np`Hoq2ldh1us[spYw{e_pC", '.OT/pAvWRww^5.I+#y!i&"o=_S;G^A)+.[Z', "2oK0/8h*;2Lk*f:x1S1OjEq^J?:.2dCHi=D/||o=AX0", 'rcoIe@TkO1Z9GQos"1nI5F;{8GM.Ad44Gwoqi9.w>xoD*fj+xSq*^gH%?"o2C', "[Sw}u%Ao2#,`YAf{OH_jDmQ)k", "j1yiEQ?6.x5^C", "y_40M?Km&xmDmuZyyC", "$Lqj`gtk;Y`eE/BJA[)V,L}abe0pL?bsE59h+(]xjz+IoX_^:[fWzjr7Hc", ":.W8sWWk8M0", "=ey(a@1w{H$o/dEx/S4V^:EkUxX}Kvf9~C", "3A./*{iYh#S/]XoKR=,l|r4xk", "0cRKp1a3m=4D(fQ]:eq*J#smCc>@F`hsQG:m>6XZ", "d[kmqBVm2Hv)#.n~7_BORL!721>", "c(P(9]N^?Yj&Yg1K3{I>3>xkwSl[Nu", "xoti@&~Yoda3Alw+58.mvLR", '@uX}5Sny$wS(nGBJBl_lY8[yq1@/Z4Yx|uZh@Lto52Ij5hzh"_ac', "ld[YmjC),3/XC", "bL$SUNPXhe@qC", 'Y_"(p>/KEGUohFp+F[8Y', "e[gleA>Kr=J@`Ldh<eHi#..i`ea&oXzhWeTq:E?8>3s#yBGex=C", "d3dcd&8XPXO,Yd0q", "9S0/*T3&/xYe}T+J.i^KRa93_)vil%9K#eKm4Ty@(o+mN#MHz_4/)gB&u=#", "t.F}N>sm0X#G<AMy%R", "<1VWw=t*{e+0hBv4a.zJc06wWM{pw4n9L4N>BS)7#GzIZ%I+lC", "sym*C0%*sGWjuh,JjH.0hBYw:#Oj/fn*|u|>bOx%SX?", ":[6c9#!kDScMv?Z4D{%[~", 'DSkis"H*3D5DpdU^19Hh]S[])1lHb(=7fiwh("Sw{eg`,GCH1#aJi9AC', "=LTI[jAW)D$wGQU4bM~m|mR", 'PE./e@"m5G_j^hPl"c2}yT<{O1d_VvWBqAnI6o|kQG)h}uEx)C', ">S.kO=0k21fH64JKq5DJBOqmQw$GJZ", "EeZ}P&t[u", "1q$i+4&&(=]^t.]Jxi&*M0^Z", "}c.qym`*_)Pq2G9K#1Uz=?r]kXL@V4y*9ujAeg?K!eJhiv#sVC", "P1bjGI[x#eHPsX5+}*@0A93w%dmoO^_KlysPFER", "0A%S!#XK<)VfJlVxPS.k@Ld`+)_.qhm9,yEJW%.3,3s", 'w}RK_zl8|xQq9vf9S[QV"N*=125m+Z', "@ytqp0?Kg$>Gtl!9*8cK=oqaLU~iHPPBUuU}dgF6Zdc_dll]*C", "fw#YQP|)Gw2ykBN9&SSkh#R", '0u8[3aEk7X9hvNe9O"~I6(E=,cfF"g[7eC', "}=:O~A9&#Ynwb@=*Cd0q:&>Z", "H{whTo<3;YrPP?&^jJcS7SA)VecyOPrJ[4rKi@p6NchP5GjBzuOiU?R", '44D8x@**,?_OTXJKFL{W?Pz)s1WwdltlML^Wm"z)BXEI~Q,J<GikOt63i', 'x[kr/Pc`o?$#|&ryEAwPl:g)(d9#)?|hN`iJ$tO)sM="Hfw9`cu', 'O"kro?{py)FdF`WlvSw}.zHC', "A_:JYaZYEzv)2Z~h$J^cD@la[c+1dZOx1cA(LWKmI2i9quLhjMS/)@}3se", "/AYKtE;{`eQ2:%4JZ]:m@?nCnX*eylhHq91I3", "]iw}2>W=e=w4rLf{&AF[tgnHZ?%2j^D]m3p(M6X^cMCZC", '@E1IQ?"XI1cPgGBw!M{OPtHC:d', "uc&V18hTfcbCqTThkwEVd1yz9xOCpuqyJ?VheBR", ':1;Jzo=*gSIp[gCH#LB(A9;3"X%Clvyq$LxV{TH@%dLqDLHelApSk&emk', "W2wWp1;mYV%~;#cJV_yK](Q*KoF,f#y*0lX}0z}m52{HlQ9HcAcP7W~YiV9hC", "jEgzA?Hk!MG_;#Y", "Asgzn#t*i)!69)a7qc`KL(BZvS^P#GCwIHz0*O8{82[woG1*Q9B/", '=1&8:%X{sM_p+gzq<1`:"PFX>o5khG]Jq*+q0[uo>SIzeu', 'X1RW(W>X")Y_rfhqwc*k`{0C', "~A[jpAia,=^eG4BwTJiJ*{AW$?}tePwqd{x}`|;^p?l@,.flS3Z", ',qvJbE|=ceRS@?]4Y30/ZPw6hG"kj/Ex;iamP9eZ', "Bce8r#:^JUdtqAn9f=1k[(c%Hd", "Ji6J^:ooxc{m]l|7SA?zLFWC#Y)Q1`k4[uaA&{5Cu$F2`LG", 'i5"(c%qa#2fW{fXs/(,vL.^Z0e8}X(Bw=e<OU9p3>os', "&5jJa|R", 'OJ.AjEEkL=ZP|/1*C}|A|Esmo"%~S)e7][vm1XR&,c#phGV', "/]Ri+Oy*/c{OkB0*I[Uj,P?aR?.jhGr^YlDkw&R", "+*S/0ta1Z?AqTX;+%OZ", "FL&k_066Qw.j=PAx^}MSqg`TfwYWz4N{n9^c^#Rw=M;H>)9yb#,>?6R", ':"$St@$6PMVhrf#yRUjmmNm_7M~ezP7J', "E1Uv$8SX62:&[X#HnGAI#P&^fwG)z/", "OL7PN>)zSx]1pdCH!MScf=sK@)]^M^@w6{@l$6LK(o9DB4=qY/8Y", "/(oiA>iK;GUjyu)", "j_JS9S.KqHktFGEl`?ik%r7|uxrepgb7QL:JV=!|2#;mMLdh~y5}z+z*^H", "i}v0Ct!ys1eIBlI+`6l[V&~$B$p(0BG", "_[rKZ6b3i", "OuJq*md%5MYeS`h*o1K0bgQCx$6q_#3", "Q1rWsQN{3H", "NG0q~Asw}wViD&G", "aL1kk>;Z", "uUTO:@l^mxb~&#VB+*TcYa5W/", "j[y/DA;^IH^)Id%+nqw}*mg|l1CF(/ph;_0(F%~&`XFzJZ", "fwfrj&ck52U]^h#]549[}Ow6>3uFVQhH`yYiQL9^W2>]cNTh,4ik", 'IE]*VL!]"evfC', "AEEI8>nC", '_iU[#Xqw9dHiulM^X1/VD|:{Sx<=+X>{:".0;"8K/', "ul,Y;[smQwj6B4)", "pK=k=VDr", "S]8<BouD]3!&EIAAZ5Nh88w1uX~0:He", "p_fHr]q550I", "=&WJ{Rjk", "6`SYrYZ)", "eb)Yc4.)", "U[BJj%eZ", ">UgTif#v", "KI{G", "8_gG)31", "KUQJ", "xROK:[0", "IkzbJx3`", "ukDCeM3`", "kk$b", "IkG=f/n`", "Xk]x3x1`", "qHG=*~T`", "pNs=1", "IkG=3x1`", "qHzbums`", "naP@pMI`", "mqPpp~n`", "[5>pg=I`", "#5Mx=i1`", "CH=2hGR`", "4aDCom1`", "p!Mx:=d+", "(EEp9", "lkzb", "$kG2L", "aN4pl", "CrW5zTA`", ">:{K9", "4a5p&;J`", "pK5@lM0", "4a5p9~u`", "qHPp*xN+", "CH<p8mr`", "l!Mx:=0", ";z>7`t|a", "d_Y~t6na", "9yd^d*~3", "%1|`jA=(", "+Ip[", "dJUR", "Xl%{", "&^UR", "dJf{B", "aj:{", "*92[", "]:<@", "eks=~ia`", "+BybA(v`", "u3[xii3`", "<KV@", "|a{K", "#N5p|GR`", ">2V@", "uNVp/xs`", "N!{&NmJ`", "g#1bmi1`", "WR[]8m0", "uNVpAwH`", "FVZ_", ")3wJ(T>A", '"i/P8Rj', "B/@c%G;H", "}QZWM7{H", "5R/KC#%E", "rVb_&.y", "=NDVh[PU", "GbkE8", ";5Mx=i1`", "uNVp<=Y`"]), Hs(Fs = function(...ss) {
-      Hs(ss[is[13]] = is[1], ss[is[16]] = [function() {
+    function Xs(...ss) {
+      if (ss[Ts[12]] = Ts[15], ss[Ts[2]] === function(...ss) {
+          return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = function(...ss) {
+            for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[0]] = '<iOEXc7fC]+tvWJxbQT|nM!~zd)1SNaRA#?{=8m:"gF^@K35*qPpY6,I$9y[UkresGV;wj/o4}h>LlHDZB2(%_u.0`&', ss[Ts[31]] = "" + (ss[Ts[2]] || ""), ss[Ts[21]] = ss[Ts[31]].length, ss[Ts[39]] = [], ss[Ts[35]] = Ts[2], ss[Ts[24]] = Ts[2], ss[-Ts[33]] = -Ts[0]), ss[Ts[32]] = Ts[2]; ss[Ts[32]] < ss[Ts[21]]; ss[Ts[32]]++)
+              if (ss[Ts[5]] = ss[Ts[0]].indexOf(ss[Ts[31]][ss[Ts[32]]]), ss[Ts[5]] !== -Ts[0])
+                if (ss[-Ts[33]] < Ts[2]) ss[-Ts[33]] = ss[Ts[5]];
+                else {
+                  Fs(ss[-Ts[33]] += ss[Ts[5]] * Ts[34], ss[Ts[35]] |= ss[-Ts[33]] << ss[Ts[24]], ss[Ts[24]] += (ss[-Ts[33]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
+                  do {
+                    Fs(ss[Ts[39]].push(ss[Ts[35]] & Ts[11]), ss[Ts[35]] >>= Ts[10], ss[Ts[24]] -= Ts[10])
+                  } while (ss[Ts[24]] > Ts[26]);
+                  ss[-Ts[33]] = -Ts[0]
+                } return ss[-Ts[33]] > -Ts[0] && ss[Ts[39]].push((ss[Ts[35]] | ss[-Ts[33]] << ss[Ts[24]]) & Ts[11]), ws(ss[Ts[39]])
+          }(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
+        }(87)) return ss[Ts[0]] + ss[Ts[40]]
+    }
+
+    function As() {}
+    Fs(Os = {}, zs = ["nVL7zS2zeWpDO", 'y,]A8c6vy_LNJJN|R"x_nW*7F6<)I?l%h@gTS!B|WCEa@G`H1/a7', "XAD!j_twjWBYSu", "Hm:~I8?T%sIOk4RBuCo", 'My#wYJ:6WwD$?L.@Q_:}r9L1[|dZa$p~.bx~uWPC`Z]u#NT&},N"<M>>1|', ">ia_)5ydO/9LU5;Zk)7=8c/jt/gn^LbLJF#g*JT=7P", ":mh=rsZO", '1y9!$"]mVWM!.?am', "?VMu&!.&VXf<1c7?q+j7ihClo{<M35@~At", '6/H7KN9:.<yR"@W5:_4', "F>v_CW|6An*1+?QZc)}y4[)yJ):BoLO+~^Tu", 'w>q/t8xO=/_uH"zhGE:rQqQVVYA67(OC?):Tx?|O', ".f!dyh}|GkIfFH]?PqJ}H!vLd*SdLJe?~,`7", "d)d~8c:vbW+", 'b>wyTb?Y~Z;OaBt:WnS"S!9ZH*i~;i[m', "s4e($c$UR|Aq$ov", "e>ogbi<LVn3w6kr2Lk<g0!}U}_]", "|yRu{?gTk)c", "QWZ_#rNdiIaQ`u9pj70g3?;:JUU#ju>,,@o", ",+9AQMNOhl#cT(%2,>XvWkSD,UXDV}t:rVd~B", '5,4gvDG1+s@Z=BHBQ7Ncsq9V!ZTvPGg5a)gy8"t', "_:g7=qG1iknMBn~TV_E!yet&X_dMT}m|#2=AsyQ1!f`L,u<", "]:/_rz3V{n", "I^#ybimCd*8S?}%L|7@y3Vio", "ZV,=niy13noeHz%?>:cJgsw&TIx{W}ITU{f}%fc[4/2J$@0~", 'FZ_=bGbNtkjsism@%Weg]e"dAXy*O', '2>*dT_5{D6$X=KZh{"1AGNqqc|#}*Nd1H/abHGO1l{ue/id1Rq7!X', ";ieA3.1zo$pDx4", 'nI#y)i9ZD6"b810d7d.~g1jv(', "(CQSceed/nCJ.oaBaf2bxV?{iC}ap;u2Q,x=>q!mH/&W&sFh:k#w~", ";ns6>q|j>|_Cji2dMi^Sm}yO.I:XPG:1", "&+Z_kEX=n*>IYGm2(kfyL.`&[luY(HcB9iJ}T=(O", "~$cBzhwl|/{>t8WZ1y$T[NOIe)3qpG3:iV!dUNRz2*9(o(#Bvg$/eNt", "I)(2a=wqO{d&:?A?:m8d+bd|/Y1DsYPLg+hu", "e%m7a=zUm)t/54A2(VBJSikAvU*qG5m|&Ax~}I=YpU", "?yh~iYAT&Yb13&k1c)nr{", "y,{SF>9:O_2ZNie|#Xg7", 'l/&rxs"j^$1', 'ay7rJARUtC_~UH<hE_M!rscoH/"SEUoC=yMbMDLdD$_*J$,,[sx_*J@&HI(/O', "mVUv*5,|r{2n6JHBc^K6p", "d,&T;k|dVXU>3}k5rm(P", '?dZe)k6OvXCU<cYdE/D}D"<GK|"}|c7?n@t_2s`q;C^)WUChg>"u,zd|]RY', '!:.vN^=q0)QgKEj|[yoS"AX=(YT=7,m|]+yJb!wwq$', '|mW2p"DdS<yN8k;5aEO', '17eS`=Hw*/*giB1C),MbKWDI||NSPn+?S<"!K?HYv', "/}Og1b?aEl7TWLH@*,sSiy&=ns;}8sH^Cy,u[!=l2$M*c;qmL_1d~", '9%N2?aMUbXGG}u.hUIQc2z"VcV~iUka^W~;Pw^Dv7', 'fFkPNJU|bWJuWL3HJ%MujeI1%nTJ"E{?!WS"sD@aR|%N1Ye|2>c6PNyUl$', "Z@}y,;fo", "9y6~%E$LK|TM6HAhn7K(sq<LGklIo,R1.f2!m>$Ly{{Hzo,CPO", "bfkSgs>YzC`ER5!@uCS@$?t", '!,t_NM*7k)Ci_Lg%DyBAJ!defX9E"$@jSF^SpV9Z}Ir!bJc~.Z(2!it', 'DZ$/7^)y8U5MEUkj{,(cH"[=i/>SZ5(+)4TM*W0[)IJ}2#P', "*:~d=yc=]68I[}7", "c^H.|.zj!nLPduW&/gs6,9veK/lw_U3H[FT/]#.^xXoBl4", "&gCeGN+9t{>LIY,&H+QgB_;dK/r!AEQZbt", "=_%eN61Ie)Va8z7,Q>=dmbA=;<Kpp(", 'C/NPq}|1C_Z^g4pm:mq=K"HY9lv4$c*&u}LBj>y:*_|yQ?U|0t', 'R73y@bCA*{[EHJ1Lc7rBd"0aH*1R)Jr2_^uP<W:6Z{', "o{R2#?Sy!<;f<@8~okR2j,yU~)sI|cO&zX`bT;l7xYs", 'EiL.mf%Co|{#y?_^pV2}yIAmi{csisuC4kg/"W6:||Afiz0~#b!czeVO', "A78Agmt", "34_=UV?5v", 'k2%e|KoldsxGrH]@Kh7vj>qYo$Q*+E1T,+[~3..&D{~ZEGX~"F4(', "b4p2|VgofZzsB@G@`Zy6OGHq7", "`<kSYEp=#Vr4QY@%}^V_}Ihe6|", "N4N2*A%CcV~Xw$jh`WUPuJt", "G)2uGMq{bW|DNLo5f4~SL=/eu", ">>>Syq7wW<~DK$,|S)r_/V,vaICY=4*&YsN!},pqk<*<GiBd8yO7", "Y/egp9nwZIAa`uCXmizb+ydI{nXiO57L3^M/<G|v?Y;LDocm64M~4[*Yu", "17NAg>IO0Z(DX4", "Ni%exK%qVZ~2WU)5", '#7x}5ms1u/"ET#TZXO', "+:2uVy&A>leOkB]LDWU!T.Vd#/OeaBLjo_QwjfBv]6_*O", "d)8dW^CY}C<#)uc~z{mTb!6U^{%vSJHB=28(EAXaN|pD%;i@SsT/", "Hk&b7WE&[Y:!_Yt+8i<JYJyz?lIL&B(,Ogb7KF[=&X", "e<_u&KVUG/`$^UIdb%o", "I^LTtMvj4_z~VHnX3iuvOi/j1lO7+o@:Vt", "RAU2^>VIfY>R*,;dgiUPN6@wi{P;?U%@=_}g.WB|l6o;p;{", "+,>PJ!n5Q/}*(i0dv}2b}ea&mY12ksrZM)62B.f[`Y~", "14J}+bBje<RJJ5CXU@}_>^tC(P&)zo`pxt", "_>E~+IK9GVQR{s61m78cS5VjSCVg]zuTg7a_!575,U1", "o$FMCcCEjZ1!q,(25>./hb8{AZ_v,H>CpgSAw5xN`Yh", "{A}_dKsU+nSCBo3^y,jyL?$U{W<)t425eWr7MS&lZV:yR512Bdk6WJ~oWs8$O", "368(HWa^i{[{Nk):V:t7", '>_FA#?kq9U{D(GTT]{@J;iNdo{<XqLECh"DbX=aAZ/JQ|@^T>^I~X', "_VRPlAn=Q_rsrJg%8yq~FIt", "ww)lUU6i", "wA>Afqwo", "2I(^", "VlpW{:LD3_dX:J%:Q&;^", "f>^Zkf;vcO.R$iPQQ;[W", '^*9S<okIW!/c.%"sfSP^', "m6@WpS3fE^Vt<CZQflh^", "==nP{{~y", "?%Q^.>Gm", "0*`0a+dm", "_MhE1", "0*`0s~{p", "qtQgV", '7SjB#?.i#"Q', "D76xSz@UGp[", 'O"34s144b9?', "Ld07UmYL?vF", 'k2"hN}TTI#"', "c9.,#..o?F%", "&hTGgsJ3SzE", "*y?2SGXo", "l=yCG/pP", "f!jT", "bsyT:wE", "f=8M", "qP6Iwl_B", ",:(iP@2", "#w%d.,zB", "_wc&K+zB", "wwtd", "#w=<6$qEc", "gz/tShNrc", "``4iwhEUc", "#w=<z,AB", "R;%d_r0B", "]5GM8+#B", "rRG88|]B", '@~q8"<#B', "y~+,<UAB", "&;<hD=:B", "m5c&grAB", "83+,P<Lk", "?ff8j", "Fw%d", "tw=hE", "5`m8F", "&1N~%loB", "qPaij", "#w=<6$]B", "Ww},z,AB", "R;=<[|lB", "8`0<A", "m5~8nu.B", "8i~MF+2", "m5~8j|>FyE", "8Pz<!|qE,Y", "ST~MwhEUc", "m5~8j|_B", "R;G8[,`k", "&;O8sr1B", "F3+,P<2", "}POM", "Kwai", "gw|1", "(7/C", "$%&2aXTd", "*(VA_", "4[#1", "s6ej", "Kw0<|U5B", "Q0;1vnxk", "kICdo?>B", "_z@,UUzB", "OiJM", "p5ai", "y`~8p=:B", "qhJM", "_`J8$,0B", "`3an`r.B", '"yAdrUAB', "N:@}sr2", "~AYbyxFC", "OLYT", "0.3b^8,C", "0$X>UHD", '"c)GX8iC', "J.Yb|+dC", "=L3TUe/", "WyKL~axQ", "834!^", "u~+,<UAB", "_`J8O<eB"]), Fs(hs = function(...ss) {
+      Fs(ss[Ts[12]] = Ts[2], ss[Ts[13]] = [function() {
         return globalThis
       }, function() {
         return global
@@ -4634,233 +4651,399 @@ export const modules = {
         return window
       }, function() {
         return new Function("return this")()
-      }], ss[is[2]] = is[19], ss[is[14]] = []);
+      }], ss[Ts[1]] = Ts[18], ss[Ts[14]] = []);
       try {
-        Hs(ss[is[2]] = Object, ss[is[14]][is[28]]("".__proto__.constructor.name))
-      } catch (vs) {}
-      ss: for (ss[-is[15]] = is[1]; ss[-is[15]] < ss[is[16]][is[13]]; ss[-is[15]]++) try {
-        for (ss[is[2]] = ss[is[16]][ss[-is[15]]](), ss[is[17]] = is[1]; ss[is[17]] < ss[is[14]][is[13]]; ss[is[17]]++)
-          if (typeof ss[is[2]][ss[is[14]][ss[is[17]]]] === is[18]) continue ss;
-        return ss[is[2]]
-      } catch (vs) {}
-      return ss[is[2]] || this
-    }() || {}, zs = Fs.TextDecoder, Xs = Fs.Uint8Array, ds = Fs.hz, os = Fs.String || String, Bs = Fs.Array || Array, Os = function(...ss) {
-      return Hs(ss[is[13]] = is[1], ss[-is[29]] = new Bs(is[76]), ss[is[30]] = os[is[25]] || os.fromCharCode, ss[is[20]] = []),
-        function(...Ms) {
-          for (Hs(Ms[is[13]] = is[2], Ms[is[22]] = is[19], Ms[is[20]] = is[19], Ms[is[21]] = Ms[is[1]][is[13]], ss[is[20]][is[13]] = is[1]), Ms[is[17]] = is[1]; Ms[is[17]] < Ms[is[21]];) Hs(Ms[is[20]] = Ms[is[1]][Ms[is[17]]++], Ms[is[20]] <= is[80] ? Ms[is[22]] = Ms[is[20]] : Ms[is[20]] <= 223 ? Ms[is[22]] = (Ms[is[20]] & is[22]) << is[24] | Ms[is[1]][Ms[is[17]]++] & is[23] : Ms[is[20]] <= is[92] ? Ms[is[22]] = (15 & Ms[is[20]]) << is[27] | (Ms[is[1]][Ms[is[17]]++] & is[23]) << is[24] | Ms[is[1]][Ms[is[17]]++] & is[23] : os[is[25]] ? Ms[is[22]] = (Ms[is[20]] & is[26]) << 18 | (Ms[is[1]][Ms[is[17]]++] & is[23]) << is[27] | (Ms[is[1]][Ms[is[17]]++] & is[23]) << is[24] | Ms[is[1]][Ms[is[17]]++] & is[23] : (Ms[is[22]] = is[23], Ms[is[17]] += is[21]), ss[is[20]][is[28]](ss[-is[29]][Ms[is[22]]] || (ss[-is[29]][Ms[is[22]]] = ss[is[30]](Ms[is[22]]))));
-          return ss[is[20]].join("")
+        Fs(ss[Ts[1]] = Object, ss[Ts[14]][Ts[28]]("".__proto__.constructor.name))
+      } catch (zs) {}
+      ss: for (ss[Ts[15]] = Ts[2]; ss[Ts[15]] < ss[Ts[13]][Ts[12]]; ss[Ts[15]]++) try {
+        for (ss[Ts[1]] = ss[Ts[13]][ss[Ts[15]]](), ss[-Ts[16]] = Ts[2]; ss[-Ts[16]] < ss[Ts[14]][Ts[12]]; ss[-Ts[16]]++)
+          if (typeof ss[Ts[1]][ss[Ts[14]][ss[-Ts[16]]]] === Ts[17]) continue ss;
+        return ss[Ts[1]]
+      } catch (zs) {}
+      return ss[Ts[1]] || this
+    }() || {}, ps = hs.TextDecoder, xs = hs.Uint8Array, Ds = hs.lx, qs = hs.String || String, fs = hs.Array || Array, Hs = function(...ss) {
+      return Fs(ss[Ts[12]] = Ts[2], ss[Ts[29]] = new fs(Ts[70]), ss[Ts[30]] = qs[Ts[25]] || qs.fromCharCode, ss[Ts[19]] = []),
+        function(...Cs) {
+          for (Fs(Cs[Ts[12]] = Ts[0], Cs[-Ts[22]] = Ts[18], Cs[Ts[1]] = Ts[18], Cs[Ts[21]] = Cs[Ts[2]][Ts[12]], ss[Ts[19]][Ts[12]] = Ts[2]), Cs[Ts[20]] = Ts[2]; Cs[Ts[20]] < Cs[Ts[21]];) Fs(Cs[Ts[1]] = Cs[Ts[2]][Cs[Ts[20]]++], Cs[Ts[1]] <= Ts[68] ? Cs[-Ts[22]] = Cs[Ts[1]] : Cs[Ts[1]] <= Ts[82] ? Cs[-Ts[22]] = (Cs[Ts[1]] & Ts[69]) << Ts[24] | Cs[Ts[2]][Cs[Ts[20]]++] & Ts[23] : Cs[Ts[1]] <= 239 ? Cs[-Ts[22]] = (Cs[Ts[1]] & Ts[58]) << Ts[27] | (Cs[Ts[2]][Cs[Ts[20]]++] & Ts[23]) << Ts[24] | Cs[Ts[2]][Cs[Ts[20]]++] & Ts[23] : qs[Ts[25]] ? Cs[-Ts[22]] = (Cs[Ts[1]] & Ts[26]) << Ts[71] | (Cs[Ts[2]][Cs[Ts[20]]++] & Ts[23]) << Ts[27] | (Cs[Ts[2]][Cs[Ts[20]]++] & Ts[23]) << Ts[24] | Cs[Ts[2]][Cs[Ts[20]]++] & Ts[23] : (Cs[-Ts[22]] = Ts[23], Cs[Ts[20]] += Ts[15]), ss[Ts[19]][Ts[28]](ss[Ts[29]][Cs[-Ts[22]]] || (ss[Ts[29]][Cs[-Ts[22]]] = ss[Ts[30]](Cs[-Ts[22]]))));
+          return ss[Ts[19]].join("")
         }
-    }());
-    const Zs = as()[Ds(is[50])](),
-      Us = as()[Ds(is[50])](),
-      Qs = as()[Ds(is[50])](),
-      Ws = as()[Ds(is[50])](),
-      Es = as()[Ds(is[50])](),
-      cs = as()[Ds(is[50])](),
-      Ss = as()[Ds(is[50])](),
-      ps = (...ss) => {
-        function Ms(...ss) {
-          return ss[is[13]] = is[2], typeof gs[ss[is[1]]] === is[18] ? gs[ss[is[1]]] = function(...ss) {
-            for (Hs(ss[is[13]] = is[2], ss[is[2]] = '1Lv?t*DnG_J"q:|r=V/exQo$`R^Kwb)PT0#j@>hmY,BU]duiEpHg[(9X.72+}SlA8NcCf<53OyI4;aZk&6W{M!%sFz~', ss[is[20]] = "" + (ss[is[1]] || ""), ss[is[21]] = ss[is[20]].length, ss[is[17]] = [], ss[is[41]] = is[1], ss[is[53]] = is[1], ss[is[40]] = -is[2]), ss[-is[51]] = is[1]; ss[-is[51]] < ss[is[21]]; ss[-is[51]]++)
-              if (ss[is[52]] = ss[is[2]].indexOf(ss[is[20]][ss[-is[51]]]), ss[is[52]] !== -is[2])
-                if (ss[is[40]] < is[1]) ss[is[40]] = ss[is[52]];
-                else {
-                  Hs(ss[is[40]] += ss[is[52]] * is[33], ss[is[41]] |= ss[is[40]] << ss[is[53]], ss[is[53]] += (ss[is[40]] & is[35]) > is[36] ? is[37] : is[38]);
-                  do {
-                    Hs(ss[is[17]].push(ss[is[41]] & is[12]), ss[is[41]] >>= is[11], ss[is[53]] -= is[11])
-                  } while (ss[is[53]] > is[26]);
-                  ss[is[40]] = -is[2]
-                } return ss[is[40]] > -is[2] && ss[is[17]].push((ss[is[41]] | ss[is[40]] << ss[is[53]]) & is[12]), ts(ss[is[17]])
-          }(vs[ss[is[1]]]) : gs[ss[is[1]]]
-        }
-        ss[is[13]] = is[21];
-        const qs = cs;
-        return as()[Ms(90) + Ms(is[33])](qs, ss[is[20]]), as()[Ms(92)](ss[is[1]], qs, as()[Ms(93)](qs, ss[is[2]]))
-      };
-
-    function Hs() {
-      Hs = function() {}
-    }
-    bs = (...ss) => {
-      function Ms(...ss) {
-        return ss[is[13]] = is[2], typeof gs[ss[is[1]]] === is[18] ? gs[ss[is[1]]] = function(...ss) {
-          for (Hs(ss[is[13]] = is[2], ss[is[5]] = '0+`EB$DS@Kb.3cXkJ}ILsz?eY9a>1fl]poR4u#ntH87NhqA|vwT56yrC)!Q<:%gF{Z^PG;[MO&2dx=~"mi(V,/jU_*W', ss[is[20]] = "" + (ss[is[1]] || ""), ss[-is[54]] = ss[is[20]].length, ss[-is[48]] = [], ss[-is[55]] = is[1], ss[-is[24]] = is[1], ss[is[26]] = -is[2]), ss[is[31]] = is[1]; ss[is[31]] < ss[-is[54]]; ss[is[31]]++)
-            if (ss[is[52]] = ss[is[5]].indexOf(ss[is[20]][ss[is[31]]]), ss[is[52]] !== -is[2])
-              if (ss[is[26]] < is[1]) ss[is[26]] = ss[is[52]];
-              else {
-                Hs(ss[is[26]] += ss[is[52]] * is[33], ss[-is[55]] |= ss[is[26]] << ss[-is[24]], ss[-is[24]] += (ss[is[26]] & is[35]) > is[36] ? is[37] : is[38]);
-                do {
-                  Hs(ss[-is[48]].push(ss[-is[55]] & is[12]), ss[-is[55]] >>= is[11], ss[-is[24]] -= is[11])
-                } while (ss[-is[24]] > is[26]);
-                ss[is[26]] = -is[2]
-              } return ss[is[26]] > -is[2] && ss[-is[48]].push((ss[-is[55]] | ss[is[26]] << ss[-is[24]]) & is[12]), ts(ss[-is[48]])
-        }(vs[ss[is[1]]]) : gs[ss[is[1]]]
-      }
-      ss[is[13]] = is[11];
-      const qs = ss[is[1]][Ms(is[56])][Ms(95) + Ms(96) + Ms(97)](ss[is[2]]);
-      ss[-is[57]] = ss[is[1]][Ms(is[56])][Ms(is[68]) + Ms(is[39]) + Ms(is[69]) + Ms(is[70])](qs);
-      const Ps = ss[-is[57]] === is[60] ? ss[is[1]][Ms(is[56])][Ms(is[61]) + Ms(is[62]) + Ms(is[63]) + Ms(is[64])](ss[is[2]], Ms(is[58]) + Ms(is[43]) + Ms(is[59]) + is[41]) : ss[-is[57]][Ms(is[58]) + Ms(is[43]) + Ms(is[59]) + is[41]],
-        bs = ss[-is[57]] === is[60] ? ss[is[1]][Ms(is[56])][Ms(is[61]) + Ms(is[62]) + Ms(is[63]) + Ms(is[64])](ss[is[2]], Ms(is[65]) + Ms(is[66]) + Ms(is[67])) : ss[-is[57]][Ms(is[65]) + Ms(is[66]) + Ms(is[67])];
-      Hs(as()[Ms(112)](Zs, is[1], is[1], ss[is[8]]), as().dJ(Zs, Zs, as()[Ms(113)], ss[is[21]].heading), as()[Ms(is[77])](Ss, ss[is[17]].WJ), Ss[is[2]] = is[1]);
-      const Fs = ss[is[20]][Ms(115) + Ms(116)]();
-      if (Hs(ss[-is[57]] = ss[is[1]][Ms(is[56])][Ms(is[68]) + Ms(is[39]) + Ms(is[69]) + Ms(is[70])](qs), ss[is[42]] = ss[-is[57]] === is[60] ? ss[is[1]][Ms(is[56])][Ms(is[61]) + Ms(is[62]) + Ms(is[63]) + Ms(is[64])](ss[is[2]], Ms(is[71]) + Ms(is[72])) : ss[-is[57]][Ms(is[71]) + Ms(is[72])]), !Fs && as()[is[81]](Ss) && (ss[-is[57]] === is[60] ? ss[is[1]][Ms(is[56])][Ms(is[61]) + Ms(is[62]) + Ms(is[63]) + Ms(is[64])](ss[is[2]], Ms(is[73]) + Ms(is[57]) + Ms(is[74]) + Ms(is[75])) : ss[-is[57]][Ms(is[73]) + Ms(is[57]) + Ms(is[74]) + Ms(is[75])])) {
-        function Bs(...ss) {
-          for (Hs(ss[is[13]] = is[2], ss[is[5]] = 'QasGjf~h[R{;9coJ3|4gS%wdYV^XB*/+qHZy8m!.zn,lOb<&#ALNx:`6WK?pIrM>U}@]0Ptke7$2T"uFE(1i=vD)_5C', ss[is[42]] = "" + (ss[is[1]] || ""), ss[is[21]] = ss[is[42]].length, ss[is[30]] = [], ss[is[76]] = is[1], ss[is[49]] = is[1], ss[is[40]] = -is[2]), ss[is[11]] = is[1]; ss[is[11]] < ss[is[21]]; ss[is[11]]++)
-            if (ss[is[52]] = ss[is[5]].indexOf(ss[is[42]][ss[is[11]]]), ss[is[52]] !== -is[2])
-              if (ss[is[40]] < is[1]) ss[is[40]] = ss[is[52]];
-              else {
-                Hs(ss[is[40]] += ss[is[52]] * is[33], ss[is[76]] |= ss[is[40]] << ss[is[49]], ss[is[49]] += (ss[is[40]] & is[35]) > is[36] ? is[37] : is[38]);
-                do {
-                  Hs(ss[is[30]].push(ss[is[76]] & is[12]), ss[is[76]] >>= is[11], ss[is[49]] -= is[11])
-                } while (ss[is[49]] > is[26]);
-                ss[is[40]] = -is[2]
-              } return ss[is[40]] > -is[2] && ss[is[30]].push((ss[is[76]] | ss[is[40]] << ss[is[49]]) & is[12]), ts(ss[is[30]])
+    }()), Ms(Ts[37]) + "D" in As && function(...ss) {
+      Fs(ss[Ts[12]] = Ts[2], ss[Ts[48]] = function(...ss) {
+        function Cs(...ss) {
+          return ss[Ts[12]] = Ts[0], hs(Es(Ds(ss[Ts[2]])))
         }
 
-        function Os(...ss) {
-          return ss[is[13]] = is[2], typeof gs[ss[is[1]]] === is[18] ? gs[ss[is[1]]] = Bs(vs[ss[is[1]]]) : gs[ss[is[1]]]
-        }
-
-        function Ds(...ss) {
-          function Ms(ss) {
-            return typeof gs[ss] === is[18] ? gs[ss] = function(...ss) {
-              for (Hs(ss[is[13]] = is[2], ss[-is[78]] = '&3(w:0+[=|74cEBoNh<2MHtqbJ"gO5rlv;y6zx/m.V]9a1#~>!*`TnjiekApDXZQIPGULfCYF8}^@%,_Sd)$WK{uR?s', ss[is[20]] = "" + (ss[is[1]] || ""), ss[is[14]] = ss[is[20]].length, ss[is[17]] = [], ss[is[77]] = is[1], ss[is[24]] = is[1], ss[is[26]] = -is[2]), ss[is[11]] = is[1]; ss[is[11]] < ss[is[14]]; ss[is[11]]++)
-                if (ss[is[52]] = ss[-is[78]].indexOf(ss[is[20]][ss[is[11]]]), ss[is[52]] !== -is[2])
-                  if (ss[is[26]] < is[1]) ss[is[26]] = ss[is[52]];
-                  else {
-                    Hs(ss[is[26]] += ss[is[52]] * is[33], ss[is[77]] |= ss[is[26]] << ss[is[24]], ss[is[24]] += (ss[is[26]] & is[35]) > is[36] ? is[37] : is[38]);
-                    do {
-                      Hs(ss[is[17]].push(ss[is[77]] & is[12]), ss[is[77]] >>= is[11], ss[is[24]] -= is[11])
-                    } while (ss[is[24]] > is[26]);
-                    ss[is[26]] = -is[2]
-                  } return ss[is[26]] > -is[2] && ss[is[17]].push((ss[is[77]] | ss[is[26]] << ss[is[24]]) & is[12]), ts(ss[is[17]])
-            }(vs[ss]) : gs[ss]
-          }
-
-          function qs(...ss) {
-            if (ss[is[13]] = is[2], !ss[is[1]]) return -is[2];
-            const Ms = qs(ss[is[1]].left),
-              Ps = qs(ss[is[1]].right),
-              as = Math.abs(Ms - Ps);
-            if (Ms === 1 / 0 || Ps === 1 / 0 || as > is[2]) return 1 / 0;
-            return Math.max(Ms, Ps) + is[2]
-          }
-          ss[is[13]] = is[1], window[Os(124) + Ms(125) + Ms(126) + "_"] = {
-            buildCharacterMap: function(ss) {
-              const Ms = {};
-              for (let qs of ss.replace(/[^w]/g, "").toLowerCase()) Ms[qs] = Ms[qs] + is[2] || is[2];
-              return Ms
-            },
-            isAnagrams: function(...ss) {
-              ss[is[13]] = is[20];
-              const Ms = buildCharMap(ss[is[1]]),
-                qs = buildCharMap(ss[is[2]]);
-              for (let Ps in Ms)
-                if (Ms[Ps] !== qs[Ps]) return is[46];
-              return Object.keys(Ms).length !== Object.keys(qs).length ? is[46] : is[79]
-            },
-            isBalanced: function(...ss) {
-              return ss[is[13]] = is[2], qs(ss[is[1]]) !== 1 / 0
-            },
-            getHeightBalanced: qs
-          }
-        }
-        Os(123) in Gs && Ds(), Hs(ps(Us, Zs, Ss), ps(Qs, Ss, Zs), as()[Os(is[80])](Ws, Ss, Qs));
-        const cs = as()[Os(is[76])](Ss),
-          Ks = as()[Os(129)](Zs, Ss) / ss[is[8]] / cs,
-          ns = Math[Os(is[82])](Ks, is[1]) + is[2];
-        ss[is[8]] * ss[is[8]] < as()[is[81]](Qs) && as()[Os(is[32])](Zs, Zs, Qs, ns), Hs(ss[is[42]] = (0, Ys.t)(ss[is[42]], 1, Math[Os(is[82])](is[2], Math[Os(132)](is[1], -Ks, is[2] - cs / ss[is[8]]))), as()[Os(133)](Zs, Zs, Ws))
-      }
-      const zs = Es;
-      Hs(as()[Ms(is[78])](zs, Zs, Ss), zs[is[2]] = is[1], ss[is[83]] = as()[Ms(135)](zs)), Fs || (ss[is[83]] *= ss[is[42]]);
-      const Xs = ss[is[24]][Ms(is[45]) + Ms(137) + Ms(138)],
-        ds = Xs ? Math[Ms(139)](Xs, ss[is[83]]) : ss[is[83]];
-      as()[Ms(is[86]) + Ms(141)](zs, zs);
-      const os = ss[is[26]] !== is[60] && void 0 !== ss[is[26]] ? ss[is[26]] : ss[is[24]][Ms(142) + Ms(is[10]) + Ms(144) + Ms(145)];
-      if (ds > is[1]) {
-        function Is(...ss) {
-          for (Hs(ss[is[13]] = is[2], ss[is[5]] = 'yUHOYnl=_VcAg@u/,e5z{6kp)8Qv$B&EW3%>h];a"(T1m:N^#PJbC}0Xf2MjqsdFrSx4LIo.KRtw*7G<D`|Zi[~+9!?', ss[is[42]] = "" + (ss[is[1]] || ""), ss[is[21]] = ss[is[42]].length, ss[is[17]] = [], ss[is[41]] = is[1], ss[is[49]] = is[1], ss[is[85]] = -is[2]), ss[is[31]] = is[1]; ss[is[31]] < ss[is[21]]; ss[is[31]]++)
-            if (ss[is[84]] = ss[is[5]].indexOf(ss[is[42]][ss[is[31]]]), ss[is[84]] !== -is[2])
-              if (ss[is[85]] < is[1]) ss[is[85]] = ss[is[84]];
-              else {
-                Hs(ss[is[85]] += ss[is[84]] * is[33], ss[is[41]] |= ss[is[85]] << ss[is[49]], ss[is[49]] += (ss[is[85]] & is[35]) > is[36] ? is[37] : is[38]);
-                do {
-                  Hs(ss[is[17]].push(ss[is[41]] & is[12]), ss[is[41]] >>= is[11], ss[is[49]] -= is[11])
-                } while (ss[is[49]] > is[26]);
-                ss[is[85]] = -is[2]
-              } return ss[is[85]] > -is[2] && ss[is[17]].push((ss[is[41]] | ss[is[85]] << ss[is[49]]) & is[12]), ts(ss[is[17]])
+        function ts(...ss) {
+          return ss[Ts[12]] = Ts[40], hs(Ps(Ds(ss[Ts[2]]), Ds(ss[Ts[0]])))
         }
 
         function ks(...ss) {
-          return ss[is[13]] = is[2], typeof gs[ss[is[1]]] === is[18] ? gs[ss[is[1]]] = Is(vs[ss[is[1]]]) : gs[ss[is[1]]]
+          return ss[Ts[12]] = Ts[40], ps(Ps(Ds(ss[Ts[2]]), Ds(ss[Ts[0]])))
         }
-        let xs = ss[is[20]][Ms(146) + ks(147)] * os;
-        if (!Fs) {
-          function Ts(...ss) {
-            for (Hs(ss[is[13]] = is[2], ss[is[5]] = 'j4AEHFoSDVPBUfdgaCtNxLsIM(3./hbcJ[`)%i&]0Z^X|p69lOrwW5>*{z~Q$k"e_,+mv!quY=?#1GTn8RK<;2y7}:@', ss[is[42]] = "" + (ss[is[1]] || ""), ss[is[21]] = ss[is[42]].length, ss[is[17]] = [], ss[is[41]] = is[1], ss[-is[88]] = is[1], ss[-is[86]] = -is[2]), ss[is[31]] = is[1]; ss[is[31]] < ss[is[21]]; ss[is[31]]++)
-              if (ss[-is[87]] = ss[is[5]].indexOf(ss[is[42]][ss[is[31]]]), ss[-is[87]] !== -is[2])
-                if (ss[-is[86]] < is[1]) ss[-is[86]] = ss[-is[87]];
+
+        function os(...ss) {
+          return ss[Ts[12]] = Ts[15], xs(Ps(Ds(ss[Ts[2]]), Ds(ss[Ts[0]])), ss[Ts[40]])
+        }
+
+        function Es(...ss) {
+          return ss[Ts[12]] = Ts[0], fs(Vs(qs(ss[Ts[2]]), ss[Ts[2]].length * Ts[10]))
+        }
+
+        function Ps(...ss) {
+          function Cs(...ss) {
+            for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[0]] = '+y^;."9x(2!wv*}1,?0$/|SHBDnGbYkmRIs`cK5XaUJMf&8jW@<qe~ulVF%z{Cd)o#6A=3r7:>h[gPTtOQpL]ENi4Z_', ss[-Ts[44]] = "" + (ss[Ts[2]] || ""), ss[Ts[46]] = ss[-Ts[44]].length, ss[Ts[20]] = [], ss[-Ts[47]] = Ts[2], ss[Ts[43]] = Ts[2], ss[Ts[6]] = -Ts[0]), ss[Ts[45]] = Ts[2]; ss[Ts[45]] < ss[Ts[46]]; ss[Ts[45]]++)
+              if (ss[Ts[5]] = ss[Ts[0]].indexOf(ss[-Ts[44]][ss[Ts[45]]]), ss[Ts[5]] !== -Ts[0])
+                if (ss[Ts[6]] < Ts[2]) ss[Ts[6]] = ss[Ts[5]];
                 else {
-                  Hs(ss[-is[86]] += ss[-is[87]] * is[33], ss[is[41]] |= ss[-is[86]] << ss[-is[88]], ss[-is[88]] += (ss[-is[86]] & is[35]) > is[36] ? is[37] : is[38]);
+                  Fs(ss[Ts[6]] += ss[Ts[5]] * Ts[34], ss[-Ts[47]] |= ss[Ts[6]] << ss[Ts[43]], ss[Ts[43]] += (ss[Ts[6]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
                   do {
-                    Hs(ss[is[17]].push(ss[is[41]] & is[12]), ss[is[41]] >>= is[11], ss[-is[88]] -= is[11])
-                  } while (ss[-is[88]] > is[26]);
-                  ss[-is[86]] = -is[2]
-                } return ss[-is[86]] > -is[2] && ss[is[17]].push((ss[is[41]] | ss[-is[86]] << ss[-is[88]]) & is[12]), ts(ss[is[17]])
+                    Fs(ss[Ts[20]].push(ss[-Ts[47]] & Ts[11]), ss[-Ts[47]] >>= Ts[10], ss[Ts[43]] -= Ts[10])
+                  } while (ss[Ts[43]] > Ts[26]);
+                  ss[Ts[6]] = -Ts[0]
+                } return ss[Ts[6]] > -Ts[0] && ss[Ts[20]].push((ss[-Ts[47]] | ss[Ts[6]] << ss[Ts[43]]) & Ts[11]), ws(ss[Ts[20]])
           }
 
-          function ls(...ss) {
-            return ss[is[13]] = is[2], typeof gs[ss[is[1]]] === is[18] ? gs[ss[is[1]]] = Ts(vs[ss[is[1]]]) : gs[ss[is[1]]]
+          function ts(...ss) {
+            return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = Cs(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
           }
-          xs *= ss[is[20]][ls(148) + ls(149)]
+          ss[Ts[12]] = Ts[40], ss[Ts[48]] = qs(ss[Ts[2]]), ss[Ts[48]].length > Ts[49] && (ss[Ts[48]] = Vs(ss[Ts[48]], ss[Ts[2]].length * Ts[10]));
+          var ks = Array(Ts[49]),
+            os = Array(Ts[49]);
+          for (ss[Ts[15]] = Ts[2]; ss[Ts[15]] < Ts[49]; ss[Ts[15]]++) Fs(ks[ss[Ts[15]]] = 909522486 ^ ss[Ts[48]][ss[Ts[15]]], os[ss[Ts[15]]] = 1549556828 ^ ss[Ts[48]][ss[Ts[15]]]);
+          return ss[-Ts[50]] = Vs(ks.concat(qs(ss[Ts[0]])), Ts[51] + ss[Ts[0]].length * Ts[10]), fs(Vs(os.concat(ss[-Ts[50]]), Xs(ts(Ts[65]), Ts[51], 256)))
         }
-        let Ls = ss[is[20]][ks(150) + ks(151) + "ss"] * ds;
-        if (ds < .3 && (Ls *= ds), xs > Ls) {
-          function As(...ss) {
-            for (Hs(ss[is[13]] = is[2], ss[is[5]] = '6`Ec.P$Val]7f1J+I^:uX*s@gZn![ptN_Tb=jeHQd}Bv%Lo|93"YWO,;wC~A#M54xRyDzkh(SK)8q?G>&<U02i/{Frm', ss[is[42]] = "" + (ss[is[1]] || ""), ss[is[14]] = ss[is[42]].length, ss[is[17]] = [], ss[-is[89]] = is[1], ss[-is[78]] = is[1], ss[is[77]] = -is[2]), ss[is[11]] = is[1]; ss[is[11]] < ss[is[14]]; ss[is[11]]++)
-              if (ss[is[6]] = ss[is[5]].indexOf(ss[is[42]][ss[is[11]]]), ss[is[6]] !== -is[2])
-                if (ss[is[77]] < is[1]) ss[is[77]] = ss[is[6]];
+
+        function hs(...Cs) {
+          function ts(...ss) {
+            for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[0]] = 'vmpeYJojChPMt@{G31X8(u/k6Vn0w7xq?zs5>I<]`dcZR+D"%f#ENg29AUyrL,:H.*bB~4=^S)|!}&la[WKOQF$i;T_', ss[Ts[52]] = "" + (ss[Ts[2]] || ""), ss[-Ts[53]] = ss[Ts[52]].length, ss[Ts[39]] = [], ss[Ts[35]] = Ts[2], ss[Ts[55]] = Ts[2], ss[Ts[6]] = -Ts[0]), ss[Ts[10]] = Ts[2]; ss[Ts[10]] < ss[-Ts[53]]; ss[Ts[10]]++)
+              if (ss[Ts[54]] = ss[Ts[0]].indexOf(ss[Ts[52]][ss[Ts[10]]]), ss[Ts[54]] !== -Ts[0])
+                if (ss[Ts[6]] < Ts[2]) ss[Ts[6]] = ss[Ts[54]];
                 else {
-                  Hs(ss[is[77]] += ss[is[6]] * is[33], ss[-is[89]] |= ss[is[77]] << ss[-is[78]], ss[-is[78]] += (ss[is[77]] & is[35]) > is[36] ? is[37] : is[38]);
+                  Fs(ss[Ts[6]] += ss[Ts[54]] * Ts[34], ss[Ts[35]] |= ss[Ts[6]] << ss[Ts[55]], ss[Ts[55]] += (ss[Ts[6]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
                   do {
-                    Hs(ss[is[17]].push(ss[-is[89]] & is[12]), ss[-is[89]] >>= is[11], ss[-is[78]] -= is[11])
-                  } while (ss[-is[78]] > is[26]);
-                  ss[is[77]] = -is[2]
-                } return ss[is[77]] > -is[2] && ss[is[17]].push((ss[-is[89]] | ss[is[77]] << ss[-is[78]]) & is[12]), ts(ss[is[17]])
+                    Fs(ss[Ts[39]].push(ss[Ts[35]] & Ts[11]), ss[Ts[35]] >>= Ts[10], ss[Ts[55]] -= Ts[10])
+                  } while (ss[Ts[55]] > Ts[26]);
+                  ss[Ts[6]] = -Ts[0]
+                } return ss[Ts[6]] > -Ts[0] && ss[Ts[39]].push((ss[Ts[35]] | ss[Ts[6]] << ss[Ts[55]]) & Ts[11]), ws(ss[Ts[39]])
           }
 
-          function fs(...ss) {
-            return ss[is[13]] = is[2], typeof gs[ss[is[1]]] === is[18] ? gs[ss[is[1]]] = As(vs[ss[is[1]]]) : gs[ss[is[1]]]
+          function ks(...ss) {
+            return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = ts(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
           }
-
-          function Rs(...ss) {
-            Hs(ss[is[13]] = is[1], ss[is[5]] = function(...Ms) {
-              return Hs(Ms[is[13]] = is[20], Ms[is[91]] = [], Ms[-is[90]] = Ms[is[1]].length, Ms[is[1]].sort(((ss, Ms) => ss - Ms)), ss[is[2]](Ms[is[91]], [], is[1], Ms[-is[90]], Ms[is[1]], Ms[is[2]])), Ms[is[91]]
-            }, ss[is[2]] = function(...Ms) {
-              if (Hs(Ms[is[13]] = is[24], Ms[-is[93]] = is[60]), !(Ms[is[8]] < is[1])) {
-                if (Ms[is[8]] === is[1]) return Ms[is[1]].push(Ms[is[2]]);
-                for (Ms[-is[92]] = Ms[is[20]]; Ms[-is[92]] < Ms[is[21]] && !(Ms[is[17]][Ms[-is[92]]] > Ms[is[8]]); Ms[-is[92]]++) Ms[-is[92]] > Ms[is[20]] && Ms[is[17]][Ms[-is[92]]] === Ms[is[17]][Ms[-is[92]] - is[2]] || Hs(Ms[-is[93]] = Array.from(Ms[is[2]]), Ms[-is[93]].push(Ms[is[17]][Ms[-is[92]]]), ss[is[2]](Ms[is[1]], Ms[-is[93]], Ms[-is[92]] + is[2], Ms[is[21]], Ms[is[17]], Ms[is[8]] - Ms[is[17]][Ms[-is[92]]]))
-              }
-            }, console.log(ss[is[5]]))
+          Cs[Ts[12]] = Ts[0];
+          try {
+            ss[Ts[34]]
+          } catch (os) {
+            ss[Ts[34]] = Ts[2]
           }
-          fs(152) in Gs && Rs(), xs = Ls
+          for (Fs(Cs[Ts[57]] = ss[Ts[34]] ? ks(Ts[56]) + ks(96) + ks(97) : ks(Ts[56]) + ks(98) + ks(99), Cs[Ts[40]] = "", Cs[Ts[15]] = Ts[18]), Cs[Ts[20]] = Ts[2]; Cs[Ts[20]] < Cs[Ts[2]].length; Cs[Ts[20]]++) Fs(Cs[Ts[15]] = Cs[Ts[2]].charCodeAt(Cs[Ts[20]]), Cs[Ts[40]] += Cs[Ts[57]].charAt(Cs[Ts[15]] >>> Ts[39] & Ts[58]) + Cs[Ts[57]].charAt(Cs[Ts[15]] & Ts[58]));
+          return Cs[Ts[40]]
         }
-        Hs(as()[ks(153)](zs, zs, xs), ss[is[17]][ks(154) + ks(155)](zs))
+
+        function ps(...Cs) {
+          function ts(...ss) {
+            for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[48]] = '&UnAHBSfTdPgIrpuO]v6JE$e%Y{Gwx07cN2*Q|s!i[/yq83L?K(C4Fhz:"o=91^<X#+@ZDR;m~W)M,}Vablj.k>t5_`', ss[Ts[40]] = "" + (ss[Ts[2]] || ""), ss[-Ts[59]] = ss[Ts[40]].length, ss[-Ts[62]] = [], ss[Ts[61]] = Ts[2], ss[-Ts[33]] = Ts[2], ss[-Ts[60]] = -Ts[0]), ss[Ts[3]] = Ts[2]; ss[Ts[3]] < ss[-Ts[59]]; ss[Ts[3]]++)
+              if (ss[Ts[54]] = ss[Ts[48]].indexOf(ss[Ts[40]][ss[Ts[3]]]), ss[Ts[54]] !== -Ts[0])
+                if (ss[-Ts[60]] < Ts[2]) ss[-Ts[60]] = ss[Ts[54]];
+                else {
+                  Fs(ss[-Ts[60]] += ss[Ts[54]] * Ts[34], ss[Ts[61]] |= ss[-Ts[60]] << ss[-Ts[33]], ss[-Ts[33]] += (ss[-Ts[60]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
+                  do {
+                    Fs(ss[-Ts[62]].push(ss[Ts[61]] & Ts[11]), ss[Ts[61]] >>= Ts[10], ss[-Ts[33]] -= Ts[10])
+                  } while (ss[-Ts[33]] > Ts[26]);
+                  ss[-Ts[60]] = -Ts[0]
+                } return ss[-Ts[60]] > -Ts[0] && ss[-Ts[62]].push((ss[Ts[61]] | ss[-Ts[60]] << ss[-Ts[33]]) & Ts[11]), ws(ss[-Ts[62]])
+          }
+
+          function ks(...ss) {
+            return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = ts(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
+          }
+          Cs[Ts[12]] = Ts[0];
+          try {
+            ss[Ts[0]]
+          } catch (os) {
+            ss[Ts[0]] = ""
+          }
+          for (Fs(Cs[Ts[48]] = ks(100) + ks(101) + ks(102) + ks(103) + ks(104) + ks(105) + ks(106) + "/", Cs[-Ts[63]] = "", Cs[Ts[21]] = Cs[Ts[2]].length), Cs[Ts[20]] = Ts[2]; Cs[Ts[20]] < Cs[Ts[21]]; Cs[Ts[20]] += Ts[15])
+            for (Cs[Ts[64]] = Cs[Ts[2]].charCodeAt(Cs[Ts[20]]) << Ts[49] | (Cs[Ts[20]] + Ts[0] < Cs[Ts[21]] ? Cs[Ts[2]].charCodeAt(Cs[Ts[20]] + Ts[0]) << Ts[10] : Ts[2]) | (Cs[Ts[20]] + Ts[40] < Cs[Ts[21]] ? Cs[Ts[2]].charCodeAt(Cs[Ts[20]] + Ts[40]) : Ts[2]), Cs[Ts[24]] = Ts[2]; Cs[Ts[24]] < Ts[39]; Cs[Ts[24]]++) Cs[Ts[20]] * Ts[10] + Cs[Ts[24]] * Ts[24] > Cs[Ts[2]].length * Ts[10] ? Cs[-Ts[63]] += ss[Ts[0]] : Cs[-Ts[63]] += Cs[Ts[48]].charAt(Cs[Ts[64]] >>> Ts[24] * (Ts[15] - Cs[Ts[24]]) & Ts[23]);
+          return Cs[-Ts[63]]
+        }
+
+        function xs(...ss) {
+          var Cs, ts, ks, os;
+          for (Fs(ss[Ts[12]] = Ts[40], ss[-Ts[65]] = ss[Ts[0]].length, ss[Ts[42]] = Array()), ss[Ts[22]] = Array(Math.ceil(ss[Ts[2]].length / Ts[40])), Cs = Ts[2]; Cs < ss[Ts[22]].length; Cs++) ss[Ts[22]][Cs] = ss[Ts[2]].charCodeAt(Cs * Ts[40]) << Ts[10] | ss[Ts[2]].charCodeAt(Cs * Ts[40] + Ts[0]);
+          for (; ss[Ts[22]].length > Ts[2];) {
+            for (Fs(os = Array(), ks = Ts[2]), Cs = Ts[2]; Cs < ss[Ts[22]].length; Cs++) Fs(ks = (ks << Ts[49]) + ss[Ts[22]][Cs], ts = Math.floor(ks / ss[-Ts[65]]), ks -= ts * ss[-Ts[65]]), (os.length > Ts[2] || ts > Ts[2]) && (os[os.length] = ts);
+            Fs(ss[Ts[42]][ss[Ts[42]].length] = ks, ss[Ts[22]] = os)
+          }
+          for (ss[Ts[20]] = "", Cs = ss[Ts[42]].length - Ts[0]; Cs >= Ts[2]; Cs--) ss[Ts[20]] += ss[Ts[0]].charAt(ss[Ts[42]][Cs]);
+          for (ss[Ts[47]] = Math.ceil(ss[Ts[2]].length * Ts[10] / (Math.log(ss[Ts[0]].length) / Math.log(Ts[40]))), Cs = ss[Ts[20]].length; Cs < ss[Ts[47]]; Cs++) ss[Ts[20]] = ss[Ts[0]][Ts[2]] + ss[Ts[20]];
+          return ss[Ts[20]]
+        }
+
+        function Ds(...ss) {
+          var Cs, ts;
+          for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[48]] = "", ss[-Ts[66]] = -Ts[0]); ++ss[-Ts[66]] < ss[Ts[2]].length;) Fs(Cs = ss[Ts[2]].charCodeAt(ss[-Ts[66]]), ts = ss[-Ts[66]] + Ts[0] < ss[Ts[2]].length ? ss[Ts[2]].charCodeAt(ss[-Ts[66]] + Ts[0]) : Ts[2]), 55296 <= Cs && Cs <= 56319 && 56320 <= ts && ts <= 57343 && Fs(Cs = 65536 + ((Cs & Ts[67]) << Ts[77]) + (ts & Ts[67]), ss[-Ts[66]]++), Cs <= Ts[68] ? ss[Ts[48]] += String.fromCharCode(Cs) : Cs <= 2047 ? ss[Ts[48]] += String.fromCharCode(192 | Cs >>> Ts[24] & Ts[69], Ts[70] | Cs & Ts[23]) : Cs <= Ts[79] ? ss[Ts[48]] += String.fromCharCode(Ts[52] | Cs >>> Ts[27] & Ts[58], Ts[70] | Cs >>> Ts[24] & Ts[23], Ts[70] | Cs & Ts[23]) : Cs <= 2097151 && (ss[Ts[48]] += String.fromCharCode(240 | Cs >>> Ts[71] & Ts[26], Ts[70] | Cs >>> Ts[27] & Ts[23], Ts[70] | Cs >>> Ts[24] & Ts[23], Ts[70] | Cs & Ts[23]));
+          return ss[Ts[48]]
+        }
+
+        function qs(...ss) {
+          for (Fs(ss[Ts[12]] = Ts[0], ss[-Ts[74]] = Array(ss[Ts[2]].length >> Ts[40])), ss[Ts[1]] = Ts[2]; ss[Ts[1]] < ss[-Ts[74]].length; ss[Ts[1]]++) ss[-Ts[74]][ss[Ts[1]]] = Ts[2];
+          for (ss[Ts[1]] = Ts[2]; ss[Ts[1]] < ss[Ts[2]].length * Ts[10]; ss[Ts[1]] += Ts[10]) ss[-Ts[74]][ss[Ts[1]] >> Ts[35]] |= (ss[Ts[2]].charCodeAt(ss[Ts[1]] / Ts[10]) & Ts[11]) << Ts[76] - ss[Ts[1]] % Ts[75];
+          return ss[-Ts[74]]
+        }
+
+        function fs(...ss) {
+          for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[24]] = ""), ss[Ts[40]] = Ts[2]; ss[Ts[40]] < ss[Ts[2]].length * Ts[75]; ss[Ts[40]] += Ts[10]) ss[Ts[24]] += String.fromCharCode(ss[Ts[2]][ss[Ts[40]] >> Ts[35]] >>> Ts[76] - ss[Ts[40]] % Ts[75] & Ts[11]);
+          return ss[Ts[24]]
+        }
+
+        function Hs(...ss) {
+          return ss[Ts[12]] = Ts[40], ss[Ts[2]] >>> ss[Ts[0]] | ss[Ts[2]] << Ts[75] - ss[Ts[0]]
+        }
+
+        function Ms(...ss) {
+          return ss[Ts[12]] = Ts[40], ss[Ts[2]] >>> ss[Ts[0]]
+        }
+
+        function As(...ss) {
+          return ss[Ts[12]] = Ts[15], ss[Ts[2]] & ss[Ts[0]] ^ ~ss[Ts[2]] & ss[Ts[40]]
+        }
+
+        function Ss(...ss) {
+          return ss[Ts[12]] = Ts[15], ss[Ts[2]] & ss[Ts[0]] ^ ss[Ts[2]] & ss[Ts[40]] ^ ss[Ts[0]] & ss[Ts[40]]
+        }
+
+        function us(...ss) {
+          return ss[Ts[12]] = Ts[0], Hs(ss[Ts[2]], Ts[40]) ^ Hs(ss[Ts[2]], Ts[13]) ^ Hs(ss[Ts[2]], Ts[45])
+        }
+
+        function ns(...ss) {
+          return ss[Ts[12]] = Ts[0], Hs(ss[Ts[2]], Ts[24]) ^ Hs(ss[Ts[2]], 11) ^ Hs(ss[Ts[2]], 25)
+        }
+
+        function vs(...ss) {
+          return ss[Ts[12]] = Ts[0], Hs(ss[Ts[2]], Ts[26]) ^ Hs(ss[Ts[2]], Ts[71]) ^ Ms(ss[Ts[2]], Ts[15])
+        }
+
+        function ls(...ss) {
+          return ss[Ts[12]] = Ts[0], Hs(ss[Ts[2]], Ts[80]) ^ Hs(ss[Ts[2]], Ts[42]) ^ Ms(ss[Ts[2]], Ts[77])
+        }
+
+        function Vs(...Cs) {
+          var ts, ks, os, Es, Ps, Os, zs, hs, ps, xs, Ds, qs;
+          for (Fs(Cs[Ts[12]] = Ts[40], Cs[Ts[48]] = new Array(1779033703, -1150833019, 1013904242, -1521486534, 1359893119, -1694144372, 528734635, 1541459225), Cs[Ts[1]] = new Array(Ts[78])), Fs(Cs[Ts[2]][Cs[Ts[0]] >> Ts[35]] |= Ts[70] << Ts[76] - Cs[Ts[0]] % Ts[75], Cs[Ts[2]][(Cs[Ts[0]] + Ts[78] >> Ts[5] << Ts[39]) + Ts[58]] = Cs[Ts[0]]), ps = Ts[2]; ps < Cs[Ts[2]].length; ps += Ts[49]) {
+            for (Fs(ts = Cs[Ts[48]][Ts[2]], ks = Cs[Ts[48]][Ts[0]], os = Cs[Ts[48]][Ts[40]], Es = Cs[Ts[48]][Ts[15]], Ps = Cs[Ts[48]][Ts[39]], Os = Cs[Ts[48]][Ts[35]], zs = Cs[Ts[48]][Ts[24]], hs = Cs[Ts[48]][Ts[26]]), xs = Ts[2]; xs < Ts[78]; xs++) Fs(Cs[Ts[1]][xs] = xs < Ts[49] ? Cs[Ts[2]][xs + ps] : Gs(Gs(Gs(ls(Cs[Ts[1]][xs - Ts[40]]), Cs[Ts[1]][xs - Ts[26]]), vs(Cs[Ts[1]][xs - Ts[58]])), Cs[Ts[1]][xs - Ts[49]]), Ds = Gs(Gs(Gs(Gs(hs, ns(Ps)), As(Ps, Os, zs)), ss[Ts[20]][xs]), Cs[Ts[1]][xs]), qs = Gs(us(ts), Ss(ts, ks, os)), hs = zs, zs = Os, Os = Ps, Ps = Gs(Es, Ds), Es = os, os = ks, ks = ts, ts = Gs(Ds, qs));
+            Fs(Cs[Ts[48]][Ts[2]] = Gs(ts, Cs[Ts[48]][Ts[2]]), Cs[Ts[48]][Ts[0]] = Gs(ks, Cs[Ts[48]][Ts[0]]), Cs[Ts[48]][Ts[40]] = Gs(os, Cs[Ts[48]][Ts[40]]), Cs[Ts[48]][Ts[15]] = Gs(Es, Cs[Ts[48]][Ts[15]]), Cs[Ts[48]][Ts[39]] = Gs(Ps, Cs[Ts[48]][Ts[39]]), Cs[Ts[48]][Ts[35]] = Gs(Os, Cs[Ts[48]][Ts[35]]), Cs[Ts[48]][Ts[24]] = Gs(zs, Cs[Ts[48]][Ts[24]]), Cs[Ts[48]][Ts[26]] = Gs(hs, Cs[Ts[48]][Ts[26]]))
+          }
+          return Cs[Ts[48]]
+        }
+
+        function Gs(...ss) {
+          return Fs(ss[Ts[12]] = Ts[40], ss[Ts[48]] = (ss[Ts[2]] & Ts[79]) + (ss[Ts[0]] & Ts[79]), ss[Ts[80]] = (ss[Ts[2]] >> Ts[49]) + (ss[Ts[0]] >> Ts[49]) + (ss[Ts[48]] >> Ts[49])), ss[Ts[80]] << Ts[49] | ss[Ts[48]] & Ts[79]
+        }
+        return Fs(ss[Ts[12]] = Ts[2], ss[Ts[34]] = Ts[2], ss[Ts[0]] = ""), ss[Ts[20]] = new Array(1116352408, 1899447441, -1245643825, -373957723, 961987163, 1508970993, -1841331548, -1424204075, -670586216, 310598401, 607225278, 1426881987, 1925078388, -2132889090, -1680079193, -1046744716, -459576895, -272742522, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, -1740746414, -1473132947, -1341970488, -1084653625, -958395405, -710438585, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, -2117940946, -1838011259, -1564481375, -1474664885, -1035236496, -949202525, -778901479, -694614492, -200395387, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, -2067236844, -1933114872, -1866530822, -1538233109, -1090935817, -965641998), {
+          hex: Cs,
+          b64: ks,
+          any: os,
+          hex_hmac: ts,
+          b64_hmac: ks,
+          any_hmac: os
+        }
+      }(), console.log(ss[Ts[48]]))
+    }();
+    const Ss = os()[Ms(Ts[81])](),
+      us = os()[Ms(Ts[81])](),
+      ns = os()[Ms(Ts[81])](),
+      vs = os()[Ms(Ts[81])](),
+      ls = os()[Ms(Ts[81])](),
+      Vs = os()[Ms(Ts[81])](),
+      Gs = os()[Ms(Ts[81])](),
+      as = (...ss) => {
+        function Cs(...ss) {
+          return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = function(...ss) {
+            for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[0]] = 'E1PRA0[{TsM&]+nHJ#BW(85Y.%~f^$:XC*piSlc9rgL=DuFGk}Ny>z6vm`";Iq?@b_oZ/Vaw3h!d2|Ox<,)jU47KQte', ss[Ts[1]] = "" + (ss[Ts[2]] || ""), ss[Ts[15]] = ss[Ts[1]].length, ss[Ts[39]] = [], ss[Ts[35]] = Ts[2], ss[Ts[43]] = Ts[2], ss[Ts[26]] = -Ts[0]), ss[Ts[10]] = Ts[2]; ss[Ts[10]] < ss[Ts[15]]; ss[Ts[10]]++)
+              if (ss[Ts[5]] = ss[Ts[0]].indexOf(ss[Ts[1]][ss[Ts[10]]]), ss[Ts[5]] !== -Ts[0])
+                if (ss[Ts[26]] < Ts[2]) ss[Ts[26]] = ss[Ts[5]];
+                else {
+                  Fs(ss[Ts[26]] += ss[Ts[5]] * Ts[34], ss[Ts[35]] |= ss[Ts[26]] << ss[Ts[43]], ss[Ts[43]] += (ss[Ts[26]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
+                  do {
+                    Fs(ss[Ts[39]].push(ss[Ts[35]] & Ts[11]), ss[Ts[35]] >>= Ts[10], ss[Ts[43]] -= Ts[10])
+                  } while (ss[Ts[43]] > Ts[26]);
+                  ss[Ts[26]] = -Ts[0]
+                } return ss[Ts[26]] > -Ts[0] && ss[Ts[39]].push((ss[Ts[35]] | ss[Ts[26]] << ss[Ts[43]]) & Ts[11]), ws(ss[Ts[39]])
+          }(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
+        }
+        ss[Ts[12]] = Ts[15];
+        const ts = Vs;
+        return os()[Cs(108) + Cs(109)](ts, ss[Ts[40]]), os()[Cs(110)](ss[Ts[2]], ts, os()[Cs(Ts[109])](ts, ss[Ts[0]]))
+      };
+
+    function Fs() {
+      Fs = function() {}
+    }
+    Ps = (...ss) => {
+      function Cs(...ss) {
+        return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = function(...ss) {
+          for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[84]] = '2kBfItcXMidxzSWw.Y#E0%!Kej5qA6F}8g:m_y]H;sv`DRop>Ql~VC1&937OP^"Tab*G=u@+(nhL,<|4rU?J/$Z{)[N', ss[Ts[82]] = "" + (ss[Ts[2]] || ""), ss[Ts[15]] = ss[Ts[82]].length, ss[Ts[20]] = [], ss[Ts[35]] = Ts[2], ss[Ts[24]] = Ts[2], ss[Ts[81]] = -Ts[0]), ss[Ts[83]] = Ts[2]; ss[Ts[83]] < ss[Ts[15]]; ss[Ts[83]]++)
+            if (ss[Ts[85]] = ss[Ts[84]].indexOf(ss[Ts[82]][ss[Ts[83]]]), ss[Ts[85]] !== -Ts[0])
+              if (ss[Ts[81]] < Ts[2]) ss[Ts[81]] = ss[Ts[85]];
+              else {
+                Fs(ss[Ts[81]] += ss[Ts[85]] * Ts[34], ss[Ts[35]] |= ss[Ts[81]] << ss[Ts[24]], ss[Ts[24]] += (ss[Ts[81]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
+                do {
+                  Fs(ss[Ts[20]].push(ss[Ts[35]] & Ts[11]), ss[Ts[35]] >>= Ts[10], ss[Ts[24]] -= Ts[10])
+                } while (ss[Ts[24]] > Ts[26]);
+                ss[Ts[81]] = -Ts[0]
+              } return ss[Ts[81]] > -Ts[0] && ss[Ts[20]].push((ss[Ts[35]] | ss[Ts[81]] << ss[Ts[24]]) & Ts[11]), ws(ss[Ts[20]])
+        }(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
       }
-      ss[is[17]][Ms(156) + is[94]] = ss[is[20]][Ms(157) + Ms(is[43]) + is[94]] * (Fs ? Ps : bs)
+      ss[Ts[12]] = Ts[10], Cs(Ts[55]) in As && function(...ss) {
+        Fs(ss[Ts[12]] = Ts[2], ss[Ts[48]] = function(...ss) {
+          for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[0]] = ss[Ts[2]].length, ss[Ts[40]] = [], ss[Ts[15]] = Ts[2], ss[Ts[20]] = Ts[2], ss[Ts[2]].sort(((ss, Cs) => ss - Cs))), ss[Ts[86]] = Ts[2]; ss[Ts[86]] < ss[Ts[0]]; ss[Ts[86]]++)
+            if (!(ss[Ts[86]] > Ts[2] && ss[Ts[2]][ss[Ts[86]]] === ss[Ts[2]][ss[Ts[86]] - Ts[0]]))
+              for (Fs(ss[Ts[15]] = ss[Ts[86]] + Ts[0], ss[Ts[20]] = ss[Ts[0]] - Ts[0]); ss[Ts[15]] < ss[Ts[20]];)
+                if (ss[Ts[2]][ss[Ts[86]]] + ss[Ts[2]][ss[Ts[15]]] + ss[Ts[2]][ss[Ts[20]]] < Ts[2]) ss[Ts[15]]++;
+                else if (ss[Ts[2]][ss[Ts[86]]] + ss[Ts[2]][ss[Ts[15]]] + ss[Ts[2]][ss[Ts[20]]] > Ts[2]) ss[Ts[20]]--;
+          else {
+            for (ss[Ts[40]].push([ss[Ts[2]][ss[Ts[86]]], ss[Ts[2]][ss[Ts[15]]], ss[Ts[2]][ss[Ts[20]]]]); ss[Ts[15]] < ss[Ts[20]] && ss[Ts[2]][ss[Ts[15]]] === ss[Ts[2]][ss[Ts[15]] + Ts[0]];) ss[Ts[15]]++;
+            for (; ss[Ts[15]] < ss[Ts[20]] && ss[Ts[2]][ss[Ts[20]]] === ss[Ts[2]][ss[Ts[20]] - Ts[0]];) ss[Ts[20]]--;
+            Fs(ss[Ts[15]]++, ss[Ts[20]]--)
+          }
+          return ss[Ts[40]]
+        }, console.log(ss[Ts[48]]))
+      }();
+      const ts = ss[Ts[2]][Cs(Ts[87])][Cs(114) + Cs(115) + Cs(Ts[98])](ss[Ts[0]]);
+      ss[Ts[48]] = ss[Ts[2]][Cs(Ts[87])][Cs(117) + Cs(118) + Cs(Ts[110]) + "s"](ts);
+      const ks = ss[Ts[48]] === Ts[90] ? ss[Ts[2]][Cs(Ts[87])][Cs(Ts[91]) + Cs(Ts[92]) + Cs(Ts[93]) + Cs(Ts[94])](ss[Ts[0]], Cs(Ts[88]) + Cs(Ts[89]) + Cs(Ts[60]) + Ts[86]) : ss[Ts[48]][Cs(Ts[88]) + Cs(Ts[89]) + Cs(Ts[60]) + Ts[86]],
+        Ps = ss[Ts[48]] === Ts[90] ? ss[Ts[2]][Cs(Ts[87])][Cs(Ts[91]) + Cs(Ts[92]) + Cs(Ts[93]) + Cs(Ts[94])](ss[Ts[0]], Cs(Ts[68]) + Cs(Ts[70]) + Cs(Ts[95])) : ss[Ts[48]][Cs(Ts[68]) + Cs(Ts[70]) + Cs(Ts[95])];
+      Fs(os()[Cs(130)](Ss, Ts[2], Ts[2], ss[Ts[35]]), os().GT(Ss, Ss, os()[Cs(131)], ss[Ts[15]].heading), os()[Cs(132)](Gs, ss[Ts[39]].WT), Gs[Ts[0]] = Ts[2]);
+      const hs = ss[Ts[40]][Cs(133) + Cs(134)]();
+      if (Fs(ss[Ts[48]] = ss[Ts[2]][Cs(Ts[87])][Cs(135) + Cs(Ts[62]) + Cs(137) + Cs(Ts[50])](ts), ss[Ts[5]] = ss[Ts[48]] === Ts[90] ? ss[Ts[2]][Cs(Ts[87])][Cs(Ts[91]) + Cs(Ts[92]) + Cs(Ts[93]) + Cs(Ts[94])](ss[Ts[0]], Cs(Ts[96]) + Cs(Ts[97])) : ss[Ts[48]][Cs(Ts[96]) + Cs(Ts[97])]), !hs && os()[Ts[101]](Gs) && (ss[Ts[48]] === Ts[90] ? ss[Ts[2]][Cs(Ts[87])][Cs(Ts[91]) + Cs(Ts[92]) + Cs(Ts[93]) + Cs(Ts[94])](ss[Ts[0]], Cs(141) + Cs(142) + Cs(Ts[74])) : ss[Ts[48]][Cs(144) + Cs(145) + Cs(Ts[108]) + Cs(147)])) {
+        function fs(...ss) {
+          for (Fs(ss[Ts[12]] = Ts[0], ss[-Ts[66]] = 'B4;.[M"UjC1c6>upyz9a]|r,PW7g:sv3Fd%SV_o<)5Qw@{Z(t0ElY#T!GXf}RLqA/`m$8kI+^ibeHJ=KnNh*D?&O~x2', ss[Ts[1]] = "" + (ss[Ts[2]] || ""), ss[Ts[21]] = ss[Ts[1]].length, ss[Ts[100]] = [], ss[Ts[86]] = Ts[2], ss[Ts[24]] = Ts[2], ss[Ts[26]] = -Ts[0]), ss[Ts[98]] = Ts[2]; ss[Ts[98]] < ss[Ts[21]]; ss[Ts[98]]++)
+            if (ss[-Ts[99]] = ss[-Ts[66]].indexOf(ss[Ts[1]][ss[Ts[98]]]), ss[-Ts[99]] !== -Ts[0])
+              if (ss[Ts[26]] < Ts[2]) ss[Ts[26]] = ss[-Ts[99]];
+              else {
+                Fs(ss[Ts[26]] += ss[-Ts[99]] * Ts[34], ss[Ts[86]] |= ss[Ts[26]] << ss[Ts[24]], ss[Ts[24]] += (ss[Ts[26]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
+                do {
+                  Fs(ss[Ts[100]].push(ss[Ts[86]] & Ts[11]), ss[Ts[86]] >>= Ts[10], ss[Ts[24]] -= Ts[10])
+                } while (ss[Ts[24]] > Ts[26]);
+                ss[Ts[26]] = -Ts[0]
+              } return ss[Ts[26]] > -Ts[0] && ss[Ts[100]].push((ss[Ts[86]] | ss[Ts[26]] << ss[Ts[24]]) & Ts[11]), ws(ss[Ts[100]])
+        }
+
+        function Hs(...ss) {
+          return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = fs(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
+        }
+        Fs(as(us, Ss, Gs), as(ns, Gs, Ss), os()[Cs(Ts[106])](vs, Gs, ns));
+        const Ms = os()[Cs(149)](Gs),
+          Xs = os()[Hs(Ts[22])](Ss, Gs) / ss[Ts[35]] / Ms,
+          Vs = Math[Hs(Ts[105])](Xs, Ts[2]) + Ts[0];
+        if (ss[Ts[35]] * ss[Ts[35]] < os()[Ts[101]](ns)) {
+          function Bs(...ss) {
+            for (Fs(ss[Ts[12]] = Ts[0], ss[-Ts[103]] = ':delGVsqQ<A57Jp(B#>)"ja*[!8F_ENn1M%f&u.L`3ZK$HvTP,4;}zoxSXg/Uyt~RhwCO{?DWI|ir2@k+Y^cbm0]6=9', ss[-Ts[10]] = "" + (ss[Ts[2]] || ""), ss[-Ts[102]] = ss[-Ts[10]].length, ss[Ts[65]] = [], ss[Ts[86]] = Ts[2], ss[Ts[24]] = Ts[2], ss[Ts[26]] = -Ts[0]), ss[-Ts[82]] = Ts[2]; ss[-Ts[82]] < ss[-Ts[102]]; ss[-Ts[82]]++)
+              if (ss[-Ts[30]] = ss[-Ts[103]].indexOf(ss[-Ts[10]][ss[-Ts[82]]]), ss[-Ts[30]] !== -Ts[0])
+                if (ss[Ts[26]] < Ts[2]) ss[Ts[26]] = ss[-Ts[30]];
+                else {
+                  Fs(ss[Ts[26]] += ss[-Ts[30]] * Ts[34], ss[Ts[86]] |= ss[Ts[26]] << ss[Ts[24]], ss[Ts[24]] += (ss[Ts[26]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
+                  do {
+                    Fs(ss[Ts[65]].push(ss[Ts[86]] & Ts[11]), ss[Ts[86]] >>= Ts[10], ss[Ts[24]] -= Ts[10])
+                  } while (ss[Ts[24]] > Ts[26]);
+                  ss[Ts[26]] = -Ts[0]
+                } return ss[Ts[26]] > -Ts[0] && ss[Ts[65]].push((ss[Ts[86]] | ss[Ts[26]] << ss[Ts[24]]) & Ts[11]), ws(ss[Ts[65]])
+          }
+
+          function bs(...ss) {
+            return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = Bs(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
+          }
+
+          function cs(...ss) {
+            var Cs;
+            Fs(ss[Ts[12]] = Ts[2], Cs = function(...ss) {
+              Fs(ss[Ts[12]] = Ts[0], this.capacity = ss[Ts[2]], this.length = Ts[2], this.map = {}, this.head = Ts[90], this.tail = Ts[90])
+            }, Cs.prototype.get = function(...ss) {
+              var Cs;
+              return Fs(ss[Ts[12]] = Ts[0], Cs = this.map[ss[Ts[2]]]), Cs ? (this.remove(Cs), this.insert(Cs.key, Cs.val), Cs.val) : -Ts[0]
+            }, Cs.prototype.put = function(...ss) {
+              Fs(ss[Ts[12]] = Ts[40], this.map[ss[Ts[2]]] ? (this.remove(this.map[ss[Ts[2]]]), this.insert(ss[Ts[2]], ss[Ts[0]])) : this.length === this.capacity ? (this.remove(this.head), this.insert(ss[Ts[2]], ss[Ts[0]])) : (this.insert(ss[Ts[2]], ss[Ts[0]]), this.length++))
+            }, Cs.prototype.remove = function(...ss) {
+              Fs(ss[Ts[12]] = Ts[0], ss[-Ts[104]] = ss[Ts[2]].prev, ss[Ts[40]] = ss[Ts[2]].next), ss[Ts[40]] && (ss[Ts[40]].prev = ss[-Ts[104]]), ss[-Ts[104]] && (ss[-Ts[104]].next = ss[Ts[40]]), this.head === ss[Ts[2]] && (this.head = ss[Ts[40]]), this.tail === ss[Ts[2]] && (this.tail = ss[-Ts[104]]), delete this.map[ss[Ts[2]].key]
+            }, Cs.prototype.insert = function(...ss) {
+              Fs(ss[Ts[12]] = Ts[40], ss[Ts[48]] = new List(ss[Ts[2]], ss[Ts[0]]), this.tail ? (this.tail.next = ss[Ts[48]], ss[Ts[48]].prev = this.tail, this.tail = ss[Ts[48]]) : (this.tail = ss[Ts[48]], this.head = ss[Ts[48]]), this.map[ss[Ts[2]]] = ss[Ts[48]])
+            }, console.log(Cs))
+          }
+          bs(152) + "M" in As && cs(), os()[bs(153)](Ss, Ss, ns, Vs)
+        }
+        Fs(ss[Ts[5]] = (0, Es.w)(ss[Ts[5]], 1, Math[Hs(Ts[105])](Ts[0], Math[Hs(154)](Ts[2], -Xs, Ts[0] - Ms / ss[Ts[35]]))), os()[Hs(155)](Ss, Ss, vs))
+      }
+      const ps = ls;
+      if (Fs(os()[Cs(Ts[106])](ps, Ss, Gs), ps[Ts[0]] = Ts[2], ss[Ts[21]] = os()[Cs(156)](ps)), !hs) {
+        function Ks(...ss) {
+          function Cs() {}
+          ss[Ts[12]] = Ts[2], Fs(ss[Ts[48]] = function(...ss) {
+            for (Fs(ss[Ts[12]] = Ts[40], ss[-Ts[92]] = Ts[2], ss[Ts[1]] = Ts[2], ss[-Ts[107]] = new Cs(Ts[2]), ss[Ts[20]] = ss[-Ts[107]], ss[-Ts[77]] = ss[Ts[2]], ss[-Ts[108]] = ss[Ts[0]]); ss[-Ts[77]] !== Ts[90] || ss[-Ts[108]] !== Ts[90];) Fs(ss[Ts[1]] = (ss[-Ts[77]] ? ss[-Ts[77]].val : Ts[2]) + (ss[-Ts[108]] ? ss[-Ts[108]].val : Ts[2]) + ss[-Ts[92]], ss[-Ts[92]] = Math.floor(ss[Ts[1]] / Ts[77]), ss[Ts[20]].next = new Cs(ss[Ts[1]] % Ts[77]), ss[Ts[20]] = ss[Ts[20]].next, ss[-Ts[77]] = ss[-Ts[77]] ? ss[-Ts[77]].next : Ts[90], ss[-Ts[108]] = ss[-Ts[108]] ? ss[-Ts[108]].next : Ts[90]);
+            return ss[-Ts[92]] && (ss[Ts[20]].next = new Cs(ss[-Ts[92]])), ss[-Ts[107]].next
+          }, console.log(ss[Ts[48]]))
+        }
+        Cs(157) in As && Ks(), ss[Ts[21]] *= ss[Ts[5]]
+      }
+      const xs = ss[Ts[24]][Cs(Ts[112]) + Cs(159) + Cs(160)],
+        Ds = xs ? Math[Cs(Ts[46])](xs, ss[Ts[21]]) : ss[Ts[21]];
+      os()[Cs(162) + Cs(163)](ps, ps);
+      const qs = ss[Ts[26]] !== Ts[90] && void 0 !== ss[Ts[26]] ? ss[Ts[26]] : ss[Ts[24]][Cs(164) + Cs(165) + Cs(166) + Cs(167)];
+      if (Ds > Ts[2]) {
+        function Rs(...ss) {
+          for (Fs(ss[Ts[12]] = Ts[0], ss[-Ts[109]] = '/QCDostWTLGgV)`cHZq<d&4*$^.>I"U!b[X0~zi]FSPA@6y(hxN3EJ,%_:|M{pwO=rn}1f?evj#lk+8RK2BYua597m;', ss[Ts[1]] = "" + (ss[Ts[2]] || ""), ss[Ts[111]] = ss[Ts[1]].length, ss[Ts[39]] = [], ss[Ts[86]] = Ts[2], ss[Ts[24]] = Ts[2], ss[Ts[26]] = -Ts[0]), ss[Ts[110]] = Ts[2]; ss[Ts[110]] < ss[Ts[111]]; ss[Ts[110]]++)
+            if (ss[Ts[5]] = ss[-Ts[109]].indexOf(ss[Ts[1]][ss[Ts[110]]]), ss[Ts[5]] !== -Ts[0])
+              if (ss[Ts[26]] < Ts[2]) ss[Ts[26]] = ss[Ts[5]];
+              else {
+                Fs(ss[Ts[26]] += ss[Ts[5]] * Ts[34], ss[Ts[86]] |= ss[Ts[26]] << ss[Ts[24]], ss[Ts[24]] += (ss[Ts[26]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
+                do {
+                  Fs(ss[Ts[39]].push(ss[Ts[86]] & Ts[11]), ss[Ts[86]] >>= Ts[10], ss[Ts[24]] -= Ts[10])
+                } while (ss[Ts[24]] > Ts[26]);
+                ss[Ts[26]] = -Ts[0]
+              } return ss[Ts[26]] > -Ts[0] && ss[Ts[39]].push((ss[Ts[86]] | ss[Ts[26]] << ss[Ts[24]]) & Ts[11]), ws(ss[Ts[39]])
+        }
+
+        function Ls(...ss) {
+          return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = Rs(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
+        }
+        let gs = ss[Ts[40]][Ls(Ts[14]) + Ls(169)] * qs;
+        if (!hs) {
+          function ys(...ss) {
+            for (Fs(ss[Ts[12]] = Ts[0], ss[Ts[112]] = 'DqJ!Rncabu>*i%)`LSCBVlToWj?1X^d~<h(ks$v284}6zN5gIMYE=G;p9wrxfA0|"K]F{me:3#_,OPt7UHyZ&[/.+@Q', ss[Ts[40]] = "" + (ss[Ts[2]] || ""), ss[Ts[15]] = ss[Ts[40]].length, ss[Ts[39]] = [], ss[Ts[86]] = Ts[2], ss[Ts[24]] = Ts[2], ss[Ts[6]] = -Ts[0]), ss[Ts[113]] = Ts[2]; ss[Ts[113]] < ss[Ts[15]]; ss[Ts[113]]++)
+              if (ss[Ts[5]] = ss[Ts[112]].indexOf(ss[Ts[40]][ss[Ts[113]]]), ss[Ts[5]] !== -Ts[0])
+                if (ss[Ts[6]] < Ts[2]) ss[Ts[6]] = ss[Ts[5]];
+                else {
+                  Fs(ss[Ts[6]] += ss[Ts[5]] * Ts[34], ss[Ts[86]] |= ss[Ts[6]] << ss[Ts[24]], ss[Ts[24]] += (ss[Ts[6]] & Ts[36]) > Ts[37] ? Ts[13] : Ts[38]);
+                  do {
+                    Fs(ss[Ts[39]].push(ss[Ts[86]] & Ts[11]), ss[Ts[86]] >>= Ts[10], ss[Ts[24]] -= Ts[10])
+                  } while (ss[Ts[24]] > Ts[26]);
+                  ss[Ts[6]] = -Ts[0]
+                } return ss[Ts[6]] > -Ts[0] && ss[Ts[39]].push((ss[Ts[86]] | ss[Ts[6]] << ss[Ts[24]]) & Ts[11]), ws(ss[Ts[39]])
+          }
+
+          function Ws(...ss) {
+            return ss[Ts[12]] = Ts[0], typeof Os[ss[Ts[2]]] === Ts[17] ? Os[ss[Ts[2]]] = ys(zs[ss[Ts[2]]]) : Os[ss[Ts[2]]]
+          }
+          gs *= ss[Ts[40]][Ls(Ts[73]) + Ws(Ts[29])]
+        }
+        let Us = ss[Ts[40]][Ls(172) + Ls(Ts[4]) + "ss"] * Ds;
+        Ds < .3 && (Us *= Ds), gs > Us && (gs = Us), Fs(os()[Ls(174)](ps, ps, gs), ss[Ts[39]][Ls(175) + Ls(176)](ps))
+      }
+      ss[Ts[39]][Cs(Ts[33]) + Ts[114]] = ss[Ts[40]][Cs(178) + Cs(Ts[89]) + Ts[114]] * (hs ? ks : Ps)
     }
   },
-  40692: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs,
-      f: () => gs
+  40721: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => zs,
+      d: () => Os
     });
-    var Ps = qs(40698),
-      as = qs(2326);
-    const Ys = 2,
-      bs = 1,
-      gs = {
-        Wb: 1,
+    var ks = ts(40730),
+      os = ts(2291);
+    const Es = 2,
+      Ps = 1,
+      Os = {
+        YP: 1,
         fluidDrag: -1,
         fluidDragHorizontal: -1,
         fluidDragVertical: -1,
@@ -4899,49 +5082,49 @@ export const modules = {
         airborneFallSpeedLimit: null
       };
 
-    function vs(ss, Ms, qs, gs, vs, Fs, zs) {
-      if (vs.speed) return (0, Ps.c)(Ms, qs, gs, vs, Fs, zs, ss), void(vs.ticksToReachMaxIdleFriction = Ys);
-      const Xs = gs.isOnGround(),
-        ds = Ms.bloxd.getSyncedClientOptions(Ms.bloxd.getPlayerReader(qs)),
-        os = null === ds ? Ms.bloxd.getClientPredictedOption(qs, "groundFrictionScale") : ds.groundFrictionScale,
-        Bs = null === ds ? Ms.bloxd.getClientPredictedOption(qs, "airFrictionScale") : ds.airFrictionScale,
-        Os = Xs ? os : Bs,
-        is = Math.max(bs, Os),
-        Ds = vs.ticksToReachMaxIdleFriction / Ys,
-        ts = (0, as.t)(is, Os, Ds);
-      Fs.friction = ss.standingFriction * ((null === ds ? Ms.bloxd.getClientPredictedOption(qs, "airMomentumConservation") : ds.airMomentumConservation) ? ts : Os), vs.ticksToReachMaxIdleFriction > 0 && vs.ticksToReachMaxIdleFriction--
+    function zs(ss, Cs, ts, Os, zs, hs, ps) {
+      if (zs.speed) return (0, ks.c)(Cs, ts, Os, zs, hs, ps, ss), void(zs.ticksToReachMaxIdleFriction = Es);
+      const xs = Os.isOnGround(),
+        Ds = Cs.bloxd.getSyncedClientOptions(Cs.bloxd.getPlayerReader(ts)),
+        qs = null === Ds ? Cs.bloxd.getClientPredictedOption(ts, "groundFrictionScale") : Ds.groundFrictionScale,
+        fs = null === Ds ? Cs.bloxd.getClientPredictedOption(ts, "airFrictionScale") : Ds.airFrictionScale,
+        Hs = xs ? qs : fs,
+        Ts = Math.max(Ps, Hs),
+        Ms = zs.ticksToReachMaxIdleFriction / Es,
+        ws = (0, os.w)(Ts, Hs, Ms);
+      hs.friction = ss.standingFriction * ((null === Ds ? Cs.bloxd.getClientPredictedOption(ts, "airMomentumConservation") : Ds.airMomentumConservation) ? ws : Hs), zs.ticksToReachMaxIdleFriction > 0 && zs.ticksToReachMaxIdleFriction--
     }
   },
-  41262: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      B: () => Bs,
-      e: () => Gs,
-      f: () => Qs,
-      i: () => cs,
-      k: () => Ss,
-      n: () => is,
-      r: () => os,
-      t: () => Os,
-      x: () => ps,
-      y: () => Hs
+  41302: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      A: () => fs,
+      e: () => Xs,
+      h: () => us,
+      j: () => ls,
+      k: () => Vs,
+      m: () => Ts,
+      q: () => qs,
+      r: () => Hs,
+      v: () => Gs,
+      z: () => as
     });
-    var Ps = qs(8162),
-      as = qs(40024),
-      Ys = qs(11282),
-      bs = qs(40683);
-    const gs = (0, Ys.m)("Water"),
-      vs = (0, Ys.m)("Lava"),
-      Fs = (0, Ys.m)("Air"),
-      zs = {
+    var ks = ts(8381),
+      os = ts(40132),
+      Es = ts(11557),
+      Ps = ts(40718);
+    const Os = (0, Es.k)("Water"),
+      zs = (0, Es.k)("Lava"),
+      hs = (0, Es.k)("Air"),
+      ps = {
         physicsState: {
-          type: Ps.q.CAR,
-          tier: Ps.i.KART
+          type: ks.q.CAR,
+          tier: ks.h.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      Xs = {
+      xs = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4951,12 +5134,12 @@ export const modules = {
         }]
       };
 
-    function ds(ss, Ms, qs) {
+    function Ds(ss, Cs, ts) {
       return {
         meshItemName: `INTERNAL_MESH_${ss}`,
         physicsState: {
-          type: Ps.q.CAR,
-          tier: Ms
+          type: ks.q.CAR,
+          tier: Cs
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4970,45 +5153,45 @@ export const modules = {
             name: "Driving",
             icon: ss
           },
-          ...qs
+          ...ts
         }
       }
     }
-    const os = {
+    const qs = {
         Boat: {
           meshItemName: "INTERNAL_MESH_Boat",
           physicsState: {
-            type: Ps.q.BOAT,
-            tier: Ps.g.WOOD
+            type: ks.q.BOAT,
+            tier: ks.e.WOOD
           },
-          validBlockIds: [gs, vs],
+          validBlockIds: [Os, zs],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         "Obsidian Boat": {
           meshItemName: "INTERNAL_MESH_Obsidian Boat",
           physicsState: {
-            type: Ps.q.BOAT,
-            tier: Ps.g.OBSIDIAN
+            type: ks.q.BOAT,
+            tier: ks.e.OBSIDIAN
           },
-          validBlockIds: [gs, vs],
+          validBlockIds: [Os, zs],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Speedboat: {
           meshItemName: "INTERNAL_MESH_Speedboat",
           physicsState: {
-            type: Ps.q.BOAT,
-            tier: Ps.g.SPEED
+            type: ks.q.BOAT,
+            tier: ks.e.SPEED
           },
-          validBlockIds: [gs],
+          validBlockIds: [Os],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Hovercraft: {
           meshItemName: "INTERNAL_MESH_Hovercraft",
           physicsState: {
-            type: Ps.q.HOVERCRAFT,
+            type: ks.q.HOVERCRAFT,
             tier: null
           },
           validBlockIds: "solidBlocksOrFluid",
@@ -5016,74 +5199,74 @@ export const modules = {
           placeSound: null
         },
         "Yellow Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Yellow Kart"
         },
         "White Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_White Kart"
         },
         "Red Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Red Kart"
         },
         "Purple Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Purple Kart"
         },
         "Pink Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Pink Kart"
         },
         "Orange Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Orange Kart"
         },
         "Magenta Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Magenta Kart"
         },
         "Lime Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Lime Kart"
         },
         "Light Gray Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Light Gray Kart"
         },
         "Light Blue Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Light Blue Kart"
         },
         "Green Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Green Kart"
         },
         "Gray Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Gray Kart"
         },
         "Cyan Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Cyan Kart"
         },
         "Brown Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Brown Kart"
         },
         "Blue Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Blue Kart"
         },
         "Black Kart": {
-          ...zs,
+          ...ps,
           meshItemName: "INTERNAL_MESH_Black Kart"
         },
         "Off Roader": {
           meshItemName: "INTERNAL_MESH_Off Roader",
           physicsState: {
-            type: Ps.q.CAR,
-            tier: Ps.i.OFF_ROADER
+            type: ks.q.CAR,
+            tier: ks.h.OFF_ROADER
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -5097,42 +5280,42 @@ export const modules = {
           }]
         },
         "Gold Mining Drill": {
-          ...Xs,
+          ...xs,
           meshItemName: "INTERNAL_MESH_Gold Mining Drill",
           physicsState: {
-            type: Ps.q.CAR,
-            tier: Ps.i.GOLD_MINING_DRILL
+            type: ks.q.CAR,
+            tier: ks.h.GOLD_MINING_DRILL
           }
         },
         "Iron Mining Drill": {
-          ...Xs,
+          ...xs,
           meshItemName: "INTERNAL_MESH_Iron Mining Drill",
           physicsState: {
-            type: Ps.q.CAR,
-            tier: Ps.i.IRON_MINING_DRILL
+            type: ks.q.CAR,
+            tier: ks.h.IRON_MINING_DRILL
           }
         },
         "Diamond Mining Drill": {
-          ...Xs,
+          ...xs,
           meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
           physicsState: {
-            type: Ps.q.CAR,
-            tier: Ps.i.DIAMOND_MINING_DRILL
+            type: ks.q.CAR,
+            tier: ks.h.DIAMOND_MINING_DRILL
           }
         },
         "Moonstone Mining Drill": {
-          ...Xs,
+          ...xs,
           meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
           physicsState: {
-            type: Ps.q.CAR,
-            tier: Ps.i.MOONSTONE_MINING_DRILL
+            type: ks.q.CAR,
+            tier: ks.h.MOONSTONE_MINING_DRILL
           }
         },
         "Armored Car": {
           meshItemName: "INTERNAL_MESH_Armored Car",
           physicsState: {
-            type: Ps.q.CAR,
-            tier: Ps.i.ARMORED_CAR
+            type: ks.q.CAR,
+            tier: ks.h.ARMORED_CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -5148,27 +5331,27 @@ export const modules = {
         "Light Blue Car": {
           meshItemName: "INTERNAL_MESH_Car",
           physicsState: {
-            type: Ps.q.CAR,
-            tier: Ps.i.CAR
+            type: ks.q.CAR,
+            tier: ks.h.CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
           placeSound: null
         },
-        "City Mini": ds("City Mini", Ps.i.CAR),
-        "Muscle Car": ds("Muscle Car", Ps.i.CAR),
-        "Police Car": ds("Police Car", Ps.i.CAR),
-        "F1 Racer": ds("F1 Racer", Ps.i.KART),
-        Truck: ds("Truck", Ps.i.ARMORED_CAR),
-        "Monster Truck": ds("Monster Truck", Ps.i.OFF_ROADER),
+        "City Mini": Ds("City Mini", ks.h.CAR),
+        "Muscle Car": Ds("Muscle Car", ks.h.CAR),
+        "Police Car": Ds("Police Car", ks.h.CAR),
+        "F1 Racer": Ds("F1 Racer", ks.h.KART),
+        Truck: Ds("Truck", ks.h.ARMORED_CAR),
+        "Monster Truck": Ds("Monster Truck", ks.h.OFF_ROADER),
         "Amphibious Buggy": {
-          ...ds("Amphibious Buggy", Ps.i.OFF_ROADER, {
-            Wb: .5,
+          ...Ds("Amphibious Buggy", ks.h.OFF_ROADER, {
+            YP: .5,
             fluidDragVertical: 2,
             fluidDragHorizontal: .5,
             fluidSpeedMultiplier: .6,
             steering: {
-              ...(0, bs.k)(Ps.q.CAR, Ps.i.OFF_ROADER).steering,
+              ...(0, Ps.l)(ks.q.CAR, ks.h.OFF_ROADER).steering,
               gripInFluid: !0
             }
           }),
@@ -5178,268 +5361,268 @@ export const modules = {
             height: 1.2
           }
         },
-        Motorcycle: ds("Motorcycle", Ps.i.KART)
+        Motorcycle: Ds("Motorcycle", ks.h.KART)
       },
-      Bs = Object.values(os).map((ss => ss.meshItemName));
+      fs = Object.values(qs).map((ss => ss.meshItemName));
 
-    function Os(ss) {
-      for (const Ms of as.c)
-        if (os[Ms].meshItemName === ss) return Ms;
+    function Hs(ss) {
+      for (const Cs of os.c)
+        if (qs[Cs].meshItemName === ss) return Cs;
       return null
     }
 
-    function is(ss, Ms) {
-      const qs = ss.validBlockIds;
-      if (Array.isArray(qs)) return qs.includes(Ms);
-      if (Ms === Fs) return !1;
-      if ("solidBlocks" === qs) return !0 !== Ys.i[Ms].Eo;
-      if ("solidBlocksOrFluid" === qs) return !0;
-      throw new Error(`Unsupported validBlockIds for ${Ms}: ${JSON.stringify(qs)}`)
+    function Ts(ss, Cs) {
+      const ts = ss.validBlockIds;
+      if (Array.isArray(ts)) return ts.includes(Cs);
+      if (Cs === hs) return !1;
+      if ("solidBlocks" === ts) return !0 !== Es.g[Cs].Jq;
+      if ("solidBlocksOrFluid" === ts) return !0;
+      throw new Error(`Unsupported validBlockIds for ${Cs}: ${JSON.stringify(ts)}`)
     }
-    const Ds = {
+    const Ms = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      ts = {
+      ws = {
         "Yellow Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.YELLOW
+            type: ks.q.BALLOON,
+            tier: ks.b.YELLOW
           }
         },
         "White Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.WHITE
+            type: ks.q.BALLOON,
+            tier: ks.b.WHITE
           }
         },
         "Red Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.RED
+            type: ks.q.BALLOON,
+            tier: ks.b.RED
           }
         },
         "Purple Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.PURPLE
+            type: ks.q.BALLOON,
+            tier: ks.b.PURPLE
           }
         },
         "Pink Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.PINK
+            type: ks.q.BALLOON,
+            tier: ks.b.PINK
           }
         },
         "Orange Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.ORANGE
+            type: ks.q.BALLOON,
+            tier: ks.b.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.MAGENTA
+            type: ks.q.BALLOON,
+            tier: ks.b.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.LIME
+            type: ks.q.BALLOON,
+            tier: ks.b.LIME
           }
         },
         "Light Gray Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.LIGHT_GRAY
+            type: ks.q.BALLOON,
+            tier: ks.b.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.LIGHT_BLUE
+            type: ks.q.BALLOON,
+            tier: ks.b.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.GREEN
+            type: ks.q.BALLOON,
+            tier: ks.b.GREEN
           }
         },
         "Gray Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.GRAY
+            type: ks.q.BALLOON,
+            tier: ks.b.GRAY
           }
         },
         "Cyan Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.CYAN
+            type: ks.q.BALLOON,
+            tier: ks.b.CYAN
           }
         },
         "Brown Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.BROWN
+            type: ks.q.BALLOON,
+            tier: ks.b.BROWN
           }
         },
         "Blue Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.BLUE
+            type: ks.q.BALLOON,
+            tier: ks.b.BLUE
           }
         },
         "Black Balloon": {
-          ...Ds,
+          ...Ms,
           physicsState: {
-            type: Ps.q.BALLOON,
-            tier: Ps.e.BLACK
+            type: ks.q.BALLOON,
+            tier: ks.b.BLACK
           }
         }
       };
 
-    function Gs(ss) {
-      var Ms;
-      return null === ss || void 0 === ss ? null : null !== (Ms = ts[ss]) && void 0 !== Ms ? Ms : null
+    function Xs(ss) {
+      var Cs;
+      return null === ss || void 0 === ss ? null : null !== (Cs = ws[ss]) && void 0 !== Cs ? Cs : null
     }
-    const Zs = {
+    const As = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      Us = {
+      Ss = {
         "Wood Hang Glider": {
-          ...Zs,
+          ...As,
           physicsState: {
-            type: Ps.q.GLIDER,
-            tier: Ps.l.WOOD
+            type: ks.q.GLIDER,
+            tier: ks.l.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...Zs,
+          ...As,
           physicsState: {
-            type: Ps.q.GLIDER,
-            tier: Ps.l.IRON
+            type: ks.q.GLIDER,
+            tier: ks.l.IRON
           }
         },
         "Gold Hang Glider": {
-          ...Zs,
+          ...As,
           physicsState: {
-            type: Ps.q.GLIDER,
-            tier: Ps.l.GOLD
+            type: ks.q.GLIDER,
+            tier: ks.l.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...Zs,
+          ...As,
           physicsState: {
-            type: Ps.q.GLIDER,
-            tier: Ps.l.DIAMOND
+            type: ks.q.GLIDER,
+            tier: ks.l.DIAMOND
           }
         }
       };
 
-    function Qs(ss) {
-      var Ms;
-      return null === ss || void 0 === ss ? null : null !== (Ms = Us[ss]) && void 0 !== Ms ? Ms : null
+    function us(ss) {
+      var Cs;
+      return null === ss || void 0 === ss ? null : null !== (Cs = Ss[ss]) && void 0 !== Cs ? Cs : null
     }
-    const Ws = new Set(Object.values(ts).map((ss => ss.physicsState.type))),
-      Es = new Set(Object.values(Us).map((ss => ss.physicsState.type)));
+    const ns = new Set(Object.values(ws).map((ss => ss.physicsState.type))),
+      vs = new Set(Object.values(Ss).map((ss => ss.physicsState.type)));
 
-    function cs(ss) {
-      return Ws.has(ss)
-    }
-
-    function Ss(ss) {
-      return Es.has(ss)
+    function ls(ss) {
+      return ns.has(ss)
     }
 
-    function ps(ss) {
-      return ss === Ps.q.DEFAULT || function(ss) {
-        return Ws.has(ss) || Es.has(ss)
+    function Vs(ss) {
+      return vs.has(ss)
+    }
+
+    function Gs(ss) {
+      return ss === ks.q.DEFAULT || function(ss) {
+        return ns.has(ss) || vs.has(ss)
       }(ss)
     }
 
-    function Hs(ss) {
-      return !ps(ss) && ss !== Ps.q.SLEEPING
+    function as(ss) {
+      return !Gs(ss) && ss !== ks.q.SLEEPING
     }
   },
-  8162: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => bs,
-      g: () => as,
-      i: () => vs,
-      l: () => Ys,
-      m: () => Fs,
-      q: () => Ps,
-      t: () => gs
+  8381: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ps,
+      e: () => os,
+      h: () => zs,
+      l: () => Es,
+      n: () => hs,
+      q: () => ks,
+      t: () => Os
     });
-    let Ps = function(ss) {
+    let ks = function(ss) {
         return ss[ss.DEFAULT = 0] = "DEFAULT", ss[ss.BOAT = 1] = "BOAT", ss[ss.GLIDER = 2] = "GLIDER", ss[ss.BALLOON = 3] = "BALLOON", ss[ss.SLEEPING = 4] = "SLEEPING", ss[ss.RIDING_MOB = 5] = "RIDING_MOB", ss[ss.CAR = 6] = "CAR", ss[ss.HOVERCRAFT = 7] = "HOVERCRAFT", ss
       }({}),
-      as = function(ss) {
+      os = function(ss) {
         return ss[ss.WOOD = 0] = "WOOD", ss[ss.OBSIDIAN = 1] = "OBSIDIAN", ss[ss.SPEED = 2] = "SPEED", ss
       }({}),
-      Ys = function(ss) {
+      Es = function(ss) {
         return ss[ss.WOOD = 0] = "WOOD", ss[ss.IRON = 1] = "IRON", ss[ss.GOLD = 2] = "GOLD", ss[ss.DIAMOND = 3] = "DIAMOND", ss
       }({}),
-      bs = function(ss) {
+      Ps = function(ss) {
         return ss[ss.YELLOW = 0] = "YELLOW", ss[ss.WHITE = 1] = "WHITE", ss[ss.RED = 2] = "RED", ss[ss.PURPLE = 3] = "PURPLE", ss[ss.PINK = 4] = "PINK", ss[ss.ORANGE = 5] = "ORANGE", ss[ss.MAGENTA = 6] = "MAGENTA", ss[ss.LIME = 7] = "LIME", ss[ss.LIGHT_GRAY = 8] = "LIGHT_GRAY", ss[ss.LIGHT_BLUE = 9] = "LIGHT_BLUE", ss[ss.GREEN = 10] = "GREEN", ss[ss.GRAY = 11] = "GRAY", ss[ss.CYAN = 12] = "CYAN", ss[ss.BROWN = 13] = "BROWN", ss[ss.BLUE = 14] = "BLUE", ss[ss.BLACK = 15] = "BLACK", ss
       }({}),
-      gs = function(ss) {
+      Os = function(ss) {
         return ss[ss.ROTATION_1 = 0] = "ROTATION_1", ss[ss.ROTATION_2 = 1] = "ROTATION_2", ss[ss.ROTATION_3 = 2] = "ROTATION_3", ss[ss.ROTATION_4 = 3] = "ROTATION_4", ss
       }({}),
-      vs = function(ss) {
+      zs = function(ss) {
         return ss[ss.KART = 0] = "KART", ss[ss.OFF_ROADER = 1] = "OFF_ROADER", ss[ss.CAR = 2] = "CAR", ss[ss.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ss[ss.ARMORED_CAR = 4] = "ARMORED_CAR", ss[ss.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ss[ss.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ss[ss.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ss
       }({});
-    Ps.DEFAULT, Ps.BOAT, as.SPEED, Ps.GLIDER, Ys.DIAMOND, Ps.BALLOON, bs.BLACK, Ps.SLEEPING, gs.ROTATION_4, Ps.RIDING_MOB, Ps.CAR, vs.MOONSTONE_MINING_DRILL, Ps.HOVERCRAFT;
-    let Fs = function(ss) {
+    ks.DEFAULT, ks.BOAT, os.SPEED, ks.GLIDER, Es.DIAMOND, ks.BALLOON, Ps.BLACK, ks.SLEEPING, Os.ROTATION_4, ks.RIDING_MOB, ks.CAR, zs.MOONSTONE_MINING_DRILL, ks.HOVERCRAFT;
+    let hs = function(ss) {
       return ss[ss.NORMAL = 0] = "NORMAL", ss[ss.GLIDING = 1] = "GLIDING", ss[ss.FLOATING = 2] = "FLOATING", ss
     }({})
   },
-  41278: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ys,
-      f: () => bs,
-      i: () => as,
-      m: () => gs
+  41318: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Es,
+      c: () => Ps,
+      g: () => os,
+      i: () => Os
     });
-    var Ps = qs(454);
-    const as = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...qs(763).y.map((ss => `${ss} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...Ps.d, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      Ys = ["Obby RPG"];
+    var ks = ts(408);
+    const os = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...ts(702).A.map((ss => `${ss} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...ks.h, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      Es = ["Obby RPG"];
 
-    function bs(ss) {
-      const Ms = ss.indexOf("|");
-      return -1 === Ms ? {
+    function Ps(ss) {
+      const Cs = ss.indexOf("|");
+      return -1 === Cs ? {
         item: ss,
         clientPredictedThrower: null
       } : {
-        item: ss.slice(0, Ms),
-        clientPredictedThrower: ss.slice(Ms + 1)
+        item: ss.slice(0, Cs),
+        clientPredictedThrower: ss.slice(Cs + 1)
       }
     }
-    const gs = [...as, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const Os = [...os, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);

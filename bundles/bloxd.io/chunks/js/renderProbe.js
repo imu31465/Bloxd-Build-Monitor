@@ -1,17 +1,17 @@
 export const id = 65;
 export const ids = [65];
 export const modules = {
-  57494: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      startRenderProbe: () => Xs
+  57469: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      startRenderProbe: () => xs
     });
-    var Ps = qs(774),
-      as = qs(5700),
-      Ys = qs(4321),
-      bs = qs(5861);
-    const gs = 1e3,
-      vs = 36e5,
-      Fs = [{
+    var ks = ts(715),
+      os = ts(5788),
+      Es = ts(4391),
+      Ps = ts(5950);
+    const Os = 1e3,
+      zs = 36e5,
+      hs = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,29 +19,29 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function zs(ss, Ms, qs) {
-      var as, Ys;
-      return `${ss}; ${qs?`os ${qs.os}, gpu ${null!==(as=qs.gpuFamily)&&void 0!==as?as:"unknown"} ${null!==(Ys=qs.gpuModel)&&void 0!==Ys?Ys:"unknown"}`:"device unknown"}, version ${Ps.b}; ${Ms}`
+    function ps(ss, Cs, ts) {
+      var os, Es;
+      return `${ss}; ${ts?`os ${ts.os}, gpu ${null!==(os=ts.gpuFamily)&&void 0!==os?os:"unknown"} ${null!==(Es=ts.gpuModel)&&void 0!==Es?Es:"unknown"}`:"device unknown"}, version ${ks.e}; ${Cs}`
     }
 
-    function Xs(ss) {
-      var Ms;
-      const qs = null !== (Ms = null === ss || void 0 === ss ? void 0 : ss.backend) && void 0 !== Ms ? Ms : "none";
-      if ("webgl" !== qs) {
-        const ss = (0, bs.d)();
+    function xs(ss) {
+      var Cs;
+      const ts = null !== (Cs = null === ss || void 0 === ss ? void 0 : ss.backend) && void 0 !== Cs ? Cs : "none";
+      if ("webgl" !== ts) {
+        const ss = (0, Ps.d)();
         for (const {
-            field: Ms
+            field: Cs
           }
-          of Fs) delete ss[Ms];
-        return void(0, Ys.k)("renderprobe", `decode and particle probes not run: the renderer is ${qs}, and they read WebGL2's draws`)
+          of hs) delete ss[Cs];
+        return void(0, Es.k)("renderprobe", `decode and particle probes not run: the renderer is ${ts}, and they read WebGL2's draws`)
       }
-      const Ps = (0, bs.d)();
+      const ks = (0, Ps.d)();
       for (const {
-          field: Xs,
-          name: ds
+          field: xs,
+          name: Ds
         }
-        of Fs)(0, bs.f)(Ps, Xs, ["1", "pending"], vs, gs).then((ss => {
-        void 0 !== ss && (0, Ys.k)("renderprobe", zs(ds, ss, (0, as.d)(!1)))
+        of hs)(0, Ps.e)(ks, xs, ["1", "pending"], zs, Os).then((ss => {
+        void 0 !== ss && (0, Es.k)("renderprobe", ps(Ds, ss, (0, os.b)(!1)))
       }))
     }
   }

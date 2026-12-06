@@ -1,13 +1,13 @@
 export const id = 173;
 export const ids = [173];
 export const modules = {
-  8453: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      AdsenseForGamesSdkAdaptor: () => Ys
+  8673: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      AdsenseForGamesSdkAdaptor: () => Es
     });
-    var Ps = qs(1647),
-      as = qs(1444);
-    class Ys extends Ps.e {
+    var ks = ts(1614),
+      os = ts(1407);
+    class Es extends ks.e {
       constructor() {
         super(), this.name = "adsense"
       }
@@ -20,31 +20,31 @@ export const modules = {
           onReady: () => {
             console.log("adsense for games ready")
           }
-        }), await (0, as.e)("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js", {
+        }), await (0, os.d)("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js", {
           "data-ad-client": "ca-pub-5991928098122027",
           "data-ad-frequency-hint": "120s",
           type: "text/javascript"
-        }), console.log("Loaded adsense for games"), new Ys
+        }), console.log("Loaded adsense for games"), new Es
       }
-      playVideoAd(ss, Ms) {
+      playVideoAd(ss, Cs) {
         console.log("playPreroll requested");
-        let qs = !1;
-        const Ps = setTimeout((() => {
-          console.log("Calling onEnd from timeout - window.adBreak did not respond after 3 seconds"), qs = !0, ss()
+        let ts = !1;
+        const ks = setTimeout((() => {
+          console.log("Calling onEnd from timeout - window.adBreak did not respond after 3 seconds"), ts = !0, ss()
         }), 3e3);
         window.adBreak({
-          type: "video_start" === Ms ? "start" : "next",
-          name: Ms,
+          type: "video_start" === Cs ? "start" : "next",
+          name: Cs,
           beforeAd: () => {
-            console.log("beforeAd called"), clearTimeout(Ps), window.adStartSoPause(null, {
+            console.log("beforeAd called"), clearTimeout(ks), window.adStartSoPause(null, {
               preventMovement: !0
             })
           },
           afterAd: () => {
             console.log("afterAd called"), window.adCompleteSoResume()
           },
-          adBreakDone: Ms => {
-            console.log("adBreakDone called", Ms), clearTimeout(Ps), qs || (console.log("Haven't called onEnd yet, calling it from adBreakDone."), ss())
+          adBreakDone: Cs => {
+            console.log("adBreakDone called", Cs), clearTimeout(ks), ts || (console.log("Haven't called onEnd yet, calling it from adBreakDone."), ss())
           }
         })
       }

@@ -1,176 +1,176 @@
 export const id = 161;
 export const ids = [161];
 export const modules = {
-  8342: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => ps,
-      g: () => Hs,
-      j: () => Es,
-      l: () => Ws
+  8570: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Gs,
+      d: () => as,
+      e: () => vs,
+      i: () => ns
     });
-    var Ps = qs(8346);
-    const as = 8,
-      Ys = 3,
-      bs = 1,
-      gs = 2,
-      vs = 4,
-      Fs = 8,
-      zs = 16,
-      Xs = 32,
-      ds = 64,
-      os = 128,
-      Bs = 256,
-      Os = 512,
-      is = 1024,
-      Ds = 2048,
-      ts = 16384,
-      Gs = 32768,
-      Zs = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Ps.f, Ps.e];
+    var ks = ts(8576);
+    const os = 8,
+      Es = 3,
+      Ps = 1,
+      Os = 2,
+      zs = 4,
+      hs = 8,
+      ps = 16,
+      xs = 32,
+      Ds = 64,
+      qs = 128,
+      fs = 256,
+      Hs = 512,
+      Ts = 1024,
+      Ms = 2048,
+      ws = 16384,
+      Xs = 32768,
+      As = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", ks.m, ks.l];
 
-    function Us(ss) {
+    function Ss(ss) {
       if (!ss) return 0;
-      const Ms = Zs.indexOf(ss);
-      if (Ms <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
-      return Ms
+      const Cs = As.indexOf(ss);
+      if (Cs <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
+      return Cs
     }
 
-    function Qs(ss) {
+    function us(ss) {
       if (0 === ss) return null;
-      const Ms = Zs[ss];
-      if (void 0 === Ms) throw new Error(`${ss} is not a shader pack hook function id`);
-      return Ms
+      const Cs = As[ss];
+      if (void 0 === Cs) throw new Error(`${ss} is not a shader pack hook function id`);
+      return Cs
     }
 
-    function Ws(ss) {
-      const Ms = Ps.b.length;
+    function ns(ss) {
+      const Cs = ks.e.length;
       return {
-        strict: ss >= Ms,
-        program: Ps.b[ss % Ms]
+        strict: ss >= Cs,
+        program: ks.e[ss % Cs]
       }
     }
 
-    function Es(ss) {
-      return Number(ss.strict) * Ps.b.length + Ps.b.indexOf(ss.program)
+    function vs(ss) {
+      return Number(ss.strict) * ks.e.length + ks.e.indexOf(ss.program)
     }
 
-    function cs(ss) {
+    function ls(ss) {
       return "" === ss ? [] : ss.split(" ")
     }
 
-    function Ss(ss) {
+    function Vs(ss) {
       if (null === ss) return 0;
-      if (ss === Ps.f) return Bs;
-      if (ss === Ps.e) return Os;
+      if (ss === ks.m) return fs;
+      if (ss === ks.l) return Hs;
       throw new Error(`"${ss}" is not what bloxdSky calls`)
     }
 
-    function ps(ss) {
-      const Ms = {
-        variantFlags: new Uint16Array(as),
-        hooks: new Uint8Array(as * Ys),
-        moduleCodes: Array(as).fill(""),
-        reads: Array(2 * as).fill("")
+    function Gs(ss) {
+      const Cs = {
+        variantFlags: new Uint16Array(os),
+        hooks: new Uint8Array(os * Es),
+        moduleCodes: Array(os).fill(""),
+        reads: Array(2 * os).fill("")
       };
-      for (const qs of ss) {
-        const ss = Es(qs.key),
-          Ps = (ss, Ms) => null === qs.hooks.surface || qs.reads.fragment.includes(ss) ? 0 : Ms;
-        Ms.variantFlags[ss] = (qs.sceneDepth ? bs : 0) | (qs.movesVertices ? gs : 0) | (qs.sunShadow ? vs : 0) | (qs.airShadow ? Fs : 0) | (qs.discards ? zs : 0) | Ps("localPosition", Xs) | Ps("enchantSpeed", ds) | Ps("enchantTier", os) | Ss(qs.sky) | (qs.noise ? is : 0) | (qs.stars ? Ds : 0) | (qs.texel ? ts : 0) | (qs.skyCells ? Gs : 0), Ms.hooks[ss * Ys] = Us(qs.hooks.vertex), Ms.hooks[ss * Ys + 1] = Us(qs.hooks.surface), Ms.hooks[ss * Ys + 2] = Us(qs.hooks.light), Ms.moduleCodes[ss] = qs.moduleCode, Ms.reads[2 * ss] = qs.reads.vertex.join(" "), Ms.reads[2 * ss + 1] = qs.reads.fragment.join(" ")
+      for (const ts of ss) {
+        const ss = vs(ts.key),
+          ks = (ss, Cs) => null === ts.hooks.surface || ts.reads.fragment.includes(ss) ? 0 : Cs;
+        Cs.variantFlags[ss] = (ts.sceneDepth ? Ps : 0) | (ts.movesVertices ? Os : 0) | (ts.sunShadow ? zs : 0) | (ts.airShadow ? hs : 0) | (ts.discards ? ps : 0) | ks("localPosition", xs) | ks("enchantSpeed", Ds) | ks("enchantTier", qs) | Vs(ts.sky) | (ts.noise ? Ts : 0) | (ts.stars ? Ms : 0) | (ts.texel ? ws : 0) | (ts.skyCells ? Xs : 0), Cs.hooks[ss * Es] = Ss(ts.hooks.vertex), Cs.hooks[ss * Es + 1] = Ss(ts.hooks.surface), Cs.hooks[ss * Es + 2] = Ss(ts.hooks.light), Cs.moduleCodes[ss] = ts.moduleCode, Cs.reads[2 * ss] = ts.reads.vertex.join(" "), Cs.reads[2 * ss + 1] = ts.reads.fragment.join(" ")
       }
       if (ss.some((ss => void 0 !== ss.retryModuleCode))) {
-        const qs = Array(as).fill("");
-        for (const Ms of ss) qs[Es(Ms.key)] = Ms.retryModuleCode ?? "";
-        Ms.moduleCodes.push(...qs)
+        const ts = Array(os).fill("");
+        for (const Cs of ss) ts[vs(Cs.key)] = Cs.retryModuleCode ?? "";
+        Cs.moduleCodes.push(...ts)
       }
-      return Ms
+      return Cs
     }
 
-    function Hs(ss) {
+    function as(ss) {
       const {
-        hooks: Ms,
-        moduleCodes: qs,
-        reads: Xs
+        hooks: Cs,
+        moduleCodes: ts,
+        reads: xs
       } = ss;
-      return Array.from(ss.variantFlags, ((ss, ds) => {
-        const os = ds * Ys,
-          Zs = qs[as + ds];
+      return Array.from(ss.variantFlags, ((ss, Ds) => {
+        const qs = Ds * Es,
+          As = ts[os + Ds];
         return {
-          key: Ws(ds),
+          key: ns(Ds),
           hooks: {
-            vertex: Qs(Ms[os]),
-            surface: Qs(Ms[os + 1]),
-            light: Qs(Ms[os + 2])
+            vertex: us(Cs[qs]),
+            surface: us(Cs[qs + 1]),
+            light: us(Cs[qs + 2])
           },
-          moduleCode: qs[ds],
-          sceneDepth: 0 !== (ss & bs),
-          sunShadow: 0 !== (ss & vs),
-          airShadow: 0 !== (ss & Fs),
-          movesVertices: 0 !== (ss & gs),
-          discards: 0 !== (ss & zs),
-          sky: 0 !== (ss & Bs) ? Ps.f : 0 !== (ss & Os) ? Ps.e : null,
-          noise: 0 !== (ss & is),
-          stars: 0 !== (ss & Ds),
-          texel: 0 !== (ss & ts),
-          skyCells: 0 !== (ss & Gs),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(qs[ds]),
+          moduleCode: ts[Ds],
+          sceneDepth: 0 !== (ss & Ps),
+          sunShadow: 0 !== (ss & zs),
+          airShadow: 0 !== (ss & hs),
+          movesVertices: 0 !== (ss & Os),
+          discards: 0 !== (ss & ps),
+          sky: 0 !== (ss & fs) ? ks.m : 0 !== (ss & Hs) ? ks.l : null,
+          noise: 0 !== (ss & Ts),
+          stars: 0 !== (ss & Ms),
+          texel: 0 !== (ss & ws),
+          skyCells: 0 !== (ss & Xs),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(ts[Ds]),
           reads: {
-            vertex: cs(Xs[2 * ds]),
-            fragment: cs(Xs[2 * ds + 1])
+            vertex: ls(xs[2 * Ds]),
+            fragment: ls(xs[2 * Ds + 1])
           },
-          ...Zs ? {
-            retryModuleCode: Zs
+          ...As ? {
+            retryModuleCode: As
           } : {}
         }
       }))
     }
   },
-  39036: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      B: () => Gs,
-      C: () => is,
-      E: () => Ds,
-      I: () => ts,
-      b: () => as,
-      c: () => Ps,
-      d: () => Os,
-      f: () => os,
-      g: () => Zs,
-      h: () => zs,
-      l: () => Xs,
-      n: () => Ys,
-      q: () => Fs,
-      u: () => gs,
-      v: () => vs,
-      z: () => bs
+  39193: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      A: () => Ts,
+      E: () => Ms,
+      I: () => ws,
+      b: () => os,
+      e: () => ks,
+      f: () => Hs,
+      g: () => qs,
+      h: () => As,
+      i: () => ps,
+      k: () => xs,
+      n: () => Es,
+      p: () => hs,
+      q: () => Os,
+      s: () => zs,
+      t: () => Ps,
+      w: () => Xs
     });
-    const Ps = 3,
-      as = 0,
-      Ys = 1,
-      bs = 2,
-      gs = {
+    const ks = 3,
+      os = 0,
+      Es = 1,
+      Ps = 2,
+      Os = {
         uniform: 3,
-        Vd: 4,
+        Xq: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      vs = 10,
-      Fs = {
+      zs = 10,
+      hs = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      zs = {
+      ps = {
         texture: 14,
         sampler: 15
       },
-      Xs = 256,
-      ds = "BloxdPackInputs",
-      os = "bloxdPackInputs",
-      Bs = [{
+      xs = 256,
+      Ds = "BloxdPackInputs",
+      qs = "bloxdPackInputs",
+      fs = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -195,122 +195,122 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Os = 80;
+      Hs = 80;
 
-    function is() {
-      const ss = Bs.map((ss => {
+    function Ts() {
+      const ss = fs.map((ss => {
           let {
-            name: Ms,
-            type: qs
+            name: Cs,
+            type: ts
           } = ss;
-          return `    ${Ms}: ${qs},\n`
+          return `    ${Cs}: ${ts},\n`
         })).join(""),
-        Ms = `@group(${Ps})`,
-        qs = zs;
-      return `struct ${ds} {\n${ss}}\n${Ms} @binding(${as}) var<uniform> ${os}: ${ds};\n${Ms} @binding(${qs.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Ms} @binding(${qs.sampler}) var bloxdNoiseSampler: sampler;\n`
+        Cs = `@group(${ks})`,
+        ts = ps;
+      return `struct ${Ds} {\n${ss}}\n${Cs} @binding(${os}) var<uniform> ${qs}: ${Ds};\n${Cs} @binding(${ts.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Cs} @binding(${ts.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function Ds() {
-      const ss = new Uint8Array(Xs * Xs * 4);
-      for (let Ms = 0; Ms < ss.length; Ms++) {
-        let qs = Ms ^ Ms >>> 16;
-        qs = Math.imul(qs, 2146121005), qs ^= qs >>> 15, qs = Math.imul(qs, 2221713035), ss[Ms] = (qs ^ qs >>> 16) >>> 24
+    function Ms() {
+      const ss = new Uint8Array(xs * xs * 4);
+      for (let Cs = 0; Cs < ss.length; Cs++) {
+        let ts = Cs ^ Cs >>> 16;
+        ts = Math.imul(ts, 2146121005), ts ^= ts >>> 15, ts = Math.imul(ts, 2221713035), ss[Cs] = (ts ^ ts >>> 16) >>> 24
       }
       return ss
     }
 
-    function ts(ss, Ms) {
-      const qs = new DataView(ss, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Os),
-        [Ps, as, Ys, bs, gs, vs] = Bs;
-      qs.setFloat32(Ps.offset, Ms.seconds, !0), qs.setUint32(as.offset, Ms.lit ? 1 : 0, !0);
-      for (let Fs = 0; Fs < 3; Fs++) qs.setInt32(Ys.offset + 4 * Fs, Ms.renderOffset[Fs], !0), qs.setFloat32(bs.offset + 4 * Fs, Ms.sunDirection[Fs], !0), qs.setFloat32(gs.offset + 4 * Fs, Ms.eyePosition[Fs], !0), qs.setFloat32(vs.offset + 4 * Fs, Ms.shadowDirection[Fs], !0)
+    function ws(ss, Cs) {
+      const ts = new DataView(ss, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Hs),
+        [ks, os, Es, Ps, Os, zs] = fs;
+      ts.setFloat32(ks.offset, Cs.seconds, !0), ts.setUint32(os.offset, Cs.lit ? 1 : 0, !0);
+      for (let hs = 0; hs < 3; hs++) ts.setInt32(Es.offset + 4 * hs, Cs.renderOffset[hs], !0), ts.setFloat32(Ps.offset + 4 * hs, Cs.sunDirection[hs], !0), ts.setFloat32(Os.offset + 4 * hs, Cs.eyePosition[hs], !0), ts.setFloat32(zs.offset + 4 * hs, Cs.shadowDirection[hs], !0)
     }
 
-    function Gs(ss) {
-      const Ms = new Uint32Array(Math.max(1, ss.length));
-      return ss.forEach(((ss, qs) => {
+    function Xs(ss) {
+      const Cs = new Uint32Array(Math.max(1, ss.length));
+      return ss.forEach(((ss, ts) => {
         let {
-          id: Ps,
-          rotation: as
+          id: ks,
+          rotation: os
         } = ss;
-        Ms[qs] = 65535 & Ps | (3 & as) << 16
-      })), Ms
+        Cs[ts] = 65535 & ks | (3 & os) << 16
+      })), Cs
     }
-    const Zs = {
+    const As = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  8346: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps,
-      c: () => Ys,
-      e: () => bs,
-      f: () => as,
-      j: () => Fs,
-      n: () => zs,
-      q: () => gs,
-      s: () => vs
+  8576: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks,
+      h: () => Es,
+      l: () => Ps,
+      m: () => os,
+      o: () => hs,
+      p: () => ps,
+      t: () => Os,
+      x: () => zs
     });
-    const Ps = ["terrain", "liquid", "model", "sky"],
-      as = "bloxdSkyLight",
-      Ys = "bloxdSky",
-      bs = "bloxdDefaultSkyLight";
+    const ks = ["terrain", "liquid", "model", "sky"],
+      os = "bloxdSkyLight",
+      Es = "bloxdSky",
+      Ps = "bloxdDefaultSkyLight";
 
-    function gs() {
+    function Os() {
       const ss = [];
-      for (const Ms of [!1, !0])
-        for (const qs of Ps) ss.push({
-          strict: Ms,
-          program: qs
+      for (const Cs of [!1, !0])
+        for (const ts of ks) ss.push({
+          strict: Cs,
+          program: ts
         });
       return ss
     }
 
-    function vs(ss) {
+    function zs(ss) {
       return `${ss.strict?"strict":"allow"}.${ss.program}`
     }
 
-    function Fs(ss) {
+    function hs(ss) {
       return !ss.hooks.vertex && !ss.hooks.surface && !ss.hooks.light
     }
 
-    function zs(ss, Ms) {
-      return "off" !== Ms && (null === ss || ss.some((ss => ss.key.strict === ("strict" === Ms) && !Fs(ss))))
+    function ps(ss, Cs) {
+      return "off" !== Cs && (null === ss || ss.some((ss => ss.key.strict === ("strict" === Cs) && !hs(ss))))
     }
   },
-  56002: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      SHADER_PACK_INPUTS_BINDING: () => Ys.b,
-      SHADER_PACK_INPUTS_GROUP: () => Ys.c,
-      SHADER_PACK_INPUTS_SIZE: () => Ys.d,
-      SHADER_PACK_INPUTS_VAR: () => Ys.f,
-      SHADER_PACK_MODES: () => Ys.g,
-      SHADER_PACK_NOISE_BINDINGS: () => Ys.h,
-      SHADER_PACK_NOISE_SIZE: () => Ys.l,
-      SHADER_PACK_PROGRAMS: () => Ps.b,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => Ys.n,
-      SHADER_PACK_SKY_BINDINGS: () => Ys.q,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Ys.u,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Ys.v,
-      SHADER_PACK_TEXTURES_BINDING: () => Ys.z,
-      SKY_ACCESSOR: () => Ps.c,
-      SKY_DEFAULT_ACCESSOR: () => Ps.e,
-      SKY_HOOK: () => Ps.f,
-      encodeTextureLayers: () => Ys.B,
-      flattenVariants: () => as.e,
-      isVariantOff: () => Ps.j,
-      packRunsIn: () => Ps.n,
-      shaderPackInputsWgsl: () => Ys.C,
-      shaderPackNoiseTexels: () => Ys.E,
-      shaderPackVariantKeys: () => Ps.q,
-      variantKeyId: () => Ps.s,
-      writeShaderPackInputs: () => Ys.I
+  55955: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      SHADER_PACK_INPUTS_BINDING: () => Es.b,
+      SHADER_PACK_INPUTS_GROUP: () => Es.e,
+      SHADER_PACK_INPUTS_SIZE: () => Es.f,
+      SHADER_PACK_INPUTS_VAR: () => Es.g,
+      SHADER_PACK_MODES: () => Es.h,
+      SHADER_PACK_NOISE_BINDINGS: () => Es.i,
+      SHADER_PACK_NOISE_SIZE: () => Es.k,
+      SHADER_PACK_PROGRAMS: () => ks.e,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => Es.n,
+      SHADER_PACK_SKY_BINDINGS: () => Es.p,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Es.q,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Es.s,
+      SHADER_PACK_TEXTURES_BINDING: () => Es.t,
+      SKY_ACCESSOR: () => ks.h,
+      SKY_DEFAULT_ACCESSOR: () => ks.l,
+      SKY_HOOK: () => ks.m,
+      encodeTextureLayers: () => Es.w,
+      flattenVariants: () => os.b,
+      isVariantOff: () => ks.o,
+      packRunsIn: () => ks.p,
+      shaderPackInputsWgsl: () => Es.A,
+      shaderPackNoiseTexels: () => Es.E,
+      shaderPackVariantKeys: () => ks.t,
+      variantKeyId: () => ks.x,
+      writeShaderPackInputs: () => Es.I
     });
-    var Ps = qs(8346),
-      as = qs(8342),
-      Ys = qs(39036)
+    var ks = ts(8576),
+      os = ts(8570),
+      Es = ts(39193)
   }
 };
 Object.freeze(modules);

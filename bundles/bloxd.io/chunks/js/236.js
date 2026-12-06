@@ -1,36 +1,36 @@
 export const id = 236;
 export const ids = [236];
 export const modules = {
-  36240: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      CAPPED_COUNTS_VISIT_CAP: () => Ys,
-      reportCappedWasmFailure: () => vs,
-      reportUncappedWasmFailure: () => gs,
-      reportWasmCrash: () => as,
-      reportWasmFailure: () => bs
+  36312: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      CAPPED_COUNTS_VISIT_CAP: () => Es,
+      reportCappedWasmFailure: () => zs,
+      reportUncappedWasmFailure: () => Os,
+      reportWasmCrash: () => os,
+      reportWasmFailure: () => Ps
     });
-    var Ps = qs(2168);
+    var ks = ts(2126);
 
-    function as(ss) {
-      (0, Ps.reportClientError)("wasm_load", ss.message, ss.code)
+    function os(ss) {
+      (0, ks.reportClientError)("wasm_load", ss.message, ss.code)
     }
-    const Ys = Ps.MAX_ERRORS_PER_VISIT - 4;
+    const Es = ks.MAX_ERRORS_PER_VISIT - 4;
 
-    function bs(ss, Ms, qs, as) {
-      (0, Ps.reportClientError)(ss, Ms, qs, !1, Ps.MAX_ERRORS_PER_VISIT, {
-        context: as
+    function Ps(ss, Cs, ts, os) {
+      (0, ks.reportClientError)(ss, Cs, ts, !1, ks.MAX_ERRORS_PER_VISIT, {
+        context: os
       })
     }
 
-    function gs(ss, Ms, qs, as) {
-      (0, Ps.reportClientError)(ss, Ms, qs, !1, 1 / 0, {
-        context: as
+    function Os(ss, Cs, ts, os) {
+      (0, ks.reportClientError)(ss, Cs, ts, !1, 1 / 0, {
+        context: os
       })
     }
 
-    function vs(ss, Ms, qs, as) {
-      (0, Ps.reportClientError)(ss, Ms, qs, !1, Ys, {
-        context: as
+    function zs(ss, Cs, ts, os) {
+      (0, ks.reportClientError)(ss, Cs, ts, !1, Es, {
+        context: os
       })
     }
   }

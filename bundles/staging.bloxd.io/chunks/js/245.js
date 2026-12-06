@@ -1,133 +1,133 @@
 export const id = 245;
 export const ids = [245, 271];
 export const modules = {
-  38722: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      capturePreviewPicture: () => es,
-      holdPreviewsLow: () => bs.g,
-      openLiveFigure: () => Cs,
-      pageRenderBackend: () => Ls.D,
-      rasterNametag: () => Vs
+  38876: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      capturePreviewPicture: () => Zs,
+      holdPreviewsLow: () => Ps.d,
+      openLiveFigure: () => rs,
+      pageRenderBackend: () => Rs.C,
+      rasterNametag: () => ds
     });
-    var Ps = qs(789),
-      as = qs(4016),
-      Ys = qs(36498),
-      bs = qs(38728),
-      gs = qs(38730),
-      vs = qs(4323),
-      Fs = qs(38738),
-      zs = qs(38740),
-      Xs = qs(38841),
-      ds = qs(5295);
-    var os = qs(5311);
-    const Bs = new(qs(38880).c)(new URL(qs.p + qs.u(43), qs.b), {
+    var ks = ts(727),
+      os = ts(4059),
+      Es = ts(36597),
+      Ps = ts(38883),
+      Os = ts(38885),
+      zs = ts(4400),
+      hs = ts(38888),
+      ps = ts(38896),
+      xs = ts(38998),
+      Ds = ts(5396);
+    var qs = ts(5403);
+    const fs = new(ts(39039).d)(new URL(ts.p + ts.u(43), ts.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var Os = qs(1191),
-      is = qs(90);
-    const Ds = 3e4,
-      ts = 1e4;
-    let Gs = null,
-      Zs = !1,
-      Us = 0;
-    const Qs = new Map;
-    const Ws = !1;
+    var Hs = ts(1170),
+      Ts = ts(91);
+    const Ms = 3e4,
+      ws = 1e4;
+    let Xs = null,
+      As = !1,
+      Ss = 0;
+    const us = new Map;
+    const ns = !1;
 
-    function Es() {
-      return !Zs && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, is.isWebKit)()
+    function vs() {
+      return !As && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, Ts.isWebKit)()
     }
 
-    function cs(ss) {
-      var Ms;
-      Zs || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ss}`), Zs = !0, null === (Ms = Gs) || void 0 === Ms || Ms.then((ss => {
+    function ls(ss) {
+      var Cs;
+      As || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ss}`), As = !0, null === (Cs = Xs) || void 0 === Cs || Cs.then((ss => {
         ss.terminate()
-      }), (() => {})), Gs = null;
-      for (const qs of Qs.values()) qs("failed");
-      Qs.clear()
+      }), (() => {})), Xs = null;
+      for (const ts of us.values()) ts("failed");
+      us.clear()
     }
 
-    function Ss() {
-      return Gs ??= (async () => {
+    function Vs() {
+      return Xs ??= (async () => {
         const ss = await async function() {
-          return await Bs.ready(), Bs.start()
-        }(), Ms = new Promise(((Ms, qs) => {
-          ss.onmessage = qs => {
-            var Ps;
+          return await fs.ready(), fs.start()
+        }(), Cs = new Promise(((Cs, ts) => {
+          ss.onmessage = ts => {
+            var ks;
             let {
-              data: as
-            } = qs;
-            "started" !== as.type ? "failed" !== as.type ? (null === (Ps = Qs.get(as.id)) || void 0 === Ps || Ps(as.url), Qs.delete(as.id)) : cs(`failed a picture (${as.message})`) : Ms(ss)
+              data: os
+            } = ts;
+            "started" !== os.type ? "failed" !== os.type ? (null === (ks = us.get(os.id)) || void 0 === ks || ks(os.url), us.delete(os.id)) : ls(`failed a picture (${os.message})`) : Cs(ss)
           }, ss.onerror = ss => {
             ss.preventDefault();
-            const Ms = ss.message || "its script did not load or run";
-            cs(`stopped (${Ms})`), qs(new Error(Ms))
+            const Cs = ss.message || "its script did not load or run";
+            ls(`stopped (${Cs})`), ts(new Error(Cs))
           }
         }));
-        return (0, Os.l)(Ms, Ds, `did not start in ${Ds/1e3} s`).catch((Ms => {
-          throw ss.terminate(), Ms
+        return (0, Hs.k)(Cs, Ms, `did not start in ${Ms/1e3} s`).catch((Cs => {
+          throw ss.terminate(), Cs
         }))
-      })(), Gs
+      })(), Xs
     }
-    const ps = 480,
-      Hs = {
+    const Gs = 480,
+      as = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function Ks(ss, Ms) {
+    function Fs(ss, Cs) {
       try {
         performance.measure(ss, {
-          start: Ms,
+          start: Cs,
           end: performance.now()
         })
       } catch {}
     }
 
-    function ns(ss) {
-      const Ms = Math.min(ss.width, Math.round(ss.height * ds.f));
+    function Bs(ss) {
+      const Cs = Math.min(ss.width, Math.round(ss.height * Ds.g));
       return {
         canvas: ss,
-        x: Math.round((ss.width - Ms) / 2),
-        width: Ms
+        x: Math.round((ss.width - Cs) / 2),
+        width: Cs
       }
     }
 
-    function Is(ss, Ms, qs, Ps) {
-      return new Promise((as => {
-        let Ys = !1;
-        const gs = Ps => {
-          (0, bs.c)((() => {
-            if (!Ms() || !ss.isConnected) return void as();
-            const bs = ns(ss),
-              vs = ks(bs);
-            if (null === vs) return void as();
-            if ("uz" === qs.wanted(vs.height)) return qs.uz(), void as();
-            const Fs = (0, os.n)(),
-              zs = () => {
-                Ps > 1 && Ms() ? gs(Ps - 1) : as()
+    function bs(ss, Cs, ts, ks) {
+      return new Promise((os => {
+        let Es = !1;
+        const Os = ks => {
+          (0, Ps.b)((() => {
+            if (!Cs() || !ss.isConnected) return void os();
+            const Ps = Bs(ss),
+              zs = cs(Ps);
+            if (null === zs) return void os();
+            if ("Gx" === ts.wanted(zs.height)) return ts.Gx(), void os();
+            const hs = (0, qs.r)(),
+              ps = () => {
+                ks > 1 && Cs() ? Os(ks - 1) : os()
               },
-              Xs = ss => {
-                const Ms = performance.now();
-                qs.taken(ss, vs.height, Fs), Ks(Hs.keep, Ms)
+              xs = ss => {
+                const Cs = performance.now();
+                ts.taken(ss, zs.height, hs), Fs(as.keep, Cs)
               },
-              ds = performance.now(),
-              Bs = !Ys && Ws && Es() ? function(ss, Ms) {
+              Ds = performance.now(),
+              fs = !Es && ns && vs() ? function(ss, Cs) {
                 const {
-                  canvas: qs,
-                  x: Ps,
-                  width: as
+                  canvas: ts,
+                  x: ks,
+                  width: os
                 } = ss;
                 try {
-                  if ((0, is.isBlink)()) {
+                  if ((0, Ts.isBlink)()) {
                     const ss = {
-                      resizeWidth: Ms.width,
-                      resizeHeight: Ms.height,
+                      resizeWidth: Cs.width,
+                      resizeHeight: Cs.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(qs, Ps, 0, as, qs.height, ss).then((ss => ({
+                    return createImageBitmap(ts, ks, 0, os, ts.height, ss).then((ss => ({
                       bitmap: ss,
                       crop: {
                         x: 0,
@@ -135,348 +135,348 @@ export const modules = {
                       }
                     })))
                   }
-                  return createImageBitmap(qs).then((ss => ({
+                  return createImageBitmap(ts).then((ss => ({
                     bitmap: ss,
                     crop: {
-                      x: Ps,
-                      width: as
+                      x: ks,
+                      width: os
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(bs, vs) : null;
-            if (null === Bs) {
-              const ss = xs(bs);
-              return Ks(Hs.page, ds), null === ss ? void zs() : (Xs(ss), void as())
+              }(Ps, zs) : null;
+            if (null === fs) {
+              const ss = Ks(Ps);
+              return Fs(as.page, Ds), null === ss ? void ps() : (xs(ss), void os())
             }
-            Ks(Hs.snapshot, ds);
+            Fs(as.snapshot, Ds);
             (async () => {
               let ss;
               try {
-                ss = await Bs
+                ss = await fs
               } catch {
-                return Ys = !0, void zs()
+                return Es = !0, void ps()
               }
-              const Ms = await async function(ss, Ms, qs, Ps) {
-                let as = null;
-                if (!Zs) try {
-                  as = await Ss()
-                } catch (Fs) {
-                  cs(`did not start (${String(Fs)})`)
+              const Cs = await async function(ss, Cs, ts, ks) {
+                let os = null;
+                if (!As) try {
+                  os = await Vs()
+                } catch (hs) {
+                  ls(`did not start (${String(hs)})`)
                 }
-                if (null === as || Zs) return ss.close(), "failed";
-                const Ys = ++Us,
-                  bs = new Promise((ss => {
-                    Qs.set(Ys, ss)
+                if (null === os || As) return ss.close(), "failed";
+                const Es = ++Ss,
+                  Ps = new Promise((ss => {
+                    us.set(Es, ss)
                   })),
-                  gs = {
+                  Os = {
                     type: "picture",
-                    id: Ys,
+                    id: Es,
                     bitmap: ss,
-                    crop: Ms,
-                    width: qs,
-                    height: Ps
+                    crop: Cs,
+                    width: ts,
+                    height: ks
                   };
                 try {
-                  as.postMessage(gs, [ss])
-                } catch (Fs) {
-                  return Qs.delete(Ys), ss.close(), cs(`refused a picture (${String(Fs)})`), "failed"
+                  os.postMessage(Os, [ss])
+                } catch (hs) {
+                  return us.delete(Es), ss.close(), ls(`refused a picture (${String(hs)})`), "failed"
                 }
-                const vs = `did not answer in ${ts/1e3} s`;
-                return (0, Os.l)(bs, ts, vs).catch((() => (cs(vs), "failed")))
-              }(ss.bitmap, ss.crop, vs.width, vs.height).catch((() => "failed"));
-              Ks(Hs.worker, ds), null !== Ms && "failed" !== Ms ? (Xs(Ms), as()) : zs()
+                const zs = `did not answer in ${ws/1e3} s`;
+                return (0, Hs.k)(Ps, ws, zs).catch((() => (ls(zs), "failed")))
+              }(ss.bitmap, ss.crop, zs.width, zs.height).catch((() => "failed"));
+              Fs(as.worker, Ds), null !== Cs && "failed" !== Cs ? (xs(Cs), os()) : ps()
             })()
           }))
         };
-        gs(Ps)
+        Os(ks)
       }))
     }
 
-    function ks(ss) {
+    function cs(ss) {
       let {
-        canvas: Ms,
-        width: qs
+        canvas: Cs,
+        width: ts
       } = ss;
-      if (0 === qs || 0 === Ms.height) return null;
-      const Ps = Math.min(1, ps / Ms.height);
+      if (0 === ts || 0 === Cs.height) return null;
+      const ks = Math.min(1, Gs / Cs.height);
       return {
-        width: Math.max(1, Math.round(qs * Ps)),
-        height: Math.max(1, Math.round(Ms.height * Ps))
+        width: Math.max(1, Math.round(ts * ks)),
+        height: Math.max(1, Math.round(Cs.height * ks))
       }
     }
 
-    function xs(ss) {
-      const Ms = ks(ss);
-      if (null === Ms) return null;
+    function Ks(ss) {
+      const Cs = cs(ss);
+      if (null === Cs) return null;
       const {
-        canvas: qs,
-        x: Ps,
-        width: as
-      } = ss, Ys = document.createElement("canvas");
-      Ys.width = Ms.width, Ys.height = Ms.height;
-      const bs = Ys.getContext("2d", {
+        canvas: ts,
+        x: ks,
+        width: os
+      } = ss, Es = document.createElement("canvas");
+      Es.width = Cs.width, Es.height = Cs.height;
+      const Ps = Es.getContext("2d", {
         willReadFrequently: !0
       });
-      return bs ? (bs.drawImage(qs, Ps, 0, as, qs.height, 0, 0, Ys.width, Ys.height), function(ss) {
-        for (let Ms = 3; Ms < ss.length; Ms += 4)
-          if (0 !== ss[Ms]) return !0;
+      return Ps ? (Ps.drawImage(ts, ks, 0, os, ts.height, 0, 0, Es.width, Es.height), function(ss) {
+        for (let Cs = 3; Cs < ss.length; Cs += 4)
+          if (0 !== ss[Cs]) return !0;
         return !1
-      }(bs.getImageData(0, 0, Ys.width, Ys.height).data) ? Ys.toDataURL("image/webp", .85) : null) : null
+      }(Ps.getImageData(0, 0, Es.width, Es.height).data) ? Es.toDataURL("image/webp", .85) : null) : null
     }
-    var Ls = qs(38888);
-    const Ts = 16,
-      ls = {
+    var Rs = ts(39042);
+    const Ls = 16,
+      gs = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: bs.y
+        skip: Ps.x
       },
-      As = 30,
-      fs = 1e4,
-      Rs = gs.e * ds.f / ds.b,
-      ys = 40;
+      Us = 30,
+      ys = 1e4,
+      Ws = Os.e * Ds.g / Ds.d,
+      is = 40;
 
-    function Cs(ss, Ms, qs, Fs) {
-      const zs = Ys.h.openCharacter(ss, "player");
-      let Xs = !1,
-        ds = !1,
-        os = null,
-        Bs = {
-          alpha: Ys.c.player.yaw,
-          beta: Ys.c.player.pitch
+    function rs(ss, Cs, ts, hs) {
+      const ps = Es.g.openCharacter(ss, "player");
+      let xs = !1,
+        Ds = !1,
+        qs = null,
+        fs = {
+          alpha: Es.d.player.yaw,
+          beta: Es.d.player.pitch
         };
-      let Os = null,
-        is = null;
-      const Ds = async () => {
-        const ss = zs.dev.canvas(),
-          Ms = await (Ps = () => ss.isConnected && function(ss) {
-            const Ms = Ns(ns(ss), Ts);
-            return null !== Ms && us(Ms.pixels)
-          }(ss), as = bs.c, Ys = () => !Xs && zs.isReady(), gs = ls, new Promise((ss => {
-            let Ms = Number.NEGATIVE_INFINITY;
-            const qs = () => {
-              as((() => {
+      let Hs = null,
+        Ts = null;
+      const Ms = async () => {
+        const ss = ps.dev.canvas(),
+          Cs = await (ks = () => ss.isConnected && function(ss) {
+            const Cs = Is(Bs(ss), Ls);
+            return null !== Cs && Ys(Cs.pixels)
+          }(ss), os = Ps.b, Es = () => !xs && ps.isReady(), Os = gs, new Promise((ss => {
+            let Cs = Number.NEGATIVE_INFINITY;
+            const ts = () => {
+              os((() => {
                 try {
-                  if (!Ys()) return void ss(!1);
-                  if (gs.skip()) return void ss(!0);
-                  const as = gs.now();
-                  if (as - Ms >= gs.minGapMs && (Ms = as, Ps())) return void ss(!0);
-                  qs()
-                } catch (as) {
-                  console.warn("[loading-character] couldn't read a figure's frame", as), ss(!1)
+                  if (!Es()) return void ss(!1);
+                  if (Os.skip()) return void ss(!0);
+                  const os = Os.now();
+                  if (os - Cs >= Os.minGapMs && (Cs = os, ks())) return void ss(!0);
+                  ts()
+                } catch (os) {
+                  console.warn("[loading-character] couldn't read a figure's frame", os), ss(!1)
                 }
               }))
             };
-            qs()
+            ts()
           })));
-        var Ps, as, Ys, gs;
-        return !Ms || Xs || ds || (ds = !0, qs(!0)), Ms
+        var ks, os, Es, Os;
+        return !Cs || xs || Ds || (Ds = !0, ts(!0)), Cs
       };
-      return zs.ready.then((() => {
-        if (Xs) return !1;
-        for (const bs of Ps.t) {
+      return ps.ready.then((() => {
+        if (xs) return !1;
+        for (const Ps of ks.z) {
           var ss;
-          zs.setCosmetic(bs, null !== (ss = Ms.cosmetics[bs]) && void 0 !== ss ? ss : (0, as.e)(bs))
+          ps.setCosmetic(Ps, null !== (ss = Cs.cosmetics[Ps]) && void 0 !== ss ? ss : (0, os.e)(Ps))
         }
-        const qs = Promise.all(Ps.t.map((ss => zs.untilDrawn(ss)))).then((() => !0)),
-          Ys = new Promise((ss => {
+        const ts = Promise.all(ks.z.map((ss => ps.untilDrawn(ss)))).then((() => !0)),
+          Es = new Promise((ss => {
             setTimeout((() => {
-              (0, bs.c)((() => {
+              (0, Ps.b)((() => {
                 ss(!1)
               }))
-            }), fs)
+            }), ys)
           }));
-        return Promise.race([qs, Ys])
+        return Promise.race([ts, Es])
       })).then((async ss => {
-        if (!Xs && zs.isReady() && await Ds() && ss) return Is(zs.dev.canvas(), (() => !Xs && zs.isReady()), Fs, As)
+        if (!xs && ps.isReady() && await Ms() && ss) return bs(ps.dev.canvas(), (() => !xs && ps.isReady()), hs, Us)
       })).catch((ss => {
         console.warn("[loading-character] a figure couldn't draw", ss)
       })), {
-        resize: (ss, Ms) => {
-          const Ps = (0, gs.h)(ss, Ms, window.devicePixelRatio, void 0, Rs),
-            as = null !== os && (os[0] !== Ps[0] || os[1] !== Ps[1]);
-          os = Ps, zs.resize(ss, Ms, Rs), as && ds && (ds = !1, qs(!1), Ds())
+        resize: (ss, Cs) => {
+          const ks = (0, Os.g)(ss, Cs, window.devicePixelRatio, void 0, Ws),
+            os = null !== qs && (qs[0] !== ks[0] || qs[1] !== ks[1]);
+          qs = ks, ps.resize(ss, Cs, Ws), os && Ds && (Ds = !1, ts(!1), Ms())
         },
-        turn: (ss, Ms) => {
-          !Xs && zs.isReady() && ((ss, Ms) => {
-            Bs = (0, vs.g)(Bs, ss, Ms), zs.setOrbit({
-              yaw: Bs.alpha,
-              pitch: Bs.beta
+        turn: (ss, Cs) => {
+          !xs && ps.isReady() && ((ss, Cs) => {
+            fs = (0, zs.h)(fs, ss, Cs), ps.setOrbit({
+              yaw: fs.alpha,
+              pitch: fs.beta
             })
-          })(ss, Ms)
+          })(ss, Cs)
         },
         readHitMask: () => {
           var ss;
-          null === (ss = is) || void 0 === ss || ss();
-          const Ms = ss => {
-            is = (0, bs.c)((() => {
-              is = null;
-              const qs = zs.dev.canvas(),
-                Ps = !Xs && zs.isReady() && qs.isConnected ? function(ss) {
-                  const Ms = Ns({
+          null === (ss = Ts) || void 0 === ss || ss();
+          const Cs = ss => {
+            Ts = (0, Ps.b)((() => {
+              Ts = null;
+              const ts = ps.dev.canvas(),
+                ks = !xs && ps.isReady() && ts.isConnected ? function(ss) {
+                  const Cs = Is({
                     canvas: ss,
                     x: 0,
                     width: ss.width
-                  }, ys);
-                  if (null === Ms || !us(Ms.pixels)) return null;
-                  const qs = new Uint8Array(Ms.cols * Ms.rows);
-                  for (let Ps = 0; Ps < qs.length; Ps++) qs[Ps] = 0 !== Ms.pixels[4 * Ps + 3] ? 1 : 0;
+                  }, is);
+                  if (null === Cs || !Ys(Cs.pixels)) return null;
+                  const ts = new Uint8Array(Cs.cols * Cs.rows);
+                  for (let ks = 0; ks < ts.length; ks++) ts[ks] = 0 !== Cs.pixels[4 * ks + 3] ? 1 : 0;
                   return {
-                    cols: Ms.cols,
-                    rows: Ms.rows,
-                    drawn: qs
+                    cols: Cs.cols,
+                    rows: Cs.rows,
+                    drawn: ts
                   }
-                }(qs) : null;
-              null !== Ps ? Os = Ps : ss > 1 && !Xs && Ms(ss - 1)
+                }(ts) : null;
+              null !== ks ? Hs = ks : ss > 1 && !xs && Cs(ss - 1)
             }))
           };
-          Ms(As)
+          Cs(Us)
         },
-        hitMask: () => Os,
+        hitMask: () => Hs,
         close: () => {
           var ss;
-          Xs = !0, null === (ss = is) || void 0 === ss || ss(), zs.close()
+          xs = !0, null === (ss = Ts) || void 0 === ss || ss(), ps.close()
         }
       }
     }
 
-    function es(ss, Ms) {
-      return new Promise((qs => {
-        const Ps = as => {
-          (0, bs.c)((() => {
-            if (!Ms()) return void qs(null);
-            const Ys = ss.isConnected ? xs(ns(ss)) : null;
-            null !== Ys || as <= 1 || !ss.isConnected ? qs(Ys) : Ps(as - 1)
+    function Zs(ss, Cs) {
+      return new Promise((ts => {
+        const ks = os => {
+          (0, Ps.b)((() => {
+            if (!Cs()) return void ts(null);
+            const Es = ss.isConnected ? Ks(Bs(ss)) : null;
+            null !== Es || os <= 1 || !ss.isConnected ? ts(Es) : ks(os - 1)
           }))
         };
-        Ps(As)
+        ks(Us)
       }))
     }
-    let hs = null;
+    let Qs = null;
 
-    function Ns(ss, Ms) {
+    function Is(ss, Cs) {
       let {
-        canvas: qs,
-        x: Ps,
-        width: as
+        canvas: ts,
+        x: ks,
+        width: os
       } = ss;
-      if (0 === as || 0 === qs.height) return null;
-      if (hs ??= document.createElement("canvas").getContext("2d", {
+      if (0 === os || 0 === ts.height) return null;
+      if (Qs ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === hs) return null;
-      const Ys = hs.canvas;
-      Ys.height = Math.min(qs.height, Ms), Ys.width = Math.max(1, Math.round(as * Ys.height / qs.height));
-      const bs = hs;
-      return bs.imageSmoothingQuality = "high", bs.drawImage(qs, Ps, 0, as, qs.height, 0, 0, Ys.width, Ys.height), {
-        cols: Ys.width,
-        rows: Ys.height,
-        pixels: bs.getImageData(0, 0, Ys.width, Ys.height).data
+        }), null === Qs) return null;
+      const Es = Qs.canvas;
+      Es.height = Math.min(ts.height, Cs), Es.width = Math.max(1, Math.round(os * Es.height / ts.height));
+      const Ps = Qs;
+      return Ps.imageSmoothingQuality = "high", Ps.drawImage(ts, ks, 0, os, ts.height, 0, 0, Es.width, Es.height), {
+        cols: Es.width,
+        rows: Es.height,
+        pixels: Ps.getImageData(0, 0, Es.width, Es.height).data
       }
     }
 
-    function us(ss) {
-      for (let Ms = 3; Ms < ss.length; Ms += 4)
-        if (0 !== ss[Ms]) return !0;
+    function Ys(ss) {
+      for (let Cs = 3; Cs < ss.length; Cs += 4)
+        if (0 !== ss[Cs]) return !0;
       return !1
     }
-    async function Vs(ss) {
-      var Ms;
-      await Xs.l.load();
-      const qs = {
+    async function ds(ss) {
+      var Cs;
+      await xs.k.load();
+      const ts = {
           name: ss.name,
           info: null,
-          colour: null !== (Ms = ss.nameColour) && void 0 !== Ms ? Ms : "default",
+          colour: null !== (Cs = ss.nameColour) && void 0 !== Cs ? Cs : "default",
           ranks: ss.ranks,
           effects: [],
           health: null,
-          Qz: null,
+          kx: null,
           hideNameSeed: null,
           player: !ss.isYou && void 0 === ss.relation
         },
-        Ps = document.createElement("canvas");
-      Ps.getContext("2d", {
+        ks = document.createElement("canvas");
+      ks.getContext("2d", {
         willReadFrequently: !0
       });
-      const [as, Ys] = (0, zs.d)((0, zs.h)(Fs.b.Nametag, qs), Ps, !0);
-      return 0 === as || 0 === Ys ? null : {
-        src: Ps.toDataURL("image/png"),
-        width: as,
-        height: Ys
+      const [os, Es] = (0, ps.b)((0, ps.e)(hs.c.Nametag, ts), ks, !0);
+      return 0 === os || 0 === Es ? null : {
+        src: ks.toDataURL("image/png"),
+        width: os,
+        height: Es
       }
     }
   },
-  36511: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys
+  36610: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es
     });
-    const Ps = {
+    const ks = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      as = {
-        ...Ps,
+      os = {
+        ...ks,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      Ys = {
-        player: Ps,
-        store: as,
+      Es = {
+        player: ks,
+        store: os,
         showcase: {
-          ...as,
+          ...os,
           target: [0, 1.9, 0]
         }
       }
   },
-  36505: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as.b,
-      e: () => Ys,
-      g: () => Fs
+  36605: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => os.d,
+      d: () => Es,
+      e: () => hs
     });
-    var Ps = qs(1900),
-      as = qs(36511);
+    var ks = ts(1902),
+      os = ts(36610);
 
-    function Ys(ss) {
-      var Ms;
+    function Es(ss) {
+      var Cs;
       return {
-        ...as.b.store,
-        yaw: as.b.store.yaw + (null !== (Ms = Ps.b[ss].previewYaw) && void 0 !== Ms ? Ms : 0)
+        ...os.d.store,
+        yaw: os.d.store.yaw + (null !== (Cs = ks.d[ss].previewYaw) && void 0 !== Cs ? Cs : 0)
       }
     }
 
-    function bs(ss, Ms) {
-      ss instanceof Promise ? ss.then(Ms).catch((ss => {
+    function Ps(ss, Cs) {
+      ss instanceof Promise ? ss.then(Cs).catch((ss => {
         console.error("Couldn't open the preview", ss)
-      })) : Ms(ss)
+      })) : Cs(ss)
     }
-    class gs {
+    class Os {
       constructor(ss) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, bs(ss, (ss => {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Ps(ss, (ss => {
           this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(this.size.width, this.size.height), null !== this.view && ss.show(this.view))
         }))
       }
       show(ss) {
-        var Ms;
-        this.view = ss, null === (Ms = this.opened) || void 0 === Ms || Ms.show(ss)
+        var Cs;
+        this.view = ss, null === (Cs = this.opened) || void 0 === Cs || Cs.show(ss)
       }
-      resize(ss, Ms) {
-        var qs;
+      resize(ss, Cs) {
+        var ts;
         this.size = {
           width: ss,
-          height: Ms
-        }, null === (qs = this.opened) || void 0 === qs || qs.resize(ss, Ms)
+          height: Cs
+        }, null === (ts = this.opened) || void 0 === ts || ts.resize(ss, Cs)
       }
       close() {
         var ss;
         this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    class vs {
+    class zs {
       constructor(ss) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(ss).then((ss => ss.ready)), bs(ss, (ss => {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(ss).then((ss => ss.ready)), Ps(ss, (ss => {
           this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(...this.size))
         }))
       }
@@ -484,43 +484,43 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var ss, Ms;
-        return null !== (ss = null === (Ms = this.opened) || void 0 === Ms ? void 0 : Ms.isReady()) && void 0 !== ss && ss
+        var ss, Cs;
+        return null !== (ss = null === (Cs = this.opened) || void 0 === Cs ? void 0 : Cs.isReady()) && void 0 !== ss && ss
       }
-      setCosmetic(ss, Ms) {
-        var qs;
-        null === (qs = this.opened) || void 0 === qs || qs.setCosmetic(ss, Ms)
+      setCosmetic(ss, Cs) {
+        var ts;
+        null === (ts = this.opened) || void 0 === ts || ts.setCosmetic(ss, Cs)
       }
       setNametag(ss) {
-        var Ms;
-        null === (Ms = this.opened) || void 0 === Ms || Ms.setNametag(ss)
+        var Cs;
+        null === (Cs = this.opened) || void 0 === Cs || Cs.setNametag(ss)
       }
       playEmote(ss) {
-        var Ms;
-        null === (Ms = this.opened) || void 0 === Ms || Ms.playEmote(ss)
+        var Cs;
+        null === (Cs = this.opened) || void 0 === Cs || Cs.playEmote(ss)
       }
       setOrbit(ss) {
-        var Ms;
-        null === (Ms = this.opened) || void 0 === Ms || Ms.setOrbit(ss)
+        var Cs;
+        null === (Cs = this.opened) || void 0 === Cs || Cs.setOrbit(ss)
       }
       resetCamera() {
         var ss;
         null === (ss = this.opened) || void 0 === ss || ss.resetCamera()
       }
       async untilDrawn(ss) {
-        var Ms;
-        await this.ready, await (null === (Ms = this.opened) || void 0 === Ms ? void 0 : Ms.untilDrawn(ss))
+        var Cs;
+        await this.ready, await (null === (Cs = this.opened) || void 0 === Cs ? void 0 : Cs.untilDrawn(ss))
       }
       resize() {
-        for (var ss, Ms = arguments.length, qs = new Array(Ms), Ps = 0; Ps < Ms; Ps++) qs[Ps] = arguments[Ps];
-        this.size = qs, null === (ss = this.opened) || void 0 === ss || ss.resize(...qs)
+        for (var ss, Cs = arguments.length, ts = new Array(Cs), ks = 0; ks < Cs; ks++) ts[ks] = arguments[ks];
+        this.size = ts, null === (ss = this.opened) || void 0 === ss || ss.resize(...ts)
       }
       close() {
         var ss;
         this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    const Fs = new class {
+    const hs = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
@@ -538,13 +538,13 @@ export const modules = {
         return this.host
       }
       openMob(ss) {
-        return new gs(this.current().openMob(ss))
+        return new Os(this.current().openMob(ss))
       }
       openPet(ss) {
-        return new gs(this.current().openPet(ss))
+        return new Os(this.current().openPet(ss))
       }
       openMobLineup(ss) {
-        return new gs(this.current().openMobLineup(ss))
+        return new Os(this.current().openMobLineup(ss))
       }
       client() {
         return this.current().client
@@ -552,19 +552,19 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(ss, Ms) {
-        return new vs(this.current().openCharacter(ss, Ms))
+      openCharacter(ss, Cs) {
+        return new zs(this.current().openCharacter(ss, Cs))
       }
     }
   },
-  36498: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ps.c,
-      e: () => Ps.e,
-      h: () => Ps.g
+  36597: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks.b,
+      f: () => ks.d,
+      g: () => ks.e
     });
-    var Ps = qs(36505);
-    class as {
+    var ks = ts(36605);
+    class os {
       constructor(ss) {
         this.load = ss, this.loaded = null, this.loading = null
       }
@@ -574,120 +574,120 @@ export const modules = {
         })), this.loading.then(ss))
       }
     }
-    class Ys {
+    class Es {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new as((() => Promise.all([qs.e(92), qs.e(291), qs.e(290), qs.e(315), qs.e(123), qs.e(316), qs.e(96), qs.e(93), qs.e(97), qs.e(313), qs.e(94), qs.e(95), qs.e(323), qs.e(317), qs.e(322), qs.e(320), qs.e(312), qs.e(340), qs.e(287), qs.e(303), qs.e(318), qs.e(321), qs.e(99), qs.e(280), qs.e(122), qs.e(293), qs.e(224), qs.e(140), qs.e(98), qs.e(186)]).then((() => qs(44557))))), this.characterScene = new as((() => Promise.all([qs.e(92), qs.e(291), qs.e(290), qs.e(315), qs.e(123), qs.e(316), qs.e(96), qs.e(93), qs.e(97), qs.e(313), qs.e(94), qs.e(95), qs.e(323), qs.e(317), qs.e(322), qs.e(320), qs.e(312), qs.e(340), qs.e(176), qs.e(287), qs.e(303), qs.e(318), qs.e(321), qs.e(99), qs.e(242), qs.e(280), qs.e(122), qs.e(293), qs.e(224), qs.e(140), qs.e(269), qs.e(98), qs.e(304), qs.e(184)]).then((() => qs(44660)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new os((() => Promise.all([ts.e(92), ts.e(291), ts.e(290), ts.e(315), ts.e(123), ts.e(316), ts.e(96), ts.e(93), ts.e(97), ts.e(313), ts.e(94), ts.e(95), ts.e(323), ts.e(317), ts.e(322), ts.e(320), ts.e(312), ts.e(340), ts.e(287), ts.e(303), ts.e(318), ts.e(321), ts.e(99), ts.e(280), ts.e(122), ts.e(293), ts.e(224), ts.e(140), ts.e(98), ts.e(186)]).then((() => ts(44609))))), this.characterScene = new os((() => Promise.all([ts.e(92), ts.e(291), ts.e(290), ts.e(315), ts.e(123), ts.e(316), ts.e(96), ts.e(93), ts.e(97), ts.e(313), ts.e(94), ts.e(95), ts.e(323), ts.e(317), ts.e(322), ts.e(320), ts.e(312), ts.e(340), ts.e(176), ts.e(287), ts.e(303), ts.e(318), ts.e(321), ts.e(99), ts.e(242), ts.e(280), ts.e(122), ts.e(293), ts.e(224), ts.e(140), ts.e(269), ts.e(98), ts.e(304), ts.e(184)]).then((() => ts(44712)))))
       }
       openMob(ss) {
-        return this.mobScene.run((Ms => Ms.openMobPreview(ss)))
+        return this.mobScene.run((Cs => Cs.openMobPreview(ss)))
       }
       openPet(ss) {
-        return this.mobScene.run((Ms => Ms.openPetPreview(ss)))
+        return this.mobScene.run((Cs => Cs.openPetPreview(ss)))
       }
       openMobLineup(ss) {
-        return this.mobScene.run((Ms => Ms.openMobLineupPreview(ss)))
+        return this.mobScene.run((Cs => Cs.openMobLineupPreview(ss)))
       }
-      openCharacter(ss, Ms) {
-        return this.characterScene.run((qs => qs.openCharacterPreview(ss, Ms)))
+      openCharacter(ss, Cs) {
+        return this.characterScene.run((ts => ts.openCharacterPreview(ss, Cs)))
       }
     }
-    Ps.g.setDefaultHost((() => new Ys))
+    ks.e.setDefaultHost((() => new Es))
   },
-  38730: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ps,
-      h: () => Ys
+  38885: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks,
+      g: () => Es
     });
-    const Ps = 4e5,
-      as = 2;
+    const ks = 4e5,
+      os = 2;
 
-    function Ys(ss, Ms, qs) {
-      let [Ys, bs] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ss, Ms], gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ps, vs = Math.min(Number.isFinite(qs) && qs > 0 ? qs : 1, as);
-      const Fs = Math.max(0, Ys, ss) * Math.max(0, bs, Ms) * vs * vs;
-      return Fs > gs && (vs *= Math.sqrt(gs / Fs)), [Math.max(1, Math.floor(Math.max(0, ss) * vs)), Math.max(1, Math.floor(Math.max(0, Ms) * vs))]
+    function Es(ss, Cs, ts) {
+      let [Es, Ps] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ss, Cs], Os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ks, zs = Math.min(Number.isFinite(ts) && ts > 0 ? ts : 1, os);
+      const hs = Math.max(0, Es, ss) * Math.max(0, Ps, Cs) * zs * zs;
+      return hs > Os && (zs *= Math.sqrt(Os / hs)), [Math.max(1, Math.floor(Math.max(0, ss) * zs)), Math.max(1, Math.floor(Math.max(0, Cs) * zs))]
     }
   },
-  38728: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => is,
-      g: () => zs,
-      k: () => os,
-      o: () => Xs,
-      r: () => Ds,
-      t: () => Bs,
-      w: () => Os,
-      y: () => ds
+  38883: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ts,
+      d: () => ps,
+      h: () => qs,
+      l: () => xs,
+      n: () => Ms,
+      r: () => fs,
+      t: () => Hs,
+      x: () => Ds
     });
-    const Ps = 30,
-      as = 4;
-    let Ys = 0,
-      bs = !1,
-      gs = !1,
-      vs = Number.NEGATIVE_INFINITY,
-      Fs = [];
+    const ks = 30,
+      os = 4;
+    let Es = 0,
+      Ps = !1,
+      Os = !1,
+      zs = Number.NEGATIVE_INFINITY,
+      hs = [];
 
-    function zs() {
-      0 === Ys && (bs = !1, gs = !1), Ys++;
+    function ps() {
+      0 === Es && (Ps = !1, Os = !1), Es++;
       let ss = !1;
       return () => {
-        ss || (ss = !0, Ys--)
+        ss || (ss = !0, Es--)
       }
     }
 
-    function Xs(ss) {
-      ss && (gs = !0)
-    }
-
-    function ds() {
-      return gs
-    }
-
-    function os(ss) {
-      bs = ss
-    }
-
-    function Bs() {
-      return Ys > 0
-    }
-
-    function Os(ss) {
-      return !(Ys > 0 && (bs || ss - vs < 1e3 / Ps - as)) && (vs = ss, !0)
-    }
-
-    function is(ss) {
-      return Fs.push(ss), () => {
-        Fs = Fs.filter((Ms => Ms !== ss))
-      }
+    function xs(ss) {
+      ss && (Os = !0)
     }
 
     function Ds() {
-      if (0 === Fs.length) return;
-      const ss = Fs;
-      Fs = [];
-      for (const qs of ss) try {
-        qs()
-      } catch (Ms) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Ms)
+      return Os
+    }
+
+    function qs(ss) {
+      Ps = ss
+    }
+
+    function fs() {
+      return Es > 0
+    }
+
+    function Hs(ss) {
+      return !(Es > 0 && (Ps || ss - zs < 1e3 / ks - os)) && (zs = ss, !0)
+    }
+
+    function Ts(ss) {
+      return hs.push(ss), () => {
+        hs = hs.filter((Cs => Cs !== ss))
+      }
+    }
+
+    function Ms() {
+      if (0 === hs.length) return;
+      const ss = hs;
+      hs = [];
+      for (const ts of ss) try {
+        ts()
+      } catch (Cs) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Cs)
       }
     }
   },
-  39062: (ss, Ms, qs) => {
-    function Ps(ss) {
+  39225: (ss, Cs, ts) => {
+    function ks(ss) {
       return "fetch" === ss || "timeout" === ss || "integrity" === ss ? "download" : "browser"
     }
-    qs.d(Ms, {
-      e: () => as,
-      f: () => vs,
-      h: () => zs,
-      i: () => gs,
-      k: () => bs,
-      m: () => Fs,
-      p: () => Ps,
-      q: () => Ys
+    ts.d(Cs, {
+      b: () => os,
+      e: () => zs,
+      i: () => ps,
+      k: () => Os,
+      o: () => Ps,
+      p: () => hs,
+      s: () => ks,
+      v: () => Es
     });
-    const as = "https://discord.gg/playbloxd";
+    const os = "https://discord.gg/playbloxd";
 
-    function Ys(ss, Ms) {
+    function Es(ss, Cs) {
       return "download" === ss ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
@@ -699,15 +699,15 @@ export const modules = {
       } : "memory" === ss || "noContext" === ss || "graphicsLost" === ss ? {
         icon: "face-dizzy",
         title: `wasmUnsupported:${ss}Title`,
-        help: `wasmUnsupported:${ss}Help${Ms?"App":""}`,
+        help: `wasmUnsupported:${ss}Help${Cs?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: Ms ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: Ms ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ss ? "noWebAssemblyHelp" : "help"),
+        title: Cs ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: Cs ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ss ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -715,14 +715,14 @@ export const modules = {
       }
     }
 
-    function bs(ss, Ms) {
+    function Ps(ss, Cs) {
       return {
-        ...Ys(ss, Ms),
-        help: Ms ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ss}StillHelp`
+        ...Es(ss, Cs),
+        help: Cs ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ss}StillHelp`
       }
     }
 
-    function gs(ss) {
+    function Os(ss) {
       return {
         icon: "face-dizzy",
         title: `wasmUnsupported:${ss}Title`,
@@ -734,21 +734,21 @@ export const modules = {
       }
     }
 
-    function vs(ss, Ms) {
+    function zs(ss, Cs) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: Ms ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: Cs ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
           code: ss.code
         },
-        discordLink: Ms,
+        discordLink: Cs,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function Fs() {
+    function hs() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -760,42 +760,42 @@ export const modules = {
       }
     }
 
-    function zs(ss, Ms, qs) {
+    function ps(ss, Cs, ts) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: qs ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: ts ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
           reason: ss.reason
         },
         discordLink: null === ss.name,
-        confirm: Ms ? "general:reconnect" : ss.requiresRefresh ? "general:reload" : "general:ok",
+        confirm: Cs ? "general:reconnect" : ss.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  38880: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as
+  39039: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => os
     });
-    const Ps = {
+    const ks = {
       wait: function(ss) {
-        return new Promise((Ms => {
-          setTimeout(Ms, ss)
+        return new Promise((Cs => {
+          setTimeout(Cs, ss)
         }))
       },
       stallMs: 2e4
     };
-    class as {
+    class os {
       constructor(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ps;
-        this.url = ss, this.options = Ms, this.timing = qs, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ss
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ks;
+        this.url = ss, this.options = Cs, this.timing = ts, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ss
       }
       ready() {
         if (null === this.fetched) {
           const ss = new AbortController;
-          this.fetchAbort = ss, this.fetched = this.fetchWithRetries(ss.signal).then((Ms => (this.fetchAbort === ss && (this.fetchAbort = null), Ms)))
+          this.fetchAbort = ss, this.fetched = this.fetchWithRetries(ss.signal).then((Cs => (this.fetchAbort === ss && (this.fetchAbort = null), Cs)))
         }
         return this.fetched
       }
@@ -812,46 +812,46 @@ export const modules = {
         return new Worker(this.scriptUrl, this.options)
       }
       async fetchWithRetries(ss) {
-        for (let Ms = 0;; Ms++) {
-          const qs = new URL(this.url);
-          if (Ms > 0 && qs.searchParams.set("cache-bust", `${Date.now()}-${Ms}`), await this.fetchWhole(qs, ss)) return this.scriptUrl = qs, !0;
-          if (Ms >= 3 || ss.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** Ms), ss.aborted) return !1
+        for (let Cs = 0;; Cs++) {
+          const ts = new URL(this.url);
+          if (Cs > 0 && ts.searchParams.set("cache-bust", `${Date.now()}-${Cs}`), await this.fetchWhole(ts, ss)) return this.scriptUrl = ts, !0;
+          if (Cs >= 3 || ss.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Cs), ss.aborted) return !1
         }
       }
-      async fetchWhole(ss, Ms) {
-        const qs = new AbortController;
-        let Ps;
-        const as = () => {
-            clearTimeout(Ps), Ps = setTimeout((() => {
-              qs.abort()
+      async fetchWhole(ss, Cs) {
+        const ts = new AbortController;
+        let ks;
+        const os = () => {
+            clearTimeout(ks), ks = setTimeout((() => {
+              ts.abort()
             }), this.timing.stallMs)
           },
-          Ys = () => {
-            qs.abort()
+          Es = () => {
+            ts.abort()
           };
-        Ms.addEventListener("abort", Ys, {
+        Cs.addEventListener("abort", Es, {
           once: !0
-        }), as();
+        }), os();
         try {
-          var bs;
-          const Ms = await fetch(ss, {
-            signal: qs.signal
+          var Ps;
+          const Cs = await fetch(ss, {
+            signal: ts.signal
           });
-          if (!Ms.ok) return !1;
-          const Ps = null === (bs = Ms.body) || void 0 === bs ? void 0 : bs.getReader();
-          if (!Ps) return !1;
+          if (!Cs.ok) return !1;
+          const ks = null === (Ps = Cs.body) || void 0 === Ps ? void 0 : Ps.getReader();
+          if (!ks) return !1;
           for (;;) {
             const {
               done: ss
-            } = await Ps.read();
+            } = await ks.read();
             if (ss) return !0;
-            as()
+            os()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Ps), Ms.removeEventListener("abort", Ys)
+          clearTimeout(ks), Cs.removeEventListener("abort", Es)
         }
       }
     }

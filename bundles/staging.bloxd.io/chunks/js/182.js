@@ -1,259 +1,259 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  39585: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => is,
-      g: () => ts,
-      i: () => os,
-      k: () => Zs,
-      m: () => ds,
-      n: () => Gs,
-      q: () => Ds
+  39694: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ts,
+      d: () => ws,
+      g: () => qs,
+      k: () => As,
+      o: () => Ds,
+      s: () => Xs,
+      u: () => Ms
     });
-    var Ps = qs(36418),
-      as = qs(3841),
-      Ys = qs(3844),
-      bs = qs(10662),
-      gs = qs(1777),
-      vs = qs(39587),
-      Fs = qs(60),
-      zs = qs(74),
-      Xs = qs(1552);
+    var ks = ts(36505),
+      os = ts(3865),
+      Es = ts(3873),
+      Ps = ts(10901),
+      Os = ts(1762),
+      zs = ts(39702),
+      hs = ts(49),
+      ps = ts(66),
+      xs = ts(1516);
 
-    function ds() {
+    function Ds() {
       var ss;
-      return (0, gs.i)(as.g, (0, as.z)()), (0, Xs.jsx)(Xs.Fragment, {
-        children: null === (ss = (0, as.z)()) || void 0 === ss ? void 0 : ss.content
+      return (0, Os.g)(os.i, (0, os.E)()), (0, xs.jsx)(xs.Fragment, {
+        children: null === (ss = (0, os.E)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function os(ss) {
-      var Ms;
+    function qs(ss) {
+      var Cs;
       let {
-        show: qs
+        show: ts
       } = ss;
-      (0, gs.i)(as.g, (0, as.z)());
-      const vs = null === (Ms = (0, as.z)()) || void 0 === Ms ? void 0 : Ms.menu;
-      return (0, Fs.useEffect)((() => {
+      (0, Os.g)(os.i, (0, os.E)());
+      const zs = null === (Cs = (0, os.E)()) || void 0 === Cs ? void 0 : Cs.menu;
+      return (0, hs.useEffect)((() => {
         var ss;
-        qs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ys.o)())
-      }), [qs, vs]), (0, Fs.useEffect)((() => qs ? (0, bs.e)(Ys.x, Ys.c) : void 0), [qs]), (0, Xs.jsx)(Ps.b, {
-        showing: qs,
+        ts || (null === zs || void 0 === zs || null === (ss = zs.onClose) || void 0 === ss || ss.call(zs), (0, Es.p)())
+      }), [ts, zs]), (0, hs.useEffect)((() => ts ? (0, Ps.g)(Es.B, Es.f) : void 0), [ts]), (0, xs.jsx)(ks.b, {
+        showing: ts,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vs || void 0 === vs ? void 0 : vs.content
+        children: null === zs || void 0 === zs ? void 0 : zs.content
       })
     }
-    const Bs = new Map;
+    const fs = new Map;
 
-    function Os(ss) {
-      let Ms = Bs.get(ss);
-      return Ms || (Ms = new vs.c, Bs.set(ss, Ms)), Ms
+    function Hs(ss) {
+      let Cs = fs.get(ss);
+      return Cs || (Cs = new zs.c, fs.set(ss, Cs)), Cs
     }
 
-    function is(ss) {
+    function Ts(ss) {
       let {
-        placement: Ms = "bottom"
+        placement: Cs = "bottom"
       } = ss;
-      const qs = (0, Fs.useRef)(null);
-      return (0, Fs.useLayoutEffect)((() => Os(Ms).claim(qs.current)), [Ms]), (0, Xs.jsx)("div", {
-        ref: qs,
-        id: `clientGameHud-${Ms}`,
+      const ts = (0, hs.useRef)(null);
+      return (0, hs.useLayoutEffect)((() => Hs(Cs).claim(ts.current)), [Cs]), (0, xs.jsx)("div", {
+        ref: ts,
+        id: `clientGameHud-${Cs}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ds(ss) {
-      return (0, vs.e)(Os(ss))
+    function Ms(ss) {
+      return (0, zs.d)(Hs(ss))
     }
 
-    function ts(ss) {
+    function ws(ss) {
       let {
-        children: Ms,
-        placement: qs = "bottom"
+        children: Cs,
+        placement: ts = "bottom"
       } = ss;
-      const Ps = Ds(qs);
-      return Ps ? (0, zs.createPortal)(Ms, Ps) : null
+      const ks = Ms(ts);
+      return ks ? (0, ps.createPortal)(Cs, ks) : null
     }
-    const Gs = new vs.c;
+    const Xs = new zs.c;
 
-    function Zs() {
-      const ss = (0, vs.e)(Gs);
-      return (0, Xs.jsx)("div", {
+    function As() {
+      const ss = (0, zs.d)(Xs);
+      return (0, xs.jsx)("div", {
         className: "ClientGameTopCentre",
         style: null === ss ? void 0 : {
           "--top-hud-floor": `${ss}px`
         },
-        children: (0, Xs.jsx)(is, {
+        children: (0, xs.jsx)(Ts, {
           placement: "topCentre"
         })
       })
     }
   },
-  36418: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys
+  36505: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Es
     });
-    var Ps = qs(5879),
-      as = qs(5881);
+    var ks = ts(5974),
+      os = ts(5982);
 
-    function Ys(ss) {
+    function Es(ss) {
       let {
-        children: Ms,
-        showing: qs,
-        globallyUniqueKey: Ys,
-        alwaysMountChildren: bs = !1,
-        doGameplayStartStopOnShow: gs = !0,
-        keepsMovement: vs = !1
+        children: Cs,
+        showing: ts,
+        globallyUniqueKey: Es,
+        alwaysMountChildren: Ps = !1,
+        doGameplayStartStopOnShow: Os = !0,
+        keepsMovement: zs = !1
       } = ss;
-      return (0, as.c)(!0, qs, Ys, vs), (0, Ps.d)(gs, qs), qs || bs ? Ms : null
+      return (0, os.e)(!0, ts, Es, zs), (0, ks.b)(Os, ts), ts || Ps ? Cs : null
     }
   },
-  10662: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys,
-      e: () => as
+  10901: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es,
+      g: () => os
     });
-    let Ps = null;
-    const as = function(ss) {
-        const Ms = {
+    let ks = null;
+    const os = function(ss) {
+        const Cs = {
           cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Ps = Ms, () => {
-          Ps === Ms && (Ps = null)
+        return ks = Cs, () => {
+          ks === Cs && (ks = null)
         }
       },
-      Ys = () => {
+      Es = () => {
         var ss;
-        return null !== (ss = Ps) && void 0 !== ss && ss.canCycle() ? Ps.cycle : null
+        return null !== (ss = ks) && void 0 !== ss && ss.canCycle() ? ks.cycle : null
       }
   },
-  56665: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      Smp2OnboardingUi: () => Os
+  56640: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      Smp2OnboardingUi: () => Hs
     });
-    var Ps = qs(60),
-      as = qs(1345),
-      Ys = qs.n(as),
-      bs = qs(42492),
-      gs = qs(28),
-      vs = qs(39585),
-      Fs = qs(3541),
-      zs = qs(2500),
-      Xs = qs(4107),
-      ds = qs(25),
-      os = qs(42488),
-      Bs = qs(1552);
+    var ks = ts(49),
+      os = ts(1325),
+      Es = ts.n(os),
+      Ps = ts(42565),
+      Os = ts(14),
+      zs = ts(39694),
+      hs = ts(3563),
+      ps = ts(2477),
+      xs = ts(4159),
+      Ds = ts(12),
+      qs = ts(42556),
+      fs = ts(1516);
 
-    function Os(ss) {
+    function Hs(ss) {
       let {
-        store: Ms
+        store: Cs
       } = ss;
-      const qs = function(ss) {
-          const [Ms, qs] = (0, Ps.useState)((() => ss.get()));
-          return (0, Ps.useEffect)((() => {
-            const Ms = gs.l.subscribe(os.d, (ss => {
-              qs(ss)
+      const ts = function(ss) {
+          const [Cs, ts] = (0, ks.useState)((() => ss.get()));
+          return (0, ks.useEffect)((() => {
+            const Cs = Os.j.subscribe(qs.c, (ss => {
+              ts(ss)
             }));
-            return qs(ss.get()), () => {
-              gs.l.unsubscribe(Ms)
+            return ts(ss.get()), () => {
+              Os.j.unsubscribe(Cs)
             }
-          }), [ss]), Ms
-        }(Ms),
-        as = (0, Xs.c)(),
+          }), [ss]), Cs
+        }(Cs),
+        os = (0, xs.b)(),
         {
-          openInGameMenuName: Ys,
-          openEverythingMenuName: bs
-        } = (0, ds.p)(["openInGameMenuName", "openEverythingMenuName"]),
-        Os = !as && null === Ys && null === bs;
-      (0, Ps.useEffect)((() => {
-        Ms.setShowing(Os)
-      }), [Ms, Os]);
-      const Ds = Boolean(qs.path);
-      return (0, Ps.useEffect)((() => {
-        if (Ds) return (0, Fs.c)()
-      }), [Ds]), Os ? (0, Bs.jsxs)(Bs.Fragment, {
-        children: [qs.path && (0, Bs.jsx)(vs.g, {
+          openInGameMenuName: Es,
+          openEverythingMenuName: Ps
+        } = (0, Ds.j)(["openInGameMenuName", "openEverythingMenuName"]),
+        Hs = !os && null === Es && null === Ps;
+      (0, ks.useEffect)((() => {
+        Cs.setShowing(Hs)
+      }), [Cs, Hs]);
+      const Ms = Boolean(ts.path);
+      return (0, ks.useEffect)((() => {
+        if (Ms) return (0, hs.g)()
+      }), [Ms]), Hs ? (0, fs.jsxs)(fs.Fragment, {
+        children: [ts.path && (0, fs.jsx)(zs.d, {
           placement: "topRight",
-          children: (0, Bs.jsx)(is, {
-            path: qs.path
+          children: (0, fs.jsx)(Ts, {
+            path: ts.path
           })
-        }), qs.reward && (0, Bs.jsxs)("div", {
+        }), ts.reward && (0, fs.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${os.f}ms`
+            "--smp2-reward-show-ms": `${qs.d}ms`
           },
-          children: [(0, Bs.jsx)("span", {
+          children: [(0, fs.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, Bs.jsx)("div", {
+          }), (0, fs.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, Bs.jsx)(zs.b, {
-              itemName: qs.reward.icon,
+            children: (0, fs.jsx)(ps.c, {
+              itemName: ts.reward.icon,
               amount: 1
             })
-          }), (0, Bs.jsxs)("div", {
+          }), (0, fs.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, Bs.jsx)("strong", {
-              children: qs.reward.title
-            }), (0, Bs.jsx)("span", {
-              children: qs.reward.text
+            children: [(0, fs.jsx)("strong", {
+              children: ts.reward.title
+            }), (0, fs.jsx)("span", {
+              children: ts.reward.text
             })]
           })]
-        }, qs.reward.id)]
+        }, ts.reward.id)]
       }) : null
     }
 
-    function is(ss) {
+    function Ts(ss) {
       let {
-        path: Ms
+        path: Cs
       } = ss;
-      const qs = Ms.steps[Ms.step],
-        Ps = (0, bs.i)(qs);
-      return (0, Bs.jsxs)("div", {
+      const ts = Cs.steps[Cs.step],
+        ks = (0, Ps.h)(ts);
+      return (0, fs.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, Bs.jsx)("span", {
+        children: [(0, fs.jsx)("span", {
           className: "Smp2PathTitle",
-          children: Ms.title
-        }), (0, Bs.jsx)("div", {
+          children: Cs.title
+        }), (0, fs.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: Ms.steps.map(((ss, qs) => (0, Bs.jsx)("span", {
-            className: Ys()("Smp2PathSegment", {
-              Filled: qs < Ms.step,
-              Current: qs === Ms.step
+          children: Cs.steps.map(((ss, ts) => (0, fs.jsx)("span", {
+            className: Es()("Smp2PathSegment", {
+              Filled: ts < Cs.step,
+              Current: ts === Cs.step
             })
           }, ss.key)))
-        }), (0, Bs.jsxs)("div", {
+        }), (0, fs.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, Bs.jsx)("div", {
+          children: [(0, fs.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, Bs.jsx)(zs.b, {
-              itemName: qs.icon,
+            children: (0, fs.jsx)(ps.c, {
+              itemName: ts.icon,
               amount: 1
             })
-          }), (0, Bs.jsx)("span", {
+          }), (0, fs.jsx)("span", {
             className: "Smp2PathStepText",
-            children: qs.text
-          }), Ps > 1 && (0, Bs.jsxs)("span", {
+            children: ts.text
+          }), ks > 1 && (0, fs.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [Ms.progress, "/", Ps]
+            children: [Cs.progress, "/", ks]
           })]
-        }, `${Ms.step}`)]
+        }, `${Cs.step}`)]
       })
     }
   },
-  39587: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      e: () => Ys
+  39702: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => os,
+      d: () => Es
     });
-    var Ps = qs(60);
-    class as {
+    var ks = ts(49);
+    class os {
       constructor() {
         this.value = null, this.listeners = new Set
       }
@@ -278,11 +278,11 @@ export const modules = {
       }
     }
 
-    function Ys(ss) {
-      const [Ms, qs] = (0, Ps.useState)((() => ss.get()));
-      return (0, Ps.useEffect)((() => (qs(ss.get()), ss.subscribe((() => {
-        qs(ss.get())
-      })))), [ss]), Ms
+    function Es(ss) {
+      const [Cs, ts] = (0, ks.useState)((() => ss.get()));
+      return (0, ks.useEffect)((() => (ts(ss.get()), ss.subscribe((() => {
+        ts(ss.get())
+      })))), [ss]), Cs
     }
   }
 };

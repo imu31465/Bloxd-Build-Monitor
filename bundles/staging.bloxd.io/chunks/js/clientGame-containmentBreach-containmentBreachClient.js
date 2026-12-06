@@ -1,286 +1,286 @@
 export const id = 17;
 export const ids = [17];
 export const modules = {
-  39869: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Es,
-      f: () => Qs,
-      g: () => Ws,
-      j: () => Bs
+  39972: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => vs,
+      e: () => us,
+      i: () => ns,
+      m: () => fs
     });
-    var Ps = qs(1345),
-      as = qs.n(Ps),
-      Ys = qs(60),
-      bs = qs(74),
-      gs = qs(1687),
-      vs = qs(1785),
-      Fs = qs(1679),
-      zs = qs(1534),
-      Xs = qs(1467),
-      ds = qs(39876),
-      os = qs(1552);
+    var ks = ts(1325),
+      os = ts.n(ks),
+      Es = ts(49),
+      Ps = ts(66),
+      Os = ts(1653),
+      zs = ts(1766),
+      hs = ts(1649),
+      ps = ts(1489),
+      xs = ts(1428),
+      Ds = ts(39979),
+      qs = ts(1516);
 
-    function Bs(ss) {
-      const [Ms, qs] = (0, Ys.useState)((() => (0, ds.o)(ss)));
-      return (0, Ys.useEffect)((() => (qs((0, ds.o)(ss)), (0, ds.L)((() => {
-        qs((0, ds.o)(ss))
-      })))), [ss]), Ms
+    function fs(ss) {
+      const [Cs, ts] = (0, Es.useState)((() => (0, Ds.q)(ss)));
+      return (0, Es.useEffect)((() => (ts((0, Ds.q)(ss)), (0, Ds.Q)((() => {
+        ts((0, Ds.q)(ss))
+      })))), [ss]), Cs
     }
 
-    function Os(ss, Ms) {
-      "function" === typeof ss ? ss(Ms) : ss && (ss.current = Ms)
+    function Hs(ss, Cs) {
+      "function" === typeof ss ? ss(Cs) : ss && (ss.current = Cs)
     }
 
-    function is(ss) {
+    function Ts(ss) {
       let {
-        tutorial: Ms,
-        step: qs,
-        enabled: Ps = !0
+        tutorial: Cs,
+        step: ts,
+        enabled: ks = !0
       } = ss;
-      const as = Bs(Ms);
-      return Ps && as === qs
+      const os = fs(Cs);
+      return ks && os === ts
     }
 
-    function Ds(ss, Ms) {
-      const qs = (0, ds.s)(ss),
-        Ps = qs.indexOf(Ms);
-      return !qs.slice(Ps + 1).some((Ms => (0, ds.y)(ss, Ms)))
+    function Ms(ss, Cs) {
+      const ts = (0, Ds.s)(ss),
+        ks = ts.indexOf(Cs);
+      return !ts.slice(ks + 1).some((Cs => (0, Ds.A)(ss, Cs)))
     }
 
-    function ts(ss, Ms, qs, Ps) {
+    function ws(ss, Cs, ts, ks) {
       let {
-        tutorial: as,
-        step: Ys,
-        waitForClick: bs = !1,
-        onPrevious: gs
+        tutorial: os,
+        step: Es,
+        waitForClick: Ps = !1,
+        onPrevious: Os
       } = ss;
-      const vs = Ms && (0, ds.v)(as, Ys),
-        Fs = Ms && !Ds(as, Ys),
-        Xs = bs ? Ps : qs;
-      let os = null;
-      vs ? os = () => {
-        null === gs || void 0 === gs || gs(), (0, ds.u)(as, Ys)
-      } : Fs && (os = () => {
-        (0, ds.l)(as)
-      }), (0, zs.r)("popup", null !== Xs && void 0 !== Xs ? Xs : qs, os, Ms && null !== Xs, null, vs ? void 0 : "controller:menusSkipTutorial")
+      const zs = Cs && (0, Ds.y)(os, Es),
+        hs = Cs && !Ms(os, Es),
+        xs = Ps ? ks : ts;
+      let qs = null;
+      zs ? qs = () => {
+        null === Os || void 0 === Os || Os(), (0, Ds.u)(os, Es)
+      } : hs && (qs = () => {
+        (0, Ds.n)(os)
+      }), (0, ps.n)("popup", null !== xs && void 0 !== xs ? xs : ts, qs, Cs && null !== xs, null, zs ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function Gs(ss) {
+    function Xs(ss) {
       let {
-        tutorial: Ms,
-        step: qs,
-        text: Ps,
-        waitForClick: as = !1,
-        onPrevious: Ys
+        tutorial: Cs,
+        step: ts,
+        text: ks,
+        waitForClick: os = !1,
+        onPrevious: Es
       } = ss;
       const {
-        t: bs
-      } = (0, Xs.H)(), gs = Ds(Ms, qs);
-      return (0, os.jsxs)(os.Fragment, {
-        children: [(0, os.jsx)("div", {
+        t: Ps
+      } = (0, xs.F)(), Os = Ms(Cs, ts);
+      return (0, qs.jsxs)(qs.Fragment, {
+        children: [(0, qs.jsx)("div", {
           className: "TutorialStepText",
-          children: Ps
-        }), (0, os.jsxs)("div", {
+          children: ks
+        }), (0, qs.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, ds.v)(Ms, qs) && (0, os.jsx)(vs.d, {
+          children: [(0, Ds.y)(Cs, ts) && (0, qs.jsx)(zs.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Ys || void 0 === Ys || Ys(), (0, ds.u)(Ms, qs)
+              null === Es || void 0 === Es || Es(), (0, Ds.u)(Cs, ts)
             },
-            children: bs("tutorial:back")
-          }), !as && (0, os.jsx)(vs.c, {
+            children: Ps("tutorial:back")
+          }), !os && (0, qs.jsx)(zs.c, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, ds.d)(qs)
+              (0, Ds.h)(ts)
             },
             padDefaultFocus: !0,
-            children: bs(gs ? "tutorial:done" : "tutorial:next")
-          }), !gs && (0, os.jsx)(vs.d, {
+            children: Ps(Os ? "tutorial:done" : "tutorial:next")
+          }), !Os && (0, qs.jsx)(zs.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, ds.l)(Ms)
+              (0, Ds.n)(Cs)
             },
-            children: bs("tutorial:skip")
+            children: Ps("tutorial:skip")
           })]
         })]
       })
     }
-    const Zs = 6;
+    const As = 6;
 
-    function Us(ss) {
+    function Ss(ss) {
       let {
-        rect: Ms,
-        margin: qs
+        rect: Cs,
+        margin: ts
       } = ss;
-      const Ps = Math.max(0, Ms.top - qs),
-        as = Ms.bottom + qs,
-        Ys = Math.max(0, Ms.left - qs),
-        bs = Ms.right + qs;
-      return (0, os.jsxs)(os.Fragment, {
-        children: [(0, os.jsx)("div", {
+      const ks = Math.max(0, Cs.top - ts),
+        os = Cs.bottom + ts,
+        Es = Math.max(0, Cs.left - ts),
+        Ps = Cs.right + ts;
+      return (0, qs.jsxs)(qs.Fragment, {
+        children: [(0, qs.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: Ps
+            height: ks
           }
-        }), (0, os.jsx)("div", {
+        }), (0, qs.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: as,
+            top: os,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, os.jsx)("div", {
+        }), (0, qs.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Ps,
+            top: ks,
             left: 0,
-            width: Ys,
-            height: as - Ps
+            width: Es,
+            height: os - ks
           }
-        }), (0, os.jsx)("div", {
+        }), (0, qs.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Ps,
-            left: bs,
+            top: ks,
+            left: Ps,
             right: 0,
-            height: as - Ps
+            height: os - ks
           }
         })]
       })
     }
 
-    function Qs(ss) {
+    function us(ss) {
       let {
-        target: Ms,
-        placement: qs,
-        boxRef: Ps,
-        className: vs,
-        spotlight: zs = !0,
-        spotlightMargin: Xs = Zs,
-        children: ds
+        target: Cs,
+        placement: ts,
+        boxRef: ks,
+        className: zs,
+        spotlight: ps = !0,
+        spotlightMargin: xs = As,
+        children: Ds
       } = ss;
       const {
-        getArrowProps: Bs,
-        getTooltipProps: Os,
-        setTooltipRef: is,
-        setTriggerRef: Ds,
-        update: ts
-      } = (0, gs.d)({
-        placement: qs,
+        getArrowProps: fs,
+        getTooltipProps: Hs,
+        setTooltipRef: Ts,
+        setTriggerRef: Ms,
+        update: ws
+      } = (0, Os.e)({
+        placement: ts,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, Xs]
+        offset: [0, xs]
       });
-      (0, Ys.useLayoutEffect)((() => {
-        Ds(Ms)
-      }), [Ms, Ds]);
-      const Gs = function(ss, Ms) {
-        const [qs, Ps] = (0, Ys.useState)(null);
-        return (0, Ys.useEffect)((() => {
-          if (!Ms || !ss) return void Ps(null);
-          let qs = 0,
-            as = null;
-          const Ys = () => {
-            const Ms = ss.getBoundingClientRect();
-            as && Ms.left === as.left && Ms.top === as.top && Ms.width === as.width && Ms.height === as.height || (as = Ms, Ps(Ms)), qs = requestAnimationFrame(Ys)
+      (0, Es.useLayoutEffect)((() => {
+        Ms(Cs)
+      }), [Cs, Ms]);
+      const Xs = function(ss, Cs) {
+        const [ts, ks] = (0, Es.useState)(null);
+        return (0, Es.useEffect)((() => {
+          if (!Cs || !ss) return void ks(null);
+          let ts = 0,
+            os = null;
+          const Es = () => {
+            const Cs = ss.getBoundingClientRect();
+            os && Cs.left === os.left && Cs.top === os.top && Cs.width === os.width && Cs.height === os.height || (os = Cs, ks(Cs)), ts = requestAnimationFrame(Es)
           };
-          return Ys(), () => {
-            cancelAnimationFrame(qs)
+          return Es(), () => {
+            cancelAnimationFrame(ts)
           }
-        }), [ss, Ms]), qs
-      }(Ms, zs);
-      (0, Ys.useEffect)((() => {
-        null === ts || void 0 === ts || ts()
-      }), [Gs, ts]), (0, Ys.useEffect)((() => {
-        if (zs || !Ms || !ts) return;
+        }), [ss, Cs]), ts
+      }(Cs, ps);
+      (0, Es.useEffect)((() => {
+        null === ws || void 0 === ws || ws()
+      }), [Xs, ws]), (0, Es.useEffect)((() => {
+        if (ps || !Cs || !ws) return;
         const ss = new ResizeObserver((() => {
-          ts()
+          ws()
         }));
-        return ss.observe(Ms), Ms.parentElement && ss.observe(Ms.parentElement), () => {
+        return ss.observe(Cs), Cs.parentElement && ss.observe(Cs.parentElement), () => {
           ss.disconnect()
         }
-      }), [Ms, zs, ts]), (0, Ys.useEffect)((() => {
-        zs && (null === Ms || void 0 === Ms || Ms.scrollIntoView({
+      }), [Cs, ps, ws]), (0, Es.useEffect)((() => {
+        ps && (null === Cs || void 0 === Cs || Cs.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [Ms, zs]);
-      const Qs = (0, Ys.useCallback)((ss => {
-        is(ss), Ps && (Ps.current = ss)
-      }), [is, Ps]);
-      return (0, bs.createPortal)((0, os.jsxs)(os.Fragment, {
-        children: [Gs && (0, os.jsx)(Us, {
-          rect: Gs,
-          margin: Xs
-        }), (0, os.jsxs)("div", {
-          ref: Qs,
-          ...Os({
-            className: as()("tooltip-container SmallTextLight TutorialStep", vs)
+      }), [Cs, ps]);
+      const us = (0, Es.useCallback)((ss => {
+        Ts(ss), ks && (ks.current = ss)
+      }), [Ts, ks]);
+      return (0, Ps.createPortal)((0, qs.jsxs)(qs.Fragment, {
+        children: [Xs && (0, qs.jsx)(Ss, {
+          rect: Xs,
+          margin: xs
+        }), (0, qs.jsxs)("div", {
+          ref: us,
+          ...Hs({
+            className: os()("tooltip-container SmallTextLight TutorialStep", zs)
           }),
-          children: [ds, (0, os.jsx)("div", {
-            ...Bs({
+          children: [Ds, (0, qs.jsx)("div", {
+            ...fs({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, Fs.i)())
+      }), (0, hs.o)())
     }
-    const Ws = (0, Ys.forwardRef)((function(ss, Ms) {
+    const ns = (0, Es.forwardRef)((function(ss, Cs) {
       let {
-        placement: qs = "right",
-        children: Ps,
-        ...as
+        placement: ts = "right",
+        children: ks,
+        ...os
       } = ss;
-      const bs = is(as),
-        gs = (0, Ys.useRef)(null),
-        vs = (0, Ys.useRef)(null);
-      ts(as, bs, gs, vs);
-      const [Fs, zs] = (0, Ys.useState)(null), Xs = Ps.ref, ds = (0, Ys.useCallback)((ss => {
-        vs.current = ss, zs(ss), Os(Ms, ss), Os(Xs, ss)
-      }), [Ms, Xs]);
-      return (0, os.jsxs)(os.Fragment, {
-        children: [(0, Ys.cloneElement)(Ps, {
-          ref: ds
-        }), bs && (0, os.jsx)(Qs, {
-          target: Fs,
-          placement: qs,
-          boxRef: gs,
-          children: (0, os.jsx)(Gs, {
-            ...as
+      const Ps = Ts(os),
+        Os = (0, Es.useRef)(null),
+        zs = (0, Es.useRef)(null);
+      ws(os, Ps, Os, zs);
+      const [hs, ps] = (0, Es.useState)(null), xs = ks.ref, Ds = (0, Es.useCallback)((ss => {
+        zs.current = ss, ps(ss), Hs(Cs, ss), Hs(xs, ss)
+      }), [Cs, xs]);
+      return (0, qs.jsxs)(qs.Fragment, {
+        children: [(0, Es.cloneElement)(ks, {
+          ref: Ds
+        }), Ps && (0, qs.jsx)(us, {
+          target: hs,
+          placement: ts,
+          boxRef: Os,
+          children: (0, qs.jsx)(Xs, {
+            ...os
           })
         })]
       })
     }));
 
-    function Es(ss) {
-      const Ms = is(ss),
-        qs = (0, Ys.useRef)(null);
-      return ts(ss, Ms, qs, null), Ms ? (0, bs.createPortal)((0, os.jsx)("div", {
+    function vs(ss) {
+      const Cs = Ts(ss),
+        ts = (0, Es.useRef)(null);
+      return ws(ss, Cs, ts, null), Cs ? (0, Ps.createPortal)((0, qs.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, os.jsx)("div", {
-          ref: qs,
+        children: (0, qs.jsx)("div", {
+          ref: ts,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, os.jsx)(Gs, {
+          children: (0, qs.jsx)(Xs, {
             ...ss
           })
         })
-      }), (0, Fs.i)()) : null
+      }), (0, hs.o)()) : null
     }
   },
-  41592: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps
+  41675: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    class Ps {
-      constructor(ss, Ms, qs) {
-        this.ez = ss, this.beforeOpen = Ms, this.afterClose = qs, this.open = !1, this.kB = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.kB && (this.open = !0, this.beforeOpen(this), this.emit())
+    class ks {
+      constructor(ss, Cs, ts) {
+        this.vx = ss, this.beforeOpen = Cs, this.afterClose = ts, this.open = !1, this.Nf = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.Nf && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -298,70 +298,70 @@ export const modules = {
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.kB = !0
+        this.open = !1, this.emit(), this.Nf = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.kB || (this.snapshot = this.buildSnapshot(), this.ez(this.snapshot))
+        this.Nf || (this.snapshot = this.buildSnapshot(), this.vx(this.snapshot))
       }
     }
   },
-  39876: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      B: () => Ts,
-      F: () => ls,
-      J: () => xs,
-      L: () => As,
-      b: () => vs,
-      d: () => Hs,
-      h: () => gs,
-      l: () => ks,
-      o: () => Ss,
-      s: () => Qs,
-      u: () => Is,
-      v: () => ns,
-      y: () => cs,
-      z: () => Ls
+  39979: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      A: () => ls,
+      C: () => Rs,
+      F: () => Ls,
+      J: () => gs,
+      M: () => Ks,
+      Q: () => Us,
+      e: () => zs,
+      h: () => as,
+      j: () => Os,
+      n: () => cs,
+      q: () => Vs,
+      s: () => us,
+      u: () => bs,
+      y: () => Bs
     });
-    var Ps = qs(36);
-    const as = {
+    var ks = ts(21);
+    const os = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Ys = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      bs = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      gs = Ys.filter((ss => "docsButton" !== ss)),
-      vs = bs.filter((ss => "aiHelperButton" !== ss)),
-      Fs = "codeEditorTutorials",
-      zs = {
+      Es = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Ps = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      Os = Es.filter((ss => "docsButton" !== ss)),
+      zs = Ps.filter((ss => "aiHelperButton" !== ss)),
+      hs = "codeEditorTutorials",
+      ps = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      Xs = {
+      xs = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let ds = null,
-      os = null;
-    const Bs = new Set,
-      Os = new Set;
-    let is = null;
-    const Ds = new Set,
-      ts = new Set;
+    let Ds = null,
+      qs = null;
+    const fs = new Set,
+      Hs = new Set;
+    let Ts = null;
+    const Ms = new Set,
+      ws = new Set;
 
-    function Gs() {
-      ts.forEach((ss => {
+    function Xs() {
+      ws.forEach((ss => {
         ss()
       }))
     }
 
-    function Zs() {
-      if (!ds) {
-        const ss = Ps.h.getItem(Fs);
-        ds = {
+    function As() {
+      if (!Ds) {
+        const ss = ks.i.getItem(hs);
+        Ds = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
@@ -370,108 +370,108 @@ export const modules = {
           ..."object" === typeof ss && null !== ss ? ss : {}
         }
       }
-      return ds
-    }
-
-    function Us(ss) {
-      const Ms = Zs();
-      Ms[ss] || (ds = {
-        ...Ms,
-        [ss]: !0
-      }, Ps.h.setItem(Fs, ds))
-    }
-
-    function Qs(ss) {
-      return "docsOverview" === ss ? Ys : "aiHelperOverview" === ss ? bs : os ? as[os] : []
-    }
-
-    function Ws(ss) {
-      return ("worldCodeButton" !== ss || !Zs().worldCodeIntroShown) && !Ds.has(ss)
-    }
-
-    function Es(ss) {
-      var Ms;
-      return (null === (Ms = is) || void 0 === Ms ? void 0 : Ms.name) === ss ? is.stepsDone : Bs
-    }
-
-    function cs(ss, Ms) {
-      if (! function(ss) {
-          return is ? is.name === ss : "welcome" === ss
-        }(ss) || !Ws(Ms) || Es(ss).has(Ms)) return !1;
-      if (is) return !0;
-      const qs = zs[Ms];
-      return qs ? !Zs()[qs] || Os.has(Ms) : !Zs()[Xs[ss]]
+      return Ds
     }
 
     function Ss(ss) {
-      var Ms;
-      return null !== (Ms = Qs(ss).find((Ms => cs(ss, Ms)))) && void 0 !== Ms ? Ms : null
+      const Cs = As();
+      Cs[ss] || (Ds = {
+        ...Cs,
+        [ss]: !0
+      }, ks.i.setItem(hs, Ds))
     }
 
-    function ps(ss) {
-      var Ms;
-      Us(Xs[ss]), (null === (Ms = is) || void 0 === Ms ? void 0 : Ms.name) === ss && (is = null)
+    function us(ss) {
+      return "docsOverview" === ss ? Es : "aiHelperOverview" === ss ? Ps : qs ? os[qs] : []
     }
 
-    function Hs(ss) {
-      const Ms = (is ? [is.name] : ["welcome", "docsOverview"]).find((Ms => Ss(Ms) === ss));
-      if (!Ms) return;
-      Es(Ms).add(ss);
-      const qs = zs[ss];
-      qs && (Us(qs), is || Os.add(ss)), null === Ss(Ms) && ps(Ms), Gs()
+    function ns(ss) {
+      return ("worldCodeButton" !== ss || !As().worldCodeIntroShown) && !Ms.has(ss)
     }
 
-    function Ks(ss, Ms) {
-      const qs = Qs(ss),
-        Ps = Es(ss);
-      for (let as = qs.indexOf(Ms) - 1; as >= 0; as--)
-        if (Ps.has(qs[as]) && Ws(qs[as])) return qs[as];
+    function vs(ss) {
+      var Cs;
+      return (null === (Cs = Ts) || void 0 === Cs ? void 0 : Cs.name) === ss ? Ts.stepsDone : fs
+    }
+
+    function ls(ss, Cs) {
+      if (! function(ss) {
+          return Ts ? Ts.name === ss : "welcome" === ss
+        }(ss) || !ns(Cs) || vs(ss).has(Cs)) return !1;
+      if (Ts) return !0;
+      const ts = ps[Cs];
+      return ts ? !As()[ts] || Hs.has(Cs) : !As()[xs[ss]]
+    }
+
+    function Vs(ss) {
+      var Cs;
+      return null !== (Cs = us(ss).find((Cs => ls(ss, Cs)))) && void 0 !== Cs ? Cs : null
+    }
+
+    function Gs(ss) {
+      var Cs;
+      Ss(xs[ss]), (null === (Cs = Ts) || void 0 === Cs ? void 0 : Cs.name) === ss && (Ts = null)
+    }
+
+    function as(ss) {
+      const Cs = (Ts ? [Ts.name] : ["welcome", "docsOverview"]).find((Cs => Vs(Cs) === ss));
+      if (!Cs) return;
+      vs(Cs).add(ss);
+      const ts = ps[ss];
+      ts && (Ss(ts), Ts || Hs.add(ss)), null === Vs(Cs) && Gs(Cs), Xs()
+    }
+
+    function Fs(ss, Cs) {
+      const ts = us(ss),
+        ks = vs(ss);
+      for (let os = ts.indexOf(Cs) - 1; os >= 0; os--)
+        if (ks.has(ts[os]) && ns(ts[os])) return ts[os];
       return null
     }
 
-    function ns(ss, Ms) {
-      return null !== Ks(ss, Ms)
+    function Bs(ss, Cs) {
+      return null !== Fs(ss, Cs)
     }
 
-    function Is(ss, Ms) {
-      const qs = Ks(ss, Ms);
-      qs && (Es(ss).delete(qs), Gs())
+    function bs(ss, Cs) {
+      const ts = Fs(ss, Cs);
+      ts && (vs(ss).delete(ts), Xs())
     }
 
-    function ks(ss) {
-      ps(ss), "welcome" === ss && Qs("welcome").forEach((ss => {
-        const Ms = zs[ss];
-        Ms && Us(Ms)
-      })), Gs()
+    function cs(ss) {
+      Gs(ss), "welcome" === ss && us("welcome").forEach((ss => {
+        const Cs = ps[ss];
+        Cs && Ss(Cs)
+      })), Xs()
     }
 
-    function xs(ss) {
-      is = {
+    function Ks(ss) {
+      Ts = {
         name: ss,
         stepsDone: new Set
-      }, Gs()
+      }, Xs()
     }
 
-    function Ls() {
-      (is || 0 !== Bs.size || 0 !== Os.size) && (is = null, Bs.clear(), Os.clear(), Gs())
+    function Rs() {
+      (Ts || 0 !== fs.size || 0 !== Hs.size) && (Ts = null, fs.clear(), Hs.clear(), Xs())
     }
 
-    function Ts(ss, Ms) {
-      const qs = Ms ? ss : os === ss ? null : os;
-      qs !== os && (os = qs, Gs())
+    function Ls(ss, Cs) {
+      const ts = Cs ? ss : qs === ss ? null : qs;
+      ts !== qs && (qs = ts, Xs())
     }
 
-    function ls(ss, Ms) {
-      Ds.has(ss) === Ms && (Ms ? Ds.delete(ss) : Ds.add(ss), Gs())
+    function gs(ss, Cs) {
+      Ms.has(ss) === Cs && (Cs ? Ms.delete(ss) : Ms.add(ss), Xs())
     }
 
-    function As(ss) {
-      return ts.add(ss), () => {
-        ts.delete(ss)
+    function Us(ss) {
+      return ws.add(ss), () => {
+        ws.delete(ss)
       }
     }
   },
-  41617: ss => {
+  41708: ss => {
     ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };

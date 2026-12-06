@@ -1,121 +1,121 @@
 export const id = 252;
 export const ids = [250, 252];
 export const modules = {
-  44498: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => os,
-      g: () => Xs
+  44551: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => qs,
+      g: () => xs
     });
-    qs(44502);
-    var Ps = qs(1345),
-      as = qs.n(Ps),
-      Ys = qs(1467),
-      bs = qs(39136),
-      gs = qs(44483),
-      vs = qs(39166),
-      Fs = qs(44511),
-      zs = qs(1552);
+    ts(44553);
+    var ks = ts(1325),
+      os = ts.n(ks),
+      Es = ts(1428),
+      Ps = ts(39292),
+      Os = ts(44529),
+      zs = ts(39314),
+      hs = ts(44555),
+      ps = ts(1516);
 
-    function Xs() {
+    function xs() {
       const {
         t: ss
-      } = (0, Ys.H)();
-      return (0, zs.jsx)("span", {
+      } = (0, Es.F)();
+      return (0, ps.jsx)("span", {
         className: "AchievementUnverifiedBadge",
         title: ss("achievements:unverifiedHint"),
         children: ss("achievements:unverified")
       })
     }
 
-    function ds(ss) {
+    function Ds(ss) {
       let {
-        snapshot: Ms
+        snapshot: Cs
       } = ss;
       const {
-        t: qs,
-        selectedLanguage: Ps
-      } = (0, Ys.H)(), bs = Ps.code, gs = (0, Fs.e)(Ms);
-      return (0, zs.jsxs)("div", {
+        t: ts,
+        selectedLanguage: ks
+      } = (0, Es.F)(), Ps = ks.code, Os = (0, hs.d)(Cs);
+      return (0, ps.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, zs.jsx)("p", {
+        children: [(0, ps.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === gs.length ? qs("achievements:creatorGamesEmpty") : qs("achievements:creatorGamesNotice")
-        }), gs.map((ss => (0, zs.jsxs)("section", {
-          className: as()("AchievementCreatorGame", {
+          children: 0 === Os.length ? ts("achievements:creatorGamesEmpty") : ts("achievements:creatorGamesNotice")
+        }), Os.map((ss => (0, ps.jsxs)("section", {
+          className: os()("AchievementCreatorGame", {
             Current: ss.current
           }),
-          children: [(0, zs.jsxs)("div", {
+          children: [(0, ps.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, zs.jsx)("span", {
+            children: [(0, ps.jsx)("span", {
               className: "AchievementCreatorGameName",
               children: ss.name
-            }), (0, zs.jsx)(Xs, {}), (0, zs.jsx)("span", {
+            }), (0, ps.jsx)(xs, {}), (0, ps.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === ss.total ? qs("achievements:creatorUnlockedCount", {
-                count: ss.unlocked.toLocaleString(bs)
-              }) : qs("achievements:unlockedCount", {
-                unlocked: ss.unlocked.toLocaleString(bs),
-                total: ss.total.toLocaleString(bs)
+              children: null === ss.total ? ts("achievements:creatorUnlockedCount", {
+                count: ss.unlocked.toLocaleString(Ps)
+              }) : ts("achievements:unlockedCount", {
+                unlocked: ss.unlocked.toLocaleString(Ps),
+                total: ss.total.toLocaleString(Ps)
               })
             })]
-          }), ss.achievements.map((ss => (0, zs.jsx)(Bs, {
+          }), ss.achievements.map((ss => (0, ps.jsx)(fs, {
             view: ss
           }, ss.key)))]
         }, ss.scope)))]
       })
     }
 
-    function os(ss) {
+    function qs(ss) {
       let {
-        snapshot: Ms
+        snapshot: Cs
       } = ss;
       const {
-        t: qs
-      } = (0, Ys.H)();
-      return 0 === (0, Fs.e)(Ms).length ? null : (0, zs.jsxs)("section", {
+        t: ts
+      } = (0, Es.F)();
+      return 0 === (0, hs.d)(Cs).length ? null : (0, ps.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, zs.jsx)("h3", {
+        children: [(0, ps.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: qs("achievements:creatorGames")
-        }), (0, zs.jsx)(ds, {
-          snapshot: Ms
+          children: ts("achievements:creatorGames")
+        }), (0, ps.jsx)(Ds, {
+          snapshot: Cs
         })]
       })
     }
 
-    function Bs(ss) {
+    function fs(ss) {
       let {
-        view: Ms
+        view: Cs
       } = ss;
       const {
-        t: qs,
-        selectedLanguage: Ps
-      } = (0, Ys.H)(), Fs = null === Ms.unlockedAt;
-      return (0, zs.jsxs)("div", {
-        className: as()("AchievementRow", {
-          Locked: Fs
+        t: ts,
+        selectedLanguage: ks
+      } = (0, Es.F)(), hs = null === Cs.unlockedAt;
+      return (0, ps.jsxs)("div", {
+        className: os()("AchievementRow", {
+          Locked: hs
         }),
-        children: [(0, zs.jsx)(bs.b, {
+        children: [(0, ps.jsx)(Ps.e, {
           className: "AchievementRowIcon",
-          scope: Ms.scope,
-          id: Ms.id,
-          locked: Fs
-        }), (0, zs.jsxs)("div", {
+          scope: Cs.scope,
+          id: Cs.id,
+          locked: hs
+        }), (0, ps.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, zs.jsx)("span", {
+          children: [(0, ps.jsx)("span", {
             className: "AchievementRowTitle",
-            children: Ms.title
-          }), (0, zs.jsx)("span", {
+            children: Cs.title
+          }), (0, ps.jsx)("span", {
             className: "AchievementRowDescription",
-            children: Ms.description
-          }), (0, zs.jsxs)("div", {
+            children: Cs.description
+          }), (0, ps.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [Ms.progress && (0, zs.jsx)(gs.b, {
-              value: Ms.progress.value,
-              target: Ms.progress.target
-            }), null !== Ms.unlockedAt && (0, zs.jsx)("span", {
-              children: qs("achievements:unlockedOn", {
-                date: (0, vs.b)(Ps.code, Ms.unlockedAt)
+            children: [Cs.progress && (0, ps.jsx)(Os.e, {
+              value: Cs.progress.value,
+              target: Cs.progress.target
+            }), null !== Cs.unlockedAt && (0, ps.jsx)("span", {
+              children: ts("achievements:unlockedOn", {
+                date: (0, zs.d)(ks.code, Cs.unlockedAt)
               })
             })]
           })]
@@ -123,18 +123,18 @@ export const modules = {
       })
     }
   },
-  56047: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => ls
+  56001: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => gs
     });
-    var Ps = qs(60),
-      as = qs(436),
-      Ys = qs(25),
-      bs = qs(44400),
-      gs = qs(2297),
-      vs = qs(44405);
+    var ks = ts(49),
+      os = ts(392),
+      Es = ts(12),
+      Ps = ts(44456),
+      Os = ts(2249),
+      zs = ts(44463);
 
-    function Fs(ss) {
+    function hs(ss) {
       switch (ss.kind) {
         case "unlock":
           return [ss.event.key];
@@ -147,246 +147,246 @@ export const modules = {
       }
     }
 
-    function zs(ss, Ms) {
-      return "moreUnlocks" === ss.kind && "moreUnlocks" === Ms.kind ? {
+    function ps(ss, Cs) {
+      return "moreUnlocks" === ss.kind && "moreUnlocks" === Cs.kind ? {
         kind: "moreUnlocks",
-        events: [...ss.events, ...Ms.events]
-      } : "claimed" === ss.kind && "claimed" === Ms.kind ? {
+        events: [...ss.events, ...Cs.events]
+      } : "claimed" === ss.kind && "claimed" === Cs.kind ? {
         kind: "claimed",
-        claimed: (0, vs.g)(ss.claimed, Ms.claimed)
+        claimed: (0, zs.e)(ss.claimed, Cs.claimed)
       } : null
     }
-    var Xs = qs(2302),
-      ds = (qs(39122), qs(1345)),
-      os = qs.n(ds),
-      Bs = qs(110),
-      Os = qs(39154),
-      is = qs(39149),
-      Ds = qs(39141),
-      ts = qs(1467),
-      Gs = qs(2728),
-      Zs = qs(5515),
-      Us = qs(44436),
-      Qs = qs(44530),
-      Ws = qs(44498),
-      Es = qs(39136),
-      cs = qs(44466),
-      Ss = qs(39166),
-      ps = qs(44511),
-      Hs = qs(1552);
+    var xs = ts(2263),
+      Ds = (ts(39280), ts(1325)),
+      qs = ts.n(Ds),
+      fs = ts(110),
+      Hs = ts(39305),
+      Ts = ts(39297),
+      Ms = ts(39294),
+      ws = ts(1428),
+      Xs = ts(2746),
+      As = ts(5579),
+      Ss = ts(44485),
+      us = ts(44579),
+      ns = ts(44551),
+      vs = ts(39292),
+      ls = ts(44512),
+      Vs = ts(39314),
+      Gs = ts(44555),
+      as = ts(1516);
 
-    function Ks(ss, Ms) {
-      var qs;
-      const Ps = null !== (qs = (0, Bs.b)(Ms.companions, ss)) && void 0 !== qs ? qs : null,
-        as = (0, ps.d)(Ms, ss);
-      if (as) {
+    function Fs(ss, Cs) {
+      var ts;
+      const ks = null !== (ts = (0, fs.b)(Cs.companions, ss)) && void 0 !== ts ? ts : null,
+        os = (0, Gs.c)(Cs, ss);
+      if (os) {
         const {
-          scope: Ms,
-          id: qs,
-          title: Ys,
-          description: bs,
-          gameName: gs
-        } = as;
+          scope: Cs,
+          id: ts,
+          title: Es,
+          description: Ps,
+          gameName: Os
+        } = os;
         return {
           key: ss,
-          scope: Ms,
-          id: qs,
-          title: Ys,
-          description: bs,
+          scope: Cs,
+          id: ts,
+          title: Es,
+          description: Ps,
           difficulty: "easy",
           claimXp: 0,
           reward: null,
-          creatorGameName: gs,
-          companion: Ps
+          creatorGameName: Os,
+          companion: ks
         }
       }
-      const Ys = (0, Os.k)(ss),
-        bs = is.g.getDefinition(ss);
-      return Ys && bs ? {
+      const Es = (0, Hs.j)(ss),
+        Ps = Ts.c.getDefinition(ss);
+      return Es && Ps ? {
         key: ss,
-        scope: Ys.scope,
-        id: Ys.name,
-        title: bs.title,
-        description: bs.description,
-        difficulty: (0, Ds.C)(bs),
-        claimXp: (0, Ds.P)(bs),
-        reward: is.g.getReward(ss),
+        scope: Es.scope,
+        id: Es.name,
+        title: Ps.title,
+        description: Ps.description,
+        difficulty: (0, Ms.H)(Ps),
+        claimXp: (0, Ms.Y)(Ps),
+        reward: Ts.c.getReward(ss),
         creatorGameName: null,
-        companion: Ps
+        companion: ks
       } : (console.warn(`No achievement ${ss} to announce`), null)
     }
 
-    function ns(ss) {
-      return ss.reduce(((ss, Ms) => Ds.f.indexOf(Ms.difficulty) > Ds.f.indexOf(ss.difficulty) ? Ms : ss))
+    function Bs(ss) {
+      return ss.reduce(((ss, Cs) => Ms.e.indexOf(Cs.difficulty) > Ms.e.indexOf(ss.difficulty) ? Cs : ss))
     }
 
-    function Is(ss) {
+    function bs(ss) {
       return ss.filter((ss => null !== ss && "" !== ss)).join(" \xb7 ")
     }
 
-    function ks(ss, Ms, qs, Ps, as, Ys) {
-      const bs = Ps.length.toLocaleString(Ms);
-      if ("claimed" === qs.kind) {
-        const as = Is((0, Ss.D)(ss, Ms, qs.claimed.xp, qs.claimed.rewards)),
-          Ys = "" === as ? null : as;
-        return 1 === Ps.length ? {
-          name: Ps[0].title,
+    function cs(ss, Cs, ts, ks, os, Es) {
+      const Ps = ks.length.toLocaleString(Cs);
+      if ("claimed" === ts.kind) {
+        const os = bs((0, Vs.M)(ss, Cs, ts.claimed.xp, ts.claimed.rewards)),
+          Es = "" === os ? null : os;
+        return 1 === ks.length ? {
+          name: ks[0].title,
           happened: ss("achievements:toastClaimedOne"),
-          gains: Ys,
+          gains: Es,
           description: null
         } : {
           name: ss("achievements:toastClaimedMany", {
-            count: bs
+            count: Ps
           }),
           happened: null,
-          gains: Ys,
+          gains: Es,
           description: null
         }
       }
-      const gs = function(ss, Ms, qs, Ps) {
-          const as = qs.filter((ss => Ps.unclaimed.includes(ss.key)));
-          let Ys = 0;
-          for (const vs of as) Ys += vs.claimXp;
-          const bs = ss => Ps.rewardScopes.includes(ss.scope),
-            [gs] = as;
-          if (1 === as.length && gs.reward && !bs(gs)) return (0, Ss.G)(ss, Ms, Ys, [gs.reward], gs.scope);
-          const Fs = (0, vs.k)(as.map((ss => bs(ss) ? ss.reward : null)));
-          return (0, Ss.G)(ss, Ms, Ys, Fs, null)
-        }(ss, Ms, Ps, as),
-        Fs = Ys && null !== gs ? ss("achievements:toastToClaim", {
-          what: gs
-        }) : gs;
-      if ("backfill" === qs.kind) return {
-        name: (0, Ss.C)(ss, Ms, qs.backfill.scope, qs.backfill.keys),
+      const Os = function(ss, Cs, ts, ks) {
+          const os = ts.filter((ss => ks.unclaimed.includes(ss.key)));
+          let Es = 0;
+          for (const zs of os) Es += zs.claimXp;
+          const Ps = ss => ks.rewardScopes.includes(ss.scope),
+            [Os] = os;
+          if (1 === os.length && Os.reward && !Ps(Os)) return (0, Vs.N)(ss, Cs, Es, [Os.reward], Os.scope);
+          const hs = (0, zs.f)(os.map((ss => Ps(ss) ? ss.reward : null)));
+          return (0, Vs.N)(ss, Cs, Es, hs, null)
+        }(ss, Cs, ks, os),
+        hs = Es && null !== Os ? ss("achievements:toastToClaim", {
+          what: Os
+        }) : Os;
+      if ("backfill" === ts.kind) return {
+        name: (0, Vs.I)(ss, Cs, ts.backfill.scope, ts.backfill.keys),
         happened: null,
-        gains: Fs,
+        gains: hs,
         description: null
       };
-      if ("unlock" === qs.kind || 1 === Ps.length) {
-        const [Ms] = Ps;
-        if (null !== Ms.creatorGameName) return {
-          name: Ms.title,
-          happened: (0, Hs.jsxs)(Hs.Fragment, {
-            children: [(0, Hs.jsx)(Ws.g, {}), Is([ss("achievements:toastCreator"), Ms.creatorGameName])]
+      if ("unlock" === ts.kind || 1 === ks.length) {
+        const [Cs] = ks;
+        if (null !== Cs.creatorGameName) return {
+          name: Cs.title,
+          happened: (0, as.jsxs)(as.Fragment, {
+            children: [(0, as.jsx)(ns.g, {}), bs([ss("achievements:toastCreator"), Cs.creatorGameName])]
           }),
           gains: null,
-          description: Ms.description
+          description: Cs.description
         };
-        const qs = null === Ms.companion ? ss("achievements:toastUnlocked") : ss("achievements:toastUnlockedWith", {
-          name: Ms.companion
+        const ts = null === Cs.companion ? ss("achievements:toastUnlocked") : ss("achievements:toastUnlockedWith", {
+          name: Cs.companion
         });
         return {
-          name: Ms.title,
-          happened: (0, Hs.jsxs)(Hs.Fragment, {
-            children: [(0, Hs.jsx)(cs.e, {
-              difficulty: Ms.difficulty,
+          name: Cs.title,
+          happened: (0, as.jsxs)(as.Fragment, {
+            children: [(0, as.jsx)(ls.c, {
+              difficulty: Cs.difficulty,
               labelShown: !1
-            }), qs]
+            }), ts]
           }),
-          gains: Fs,
-          description: `${(0,Ss.u)(ss,Ms.scope)} \xb7 ${Ms.description}`
+          gains: hs,
+          description: `${(0,Vs.A)(ss,Cs.scope)} \xb7 ${Cs.description}`
         }
       }
       return {
         name: ss("achievements:toastMoreUnlocked", {
-          count: bs
+          count: Ps
         }),
         happened: null,
-        gains: Fs,
+        gains: hs,
         description: null
       }
     }
 
-    function xs(ss, Ms) {
-      return "claimed" !== ss.kind && Fs(ss).some((ss => Ms.claimable.includes(ss)))
+    function Ks(ss, Cs) {
+      return "claimed" !== ss.kind && hs(ss).some((ss => Cs.claimable.includes(ss)))
     }
 
-    function Ls(ss) {
-      const Ms = function(ss, Ms) {
-        const qs = Fs(ss).flatMap((ss => {
-          var qs;
-          return Ms.claimable.includes(ss) && null !== (qs = Ks(ss, Ms)) && void 0 !== qs ? qs : []
+    function Rs(ss) {
+      const Cs = function(ss, Cs) {
+        const ts = hs(ss).flatMap((ss => {
+          var ts;
+          return Cs.claimable.includes(ss) && null !== (ts = Fs(ss, Cs)) && void 0 !== ts ? ts : []
         }));
-        return qs.length > 0 ? ns(qs).key : null
-      }(ss, bs.achievementClientState.getSnapshot());
-      null !== Ms && (0, Qs.m)(Ms), Ys.d.set({
-        openEverythingMenuName: as.D
+        return ts.length > 0 ? Bs(ts).key : null
+      }(ss, Ps.achievementClientState.getSnapshot());
+      null !== Cs && (0, us.j)(Cs), Es.c.set({
+        openEverythingMenuName: os.s
       })
-    }(0, Xs.e)({
+    }(0, xs.j)({
       View: function(ss) {
         let {
-          toastKey: Ms,
-          card: qs,
-          showKeys: as,
-          hide: Ys
+          toastKey: Cs,
+          card: ts,
+          showKeys: os,
+          hide: Es
         } = ss;
         const {
-          t: bs,
-          selectedLanguage: vs
-        } = (0, ts.H)(), zs = (0, Us.h)(), Xs = xs(qs, zs);
-        (0, Ps.useEffect)((() => {
-          as && Xs && gs.i.noteActionShown(Ms, Zs.x)
-        }), [Ms, qs, as, Xs]);
-        const ds = Fs(qs).flatMap((ss => {
-          var Ms;
-          return null !== (Ms = Ks(ss, zs)) && void 0 !== Ms ? Ms : []
+          t: Ps,
+          selectedLanguage: zs
+        } = (0, ws.F)(), ps = (0, Ss.g)(), xs = Ks(ts, ps);
+        (0, ks.useEffect)((() => {
+          os && xs && Os.j.noteActionShown(Cs, As.A)
+        }), [Cs, ts, os, xs]);
+        const Ds = hs(ts).flatMap((ss => {
+          var Cs;
+          return null !== (Cs = Fs(ss, ps)) && void 0 !== Cs ? Cs : []
         }));
-        if (0 === ds.length) return null;
-        const Bs = ns(ds),
+        if (0 === Ds.length) return null;
+        const fs = Bs(Ds),
           {
-            name: Os,
-            happened: is,
-            gains: Ds,
-            description: Qs
-          } = ks(bs, vs.code, qs, ds, zs, Xs);
-        return (0, Hs.jsxs)("div", {
-          className: os()("NotificationToast NotificationToastNamed AchievementNotificationToast", (0, cs.g)(Bs.difficulty)),
-          children: [(0, Hs.jsx)("div", {
+            name: Hs,
+            happened: Ts,
+            gains: Ms,
+            description: us
+          } = cs(Ps, zs.code, ts, Ds, ps, xs);
+        return (0, as.jsxs)("div", {
+          className: qs()("NotificationToast NotificationToastNamed AchievementNotificationToast", (0, ls.d)(fs.difficulty)),
+          children: [(0, as.jsx)("div", {
             className: "NotificationToastIcon",
-            children: (0, Hs.jsx)(Es.b, {
+            children: (0, as.jsx)(vs.e, {
               className: "AchievementNotificationToastIcon",
-              scope: Bs.scope,
-              id: Bs.id,
+              scope: fs.scope,
+              id: fs.id,
               locked: !1
             })
-          }), (0, Hs.jsxs)("div", {
+          }), (0, as.jsxs)("div", {
             className: "NotificationToastText",
-            title: null !== Qs && void 0 !== Qs ? Qs : void 0,
-            children: [(0, Hs.jsx)("div", {
+            title: null !== us && void 0 !== us ? us : void 0,
+            children: [(0, as.jsx)("div", {
               className: "NotificationToastName",
-              children: Os
-            }), [is, Ds].map(((ss, Ms) => ss && (0, Hs.jsx)("div", {
+              children: Hs
+            }), [Ts, Ms].map(((ss, Cs) => ss && (0, as.jsx)("div", {
               className: "NotificationToastStatus",
-              children: (0, Hs.jsx)("span", {
+              children: (0, as.jsx)("span", {
                 children: ss
               })
-            }, Ms)))]
-          }), (0, Hs.jsx)(Gs.d, {
-            action: Xs ? {
-              label: bs("achievements:toastShow"),
+            }, Cs)))]
+          }), (0, as.jsx)(Xs.d, {
+            action: xs ? {
+              label: Ps("achievements:toastShow"),
               answersToY: !0,
               analyticsClick: {
                 id: "achievements.toast_show",
                 value: "click"
               },
               onClick: () => {
-                Ls(qs), Ys()
+                Rs(ts), Es()
               }
             } : null,
-            showKeys: as,
-            hide: Ys
+            showKeys: os,
+            hide: Es
           })]
         })
       },
-      isClaimable: ss => xs(ss, bs.achievementClientState.getSnapshot()),
-      show: Ls
+      isClaimable: ss => Ks(ss, Ps.achievementClientState.getSnapshot()),
+      show: Rs
     });
-    const Ts = new class {
+    const Ls = new class {
       constructor(ss) {
         this.options = ss, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.isFeedScheduled = !1
       }
       attach(ss) {
-        const Ms = [ss.onUnlock((ss => {
+        const Cs = [ss.onUnlock((ss => {
           this.push(ss)
         })), ss.onBackfill((ss => {
           this.pushBackfill(ss)
@@ -394,11 +394,11 @@ export const modules = {
           this.pushClaimed(ss)
         })), ss.subscribe((() => {
           !0 === ss.getSnapshot().hidden && this.clear()
-        })), gs.i.addListener((() => {
+        })), Os.j.addListener((() => {
           this.scheduleFeed()
         }))];
         return () => {
-          for (const ss of Ms) ss();
+          for (const ss of Cs) ss();
           this.clear()
         }
       }
@@ -406,7 +406,7 @@ export const modules = {
         this.isHeld = ss, this.feed()
       }
       achievementsMenuOpened() {
-        this.pending = [], this.waiting = this.waiting.filter((ss => "claimed" === ss.kind)), gs.i.hideAchievements((ss => "claimed" !== ss.kind))
+        this.pending = [], this.waiting = this.waiting.filter((ss => "claimed" === ss.kind)), Os.j.hideAchievements((ss => "claimed" !== ss.kind))
       }
       push(ss) {
         this.pending.push(ss), this.flushTimeout ??= setTimeout((() => {
@@ -426,20 +426,20 @@ export const modules = {
         })
       }
       clear() {
-        null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], gs.i.hideAchievements((() => !0))
+        null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], Os.j.hideAchievements((() => !0))
       }
       flush() {
         const ss = this.pending.filter((ss => this.options.isAnnounceable(ss.key)));
         if (this.pending = [], !this.options.isAchievementsMenuOpen())
-          for (const Ms of ss) {
+          for (const Cs of ss) {
             const ss = this.getCards(),
-              qs = ss.filter((ss => "unlock" === ss.kind)).length < 3 && !ss.some((ss => "moreUnlocks" === ss.kind));
-            this.enqueue(qs ? {
+              ts = ss.filter((ss => "unlock" === ss.kind)).length < 3 && !ss.some((ss => "moreUnlocks" === ss.kind));
+            this.enqueue(ts ? {
               kind: "unlock",
-              event: Ms
+              event: Cs
             } : {
               kind: "moreUnlocks",
-              events: [Ms]
+              events: [Cs]
             })
           }
       }
@@ -447,12 +447,12 @@ export const modules = {
         return [...this.getShownCards(), ...this.waiting]
       }
       getShownCards() {
-        return gs.i.getToasts().flatMap((ss => "achievement" === ss.kind ? [ss.card] : []))
+        return Os.j.getToasts().flatMap((ss => "achievement" === ss.kind ? [ss.card] : []))
       }
       enqueue(ss) {
-        for (const [Ms, qs] of this.waiting.entries()) {
-          const Ps = zs(qs, ss);
-          if (Ps) return void(this.waiting[Ms] = Ps)
+        for (const [Cs, ts] of this.waiting.entries()) {
+          const ks = ps(ts, ss);
+          if (ks) return void(this.waiting[Cs] = ks)
         }
         this.waiting.push(ss), this.feed()
       }
@@ -462,133 +462,133 @@ export const modules = {
         })))
       }
       feed() {
-        if (!this.isHeld && (this.waiting = this.waiting.filter((ss => !gs.i.joinAchievement((Ms => zs(Ms, ss))))), !this.options.isAchievementsMenuOpen()))
-          for (; this.waiting.length > 0 && gs.i.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
-            const [ss, ...Ms] = this.waiting;
-            this.waiting = Ms, gs.i.showAchievement("moreUnlocks" === ss.kind && 1 === ss.events.length ? {
+        if (!this.isHeld && (this.waiting = this.waiting.filter((ss => !Os.j.joinAchievement((Cs => ps(Cs, ss))))), !this.options.isAchievementsMenuOpen()))
+          for (; this.waiting.length > 0 && Os.j.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
+            const [ss, ...Cs] = this.waiting;
+            this.waiting = Cs, Os.j.showAchievement("moreUnlocks" === ss.kind && 1 === ss.events.length ? {
               kind: "unlock",
               event: ss.events[0]
             } : ss)
           }
       }
     }({
-      isAchievementsMenuOpen: () => Ys.d.get("openEverythingMenuName") === as.D,
-      isAnnounceable: ss => null !== Ks(ss, bs.achievementClientState.getSnapshot()),
-      getShownLimit: () => Ys.d.get("isTouchScreen") ? 2 : 3
+      isAchievementsMenuOpen: () => Es.c.get("openEverythingMenuName") === os.s,
+      isAnnounceable: ss => null !== Fs(ss, Ps.achievementClientState.getSnapshot()),
+      getShownLimit: () => Es.c.get("isTouchScreen") ? 2 : 3
     });
 
-    function ls() {
+    function gs() {
       const {
         openEverythingMenuName: ss,
-        loadingOverlayVisible: Ms
-      } = (0, Ys.p)(["openEverythingMenuName", "loadingOverlayVisible"]), qs = ss === as.D;
-      return (0, Ps.useEffect)((() => {
-        Ts.setHeld(Ms || qs)
-      }), [Ms, qs]), (0, Ps.useEffect)((() => Ts.attach(bs.achievementClientState)), []), (0, Ps.useEffect)((() => {
-        qs && Ts.achievementsMenuOpened()
-      }), [qs]), null
+        loadingOverlayVisible: Cs
+      } = (0, Es.j)(["openEverythingMenuName", "loadingOverlayVisible"]), ts = ss === os.s;
+      return (0, ks.useEffect)((() => {
+        Ls.setHeld(Cs || ts)
+      }), [Cs, ts]), (0, ks.useEffect)((() => Ls.attach(Ps.achievementClientState)), []), (0, ks.useEffect)((() => {
+        ts && Ls.achievementsMenuOpened()
+      }), [ts]), null
     }
   },
-  44530: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      i: () => bs,
-      m: () => Ys
+  44579: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Os,
+      f: () => Ps,
+      j: () => Es
     });
-    const Ps = 5e3;
-    let as = null;
+    const ks = 5e3;
+    let os = null;
 
-    function Ys(ss) {
-      as = {
+    function Es(ss) {
+      os = {
         key: ss,
         atMs: performance.now()
       }
     }
 
-    function bs() {
-      return as && performance.now() - as.atMs < Ps ? as.key : null
+    function Ps() {
+      return os && performance.now() - os.atMs < ks ? os.key : null
     }
 
-    function gs() {
-      as = null
+    function Os() {
+      os = null
     }
   },
-  44511: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => bs,
-      e: () => Ys
+  44555: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Ps,
+      d: () => Es
     });
-    var Ps = qs(39154);
+    var ks = ts(39305);
 
-    function as(ss, Ms) {
-      let qs = 0;
-      for (const Ys in ss.unlocks) {
-        var as;
-        (null === (as = (0, Ps.k)(Ys)) || void 0 === as ? void 0 : as.scope) === Ms && qs++
+    function os(ss, Cs) {
+      let ts = 0;
+      for (const Es in ss.unlocks) {
+        var os;
+        (null === (os = (0, ks.j)(Es)) || void 0 === os ? void 0 : os.scope) === Cs && ts++
       }
-      return qs
+      return ts
     }
 
-    function Ys(ss) {
+    function Es(ss) {
       const {
-        creatorSet: Ms
-      } = ss, qs = [];
-      if (Ms) {
+        creatorSet: Cs
+      } = ss, ts = [];
+      if (Cs) {
         const {
-          scope: Ys,
-          name: bs
-        } = Ms.game, gs = Ms.achievements.map((Ms => {
-          const qs = (0, Ps.h)(Ys, Ms.id),
-            as = Object.hasOwn(ss.unlocks, qs) ? ss.unlocks[qs] : null,
-            bs = Object.hasOwn(ss.counters, qs) ? ss.counters[qs] : 0;
+          scope: Es,
+          name: Ps
+        } = Cs.game, Os = Cs.achievements.map((Cs => {
+          const ts = (0, ks.e)(Es, Cs.id),
+            os = Object.hasOwn(ss.unlocks, ts) ? ss.unlocks[ts] : null,
+            Ps = Object.hasOwn(ss.counters, ts) ? ss.counters[ts] : 0;
           return {
-            key: qs,
-            scope: Ys,
-            id: Ms.id,
-            title: Ms.title,
-            description: Ms.description,
-            unlockedAt: as,
-            progress: null === as && void 0 !== Ms.target ? {
-              value: Math.min(bs, Ms.target),
-              target: Ms.target
+            key: ts,
+            scope: Es,
+            id: Cs.id,
+            title: Cs.title,
+            description: Cs.description,
+            unlockedAt: os,
+            progress: null === os && void 0 !== Cs.target ? {
+              value: Math.min(Ps, Cs.target),
+              target: Cs.target
             } : null
           }
         }));
-        qs.push({
-          scope: Ys,
-          name: bs,
+        ts.push({
+          scope: Es,
+          name: Ps,
           current: !0,
-          unlocked: as(ss, Ys),
-          total: gs.length,
-          achievements: [...gs.filter((ss => null !== ss.unlockedAt)), ...gs.filter((ss => null === ss.unlockedAt))]
+          unlocked: os(ss, Es),
+          total: Os.length,
+          achievements: [...Os.filter((ss => null !== ss.unlockedAt)), ...Os.filter((ss => null === ss.unlockedAt))]
         })
       }
-      for (const Ps of ss.creatorGames) Ps.scope !== (null === Ms || void 0 === Ms ? void 0 : Ms.game.scope) && qs.push({
-        scope: Ps.scope,
-        name: Ps.name,
+      for (const ks of ss.creatorGames) ks.scope !== (null === Cs || void 0 === Cs ? void 0 : Cs.game.scope) && ts.push({
+        scope: ks.scope,
+        name: ks.name,
         current: !1,
-        unlocked: as(ss, Ps.scope),
+        unlocked: os(ss, ks.scope),
         total: null,
         achievements: []
       });
-      return qs
+      return ts
     }
 
-    function bs(ss, Ms) {
-      const qs = (0, Ps.k)(Ms);
-      if (!qs || !(0, Ps.j)(qs.scope)) return null;
-      const [as] = Ys(ss), bs = null !== as && void 0 !== as && as.current && as.scope === qs.scope ? as.achievements.find((ss => ss.key === Ms)) : void 0;
-      return bs ? {
-        ...bs,
-        gameName: as.name
+    function Ps(ss, Cs) {
+      const ts = (0, ks.j)(Cs);
+      if (!ts || !(0, ks.h)(ts.scope)) return null;
+      const [os] = Es(ss), Ps = null !== os && void 0 !== os && os.current && os.scope === ts.scope ? os.achievements.find((ss => ss.key === Cs)) : void 0;
+      return Ps ? {
+        ...Ps,
+        gameName: os.name
       } : null
     }
   },
-  36531: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps
+  36629: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    const Ps = 10
+    const ks = 10
   }
 };
 Object.freeze(modules);

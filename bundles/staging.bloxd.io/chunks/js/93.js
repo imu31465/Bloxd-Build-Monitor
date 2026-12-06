@@ -1,11 +1,11 @@
 export const id = 93;
 export const ids = [93];
 export const modules = {
-  36457: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps
+  36550: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    const Ps = {
+    const ks = {
       "AK-47": {
         gunType: "semi_automatic",
         scopeType: "none",
@@ -524,7 +524,7 @@ export const modules = {
         aimZoomFactor: 2.8
       }
     };
-    for (const as of Object.values(Ps)) as.msPerRound = 60 / as.fireRate * 1e3, as.msPerRoundTouchScreen = void 0 !== as.fireRateWithHeldTouch ? 60 / as.fireRateWithHeldTouch * 1e3 : as.msPerRound, as.cadenceMs ??= as.msPerRound, as.altYVelocityInaccuracy ??= as.yVelocityInaccuracy, as.altInaccuracyFromJump ??= as.inaccuracyFromJump
+    for (const os of Object.values(ks)) os.msPerRound = 60 / os.fireRate * 1e3, os.msPerRoundTouchScreen = void 0 !== os.fireRateWithHeldTouch ? 60 / os.fireRateWithHeldTouch * 1e3 : os.msPerRound, os.cadenceMs ??= os.msPerRound, os.altYVelocityInaccuracy ??= os.yVelocityInaccuracy, os.altInaccuracyFromJump ??= os.inaccuracyFromJump
   }
 };
 Object.freeze(modules);

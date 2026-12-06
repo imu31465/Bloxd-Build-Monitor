@@ -1,11 +1,11 @@
 export const id = 111;
 export const ids = [111];
 export const modules = {
-  6472: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => Ps
+  6620: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => ks
     });
-    const Ps = String.raw`export interface GameApi {
+    const ks = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.

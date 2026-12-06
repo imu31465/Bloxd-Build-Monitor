@@ -1,19 +1,19 @@
 export const id = 26;
 export const ids = [26];
 export const modules = {
-  42731: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => as
+  42806: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => os
     });
-    var Ps = qs(28);
-    const as = function(ss, Ms, qs) {
-      let as;
+    var ks = ts(14);
+    const os = function(ss, Cs, ts) {
+      let os;
       return {
         onCreate: ss => {
-          as = ss
+          os = ss
         },
-        onPlayerClick: (ss, Ms, qs, Ys, bs, gs) => {
-          Ms || "Workbench" !== as.getMetaInfo(gs).rootName || Ps.l.ez("toggleMenu", "inventory|Workbench")
+        onPlayerClick: (ss, Cs, ts, Es, Ps, Os) => {
+          Cs || "Workbench" !== os.getMetaInfo(Os).rootName || ks.j.vx("toggleMenu", "inventory|Workbench")
         }
       }
     }

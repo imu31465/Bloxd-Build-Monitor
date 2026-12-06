@@ -1,11 +1,11 @@
 export const id = 250;
 export const ids = [250];
 export const modules = {
-  36531: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ps
+  36629: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    const Ps = 10
+    const ks = 10
   }
 };
 Object.freeze(modules);

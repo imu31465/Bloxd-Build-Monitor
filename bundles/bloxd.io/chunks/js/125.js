@@ -1,92 +1,92 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  6597: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => ds
+  6763: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Ds
     });
-    var Ps = qs(1345),
-      as = qs.n(Ps),
-      Ys = qs(1713),
-      bs = qs(1796),
-      gs = qs(5353),
-      vs = qs(830),
-      Fs = qs(4367),
-      zs = qs(5374),
-      Xs = qs(1552);
+    var ks = ts(1325),
+      os = ts.n(ks),
+      Es = ts(1679),
+      Ps = ts(1778),
+      Os = ts(5448),
+      zs = ts(763),
+      hs = ts(4445),
+      ps = ts(5469),
+      xs = ts(1516);
 
-    function ds(ss) {
+    function Ds(ss) {
       let {
-        game: Ms
+        game: Cs
       } = ss;
-      const qs = (0, vs.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Ps = (0, Fs.e)(Ms, qs),
-        ds = (0, gs.g)(Ps),
-        os = void 0 !== ds.blurhash;
-      return (0, Xs.jsxs)("div", {
+      const ts = (0, zs.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        ks = (0, hs.f)(Cs, ts),
+        Ds = (0, Os.f)(ks),
+        qs = void 0 !== Ds.blurhash;
+      return (0, xs.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [ds.isLoading && !os && (0, Xs.jsx)(bs.c, {
+        children: [Ds.isLoading && !qs && (0, xs.jsx)(Ps.b, {
           loaderType: "Secondary"
-        }), !ds.failed && (null !== ds.src || os) && (0, Xs.jsx)("div", {
-          className: as()("SchematicImage", zs.l, {
-            SchematicImageFadeIn: ds.fadeIn && !os
+        }), !Ds.failed && (null !== Ds.src || qs) && (0, xs.jsx)("div", {
+          className: os()("SchematicImage", ps.l, {
+            SchematicImageFadeIn: Ds.fadeIn && !qs
           }),
-          style: (0, zs.i)(ds),
-          children: (0, Xs.jsx)(zs.e, {
-            image: ds
+          style: (0, ps.i)(Ds),
+          children: (0, xs.jsx)(ps.e, {
+            image: Ds
           })
-        }), ds.failed && (0, Xs.jsx)("div", {
+        }), Ds.failed && (0, xs.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Xs.jsx)(Ys.c, {
+          children: (0, xs.jsx)(Es.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6586: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => cs
+  6751: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => ls
     });
-    qs(6594);
-    var Ps = qs(60),
-      as = qs(1345),
-      Ys = qs.n(as),
-      bs = qs(436),
-      gs = qs(1326),
-      vs = qs(422),
-      Fs = qs(1467),
-      zs = qs(1368),
-      Xs = qs(1831),
-      ds = qs(6597),
-      os = qs(1785),
-      Bs = qs(6604),
-      Os = qs(1796),
-      is = qs(1855),
-      Ds = qs(5955),
-      ts = qs(1713),
-      Gs = qs(1318),
-      Zs = qs(3977),
-      Us = qs(6613),
-      Qs = qs(1880),
-      Ws = qs(1552);
+    ts(6757);
+    var ks = ts(49),
+      os = ts(1325),
+      Es = ts.n(os),
+      Ps = ts(392),
+      Os = ts(1300),
+      zs = ts(380),
+      hs = ts(1428),
+      ps = ts(1343),
+      xs = ts(1824),
+      Ds = ts(6763),
+      qs = ts(1766),
+      fs = ts(6768),
+      Hs = ts(1778),
+      Ts = ts(1839),
+      Ms = ts(6079),
+      ws = ts(1679),
+      Xs = ts(1294),
+      As = ts(4005),
+      Ss = ts(6773),
+      us = ts(1870),
+      ns = ts(1516);
 
-    function Es() {
+    function vs() {
       const {
         t: ss
-      } = (0, Fs.H)(), Ms = (0, is.useNavigatePreserveSearch)(), qs = (0, Zs.l)(), as = (0, Ps.useMemo)((() => [...Gs.d].sort(((Ms, Ps) => {
-        var as, Ys;
-        const bs = (null !== (as = (0, Zs.c)(Ps, qs)) && void 0 !== as ? as : 0) - (null !== (Ys = (0, Zs.c)(Ms, qs)) && void 0 !== Ys ? Ys : 0);
-        return 0 !== bs ? bs : (0, Qs.r)(Ms, ss).localeCompare((0, Qs.r)(Ps, ss))
-      }))), [qs, ss]);
-      return (0, Ws.jsxs)(Ws.Fragment, {
-        children: [(0, Ws.jsx)("div", {
+      } = (0, hs.F)(), Cs = (0, Ts.useNavigatePreserveSearch)(), ts = (0, As.j)(), os = (0, ks.useMemo)((() => [...Xs.d].sort(((Cs, ks) => {
+        var os, Es;
+        const Ps = (null !== (os = (0, As.d)(ks, ts)) && void 0 !== os ? os : 0) - (null !== (Es = (0, As.d)(Cs, ts)) && void 0 !== Es ? Es : 0);
+        return 0 !== Ps ? Ps : (0, us.o)(Cs, ss).localeCompare((0, us.o)(ks, ss))
+      }))), [ts, ss]);
+      return (0, ns.jsxs)(ns.Fragment, {
+        children: [(0, ns.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, Ws.jsx)("h1", {
+          children: (0, ns.jsx)("h1", {
             className: "StudioPageTitle",
             children: ss("studio:firstPartyGames")
           })
-        }), (0, Ws.jsx)(Bs.e, {
+        }), (0, ns.jsx)(fs.d, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
@@ -95,23 +95,23 @@ export const modules = {
             key: "ccu",
             header: ss("studio:metricCcu")
           }],
-          rows: as,
+          rows: os,
           getRowKey: ss => ss,
-          renderRow: Ps => {
-            var as;
-            return (0, Ws.jsxs)("tr", {
+          renderRow: ks => {
+            var os;
+            return (0, ns.jsxs)("tr", {
               onClick: () => {
-                Ms((0, Qs.v)((0, gs.g)(Ps, !0)))
+                Cs((0, us.q)((0, Os.f)(ks, !0)))
               },
-              children: [(0, Ws.jsx)("td", {
-                children: (0, Ws.jsx)(Us.d, {
-                  thumbnail: (0, Ws.jsx)(Us.b, {
-                    game: Ps
+              children: [(0, ns.jsx)("td", {
+                children: (0, ns.jsx)(Ss.e, {
+                  thumbnail: (0, ns.jsx)(Ss.d, {
+                    game: ks
                   }),
-                  name: (0, Qs.r)(Ps, ss)
+                  name: (0, us.o)(ks, ss)
                 })
-              }), (0, Ws.jsx)("td", {
-                children: (0, vs.T)(null !== (as = (0, Zs.c)(Ps, qs)) && void 0 !== as ? as : 0)
+              }), (0, ns.jsx)("td", {
+                children: (0, zs.J)(null !== (os = (0, As.d)(ks, ts)) && void 0 !== os ? os : 0)
               })]
             })
           }
@@ -119,18 +119,18 @@ export const modules = {
       })
     }
 
-    function cs() {
+    function ls() {
       const {
         t: ss
-      } = (0, Fs.H)(), Ms = (0, is.useNavigatePreserveSearch)(), {
-        userContext: qs,
-        isUserContextUpdating: as
-      } = (0, zs.b)(), {
-        isCreating: Gs,
-        create: Zs
-      } = (0, Ds.f)(), [cs, Ss] = (0, Ps.useState)(null), [ps, Hs] = (0, Ps.useState)(null), [Ks, ns] = (0, Ps.useState)(!1);
-      (0, Ps.useEffect)((() => {
-        as || (ns(!1), Xs.e.getPublishedGamePreviews(qs, {
+      } = (0, hs.F)(), Cs = (0, Ts.useNavigatePreserveSearch)(), {
+        userContext: ts,
+        isUserContextUpdating: os
+      } = (0, ps.b)(), {
+        isCreating: Xs,
+        create: As
+      } = (0, Ms.d)(), [ls, Vs] = (0, ks.useState)(null), [Gs, as] = (0, ks.useState)(null), [Fs, Bs] = (0, ks.useState)(!1);
+      (0, ks.useEffect)((() => {
+        os || (Bs(!1), xs.e.getPublishedGamePreviews(ts, {
           searchQuery: null,
           pageNumber: 1,
           pageSize: 50,
@@ -141,46 +141,46 @@ export const modules = {
           gameCategories: [],
           upAndComing: !1
         }).then((ss => {
-          Ss({
+          Vs({
             ...ss,
-            results: (0, bs.mb)(ss.results)
+            results: (0, Ps.bb)(ss.results)
           })
         })).catch((ss => {
-          console.error("Failed to get owned published games", ss), ns(!0)
-        })), Xs.e.getOwnedUnpublishedGames(qs).then((ss => {
-          Hs(ss)
+          console.error("Failed to get owned published games", ss), Bs(!0)
+        })), xs.e.getOwnedUnpublishedGames(ts).then((ss => {
+          as(ss)
         })).catch((ss => {
-          console.error("Failed to get owned unpublished games", ss), ns(!0)
+          console.error("Failed to get owned unpublished games", ss), Bs(!0)
         })))
-      }), [as, qs]);
-      const Is = null !== cs && null !== ps ? [...cs.results, ...ps] : [],
-        ks = !Ks && (null === cs || null === ps),
-        xs = !ks && !Ks && 0 === Is.length,
-        Ls = !as && qs.playerHasRank("developer");
-      return (0, Ws.jsxs)("div", {
+      }), [os, ts]);
+      const bs = null !== ls && null !== Gs ? [...ls.results, ...Gs] : [],
+        cs = !Fs && (null === ls || null === Gs),
+        Ks = !cs && !Fs && 0 === bs.length,
+        Rs = !os && ts.playerHasRank("developer");
+      return (0, ns.jsxs)("div", {
         className: "StudioPage StudioGameList",
-        children: [(0, Ws.jsxs)("div", {
+        children: [(0, ns.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, Ws.jsx)("h1", {
+          children: [(0, ns.jsx)("h1", {
             className: "StudioPageTitle",
             children: ss("studio:myGames")
-          }), (0, Ws.jsxs)(os.j, {
-            onClick: Zs,
-            loading: Gs,
-            children: [(0, Ws.jsx)(ts.c, {
+          }), (0, ns.jsxs)(qs.h, {
+            onClick: As,
+            loading: Xs,
+            children: [(0, ns.jsx)(ws.c, {
               name: "plus"
             }), " ", ss("homePage:createCustomGame")]
           })]
-        }), ks && (0, Ws.jsx)("div", {
+        }), cs && (0, ns.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, Ws.jsx)(Os.c, {})
-        }), Ks && (0, Ws.jsx)("div", {
+          children: (0, ns.jsx)(Hs.b, {})
+        }), Fs && (0, ns.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
           children: ss("studio:failedToLoadGames")
-        }), xs && (0, Ws.jsx)("div", {
+        }), Ks && (0, ns.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
           children: ss("studio:noGamesYet")
-        }), !ks && !Ks && !xs && (0, Ws.jsx)(Bs.e, {
+        }), !cs && !Fs && !Ks && (0, ns.jsx)(fs.d, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
@@ -195,113 +195,113 @@ export const modules = {
             key: "favourites",
             header: ss("general:favourites")
           }],
-          rows: Is,
+          rows: bs,
           getRowKey: ss => ss.schematicId,
-          renderRow: qs => {
-            const Ps = function(ss) {
-              return (0, Qs.h)(ss.gamePublished, "takenDown" in ss && ss.takenDown)
-            }(qs);
-            return (0, Ws.jsxs)("tr", {
+          renderRow: ts => {
+            const ks = function(ss) {
+              return (0, us.e)(ss.gamePublished, "takenDown" in ss && ss.takenDown)
+            }(ts);
+            return (0, ns.jsxs)("tr", {
               onClick: () => {
                 var ss;
-                ss = qs.schematicId, Ms((0, Qs.v)((0, gs.e)(ss)))
+                ss = ts.schematicId, Cs((0, us.q)((0, Os.b)(ss)))
               },
-              children: [(0, Ws.jsx)("td", {
-                children: (0, Ws.jsx)(Us.d, {
-                  thumbnail: (0, Ws.jsx)(ds.e, {
-                    game: qs
+              children: [(0, ns.jsx)("td", {
+                children: (0, ns.jsx)(Ss.e, {
+                  thumbnail: (0, ns.jsx)(Ds.c, {
+                    game: ts
                   }),
-                  name: qs.name
+                  name: ts.name
                 })
-              }), (0, Ws.jsx)("td", {
-                children: (0, Ws.jsx)("span", {
-                  className: Ys()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === Ps,
-                    StudioGameListStatusChipTakenDown: "takenDown" === Ps
+              }), (0, ns.jsx)("td", {
+                children: (0, ns.jsx)("span", {
+                  className: Es()("StudioGameListStatusChip", {
+                    StudioGameListStatusChipPublished: "published" === ks,
+                    StudioGameListStatusChipTakenDown: "takenDown" === ks
                   }),
-                  children: (0, Qs.d)(ss, Ps)
+                  children: (0, us.d)(ss, ks)
                 })
-              }), (0, Ws.jsx)("td", {
-                children: (0, vs.T)(qs.ccu)
-              }), (0, Ws.jsx)("td", {
-                children: (0, vs.T)(qs.favourites)
+              }), (0, ns.jsx)("td", {
+                children: (0, zs.J)(ts.ccu)
+              }), (0, ns.jsx)("td", {
+                children: (0, zs.J)(ts.favourites)
               })]
             })
           }
-        }), Ls && (0, Ws.jsx)(Es, {})]
+        }), Rs && (0, ns.jsx)(vs, {})]
       })
     }
   },
-  6613: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => bs,
-      d: () => Ys
+  6773: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Ps,
+      e: () => Es
     });
-    var Ps = qs(1880),
-      as = qs(1552);
+    var ks = ts(1870),
+      os = ts(1516);
 
-    function Ys(ss) {
+    function Es(ss) {
       let {
-        thumbnail: Ms,
-        name: qs
+        thumbnail: Cs,
+        name: ts
       } = ss;
-      return (0, as.jsxs)("div", {
+      return (0, os.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, as.jsx)("div", {
+        children: [(0, os.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: Ms
-        }), (0, as.jsx)("span", {
+          children: Cs
+        }), (0, os.jsx)("span", {
           className: "StudioTableGameName",
-          children: qs
+          children: ts
         })]
       })
     }
 
-    function bs(ss) {
+    function Ps(ss) {
       let {
-        game: Ms
+        game: Cs
       } = ss;
-      return (0, as.jsx)("img", {
+      return (0, os.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, Ps.p)(Ms),
+        src: (0, ks.m)(Cs),
         alt: ""
       })
     }
   },
-  6604: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs
+  6768: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os
     });
-    var Ps = qs(60),
-      as = qs(1345),
-      Ys = qs.n(as),
-      bs = qs(1552);
+    var ks = ts(49),
+      os = ts(1325),
+      Es = ts.n(os),
+      Ps = ts(1516);
 
-    function gs(ss) {
+    function Os(ss) {
       let {
-        columns: Ms,
-        rows: qs,
-        getRowKey: as,
-        renderRow: gs,
-        className: vs
+        columns: Cs,
+        rows: ts,
+        getRowKey: os,
+        renderRow: Os,
+        className: zs
       } = ss;
-      return (0, bs.jsxs)("table", {
-        className: Ys()("Table", vs),
-        children: [(0, bs.jsx)("thead", {
-          children: (0, bs.jsx)("tr", {
-            children: Ms.map((ss => (0, bs.jsx)("th", {
+      return (0, Ps.jsxs)("table", {
+        className: Es()("Table", zs),
+        children: [(0, Ps.jsx)("thead", {
+          children: (0, Ps.jsx)("tr", {
+            children: Cs.map((ss => (0, Ps.jsx)("th", {
               children: ss.header
             }, ss.key)))
           })
-        }), (0, bs.jsx)("tbody", {
-          children: qs.map(((ss, Ms) => (0, bs.jsx)(Ps.Fragment, {
-            children: gs(ss, Ms)
-          }, as(ss))))
+        }), (0, Ps.jsx)("tbody", {
+          children: ts.map(((ss, Cs) => (0, Ps.jsx)(ks.Fragment, {
+            children: Os(ss, Cs)
+          }, os(ss))))
         })]
       })
     }
   },
-  6594: () => {}
+  6757: () => {}
 };
 Object.freeze(modules);
 for (const ss in modules) Object.freeze(modules[ss]);

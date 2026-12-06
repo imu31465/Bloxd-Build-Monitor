@@ -1,82 +1,82 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  43604: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => ds,
-      f: () => Xs,
-      g: () => vs,
-      i: () => os,
-      m: () => Fs,
-      q: () => gs,
-      r: () => zs
+  43659: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Ds,
+      f: () => xs,
+      i: () => zs,
+      k: () => qs,
+      o: () => hs,
+      q: () => Os,
+      r: () => ps
     });
-    var Ps = qs(41789),
-      as = qs(43611);
+    var ks = ts(41872),
+      os = ts(43664);
 
-    function Ys(ss, Ms, qs, Ps) {
-      switch (Ms) {
+    function Es(ss, Cs, ts, ks) {
+      switch (Cs) {
         case 5120: {
-          let Ms = ss.getInt8(qs);
-          return Ps && (Ms = Math.max(Ms / 127, -1)), Ms
+          let Cs = ss.getInt8(ts);
+          return ks && (Cs = Math.max(Cs / 127, -1)), Cs
         }
         case 5121: {
-          let Ms = ss.getUint8(qs);
-          return Ps && (Ms /= 255), Ms
+          let Cs = ss.getUint8(ts);
+          return ks && (Cs /= 255), Cs
         }
         case 5122: {
-          let Ms = ss.getInt16(qs, !0);
-          return Ps && (Ms = Math.max(Ms / 32767, -1)), Ms
+          let Cs = ss.getInt16(ts, !0);
+          return ks && (Cs = Math.max(Cs / 32767, -1)), Cs
         }
         case 5123: {
-          let Ms = ss.getUint16(qs, !0);
-          return Ps && (Ms /= 65535), Ms
+          let Cs = ss.getUint16(ts, !0);
+          return ks && (Cs /= 65535), Cs
         }
         case 5131:
-          return (0, as.d)(ss.getUint16(qs, !0));
+          return (0, os.d)(ss.getUint16(ts, !0));
         case 5124:
-          return ss.getInt32(qs, !0);
+          return ss.getInt32(ts, !0);
         case 5125:
-          return ss.getUint32(qs, !0);
+          return ss.getUint32(ts, !0);
         case 5126:
-          return ss.getFloat32(qs, !0);
+          return ss.getFloat32(ts, !0);
         default:
-          throw new Error(`Invalid component type ${Ms}`)
+          throw new Error(`Invalid component type ${Cs}`)
       }
     }
 
-    function bs(ss, Ms, qs, Ps, Ys) {
-      switch (Ms) {
+    function Ps(ss, Cs, ts, ks, Es) {
+      switch (Cs) {
         case 5120:
-          Ps && (Ys = Math.round(127 * Ys)), ss.setInt8(qs, Ys);
+          ks && (Es = Math.round(127 * Es)), ss.setInt8(ts, Es);
           break;
         case 5121:
-          Ps && (Ys = Math.round(255 * Ys)), ss.setUint8(qs, Ys);
+          ks && (Es = Math.round(255 * Es)), ss.setUint8(ts, Es);
           break;
         case 5122:
-          Ps && (Ys = Math.round(32767 * Ys)), ss.setInt16(qs, Ys, !0);
+          ks && (Es = Math.round(32767 * Es)), ss.setInt16(ts, Es, !0);
           break;
         case 5123:
-          Ps && (Ys = Math.round(65535 * Ys)), ss.setUint16(qs, Ys, !0);
+          ks && (Es = Math.round(65535 * Es)), ss.setUint16(ts, Es, !0);
           break;
         case 5131:
-          ss.setUint16(qs, (0, as.f)(Ys), !0);
+          ss.setUint16(ts, (0, os.j)(Es), !0);
           break;
         case 5124:
-          ss.setInt32(qs, Ys, !0);
+          ss.setInt32(ts, Es, !0);
           break;
         case 5125:
-          ss.setUint32(qs, Ys, !0);
+          ss.setUint32(ts, Es, !0);
           break;
         case 5126:
-          ss.setFloat32(qs, Ys, !0);
+          ss.setFloat32(ts, Es, !0);
           break;
         default:
-          throw new Error(`Invalid component type ${Ms}`)
+          throw new Error(`Invalid component type ${Cs}`)
       }
     }
 
-    function gs(ss) {
+    function Os(ss) {
       switch (ss) {
         case 5120:
         case 5121:
@@ -94,56 +94,56 @@ export const modules = {
       }
     }
 
-    function vs(ss, Ms, qs, Ps, as, vs, Fs, zs) {
-      const Xs = new Array(Ps),
-        ds = new Array(Ps);
+    function zs(ss, Cs, ts, ks, os, zs, hs, ps) {
+      const xs = new Array(ks),
+        Ds = new Array(ks);
       if (ss instanceof Array) {
-        let as = Ms / 4;
-        const Ys = qs / 4;
-        for (let Ms = 0; Ms < vs; Ms += Ps) {
-          for (let Ms = 0; Ms < Ps; Ms++) Xs[Ms] = ds[Ms] = ss[as + Ms];
-          zs(ds, Ms);
-          for (let Ms = 0; Ms < Ps; Ms++) Xs[Ms] !== ds[Ms] && (ss[as + Ms] = ds[Ms]);
-          as += Ys
+        let os = Cs / 4;
+        const Es = ts / 4;
+        for (let Cs = 0; Cs < zs; Cs += ks) {
+          for (let Cs = 0; Cs < ks; Cs++) xs[Cs] = Ds[Cs] = ss[os + Cs];
+          ps(Ds, Cs);
+          for (let Cs = 0; Cs < ks; Cs++) xs[Cs] !== Ds[Cs] && (ss[os + Cs] = Ds[Cs]);
+          os += Es
         }
       } else {
-        const os = ArrayBuffer.isView(ss) ? new DataView(ss.buffer, ss.byteOffset, ss.byteLength) : new DataView(ss),
-          Bs = gs(as);
-        for (let ss = 0; ss < vs; ss += Ps) {
-          for (let ss = 0, qs = Ms; ss < Ps; ss++, qs += Bs) Xs[ss] = ds[ss] = Ys(os, as, qs, Fs);
-          zs(ds, ss);
-          for (let ss = 0, qs = Ms; ss < Ps; ss++, qs += Bs) Xs[ss] !== ds[ss] && bs(os, as, qs, Fs, ds[ss]);
-          Ms += qs
+        const qs = ArrayBuffer.isView(ss) ? new DataView(ss.buffer, ss.byteOffset, ss.byteLength) : new DataView(ss),
+          fs = Os(os);
+        for (let ss = 0; ss < zs; ss += ks) {
+          for (let ss = 0, ts = Cs; ss < ks; ss++, ts += fs) xs[ss] = Ds[ss] = Es(qs, os, ts, hs);
+          ps(Ds, ss);
+          for (let ss = 0, ts = Cs; ss < ks; ss++, ts += fs) xs[ss] !== Ds[ss] && Ps(qs, os, ts, hs, Ds[ss]);
+          Cs += ts
         }
       }
     }
 
-    function Fs(ss, Ms, qs, as, Ys, bs, Fs, zs) {
-      const Xs = Ms * gs(qs),
-        ds = Fs * Ms;
-      if (5126 !== qs || Ys !== Xs) {
-        const Ps = new Float32Array(ds);
-        return vs(ss, as, Ys, Ms, qs, ds, bs, ((ss, qs) => {
-          for (let as = 0; as < Ms; as++) Ps[qs + as] = ss[as]
-        })), Ps
+    function hs(ss, Cs, ts, os, Es, Ps, hs, ps) {
+      const xs = Cs * Os(ts),
+        Ds = hs * Cs;
+      if (5126 !== ts || Es !== xs) {
+        const ks = new Float32Array(Ds);
+        return zs(ss, os, Es, Cs, ts, Ds, Ps, ((ss, ts) => {
+          for (let os = 0; os < Cs; os++) ks[ts + os] = ss[os]
+        })), ks
       }
-      if (!(ss instanceof Array || ss instanceof Float32Array) || 0 !== as || ss.length !== ds) {
+      if (!(ss instanceof Array || ss instanceof Float32Array) || 0 !== os || ss.length !== Ds) {
         if (ss instanceof Array) {
-          const Ms = as / 4;
-          return ss.slice(Ms, Ms + ds)
+          const Cs = os / 4;
+          return ss.slice(Cs, Cs + Ds)
         }
         if (ArrayBuffer.isView(ss)) {
-          const Ms = ss.byteOffset + as;
-          return 0 !== (3 & Ms) && (Ps.e.Warn("Float array must be aligned to 4-bytes border"), zs = !0), zs ? new Float32Array(ss.buffer.slice(Ms, Ms + ds * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(ss.buffer, Ms, ds)
+          const Cs = ss.byteOffset + os;
+          return 0 !== (3 & Cs) && (ks.e.Warn("Float array must be aligned to 4-bytes border"), ps = !0), ps ? new Float32Array(ss.buffer.slice(Cs, Cs + Ds * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(ss.buffer, Cs, Ds)
         }
-        return new Float32Array(ss, as, ds)
+        return new Float32Array(ss, os, Ds)
       }
-      return zs ? ss.slice() : ss
+      return ps ? ss.slice() : ss
     }
 
-    function zs(ss, Ms, qs, as, Ys, bs, Fs) {
-      const zs = gs(qs),
-        Xs = function(ss) {
+    function ps(ss, Cs, ts, os, Es, Ps, hs) {
+      const ps = Os(ts),
+        xs = function(ss) {
           switch (ss) {
             case 5120:
               return Int8Array;
@@ -163,118 +163,118 @@ export const modules = {
             default:
               throw new Error(`Invalid component type '${ss}'`)
           }
-        }(qs),
-        ds = bs * Ms;
+        }(ts),
+        Ds = Ps * Cs;
       if (Array.isArray(ss)) {
-        if (0 !== (3 & as) || 0 !== (3 & Ys)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
-        const Ps = as / 4,
-          gs = Ys / 4;
-        if (Ps + (bs - 1) * gs + Ms > ss.length) throw new Error("Last accessed index is out of bounds.");
-        if (gs < Ms) throw new Error("Data stride cannot be smaller than the component size.");
-        if (gs !== Ms) {
-          const Ps = new Xs(ds);
-          return vs(ss, as, Ys, Ms, qs, ds, !1, ((ss, qs) => {
-            for (let as = 0; as < Ms; as++) Ps[qs + as] = ss[as]
-          })), Ps
+        if (0 !== (3 & os) || 0 !== (3 & Es)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
+        const ks = os / 4,
+          Os = Es / 4;
+        if (ks + (Ps - 1) * Os + Cs > ss.length) throw new Error("Last accessed index is out of bounds.");
+        if (Os < Cs) throw new Error("Data stride cannot be smaller than the component size.");
+        if (Os !== Cs) {
+          const ks = new xs(Ds);
+          return zs(ss, os, Es, Cs, ts, Ds, !1, ((ss, ts) => {
+            for (let os = 0; os < Cs; os++) ks[ts + os] = ss[os]
+          })), ks
         }
-        return new Xs(ss.slice(Ps, Ps + ds))
+        return new xs(ss.slice(ks, ks + Ds))
       }
-      let os, Bs = as;
-      ArrayBuffer.isView(ss) ? (os = ss.buffer, Bs += ss.byteOffset) : os = ss;
-      if (Bs + (bs - 1) * Ys + Ms * zs > os.byteLength) throw new Error("Last accessed byte is out of bounds.");
-      const Os = Ms * zs;
-      if (Ys < Os) throw new Error("Byte stride cannot be smaller than the component's byte size.");
-      if (Ys !== Os) {
-        const ss = new Xs(ds),
-          qs = new Uint8Array(os, Bs),
-          Ps = new Uint8Array(ss.buffer),
-          as = Ms * zs;
-        for (let Ms = 0, gs = 0, vs = 0; Ms < bs; Ms++, gs += Ys, vs += as) Ps.set(qs.subarray(gs, gs + as), vs);
+      let qs, fs = os;
+      ArrayBuffer.isView(ss) ? (qs = ss.buffer, fs += ss.byteOffset) : qs = ss;
+      if (fs + (Ps - 1) * Es + Cs * ps > qs.byteLength) throw new Error("Last accessed byte is out of bounds.");
+      const Hs = Cs * ps;
+      if (Es < Hs) throw new Error("Byte stride cannot be smaller than the component's byte size.");
+      if (Es !== Hs) {
+        const ss = new xs(Ds),
+          ts = new Uint8Array(qs, fs),
+          ks = new Uint8Array(ss.buffer),
+          os = Cs * ps;
+        for (let Cs = 0, Os = 0, zs = 0; Cs < Ps; Cs++, Os += Es, zs += os) ks.set(ts.subarray(Os, Os + os), zs);
         return ss
       }
-      return 1 !== zs && 0 !== (Bs & zs - 1) && (Ps.e.Warn("Array must be aligned to border of element size. Data will be copied."), Fs = !0), Fs ? new Xs(os.slice(Bs, Bs + ds * zs)) : new Xs(os, Bs, ds)
+      return 1 !== ps && 0 !== (fs & ps - 1) && (ks.e.Warn("Array must be aligned to border of element size. Data will be copied."), hs = !0), hs ? new xs(qs.slice(fs, fs + Ds * ps)) : new xs(qs, fs, Ds)
     }
 
-    function Xs(ss, Ms, qs, as, Ys, bs, Fs, zs) {
-      const Xs = Ms * gs(qs),
-        ds = Fs * Ms;
-      if (zs.length !== ds) throw new Error("Output length is not valid");
-      if (5126 === qs && Ys === Xs)
+    function xs(ss, Cs, ts, os, Es, Ps, hs, ps) {
+      const xs = Cs * Os(ts),
+        Ds = hs * Cs;
+      if (ps.length !== Ds) throw new Error("Output length is not valid");
+      if (5126 === ts && Es === xs)
         if (ss instanceof Array) {
-          const Ms = as / 4;
-          zs.set(ss, Ms)
+          const Cs = os / 4;
+          ps.set(ss, Cs)
         } else if (ArrayBuffer.isView(ss)) {
-        const Ms = ss.byteOffset + as;
-        if (0 !== (3 & Ms)) return Ps.e.Warn("Float array must be aligned to 4-bytes border"), void zs.set(new Float32Array(ss.buffer.slice(Ms, Ms + ds * Float32Array.BYTES_PER_ELEMENT)));
-        const qs = new Float32Array(ss.buffer, Ms, ds);
-        zs.set(qs)
+        const Cs = ss.byteOffset + os;
+        if (0 !== (3 & Cs)) return ks.e.Warn("Float array must be aligned to 4-bytes border"), void ps.set(new Float32Array(ss.buffer.slice(Cs, Cs + Ds * Float32Array.BYTES_PER_ELEMENT)));
+        const ts = new Float32Array(ss.buffer, Cs, Ds);
+        ps.set(ts)
       } else {
-        const Ms = new Float32Array(ss, as, ds);
-        zs.set(Ms)
-      } else vs(ss, as, Ys, Ms, qs, ds, bs, ((ss, qs) => {
-        for (let Ps = 0; Ps < Ms; Ps++) zs[qs + Ps] = ss[Ps]
+        const Cs = new Float32Array(ss, os, Ds);
+        ps.set(Cs)
+      } else zs(ss, os, Es, Cs, ts, Ds, Ps, ((ss, ts) => {
+        for (let ks = 0; ks < Cs; ks++) ps[ts + ks] = ss[ks]
       }))
     }
 
-    function ds(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+    function Ds(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
       if (Array.isArray(ss)) {
-        for (let as = 0; as < Ms; as++)
-          if (ss[qs + as] - Ps > 65535) return !0;
+        for (let os = 0; os < Cs; os++)
+          if (ss[ts + os] - ks > 65535) return !0;
         return !1
       }
       return 4 === ss.BYTES_PER_ELEMENT
     }
 
-    function os(ss) {
-      const Ms = ss.buffer;
-      if (Ms instanceof ArrayBuffer) return ss;
-      const qs = new ArrayBuffer(ss.byteLength);
-      return new Uint8Array(qs).set(new Uint8Array(Ms, ss.byteOffset, ss.byteLength)), qs
+    function qs(ss) {
+      const Cs = ss.buffer;
+      if (Cs instanceof ArrayBuffer) return ss;
+      const ts = new ArrayBuffer(ss.byteLength);
+      return new Uint8Array(ts).set(new Uint8Array(Cs, ss.byteOffset, ss.byteLength)), ts
     }
   },
-  43413: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Es,
-      f: () => Qs,
-      k: () => Ws,
-      i: () => Is,
-      m: () => ks
+  43476: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => vs,
+      h: () => us,
+      k: () => ns,
+      j: () => bs,
+      l: () => cs
     });
-    class Ps {
+    class ks {
       constructor() {
         this.children = []
       }
       isValid(ss) {
         return !0
       }
-      process(ss, Ms, qs) {
-        let Ps = "";
+      process(ss, Cs, ts) {
+        let ks = "";
         if (this.line) {
-          let qs = this.line;
-          const as = Ms.processor;
-          if (as) {
-            as.lineProcessor && (qs = as.lineProcessor(qs, Ms.isFragment, Ms.processingContext));
-            const Ps = Ms.processor?.attributeKeywordName ?? "attribute",
-              Ys = Ms.isFragment && Ms.processor?.varyingFragmentKeywordName ? Ms.processor?.varyingFragmentKeywordName : !Ms.isFragment && Ms.processor?.varyingVertexKeywordName ? Ms.processor?.varyingVertexKeywordName : "varying";
-            if (!Ms.isFragment && as.attributeProcessor && this.line.startsWith(Ps)) qs = as.attributeProcessor(this.line, ss, Ms.processingContext);
-            else if (as.varyingProcessor && (as.varyingCheck?.(this.line, Ms.isFragment) || !as.varyingCheck && this.line.startsWith(Ys))) qs = as.varyingProcessor(this.line, Ms.isFragment, ss, Ms.processingContext);
-            else if (as.uniformProcessor && as.uniformRegexp && as.uniformRegexp.test(this.line)) Ms.lookForClosingBracketForUniformBuffer || (qs = as.uniformProcessor(this.line, Ms.isFragment, ss, Ms.processingContext));
-            else if (as.uniformBufferProcessor && as.uniformBufferRegexp && as.uniformBufferRegexp.test(this.line)) Ms.lookForClosingBracketForUniformBuffer || (qs = as.uniformBufferProcessor(this.line, Ms.isFragment, Ms.processingContext), Ms.lookForClosingBracketForUniformBuffer = !0);
-            else if (as.textureProcessor && as.textureRegexp && as.textureRegexp.test(this.line)) qs = as.textureProcessor(this.line, Ms.isFragment, ss, Ms.processingContext);
-            else if ((as.uniformProcessor || as.uniformBufferProcessor) && this.line.startsWith("uniform") && !Ms.lookForClosingBracketForUniformBuffer) {
-              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? as.uniformProcessor && (qs = as.uniformProcessor(this.line, Ms.isFragment, ss, Ms.processingContext)) : as.uniformBufferProcessor && (qs = as.uniformBufferProcessor(this.line, Ms.isFragment, Ms.processingContext), Ms.lookForClosingBracketForUniformBuffer = !0)
+          let ts = this.line;
+          const os = Cs.processor;
+          if (os) {
+            os.lineProcessor && (ts = os.lineProcessor(ts, Cs.isFragment, Cs.processingContext));
+            const ks = Cs.processor?.attributeKeywordName ?? "attribute",
+              Es = Cs.isFragment && Cs.processor?.varyingFragmentKeywordName ? Cs.processor?.varyingFragmentKeywordName : !Cs.isFragment && Cs.processor?.varyingVertexKeywordName ? Cs.processor?.varyingVertexKeywordName : "varying";
+            if (!Cs.isFragment && os.attributeProcessor && this.line.startsWith(ks)) ts = os.attributeProcessor(this.line, ss, Cs.processingContext);
+            else if (os.varyingProcessor && (os.varyingCheck?.(this.line, Cs.isFragment) || !os.varyingCheck && this.line.startsWith(Es))) ts = os.varyingProcessor(this.line, Cs.isFragment, ss, Cs.processingContext);
+            else if (os.uniformProcessor && os.uniformRegexp && os.uniformRegexp.test(this.line)) Cs.lookForClosingBracketForUniformBuffer || (ts = os.uniformProcessor(this.line, Cs.isFragment, ss, Cs.processingContext));
+            else if (os.uniformBufferProcessor && os.uniformBufferRegexp && os.uniformBufferRegexp.test(this.line)) Cs.lookForClosingBracketForUniformBuffer || (ts = os.uniformBufferProcessor(this.line, Cs.isFragment, Cs.processingContext), Cs.lookForClosingBracketForUniformBuffer = !0);
+            else if (os.textureProcessor && os.textureRegexp && os.textureRegexp.test(this.line)) ts = os.textureProcessor(this.line, Cs.isFragment, ss, Cs.processingContext);
+            else if ((os.uniformProcessor || os.uniformBufferProcessor) && this.line.startsWith("uniform") && !Cs.lookForClosingBracketForUniformBuffer) {
+              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? os.uniformProcessor && (ts = os.uniformProcessor(this.line, Cs.isFragment, ss, Cs.processingContext)) : os.uniformBufferProcessor && (ts = os.uniformBufferProcessor(this.line, Cs.isFragment, Cs.processingContext), Cs.lookForClosingBracketForUniformBuffer = !0)
             }
-            Ms.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (Ms.lookForClosingBracketForUniformBuffer = !1, as.endOfUniformBufferProcessor && (qs = as.endOfUniformBufferProcessor(this.line, Ms.isFragment, Ms.processingContext)))
+            Cs.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (Cs.lookForClosingBracketForUniformBuffer = !1, os.endOfUniformBufferProcessor && (ts = os.endOfUniformBufferProcessor(this.line, Cs.isFragment, Cs.processingContext)))
           }
-          Ps += qs + "\n"
+          ks += ts + "\n"
         }
-        for (const as of this.children) Ps += as.process(ss, Ms, qs);
-        return this.additionalDefineKey && (ss[this.additionalDefineKey] = this.additionalDefineValue || "true", qs[this.additionalDefineKey] = ss[this.additionalDefineKey]), Ps
+        for (const os of this.children) ks += os.process(ss, Cs, ts);
+        return this.additionalDefineKey && (ss[this.additionalDefineKey] = this.additionalDefineValue || "true", ts[this.additionalDefineKey] = ss[this.additionalDefineKey]), ks
       }
     }
-    class as {
+    class os {
       constructor() {
         this._lines = []
       }
@@ -286,271 +286,271 @@ export const modules = {
       }
       set lines(ss) {
         this._lines.length = 0;
-        for (const Ms of ss) {
-          if (!Ms || "\r" === Ms) continue;
-          if ("#" === Ms[0]) {
-            this._lines.push(Ms);
+        for (const Cs of ss) {
+          if (!Cs || "\r" === Cs) continue;
+          if ("#" === Cs[0]) {
+            this._lines.push(Cs);
             continue
           }
-          const ss = Ms.trim();
+          const ss = Cs.trim();
           if (!ss) continue;
           if (ss.startsWith("//")) {
-            this._lines.push(Ms);
+            this._lines.push(Cs);
             continue
           }
-          const qs = ss.indexOf(";");
-          if (-1 === qs) this._lines.push(ss);
-          else if (qs === ss.length - 1) ss.length > 1 && this._lines.push(ss);
+          const ts = ss.indexOf(";");
+          if (-1 === ts) this._lines.push(ss);
+          else if (ts === ss.length - 1) ss.length > 1 && this._lines.push(ss);
           else {
-            const ss = Ms.split(";");
-            for (let Ms = 0; Ms < ss.length; Ms++) {
-              let qs = ss[Ms];
-              qs && (qs = qs.trim(), qs && this._lines.push(qs + (Ms !== ss.length - 1 ? ";" : "")))
+            const ss = Cs.split(";");
+            for (let Cs = 0; Cs < ss.length; Cs++) {
+              let ts = ss[Cs];
+              ts && (ts = ts.trim(), ts && this._lines.push(ts + (Cs !== ss.length - 1 ? ";" : "")))
             }
           }
         }
       }
     }
-    class Ys extends Ps {
-      process(ss, Ms, qs) {
-        for (let Ps = 0; Ps < this.children.length; Ps++) {
-          const as = this.children[Ps];
-          if (as.isValid(ss)) return as.process(ss, Ms, qs)
+    class Es extends ks {
+      process(ss, Cs, ts) {
+        for (let ks = 0; ks < this.children.length; ks++) {
+          const os = this.children[ks];
+          if (os.isValid(ss)) return os.process(ss, Cs, ts)
         }
         return ""
       }
     }
-    class bs extends Ps {
+    class Ps extends ks {
       isValid(ss) {
         return this.testExpression.isTrue(ss)
       }
     }
-    class gs {
+    class Os {
       isTrue(ss) {
         return !0
       }
       static postfixToInfix(ss) {
-        const Ms = [];
-        for (const qs of ss)
-          if (void 0 === gs._OperatorPriority[qs]) Ms.push(qs);
+        const Cs = [];
+        for (const ts of ss)
+          if (void 0 === Os._OperatorPriority[ts]) Cs.push(ts);
           else {
-            const ss = Ms[Ms.length - 1],
-              Ps = Ms[Ms.length - 2];
-            Ms.length -= 2, Ms.push(`(${Ps}${qs}${ss})`)
-          } return Ms[Ms.length - 1]
+            const ss = Cs[Cs.length - 1],
+              ks = Cs[Cs.length - 2];
+            Cs.length -= 2, Cs.push(`(${ks}${ts}${ss})`)
+          } return Cs[Cs.length - 1]
       }
       static infixToPostfix(ss) {
-        const Ms = gs._InfixToPostfixCache.get(ss);
-        if (Ms) return Ms.accessTime = Date.now(), Ms.result;
+        const Cs = Os._InfixToPostfixCache.get(ss);
+        if (Cs) return Cs.accessTime = Date.now(), Cs.result;
         if (!ss.includes("&&") && !ss.includes("||") && !ss.includes(")") && !ss.includes("(")) return [ss];
-        const qs = [];
-        let Ps = -1;
-        const as = () => {
-            zs = zs.trim(), "" !== zs && (qs.push(zs), zs = "")
+        const ts = [];
+        let ks = -1;
+        const os = () => {
+            ps = ps.trim(), "" !== ps && (ts.push(ps), ps = "")
           },
-          Ys = ss => {
-            Ps < gs._Stack.length - 1 && (gs._Stack[++Ps] = ss)
+          Es = ss => {
+            ks < Os._Stack.length - 1 && (Os._Stack[++ks] = ss)
           },
-          bs = () => gs._Stack[Ps],
-          vs = () => -1 === Ps ? "!!INVALID EXPRESSION!!" : gs._Stack[Ps--];
-        let Fs = 0,
-          zs = "";
-        for (; Fs < ss.length;) {
-          const Ms = ss.charAt(Fs),
-            Xs = Fs < ss.length - 1 ? ss.substring(Fs, 2 + Fs) : "";
-          if ("(" === Ms) zs = "", Ys(Ms);
-          else if (")" === Ms) {
-            for (as(); - 1 !== Ps && "(" !== bs();) qs.push(vs());
-            vs()
-          } else if (gs._OperatorPriority[Xs] > 1) {
-            for (as(); - 1 !== Ps && gs._OperatorPriority[bs()] >= gs._OperatorPriority[Xs];) qs.push(vs());
-            Ys(Xs), Fs++
-          } else zs += Ms;
-          Fs++
+          Ps = () => Os._Stack[ks],
+          zs = () => -1 === ks ? "!!INVALID EXPRESSION!!" : Os._Stack[ks--];
+        let hs = 0,
+          ps = "";
+        for (; hs < ss.length;) {
+          const Cs = ss.charAt(hs),
+            xs = hs < ss.length - 1 ? ss.substring(hs, 2 + hs) : "";
+          if ("(" === Cs) ps = "", Es(Cs);
+          else if (")" === Cs) {
+            for (os(); - 1 !== ks && "(" !== Ps();) ts.push(zs());
+            zs()
+          } else if (Os._OperatorPriority[xs] > 1) {
+            for (os(); - 1 !== ks && Os._OperatorPriority[Ps()] >= Os._OperatorPriority[xs];) ts.push(zs());
+            Es(xs), hs++
+          } else ps += Cs;
+          hs++
         }
-        for (as(); - 1 !== Ps;) "(" === bs() ? vs() : qs.push(vs());
-        return gs._InfixToPostfixCache.size >= gs.InfixToPostfixCacheLimitSize && gs.ClearCache(), gs._InfixToPostfixCache.set(ss, {
-          result: qs,
+        for (os(); - 1 !== ks;) "(" === Ps() ? zs() : ts.push(zs());
+        return Os._InfixToPostfixCache.size >= Os.InfixToPostfixCacheLimitSize && Os.ClearCache(), Os._InfixToPostfixCache.set(ss, {
+          result: ts,
           accessTime: Date.now()
-        }), qs
+        }), ts
       }
       static ClearCache() {
-        const ss = Array.from(gs._InfixToPostfixCache.entries()).sort(((ss, Ms) => ss[1].accessTime - Ms[1].accessTime));
-        for (let Ms = 0; Ms < gs.InfixToPostfixCacheCleanupSize; Ms++) gs._InfixToPostfixCache.delete(ss[Ms][0])
+        const ss = Array.from(Os._InfixToPostfixCache.entries()).sort(((ss, Cs) => ss[1].accessTime - Cs[1].accessTime));
+        for (let Cs = 0; Cs < Os.InfixToPostfixCacheCleanupSize; Cs++) Os._InfixToPostfixCache.delete(ss[Cs][0])
       }
     }
-    gs.InfixToPostfixCacheLimitSize = 5e4, gs.InfixToPostfixCacheCleanupSize = 25e3, gs._InfixToPostfixCache = new Map, gs._OperatorPriority = {
+    Os.InfixToPostfixCacheLimitSize = 5e4, Os.InfixToPostfixCacheCleanupSize = 25e3, Os._InfixToPostfixCache = new Map, Os._OperatorPriority = {
       ")": 0,
       "(": 1,
       "||": 2,
       "&&": 3
-    }, gs._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
-    class vs extends gs {
+    }, Os._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+    class zs extends Os {
       constructor(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        super(), this.define = ss, this.not = Ms
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        super(), this.define = ss, this.not = Cs
       }
       isTrue(ss) {
-        let Ms = void 0 !== ss[this.define];
-        return this.not && (Ms = !Ms), Ms
+        let Cs = void 0 !== ss[this.define];
+        return this.not && (Cs = !Cs), Cs
       }
     }
-    class Fs extends gs {
+    class hs extends Os {
       isTrue(ss) {
         return this.leftOperand.isTrue(ss) || this.rightOperand.isTrue(ss)
       }
     }
-    class zs extends gs {
+    class ps extends Os {
       isTrue(ss) {
         return this.leftOperand.isTrue(ss) && this.rightOperand.isTrue(ss)
       }
     }
-    class Xs extends gs {
-      constructor(ss, Ms, qs) {
-        super(), this.define = ss, this.operand = Ms, this.testValue = qs
+    class xs extends Os {
+      constructor(ss, Cs, ts) {
+        super(), this.define = ss, this.operand = Cs, this.testValue = ts
       }
       toString() {
         return `${this.define} ${this.operand} ${this.testValue}`
       }
       isTrue(ss) {
-        let Ms = !1;
-        const qs = parseInt(void 0 != ss[this.define] ? ss[this.define] : this.define),
-          Ps = parseInt(void 0 != ss[this.testValue] ? ss[this.testValue] : this.testValue);
-        if (isNaN(qs) || isNaN(Ps)) return !1;
+        let Cs = !1;
+        const ts = parseInt(void 0 != ss[this.define] ? ss[this.define] : this.define),
+          ks = parseInt(void 0 != ss[this.testValue] ? ss[this.testValue] : this.testValue);
+        if (isNaN(ts) || isNaN(ks)) return !1;
         switch (this.operand) {
           case ">":
-            Ms = qs > Ps;
+            Cs = ts > ks;
             break;
           case "<":
-            Ms = qs < Ps;
+            Cs = ts < ks;
             break;
           case "<=":
-            Ms = qs <= Ps;
+            Cs = ts <= ks;
             break;
           case ">=":
-            Ms = qs >= Ps;
+            Cs = ts >= ks;
             break;
           case "==":
-            Ms = qs === Ps;
+            Cs = ts === ks;
             break;
           case "!=":
-            Ms = qs !== Ps
+            Cs = ts !== ks
         }
-        return Ms
+        return Cs
       }
     }
-    var ds = qs(43408),
-      os = qs(43404);
-    const Bs = /defined\s*?\((.+?)\)/g,
-      Os = /defined\s*?\[(.+?)\]/g,
-      is = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
-      Ds = /__decl__/,
-      ts = /light\{X\}.(\w*)/g,
-      Gs = /\{X\}/g,
-      Zs = [],
-      Us = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
+    var Ds = ts(43468),
+      qs = ts(43463);
+    const fs = /defined\s*?\((.+?)\)/g,
+      Hs = /defined\s*?\[(.+?)\]/g,
+      Ts = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
+      Ms = /__decl__/,
+      ws = /light\{X\}.(\w*)/g,
+      Xs = /\{X\}/g,
+      As = [],
+      Ss = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
 
-    function Qs(ss) {
+    function us(ss) {
       ss.processor && ss.processor.initializeShaders && ss.processor.initializeShaders(ss.processingContext)
     }
 
-    function Ws(ss, Ms, qs, Ps) {
-      Ms.processor?.preProcessShaderCode && (ss = Ms.processor.preProcessShaderCode(ss, Ms.isFragment)), Is(ss, Ms, (ss => {
-        Ms.processCodeAfterIncludes && (ss = Ms.processCodeAfterIncludes(Ms.isFragment ? "fragment" : "vertex", ss, Ms.defines));
-        const as = function(ss, Ms, qs) {
-          let Ps = function(ss, Ms) {
-            if (Ms.processor?.noPrecision) return ss;
-            const qs = Ms.shouldUseHighPrecisionShader; - 1 === ss.indexOf("precision highp float") ? ss = qs ? "precision highp float;\n" + ss : "precision mediump float;\n" + ss : qs || (ss = ss.replace("precision highp float", "precision mediump float"));
+    function ns(ss, Cs, ts, ks) {
+      Cs.processor?.preProcessShaderCode && (ss = Cs.processor.preProcessShaderCode(ss, Cs.isFragment)), bs(ss, Cs, (ss => {
+        Cs.processCodeAfterIncludes && (ss = Cs.processCodeAfterIncludes(Cs.isFragment ? "fragment" : "vertex", ss, Cs.defines));
+        const os = function(ss, Cs, ts) {
+          let ks = function(ss, Cs) {
+            if (Cs.processor?.noPrecision) return ss;
+            const ts = Cs.shouldUseHighPrecisionShader; - 1 === ss.indexOf("precision highp float") ? ss = ts ? "precision highp float;\n" + ss : "precision mediump float;\n" + ss : ts || (ss = ss.replace("precision highp float", "precision mediump float"));
             return ss
-          }(ss, Ms);
-          if (!Ms.processor) return Ps;
-          if (0 === Ms.processor.shaderLanguage && -1 !== Ps.indexOf("#version 3") && (Ps = Ps.replace("#version 300 es", ""), !Ms.processor.parseGLES3)) return Ps;
-          const as = Ms.defines,
-            Ys = ns(Ms, qs);
-          Ms.processor.preProcessor && (Ps = Ms.processor.preProcessor(Ps, as, Ys, Ms.isFragment, Ms.processingContext));
-          const bs = {};
-          Ps = Ks(Ps, Ys, Ms, bs), Ms.processor.postProcessor && (Ps = Ms.processor.postProcessor(Ps, as, Ms.isFragment, Ms.processingContext, qs ? {
-            drawBuffersExtensionDisabled: !qs.getCaps().drawBuffersExtension
-          } : {}, Ys, bs));
-          qs?._features.needShaderCodeInlining && (Ps = qs.inlineShaderCode(Ps));
-          return Ps
-        }(ss, Ms, Ps);
-        qs(as, ss)
+          }(ss, Cs);
+          if (!Cs.processor) return ks;
+          if (0 === Cs.processor.shaderLanguage && -1 !== ks.indexOf("#version 3") && (ks = ks.replace("#version 300 es", ""), !Cs.processor.parseGLES3)) return ks;
+          const os = Cs.defines,
+            Es = Bs(Cs, ts);
+          Cs.processor.preProcessor && (ks = Cs.processor.preProcessor(ks, os, Es, Cs.isFragment, Cs.processingContext));
+          const Ps = {};
+          ks = Fs(ks, Es, Cs, Ps), Cs.processor.postProcessor && (ks = Cs.processor.postProcessor(ks, os, Cs.isFragment, Cs.processingContext, ts ? {
+            drawBuffersExtensionDisabled: !ts.getCaps().drawBuffersExtension
+          } : {}, Es, Ps));
+          ts?._features.needShaderCodeInlining && (ks = ts.inlineShaderCode(ks));
+          return ks
+        }(ss, Cs, ks);
+        ts(os, ss)
       }))
     }
 
-    function Es(ss, Ms, qs) {
-      return qs.processor && qs.processor.finalizeShaders ? qs.processor.finalizeShaders(ss, Ms, qs.processingContext) : {
+    function vs(ss, Cs, ts) {
+      return ts.processor && ts.processor.finalizeShaders ? ts.processor.finalizeShaders(ss, Cs, ts.processingContext) : {
         vertexCode: ss,
-        fragmentCode: Ms
+        fragmentCode: Cs
       }
     }
 
-    function cs(ss) {
-      const Ms = /defined\((.+)\)/.exec(ss);
-      if (Ms && Ms.length) return new vs(Ms[1].trim(), "!" === ss[0]);
-      const qs = ["==", "!=", ">=", "<=", "<", ">"];
-      let Ps = "",
-        as = 0;
-      for (Ps of qs)
-        if (as = ss.indexOf(Ps), as > -1) break;
-      if (-1 === as) return new vs(ss);
-      const Ys = ss.substring(0, as).trim(),
-        bs = ss.substring(as + Ps.length).trim();
-      return new Xs(Ys, Ps, bs)
+    function ls(ss) {
+      const Cs = /defined\((.+)\)/.exec(ss);
+      if (Cs && Cs.length) return new zs(Cs[1].trim(), "!" === ss[0]);
+      const ts = ["==", "!=", ">=", "<=", "<", ">"];
+      let ks = "",
+        os = 0;
+      for (ks of ts)
+        if (os = ss.indexOf(ks), os > -1) break;
+      if (-1 === os) return new zs(ss);
+      const Es = ss.substring(0, os).trim(),
+        Ps = ss.substring(os + ks.length).trim();
+      return new xs(Es, ks, Ps)
     }
 
-    function Ss(ss, Ms) {
-      const qs = new bs,
-        Ps = ss.substring(0, Ms);
-      let as = ss.substring(Ms);
-      return as = as.substring(0, (as.indexOf("//") + 1 || as.length + 1) - 1).trim(), qs.testExpression = "#ifdef" === Ps ? new vs(as) : "#ifndef" === Ps ? new vs(as, !0) : function(ss) {
-        ss = ss.replace(Bs, "defined[$1]");
-        const Ms = gs.infixToPostfix(ss),
-          qs = [];
-        for (const as of Ms)
-          if ("||" !== as && "&&" !== as) qs.push(as);
-          else if (qs.length >= 2) {
-          let ss = qs[qs.length - 1],
-            Ms = qs[qs.length - 2];
-          qs.length -= 2;
-          const Ps = "&&" == as ? new zs : new Fs;
-          "string" === typeof ss && (ss = ss.replace(Os, "defined($1)")), "string" === typeof Ms && (Ms = Ms.replace(Os, "defined($1)")), Ps.leftOperand = "string" === typeof Ms ? cs(Ms) : Ms, Ps.rightOperand = "string" === typeof ss ? cs(ss) : ss, qs.push(Ps)
+    function Vs(ss, Cs) {
+      const ts = new Ps,
+        ks = ss.substring(0, Cs);
+      let os = ss.substring(Cs);
+      return os = os.substring(0, (os.indexOf("//") + 1 || os.length + 1) - 1).trim(), ts.testExpression = "#ifdef" === ks ? new zs(os) : "#ifndef" === ks ? new zs(os, !0) : function(ss) {
+        ss = ss.replace(fs, "defined[$1]");
+        const Cs = Os.infixToPostfix(ss),
+          ts = [];
+        for (const os of Cs)
+          if ("||" !== os && "&&" !== os) ts.push(os);
+          else if (ts.length >= 2) {
+          let ss = ts[ts.length - 1],
+            Cs = ts[ts.length - 2];
+          ts.length -= 2;
+          const ks = "&&" == os ? new ps : new hs;
+          "string" === typeof ss && (ss = ss.replace(Hs, "defined($1)")), "string" === typeof Cs && (Cs = Cs.replace(Hs, "defined($1)")), ks.leftOperand = "string" === typeof Cs ? ls(Cs) : Cs, ks.rightOperand = "string" === typeof ss ? ls(ss) : ss, ts.push(ks)
         }
-        let Ps = qs[qs.length - 1];
-        return "string" === typeof Ps && (Ps = Ps.replace(Os, "defined($1)")), "string" === typeof Ps ? cs(Ps) : Ps
-      }(as), qs
+        let ks = ts[ts.length - 1];
+        return "string" === typeof ks && (ks = ks.replace(Hs, "defined($1)")), "string" === typeof ks ? ls(ks) : ks
+      }(os), ts
     }
 
-    function ps(ss, Ms, qs, as) {
-      let Ys;
-      for (; Hs(ss, qs, as);) {
-        Ys = ss.currentLine;
-        const bs = Ys.substring(0, 5).toLowerCase();
-        if ("#else" === bs) {
-          const qs = new Ps;
-          return Ms.children.push(qs), void Hs(ss, qs, as)
+    function Gs(ss, Cs, ts, os) {
+      let Es;
+      for (; as(ss, ts, os);) {
+        Es = ss.currentLine;
+        const Ps = Es.substring(0, 5).toLowerCase();
+        if ("#else" === Ps) {
+          const ts = new ks;
+          return Cs.children.push(ts), void as(ss, ts, os)
         }
-        if ("#elif" === bs) {
-          const ss = Ss(Ys, 5);
-          Ms.children.push(ss), qs = ss
+        if ("#elif" === Ps) {
+          const ss = Vs(Es, 5);
+          Cs.children.push(ss), ts = ss
         }
       }
     }
 
-    function Hs(ss, Ms, qs) {
+    function as(ss, Cs, ts) {
       for (; ss.canRead;) {
         ss.lineIndex++;
-        const as = ss.currentLine;
-        if (as.indexOf("#") >= 0) {
-          const Ps = Us.exec(as);
-          if (Ps && Ps.length) {
-            switch (Ps[0]) {
+        const os = ss.currentLine;
+        if (os.indexOf("#") >= 0) {
+          const ks = Ss.exec(os);
+          if (ks && ks.length) {
+            switch (ks[0]) {
               case "#ifdef": {
-                const Ps = new Ys;
-                Ms.children.push(Ps);
-                const bs = Ss(as, 6);
-                Ps.children.push(bs), ps(ss, Ps, bs, qs);
+                const ks = new Es;
+                Cs.children.push(ks);
+                const Ps = Vs(os, 6);
+                ks.children.push(Ps), Gs(ss, ks, Ps, ts);
                 break
               }
               case "#else":
@@ -559,155 +559,155 @@ export const modules = {
               case "#endif":
                 return !1;
               case "#ifndef": {
-                const Ps = new Ys;
-                Ms.children.push(Ps);
-                const bs = Ss(as, 7);
-                Ps.children.push(bs), ps(ss, Ps, bs, qs);
+                const ks = new Es;
+                Cs.children.push(ks);
+                const Ps = Vs(os, 7);
+                ks.children.push(Ps), Gs(ss, ks, Ps, ts);
                 break
               }
               case "#if": {
-                const Ps = new Ys,
-                  bs = Ss(as, 3);
-                Ms.children.push(Ps), Ps.children.push(bs), ps(ss, Ps, bs, qs);
+                const ks = new Es,
+                  Ps = Vs(os, 3);
+                Cs.children.push(ks), ks.children.push(Ps), Gs(ss, ks, Ps, ts);
                 break
               }
             }
             continue
           }
         }
-        const bs = new Ps;
-        if (bs.line = as, Ms.children.push(bs), "#" === as[0] && "d" === as[1]) {
-          const ss = as.replace(";", "").split(" ");
-          bs.additionalDefineKey = ss[1], 3 === ss.length && (bs.additionalDefineValue = ss[2])
+        const Ps = new ks;
+        if (Ps.line = os, Cs.children.push(Ps), "#" === os[0] && "d" === os[1]) {
+          const ss = os.replace(";", "").split(" ");
+          Ps.additionalDefineKey = ss[1], 3 === ss.length && (Ps.additionalDefineValue = ss[2])
         }
       }
       return !1
     }
 
-    function Ks(ss, Ms, qs, Ys) {
-      const bs = new Ps,
-        gs = new as;
-      return gs.lineIndex = -1, gs.lines = ss.split("\n"), Hs(gs, bs, Ys), bs.process(Ms, qs, Ys)
+    function Fs(ss, Cs, ts, Es) {
+      const Ps = new ks,
+        Os = new os;
+      return Os.lineIndex = -1, Os.lines = ss.split("\n"), as(Os, Ps, Es), Ps.process(Cs, ts, Es)
     }
 
-    function ns(ss, Ms) {
-      const qs = ss.defines,
-        Ps = {};
-      for (const as of qs) {
-        const ss = as.replace("#define", "").replace(";", "").trim().split(" ");
-        Ps[ss[0]] = ss.length > 1 ? ss[1] : ""
+    function Bs(ss, Cs) {
+      const ts = ss.defines,
+        ks = {};
+      for (const os of ts) {
+        const ss = os.replace("#define", "").replace(";", "").trim().split(" ");
+        ks[ss[0]] = ss.length > 1 ? ss[1] : ""
       }
-      return 0 === ss.processor?.shaderLanguage && (Ps.GL_ES = "true"), Ps.__VERSION__ = ss.version, Ps[ss.platformName] = "true", (0, os.f)(Ps, Ms?.isNDCHalfZRange, Ms?.wbs, Ms?.useExactSrgbConversions), Ps
+      return 0 === ss.processor?.shaderLanguage && (ks.GL_ES = "true"), ks.__VERSION__ = ss.version, ks[ss.platformName] = "true", (0, qs.h)(ks, Cs?.isNDCHalfZRange, Cs?.hOs, Cs?.useExactSrgbConversions), ks
     }
 
-    function Is(ss, Ms, qs) {
-      let Ps;
-      for (Zs.length = 0; null !== (Ps = is.exec(ss));) Zs.push(Ps);
-      let as = [ss],
-        Ys = !1;
-      for (const gs of Zs) {
-        let ss = gs[1];
-        if (-1 !== ss.indexOf("__decl__") && (ss = ss.replace(Ds, ""), Ms.supportsUniformBuffers && (ss = ss.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), ss += "Declaration"), !Ms.includesShadersStore[ss]) {
-          const Ps = Ms.shadersRepository + "ShadersInclude/" + ss + ".fx";
-          return void ks.loadFile(Ps, (Ps => {
-            Ms.includesShadersStore[ss] = Ps, Is(as.join(""), Ms, qs)
+    function bs(ss, Cs, ts) {
+      let ks;
+      for (As.length = 0; null !== (ks = Ts.exec(ss));) As.push(ks);
+      let os = [ss],
+        Es = !1;
+      for (const Os of As) {
+        let ss = Os[1];
+        if (-1 !== ss.indexOf("__decl__") && (ss = ss.replace(Ms, ""), Cs.supportsUniformBuffers && (ss = ss.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), ss += "Declaration"), !Cs.includesShadersStore[ss]) {
+          const ks = Cs.shadersRepository + "ShadersInclude/" + ss + ".fx";
+          return void cs.loadFile(ks, (ks => {
+            Cs.includesShadersStore[ss] = ks, bs(os.join(""), Cs, ts)
           }))
         } {
-          let qs = Ms.includesShadersStore[ss];
-          if (gs[2]) {
-            const ss = gs[3].split(",");
-            for (let Ms = 0; Ms < ss.length; Ms += 2) {
-              const Ps = new RegExp(ss[Ms], "g"),
-                as = ss[Ms + 1];
-              qs = qs.replace(Ps, as)
+          let ts = Cs.includesShadersStore[ss];
+          if (Os[2]) {
+            const ss = Os[3].split(",");
+            for (let Cs = 0; Cs < ss.length; Cs += 2) {
+              const ks = new RegExp(ss[Cs], "g"),
+                os = ss[Cs + 1];
+              ts = ts.replace(ks, os)
             }
           }
-          if (gs[4]) {
-            const ss = gs[5];
+          if (Os[4]) {
+            const ss = Os[5];
             if (-1 !== ss.indexOf("..")) {
-              const Ps = ss.split(".."),
-                as = parseInt(Ps[0]);
-              let Ys = parseInt(Ps[1]),
-                bs = qs.slice(0);
-              qs = "", isNaN(Ys) && (Ys = Ms.indexParameters[Ps[1]]);
-              for (let ss = as; ss < Ys; ss++) Ms.supportsUniformBuffers || (bs = bs.replace(ts, ((ss, Ms) => Ms + "{X}"))), qs += bs.replace(Gs, ss.toString()) + "\n"
-            } else Ms.supportsUniformBuffers || (qs = qs.replace(ts, ((ss, Ms) => Ms + "{X}"))), qs = qs.replace(Gs, ss)
+              const ks = ss.split(".."),
+                os = parseInt(ks[0]);
+              let Es = parseInt(ks[1]),
+                Ps = ts.slice(0);
+              ts = "", isNaN(Es) && (Es = Cs.indexParameters[ks[1]]);
+              for (let ss = os; ss < Es; ss++) Cs.supportsUniformBuffers || (Ps = Ps.replace(ws, ((ss, Cs) => Cs + "{X}"))), ts += Ps.replace(Xs, ss.toString()) + "\n"
+            } else Cs.supportsUniformBuffers || (ts = ts.replace(ws, ((ss, Cs) => Cs + "{X}"))), ts = ts.replace(Xs, ss)
           }
-          const Ps = [];
-          for (const ss of as) {
-            const Ms = ss.split(gs[0]);
-            for (let ss = 0; ss < Ms.length - 1; ss++) Ps.push(Ms[ss]), Ps.push(qs);
-            Ps.push(Ms[Ms.length - 1])
+          const ks = [];
+          for (const ss of os) {
+            const Cs = ss.split(Os[0]);
+            for (let ss = 0; ss < Cs.length - 1; ss++) ks.push(Cs[ss]), ks.push(ts);
+            ks.push(Cs[Cs.length - 1])
           }
-          as = Ps, Ys = Ys || qs.indexOf("#include<") >= 0 || qs.indexOf("#include <") >= 0
+          os = ks, Es = Es || ts.indexOf("#include<") >= 0 || ts.indexOf("#include <") >= 0
         }
       }
-      Zs.length = 0;
-      const bs = as.join("");
-      Ys ? Is(bs.toString(), Ms, qs) : qs(bs)
+      As.length = 0;
+      const Ps = os.join("");
+      Es ? bs(Ps.toString(), Cs, ts) : ts(Ps)
     }
-    const ks = {
-      loadFile: (ss, Ms, qs, Ps, as, Ys) => {
-        throw (0, ds.m)("FileTools")
+    const cs = {
+      loadFile: (ss, Cs, ts, ks, os, Es) => {
+        throw (0, Ds.j)("FileTools")
       }
     }
   },
-  43404: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      e: () => Ys,
-      f: () => gs,
-      i: () => bs,
-      l: () => vs
+  43463: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => os,
+      e: () => Es,
+      h: () => Os,
+      i: () => Ps,
+      m: () => zs
     });
-    var Ps = qs(43408);
-    const as = {};
+    var ks = ts(43468);
+    const os = {};
 
-    function Ys(ss, Ms) {
-      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (Ms ? Ms + "\n" : "") + ss
+    function Es(ss, Cs) {
+      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (Cs ? Cs + "\n" : "") + ss
     }
 
-    function bs(ss, Ms, qs, Ys, bs, gs, vs) {
-      const Fs = vs || as.loadFile;
-      if (!Fs) throw (0, Ps.m)("FileTools");
-      return Fs(ss, Ms, qs, Ys, bs, gs)
+    function Ps(ss, Cs, ts, Es, Ps, Os, zs) {
+      const hs = zs || os.loadFile;
+      if (!hs) throw (0, ks.j)("FileTools");
+      return hs(ss, Cs, ts, Es, Ps, Os)
     }
 
-    function gs(ss, Ms, qs, Ps) {
-      if (ss) return Ms ? ss.IS_NDC_HALF_ZRANGE = "" : delete ss.IS_NDC_HALF_ZRANGE, qs ? ss.USE_REVERSE_DEPTHBUFFER = "" : delete ss.USE_REVERSE_DEPTHBUFFER, void(Ps ? ss.USE_EXACT_SRGB_CONVERSIONS = "" : delete ss.USE_EXACT_SRGB_CONVERSIONS);
+    function Os(ss, Cs, ts, ks) {
+      if (ss) return Cs ? ss.IS_NDC_HALF_ZRANGE = "" : delete ss.IS_NDC_HALF_ZRANGE, ts ? ss.USE_REVERSE_DEPTHBUFFER = "" : delete ss.USE_REVERSE_DEPTHBUFFER, void(ks ? ss.USE_EXACT_SRGB_CONVERSIONS = "" : delete ss.USE_EXACT_SRGB_CONVERSIONS);
       {
         let ss = "";
-        return Ms && (ss += "#define IS_NDC_HALF_ZRANGE"), qs && (ss && (ss += "\n"), ss += "#define USE_REVERSE_DEPTHBUFFER"), Ps && (ss && (ss += "\n"), ss += "#define USE_EXACT_SRGB_CONVERSIONS"), ss
+        return Cs && (ss += "#define IS_NDC_HALF_ZRANGE"), ts && (ss && (ss += "\n"), ss += "#define USE_REVERSE_DEPTHBUFFER"), ks && (ss && (ss += "\n"), ss += "#define USE_EXACT_SRGB_CONVERSIONS"), ss
       }
     }
 
-    function vs(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Ps = arguments.length > 3 ? arguments[3] : void 0;
+    function zs(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        ks = arguments.length > 3 ? arguments[3] : void 0;
       switch (ss) {
         case 3: {
-          const ss = new Int8Array(Ms);
-          return Ps && ss.set(new Int8Array(Ps)), ss
+          const ss = new Int8Array(Cs);
+          return ks && ss.set(new Int8Array(ks)), ss
         }
         case 0: {
-          const ss = new Uint8Array(Ms);
-          return Ps && ss.set(new Uint8Array(Ps)), ss
+          const ss = new Uint8Array(Cs);
+          return ks && ss.set(new Uint8Array(ks)), ss
         }
         case 4: {
-          const ss = "number" !== typeof Ms ? new Int16Array(Ms) : new Int16Array(qs ? Ms / 2 : Ms);
-          return Ps && ss.set(new Int16Array(Ps)), ss
+          const ss = "number" !== typeof Cs ? new Int16Array(Cs) : new Int16Array(ts ? Cs / 2 : Cs);
+          return ks && ss.set(new Int16Array(ks)), ss
         }
         case 5:
         case 8:
         case 9:
         case 10:
         case 2: {
-          const ss = "number" !== typeof Ms ? new Uint16Array(Ms) : new Uint16Array(qs ? Ms / 2 : Ms);
-          return Ps && ss.set(new Uint16Array(Ps)), ss
+          const ss = "number" !== typeof Cs ? new Uint16Array(Cs) : new Uint16Array(ts ? Cs / 2 : Cs);
+          return ks && ss.set(new Uint16Array(ks)), ss
         }
         case 6: {
-          const ss = "number" !== typeof Ms ? new Int32Array(Ms) : new Int32Array(qs ? Ms / 4 : Ms);
-          return Ps && ss.set(new Int32Array(Ps)), ss
+          const ss = "number" !== typeof Cs ? new Int32Array(Cs) : new Int32Array(ts ? Cs / 4 : Cs);
+          return ks && ss.set(new Int32Array(ks)), ss
         }
         case 7:
         case 11:
@@ -715,54 +715,54 @@ export const modules = {
         case 13:
         case 14:
         case 15: {
-          const ss = "number" !== typeof Ms ? new Uint32Array(Ms) : new Uint32Array(qs ? Ms / 4 : Ms);
-          return Ps && ss.set(new Uint32Array(Ps)), ss
+          const ss = "number" !== typeof Cs ? new Uint32Array(Cs) : new Uint32Array(ts ? Cs / 4 : Cs);
+          return ks && ss.set(new Uint32Array(ks)), ss
         }
         case 1: {
-          const ss = "number" !== typeof Ms ? new Float32Array(Ms) : new Float32Array(qs ? Ms / 4 : Ms);
-          return Ps && ss.set(new Float32Array(Ps)), ss
+          const ss = "number" !== typeof Cs ? new Float32Array(Cs) : new Float32Array(ts ? Cs / 4 : Cs);
+          return ks && ss.set(new Float32Array(ks)), ss
         }
       }
-      const as = new Uint8Array(Ms);
-      return Ps && as.set(new Uint8Array(Ps)), as
+      const os = new Uint8Array(Cs);
+      return ks && os.set(new Uint8Array(ks)), os
     }
   },
-  43408: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Fs,
-      g: () => zs,
-      k: () => vs,
-      m: () => as
+  43468: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => hs,
+      g: () => ps,
+      i: () => zs,
+      j: () => os
     });
-    const Ps = {};
+    const ks = {};
 
-    function as(ss) {
-      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !Ps[ss]) return Ps[ss] = !0, `${ss} needs to be imported before as it contains a side-effect required by your code.`
+    function os(ss) {
+      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !ks[ss]) return ks[ss] = !0, `${ss} needs to be imported before as it contains a side-effect required by your code.`
     }
-    const Ys = {};
-    let bs = !1,
-      gs = 0;
+    const Es = {};
+    let Ps = !1,
+      Os = 0;
 
-    function vs(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const Ps = function() {
-        if ((qs || bs) && 0 === gs) {
-          const qs = `${ss}.${Ms}`;
-          Ys[qs] || (Ys[qs] = !0, console.warn(`[Babylon.js] ${qs}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
+    function zs(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const ks = function() {
+        if ((ts || Ps) && 0 === Os) {
+          const ts = `${ss}.${Cs}`;
+          Es[ts] || (Es[ts] = !0, console.warn(`[Babylon.js] ${ts}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
         }
       };
-      return Ps.__isSideEffectStub = !0, Ps
+      return ks.__isSideEffectStub = !0, ks
     }
 
-    function Fs(ss) {
+    function hs(ss) {
       return !!ss && !ss.__isSideEffectStub
     }
 
-    function zs(ss, Ms) {
+    function ps(ss, Cs) {
       return {
         get() {},
         set(ss) {
-          Object.defineProperty(this, Ms, {
+          Object.defineProperty(this, Cs, {
             value: ss,
             writable: !0,
             configurable: !0,
@@ -774,41 +774,41 @@ export const modules = {
       }
     }
   },
-  43395: (ss, Ms, qs) => {
-    function Ps() {
+  43456: (ss, Cs, ts) => {
+    function ks() {
       return "undefined" !== typeof window
     }
 
-    function as() {
+    function os() {
       return "undefined" !== typeof navigator
     }
 
-    function Ys() {
+    function Es() {
       return "undefined" !== typeof document
     }
 
-    function bs(ss) {
-      let Ms = "",
-        qs = ss.firstChild;
-      for (; qs;) 3 === qs.nodeType && (Ms += qs.textContent), qs = qs.nextSibling;
-      return Ms
+    function Ps(ss) {
+      let Cs = "",
+        ts = ss.firstChild;
+      for (; ts;) 3 === ts.nodeType && (Cs += ts.textContent), ts = ts.nextSibling;
+      return Cs
     }
-    qs.d(Ms, {
-      b: () => bs,
-      d: () => Ys,
-      h: () => as,
-      j: () => Ps
+    ts.d(Cs, {
+      c: () => Ps,
+      d: () => Es,
+      e: () => os,
+      h: () => ks
     })
   },
-  43593: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ps,
-      f: () => as,
-      h: () => Ys
+  43643: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ks,
+      g: () => os,
+      k: () => Es
     });
-    class Ps extends Error {}
-    Ps._setPrototypeOf = Object.setPrototypeOf || ((ss, Ms) => (ss.__proto__ = Ms, ss));
-    const as = {
+    class ks extends Error {}
+    ks._setPrototypeOf = Object.setPrototypeOf || ((ss, Cs) => (ss.__proto__ = Cs, ss));
+    const os = {
       MeshInvalidPositionsError: 0,
       UnsupportedTextureError: 1e3,
       GLTFLoaderUnexpectedMagicError: 2e3,
@@ -817,60 +817,60 @@ export const modules = {
       RequestFileError: 4001,
       ReadFileError: 4002
     };
-    class Ys extends Ps {
-      constructor(ss, Ms, qs) {
-        super(ss), this.errorCode = Ms, this.innerError = qs, this.name = "RuntimeError", Ps._setPrototypeOf(this, Ys.prototype)
+    class Es extends ks {
+      constructor(ss, Cs, ts) {
+        super(ss), this.errorCode = Cs, this.innerError = ts, this.name = "RuntimeError", ks._setPrototypeOf(this, Es.prototype)
       }
     }
   },
-  43580: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => ns,
-      h: () => Gs,
-      i: () => Ss,
-      k: () => Hs,
-      n: () => Es,
-      p: () => Qs,
-      s: () => Ws,
-      v: () => Ts,
-      x: () => cs,
-      z: () => Zs
+  43632: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Bs,
+      i: () => Xs,
+      j: () => Vs,
+      l: () => as,
+      n: () => vs,
+      q: () => us,
+      r: () => ns,
+      u: () => Ls,
+      x: () => ls,
+      z: () => As
     });
-    var Ps = qs(43586),
-      as = qs(43395),
-      Ys = qs(40093);
-    class bs {}
-    bs.FilesToLoad = {};
-    var gs = qs(43593),
-      vs = qs(43598),
-      Fs = qs(40091),
-      zs = qs(43404),
-      Xs = qs(43413),
-      ds = qs(41789),
-      os = qs(43419),
-      Bs = qs(43604);
-    const Os = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
-    class is extends gs.h {
-      constructor(ss, Ms) {
-        super(ss, gs.f.LoadFileError), this.name = "LoadFileError", gs.c._setPrototypeOf(this, is.prototype), Ms instanceof Ps.e ? this.request = Ms : this.file = Ms
+    var ks = ts(43640),
+      os = ts(43456),
+      Es = ts(40199);
+    class Ps {}
+    Ps.FilesToLoad = {};
+    var Os = ts(43643),
+      zs = ts(43652),
+      hs = ts(40194),
+      ps = ts(43463),
+      xs = ts(43476),
+      Ds = ts(41872),
+      qs = ts(43478),
+      fs = ts(43659);
+    const Hs = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
+    class Ts extends Os.k {
+      constructor(ss, Cs) {
+        super(ss, Os.g.LoadFileError), this.name = "LoadFileError", Os.c._setPrototypeOf(this, Ts.prototype), Cs instanceof ks.e ? this.request = Cs : this.file = Cs
       }
     }
-    class Ds extends gs.h {
-      constructor(ss, Ms) {
-        super(ss, gs.f.RequestFileError), this.request = Ms, this.name = "RequestFileError", gs.c._setPrototypeOf(this, Ds.prototype)
+    class Ms extends Os.k {
+      constructor(ss, Cs) {
+        super(ss, Os.g.RequestFileError), this.request = Cs, this.name = "RequestFileError", Os.c._setPrototypeOf(this, Ms.prototype)
       }
     }
-    class ts extends gs.h {
-      constructor(ss, Ms) {
-        super(ss, gs.f.ReadFileError), this.file = Ms, this.name = "ReadFileError", gs.c._setPrototypeOf(this, ts.prototype)
+    class ws extends Os.k {
+      constructor(ss, Cs) {
+        super(ss, Os.g.ReadFileError), this.file = Cs, this.name = "ReadFileError", Os.c._setPrototypeOf(this, ws.prototype)
       }
     }
-    const Gs = {
+    const Xs = {
         DefaultRetryStrategy: class {
           static ExponentialBackoff() {
             let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
-              Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
-            return (qs, Ps, as) => 0 !== Ps.status || as >= ss || -1 !== qs.indexOf("file:") ? -1 : Math.pow(2, as) * Ms
+              Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
+            return (ts, ks, os) => 0 !== ks.status || os >= ss || -1 !== ts.indexOf("file:") ? -1 : Math.pow(2, os) * Cs
           }
         }.ExponentialBackoff(),
         BaseUrl: "",
@@ -880,276 +880,276 @@ export const modules = {
         ScriptPreprocessUrl: ss => ss,
         CleanUrl: ss => ss = ss.replace(/#/gm, "%23")
       },
-      Zs = (ss, Ms) => {
-        if ((!ss || 0 !== ss.indexOf("data:")) && Gs.CorsBehavior)
-          if ("string" === typeof Gs.CorsBehavior || Gs.CorsBehavior instanceof String) Ms.crossOrigin = Gs.CorsBehavior;
+      As = (ss, Cs) => {
+        if ((!ss || 0 !== ss.indexOf("data:")) && Xs.CorsBehavior)
+          if ("string" === typeof Xs.CorsBehavior || Xs.CorsBehavior instanceof String) Cs.crossOrigin = Xs.CorsBehavior;
           else {
-            const qs = Gs.CorsBehavior(ss);
-            qs && (Ms.crossOrigin = qs)
+            const ts = Xs.CorsBehavior(ss);
+            ts && (Cs.crossOrigin = ts)
           }
       },
-      Us = {
+      Ss = {
         getRequiredSize: null
       },
-      Qs = function(ss, Ms, qs, as) {
-        let Ys, gs = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-          zs = arguments.length > 5 ? arguments[5] : void 0,
-          Xs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Fs.d.LastCreatedEngine;
-        if ("undefined" === typeof HTMLImageElement && !Xs?._features.forceBitmapOverHTMLImageElement) return qs("LoadImage is only supported in web or BabylonNative environments."), null;
-        if (Xs?._features.forceBitmapOverHTMLImageElement && "string" !== typeof ss && "undefined" !== typeof Blob) {
-          let Ps;
-          if (ss instanceof Blob) Ps = ss;
+      us = function(ss, Cs, ts, os) {
+        let Es, Os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+          ps = arguments.length > 5 ? arguments[5] : void 0,
+          xs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : hs.e.LastCreatedEngine;
+        if ("undefined" === typeof HTMLImageElement && !xs?._features.forceBitmapOverHTMLImageElement) return ts("LoadImage is only supported in web or BabylonNative environments."), null;
+        if (xs?._features.forceBitmapOverHTMLImageElement && "string" !== typeof ss && "undefined" !== typeof Blob) {
+          let ks;
+          if (ss instanceof Blob) ks = ss;
           else {
-            const Ms = ss instanceof ArrayBuffer ? ss : (0, Bs.i)(ss);
-            Ps = new Blob([Ms], {
-              type: gs
+            const Cs = ss instanceof ArrayBuffer ? ss : (0, fs.k)(ss);
+            ks = new Blob([Cs], {
+              type: Os
             })
           }
-          return Xs.createImageBitmap(Ps, {
+          return xs.createImageBitmap(ks, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            ...zs
-          }).then(Ms).catch((Ms => {
-            qs && qs("Error while trying to load image: " + ss, Ms)
+            ...ps
+          }).then(Cs).catch((Cs => {
+            ts && ts("Error while trying to load image: " + ss, Cs)
           })), null
         }
-        let ds = !1;
+        let Ds = !1;
         if (ss instanceof ArrayBuffer || ArrayBuffer.isView(ss))
           if ("undefined" !== typeof Blob && "undefined" !== typeof URL) {
-            let Ms;
-            Ms = ss instanceof ArrayBuffer ? ss : (0, Bs.i)(ss), Ys = URL.createObjectURL(new Blob([Ms], {
-              type: gs
-            })), ds = !0
-          } else Ys = `data:${gs};base64,` + (0, vs.i)(ss);
-        else ss instanceof Blob ? (Ys = URL.createObjectURL(ss), ds = !0) : (Ys = Gs.CleanUrl(ss), Ys = Gs.PreprocessUrl(Ys));
-        const os = Ms => {
-          if (qs) {
-            const Ps = Ys || ss.toString();
-            qs(`Error while trying to load image: ${0===Ps.indexOf("http")||Ps.length<=128?Ps:Ps.slice(0,128)+"..."}`, Ms)
+            let Cs;
+            Cs = ss instanceof ArrayBuffer ? ss : (0, fs.k)(ss), Es = URL.createObjectURL(new Blob([Cs], {
+              type: Os
+            })), Ds = !0
+          } else Es = `data:${Os};base64,` + (0, zs.i)(ss);
+        else ss instanceof Blob ? (Es = URL.createObjectURL(ss), Ds = !0) : (Es = Xs.CleanUrl(ss), Es = Xs.PreprocessUrl(Es));
+        const qs = Cs => {
+          if (ts) {
+            const ks = Es || ss.toString();
+            ts(`Error while trying to load image: ${0===ks.indexOf("http")||ks.length<=128?ks:ks.slice(0,128)+"..."}`, Cs)
           }
         };
-        if (Xs?._features.forceBitmapOverHTMLImageElement) return Es(Ys, (Ps => {
-          Xs.createImageBitmap(new Blob([Ps], {
-            type: gs
+        if (xs?._features.forceBitmapOverHTMLImageElement) return vs(Es, (ks => {
+          xs.createImageBitmap(new Blob([ks], {
+            type: Os
           }), {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            ...zs
+            ...ps
           }).then((ss => {
-            Ms(ss), ds && URL.revokeObjectURL(Ys)
-          })).catch((Ms => {
-            qs && qs("Error while trying to load image: " + ss, Ms)
+            Cs(ss), Ds && URL.revokeObjectURL(Es)
+          })).catch((Cs => {
+            ts && ts("Error while trying to load image: " + ss, Cs)
           }))
-        }), void 0, as || void 0, !0, ((ss, Ms) => {
-          os(Ms)
+        }), void 0, os || void 0, !0, ((ss, Cs) => {
+          qs(Cs)
         })), null;
-        const Os = new Image;
-        if (Us.getRequiredSize) {
-          const Ms = Us.getRequiredSize(ss);
-          Ms.width && (Os.width = Ms.width), Ms.height && (Os.height = Ms.height)
+        const Hs = new Image;
+        if (Ss.getRequiredSize) {
+          const Cs = Ss.getRequiredSize(ss);
+          Cs.width && (Hs.width = Cs.width), Cs.height && (Hs.height = Cs.height)
         }
-        Zs(Ys, Os);
-        const is = [],
-          Ds = () => {
-            for (const ss of is) ss.target.removeEventListener(ss.name, ss.handler);
-            is.length = 0
+        As(Es, Hs);
+        const Ts = [],
+          Ms = () => {
+            for (const ss of Ts) ss.target.removeEventListener(ss.name, ss.handler);
+            Ts.length = 0
           };
-        is.push({
-          target: Os,
+        Ts.push({
+          target: Hs,
           name: "load",
           handler: () => {
-            Ds(), Ms(Os), ds && Os.src && URL.revokeObjectURL(Os.src)
+            Ms(), Cs(Hs), Ds && Hs.src && URL.revokeObjectURL(Hs.src)
           }
-        }), is.push({
-          target: Os,
+        }), Ts.push({
+          target: Hs,
           name: "error",
           handler: ss => {
-            Ds(), os(ss), ds && Os.src && URL.revokeObjectURL(Os.src)
+            Ms(), qs(ss), Ds && Hs.src && URL.revokeObjectURL(Hs.src)
           }
-        }), is.push({
+        }), Ts.push({
           target: document,
           name: "securitypolicyviolation",
           handler: ss => {
-            if (ss.blockedURI !== Os.src || "mz" === ss.disposition) return;
-            Ds();
-            const Ms = new Error(`CSP violation of policy ${ss.effectiveDirective} ${ss.blockedURI}. Current policy is ${ss.originalPolicy}`);
-            Fs.d.UseFallbackTexture = !1, os(Ms), ds && Os.src && URL.revokeObjectURL(Os.src), Os.src = ""
+            if (ss.blockedURI !== Hs.src || "Rx" === ss.disposition) return;
+            Ms();
+            const Cs = new Error(`CSP violation of policy ${ss.effectiveDirective} ${ss.blockedURI}. Current policy is ${ss.originalPolicy}`);
+            hs.e.UseFallbackTexture = !1, qs(Cs), Ds && Hs.src && URL.revokeObjectURL(Hs.src), Hs.src = ""
           }
         }), (() => {
-          for (const ss of is) ss.target.addEventListener(ss.name, ss.handler)
+          for (const ss of Ts) ss.target.addEventListener(ss.name, ss.handler)
         })();
-        const ts = "blob:" === Ys.substring(0, 5),
-          Qs = "data:" === Ys.substring(0, 5),
-          Ws = () => {
-            ts || Qs || !Ps.e.IsCustomRequestAvailable ? Os.src = Ys : Es(Ys, ((ss, Ms, qs) => {
-              const Ps = new Blob([ss], {
-                  type: !gs && qs ? qs : gs
+        const ws = "blob:" === Es.substring(0, 5),
+          us = "data:" === Es.substring(0, 5),
+          ns = () => {
+            ws || us || !ks.e.IsCustomRequestAvailable ? Hs.src = Es : vs(Es, ((ss, Cs, ts) => {
+              const ks = new Blob([ss], {
+                  type: !Os && ts ? ts : Os
                 }),
-                as = URL.createObjectURL(Ps);
-              ds = !0, Os.src = as
-            }), void 0, as || void 0, !0, ((ss, Ms) => {
-              os(Ms)
+                os = URL.createObjectURL(ks);
+              Ds = !0, Hs.src = os
+            }), void 0, os || void 0, !0, ((ss, Cs) => {
+              qs(Cs)
             }))
           },
-          cs = () => {
-            as && as.loadImage(Ys, Os)
+          ls = () => {
+            os && os.loadImage(Es, Hs)
           };
-        if (!ts && !Qs && as && as.enableTexturesOffline) as.open(cs, Ws);
+        if (!ws && !us && os && os.enableTexturesOffline) os.open(ls, ns);
         else {
-          if (-1 !== Ys.indexOf("file:")) {
-            const ss = decodeURIComponent(Ys.substring(5).toLowerCase());
-            if (bs.FilesToLoad[ss] && "undefined" !== typeof URL) {
+          if (-1 !== Es.indexOf("file:")) {
+            const ss = decodeURIComponent(Es.substring(5).toLowerCase());
+            if (Ps.FilesToLoad[ss] && "undefined" !== typeof URL) {
               try {
-                let Ms;
+                let Cs;
                 try {
-                  Ms = URL.createObjectURL(bs.FilesToLoad[ss])
-                } catch (Ss) {
-                  Ms = URL.createObjectURL(bs.FilesToLoad[ss])
+                  Cs = URL.createObjectURL(Ps.FilesToLoad[ss])
+                } catch (Vs) {
+                  Cs = URL.createObjectURL(Ps.FilesToLoad[ss])
                 }
-                Os.src = Ms, ds = !0
-              } catch (ps) {
-                Os.src = ""
+                Hs.src = Cs, Ds = !0
+              } catch (Gs) {
+                Hs.src = ""
               }
-              return Os
+              return Hs
             }
           }
-          Ws()
+          ns()
         }
-        return Os
+        return Hs
       },
-      Ws = (ss, Ms, qs, Ps, as) => {
-        const bs = new FileReader,
-          gs = {
-            onCompleteObservable: new Ys.d,
-            abort: () => bs.abort()
+      ns = (ss, Cs, ts, ks, os) => {
+        const Ps = new FileReader,
+          Os = {
+            onCompleteObservable: new Es.e,
+            abort: () => Ps.abort()
           };
-        return bs.onloadend = () => gs.onCompleteObservable.notifyObservers(gs), as && (bs.onerror = () => {
-          as(new ts(`Unable to read ${ss.name}`, ss))
-        }), bs.onload = ss => {
-          Ms(ss.target.result)
-        }, qs && (bs.onprogress = qs), Ps ? bs.readAsArrayBuffer(ss) : bs.readAsText(ss), gs
+        return Ps.onloadend = () => Os.onCompleteObservable.notifyObservers(Os), os && (Ps.onerror = () => {
+          os(new ws(`Unable to read ${ss.name}`, ss))
+        }), Ps.onload = ss => {
+          Cs(ss.target.result)
+        }, ts && (Ps.onprogress = ts), ks ? Ps.readAsArrayBuffer(ss) : Ps.readAsText(ss), Os
       },
-      Es = (ss, Ms, qs, Ps, as, vs, Fs) => {
-        if (ss.name) return Ws(ss, Ms, qs, as, vs ? ss => {
-          vs(void 0, ss)
+      vs = (ss, Cs, ts, ks, os, zs, hs) => {
+        if (ss.name) return ns(ss, Cs, ts, os, zs ? ss => {
+          zs(void 0, ss)
         } : void 0);
-        const zs = ss;
-        if (-1 !== zs.indexOf("file:")) {
-          let ss = decodeURIComponent(zs.substring(5).toLowerCase());
+        const ps = ss;
+        if (-1 !== ps.indexOf("file:")) {
+          let ss = decodeURIComponent(ps.substring(5).toLowerCase());
           0 === ss.indexOf("./") && (ss = ss.substring(2));
-          const Ps = bs.FilesToLoad[ss];
-          if (Ps) return Ws(Ps, Ms, qs, as, vs ? ss => vs(void 0, new is(ss.message, ss.file)) : void 0)
+          const ks = Ps.FilesToLoad[ss];
+          if (ks) return ns(ks, Cs, ts, os, zs ? ss => zs(void 0, new Ts(ss.message, ss.file)) : void 0)
         }
         const {
-          match: Xs,
-          type: Bs
-        } = Ks(zs);
-        if (Xs) {
+          match: xs,
+          type: fs
+        } = Fs(ps);
+        if (xs) {
           const ss = {
-            onCompleteObservable: new Ys.d,
+            onCompleteObservable: new Es.e,
             abort: () => () => {}
           };
           try {
-            const ss = as ? ns(zs) : Is(zs);
-            Ms(ss, void 0, Bs)
-          } catch (gs) {
-            vs ? vs(void 0, gs) : ds.e.Error(gs.message || "Failed to parse the Data URL")
+            const ss = os ? Bs(ps) : bs(ps);
+            Cs(ss, void 0, fs)
+          } catch (Os) {
+            zs ? zs(void 0, Os) : Ds.e.Error(Os.message || "Failed to parse the Data URL")
           }
-          return os.c.SetImmediate((() => {
+          return qs.b.SetImmediate((() => {
             ss.onCompleteObservable.notifyObservers(ss)
           })), ss
         }
-        return cs(zs, ((ss, qs) => {
-          Ms(ss, qs?.responseURL, qs?.getResponseHeader("content-type"))
-        }), qs, Ps, as, vs ? ss => {
-          vs(ss.request, new is(ss.message, ss.request))
-        } : void 0, Fs)
+        return ls(ps, ((ss, ts) => {
+          Cs(ss, ts?.responseURL, ts?.getResponseHeader("content-type"))
+        }), ts, ks, os, zs ? ss => {
+          zs(ss.request, new Ts(ss.message, ss.request))
+        } : void 0, hs)
       },
-      cs = (ss, Ms, qs, bs, gs, vs, zs) => {
-        null !== bs && (bs ?? (bs = Fs.d.LastCreatedScene?.offlineProvider)), ss = Gs.CleanUrl(ss), ss = Gs.PreprocessUrl(ss);
-        const Xs = Gs.BaseUrl + ss;
-        let os = !1;
-        const Bs = {
-            onCompleteObservable: new Ys.d,
-            abort: () => os = !0
+      ls = (ss, Cs, ts, Ps, Os, zs, ps) => {
+        null !== Ps && (Ps ?? (Ps = hs.e.LastCreatedScene?.offlineProvider)), ss = Xs.CleanUrl(ss), ss = Xs.PreprocessUrl(ss);
+        const xs = Xs.BaseUrl + ss;
+        let qs = !1;
+        const fs = {
+            onCompleteObservable: new Es.e,
+            abort: () => qs = !0
           },
-          Os = () => {
-            let ss, Ys = new Ps.e,
-              bs = null;
-            const Fs = () => {
-              Ys && (qs && Ys.removeEventListener("progress", qs), ss && Ys.removeEventListener("readystatechange", ss), Ys.removeEventListener("loadend", Os))
+          Hs = () => {
+            let ss, Es = new ks.e,
+              Ps = null;
+            const hs = () => {
+              Es && (ts && Es.removeEventListener("progress", ts), ss && Es.removeEventListener("readystatechange", ss), Es.removeEventListener("loadend", Hs))
             };
-            let Os = () => {
-              Fs(), Bs.onCompleteObservable.notifyObservers(Bs), Bs.onCompleteObservable.clear(), qs = void 0, ss = null, Os = null, vs = void 0, zs = void 0, Ms = void 0
+            let Hs = () => {
+              hs(), fs.onCompleteObservable.notifyObservers(fs), fs.onCompleteObservable.clear(), ts = void 0, ss = null, Hs = null, zs = void 0, ps = void 0, Cs = void 0
             };
-            Bs.abort = () => {
-              os = !0, Os && Os(), Ys && Ys.readyState !== (XMLHttpRequest.DONE || 4) && Ys.abort(), null !== bs && (clearTimeout(bs), bs = null), Ys = null
+            fs.abort = () => {
+              qs = !0, Hs && Hs(), Es && Es.readyState !== (XMLHttpRequest.DONE || 4) && Es.abort(), null !== Ps && (clearTimeout(Ps), Ps = null), Es = null
             };
-            const is = ss => {
-                const Ms = ss.message || "Unknown error";
-                vs && Ys ? vs(new Ds(Ms, Ys)) : ds.e.Error(Ms)
+            const Ts = ss => {
+                const Cs = ss.message || "Unknown error";
+                zs && Es ? zs(new Ms(Cs, Es)) : Ds.e.Error(Cs)
               },
-              ts = ds => {
-                if (Ys) {
-                  if (Ys.open("GET", Xs), zs) try {
-                    zs(Ys)
-                  } catch (Bs) {
-                    return void is(Bs)
+              ws = Ds => {
+                if (Es) {
+                  if (Es.open("GET", xs), ps) try {
+                    ps(Es)
+                  } catch (fs) {
+                    return void Ts(fs)
                   }
-                  gs && (Ys.responseType = "arraybuffer"), qs && Ys.addEventListener("progress", qs), Os && Ys.addEventListener("loadend", Os), ss = () => {
-                    if (!os && Ys && Ys.readyState === (XMLHttpRequest.DONE || 4)) {
-                      if (ss && Ys.removeEventListener("readystatechange", ss), Ys.status >= 200 && Ys.status < 300 || 0 === Ys.status && (!(0, as.j)() || ps())) {
-                        const ss = gs ? Ys.response : Ys.responseText;
+                  Os && (Es.responseType = "arraybuffer"), ts && Es.addEventListener("progress", ts), Hs && Es.addEventListener("loadend", Hs), ss = () => {
+                    if (!qs && Es && Es.readyState === (XMLHttpRequest.DONE || 4)) {
+                      if (ss && Es.removeEventListener("readystatechange", ss), Es.status >= 200 && Es.status < 300 || 0 === Es.status && (!(0, os.h)() || Gs())) {
+                        const ss = Os ? Es.response : Es.responseText;
                         if (null !== ss) {
                           try {
-                            Ms && Ms(ss, Ys)
-                          } catch (Bs) {
-                            is(Bs)
+                            Cs && Cs(ss, Es)
+                          } catch (fs) {
+                            Ts(fs)
                           }
                           return
                         }
                       }
-                      const qs = Gs.DefaultRetryStrategy;
-                      if (qs) {
-                        const ss = qs(Xs, Ys, ds);
-                        if (-1 !== ss) return Fs(), Ys = new Ps.e, void(bs = setTimeout((() => ts(ds + 1)), ss))
+                      const ts = Xs.DefaultRetryStrategy;
+                      if (ts) {
+                        const ss = ts(xs, Es, Ds);
+                        if (-1 !== ss) return hs(), Es = new ks.e, void(Ps = setTimeout((() => ws(Ds + 1)), ss))
                       }
-                      const zs = new Ds("Error status: " + Ys.status + " " + Ys.statusText + " - Unable to load " + Xs, Ys);
-                      vs && vs(zs)
+                      const ps = new Ms("Error status: " + Es.status + " " + Es.statusText + " - Unable to load " + xs, Es);
+                      zs && zs(ps)
                     }
-                  }, Ys.addEventListener("readystatechange", ss), Ys.send()
+                  }, Es.addEventListener("readystatechange", ss), Es.send()
                 }
               };
-            ts(0)
+            ws(0)
           };
-        if (bs && bs.enableSceneOffline && !ss.startsWith("blob:")) {
-          const Ps = ss => {
-              ss && ss.status > 400 ? vs && vs(ss) : Os()
+        if (Ps && Ps.enableSceneOffline && !ss.startsWith("blob:")) {
+          const ks = ss => {
+              ss && ss.status > 400 ? zs && zs(ss) : Hs()
             },
-            as = () => {
-              bs && bs.loadFile(Gs.BaseUrl + ss, (ss => {
-                !os && Ms && Ms(ss), Bs.onCompleteObservable.notifyObservers(Bs)
-              }), qs ? ss => {
-                !os && qs && qs(ss)
-              } : void 0, Ps, gs)
+            os = () => {
+              Ps && Ps.loadFile(Xs.BaseUrl + ss, (ss => {
+                !qs && Cs && Cs(ss), fs.onCompleteObservable.notifyObservers(fs)
+              }), ts ? ss => {
+                !qs && ts && ts(ss)
+              } : void 0, ks, Os)
             };
-          bs.open(as, Ps)
-        } else Os();
-        return Bs
+          Ps.open(os, ks)
+        } else Hs();
+        return fs
       },
-      Ss = ss => {
+      Vs = ss => {
         const {
-          match: Ms,
-          type: qs
-        } = Ks(ss);
-        if (Ms) return qs || void 0;
-        const Ps = ss.lastIndexOf(".");
-        switch (ss.substring(Ps + 1).toLowerCase()) {
+          match: Cs,
+          type: ts
+        } = Fs(ss);
+        if (Cs) return ts || void 0;
+        const ks = ss.lastIndexOf(".");
+        switch (ss.substring(ks + 1).toLowerCase()) {
           case "glb":
             return "model/gltf-binary";
           case "bin":
             return "application/octet-stream";
-          case "JC":
+          case "mJ":
             return "model/gltf+json";
           case "jpg":
           case "jpeg":
@@ -1168,275 +1168,275 @@ export const modules = {
             return
         }
       },
-      ps = () => "undefined" !== typeof location && "file:" === location.protocol,
-      Hs = ss => Os.test(ss),
-      Ks = ss => {
-        const Ms = Os.exec(ss);
-        if (null === Ms || 0 === Ms.length) return {
+      Gs = () => "undefined" !== typeof location && "file:" === location.protocol,
+      as = ss => Hs.test(ss),
+      Fs = ss => {
+        const Cs = Hs.exec(ss);
+        if (null === Cs || 0 === Cs.length) return {
           match: !1,
           type: ""
         };
         return {
           match: !0,
-          type: Ms[0].replace("data:", "").replace(";base64,", "")
+          type: Cs[0].replace("data:", "").replace(";base64,", "")
         }
       };
 
-    function ns(ss) {
-      return (0, vs.c)(ss.split(",")[1])
+    function Bs(ss) {
+      return (0, zs.c)(ss.split(",")[1])
     }
-    const Is = ss => (0, vs.e)(ss.split(",")[1]);
-    let ks;
-    const xs = (ss, Ms, qs, Ps, as, Ys, bs, gs, vs, Fs) => {
-      ks = {
+    const bs = ss => (0, zs.f)(ss.split(",")[1]);
+    let cs;
+    const Ks = (ss, Cs, ts, ks, os, Es, Ps, Os, zs, hs) => {
+      cs = {
         DecodeBase64UrlToBinary: ss,
-        DecodeBase64UrlToString: Ms,
-        DefaultRetryStrategy: qs.DefaultRetryStrategy,
-        BaseUrl: qs.BaseUrl,
-        CorsBehavior: qs.CorsBehavior,
-        PreprocessUrl: qs.PreprocessUrl,
-        IsBase64DataUrl: Ps,
-        IsFileURL: as,
-        LoadFile: Ys,
-        LoadImage: bs,
-        ReadFile: gs,
-        RequestFile: vs,
-        SetCorsBehavior: Fs
-      }, Object.defineProperty(ks, "DefaultRetryStrategy", {
+        DecodeBase64UrlToString: Cs,
+        DefaultRetryStrategy: ts.DefaultRetryStrategy,
+        BaseUrl: ts.BaseUrl,
+        CorsBehavior: ts.CorsBehavior,
+        PreprocessUrl: ts.PreprocessUrl,
+        IsBase64DataUrl: ks,
+        IsFileURL: os,
+        LoadFile: Es,
+        LoadImage: Ps,
+        ReadFile: Os,
+        RequestFile: zs,
+        SetCorsBehavior: hs
+      }, Object.defineProperty(cs, "DefaultRetryStrategy", {
         get: function() {
-          return qs.DefaultRetryStrategy
+          return ts.DefaultRetryStrategy
         },
         set: function(ss) {
-          qs.DefaultRetryStrategy = ss
+          ts.DefaultRetryStrategy = ss
         }
-      }), Object.defineProperty(ks, "BaseUrl", {
+      }), Object.defineProperty(cs, "BaseUrl", {
         get: function() {
-          return qs.BaseUrl
+          return ts.BaseUrl
         },
         set: function(ss) {
-          qs.BaseUrl = ss
+          ts.BaseUrl = ss
         }
-      }), Object.defineProperty(ks, "PreprocessUrl", {
+      }), Object.defineProperty(cs, "PreprocessUrl", {
         get: function() {
-          return qs.PreprocessUrl
+          return ts.PreprocessUrl
         },
         set: function(ss) {
-          qs.PreprocessUrl = ss
+          ts.PreprocessUrl = ss
         }
-      }), Object.defineProperty(ks, "CorsBehavior", {
+      }), Object.defineProperty(cs, "CorsBehavior", {
         get: function() {
-          return qs.CorsBehavior
+          return ts.CorsBehavior
         },
         set: function(ss) {
-          qs.CorsBehavior = ss
+          ts.CorsBehavior = ss
         }
       })
     };
-    let Ls = !1;
+    let Rs = !1;
 
-    function Ts() {
-      Ls || (Ls = !0, xs(ns, Is, Gs, Hs, ps, Es, Qs, Ws, cs, Zs), zs.c.loadFile = Es, zs.c.loadImage = Qs, Xs.m.loadFile = Es)
+    function Ls() {
+      Rs || (Rs = !0, Ks(Bs, bs, Xs, as, Gs, vs, us, ns, ls, As), ps.b.loadFile = vs, ps.b.loadImage = us, xs.l.loadFile = vs)
     }
   },
-  43611: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => gs,
-      e: () => Ys,
-      f: () => bs
+  43664: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os,
+      h: () => Es,
+      j: () => Ps
     });
-    let Ps = null;
+    let ks = null;
 
-    function as() {
-      if (Ps) return Ps;
+    function os() {
+      if (ks) return ks;
       const ss = new ArrayBuffer(4),
-        Ms = new Float32Array(ss),
-        qs = new Uint32Array(ss),
-        as = new Uint32Array(512),
-        Ys = new Uint32Array(512);
-      for (let Ps = 0; Ps < 256; ++Ps) {
-        const ss = Ps - 127;
-        ss < -24 ? (as[Ps] = 0, as[256 | Ps] = 32768, Ys[Ps] = 24, Ys[256 | Ps] = 24) : ss < -14 ? (as[Ps] = 1024 >> -ss - 14, as[256 | Ps] = 1024 >> -ss - 14 | 32768, Ys[Ps] = -ss - 1, Ys[256 | Ps] = -ss - 1) : ss <= 15 ? (as[Ps] = ss + 15 << 10, as[256 | Ps] = ss + 15 << 10 | 32768, Ys[Ps] = 13, Ys[256 | Ps] = 13) : ss < 128 ? (as[Ps] = 31744, as[256 | Ps] = 64512, Ys[Ps] = 24, Ys[256 | Ps] = 24) : (as[Ps] = 31744, as[256 | Ps] = 64512, Ys[Ps] = 13, Ys[256 | Ps] = 13)
+        Cs = new Float32Array(ss),
+        ts = new Uint32Array(ss),
+        os = new Uint32Array(512),
+        Es = new Uint32Array(512);
+      for (let ks = 0; ks < 256; ++ks) {
+        const ss = ks - 127;
+        ss < -24 ? (os[ks] = 0, os[256 | ks] = 32768, Es[ks] = 24, Es[256 | ks] = 24) : ss < -14 ? (os[ks] = 1024 >> -ss - 14, os[256 | ks] = 1024 >> -ss - 14 | 32768, Es[ks] = -ss - 1, Es[256 | ks] = -ss - 1) : ss <= 15 ? (os[ks] = ss + 15 << 10, os[256 | ks] = ss + 15 << 10 | 32768, Es[ks] = 13, Es[256 | ks] = 13) : ss < 128 ? (os[ks] = 31744, os[256 | ks] = 64512, Es[ks] = 24, Es[256 | ks] = 24) : (os[ks] = 31744, os[256 | ks] = 64512, Es[ks] = 13, Es[256 | ks] = 13)
       }
-      const bs = new Uint32Array(2048),
-        gs = new Uint32Array(64),
-        vs = new Uint32Array(64);
-      for (let Ps = 1; Ps < 1024; ++Ps) {
-        let ss = Ps << 13,
-          Ms = 0;
-        for (; 0 === (8388608 & ss);) ss <<= 1, Ms -= 8388608;
-        ss &= -8388609, Ms += 947912704, bs[Ps] = ss | Ms
+      const Ps = new Uint32Array(2048),
+        Os = new Uint32Array(64),
+        zs = new Uint32Array(64);
+      for (let ks = 1; ks < 1024; ++ks) {
+        let ss = ks << 13,
+          Cs = 0;
+        for (; 0 === (8388608 & ss);) ss <<= 1, Cs -= 8388608;
+        ss &= -8388609, Cs += 947912704, Ps[ks] = ss | Cs
       }
-      for (let Ps = 1024; Ps < 2048; ++Ps) bs[Ps] = 939524096 + (Ps - 1024 << 13);
-      for (let Ps = 1; Ps < 31; ++Ps) gs[Ps] = Ps << 23;
-      gs[31] = 1199570944, gs[32] = 2147483648;
-      for (let Ps = 33; Ps < 63; ++Ps) gs[Ps] = 2147483648 + (Ps - 32 << 23);
-      gs[63] = 3347054592;
-      for (let Ps = 1; Ps < 64; ++Ps) 32 !== Ps && (vs[Ps] = 1024);
-      return Ps = {
-        floatView: Ms,
-        uint32View: qs,
-        baseTable: as,
-        shiftTable: Ys,
-        mantissaTable: bs,
-        exponentTable: gs,
-        offsetTable: vs
-      }, Ps
+      for (let ks = 1024; ks < 2048; ++ks) Ps[ks] = 939524096 + (ks - 1024 << 13);
+      for (let ks = 1; ks < 31; ++ks) Os[ks] = ks << 23;
+      Os[31] = 1199570944, Os[32] = 2147483648;
+      for (let ks = 33; ks < 63; ++ks) Os[ks] = 2147483648 + (ks - 32 << 23);
+      Os[63] = 3347054592;
+      for (let ks = 1; ks < 64; ++ks) 32 !== ks && (zs[ks] = 1024);
+      return ks = {
+        floatView: Cs,
+        uint32View: ts,
+        baseTable: os,
+        shiftTable: Es,
+        mantissaTable: Ps,
+        exponentTable: Os,
+        offsetTable: zs
+      }, ks
     }
-    const Ys = 65504;
+    const Es = 65504;
 
-    function bs(ss) {
-      const Ms = as();
-      Ms.floatView[0] = ss;
-      const qs = Ms.uint32View[0],
-        Ps = qs >> 23 & 511;
-      return Ms.baseTable[Ps] + ((8388607 & qs) >> Ms.shiftTable[Ps])
+    function Ps(ss) {
+      const Cs = os();
+      Cs.floatView[0] = ss;
+      const ts = Cs.uint32View[0],
+        ks = ts >> 23 & 511;
+      return Cs.baseTable[ks] + ((8388607 & ts) >> Cs.shiftTable[ks])
     }
 
-    function gs(ss) {
-      const Ms = as();
-      return Ms.uint32View[0] = Ms.mantissaTable[Ms.offsetTable[ss >> 10] + (1023 & ss)] + Ms.exponentTable[ss >> 10], Ms.floatView[0]
+    function Os(ss) {
+      const Cs = os();
+      return Cs.uint32View[0] = Cs.mantissaTable[Cs.offsetTable[ss >> 10] + (1023 & ss)] + Cs.exponentTable[ss >> 10], Cs.floatView[0]
     }
   },
-  43598: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys,
-      e: () => as,
-      i: () => Ps
+  43652: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es,
+      f: () => os,
+      i: () => ks
     });
-    const Ps = ss => {
-        const Ms = ArrayBuffer.isView(ss) ? new Uint8Array(ss.buffer, ss.byteOffset, ss.byteLength) : new Uint8Array(ss);
-        return "function" === typeof Ms.toBase64 ? Ms.toBase64() : function(ss) {
-          const Ms = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
-          let qs, Ps, as, Ys, bs, gs, vs, Fs = "",
-            zs = 0;
-          for (; zs < ss.length;) qs = ss[zs++], Ps = zs < ss.length ? ss[zs++] : Number.NaN, as = zs < ss.length ? ss[zs++] : Number.NaN, Ys = qs >> 2, bs = (3 & qs) << 4 | Ps >> 4, gs = (15 & Ps) << 2 | as >> 6, vs = 63 & as, isNaN(Ps) ? gs = vs = 64 : isNaN(as) && (vs = 64), Fs += Ms.charAt(Ys) + Ms.charAt(bs) + Ms.charAt(gs) + Ms.charAt(vs);
-          return Fs
-        }(Ms)
+    const ks = ss => {
+        const Cs = ArrayBuffer.isView(ss) ? new Uint8Array(ss.buffer, ss.byteOffset, ss.byteLength) : new Uint8Array(ss);
+        return "function" === typeof Cs.toBase64 ? Cs.toBase64() : function(ss) {
+          const Cs = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+          let ts, ks, os, Es, Ps, Os, zs, hs = "",
+            ps = 0;
+          for (; ps < ss.length;) ts = ss[ps++], ks = ps < ss.length ? ss[ps++] : Number.NaN, os = ps < ss.length ? ss[ps++] : Number.NaN, Es = ts >> 2, Ps = (3 & ts) << 4 | ks >> 4, Os = (15 & ks) << 2 | os >> 6, zs = 63 & os, isNaN(ks) ? Os = zs = 64 : isNaN(os) && (zs = 64), hs += Cs.charAt(Es) + Cs.charAt(Ps) + Cs.charAt(Os) + Cs.charAt(zs);
+          return hs
+        }(Cs)
       },
-      as = ss => atob(ss),
-      Ys = ss => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(ss).buffer : function(ss) {
-        const Ms = as(ss),
-          qs = Ms.length,
-          Ps = new Uint8Array(new ArrayBuffer(qs));
-        for (let as = 0; as < qs; as++) Ps[as] = Ms.charCodeAt(as);
-        return Ps.buffer
+      os = ss => atob(ss),
+      Es = ss => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(ss).buffer : function(ss) {
+        const Cs = os(ss),
+          ts = Cs.length,
+          ks = new Uint8Array(new ArrayBuffer(ts));
+        for (let os = 0; os < ts; os++) ks[os] = Cs.charCodeAt(os);
+        return ks.buffer
       }(ss)
   },
-  43419: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      g: () => bs
+  43478: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => os,
+      e: () => Ps
     });
-    let Ps = [];
-    class as {
+    let ks = [];
+    class os {
       static SetImmediate(ss) {
-        0 === Ps.length && setTimeout((() => {
-          const ss = Ps;
-          Ps = [];
-          for (const Ms of ss) Ms()
-        }), 1), Ps.push(ss)
+        0 === ks.length && setTimeout((() => {
+          const ss = ks;
+          ks = [];
+          for (const Cs of ss) Cs()
+        }), 1), ks.push(ss)
       }
     }
 
-    function Ys(ss, Ms, qs) {
+    function Es(ss, Cs, ts) {
       try {
-        if (ss()) return Ms(), !0
-      } catch (Ps) {
-        return qs?.(Ps), !0
+        if (ss()) return Cs(), !0
+      } catch (ks) {
+        return ts?.(ks), !0
       }
       return !1
     }
-    const bs = function(ss, Ms, qs) {
-      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
-        as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
-        bs = arguments.length > 6 ? arguments[6] : void 0;
-      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && Ys(ss, Ms, qs)) return null;
-      const gs = setInterval((() => {
-        Ys(ss, Ms, qs) ? clearInterval(gs) : (as -= Ps, as < 0 && (clearInterval(gs), qs?.(new Error("Operation timed out after maximum retries. " + (bs || "")), !0)))
-      }), Ps);
-      return () => clearInterval(gs)
+    const Ps = function(ss, Cs, ts) {
+      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
+        os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
+        Ps = arguments.length > 6 ? arguments[6] : void 0;
+      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && Es(ss, Cs, ts)) return null;
+      const Os = setInterval((() => {
+        Es(ss, Cs, ts) ? clearInterval(Os) : (os -= ks, os < 0 && (clearInterval(Os), ts?.(new Error("Operation timed out after maximum retries. " + (Ps || "")), !0)))
+      }), ks);
+      return () => clearInterval(Os)
     }
   },
-  43586: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ps
+  43640: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    class Ps {
+    class ks {
       constructor() {
         this._xhr = "undefined" !== typeof _native && _native.XMLHttpRequest ? new _native.XMLHttpRequest : new XMLHttpRequest, this._requestURL = ""
       }
       static get IsCustomRequestAvailable() {
-        return Object.keys(Ps.CustomRequestHeaders).length > 0 || Ps.CustomRequestModifiers.length > 0
+        return Object.keys(ks.CustomRequestHeaders).length > 0 || ks.CustomRequestModifiers.length > 0
       }
       static _CleanUrl(ss) {
         return ss = (ss = ss.replace("file:http:", "http:")).replace("file:https:", "https:")
       }
       static _ShouldSkipRequestModifications(ss) {
-        return Ps.SkipRequestModificationForBabylonCDN && (ss.includes("preview.babylonjs.com") || ss.includes("cdn.babylonjs.com"))
+        return ks.SkipRequestModificationForBabylonCDN && (ss.includes("preview.babylonjs.com") || ss.includes("cdn.babylonjs.com"))
       }
       static _CollectCustomizations(ss) {
-        const Ms = {
+        const Cs = {
           ...arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}
         };
-        if (Ps._ShouldSkipRequestModifications(ss)) return {
+        if (ks._ShouldSkipRequestModifications(ss)) return {
           url: ss,
-          headers: Ms
+          headers: Cs
         };
-        for (const as in Ps.CustomRequestHeaders) {
-          const ss = Ps.CustomRequestHeaders[as];
-          ss && (Ms[as] = ss)
+        for (const os in ks.CustomRequestHeaders) {
+          const ss = ks.CustomRequestHeaders[os];
+          ss && (Cs[os] = ss)
         }
-        const qs = {
-          setRequestHeader: (ss, qs) => {
-            Ms[ss] = qs
+        const ts = {
+          setRequestHeader: (ss, ts) => {
+            Cs[ss] = ts
           }
         };
-        for (const as of Ps.CustomRequestModifiers) {
-          if (Ps._ShouldSkipRequestModifications(ss)) break;
-          const Ms = as(qs, ss);
-          "string" === typeof Ms && (ss = Ms)
+        for (const os of ks.CustomRequestModifiers) {
+          if (ks._ShouldSkipRequestModifications(ss)) break;
+          const Cs = os(ts, ss);
+          "string" === typeof Cs && (ss = Cs)
         }
         return {
           url: ss,
-          headers: Ms
+          headers: Cs
         }
       }
       static async FetchAsync(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const qs = Ms.method ?? "GET";
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const ts = Cs.method ?? "GET";
         if ("undefined" !== typeof fetch) {
           const {
-            url: as,
-            headers: Ys
-          } = Ps._CollectCustomizations(Ps._CleanUrl(ss), Ms.headers ?? {});
-          return await fetch(as, {
-            method: qs,
-            headers: Ys,
-            body: Ms.body ?? void 0
+            url: os,
+            headers: Es
+          } = ks._CollectCustomizations(ks._CleanUrl(ss), Cs.headers ?? {});
+          return await fetch(os, {
+            method: ts,
+            headers: Es,
+            body: Cs.body ?? void 0
           })
         }
-        return await new Promise(((as, Ys) => {
-          const bs = new Ps;
-          bs.responseType = "arraybuffer", bs.addEventListener("readystatechange", (() => {
-            if (4 === bs.readyState)
-              if (bs.status >= 200 && bs.status < 300) {
+        return await new Promise(((os, Es) => {
+          const Ps = new ks;
+          Ps.responseType = "arraybuffer", Ps.addEventListener("readystatechange", (() => {
+            if (4 === Ps.readyState)
+              if (Ps.status >= 200 && Ps.status < 300) {
                 const ss = "undefined" !== typeof Headers ? new Headers : void 0,
-                  Ms = bs.getResponseHeader("Content-Type");
-                Ms && ss && ss.set("Content-Type", Ms), "undefined" !== typeof Response ? as(new Response(bs.response, {
-                  status: bs.status,
-                  statusText: bs.statusText,
+                  Cs = Ps.getResponseHeader("Content-Type");
+                Cs && ss && ss.set("Content-Type", Cs), "undefined" !== typeof Response ? os(new Response(Ps.response, {
+                  status: Ps.status,
+                  statusText: Ps.statusText,
                   headers: ss
-                })) : as({
+                })) : os({
                   ok: !0,
-                  status: bs.status,
-                  statusText: bs.statusText,
+                  status: Ps.status,
+                  statusText: Ps.statusText,
                   headers: {
-                    get: ss => bs.getResponseHeader(ss)
+                    get: ss => Ps.getResponseHeader(ss)
                   },
-                  arrayBuffer: async () => await Promise.resolve(bs.response)
+                  arrayBuffer: async () => await Promise.resolve(Ps.response)
                 })
-              } else Ys(new Error(`HTTP ${bs.status} loading '${bs.requestURL}': ${bs.statusText}`))
-          })), bs.open(qs, ss, Ms.headers), bs.send(Ms.body ?? null)
+              } else Es(new Error(`HTTP ${Ps.status} loading '${Ps.requestURL}': ${Ps.statusText}`))
+          })), Ps.open(ts, ss, Cs.headers), Ps.send(Cs.body ?? null)
         }))
       }
       get requestURL() {
@@ -1478,11 +1478,11 @@ export const modules = {
       set timeout(ss) {
         this._xhr.timeout = ss
       }
-      addEventListener(ss, Ms, qs) {
-        this._xhr.addEventListener(ss, Ms, qs)
+      addEventListener(ss, Cs, ts) {
+        this._xhr.addEventListener(ss, Cs, ts)
       }
-      removeEventListener(ss, Ms, qs) {
-        this._xhr.removeEventListener(ss, Ms, qs)
+      removeEventListener(ss, Cs, ts) {
+        this._xhr.removeEventListener(ss, Cs, ts)
       }
       abort() {
         this._xhr.abort()
@@ -1490,22 +1490,22 @@ export const modules = {
       send(ss) {
         this._xhr.send(ss)
       }
-      open(ss, Ms, qs) {
+      open(ss, Cs, ts) {
         const {
-          url: as,
-          headers: Ys
-        } = Ps._CollectCustomizations(Ms, qs);
-        this._requestURL = Ps._CleanUrl(as), this._xhr.open(ss, this._requestURL, !0);
-        for (const Ps in Ys) this._xhr.setRequestHeader(Ps, Ys[Ps])
+          url: os,
+          headers: Es
+        } = ks._CollectCustomizations(Cs, ts);
+        this._requestURL = ks._CleanUrl(os), this._xhr.open(ss, this._requestURL, !0);
+        for (const ks in Es) this._xhr.setRequestHeader(ks, Es[ks])
       }
-      setRequestHeader(ss, Ms) {
-        this._xhr.setRequestHeader(ss, Ms)
+      setRequestHeader(ss, Cs) {
+        this._xhr.setRequestHeader(ss, Cs)
       }
       getResponseHeader(ss) {
         return this._xhr.getResponseHeader(ss)
       }
     }
-    Ps.CustomRequestHeaders = {}, Ps.CustomRequestModifiers = new Array, Ps.SkipRequestModificationForBabylonCDN = !0
+    ks.CustomRequestHeaders = {}, ks.CustomRequestModifiers = new Array, ks.SkipRequestModificationForBabylonCDN = !0
   }
 };
 Object.freeze(modules);

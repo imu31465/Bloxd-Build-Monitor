@@ -1,91 +1,91 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  39160: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => zs,
-      e: () => ds,
-      h: () => Xs
+  39309: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => ps,
+      d: () => Ds,
+      g: () => xs
     });
-    var Ps = qs(39141);
+    var ks = ts(39294);
 
-    function as(ss) {
-      return Number.isInteger(ss) && ss > 0 && ss <= Ps.n
+    function os(ss) {
+      return Number.isInteger(ss) && ss > 0 && ss <= ks.n
     }
 
-    function Ys(ss, Ms, qs, Ys) {
-      const vs = (0, Ps.cb)(Ms);
-      return void 0 === Ms.reward || Ys && as(Ms.reward) || vs.push(`reward must be an integer 1-${Ps.n}, in a set with a reward`), (0, Ps.Z)(ss) || vs.push(`id must match ${Ps.h} and not be a prototype key`), Ms.progress && (Object.hasOwn(qs, Ms.progress.counter) || vs.push(`progress counter "${Ms.progress.counter}" is not declared`), (0, Ps.bb)(Ms.progress.target, Ps.A) || vs.push(`progress target must be an integer ${Ps.A}-${Ps.m}`)), void 0 === Ms.xp || Number.isInteger(Ms.xp) && Ms.xp > 0 && Ms.xp <= Ps.s || vs.push(`xp must be an integer 1-${Ps.s}`), void 0 === Ms.category || Ps.c.includes(Ms.category) || vs.push(`category must be one of ${Ps.c.join(", ")}`), void 0 !== Ms.addedAt && Number.isNaN(Date.parse(Ms.addedAt)) && vs.push("addedAt must be an ISO date"), gs(Ms.retiresAt) || vs.push(bs), vs.map((Ms => `${ss}: ${Ms}`))
+    function Es(ss, Cs, ts, Es) {
+      const zs = (0, ks.nb)(Cs);
+      return void 0 === Cs.reward || Es && os(Cs.reward) || zs.push(`reward must be an integer 1-${ks.n}, in a set with a reward`), (0, ks.ib)(ss) || zs.push(`id must match ${ks.i} and not be a prototype key`), Cs.progress && (Object.hasOwn(ts, Cs.progress.counter) || zs.push(`progress counter "${Cs.progress.counter}" is not declared`), (0, ks.lb)(Cs.progress.target, ks.C) || zs.push(`progress target must be an integer ${ks.C}-${ks.m}`)), void 0 === Cs.xp || Number.isInteger(Cs.xp) && Cs.xp > 0 && Cs.xp <= ks.s || zs.push(`xp must be an integer 1-${ks.s}`), void 0 === Cs.category || ks.c.includes(Cs.category) || zs.push(`category must be one of ${ks.c.join(", ")}`), void 0 !== Cs.addedAt && Number.isNaN(Date.parse(Cs.addedAt)) && zs.push("addedAt must be an ISO date"), Os(Cs.retiresAt) || zs.push(Ps), zs.map((Cs => `${ss}: ${Cs}`))
     }
-    const bs = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const Ps = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function gs(ss) {
+    function Os(ss) {
       return void 0 === ss || /(Z|[+-]\d\d:\d\d)$/.test(ss) && !Number.isNaN(Date.parse(ss))
     }
 
-    function vs(ss, Ms) {
-      return void 0 === Ms || void 0 !== ss.retiresAt && Date.parse(ss.retiresAt) <= Date.parse(Ms) ? ss : {
+    function zs(ss, Cs) {
+      return void 0 === Cs || void 0 !== ss.retiresAt && Date.parse(ss.retiresAt) <= Date.parse(Cs) ? ss : {
         ...ss,
-        retiresAt: Ms
+        retiresAt: Cs
       }
     }
-    const Fs = function(ss) {
-        var Ms, qs, Fs, zs, Xs;
-        const ds = null !== (Ms = ss.counters) && void 0 !== Ms ? Ms : {},
-          os = function(ss) {
-            const Ms = [],
-              qs = ss.scope === Ps.V;
-            (0, Ps.Z)(ss.scope) || Ms.push(`scope must match ${Ps.h} and not be a prototype key`), qs !== (ss.games === Ps.v) ? Ms.push(`games is "${Ps.v}" exactly for the ${Ps.V} set`) : 0 === ss.games.length && Ms.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ss.launchedAt)) && Ms.push("launchedAt must be an ISO date"), gs(ss.retiresAt) || Ms.push(bs), void 0 === ss.killsPerVictim || Number.isInteger(ss.killsPerVictim) && ss.killsPerVictim > 0 || Ms.push("killsPerVictim must be a positive integer");
+    const hs = function(ss) {
+        var Cs, ts, hs, ps, xs;
+        const Ds = null !== (Cs = ss.counters) && void 0 !== Cs ? Cs : {},
+          qs = function(ss) {
+            const Cs = [],
+              ts = ss.scope === ks.cb;
+            (0, ks.ib)(ss.scope) || Cs.push(`scope must match ${ks.i} and not be a prototype key`), ts !== (ss.games === ks.u) ? Cs.push(`games is "${ks.u}" exactly for the ${ks.cb} set`) : 0 === ss.games.length && Cs.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ss.launchedAt)) && Cs.push("launchedAt must be an ISO date"), Os(ss.retiresAt) || Cs.push(Ps), void 0 === ss.killsPerVictim || Number.isInteger(ss.killsPerVictim) && ss.killsPerVictim > 0 || Cs.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: as = null
+              seedVersion: os = null
             } = ss;
-            null === as || Number.isInteger(as) && as > 0 || Ms.push("seedVersion must be a positive integer");
-            for (const Ys in ss.counters) {
-              (0, Ps.Z)(Ys) || Ms.push(`counter ${Ys} must match ${Ps.h} and not be a prototype key`);
+            null === os || Number.isInteger(os) && os > 0 || Cs.push("seedVersion must be a positive integer");
+            for (const Es in ss.counters) {
+              (0, ks.ib)(Es) || Cs.push(`counter ${Es} must match ${ks.i} and not be a prototype key`);
               const {
-                kind: as = "sum",
-                mirrorsStat: bs,
-                mirrorsMatch: gs,
-                maxPerMinute: vs,
-                counts: Fs,
-                skipsCreative: zs
-              } = ss.counters[Ys];
-              zs && !qs && Ms.push(`counter ${Ys}: only the ${Ps.V} set's counters skip creative (achievementsPlugin)`), "derived" !== as || qs && Ps.w.includes(Ys) || Ms.push(`counter ${Ys}: only the ${Ps.V} set has derived counters, named ${Ps.w.join(", ")}`), void 0 === bs || !qs && "derived" !== as && 0 !== bs.length || Ms.push(`counter ${Ys}: only a game set's stored counters mirror a stat`), void 0 === gs || !qs && "sum" === as && "won" === gs === ("matchResults" === Fs) || Ms.push(`counter ${Ys}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === vs ? qs && "sum" === as : "sum" !== as || !(Number.isInteger(vs) && vs > 0)) && Ms.push(`counter ${Ys}: the ${Ps.V} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 !== Fs && "sum" !== as && Ms.push(`counter ${Ys}: only a "sum" counter counts events`)
+                kind: os = "sum",
+                mirrorsStat: Ps,
+                mirrorsMatch: Os,
+                maxPerMinute: zs,
+                counts: hs,
+                skipsCreative: ps
+              } = ss.counters[Es];
+              ps && !ts && Cs.push(`counter ${Es}: only the ${ks.cb} set's counters skip creative (achievementsPlugin)`), "derived" !== os || ts && ks.y.includes(Es) || Cs.push(`counter ${Es}: only the ${ks.cb} set has derived counters, named ${ks.y.join(", ")}`), void 0 === Ps || !ts && "derived" !== os && 0 !== Ps.length || Cs.push(`counter ${Es}: only a game set's stored counters mirror a stat`), void 0 === Os || !ts && "sum" === os && "won" === Os === ("matchResults" === hs) || Cs.push(`counter ${Es}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === zs ? ts && "sum" === os : "sum" !== os || !(Number.isInteger(zs) && zs > 0)) && Cs.push(`counter ${Es}: the ${ks.cb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 !== hs && "sum" !== os && Cs.push(`counter ${Es}: only a "sum" counter counts events`)
             }
-            return Ms
+            return Cs
           }(ss),
-          Bs = null !== (qs = ss.reward) && void 0 !== qs ? qs : null,
-          Os = Bs && function(ss, Ms) {
-            return !Ms && Ps.p.includes(ss.currency) && Ps.f.every((Ms => {
-              var qs;
-              return as(null === (qs = ss.byDifficulty) || void 0 === qs ? void 0 : qs[Ms])
+          fs = null !== (ts = ss.reward) && void 0 !== ts ? ts : null,
+          Hs = fs && function(ss, Cs) {
+            return !Cs && ks.r.includes(ss.currency) && ks.e.every((Cs => {
+              var ts;
+              return os(null === (ts = ss.byDifficulty) || void 0 === ts ? void 0 : ts[Cs])
             }))
-          }(Bs, ss.scope === Ps.V) ? Bs : null;
-        null !== Bs && null === Os && os.push(`reward: only a game set pays one, in a known currency, an integer 1-${Ps.n} for each difficulty`);
-        const is = gs(ss.retiresAt) ? ss.retiresAt : void 0,
-          Ds = {};
-        for (const Ps in ss.achievements) {
-          const Ms = Ys(Ps, ss.achievements[Ps], ds, null !== Bs);
-          0 === Ms.length && (Ds[Ps] = vs(ss.achievements[Ps], is)), os.push(...Ms)
+          }(fs, ss.scope === ks.cb) ? fs : null;
+        null !== fs && null === Hs && qs.push(`reward: only a game set pays one, in a known currency, an integer 1-${ks.n} for each difficulty`);
+        const Ts = Os(ss.retiresAt) ? ss.retiresAt : void 0,
+          Ms = {};
+        for (const ks in ss.achievements) {
+          const Cs = Es(ks, ss.achievements[ks], Ds, null !== fs);
+          0 === Cs.length && (Ms[ks] = zs(ss.achievements[ks], Ts)), qs.push(...Cs)
         }
-        if (os.length > 0) {
-          const Ms = `Invalid achievement set "${ss.scope}":\n${os.join("\n")}`;
-          0, console.error(Ms)
+        if (qs.length > 0) {
+          const Cs = `Invalid achievement set "${ss.scope}":\n${qs.join("\n")}`;
+          0, console.error(Cs)
         }
         return {
           scope: ss.scope,
           games: ss.games,
-          earnIn: null !== (Fs = ss.earnIn) && void 0 !== Fs ? Fs : "publicLobbies",
-          seedVersion: null !== (zs = ss.seedVersion) && void 0 !== zs ? zs : null,
-          killsPerVictim: null !== (Xs = ss.killsPerVictim) && void 0 !== Xs ? Xs : 3,
-          reward: Os,
+          earnIn: null !== (hs = ss.earnIn) && void 0 !== hs ? hs : "publicLobbies",
+          seedVersion: null !== (ps = ss.seedVersion) && void 0 !== ps ? ps : null,
+          killsPerVictim: null !== (xs = ss.killsPerVictim) && void 0 !== xs ? xs : 3,
+          reward: Hs,
           launchedAt: ss.launchedAt,
-          counters: ds,
-          achievements: Ds
+          counters: Ds,
+          achievements: Ms
         }
       }({
-        scope: Ps.V,
-        games: Ps.v,
+        scope: ks.cb,
+        games: ks.u,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -682,91 +682,91 @@ export const modules = {
           }
         }
       }),
-      zs = [{
-        set: Fs
+      ps = [{
+        set: hs
       }],
-      Xs = zs.map((ss => {
+      xs = ps.map((ss => {
         let {
-          set: Ms
+          set: Cs
         } = ss;
-        return Ms.scope
+        return Cs.scope
       }));
 
-    function ds(ss, Ms) {
-      var qs;
-      let Ps = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const as = null === (qs = zs.find((Ms => Ms.set.scope === ss))) || void 0 === qs ? void 0 : qs.set;
-      return void 0 !== as && Object.hasOwn("achievement" === Ps ? as.achievements : as.counters, Ms)
+    function Ds(ss, Cs) {
+      var ts;
+      let ks = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const os = null === (ts = ps.find((Cs => Cs.set.scope === ss))) || void 0 === ts ? void 0 : ts.set;
+      return void 0 !== os && Object.hasOwn("achievement" === ks ? os.achievements : os.counters, Cs)
     }
   },
-  39154: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => bs,
-      h: () => Ys,
-      j: () => gs,
-      k: () => vs
+  39305: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Ps,
+      e: () => Es,
+      h: () => Os,
+      j: () => zs
     });
-    var Ps = qs(39141);
-    const as = /^custom_[A-Za-z0-9_-]{21}$/;
+    var ks = ts(39294);
+    const os = /^custom_[A-Za-z0-9_-]{21}$/;
 
-    function Ys(ss, Ms) {
-      return `${ss}/${Ms}`
+    function Es(ss, Cs) {
+      return `${ss}/${Cs}`
     }
-    const bs = Ys(Ps.V, Ps.i);
+    const Ps = Es(ks.cb, ks.k);
 
-    function gs(ss) {
-      return as.test(ss)
-    }
-
-    function vs(ss) {
-      const Ms = ss.indexOf("/"),
-        qs = ss.slice(0, Ms),
-        as = ss.slice(Ms + 1);
-      return Ms > 0 && ((0, Ps.Z)(qs) || gs(qs)) && (0, Ps.Z)(as) ? {
-        scope: qs,
-        name: as
-      } : null
-    }
-  },
-  39195: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => as,
-      i: () => Bs,
-      j: () => Xs
-    });
-    var Ps = qs(36531);
-    const as = !1,
-      Ys = 12e3,
-      bs = 101,
-      gs = Ps.d,
-      vs = (() => {
-        const ss = (Ys / 1e3) ** (1 / (bs - 2)),
-          Ms = 1e3 / gs,
-          qs = [0, 0];
-        for (let Ps = 2; Ps <= bs; Ps++) qs.push(qs[Ps - 1] + Math.round(Ms * ss ** (Ps - 2)) * gs);
-        return qs
-      })();
-
-    function Fs(ss) {
-      return ss < bs ? vs[ss + 1] - vs[ss] : Ys
+    function Os(ss) {
+      return os.test(ss)
     }
 
     function zs(ss) {
-      return ss <= bs ? vs[Math.max(ss, 1)] : vs[bs] + (ss - bs) * Ys
+      const Cs = ss.indexOf("/"),
+        ts = ss.slice(0, Cs),
+        os = ss.slice(Cs + 1);
+      return Cs > 0 && ((0, ks.ib)(ts) || Os(ts)) && (0, ks.ib)(os) ? {
+        scope: ts,
+        name: os
+      } : null
+    }
+  },
+  39333: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => os,
+      g: () => fs,
+      k: () => xs
+    });
+    var ks = ts(36629);
+    const os = !1,
+      Es = 12e3,
+      Ps = 101,
+      Os = ks.e,
+      zs = (() => {
+        const ss = (Es / 1e3) ** (1 / (Ps - 2)),
+          Cs = 1e3 / Os,
+          ts = [0, 0];
+        for (let ks = 2; ks <= Ps; ks++) ts.push(ts[ks - 1] + Math.round(Cs * ss ** (ks - 2)) * Os);
+        return ts
+      })();
+
+    function hs(ss) {
+      return ss < Ps ? zs[ss + 1] - zs[ss] : Es
     }
 
-    function Xs(ss) {
-      let Ms;
-      if (ss >= vs[bs]) Ms = bs + Math.floor((ss - vs[bs]) / Ys);
+    function ps(ss) {
+      return ss <= Ps ? zs[Math.max(ss, 1)] : zs[Ps] + (ss - Ps) * Es
+    }
+
+    function xs(ss) {
+      let Cs;
+      if (ss >= zs[Ps]) Cs = Ps + Math.floor((ss - zs[Ps]) / Es);
       else
-        for (Ms = 1; vs[Ms + 1] <= ss;) Ms++;
+        for (Cs = 1; zs[Cs + 1] <= ss;) Cs++;
       return {
-        level: Ms,
-        xpIntoLevel: ss - zs(Ms),
-        xpForNextLevel: Fs(Ms)
+        level: Cs,
+        xpIntoLevel: ss - ps(Cs),
+        xpForNextLevel: hs(Cs)
       }
     }
-    const ds = [
+    const Ds = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -776,7 +776,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      os = {
+      qs = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -787,263 +787,263 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function Bs(ss) {
-      return os[function(ss) {
-        var Ms;
-        return (null !== (Ms = ds.findLast((Ms => {
-          let [, qs] = Ms;
-          return ss >= qs
-        }))) && void 0 !== Ms ? Ms : ds[0])[0]
+    function fs(ss) {
+      return qs[function(ss) {
+        var Cs;
+        return (null !== (Cs = Ds.findLast((Cs => {
+          let [, ts] = Cs;
+          return ss >= ts
+        }))) && void 0 !== Cs ? Cs : Ds[0])[0]
       }(ss)]
     }
   },
-  39172: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => vs,
-      i: () => gs,
-      l: () => ds,
-      o: () => Fs,
-      q: () => os
+  39316: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => zs,
+      h: () => Os,
+      i: () => Ds,
+      m: () => hs,
+      o: () => qs
     });
-    var Ps = qs(110),
-      as = qs(39154),
-      Ys = qs(39141),
-      bs = qs(39181);
-    const gs = 3,
-      vs = 64,
-      Fs = 20,
+    var ks = ts(110),
+      os = ts(39305),
+      Es = ts(39294),
+      Ps = ts(39324);
+    const Os = 3,
       zs = 64,
-      Xs = 1;
+      hs = 20,
+      ps = 64,
+      xs = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function ds() {
+    function Ds() {
       return {
-        unlocks: (0, Ps.i)(),
-        claims: (0, Ps.i)(),
-        counters: (0, Ps.i)(),
+        unlocks: (0, ks.g)(),
+        claims: (0, ks.g)(),
+        counters: (0, ks.g)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, Ps.i)(),
-        companions: (0, Ps.i)(),
+        seeds: (0, ks.g)(),
+        companions: (0, ks.g)(),
         announcedOutOfGame: [],
-        schema: Xs,
-        unknownFields: (0, Ps.i)()
+        schema: xs,
+        unknownFields: (0, ks.g)()
       }
     }
 
-    function os(ss) {
-      const Ms = new Set(ss.filter((ss => {
-          var Ms;
-          return "string" === typeof ss && (null === (Ms = (0, as.k)(ss)) || void 0 === Ms ? void 0 : Ms.scope) === Ys.V
+    function qs(ss) {
+      const Cs = new Set(ss.filter((ss => {
+          var Cs;
+          return "string" === typeof ss && (null === (Cs = (0, os.j)(ss)) || void 0 === Cs ? void 0 : Cs.scope) === Es.cb
         }))),
-        qs = bs.e.filter((ss => Ms.has(ss)));
-      return [...new Set([...qs, ...Ms])].slice(0, zs)
+        ts = Ps.c.filter((ss => Cs.has(ss)));
+      return [...new Set([...ts, ...Cs])].slice(0, ps)
     }
   },
-  39149: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => bs,
-      g: () => gs
+  39297: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ps,
+      c: () => Os
     });
-    var Ps = qs(39154),
-      as = qs(39141),
-      Ys = qs(39160);
-    class bs {
+    var ks = ts(39305),
+      os = ts(39294),
+      Es = ts(39309);
+    class Ps {
       constructor(ss) {
         this.sets = ss, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const Ms = ss.filter((ss => ss.games === as.v));
-        if (1 !== Ms.length) throw new Error(`Expected one global achievement set, got ${Ms.length}`);
-        this.globalSet = Ms[0];
-        for (const qs of ss) this.add(qs);
-        for (const qs of this.setsByGame.values()) qs.sort(((ss, Ms) => ss.games.length - Ms.games.length))
+        const Cs = ss.filter((ss => ss.games === os.u));
+        if (1 !== Cs.length) throw new Error(`Expected one global achievement set, got ${Cs.length}`);
+        this.globalSet = Cs[0];
+        for (const ts of ss) this.add(ts);
+        for (const ts of this.setsByGame.values()) ts.sort(((ss, Cs) => ss.games.length - Cs.games.length))
       }
       add(ss) {
-        if (this.setByScope.has(ss.scope) || (0, Ps.j)(ss.scope)) throw new Error(`Achievement set scope ${ss.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(ss.scope, ss), ss.games !== as.v)
-          for (const qs of ss.games) {
-            var Ms;
-            const Ps = null !== (Ms = this.setsByGame.get(qs)) && void 0 !== Ms ? Ms : [];
-            Ps.push(ss), this.setsByGame.set(qs, Ps)
+        if (this.setByScope.has(ss.scope) || (0, ks.h)(ss.scope)) throw new Error(`Achievement set scope ${ss.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(ss.scope, ss), ss.games !== os.u)
+          for (const ts of ss.games) {
+            var Cs;
+            const ks = null !== (Cs = this.setsByGame.get(ts)) && void 0 !== Cs ? Cs : [];
+            ks.push(ss), this.setsByGame.set(ts, ks)
           }
       }
       getAchievementSet(ss) {
-        var Ms;
-        return null !== (Ms = this.setByScope.get(ss)) && void 0 !== Ms ? Ms : null
+        var Cs;
+        return null !== (Cs = this.setByScope.get(ss)) && void 0 !== Cs ? Cs : null
       }
       getAchievementSetsForGame(ss) {
-        var Ms;
-        return null !== (Ms = this.setsByGame.get(ss)) && void 0 !== Ms ? Ms : []
+        var Cs;
+        return null !== (Cs = this.setsByGame.get(ss)) && void 0 !== Cs ? Cs : []
       }
       getModeKey(ss) {
-        var Ms, qs;
-        return null !== (Ms = null === (qs = this.getAchievementSetsForGame(ss)[0]) || void 0 === qs ? void 0 : qs.scope) && void 0 !== Ms ? Ms : ss
+        var Cs, ts;
+        return null !== (Cs = null === (ts = this.getAchievementSetsForGame(ss)[0]) || void 0 === ts ? void 0 : ts.scope) && void 0 !== Cs ? Cs : ss
       }
       getDefinition(ss) {
-        const Ms = (0, Ps.k)(ss),
-          qs = Ms && this.getAchievementSet(Ms.scope);
-        return qs && Object.hasOwn(qs.achievements, Ms.name) ? qs.achievements[Ms.name] : null
+        const Cs = (0, ks.j)(ss),
+          ts = Cs && this.getAchievementSet(Cs.scope);
+        return ts && Object.hasOwn(ts.achievements, Cs.name) ? ts.achievements[Cs.name] : null
       }
       getReward(ss) {
-        const Ms = (0, Ps.k)(ss),
-          qs = Ms && this.getAchievementSet(Ms.scope);
-        return qs ? (0, as.I)(qs, Ms.name) : null
+        const Cs = (0, ks.j)(ss),
+          ts = Cs && this.getAchievementSet(Cs.scope);
+        return ts ? (0, os.O)(ts, Cs.name) : null
       }
-      isClaimableIn(ss, Ms) {
-        var qs;
+      isClaimableIn(ss, Cs) {
+        var ts;
         if (null === this.getReward(ss)) return !0;
-        const as = null === (qs = (0, Ps.k)(ss)) || void 0 === qs ? void 0 : qs.scope;
-        return void 0 !== as && Ms.includes(as)
+        const os = null === (ts = (0, ks.j)(ss)) || void 0 === ts ? void 0 : ts.scope;
+        return void 0 !== os && Cs.includes(os)
       }
       getKnownKeys(ss) {
         return ss.filter((ss => null !== this.getDefinition(ss)))
       }
     }
-    const gs = new bs(Ys.b.map((ss => {
+    const Os = new Ps(Es.c.map((ss => {
       let {
-        set: Ms
+        set: Cs
       } = ss;
-      return Ms
-    })).sort(((ss, Ms) => Number(Ms.games === as.v) - Number(ss.games === as.v) || (ss.scope < Ms.scope ? -1 : ss.scope > Ms.scope ? 1 : 0))))
+      return Cs
+    })).sort(((ss, Cs) => Number(Cs.games === os.u) - Number(ss.games === os.u) || (ss.scope < Cs.scope ? -1 : ss.scope > Cs.scope ? 1 : 0))))
   },
-  39141: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      A: () => Gs,
-      B: () => ps,
-      C: () => Es,
-      E: () => ns,
-      H: () => Us,
-      I: () => Ss,
-      K: () => Is,
-      M: () => ks,
-      P: () => cs,
-      T: () => Ks,
-      V: () => Xs,
-      X: () => Hs,
-      Z: () => Os,
-      bb: () => Ws,
-      c: () => Fs,
-      cb: () => Qs,
-      f: () => as,
-      h: () => Bs,
-      i: () => ds,
-      m: () => Zs,
-      n: () => vs,
-      p: () => gs,
-      s: () => bs,
-      v: () => zs,
-      w: () => os
+  39294: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      $: () => Fs,
+      C: () => Xs,
+      F: () => Gs,
+      H: () => vs,
+      J: () => Bs,
+      N: () => Ss,
+      O: () => Vs,
+      R: () => bs,
+      U: () => cs,
+      Y: () => ls,
+      c: () => hs,
+      cb: () => xs,
+      e: () => os,
+      fb: () => as,
+      i: () => fs,
+      ib: () => Hs,
+      k: () => Ds,
+      lb: () => ns,
+      m: () => As,
+      n: () => zs,
+      nb: () => us,
+      r: () => Os,
+      s: () => Ps,
+      u: () => ps,
+      y: () => qs
     });
-    var Ps = qs(110);
-    const as = ["easy", "medium", "hard"],
-      Ys = {
+    var ks = ts(110);
+    const os = ["easy", "medium", "hard"],
+      Es = {
         easy: 100,
         medium: 250,
         hard: 500
       },
-      bs = 5e3,
-      gs = ["coins", "diamonds"],
-      vs = 1e3,
-      Fs = ["general", "combat", "building", "exploration", "social", "mastery"],
-      zs = "*",
-      Xs = "account",
-      ds = "play_minutes",
-      os = ["modes_played", "achievements_unlocked", "achievement_xp", "games_mastered"],
-      Bs = /^[a-z0-9_]{1,32}$/;
+      Ps = 5e3,
+      Os = ["coins", "diamonds"],
+      zs = 1e3,
+      hs = ["general", "combat", "building", "exploration", "social", "mastery"],
+      ps = "*",
+      xs = "account",
+      Ds = "play_minutes",
+      qs = ["modes_played", "achievements_unlocked", "achievement_xp", "games_mastered"],
+      fs = /^[a-z0-9_]{1,32}$/;
 
-    function Os(ss) {
-      return Bs.test(ss) && !(0, Ps.e)(ss)
+    function Hs(ss) {
+      return fs.test(ss) && !(0, ks.f)(ss)
     }
-    const is = 32,
-      Ds = 80,
-      ts = 60,
-      Gs = 1,
-      Zs = 1e6;
+    const Ts = 32,
+      Ms = 80,
+      ws = 60,
+      Xs = 1,
+      As = 1e6;
 
-    function Us(ss, Ms) {
-      var qs;
-      const Ps = null === (qs = Ms.progress) || void 0 === qs ? void 0 : qs.counter,
-        as = void 0 !== Ps && Object.hasOwn(ss.counters, Ps) ? ss.counters[Ps] : void 0;
-      return (ss.games === zs || "anyLobby" === ss.earnIn) && void 0 !== as && function(ss) {
+    function Ss(ss, Cs) {
+      var ts;
+      const ks = null === (ts = Cs.progress) || void 0 === ts ? void 0 : ts.counter,
+        os = void 0 !== ks && Object.hasOwn(ss.counters, ks) ? ss.counters[ks] : void 0;
+      return (ss.games === ps || "anyLobby" === ss.earnIn) && void 0 !== os && function(ss) {
         return !0 === ss.publicOnly || "matchResults" === ss.counts || void 0 !== ss.mirrorsMatch
-      }(as) ? as.skipsCreative ? "publicGamesNotCreative" : "publicGames" : null
+      }(os) ? os.skipsCreative ? "publicGamesNotCreative" : "publicGames" : null
     }
 
-    function Qs(ss) {
-      const Ms = [];
-      return (0 === ss.title.trim().length || ss.title.length > is) && Ms.push(`title must be 1-${is} characters`), (0 === ss.description.trim().length || ss.description.length > Ds) && Ms.push(`description must be 1-${Ds} characters`), void 0 !== ss.hint && (0 === ss.hint.trim().length || ss.hint.length > ts) && Ms.push(`hint must be 1-${ts} characters`), void 0 === ss.hint || ss.secret || Ms.push("only secret achievements have hints"), Ms
+    function us(ss) {
+      const Cs = [];
+      return (0 === ss.title.trim().length || ss.title.length > Ts) && Cs.push(`title must be 1-${Ts} characters`), (0 === ss.description.trim().length || ss.description.length > Ms) && Cs.push(`description must be 1-${Ms} characters`), void 0 !== ss.hint && (0 === ss.hint.trim().length || ss.hint.length > ws) && Cs.push(`hint must be 1-${ws} characters`), void 0 === ss.hint || ss.secret || Cs.push("only secret achievements have hints"), Cs
     }
 
-    function Ws(ss, Ms) {
-      return Number.isInteger(ss) && ss >= Ms && ss <= Zs
+    function ns(ss, Cs) {
+      return Number.isInteger(ss) && ss >= Cs && ss <= As
     }
 
-    function Es(ss) {
-      var Ms;
-      return null !== (Ms = ss.difficulty) && void 0 !== Ms ? Ms : "easy"
+    function vs(ss) {
+      var Cs;
+      return null !== (Cs = ss.difficulty) && void 0 !== Cs ? Cs : "easy"
+    }
+
+    function ls(ss) {
+      var Cs;
+      return null !== (Cs = ss.xp) && void 0 !== Cs ? Cs : Es[vs(ss)]
+    }
+
+    function Vs(ss, Cs) {
+      var ts;
+      if (!ss.reward || !Object.hasOwn(ss.achievements, Cs)) return null;
+      const ks = ss.achievements[Cs];
+      return {
+        currency: ss.reward.currency,
+        amount: null !== (ts = ks.reward) && void 0 !== ts ? ts : ss.reward.byDifficulty[vs(ks)]
+      }
+    }
+
+    function Gs(ss, Cs) {
+      var ts;
+      return null !== (ts = ss.counters[Cs].kind) && void 0 !== ts ? ts : "sum"
+    }
+
+    function as(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      return !0 === ss.retired || void 0 !== ss.retiresAt && Cs >= Date.parse(ss.retiresAt)
+    }
+
+    function Fs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      return Object.keys(ss.achievements).filter((ts => !as(ss.achievements[ts], Cs)))
+    }
+
+    function Bs(ss, Cs) {
+      return Object.keys(ss.achievements).filter((ts => {
+        var ks;
+        return (null === (ks = ss.achievements[ts].progress) || void 0 === ks ? void 0 : ks.counter) === Cs
+      })).sort(((Cs, ts) => ss.achievements[Cs].progress.target - ss.achievements[ts].progress.target))
+    }
+
+    function bs(ss, Cs) {
+      return Bs(ss, Cs).filter((Cs => !as(ss.achievements[Cs])))
     }
 
     function cs(ss) {
-      var Ms;
-      return null !== (Ms = ss.xp) && void 0 !== Ms ? Ms : Ys[Es(ss)]
-    }
-
-    function Ss(ss, Ms) {
-      var qs;
-      if (!ss.reward || !Object.hasOwn(ss.achievements, Ms)) return null;
-      const Ps = ss.achievements[Ms];
-      return {
-        currency: ss.reward.currency,
-        amount: null !== (qs = Ps.reward) && void 0 !== qs ? qs : ss.reward.byDifficulty[Es(Ps)]
-      }
-    }
-
-    function ps(ss, Ms) {
-      var qs;
-      return null !== (qs = ss.counters[Ms].kind) && void 0 !== qs ? qs : "sum"
-    }
-
-    function Hs(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      return !0 === ss.retired || void 0 !== ss.retiresAt && Ms >= Date.parse(ss.retiresAt)
-    }
-
-    function Ks(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      return Object.keys(ss.achievements).filter((qs => !Hs(ss.achievements[qs], Ms)))
-    }
-
-    function ns(ss, Ms) {
-      return Object.keys(ss.achievements).filter((qs => {
-        var Ps;
-        return (null === (Ps = ss.achievements[qs].progress) || void 0 === Ps ? void 0 : Ps.counter) === Ms
-      })).sort(((Ms, qs) => ss.achievements[Ms].progress.target - ss.achievements[qs].progress.target))
-    }
-
-    function Is(ss, Ms) {
-      return ns(ss, Ms).filter((Ms => !Hs(ss.achievements[Ms])))
-    }
-
-    function ks(ss) {
-      const Ms = [];
-      for (const qs in ss.counters) {
-        const Ps = Is(ss, qs);
-        Ps.length >= 2 && Ms.push({
-          counter: qs,
-          ids: Ps
+      const Cs = [];
+      for (const ts in ss.counters) {
+        const ks = bs(ss, ts);
+        ks.length >= 2 && Cs.push({
+          counter: ts,
+          ids: ks
         })
       }
-      return Ms
+      return Cs
     }
   },
-  39181: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Ys
+  39324: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es
     });
-    var Ps = qs(39154),
-      as = qs(39141);
-    const Ys = ["create_party", "add_friend", "publish_game", "own_world", "youtube_visit", "discord_visit"].map((ss => (0, Ps.h)(as.V, ss)))
+    var ks = ts(39305),
+      os = ts(39294);
+    const Es = ["create_party", "add_friend", "publish_game", "own_world", "youtube_visit", "discord_visit"].map((ss => (0, ks.e)(os.cb, ss)))
   }
 };
 Object.freeze(modules);

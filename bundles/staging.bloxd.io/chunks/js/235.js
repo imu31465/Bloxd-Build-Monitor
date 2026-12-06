@@ -1,82 +1,82 @@
 export const id = 235;
 export const ids = [235, 236];
 export const modules = {
-  36235: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      reportJsMainStall: () => gs,
-      resetJsMainStallReport: () => vs
+  36304: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      reportJsMainStall: () => Os,
+      resetJsMainStallReport: () => zs
     });
-    var Ps = qs(36240),
-      as = qs(2168),
-      Ys = qs(36248);
-    let bs = !1;
+    var ks = ts(36312),
+      os = ts(2126),
+      Es = ts(36315);
+    let Ps = !1;
 
-    function gs(ss, Ms, qs, gs) {
-      bs || (bs = !0, (0, as.reportClientError)("wasm_load", (0, Ys.c)(ss, Ms, qs, gs, (0, Ys.f)()), "JS-mainStall", !0, Ps.CAPPED_COUNTS_VISIT_CAP))
+    function Os(ss, Cs, ts, Os) {
+      Ps || (Ps = !0, (0, os.reportClientError)("wasm_load", (0, Es.b)(ss, Cs, ts, Os, (0, Es.d)()), "JS-mainStall", !0, ks.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function vs() {
-      bs = !1
+    function zs() {
+      Ps = !1
     }
   },
-  36248: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => gs,
-      f: () => bs
+  36315: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Os,
+      d: () => Ps
     });
-    var Ps = qs(951),
-      as = qs(821),
-      Ys = qs(36251);
+    var ks = ts(870),
+      os = ts(758),
+      Es = ts(36321);
 
-    function bs() {
-      var ss, Ms, qs;
-      return null !== (ss = (0, Ps.j)(null !== (Ms = null === (qs = (0, as.l)()) || void 0 === qs ? void 0 : qs.renderer) && void 0 !== Ms ? Ms : null, (0, as.j)())) && void 0 !== ss ? ss : "unknown"
+    function Ps() {
+      var ss, Cs, ts;
+      return null !== (ss = (0, ks.h)(null !== (Cs = null === (ts = (0, os.n)()) || void 0 === ts ? void 0 : ts.renderer) && void 0 !== Cs ? Cs : null, (0, os.k)())) && void 0 !== ss ? ss : "unknown"
     }
 
-    function gs(ss, Ms, qs, Ps, as) {
-      const bs = null === Ms ? "untimed" : `${Math.round(Ms)} ms`;
-      return `frames stalled, ${qs}, gpu ${(0,Ys.b)(as)}, blocking ${bs}, drawn ${Math.round(ss)} ms apart, timers ${Ps.timers}, timer gap ${Math.round(Ps.longestGapMs)} ms`
+    function Os(ss, Cs, ts, ks, os) {
+      const Ps = null === Cs ? "untimed" : `${Math.round(Cs)} ms`;
+      return `frames stalled, ${ts}, gpu ${(0,Es.c)(os)}, blocking ${Ps}, drawn ${Math.round(ss)} ms apart, timers ${ks.timers}, timer gap ${Math.round(ks.longestGapMs)} ms`
     }
   },
-  36240: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      CAPPED_COUNTS_VISIT_CAP: () => Ys,
-      reportCappedWasmFailure: () => vs,
-      reportUncappedWasmFailure: () => gs,
-      reportWasmCrash: () => as,
-      reportWasmFailure: () => bs
+  36312: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      CAPPED_COUNTS_VISIT_CAP: () => Es,
+      reportCappedWasmFailure: () => zs,
+      reportUncappedWasmFailure: () => Os,
+      reportWasmCrash: () => os,
+      reportWasmFailure: () => Ps
     });
-    var Ps = qs(2168);
+    var ks = ts(2126);
 
-    function as(ss) {
-      (0, Ps.reportClientError)("wasm_load", ss.message, ss.code)
+    function os(ss) {
+      (0, ks.reportClientError)("wasm_load", ss.message, ss.code)
     }
-    const Ys = Ps.MAX_ERRORS_PER_VISIT - 4;
+    const Es = ks.MAX_ERRORS_PER_VISIT - 4;
 
-    function bs(ss, Ms, qs, as) {
-      (0, Ps.reportClientError)(ss, Ms, qs, !1, Ps.MAX_ERRORS_PER_VISIT, {
-        context: as
+    function Ps(ss, Cs, ts, os) {
+      (0, ks.reportClientError)(ss, Cs, ts, !1, ks.MAX_ERRORS_PER_VISIT, {
+        context: os
       })
     }
 
-    function gs(ss, Ms, qs, as) {
-      (0, Ps.reportClientError)(ss, Ms, qs, !1, 1 / 0, {
-        context: as
+    function Os(ss, Cs, ts, os) {
+      (0, ks.reportClientError)(ss, Cs, ts, !1, 1 / 0, {
+        context: os
       })
     }
 
-    function vs(ss, Ms, qs, as) {
-      (0, Ps.reportClientError)(ss, Ms, qs, !1, Ys, {
-        context: as
+    function zs(ss, Cs, ts, os) {
+      (0, ks.reportClientError)(ss, Cs, ts, !1, Es, {
+        context: os
       })
     }
   },
-  36251: (ss, Ms, qs) => {
-    function Ps(ss) {
+  36321: (ss, Cs, ts) => {
+    function ks(ss) {
       return String(ss).replace(/\d/g, (ss => String.fromCharCode(97 + Number(ss))))
     }
-    qs.d(Ms, {
-      b: () => Ps
+    ts.d(Cs, {
+      c: () => ks
     })
   }
 };

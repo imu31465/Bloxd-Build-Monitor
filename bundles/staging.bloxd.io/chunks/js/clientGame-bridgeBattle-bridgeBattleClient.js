@@ -1,18 +1,18 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  42467: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => Ps
+  42540: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => ks
     });
-    const Ps = function(ss, Ms, qs) {
-      let Ps;
+    const ks = function(ss, Cs, ts) {
+      let ks;
       return {
         onCreate: ss => {
-          Ps = ss
+          ks = ss
         },
-        onPlayerAltAction: (ss, Ms, qs, as, Ys, bs) => {
-          bs && "Mesh" === Ps.getEntityType(bs) && ("Permanent Upgrades" === Ps.getEntityName(bs) ? Ps.openShop(ss, !1, "Upgrades") : "Items" === Ps.getEntityName(bs) ? Ps.openShop(ss, !1, "Items") : "Prestige" === Ps.getEntityName(bs) && Ps.openShop(ss, !1, "Prestige"))
+        onPlayerAltAction: (ss, Cs, ts, os, Es, Ps) => {
+          Ps && "Mesh" === ks.getEntityType(Ps) && ("Permanent Upgrades" === ks.getEntityName(Ps) ? ks.openShop(ss, !1, "Upgrades") : "Items" === ks.getEntityName(Ps) ? ks.openShop(ss, !1, "Items") : "Prestige" === ks.getEntityName(Ps) && ks.openShop(ss, !1, "Prestige"))
         }
       }
     }

@@ -1,40 +1,40 @@
 export const id = 149;
 export const ids = [149];
 export const modules = {
-  8258: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => ds
+  8471: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => Ds
     });
-    var Ps = qs(1796),
-      as = qs(60),
-      Ys = qs(103),
-      bs = qs(1867),
-      gs = qs(429),
-      vs = qs(436),
-      Fs = qs(1048);
-    const zs = new URL(gs.q[vs.d.PRODUCTION]).origin;
-    var Xs = qs(1552);
+    var ks = ts(1778),
+      os = ts(49),
+      Es = ts(100),
+      Ps = ts(1853),
+      Os = ts(389),
+      zs = ts(392),
+      hs = ts(994);
+    const ps = new URL(Os.u[zs.b.PRODUCTION]).origin;
+    var xs = ts(1516);
 
-    function ds() {
-      const ss = (0, bs.G)();
-      return (0, as.useEffect)((() => {
-        const Ms = Ys.currentUrl.getSearchParam("code");
-        Ys.currentUrl.removeSearchParam("code"), null === Ms && (console.error("No authorization code found in the URL"), window.close());
-        const qs = {
+    function Ds() {
+      const ss = (0, Ps.z)();
+      return (0, os.useEffect)((() => {
+        const Cs = Es.currentUrl.getSearchParam("code");
+        Es.currentUrl.removeSearchParam("code"), null === Cs && (console.error("No authorization code found in the URL"), window.close());
+        const ts = {
           type: `oauth_authentication_${ss.providerName}`,
-          code: Ms
+          code: Cs
         };
-        for (const ss of (as = window.location.origin) === zs ? [as, `https://${Fs.e}`] : [as]) {
-          var Ps;
-          null === (Ps = window.opener) || void 0 === Ps || Ps.postMessage(qs, ss)
+        for (const ss of (os = window.location.origin) === ps ? [os, `https://${hs.b}`] : [os]) {
+          var ks;
+          null === (ks = window.opener) || void 0 === ks || ks.postMessage(ts, ss)
         }
-        var as;
+        var os;
         setTimeout((() => {
           window.close()
         }), 1e3)
-      })), (0, Xs.jsx)("div", {
+      })), (0, xs.jsx)("div", {
         className: "AuthCallback",
-        children: (0, Xs.jsx)(Ps.c, {
+        children: (0, xs.jsx)(ks.b, {
           showFace: !0,
           loading: !0
         })

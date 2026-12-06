@@ -1,52 +1,52 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  43346: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      default: () => Vs
+  43403: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      default: () => ds
     });
-    qs(8151);
-    var Ps = qs(60),
-      as = qs(43349),
-      Ys = qs(43624),
-      bs = qs(43739),
-      gs = qs(43774),
-      vs = qs(43793),
-      Fs = qs(40192),
-      zs = qs(40063),
-      Xs = qs(43941),
-      ds = qs(43982),
-      os = (qs(44018), qs(422)),
-      Bs = qs(902),
-      Os = qs(1467),
-      is = qs(25),
-      Ds = qs(4409),
-      ts = qs(1785),
-      Gs = qs(1713),
-      Zs = qs(8145),
-      Us = qs(8153),
-      Qs = qs(5793),
-      Ws = qs(1552);
-    const Es = 1.2,
-      cs = .2,
-      Ss = .0066 * Math.PI / 180,
-      ps = new Set(["Escape", "KeyG"]),
-      Hs = {
+    ts(8363);
+    var ks = ts(49),
+      os = ts(43406),
+      Es = ts(43675),
+      Ps = ts(43773),
+      Os = ts(43803),
+      zs = ts(43819),
+      hs = ts(40275),
+      ps = ts(40163),
+      xs = ts(43947),
+      Ds = ts(44009),
+      qs = (ts(44041), ts(380)),
+      fs = ts(831),
+      Hs = ts(1428),
+      Ts = ts(12),
+      Ms = ts(4499),
+      ws = ts(1766),
+      Xs = ts(1679),
+      As = ts(8359),
+      Ss = ts(8365),
+      us = ts(5878),
+      ns = ts(1516);
+    const vs = 1.2,
+      ls = .2,
+      Vs = .0066 * Math.PI / 180,
+      Gs = new Set(["Escape", "KeyG"]),
+      as = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      Ks = "ArrowUp",
-      ns = new Set([...Object.keys(Hs), Ks, "ArrowDown"]),
-      Is = 32,
-      ks = 1,
-      xs = 10,
-      Ls = "F4",
-      Ts = "Period",
-      ls = Math.PI / 2 - .001,
-      As = Math.PI / 6,
-      fs = Math.PI / 6,
-      Rs = 1.08,
-      ys = [{
+      Fs = "ArrowUp",
+      Bs = new Set([...Object.keys(as), Fs, "ArrowDown"]),
+      bs = 32,
+      cs = 1,
+      Ks = 10,
+      Rs = "F4",
+      Ls = "Period",
+      gs = Math.PI / 2 - .001,
+      Us = Math.PI / 6,
+      ys = Math.PI / 6,
+      Ws = 1.08,
+      is = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -59,387 +59,387 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      Cs = 24,
-      es = 7,
-      hs = 4,
-      Ns = .01,
-      us = 4;
+      rs = 24,
+      Zs = 7,
+      Qs = 4,
+      Is = .01,
+      Ys = 4;
 
-    function Vs(ss) {
+    function ds(ss) {
       let {
-        heatmap: Ms,
-        scale: qs,
-        fullyOpaqueFrom: ks,
-        bounds: As,
-        fitBounds: fs,
-        schematic: Rs,
-        controls: ys,
-        onStepTime: Cs,
-        onShowAllTime: es,
-        onTogglePlaying: hs,
-        getReadout: us = null
+        heatmap: Cs,
+        scale: ts,
+        fullyOpaqueFrom: cs,
+        bounds: Us,
+        fitBounds: ys,
+        schematic: Ws,
+        controls: is,
+        onStepTime: rs,
+        onShowAllTime: Zs,
+        onTogglePlaying: Qs,
+        getReadout: Ys = null
       } = ss;
       const {
-        t: Vs
-      } = (0, Os.H)(), {
-        clientEscMenuOptions: gM
-      } = (0, is.p)(["clientEscMenuOptions"]), zM = (0, Ps.useRef)(null), XM = (0, Ps.useRef)(null), dM = (0, Ps.useRef)(null), oM = (0, Ds.d)(zM), [BM, OM] = (0, Ps.useState)(!1), [JM, iM] = (0, Ps.useState)(!1), [DM, tM] = (0, Ps.useState)(!0), GM = (0, Ps.useRef)(!1), [ZM, UM] = (0, Ps.useState)(!1), QM = JM || !DM && ZM, [WM, EM] = (0, Ps.useState)(!1), [cM, SM] = (0, Ps.useState)(!0), [pM, HM] = (0, Ps.useState)(null), KM = As.min, [nM, IM] = (0, Ps.useState)(KM);
-      nM[0] === KM[0] && nM[1] === KM[1] && nM[2] === KM[2] || (IM(KM), null !== pM && HM({
-        ...pM,
-        position: vM(pM.position, vM(nM, FM(KM, -1)))
+        t: ds
+      } = (0, Hs.F)(), {
+        clientEscMenuOptions: OC
+      } = (0, Ts.j)(["clientEscMenuOptions"]), pC = (0, ks.useRef)(null), xC = (0, ks.useRef)(null), DC = (0, ks.useRef)(null), qC = (0, Ms.e)(pC), [fC, HC] = (0, ks.useState)(!1), [TC, MC] = (0, ks.useState)(!1), [wC, XC] = (0, ks.useState)(!0), AC = (0, ks.useRef)(!1), [SC, uC] = (0, ks.useState)(!1), nC = TC || !wC && SC, [vC, lC] = (0, ks.useState)(!1), [VC, GC] = (0, ks.useState)(!0), [aC, FC] = (0, ks.useState)(null), BC = Us.min, [bC, cC] = (0, ks.useState)(BC);
+      bC[0] === BC[0] && bC[1] === BC[1] && bC[2] === BC[2] || (cC(BC), null !== aC && FC({
+        ...aC,
+        position: zC(aC.position, zC(bC, hC(BC, -1)))
       }));
-      const kM = (0, Ps.useMemo)((() => function(ss) {
+      const KC = (0, ks.useMemo)((() => function(ss) {
           return [ss.max[0] - ss.min[0] + 1, ss.max[1] - ss.min[1] + 1, ss.max[2] - ss.min[2] + 1]
-        }(As)), [As]),
-        xM = (0, Ps.useMemo)((() => function(ss, Ms) {
-          const qs = [],
-            Ps = [];
-          for (const [as, Ys] of Object.entries(ss.frequencies)) {
-            const ss = Number(as);
-            for (const [as, bs] of Object.entries(Ys)) {
-              const Ys = Number(as);
-              for (const [as, gs] of Object.entries(bs)) gs <= 0 || (qs.push(ss - Ms[0], Ys - Ms[1], Number(as) - Ms[2]), Ps.push(gs))
+        }(Us)), [Us]),
+        RC = (0, ks.useMemo)((() => function(ss, Cs) {
+          const ts = [],
+            ks = [];
+          for (const [os, Es] of Object.entries(ss.frequencies)) {
+            const ss = Number(os);
+            for (const [os, Ps] of Object.entries(Es)) {
+              const Es = Number(os);
+              for (const [os, Os] of Object.entries(Ps)) Os <= 0 || (ts.push(ss - Cs[0], Es - Cs[1], Number(os) - Cs[2]), ks.push(Os))
             }
           }
           return {
-            positions: Int32Array.from(qs),
-            values: Float64Array.from(Ps),
-            count: Ps.length
+            positions: Int32Array.from(ts),
+            values: Float64Array.from(ks),
+            count: ks.length
           }
-        }(Ms, KM)), [Ms, KM]),
-        LM = Es * gM.cameraFOV / 100,
-        TM = oM.height > 0 ? oM.width / oM.height : 1,
-        lM = (0, Ps.useMemo)((() => function(ss, Ms) {
+        }(Cs, BC)), [Cs, BC]),
+        LC = vs * OC.cameraFOV / 100,
+        gC = qC.height > 0 ? qC.width / qC.height : 1,
+        UC = (0, ks.useMemo)((() => function(ss, Cs) {
           return {
-            min: [ss.min[0] - Ms[0], ss.min[1] - Ms[1], ss.min[2] - Ms[2]],
-            max: [ss.max[0] - Ms[0] + 1, ss.max[1] - Ms[1] + 1, ss.max[2] - Ms[2] + 1]
+            min: [ss.min[0] - Cs[0], ss.min[1] - Cs[1], ss.min[2] - Cs[2]],
+            max: [ss.max[0] - Cs[0] + 1, ss.max[1] - Cs[1] + 1, ss.max[2] - Cs[2] + 1]
           }
-        }(fs, KM)), [fs, KM]),
-        AM = aM(lM, TM, LM),
-        fM = null !== pM && void 0 !== pM ? pM : AM,
-        RM = (0, Ps.useRef)({
-          fittedView: AM,
-          fieldOfView: LM,
-          mouseSensitivity: gM.mouseSensitivity,
-          canLock: DM
+        }(ys, BC)), [ys, BC]),
+        yC = oC(UC, gC, LC),
+        WC = null !== aC && void 0 !== aC ? aC : yC,
+        iC = (0, ks.useRef)({
+          fittedView: yC,
+          fieldOfView: LC,
+          mouseSensitivity: OC.mouseSensitivity,
+          canLock: wC
         });
-      RM.current = {
-        fittedView: AM,
-        fieldOfView: LM,
-        mouseSensitivity: gM.mouseSensitivity,
-        canLock: DM
+      iC.current = {
+        fittedView: yC,
+        fieldOfView: LC,
+        mouseSensitivity: OC.mouseSensitivity,
+        canLock: wC
       };
-      const yM = (0, Ps.useMemo)((() => {
-          if (!QM) return null;
-          const ss = (ss, qs, Ps) => {
-              var as, Ys, bs;
-              return null !== (as = null === (Ys = Ms.frequencies[ss + KM[0]]) || void 0 === Ys || null === (bs = Ys[qs + KM[1]]) || void 0 === bs ? void 0 : bs[Ps + KM[2]]) && void 0 !== as ? as : 0
+      const rC = (0, ks.useMemo)((() => {
+          if (!nC) return null;
+          const ss = (ss, ts, ks) => {
+              var os, Es, Ps;
+              return null !== (os = null === (Es = Cs.frequencies[ss + BC[0]]) || void 0 === Es || null === (Ps = Es[ts + BC[1]]) || void 0 === Ps ? void 0 : Ps[ks + BC[2]]) && void 0 !== os ? os : 0
             },
-            Ps = function(ss, Ms, qs, Ps) {
-              let as = 0,
-                Ys = 1 / 0;
-              for (const Xs of [0, 1, 2]) {
-                if (0 === Ms[Xs]) {
-                  if (ss[Xs] < 0 || ss[Xs] > qs[Xs]) return null;
+            ks = function(ss, Cs, ts, ks) {
+              let os = 0,
+                Es = 1 / 0;
+              for (const xs of [0, 1, 2]) {
+                if (0 === Cs[xs]) {
+                  if (ss[xs] < 0 || ss[xs] > ts[xs]) return null;
                   continue
                 }
-                const Ps = (0 - ss[Xs]) / Ms[Xs],
-                  bs = (qs[Xs] - ss[Xs]) / Ms[Xs];
-                as = Math.max(as, Math.min(Ps, bs)), Ys = Math.min(Ys, Math.max(Ps, bs))
+                const ks = (0 - ss[xs]) / Cs[xs],
+                  Ps = (ts[xs] - ss[xs]) / Cs[xs];
+                os = Math.max(os, Math.min(ks, Ps)), Es = Math.min(Es, Math.max(ks, Ps))
               }
-              if (as > Ys) return null;
-              const bs = [0, 1, 2].map((Ps => Math.min(qs[Ps] - 1, Math.max(0, Math.floor(ss[Ps] + Ms[Ps] * as))))),
-                gs = [0, 1, 2].map((ss => Math.sign(Ms[ss]))),
-                vs = [0, 1, 2].map((qs => {
-                  if (0 === gs[qs]) return 1 / 0;
-                  return ((gs[qs] > 0 ? bs[qs] + 1 : bs[qs]) - ss[qs]) / Ms[qs]
+              if (os > Es) return null;
+              const Ps = [0, 1, 2].map((ks => Math.min(ts[ks] - 1, Math.max(0, Math.floor(ss[ks] + Cs[ks] * os))))),
+                Os = [0, 1, 2].map((ss => Math.sign(Cs[ss]))),
+                zs = [0, 1, 2].map((ts => {
+                  if (0 === Os[ts]) return 1 / 0;
+                  return ((Os[ts] > 0 ? Ps[ts] + 1 : Ps[ts]) - ss[ts]) / Cs[ts]
                 })),
-                Fs = [0, 1, 2].map((ss => 0 === gs[ss] ? 1 / 0 : Math.abs(1 / Ms[ss])));
-              let zs = null;
+                hs = [0, 1, 2].map((ss => 0 === Os[ss] ? 1 / 0 : Math.abs(1 / Cs[ss])));
+              let ps = null;
               for (;;) {
-                const ss = Ps(bs[0], bs[1], bs[2]);
-                if (ss >= 1) return bs;
-                ss > 0 && (zs = [bs[0], bs[1], bs[2]]);
-                const Ms = vs[0] < vs[1] ? vs[0] < vs[2] ? 0 : 2 : vs[1] < vs[2] ? 1 : 2;
-                if (vs[Ms] > Ys) return zs;
-                if (bs[Ms] += gs[Ms], vs[Ms] += Fs[Ms], bs[Ms] < 0 || bs[Ms] >= qs[Ms]) return zs
+                const ss = ks(Ps[0], Ps[1], Ps[2]);
+                if (ss >= 1) return Ps;
+                ss > 0 && (ps = [Ps[0], Ps[1], Ps[2]]);
+                const Cs = zs[0] < zs[1] ? zs[0] < zs[2] ? 0 : 2 : zs[1] < zs[2] ? 1 : 2;
+                if (zs[Cs] > Es) return ps;
+                if (Ps[Cs] += Os[Cs], zs[Cs] += hs[Cs], Ps[Cs] < 0 || Ps[Cs] >= ts[Cs]) return ps
               }
-            }(fM.position, qM(fM), kM, ((Ms, Ps, as) => (0, Zs.z)(ss(Ms, Ps, as), qs, ks)));
-          return null === Ps ? null : {
-            x: Ps[0] + KM[0],
-            y: Ps[1] + KM[1],
-            z: Ps[2] + KM[2],
-            value: ss(Ps[0], Ps[1], Ps[2])
+            }(WC.position, tC(WC), KC, ((Cs, ks, os) => (0, As.y)(ss(Cs, ks, os), ts, cs)));
+          return null === ks ? null : {
+            x: ks[0] + BC[0],
+            y: ks[1] + BC[1],
+            z: ks[2] + BC[2],
+            value: ss(ks[0], ks[1], ks[2])
           }
-        }), [QM, Ms, KM, fM, kM, qs, ks]),
+        }), [nC, Cs, BC, WC, KC, ts, cs]),
         {
-          keyHandlers: CM
-        } = (0, Us.f)({
-          isEnabled: QM,
-          claimedKeyCodes: ns,
-          kd: ss => {
-            HM((Ms => function(ss, Ms) {
-              const qs = [Math.sin(ss.heading), 0, Math.cos(ss.heading)],
-                Ps = vM(vM(FM(qs, Ms.forward), FM(PM(ss.heading), Ms.right)), [0, Ms.up, 0]);
+          keyHandlers: ZC
+        } = (0, Ss.c)({
+          isEnabled: nC,
+          claimedKeyCodes: Bs,
+          Pq: ss => {
+            FC((Cs => function(ss, Cs) {
+              const ts = [Math.sin(ss.heading), 0, Math.cos(ss.heading)],
+                ks = zC(zC(hC(ts, Cs.forward), hC(kC(ss.heading), Cs.right)), [0, Cs.up, 0]);
               return {
                 ...ss,
-                position: vM(ss.position, Ps)
+                position: zC(ss.position, ks)
               }
-            }(null !== Ms && void 0 !== Ms ? Ms : RM.current.fittedView, ss)))
+            }(null !== Cs && void 0 !== Cs ? Cs : iC.current.fittedView, ss)))
           },
-          onZoomChange: EM
+          onZoomChange: lC
         });
-      (0, Ps.useEffect)((() => {
-        const ss = XM.current;
+      (0, ks.useEffect)((() => {
+        const ss = xC.current;
         if (!ss) return;
-        let Ms;
+        let Cs;
         try {
-          Ms = function(ss, Ms) {
-            const qs = new as.b(ss, !0, {
+          Cs = function(ss, Cs) {
+            const ts = new os.d(ss, !0, {
                 stencil: !1
               }, !0),
-              Ps = new Ys.e(qs),
-              [os, Bs, Os] = Zs.S;
-            Ps.clearColor = new Fs.c(os / 255, Bs / 255, Os / 255, 1);
-            const is = new bs.d("Heatmap3DCamera", zs.uB.Zero(), Ps);
-            is.fov = Ms, is.minZ = .05;
-            const Ds = new gs.c("Heatmap3DLight", new zs.uB(.4, 1, -.6), Ps);
-            Ds.diffuse = Fs.Color3.White(), Ds.groundColor = Fs.Color3.Black(), Ds.specular = Fs.Color3.Black();
-            const ts = new vs.StandardMaterial("Heatmap3DCellMaterial", Ps);
-            ts.diffuseColor = new Fs.Color3(.4, .4, .4), ts.emissiveColor = new Fs.Color3(.62, .62, .62), ts.specularColor = Fs.Color3.Black();
-            const Gs = (0, Xs.e)("Heatmap3DCells", {
+              ks = new Es.e(ts),
+              [qs, fs, Hs] = As.U;
+            ks.clearColor = new hs.d(qs / 255, fs / 255, Hs / 255, 1);
+            const Ts = new Ps.b("Heatmap3DCamera", ps.pH.Zero(), ks);
+            Ts.fov = Cs, Ts.minZ = .05;
+            const Ms = new Os.d("Heatmap3DLight", new ps.pH(.4, 1, -.6), ks);
+            Ms.diffuse = hs.Color3.White(), Ms.groundColor = hs.Color3.Black(), Ms.specular = hs.Color3.Black();
+            const ws = new zs.StandardMaterial("Heatmap3DCellMaterial", ks);
+            ws.diffuseColor = new hs.Color3(.4, .4, .4), ws.emissiveColor = new hs.Color3(.62, .62, .62), ws.specularColor = hs.Color3.Black();
+            const Xs = (0, xs.c)("Heatmap3DCells", {
               size: 1
-            }, Ps);
-            Gs.material = ts, Gs.MJ = !1, Gs.NB = !0, Gs.isVisible = !1;
-            const Us = (0, Xs.e)("Heatmap3DTranslucentCells", {
+            }, ks);
+            Xs.material = ws, Xs.TT = !1, Xs.hH = !0, Xs.isVisible = !1;
+            const Ss = (0, xs.c)("Heatmap3DTranslucentCells", {
               size: 1
-            }, Ps);
-            Us.material = ts, Us.hasVertexAlpha = !0, Us.MJ = !1, Us.NB = !0, Us.isVisible = !1;
-            const Qs = new vs.StandardMaterial("Heatmap3DSchematicMaterial", Ps);
-            Qs.diffuseColor = new Fs.Color3(.6, .6, .6), Qs.emissiveColor = new Fs.Color3(.4, .4, .4), Qs.specularColor = Fs.Color3.Black();
-            const Ws = (0, Xs.e)("Heatmap3DSchematicBlocks", {
+            }, ks);
+            Ss.material = ws, Ss.hasVertexAlpha = !0, Ss.TT = !1, Ss.hH = !0, Ss.isVisible = !1;
+            const us = new zs.StandardMaterial("Heatmap3DSchematicMaterial", ks);
+            us.diffuseColor = new hs.Color3(.6, .6, .6), us.emissiveColor = new hs.Color3(.4, .4, .4), us.specularColor = hs.Color3.Black();
+            const ns = (0, xs.c)("Heatmap3DSchematicBlocks", {
               size: 1
-            }, Ps);
-            Ws.material = Qs, Ws.MJ = !1, Ws.NB = !0, Ws.isVisible = !1;
-            const Es = (0, ds.b)("Heatmap3DTarget", {
-              lines: MM([-.52, -.52, -.52], [.52, .52, .52])
-            }, Ps);
-            return Es.color = new Fs.Color3(.06, .14, .23), Es.renderingGroupId = 1, Es.MJ = !1, Es.isVisible = !1, {
-              engine: qs,
-              mO: Ps,
-              camera: is,
-              cells: Gs,
-              translucentCells: Us,
+            }, ks);
+            ns.material = us, ns.TT = !1, ns.hH = !0, ns.isVisible = !1;
+            const vs = (0, Ds.c)("Heatmap3DTarget", {
+              lines: CC([-.52, -.52, -.52], [.52, .52, .52])
+            }, ks);
+            return vs.color = new hs.Color3(.06, .14, .23), vs.renderingGroupId = 1, vs.TT = !1, vs.isVisible = !1, {
+              engine: ts,
+              fT: ks,
+              camera: Ts,
+              cells: Xs,
+              translucentCells: Ss,
               translucent: {
-                BJ: new Float32Array(0),
+                FT: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: Ws,
-              targetOutline: Es,
+              schematicBlocks: ns,
+              targetOutline: vs,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: Ms,
+              targetFieldOfView: Cs,
               needsRender: !0
             }
-          }(ss, RM.current.fieldOfView)
-        } catch (qs) {
-          return console.error("Failed to start the 3D heatmap", qs), void OM(!0)
+          }(ss, iC.current.fieldOfView)
+        } catch (ts) {
+          return console.error("Failed to start the 3D heatmap", ts), void HC(!0)
         }
-        return dM.current = Ms, Ms.engine.runRenderLoop((() => {
-          const ss = Ms.camera;
-          ss.fov !== Ms.targetFieldOfView && (ss.fov += (Ms.targetFieldOfView - ss.fov) * (ss.fov > Ms.targetFieldOfView ? .3 : .2), Math.abs(Ms.targetFieldOfView - ss.fov) < 5e-4 && (ss.fov = Ms.targetFieldOfView), Ms.needsRender = !0), Ms.needsRender && (Ms.mO.render(), Ms.needsRender = !Ms.mO.isReady() || !Ms.engine.areAllEffectsReady())
+        return DC.current = Cs, Cs.engine.runRenderLoop((() => {
+          const ss = Cs.camera;
+          ss.fov !== Cs.targetFieldOfView && (ss.fov += (Cs.targetFieldOfView - ss.fov) * (ss.fov > Cs.targetFieldOfView ? .3 : .2), Math.abs(Cs.targetFieldOfView - ss.fov) < 5e-4 && (ss.fov = Cs.targetFieldOfView), Cs.needsRender = !0), Cs.needsRender && (Cs.fT.render(), Cs.needsRender = !Cs.fT.isReady() || !Cs.engine.areAllEffectsReady())
         })), () => {
-          dM.current = null, Ms.engine.dispose()
+          DC.current = null, Cs.engine.dispose()
         }
-      }), []), (0, Ps.useEffect)((() => {
-        const ss = XM.current;
+      }), []), (0, ks.useEffect)((() => {
+        const ss = xC.current;
         if (!ss) return;
-        const Ms = () => {
-            GM.current = !1, iM(document.pointerLockElement === ss)
+        const Cs = () => {
+            AC.current = !1, MC(document.pointerLockElement === ss)
           },
-          qs = () => {
-            GM.current && (GM.current = !1, tM(!1))
+          ts = () => {
+            AC.current && (AC.current = !1, XC(!1))
           },
-          Ps = Ms => {
-            const qs = !RM.current.canLock && document.activeElement === ss && 0 !== (1 & Ms.buttons);
-            if (document.pointerLockElement !== ss && !qs) return;
-            const Ps = RM.current.mouseSensitivity * Ss;
-            HM((ss => function(ss, Ms, qs) {
-              const Ps = 2 * Math.PI;
+          ks = Cs => {
+            const ts = !iC.current.canLock && document.activeElement === ss && 0 !== (1 & Cs.buttons);
+            if (document.pointerLockElement !== ss && !ts) return;
+            const ks = iC.current.mouseSensitivity * Vs;
+            FC((ss => function(ss, Cs, ts) {
+              const ks = 2 * Math.PI;
               return {
                 ...ss,
-                heading: ((ss.heading + Ms) % Ps + Ps) % Ps,
-                pitch: Math.max(-ls, Math.min(ls, ss.pitch + qs))
+                heading: ((ss.heading + Cs) % ks + ks) % ks,
+                pitch: Math.max(-gs, Math.min(gs, ss.pitch + ts))
               }
-            }(null !== ss && void 0 !== ss ? ss : RM.current.fittedView, Ms.movementX * Ps, Ms.movementY * Ps)))
+            }(null !== ss && void 0 !== ss ? ss : iC.current.fittedView, Cs.movementX * ks, Cs.movementY * ks)))
           };
-        return document.addEventListener("pointerlockchange", Ms), document.addEventListener("pointerlockerror", qs), document.addEventListener("pointermove", Ps), () => {
-          document.removeEventListener("pointerlockchange", Ms), document.removeEventListener("pointerlockerror", qs), document.removeEventListener("pointermove", Ps), document.pointerLockElement === ss && (0, Qs.d)()
+        return document.addEventListener("pointerlockchange", Cs), document.addEventListener("pointerlockerror", ts), document.addEventListener("pointermove", ks), () => {
+          document.removeEventListener("pointerlockchange", Cs), document.removeEventListener("pointerlockerror", ts), document.removeEventListener("pointermove", ks), document.pointerLockElement === ss && (0, us.d)()
         }
-      }), []), (0, Ps.useEffect)((() => {
-        const ss = dM.current;
-        null !== ss && 0 !== oM.width && 0 !== oM.height && (ss.engine.resize(), ss.needsRender = !0)
-      }), [oM.width, oM.height]), (0, Ps.useEffect)((() => {
-        const ss = dM.current;
-        null !== ss && (ss.targetFieldOfView = LM * (WM ? cs : 1))
-      }), [LM, WM]), (0, Ps.useEffect)((() => {
-        const ss = dM.current;
-        null !== ss && function(ss, Ms, qs, Ps) {
-          const as = [],
-            Ys = [],
-            bs = [],
-            gs = [];
-          for (let vs = 0; vs < Ms.count; vs++) {
-            const ss = Ms.values[vs],
-              Fs = (0, Zs.z)(ss, qs, Ps);
-            if (Fs <= 0) continue;
-            const [zs, Xs, ds] = (0, Zs.s)((0, Zs.J)(ss, qs)), os = Fs >= 1;
-            (os ? as : bs).push(Ms.positions[3 * vs] + .5, Ms.positions[3 * vs + 1] + .5, Ms.positions[3 * vs + 2] + .5), (os ? Ys : gs).push(zs / 255, Xs / 255, ds / 255, Fs)
+      }), []), (0, ks.useEffect)((() => {
+        const ss = DC.current;
+        null !== ss && 0 !== qC.width && 0 !== qC.height && (ss.engine.resize(), ss.needsRender = !0)
+      }), [qC.width, qC.height]), (0, ks.useEffect)((() => {
+        const ss = DC.current;
+        null !== ss && (ss.targetFieldOfView = LC * (vC ? ls : 1))
+      }), [LC, vC]), (0, ks.useEffect)((() => {
+        const ss = DC.current;
+        null !== ss && function(ss, Cs, ts, ks) {
+          const os = [],
+            Es = [],
+            Ps = [],
+            Os = [];
+          for (let zs = 0; zs < Cs.count; zs++) {
+            const ss = Cs.values[zs],
+              hs = (0, As.y)(ss, ts, ks);
+            if (hs <= 0) continue;
+            const [ps, xs, Ds] = (0, As.q)((0, As.K)(ss, ts)), qs = hs >= 1;
+            (qs ? os : Ps).push(Cs.positions[3 * zs] + .5, Cs.positions[3 * zs + 1] + .5, Cs.positions[3 * zs + 2] + .5), (qs ? Es : Os).push(ps / 255, xs / 255, Ds / 255, hs)
           }
-          ms(ss.cells, Float32Array.from(as), Float32Array.from(Ys), Ys.length / 4), ss.translucent = {
-            BJ: Float32Array.from(bs),
-            colours: Float32Array.from(gs),
-            count: gs.length / 4
-          }, ss.translucentSortedFrom = null, sM(ss), ss.needsRender = !0
-        }(ss, xM, qs, ks)
-      }), [xM, qs, ks]), (0, Ps.useEffect)((() => {
-        const ss = dM.current;
-        null !== ss && function(ss, Ms) {
-          ss.chunkGridOrigin = Ms, ss.chunkGridCentre = null, rs(ss)
-        }(ss, As.min)
-      }), [As]), (0, Ps.useEffect)((() => {
-        const ss = dM.current;
-        null !== ss && function(ss, Ms, qs) {
-          const Ps = [],
-            as = [];
-          if (null !== Ms) {
+          ms(ss.cells, Float32Array.from(os), Float32Array.from(Es), Es.length / 4), ss.translucent = {
+            FT: Float32Array.from(Ps),
+            colours: Float32Array.from(Os),
+            count: Os.length / 4
+          }, ss.translucentSortedFrom = null, sC(ss), ss.needsRender = !0
+        }(ss, RC, ts, cs)
+      }), [RC, ts, cs]), (0, ks.useEffect)((() => {
+        const ss = DC.current;
+        null !== ss && function(ss, Cs) {
+          ss.chunkGridOrigin = Cs, ss.chunkGridCentre = null, Ns(ss)
+        }(ss, Us.min)
+      }), [Us]), (0, ks.useEffect)((() => {
+        const ss = DC.current;
+        null !== ss && function(ss, Cs, ts) {
+          const ks = [],
+            os = [];
+          if (null !== Cs) {
             const {
               positions: ss,
-              colours: Ys,
-              count: bs
-            } = Ms.surface;
-            for (let Ms = 0; Ms < bs; Ms++) {
-              const bs = [ss[3 * Ms], ss[3 * Ms + 1], ss[3 * Ms + 2]];
-              [0, 1, 2].every((ss => bs[ss] >= qs.min[ss] - Is && bs[ss] <= qs.max[ss] + Is)) && (Ps.push(bs[0] - qs.min[0] + .5, bs[1] - qs.min[1] + .5, bs[2] - qs.min[2] + .5), as.push(Ys[3 * Ms] / 255, Ys[3 * Ms + 1] / 255, Ys[3 * Ms + 2] / 255, 1))
+              colours: Es,
+              count: Ps
+            } = Cs.surface;
+            for (let Cs = 0; Cs < Ps; Cs++) {
+              const Ps = [ss[3 * Cs], ss[3 * Cs + 1], ss[3 * Cs + 2]];
+              [0, 1, 2].every((ss => Ps[ss] >= ts.min[ss] - bs && Ps[ss] <= ts.max[ss] + bs)) && (ks.push(Ps[0] - ts.min[0] + .5, Ps[1] - ts.min[1] + .5, Ps[2] - ts.min[2] + .5), os.push(Es[3 * Cs] / 255, Es[3 * Cs + 1] / 255, Es[3 * Cs + 2] / 255, 1))
             }
           }
-          ms(ss.schematicBlocks, Float32Array.from(Ps), Float32Array.from(as), as.length / 4), ss.needsRender = !0
-        }(ss, Rs, As)
-      }), [Rs, As]), (0, Ps.useEffect)((() => {
-        const ss = dM.current;
-        null !== ss && null !== ss.chunkGrid && (ss.chunkGrid.isVisible = cM, ss.needsRender = !0)
-      }), [cM, As]), (0, Ps.useEffect)((() => {
-        const ss = dM.current;
-        null !== ss && function(ss, Ms, qs) {
+          ms(ss.schematicBlocks, Float32Array.from(ks), Float32Array.from(os), os.length / 4), ss.needsRender = !0
+        }(ss, Ws, Us)
+      }), [Ws, Us]), (0, ks.useEffect)((() => {
+        const ss = DC.current;
+        null !== ss && null !== ss.chunkGrid && (ss.chunkGrid.isVisible = VC, ss.needsRender = !0)
+      }), [VC, Us]), (0, ks.useEffect)((() => {
+        const ss = DC.current;
+        null !== ss && function(ss, Cs, ts) {
           const {
-            camera: Ps
+            camera: ks
           } = ss;
-          Ps.position.set(Ms.position[0], Ms.position[1], Ms.position[2]), Ps.rotation.set(Ms.pitch, Ms.heading, 0);
-          const as = (xs + 1) * Bs.f.bX * Math.sqrt(3);
-          Ps.maxZ = Math.max(as, Math.hypot(...vM(Ms.position, FM(bM({
+          ks.position.set(Cs.position[0], Cs.position[1], Cs.position[2]), ks.rotation.set(Cs.pitch, Cs.heading, 0);
+          const os = (Ks + 1) * fs.f.Zx * Math.sqrt(3);
+          ks.maxZ = Math.max(os, Math.hypot(...zC(Cs.position, hC(PC({
             min: [0, 0, 0],
-            max: qs
-          }), -1))) + 2 * Math.hypot(...qs)), rs(ss), sM(ss), ss.needsRender = !0
-        }(ss, fM, kM)
-      }), [fM, kM]), (0, Ps.useEffect)((() => {
-        const ss = dM.current;
-        null !== ss && (ss.targetOutline.isVisible = null !== yM, null !== yM && ss.targetOutline.position.set(yM.x - KM[0] + .5, yM.y - KM[1] + .5, yM.z - KM[2] + .5), ss.needsRender = !0)
-      }), [yM, KM]);
-      return (0, Ws.jsxs)("div", {
+            max: ts
+          }), -1))) + 2 * Math.hypot(...ts)), Ns(ss), sC(ss), ss.needsRender = !0
+        }(ss, WC, KC)
+      }), [WC, KC]), (0, ks.useEffect)((() => {
+        const ss = DC.current;
+        null !== ss && (ss.targetOutline.isVisible = null !== rC, null !== rC && ss.targetOutline.position.set(rC.x - BC[0] + .5, rC.y - BC[1] + .5, rC.z - BC[2] + .5), ss.needsRender = !0)
+      }), [rC, BC]);
+      return (0, ns.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: zM,
-        children: [(0, Ws.jsx)("canvas", {
+        ref: pC,
+        children: [(0, ns.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
-          ref: XM,
+          ref: xC,
           style: {
-            width: `${oM.width}px`,
-            height: `${oM.height}px`
+            width: `${qC.width}px`,
+            height: `${qC.height}px`
           },
           tabIndex: 0,
-          "aria-label": Vs("3D heatmap"),
+          "aria-label": ds("3D heatmap"),
           onClick: () => {
-            const ss = XM.current;
+            const ss = xC.current;
             if (null === ss) return;
             if (ss.focus({
                 preventScroll: !0
-              }), JM || !DM) return;
-            const Ms = ss.requestPointerLock();
-            Ms instanceof Promise ? Ms.catch((ss => {
-              ss instanceof DOMException && ("WrongDocumentError" === ss.name || "NotSupportedError" === ss.name) && tM(!1)
-            })) : GM.current = !0
+              }), TC || !wC) return;
+            const Cs = ss.requestPointerLock();
+            Cs instanceof Promise ? Cs.catch((ss => {
+              ss instanceof DOMException && ("WrongDocumentError" === ss.name || "NotSupportedError" === ss.name) && XC(!1)
+            })) : AC.current = !0
           },
-          ...CM,
+          ...ZC,
           onKeyDown: ss => {
-            if (QM && ps.has(ss.code)) return ss.preventDefault(), void(() => {
-              const ss = XM.current;
-              null !== ss && document.pointerLockElement === ss ? (0, Qs.d)() : null === ss || void 0 === ss || ss.blur()
+            if (nC && Gs.has(ss.code)) return ss.preventDefault(), void(() => {
+              const ss = xC.current;
+              null !== ss && document.pointerLockElement === ss ? (0, us.d)() : null === ss || void 0 === ss || ss.blur()
             })();
-            const Ms = Hs[ss.code];
-            return QM && void 0 !== Ms ? (ss.preventDefault(), void Cs(Ms)) : QM && (0, Us.e)("replayPlayPause", ss.code) && !(0, Us.e)("Zoom", ss.code) ? (ss.preventDefault(), void(ss.repeat || hs())) : QM && ss.code === Ks ? (ss.preventDefault(), void es()) : QM && ss.code === Ts ? (ss.preventDefault(), void HM(null)) : QM && ss.code === Ls ? (ss.preventDefault(), void SM((ss => !ss))) : void CM.onKeyDown(ss)
+            const Cs = as[ss.code];
+            return nC && void 0 !== Cs ? (ss.preventDefault(), void rs(Cs)) : nC && (0, Ss.b)("replayPlayPause", ss.code) && !(0, Ss.b)("Zoom", ss.code) ? (ss.preventDefault(), void(ss.repeat || Qs())) : nC && ss.code === Fs ? (ss.preventDefault(), void Zs()) : nC && ss.code === Ls ? (ss.preventDefault(), void FC(null)) : nC && ss.code === Rs ? (ss.preventDefault(), void GC((ss => !ss))) : void ZC.onKeyDown(ss)
           },
           onFocus: () => {
-            UM(!0)
+            uC(!0)
           },
           onBlur: () => {
-            UM(!1), CM.onBlur()
+            uC(!1), ZC.onBlur()
           }
-        }), BM && (0, Ws.jsx)("div", {
+        }), fC && (0, ns.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: Vs("3D view isn't available in this browser.")
-        }), QM && (0, Ws.jsx)("div", {
+          children: ds("3D view isn't available in this browser.")
+        }), nC && (0, ns.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, Ws.jsx)("div", {
+        }), (0, ns.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: fM.position.map(((ss, Ms) => (ss + KM[Ms]).toFixed(2))).join(" ")
-        }), cM && (0, Ws.jsx)(ws, {
-          heading: fM.heading,
-          pitch: fM.pitch,
+          children: WC.position.map(((ss, Cs) => (ss + BC[Cs]).toFixed(2))).join(" ")
+        }), VC && (0, ns.jsx)(es, {
+          heading: WC.heading,
+          pitch: WC.pitch,
           onViewFrom: ss => {
-            const Ms = FM(ss, -1),
-              qs = 0 === Ms[1] ? {
-                heading: Math.atan2(Ms[0], Ms[2]),
+            const Cs = hC(ss, -1),
+              ts = 0 === Cs[1] ? {
+                heading: Math.atan2(Cs[0], Cs[2]),
                 pitch: 0
               } : {
-                heading: fM.heading,
-                pitch: Ms[1] < 0 ? ls : -ls
+                heading: WC.heading,
+                pitch: Cs[1] < 0 ? gs : -gs
               };
-            HM(aM(lM, TM, LM, qs))
+            FC(oC(UC, gC, LC, ts))
           },
-          onTurn: (ss, Ms) => {
-            HM((qs => function(ss, Ms, qs, Ps) {
-              return YM(ss, Ms, {
-                heading: ss.heading + qs * Ns,
-                pitch: Math.max(-ls, Math.min(ls, ss.pitch + Ps * Ns))
+          onTurn: (ss, Cs) => {
+            FC((ts => function(ss, Cs, ts, ks) {
+              return EC(ss, Cs, {
+                heading: ss.heading + ts * Is,
+                pitch: Math.max(-gs, Math.min(gs, ss.pitch + ks * Is))
               })
-            }(null !== qs && void 0 !== qs ? qs : RM.current.fittedView, bM(lM), ss, Ms)))
+            }(null !== ts && void 0 !== ts ? ts : iC.current.fittedView, PC(UC), ss, Cs)))
           },
           onFlip: () => {
-            HM((ss => function(ss, Ms) {
-              return YM(ss, Ms, {
+            FC((ss => function(ss, Cs) {
+              return EC(ss, Cs, {
                 heading: ss.heading + Math.PI,
                 pitch: -ss.pitch
               })
-            }(null !== ss && void 0 !== ss ? ss : RM.current.fittedView, bM(lM))))
+            }(null !== ss && void 0 !== ss ? ss : iC.current.fittedView, PC(UC))))
           }
-        }), null !== yM && (0, Ws.jsx)("div", {
+        }), null !== rC && (0, ns.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === us ? Vs("studio:heatmapBlockReadout", {
-            x: yM.x,
-            y: yM.y,
-            z: yM.z,
-            count: (0, os.T)(yM.value)
-          }) : us(yM.x, yM.y, yM.z, yM.value)
-        }), (0, Ws.jsxs)("div", {
+          children: null === Ys ? ds("studio:heatmapBlockReadout", {
+            x: rC.x,
+            y: rC.y,
+            z: rC.z,
+            count: (0, qs.J)(rC.value)
+          }) : Ys(rC.x, rC.y, rC.z, rC.value)
+        }), (0, ns.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [ys, (0, Ws.jsx)(ts.P, {
-            active: null === pM,
+          children: [is, (0, ns.jsx)(ws.P, {
+            active: null === aC,
             onClick: () => {
-              HM(null)
+              FC(null)
             },
-            children: (0, Ws.jsx)(Gs.c, {
+            children: (0, ns.jsx)(Xs.c, {
               name: "eye"
             })
           })]
@@ -447,89 +447,89 @@ export const modules = {
       })
     }
 
-    function ws(ss) {
+    function es(ss) {
       let {
-        heading: Ms,
-        pitch: qs,
-        onViewFrom: as,
-        onTurn: Ys,
-        onFlip: bs
+        heading: Cs,
+        pitch: ts,
+        onViewFrom: os,
+        onTurn: Es,
+        onFlip: Ps
       } = ss;
       const {
-        t: gs
-      } = (0, Os.H)(), vs = (0, Ps.useRef)(null), Fs = qM({
-        heading: Ms,
-        pitch: qs
-      }), zs = PM(Ms), Xs = XM(Fs, zs), ds = Cs + es + 2, os = ys.flatMap((ss => [1, -1].map((Ms => {
-        const qs = FM(ss.direction, Ms);
+        t: Os
+      } = (0, Hs.F)(), zs = (0, ks.useRef)(null), hs = tC({
+        heading: Cs,
+        pitch: ts
+      }), ps = kC(Cs), xs = xC(hs, ps), Ds = rs + Zs + 2, qs = is.flatMap((ss => [1, -1].map((Cs => {
+        const ts = hC(ss.direction, Cs);
         return {
           ...ss,
-          sign: Ms,
-          direction: qs,
-          endX: ds + zM(qs, zs) * Cs,
-          endY: ds - zM(qs, Xs) * Cs,
-          depth: zM(qs, Fs)
+          sign: Cs,
+          direction: ts,
+          endX: Ds + pC(ts, ps) * rs,
+          endY: Ds - pC(ts, xs) * rs,
+          depth: pC(ts, hs)
         }
-      })))).sort(((ss, Ms) => Ms.depth - ss.depth));
-      return (0, Ws.jsxs)("svg", {
+      })))).sort(((ss, Cs) => Cs.depth - ss.depth));
+      return (0, ns.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * ds,
-        height: 2 * ds,
+        width: 2 * Ds,
+        height: 2 * Ds,
         "aria-hidden": !0,
         onPointerDown: ss => {
-          var Ms, qs;
+          var Cs, ts;
           ss.currentTarget.setPointerCapture(ss.pointerId);
-          const Ps = ss.target,
-            as = Ps.getAttribute("data-end");
-          vs.current = {
+          const ks = ss.target,
+            os = ks.getAttribute("data-end");
+          zs.current = {
             pointerId: ss.pointerId,
             x: ss.clientX,
             y: ss.clientY,
             travel: 0,
-            side: null === as ? null : null !== (Ms = null === (qs = os[Number(as)]) || void 0 === qs ? void 0 : qs.direction) && void 0 !== Ms ? Ms : null,
-            isOnMiddle: Ps.hasAttribute("data-middle")
+            side: null === os ? null : null !== (Cs = null === (ts = qs[Number(os)]) || void 0 === ts ? void 0 : ts.direction) && void 0 !== Cs ? Cs : null,
+            isOnMiddle: ks.hasAttribute("data-middle")
           }
         },
         onPointerMove: ss => {
-          const Ms = vs.current;
-          if (null === Ms || Ms.pointerId !== ss.pointerId) return;
-          const qs = ss.clientX - Ms.x,
-            Ps = ss.clientY - Ms.y;
-          Ms.x = ss.clientX, Ms.y = ss.clientY, Ms.travel += Math.abs(qs) + Math.abs(Ps), Ms.travel >= us && Ys(qs, Ps)
+          const Cs = zs.current;
+          if (null === Cs || Cs.pointerId !== ss.pointerId) return;
+          const ts = ss.clientX - Cs.x,
+            ks = ss.clientY - Cs.y;
+          Cs.x = ss.clientX, Cs.y = ss.clientY, Cs.travel += Math.abs(ts) + Math.abs(ks), Cs.travel >= Ys && Es(ts, ks)
         },
         onPointerUp: ss => {
-          const Ms = vs.current;
-          vs.current = null, null === Ms || Ms.pointerId !== ss.pointerId || Ms.travel >= us || (null !== Ms.side ? as(Ms.side) : Ms.isOnMiddle && bs())
+          const Cs = zs.current;
+          zs.current = null, null === Cs || Cs.pointerId !== ss.pointerId || Cs.travel >= Ys || (null !== Cs.side ? os(Cs.side) : Cs.isOnMiddle && Ps())
         },
         onPointerCancel: () => {
-          vs.current = null
+          zs.current = null
         },
-        children: [os.map(((ss, Ms) => {
-          const qs = ss.sign > 0;
-          return (0, Ws.jsxs)("g", {
-            children: [(0, Ws.jsx)("line", {
-              x1: ds,
-              y1: ds,
+        children: [qs.map(((ss, Cs) => {
+          const ts = ss.sign > 0;
+          return (0, ns.jsxs)("g", {
+            children: [(0, ns.jsx)("line", {
+              x1: Ds,
+              y1: Ds,
               x2: ss.endX,
               y2: ss.endY,
               stroke: ss.colour,
-              strokeOpacity: qs ? 1 : .5,
+              strokeOpacity: ts ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, Ws.jsx)("circle", {
+            }), (0, ns.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": Ms,
+              "data-end": Cs,
               cx: ss.endX,
               cy: ss.endY,
-              r: qs ? es : es - 1,
+              r: ts ? Zs : Zs - 1,
               fill: ss.colour,
-              fillOpacity: qs ? 1 : .3,
+              fillOpacity: ts ? 1 : .3,
               stroke: ss.colour,
-              strokeWidth: qs ? 0 : 1.5,
-              children: (0, Ws.jsx)("title", {
-                children: `${gs("View from")} ${qs?"+":"\u2212"}${ss.name}`
+              strokeWidth: ts ? 0 : 1.5,
+              children: (0, ns.jsx)("title", {
+                children: `${Os("View from")} ${ts?"+":"\u2212"}${ss.name}`
               })
-            }), qs && (0, Ws.jsx)("text", {
+            }), ts && (0, ns.jsx)("text", {
               pointerEvents: "none",
               x: ss.endX,
               y: ss.endY,
@@ -540,160 +540,160 @@ export const modules = {
               dominantBaseline: "central",
               children: ss.name
             })]
-          }, `${qs?"+":"-"}${ss.name}`)
-        })), (0, Ws.jsx)("circle", {
+          }, `${ts?"+":"-"}${ss.name}`)
+        })), (0, ns.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: ds,
-          cy: ds,
-          r: hs,
+          cx: Ds,
+          cy: Ds,
+          r: Qs,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, Ws.jsx)("title", {
-            children: gs("View from the opposite side")
+          children: (0, ns.jsx)("title", {
+            children: Os("View from the opposite side")
           })
         })]
       })
     }
 
-    function rs(ss) {
-      var Ms, qs, Ps;
+    function Ns(ss) {
+      var Cs, ts, ks;
       const {
-        chunkGridOrigin: as,
-        camera: Ys
+        chunkGridOrigin: os,
+        camera: Es
       } = ss;
-      if (null === as) return;
-      const bs = [Ys.position.x, Ys.position.y, Ys.position.z],
-        gs = [0, 2].map((ss => Math.floor((bs[ss] + as[ss]) / Bs.f.bX))),
-        vs = ss.chunkGridCentre;
-      if (null !== vs && vs.every(((ss, Ms) => ss === gs[Ms]))) return;
-      const Xs = null === (Ms = null === (qs = ss.chunkGrid) || void 0 === qs ? void 0 : qs.isVisible) || void 0 === Ms || Ms;
-      null === (Ps = ss.chunkGrid) || void 0 === Ps || Ps.dispose();
-      const [os, Os] = [0, 2].map(((ss, Ms) => {
-        const qs = [];
-        for (let Ps = gs[Ms] - xs; Ps <= gs[Ms] + xs + 1; Ps++) qs.push(Ps * Bs.f.bX - as[ss]);
-        return qs
-      })), is = -as[1], Ds = [];
-      for (const Fs of Os) Ds.push([new zs.uB(os[0], is, Fs), new zs.uB(os[os.length - 1], is, Fs)]);
-      for (const Fs of os) Ds.push([new zs.uB(Fs, is, Os[0]), new zs.uB(Fs, is, Os[Os.length - 1])]);
-      const ts = (0, ds.b)("Heatmap3DChunkGrid", {
-        lines: Ds
-      }, ss.mO);
-      ts.color = new Fs.Color3(.45, .6, .78), ts.MJ = !1, ts.isVisible = Xs, ss.chunkGrid = ts, ss.chunkGridCentre = gs, ss.needsRender = !0
+      if (null === os) return;
+      const Ps = [Es.position.x, Es.position.y, Es.position.z],
+        Os = [0, 2].map((ss => Math.floor((Ps[ss] + os[ss]) / fs.f.Zx))),
+        zs = ss.chunkGridCentre;
+      if (null !== zs && zs.every(((ss, Cs) => ss === Os[Cs]))) return;
+      const xs = null === (Cs = null === (ts = ss.chunkGrid) || void 0 === ts ? void 0 : ts.isVisible) || void 0 === Cs || Cs;
+      null === (ks = ss.chunkGrid) || void 0 === ks || ks.dispose();
+      const [qs, Hs] = [0, 2].map(((ss, Cs) => {
+        const ts = [];
+        for (let ks = Os[Cs] - Ks; ks <= Os[Cs] + Ks + 1; ks++) ts.push(ks * fs.f.Zx - os[ss]);
+        return ts
+      })), Ts = -os[1], Ms = [];
+      for (const hs of Hs) Ms.push([new ps.pH(qs[0], Ts, hs), new ps.pH(qs[qs.length - 1], Ts, hs)]);
+      for (const hs of qs) Ms.push([new ps.pH(hs, Ts, Hs[0]), new ps.pH(hs, Ts, Hs[Hs.length - 1])]);
+      const ws = (0, Ds.c)("Heatmap3DChunkGrid", {
+        lines: Ms
+      }, ss.fT);
+      ws.color = new hs.Color3(.45, .6, .78), ws.TT = !1, ws.isVisible = xs, ss.chunkGrid = ws, ss.chunkGridCentre = Os, ss.needsRender = !0
     }
 
-    function ms(ss, Ms, qs, Ps) {
-      ss.bPs("matrix", function(ss, Ms) {
-        const qs = new Float32Array(16 * Ms);
-        for (let Ps = 0; Ps < Ms; Ps++) {
-          const Ms = 16 * Ps;
-          qs[Ms] = 1, qs[Ms + 5] = 1, qs[Ms + 10] = 1, qs[Ms + 12] = ss[3 * Ps], qs[Ms + 13] = ss[3 * Ps + 1], qs[Ms + 14] = ss[3 * Ps + 2], qs[Ms + 15] = 1
+    function ms(ss, Cs, ts, ks) {
+      ss.vks("matrix", function(ss, Cs) {
+        const ts = new Float32Array(16 * Cs);
+        for (let ks = 0; ks < Cs; ks++) {
+          const Cs = 16 * ks;
+          ts[Cs] = 1, ts[Cs + 5] = 1, ts[Cs + 10] = 1, ts[Cs + 12] = ss[3 * ks], ts[Cs + 13] = ss[3 * ks + 1], ts[Cs + 14] = ss[3 * ks + 2], ts[Cs + 15] = 1
         }
-        return qs
-      }(Ms, Ps), 16, !0), ss.bPs("color", qs, 4, !0), ss.isVisible = Ps > 0
+        return ts
+      }(Cs, ks), 16, !0), ss.vks("color", ts, 4, !0), ss.isVisible = ks > 0
     }
 
-    function sM(ss) {
+    function sC(ss) {
       const {
-        camera: Ms,
-        translucent: qs
-      } = ss, Ps = [Ms.position.x, Ms.position.y, Ms.position.z], as = ss.translucentSortedFrom;
-      if (null !== as && Math.hypot(Ps[0] - as[0], Ps[1] - as[1], Ps[2] - as[2]) < ks) return;
-      ss.translucentSortedFrom = Ps;
-      const Ys = new Float64Array(qs.count),
-        bs = new Uint32Array(qs.count);
-      for (let Fs = 0; Fs < qs.count; Fs++) {
-        const ss = qs.BJ[3 * Fs] - Ps[0],
-          Ms = qs.BJ[3 * Fs + 1] - Ps[1],
-          as = qs.BJ[3 * Fs + 2] - Ps[2];
-        Ys[Fs] = ss * ss + Ms * Ms + as * as, bs[Fs] = Fs
+        camera: Cs,
+        translucent: ts
+      } = ss, ks = [Cs.position.x, Cs.position.y, Cs.position.z], os = ss.translucentSortedFrom;
+      if (null !== os && Math.hypot(ks[0] - os[0], ks[1] - os[1], ks[2] - os[2]) < cs) return;
+      ss.translucentSortedFrom = ks;
+      const Es = new Float64Array(ts.count),
+        Ps = new Uint32Array(ts.count);
+      for (let hs = 0; hs < ts.count; hs++) {
+        const ss = ts.FT[3 * hs] - ks[0],
+          Cs = ts.FT[3 * hs + 1] - ks[1],
+          os = ts.FT[3 * hs + 2] - ks[2];
+        Es[hs] = ss * ss + Cs * Cs + os * os, Ps[hs] = hs
       }
-      bs.sort(((ss, Ms) => Ys[Ms] - Ys[ss]));
-      const gs = new Float32Array(3 * qs.count),
-        vs = new Float32Array(4 * qs.count);
-      bs.forEach(((ss, Ms) => {
-        gs.set(qs.BJ.subarray(3 * ss, 3 * ss + 3), 3 * Ms), vs.set(qs.colours.subarray(4 * ss, 4 * ss + 4), 4 * Ms)
-      })), ms(ss.translucentCells, gs, vs, qs.count), ss.needsRender = !0
+      Ps.sort(((ss, Cs) => Es[Cs] - Es[ss]));
+      const Os = new Float32Array(3 * ts.count),
+        zs = new Float32Array(4 * ts.count);
+      Ps.forEach(((ss, Cs) => {
+        Os.set(ts.FT.subarray(3 * ss, 3 * ss + 3), 3 * Cs), zs.set(ts.colours.subarray(4 * ss, 4 * ss + 4), 4 * Cs)
+      })), ms(ss.translucentCells, Os, zs, ts.count), ss.needsRender = !0
     }
 
-    function MM(ss, Ms) {
-      const qs = (qs, Ps, as) => new zs.uB(0 === qs ? ss[0] : Ms[0], 0 === Ps ? ss[1] : Ms[1], 0 === as ? ss[2] : Ms[2]),
-        Ps = [];
-      for (const as of [0, 1])
-        for (const ss of [0, 1]) Ps.push([qs(0, as, ss), qs(1, as, ss)], [qs(as, 0, ss), qs(as, 1, ss)], [qs(as, ss, 0), qs(as, ss, 1)]);
-      return Ps
+    function CC(ss, Cs) {
+      const ts = (ts, ks, os) => new ps.pH(0 === ts ? ss[0] : Cs[0], 0 === ks ? ss[1] : Cs[1], 0 === os ? ss[2] : Cs[2]),
+        ks = [];
+      for (const os of [0, 1])
+        for (const ss of [0, 1]) ks.push([ts(0, os, ss), ts(1, os, ss)], [ts(os, 0, ss), ts(os, 1, ss)], [ts(os, ss, 0), ts(os, ss, 1)]);
+      return ks
     }
 
-    function qM(ss) {
+    function tC(ss) {
       return [Math.sin(ss.heading) * Math.cos(ss.pitch), -Math.sin(ss.pitch), Math.cos(ss.heading) * Math.cos(ss.pitch)]
     }
 
-    function PM(ss) {
+    function kC(ss) {
       return [Math.cos(ss), 0, -Math.sin(ss)]
     }
 
-    function aM(ss, Ms, qs) {
-      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: As,
-        pitch: fs
+    function oC(ss, Cs, ts) {
+      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: Us,
+        pitch: ys
       };
-      const as = [ss.max[0] - ss.min[0], ss.max[1] - ss.min[1], ss.max[2] - ss.min[2]],
-        Ys = qM(Ps),
-        bs = PM(Ps.heading),
-        gs = XM(Ys, bs),
-        vs = Math.tan(qs / 2),
-        Fs = vs * Ms;
-      let zs = 1;
-      for (const Xs of [-as[0] / 2, as[0] / 2])
-        for (const ss of [-as[1] / 2, as[1] / 2])
-          for (const Ms of [-as[2] / 2, as[2] / 2]) {
-            const qs = [Xs, ss, Ms],
-              Ps = zM(qs, Ys);
-            zs = Math.max(zs, Math.abs(zM(qs, bs)) / Fs - Ps, Math.abs(zM(qs, gs)) / vs - Ps)
+      const os = [ss.max[0] - ss.min[0], ss.max[1] - ss.min[1], ss.max[2] - ss.min[2]],
+        Es = tC(ks),
+        Ps = kC(ks.heading),
+        Os = xC(Es, Ps),
+        zs = Math.tan(ts / 2),
+        hs = zs * Cs;
+      let ps = 1;
+      for (const xs of [-os[0] / 2, os[0] / 2])
+        for (const ss of [-os[1] / 2, os[1] / 2])
+          for (const Cs of [-os[2] / 2, os[2] / 2]) {
+            const ts = [xs, ss, Cs],
+              ks = pC(ts, Es);
+            ps = Math.max(ps, Math.abs(pC(ts, Ps)) / hs - ks, Math.abs(pC(ts, Os)) / zs - ks)
           }
       return {
-        position: vM([ss.min[0] + as[0] / 2, ss.min[1] + as[1] / 2, ss.min[2] + as[2] / 2], FM(Ys, -zs * Rs)),
-        heading: Ps.heading,
-        pitch: Ps.pitch
+        position: zC([ss.min[0] + os[0] / 2, ss.min[1] + os[1] / 2, ss.min[2] + os[2] / 2], hC(Es, -ps * Ws)),
+        heading: ks.heading,
+        pitch: ks.pitch
       }
     }
 
-    function YM(ss, Ms, qs) {
-      const Ps = gM(ss),
-        as = gM(qs),
-        Ys = vM(ss.position, FM(Ms, -1)),
-        bs = [0, 1, 2].reduce(((ss, Ms) => vM(ss, FM(as[Ms], zM(Ys, Ps[Ms])))), [0, 0, 0]);
+    function EC(ss, Cs, ts) {
+      const ks = OC(ss),
+        os = OC(ts),
+        Es = zC(ss.position, hC(Cs, -1)),
+        Ps = [0, 1, 2].reduce(((ss, Cs) => zC(ss, hC(os[Cs], pC(Es, ks[Cs])))), [0, 0, 0]);
       return {
-        position: vM(Ms, bs),
-        heading: qs.heading,
-        pitch: qs.pitch
+        position: zC(Cs, Ps),
+        heading: ts.heading,
+        pitch: ts.pitch
       }
     }
 
-    function bM(ss) {
-      return FM(vM(ss.min, ss.max), .5)
+    function PC(ss) {
+      return hC(zC(ss.min, ss.max), .5)
     }
 
-    function gM(ss) {
-      const Ms = qM(ss),
-        qs = PM(ss.heading);
-      return [Ms, qs, XM(Ms, qs)]
+    function OC(ss) {
+      const Cs = tC(ss),
+        ts = kC(ss.heading);
+      return [Cs, ts, xC(Cs, ts)]
     }
 
-    function vM(ss, Ms) {
-      return [ss[0] + Ms[0], ss[1] + Ms[1], ss[2] + Ms[2]]
+    function zC(ss, Cs) {
+      return [ss[0] + Cs[0], ss[1] + Cs[1], ss[2] + Cs[2]]
     }
 
-    function FM(ss, Ms) {
-      return [ss[0] * Ms, ss[1] * Ms, ss[2] * Ms]
+    function hC(ss, Cs) {
+      return [ss[0] * Cs, ss[1] * Cs, ss[2] * Cs]
     }
 
-    function zM(ss, Ms) {
-      return ss[0] * Ms[0] + ss[1] * Ms[1] + ss[2] * Ms[2]
+    function pC(ss, Cs) {
+      return ss[0] * Cs[0] + ss[1] * Cs[1] + ss[2] * Cs[2]
     }
 
-    function XM(ss, Ms) {
-      return [ss[1] * Ms[2] - ss[2] * Ms[1], ss[2] * Ms[0] - ss[0] * Ms[2], ss[0] * Ms[1] - ss[1] * Ms[0]]
+    function xC(ss, Cs) {
+      return [ss[1] * Cs[2] - ss[2] * Cs[1], ss[2] * Cs[0] - ss[0] * Cs[2], ss[0] * Cs[1] - ss[1] * Cs[0]]
     }
   }
 };

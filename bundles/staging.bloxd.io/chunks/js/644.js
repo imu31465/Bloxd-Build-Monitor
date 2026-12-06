@@ -1,242 +1,242 @@
 export const id = 644;
 export const ids = [644];
 export const modules = {
-  56019: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      CharacterPreview: () => is
+  55973: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      CharacterPreview: () => Ts
     });
-    var Ps = qs(60),
-      as = qs(4409),
-      Ys = qs(789),
-      bs = qs(4016),
-      gs = qs(36498),
-      vs = qs(4332),
-      Fs = qs(4925),
-      zs = qs(1578),
-      Xs = qs(1552);
+    var ks = ts(49),
+      os = ts(4499),
+      Es = ts(727),
+      Ps = ts(4059),
+      Os = ts(36597),
+      zs = ts(4408),
+      hs = ts(5040),
+      ps = ts(1544),
+      xs = ts(1516);
 
-    function ds(ss, Ms, qs) {
+    function Ds(ss, Cs, ts) {
       let {
-        framing: Ps,
-        owner: as
-      } = qs;
+        framing: ks,
+        owner: os
+      } = ts;
       try {
-        (0, zs.logClientErrorFromEveryPage)(Ms, {
+        (0, ps.logClientErrorFromEveryPage)(Cs, {
           site: "characterPreview",
           step: ss,
-          framing: Ps,
-          owner: as,
-          client: gs.h.client()
+          framing: ks,
+          owner: os,
+          client: Os.g.client()
         })
-      } catch (Ys) {
-        console.warn("Failed to log the character preview's failure", Ys)
+      } catch (Es) {
+        console.warn("Failed to log the character preview's failure", Es)
       }
     }
-    let os = null;
-    const Bs = [],
-      Os = .6 * Math.PI,
-      is = (0, Ps.memo)((0, Ps.forwardRef)((function(ss, Ms) {
+    let qs = null;
+    const fs = [],
+      Hs = .6 * Math.PI,
+      Ts = (0, ks.memo)((0, ks.forwardRef)((function(ss, Cs) {
         let {
-          onReady: qs,
-          onDrawn: zs,
-          onSetupFailed: is,
-          owner: Ds = "other",
-          framing: ts = "player",
-          forcedCosmetics: Gs,
-          ig: Zs,
-          emotePlaySeq: Us,
-          turntableFromYaw: Qs = null,
-          nametag: Ws
+          onReady: ts,
+          onDrawn: ps,
+          onSetupFailed: Ts,
+          owner: Ms = "other",
+          framing: ws = "player",
+          forcedCosmetics: Xs,
+          iO: As,
+          emotePlaySeq: Ss,
+          turntableFromYaw: us = null,
+          nametag: ns
         } = ss;
-        const Es = (0, Ps.useRef)(null),
+        const vs = (0, ks.useRef)(null),
           {
-            width: cs,
-            height: Ss
-          } = (0, as.d)(Es),
-          ps = (0, Ps.useRef)({
-            width: cs,
-            height: Ss
+            width: ls,
+            height: Vs
+          } = (0, os.e)(vs),
+          Gs = (0, ks.useRef)({
+            width: ls,
+            height: Vs
           });
-        ps.current = {
-          width: cs,
-          height: Ss
+        Gs.current = {
+          width: ls,
+          height: Vs
         };
-        const Hs = (0, Ps.useRef)(null),
-          Ks = (0, Ps.useRef)({}),
-          ns = (0, Ps.useRef)({}),
-          [Is, ks] = (0, Ps.useState)(!1),
-          xs = (0, Ps.useRef)(qs);
-        xs.current = qs;
-        const Ls = (0, Ps.useRef)(zs);
-        Ls.current = zs;
-        const Ts = (0, Ps.useRef)(is);
-        Ts.current = is;
-        const ls = (0, Ps.useRef)(null),
-          As = (0, Ps.useRef)(!1),
-          fs = (0, Ps.useRef)(Ws);
-        fs.current = Ws;
-        const Rs = (0, Ps.useRef)(!0),
-          ys = (0, Ps.useRef)(!1),
-          Cs = (0, Ps.useRef)({
-            framing: ts,
-            owner: Ds
+        const as = (0, ks.useRef)(null),
+          Fs = (0, ks.useRef)({}),
+          Bs = (0, ks.useRef)({}),
+          [bs, cs] = (0, ks.useState)(!1),
+          Ks = (0, ks.useRef)(ts);
+        Ks.current = ts;
+        const Rs = (0, ks.useRef)(ps);
+        Rs.current = ps;
+        const Ls = (0, ks.useRef)(Ts);
+        Ls.current = Ts;
+        const gs = (0, ks.useRef)(null),
+          Us = (0, ks.useRef)(!1),
+          ys = (0, ks.useRef)(ns);
+        ys.current = ns;
+        const Ws = (0, ks.useRef)(!0),
+          is = (0, ks.useRef)(!1),
+          rs = (0, ks.useRef)({
+            framing: ws,
+            owner: Ms
           }),
-          es = (0, Ps.useCallback)((() => {
-            const ss = Hs.current;
-            if (!ss || !Ls.current || As.current || !ys.current) return;
-            const Ms = {};
-            ls.current = Ms, queueMicrotask((() => {
-              if (ls.current !== Ms) return;
-              const qs = Promise.all(Ys.t.map((Ms => ss.untilDrawn(Ms)))).then((() => !0), (Ms => (console.error("Failed to draw the character preview", Ms), Hs.current === ss && ss.isReady() && ds("draw", Ms, Cs.current), !1))),
-                Ps = new Promise((ss => {
+          Zs = (0, ks.useCallback)((() => {
+            const ss = as.current;
+            if (!ss || !Rs.current || Us.current || !is.current) return;
+            const Cs = {};
+            gs.current = Cs, queueMicrotask((() => {
+              if (gs.current !== Cs) return;
+              const ts = Promise.all(Es.z.map((Cs => ss.untilDrawn(Cs)))).then((() => !0), (Cs => (console.error("Failed to draw the character preview", Cs), as.current === ss && ss.isReady() && Ds("draw", Cs, rs.current), !1))),
+                ks = new Promise((ss => {
                   setTimeout((() => {
                     ss(!1)
                   }), 1e4)
                 }));
-              Promise.race([qs, Ps]).then((qs => {
-                const Ps = Ls.current;
-                Hs.current === ss && ls.current === Ms && !As.current && Ps && (As.current = !0, Ps(qs))
+              Promise.race([ts, ks]).then((ts => {
+                const ks = Rs.current;
+                as.current === ss && gs.current === Cs && !Us.current && ks && (Us.current = !0, ks(ts))
               }))
             }))
           }), []);
-        return (0, Ps.useImperativeHandle)(Ms, (() => {
-          const ss = (ss, Ms) => {
-            var qs;
-            (Ks.current[ss] = Ms, null !== Gs && void 0 !== Gs && Gs[ss]) || (null === (qs = Hs.current) || void 0 === qs || qs.setCosmetic(ss, Ms), es())
+        return (0, ks.useImperativeHandle)(Cs, (() => {
+          const ss = (ss, Cs) => {
+            var ts;
+            (Fs.current[ss] = Cs, null !== Xs && void 0 !== Xs && Xs[ss]) || (null === (ts = as.current) || void 0 === ts || ts.setCosmetic(ss, Cs), Zs())
           };
           return {
             updateCosmetic: ss,
-            setAllCosmetics(Ms) {
-              for (const Ps of Ys.t) {
-                var qs;
-                ss(Ps, null !== (qs = Ms[Ps]) && void 0 !== qs ? qs : (0, bs.e)(Ps))
+            setAllCosmetics(Cs) {
+              for (const ks of Es.z) {
+                var ts;
+                ss(ks, null !== (ts = Cs[ks]) && void 0 !== ts ? ts : (0, Ps.e)(ks))
               }
             },
             isReady() {
-              var ss, Ms;
-              return null !== (ss = null === (Ms = Hs.current) || void 0 === Ms ? void 0 : Ms.isReady()) && void 0 !== ss && ss
+              var ss, Cs;
+              return null !== (ss = null === (Cs = as.current) || void 0 === Cs ? void 0 : Cs.isReady()) && void 0 !== ss && ss
             },
             resetCamera() {
               var ss;
-              null === (ss = Hs.current) || void 0 === ss || ss.resetCamera()
+              null === (ss = as.current) || void 0 === ss || ss.resetCamera()
             },
             setOrbit(ss) {
-              var Ms;
-              null === (Ms = Hs.current) || void 0 === Ms || Ms.setOrbit(ss)
+              var Cs;
+              null === (Cs = as.current) || void 0 === Cs || Cs.setOrbit(ss)
             },
             turnCamera(ss) {
-              var Ms;
-              const qs = gs.c[ts];
-              null === (Ms = Hs.current) || void 0 === Ms || Ms.setOrbit({
-                ...qs,
-                yaw: qs.yaw + ss
+              var Cs;
+              const ts = Os.d[ws];
+              null === (Cs = as.current) || void 0 === Cs || Cs.setOrbit({
+                ...ts,
+                yaw: ts.yaw + ss
               })
             },
             async ensureReadyForCapture(ss) {
-              var Ms;
-              await (null === (Ms = Hs.current) || void 0 === Ms ? void 0 : Ms.untilDrawn(ss))
+              var Cs;
+              await (null === (Cs = as.current) || void 0 === Cs ? void 0 : Cs.untilDrawn(ss))
             },
             getDevTools() {
               var ss;
-              return null !== (ss = Hs.current) && void 0 !== ss && ss.isReady() ? Hs.current.dev : null
+              return null !== (ss = as.current) && void 0 !== ss && ss.isReady() ? as.current.dev : null
             },
             setNametagShown(ss) {
-              var Ms, qs;
-              Rs.current = ss, null === (Ms = Hs.current) || void 0 === Ms || Ms.setNametag(ss && null !== (qs = fs.current) && void 0 !== qs ? qs : null)
+              var Cs, ts;
+              Ws.current = ss, null === (Cs = as.current) || void 0 === Cs || Cs.setNametag(ss && null !== (ts = ys.current) && void 0 !== ts ? ts : null)
             }
           }
-        }), [Gs, ts, es]), (0, Ps.useEffect)((() => {
-          const ss = vs.c.register(Ds);
-          let Ms = !0;
-          const qs = ss => {
-            const qs = Hs.current,
-              Ps = gs.h.openCharacter(Es.current, ts);
-            if (Hs.current = Ps, os = Ps, qs) {
-              qs.close();
+        }), [Xs, ws, Zs]), (0, ks.useEffect)((() => {
+          const ss = zs.d.register(Ms);
+          let Cs = !0;
+          const ts = ss => {
+            const ts = as.current,
+              ks = Os.g.openCharacter(vs.current, ws);
+            if (as.current = ks, qs = ks, ts) {
+              ts.close();
               const {
                 width: ss,
-                height: Ms
-              } = ps.current;
-              ss > 0 && Ms > 0 && Ps.resize(ss, Ms)
+                height: Cs
+              } = Gs.current;
+              ss > 0 && Cs > 0 && ks.resize(ss, Cs)
             }
-            ns.current = {}, ks(!1), Ps.ready.then((() => {
-              if (Ms && Hs.current === Ps)
-                if (ks(!0), ss) {
-                  Ps.resetCamera();
-                  for (const ss of Ys.t) {
-                    var qs;
-                    Ps.setCosmetic(ss, null !== (qs = Ks.current[ss]) && void 0 !== qs ? qs : (0, bs.e)(ss))
+            Bs.current = {}, cs(!1), ks.ready.then((() => {
+              if (Cs && as.current === ks)
+                if (cs(!0), ss) {
+                  ks.resetCamera();
+                  for (const ss of Es.z) {
+                    var ts;
+                    ks.setCosmetic(ss, null !== (ts = Fs.current[ss]) && void 0 !== ts ? ts : (0, Ps.e)(ss))
                   }
-                } else xs.current()
+                } else Ks.current()
             })).catch((ss => {
-              var qs;
-              (console.error("Failed to set up the character preview", ss), Ms && Hs.current === Ps) && (ds("setup", ss, Cs.current), null === (qs = Ts.current) || void 0 === qs || qs.call(Ts))
+              var ts;
+              (console.error("Failed to set up the character preview", ss), Cs && as.current === ks) && (Ds("setup", ss, rs.current), null === (ts = Ls.current) || void 0 === ts || ts.call(Ls))
             }))
           };
-          qs(!1);
-          const Ps = {
+          ts(!1);
+          const ks = {
             reopen: () => {
-              qs(!0)
+              ts(!0)
             }
           };
-          return Bs.push(Ps), () => {
-            Ms = !1, ss();
-            const qs = Hs.current;
-            os === qs && (qs.resetCamera(), os = null), qs.close(), Hs.current = null;
-            const as = Bs.indexOf(Ps);
-            if (Bs.splice(as, 1), as === Bs.length && as > 0) {
-              const ss = Bs[as - 1];
+          return fs.push(ks), () => {
+            Cs = !1, ss();
+            const ts = as.current;
+            qs === ts && (ts.resetCamera(), qs = null), ts.close(), as.current = null;
+            const os = fs.indexOf(ks);
+            if (fs.splice(os, 1), os === fs.length && os > 0) {
+              const ss = fs[os - 1];
               queueMicrotask((() => {
-                Bs.at(-1) === ss && null === os && gs.h.sharesCharacter() && ss.reopen()
+                fs.at(-1) === ss && null === qs && Os.g.sharesCharacter() && ss.reopen()
               }))
             }
           }
-        }), []), (0, Ps.useEffect)((() => {
-          cs <= 0 || Ss <= 0 || Hs.current.resize(cs, Ss)
-        }), [cs, Ss]), (0, Ps.useEffect)((() => {
-          if (!Is) return;
-          const ss = ns.current;
-          for (const Ms of Ys.t) {
-            const qs = null === Gs || void 0 === Gs ? void 0 : Gs[Ms],
-              Ps = ss[Ms];
-            qs && qs !== Ps ? Hs.current.setCosmetic(Ms, qs) : !qs && Ps && Ks.current[Ms] && Hs.current.setCosmetic(Ms, Ks.current[Ms])
+        }), []), (0, ks.useEffect)((() => {
+          ls <= 0 || Vs <= 0 || as.current.resize(ls, Vs)
+        }), [ls, Vs]), (0, ks.useEffect)((() => {
+          if (!bs) return;
+          const ss = Bs.current;
+          for (const Cs of Es.z) {
+            const ts = null === Xs || void 0 === Xs ? void 0 : Xs[Cs],
+              ks = ss[Cs];
+            ts && ts !== ks ? as.current.setCosmetic(Cs, ts) : !ts && ks && Fs.current[Cs] && as.current.setCosmetic(Cs, Fs.current[Cs])
           }
-          ns.current = {
-            ...Gs
-          }, ys.current = !0, es()
-        }), [Gs, Is, es]), (0, Ps.useEffect)((() => {
-          Is && Hs.current.playEmote(null !== Zs && void 0 !== Zs ? Zs : null)
-        }), [Zs, Us, Is]), (0, Ps.useEffect)((() => {
-          Is && Rs.current && Hs.current.setNametag(null !== Ws && void 0 !== Ws ? Ws : null)
-        }), [Ws, Is]), (0, Ps.useEffect)((() => {
-          if (!Is || null === Qs) return;
-          const ss = Hs.current,
+          Bs.current = {
+            ...Xs
+          }, is.current = !0, Zs()
+        }), [Xs, bs, Zs]), (0, ks.useEffect)((() => {
+          bs && as.current.playEmote(null !== As && void 0 !== As ? As : null)
+        }), [As, Ss, bs]), (0, ks.useEffect)((() => {
+          bs && Ws.current && as.current.setNametag(null !== ns && void 0 !== ns ? ns : null)
+        }), [ns, bs]), (0, ks.useEffect)((() => {
+          if (!bs || null === us) return;
+          const ss = as.current,
             {
-              pitch: Ms,
-              radius: qs
-            } = gs.c[ts];
-          if ((0, Fs.d)()) return ss.setOrbit({
-            yaw: Qs + Os,
-            pitch: Ms,
-            radius: qs
+              pitch: Cs,
+              radius: ts
+            } = Os.d[ws];
+          if ((0, hs.b)()) return ss.setOrbit({
+            yaw: us + Hs,
+            pitch: Cs,
+            radius: ts
           }), () => {
-            os === ss && ss.resetCamera()
+            qs === ss && ss.resetCamera()
           };
-          const Ps = performance.now();
-          let as = 0;
-          const Ys = bs => {
-            Hs.current === ss && (ss.setOrbit({
-              yaw: Qs + (bs - Ps) / 6e3 * 2 * Math.PI,
-              pitch: Ms,
-              radius: qs
-            }), as = requestAnimationFrame(Ys))
+          const ks = performance.now();
+          let os = 0;
+          const Es = Ps => {
+            as.current === ss && (ss.setOrbit({
+              yaw: us + (Ps - ks) / 6e3 * 2 * Math.PI,
+              pitch: Cs,
+              radius: ts
+            }), os = requestAnimationFrame(Es))
           };
-          return as = requestAnimationFrame(Ys), () => {
-            cancelAnimationFrame(as), os === ss && ss.resetCamera()
+          return os = requestAnimationFrame(Es), () => {
+            cancelAnimationFrame(os), qs === ss && ss.resetCamera()
           }
-        }), [Is, Qs]), (0, Xs.jsx)("div", {
+        }), [bs, us]), (0, xs.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: Es
+          ref: vs
         })
       })))
   }

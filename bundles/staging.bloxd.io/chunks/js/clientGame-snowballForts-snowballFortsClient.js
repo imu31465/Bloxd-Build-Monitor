@@ -1,309 +1,309 @@
 export const id = 34;
 export const ids = [34];
 export const modules = {
-  39585: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => is,
-      g: () => ts,
-      i: () => os,
-      k: () => Zs,
-      m: () => ds,
-      n: () => Gs,
-      q: () => Ds
+  39694: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ts,
+      d: () => ws,
+      g: () => qs,
+      k: () => As,
+      o: () => Ds,
+      s: () => Xs,
+      u: () => Ms
     });
-    var Ps = qs(36418),
-      as = qs(3841),
-      Ys = qs(3844),
-      bs = qs(10662),
-      gs = qs(1777),
-      vs = qs(39587),
-      Fs = qs(60),
-      zs = qs(74),
-      Xs = qs(1552);
+    var ks = ts(36505),
+      os = ts(3865),
+      Es = ts(3873),
+      Ps = ts(10901),
+      Os = ts(1762),
+      zs = ts(39702),
+      hs = ts(49),
+      ps = ts(66),
+      xs = ts(1516);
 
-    function ds() {
+    function Ds() {
       var ss;
-      return (0, gs.i)(as.g, (0, as.z)()), (0, Xs.jsx)(Xs.Fragment, {
-        children: null === (ss = (0, as.z)()) || void 0 === ss ? void 0 : ss.content
+      return (0, Os.g)(os.i, (0, os.E)()), (0, xs.jsx)(xs.Fragment, {
+        children: null === (ss = (0, os.E)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function os(ss) {
-      var Ms;
+    function qs(ss) {
+      var Cs;
       let {
-        show: qs
+        show: ts
       } = ss;
-      (0, gs.i)(as.g, (0, as.z)());
-      const vs = null === (Ms = (0, as.z)()) || void 0 === Ms ? void 0 : Ms.menu;
-      return (0, Fs.useEffect)((() => {
+      (0, Os.g)(os.i, (0, os.E)());
+      const zs = null === (Cs = (0, os.E)()) || void 0 === Cs ? void 0 : Cs.menu;
+      return (0, hs.useEffect)((() => {
         var ss;
-        qs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ys.o)())
-      }), [qs, vs]), (0, Fs.useEffect)((() => qs ? (0, bs.e)(Ys.x, Ys.c) : void 0), [qs]), (0, Xs.jsx)(Ps.b, {
-        showing: qs,
+        ts || (null === zs || void 0 === zs || null === (ss = zs.onClose) || void 0 === ss || ss.call(zs), (0, Es.p)())
+      }), [ts, zs]), (0, hs.useEffect)((() => ts ? (0, Ps.g)(Es.B, Es.f) : void 0), [ts]), (0, xs.jsx)(ks.b, {
+        showing: ts,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vs || void 0 === vs ? void 0 : vs.content
+        children: null === zs || void 0 === zs ? void 0 : zs.content
       })
     }
-    const Bs = new Map;
+    const fs = new Map;
 
-    function Os(ss) {
-      let Ms = Bs.get(ss);
-      return Ms || (Ms = new vs.c, Bs.set(ss, Ms)), Ms
+    function Hs(ss) {
+      let Cs = fs.get(ss);
+      return Cs || (Cs = new zs.c, fs.set(ss, Cs)), Cs
     }
 
-    function is(ss) {
+    function Ts(ss) {
       let {
-        placement: Ms = "bottom"
+        placement: Cs = "bottom"
       } = ss;
-      const qs = (0, Fs.useRef)(null);
-      return (0, Fs.useLayoutEffect)((() => Os(Ms).claim(qs.current)), [Ms]), (0, Xs.jsx)("div", {
-        ref: qs,
-        id: `clientGameHud-${Ms}`,
+      const ts = (0, hs.useRef)(null);
+      return (0, hs.useLayoutEffect)((() => Hs(Cs).claim(ts.current)), [Cs]), (0, xs.jsx)("div", {
+        ref: ts,
+        id: `clientGameHud-${Cs}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ds(ss) {
-      return (0, vs.e)(Os(ss))
+    function Ms(ss) {
+      return (0, zs.d)(Hs(ss))
     }
 
-    function ts(ss) {
+    function ws(ss) {
       let {
-        children: Ms,
-        placement: qs = "bottom"
+        children: Cs,
+        placement: ts = "bottom"
       } = ss;
-      const Ps = Ds(qs);
-      return Ps ? (0, zs.createPortal)(Ms, Ps) : null
+      const ks = Ms(ts);
+      return ks ? (0, ps.createPortal)(Cs, ks) : null
     }
-    const Gs = new vs.c;
+    const Xs = new zs.c;
 
-    function Zs() {
-      const ss = (0, vs.e)(Gs);
-      return (0, Xs.jsx)("div", {
+    function As() {
+      const ss = (0, zs.d)(Xs);
+      return (0, xs.jsx)("div", {
         className: "ClientGameTopCentre",
         style: null === ss ? void 0 : {
           "--top-hud-floor": `${ss}px`
         },
-        children: (0, Xs.jsx)(is, {
+        children: (0, xs.jsx)(Ts, {
           placement: "topCentre"
         })
       })
     }
   },
-  36418: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys
+  36505: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Es
     });
-    var Ps = qs(5879),
-      as = qs(5881);
+    var ks = ts(5974),
+      os = ts(5982);
 
-    function Ys(ss) {
+    function Es(ss) {
       let {
-        children: Ms,
-        showing: qs,
-        globallyUniqueKey: Ys,
-        alwaysMountChildren: bs = !1,
-        doGameplayStartStopOnShow: gs = !0,
-        keepsMovement: vs = !1
+        children: Cs,
+        showing: ts,
+        globallyUniqueKey: Es,
+        alwaysMountChildren: Ps = !1,
+        doGameplayStartStopOnShow: Os = !0,
+        keepsMovement: zs = !1
       } = ss;
-      return (0, as.c)(!0, qs, Ys, vs), (0, Ps.d)(gs, qs), qs || bs ? Ms : null
+      return (0, os.e)(!0, ts, Es, zs), (0, ks.b)(Os, ts), ts || Ps ? Cs : null
     }
   },
-  36604: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => gs,
-      e: () => vs,
-      g: () => Fs,
-      k: () => zs,
-      o: () => Os
+  36715: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os,
+      e: () => zs,
+      f: () => hs,
+      j: () => ps,
+      l: () => Hs
     });
-    var Ps = qs(60),
-      as = qs(4921),
-      Ys = qs(3933),
-      bs = qs(28);
-    const gs = 8,
-      vs = "InGameHeaderContainer",
-      Fs = "TopRightElements";
+    var ks = ts(49),
+      os = ts(5037),
+      Es = ts(3959),
+      Ps = ts(14);
+    const Os = 8,
+      zs = "InGameHeaderContainer",
+      hs = "TopRightElements";
 
-    function zs(ss) {
-      const [Ms] = (0, as.d)(), [qs, Ys] = (0, Ps.useState)(!1);
-      return (0, Ps.useLayoutEffect)((() => {
+    function ps(ss) {
+      const [Cs] = (0, os.b)(), [ts, Es] = (0, ks.useState)(!1);
+      return (0, ks.useLayoutEffect)((() => {
         if (!ss) return;
-        const Ms = document.querySelector(`.${vs}`),
-          qs = document.querySelector(`.${Fs}`),
-          Ps = () => {
-            const Ps = ss.getBoundingClientRect(),
-              as = Ms ? Ms.getBoundingClientRect().right : 0,
-              bs = qs ? qs.getBoundingClientRect().left : window.innerWidth,
-              vs = Ps.left < as + gs,
-              Fs = Ps.right > bs - gs;
-            Ys(vs || Fs)
+        const Cs = document.querySelector(`.${zs}`),
+          ts = document.querySelector(`.${hs}`),
+          ks = () => {
+            const ks = ss.getBoundingClientRect(),
+              os = Cs ? Cs.getBoundingClientRect().right : 0,
+              Ps = ts ? ts.getBoundingClientRect().left : window.innerWidth,
+              zs = ks.left < os + Os,
+              hs = ks.right > Ps - Os;
+            Es(zs || hs)
           };
-        Ps();
-        const as = new ResizeObserver(Ps);
-        return as.observe(ss), Ms && as.observe(Ms), qs && as.observe(qs), () => {
-          as.disconnect()
+        ks();
+        const os = new ResizeObserver(ks);
+        return os.observe(ss), Cs && os.observe(Cs), ts && os.observe(ts), () => {
+          os.disconnect()
         }
-      }), [ss, Ms]), qs
+      }), [ss, Cs]), ts
     }
-    const Xs = `.InGameUi .${vs}`,
-      ds = [Xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      os = 1e3,
-      Bs = {
+    const xs = `.InGameUi .${zs}`,
+      Ds = [xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      qs = 1e3,
+      fs = {
         top: null,
         bottom: null
       };
 
-    function Os(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
-        qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [as, vs] = (0, Ps.useState)(Bs), Fs = (0, Ps.useRef)(null);
-      return (0, Ps.useLayoutEffect)((() => {
+    function Hs(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
+        ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [os, zs] = (0, ks.useState)(fs), hs = (0, ks.useRef)(null);
+      return (0, ks.useLayoutEffect)((() => {
         if (!ss) return;
-        const Ps = new ResizeObserver((() => {
-          Bs()
+        const ks = new ResizeObserver((() => {
+          fs()
         }));
-        Ps.observe(ss), Ms && Ms !== ss && Ps.observe(Ms);
-        let as = [];
+        ks.observe(ss), Cs && Cs !== ss && ks.observe(Cs);
+        let os = [];
 
-        function zs(ss, Ms) {
-          vs((qs => qs.top === ss && qs.bottom === Ms ? qs : {
+        function ps(ss, Cs) {
+          zs((ts => ts.top === ss && ts.bottom === Cs ? ts : {
             top: ss,
-            bottom: Ms
+            bottom: Cs
           }))
         }
 
-        function Bs() {
-          var Ys, bs, vs;
-          const Fs = ss.getBoundingClientRect(),
-            os = Math.ceil(Fs.bottom),
-            Bs = function() {
-              const ss = ds.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
-              for (const Ms of ss) as.includes(Ms) || Ps.observe(Ms);
-              for (const Ms of as) ss.includes(Ms) || Ps.unobserve(Ms);
-              return as = ss, ss
+        function fs() {
+          var Es, Ps, zs;
+          const hs = ss.getBoundingClientRect(),
+            qs = Math.ceil(hs.bottom),
+            fs = function() {
+              const ss = Ds.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
+              for (const Cs of ss) os.includes(Cs) || ks.observe(Cs);
+              for (const Cs of os) ss.includes(Cs) || ks.unobserve(Cs);
+              return os = ss, ss
             }(),
-            Os = Bs.filter((ss => {
-              const Ms = ss.getBoundingClientRect();
-              return Ms.width > 0 && Ms.height > 0 && Fs.left < Ms.right + gs && Fs.right > Ms.left - gs
+            Hs = fs.filter((ss => {
+              const Cs = ss.getBoundingClientRect();
+              return Cs.width > 0 && Cs.height > 0 && hs.left < Cs.right + Os && hs.right > Cs.left - Os
             }));
-          if (0 === Os.length && !qs) return void zs(null, os);
-          const is = Bs.find((ss => ss.matches(Xs))),
-            Ds = Math.max(null !== (Ys = null === is || void 0 === is ? void 0 : is.getBoundingClientRect().bottom) && void 0 !== Ys ? Ys : 0, ...Os.map((ss => ss.getBoundingClientRect().bottom))),
-            ts = null !== (bs = null === Ms || void 0 === Ms || null === (vs = Ms.offsetParent) || void 0 === vs ? void 0 : vs.getBoundingClientRect().top) && void 0 !== bs ? bs : 0;
-          zs(Math.ceil(Ds + gs / 2) - Math.round(ts), os)
+          if (0 === Hs.length && !ts) return void ps(null, qs);
+          const Ts = fs.find((ss => ss.matches(xs))),
+            Ms = Math.max(null !== (Es = null === Ts || void 0 === Ts ? void 0 : Ts.getBoundingClientRect().bottom) && void 0 !== Es ? Es : 0, ...Hs.map((ss => ss.getBoundingClientRect().bottom))),
+            ws = null !== (Ps = null === Cs || void 0 === Cs || null === (zs = Cs.offsetParent) || void 0 === zs ? void 0 : zs.getBoundingClientRect().top) && void 0 !== Ps ? Ps : 0;
+          ps(Math.ceil(Ms + Os / 2) - Math.round(ws), qs)
         }
-        Fs.current = Bs;
-        const Os = setInterval(Bs, os);
-        Bs(), window.addEventListener("resize", Bs);
-        const is = (0, bs.o)(Ys.c, Bs);
+        hs.current = fs;
+        const Hs = setInterval(fs, qs);
+        fs(), window.addEventListener("resize", fs);
+        const Ts = (0, Ps.l)(Es.g, fs);
         return () => {
-          Fs.current = null, Ps.disconnect(), clearInterval(Os), window.removeEventListener("resize", Bs), is()
+          hs.current = null, ks.disconnect(), clearInterval(Hs), window.removeEventListener("resize", fs), Ts()
         }
-      }), [ss, Ms, qs]), (0, Ps.useLayoutEffect)((() => {
+      }), [ss, Cs, ts]), (0, ks.useLayoutEffect)((() => {
         var ss;
-        null === (ss = Fs.current) || void 0 === ss || ss.call(Fs)
-      }), [as.top]), as
+        null === (ss = hs.current) || void 0 === ss || ss.call(hs)
+      }), [os.top]), os
     }
   },
-  39622: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => bs,
-      h: () => as,
-      l: () => Ys
+  39738: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ps,
+      i: () => os,
+      l: () => Es
     });
-    var Ps = qs(60);
+    var ks = ts(49);
 
-    function as(ss) {
-      return gs(ss, vs)
+    function os(ss) {
+      return Os(ss, zs)
     }
 
-    function Ys(ss) {
-      return gs(ss, Fs)
+    function Es(ss) {
+      return Os(ss, hs)
     }
 
-    function bs(ss) {
+    function Ps(ss) {
       return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
     }
 
-    function gs(ss, Ms) {
-      const [, qs] = (0, Ps.useState)(null);
-      return (0, Ps.useEffect)((() => {
+    function Os(ss, Cs) {
+      const [, ts] = (0, ks.useState)(null);
+      return (0, ks.useEffect)((() => {
         if (0 === ss) return;
-        const Ps = window.setInterval((() => {
-          const Ps = Ms(ss);
-          qs((Ms => (null === Ms || void 0 === Ms ? void 0 : Ms.endsAt) === ss && Ms.value === Ps ? Ms : {
+        const ks = window.setInterval((() => {
+          const ks = Cs(ss);
+          ts((Cs => (null === Cs || void 0 === Cs ? void 0 : Cs.endsAt) === ss && Cs.value === ks ? Cs : {
             endsAt: ss,
-            value: Ps
+            value: ks
           }))
         }), 250);
         return () => {
-          window.clearInterval(Ps)
+          window.clearInterval(ks)
         }
-      }), [ss, Ms]), Ms(ss)
+      }), [ss, Cs]), Cs(ss)
     }
 
-    function vs(ss) {
+    function zs(ss) {
       return (ss - performance.now()) / 1e3
     }
 
-    function Fs(ss) {
-      return Math.max(0, Math.ceil(vs(ss)))
+    function hs(ss) {
+      return Math.max(0, Math.ceil(zs(ss)))
     }
   },
-  10662: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys,
-      e: () => as
+  10901: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es,
+      g: () => os
     });
-    let Ps = null;
-    const as = function(ss) {
-        const Ms = {
+    let ks = null;
+    const os = function(ss) {
+        const Cs = {
           cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Ps = Ms, () => {
-          Ps === Ms && (Ps = null)
+        return ks = Cs, () => {
+          ks === Cs && (ks = null)
         }
       },
-      Ys = () => {
+      Es = () => {
         var ss;
-        return null !== (ss = Ps) && void 0 !== ss && ss.canCycle() ? Ps.cycle : null
+        return null !== (ss = ks) && void 0 !== ss && ss.canCycle() ? ks.cycle : null
       }
   },
-  41594: (ss, Ms, qs) => {
-    function Ps(ss, Ms, qs) {
-      var Ps;
+  41683: (ss, Cs, ts) => {
+    function ks(ss, Cs, ts) {
+      var ks;
       const {
-        width: as,
-        height: Ys
-      } = qs, bs = null !== (Ps = ss.text) && void 0 !== Ps ? Ps : ss, gs = (bs.x / 100 - .5) * as, vs = (bs.y / 100 - .5) * Ys, Fs = as / 2 - Ms.x;
-      if (null !== ss.text && Math.abs(gs) <= Fs && vs >= Ms.top - Ys / 2 && vs <= Ys / 2 - Ms.bottom) return {
-        x: bs.x,
-        y: bs.y
+        width: os,
+        height: Es
+      } = ts, Ps = null !== (ks = ss.text) && void 0 !== ks ? ks : ss, Os = (Ps.x / 100 - .5) * os, zs = (Ps.y / 100 - .5) * Es, hs = os / 2 - Cs.x;
+      if (null !== ss.text && Math.abs(Os) <= hs && zs >= Cs.top - Es / 2 && zs <= Es / 2 - Cs.bottom) return {
+        x: Ps.x,
+        y: Ps.y
       };
-      const zs = Math.min(0 === gs ? 1 / 0 : Fs / Math.abs(gs), vs > 0 ? (Ys / 2 - Ms.bottom) / vs : vs < 0 ? (Ms.top - Ys / 2) / vs : 1 / 0);
-      return !Number.isFinite(zs) || zs < 0 ? {
+      const ps = Math.min(0 === Os ? 1 / 0 : hs / Math.abs(Os), zs > 0 ? (Es / 2 - Cs.bottom) / zs : zs < 0 ? (Cs.top - Es / 2) / zs : 1 / 0);
+      return !Number.isFinite(ps) || ps < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + gs * zs / as * 100,
-        y: 50 + vs * zs / Ys * 100
+        x: 50 + Os * ps / os * 100,
+        y: 50 + zs * ps / Es * 100
       }
     }
-    qs.d(Ms, {
-      e: () => Ps
+    ts.d(Cs, {
+      b: () => ks
     })
   },
-  39587: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      e: () => Ys
+  39702: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => os,
+      d: () => Es
     });
-    var Ps = qs(60);
-    class as {
+    var ks = ts(49);
+    class os {
       constructor() {
         this.value = null, this.listeners = new Set
       }
@@ -328,37 +328,37 @@ export const modules = {
       }
     }
 
-    function Ys(ss) {
-      const [Ms, qs] = (0, Ps.useState)((() => ss.get()));
-      return (0, Ps.useEffect)((() => (qs(ss.get()), ss.subscribe((() => {
-        qs(ss.get())
-      })))), [ss]), Ms
+    function Es(ss) {
+      const [Cs, ts] = (0, ks.useState)((() => ss.get()));
+      return (0, ks.useEffect)((() => (ts(ss.get()), ss.subscribe((() => {
+        ts(ss.get())
+      })))), [ss]), Cs
     }
   },
-  41551: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => bs,
-      g: () => Ys
+  41629: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Ps,
+      f: () => Es
     });
-    const Ps = new WeakMap;
+    const ks = new WeakMap;
 
-    function as(ss) {
-      let Ms = Ps.get(ss);
-      return Ms || (Ms = {
+    function os(ss) {
+      let Cs = ks.get(ss);
+      return Cs || (Cs = {
         hidden: ss.hidden,
         x: NaN,
         y: NaN
-      }, Ps.set(ss, Ms)), Ms
+      }, ks.set(ss, Cs)), Cs
     }
 
-    function Ys(ss, Ms) {
-      const qs = as(ss);
-      qs.hidden !== Ms && (qs.hidden = Ms, ss.hidden = Ms)
+    function Es(ss, Cs) {
+      const ts = os(ss);
+      ts.hidden !== Cs && (ts.hidden = Cs, ss.hidden = Cs)
     }
 
-    function bs(ss, Ms, qs) {
-      const Ps = as(ss);
-      Ps.x === Ms && Ps.y === qs || (Ps.x = Ms, Ps.y = qs, ss.style.translate = `${Ms}vw ${qs}vh`)
+    function Ps(ss, Cs, ts) {
+      const ks = os(ss);
+      ks.x === Cs && ks.y === ts || (ks.x = Cs, ks.y = ts, ss.style.translate = `${Cs}vw ${ts}vh`)
     }
   }
 };

@@ -1,325 +1,325 @@
 export const id = 160;
 export const ids = [160];
 export const modules = {
-  36248: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => gs,
-      f: () => bs
+  36315: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Os,
+      d: () => Ps
     });
-    var Ps = qs(951),
-      as = qs(821),
-      Ys = qs(36251);
+    var ks = ts(870),
+      os = ts(758),
+      Es = ts(36321);
 
-    function bs() {
-      var ss, Ms, qs;
-      return null !== (ss = (0, Ps.j)(null !== (Ms = null === (qs = (0, as.l)()) || void 0 === qs ? void 0 : qs.renderer) && void 0 !== Ms ? Ms : null, (0, as.j)())) && void 0 !== ss ? ss : "unknown"
+    function Ps() {
+      var ss, Cs, ts;
+      return null !== (ss = (0, ks.h)(null !== (Cs = null === (ts = (0, os.n)()) || void 0 === ts ? void 0 : ts.renderer) && void 0 !== Cs ? Cs : null, (0, os.k)())) && void 0 !== ss ? ss : "unknown"
     }
 
-    function gs(ss, Ms, qs, Ps, as) {
-      const bs = null === Ms ? "untimed" : `${Math.round(Ms)} ms`;
-      return `frames stalled, ${qs}, gpu ${(0,Ys.b)(as)}, blocking ${bs}, drawn ${Math.round(ss)} ms apart, timers ${Ps.timers}, timer gap ${Math.round(Ps.longestGapMs)} ms`
+    function Os(ss, Cs, ts, ks, os) {
+      const Ps = null === Cs ? "untimed" : `${Math.round(Cs)} ms`;
+      return `frames stalled, ${ts}, gpu ${(0,Es.c)(os)}, blocking ${Ps}, drawn ${Math.round(ss)} ms apart, timers ${ks.timers}, timer gap ${Math.round(ks.longestGapMs)} ms`
     }
   },
-  39015: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => vs
+  39173: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => zs
     });
-    var Ps = qs(10910),
-      as = qs(8188),
-      Ys = qs(39019);
-    const bs = {
+    var ks = ts(11156),
+      os = ts(8403),
+      Es = ts(39182);
+    const Ps = {
         seat: "seat_timeout",
         socket_unopened: "socket_timeout_unopened",
         socket: "socket_timeout"
       },
-      gs = {
+      Os = {
         seat: "seat_lost",
         socket_unopened: "socket_unopened",
         socket: "socket_closed"
       };
 
-    function vs(ss, Ms) {
-      if (ss instanceof as.d) return {
-        at: bs[Ms],
+    function zs(ss, Cs) {
+      if (ss instanceof os.d) return {
+        at: Ps[Cs],
         code: 0
       };
-      const qs = (0, Ps.f)(ss),
-        vs = "number" === typeof qs ? qs : 0;
-      return null !== (0, Ys.d)(vs).name ? {
+      const ts = (0, ks.i)(ss),
+        zs = "number" === typeof ts ? ts : 0;
+      return null !== (0, Es.c)(zs).name ? {
         at: "refused",
-        code: vs
+        code: zs
       } : {
-        at: gs[Ms],
-        code: vs
+        at: Os[Cs],
+        code: zs
       }
     }
   },
-  10910: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys,
-      c: () => vs,
-      f: () => bs,
-      g: () => zs,
-      h: () => Xs,
-      k: () => os,
-      m: () => ds
+  11156: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Es,
+      f: () => zs,
+      i: () => Ps,
+      m: () => ps,
+      o: () => xs,
+      s: () => qs,
+      v: () => Ds
     });
-    var Ps = qs(902),
-      as = qs(5949);
+    var ks = ts(831),
+      os = ts(6071);
 
-    function Ys(ss) {
-      return bs(ss) === Ps.b.gameOrPluginOnPlayerAuthRejected.code
+    function Es(ss) {
+      return Ps(ss) === ks.b.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function bs(ss) {
+    function Ps(ss) {
       return "object" === typeof ss && null !== ss ? ss.code : void 0
     }
-    const gs = new Set([Ps.b.failedConnectionArgs.code, Ps.b.failedConnectionArgs2.code, Ps.b.failedConnectionArgs4.code, Ps.b.failedConnectionArgs5.code]);
+    const Os = new Set([ks.b.failedConnectionArgs.code, ks.b.failedConnectionArgs2.code, ks.b.failedConnectionArgs4.code, ks.b.failedConnectionArgs5.code]);
 
-    function vs(ss) {
-      return "refused" === (null === ss || void 0 === ss ? void 0 : ss.at) && gs.has(ss.code)
+    function zs(ss) {
+      return "refused" === (null === ss || void 0 === ss ? void 0 : ss.at) && Os.has(ss.code)
     }
-    let Fs = 0;
+    let hs = 0;
 
-    function zs() {
-      return Fs++, 1 === Fs ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function Xs(ss) {
-      var Ms;
-      return null !== (Ms = Object.keys(as.d).find((Ms => as.d[Ms] === ss))) && void 0 !== Ms ? Ms : null
+    function ps() {
+      return hs++, 1 === hs ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function ds(ss) {
+    function xs(ss) {
+      var Cs;
+      return null !== (Cs = Object.keys(os.e).find((Cs => os.e[Cs] === ss))) && void 0 !== Cs ? Cs : null
+    }
+
+    function Ds(ss) {
       return "notWhitelisted" === ss ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
     }
-    const os = {
+    const qs = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  36251: (ss, Ms, qs) => {
-    function Ps(ss) {
+  36321: (ss, Cs, ts) => {
+    function ks(ss) {
       return String(ss).replace(/\d/g, (ss => String.fromCharCode(97 + Number(ss))))
     }
-    qs.d(Ms, {
-      b: () => Ps
+    ts.d(Cs, {
+      c: () => ks
     })
   },
-  39019: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ys,
-      d: () => vs,
-      g: () => bs,
-      k: () => as
+  39182: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Es,
+      c: () => zs,
+      d: () => Ps,
+      e: () => os
     });
-    var Ps = qs(902);
+    var ks = ts(831);
 
-    function as(ss) {
-      const Ms = ss.endsWith(Ps.m);
+    function os(ss) {
+      const Cs = ss.endsWith(ks.l);
       return {
-        text: (Ms ? ss.slice(0, -Ps.m.length) : ss) || null,
-        dropsCache: Ms
+        text: (Cs ? ss.slice(0, -ks.l.length) : ss) || null,
+        dropsCache: Cs
       }
     }
-    const Ys = "Either your internet isn't working or this is a bug.";
+    const Es = "Either your internet isn't working or this is a bug.";
 
-    function bs(ss, Ms) {
-      const qs = vs(ss);
-      return null !== qs.name && "" === Ps.b[qs.name].text && null !== Ms ? Ms : qs.reason
+    function Ps(ss, Cs) {
+      const ts = zs(ss);
+      return null !== ts.name && "" === ks.b[ts.name].text && null !== Cs ? Cs : ts.reason
     }
-    const gs = "You were removed from the game.";
+    const Os = "You were removed from the game.";
 
-    function vs(ss) {
-      var Ms;
-      let qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const as = null !== (Ms = Object.keys(Ps.b).find((Ms => Ps.b[Ms].code === ss))) && void 0 !== Ms ? Ms : null;
-      if (null === as) return {
+    function zs(ss) {
+      var Cs;
+      let ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const os = null !== (Cs = Object.keys(ks.b).find((Cs => ks.b[Cs].code === ss))) && void 0 !== Cs ? Cs : null;
+      if (null === os) return {
         code: ss,
-        name: as,
-        reason: null !== qs && void 0 !== qs ? qs : `${Ys}\nCode: ${ss}`,
+        name: os,
+        reason: null !== ts && void 0 !== ts ? ts : `${Es}\nCode: ${ss}`,
         canReconnect: !1,
         automaticallyReconnect: !1,
         requiresRefresh: !1
       };
       const {
-        text: bs,
-        canReconnect: vs = !1
-      } = Ps.b[as], Fs = ss === Ps.b.outdatedVersion.code || ss === Ps.b.loadRecaptchaError.code;
+        text: Ps,
+        canReconnect: zs = !1
+      } = ks.b[os], hs = ss === ks.b.outdatedVersion.code || ss === ks.b.loadRecaptchaError.code;
       return {
         code: ss,
-        name: as,
-        reason: "" !== bs ? bs : null !== qs && void 0 !== qs ? qs : ss === Ps.b.gameOrPluginKick.code ? gs : `Code: ${ss}`,
-        canReconnect: vs,
-        automaticallyReconnect: ss === Ps.b.customGameUpdated.code || ss === Ps.b.duplicateLobbyNameError.code,
-        requiresRefresh: Fs
+        name: os,
+        reason: "" !== Ps ? Ps : null !== ts && void 0 !== ts ? ts : ss === ks.b.gameOrPluginKick.code ? Os : `Code: ${ss}`,
+        canReconnect: zs,
+        automaticallyReconnect: ss === ks.b.customGameUpdated.code || ss === ks.b.duplicateLobbyNameError.code,
+        requiresRefresh: hs
       }
     }
   },
-  38966: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps,
-      c: () => zs,
-      g: () => bs,
-      h: () => as,
-      i: () => gs,
-      m: () => Fs
+  39123: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => ks,
+      c: () => ps,
+      g: () => Ps,
+      k: () => os,
+      n: () => Os,
+      o: () => hs
     });
-    class Ps extends Error {
+    class ks extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function as(ss) {
+    function os(ss) {
       return ss instanceof RangeError && /call stack/i.test(ss.message) || ss instanceof Error && "InternalError" === ss.name && /recursion/i.test(ss.message)
     }
-    const Ys = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const Es = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function bs(ss) {
-      var Ms;
-      return ss instanceof WebAssembly.RuntimeError || ss instanceof Ps || as(ss) && Ys.test(null !== (Ms = ss.stack) && void 0 !== Ms ? Ms : "")
+    function Ps(ss) {
+      var Cs;
+      return ss instanceof WebAssembly.RuntimeError || ss instanceof ks || os(ss) && Es.test(null !== (Cs = ss.stack) && void 0 !== Cs ? Cs : "")
     }
 
-    function gs(ss, Ms) {
-      if (bs(ss)) throw ss;
-      console.error(Ms, ss)
+    function Os(ss, Cs) {
+      if (Ps(ss)) throw ss;
+      console.error(Cs, ss)
     }
 
-    function vs(ss, Ms, qs, as, Ys) {
-      if (Ms % as !== 0 || Ms + qs > ss.byteLength) throw new Ps(`${Ys}: ${qs} bytes at ${Ms}, ${as}-aligned, outside ${ss.byteLength} bytes of memory`)
+    function zs(ss, Cs, ts, os, Es) {
+      if (Cs % os !== 0 || Cs + ts > ss.byteLength) throw new ks(`${Es}: ${ts} bytes at ${Cs}, ${os}-aligned, outside ${ss.byteLength} bytes of memory`)
     }
 
-    function Fs(ss, Ms, qs, Ps, as) {
-      return 0 === qs ? null : (vs(Ms, qs, Ps * ss.BYTES_PER_ELEMENT, ss.BYTES_PER_ELEMENT, as), new ss(Ms, qs, Ps))
+    function hs(ss, Cs, ts, ks, os) {
+      return 0 === ts ? null : (zs(Cs, ts, ks * ss.BYTES_PER_ELEMENT, ss.BYTES_PER_ELEMENT, os), new ss(Cs, ts, ks))
     }
 
-    function zs(ss, Ms, qs, Ps, as) {
-      return 0 === Ms ? null : (vs(ss, Ms, qs, Ps, as), new DataView(ss, Ms, qs))
+    function ps(ss, Cs, ts, ks, os) {
+      return 0 === Cs ? null : (zs(ss, Cs, ts, ks, os), new DataView(ss, Cs, ts))
     }
   },
-  38892: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      C: () => YM,
-      D: () => gM,
-      G: () => MM,
-      J: () => XM,
-      K: () => zM,
-      M: () => vM,
-      N: () => oM,
-      Q: () => BM,
-      R: () => cM,
-      U: () => dM,
-      X: () => FM,
-      Y: () => OM,
-      _: () => Ls,
-      ab: () => tM,
-      cb: () => UM,
-      d: () => ks,
-      e: () => SM,
-      gb: () => Ts,
-      h: () => nM,
-      ib: () => ls,
-      j: () => ZM,
-      m: () => EM,
-      p: () => DM,
-      s: () => WM,
-      u: () => QM,
-      y: () => KM
+  39044: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      A: () => xC,
+      E: () => pC,
+      H: () => zC,
+      L: () => qC,
+      N: () => fC,
+      P: () => VC,
+      S: () => DC,
+      V: () => hC,
+      W: () => HC,
+      Y: () => Rs,
+      _: () => XC,
+      b: () => cs,
+      cb: () => uC,
+      d: () => GC,
+      e: () => bC,
+      g: () => SC,
+      gb: () => Ls,
+      j: () => lC,
+      jb: () => gs,
+      l: () => wC,
+      m: () => vC,
+      n: () => nC,
+      r: () => BC,
+      u: () => EC,
+      v: () => OC,
+      y: () => CC
     });
-    var Ps = qs(436),
-      as = qs(948),
-      Ys = qs(951),
-      bs = qs(25),
-      gs = qs(4321),
-      vs = qs(1087),
-      Fs = qs(5866),
-      zs = qs(4436),
-      Xs = qs(4478),
-      ds = qs(90),
-      os = qs(830),
-      Bs = qs(1014),
-      Os = qs(36),
-      is = qs(1011),
-      Ds = qs(808),
-      ts = qs(1037),
-      Gs = qs(1133),
-      Zs = qs(1003),
-      Us = qs(821),
-      Qs = qs(813),
-      Ws = qs(6512),
-      Es = qs(38894),
-      cs = qs(1191),
-      Ss = qs(38896),
-      ps = qs(38905),
-      Hs = qs(36361),
-      Ks = qs(38910),
-      ns = qs(38913);
-    const Is = "bloxd-webgpuOffAfterLoss",
-      ks = "context:webgl",
-      xs = "probe:threw";
+    var ks = ts(392),
+      os = ts(866),
+      Es = ts(870),
+      Ps = ts(12),
+      Os = ts(4391),
+      zs = ts(1034),
+      hs = ts(5955),
+      ps = ts(4533),
+      xs = ts(4562),
+      Ds = ts(91),
+      qs = ts(763),
+      fs = ts(957),
+      Hs = ts(21),
+      Ts = ts(955),
+      Ms = ts(746),
+      ws = ts(978),
+      Xs = ts(1101),
+      As = ts(943),
+      Ss = ts(758),
+      us = ts(752),
+      ns = ts(6665),
+      vs = ts(39049),
+      ls = ts(1170),
+      Vs = ts(39055),
+      Gs = ts(39062),
+      as = ts(36444),
+      Fs = ts(39064),
+      Bs = ts(39070);
+    const bs = "bloxd-webgpuOffAfterLoss",
+      cs = "context:webgl",
+      Ks = "probe:threw";
 
-    function Ls(ss) {
+    function Rs(ss) {
       return ss.includes("Web page caused context loss and was blocked")
     }
 
-    function Ts() {
+    function Ls() {
       const ss = document.createElement("canvas");
-      let Ms = "";
+      let Cs = "";
       ss.addEventListener("webglcontextcreationerror", (ss => {
-        Ms = ss.statusMessage
+        Cs = ss.statusMessage
       }));
       try {
-        var qs, Ps;
-        null === (qs = ss.getContext("webgl")) || void 0 === qs || null === (Ps = qs.getExtension("WEBGL_lose_context")) || void 0 === Ps || Ps.loseContext()
-      } catch (as) {
-        return String(as)
+        var ts, ks;
+        null === (ts = ss.getContext("webgl")) || void 0 === ts || null === (ks = ts.getExtension("WEBGL_lose_context")) || void 0 === ks || ks.loseContext()
+      } catch (os) {
+        return String(os)
       }
-      return Ms
+      return Cs
     }
 
-    function ls(ss) {
-      let Ms;
+    function gs(ss) {
+      let Cs;
       try {
-        Ms = ss.getContext("webgl", {
-          powerPreference: Us.c
+        Cs = ss.getContext("webgl", {
+          powerPreference: Ss.d
         })
       } catch {
-        Ms = null
+        Cs = null
       }
-      if (null === Ms) return null;
-      let qs = null;
+      if (null === Cs) return null;
+      let ts = null;
       try {
-        const ss = Ms.getParameter(Ms.MAX_TEXTURE_SIZE);
-        qs = "number" === typeof ss && ss > 0 ? ss : null
+        const ss = Cs.getParameter(Cs.MAX_TEXTURE_SIZE);
+        ts = "number" === typeof ss && ss > 0 ? ss : null
       } catch {
-        qs = null
+        ts = null
       }
       try {
-        var Ps;
-        null === (Ps = Ms.getExtension("WEBGL_lose_context")) || void 0 === Ps || Ps.loseContext()
+        var ks;
+        null === (ks = Cs.getExtension("WEBGL_lose_context")) || void 0 === ks || ks.loseContext()
       } catch {}
-      return qs
+      return ts
     }
-    const As = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]);
+    const Us = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]);
 
-    function fs() {
-      return "ios" === (0, ds.getOperatingSystem)() ? "ios" : "other"
+    function ys() {
+      return "ios" === (0, Ds.getOperatingSystem)() ? "ios" : "other"
     }
-    const Rs = "mali_valhall",
-      ys = "mali_bifrost";
-    const Cs = new Set(["nvidia_pre_turing"]),
-      es = new Set(["intel_gen7_8"]),
-      hs = new Set(["intel_gen11"]);
-    const Ns = new Set(["powervr_rogue"]);
+    const Ws = "mali_valhall",
+      is = "mali_bifrost";
+    const rs = new Set(["nvidia_pre_turing"]),
+      Zs = new Set(["intel_gen7_8"]),
+      Qs = new Set(["intel_gen11"]);
+    const Is = new Set(["powervr_rogue"]);
 
-    function us(ss, Ms, qs) {
-      return As.has(ss) ? "android_arm" === ss && Ms === ys ? "bifrost_webgl2" : "android_arm" === ss && Ms === Rs && "mobileAndroid" !== qs ? "webgpu_default" : "webgl_default" : null
+    function Ys(ss, Cs, ts) {
+      return Us.has(ss) ? "android_arm" === ss && Cs === is ? "bifrost_webgl2" : "android_arm" === ss && Cs === Ws && "mobileAndroid" !== ts ? "webgpu_default" : "webgl_default" : null
     }
 
-    function Vs(ss) {
+    function ds(ss) {
       return function(ss) {
         try {
           return ss()
@@ -327,105 +327,105 @@ export const modules = {
           return null
         }
       }((() => {
-        var Ms, qs, Ps, bs;
-        const gs = null !== (Ms = null === (qs = ss.info) || void 0 === qs ? void 0 : qs.vendor) && void 0 !== Ms ? Ms : "";
-        return "windows" === (0, ds.getOperatingSystem)() && "" !== gs && "intel" !== (0, ds.normaliseGpuVendor)(gs) ? null : ((0, ds.seedGpuVendor)(gs), (0, Gs.d)() ? "webgl_default" : us((0, as.i)(), function(ss, Ms, qs) {
-          return qs !== ys || "" !== ss && !(0, Ys.l)(ss, ys) ? (0, Ys.f)(ss, Ms) : ys
-        }(gs, null !== (Ps = null === (bs = ss.info) || void 0 === bs ? void 0 : bs.architecture) && void 0 !== Ps ? Ps : "", (0, Ys.m)()), os.siteUsed))
+        var Cs, ts, ks, Ps;
+        const Os = null !== (Cs = null === (ts = ss.info) || void 0 === ts ? void 0 : ts.vendor) && void 0 !== Cs ? Cs : "";
+        return "windows" === (0, Ds.getOperatingSystem)() && "" !== Os && "intel" !== (0, Ds.normaliseGpuVendor)(Os) ? null : ((0, Ds.seedGpuVendor)(Os), (0, Xs.f)() ? "webgl_default" : Ys((0, os.f)(), function(ss, Cs, ts) {
+          return ts !== is || "" !== ss && !(0, Es.k)(ss, is) ? (0, Es.d)(ss, Cs) : is
+        }(Os, null !== (ks = null === (Ps = ss.info) || void 0 === Ps ? void 0 : Ps.architecture) && void 0 !== ks ? ks : "", (0, Es.o)()), qs.siteUsed))
       }))
     }
 
-    function ws() {
+    function es() {
       var ss;
       return {
         gpu: null !== (ss = navigator.gpu) && void 0 !== ss ? ss : null,
-        webgl2: Ks.f,
+        webgl2: Fs.h,
         webgl1: () => function(ss) {
-          let Ms, qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Es.b;
+          let Cs, ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vs.e;
           try {
-            Ms = ss.getContext("webgl")
+            Cs = ss.getContext("webgl")
           } catch {
-            Ms = null
+            Cs = null
           }
-          if (null === Ms) return [ks];
-          const Ps = [];
+          if (null === Cs) return [cs];
+          const ks = [];
           try {
-            for (const as of qs.extensions) null === Ms.getExtension(as) && Ps.push(as);
-            for (const [as, Ys] of Object.entries(qs.limits)) {
-              const ss = Ms[as],
-                qs = "number" === typeof ss ? Ms.getParameter(ss) : null;
-              ("number" !== typeof qs || qs < Ys) && Ps.push(`limit:${as}`)
+            for (const os of ts.extensions) null === Cs.getExtension(os) && ks.push(os);
+            for (const [os, Es] of Object.entries(ts.limits)) {
+              const ss = Cs[os],
+                ts = "number" === typeof ss ? Cs.getParameter(ss) : null;
+              ("number" !== typeof ts || ts < Es) && ks.push(`limit:${os}`)
             }
-            const ss = Ms.getShaderPrecisionFormat(Ms.VERTEX_SHADER, Ms.HIGH_FLOAT);
-            (null === ss || ss.precision < qs.vertexHighFloatBits) && Ps.push("precision:vertex_high_float")
+            const ss = Cs.getShaderPrecisionFormat(Cs.VERTEX_SHADER, Cs.HIGH_FLOAT);
+            (null === ss || ss.precision < ts.vertexHighFloatBits) && ks.push("precision:vertex_high_float")
           } catch {
-            Ps.push(xs)
+            ks.push(Ks)
           }
           try {
-            var as;
-            null === (as = Ms.getExtension("WEBGL_lose_context")) || void 0 === as || as.loseContext()
+            var os;
+            null === (os = Cs.getExtension("WEBGL_lose_context")) || void 0 === os || os.loseContext()
           } catch {}
-          return Ps
+          return ks
         }(document.createElement("canvas")),
-        webgl1First: () => ms((() => function(ss, Ms) {
+        webgl1First: () => ms((() => function(ss, Cs) {
           if ("chrome_os" !== ss) return !1;
-          const qs = Ms();
-          return null !== qs && Ns.has((0, Ys.h)(qs.vendor, qs.renderer))
-        }((0, ds.getOperatingSystem)(), Us.z))),
-        offAfterLoss: ss => ms((() => ss ? (0, is.C)() : bs.d.isWebGpuOffAfterLoss())),
-        fewWasmMemories: Zs.g,
-        oldIntelDriver: ss => ms((() => (0, Ds.n)(ss))),
-        intelGen9: ss => ms((() => (0, Ds.y)(ss))),
+          const ts = Cs();
+          return null !== ts && Is.has((0, Es.e)(ts.vendor, ts.renderer))
+        }((0, Ds.getOperatingSystem)(), Ss.A))),
+        offAfterLoss: ss => ms((() => ss ? (0, Ts.N)() : Ps.c.isWebGpuOffAfterLoss())),
+        fewWasmMemories: As.e,
+        oldIntelDriver: ss => ms((() => (0, Ms.m)(ss))),
+        intelGen9: ss => ms((() => (0, Ms.y)(ss))),
         storeIntelGen9Verdict: ss => {
-          Os.h.setItem(Ds.R, ss)
+          Hs.i.setItem(Ms.R, ss)
         },
-        gpuClassWebGlArm: Vs,
+        gpuClassWebGlArm: ds,
         storeGpuClassVerdict: ss => {
-          Os.h.setItem(Ds.P, ss)
+          Hs.i.setItem(Ms.N, ss)
         },
-        gpuClassOnWebGl: ss => (0, ts.e)(ss),
+        gpuClassOnWebGl: ss => (0, ws.b)(ss),
         webGlDefaultFamily: ss => {
-          var Ms;
-          const qs = (0, Ys.f)(ss.vendor, ss.architecture);
-          return function(ss, Ms) {
-            return es.has(Ms) || "chrome_os" === ss && hs.has(Ms)
-          }(null !== (Ms = (0, ds.pageOperatingSystem)()) && void 0 !== Ms ? Ms : "other", qs)
+          var Cs;
+          const ts = (0, Es.d)(ss.vendor, ss.architecture);
+          return function(ss, Cs) {
+            return Zs.has(Cs) || "chrome_os" === ss && Qs.has(Cs)
+          }(null !== (Cs = (0, Ds.pageOperatingSystem)()) && void 0 !== Cs ? Cs : "other", ts)
         },
         storeWebGlDefaultFamilyVerdict: ss => {
-          Os.h.setItem(Ds.V, ss)
+          Hs.i.setItem(Ms.Y, ss)
         },
-        override: () => rs(),
+        override: () => Ns(),
         claimed: () => {
-          const ss = sM((0, vs.j)());
-          return "webgpu" === ss && (0, Gs.d)() ? null : ss
+          const ss = sC((0, zs.n)());
+          return "webgpu" === ss && (0, Xs.f)() ? null : ss
         },
         webGpuSetting: () => {
-          if ((0, Gs.d)()) return null;
-          const ss = Os.h.getItem(Ps.uc);
+          if ((0, Xs.f)()) return null;
+          const ss = Hs.i.getItem(ks.xc);
           return "boolean" === typeof ss ? ss : null
         },
-        heldBack: () => ts.h,
+        heldBack: () => ws.f,
         storeHoldbackSpared: ss => {
-          Os.h.setItem(Ds.K, ss)
+          Hs.i.setItem(Ms.I, ss)
         },
-        intelGen9OnWebGl: () => ts.j,
-        WB: () => ms((() => (0, Xs.f)(ds.featureFlags.settings.canUseShaderPacks))),
-        windows: () => ms((() => "windows" === (0, ds.getOperatingSystem)())),
-        defaultCompatibility: Hs.d
+        intelGen9OnWebGl: () => ws.j,
+        Wf: () => ms((() => (0, xs.f)(Ds.featureFlags.settings.canUseShaderPacks))),
+        windows: () => ms((() => "windows" === (0, Ds.getOperatingSystem)())),
+        defaultCompatibility: as.b
       }
     }
 
-    function rs() {
+    function Ns() {
       let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if ((0, gs.r)("render") && "webgl1" === (0, gs.n)("renderer")) return "webgl1";
-      const Ms = [() => new URLSearchParams(window.location.search).get(zs.c), () => Os.h.getItem(zs.d), () => {
-        const Ms = localStorage.getItem(Is);
-        return null !== Ms && ss && localStorage.removeItem(Is), "1" === Ms ? "webgl2" : null
+      if ((0, Os.p)("render") && "webgl1" === (0, Os.l)("renderer")) return "webgl1";
+      const Cs = [() => new URLSearchParams(window.location.search).get(ps.d), () => Hs.i.getItem(ps.e), () => {
+        const Cs = localStorage.getItem(bs);
+        return null !== Cs && ss && localStorage.removeItem(bs), "1" === Cs ? "webgl2" : null
       }];
-      for (const qs of Ms) {
+      for (const ts of Cs) {
         let ss = null;
         try {
-          ss = sM(qs())
+          ss = sC(ts())
         } catch {}
         if (null !== ss) return ss
       }
@@ -440,320 +440,320 @@ export const modules = {
       }
     }
 
-    function sM(ss) {
+    function sC(ss) {
       return "lite" === ss ? "webgpu" : "webgl2" === ss || "babylon" === ss ? "webgl" : null
     }
 
-    function MM(ss) {
+    function CC(ss) {
       return "none" === ss || "compatibility_mode" === ss
     }
-    async function qM() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ws();
-      const Ms = await async function(ss) {
-        const Ms = aM(ss),
+    async function tC() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : es();
+      const Cs = await async function(ss) {
+        const Cs = oC(ss),
           {
-            source: qs
-          } = Ms,
-          Ps = !Ms.asked,
-          as = "gpu" in Ms && Ms.heldBack,
-          bs = function(ss) {
-            let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            return as && !MM(ss) ? {
+            source: ts
+          } = Cs,
+          ks = !Cs.asked,
+          os = "gpu" in Cs && Cs.heldBack,
+          Ps = function(ss) {
+            let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            return os && !CC(ss) ? {
               reason: "webgl_holdback",
               adapter: null,
-              source: qs
+              source: ts
             } : {
               reason: ss,
-              adapter: Ms,
-              source: qs
+              adapter: Cs,
+              source: ts
             }
           };
-        if (!("gpu" in Ms)) return bs(Ms.refused);
-        let gs;
+        if (!("gpu" in Cs)) return Ps(Cs.refused);
+        let Os;
         try {
-          gs = await (0, cs.l)((0, Qs.q)(Ms.gpu, {
-            compatibility: PM(ss, Ms)
-          }), pM, `requestAdapter didn't settle in ${pM/1e3} s`)
+          Os = await (0, ls.k)((0, us.p)(Cs.gpu, {
+            compatibility: kC(ss, Cs)
+          }), aC, `requestAdapter didn't settle in ${aC/1e3} s`)
         } catch {
-          return bs("adapter_error")
+          return Ps("adapter_error")
         }
-        if ("string" === typeof gs) return bs(gs);
+        if ("string" === typeof Os) return Ps(Os);
         const {
-          adapter: vs,
-          compatibility: Fs
-        } = gs, zs = (0, Qs.c)(vs);
-        if ((0, Qs.k)(vs)) return bs("software_adapter", zs);
-        const Xs = ss.windows() && function(ss) {
-          return Cs.has((0, Ys.f)(ss.vendor, ss.architecture))
-        }(zs);
-        if (ss.storeHoldbackSpared(Xs), as && !Xs) return bs("webgl_holdback");
-        const ds = ss.intelGen9(vs);
-        ss.storeIntelGen9Verdict(ds);
-        const os = ds ? null : ss.gpuClassWebGlArm(vs);
-        ss.storeGpuClassVerdict(null !== os && void 0 !== os && os);
-        const Bs = ss.webGlDefaultFamily(zs);
-        if (ss.storeWebGlDefaultFamilyVerdict(Bs), Ps && ss.oldIntelDriver(vs)) return bs("old_intel_driver", zs);
-        if ("default" === qs && ds && ss.intelGen9OnWebGl()) return bs("intel_gen9", zs);
-        if ("default" === qs && null !== os && ss.gpuClassOnWebGl(os)) return bs("gpu_class_webgl", zs);
-        if ("default" === qs && Bs) return bs("gpu_wasm_arm", zs);
-        return bs(Fs ? "compatibility_mode" : "none", zs)
+          adapter: zs,
+          compatibility: hs
+        } = Os, ps = (0, us.d)(zs);
+        if ((0, us.k)(zs)) return Ps("software_adapter", ps);
+        const xs = ss.windows() && function(ss) {
+          return rs.has((0, Es.d)(ss.vendor, ss.architecture))
+        }(ps);
+        if (ss.storeHoldbackSpared(xs), os && !xs) return Ps("webgl_holdback");
+        const Ds = ss.intelGen9(zs);
+        ss.storeIntelGen9Verdict(Ds);
+        const qs = Ds ? null : ss.gpuClassWebGlArm(zs);
+        ss.storeGpuClassVerdict(null !== qs && void 0 !== qs && qs);
+        const fs = ss.webGlDefaultFamily(ps);
+        if (ss.storeWebGlDefaultFamilyVerdict(fs), ks && ss.oldIntelDriver(zs)) return Ps("old_intel_driver", ps);
+        if ("default" === ts && Ds && ss.intelGen9OnWebGl()) return Ps("intel_gen9", ps);
+        if ("default" === ts && null !== qs && ss.gpuClassOnWebGl(qs)) return Ps("gpu_class_webgl", ps);
+        if ("default" === ts && fs) return Ps("gpu_wasm_arm", ps);
+        return Ps(hs ? "compatibility_mode" : "none", ps)
       }(ss);
-      if (MM(Ms.reason)) return {
+      if (CC(Cs.reason)) return {
         backend: "webgpu",
-        ...Ms
+        ...Cs
       };
-      const qs = "webgl1" === ss.override(),
-        Ps = "not_requested" === Ms.reason && ("override" === Ms.source || "claim" === Ms.source),
-        as = !qs && !Ps && ss.webgl1First();
-      if (!qs && !as && ss.webgl2()) return {
+      const ts = "webgl1" === ss.override(),
+        ks = "not_requested" === Cs.reason && ("override" === Cs.source || "claim" === Cs.source),
+        os = !ts && !ks && ss.webgl1First();
+      if (!ts && !os && ss.webgl2()) return {
         backend: "webgl",
-        ...Ms
+        ...Cs
       };
-      const bs = ss.webgl1();
-      return 0 === bs.length ? {
+      const Ps = ss.webgl1();
+      return 0 === Ps.length ? {
         backend: "webgl1",
-        ...Ms
-      } : as && ss.webgl2() ? {
+        ...Cs
+      } : os && ss.webgl2() ? {
         backend: "webgl",
-        ...Ms
+        ...Cs
       } : {
-        missing: bs
+        missing: Ps
       }
     }
 
-    function PM(ss, Ms) {
+    function kC(ss, Cs) {
       let {
-        source: qs,
-        asked: Ps
-      } = Ms;
-      return Ps || "default" === qs ? (0, Hs.j)(Ps, ss.defaultCompatibility) : void 0
+        source: ts,
+        asked: ks
+      } = Cs;
+      return ks || "default" === ts ? (0, as.e)(ks, ss.defaultCompatibility) : void 0
     }
 
-    function aM(ss) {
-      const Ms = ss.override(),
-        qs = ss.webGpuSetting(),
-        Ps = null === Ms && !0 !== qs && ss.WB(),
-        as = null !== Ms || null !== qs || Ps ? null : ss.claimed(),
-        Ys = null !== Ms ? "override" : !0 === qs ? "setting" : Ps ? "pack" : !1 === qs ? "setting" : null !== as ? "claim" : "default",
-        bs = function(ss) {
+    function oC(ss) {
+      const Cs = ss.override(),
+        ts = ss.webGpuSetting(),
+        ks = null === Cs && !0 !== ts && ss.Wf(),
+        os = null !== Cs || null !== ts || ks ? null : ss.claimed(),
+        Es = null !== Cs ? "override" : !0 === ts ? "setting" : ks ? "pack" : !1 === ts ? "setting" : null !== os ? "claim" : "default",
+        Ps = function(ss) {
           return "override" === ss || "setting" === ss
-        }(Ys);
-      if ("webgl" === Ms || "webgl1" === Ms || "webgl" === as || "setting" === Ys && !1 === qs) return {
-        source: Ys,
-        asked: bs,
+        }(Es);
+      if ("webgl" === Cs || "webgl1" === Cs || "webgl" === os || "setting" === Es && !1 === ts) return {
+        source: Es,
+        asked: Ps,
         refused: "not_requested"
       };
       if (!ss.gpu) return {
-        source: Ys,
-        asked: bs,
+        source: Es,
+        asked: Ps,
         refused: "no_webgpu_api"
       };
-      const gs = "default" === Ys && ss.heldBack();
-      if (gs && !ss.windows()) return {
-        source: Ys,
-        asked: bs,
+      const Os = "default" === Es && ss.heldBack();
+      if (Os && !ss.windows()) return {
+        source: Es,
+        asked: Ps,
         refused: "webgl_holdback"
       };
-      const vs = bs ? null : ss.offAfterLoss("pack" === Ys) ? "off_after_loss" : ss.fewWasmMemories() ? "few_wasm_memories" : null;
-      return null !== vs ? {
-        source: Ys,
-        asked: bs,
-        refused: gs ? "webgl_holdback" : vs
+      const zs = Ps ? null : ss.offAfterLoss("pack" === Es) ? "off_after_loss" : ss.fewWasmMemories() ? "few_wasm_memories" : null;
+      return null !== zs ? {
+        source: Es,
+        asked: Ps,
+        refused: Os ? "webgl_holdback" : zs
       } : {
-        source: Ys,
-        asked: bs,
-        heldBack: gs,
+        source: Es,
+        asked: Ps,
+        heldBack: Os,
         gpu: ss.gpu
       }
     }
 
-    function YM() {
+    function EC() {
       let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          ...ws(),
-          override: () => rs(!1)
+          ...es(),
+          override: () => Ns(!1)
         },
-        Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ds.isWebKit,
-        qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fs;
+        Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ds.isWebKit,
+        ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ys;
       try {
-        if (!Ms()) return !1;
-        const Ps = aM(ss);
-        if (!("gpu" in Ps) || Ps.heldBack) return !1;
-        const as = "default" === Ps.source ? us(qs(), "apple", os.siteUsed) : null;
-        return null === as || !ss.gpuClassOnWebGl(as)
-      } catch (Ps) {
-        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", Ps), !1
+        if (!Cs()) return !1;
+        const ks = oC(ss);
+        if (!("gpu" in ks) || ks.heldBack) return !1;
+        const os = "default" === ks.source ? Ys(ts(), "apple", qs.siteUsed) : null;
+        return null === os || !ss.gpuClassOnWebGl(os)
+      } catch (ks) {
+        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", ks), !1
       }
     }
-    let bM = !1;
-    async function gM(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ws();
+    let PC = !1;
+    async function OC(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : es();
       if (null === ss) return null;
-      const qs = await qM(Ms);
-      return bM = !("missing" in qs) && "webgpu" === qs.backend && "claim" === qs.source, "missing" in qs ? qs : {
-        ...qs,
-        load: ss[qs.backend]
+      const ts = await tC(Cs);
+      return PC = !("missing" in ts) && "webgpu" === ts.backend && "claim" === ts.source, "missing" in ts ? ts : {
+        ...ts,
+        load: ss[ts.backend]
       }
     }
-    async function vM(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ws().gpu,
-        Ps = arguments.length > 3 ? arguments[3] : void 0;
+    async function zC(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : es().gpu,
+        ks = arguments.length > 3 ? arguments[3] : void 0;
       if ("webgpu" !== ss.backend) return !1;
-      const as = iM(ss, Ms, "indirectDraws", "off", "on");
-      if (null !== as) return as;
-      if (null !== ss.adapter && (0, Ds.B)(ss.adapter, Ps)) return !0;
-      if (null === qs) return !1;
+      const os = MC(ss, Cs, "indirectDraws", "off", "on");
+      if (null !== os) return os;
+      if (null !== ss.adapter && (0, Ms.A)(ss.adapter, ks)) return !0;
+      if (null === ts) return !1;
       try {
-        var Ys;
-        const ss = await (0, cs.l)(qs.requestAdapter({
+        var Es;
+        const ss = await (0, ls.k)(ts.requestAdapter({
           powerPreference: "low-power"
-        }).then((async ss => (null !== ss && await (0, Qs.g)(ss), ss))), pM, `the low-power requestAdapter didn't settle in ${pM/1e3} s`);
-        return (0, Ds.B)(null !== (Ys = null === ss || void 0 === ss ? void 0 : ss.info) && void 0 !== Ys ? Ys : {}, Ps)
-      } catch (bs) {
-        return bs instanceof cs.f
+        }).then((async ss => (null !== ss && await (0, us.h)(ss), ss))), aC, `the low-power requestAdapter didn't settle in ${aC/1e3} s`);
+        return (0, Ms.A)(null !== (Es = null === ss || void 0 === ss ? void 0 : ss.info) && void 0 !== Es ? Es : {}, ks)
+      } catch (Ps) {
+        return Ps instanceof ls.f
       }
     }
 
-    function FM(ss, Ms, qs) {
-      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ds.pageOperatingSystem)();
+    function hC(ss, Cs, ts) {
+      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Ds.pageOperatingSystem)();
       if ("webgpu" !== ss.backend) return !1;
-      const as = iM(ss, Ms, "terrainFetch", "texture", "storage");
-      return null !== as ? as : null !== ss.adapter && ((0, Ds.t)(ss.adapter, qs) || (0, Ds.q)(ss.adapter, Ps))
+      const os = MC(ss, Cs, "terrainFetch", "texture", "storage");
+      return null !== os ? os : null !== ss.adapter && ((0, Ms.t)(ss.adapter, ts) || (0, Ms.r)(ss.adapter, ks))
     }
 
-    function zM(ss, Ms) {
+    function pC(ss, Cs) {
       if ("webgpu" !== ss.backend) return !1;
-      const qs = iM(ss, Ms, "skyOrder", "early", "last");
-      return null !== qs ? qs : null !== ss.adapter && (0, Ys.f)(ss.adapter.vendor, ss.adapter.architecture) === Rs
+      const ts = MC(ss, Cs, "skyOrder", "early", "last");
+      return null !== ts ? ts : null !== ss.adapter && (0, Es.d)(ss.adapter.vendor, ss.adapter.architecture) === Ws
     }
 
-    function XM(ss, Ms) {
+    function xC(ss, Cs) {
       if ("webgpu" !== ss.backend) return !1;
-      const qs = iM(ss, Ms, "uploadCopies", "off", "on");
-      return null !== qs ? qs : null !== ss.adapter && "powervr_rogue" === (0, Ys.f)(ss.adapter.vendor, ss.adapter.architecture)
+      const ts = MC(ss, Cs, "uploadCopies", "off", "on");
+      return null !== ts ? ts : null !== ss.adapter && "powervr_rogue" === (0, Es.d)(ss.adapter.vendor, ss.adapter.architecture)
     }
 
-    function dM(ss, Ms, qs) {
+    function DC(ss, Cs, ts) {
       if ("webgpu" !== ss.backend) return !1;
-      const Ps = iM(ss, Ms, "sceneDepth", "off", "on");
-      return null !== Ps ? Ps : null !== ss.adapter && (0, Ds.u)(ss.adapter, qs)
+      const ks = MC(ss, Cs, "sceneDepth", "off", "on");
+      return null !== ks ? ks : null !== ss.adapter && (0, Ms.u)(ss.adapter, ts)
     }
 
-    function oM(ss, Ms) {
-      return "webgl" === ss.backend ? iM(ss, Ms, "instancedTerrain", "1", "0") : null
+    function qC(ss, Cs) {
+      return "webgl" === ss.backend ? MC(ss, Cs, "instancedTerrain", "1", "0") : null
     }
 
-    function BM(ss, Ms) {
-      return "webgl" === ss.backend ? iM(ss, Ms, "lifeformFold", "1", "0") : null
+    function fC(ss, Cs) {
+      return "webgl" === ss.backend ? MC(ss, Cs, "lifeformFold", "1", "0") : null
     }
 
-    function OM(ss, Ms) {
-      return "webgpu" !== ss.backend || Ms && (null === ss.adapter || !(0, is.F)(ss.adapter))
+    function HC(ss, Cs) {
+      return "webgpu" !== ss.backend || Cs && (null === ss.adapter || !(0, Ts.P)(ss.adapter))
     }
 
-    function JM(ss, Ms, qs, Ps) {
-      const as = new URLSearchParams(Ms).get(qs),
-        Ys = null !== as && void 0 !== as ? as : null === ss ? null : (0, vs.e)(qs);
-      return null !== Ys && Ps(Ys) ? (bM ||= null === as && "webgpu" === (null === ss || void 0 === ss ? void 0 : ss.backend), Ys) : null
+    function TC(ss, Cs, ts, ks) {
+      const os = new URLSearchParams(Cs).get(ts),
+        Es = null !== os && void 0 !== os ? os : null === ss ? null : (0, zs.g)(ts);
+      return null !== Es && ks(Es) ? (PC ||= null === os && "webgpu" === (null === ss || void 0 === ss ? void 0 : ss.backend), Es) : null
     }
 
-    function iM(ss, Ms, qs, Ps, as) {
-      const Ys = JM(ss, Ms, qs, (ss => ss === Ps || ss === as));
-      return null === Ys ? null : Ys === Ps
+    function MC(ss, Cs, ts, ks, os) {
+      const Es = TC(ss, Cs, ts, (ss => ss === ks || ss === os));
+      return null === Es ? null : Es === ks
     }
 
-    function DM(ss) {
+    function wC(ss) {
       return null !== ss && "missing" in ss
     }
 
-    function tM(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !UM(),
-        qs = arguments.length > 2 ? arguments[2] : void 0;
-      return Ms ? function(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bs.d,
-          qs = arguments.length > 2 ? arguments[2] : void 0;
+    function XC(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !uC(),
+        ts = arguments.length > 2 ? arguments[2] : void 0;
+      return Cs ? function(ss) {
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.c,
+          ts = arguments.length > 2 ? arguments[2] : void 0;
         try {
-          const Ps = "start_failed" === ss || "pipeline_failed" === ss,
-            as = (0, ns.k)(ss, qs),
-            Ys = Ms.turnOffWebGpuAfterDeviceLoss(Ps ? "visible" : (0, is.l)((0, Bs.k)()), Ps, as);
-          return bM && (0, vs.u)("webgpuLoss"), Ms.isWebGpuOffAfterLoss() && "webgpu" === sM(Os.h.getItem(zs.d)) && Os.h.removeItem(zs.d), (0, gs.r)("webgpuloss") && (0, Fs.c)((Ms => {
-            var qs;
-            Ms.noteWebGpuLoss("wasm", Ys ? ss : `${ss}, which storage didn't keep`, null !== (qs = as.message) && void 0 !== qs ? qs : null)
-          })), Ys
+          const ks = "start_failed" === ss || "pipeline_failed" === ss,
+            os = (0, Bs.h)(ss, ts),
+            Es = Cs.turnOffWebGpuAfterDeviceLoss(ks ? "visible" : (0, Ts.q)((0, fs.f)()), ks, os);
+          return PC && (0, zs.y)("webgpuLoss"), Cs.isWebGpuOffAfterLoss() && "webgpu" === sC(Hs.i.getItem(ps.e)) && Hs.i.removeItem(ps.e), (0, Os.p)("webgpuloss") && (0, hs.c)((Cs => {
+            var ts;
+            Cs.noteWebGpuLoss("wasm", Es ? ss : `${ss}, which storage didn't keep`, null !== (ts = os.message) && void 0 !== ts ? ts : null)
+          })), Es
         } catch {
           return !1
         }
-      }(ss, bs.d, qs) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
+      }(ss, Ps.c, ts) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
     }
-    const GM = "framePacing";
+    const AC = "framePacing";
 
-    function ZM(ss, Ms) {
-      const qs = JM("webgpu" === (null === Ms || void 0 === Ms ? void 0 : Ms.backend) ? Ms : null, ss, GM, (ss => /^\d{1,9}$/.test(ss)));
-      return null === qs ? void 0 : Number(qs)
+    function SC(ss, Cs) {
+      const ts = TC("webgpu" === (null === Cs || void 0 === Cs ? void 0 : Cs.backend) ? Cs : null, ss, AC, (ss => /^\d{1,9}$/.test(ss)));
+      return null === ts ? void 0 : Number(ts)
     }
 
-    function UM() {
+    function uC() {
       let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
       try {
-        return "webgpu" === sM(new URLSearchParams(ss).get(zs.c))
+        return "webgpu" === sC(new URLSearchParams(ss).get(ps.d))
       } catch {
         return !1
       }
     }
 
-    function QM(ss) {
-      return !!WM(ss) || ss instanceof Error && !(ss instanceof WebAssembly.RuntimeError) && ss.message.startsWith(`${Ws.m.RenderSurfaceUnusable}:`)
+    function nC(ss) {
+      return !!vC(ss) || ss instanceof Error && !(ss instanceof WebAssembly.RuntimeError) && ss.message.startsWith(`${ns.l.RenderSurfaceUnusable}:`)
     }
 
-    function WM(ss) {
+    function vC(ss) {
       const {
-        name: Ms,
-        message: qs
+        name: Cs,
+        message: ts
       } = null !== ss && void 0 !== ss ? ss : {};
-      return "InvalidStateError" === Ms && "string" === typeof qs && qs.startsWith("GPUDevice.")
+      return "InvalidStateError" === Cs && "string" === typeof ts && ts.startsWith("GPUDevice.")
     }
 
-    function EM(ss) {
-      const Ms = ss;
-      return "function" === typeof Ms.ags && "function" === typeof Ms.ggs ? Ms : null
+    function lC(ss) {
+      const Cs = ss;
+      return "function" === typeof Cs.HOs && "function" === typeof Cs.XOs ? Cs : null
     }
 
-    function cM(ss) {
-      return "function" === typeof ss.di ? ss : null
+    function VC(ss) {
+      return "function" === typeof ss.LM ? ss : null
     }
-    const SM = "openRenderer";
-    const pM = 5e3,
-      HM = 15e3;
+    const GC = "openRenderer";
+    const aC = 5e3,
+      FC = 15e3;
 
-    function KM(ss, Ms, qs, Ps, as, Ys) {
-      return (0, cs.l)(function(ss, Ms, qs, Ps, as, Ys) {
-        const bs = (0, Ss.h)(ss, Ms, (() => ss.di(qs, Ps, as, Ys.indirectHangs, Ys.storagePullBreaks, Ys.splitPassBreaks, Ys.earlySky, Ys.instancedTerrain, Ys.cellLight, Ys.framesAhead, Ys.webGpuRestores, Ys.bufferCopiesCrash, Ys.khrWarmLinks, Ys.heldFrames, Ys.lifeformFold))),
+    function BC(ss, Cs, ts, ks, os, Es) {
+      return (0, ls.k)(function(ss, Cs, ts, ks, os, Es) {
+        const Ps = (0, Vs.d)(ss, Cs, (() => ss.LM(ts, ks, os, Es.indirectHangs, Es.storagePullBreaks, Es.splitPassBreaks, Es.earlySky, Es.instancedTerrain, Es.cellLight, Es.framesAhead, Es.webGpuRestores, Es.bufferCopiesCrash, Es.khrWarmLinks, Es.heldFrames, Es.lifeformFold))),
           {
-            firstVertex: gs
-          } = Ys;
-        return void 0 === gs ? bs : bs.then((ss => ((0, ps.e)(qs, gs), ss)))
-      }(ss, Ms, qs, Ps, as, Ys), HM, `${Ws.m.RenderSurfaceUnusable}: the renderer didn't open in ${HM/1e3} s`, IM)
+            firstVertex: Os
+          } = Es;
+        return void 0 === Os ? Ps : Ps.then((ss => ((0, Gs.c)(ts, Os), ss)))
+      }(ss, Cs, ts, ks, os, Es), FC, `${ns.l.RenderSurfaceUnusable}: the renderer didn't open in ${FC/1e3} s`, cC)
     }
-    async function nM(ss, Ms, qs, Ps, as, Ys) {
-      if ("function" !== typeof ss.Hvs) throw new Error("this core has no set_renderer");
-      const bs = await KM(Ms, SM, qs, as, Ps, Ys);
+    async function bC(ss, Cs, ts, ks, os, Es) {
+      if ("function" !== typeof ss.izs) throw new Error("this core has no set_renderer");
+      const Ps = await BC(Cs, GC, ts, os, ks, Es);
       try {
-        ss.Hvs(bs)
-      } catch (gs) {
-        throw IM(bs), gs
+        ss.izs(Ps)
+      } catch (Os) {
+        throw cC(Ps), Os
       }
     }
 
-    function IM(ss) {
+    function cC(ss) {
       try {
         ss.free()
       } catch {}
     }
   },
-  39059: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ps
+  39222: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks
     });
-    const Ps = {
+    const ks = {
       destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
       destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
       destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
@@ -766,295 +766,295 @@ export const modules = {
       destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
     }
   },
-  38951: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Bs,
-      e: () => Os,
-      g: () => ds,
-      j: () => Xs
+  39099: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => fs,
+      e: () => Hs,
+      g: () => Ds,
+      i: () => xs
     });
-    const Ps = 2e3,
-      as = "unavailable";
-    let Ys = () => Promise.resolve().then((() => qs(2177))),
-      bs = null,
-      gs = null,
-      vs = Fs();
+    const ks = 2e3,
+      os = "unavailable";
+    let Es = () => Promise.resolve().then((() => ts(2133))),
+      Ps = null,
+      Os = null,
+      zs = hs();
 
-    function Fs() {
+    function hs() {
       let ss = () => {};
       return {
-        promise: new Promise((Ms => {
+        promise: new Promise((Cs => {
           ss = () => {
-            Ms(null)
+            Cs(null)
           }
         })),
         resolve: ss
       }
     }
 
-    function zs() {
-      if (null === bs) {
-        const ss = Ys();
-        bs = ss, ss.then((Ms => {
-          bs === ss && (gs = Ms)
+    function ps() {
+      if (null === Ps) {
+        const ss = Es();
+        Ps = ss, ss.then((Cs => {
+          Ps === ss && (Os = Cs)
         }), (() => {
-          bs === ss && (bs = null)
+          Ps === ss && (Ps = null)
         }))
       }
-      return bs
+      return Ps
     }
 
-    function Xs() {
-      zs().catch((() => {}))
+    function xs() {
+      ps().catch((() => {}))
     }
 
-    function ds() {
-      vs.resolve()
+    function Ds() {
+      zs.resolve()
     }
 
-    function os(ss, Ms, qs, Ps) {
+    function qs(ss, Cs, ts, ks) {
       if (null === ss) return {
-        errorKind: Ms,
-        fingerprint: as,
-        dedupe: `${Ms}|${Ps}`
+        errorKind: Cs,
+        fingerprint: os,
+        dedupe: `${Cs}|${ks}`
       };
       const {
-        fingerprint: Ys
-      } = ss.clientErrorKey(Ms, qs, Ps);
+        fingerprint: Es
+      } = ss.clientErrorKey(Cs, ts, ks);
       return {
-        errorKind: Ms,
-        fingerprint: Ys,
-        dedupe: Ys
+        errorKind: Cs,
+        fingerprint: Es,
+        dedupe: Es
       }
     }
 
-    function Bs(ss, Ms, qs, Ps) {
-      return null === gs ? Ps ? (Xs(), os(null, ss, Ms, qs)) : null : os(gs, ss, Ms, qs)
+    function fs(ss, Cs, ts, ks) {
+      return null === Os ? ks ? (xs(), qs(null, ss, Cs, ts)) : null : qs(Os, ss, Cs, ts)
     }
-    async function Os(ss, Ms, qs) {
-      let as;
-      const Ys = new Promise((ss => {
-        as = setTimeout((() => {
+    async function Hs(ss, Cs, ts) {
+      let os;
+      const Es = new Promise((ss => {
+        os = setTimeout((() => {
           ss(null)
-        }), Ps)
+        }), ks)
       }));
       try {
-        return os(await Promise.race([zs(), Ys, vs.promise]), ss, Ms, qs)
+        return qs(await Promise.race([ps(), Es, zs.promise]), ss, Cs, ts)
       } catch {
-        return os(null, ss, Ms, qs)
+        return qs(null, ss, Cs, ts)
       } finally {
-        clearTimeout(as)
+        clearTimeout(os)
       }
     }
   },
-  38943: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      BUILT_IN_ANIMATIONS_SITE: () => PM,
-      CAMERA_DIRECTOR_SITE: () => FM,
-      CORE_ERRORS_SITE: () => hs,
-      EVENT_OVERFLOW_SITE: () => qM,
-      FIRST_VIEW_SITE: () => bM,
-      GraphicsLostError: () => gq,
-      JOIN_SITE: () => us,
-      LEAVE_SITE: () => Vs,
-      MAIN_THREAD_SITE: () => gM,
-      MODEL_FEED_SITE: () => ws,
-      MODEL_POOL_SITE: () => rs,
-      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => dM,
-      NON_FATAL_REPORTS_PER_SESSION: () => nM,
-      PREVIEW_ANIMATIONS_SITE: () => MM,
-      RENDER_RELOAD_SITE: () => sM,
-      REQUEST_DEVICE_SITE: () => vM,
+  39095: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      BUILT_IN_ANIMATIONS_SITE: () => kC,
+      CAMERA_DIRECTOR_SITE: () => hC,
+      CORE_ERRORS_SITE: () => Qs,
+      EVENT_OVERFLOW_SITE: () => tC,
+      FIRST_VIEW_SITE: () => PC,
+      GraphicsLostError: () => Ot,
+      JOIN_SITE: () => Ys,
+      LEAVE_SITE: () => ds,
+      MAIN_THREAD_SITE: () => OC,
+      MODEL_FEED_SITE: () => es,
+      MODEL_POOL_SITE: () => Ns,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => DC,
+      NON_FATAL_REPORTS_PER_SESSION: () => bC,
+      PREVIEW_ANIMATIONS_SITE: () => CC,
+      RENDER_RELOAD_SITE: () => sC,
+      REQUEST_DEVICE_SITE: () => zC,
       TEXTURE_NAMES_SITE: () => ms,
-      TEXTURE_PACK_FEED_SITE: () => aM,
-      TEXTURE_PACK_SWAP_SITE: () => YM,
-      TurnstilePageError: () => Dq,
-      WASM_LOAD_SITE: () => Ns,
-      countRenderLost: () => MP,
-      crashError: () => lM,
-      crashReportsSettled: () => VM,
-      deviceLossFields: () => sq,
-      deviceLossWords: () => rq,
-      flushCrashReports: () => NM,
-      joinFailureCode: () => tq,
-      loadRecoveryCode: () => dq,
-      lokiTransport: () => OM,
-      modelFailureCode: () => cq,
-      readTrap: () => Pq,
-      renderLoss: () => sP,
-      renderReloadMessage: () => jq,
-      reportCameraDirectorFault: () => Nq,
-      reportCoreErrors: () => jM,
-      reportCrash: () => AM,
-      reportDataLoadFailure: () => gP,
-      reportDisconnect: () => Wq,
-      reportDroppedRequiredLimits: () => Bq,
-      reportEventOverflow: () => kq,
-      reportFirstViewNoTerrain: () => Rq,
-      reportFirstViewUnshown: () => yq,
-      reportLightFault: () => Tq,
-      reportLoadRecovery: () => oq,
-      reportLoadReload: () => Jq,
-      reportMainStall: () => Cq,
-      reportMemoryShed: () => Aq,
-      reportModelFailure: () => Sq,
-      reportModelPoolFailure: () => pq,
-      reportModelsModuleRetry: () => Hq,
-      reportNoBackendRetry: () => zq,
-      reportPageJoinFailure: () => Zq,
-      reportReconnectGaveUp: () => Eq,
-      reportRenderRecovery: () => CM,
-      reportRenderReload: () => aP,
-      reportReplayFault: () => hq,
-      reportStaleBuildReload: () => FP,
-      reportStoppedCore: () => Yq,
-      reportTerrainTextureFailure: () => YP,
-      reportTexturePackFeedLoadFailure: () => nq,
-      reportTexturePackKeptOut: () => Iq,
-      reportUnstreamedCoreLoad: () => iq,
-      reportUnusedSeat: () => Qq,
-      reportWorkerLost: () => xq,
-      reportWorkerStartTimeout: () => eq,
-      reportWorldgenGaveUp: () => lq,
-      reportWorldgenLoadFailure: () => Kq,
-      reportWorldgenWorkerLost: () => Lq,
-      resetCrashReports: () => wM,
-      setCrashAdPreload: () => WM,
-      setCrashBackend: () => QM,
-      setCrashScreen: () => GM,
-      setCrashTransport: () => DM,
-      showCrash: () => aq,
-      showJoinFailure: () => Gq,
-      showUnsupported: () => vq,
-      unknownSkyWords: () => rM,
-      unsupportedCrashScreen: () => Fq,
-      warmCrashCounts: () => RM
+      TEXTURE_PACK_FEED_SITE: () => oC,
+      TEXTURE_PACK_SWAP_SITE: () => EC,
+      TurnstilePageError: () => wt,
+      WASM_LOAD_SITE: () => Is,
+      countRenderLost: () => tk,
+      crashError: () => UC,
+      crashReportsSettled: () => dC,
+      deviceLossFields: () => st,
+      deviceLossWords: () => mt,
+      flushCrashReports: () => IC,
+      joinFailureCode: () => Xt,
+      loadRecoveryCode: () => Dt,
+      lokiTransport: () => HC,
+      modelFailureCode: () => Vt,
+      readTrap: () => kt,
+      renderLoss: () => Ck,
+      renderReloadMessage: () => jt,
+      reportCameraDirectorFault: () => Yt,
+      reportCoreErrors: () => mC,
+      reportCrash: () => yC,
+      reportDataLoadFailure: () => hk,
+      reportDisconnect: () => vt,
+      reportDroppedRequiredLimits: () => ft,
+      reportEventOverflow: () => Rt,
+      reportFirstViewNoTerrain: () => rt,
+      reportFirstViewUnshown: () => Zt,
+      reportLightFault: () => Ut,
+      reportLoadRecovery: () => qt,
+      reportLoadReload: () => Tt,
+      reportMainStall: () => Qt,
+      reportMemoryShed: () => Wt,
+      reportModelFailure: () => Gt,
+      reportModelPoolFailure: () => Ft,
+      reportModelsModuleRetry: () => Bt,
+      reportNoBackendRetry: () => pt,
+      reportPageJoinFailure: () => St,
+      reportReconnectGaveUp: () => lt,
+      reportRenderRecovery: () => ZC,
+      reportRenderReload: () => Pk,
+      reportReplayFault: () => It,
+      reportStaleBuildReload: () => xk,
+      reportStoppedCore: () => Et,
+      reportTerrainTextureFailure: () => Ok,
+      reportTexturePackFeedLoadFailure: () => ct,
+      reportTexturePackKeptOut: () => Kt,
+      reportUnstreamedCoreLoad: () => Mt,
+      reportUnusedSeat: () => nt,
+      reportWorkerLost: () => Lt,
+      reportWorkerStartTimeout: () => Jt,
+      reportWorldgenGaveUp: () => yt,
+      reportWorldgenLoadFailure: () => bt,
+      reportWorldgenWorkerLost: () => gt,
+      resetCrashReports: () => eC,
+      setCrashAdPreload: () => vC,
+      setCrashBackend: () => nC,
+      setCrashScreen: () => AC,
+      setCrashTransport: () => wC,
+      showCrash: () => ot,
+      showJoinFailure: () => At,
+      showUnsupported: () => zt,
+      unknownSkyWords: () => NC,
+      unsupportedCrashScreen: () => ht,
+      warmCrashCounts: () => iC
     });
-    var Ps = qs(782),
-      as = qs(105),
-      Ys = qs(888),
-      bs = qs(1654),
-      gs = qs(1578),
-      vs = qs(2191),
-      Fs = qs(951),
-      zs = qs(2184),
-      Xs = qs(5565),
-      ds = qs(38951),
-      os = qs(6510),
-      Bs = qs(38953),
-      Os = qs(36251),
-      is = qs(2861),
-      Ds = qs(36248),
-      ts = qs(5737),
-      Gs = qs(830),
-      Zs = qs(821),
-      Us = qs(2868),
-      Qs = qs(8188),
-      Ws = qs(1191),
-      Es = qs(38959),
-      cs = qs(38992),
-      Ss = qs(38999),
-      ps = qs(39003),
-      Hs = qs(39008),
-      Ks = qs(38924),
-      ns = qs(2794),
-      Is = qs(2797),
-      ks = qs(39039),
-      xs = qs(38995),
-      Ls = qs(39051),
-      Ts = qs(39062),
-      ls = qs(1048),
-      As = qs(5075),
-      fs = qs(38657),
-      Rs = qs(38896),
-      ys = qs(38662),
-      Cs = qs(39064);
-    const es = "[bloxd-wasm-client]",
-      hs = "coreErrors",
-      Ns = "wasmLoad",
-      us = "join",
-      Vs = "leave",
-      ws = "modelFeed",
-      rs = "modelWorkerPool",
+    var ks = ts(717),
+      os = ts(103),
+      Es = ts(816),
+      Ps = ts(1619),
+      Os = ts(1544),
+      zs = ts(2149),
+      hs = ts(870),
+      ps = ts(2147),
+      xs = ts(5645),
+      Ds = ts(39099),
+      qs = ts(6656),
+      fs = ts(39104),
+      Hs = ts(36321),
+      Ts = ts(2887),
+      Ms = ts(36315),
+      ws = ts(5809),
+      Xs = ts(763),
+      As = ts(758),
+      Ss = ts(2895),
+      us = ts(8403),
+      ns = ts(1170),
+      vs = ts(39117),
+      ls = ts(39148),
+      Vs = ts(39159),
+      Gs = ts(39163),
+      as = ts(39166),
+      Fs = ts(39081),
+      Bs = ts(2822),
+      bs = ts(2829),
+      cs = ts(39198),
+      Ks = ts(39156),
+      Rs = ts(39214),
+      Ls = ts(39225),
+      gs = ts(994),
+      Us = ts(5165),
+      ys = ts(38802),
+      Ws = ts(39055),
+      is = ts(38812),
+      rs = ts(39231);
+    const Zs = "[bloxd-wasm-client]",
+      Qs = "coreErrors",
+      Is = "wasmLoad",
+      Ys = "join",
+      ds = "leave",
+      es = "modelFeed",
+      Ns = "modelWorkerPool",
       ms = "textureNames",
-      sM = "renderReload",
-      MM = "previewAnimations",
-      qM = "eventOverflow",
-      PM = "builtInAnimations",
-      aM = "texturePackFeed",
-      YM = "texturePackSwap",
-      bM = "firstView",
-      gM = "mainThread",
-      vM = "requestDevice",
-      FM = "cameraDirector",
-      zM = 300,
-      XM = 64,
-      dM = 8;
-    let oM = 0;
-    const BM = new Set,
-      OM = (ss, Ms) => {
-        const qs = EM[ss.kind],
-          Ps = {
-            backend: ZM,
-            adPreload: UM
+      sC = "renderReload",
+      CC = "previewAnimations",
+      tC = "eventOverflow",
+      kC = "builtInAnimations",
+      oC = "texturePackFeed",
+      EC = "texturePackSwap",
+      PC = "firstView",
+      OC = "mainThread",
+      zC = "requestDevice",
+      hC = "cameraDirector",
+      pC = 300,
+      xC = 64,
+      DC = 8;
+    let qC = 0;
+    const fC = new Set,
+      HC = (ss, Cs) => {
+        const ts = lC[ss.kind],
+          ks = {
+            backend: SC,
+            adPreload: uC
           };
-        if (null === qs) return void JM(ss, Ms, Ps, null);
-        const as = (0, ds.c)(qs, ss.message, ss.code, ss.fatal);
-        null === as ? hM("Loki", (async () => {
-          JM(ss, Ms, Ps, await (0, ds.e)(qs, ss.message, ss.code))
-        })) : JM(ss, Ms, Ps, as)
+        if (null === ts) return void TC(ss, Cs, ks, null);
+        const os = (0, Ds.b)(ts, ss.message, ss.code, ss.fatal);
+        null === os ? JC("Loki", (async () => {
+          TC(ss, Cs, ks, await (0, Ds.e)(ts, ss.message, ss.code))
+        })) : TC(ss, Cs, ks, os)
       };
 
-    function JM(ss, Ms, qs, Ps) {
+    function TC(ss, Cs, ts, ks) {
       let {
-        backend: as,
-        adPreload: Ys
-      } = qs;
+        backend: os,
+        adPreload: Es
+      } = ts;
       const {
-        kind: bs,
-        code: vs,
-        site: Fs,
-        fatal: Xs,
-        details: ds
+        kind: Ps,
+        code: zs,
+        site: hs,
+        fatal: xs,
+        details: Ds
       } = ss;
-      if (!Xs)
-        if (null === Ps || (0, zs.e)(Ps.errorKind) || BM.has(Ps.dedupe)) {
-          if (oM >= dM) return;
-          oM++
-        } else BM.add(Ps.dedupe);
-      const os = {
-        ...ds,
-        kind: bs,
-        code: vs,
-        site: Fs,
-        fatal: String(Xs),
-        backend: as
+      if (!xs)
+        if (null === ks || (0, ps.e)(ks.errorKind) || fC.has(ks.dedupe)) {
+          if (qC >= DC) return;
+          qC++
+        } else fC.add(ks.dedupe);
+      const qs = {
+        ...Ds,
+        kind: Ps,
+        code: zs,
+        site: hs,
+        fatal: String(xs),
+        backend: os
       };
-      Ys && (os.adPreload = "true"), null !== Ps && (os.errorKind = Ps.errorKind, os.fingerprint = Ps.fingerprint), Ms instanceof Error && "string" === typeof Ms.stack && (os.causeStack = Ms.stack.slice(0, 2e3)), (0, gs.xO)(lM(ss, Ms), os)
+      Es && (qs.adPreload = "true"), null !== ks && (qs.errorKind = ks.errorKind, qs.fingerprint = ks.fingerprint), Cs instanceof Error && "string" === typeof Cs.stack && (qs.causeStack = Cs.stack.slice(0, 2e3)), (0, Os.mH)(UC(ss, Cs), qs)
     }
-    let iM = OM;
+    let MC = HC;
 
-    function DM(ss) {
-      const Ms = iM;
-      return iM = ss, Ms
+    function wC(ss) {
+      const Cs = MC;
+      return MC = ss, Cs
     }
-    let tM = () => {};
+    let XC = () => {};
 
-    function GM(ss) {
-      const Ms = tM;
-      return tM = ss, Ms
+    function AC(ss) {
+      const Cs = XC;
+      return XC = ss, Cs
     }
-    let ZM = "unpicked",
-      UM = !1;
+    let SC = "unpicked",
+      uC = !1;
 
-    function QM(ss) {
-      ZM = ss
+    function nC(ss) {
+      SC = ss
     }
 
-    function WM(ss) {
-      UM = ss
+    function vC(ss) {
+      uC = ss
     }
-    const EM = {
+    const lC = {
         crash: "wasm_load",
         unsupported: "wasm_load",
         model: "wasm_load",
@@ -1080,7 +1080,7 @@ export const modules = {
         linkCensus: "wasm_load",
         linksReadAfterView: "wasm_load"
       },
-      cM = {
+      VC = {
         coreError: "wasm_load",
         recovered: "wasm_load",
         unstreamedLoad: "wasm_load",
@@ -1089,392 +1089,392 @@ export const modules = {
         mainStall: "wasm_load",
         texturePackKeptOut: "texture_pack"
       },
-      SM = new Set(["unstreamedLoad"]),
-      pM = new Set(["linkCensus", "linksReadAfterView"]);
+      GC = new Set(["unstreamedLoad"]),
+      aC = new Set(["linkCensus", "linksReadAfterView"]);
 
-    function HM(ss) {
-      return pM.has(ss) || SM.has(ss)
+    function FC(ss) {
+      return aC.has(ss) || GC.has(ss)
     }
-    let KM = !1;
-    const nM = 20,
-      IM = new Map;
-    let kM = 0,
-      xM = 0;
-    const LM = new Set,
-      TM = new Set;
+    let BC = !1;
+    const bC = 20,
+      cC = new Map;
+    let KC = 0,
+      RC = 0;
+    const LC = new Set,
+      gC = new Set;
 
-    function lM(ss, Ms) {
-      const qs = Object.assign(new Error(`${ss.code}: ${ss.message}`), {
+    function UC(ss, Cs) {
+      const ts = Object.assign(new Error(`${ss.code}: ${ss.message}`), {
         name: "WasmClientCrash",
-        cause: null !== Ms && void 0 !== Ms ? Ms : void 0
+        cause: null !== Cs && void 0 !== Cs ? Cs : void 0
       });
-      return Ms instanceof Error && Ms.stack && (qs.stack = Ms.stack), qs
+      return Cs instanceof Error && Cs.stack && (ts.stack = Cs.stack), ts
     }
 
-    function AM(ss) {
-      var Ms, Ps;
+    function yC(ss) {
+      var Cs, ks;
       const {
-        kind: as,
-        code: Ys,
-        site: bs,
-        fatal: gs,
-        message: Fs,
-        error: zs
-      } = ss, Xs = !1 !== ss.toTransport && !SM.has(as), ds = !gs && Xs && !pM.has(as), os = {
-        kind: as,
-        code: Ys,
-        site: bs,
-        fatal: gs,
-        message: Fs,
-        details: null !== (Ms = ss.details) && void 0 !== Ms ? Ms : {}
-      }, Bs = `${Ys}@${bs}${void 0===ss.instance?"":`#${ss.instance}`}${gs?"!":""}`, Os = (null !== (Ps = IM.get(Bs)) && void 0 !== Ps ? Ps : 0) + 1;
-      if (IM.set(Bs, Os), 1 === Os && (HM(as) || eM((() => {
-          const Ms = ss.countAs;
-          void 0 === Ms || LM.has(Ms.errorKind) ? (0, vs.m)(as, Ys, Fs) : (0, vs.k)(Ms.errorKind, Ms.code, `${Ms.error.name}: ${Ms.error.message}`)
-        }))), void 0 !== ss.countAs && 1 === Os && yM(ss.countAs), Os > 1 ? 0 === (Os & Os - 1) && eM((() => {
-          console.warn(`${es} ${Ys} at ${bs} reported ${Os} times`)
-        })) : ds && kM >= nM ? eM((() => {
-          console.warn(`${es} ${as} ${Ys} at ${bs}: ${Fs} (not sent: the session's ${nM} went)`, os.details, null !== zs && void 0 !== zs ? zs : "")
-        })) : (ds && kM++, function(ss, Ms, Ps, as) {
-          var Ys, bs;
+        kind: os,
+        code: Es,
+        site: Ps,
+        fatal: Os,
+        message: hs,
+        error: ps
+      } = ss, xs = !1 !== ss.toTransport && !GC.has(os), Ds = !Os && xs && !aC.has(os), qs = {
+        kind: os,
+        code: Es,
+        site: Ps,
+        fatal: Os,
+        message: hs,
+        details: null !== (Cs = ss.details) && void 0 !== Cs ? Cs : {}
+      }, fs = `${Es}@${Ps}${void 0===ss.instance?"":`#${ss.instance}`}${Os?"!":""}`, Hs = (null !== (ks = cC.get(fs)) && void 0 !== ks ? ks : 0) + 1;
+      if (cC.set(fs, Hs), 1 === Hs && (FC(os) || QC((() => {
+          const Cs = ss.countAs;
+          void 0 === Cs || LC.has(Cs.errorKind) ? (0, zs.i)(os, Es, hs) : (0, zs.h)(Cs.errorKind, Cs.code, `${Cs.error.name}: ${Cs.error.message}`)
+        }))), void 0 !== ss.countAs && 1 === Hs && rC(ss.countAs), Hs > 1 ? 0 === (Hs & Hs - 1) && QC((() => {
+          console.warn(`${Zs} ${Es} at ${Ps} reported ${Hs} times`)
+        })) : Ds && KC >= bC ? QC((() => {
+          console.warn(`${Zs} ${os} ${Es} at ${Ps}: ${hs} (not sent: the session's ${bC} went)`, qs.details, null !== ps && void 0 !== ps ? ps : "")
+        })) : (Ds && KC++, function(ss, Cs, ks, os) {
+          var Es, Ps;
           const {
-            kind: gs,
-            code: Fs,
-            site: zs,
-            fatal: Xs,
-            message: ds,
-            details: os
+            kind: Os,
+            code: hs,
+            site: ps,
+            fatal: xs,
+            message: Ds,
+            details: qs
           } = ss;
-          eM((() => {
-            (Xs ? console.error : console.warn)(`${es} ${gs} ${Fs} at ${zs}: ${ds}`, os, null !== Ms && void 0 !== Ms ? Ms : "")
+          QC((() => {
+            (xs ? console.error : console.warn)(`${Zs} ${Os} ${hs} at ${ps}: ${Ds}`, qs, null !== Cs && void 0 !== Cs ? Cs : "")
           }));
-          const Bs = cM[gs],
-            Os = null !== (Ys = null !== (bs = EM[gs]) && void 0 !== bs ? bs : Bs) && void 0 !== Ys ? Ys : null;
-          as || null === Os || fM((async () => {
+          const fs = VC[Os],
+            Hs = null !== (Es = null !== (Ps = lC[Os]) && void 0 !== Ps ? Ps : fs) && void 0 !== Es ? Es : null;
+          os || null === Hs || WC((async () => {
             const {
-              reportCappedWasmFailure: Ms,
-              reportUncappedWasmFailure: Ps,
-              reportWasmFailure: as
-            } = await qs.e(236).then((() => qs(36240))), Ys = pM.has(gs) ? Ps : void 0 === Bs ? as : Ms, bs = function(ss) {
+              reportCappedWasmFailure: Cs,
+              reportUncappedWasmFailure: ks,
+              reportWasmFailure: os
+            } = await ts.e(236).then((() => ts(36312))), Es = aC.has(Os) ? ks : void 0 === fs ? os : Cs, Ps = function(ss) {
               let {
-                kind: Ms,
-                site: qs,
-                fatal: Ps,
-                details: as
+                kind: Cs,
+                site: ts,
+                fatal: ks,
+                details: os
               } = ss;
-              if ("crash" !== Ms) return;
+              if ("crash" !== Cs) return;
               return {
-                ...as,
-                site: qs,
-                fatal: String(Ps)
+                ...os,
+                site: ts,
+                fatal: String(ks)
               }
-            }(ss), zs = () => {
-              void 0 === bs ? Ys(Os, ds, Fs) : Ys(Os, ds, Fs, bs)
+            }(ss), ps = () => {
+              void 0 === Ps ? Es(Hs, Ds, hs) : Es(Hs, Ds, hs, Ps)
             };
-            HM(gs) ? (0, vs.d)(zs) : zs()
+            FC(Os) ? (0, zs.c)(ps) : ps()
           }));
-          Ps && eM((() => {
-            iM(ss, Ms)
+          ks && QC((() => {
+            MC(ss, Cs)
           }))
-        }(os, zs, Xs, void 0 !== ss.countAs)), gs) {
-        var is;
-        const Ms = null !== (is = ss.screen) && void 0 !== is ? is : {
-          text: (0, Ts.f)(os, !0),
+        }(qs, ps, xs, void 0 !== ss.countAs)), Os) {
+        var Ts;
+        const Cs = null !== (Ts = ss.screen) && void 0 !== Ts ? Ts : {
+          text: (0, Ls.e)(qs, !0),
           reload: !0,
           stillBlocked: null
         };
-        eM((() => {
-          tM(Ms)
+        QC((() => {
+          XC(Cs)
         }))
       }
-      return os
+      return qs
     }
 
-    function fM(ss) {
-      hM("counts", (async () => {
+    function WC(ss) {
+      JC("counts", (async () => {
         const {
-          peekVisitSessionId: Ms
-        } = await Promise.resolve().then((() => qs(1072)));
-        null !== Ms() && (await ss(), KM = !0)
+          peekVisitSessionId: Cs
+        } = await Promise.resolve().then((() => ts(1016)));
+        null !== Cs() && (await ss(), BC = !0)
       }))
     }
 
-    function RM() {
-      Promise.all([Promise.resolve().then((() => qs(1072))), qs.e(236).then((() => qs(36240)))]).catch((ss => {
-        console.warn(`${es} the counts' modules didn't load ahead`, ss)
+    function iC() {
+      Promise.all([Promise.resolve().then((() => ts(1016))), ts.e(236).then((() => ts(36312)))]).catch((ss => {
+        console.warn(`${Zs} the counts' modules didn't load ahead`, ss)
       }))
     }
 
-    function yM(ss) {
-      LM.has(ss.errorKind) || (LM.add(ss.errorKind), fM((async () => {
+    function rC(ss) {
+      LC.has(ss.errorKind) || (LC.add(ss.errorKind), WC((async () => {
         const {
-          reportClientError: Ms
-        } = await Promise.resolve().then((() => qs(2168)));
-        Ms(ss.errorKind, ss.error, ss.code, !0, void 0, ss.fields)
+          reportClientError: Cs
+        } = await Promise.resolve().then((() => ts(2126)));
+        Cs(ss.errorKind, ss.error, ss.code, !0, void 0, ss.fields)
       })))
     }
 
-    function CM(ss, Ms) {
-      hM("render_lost", (async () => {
+    function ZC(ss, Cs) {
+      JC("render_lost", (async () => {
         const [{
-          reportClientError: Ps
+          reportClientError: ks
         }, {
-          CAPPED_COUNTS_VISIT_CAP: as
-        }] = await Promise.all([Promise.resolve().then((() => qs(2168))), qs.e(236).then((() => qs(36240)))]);
-        Ps("render_lost", Ms, ss, !0, as)
+          CAPPED_COUNTS_VISIT_CAP: os
+        }] = await Promise.all([Promise.resolve().then((() => ts(2126))), ts.e(236).then((() => ts(36312)))]);
+        ks("render_lost", Cs, ss, !0, os)
       }))
     }
 
-    function eM(ss) {
+    function QC(ss) {
       try {
         ss()
-      } catch (Ms) {
+      } catch (Cs) {
         try {
-          console.warn(`${es} could not send a report`, Ms)
+          console.warn(`${Zs} could not send a report`, Cs)
         } catch {}
       }
     }
 
-    function hM(ss, Ms) {
+    function JC(ss, Cs) {
       try {
-        const qs = Ms().catch((Ms => {
-          console.warn(`${es} could not send the report to ${ss}`, Ms)
+        const ts = Cs().catch((Cs => {
+          console.warn(`${Zs} could not send the report to ${ss}`, Cs)
         })).finally((() => {
-          TM.delete(qs)
+          gC.delete(ts)
         }));
-        TM.add(qs)
-      } catch (qs) {
-        console.warn(`${es} could not send the report to ${ss}`, qs)
+        gC.add(ts)
+      } catch (ts) {
+        console.warn(`${Zs} could not send the report to ${ss}`, ts)
       }
     }
-    async function NM(ss) {
-      let Ms;
-      (0, ds.g)();
-      const qs = new Promise((qs => {
-        Ms = setTimeout(qs, ss)
+    async function IC(ss) {
+      let Cs;
+      (0, Ds.g)();
+      const ts = new Promise((ts => {
+        Cs = setTimeout(ts, ss)
       }));
-      await Promise.race([uM(), qs]), clearTimeout(Ms)
+      await Promise.race([YC(), ts]), clearTimeout(Cs)
     }
-    async function uM() {
-      if (await Promise.allSettled([...TM]), KM) try {
+    async function YC() {
+      if (await Promise.allSettled([...gC]), BC) try {
         const {
           flushClientAnalyticsEvents: ss
-        } = await Promise.resolve().then((() => qs(1825)));
+        } = await Promise.resolve().then((() => ts(1815)));
         await ss()
       } catch (ss) {
-        console.warn(`${es} could not send the counts`, ss)
+        console.warn(`${Zs} could not send the counts`, ss)
       }
     }
-    async function VM() {
-      for (; TM.size > 0;) await Promise.allSettled([...TM])
+    async function dC() {
+      for (; gC.size > 0;) await Promise.allSettled([...gC])
     }
 
-    function wM() {
-      IM.clear(), kM = 0, KM = !1, oM = 0, BM.clear(), xM = 0, LM.clear(), (0, Bs.s)()
+    function eC() {
+      cC.clear(), KC = 0, BC = !1, qC = 0, fC.clear(), RC = 0, LC.clear(), (0, fs.v)()
     }
 
-    function rM(ss) {
-      const Ms = "object" === typeof ss && null !== ss ? ss.type : ss;
-      return "string" !== typeof Ms ? "sky not named" : `sky ${JSON.stringify(Array.from(Ms).slice(0,XM).join(""))}`
+    function NC(ss) {
+      const Cs = "object" === typeof ss && null !== ss ? ss.type : ss;
+      return "string" !== typeof Cs ? "sky not named" : `sky ${JSON.stringify(Array.from(Cs).slice(0,xC).join(""))}`
     }
 
-    function jM(ss, Ms, qs, Ps) {
-      xM += Ms;
+    function mC(ss, Cs, ts, ks) {
+      RC += Cs;
       for (const {
-          code: gs,
-          detail: vs
+          code: Os,
+          detail: zs
         }
         of ss) {
-        var as, Ys, bs;
-        const ss = (0, os.ze)(gs),
-          Ms = (0, Bs.h)(gs, vs),
-          Fs = Ms ? "CORE-RenderLinkPending" : `CORE-${ss}`,
-          zs = (0, Bs.b)(gs, vs),
-          Xs = null === Ps || void 0 === Ps ? void 0 : Ps(gs, vs),
-          ds = void 0 !== (null === zs || void 0 === zs ? void 0 : zs.gpuDetails),
-          is = ds ? null === (as = (0, Zs.v)()) || void 0 === as ? void 0 : as.renderer : void 0,
-          Ds = ds ? ` ${(0,Bs.m)()}` : "",
-          ts = Array.from([is && `gpu ${(0,Os.b)(is)}`, Xs].filter(Boolean).join("; ")).slice(0, zM).join(""),
-          Gs = `core error ${ss}${null!==(Ys=null===zs||void 0===zs?void 0:zs.words)&&void 0!==Ys?Ys:""}${Ds}${ts?`: ${ts}`:""}`,
-          Us = {
-            errorCode: String(gs),
-            detail: String(vs),
-            droppedBefore: String(xM),
-            wasmBuild: qs.wasm,
-            clientVersion: qs.client,
-            ...null === zs || void 0 === zs ? void 0 : zs.gpuDetails,
-            ...sq(gs, vs)
+        var os, Es, Ps;
+        const ss = (0, qs.le)(Os),
+          Cs = (0, fs.j)(Os, zs),
+          hs = Cs ? "CORE-RenderLinkPending" : `CORE-${ss}`,
+          ps = (0, fs.d)(Os, zs),
+          xs = null === ks || void 0 === ks ? void 0 : ks(Os, zs),
+          Ds = void 0 !== (null === ps || void 0 === ps ? void 0 : ps.gpuDetails),
+          Ts = Ds ? null === (os = (0, As.z)()) || void 0 === os ? void 0 : os.renderer : void 0,
+          Ms = Ds ? ` ${(0,fs.p)()}` : "",
+          ws = Array.from([Ts && `gpu ${(0,Hs.c)(Ts)}`, xs].filter(Boolean).join("; ")).slice(0, pC).join(""),
+          Xs = `core error ${ss}${null!==(Es=null===ps||void 0===ps?void 0:ps.words)&&void 0!==Es?Es:""}${Ms}${ws?`: ${ws}`:""}`,
+          Ss = {
+            errorCode: String(Os),
+            detail: String(zs),
+            droppedBefore: String(RC),
+            wasmBuild: ts.wasm,
+            clientVersion: ts.client,
+            ...null === ps || void 0 === ps ? void 0 : ps.gpuDetails,
+            ...st(Os, zs)
           };
-        null !== zs && (0, Bs.q)(zs) ? eM((() => {
-          console.warn(`${es} coreError ${Fs}: ${Gs} (not sent: the session's render warnings of its kind went)`, Us)
-        })) : mM(gs) ? eM((() => {
-          console.warn(`${es} coreError ${Fs}: ${Gs} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, Us)
-        })) : AM({
-          kind: Ms ? "recovered" : qq(gs, vs),
-          code: Fs,
-          site: hs,
+        null !== ps && (0, fs.s)(ps) ? QC((() => {
+          console.warn(`${Zs} coreError ${hs}: ${Xs} (not sent: the session's render warnings of its kind went)`, Ss)
+        })) : jC(Os) ? QC((() => {
+          console.warn(`${Zs} coreError ${hs}: ${Xs} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, Ss)
+        })) : yC({
+          kind: Cs ? "recovered" : tt(Os, zs),
+          code: hs,
+          site: Qs,
           fatal: !1,
-          message: Gs,
-          details: Us,
-          instance: null !== (bs = null === zs || void 0 === zs ? void 0 : zs.instance) && void 0 !== bs ? bs : Mq(gs, vs)
+          message: Xs,
+          details: Ss,
+          instance: null !== (Ps = null === ps || void 0 === ps ? void 0 : ps.instance) && void 0 !== Ps ? Ps : Ct(Os, zs)
         })
       }
     }
 
-    function mM(ss) {
-      if (ss !== os.M.AudioUnknownSound && ss !== os.M.PresentationClipUnplayable) return !1;
+    function jC(ss) {
+      if (ss !== qs.O.AudioUnknownSound && ss !== qs.O.PresentationClipUnplayable) return !1;
       const {
-        gameNameWithVariation: Ms,
-        lobbyName: qs
-      } = (0, bs.e)();
-      return null !== Ms && (!!(0, Ps.o)(Ms) || ss === os.M.AudioUnknownSound && (0, as.j)(Ms, qs))
+        gameNameWithVariation: Cs,
+        lobbyName: ts
+      } = (0, Ps.b)();
+      return null !== Cs && (!!(0, ks.j)(Cs) || ss === qs.O.AudioUnknownSound && (0, os.i)(Cs, ts))
     }
 
-    function sq(ss, Ms) {
-      if (ss !== os.M.RenderDeviceLost) return;
-      const qs = Ms >>> os.Y.LINKS_IN_FLIGHT_SHIFT & os.Y.LINKS_IN_FLIGHT_MAX,
-        Ps = Ms >>> os.Y.OLDEST_LINK_SHIFT & os.Y.OLDEST_LINK_MAX;
+    function st(ss, Cs) {
+      if (ss !== qs.O.RenderDeviceLost) return;
+      const ts = Cs >>> qs.Y.LINKS_IN_FLIGHT_SHIFT & qs.Y.LINKS_IN_FLIGHT_MAX,
+        ks = Cs >>> qs.Y.OLDEST_LINK_SHIFT & qs.Y.OLDEST_LINK_MAX;
       return {
-        linksInFlight: String(qs),
-        oldestLinkMs: String(Ps * os.Y.OLDEST_LINK_UNIT_MS)
+        linksInFlight: String(ts),
+        oldestLinkMs: String(ks * qs.Y.OLDEST_LINK_UNIT_MS)
       }
     }
 
-    function Mq(ss, Ms) {
-      return ss === os.M.RenderDeviceLost && 0 !== (Ms & os.Y.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    function Ct(ss, Cs) {
+      return ss === qs.O.RenderDeviceLost && 0 !== (Cs & qs.Y.RESTORE_UNHELD) ? "restoreUnheld" : void 0
     }
 
-    function qq(ss, Ms) {
-      return ss === os.M.JobsHeapGaveUp ? "meshHeap" : (0, Bs.j)(ss, Ms) ? "linksReadAfterView" : (0, Bs.f)(ss, Ms) ? "linkCensus" : "coreError"
+    function tt(ss, Cs) {
+      return ss === qs.O.JobsHeapGaveUp ? "meshHeap" : (0, fs.l)(ss, Cs) ? "linksReadAfterView" : (0, fs.h)(ss, Cs) ? "linkCensus" : "coreError"
     }
 
-    function Pq(ss) {
-      return (0, fs.l)(ss instanceof Rs.e ? ss.trap : ss, ns.H, ns.gb)
+    function kt(ss) {
+      return (0, ys.m)(ss instanceof Ws.b ? ss.trap : ss, Bs.D, Bs.eb)
     }
 
-    function aq(ss, Ms, qs) {
-      return bq(ss, Ms, qs, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    function ot(ss, Cs, ts) {
+      return Pt(ss, Cs, ts, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
     }
 
-    function Yq(ss, Ms, qs) {
-      return bq(ss, Ms, qs, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    function Et(ss, Cs, ts) {
+      return Pt(ss, Cs, ts, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
     }
 
-    function bq(ss, Ms, qs, Ps, as) {
+    function Pt(ss, Cs, ts, ks, os) {
       let {
-        memoryDetails: Ys = {},
-        memoryStep: bs
-      } = Ps;
+        memoryDetails: Es = {},
+        memoryStep: Ps
+      } = ks;
       const {
-        code: gs,
-        details: vs,
-        message: Fs
-      } = (0, Es.G)(ss, Ms), zs = [];
-      Object.assign(vs, (0, ys.e)(ss.error)), null !== qs && (vs.trapKind = qs.kind, null !== qs.panic && (vs.panic = (0, fs.h)(qs.panic)), qs.refusedBytes > 0 && (vs.refusedAllocation = String(qs.refusedBytes)), zs.push((0, fs.o)(qs.kind, qs.refusedBytes))), void 0 !== bs && zs.push(`memory=${bs}`);
-      const Xs = ss.error instanceof gq;
-      return Xs && (0, ls.F)(), AM({
+        code: Os,
+        details: zs,
+        message: hs
+      } = (0, vs.C)(ss, Cs), ps = [];
+      Object.assign(zs, (0, is.g)(ss.error)), null !== ts && (zs.trapKind = ts.kind, null !== ts.panic && (zs.panic = (0, ys.k)(ts.panic)), ts.refusedBytes > 0 && (zs.refusedAllocation = String(ts.refusedBytes)), ps.push((0, ys.p)(ts.kind, ts.refusedBytes))), void 0 !== Ps && ps.push(`memory=${Ps}`);
+      const xs = ss.error instanceof Ot;
+      return xs && (0, gs.C)(), yC({
         kind: "crash",
-        code: gs,
+        code: Os,
         site: ss.site,
-        fatal: as,
-        message: [...zs, Fs].join("; "),
+        fatal: os,
+        message: [...ps, hs].join("; "),
         details: {
-          ...vs,
-          ...Ys,
-          ...void 0 === bs ? {} : {
-            memoryStep: bs
+          ...zs,
+          ...Es,
+          ...void 0 === Ps ? {} : {
+            memoryStep: Ps
           }
         },
         error: ss.error,
-        screen: Xs ? Fq("graphicsLost") : void 0
+        screen: xs ? ht("graphicsLost") : void 0
       })
     }
-    class gq extends Error {}
+    class Ot extends Error {}
 
-    function vq(ss, Ms, qs) {
-      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      return "download" !== ss && (0, ls.F)(), AM({
+    function zt(ss, Cs, ts) {
+      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      return "download" !== ss && (0, gs.C)(), yC({
         kind: "unsupported",
-        code: Ms,
-        site: Ns,
+        code: Cs,
+        site: Is,
         fatal: !0,
-        message: qs,
+        message: ts,
         details: {
-          ...Ps,
+          ...ks,
           cause: ss,
-          status: Ms
+          status: Cs
         },
-        screen: Fq(ss)
+        screen: ht(ss)
       })
     }
 
-    function Fq(ss) {
-      const Ms = (0, Ys.u)(Gs.siteUsed),
-        qs = (0, Ts.q)(ss, Ms),
-        Ps = "noContext" === ss || "graphicsLost" === ss ? (0, Ts.k)(ss, Ms) : null;
+    function ht(ss) {
+      const Cs = (0, Es.w)(Xs.siteUsed),
+        ts = (0, Ls.v)(ss, Cs),
+        ks = "noContext" === ss || "graphicsLost" === ss ? (0, Ls.o)(ss, Cs) : null;
       return {
-        text: qs,
-        reload: "general:tryAgain" === qs.confirm,
-        stillBlocked: Ps
+        text: ts,
+        reload: "general:tryAgain" === ts.confirm,
+        stillBlocked: ks
       }
     }
 
-    function zq(ss, Ms, qs) {
-      return AM({
+    function pt(ss, Cs, ts) {
+      return yC({
         kind: "recovered",
         code: "reprobed" === ss ? "no_backend_reprobed" : "no_backend_wasm_reload",
-        site: Ns,
+        site: Is,
         fatal: !1,
-        message: qs,
+        message: ts,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          decline: Ms,
+          decline: Cs,
           step: ss
         }
       })
     }
-    const Xq = 9;
+    const xt = 9;
 
-    function dq(ss) {
-      const Ms = "recovered" === ss.outcome ? "recovered" : "gave_up",
-        qs = "load" === ss.step ? `wasm_load_${Ms}${ss.oom?"_oom":""}` : `no_context_${Ms}`;
-      return "recovered" === ss.outcome ? `${qs}_t${Math.min(ss.tries,Xq)}` : "load" === ss.step ? `${qs}_${ss.stage}` : qs
+    function Dt(ss) {
+      const Cs = "recovered" === ss.outcome ? "recovered" : "gave_up",
+        ts = "load" === ss.step ? `wasm_load_${Cs}${ss.oom?"_oom":""}` : `no_context_${Cs}`;
+      return "recovered" === ss.outcome ? `${ts}_t${Math.min(ss.tries,xt)}` : "load" === ss.step ? `${ts}_${ss.stage}` : ts
     }
 
-    function oq(ss) {
+    function qt(ss) {
       const {
-        step: Ms,
-        outcome: qs,
-        tries: Ps,
-        detail: as,
-        details: Ys = {}
-      } = ss, bs = "load" === ss.step ? {
+        step: Cs,
+        outcome: ts,
+        tries: ks,
+        detail: os,
+        details: Es = {}
+      } = ss, Ps = "load" === ss.step ? {
         stage: ss.stage,
         ...ss.oom ? {
           oom: "true"
         } : {}
       } : {};
-      return AM({
+      return yC({
         kind: "recovered",
-        code: dq(ss),
-        site: Ns,
+        code: Dt(ss),
+        site: Is,
         fatal: !1,
-        message: as,
+        message: os,
         details: {
-          ...Ys,
-          step: Ms,
-          outcome: qs,
-          tries: String(Ps),
-          ...bs
+          ...Es,
+          step: Cs,
+          outcome: ts,
+          tries: String(ks),
+          ...Ps
         }
       })
     }
 
-    function Bq(ss) {
-      return AM({
+    function ft(ss) {
+      return yC({
         kind: "recovered",
         code: "WEBGPU-unknownLimits",
-        site: vM,
+        site: zC,
         fatal: !1,
         message: "WebGPU dropped required limits the browser doesn't name",
         details: {
@@ -1482,97 +1482,97 @@ export const modules = {
         }
       })
     }
-    const Oq = "reload=wasm";
+    const Ht = "reload=wasm";
 
-    function Jq(ss, Ms, qs) {
-      return AM({
+    function Tt(ss, Cs, ts) {
+      return yC({
         kind: "unsupported",
-        code: Ms,
-        site: Ns,
+        code: Cs,
+        site: Is,
         fatal: !1,
-        message: [Oq, qs].join("; "),
+        message: [Ht, ts].join("; "),
         details: {
           cause: ss,
-          status: Ms,
+          status: Cs,
           fallback: "wasmReload"
         }
       })
     }
 
-    function iq() {
+    function Mt() {
       const {
         code: ss,
-        message: Ms
-      } = As.d;
-      return AM({
+        message: Cs
+      } = Us.b;
+      return yC({
         kind: "unstreamedLoad",
         code: ss,
-        site: Ns,
+        site: Is,
         fatal: !1,
-        message: Ms
+        message: Cs
       })
     }
-    class Dq extends Error {
+    class wt extends Error {
       constructor() {
         super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
       }
     }
 
-    function tq(ss) {
-      return ss instanceof ps.m ? 0 === ss.code ? "JOIN-matchmake" : `JOIN-${ss.code}` : ss instanceof ps.b ? 0 === ss.code ? `JOIN-${ss.stage}` : `JOIN-${ss.stage}-${ss.code}` : ss instanceof Ss.c ? "JOIN-gameCode" : ss instanceof Dq ? "JOIN-turnstilePage" : ss instanceof ps.x ? "JOIN-trafficCheck" : ss instanceof Qs.d ? "JOIN-timeout" : "JOIN-network"
+    function Xt(ss) {
+      return ss instanceof Gs.t ? 0 === ss.code ? "JOIN-matchmake" : `JOIN-${ss.code}` : ss instanceof Gs.e ? 0 === ss.code ? `JOIN-${ss.stage}` : `JOIN-${ss.stage}-${ss.code}` : ss instanceof Vs.d ? "JOIN-gameCode" : ss instanceof wt ? "JOIN-turnstilePage" : ss instanceof Gs.J ? "JOIN-trafficCheck" : ss instanceof us.d ? "JOIN-timeout" : "JOIN-network"
     }
 
-    function Gq(ss, Ms) {
-      const qs = (0, ys.l)(ss),
-        Ps = {
-          wasmBuild: Ms.wasm,
-          clientVersion: Ms.client
+    function At(ss, Cs) {
+      const ts = (0, is.l)(ss),
+        ks = {
+          wasmBuild: Cs.wasm,
+          clientVersion: Cs.client
         },
-        as = ss instanceof Dq ? {
-          text: (0, Ts.m)(),
+        os = ss instanceof wt ? {
+          text: (0, Ls.p)(),
           reload: !1,
           stillBlocked: null
         } : void 0,
-        Ys = (0, Hs.f)(ss),
-        bs = "expected" !== Ys;
-      return AM({
+        Es = (0, as.g)(ss),
+        Ps = "expected" !== Es;
+      return yC({
         kind: "join",
-        code: tq(ss),
-        site: us,
+        code: Xt(ss),
+        site: Ys,
         fatal: !0,
-        message: qs,
-        details: Ps,
+        message: ts,
+        details: ks,
         error: ss,
-        screen: as,
-        toTransport: bs,
-        instance: Ys
+        screen: os,
+        toTransport: Ps,
+        instance: Es
       })
     }
 
-    function Zq(ss, Ms, qs) {
-      var Ps;
-      const as = (0, Hs.f)(ss),
-        Ys = {
-          cause: (ss instanceof ps.b || ss instanceof ps.m) && null !== (Ps = ss.serverText) && void 0 !== Ps ? Ps : "",
-          sinceJoinStart: (0, Us.c)(qs.sinceJoinStartMs),
-          game: qs.game,
-          ...(0, Us.k)(),
-          wasmBuild: Ms.wasm,
-          clientVersion: Ms.client
+    function St(ss, Cs, ts) {
+      var ks;
+      const os = (0, as.g)(ss),
+        Es = {
+          cause: (ss instanceof Gs.e || ss instanceof Gs.t) && null !== (ks = ss.serverText) && void 0 !== ks ? ks : "",
+          sinceJoinStart: (0, Ss.b)(ts.sinceJoinStartMs),
+          game: ts.game,
+          ...(0, Ss.l)(),
+          wasmBuild: Cs.wasm,
+          clientVersion: Cs.client
         };
-      return AM({
+      return yC({
         kind: "pageJoin",
-        code: tq(ss),
-        site: us,
+        code: Xt(ss),
+        site: Ys,
         fatal: !1,
-        message: (0, ys.l)(ss),
-        details: Ys,
+        message: (0, is.l)(ss),
+        details: Es,
         error: ss,
-        toTransport: "unrecognised" === as,
-        instance: as
+        toTransport: "unrecognised" === os,
+        instance: os
       })
     }
-    const Uq = {
+    const ut = {
       renewed: {
         code: "CORE-seatRenewed",
         message: "the early seat outlasted the room's hold, so the join reserved another"
@@ -1591,672 +1591,672 @@ export const modules = {
       }
     };
 
-    function Qq(ss, Ms) {
+    function nt(ss, Cs) {
       let {
-        unused: qs,
-        answered: Ps,
-        bC: as
+        unused: ts,
+        answered: ks,
+        ZJ: os
       } = ss;
       const {
-        code: Ys,
-        message: bs
-      } = Uq[qs], gs = {
-        unused: qs,
-        answered: String(Ps),
-        bC: String(as),
-        wasmBuild: Ms.wasm,
-        clientVersion: Ms.client
+        code: Es,
+        message: Ps
+      } = ut[ts], Os = {
+        unused: ts,
+        answered: String(ks),
+        ZJ: String(os),
+        wasmBuild: Cs.wasm,
+        clientVersion: Cs.client
       };
-      return AM({
+      return yC({
         kind: "seat",
-        code: Ys,
-        site: us,
+        code: Es,
+        site: Ys,
         fatal: !1,
-        message: bs,
-        details: gs
+        message: Ps,
+        details: Os
       })
     }
 
-    function Wq(ss, Ms, qs) {
-      var Ps;
-      let as = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (Ps = ss.name) && void 0 !== Ps ? Ps : String(ss.code);
-      const Ys = {
+    function vt(ss, Cs, ts) {
+      var ks;
+      let os = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (ks = ss.name) && void 0 !== ks ? ks : String(ss.code);
+      const Es = {
           closeCode: String(ss.code),
           recognised: String(null !== ss.name),
-          closeReason: qs.closeReason,
-          sinceJoined: (0, Us.c)(qs.sinceJoinedMs),
-          game: qs.game,
-          ...(0, Us.k)(),
-          wasmBuild: Ms.wasm,
-          clientVersion: Ms.client
+          closeReason: ts.closeReason,
+          sinceJoined: (0, Ss.b)(ts.sinceJoinedMs),
+          game: ts.game,
+          ...(0, Ss.l)(),
+          wasmBuild: Cs.wasm,
+          clientVersion: Cs.client
         },
-        bs = null === ss.name && !(0, Us.e)(ss.code);
-      return AM({
+        Ps = null === ss.name && !(0, Ss.e)(ss.code);
+      return yC({
         kind: "disconnect",
-        code: as,
-        site: Vs,
+        code: os,
+        site: ds,
         fatal: !1,
         message: "Left room",
-        details: Ys,
-        toTransport: bs
+        details: Es,
+        toTransport: Ps
       })
     }
 
-    function Eq(ss, Ms) {
-      const qs = {
-        ...(0, is.p)(ss),
-        wasmBuild: Ms.wasm,
-        clientVersion: Ms.client
+    function lt(ss, Cs) {
+      const ts = {
+        ...(0, Ts.m)(ss),
+        wasmBuild: Cs.wasm,
+        clientVersion: Cs.client
       };
-      return AM({
+      return yC({
         kind: "disconnect",
         code: `reconnect-${ss.reason}`,
-        site: us,
+        site: Ys,
         fatal: !1,
         message: "Reconnect failed",
-        details: qs
+        details: ts
       })
     }
 
-    function cq(ss) {
-      return ss.error instanceof Is.e ? `MODEL-${ss.error.status}` : ss.error instanceof ks.j ? "MODEL-ring" : "MODEL-network"
+    function Vt(ss) {
+      return ss.error instanceof bs.h ? `MODEL-${ss.error.status}` : ss.error instanceof cs.n ? "MODEL-ring" : "MODEL-network"
     }
 
-    function Sq(ss, Ms) {
-      const qs = cq(ss),
-        Ps = `model file ${ss.file} ${ss.startup?"(startup) ":""}could not load`,
-        as = {
+    function Gt(ss, Cs) {
+      const ts = Vt(ss),
+        ks = `model file ${ss.file} ${ss.startup?"(startup) ":""}could not load`,
+        os = {
           file: String(ss.file),
           url: ss.url,
-          wasmBuild: Ms.wasm,
-          clientVersion: Ms.client
+          wasmBuild: Cs.wasm,
+          clientVersion: Cs.client
         };
-      return AM({
+      return yC({
         kind: ss.startup ? "model" : "modelLate",
-        code: qs,
-        site: ws,
+        code: ts,
+        site: es,
         fatal: ss.startup,
-        message: Ps,
-        details: as,
+        message: ks,
+        details: os,
         error: ss.error
       })
     }
 
-    function pq(ss, Ms) {
-      const qs = {
-        wasmBuild: Ms.wasm,
-        clientVersion: Ms.client
+    function Ft(ss, Cs) {
+      const ts = {
+        wasmBuild: Cs.wasm,
+        clientVersion: Cs.client
       };
-      return AM({
+      return yC({
         kind: "model",
         code: "CORE-modelWorkerPool",
-        site: rs,
+        site: Ns,
         fatal: !1,
         message: "the model workers could not start: no model can build",
-        details: qs,
+        details: ts,
         error: ss
       })
     }
 
-    function Hq(ss, Ms, qs) {
-      const Ps = {
-        delayMs: String(Ms),
-        wasmBuild: qs.wasm,
-        clientVersion: qs.client
+    function Bt(ss, Cs, ts) {
+      const ks = {
+        delayMs: String(Cs),
+        wasmBuild: ts.wasm,
+        clientVersion: ts.client
       };
-      ss instanceof Is.e && (Ps.status = String(ss.status));
-      return AM({
+      ss instanceof bs.h && (ks.status = String(ss.status));
+      return yC({
         kind: "recovered",
         code: "CORE-modelsModuleRetry",
-        site: rs,
+        site: Ns,
         fatal: !1,
         message: "the models module didn't download: fetching it again",
-        details: Ps,
+        details: ks,
         error: ss
       })
     }
 
-    function Kq(ss, Ms) {
-      const qs = {
-        wasmBuild: Ms.wasm,
-        clientVersion: Ms.client
+    function bt(ss, Cs) {
+      const ts = {
+        wasmBuild: Cs.wasm,
+        clientVersion: Cs.client
       };
-      return AM({
+      return yC({
         kind: "worldgenLoad",
         code: "CORE-worldgenLoad",
-        site: Es.C,
+        site: vs.y,
         fatal: !1,
         message: "world-gen worker code could not load",
-        details: qs,
+        details: ts,
         error: ss
       })
     }
 
-    function nq(ss, Ms) {
-      const qs = {
-        wasmBuild: Ms.wasm,
-        clientVersion: Ms.client
+    function ct(ss, Cs) {
+      const ts = {
+        wasmBuild: Cs.wasm,
+        clientVersion: Cs.client
       };
-      return AM({
+      return yC({
         kind: "texturePackLoad",
         code: "CORE-texturePackLoad",
-        site: aM,
+        site: oC,
         fatal: !1,
         message: "texture pack feed code could not load",
-        details: qs,
+        details: ts,
         error: ss
       })
     }
 
-    function Iq(ss, Ms, qs, Ps) {
-      const as = {
-        wasmBuild: Ps.wasm,
-        clientVersion: Ps.client
+    function Kt(ss, Cs, ts, ks) {
+      const os = {
+        wasmBuild: ks.wasm,
+        clientVersion: ks.client
       };
-      return AM({
+      return yC({
         kind: "texturePackKeptOut",
-        code: (0, Xs.e)("wasm", ss, Ms),
-        site: YM,
+        code: (0, xs.g)("wasm", ss, Cs),
+        site: EC,
         fatal: !1,
-        message: Ms.detail,
-        details: as,
-        error: qs
+        message: Cs.detail,
+        details: os,
+        error: ts
       })
     }
 
-    function kq(ss, Ms) {
+    function Rt(ss, Cs) {
       const {
-        frames: qs,
-        acks: Ps,
-        mask: as,
-        outcome: Ys
-      } = ss, bs = {
-        frames: String(qs),
-        acks: String(Ps),
-        mask: String(as),
-        outcome: null !== Ys && void 0 !== Ys ? Ys : "resynced",
-        wasmBuild: Ms.wasm,
-        clientVersion: Ms.client
+        frames: ts,
+        acks: ks,
+        mask: os,
+        outcome: Es
+      } = ss, Ps = {
+        frames: String(ts),
+        acks: String(ks),
+        mask: String(os),
+        outcome: null !== Es && void 0 !== Es ? Es : "resynced",
+        wasmBuild: Cs.wasm,
+        clientVersion: Cs.client
       };
-      return AM({
+      return yC({
         kind: "recovered",
-        code: "rejoined" === Ys ? "CORE-eventOverflowRejoin" : "failed" === Ys ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
-        site: qM,
+        code: "rejoined" === Es ? "CORE-eventOverflowRejoin" : "failed" === Es ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: tC,
         fatal: !1,
-        message: `the event buffer refused records in ${qs} frames`,
-        details: bs
+        message: `the event buffer refused records in ${ts} frames`,
+        details: Ps
       })
     }
 
-    function xq(ss, Ms, qs) {
-      return AM({
+    function Lt(ss, Cs, ts) {
+      return yC({
         kind: "recovered",
         code: "CORE-workerLost",
         site: ss,
         fatal: !1,
         message: `a ${ss} worker was lost`,
         details: {
-          reason: Ms,
-          wasmBuild: qs.wasm,
-          clientVersion: qs.client
+          reason: Cs,
+          wasmBuild: ts.wasm,
+          clientVersion: ts.client
         }
       })
     }
 
-    function Lq(ss, Ms, qs, Ps) {
-      const as = {
+    function gt(ss, Cs, ts, ks) {
+      const os = {
           reason: ss,
-          pageBuild: Ps.build,
-          pageAgeMin: String(Math.floor(Ps.ageMs / 6e4)),
-          wasmBuild: qs.wasm,
-          clientVersion: qs.client
+          pageBuild: ks.build,
+          pageAgeMin: String(Math.floor(ks.ageMs / 6e4)),
+          wasmBuild: ts.wasm,
+          clientVersion: ts.client
         },
-        Ys = Ms ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
-      return AM({
+        Es = Cs ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return yC({
         kind: "recovered",
         code: "CORE-worldgenWorkerLost",
-        site: Es.C,
+        site: vs.y,
         fatal: !1,
-        message: Ys,
-        details: as
+        message: Es,
+        details: os
       })
     }
 
-    function Tq(ss, Ms, qs) {
-      const Ps = {
-        wasmBuild: qs.wasm,
-        clientVersion: qs.client
+    function Ut(ss, Cs, ts) {
+      const ks = {
+        wasmBuild: ts.wasm,
+        clientVersion: ts.client
       };
-      return AM({
+      return yC({
         kind: "recovered",
         code: ss,
-        site: Es.n,
+        site: vs.n,
         fatal: !1,
-        message: Ms,
-        details: Ps
+        message: Cs,
+        details: ks
       })
     }
 
-    function lq(ss, Ms) {
-      const qs = {
+    function yt(ss, Cs) {
+      const ts = {
         lastReason: ss,
-        wasmBuild: Ms.wasm,
-        clientVersion: Ms.client
+        wasmBuild: Cs.wasm,
+        clientVersion: Cs.client
       };
-      return AM({
+      return yC({
         kind: "recovered",
         code: "CORE-worldgenGaveUp",
-        site: Es.C,
+        site: vs.y,
         fatal: !1,
         message: "no world-gen worker generated: chunks come whole",
-        details: qs
+        details: ts
       })
     }
 
-    function Aq(ss, Ms, qs) {
-      return AM({
+    function Wt(ss, Cs, ts) {
+      return yC({
         kind: "recovered",
         code: "CORE-memoryShed",
-        site: Es.m,
+        site: vs.l,
         fatal: !1,
-        message: `${(0,Ks.z)(ss)}: the session shed load`,
+        message: `${(0,Fs.w)(ss)}: the session shed load`,
         details: {
           cause: ss,
-          ...Ms,
-          wasmBuild: qs.wasm,
-          clientVersion: qs.client
+          ...Cs,
+          wasmBuild: ts.wasm,
+          clientVersion: ts.client
         }
       })
     }
 
-    function fq(ss, Ms, qs, Ps) {
-      var as, Ys;
+    function it(ss, Cs, ts, ks) {
+      var os, Es;
       return {
         game: ss,
-        cause: Ms,
-        census: null === qs ? "none" : JSON.stringify(qs),
-        gpu: null !== (as = null === (Ys = (0, Zs.v)()) || void 0 === Ys ? void 0 : Ys.renderer) && void 0 !== as ? as : "",
-        browser: (0, Bs.m)(),
-        wasmBuild: Ps.wasm,
-        clientVersion: Ps.client
+        cause: Cs,
+        census: null === ts ? "none" : JSON.stringify(ts),
+        gpu: null !== (os = null === (Es = (0, As.z)()) || void 0 === Es ? void 0 : Es.renderer) && void 0 !== os ? os : "",
+        browser: (0, fs.p)(),
+        wasmBuild: ks.wasm,
+        clientVersion: ks.client
       }
     }
 
-    function Rq(ss, Ms, qs, Ps) {
-      const as = (0, Bs.p)(),
-        Ys = {
-          ...fq(ss, Ms, qs, Ps),
-          renderWarned: String(as)
+    function rt(ss, Cs, ts, ks) {
+      const os = (0, fs.q)(),
+        Es = {
+          ...it(ss, Cs, ts, ks),
+          renderWarned: String(os)
         },
-        bs = `first view drew no whole terrain in ${xs.i/1e3} s, ${Ms}${as?", render warned":""}`;
-      return AM({
+        Ps = `first view drew no whole terrain in ${Ks.g/1e3} s, ${Cs}${os?", render warned":""}`;
+      return yC({
         kind: "noTerrain",
         code: "CORE-firstViewNoTerrain",
-        site: bM,
+        site: PC,
         fatal: !1,
-        message: bs,
-        details: Ys
+        message: Ps,
+        details: Es
       })
     }
 
-    function yq(ss, Ms, qs, Ps, as) {
-      const Ys = {
-          ...fq(ss, qs.cause, Ps, as),
-          waitedMs: String(Math.round(Ms.waitedMs)),
-          visibleMs: String(Math.round(Ms.visibleMs)),
-          drawnMs: String(Math.round(Ms.drawnMs)),
-          frames: String(Ms.frames),
-          renderPending: String(qs.renderPending),
-          viewWait: null === qs.wait ? "none" : qs.wait.slice(0, 6).join(",")
+    function Zt(ss, Cs, ts, ks, os) {
+      const Es = {
+          ...it(ss, ts.cause, ks, os),
+          waitedMs: String(Math.round(Cs.waitedMs)),
+          visibleMs: String(Math.round(Cs.visibleMs)),
+          drawnMs: String(Math.round(Cs.drawnMs)),
+          frames: String(Cs.frames),
+          renderPending: String(ts.renderPending),
+          viewWait: null === ts.wait ? "none" : ts.wait.slice(0, 6).join(",")
         },
-        bs = (0, cs.h)(Ms, qs);
-      return AM({
+        Ps = (0, ls.k)(Cs, ts);
+      return yC({
         kind: "viewUnshown",
         code: "CORE-firstViewUnshown",
-        site: bM,
+        site: PC,
         fatal: !1,
-        message: bs,
-        details: Ys
+        message: Ps,
+        details: Es
       })
     }
 
-    function Cq(ss, Ms, qs, Ps, as) {
-      const Ys = (0, Ds.f)(),
-        bs = (0, Ds.c)(ss, Ms, qs, Ps, Ys),
-        gs = {
-          gpuModel: Ys,
-          wasmBuild: as.wasm,
-          clientVersion: as.client
+    function Qt(ss, Cs, ts, ks, os) {
+      const Es = (0, Ms.d)(),
+        Ps = (0, Ms.b)(ss, Cs, ts, ks, Es),
+        Os = {
+          gpuModel: Es,
+          wasmBuild: os.wasm,
+          clientVersion: os.client
         };
-      return AM({
+      return yC({
         kind: "mainStall",
         code: "CORE-mainStall",
-        site: gM,
+        site: OC,
         fatal: !1,
-        message: bs,
-        details: gs
+        message: Ps,
+        details: Os
       })
     }
 
-    function eq(ss, Ms, qs) {
-      return AM({
+    function Jt(ss, Cs, ts) {
+      return yC({
         kind: "recovered",
         code: "CORE-workerStartTimeout",
         site: ss,
         fatal: !1,
         message: `a ${ss} worker did not start`,
         details: {
-          waitedMs: String(Math.round(Ms)),
-          wasmBuild: qs.wasm,
-          clientVersion: qs.client
+          waitedMs: String(Math.round(Cs)),
+          wasmBuild: ts.wasm,
+          clientVersion: ts.client
         }
       })
     }
 
-    function hq(ss, Ms, qs) {
-      return AM({
+    function It(ss, Cs, ts) {
+      return yC({
         kind: "recovered",
         code: "CORE-replayFault",
         site: ss,
         fatal: !1,
         message: `the replay's ${ss} failed`,
         details: {
-          wasmBuild: qs.wasm,
-          clientVersion: qs.client
+          wasmBuild: ts.wasm,
+          clientVersion: ts.client
         },
-        error: Ms
+        error: Cs
       })
     }
 
-    function Nq(ss, Ms) {
-      const qs = {
-          wasmBuild: Ms.wasm,
-          clientVersion: Ms.client
+    function Yt(ss, Cs) {
+      const ts = {
+          wasmBuild: Cs.wasm,
+          clientVersion: Cs.client
         },
-        Ps = ss instanceof Error ? ss.message : String(ss);
-      return AM({
+        ks = ss instanceof Error ? ss.message : String(ss);
+      return yC({
         kind: "recovered",
         code: "CORE-cameraDirector",
-        site: FM,
+        site: hC,
         fatal: !1,
         message: "the scripted camera's director threw",
-        details: qs,
-        instance: Ps,
+        details: ts,
+        instance: ks,
         error: ss
       })
     }
-    const uq = {
+    const dt = {
       lost: "render device was lost",
       frames_refused: "render device refused a frame",
       start_failed: "renderer couldn't start",
       pipeline_failed: "renderer's pipeline failed"
     };
 
-    function Vq(ss) {
+    function et(ss) {
       if (0 === ss) return "none";
-      const Ms = [60, 600, 3600].find((Ms => ss < Ms));
-      return void 0 === Ms ? "ge3600" : `lt${Ms}`
+      const Cs = [60, 600, 3600].find((Cs => ss < Cs));
+      return void 0 === Cs ? "ge3600" : `lt${Cs}`
     }
 
-    function wq(ss, Ms) {
-      return null === ss ? "unbound" : (0, ts.l)(Ms - ss)
+    function Nt(ss, Cs) {
+      return null === ss ? "unbound" : (0, ws.e)(Cs - ss)
     }
 
-    function rq(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
-      return [0 !== (ss & os.Y.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (ss & os.Y.LINKS_RUNNING) ? "links running" : "", `frames ${(0,Os.b)(Vq(ss&os.Y.FRAMES))}`, `up ${(0,Os.b)(wq(Ms,qs))}`].filter(Boolean).join(", ")
+    function mt(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
+      return [0 !== (ss & qs.Y.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (ss & qs.Y.LINKS_RUNNING) ? "links running" : "", `frames ${(0,Hs.c)(et(ss&qs.Y.FRAMES))}`, `up ${(0,Hs.c)(Nt(Cs,ts))}`].filter(Boolean).join(", ")
     }
 
-    function jq(ss, Ms, qs) {
-      const Ps = "lost" === Ms && void 0 !== qs ? ` (${qs})` : "";
-      return `the ${ss} ${uq[Ms]}${Ps}`
+    function jt(ss, Cs, ts) {
+      const ks = "lost" === Cs && void 0 !== ts ? ` (${ts})` : "";
+      return `the ${ss} ${dt[Cs]}${ks}`
     }
-    const mq = {
+    const sk = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
 
-    function sP(ss, Ms, qs, Ps) {
-      var as;
+    function Ck(ss, Cs, ts, ks) {
+      var os;
       let {
-        restoreLost: Ys = !1,
-        adapterRemembered: bs = !1
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, gs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
-      const vs = null === qs || void 0 === qs ? void 0 : qs.message,
-        Fs = "pipeline_failed" === Ms ? Ms : qs instanceof Ws.f ? "timeout" : (0, ts.q)("frames_refused" === Ms, "string" === typeof vs ? vs : ""),
-        zs = null === Ps.boundAtMs ? "unbound" : `up${(0,ts.h)(gs-Ps.boundAtMs)}`,
-        Xs = null === Ps.adapter ? "no adapter" : (0, ts.p)(Ps.adapter),
-        ds = `${!0===Ps.indirectHangs?" ih":""}${!0===Ps.restoresSkipped?" nr":""}${Ys?" rl":""}${bs?" ar":""}`,
-        os = `${Fs} ${(0,Ws.i)()?"hidden":"visible"} ${zs}${ds} ${Xs}`;
-      if ("webgpu" !== ss || "lost" !== Ms && "frames_refused" !== Ms) return {
-        detail: os,
+        restoreLost: Es = !1,
+        adapterRemembered: Ps = !1
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, Os = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const zs = null === ts || void 0 === ts ? void 0 : ts.message,
+        hs = "pipeline_failed" === Cs ? Cs : ts instanceof ns.f ? "timeout" : (0, ws.o)("frames_refused" === Cs, "string" === typeof zs ? zs : ""),
+        ps = null === ks.boundAtMs ? "unbound" : `up${(0,ws.d)(Os-ks.boundAtMs)}`,
+        xs = null === ks.adapter ? "no adapter" : (0, ws.k)(ks.adapter),
+        Ds = `${!0===ks.indirectHangs?" ih":""}${!0===ks.restoresSkipped?" nr":""}${Es?" rl":""}${Ps?" ar":""}`,
+        qs = `${hs} ${(0,ns.g)()?"hidden":"visible"} ${ps}${Ds} ${xs}`;
+      if ("webgpu" !== ss || "lost" !== Cs && "frames_refused" !== Cs) return {
+        detail: qs,
         count: void 0
       };
       return {
-        detail: os,
+        detail: qs,
         count: {
           errorKind: "render_lost",
-          error: new Error(os),
-          code: (0, ts.C)(Fs, null !== (as = Ps.boundAtMs) && void 0 !== as ? as : gs, gs).code,
+          error: new Error(qs),
+          code: (0, ws.v)(hs, null !== (os = ks.boundAtMs) && void 0 !== os ? os : Os, Os).code,
           fields: {
-            renderBackend: Cs.c.webgpu
+            renderBackend: rs.b.webgpu
           }
         }
       }
     }
 
-    function MP(ss, Ms, qs) {
+    function tk(ss, Cs, ts) {
       const {
-        count: Ps
-      } = sP("webgpu", ss, Ms, qs);
-      void 0 !== Ps && yM(Ps)
+        count: ks
+      } = Ck("webgpu", ss, Cs, ts);
+      void 0 !== ks && rC(ks)
     }
-    const qP = {
+    const kk = {
       samples: null,
       sunShadows: null,
       renderDistance: null
     };
 
-    function PP(ss) {
-      var Ms;
-      return null !== (Ms = ss instanceof Error ? ss.reason : void 0) && void 0 !== Ms ? Ms : ""
+    function Ek(ss) {
+      var Cs;
+      return null !== (Cs = ss instanceof Error ? ss.reason : void 0) && void 0 !== Cs ? Cs : ""
     }
 
-    function aP(ss, Ms, Ps) {
-      var as, Ys, bs, gs, vs;
+    function Pk(ss, Cs, ks) {
+      var os, Es, Ps, Os, zs;
       let {
-        from: zs,
-        cause: Xs = "lost",
-        restoreLost: ds = !1,
-        adapterRemembered: os = !1,
-        error: is,
-        context: Ds = mq,
-        session: Zs = qP
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, Us = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+        from: ps,
+        cause: xs = "lost",
+        restoreLost: Ds = !1,
+        adapterRemembered: qs = !1,
+        error: Ts,
+        context: Ms = sk,
+        session: As = kk
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, Ss = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
       const {
-        detail: Qs,
-        count: Ws
-      } = sP(ss, Xs, is, Ds, {
-        restoreLost: ds,
-        adapterRemembered: os
-      }, Us), Es = {
-        reloadFrom: null !== zs && void 0 !== zs ? zs : "",
-        losses: String(Ms),
-        cause: Xs,
-        detail: Qs,
-        vendor: null !== (as = null === (Ys = Ds.adapter) || void 0 === Ys ? void 0 : Ys.vendor) && void 0 !== as ? as : "",
-        architecture: null !== (bs = null === (gs = Ds.adapter) || void 0 === gs ? void 0 : gs.architecture) && void 0 !== bs ? bs : "",
-        indirectHangs: String(Ds.indirectHangs),
-        restoresSkipped: String(Ds.restoresSkipped),
-        restoreLost: String(ds),
-        adapterRemembered: String(os),
-        lossReason: PP(is),
-        samples: String(Zs.samples),
-        sunShadows: String(Zs.sunShadows),
-        renderDistance: String(Zs.renderDistance),
-        gpuFamily: null !== (vs = (0, Fs.e)()) && void 0 !== vs ? vs : "",
-        browser: (0, Bs.m)(),
-        siteUsed: Gs.siteUsed,
-        wasmBuild: Ps.wasm,
-        clientVersion: Ps.client
-      }, cs = "webgpu" !== ss && void 0 !== zs ? function(ss, Ms, qs, Ps) {
-        return `: ${ss}, ${Ms?"restore lost":"not restored"}, up ${(0,Os.b)(wq(qs,Ps))}`
-      }(zs, ds, Ds.boundAtMs, Us) : "", Ss = `${jq(ss,Xs)}${cs}`, ps = AM({
+        detail: us,
+        count: ns
+      } = Ck(ss, xs, Ts, Ms, {
+        restoreLost: Ds,
+        adapterRemembered: qs
+      }, Ss), vs = {
+        reloadFrom: null !== ps && void 0 !== ps ? ps : "",
+        losses: String(Cs),
+        cause: xs,
+        detail: us,
+        vendor: null !== (os = null === (Es = Ms.adapter) || void 0 === Es ? void 0 : Es.vendor) && void 0 !== os ? os : "",
+        architecture: null !== (Ps = null === (Os = Ms.adapter) || void 0 === Os ? void 0 : Os.architecture) && void 0 !== Ps ? Ps : "",
+        indirectHangs: String(Ms.indirectHangs),
+        restoresSkipped: String(Ms.restoresSkipped),
+        restoreLost: String(Ds),
+        adapterRemembered: String(qs),
+        lossReason: Ek(Ts),
+        samples: String(As.samples),
+        sunShadows: String(As.sunShadows),
+        renderDistance: String(As.renderDistance),
+        gpuFamily: null !== (zs = (0, hs.c)()) && void 0 !== zs ? zs : "",
+        browser: (0, fs.p)(),
+        siteUsed: Xs.siteUsed,
+        wasmBuild: ks.wasm,
+        clientVersion: ks.client
+      }, ls = "webgpu" !== ss && void 0 !== ps ? function(ss, Cs, ts, ks) {
+        return `: ${ss}, ${Cs?"restore lost":"not restored"}, up ${(0,Hs.c)(Nt(ts,ks))}`
+      }(ps, Ds, Ms.boundAtMs, Ss) : "", Vs = `${jt(ss,xs)}${ls}`, Gs = yC({
         kind: "recovered",
         code: "CORE-renderLost",
-        site: sM,
+        site: sC,
         fatal: !1,
-        message: Ss,
-        details: Es,
-        error: is,
-        countAs: Ws
+        message: Vs,
+        details: vs,
+        error: Ts,
+        countAs: ns
       });
-      return hM("ga", (async () => {
+      return JC("ga", (async () => {
         const {
-          logError: Ms
-        } = await Promise.resolve().then((() => qs(4604))), Ps = `${ts.e["webgpu"===ss?"WebGPU":"WebGL2"]}\n Error: ${Qs}`;
-        Ms("warning", Ps), Ms("error", Ps)
-      })), ps
+          logError: Cs
+        } = await Promise.resolve().then((() => ts(4686))), ks = `${ws.b["webgpu"===ss?"WebGPU":"WebGL2"]}\n Error: ${us}`;
+        Cs("warning", ks), Cs("error", ks)
+      })), Gs
     }
 
-    function YP(ss, Ms) {
-      var qs, Ps;
-      const as = null === ss.name ? "TEXTURE-sources" : null === ss.url ? "TEXTURE-nourl" : ss.error instanceof Ls.b ? `TEXTURE-${ss.error.status}` : "TEXTURE-network",
-        Ys = null === ss.name ? "terrain textures could not load" : `terrain texture ${ss.name} could not load`,
-        bs = {
-          texture: null !== (qs = ss.name) && void 0 !== qs ? qs : "",
-          url: null !== (Ps = ss.url) && void 0 !== Ps ? Ps : "",
-          wasmBuild: Ms.wasm,
-          clientVersion: Ms.client
+    function Ok(ss, Cs) {
+      var ts, ks;
+      const os = null === ss.name ? "TEXTURE-sources" : null === ss.url ? "TEXTURE-nourl" : ss.error instanceof Rs.d ? `TEXTURE-${ss.error.status}` : "TEXTURE-network",
+        Es = null === ss.name ? "terrain textures could not load" : `terrain texture ${ss.name} could not load`,
+        Ps = {
+          texture: null !== (ts = ss.name) && void 0 !== ts ? ts : "",
+          url: null !== (ks = ss.url) && void 0 !== ks ? ks : "",
+          wasmBuild: Cs.wasm,
+          clientVersion: Cs.client
         };
-      return AM({
+      return yC({
         kind: "terrainTexture",
-        code: as,
-        site: Es.B,
+        code: os,
+        site: vs.w,
         fatal: !1,
-        message: Ys,
-        details: bs,
+        message: Es,
+        details: Ps,
         error: ss.error
       })
     }
-    const bP = {
+    const zk = {
       previewAnimations: {
-        site: MM,
+        site: CC,
         prefix: "ANIMS",
         name: "the previews' animations"
       },
       builtInAnimations: {
-        site: PM,
+        site: kC,
         prefix: "BUILTIN",
         name: "the built-in animations"
       }
     };
 
-    function gP(ss, Ms, qs, Ps) {
+    function hk(ss, Cs, ts, ks) {
       const {
-        site: as,
-        prefix: Ys,
-        name: bs
-      } = bP[ss], {
-        stage: gs,
-        error: vs
-      } = qs;
-      return AM({
+        site: os,
+        prefix: Es,
+        name: Ps
+      } = zk[ss], {
+        stage: Os,
+        error: zs
+      } = ts;
+      return yC({
         kind: ss,
-        code: "decode" === gs ? null === vs ? `${Ys}-decode` : `${Ys}-trap` : vs instanceof Is.e ? `${Ys}-${vs.status}` : `${Ys}-network`,
-        site: as,
+        code: "decode" === Os ? null === zs ? `${Es}-decode` : `${Es}-trap` : zs instanceof bs.h ? `${Es}-${zs.status}` : `${Es}-network`,
+        site: os,
         fatal: !1,
-        message: "decode" === gs ? `${bs} did not decode` : `${bs} could not load`,
+        message: "decode" === Os ? `${Ps} did not decode` : `${Ps} could not load`,
         details: {
-          url: Ms,
-          wasmBuild: Ps.wasm,
-          clientVersion: Ps.client
+          url: Cs,
+          wasmBuild: ks.wasm,
+          clientVersion: ks.client
         },
-        error: vs
+        error: zs
       })
     }
-    const vP = "staleBuild";
+    const pk = "staleBuild";
 
-    function FP(ss, Ms, qs) {
-      const Ps = {
+    function xk(ss, Cs, ts) {
+      const ks = {
           failedSite: ss.site,
           url: ss.url,
           from: ss.from,
-          sameBuild: String(ss.from === Ms),
+          sameBuild: String(ss.from === Cs),
           reloadMs: String(Math.max(0, Date.now() - ss.at)),
-          wasmBuild: qs.wasm,
-          clientVersion: qs.client
+          wasmBuild: ts.wasm,
+          clientVersion: ts.client
         },
-        as = `reloaded into a newer build after ${ss.site} failed to load: ${ss.error}`;
-      return AM({
+        os = `reloaded into a newer build after ${ss.site} failed to load: ${ss.error}`;
+      return yC({
         kind: "staleBuild",
         code: "CORE-staleBuild",
-        site: vP,
+        site: pk,
         fatal: !1,
-        message: as,
-        details: Ps
+        message: os,
+        details: ks
       })
     }
   },
-  38995: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      i: () => as,
-      l: () => bs,
-      m: () => vs
+  39156: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Os,
+      g: () => os,
+      k: () => Ps,
+      o: () => zs
     });
-    var Ps = qs(6512);
-    const as = 3e4,
-      Ys = 900;
+    var ks = ts(6665);
+    const os = 3e4,
+      Es = 900;
 
-    function bs(ss, Ms) {
-      const qs = null === ss ? 0 : Ms - ss;
-      return qs <= Ys ? qs : 0
+    function Ps(ss, Cs) {
+      const ts = null === ss ? 0 : Cs - ss;
+      return ts <= Es ? ts : 0
     }
-    class gs {
+    class Os {
       constructor(ss) {
-        this.mz = ss, this.waitedMs = 0, this.lastMs = null
+        this.Rx = ss, this.waitedMs = 0, this.lastMs = null
       }
-      frame(ss, Ms) {
-        return !!Ms || (this.waitedMs += bs(this.lastMs, ss), this.lastMs = ss, !(this.waitedMs < as) && (this.mz(), !0))
+      frame(ss, Cs) {
+        return !!Cs || (this.waitedMs += Ps(this.lastMs, ss), this.lastMs = ss, !(this.waitedMs < os) && (this.Rx(), !0))
       }
     }
 
-    function vs(ss, Ms) {
-      return 0 === (ss & Ps.V.ChunkRequested) ? "no_chunk_request" : 0 === (ss & Ps.V.ChunkStored) ? "chunk_not_stored" : 0 === (ss & Ps.V.MeshLanded) ? "not_meshed" : null === Ms ? "no_frame_drawn" : 0 === Ms.terrainParts ? "no_terrain_parts" : Ms.terrainCompiling > 0 ? "terrain_compiling" : Ms.terrainOpaque + Ms.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    function zs(ss, Cs) {
+      return 0 === (ss & ks.Q.ChunkRequested) ? "no_chunk_request" : 0 === (ss & ks.Q.ChunkStored) ? "chunk_not_stored" : 0 === (ss & ks.Q.MeshLanded) ? "not_meshed" : null === Cs ? "no_frame_drawn" : 0 === Cs.terrainParts ? "no_terrain_parts" : Cs.terrainCompiling > 0 ? "terrain_compiling" : Cs.terrainOpaque + Cs.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
     }
   },
-  38992: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs,
-      f: () => bs,
-      h: () => zs
+  39148: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => zs,
+      g: () => Ps,
+      k: () => ps
     });
-    var Ps = qs(891),
-      as = qs(38995);
-    const Ys = ["view", "startup", "skipped"];
+    var ks = ts(818),
+      os = ts(39156);
+    const Es = ["view", "startup", "skipped"];
 
-    function bs(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
-      return 0 === ss.clientWidth || 0 === ss.clientHeight || 0 === Ms.width || 0 === Ms.height
+    function Ps(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+      return 0 === ss.clientWidth || 0 === ss.clientHeight || 0 === Cs.width || 0 === Cs.height
     }
 
-    function gs(ss) {
+    function Os(ss) {
       if (null === ss) return "none";
-      const [Ms, qs, Ps, as] = ss, Ys = [
-        ["link", Ms],
-        ["terrain", qs],
-        ["fb", Ps],
-        ["other", as]
+      const [Cs, ts, ks, os] = ss, Es = [
+        ["link", Cs],
+        ["terrain", ts],
+        ["hO", ks],
+        ["other", os]
       ];
-      let bs = "none",
-        gs = 0;
-      for (const [vs, Fs] of Ys) Fs > gs && (bs = vs, gs = Fs);
-      return bs
+      let Ps = "none",
+        Os = 0;
+      for (const [zs, hs] of Es) hs > Os && (Ps = zs, Os = hs);
+      return Ps
     }
-    class vs {
+    class zs {
       constructor(ss) {
         this.gap = ss, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
           view: 0,
@@ -2267,156 +2267,156 @@ export const modules = {
       get open() {
         return null !== this.chunkAtMs && !this.over
       }
-      playerChunk(ss, Ms) {
-        null !== this.chunkAtMs || this.over || (this.chunkAtMs = ss, Ms || this.pageShown(ss))
+      playerChunk(ss, Cs) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = ss, Cs || this.pageShown(ss))
       }
       pageShown(ss) {
         this.open && null === this.visibleFromMs && (this.visibleFromMs = ss, this.gap.restart(ss))
       }
-      animationFrame(ss, Ms, qs) {
-        !this.open || null === this.visibleFromMs || ss <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === Ms ? this.gap.paced() : "skipped" === Ms ? this.undrawn.skipped++ : "none" === Ms && this.undrawn[qs ? "startup" : "view"]++)
+      animationFrame(ss, Cs, ts) {
+        !this.open || null === this.visibleFromMs || ss <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === Cs ? this.gap.paced() : "skipped" === Cs ? this.undrawn.skipped++ : "none" === Cs && this.undrawn[ts ? "startup" : "view"]++)
       }
       frame(ss) {
-        this.open && (this.drawnMs += (0, as.l)(this.lastFrameMs, ss), this.lastFrameMs = ss, this.frames++)
+        this.open && (this.drawnMs += (0, os.k)(this.lastFrameMs, ss), this.lastFrameMs = ss, this.frames++)
       }
       shown() {
         this.over = !0, this.gap.stop()
       }
-      end(ss, Ms) {
+      end(ss, Cs) {
         if (null === this.chunkAtMs || this.over) return null;
         this.over = !0;
-        const qs = null === this.visibleFromMs ? null : this.gap.words(!1, Ms);
+        const ts = null === this.visibleFromMs ? null : this.gap.words(!1, Cs);
         return this.gap.stop(), {
           end: ss,
-          waitedMs: Math.max(Ms - this.chunkAtMs, 0),
-          visibleMs: null === this.visibleFromMs ? 0 : Math.max(Ms - this.visibleFromMs, 0),
+          waitedMs: Math.max(Cs - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(Cs - this.visibleFromMs, 0),
           drawnMs: this.drawnMs,
           frames: this.frames,
           undrawn: {
             ...this.undrawn
           },
-          page: qs
+          page: ts
         }
       }
     }
 
-    function Fs(ss) {
+    function hs(ss) {
       return ss < 5e3 ? "brief" : ss < 15e3 ? "short" : ss < 6e4 ? "long" : "very_long"
     }
 
-    function zs(ss, Ms) {
-      var qs, as;
-      const bs = [...null === ss.page ? [] : ss.page.split(" "), ...Ys.filter((Ms => ss.undrawn[Ms] > 0)).map((ss => `undrawn:${ss}`)), ...Ms.canvasEmpty ? ["canvas:empty"] : []],
-        vs = [
-          ["", `first view unshown, ${Ms.cause}, ended ${ss.end}`],
-          [", ", 0 === ss.visibleMs ? "visible none" : `visible ${Fs(ss.visibleMs)}`],
-          [", ", 0 === ss.frames ? "no frames" : `drew ${Fs(ss.drawnMs)}`], ...bs.map(((ss, Ms) => [0 === Ms ? ", " : " ", ss])), [", ", `waited ${Fs(ss.waitedMs)}`],
-          [", ", Ms.bound ? "bound" : "unbound"], ...Ms.preload ? [
+    function ps(ss, Cs) {
+      var ts, os;
+      const Ps = [...null === ss.page ? [] : ss.page.split(" "), ...Es.filter((Cs => ss.undrawn[Cs] > 0)).map((ss => `undrawn:${ss}`)), ...Cs.canvasEmpty ? ["canvas:empty"] : []],
+        zs = [
+          ["", `first view unshown, ${Cs.cause}, ended ${ss.end}`],
+          [", ", 0 === ss.visibleMs ? "visible none" : `visible ${hs(ss.visibleMs)}`],
+          [", ", 0 === ss.frames ? "no frames" : `drew ${hs(ss.drawnMs)}`], ...Ps.map(((ss, Cs) => [0 === Cs ? ", " : " ", ss])), [", ", `waited ${hs(ss.waitedMs)}`],
+          [", ", Cs.bound ? "bound" : "unbound"], ...Cs.preload ? [
             [", ", "preload"]
           ] : [],
-          [", ", Ms.startupLoaded ? "startup in" : "startup out"],
-          [", ", Ms.renderPending > 0 ? "render pending" : "render resolved"],
-          [", ", `lacked ${gs(Ms.wait)}${(null!==(qs=null===(as=Ms.wait)||void 0===as?void 0:as[4])&&void 0!==qs?qs:0)>0?" gapped":""}`]
+          [", ", Cs.startupLoaded ? "startup in" : "startup out"],
+          [", ", Cs.renderPending > 0 ? "render pending" : "render resolved"],
+          [", ", `lacked ${Os(Cs.wait)}${(null!==(ts=null===(os=Cs.wait)||void 0===os?void 0:os[4])&&void 0!==ts?ts:0)>0?" gapped":""}`]
         ];
-      let zs = "";
-      for (const [Ys, gs] of vs) {
-        const ss = zs + Ys + gs;
-        if (ss.length > Ps.O) break;
-        zs = ss
+      let ps = "";
+      for (const [Es, Os] of zs) {
+        const ss = ps + Es + Os;
+        if (ss.length > ks.ab) break;
+        ps = ss
       }
-      return zs
+      return ps
     }
   },
-  38999: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ps,
-      g: () => Ds,
-      k: () => Os,
-      n: () => is,
-      o: () => ds,
-      q: () => os,
-      r: () => zs,
-      u: () => Xs,
-      w: () => Bs
+  39159: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ks,
+      g: () => Ms,
+      h: () => Hs,
+      k: () => Ts,
+      o: () => Ds,
+      s: () => qs,
+      v: () => ps,
+      y: () => xs,
+      z: () => fs
     });
-    class Ps extends Error {
+    class ks extends Error {
       constructor(ss) {
         super(`the join's code did not load: ${ss instanceof Error?ss.message:String(ss)}`, {
           cause: ss
         }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ss || void 0 === ss ? void 0 : ss.request
       }
     }
-    let as = null,
-      Ys = null,
-      bs = null;
-    const gs = [];
-    let vs = null;
+    let os = null,
+      Es = null,
+      Ps = null;
+    const Os = [];
+    let zs = null;
 
-    function Fs(ss, Ms) {
+    function hs(ss, Cs) {
       try {
-        ss(Ms)
-      } catch (qs) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", qs)
+        ss(Cs)
+      } catch (ts) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", ts)
       }
     }
 
-    function zs() {
-      return vs
+    function ps() {
+      return zs
     }
 
-    function Xs(ss) {
-      gs.push(ss), null !== vs && Fs(ss, vs)
+    function xs(ss) {
+      Os.push(ss), null !== zs && hs(ss, zs)
     }
 
-    function ds(ss) {
-      return as ??= Promise.all([qs.e(92), qs.e(123), qs.e(95), qs.e(176), qs.e(99), qs.e(242), qs.e(280), qs.e(122), qs.e(266), qs.e(140), qs.e(269), qs.e(102), qs.e(333), qs.e(241), qs.e(334), qs.e(101), qs.e(55), qs.e(191), qs.e(229), qs.e(114), qs.e(141), qs.e(306), qs.e(76)]).then((() => qs(45343))).then((Ms => {
-        Ms.loadAudio(ss), vs = Ms;
-        for (const ss of gs) Fs(ss, Ms);
-        return Ms
+    function Ds(ss) {
+      return os ??= Promise.all([ts.e(92), ts.e(123), ts.e(95), ts.e(176), ts.e(99), ts.e(242), ts.e(280), ts.e(122), ts.e(266), ts.e(140), ts.e(269), ts.e(102), ts.e(333), ts.e(241), ts.e(334), ts.e(101), ts.e(55), ts.e(191), ts.e(229), ts.e(114), ts.e(141), ts.e(306), ts.e(76)]).then((() => ts(45401))).then((Cs => {
+        Cs.loadAudio(ss), zs = Cs;
+        for (const ss of Os) hs(ss, Cs);
+        return Cs
       })).catch((ss => {
-        throw as = null, ss
-      })), as
+        throw os = null, ss
+      })), os
     }
-    async function os(ss, Ms) {
+    async function qs(ss, Cs) {
       try {
-        const qs = await ds(ss);
-        await qs.loadClientGame(Ms)
-      } catch (qs) {
-        throw new Ps(qs)
+        const ts = await Ds(ss);
+        await ts.loadClientGame(Cs)
+      } catch (ts) {
+        throw new ks(ts)
       }
     }
 
-    function Bs(ss, Ms) {
-      Ys = {
+    function fs(ss, Cs) {
+      Es = {
         running: ss,
-        shell: Ms
+        shell: Cs
       }
     }
 
-    function Os() {
-      return bs
+    function Hs() {
+      return Ps
     }
-    async function is(ss) {
-      const Ms = Ys;
-      if ((null === Ms || void 0 === Ms ? void 0 : Ms.running) !== ss) throw new Error("the core's session has ended");
-      const qs = await ds(Ms.shell.audio).catch((ss => {
-        throw new Ps(ss)
+    async function Ts(ss) {
+      const Cs = Es;
+      if ((null === Cs || void 0 === Cs ? void 0 : Cs.running) !== ss) throw new Error("the core's session has ended");
+      const ts = await Ds(Cs.shell.audio).catch((ss => {
+        throw new ks(ss)
       }));
-      if (null !== bs) return bs;
-      if (Ys !== Ms || ss.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (bs = qs.startGameHost(ss, Ms.shell), null === bs) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return bs
+      if (null !== Ps) return Ps;
+      if (Es !== Cs || ss.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Ps = ts.startGameHost(ss, Cs.shell), null === Ps) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Ps
     }
 
-    function Ds() {
-      null !== bs && (null !== vs ? vs.endGameHost(bs) : bs.closeGame()), bs = null, Ys = null
+    function Ms() {
+      null !== Ps && (null !== zs ? zs.endGameHost(Ps) : Ps.closeGame()), Ps = null, Es = null
     }
   },
-  38894: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps
+  39049: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks
     });
-    const Ps = {
+    const ks = {
       extensions: ["ANGLE_instanced_arrays", "OES_vertex_array_object", "OES_element_index_uint", "OES_standard_derivatives"],
       limits: {
         MAX_VERTEX_ATTRIBS: 16,
@@ -2429,188 +2429,188 @@ export const modules = {
       vertexHighFloatBits: 23
     }
   },
-  39003: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      A: () => gs,
-      b: () => Fs,
-      d: () => Ys,
-      g: () => bs,
-      j: () => as,
-      m: () => os,
-      n: () => zs,
-      r: () => vs,
-      t: () => ds,
-      x: () => Xs
+  39163: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      B: () => zs,
+      F: () => Ds,
+      J: () => xs,
+      N: () => Os,
+      e: () => hs,
+      i: () => Es,
+      m: () => Ps,
+      q: () => os,
+      t: () => qs,
+      x: () => ps
     });
-    var Ps = qs(2220);
-    const as = new Uint8Array([12]),
-      Ys = 2e3,
-      bs = 257;
+    var ks = ts(2190);
+    const os = new Uint8Array([12]),
+      Es = 2e3,
+      Ps = 257;
 
-    function gs(ss) {
-      const Ms = new Uint8Array(4);
-      return new DataView(Ms.buffer).setUint32(0, ss, !0), Ms
+    function Os(ss) {
+      const Cs = new Uint8Array(4);
+      return new DataView(Cs.buffer).setUint32(0, ss, !0), Cs
     }
-    class vs extends Error {
+    class zs extends Error {
       constructor() {
         super("the game was left while it reconnected"), this.name = "AbortError"
       }
     }
-    class Fs extends Error {
-      constructor(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          as = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        super(ss), this.stage = Ms, this.code = qs, this.serverText = Ps, this.socketOpened = as, this.name = "JoinError"
+    class hs extends Error {
+      constructor(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          os = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(ss), this.stage = Cs, this.code = ts, this.serverText = ks, this.socketOpened = os, this.name = "JoinError"
       }
     }
-    class zs extends Error {
+    class ps extends Error {
       constructor(ss) {
         super(ss), this.final = !0, this.name = "ResumeRefusedError"
       }
     }
-    class Xs extends Error {
+    class xs extends Error {
       constructor(ss) {
-        super((0, Ps.g)(ss), {
+        super((0, ks.i)(ss), {
           cause: ss
         }), this.name = "TrafficCheckError"
       }
     }
-    class ds extends Error {
-      constructor(ss, Ms, qs) {
-        let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+    class Ds extends Error {
+      constructor(ss, Cs, ts) {
+        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
         super(ss, {
-          cause: qs
-        }), this.networkLost = Ms, this.httpStatus = Ps, this.name = "SeatRequestError"
+          cause: ts
+        }), this.networkLost = Cs, this.httpStatus = ks, this.name = "SeatRequestError"
       }
     }
-    class os extends Error {
-      constructor(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(ss), this.code = Ms, this.serverText = qs, this.name = "MatchmakeError"
+    class qs extends Error {
+      constructor(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ss), this.code = Cs, this.serverText = ts, this.name = "MatchmakeError"
       }
     }
   },
-  39008: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => os,
-      f: () => ds,
-      j: () => Bs
+  39166: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => qs,
+      g: () => Ds,
+      i: () => fs
     });
-    var Ps = qs(4132),
-      as = qs(2868),
-      Ys = qs(39015),
-      bs = qs(8188),
-      gs = qs(39019),
-      vs = qs(39003),
-      Fs = qs(39026);
-    const zs = "seat reservation expired.",
-      Xs = "early_leave";
+    var ks = ts(4191),
+      os = ts(2895),
+      Es = ts(39173),
+      Ps = ts(8403),
+      Os = ts(39182),
+      zs = ts(39163),
+      hs = ts(39188);
+    const ps = "seat reservation expired.",
+      xs = "early_leave";
 
-    function ds(ss) {
-      if (ss instanceof bs.d) return "expected";
-      if (ss instanceof vs.t) return ss.networkLost ? "expected" : "unrecognised";
-      if (ss instanceof vs.b) {
-        if ("closed" === ss.stage && (0 === ss.code || (0, as.e)(ss.code))) return "expected";
-        if ("roomError" === ss.stage && (ss.serverText === zs || ss.serverText === Xs)) return "expected"
+    function Ds(ss) {
+      if (ss instanceof Ps.d) return "expected";
+      if (ss instanceof zs.F) return ss.networkLost ? "expected" : "unrecognised";
+      if (ss instanceof zs.e) {
+        if ("closed" === ss.stage && (0 === ss.code || (0, os.e)(ss.code))) return "expected";
+        if ("roomError" === ss.stage && (ss.serverText === ps || ss.serverText === xs)) return "expected"
       }
-      return ss instanceof vs.b || ss instanceof vs.m ? null === (0, gs.d)(ss.code).name ? "unrecognised" : "known" : (0, Ps.e)(ss) ? "expected" : ss instanceof vs.x || ss instanceof Fs.e ? "known" : "unrecognised"
+      return ss instanceof zs.e || ss instanceof zs.t ? null === (0, Os.c)(ss.code).name ? "unrecognised" : "known" : (0, ks.f)(ss) ? "expected" : ss instanceof zs.J || ss instanceof hs.c ? "known" : "unrecognised"
     }
 
-    function os(ss) {
-      return ss instanceof bs.d ? "timedOut" : "expected" !== ds(ss) || (0, Ps.e)(ss) || ss instanceof vs.b && 1001 === ss.code ? void 0 : "failed"
+    function qs(ss) {
+      return ss instanceof Ps.d ? "timedOut" : "expected" !== Ds(ss) || (0, ks.f)(ss) || ss instanceof zs.e && 1001 === ss.code ? void 0 : "failed"
     }
 
-    function Bs(ss) {
-      return ss instanceof vs.b && "attach" !== ss.stage ? (0, Ys.b)(ss, "closed" !== ss.stage || ss.socketOpened ? "socket" : "socket_unopened") : ss instanceof vs.t ? {
+    function fs(ss) {
+      return ss instanceof zs.e && "attach" !== ss.stage ? (0, Es.b)(ss, "closed" !== ss.stage || ss.socketOpened ? "socket" : "socket_unopened") : ss instanceof zs.F ? {
         at: "seat_lost",
         code: ss.httpStatus
-      } : ss instanceof vs.m || ss instanceof bs.d ? (0, Ys.b)(ss, ss instanceof bs.d ? ss.leg : "seat") : void 0
+      } : ss instanceof zs.t || ss instanceof Ps.d ? (0, Es.b)(ss, ss instanceof Ps.d ? ss.leg : "seat") : void 0
     }
   },
-  39032: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => zs,
-      h: () => ds,
-      l: () => Xs
+  39191: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => ps,
+      e: () => Ds,
+      f: () => xs
     });
-    var Ps = qs(36);
-    const as = "wasmJoinWarm",
-      Ys = 8,
-      bs = 64;
+    var ks = ts(21);
+    const os = "wasmJoinWarm",
+      Es = 8,
+      Ps = 64;
 
-    function gs(ss) {
+    function Os(ss) {
       return "number" === typeof ss && Number.isInteger(ss) && ss >= 0 && ss <= 4294967295
     }
 
-    function vs(ss) {
+    function zs(ss) {
       if ("object" !== typeof ss || null === ss) return !1;
       const {
-        game: Ms,
-        codes: qs
+        game: Cs,
+        codes: ts
       } = ss;
-      return "string" === typeof Ms && "" !== Ms && Array.isArray(qs) && qs.every(gs)
+      return "string" === typeof Cs && "" !== Cs && Array.isArray(ts) && ts.every(Os)
     }
 
-    function Fs(ss) {
-      const Ms = ss.getItem(as);
-      return Array.isArray(Ms) ? Ms.filter(vs).slice(0, Ys) : []
+    function hs(ss) {
+      const Cs = ss.getItem(os);
+      return Array.isArray(Cs) ? Cs.filter(zs).slice(0, Es) : []
     }
 
-    function zs(ss) {
-      var Ms;
-      const qs = Fs(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ps.h),
-        as = null === ss ? qs[0] : qs.find((Ms => Ms.game === ss));
-      return Uint32Array.from(null !== (Ms = null === as || void 0 === as ? void 0 : as.codes.slice(0, bs)) && void 0 !== Ms ? Ms : [])
+    function ps(ss) {
+      var Cs;
+      const ts = hs(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ks.i),
+        os = null === ss ? ts[0] : ts.find((Cs => Cs.game === ss));
+      return Uint32Array.from(null !== (Cs = null === os || void 0 === os ? void 0 : os.codes.slice(0, Ps)) && void 0 !== Cs ? Cs : [])
     }
 
-    function Xs() {
-      var ss, Ms;
-      return null !== (ss = null === (Ms = Fs(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ps.h)[0]) || void 0 === Ms ? void 0 : Ms.game) && void 0 !== ss ? ss : null
+    function xs() {
+      var ss, Cs;
+      return null !== (ss = null === (Cs = hs(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ks.i)[0]) || void 0 === Cs ? void 0 : Cs.game) && void 0 !== ss ? ss : null
     }
 
-    function ds(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ps.h;
-      const vs = Array.from(Ms).filter(gs).slice(0, bs);
-      if ("" === ss || 0 === vs.length) return;
-      const zs = Fs(qs).filter((Ms => Ms.game !== ss));
-      qs.setItem(as, [{
+    function Ds(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ks.i;
+      const zs = Array.from(Cs).filter(Os).slice(0, Ps);
+      if ("" === ss || 0 === zs.length) return;
+      const ps = hs(ts).filter((Cs => Cs.game !== ss));
+      ts.setItem(os, [{
         game: ss,
-        codes: vs
-      }, ...zs].slice(0, Ys))
+        codes: zs
+      }, ...ps].slice(0, Es))
     }
   },
-  39039: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs,
-      g: () => Fs,
-      i: () => os,
-      j: () => Xs
+  39198: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => zs,
+      g: () => hs,
+      k: () => qs,
+      n: () => xs
     });
-    var Ps = qs(2797),
-      as = qs(6510),
-      Ys = qs(39046),
-      bs = qs(39049),
-      gs = qs(38662);
-    const vs = 395,
-      Fs = 2147483648,
-      zs = new Uint8Array(0);
-    class Xs extends Error {
+    var ks = ts(2829),
+      os = ts(6656),
+      Es = ts(39203),
+      Ps = ts(39206),
+      Os = ts(38812);
+    const zs = 395,
+      hs = 2147483648,
+      ps = new Uint8Array(0);
+    class xs extends Error {
       constructor() {
         super(...arguments), this.name = "ModelRingError"
       }
     }
-    class ds extends Error {
+    class Ds extends Error {
       constructor() {
         super(...arguments), this.name = "ModelPackRefusedError"
       }
     }
-    class os {
-      constructor(ss, Ms, qs) {
-        var Ps, as, bs, gs;
-        let vs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.files = ss, this.build = Ms, this.onFailure = qs, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.uz = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (Ps = vs.fetchFile) && void 0 !== Ps ? Ps : ss => (0, Ys.h)(ss), this.onWritten = null !== (as = vs.onWritten) && void 0 !== as ? as : null, this.onTaken = null !== (bs = vs.onTaken) && void 0 !== bs ? bs : null, this.onPackFileFailed = null !== (gs = vs.onPackFileFailed) && void 0 !== gs ? gs : null, this.startupLeft = new Set(ss.startup);
-        for (const Ys of ss.startup) this.request(Ys)
+    class qs {
+      constructor(ss, Cs, ts) {
+        var ks, os, Ps, Os;
+        let zs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = ss, this.build = Cs, this.onFailure = ts, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.Gx = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (ks = zs.fetchFile) && void 0 !== ks ? ks : ss => (0, Es.j)(ss), this.onWritten = null !== (os = zs.onWritten) && void 0 !== os ? os : null, this.onTaken = null !== (Ps = zs.onTaken) && void 0 !== Ps ? Ps : null, this.onPackFileFailed = null !== (Os = zs.onPackFileFailed) && void 0 !== Os ? Os : null, this.startupLeft = new Set(ss.startup);
+        for (const Es of ss.startup) this.request(Es)
       }
       get startupDone() {
         return 0 === this.startupLeft.size
@@ -2634,694 +2634,694 @@ export const modules = {
         return this.drawn.get(ss)
       }
       request(ss) {
-        const Ms = this.pending.get(ss);
-        if (!0 === (null === Ms || void 0 === Ms ? void 0 : Ms.ask)) return;
-        const qs = this.vX(ss, !0);
-        qs.recheck = void 0 !== Ms;
-        const Ps = this.drawn.get(ss);
-        if (void 0 !== Ps) return qs.fb = !0, qs.recheck = !0, void this.fetch(ss, qs, Ps);
-        this.fetchWanted(ss, qs)
+        const Cs = this.pending.get(ss);
+        if (!0 === (null === Cs || void 0 === Cs ? void 0 : Cs.ask)) return;
+        const ts = this.Jx(ss, !0);
+        ts.recheck = void 0 !== Cs;
+        const ks = this.drawn.get(ss);
+        if (void 0 !== ks) return ts.hO = !0, ts.recheck = !0, void this.fetch(ss, ts, ks);
+        this.fetchWanted(ss, ts)
       }
       async refresh() {
         const ss = ++this.refreshes,
-          Ms = new Set;
-        for (const bs of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
-          for (const ss of bs) 0 === (ss & Ys.d) && Ms.add(ss);
-        const qs = [...Ms];
-        let Ps;
+          Cs = new Set;
+        for (const Ps of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const ss of Ps) 0 === (ss & Es.g) && Cs.add(ss);
+        const ts = [...Cs];
+        let ks;
         try {
-          Ps = await Promise.all(qs.map((ss => this.wanted(ss))))
+          ks = await Promise.all(ts.map((ss => this.wanted(ss))))
         } catch {
           return null
         }
         if (ss !== this.refreshes) return null;
-        const as = {
+        const os = {
           resent: 0,
           refetched: 0,
-          delivered: qs.filter((ss => this.drawn.has(ss))).length
+          delivered: ts.filter((ss => this.drawn.has(ss))).length
         };
-        return qs.forEach(((ss, Ms) => {
+        return ts.forEach(((ss, Cs) => {
           const {
-            url: qs,
-            inPlaceOf: Ys
-          } = Ps[Ms], bs = this.pending.get(ss);
-          if (void 0 !== bs) {
-            if (bs.fb || void 0 === bs.url) return void(bs.recheck = !0);
-            if (bs.url === qs) return;
-            as.refetched++;
-            const Ms = this.vX(ss, bs.ask);
-            return Ms.recheck = bs.recheck, void this.fetch(ss, Ms, qs, Ys)
+            url: ts,
+            inPlaceOf: Es
+          } = ks[Cs], Ps = this.pending.get(ss);
+          if (void 0 !== Ps) {
+            if (Ps.hO || void 0 === Ps.url) return void(Ps.recheck = !0);
+            if (Ps.url === ts) return;
+            os.refetched++;
+            const Cs = this.Jx(ss, Ps.ask);
+            return Cs.recheck = Ps.recheck, void this.fetch(ss, Cs, ts, Es)
           }
-          const gs = this.written.get(ss);
-          void 0 === gs ? this.drawn.get(ss) !== (null !== qs && void 0 !== qs ? qs : void 0) && (as.resent++, this.fetch(ss, this.vX(ss, !1), qs, Ys)) : gs.url !== (null !== qs && void 0 !== qs ? qs : "") && (gs.attempt.recheck = !0)
-        })), as
+          const Os = this.written.get(ss);
+          void 0 === Os ? this.drawn.get(ss) !== (null !== ts && void 0 !== ts ? ts : void 0) && (os.resent++, this.fetch(ss, this.Jx(ss, !1), ts, Es)) : Os.url !== (null !== ts && void 0 !== ts ? ts : "") && (Os.attempt.recheck = !0)
+        })), os
       }
-      taken(ss, Ms) {
-        const qs = new Set,
-          Ps = new Set;
-        for (const as of Array.from(Ms)) 0 === (as & Fs) ? qs.add(as) : Ps.add((as & ~Fs) >>> 0);
-        for (const [as, Ys] of this.written) Ys.seq > ss || (this.written.delete(as), qs.has(Ys.seq) ? this.refusedFile(as, Ys) : this.takenFile(as, Ys, !Ys.empty && !Ps.has(Ys.seq)))
+      taken(ss, Cs) {
+        const ts = new Set,
+          ks = new Set;
+        for (const os of Array.from(Cs)) 0 === (os & hs) ? ts.add(os) : ks.add((os & ~hs) >>> 0);
+        for (const [os, Es] of this.written) Es.seq > ss || (this.written.delete(os), ts.has(Es.seq) ? this.refusedFile(os, Es) : this.takenFile(os, Es, !Es.empty && !ks.has(Es.seq)))
       }
-      takenFile(ss, Ms, qs) {
+      takenFile(ss, Cs, ts) {
         const {
-          attempt: Ps
-        } = Ms;
-        if (qs) {
-          var as;
-          this.drawn.set(ss, Ms.url), this.undrawn.delete(ss), void 0 !== Ps.inPlaceOf ? this.refusedPack.set(ss, Ps.inPlaceOf) : Ps.fb || this.refusedPack.delete(ss), null === (as = this.onTaken) || void 0 === as || as.call(this, ss, !0);
-          const qs = this.pending.get(ss);
-          if (!0 === (null === qs || void 0 === qs ? void 0 : qs.fb) && qs.url !== Ms.url) {
-            const qs = this.vX(ss, !0);
-            qs.fb = !0, qs.recheck = !0, this.fetch(ss, qs, Ms.url)
+          attempt: ks
+        } = Cs;
+        if (ts) {
+          var os;
+          this.drawn.set(ss, Cs.url), this.undrawn.delete(ss), void 0 !== ks.inPlaceOf ? this.refusedPack.set(ss, ks.inPlaceOf) : ks.hO || this.refusedPack.delete(ss), null === (os = this.onTaken) || void 0 === os || os.call(this, ss, !0);
+          const ts = this.pending.get(ss);
+          if (!0 === (null === ts || void 0 === ts ? void 0 : ts.hO) && ts.url !== Cs.url) {
+            const ts = this.Jx(ss, !0);
+            ts.hO = !0, ts.recheck = !0, this.fetch(ss, ts, Cs.url)
           }
         } else {
-          var Ys;
-          this.drawn.has(ss) || this.undrawn.add(ss), null === (Ys = this.onTaken) || void 0 === Ys || Ys.call(this, ss, !1)
+          var Es;
+          this.drawn.has(ss) || this.undrawn.add(ss), null === (Es = this.onTaken) || void 0 === Es || Es.call(this, ss, !1)
         }
-        Ps.recheck && this.resendIfChanged(ss)
+        ks.recheck && this.resendIfChanged(ss)
       }
-      refusedFile(ss, Ms) {
-        var qs, Ps;
-        if (null === (qs = this.onTaken) || void 0 === qs || qs.call(this, ss, !1), this.refusedPack.set(ss, Ms.url), this.pending.has(ss)) return void(null === (Ps = this.onPackFileFailed) || void 0 === Ps || Ps.call(this, ss, Bs(Ms.url)));
-        const as = this.vX(ss, Ms.attempt.ask);
-        as.recheck = Ms.attempt.recheck, this.afterRefusal(ss, as, Ms.url)
+      refusedFile(ss, Cs) {
+        var ts, ks;
+        if (null === (ts = this.onTaken) || void 0 === ts || ts.call(this, ss, !1), this.refusedPack.set(ss, Cs.url), this.pending.has(ss)) return void(null === (ks = this.onPackFileFailed) || void 0 === ks || ks.call(this, ss, fs(Cs.url)));
+        const os = this.Jx(ss, Cs.attempt.ask);
+        os.recheck = Cs.attempt.recheck, this.afterRefusal(ss, os, Cs.url)
       }
-      async afterRefusal(ss, Ms, qs) {
-        var Ps;
-        let as;
+      async afterRefusal(ss, Cs, ts) {
+        var ks;
+        let os;
         try {
-          as = await this.wanted(ss)
-        } catch (Ys) {
-          return void(this.pending.get(ss) === Ms && this.giveUp(ss, Ms, qs, Ys))
+          os = await this.wanted(ss)
+        } catch (Es) {
+          return void(this.pending.get(ss) === Cs && this.giveUp(ss, Cs, ts, Es))
         }
-        this.pending.get(ss) === Ms && (as.inPlaceOf !== qs ? Ms.ask || (null !== (Ps = as.url) && void 0 !== Ps ? Ps : void 0) !== this.drawn.get(ss) ? this.fetch(ss, Ms, as.url, as.inPlaceOf) : this.pending.delete(ss) : this.fallBack(ss, Ms, qs, Bs(qs)))
+        this.pending.get(ss) === Cs && (os.inPlaceOf !== ts ? Cs.ask || (null !== (ks = os.url) && void 0 !== ks ? ks : void 0) !== this.drawn.get(ss) ? this.fetch(ss, Cs, os.url, os.inPlaceOf) : this.pending.delete(ss) : this.fallBack(ss, Cs, ts, fs(ts)))
       }
-      vX(ss, Ms) {
-        const qs = {
+      Jx(ss, Cs) {
+        const ts = {
           url: void 0,
-          ask: Ms,
-          fb: !1,
+          ask: Cs,
+          hO: !1,
           recheck: !1,
           inPlaceOf: void 0
         };
-        this.pending.set(ss, qs);
-        for (let Ps = this.ready.length - 1; Ps >= 0; Ps--) this.ready[Ps].file === ss && this.ready.splice(Ps, 1);
-        return qs
+        this.pending.set(ss, ts);
+        for (let ks = this.ready.length - 1; ks >= 0; ks--) this.ready[ks].file === ss && this.ready.splice(ks, 1);
+        return ts
       }
       async wanted(ss) {
-        const Ms = await this.files.url(ss);
-        return null !== Ms && this.refusedPack.get(ss) === Ms ? {
+        const Cs = await this.files.url(ss);
+        return null !== Cs && this.refusedPack.get(ss) === Cs ? {
           url: await this.files.shippedUrl(ss),
-          inPlaceOf: Ms
+          inPlaceOf: Cs
         } : {
-          url: Ms,
+          url: Cs,
           inPlaceOf: void 0
         }
       }
-      fetchWanted(ss, Ms) {
-        const qs = this.files.url(ss);
-        qs instanceof Promise ? qs.then((qs => {
-          this.fetchFound(ss, Ms, qs)
-        }), (qs => {
-          this.pending.get(ss) === Ms && this.giveUp(ss, Ms, "", qs)
-        })) : this.fetchFound(ss, Ms, qs)
+      fetchWanted(ss, Cs) {
+        const ts = this.files.url(ss);
+        ts instanceof Promise ? ts.then((ts => {
+          this.fetchFound(ss, Cs, ts)
+        }), (ts => {
+          this.pending.get(ss) === Cs && this.giveUp(ss, Cs, "", ts)
+        })) : this.fetchFound(ss, Cs, ts)
       }
-      fetchFound(ss, Ms, qs) {
-        null !== qs && this.refusedPack.get(ss) === qs ? Promise.resolve(this.files.shippedUrl(ss)).then((Ps => {
-          this.fetch(ss, Ms, Ps, qs)
-        }), (Ps => {
-          this.pending.get(ss) === Ms && this.giveUp(ss, Ms, qs, Ps)
-        })) : this.fetch(ss, Ms, qs)
+      fetchFound(ss, Cs, ts) {
+        null !== ts && this.refusedPack.get(ss) === ts ? Promise.resolve(this.files.shippedUrl(ss)).then((ks => {
+          this.fetch(ss, Cs, ks, ts)
+        }), (ks => {
+          this.pending.get(ss) === Cs && this.giveUp(ss, Cs, ts, ks)
+        })) : this.fetch(ss, Cs, ts)
       }
-      fetch(ss, Ms, qs, Ps) {
-        this.pending.get(ss) === Ms && (Ms.url = qs, Ms.inPlaceOf = Ps, null !== qs ? this.load(ss, Ms, qs) : this.buildFile(ss, Ms, "", zs))
+      fetch(ss, Cs, ts, ks) {
+        this.pending.get(ss) === Cs && (Cs.url = ts, Cs.inPlaceOf = ks, null !== ts ? this.load(ss, Cs, ts) : this.buildFile(ss, Cs, "", ps))
       }
-      load(ss, Ms, qs) {
-        const Ps = this.uz.get(ss);
-        (null === Ps || void 0 === Ps ? void 0 : Ps.url) !== qs ? this.fetchFile(qs).then((Ps => {
-          var as, Ys;
-          this.pending.get(ss) === Ms && (this.keptTotal += Ps.byteLength - (null !== (as = null === (Ys = this.uz.get(ss)) || void 0 === Ys ? void 0 : Ys.glb.byteLength) && void 0 !== as ? as : 0), this.uz.set(ss, {
-            url: qs,
-            glb: Ps
-          }), this.buildFile(ss, Ms, qs, Ps))
-        }), (Ps => {
-          this.pending.get(ss) === Ms && this.fallBack(ss, Ms, qs, Ps)
-        })) : this.buildFile(ss, Ms, qs, Ps.glb)
+      load(ss, Cs, ts) {
+        const ks = this.Gx.get(ss);
+        (null === ks || void 0 === ks ? void 0 : ks.url) !== ts ? this.fetchFile(ts).then((ks => {
+          var os, Es;
+          this.pending.get(ss) === Cs && (this.keptTotal += ks.byteLength - (null !== (os = null === (Es = this.Gx.get(ss)) || void 0 === Es ? void 0 : Es.glb.byteLength) && void 0 !== os ? os : 0), this.Gx.set(ss, {
+            url: ts,
+            glb: ks
+          }), this.buildFile(ss, Cs, ts, ks))
+        }), (ks => {
+          this.pending.get(ss) === Cs && this.fallBack(ss, Cs, ts, ks)
+        })) : this.buildFile(ss, Cs, ts, ks.glb)
       }
-      buildFile(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const bs = Ps.byteLength > 0 && (0, Ys.k)(qs) ? (ss | Ys.b) >>> 0 : ss;
-        this.queueRecord(ss, Ms, qs, Ps, this.build(bs, Ps), as)
+      buildFile(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Ps = ks.byteLength > 0 && (0, Es.k)(ts) ? (ss | Es.e) >>> 0 : ss;
+        this.queueRecord(ss, Cs, ts, ks, this.build(Ps, ks), os)
       }
-      queueRecord(ss, Ms, qs, Ps, Ys, gs) {
-        Ys.then((Ys => {
-          if (this.pending.get(ss) !== Ms) return;
-          if (as.r + (0, as.Ne)(Ys.byteLength) > as._c) return void this.ringRefused(ss, Ms, qs, new Xs(`${Os(qs)}'s record is ${Ys.byteLength-bs.e} bytes, past the cmd ring's ${as._c}`), gs);
-          const vs = {
+      queueRecord(ss, Cs, ts, ks, Es, Os) {
+        Es.then((Es => {
+          if (this.pending.get(ss) !== Cs) return;
+          if (os.y + (0, os.Ce)(Es.byteLength) > os.Wc) return void this.ringRefused(ss, Cs, ts, new xs(`${Hs(ts)}'s record is ${Es.byteLength-Ps.c} bytes, past the cmd ring's ${os.Wc}`), Os);
+          const zs = {
             file: ss,
-            url: qs,
-            payload: Ys,
-            glb: Ps,
-            attempt: Ms
+            url: ts,
+            payload: Es,
+            glb: ks,
+            attempt: Cs
           };
-          gs ? this.ready.unshift(vs) : this.ready.push(vs)
+          Os ? this.ready.unshift(zs) : this.ready.push(zs)
         }))
       }
-      async fallBack(ss, Ms, qs, Ps) {
-        var as;
-        let Ys = null,
-          bs = Ps;
+      async fallBack(ss, Cs, ts, ks) {
+        var os;
+        let Es = null,
+          Ps = ks;
         try {
-          Ys = await this.files.shippedUrl(ss)
-        } catch (gs) {
-          bs = gs
+          Es = await this.files.shippedUrl(ss)
+        } catch (Os) {
+          Ps = Os
         }
-        this.pending.get(ss) === Ms && (null !== Ys && Ys !== qs ? (null === (as = this.onPackFileFailed) || void 0 === as || as.call(this, ss, Ps), Ms.ask || this.drawn.get(ss) !== Ys ? (Ms.url = Ys, Ms.inPlaceOf = qs, this.load(ss, Ms, Ys)) : this.pending.delete(ss)) : this.giveUp(ss, Ms, qs, bs))
+        this.pending.get(ss) === Cs && (null !== Es && Es !== ts ? (null === (os = this.onPackFileFailed) || void 0 === os || os.call(this, ss, ks), Cs.ask || this.drawn.get(ss) !== Es ? (Cs.url = Es, Cs.inPlaceOf = ts, this.load(ss, Cs, Es)) : this.pending.delete(ss)) : this.giveUp(ss, Cs, ts, Ps))
       }
-      ringRefused(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        (0, Ys.k)(qs) ? this.fallBack(ss, Ms, qs, Ps): this.giveUp(ss, Ms, qs, Ps, as)
+      ringRefused(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, Es.k)(ts) ? this.fallBack(ss, Cs, ts, ks): this.giveUp(ss, Cs, ts, ks, os)
       }
-      giveUp(ss, Ms, qs, as) {
-        let Ys = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      giveUp(ss, Cs, ts, os) {
+        let Es = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         this.onFailure({
           file: ss,
-          url: Os(qs),
-          error: as,
+          url: Hs(ts),
+          error: os,
           startup: this.startupLeft.has(ss)
-        }), Ms.ask || !this.drawn.has(ss) ? (0, Ps.N)(as) ? this.queueRecord(ss, Ms, qs, zs, Promise.resolve((0, bs.j)(ss, (0, gs.l)(as))), Ys) : this.buildFile(ss, Ms, qs, zs, Ys) : this.pending.delete(ss)
+        }), Cs.ask || !this.drawn.has(ss) ? (0, ks.U)(os) ? this.queueRecord(ss, Cs, ts, ps, Promise.resolve((0, Ps.i)(ss, (0, Os.l)(os))), Es) : this.buildFile(ss, Cs, ts, ps, Es) : this.pending.delete(ss)
       }
       async resendIfChanged(ss) {
-        var Ms;
-        if (0 !== (ss & Ys.d)) return;
-        let qs;
+        var Cs;
+        if (0 !== (ss & Es.g)) return;
+        let ts;
         try {
-          qs = await this.wanted(ss)
+          ts = await this.wanted(ss)
         } catch {
           return
-        }(null !== (Ms = qs.url) && void 0 !== Ms ? Ms : void 0) === this.drawn.get(ss) || this.pending.has(ss) || this.written.has(ss) || this.fetch(ss, this.vX(ss, !1), qs.url, qs.inPlaceOf)
+        }(null !== (Cs = ts.url) && void 0 !== Cs ? Cs : void 0) === this.drawn.get(ss) || this.pending.has(ss) || this.written.has(ss) || this.fetch(ss, this.Jx(ss, !1), ts.url, ts.inPlaceOf)
       }
       drain(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (null === ss) return;
-        let qs = 0,
-          Ps = 0;
-        for (; Ps < this.ready.length && qs < 262144;) {
-          const gs = this.ready[Ps];
-          if (this.written.has(gs.file)) {
-            Ps++;
+        let ts = 0,
+          ks = 0;
+        for (; ks < this.ready.length && ts < 262144;) {
+          const Os = this.ready[ks];
+          if (this.written.has(Os.file)) {
+            ks++;
             continue
           }
-          const zs = this.nextSeq;
-          new DataView(gs.payload.buffer, gs.payload.byteOffset, gs.payload.byteLength).setUint32(bs.f, zs, !0);
-          const ds = gs.attempt.fb && gs.glb.byteLength > 0 && this.drawn.get(gs.file) === gs.url;
-          if (ss(vs, ds ? 1 : 0, gs.payload)) {
-            if (this.nextSeq = zs >= Fs - 1 ? 1 : zs + 1, this.ready.splice(Ps, 1), qs += gs.payload.byteLength, this.pending.delete(gs.file), this.startupLeft.delete(gs.file), this.written.set(gs.file, {
-                seq: zs,
-                url: gs.url,
-                empty: 0 === gs.glb.byteLength,
-                attempt: gs.attempt
-              }), gs.glb.byteLength > 0) try {
-              var as;
-              null === (as = this.onWritten) || void 0 === as || as.call(this, gs.file, gs.glb)
-            } catch (Ys) {
-              console.warn("ModelFeed: reading the file's images failed", Ys)
+          const ps = this.nextSeq;
+          new DataView(Os.payload.buffer, Os.payload.byteOffset, Os.payload.byteLength).setUint32(Ps.d, ps, !0);
+          const Ds = Os.attempt.hO && Os.glb.byteLength > 0 && this.drawn.get(Os.file) === Os.url;
+          if (ss(zs, Ds ? 1 : 0, Os.payload)) {
+            if (this.nextSeq = ps >= hs - 1 ? 1 : ps + 1, this.ready.splice(ks, 1), ts += Os.payload.byteLength, this.pending.delete(Os.file), this.startupLeft.delete(Os.file), this.written.set(Os.file, {
+                seq: ps,
+                url: Os.url,
+                empty: 0 === Os.glb.byteLength,
+                attempt: Os.attempt
+              }), Os.glb.byteLength > 0) try {
+              var os;
+              null === (os = this.onWritten) || void 0 === os || os.call(this, Os.file, Os.glb)
+            } catch (Es) {
+              console.warn("ModelFeed: reading the file's images failed", Es)
             }
           } else {
-            if (null === Ms || 0 === gs.glb.byteLength || Ms(gs.payload.byteLength)) return;
-            this.ready.splice(Ps, 1);
-            const ss = new Xs(`${Os(gs.url)}'s record is ${gs.payload.byteLength-bs.e} bytes, more than the cmd ring can grow to take`);
-            this.ringRefused(gs.file, gs.attempt, gs.url, ss, !0)
+            if (null === Cs || 0 === Os.glb.byteLength || Cs(Os.payload.byteLength)) return;
+            this.ready.splice(ks, 1);
+            const ss = new xs(`${Hs(Os.url)}'s record is ${Os.payload.byteLength-Ps.c} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(Os.file, Os.attempt, Os.url, ss, !0)
           }
         }
       }
     }
 
-    function Bs(ss) {
-      return new ds(`presentation refused ${Os(ss)}`)
+    function fs(ss) {
+      return new Ds(`presentation refused ${Hs(ss)}`)
     }
 
-    function Os(ss) {
+    function Hs(ss) {
       return ss.startsWith("data:") ? `${ss.slice(0,Math.min(Math.max(ss.indexOf(","),5),64))},...` : ss
     }
   },
-  39046: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => bs,
-      d: () => Ys,
-      h: () => zs,
-      k: () => gs,
-      l: () => Fs,
-      p: () => vs
+  39203: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ps,
+      g: () => Es,
+      j: () => ps,
+      k: () => Os,
+      l: () => hs,
+      n: () => zs
     });
-    var Ps = qs(2797),
-      as = qs(5046);
-    const Ys = 2147483648,
-      bs = 1073741824;
+    var ks = ts(2829),
+      os = ts(5144);
+    const Es = 2147483648,
+      Ps = 1073741824;
 
-    function gs(ss) {
+    function Os(ss) {
       return ss.startsWith("data:")
     }
 
-    function vs(ss) {
+    function zs(ss) {
       let {
-        onTableFailed: Ms,
-        packUrl: qs
+        onTableFailed: Cs,
+        packUrl: ts
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Ps = Fs();
-      Ps.catch((ss => {
-        null === Ms || void 0 === Ms || Ms(ss)
+      const ks = hs();
+      ks.catch((ss => {
+        null === Cs || void 0 === Cs || Cs(ss)
       }));
-      const as = async Ms => (await Ps).fileUrl((Ms & ~Ys) >>> 0, ss);
+      const os = async Cs => (await ks).fileUrl((Cs & ~Es) >>> 0, ss);
       return {
         startup: [],
         url: async ss => {
-          if (qs && 0 === (ss & Ys)) {
-            const Ms = await Ps,
-              as = Ms.filePackName(ss),
-              Ys = null === as || "lifeform" === Ms.fileSource(ss) ? null : qs(as);
-            if (null !== Ys) return Ys
+          if (ts && 0 === (ss & Es)) {
+            const Cs = await ks,
+              os = Cs.filePackName(ss),
+              Es = null === os || "lifeform" === Cs.fileSource(ss) ? null : ts(os);
+            if (null !== Es) return Es
           }
-          return as(ss)
+          return os(ss)
         },
-        shippedUrl: as
+        shippedUrl: os
       }
     }
 
-    function Fs() {
-      return qs.e(55).then((() => qs(45351)))
+    function hs() {
+      return ts.e(55).then((() => ts(45409)))
     }
-    async function zs(ss) {
-      let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-      return ss.startsWith("data:") ? (0, as.c)(ss.slice(ss.indexOf(",") + 1), Ms) : (0, Ps.G)(ss, {
-        spare: Ms
+    async function ps(ss) {
+      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return ss.startsWith("data:") ? (0, os.b)(ss.slice(ss.indexOf(",") + 1), Cs) : (0, ks.J)(ss, {
+        spare: Cs
       })
     }
   },
-  39049: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => vs,
-      f: () => Fs,
-      h: () => Bs,
-      j: () => ds,
-      m: () => Xs,
-      o: () => os
+  39206: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => zs,
+      d: () => hs,
+      e: () => fs,
+      i: () => Ds,
+      m: () => xs,
+      n: () => qs
     });
-    const Ps = 826427981,
-      as = 1,
-      Ys = 2,
-      bs = 44,
-      gs = 58,
-      vs = 8,
-      Fs = 4;
+    const ks = 826427981,
+      os = 1,
+      Es = 2,
+      Ps = 44,
+      Os = 58,
+      zs = 8,
+      hs = 4;
 
-    function zs(ss, Ms, qs) {
-      const as = (new TextEncoder).encode(qs),
-        Ys = vs + 4 * (Ms.length + 2),
-        bs = new Uint8Array(Ys + (as.byteLength + 3 & -4)),
-        gs = new DataView(bs.buffer);
-      return gs.setUint32(0, ss, !0), gs.setUint32(vs, Ps, !0), Ms.forEach(((ss, Ms) => {
-        gs.setUint32(vs + 4 * (Ms + 1), ss, !0)
-      })), gs.setUint32(Ys - 4, as.byteLength, !0), bs.set(as, Ys), bs
+    function ps(ss, Cs, ts) {
+      const os = (new TextEncoder).encode(ts),
+        Es = zs + 4 * (Cs.length + 2),
+        Ps = new Uint8Array(Es + (os.byteLength + 3 & -4)),
+        Os = new DataView(Ps.buffer);
+      return Os.setUint32(0, ss, !0), Os.setUint32(zs, ks, !0), Cs.forEach(((ss, Cs) => {
+        Os.setUint32(zs + 4 * (Cs + 1), ss, !0)
+      })), Os.setUint32(Es - 4, os.byteLength, !0), Ps.set(os, Es), Ps
     }
 
-    function Xs(ss, Ms) {
-      return zs(ss, [Ys], Ms)
+    function xs(ss, Cs) {
+      return ps(ss, [Es], Cs)
     }
 
-    function ds(ss, Ms) {
-      return zs(ss, [as, gs], Ms)
+    function Ds(ss, Cs) {
+      return ps(ss, [os, Os], Cs)
     }
 
-    function os(ss, Ms) {
-      return zs(ss, [as, bs], Ms)
+    function qs(ss, Cs) {
+      return ps(ss, [os, Ps], Cs)
     }
 
-    function Bs(ss) {
-      const Ms = vs;
-      if (ss.byteLength < Ms + 12) return !1;
-      const qs = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
-      return qs.getUint32(Ms, !0) === Ps && qs.getUint32(Ms + 4, !0) === as && qs.getUint32(Ms + 8, !0) === bs
+    function fs(ss) {
+      const Cs = zs;
+      if (ss.byteLength < Cs + 12) return !1;
+      const ts = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+      return ts.getUint32(Cs, !0) === ks && ts.getUint32(Cs + 4, !0) === os && ts.getUint32(Cs + 8, !0) === Ps
     }
   },
-  38896: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => as,
-      h: () => zs,
-      i: () => bs,
-      m: () => vs
+  39055: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => os,
+      d: () => ps,
+      e: () => Ps,
+      f: () => zs
     });
-    var Ps = qs(38662);
-    class as extends Error {
-      constructor(ss, Ms) {
-        let qs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(`${ss}: the module trapped${qs?" in an earlier call":""}: ${String(Ms)}`, {
-          cause: Ms
-        }), this.site = ss, this.trap = Ms, this.earlier = qs, this.name = "ModuleTrapError", Ms instanceof Error && void 0 !== Ms.stack && (this.stack = `${this.name}: ${this.message}\n${Ms.stack}`)
+    var ks = ts(38812);
+    class os extends Error {
+      constructor(ss, Cs) {
+        let ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${ss}: the module trapped${ts?" in an earlier call":""}: ${String(Cs)}`, {
+          cause: Cs
+        }), this.site = ss, this.trap = Cs, this.earlier = ts, this.name = "ModuleTrapError", Cs instanceof Error && void 0 !== Cs.stack && (this.stack = `${this.name}: ${this.message}\n${Cs.stack}`)
       }
     }
-    const Ys = new WeakMap;
+    const Es = new WeakMap;
 
-    function bs(ss) {
-      return Ys.has(ss)
+    function Ps(ss) {
+      return Es.has(ss)
     }
 
-    function gs(ss, Ms) {
-      Ys.has(ss) || Ys.set(ss, Ms)
+    function Os(ss, Cs) {
+      Es.has(ss) || Es.set(ss, Cs)
     }
 
-    function vs(ss, Ms) {
-      return !!(0, Ps.h)(Ms) && (gs(ss, Ms), !0)
+    function zs(ss, Cs) {
+      return !!(0, ks.h)(Cs) && (Os(ss, Cs), !0)
     }
-    const Fs = [
+    const hs = [
       ["error", ss => ss.error],
       ["unhandledrejection", ss => ss.reason]
     ];
 
-    function zs(ss, Ms, qs) {
-      let bs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
-      return Ys.has(ss) ? Promise.reject(new as(Ms, Ys.get(ss), !0)) : new Promise(((Ys, vs) => {
-        const zs = qs => {
-            gs(ss, qs), os(), vs(new as(Ms, qs))
+    function ps(ss, Cs, ts) {
+      let Ps = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return Es.has(ss) ? Promise.reject(new os(Cs, Es.get(ss), !0)) : new Promise(((Es, zs) => {
+        const ps = ts => {
+            Os(ss, ts), qs(), zs(new os(Cs, ts))
           },
-          Xs = ss => {
-            ss instanceof WebAssembly.RuntimeError ? zs(ss) : (os(), vs(ss))
+          xs = ss => {
+            ss instanceof WebAssembly.RuntimeError ? ps(ss) : (qs(), zs(ss))
           },
-          ds = Fs.map((ss => {
-            let [Ms, qs] = ss;
-            return [Ms, ss => {
-              const Ms = qs(ss);
-              (0, Ps.h)(Ms) && zs(Ms)
+          Ds = hs.map((ss => {
+            let [Cs, ts] = ss;
+            return [Cs, ss => {
+              const Cs = ts(ss);
+              (0, ks.h)(Cs) && ps(Cs)
             }]
           })),
-          os = () => {
-            for (const [ss, Ms] of ds) null === bs || void 0 === bs || bs.removeEventListener(ss, Ms)
+          qs = () => {
+            for (const [ss, Cs] of Ds) null === Ps || void 0 === Ps || Ps.removeEventListener(ss, Cs)
           };
-        for (const [ss, Ms] of ds) null === bs || void 0 === bs || bs.addEventListener(ss, Ms);
-        let Bs;
+        for (const [ss, Cs] of Ds) null === Ps || void 0 === Ps || Ps.addEventListener(ss, Cs);
+        let fs;
         try {
-          Bs = qs()
-        } catch (Os) {
-          return void Xs(Os)
+          fs = ts()
+        } catch (Hs) {
+          return void xs(Hs)
         }
-        Bs.then((ss => {
-          os(), Ys(ss)
-        }), Xs)
+        fs.then((ss => {
+          qs(), Es(ss)
+        }), xs)
       }))
     }
   },
-  38888: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => As,
-      f: () => Ls,
-      i: () => sM,
-      l: () => ws,
-      p: () => xs,
-      s: () => ls,
-      t: () => Is,
-      u: () => ys,
-      x: () => es,
-      y: () => bM,
-      z: () => YM,
-      D: () => Vs,
-      F: () => fs,
-      H: () => Ns,
-      L: () => gM,
-      P: () => us,
-      T: () => MM,
-      V: () => rs,
-      X: () => hs,
-      $: () => vM
+  39042: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Us,
+      f: () => Rs,
+      i: () => sC,
+      m: () => es,
+      o: () => Ks,
+      p: () => gs,
+      q: () => bs,
+      r: () => is,
+      s: () => Zs,
+      u: () => PC,
+      y: () => EC,
+      C: () => ds,
+      G: () => ys,
+      K: () => Is,
+      O: () => OC,
+      R: () => Ys,
+      S: () => CC,
+      T: () => Ns,
+      X: () => Qs,
+      $: () => zC
     });
-    var Ps = qs(110),
-      as = qs(25),
-      Ys = qs(5413),
-      bs = qs(821),
-      gs = qs(1014),
-      vs = qs(36),
-      Fs = qs(1105),
-      zs = qs(1003),
-      Xs = qs(38892),
-      ds = qs(38905),
-      os = qs(38915),
-      Bs = qs(964),
-      Os = qs(90);
-    const is = 1,
-      Ds = 2;
-
-    function ts(ss) {
-      return function(ss, Ms, qs, Ps) {
-        if ("android" === Ms && !qs) return "flush" === Ps ? "webgl" === ss ? is : void 0 : "pause_compiles" !== Ps || "webgl" !== ss && "webgpu" !== ss ? void 0 : Ds
-      }(ss, (0, Os.pageOperatingSystem)(), (0, Os.isMobileApp)(), Bs.e.android_held_frames_v1)
-    }
-    var Gs = qs(38928);
-    const Zs = 1,
-      Us = new Set(["intel_gen7_8", "intel_gen9"]);
-
-    function Qs(ss) {
-      return function(ss, Ms, qs) {
-        if ("webgl" !== ss || "windows" !== Ms) return;
-        const Ps = qs();
-        return null !== Ps && Us.has(Ps) ? Zs : void 0
-      }(ss.backend, (0, Os.pageOperatingSystem)(), (() => (0, Gs.c)(ss)))
-    }
-    var Ws = qs(38934),
-      Es = (qs(38974), qs(39064)),
-      cs = qs(38956),
-      Ss = qs(38910);
-    const ps = "wasmJoinBuild";
-    let Hs = null,
-      Ks = null,
-      ns = null;
-
-    function Is(ss) {
-      ns = ss
-    }
-    let ks = !1;
-
-    function xs() {
-      ks = !0
-    }
-
-    function Ls() {
-      return ks
-    }
-    let Ts = !1;
-
-    function ls() {
-      Ts = !0
-    }
-
-    function As() {
-      return Ts
-    }
-
-    function fs() {
-      return ns
-    }
-    let Rs = null;
-
-    function ys(ss) {
-      Rs = ss, (0, gs.e)(ss), Fs.d.noteOpened()
-    }
-    const Cs = "wasmClientRenderLost";
-
-    function es() {
-      vs.l.setItem(Cs, !0)
-    }
-
-    function hs() {
-      return !0 === vs.l.getItem(Cs)
-    }
-
-    function Ns() {
-      return Rs
-    }
-
-    function us() {
-      if (null === Hs) {
-        vs.h.removeItem("wasmLastPick"), vs.h.removeItem("wasmGuessVerdict");
-        try {
-          localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
-        } catch {}(0, gs.l)(), Hs = (0, zs.r)().then((() => (0, Xs.D)(Ws.f))).then((ss => (Fs.d.notePick(ss), null === ss || (0, Xs.p)(ss) || (Ks = Es.c[ss.backend], as.d.followGameGpu("webgpu" === ss.backend ? ss.adapter : null), "webgpu" === ss.backend && (0, cs.e)()), ss)))
-      }
-      return Hs
-    }
-
-    function Vs() {
-      return Ks
-    }
+    var ks = ts(110),
+      os = ts(12),
+      Es = ts(5500),
+      Ps = ts(758),
+      Os = ts(957),
+      zs = ts(21),
+      hs = ts(1061),
+      ps = ts(943),
+      xs = ts(39044),
+      Ds = ts(39062),
+      qs = ts(39072),
+      fs = ts(881),
+      Hs = ts(91);
+    const Ts = 1,
+      Ms = 2;
 
     function ws(ss) {
+      return function(ss, Cs, ts, ks) {
+        if ("android" === Cs && !ts) return "flush" === ks ? "webgl" === ss ? Ts : void 0 : "pause_compiles" !== ks || "webgl" !== ss && "webgpu" !== ss ? void 0 : Ms
+      }(ss, (0, Hs.pageOperatingSystem)(), (0, Hs.isMobileApp)(), fs.b.android_held_frames_v1)
+    }
+    var Xs = ts(39083);
+    const As = 1,
+      Ss = new Set(["intel_gen7_8", "intel_gen9"]);
+
+    function us(ss) {
+      return function(ss, Cs, ts) {
+        if ("webgl" !== ss || "windows" !== Cs) return;
+        const ks = ts();
+        return null !== ks && Ss.has(ks) ? As : void 0
+      }(ss.backend, (0, Hs.pageOperatingSystem)(), (() => (0, Xs.b)(ss)))
+    }
+    var ns = ts(39087),
+      vs = (ts(39128), ts(39231)),
+      ls = ts(39110),
+      Vs = ts(39064);
+    const Gs = "wasmJoinBuild";
+    let as = null,
+      Fs = null,
+      Bs = null;
+
+    function bs(ss) {
+      Bs = ss
+    }
+    let cs = !1;
+
+    function Ks() {
+      cs = !0
+    }
+
+    function Rs() {
+      return cs
+    }
+    let Ls = !1;
+
+    function gs() {
+      Ls = !0
+    }
+
+    function Us() {
+      return Ls
+    }
+
+    function ys() {
+      return Bs
+    }
+    let Ws = null;
+
+    function is(ss) {
+      Ws = ss, (0, Os.c)(ss), hs.c.noteOpened()
+    }
+    const rs = "wasmClientRenderLost";
+
+    function Zs() {
+      zs.m.setItem(rs, !0)
+    }
+
+    function Qs() {
+      return !0 === zs.m.getItem(rs)
+    }
+
+    function Is() {
+      return Ws
+    }
+
+    function Ys() {
+      if (null === as) {
+        zs.i.removeItem("wasmLastPick"), zs.i.removeItem("wasmGuessVerdict");
+        try {
+          localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
+        } catch {}(0, Os.g)(), as = (0, ps.l)().then((() => (0, xs.v)(ns.g))).then((ss => (hs.c.notePick(ss), null === ss || (0, xs.l)(ss) || (Fs = vs.b[ss.backend], os.c.followGameGpu("webgpu" === ss.backend ? ss.adapter : null), "webgpu" === ss.backend && (0, ls.c)()), ss)))
+      }
+      return as
+    }
+
+    function ds() {
+      return Fs
+    }
+
+    function es(ss) {
       return ss ? ss.load() : Promise.resolve().then((function() {
         var ss = new Error("Cannot find module '@bloxd/wasm/client'");
         throw ss.code = "MODULE_NOT_FOUND", ss
       })).then((ss => ss.bloxdWasmClient))
     }
 
-    function rs(ss) {
-      vs.h.setItem(ps, ss)
+    function Ns(ss) {
+      zs.i.setItem(Gs, ss)
     }
 
-    function ms(ss, Ms) {
-      const qs = vs.h.getItem(ps);
-      return null === qs ? function(ss) {
-        if (void 0 !== (0, Ps.b)(ss, "webgpu") && (0, Xs.C)()) return "webgpu";
-        return !1 === (0, bs.p)() ? "webgl1" : "webgl"
-      }(ss) : "none" === qs ? null : "string" === typeof qs && void 0 !== (0, Ps.b)(ss, qs) ? qs : (Ms && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(qs)}, is none of this client's: guessing WebGL2's`), "webgl")
+    function ms(ss, Cs) {
+      const ts = zs.i.getItem(Gs);
+      return null === ts ? function(ss) {
+        if (void 0 !== (0, ks.b)(ss, "webgpu") && (0, xs.u)()) return "webgpu";
+        return !1 === (0, Ps.s)() ? "webgl1" : "webgl"
+      }(ss) : "none" === ts ? null : "string" === typeof ts && void 0 !== (0, ks.b)(ss, ts) ? ts : (Cs && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(ts)}, is none of this client's: guessing WebGL2's`), "webgl")
     }
-    async function sM() {
-      if (null === Ws.f) return ws(null);
-      const ss = ms(Ws.f, !0);
-      return null === ss ? null : Ws.f[ss]()
+    async function sC() {
+      if (null === ns.g) return es(null);
+      const ss = ms(ns.g, !0);
+      return null === ss ? null : ns.g[ss]()
     }
 
-    function MM() {
-      null === Hs && null !== Ws.f && "webgl" === ms(Ws.f, !1) && (0, Ss.e)()
+    function CC() {
+      null === as && null !== ns.g && "webgl" === ms(ns.g, !1) && (0, Vs.d)()
     }
-    let qM = null,
-      PM = null,
-      aM = null;
+    let tC = null,
+      kC = null,
+      oC = null;
 
-    function YM() {
-      return qM ??= us().then((async ss => {
-        const Ms = null !== ss && !(0, Xs.p)(ss),
-          qs = {
-            indirectHangs: Ms && await (0, Xs.M)(ss, window.location.search),
-            storagePullBreaks: Ms && (0, Xs.X)(ss, window.location.search),
-            splitPassBreaks: Ms && (0, Xs.U)(ss, window.location.search),
-            earlySky: Ms && (0, Xs.K)(ss, window.location.search),
-            instancedTerrain: Ms ? (0, Xs.N)(ss, window.location.search) : null,
-            cellLight: Ms && await (0, Ys.g)("cellLight"),
-            framesAhead: (0, Xs.j)(window.location.search, Ms ? ss : null),
-            webGpuRestores: !Ms || (0, Xs.Y)(ss, (0, os.c)()),
-            bufferCopiesCrash: Ms && (0, Xs.J)(ss, window.location.search),
-            firstVertex: Ms ? (0, ds.h)(ss.backend, window.location.search) : void 0,
-            khrWarmLinks: Ms ? Qs(ss) : void 0,
-            heldFrames: Ms ? ts(ss.backend) : void 0,
-            lifeformFold: Ms ? (0, Xs.Q)(ss, window.location.search) : null
+    function EC() {
+      return tC ??= Ys().then((async ss => {
+        const Cs = null !== ss && !(0, xs.l)(ss),
+          ts = {
+            indirectHangs: Cs && await (0, xs.H)(ss, window.location.search),
+            storagePullBreaks: Cs && (0, xs.V)(ss, window.location.search),
+            splitPassBreaks: Cs && (0, xs.S)(ss, window.location.search),
+            earlySky: Cs && (0, xs.E)(ss, window.location.search),
+            instancedTerrain: Cs ? (0, xs.L)(ss, window.location.search) : null,
+            cellLight: Cs && await (0, Es.k)("cellLight"),
+            framesAhead: (0, xs.g)(window.location.search, Cs ? ss : null),
+            webGpuRestores: !Cs || (0, xs.W)(ss, (0, qs.b)()),
+            bufferCopiesCrash: Cs && (0, xs.A)(ss, window.location.search),
+            firstVertex: Cs ? (0, Ds.f)(ss.backend, window.location.search) : void 0,
+            khrWarmLinks: Cs ? us(ss) : void 0,
+            heldFrames: Cs ? ws(ss.backend) : void 0,
+            lifeformFold: Cs ? (0, xs.N)(ss, window.location.search) : null
           };
-        return PM = qs.indirectHangs, aM = !qs.webGpuRestores, qs
-      })), qM
+        return kC = ts.indirectHangs, oC = !ts.webGpuRestores, ts
+      })), tC
     }
 
-    function bM() {
-      return PM
+    function PC() {
+      return kC
     }
 
-    function gM() {
-      return aM
+    function OC() {
+      return oC
     }
-    async function vM() {
-      const ss = null === Hs ? null : await Hs;
-      return null !== ss && (0, Xs.p)(ss) && (Hs = null, qM = null, PM = null, aM = null), us()
+    async function zC() {
+      const ss = null === as ? null : await as;
+      return null !== ss && (0, xs.l)(ss) && (as = null, tC = null, kC = null, oC = null), Ys()
     }
   },
-  38905: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      h: () => Ys
+  39062: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Os,
+      f: () => Es
     });
-    var Ps = qs(951);
-    const as = "provokingVertex";
+    var ks = ts(870);
+    const os = "provokingVertex";
 
-    function Ys(ss, Ms) {
+    function Es(ss, Cs) {
       if ("webgl" !== ss) return;
-      const qs = new URLSearchParams(Ms).get(as);
-      return "first" === qs || "last" !== qs && null
+      const ts = new URLSearchParams(Cs).get(os);
+      return "first" === ts || "last" !== ts && null
     }
-    const bs = new WeakSet;
+    const Ps = new WeakSet;
 
-    function gs(ss, Ms) {
-      var qs, as;
-      let Ys = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (qs = null === (as = globalThis.navigator) || void 0 === as ? void 0 : as.userAgent) && void 0 !== qs ? qs : "";
+    function Os(ss, Cs) {
+      var ts, os;
+      let Es = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (ts = null === (os = globalThis.navigator) || void 0 === os ? void 0 : os.userAgent) && void 0 !== ts ? ts : "";
       try {
-        !1 === Ms || bs.has(ss) || (bs.add(ss), ss.addEventListener("webglcontextrestored", (() => {
-          gs(ss, Ms, Ys)
+        !1 === Cs || Ps.has(ss) || (Ps.add(ss), ss.addEventListener("webglcontextrestored", (() => {
+          Os(ss, Cs, Es)
         })));
-        const qs = ss.getContext("webgl2");
-        if (null === qs || qs.isContextLost()) return !1;
-        if (!(null !== Ms && void 0 !== Ms ? Ms : function(ss, Ms) {
-            var qs, as;
-            const Ys = ss.getExtension("WEBGL_debug_renderer_info");
-            if (null === Ys) return !1;
-            return function(ss, Ms, qs) {
-              return qs.includes("Windows") && "adreno_6" === (0, Ps.h)(ss, Ms)
-            }(String(null !== (qs = ss.getParameter(Ys.UNMASKED_VENDOR_WEBGL)) && void 0 !== qs ? qs : ""), String(null !== (as = ss.getParameter(Ys.UNMASKED_RENDERER_WEBGL)) && void 0 !== as ? as : ""), Ms)
-          }(qs, Ys))) return !1;
-        const as = qs.getExtension("WEBGL_provoking_vertex");
-        return null !== as && (as.provokingVertexWEBGL(as.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
-      } catch (vs) {
-        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", vs), !1
+        const ts = ss.getContext("webgl2");
+        if (null === ts || ts.isContextLost()) return !1;
+        if (!(null !== Cs && void 0 !== Cs ? Cs : function(ss, Cs) {
+            var ts, os;
+            const Es = ss.getExtension("WEBGL_debug_renderer_info");
+            if (null === Es) return !1;
+            return function(ss, Cs, ts) {
+              return ts.includes("Windows") && "adreno_6" === (0, ks.e)(ss, Cs)
+            }(String(null !== (ts = ss.getParameter(Es.UNMASKED_VENDOR_WEBGL)) && void 0 !== ts ? ts : ""), String(null !== (os = ss.getParameter(Es.UNMASKED_RENDERER_WEBGL)) && void 0 !== os ? os : ""), Cs)
+          }(ts, Es))) return !1;
+        const os = ts.getExtension("WEBGL_provoking_vertex");
+        return null !== os && (os.provokingVertexWEBGL(os.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
+      } catch (zs) {
+        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", zs), !1
       }
     }
   },
-  38913: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Fs,
-      i: () => gs,
-      k: () => zs,
-      l: () => bs
+  39070: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => hs,
+      e: () => Os,
+      h: () => ps,
+      k: () => Ps
     });
-    var Ps = qs(1018),
-      as = qs(1031);
-    let Ys;
+    var ks = ts(966),
+      os = ts(972);
+    let Es;
 
-    function bs(ss) {
-      var Ms;
-      const qs = Ys;
-      return Ys = void 0, null !== (Ms = vs(ss)) && void 0 !== Ms ? Ms : qs
+    function Ps(ss) {
+      var Cs;
+      const ts = Es;
+      return Es = void 0, null !== (Cs = zs(ss)) && void 0 !== Cs ? Cs : ts
     }
 
-    function gs(ss) {
+    function Os(ss) {
       try {
-        const Ms = vs(ss);
-        void 0 !== Ms && (Ys = Ms, (0, as.h)((0, Ps.t)(Ms.reason, Ms.message)))
-      } catch (Ms) {
-        console.warn("Couldn't keep the WebGPU loss's cause", Ms)
+        const Cs = zs(ss);
+        void 0 !== Cs && (Es = Cs, (0, os.e)((0, ks.q)(Cs.reason, Cs.message)))
+      } catch (Cs) {
+        console.warn("Couldn't keep the WebGPU loss's cause", Cs)
       }
     }
 
-    function vs(ss) {
-      var Ms;
-      const qs = null === ss || void 0 === ss || null === (Ms = ss.Xgs) || void 0 === Ms ? void 0 : Ms.call(ss),
-        Ps = null === ss || void 0 === ss ? void 0 : ss.zgs();
-      if (void 0 === Ps) return;
-      const as = new Error(Ps);
-      return void 0 !== qs && (as.reason = qs), as
+    function zs(ss) {
+      var Cs;
+      const ts = null === ss || void 0 === ss || null === (Cs = ss.nOs) || void 0 === Cs ? void 0 : Cs.call(ss),
+        ks = null === ss || void 0 === ss ? void 0 : ss.uOs();
+      if (void 0 === ks) return;
+      const os = new Error(ks);
+      return void 0 !== ts && (os.reason = ts), os
     }
 
-    function Fs(ss) {
+    function hs(ss) {
       return ss instanceof Error ? ss : void 0
     }
 
-    function zs(ss, Ms) {
-      return "lost" !== ss && "frames_refused" !== ss ? {} : (0, Ps.t)("frames_refused" === ss ? ss : null === Ms || void 0 === Ms ? void 0 : Ms.reason, null === Ms || void 0 === Ms ? void 0 : Ms.message)
+    function ps(ss, Cs) {
+      return "lost" !== ss && "frames_refused" !== ss ? {} : (0, ks.q)("frames_refused" === ss ? ss : null === Cs || void 0 === Cs ? void 0 : Cs.reason, null === Cs || void 0 === Cs ? void 0 : Cs.message)
     }
   },
-  38953: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => ps,
-      f: () => Ws,
-      h: () => Qs,
-      j: () => Us,
-      m: () => Ss,
-      p: () => Is,
-      q: () => ns,
-      s: () => ks
+  39104: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Gs,
+      h: () => ns,
+      j: () => us,
+      l: () => Ss,
+      p: () => Vs,
+      q: () => bs,
+      s: () => Bs,
+      v: () => cs
     });
-    var Ps = qs(6512),
-      as = qs(38956),
-      Ys = qs(36251);
-    const bs = 1,
-      gs = 18,
-      vs = 19,
-      Fs = 20,
-      zs = 21,
-      Xs = 22,
-      ds = 23,
-      os = {
-        [bs]: "link",
+    var ks = ts(6665),
+      os = ts(39110),
+      Es = ts(36321);
+    const Ps = 1,
+      Os = 18,
+      zs = 19,
+      hs = 20,
+      ps = 21,
+      xs = 22,
+      Ds = 23,
+      qs = {
+        [Ps]: "link",
         2: "draw",
         3: "draw base vertex",
         4: "draw no index buffer",
@@ -3334,28 +3334,28 @@ export const modules = {
         13: "draw short constant",
         15: "draw no zero buffer",
         16: "draw feedback loop",
-        [gs]: "retry linked",
-        [vs]: "fallback linked",
-        [Fs]: "fallback failed",
-        [zs]: "link stalled",
-        [Xs]: "link left pending",
-        [ds]: "moved to general",
+        [Os]: "retry linked",
+        [zs]: "fallback linked",
+        [hs]: "fallback failed",
+        [ps]: "link stalled",
+        [xs]: "link left pending",
+        [Ds]: "moved to general",
         32: "compile validation",
         33: "compile internal",
         34: "compile timeout"
       };
 
-    function Bs(ss, Ms, qs) {
-      return ss === gs ? "program retry" : ss === bs ? "program link" : ss === zs ? "program link stall" : ss === Xs ? "program link pending" : ss === vs || ss === Fs || ss === ds ? `program ${Ms} ${qs}` : "program"
+    function fs(ss, Cs, ts) {
+      return ss === Os ? "program retry" : ss === Ps ? "program link" : ss === ps ? "program link stall" : ss === xs ? "program link pending" : ss === zs || ss === hs || ss === Ds ? `program ${Cs} ${ts}` : "program"
     }
-    const Os = {
+    const Hs = {
         1: "renderer",
         2: "sky",
         3: "meshes",
         4: "terrain",
         5: "scene warm stuck"
       },
-      is = {
+      Ts = {
         0: "transform",
         1: "object",
         2: "instance batch",
@@ -3368,18 +3368,18 @@ export const modules = {
         10: "text plane",
         11: "object chunk"
       },
-      Ds = {
+      Ms = {
         1: "mesh undecodable",
         2: "part refused",
         3: "terrain ids full",
         4: "unknown terrain id",
         5: "buffer failed"
       },
-      ts = {
+      ws = {
         11: "none read after view",
         12: "some read after view"
       },
-      Gs = {
+      Xs = {
         1: "view waited drained",
         2: "view waited capped",
         3: "none after view",
@@ -3387,26 +3387,26 @@ export const modules = {
         5: "no wait no clock",
         6: "no wait parallel links",
         7: "view shown unheld",
-        ...ts
+        ...ws
       },
-      Zs = {
+      As = {
         8: "view",
         9: "minute",
         10: "loss"
       };
 
-    function Us(ss, Ms) {
-      return ss === Ps.m.RenderSerialLinks && void 0 !== ts[Ms]
+    function Ss(ss, Cs) {
+      return ss === ks.l.RenderSerialLinks && void 0 !== ws[Cs]
     }
 
-    function Qs(ss, Ms) {
-      return ss === Ps.m.RenderInternal && (Ms >>> 8 & 255) === Xs
+    function us(ss, Cs) {
+      return ss === ks.l.RenderInternal && (Cs >>> 8 & 255) === xs
     }
 
-    function Ws(ss, Ms) {
-      return ss === Ps.m.RenderSerialLinks && void 0 !== Zs[15 & Ms]
+    function ns(ss, Cs) {
+      return ss === ks.l.RenderSerialLinks && void 0 !== As[15 & Cs]
     }
-    const Es = {
+    const vs = {
       1280: "invalid enum",
       1281: "invalid value",
       1282: "invalid operation",
@@ -3415,89 +3415,89 @@ export const modules = {
       37442: "context lost"
     };
 
-    function cs(ss, Ms) {
-      var qs;
-      return null !== (qs = ss[Ms]) && void 0 !== qs ? qs : (0, Ys.b)(Ms)
+    function ls(ss, Cs) {
+      var ts;
+      return null !== (ts = ss[Cs]) && void 0 !== ts ? ts : (0, Es.c)(Cs)
     }
 
-    function Ss() {
-      return (0, Ys.b)((0, as.c)())
+    function Vs() {
+      return (0, Es.c)((0, os.b)())
     }
 
-    function ps(ss, Ms) {
+    function Gs(ss, Cs) {
       switch (ss) {
-        case Ps.m.RenderSceneRowNotDrawn:
+        case ks.l.RenderSceneRowNotDrawn:
           return {
-            words: ` ${cs(is,Ms)}`, instance: String(Ms), group: String(ss)
+            words: ` ${ls(Ts,Cs)}`, instance: String(Cs), group: String(ss)
           };
-        case Ps.m.RenderChunkMeshNotDrawn: {
-          const qs = 0 === (128 & Ms) ? "" : " shortage",
-            Ps = Ms >>> 8;
+        case ks.l.RenderChunkMeshNotDrawn: {
+          const ts = 0 === (128 & Cs) ? "" : " shortage",
+            ks = Cs >>> 8;
           return {
-            words: ` ${cs(Ds,127&Ms)}${qs}${0===Ps?"":` kind ${(0,Ys.b)(Ps)}`}`,
-            instance: String(Ms),
+            words: ` ${ls(Ms,127&Cs)}${ts}${0===ks?"":` kind ${(0,Es.c)(ks)}`}`,
+            instance: String(Cs),
             group: String(ss)
           }
         }
-        case Ps.m.RenderInternal: {
-          const qs = cs(Os, 255 & Ms),
-            Ps = Ms >>> 8 & 255;
-          if (0 === Ps) return {
-            words: ` ${qs}`,
-            instance: String(Ms),
+        case ks.l.RenderInternal: {
+          const ts = ls(Hs, 255 & Cs),
+            ks = Cs >>> 8 & 255;
+          if (0 === ks) return {
+            words: ` ${ts}`,
+            instance: String(Cs),
             group: String(ss)
           };
-          const as = cs(os, Ps),
-            bs = Ms >>> 16;
+          const os = ls(qs, ks),
+            Ps = Cs >>> 16;
           return {
-            words: ` ${qs} ${as} program ${(0,Ys.b)(bs)}`,
-            instance: `${qs} ${as} ${bs}`,
-            group: Bs(Ps, as, qs),
+            words: ` ${ts} ${os} program ${(0,Es.c)(Ps)}`,
+            instance: `${ts} ${os} ${Ps}`,
+            group: fs(ks, os, ts),
             gpuDetails: {
-              programFailure: as,
-              program: String(bs)
+              programFailure: os,
+              program: String(Ps)
             }
           }
         }
-        case Ps.m.RenderSerialLinks: {
-          if (Ws(ss, Ms)) {
+        case ks.l.RenderSerialLinks: {
+          if (ns(ss, Cs)) {
             const ss = function(ss) {
-              const Ms = (Ms, qs) => (0, Ys.b)(ss >>> Ms & (1 << qs) - 1),
-                qs = ss >>> 30 & 1 ? " restored" : "";
-              return `link census ${Zs[15&ss]} linked ${Ms(22,8)} failed ${Ms(4,6)} retried ${Ms(10,6)} fallback ${Ms(16,6)}${qs}`
-            }(Ms);
+              const Cs = (Cs, ts) => (0, Es.c)(ss >>> Cs & (1 << ts) - 1),
+                ts = ss >>> 30 & 1 ? " restored" : "";
+              return `link census ${As[15&ss]} linked ${Cs(22,8)} failed ${Cs(4,6)} retried ${Cs(10,6)} fallback ${Cs(16,6)}${ts}`
+            }(Cs);
             return {
               words: ` ${ss}`,
-              instance: String(15 & Ms),
+              instance: String(15 & Cs),
               group: "link census",
               gpuDetails: {
                 linkCensus: ss
               }
             }
           }
-          const qs = cs(Gs, Ms);
+          const ts = ls(Xs, Cs);
           return {
-            words: ` ${qs}`,
-            instance: String(Ms),
+            words: ` ${ts}`,
+            instance: String(Cs),
             group: String(ss),
             gpuDetails: {
-              serialLinks: qs
+              serialLinks: ts
             }
           }
         }
-        case Ps.m.RenderGlErrorAfterRestore: {
-          const qs = cs(Es, 65535 & Ms),
-            Ps = Ms >>> 16,
-            as = 65535 !== Ps;
+        case ks.l.RenderGlErrorAfterRestore: {
+          const ts = ls(vs, 65535 & Cs),
+            ks = Cs >>> 16,
+            os = 65535 !== ks;
           return {
-            words: ` ${qs}${as?` program ${(0,Ys.b)(Ps)}`:""}`,
-            instance: String(Ms),
+            words: ` ${ts}${os?` program ${(0,Es.c)(ks)}`:""}`,
+            instance: String(Cs),
             group: String(ss),
-            gpuDetails: as ? {
-              glError: qs,
-              program: String(Ps)
+            gpuDetails: os ? {
+              glError: ts,
+              program: String(ks)
             } : {
-              glError: qs
+              glError: ts
             }
           }
         }
@@ -3505,190 +3505,190 @@ export const modules = {
           return null
       }
     }
-    const Hs = 2,
-      Ks = new Map;
+    const as = 2,
+      Fs = new Map;
 
-    function ns(ss) {
+    function Bs(ss) {
       let {
-        group: Ms,
-        instance: qs
-      } = ss, Ps = Ks.get(Ms);
-      return void 0 === Ps && (Ps = [], Ks.set(Ms, Ps)), !Ps.includes(qs) && (Ps.length >= Hs || (Ps.push(qs), !1))
+        group: Cs,
+        instance: ts
+      } = ss, ks = Fs.get(Cs);
+      return void 0 === ks && (ks = [], Fs.set(Cs, ks)), !ks.includes(ts) && (ks.length >= as || (ks.push(ts), !1))
     }
 
-    function Is() {
-      return Ks.size > 0
+    function bs() {
+      return Fs.size > 0
     }
 
-    function ks() {
-      Ks.clear()
+    function cs() {
+      Fs.clear()
     }
   },
-  38934: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => bs,
-      f: () => Ys
+  39087: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ps,
+      g: () => Es
     });
-    var Ps = qs(38943);
-    const as = new WeakSet;
-    const Ys = {
+    var ks = ts(39095);
+    const os = new WeakSet;
+    const Es = {
         webgpu: async () => (function() {
           let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
-          if (void 0 === ss || as.has(ss.prototype)) return;
-          as.add(ss.prototype);
-          const Ms = ss.prototype.requestDevice;
+          if (void 0 === ss || os.has(ss.prototype)) return;
+          os.add(ss.prototype);
+          const Cs = ss.prototype.requestDevice;
           ss.prototype.requestDevice = function(ss) {
-            var qs;
-            const as = null !== (qs = null === ss || void 0 === ss ? void 0 : ss.requiredLimits) && void 0 !== qs ? qs : {},
-              Ys = Object.keys(as).filter((ss => !(ss in this.limits)));
-            if (0 === Ys.length) return Ms.call(this, ss);
-            const bs = Object.fromEntries(Object.entries(as).filter((ss => {
-              let [Ms] = ss;
-              return Ms in this.limits
+            var ts;
+            const os = null !== (ts = null === ss || void 0 === ss ? void 0 : ss.requiredLimits) && void 0 !== ts ? ts : {},
+              Es = Object.keys(os).filter((ss => !(ss in this.limits)));
+            if (0 === Es.length) return Cs.call(this, ss);
+            const Ps = Object.fromEntries(Object.entries(os).filter((ss => {
+              let [Cs] = ss;
+              return Cs in this.limits
             })));
-            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${Ys.join(", ")}`), (0, Ps.reportDroppedRequiredLimits)(Ys), Ms.call(this, {
+            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${Es.join(", ")}`), (0, ks.reportDroppedRequiredLimits)(Es), Cs.call(this, {
               ...ss,
-              requiredLimits: bs
+              requiredLimits: Ps
             })
           }
-        }(), (await qs.e(8).then((() => qs(45300)))).bloxdWasmWebgpu),
-        webgl: async () => (await qs.e(6).then((() => qs(45311)))).bloxdWasmWebgl,
-        webgl1: async () => (await qs.e(7).then((() => qs(45319)))).bloxdWasmWebgl1
+        }(), (await ts.e(8).then((() => ts(45355)))).bloxdWasmWebgpu),
+        webgl: async () => (await ts.e(6).then((() => ts(45366)))).bloxdWasmWebgl,
+        webgl1: async () => (await ts.e(7).then((() => ts(45377)))).bloxdWasmWebgl1
       },
-      bs = async () => (await qs.e(5).then((() => qs(45337)))).compileAnimationPackInWasm
+      Ps = async () => (await ts.e(5).then((() => ts(45387)))).compileAnimationPackInWasm
   },
-  38928: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Fs
+  39083: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => hs
     });
-    var Ps = qs(951),
-      as = qs(90),
-      Ys = qs(821);
-    const bs = new Set(["android", "ios"]);
-    let gs = null;
+    var ks = ts(870),
+      os = ts(91),
+      Es = ts(758);
+    const Ps = new Set(["android", "ios"]);
+    let Os = null;
 
-    function vs() {
-      return gs ??= function() {
+    function zs() {
+      return Os ??= function() {
         let ss = null;
         try {
-          var Ms, qs, as;
-          const bs = document.createElement("canvas"),
-            gs = {
-              powerPreference: Ys.c
+          var Cs, ts, os;
+          const Ps = document.createElement("canvas"),
+            Os = {
+              powerPreference: Es.d
             };
-          if (ss = null !== (Ms = bs.getContext("webgl2", gs)) && void 0 !== Ms ? Ms : bs.getContext("webgl", gs), !ss) return null;
-          const vs = ss.getExtension("WEBGL_debug_renderer_info");
-          if (!vs) return "unknown";
-          const Fs = String(null !== (qs = ss.getParameter(vs.UNMASKED_RENDERER_WEBGL)) && void 0 !== qs ? qs : "");
-          return "" === Fs ? "unknown" : (0, Ps.h)(String(null !== (as = ss.getParameter(vs.UNMASKED_VENDOR_WEBGL)) && void 0 !== as ? as : ""), Fs)
+          if (ss = null !== (Cs = Ps.getContext("webgl2", Os)) && void 0 !== Cs ? Cs : Ps.getContext("webgl", Os), !ss) return null;
+          const zs = ss.getExtension("WEBGL_debug_renderer_info");
+          if (!zs) return "unknown";
+          const hs = String(null !== (ts = ss.getParameter(zs.UNMASKED_RENDERER_WEBGL)) && void 0 !== ts ? ts : "");
+          return "" === hs ? "unknown" : (0, ks.e)(String(null !== (os = ss.getParameter(zs.UNMASKED_VENDOR_WEBGL)) && void 0 !== os ? os : ""), hs)
         } catch {
           return null
         } finally {
           try {
-            var bs, gs;
-            null === (bs = ss) || void 0 === bs || null === (gs = bs.getExtension("WEBGL_lose_context")) || void 0 === gs || gs.loseContext()
+            var Ps, Os;
+            null === (Ps = ss) || void 0 === Ps || null === (Os = Ps.getExtension("WEBGL_lose_context")) || void 0 === Os || Os.loseContext()
           } catch {}
         }
-      }(), gs
+      }(), Os
     }
 
-    function Fs(ss) {
-      const Ms = (0, as.pageOperatingSystem)();
-      return null === Ms ? null : function(ss, Ms, qs) {
-        const as = "software_adapter" === ss.reason ? null : ss.adapter,
-          Ys = null === as || "" === as.vendor ? null : (0, Ps.f)(as.vendor, as.architecture);
-        return null !== Ys && "other_intel" !== Ys ? Ys : bs.has(Ms) ? null : qs()
-      }(ss, Ms, vs)
+    function hs(ss) {
+      const Cs = (0, os.pageOperatingSystem)();
+      return null === Cs ? null : function(ss, Cs, ts) {
+        const os = "software_adapter" === ss.reason ? null : ss.adapter,
+          Es = null === os || "" === os.vendor ? null : (0, ks.d)(os.vendor, os.architecture);
+        return null !== Es && "other_intel" !== Es ? Es : Ps.has(Cs) ? null : ts()
+      }(ss, Cs, zs)
     }
   },
-  39026: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => is,
-      f: () => Us
+  39188: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Ts,
+      g: () => Ss
     });
-    var Ps = qs(8346),
-      as = qs(28),
-      Ys = qs(5556),
-      bs = qs(6512),
-      gs = qs(39032),
-      vs = qs(8342),
-      Fs = qs(39036);
+    var ks = ts(8576),
+      os = ts(14),
+      Es = ts(5629),
+      Ps = ts(6665),
+      Os = ts(39191),
+      zs = ts(8570),
+      hs = ts(39193);
 
-    function zs(ss, Ms) {
-      const qs = (0, vs.e)(Ms.variants);
-      return ss.setShaderPack(qs.variantFlags, qs.hooks, qs.moduleCodes, (0, Fs.B)(Ms.layers), Fs.g[Ms.policy], Ms.keepCircleShadows)
+    function ps(ss, Cs) {
+      const ts = (0, zs.b)(Cs.variants);
+      return ss.setShaderPack(ts.variantFlags, ts.hooks, ts.moduleCodes, (0, hs.w)(Cs.layers), hs.h[Cs.policy], Cs.keepCircleShadows)
     }
-    const Xs = 0,
-      ds = 1,
-      os = 2,
-      Bs = 4,
-      Os = "shaderPack:failedToCompile";
-    class is extends Error {
+    const xs = 0,
+      Ds = 1,
+      qs = 2,
+      fs = 4,
+      Hs = "shaderPack:failedToCompile";
+    class Ts extends Error {
       constructor(ss) {
         super(`the shader pack can't run in this game: ${ss}`), this.messageKey = ss, this.name = "ShaderPackJoinError"
       }
     }
-    const Ds = "strict";
+    const Ms = "strict";
 
-    function ts(ss) {
-      var Ms;
-      return null !== (Ms = ss.harnessPolicy) && void 0 !== Ms ? Ms : Ds
+    function ws(ss) {
+      var Cs;
+      return null !== (Cs = ss.harnessPolicy) && void 0 !== Cs ? Cs : Ms
     }
-    class Gs {
+    class Xs {
       constructor(ss) {
-        this.deps = ss, this.pagePack = void 0, this.loaded = null, this.policy = Ds, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = ss.load().catch((Ms => (ss.warn("the shader pack could not load: the game draws without it", Ms), {
+        this.deps = ss, this.pagePack = void 0, this.loaded = null, this.policy = Ms, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = ss.load().catch((Cs => (ss.warn("the shader pack could not load: the game draws without it", Cs), {
           status: "none"
-        }))).then((async ss => (this.loaded = ss, "active" === ss.status && (this.handOverToPreviews(ss.pack, ts(ss)), this.policy = await this.homePolicy(ss), this.handOver()), ss)))
+        }))).then((async ss => (this.loaded = ss, "active" === ss.status && (this.handOverToPreviews(ss.pack, ws(ss)), this.policy = await this.homePolicy(ss), this.handOver()), ss)))
       }
       async join(ss) {
         this.leave();
-        const Ms = this.game,
-          [qs, as] = await Promise.all([this.pagePack, this.policyOf(ss)]);
-        if (Ms !== this.game || "none" === qs.status) return null;
-        const Ys = "active" === qs.status ? qs.pack.variants : qs.variants,
-          bs = (0, Ps.n)(Ys, as);
-        if (bs && "active" === qs.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
-        if (bs) {
-          const ss = this.cantRun(qs, as);
+        const Cs = this.game,
+          [ts, os] = await Promise.all([this.pagePack, this.policyOf(ss)]);
+        if (Cs !== this.game || "none" === ts.status) return null;
+        const Es = "active" === ts.status ? ts.pack.variants : ts.variants,
+          Ps = (0, ks.p)(Es, os);
+        if (Ps && "active" === ts.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (Ps) {
+          const ss = this.cantRun(ts, os);
           if (null !== ss) return ss
-        } else if ("blocked" === qs.status || null === this.deps.core) return null;
-        return this.policy = as, this.handOver(), bs && this.refused ? Os : (this.joined = !0, this.offInThisGame = !bs, null)
+        } else if ("blocked" === ts.status || null === this.deps.core) return null;
+        return this.policy = os, this.handOver(), Ps && this.refused ? Hs : (this.joined = !0, this.offInThisGame = !Ps, null)
       }
       async joinWithoutGame() {
         this.leave();
         const ss = await this.pagePack;
         if ("active" !== ss.status) return;
-        const Ms = ts(ss);
-        Ms !== this.policy && (this.policy = Ms, this.handOver())
+        const Cs = ws(ss);
+        Cs !== this.policy && (this.policy = Cs, this.handOver())
       }
       async replay(ss) {
-        const Ms = this.join(ss);
+        const Cs = this.join(ss);
         this.replayGame = this.game;
-        const qs = await Ms;
-        null === qs ? this.playable() : this.deps.failInGame(qs, !1)
+        const ts = await Cs;
+        null === ts ? this.playable() : this.deps.failInGame(ts, !1)
       }
-      cantRun(ss, Ms) {
+      cantRun(ss, Cs) {
         const {
-          core: qs,
-          noWebGpu: Ps
+          core: ts,
+          noWebGpu: ks
         } = this.deps;
         if ("blocked" === ss.status) {
-          return "shaderPack:failedUnchecked" === ss.messageKey && null === qs && Ps.noAdapter ? Ps.messageKey : ss.messageKey
+          return "shaderPack:failedUnchecked" === ss.messageKey && null === ts && ks.noAdapter ? ks.messageKey : ss.messageKey
         }
-        return this.refused || this.failedPolicies.has(Ms) ? Os : null
+        return this.refused || this.failedPolicies.has(Cs) ? Hs : null
       }
       runsInJoinedGame() {
         return this.joined && !this.offInThisGame
       }
       reachInJoinedGame() {
         var ss;
-        return this.runsInJoinedGame() && "active" === (null === (ss = this.loaded) || void 0 === ss ? void 0 : ss.status) ? function(ss, Ms) {
-          const qs = ss.filter((ss => (0, Ps.n)([ss], Ms))),
-            as = ss => qs.some((Ms => Ms[ss]));
+        return this.runsInJoinedGame() && "active" === (null === (ss = this.loaded) || void 0 === ss ? void 0 : ss.status) ? function(ss, Cs) {
+          const ts = ss.filter((ss => (0, ks.p)([ss], Cs))),
+            os = ss => ts.some((Cs => Cs[ss]));
           return {
-            sceneDepth: as("sceneDepth"),
-            sunShadow: as("sunShadow"),
-            airShadow: as("airShadow")
+            sceneDepth: os("sceneDepth"),
+            sunShadow: os("sunShadow"),
+            airShadow: os("airShadow")
           }
         }(this.loaded.pack.variants, this.policy) : null
       }
@@ -3697,10 +3697,10 @@ export const modules = {
       }
       playable() {
         if (this.joined && !this.playing)
-          if (this.playing = !0, this.failedWhileJoining) this.fail(Os);
+          if (this.playing = !0, this.failedWhileJoining) this.fail(Hs);
           else {
-            null !== this.couldntRun ? this.notify(Ys.e, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
-            for (const [ss, Ms] of this.fallbackPolicies) Ms.has(this.policy) && this.notifyFallback(ss)
+            null !== this.couldntRun ? this.notify(Es.e, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [ss, Cs] of this.fallbackPolicies) Cs.has(this.policy) && this.notifyFallback(ss)
           }
       }
       leave() {
@@ -3708,534 +3708,534 @@ export const modules = {
       }
       coreErrors(ss) {
         for (const {
-            code: Ms,
-            detail: qs
+            code: Cs,
+            detail: ts
           }
           of ss) {
-          if (Ms !== bs.m.RenderShaderPackNotRun) continue;
-          const ss = 255 & qs;
+          if (Cs !== Ps.l.RenderShaderPackNotRun) continue;
+          const ss = 255 & ts;
           switch (ss) {
-            case Xs:
+            case xs:
               this.refused = !0, this.failed();
               break;
-            case ds:
+            case Ds:
               this.failedPolicies.add(this.policy), this.failed();
               break;
-            case os:
-            case Bs: {
-              const Ms = ss === Bs ? "sky" : "model";
-              let qs = this.fallbackPolicies.get(Ms);
-              qs || (qs = new Set, this.fallbackPolicies.set(Ms, qs)), qs.add(this.policy), this.playing && this.notifyFallback(Ms);
+            case qs:
+            case fs: {
+              const Cs = ss === fs ? "sky" : "model";
+              let ts = this.fallbackPolicies.get(Cs);
+              ts || (ts = new Set, this.fallbackPolicies.set(Cs, ts)), ts.add(this.policy), this.playing && this.notifyFallback(Cs);
               break
             }
           }
         }
       }
       failed() {
-        this.joined && !this.offInThisGame && (this.playing ? this.fail(Os) : this.failedWhileJoining = !0)
+        this.joined && !this.offInThisGame && (this.playing ? this.fail(Hs) : this.failedWhileJoining = !0)
       }
       fail(ss) {
-        const Ms = this.replayGame !== this.game;
-        this.leave(), this.deps.failInGame(ss, Ms)
+        const Cs = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(ss, Cs)
       }
       notifyFallback(ss) {
-        this.notified.has(ss) || (this.notified.add(ss), this.notify(Ys.k[ss].notice))
+        this.notified.has(ss) || (this.notified.add(ss), this.notify(Es.j[ss].notice))
       }
-      notify(ss, Ms) {
-        const qs = this.game;
-        this.deps.notify(ss, (() => qs === this.game && this.joined), Ms)
+      notify(ss, Cs) {
+        const ts = this.game;
+        this.deps.notify(ss, (() => ts === this.game && this.joined), Cs)
       }
       handOver() {
         var ss;
         const {
-          core: Ms
+          core: Cs
         } = this.deps;
-        null !== Ms && "active" === (null === (ss = this.loaded) || void 0 === ss ? void 0 : ss.status) && (zs(Ms, {
+        null !== Cs && "active" === (null === (ss = this.loaded) || void 0 === ss ? void 0 : ss.status) && (ps(Cs, {
           ...this.loaded.pack,
           policy: this.policy
         }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
       }
-      handOverToPreviews(ss, Ms) {
+      handOverToPreviews(ss, Cs) {
         const {
-          previews: qs
+          previews: ts
         } = this.deps;
-        null !== qs && zs(qs, {
+        null !== ts && ps(ts, {
           ...ss,
-          policy: Ms
+          policy: Cs
         })
       }
       homePolicy(ss) {
-        const Ms = this.deps.likelyGame();
-        return null !== ss.harnessPolicy || null === Ms ? Promise.resolve(ts(ss)) : this.policyOf(Ms)
+        const Cs = this.deps.likelyGame();
+        return null !== ss.harnessPolicy || null === Cs ? Promise.resolve(ws(ss)) : this.policyOf(Cs)
       }
       policyOf(ss) {
-        return this.deps.policyOf(ss).catch((ss => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", ss), Ds)))
+        return this.deps.policyOf(ss).catch((ss => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", ss), Ms)))
       }
     }
-    const Zs = "wasmShaderPackNotice";
+    const As = "wasmShaderPackNotice";
 
-    function Us(ss, Ms, Ps, bs) {
-      return Promise.resolve().then((() => qs(4490))).then((Ms => {
+    function Ss(ss, Cs, ks, Ps) {
+      return Promise.resolve().then((() => ts(4573))).then((Cs => {
         let {
-          noteShaderPackPresetRenderer: qs
-        } = Ms;
-        qs((() => Promise.resolve(null !== ss)))
+          noteShaderPackPresetRenderer: ts
+        } = Cs;
+        ts((() => Promise.resolve(null !== ss)))
       })).catch((ss => {
-        bs("the shader pack preset test could not load", ss)
-      })), as.l.subscribe(Zs, (ss => {
+        Ps("the shader pack preset test could not load", ss)
+      })), os.j.subscribe(As, (ss => {
         let {
-          translationKey: Ms,
-          stillCurrent: qs,
-          reasonKey: Ps
+          translationKey: Cs,
+          stillCurrent: ts,
+          reasonKey: ks
         } = ss;
-        qs() && as.l.ez("chat", (0, Ys.n)(Ms, Ps))
-      })), new Gs({
-        load: Qs,
-        policyOf: Ws,
-        likelyGame: gs.l,
+        ts() && os.j.vx("chat", (0, Es.m)(Cs, ks))
+      })), new Xs({
+        load: us,
+        policyOf: ns,
+        likelyGame: Os.f,
         core: ss,
-        previews: Ms,
-        noWebGpu: Ps,
-        notify: (ss, Ms, qs) => {
-          const Ps = {
+        previews: Cs,
+        noWebGpu: ks,
+        notify: (ss, Cs, ts) => {
+          const ks = {
             translationKey: ss,
-            stillCurrent: Ms,
-            reasonKey: qs
+            stillCurrent: Cs,
+            reasonKey: ts
           };
-          as.l.ez(Zs, Ps, !0)
+          os.j.vx(As, ks, !0)
         },
-        failInGame: (ss, Ms) => {
-          Ms && qs.e(282).then((() => qs(42345))).then((ss => {
+        failInGame: (ss, Cs) => {
+          Cs && ts.e(282).then((() => ts(42410))).then((ss => {
             let {
-              reportShaderPackFailedInGame: Ms
+              reportShaderPackFailedInGame: Cs
             } = ss;
-            Ms()
+            Cs()
           })).catch((ss => {
-            bs("the shader pack's failure could not be reported", ss)
-          })), as.l.ez(Ys.h, ss)
+            Ps("the shader pack's failure could not be reported", ss)
+          })), os.j.vx(Es.g, ss)
         },
-        warn: bs
+        warn: Ps
       })
     }
-    async function Qs() {
+    async function us() {
       const [{
         shaderPackPage: ss,
-        harnessShaderPackMode: Ms
+        harnessShaderPackMode: Cs
       }, {
-        shaderPackTextures: Ps
-      }] = await Promise.all([Promise.resolve().then((() => qs(4441))), Promise.resolve().then((() => qs(4495)))]), as = await ss.load();
-      return "active" !== as.status ? as : {
+        shaderPackTextures: ks
+      }] = await Promise.all([Promise.resolve().then((() => ts(4537))), Promise.resolve().then((() => ts(4579)))]), os = await ss.load();
+      return "active" !== os.status ? os : {
         status: "active",
         pack: {
-          variants: as.pack.variants,
-          layers: Ps().layers,
-          keepCircleShadows: as.pack.keepCircleShadows
+          variants: os.pack.variants,
+          layers: ks().layers,
+          keepCircleShadows: os.pack.keepCircleShadows
         },
-        harnessPolicy: Ms()
+        harnessPolicy: Cs()
       }
     }
-    async function Ws(ss) {
-      var Ms;
+    async function ns(ss) {
+      var Cs;
       const [{
-        shaderPackPage: Ps,
-        harnessShaderPackMode: as
+        shaderPackPage: ks,
+        harnessShaderPackMode: os
       }, {
-        getShaderPackPolicy: Ys
-      }] = await Promise.all([Promise.resolve().then((() => qs(4441))), qs.e(118).then((() => qs(53989)))]);
-      return await Ps.load(), null !== (Ms = as()) && void 0 !== Ms ? Ms : Ys(ss)
+        getShaderPackPolicy: Es
+      }] = await Promise.all([Promise.resolve().then((() => ts(4537))), ts.e(118).then((() => ts(53950)))]);
+      return await ks.load(), null !== (Cs = os()) && void 0 !== Cs ? Cs : Es(ss)
     }
   },
-  39051: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => gs,
-      c: () => is,
-      f: () => vs,
-      h: () => Fs,
-      l: () => zs,
-      m: () => ds
+  39214: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os,
+      h: () => Ts,
+      i: () => zs,
+      k: () => hs,
+      m: () => ps,
+      n: () => Ds
     });
-    var Ps = qs(38749),
-      as = qs(39059);
-    const Ys = "atlas:",
-      bs = 3e4;
-    class gs extends Error {
-      constructor(ss, Ms) {
-        super(`fetching ${ss} answered HTTP ${Ms}`), this.url = ss, this.status = Ms, this.name = "TerrainTextureFetchError"
+    var ks = ts(38902),
+      os = ts(39222);
+    const Es = "atlas:",
+      Ps = 3e4;
+    class Os extends Error {
+      constructor(ss, Cs) {
+        super(`fetching ${ss} answered HTTP ${Cs}`), this.url = ss, this.status = Cs, this.name = "TerrainTextureFetchError"
       }
     }
 
-    function vs(ss) {
-      if (!ss.startsWith(Ys)) return null;
-      const Ms = Number(ss.slice(Ys.length));
-      return Number.isInteger(Ms) && Ms >= 0 ? Ms : null
+    function zs(ss) {
+      if (!ss.startsWith(Es)) return null;
+      const Cs = Number(ss.slice(Es.length));
+      return Number.isInteger(Cs) && Cs >= 0 ? Cs : null
     }
-    async function Fs() {
-      const ss = await qs.e(259).then((() => qs(36648)));
+    async function hs() {
+      const ss = await ts.e(259).then((() => ts(36749)));
       return {
         atlasSheets: ss.blockAtlasUrls,
-        texture: Ms => {
-          var qs, Ps, Ys;
-          return null !== (qs = null !== (Ps = null !== (Ys = ss.animatedBlockTextures[Ms]) && void 0 !== Ys ? Ys : ss.rotatedBlockTextures[Ms]) && void 0 !== Ps ? Ps : as.c[Ms]) && void 0 !== qs ? qs : null
+        texture: Cs => {
+          var ts, ks, Es;
+          return null !== (ts = null !== (ks = null !== (Es = ss.animatedBlockTextures[Cs]) && void 0 !== Es ? Es : ss.rotatedBlockTextures[Cs]) && void 0 !== ks ? ks : os.d[Cs]) && void 0 !== ts ? ts : null
         }
       }
     }
-    async function zs(ss) {
-      const Ms = new AbortController,
-        qs = setTimeout((() => {
-          Ms.abort(new DOMException(`${ss} took over ${bs} ms`, "TimeoutError"))
-        }), bs);
-      let Ps;
+    async function ps(ss) {
+      const Cs = new AbortController,
+        ts = setTimeout((() => {
+          Cs.abort(new DOMException(`${ss} took over ${Ps} ms`, "TimeoutError"))
+        }), Ps);
+      let ks;
       try {
-        const qs = await fetch(ss, {
-          signal: Ms.signal
+        const ts = await fetch(ss, {
+          signal: Cs.signal
         });
-        if (!qs.ok) throw new gs(ss, qs.status);
-        Ps = await qs.blob()
+        if (!ts.ok) throw new Os(ss, ts.status);
+        ks = await ts.blob()
       } finally {
-        clearTimeout(qs)
+        clearTimeout(ts)
       }
-      const as = await createImageBitmap(Ps, {
+      const os = await createImageBitmap(ks, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none"
       });
       try {
-        return ds(as)
+        return Ds(os)
       } finally {
-        as.close()
+        os.close()
       }
     }
-    const Xs = 8192;
+    const xs = 8192;
 
-    function ds(ss) {
+    function Ds(ss) {
       const {
-        width: Ms,
-        height: qs
-      } = ss, as = Math.max(1, Math.min(qs, Xs)), Ys = (0, Ps.d)(Ms, as, {
+        width: Cs,
+        height: ts
+      } = ss, os = Math.max(1, Math.min(ts, xs)), Es = (0, ks.g)(Cs, os, {
         willReadFrequently: !0
       });
-      if (!Ys) throw new Error("no 2D context to read the texture back");
-      Ys.globalCompositeOperation = "copy";
-      const bs = new Uint8Array(Ms * qs * 4);
-      for (let Ps = 0; Ps < qs; Ps += as) {
-        const gs = Math.min(as, qs - Ps);
-        Ys.drawImage(ss, 0, Ps, Ms, gs, 0, 0, Ms, gs), bs.set(Ys.getImageData(0, 0, Ms, gs).data, Ps * Ms * 4)
+      if (!Es) throw new Error("no 2D context to read the texture back");
+      Es.globalCompositeOperation = "copy";
+      const Ps = new Uint8Array(Cs * ts * 4);
+      for (let ks = 0; ks < ts; ks += os) {
+        const Os = Math.min(os, ts - ks);
+        Es.drawImage(ss, 0, ks, Cs, Os, 0, 0, Cs, Os), Ps.set(Es.getImageData(0, 0, Cs, Os).data, ks * Cs * 4)
       }
       return {
-        width: Ms,
-        height: qs,
-        pixels: bs
+        width: Cs,
+        height: ts,
+        pixels: Ps
       }
     }
-    async function os(ss, Ms) {
-      let qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : zs;
-      const Ps = [],
-        as = await Promise.all(ss.map((async ss => {
-          var as, bs;
-          const gs = null !== (as = null === (bs = Ms.decoded) || void 0 === bs ? void 0 : bs.call(Ms, ss)) && void 0 !== as ? as : null,
-            Fs = null === gs ? function(ss, Ms) {
-              if (ss.startsWith(Ys)) {
-                var qs;
-                const Ps = vs(ss);
-                return null === Ps ? null : null !== (qs = Ms.atlasSheets[Ps]) && void 0 !== qs ? qs : null
+    async function qs(ss, Cs) {
+      let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ps;
+      const ks = [],
+        os = await Promise.all(ss.map((async ss => {
+          var os, Ps;
+          const Os = null !== (os = null === (Ps = Cs.decoded) || void 0 === Ps ? void 0 : Ps.call(Cs, ss)) && void 0 !== os ? os : null,
+            hs = null === Os ? function(ss, Cs) {
+              if (ss.startsWith(Es)) {
+                var ts;
+                const ks = zs(ss);
+                return null === ks ? null : null !== (ts = Cs.atlasSheets[ks]) && void 0 !== ts ? ts : null
               }
-              return Ms.texture(ss)
-            }(ss, Ms) : null,
-            zs = null !== gs && void 0 !== gs ? gs : null === Fs ? null : qs(Fs);
-          if (null === zs) return Ps.push({
+              return Cs.texture(ss)
+            }(ss, Cs) : null,
+            ps = null !== Os && void 0 !== Os ? Os : null === hs ? null : ts(hs);
+          if (null === ps) return ks.push({
             name: ss,
-            url: Fs,
+            url: hs,
             error: new Error(`no URL for terrain texture ${ss}`)
           }), null;
           try {
-            const Ms = await zs;
-            if (Ms.pixels.byteLength !== Ms.width * Ms.height * 4) throw new Error(`decoded ${Ms.pixels.byteLength} bytes for ${Ms.width}x${Ms.height} texels`);
+            const Cs = await ps;
+            if (Cs.pixels.byteLength !== Cs.width * Cs.height * 4) throw new Error(`decoded ${Cs.pixels.byteLength} bytes for ${Cs.width}x${Cs.height} texels`);
             return {
               name: ss,
-              texture: Ms
+              texture: Cs
             }
-          } catch (Xs) {
-            return Ps.push({
+          } catch (xs) {
+            return ks.push({
               name: ss,
-              url: Fs,
-              error: Xs
+              url: hs,
+              error: xs
             }), null
           }
         }))),
-        bs = as.filter((ss => null !== ss)),
-        gs = new Uint32Array(2 * bs.length);
-      bs.forEach(((ss, Ms) => {
+        Ps = os.filter((ss => null !== ss)),
+        Os = new Uint32Array(2 * Ps.length);
+      Ps.forEach(((ss, Cs) => {
         let {
-          texture: qs
+          texture: ts
         } = ss;
-        gs[2 * Ms] = qs.width, gs[2 * Ms + 1] = qs.height
+        Os[2 * Cs] = ts.width, Os[2 * Cs + 1] = ts.height
       }));
       return {
         handOver: {
-          names: bs.map((ss => {
+          names: Ps.map((ss => {
             let {
-              name: Ms
+              name: Cs
             } = ss;
-            return Ms
+            return Cs
           })),
-          textures: bs.map((ss => {
+          textures: Ps.map((ss => {
             let {
-              texture: Ms
+              texture: Cs
             } = ss;
-            return Ms.pixels
+            return Cs.pixels
           })),
-          sizes: gs
+          sizes: Os
         },
-        failures: Ps
+        failures: ks
       }
     }
-    const Bs = [2e3, 1e4, 3e4, 6e4, 12e4];
+    const fs = [2e3, 1e4, 3e4, 6e4, 12e4];
 
-    function Os() {}
-    class is {
+    function Hs() {}
+    class Ts {
       constructor(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bs,
-          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
-        this.core = ss, this.retryMs = Ms, this.keepBelow = qs, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fs,
+          ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = ss, this.retryMs = Cs, this.keepBelow = ts, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
       }
       async swap(ss) {
-        let Ms = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fs,
-          qs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const Ps = ++this.started,
-          as = {
-            decode: qs.decode,
-            wholeAtlas: qs.wholeAtlas
+        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hs,
+          ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const ks = ++this.started,
+          os = {
+            decode: ts.decode,
+            wholeAtlas: ts.wholeAtlas
           };
-        return this.loadAndHandOver(Ms, as, ss, (() => {
+        return this.loadAndHandOver(Cs, os, ss, (() => {
           var ss;
-          return Ps < this.landed || !1 === (null === (ss = qs.wanted) || void 0 === ss ? void 0 : ss.call(qs))
+          return ks < this.landed || !1 === (null === (ss = ts.wanted) || void 0 === ss ? void 0 : ss.call(ts))
         }), {
-          onTaken: (ss, qs) => {
-            this.landed = Ps, this.current = {
-              mine: Ps,
-              sources: Ms,
-              load: as,
-              uz: ss,
-              failed: qs
+          onTaken: (ss, ts) => {
+            this.landed = ks, this.current = {
+              mine: ks,
+              sources: Cs,
+              load: os,
+              Gx: ss,
+              failed: ts
             }
           }
         })
       }
       restore(ss) {
-        var Ms;
-        const qs = this.current;
-        if (null === qs) return Promise.resolve(null);
-        if ((null === (Ms = this.restoring) || void 0 === Ms ? void 0 : Ms.mine) === qs.mine) return this.restoring.done;
-        const Ps = {
-          mine: qs.mine,
-          done: this.restoreLanded(qs, ss).finally((() => {
-            this.restoring === Ps && (this.restoring = null)
+        var Cs;
+        const ts = this.current;
+        if (null === ts) return Promise.resolve(null);
+        if ((null === (Cs = this.restoring) || void 0 === Cs ? void 0 : Cs.mine) === ts.mine) return this.restoring.done;
+        const ks = {
+          mine: ts.mine,
+          done: this.restoreLanded(ts, ss).finally((() => {
+            this.restoring === ks && (this.restoring = null)
           }))
         };
-        return this.restoring = Ps, Ps.done
+        return this.restoring = ks, ks.done
       }
-      async restoreLanded(ss, Ms) {
-        const qs = () => this.landed !== ss.mine,
+      async restoreLanded(ss, Cs) {
+        const ts = () => this.landed !== ss.mine,
           {
-            uz: Ps
+            Gx: ks
           } = ss;
-        if (null !== Ps) return this.stopped() ? null : this.core.setTerrainTextures(Ps.names, Ps.textures, Ps.sizes);
-        let as = Ms;
-        for (let Ys = 0;; Ys++) {
-          const Ms = this.retryMs.at(Ys),
-            Ps = {
-              allOrNothingExcept: void 0 === Ms ? void 0 : ss.failed
+        if (null !== ks) return this.stopped() ? null : this.core.setTerrainTextures(ks.names, ks.textures, ks.sizes);
+        let os = Cs;
+        for (let Es = 0;; Es++) {
+          const Cs = this.retryMs.at(Es),
+            ks = {
+              allOrNothingExcept: void 0 === Cs ? void 0 : ss.failed
             },
-            bs = await this.loadAndHandOver(ss.sources, ss.load, as, qs, Ps);
-          if (!1 !== bs || void 0 === Ms || this.stopped()) return bs;
-          if (as = Os, await new Promise((ss => {
-              setTimeout(ss, Ms)
-            })), qs()) return null
+            Ps = await this.loadAndHandOver(ss.sources, ss.load, os, ts, ks);
+          if (!1 !== Ps || void 0 === Cs || this.stopped()) return Ps;
+          if (os = Hs, await new Promise((ss => {
+              setTimeout(ss, Cs)
+            })), ts()) return null
         }
       }
       stopped() {
         return !0 === this.core.isStopped
       }
-      async loadAndHandOver(ss, Ms, qs, Ps) {
-        let as = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      async loadAndHandOver(ss, Cs, ts, ks) {
+        let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
         if (this.stopped()) return null;
-        const Ys = this.core.terrainTextureNames();
-        var bs;
-        if (0 === Ys.length) return null === (bs = as.onTaken) || void 0 === bs || bs.call(as, null, new Set), !0;
-        let gs, Fs;
+        const Es = this.core.terrainTextureNames();
+        var Ps;
+        if (0 === Es.length) return null === (Ps = os.onTaken) || void 0 === Ps || Ps.call(os, null, new Set), !0;
+        let Os, hs;
         try {
-          gs = await ss(), Fs = await os(Ys, gs, Ms.decode)
-        } catch (is) {
-          return Ps() ? null : (qs({
+          Os = await ss(), hs = await qs(Es, Os, Cs.decode)
+        } catch (Ts) {
+          return ks() ? null : (ts({
             name: null,
             url: null,
-            error: is
+            error: Ts
           }), !1)
         }
-        if (Ps() || this.stopped()) return null;
-        for (const vs of Fs.failures) qs(vs);
-        const zs = as.allOrNothingExcept;
-        if (void 0 !== zs && Fs.failures.some((ss => {
+        if (ks() || this.stopped()) return null;
+        for (const zs of hs.failures) ts(zs);
+        const ps = os.allOrNothingExcept;
+        if (void 0 !== ps && hs.failures.some((ss => {
             let {
-              name: Ms
+              name: Cs
             } = ss;
-            return null === Ms || !zs.has(Ms)
-          })) || !0 === Ms.wholeAtlas && Fs.failures.some((ss => {
+            return null === Cs || !ps.has(Cs)
+          })) || !0 === Cs.wholeAtlas && hs.failures.some((ss => {
             let {
-              name: Ms
+              name: Cs
             } = ss;
-            return null === Ms || null !== vs(Ms)
+            return null === Cs || null !== zs(Cs)
           }))) return !1;
         const {
-          handOver: Xs
-        } = Fs, ds = function(ss) {
-          return ss.textures.reduce(((ss, Ms) => ss + Ms.byteLength), 0)
-        }(Xs) < this.keepBelow, Bs = this.core.setTerrainTextures(Xs.names, Xs.textures, Xs.sizes, ds ? void 0 : () => {
-          !async function(ss, Ms) {
-            await Ms;
+          handOver: xs
+        } = hs, Ds = function(ss) {
+          return ss.textures.reduce(((ss, Cs) => ss + Cs.byteLength), 0)
+        }(xs) < this.keepBelow, fs = this.core.setTerrainTextures(xs.names, xs.textures, xs.sizes, Ds ? void 0 : () => {
+          !async function(ss, Cs) {
+            await Cs;
             for (const {
-                buffer: Ps
+                buffer: ks
               }
               of ss) {
-              const ss = Ps;
-              var qs;
-              if (!ss.detached) null === (qs = ss.transfer) || void 0 === qs || qs.call(ss, 0)
+              const ss = ks;
+              var ts;
+              if (!ss.detached) null === (ts = ss.transfer) || void 0 === ts || ts.call(ss, 0)
             }
-          }(Xs.textures, gs.heldUntil)
+          }(xs.textures, Os.heldUntil)
         });
-        if (Bs) {
-          var Os;
-          const ss = new Set(Fs.failures.flatMap((ss => {
+        if (fs) {
+          var Hs;
+          const ss = new Set(hs.failures.flatMap((ss => {
             let {
-              name: Ms
+              name: Cs
             } = ss;
-            return null === Ms ? [] : [Ms]
+            return null === Cs ? [] : [Cs]
           })));
-          null === (Os = as.onTaken) || void 0 === Os || Os.call(as, ds ? Xs : null, ss)
+          null === (Hs = os.onTaken) || void 0 === Hs || Hs.call(os, Ds ? xs : null, ss)
         }
-        return Bs
+        return fs
       }
     }
   },
-  36361: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs,
-      f: () => zs,
-      j: () => Fs
+  36444: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => zs,
+      d: () => ps,
+      e: () => hs
     });
-    var Ps = qs(951),
-      as = qs(90),
-      Ys = qs(813),
-      bs = qs(1037);
-    const gs = new Set(["mali_bifrost"]);
+    var ks = ts(870),
+      os = ts(91),
+      Es = ts(752),
+      Ps = ts(978);
+    const Os = new Set(["mali_bifrost"]);
 
-    function vs() {
-      if (bs.h) return;
-      const ss = (0, as.pageOperatingSystem)();
+    function zs() {
+      if (Ps.f) return;
+      const ss = (0, os.pageOperatingSystem)();
       if ("android" !== ss && "windows" !== ss) return;
       if ("windows" === ss) {
-        if ((0, bs.e)("webgl_default")) return;
-        return ss => "qualcomm" === (0, as.normaliseGpuVendor)((0, Ys.c)(ss).vendor)
+        if ((0, Ps.b)("webgl_default")) return;
+        return ss => "qualcomm" === (0, os.normaliseGpuVendor)((0, Es.d)(ss).vendor)
       }
-      const Ms = (0, Ps.m)();
-      return null !== Ms && gs.has(Ms) && !(0, bs.e)("bifrost_webgl2") ? ss => (0, Ps.l)((0, Ys.c)(ss).vendor, Ms) : void 0
+      const Cs = (0, ks.o)();
+      return null !== Cs && Os.has(Cs) && !(0, Ps.b)("bifrost_webgl2") ? ss => (0, ks.k)((0, Es.d)(ss).vendor, Cs) : void 0
     }
 
-    function Fs(ss, Ms) {
-      return ss ? () => !0 : Ms()
+    function hs(ss, Cs) {
+      return ss ? () => !0 : Cs()
     }
-    async function zs(ss) {
+    async function ps(ss) {
       try {
-        const Ms = Fs(ss, vs),
-          qs = navigator.gpu;
-        if (void 0 === Ms || void 0 === qs) return !1;
-        const Ps = await (0, Ys.q)(qs, {
+        const Cs = hs(ss, zs),
+          ts = navigator.gpu;
+        if (void 0 === Cs || void 0 === ts) return !1;
+        const ks = await (0, Es.p)(ts, {
           seed: !1,
-          compatibility: Ms
+          compatibility: Cs
         });
-        return "string" !== typeof Ps && Ps.compatibility && !(0, Ys.k)(Ps.adapter)
-      } catch (Ms) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", Ms), !1
+        return "string" !== typeof ks && ks.compatibility && !(0, Es.k)(ks.adapter)
+      } catch (Cs) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", Cs), !1
       }
     }
   },
-  38956: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => vs,
-      e: () => Fs
+  39110: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => zs,
+      c: () => hs
     });
-    var Ps = qs(90),
-      as = qs(5737);
-    const Ys = "webgpuPipeline";
+    var ks = ts(91),
+      os = ts(5809);
+    const Es = "webgpuPipeline";
 
-    function bs(ss) {
+    function Ps(ss) {
       return ss.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
     }
-    let gs = null;
+    let Os = null;
 
-    function vs() {
-      if (null === gs) try {
-        ss = (0, Ps.getBrowserName)(), Ms = (0, Ps.getBrowserVersion)(), qs = (0, Ps.getOperatingSystem)(), as = (0, Ps.getOperatingSystemVersion)(), gs = `${ss.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===Ms?"unknown":bs(Ms)}-${qs}${void 0===as?"":`_${bs(as)}`}`
-      } catch (Ys) {
-        console.warn("The user agent couldn't be read for its browser code", Ys), gs = "unknown"
+    function zs() {
+      if (null === Os) try {
+        ss = (0, ks.getBrowserName)(), Cs = (0, ks.getBrowserVersion)(), ts = (0, ks.getOperatingSystem)(), os = (0, ks.getOperatingSystemVersion)(), Os = `${ss.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===Cs?"unknown":Ps(Cs)}-${ts}${void 0===os?"":`_${Ps(os)}`}`
+      } catch (Es) {
+        console.warn("The user agent couldn't be read for its browser code", Es), Os = "unknown"
       }
-      var ss, Ms, qs, as;
-      return gs
+      var ss, Cs, ts, os;
+      return Os
     }
 
-    function Fs() {
+    function hs() {
       let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
-      const Ms = `WGPU-${vs()}`,
-        Ps = (ss, Ps) => {
+      const Cs = `WGPU-${zs()}`,
+        ks = (ss, ks) => {
           const {
-            reason: bs,
-            message: gs
-          } = Ps, vs = String(gs);
-          if ((0, as.y)(bs, vs)) return;
-          const Fs = {
+            reason: Ps,
+            message: Os
+          } = ks, zs = String(Os);
+          if ((0, os.s)(Ps, zs)) return;
+          const hs = {
             pipeline: null !== ss && void 0 !== ss ? ss : "",
-            reason: String(bs),
-            browserMessage: vs
+            reason: String(Ps),
+            browserMessage: zs
           };
-          Promise.resolve().then((() => qs(38943))).then((ss => {
+          Promise.resolve().then((() => ts(39095))).then((ss => {
             let {
-              reportCrash: qs
+              reportCrash: ts
             } = ss;
-            qs({
+            ts({
               kind: "coreError",
-              code: Ms,
-              site: Ys,
+              code: Cs,
+              site: Es,
               fatal: !1,
-              message: `${Fs.pipeline} ${Fs.reason}: ${Fs.browserMessage}`,
-              details: Fs,
-              error: Ps
+              message: `${hs.pipeline} ${hs.reason}: ${hs.browserMessage}`,
+              details: hs,
+              error: ks
             })
           })).catch((ss => {
             console.warn("A rejected WebGPU pipeline compile couldn't be reported", ss)
           }))
         },
-        bs = ss.createRenderPipelineAsync;
+        Ps = ss.createRenderPipelineAsync;
       ss.createRenderPipelineAsync = function(ss) {
-        return bs.call(this, ss).catch((Ms => {
-          throw Ps(ss.label, Ms), Ms
+        return Ps.call(this, ss).catch((Cs => {
+          throw ks(ss.label, Cs), Cs
         }))
       };
-      const gs = ss.createComputePipelineAsync;
+      const Os = ss.createComputePipelineAsync;
       ss.createComputePipelineAsync = function(ss) {
-        return gs.call(this, ss).catch((Ms => {
-          throw Ps(ss.label, Ms), Ms
+        return Os.call(this, ss).catch((Cs => {
+          throw ks(ss.label, Cs), Cs
         }))
       }
     }
   },
-  38910: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs,
-      f: () => vs
+  39064: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os,
+      h: () => zs
     });
-    var Ps = qs(821);
-    let as = !1;
+    var ks = ts(758);
+    let os = !1;
 
-    function Ys() {
+    function Es() {
       let ss = null;
       try {
         return ss = document.createElement("canvas").getContext("webgl2"), null !== ss
@@ -4243,194 +4243,194 @@ export const modules = {
         return !1
       } finally {
         try {
-          var Ms, qs;
-          null === (Ms = ss) || void 0 === Ms || null === (qs = Ms.getExtension("WEBGL_lose_context")) || void 0 === qs || qs.loseContext()
+          var Cs, ts;
+          null === (Cs = ss) || void 0 === Cs || null === (ts = Cs.getExtension("WEBGL_lose_context")) || void 0 === ts || ts.loseContext()
         } catch {}
       }
     }
 
-    function bs() {
-      "hidden" === document.visibilityState && (as = !1, document.removeEventListener("visibilitychange", bs))
+    function Ps() {
+      "hidden" === document.visibilityState && (os = !1, document.removeEventListener("visibilitychange", Ps))
     }
 
-    function gs() {
-      as || "visible" !== document.visibilityState || !(0, Ps.m)() && !Ys() || (as = !0, document.addEventListener("visibilitychange", bs))
+    function Os() {
+      os || "visible" !== document.visibilityState || !(0, ks.p)() && !Es() || (os = !0, document.addEventListener("visibilitychange", Ps))
     }
 
-    function vs() {
-      return as || Ys()
+    function zs() {
+      return os || Es()
     }
   },
-  8342: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => ps,
-      g: () => Hs,
-      j: () => Es,
-      l: () => Ws
+  8570: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Gs,
+      d: () => as,
+      e: () => vs,
+      i: () => ns
     });
-    var Ps = qs(8346);
-    const as = 8,
-      Ys = 3,
-      bs = 1,
-      gs = 2,
-      vs = 4,
-      Fs = 8,
-      zs = 16,
-      Xs = 32,
-      ds = 64,
-      os = 128,
-      Bs = 256,
-      Os = 512,
-      is = 1024,
-      Ds = 2048,
-      ts = 16384,
-      Gs = 32768,
-      Zs = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Ps.f, Ps.e];
+    var ks = ts(8576);
+    const os = 8,
+      Es = 3,
+      Ps = 1,
+      Os = 2,
+      zs = 4,
+      hs = 8,
+      ps = 16,
+      xs = 32,
+      Ds = 64,
+      qs = 128,
+      fs = 256,
+      Hs = 512,
+      Ts = 1024,
+      Ms = 2048,
+      ws = 16384,
+      Xs = 32768,
+      As = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", ks.m, ks.l];
 
-    function Us(ss) {
+    function Ss(ss) {
       if (!ss) return 0;
-      const Ms = Zs.indexOf(ss);
-      if (Ms <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
-      return Ms
+      const Cs = As.indexOf(ss);
+      if (Cs <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
+      return Cs
     }
 
-    function Qs(ss) {
+    function us(ss) {
       if (0 === ss) return null;
-      const Ms = Zs[ss];
-      if (void 0 === Ms) throw new Error(`${ss} is not a shader pack hook function id`);
-      return Ms
+      const Cs = As[ss];
+      if (void 0 === Cs) throw new Error(`${ss} is not a shader pack hook function id`);
+      return Cs
     }
 
-    function Ws(ss) {
-      const Ms = Ps.b.length;
+    function ns(ss) {
+      const Cs = ks.e.length;
       return {
-        strict: ss >= Ms,
-        program: Ps.b[ss % Ms]
+        strict: ss >= Cs,
+        program: ks.e[ss % Cs]
       }
     }
 
-    function Es(ss) {
-      return Number(ss.strict) * Ps.b.length + Ps.b.indexOf(ss.program)
+    function vs(ss) {
+      return Number(ss.strict) * ks.e.length + ks.e.indexOf(ss.program)
     }
 
-    function cs(ss) {
+    function ls(ss) {
       return "" === ss ? [] : ss.split(" ")
     }
 
-    function Ss(ss) {
+    function Vs(ss) {
       if (null === ss) return 0;
-      if (ss === Ps.f) return Bs;
-      if (ss === Ps.e) return Os;
+      if (ss === ks.m) return fs;
+      if (ss === ks.l) return Hs;
       throw new Error(`"${ss}" is not what bloxdSky calls`)
     }
 
-    function ps(ss) {
-      const Ms = {
-        variantFlags: new Uint16Array(as),
-        hooks: new Uint8Array(as * Ys),
-        moduleCodes: Array(as).fill(""),
-        reads: Array(2 * as).fill("")
+    function Gs(ss) {
+      const Cs = {
+        variantFlags: new Uint16Array(os),
+        hooks: new Uint8Array(os * Es),
+        moduleCodes: Array(os).fill(""),
+        reads: Array(2 * os).fill("")
       };
-      for (const qs of ss) {
-        const ss = Es(qs.key),
-          Ps = (ss, Ms) => null === qs.hooks.surface || qs.reads.fragment.includes(ss) ? 0 : Ms;
-        Ms.variantFlags[ss] = (qs.sceneDepth ? bs : 0) | (qs.movesVertices ? gs : 0) | (qs.sunShadow ? vs : 0) | (qs.airShadow ? Fs : 0) | (qs.discards ? zs : 0) | Ps("localPosition", Xs) | Ps("enchantSpeed", ds) | Ps("enchantTier", os) | Ss(qs.sky) | (qs.noise ? is : 0) | (qs.stars ? Ds : 0) | (qs.texel ? ts : 0) | (qs.skyCells ? Gs : 0), Ms.hooks[ss * Ys] = Us(qs.hooks.vertex), Ms.hooks[ss * Ys + 1] = Us(qs.hooks.surface), Ms.hooks[ss * Ys + 2] = Us(qs.hooks.light), Ms.moduleCodes[ss] = qs.moduleCode, Ms.reads[2 * ss] = qs.reads.vertex.join(" "), Ms.reads[2 * ss + 1] = qs.reads.fragment.join(" ")
+      for (const ts of ss) {
+        const ss = vs(ts.key),
+          ks = (ss, Cs) => null === ts.hooks.surface || ts.reads.fragment.includes(ss) ? 0 : Cs;
+        Cs.variantFlags[ss] = (ts.sceneDepth ? Ps : 0) | (ts.movesVertices ? Os : 0) | (ts.sunShadow ? zs : 0) | (ts.airShadow ? hs : 0) | (ts.discards ? ps : 0) | ks("localPosition", xs) | ks("enchantSpeed", Ds) | ks("enchantTier", qs) | Vs(ts.sky) | (ts.noise ? Ts : 0) | (ts.stars ? Ms : 0) | (ts.texel ? ws : 0) | (ts.skyCells ? Xs : 0), Cs.hooks[ss * Es] = Ss(ts.hooks.vertex), Cs.hooks[ss * Es + 1] = Ss(ts.hooks.surface), Cs.hooks[ss * Es + 2] = Ss(ts.hooks.light), Cs.moduleCodes[ss] = ts.moduleCode, Cs.reads[2 * ss] = ts.reads.vertex.join(" "), Cs.reads[2 * ss + 1] = ts.reads.fragment.join(" ")
       }
       if (ss.some((ss => void 0 !== ss.retryModuleCode))) {
-        const qs = Array(as).fill("");
-        for (const Ms of ss) qs[Es(Ms.key)] = Ms.retryModuleCode ?? "";
-        Ms.moduleCodes.push(...qs)
+        const ts = Array(os).fill("");
+        for (const Cs of ss) ts[vs(Cs.key)] = Cs.retryModuleCode ?? "";
+        Cs.moduleCodes.push(...ts)
       }
-      return Ms
+      return Cs
     }
 
-    function Hs(ss) {
+    function as(ss) {
       const {
-        hooks: Ms,
-        moduleCodes: qs,
-        reads: Xs
+        hooks: Cs,
+        moduleCodes: ts,
+        reads: xs
       } = ss;
-      return Array.from(ss.variantFlags, ((ss, ds) => {
-        const os = ds * Ys,
-          Zs = qs[as + ds];
+      return Array.from(ss.variantFlags, ((ss, Ds) => {
+        const qs = Ds * Es,
+          As = ts[os + Ds];
         return {
-          key: Ws(ds),
+          key: ns(Ds),
           hooks: {
-            vertex: Qs(Ms[os]),
-            surface: Qs(Ms[os + 1]),
-            light: Qs(Ms[os + 2])
+            vertex: us(Cs[qs]),
+            surface: us(Cs[qs + 1]),
+            light: us(Cs[qs + 2])
           },
-          moduleCode: qs[ds],
-          sceneDepth: 0 !== (ss & bs),
-          sunShadow: 0 !== (ss & vs),
-          airShadow: 0 !== (ss & Fs),
-          movesVertices: 0 !== (ss & gs),
-          discards: 0 !== (ss & zs),
-          sky: 0 !== (ss & Bs) ? Ps.f : 0 !== (ss & Os) ? Ps.e : null,
-          noise: 0 !== (ss & is),
-          stars: 0 !== (ss & Ds),
-          texel: 0 !== (ss & ts),
-          skyCells: 0 !== (ss & Gs),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(qs[ds]),
+          moduleCode: ts[Ds],
+          sceneDepth: 0 !== (ss & Ps),
+          sunShadow: 0 !== (ss & zs),
+          airShadow: 0 !== (ss & hs),
+          movesVertices: 0 !== (ss & Os),
+          discards: 0 !== (ss & ps),
+          sky: 0 !== (ss & fs) ? ks.m : 0 !== (ss & Hs) ? ks.l : null,
+          noise: 0 !== (ss & Ts),
+          stars: 0 !== (ss & Ms),
+          texel: 0 !== (ss & ws),
+          skyCells: 0 !== (ss & Xs),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(ts[Ds]),
           reads: {
-            vertex: cs(Xs[2 * ds]),
-            fragment: cs(Xs[2 * ds + 1])
+            vertex: ls(xs[2 * Ds]),
+            fragment: ls(xs[2 * Ds + 1])
           },
-          ...Zs ? {
-            retryModuleCode: Zs
+          ...As ? {
+            retryModuleCode: As
           } : {}
         }
       }))
     }
   },
-  39036: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      B: () => Gs,
-      C: () => is,
-      E: () => Ds,
-      I: () => ts,
-      b: () => as,
-      c: () => Ps,
-      d: () => Os,
-      f: () => os,
-      g: () => Zs,
-      h: () => zs,
-      l: () => Xs,
-      n: () => Ys,
-      q: () => Fs,
-      u: () => gs,
-      v: () => vs,
-      z: () => bs
+  39193: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      A: () => Ts,
+      E: () => Ms,
+      I: () => ws,
+      b: () => os,
+      e: () => ks,
+      f: () => Hs,
+      g: () => qs,
+      h: () => As,
+      i: () => ps,
+      k: () => xs,
+      n: () => Es,
+      p: () => hs,
+      q: () => Os,
+      s: () => zs,
+      t: () => Ps,
+      w: () => Xs
     });
-    const Ps = 3,
-      as = 0,
-      Ys = 1,
-      bs = 2,
-      gs = {
+    const ks = 3,
+      os = 0,
+      Es = 1,
+      Ps = 2,
+      Os = {
         uniform: 3,
-        Vd: 4,
+        Xq: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      vs = 10,
-      Fs = {
+      zs = 10,
+      hs = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      zs = {
+      ps = {
         texture: 14,
         sampler: 15
       },
-      Xs = 256,
-      ds = "BloxdPackInputs",
-      os = "bloxdPackInputs",
-      Bs = [{
+      xs = 256,
+      Ds = "BloxdPackInputs",
+      qs = "bloxdPackInputs",
+      fs = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -4455,89 +4455,89 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Os = 80;
+      Hs = 80;
 
-    function is() {
-      const ss = Bs.map((ss => {
+    function Ts() {
+      const ss = fs.map((ss => {
           let {
-            name: Ms,
-            type: qs
+            name: Cs,
+            type: ts
           } = ss;
-          return `    ${Ms}: ${qs},\n`
+          return `    ${Cs}: ${ts},\n`
         })).join(""),
-        Ms = `@group(${Ps})`,
-        qs = zs;
-      return `struct ${ds} {\n${ss}}\n${Ms} @binding(${as}) var<uniform> ${os}: ${ds};\n${Ms} @binding(${qs.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Ms} @binding(${qs.sampler}) var bloxdNoiseSampler: sampler;\n`
+        Cs = `@group(${ks})`,
+        ts = ps;
+      return `struct ${Ds} {\n${ss}}\n${Cs} @binding(${os}) var<uniform> ${qs}: ${Ds};\n${Cs} @binding(${ts.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Cs} @binding(${ts.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function Ds() {
-      const ss = new Uint8Array(Xs * Xs * 4);
-      for (let Ms = 0; Ms < ss.length; Ms++) {
-        let qs = Ms ^ Ms >>> 16;
-        qs = Math.imul(qs, 2146121005), qs ^= qs >>> 15, qs = Math.imul(qs, 2221713035), ss[Ms] = (qs ^ qs >>> 16) >>> 24
+    function Ms() {
+      const ss = new Uint8Array(xs * xs * 4);
+      for (let Cs = 0; Cs < ss.length; Cs++) {
+        let ts = Cs ^ Cs >>> 16;
+        ts = Math.imul(ts, 2146121005), ts ^= ts >>> 15, ts = Math.imul(ts, 2221713035), ss[Cs] = (ts ^ ts >>> 16) >>> 24
       }
       return ss
     }
 
-    function ts(ss, Ms) {
-      const qs = new DataView(ss, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Os),
-        [Ps, as, Ys, bs, gs, vs] = Bs;
-      qs.setFloat32(Ps.offset, Ms.seconds, !0), qs.setUint32(as.offset, Ms.lit ? 1 : 0, !0);
-      for (let Fs = 0; Fs < 3; Fs++) qs.setInt32(Ys.offset + 4 * Fs, Ms.renderOffset[Fs], !0), qs.setFloat32(bs.offset + 4 * Fs, Ms.sunDirection[Fs], !0), qs.setFloat32(gs.offset + 4 * Fs, Ms.eyePosition[Fs], !0), qs.setFloat32(vs.offset + 4 * Fs, Ms.shadowDirection[Fs], !0)
+    function ws(ss, Cs) {
+      const ts = new DataView(ss, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Hs),
+        [ks, os, Es, Ps, Os, zs] = fs;
+      ts.setFloat32(ks.offset, Cs.seconds, !0), ts.setUint32(os.offset, Cs.lit ? 1 : 0, !0);
+      for (let hs = 0; hs < 3; hs++) ts.setInt32(Es.offset + 4 * hs, Cs.renderOffset[hs], !0), ts.setFloat32(Ps.offset + 4 * hs, Cs.sunDirection[hs], !0), ts.setFloat32(Os.offset + 4 * hs, Cs.eyePosition[hs], !0), ts.setFloat32(zs.offset + 4 * hs, Cs.shadowDirection[hs], !0)
     }
 
-    function Gs(ss) {
-      const Ms = new Uint32Array(Math.max(1, ss.length));
-      return ss.forEach(((ss, qs) => {
+    function Xs(ss) {
+      const Cs = new Uint32Array(Math.max(1, ss.length));
+      return ss.forEach(((ss, ts) => {
         let {
-          id: Ps,
-          rotation: as
+          id: ks,
+          rotation: os
         } = ss;
-        Ms[qs] = 65535 & Ps | (3 & as) << 16
-      })), Ms
+        Cs[ts] = 65535 & ks | (3 & os) << 16
+      })), Cs
     }
-    const Zs = {
+    const As = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  8346: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      b: () => Ps,
-      c: () => Ys,
-      e: () => bs,
-      f: () => as,
-      j: () => Fs,
-      n: () => zs,
-      q: () => gs,
-      s: () => vs
+  8576: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ks,
+      h: () => Es,
+      l: () => Ps,
+      m: () => os,
+      o: () => hs,
+      p: () => ps,
+      t: () => Os,
+      x: () => zs
     });
-    const Ps = ["terrain", "liquid", "model", "sky"],
-      as = "bloxdSkyLight",
-      Ys = "bloxdSky",
-      bs = "bloxdDefaultSkyLight";
+    const ks = ["terrain", "liquid", "model", "sky"],
+      os = "bloxdSkyLight",
+      Es = "bloxdSky",
+      Ps = "bloxdDefaultSkyLight";
 
-    function gs() {
+    function Os() {
       const ss = [];
-      for (const Ms of [!1, !0])
-        for (const qs of Ps) ss.push({
-          strict: Ms,
-          program: qs
+      for (const Cs of [!1, !0])
+        for (const ts of ks) ss.push({
+          strict: Cs,
+          program: ts
         });
       return ss
     }
 
-    function vs(ss) {
+    function zs(ss) {
       return `${ss.strict?"strict":"allow"}.${ss.program}`
     }
 
-    function Fs(ss) {
+    function hs(ss) {
       return !ss.hooks.vertex && !ss.hooks.surface && !ss.hooks.light
     }
 
-    function zs(ss, Ms) {
-      return "off" !== Ms && (null === ss || ss.some((ss => ss.key.strict === ("strict" === Ms) && !Fs(ss))))
+    function ps(ss, Cs) {
+      return "off" !== Cs && (null === ss || ss.some((ss => ss.key.strict === ("strict" === Cs) && !hs(ss))))
     }
   }
 };

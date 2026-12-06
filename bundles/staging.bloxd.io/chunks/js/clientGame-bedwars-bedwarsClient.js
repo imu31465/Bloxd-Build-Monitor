@@ -1,396 +1,396 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  39585: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => is,
-      g: () => ts,
-      i: () => os,
-      k: () => Zs,
-      m: () => ds,
-      n: () => Gs,
-      q: () => Ds
+  39694: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => Ts,
+      d: () => ws,
+      g: () => qs,
+      k: () => As,
+      o: () => Ds,
+      s: () => Xs,
+      u: () => Ms
     });
-    var Ps = qs(36418),
-      as = qs(3841),
-      Ys = qs(3844),
-      bs = qs(10662),
-      gs = qs(1777),
-      vs = qs(39587),
-      Fs = qs(60),
-      zs = qs(74),
-      Xs = qs(1552);
+    var ks = ts(36505),
+      os = ts(3865),
+      Es = ts(3873),
+      Ps = ts(10901),
+      Os = ts(1762),
+      zs = ts(39702),
+      hs = ts(49),
+      ps = ts(66),
+      xs = ts(1516);
 
-    function ds() {
+    function Ds() {
       var ss;
-      return (0, gs.i)(as.g, (0, as.z)()), (0, Xs.jsx)(Xs.Fragment, {
-        children: null === (ss = (0, as.z)()) || void 0 === ss ? void 0 : ss.content
+      return (0, Os.g)(os.i, (0, os.E)()), (0, xs.jsx)(xs.Fragment, {
+        children: null === (ss = (0, os.E)()) || void 0 === ss ? void 0 : ss.content
       })
     }
 
-    function os(ss) {
-      var Ms;
+    function qs(ss) {
+      var Cs;
       let {
-        show: qs
+        show: ts
       } = ss;
-      (0, gs.i)(as.g, (0, as.z)());
-      const vs = null === (Ms = (0, as.z)()) || void 0 === Ms ? void 0 : Ms.menu;
-      return (0, Fs.useEffect)((() => {
+      (0, Os.g)(os.i, (0, os.E)());
+      const zs = null === (Cs = (0, os.E)()) || void 0 === Cs ? void 0 : Cs.menu;
+      return (0, hs.useEffect)((() => {
         var ss;
-        qs || (null === vs || void 0 === vs || null === (ss = vs.onClose) || void 0 === ss || ss.call(vs), (0, Ys.o)())
-      }), [qs, vs]), (0, Fs.useEffect)((() => qs ? (0, bs.e)(Ys.x, Ys.c) : void 0), [qs]), (0, Xs.jsx)(Ps.b, {
-        showing: qs,
+        ts || (null === zs || void 0 === zs || null === (ss = zs.onClose) || void 0 === ss || ss.call(zs), (0, Es.p)())
+      }), [ts, zs]), (0, hs.useEffect)((() => ts ? (0, Ps.g)(Es.B, Es.f) : void 0), [ts]), (0, xs.jsx)(ks.b, {
+        showing: ts,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vs || void 0 === vs ? void 0 : vs.content
+        children: null === zs || void 0 === zs ? void 0 : zs.content
       })
     }
-    const Bs = new Map;
+    const fs = new Map;
 
-    function Os(ss) {
-      let Ms = Bs.get(ss);
-      return Ms || (Ms = new vs.c, Bs.set(ss, Ms)), Ms
+    function Hs(ss) {
+      let Cs = fs.get(ss);
+      return Cs || (Cs = new zs.c, fs.set(ss, Cs)), Cs
     }
 
-    function is(ss) {
+    function Ts(ss) {
       let {
-        placement: Ms = "bottom"
+        placement: Cs = "bottom"
       } = ss;
-      const qs = (0, Fs.useRef)(null);
-      return (0, Fs.useLayoutEffect)((() => Os(Ms).claim(qs.current)), [Ms]), (0, Xs.jsx)("div", {
-        ref: qs,
-        id: `clientGameHud-${Ms}`,
+      const ts = (0, hs.useRef)(null);
+      return (0, hs.useLayoutEffect)((() => Hs(Cs).claim(ts.current)), [Cs]), (0, xs.jsx)("div", {
+        ref: ts,
+        id: `clientGameHud-${Cs}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ds(ss) {
-      return (0, vs.e)(Os(ss))
+    function Ms(ss) {
+      return (0, zs.d)(Hs(ss))
     }
 
-    function ts(ss) {
+    function ws(ss) {
       let {
-        children: Ms,
-        placement: qs = "bottom"
+        children: Cs,
+        placement: ts = "bottom"
       } = ss;
-      const Ps = Ds(qs);
-      return Ps ? (0, zs.createPortal)(Ms, Ps) : null
+      const ks = Ms(ts);
+      return ks ? (0, ps.createPortal)(Cs, ks) : null
     }
-    const Gs = new vs.c;
+    const Xs = new zs.c;
 
-    function Zs() {
-      const ss = (0, vs.e)(Gs);
-      return (0, Xs.jsx)("div", {
+    function As() {
+      const ss = (0, zs.d)(Xs);
+      return (0, xs.jsx)("div", {
         className: "ClientGameTopCentre",
         style: null === ss ? void 0 : {
           "--top-hud-floor": `${ss}px`
         },
-        children: (0, Xs.jsx)(is, {
+        children: (0, xs.jsx)(Ts, {
           placement: "topCentre"
         })
       })
     }
   },
-  39595: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => Es,
-      f: () => ts,
-      h: () => Qs
+  39708: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => vs,
+      f: () => ws,
+      i: () => us
     });
-    const Ps = !0;
-    var as = qs(964),
-      Ys = qs(2750),
-      bs = qs(1662),
-      gs = (qs(2402), qs(2375), qs(1617)),
-      vs = qs(1777),
-      Fs = qs(3391),
-      zs = qs(3819);
-    const Xs = "postMatchShownChanged";
-    let ds, os = !1,
-      Bs = 0,
-      Os = 0;
-    const is = 3e4;
+    const ks = !0;
+    var os = ts(881),
+      Es = ts(2772),
+      Ps = ts(1629),
+      Os = (ts(2380), ts(2347), ts(1580)),
+      zs = ts(1762),
+      hs = ts(3423),
+      ps = ts(3846);
+    const xs = "postMatchShownChanged";
+    let Ds, qs = !1,
+      fs = 0,
+      Hs = 0;
+    const Ts = 3e4;
 
-    function Ds(ss) {
-      const Ms = ++Bs;
-      return (0, gs.e)("post_match_screen_v1", {
+    function Ms(ss) {
+      const Cs = ++fs;
+      return (0, Os.h)("post_match_screen_v1", {
         maxAgeMs: ss
       }).catch((ss => (console.warn("Couldn't read the post-match screen's live flag", ss), null))).then((ss => {
-        if (null !== ss && Ms > Os) {
-          Os = Ms;
-          const qs = ds !== ss;
-          ds = ss, qs && bs.c.ez(Xs, !ss, !0)
+        if (null !== ss && Cs > Hs) {
+          Hs = Cs;
+          const ts = Ds !== ss;
+          Ds = ss, ts && Ps.c.vx(xs, !ss, !0)
         }
       }))
     }
 
-    function ts() {
-      Ps && Ds(null === Gs ? is : 0)
+    function ws() {
+      ks && Ms(null === Xs ? Ts : 0)
     }
-    let Gs = null;
+    let Xs = null;
 
-    function Zs(ss) {
-      var Ms;
-      return (null === (Ms = Gs) || void 0 === Ms ? void 0 : Ms.matchKey) !== ss && (Gs = {
+    function As(ss) {
+      var Cs;
+      return (null === (Cs = Xs) || void 0 === Cs ? void 0 : Cs.matchKey) !== ss && (Xs = {
         matchKey: ss,
-        off: ds,
+        off: Ds,
         noted: !1
-      }), Gs
+      }), Xs
     }
 
-    function Us(ss) {
-      if (os) return !0;
-      if (!Ps || "results" !== as.e.post_match_screen_v1) return !1;
-      const Ms = null === ss ? ds : Zs(ss).off;
-      return void 0 === Ms ? void 0 : !Ms
+    function Ss(ss) {
+      if (qs) return !0;
+      if (!ks || "results" !== os.b.post_match_screen_v1) return !1;
+      const Cs = null === ss ? Ds : As(ss).off;
+      return void 0 === Cs ? void 0 : !Cs
     }
 
-    function Qs() {
-      var ss, Ms;
-      const qs = null !== (ss = null === (Ms = (0, zs.i)("postMatchReport")) || void 0 === Ms ? void 0 : Ms.matchKey) && void 0 !== ss ? ss : null,
-        Ps = (0, Fs.b)();
-      return (0, vs.f)(Xs, Ps), Us(qs)
+    function us() {
+      var ss, Cs;
+      const ts = null !== (ss = null === (Cs = (0, ps.i)("postMatchReport")) || void 0 === Cs ? void 0 : Cs.matchKey) && void 0 !== ss ? ss : null,
+        ks = (0, hs.e)();
+      return (0, zs.e)(xs, ks), Ss(ts)
     }
 
-    function Ws(ss) {
-      ss.off || ((0, as.p)("post_match_screen_v1"), (0, Ys.f)("post_match_screen_v1", "post_match.reached"))
+    function ns(ss) {
+      ss.off || ((0, os.n)("post_match_screen_v1"), (0, Es.g)("post_match_screen_v1", "post_match.reached"))
     }
 
-    function Es(ss) {
-      if (!Ps) return;
-      const Ms = Zs(ss);
-      Ms.noted || (Ms.noted = !0, void 0 === Ms.off ? Ds(is).then((() => {
-        var qs;
-        Gs === Ms && (Ms.off = null !== (qs = ds) && void 0 !== qs && qs, Ws(Ms), bs.c.ez(Xs, !0 === Us(ss), !0))
+    function vs(ss) {
+      if (!ks) return;
+      const Cs = As(ss);
+      Cs.noted || (Cs.noted = !0, void 0 === Cs.off ? Ms(Ts).then((() => {
+        var ts;
+        Xs === Cs && (Cs.off = null !== (ts = Ds) && void 0 !== ts && ts, ns(Cs), Ps.c.vx(xs, !0 === Ss(ss), !0))
       })).catch((ss => {
         console.warn("Couldn't apply the post-match screen's live flag", ss)
-      })) : Ws(Ms))
+      })) : ns(Cs))
     }
   },
-  6597: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => ds
+  6763: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => Ds
     });
-    var Ps = qs(1345),
-      as = qs.n(Ps),
-      Ys = qs(1713),
-      bs = qs(1796),
-      gs = qs(5353),
-      vs = qs(830),
-      Fs = qs(4367),
-      zs = qs(5374),
-      Xs = qs(1552);
+    var ks = ts(1325),
+      os = ts.n(ks),
+      Es = ts(1679),
+      Ps = ts(1778),
+      Os = ts(5448),
+      zs = ts(763),
+      hs = ts(4445),
+      ps = ts(5469),
+      xs = ts(1516);
 
-    function ds(ss) {
+    function Ds(ss) {
       let {
-        game: Ms
+        game: Cs
       } = ss;
-      const qs = (0, vs.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Ps = (0, Fs.e)(Ms, qs),
-        ds = (0, gs.g)(Ps),
-        os = void 0 !== ds.blurhash;
-      return (0, Xs.jsxs)("div", {
+      const ts = (0, zs.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        ks = (0, hs.f)(Cs, ts),
+        Ds = (0, Os.f)(ks),
+        qs = void 0 !== Ds.blurhash;
+      return (0, xs.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [ds.isLoading && !os && (0, Xs.jsx)(bs.c, {
+        children: [Ds.isLoading && !qs && (0, xs.jsx)(Ps.b, {
           loaderType: "Secondary"
-        }), !ds.failed && (null !== ds.src || os) && (0, Xs.jsx)("div", {
-          className: as()("SchematicImage", zs.l, {
-            SchematicImageFadeIn: ds.fadeIn && !os
+        }), !Ds.failed && (null !== Ds.src || qs) && (0, xs.jsx)("div", {
+          className: os()("SchematicImage", ps.l, {
+            SchematicImageFadeIn: Ds.fadeIn && !qs
           }),
-          style: (0, zs.i)(ds),
-          children: (0, Xs.jsx)(zs.e, {
-            image: ds
+          style: (0, ps.i)(Ds),
+          children: (0, xs.jsx)(ps.e, {
+            image: Ds
           })
-        }), ds.failed && (0, Xs.jsx)("div", {
+        }), Ds.failed && (0, xs.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Xs.jsx)(Ys.c, {
+          children: (0, xs.jsx)(Es.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6604: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => gs
+  6768: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Os
     });
-    var Ps = qs(60),
-      as = qs(1345),
-      Ys = qs.n(as),
-      bs = qs(1552);
+    var ks = ts(49),
+      os = ts(1325),
+      Es = ts.n(os),
+      Ps = ts(1516);
 
-    function gs(ss) {
+    function Os(ss) {
       let {
-        columns: Ms,
-        rows: qs,
-        getRowKey: as,
-        renderRow: gs,
-        className: vs
+        columns: Cs,
+        rows: ts,
+        getRowKey: os,
+        renderRow: Os,
+        className: zs
       } = ss;
-      return (0, bs.jsxs)("table", {
-        className: Ys()("Table", vs),
-        children: [(0, bs.jsx)("thead", {
-          children: (0, bs.jsx)("tr", {
-            children: Ms.map((ss => (0, bs.jsx)("th", {
+      return (0, Ps.jsxs)("table", {
+        className: Es()("Table", zs),
+        children: [(0, Ps.jsx)("thead", {
+          children: (0, Ps.jsx)("tr", {
+            children: Cs.map((ss => (0, Ps.jsx)("th", {
               children: ss.header
             }, ss.key)))
           })
-        }), (0, bs.jsx)("tbody", {
-          children: qs.map(((ss, Ms) => (0, bs.jsx)(Ps.Fragment, {
-            children: gs(ss, Ms)
-          }, as(ss))))
+        }), (0, Ps.jsx)("tbody", {
+          children: ts.map(((ss, Cs) => (0, Ps.jsx)(ks.Fragment, {
+            children: Os(ss, Cs)
+          }, os(ss))))
         })]
       })
     }
   },
-  39677: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => Ys
+  39789: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Es
     });
-    var Ps = qs(2431),
-      as = qs(1777);
+    var ks = ts(2418),
+      os = ts(1762);
 
-    function Ys(ss) {
-      (0, Ps.c)("shotDamageToShow", ss), (0, as.f)("yourAttackHit", ss), (0, as.f)("localGunHitmarker", ss), (0, as.f)("damagedByOtherPlayer", ss)
+    function Es(ss) {
+      (0, ks.c)("shotDamageToShow", ss), (0, os.e)("yourAttackHit", ss), (0, os.e)("localGunHitmarker", ss), (0, os.e)("damagedByOtherPlayer", ss)
     }
   },
-  39622: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => bs,
-      h: () => as,
-      l: () => Ys
+  39738: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => Ps,
+      i: () => os,
+      l: () => Es
     });
-    var Ps = qs(60);
+    var ks = ts(49);
 
-    function as(ss) {
-      return gs(ss, vs)
+    function os(ss) {
+      return Os(ss, zs)
     }
 
-    function Ys(ss) {
-      return gs(ss, Fs)
+    function Es(ss) {
+      return Os(ss, hs)
     }
 
-    function bs(ss) {
+    function Ps(ss) {
       return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
     }
 
-    function gs(ss, Ms) {
-      const [, qs] = (0, Ps.useState)(null);
-      return (0, Ps.useEffect)((() => {
+    function Os(ss, Cs) {
+      const [, ts] = (0, ks.useState)(null);
+      return (0, ks.useEffect)((() => {
         if (0 === ss) return;
-        const Ps = window.setInterval((() => {
-          const Ps = Ms(ss);
-          qs((Ms => (null === Ms || void 0 === Ms ? void 0 : Ms.endsAt) === ss && Ms.value === Ps ? Ms : {
+        const ks = window.setInterval((() => {
+          const ks = Cs(ss);
+          ts((Cs => (null === Cs || void 0 === Cs ? void 0 : Cs.endsAt) === ss && Cs.value === ks ? Cs : {
             endsAt: ss,
-            value: Ps
+            value: ks
           }))
         }), 250);
         return () => {
-          window.clearInterval(Ps)
+          window.clearInterval(ks)
         }
-      }), [ss, Ms]), Ms(ss)
+      }), [ss, Cs]), Cs(ss)
     }
 
-    function vs(ss) {
+    function zs(ss) {
       return (ss - performance.now()) / 1e3
     }
 
-    function Fs(ss) {
-      return Math.max(0, Math.ceil(vs(ss)))
+    function hs(ss) {
+      return Math.max(0, Math.ceil(zs(ss)))
     }
   },
-  39598: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      d: () => vs
+  39710: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      b: () => zs
     });
-    var Ps = qs(105),
-      as = qs(25),
-      Ys = qs(2431),
-      bs = qs(1644),
-      gs = qs(1855);
+    var ks = ts(103),
+      os = ts(12),
+      Es = ts(2418),
+      Ps = ts(1610),
+      Os = ts(1839);
 
-    function vs() {
-      const ss = (0, gs.useNavigatePreserveSearch)(),
+    function zs() {
+      const ss = (0, Os.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: Ms,
-          review: qs
-        } = (0, Ys.h)("connectedGame");
+          gameNameWithVariation: Cs,
+          review: ts
+        } = (0, Es.g)("connectedGame");
       return () => {
-        qs ? (0, gs.navigateToHomePage)() : (0, bs.cb)((() => {
-          (0, as.l)("inGameReplay"), ss((0, Ps.e)(Ms))
+        ts ? (0, Os.navigateToHomePage)() : (0, Ps.$)((() => {
+          (0, os.g)("inGameReplay"), ss((0, ks.b)(Cs))
         }), "video_start")
       }
     }
   },
-  10662: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => Ys,
-      e: () => as
+  10901: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      d: () => Es,
+      g: () => os
     });
-    let Ps = null;
-    const as = function(ss) {
-        const Ms = {
+    let ks = null;
+    const os = function(ss) {
+        const Cs = {
           cycle: ss,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Ps = Ms, () => {
-          Ps === Ms && (Ps = null)
+        return ks = Cs, () => {
+          ks === Cs && (ks = null)
         }
       },
-      Ys = () => {
+      Es = () => {
         var ss;
-        return null !== (ss = Ps) && void 0 !== ss && ss.canCycle() ? Ps.cycle : null
+        return null !== (ss = ks) && void 0 !== ss && ss.canCycle() ? ks.cycle : null
       }
   },
-  39512: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      e: () => zs,
-      f: () => Ys,
-      g: () => ds,
-      h: () => gs,
-      k: () => vs,
-      n: () => os,
-      p: () => Fs
+  39613: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      e: () => ps,
+      i: () => Es,
+      k: () => Ds,
+      m: () => Os,
+      o: () => zs,
+      s: () => qs,
+      v: () => hs
     });
-    var Ps = qs(28),
-      as = qs(1654);
-    const Ys = "clientGameKillfeedChanged";
-    let bs = null;
+    var ks = ts(14),
+      os = ts(1619);
+    const Es = "clientGameKillfeedChanged";
+    let Ps = null;
 
-    function gs() {
-      return (0, as.h)() ? null : bs
+    function Os() {
+      return (0, os.d)() ? null : Ps
     }
 
-    function vs() {
-      Ps.l.ez(Ys)
+    function zs() {
+      ks.j.vx(Es)
     }
 
-    function Fs(ss) {
-      return bs = ss, vs(), () => {
-        bs === ss && (bs = null, vs())
+    function hs(ss) {
+      return Ps = ss, zs(), () => {
+        Ps === ss && (Ps = null, zs())
       }
     }
-    const zs = "clientGameHeldItemLabelChanged";
-    let Xs = null;
+    const ps = "clientGameHeldItemLabelChanged";
+    let xs = null;
 
-    function ds() {
-      return (0, as.h)() ? null : Xs
+    function Ds() {
+      return (0, os.d)() ? null : xs
     }
 
-    function os(ss) {
-      return Xs = ss, Ps.l.ez(zs), () => {
-        Xs === ss && (Xs = null, Ps.l.ez(zs))
+    function qs(ss) {
+      return xs = ss, ks.j.vx(ps), () => {
+        xs === ss && (xs = null, ks.j.vx(ps))
       }
     }
   },
-  39587: (ss, Ms, qs) => {
-    qs.d(Ms, {
-      c: () => as,
-      e: () => Ys
+  39702: (ss, Cs, ts) => {
+    ts.d(Cs, {
+      c: () => os,
+      d: () => Es
     });
-    var Ps = qs(60);
-    class as {
+    var ks = ts(49);
+    class os {
       constructor() {
         this.value = null, this.listeners = new Set
       }
@@ -415,34 +415,34 @@ export const modules = {
       }
     }
 
-    function Ys(ss) {
-      const [Ms, qs] = (0, Ps.useState)((() => ss.get()));
-      return (0, Ps.useEffect)((() => (qs(ss.get()), ss.subscribe((() => {
-        qs(ss.get())
-      })))), [ss]), Ms
+    function Es(ss) {
+      const [Cs, ts] = (0, ks.useState)((() => ss.get()));
+      return (0, ks.useEffect)((() => (ts(ss.get()), ss.subscribe((() => {
+        ts(ss.get())
+      })))), [ss]), Cs
     }
   },
-  39919: (ss, Ms, qs) => {
-    function Ps(ss) {
+  40022: (ss, Cs, ts) => {
+    function ks(ss) {
       return ss.includes("Leaf Bed")
     }
 
-    function as(ss) {
-      return / Bed(?: Head)?(?:\||$)/.test(ss) && !Ps(ss)
+    function os(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !ks(ss)
     }
 
-    function Ys(ss) {
+    function Es(ss) {
       return ss.includes(" Strongbed")
     }
 
-    function bs(ss) {
-      return Ps(ss) || as(ss) || Ys(ss)
+    function Ps(ss) {
+      return ks(ss) || os(ss) || Es(ss)
     }
-    qs.d(Ms, {
-      c: () => bs,
+    ts.d(Cs, {
       e: () => Ps,
-      g: () => Ys,
-      k: () => as
+      i: () => ks,
+      k: () => Es,
+      n: () => os
     })
   }
 };

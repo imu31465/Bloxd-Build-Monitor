@@ -1,17 +1,17 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  6417: (ss, Ms, qs) => {
-    qs.r(Ms), qs.d(Ms, {
-      reportCarriedGlLossWait: () => as
+  6567: (ss, Cs, ts) => {
+    ts.r(Cs), ts.d(Cs, {
+      reportCarriedGlLossWait: () => os
     });
-    var Ps = qs(5745);
+    var ks = ts(5818);
 
-    function as(ss) {
+    function os(ss) {
       try {
-        (0, Ps.e)(ss.message, ss.code, void 0, {}, {})
-      } catch (Ms) {
-        console.warn("Couldn't report the last page's WebGL context wait", Ms)
+        (0, ks.b)(ss.message, ss.code, void 0, {}, {})
+      } catch (Cs) {
+        console.warn("Couldn't report the last page's WebGL context wait", Cs)
       }
     }
   }
