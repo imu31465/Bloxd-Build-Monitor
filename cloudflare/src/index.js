@@ -646,22 +646,41 @@ function githubHeadersForDispatch(token) {
   };
 }
 
-async function getRecentDispatch(repo, token) {
+async function getRecentDispatches(repo, token) {
   const url = API + "/repos/" + OWNER + "/" + repo +
-    "/actions/runs?event=repository_dispatch&per_page=10";
+    "/actions/runs?event=repository_dispatch&per_page=50";
   const runs = await getJson(url, githubHeadersForDispatch(token));
-  return (runs.workflow_runs || [])
-    .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0] || null;
+  return Array.isArray(runs.workflow_runs) ? runs.workflow_runs : [];
 }
 
 export async function dispatchIfNeeded(repo, reason, token) {
-  const latest = await getRecentDispatch(repo, token);
+  const runs = await getRecentDispatches(repo, token);
+  const now = Date.now();
+  const activeStatuses = new Set(["queued", "in_progress", "waiting", "requested", "pending"]);
+
+  // A data extraction may legitimately need most of its 120-minute Actions budget.
+  // Looking only at the newest run, or using a 20-minute cooldown, queued duplicate
+  // workflows behind the active run and caused GitHub to cancel/replace pending runs.
+  // Suppress dispatch while ANY recent active run exists; allow recovery after the
+  // workflow's 120-minute timeout plus a 30-minute scheduling/status propagation margin.
+  const activeRun = runs.find(run => {
+    if (!activeStatuses.has(run.status)) return false;
+    const ageMs = now - Date.parse(run.created_at);
+    return Number.isFinite(ageMs) && ageMs >= 0 && ageMs < 150 * 60 * 1000;
+  });
+  if (activeRun) {
+    const ageMs = now - Date.parse(activeRun.created_at);
+    console.log("skip " + repo + ": active " + activeRun.status + " dispatch (" +
+      Math.round(ageMs / 60000) + "m old; waiting for the existing update)");
+    return false;
+  }
+
+  const latest = runs.slice().sort((a, b) =>
+    Date.parse(b.created_at) - Date.parse(a.created_at))[0] || null;
   if (latest) {
-    const ageMs = Date.now() - Date.parse(latest.created_at);
-    const active = ["queued", "in_progress", "waiting", "requested", "pending"].includes(latest.status);
-    const cooldownMs = active ? 20 * 60 * 1000 : 5 * 60 * 1000;
-    if (ageMs >= 0 && ageMs < cooldownMs) {
-      console.log("skip " + repo + ": recent " + latest.status + " dispatch (" +
+    const ageMs = now - Date.parse(latest.created_at);
+    if (ageMs >= 0 && ageMs < 5 * 60 * 1000) {
+      console.log("skip " + repo + ": recent terminal dispatch (" +
         Math.round(ageMs / 1000) + "s old)");
       return false;
     }
