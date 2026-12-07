@@ -363,19 +363,17 @@ test("dispatchIfNeeded POSTs repository_dispatch to imu31465/Bloxd-Data (rename 
   }
 });
 
-test("dispatchIfNeeded skips the POST while a recent dispatch is still active", async () => {
+test("dispatchIfNeeded skips while any active run exists, even when a newer run was cancelled", async () => {
   const originalFetch = globalThis.fetch;
-  const originalSetTimeout = globalThis.setTimeout;
   let posts = 0;
-  globalThis.setTimeout = (callback, _delay, ...args) => {
-    queueMicrotask(() => callback(...args));
-    return 0;
-  };
   globalThis.fetch = async (input, options = {}) => {
     const url = String(input);
-    if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/actions/runs?event=repository_dispatch&per_page=10") {
-      const created = new Date(Date.now() - 60_000).toISOString();
-      return new Response(JSON.stringify({ workflow_runs: [{ status: "queued", created_at: created }] }), { status: 200 });
+    if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/actions/runs?event=repository_dispatch&per_page=50") {
+      const now = Date.now();
+      return new Response(JSON.stringify({ workflow_runs: [
+        { status: "completed", conclusion: "cancelled", created_at: new Date(now - 2 * 60_000).toISOString() },
+        { status: "in_progress", created_at: new Date(now - 42 * 60_000).toISOString() },
+      ] }), { status: 200 });
     }
     if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/dispatches") {
       posts++;
@@ -389,6 +387,5 @@ test("dispatchIfNeeded skips the POST while a recent dispatch is still active", 
     assert.equal(posts, 0);
   } finally {
     globalThis.fetch = originalFetch;
-    globalThis.setTimeout = originalSetTimeout;
   }
 });
