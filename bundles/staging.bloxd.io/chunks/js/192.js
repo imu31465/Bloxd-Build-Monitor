@@ -1,461 +1,461 @@
 export const id = 192;
 export const ids = [192, 253];
 export const modules = {
-  39643: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => kb,
-      c: () => Xb,
-      d: () => Tb
+  39685: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Ix,
+      f: () => wx,
+      h: () => lx
     });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(39660),
-      Sb = Qb(39652),
-      rb = Qb(39673),
-      fb = Qb(1477),
-      mb = Qb(39645),
-      Ab = Qb(39669),
-      Fb = Qb(1569);
+    var Zx = gx(1352),
+      Px = gx.n(Zx),
+      Ux = gx(39709),
+      bx = gx(39707),
+      Fx = gx(39726),
+      fx = gx(1429),
+      zx = gx(39691),
+      kx = gx(39722),
+      sx = gx(1526);
 
-    function wb(bb) {
+    function ax(xx) {
       let {
-        achievementKey: Lb,
-        unlockedAt: Qb
-      } = bb;
+        achievementKey: px,
+        unlockedAt: gx
+      } = xx;
       const {
-        t: Yb,
-        selectedLanguage: Vb
-      } = (0, fb.F)(), rb = (0, Hb.n)(Lb), wb = Sb.e.getDefinition(Lb);
-      if (!rb || !wb) return null;
-      const Xb = null === Qb ? wb.title : `${wb.title}\n${Yb("achievements:unlockedOn",{date:(0,Ab.d)(Vb.code,Qb)})}`;
-      return (0, Fb.jsx)("span", {
+        t: Zx,
+        selectedLanguage: Px
+      } = (0, fx.D)(), Fx = (0, Ux.j)(px), ax = bx.f.getDefinition(px);
+      if (!Fx || !ax) return null;
+      const wx = null === gx ? ax.title : `${ax.title}\n${Zx("achievements:unlockedOn",{date:(0,kx.c)(Px.code,gx)})}`;
+      return (0, sx.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: Xb,
-        children: (0, Fb.jsx)(mb.c, {
-          scope: rb.scope,
-          id: rb.name,
+        title: wx,
+        children: (0, sx.jsx)(zx.e, {
+          scope: Fx.scope,
+          id: Fx.name,
           locked: !1
         })
       })
     }
 
-    function Xb(bb) {
-      var Lb;
+    function wx(xx) {
+      var px;
       let {
-        unlock: Qb,
-        onPick: Yb
-      } = bb;
+        unlock: gx,
+        onPick: Zx
+      } = xx;
       const {
-        t: Vb
-      } = (0, fb.F)(), Hb = null === Qb.achKey ? null : Sb.e.getDefinition(Qb.achKey);
-      if (null !== Qb.achKey && !Hb) return null;
-      const rb = null !== Qb.achKey ? (0, Fb.jsx)(wb, {
-        achievementKey: Qb.achKey,
-        unlockedAt: Qb.achUnlockedAt
-      }) : (0, Fb.jsx)("span", {
+        t: Px
+      } = (0, fx.D)(), Ux = null === gx.achKey ? null : bx.f.getDefinition(gx.achKey);
+      if (null !== gx.achKey && !Ux) return null;
+      const Fx = null !== gx.achKey ? (0, sx.jsx)(ax, {
+        achievementKey: gx.achKey,
+        unlockedAt: gx.achUnlockedAt
+      }) : (0, sx.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: Vb("achievements:secretTitle"),
-        children: (0, Fb.jsx)(Gb, {
-          scope: Qb.achScope
+        title: Px("achievements:secretTitle"),
+        children: (0, sx.jsx)(Nx, {
+          scope: gx.achScope
         })
       });
-      return Yb ? (0, Fb.jsx)("button", {
+      return Zx ? (0, sx.jsx)("button", {
         type: "button",
         className: "RecentAchievementButton",
-        "aria-label": null !== (Lb = null === Hb || void 0 === Hb ? void 0 : Hb.title) && void 0 !== Lb ? Lb : Vb("achievements:secretTitle"),
-        onClick: Yb,
-        children: rb
-      }) : rb
+        "aria-label": null !== (px = null === Ux || void 0 === Ux ? void 0 : Ux.title) && void 0 !== px ? px : Px("achievements:secretTitle"),
+        onClick: Zx,
+        children: Fx
+      }) : Fx
     }
 
-    function Gb(bb) {
+    function Nx(xx) {
       let {
-        scope: Lb
-      } = bb;
-      return (0, Fb.jsx)(mb.c, {
-        scope: Lb,
+        scope: px
+      } = xx;
+      return (0, sx.jsx)(zx.e, {
+        scope: px,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function Tb(bb) {
-      return Sb.e.getKnownKeys(bb)
+    function lx(xx) {
+      return bx.f.getKnownKeys(xx)
     }
 
-    function kb(bb) {
+    function Ix(xx) {
       let {
-        showcase: Lb,
-        compact: Qb = !1,
-        showsEmptySlots: Yb = !1,
-        onPick: Hb
-      } = bb;
-      const fb = Tb(Lb);
-      return (0, Fb.jsx)("div", {
-        className: Vb()("AchievementShowcaseBanner", {
-          Compact: Qb
+        showcase: px,
+        compact: gx = !1,
+        showsEmptySlots: Zx = !1,
+        onPick: Ux
+      } = xx;
+      const fx = lx(px);
+      return (0, sx.jsx)("div", {
+        className: Px()("AchievementShowcaseBanner", {
+          Compact: gx
         }),
         children: Array.from({
-          length: Yb ? rb.f : fb.length
-        }, ((bb, Lb) => {
-          const Yb = Lb < fb.length ? fb[Lb] : null,
-            rb = null === Yb ? null : Sb.e.getDefinition(Yb),
-            mb = (0, Fb.jsxs)(Fb.Fragment, {
-              children: [null !== Yb && (0, Fb.jsx)(wb, {
-                achievementKey: Yb,
+          length: Zx ? Fx.f : fx.length
+        }, ((xx, px) => {
+          const Zx = px < fx.length ? fx[px] : null,
+            Fx = null === Zx ? null : bx.f.getDefinition(Zx),
+            zx = (0, sx.jsxs)(sx.Fragment, {
+              children: [null !== Zx && (0, sx.jsx)(ax, {
+                achievementKey: Zx,
                 unlockedAt: null
-              }), !Qb && rb && (0, Fb.jsx)("span", {
+              }), !gx && Fx && (0, sx.jsx)("span", {
                 className: "AchievementShowcaseSlotTitle",
-                children: rb.title
+                children: Fx.title
               })]
             });
-          return Hb && null !== Yb && rb ? (0, Fb.jsx)("button", {
+          return Ux && null !== Zx && Fx ? (0, sx.jsx)("button", {
             type: "button",
             className: "AchievementShowcaseSlot Pickable",
-            "aria-label": rb.title,
+            "aria-label": Fx.title,
             onClick: () => {
-              Hb(Yb)
+              Ux(Zx)
             },
-            children: mb
-          }, Yb) : (0, Fb.jsx)("div", {
-            className: Vb()("AchievementShowcaseSlot", {
-              Empty: null === rb
+            children: zx
+          }, Zx) : (0, sx.jsx)("div", {
+            className: Px()("AchievementShowcaseSlot", {
+              Empty: null === Fx
             }),
-            children: mb
-          }, null !== Yb && void 0 !== Yb ? Yb : `empty${Lb}`)
+            children: zx
+          }, null !== Zx && void 0 !== Zx ? Zx : `empty${px}`)
         }))
       })
     }
   },
-  54985: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      PlayerProfileAchievements: () => Pb,
-      default: () => zb
+  54842: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      PlayerProfileAchievements: () => ox,
+      default: () => nx
     });
-    Qb(39640);
-    var Yb = Qb(73),
-      Vb = Qb(39705),
-      Hb = Qb(1477),
-      Sb = Qb(45132),
-      rb = Qb(45147),
-      fb = Qb(45140),
-      mb = Qb(1694),
-      Ab = Qb(45064),
-      Fb = Qb(45068),
-      wb = Qb(39688),
-      Xb = Qb(1569);
+    gx(39682);
+    var Zx = gx(74),
+      Px = gx(39739),
+      Ux = gx(1429),
+      bx = gx(45094),
+      Fx = gx(45105),
+      fx = gx(45097),
+      zx = gx(1648),
+      kx = gx(45019),
+      sx = gx(45022),
+      ax = gx(39735),
+      wx = gx(1526);
 
-    function Gb(bb) {
+    function Nx(xx) {
       let {
-        player: Lb,
-        own: Qb,
-        openOnKey: Yb
-      } = bb;
-      const Vb = (0, wb.h)({
-        ...(0, wb.c)(Lb),
+        player: px,
+        own: gx,
+        openOnKey: Zx
+      } = xx;
+      const Px = (0, ax.h)({
+        ...(0, ax.e)(px),
         achAll: !0
       });
-      return (0, Xb.jsx)(Tb, {
-        name: Lb.name,
-        state: Vb,
-        own: Qb,
-        openOnKey: Yb
+      return (0, wx.jsx)(lx, {
+        name: px.name,
+        state: Px,
+        own: gx,
+        openOnKey: Zx
       })
     }
 
-    function Tb(bb) {
+    function lx(xx) {
       let {
-        name: Lb,
-        state: Qb,
-        own: Yb = null,
-        openOnKey: Vb = null
-      } = bb;
+        name: px,
+        state: gx,
+        own: Zx = null,
+        openOnKey: Px = null
+      } = xx;
       const {
-        t: rb
-      } = (0, Hb.F)(), mb = (0, Ab.b)(), wb = "loaded" === Qb.status ? Qb.response : null, Gb = (0, fb.h)(wb, Yb), {
-        snapshot: Tb
-      } = Gb, kb = {
-        claims: Gb.claims,
-        saveShowcase: Gb.saveShowcase,
-        rarities: mb,
+        t: Fx
+      } = (0, Ux.D)(), zx = (0, kx.c)(), ax = "loaded" === gx.status ? gx.response : null, Nx = (0, fx.i)(ax, Zx), {
+        snapshot: lx
+      } = Nx, Ix = {
+        claims: Nx.claims,
+        saveShowcase: Nx.saveShowcase,
+        rarities: zx,
         friends: null
       };
-      return (0, Xb.jsxs)("div", {
+      return (0, wx.jsxs)("div", {
         className: "PlayerAchievementsCabinet",
-        children: [(0, Xb.jsxs)("div", {
+        children: [(0, wx.jsxs)("div", {
           className: "PlayerAchievementsCabinetHeader",
-          children: [(0, Xb.jsx)("span", {
+          children: [(0, wx.jsx)("span", {
             className: "PlayerAchievementsCabinetTitle",
-            children: rb("achievements:playerAchievements", {
-              name: Lb
+            children: Fx("achievements:playerAchievements", {
+              name: px
             })
-          }), Tb && (0, Xb.jsx)(Sb.c, {
-            level: Tb.level
+          }), lx && (0, wx.jsx)(bx.b, {
+            level: lx.level
           })]
-        }), "loading" === Qb.status && (0, Xb.jsx)("div", {
+        }), "loading" === gx.status && (0, wx.jsx)("div", {
           className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === Qb.status || wb && !Tb) && (0, Xb.jsx)("div", {
+        }), ("failed" === gx.status || ax && !lx) && (0, wx.jsx)("div", {
           className: "PlayerAchievementsCabinetNote",
-          children: rb("achievements:loadFailed")
-        }), Tb && (0, Xb.jsx)(Fb.d, {
-          snapshot: Tb,
-          context: kb,
-          openOnKey: Vb
+          children: Fx("achievements:loadFailed")
+        }), lx && (0, wx.jsx)(sx.c, {
+          snapshot: lx,
+          context: Ix,
+          openOnKey: Px
         })]
       })
     }
-    var kb = Qb(45109),
-      ib = Qb(39643),
-      ab = Qb(39669),
-      lb = Qb(39696),
-      Nb = Qb(1811),
-      sb = Qb(45085);
+    var Ix = gx(45067),
+      cx = gx(39685),
+      vx = gx(39722),
+      dx = gx(39737),
+      Yx = gx(1770),
+      qx = gx(45043);
 
-    function xb(bb) {
+    function hx(xx) {
       let {
-        claim: Lb,
-        onClaim: Qb
-      } = bb;
+        claim: px,
+        onClaim: gx
+      } = xx;
       const {
-        t: Yb,
-        selectedLanguage: Vb
-      } = (0, Hb.F)(), Sb = Vb.code, rb = (0, sb.i)(Lb.keys.join()), fb = Lb.keys.length, mb = fb > 0, Ab = (0, ab.M)(Yb, Sb, Lb.xp);
-      let Fb = null;
-      if (Lb.inGames > 0) {
-        const bb = {
-          count: Lb.inGames.toLocaleString(Sb)
+        t: Zx,
+        selectedLanguage: Px
+      } = (0, Ux.D)(), bx = Px.code, Fx = (0, qx.l)(px.keys.join()), fx = px.keys.length, zx = fx > 0, kx = (0, vx.M)(Zx, bx, px.xp);
+      let sx = null;
+      if (px.inGames > 0) {
+        const xx = {
+          count: px.inGames.toLocaleString(bx)
         };
-        Fb = null === Lb.inGameScope ? Yb(mb ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", bb) : Yb(mb ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
-          ...bb,
-          game: (0, ab.u)(Yb, Lb.inGameScope)
+        sx = null === px.inGameScope ? Zx(zx ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", xx) : Zx(zx ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
+          ...xx,
+          game: (0, vx.r)(Zx, px.inGameScope)
         })
       }
-      return (0, Xb.jsxs)("div", {
+      return (0, wx.jsxs)("div", {
         className: "PlayerProfileAchievementsClaim",
-        children: [fb > 0 && (0, Xb.jsx)(Nb.m, {
+        children: [fx > 0 && (0, wx.jsx)(Yx.p, {
           className: "PlayerProfileAchievementsClaimButton",
-          disabled: rb.claiming,
+          disabled: Fx.claiming,
           onClick: () => {
-            rb.send((() => Qb(Lb.keys)))
+            Fx.send((() => gx(px.keys)))
           },
-          children: [1 === fb ? Yb("achievements:profileClaimOne") : Yb("achievements:profileClaimMany", {
-            count: fb.toLocaleString(Sb)
-          }), ...null === Ab ? [] : [Ab]].join(" \xb7 ")
-        }), rb.failed && (0, Xb.jsx)("span", {
+          children: [1 === fx ? Zx("achievements:profileClaimOne") : Zx("achievements:profileClaimMany", {
+            count: fx.toLocaleString(bx)
+          }), ...null === kx ? [] : [kx]].join(" \xb7 ")
+        }), Fx.failed && (0, wx.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: Yb("achievements:claimFailed")
-        }), null !== Fb && (0, Xb.jsx)("span", {
+          children: Zx("achievements:claimFailed")
+        }), null !== sx && (0, wx.jsx)("span", {
           className: "PlayerProfileAchievementsNote",
-          children: Fb
+          children: sx
         })]
       })
     }
 
-    function zb(bb) {
+    function nx(xx) {
       let {
-        player: Lb,
-        isOwnProfile: Qb
-      } = bb;
-      const Yb = (0, wb.h)((0, wb.c)(Lb));
-      return (0, Xb.jsx)(Pb, {
-        state: Yb,
-        isOwnProfile: Qb,
-        onClaim: rb.e,
-        onSeeAll: bb => {
-          ! function(bb, Lb) {
-            let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-            mb.NotificationProvider.showCustomPopup({
-              body: (0, Xb.jsx)(Gb, {
-                player: bb,
-                own: Lb,
-                openOnKey: Qb
+        player: px,
+        isOwnProfile: gx
+      } = xx;
+      const Zx = (0, ax.h)((0, ax.e)(px));
+      return (0, wx.jsx)(ox, {
+        state: Zx,
+        isOwnProfile: gx,
+        onClaim: Fx.e,
+        onSeeAll: xx => {
+          ! function(xx, px) {
+            let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+            zx.NotificationProvider.showCustomPopup({
+              body: (0, wx.jsx)(Nx, {
+                player: xx,
+                own: px,
+                openOnKey: gx
               }),
               middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
             })
-          }(Lb, Qb ? fb.c : null, bb)
+          }(px, gx ? fx.c : null, xx)
         }
       })
     }
 
-    function Pb(bb) {
-      var Lb;
+    function ox(xx) {
+      var px;
       let {
-        state: Qb,
-        isOwnProfile: Yb,
-        onClaim: Vb,
-        onSeeAll: Sb
-      } = bb;
+        state: gx,
+        isOwnProfile: Zx,
+        onClaim: Px,
+        onSeeAll: bx
+      } = xx;
       const {
-        t: rb
-      } = (0, Hb.F)(), fb = "loaded" === Qb.status ? Qb.response.achView : void 0;
-      if (null === fb || fb && !(0, lb.q)(fb, Yb)) return null;
-      const mb = "loaded" === Qb.status && Yb ? Qb.response.achOwnClaimable : null;
-      return (0, Xb.jsxs)("section", {
+        t: Fx
+      } = (0, Ux.D)(), fx = "loaded" === gx.status ? gx.response.achView : void 0;
+      if (null === fx || fx && !(0, dx.n)(fx, Zx)) return null;
+      const zx = "loaded" === gx.status && Zx ? gx.response.achOwnClaimable : null;
+      return (0, wx.jsxs)("section", {
         className: "PlayerProfileAchievements",
-        children: [(0, Xb.jsx)("h2", {
+        children: [(0, wx.jsx)("h2", {
           className: "PlayerProfileAchievementsTitle SmallTextBold",
-          children: rb("achievements:tab")
-        }), "loading" === Qb.status && (0, Xb.jsx)("div", {
+          children: Fx("achievements:tab")
+        }), "loading" === gx.status && (0, wx.jsx)("div", {
           className: "PlayerProfileAchievementsLoading"
-        }), "failed" === Qb.status && (0, Xb.jsx)("div", {
+        }), "failed" === gx.status && (0, wx.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: rb("achievements:loadFailed")
-        }), fb && ((null !== (Lb = fb.achXp) && void 0 !== Lb ? Lb : 0) > 0 || (0, lb.m)(fb) ? (0, Xb.jsx)(gb, {
-          view: fb,
-          isOwnProfile: Yb,
-          claim: mb && (0, lb.e)(mb),
-          onClaim: Vb,
-          onSeeAll: Sb
-        }) : (0, Xb.jsx)("div", {
+          children: Fx("achievements:loadFailed")
+        }), fx && ((null !== (px = fx.achXp) && void 0 !== px ? px : 0) > 0 || (0, dx.l)(fx) ? (0, wx.jsx)(Lx, {
+          view: fx,
+          isOwnProfile: Zx,
+          claim: zx && (0, dx.d)(zx),
+          onClaim: Px,
+          onSeeAll: bx
+        }) : (0, wx.jsx)("div", {
           className: "PlayerProfileAchievementsNote",
-          children: rb("achievements:noRecordYet")
+          children: Fx("achievements:noRecordYet")
         }))]
       })
     }
 
-    function gb(bb) {
-      var Lb;
+    function Lx(xx) {
+      var px;
       let {
-        view: Qb,
-        isOwnProfile: rb,
-        claim: fb,
-        onClaim: mb,
-        onSeeAll: Ab
-      } = bb;
+        view: gx,
+        isOwnProfile: Fx,
+        claim: fx,
+        onClaim: zx,
+        onSeeAll: kx
+      } = xx;
       const {
-        t: Fb,
-        selectedLanguage: wb
-      } = (0, Hb.F)(), [Gb, Tb] = (0, Yb.useState)(!1), Nb = (0, ib.d)(Qb.achShowcase), sb = (0, lb.i)(Qb), zb = (0, lb.f)(sb.length), Pb = (0, lb.c)(Qb);
-      return (0, Xb.jsxs)("div", {
+        t: sx,
+        selectedLanguage: ax
+      } = (0, Ux.D)(), [Nx, lx] = (0, Zx.useState)(!1), Yx = (0, cx.h)(gx.achShowcase), qx = (0, dx.j)(gx), nx = (0, dx.g)(qx.length), ox = (0, dx.c)(gx);
+      return (0, wx.jsxs)("div", {
         className: "PlayerProfileAchievementsBody",
-        children: [Vb.b && (0, Xb.jsx)(Sb.c, {
-          level: (0, Vb.g)(null !== (Lb = Qb.achXp) && void 0 !== Lb ? Lb : 0),
-          totalXp: rb ? Qb.achXp : void 0
-        }), fb && (0, Xb.jsx)(xb, {
-          claim: fb,
-          onClaim: mb
-        }), (Nb.length > 0 || rb) && (0, Xb.jsxs)("div", {
+        children: [Px.d && (0, wx.jsx)(bx.b, {
+          level: (0, Px.l)(null !== (px = gx.achXp) && void 0 !== px ? px : 0),
+          totalXp: Fx ? gx.achXp : void 0
+        }), fx && (0, wx.jsx)(hx, {
+          claim: fx,
+          onClaim: zx
+        }), (Yx.length > 0 || Fx) && (0, wx.jsxs)("div", {
           className: "PlayerProfileAchievementsPennant",
-          children: [(0, Xb.jsx)(ib.b, {
-            showcase: Nb,
-            showsEmptySlots: rb,
-            onPick: Ab
-          }), rb && 0 === Nb.length && (0, Xb.jsx)("div", {
+          children: [(0, wx.jsx)(cx.d, {
+            showcase: Yx,
+            showsEmptySlots: Fx,
+            onPick: kx
+          }), Fx && 0 === Yx.length && (0, wx.jsx)("div", {
             className: "PlayerProfileAchievementsNote",
-            children: Fb("achievements:showcaseHint")
+            children: sx("achievements:showcaseHint")
           })]
-        }), sb.length > 0 && (0, Xb.jsx)("div", {
+        }), qx.length > 0 && (0, wx.jsx)("div", {
           className: "PlayerProfileAchievementsSets",
-          children: (Gb ? sb : sb.slice(0, zb)).map((bb => (0, Xb.jsxs)("div", {
+          children: (Nx ? qx : qx.slice(0, nx)).map((xx => (0, wx.jsxs)("div", {
             className: "PlayerProfileAchievementsSet",
-            children: [(0, Xb.jsx)("span", {
+            children: [(0, wx.jsx)("span", {
               className: "PlayerProfileAchievementsSetName",
-              children: (0, ab.u)(Fb, bb.achScope)
-            }), (0, Xb.jsx)(kb.c, {
-              value: bb.achUnlocked,
-              target: bb.achTotal,
+              children: (0, vx.r)(sx, xx.achScope)
+            }), (0, wx.jsx)(Ix.b, {
+              value: xx.achUnlocked,
+              target: xx.achTotal,
               compact: !0
             })]
-          }, bb.achScope)))
-        }), zb < sb.length && (0, Xb.jsx)("button", {
+          }, xx.achScope)))
+        }), nx < qx.length && (0, wx.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsMore",
-          "aria-expanded": Gb,
+          "aria-expanded": Nx,
           onClick: () => {
-            Tb(!Gb)
+            lx(!Nx)
           },
-          children: Gb ? Fb("achievements:showLess") : Fb("achievements:moreGames", {
-            count: (sb.length - zb).toLocaleString(wb.code)
+          children: Nx ? sx("achievements:showLess") : sx("achievements:moreGames", {
+            count: (qx.length - nx).toLocaleString(ax.code)
           })
-        }), Pb.length > 0 && (0, Xb.jsxs)("div", {
+        }), ox.length > 0 && (0, wx.jsxs)("div", {
           className: "PlayerProfileAchievementsRecent",
-          children: [(0, Xb.jsx)("span", {
+          children: [(0, wx.jsx)("span", {
             className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
-            children: Fb("achievements:latest")
-          }), Pb.map(((bb, Lb) => {
-            var Qb;
-            return (0, Xb.jsx)(ib.c, {
-              unlock: bb,
+            children: sx("achievements:latest")
+          }), ox.map(((xx, px) => {
+            var gx;
+            return (0, wx.jsx)(cx.f, {
+              unlock: xx,
               onPick: () => {
-                Ab(bb.achKey)
+                kx(xx.achKey)
               }
-            }, null !== (Qb = bb.achKey) && void 0 !== Qb ? Qb : `secret${Lb}`)
+            }, null !== (gx = xx.achKey) && void 0 !== gx ? gx : `secret${px}`)
           }))]
-        }), (0, Xb.jsx)("button", {
+        }), (0, wx.jsx)("button", {
           type: "button",
           className: "PlayerProfileAchievementsSeeAll",
           onClick: () => {
-            Ab(null)
+            kx(null)
           },
-          children: Fb("achievements:seeAll")
+          children: sx("achievements:seeAll")
         })]
       })
     }
   },
-  39696: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => wb,
-      e: () => fb,
-      f: () => Fb,
-      i: () => mb,
-      m: () => Sb,
-      q: () => rb
+  39737: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => ax,
+      d: () => fx,
+      g: () => sx,
+      j: () => zx,
+      l: () => bx,
+      n: () => Fx
     });
-    var Yb = Qb(39652),
-      Vb = Qb(39650),
-      Hb = Qb(39660);
+    var Zx = gx(39707),
+      Px = gx(39699),
+      Ux = gx(39709);
 
-    function Sb(bb) {
-      return bb.achRecent.length > 0 || bb.achSets.some((bb => bb.achUnlocked > 0))
+    function bx(xx) {
+      return xx.achRecent.length > 0 || xx.achSets.some((xx => xx.achUnlocked > 0))
     }
 
-    function rb(bb, Lb) {
-      var Qb;
-      return Lb || (null !== (Qb = bb.achXp) && void 0 !== Qb ? Qb : 0) > 0 || Sb(bb)
+    function Fx(xx, px) {
+      var gx;
+      return px || (null !== (gx = xx.achXp) && void 0 !== gx ? gx : 0) > 0 || bx(xx)
     }
 
-    function fb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yb.e;
-      const Qb = [],
-        Sb = [];
-      let rb = 0;
-      for (const Yb of bb) {
-        const bb = Lb.getDefinition(Yb);
-        bb && (Lb.isClaimableIn(Yb, []) ? (Qb.push(Yb), rb += (0, Vb._)(bb)) : Sb.push((0, Hb.n)(Yb).scope))
+    function fx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zx.f;
+      const gx = [],
+        bx = [];
+      let Fx = 0;
+      for (const Zx of xx) {
+        const xx = px.getDefinition(Zx);
+        xx && (px.isClaimableIn(Zx, []) ? (gx.push(Zx), Fx += (0, Px.db)(xx)) : bx.push((0, Ux.j)(Zx).scope))
       }
-      if (0 === Qb.length && 0 === Sb.length) return null;
-      const fb = new Set(Sb);
+      if (0 === gx.length && 0 === bx.length) return null;
+      const fx = new Set(bx);
       return {
-        keys: Qb,
-        xp: rb,
-        inGames: Sb.length,
-        inGameScope: 1 === fb.size ? [...fb][0] : null
+        keys: gx,
+        xp: Fx,
+        inGames: bx.length,
+        inGameScope: 1 === fx.size ? [...fx][0] : null
       }
     }
 
-    function mb(bb) {
-      return bb.achSets.filter((bb => bb.achScope !== Vb.db && bb.achUnlocked > 0)).sort(((bb, Lb) => Lb.achUnlocked - bb.achUnlocked || Lb.achUnlocked / Lb.achTotal - bb.achUnlocked / bb.achTotal))
+    function zx(xx) {
+      return xx.achSets.filter((xx => xx.achScope !== Px.hb && xx.achUnlocked > 0)).sort(((xx, px) => px.achUnlocked - xx.achUnlocked || px.achUnlocked / px.achTotal - xx.achUnlocked / xx.achTotal))
     }
-    const Ab = 4;
+    const kx = 4;
 
-    function Fb(bb) {
-      return bb > Ab + 1 ? Ab : bb
+    function sx(xx) {
+      return xx > kx + 1 ? kx : xx
     }
 
-    function wb(bb) {
-      return bb.achRecent.filter((Lb => null === Lb.achKey || !bb.achShowcase.includes(Lb.achKey)))
+    function ax(xx) {
+      return xx.achRecent.filter((px => null === px.achKey || !xx.achShowcase.includes(px.achKey)))
     }
   },
-  11067: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => rb,
-      e: () => fb
+  11229: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      e: () => fx
     });
-    var Yb = Qb(23),
-      Vb = Qb(1676),
-      Hb = Qb(111);
-    const Sb = {
+    var Zx = gx(24),
+      Px = gx(1626),
+      Ux = gx(110);
+    const bx = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -503,36 +503,36 @@ export const modules = {
       }
     };
 
-    function rb() {
-      return (0, Hb.isMobile)() && "function" === typeof navigator.vibrate
+    function Fx() {
+      return (0, Ux.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const fb = new class {
-      constructor(bb) {
-        this.deps = bb, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const fx = new class {
+      constructor(xx) {
+        this.deps = xx, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(bb, Lb) {
-        var Qb;
+      play(xx, px) {
+        var gx;
         if (!this.deps.enabled()) return;
-        const Yb = Sb[bb],
-          Vb = null !== Lb && void 0 !== Lb ? Lb : Yb.pattern;
-        if (null === Vb) return void console.warn("No vibration pattern for", bb);
-        const Hb = this.deps.now();
-        Hb - this.lastAnyAt < 40 && Yb.priority < this.playingPriority || Hb - (null !== (Qb = this.lastAt.get(bb)) && void 0 !== Qb ? Qb : -1 / 0) < Yb.minGapMs || Hb < this.playingUntil && Yb.priority < this.playingPriority || (this.lastAt.set(bb, Hb), this.lastAnyAt = Hb, this.playingUntil = Hb + Vb.reduce(((bb, Lb) => bb + Lb), 0), this.playingPriority = Yb.priority, this.deps.vibrate(Vb))
+        const Zx = bx[xx],
+          Px = null !== px && void 0 !== px ? px : Zx.pattern;
+        if (null === Px) return void console.warn("No vibration pattern for", xx);
+        const Ux = this.deps.now();
+        Ux - this.lastAnyAt < 40 && Zx.priority < this.playingPriority || Ux - (null !== (gx = this.lastAt.get(xx)) && void 0 !== gx ? gx : -1 / 0) < Zx.minGapMs || Ux < this.playingUntil && Zx.priority < this.playingPriority || (this.lastAt.set(xx, Ux), this.lastAnyAt = Ux, this.playingUntil = Ux + Px.reduce(((xx, px) => xx + px), 0), this.playingPriority = Zx.priority, this.deps.vibrate(Px))
       }
     }({
-      vibrate: bb => {
-        navigator.vibrate([...bb])
+      vibrate: xx => {
+        navigator.vibrate([...xx])
       },
       now: () => performance.now(),
-      enabled: () => rb() && Yb.c.get("isTouchScreen") && Yb.c.get("clientEscMenuOptions").vibration && !(0, Vb.f)()
+      enabled: () => Fx() && Zx.e.get("isTouchScreen") && Zx.e.get("clientEscMenuOptions").vibration && !(0, Px.d)()
     })
   },
-  36931: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb
+  37048: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Zx
     });
-    const Yb = 10
+    const Zx = 10
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

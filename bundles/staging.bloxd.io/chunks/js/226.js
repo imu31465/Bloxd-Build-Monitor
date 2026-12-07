@@ -1,167 +1,167 @@
 export const id = 226;
 export const ids = [226];
 export const modules = {
-  40224: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => kb,
-      h: () => ib
+  40243: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Ix,
+      f: () => cx
     });
-    var Yb = Qb(73),
-      Vb = Qb(1804),
-      Hb = Qb(2476),
-      Sb = Qb(40217),
-      rb = Qb(10920),
-      fb = Qb(745),
-      mb = Qb(1385),
-      Ab = Qb.n(mb),
-      Fb = Qb(1569);
-    const wb = [Xb()];
+    var Zx = gx(74),
+      Px = gx(1764),
+      Ux = gx(2473),
+      bx = gx(40234),
+      Fx = gx(11072),
+      fx = gx(757),
+      zx = gx(1352),
+      kx = gx.n(zx),
+      sx = gx(1526);
+    const ax = [wx()];
 
-    function Xb() {
+    function wx() {
       return {
         source: null,
         direction: null,
-        Gbb: null,
+        o9: null,
         timeout: void 0,
         writtenAngle: null
       }
     }
 
-    function Gb(bb) {
-      return wb.find((Lb => null !== Lb.source && Lb.source === bb))
+    function Nx(xx) {
+      return ax.find((px => null !== px.source && px.source === xx))
     }
 
-    function Tb(bb) {
-      clearTimeout(bb.timeout), bb.source = null, bb.direction = null, bb.writtenAngle = null, bb.Gbb && (bb.Gbb.style.rotate = "")
+    function lx(xx) {
+      clearTimeout(xx.timeout), xx.source = null, xx.direction = null, xx.writtenAngle = null, xx.o9 && (xx.o9.style.rotate = "")
     }
-    const kb = (0, Yb.memo)((function() {
-      const [, bb] = (0, Yb.useReducer)((bb => bb + 1), 0);
-      return (0, Vb.d)("damagedByOtherPlayer", (Lb => {
+    const Ix = (0, Zx.memo)((function() {
+      const [, xx] = (0, Zx.useReducer)((xx => xx + 1), 0);
+      return (0, Px.g)("damagedByOtherPlayer", (px => {
         let {
-          MQ: Qb,
-          direction: Yb
-        } = Lb;
-        const Vb = Qb || "nonDirectional",
-          Hb = function(bb) {
-            var Lb;
-            const Qb = null !== (Lb = Gb(bb)) && void 0 !== Lb ? Lb : wb.find((bb => null === bb.source));
-            if (Qb) return Qb;
-            const Yb = {
+          Og: gx,
+          direction: Zx
+        } = px;
+        const Px = gx || "nonDirectional",
+          Ux = function(xx) {
+            var px;
+            const gx = null !== (px = Nx(xx)) && void 0 !== px ? px : ax.find((xx => null === xx.source));
+            if (gx) return gx;
+            const Zx = {
               source: null,
               direction: null,
-              Gbb: null,
+              o9: null,
               timeout: void 0,
               writtenAngle: null
             };
-            return wb.push(Yb), Yb
-          }(Vb);
-        clearTimeout(Hb.timeout), Hb.source = Vb, Hb.direction = Yb, Hb.timeout = setTimeout((() => {
-          Tb(Hb), bb()
-        }), 800), bb()
-      })), (0, Hb.c)("kill", (Lb => {
+            return ax.push(Zx), Zx
+          }(Px);
+        clearTimeout(Ux.timeout), Ux.source = Px, Ux.direction = Zx, Ux.timeout = setTimeout((() => {
+          lx(Ux), xx()
+        }), 800), xx()
+      })), (0, Ux.e)("kill", (px => {
         let {
-          killer: Qb,
-          victim: Yb
-        } = Lb;
-        const Vb = (0, rb.c)(Qb.id, (() => Qb.local)) && Gb(Yb.id);
-        Vb && (Tb(Vb), bb())
-      })), (0, Yb.useEffect)((() => {
-        const bb = (0, Sb.g)("turnDamageIndicators", ib);
+          killer: gx,
+          victim: Zx
+        } = px;
+        const Px = (0, Fx.c)(gx.id, (() => gx.local)) && Nx(Zx.id);
+        Px && (lx(Px), xx())
+      })), (0, Zx.useEffect)((() => {
+        const xx = (0, bx.f)("turnDamageIndicators", cx);
         return () => {
-          bb(), wb.forEach(Tb)
+          xx(), ax.forEach(lx)
         }
-      }), []), (0, Fb.jsx)("div", {
+      }), []), (0, sx.jsx)("div", {
         className: "DirectionalDamage",
-        children: wb.map(((bb, Lb) => (0, Fb.jsx)("div", {
-          ref: Lb => {
-            bb.Gbb = Lb
+        children: ax.map(((xx, px) => (0, sx.jsx)("div", {
+          ref: px => {
+            xx.o9 = px
           },
-          className: Ab()("DamageIndicator", {
-            DamageIndicatorFullCircle: (0, fb.I)(bb.direction),
-            DamageIndicatorIdle: null === bb.source
+          className: kx()("DamageIndicator", {
+            DamageIndicatorFullCircle: (0, fx.P)(xx.direction),
+            DamageIndicatorIdle: null === xx.source
           })
-        }, Lb)))
+        }, px)))
       })
     }));
 
-    function ib(bb) {
-      for (const Lb of wb) {
-        if (null === Lb.source || (0, fb.I)(Lb.direction)) continue;
-        const Qb = Lb.direction - bb;
-        Qb !== Lb.writtenAngle && (Lb.writtenAngle = Qb, Lb.Gbb.style.rotate = `${Qb}rad`)
+    function cx(xx) {
+      for (const px of ax) {
+        if (null === px.source || (0, fx.P)(px.direction)) continue;
+        const gx = px.direction - xx;
+        gx !== px.writtenAngle && (px.writtenAngle = gx, px.o9.style.rotate = `${gx}rad`)
       }
     }
   },
-  40230: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => eb,
-      f: () => gb
+  40245: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Cx,
+      g: () => Lx
     });
-    var Yb = Qb(73),
-      Vb = Qb(23),
-      Hb = Qb(40217),
-      Sb = Qb(40235),
-      rb = Qb(39821),
-      fb = Qb(39968),
-      mb = Qb(2415),
-      Ab = Qb(2476),
-      Fb = Qb(1569);
-    const wb = 20 * Math.PI / 180,
-      Xb = new Map,
-      Gb = 25 * Math.PI / 180,
-      Tb = Array.from({
+    var Zx = gx(74),
+      Px = gx(24),
+      Ux = gx(40234),
+      bx = gx(40247),
+      Fx = gx(39833),
+      fx = gx(39981),
+      zx = gx(2406),
+      kx = gx(2473),
+      sx = gx(1526);
+    const ax = 20 * Math.PI / 180,
+      wx = new Map,
+      Nx = 25 * Math.PI / 180,
+      lx = Array.from({
         length: 6
       }, (() => ({
         kind: null,
         direction: 0,
         shownAt: 0,
-        Gbb: null,
+        o9: null,
         fade: null,
         timeout: void 0,
         writtenAngle: null,
         away: !1
       })));
-    let kb = null,
-      ib = null,
-      ab = [];
-    const lb = 2;
+    let Ix = null,
+      cx = null,
+      vx = [];
+    const dx = 2;
 
-    function Nb(bb) {
-      const Lb = "combat" === bb.kind || "explosion" === bb.kind,
-        Qb = null !== ib && null !== bb.writtenAngle && function(bb, Lb, Qb, Yb) {
-          const Vb = Lb.width / 3.8,
-            Hb = (Yb ? .7 : .35) * Vb + 1,
-            Sb = (Yb ? .175 : .1) * Vb + 1,
-            rb = Lb.width / 2 - Sb,
-            fb = Math.sin(bb),
-            mb = Math.cos(bb),
-            Ab = Lb.left + Lb.width / 2 + fb * rb,
-            Fb = Lb.top + Lb.height / 2 - mb * rb,
-            wb = Math.abs(mb) * Hb + Math.abs(fb) * Sb,
-            Xb = Math.abs(fb) * Hb + Math.abs(mb) * Sb;
-          return Qb.some((bb => Ab + wb > bb.left - lb && Ab - wb < bb.right + lb && Fb + Xb > bb.top - lb && Fb - Xb < bb.bottom + lb))
-        }(bb.writtenAngle, ib, ab, Lb);
-      Qb !== bb.away && bb.Gbb && (bb.away = Qb, bb.Gbb.classList.toggle("SoundCueAway", Qb))
+    function Yx(xx) {
+      const px = "combat" === xx.kind || "explosion" === xx.kind,
+        gx = null !== cx && null !== xx.writtenAngle && function(xx, px, gx, Zx) {
+          const Px = px.width / 3.8,
+            Ux = (Zx ? .7 : .35) * Px + 1,
+            bx = (Zx ? .175 : .1) * Px + 1,
+            Fx = px.width / 2 - bx,
+            fx = Math.sin(xx),
+            zx = Math.cos(xx),
+            kx = px.left + px.width / 2 + fx * Fx,
+            sx = px.top + px.height / 2 - zx * Fx,
+            ax = Math.abs(zx) * Ux + Math.abs(fx) * bx,
+            wx = Math.abs(fx) * Ux + Math.abs(zx) * bx;
+          return gx.some((xx => kx + ax > xx.left - dx && kx - ax < xx.right + dx && sx + wx > xx.top - dx && sx - wx < xx.bottom + dx))
+        }(xx.writtenAngle, cx, vx, px);
+      gx !== xx.away && xx.o9 && (xx.away = gx, xx.o9.classList.toggle("SoundCueAway", gx))
     }
-    let sb = 0;
+    let qx = 0;
 
-    function xb(bb) {
-      var Lb;
-      clearTimeout(bb.timeout), null === (Lb = bb.fade) || void 0 === Lb || Lb.cancel(), bb.fade = null, bb.kind = null, bb.writtenAngle = null, bb.away = !1, bb.Gbb && (bb.Gbb.className = "SoundCue SoundCueIdle", bb.Gbb.style.rotate = "")
+    function hx(xx) {
+      var px;
+      clearTimeout(xx.timeout), null === (px = xx.fade) || void 0 === px || px.cancel(), xx.fade = null, xx.kind = null, xx.writtenAngle = null, xx.away = !1, xx.o9 && (xx.o9.className = "SoundCue SoundCueIdle", xx.o9.style.rotate = "")
     }
 
-    function zb(bb, Lb) {
-      var Qb, Yb, Vb;
-      const Hb = performance.now();
-      if (Math.abs((0, Sb.w)(sb, Lb)) < wb || Hb - (null !== (Qb = Xb.get(bb)) && void 0 !== Qb ? Qb : -1 / 0) < 250) return;
-      Xb.set(bb, Hb), null === (Yb = kb) || void 0 === Yb || Yb();
-      const rb = function(bb, Lb) {
-          const Qb = Tb.find((Qb => Qb.kind === bb && Math.abs((0, Sb.w)(Qb.direction, Lb)) < Gb));
-          if (Qb) return Qb;
-          return Tb.find((bb => null === bb.kind)) || Tb.reduce(((bb, Lb) => Lb.shownAt < bb.shownAt ? Lb : bb))
-        }(bb, Lb),
-        fb = rb.Gbb;
-      fb && (clearTimeout(rb.timeout), null === (Vb = rb.fade) || void 0 === Vb || Vb.cancel(), rb.kind = bb, rb.direction = Lb, rb.shownAt = Hb, fb.className = `SoundCue SoundCue-${bb}`, rb.away = !1, Pb(rb, sb), Nb(rb), rb.fade = fb.animate([{
+    function nx(xx, px) {
+      var gx, Zx, Px;
+      const Ux = performance.now();
+      if (Math.abs((0, bx.G)(qx, px)) < ax || Ux - (null !== (gx = wx.get(xx)) && void 0 !== gx ? gx : -1 / 0) < 250) return;
+      wx.set(xx, Ux), null === (Zx = Ix) || void 0 === Zx || Zx();
+      const Fx = function(xx, px) {
+          const gx = lx.find((gx => gx.kind === xx && Math.abs((0, bx.G)(gx.direction, px)) < Nx));
+          if (gx) return gx;
+          return lx.find((xx => null === xx.kind)) || lx.reduce(((xx, px) => px.shownAt < xx.shownAt ? px : xx))
+        }(xx, px),
+        fx = Fx.o9;
+      fx && (clearTimeout(Fx.timeout), null === (Px = Fx.fade) || void 0 === Px || Px.cancel(), Fx.kind = xx, Fx.direction = px, Fx.shownAt = Ux, fx.className = `SoundCue SoundCue-${xx}`, Fx.away = !1, ox(Fx, qx), Yx(Fx), Fx.fade = fx.animate([{
         opacity: 1
       }, {
         opacity: 1,
@@ -171,228 +171,228 @@ export const modules = {
       }], {
         duration: 1200,
         fill: "forwards"
-      }), rb.timeout = setTimeout((() => {
-        xb(rb)
+      }), Fx.timeout = setTimeout((() => {
+        hx(Fx)
       }), 1200))
     }
 
-    function Pb(bb, Lb) {
-      const Qb = bb.direction - Lb;
-      Qb !== bb.writtenAngle && bb.Gbb && (bb.writtenAngle = Qb, bb.Gbb.style.rotate = `${Qb}rad`, Nb(bb))
+    function ox(xx, px) {
+      const gx = xx.direction - px;
+      gx !== xx.writtenAngle && xx.o9 && (xx.writtenAngle = gx, xx.o9.style.rotate = `${gx}rad`, Yx(xx))
     }
 
-    function gb(bb) {
-      sb = bb;
-      for (const Lb of Tb) null !== Lb.kind && Pb(Lb, bb)
+    function Lx(xx) {
+      qx = xx;
+      for (const px of lx) null !== px.kind && ox(px, xx)
     }
-    const Jb = (0, Yb.memo)((function() {
-        const bb = (0, Yb.useRef)(null);
-        return (0, Yb.useEffect)((() => {
-          const Lb = bb.current,
-            Qb = () => {
+    const Tx = (0, Zx.memo)((function() {
+        const xx = (0, Zx.useRef)(null);
+        return (0, Zx.useEffect)((() => {
+          const px = xx.current,
+            gx = () => {
               const {
-                anywhere: bb,
-                boxes: Qb
-              } = (0, fb.e)();
-              Lb.classList.toggle("SoundDirectionsHidden", bb), ib = Lb.getBoundingClientRect(), ab = Qb;
-              for (const Lb of Tb) Nb(Lb)
+                anywhere: xx,
+                boxes: gx
+              } = (0, fx.b)();
+              px.classList.toggle("SoundDirectionsHidden", xx), cx = px.getBoundingClientRect(), vx = gx;
+              for (const px of lx) Yx(px)
             };
-          let Yb = 0;
-          const Vb = () => {
-            cancelAnimationFrame(Yb), Yb = requestAnimationFrame((() => {
-              Yb = requestAnimationFrame(Qb)
+          let Zx = 0;
+          const Px = () => {
+            cancelAnimationFrame(Zx), Zx = requestAnimationFrame((() => {
+              Zx = requestAnimationFrame(gx)
             }))
           };
-          Qb(), kb = Qb, window.addEventListener("resize", Vb);
-          const Hb = (0, fb.k)(Qb),
-            Sb = new ResizeObserver(Qb);
-          return Sb.observe(Lb), () => {
-            Sb.disconnect(), Hb(), window.removeEventListener("resize", Vb), cancelAnimationFrame(Yb), kb = null, ib = null, ab = []
+          gx(), Ix = gx, window.addEventListener("resize", Px);
+          const Ux = (0, fx.h)(gx),
+            bx = new ResizeObserver(gx);
+          return bx.observe(px), () => {
+            bx.disconnect(), Ux(), window.removeEventListener("resize", Px), cancelAnimationFrame(Zx), Ix = null, cx = null, vx = []
           }
-        }), []), (0, Yb.useEffect)((() => {
-          const bb = (0, Hb.g)("turnSoundCues", gb),
-            Lb = (0, rb.b)(zb);
+        }), []), (0, Zx.useEffect)((() => {
+          const xx = (0, Ux.f)("turnSoundCues", Lx),
+            px = (0, Fx.b)(nx);
           return () => {
-            Lb(), bb(), Tb.forEach(xb), Xb.clear()
+            px(), xx(), lx.forEach(hx), wx.clear()
           }
-        }), []), (0, Fb.jsx)("div", {
-          ref: bb,
+        }), []), (0, sx.jsx)("div", {
+          ref: xx,
           className: "SoundDirections",
-          children: Tb.map(((bb, Lb) => (0, Fb.jsx)("div", {
-            ref: Lb => {
-              bb.Gbb = Lb
+          children: lx.map(((xx, px) => (0, sx.jsx)("div", {
+            ref: px => {
+              xx.o9 = px
             },
             className: "SoundCue SoundCueIdle"
-          }, Lb)))
+          }, px)))
         })
       })),
-      eb = (0, Yb.memo)((function() {
+      Cx = (0, Zx.memo)((function() {
         const {
-          clientEscMenuOptions: bb
-        } = (0, Vb.m)(["clientEscMenuOptions"]);
-        return bb.showSoundDirections ? (0, Fb.jsxs)(Fb.Fragment, {
-          children: [(0, Fb.jsx)(Jb, {}), (0, Fb.jsx)(Kb, {})]
+          clientEscMenuOptions: xx
+        } = (0, Px.p)(["clientEscMenuOptions"]);
+        return xx.showSoundDirections ? (0, sx.jsxs)(sx.Fragment, {
+          children: [(0, sx.jsx)(Tx, {}), (0, sx.jsx)(Hx, {})]
         }) : null
       })),
-      Kb = (0, Yb.memo)((function() {
-        const [bb, Lb] = (0, Yb.useState)((() => {
-          var bb;
-          return null === (bb = mb.gameBridge.latest("localPlayerAlive")) || void 0 === bb || bb
+      Hx = (0, Zx.memo)((function() {
+        const [xx, px] = (0, Zx.useState)((() => {
+          var xx;
+          return null === (xx = zx.gameBridge.latest("localPlayerAlive")) || void 0 === xx || xx
         }));
-        return (0, Ab.c)("localPlayerAliveSet", Lb), (0, fb.g)(!bb), null
+        return (0, kx.e)("localPlayerAliveSet", px), (0, fx.d)(!xx), null
       }))
   },
-  39968: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => fb,
-      g: () => rb,
-      k: () => mb
+  39981: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => fx,
+      d: () => Fx,
+      h: () => zx
     });
-    var Yb = Qb(73);
-    const Vb = new Set,
-      Hb = new Set;
+    var Zx = gx(74);
+    const Px = new Set,
+      Ux = new Set;
 
-    function Sb() {
-      for (const bb of Hb) bb()
+    function bx() {
+      for (const xx of Ux) xx()
     }
 
-    function rb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, Yb.useEffect)((() => bb ? function() {
-        const bb = {
+    function Fx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, Zx.useEffect)((() => xx ? function() {
+        const xx = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return Vb.add(bb), Sb(), () => {
-          Vb.delete(bb) && Sb()
+        return Px.add(xx), bx(), () => {
+          Px.delete(xx) && bx()
         }
-      }(Lb) : void 0), [bb, Lb]), (0, Yb.useEffect)((() => {
-        bb && Sb()
-      }), [bb, Qb])
+      }(px) : void 0), [xx, px]), (0, Zx.useEffect)((() => {
+        xx && bx()
+      }), [xx, gx])
     }
 
-    function fb() {
-      const bb = [];
+    function fx() {
+      const xx = [];
       for (const {
-          element: Qb
+          element: gx
         }
-        of Vb) {
-        var Lb;
-        if (null === Qb) return {
+        of Px) {
+        var px;
+        if (null === gx) return {
           anywhere: !0,
           boxes: []
         };
-        const Yb = null === (Lb = Qb.current) || void 0 === Lb ? void 0 : Lb.getBoundingClientRect();
-        Yb && Yb.width > 0 && bb.push(Yb)
+        const Zx = null === (px = gx.current) || void 0 === px ? void 0 : px.getBoundingClientRect();
+        Zx && Zx.width > 0 && xx.push(Zx)
       }
       return {
         anywhere: !1,
-        boxes: bb
+        boxes: xx
       }
     }
 
-    function mb(bb) {
-      return Hb.add(bb), () => {
-        Hb.delete(bb)
+    function zx(xx) {
+      return Ux.add(xx), () => {
+        Ux.delete(xx)
       }
     }
   },
-  39945: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Hb,
-      g: () => Sb,
-      j: () => rb
+  39961: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Ux,
+      g: () => bx,
+      i: () => Fx
     });
-    let Yb = !1;
-    const Vb = [];
+    let Zx = !1;
+    const Px = [];
 
-    function Hb() {
-      return Yb
+    function Ux() {
+      return Zx
     }
 
-    function Sb(bb) {
-      if (Yb === bb) return !1;
-      Yb = bb;
-      for (const Lb of Vb) Lb();
+    function bx(xx) {
+      if (Zx === xx) return !1;
+      Zx = xx;
+      for (const px of Px) px();
       return !0
     }
 
-    function rb(bb) {
-      Vb.push(bb)
+    function Fx(xx) {
+      Px.push(xx)
     }
   },
-  44841: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      startPadGameplay: () => sb
+  44739: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      startPadGameplay: () => qx
     });
-    Qb(44738);
-    var Yb = Qb(44740),
-      Vb = Qb(3067),
-      Hb = Qb(23),
-      Sb = Qb(42749),
-      rb = Qb(2943),
-      fb = Qb(42784),
-      mb = Qb(30),
-      Ab = Qb(2962),
-      Fb = Qb(42008),
-      wb = Qb(11034),
-      Xb = Qb(44742);
-    const Gb = {
+    gx(44640);
+    var Zx = gx(44644),
+      Px = gx(3107),
+      Ux = gx(24),
+      bx = gx(42800),
+      Fx = gx(2994),
+      fx = gx(42826),
+      zx = gx(32),
+      kx = gx(3009),
+      sx = gx(42070),
+      ax = gx(11196),
+      wx = gx(44653);
+    const Nx = {
       yawRadPerSec: 0,
       pitchRadPerSec: 0
     };
-    var Tb = Qb(44763),
-      kb = Qb(11014),
-      ib = Qb(42789);
-    const ab = bb => bb.padSneakToggled || !!Hb.c.get("clientEscMenuOptions").crouchIsToggle && bb.crouchToggled,
-      lb = () => {
-        const bb = (() => {
-          const bb = (0, wb.c)();
-          let Lb = Gb;
-          const Qb = new Xb.e;
-          let Yb = !1,
-            Vb = 0;
-          const Hb = () => {
-            const Qb = performance.now(),
-              Hb = 0 === Vb ? 0 : Qb - Vb;
-            if (Vb = Qb, !Yb) return bb.discardPending(), null;
-            const Sb = (0, Xb.n)(Lb, Hb),
-              rb = bb.drainLookDelta(),
-              fb = (0, Fb.m)();
+    var lx = gx(44668),
+      Ix = gx(11182),
+      cx = gx(42828);
+    const vx = xx => xx.padSneakToggled || !!Ux.e.get("clientEscMenuOptions").crouchIsToggle && xx.crouchToggled,
+      dx = () => {
+        const xx = (() => {
+          const xx = (0, ax.e)();
+          let px = Nx;
+          const gx = new wx.c;
+          let Zx = !1,
+            Px = 0;
+          const Ux = () => {
+            const gx = performance.now(),
+              Ux = 0 === Px ? 0 : gx - Px;
+            if (Px = gx, !Zx) return xx.discardPending(), null;
+            const bx = (0, wx.m)(px, Ux),
+              Fx = xx.drainLookDelta(),
+              fx = (0, sx.f)();
             return {
-              Qv: (Sb.Qv + rb.Qv) * fb,
-              bR: (Sb.bR + rb.bR) * fb
+              dW: (bx.dW + Fx.dW) * fx,
+              DW: (bx.DW + Fx.DW) * fx
             }
           };
           return {
-            update: (bb, Vb, Sb, rb) => {
-              bb.camera.DLb !== Hb && (bb.camera.DLb = Hb), Yb = !0, Lb = (0, Xb.p)(Qb, Vb, Sb, rb, performance.now())
+            update: (xx, Px, bx, Fx) => {
+              xx.camera.txx !== Ux && (xx.camera.txx = Ux), Zx = !0, px = (0, wx.q)(gx, Px, bx, Fx, performance.now())
             },
             release: () => {
-              Yb = !1, Lb = Gb, Qb.reset()
+              Zx = !1, px = Nx, gx.reset()
             },
-            uninstall: bb => {
-              bb.camera.DLb === Hb && (bb.camera.DLb = null)
+            uninstall: xx => {
+              xx.camera.txx === Ux && (xx.camera.txx = null)
             }
           }
         })();
         return {
-          update: (Lb, Qb, Yb) => {
-            bb.update((0, Ab.i)(), Lb, Qb, Yb)
+          update: (px, gx, Zx) => {
+            xx.update((0, kx.g)(), px, gx, Zx)
           },
-          release: bb.release,
+          release: xx.release,
           uninstall: () => {
-            const Lb = (0, Ab.i)();
-            Lb && bb.uninstall(Lb)
+            const px = (0, kx.g)();
+            px && xx.uninstall(px)
           }
         }
       };
-    var Nb = Qb(44754);
-    Qb(41276), Qb(10927);
-    Qb(10935).c;
-    const sb = () => {
-      const bb = (0, Nb.c)((() => {
-          const bb = {
+    var Yx = gx(44662);
+    gx(41299), gx(11083);
+    gx(11103).e;
+    const qx = () => {
+      const xx = (0, Yx.d)((() => {
+          const xx = {
             x: 0,
             y: 0,
             magnitude: 0,
@@ -404,25 +404,25 @@ export const modules = {
             sprintHeld: !1
           };
           return {
-            bodies: () => (0, Sb.e)(),
-            look: lb(),
-            move: (Lb, Qb) => {
-              const Yb = (0, Ab.i)(),
-                Vb = Yb.OE.dHb();
-              if (bb.x = Lb.x, bb.y = Lb.y, bb.magnitude = Lb.magnitude, bb.headingOffset = Lb.headingOffset, bb.jumpHeld = Lb.jumpHeld, Lb.jumpPressed && (bb.jumpPressedSinceTick = !0), bb.running = Lb.running, bb.sprintHeld = Lb.sprintHeld, Qb) {
-                const Lb = (0, Tb.e)({
-                  ...Qb,
-                  descending: Yb.OE.YHb(Yb.i_).shouldIgnoreCrouchingSpeedReduction(),
-                  canCrouch: !!Yb.dJ.canCrouch,
-                  toggled: ab(Vb)
+            bodies: () => (0, bx.e)(),
+            look: dx(),
+            move: (px, gx) => {
+              const Zx = (0, kx.g)(),
+                Px = Zx.ZH.mPx();
+              if (xx.x = px.x, xx.y = px.y, xx.magnitude = px.magnitude, xx.headingOffset = px.headingOffset, xx.jumpHeld = px.jumpHeld, px.jumpPressed && (xx.jumpPressedSinceTick = !0), xx.running = px.running, xx.sprintHeld = px.sprintHeld, gx) {
+                const px = (0, lx.h)({
+                  ...gx,
+                  descending: Zx.ZH.pPx(Zx.rM).shouldIgnoreCrouchingSpeedReduction(),
+                  canCrouch: !!Zx.lL.canCrouch,
+                  toggled: vx(Px)
                 });
-                bb.crouchHeld = Lb.crouchHeld, Vb.padSneakToggled = Lb.toggled, Vb.crouchToggled = !1, (0, kb.i)(Lb.toggled)
+                xx.crouchHeld = px.crouchHeld, Px.padSneakToggled = px.toggled, Px.crouchToggled = !1, (0, Ix.g)(px.toggled)
               }
-              Vb.gamepad = bb
+              Px.gamepad = xx
             },
             stopMoving: () => {
-              var Lb;
-              Object.assign(bb, {
+              var px;
+              Object.assign(xx, {
                 x: 0,
                 y: 0,
                 magnitude: 0,
@@ -433,323 +433,323 @@ export const modules = {
                 running: !1,
                 sprintHeld: !1
               });
-              const Qb = null === (Lb = (0, Ab.i)()) || void 0 === Lb ? void 0 : Lb.OE.dHb();
-              (null === Qb || void 0 === Qb ? void 0 : Qb.gamepad) === bb && (Qb.gamepad = null)
+              const gx = null === (px = (0, kx.g)()) || void 0 === px ? void 0 : px.ZH.mPx();
+              (null === gx || void 0 === gx ? void 0 : gx.gamepad) === xx && (gx.gamepad = null)
             },
             uninstall: () => {},
-            deviceChanged: bb => {
-              const Lb = (0, Ab.i)(),
-                Qb = null === Lb || void 0 === Lb ? void 0 : Lb.OE.dHb();
-              "touch" === bb ? ((0, kb.i)(!1), null !== Qb && void 0 !== Qb && Qb.padSneakToggled && (Qb.padSneakToggled = !1, Qb.isTouchscreen && !Qb.gamepad && Lb.OE.zHb(Lb.i_).setCrouching(!!Lb.dJ.canCrouch && Qb.touchCrouch))) : "gamepad" === bb && Qb && (0, kb.i)(ab(Qb))
+            deviceChanged: xx => {
+              const px = (0, kx.g)(),
+                gx = null === px || void 0 === px ? void 0 : px.ZH.mPx();
+              "touch" === xx ? ((0, Ix.g)(!1), null !== gx && void 0 !== gx && gx.padSneakToggled && (gx.padSneakToggled = !1, gx.isTouchscreen && !gx.gamepad && px.ZH.YPx(px.rM).setCrouching(!!px.lL.canCrouch && gx.touchCrouch))) : "gamepad" === xx && gx && (0, Ix.g)(vx(gx))
             },
             hasPlayer: () => {
-              var bb;
-              return !(null === (bb = (0, Ab.i)()) || void 0 === bb || !bb.i_)
+              var xx;
+              return !(null === (xx = (0, kx.g)()) || void 0 === xx || !xx.rM)
             },
             isPlayerDead: () => {
-              var bb;
-              const Lb = (0, Ab.i)();
-              return !1 === (null === (bb = Lb.OE.WHb(Lb.i_)) || void 0 === bb ? void 0 : bb.isAlive)
+              var xx;
+              const px = (0, kx.g)();
+              return !1 === (null === (xx = px.ZH.VPx(px.rM)) || void 0 === xx ? void 0 : xx.isAlive)
             },
             isReplayMode: () => {
-              var bb, Lb;
-              return !(null === (bb = (0, Ab.e)()) || void 0 === bb || null === (Lb = bb.client) || void 0 === Lb || !Lb.isReplayMode())
+              var xx, px;
+              return !(null === (xx = (0, kx.c)()) || void 0 === xx || null === (px = xx.client) || void 0 === px || !px.isReplayMode())
             },
             isFreeCameraOn: () => {
-              var bb, Lb, Qb;
-              return !(null === (bb = (0, Ab.e)()) || void 0 === bb || null === (Lb = bb.client) || void 0 === Lb || null === (Qb = Lb.freeCameraController) || void 0 === Qb || !Qb.isEnabled())
+              var xx, px, gx;
+              return !(null === (xx = (0, kx.c)()) || void 0 === xx || null === (px = xx.client) || void 0 === px || null === (gx = px.freeCameraController) || void 0 === gx || !gx.isEnabled())
             },
-            targetsBlock: () => !!(0, Ab.i)().PVb,
+            targetsBlock: () => !!(0, kx.g)().nZx,
             selectedSlotEmpty: () => {
-              var bb;
-              const Lb = (0, Ab.i)();
-              return !(null !== (bb = Lb.OE.gHb(Lb.i_)) && void 0 !== bb && bb.getItemAtSelectedSlot())
+              var xx;
+              const px = (0, kx.g)();
+              return !(null !== (xx = px.ZH.hPx(px.rM)) && void 0 !== xx && xx.getItemAtSelectedSlot())
             },
             pickBlockAllowed: () => {
-              const bb = (0, Ab.i)().dJ;
-              return !!bb.creative && !!bb.canPickBlocks
+              const xx = (0, kx.g)().lL;
+              return !!xx.creative && !!xx.canPickBlocks
             },
-            zoomAllowed: () => !!(0, Ab.i)().dJ.canUseZoomKey,
-            scrollHotbar: bb => {
-              mb.i.YF("ScrollInventorySlot", bb)
+            zoomAllowed: () => !!(0, kx.g)().lL.canUseZoomKey,
+            scrollHotbar: xx => {
+              zx.m.Ak("ScrollInventorySlot", xx)
             },
-            hasFullInventory: () => (0, fb.d)((0, Ab.i)()),
-            hasLobbyTab: () => (0, ib.d)((0, Ab.i)().dJ),
+            hasFullInventory: () => (0, fx.d)((0, kx.g)()),
+            hasLobbyTab: () => (0, cx.e)((0, kx.g)().lL),
             contextActionInputs: () => {
-              var bb, Lb, Qb, Yb;
-              const Vb = (0, Ab.i)();
+              var xx, px, gx, Zx;
+              const Px = (0, kx.g)();
               return {
-                holdingGun: !(null === (bb = Vb.OE.DHb(Vb.i_)) || void 0 === bb || null === (Lb = bb.TE) || void 0 === Lb || !Lb.isGun()),
-                customButtons: null !== (Qb = Vb.dJ.customButtons) && void 0 !== Qb ? Qb : null,
-                touchscreenActionButton: null !== (Yb = Vb.dJ.touchscreenActionButton) && void 0 !== Yb ? Yb : null
+                holdingGun: !(null === (xx = Px.ZH.MPx(Px.rM)) || void 0 === xx || null === (px = xx.WC) || void 0 === px || !px.isGun()),
+                customButtons: null !== (gx = Px.lL.customButtons) && void 0 !== gx ? gx : null,
+                touchscreenActionButton: null !== (Zx = Px.lL.touchscreenActionButton) && void 0 !== Zx ? Zx : null
               }
             },
-            pressTouchButton: bb => {
-              (0, rb.sendColyMessage)(Vb.dk, bb)
+            pressTouchButton: xx => {
+              (0, Fx.sendColyMessage)(Px.Lj, xx)
             }
           }
         })()),
-        Lb = (0, Yb.e)(),
-        Qb = null,
-        Hb = null;
+        px = (0, Zx.c)(),
+        gx = null,
+        Ux = null;
       return () => {
-        bb(), Lb(), null === Qb || void 0 === Qb || Qb(), null === Hb || void 0 === Hb || Hb()
+        xx(), px(), null === gx || void 0 === gx || gx(), null === Ux || void 0 === Ux || Ux()
       }
     }
   },
-  40235: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Yb,
-      d: () => Vb,
-      h: () => Gb,
-      i: () => Xb,
-      l: () => rb,
-      n: () => kb,
-      o: () => wb,
-      q: () => mb,
-      r: () => ib,
-      s: () => Ab,
-      w: () => fb,
-      x: () => Fb
+  40247: (xx, px, gx) => {
+    gx.d(px, {
+      A: () => cx,
+      C: () => kx,
+      G: () => fx,
+      H: () => sx,
+      d: () => Zx,
+      g: () => Px,
+      k: () => Nx,
+      l: () => wx,
+      o: () => Fx,
+      r: () => Ix,
+      u: () => ax,
+      y: () => zx
     });
-    const Yb = Math.PI / 2 - .001,
-      Vb = .0066 * Math.PI / 180,
-      Hb = 2 * Math.PI,
-      Sb = 1e-9;
+    const Zx = Math.PI / 2 - .001,
+      Px = .0066 * Math.PI / 180,
+      Ux = 2 * Math.PI,
+      bx = 1e-9;
 
-    function rb(bb, Lb) {
-      Lb.heading = bb.heading, Lb.pitch = bb.pitch
+    function Fx(xx, px) {
+      px.heading = xx.heading, px.pitch = xx.pitch
     }
 
-    function fb(bb, Lb) {
-      const Qb = Lb - bb;
-      return Qb - Hb * Math.floor((Qb + Math.PI) / Hb)
+    function fx(xx, px) {
+      const gx = px - xx;
+      return gx - Ux * Math.floor((gx + Math.PI) / Ux)
     }
 
-    function mb(bb, Lb, Qb) {
-      return bb + fb(bb, Lb) * Qb
+    function zx(xx, px, gx) {
+      return xx + fx(xx, px) * gx
     }
 
-    function Ab(bb) {
-      if (!Number.isFinite(bb)) return bb;
-      const Lb = bb - Hb * Math.floor(bb / Hb);
-      return Lb < Hb ? Lb : 0
+    function kx(xx) {
+      if (!Number.isFinite(xx)) return xx;
+      const px = xx - Ux * Math.floor(xx / Ux);
+      return px < Ux ? px : 0
     }
 
-    function Fb(bb, Lb) {
-      return bb + fb(bb, Lb)
+    function sx(xx, px) {
+      return xx + fx(xx, px)
     }
 
-    function wb(bb) {
-      return bb < .5 ? 4 * bb * bb * bb : 1 - (-2 * bb + 2) ** 3 / 2
+    function ax(xx) {
+      return xx < .5 ? 4 * xx * xx * xx : 1 - (-2 * xx + 2) ** 3 / 2
     }
 
-    function Xb(bb) {
-      return Math.max(-Yb, Math.min(Yb, bb))
+    function wx(xx) {
+      return Math.max(-Zx, Math.min(Zx, xx))
     }
 
-    function Gb(bb, Lb, Qb) {
-      const Yb = Math.cos(Lb);
-      return Qb[0] = Yb * Math.sin(bb), Qb[1] = -Math.sin(Lb), Qb[2] = Yb * Math.cos(bb), Qb
+    function Nx(xx, px, gx) {
+      const Zx = Math.cos(px);
+      return gx[0] = Zx * Math.sin(xx), gx[1] = -Math.sin(px), gx[2] = Zx * Math.cos(xx), gx
     }
 
-    function Tb(bb, Lb, Qb, Yb) {
-      const Vb = Math.sqrt(bb * bb + Qb * Qb);
-      return Vb < Sb && Math.abs(Lb) < Sb || (Vb >= Sb && (Yb.heading = Math.atan2(bb, Qb)), Yb.pitch = Xb(Math.atan2(-Lb, Vb) + 0)), Yb
+    function lx(xx, px, gx, Zx) {
+      const Px = Math.sqrt(xx * xx + gx * gx);
+      return Px < bx && Math.abs(px) < bx || (Px >= bx && (Zx.heading = Math.atan2(xx, gx)), Zx.pitch = wx(Math.atan2(-px, Px) + 0)), Zx
     }
 
-    function kb(bb, Lb) {
-      return Tb(bb[0], bb[1], bb[2], Lb)
+    function Ix(xx, px) {
+      return lx(xx[0], xx[1], xx[2], px)
     }
 
-    function ib(bb, Lb, Qb) {
-      return Tb(Lb[0] - bb[0], Lb[1] - bb[1], Lb[2] - bb[2], Qb)
+    function cx(xx, px, gx) {
+      return lx(px[0] - xx[0], px[1] - xx[1], px[2] - xx[2], gx)
     }
   },
-  39942: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => fb
+  39953: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => fx
     });
-    var Yb = Qb(430),
-      Vb = Qb(23),
-      Hb = Qb(39945),
-      Sb = Qb(2025),
-      rb = Qb(2383);
+    var Zx = gx(475),
+      Px = gx(24),
+      Ux = gx(39961),
+      bx = gx(1980),
+      Fx = gx(2378);
 
-    function fb(bb, Lb) {
-      var Qb, fb, mb;
-      if (!Vb.c.get("isKeydownEnabled") || bb.repeat) return;
-      const Ab = bb.code;
-      "Escape" === bb.key ? (0, Sb.g)(bb) : null !== (Qb = rb.p.OpenSettings) && void 0 !== Qb && Qb.includes(Ab) ? (0, Sb.D)(bb, Yb.p.SETTINGS) : null !== (fb = rb.p.OpenCharacterCustomization) && void 0 !== fb && fb.includes(Ab) ? (0, Hb.e)() || (0, Sb.D)(bb, Yb.p.CUSTOMISATION, Lb()) : null !== (mb = rb.p.ShowDebugOverlay) && void 0 !== mb && mb.includes(Ab) && Vb.c.set({
-        showDebugOverlay: !Vb.c.get("showDebugOverlay")
+    function fx(xx, px) {
+      var gx, fx, zx;
+      if (!Px.e.get("isKeydownEnabled") || xx.repeat) return;
+      const kx = xx.code;
+      "Escape" === xx.key ? (0, bx.j)(xx) : null !== (gx = Fx.r.OpenSettings) && void 0 !== gx && gx.includes(kx) ? (0, bx.N)(xx, Zx.k.SETTINGS) : null !== (fx = Fx.r.OpenCharacterCustomization) && void 0 !== fx && fx.includes(kx) ? (0, Ux.d)() || (0, bx.N)(xx, Zx.k.CUSTOMISATION, px()) : null !== (zx = Fx.r.ShowDebugOverlay) && void 0 !== zx && zx.includes(kx) && Px.e.set({
+        showDebugOverlay: !Px.e.get("showDebugOverlay")
       })
     }
   },
-  40346: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Xb,
-      f: () => wb,
-      h: () => Ab,
-      j: () => Fb
+  40366: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => wx,
+      g: () => ax,
+      h: () => kx,
+      l: () => sx
     });
-    const Yb = "Plugin|SeasonPass|RewardsCredited",
-      Vb = 40;
-    var Hb = Qb(11500),
-      Sb = Qb(40351),
-      rb = Qb(4e3),
-      fb = Qb(30);
-    let mb = null;
+    const Zx = "Plugin|SeasonPass|RewardsCredited",
+      Px = 40;
+    var Ux = gx(11651),
+      bx = gx(40375),
+      Fx = gx(4031),
+      fx = gx(32);
+    let zx = null;
 
-    function Ab(bb) {
-      mb = bb
+    function kx(xx) {
+      zx = xx
     }
 
-    function Fb() {
-      const bb = mb;
-      return mb = null, bb
+    function sx() {
+      const xx = zx;
+      return zx = null, xx
     }
 
-    function wb(bb) {
-      return "refetchCode" === bb || "devDownloadJson" === bb || bb.startsWith("Plugin")
+    function ax(xx) {
+      return "refetchCode" === xx || "devDownloadJson" === xx || xx.startsWith("Plugin")
     }
 
-    function Xb(bb, Lb) {
-      if ("refetchCode" !== bb)
-        if ("Plugin|WorldBuilder|WorldLinked" !== bb)
-          if ("Plugin|MobAiPlugin|ShowPetUi" !== bb)
-            if (bb !== Sb.h)
-              if (bb !== Yb)
-                if (bb !== Hb.g) Promise.all([Qb.e(134), Qb.e(135), Qb.e(130), Qb.e(131), Qb.e(279)]).then((() => Qb(57128))).then((Qb => {
+    function wx(xx, px) {
+      if ("refetchCode" !== xx)
+        if ("Plugin|WorldBuilder|WorldLinked" !== xx)
+          if ("Plugin|MobAiPlugin|ShowPetUi" !== xx)
+            if (xx !== bx.i)
+              if (xx !== Zx)
+                if (xx !== Ux.f) Promise.all([gx.e(134), gx.e(135), gx.e(130), gx.e(131), gx.e(279)]).then((() => gx(56933))).then((gx => {
                   let {
-                    runClientGameMessage: Yb
-                  } = Qb;
-                  Yb(bb, Lb)
-                })).catch((Lb => {
-                  console.error(`Game message ${bb} failed`, Lb)
+                    runClientGameMessage: Zx
+                  } = gx;
+                  Zx(xx, px)
+                })).catch((px => {
+                  console.error(`Game message ${xx} failed`, px)
                 }));
                 else {
-                  const Yb = (0, Hb.b)(Lb);
-                  if (null === Yb) return;
-                  Qb.e(225).then((() => Qb(11496))).then((bb => {
+                  const Zx = (0, Ux.b)(px);
+                  if (null === Zx) return;
+                  gx.e(225).then((() => gx(11645))).then((xx => {
                     let {
-                      openRankBenefitPopup: Lb
-                    } = bb;
-                    Lb(Yb)
-                  })).catch((Lb => {
-                    console.error(`Game message ${bb} failed`, Lb)
+                      openRankBenefitPopup: px
+                    } = xx;
+                    px(Zx)
+                  })).catch((px => {
+                    console.error(`Game message ${xx} failed`, px)
                   }))
                 }
       else {
-        const Yb = function(bb) {
-          if (!Array.isArray(bb)) return null;
-          const Lb = bb.filter((bb => "string" === typeof(null === bb || void 0 === bb ? void 0 : bb.name) && "number" === typeof(null === bb || void 0 === bb ? void 0 : bb.amount))).slice(0, Vb).map((bb => {
+        const Zx = function(xx) {
+          if (!Array.isArray(xx)) return null;
+          const px = xx.filter((xx => "string" === typeof(null === xx || void 0 === xx ? void 0 : xx.name) && "number" === typeof(null === xx || void 0 === xx ? void 0 : xx.amount))).slice(0, Px).map((xx => {
             let {
-              name: Lb,
-              amount: Qb
-            } = bb;
+              name: px,
+              amount: gx
+            } = xx;
             return {
-              name: Lb,
-              amount: Qb
+              name: px,
+              amount: gx
             }
           }));
-          return Lb.length > 0 ? Lb : null
-        }(Lb);
-        if (null === Yb) return;
-        Qb.e(662).then((() => Qb(57120))).then((bb => {
+          return px.length > 0 ? px : null
+        }(px);
+        if (null === Zx) return;
+        gx.e(662).then((() => gx(56929))).then((xx => {
           let {
-            openSeasonPassRewardsCreditedPopup: Lb
-          } = bb;
-          Lb(Yb)
-        })).catch((Lb => {
-          console.error(`Game message ${bb} failed`, Lb)
+            openSeasonPassRewardsCreditedPopup: px
+          } = xx;
+          px(Zx)
+        })).catch((px => {
+          console.error(`Game message ${xx} failed`, px)
         }))
-      } else(0, rb.c)() && Promise.all([Qb.e(283), Qb.e(344), Qb.e(253)]).then((() => Qb(45032))).then((bb => {
+      } else(0, Fx.c)() && Promise.all([gx.e(283), gx.e(344), gx.e(253)]).then((() => gx(44991))).then((xx => {
         let {
-          achievementClientState: Qb
-        } = bb;
-        Qb.applyServerMessage(Lb)
-      })).catch((bb => {
-        console.error("Achievements message failed", bb)
+          achievementClientState: gx
+        } = xx;
+        gx.applyServerMessage(px)
+      })).catch((xx => {
+        console.error("Achievements message failed", xx)
       }));
-      else fb.i.YF("showPetUi", Lb);
-      else fb.i.YF("WorldLinkedSchematic", Lb);
-      else fb.i.YF("refetchCode")
+      else fx.m.Ak("showPetUi", px);
+      else fx.m.Ak("WorldLinkedSchematic", px);
+      else fx.m.Ak("refetchCode")
     }
   },
-  40351: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      h: () => Yb,
-      l: () => rb
+  40375: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Px,
+      i: () => Zx,
+      j: () => Fx
     });
-    const Yb = "Plugin|Achievements",
-      Vb = 8,
-      Hb = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const Zx = "Plugin|Achievements",
+      Px = 8,
+      Ux = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function Sb(bb) {
-      return "object" === typeof bb && null !== bb && !Array.isArray(bb)
+    function bx(xx) {
+      return "object" === typeof xx && null !== xx && !Array.isArray(xx)
     }
 
-    function rb(bb) {
-      return Sb(bb) && Hb.includes(bb.achKind) ? bb : (console.warn("Ignored a malformed achievements message"), null)
+    function Fx(xx) {
+      return bx(xx) && Ux.includes(xx.achKind) ? xx : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  11500: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => fb,
-      e: () => Sb,
-      g: () => Yb
+  11651: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => fx,
+      e: () => bx,
+      f: () => Zx
     });
-    const Yb = "Plugin|RankBenefits|Popup",
-      Vb = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      Hb = 32,
-      Sb = 4e3,
-      rb = 200;
+    const Zx = "Plugin|RankBenefits|Popup",
+      Px = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      Ux = 32,
+      bx = 4e3,
+      Fx = 200;
 
-    function fb(bb) {
-      if ("object" !== typeof bb || null === bb) return null;
+    function fx(xx) {
+      if ("object" !== typeof xx || null === xx) return null;
       const {
-        benefit: Lb,
-        titleKey: Qb,
-        textKey: Yb,
-        params: Sb,
-        lapsed: fb,
-        textKeyNoPurchase: mb,
-        details: Ab,
-        noteKey: Fb,
-        onlyWhereSold: wb,
-        limitLine: Xb
-      } = bb;
-      if (Gb = Lb, !Vb.includes(Gb) || "string" !== typeof Qb || "string" !== typeof Yb || "boolean" !== typeof fb) return null;
-      var Gb;
-      const Tb = {};
-      if ("object" === typeof Sb && null !== Sb)
-        for (const [Vb, Hb] of Object.entries(Sb)) "string" !== typeof Hb && "number" !== typeof Hb || (Tb[Vb] = Hb);
-      const kb = Array.isArray(Ab) ? Ab.filter((bb => "string" === typeof bb)).slice(0, Hb) : [];
+        benefit: px,
+        titleKey: gx,
+        textKey: Zx,
+        params: bx,
+        lapsed: fx,
+        textKeyNoPurchase: zx,
+        details: kx,
+        noteKey: sx,
+        onlyWhereSold: ax,
+        limitLine: wx
+      } = xx;
+      if (Nx = px, !Px.includes(Nx) || "string" !== typeof gx || "string" !== typeof Zx || "boolean" !== typeof fx) return null;
+      var Nx;
+      const lx = {};
+      if ("object" === typeof bx && null !== bx)
+        for (const [Px, Ux] of Object.entries(bx)) "string" !== typeof Ux && "number" !== typeof Ux || (lx[Px] = Ux);
+      const Ix = Array.isArray(kx) ? kx.filter((xx => "string" === typeof xx)).slice(0, Ux) : [];
       return {
-        benefit: Lb,
-        titleKey: Qb,
-        textKey: Yb,
-        params: Tb,
-        lapsed: fb,
-        ..."string" === typeof mb ? {
-          textKeyNoPurchase: mb
+        benefit: px,
+        titleKey: gx,
+        textKey: Zx,
+        params: lx,
+        lapsed: fx,
+        ..."string" === typeof zx ? {
+          textKeyNoPurchase: zx
         } : {},
-        ...kb.length > 0 ? {
-          details: kb
+        ...Ix.length > 0 ? {
+          details: Ix
         } : {},
-        ..."string" === typeof Fb ? {
-          noteKey: Fb
+        ..."string" === typeof sx ? {
+          noteKey: sx
         } : {},
-        ...!0 === wb ? {
-          onlyWhereSold: wb
+        ...!0 === ax ? {
+          onlyWhereSold: ax
         } : {},
-        ..."string" === typeof Xb && "" !== Xb ? {
-          limitLine: Xb.slice(0, rb)
+        ..."string" === typeof wx && "" !== wx ? {
+          limitLine: wx.slice(0, Fx)
         } : {}
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

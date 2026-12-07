@@ -1,167 +1,167 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  36990: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => rb,
-      g: () => Hb,
-      j: () => Vb
+  37102: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Fx,
+      e: () => Ux,
+      f: () => Px
     });
-    let Yb = "/";
+    let Zx = "/";
 
-    function Vb(bb) {
-      Yb = bb
+    function Px(xx) {
+      Zx = xx
     }
 
-    function Hb() {
-      return Yb
+    function Ux() {
+      return Zx
     }
-    let Sb = !1;
-    async function rb(bb, Lb) {
-      if (!Sb) {
-        Sb = !0;
+    let bx = !1;
+    async function Fx(xx, px) {
+      if (!bx) {
+        bx = !0;
         try {
           const [{
-            reloadBloxd: Yb
+            reloadBloxd: Zx
           }, {
-            NotificationProvider: Vb
-          }] = await Promise.all([Promise.resolve().then((() => Qb(2169))), Promise.resolve().then((() => Qb(1694)))]);
-          if (!bb || !0 === await Vb.showPromptPopup({
+            NotificationProvider: Px
+          }] = await Promise.all([Promise.resolve().then((() => gx(2157))), Promise.resolve().then((() => gx(1648)))]);
+          if (!xx || !0 === await Px.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Yb(Lb)
-        } catch (Yb) {
-          console.error("Leaving the replay failed", Yb)
+            }).getResult()) return void Zx(px)
+        } catch (Zx) {
+          console.error("Leaving the replay failed", Zx)
         }
-        Sb = !1
+        bx = !1
       }
     }
   },
-  44911: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Ab,
-      h: () => Sb,
-      j: () => fb,
-      n: () => Hb,
-      p: () => rb,
-      q: () => mb
+  44844: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => kx,
+      h: () => bx,
+      j: () => fx,
+      m: () => Ux,
+      o: () => Fx,
+      s: () => zx
     });
-    let Yb = null,
-      Vb = null;
+    let Zx = null,
+      Px = null;
 
-    function Hb(bb, Lb) {
-      return Yb = bb, Vb = null, rb(Lb), () => {
-        Yb === bb && (Yb = null, Vb = null)
+    function Ux(xx, px) {
+      return Zx = xx, Px = null, Fx(px), () => {
+        Zx === xx && (Zx = null, Px = null)
       }
     }
 
-    function Sb() {
-      return null === Vb ? null : {
-        ...Vb
+    function bx() {
+      return null === Px ? null : {
+        ...Px
       }
     }
 
-    function rb(bb) {
-      var Lb;
-      null !== (Lb = Yb) && void 0 !== Lb && Lb(bb) && (Vb = {
-        ...bb
+    function Fx(xx) {
+      var px;
+      null !== (px = Zx) && void 0 !== px && px(xx) && (Px = {
+        ...xx
       })
     }
 
-    function fb() {
-      return "undefined" === typeof location ? null : function(bb) {
-        const Lb = new URLSearchParams(bb).get("renderDistanceMax");
-        if (null === Lb || !/^\d{1,2}$/.test(Lb)) return null;
-        const Qb = Number(Lb);
-        return Qb >= 1 && Qb <= 64 ? Qb : null
+    function fx() {
+      return "undefined" === typeof location ? null : function(xx) {
+        const px = new URLSearchParams(xx).get("renderDistanceMax");
+        if (null === px || !/^\d{1,2}$/.test(px)) return null;
+        const gx = Number(px);
+        return gx >= 1 && gx <= 64 ? gx : null
       }(location.search)
     }
 
-    function mb(bb, Lb) {
-      return null === Lb ? bb : {
-        horizontal: Math.min(bb.horizontal, Lb),
-        vertical: bb.vertical
+    function zx(xx, px) {
+      return null === px ? xx : {
+        horizontal: Math.min(xx.horizontal, px),
+        vertical: xx.vertical
       }
     }
 
-    function Ab(bb, Lb) {
-      return null === Lb ? bb : mb(null !== bb && void 0 !== bb ? bb : {
+    function kx(xx, px) {
+      return null === px ? xx : zx(null !== xx && void 0 !== xx ? xx : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Lb)
+      }, px)
     }
   },
-  44923: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Vb,
-      g: () => Hb
+  44865: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Px,
+      f: () => Ux
     });
-    let Yb = null;
+    let Zx = null;
 
-    function Vb(bb, Lb) {
-      Yb = {
-        conn: bb,
-        reason: Lb
+    function Px(xx, px) {
+      Zx = {
+        conn: xx,
+        reason: px
       }
     }
 
-    function Hb(bb) {
-      var Lb;
-      const Qb = (null === (Lb = Yb) || void 0 === Lb ? void 0 : Lb.conn) === bb ? Yb.reason : null;
-      return Yb = null, Qb
+    function Ux(xx) {
+      var px;
+      const gx = (null === (px = Zx) || void 0 === px ? void 0 : px.conn) === xx ? Zx.reason : null;
+      return Zx = null, gx
     }
   },
-  39298: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Ab,
-      f: () => fb,
-      j: () => rb,
-      l: () => mb
+  39396: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => kx,
+      f: () => fx,
+      h: () => Fx,
+      k: () => zx
     });
-    var Yb = Qb(2429);
-    let Vb = null,
-      Hb = 0;
-    const Sb = new Set;
+    var Zx = gx(2414);
+    let Px = null,
+      Ux = 0;
+    const bx = new Set;
 
-    function rb() {
-      return Vb
+    function Fx() {
+      return Px
     }
 
-    function fb() {
-      return Hb
+    function fx() {
+      return Ux
     }
 
-    function mb(bb) {
-      Vb = bb, Hb++, (0, Yb.c)();
-      for (const Lb of Sb) Lb()
+    function zx(xx) {
+      Px = xx, Ux++, (0, Zx.b)();
+      for (const px of bx) px()
     }
 
-    function Ab(bb) {
-      Sb.add(bb)
+    function kx(xx) {
+      bx.add(xx)
     }
   },
-  44963: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Hb,
-      h: () => Vb
+  44917: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Ux,
+      f: () => Px
     });
-    let Yb = {
+    let Zx = {
       fire: () => {},
       close: () => {}
     };
 
-    function Vb(bb) {
-      Yb = bb
+    function Px(xx) {
+      Zx = xx
     }
 
-    function Hb() {
-      return Yb
+    function Ux() {
+      return Zx
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

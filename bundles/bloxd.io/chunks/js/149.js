@@ -1,167 +1,167 @@
 export const id = 149;
 export const ids = [149];
 export const modules = {
-  40041: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => fb,
-      f: () => rb,
-      j: () => Sb
+  40068: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => fx,
+      h: () => Fx,
+      j: () => bx
     });
-    var Yb = Qb(2169);
-    let Vb = !1;
-    const Hb = [];
+    var Zx = gx(2157);
+    let Px = !1;
+    const Ux = [];
 
-    function Sb(bb) {
-      if (bb !== Vb) {
-        Vb = bb;
-        for (const bb of Hb) bb()
+    function bx(xx) {
+      if (xx !== Px) {
+        Px = xx;
+        for (const xx of Ux) xx()
       }
     }
 
-    function rb(bb) {
-      Hb.push(bb)
+    function Fx(xx) {
+      Ux.push(xx)
     }
 
-    function fb() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return Vb || (0, Yb.isTextEntry)(bb)
+    function fx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return Px || (0, Zx.isTextEntry)(xx)
     }
   },
-  10932: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Sb,
-      f: () => Hb
+  11095: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => bx,
+      d: () => Ux
     });
-    var Yb = Qb(2395);
-    const Vb = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      Hb = bb => "string" === typeof bb.icon && "" !== bb.icon && "string" === typeof bb.keycode && Vb.test(bb.keycode),
-      Sb = bb => "Space" === bb ? "_" : Yb.i[bb]
+    var Zx = gx(2386);
+    const Px = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      Ux = xx => "string" === typeof xx.icon && "" !== xx.icon && "string" === typeof xx.keycode && Px.test(xx.keycode),
+      bx = xx => "Space" === xx ? "_" : Zx.h[xx]
   },
-  39945: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Hb,
-      g: () => Sb,
-      j: () => rb
+  39961: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Ux,
+      g: () => bx,
+      i: () => Fx
     });
-    let Yb = !1;
-    const Vb = [];
+    let Zx = !1;
+    const Px = [];
 
-    function Hb() {
-      return Yb
+    function Ux() {
+      return Zx
     }
 
-    function Sb(bb) {
-      if (Yb === bb) return !1;
-      Yb = bb;
-      for (const Lb of Vb) Lb();
+    function bx(xx) {
+      if (Zx === xx) return !1;
+      Zx = xx;
+      for (const px of Px) px();
       return !0
     }
 
-    function rb(bb) {
-      Vb.push(bb)
+    function Fx(xx) {
+      Px.push(xx)
     }
   },
-  43672: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Yb
+  43680: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Zx
     });
-    class Yb {
-      constructor(bb) {
-        this.events = bb, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class Zx {
+      constructor(xx) {
+        this.events = xx, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(bb, Lb) {
-        if (null === bb) return this.recent.length = 0, void this.endEpisode(Lb);
-        if (this.sampleSum += bb, this.sampleCount++, this.recent.push(bb), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, bb), this.episode.sum += bb, this.episode.count++), this.recent.length < 5) return;
-        const Qb = function(bb) {
-          let Lb = 0;
-          for (const Qb of bb) Lb += Qb;
-          return Lb / bb.length
+      addSample(xx, px) {
+        if (null === xx) return this.recent.length = 0, void this.endEpisode(px);
+        if (this.sampleSum += xx, this.sampleCount++, this.recent.push(xx), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, xx), this.episode.sum += xx, this.episode.count++), this.recent.length < 5) return;
+        const gx = function(xx) {
+          let px = 0;
+          for (const gx of xx) px += gx;
+          return px / xx.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? Qb : Math.min(this.minWindowAvg, Qb), null === this.episode && Qb < 20 ? (this.episode = {
-          startedAtMs: Lb - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? gx : Math.min(this.minWindowAvg, gx), null === this.episode && gx < 20 ? (this.episode = {
+          startedAtMs: px - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * Qb,
+          sum: 5 * gx,
           count: 5
-        }, this.events.onEpisodeStarted(Qb)) : null !== this.episode && Qb >= 25 && this.endEpisode(Lb)
+        }, this.events.onEpisodeStarted(gx)) : null !== this.episode && gx >= 25 && this.endEpisode(px)
       }
-      endEpisode(bb) {
+      endEpisode(xx) {
         if (null === this.episode) return;
         const {
-          startedAtMs: Lb,
-          minFps: Qb,
-          sum: Yb,
-          count: Vb
+          startedAtMs: px,
+          minFps: gx,
+          sum: Zx,
+          count: Px
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: Lb,
-          durationMs: bb - Lb,
-          minFps: Hb(Qb),
-          avgFps: Hb(Yb / Vb)
+          startedAtMs: px,
+          durationMs: xx - px,
+          minFps: Ux(gx),
+          avgFps: Ux(Zx / Px)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: Vb(this.minWindowAvg),
-          fps_avg_bucket: Vb(this.sampleSum / this.sampleCount)
+          fps_min_bucket: Px(this.minWindowAvg),
+          fps_avg_bucket: Px(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function Vb(bb) {
-      return bb < 15 ? "<15" : bb < 30 ? "15-30" : bb < 50 ? "30-50" : "50+"
+    function Px(xx) {
+      return xx < 15 ? "<15" : xx < 30 ? "15-30" : xx < 50 ? "30-50" : "50+"
     }
 
-    function Hb(bb) {
-      return Math.round(10 * bb) / 10
+    function Ux(xx) {
+      return Math.round(10 * xx) / 10
     }
   },
-  43654: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Vb
+  43661: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Px
     });
-    var Yb = Qb(1602);
+    var Zx = gx(1555);
 
-    function Vb(bb) {
-      if ("error" === bb.type) {
+    function Px(xx) {
+      if ("error" === xx.type) {
         const {
-          error: Lb,
-          filename: Qb
-        } = bb;
-        return Lb instanceof Error && (Qb.startsWith(window.location.origin) || Qb.startsWith("wasm://"))
+          error: px,
+          filename: gx
+        } = xx;
+        return px instanceof Error && (gx.startsWith(window.location.origin) || gx.startsWith("wasm://"))
       }
-      const Lb = bb.reason;
-      if (Lb instanceof Error) {
-        var Qb;
-        const bb = `${Lb.name}: ${Lb.message}`;
-        return !(0, Yb.p)(null !== (Qb = Lb.stack) && void 0 !== Qb ? Qb : "") && !(0, Yb.l)(bb) && !(0, Yb.n)(bb)
+      const px = xx.reason;
+      if (px instanceof Error) {
+        var gx;
+        const xx = `${px.name}: ${px.message}`;
+        return !(0, Zx.u)(null !== (gx = px.stack) && void 0 !== gx ? gx : "") && !(0, Zx.n)(xx) && !(0, Zx.q)(xx)
       }
-      return "string" === typeof Lb && !(0, Yb.l)(Lb)
+      return "string" === typeof px && !(0, Zx.n)(px)
     }
   },
-  43662: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => ob
+  43666: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Xx
     });
-    var Yb = Qb(23),
-      Vb = Qb(2454),
-      Hb = Qb(39945),
-      Sb = Qb(30),
-      rb = Qb(2025),
-      fb = Qb(43360),
-      mb = Qb(40041),
-      Ab = Qb(10932),
-      Fb = Qb(2087),
-      wb = Qb(40031),
-      Xb = Qb(2962),
-      Gb = Qb(43668),
-      Tb = Qb(2383),
-      kb = Qb(40),
-      ib = Qb(43589),
-      ab = Qb(8518),
-      lb = Qb(4793),
-      Nb = Qb(2390);
-    const sb = [...Object.values(Nb.j).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      xb = {
+    var Zx = gx(24),
+      Px = gx(2431),
+      Ux = gx(39961),
+      bx = gx(32),
+      Fx = gx(1980),
+      fx = gx(43407),
+      zx = gx(40068),
+      kx = gx(11095),
+      sx = gx(2064),
+      ax = gx(40056),
+      wx = gx(3009),
+      Nx = gx(43670),
+      lx = gx(2378),
+      Ix = gx(47),
+      cx = gx(43614),
+      vx = gx(8598),
+      dx = gx(4824),
+      Yx = gx(2383);
+    const qx = [...Object.values(Yx.g).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      hx = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -173,34 +173,34 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    const zb = [
+    const nx = [
       [1, "Mouse1"],
       [4, "Mouse2"],
       [2, "Mouse3"],
       [8, "Mouse4"],
       [16, "Mouse5"]
     ];
-    class Pb {
-      constructor(bb) {
-        this.source = bb, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.zA = new Uint8Array(ab.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, bb.onBindingsChanged((() => {
+    class ox {
+      constructor(xx) {
+        this.source = xx, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.vk = new Uint8Array(vx.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, xx.onBindingsChanged((() => {
           this.keyTable = null
-        })), bb.onPlayStateChanged((() => {
+        })), xx.onPlayStateChanged((() => {
           this.playStateChanged()
         }))
       }
-      onKey(bb) {
-        return Jb(this.keyListeners, bb)
+      onKey(xx) {
+        return Tx(this.keyListeners, xx)
       }
-      onUnboundKey(bb) {
-        return this.onKey(((Lb, Qb, Yb, Vb, Hb, Sb) => {
-          Qb && Vb && !Yb && bb(Lb, Sb)
+      onUnboundKey(xx) {
+        return this.onKey(((px, gx, Zx, Px, Ux, bx) => {
+          gx && Px && !Zx && xx(px, bx)
         }))
       }
-      onActions(bb) {
-        return Jb(this.actionsListeners, bb)
+      onActions(xx) {
+        return Tx(this.actionsListeners, xx)
       }
-      onPointerLock(bb) {
-        return Jb(this.pointerLockListeners, bb)
+      onPointerLock(xx) {
+        return Tx(this.pointerLockListeners, xx)
       }
       getActionBits() {
         return this.actionBits
@@ -210,453 +210,453 @@ export const modules = {
       }
       isHeld() {
         if (0 !== this.actionBits) return !0;
-        const bb = this.source.now();
-        for (const [Lb, Qb] of this.pointersDown) {
-          if (bb - Qb < lb.j) return !0;
-          this.pointersDown.delete(Lb)
+        const xx = this.source.now();
+        for (const [px, gx] of this.pointersDown) {
+          if (xx - gx < dx.m) return !0;
+          this.pointersDown.delete(px)
         }
         return !1
       }
-      listen(bb, Lb) {
-        this.doc = Lb, this.typingTarget = Lb.activeElement, this.typing = this.source.isTyping(Lb.activeElement), this.pointerLocked = null !== Lb.pointerLockElement;
-        const Qb = {
+      listen(xx, px) {
+        this.doc = px, this.typingTarget = px.activeElement, this.typing = this.source.isTyping(px.activeElement), this.pointerLocked = null !== px.pointerLockElement;
+        const gx = {
           capture: !0,
           passive: !0
         };
-        bb.addEventListener("keydown", (bb => {
-          this.updateTyping(gb(bb)), bb.isComposing || this.typing || this.keyDown(bb.code, bb.altKey || bb.ctrlKey || bb.metaKey)
-        }), Qb), bb.addEventListener("keyup", (bb => {
-          this.typing || ("MetaLeft" === bb.code || "MetaRight" === bb.code ? this.releaseAll() : this.keyUp((0, ab.f)(bb.code)))
-        }), Qb);
-        const Yb = bb => {
-          if ("pointerdown" === bb.type ? this.pointersDown.set(bb.pointerId, this.source.now()) : "pointerup" === bb.type && this.pointersDown.delete(bb.pointerId), "mouse" === bb.pointerType && bb.isTrusted) {
-            const Lb = ("pointerdown" === bb.type || 0 !== this.gameButtons) && this.source.isOnGame(gb(bb));
-            this.setMouseButtons(bb.buttons, bb.altKey || bb.ctrlKey || bb.metaKey, Lb)
+        xx.addEventListener("keydown", (xx => {
+          this.updateTyping(Lx(xx)), xx.isComposing || this.typing || this.keyDown(xx.code, xx.altKey || xx.ctrlKey || xx.metaKey)
+        }), gx), xx.addEventListener("keyup", (xx => {
+          this.typing || ("MetaLeft" === xx.code || "MetaRight" === xx.code ? this.releaseAll() : this.keyUp((0, vx.f)(xx.code)))
+        }), gx);
+        const Zx = xx => {
+          if ("pointerdown" === xx.type ? this.pointersDown.set(xx.pointerId, this.source.now()) : "pointerup" === xx.type && this.pointersDown.delete(xx.pointerId), "mouse" === xx.pointerType && xx.isTrusted) {
+            const px = ("pointerdown" === xx.type || 0 !== this.gameButtons) && this.source.isOnGame(Lx(xx));
+            this.setMouseButtons(xx.buttons, xx.altKey || xx.ctrlKey || xx.metaKey, px)
           }
         };
-        bb.addEventListener("pointerdown", Yb, Qb), bb.addEventListener("pointermove", Yb, Qb), bb.addEventListener("pointerup", Yb, Qb), bb.addEventListener("pointercancel", (bb => {
-          this.pointersDown.delete(bb.pointerId)
-        }), Qb), bb.addEventListener("focusin", (bb => {
-          this.updateTyping(gb(bb))
-        }), Qb), bb.addEventListener("focusout", (bb => {
-          this.updateTyping(bb.relatedTarget)
-        }), Qb), bb.addEventListener("blur", (Lb => {
-          Lb.target === bb && this.releaseAll()
-        }), Qb), Lb.addEventListener("visibilitychange", (() => {
-          Lb.hidden && this.releaseAll()
-        })), Lb.addEventListener("pointerlockchange", (() => {
-          const bb = null !== Lb.pointerLockElement;
-          if (bb !== this.pointerLocked) {
-            this.pointerLocked = bb;
-            const Lb = this.source.now();
-            for (const Qb of this.pointerLockListeners) Qb(bb, Lb)
+        xx.addEventListener("pointerdown", Zx, gx), xx.addEventListener("pointermove", Zx, gx), xx.addEventListener("pointerup", Zx, gx), xx.addEventListener("pointercancel", (xx => {
+          this.pointersDown.delete(xx.pointerId)
+        }), gx), xx.addEventListener("focusin", (xx => {
+          this.updateTyping(Lx(xx))
+        }), gx), xx.addEventListener("focusout", (xx => {
+          this.updateTyping(xx.relatedTarget)
+        }), gx), xx.addEventListener("blur", (px => {
+          px.target === xx && this.releaseAll()
+        }), gx), px.addEventListener("visibilitychange", (() => {
+          px.hidden && this.releaseAll()
+        })), px.addEventListener("pointerlockchange", (() => {
+          const xx = null !== px.pointerLockElement;
+          if (xx !== this.pointerLocked) {
+            this.pointerLocked = xx;
+            const px = this.source.now();
+            for (const gx of this.pointerLockListeners) gx(xx, px)
           }
         }))
       }
-      keyDown(bb, Lb) {
-        const Qb = (0, ab.f)(bb);
-        if (0 === this.zA[Qb]) {
-          const bb = this.source.now();
-          this.press(Qb, Lb, bb) && this.updateActionBits(bb)
+      keyDown(xx, px) {
+        const gx = (0, vx.f)(xx);
+        if (0 === this.vk[gx]) {
+          const xx = this.source.now();
+          this.press(gx, px, xx) && this.updateActionBits(xx)
         }
       }
-      keyUp(bb) {
-        const Lb = this.source.now();
-        this.release(bb, Lb) && this.updateActionBits(Lb)
+      keyUp(xx) {
+        const px = this.source.now();
+        this.release(xx, px) && this.updateActionBits(px)
       }
-      setMouseButtons(bb, Lb, Qb) {
-        const Yb = bb ^ this.mouseButtons;
-        if (0 === Yb) return;
-        const Vb = Yb & bb;
-        this.gameButtons = this.gameButtons & ~Vb & bb | (Qb ? Vb : 0), this.mouseButtons = bb, this.mouseShortcut = Lb;
-        for (const [Hb, Sb] of zb) 0 !== (Yb & Hb) && (0 === (bb & Hb) ? this.keyUp((0, ab.f)(Sb)) : !this.typing && this.source.isInPlay() && this.keyDown(Sb, Lb))
+      setMouseButtons(xx, px, gx) {
+        const Zx = xx ^ this.mouseButtons;
+        if (0 === Zx) return;
+        const Px = Zx & xx;
+        this.gameButtons = this.gameButtons & ~Px & xx | (gx ? Px : 0), this.mouseButtons = xx, this.mouseShortcut = px;
+        for (const [Ux, bx] of nx) 0 !== (Zx & Ux) && (0 === (xx & Ux) ? this.keyUp((0, vx.f)(bx)) : !this.typing && this.source.isInPlay() && this.keyDown(bx, px))
       }
       reconcile() {
-        const bb = this.playStateChangedAtMs,
-          Lb = this.typingTarget;
-        if (this.updateTyping(function(bb) {
-            return !1 === (null === bb || void 0 === bb ? void 0 : bb.isConnected)
-          }(Lb) && null !== this.doc ? this.doc.activeElement : Lb), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
-        const Qb = Math.max(bb, this.lastRecordMs);
-        for (let Yb = 0; Yb < this.zA.length; Yb++) {
-          const bb = this.zA[Yb] - 1;
-          bb >= 0 && 0 === (2 & bb) && (this.zA[Yb] = 1 + (8 | bb))
+        const xx = this.playStateChangedAtMs,
+          px = this.typingTarget;
+        if (this.updateTyping(function(xx) {
+            return !1 === (null === xx || void 0 === xx ? void 0 : xx.isConnected)
+          }(px) && null !== this.doc ? this.doc.activeElement : px), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const gx = Math.max(xx, this.lastRecordMs);
+        for (let Zx = 0; Zx < this.vk.length; Zx++) {
+          const xx = this.vk[Zx] - 1;
+          xx >= 0 && 0 === (2 & xx) && (this.vk[Zx] = 1 + (8 | xx))
         }
-        for (const [Yb, Vb] of zb) {
-          const bb = (0, ab.f)(Vb);
-          0 !== (this.gameButtons & Yb) && 0 === this.zA[bb] && this.press(bb, this.mouseShortcut, Qb)
+        for (const [Zx, Px] of nx) {
+          const xx = (0, vx.f)(Px);
+          0 !== (this.gameButtons & Zx) && 0 === this.vk[xx] && this.press(xx, this.mouseShortcut, gx)
         }
-        this.updateActionBits(Qb)
+        this.updateActionBits(gx)
       }
       releaseAll() {
         this.pointersDown.clear();
-        const bb = this.source.now();
-        let Lb = !1;
-        for (let Qb = 0; this.heldCount > 0 && Qb < this.zA.length; Qb++) Lb = this.release(Qb, bb) || Lb;
-        this.mouseButtons = 0, this.gameButtons = 0, Lb && this.updateActionBits(bb)
+        const xx = this.source.now();
+        let px = !1;
+        for (let gx = 0; this.heldCount > 0 && gx < this.vk.length; gx++) px = this.release(gx, xx) || px;
+        this.mouseButtons = 0, this.gameButtons = 0, px && this.updateActionBits(xx)
       }
-      press(bb, Lb, Qb) {
-        const Yb = this.source.isInPlay(),
-          Vb = Yb ? this.getKeyTable() : null,
-          Hb = null === Vb || Lb || 1 === Vb.bound[bb],
-          Sb = null !== Vb && 0 !== Vb.actionBits[bb];
-        return this.zA[bb] = 1 + (Hb ? 1 : 0) + (Yb ? 2 : 0) + (Sb ? 4 : 0), this.heldCount++, this.emit(bb, !0, Hb, Yb, Sb, Qb), Sb
+      press(xx, px, gx) {
+        const Zx = this.source.isInPlay(),
+          Px = Zx ? this.getKeyTable() : null,
+          Ux = null === Px || px || 1 === Px.bound[xx],
+          bx = null !== Px && 0 !== Px.actionBits[xx];
+        return this.vk[xx] = 1 + (Ux ? 1 : 0) + (Zx ? 2 : 0) + (bx ? 4 : 0), this.heldCount++, this.emit(xx, !0, Ux, Zx, bx, gx), bx
       }
       playStateChanged() {
         null === this.playStateChangedAtMs && setTimeout((() => {
           this.reconcile()
         }), 0), this.playStateChangedAtMs = this.source.now()
       }
-      release(bb, Lb) {
-        const Qb = this.zA[bb];
-        return 0 !== Qb && (this.zA[bb] = 0, this.heldCount--, this.emit(bb, !1, 0 !== (Qb - 1 & 1), 0 !== (Qb - 1 & 2), 0 !== (Qb - 1 & 4), Lb), 0 !== (Qb - 1 & 10))
+      release(xx, px) {
+        const gx = this.vk[xx];
+        return 0 !== gx && (this.vk[xx] = 0, this.heldCount--, this.emit(xx, !1, 0 !== (gx - 1 & 1), 0 !== (gx - 1 & 2), 0 !== (gx - 1 & 4), px), 0 !== (gx - 1 & 10))
       }
-      updateActionBits(bb) {
-        let Lb = 0;
+      updateActionBits(xx) {
+        let px = 0;
         if (this.heldCount > 0) {
-          const bb = this.getKeyTable().actionBits;
-          for (let Qb = 0; Qb < this.zA.length; Qb++) {
-            const Yb = this.zA[Qb];
-            0 !== Yb && 0 !== (Yb - 1 & 10) && (Lb |= bb[Qb])
+          const xx = this.getKeyTable().actionBits;
+          for (let gx = 0; gx < this.vk.length; gx++) {
+            const Zx = this.vk[gx];
+            0 !== Zx && 0 !== (Zx - 1 & 10) && (px |= xx[gx])
           }
         }
-        if (Lb !== this.actionBits) {
-          this.actionBits = Lb, this.lastRecordMs = Math.max(this.lastRecordMs, bb);
-          for (const Qb of this.actionsListeners) Qb(Lb, bb)
+        if (px !== this.actionBits) {
+          this.actionBits = px, this.lastRecordMs = Math.max(this.lastRecordMs, xx);
+          for (const gx of this.actionsListeners) gx(px, xx)
         }
       }
       getKeyTable() {
-        return this.keyTable ??= function(bb, Lb) {
-          const Qb = new Uint8Array(ab.d.length),
-            Yb = new Uint16Array(ab.d.length);
-          Qb[0] = 1;
-          for (const Vb of sb) Qb[(0, ab.f)(Vb)] = 1;
-          for (const [Vb, Hb] of Object.entries(bb)) {
-            if (Lb.has(Vb)) continue;
-            const bb = xb[Vb],
-              Sb = void 0 === bb ? 0 : (0, ab.m)(bb);
-            for (const Lb of Hb) {
-              const bb = (0, ab.f)(Lb);
-              Qb[bb] = 1, 0 !== bb && (Yb[bb] |= Sb)
+        return this.keyTable ??= function(xx, px) {
+          const gx = new Uint8Array(vx.d.length),
+            Zx = new Uint16Array(vx.d.length);
+          gx[0] = 1;
+          for (const Px of qx) gx[(0, vx.f)(Px)] = 1;
+          for (const [Px, Ux] of Object.entries(xx)) {
+            if (px.has(Px)) continue;
+            const xx = hx[Px],
+              bx = void 0 === xx ? 0 : (0, vx.l)(xx);
+            for (const px of Ux) {
+              const xx = (0, vx.f)(px);
+              gx[xx] = 1, 0 !== xx && (Zx[xx] |= bx)
             }
           }
           return {
-            bound: Qb,
-            actionBits: Yb
+            bound: gx,
+            actionBits: Zx
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      updateTyping(bb) {
-        this.typingTarget = bb, this.setTyping(this.source.isTyping(bb))
+      updateTyping(xx) {
+        this.typingTarget = xx, this.setTyping(this.source.isTyping(xx))
       }
-      setTyping(bb) {
-        bb && !this.typing ? (this.typing = !0, this.releaseAll()) : !bb && this.typing && this.playStateChanged(), this.typing = bb
+      setTyping(xx) {
+        xx && !this.typing ? (this.typing = !0, this.releaseAll()) : !xx && this.typing && this.playStateChanged(), this.typing = xx
       }
-      emit(bb, Lb, Qb, Yb, Vb, Hb) {
-        const Sb = ab.d[bb];
-        this.lastRecordMs = Math.max(this.lastRecordMs, Hb);
-        for (const rb of this.keyListeners) rb(Sb, Lb, Qb, Yb, Vb, Hb)
+      emit(xx, px, gx, Zx, Px, Ux) {
+        const bx = vx.d[xx];
+        this.lastRecordMs = Math.max(this.lastRecordMs, Ux);
+        for (const Fx of this.keyListeners) Fx(bx, px, gx, Zx, Px, Ux)
       }
     }
 
-    function gb(bb) {
-      var Lb;
-      return null !== (Lb = bb.composedPath()[0]) && void 0 !== Lb ? Lb : bb.target
+    function Lx(xx) {
+      var px;
+      return null !== (px = xx.composedPath()[0]) && void 0 !== px ? px : xx.target
     }
 
-    function Jb(bb, Lb) {
-      return bb.push(Lb), () => {
-        const Qb = bb.indexOf(Lb); - 1 !== Qb && bb.splice(Qb, 1)
+    function Tx(xx, px) {
+      return xx.push(px), () => {
+        const gx = xx.indexOf(px); - 1 !== gx && xx.splice(gx, 1)
       }
     }
-    const eb = "replayInput",
-      Kb = new Set([...Tb.y, ...Tb.i].filter((bb => "replayViewerOpen" !== bb && "toggleFreeCam" !== bb)));
-    let pb = null;
+    const Cx = "replayInput",
+      Hx = new Set([...lx.C, ...lx.j].filter((xx => "replayViewerOpen" !== xx && "toggleFreeCam" !== xx)));
+    let Bx = null;
 
-    function Mb() {
-      var bb;
-      return (null !== (bb = Vb.b.get("customButtons")) && void 0 !== bb ? bb : []).filter(Ab.f).map((bb => bb.keycode))
+    function ex() {
+      var xx;
+      return (null !== (xx = Px.d.get("customButtons")) && void 0 !== xx ? xx : []).filter(kx.d).map((xx => xx.keycode))
     }
 
-    function ob() {
-      return null === pb && "0" !== String(kb.j.getItem(eb)) && (pb = new Pb({
-        isInPlay: () => "inGame" === Yb.c.get("gameState") && !(0, rb.o)() && !(0, Hb.e)() && ! function() {
-          var bb, Lb;
-          return !0 === (null === (bb = (0, Xb.e)()) || void 0 === bb || null === (Lb = bb.client) || void 0 === Lb ? void 0 : Lb.isReplayMode()) || (0, Gb.c)()
+    function Xx() {
+      return null === Bx && "0" !== String(Ix.e.getItem(Cx)) && (Bx = new ox({
+        isInPlay: () => "inGame" === Zx.e.get("gameState") && !(0, Fx.r)() && !(0, Ux.d)() && ! function() {
+          var xx, px;
+          return !0 === (null === (xx = (0, wx.c)()) || void 0 === xx || null === (px = xx.client) || void 0 === px ? void 0 : px.isReplayMode()) || (0, Nx.d)()
         }(),
-        isTyping: mb.e,
+        isTyping: zx.d,
         getBindings: () => ({
-          ...Tb.p,
-          customButtons: Mb(),
-          pageKeys: (0, fb.c)()
+          ...lx.r,
+          customButtons: ex(),
+          pageKeys: (0, fx.e)()
         }),
-        ignoredActions: Kb,
-        onBindingsChanged: bb => {
-          Sb.i.subscribe("customBindingsChanged", bb), Vb.b.subscribe("customButtons", bb), Vb.b.subscribeReset(bb), (0, fb.f)(bb)
+        ignoredActions: Hx,
+        onBindingsChanged: xx => {
+          bx.m.subscribe("customBindingsChanged", xx), Px.d.subscribe("customButtons", xx), Px.d.subscribeReset(xx), (0, fx.i)(xx)
         },
-        onPlayStateChanged: bb => {
-          (0, mb.f)(bb), (0, Hb.j)(bb), (0, rb.v)(bb), Sb.i.subscribe("appManagerUpdated|gameState", bb)
+        onPlayStateChanged: xx => {
+          (0, zx.h)(xx), (0, Ux.i)(xx), (0, Fx.G)(xx), bx.m.subscribe("appManagerUpdated|gameState", xx)
         },
-        isOnGame: bb => bb instanceof Element && (0, Fb.t)(bb) && !(0, wb.p)(bb),
-        now: ib.b
-      }), pb.listen(window, document)), pb
+        isOnGame: xx => xx instanceof Element && (0, sx.s)(xx) && !(0, ax.l)(xx),
+        now: cx.b
+      }), Bx.listen(window, document)), Bx
     }
   },
-  40031: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Sb,
-      h: () => Tb,
-      l: () => Vb,
-      p: () => rb,
-      t: () => mb,
-      u: () => wb
+  40056: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx,
+      g: () => lx,
+      i: () => Px,
+      l: () => Fx,
+      p: () => zx,
+      s: () => ax
     });
-    var Yb = Qb(40033);
-    const Vb = "data-camera-fade",
-      Hb = "data-catches-game-presses",
-      Sb = "data-camera-fade-layer";
+    var Zx = gx(40058);
+    const Px = "data-camera-fade",
+      Ux = "data-catches-game-presses",
+      bx = "data-camera-fade-layer";
 
-    function rb(bb) {
-      return bb instanceof Element && bb.hasAttribute(Hb)
+    function Fx(xx) {
+      return xx instanceof Element && xx.hasAttribute(Ux)
     }
-    let fb = null;
+    let fx = null;
 
-    function mb(bb) {
-      fb = bb
+    function zx(xx) {
+      fx = xx
     }
 
-    function Ab() {
-      const bb = document.createElement("div"),
+    function kx() {
+      const xx = document.createElement("div"),
         {
-          style: Lb
-        } = bb;
-      return Lb.position = "absolute", Lb.left = "0", Lb.right = "0", Lb.pointerEvents = "none", bb
+          style: px
+        } = xx;
+      return px.position = "absolute", px.left = "0", px.right = "0", px.pointerEvents = "none", xx
     }
 
-    function Fb(bb) {
-      const Lb = Ab();
-      return Lb.style[bb] = "0", Lb.style.height = 100 * Yb.e + "%", Lb.style.background = "#000000", Lb.style.pointerEvents = "auto", wb(Lb), Lb
+    function sx(xx) {
+      const px = kx();
+      return px.style[xx] = "0", px.style.height = 100 * Zx.c + "%", px.style.background = "#000000", px.style.pointerEvents = "auto", ax(px), px
     }
 
-    function wb(bb) {
-      bb.setAttribute(Hb, "");
-      const Lb = ["touchstart", "touchmove", "touchend", "touchcancel"];
-      bb.addEventListener("mousedown", Gb), bb.addEventListener("contextmenu", Xb);
-      for (const Qb of Lb) bb.addEventListener(Qb, Xb);
+    function ax(xx) {
+      xx.setAttribute(Ux, "");
+      const px = ["touchstart", "touchmove", "touchend", "touchcancel"];
+      xx.addEventListener("mousedown", Nx), xx.addEventListener("contextmenu", wx);
+      for (const gx of px) xx.addEventListener(gx, wx);
       return () => {
-        bb.removeAttribute(Hb), bb.removeEventListener("mousedown", Gb), bb.removeEventListener("contextmenu", Xb);
-        for (const Qb of Lb) bb.removeEventListener(Qb, Xb)
+        xx.removeAttribute(Ux), xx.removeEventListener("mousedown", Nx), xx.removeEventListener("contextmenu", wx);
+        for (const gx of px) xx.removeEventListener(gx, wx)
       }
     }
 
-    function Xb(bb) {
-      bb.preventDefault(), bb.stopPropagation()
+    function wx(xx) {
+      xx.preventDefault(), xx.stopPropagation()
     }
 
-    function Gb(bb) {
-      Xb(bb);
-      const Lb = document.activeElement;
-      Lb instanceof HTMLElement && Lb !== document.body && Lb.blur()
+    function Nx(xx) {
+      wx(xx);
+      const px = document.activeElement;
+      px instanceof HTMLElement && px !== document.body && px.blur()
     }
-    class Tb {
-      constructor(bb) {
-        this.getContainer = bb, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+    class lx {
+      constructor(xx) {
+        this.getContainer = xx, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
       }
-      setFade(bb, Lb) {
-        var Qb;
-        if (!this.elements && Lb <= 0) return;
+      setFade(xx, px) {
+        var gx;
+        if (!this.elements && px <= 0) return;
         const {
-          fade: Yb
-        } = this.getElements(), Vb = null !== (Qb = fb) && void 0 !== Qb ? Qb : this.getContainer();
-        Yb.parentElement !== Vb && Vb.appendChild(Yb);
-        const Hb = this.markHost(Lb > 0 ? fb : null, Lb >= 1);
-        (bb !== this.colour || Lb !== this.alpha || Hb) && (bb !== this.colour && (Yb.style.background = bb), Yb.style.opacity = String(Lb), Yb.style.display = Lb > 0 ? "" : "none", this.fadeKeeperHosts(Lb), this.colour = bb, this.alpha = Lb)
+          fade: Zx
+        } = this.getElements(), Px = null !== (gx = fx) && void 0 !== gx ? gx : this.getContainer();
+        Zx.parentElement !== Px && Px.appendChild(Zx);
+        const Ux = this.markHost(px > 0 ? fx : null, px >= 1);
+        (xx !== this.colour || px !== this.alpha || Ux) && (xx !== this.colour && (Zx.style.background = xx), Zx.style.opacity = String(px), Zx.style.display = px > 0 ? "" : "none", this.fadeKeeperHosts(px), this.colour = xx, this.alpha = px)
       }
-      fadeKeeperHosts(bb) {
-        var Lb;
-        const Qb = null === (Lb = this.markedHost) || void 0 === Lb ? void 0 : Lb.parentElement;
-        if (Qb)
-          for (const Yb of Qb.querySelectorAll("[data-camera-keeper-host]")) Yb.style.setProperty("--camera-fade-alpha", String(bb))
+      fadeKeeperHosts(xx) {
+        var px;
+        const gx = null === (px = this.markedHost) || void 0 === px ? void 0 : px.parentElement;
+        if (gx)
+          for (const Zx of gx.querySelectorAll("[data-camera-keeper-host]")) Zx.style.setProperty("--camera-fade-alpha", String(xx))
       }
-      setLetterbox(bb, Lb) {
-        if (bb === this.letterbox) return;
-        if (!this.elements && !bb) return;
+      setLetterbox(xx, px) {
+        if (xx === this.letterbox) return;
+        if (!this.elements && !xx) return;
         const {
-          top: Qb,
-          bottom: Yb
+          top: gx,
+          bottom: Zx
         } = this.getElements();
-        this.letterbox = bb;
-        const Vb = !Lb || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
-        Qb.style.transition = Vb, Yb.style.transition = Vb, Qb.style.transform = bb ? "translateY(0)" : "translateY(-100%)", Yb.style.transform = bb ? "translateY(0)" : "translateY(100%)"
+        this.letterbox = xx;
+        const Px = !px || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
+        gx.style.transition = Px, Zx.style.transition = Px, gx.style.transform = xx ? "translateY(0)" : "translateY(-100%)", Zx.style.transform = xx ? "translateY(0)" : "translateY(100%)"
       }
       clear() {
         const {
-          elements: bb
+          elements: xx
         } = this;
-        bb && (this.markHost(null, !1), bb.fade.remove(), bb.top.remove(), bb.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+        xx && (this.markHost(null, !1), xx.fade.remove(), xx.top.remove(), xx.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
       }
-      markHost(bb, Lb) {
-        var Qb;
-        const Yb = bb !== this.markedHost;
-        if (!Yb && Lb === this.markedCovered) return !1;
-        var Hb, Sb;
-        Yb && (null === (Hb = this.markedHost) || void 0 === Hb || null === (Sb = Hb.parentElement) || void 0 === Sb || Sb.removeAttribute(Vb));
-        return null === bb || void 0 === bb || null === (Qb = bb.parentElement) || void 0 === Qb || Qb.setAttribute(Vb, Lb ? "covered" : ""), this.markedHost = bb, this.markedCovered = Lb, Yb
+      markHost(xx, px) {
+        var gx;
+        const Zx = xx !== this.markedHost;
+        if (!Zx && px === this.markedCovered) return !1;
+        var Ux, bx;
+        Zx && (null === (Ux = this.markedHost) || void 0 === Ux || null === (bx = Ux.parentElement) || void 0 === bx || bx.removeAttribute(Px));
+        return null === xx || void 0 === xx || null === (gx = xx.parentElement) || void 0 === gx || gx.setAttribute(Px, px ? "covered" : ""), this.markedHost = xx, this.markedCovered = px, Zx
       }
       getElements() {
         if (this.elements) return this.elements;
-        const bb = Fb("top"),
-          Lb = Fb("bottom");
-        bb.style.transform = "translateY(-100%)", Lb.style.transform = "translateY(100%)";
-        const Qb = Ab();
-        Qb.style.top = "0", Qb.style.bottom = "0", Qb.style.display = "none", Qb.setAttribute(Sb, "");
-        const Yb = this.getContainer();
-        return Yb.appendChild(bb), Yb.appendChild(Lb), bb.getBoundingClientRect(), this.elements = {
-          fade: Qb,
-          top: bb,
-          bottom: Lb
+        const xx = sx("top"),
+          px = sx("bottom");
+        xx.style.transform = "translateY(-100%)", px.style.transform = "translateY(100%)";
+        const gx = kx();
+        gx.style.top = "0", gx.style.bottom = "0", gx.style.display = "none", gx.setAttribute(bx, "");
+        const Zx = this.getContainer();
+        return Zx.appendChild(xx), Zx.appendChild(px), xx.getBoundingClientRect(), this.elements = {
+          fade: gx,
+          top: xx,
+          bottom: px
         }, this.elements
       }
     }
   },
-  40033: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Yb,
-      g: () => Vb,
-      i: () => Hb
+  40058: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Zx,
+      g: () => Px,
+      h: () => Ux
     });
-    const Yb = .12,
-      Vb = 1 - 2 * Yb;
+    const Zx = .12,
+      Px = 1 - 2 * Zx;
 
-    function Hb(bb) {
-      return Math.abs(bb) > Vb
+    function Ux(xx) {
+      return Math.abs(xx) > Px
     }
   },
-  43360: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Sb,
-      c: () => rb,
-      f: () => fb
+  43407: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => bx,
+      e: () => Fx,
+      i: () => fx
     });
-    const Yb = new Map,
-      Vb = [];
+    const Zx = new Map,
+      Px = [];
 
-    function Hb() {
-      for (const bb of Vb) bb()
+    function Ux() {
+      for (const xx of Px) xx()
     }
 
-    function Sb(bb) {
-      var Lb;
-      return Yb.set(bb, (null !== (Lb = Yb.get(bb)) && void 0 !== Lb ? Lb : 0) + 1), Hb(), () => {
-        const Lb = Yb.get(bb) - 1;
-        0 === Lb ? Yb.delete(bb) : Yb.set(bb, Lb), Hb()
+    function bx(xx) {
+      var px;
+      return Zx.set(xx, (null !== (px = Zx.get(xx)) && void 0 !== px ? px : 0) + 1), Ux(), () => {
+        const px = Zx.get(xx) - 1;
+        0 === px ? Zx.delete(xx) : Zx.set(xx, px), Ux()
       }
     }
 
-    function rb() {
-      return [...Yb.keys()]
+    function Fx() {
+      return [...Zx.keys()]
     }
 
-    function fb(bb) {
-      Vb.push(bb)
+    function fx(xx) {
+      Px.push(xx)
     }
   },
-  43668: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => wb,
-      d: () => rb,
-      e: () => Fb,
-      g: () => mb,
-      h: () => Sb,
-      i: () => Ab,
-      l: () => fb
+  43670: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => ax,
+      f: () => Fx,
+      j: () => sx,
+      k: () => zx,
+      m: () => bx,
+      n: () => kx,
+      r: () => fx
     });
-    let Yb = null,
-      Vb = null,
-      Hb = null;
+    let Zx = null,
+      Px = null,
+      Ux = null;
 
-    function Sb(bb) {
-      Yb = bb
+    function bx(xx) {
+      Zx = xx
     }
 
-    function rb() {
-      return Yb
+    function Fx() {
+      return Zx
     }
 
-    function fb(bb) {
-      Vb = bb
+    function fx(xx) {
+      Px = xx
     }
 
-    function mb() {
-      return Vb
+    function zx() {
+      return Px
     }
 
-    function Ab(bb) {
-      Hb = bb
+    function kx(xx) {
+      Ux = xx
     }
 
-    function Fb() {
-      return Hb
+    function sx() {
+      return Ux
     }
 
-    function wb() {
-      var bb, Lb;
-      return !0 === (null === (bb = Vb) || void 0 === bb || null === (Lb = bb.currentViewer) || void 0 === Lb ? void 0 : Lb.inPlayback)
+    function ax() {
+      var xx, px;
+      return !0 === (null === (xx = Px) || void 0 === xx || null === (px = xx.currentViewer) || void 0 === px ? void 0 : px.inPlayback)
     }
   },
-  8512: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb,
-      h: () => Hb,
-      l: () => Vb,
-      m: () => Sb,
-      o: () => fb,
-      s: () => rb
+  8587: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Zx,
+      i: () => Ux,
+      k: () => Px,
+      m: () => bx,
+      p: () => fx,
+      t: () => Fx
     });
-    const Yb = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      Vb = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      Hb = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      Sb = 3;
+    const Zx = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      Px = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      Ux = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      bx = 3;
 
-    function rb(bb) {
-      return void 0 === bb ? -1 : Vb.indexOf(bb)
+    function Fx(xx) {
+      return void 0 === xx ? -1 : Px.indexOf(xx)
     }
 
-    function fb(bb, Lb) {
-      return rb(Lb) > rb(bb) ? Lb : bb
+    function fx(xx, px) {
+      return Fx(px) > Fx(xx) ? px : xx
     }
   },
-  8518: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb,
-      f: () => Hb,
-      j: () => rb,
-      m: () => mb
+  8598: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Zx,
+      f: () => Ux,
+      j: () => Fx,
+      l: () => zx
     });
-    const Yb = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((bb => `Key${bb}`)), ...Array.from({
+    const Zx = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((xx => `Key${xx}`)), ...Array.from({
         length: 10
-      }, ((bb, Lb) => `Digit${Lb}`)), ...Array.from({
+      }, ((xx, px) => `Digit${px}`)), ...Array.from({
         length: 12
-      }, ((bb, Lb) => `F${Lb+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((xx, px) => `F${px+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((bb, Lb) => `Numpad${Lb}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      Vb = new Map(Yb.map(((bb, Lb) => [bb, Lb])));
+      }, ((xx, px) => `Numpad${px}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      Px = new Map(Zx.map(((xx, px) => [xx, px])));
 
-    function Hb(bb) {
-      var Lb;
-      return null !== (Lb = Vb.get(bb)) && void 0 !== Lb ? Lb : 0
+    function Ux(xx) {
+      var px;
+      return null !== (px = Px.get(xx)) && void 0 !== px ? px : 0
     }
-    const Sb = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const bx = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function rb(bb) {
-      return /^Key[A-Z]$/.test(bb) ? "letter" : /^(Digit|Numpad)\d$/.test(bb) ? "digit" : Sb.has(bb) ? "symbol" : null
+    function Fx(xx) {
+      return /^Key[A-Z]$/.test(xx) ? "letter" : /^(Digit|Numpad)\d$/.test(xx) ? "digit" : bx.has(xx) ? "symbol" : null
     }
-    const fb = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const fx = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function mb(bb) {
-      return 1 << fb.indexOf(bb)
+    function zx(xx) {
+      return 1 << fx.indexOf(xx)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

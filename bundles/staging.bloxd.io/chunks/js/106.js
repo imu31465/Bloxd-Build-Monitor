@@ -1,272 +1,272 @@
 export const id = 106;
 export const ids = [106, 122];
 export const modules = {
-    6861: (bb, Lb, Qb) => {
-      Qb.d(Lb, {
-        c: () => kb,
-        d: () => ib
+    6869: (xx, px, gx) => {
+      gx.d(px, {
+        b: () => Ix,
+        f: () => cx
       });
-      var Yb = Qb(1385),
-        Vb = Qb.n(Yb),
-        Hb = Qb(73),
-        Sb = Qb(1477),
-        rb = Qb(6864),
-        fb = Qb(2367),
-        mb = Qb(3813),
-        Ab = Qb(6870),
-        Fb = Qb(1569);
-      const wb = new WeakMap;
-      let Xb = 0;
+      var Zx = gx(1352),
+        Px = gx.n(Zx),
+        Ux = gx(74),
+        bx = gx(1429),
+        Fx = gx(6872),
+        fx = gx(2357),
+        zx = gx(3876),
+        kx = gx(6878),
+        sx = gx(1526);
+      const ax = new WeakMap;
+      let wx = 0;
 
-      function Gb(bb) {
-        let Lb = wb.get(bb);
-        return void 0 === Lb && (Lb = Xb++, wb.set(bb, Lb)), Lb
+      function Nx(xx) {
+        let px = ax.get(xx);
+        return void 0 === px && (px = wx++, ax.set(xx, px)), px
       }
 
-      function Tb(bb) {
+      function lx(xx) {
         let {
-          piece: Lb
-        } = bb;
-        return "space" === Lb.kind ? (0, Fb.jsx)(Fb.Fragment, {
-          children: Lb.text
-        }) : (0, Fb.jsx)("span", {
+          piece: px
+        } = xx;
+        return "space" === px.kind ? (0, sx.jsx)(sx.Fragment, {
+          children: px.text
+        }) : (0, sx.jsx)("span", {
           className: "DialogueWord",
           style: {
-            "--word-delay": `${Lb.delayMs}ms`
+            "--word-delay": `${px.delayMs}ms`
           },
-          children: (0, Fb.jsx)(rb.e, {
-            text: "icon" === Lb.kind ? `[[${Lb.icon}]]` : Lb.text
+          children: (0, sx.jsx)(Fx.e, {
+            text: "icon" === px.kind ? `[[${px.icon}]]` : px.text
           })
         })
       }
 
-      function kb(bb) {
+      function Ix(xx) {
         let {
-          display: Lb
-        } = bb;
+          display: px
+        } = xx;
         const {
-          selectedLanguage: Qb
-        } = (0, Sb.F)(), Yb = (0, Hb.useMemo)((() => (0, Ab.e)((0, Ab.h)(Lb).plan.pieces)), [Lb, Qb.code]);
-        return (0, Fb.jsxs)("div", {
-          className: Vb()("Dialogue", {
-            DialogueAnimateIn: !1 !== Lb.animateIn
+          selectedLanguage: gx
+        } = (0, bx.D)(), Zx = (0, Ux.useMemo)((() => (0, kx.c)((0, kx.e)(px).plan.pieces)), [px, gx.code]);
+        return (0, sx.jsxs)("div", {
+          className: Px()("Dialogue", {
+            DialogueAnimateIn: !1 !== px.animateIn
           }),
-          children: [Lb.speakerName && (0, Fb.jsx)(fb.d, {
-            text: Lb.speakerName,
+          children: [px.speakerName && (0, sx.jsx)(fx.e, {
+            text: px.speakerName,
             className: "DialogueSpeaker"
-          }), (0, Fb.jsx)("p", {
+          }), (0, sx.jsx)("p", {
             className: "DialogueLine",
-            children: Yb.map(((bb, Lb) => 1 === bb.length && "space" === bb[0].kind ? bb[0].text : (0, Fb.jsx)("span", {
+            children: Zx.map(((xx, px) => 1 === xx.length && "space" === xx[0].kind ? xx[0].text : (0, sx.jsx)("span", {
               className: "DialogueGlue",
-              children: bb.map(((bb, Lb) => (0, Fb.jsx)(Tb, {
-                piece: bb
-              }, Lb)))
-            }, Lb)))
+              children: xx.map(((xx, px) => (0, sx.jsx)(lx, {
+                piece: xx
+              }, px)))
+            }, px)))
           })]
         })
       }
-      const ib = (0, Hb.memo)((function() {
-        const bb = (0, mb.j)("dialogue");
-        return (0, Fb.jsx)("div", {
+      const cx = (0, Ux.memo)((function() {
+        const xx = (0, zx.p)("dialogue");
+        return (0, sx.jsx)("div", {
           className: "DialogueAnchor",
           "data-camera-keeper": "",
           role: "status",
           "aria-live": "polite",
           "aria-atomic": "true",
-          children: bb && (0, Fb.jsx)(kb, {
-            display: bb
-          }, Gb(bb))
+          children: xx && (0, sx.jsx)(Ix, {
+            display: xx
+          }, Nx(xx))
         })
       }))
     },
-    6736: (bb, Lb, Qb) => {
-        Qb.r(Lb), Qb.d(Lb, {
-          default: () => RH
+    6731: (xx, px, gx) => {
+        gx.r(px), gx.d(px, {
+          default: () => AU
         });
-        var Yb = Qb(73),
-          Vb = Qb(1385),
-          Hb = Qb.n(Vb),
-          Sb = Qb(1896),
-          rb = Qb(1905),
-          fb = Qb(23),
-          mb = Qb(90),
-          Ab = Qb(6742),
-          Fb = Qb(6751),
-          wb = Qb(6756),
-          Xb = Qb(5872),
-          Gb = Qb(1569);
-        const Tb = "/textures/docs/icons";
+        var Zx = gx(74),
+          Px = gx(1352),
+          Ux = gx.n(Px),
+          bx = gx(1846),
+          Fx = gx(1855),
+          fx = gx(24),
+          zx = gx(92),
+          kx = gx(6736),
+          sx = gx(6752),
+          ax = gx(6761),
+          wx = gx(5864),
+          Nx = gx(1526);
+        const lx = "/textures/docs/icons";
 
-        function kb(bb) {
+        function Ix(xx) {
           let {
-            name: Lb,
-            isTinted: Qb,
-            className: Yb,
-            style: Vb
-          } = bb;
-          const Sb = `${Tb}/${Lb}.png`;
-          return Qb ? (0, Gb.jsxs)("span", {
-            className: Hb()("DocsPixelIcon", "Tinted", Yb),
+            name: px,
+            isTinted: gx,
+            className: Zx,
+            style: Px
+          } = xx;
+          const bx = `${lx}/${px}.png`;
+          return gx ? (0, Nx.jsxs)("span", {
+            className: Ux()("DocsPixelIcon", "Tinted", Zx),
             "aria-hidden": "true",
-            style: Vb,
-            children: [(0, Gb.jsx)("span", {
+            style: Px,
+            children: [(0, Nx.jsx)("span", {
               className: "DocsPixelIconTint",
               style: {
-                maskImage: `url("${Sb}")`,
-                WebkitMaskImage: `url("${Sb}")`
+                maskImage: `url("${bx}")`,
+                WebkitMaskImage: `url("${bx}")`
               }
-            }), (0, Gb.jsx)("img", {
-              src: Sb,
+            }), (0, Nx.jsx)("img", {
+              src: bx,
               alt: ""
             })]
-          }) : (0, Gb.jsx)("img", {
-            className: Hb()("DocsPixelIcon", Yb),
-            src: Sb,
+          }) : (0, Nx.jsx)("img", {
+            className: Ux()("DocsPixelIcon", Zx),
+            src: bx,
             alt: "",
             "aria-hidden": "true",
-            style: Vb
+            style: Px
           })
         }
-        const ib = 1500;
+        const cx = 1500;
 
-        function ab() {
-          const [bb, Lb] = (0, Yb.useState)(null);
-          (0, Yb.useEffect)((() => {
-            if (null === bb) return;
-            const Qb = setTimeout((() => {
-              Lb(null)
-            }), ib);
+        function vx() {
+          const [xx, px] = (0, Zx.useState)(null);
+          (0, Zx.useEffect)((() => {
+            if (null === xx) return;
+            const gx = setTimeout((() => {
+              px(null)
+            }), cx);
             return () => {
-              clearTimeout(Qb)
+              clearTimeout(gx)
             }
-          }), [bb]);
-          return [bb, bb => {
-            (0, Xb.c)(bb).then((() => {
-              Lb({
-                text: bb,
+          }), [xx]);
+          return [xx, xx => {
+            (0, wx.c)(xx).then((() => {
+              px({
+                text: xx,
                 failed: !1
               })
-            }), (Qb => {
-              console.error("Could not copy to the clipboard", Qb), Lb({
-                text: bb,
+            }), (gx => {
+              console.error("Could not copy to the clipboard", gx), px({
+                text: xx,
                 failed: !0
               })
             }))
           }]
         }
 
-        function lb(bb) {
+        function dx(xx) {
           let {
-            text: Lb,
-            label: Qb,
-            className: Yb
-          } = bb;
-          const [Vb, Sb] = ab(), rb = !1 === (null === Vb || void 0 === Vb ? void 0 : Vb.failed);
-          return (0, Gb.jsxs)("button", {
+            text: px,
+            label: gx,
+            className: Zx
+          } = xx;
+          const [Px, bx] = vx(), Fx = !1 === (null === Px || void 0 === Px ? void 0 : Px.failed);
+          return (0, Nx.jsxs)("button", {
             type: "button",
-            className: Hb()("DocsCopyButton", Yb, {
-              Copied: rb
+            className: Ux()("DocsCopyButton", Zx, {
+              Copied: Fx
             }),
             title: "Copy to clipboard",
-            "aria-label": Qb ? void 0 : `Copy ${Lb}`,
-            onClick: bb => {
-              bb.stopPropagation(), Sb(Lb)
+            "aria-label": gx ? void 0 : `Copy ${px}`,
+            onClick: xx => {
+              xx.stopPropagation(), bx(px)
             },
-            children: [(0, Gb.jsx)(kb, {
-              name: rb ? "check" : "copy"
-            }), Qb && (0, Gb.jsx)("span", {
-              children: rb ? "Copied" : null !== Vb && void 0 !== Vb && Vb.failed ? "Copy failed" : Qb
+            children: [(0, Nx.jsx)(Ix, {
+              name: Fx ? "check" : "copy"
+            }), gx && (0, Nx.jsx)("span", {
+              children: Fx ? "Copied" : null !== Px && void 0 !== Px && Px.failed ? "Copy failed" : gx
             })]
           })
         }
-        Ab.e.registerLanguage("javascript", Fb.c), Ab.e.registerLanguage("typescript", wb.b);
-        const Nb = {
+        kx.e.registerLanguage("javascript", sx.d), kx.e.registerLanguage("typescript", ax.b);
+        const Yx = {
             js: "javascript",
             ts: "typescript",
             javascript: "javascript",
             typescript: "typescript"
           },
-          sb = {
+          qx = {
             javascript: "JavaScript",
             typescript: "TypeScript"
           },
-          xb = 24;
+          hx = 24;
 
-        function zb(bb) {
+        function nx(xx) {
           let {
-            code: Lb,
-            lang: Qb,
-            compact: Vb = !1
-          } = bb;
-          const Sb = (0, Yb.useMemo)((() => function(bb, Lb) {
-              const Qb = Nb[Lb];
-              return Qb ? Ab.e.highlight(bb, {
-                language: Qb
-              }).value : bb.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-            }(Lb, Qb)), [Lb, Qb]),
-            rb = Lb.split("\n").length,
-            fb = !Vb && rb > xb + 6,
-            [mb, Fb] = (0, Yb.useState)(!1),
-            wb = Nb[Qb];
-          return (0, Gb.jsxs)("div", {
-            className: Hb()("DocsCodeBlock", {
-              Compact: Vb,
-              Collapsed: fb && !mb
+            code: px,
+            lang: gx,
+            compact: Px = !1
+          } = xx;
+          const bx = (0, Zx.useMemo)((() => function(xx, px) {
+              const gx = Yx[px];
+              return gx ? kx.e.highlight(xx, {
+                language: gx
+              }).value : xx.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            }(px, gx)), [px, gx]),
+            Fx = px.split("\n").length,
+            fx = !Px && Fx > hx + 6,
+            [zx, sx] = (0, Zx.useState)(!1),
+            ax = Yx[gx];
+          return (0, Nx.jsxs)("div", {
+            className: Ux()("DocsCodeBlock", {
+              Compact: Px,
+              Collapsed: fx && !zx
             }),
-            children: [!Vb && (0, Gb.jsxs)("div", {
+            children: [!Px && (0, Nx.jsxs)("div", {
               className: "DocsCodeBlockHeader",
-              children: [(0, Gb.jsx)("span", {
+              children: [(0, Nx.jsx)("span", {
                 className: "DocsCodeBlockLanguage",
-                children: wb ? sb[wb] : "Text"
-              }), (0, Gb.jsx)(lb, {
-                text: Lb,
+                children: ax ? qx[ax] : "Text"
+              }), (0, Nx.jsx)(dx, {
+                text: px,
                 label: "Copy"
               })]
-            }), (0, Gb.jsx)("pre", {
-              children: (0, Gb.jsx)("code", {
+            }), (0, Nx.jsx)("pre", {
+              children: (0, Nx.jsx)("code", {
                 className: "hljs",
                 dangerouslySetInnerHTML: {
-                  __html: Sb
+                  __html: bx
                 }
               })
-            }), fb && (0, Gb.jsxs)("button", {
+            }), fx && (0, Nx.jsxs)("button", {
               type: "button",
               className: "DocsCodeBlockExpand",
-              "aria-expanded": mb,
+              "aria-expanded": zx,
               onClick: () => {
-                Fb(!mb)
+                sx(!zx)
               },
-              children: [(0, Gb.jsx)(kb, {
-                name: mb ? "chevron-up" : "chevron-down"
-              }), mb ? "Show less" : `Show all ${rb} lines`]
+              children: [(0, Nx.jsx)(Ix, {
+                name: zx ? "chevron-up" : "chevron-down"
+              }), zx ? "Show less" : `Show all ${Fx} lines`]
             })]
           })
         }
-        var Pb = Qb(6780);
-        var gb = Qb(6758);
-        const Jb = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
+        var ox = gx(6785);
+        var Lx = gx(6766);
+        const Tx = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
 
-        function eb(bb) {
-          const Lb = new Map;
-          let Qb, Yb = [],
-            Vb = !1;
-          const Hb = () => {
-            Qb && Lb.set(Qb.name, Qb.lines.join("\n").trimEnd())
+        function Cx(xx) {
+          const px = new Map;
+          let gx, Zx = [],
+            Px = !1;
+          const Ux = () => {
+            gx && px.set(gx.name, gx.lines.join("\n").trimEnd())
           };
-          for (const Sb of bb.split("\n")) {
-            const bb = Sb.match(Jb);
-            Vb || Sb.startsWith("/*") ? (Vb || (Hb(), Qb = void 0), Yb.push(Sb), Vb = !Sb.includes("*/")) : bb ? (Hb(), Qb = {
-              name: bb[1],
-              lines: [...Yb, Sb]
-            }, Yb = []) : Qb && (Sb.startsWith(" ") || Sb.startsWith("\t") || /^[}\])|]/.test(Sb)) ? Qb.lines.push(Sb) : Qb && "" !== Sb.trim() && (Hb(), Qb = void 0)
+          for (const bx of xx.split("\n")) {
+            const xx = bx.match(Tx);
+            Px || bx.startsWith("/*") ? (Px || (Ux(), gx = void 0), Zx.push(bx), Px = !bx.includes("*/")) : xx ? (Ux(), gx = {
+              name: xx[1],
+              lines: [...Zx, bx]
+            }, Zx = []) : gx && (bx.startsWith(" ") || bx.startsWith("\t") || /^[}\])|]/.test(bx)) ? gx.lines.push(bx) : gx && "" !== bx.trim() && (Ux(), gx = void 0)
           }
-          return Hb(), Lb
+          return Ux(), px
         }
 
-        function Kb(bb) {
-          return "methods" === bb || "callbacks" === bb || "settings" === bb
+        function Hx(xx) {
+          return "methods" === xx || "callbacks" === xx || "settings" === xx
         }
-        const pb = {
+        const Bx = {
             readme: {
               icon: "code-block",
               summary: "Code blocks, boards and World Code, and the globals your code can use.",
@@ -302,25 +302,25 @@ export const modules = {
               icon: "player",
               summary: "Per-player options such as speed, health and camera.",
               layout: "settings",
-              setterSnippet: (bb, Lb) => `api.setClientOption(playerId, "${bb}", ${Lb})`
+              setterSnippet: (xx, px) => `api.setClientOption(playerId, "${xx}", ${px})`
             },
             entitySettings: {
               icon: "eye",
               summary: "How one player sees and interacts with another entity.",
               layout: "settings",
-              setterSnippet: (bb, Lb) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${bb}", ${Lb})`
+              setterSnippet: (xx, px) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${xx}", ${px})`
             },
             mobSettings: {
               icon: "mob",
               summary: "Health, movement, combat and AI settings for mobs.",
               layout: "settings",
-              setterSnippet: (bb, Lb) => `api.setMobSetting(mobId, "${bb}", ${Lb})`
+              setterSnippet: (xx, px) => `api.setMobSetting(mobId, "${xx}", ${px})`
             },
             vehicleSettings: {
               icon: "car",
               summary: "Movement, physics and camera settings for vehicles.",
               layout: "settings",
-              setterSnippet: (bb, Lb) => `api.setVehicleSetting(vehicleId, "${bb}", ${Lb})`
+              setterSnippet: (xx, px) => `api.setVehicleSetting(vehicleId, "${xx}", ${px})`
             },
             meshEntities: {
               icon: "mesh",
@@ -377,7 +377,7 @@ export const modules = {
               gallery: "items"
             }
           },
-          Mb = {
+          ex = {
             Variations: {
               icon: "layers",
               summary: "Alternate versions of a custom game, and matchmaking players between them."
@@ -404,20 +404,20 @@ export const modules = {
             }
           };
 
-        function ob(bb) {
-          return bb.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+        function Xx(xx) {
+          return xx.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
         }
 
-        function jb(bb) {
-          let Lb = !1;
-          return bb.split("\n").map((bb => (bb.startsWith("```") && (Lb = !Lb), !Lb && /^#{3,} /.test(bb) ? bb.slice(1) : bb))).join("\n")
+        function yx(xx) {
+          let px = !1;
+          return xx.split("\n").map((xx => (xx.startsWith("```") && (px = !px), !px && /^#{3,} /.test(xx) ? xx.slice(1) : xx))).join("\n")
         }
 
-        function Ib(bb) {
-          return "readme" === bb ? "getting-started" : ob(bb)
+        function Dx(xx) {
+          return "readme" === xx ? "getting-started" : Xx(xx)
         }
-        const Eb = "## Glossary of Referenced Types";
-        const Ob = [{
+        const Jx = "## Glossary of Referenced Types";
+        const Qx = [{
             id: "welcome",
             slug: "",
             title: "Welcome",
@@ -425,28 +425,28 @@ export const modules = {
             summary: "Run JavaScript in Bloxd, from a single block to a whole custom game.",
             layout: "article",
             markdown: "# Welcome to the Bloxd Code API\n\nWrite JavaScript that runs inside Bloxd: make a block launch players into the sky, give your world its own shop, or build a whole custom game with rounds, teams and a winner.\n\n## New to coding in Bloxd?\n\nStart with [Getting started](#readme), which explains code blocks, boards and World Code, and where each one runs. Then copy something from [Snippets](#snippets) into a code block and change it to see what happens.\n\n## Building a game\n\n[Callbacks](#callbacks) let your World Code react to players joining, chatting, breaking blocks and more. The [How-Tos](#howTo) walk through bigger features step by step, from plugins to a complete team game.\n\n## Looking something up\n\nThe [API Reference](#apiReference) lists every method on `api`. Settings for players, entities, mobs and vehicles each have their own page, and the Assets pages list every block, item, sound, particle, icon and skin name you can use. Press Ctrl K, or \u2318 K on a Mac, to search all of it.\n\n## What's new\n\nThe [Changelog](#changelog) lists what has changed in the Code API, newest first.\n\n## Get help\n\nAsk questions, report problems and suggest features on [our Discord](https://discord.gg/playbloxd)."
-          }, ...gb.d.flatMap((bb => {
-            const Lb = {
-              id: bb.id,
-              slug: Ib(bb.id),
-              title: bb.title,
-              markdown: bb.content,
-              ...pb[bb.id]
+          }, ...Lx.b.flatMap((xx => {
+            const px = {
+              id: xx.id,
+              slug: Dx(xx.id),
+              title: xx.title,
+              markdown: xx.content,
+              ...Bx[xx.id]
             };
-            if ("readme" === bb.id) return function(bb) {
-              const Lb = bb.markdown.indexOf(Eb),
-                Qb = bb.markdown.indexOf("\n```", Lb),
-                Yb = bb.markdown.indexOf("\n```", Qb + 1);
-              if (-1 === Lb || -1 === Qb || -1 === Yb) throw new Error(`Getting started has no "${Eb}" section with a code block`);
-              const Vb = bb.markdown.slice(Lb + 31, Qb).trim(),
-                Hb = [...eb(bb.markdown.slice(bb.markdown.indexOf("\n", Qb + 1) + 1, Yb))].map((bb => {
-                  let [Lb, Qb] = bb;
-                  return `## ${Lb}\n\n\`\`\`ts\n${Qb}\n\`\`\`\n`
+            if ("readme" === xx.id) return function(xx) {
+              const px = xx.markdown.indexOf(Jx),
+                gx = xx.markdown.indexOf("\n```", px),
+                Zx = xx.markdown.indexOf("\n```", gx + 1);
+              if (-1 === px || -1 === gx || -1 === Zx) throw new Error(`Getting started has no "${Jx}" section with a code block`);
+              const Px = xx.markdown.slice(px + 31, gx).trim(),
+                Ux = [...Cx(xx.markdown.slice(xx.markdown.indexOf("\n", gx + 1) + 1, Zx))].map((xx => {
+                  let [px, gx] = xx;
+                  return `## ${px}\n\n\`\`\`ts\n${gx}\n\`\`\`\n`
                 })),
-                Sb = bb.markdown.slice(bb.markdown.indexOf("\n", Yb + 1) + 1);
+                bx = xx.markdown.slice(xx.markdown.indexOf("\n", Zx + 1) + 1);
               return [{
-                ...bb,
-                markdown: `${bb.markdown.slice(0,Lb)}${Sb}`
+                ...xx,
+                markdown: `${xx.markdown.slice(0,px)}${bx}`
               }, {
                 id: "types",
                 slug: "types",
@@ -454,57 +454,57 @@ export const modules = {
                 icon: "tag",
                 summary: "The types the API Reference's parameters and return values refer to.",
                 layout: "article",
-                markdown: `# Types\n\n${Vb}\n\n${Hb.join("\n")}`
+                markdown: `# Types\n\n${Px}\n\n${Ux.join("\n")}`
               }]
-            }(Lb);
-            if ("howTo" === bb.id) {
+            }(px);
+            if ("howTo" === xx.id) {
               const {
-                parent: bb,
-                guides: Qb
-              } = function(bb) {
-                const [Lb, ...Qb] = bb.markdown.split(/^(?=## )/m), Yb = [Lb], Vb = [];
-                for (const Sb of Qb) {
-                  var Hb;
-                  const Lb = Sb.indexOf("\n"),
-                    Qb = Sb.slice(3, Lb).trim(),
-                    rb = Sb.slice(Lb + 1);
-                  if (!rb.includes("```")) {
-                    Yb.push(Sb);
+                parent: xx,
+                guides: gx
+              } = function(xx) {
+                const [px, ...gx] = xx.markdown.split(/^(?=## )/m), Zx = [px], Px = [];
+                for (const bx of gx) {
+                  var Ux;
+                  const px = bx.indexOf("\n"),
+                    gx = bx.slice(3, px).trim(),
+                    Fx = bx.slice(px + 1);
+                  if (!Fx.includes("```")) {
+                    Zx.push(bx);
                     continue
                   }
-                  const fb = null !== (Hb = Mb[Qb]) && void 0 !== Hb ? Hb : {
+                  const fx = null !== (Ux = ex[gx]) && void 0 !== Ux ? Ux : {
                     icon: "lightbulb",
-                    summary: `How to use ${Qb.toLowerCase()} in World Code.`
+                    summary: `How to use ${gx.toLowerCase()} in World Code.`
                   };
-                  Vb.push({
-                    id: `${bb.id}${Qb.split(/[^A-Za-z0-9]+/).map((bb=>bb.charAt(0).toUpperCase()+bb.slice(1))).join("")}`,
-                    slug: `${bb.slug}-${ob(Qb)}`,
-                    title: Qb,
+                  Px.push({
+                    id: `${xx.id}${gx.split(/[^A-Za-z0-9]+/).map((xx=>xx.charAt(0).toUpperCase()+xx.slice(1))).join("")}`,
+                    slug: `${xx.slug}-${Xx(gx)}`,
+                    title: gx,
                     layout: "article",
-                    sourceAnchor: (0, Pb.v)(Qb),
-                    markdown: `# ${Qb}\n\n${jb(rb)}`,
-                    ...fb
+                    sourceAnchor: (0, ox.r)(gx),
+                    markdown: `# ${gx}\n\n${yx(Fx)}`,
+                    ...fx
                   })
                 }
                 return {
                   parent: {
-                    ...bb,
-                    markdown: Yb.join(""),
-                    childPageIds: Vb.map((bb => bb.id))
+                    ...xx,
+                    markdown: Zx.join(""),
+                    childPageIds: Px.map((xx => xx.id))
                   },
-                  guides: Vb
+                  guides: Px
                 }
-              }(Lb);
-              return [bb, ...Qb]
+              }(px);
+              return [xx, ...gx]
             }
-            return [Lb]
+            return [px]
           }))],
-          Bb = [{
+          Kx = [{
             title: "Get started",
             pageIds: ["welcome", "readme", "snippets", "changelog"]
           }, {
             title: "How-Tos",
-            pageIds: ["howTo", ...Ob.filter((bb => void 0 !== bb.sourceAnchor)).map((bb => bb.id))]
+            pageIds: ["howTo", ...Qx.filter((xx => void 0 !== xx.sourceAnchor)).map((xx => xx.id))]
           }, {
             title: "Reference",
             pageIds: ["apiReference", "callbacks", "clientOptions", "types"]
@@ -519,42 +519,42 @@ export const modules = {
             pageIds: ["particles", "sounds", "icons", "skins", "blockNames", "itemNames"]
           }];
 
-        function hb(bb) {
-          return Ob.find((Lb => Lb.id === bb))
+        function Wx(xx) {
+          return Qx.find((px => px.id === xx))
         }
-        const tb = new Map;
+        const tx = new Map;
 
-        function Cb(bb) {
-          let Lb = tb.get(bb.id);
-          return Lb || (Lb = (0, Pb.z)(bb.markdown, "changelog" === bb.layout ? 3 : 2), tb.set(bb.id, Lb)), Lb
-        }
-
-        function qb(bb, Lb) {
-          return Cb(bb).sections.some((bb => bb.heading.anchor === Lb || bb.blocks.some((bb => "heading" === bb.kind && bb.anchor === Lb))))
+        function Ox(xx) {
+          let px = tx.get(xx.id);
+          return px || (px = (0, ox.w)(xx.markdown, "changelog" === xx.layout ? 3 : 2), tx.set(xx.id, px)), px
         }
 
-        function ub(bb) {
-          const [Lb, ...Qb] = bb.replace(/^#/, "").split("-"), Yb = Ob.find((bb => bb.id === Lb));
-          if (!Yb) return null;
-          const Vb = Qb.length > 0 ? (0, Pb.v)(Qb.join("-")) : "";
-          for (const Sb of null !== (Hb = Yb.childPageIds) && void 0 !== Hb ? Hb : []) {
-            var Hb;
-            const bb = hb(Sb);
-            if (bb.sourceAnchor === Vb) return {
-              page: bb,
+        function Vx(xx, px) {
+          return Ox(xx).sections.some((xx => xx.heading.anchor === px || xx.blocks.some((xx => "heading" === xx.kind && xx.anchor === px))))
+        }
+
+        function Mx(xx) {
+          const [px, ...gx] = xx.replace(/^#/, "").split("-"), Zx = Qx.find((xx => xx.id === px));
+          if (!Zx) return null;
+          const Px = gx.length > 0 ? (0, ox.r)(gx.join("-")) : "";
+          for (const bx of null !== (Ux = Zx.childPageIds) && void 0 !== Ux ? Ux : []) {
+            var Ux;
+            const xx = Wx(bx);
+            if (xx.sourceAnchor === Px) return {
+              page: xx,
               anchor: ""
             };
-            if (qb(bb, Vb)) return {
-              page: bb,
-              anchor: Vb
+            if (Vx(xx, Px)) return {
+              page: xx,
+              anchor: Px
             }
           }
           return {
-            page: Yb,
-            anchor: Vb
+            page: Zx,
+            anchor: Px
           }
         }
-        const cb = {
+        const Gx = {
           Examples: {
             pageId: "snippets",
             anchor: ""
@@ -569,182 +569,182 @@ export const modules = {
           }
         };
 
-        function yb(bb, Lb) {
-          let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const Yb = Lb.slug ? `${bb}/${Lb.slug}` : bb;
-          return Qb ? `${Yb}#${Qb}` : Yb
+        function Sx(xx, px) {
+          let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const Zx = px.slug ? `${xx}/${px.slug}` : xx;
+          return gx ? `${Zx}#${gx}` : Zx
         }
-        var Wb = Qb(6786);
-        const Db = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
-          Ub = new Set(["GameApi", "Console", "_TypeOf"]),
-          Zb = 4;
+        var ux = gx(6793);
+        const ix = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
+          rx = new Set(["GameApi", "Console", "_TypeOf"]),
+          mx = 4;
 
-        function nb(bb) {
-          let Lb = bb.length;
-          for (; Lb > 0 && "" === bb[Lb - 1].trim();) Lb--;
-          return bb.slice(0, Lb)
+        function Ex(xx) {
+          let px = xx.length;
+          for (; px > 0 && "" === xx[px - 1].trim();) px--;
+          return xx.slice(0, px)
         }
 
-        function vb(bb) {
-          var Lb;
-          const Qb = nb(bb);
-          if (null === (Lb = Qb.at(-1)) || void 0 === Lb || !Lb.trimEnd().endsWith("*/")) return {
-            lines: Qb,
+        function jx(xx) {
+          var px;
+          const gx = Ex(xx);
+          if (null === (px = gx.at(-1)) || void 0 === px || !px.trimEnd().endsWith("*/")) return {
+            lines: gx,
             doc: ""
           };
-          const Yb = Qb.findLastIndex((bb => bb.startsWith("/**")));
-          return -1 === Yb ? {
-            lines: Qb,
+          const Zx = gx.findLastIndex((xx => xx.startsWith("/**")));
+          return -1 === Zx ? {
+            lines: gx,
             doc: ""
           } : {
-            lines: nb(Qb.slice(0, Yb)),
-            doc: Qb.slice(Yb).join("\n")
+            lines: Ex(gx.slice(0, Zx)),
+            doc: gx.slice(Zx).join("\n")
           }
         }
 
-        function Rb(bb) {
-          var Lb;
-          const Qb = bb.split("\n"),
-            Yb = Qb.flatMap(((bb, Lb) => Db.test(bb) ? [Lb] : []));
-          let Vb = vb(Qb.slice(0, null !== (Lb = Yb[0]) && void 0 !== Lb ? Lb : Qb.length)).doc;
-          return Yb.map(((bb, Lb) => {
-            var Hb;
-            const Sb = vb(Qb.slice(bb, null !== (Hb = Yb[Lb + 1]) && void 0 !== Hb ? Hb : Qb.length)),
-              rb = {
-                name: Qb[bb].match(Db)[1],
-                doc: Vb,
-                lines: Sb.lines
+        function Rx(xx) {
+          var px;
+          const gx = xx.split("\n"),
+            Zx = gx.flatMap(((xx, px) => ix.test(xx) ? [px] : []));
+          let Px = jx(gx.slice(0, null !== (px = Zx[0]) && void 0 !== px ? px : gx.length)).doc;
+          return Zx.map(((xx, px) => {
+            var Ux;
+            const bx = jx(gx.slice(xx, null !== (Ux = Zx[px + 1]) && void 0 !== Ux ? Ux : gx.length)),
+              Fx = {
+                name: gx[xx].match(ix)[1],
+                doc: Px,
+                lines: bx.lines
               };
-            return Vb = Sb.doc, rb
+            return Px = bx.doc, Fx
           }))
         }
 
-        function db(bb) {
-          var Lb;
-          const Qb = bb.match(/^readonly \[([\s\S]*)\]$/);
-          return Qb ? null !== (Lb = Qb[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== Lb ? Lb : [] : null
+        function Ax(xx) {
+          var px;
+          const gx = xx.match(/^readonly \[([\s\S]*)\]$/);
+          return gx ? null !== (px = gx[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== px ? px : [] : null
         }
 
-        function bL(bb) {
-          if (!bb.startsWith("{") || !bb.endsWith("}")) return null;
-          const Lb = {
+        function xp(xx) {
+          if (!xx.startsWith("{") || !xx.endsWith("}")) return null;
+          const px = {
               keys: [],
               values: []
             },
-            Qb = bb => {
-              const Qb = bb.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
-              Qb && (Lb.keys.push(Qb[1].startsWith('"') ? Qb[1] : `"${Qb[1]}"`), Lb.values.push(Qb[2].trim()))
+            gx = xx => {
+              const gx = xx.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
+              gx && (px.keys.push(gx[1].startsWith('"') ? gx[1] : `"${gx[1]}"`), px.values.push(gx[2].trim()))
             };
-          let Yb = 0,
-            Vb = "";
-          for (const Hb of bb.slice(1, -1)) "{[(".includes(Hb) ? Yb++ : "}])".includes(Hb) && Yb--, ";" === Hb && 0 === Yb ? (Qb(Vb), Vb = "") : Vb += Hb;
-          return Qb(Vb), Lb
+          let Zx = 0,
+            Px = "";
+          for (const Ux of xx.slice(1, -1)) "{[(".includes(Ux) ? Zx++ : "}])".includes(Ux) && Zx--, ";" === Ux && 0 === Zx ? (gx(Px), Px = "") : Px += Ux;
+          return gx(Px), px
         }
 
-        function LL(bb) {
-          return bb.length > Zb ? `\n\t| ${bb.join("\n\t| ")}` : bb.join(" | ")
+        function pp(xx) {
+          return xx.length > mx ? `\n\t| ${xx.join("\n\t| ")}` : xx.join(" | ")
         }
 
-        function QL(bb, Lb) {
-          const Qb = function(bb, Lb) {
-            return bb.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((bb, Qb) => {
-              var Yb;
-              const Vb = null === (Yb = Lb.get(Qb)) || void 0 === Yb ? void 0 : Yb.object;
-              return Vb ? LL(Vb.values) : bb
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((bb, Qb) => {
-              var Yb, Vb;
-              const Hb = null === (Yb = Lb.get(Qb)) || void 0 === Yb || null === (Vb = Yb.object) || void 0 === Vb ? void 0 : Vb.values.map(db);
-              return null !== Hb && void 0 !== Hb && Hb.every((bb => null !== bb)) ? LL([...new Set(Hb.flat())]) : bb
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((bb, Qb) => {
-              var Yb;
-              const Vb = null === (Yb = Lb.get(Qb)) || void 0 === Yb ? void 0 : Yb.members;
-              return Vb ? LL(Vb) : bb
-            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((bb, Qb) => {
-              var Yb;
-              const Vb = null === (Yb = Lb.get(Qb)) || void 0 === Yb ? void 0 : Yb.object;
-              return Vb ? LL(Vb.keys) : bb
-            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((bb, Qb) => {
-              var Yb, Vb;
-              return null !== (Yb = null === (Vb = Lb.get(Qb)) || void 0 === Vb ? void 0 : Vb.text) && void 0 !== Yb ? Yb : bb
+        function gp(xx, px) {
+          const gx = function(xx, px) {
+            return xx.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((xx, gx) => {
+              var Zx;
+              const Px = null === (Zx = px.get(gx)) || void 0 === Zx ? void 0 : Zx.object;
+              return Px ? pp(Px.values) : xx
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((xx, gx) => {
+              var Zx, Px;
+              const Ux = null === (Zx = px.get(gx)) || void 0 === Zx || null === (Px = Zx.object) || void 0 === Px ? void 0 : Px.values.map(Ax);
+              return null !== Ux && void 0 !== Ux && Ux.every((xx => null !== xx)) ? pp([...new Set(Ux.flat())]) : xx
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((xx, gx) => {
+              var Zx;
+              const Px = null === (Zx = px.get(gx)) || void 0 === Zx ? void 0 : Zx.members;
+              return Px ? pp(Px) : xx
+            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((xx, gx) => {
+              var Zx;
+              const Px = null === (Zx = px.get(gx)) || void 0 === Zx ? void 0 : Zx.object;
+              return Px ? pp(Px.keys) : xx
+            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((xx, gx) => {
+              var Zx, Px;
+              return null !== (Zx = null === (Px = px.get(gx)) || void 0 === Px ? void 0 : Px.text) && void 0 !== Zx ? Zx : xx
             }))
-          }(bb.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), Lb);
-          return [bb.doc, Qb].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
+          }(xx.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), px);
+          return [xx.doc, gx].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
         }
 
-        function YL(bb) {
-          const Lb = Rb(bb),
-            Qb = function(bb) {
-              const Lb = new Map,
-                Qb = bb.find((bb => "_TypeOf" === bb.name));
-              let Yb = null;
-              const Vb = () => {
-                if (Yb) {
-                  const bb = Yb.lines.join("\n");
-                  Lb.set(Yb.name, {
-                    text: bb,
-                    members: db(bb),
-                    object: bL(bb)
+        function Zp(xx) {
+          const px = Rx(xx),
+            gx = function(xx) {
+              const px = new Map,
+                gx = xx.find((xx => "_TypeOf" === xx.name));
+              let Zx = null;
+              const Px = () => {
+                if (Zx) {
+                  const xx = Zx.lines.join("\n");
+                  px.set(Zx.name, {
+                    text: xx,
+                    members: Ax(xx),
+                    object: xp(xx)
                   })
                 }
               };
-              for (const Hb of Qb.lines.slice(1, -1)) {
-                const bb = Hb.match(/^\t([\w$]+): (.+)$/);
-                bb ? (Vb(), Yb = {
-                  name: bb[1],
-                  lines: [bb[2]]
-                }) : Yb && Yb.lines.push(Hb.replace(/^\t/, ""))
+              for (const Ux of gx.lines.slice(1, -1)) {
+                const xx = Ux.match(/^\t([\w$]+): (.+)$/);
+                xx ? (Px(), Zx = {
+                  name: xx[1],
+                  lines: [xx[2]]
+                }) : Zx && Zx.lines.push(Ux.replace(/^\t/, ""))
               }
-              return Vb(), Lb
-            }(Lb),
-            Yb = new Map;
-          for (const Vb of Lb) Ub.has(Vb.name) || Yb.has(Vb.name) || Yb.set(Vb.name, QL(Vb, Qb));
-          return Yb
+              return Px(), px
+            }(px),
+            Zx = new Map;
+          for (const Px of px) rx.has(Px.name) || Zx.has(Px.name) || Zx.set(Px.name, gp(Px, gx));
+          return Zx
         }
-        let VL, HL, SL;
+        let Pp, Up, bp;
 
-        function rL() {
-          return HL ??= function(bb) {
-            const Lb = Rb(bb).find((bb => "GameApi" === bb.name)),
-              Qb = new Map,
-              Yb = Lb.lines;
-            for (let Hb = 0; Hb < Yb.length; Hb++) {
-              var Vb;
-              if (!Yb[Hb].trimStart().startsWith("/**")) continue;
-              const bb = Hb;
-              for (; Hb < Yb.length && !Yb[Hb].includes("*/");) Hb++;
-              const Lb = null === (Vb = Yb[Hb + 1]) || void 0 === Vb ? void 0 : Vb.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
-              if (!Lb) continue;
-              let Sb = null;
-              const rb = [];
-              let fb = "description",
-                mb = !1;
-              for (const Qb of Yb.slice(bb, Hb + 1).join("\n").split("\n").map((bb => bb.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
-                const bb = Qb.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
-                bb ? (Sb = bb[1].trim(), fb = "deprecation") : Qb.startsWith("@") ? (fb = "otherTag", mb = !0) : "" === Qb.trim() ? mb || (fb = "description", rb.push(Qb)) : "deprecation" !== fb || /^[A-Z]/.test(Qb.trim()) ? "otherTag" !== fb && (fb = "description", rb.push(Qb)) : Sb = `${Sb} ${Qb.trim()}`.trim()
+        function Fp() {
+          return Up ??= function(xx) {
+            const px = Rx(xx).find((xx => "GameApi" === xx.name)),
+              gx = new Map,
+              Zx = px.lines;
+            for (let Ux = 0; Ux < Zx.length; Ux++) {
+              var Px;
+              if (!Zx[Ux].trimStart().startsWith("/**")) continue;
+              const xx = Ux;
+              for (; Ux < Zx.length && !Zx[Ux].includes("*/");) Ux++;
+              const px = null === (Px = Zx[Ux + 1]) || void 0 === Px ? void 0 : Px.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
+              if (!px) continue;
+              let bx = null;
+              const Fx = [];
+              let fx = "description",
+                zx = !1;
+              for (const gx of Zx.slice(xx, Ux + 1).join("\n").split("\n").map((xx => xx.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
+                const xx = gx.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
+                xx ? (bx = xx[1].trim(), fx = "deprecation") : gx.startsWith("@") ? (fx = "otherTag", zx = !0) : "" === gx.trim() ? zx || (fx = "description", Fx.push(gx)) : "deprecation" !== fx || /^[A-Z]/.test(gx.trim()) ? "otherTag" !== fx && (fx = "description", Fx.push(gx)) : bx = `${bx} ${gx.trim()}`.trim()
               }
-              Qb.set(Lb[1], {
-                deprecation: Sb,
-                description: rb.join("\n").trim()
+              gx.set(px[1], {
+                deprecation: bx,
+                description: Fx.join("\n").trim()
               })
             }
-            return Qb
-          }(Wb.default), HL
+            return gx
+          }(ux.default), Up
         }
 
-        function fL() {
-          if (!SL) {
-            SL = new Map;
-            for (const bb of Ob) {
-              const Lb = (0, Pb.x)(Cb(bb)).flatMap((bb => bb.blocks));
-              for (const bb of (0, Pb.l)(Lb))
-                if ("ts" === bb.lang || "typescript" === bb.lang)
-                  for (const [Lb, Qb] of eb(bb.code)) SL.set(Lb, Qb)
+        function fp() {
+          if (!bp) {
+            bp = new Map;
+            for (const xx of Qx) {
+              const px = (0, ox.s)(Ox(xx)).flatMap((xx => xx.blocks));
+              for (const xx of (0, ox.i)(px))
+                if ("ts" === xx.lang || "typescript" === xx.lang)
+                  for (const [px, gx] of Cx(xx.code)) bp.set(px, gx)
             }
-            for (const [bb, Lb] of(VL ??= YL(Wb.default), VL)) SL.has(bb) || SL.set(bb, Lb)
+            for (const [xx, px] of(Pp ??= Zp(ux.default), Pp)) bp.has(xx) || bp.set(xx, px)
           }
-          return SL
+          return bp
         }
-        const mL = {
+        const zp = {
           BlockName: "blockNames",
           BlockNameOrId: "blockNames",
           ItemName: "itemNames",
@@ -761,332 +761,332 @@ export const modules = {
           VehicleSetting: "vehicleSettings",
           SettableVehicleSetting: "vehicleSettings"
         };
-        let AL;
+        let kp;
 
-        function FL() {
-          if (!AL) {
-            AL = new Map;
-            for (const bb of Ob)
-              if (Kb(bb.layout))
-                for (const Lb of Cb(bb).sections) AL.has(Lb.heading.text) || AL.set(Lb.heading.text, {
-                  pageId: bb.id,
-                  anchor: Lb.heading.anchor
+        function sp() {
+          if (!kp) {
+            kp = new Map;
+            for (const xx of Qx)
+              if (Hx(xx.layout))
+                for (const px of Ox(xx).sections) kp.has(px.heading.text) || kp.set(px.heading.text, {
+                  pageId: xx.id,
+                  anchor: px.heading.anchor
                 })
           }
-          return AL
+          return kp
         }
 
-        function wL(bb) {
-          const Lb = bb.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
-          return Lb ? FL().get(Lb[1]) : void 0
+        function ap(xx) {
+          const px = xx.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
+          return px ? sp().get(px[1]) : void 0
         }
-        var XL = Qb(1560);
-        const GL = (0, Yb.createContext)("/docs"),
-          TL = (0, Yb.createContext)(null),
-          kL = (0, Yb.createContext)(!1),
-          iL = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
+        var wp = gx(1518);
+        const Np = (0, Zx.createContext)("/docs"),
+          lp = (0, Zx.createContext)(null),
+          Ip = (0, Zx.createContext)(!1),
+          cp = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
 
-        function aL(bb) {
-          const Lb = bb.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
-          return Lb ? Lb[1] : null
+        function vp(xx) {
+          const px = xx.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
+          return px ? px[1] : null
         }
 
-        function lL(bb) {
+        function dp(xx) {
           let {
-            colour: Lb
-          } = bb;
-          return (0, Gb.jsx)("span", {
+            colour: px
+          } = xx;
+          return (0, Nx.jsx)("span", {
             className: "DocsColourSwatch",
             style: {
-              background: Lb
+              background: px
             },
             "aria-hidden": "true"
           })
         }
 
-        function NL(bb) {
-          const Lb = [];
-          let Qb = 0;
-          for (const Yb of bb.matchAll(iL)) Lb.push(bb.slice(Qb, Yb.index), (0, Gb.jsx)(lL, {
-            colour: Yb[0]
-          }), Yb[0]), Qb = Yb.index + Yb[0].length;
-          return Lb.push(bb.slice(Qb)), Lb
+        function Yp(xx) {
+          const px = [];
+          let gx = 0;
+          for (const Zx of xx.matchAll(cp)) px.push(xx.slice(gx, Zx.index), (0, Nx.jsx)(dp, {
+            colour: Zx[0]
+          }), Zx[0]), gx = Zx.index + Zx[0].length;
+          return px.push(xx.slice(gx)), px
         }
 
-        function sL(bb) {
+        function qp(xx) {
           let {
-            href: Lb,
-            children: Qb
-          } = bb;
-          const Vb = (0, Yb.useContext)(GL);
-          if (Lb.startsWith("#")) {
-            const bb = ub(Lb);
-            if (bb) return (0, Gb.jsx)(Sb.c, {
-              to: yb(Vb, bb.page, bb.anchor),
-              children: (0, Gb.jsx)(kL.Provider, {
+            href: px,
+            children: gx
+          } = xx;
+          const Px = (0, Zx.useContext)(Np);
+          if (px.startsWith("#")) {
+            const xx = Mx(px);
+            if (xx) return (0, Nx.jsx)(bx.d, {
+              to: Sx(Px, xx.page, xx.anchor),
+              children: (0, Nx.jsx)(Ip.Provider, {
                 value: !0,
-                children: Qb
+                children: gx
               })
             })
           }
-          return (0, Gb.jsx)("a", {
-            href: Lb,
+          return (0, Nx.jsx)("a", {
+            href: px,
             target: "_blank",
             rel: "noopener noreferrer",
-            children: (0, Gb.jsx)(kL.Provider, {
+            children: (0, Nx.jsx)(Ip.Provider, {
               value: !0,
-              children: Qb
+              children: gx
             })
           })
         }
 
-        function xL(bb) {
+        function hp(xx) {
           let {
-            code: Lb
-          } = bb;
-          const Qb = (0, Yb.useContext)(GL);
-          if ((0, Yb.useContext)(kL)) return (0, Gb.jsx)("code", {
+            code: px
+          } = xx;
+          const gx = (0, Zx.useContext)(Np);
+          if ((0, Zx.useContext)(Ip)) return (0, Nx.jsx)("code", {
             className: "DocsInlineCode",
-            children: Lb
+            children: px
           });
-          if (fL().has(Lb)) return (0, Gb.jsx)(JL, {
-            type: Lb
+          if (fp().has(px)) return (0, Nx.jsx)(Tp, {
+            type: px
           });
-          const Vb = wL(Lb);
-          if (Vb) return (0, Gb.jsx)(Sb.c, {
+          const Px = ap(px);
+          if (Px) return (0, Nx.jsx)(bx.d, {
             className: "DocsInlineCode DocsSymbolLink",
-            to: yb(Qb, hb(Vb.pageId), Vb.anchor),
-            children: Lb
+            to: Sx(gx, Wx(Px.pageId), Px.anchor),
+            children: px
           });
-          const Hb = aL(Lb);
-          return (0, Gb.jsxs)("code", {
+          const Ux = vp(px);
+          return (0, Nx.jsxs)("code", {
             className: "DocsInlineCode",
-            children: [Hb && (0, Gb.jsx)(lL, {
-              colour: Hb
-            }), Lb]
+            children: [Ux && (0, Nx.jsx)(dp, {
+              colour: Ux
+            }), px]
           })
         }
 
-        function zL(bb) {
+        function np(xx) {
           let {
-            text: Lb
-          } = bb;
-          const Qb = [];
-          let Vb = 0;
-          for (const Yb of Lb.matchAll(Pb.g)) {
-            Yb.index > Vb && Qb.push(...NL(Lb.slice(Vb, Yb.index)));
-            const [, bb, Hb, Sb, rb, fb] = Yb;
-            bb ? Qb.push((0, Gb.jsx)(xL, {
-              code: (0, Pb.o)(bb, Hb)
-            })) : Sb ? Qb.push((0, Gb.jsx)("strong", {
-              children: (0, Gb.jsx)(zL, {
-                text: Sb
+            text: px
+          } = xx;
+          const gx = [];
+          let Px = 0;
+          for (const Zx of px.matchAll(ox.g)) {
+            Zx.index > Px && gx.push(...Yp(px.slice(Px, Zx.index)));
+            const [, xx, Ux, bx, Fx, fx] = Zx;
+            xx ? gx.push((0, Nx.jsx)(hp, {
+              code: (0, ox.j)(xx, Ux)
+            })) : bx ? gx.push((0, Nx.jsx)("strong", {
+              children: (0, Nx.jsx)(np, {
+                text: bx
               })
-            })) : Qb.push((0, Gb.jsx)(sL, {
-              href: fb,
-              children: (0, Gb.jsx)(zL, {
-                text: rb
+            })) : gx.push((0, Nx.jsx)(qp, {
+              href: fx,
+              children: (0, Nx.jsx)(np, {
+                text: Fx
               })
-            })), Vb = Yb.index + Yb[0].length
+            })), Px = Zx.index + Zx[0].length
           }
-          return Vb < Lb.length && Qb.push(...NL(Lb.slice(Vb))), (0, Gb.jsx)(Gb.Fragment, {
-            children: Qb.map(((bb, Lb) => (0, Gb.jsx)(Yb.Fragment, {
-              children: bb
-            }, Lb)))
+          return Px < px.length && gx.push(...Yp(px.slice(Px))), (0, Nx.jsx)(Nx.Fragment, {
+            children: gx.map(((xx, px) => (0, Nx.jsx)(Zx.Fragment, {
+              children: xx
+            }, px)))
           })
         }
-        const PL = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
-          gL = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
+        const op = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
+          Lp = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
 
-        function JL(bb) {
+        function Tp(xx) {
           let {
-            type: Lb
-          } = bb;
-          const Qb = fL(),
-            Vb = [];
-          for (const Yb of Lb.trim().matchAll(PL)) {
-            const [bb, Lb, Hb, Sb, rb] = Yb;
-            Lb ? Vb.push((0, Gb.jsx)("span", {
+            type: px
+          } = xx;
+          const gx = fp(),
+            Px = [];
+          for (const Zx of px.trim().matchAll(op)) {
+            const [xx, px, Ux, bx, Fx] = Zx;
+            px ? Px.push((0, Nx.jsx)("span", {
               className: "DocsTypeString",
-              children: bb
-            })) : Hb && Qb.has(Hb) ? Vb.push((0, Gb.jsx)(ML, {
-              name: Hb,
-              definition: Qb.get(Hb)
-            })) : Hb ? Vb.push((0, Gb.jsx)("span", {
-              className: gL.has(Hb) ? "DocsTypeKeyword" : "DocsTypeName",
-              children: bb
-            })) : Sb ? Vb.push((0, Gb.jsx)("span", {
+              children: xx
+            })) : Ux && gx.has(Ux) ? Px.push((0, Nx.jsx)(ep, {
+              name: Ux,
+              definition: gx.get(Ux)
+            })) : Ux ? Px.push((0, Nx.jsx)("span", {
+              className: Lp.has(Ux) ? "DocsTypeKeyword" : "DocsTypeName",
+              children: xx
+            })) : bx ? Px.push((0, Nx.jsx)("span", {
               className: "DocsTypeNumber",
-              children: bb
-            })) : rb ? Vb.push(" ") : Vb.push((0, Gb.jsx)("span", {
+              children: xx
+            })) : Fx ? Px.push(" ") : Px.push((0, Nx.jsx)("span", {
               className: "DocsTypePunctuation",
-              children: bb
+              children: xx
             }))
           }
-          return (0, Gb.jsx)("code", {
+          return (0, Nx.jsx)("code", {
             className: "DocsInlineCode DocsTypeText",
-            children: Vb.map(((bb, Lb) => (0, Gb.jsx)(Yb.Fragment, {
-              children: bb
-            }, Lb)))
+            children: Px.map(((xx, px) => (0, Nx.jsx)(Zx.Fragment, {
+              children: xx
+            }, px)))
           })
         }
-        const eL = 480,
-          KL = 6;
-        let pL = 0;
+        const Cp = 480,
+          Hp = 6;
+        let Bp = 0;
 
-        function ML(bb) {
+        function ep(xx) {
           let {
-            name: Lb,
-            definition: Qb
-          } = bb;
-          const Vb = (0, Yb.useContext)(GL),
-            Hb = mL[Lb],
-            rb = (0, Yb.useRef)(null),
-            fb = (0, Yb.useRef)(null),
-            Ab = (0, Yb.useRef)(null),
-            [Fb, wb] = (0, Yb.useState)(!1),
-            [Xb, Tb] = (0, Yb.useState)(null),
-            ib = (0, Yb.useRef)(),
-            ab = (0, Yb.useContext)(TL),
-            [lb] = (0, Yb.useState)((() => "DocsTypePopover-" + pL++)),
-            Nb = () => {
-              clearTimeout(ib.current), wb(!0)
+            name: px,
+            definition: gx
+          } = xx;
+          const Px = (0, Zx.useContext)(Np),
+            Ux = zp[px],
+            Fx = (0, Zx.useRef)(null),
+            fx = (0, Zx.useRef)(null),
+            kx = (0, Zx.useRef)(null),
+            [sx, ax] = (0, Zx.useState)(!1),
+            [wx, lx] = (0, Zx.useState)(null),
+            cx = (0, Zx.useRef)(),
+            vx = (0, Zx.useContext)(lp),
+            [dx] = (0, Zx.useState)((() => "DocsTypePopover-" + Bp++)),
+            Yx = () => {
+              clearTimeout(cx.current), ax(!0)
             },
-            sb = () => {
-              clearTimeout(ib.current), ib.current = setTimeout((() => {
-                wb(!1)
+            qx = () => {
+              clearTimeout(cx.current), cx.current = setTimeout((() => {
+                ax(!1)
               }), 120)
             };
-          return (0, Yb.useEffect)((() => {
-            if (!Fb) return;
-            const bb = bb => {
-              if ("Escape" === bb.key) {
-                var Lb, Qb;
-                if (null !== (Lb = fb.current) && void 0 !== Lb && Lb.contains(document.activeElement)) null === (Qb = rb.current) || void 0 === Qb || Qb.focus();
-                wb(!1)
+          return (0, Zx.useEffect)((() => {
+            if (!sx) return;
+            const xx = xx => {
+              if ("Escape" === xx.key) {
+                var px, gx;
+                if (null !== (px = fx.current) && void 0 !== px && px.contains(document.activeElement)) null === (gx = Fx.current) || void 0 === gx || gx.focus();
+                ax(!1)
               }
             };
-            return document.addEventListener("keydown", bb), () => {
-              document.removeEventListener("keydown", bb)
+            return document.addEventListener("keydown", xx), () => {
+              document.removeEventListener("keydown", xx)
             }
-          }), [Fb]), (0, Yb.useEffect)((() => () => {
-            clearTimeout(ib.current)
-          }), []), (0, Yb.useLayoutEffect)((() => {
-            if (!Fb || !rb.current || !fb.current) return void Tb(null);
-            const bb = rb.current.getBoundingClientRect(),
-              Lb = fb.current.offsetHeight,
-              Qb = Math.min(eL, window.innerWidth - 32),
-              Yb = Math.min(Math.max(16, bb.left), window.innerWidth - Qb - 16),
-              Vb = bb.bottom + KL + Lb < window.innerHeight;
-            Tb({
-              left: Yb,
-              top: Vb ? bb.bottom + KL : Math.max(16, bb.top - KL - Lb)
+          }), [sx]), (0, Zx.useEffect)((() => () => {
+            clearTimeout(cx.current)
+          }), []), (0, Zx.useLayoutEffect)((() => {
+            if (!sx || !Fx.current || !fx.current) return void lx(null);
+            const xx = Fx.current.getBoundingClientRect(),
+              px = fx.current.offsetHeight,
+              gx = Math.min(Cp, window.innerWidth - 32),
+              Zx = Math.min(Math.max(16, xx.left), window.innerWidth - gx - 16),
+              Px = xx.bottom + Hp + px < window.innerHeight;
+            lx({
+              left: Zx,
+              top: Px ? xx.bottom + Hp : Math.max(16, xx.top - Hp - px)
             })
-          }), [Fb]), (0, Gb.jsxs)(Gb.Fragment, {
-            children: [(0, Gb.jsx)("button", {
+          }), [sx]), (0, Nx.jsxs)(Nx.Fragment, {
+            children: [(0, Nx.jsx)("button", {
               type: "button",
-              ref: rb,
+              ref: Fx,
               className: "DocsTypeLink",
-              "aria-expanded": Fb,
-              "aria-describedby": Fb ? lb : void 0,
-              onMouseEnter: Nb,
-              onMouseLeave: sb,
-              onFocus: Nb,
-              onBlur: sb,
-              onKeyDown: bb => {
-                "Tab" === bb.key && !bb.shiftKey && Ab.current && (bb.preventDefault(), Ab.current.focus())
+              "aria-expanded": sx,
+              "aria-describedby": sx ? dx : void 0,
+              onMouseEnter: Yx,
+              onMouseLeave: qx,
+              onFocus: Yx,
+              onBlur: qx,
+              onKeyDown: xx => {
+                "Tab" === xx.key && !xx.shiftKey && kx.current && (xx.preventDefault(), kx.current.focus())
               },
-              onClick: Nb,
-              children: Lb
-            }), Fb && (0, mb.createPortal)((0, Gb.jsxs)("span", {
-              ref: fb,
-              id: lb,
+              onClick: Yx,
+              children: px
+            }), sx && (0, zx.createPortal)((0, Nx.jsxs)("span", {
+              ref: fx,
+              id: dx,
               className: "DocsTypePopover",
               role: "tooltip",
-              style: Xb ? {
-                left: Xb.left,
-                top: Xb.top,
-                maxWidth: eL
+              style: wx ? {
+                left: wx.left,
+                top: wx.top,
+                maxWidth: Cp
               } : {
                 visibility: "hidden"
               },
-              onMouseEnter: Nb,
-              onMouseLeave: sb,
-              onFocus: Nb,
-              onBlur: sb,
-              children: [(0, Gb.jsxs)("span", {
+              onMouseEnter: Yx,
+              onMouseLeave: qx,
+              onFocus: Yx,
+              onBlur: qx,
+              children: [(0, Nx.jsxs)("span", {
                 className: "DocsTypePopoverHeader",
-                children: [(0, Gb.jsx)("span", {
+                children: [(0, Nx.jsx)("span", {
                   className: "DocsTypePopoverTitle",
-                  children: Lb
-                }), Hb && (0, Gb.jsxs)(Sb.c, {
-                  ref: Ab,
+                  children: px
+                }), Ux && (0, Nx.jsxs)(bx.d, {
+                  ref: kx,
                   className: "DocsTypePopoverLink",
-                  to: yb(Vb, hb(Hb)),
+                  to: Sx(Px, Wx(Ux)),
                   onClick: () => {
-                    wb(!1)
+                    ax(!1)
                   },
-                  onKeyDown: bb => {
-                    if ("Tab" === bb.key) {
-                      var Lb;
-                      if (bb.preventDefault(), bb.shiftKey || !rb.current || ! function(bb, Lb) {
-                          const Qb = [...document.querySelectorAll(XL.c)],
-                            Yb = Qb.slice(Qb.indexOf(bb) + 1).find((bb => bb.getClientRects().length > 0 && !(null !== Lb && void 0 !== Lb && Lb.contains(bb))));
-                          return null === Yb || void 0 === Yb || Yb.focus(), void 0 !== Yb
-                        }(rb.current, fb.current)) null === (Lb = rb.current) || void 0 === Lb || Lb.focus();
-                      bb.shiftKey || wb(!1)
+                  onKeyDown: xx => {
+                    if ("Tab" === xx.key) {
+                      var px;
+                      if (xx.preventDefault(), xx.shiftKey || !Fx.current || ! function(xx, px) {
+                          const gx = [...document.querySelectorAll(wp.d)],
+                            Zx = gx.slice(gx.indexOf(xx) + 1).find((xx => xx.getClientRects().length > 0 && !(null !== px && void 0 !== px && px.contains(xx))));
+                          return null === Zx || void 0 === Zx || Zx.focus(), void 0 !== Zx
+                        }(Fx.current, fx.current)) null === (px = Fx.current) || void 0 === px || px.focus();
+                      xx.shiftKey || ax(!1)
                     }
                   },
-                  children: [hb(Hb).title, (0, Gb.jsx)(kb, {
+                  children: [Wx(Ux).title, (0, Nx.jsx)(Ix, {
                     name: "arrow-right"
                   })]
                 })]
-              }), (0, Gb.jsx)(zb, {
+              }), (0, Nx.jsx)(nx, {
                 lang: "ts",
-                code: Qb,
+                code: gx,
                 compact: !0
               })]
-            }), null !== ab && void 0 !== ab ? ab : document.body)]
+            }), null !== vx && void 0 !== vx ? vx : document.body)]
           })
         }
-        var oL = Qb(901),
-          jL = Qb(6793),
-          IL = Qb(6796),
-          EL = Qb(6799);
-        const OL = {
+        var Xp = gx(909),
+          yp = gx(6796),
+          Dp = gx(6803),
+          Jp = gx(6805);
+        const Qp = {
           progressBar: {
-            YQ: 30,
-            VQ: .075,
-            SQ: 5,
-            rQ: !1,
+            Ng: 30,
+            lg: .075,
+            Ig: 5,
+            cg: !1,
             description: [{
               str: "Click repeatedly to complete!"
             }],
-            fQ: "fa-solid fa-computer-mouse",
+            vg: "fa-solid fa-computer-mouse",
             scale: 3,
             rotation: 15
           },
           timedClick: {
-            AQ: 3e3,
+            Yg: 3e3,
             icon: "fa-solid fa-computer-mouse",
             label: [{
               str: "Click to complete the QTE!"
             }],
-            FQ: !0,
+            qg: !0,
             scale: 3,
             rotation: 15,
-            wQ: !1
+            hg: !1
           },
           gravityBar: {
-            YQ: 30,
-            TQ: .25,
-            kQ: 3,
-            iQ: .8,
+            Ng: 30,
+            og: .25,
+            Lg: 3,
+            Tg: .8,
             gravity: 1,
-            aQ: 1.5,
-            lQ: 8,
-            NQ: 4,
-            rQ: !1,
+            Cg: 1.5,
+            Hg: 8,
+            Bg: 4,
+            cg: !1,
             description: [{
               str: "Hold to catch!"
             }],
@@ -1094,7 +1094,7 @@ export const modules = {
           },
           precisionBar: {
             speed: .5,
-            xQ: .15,
+            yg: .15,
             label: [{
               str: "Click when the marker is within the green zone."
             }],
@@ -1103,30 +1103,30 @@ export const modules = {
             rotation: 0
           },
           rhythmClick: {
-            gQ: 5,
-            JQ: 1200,
-            eQ: .15,
-            KQ: 3,
+            Jg: 5,
+            Qg: 1200,
+            Kg: .15,
+            Wg: 3,
             label: [{
               str: "Click when the circles align!"
             }],
             icon: ""
           }
         };
-        var BL = Qb(430),
-          hL = Qb(2395);
+        var Kp = gx(475),
+          Wp = gx(2386);
 
-        function tL(bb) {
-          return bb.startsWith("fa-")
+        function tp(xx) {
+          return xx.startsWith("fa-")
         }
-        const CL = {
+        const Op = {
             text: "Text",
             icon: "Icon",
             progressBar: "Progress bar",
             keyBinding: "Key binding",
             other: "Other"
           },
-          qL = {
+          Vp = {
             text: "Text",
             icon: {
               icon: "Pixelated Heart"
@@ -1141,10 +1141,10 @@ export const modules = {
             }
           };
 
-        function uL(bb) {
-          return "string" === typeof bb ? "text" : "entityName" in bb || "translationKey" in bb ? "other" : (0, BL.zb)(bb) ? "progressBar" : (0, BL.yb)(bb) ? "keyBinding" : "icon" in bb ? "icon" : "str" in bb && "string" === typeof bb.str ? "text" : "other"
+        function Mp(xx) {
+          return "string" === typeof xx ? "text" : "entityName" in xx || "translationKey" in xx ? "other" : (0, Kp.tb)(xx) ? "progressBar" : (0, Kp.rb)(xx) ? "keyBinding" : "icon" in xx ? "icon" : "str" in xx && "string" === typeof xx.str ? "text" : "other"
         }
-        const cL = [{
+        const Gp = [{
             path: ["style", "color"],
             label: "Colour",
             field: {
@@ -1182,7 +1182,7 @@ export const modules = {
             },
             defaultText: "1"
           }],
-          yL = {
+          Sp = {
             text: [{
               path: ["str"],
               label: "Text",
@@ -1191,7 +1191,7 @@ export const modules = {
                 multiline: !0
               },
               isRequired: !0
-            }, ...cL],
+            }, ...Gp],
             icon: [{
               path: ["icon"],
               label: "Icon",
@@ -1262,360 +1262,360 @@ export const modules = {
               label: "Action",
               field: {
                 kind: "choice",
-                options: hL.k
+                options: Wp.l
               },
               isRequired: !0
-            }, ...cL],
+            }, ...Gp],
             other: []
           };
 
-        function WL(bb) {
-          return "string" === typeof bb ? {
-            str: bb
-          } : bb
+        function ip(xx) {
+          return "string" === typeof xx ? {
+            str: xx
+          } : xx
         }
 
-        function DL(bb, Lb) {
-          let Qb = WL(bb);
-          for (const Yb of Lb) Qb = Qb && "object" === typeof Qb ? Qb[Yb] : void 0;
-          return Qb
+        function rp(xx, px) {
+          let gx = ip(xx);
+          for (const Zx of px) gx = gx && "object" === typeof gx ? gx[Zx] : void 0;
+          return gx
         }
 
-        function UL(bb, Lb, Qb) {
-          const Yb = (bb, Vb) => {
-            var Hb;
-            const Sb = Lb[Vb],
-              rb = {
-                ...bb
+        function mp(xx, px, gx) {
+          const Zx = (xx, Px) => {
+            var Ux;
+            const bx = px[Px],
+              Fx = {
+                ...xx
               };
-            if (Vb === Lb.length - 1) return void 0 === Qb ? delete rb[Sb] : rb[Sb] = Qb, rb;
-            const fb = Yb(null !== (Hb = bb[Sb]) && void 0 !== Hb ? Hb : {}, Vb + 1);
-            return 0 === Object.keys(fb).length ? delete rb[Sb] : rb[Sb] = fb, rb
+            if (Px === px.length - 1) return void 0 === gx ? delete Fx[bx] : Fx[bx] = gx, Fx;
+            const fx = Zx(null !== (Ux = xx[bx]) && void 0 !== Ux ? Ux : {}, Px + 1);
+            return 0 === Object.keys(fx).length ? delete Fx[bx] : Fx[bx] = fx, Fx
           };
-          return function(bb) {
-            const Lb = Object.keys(bb);
-            return "string" === typeof bb.str && 1 === Lb.length ? bb.str : bb
-          }(Yb(WL(bb), 0))
+          return function(xx) {
+            const px = Object.keys(xx);
+            return "string" === typeof xx.str && 1 === px.length ? xx.str : xx
+          }(Zx(ip(xx), 0))
         }
 
-        function ZL(bb, Lb) {
-          const Qb = uL(bb),
-            Yb = yL[Qb].find((bb => bb.path.join(".") === Lb.join("."))),
-            Vb = null !== Yb && void 0 !== Yb && Yb.isRequired && "other" !== Qb ? DL(qL[Qb], Lb) : void 0;
-          return UL(bb, Lb, Vb)
+        function Ep(xx, px) {
+          const gx = Mp(xx),
+            Zx = Sp[gx].find((xx => xx.path.join(".") === px.join("."))),
+            Px = null !== Zx && void 0 !== Zx && Zx.isRequired && "other" !== gx ? rp(Vp[gx], px) : void 0;
+          return mp(xx, px, Px)
         }
 
-        function nL(bb) {
-          switch (uL(bb)) {
+        function jp(xx) {
+          switch (Mp(xx)) {
             case "text":
-              return String(DL(bb, ["str"]));
+              return String(rp(xx, ["str"]));
             case "icon":
-              return String(DL(bb, ["icon"]));
+              return String(rp(xx, ["icon"]));
             case "progressBar":
-              return `${Math.round(100*Number(DL(bb,["progress"])))}%`;
+              return `${Math.round(100*Number(rp(xx,["progress"])))}%`;
             case "keyBinding":
-              return String(DL(bb, ["action"]));
+              return String(rp(xx, ["action"]));
             case "other":
-              return JSON.stringify(bb)
+              return JSON.stringify(xx)
           }
         }
-        const vL = /^[A-Za-z_$][\w$]*$/;
+        const Rp = /^[A-Za-z_$][\w$]*$/;
 
-        function RL(bb) {
-          if (Array.isArray(bb)) return `[${bb.map(RL).join(", ")}]`;
-          if (bb && "object" === typeof bb) {
-            const Lb = Object.entries(bb).map((bb => {
-              let [Lb, Qb] = bb;
-              return `${vL.test(Lb)?Lb:JSON.stringify(Lb)}: ${RL(Qb)}`
+        function Ap(xx) {
+          if (Array.isArray(xx)) return `[${xx.map(Ap).join(", ")}]`;
+          if (xx && "object" === typeof xx) {
+            const px = Object.entries(xx).map((xx => {
+              let [px, gx] = xx;
+              return `${Rp.test(px)?px:JSON.stringify(px)}: ${Ap(gx)}`
             }));
-            return 0 === Lb.length ? "{}" : `{ ${Lb.join(", ")} }`
+            return 0 === px.length ? "{}" : `{ ${px.join(", ")} }`
           }
-          return JSON.stringify(bb)
+          return JSON.stringify(xx)
         }
 
-        function dL(bb) {
-          const Lb = bb.map(RL),
-            Qb = `[${Lb.join(", ")}]`;
-          return Qb.length <= 60 ? Qb : `[\n${Lb.map((bb=>`    ${bb},`)).join("\n")}\n]`
+        function xg(xx) {
+          const px = xx.map(Ap),
+            gx = `[${px.join(", ")}]`;
+          return gx.length <= 60 ? gx : `[\n${px.map((xx=>`    ${xx},`)).join("\n")}\n]`
         }
-        const bQ = {
+        const pg = {
           "\n": "\\n",
           "\r": "\\r",
           "\t": "\\t"
         };
 
-        function LQ(bb) {
-          let Lb = "";
-          for (let Vb = 0; Vb < bb.length; Vb++) {
-            const Hb = bb[Vb];
-            if ("\\" === Hb) {
-              var Qb;
-              const Yb = null !== (Qb = bb[Vb + 1]) && void 0 !== Qb ? Qb : "";
-              Lb += "'" === Yb ? "'" : Hb + Yb, Vb++
-            } else if ('"' === Hb) Lb += '\\"';
+        function gg(xx) {
+          let px = "";
+          for (let Px = 0; Px < xx.length; Px++) {
+            const Ux = xx[Px];
+            if ("\\" === Ux) {
+              var gx;
+              const Zx = null !== (gx = xx[Px + 1]) && void 0 !== gx ? gx : "";
+              px += "'" === Zx ? "'" : Ux + Zx, Px++
+            } else if ('"' === Ux) px += '\\"';
             else {
-              var Yb;
-              Lb += null !== (Yb = bQ[Hb]) && void 0 !== Yb ? Yb : Hb
+              var Zx;
+              px += null !== (Zx = pg[Ux]) && void 0 !== Zx ? Zx : Ux
             }
           }
-          return `"${Lb}"`
+          return `"${px}"`
         }
 
-        function QQ(bb) {
-          if ("string" === typeof bb) return !0;
-          if (!bb || "object" !== typeof bb || Array.isArray(bb)) return !1;
-          const Lb = bb;
-          return "ProgressBar" === Lb.type ? "number" === typeof Lb.progress : "StyledKeyBinding" === Lb.type ? hL.k.includes(Lb.action) : "string" === typeof Lb.icon || "string" === typeof Lb.str || "string" === typeof Lb.entityName || "string" === typeof Lb.translationKey
+        function Zg(xx) {
+          if ("string" === typeof xx) return !0;
+          if (!xx || "object" !== typeof xx || Array.isArray(xx)) return !1;
+          const px = xx;
+          return "ProgressBar" === px.type ? "number" === typeof px.progress : "StyledKeyBinding" === px.type ? Wp.l.includes(px.action) : "string" === typeof px.icon || "string" === typeof px.str || "string" === typeof px.entityName || "string" === typeof px.translationKey
         }
 
-        function YQ(bb) {
-          let Lb;
+        function Pg(xx) {
+          let px;
           try {
-            Lb = function(bb) {
-              let Lb = "",
-                Qb = "",
-                Yb = 0;
-              const Vb = () => {
-                Lb += Qb.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), Qb = ""
+            px = function(xx) {
+              let px = "",
+                gx = "",
+                Zx = 0;
+              const Px = () => {
+                px += gx.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), gx = ""
               };
-              for (; Yb < bb.length;) {
-                const Hb = bb.slice(Yb).search(/["'`]|\/\//);
-                if (-1 === Hb) {
-                  Qb += bb.slice(Yb);
+              for (; Zx < xx.length;) {
+                const Ux = xx.slice(Zx).search(/["'`]|\/\//);
+                if (-1 === Ux) {
+                  gx += xx.slice(Zx);
                   break
                 }
-                Qb += bb.slice(Yb, Yb + Hb);
-                const Sb = Yb + Hb,
-                  rb = bb[Sb];
-                if ("/" === rb) {
-                  const Lb = bb.indexOf("\n", Sb);
-                  Yb = -1 === Lb ? bb.length : Lb;
+                gx += xx.slice(Zx, Zx + Ux);
+                const bx = Zx + Ux,
+                  Fx = xx[bx];
+                if ("/" === Fx) {
+                  const px = xx.indexOf("\n", bx);
+                  Zx = -1 === px ? xx.length : px;
                   continue
                 }
-                if (Vb(), "`" === rb) throw new Error("Use quotes rather than template strings.");
-                let fb = Sb + 1;
-                for (; fb < bb.length && bb[fb] !== rb;) fb += "\\" === bb[fb] ? 2 : 1;
-                if (fb >= bb.length) throw new Error("A string is missing its closing quote.");
-                const mb = bb.slice(Sb + 1, fb);
-                Lb += LQ(mb), Yb = fb + 1
+                if (Px(), "`" === Fx) throw new Error("Use quotes rather than template strings.");
+                let fx = bx + 1;
+                for (; fx < xx.length && xx[fx] !== Fx;) fx += "\\" === xx[fx] ? 2 : 1;
+                if (fx >= xx.length) throw new Error("A string is missing its closing quote.");
+                const zx = xx.slice(bx + 1, fx);
+                px += gg(zx), Zx = fx + 1
               }
-              return Vb(), JSON.parse(Lb)
-            }(bb.trim())
-          } catch (Yb) {
+              return Px(), JSON.parse(px)
+            }(xx.trim())
+          } catch (Zx) {
             return {
               parts: null,
-              error: Yb instanceof SyntaxError ? "This isn't a valid array yet." : Yb.message
+              error: Zx instanceof SyntaxError ? "This isn't a valid array yet." : Zx.message
             }
           }
-          if (!Array.isArray(Lb)) return {
+          if (!Array.isArray(px)) return {
             parts: null,
             error: 'Styled text is an array, e.g. ["Hello ", { str: "world" }]'
           };
-          const Qb = Lb.findIndex((bb => !QQ(bb)));
-          return -1 !== Qb ? {
+          const gx = px.findIndex((xx => !Zg(xx)));
+          return -1 !== gx ? {
             parts: null,
-            error: `Part ${Qb+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
+            error: `Part ${gx+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
           } : {
-            parts: Lb,
+            parts: px,
             error: null
           }
         }
-        const VQ = 1 / oL.f.clientTicksPerSecond,
-          HQ = 700,
-          SQ = {
+        const Ug = 1 / Xp.f.clientTicksPerSecond,
+          bg = 700,
+          Fg = {
             type: null,
             parameters: null,
             state: null,
             isActive: !1
           },
-          rQ = {
-            progressBar: OL.progressBar.fQ,
-            timedClick: OL.timedClick.icon,
-            gravityBar: OL.gravityBar.icon,
-            precisionBar: OL.precisionBar.icon,
-            rhythmClick: OL.rhythmClick.icon
+          fg = {
+            progressBar: Qp.progressBar.vg,
+            timedClick: Qp.timedClick.icon,
+            gravityBar: Qp.gravityBar.icon,
+            precisionBar: Qp.precisionBar.icon,
+            rhythmClick: Qp.rhythmClick.icon
           };
 
-        function fQ(bb) {
+        function zg(xx) {
           let {
-            type: Lb
-          } = bb;
-          const [Qb, Vb] = (0, Yb.useState)("ready"), [Sb, rb] = (0, Yb.useState)(1), [fb, mb] = (0, Yb.useState)(!0), Ab = (0, Yb.useRef)(null), Fb = (0, Yb.useRef)(null), wb = (0, Yb.useRef)(null), Xb = (0, Yb.useRef)(new Set), Tb = (0, Yb.useRef)(!1), ib = rQ[Lb], ab = (0, Yb.useMemo)((() => ({
+            type: px
+          } = xx;
+          const [gx, Px] = (0, Zx.useState)("ready"), [bx, Fx] = (0, Zx.useState)(1), [fx, zx] = (0, Zx.useState)(!0), kx = (0, Zx.useRef)(null), sx = (0, Zx.useRef)(null), ax = (0, Zx.useRef)(null), wx = (0, Zx.useRef)(new Set), lx = (0, Zx.useRef)(!1), cx = fg[px], vx = (0, Zx.useMemo)((() => ({
             getState: () => {
-              var bb, Lb;
-              return null !== (bb = null === (Lb = wb.current) || void 0 === Lb ? void 0 : Lb.getState()) && void 0 !== bb ? bb : SQ
+              var xx, px;
+              return null !== (xx = null === (px = ax.current) || void 0 === px ? void 0 : px.getState()) && void 0 !== xx ? xx : Fg
             },
-            onFrame: bb => (Xb.current.add(bb), () => {
-              Xb.current.delete(bb)
+            onFrame: xx => (wx.current.add(xx), () => {
+              wx.current.delete(xx)
             })
           })), []);
-          (0, Yb.useEffect)((() => {
-            const bb = Ab.current,
-              Lb = Fb.current;
-            if (!bb || !Lb) return;
-            const Qb = new ResizeObserver((() => {
-              rb(bb.clientWidth / Math.max(1, Lb.offsetWidth))
+          (0, Zx.useEffect)((() => {
+            const xx = kx.current,
+              px = sx.current;
+            if (!xx || !px) return;
+            const gx = new ResizeObserver((() => {
+              Fx(xx.clientWidth / Math.max(1, px.offsetWidth))
             }));
-            return Qb.observe(bb), () => {
-              Qb.disconnect()
+            return gx.observe(xx), () => {
+              gx.disconnect()
             }
-          }), []), (0, Yb.useEffect)((() => {
-            var bb;
-            if ("playing" !== Qb) return;
-            let Yb = !1;
-            const Hb = new EL.e[Lb](OL[Lb], (bb => {
-              Yb = !0, mb(!1), Vb(bb ? "succeeded" : "failed")
+          }), []), (0, Zx.useEffect)((() => {
+            var xx;
+            if ("playing" !== gx) return;
+            let Zx = !1;
+            const Ux = new Jp.i[px](Qp[px], (xx => {
+              Zx = !0, zx(!1), Px(xx ? "succeeded" : "failed")
             }), (() => {}));
-            wb.current = Hb;
-            let Sb = 0,
-              rb = performance.now(),
-              fb = requestAnimationFrame((function bb(Lb) {
-                for (Sb += Math.min(.25, (Lb - rb) / 1e3), rb = Lb; Sb >= VQ && !Yb;) Sb -= VQ, Hb.handleTick(VQ);
-                for (const Qb of Xb.current) Qb();
-                Yb || (fb = requestAnimationFrame(bb))
+            ax.current = Ux;
+            let bx = 0,
+              Fx = performance.now(),
+              fx = requestAnimationFrame((function xx(px) {
+                for (bx += Math.min(.25, (px - Fx) / 1e3), Fx = px; bx >= Ug && !Zx;) bx -= Ug, Ux.handleTick(Ug);
+                for (const gx of wx.current) gx();
+                Zx || (fx = requestAnimationFrame(xx))
               }));
-            return null === (bb = Ab.current) || void 0 === bb || bb.focus({
+            return null === (xx = kx.current) || void 0 === xx || xx.focus({
               preventScroll: !0
             }), () => {
-              cancelAnimationFrame(fb), Hb.tearDown(), wb.current = null, Tb.current = !1
+              cancelAnimationFrame(fx), Ux.tearDown(), ax.current = null, lx.current = !1
             }
-          }), [Qb, Lb]), (0, Yb.useEffect)((() => {
-            if (fb) return;
-            const bb = setTimeout((() => {
-              mb(!0)
-            }), HQ);
+          }), [gx, px]), (0, Zx.useEffect)((() => {
+            if (fx) return;
+            const xx = setTimeout((() => {
+              zx(!0)
+            }), bg);
             return () => {
-              clearTimeout(bb)
+              clearTimeout(xx)
             }
-          }), [fb]);
-          const lb = bb => {
-            var Lb;
-            "playing" === Qb && Tb.current !== bb && (Tb.current = bb, null === (Lb = wb.current) || void 0 === Lb || Lb.handleMouseInput(bb))
+          }), [fx]);
+          const dx = xx => {
+            var px;
+            "playing" === gx && lx.current !== xx && (lx.current = xx, null === (px = ax.current) || void 0 === px || px.handleMouseInput(xx))
           };
-          return (0, Gb.jsxs)("div", {
+          return (0, Nx.jsxs)("div", {
             className: "DocsQteDemo",
-            children: [(0, Gb.jsxs)("div", {
-              ref: Ab,
-              className: Hb()("DocsQteStage", {
-                Playing: "playing" === Qb
+            children: [(0, Nx.jsxs)("div", {
+              ref: kx,
+              className: Ux()("DocsQteStage", {
+                Playing: "playing" === gx
               }),
-              tabIndex: "playing" === Qb ? 0 : -1,
-              role: "playing" === Qb ? "button" : void 0,
-              "aria-label": "playing" === Qb ? `${Lb} quick time event: click or press Space` : void 0,
-              onPointerDown: bb => {
-                0 === bb.button && lb(!0)
+              tabIndex: "playing" === gx ? 0 : -1,
+              role: "playing" === gx ? "button" : void 0,
+              "aria-label": "playing" === gx ? `${px} quick time event: click or press Space` : void 0,
+              onPointerDown: xx => {
+                0 === xx.button && dx(!0)
               },
               onPointerUp: () => {
-                lb(!1)
+                dx(!1)
               },
               onPointerLeave: () => {
-                lb(!1)
+                dx(!1)
               },
               onPointerCancel: () => {
-                lb(!1)
+                dx(!1)
               },
-              onKeyDown: bb => {
-                "playing" !== Qb || " " !== bb.key && "Enter" !== bb.key || (bb.preventDefault(), lb(!0))
+              onKeyDown: xx => {
+                "playing" !== gx || " " !== xx.key && "Enter" !== xx.key || (xx.preventDefault(), dx(!0))
               },
-              onKeyUp: bb => {
-                "playing" !== Qb || " " !== bb.key && "Enter" !== bb.key || lb(!1)
+              onKeyUp: xx => {
+                "playing" !== gx || " " !== xx.key && "Enter" !== xx.key || dx(!1)
               },
-              children: [(0, Gb.jsx)("div", {
-                ref: Fb,
+              children: [(0, Nx.jsx)("div", {
+                ref: sx,
                 className: "DocsQteScreen",
                 style: {
-                  transform: `scale(${Sb})`
+                  transform: `scale(${bx})`
                 },
-                children: "playing" === Qb && (0, Gb.jsx)(IL.c.Provider, {
-                  value: ab,
-                  children: (0, Gb.jsx)(jL.b, {
+                children: "playing" === gx && (0, Nx.jsx)(Dp.d.Provider, {
+                  value: vx,
+                  children: (0, Nx.jsx)(yp.d, {
                     qte: {
-                      type: Lb,
-                      parameters: OL[Lb]
+                      type: px,
+                      parameters: Qp[px]
                     }
                   })
                 })
-              }), "playing" !== Qb && (0, Gb.jsxs)("div", {
+              }), "playing" !== gx && (0, Nx.jsxs)("div", {
                 className: "DocsQteOverlay",
-                children: ["ready" !== Qb && (0, Gb.jsxs)("div", {
-                  className: Hb()("DocsQteResult", "succeeded" === Qb ? "Succeeded" : "Failed"),
-                  children: [(0, Gb.jsx)(kb, {
-                    name: "succeeded" === Qb ? "check" : "cross",
+                children: ["ready" !== gx && (0, Nx.jsxs)("div", {
+                  className: Ux()("DocsQteResult", "succeeded" === gx ? "Succeeded" : "Failed"),
+                  children: [(0, Nx.jsx)(Ix, {
+                    name: "succeeded" === gx ? "check" : "cross",
                     isTinted: !0
-                  }), (0, Gb.jsx)("span", {
-                    children: "succeeded" === Qb ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
+                  }), (0, Nx.jsx)("span", {
+                    children: "succeeded" === gx ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
                   })]
-                }), (0, Gb.jsxs)("button", {
+                }), (0, Nx.jsxs)("button", {
                   type: "button",
                   className: "DocsQtePlay",
-                  disabled: !fb,
+                  disabled: !fx,
                   onClick: () => {
-                    Vb("playing")
+                    Px("playing")
                   },
-                  children: [(0, Gb.jsx)(kb, {
-                    name: "ready" === Qb ? "play" : "replay"
-                  }), (0, Gb.jsx)("span", {
-                    children: "ready" === Qb ? `Try ${Lb}` : "Play again"
+                  children: [(0, Nx.jsx)(Ix, {
+                    name: "ready" === gx ? "play" : "replay"
+                  }), (0, Nx.jsx)("span", {
+                    children: "ready" === gx ? `Try ${px}` : "Play again"
                   })]
                 })]
               })]
-            }), ib && !tL(ib) && (0, Gb.jsxs)("p", {
+            }), cx && !tp(cx) && (0, Nx.jsxs)("p", {
               className: "DocsQteCaption",
-              children: ["The ", (0, Gb.jsx)("code", {
-                children: ib
+              children: ["The ", (0, Nx.jsx)("code", {
+                children: cx
               }), " icon is a Bloxd item, so it shows in game only."]
             })]
           })
         }
 
-        function mQ(bb) {
+        function kg(xx) {
           let {
-            level: Lb,
-            text: Qb,
-            anchor: Yb,
-            className: Vb
-          } = bb;
-          const Sb = `h${Math.min(Lb,6)}`;
-          return (0, Gb.jsxs)(Sb, {
-                id: Yb,
-                className: Hb()("DocsHeading", Vb),
-                children: [(0, Gb.jsx)(zL, {
-                      text: Qb
-                    }), (0, Gb.jsx)("a", {
+            level: px,
+            text: gx,
+            anchor: Zx,
+            className: Px
+          } = xx;
+          const bx = `h${Math.min(px,6)}`;
+          return (0, Nx.jsxs)(bx, {
+                id: Zx,
+                className: Ux()("DocsHeading", Px),
+                children: [(0, Nx.jsx)(np, {
+                      text: gx
+                    }), (0, Nx.jsx)("a", {
                         className: "DocsHeadingAnchor",
-                        href: `#${Yb}`,
-                        "aria-label": `Link to ${Qb.replace(/`/g,"")}`,children:"#"})]})}function AQ(bb){let{items:Lb,ordered:Qb}=bb;const Yb=Qb?"ol":"ul";return(0,Gb.jsx)(Yb,{className:"DocsList",children:Lb.map(((bb,Lb)=>(0,Gb.jsxs)("li",{children:[(0,Gb.jsx)(zL,{text:bb.text}),bb.children.length>0&&(0,Gb.jsx)(AQ,{items:bb.children,ordered:Qb})]},Lb)))})}function FQ(bb){const Lb=bb[0],Qb="paragraph"===(null===Lb||void 0===Lb?void 0:Lb.kind)?Lb.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(Qb)?"warning":/^\*\*(tip|prefer)/.test(Qb)?"tip":"note"}function wQ(bb){let{block:Lb}=bb;switch(Lb.kind){case"heading":return(0,Gb.jsx)(mQ,{level:Lb.level,text:Lb.text,anchor:Lb.anchor});case"paragraph":return(0,Gb.jsx)("p",{children:(0,Gb.jsx)(zL,{text:Lb.text})});case"code":{const bb="ts"===Lb.lang?function(bb){const Lb=bb.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return Lb&&Object.hasOwn(OL,Lb[1])?Lb[1]:null}(Lb.code):null;return(0,Gb.jsxs)(Gb.Fragment,{children:[(0,Gb.jsx)(zb,{code:Lb.code,lang:Lb.lang}),bb&&(0,Gb.jsx)(fQ,{type:bb})]})}case"table":return(0,Gb.jsx)("div",{className:"DocsTableScroll",children:(0,Gb.jsxs)("table",{className:"DocsTable",children:[(0,Gb.jsx)("thead",{children:(0,Gb.jsx)("tr",{children:Lb.header.map(((bb,Lb)=>(0,Gb.jsx)("th",{children:(0,Gb.jsx)(zL,{text:bb})},Lb)))})}),(0,Gb.jsx)("tbody",{children:Lb.rows.map(((bb,Lb)=>(0,Gb.jsx)("tr",{children:bb.map(((bb,Lb)=>(0,Gb.jsx)("td",{children:(0,Gb.jsx)(zL,{text:bb})},Lb)))},Lb)))})]})});case"list":return(0,Gb.jsx)(AQ,{items:Lb.items,ordered:Lb.ordered});case"quote":return(0,Gb.jsx)("aside",{className:Hb()("DocsCallout",FQ(Lb.blocks)),children:(0,Gb.jsx)(XQ,{blocks:Lb.blocks})});case"rule":return(0,Gb.jsx)("hr",{className:"DocsRule"})}}function XQ(bb){let{blocks:Lb}=bb;return(0,Gb.jsx)(Gb.Fragment,{children:Lb.map(((bb,Lb)=>(0,Gb.jsx)(wQ,{block:bb},Lb)))})}var GQ=Qb(6767),TQ=Qb(6771);function kQ(bb){return"blocks"===bb||"items"===bb}const iQ=new Map;function aQ(bb){let Lb=iQ.get(bb);return Lb||(Lb=function(bb){const Lb={entries:[],legend:[],notes:[],examples:[]};let Qb=!1;for(const Hb of bb.split(/\r?\n/).slice(1)){if(Hb.startsWith("#")){const bb=Hb.replace(/^# ?/,""),Yb=bb.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);Yb?Lb.legend.push({code:Yb[1],meaning:Yb[2],usage:Yb[3].trim()}):/^Examples:/.test(bb.trim())?Qb=!0:Qb&&bb.trim()?Lb.examples.push(bb.trim()):bb.trim()&&!/^\s/.test(bb)&&Lb.notes.push(bb.trim());continue}const bb=Hb.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var Yb,Vb;bb&&Lb.entries.push({name:bb[1],variants:null!==(Yb=null===(Vb=bb[2])||void 0===Vb?void 0:Vb.split(","))&&void 0!==Yb?Yb:[]})}return Lb}("blocks"===bb?GQ:TQ),iQ.set(bb,Lb)),Lb}function lQ(bb){let{className:Lb,value:Qb,placeholder:Yb,label:Vb,onChange:Hb,count:Sb,children:rb}=bb;return(0,Gb.jsxs)("div",{className:Lb,children:[(0,Gb.jsx)(kb,{name:"magnifying-glass"}),(0,Gb.jsx)("input",{type:"search",value:Qb,placeholder:Yb,"aria-label":Vb,onChange:bb=>{Hb(bb.target.value)}}),rb,Sb&&(0,Gb.jsxs)("span",{className:"DocsFilterCount",children:[Sb.visible," of ",Sb.total]})]})}var NQ=Qb(1729);function sQ(bb){const Lb=bb.trim().match(/^(` {
+                        href: `#${Zx}`,
+                        "aria-label": `Link to ${gx.replace(/`/g,"")}`,children:"#"})]})}function sg(xx){let{items:px,ordered:gx}=xx;const Zx=gx?"ol":"ul";return(0,Nx.jsx)(Zx,{className:"DocsList",children:px.map(((xx,px)=>(0,Nx.jsxs)("li",{children:[(0,Nx.jsx)(np,{text:xx.text}),xx.children.length>0&&(0,Nx.jsx)(sg,{items:xx.children,ordered:gx})]},px)))})}function ag(xx){const px=xx[0],gx="paragraph"===(null===px||void 0===px?void 0:px.kind)?px.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(gx)?"warning":/^\*\*(tip|prefer)/.test(gx)?"tip":"note"}function wg(xx){let{block:px}=xx;switch(px.kind){case"heading":return(0,Nx.jsx)(kg,{level:px.level,text:px.text,anchor:px.anchor});case"paragraph":return(0,Nx.jsx)("p",{children:(0,Nx.jsx)(np,{text:px.text})});case"code":{const xx="ts"===px.lang?function(xx){const px=xx.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return px&&Object.hasOwn(Qp,px[1])?px[1]:null}(px.code):null;return(0,Nx.jsxs)(Nx.Fragment,{children:[(0,Nx.jsx)(nx,{code:px.code,lang:px.lang}),xx&&(0,Nx.jsx)(zg,{type:xx})]})}case"table":return(0,Nx.jsx)("div",{className:"DocsTableScroll",children:(0,Nx.jsxs)("table",{className:"DocsTable",children:[(0,Nx.jsx)("thead",{children:(0,Nx.jsx)("tr",{children:px.header.map(((xx,px)=>(0,Nx.jsx)("th",{children:(0,Nx.jsx)(np,{text:xx})},px)))})}),(0,Nx.jsx)("tbody",{children:px.rows.map(((xx,px)=>(0,Nx.jsx)("tr",{children:xx.map(((xx,px)=>(0,Nx.jsx)("td",{children:(0,Nx.jsx)(np,{text:xx})},px)))},px)))})]})});case"list":return(0,Nx.jsx)(sg,{items:px.items,ordered:px.ordered});case"quote":return(0,Nx.jsx)("aside",{className:Ux()("DocsCallout",ag(px.blocks)),children:(0,Nx.jsx)(Ng,{blocks:px.blocks})});case"rule":return(0,Nx.jsx)("hr",{className:"DocsRule"})}}function Ng(xx){let{blocks:px}=xx;return(0,Nx.jsx)(Nx.Fragment,{children:px.map(((xx,px)=>(0,Nx.jsx)(wg,{block:xx},px)))})}var lg=gx(6772),Ig=gx(6777);function cg(xx){return"blocks"===xx||"items"===xx}const vg=new Map;function dg(xx){let px=vg.get(xx);return px||(px=function(xx){const px={entries:[],legend:[],notes:[],examples:[]};let gx=!1;for(const Ux of xx.split(/\r?\n/).slice(1)){if(Ux.startsWith("#")){const xx=Ux.replace(/^# ?/,""),Zx=xx.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);Zx?px.legend.push({code:Zx[1],meaning:Zx[2],usage:Zx[3].trim()}):/^Examples:/.test(xx.trim())?gx=!0:gx&&xx.trim()?px.examples.push(xx.trim()):xx.trim()&&!/^\s/.test(xx)&&px.notes.push(xx.trim());continue}const xx=Ux.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var Zx,Px;xx&&px.entries.push({name:xx[1],variants:null!==(Zx=null===(Px=xx[2])||void 0===Px?void 0:Px.split(","))&&void 0!==Zx?Zx:[]})}return px}("blocks"===xx?lg:Ig),vg.set(xx,px)),px}function Yg(xx){let{className:px,value:gx,placeholder:Zx,label:Px,onChange:Ux,count:bx,children:Fx}=xx;return(0,Nx.jsxs)("div",{className:px,children:[(0,Nx.jsx)(Ix,{name:"magnifying-glass"}),(0,Nx.jsx)("input",{type:"search",value:gx,placeholder:Zx,"aria-label":Px,onChange:xx=>{Ux(xx.target.value)}}),Fx,bx&&(0,Nx.jsxs)("span",{className:"DocsFilterCount",children:[bx.visible," of ",bx.total]})]})}var qg=gx(1693);function hg(xx){const px=xx.trim().match(/^(` {
                           1,
                           2
-                        })\ s * ([ ^ `]+?)\s*\1$/);return Lb?Lb[2]:null}function xQ(bb){return"paragraph"===bb.kind&&""===bb.text.trim()}function zQ(bb){const Lb={name:bb.heading.text,description:[],params:[],returns:null};let Qb="description";for(const Vb of bb.blocks)if(!xQ(Vb))if("heading"===Vb.kind&&/^Parameters:?$/.test(Vb.text))Qb="params";else if("heading"===Vb.kind&&/^Returns:?$/.test(Vb.text))Qb="returns",Lb.returns={type:"",description:[]};else if("params"!==Qb||"table"!==Vb.kind){if("returns"===Qb&&"paragraph"===Vb.kind&&""===Lb.returns.type){const bb=sQ(Vb.text);if(null!==bb){Lb.returns.type=bb.replaceAll("\\|","|");continue}}"returns"===Qb?Lb.returns.description.push(Vb):Lb.description.push(Vb)}else for(const[bb,Qb,Hb]of Vb.rows){var Yb;Lb.params.push({name:bb,type:null!==(Yb=sQ(Qb))&&void 0!==Yb?Yb:Qb,description:null!==Hb&&void 0!==Hb?Hb:""})}return Lb}const PQ=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function gQ(bb){return bb.filter((bb=>!xQ(bb)))}const JQ=/^[\w][\w .'&!:()-]*$/,eQ=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function KQ(bb){var Lb;if("code"===bb.kind&&"text"===bb.lang){const Lb=bb.code.split("\n").map((bb=>bb.trim())).filter(Boolean);return Lb.length>0&&Lb.every((bb=>JQ.test(bb)))?Lb.map((bb=>({name:bb}))):null}return"paragraph"===bb.kind&&eQ.test(bb.text.trim())?[...bb.text.matchAll(/`([ ^ `]+)` / g)].flatMap((bb => bb[1].split(/,\s*/).map((bb => ({
-                              name: bb.trim()
-                            }))))): "table" === bb.kind && null !== (Lb = bb.header[0]) && void 0 !== Lb && Lb.startsWith("Song") ? bb.rows.map((bb => {
-                              let [Lb, Qb] = bb;
+                        })\ s * ([ ^ `]+?)\s*\1$/);return px?px[2]:null}function ng(xx){return"paragraph"===xx.kind&&""===xx.text.trim()}function og(xx){const px={name:xx.heading.text,description:[],params:[],returns:null};let gx="description";for(const Px of xx.blocks)if(!ng(Px))if("heading"===Px.kind&&/^Parameters:?$/.test(Px.text))gx="params";else if("heading"===Px.kind&&/^Returns:?$/.test(Px.text))gx="returns",px.returns={type:"",description:[]};else if("params"!==gx||"table"!==Px.kind){if("returns"===gx&&"paragraph"===Px.kind&&""===px.returns.type){const xx=hg(Px.text);if(null!==xx){px.returns.type=xx.replaceAll("\\|","|");continue}}"returns"===gx?px.returns.description.push(Px):px.description.push(Px)}else for(const[xx,gx,Ux]of Px.rows){var Zx;px.params.push({name:xx,type:null!==(Zx=hg(gx))&&void 0!==Zx?Zx:gx,description:null!==Ux&&void 0!==Ux?Ux:""})}return px}const Lg=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function Tg(xx){return xx.filter((xx=>!ng(xx)))}const Cg=/^[\w][\w .'&!:()-]*$/,Hg=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function Bg(xx){var px;if("code"===xx.kind&&"text"===xx.lang){const px=xx.code.split("\n").map((xx=>xx.trim())).filter(Boolean);return px.length>0&&px.every((xx=>Cg.test(xx)))?px.map((xx=>({name:xx}))):null}return"paragraph"===xx.kind&&Hg.test(xx.text.trim())?[...xx.text.matchAll(/`([ ^ `]+)` / g)].flatMap((xx => xx[1].split(/,\s*/).map((xx => ({
+                              name: xx.trim()
+                            }))))): "table" === xx.kind && null !== (px = xx.header[0]) && void 0 !== px && px.startsWith("Song") ? xx.rows.map((xx => {
+                              let [px, gx] = xx;
                               return {
-                                name: Lb.replace(/`/g, ""),
-                                caption: Qb
+                                name: px.replace(/`/g, ""),
+                                caption: gx
                               }
                             })) : null
                           }
 
-                          function pQ(bb) {
-                            const Lb = [];
-                            for (const Qb of bb) {
-                              const bb = KQ(Qb),
-                                Yb = Lb.at(-1),
-                                Vb = "table" === Qb.kind;
-                              bb ? "names" === (null === Yb || void 0 === Yb ? void 0 : Yb.kind) && Yb.isSongs === Vb ? Yb.names.push(...bb) : Lb.push({
+                          function eg(xx) {
+                            const px = [];
+                            for (const gx of xx) {
+                              const xx = Bg(gx),
+                                Zx = px.at(-1),
+                                Px = "table" === gx.kind;
+                              xx ? "names" === (null === Zx || void 0 === Zx ? void 0 : Zx.kind) && Zx.isSongs === Px ? Zx.names.push(...xx) : px.push({
                                 kind: "names",
-                                names: bb,
-                                isSongs: Vb
-                              }) : Lb.push({
+                                names: xx,
+                                isSongs: Px
+                              }) : px.push({
                                 kind: "block",
-                                block: Qb
+                                block: gx
                               })
                             }
-                            return Lb
+                            return px
                           }
-                          const MQ = {
+                          const Xg = {
                             icons: "icon",
                             particles: "particle",
                             sounds: "sound",
@@ -1624,58 +1624,58 @@ export const modules = {
                             items: "item"
                           };
 
-                          function oQ(bb, Lb) {
-                            return `${MQ[bb]}-${(0,Pb.v)(Lb)}`
+                          function yg(xx, px) {
+                            return `${Xg[xx]}-${(0,ox.r)(px)}`
                           }
-                          const jQ = new WeakMap;
+                          const Dg = new WeakMap;
 
-                          function IQ(bb, Lb, Qb) {
-                            let Yb = jQ.get(Lb);
-                            if (!Yb) {
-                              Yb = new Map;
-                              const Qb = new Set;
-                              for (const Vb of (0, Pb.x)(Lb)) {
-                                const Lb = pQ(gQ(Vb.blocks)).map((Lb => {
-                                  if ("block" === Lb.kind) return Lb;
+                          function Jg(xx, px, gx) {
+                            let Zx = Dg.get(px);
+                            if (!Zx) {
+                              Zx = new Map;
+                              const gx = new Set;
+                              for (const Px of (0, ox.s)(px)) {
+                                const px = eg(Tg(Px.blocks)).map((px => {
+                                  if ("block" === px.kind) return px;
                                   return {
                                     kind: "names",
-                                    names: Lb.names.map((Lb => {
-                                      var Yb, Hb;
-                                      const Sb = oQ(bb, Lb.name);
-                                      let rb = Sb;
-                                      for (let bb = 2; Qb.has(rb); bb++) rb = `${Sb}-${bb}`;
-                                      return Qb.add(rb), {
-                                        ...Lb,
-                                        anchor: rb,
-                                        heading: null !== (Yb = null === (Hb = Vb.heading) || void 0 === Hb ? void 0 : Hb.text) && void 0 !== Yb ? Yb : ""
+                                    names: px.names.map((px => {
+                                      var Zx, Ux;
+                                      const bx = yg(xx, px.name);
+                                      let Fx = bx;
+                                      for (let xx = 2; gx.has(Fx); xx++) Fx = `${bx}-${xx}`;
+                                      return gx.add(Fx), {
+                                        ...px,
+                                        anchor: Fx,
+                                        heading: null !== (Zx = null === (Ux = Px.heading) || void 0 === Ux ? void 0 : Ux.text) && void 0 !== Zx ? Zx : ""
                                       }
                                     })),
-                                    isSongs: Lb.isSongs
+                                    isSongs: px.isSongs
                                   }
                                 }));
-                                Yb.set(Vb.blocks, Lb)
+                                Zx.set(Px.blocks, px)
                               }
-                              jQ.set(Lb, Yb)
+                              Dg.set(px, Zx)
                             }
-                            const Vb = Yb.get(Qb);
-                            if (!Vb) throw new Error("Gallery blocks must be the page's intro or one of its sections");
-                            return Vb
+                            const Px = Zx.get(gx);
+                            if (!Px) throw new Error("Gallery blocks must be the page's intro or one of its sections");
+                            return Px
                           }
-                          const EQ = "/textures/docs/skinPreviews",
-                            OQ = [{
+                          const Qg = "/textures/docs/skinPreviews",
+                            Kg = [{
                               heading: "NPC Skins",
                               prefix: "npc"
                             }, {
                               heading: "Poses",
                               prefix: "pose"
                             }];
-                          var BQ = Qb(3509),
-                            hQ = Qb(3524);
+                          var Wg = gx(3580),
+                            tg = gx(3595);
 
-                          function tQ(bb) {
-                            return Object.hasOwn(BQ.g, bb) ? BQ.g[bb] : null
+                          function Og(xx) {
+                            return Object.hasOwn(Wg.f, xx) ? Wg.f[xx] : null
                           }
-                          const CQ = {
+                          const Vg = {
                             dir1: [-1, -1, -1],
                             dir2: [1, 1, 1],
                             texture: "bubble",
@@ -1697,453 +1697,453 @@ export const modules = {
                               factor: 1,
                               factor2: 1
                             }],
-                            blendMode: hQ.g.Standard
+                            blendMode: tg.g.Standard
                           };
 
-                          function qQ(bb, Lb, Qb) {
-                            return Lb + (Qb - Lb) * bb()
+                          function Mg(xx, px, gx) {
+                            return px + (gx - px) * xx()
                           }
 
-                          function uQ(bb, Lb, Qb) {
-                            return bb + (Lb - bb) * Qb
+                          function Gg(xx, px, gx) {
+                            return xx + (px - xx) * gx
                           }
 
-                          function cQ(bb) {
-                            return bb.length > 0 && "timeFraction" in bb[0]
+                          function Sg(xx) {
+                            return xx.length > 0 && "timeFraction" in xx[0]
                           }
 
-                          function yQ(bb, Lb) {
-                            if (0 === bb.colorGradients.length) return [{
+                          function ug(xx, px) {
+                            if (0 === xx.colorGradients.length) return [{
                               at: 0,
                               colour: [1, 1, 1, 1]
                             }];
-                            if (!cQ(bb.colorGradients)) {
-                              const Qb = bb.colorGradients,
+                            if (!Sg(xx.colorGradients)) {
+                              const gx = xx.colorGradients,
                                 {
-                                  color: Yb
-                                } = Qb[Math.floor(Lb() * Qb.length) % Qb.length];
+                                  color: Zx
+                                } = gx[Math.floor(px() * gx.length) % gx.length];
                               return [{
                                 at: 0,
-                                colour: [Yb[0] / 255, Yb[1] / 255, Yb[2] / 255, 1]
+                                colour: [Zx[0] / 255, Zx[1] / 255, Zx[2] / 255, 1]
                               }]
                             }
-                            return [...bb.colorGradients].sort(((bb, Lb) => bb.timeFraction - Lb.timeFraction)).map((bb => {
-                              var Qb, Yb, Vb;
-                              const Hb = bb.minColor,
-                                Sb = null !== (Qb = bb.maxColor) && void 0 !== Qb ? Qb : Hb,
-                                rb = Lb(),
-                                fb = [uQ(Hb[0], Sb[0], rb) / 255, uQ(Hb[1], Sb[1], rb) / 255, uQ(Hb[2], Sb[2], rb) / 255, uQ(null !== (Yb = Hb[3]) && void 0 !== Yb ? Yb : 1, null !== (Vb = Sb[3]) && void 0 !== Vb ? Vb : 1, rb)];
+                            return [...xx.colorGradients].sort(((xx, px) => xx.timeFraction - px.timeFraction)).map((xx => {
+                              var gx, Zx, Px;
+                              const Ux = xx.minColor,
+                                bx = null !== (gx = xx.maxColor) && void 0 !== gx ? gx : Ux,
+                                Fx = px(),
+                                fx = [Gg(Ux[0], bx[0], Fx) / 255, Gg(Ux[1], bx[1], Fx) / 255, Gg(Ux[2], bx[2], Fx) / 255, Gg(null !== (Zx = Ux[3]) && void 0 !== Zx ? Zx : 1, null !== (Px = bx[3]) && void 0 !== Px ? Px : 1, Fx)];
                               return {
-                                at: bb.timeFraction,
-                                colour: fb
+                                at: xx.timeFraction,
+                                colour: fx
                               }
                             }))
                           }
 
-                          function WQ(bb, Lb, Qb, Yb) {
-                            const Vb = qQ(Yb, bb.minEmitPower, bb.maxEmitPower),
-                              Hb = Lb => qQ(Yb, Math.min(bb.dir1[Lb], bb.dir2[Lb]), Math.max(bb.dir1[Lb], bb.dir2[Lb])) * Vb,
-                              Sb = [...bb.velocityGradients].sort(((bb, Lb) => bb.timeFraction - Lb.timeFraction)).map((bb => ({
-                                at: bb.timeFraction,
-                                factor: qQ(Yb, bb.factor, bb.factor2)
+                          function ig(xx, px, gx, Zx) {
+                            const Px = Mg(Zx, xx.minEmitPower, xx.maxEmitPower),
+                              Ux = px => Mg(Zx, Math.min(xx.dir1[px], xx.dir2[px]), Math.max(xx.dir1[px], xx.dir2[px])) * Px,
+                              bx = [...xx.velocityGradients].sort(((xx, px) => xx.timeFraction - px.timeFraction)).map((xx => ({
+                                at: xx.timeFraction,
+                                factor: Mg(Zx, xx.factor, xx.factor2)
                               })));
                             return {
-                              pos: [qQ(Yb, Lb[0], Qb[0]), qQ(Yb, Lb[1], Qb[1]), qQ(Yb, Lb[2], Qb[2])],
-                              dir: [Hb(0), Hb(1), Hb(2)],
+                              pos: [Mg(Zx, px[0], gx[0]), Mg(Zx, px[1], gx[1]), Mg(Zx, px[2], gx[2])],
+                              dir: [Ux(0), Ux(1), Ux(2)],
                               age: 0,
-                              life: qQ(Yb, bb.minLifeTime, bb.maxLifeTime),
-                              size: qQ(Yb, bb.minSize, bb.maxSize),
-                              colours: yQ(bb, Yb),
-                              velocityFactors: Sb
+                              life: Mg(Zx, xx.minLifeTime, xx.maxLifeTime),
+                              size: Mg(Zx, xx.minSize, xx.maxSize),
+                              colours: ug(xx, Zx),
+                              velocityFactors: bx
                             }
                           }
 
-                          function DQ(bb, Lb, Qb, Yb) {
-                            if (Lb < bb[0].at) return Qb(Math.min(1, bb.length - 1));
-                            for (let Vb = 0; Vb < bb.length - 1; Vb++)
-                              if (Lb <= bb[Vb + 1].at) {
-                                const Hb = bb[Vb + 1].at - bb[Vb].at;
-                                return Yb(Qb(Vb), Qb(Vb + 1), Hb > 0 ? (Lb - bb[Vb].at) / Hb : 1)
-                              } return Qb(bb.length - 1)
+                          function rg(xx, px, gx, Zx) {
+                            if (px < xx[0].at) return gx(Math.min(1, xx.length - 1));
+                            for (let Px = 0; Px < xx.length - 1; Px++)
+                              if (px <= xx[Px + 1].at) {
+                                const Ux = xx[Px + 1].at - xx[Px].at;
+                                return Zx(gx(Px), gx(Px + 1), Ux > 0 ? (px - xx[Px].at) / Ux : 1)
+                              } return gx(xx.length - 1)
                           }
 
-                          function UQ(bb) {
-                            return DQ(bb.colours, bb.age / bb.life, (Lb => bb.colours[Lb].colour), ((bb, Lb, Qb) => [uQ(bb[0], Lb[0], Qb), uQ(bb[1], Lb[1], Qb), uQ(bb[2], Lb[2], Qb), uQ(bb[3], Lb[3], Qb)]))
+                          function mg(xx) {
+                            return rg(xx.colours, xx.age / xx.life, (px => xx.colours[px].colour), ((xx, px, gx) => [Gg(xx[0], px[0], gx), Gg(xx[1], px[1], gx), Gg(xx[2], px[2], gx), Gg(xx[3], px[3], gx)]))
                           }
 
-                          function ZQ(bb, Lb, Qb) {
-                            if (bb.age += Qb, bb.age >= bb.life) return !1;
-                            const Yb = function(bb) {
-                              return 0 === bb.velocityFactors.length ? 1 : DQ(bb.velocityFactors, bb.age / bb.life, (Lb => bb.velocityFactors[Lb].factor), uQ)
-                            }(bb) * Qb;
-                            for (let Hb = 0; Hb < 3; Hb++) {
-                              var Vb;
-                              bb.pos[Hb] += bb.dir[Hb] * Yb, bb.dir[Hb] += (null !== (Vb = Lb[Hb]) && void 0 !== Vb ? Vb : 0) * Qb
+                          function Eg(xx, px, gx) {
+                            if (xx.age += gx, xx.age >= xx.life) return !1;
+                            const Zx = function(xx) {
+                              return 0 === xx.velocityFactors.length ? 1 : rg(xx.velocityFactors, xx.age / xx.life, (px => xx.velocityFactors[px].factor), Gg)
+                            }(xx) * gx;
+                            for (let Ux = 0; Ux < 3; Ux++) {
+                              var Px;
+                              xx.pos[Ux] += xx.dir[Ux] * Zx, xx.dir[Ux] += (null !== (Px = px[Ux]) && void 0 !== Px ? Px : 0) * gx
                             }
                             return !0
                           }
 
-                          function nQ(bb) {
-                            return String(Math.round(1e6 * bb) / 1e6)
+                          function jg(xx) {
+                            return String(Math.round(1e6 * xx) / 1e6)
                           }
 
-                          function vQ(bb) {
-                            return `[${bb.map(nQ).join(", ")}]`
+                          function Rg(xx) {
+                            return `[${xx.map(jg).join(", ")}]`
                           }
 
-                          function RQ(bb, Lb) {
-                            const Qb = `${Lb}    `;
-                            return `[\n${(cQ(bb)?bb.map((bb=>{const Lb=[`${Qb}    timeFraction: ${nQ(bb.timeFraction)},`,`${Qb}    minColor: ${vQ(bb.minColor)},`];return bb.maxColor&&Lb.push(`${Qb}    maxColor: ${vQ(bb.maxColor)},`),`${Qb}{\n${Lb.join("\n")}\n${Qb}},`})):bb.map((bb=>`
+                          function Ag(xx, px) {
+                            const gx = `${px}    `;
+                            return `[\n${(Sg(xx)?xx.map((xx=>{const px=[`${gx}    timeFraction: ${jg(xx.timeFraction)},`,`${gx}    minColor: ${Rg(xx.minColor)},`];return xx.maxColor&&px.push(`${gx}    maxColor: ${Rg(xx.maxColor)},`),`${gx}{\n${px.join("\n")}\n${gx}},`})):xx.map((xx=>`
                             $ {
-                              Qb
+                              gx
                             } {
                               color: $ {
-                                vQ(bb.color)
+                                Rg(xx.color)
                               }
-                            }, `))).join("\n")}\n${Lb}]`
+                            }, `))).join("\n")}\n${px}]`
                           }
-                          const dQ = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
-                            bY = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
-                          const LY = .6;
+                          const xZ = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
+                            pZ = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
+                          const gZ = .6;
 
-                          function QY(bb, Lb) {
-                            return `${Lb?"song":"sound"}:${bb}`
+                          function ZZ(xx, px) {
+                            return `${px?"song":"sound"}:${xx}`
                           }
-                          let YY = {
+                          let PZ = {
                               track: null,
-                              volume: LY
+                              volume: gZ
                             },
-                            VY = null,
-                            HY = 0,
-                            SY = 0;
-                          const rY = new Set;
+                            UZ = null,
+                            bZ = 0,
+                            FZ = 0;
+                          const fZ = new Set;
 
-                          function fY(bb) {
-                            YY = {
-                              ...YY,
-                              ...bb
-                            }, rY.forEach((bb => {
-                              bb()
+                          function zZ(xx) {
+                            PZ = {
+                              ...PZ,
+                              ...xx
+                            }, fZ.forEach((xx => {
+                              xx()
                             }))
                           }
 
-                          function mY(bb) {
-                            YY.track && fY({
+                          function kZ(xx) {
+                            PZ.track && zZ({
                               track: {
-                                ...YY.track,
-                                ...bb
+                                ...PZ.track,
+                                ...xx
                               }
                             })
                           }
 
-                          function AY(bb) {
-                            const [Lb, Qb] = (0, Yb.useState)((() => bb(YY))), Vb = (0, Yb.useRef)(bb);
-                            return Vb.current = bb, (0, Yb.useEffect)((() => {
-                              const bb = () => {
-                                Qb((() => Vb.current(YY)))
+                          function sZ(xx) {
+                            const [px, gx] = (0, Zx.useState)((() => xx(PZ))), Px = (0, Zx.useRef)(xx);
+                            return Px.current = xx, (0, Zx.useEffect)((() => {
+                              const xx = () => {
+                                gx((() => Px.current(PZ)))
                               };
-                              return rY.add(bb), bb(), () => {
-                                rY.delete(bb)
+                              return fZ.add(xx), xx(), () => {
+                                fZ.delete(xx)
                               }
-                            }), []), Lb
+                            }), []), px
                           }
 
-                          function FY() {
-                            HY++;
-                            const bb = VY;
-                            VY = null, null === bb || void 0 === bb || bb.stop()
+                          function aZ() {
+                            bZ++;
+                            const xx = UZ;
+                            UZ = null, null === xx || void 0 === xx || xx.stop()
                           }
 
-                          function wY(bb, Lb) {
-                            let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-                            FY();
-                            const Vb = HY,
+                          function wZ(xx, px) {
+                            let Zx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+                            aZ();
+                            const Px = bZ,
                               {
-                                track: Hb
-                              } = YY,
-                              Sb = Hb && Hb.name === bb && Hb.isSong === Lb ? Hb.duration : 0;
-                            SY = Yb, fY({
+                                track: Ux
+                              } = PZ,
+                              bx = Ux && Ux.name === xx && Ux.isSong === px ? Ux.duration : 0;
+                            FZ = Zx, zZ({
                               track: {
-                                name: bb,
-                                isSong: Lb,
+                                name: xx,
+                                isSong: px,
                                 status: "loading",
-                                duration: Sb
+                                duration: bx
                               }
-                            }), Promise.all([Qb.e(285), Qb.e(318)]).then((() => Qb(43969))).then((Qb => {
+                            }), Promise.all([gx.e(285), gx.e(318)]).then((() => gx(43944))).then((gx => {
                               let {
-                                playDocsSound: Hb
-                              } = Qb;
-                              Vb === HY && (VY = Hb(bb, Lb, YY.volume, Yb, {
-                                onPlay: bb => {
-                                  Vb === HY && mY({
+                                playDocsSound: Ux
+                              } = gx;
+                              Px === bZ && (UZ = Ux(xx, px, PZ.volume, Zx, {
+                                onPlay: xx => {
+                                  Px === bZ && kZ({
                                     status: "playing",
-                                    duration: bb
+                                    duration: xx
                                   })
                                 },
-                                onEnd: bb => {
-                                  var Lb, Qb;
-                                  Vb === HY && (VY = null, bb ? fY({
+                                onEnd: xx => {
+                                  var px, gx;
+                                  Px === bZ && (UZ = null, xx ? zZ({
                                     track: null
-                                  }) : (SY = null !== (Lb = null === (Qb = YY.track) || void 0 === Qb ? void 0 : Qb.duration) && void 0 !== Lb ? Lb : 0, mY({
+                                  }) : (FZ = null !== (px = null === (gx = PZ.track) || void 0 === gx ? void 0 : gx.duration) && void 0 !== px ? px : 0, kZ({
                                     status: "paused"
                                   })))
                                 }
                               }))
-                            })).catch((Lb => {
-                              console.error(`Could not play docs sound ${bb}`, Lb), Vb === HY && fY({
+                            })).catch((px => {
+                              console.error(`Could not play docs sound ${xx}`, px), Px === bZ && zZ({
                                 track: null
                               })
                             }))
                           }
 
-                          function XY() {
+                          function NZ() {
                             const {
-                              track: bb
-                            } = YY;
-                            if (!bb) return;
-                            if ("playing" === bb.status && VY) return SY = VY.KJ(), VY.pause(), void mY({
+                              track: xx
+                            } = PZ;
+                            if (!xx) return;
+                            if ("playing" === xx.status && UZ) return FZ = UZ.Qq(), UZ.pause(), void kZ({
                               status: "paused"
                             });
-                            if ("loading" === bb.status) return FY(), void mY({
+                            if ("loading" === xx.status) return aZ(), void kZ({
                               status: "paused"
                             });
-                            if (VY) return void VY.resume();
-                            const Lb = bb.duration > 0 && SY >= bb.duration - .05;
-                            wY(bb.name, bb.isSong, Lb ? 0 : SY)
+                            if (UZ) return void UZ.resume();
+                            const px = xx.duration > 0 && FZ >= xx.duration - .05;
+                            wZ(xx.name, xx.isSong, px ? 0 : FZ)
                           }
 
-                          function GY() {
-                            var bb;
-                            return VY && "playing" === (null === (bb = YY.track) || void 0 === bb ? void 0 : bb.status) ? VY.KJ() : SY
+                          function lZ() {
+                            var xx;
+                            return UZ && "playing" === (null === (xx = PZ.track) || void 0 === xx ? void 0 : xx.status) ? UZ.Qq() : FZ
                           }
 
-                          function TY(bb) {
-                            var Lb;
-                            null === (Lb = VY) || void 0 === Lb || Lb.setVolume(bb), fY({
-                              volume: bb
+                          function IZ(xx) {
+                            var px;
+                            null === (px = UZ) || void 0 === px || px.setVolume(xx), zZ({
+                              volume: xx
                             })
                           }
 
-                          function kY() {
-                            FY(), SY = 0, fY({
+                          function cZ() {
+                            aZ(), FZ = 0, zZ({
                               track: null
                             })
                           }
-                          const iY = (0, Yb.createContext)(null);
-                          let aY = null;
+                          const vZ = (0, Zx.createContext)(null);
+                          let dZ = null;
 
-                          function lY() {
-                            const [bb, Lb] = (0, Yb.useState)(null);
-                            return (0, Yb.useEffect)((() => {
-                              let bb = !1;
-                              return aY ??= Promise.all([Qb.e(93), Qb.e(97), Qb.e(94), Qb.e(98), Qb.e(95), Qb.e(96), Qb.e(227), Qb.e(39), Qb.e(292)]).then((() => Qb(43966))), aY.then((Qb => {
-                                bb || Lb(Qb)
-                              }), (bb => {
-                                console.error("Could not load the docs gallery's textures", bb), aY = null
+                          function YZ() {
+                            const [xx, px] = (0, Zx.useState)(null);
+                            return (0, Zx.useEffect)((() => {
+                              let xx = !1;
+                              return dZ ??= Promise.all([gx.e(93), gx.e(97), gx.e(94), gx.e(98), gx.e(95), gx.e(96), gx.e(227), gx.e(39), gx.e(292)]).then((() => gx(43941))), dZ.then((gx => {
+                                xx || px(gx)
+                              }), (xx => {
+                                console.error("Could not load the docs gallery's textures", xx), dZ = null
                               })), () => {
-                                bb = !0
+                                xx = !0
                               }
-                            }), []), bb
+                            }), []), xx
                           }
-                          const NY = 24,
-                            sY = /^[a-z]+_(\d+(_\d+)?|none)$/;
+                          const qZ = 24,
+                            hZ = /^[a-z]+_(\d+(_\d+)?|none)$/;
 
-                          function xY(bb, Lb) {
-                            const Qb = "skins" === bb ? function(bb, Lb) {
-                              const Qb = OQ.find((Lb => bb.startsWith(Lb.heading)));
-                              return Qb ? function(bb, Lb) {
-                                return `${bb}-${Lb}`
-                              }(Qb.prefix, Lb) : null
-                            }(Lb.heading, Lb.name) : null;
-                            return null === Qb ? null : `${EQ}/${Qb}.webp`
+                          function nZ(xx, px) {
+                            const gx = "skins" === xx ? function(xx, px) {
+                              const gx = Kg.find((px => xx.startsWith(px.heading)));
+                              return gx ? function(xx, px) {
+                                return `${xx}-${px}`
+                              }(gx.prefix, px) : null
+                            }(px.heading, px.name) : null;
+                            return null === gx ? null : `${Qg}/${gx}.webp`
                           }
 
-                          function zY(bb) {
+                          function oZ(xx) {
                             let {
-                              kind: Lb,
-                              entry: Qb,
-                              assets: Vb,
-                              renderedUrl: Sb
-                            } = bb;
+                              kind: px,
+                              entry: gx,
+                              assets: Px,
+                              renderedUrl: bx
+                            } = xx;
                             const {
-                              name: rb
-                            } = Qb, [fb, mb] = (0, Yb.useState)(!1);
-                            if ("icons" === Lb && tL(rb)) return (0, Gb.jsx)(NQ.b, {
+                              name: Fx
+                            } = gx, [fx, zx] = (0, Zx.useState)(!1);
+                            if ("icons" === px && tp(Fx)) return (0, Nx.jsx)(qg.b, {
                               className: "DocsTileIcon",
-                              name: rb
+                              name: Fx
                             });
-                            let Ab = null;
-                            var Fb;
-                            if ("icons" === Lb) Ab = null !== (Fb = null === Vb || void 0 === Vb ? void 0 : Vb.getIngameIconUrl(rb)) && void 0 !== Fb ? Fb : null;
-                            else if ("particles" === Lb) {
-                              var wb, Xb, Tb;
-                              Ab = null !== (wb = null === Vb || void 0 === Vb ? void 0 : Vb.getParticleTextureUrl(null !== (Xb = null === (Tb = tQ(rb)) || void 0 === Tb ? void 0 : Tb.texture) && void 0 !== Xb ? Xb : rb)) && void 0 !== wb ? wb : null
-                            } else "skins" === Lb && (Ab = null !== Sb && void 0 !== Sb ? Sb : sY.test(rb) ? `/textures/charSkins/previews/${rb}_preview.png` : null);
-                            return !Ab || fb ? (0, Gb.jsx)(kb, {
+                            let kx = null;
+                            var sx;
+                            if ("icons" === px) kx = null !== (sx = null === Px || void 0 === Px ? void 0 : Px.getIngameIconUrl(Fx)) && void 0 !== sx ? sx : null;
+                            else if ("particles" === px) {
+                              var ax, wx, lx;
+                              kx = null !== (ax = null === Px || void 0 === Px ? void 0 : Px.getParticleTextureUrl(null !== (wx = null === (lx = Og(Fx)) || void 0 === lx ? void 0 : lx.texture) && void 0 !== wx ? wx : Fx)) && void 0 !== ax ? ax : null
+                            } else "skins" === px && (kx = null !== bx && void 0 !== bx ? bx : hZ.test(Fx) ? `/textures/charSkins/previews/${Fx}_preview.png` : null);
+                            return !kx || fx ? (0, Nx.jsx)(Ix, {
                               className: "DocsTileIcon Placeholder",
-                              name: "skins" === Lb ? "person" : "image"
-                            }) : (0, Gb.jsx)("img", {
-                              className: Hb()("DocsTileImage", {
-                                Pixelated: "skins" !== Lb
+                              name: "skins" === px ? "person" : "image"
+                            }) : (0, Nx.jsx)("img", {
+                              className: Ux()("DocsTileImage", {
+                                Pixelated: "skins" !== px
                               }),
-                              src: Ab,
-                              srcSet: Ab === Sb ? `${Ab} 2x` : void 0,
+                              src: kx,
+                              srcSet: kx === bx ? `${kx} 2x` : void 0,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs gallery: could not load ${Ab}`), mb(!0)
+                                console.warn(`Docs gallery: could not load ${kx}`), zx(!0)
                               }
                             })
                           }
 
-                          function PY(bb) {
+                          function LZ(xx) {
                             let {
-                              entry: Lb,
-                              isSong: Qb
-                            } = bb;
-                            const Yb = AY((bb => {
+                              entry: px,
+                              isSong: gx
+                            } = xx;
+                            const Zx = sZ((xx => {
                                 let {
-                                  track: Yb
-                                } = bb;
-                                return (null === Yb || void 0 === Yb ? void 0 : Yb.name) === Lb.name && Yb.isSong === Qb ? Yb.status : null
+                                  track: Zx
+                                } = xx;
+                                return (null === Zx || void 0 === Zx ? void 0 : Zx.name) === px.name && Zx.isSong === gx ? Zx.status : null
                               })),
-                              Vb = null !== Yb && "paused" !== Yb;
-                            return (0, Gb.jsxs)("button", {
+                              Px = null !== Zx && "paused" !== Zx;
+                            return (0, Nx.jsxs)("button", {
                               type: "button",
-                              id: Lb.anchor,
-                              className: Hb()("DocsSoundTile", {
-                                Playing: Vb
+                              id: px.anchor,
+                              className: Ux()("DocsSoundTile", {
+                                Playing: Px
                               }),
-                              "data-docs-track": QY(Lb.name, Qb),
-                              "aria-label": Vb ? `Pause ${Lb.name}` : `Play ${Lb.name}`,
+                              "data-docs-track": ZZ(px.name, gx),
+                              "aria-label": Px ? `Pause ${px.name}` : `Play ${px.name}`,
                               onClick: () => {
-                                null !== Yb ? XY() : wY(Lb.name, Qb)
+                                null !== Zx ? NZ() : wZ(px.name, gx)
                               },
-                              children: [(0, Gb.jsx)("span", {
+                              children: [(0, Nx.jsx)("span", {
                                 className: "DocsSoundPlay",
-                                children: (0, Gb.jsx)(kb, {
-                                  name: Vb ? "pause" : "play"
+                                children: (0, Nx.jsx)(Ix, {
+                                  name: Px ? "pause" : "play"
                                 })
-                              }), (0, Gb.jsx)("code", {
+                              }), (0, Nx.jsx)("code", {
                                 className: "DocsSoundName",
-                                children: Lb.name
-                              }), Lb.caption && (0, Gb.jsx)("span", {
+                                children: px.name
+                              }), px.caption && (0, Nx.jsx)("span", {
                                 className: "DocsSoundCaption",
-                                children: Lb.caption
+                                children: px.caption
                               })]
                             })
                           }
 
-                          function gY(bb) {
+                          function TZ(xx) {
                             let {
-                              kind: Lb,
-                              names: Qb,
-                              isSongs: Vb
-                            } = bb;
-                            const Sb = lY(),
-                              [rb, fb] = ab(),
-                              mb = !1 === (null === rb || void 0 === rb ? void 0 : rb.failed) ? rb.text : null,
-                              Ab = (0, Yb.useContext)(iY),
-                              [Fb, wb] = (0, Yb.useState)(""),
-                              Xb = Fb.trim().toLowerCase(),
-                              Tb = Xb ? Qb.filter((bb => bb.name.toLowerCase().includes(Xb))) : Qb;
-                            return (0, Gb.jsxs)("div", {
+                              kind: px,
+                              names: gx,
+                              isSongs: Px
+                            } = xx;
+                            const bx = YZ(),
+                              [Fx, fx] = vx(),
+                              zx = !1 === (null === Fx || void 0 === Fx ? void 0 : Fx.failed) ? Fx.text : null,
+                              kx = (0, Zx.useContext)(vZ),
+                              [sx, ax] = (0, Zx.useState)(""),
+                              wx = sx.trim().toLowerCase(),
+                              lx = wx ? gx.filter((xx => xx.name.toLowerCase().includes(wx))) : gx;
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsGallery",
-                              children: [Qb.length > NY && (0, Gb.jsx)(lQ, {
+                              children: [gx.length > qZ && (0, Nx.jsx)(Yg, {
                                 className: "DocsGalleryFilter",
-                                value: Fb,
-                                placeholder: `Filter ${Qb.length} names\u2026`,
+                                value: sx,
+                                placeholder: `Filter ${gx.length} names\u2026`,
                                 label: "Filter names",
-                                onChange: wb,
-                                count: Xb ? {
-                                  visible: Tb.length,
-                                  total: Qb.length
+                                onChange: ax,
+                                count: wx ? {
+                                  visible: lx.length,
+                                  total: gx.length
                                 } : null
-                              }), (0, Gb.jsx)("div", {
-                                className: Hb()("DocsGalleryGrid", `Kind-${Lb}`, {
-                                  Songs: Vb
+                              }), (0, Nx.jsx)("div", {
+                                className: Ux()("DocsGalleryGrid", `Kind-${px}`, {
+                                  Songs: Px
                                 }),
-                                children: Tb.map((bb => {
-                                  if ("sounds" === Lb) return (0, Gb.jsx)(PY, {
-                                    entry: bb,
-                                    isSong: Vb
-                                  }, bb.anchor);
-                                  if (Ab && "particles" === Lb && tQ(bb.name)) return (0, Gb.jsxs)("button", {
+                                children: lx.map((xx => {
+                                  if ("sounds" === px) return (0, Nx.jsx)(LZ, {
+                                    entry: xx,
+                                    isSong: Px
+                                  }, xx.anchor);
+                                  if (kx && "particles" === px && Og(xx.name)) return (0, Nx.jsxs)("button", {
                                     type: "button",
-                                    id: bb.anchor,
-                                    className: Hb()("DocsTile Previewable", {
-                                      Copied: mb === bb.name
+                                    id: xx.anchor,
+                                    className: Ux()("DocsTile Previewable", {
+                                      Copied: zx === xx.name
                                     }),
-                                    title: `Play "${bb.name}" in the playground and copy its name`,
+                                    title: `Play "${xx.name}" in the playground and copy its name`,
                                     onClick: () => {
-                                      Ab(bb.name), fb(bb.name)
+                                      kx(xx.name), fx(xx.name)
                                     },
-                                    children: [(0, Gb.jsxs)("span", {
+                                    children: [(0, Nx.jsxs)("span", {
                                       className: "DocsTilePreview",
-                                      children: [(0, Gb.jsx)(zY, {
-                                        kind: Lb,
-                                        entry: bb,
-                                        assets: Sb,
+                                      children: [(0, Nx.jsx)(oZ, {
+                                        kind: px,
+                                        entry: xx,
+                                        assets: bx,
                                         renderedUrl: null
-                                      }), (0, Gb.jsx)("span", {
+                                      }), (0, Nx.jsx)("span", {
                                         className: "DocsTilePlayBadge",
-                                        children: (0, Gb.jsx)(kb, {
+                                        children: (0, Nx.jsx)(Ix, {
                                           name: "play"
                                         })
                                       })]
-                                    }), (0, Gb.jsx)("span", {
+                                    }), (0, Nx.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: mb === bb.name ? "Copied!" : bb.name
+                                      children: zx === xx.name ? "Copied!" : xx.name
                                     })]
-                                  }, bb.anchor);
-                                  const Qb = xY(Lb, bb);
-                                  return (0, Gb.jsxs)("button", {
+                                  }, xx.anchor);
+                                  const gx = nZ(px, xx);
+                                  return (0, Nx.jsxs)("button", {
                                     type: "button",
-                                    id: bb.anchor,
-                                    className: Hb()("DocsTile", {
-                                      Copied: mb === bb.name
+                                    id: xx.anchor,
+                                    className: Ux()("DocsTile", {
+                                      Copied: zx === xx.name
                                     }),
-                                    title: `Copy "${bb.name}"`,
+                                    title: `Copy "${xx.name}"`,
                                     onClick: () => {
-                                      fb(bb.name)
+                                      fx(xx.name)
                                     },
-                                    children: [(0, Gb.jsx)("span", {
-                                      className: Hb()("DocsTilePreview", {
-                                        Rendered: null !== Qb
+                                    children: [(0, Nx.jsx)("span", {
+                                      className: Ux()("DocsTilePreview", {
+                                        Rendered: null !== gx
                                       }),
-                                      children: (0, Gb.jsx)(zY, {
-                                        kind: Lb,
-                                        entry: bb,
-                                        assets: Sb,
-                                        renderedUrl: Qb
+                                      children: (0, Nx.jsx)(oZ, {
+                                        kind: px,
+                                        entry: xx,
+                                        assets: bx,
+                                        renderedUrl: gx
                                       })
-                                    }), (0, Gb.jsx)("span", {
+                                    }), (0, Nx.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: mb === bb.name ? "Copied!" : bb.name
+                                      children: zx === xx.name ? "Copied!" : xx.name
                                     })]
-                                  }, bb.anchor)
+                                  }, xx.anchor)
                                 }))
                               })]
                             })
                           }
 
-                          function JY(bb) {
+                          function CZ(xx) {
                             let {
-                              kind: Lb,
-                              content: Qb,
-                              blocks: Yb
-                            } = bb;
-                            return (0, Gb.jsx)(Gb.Fragment, {
-                              children: IQ(Lb, Qb, Yb).map(((bb, Qb) => "block" === bb.kind ? (0, Gb.jsx)(wQ, {
-                                block: bb.block
-                              }, Qb) : (0, Gb.jsx)(gY, {
-                                kind: Lb,
-                                names: bb.names,
-                                isSongs: bb.isSongs
-                              }, Qb)))
+                              kind: px,
+                              content: gx,
+                              blocks: Zx
+                            } = xx;
+                            return (0, Nx.jsx)(Nx.Fragment, {
+                              children: Jg(px, gx, Zx).map(((xx, gx) => "block" === xx.kind ? (0, Nx.jsx)(wg, {
+                                block: xx.block
+                              }, gx) : (0, Nx.jsx)(TZ, {
+                                kind: px,
+                                names: xx.names,
+                                isSongs: xx.isSongs
+                              }, gx)))
                             })
                           }
-                          const eY = [{
+                          const HZ = [{
                             pageId: "readme"
                           }, {
                             pageId: "snippets",
@@ -2161,782 +2161,782 @@ export const modules = {
                             countNoun: "options"
                           }];
 
-                          function KY(bb) {
+                          function BZ(xx) {
                             let {
-                              cards: Lb = eY,
-                              label: Qb = "Start here"
-                            } = bb;
-                            const Vb = (0, Yb.useContext)(GL);
-                            return (0, Gb.jsx)("nav", {
+                              cards: px = HZ,
+                              label: gx = "Start here"
+                            } = xx;
+                            const Px = (0, Zx.useContext)(Np);
+                            return (0, Nx.jsx)("nav", {
                               className: "DocsLandingCards",
-                              "aria-label": Qb,
-                              children: Lb.map((bb => {
+                              "aria-label": gx,
+                              children: px.map((xx => {
                                 let {
-                                  pageId: Lb,
-                                  countNoun: Qb
-                                } = bb;
-                                const Yb = hb(Lb);
-                                return (0, Gb.jsxs)(Sb.c, {
-                                  to: yb(Vb, Yb),
+                                  pageId: px,
+                                  countNoun: gx
+                                } = xx;
+                                const Zx = Wx(px);
+                                return (0, Nx.jsxs)(bx.d, {
+                                  to: Sx(Px, Zx),
                                   className: "DocsLandingCard",
-                                  children: [(0, Gb.jsx)("span", {
+                                  children: [(0, Nx.jsx)("span", {
                                     className: "DocsLandingCardIcon",
-                                    children: (0, Gb.jsx)(kb, {
-                                      name: Yb.icon
+                                    children: (0, Nx.jsx)(Ix, {
+                                      name: Zx.icon
                                     })
-                                  }), (0, Gb.jsx)("span", {
+                                  }), (0, Nx.jsx)("span", {
                                     className: "DocsLandingCardTitle",
-                                    children: Yb.title
-                                  }), (0, Gb.jsx)("span", {
+                                    children: Zx.title
+                                  }), (0, Nx.jsx)("span", {
                                     className: "DocsLandingCardSummary",
-                                    children: Yb.summary
-                                  }), Qb && (0, Gb.jsxs)("span", {
+                                    children: Zx.summary
+                                  }), gx && (0, Nx.jsxs)("span", {
                                     className: "DocsLandingCardCount",
-                                    children: [Cb(Yb).sections.length, " ", Qb]
+                                    children: [Ox(Zx).sections.length, " ", gx]
                                   })]
-                                }, Lb)
+                                }, px)
                               }))
                             })
                           }
-                          const pY = 240;
+                          const eZ = 240;
 
-                          function MY(bb) {
+                          function XZ(xx) {
                             let {
-                              faces: Lb
-                            } = bb;
-                            return (0, Gb.jsxs)("span", {
+                              faces: px
+                            } = xx;
+                            return (0, Nx.jsxs)("span", {
                               className: "DocsCube",
                               "aria-hidden": "true",
-                              children: [(0, Gb.jsx)("span", {
+                              children: [(0, Nx.jsx)("span", {
                                 className: "DocsCubeFace Top",
                                 style: {
-                                  backgroundImage: `url("${Lb.top}")`
+                                  backgroundImage: `url("${px.top}")`
                                 }
-                              }), (0, Gb.jsx)("span", {
+                              }), (0, Nx.jsx)("span", {
                                 className: "DocsCubeFace Left",
                                 style: {
-                                  backgroundImage: `url("${Lb.left}")`
+                                  backgroundImage: `url("${px.left}")`
                                 }
-                              }), (0, Gb.jsx)("span", {
+                              }), (0, Nx.jsx)("span", {
                                 className: "DocsCubeFace Right",
                                 style: {
-                                  backgroundImage: `url("${Lb.right}")`
+                                  backgroundImage: `url("${px.right}")`
                                 }
                               })]
                             })
                           }
 
-                          function oY(bb) {
+                          function yZ(xx) {
                             let {
-                              src: Lb
-                            } = bb;
-                            const [Qb, Vb] = (0, Yb.useState)(!1);
-                            return Qb ? null : (0, Gb.jsx)("img", {
-                              src: Lb,
+                              src: px
+                            } = xx;
+                            const [gx, Px] = (0, Zx.useState)(!1);
+                            return gx ? null : (0, Nx.jsx)("img", {
+                              src: px,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs catalogue: could not load ${Lb}`), Vb(!0)
+                                console.warn(`Docs catalogue: could not load ${px}`), Px(!0)
                               }
                             })
                           }
 
-                          function jY(bb) {
+                          function DZ(xx) {
                             let {
-                              kind: Lb
-                            } = bb;
-                            const Qb = aQ(Lb),
-                              Vb = lY(),
-                              Sb = (0, rb.v)(),
-                              [fb, mb] = (0, Yb.useState)(""),
-                              [Ab, Fb] = (0, Yb.useState)(null),
-                              [wb, Xb] = (0, Yb.useState)(pY),
-                              [Tb, ib] = (0, Yb.useState)(null),
-                              ab = (0, Yb.useRef)(null),
-                              Nb = fb.trim().toLowerCase();
-                            (0, Yb.useEffect)((() => {
-                              const bb = (0, Pb.s)(Sb.hash),
-                                Yb = Qb.entries.find((Qb => oQ(Lb, Qb.name) === bb));
-                              if (Yb) ab.current = Yb.name, mb(Yb.name), Fb(null), ib(Yb.name);
-                              else if (null !== ab.current) {
-                                const bb = ab.current;
-                                ab.current = null, mb((Lb => Lb === bb ? "" : Lb)), ib(null)
+                              kind: px
+                            } = xx;
+                            const gx = dg(px),
+                              Px = YZ(),
+                              bx = (0, Fx.t)(),
+                              [fx, zx] = (0, Zx.useState)(""),
+                              [kx, sx] = (0, Zx.useState)(null),
+                              [ax, wx] = (0, Zx.useState)(eZ),
+                              [lx, cx] = (0, Zx.useState)(null),
+                              vx = (0, Zx.useRef)(null),
+                              Yx = fx.trim().toLowerCase();
+                            (0, Zx.useEffect)((() => {
+                              const xx = (0, ox.n)(bx.hash),
+                                Zx = gx.entries.find((gx => yg(px, gx.name) === xx));
+                              if (Zx) vx.current = Zx.name, zx(Zx.name), sx(null), cx(Zx.name);
+                              else if (null !== vx.current) {
+                                const xx = vx.current;
+                                vx.current = null, zx((px => px === xx ? "" : px)), cx(null)
                               }
-                            }), [Qb, Lb, Sb.hash, Sb.key]), (0, Yb.useEffect)((() => {
-                              var bb;
-                              null !== Tb && (null === (bb = document.getElementById(oQ(Lb, Tb))) || void 0 === bb || bb.scrollIntoView({
+                            }), [gx, px, bx.hash, bx.key]), (0, Zx.useEffect)((() => {
+                              var xx;
+                              null !== lx && (null === (xx = document.getElementById(yg(px, lx))) || void 0 === xx || xx.scrollIntoView({
                                 block: "center"
                               }))
-                            }), [Lb, Tb]);
-                            const sb = Qb.entries.filter((bb => (!Nb || bb.name.toLowerCase().includes(Nb)) && (!Ab || bb.variants.includes(Ab))));
-                            return (0, Gb.jsxs)("div", {
+                            }), [px, lx]);
+                            const qx = gx.entries.filter((xx => (!Yx || xx.name.toLowerCase().includes(Yx)) && (!kx || xx.variants.includes(kx))));
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsCatalogue",
-                              children: [Qb.notes.length > 0 && (0, Gb.jsx)("div", {
+                              children: [gx.notes.length > 0 && (0, Nx.jsx)("div", {
                                 className: "DocsProse",
-                                children: Qb.notes.map((bb => (0, Gb.jsx)("p", {
-                                  children: bb
-                                }, bb)))
-                              }), Qb.legend.length > 0 && (0, Gb.jsx)("div", {
+                                children: gx.notes.map((xx => (0, Nx.jsx)("p", {
+                                  children: xx
+                                }, xx)))
+                              }), gx.legend.length > 0 && (0, Nx.jsx)("div", {
                                 className: "DocsTableScroll",
-                                children: (0, Gb.jsxs)("table", {
+                                children: (0, Nx.jsxs)("table", {
                                   className: "DocsTable DocsVariantLegend",
-                                  children: [(0, Gb.jsx)("thead", {
-                                    children: (0, Gb.jsxs)("tr", {
-                                      children: [(0, Gb.jsx)("th", {
+                                  children: [(0, Nx.jsx)("thead", {
+                                    children: (0, Nx.jsxs)("tr", {
+                                      children: [(0, Nx.jsx)("th", {
                                         children: "Code"
-                                      }), (0, Gb.jsx)("th", {
+                                      }), (0, Nx.jsx)("th", {
                                         children: "Variant"
-                                      }), (0, Gb.jsx)("th", {
+                                      }), (0, Nx.jsx)("th", {
                                         children: "Name to use"
                                       })]
                                     })
-                                  }), (0, Gb.jsx)("tbody", {
-                                    children: Qb.legend.map((bb => (0, Gb.jsxs)("tr", {
-                                      children: [(0, Gb.jsx)("td", {
-                                        children: (0, Gb.jsx)("button", {
+                                  }), (0, Nx.jsx)("tbody", {
+                                    children: gx.legend.map((xx => (0, Nx.jsxs)("tr", {
+                                      children: [(0, Nx.jsx)("td", {
+                                        children: (0, Nx.jsx)("button", {
                                           type: "button",
-                                          className: Hb()("DocsVariantChip", {
-                                            Active: Ab === bb.code
+                                          className: Ux()("DocsVariantChip", {
+                                            Active: kx === xx.code
                                           }),
-                                          "aria-pressed": Ab === bb.code,
-                                          title: `Show only ${Lb} with ${bb.meaning} variants`,
+                                          "aria-pressed": kx === xx.code,
+                                          title: `Show only ${px} with ${xx.meaning} variants`,
                                           onClick: () => {
-                                            Fb(Ab === bb.code ? null : bb.code)
+                                            sx(kx === xx.code ? null : xx.code)
                                           },
-                                          children: bb.code
+                                          children: xx.code
                                         })
-                                      }), (0, Gb.jsx)("td", {
-                                        children: bb.meaning
-                                      }), (0, Gb.jsx)("td", {
-                                        children: (0, Gb.jsx)("code", {
+                                      }), (0, Nx.jsx)("td", {
+                                        children: xx.meaning
+                                      }), (0, Nx.jsx)("td", {
+                                        children: (0, Nx.jsx)("code", {
                                           className: "DocsInlineCode",
-                                          children: bb.usage
+                                          children: xx.usage
                                         })
                                       })]
-                                    }, bb.code)))
+                                    }, xx.code)))
                                   })]
                                 })
-                              }), Qb.examples.length > 0 && (0, Gb.jsx)(zb, {
+                              }), gx.examples.length > 0 && (0, Nx.jsx)(nx, {
                                 lang: "text",
-                                code: Qb.examples.join("\n")
-                              }), (0, Gb.jsx)(lQ, {
+                                code: gx.examples.join("\n")
+                              }), (0, Nx.jsx)(Yg, {
                                 className: "DocsFilterBar",
-                                value: fb,
-                                placeholder: `Search ${Qb.entries.length} ${Lb}\u2026`,
-                                label: `Search ${Lb}`,
-                                onChange: bb => {
-                                  mb(bb), Xb(pY)
+                                value: fx,
+                                placeholder: `Search ${gx.entries.length} ${px}\u2026`,
+                                label: `Search ${px}`,
+                                onChange: xx => {
+                                  zx(xx), wx(eZ)
                                 },
-                                count: Nb || Ab ? {
-                                  visible: sb.length,
-                                  total: Qb.entries.length
+                                count: Yx || kx ? {
+                                  visible: qx.length,
+                                  total: gx.entries.length
                                 } : null,
-                                children: Ab && (0, Gb.jsxs)("button", {
+                                children: kx && (0, Nx.jsxs)("button", {
                                   type: "button",
                                   className: "DocsVariantChip Active",
                                   onClick: () => {
-                                    Fb(null)
+                                    sx(null)
                                   },
-                                  children: [Ab, " ", (0, Gb.jsx)(kb, {
+                                  children: [kx, " ", (0, Nx.jsx)(Ix, {
                                     name: "cross"
                                   })]
                                 })
-                              }), (0, Gb.jsx)("div", {
+                              }), (0, Nx.jsx)("div", {
                                 className: "DocsCatalogueGrid",
-                                children: sb.slice(0, wb).map((bb => {
-                                  const Qb = "blocks" === Lb ? null === Vb || void 0 === Vb ? void 0 : Vb.getBlockFaces(bb.name) : null,
-                                    Yb = Vb && !Qb ? Vb.getItemTextureUrl(bb.name) : null;
-                                  return (0, Gb.jsxs)("div", {
-                                    id: oQ(Lb, bb.name),
-                                    className: Hb()("DocsCatalogueTile", {
-                                      Linked: bb.name === Tb
+                                children: qx.slice(0, ax).map((xx => {
+                                  const gx = "blocks" === px ? null === Px || void 0 === Px ? void 0 : Px.getBlockFaces(xx.name) : null,
+                                    Zx = Px && !gx ? Px.getItemTextureUrl(xx.name) : null;
+                                  return (0, Nx.jsxs)("div", {
+                                    id: yg(px, xx.name),
+                                    className: Ux()("DocsCatalogueTile", {
+                                      Linked: xx.name === lx
                                     }),
-                                    children: [(0, Gb.jsxs)("span", {
+                                    children: [(0, Nx.jsxs)("span", {
                                       className: "DocsCatalogueTexture",
-                                      children: [Qb && (0, Gb.jsx)(MY, {
-                                        faces: Qb
-                                      }), Yb && (0, Gb.jsx)(oY, {
-                                        src: Yb
+                                      children: [gx && (0, Nx.jsx)(XZ, {
+                                        faces: gx
+                                      }), Zx && (0, Nx.jsx)(yZ, {
+                                        src: Zx
                                       })]
-                                    }), (0, Gb.jsx)("span", {
+                                    }), (0, Nx.jsx)("span", {
                                       className: "DocsCatalogueName",
-                                      children: bb.name
-                                    }), bb.variants.length > 0 && (0, Gb.jsx)("span", {
+                                      children: xx.name
+                                    }), xx.variants.length > 0 && (0, Nx.jsx)("span", {
                                       className: "DocsCatalogueVariants",
-                                      children: bb.variants.map((bb => (0, Gb.jsx)("span", {
-                                        children: bb
-                                      }, bb)))
-                                    }), (0, Gb.jsx)(lb, {
-                                      text: bb.name,
+                                      children: xx.variants.map((xx => (0, Nx.jsx)("span", {
+                                        children: xx
+                                      }, xx)))
+                                    }), (0, Nx.jsx)(dx, {
+                                      text: xx.name,
                                       className: "DocsCatalogueCopy"
                                     })]
-                                  }, bb.name)
+                                  }, xx.name)
                                 }))
-                              }), sb.length > wb && (0, Gb.jsxs)("button", {
+                              }), qx.length > ax && (0, Nx.jsxs)("button", {
                                 type: "button",
                                 className: "DocsShowMore",
                                 onClick: () => {
-                                  Xb(sb.length)
+                                  wx(qx.length)
                                 },
-                                children: ["Show all ", sb.length]
-                              }), 0 === sb.length && (0, Gb.jsxs)("p", {
+                                children: ["Show all ", qx.length]
+                              }), 0 === qx.length && (0, Nx.jsxs)("p", {
                                 className: "DocsEmpty",
-                                children: ["No ", Lb, " match."]
+                                children: ["No ", px, " match."]
                               })]
                             })
                           }
-                          var IY = Qb(6841),
-                            EY = Qb(782);
-                          const OY = .95 * IY.e;
+                          var JZ = gx(6846),
+                            QZ = gx(800);
+                          const KZ = .95 * JZ.d;
 
-                          function BY(bb) {
-                            return /^\s*```/.test(bb)
+                          function WZ(xx) {
+                            return /^\s*```/.test(xx)
                           }
 
-                          function hY(bb, Lb) {
-                            const Qb = [
+                          function tZ(xx, px) {
+                            const gx = [
                               []
                             ];
-                            let Yb = !1;
-                            for (const Vb of bb.split("\n")) !Yb && Lb(Vb) && Qb.at(-1).length > 0 && Qb.push([]), BY(Vb) && (Yb = !Yb), Qb.at(-1).push(Vb);
-                            return Qb.map((bb => bb.join("\n").trim())).filter(Boolean)
+                            let Zx = !1;
+                            for (const Px of xx.split("\n")) !Zx && px(Px) && gx.at(-1).length > 0 && gx.push([]), WZ(Px) && (Zx = !Zx), gx.at(-1).push(Px);
+                            return gx.map((xx => xx.join("\n").trim())).filter(Boolean)
                           }
 
-                          function tY(bb, Lb) {
-                            const Qb = `${"#".repeat(Lb)} `,
-                              Yb = [];
-                            let Vb = !1;
-                            for (const Hb of bb.split("\n")) BY(Hb) ? Vb = !Vb : !Vb && Hb.startsWith(Qb) && Yb.push(Hb.slice(Qb.length).trim());
-                            return Yb
+                          function OZ(xx, px) {
+                            const gx = `${"#".repeat(px)} `,
+                              Zx = [];
+                            let Px = !1;
+                            for (const Ux of xx.split("\n")) WZ(Ux) ? Px = !Px : !Px && Ux.startsWith(gx) && Zx.push(Ux.slice(gx.length).trim());
+                            return Zx
                           }
 
-                          function CY(bb) {
-                            return bb.markdown.replace(/^\s*# .*\n/, "").trim()
+                          function VZ(xx) {
+                            return xx.markdown.replace(/^\s*# .*\n/, "").trim()
                           }
-                          class qY {
-                            constructor(bb, Lb) {
-                              this.origin = Lb, this.pages = void 0, this.partPaths = new Map;
-                              const Qb = bb.map((bb => {
-                                const Lb = Lb => this.resolveLinks(bb, Lb).length,
-                                  Qb = function(bb, Lb) {
-                                    const Qb = bb.map((bb => Lb(bb.markdown) + 2)),
-                                      Yb = Qb.reduce(((bb, Lb) => bb + Lb), 0),
-                                      Vb = Yb / Math.ceil(Yb / OY),
-                                      Hb = [];
-                                    let Sb = 0;
-                                    return bb.forEach(((bb, Lb) => {
-                                      const Yb = Qb[Lb];
-                                      (0 === Hb.length || Sb + Yb > OY || Sb + Yb / 2 > Vb) && (Hb.push([]), Sb = 0), Hb.at(-1).push(bb), Sb += Yb
-                                    })), Hb
-                                  }(function(bb, Lb) {
-                                    return hY(bb, (bb => bb.startsWith("## "))).flatMap((bb => {
-                                      var Qb;
-                                      const Yb = null !== (Qb = tY(bb, 2)[0]) && void 0 !== Qb ? Qb : "";
-                                      if (Lb(bb) <= OY) return [{
-                                        markdown: bb,
-                                        section: Yb
+                          class MZ {
+                            constructor(xx, px) {
+                              this.origin = px, this.pages = void 0, this.partPaths = new Map;
+                              const gx = xx.map((xx => {
+                                const px = px => this.resolveLinks(xx, px).length,
+                                  gx = function(xx, px) {
+                                    const gx = xx.map((xx => px(xx.markdown) + 2)),
+                                      Zx = gx.reduce(((xx, px) => xx + px), 0),
+                                      Px = Zx / Math.ceil(Zx / KZ),
+                                      Ux = [];
+                                    let bx = 0;
+                                    return xx.forEach(((xx, px) => {
+                                      const Zx = gx[px];
+                                      (0 === Ux.length || bx + Zx > KZ || bx + Zx / 2 > Px) && (Ux.push([]), bx = 0), Ux.at(-1).push(xx), bx += Zx
+                                    })), Ux
+                                  }(function(xx, px) {
+                                    return tZ(xx, (xx => xx.startsWith("## "))).flatMap((xx => {
+                                      var gx;
+                                      const Zx = null !== (gx = OZ(xx, 2)[0]) && void 0 !== gx ? gx : "";
+                                      if (px(xx) <= KZ) return [{
+                                        markdown: xx,
+                                        section: Zx
                                       }];
-                                      let Vb = !1,
-                                        Hb = "";
-                                      return hY(bb, (bb => {
-                                        const Lb = Vb && "" !== bb.trim();
-                                        return Vb = "" === bb.trim(), Lb
-                                      })).map((bb => {
-                                        var Lb;
-                                        const Qb = tY(bb, 3),
-                                          Vb = bb.startsWith("### ") ? Qb[0] : Hb;
-                                        return Hb = null !== (Lb = Qb.at(-1)) && void 0 !== Lb ? Lb : Hb, {
-                                          markdown: bb,
-                                          section: Yb || Vb
+                                      let Px = !1,
+                                        Ux = "";
+                                      return tZ(xx, (xx => {
+                                        const px = Px && "" !== xx.trim();
+                                        return Px = "" === xx.trim(), px
+                                      })).map((xx => {
+                                        var px;
+                                        const gx = OZ(xx, 3),
+                                          Px = xx.startsWith("### ") ? gx[0] : Ux;
+                                        return Ux = null !== (px = gx.at(-1)) && void 0 !== px ? px : Ux, {
+                                          markdown: xx,
+                                          section: Zx || Px
                                         }
                                       }))
                                     }))
-                                  }(CY(bb), Lb), Lb);
+                                  }(VZ(xx), px), px);
                                 return {
-                                  page: bb,
-                                  groups: Qb.length > 1 ? Qb : []
+                                  page: xx,
+                                  groups: gx.length > 1 ? gx : []
                                 }
                               }));
                               for (const {
-                                  page: Yb,
-                                  groups: Vb
+                                  page: Zx,
+                                  groups: Px
                                 }
-                                of Qb) Vb.forEach(((bb, Lb) => {
-                                const Qb = (0, IY.s)(Yb.slug, Lb);
-                                for (const Vb of bb.flatMap((bb => [...tY(bb.markdown, 2), ...tY(bb.markdown, 3)]))) {
-                                  const bb = `${Yb.id}#${(0,Pb.v)(Vb)}`;
-                                  this.partPaths.has(bb) || this.partPaths.set(bb, Qb)
+                                of gx) Px.forEach(((xx, px) => {
+                                const gx = (0, JZ.v)(Zx.slug, px);
+                                for (const Px of xx.flatMap((xx => [...OZ(xx.markdown, 2), ...OZ(xx.markdown, 3)]))) {
+                                  const xx = `${Zx.id}#${(0,ox.r)(Px)}`;
+                                  this.partPaths.has(xx) || this.partPaths.set(xx, gx)
                                 }
                               }));
-                              this.pages = Qb.map((bb => {
+                              this.pages = gx.map((xx => {
                                 let {
-                                  page: Lb,
-                                  groups: Qb
-                                } = bb;
+                                  page: px,
+                                  groups: gx
+                                } = xx;
                                 return {
-                                  page: Lb,
-                                  path: (0, IY.q)(Lb.slug),
-                                  markdown: `# ${Lb.title}\n\n${this.resolveLinks(Lb,CY(Lb))}\n`,
-                                  parts: Qb.map(((bb, Yb) => this.renderPart(Lb, bb, Yb, Qb.length)))
+                                  page: px,
+                                  path: (0, JZ.u)(px.slug),
+                                  markdown: `# ${px.title}\n\n${this.resolveLinks(px,VZ(px))}\n`,
+                                  parts: gx.map(((xx, Zx) => this.renderPart(px, xx, Zx, gx.length)))
                                 }
                               }))
                             }
-                            url(bb) {
-                              return `${this.origin}${bb}`
+                            url(xx) {
+                              return `${this.origin}${xx}`
                             }
-                            getPage(bb) {
-                              return this.pages.find((Lb => Lb.page.id === bb))
+                            getPage(xx) {
+                              return this.pages.find((px => px.page.id === xx))
                             }
                             oversizedFiles() {
-                              return this.pages.flatMap((bb => (bb.parts.length > 0 ? bb.parts : [{
-                                path: bb.path,
+                              return this.pages.flatMap((xx => (xx.parts.length > 0 ? xx.parts : [{
+                                path: xx.path,
                                 label: "",
-                                markdown: bb.markdown
-                              }]).filter((bb => bb.markdown.length > IY.e))))
+                                markdown: xx.markdown
+                              }]).filter((xx => xx.markdown.length > JZ.d))))
                             }
-                            markdownUrl(bb, Lb) {
-                              const Qb = Lb && this.partPaths.get(`${bb.id}#${Lb}`) || (0, IY.q)(bb.slug);
-                              return this.url(Lb ? `${Qb}#${Lb}` : Qb)
+                            markdownUrl(xx, px) {
+                              const gx = px && this.partPaths.get(`${xx.id}#${px}`) || (0, JZ.u)(xx.slug);
+                              return this.url(px ? `${gx}#${px}` : gx)
                             }
-                            resolveLinks(bb, Lb) {
-                              return Lb.replace(/\]\((#[^)]+)\)/g, ((Lb, Qb) => {
-                                var Yb;
-                                const Vb = null !== (Yb = ub(Qb)) && void 0 !== Yb ? Yb : this.samePageTarget(bb, Qb);
-                                return Vb ? `](${this.markdownUrl(Vb.page,Vb.anchor)})` : Lb
+                            resolveLinks(xx, px) {
+                              return px.replace(/\]\((#[^)]+)\)/g, ((px, gx) => {
+                                var Zx;
+                                const Px = null !== (Zx = Mx(gx)) && void 0 !== Zx ? Zx : this.samePageTarget(xx, gx);
+                                return Px ? `](${this.markdownUrl(Px.page,Px.anchor)})` : px
                               }))
                             }
-                            samePageTarget(bb, Lb) {
-                              const Qb = (0, Pb.v)(Lb.slice(1));
-                              return qb(bb, Qb) ? {
-                                page: bb,
-                                anchor: Qb
+                            samePageTarget(xx, px) {
+                              const gx = (0, ox.r)(px.slice(1));
+                              return Vx(xx, gx) ? {
+                                page: xx,
+                                anchor: gx
                               } : null
                             }
-                            renderPart(bb, Lb, Qb, Yb) {
-                              const Vb = function(bb) {
-                                  const Lb = bb.map((bb => bb.section)).filter(Boolean);
-                                  if (0 === Lb.length) return "";
-                                  const Qb = Lb[0],
-                                    Yb = Lb.at(-1);
-                                  return Qb === Yb ? Qb : `${Qb} to ${Yb}`
-                                }(Lb),
-                                Hb = Lb.map((bb => bb.markdown)).join("\n\n"),
-                                Sb = Vb ? `It covers ${Vb}. ` : "",
-                                rb = `Part ${Qb+1} of ${Yb} of [${bb.title}](${this.url((0,IY.q)(bb.slug))}). ${Sb}[llms.txt](${this.url(IY.h)}) lists every part.`;
+                            renderPart(xx, px, gx, Zx) {
+                              const Px = function(xx) {
+                                  const px = xx.map((xx => xx.section)).filter(Boolean);
+                                  if (0 === px.length) return "";
+                                  const gx = px[0],
+                                    Zx = px.at(-1);
+                                  return gx === Zx ? gx : `${gx} to ${Zx}`
+                                }(px),
+                                Ux = px.map((xx => xx.markdown)).join("\n\n"),
+                                bx = Px ? `It covers ${Px}. ` : "",
+                                Fx = `Part ${gx+1} of ${Zx} of [${xx.title}](${this.url((0,JZ.u)(xx.slug))}). ${bx}[llms.txt](${this.url(JZ.j)}) lists every part.`;
                               return {
-                                path: (0, IY.s)(bb.slug, Qb),
-                                label: Vb,
-                                markdown: `# ${bb.title}, part ${Qb+1} of ${Yb}\n\n${rb}\n\n${this.resolveLinks(bb,Hb)}\n`
+                                path: (0, JZ.v)(xx.slug, gx),
+                                label: Px,
+                                markdown: `# ${xx.title}, part ${gx+1} of ${Zx}\n\n${Fx}\n\n${this.resolveLinks(xx,Ux)}\n`
                               }
                             }
-                            llmsTxt(bb) {
-                              const Lb = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${uY(IY.e)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
-                              for (const Qb of Bb) {
-                                Lb.push("", `## ${Qb.title}`, "");
-                                for (const bb of Qb.pageIds) {
-                                  const Qb = this.getPage(bb),
+                            llmsTxt(xx) {
+                              const px = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${GZ(JZ.d)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
+                              for (const gx of Kx) {
+                                px.push("", `## ${gx.title}`, "");
+                                for (const xx of gx.pageIds) {
+                                  const gx = this.getPage(xx),
                                     {
-                                      page: Yb,
-                                      parts: Vb
-                                    } = Qb,
-                                    Hb = `About ${uY(Qb.markdown.length)} tokens${Vb.length>0?`, in ${Vb.length} parts:`:"."}`;
-                                  Lb.push(`- [${Yb.title}](${this.url(Qb.path)}): ${Yb.summary} ${Hb}`), Vb.forEach(((bb, Qb) => {
-                                    Lb.push(`  - [Part ${Qb+1}${bb.label?`: ${bb.label}`:""}](${this.url(bb.path)})`)
+                                      page: Zx,
+                                      parts: Px
+                                    } = gx,
+                                    Ux = `About ${GZ(gx.markdown.length)} tokens${Px.length>0?`, in ${Px.length} parts:`:"."}`;
+                                  px.push(`- [${Zx.title}](${this.url(gx.path)}): ${Zx.summary} ${Ux}`), Px.forEach(((xx, gx) => {
+                                    px.push(`  - [Part ${gx+1}${xx.label?`: ${xx.label}`:""}](${this.url(xx.path)})`)
                                   }))
                                 }
                               }
-                              return Lb.push("", "## Optional", "", `- [Every page in one file](${this.url(IY.g)}): About ${uY(bb.length)} tokens, for a model with a large context window.`, ""), Lb.join("\n")
+                              return px.push("", "## Optional", "", `- [Every page in one file](${this.url(JZ.h)}): About ${GZ(xx.length)} tokens, for a model with a large context window.`, ""), px.join("\n")
                             }
                             llmsFullTxt() {
-                              return Bb.flatMap((bb => bb.pageIds.map((bb => this.getPage(bb).markdown)))).join("\n---\n\n")
+                              return Kx.flatMap((xx => xx.pageIds.map((xx => this.getPage(xx).markdown)))).join("\n---\n\n")
                             }
                             files() {
-                              const bb = this.llmsFullTxt(),
-                                Lb = this.llmsTxt(bb),
-                                Qb = new Map([
-                                  [IY.l, Lb],
-                                  [IY.h, Lb],
-                                  [IY.g, bb]
+                              const xx = this.llmsFullTxt(),
+                                px = this.llmsTxt(xx),
+                                gx = new Map([
+                                  [JZ.o, px],
+                                  [JZ.j, px],
+                                  [JZ.h, xx]
                                 ]);
-                              for (const Yb of this.pages) {
-                                Qb.set(Yb.path, Yb.markdown);
-                                for (const bb of Yb.parts) Qb.set(bb.path, bb.markdown)
+                              for (const Zx of this.pages) {
+                                gx.set(Zx.path, Zx.markdown);
+                                for (const xx of Zx.parts) gx.set(xx.path, xx.markdown)
                               }
-                              return Qb
+                              return gx
                             }
                           }
 
-                          function uY(bb) {
-                            return `${Math.max(1,Math.round(bb/4e3))}K`
+                          function GZ(xx) {
+                            return `${Math.max(1,Math.round(xx/4e3))}K`
                           }
-                          let cY = null;
+                          let SZ = null;
 
-                          function yY() {
-                            return cY ??= new qY(Ob, EY.e), cY
+                          function uZ() {
+                            return SZ ??= new MZ(Qx, QZ.d), SZ
                           }
-                          var WY = Qb(6850);
-                          const DY = [WY.g, WY.p];
+                          var iZ = gx(6855);
+                          const rZ = [iZ.g, iZ.p];
 
-                          function UY(bb) {
-                            return yY().getPage(bb.id).parts.length > 0 ? `Read ${IY.k}, then the parts of the Bloxd Code API's ${bb.title} page it lists, so I can ask questions about it.` : `Read ${EY.e}${(0,IY.q)(bb.slug)} so I can ask questions about it. ${WY.m}`
+                          function mZ(xx) {
+                            return uZ().getPage(xx.id).parts.length > 0 ? `Read ${JZ.n}, then the parts of the Bloxd Code API's ${xx.title} page it lists, so I can ask questions about it.` : `Read ${QZ.d}${(0,JZ.u)(xx.slug)} so I can ask questions about it. ${iZ.o}`
                           }
 
-                          function ZY(bb) {
+                          function EZ(xx) {
                             let {
-                              page: Lb
-                            } = bb;
-                            const [Qb, Yb] = ab();
-                            return (0, Gb.jsxs)("div", {
+                              page: px
+                            } = xx;
+                            const [gx, Zx] = vx();
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsPageAgentActions",
-                              children: [(0, Gb.jsxs)("button", {
+                              children: [(0, Nx.jsxs)("button", {
                                 type: "button",
                                 className: "DocsPageAgentAction",
                                 onClick: () => {
-                                  Yb(yY().getPage(Lb.id).markdown)
+                                  Zx(uZ().getPage(px.id).markdown)
                                 },
-                                children: [(0, Gb.jsx)(kb, {
-                                  name: !1 === (null === Qb || void 0 === Qb ? void 0 : Qb.failed) ? "check" : "copy"
-                                }), (0, Gb.jsx)("span", {
-                                  children: Qb ? Qb.failed ? "Copy failed" : "Copied" : "Copy page"
+                                children: [(0, Nx.jsx)(Ix, {
+                                  name: !1 === (null === gx || void 0 === gx ? void 0 : gx.failed) ? "check" : "copy"
+                                }), (0, Nx.jsx)("span", {
+                                  children: gx ? gx.failed ? "Copy failed" : "Copied" : "Copy page"
                                 })]
-                              }), DY.map((bb => (0, Gb.jsxs)("a", {
+                              }), rZ.map((xx => (0, Nx.jsxs)("a", {
                                 className: "DocsPageAgentAction",
-                                href: (0, WY.d)(bb, UY(Lb)),
+                                href: (0, iZ.e)(xx, mZ(px)),
                                 target: "_blank",
                                 rel: "noreferrer",
-                                children: [(0, Gb.jsx)(kb, {
+                                children: [(0, Nx.jsx)(Ix, {
                                   name: "external-link"
-                                }), (0, Gb.jsxs)("span", {
-                                  children: ["Open in ", bb.name]
+                                }), (0, Nx.jsxs)("span", {
+                                  children: ["Open in ", xx.name]
                                 })]
-                              }, bb.name)))]
+                              }, xx.name)))]
                             })
                           }
-                          var nY = Qb(6853);
+                          var jZ = gx(6860);
 
-                          function vY(bb) {
+                          function RZ(xx) {
                             let {
-                              label: Lb,
-                              min: Qb,
-                              max: Yb,
-                              step: Vb,
-                              low: Hb,
-                              high: Sb,
-                              onChange: rb
-                            } = bb;
-                            return (0, Gb.jsxs)("div", {
+                              label: px,
+                              min: gx,
+                              max: Zx,
+                              step: Px,
+                              low: Ux,
+                              high: bx,
+                              onChange: Fx
+                            } = xx;
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, Gb.jsxs)("div", {
+                              children: [(0, Nx.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, Gb.jsx)("span", {
-                                  children: Lb
-                                }), (0, Gb.jsx)("span", {
+                                children: [(0, Nx.jsx)("span", {
+                                  children: px
+                                }), (0, Nx.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: Hb === Sb ? Hb : `${Hb}\u2013${Sb}`
+                                  children: Ux === bx ? Ux : `${Ux}\u2013${bx}`
                                 })]
-                              }), (0, Gb.jsxs)("div", {
+                              }), (0, Nx.jsxs)("div", {
                                 className: "DocsParticleRange",
-                                children: [(0, Gb.jsx)("input", {
+                                children: [(0, Nx.jsx)("input", {
                                   type: "range",
-                                  min: Qb,
-                                  max: Yb,
-                                  step: Vb,
-                                  value: Math.min(Yb, Hb),
-                                  "aria-label": `Minimum ${Lb.toLowerCase()}`,
-                                  onChange: bb => {
-                                    const Lb = Number(bb.target.value);
-                                    rb(Lb, Math.max(Lb, Sb))
+                                  min: gx,
+                                  max: Zx,
+                                  step: Px,
+                                  value: Math.min(Zx, Ux),
+                                  "aria-label": `Minimum ${px.toLowerCase()}`,
+                                  onChange: xx => {
+                                    const px = Number(xx.target.value);
+                                    Fx(px, Math.max(px, bx))
                                   }
-                                }), (0, Gb.jsx)("input", {
+                                }), (0, Nx.jsx)("input", {
                                   type: "range",
-                                  min: Qb,
-                                  max: Yb,
-                                  step: Vb,
-                                  value: Math.min(Yb, Sb),
-                                  "aria-label": `Maximum ${Lb.toLowerCase()}`,
-                                  onChange: bb => {
-                                    const Lb = Number(bb.target.value);
-                                    rb(Math.min(Lb, Hb), Lb)
+                                  min: gx,
+                                  max: Zx,
+                                  step: Px,
+                                  value: Math.min(Zx, bx),
+                                  "aria-label": `Maximum ${px.toLowerCase()}`,
+                                  onChange: xx => {
+                                    const px = Number(xx.target.value);
+                                    Fx(Math.min(px, Ux), px)
                                   }
                                 })]
                               })]
                             })
                           }
 
-                          function RY(bb) {
+                          function AZ(xx) {
                             let {
-                              label: Lb,
-                              min: Qb,
-                              max: Yb,
-                              step: Vb,
-                              value: Hb,
-                              onChange: Sb,
-                              format: rb = String
-                            } = bb;
-                            return (0, Gb.jsxs)("div", {
+                              label: px,
+                              min: gx,
+                              max: Zx,
+                              step: Px,
+                              value: Ux,
+                              onChange: bx,
+                              format: Fx = String
+                            } = xx;
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, Gb.jsxs)("div", {
+                              children: [(0, Nx.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, Gb.jsx)("span", {
-                                  children: Lb
-                                }), (0, Gb.jsx)("span", {
+                                children: [(0, Nx.jsx)("span", {
+                                  children: px
+                                }), (0, Nx.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: rb(Hb)
+                                  children: Fx(Ux)
                                 })]
-                              }), (0, Gb.jsx)("input", {
+                              }), (0, Nx.jsx)("input", {
                                 type: "range",
-                                min: Qb,
-                                max: Yb,
-                                step: Vb,
-                                value: Math.min(Yb, Math.max(Qb, Hb)),
-                                "aria-label": Lb,
-                                onChange: bb => {
-                                  Sb(Number(bb.target.value))
+                                min: gx,
+                                max: Zx,
+                                step: Px,
+                                value: Math.min(Zx, Math.max(gx, Ux)),
+                                "aria-label": px,
+                                onChange: xx => {
+                                  bx(Number(xx.target.value))
                                 }
                               })]
                             })
                           }
 
-                          function dY(bb) {
+                          function xP(xx) {
                             let {
-                              opts: Lb,
-                              onChange: Qb
-                            } = bb;
-                            const Yb = Lb.colorGradients;
-                            if (!cQ(Yb)) return (0, Gb.jsxs)("div", {
+                              opts: px,
+                              onChange: gx
+                            } = xx;
+                            const Zx = px.colorGradients;
+                            if (!Sg(Zx)) return (0, Nx.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, Gb.jsx)("div", {
+                              children: [(0, Nx.jsx)("div", {
                                 className: "DocsControlLabel",
-                                children: (0, Gb.jsx)("span", {
+                                children: (0, Nx.jsx)("span", {
                                   children: "Colours, one per particle"
                                 })
-                              }), (0, Gb.jsx)("div", {
+                              }), (0, Nx.jsx)("div", {
                                 className: "DocsParticleSwatches",
-                                children: Yb.map(((bb, Lb) => (0, Gb.jsx)("input", {
+                                children: Zx.map(((xx, px) => (0, Nx.jsx)("input", {
                                   type: "color",
-                                  value: (0, nY.c)(bb.color),
-                                  "aria-label": `Colour ${Lb+1}`,
-                                  onChange: bb => {
-                                    const Vb = [...Yb];
-                                    Vb[Lb] = {
-                                      color: (0, nY.b)(bb.target.value)
-                                    }, Qb(Vb)
+                                  value: (0, jZ.d)(xx.color),
+                                  "aria-label": `Colour ${px+1}`,
+                                  onChange: xx => {
+                                    const Px = [...Zx];
+                                    Px[px] = {
+                                      color: (0, jZ.c)(xx.target.value)
+                                    }, gx(Px)
                                   }
-                                }, Lb)))
+                                }, px)))
                               })]
                             });
-                            const Vb = (bb, Lb) => {
-                              const Vb = [...Yb];
-                              Vb[bb] = Lb, Qb(Vb)
+                            const Px = (xx, px) => {
+                              const Px = [...Zx];
+                              Px[xx] = px, gx(Px)
                             };
-                            return (0, Gb.jsxs)("div", {
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, Gb.jsxs)("div", {
+                              children: [(0, Nx.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, Gb.jsx)("span", {
+                                children: [(0, Nx.jsx)("span", {
                                   children: "Colour over lifetime"
-                                }), (0, Gb.jsx)("span", {
+                                }), (0, Nx.jsx)("span", {
                                   className: "DocsControlValue",
                                   children: "min \xb7 max"
                                 })]
-                              }), Yb.map(((bb, Lb) => {
-                                var Qb;
-                                const Yb = null !== (Qb = bb.maxColor) && void 0 !== Qb ? Qb : bb.minColor;
-                                return (0, Gb.jsxs)("div", {
+                              }), Zx.map(((xx, px) => {
+                                var gx;
+                                const Zx = null !== (gx = xx.maxColor) && void 0 !== gx ? gx : xx.minColor;
+                                return (0, Nx.jsxs)("div", {
                                   className: "DocsParticleStop",
-                                  children: [(0, Gb.jsxs)("span", {
+                                  children: [(0, Nx.jsxs)("span", {
                                     className: "DocsParticleStopTime",
-                                    children: [Math.round(100 * bb.timeFraction), "%"]
-                                  }), (0, Gb.jsx)("span", {
+                                    children: [Math.round(100 * xx.timeFraction), "%"]
+                                  }), (0, Nx.jsx)("span", {
                                     className: "DocsParticleStopBar",
                                     style: {
-                                      background: `linear-gradient(90deg, ${(0,nY.c)(bb.minColor)}, ${(0,nY.c)(Yb)})`
+                                      background: `linear-gradient(90deg, ${(0,jZ.d)(xx.minColor)}, ${(0,jZ.d)(Zx)})`
                                     }
-                                  }), (0, Gb.jsx)("input", {
+                                  }), (0, Nx.jsx)("input", {
                                     type: "color",
-                                    value: (0, nY.c)(bb.minColor),
-                                    "aria-label": `Minimum colour at ${Math.round(100*bb.timeFraction)}%`,
-                                    onChange: Qb => {
-                                      Vb(Lb, {
-                                        ...bb,
-                                        minColor: [...(0, nY.b)(Qb.target.value), bb.minColor[3]]
+                                    value: (0, jZ.d)(xx.minColor),
+                                    "aria-label": `Minimum colour at ${Math.round(100*xx.timeFraction)}%`,
+                                    onChange: gx => {
+                                      Px(px, {
+                                        ...xx,
+                                        minColor: [...(0, jZ.c)(gx.target.value), xx.minColor[3]]
                                       })
                                     }
-                                  }), (0, Gb.jsx)("input", {
+                                  }), (0, Nx.jsx)("input", {
                                     type: "color",
-                                    value: (0, nY.c)(Yb),
-                                    "aria-label": `Maximum colour at ${Math.round(100*bb.timeFraction)}%`,
-                                    onChange: Qb => {
-                                      Vb(Lb, {
-                                        ...bb,
-                                        maxColor: [...(0, nY.b)(Qb.target.value), Yb[3]]
+                                    value: (0, jZ.d)(Zx),
+                                    "aria-label": `Maximum colour at ${Math.round(100*xx.timeFraction)}%`,
+                                    onChange: gx => {
+                                      Px(px, {
+                                        ...xx,
+                                        maxColor: [...(0, jZ.c)(gx.target.value), Zx[3]]
                                       })
                                     }
                                   })]
-                                }, Lb)
+                                }, px)
                               }))]
                             })
                           }
-                          const bV = [-.5, -.5, -.5],
-                            LV = [.5, .5, .5],
-                            QV = [0, 1, 2, 3, 4, 5, 6, 7].map((bb => [1 & bb ? LV[0] : bV[0], 2 & bb ? LV[1] : bV[1], 4 & bb ? LV[2] : bV[2]]));class YV {
+                          const pP = [-.5, -.5, -.5],
+                            gP = [.5, .5, .5],
+                            ZP = [0, 1, 2, 3, 4, 5, 6, 7].map((xx => [1 & xx ? gP[0] : pP[0], 2 & xx ? gP[1] : pP[1], 4 & xx ? gP[2] : pP[2]]));class PP {
                             constructor() {
                               this.tints = new WeakMap
                             }
-                            get(bb, Lb, Qb, Yb) {
-                              const Vb = Math.round(31 * Lb),
-                                Hb = Math.round(31 * Qb),
-                                Sb = Math.round(31 * Yb),
-                                rb = `${Vb}|${Hb}|${Sb}`;
-                              let fb = this.tints.get(bb);
-                              (!fb || fb.size > 2e3) && (fb = new Map, this.tints.set(bb, fb));
-                              let mb = fb.get(rb);
-                              if (mb) return mb;
-                              mb = document.createElement("canvas"), mb.width = bb.naturalWidth || 16, mb.height = bb.naturalHeight || 16;
-                              const Ab = mb.getContext("2d");
-                              return Ab ? (Ab.imageSmoothingEnabled = !1, Ab.drawImage(bb, 0, 0, mb.width, mb.height), Ab.globalCompositeOperation = "multiply", Ab.fillStyle = `rgb(${Vb/31*255}, ${Hb/31*255}, ${Sb/31*255})`, Ab.fillRect(0, 0, mb.width, mb.height), Ab.globalCompositeOperation = "destination-in", Ab.drawImage(bb, 0, 0, mb.width, mb.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), fb.set(rb, mb), mb
+                            get(xx, px, gx, Zx) {
+                              const Px = Math.round(31 * px),
+                                Ux = Math.round(31 * gx),
+                                bx = Math.round(31 * Zx),
+                                Fx = `${Px}|${Ux}|${bx}`;
+                              let fx = this.tints.get(xx);
+                              (!fx || fx.size > 2e3) && (fx = new Map, this.tints.set(xx, fx));
+                              let zx = fx.get(Fx);
+                              if (zx) return zx;
+                              zx = document.createElement("canvas"), zx.width = xx.naturalWidth || 16, zx.height = xx.naturalHeight || 16;
+                              const kx = zx.getContext("2d");
+                              return kx ? (kx.imageSmoothingEnabled = !1, kx.drawImage(xx, 0, 0, zx.width, zx.height), kx.globalCompositeOperation = "multiply", kx.fillStyle = `rgb(${Px/31*255}, ${Ux/31*255}, ${bx/31*255})`, kx.fillRect(0, 0, zx.width, zx.height), kx.globalCompositeOperation = "destination-in", kx.drawImage(xx, 0, 0, zx.width, zx.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), fx.set(Fx, zx), zx
                             }
                           }
 
-                          function VV(bb) {
+                          function UP(xx) {
                             let {
-                              opts: Lb,
-                              textureUrl: Qb,
-                              burst: Vb,
-                              paused: Hb
-                            } = bb;
-                            const Sb = (0, Yb.useRef)(null),
-                              rb = (0, Yb.useRef)(Lb);
-                            rb.current = Lb;
-                            const fb = (0, Yb.useRef)(Hb);
-                            fb.current = Hb;
-                            const mb = (0, Yb.useRef)(null),
-                              Ab = (0, Yb.useRef)(null),
-                              Fb = (0, Yb.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(bb) {
-                                let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
-                                const Qb = [-.5, -.5, -.5],
-                                  Yb = [.5, .5, .5];
-                                let Vb = .5;
-                                for (let Hb = 0; Hb < 40; Hb++) {
-                                  const Hb = WQ(bb, Qb, Yb, Lb),
-                                    Sb = Math.max(Hb.life / 30, .001);
-                                  for (; ZQ(Hb, bb.gravity, Sb);) Vb = Math.max(Vb, Math.hypot(Hb.pos[0], Hb.pos[1], Hb.pos[2]) + Hb.size / 2)
+                              opts: px,
+                              textureUrl: gx,
+                              burst: Px,
+                              paused: Ux
+                            } = xx;
+                            const bx = (0, Zx.useRef)(null),
+                              Fx = (0, Zx.useRef)(px);
+                            Fx.current = px;
+                            const fx = (0, Zx.useRef)(Ux);
+                            fx.current = Ux;
+                            const zx = (0, Zx.useRef)(null),
+                              kx = (0, Zx.useRef)(null),
+                              sx = (0, Zx.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(xx) {
+                                let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
+                                const gx = [-.5, -.5, -.5],
+                                  Zx = [.5, .5, .5];
+                                let Px = .5;
+                                for (let Ux = 0; Ux < 40; Ux++) {
+                                  const Ux = ig(xx, gx, Zx, px),
+                                    bx = Math.max(Ux.life / 30, .001);
+                                  for (; Eg(Ux, xx.gravity, bx);) Px = Math.max(Px, Math.hypot(Ux.pos[0], Ux.pos[1], Ux.pos[2]) + Ux.size / 2)
                                 }
-                                return Vb
-                              }(Lb)))), [Lb]),
-                              wb = (0, Yb.useRef)(Fb);
-                            return wb.current = Fb, (0, Yb.useEffect)((() => {
-                              if (mb.current = null, !Qb) return;
-                              const bb = new Image;
-                              let Lb = !1;
-                              return bb.onload = () => {
-                                Lb || (mb.current = bb)
-                              }, bb.onerror = () => {
-                                console.warn(`Particle preview: could not load the texture ${Qb}`)
-                              }, bb.src = Qb, () => {
-                                Lb = !0
+                                return Px
+                              }(px)))), [px]),
+                              ax = (0, Zx.useRef)(sx);
+                            return ax.current = sx, (0, Zx.useEffect)((() => {
+                              if (zx.current = null, !gx) return;
+                              const xx = new Image;
+                              let px = !1;
+                              return xx.onload = () => {
+                                px || (zx.current = xx)
+                              }, xx.onerror = () => {
+                                console.warn(`Particle preview: could not load the texture ${gx}`)
+                              }, xx.src = gx, () => {
+                                px = !0
                               }
-                            }), [Qb]), (0, Yb.useEffect)((() => {
-                              var bb;
-                              null === (bb = Ab.current) || void 0 === bb || bb.call(Ab)
-                            }), [Lb, Vb]), (0, Yb.useEffect)((() => {
-                              const bb = Sb.current,
-                                Lb = null === bb || void 0 === bb ? void 0 : bb.getContext("2d");
-                              if (!bb || !Lb) return void console.warn("Particle preview: no 2D canvas context to draw on");
-                              const Qb = new YV;
-                              let Yb = [],
-                                Vb = 0,
-                                Hb = -.7,
-                                Fb = wb.current,
-                                Xb = performance.now(),
-                                Gb = 0,
-                                Tb = !0,
-                                kb = null;
-                              const ib = () => {
-                                const bb = rb.current,
-                                  Lb = Math.min(400, Math.max(0, Math.ceil(bb.manualEmitCount)));
-                                Yb = [];
-                                for (let Qb = 0; Qb < Lb; Qb++) Yb.push(WQ(bb, bV, LV, Math.random));
-                                Vb = 0
+                            }), [gx]), (0, Zx.useEffect)((() => {
+                              var xx;
+                              null === (xx = kx.current) || void 0 === xx || xx.call(kx)
+                            }), [px, Px]), (0, Zx.useEffect)((() => {
+                              const xx = bx.current,
+                                px = null === xx || void 0 === xx ? void 0 : xx.getContext("2d");
+                              if (!xx || !px) return void console.warn("Particle preview: no 2D canvas context to draw on");
+                              const gx = new PP;
+                              let Zx = [],
+                                Px = 0,
+                                Ux = -.7,
+                                sx = ax.current,
+                                wx = performance.now(),
+                                Nx = 0,
+                                lx = !0,
+                                Ix = null;
+                              const cx = () => {
+                                const xx = Fx.current,
+                                  px = Math.min(400, Math.max(0, Math.ceil(xx.manualEmitCount)));
+                                Zx = [];
+                                for (let gx = 0; gx < px; gx++) Zx.push(ig(xx, pP, gP, Math.random));
+                                Px = 0
                               };
-                              Ab.current = ib, ib();
-                              const ab = Sb => {
-                                Gb = requestAnimationFrame(ab);
-                                const Ab = Math.min(.05, (Sb - Xb) / 1e3);
-                                if (Xb = Sb, !Tb) return;
-                                const lb = window.devicePixelRatio || 1,
-                                  Nb = Math.round(bb.clientWidth * lb),
-                                  sb = Math.round(bb.clientHeight * lb);
-                                if (0 === Nb || 0 === sb) return;
-                                bb.width === Nb && bb.height === sb || (bb.width = Nb, bb.height = sb);
-                                const xb = rb.current;
-                                null === kb && (Hb += .18 * Ab), Fb += (wb.current - Fb) * Math.min(1, 4 * Ab);
-                                const zb = .6 * Ab;
-                                Yb = Yb.filter((bb => ZQ(bb, xb.gravity, zb))), 0 !== Yb.length || fb.current || (Vb += Ab, Vb > .6 && ib());
-                                const Pb = function(bb, Lb, Qb, Yb) {
-                                  const Vb = 3.2 * Yb,
-                                    Hb = .44 * Math.min(bb, Lb) * Vb / Yb,
-                                    Sb = Math.cos(Qb),
-                                    rb = Math.sin(Qb),
-                                    fb = Math.cos(.42),
-                                    mb = Math.sin(.42);
-                                  return (Qb, Yb, Ab) => {
-                                    const Fb = Qb * rb + Ab * Sb,
-                                      wb = Vb - (Yb * mb + Fb * fb);
-                                    if (wb < .05) return null;
-                                    const Xb = Hb / wb;
+                              kx.current = cx, cx();
+                              const vx = bx => {
+                                Nx = requestAnimationFrame(vx);
+                                const kx = Math.min(.05, (bx - wx) / 1e3);
+                                if (wx = bx, !lx) return;
+                                const dx = window.devicePixelRatio || 1,
+                                  Yx = Math.round(xx.clientWidth * dx),
+                                  qx = Math.round(xx.clientHeight * dx);
+                                if (0 === Yx || 0 === qx) return;
+                                xx.width === Yx && xx.height === qx || (xx.width = Yx, xx.height = qx);
+                                const hx = Fx.current;
+                                null === Ix && (Ux += .18 * kx), sx += (ax.current - sx) * Math.min(1, 4 * kx);
+                                const nx = .6 * kx;
+                                Zx = Zx.filter((xx => Eg(xx, hx.gravity, nx))), 0 !== Zx.length || fx.current || (Px += kx, Px > .6 && cx());
+                                const ox = function(xx, px, gx, Zx) {
+                                  const Px = 3.2 * Zx,
+                                    Ux = .44 * Math.min(xx, px) * Px / Zx,
+                                    bx = Math.cos(gx),
+                                    Fx = Math.sin(gx),
+                                    fx = Math.cos(.42),
+                                    zx = Math.sin(.42);
+                                  return (gx, Zx, kx) => {
+                                    const sx = gx * Fx + kx * bx,
+                                      ax = Px - (Zx * zx + sx * fx);
+                                    if (ax < .05) return null;
+                                    const wx = Ux / ax;
                                     return {
-                                      x: bb / 2 + (Qb * Sb - Ab * rb) * Xb,
-                                      y: Lb / 2 - (Yb * fb - Fb * mb) * Xb,
-                                      scale: Xb,
-                                      depth: wb
+                                      x: xx / 2 + (gx * bx - kx * Fx) * wx,
+                                      y: px / 2 - (Zx * fx - sx * zx) * wx,
+                                      scale: wx,
+                                      depth: ax
                                     }
                                   }
-                                }(Nb, sb, Hb, Fb);
-                                ! function(bb, Lb, Qb, Yb, Vb) {
-                                  const Hb = bb.createLinearGradient(0, 0, 0, Qb);
-                                  Hb.addColorStop(0, "#23262d"), Hb.addColorStop(1, "#16181c"), bb.globalCompositeOperation = "source-over", bb.globalAlpha = 1, bb.fillStyle = Hb, bb.fillRect(0, 0, Lb, Qb);
-                                  const Sb = (Lb, Qb) => {
-                                      const Vb = Yb(Lb[0], Lb[1], Lb[2]),
-                                        Hb = Yb(Qb[0], Qb[1], Qb[2]);
-                                      Vb && Hb && (bb.beginPath(), bb.moveTo(Vb.x, Vb.y), bb.lineTo(Hb.x, Hb.y), bb.stroke())
+                                }(Yx, qx, Ux, sx);
+                                ! function(xx, px, gx, Zx, Px) {
+                                  const Ux = xx.createLinearGradient(0, 0, 0, gx);
+                                  Ux.addColorStop(0, "#23262d"), Ux.addColorStop(1, "#16181c"), xx.globalCompositeOperation = "source-over", xx.globalAlpha = 1, xx.fillStyle = Ux, xx.fillRect(0, 0, px, gx);
+                                  const bx = (px, gx) => {
+                                      const Px = Zx(px[0], px[1], px[2]),
+                                        Ux = Zx(gx[0], gx[1], gx[2]);
+                                      Px && Ux && (xx.beginPath(), xx.moveTo(Px.x, Px.y), xx.lineTo(Ux.x, Ux.y), xx.stroke())
                                     },
-                                    rb = Math.ceil(Vb) + 1,
-                                    fb = bV[1];
-                                  bb.lineWidth = 1, bb.strokeStyle = "rgba(255, 255, 255, 0.07)";
-                                  for (let mb = -rb; mb <= rb; mb++) Sb([mb + .5, fb, .5 - rb], [mb + .5, fb, rb + .5]), Sb([.5 - rb, fb, mb + .5], [rb + .5, fb, mb + .5]);
-                                  bb.strokeStyle = "rgba(255, 255, 255, 0.28)", bb.setLineDash([4, 4]);
-                                  for (const mb of QV)
-                                    for (const bb of QV) {
-                                      const Lb = [0, 1, 2].filter((Lb => mb[Lb] !== bb[Lb]));
-                                      1 === Lb.length && mb[Lb[0]] < bb[Lb[0]] && Sb(mb, bb)
+                                    Fx = Math.ceil(Px) + 1,
+                                    fx = pP[1];
+                                  xx.lineWidth = 1, xx.strokeStyle = "rgba(255, 255, 255, 0.07)";
+                                  for (let zx = -Fx; zx <= Fx; zx++) bx([zx + .5, fx, .5 - Fx], [zx + .5, fx, Fx + .5]), bx([.5 - Fx, fx, zx + .5], [Fx + .5, fx, zx + .5]);
+                                  xx.strokeStyle = "rgba(255, 255, 255, 0.28)", xx.setLineDash([4, 4]);
+                                  for (const zx of ZP)
+                                    for (const xx of ZP) {
+                                      const px = [0, 1, 2].filter((px => zx[px] !== xx[px]));
+                                      1 === px.length && zx[px[0]] < xx[px[0]] && bx(zx, xx)
                                     }
-                                  bb.setLineDash([])
-                                }(Lb, Nb, sb, Pb, Fb);
-                                const gb = mb.current,
-                                  Jb = Yb.map((bb => ({
-                                    particle: bb,
-                                    at: Pb(bb.pos[0], bb.pos[1], bb.pos[2])
-                                  }))).filter((bb => null !== bb.at)).sort(((bb, Lb) => Lb.at.depth - bb.at.depth));
-                                Lb.imageSmoothingEnabled = !1;
-                                for (const bb of function(bb) {
-                                    switch (bb) {
-                                      case hQ.g.OneOne:
+                                  xx.setLineDash([])
+                                }(px, Yx, qx, ox, sx);
+                                const Lx = zx.current,
+                                  Tx = Zx.map((xx => ({
+                                    particle: xx,
+                                    at: ox(xx.pos[0], xx.pos[1], xx.pos[2])
+                                  }))).filter((xx => null !== xx.at)).sort(((xx, px) => px.at.depth - xx.at.depth));
+                                px.imageSmoothingEnabled = !1;
+                                for (const xx of function(xx) {
+                                    switch (xx) {
+                                      case tg.g.OneOne:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !1
                                         }];
-                                      case hQ.g.Add:
+                                      case tg.g.Add:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !0
                                         }];
-                                      case hQ.g.Multiply:
+                                      case tg.g.Multiply:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
                                         }];
-                                      case hQ.g.MultiplyAdd:
+                                      case tg.g.MultiplyAdd:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
@@ -2950,665 +2950,665 @@ export const modules = {
                                           usesAlpha: !0
                                         }]
                                     }
-                                  }(xb.blendMode)) {
-                                  Lb.globalCompositeOperation = bb.operation;
+                                  }(hx.blendMode)) {
+                                  px.globalCompositeOperation = xx.operation;
                                   for (const {
-                                      particle: Yb,
-                                      at: Vb
+                                      particle: Zx,
+                                      at: Px
                                     }
-                                    of Jb) {
-                                    const [Hb, Sb, rb, fb] = UQ(Yb), mb = Math.max(1, Yb.size * Vb.scale);
-                                    Lb.globalAlpha = bb.usesAlpha ? Math.min(1, Math.max(0, fb)) : 1, gb ? Lb.drawImage(Qb.get(gb, Hb, Sb, rb), Vb.x - mb / 2, Vb.y - mb / 2, mb, mb) : (Lb.fillStyle = `rgb(${255*Hb}, ${255*Sb}, ${255*rb})`, Lb.fillRect(Vb.x - mb / 2, Vb.y - mb / 2, mb, mb))
+                                    of Tx) {
+                                    const [Ux, bx, Fx, fx] = mg(Zx), zx = Math.max(1, Zx.size * Px.scale);
+                                    px.globalAlpha = xx.usesAlpha ? Math.min(1, Math.max(0, fx)) : 1, Lx ? px.drawImage(gx.get(Lx, Ux, bx, Fx), Px.x - zx / 2, Px.y - zx / 2, zx, zx) : (px.fillStyle = `rgb(${255*Ux}, ${255*bx}, ${255*Fx})`, px.fillRect(Px.x - zx / 2, Px.y - zx / 2, zx, zx))
                                   }
                                 }
-                                Lb.globalCompositeOperation = "source-over", Lb.globalAlpha = 1
+                                px.globalCompositeOperation = "source-over", px.globalAlpha = 1
                               };
-                              Gb = requestAnimationFrame(ab);
-                              const lb = new IntersectionObserver((bb => {
-                                let [Lb] = bb;
-                                Tb = Lb.isIntersecting
+                              Nx = requestAnimationFrame(vx);
+                              const dx = new IntersectionObserver((xx => {
+                                let [px] = xx;
+                                lx = px.isIntersecting
                               }));
-                              lb.observe(bb);
-                              const Nb = Lb => {
-                                  kb = Lb.clientX, bb.setPointerCapture(Lb.pointerId)
+                              dx.observe(xx);
+                              const Yx = px => {
+                                  Ix = px.clientX, xx.setPointerCapture(px.pointerId)
                                 },
-                                sb = bb => {
-                                  null !== kb && (Hb += .01 * (bb.clientX - kb), kb = bb.clientX)
+                                qx = xx => {
+                                  null !== Ix && (Ux += .01 * (xx.clientX - Ix), Ix = xx.clientX)
                                 },
-                                xb = () => {
-                                  kb = null
+                                hx = () => {
+                                  Ix = null
                                 };
-                              return bb.addEventListener("pointerdown", Nb), bb.addEventListener("pointermove", sb), bb.addEventListener("pointerup", xb), bb.addEventListener("pointercancel", xb), () => {
-                                cancelAnimationFrame(Gb), lb.disconnect(), Ab.current = null, bb.removeEventListener("pointerdown", Nb), bb.removeEventListener("pointermove", sb), bb.removeEventListener("pointerup", xb), bb.removeEventListener("pointercancel", xb)
+                              return xx.addEventListener("pointerdown", Yx), xx.addEventListener("pointermove", qx), xx.addEventListener("pointerup", hx), xx.addEventListener("pointercancel", hx), () => {
+                                cancelAnimationFrame(Nx), dx.disconnect(), kx.current = null, xx.removeEventListener("pointerdown", Yx), xx.removeEventListener("pointermove", qx), xx.removeEventListener("pointerup", hx), xx.removeEventListener("pointercancel", hx)
                               }
-                            }), []), (0, Gb.jsx)("canvas", {
-                              ref: Sb,
+                            }), []), (0, Nx.jsx)("canvas", {
+                              ref: bx,
                               className: "DocsParticleCanvas",
                               role: "img",
-                              "aria-label": `Preview of a ${Lb.texture} particle effect. Drag to turn the view.`
+                              "aria-label": `Preview of a ${px.texture} particle effect. Drag to turn the view.`
                             })
                           }
-                          const HV = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
-                            SV = [{
-                              mode: hQ.g.OneOne,
+                          const bP = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
+                            FP = [{
+                              mode: tg.g.OneOne,
                               label: "0 \xb7 OneOne (glow)"
                             }, {
-                              mode: hQ.g.Standard,
+                              mode: tg.g.Standard,
                               label: "1 \xb7 Standard"
                             }, {
-                              mode: hQ.g.Add,
+                              mode: tg.g.Add,
                               label: "2 \xb7 Add"
                             }, {
-                              mode: hQ.g.Multiply,
+                              mode: tg.g.Multiply,
                               label: "3 \xb7 Multiply"
                             }, {
-                              mode: hQ.g.MultiplyAdd,
+                              mode: tg.g.MultiplyAdd,
                               label: "4 \xb7 MultiplyAdd"
                             }],
-                            rV = (0, Yb.forwardRef)((function(bb, Lb) {
-                              var Qb, Vb;
+                            fP = (0, Zx.forwardRef)((function(xx, px) {
+                              var gx, Px;
                               let {
-                                textures: Sb
-                              } = bb;
-                              const rb = lY(),
-                                fb = (0, Yb.useRef)(null),
-                                [mb, Ab] = (0, Yb.useState)(CQ),
-                                [Fb, wb] = (0, Yb.useState)("example"),
-                                [Xb, Tb] = (0, Yb.useState)(0),
-                                [ib, ab] = (0, Yb.useState)(!1),
-                                Nb = bb => {
-                                  const Lb = "example" === bb ? CQ : tQ(bb);
-                                  Lb && (Ab(Lb), wb(bb))
+                                textures: bx
+                              } = xx;
+                              const Fx = YZ(),
+                                fx = (0, Zx.useRef)(null),
+                                [zx, kx] = (0, Zx.useState)(Vg),
+                                [sx, ax] = (0, Zx.useState)("example"),
+                                [wx, lx] = (0, Zx.useState)(0),
+                                [cx, vx] = (0, Zx.useState)(!1),
+                                Yx = xx => {
+                                  const px = "example" === xx ? Vg : Og(xx);
+                                  px && (kx(px), ax(xx))
                                 };
-                              (0, Yb.useImperativeHandle)(Lb, (() => ({
-                                preview: bb => {
-                                  var Lb;
-                                  Nb(bb), null === (Lb = fb.current) || void 0 === Lb || Lb.scrollIntoView({
+                              (0, Zx.useImperativeHandle)(px, (() => ({
+                                preview: xx => {
+                                  var px;
+                                  Yx(xx), null === (px = fx.current) || void 0 === px || px.scrollIntoView({
                                     behavior: "smooth",
                                     block: "start"
                                   })
                                 }
                               })));
-                              const sb = bb => {
-                                  Ab({
-                                    ...mb,
-                                    ...bb
-                                  }), wb(null)
+                              const qx = xx => {
+                                  kx({
+                                    ...zx,
+                                    ...xx
+                                  }), ax(null)
                                 },
-                                xb = function(bb, Lb) {
-                                  if (null !== Lb) return `${dQ}    presetId: "${Lb}",\n${bY}\n})`;
-                                  const Qb = bb.velocityGradients.map((bb => `        {\n            timeFraction: ${nQ(bb.timeFraction)},\n            factor: ${nQ(bb.factor)},\n            factor2: ${nQ(bb.factor2)},\n        },`)),
-                                    Yb = [`    dir1: ${vQ(bb.dir1)},`, `    dir2: ${vQ(bb.dir2)},`, bY, `    texture: "${bb.texture}",`, `    minLifeTime: ${nQ(bb.minLifeTime)},`, `    maxLifeTime: ${nQ(bb.maxLifeTime)},`, `    minEmitPower: ${nQ(bb.minEmitPower)},`, `    maxEmitPower: ${nQ(bb.maxEmitPower)},`, `    minSize: ${nQ(bb.minSize)},`, `    maxSize: ${nQ(bb.maxSize)},`, `    manualEmitCount: ${nQ(bb.manualEmitCount)},`, `    gravity: ${vQ(bb.gravity)},`, `    colorGradients: ${RQ(bb.colorGradients,"    ")},`, `    velocityGradients: ${Qb.length>0?`[\n${Qb.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${nQ(bb.blendMode)},`];
-                                  return void 0 !== bb.hideDist && Yb.push(`    hideDist: ${nQ(bb.hideDist)},`), `${dQ}${Yb.join("\n")}\n})`
-                                }(mb, null === Fb || "example" === Fb ? null : Fb),
-                                Pb = Sb.includes(mb.texture) ? Sb : [...Sb, mb.texture];
-                              return (0, Gb.jsxs)("section", {
-                                ref: fb,
+                                hx = function(xx, px) {
+                                  if (null !== px) return `${xZ}    presetId: "${px}",\n${pZ}\n})`;
+                                  const gx = xx.velocityGradients.map((xx => `        {\n            timeFraction: ${jg(xx.timeFraction)},\n            factor: ${jg(xx.factor)},\n            factor2: ${jg(xx.factor2)},\n        },`)),
+                                    Zx = [`    dir1: ${Rg(xx.dir1)},`, `    dir2: ${Rg(xx.dir2)},`, pZ, `    texture: "${xx.texture}",`, `    minLifeTime: ${jg(xx.minLifeTime)},`, `    maxLifeTime: ${jg(xx.maxLifeTime)},`, `    minEmitPower: ${jg(xx.minEmitPower)},`, `    maxEmitPower: ${jg(xx.maxEmitPower)},`, `    minSize: ${jg(xx.minSize)},`, `    maxSize: ${jg(xx.maxSize)},`, `    manualEmitCount: ${jg(xx.manualEmitCount)},`, `    gravity: ${Rg(xx.gravity)},`, `    colorGradients: ${Ag(xx.colorGradients,"    ")},`, `    velocityGradients: ${gx.length>0?`[\n${gx.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${jg(xx.blendMode)},`];
+                                  return void 0 !== xx.hideDist && Zx.push(`    hideDist: ${jg(xx.hideDist)},`), `${xZ}${Zx.join("\n")}\n})`
+                                }(zx, null === sx || "example" === sx ? null : sx),
+                                ox = bx.includes(zx.texture) ? bx : [...bx, zx.texture];
+                              return (0, Nx.jsxs)("section", {
+                                ref: fx,
                                 className: "DocsPlayground DocsParticlePlayground",
                                 "aria-label": "Particle effect playground",
-                                children: [(0, Gb.jsxs)("header", {
+                                children: [(0, Nx.jsxs)("header", {
                                   className: "DocsPlaygroundHeader",
-                                  children: [(0, Gb.jsxs)("div", {
-                                    children: [(0, Gb.jsx)("div", {
+                                  children: [(0, Nx.jsxs)("div", {
+                                    children: [(0, Nx.jsx)("div", {
                                       className: "DocsPlaygroundTitle",
                                       children: "Try it: particle effects"
-                                    }), (0, Gb.jsx)("div", {
+                                    }), (0, Nx.jsx)("div", {
                                       className: "DocsPlaygroundHint",
                                       children: "Pick a preset or change the settings, and the burst replays. Drag the preview to turn it."
                                     })]
-                                  }), (0, Gb.jsx)(lb, {
-                                    text: xb,
+                                  }), (0, Nx.jsx)(dx, {
+                                    text: hx,
                                     label: "Copy code"
                                   })]
-                                }), (0, Gb.jsxs)("div", {
+                                }), (0, Nx.jsxs)("div", {
                                   className: "DocsPlaygroundPresets",
-                                  children: [(0, Gb.jsx)("button", {
+                                  children: [(0, Nx.jsx)("button", {
                                     type: "button",
-                                    className: Hb()("DocsVariantChip", {
-                                      Active: "example" === Fb
+                                    className: Ux()("DocsVariantChip", {
+                                      Active: "example" === sx
                                     }),
                                     onClick: () => {
-                                      Nb("example")
+                                      Yx("example")
                                     },
                                     children: "Example"
-                                  }), HV.filter((bb => null !== tQ(bb))).map((bb => (0, Gb.jsx)("button", {
+                                  }), bP.filter((xx => null !== Og(xx))).map((xx => (0, Nx.jsx)("button", {
                                     type: "button",
-                                    className: Hb()("DocsVariantChip", {
-                                      Active: Fb === bb
+                                    className: Ux()("DocsVariantChip", {
+                                      Active: sx === xx
                                     }),
                                     onClick: () => {
-                                      Nb(bb)
+                                      Yx(xx)
                                     },
-                                    children: bb
-                                  }, bb))), (0, Gb.jsxs)("select", {
+                                    children: xx
+                                  }, xx))), (0, Nx.jsxs)("select", {
                                     className: "DocsParticleSelect",
-                                    value: null !== Fb && void 0 !== Fb ? Fb : "custom",
+                                    value: null !== sx && void 0 !== sx ? sx : "custom",
                                     "aria-label": "Preset",
-                                    onChange: bb => {
-                                      Nb(bb.target.value)
+                                    onChange: xx => {
+                                      Yx(xx.target.value)
                                     },
-                                    children: [(0, Gb.jsx)("option", {
+                                    children: [(0, Nx.jsx)("option", {
                                       value: "example",
                                       children: "Example effect"
-                                    }), null === Fb && (0, Gb.jsx)("option", {
+                                    }), null === sx && (0, Nx.jsx)("option", {
                                       value: "custom",
                                       children: "Custom"
-                                    }), BQ.d.map((bb => (0, Gb.jsx)("option", {
-                                      value: bb,
-                                      children: bb
-                                    }, bb)))]
+                                    }), Wg.d.map((xx => (0, Nx.jsx)("option", {
+                                      value: xx,
+                                      children: xx
+                                    }, xx)))]
                                   })]
-                                }), (0, Gb.jsxs)("div", {
+                                }), (0, Nx.jsxs)("div", {
                                   className: "DocsParticleBody",
-                                  children: [(0, Gb.jsxs)("div", {
+                                  children: [(0, Nx.jsxs)("div", {
                                     className: "DocsParticleStageWrap",
-                                    children: [(0, Gb.jsx)(VV, {
-                                      opts: mb,
-                                      textureUrl: null !== (Qb = null === rb || void 0 === rb ? void 0 : rb.getParticleTextureUrl(mb.texture)) && void 0 !== Qb ? Qb : null,
-                                      burst: Xb,
-                                      paused: ib
-                                    }), (0, Gb.jsxs)("div", {
+                                    children: [(0, Nx.jsx)(UP, {
+                                      opts: zx,
+                                      textureUrl: null !== (gx = null === Fx || void 0 === Fx ? void 0 : Fx.getParticleTextureUrl(zx.texture)) && void 0 !== gx ? gx : null,
+                                      burst: wx,
+                                      paused: cx
+                                    }), (0, Nx.jsxs)("div", {
                                       className: "DocsParticleStageButtons",
-                                      children: [(0, Gb.jsxs)("button", {
+                                      children: [(0, Nx.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
                                         onClick: () => {
-                                          Tb(Xb + 1)
+                                          lx(wx + 1)
                                         },
-                                        children: [(0, Gb.jsx)(kb, {
+                                        children: [(0, Nx.jsx)(Ix, {
                                           name: "replay"
-                                        }), (0, Gb.jsx)("span", {
+                                        }), (0, Nx.jsx)("span", {
                                           children: "Replay"
                                         })]
-                                      }), (0, Gb.jsxs)("button", {
+                                      }), (0, Nx.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
-                                        "aria-pressed": ib,
+                                        "aria-pressed": cx,
                                         onClick: () => {
-                                          ab(!ib)
+                                          vx(!cx)
                                         },
-                                        children: [(0, Gb.jsx)(kb, {
-                                          name: ib ? "play" : "pause"
-                                        }), (0, Gb.jsx)("span", {
-                                          children: ib ? "Loop" : "Stop looping"
+                                        children: [(0, Nx.jsx)(Ix, {
+                                          name: cx ? "play" : "pause"
+                                        }), (0, Nx.jsx)("span", {
+                                          children: cx ? "Loop" : "Stop looping"
                                         })]
                                       })]
                                     })]
-                                  }), (0, Gb.jsxs)("div", {
+                                  }), (0, Nx.jsxs)("div", {
                                     className: "DocsParticleControls",
-                                    children: [(0, Gb.jsxs)("div", {
+                                    children: [(0, Nx.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, Gb.jsxs)("div", {
+                                      children: [(0, Nx.jsxs)("div", {
                                         className: "DocsControlLabel",
-                                        children: [(0, Gb.jsx)("span", {
+                                        children: [(0, Nx.jsx)("span", {
                                           children: "Texture"
-                                        }), (0, Gb.jsx)("code", {
+                                        }), (0, Nx.jsx)("code", {
                                           className: "DocsControlValue",
-                                          children: mb.texture
+                                          children: zx.texture
                                         })]
-                                      }), (0, Gb.jsx)("div", {
+                                      }), (0, Nx.jsx)("div", {
                                         className: "DocsParticleTextures",
-                                        children: Pb.map((bb => {
-                                          var Lb;
-                                          const Qb = null !== (Lb = null === rb || void 0 === rb ? void 0 : rb.getParticleTextureUrl(bb)) && void 0 !== Lb ? Lb : null;
-                                          return (0, Gb.jsx)("button", {
+                                        children: ox.map((xx => {
+                                          var px;
+                                          const gx = null !== (px = null === Fx || void 0 === Fx ? void 0 : Fx.getParticleTextureUrl(xx)) && void 0 !== px ? px : null;
+                                          return (0, Nx.jsx)("button", {
                                             type: "button",
-                                            className: Hb()("DocsParticleTexture", {
-                                              Active: mb.texture === bb
+                                            className: Ux()("DocsParticleTexture", {
+                                              Active: zx.texture === xx
                                             }),
-                                            title: bb,
-                                            "aria-label": bb,
-                                            "aria-pressed": mb.texture === bb,
+                                            title: xx,
+                                            "aria-label": xx,
+                                            "aria-pressed": zx.texture === xx,
                                             onClick: () => {
-                                              sb({
-                                                texture: bb
+                                              qx({
+                                                texture: xx
                                               })
                                             },
-                                            children: Qb ? (0, Gb.jsx)("img", {
-                                              src: Qb,
+                                            children: gx ? (0, Nx.jsx)("img", {
+                                              src: gx,
                                               alt: ""
-                                            }) : (0, Gb.jsx)(kb, {
+                                            }) : (0, Nx.jsx)(Ix, {
                                               name: "image"
                                             })
-                                          }, bb)
+                                          }, xx)
                                         }))
                                       })]
-                                    }), (0, Gb.jsx)(RY, {
+                                    }), (0, Nx.jsx)(AZ, {
                                       label: "Particles",
                                       min: 1,
                                       max: 400,
                                       step: 1,
-                                      value: mb.manualEmitCount,
-                                      onChange: bb => {
-                                        sb({
-                                          manualEmitCount: bb
+                                      value: zx.manualEmitCount,
+                                      onChange: xx => {
+                                        qx({
+                                          manualEmitCount: xx
                                         })
                                       }
-                                    }), (0, Gb.jsx)(vY, {
+                                    }), (0, Nx.jsx)(RZ, {
                                       label: "Lifetime",
                                       min: .05,
                                       max: 3,
                                       step: .05,
-                                      low: mb.minLifeTime,
-                                      high: mb.maxLifeTime,
-                                      onChange: (bb, Lb) => {
-                                        sb({
-                                          minLifeTime: bb,
-                                          maxLifeTime: Lb
+                                      low: zx.minLifeTime,
+                                      high: zx.maxLifeTime,
+                                      onChange: (xx, px) => {
+                                        qx({
+                                          minLifeTime: xx,
+                                          maxLifeTime: px
                                         })
                                       }
-                                    }), (0, Gb.jsx)(vY, {
+                                    }), (0, Nx.jsx)(RZ, {
                                       label: "Emit power",
                                       min: 0,
                                       max: 40,
                                       step: .5,
-                                      low: mb.minEmitPower,
-                                      high: mb.maxEmitPower,
-                                      onChange: (bb, Lb) => {
-                                        sb({
-                                          minEmitPower: bb,
-                                          maxEmitPower: Lb
+                                      low: zx.minEmitPower,
+                                      high: zx.maxEmitPower,
+                                      onChange: (xx, px) => {
+                                        qx({
+                                          minEmitPower: xx,
+                                          maxEmitPower: px
                                         })
                                       }
-                                    }), (0, Gb.jsx)(vY, {
+                                    }), (0, Nx.jsx)(RZ, {
                                       label: "Size",
                                       min: .05,
                                       max: 2,
                                       step: .05,
-                                      low: mb.minSize,
-                                      high: mb.maxSize,
-                                      onChange: (bb, Lb) => {
-                                        sb({
-                                          minSize: bb,
-                                          maxSize: Lb
+                                      low: zx.minSize,
+                                      high: zx.maxSize,
+                                      onChange: (xx, px) => {
+                                        qx({
+                                          minSize: xx,
+                                          maxSize: px
                                         })
                                       }
-                                    }), (0, Gb.jsx)(RY, {
+                                    }), (0, Nx.jsx)(AZ, {
                                       label: "Gravity (up)",
                                       min: -40,
                                       max: 40,
                                       step: 1,
-                                      value: null !== (Vb = mb.gravity[1]) && void 0 !== Vb ? Vb : 0,
-                                      onChange: bb => {
-                                        var Lb, Qb;
-                                        sb({
-                                          gravity: [null !== (Lb = mb.gravity[0]) && void 0 !== Lb ? Lb : 0, bb, null !== (Qb = mb.gravity[2]) && void 0 !== Qb ? Qb : 0]
+                                      value: null !== (Px = zx.gravity[1]) && void 0 !== Px ? Px : 0,
+                                      onChange: xx => {
+                                        var px, gx;
+                                        qx({
+                                          gravity: [null !== (px = zx.gravity[0]) && void 0 !== px ? px : 0, xx, null !== (gx = zx.gravity[2]) && void 0 !== gx ? gx : 0]
                                         })
                                       }
-                                    }), (0, Gb.jsxs)("div", {
+                                    }), (0, Nx.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, Gb.jsx)("div", {
+                                      children: [(0, Nx.jsx)("div", {
                                         className: "DocsControlLabel",
-                                        children: (0, Gb.jsx)("span", {
+                                        children: (0, Nx.jsx)("span", {
                                           children: "Blend mode"
                                         })
-                                      }), (0, Gb.jsx)("select", {
+                                      }), (0, Nx.jsx)("select", {
                                         className: "DocsParticleSelect",
-                                        value: mb.blendMode,
+                                        value: zx.blendMode,
                                         "aria-label": "Blend mode",
-                                        onChange: bb => {
-                                          sb({
-                                            blendMode: Number(bb.target.value)
+                                        onChange: xx => {
+                                          qx({
+                                            blendMode: Number(xx.target.value)
                                           })
                                         },
-                                        children: SV.map((bb => {
+                                        children: FP.map((xx => {
                                           let {
-                                            mode: Lb,
-                                            label: Qb
-                                          } = bb;
-                                          return (0, Gb.jsx)("option", {
-                                            value: Lb,
-                                            children: Qb
-                                          }, Lb)
+                                            mode: px,
+                                            label: gx
+                                          } = xx;
+                                          return (0, Nx.jsx)("option", {
+                                            value: px,
+                                            children: gx
+                                          }, px)
                                         }))
                                       })]
-                                    }), (0, Gb.jsx)(dY, {
-                                      opts: mb,
-                                      onChange: bb => {
-                                        sb({
-                                          colorGradients: bb
+                                    }), (0, Nx.jsx)(xP, {
+                                      opts: zx,
+                                      onChange: xx => {
+                                        qx({
+                                          colorGradients: xx
                                         })
                                       }
                                     })]
                                   })]
-                                }), (0, Gb.jsx)(zb, {
-                                  code: xb,
+                                }), (0, Nx.jsx)(nx, {
+                                  code: hx,
                                   lang: "ts"
                                 })]
                               })
                             }));
-                          var fV = Qb(6040),
-                            mV = Qb(2367);
+                          var zP = gx(6042),
+                            kP = gx(2357);
 
-                          function AV(bb, Lb) {
-                            return bb ? fV.b.includes(Lb) ? bb.getIngameIconUrl(Lb) : bb.getItemIconUrl(Lb) : null
+                          function sP(xx, px) {
+                            return xx ? zP.d.includes(px) ? xx.getIngameIconUrl(px) : xx.getItemIconUrl(px) : null
                           }
 
-                          function FV(bb) {
-                            var Lb, Qb, Yb;
+                          function aP(xx) {
+                            var px, gx, Zx;
                             let {
-                              part: Vb,
-                              assets: Sb
-                            } = bb;
-                            const rb = AV(Sb, Vb.icon),
-                              fb = null !== (Lb = null === (Qb = Vb.style) || void 0 === Qb ? void 0 : Qb.fontSize) && void 0 !== Lb ? Lb : "1.8em",
-                              mb = (0, BL.fc)(Vb.style);
-                            return (0, Gb.jsxs)("span", {
-                              className: Hb()("DocsBloxdTextIcon", {
-                                Missing: !rb
+                              part: Px,
+                              assets: bx
+                            } = xx;
+                            const Fx = sP(bx, Px.icon),
+                              fx = null !== (px = null === (gx = Px.style) || void 0 === gx ? void 0 : gx.fontSize) && void 0 !== px ? px : "1.8em",
+                              zx = (0, Kp.Ub)(Px.style);
+                            return (0, Nx.jsxs)("span", {
+                              className: Ux()("DocsBloxdTextIcon", {
+                                Missing: !Fx
                               }),
                               style: {
-                                width: fb,
-                                height: fb,
-                                opacity: null === (Yb = Vb.style) || void 0 === Yb ? void 0 : Yb.opacity
+                                width: fx,
+                                height: fx,
+                                opacity: null === (Zx = Px.style) || void 0 === Zx ? void 0 : Zx.opacity
                               },
-                              title: rb ? void 0 : "No Bloxd icon, item or block has this name",
-                              children: [rb && mb && (0, Gb.jsx)("span", {
+                              title: Fx ? void 0 : "No Bloxd icon, item or block has this name",
+                              children: [Fx && zx && (0, Nx.jsx)("span", {
                                 className: "DocsBloxdTextIconTint",
                                 style: {
-                                  background: mb,
-                                  maskImage: `url("${rb}")`,
-                                  WebkitMaskImage: `url("${rb}")`
+                                  background: zx,
+                                  maskImage: `url("${Fx}")`,
+                                  WebkitMaskImage: `url("${Fx}")`
                                 }
-                              }), rb ? (0, Gb.jsx)("img", {
-                                src: rb,
+                              }), Fx ? (0, Nx.jsx)("img", {
+                                src: Fx,
                                 alt: "",
-                                className: Hb()({
-                                  Tinted: mb
+                                className: Ux()({
+                                  Tinted: zx
                                 })
-                              }) : (0, Gb.jsx)(kb, {
+                              }) : (0, Nx.jsx)(Ix, {
                                 name: "image"
                               })]
                             })
                           }
 
-                          function wV(bb) {
+                          function wP(xx) {
                             let {
-                              parts: Lb,
-                              className: Qb
-                            } = bb;
-                            const Yb = lY(),
-                              Vb = [];
-                            let Sb = [];
-                            const rb = bb => {
-                              Sb.length > 0 && (Vb.push((0, Gb.jsx)(mV.d, {
-                                text: Sb
-                              }, `run-${bb}`)), Sb = [])
+                              parts: px,
+                              className: gx
+                            } = xx;
+                            const Zx = YZ(),
+                              Px = [];
+                            let bx = [];
+                            const Fx = xx => {
+                              bx.length > 0 && (Px.push((0, Nx.jsx)(kP.e, {
+                                text: bx
+                              }, `run-${xx}`)), bx = [])
                             };
-                            return Lb.forEach(((bb, Lb) => {
-                              "icon" !== uL(bb) || tL(bb.icon) ? Sb.push(bb) : (rb(Lb), Vb.push((0, Gb.jsx)(FV, {
-                                part: bb,
-                                assets: Yb
-                              }, `icon-${Lb}`)))
-                            })), rb(Lb.length), (0, Gb.jsx)("div", {
-                              className: Hb()("DocsStyledTextPreview", Qb),
-                              children: Vb
+                            return px.forEach(((xx, px) => {
+                              "icon" !== Mp(xx) || tp(xx.icon) ? bx.push(xx) : (Fx(px), Px.push((0, Nx.jsx)(aP, {
+                                part: xx,
+                                assets: Zx
+                              }, `icon-${px}`)))
+                            })), Fx(px.length), (0, Nx.jsx)("div", {
+                              className: Ux()("DocsStyledTextPreview", gx),
+                              children: Px
                             })
                           }
-                          const XV = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
-                          let GV = null;
+                          const NP = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
+                          let lP = null;
 
-                          function TV(bb) {
-                            if (GV ??= document.createElement("canvas").getContext("2d"), !GV) return "#000000";
-                            GV.fillStyle = "#000000", GV.fillStyle = bb;
-                            const Lb = GV.fillStyle;
-                            return Lb.startsWith("#") ? Lb : "#000000"
+                          function IP(xx) {
+                            if (lP ??= document.createElement("canvas").getContext("2d"), !lP) return "#000000";
+                            lP.fillStyle = "#000000", lP.fillStyle = xx;
+                            const px = lP.fillStyle;
+                            return px.startsWith("#") ? px : "#000000"
                           }
 
-                          function kV(bb) {
+                          function cP(xx) {
                             let {
-                              value: Lb,
-                              label: Qb,
-                              onChange: Yb
-                            } = bb;
-                            return (0, Gb.jsxs)("span", {
+                              value: px,
+                              label: gx,
+                              onChange: Zx
+                            } = xx;
+                            return (0, Nx.jsxs)("span", {
                               className: "DocsColourInput",
-                              children: [(0, Gb.jsx)("input", {
+                              children: [(0, Nx.jsx)("input", {
                                 type: "color",
-                                value: TV(Lb),
-                                "aria-label": `${Qb} picker`,
-                                onChange: bb => {
-                                  Yb(bb.target.value)
+                                value: IP(px),
+                                "aria-label": `${gx} picker`,
+                                onChange: xx => {
+                                  Zx(xx.target.value)
                                 }
-                              }), (0, Gb.jsx)("input", {
+                              }), (0, Nx.jsx)("input", {
                                 type: "text",
-                                value: Lb,
+                                value: px,
                                 placeholder: "#ffb914 or gold",
-                                "aria-label": Qb,
+                                "aria-label": gx,
                                 spellCheck: !1,
-                                onChange: bb => {
-                                  Yb(bb.target.value)
+                                onChange: xx => {
+                                  Zx(xx.target.value)
                                 }
                               })]
                             })
                           }
 
-                          function iV(bb) {
+                          function vP(xx) {
                             let {
-                              value: Lb,
-                              fontAwesomeIcons: Qb,
-                              onChange: Vb
-                            } = bb;
-                            const Sb = lY(),
-                              [rb, fb] = (0, Yb.useState)(tL(Lb) ? "fontAwesome" : "bloxd"),
-                              [mb, Ab] = (0, Yb.useState)(""),
-                              Fb = mb.trim().toLowerCase(),
-                              wb = "bloxd" === rb ? fV.b : Qb,
-                              Xb = Fb ? wb.filter((bb => bb.toLowerCase().includes(Fb))) : wb;
-                            return (0, Gb.jsxs)("div", {
+                              value: px,
+                              fontAwesomeIcons: gx,
+                              onChange: Px
+                            } = xx;
+                            const bx = YZ(),
+                              [Fx, fx] = (0, Zx.useState)(tp(px) ? "fontAwesome" : "bloxd"),
+                              [zx, kx] = (0, Zx.useState)(""),
+                              sx = zx.trim().toLowerCase(),
+                              ax = "bloxd" === Fx ? zP.d : gx,
+                              wx = sx ? ax.filter((xx => xx.toLowerCase().includes(sx))) : ax;
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsIconPicker",
-                              children: [(0, Gb.jsx)("input", {
+                              children: [(0, Nx.jsx)("input", {
                                 type: "text",
-                                value: Lb,
+                                value: px,
                                 "aria-label": "Icon name",
                                 spellCheck: !1,
-                                onChange: bb => {
-                                  Vb(bb.target.value)
+                                onChange: xx => {
+                                  Px(xx.target.value)
                                 }
-                              }), (0, Gb.jsx)("p", {
+                              }), (0, Nx.jsx)("p", {
                                 className: "DocsTextFieldHint",
                                 children: "Pick one below, or type any item or block name."
-                              }), (0, Gb.jsxs)("div", {
+                              }), (0, Nx.jsxs)("div", {
                                 className: "DocsIconPickerTabs",
                                 role: "tablist",
                                 children: [
-                                  ["bloxd", "fontAwesome"].map((bb => (0, Gb.jsx)("button", {
+                                  ["bloxd", "fontAwesome"].map((xx => (0, Nx.jsx)("button", {
                                     type: "button",
                                     role: "tab",
-                                    "aria-selected": rb === bb,
-                                    className: Hb()("DocsVariantChip", {
-                                      Active: rb === bb
+                                    "aria-selected": Fx === xx,
+                                    className: Ux()("DocsVariantChip", {
+                                      Active: Fx === xx
                                     }),
                                     onClick: () => {
-                                      fb(bb)
+                                      fx(xx)
                                     },
-                                    children: "bloxd" === bb ? `Bloxd icons (${fV.b.length})` : `Font Awesome (${Qb.length})`
-                                  }, bb))), (0, Gb.jsx)("input", {
+                                    children: "bloxd" === xx ? `Bloxd icons (${zP.d.length})` : `Font Awesome (${gx.length})`
+                                  }, xx))), (0, Nx.jsx)("input", {
                                     type: "search",
-                                    value: mb,
+                                    value: zx,
                                     placeholder: "Filter\u2026",
                                     "aria-label": "Filter icons",
-                                    onChange: bb => {
-                                      Ab(bb.target.value)
+                                    onChange: xx => {
+                                      kx(xx.target.value)
                                     }
                                   })
                                 ]
-                              }), (0, Gb.jsxs)("div", {
+                              }), (0, Nx.jsxs)("div", {
                                 className: "DocsIconPickerGrid",
                                 role: "tabpanel",
-                                children: [Xb.map((bb => {
-                                  const Qb = "bloxd" === rb ? AV(Sb, bb) : null;
-                                  return (0, Gb.jsx)("button", {
+                                children: [wx.map((xx => {
+                                  const gx = "bloxd" === Fx ? sP(bx, xx) : null;
+                                  return (0, Nx.jsx)("button", {
                                     type: "button",
-                                    title: bb,
-                                    "aria-label": bb,
-                                    "aria-pressed": bb === Lb,
-                                    className: Hb()("DocsIconPickerOption", {
-                                      Active: bb === Lb
+                                    title: xx,
+                                    "aria-label": xx,
+                                    "aria-pressed": xx === px,
+                                    className: Ux()("DocsIconPickerOption", {
+                                      Active: xx === px
                                     }),
                                     onClick: () => {
-                                      Vb(bb)
+                                      Px(xx)
                                     },
-                                    children: "fontAwesome" === rb ? (0, Gb.jsx)(NQ.b, {
-                                      name: bb
-                                    }) : Qb ? (0, Gb.jsx)("img", {
-                                      src: Qb,
+                                    children: "fontAwesome" === Fx ? (0, Nx.jsx)(qg.b, {
+                                      name: xx
+                                    }) : gx ? (0, Nx.jsx)("img", {
+                                      src: gx,
                                       alt: ""
-                                    }) : (0, Gb.jsx)(kb, {
+                                    }) : (0, Nx.jsx)(Ix, {
                                       name: "image"
                                     })
-                                  }, bb)
-                                })), 0 === Xb.length && (0, Gb.jsxs)("p", {
+                                  }, xx)
+                                })), 0 === wx.length && (0, Nx.jsxs)("p", {
                                   className: "DocsTextFieldHint",
-                                  children: ["No icons match \u201c", mb, "\u201d."]
+                                  children: ["No icons match \u201c", zx, "\u201d."]
                                 })]
                               })]
                             })
                           }
 
-                          function aV(bb) {
+                          function dP(xx) {
                             let {
-                              property: Lb,
-                              value: Qb,
-                              fontAwesomeIcons: Yb,
-                              onChange: Vb
-                            } = bb;
+                              property: px,
+                              value: gx,
+                              fontAwesomeIcons: Zx,
+                              onChange: Px
+                            } = xx;
                             const {
-                              field: Hb,
-                              label: Sb
-                            } = Lb, rb = bb => "" !== bb || Lb.isRequired ? bb : void 0;
-                            switch (Hb.kind) {
+                              field: Ux,
+                              label: bx
+                            } = px, Fx = xx => "" !== xx || px.isRequired ? xx : void 0;
+                            switch (Ux.kind) {
                               case "text":
-                                return Hb.multiline ? (0, Gb.jsx)("textarea", {
-                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
+                                return Ux.multiline ? (0, Nx.jsx)("textarea", {
+                                  value: String(null !== gx && void 0 !== gx ? gx : ""),
                                   rows: 2,
-                                  "aria-label": Sb,
-                                  onChange: bb => {
-                                    Vb(bb.target.value)
+                                  "aria-label": bx,
+                                  onChange: xx => {
+                                    Px(xx.target.value)
                                   }
-                                }) : (0, Gb.jsx)("input", {
+                                }) : (0, Nx.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
-                                  "aria-label": Sb,
-                                  onChange: bb => {
-                                    Vb(rb(bb.target.value))
+                                  value: String(null !== gx && void 0 !== gx ? gx : ""),
+                                  "aria-label": bx,
+                                  onChange: xx => {
+                                    Px(Fx(xx.target.value))
                                   }
                                 });
                               case "size":
-                                return (0, Gb.jsx)("input", {
+                                return (0, Nx.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
-                                  placeholder: Lb.defaultText,
+                                  value: String(null !== gx && void 0 !== gx ? gx : ""),
+                                  placeholder: px.defaultText,
                                   list: "DocsTextSizeSuggestions",
-                                  "aria-label": Sb,
+                                  "aria-label": bx,
                                   spellCheck: !1,
-                                  onChange: bb => {
-                                    Vb(rb(bb.target.value.trim()))
+                                  onChange: xx => {
+                                    Px(Fx(xx.target.value.trim()))
                                   }
                                 });
                               case "colour":
-                                return (0, Gb.jsx)(kV, {
-                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
-                                  label: Sb,
-                                  onChange: bb => {
-                                    Vb(rb(bb))
+                                return (0, Nx.jsx)(cP, {
+                                  value: String(null !== gx && void 0 !== gx ? gx : ""),
+                                  label: bx,
+                                  onChange: xx => {
+                                    Px(Fx(xx))
                                   }
                                 });
                               case "colours": {
-                                const bb = Array.isArray(Qb) ? Qb : [],
-                                  Lb = bb => {
-                                    Vb(bb.length > 0 ? bb : void 0)
+                                const xx = Array.isArray(gx) ? gx : [],
+                                  px = xx => {
+                                    Px(xx.length > 0 ? xx : void 0)
                                   };
-                                return (0, Gb.jsxs)("div", {
+                                return (0, Nx.jsxs)("div", {
                                   className: "DocsColourList",
-                                  children: [bb.map(((Qb, Yb) => (0, Gb.jsxs)("span", {
+                                  children: [xx.map(((gx, Zx) => (0, Nx.jsxs)("span", {
                                     className: "DocsColourListRow",
-                                    children: [(0, Gb.jsx)(kV, {
-                                      value: Qb,
-                                      label: `${Sb} ${Yb+1}`,
-                                      onChange: Qb => {
-                                        Lb(bb.map(((bb, Lb) => Lb === Yb ? Qb : bb)))
+                                    children: [(0, Nx.jsx)(cP, {
+                                      value: gx,
+                                      label: `${bx} ${Zx+1}`,
+                                      onChange: gx => {
+                                        px(xx.map(((xx, px) => px === Zx ? gx : xx)))
                                       }
-                                    }), (0, Gb.jsx)("button", {
+                                    }), (0, Nx.jsx)("button", {
                                       type: "button",
                                       className: "DocsTextIconButton",
-                                      "aria-label": `Remove colour ${Yb+1}`,
+                                      "aria-label": `Remove colour ${Zx+1}`,
                                       onClick: () => {
-                                        Lb(bb.filter(((bb, Lb) => Lb !== Yb)))
+                                        px(xx.filter(((xx, px) => px !== Zx)))
                                       },
-                                      children: (0, Gb.jsx)(kb, {
+                                      children: (0, Nx.jsx)(Ix, {
                                         name: "cross"
                                       })
                                     })]
-                                  }, Yb))), (0, Gb.jsxs)("button", {
+                                  }, Zx))), (0, Nx.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextAddButton",
                                     onClick: () => {
-                                      var Qb;
-                                      Lb([...bb, null !== (Qb = bb.at(-1)) && void 0 !== Qb ? Qb : "#ffffff"])
+                                      var gx;
+                                      px([...xx, null !== (gx = xx.at(-1)) && void 0 !== gx ? gx : "#ffffff"])
                                     },
-                                    children: [(0, Gb.jsx)(kb, {
+                                    children: [(0, Nx.jsx)(Ix, {
                                       name: "plus"
-                                    }), 0 === bb.length ? "Add a colour" : "Add a colour to the gradient"]
+                                    }), 0 === xx.length ? "Add a colour" : "Add a colour to the gradient"]
                                   })]
                                 })
                               }
                               case "fraction": {
-                                var fb;
-                                const bb = "number" === typeof Qb ? Qb : Number(null !== (fb = Lb.defaultText) && void 0 !== fb ? fb : 0);
-                                return (0, Gb.jsxs)("span", {
+                                var fx;
+                                const xx = "number" === typeof gx ? gx : Number(null !== (fx = px.defaultText) && void 0 !== fx ? fx : 0);
+                                return (0, Nx.jsxs)("span", {
                                   className: "DocsFractionInput",
-                                  children: [(0, Gb.jsx)("input", {
+                                  children: [(0, Nx.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: bb,
-                                    "aria-label": Sb,
-                                    onChange: bb => {
-                                      Vb(Number(bb.target.value))
+                                    value: xx,
+                                    "aria-label": bx,
+                                    onChange: xx => {
+                                      Px(Number(xx.target.value))
                                     }
-                                  }), (0, Gb.jsx)("output", {
-                                    children: bb.toFixed(2)
+                                  }), (0, Nx.jsx)("output", {
+                                    children: xx.toFixed(2)
                                   })]
                                 })
                               }
                               case "choice":
-                                return (0, Gb.jsxs)("select", {
-                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
-                                  "aria-label": Sb,
-                                  onChange: bb => {
-                                    Vb(rb(bb.target.value))
+                                return (0, Nx.jsxs)("select", {
+                                  value: String(null !== gx && void 0 !== gx ? gx : ""),
+                                  "aria-label": bx,
+                                  onChange: xx => {
+                                    Px(Fx(xx.target.value))
                                   },
-                                  children: [!Lb.isRequired && (0, Gb.jsxs)("option", {
+                                  children: [!px.isRequired && (0, Nx.jsxs)("option", {
                                     value: "",
-                                    children: ["Default (", Lb.defaultText, ")"]
-                                  }), Hb.options.map((bb => (0, Gb.jsx)("option", {
-                                    value: bb,
-                                    children: bb
-                                  }, bb)))]
+                                    children: ["Default (", px.defaultText, ")"]
+                                  }), Ux.options.map((xx => (0, Nx.jsx)("option", {
+                                    value: xx,
+                                    children: xx
+                                  }, xx)))]
                                 });
                               case "icon":
-                                return (0, Gb.jsx)(iV, {
-                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
-                                  fontAwesomeIcons: Yb,
-                                  onChange: Vb
+                                return (0, Nx.jsx)(vP, {
+                                  value: String(null !== gx && void 0 !== gx ? gx : ""),
+                                  fontAwesomeIcons: Zx,
+                                  onChange: Px
                                 })
                             }
                           }
 
-                          function lV(bb) {
-                            let Lb;
+                          function YP(xx) {
+                            let px;
                             try {
-                              Lb = JSON.parse(bb)
-                            } catch (Qb) {
+                              px = JSON.parse(xx)
+                            } catch (gx) {
                               return {
                                 part: null,
-                                error: `Not valid JSON yet: ${Qb.message}`
+                                error: `Not valid JSON yet: ${gx.message}`
                               }
                             }
-                            return QQ(Lb) ? {
-                              part: Lb,
+                            return Zg(px) ? {
+                              part: px,
                               error: null
                             } : {
                               part: null,
@@ -3616,150 +3616,150 @@ export const modules = {
                             }
                           }
 
-                          function NV(bb) {
+                          function qP(xx) {
                             let {
-                              parts: Lb,
-                              index: Qb,
-                              fontAwesomeIcons: Vb,
-                              onChange: Hb,
-                              uZ: Sb,
-                              onClose: rb
-                            } = bb;
-                            const fb = (0, Yb.useContext)(TL),
-                              Ab = (0, Yb.useRef)(null),
-                              Fb = Lb[Qb],
-                              wb = uL(Fb),
-                              [Xb, Tb] = (0, Yb.useState)((() => JSON.stringify(Fb, null, 2))),
-                              ib = (0, Yb.useMemo)((() => "other" === wb ? lV(Xb).error : null), [wb, Xb]);
-                            (0, Yb.useEffect)((() => {
-                              var bb;
-                              null === (bb = Ab.current) || void 0 === bb || bb.focus()
+                              parts: px,
+                              index: gx,
+                              fontAwesomeIcons: Px,
+                              onChange: Ux,
+                              fW: bx,
+                              onClose: Fx
+                            } = xx;
+                            const fx = (0, Zx.useContext)(lp),
+                              kx = (0, Zx.useRef)(null),
+                              sx = px[gx],
+                              ax = Mp(sx),
+                              [wx, lx] = (0, Zx.useState)((() => JSON.stringify(sx, null, 2))),
+                              cx = (0, Zx.useMemo)((() => "other" === ax ? YP(wx).error : null), [ax, wx]);
+                            (0, Zx.useEffect)((() => {
+                              var xx;
+                              null === (xx = kx.current) || void 0 === xx || xx.focus()
                             }), []);
-                            const ab = (0, Gb.jsx)("div", {
+                            const vx = (0, Nx.jsx)("div", {
                               className: "DocsTextDialogOverlay",
-                              onMouseDown: bb => {
-                                bb.target === bb.currentTarget && rb()
+                              onMouseDown: xx => {
+                                xx.target === xx.currentTarget && Fx()
                               },
-                              children: (0, Gb.jsxs)("div", {
-                                ref: Ab,
+                              children: (0, Nx.jsxs)("div", {
+                                ref: kx,
                                 className: "DocsTextDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
-                                "aria-label": `Edit part ${Qb+1}: ${CL[wb]}`,
+                                "aria-label": `Edit part ${gx+1}: ${Op[ax]}`,
                                 tabIndex: -1,
-                                onKeyDown: bb => {
-                                  "Escape" === bb.key ? (bb.stopPropagation(), rb()) : "Tab" === bb.key && Ab.current && function(bb, Lb) {
-                                    const Qb = Array.from(bb.querySelectorAll(XL.c)),
-                                      Yb = Qb[0],
-                                      Vb = Qb.at(-1);
-                                    if (!Yb || !Vb) return;
-                                    const Hb = document.activeElement;
-                                    !Lb.shiftKey || Hb !== Yb && Hb !== bb ? Lb.shiftKey || Hb !== Vb || (Lb.preventDefault(), Yb.focus()) : (Lb.preventDefault(), Vb.focus())
-                                  }(Ab.current, bb)
+                                onKeyDown: xx => {
+                                  "Escape" === xx.key ? (xx.stopPropagation(), Fx()) : "Tab" === xx.key && kx.current && function(xx, px) {
+                                    const gx = Array.from(xx.querySelectorAll(wp.d)),
+                                      Zx = gx[0],
+                                      Px = gx.at(-1);
+                                    if (!Zx || !Px) return;
+                                    const Ux = document.activeElement;
+                                    !px.shiftKey || Ux !== Zx && Ux !== xx ? px.shiftKey || Ux !== Px || (px.preventDefault(), Zx.focus()) : (px.preventDefault(), Px.focus())
+                                  }(kx.current, xx)
                                 },
-                                children: [(0, Gb.jsxs)("header", {
+                                children: [(0, Nx.jsxs)("header", {
                                   className: "DocsTextDialogHeader",
-                                  children: [(0, Gb.jsxs)("div", {
-                                    children: [(0, Gb.jsxs)("div", {
+                                  children: [(0, Nx.jsxs)("div", {
+                                    children: [(0, Nx.jsxs)("div", {
                                       className: "DocsTextDialogKind",
-                                      children: ["Part ", Qb + 1]
-                                    }), (0, Gb.jsx)("div", {
+                                      children: ["Part ", gx + 1]
+                                    }), (0, Nx.jsx)("div", {
                                       className: "DocsTextDialogTitle",
-                                      children: CL[wb]
+                                      children: Op[ax]
                                     })]
-                                  }), (0, Gb.jsx)("button", {
+                                  }), (0, Nx.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextIconButton",
                                     "aria-label": "Close",
-                                    onClick: rb,
-                                    children: (0, Gb.jsx)(kb, {
+                                    onClick: Fx,
+                                    children: (0, Nx.jsx)(Ix, {
                                       name: "cross"
                                     })
                                   })]
-                                }), (0, Gb.jsx)(wV, {
-                                  parts: Lb,
+                                }), (0, Nx.jsx)(wP, {
+                                  parts: px,
                                   className: "DocsTextDialogPreview"
-                                }), (0, Gb.jsx)("div", {
+                                }), (0, Nx.jsx)("div", {
                                   className: "DocsTextDialogFields",
-                                  children: "other" === wb ? (0, Gb.jsxs)("label", {
+                                  children: "other" === ax ? (0, Nx.jsxs)("label", {
                                     className: "DocsTextField",
-                                    children: [(0, Gb.jsx)("span", {
+                                    children: [(0, Nx.jsx)("span", {
                                       className: "DocsTextFieldLabel",
                                       children: "JSON"
-                                    }), (0, Gb.jsx)("textarea", {
+                                    }), (0, Nx.jsx)("textarea", {
                                       className: "DocsTextJson",
-                                      value: Xb,
+                                      value: wx,
                                       rows: 6,
                                       spellCheck: !1,
-                                      onChange: bb => {
-                                        Tb(bb.target.value);
-                                        const Lb = lV(bb.target.value);
-                                        null !== Lb.part && Hb(Lb.part)
+                                      onChange: xx => {
+                                        lx(xx.target.value);
+                                        const px = YP(xx.target.value);
+                                        null !== px.part && Ux(px.part)
                                       }
-                                    }), ib && (0, Gb.jsx)("span", {
+                                    }), cx && (0, Nx.jsx)("span", {
                                       className: "DocsTextFieldError",
-                                      children: ib
+                                      children: cx
                                     })]
-                                  }) : yL[wb].map((bb => {
-                                    const Lb = DL(Fb, bb.path),
-                                      Qb = bb.isRequired ? JSON.stringify(ZL(Fb, bb.path)) === JSON.stringify(Fb) : void 0 === Lb;
-                                    return (0, Gb.jsxs)("div", {
+                                  }) : Sp[ax].map((xx => {
+                                    const px = rp(sx, xx.path),
+                                      gx = xx.isRequired ? JSON.stringify(Ep(sx, xx.path)) === JSON.stringify(sx) : void 0 === px;
+                                    return (0, Nx.jsxs)("div", {
                                       className: "DocsTextField",
-                                      children: [(0, Gb.jsxs)("div", {
+                                      children: [(0, Nx.jsxs)("div", {
                                         className: "DocsTextFieldLabel",
-                                        children: [(0, Gb.jsx)("span", {
-                                          children: bb.label
-                                        }), (0, Gb.jsxs)("button", {
+                                        children: [(0, Nx.jsx)("span", {
+                                          children: xx.label
+                                        }), (0, Nx.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextResetButton",
-                                          disabled: Qb,
-                                          "aria-label": `Reset ${bb.label.toLowerCase()} to default`,
+                                          disabled: gx,
+                                          "aria-label": `Reset ${xx.label.toLowerCase()} to default`,
                                           onClick: () => {
-                                            Hb(ZL(Fb, bb.path))
+                                            Ux(Ep(sx, xx.path))
                                           },
-                                          children: [(0, Gb.jsx)(kb, {
+                                          children: [(0, Nx.jsx)(Ix, {
                                             name: "replay"
                                           }), "Reset"]
                                         })]
-                                      }), (0, Gb.jsx)(aV, {
-                                        property: bb,
-                                        value: Lb,
-                                        fontAwesomeIcons: Vb,
-                                        onChange: Lb => {
-                                          Hb(UL(Fb, bb.path, Lb))
+                                      }), (0, Nx.jsx)(dP, {
+                                        property: xx,
+                                        value: px,
+                                        fontAwesomeIcons: Px,
+                                        onChange: px => {
+                                          Ux(mp(sx, xx.path, px))
                                         }
-                                      }), !bb.isRequired && (0, Gb.jsxs)("span", {
+                                      }), !xx.isRequired && (0, Nx.jsxs)("span", {
                                         className: "DocsTextFieldHint",
-                                        children: ["Default: ", bb.defaultText]
+                                        children: ["Default: ", xx.defaultText]
                                       })]
-                                    }, bb.path.join("."))
+                                    }, xx.path.join("."))
                                   }))
-                                }), (0, Gb.jsxs)("footer", {
+                                }), (0, Nx.jsxs)("footer", {
                                   className: "DocsTextDialogFooter",
-                                  children: [(0, Gb.jsxs)("button", {
+                                  children: [(0, Nx.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextRemoveButton",
-                                    onClick: Sb,
-                                    children: [(0, Gb.jsx)(kb, {
+                                    onClick: bx,
+                                    children: [(0, Nx.jsx)(Ix, {
                                       name: "trash"
                                     }), "Remove part"]
-                                  }), (0, Gb.jsx)("button", {
+                                  }), (0, Nx.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextDoneButton",
-                                    onClick: rb,
+                                    onClick: Fx,
                                     children: "Done"
                                   })]
-                                }), (0, Gb.jsx)("datalist", {
+                                }), (0, Nx.jsx)("datalist", {
                                   id: "DocsTextSizeSuggestions",
-                                  children: XV.map((bb => (0, Gb.jsx)("option", {
-                                    value: bb
-                                  }, bb)))
+                                  children: NP.map((xx => (0, Nx.jsx)("option", {
+                                    value: xx
+                                  }, xx)))
                                 })]
                               })
                             });
-                            return fb ? (0, mb.createPortal)(ab, fb) : ab
+                            return fx ? (0, zx.createPortal)(vx, fx) : vx
                           }
-                          const sV = [{
+                          const hP = [{
                               label: "Icon and text",
                               parts: [{
                                 icon: "Pixelated Heart"
@@ -3803,265 +3803,265 @@ export const modules = {
                                 action: "jump"
                               }]
                             }],
-                            xV = Object.keys(qL);
+                            nP = Object.keys(Vp);
 
-                          function zV(bb) {
+                          function oP(xx) {
                             let {
-                              fontAwesomeIcons: Lb
-                            } = bb;
-                            const [Qb, Vb] = (0, Yb.useState)(sV[0].parts), [Sb, rb] = (0, Yb.useState)((() => dL(sV[0].parts))), [fb, mb] = (0, Yb.useState)(null), [Ab, Fb] = (0, Yb.useState)(!1), [wb, Xb] = (0, Yb.useState)(null), [Tb, ib] = (0, Yb.useState)(!1), [ab, lb] = (0, Yb.useState)(null), Nb = (0, Yb.useRef)(null), sb = dL(Qb);
-                            (0, Yb.useLayoutEffect)((() => {
-                              var bb;
-                              if (!ab) return;
-                              const Lb = bb => {
-                                  var Lb;
-                                  return null === (Lb = Nb.current) || void 0 === Lb ? void 0 : Lb.querySelector(`[data-focus-key="${bb}"]`)
+                              fontAwesomeIcons: px
+                            } = xx;
+                            const [gx, Px] = (0, Zx.useState)(hP[0].parts), [bx, Fx] = (0, Zx.useState)((() => xg(hP[0].parts))), [fx, zx] = (0, Zx.useState)(null), [kx, sx] = (0, Zx.useState)(!1), [ax, wx] = (0, Zx.useState)(null), [lx, cx] = (0, Zx.useState)(!1), [vx, dx] = (0, Zx.useState)(null), Yx = (0, Zx.useRef)(null), qx = xg(gx);
+                            (0, Zx.useLayoutEffect)((() => {
+                              var xx;
+                              if (!vx) return;
+                              const px = xx => {
+                                  var px;
+                                  return null === (px = Yx.current) || void 0 === px ? void 0 : px.querySelector(`[data-focus-key="${xx}"]`)
                                 },
-                                Qb = Lb(ab.key);
-                              null === (bb = Qb && !Qb.disabled ? Qb : Lb(ab.fallback)) || void 0 === bb || bb.focus(), lb(null)
-                            }), [ab]);
-                            const xb = bb => {
-                                Vb(bb), rb(dL(bb)), mb(null)
+                                gx = px(vx.key);
+                              null === (xx = gx && !gx.disabled ? gx : px(vx.fallback)) || void 0 === xx || xx.focus(), dx(null)
+                            }), [vx]);
+                            const hx = xx => {
+                                Px(xx), Fx(xg(xx)), zx(null)
                               },
-                              Pb = bb => {
-                                xb(Qb.filter(((Lb, Qb) => Qb !== bb))), lb({
-                                  key: `edit-${Math.min(bb,Qb.length-2)}`,
+                              ox = xx => {
+                                hx(gx.filter(((px, gx) => gx !== xx))), dx({
+                                  key: `edit-${Math.min(xx,gx.length-2)}`,
                                   fallback: "add"
                                 })
                               },
-                              gb = (bb, Lb) => {
-                                const Yb = [...Qb],
-                                  [Vb] = Yb.splice(bb, 1);
-                                Yb.splice(bb + Lb, 0, Vb), xb(Yb);
-                                lb({
-                                  key: `${Lb<0?"up":"down"}-${bb+Lb}`,
-                                  fallback: `edit-${bb+Lb}`
+                              Lx = (xx, px) => {
+                                const Zx = [...gx],
+                                  [Px] = Zx.splice(xx, 1);
+                                Zx.splice(xx + px, 0, Px), hx(Zx);
+                                dx({
+                                  key: `${px<0?"up":"down"}-${xx+px}`,
+                                  fallback: `edit-${xx+px}`
                                 })
                               };
-                            return (0, Gb.jsxs)("section", {
-                              ref: Nb,
+                            return (0, Nx.jsxs)("section", {
+                              ref: Yx,
                               className: "DocsPlayground DocsTextEditor",
                               "aria-label": "Styled text editor",
-                              children: [(0, Gb.jsx)("header", {
+                              children: [(0, Nx.jsx)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: (0, Gb.jsxs)("div", {
-                                  children: [(0, Gb.jsx)("div", {
+                                children: (0, Nx.jsxs)("div", {
+                                  children: [(0, Nx.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Styled text editor"
-                                  }), (0, Gb.jsx)("div", {
+                                  }), (0, Nx.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Add parts, click one to style it, and copy the code. The preview draws it as the game does."
                                   })]
                                 })
-                              }), (0, Gb.jsx)("div", {
+                              }), (0, Nx.jsx)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: sV.map((bb => (0, Gb.jsx)("button", {
+                                children: hP.map((xx => (0, Nx.jsx)("button", {
                                   type: "button",
-                                  className: Hb()("DocsVariantChip", {
-                                    Active: sb === dL(bb.parts)
+                                  className: Ux()("DocsVariantChip", {
+                                    Active: qx === xg(xx.parts)
                                   }),
                                   onClick: () => {
-                                    xb(bb.parts)
+                                    hx(xx.parts)
                                   },
-                                  children: bb.label
-                                }, bb.label)))
-                              }), (0, Gb.jsx)(wV, {
-                                parts: Qb,
+                                  children: xx.label
+                                }, xx.label)))
+                              }), (0, Nx.jsx)(wP, {
+                                parts: gx,
                                 className: "DocsTextEditorPreview"
-                              }), (0, Gb.jsxs)("div", {
+                              }), (0, Nx.jsxs)("div", {
                                 className: "DocsTextEditorBody",
-                                children: [(0, Gb.jsxs)("div", {
+                                children: [(0, Nx.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, Gb.jsx)("div", {
+                                  children: [(0, Nx.jsx)("div", {
                                     className: "DocsTextEditorPanelTitle",
                                     children: "Parts"
-                                  }), (0, Gb.jsxs)("ol", {
+                                  }), (0, Nx.jsxs)("ol", {
                                     className: "DocsTextParts",
-                                    children: [Qb.map(((bb, Lb) => {
-                                      const Yb = uL(bb);
-                                      return (0, Gb.jsxs)("li", {
+                                    children: [gx.map(((xx, px) => {
+                                      const Zx = Mp(xx);
+                                      return (0, Nx.jsxs)("li", {
                                         className: "DocsTextPart",
-                                        children: [(0, Gb.jsxs)("button", {
+                                        children: [(0, Nx.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextPartMain",
-                                          "data-focus-key": `edit-${Lb}`,
-                                          "aria-label": `Edit part ${Lb+1}, ${CL[Yb]}`,
+                                          "data-focus-key": `edit-${px}`,
+                                          "aria-label": `Edit part ${px+1}, ${Op[Zx]}`,
                                           onClick: () => {
-                                            Xb(Lb)
+                                            wx(px)
                                           },
-                                          children: [(0, Gb.jsx)("span", {
+                                          children: [(0, Nx.jsx)("span", {
                                             className: "DocsTextPartKind",
-                                            children: CL[Yb]
-                                          }), (0, Gb.jsx)(wV, {
-                                            parts: [bb],
+                                            children: Op[Zx]
+                                          }), (0, Nx.jsx)(wP, {
+                                            parts: [xx],
                                             className: "DocsTextPartPreview"
-                                          }), "text" !== Yb && (0, Gb.jsx)("code", {
+                                          }), "text" !== Zx && (0, Nx.jsx)("code", {
                                             className: "DocsTextPartName",
-                                            children: nL(bb)
+                                            children: jp(xx)
                                           })]
-                                        }), (0, Gb.jsxs)("span", {
+                                        }), (0, Nx.jsxs)("span", {
                                           className: "DocsTextPartActions",
-                                          children: [(0, Gb.jsx)("button", {
+                                          children: [(0, Nx.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${Lb+1} up`,
-                                            "data-focus-key": `up-${Lb}`,
-                                            disabled: 0 === Lb,
+                                            "aria-label": `Move part ${px+1} up`,
+                                            "data-focus-key": `up-${px}`,
+                                            disabled: 0 === px,
                                             onClick: () => {
-                                              gb(Lb, -1)
+                                              Lx(px, -1)
                                             },
-                                            children: (0, Gb.jsx)(kb, {
+                                            children: (0, Nx.jsx)(Ix, {
                                               name: "chevron-up"
                                             })
-                                          }), (0, Gb.jsx)("button", {
+                                          }), (0, Nx.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${Lb+1} down`,
-                                            "data-focus-key": `down-${Lb}`,
-                                            disabled: Lb === Qb.length - 1,
+                                            "aria-label": `Move part ${px+1} down`,
+                                            "data-focus-key": `down-${px}`,
+                                            disabled: px === gx.length - 1,
                                             onClick: () => {
-                                              gb(Lb, 1)
+                                              Lx(px, 1)
                                             },
-                                            children: (0, Gb.jsx)(kb, {
+                                            children: (0, Nx.jsx)(Ix, {
                                               name: "chevron-down"
                                             })
-                                          }), (0, Gb.jsx)("button", {
+                                          }), (0, Nx.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Remove part ${Lb+1}`,
+                                            "aria-label": `Remove part ${px+1}`,
                                             onClick: () => {
-                                              Pb(Lb)
+                                              ox(px)
                                             },
-                                            children: (0, Gb.jsx)(kb, {
+                                            children: (0, Nx.jsx)(Ix, {
                                               name: "cross"
                                             })
                                           })]
                                         })]
-                                      }, Lb)
-                                    })), 0 === Qb.length && (0, Gb.jsx)("li", {
+                                      }, px)
+                                    })), 0 === gx.length && (0, Nx.jsx)("li", {
                                       className: "DocsTextPartsEmpty",
                                       children: "No parts yet. Add one below."
                                     })]
-                                  }), (0, Gb.jsxs)("div", {
+                                  }), (0, Nx.jsxs)("div", {
                                     className: "DocsTextAddPart",
-                                    onKeyDown: bb => {
-                                      "Escape" === bb.key && Tb && (bb.stopPropagation(), ib(!1), lb({
+                                    onKeyDown: xx => {
+                                      "Escape" === xx.key && lx && (xx.stopPropagation(), cx(!1), dx({
                                         key: "add",
                                         fallback: "add"
                                       }))
                                     },
-                                    children: [(0, Gb.jsxs)("button", {
+                                    children: [(0, Nx.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextAddPartButton",
                                       "data-focus-key": "add",
-                                      "aria-expanded": Tb,
+                                      "aria-expanded": lx,
                                       "aria-controls": "DocsTextAddPartMenu",
                                       onClick: () => {
-                                        ib(!Tb)
+                                        cx(!lx)
                                       },
-                                      children: [(0, Gb.jsx)(kb, {
+                                      children: [(0, Nx.jsx)(Ix, {
                                         name: "plus"
-                                      }), "Add a part", (0, Gb.jsx)(kb, {
-                                        name: Tb ? "chevron-up" : "chevron-down"
+                                      }), "Add a part", (0, Nx.jsx)(Ix, {
+                                        name: lx ? "chevron-up" : "chevron-down"
                                       })]
-                                    }), Tb && (0, Gb.jsx)("ul", {
+                                    }), lx && (0, Nx.jsx)("ul", {
                                       id: "DocsTextAddPartMenu",
                                       className: "DocsTextAddPartMenu",
-                                      children: xV.map((bb => (0, Gb.jsx)("li", {
-                                        children: (0, Gb.jsx)("button", {
+                                      children: nP.map((xx => (0, Nx.jsx)("li", {
+                                        children: (0, Nx.jsx)("button", {
                                           type: "button",
                                           onClick: () => {
-                                            (bb => {
-                                              xb([...Qb, qL[bb]]), ib(!1), Xb(Qb.length)
-                                            })(bb)
+                                            (xx => {
+                                              hx([...gx, Vp[xx]]), cx(!1), wx(gx.length)
+                                            })(xx)
                                           },
-                                          children: CL[bb]
+                                          children: Op[xx]
                                         })
-                                      }, bb)))
+                                      }, xx)))
                                     })]
                                   })]
-                                }), (0, Gb.jsxs)("div", {
+                                }), (0, Nx.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, Gb.jsxs)("div", {
+                                  children: [(0, Nx.jsxs)("div", {
                                     className: "DocsTextEditorPanelTitle",
-                                    children: ["Code", (0, Gb.jsxs)("button", {
+                                    children: ["Code", (0, Nx.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextEditCodeButton",
-                                      "aria-pressed": Ab,
+                                      "aria-pressed": kx,
                                       onClick: () => {
-                                        Fb(!Ab)
+                                        sx(!kx)
                                       },
-                                      children: [(0, Gb.jsx)(kb, {
-                                        name: Ab ? "check" : "pencil"
-                                      }), Ab ? "Done" : "Edit"]
+                                      children: [(0, Nx.jsx)(Ix, {
+                                        name: kx ? "check" : "pencil"
+                                      }), kx ? "Done" : "Edit"]
                                     })]
-                                  }), Ab ? (0, Gb.jsxs)(Gb.Fragment, {
-                                    children: [(0, Gb.jsx)("textarea", {
+                                  }), kx ? (0, Nx.jsxs)(Nx.Fragment, {
+                                    children: [(0, Nx.jsx)("textarea", {
                                       className: "DocsPlaygroundInput",
-                                      value: Sb,
+                                      value: bx,
                                       spellCheck: !1,
                                       "aria-label": "Styled text as code",
-                                      onChange: bb => {
-                                        rb(bb.target.value);
-                                        const Lb = YQ(bb.target.value);
-                                        mb(Lb.error), Lb.parts && Vb(Lb.parts)
+                                      onChange: xx => {
+                                        Fx(xx.target.value);
+                                        const px = Pg(xx.target.value);
+                                        zx(px.error), px.parts && Px(px.parts)
                                       }
-                                    }), fb && (0, Gb.jsx)("p", {
+                                    }), fx && (0, Nx.jsx)("p", {
                                       className: "DocsPlaygroundError",
-                                      children: fb
+                                      children: fx
                                     })]
-                                  }) : (0, Gb.jsx)(zb, {
+                                  }) : (0, Nx.jsx)(nx, {
                                     lang: "js",
-                                    code: `api.sendMessage(playerId, ${sb})`
+                                    code: `api.sendMessage(playerId, ${qx})`
                                   })]
                                 })]
-                              }), null !== wb && wb < Qb.length && (0, Gb.jsx)(NV, {
-                                parts: Qb,
-                                index: wb,
-                                fontAwesomeIcons: Lb,
-                                onChange: bb => {
-                                  ((bb, Lb) => {
-                                    xb(Qb.map(((Qb, Yb) => Yb === bb ? Lb : Qb)))
-                                  })(wb, bb)
+                              }), null !== ax && ax < gx.length && (0, Nx.jsx)(qP, {
+                                parts: gx,
+                                index: ax,
+                                fontAwesomeIcons: px,
+                                onChange: xx => {
+                                  ((xx, px) => {
+                                    hx(gx.map(((gx, Zx) => Zx === xx ? px : gx)))
+                                  })(ax, xx)
                                 },
-                                uZ: () => {
-                                  Pb(wb), Xb(null)
+                                fW: () => {
+                                  ox(ax), wx(null)
                                 },
                                 onClose: () => {
-                                  Xb(null), lb({
-                                    key: `edit-${wb}`,
+                                  wx(null), dx({
+                                    key: `edit-${ax}`,
                                     fallback: "add"
                                   })
                                 }
                               })]
                             })
                           }
-                          var PV = Qb(6878),
-                            gV = Qb(6861),
-                            JV = Qb(6870),
-                            eV = Qb(6885);
-                          const KV = 40,
-                            pV = 800,
-                            MV = 150,
-                            oV = 8e3,
-                            jV = 2e3;
+                          var LP = gx(6886),
+                            TP = gx(6869),
+                            CP = gx(6878),
+                            HP = gx(6892);
+                          const BP = 40,
+                            eP = 800,
+                            XP = 150,
+                            yP = 8e3,
+                            DP = 2e3;
 
-                          function IV(bb, Lb) {
-                            return 12 * Math.log2(Lb / bb)
+                          function JP(xx, px) {
+                            return 12 * Math.log2(px / xx)
                           }
 
-                          function EV(bb, Lb) {
-                            return Math.round(bb * 2 ** (Lb / 12) * 10) / 10
+                          function QP(xx, px) {
+                            return Math.round(xx * 2 ** (px / 12) * 10) / 10
                           }
 
-                          function OV(bb) {
-                            return `${bb} ms`
+                          function KP(xx) {
+                            return `${xx} ms`
                           }
 
-                          function BV(bb) {
-                            return `${bb} st`
+                          function WP(xx) {
+                            return `${xx} st`
                           }
-                          const hV = [{
+                          const tP = [{
                             key: "variationSemitones",
                             label: "Word variation",
                             max: 6
@@ -4079,769 +4079,769 @@ export const modules = {
                             max: 12
                           }];
 
-                          function tV(bb) {
+                          function OP(xx) {
                             let {
-                              synth: Lb,
-                              onChange: Qb
-                            } = bb;
-                            const Yb = (0, PV.l)(Lb);
-                            return (0, Gb.jsxs)("div", {
+                              synth: px,
+                              onChange: gx
+                            } = xx;
+                            const Zx = (0, LP.h)(px);
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsVoiceControls",
-                              children: [(0, Gb.jsxs)("div", {
+                              children: [(0, Nx.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, Gb.jsx)("div", {
+                                children: [(0, Nx.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Voice"
-                                }), (0, Gb.jsxs)("div", {
+                                }), (0, Nx.jsxs)("div", {
                                   className: "DocsControl",
-                                  children: [(0, Gb.jsx)("div", {
+                                  children: [(0, Nx.jsx)("div", {
                                     className: "DocsControlLabel",
-                                    children: (0, Gb.jsx)("span", {
+                                    children: (0, Nx.jsx)("span", {
                                       children: "Tone"
                                     })
-                                  }), (0, Gb.jsx)("div", {
+                                  }), (0, Nx.jsx)("div", {
                                     className: "DocsVoiceWaveforms",
-                                    children: PV.g.map((bb => (0, Gb.jsx)("button", {
+                                    children: LP.d.map((xx => (0, Nx.jsx)("button", {
                                       type: "button",
-                                      className: Hb()("DocsVariantChip", {
-                                        Active: Lb.waveform === bb
+                                      className: Ux()("DocsVariantChip", {
+                                        Active: px.waveform === xx
                                       }),
-                                      "aria-pressed": Lb.waveform === bb,
+                                      "aria-pressed": px.waveform === xx,
                                       onClick: () => {
-                                        Qb({
-                                          waveform: bb
+                                        gx({
+                                          waveform: xx
                                         })
                                       },
-                                      children: bb
-                                    }, bb)))
+                                      children: xx
+                                    }, xx)))
                                   })]
-                                }), (0, Gb.jsx)(RY, {
+                                }), (0, Nx.jsx)(AZ, {
                                   label: "Pitch",
                                   min: 0,
-                                  max: IV(KV, pV),
+                                  max: JP(BP, eP),
                                   step: .1,
-                                  value: IV(KV, Lb.pitchHz),
-                                  format: () => `${Lb.pitchHz} Hz`,
-                                  onChange: bb => {
-                                    Qb({
-                                      pitchHz: EV(KV, bb)
+                                  value: JP(BP, px.pitchHz),
+                                  format: () => `${px.pitchHz} Hz`,
+                                  onChange: xx => {
+                                    gx({
+                                      pitchHz: QP(BP, xx)
                                     })
                                   }
-                                }), (0, Gb.jsx)(RY, {
+                                }), (0, Nx.jsx)(AZ, {
                                   label: "Time per syllable",
                                   min: 25,
                                   max: 200,
                                   step: 1,
-                                  value: Lb.syllableMs,
-                                  format: OV,
-                                  onChange: bb => {
-                                    Qb({
-                                      syllableMs: bb
+                                  value: px.syllableMs,
+                                  format: KP,
+                                  onChange: xx => {
+                                    gx({
+                                      syllableMs: xx
                                     })
                                   }
-                                }), (0, Gb.jsx)(RY, {
+                                }), (0, Nx.jsx)(AZ, {
                                   label: "Volume",
                                   min: 0,
                                   max: 2,
                                   step: .05,
-                                  value: Lb.volume,
-                                  onChange: bb => {
-                                    Qb({
-                                      volume: bb
+                                  value: px.volume,
+                                  onChange: xx => {
+                                    gx({
+                                      volume: xx
                                     })
                                   }
                                 })]
-                              }), (0, Gb.jsxs)("div", {
+                              }), (0, Nx.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, Gb.jsx)("div", {
+                                children: [(0, Nx.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Each blip"
-                                }), (0, Gb.jsx)(RY, {
+                                }), (0, Nx.jsx)(AZ, {
                                   label: "Length",
                                   min: 10,
                                   max: 300,
                                   step: 1,
-                                  value: Lb.durationMs,
-                                  format: OV,
-                                  onChange: bb => {
-                                    Qb({
-                                      durationMs: bb
+                                  value: px.durationMs,
+                                  format: KP,
+                                  onChange: xx => {
+                                    gx({
+                                      durationMs: xx
                                     })
                                   }
-                                }), (0, Gb.jsx)(RY, {
+                                }), (0, Nx.jsx)(AZ, {
                                   label: "Fade in",
                                   min: 0,
-                                  max: Yb.durationMs,
+                                  max: Zx.durationMs,
                                   step: 1,
-                                  value: Yb.attackMs,
-                                  format: OV,
-                                  onChange: bb => {
-                                    Qb({
-                                      attackMs: bb
+                                  value: Zx.attackMs,
+                                  format: KP,
+                                  onChange: xx => {
+                                    gx({
+                                      attackMs: xx
                                     })
                                   }
-                                }), (0, Gb.jsx)(RY, {
+                                }), (0, Nx.jsx)(AZ, {
                                   label: "Fade out",
                                   min: 0,
-                                  max: Yb.durationMs - Yb.attackMs,
+                                  max: Zx.durationMs - Zx.attackMs,
                                   step: 1,
-                                  value: Yb.releaseMs,
-                                  format: OV,
-                                  onChange: bb => {
-                                    Qb({
-                                      releaseMs: bb
+                                  value: Zx.releaseMs,
+                                  format: KP,
+                                  onChange: xx => {
+                                    gx({
+                                      releaseMs: xx
                                     })
                                   }
-                                }), (0, Gb.jsx)(RY, {
+                                }), (0, Nx.jsx)(AZ, {
                                   label: "Glide",
                                   min: -12,
                                   max: 12,
                                   step: .1,
-                                  value: Lb.glideSemitones,
-                                  format: BV,
-                                  onChange: bb => {
-                                    Qb({
-                                      glideSemitones: bb
+                                  value: px.glideSemitones,
+                                  format: WP,
+                                  onChange: xx => {
+                                    gx({
+                                      glideSemitones: xx
                                     })
                                   }
-                                }), (0, Gb.jsxs)("label", {
+                                }), (0, Nx.jsxs)("label", {
                                   className: "DocsVoiceToggle",
-                                  children: [(0, Gb.jsx)("input", {
+                                  children: [(0, Nx.jsx)("input", {
                                     type: "checkbox",
-                                    checked: null !== Lb.lowpassHz,
-                                    onChange: bb => {
-                                      Qb({
-                                        lowpassHz: bb.target.checked ? jV : null
+                                    checked: null !== px.lowpassHz,
+                                    onChange: xx => {
+                                      gx({
+                                        lowpassHz: xx.target.checked ? DP : null
                                       })
                                     }
-                                  }), (0, Gb.jsx)("span", {
+                                  }), (0, Nx.jsx)("span", {
                                     children: "Muffle with a filter"
                                   })]
-                                }), null !== Lb.lowpassHz && (0, Gb.jsx)(RY, {
+                                }), null !== px.lowpassHz && (0, Nx.jsx)(AZ, {
                                   label: "Filter",
                                   min: 0,
-                                  max: IV(MV, oV),
+                                  max: JP(XP, yP),
                                   step: .1,
-                                  value: IV(MV, Lb.lowpassHz),
-                                  format: () => `${Lb.lowpassHz} Hz`,
-                                  onChange: bb => {
-                                    Qb({
-                                      lowpassHz: EV(MV, bb)
+                                  value: JP(XP, px.lowpassHz),
+                                  format: () => `${px.lowpassHz} Hz`,
+                                  onChange: xx => {
+                                    gx({
+                                      lowpassHz: QP(XP, xx)
                                     })
                                   }
                                 })]
-                              }), (0, Gb.jsxs)("div", {
+                              }), (0, Nx.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, Gb.jsx)("div", {
+                                children: [(0, Nx.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Intonation"
-                                }), hV.map((bb => {
+                                }), tP.map((xx => {
                                   let {
-                                    key: Yb,
-                                    label: Vb,
-                                    max: Hb
-                                  } = bb;
-                                  return (0, Gb.jsx)(RY, {
-                                    label: Vb,
+                                    key: Zx,
+                                    label: Px,
+                                    max: Ux
+                                  } = xx;
+                                  return (0, Nx.jsx)(AZ, {
+                                    label: Px,
                                     min: 0,
-                                    max: Hb,
+                                    max: Ux,
                                     step: .1,
-                                    value: Lb.intonation[Yb],
-                                    format: BV,
-                                    onChange: bb => {
-                                      Qb({
+                                    value: px.intonation[Zx],
+                                    format: WP,
+                                    onChange: xx => {
+                                      gx({
                                         intonation: {
-                                          ...Lb.intonation,
-                                          [Yb]: bb
+                                          ...px.intonation,
+                                          [Zx]: xx
                                         }
                                       })
                                     }
-                                  }, Yb)
+                                  }, Zx)
                                 }))]
                               })]
                             })
                           }
-                          const CV = Object.keys(PV.k),
-                            qV = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
+                          const VP = Object.keys(LP.g),
+                            MP = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
 
-                          function uV(bb) {
-                            var Lb;
-                            const Qb = JSON.stringify((0, PV.l)(bb));
-                            return null !== (Lb = CV.find((bb => JSON.stringify((0, PV.l)(PV.k[bb])) === Qb))) && void 0 !== Lb ? Lb : null
+                          function GP(xx) {
+                            var px;
+                            const gx = JSON.stringify((0, LP.h)(xx));
+                            return null !== (px = VP.find((xx => JSON.stringify((0, LP.h)(LP.g[xx])) === gx))) && void 0 !== px ? px : null
                           }
 
-                          function cV(bb) {
-                            let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-                            if ("object" !== typeof bb || null === bb) return JSON.stringify(bb);
-                            return `{\n${Object.entries(bb).map((bb=>{let[Qb,Yb]=bb;return`${Lb}    ${Qb}: ${cV(Yb,`${Lb}    `)},`})).join("\n")}\n${Lb}}`
+                          function SP(xx) {
+                            let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+                            if ("object" !== typeof xx || null === xx) return JSON.stringify(xx);
+                            return `{\n${Object.entries(xx).map((xx=>{let[gx,Zx]=xx;return`${px}    ${gx}: ${SP(Zx,`${px}    `)},`})).join("\n")}\n${px}}`
                           }
 
-                          function yV(bb, Lb, Qb) {
-                            const Yb = uV(bb),
-                              Vb = [`    line: ${JSON.stringify(Lb)},`];
-                            return Qb && Vb.push(`    speakerName: ${JSON.stringify(Qb)},`), Vb.push("    voice,"), `const voice = ${Yb?JSON.stringify(Yb):cV((0,PV.l)(bb))}\n\napi.setClientOption(playerId, "dialogue", {\n${Vb.join("\n")}\n})`
+                          function uP(xx, px, gx) {
+                            const Zx = GP(xx),
+                              Px = [`    line: ${JSON.stringify(px)},`];
+                            return gx && Px.push(`    speakerName: ${JSON.stringify(gx)},`), Px.push("    voice,"), `const voice = ${Zx?JSON.stringify(Zx):SP((0,LP.h)(xx))}\n\napi.setClientOption(playerId, "dialogue", {\n${Px.join("\n")}\n})`
                           }
-                          const WV = 400,
-                            DV = 90;
-                          let UV = null;
+                          const iP = 400,
+                            rP = 90;
+                          let mP = null;
 
-                          function ZV(bb, Lb, Qb) {
-                            return UV ??= new AudioContext, UV.resume(), (0, eV.b)(UV, UV.destination, bb, Lb, Qb, (() => {}))
+                          function EP(xx, px, gx) {
+                            return mP ??= new AudioContext, mP.resume(), (0, HP.b)(mP, mP.destination, xx, px, gx, (() => {}))
                           }
 
-                          function nV() {
-                            const [bb, Lb] = (0, Yb.useState)(PV.k.regular), [Qb, Vb] = (0, Yb.useState)(qV[0]), [Sb, rb] = (0, Yb.useState)("Innkeeper"), [fb, mb] = (0, Yb.useState)(0), Ab = AY((bb => bb.volume)), Fb = (0, Yb.useRef)(null), wb = (0, Yb.useRef)(0), Xb = (0, Yb.useRef)(0), Tb = () => {
-                              var bb;
-                              null === (bb = Fb.current) || void 0 === bb || bb.call(Fb), Fb.current = null
+                          function jP() {
+                            const [xx, px] = (0, Zx.useState)(LP.g.regular), [gx, Px] = (0, Zx.useState)(MP[0]), [bx, Fx] = (0, Zx.useState)("Innkeeper"), [fx, zx] = (0, Zx.useState)(0), kx = sZ((xx => xx.volume)), sx = (0, Zx.useRef)(null), ax = (0, Zx.useRef)(0), wx = (0, Zx.useRef)(0), lx = () => {
+                              var xx;
+                              null === (xx = sx.current) || void 0 === xx || xx.call(sx), sx.current = null
                             };
-                            (0, Yb.useEffect)((() => () => {
-                              var bb;
-                              null === (bb = Fb.current) || void 0 === bb || bb.call(Fb), window.clearTimeout(wb.current)
+                            (0, Zx.useEffect)((() => () => {
+                              var xx;
+                              null === (xx = sx.current) || void 0 === xx || xx.call(sx), window.clearTimeout(ax.current)
                             }), []);
-                            const ib = (0, Yb.useMemo)((() => ({
-                                line: Qb,
-                                speakerName: Sb || void 0,
-                                voice: bb
-                              })), [Qb, Sb, bb]),
-                              ab = (0, Yb.useRef)(ib);
-                            ab.current = ib;
-                            const Nb = uV(bb),
-                              sb = bb => {
-                                window.clearTimeout(wb.current), Tb();
+                            const cx = (0, Zx.useMemo)((() => ({
+                                line: gx,
+                                speakerName: bx || void 0,
+                                voice: xx
+                              })), [gx, bx, xx]),
+                              vx = (0, Zx.useRef)(cx);
+                            vx.current = cx;
+                            const Yx = GP(xx),
+                              qx = xx => {
+                                window.clearTimeout(ax.current), lx();
                                 const {
-                                  plan: Lb,
-                                  synth: Qb
-                                } = (0, JV.h)(bb);
-                                Qb && (Fb.current = ZV(Qb, Lb.blips, Ab)), mb((bb => bb + 1))
+                                  plan: px,
+                                  synth: gx
+                                } = (0, CP.e)(xx);
+                                gx && (sx.current = EP(gx, px.blips, kx)), zx((xx => xx + 1))
                               },
-                              xb = yV(bb, Qb, Sb);
-                            return (0, Gb.jsxs)("section", {
+                              hx = uP(xx, gx, bx);
+                            return (0, Nx.jsxs)("section", {
                               className: "DocsPlayground DocsVoicePlayground",
                               "aria-label": "Voice playground",
-                              children: [(0, Gb.jsxs)("header", {
+                              children: [(0, Nx.jsxs)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: [(0, Gb.jsxs)("div", {
-                                  children: [(0, Gb.jsx)("div", {
+                                children: [(0, Nx.jsxs)("div", {
+                                  children: [(0, Nx.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Try it: voices"
-                                  }), (0, Gb.jsx)("div", {
+                                  }), (0, Nx.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Start from a preset and change it to suit your character. The line replays as you go."
                                   })]
-                                }), (0, Gb.jsx)(lb, {
-                                  text: xb,
+                                }), (0, Nx.jsx)(dx, {
+                                  text: hx,
                                   label: "Copy code"
                                 })]
-                              }), (0, Gb.jsxs)("div", {
+                              }), (0, Nx.jsxs)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: [CV.map((bb => (0, Gb.jsx)("button", {
+                                children: [VP.map((xx => (0, Nx.jsx)("button", {
                                   type: "button",
-                                  className: Hb()("DocsVariantChip", {
-                                    Active: Nb === bb
+                                  className: Ux()("DocsVariantChip", {
+                                    Active: Yx === xx
                                   }),
-                                  "aria-pressed": Nb === bb,
+                                  "aria-pressed": Yx === xx,
                                   onClick: () => {
-                                    (bb => {
-                                      const Qb = PV.k[bb];
-                                      Lb(Qb), sb({
-                                        ...ib,
-                                        voice: Qb
+                                    (xx => {
+                                      const gx = LP.g[xx];
+                                      px(gx), qx({
+                                        ...cx,
+                                        voice: gx
                                       })
-                                    })(bb)
+                                    })(xx)
                                   },
-                                  children: bb
-                                }, bb))), !Nb && (0, Gb.jsx)("span", {
+                                  children: xx
+                                }, xx))), !Yx && (0, Nx.jsx)("span", {
                                   className: "DocsVariantChip Active DocsVoiceCustomChip",
                                   children: "custom"
                                 })]
-                              }), (0, Gb.jsxs)("div", {
+                              }), (0, Nx.jsxs)("div", {
                                 className: "DocsVoiceBody",
-                                children: [(0, Gb.jsxs)("div", {
+                                children: [(0, Nx.jsxs)("div", {
                                   className: "DocsVoiceScene",
-                                  children: [(0, Gb.jsx)("div", {
+                                  children: [(0, Nx.jsx)("div", {
                                     className: "DocsVoiceStage",
-                                    children: (0, Gb.jsx)(gV.c, {
-                                      display: ib
-                                    }, fb)
-                                  }), (0, Gb.jsxs)("form", {
+                                    children: (0, Nx.jsx)(TP.b, {
+                                      display: cx
+                                    }, fx)
+                                  }), (0, Nx.jsxs)("form", {
                                     className: "DocsVoiceLineRow",
-                                    onSubmit: bb => {
-                                      bb.preventDefault(), sb(ib)
+                                    onSubmit: xx => {
+                                      xx.preventDefault(), qx(cx)
                                     },
-                                    children: [(0, Gb.jsx)("input", {
-                                      value: Qb,
+                                    children: [(0, Nx.jsx)("input", {
+                                      value: gx,
                                       "aria-label": "Line",
                                       placeholder: "Type a line to hear it",
-                                      onChange: bb => {
-                                        Vb(bb.target.value)
+                                      onChange: xx => {
+                                        Px(xx.target.value)
                                       }
-                                    }), (0, Gb.jsxs)("button", {
+                                    }), (0, Nx.jsxs)("button", {
                                       type: "submit",
                                       className: "DocsVoiceSpeakButton",
-                                      children: [(0, Gb.jsx)(kb, {
+                                      children: [(0, Nx.jsx)(Ix, {
                                         name: "play"
-                                      }), (0, Gb.jsx)("span", {
+                                      }), (0, Nx.jsx)("span", {
                                         children: "Speak"
                                       })]
                                     })]
-                                  }), (0, Gb.jsx)("div", {
+                                  }), (0, Nx.jsx)("div", {
                                     className: "DocsVoiceSamples",
-                                    children: qV.map((bb => (0, Gb.jsx)("button", {
+                                    children: MP.map((xx => (0, Nx.jsx)("button", {
                                       type: "button",
-                                      className: Hb()("DocsVariantChip", {
-                                        Active: Qb === bb
+                                      className: Ux()("DocsVariantChip", {
+                                        Active: gx === xx
                                       }),
                                       onClick: () => {
-                                        var Lb;
-                                        Vb(Lb = bb), sb({
-                                          ...ib,
-                                          line: Lb
+                                        var px;
+                                        Px(px = xx), qx({
+                                          ...cx,
+                                          line: px
                                         })
                                       },
-                                      children: bb
-                                    }, bb)))
-                                  }), (0, Gb.jsxs)("label", {
+                                      children: xx
+                                    }, xx)))
+                                  }), (0, Nx.jsxs)("label", {
                                     className: "DocsVoiceSpeaker",
-                                    children: [(0, Gb.jsx)("span", {
+                                    children: [(0, Nx.jsx)("span", {
                                       children: "Speaker"
-                                    }), (0, Gb.jsx)("input", {
-                                      value: Sb,
+                                    }), (0, Nx.jsx)("input", {
+                                      value: bx,
                                       placeholder: "No name",
-                                      onChange: bb => {
-                                        rb(bb.target.value)
+                                      onChange: xx => {
+                                        Fx(xx.target.value)
                                       }
                                     })]
                                   })]
-                                }), (0, Gb.jsx)(tV, {
-                                  synth: bb,
-                                  onChange: Qb => {
-                                    const Yb = {
-                                      ...bb,
-                                      ...Qb
+                                }), (0, Nx.jsx)(OP, {
+                                  synth: xx,
+                                  onChange: gx => {
+                                    const Zx = {
+                                      ...xx,
+                                      ...gx
                                     };
-                                    Lb(Yb);
-                                    const Vb = {
-                                        ...ib,
-                                        voice: Yb
+                                    px(Zx);
+                                    const Px = {
+                                        ...cx,
+                                        voice: Zx
                                       },
-                                      Hb = performance.now();
-                                    if (Hb - Xb.current >= DV) {
-                                      Xb.current = Hb, Tb();
-                                      const bb = (0, JV.h)(Vb).plan.blips[0];
-                                      bb && (Fb.current = ZV((0, PV.l)(Yb), [{
-                                        ...bb,
+                                      Ux = performance.now();
+                                    if (Ux - wx.current >= rP) {
+                                      wx.current = Ux, lx();
+                                      const xx = (0, CP.e)(Px).plan.blips[0];
+                                      xx && (sx.current = EP((0, LP.h)(Zx), [{
+                                        ...xx,
                                         atMs: 0
-                                      }], Ab))
+                                      }], kx))
                                     }
-                                    window.clearTimeout(wb.current), wb.current = window.setTimeout((() => {
-                                      sb(ab.current)
-                                    }), WV)
+                                    window.clearTimeout(ax.current), ax.current = window.setTimeout((() => {
+                                      qx(vx.current)
+                                    }), iP)
                                   }
                                 })]
-                              }), (0, Gb.jsx)(zb, {
-                                code: xb,
+                              }), (0, Nx.jsx)(nx, {
+                                code: hx,
                                 lang: "ts"
                               })]
                             })
                           }
-                          var vV = Qb(6900);
-                          const RV = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
-                            dV = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
-                            bH = [
-                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${dV}`, "g"), vV.p],
+                          var RP = gx(6914);
+                          const AP = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
+                            xU = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
+                            pU = [
+                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${xU}`, "g"), RP.l],
                               [/\bfunction\s+([A-Za-z_$][\w$]*)\s*\(/g],
-                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, vV.p]
+                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, RP.l]
                             ];
 
-                          function LH(bb) {
-                            return `${bb.pageId}#${bb.anchor}`
+                          function gU(xx) {
+                            return `${xx.pageId}#${xx.anchor}`
                           }
-                          let QH, YH, VH;
+                          let ZU, PU, UU;
 
-                          function HH(bb) {
-                            const Lb = (0, Pb.j)(bb),
-                              Qb = new Set;
-                            for (const [, , Yb] of Lb.matchAll(Pb.c)) {
-                              const bb = Yb.startsWith("#") ? ub(Yb) : null,
-                                Lb = bb ? LH({
-                                  pageId: bb.page.id,
-                                  anchor: bb.anchor
+                          function bU(xx) {
+                            const px = (0, ox.h)(xx),
+                              gx = new Set;
+                            for (const [, , Zx] of px.matchAll(ox.d)) {
+                              const xx = Zx.startsWith("#") ? Mx(Zx) : null,
+                                px = xx ? gU({
+                                  pageId: xx.page.id,
+                                  anchor: xx.anchor
                                 }) : null;
-                              null !== Lb && (QH || (QH = new Set(Ob.flatMap((bb => Kb(bb.layout) ? Cb(bb).sections.map((Lb => LH({
-                                pageId: bb.id,
-                                anchor: Lb.heading.anchor
-                              }))) : [])))), QH).has(Lb) && Qb.add(Lb)
+                              null !== px && (ZU || (ZU = new Set(Qx.flatMap((xx => Hx(xx.layout) ? Ox(xx).sections.map((px => gU({
+                                pageId: xx.id,
+                                anchor: px.heading.anchor
+                              }))) : [])))), ZU).has(px) && gx.add(px)
                             }
-                            for (const [, , Yb] of Lb.matchAll(RV)) {
-                              const bb = wL(Yb);
-                              bb && Qb.add(LH(bb))
+                            for (const [, , Zx] of px.matchAll(AP)) {
+                              const xx = ap(Zx);
+                              xx && gx.add(gU(xx))
                             }
-                            return Qb
+                            return gx
                           }
 
-                          function SH(bb, Lb) {
-                            const Qb = new Set,
-                              Yb = function(bb) {
-                                return bb.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
-                              }(bb);
-                            for (const [, Vb] of Yb.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) Qb.add(Vb);
-                            for (const [Vb, Hb] of bH)
-                              for (const [, bb] of(0, vV.i)(Yb, Vb, Hb)) Lb.has(bb) && Qb.add(bb);
-                            return Qb
+                          function FU(xx, px) {
+                            const gx = new Set,
+                              Zx = function(xx) {
+                                return xx.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
+                              }(xx);
+                            for (const [, Px] of Zx.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) gx.add(Px);
+                            for (const [Px, Ux] of pU)
+                              for (const [, xx] of(0, RP.e)(Zx, Px, Ux)) px.has(xx) && gx.add(xx);
+                            return gx
                           }
 
-                          function rH(bb, Lb, Qb, Yb) {
-                            const Vb = bb.get(Lb);
-                            Vb ? !Yb && Vb.some((bb => bb.pageId === Qb.pageId)) || Vb.push(Qb) : bb.set(Lb, [Qb])
+                          function fU(xx, px, gx, Zx) {
+                            const Px = xx.get(px);
+                            Px ? !Zx && Px.some((xx => xx.pageId === gx.pageId)) || Px.push(gx) : xx.set(px, [gx])
                           }
-                          const fH = /^[A-Za-z_$][\w$]*$/;
+                          const zU = /^[A-Za-z_$][\w$]*$/;
 
-                          function mH(bb) {
-                            return fH.test(bb.name) ? bb.name : "options"
-                          }
-
-                          function AH(bb, Lb) {
-                            const Qb = bb.params.map(mH).join(", ");
-                            return Lb ? `${bb.name} = (${Qb}) => {\n\t\n}` : `api.${bb.name}(${Qb})`
+                          function kU(xx) {
+                            return zU.test(xx.name) ? xx.name : "options"
                           }
 
-                          function FH(bb) {
+                          function sU(xx, px) {
+                            const gx = xx.params.map(kU).join(", ");
+                            return px ? `${xx.name} = (${gx}) => {\n\t\n}` : `api.${xx.name}(${gx})`
+                          }
+
+                          function aU(xx) {
                             let {
-                              method: Lb,
-                              isCallback: Qb
-                            } = bb;
-                            return (0, Gb.jsxs)("div", {
+                              method: px,
+                              isCallback: gx
+                            } = xx;
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsSignature",
-                              children: [(0, Gb.jsxs)("span", {
+                              children: [(0, Nx.jsxs)("span", {
                                 className: "DocsSignatureCode",
-                                children: [Qb ? (0, Gb.jsxs)(Gb.Fragment, {
-                                  children: [(0, Gb.jsx)("span", {
+                                children: [gx ? (0, Nx.jsxs)(Nx.Fragment, {
+                                  children: [(0, Nx.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: Lb.name
-                                  }), (0, Gb.jsx)("span", {
+                                    children: px.name
+                                  }), (0, Nx.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: " = ("
                                   })]
-                                }) : (0, Gb.jsxs)(Gb.Fragment, {
-                                  children: [(0, Gb.jsx)("span", {
+                                }) : (0, Nx.jsxs)(Nx.Fragment, {
+                                  children: [(0, Nx.jsx)("span", {
                                     className: "DocsSignatureObject",
                                     children: "api."
-                                  }), (0, Gb.jsx)("span", {
+                                  }), (0, Nx.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: Lb.name
-                                  }), (0, Gb.jsx)("span", {
+                                    children: px.name
+                                  }), (0, Nx.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: "("
                                   })]
-                                }), Lb.params.map(((bb, Qb) => (0, Gb.jsxs)(Yb.Fragment, {
-                                  children: [Qb > 0 && (0, Gb.jsx)("span", {
+                                }), px.params.map(((xx, gx) => (0, Nx.jsxs)(Zx.Fragment, {
+                                  children: [gx > 0 && (0, Nx.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: ", "
-                                  }), (0, Gb.jsx)("a", {
+                                  }), (0, Nx.jsx)("a", {
                                     className: "DocsSignatureParam",
-                                    href: `#${Lb.name}-${mH(bb)}`,
-                                    children: bb.name
+                                    href: `#${px.name}-${kU(xx)}`,
+                                    children: xx.name
                                   })]
-                                }, bb.name))), (0, Gb.jsx)("span", {
+                                }, xx.name))), (0, Nx.jsx)("span", {
                                   className: "DocsTypePunctuation",
-                                  children: Qb ? ") => " : ")"
-                                }), Qb && !Lb.returns && (0, Gb.jsx)("span", {
+                                  children: gx ? ") => " : ")"
+                                }), gx && !px.returns && (0, Nx.jsx)("span", {
                                   className: "DocsTypeKeyword",
                                   children: "void"
                                 })]
-                              }), Lb.returns && Lb.returns.type && (0, Gb.jsxs)("span", {
+                              }), px.returns && px.returns.type && (0, Nx.jsxs)("span", {
                                 className: "DocsSignatureReturns",
-                                children: [!Qb && (0, Gb.jsx)("span", {
+                                children: [!gx && (0, Nx.jsx)("span", {
                                   className: "DocsSignatureArrow",
                                   children: "\u2192"
-                                }), (0, Gb.jsx)(JL, {
-                                  type: Lb.returns.type
+                                }), (0, Nx.jsx)(Tp, {
+                                  type: px.returns.type
                                 })]
                               })]
                             })
                           }
 
-                          function wH(bb) {
+                          function wU(xx) {
                             let {
-                              title: Lb,
-                              references: Qb
-                            } = bb;
-                            const Vb = (0, Yb.useContext)(GL);
-                            return (0, Gb.jsxs)("div", {
+                              title: px,
+                              references: gx
+                            } = xx;
+                            const Px = (0, Zx.useContext)(Np);
+                            return (0, Nx.jsxs)("div", {
                               className: "DocsCardReferences",
-                              children: [(0, Gb.jsx)("span", {
+                              children: [(0, Nx.jsx)("span", {
                                 className: "DocsCardReferencesTitle",
-                                children: Lb
-                              }), Qb.map((bb => (0, Gb.jsx)(Sb.c, {
-                                to: yb(Vb, hb(bb.pageId), bb.anchor),
-                                children: bb.label
-                              }, `${bb.pageId}#${bb.anchor}`)))]
+                                children: px
+                              }), gx.map((xx => (0, Nx.jsx)(bx.d, {
+                                to: Sx(Px, Wx(xx.pageId), xx.anchor),
+                                children: xx.label
+                              }, `${xx.pageId}#${xx.anchor}`)))]
                             })
                           }
 
-                          function XH(bb) {
-                            var Lb, Qb;
+                          function NU(xx) {
+                            var px, gx;
                             let {
-                              pageId: Yb,
-                              anchor: Vb
-                            } = bb;
-                            const Hb = LH({
-                                pageId: Yb,
-                                anchor: Vb
+                              pageId: Zx,
+                              anchor: Px
+                            } = xx;
+                            const Ux = gU({
+                                pageId: Zx,
+                                anchor: Px
                               }),
-                              Sb = null !== (Lb = function() {
-                                if (!VH) {
-                                  VH = new Map;
-                                  const Yb = new Set(Ob.filter((bb => "callbacks" === bb.layout)).flatMap((bb => Cb(bb).sections.map((bb => bb.heading.text)))));
-                                  for (const Vb of Ob)
-                                    if ("article" === Vb.layout || "snippets" === Vb.layout)
-                                      for (const Hb of (0, Pb.x)(Cb(Vb)))
+                              bx = null !== (px = function() {
+                                if (!UU) {
+                                  UU = new Map;
+                                  const Zx = new Set(Qx.filter((xx => "callbacks" === xx.layout)).flatMap((xx => Ox(xx).sections.map((xx => xx.heading.text)))));
+                                  for (const Px of Qx)
+                                    if ("article" === Px.layout || "snippets" === Px.layout)
+                                      for (const Ux of (0, ox.s)(Ox(Px)))
                                         for (const {
-                                            code: Sb
+                                            code: bx
                                           }
-                                          of(0, Pb.l)(Hb.blocks))
-                                          for (const rb of SH(Sb, Yb)) {
-                                            const Yb = FL().get(rb);
-                                            if (Yb) {
-                                              var bb, Lb, Qb;
-                                              const Sb = {
-                                                pageId: Vb.id,
-                                                anchor: null !== (bb = null === (Lb = Hb.heading) || void 0 === Lb ? void 0 : Lb.anchor) && void 0 !== bb ? bb : "",
-                                                label: null !== (Qb = Vb.navTitle) && void 0 !== Qb ? Qb : Vb.title
+                                          of(0, ox.i)(Ux.blocks))
+                                          for (const Fx of FU(bx, Zx)) {
+                                            const Zx = sp().get(Fx);
+                                            if (Zx) {
+                                              var xx, px, gx;
+                                              const bx = {
+                                                pageId: Px.id,
+                                                anchor: null !== (xx = null === (px = Ux.heading) || void 0 === px ? void 0 : px.anchor) && void 0 !== xx ? xx : "",
+                                                label: null !== (gx = Px.navTitle) && void 0 !== gx ? gx : Px.title
                                               };
-                                              rH(VH, LH(Yb), Sb, !1)
+                                              fU(UU, gU(Zx), bx, !1)
                                             }
                                           }
                                 }
-                                return VH
-                              }().get(Hb)) && void 0 !== Lb ? Lb : [],
-                              rb = null !== (Qb = function() {
-                                if (!YH) {
-                                  YH = new Map;
-                                  const bb = hb("changelog");
-                                  for (const Lb of Cb(bb).sections) {
-                                    const Qb = new Set(Lb.blocks.flatMap((bb => [...HH(bb)])));
-                                    for (const Yb of Qb) {
-                                      const Qb = {
-                                        pageId: bb.id,
-                                        anchor: Lb.heading.anchor,
-                                        label: Lb.heading.text
+                                return UU
+                              }().get(Ux)) && void 0 !== px ? px : [],
+                              Fx = null !== (gx = function() {
+                                if (!PU) {
+                                  PU = new Map;
+                                  const xx = Wx("changelog");
+                                  for (const px of Ox(xx).sections) {
+                                    const gx = new Set(px.blocks.flatMap((xx => [...bU(xx)])));
+                                    for (const Zx of gx) {
+                                      const gx = {
+                                        pageId: xx.id,
+                                        anchor: px.heading.anchor,
+                                        label: px.heading.text
                                       };
-                                      rH(YH, Yb, Qb, !0)
+                                      fU(PU, Zx, gx, !0)
                                     }
                                   }
                                 }
-                                return YH
-                              }().get(Hb)) && void 0 !== Qb ? Qb : [];
-                            return 0 === Sb.length && 0 === rb.length ? null : (0, Gb.jsxs)("footer", {
+                                return PU
+                              }().get(Ux)) && void 0 !== gx ? gx : [];
+                            return 0 === bx.length && 0 === Fx.length ? null : (0, Nx.jsxs)("footer", {
                               className: "DocsCardFooter",
-                              children: [Sb.length > 0 && (0, Gb.jsx)(wH, {
+                              children: [bx.length > 0 && (0, Nx.jsx)(wU, {
                                 title: "Used in",
-                                references: Sb
-                              }), rb.length > 0 && (0, Gb.jsx)(wH, {
+                                references: bx
+                              }), Fx.length > 0 && (0, Nx.jsx)(wU, {
                                 title: "Changelog",
-                                references: rb
+                                references: Fx
                               })]
                             })
                           }
 
-                          function GH(bb) {
+                          function lU(xx) {
                             let {
-                              method: Lb,
-                              pageId: Qb,
-                              anchor: Yb,
-                              isCallback: Vb
-                            } = bb;
-                            const Hb = Vb ? void 0 : rL().get(Lb.name),
-                              Sb = Lb.description.length > 0 || null === Hb || void 0 === Hb || !Hb.description ? Lb.description : (0, Pb.C)(Hb.description);
-                            return (0, Gb.jsxs)("article", {
+                              method: px,
+                              pageId: gx,
+                              anchor: Zx,
+                              isCallback: Px
+                            } = xx;
+                            const Ux = Px ? void 0 : Fp().get(px.name),
+                              bx = px.description.length > 0 || null === Ux || void 0 === Ux || !Ux.description ? px.description : (0, ox.A)(Ux.description);
+                            return (0, Nx.jsxs)("article", {
                               className: "DocsCard DocsMethodCard",
-                              children: [(0, Gb.jsxs)("header", {
+                              children: [(0, Nx.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, Gb.jsx)(mQ, {
+                                children: [(0, Nx.jsx)(kg, {
                                   level: 2,
-                                  text: Lb.name,
-                                  anchor: Yb,
+                                  text: px.name,
+                                  anchor: Zx,
                                   className: "DocsCardTitle"
-                                }), (0, Gb.jsx)(lb, {
-                                  text: AH(Lb, Vb),
-                                  label: Vb ? "Copy handler" : "Copy call",
+                                }), (0, Nx.jsx)(dx, {
+                                  text: sU(px, Px),
+                                  label: Px ? "Copy handler" : "Copy call",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, Gb.jsx)(FH, {
-                                method: Lb,
-                                isCallback: Vb
-                              }), Hb && null !== Hb.deprecation && (0, Gb.jsxs)("aside", {
+                              }), (0, Nx.jsx)(aU, {
+                                method: px,
+                                isCallback: Px
+                              }), Ux && null !== Ux.deprecation && (0, Nx.jsxs)("aside", {
                                 className: "DocsCallout warning DocsDeprecation",
-                                children: [(0, Gb.jsx)("strong", {
+                                children: [(0, Nx.jsx)("strong", {
                                   children: "Deprecated"
-                                }), Hb.deprecation && (0, Gb.jsxs)(Gb.Fragment, {
-                                  children: [": ", (0, Gb.jsx)(zL, {
-                                    text: (rb = Hb.deprecation, (0, vV.y)(rb, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, vV.m)("`\\w"), (bb => {
-                                      let [Lb] = bb;
-                                      return FL().has(Lb) ? `\`${Lb}\`` : Lb
+                                }), Ux.deprecation && (0, Nx.jsxs)(Nx.Fragment, {
+                                  children: [": ", (0, Nx.jsx)(np, {
+                                    text: (Fx = Ux.deprecation, (0, RP.r)(Fx, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, RP.j)("`\\w"), (xx => {
+                                      let [px] = xx;
+                                      return sp().has(px) ? `\`${px}\`` : px
                                     })))
                                   })]
                                 })]
-                              }), Sb.length > 0 && (0, Gb.jsx)("div", {
+                              }), bx.length > 0 && (0, Nx.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, Gb.jsx)(XQ, {
-                                  blocks: Sb
+                                children: (0, Nx.jsx)(Ng, {
+                                  blocks: bx
                                 })
-                              }), Lb.params.length > 0 && (0, Gb.jsxs)("section", {
+                              }), px.params.length > 0 && (0, Nx.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, Gb.jsx)("h3", {
+                                children: [(0, Nx.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Parameters"
-                                }), (0, Gb.jsx)("dl", {
+                                }), (0, Nx.jsx)("dl", {
                                   className: "DocsParamList",
-                                  children: Lb.params.map((bb => (0, Gb.jsxs)("div", {
-                                    id: `${Lb.name}-${mH(bb)}`,
+                                  children: px.params.map((xx => (0, Nx.jsxs)("div", {
+                                    id: `${px.name}-${kU(xx)}`,
                                     className: "DocsParam",
-                                    children: [(0, Gb.jsxs)("dt", {
-                                      children: [(0, Gb.jsx)("code", {
+                                    children: [(0, Nx.jsxs)("dt", {
+                                      children: [(0, Nx.jsx)("code", {
                                         className: "DocsParamName",
-                                        children: bb.name
-                                      }), (0, Gb.jsx)(JL, {
-                                        type: bb.type
+                                        children: xx.name
+                                      }), (0, Nx.jsx)(Tp, {
+                                        type: xx.type
                                       })]
-                                    }), bb.description && (0, Gb.jsx)("dd", {
-                                      children: (0, Gb.jsx)(zL, {
-                                        text: bb.description
+                                    }), xx.description && (0, Nx.jsx)("dd", {
+                                      children: (0, Nx.jsx)(np, {
+                                        text: xx.description
                                       })
                                     })]
-                                  }, bb.name)))
+                                  }, xx.name)))
                                 })]
-                              }), Lb.returns && (Lb.returns.type || Lb.returns.description.length > 0) && (0, Gb.jsxs)("section", {
+                              }), px.returns && (px.returns.type || px.returns.description.length > 0) && (0, Nx.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, Gb.jsx)("h3", {
+                                children: [(0, Nx.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Returns"
-                                }), (0, Gb.jsxs)("div", {
+                                }), (0, Nx.jsxs)("div", {
                                   className: "DocsReturns",
-                                  children: [Lb.returns.type && (0, Gb.jsx)(JL, {
-                                    type: Lb.returns.type
-                                  }), Lb.returns.description.length > 0 && (0, Gb.jsx)("div", {
+                                  children: [px.returns.type && (0, Nx.jsx)(Tp, {
+                                    type: px.returns.type
+                                  }), px.returns.description.length > 0 && (0, Nx.jsx)("div", {
                                     className: "DocsProse",
-                                    children: (0, Gb.jsx)(XQ, {
-                                      blocks: Lb.returns.description
+                                    children: (0, Nx.jsx)(Ng, {
+                                      blocks: px.returns.description
                                     })
                                   })]
                                 })]
-                              }), (0, Gb.jsx)(XH, {
-                                pageId: Qb,
-                                anchor: Yb
+                              }), (0, Nx.jsx)(NU, {
+                                pageId: gx,
+                                anchor: Zx
                               })]
                             });
-                            var rb
+                            var Fx
                           }
 
-                          function TH(bb) {
-                            var Lb;
-                            return null !== bb.defaultValue && "undefined" !== bb.defaultValue ? bb.defaultValue : null !== (Lb = bb.example) && void 0 !== Lb ? Lb : "value"
+                          function IU(xx) {
+                            var px;
+                            return null !== xx.defaultValue && "undefined" !== xx.defaultValue ? xx.defaultValue : null !== (px = xx.example) && void 0 !== px ? px : "value"
                           }
 
-                          function kH(bb) {
+                          function cU(xx) {
                             let {
-                              setting: Lb,
-                              pageId: Qb,
-                              anchor: Yb,
-                              setterSnippet: Vb
-                            } = bb;
-                            const Hb = null === Lb.defaultValue ? null : aL(Lb.defaultValue);
-                            return (0, Gb.jsxs)("article", {
+                              setting: px,
+                              pageId: gx,
+                              anchor: Zx,
+                              setterSnippet: Px
+                            } = xx;
+                            const Ux = null === px.defaultValue ? null : vp(px.defaultValue);
+                            return (0, Nx.jsxs)("article", {
                               className: "DocsCard DocsSettingCard",
-                              children: [(0, Gb.jsxs)("header", {
+                              children: [(0, Nx.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, Gb.jsx)(mQ, {
+                                children: [(0, Nx.jsx)(kg, {
                                   level: 2,
-                                  text: Lb.name,
-                                  anchor: Yb,
+                                  text: px.name,
+                                  anchor: Zx,
                                   className: "DocsCardTitle"
-                                }), (0, Gb.jsx)(lb, {
-                                  text: Vb(Lb.name, TH(Lb)),
+                                }), (0, Nx.jsx)(dx, {
+                                  text: Px(px.name, IU(px)),
                                   label: "Copy setter",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, Gb.jsxs)("dl", {
+                              }), (0, Nx.jsxs)("dl", {
                                 className: "DocsSettingFacts",
-                                children: [(0, Gb.jsxs)("div", {
-                                  children: [(0, Gb.jsx)("dt", {
+                                children: [(0, Nx.jsxs)("div", {
+                                  children: [(0, Nx.jsx)("dt", {
                                     children: "Type"
-                                  }), (0, Gb.jsx)("dd", {
-                                    children: (0, Gb.jsx)(JL, {
-                                      type: Lb.type
+                                  }), (0, Nx.jsx)("dd", {
+                                    children: (0, Nx.jsx)(Tp, {
+                                      type: px.type
                                     })
                                   })]
-                                }), null !== Lb.defaultValue && (0, Gb.jsxs)("div", {
-                                  children: [(0, Gb.jsx)("dt", {
+                                }), null !== px.defaultValue && (0, Nx.jsxs)("div", {
+                                  children: [(0, Nx.jsx)("dt", {
                                     children: "Default"
-                                  }), (0, Gb.jsx)("dd", {
-                                    children: (0, Gb.jsxs)("code", {
+                                  }), (0, Nx.jsx)("dd", {
+                                    children: (0, Nx.jsxs)("code", {
                                       className: "DocsInlineCode DocsDefaultValue",
-                                      children: [Hb && (0, Gb.jsx)(lL, {
-                                        colour: Hb
-                                      }), Lb.defaultValue]
+                                      children: [Ux && (0, Nx.jsx)(dp, {
+                                        colour: Ux
+                                      }), px.defaultValue]
                                     })
                                   })]
-                                }), null !== Lb.example && (0, Gb.jsxs)("div", {
-                                  children: [(0, Gb.jsx)("dt", {
+                                }), null !== px.example && (0, Nx.jsxs)("div", {
+                                  children: [(0, Nx.jsx)("dt", {
                                     children: "Example"
-                                  }), (0, Gb.jsx)("dd", {
-                                    children: (0, Gb.jsx)("code", {
+                                  }), (0, Nx.jsx)("dd", {
+                                    children: (0, Nx.jsx)("code", {
                                       className: "DocsInlineCode",
-                                      children: Lb.example
+                                      children: px.example
                                     })
                                   })]
                                 })]
-                              }), Lb.description.length > 0 && (0, Gb.jsx)("div", {
+                              }), px.description.length > 0 && (0, Nx.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, Gb.jsx)(XQ, {
-                                  blocks: Lb.description
+                                children: (0, Nx.jsx)(Ng, {
+                                  blocks: px.description
                                 })
-                              }), (0, Gb.jsx)(XH, {
-                                pageId: Qb,
-                                anchor: Yb
+                              }), (0, Nx.jsx)(NU, {
+                                pageId: gx,
+                                anchor: Zx
                               })]
                             })
                           }
 
-                          function iH(bb) {
+                          function vU(xx) {
                             let {
-                              section: Lb
-                            } = bb;
-                            return (0, Gb.jsxs)("article", {
+                              section: px
+                            } = xx;
+                            return (0, Nx.jsxs)("article", {
                               className: "DocsCard DocsSnippetCard",
-                              children: [(0, Gb.jsx)(mQ, {
+                              children: [(0, Nx.jsx)(kg, {
                                 level: 2,
-                                text: Lb.heading.text,
-                                anchor: Lb.heading.anchor,
+                                text: px.heading.text,
+                                anchor: px.heading.anchor,
                                 className: "DocsCardTitle"
-                              }), (0, Gb.jsx)("div", {
+                              }), (0, Nx.jsx)("div", {
                                 className: "DocsProse",
-                                children: (0, Gb.jsx)(XQ, {
-                                  blocks: Lb.blocks
+                                children: (0, Nx.jsx)(Ng, {
+                                  blocks: px.blocks
                                 })
                               })]
                             })
                           }
 
-                          function aH(bb) {
+                          function dU(xx) {
                             let {
-                              section: Lb
-                            } = bb;
-                            return (0, Gb.jsxs)("section", {
+                              section: px
+                            } = xx;
+                            return (0, Nx.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, Gb.jsx)(mQ, {
-                                level: Lb.heading.level,
-                                text: Lb.heading.text,
-                                anchor: Lb.heading.anchor
-                              }), (0, Gb.jsx)(XQ, {
-                                blocks: Lb.blocks
+                              children: [(0, Nx.jsx)(kg, {
+                                level: px.heading.level,
+                                text: px.heading.text,
+                                anchor: px.heading.anchor
+                              }), (0, Nx.jsx)(Ng, {
+                                blocks: px.blocks
                               })]
                             })
                           }
-                          const lH = {
+                          const YU = {
                             methods: "methods",
                             callbacks: "callbacks",
                             settings: "settings",
@@ -4850,337 +4850,337 @@ export const modules = {
                             article: "sections"
                           };
 
-                          function NH(bb) {
+                          function qU(xx) {
                             let {
-                              page: Lb,
-                              section: Qb
-                            } = bb;
-                            if ("methods" === Lb.layout || "callbacks" === Lb.layout) return (0, Gb.jsx)(GH, {
-                              method: zQ(Qb),
-                              pageId: Lb.id,
-                              anchor: Qb.heading.anchor,
-                              isCallback: "callbacks" === Lb.layout
+                              page: px,
+                              section: gx
+                            } = xx;
+                            if ("methods" === px.layout || "callbacks" === px.layout) return (0, Nx.jsx)(lU, {
+                              method: og(gx),
+                              pageId: px.id,
+                              anchor: gx.heading.anchor,
+                              isCallback: "callbacks" === px.layout
                             });
-                            if ("settings" === Lb.layout) {
-                              const bb = function(bb) {
-                                const Lb = {
-                                  name: bb.heading.text,
+                            if ("settings" === px.layout) {
+                              const xx = function(xx) {
+                                const px = {
+                                  name: xx.heading.text,
                                   type: "",
                                   defaultValue: null,
                                   example: null,
                                   description: []
                                 };
-                                for (const Yb of bb.blocks) {
-                                  var Qb;
-                                  if (xQ(Yb)) continue;
-                                  const bb = "paragraph" === Yb.kind ? Yb.text.match(PQ) : null;
-                                  if (!bb) {
-                                    Lb.description.push(Yb);
+                                for (const Zx of xx.blocks) {
+                                  var gx;
+                                  if (ng(Zx)) continue;
+                                  const xx = "paragraph" === Zx.kind ? Zx.text.match(Lg) : null;
+                                  if (!xx) {
+                                    px.description.push(Zx);
                                     continue
                                   }
-                                  const Vb = null !== (Qb = sQ(bb[2])) && void 0 !== Qb ? Qb : bb[2];
-                                  "Type" === bb[1] ? Lb.type = Vb : "Default" === bb[1] ? Lb.defaultValue = Vb : "" !== Vb && (Lb.example = Vb)
+                                  const Px = null !== (gx = hg(xx[2])) && void 0 !== gx ? gx : xx[2];
+                                  "Type" === xx[1] ? px.type = Px : "Default" === xx[1] ? px.defaultValue = Px : "" !== Px && (px.example = Px)
                                 }
-                                return Lb.type ? Lb : null
-                              }(Qb);
-                              if (bb) return (0, Gb.jsx)(kH, {
-                                setting: bb,
-                                pageId: Lb.id,
-                                anchor: Qb.heading.anchor,
-                                setterSnippet: Lb.setterSnippet
+                                return px.type ? px : null
+                              }(gx);
+                              if (xx) return (0, Nx.jsx)(cU, {
+                                setting: xx,
+                                pageId: px.id,
+                                anchor: gx.heading.anchor,
+                                setterSnippet: px.setterSnippet
                               })
                             }
-                            return "snippets" === Lb.layout ? (0, Gb.jsx)(iH, {
-                              section: Qb
-                            }) : "changelog" === Lb.layout ? (0, Gb.jsxs)("section", {
+                            return "snippets" === px.layout ? (0, Nx.jsx)(vU, {
+                              section: gx
+                            }) : "changelog" === px.layout ? (0, Nx.jsxs)("section", {
                               className: "DocsChangelogEntry",
-                              children: [(0, Gb.jsx)("div", {
+                              children: [(0, Nx.jsx)("div", {
                                 className: "DocsChangelogDate",
-                                children: (0, Gb.jsx)(mQ, {
+                                children: (0, Nx.jsx)(kg, {
                                   level: 2,
-                                  text: Qb.heading.text,
-                                  anchor: Qb.heading.anchor
+                                  text: gx.heading.text,
+                                  anchor: gx.heading.anchor
                                 })
-                              }), (0, Gb.jsx)("div", {
+                              }), (0, Nx.jsx)("div", {
                                 className: "DocsProse DocsChangelogBody",
-                                children: (0, Gb.jsx)(XQ, {
-                                  blocks: gQ(Qb.blocks)
+                                children: (0, Nx.jsx)(Ng, {
+                                  blocks: Tg(gx.blocks)
                                 })
                               })]
-                            }) : Lb.gallery ? (0, Gb.jsxs)("section", {
+                            }) : px.gallery ? (0, Nx.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, Gb.jsx)(mQ, {
-                                level: Qb.heading.level,
-                                text: Qb.heading.text,
-                                anchor: Qb.heading.anchor
-                              }), (0, Gb.jsx)(JY, {
-                                kind: Lb.gallery,
-                                content: Cb(Lb),
-                                blocks: Qb.blocks
+                              children: [(0, Nx.jsx)(kg, {
+                                level: gx.heading.level,
+                                text: gx.heading.text,
+                                anchor: gx.heading.anchor
+                              }), (0, Nx.jsx)(CZ, {
+                                kind: px.gallery,
+                                content: Ox(px),
+                                blocks: gx.blocks
                               })]
-                            }) : (0, Gb.jsx)(aH, {
-                              section: Qb
+                            }) : (0, Nx.jsx)(dU, {
+                              section: gx
                             })
                           }
 
-                          function sH(bb) {
+                          function hU(xx) {
                             let {
-                              page: Lb,
-                              onTocChange: Qb
-                            } = bb;
-                            const Vb = Cb(Lb),
-                              [Hb, Sb] = (0, Yb.useState)(""),
-                              rb = "article" !== Lb.layout,
-                              fb = kQ(Lb.gallery) ? Lb.gallery : null,
-                              mb = null !== fb,
-                              Ab = Hb.trim().toLowerCase(),
-                              Fb = (0, Yb.useRef)(null),
-                              wb = (0, Yb.useCallback)((bb => {
-                                var Lb;
-                                null === (Lb = Fb.current) || void 0 === Lb || Lb.preview(bb)
+                              page: px,
+                              onTocChange: gx
+                            } = xx;
+                            const Px = Ox(px),
+                              [Ux, bx] = (0, Zx.useState)(""),
+                              Fx = "article" !== px.layout,
+                              fx = cg(px.gallery) ? px.gallery : null,
+                              zx = null !== fx,
+                              kx = Ux.trim().toLowerCase(),
+                              sx = (0, Zx.useRef)(null),
+                              ax = (0, Zx.useCallback)((xx => {
+                                var px;
+                                null === (px = sx.current) || void 0 === px || px.preview(xx)
                               }), []),
-                              Xb = (0, Yb.useMemo)((() => {
-                                if (!Lb.hasParticlePlayground) return [];
-                                const bb = pQ(Vb.intro).find((bb => "names" === bb.kind && !bb.names.some((bb => null !== tQ(bb.name)))));
-                                return "names" === (null === bb || void 0 === bb ? void 0 : bb.kind) ? bb.names.map((bb => bb.name)) : []
-                              }), [Lb, Vb]),
-                              Tb = (0, Yb.useMemo)((() => {
-                                if (!Lb.hasTextPlayground) return [];
-                                const bb = Vb.sections.flatMap((bb => bb.blocks.flatMap((bb => {
-                                  var Lb;
-                                  return (null !== (Lb = KQ(bb)) && void 0 !== Lb ? Lb : []).flatMap((bb => tL(bb.name) ? [bb.name] : []))
+                              wx = (0, Zx.useMemo)((() => {
+                                if (!px.hasParticlePlayground) return [];
+                                const xx = eg(Px.intro).find((xx => "names" === xx.kind && !xx.names.some((xx => null !== Og(xx.name)))));
+                                return "names" === (null === xx || void 0 === xx ? void 0 : xx.kind) ? xx.names.map((xx => xx.name)) : []
+                              }), [px, Px]),
+                              lx = (0, Zx.useMemo)((() => {
+                                if (!px.hasTextPlayground) return [];
+                                const xx = Px.sections.flatMap((xx => xx.blocks.flatMap((xx => {
+                                  var px;
+                                  return (null !== (px = Bg(xx)) && void 0 !== px ? px : []).flatMap((xx => tp(xx.name) ? [xx.name] : []))
                                 }))));
-                                return [...new Set(bb)]
-                              }), [Lb, Vb]),
-                              kb = (0, Yb.useMemo)((() => Ab ? Vb.sections.filter((bb => function(bb, Lb) {
-                                return !!bb.heading.text.toLowerCase().includes(Lb) || bb.blocks.some((bb => (0, Pb.j)(bb).toLowerCase().includes(Lb)))
-                              }(bb, Ab))) : Vb.sections), [Vb, Ab]),
-                              ib = (0, Yb.useMemo)((() => function(bb, Lb) {
-                                return "article" !== bb.layout ? Lb.map((bb => ({
-                                  anchor: bb.heading.anchor,
-                                  text: bb.heading.text,
+                                return [...new Set(xx)]
+                              }), [px, Px]),
+                              Ix = (0, Zx.useMemo)((() => kx ? Px.sections.filter((xx => function(xx, px) {
+                                return !!xx.heading.text.toLowerCase().includes(px) || xx.blocks.some((xx => (0, ox.h)(xx).toLowerCase().includes(px)))
+                              }(xx, kx))) : Px.sections), [Px, kx]),
+                              cx = (0, Zx.useMemo)((() => function(xx, px) {
+                                return "article" !== xx.layout ? px.map((xx => ({
+                                  anchor: xx.heading.anchor,
+                                  text: xx.heading.text,
                                   level: 2
-                                }))) : Lb.flatMap((bb => {
-                                  const Lb = bb.blocks.flatMap((bb => "heading" === bb.kind && 3 === bb.level ? [{
-                                    anchor: bb.anchor,
-                                    text: bb.text,
+                                }))) : px.flatMap((xx => {
+                                  const px = xx.blocks.flatMap((xx => "heading" === xx.kind && 3 === xx.level ? [{
+                                    anchor: xx.anchor,
+                                    text: xx.text,
                                     level: 3
                                   }] : []));
                                   return [{
-                                    anchor: bb.heading.anchor,
-                                    text: bb.heading.text,
+                                    anchor: xx.heading.anchor,
+                                    text: xx.heading.text,
                                     level: 2
-                                  }, ...Lb]
+                                  }, ...px]
                                 }))
-                              }(Lb, kb)), [Lb, kb]);
-                            return (0, Yb.useEffect)((() => {
-                              Qb(ib)
-                            }), [ib, Qb]), (0, Gb.jsxs)("article", {
+                              }(px, Ix)), [px, Ix]);
+                            return (0, Zx.useEffect)((() => {
+                              gx(cx)
+                            }), [cx, gx]), (0, Nx.jsxs)("article", {
                               className: "DocsPage",
-                              children: [(0, Gb.jsxs)("header", {
+                              children: [(0, Nx.jsxs)("header", {
                                 className: "DocsPageHeader",
-                                children: [(0, Gb.jsx)("h1", {
+                                children: [(0, Nx.jsx)("h1", {
                                   className: "DocsPageTitle",
-                                  children: Vb.title || Lb.title
-                                }), (0, Gb.jsx)("p", {
+                                  children: Px.title || px.title
+                                }), (0, Nx.jsx)("p", {
                                   className: "DocsPageSummary",
-                                  children: Lb.summary
-                                }), (0, Gb.jsx)(ZY, {
-                                  page: Lb
-                                }), rb && (0, Gb.jsx)("div", {
+                                  children: px.summary
+                                }), (0, Nx.jsx)(EZ, {
+                                  page: px
+                                }), Fx && (0, Nx.jsx)("div", {
                                   className: "DocsPageStats",
-                                  children: (0, Gb.jsxs)("span", {
-                                    children: [(0, Gb.jsx)("strong", {
-                                      children: Vb.sections.length
-                                    }), " ", lH[Lb.layout]]
+                                  children: (0, Nx.jsxs)("span", {
+                                    children: [(0, Nx.jsx)("strong", {
+                                      children: Px.sections.length
+                                    }), " ", YU[px.layout]]
                                   })
                                 })]
-                              }), "" === Lb.slug && (0, Gb.jsx)(KY, {}), fb && (0, Gb.jsx)(jY, {
-                                kind: fb
-                              }, fb), Lb.hasParticlePlayground && (0, Gb.jsx)(rV, {
-                                ref: Fb,
-                                textures: Xb
-                              }), !mb && Vb.intro.length > 0 && (0, Gb.jsx)("div", {
+                              }), "" === px.slug && (0, Nx.jsx)(BZ, {}), fx && (0, Nx.jsx)(DZ, {
+                                kind: fx
+                              }, fx), px.hasParticlePlayground && (0, Nx.jsx)(fP, {
+                                ref: sx,
+                                textures: wx
+                              }), !zx && Px.intro.length > 0 && (0, Nx.jsx)("div", {
                                 className: "DocsProse DocsPageIntro",
-                                children: Lb.gallery ? (0, Gb.jsx)(iY.Provider, {
-                                  value: Lb.hasParticlePlayground ? wb : null,
-                                  children: (0, Gb.jsx)(JY, {
-                                    kind: Lb.gallery,
-                                    content: Vb,
-                                    blocks: Vb.intro
+                                children: px.gallery ? (0, Nx.jsx)(vZ.Provider, {
+                                  value: px.hasParticlePlayground ? ax : null,
+                                  children: (0, Nx.jsx)(CZ, {
+                                    kind: px.gallery,
+                                    content: Px,
+                                    blocks: Px.intro
                                   })
-                                }) : (0, Gb.jsx)(XQ, {
-                                  blocks: gQ(Vb.intro)
+                                }) : (0, Nx.jsx)(Ng, {
+                                  blocks: Tg(Px.intro)
                                 })
-                              }), Lb.hasTextPlayground && (0, Gb.jsx)(zV, {
-                                fontAwesomeIcons: Tb
-                              }), Lb.hasVoicePlayground && (0, Gb.jsx)(nV, {}), Lb.childPageIds && (0, Gb.jsx)(KY, {
-                                cards: Lb.childPageIds.map((bb => ({
-                                  pageId: bb
+                              }), px.hasTextPlayground && (0, Nx.jsx)(oP, {
+                                fontAwesomeIcons: lx
+                              }), px.hasVoicePlayground && (0, Nx.jsx)(jP, {}), px.childPageIds && (0, Nx.jsx)(BZ, {
+                                cards: px.childPageIds.map((xx => ({
+                                  pageId: xx
                                 }))),
-                                label: Lb.title
-                              }), rb && (0, Gb.jsx)(lQ, {
+                                label: px.title
+                              }), Fx && (0, Nx.jsx)(Yg, {
                                 className: "DocsFilterBar",
-                                value: Hb,
-                                placeholder: `Filter ${Vb.sections.length} ${lH[Lb.layout]}\u2026`,
-                                label: `Filter ${lH[Lb.layout]}`,
-                                onChange: Sb,
-                                count: Ab ? {
-                                  visible: kb.length,
-                                  total: Vb.sections.length
+                                value: Ux,
+                                placeholder: `Filter ${Px.sections.length} ${YU[px.layout]}\u2026`,
+                                label: `Filter ${YU[px.layout]}`,
+                                onChange: bx,
+                                count: kx ? {
+                                  visible: Ix.length,
+                                  total: Px.sections.length
                                 } : null
-                              }), !mb && (0, Gb.jsxs)("div", {
-                                className: `DocsSections Layout-${Lb.layout}`,
-                                children: [kb.map((bb => (0, Gb.jsx)(NH, {
-                                  page: Lb,
-                                  section: bb
-                                }, bb.heading.anchor))), 0 === kb.length && (0, Gb.jsxs)("p", {
+                              }), !zx && (0, Nx.jsxs)("div", {
+                                className: `DocsSections Layout-${px.layout}`,
+                                children: [Ix.map((xx => (0, Nx.jsx)(qU, {
+                                  page: px,
+                                  section: xx
+                                }, xx.heading.anchor))), 0 === Ix.length && (0, Nx.jsxs)("p", {
                                   className: "DocsEmpty",
-                                  children: ["No ", lH[Lb.layout], " match \u201c", Hb, "\u201d."]
+                                  children: ["No ", YU[px.layout], " match \u201c", Ux, "\u201d."]
                                 })]
                               })]
                             })
                           }
-                          const xH = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
+                          const nU = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
 
-                          function zH(bb) {
+                          function oU(xx) {
                             let {
-                              entry: Lb,
-                              isActive: Qb,
-                              onNavigate: Yb,
-                              label: Vb,
-                              children: Sb
-                            } = bb;
-                            return (0, Gb.jsx)("a", {
-                              href: `#${Lb.anchor}`,
-                              "aria-label": Vb,
-                              className: Hb()(`Level${Lb.level}`, {
-                                Active: Qb
+                              entry: px,
+                              isActive: gx,
+                              onNavigate: Zx,
+                              label: Px,
+                              children: bx
+                            } = xx;
+                            return (0, Nx.jsx)("a", {
+                              href: `#${px.anchor}`,
+                              "aria-label": Px,
+                              className: Ux()(`Level${px.level}`, {
+                                Active: gx
                               }),
-                              "aria-current": Qb ? "location" : void 0,
-                              onClick: bb => {
-                                bb.preventDefault(), Yb(Lb.anchor)
+                              "aria-current": gx ? "location" : void 0,
+                              onClick: xx => {
+                                xx.preventDefault(), Zx(px.anchor)
                               },
-                              children: Sb
+                              children: bx
                             })
                           }
 
-                          function PH(bb) {
+                          function LU(xx) {
                             let {
-                              toc: Lb,
-                              activeAnchor: Qb,
-                              onNavigate: Vb
-                            } = bb;
-                            const Sb = Math.max(0, Lb.findIndex((bb => bb.anchor === Qb))),
-                              rb = (0, Yb.useRef)(null),
-                              fb = (0, Yb.useRef)(!1);
-                            (0, Yb.useEffect)((() => {
-                              var bb, Qb;
-                              const Yb = null === (bb = rb.current) || void 0 === bb ? void 0 : bb.closest(".DocsToc"),
-                                Vb = null === (Qb = rb.current) || void 0 === Qb ? void 0 : Qb.querySelector(".DocsTimelineNotch.Active");
-                              if (!Yb || !Vb) return;
-                              let Hb = 0;
-                              if (Sb === Lb.length - 1) Hb = Yb.scrollHeight;
-                              else if (Sb > 0) {
-                                const bb = Yb.getBoundingClientRect(),
-                                  Lb = Vb.getBoundingClientRect();
-                                Hb = Yb.scrollTop + Lb.top + Lb.height / 2 - (bb.top + Yb.clientHeight / 2)
+                              toc: px,
+                              activeAnchor: gx,
+                              onNavigate: Px
+                            } = xx;
+                            const bx = Math.max(0, px.findIndex((xx => xx.anchor === gx))),
+                              Fx = (0, Zx.useRef)(null),
+                              fx = (0, Zx.useRef)(!1);
+                            (0, Zx.useEffect)((() => {
+                              var xx, gx;
+                              const Zx = null === (xx = Fx.current) || void 0 === xx ? void 0 : xx.closest(".DocsToc"),
+                                Px = null === (gx = Fx.current) || void 0 === gx ? void 0 : gx.querySelector(".DocsTimelineNotch.Active");
+                              if (!Zx || !Px) return;
+                              let Ux = 0;
+                              if (bx === px.length - 1) Ux = Zx.scrollHeight;
+                              else if (bx > 0) {
+                                const xx = Zx.getBoundingClientRect(),
+                                  px = Px.getBoundingClientRect();
+                                Ux = Zx.scrollTop + px.top + px.height / 2 - (xx.top + Zx.clientHeight / 2)
                               }
-                              Yb.scrollTo({
-                                top: Hb,
-                                behavior: fb.current ? "smooth" : "auto"
-                              }), fb.current = !0
-                            }), [Sb, Lb.length]);
-                            const mb = [];
-                            return Lb.forEach(((bb, Lb) => {
-                              var Qb, Yb, Vb;
-                              const Hb = function(bb) {
-                                  const Lb = bb.trim().match(xH);
-                                  return Lb ? {
-                                    day: Lb[1],
-                                    month: `${Lb[2]} ${Lb[3]}`
+                              Zx.scrollTo({
+                                top: Ux,
+                                behavior: fx.current ? "smooth" : "auto"
+                              }), fx.current = !0
+                            }), [bx, px.length]);
+                            const zx = [];
+                            return px.forEach(((xx, px) => {
+                              var gx, Zx, Px;
+                              const Ux = function(xx) {
+                                  const px = xx.trim().match(nU);
+                                  return px ? {
+                                    day: px[1],
+                                    month: `${px[2]} ${px[3]}`
                                   } : null
-                                }(bb.text),
-                                Sb = null !== (Qb = null === Hb || void 0 === Hb ? void 0 : Hb.month) && void 0 !== Qb ? Qb : null;
-                              null !== Sb && (null === (Yb = mb.at(-1)) || void 0 === Yb ? void 0 : Yb.month) === Sb || mb.push({
-                                month: Sb,
+                                }(xx.text),
+                                bx = null !== (gx = null === Ux || void 0 === Ux ? void 0 : Ux.month) && void 0 !== gx ? gx : null;
+                              null !== bx && (null === (Zx = zx.at(-1)) || void 0 === Zx ? void 0 : Zx.month) === bx || zx.push({
+                                month: bx,
                                 entries: []
-                              }), mb.at(-1).entries.push({
-                                entry: bb,
-                                day: null !== (Vb = null === Hb || void 0 === Hb ? void 0 : Hb.day) && void 0 !== Vb ? Vb : null,
-                                index: Lb
+                              }), zx.at(-1).entries.push({
+                                entry: xx,
+                                day: null !== (Px = null === Ux || void 0 === Ux ? void 0 : Ux.day) && void 0 !== Px ? Px : null,
+                                index: px
                               })
-                            })), (0, Gb.jsx)("ol", {
-                              ref: rb,
+                            })), (0, Nx.jsx)("ol", {
+                              ref: Fx,
                               className: "DocsTimeline",
-                              children: mb.map((bb => {
+                              children: zx.map((xx => {
                                 let {
-                                  month: Lb,
-                                  entries: Qb
-                                } = bb;
-                                return (0, Gb.jsxs)("li", {
+                                  month: px,
+                                  entries: gx
+                                } = xx;
+                                return (0, Nx.jsxs)("li", {
                                   className: "DocsTimelineMonth",
-                                  children: [Lb && (0, Gb.jsx)("span", {
+                                  children: [px && (0, Nx.jsx)("span", {
                                     className: "DocsTimelineMonthName",
-                                    children: Lb
-                                  }), (0, Gb.jsx)("ol", {
-                                    children: Qb.map((bb => {
+                                    children: px
+                                  }), (0, Nx.jsx)("ol", {
+                                    children: gx.map((xx => {
                                       let {
-                                        entry: Lb,
-                                        day: Qb,
-                                        index: Yb
-                                      } = bb;
-                                      return (0, Gb.jsx)("li", {
-                                        className: Hb()("DocsTimelineNotch", {
-                                          Passed: Yb < Sb,
-                                          Active: Yb === Sb
+                                        entry: px,
+                                        day: gx,
+                                        index: Zx
+                                      } = xx;
+                                      return (0, Nx.jsx)("li", {
+                                        className: Ux()("DocsTimelineNotch", {
+                                          Passed: Zx < bx,
+                                          Active: Zx === bx
                                         }),
-                                        children: (0, Gb.jsx)(zH, {
-                                          entry: Lb,
-                                          isActive: Yb === Sb,
-                                          onNavigate: Vb,
-                                          label: Lb.text,
-                                          children: (0, Gb.jsx)("span", {
+                                        children: (0, Nx.jsx)(oU, {
+                                          entry: px,
+                                          isActive: Zx === bx,
+                                          onNavigate: Px,
+                                          label: px.text,
+                                          children: (0, Nx.jsx)("span", {
                                             className: "DocsTimelineDay",
-                                            children: null !== Qb && void 0 !== Qb ? Qb : Lb.text
+                                            children: null !== gx && void 0 !== gx ? gx : px.text
                                           })
                                         })
-                                      }, Lb.anchor)
+                                      }, px.anchor)
                                     }))
                                   })]
-                                }, Qb[0].entry.anchor)
+                                }, gx[0].entry.anchor)
                               }))
                             })
                           }
 
-                          function gH(bb) {
+                          function TU(xx) {
                             let {
-                              isChangelog: Lb,
-                              toc: Qb,
-                              activeAnchor: Yb,
-                              onNavigate: Vb
-                            } = bb;
-                            return 0 === Qb.length ? null : (0, Gb.jsxs)(Gb.Fragment, {
-                              children: [(0, Gb.jsx)("div", {
+                              isChangelog: px,
+                              toc: gx,
+                              activeAnchor: Zx,
+                              onNavigate: Px
+                            } = xx;
+                            return 0 === gx.length ? null : (0, Nx.jsxs)(Nx.Fragment, {
+                              children: [(0, Nx.jsx)("div", {
                                 className: "DocsTocTitle",
-                                children: Lb ? "Updates" : "On this page"
-                              }), Lb ? (0, Gb.jsx)(PH, {
-                                toc: Qb,
-                                activeAnchor: Yb,
-                                onNavigate: Vb
-                              }) : (0, Gb.jsx)("ul", {
-                                children: Qb.map((bb => (0, Gb.jsx)("li", {
-                                  children: (0, Gb.jsx)(zH, {
-                                    entry: bb,
-                                    isActive: bb.anchor === Yb,
-                                    onNavigate: Vb,
-                                    children: bb.text.replace(/`/g, "")
+                                children: px ? "Updates" : "On this page"
+                              }), px ? (0, Nx.jsx)(LU, {
+                                toc: gx,
+                                activeAnchor: Zx,
+                                onNavigate: Px
+                              }) : (0, Nx.jsx)("ul", {
+                                children: gx.map((xx => (0, Nx.jsx)("li", {
+                                  children: (0, Nx.jsx)(oU, {
+                                    entry: xx,
+                                    isActive: xx.anchor === Zx,
+                                    onNavigate: Px,
+                                    children: xx.text.replace(/`/g, "")
                                   })
-                                }, bb.anchor)))
+                                }, xx.anchor)))
                               })]
                             })
                           }
-                          const JH = {
+                          const CU = {
                               methods: "Method",
                               callbacks: "Callback",
                               settings: "Setting",
@@ -5188,7 +5188,7 @@ export const modules = {
                               snippets: "Snippet",
                               article: "Section"
                             },
-                            eH = {
+                            HU = {
                               icons: "Icon",
                               particles: "Particle",
                               sounds: "Sound",
@@ -5196,862 +5196,862 @@ export const modules = {
                               blocks: "Block",
                               items: "Item"
                             },
-                            KH = 20,
-                            pH = 10,
-                            MH = 40,
-                            oH = 120;
-                          let jH;
+                            BU = 20,
+                            eU = 10,
+                            XU = 40,
+                            yU = 120;
+                          let DU;
 
-                          function IH(bb) {
-                            const Lb = bb.gallery;
-                            if (!Lb) return [];
-                            if (kQ(Lb)) return function(bb) {
-                              return aQ(bb).entries.map((bb => bb.name))
-                            }(Lb).map((Qb => ({
-                              page: bb,
-                              anchor: oQ(Lb, Qb),
-                              title: Qb,
-                              kind: eH[Lb],
+                          function JU(xx) {
+                            const px = xx.gallery;
+                            if (!px) return [];
+                            if (cg(px)) return function(xx) {
+                              return dg(xx).entries.map((xx => xx.name))
+                            }(px).map((gx => ({
+                              page: xx,
+                              anchor: yg(px, gx),
+                              title: gx,
+                              kind: HU[px],
                               text: "",
-                              listedUnder: bb.title
+                              listedUnder: xx.title
                             })));
-                            const Qb = Cb(bb);
-                            return (0, Pb.x)(Qb).flatMap((Yb => {
-                              const Vb = Yb.heading ? `${bb.title} \u203a ${Yb.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : bb.title;
-                              return IQ(Lb, Qb, Yb.blocks).flatMap((Qb => "names" !== Qb.kind ? [] : Qb.names.map((Yb => {
-                                const Hb = Qb.isSongs ? "Song" : eH[Lb];
+                            const gx = Ox(xx);
+                            return (0, ox.s)(gx).flatMap((Zx => {
+                              const Px = Zx.heading ? `${xx.title} \u203a ${Zx.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : xx.title;
+                              return Jg(px, gx, Zx.blocks).flatMap((gx => "names" !== gx.kind ? [] : gx.names.map((Zx => {
+                                const Ux = gx.isSongs ? "Song" : HU[px];
                                 return {
-                                  page: bb,
-                                  anchor: Yb.anchor,
-                                  title: Yb.name,
-                                  kind: Hb,
+                                  page: xx,
+                                  anchor: Zx.anchor,
+                                  title: Zx.name,
+                                  kind: Ux,
                                   text: "",
-                                  listedUnder: Vb
+                                  listedUnder: Px
                                 }
                               }))))
                             }))
                           }
 
-                          function EH(bb, Lb, Qb) {
-                            const Yb = bb.title.toLowerCase();
-                            let Vb = 0;
-                            if (Yb === Lb) Vb = 100;
-                            else if (Yb.startsWith(Lb)) Vb = 80;
-                            else if (Yb.includes(Lb)) Vb = 60;
-                            else if (Qb.every((bb => Yb.includes(bb)))) Vb = 45;
+                          function QU(xx, px, gx) {
+                            const Zx = xx.title.toLowerCase();
+                            let Px = 0;
+                            if (Zx === px) Px = 100;
+                            else if (Zx.startsWith(px)) Px = 80;
+                            else if (Zx.includes(px)) Px = 60;
+                            else if (gx.every((xx => Zx.includes(xx)))) Px = 45;
                             else {
-                              if (!bb.text.toLowerCase().includes(Lb)) return 0;
-                              Vb = 20
+                              if (!xx.text.toLowerCase().includes(px)) return 0;
+                              Px = 20
                             }
-                            return Vb - Math.min(Yb.length / 10, 9) + ("Page" === bb.kind ? 8 : "Method" === bb.kind ? 3 : 0) - (bb.listedUnder ? KH : 0)
+                            return Px - Math.min(Zx.length / 10, 9) + ("Page" === xx.kind ? 8 : "Method" === xx.kind ? 3 : 0) - (xx.listedUnder ? BU : 0)
                           }
 
-                          function OH(bb, Lb) {
-                            const Qb = bb.toLowerCase().indexOf(Lb),
-                              Yb = Math.max(0, Qb - oH / 3);
-                            return `${Yb>0?"\u2026":""}${bb.slice(Yb,Yb+oH)}${Yb+oH<bb.length?"\u2026":""}`
+                          function KU(xx, px) {
+                            const gx = xx.toLowerCase().indexOf(px),
+                              Zx = Math.max(0, gx - yU / 3);
+                            return `${Zx>0?"\u2026":""}${xx.slice(Zx,Zx+yU)}${Zx+yU<xx.length?"\u2026":""}`
                           }
 
-                          function BH(bb) {
+                          function WU(xx) {
                             let {
-                              text: Lb,
-                              query: Qb
-                            } = bb;
-                            const Yb = Qb ? Lb.toLowerCase().indexOf(Qb) : -1;
-                            return -1 === Yb ? (0, Gb.jsx)(Gb.Fragment, {
-                              children: Lb
-                            }) : (0, Gb.jsxs)(Gb.Fragment, {
-                              children: [Lb.slice(0, Yb), (0, Gb.jsx)("mark", {
-                                children: Lb.slice(Yb, Yb + Qb.length)
-                              }), Lb.slice(Yb + Qb.length)]
+                              text: px,
+                              query: gx
+                            } = xx;
+                            const Zx = gx ? px.toLowerCase().indexOf(gx) : -1;
+                            return -1 === Zx ? (0, Nx.jsx)(Nx.Fragment, {
+                              children: px
+                            }) : (0, Nx.jsxs)(Nx.Fragment, {
+                              children: [px.slice(0, Zx), (0, Nx.jsx)("mark", {
+                                children: px.slice(Zx, Zx + gx.length)
+                              }), px.slice(Zx + gx.length)]
                             })
                           }
 
-                          function hH(bb) {
+                          function tU(xx) {
                             let {
-                              basePath: Lb,
-                              onClose: Qb
-                            } = bb;
-                            const Vb = (0, rb.y)(),
-                              [Sb, fb] = (0, Yb.useState)(""),
-                              [mb, Ab] = (0, Yb.useState)(0),
-                              Fb = (0, Yb.useRef)(null),
-                              wb = (0, Yb.useRef)(null),
-                              Xb = Sb.trim().toLowerCase(),
-                              Tb = (0, Yb.useMemo)((() => {
-                                const bb = (jH || (jH = Ob.flatMap((bb => {
-                                  const Lb = Cb(bb);
+                              basePath: px,
+                              onClose: gx
+                            } = xx;
+                            const Px = (0, Fx.v)(),
+                              [bx, fx] = (0, Zx.useState)(""),
+                              [zx, kx] = (0, Zx.useState)(0),
+                              sx = (0, Zx.useRef)(null),
+                              ax = (0, Zx.useRef)(null),
+                              wx = bx.trim().toLowerCase(),
+                              lx = (0, Zx.useMemo)((() => {
+                                const xx = (DU || (DU = Qx.flatMap((xx => {
+                                  const px = Ox(xx);
                                   return [{
-                                    page: bb,
+                                    page: xx,
                                     anchor: "",
-                                    title: bb.title,
+                                    title: xx.title,
                                     kind: "Page",
-                                    text: bb.summary
-                                  }, ...Lb.sections.flatMap((Lb => {
-                                    const Qb = Lb.blocks.filter((bb => "paragraph" === bb.kind)).map(Pb.j).join(" ").replace(/[`*]/g, ""),
-                                      Yb = {
-                                        page: bb,
-                                        anchor: Lb.heading.anchor,
-                                        title: Lb.heading.text.replace(/`/g, ""),
-                                        kind: JH[bb.layout],
-                                        text: Qb
+                                    text: xx.summary
+                                  }, ...px.sections.flatMap((px => {
+                                    const gx = px.blocks.filter((xx => "paragraph" === xx.kind)).map(ox.h).join(" ").replace(/[`*]/g, ""),
+                                      Zx = {
+                                        page: xx,
+                                        anchor: px.heading.anchor,
+                                        title: px.heading.text.replace(/`/g, ""),
+                                        kind: CU[xx.layout],
+                                        text: gx
                                       },
-                                      Vb = Lb.blocks.flatMap((Lb => "article" === bb.layout && "heading" === Lb.kind && 3 === Lb.level ? [{
-                                        page: bb,
-                                        anchor: Lb.anchor,
-                                        title: Lb.text.replace(/`/g, ""),
+                                      Px = px.blocks.flatMap((px => "article" === xx.layout && "heading" === px.kind && 3 === px.level ? [{
+                                        page: xx,
+                                        anchor: px.anchor,
+                                        title: px.text.replace(/`/g, ""),
                                         kind: "Section",
-                                        text: Yb.title
+                                        text: Zx.title
                                       }] : []));
-                                    return [Yb, ...Vb]
-                                  })), ...IH(bb)]
-                                }))), jH);
-                                if (!Xb) return bb.filter((bb => "Page" === bb.kind));
-                                const Lb = Xb.split(/\s+/);
-                                let Qb = 0;
-                                return bb.map((bb => ({
-                                  entry: bb,
-                                  score: EH(bb, Xb, Lb)
-                                }))).filter((bb => bb.score > 0)).sort(((bb, Lb) => Lb.score - bb.score)).filter((bb => !bb.entry.listedUnder || (Qb++, Qb <= pH))).slice(0, MH).map((bb => bb.entry))
-                              }), [Xb]);
-                            (0, Yb.useEffect)((() => {
-                              Ab(0)
-                            }), [Xb]), (0, Yb.useEffect)((() => {
-                              const bb = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                                    return [Zx, ...Px]
+                                  })), ...JU(xx)]
+                                }))), DU);
+                                if (!wx) return xx.filter((xx => "Page" === xx.kind));
+                                const px = wx.split(/\s+/);
+                                let gx = 0;
+                                return xx.map((xx => ({
+                                  entry: xx,
+                                  score: QU(xx, wx, px)
+                                }))).filter((xx => xx.score > 0)).sort(((xx, px) => px.score - xx.score)).filter((xx => !xx.entry.listedUnder || (gx++, gx <= eU))).slice(0, XU).map((xx => xx.entry))
+                              }), [wx]);
+                            (0, Zx.useEffect)((() => {
+                              kx(0)
+                            }), [wx]), (0, Zx.useEffect)((() => {
+                              const xx = document.activeElement instanceof HTMLElement ? document.activeElement : null;
                               return () => {
-                                null === bb || void 0 === bb || bb.focus()
+                                null === xx || void 0 === xx || xx.focus()
                               }
-                            }), []), (0, Yb.useEffect)((() => {
-                              var bb, Lb;
-                              null === (bb = Fb.current) || void 0 === bb || null === (Lb = bb.querySelector(".Active")) || void 0 === Lb || Lb.scrollIntoView({
+                            }), []), (0, Zx.useEffect)((() => {
+                              var xx, px;
+                              null === (xx = sx.current) || void 0 === xx || null === (px = xx.querySelector(".Active")) || void 0 === px || px.scrollIntoView({
                                 block: "nearest"
                               })
-                            }), [mb]);
-                            const ib = bb => {
-                              Vb(yb(Lb, bb.page, bb.anchor)), Qb()
+                            }), [zx]);
+                            const cx = xx => {
+                              Px(Sx(px, xx.page, xx.anchor)), gx()
                             };
-                            return (0, Gb.jsx)("div", {
+                            return (0, Nx.jsx)("div", {
                               className: "DocsSearchOverlay",
-                              onMouseDown: bb => {
-                                bb.target === bb.currentTarget && Qb()
+                              onMouseDown: xx => {
+                                xx.target === xx.currentTarget && gx()
                               },
-                              children: (0, Gb.jsxs)("div", {
+                              children: (0, Nx.jsxs)("div", {
                                 className: "DocsSearchDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
                                 "aria-label": "Search the docs",
-                                onMouseDown: bb => {
-                                  bb.target !== wb.current && bb.preventDefault()
+                                onMouseDown: xx => {
+                                  xx.target !== ax.current && xx.preventDefault()
                                 },
-                                onKeyDown: bb => {
-                                  if ("Escape" === bb.key) Qb();
-                                  else if ("Tab" === bb.key) {
-                                    var Lb;
-                                    bb.preventDefault(), null === (Lb = wb.current) || void 0 === Lb || Lb.focus()
+                                onKeyDown: xx => {
+                                  if ("Escape" === xx.key) gx();
+                                  else if ("Tab" === xx.key) {
+                                    var px;
+                                    xx.preventDefault(), null === (px = ax.current) || void 0 === px || px.focus()
                                   }
                                 },
-                                children: [(0, Gb.jsxs)("div", {
+                                children: [(0, Nx.jsxs)("div", {
                                   className: "DocsSearchInputRow",
-                                  children: [(0, Gb.jsx)(kb, {
+                                  children: [(0, Nx.jsx)(Ix, {
                                     name: "magnifying-glass"
-                                  }), (0, Gb.jsx)("input", {
-                                    ref: wb,
+                                  }), (0, Nx.jsx)("input", {
+                                    ref: ax,
                                     autoFocus: !0,
-                                    value: Sb,
+                                    value: bx,
                                     placeholder: "Search methods, callbacks, settings and guides\u2026",
                                     "aria-label": "Search the docs",
                                     "aria-controls": "DocsSearchResults",
-                                    "aria-activedescendant": Tb.length > 0 ? `DocsSearchResult-${mb}` : void 0,
-                                    onChange: bb => {
-                                      fb(bb.target.value)
+                                    "aria-activedescendant": lx.length > 0 ? `DocsSearchResult-${zx}` : void 0,
+                                    onChange: xx => {
+                                      fx(xx.target.value)
                                     },
-                                    onKeyDown: bb => {
-                                      if ("ArrowDown" === bb.key || "ArrowUp" === bb.key) {
-                                        bb.preventDefault();
-                                        const Lb = "ArrowDown" === bb.key ? 1 : -1;
-                                        Ab((mb + Lb + Tb.length) % Math.max(Tb.length, 1))
-                                      } else "Enter" === bb.key && Tb[mb] && ib(Tb[mb])
+                                    onKeyDown: xx => {
+                                      if ("ArrowDown" === xx.key || "ArrowUp" === xx.key) {
+                                        xx.preventDefault();
+                                        const px = "ArrowDown" === xx.key ? 1 : -1;
+                                        kx((zx + px + lx.length) % Math.max(lx.length, 1))
+                                      } else "Enter" === xx.key && lx[zx] && cx(lx[zx])
                                     }
-                                  }), (0, Gb.jsx)("kbd", {
+                                  }), (0, Nx.jsx)("kbd", {
                                     children: "Esc"
                                   })]
-                                }), (0, Gb.jsxs)("ul", {
+                                }), (0, Nx.jsxs)("ul", {
                                   id: "DocsSearchResults",
-                                  ref: Fb,
+                                  ref: sx,
                                   className: "DocsSearchResults",
                                   role: "listbox",
-                                  children: [!Xb && (0, Gb.jsx)("li", {
+                                  children: [!wx && (0, Nx.jsx)("li", {
                                     className: "DocsSearchHint",
                                     children: "Jump to a page"
-                                  }), Tb.map(((bb, Lb) => {
-                                    var Qb;
-                                    return (0, Gb.jsxs)("li", {
-                                      id: `DocsSearchResult-${Lb}`,
+                                  }), lx.map(((xx, px) => {
+                                    var gx;
+                                    return (0, Nx.jsxs)("li", {
+                                      id: `DocsSearchResult-${px}`,
                                       role: "option",
-                                      "aria-selected": Lb === mb,
-                                      className: Hb()("DocsSearchResult", {
-                                        Active: Lb === mb
+                                      "aria-selected": px === zx,
+                                      className: Ux()("DocsSearchResult", {
+                                        Active: px === zx
                                       }),
                                       onMouseMove: () => {
-                                        Ab(Lb)
+                                        kx(px)
                                       },
                                       onClick: () => {
-                                        ib(bb)
+                                        cx(xx)
                                       },
-                                      children: [(0, Gb.jsx)(kb, {
-                                        name: bb.page.icon
-                                      }), (0, Gb.jsxs)("div", {
+                                      children: [(0, Nx.jsx)(Ix, {
+                                        name: xx.page.icon
+                                      }), (0, Nx.jsxs)("div", {
                                         className: "DocsSearchResultText",
-                                        children: [(0, Gb.jsx)("div", {
+                                        children: [(0, Nx.jsx)("div", {
                                           className: "DocsSearchResultTitle",
-                                          children: (0, Gb.jsx)(BH, {
-                                            text: bb.title,
-                                            query: Xb
+                                          children: (0, Nx.jsx)(WU, {
+                                            text: xx.title,
+                                            query: wx
                                           })
-                                        }), bb.text && (0, Gb.jsx)("div", {
+                                        }), xx.text && (0, Nx.jsx)("div", {
                                           className: "DocsSearchResultSnippet",
-                                          children: (0, Gb.jsx)(BH, {
-                                            text: OH(bb.text, Xb),
-                                            query: Xb
+                                          children: (0, Nx.jsx)(WU, {
+                                            text: KU(xx.text, wx),
+                                            query: wx
                                           })
                                         })]
-                                      }), (0, Gb.jsx)("span", {
+                                      }), (0, Nx.jsx)("span", {
                                         className: "DocsSearchResultMeta",
-                                        children: "Page" === bb.kind ? "Page" : null !== (Qb = bb.listedUnder) && void 0 !== Qb ? Qb : `${bb.kind} \xb7 ${bb.page.title}`
+                                        children: "Page" === xx.kind ? "Page" : null !== (gx = xx.listedUnder) && void 0 !== gx ? gx : `${xx.kind} \xb7 ${xx.page.title}`
                                       })]
-                                    }, `${bb.page.id}#${bb.anchor}`)
-                                  })), Xb && 0 === Tb.length && (0, Gb.jsxs)("li", {
+                                    }, `${xx.page.id}#${xx.anchor}`)
+                                  })), wx && 0 === lx.length && (0, Nx.jsxs)("li", {
                                     className: "DocsSearchHint",
-                                    children: ["Nothing matches \u201c", Sb, "\u201d."]
+                                    children: ["Nothing matches \u201c", bx, "\u201d."]
                                   })]
                                 })]
                               })
                             })
                           }
 
-                          function tH(bb, Lb) {
-                            if (Lb < 10) return `${bb.toFixed(1)}s`;
-                            const Qb = Math.floor(bb);
-                            return `${Math.floor(Qb/60)}:${String(Qb%60).padStart(2,"0")}`
+                          function OU(xx, px) {
+                            if (px < 10) return `${xx.toFixed(1)}s`;
+                            const gx = Math.floor(xx);
+                            return `${Math.floor(gx/60)}:${String(gx%60).padStart(2,"0")}`
                           }
 
-                          function CH() {
-                            const bb = AY((bb => bb.track)),
-                              Lb = AY((bb => bb.volume)),
-                              [Qb, Vb] = (0, Yb.useState)(0),
-                              Sb = (0, Yb.useRef)(LY);
-                            if ((0, Yb.useEffect)((() => {
-                                if (!bb) return;
-                                if (Vb(GY()), "playing" !== bb.status) return;
-                                let Lb = 0;
-                                const Qb = () => {
-                                  Vb(GY()), Lb = requestAnimationFrame(Qb)
+                          function VU() {
+                            const xx = sZ((xx => xx.track)),
+                              px = sZ((xx => xx.volume)),
+                              [gx, Px] = (0, Zx.useState)(0),
+                              bx = (0, Zx.useRef)(gZ);
+                            if ((0, Zx.useEffect)((() => {
+                                if (!xx) return;
+                                if (Px(lZ()), "playing" !== xx.status) return;
+                                let px = 0;
+                                const gx = () => {
+                                  Px(lZ()), px = requestAnimationFrame(gx)
                                 };
-                                return Lb = requestAnimationFrame(Qb), () => {
-                                  cancelAnimationFrame(Lb)
+                                return px = requestAnimationFrame(gx), () => {
+                                  cancelAnimationFrame(px)
                                 }
-                              }), [bb]), !bb) return null;
-                            const rb = "paused" !== bb.status,
-                              fb = Math.min(Qb, bb.duration);
-                            return (0, Gb.jsx)("div", {
+                              }), [xx]), !xx) return null;
+                            const Fx = "paused" !== xx.status,
+                              fx = Math.min(gx, xx.duration);
+                            return (0, Nx.jsx)("div", {
                               className: "DocsSoundPlayerDock",
-                              children: (0, Gb.jsxs)("section", {
+                              children: (0, Nx.jsxs)("section", {
                                 className: "DocsSoundPlayer",
                                 "aria-label": "Sound player",
-                                children: [(0, Gb.jsx)("button", {
+                                children: [(0, Nx.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerToggle",
-                                  "aria-label": rb ? `Pause ${bb.name}` : `Play ${bb.name}`,
-                                  onClick: XY,
-                                  children: (0, Gb.jsx)(kb, {
-                                    name: rb ? "pause" : "play"
+                                  "aria-label": Fx ? `Pause ${xx.name}` : `Play ${xx.name}`,
+                                  onClick: NZ,
+                                  children: (0, Nx.jsx)(Ix, {
+                                    name: Fx ? "pause" : "play"
                                   })
-                                }), (0, Gb.jsxs)("div", {
+                                }), (0, Nx.jsxs)("div", {
                                   className: "DocsSoundPlayerTrack",
-                                  children: [(0, Gb.jsxs)("div", {
+                                  children: [(0, Nx.jsxs)("div", {
                                     className: "DocsSoundPlayerTitle",
-                                    children: [(0, Gb.jsx)("code", {
-                                      children: bb.name
-                                    }), (0, Gb.jsx)("span", {
-                                      children: bb.isSong ? "Song" : "Sound"
+                                    children: [(0, Nx.jsx)("code", {
+                                      children: xx.name
+                                    }), (0, Nx.jsx)("span", {
+                                      children: xx.isSong ? "Song" : "Sound"
                                     })]
-                                  }), (0, Gb.jsxs)("div", {
+                                  }), (0, Nx.jsxs)("div", {
                                     className: "DocsSoundPlayerScrubber",
-                                    children: [(0, Gb.jsx)("span", {
-                                      children: tH(fb, bb.duration)
-                                    }), (0, Gb.jsx)("input", {
+                                    children: [(0, Nx.jsx)("span", {
+                                      children: OU(fx, xx.duration)
+                                    }), (0, Nx.jsx)("input", {
                                       type: "range",
                                       min: 0,
-                                      max: bb.duration || 1,
+                                      max: xx.duration || 1,
                                       step: .01,
-                                      value: fb,
-                                      disabled: 0 === bb.duration,
+                                      value: fx,
+                                      disabled: 0 === xx.duration,
                                       "aria-label": "Position",
-                                      "aria-valuetext": `${tH(fb,bb.duration)} of ${tH(bb.duration,bb.duration)}`,
-                                      onChange: bb => {
-                                        const Lb = Number(bb.target.value);
-                                        ! function(bb) {
-                                          var Lb;
-                                          SY = bb, null === (Lb = VY) || void 0 === Lb || Lb.seek(bb)
-                                        }(Lb), Vb(Lb)
+                                      "aria-valuetext": `${OU(fx,xx.duration)} of ${OU(xx.duration,xx.duration)}`,
+                                      onChange: xx => {
+                                        const px = Number(xx.target.value);
+                                        ! function(xx) {
+                                          var px;
+                                          FZ = xx, null === (px = UZ) || void 0 === px || px.seek(xx)
+                                        }(px), Px(px)
                                       }
-                                    }), (0, Gb.jsx)("span", {
-                                      children: bb.duration > 0 ? tH(bb.duration, bb.duration) : "\u2013"
+                                    }), (0, Nx.jsx)("span", {
+                                      children: xx.duration > 0 ? OU(xx.duration, xx.duration) : "\u2013"
                                     })]
                                   })]
-                                }), (0, Gb.jsxs)("div", {
+                                }), (0, Nx.jsxs)("div", {
                                   className: "DocsSoundPlayerVolume",
-                                  children: [(0, Gb.jsx)("button", {
+                                  children: [(0, Nx.jsx)("button", {
                                     type: "button",
-                                    "aria-label": 0 === Lb ? "Unmute" : "Mute",
+                                    "aria-label": 0 === px ? "Unmute" : "Mute",
                                     onClick: () => {
-                                      0 === Lb ? TY(Sb.current) : (Sb.current = Lb, TY(0))
+                                      0 === px ? IZ(bx.current) : (bx.current = px, IZ(0))
                                     },
-                                    children: (0, Gb.jsx)(kb, {
+                                    children: (0, Nx.jsx)(Ix, {
                                       name: "volume",
-                                      className: Hb()({
-                                        Muted: 0 === Lb
+                                      className: Ux()({
+                                        Muted: 0 === px
                                       })
                                     })
-                                  }), (0, Gb.jsx)("input", {
+                                  }), (0, Nx.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: Lb,
+                                    value: px,
                                     "aria-label": "Volume",
-                                    onChange: bb => {
-                                      TY(Number(bb.target.value))
+                                    onChange: xx => {
+                                      IZ(Number(xx.target.value))
                                     }
                                   })]
-                                }), (0, Gb.jsx)("button", {
+                                }), (0, Nx.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerClose",
                                   "aria-label": "Close the player",
                                   onClick: () => {
-                                    var Lb;
-                                    null === (Lb = document.querySelector(`[data-docs-track="${CSS.escape(QY(bb.name,bb.isSong))}"]`)) || void 0 === Lb || Lb.focus(), kY()
+                                    var px;
+                                    null === (px = document.querySelector(`[data-docs-track="${CSS.escape(ZZ(xx.name,xx.isSong))}"]`)) || void 0 === px || px.focus(), cZ()
                                   },
-                                  children: (0, Gb.jsx)(kb, {
+                                  children: (0, Nx.jsx)(Ix, {
                                     name: "cross"
                                   })
                                 })]
                               })
                             })
                           }
-                          var qH = Qb(40);
-                          const uH = "docsTheme",
-                            cH = window.matchMedia("(prefers-color-scheme: light)");
+                          var MU = gx(47);
+                          const GU = "docsTheme",
+                            SU = window.matchMedia("(prefers-color-scheme: light)");
 
-                          function yH(bb) {
+                          function uU(xx) {
                             let {
-                              theme: Lb,
-                              onChange: Qb
-                            } = bb;
-                            const Yb = "dark" === Lb ? "light" : "dark";
-                            return (0, Gb.jsx)("button", {
+                              theme: px,
+                              onChange: gx
+                            } = xx;
+                            const Zx = "dark" === px ? "light" : "dark";
+                            return (0, Nx.jsx)("button", {
                               type: "button",
                               className: "DocsIconButton DocsThemeToggle",
-                              "aria-label": `Switch to ${Yb} theme`,
-                              title: `Switch to ${Yb} theme`,
+                              "aria-label": `Switch to ${Zx} theme`,
+                              title: `Switch to ${Zx} theme`,
                               onClick: () => {
-                                Qb(Yb)
+                                gx(Zx)
                               },
-                              children: (0, Gb.jsx)(kb, {
-                                name: "dark" === Lb ? "moon" : "sun"
+                              children: (0, Nx.jsx)(Ix, {
+                                name: "dark" === px ? "moon" : "sun"
                               })
                             })
                           }
-                          const WH = "https://github.com/Bloxdy/code-api",
-                            DH = "https://discord.gg/playbloxd",
-                            UH = 180,
-                            ZH = /Mac|iPhone|iPad/.test(navigator.userAgent);
+                          const iU = "https://github.com/Bloxdy/code-api",
+                            rU = "https://discord.gg/playbloxd",
+                            mU = 180,
+                            EU = /Mac|iPhone|iPad/.test(navigator.userAgent);
 
-                          function nH(bb) {
+                          function jU(xx) {
                             let {
-                              basePath: Lb,
-                              activePageId: Qb,
-                              onNavigate: Yb
-                            } = bb;
-                            return (0, Gb.jsx)("nav", {
+                              basePath: px,
+                              activePageId: gx,
+                              onNavigate: Zx
+                            } = xx;
+                            return (0, Nx.jsx)("nav", {
                               className: "DocsNav",
                               "aria-label": "Documentation",
-                              children: Bb.map((bb => (0, Gb.jsxs)("div", {
+                              children: Kx.map((xx => (0, Nx.jsxs)("div", {
                                 className: "DocsNavGroup",
-                                children: [(0, Gb.jsx)("div", {
+                                children: [(0, Nx.jsx)("div", {
                                   className: "DocsNavGroupTitle",
-                                  children: bb.title
-                                }), bb.pageIds.map((bb => {
-                                  var Vb;
-                                  const rb = hb(bb);
-                                  return (0, Gb.jsxs)(Sb.c, {
-                                    to: yb(Lb, rb),
-                                    className: Hb()("DocsNavLink", {
-                                      Active: rb.id === Qb
+                                  children: xx.title
+                                }), xx.pageIds.map((xx => {
+                                  var Px;
+                                  const Fx = Wx(xx);
+                                  return (0, Nx.jsxs)(bx.d, {
+                                    to: Sx(px, Fx),
+                                    className: Ux()("DocsNavLink", {
+                                      Active: Fx.id === gx
                                     }),
-                                    "aria-current": rb.id === Qb ? "page" : void 0,
-                                    onClick: Yb,
-                                    children: [(0, Gb.jsx)(kb, {
-                                      name: rb.icon
-                                    }), (0, Gb.jsx)("span", {
-                                      children: null !== (Vb = rb.navTitle) && void 0 !== Vb ? Vb : rb.title
+                                    "aria-current": Fx.id === gx ? "page" : void 0,
+                                    onClick: Zx,
+                                    children: [(0, Nx.jsx)(Ix, {
+                                      name: Fx.icon
+                                    }), (0, Nx.jsx)("span", {
+                                      children: null !== (Px = Fx.navTitle) && void 0 !== Px ? Px : Fx.title
                                     })]
-                                  }, rb.id)
+                                  }, Fx.id)
                                 }))]
-                              }, bb.title)))
+                              }, xx.title)))
                             })
                           }
 
-                          function vH(bb) {
+                          function RU(xx) {
                             let {
-                              basePath: Lb,
-                              pageId: Qb
-                            } = bb;
-                            const Yb = Bb.flatMap((bb => bb.pageIds)),
-                              Vb = Yb.indexOf(Qb),
-                              Hb = Vb > 0 ? hb(Yb[Vb - 1]) : null,
-                              rb = Vb < Yb.length - 1 ? hb(Yb[Vb + 1]) : null;
-                            return (0, Gb.jsxs)("nav", {
+                              basePath: px,
+                              pageId: gx
+                            } = xx;
+                            const Zx = Kx.flatMap((xx => xx.pageIds)),
+                              Px = Zx.indexOf(gx),
+                              Ux = Px > 0 ? Wx(Zx[Px - 1]) : null,
+                              Fx = Px < Zx.length - 1 ? Wx(Zx[Px + 1]) : null;
+                            return (0, Nx.jsxs)("nav", {
                               className: "DocsPager",
                               "aria-label": "Pages",
-                              children: [Hb ? (0, Gb.jsxs)(Sb.c, {
+                              children: [Ux ? (0, Nx.jsxs)(bx.d, {
                                 className: "DocsPagerLink Previous",
-                                to: yb(Lb, Hb),
-                                children: [(0, Gb.jsx)("span", {
+                                to: Sx(px, Ux),
+                                children: [(0, Nx.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Previous"
-                                }), (0, Gb.jsx)("span", {
+                                }), (0, Nx.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: Hb.title
+                                  children: Ux.title
                                 })]
-                              }) : (0, Gb.jsx)("span", {}), rb && (0, Gb.jsxs)(Sb.c, {
+                              }) : (0, Nx.jsx)("span", {}), Fx && (0, Nx.jsxs)(bx.d, {
                                 className: "DocsPagerLink Next",
-                                to: yb(Lb, rb),
-                                children: [(0, Gb.jsx)("span", {
+                                to: Sx(px, Fx),
+                                children: [(0, Nx.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Next"
-                                }), (0, Gb.jsx)("span", {
+                                }), (0, Nx.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: rb.title
+                                  children: Fx.title
                                 })]
                               })]
                             })
                           }
 
-                          function RH(bb) {
+                          function AU(xx) {
                             let {
-                              basePath: Lb,
-                              embedded: Qb = !1
-                            } = bb;
+                              basePath: px,
+                              embedded: gx = !1
+                            } = xx;
                             const {
-                              pageSlug: Vb = ""
-                            } = (0, rb.B)(), mb = (0, rb.v)(), Ab = (0, rb.y)(), Fb = (wb = Vb, Ob.find((bb => bb.slug === wb)));
-                            var wb;
-                            const [Xb, Tb] = function() {
-                              const [bb, Lb] = (0, Yb.useState)((() => {
-                                const bb = qH.j.getItem(uH);
-                                return "dark" === bb || "light" === bb ? bb : null
-                              })), [Qb, Vb] = (0, Yb.useState)(cH.matches ? "light" : "dark");
-                              return (0, Yb.useEffect)((() => {
-                                const bb = () => {
-                                  Vb(cH.matches ? "light" : "dark")
+                              pageSlug: Px = ""
+                            } = (0, Fx.y)(), zx = (0, Fx.t)(), kx = (0, Fx.v)(), sx = (ax = Px, Qx.find((xx => xx.slug === ax)));
+                            var ax;
+                            const [wx, lx] = function() {
+                              const [xx, px] = (0, Zx.useState)((() => {
+                                const xx = MU.e.getItem(GU);
+                                return "dark" === xx || "light" === xx ? xx : null
+                              })), [gx, Px] = (0, Zx.useState)(SU.matches ? "light" : "dark");
+                              return (0, Zx.useEffect)((() => {
+                                const xx = () => {
+                                  Px(SU.matches ? "light" : "dark")
                                 };
-                                return cH.addEventListener("change", bb), () => {
-                                  cH.removeEventListener("change", bb)
+                                return SU.addEventListener("change", xx), () => {
+                                  SU.removeEventListener("change", xx)
                                 }
-                              }), []), [null !== bb && void 0 !== bb ? bb : Qb, bb => {
-                                qH.j.setItem(uH, bb), Lb(bb)
+                              }), []), [null !== xx && void 0 !== xx ? xx : gx, xx => {
+                                MU.e.setItem(GU, xx), px(xx)
                               }]
-                            }(), [ib, ab] = (0, Yb.useState)(null), [lb, Nb] = (0, Yb.useState)(!1), [sb, xb] = (0, Yb.useState)(!1), [zb, gb] = (0, Yb.useState)([]), Jb = function(bb, Lb) {
-                              const [Qb, Vb] = (0, Yb.useState)("");
-                              return (0, Yb.useEffect)((() => {
-                                if (!Lb) return;
-                                let Qb = 0;
-                                const Yb = () => {
-                                    var Yb, Hb;
-                                    Qb = 0;
-                                    const Sb = Lb.getBoundingClientRect().top + UH;
-                                    let rb = null !== (Yb = null === (Hb = bb[0]) || void 0 === Hb ? void 0 : Hb.anchor) && void 0 !== Yb ? Yb : "";
-                                    for (const Lb of bb) {
-                                      const bb = document.getElementById(Lb.anchor);
-                                      bb && bb.getBoundingClientRect().top <= Sb && (rb = Lb.anchor)
+                            }(), [cx, vx] = (0, Zx.useState)(null), [dx, Yx] = (0, Zx.useState)(!1), [qx, hx] = (0, Zx.useState)(!1), [nx, Lx] = (0, Zx.useState)([]), Tx = function(xx, px) {
+                              const [gx, Px] = (0, Zx.useState)("");
+                              return (0, Zx.useEffect)((() => {
+                                if (!px) return;
+                                let gx = 0;
+                                const Zx = () => {
+                                    var Zx, Ux;
+                                    gx = 0;
+                                    const bx = px.getBoundingClientRect().top + mU;
+                                    let Fx = null !== (Zx = null === (Ux = xx[0]) || void 0 === Ux ? void 0 : Ux.anchor) && void 0 !== Zx ? Zx : "";
+                                    for (const px of xx) {
+                                      const xx = document.getElementById(px.anchor);
+                                      xx && xx.getBoundingClientRect().top <= bx && (Fx = px.anchor)
                                     }
-                                    Lb.scrollTop + Lb.clientHeight >= Lb.scrollHeight - 2 && Lb.scrollTop > 0 && bb.length > 0 && (rb = bb[bb.length - 1].anchor), Vb(rb)
+                                    px.scrollTop + px.clientHeight >= px.scrollHeight - 2 && px.scrollTop > 0 && xx.length > 0 && (Fx = xx[xx.length - 1].anchor), Px(Fx)
                                   },
-                                  Hb = () => {
-                                    Qb || (Qb = requestAnimationFrame(Yb))
+                                  Ux = () => {
+                                    gx || (gx = requestAnimationFrame(Zx))
                                   };
-                                return Yb(), Lb.addEventListener("scroll", Hb, {
+                                return Zx(), px.addEventListener("scroll", Ux, {
                                   passive: !0
                                 }), () => {
-                                  cancelAnimationFrame(Qb), Lb.removeEventListener("scroll", Hb)
+                                  cancelAnimationFrame(gx), px.removeEventListener("scroll", Ux)
                                 }
-                              }), [bb, Lb]), Qb
-                            }(zb, ib), eb = "" === Vb && mb.hash ? function(bb) {
-                              const Lb = (0, Pb.s)(bb);
-                              if (qb(hb("welcome"), Lb)) return null;
-                              const Qb = Object.hasOwn(cb, Lb) ? cb[Lb] : null;
-                              if (Qb) return {
-                                page: hb(Qb.pageId),
-                                anchor: Qb.anchor
+                              }), [xx, px]), gx
+                            }(nx, cx), Cx = "" === Px && zx.hash ? function(xx) {
+                              const px = (0, ox.n)(xx);
+                              if (Vx(Wx("welcome"), px)) return null;
+                              const gx = Object.hasOwn(Gx, px) ? Gx[px] : null;
+                              if (gx) return {
+                                page: Wx(gx.pageId),
+                                anchor: gx.anchor
                               };
-                              const Yb = hb("readme");
-                              return qb(Yb, Lb) ? {
-                                page: Yb,
-                                anchor: Lb
-                              } : ub(`#${Lb}`)
-                            }(mb.hash) : null;
-                            (0, Yb.useEffect)((() => (fb.c.set({
+                              const Zx = Wx("readme");
+                              return Vx(Zx, px) ? {
+                                page: Zx,
+                                anchor: px
+                              } : Mx(`#${px}`)
+                            }(zx.hash) : null;
+                            (0, Zx.useEffect)((() => (fx.e.set({
                               musicOnFromPage: !1
                             }), () => {
-                              fb.c.set({
+                              fx.e.set({
                                 musicOnFromPage: !0
-                              }), kY()
-                            })), []), (0, Yb.useEffect)((() => {
-                              const bb = bb => {
-                                const Lb = bb.target;
-                                if (Lb.closest(".DocsTextDialog")) return;
-                                const Qb = Lb.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(Lb.tagName);
-                                "k" === bb.key && (bb.metaKey || bb.ctrlKey) || "/" === bb.key && !Qb ? (bb.preventDefault(), xb(!0)) : "Escape" === bb.key && Nb(!1)
+                              }), cZ()
+                            })), []), (0, Zx.useEffect)((() => {
+                              const xx = xx => {
+                                const px = xx.target;
+                                if (px.closest(".DocsTextDialog")) return;
+                                const gx = px.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(px.tagName);
+                                "k" === xx.key && (xx.metaKey || xx.ctrlKey) || "/" === xx.key && !gx ? (xx.preventDefault(), hx(!0)) : "Escape" === xx.key && Yx(!1)
                               };
-                              return window.addEventListener("keydown", bb), () => {
-                                window.removeEventListener("keydown", bb)
+                              return window.addEventListener("keydown", xx), () => {
+                                window.removeEventListener("keydown", xx)
                               }
                             }), []);
-                            const Kb = (0, Yb.useRef)(null);
-                            (0, Yb.useLayoutEffect)((() => {
-                              var bb, Lb;
-                              if (!ib) return;
-                              const Qb = Kb.current === mb.pathname;
-                              Kb.current = mb.pathname;
-                              const Yb = (0, Pb.s)(mb.hash),
-                                Vb = Yb ? document.getElementById(Yb) : null;
-                              if (null === (bb = ib.querySelector(".DocsTargeted")) || void 0 === bb || bb.classList.remove("DocsTargeted"), null === Vb || void 0 === Vb || null === (Lb = Vb.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === Lb || Lb.classList.add("DocsTargeted"), Vb) {
-                                var Hb;
-                                const bb = Vb.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
-                                (null !== (Hb = Vb.closest(".DocsChangelogEntry")) && void 0 !== Hb ? Hb : Vb).scrollIntoView({
-                                  block: bb ? "center" : "start",
-                                  behavior: Qb ? "smooth" : "auto"
+                            const Hx = (0, Zx.useRef)(null);
+                            (0, Zx.useLayoutEffect)((() => {
+                              var xx, px;
+                              if (!cx) return;
+                              const gx = Hx.current === zx.pathname;
+                              Hx.current = zx.pathname;
+                              const Zx = (0, ox.n)(zx.hash),
+                                Px = Zx ? document.getElementById(Zx) : null;
+                              if (null === (xx = cx.querySelector(".DocsTargeted")) || void 0 === xx || xx.classList.remove("DocsTargeted"), null === Px || void 0 === Px || null === (px = Px.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === px || px.classList.add("DocsTargeted"), Px) {
+                                var Ux;
+                                const xx = Px.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
+                                (null !== (Ux = Px.closest(".DocsChangelogEntry")) && void 0 !== Ux ? Ux : Px).scrollIntoView({
+                                  block: xx ? "center" : "start",
+                                  behavior: gx ? "smooth" : "auto"
                                 })
-                              } else Qb || ib.scrollTo({
+                              } else gx || cx.scrollTo({
                                 top: 0
                               })
-                            }), [ib, mb.pathname, mb.hash, mb.key]);
-                            const pb = (0, Yb.useCallback)((() => {
-                                Nb(!1)
+                            }), [cx, zx.pathname, zx.hash, zx.key]);
+                            const Bx = (0, Zx.useCallback)((() => {
+                                Yx(!1)
                               }), []),
-                              Mb = (0, Yb.useCallback)((bb => {
-                                Ab({
-                                  hash: bb
+                              ex = (0, Zx.useCallback)((xx => {
+                                kx({
+                                  hash: xx
                                 })
-                              }), [Ab]);
-                            if (eb) return (0, Gb.jsx)(rb.d, {
+                              }), [kx]);
+                            if (Cx) return (0, Nx.jsx)(Fx.e, {
                               replace: !0,
-                              to: yb(Lb, eb.page, eb.anchor)
+                              to: Sx(px, Cx.page, Cx.anchor)
                             });
-                            if (!Fb) return (0, Gb.jsx)(rb.d, {
+                            if (!sx) return (0, Nx.jsx)(Fx.e, {
                               replace: !0,
-                              to: Lb
+                              to: px
                             });
-                            const ob = Qb ? "div" : "main";
-                            return (0, Gb.jsx)(GL.Provider, {
-                              value: Lb,
-                              children: (0, Gb.jsx)(TL.Provider, {
-                                value: ib,
-                                children: (0, Gb.jsxs)("div", {
-                                  ref: ab,
-                                  className: Hb()("DocsSite", {
-                                    Embedded: Qb,
-                                    NavOpen: lb
+                            const Xx = gx ? "div" : "main";
+                            return (0, Nx.jsx)(Np.Provider, {
+                              value: px,
+                              children: (0, Nx.jsx)(lp.Provider, {
+                                value: cx,
+                                children: (0, Nx.jsxs)("div", {
+                                  ref: vx,
+                                  className: Ux()("DocsSite", {
+                                    Embedded: gx,
+                                    NavOpen: dx
                                   }),
-                                  "data-theme": Xb,
-                                  children: [(0, Gb.jsxs)("header", {
+                                  "data-theme": wx,
+                                  children: [(0, Nx.jsxs)("header", {
                                     className: "DocsTopBar",
-                                    children: [(0, Gb.jsx)("button", {
+                                    children: [(0, Nx.jsx)("button", {
                                       type: "button",
                                       className: "DocsIconButton DocsMenuButton",
-                                      "aria-label": lb ? "Close menu" : "Open menu",
-                                      "aria-expanded": lb,
+                                      "aria-label": dx ? "Close menu" : "Open menu",
+                                      "aria-expanded": dx,
                                       onClick: () => {
-                                        Nb(!lb)
+                                        Yx(!dx)
                                       },
-                                      children: (0, Gb.jsx)(kb, {
-                                        name: lb ? "cross" : "menu"
+                                      children: (0, Nx.jsx)(Ix, {
+                                        name: dx ? "cross" : "menu"
                                       })
-                                    }), (0, Gb.jsxs)(Sb.c, {
-                                      to: Lb,
+                                    }), (0, Nx.jsxs)(bx.d, {
+                                      to: px,
                                       className: "DocsBrand",
-                                      children: [(0, Gb.jsx)("img", {
+                                      children: [(0, Nx.jsx)("img", {
                                         src: "/favicon.svg",
                                         alt: "",
                                         width: 28,
                                         height: 28
-                                      }), (0, Gb.jsx)("span", {
+                                      }), (0, Nx.jsx)("span", {
                                         className: "DocsBrandName",
                                         children: "Bloxd"
-                                      }), (0, Gb.jsx)("span", {
+                                      }), (0, Nx.jsx)("span", {
                                         className: "DocsBrandTag",
                                         children: "Code API"
                                       })]
-                                    }), (0, Gb.jsxs)("button", {
+                                    }), (0, Nx.jsxs)("button", {
                                       type: "button",
                                       className: "DocsSearchTrigger",
                                       onClick: () => {
-                                        xb(!0)
+                                        hx(!0)
                                       },
-                                      children: [(0, Gb.jsx)(kb, {
+                                      children: [(0, Nx.jsx)(Ix, {
                                         name: "magnifying-glass"
-                                      }), (0, Gb.jsx)("span", {
+                                      }), (0, Nx.jsx)("span", {
                                         className: "DocsSearchTriggerLabel",
                                         children: "Search docs"
-                                      }), (0, Gb.jsxs)("kbd", {
-                                        children: [ZH ? "\u2318" : "Ctrl", " K"]
+                                      }), (0, Nx.jsxs)("kbd", {
+                                        children: [EU ? "\u2318" : "Ctrl", " K"]
                                       })]
-                                    }), (0, Gb.jsxs)("div", {
+                                    }), (0, Nx.jsxs)("div", {
                                       className: "DocsTopBarLinks",
-                                      children: [(0, Gb.jsxs)("a", {
-                                        href: DH,
+                                      children: [(0, Nx.jsxs)("a", {
+                                        href: rU,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, Gb.jsx)(kb, {
+                                        children: [(0, Nx.jsx)(Ix, {
                                           name: "discord"
-                                        }), (0, Gb.jsx)("span", {
+                                        }), (0, Nx.jsx)("span", {
                                           children: "Discord"
                                         })]
-                                      }), (0, Gb.jsxs)("a", {
-                                        href: WH,
+                                      }), (0, Nx.jsxs)("a", {
+                                        href: iU,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, Gb.jsx)(kb, {
+                                        children: [(0, Nx.jsx)(Ix, {
                                           name: "external-link"
-                                        }), (0, Gb.jsx)("span", {
+                                        }), (0, Nx.jsx)("span", {
                                           children: "GitHub"
                                         })]
-                                      }), !Qb && (0, Gb.jsxs)(Sb.c, {
+                                      }), !gx && (0, Nx.jsxs)(bx.d, {
                                         to: "/",
                                         className: "DocsTopBarLink DocsPlayLink",
-                                        children: [(0, Gb.jsx)(kb, {
+                                        children: [(0, Nx.jsx)(Ix, {
                                           name: "play"
-                                        }), (0, Gb.jsx)("span", {
+                                        }), (0, Nx.jsx)("span", {
                                           children: "Play Bloxd"
                                         })]
-                                      }), (0, Gb.jsx)(yH, {
-                                        theme: Xb,
-                                        onChange: Tb
+                                      }), (0, Nx.jsx)(uU, {
+                                        theme: wx,
+                                        onChange: lx
                                       })]
                                     })]
-                                  }), (0, Gb.jsxs)("div", {
+                                  }), (0, Nx.jsxs)("div", {
                                     className: "DocsSiteBody",
-                                    children: [(0, Gb.jsx)("aside", {
+                                    children: [(0, Nx.jsx)("aside", {
                                       className: "DocsSidebar",
-                                      children: (0, Gb.jsx)(nH, {
-                                        basePath: Lb,
-                                        activePageId: Fb.id,
-                                        onNavigate: pb
+                                      children: (0, Nx.jsx)(jU, {
+                                        basePath: px,
+                                        activePageId: sx.id,
+                                        onNavigate: Bx
                                       })
-                                    }), (0, Gb.jsx)("div", {
+                                    }), (0, Nx.jsx)("div", {
                                       className: "DocsNavScrim",
-                                      onClick: pb
-                                    }), (0, Gb.jsxs)(ob, {
+                                      onClick: Bx
+                                    }), (0, Nx.jsxs)(Xx, {
                                       className: "DocsMain",
-                                      children: [(0, Gb.jsx)(sH, {
-                                        page: Fb,
-                                        onTocChange: gb
-                                      }, Fb.id), (0, Gb.jsx)(vH, {
-                                        basePath: Lb,
-                                        pageId: Fb.id
+                                      children: [(0, Nx.jsx)(hU, {
+                                        page: sx,
+                                        onTocChange: Lx
+                                      }, sx.id), (0, Nx.jsx)(RU, {
+                                        basePath: px,
+                                        pageId: sx.id
                                       })]
-                                    }), (0, Gb.jsx)("aside", {
-                                      className: Hb()("DocsToc", {
-                                        Timeline: "changelog" === Fb.layout
+                                    }), (0, Nx.jsx)("aside", {
+                                      className: Ux()("DocsToc", {
+                                        Timeline: "changelog" === sx.layout
                                       }),
                                       "aria-label": "On this page",
-                                      children: (0, Gb.jsx)(gH, {
-                                        isChangelog: "changelog" === Fb.layout,
-                                        toc: zb,
-                                        activeAnchor: Jb,
-                                        onNavigate: Mb
+                                      children: (0, Nx.jsx)(TU, {
+                                        isChangelog: "changelog" === sx.layout,
+                                        toc: nx,
+                                        activeAnchor: Tx,
+                                        onNavigate: ex
                                       })
                                     })]
-                                  }), (0, Gb.jsx)(CH, {}), sb && (0, Gb.jsx)(hH, {
-                                    basePath: Lb,
+                                  }), (0, Nx.jsx)(VU, {}), qx && (0, Nx.jsx)(tU, {
+                                    basePath: px,
                                     onClose: () => {
-                                      xb(!1)
+                                      hx(!1)
                                     }
                                   })]
                                 })
                               })
                             })
                           }
-                        }, 6864: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            e: () => rb
+                        }, 6872: (xx, px, gx) => {
+                          gx.d(px, {
+                            e: () => Fx
                           });
-                          var Yb = Qb(73),
-                            Vb = Qb(430),
-                            Hb = Qb(2556),
-                            Sb = Qb(1569);
+                          var Zx = gx(74),
+                            Px = gx(475),
+                            Ux = gx(2556),
+                            bx = gx(1526);
 
-                          function rb(bb) {
+                          function Fx(xx) {
                             let {
-                              text: Lb
-                            } = bb;
-                            const Qb = [];
-                            let rb = "";
-                            return (0, Vb.lc)(Lb).forEach(((bb, Lb) => {
-                              if ("string" === typeof bb || !(0, Hb.g)(bb.icon)) return void(rb += "string" === typeof bb ? bb : bb.icon);
-                              const Vb = Math.max(0, rb.trimEnd().search(/\S{1,12}$/));
-                              Qb.push((0, Sb.jsxs)(Yb.Fragment, {
-                                children: [rb.slice(0, Vb), (0, Sb.jsxs)("span", {
+                              text: px
+                            } = xx;
+                            const gx = [];
+                            let Fx = "";
+                            return (0, Px.bc)(px).forEach(((xx, px) => {
+                              if ("string" === typeof xx || !(0, Ux.g)(xx.icon)) return void(Fx += "string" === typeof xx ? xx : xx.icon);
+                              const Px = Math.max(0, Fx.trimEnd().search(/\S{1,12}$/));
+                              gx.push((0, bx.jsxs)(Zx.Fragment, {
+                                children: [Fx.slice(0, Px), (0, bx.jsxs)("span", {
                                   className: "InlineIconTextGlue",
-                                  children: [rb.slice(Vb), (0, Sb.jsx)("span", {
+                                  children: [Fx.slice(Px), (0, bx.jsx)("span", {
                                     className: "InlineIconTextIcon",
                                     role: "img",
-                                    "aria-label": bb.icon,
-                                    children: (0, Sb.jsx)(Hb.c, {
-                                      itemName: bb.icon,
+                                    "aria-label": xx.icon,
+                                    children: (0, bx.jsx)(Ux.d, {
+                                      itemName: xx.icon,
                                       amount: 0
                                     })
                                   })]
                                 })]
-                              }, Lb)), rb = ""
-                            })), Qb.push(rb), (0, Sb.jsx)(Sb.Fragment, {
-                              children: Qb
+                              }, px)), Fx = ""
+                            })), gx.push(Fx), (0, bx.jsx)(bx.Fragment, {
+                              children: gx
                             })
                           }
-                        }, 6793: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            f: () => ab,
-                            b: () => ib
+                        }, 6796: (xx, px, gx) => {
+                          gx.d(px, {
+                            e: () => vx,
+                            d: () => cx
                           });
-                          var Yb = Qb(73),
-                            Vb = Qb(1804),
-                            Hb = Qb(2367),
-                            Sb = Qb(6796),
-                            rb = Qb(1569);
-                          const fb = (0, Yb.memo)((function(bb) {
+                          var Zx = gx(74),
+                            Px = gx(1764),
+                            Ux = gx(2357),
+                            bx = gx(6803),
+                            Fx = gx(1526);
+                          const fx = (0, Zx.memo)((function(xx) {
                             let {
-                              initialParameters: Lb
-                            } = bb;
-                            const Qb = (0, Yb.useRef)(null),
-                              Vb = (0, Yb.useRef)(null),
-                              fb = (0, Yb.useRef)(0),
-                              mb = (0, Yb.useRef)(null),
-                              Ab = Lb.description,
-                              Fb = Lb.fQ,
+                              initialParameters: px
+                            } = xx;
+                            const gx = (0, Zx.useRef)(null),
+                              Px = (0, Zx.useRef)(null),
+                              fx = (0, Zx.useRef)(0),
+                              zx = (0, Zx.useRef)(null),
+                              kx = px.description,
+                              sx = px.vg,
                               {
-                                scale: wb,
-                                rotation: Xb
-                              } = null !== Lb && void 0 !== Lb ? Lb : {},
-                              Gb = (0, Sb.e)();
-                            return (0, Yb.useEffect)((() => {
-                              const bb = Gb.onFrame((() => {
-                                const bb = Gb.getState();
-                                if (!bb.isActive || !Qb.current || !Vb.current) return;
-                                const Lb = bb.state;
-                                if (Qb.current.value = Lb.progress, Lb.clickCount > fb.current) {
-                                  fb.current = Lb.clickCount;
-                                  const bb = Vb.current;
-                                  bb.classList.add("pulse"), mb.current = setTimeout((() => {
-                                    bb.classList.remove("pulse")
+                                scale: ax,
+                                rotation: wx
+                              } = null !== px && void 0 !== px ? px : {},
+                              Nx = (0, bx.e)();
+                            return (0, Zx.useEffect)((() => {
+                              const xx = Nx.onFrame((() => {
+                                const xx = Nx.getState();
+                                if (!xx.isActive || !gx.current || !Px.current) return;
+                                const px = xx.state;
+                                if (gx.current.value = px.progress, px.clickCount > fx.current) {
+                                  fx.current = px.clickCount;
+                                  const xx = Px.current;
+                                  xx.classList.add("pulse"), zx.current = setTimeout((() => {
+                                    xx.classList.remove("pulse")
                                   }), 100)
                                 }
                               }));
                               return () => {
-                                clearTimeout(mb.current), bb()
+                                clearTimeout(zx.current), xx()
                               }
-                            }), [Gb]), (0, rb.jsx)(rb.Fragment, {
-                              children: (0, rb.jsxs)("div", {
+                            }), [Nx]), (0, Fx.jsx)(Fx.Fragment, {
+                              children: (0, Fx.jsxs)("div", {
                                 className: "QTEProgressBarWrapper",
                                 style: {
-                                  ...null !== wb && {
-                                    "--scale": wb
+                                  ...null !== ax && {
+                                    "--scale": ax
                                   },
-                                  ...null !== Xb && {
-                                    "--rotation": `${Xb}deg`
+                                  ...null !== wx && {
+                                    "--rotation": `${wx}deg`
                                   }
                                 },
-                                children: [(0, rb.jsx)("progress", {
+                                children: [(0, Fx.jsx)("progress", {
                                   id: "catch",
                                   max: 100,
                                   className: "QTEProgressBar",
-                                  ref: Qb
-                                }), (0, rb.jsx)("span", {
+                                  ref: gx
+                                }), (0, Fx.jsx)("span", {
                                   className: "QTEProgressBarInteractionIndicator",
-                                  ref: Vb,
-                                  children: (0, rb.jsx)(Hb.d, {
+                                  ref: Px,
+                                  children: (0, Fx.jsx)(Ux.e, {
                                     text: [{
-                                      icon: Fb
+                                      icon: sx
                                     }]
                                   })
-                                }), (0, rb.jsx)("div", {
+                                }), (0, Fx.jsx)("div", {
                                   className: "QTEProgressBarDescription",
-                                  children: (0, rb.jsx)(Hb.d, {
-                                    text: Ab
+                                  children: (0, Fx.jsx)(Ux.e, {
+                                    text: kx
                                   })
                                 })]
                               })
                             })
                           }));
-                          var mb = Qb(1385),
-                            Ab = Qb.n(mb);
-                          const Fb = 2 * Math.PI * 90,
-                            wb = (0, Yb.memo)((function(bb) {
+                          var zx = gx(1352),
+                            kx = gx.n(zx);
+                          const sx = 2 * Math.PI * 90,
+                            ax = (0, Zx.memo)((function(xx) {
                               let {
-                                initialParameters: Lb
-                              } = bb;
-                              const Qb = (0, Yb.useRef)(null),
-                                Vb = (0, Yb.useRef)(null),
-                                fb = (0, Yb.useRef)(null),
-                                mb = Lb.label,
-                                wb = Lb.icon,
-                                Xb = Lb.FQ,
+                                initialParameters: px
+                              } = xx;
+                              const gx = (0, Zx.useRef)(null),
+                                Px = (0, Zx.useRef)(null),
+                                fx = (0, Zx.useRef)(null),
+                                zx = px.label,
+                                ax = px.icon,
+                                wx = px.qg,
                                 {
-                                  scale: Gb,
-                                  rotation: Tb,
-                                  wQ: kb
-                                } = null !== Lb && void 0 !== Lb ? Lb : {},
-                                ib = (0, Sb.e)();
-                              return (0, Yb.useEffect)((() => {
-                                const bb = ib.onFrame((() => {
-                                  var bb, Lb;
-                                  const Yb = ib.getState();
-                                  if (!Yb.isActive || !Vb.current) return;
-                                  const Hb = Yb.state,
-                                    Sb = null !== (bb = Hb.timeRemaining) && void 0 !== bb ? bb : 0,
-                                    rb = null !== (Lb = Hb.AQ) && void 0 !== Lb ? Lb : 1,
-                                    mb = Fb * (1 - Sb / rb);
-                                  Vb.current.style.strokeDashoffset = `${mb}`, Qb.current && (Qb.current.style.opacity = Sb > 0 ? "1" : "0"), fb.current && Xb && (fb.current.textContent = `${(Sb/1e3).toFixed(1)}s`)
+                                  scale: Nx,
+                                  rotation: lx,
+                                  hg: Ix
+                                } = null !== px && void 0 !== px ? px : {},
+                                cx = (0, bx.e)();
+                              return (0, Zx.useEffect)((() => {
+                                const xx = cx.onFrame((() => {
+                                  var xx, px;
+                                  const Zx = cx.getState();
+                                  if (!Zx.isActive || !Px.current) return;
+                                  const Ux = Zx.state,
+                                    bx = null !== (xx = Ux.timeRemaining) && void 0 !== xx ? xx : 0,
+                                    Fx = null !== (px = Ux.Yg) && void 0 !== px ? px : 1,
+                                    zx = sx * (1 - bx / Fx);
+                                  Px.current.style.strokeDashoffset = `${zx}`, gx.current && (gx.current.style.opacity = bx > 0 ? "1" : "0"), fx.current && wx && (fx.current.textContent = `${(bx/1e3).toFixed(1)}s`)
                                 }));
                                 return () => {
-                                  bb()
+                                  xx()
                                 }
-                              }), [ib, Xb]), (0, rb.jsxs)("div", {
+                              }), [cx, wx]), (0, Fx.jsxs)("div", {
                                 className: "QTETimedClick",
-                                ref: Qb,
+                                ref: gx,
                                 style: {
-                                  ...null !== Gb && {
-                                    "--scale": Gb
+                                  ...null !== Nx && {
+                                    "--scale": Nx
                                   },
-                                  ...null !== Tb && {
-                                    "--rotation": `${Tb}deg`
+                                  ...null !== lx && {
+                                    "--rotation": `${lx}deg`
                                   }
                                 },
-                                children: [(0, rb.jsxs)("div", {
+                                children: [(0, Fx.jsxs)("div", {
                                   className: "QTETimedClickCircleContainer",
-                                  children: [(0, rb.jsxs)("svg", {
+                                  children: [(0, Fx.jsxs)("svg", {
                                     className: "QTETimedClickCircularProgress",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, rb.jsx)("circle", {
+                                    children: [(0, Fx.jsx)("circle", {
                                       className: "QTETimedClickProgressTrack",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
                                       fill: "none",
                                       strokeWidth: "12"
-                                    }), (0, rb.jsx)("circle", {
+                                    }), (0, Fx.jsx)("circle", {
                                       className: "QTETimedClickProgressArc",
                                       cx: "100",
                                       cy: "100",
@@ -6059,80 +6059,80 @@ export const modules = {
                                       fill: "none",
                                       strokeWidth: "12",
                                       strokeLinecap: "square",
-                                      strokeDasharray: Fb,
-                                      ref: Vb
+                                      strokeDasharray: sx,
+                                      ref: Px
                                     })]
-                                  }), (0, rb.jsx)("div", {
+                                  }), (0, Fx.jsx)("div", {
                                     className: "QTETimedClickCenterContent",
-                                    children: (0, rb.jsx)(Hb.d, {
+                                    children: (0, Fx.jsx)(Ux.e, {
                                       text: [{
-                                        icon: wb
+                                        icon: ax
                                       }],
-                                      className: Ab()("QTETimedClickInnerText", {
-                                        QTETimedClickBreathe: kb
+                                      className: kx()("QTETimedClickInnerText", {
+                                        QTETimedClickBreathe: Ix
                                       })
                                     })
                                   })]
-                                }), (0, rb.jsxs)("div", {
+                                }), (0, Fx.jsxs)("div", {
                                   className: "QTETimedClickRightTextContainer",
-                                  children: [(0, rb.jsx)(Hb.d, {
-                                    text: mb,
+                                  children: [(0, Fx.jsx)(Ux.e, {
+                                    text: zx,
                                     className: "QTETimedClickLabelText"
-                                  }), Xb && (0, rb.jsx)("span", {
+                                  }), wx && (0, Fx.jsx)("span", {
                                     className: "QTETimedClickTimeText",
-                                    ref: fb
+                                    ref: fx
                                   })]
                                 })]
                               })
                             })),
-                            Xb = (0, Yb.memo)((function(bb) {
+                            wx = (0, Zx.memo)((function(xx) {
                               let {
-                                initialParameters: Lb
-                              } = bb;
-                              const Qb = (0, Yb.useRef)(null),
-                                Vb = (0, Yb.useRef)(null),
-                                fb = (0, Yb.useRef)(null),
-                                mb = (0, Yb.useRef)(!1),
-                                Ab = Lb.description,
-                                Fb = null === Lb || void 0 === Lb ? void 0 : Lb.icon,
-                                wb = (0, Sb.e)();
-                              return (0, Yb.useEffect)((() => {
-                                const bb = wb.onFrame((() => {
-                                  const bb = wb.getState();
-                                  if (!bb.isActive) return;
-                                  const Lb = bb.state;
-                                  if (Qb.current) {
-                                    const bb = 100 * (Lb.catchZonePosition - Lb.TQ / 2);
-                                    Qb.current.style.left = `${bb}%`, Qb.current.style.width = 100 * Lb.TQ + "%", Lb.isCatching !== mb.current && (mb.current = Lb.isCatching, Lb.isCatching ? Qb.current.classList.add("catching") : Qb.current.classList.remove("catching"))
+                                initialParameters: px
+                              } = xx;
+                              const gx = (0, Zx.useRef)(null),
+                                Px = (0, Zx.useRef)(null),
+                                fx = (0, Zx.useRef)(null),
+                                zx = (0, Zx.useRef)(!1),
+                                kx = px.description,
+                                sx = null === px || void 0 === px ? void 0 : px.icon,
+                                ax = (0, bx.e)();
+                              return (0, Zx.useEffect)((() => {
+                                const xx = ax.onFrame((() => {
+                                  const xx = ax.getState();
+                                  if (!xx.isActive) return;
+                                  const px = xx.state;
+                                  if (gx.current) {
+                                    const xx = 100 * (px.catchZonePosition - px.og / 2);
+                                    gx.current.style.left = `${xx}%`, gx.current.style.width = 100 * px.og + "%", px.isCatching !== zx.current && (zx.current = px.isCatching, px.isCatching ? gx.current.classList.add("catching") : gx.current.classList.remove("catching"))
                                   }
-                                  Vb.current && (Vb.current.style.left = 100 * Lb.moverPosition + "%"), fb.current && (fb.current.value = Lb.progress)
+                                  Px.current && (Px.current.style.left = 100 * px.moverPosition + "%"), fx.current && (fx.current.value = px.progress)
                                 }));
                                 return () => {
-                                  bb()
+                                  xx()
                                 }
-                              }), [wb]), (0, rb.jsxs)("div", {
+                              }), [ax]), (0, Fx.jsxs)("div", {
                                 className: "QTEGravityBar",
-                                children: [(0, rb.jsx)("div", {
+                                children: [(0, Fx.jsx)("div", {
                                   className: "QTEGravityBarDescription",
-                                  children: (0, rb.jsx)(Hb.d, {
-                                    text: Ab
+                                  children: (0, Fx.jsx)(Ux.e, {
+                                    text: kx
                                   })
-                                }), (0, rb.jsx)("progress", {
+                                }), (0, Fx.jsx)("progress", {
                                   max: 100,
                                   className: "QTEGravityBarProgress",
-                                  ref: fb
-                                }), (0, rb.jsxs)("div", {
+                                  ref: fx
+                                }), (0, Fx.jsxs)("div", {
                                   className: "QTEGravityBarTrack",
-                                  children: [(0, rb.jsx)("div", {
+                                  children: [(0, Fx.jsx)("div", {
                                     className: "QTEGravityBarCatchZone",
-                                    ref: Qb
-                                  }), (0, rb.jsx)("div", {
+                                    ref: gx
+                                  }), (0, Fx.jsx)("div", {
                                     className: "QTEGravityBarMover",
-                                    ref: Vb,
-                                    children: (0, rb.jsx)("span", {
-                                      children: Fb && (0, rb.jsx)(Hb.d, {
+                                    ref: Px,
+                                    children: (0, Fx.jsx)("span", {
+                                      children: sx && (0, Fx.jsx)(Ux.e, {
                                         text: [{
-                                          icon: Fb,
+                                          icon: sx,
                                           style: {
                                             fontSize: "4rem"
                                           }
@@ -6143,1073 +6143,1073 @@ export const modules = {
                                 })]
                               })
                             }));
-                          var Gb = Qb(745);
-                          const Tb = (0, Yb.memo)((function(bb) {
+                          var Nx = gx(757);
+                          const lx = (0, Zx.memo)((function(xx) {
                               let {
-                                initialParameters: Lb
-                              } = bb;
-                              const Qb = (0, Yb.useRef)(null),
-                                Vb = Lb.label,
-                                fb = Lb.xQ,
+                                initialParameters: px
+                              } = xx;
+                              const gx = (0, Zx.useRef)(null),
+                                Px = px.label,
+                                fx = px.yg,
                                 {
-                                  icon: mb,
-                                  scale: Ab,
-                                  rotation: Fb
-                                } = null !== Lb && void 0 !== Lb ? Lb : {},
-                                wb = 100 * (.5 - fb / 2),
-                                Xb = 100 * fb,
-                                Tb = (0, Sb.e)();
-                              return (0, Yb.useEffect)((() => {
-                                const bb = Tb.onFrame((() => {
-                                  const bb = Tb.getState();
-                                  if (!bb.isActive || !Qb.current) return;
-                                  const Lb = bb.state;
-                                  Qb.current.style.left = 100 * Lb.markerPosition + "%"
+                                  icon: zx,
+                                  scale: kx,
+                                  rotation: sx
+                                } = null !== px && void 0 !== px ? px : {},
+                                ax = 100 * (.5 - fx / 2),
+                                wx = 100 * fx,
+                                lx = (0, bx.e)();
+                              return (0, Zx.useEffect)((() => {
+                                const xx = lx.onFrame((() => {
+                                  const xx = lx.getState();
+                                  if (!xx.isActive || !gx.current) return;
+                                  const px = xx.state;
+                                  gx.current.style.left = 100 * px.markerPosition + "%"
                                 }));
                                 return () => {
-                                  bb()
+                                  xx()
                                 }
-                              }), [Tb]), (0, rb.jsxs)("div", {
+                              }), [lx]), (0, Fx.jsxs)("div", {
                                 className: "QTEPrecisionBarWrapper",
                                 style: {
-                                  ...!(0, Gb.I)(Ab) && {
-                                    "--scale": Ab
+                                  ...!(0, Nx.P)(kx) && {
+                                    "--scale": kx
                                   },
-                                  ...!(0, Gb.I)(Fb) && {
-                                    "--rotation": `${Fb}deg`
+                                  ...!(0, Nx.P)(sx) && {
+                                    "--rotation": `${sx}deg`
                                   }
                                 },
-                                children: [mb && (0, rb.jsx)(Hb.d, {
+                                children: [zx && (0, Fx.jsx)(Ux.e, {
                                   text: [{
-                                    icon: mb
+                                    icon: zx
                                   }],
                                   className: "QTEPrecisionBarIcon"
-                                }), (0, rb.jsxs)("div", {
+                                }), (0, Fx.jsxs)("div", {
                                   className: "QTEPrecisionBarTrack",
-                                  children: [(0, rb.jsx)("div", {
+                                  children: [(0, Fx.jsx)("div", {
                                     className: "QTEPrecisionBarSuccessZone",
                                     style: {
-                                      left: `${wb}%`,
-                                      width: `${Xb}%`
+                                      left: `${ax}%`,
+                                      width: `${wx}%`
                                     }
-                                  }), (0, rb.jsx)("div", {
+                                  }), (0, Fx.jsx)("div", {
                                     className: "QTEPrecisionBarMarker",
-                                    ref: Qb
+                                    ref: gx
                                   })]
-                                }), (0, rb.jsx)("div", {
+                                }), (0, Fx.jsx)("div", {
                                   className: "QTEPrecisionBarLabel",
-                                  children: (0, rb.jsx)(Hb.d, {
-                                    text: Vb
+                                  children: (0, Fx.jsx)(Ux.e, {
+                                    text: Px
                                   })
                                 })]
                               })
                             })),
-                            kb = (0, Yb.memo)((function(bb) {
+                            Ix = (0, Zx.memo)((function(xx) {
                               let {
-                                initialParameters: Lb
-                              } = bb;
-                              const Qb = (0, Yb.useRef)(null),
-                                [Vb, fb] = (0, Yb.useState)((() => new Array(Lb.gQ).fill("pending"))),
-                                [mb, Ab] = (0, Yb.useState)((() => {
-                                  const bb = Lb.KQ;
-                                  return (0, Gb.I)(bb) || bb <= 0 ? [] : new Array(bb).fill("pending")
+                                initialParameters: px
+                              } = xx;
+                              const gx = (0, Zx.useRef)(null),
+                                [Px, fx] = (0, Zx.useState)((() => new Array(px.Jg).fill("pending"))),
+                                [zx, kx] = (0, Zx.useState)((() => {
+                                  const xx = px.Wg;
+                                  return (0, Nx.P)(xx) || xx <= 0 ? [] : new Array(xx).fill("pending")
                                 })),
-                                Fb = Lb.label,
+                                sx = px.label,
                                 {
-                                  icon: wb
-                                } = Lb,
-                                Xb = (0, Yb.useRef)(0),
-                                Tb = (0, Yb.useRef)(0),
-                                kb = (0, Yb.useRef)([]),
-                                ib = (0, Sb.e)();
-                              return (0, Yb.useEffect)((() => {
-                                const bb = ib.onFrame((() => {
-                                  const bb = ib.getState();
-                                  if (!bb.isActive || !Qb.current) return;
-                                  const Lb = bb.state,
-                                    Yb = 30 + 60 * Lb.outerCircleProgress;
-                                  if (Qb.current.setAttribute("r", String(Yb)), !0 === Lb.lastClickResult && Lb.successes > Xb.current) {
-                                    Qb.current.classList.remove("QTERhythmClickOuterCircle--miss"), Qb.current.classList.add("QTERhythmClickOuterCircle--hit");
-                                    const bb = setTimeout((() => {
-                                      var bb;
-                                      null === (bb = Qb.current) || void 0 === bb || bb.classList.remove("QTERhythmClickOuterCircle--hit")
+                                  icon: ax
+                                } = px,
+                                wx = (0, Zx.useRef)(0),
+                                lx = (0, Zx.useRef)(0),
+                                Ix = (0, Zx.useRef)([]),
+                                cx = (0, bx.e)();
+                              return (0, Zx.useEffect)((() => {
+                                const xx = cx.onFrame((() => {
+                                  const xx = cx.getState();
+                                  if (!xx.isActive || !gx.current) return;
+                                  const px = xx.state,
+                                    Zx = 30 + 60 * px.outerCircleProgress;
+                                  if (gx.current.setAttribute("r", String(Zx)), !0 === px.lastClickResult && px.successes > wx.current) {
+                                    gx.current.classList.remove("QTERhythmClickOuterCircle--miss"), gx.current.classList.add("QTERhythmClickOuterCircle--hit");
+                                    const xx = setTimeout((() => {
+                                      var xx;
+                                      null === (xx = gx.current) || void 0 === xx || xx.classList.remove("QTERhythmClickOuterCircle--hit")
                                     }), 200);
-                                    kb.current.push(bb)
-                                  } else if (!1 === Lb.lastClickResult && Lb.misses > Tb.current) {
-                                    Qb.current.classList.remove("QTERhythmClickOuterCircle--hit"), Qb.current.classList.add("QTERhythmClickOuterCircle--miss");
-                                    const bb = setTimeout((() => {
-                                      var bb;
-                                      null === (bb = Qb.current) || void 0 === bb || bb.classList.remove("QTERhythmClickOuterCircle--miss")
+                                    Ix.current.push(xx)
+                                  } else if (!1 === px.lastClickResult && px.misses > lx.current) {
+                                    gx.current.classList.remove("QTERhythmClickOuterCircle--hit"), gx.current.classList.add("QTERhythmClickOuterCircle--miss");
+                                    const xx = setTimeout((() => {
+                                      var xx;
+                                      null === (xx = gx.current) || void 0 === xx || xx.classList.remove("QTERhythmClickOuterCircle--miss")
                                     }), 200);
-                                    kb.current.push(bb)
+                                    Ix.current.push(xx)
                                   }
-                                  Lb.successes === Xb.current && Lb.misses === Tb.current || (Xb.current = Lb.successes, Tb.current = Lb.misses, fb((bb => {
-                                    const Qb = [...bb];
-                                    for (let Yb = 0; Yb < Lb.gQ; Yb++) Qb[Yb] = Yb < Lb.successes ? "success" : "pending";
-                                    return Qb
-                                  })), Ab((bb => {
-                                    if (0 === bb.length) return bb;
-                                    const Qb = [...bb];
-                                    for (let Yb = 0; Yb < Qb.length; Yb++) Qb[Yb] = Yb < Lb.misses ? "miss" : "pending";
-                                    return Qb
+                                  px.successes === wx.current && px.misses === lx.current || (wx.current = px.successes, lx.current = px.misses, fx((xx => {
+                                    const gx = [...xx];
+                                    for (let Zx = 0; Zx < px.Jg; Zx++) gx[Zx] = Zx < px.successes ? "success" : "pending";
+                                    return gx
+                                  })), kx((xx => {
+                                    if (0 === xx.length) return xx;
+                                    const gx = [...xx];
+                                    for (let Zx = 0; Zx < gx.length; Zx++) gx[Zx] = Zx < px.misses ? "miss" : "pending";
+                                    return gx
                                   })))
                                 }));
                                 return () => {
-                                  bb();
-                                  for (const bb of kb.current) clearTimeout(bb);
-                                  kb.current = []
+                                  xx();
+                                  for (const xx of Ix.current) clearTimeout(xx);
+                                  Ix.current = []
                                 }
-                              }), [ib]), (0, rb.jsxs)("div", {
+                              }), [cx]), (0, Fx.jsxs)("div", {
                                 className: "QTERhythmClickWrapper",
-                                children: [(0, rb.jsx)("div", {
+                                children: [(0, Fx.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: Vb.map(((bb, Lb) => (0, rb.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("success" === bb ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
-                                  }, Lb)))
-                                }), (0, rb.jsxs)("div", {
+                                  children: Px.map(((xx, px) => (0, Fx.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("success" === xx ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+                                  }, px)))
+                                }), (0, Fx.jsxs)("div", {
                                   className: "QTERhythmClickCircleContainer",
-                                  children: [(0, rb.jsxs)("svg", {
+                                  children: [(0, Fx.jsxs)("svg", {
                                     className: "QTERhythmClickSvg",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, rb.jsx)("circle", {
+                                    children: [(0, Fx.jsx)("circle", {
                                       className: "QTERhythmClickInnerCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 30
-                                    }), (0, rb.jsx)("circle", {
+                                    }), (0, Fx.jsx)("circle", {
                                       className: "QTERhythmClickOuterCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
-                                      ref: Qb
+                                      ref: gx
                                     })]
-                                  }), wb && (0, rb.jsx)("div", {
+                                  }), ax && (0, Fx.jsx)("div", {
                                     className: "QTERhythmClickCenterContent",
-                                    children: (0, rb.jsx)(Hb.d, {
+                                    children: (0, Fx.jsx)(Ux.e, {
                                       text: [{
-                                        icon: wb
+                                        icon: ax
                                       }],
                                       className: "QTERhythmClickIcon"
                                     })
                                   })]
-                                }), mb.length > 0 && (0, rb.jsx)("div", {
+                                }), zx.length > 0 && (0, Fx.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: mb.map(((bb, Lb) => (0, rb.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("miss" === bb ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
-                                  }, Lb)))
-                                }), (0, rb.jsx)("div", {
+                                  children: zx.map(((xx, px) => (0, Fx.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("miss" === xx ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+                                  }, px)))
+                                }), (0, Fx.jsx)("div", {
                                   className: "QTERhythmClickLabel",
-                                  children: (0, rb.jsx)(Hb.d, {
-                                    text: Fb
+                                  children: (0, Fx.jsx)(Ux.e, {
+                                    text: sx
                                   })
                                 })]
                               })
                             }));
 
-                          function ib(bb) {
+                          function cx(xx) {
                             let {
-                              qte: Lb
-                            } = bb;
-                            switch (Lb.type) {
+                              qte: px
+                            } = xx;
+                            switch (px.type) {
                               case "progressBar":
-                                return (0, rb.jsx)(fb, {
-                                  initialParameters: Lb.parameters
+                                return (0, Fx.jsx)(fx, {
+                                  initialParameters: px.parameters
                                 });
                               case "timedClick":
-                                return (0, rb.jsx)(wb, {
-                                  initialParameters: Lb.parameters
+                                return (0, Fx.jsx)(ax, {
+                                  initialParameters: px.parameters
                                 });
                               case "gravityBar":
-                                return (0, rb.jsx)(Xb, {
-                                  initialParameters: Lb.parameters
+                                return (0, Fx.jsx)(wx, {
+                                  initialParameters: px.parameters
                                 });
                               case "precisionBar":
-                                return (0, rb.jsx)(Tb, {
-                                  initialParameters: Lb.parameters
+                                return (0, Fx.jsx)(lx, {
+                                  initialParameters: px.parameters
                                 });
                               case "rhythmClick":
-                                return (0, rb.jsx)(kb, {
-                                  initialParameters: Lb.parameters
+                                return (0, Fx.jsx)(Ix, {
+                                  initialParameters: px.parameters
                                 });
                               default:
                                 return console.warn("Unknown QTE type"), null
                             }
                           }
-                          const ab = (0, Yb.memo)((function() {
-                            const [bb, Lb] = (0, Yb.useState)({
+                          const vx = (0, Zx.memo)((function() {
+                            const [xx, px] = (0, Zx.useState)({
                               type: null,
                               parameters: null,
                               state: null,
                               isActive: !1
                             });
-                            return (0, Vb.d)("qteStateUpdated", (bb => {
-                              Lb(bb)
-                            })), bb.isActive && bb.type ? (0, rb.jsx)("div", {
+                            return (0, Px.g)("qteStateUpdated", (xx => {
+                              px(xx)
+                            })), xx.isActive && xx.type ? (0, Fx.jsx)("div", {
                               className: "QTE",
                               "data-camera-keeper": "",
-                              children: (0, rb.jsx)(ib, {
-                                qte: bb
+                              children: (0, Fx.jsx)(cx, {
+                                qte: xx
                               })
                             }) : null
                           }))
-                        }, 6796: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            c: () => rb,
-                            e: () => fb
+                        }, 6803: (xx, px, gx) => {
+                          gx.d(px, {
+                            d: () => Fx,
+                            e: () => fx
                           });
-                          var Yb = Qb(73),
-                            Vb = Qb(1589),
-                            Hb = Qb(6799);
-                          const Sb = {
-                              getState: () => Hb.b.getCurrentState(),
-                              onFrame: Vb.X
+                          var Zx = gx(74),
+                            Px = gx(1547),
+                            Ux = gx(6805);
+                          const bx = {
+                              getState: () => Ux.e.getCurrentState(),
+                              onFrame: Px.G
                             },
-                            rb = (0, Yb.createContext)(Sb);
+                            Fx = (0, Zx.createContext)(bx);
 
-                          function fb() {
-                            return (0, Yb.useContext)(rb)
+                          function fx() {
+                            return (0, Zx.useContext)(Fx)
                           }
-                        }, 6870: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            e: () => Ib,
-                            h: () => jb
+                        }, 6878: (xx, px, gx) => {
+                          gx.d(px, {
+                            c: () => Dx,
+                            e: () => yx
                           });
-                          var Yb = Qb(6878),
-                            Vb = Qb(430);
-                          const Hb = 120,
-                            Sb = 260,
-                            rb = 1.15,
-                            fb = 1.2,
-                            mb = 2,
-                            Ab = 1.08,
-                            Fb = .8,
-                            wb = .95,
-                            Xb = 8,
-                            Gb = "[\"')\\]\u300d\u300f\uff09]*",
-                            Tb = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Gb}$`),
-                            kb = new RegExp(`[?\uff1f]${Gb}$`),
-                            ib = new RegExp(`[!\uff01]${Gb}$`),
-                            ab = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-                            lb = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-                            Nb = new RegExp(`[${lb}]`),
-                            sb = new RegExp(`[${lb}]|[^${lb}]+`, "g"),
-                            xb = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+                          var Zx = gx(6886),
+                            Px = gx(475);
+                          const Ux = 120,
+                            bx = 260,
+                            Fx = 1.15,
+                            fx = 1.2,
+                            zx = 2,
+                            kx = 1.08,
+                            sx = .8,
+                            ax = .95,
+                            wx = 8,
+                            Nx = "[\"')\\]\u300d\u300f\uff09]*",
+                            lx = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Nx}$`),
+                            Ix = new RegExp(`[?\uff1f]${Nx}$`),
+                            cx = new RegExp(`[!\uff01]${Nx}$`),
+                            vx = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+                            dx = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+                            Yx = new RegExp(`[${dx}]`),
+                            qx = new RegExp(`[${dx}]|[^${dx}]+`, "g"),
+                            hx = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-                          function zb(bb) {
-                            let Lb = 2166136261;
-                            for (let Qb = 0; Qb < bb.length; Qb++) Lb ^= bb.charCodeAt(Qb), Lb = Math.imul(Lb, 16777619);
-                            return (Lb >>> 0) / 4294967295 * 2 - 1
+                          function nx(xx) {
+                            let px = 2166136261;
+                            for (let gx = 0; gx < xx.length; gx++) px ^= xx.charCodeAt(gx), px = Math.imul(px, 16777619);
+                            return (px >>> 0) / 4294967295 * 2 - 1
                           }
 
-                          function Pb(bb) {
-                            var Lb;
-                            if (Nb.test(bb)) return 1;
-                            const Qb = bb.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-                              Yb = Qb.replace(/[^0-9]/g, "");
-                            if (Yb.length > 0 && !/\p{L}/u.test(Qb)) return Math.min(Yb.length, 4);
-                            const Vb = null !== (Lb = Qb.match(xb)) && void 0 !== Lb ? Lb : [];
-                            if (0 === Vb.length) {
-                              var Hb, Sb;
-                              const bb = null !== (Hb = null === (Sb = Qb.match(/\p{L}/gu)) || void 0 === Sb ? void 0 : Sb.length) && void 0 !== Hb ? Hb : 0;
-                              return 0 === bb ? 0 : Math.min(Math.max(1, Math.round(bb / 2.5)), Xb)
+                          function ox(xx) {
+                            var px;
+                            if (Yx.test(xx)) return 1;
+                            const gx = xx.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+                              Zx = gx.replace(/[^0-9]/g, "");
+                            if (Zx.length > 0 && !/\p{L}/u.test(gx)) return Math.min(Zx.length, 4);
+                            const Px = null !== (px = gx.match(hx)) && void 0 !== px ? px : [];
+                            if (0 === Px.length) {
+                              var Ux, bx;
+                              const xx = null !== (Ux = null === (bx = gx.match(/\p{L}/gu)) || void 0 === bx ? void 0 : bx.length) && void 0 !== Ux ? Ux : 0;
+                              return 0 === xx ? 0 : Math.min(Math.max(1, Math.round(xx / 2.5)), wx)
                             }
-                            const rb = Qb.replace(/[^\p{L}]/gu, ""),
-                              fb = Vb.length > 1 && "e" === Vb.at(-1) && rb.endsWith("e") && !rb.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(bb.replace(/[^\p{L}]/gu, ""));
-                            return Math.min(Vb.length - (fb ? 1 : 0), Xb)
+                            const Fx = gx.replace(/[^\p{L}]/gu, ""),
+                              fx = Px.length > 1 && "e" === Px.at(-1) && Fx.endsWith("e") && !Fx.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(xx.replace(/[^\p{L}]/gu, ""));
+                            return Math.min(Px.length - (fx ? 1 : 0), wx)
                           }
 
-                          function gb(bb) {
-                            return bb.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+                          function Lx(xx) {
+                            return xx.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
                           }
 
-                          function Jb(bb) {
-                            const Lb = bb.replace(/[^\p{L}]/gu, "");
-                            return Lb.length >= 2 && Lb === Lb.toUpperCase() && Lb !== Lb.toLowerCase()
+                          function Tx(xx) {
+                            const px = xx.replace(/[^\p{L}]/gu, "");
+                            return px.length >= 2 && px === px.toUpperCase() && px !== px.toLowerCase()
                           }
 
-                          function eb(bb, Lb) {
-                            var Qb;
-                            const Xb = Lb && (0, Yb.l)(Lb),
-                              Gb = null !== (Qb = null === Xb || void 0 === Xb ? void 0 : Xb.syllableMs) && void 0 !== Qb ? Qb : Yb.e,
-                              lb = function(bb) {
-                                const Lb = [];
-                                for (const Yb of (0, Vb.lc)(bb))
-                                  if ("string" === typeof Yb)
-                                    for (const bb of Yb.split(/(\s+)/)) {
-                                      if ("" === bb) continue;
-                                      if (/^\s+$/.test(bb)) {
-                                        Lb.push({
+                          function Cx(xx, px) {
+                            var gx;
+                            const wx = px && (0, Zx.h)(px),
+                              Nx = null !== (gx = null === wx || void 0 === wx ? void 0 : wx.syllableMs) && void 0 !== gx ? gx : Zx.b,
+                              dx = function(xx) {
+                                const px = [];
+                                for (const Zx of (0, Px.bc)(xx))
+                                  if ("string" === typeof Zx)
+                                    for (const xx of Zx.split(/(\s+)/)) {
+                                      if ("" === xx) continue;
+                                      if (/^\s+$/.test(xx)) {
+                                        px.push({
                                           kind: "space",
-                                          text: bb
+                                          text: xx
                                         });
                                         continue
                                       }
-                                      if (!Nb.test(bb)) {
-                                        Lb.push({
+                                      if (!Yx.test(xx)) {
+                                        px.push({
                                           kind: "word",
-                                          text: bb,
+                                          text: xx,
                                           delayMs: 0
                                         });
                                         continue
                                       }
-                                      let Yb = !0;
-                                      for (const Vb of null !== (Qb = bb.match(sb)) && void 0 !== Qb ? Qb : []) {
-                                        var Qb;
-                                        const bb = Lb.at(-1);
-                                        Yb || "word" !== (null === bb || void 0 === bb ? void 0 : bb.kind) || Nb.test(Vb) || /[\p{L}\p{N}]/u.test(Vb) ? (Yb || Lb.push({
+                                      let Zx = !0;
+                                      for (const Px of null !== (gx = xx.match(qx)) && void 0 !== gx ? gx : []) {
+                                        var gx;
+                                        const xx = px.at(-1);
+                                        Zx || "word" !== (null === xx || void 0 === xx ? void 0 : xx.kind) || Yx.test(Px) || /[\p{L}\p{N}]/u.test(Px) ? (Zx || px.push({
                                           kind: "space",
                                           text: "\u200b"
-                                        }), Lb.push({
+                                        }), px.push({
                                           kind: "word",
-                                          text: Vb,
+                                          text: Px,
                                           delayMs: 0
-                                        }), Yb = !1) : bb.text += Vb
+                                        }), Zx = !1) : xx.text += Px
                                       }
-                                    } else Lb.push({
+                                    } else px.push({
                                       kind: "icon",
-                                      text: Yb.icon,
+                                      text: Zx.icon,
                                       delayMs: 0
                                     });
-                                return Lb
-                              }(bb),
-                              xb = [];
-                            let eb = [];
-                            for (const Yb of lb) "space" !== Yb.kind && (eb.push(Yb), Tb.test(Yb.text) && (xb.push(eb), eb = []));
-                            xb.push(eb);
-                            const Kb = [];
-                            let pb = 0;
-                            for (const Yb of xb) {
-                              var Mb, ob;
-                              const bb = null !== (Mb = null === (ob = Yb.at(-1)) || void 0 === ob ? void 0 : ob.text) && void 0 !== Mb ? Mb : "",
-                                Lb = kb.test(bb),
-                                Qb = ib.test(bb),
-                                Vb = Yb.map((bb => "word" === bb.kind ? Pb(bb.text) : 1)),
-                                lb = Vb.findLastIndex((bb => bb > 0));
-                              for (const [kb, ib] of Yb.entries()) {
-                                const bb = "word" === ib.kind,
-                                  Yb = Vb[kb];
-                                ib.delayMs = pb;
-                                for (let Vb = 0; Xb && Vb < Yb; Vb++) {
+                                return px
+                              }(xx),
+                              hx = [];
+                            let Cx = [];
+                            for (const Zx of dx) "space" !== Zx.kind && (Cx.push(Zx), lx.test(Zx.text) && (hx.push(Cx), Cx = []));
+                            hx.push(Cx);
+                            const Hx = [];
+                            let Bx = 0;
+                            for (const Zx of hx) {
+                              var ex, Xx;
+                              const xx = null !== (ex = null === (Xx = Zx.at(-1)) || void 0 === Xx ? void 0 : Xx.text) && void 0 !== ex ? ex : "",
+                                px = Ix.test(xx),
+                                gx = cx.test(xx),
+                                Px = Zx.map((xx => "word" === xx.kind ? ox(xx.text) : 1)),
+                                dx = Px.findLastIndex((xx => xx > 0));
+                              for (const [Ix, cx] of Zx.entries()) {
+                                const xx = "word" === cx.kind,
+                                  Zx = Px[Ix];
+                                cx.delayMs = Bx;
+                                for (let Px = 0; wx && Px < Zx; Px++) {
                                   const {
-                                    intonation: Hb
-                                  } = Xb;
-                                  let Sb = lb > 0 ? -Hb.declineSemitones * (kb / lb) : 0;
-                                  Sb += zb(`${gb(ib.text)}|${Vb}`) * Hb.variationSemitones;
-                                  const Tb = Math.min(1, Hb.variationSemitones);
-                                  let ab = Xb.glideSemitones,
-                                    Nb = 1;
-                                  Qb && (Sb += Hb.exclaimLiftSemitones, Nb *= rb), Lb && kb === lb && (Sb += Hb.questionRiseSemitones * (Yb > 1 ? .5 + .5 * Vb / (Yb - 1) : 1), Vb === Yb - 1 && (ab = Math.abs(ab) + Hb.questionRiseSemitones / 2)), bb && Jb(ib.text) && (Sb += mb * Tb, Nb *= fb), Yb > 1 && 0 === Vb && (Sb += Fb * Tb, Nb *= Ab), Kb.push({
-                                    atMs: pb + Vb * Gb,
-                                    semitones: Sb,
-                                    glideSemitones: ab,
-                                    durationMs: Vb < Yb - 1 ? Math.min(Xb.durationMs, Gb * wb) : Xb.durationMs,
-                                    level: Nb
+                                    intonation: Ux
+                                  } = wx;
+                                  let bx = dx > 0 ? -Ux.declineSemitones * (Ix / dx) : 0;
+                                  bx += nx(`${Lx(cx.text)}|${Px}`) * Ux.variationSemitones;
+                                  const lx = Math.min(1, Ux.variationSemitones);
+                                  let vx = wx.glideSemitones,
+                                    Yx = 1;
+                                  gx && (bx += Ux.exclaimLiftSemitones, Yx *= Fx), px && Ix === dx && (bx += Ux.questionRiseSemitones * (Zx > 1 ? .5 + .5 * Px / (Zx - 1) : 1), Px === Zx - 1 && (vx = Math.abs(vx) + Ux.questionRiseSemitones / 2)), xx && Tx(cx.text) && (bx += zx * lx, Yx *= fx), Zx > 1 && 0 === Px && (bx += sx * lx, Yx *= kx), Hx.push({
+                                    atMs: Bx + Px * Nx,
+                                    semitones: bx,
+                                    glideSemitones: vx,
+                                    durationMs: Px < Zx - 1 ? Math.min(wx.durationMs, Nx * ax) : wx.durationMs,
+                                    level: Yx
                                   })
                                 }
-                                pb += Yb * Gb + (Tb.test(ib.text) ? Sb : ab.test(ib.text) ? Hb : 0)
+                                Bx += Zx * Nx + (lx.test(cx.text) ? bx : vx.test(cx.text) ? Ux : 0)
                               }
                             }
                             return {
-                              pieces: lb.map((bb => "space" === bb.kind ? bb : "icon" === bb.kind ? {
+                              pieces: dx.map((xx => "space" === xx.kind ? xx : "icon" === xx.kind ? {
                                 kind: "icon",
-                                icon: bb.text,
-                                delayMs: bb.delayMs
+                                icon: xx.text,
+                                delayMs: xx.delayMs
                               } : {
                                 kind: "word",
-                                text: bb.text,
-                                delayMs: bb.delayMs
+                                text: xx.text,
+                                delayMs: xx.delayMs
                               })),
-                              blips: Kb
+                              blips: Hx
                             }
                           }
-                          var Kb = Qb(1477),
-                            pb = Qb(1518),
-                            Mb = Qb(2421);
+                          var Hx = gx(1429),
+                            Bx = gx(1480),
+                            ex = gx(2411);
 
-                          function ob(bb) {
-                            if ("string" === typeof bb) return bb;
-                            const Lb = pb.f.get().getCurrentLanguageCode();
-                            return (0, Kb.w)(Lb, bb.translationKey, (0, Kb.t)(bb.params, Mb.c.shown))
+                          function Xx(xx) {
+                            if ("string" === typeof xx) return xx;
+                            const px = Bx.g.get().getCurrentLanguageCode();
+                            return (0, Hx.w)(px, xx.translationKey, (0, Hx.s)(xx.params, ex.b.shown))
                           }
 
-                          function jb(bb) {
-                            const Lb = void 0 === bb.voice ? null : (0, Yb.o)(bb.voice),
-                              Qb = Lb && (0, Yb.l)(Lb);
+                          function yx(xx) {
+                            const px = void 0 === xx.voice ? null : (0, Zx.j)(xx.voice),
+                              gx = px && (0, Zx.h)(px);
                             return {
-                              plan: eb(ob(bb.line), Qb),
-                              synth: Qb
+                              plan: Cx(Xx(xx.line), gx),
+                              synth: gx
                             }
                           }
 
-                          function Ib(bb) {
-                            const Lb = [];
-                            let Qb = [];
-                            for (const [Vb, Hb] of bb.entries()) {
-                              var Yb;
-                              "space" === Hb.kind && (" " !== Hb.text || "icon" !== (null === (Yb = bb[Vb + 1]) || void 0 === Yb ? void 0 : Yb.kind)) ? (Qb.length > 0 && Lb.push(Qb), Lb.push([Hb]), Qb = []) : Qb.push(Hb)
+                          function Dx(xx) {
+                            const px = [];
+                            let gx = [];
+                            for (const [Px, Ux] of xx.entries()) {
+                              var Zx;
+                              "space" === Ux.kind && (" " !== Ux.text || "icon" !== (null === (Zx = xx[Px + 1]) || void 0 === Zx ? void 0 : Zx.kind)) ? (gx.length > 0 && px.push(gx), px.push([Ux]), gx = []) : gx.push(Ux)
                             }
-                            return Qb.length > 0 && Lb.push(Qb), Lb
+                            return gx.length > 0 && px.push(gx), px
                           }
-                        }, 6885: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            b: () => Ab,
-                            c: () => Fb
+                        }, 6892: (xx, px, gx) => {
+                          gx.d(px, {
+                            b: () => kx,
+                            e: () => sx
                           });
-                          var Yb = Qb(6887),
-                            Vb = Qb(23);
-                          const Hb = .25,
-                            Sb = .85,
-                            rb = .02,
-                            fb = .01;
+                          var Zx = gx(6900),
+                            Px = gx(24);
+                          const Ux = .25,
+                            bx = .85,
+                            Fx = .02,
+                            fx = .01;
 
-                          function mb(bb, Lb, Qb, Yb, Vb, Hb, rb) {
+                          function zx(xx, px, gx, Zx, Px, Ux, Fx) {
                             const {
-                              waveform: fb,
-                              pitchHz: mb,
-                              attackMs: Ab,
-                              releaseMs: Fb,
-                              lowpassHz: wb
-                            } = Qb, Xb = Vb + Yb.durationMs / 1e3, Gb = mb * 2 ** (Yb.semitones / 12), Tb = bb.createOscillator();
-                            Tb.type = fb, Tb.frequency.setValueAtTime(Gb, Vb), Tb.frequency.exponentialRampToValueAtTime(Gb * 2 ** (Yb.glideSemitones / 12), Xb);
-                            const kb = Vb + Math.min(Ab, Yb.durationMs) / 1e3,
-                              ib = bb.createGain();
-                            ib.gain.setValueAtTime(0, Vb), ib.gain.linearRampToValueAtTime(Hb, kb), ib.gain.linearRampToValueAtTime(Hb * Sb, Math.max(kb, Xb - Fb / 1e3)), ib.gain.linearRampToValueAtTime(0, Xb);
-                            const ab = [Tb];
-                            if (null !== wb) {
-                              const Lb = bb.createBiquadFilter();
-                              Lb.type = "lowpass", Lb.frequency.value = wb, ab.push(Lb)
+                              waveform: fx,
+                              pitchHz: zx,
+                              attackMs: kx,
+                              releaseMs: sx,
+                              lowpassHz: ax
+                            } = gx, wx = Px + Zx.durationMs / 1e3, Nx = zx * 2 ** (Zx.semitones / 12), lx = xx.createOscillator();
+                            lx.type = fx, lx.frequency.setValueAtTime(Nx, Px), lx.frequency.exponentialRampToValueAtTime(Nx * 2 ** (Zx.glideSemitones / 12), wx);
+                            const Ix = Px + Math.min(kx, Zx.durationMs) / 1e3,
+                              cx = xx.createGain();
+                            cx.gain.setValueAtTime(0, Px), cx.gain.linearRampToValueAtTime(Ux, Ix), cx.gain.linearRampToValueAtTime(Ux * bx, Math.max(Ix, wx - sx / 1e3)), cx.gain.linearRampToValueAtTime(0, wx);
+                            const vx = [lx];
+                            if (null !== ax) {
+                              const px = xx.createBiquadFilter();
+                              px.type = "lowpass", px.frequency.value = ax, vx.push(px)
                             }
-                            ab.push(ib, Lb);
-                            for (let Sb = 1; Sb < ab.length; Sb++) ab[Sb - 1].connect(ab[Sb]);
-                            return Tb.onended = () => {
-                              for (const bb of ab.slice(0, -1)) bb.disconnect();
-                              rb()
-                            }, Tb.start(Vb), Tb.stop(Xb), Tb
+                            vx.push(cx, px);
+                            for (let bx = 1; bx < vx.length; bx++) vx[bx - 1].connect(vx[bx]);
+                            return lx.onended = () => {
+                              for (const xx of vx.slice(0, -1)) xx.disconnect();
+                              Fx()
+                            }, lx.start(Px), lx.stop(wx), lx
                           }
 
-                          function Ab(bb, Lb, Qb, Yb, Vb, Sb) {
-                            if (0 === Yb.length) return Sb(), () => {};
-                            const Ab = Hb * Qb.volume * Vb,
-                              Fb = bb.createGain();
-                            Fb.connect(Lb);
-                            const wb = bb.currentTime + rb,
-                              Xb = new Set;
-                            for (const Hb of Yb) {
-                              const Lb = mb(bb, Fb, Qb, Hb, wb + Hb.atMs / 1e3, Ab * Hb.level, (() => {
-                                Xb.delete(Lb), 0 === Xb.size && (Fb.disconnect(), Sb())
+                          function kx(xx, px, gx, Zx, Px, bx) {
+                            if (0 === Zx.length) return bx(), () => {};
+                            const kx = Ux * gx.volume * Px,
+                              sx = xx.createGain();
+                            sx.connect(px);
+                            const ax = xx.currentTime + Fx,
+                              wx = new Set;
+                            for (const Ux of Zx) {
+                              const px = zx(xx, sx, gx, Ux, ax + Ux.atMs / 1e3, kx * Ux.level, (() => {
+                                wx.delete(px), 0 === wx.size && (sx.disconnect(), bx())
                               }));
-                              Xb.add(Lb)
+                              wx.add(px)
                             }
                             return () => {
-                              const Lb = bb.currentTime;
-                              Fb.gain.setTargetAtTime(0, Lb, fb);
-                              for (const bb of Xb) try {
-                                bb.stop(Lb + 5 * fb)
+                              const px = xx.currentTime;
+                              sx.gain.setTargetAtTime(0, px, fx);
+                              for (const xx of wx) try {
+                                xx.stop(px + 5 * fx)
                               } catch {}
                             }
                           }
 
-                          function Fb(bb, Lb) {
-                            var Qb;
-                            const Hb = Yb.Howler.ctx,
-                              Sb = Yb.Howler.masterGain;
-                            if (!Hb || !Sb || !Vb.c.get("soundOnFromAd")) return () => {};
-                            const rb = Yb.Howler;
-                            return null === (Qb = rb._autoResume) || void 0 === Qb || Qb.call(rb), Ab(Hb, Sb, bb, Lb, Vb.c.get("soundVolume"), (() => {
-                              var bb;
-                              null === (bb = rb._autoSuspend) || void 0 === bb || bb.call(rb)
+                          function sx(xx, px) {
+                            var gx;
+                            const Ux = Zx.Howler.ctx,
+                              bx = Zx.Howler.masterGain;
+                            if (!Ux || !bx || !Px.e.get("soundOnFromAd")) return () => {};
+                            const Fx = Zx.Howler;
+                            return null === (gx = Fx._autoResume) || void 0 === gx || gx.call(Fx), kx(Ux, bx, xx, px, Px.e.get("soundVolume"), (() => {
+                              var xx;
+                              null === (xx = Fx._autoSuspend) || void 0 === xx || xx.call(Fx)
                             }))
                           }
-                        }, 6850: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            d: () => rb,
-                            g: () => Vb,
-                            j: () => fb,
-                            m: () => Sb,
-                            p: () => Hb
+                        }, 6855: (xx, px, gx) => {
+                          gx.d(px, {
+                            e: () => Fx,
+                            g: () => Px,
+                            k: () => fx,
+                            o: () => bx,
+                            p: () => Ux
                           });
-                          var Yb = Qb(6841);
-                          const Vb = {
+                          var Zx = gx(6846);
+                          const Px = {
                               name: "ChatGPT",
                               url: "https://chatgpt.com/?hints=search&q="
                             },
-                            Hb = {
+                            Ux = {
                               name: "Claude",
                               url: "https://claude.ai/new?q="
                             },
-                            Sb = `${Yb.k} lists every page of the Bloxd Code API docs.`;
+                            bx = `${Zx.n} lists every page of the Bloxd Code API docs.`;
 
-                          function rb(bb, Lb) {
-                            return `${bb.url}${encodeURIComponent(Lb.toWellFormed())}`
+                          function Fx(xx, px) {
+                            return `${xx.url}${encodeURIComponent(px.toWellFormed())}`
                           }
 
-                          function fb(bb) {
-                            const Lb = rb(Vb, bb);
-                            return Lb.length <= 3e4 ? {
-                              url: Lb,
+                          function fx(xx) {
+                            const px = Fx(Px, xx);
+                            return px.length <= 3e4 ? {
+                              url: px,
                               sendsPrompt: !0
                             } : {
-                              url: new URL(Vb.url).origin,
+                              url: new URL(Px.url).origin,
                               sendsPrompt: !1
                             }
                           }
-                        }, 6853: (bb, Lb, Qb) => {
-                          function Yb(bb) {
-                            return `#${[0,1,2].map((Lb=>Math.round(Math.min(255,Math.max(0,bb[Lb]))).toString(16).padStart(2,"0"))).join("")}`
+                        }, 6860: (xx, px, gx) => {
+                          function Zx(xx) {
+                            return `#${[0,1,2].map((px=>Math.round(Math.min(255,Math.max(0,xx[px]))).toString(16).padStart(2,"0"))).join("")}`
                           }
 
-                          function Vb(bb) {
-                            return [parseInt(bb.slice(1, 3), 16), parseInt(bb.slice(3, 5), 16), parseInt(bb.slice(5, 7), 16)]
+                          function Px(xx) {
+                            return [parseInt(xx.slice(1, 3), 16), parseInt(xx.slice(3, 5), 16), parseInt(xx.slice(5, 7), 16)]
                           }
-                          Qb.d(Lb, {
-                            b: () => Vb,
-                            c: () => Yb
+                          gx.d(px, {
+                            c: () => Px,
+                            d: () => Zx
                           })
-                        }, 6887: (bb, Lb, Qb) => {
-                          Qb.r(Lb), Qb.d(Lb, {
-                            Howl: () => Vb.Howl,
-                            Howler: () => Vb.Howler,
-                            howlerOutput: () => fb,
-                            howlerResumed: () => zb,
-                            musicOutput: () => Nb,
-                            readyAudioContext: () => gb,
-                            resumeHowler: () => xb,
-                            whenAudioOutput: () => kb
+                        }, 6900: (xx, px, gx) => {
+                          gx.r(px), gx.d(px, {
+                            Howl: () => Px.Howl,
+                            Howler: () => Px.Howler,
+                            howlerOutput: () => fx,
+                            howlerResumed: () => nx,
+                            musicOutput: () => Yx,
+                            readyAudioContext: () => Lx,
+                            resumeHowler: () => hx,
+                            whenAudioOutput: () => Ix
                           });
-                          var Yb, Vb = Qb(6896),
-                            Hb = Qb(5503),
-                            Sb = Qb(6276);
-                          const rb = Vb.Howler,
-                            fb = rb;
+                          var Zx, Px = gx(6906),
+                            Ux = gx(5493),
+                            bx = gx(6272);
+                          const Fx = Px.Howler,
+                            fx = Fx;
 
-                          function mb() {
-                            var bb, Lb;
-                            if (rb.ctx || !rb.usingWebAudio || "undefined" === typeof AudioContext || !(0, Sb.g)()) return;
-                            const Qb = navigator.audioSession;
-                            let Yb;
-                            "auto" === (null === Qb || void 0 === Qb ? void 0 : Qb.type) && (Qb.type = "ambient");
+                          function zx() {
+                            var xx, px;
+                            if (Fx.ctx || !Fx.usingWebAudio || "undefined" === typeof AudioContext || !(0, bx.f)()) return;
+                            const gx = navigator.audioSession;
+                            let Zx;
+                            "auto" === (null === gx || void 0 === gx ? void 0 : gx.type) && (gx.type = "ambient");
                             try {
-                              Yb = new AudioContext({
+                              Zx = new AudioContext({
                                 sampleRate: 44100
                               })
                             } catch {
                               return
                             }
-                            const Vb = Yb.createGain();
-                            Vb.gain.setValueAtTime(rb._muted ? 0 : null !== (bb = rb._volume) && void 0 !== bb ? bb : 1, Yb.currentTime), Vb.connect(Yb.destination), rb.ctx = Yb, rb.masterGain = Vb, null === (Lb = rb._setup) || void 0 === Lb || Lb.call(rb)
+                            const Px = Zx.createGain();
+                            Px.gain.setValueAtTime(Fx._muted ? 0 : null !== (xx = Fx._volume) && void 0 !== xx ? xx : 1, Zx.currentTime), Px.connect(Zx.destination), Fx.ctx = Zx, Fx.masterGain = Px, null === (px = Fx._setup) || void 0 === px || px.call(Fx)
                           }
-                          rb._mobileUnloaded = !0;
-                          const Ab = rb.volume.bind(Vb.Howler);
-                          rb.volume = function() {
-                            return mb(), Ab(...arguments)
+                          Fx._mobileUnloaded = !0;
+                          const kx = Fx.volume.bind(Px.Howler);
+                          Fx.volume = function() {
+                            return zx(), kx(...arguments)
                           };
-                          const Fb = rb.mute.bind(Vb.Howler);
-                          rb.mute = bb => (mb(), Fb(bb));
-                          const wb = Vb.Howl.prototype,
-                            Xb = wb.init;
-                          wb.init = function(bb) {
-                            return mb(), Xb.call(this, bb)
+                          const sx = Fx.mute.bind(Px.Howler);
+                          Fx.mute = xx => (zx(), sx(xx));
+                          const ax = Px.Howl.prototype,
+                            wx = ax.init;
+                          ax.init = function(xx) {
+                            return zx(), wx.call(this, xx)
                           };
-                          let Gb = [];
-                          const Tb = rb._setup;
+                          let Nx = [];
+                          const lx = Fx._setup;
 
-                          function kb(bb) {
-                            rb.ctx && rb.masterGain ? bb() : Gb.push(bb)
+                          function Ix(xx) {
+                            Fx.ctx && Fx.masterGain ? xx() : Nx.push(xx)
                           }
 
-                          function ib() {
-                            for (; rb._html5AudioPool.length < rb.html5PoolSize;) {
-                              const bb = new Audio;
-                              bb._unlocked = !0, rb._releaseHtml5Audio(bb)
+                          function cx() {
+                            for (; Fx._html5AudioPool.length < Fx.html5PoolSize;) {
+                              const xx = new Audio;
+                              xx._unlocked = !0, Fx._releaseHtml5Audio(xx)
                             }
-                            for (const Lb of rb._howls)
-                              if (!Lb._webAudio)
-                                for (const Qb of Lb._getSoundIds()) {
-                                  var bb;
-                                  const Yb = null === (bb = Lb._soundById(Qb)) || void 0 === bb ? void 0 : bb._node;
-                                  Yb && !Yb._unlocked && (Yb._unlocked = !0, Yb.load())
+                            for (const px of Fx._howls)
+                              if (!px._webAudio)
+                                for (const gx of px._getSoundIds()) {
+                                  var xx;
+                                  const Zx = null === (xx = px._soundById(gx)) || void 0 === xx ? void 0 : xx._node;
+                                  Zx && !Zx._unlocked && (Zx._unlocked = !0, Zx.load())
                                 }
                           }
-                          rb._setup = function() {
-                            if (null === Tb || void 0 === Tb || Tb.call(this), rb.ctx && rb.masterGain && Gb.length > 0) {
-                              const Lb = Gb;
-                              Gb = [];
-                              for (const Qb of Lb) try {
-                                Qb()
-                              } catch (bb) {
-                                console.error("Audio output waiter failed", bb)
+                          Fx._setup = function() {
+                            if (null === lx || void 0 === lx || lx.call(this), Fx.ctx && Fx.masterGain && Nx.length > 0) {
+                              const px = Nx;
+                              Nx = [];
+                              for (const gx of px) try {
+                                gx()
+                              } catch (xx) {
+                                console.error("Audio output waiter failed", xx)
                               }
                             }
-                          }, (0, Sb.g)() && (rb._unlockAudio = () => {
-                            const bb = rb.ctx;
-                            if (rb._audioUnlocked || !bb) return;
-                            rb.autoUnlock = !1;
-                            const Lb = bb.createBuffer(1, 1, 22050);
-                            rb._scratchBuffer = Lb;
-                            const Qb = new AbortController;
-                            let Yb = "afterPaint";
-                            const Vb = () => {
-                                var Yb;
-                                if (rb._audioUnlocked) return;
-                                null === (Yb = rb._autoResume) || void 0 === Yb || Yb.call(rb);
-                                const Vb = bb.createBufferSource();
-                                Vb.buffer = Lb, Vb.connect(bb.destination), Vb.start(0), bb.resume().catch((() => {})), Vb.onended = () => {
-                                  Vb.disconnect(0), rb._audioUnlocked = !0, Qb.abort();
-                                  for (const bb of rb._howls) bb._emit("unlock")
+                          }, (0, bx.f)() && (Fx._unlockAudio = () => {
+                            const xx = Fx.ctx;
+                            if (Fx._audioUnlocked || !xx) return;
+                            Fx.autoUnlock = !1;
+                            const px = xx.createBuffer(1, 1, 22050);
+                            Fx._scratchBuffer = px;
+                            const gx = new AbortController;
+                            let Zx = "afterPaint";
+                            const Px = () => {
+                                var Zx;
+                                if (Fx._audioUnlocked) return;
+                                null === (Zx = Fx._autoResume) || void 0 === Zx || Zx.call(Fx);
+                                const Px = xx.createBufferSource();
+                                Px.buffer = px, Px.connect(xx.destination), Px.start(0), xx.resume().catch((() => {})), Px.onended = () => {
+                                  Px.disconnect(0), Fx._audioUnlocked = !0, gx.abort();
+                                  for (const xx of Fx._howls) xx._emit("unlock")
                                 }
                               },
-                              fb = () => {
-                                ib(), Vb()
+                              fx = () => {
+                                cx(), Px()
                               },
-                              mb = Lb => {
-                                if (ib(), "inTap" === Yb) {
-                                  if ("running" === bb.state) return;
-                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Vb()
-                                } else "afterPaint" === Yb && (Yb = "queued", (0, Hb.e)(Lb.timeStamp, (() => {
-                                  Yb = "inTap", Vb()
+                              zx = px => {
+                                if (cx(), "inTap" === Zx) {
+                                  if ("running" === xx.state) return;
+                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Px()
+                                } else "afterPaint" === Zx && (Zx = "queued", (0, Ux.c)(px.timeStamp, (() => {
+                                  Zx = "inTap", Px()
                                 })))
                               };
-                            for (const Hb of ["touchstart", "touchend"]) document.addEventListener(Hb, fb, {
+                            for (const Ux of ["touchstart", "touchend"]) document.addEventListener(Ux, fx, {
                               capture: !0,
-                              signal: Qb.signal
+                              signal: gx.signal
                             });
-                            for (const Hb of Sb.b) document.addEventListener(Hb, mb, {
+                            for (const Ux of bx.b) document.addEventListener(Ux, zx, {
                               capture: !0,
-                              signal: Qb.signal
+                              signal: gx.signal
                             })
                           });
-                          let ab = 0;
-                          const lb = null === (Yb = rb._autoSuspend) || void 0 === Yb ? void 0 : Yb.bind(Vb.Howler);
+                          let vx = 0;
+                          const dx = null === (Zx = Fx._autoSuspend) || void 0 === Zx ? void 0 : Zx.bind(Px.Howler);
 
-                          function Nb() {
-                            gb();
+                          function Yx() {
+                            Lx();
                             const {
-                              ctx: bb,
-                              masterGain: Lb
-                            } = rb;
-                            return bb && Lb ? {
-                              ctx: bb,
-                              destination: Lb,
-                              holdAwake: bb => {
-                                var Lb, Qb;
-                                (ab += bb ? 1 : -1, bb) ? null === (Lb = rb._autoResume) || void 0 === Lb || Lb.call(rb): null === (Qb = rb._autoSuspend) || void 0 === Qb || Qb.call(rb)
+                              ctx: xx,
+                              masterGain: px
+                            } = Fx;
+                            return xx && px ? {
+                              ctx: xx,
+                              destination: px,
+                              holdAwake: xx => {
+                                var px, gx;
+                                (vx += xx ? 1 : -1, xx) ? null === (px = Fx._autoResume) || void 0 === px || px.call(Fx): null === (gx = Fx._autoSuspend) || void 0 === gx || gx.call(Fx)
                               },
                               sleep: () => {
-                                var Lb;
-                                if (ab > 0 || "suspending" === rb.state || "running" !== bb.state) return;
-                                sb(), null === (Lb = rb._autoSuspend) || void 0 === Lb || Lb.call(rb);
-                                const Qb = rb._suspendTimer;
-                                if (null === Qb || void 0 === Qb) return;
-                                clearTimeout(Qb), rb._suspendTimer = null, rb.state = "suspending";
-                                const Yb = () => {
-                                  var bb, Lb;
-                                  (rb.state = "suspended", rb._resumeAfterSuspend) && (delete rb._resumeAfterSuspend, null === (bb = rb._autoResume) || void 0 === bb || bb.call(rb), null === (Lb = rb._autoSuspend) || void 0 === Lb || Lb.call(rb))
+                                var px;
+                                if (vx > 0 || "suspending" === Fx.state || "running" !== xx.state) return;
+                                qx(), null === (px = Fx._autoSuspend) || void 0 === px || px.call(Fx);
+                                const gx = Fx._suspendTimer;
+                                if (null === gx || void 0 === gx) return;
+                                clearTimeout(gx), Fx._suspendTimer = null, Fx.state = "suspending";
+                                const Zx = () => {
+                                  var xx, px;
+                                  (Fx.state = "suspended", Fx._resumeAfterSuspend) && (delete Fx._resumeAfterSuspend, null === (xx = Fx._autoResume) || void 0 === xx || xx.call(Fx), null === (px = Fx._autoSuspend) || void 0 === px || px.call(Fx))
                                 };
-                                bb.suspend().then(Yb, Yb)
+                                xx.suspend().then(Zx, Zx)
                               },
-                              wake: xb
+                              wake: hx
                             } : null
                           }
 
-                          function sb() {
-                            rb._suspendTimer && (clearTimeout(rb._suspendTimer), rb._suspendTimer = null)
+                          function qx() {
+                            Fx._suspendTimer && (clearTimeout(Fx._suspendTimer), Fx._suspendTimer = null)
                           }
 
-                          function xb() {
-                            const bb = rb.ctx;
-                            if (bb && "running" !== bb.state) {
-                              if ("suspending" === rb.state) return rb._resumeAfterSuspend = !0, void bb.resume().catch((() => {}));
-                              sb(), bb.resume().then(Pb, (() => {}))
+                          function hx() {
+                            const xx = Fx.ctx;
+                            if (xx && "running" !== xx.state) {
+                              if ("suspending" === Fx.state) return Fx._resumeAfterSuspend = !0, void xx.resume().catch((() => {}));
+                              qx(), xx.resume().then(ox, (() => {}))
                             }
                           }
 
-                          function zb() {
-                            "suspending" !== rb.state ? Pb() : rb._resumeAfterSuspend = !0
+                          function nx() {
+                            "suspending" !== Fx.state ? ox() : Fx._resumeAfterSuspend = !0
                           }
 
-                          function Pb() {
-                            var bb;
-                            rb.state = "running";
-                            for (const Lb of rb._howls) Lb._emit("resume");
-                            null === (bb = rb._autoSuspend) || void 0 === bb || bb.call(rb)
+                          function ox() {
+                            var xx;
+                            Fx.state = "running";
+                            for (const px of Fx._howls) px._emit("resume");
+                            null === (xx = Fx._autoSuspend) || void 0 === xx || xx.call(Fx)
                           }
 
-                          function gb() {
-                            var bb;
-                            (rb.volume(), rb.ctx && rb.autoUnlock) && (null === (bb = rb._unlockAudio) || void 0 === bb || bb.call(rb))
+                          function Lx() {
+                            var xx;
+                            (Fx.volume(), Fx.ctx && Fx.autoUnlock) && (null === (xx = Fx._unlockAudio) || void 0 === xx || xx.call(Fx))
                           }
-                          lb && (rb._autoSuspend = () => ab > 0 ? Vb.Howler : lb())
-                        }, 6780: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            C: () => wb,
-                            c: () => Yb,
-                            g: () => Sb,
-                            j: () => kb,
-                            l: () => Tb,
-                            o: () => rb,
-                            s: () => Vb,
-                            v: () => Hb,
-                            x: () => Gb,
-                            z: () => Xb
+                          dx && (Fx._autoSuspend = () => vx > 0 ? Px.Howler : dx())
+                        }, 6785: (xx, px, gx) => {
+                          gx.d(px, {
+                            A: () => ax,
+                            d: () => Zx,
+                            g: () => bx,
+                            h: () => Ix,
+                            i: () => lx,
+                            j: () => Fx,
+                            n: () => Px,
+                            r: () => Ux,
+                            s: () => Nx,
+                            w: () => wx
                           });
-                          const Yb = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+                          const Zx = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
 
-                          function Vb(bb) {
+                          function Px(xx) {
                             try {
-                              return decodeURIComponent(bb.slice(1))
+                              return decodeURIComponent(xx.slice(1))
                             } catch {
-                              return bb.slice(1)
+                              return xx.slice(1)
                             }
                           }
 
-                          function Hb(bb) {
-                            return bb.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+                          function Ux(xx) {
+                            return xx.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
                           }
-                          const Sb = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${Yb.source}`, "g");
+                          const bx = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${Zx.source}`, "g");
 
-                          function rb(bb, Lb) {
-                            return 2 === bb.length ? Lb.replace(/^ (.*) $/, "$1") : Lb
-                          }
-
-                          function fb(bb) {
-                            return "" === bb.trim()
+                          function Fx(xx, px) {
+                            return 2 === xx.length ? px.replace(/^ (.*) $/, "$1") : px
                           }
 
-                          function mb(bb) {
-                            const Lb = [];
-                            for (const Qb of bb.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Lb.length > 0 && Lb[Lb.length - 1].endsWith("\\") ? Lb[Lb.length - 1] += `|${Qb}` : Lb.push(Qb);
-                            return Lb.map((bb => bb.trim().replaceAll("\\|", "|")))
+                          function fx(xx) {
+                            return "" === xx.trim()
                           }
-                          const Ab = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
 
-                          function Fb(bb) {
-                            const Lb = [],
-                              Qb = [{
+                          function zx(xx) {
+                            const px = [];
+                            for (const gx of xx.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) px.length > 0 && px[px.length - 1].endsWith("\\") ? px[px.length - 1] += `|${gx}` : px.push(gx);
+                            return px.map((xx => xx.trim().replaceAll("\\|", "|")))
+                          }
+                          const kx = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+                          function sx(xx) {
+                            const px = [],
+                              gx = [{
                                 indent: -1,
-                                items: Lb
+                                items: px
                               }];
-                            let Yb = null;
-                            for (const Vb of bb) {
-                              const bb = Vb.match(Ab);
-                              if (!bb) {
-                                Yb && (Yb.text += ` ${Vb.trim()}`);
+                            let Zx = null;
+                            for (const Px of xx) {
+                              const xx = Px.match(kx);
+                              if (!xx) {
+                                Zx && (Zx.text += ` ${Px.trim()}`);
                                 continue
                               }
-                              const Lb = bb[1].replace(/\t/g, "  ").length;
-                              for (; Lb <= Qb[Qb.length - 1].indent;) Qb.pop();
-                              Yb = {
-                                text: bb[3].trim(),
+                              const px = xx[1].replace(/\t/g, "  ").length;
+                              for (; px <= gx[gx.length - 1].indent;) gx.pop();
+                              Zx = {
+                                text: xx[3].trim(),
                                 children: []
-                              }, Qb[Qb.length - 1].items.push(Yb), Qb.push({
-                                indent: Lb,
-                                items: Yb.children
+                              }, gx[gx.length - 1].items.push(Zx), gx.push({
+                                indent: px,
+                                items: Zx.children
                               })
                             }
-                            return Lb
+                            return px
                           }
 
-                          function wb(bb) {
-                            const Lb = bb.replace(/\r\n/g, "\n").split("\n"),
-                              Qb = [];
-                            let Yb = 0;
-                            for (; Yb < Lb.length;) {
-                              const bb = Lb[Yb];
-                              if (fb(bb)) {
-                                Yb++;
+                          function ax(xx) {
+                            const px = xx.replace(/\r\n/g, "\n").split("\n"),
+                              gx = [];
+                            let Zx = 0;
+                            for (; Zx < px.length;) {
+                              const xx = px[Zx];
+                              if (fx(xx)) {
+                                Zx++;
                                 continue
                               }
-                              const Vb = bb.match(/^\s*```\s*(\w*)\s*$/);
-                              if (Vb) {
-                                const bb = [];
-                                for (Yb++; Yb < Lb.length && !/^\s*```\s*$/.test(Lb[Yb]);) bb.push(Lb[Yb]), Yb++;
-                                Yb++, Qb.push({
+                              const Px = xx.match(/^\s*```\s*(\w*)\s*$/);
+                              if (Px) {
+                                const xx = [];
+                                for (Zx++; Zx < px.length && !/^\s*```\s*$/.test(px[Zx]);) xx.push(px[Zx]), Zx++;
+                                Zx++, gx.push({
                                   kind: "code",
-                                  lang: Vb[1] || "text",
-                                  code: bb.join("\n").replace(/\s+$/, "")
+                                  lang: Px[1] || "text",
+                                  code: xx.join("\n").replace(/\s+$/, "")
                                 });
                                 continue
                               }
-                              const Sb = bb.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-                              if (Sb) {
-                                const bb = Sb[2].trim();
-                                Qb.push({
+                              const bx = xx.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+                              if (bx) {
+                                const xx = bx[2].trim();
+                                gx.push({
                                   kind: "heading",
-                                  level: Sb[1].length,
-                                  text: bb,
-                                  anchor: Hb(bb)
-                                }), Yb++;
+                                  level: bx[1].length,
+                                  text: xx,
+                                  anchor: Ux(xx)
+                                }), Zx++;
                                 continue
                               }
-                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(bb)) {
-                                Qb.push({
+                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(xx)) {
+                                gx.push({
                                   kind: "rule"
-                                }), Yb++;
+                                }), Zx++;
                                 continue
                               }
-                              if (bb.trim().startsWith("|") && Yb + 1 < Lb.length && /^\s*\|[\s:|-]+\|\s*$/.test(Lb[Yb + 1])) {
-                                const Vb = mb(bb),
-                                  Hb = [];
-                                for (Yb += 2; Yb < Lb.length && Lb[Yb].trim().startsWith("|");) Hb.push(mb(Lb[Yb])), Yb++;
-                                Qb.push({
+                              if (xx.trim().startsWith("|") && Zx + 1 < px.length && /^\s*\|[\s:|-]+\|\s*$/.test(px[Zx + 1])) {
+                                const Px = zx(xx),
+                                  Ux = [];
+                                for (Zx += 2; Zx < px.length && px[Zx].trim().startsWith("|");) Ux.push(zx(px[Zx])), Zx++;
+                                gx.push({
                                   kind: "table",
-                                  header: Vb,
-                                  rows: Hb
+                                  header: Px,
+                                  rows: Ux
                                 });
                                 continue
                               }
-                              if (bb.startsWith(">")) {
-                                const bb = [];
-                                for (; Yb < Lb.length && Lb[Yb].startsWith(">");) bb.push(Lb[Yb].replace(/^>\s?/, "")), Yb++;
-                                Qb.push({
+                              if (xx.startsWith(">")) {
+                                const xx = [];
+                                for (; Zx < px.length && px[Zx].startsWith(">");) xx.push(px[Zx].replace(/^>\s?/, "")), Zx++;
+                                gx.push({
                                   kind: "quote",
-                                  blocks: wb(bb.join("\n"))
+                                  blocks: ax(xx.join("\n"))
                                 });
                                 continue
                               }
-                              if (Ab.test(bb)) {
-                                const Vb = [],
-                                  Hb = /^\s*\d+\./.test(bb);
-                                for (; Yb < Lb.length && !fb(Lb[Yb]) && (Ab.test(Lb[Yb]) || /^\s+\S/.test(Lb[Yb]));) Vb.push(Lb[Yb]), Yb++;
-                                Qb.push({
+                              if (kx.test(xx)) {
+                                const Px = [],
+                                  Ux = /^\s*\d+\./.test(xx);
+                                for (; Zx < px.length && !fx(px[Zx]) && (kx.test(px[Zx]) || /^\s+\S/.test(px[Zx]));) Px.push(px[Zx]), Zx++;
+                                gx.push({
                                   kind: "list",
-                                  ordered: Hb,
-                                  items: Fb(Vb)
+                                  ordered: Ux,
+                                  items: sx(Px)
                                 });
                                 continue
                               }
-                              const rb = [];
-                              for (; Yb < Lb.length && !fb(Lb[Yb]) && !/^\s*```/.test(Lb[Yb]) && !/^#{1,6}\s/.test(Lb[Yb]) && !Lb[Yb].startsWith(">") && !Ab.test(Lb[Yb]) && (!Lb[Yb].trim().startsWith("|") || 0 !== rb.length);) rb.push(Lb[Yb].trim()), Yb++;
-                              0 === rb.length && (rb.push(Lb[Yb].trim()), Yb++), Qb.push({
+                              const Fx = [];
+                              for (; Zx < px.length && !fx(px[Zx]) && !/^\s*```/.test(px[Zx]) && !/^#{1,6}\s/.test(px[Zx]) && !px[Zx].startsWith(">") && !kx.test(px[Zx]) && (!px[Zx].trim().startsWith("|") || 0 !== Fx.length);) Fx.push(px[Zx].trim()), Zx++;
+                              0 === Fx.length && (Fx.push(px[Zx].trim()), Zx++), gx.push({
                                 kind: "paragraph",
-                                text: rb.join(" ")
+                                text: Fx.join(" ")
                               })
                             }
-                            return Qb
+                            return gx
                           }
 
-                          function Xb(bb) {
-                            let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-                            const Qb = wb(bb);
-                            let Yb = "";
-                            const Vb = [],
-                              Hb = [],
-                              Sb = new Map;
-                            for (const mb of Qb) {
-                              if ("heading" === mb.kind) {
-                                var rb;
-                                const bb = (null !== (rb = Sb.get(mb.anchor)) && void 0 !== rb ? rb : 0) + 1;
-                                Sb.set(mb.anchor, bb), bb > 1 && (mb.anchor = `${mb.anchor}-${bb}`)
+                          function wx(xx) {
+                            let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+                            const gx = ax(xx);
+                            let Zx = "";
+                            const Px = [],
+                              Ux = [],
+                              bx = new Map;
+                            for (const zx of gx) {
+                              if ("heading" === zx.kind) {
+                                var Fx;
+                                const xx = (null !== (Fx = bx.get(zx.anchor)) && void 0 !== Fx ? Fx : 0) + 1;
+                                bx.set(zx.anchor, xx), xx > 1 && (zx.anchor = `${zx.anchor}-${xx}`)
                               }
-                              if ("heading" === mb.kind && 1 === mb.level && !Yb) {
-                                Yb = mb.text;
+                              if ("heading" === zx.kind && 1 === zx.level && !Zx) {
+                                Zx = zx.text;
                                 continue
                               }
-                              if ("heading" === mb.kind && mb.level <= Lb) {
-                                Hb.push({
-                                  heading: mb,
+                              if ("heading" === zx.kind && zx.level <= px) {
+                                Ux.push({
+                                  heading: zx,
                                   blocks: []
                                 });
                                 continue
                               }
-                              const bb = Hb.at(-1);
-                              bb ? bb.blocks.push(mb) : Vb.push(mb)
+                              const xx = Ux.at(-1);
+                              xx ? xx.blocks.push(zx) : Px.push(zx)
                             }
-                            const fb = bb => {
+                            const fx = xx => {
                               for (;
-                                "rule" === (null === (Lb = bb.at(-1)) || void 0 === Lb ? void 0 : Lb.kind);) {
-                                var Lb;
-                                bb.pop()
+                                "rule" === (null === (px = xx.at(-1)) || void 0 === px ? void 0 : px.kind);) {
+                                var px;
+                                xx.pop()
                               }
                             };
-                            fb(Vb);
-                            for (const mb of Hb) fb(mb.blocks);
+                            fx(Px);
+                            for (const zx of Ux) fx(zx.blocks);
                             return {
-                              title: Yb,
-                              intro: Vb,
-                              sections: Hb
+                              title: Zx,
+                              intro: Px,
+                              sections: Ux
                             }
                           }
 
-                          function Gb(bb) {
+                          function Nx(xx) {
                             return [{
                               heading: null,
-                              blocks: bb.intro
-                            }, ...bb.sections.map((bb => ({
-                              heading: bb.heading,
-                              blocks: bb.blocks
+                              blocks: xx.intro
+                            }, ...xx.sections.map((xx => ({
+                              heading: xx.heading,
+                              blocks: xx.blocks
                             })))]
                           }
 
-                          function Tb(bb) {
-                            return bb.flatMap((bb => "code" === bb.kind ? [bb] : "quote" === bb.kind ? Tb(bb.blocks) : []))
+                          function lx(xx) {
+                            return xx.flatMap((xx => "code" === xx.kind ? [xx] : "quote" === xx.kind ? lx(xx.blocks) : []))
                           }
 
-                          function kb(bb) {
-                            switch (bb.kind) {
+                          function Ix(xx) {
+                            switch (xx.kind) {
                               case "heading":
                               case "paragraph":
-                                return bb.text;
+                                return xx.text;
                               case "code":
-                                return bb.code;
+                                return xx.code;
                               case "table":
-                                return [bb.header, ...bb.rows].map((bb => bb.join(" "))).join(" ");
+                                return [xx.header, ...xx.rows].map((xx => xx.join(" "))).join(" ");
                               case "list": {
-                                const Lb = bb => bb.map((bb => `${bb.text} ${Lb(bb.children)}`)).join(" ");
-                                return Lb(bb.items)
+                                const px = xx => xx.map((xx => `${xx.text} ${px(xx.children)}`)).join(" ");
+                                return px(xx.items)
                               }
                               case "quote":
-                                return bb.blocks.map(kb).join(" ");
+                                return xx.blocks.map(Ix).join(" ");
                               case "rule":
                                 return ""
                             }
                           }
-                        }, 6841: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            e: () => Vb,
-                            g: () => fb,
-                            h: () => Hb,
-                            k: () => Sb,
-                            l: () => rb,
-                            o: () => kb,
-                            q: () => Ab,
-                            s: () => Fb,
-                            w: () => Tb,
-                            z: () => Xb
+                        }, 6846: (xx, px, gx) => {
+                          gx.d(px, {
+                            A: () => wx,
+                            d: () => Px,
+                            h: () => fx,
+                            j: () => Ux,
+                            n: () => bx,
+                            o: () => Fx,
+                            r: () => Ix,
+                            u: () => kx,
+                            v: () => sx,
+                            y: () => lx
                           });
-                          var Yb = Qb(782);
-                          const Vb = 24e3,
-                            Hb = "/docs/llms.txt",
-                            Sb = `${Yb.e}${Hb}`,
-                            rb = "/llms.txt",
-                            fb = "/docs/llms-full.txt";
+                          var Zx = gx(800);
+                          const Px = 24e3,
+                            Ux = "/docs/llms.txt",
+                            bx = `${Zx.d}${Ux}`,
+                            Fx = "/llms.txt",
+                            fx = "/docs/llms-full.txt";
 
-                          function mb(bb) {
-                            return bb || "index"
+                          function zx(xx) {
+                            return xx || "index"
                           }
 
-                          function Ab(bb) {
-                            return `/docs/${mb(bb)}.md`
+                          function kx(xx) {
+                            return `/docs/${zx(xx)}.md`
                           }
 
-                          function Fb(bb, Lb) {
-                            return `/docs/${mb(bb)}/${Lb+1}.md`
+                          function sx(xx, px) {
+                            return `/docs/${zx(xx)}/${px+1}.md`
                           }
-                          const wb = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+                          const ax = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
 
-                          function Xb(bb) {
-                            const Lb = wb.exec(bb);
-                            return null === Lb ? null : {
-                              name: Lb[1],
-                              part: void 0 === Lb[2] ? null : Number(Lb[2])
+                          function wx(xx) {
+                            const px = ax.exec(xx);
+                            return null === px ? null : {
+                              name: px[1],
+                              part: void 0 === px[2] ? null : Number(px[2])
                             }
                           }
-                          const Gb = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+                          const Nx = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
 
-                          function Tb(bb) {
-                            const Lb = Gb.exec(bb);
-                            if (null === Lb) return null;
-                            const [, Qb = "", Yb] = Lb;
-                            return void 0 === Yb ? Ab(Qb) : Fb(Qb, Number(Yb) - 1)
+                          function lx(xx) {
+                            const px = Nx.exec(xx);
+                            if (null === px) return null;
+                            const [, gx = "", Zx] = px;
+                            return void 0 === Zx ? kx(gx) : sx(gx, Number(Zx) - 1)
                           }
 
-                          function kb(bb) {
-                            return `/docsHtml/${mb(bb)}.html`
+                          function Ix(xx) {
+                            return `/docsHtml/${zx(xx)}.html`
                           }
-                        }, 6900: (bb, Lb, Qb) => {
-                          function Yb(bb) {
+                        }, 6914: (xx, px, gx) => {
+                          function Zx(xx) {
                             return {
-                              notAfter: bb
+                              notAfter: xx
                             }
                           }
-                          Qb.d(Lb, {
-                            e: () => fb,
-                            i: () => mb,
-                            k: () => rb,
-                            m: () => Yb,
-                            p: () => Vb,
-                            s: () => Hb,
-                            w: () => Sb,
-                            y: () => Ab,
-                            z: () => Fb
+                          gx.d(px, {
+                            d: () => fx,
+                            e: () => zx,
+                            i: () => Fx,
+                            j: () => Zx,
+                            l: () => Px,
+                            n: () => Ux,
+                            q: () => bx,
+                            r: () => kx,
+                            t: () => sx
                           });
-                          const Vb = Yb("\\w$."),
-                            Hb = Yb("\\w.,");
+                          const Px = Zx("\\w$."),
+                            Ux = Zx("\\w.,");
 
-                          function Sb(bb) {
-                            return Lb => fb(Lb, bb)
+                          function bx(xx) {
+                            return px => fx(px, xx)
                           }
 
-                          function rb(bb) {
-                            return Lb => !bb.test(Lb.input.slice(0, Lb.index))
+                          function Fx(xx) {
+                            return px => !xx.test(px.input.slice(0, px.index))
                           }
 
-                          function fb(bb, Lb) {
-                            return bb.index > 0 && new RegExp(`[${Lb}]`).test(bb.input[bb.index - 1])
+                          function fx(xx, px) {
+                            return xx.index > 0 && new RegExp(`[${px}]`).test(xx.input[xx.index - 1])
                           }
 
-                          function mb(bb, Lb, Qb) {
-                            return function(bb) {
-                              return void 0 !== bb && "function" !== typeof bb
-                            }(Qb) ? function(bb, Lb, Qb) {
-                              const Yb = Lb.flags.replace(/[gy]/g, ""),
-                                Vb = new RegExp(`[^${Qb}](?:${Lb.source})`, `${Yb}g`),
-                                Hb = [],
-                                Sb = Qb => {
-                                  const Yb = Qb.index + Qb[0].length;
-                                  return ("" === Qb[0] ? wb(bb, Lb, Yb) : Yb) - 1
+                          function zx(xx, px, gx) {
+                            return function(xx) {
+                              return void 0 !== xx && "function" !== typeof xx
+                            }(gx) ? function(xx, px, gx) {
+                              const Zx = px.flags.replace(/[gy]/g, ""),
+                                Px = new RegExp(`[^${gx}](?:${px.source})`, `${Zx}g`),
+                                Ux = [],
+                                bx = gx => {
+                                  const Zx = gx.index + gx[0].length;
+                                  return ("" === gx[0] ? ax(xx, px, Zx) : Zx) - 1
                                 },
-                                rb = new RegExp(`(?:${Lb.source})`, `${Yb}y`).exec(bb);
-                              if (rb) {
-                                if (Hb.push(rb), !Lb.global) return Hb;
-                                Vb.lastIndex = Sb(rb)
+                                Fx = new RegExp(`(?:${px.source})`, `${Zx}y`).exec(xx);
+                              if (Fx) {
+                                if (Ux.push(Fx), !px.global) return Ux;
+                                Px.lastIndex = bx(Fx)
                               }
-                              for (let fb = Vb.exec(bb); fb; fb = Vb.exec(bb)) {
-                                const Qb = wb(bb, Lb, fb.index) - fb.index;
-                                if (fb[0] = fb[0].slice(Qb), fb.index += Qb, Hb.push(fb), !Lb.global) break;
-                                Vb.lastIndex = Sb(fb)
+                              for (let fx = Px.exec(xx); fx; fx = Px.exec(xx)) {
+                                const gx = ax(xx, px, fx.index) - fx.index;
+                                if (fx[0] = fx[0].slice(gx), fx.index += gx, Ux.push(fx), !px.global) break;
+                                Px.lastIndex = bx(fx)
                               }
-                              return Hb
-                            }(bb, Lb, Qb.notAfter) : function(bb, Lb, Qb) {
-                              const Yb = new RegExp(Lb.source, `${Lb.flags.replace(/[gy]/g,"")}g`),
-                                Vb = [];
-                              for (let Hb = Yb.exec(bb); Hb; Hb = Yb.exec(bb))
-                                if (!Qb || Qb(Hb)) {
-                                  if (Vb.push(Hb), !Lb.global) break;
-                                  "" === Hb[0] && (Yb.lastIndex = wb(bb, Lb, Yb.lastIndex))
-                                } else Yb.lastIndex = wb(bb, Lb, Hb.index);
-                              return Vb
-                            }(bb, Lb, Qb)
+                              return Ux
+                            }(xx, px, gx.notAfter) : function(xx, px, gx) {
+                              const Zx = new RegExp(px.source, `${px.flags.replace(/[gy]/g,"")}g`),
+                                Px = [];
+                              for (let Ux = Zx.exec(xx); Ux; Ux = Zx.exec(xx))
+                                if (!gx || gx(Ux)) {
+                                  if (Px.push(Ux), !px.global) break;
+                                  "" === Ux[0] && (Zx.lastIndex = ax(xx, px, Zx.lastIndex))
+                                } else Zx.lastIndex = ax(xx, px, Ux.index);
+                              return Px
+                            }(xx, px, gx)
                           }
 
-                          function Ab(bb, Lb, Qb, Yb) {
-                            let Vb = "",
-                              Hb = 0;
-                            for (const Sb of mb(bb, Lb, Qb)) Vb += bb.slice(Hb, Sb.index) + Yb(Sb), Hb = Sb.index + Sb[0].length;
-                            return Vb + bb.slice(Hb)
+                          function kx(xx, px, gx, Zx) {
+                            let Px = "",
+                              Ux = 0;
+                            for (const bx of zx(xx, px, gx)) Px += xx.slice(Ux, bx.index) + Zx(bx), Ux = bx.index + bx[0].length;
+                            return Px + xx.slice(Ux)
                           }
 
-                          function Fb(bb, Lb, Qb) {
-                            const Yb = [];
-                            let Vb = 0;
-                            for (const Hb of mb(bb, Lb, Qb)) Yb.push(bb.slice(Vb, Hb.index)), Vb = Hb.index + Hb[0].length;
-                            return [...Yb, bb.slice(Vb)]
+                          function sx(xx, px, gx) {
+                            const Zx = [];
+                            let Px = 0;
+                            for (const Ux of zx(xx, px, gx)) Zx.push(xx.slice(Px, Ux.index)), Px = Ux.index + Ux[0].length;
+                            return [...Zx, xx.slice(Px)]
                           }
 
-                          function wb(bb, Lb, Qb) {
-                            var Yb;
-                            return Qb + (Lb.unicode && (null !== (Yb = bb.codePointAt(Qb)) && void 0 !== Yb ? Yb : 0) > 65535 ? 2 : 1)
+                          function ax(xx, px, gx) {
+                            var Zx;
+                            return gx + (px.unicode && (null !== (Zx = xx.codePointAt(gx)) && void 0 !== Zx ? Zx : 0) > 65535 ? 2 : 1)
                           }
-                        }, 6878: (bb, Lb, Qb) => {
-                          Qb.d(Lb, {
-                            e: () => Vb,
-                            g: () => Yb,
-                            k: () => Hb,
-                            l: () => fb,
-                            o: () => Sb
+                        }, 6886: (xx, px, gx) => {
+                          gx.d(px, {
+                            b: () => Px,
+                            d: () => Zx,
+                            g: () => Ux,
+                            h: () => fx,
+                            j: () => bx
                           });
-                          const Yb = ["sine", "triangle", "square", "sawtooth"],
-                            Vb = 55,
-                            Hb = {
+                          const Zx = ["sine", "triangle", "square", "sawtooth"],
+                            Px = 55,
+                            Ux = {
                               soft: {
                                 waveform: "sine",
                                 pitchHz: 300,
@@ -7348,38 +7348,38 @@ export const modules = {
                               }
                             };
 
-                          function Sb(bb) {
-                            return "string" !== typeof bb ? bb : Object.hasOwn(Hb, bb) ? Hb[bb] : null
+                          function bx(xx) {
+                            return "string" !== typeof xx ? xx : Object.hasOwn(Ux, xx) ? Ux[xx] : null
                           }
 
-                          function rb(bb, Lb, Qb) {
-                            return Math.min(Qb, Math.max(Lb, bb))
+                          function Fx(xx, px, gx) {
+                            return Math.min(gx, Math.max(px, xx))
                           }
 
-                          function fb(bb) {
-                            const Lb = rb(bb.durationMs, 10, 500),
-                              Qb = rb(bb.attackMs, 0, Lb),
+                          function fx(xx) {
+                            const px = Fx(xx.durationMs, 10, 500),
+                              gx = Fx(xx.attackMs, 0, px),
                               {
-                                intonation: Vb
-                              } = bb;
+                                intonation: Px
+                              } = xx;
                             return {
-                              waveform: Yb.includes(bb.waveform) ? bb.waveform : "sine",
-                              pitchHz: rb(bb.pitchHz, 20, 4e3),
-                              glideSemitones: rb(bb.glideSemitones, -24, 24),
-                              durationMs: Lb,
-                              attackMs: Qb,
-                              releaseMs: rb(bb.releaseMs, 0, Lb - Qb),
-                              lowpassHz: null === bb.lowpassHz ? null : rb(bb.lowpassHz, 20, 2e4),
-                              volume: rb(bb.volume, 0, 2),
+                              waveform: Zx.includes(xx.waveform) ? xx.waveform : "sine",
+                              pitchHz: Fx(xx.pitchHz, 20, 4e3),
+                              glideSemitones: Fx(xx.glideSemitones, -24, 24),
+                              durationMs: px,
+                              attackMs: gx,
+                              releaseMs: Fx(xx.releaseMs, 0, px - gx),
+                              lowpassHz: null === xx.lowpassHz ? null : Fx(xx.lowpassHz, 20, 2e4),
+                              volume: Fx(xx.volume, 0, 2),
                               intonation: {
-                                variationSemitones: rb(Vb.variationSemitones, 0, 6),
-                                declineSemitones: rb(Vb.declineSemitones, 0, 12),
-                                questionRiseSemitones: rb(Vb.questionRiseSemitones, 0, 12),
-                                exclaimLiftSemitones: rb(Vb.exclaimLiftSemitones, 0, 12)
+                                variationSemitones: Fx(Px.variationSemitones, 0, 6),
+                                declineSemitones: Fx(Px.declineSemitones, 0, 12),
+                                questionRiseSemitones: Fx(Px.questionRiseSemitones, 0, 12),
+                                exclaimLiftSemitones: Fx(Px.exclaimLiftSemitones, 0, 12)
                               },
-                              syllableMs: rb(bb.syllableMs, 25, 200)
+                              syllableMs: Fx(xx.syllableMs, 25, 200)
                             }
                           }
                         }
                       }; Object.freeze(modules);
-                      for (const bb in modules) Object.freeze(modules[bb]);
+                      for (const xx in modules) Object.freeze(modules[xx]);

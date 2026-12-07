@@ -1,55 +1,55 @@
 export const id = 241;
 export const ids = [240, 241];
 export const modules = {
-  36650: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb
+  36803: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Zx
     });
-    const Yb = new Set(["chunkBorders"])
+    const Zx = new Set(["chunkBorders"])
   },
-  36647: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      ALL_DEV_TOOLS: () => Sb,
-      coreDevTools: () => mb,
-      devTools: () => fb
+  36796: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      ALL_DEV_TOOLS: () => bx,
+      coreDevTools: () => zx,
+      devTools: () => fx
     });
-    var Yb = Qb(1050),
-      Vb = Qb(1589),
-      Hb = Qb(36650);
-    const Sb = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function rb() {
+    var Zx = gx(1046),
+      Px = gx(1547),
+      Ux = gx(36803);
+    const bx = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function Fx() {
       const {
-        noaDevTools: bb
-      } = await Qb.e(303).then((() => Qb(45164)));
-      return bb
+        noaDevTools: xx
+      } = await gx.e(303).then((() => gx(45126)));
+      return xx
     }
-    const fb = new class {
+    const fx = new class {
         constructor() {
-          this.loadHost = rb, this.tools = Sb
+          this.loadHost = Fx, this.tools = bx
         }
-        setHost(bb) {
-          this.tools = null === bb ? Sb : bb.tools, this.loadHost = null === bb ? rb : async () => bb
+        setHost(xx) {
+          this.tools = null === xx ? bx : xx.tools, this.loadHost = null === xx ? Fx : async () => xx
         }
-        supports(bb) {
-          return this.tools.has(bb)
+        supports(xx) {
+          return this.tools.has(xx)
         }
-        async downloadScene(bb, Lb) {
-          const Qb = await this.loadHost();
-          await Qb.downloadScene(bb, Lb)
+        async downloadScene(xx, px) {
+          const gx = await this.loadHost();
+          await gx.downloadScene(xx, px)
         }
-        async setAmbientLightIntensity(bb) {
-          const Lb = await this.loadHost();
-          await Lb.setAmbientLightIntensity(bb)
+        async setAmbientLightIntensity(xx) {
+          const px = await this.loadHost();
+          await px.setAmbientLightIntensity(xx)
         }
-        async capturePhoto(bb, Lb, Qb) {
-          return (await this.loadHost()).capturePhoto(bb, Lb, Qb)
+        async capturePhoto(xx, px, gx) {
+          return (await this.loadHost()).capturePhoto(xx, px, gx)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      mb = {
-        tools: Hb.c,
+      zx = {
+        tools: Ux.c,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -63,10 +63,10 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    Yb.I && fb.setHost(mb), (0, Vb.cb)((() => {
-      fb.setHost(mb)
+    Zx.E && fx.setHost(zx), (0, Px.J)((() => {
+      fx.setHost(zx)
     }))
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

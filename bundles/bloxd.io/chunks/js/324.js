@@ -1,35 +1,35 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  44625: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb
+  44533: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Zx
     });
-    let Yb = !1
+    let Zx = !1
   },
-  44180: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Gb
+  44114: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Nx
     });
-    var Yb = Qb(44185),
-      Vb = Qb(44189),
-      Hb = Qb(40655),
-      Sb = Qb(40628),
-      rb = Qb(40647),
-      fb = Qb(41507),
-      mb = Qb(44197);
-    class Ab {
+    var Zx = gx(44117),
+      Px = gx(44122),
+      Ux = gx(40693),
+      bx = gx(40666),
+      Fx = gx(40687),
+      fx = gx(41539),
+      zx = gx(44134);
+    class kx {
       get wrapU() {
         return this._wrapU
       }
-      set wrapU(bb) {
-        this._wrapU = bb
+      set wrapU(xx) {
+        this._wrapU = xx
       }
       get wrapV() {
         return this._wrapV
       }
-      set wrapV(bb) {
-        this._wrapV = bb
+      set wrapV(xx) {
+        this._wrapV = xx
       }
       get coordinatesMode() {
         return 0
@@ -37,29 +37,29 @@ export const modules = {
       get isCube() {
         return !!this._texture && this._texture.isCube
       }
-      set isCube(bb) {
-        this._texture && (this._texture.isCube = bb)
+      set isCube(xx) {
+        this._texture && (this._texture.isCube = xx)
       }
       get is3D() {
         return !!this._texture && this._texture.is3D
       }
-      set is3D(bb) {
-        this._texture && (this._texture.is3D = bb)
+      set is3D(xx) {
+        this._texture && (this._texture.is3D = xx)
       }
       get is2DArray() {
         return !!this._texture && this._texture.is2DArray
       }
-      set is2DArray(bb) {
-        this._texture && (this._texture.is2DArray = bb)
+      set is2DArray(xx) {
+        this._texture && (this._texture.is2DArray = xx)
       }
       getClassName() {
         return "ThinTexture"
       }
-      static _IsRenderTargetWrapper(bb) {
-        return void 0 !== bb?.shareDepth
+      static _IsRenderTargetWrapper(xx) {
+        return void 0 !== xx?.shareDepth
       }
-      constructor(bb) {
-        this._wrapU = 1, this._wrapV = 1, this.wrapR = 1, this.anisotropicFilteringLevel = 4, this.delayLoadState = 0, this._texture = null, this._engine = null, this._cachedSize = mb.c.Zero(), this._cachedBaseSize = mb.c.Zero(), this._initialSamplingMode = 2, this._texture = Ab._IsRenderTargetWrapper(bb) ? bb.texture : bb, this._texture && (this._engine = this._texture.MG(), this.wrapU = this._texture._cachedWrapU ?? this.wrapU, this.wrapV = this._texture._cachedWrapV ?? this.wrapV, this.wrapR = this._texture._cachedWrapR ?? this.wrapR)
+      constructor(xx) {
+        this._wrapU = 1, this._wrapV = 1, this.wrapR = 1, this.anisotropicFilteringLevel = 4, this.delayLoadState = 0, this._texture = null, this._engine = null, this._cachedSize = zx.e.Zero(), this._cachedBaseSize = zx.e.Zero(), this._initialSamplingMode = 2, this._texture = kx._IsRenderTargetWrapper(xx) ? xx.texture : xx, this._texture && (this._engine = this._texture.uN(), this.wrapU = this._texture._cachedWrapU ?? this.wrapU, this.wrapV = this._texture._cachedWrapV ?? this.wrapV, this.wrapR = this._texture._cachedWrapR ?? this.wrapR)
       }
       isReady() {
         return 4 === this.delayLoadState ? (this.delayLoad(), !1) : !!this._texture && this._texture.isReady
@@ -81,9 +81,9 @@ export const modules = {
       get samplingMode() {
         return this._texture ? this._texture.samplingMode : this._initialSamplingMode
       }
-      updateSamplingMode(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this._texture && this._engine && this._engine.updateTextureSamplingMode(bb, this._texture, this._texture.generateMipMaps && Lb)
+      updateSamplingMode(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._texture && this._engine && this._engine.updateTextureSamplingMode(xx, this._texture, this._texture.generateMipMaps && px)
       }
       releaseInternalTexture() {
         this._texture && (this._texture.dispose(), this._texture = null)
@@ -92,63 +92,63 @@ export const modules = {
         this._texture && (this.releaseInternalTexture(), this._engine = null)
       }
     }
-    var Fb, wb = Qb(44202),
-      Xb = Qb(44066);
-    let Gb = (() => {
-      var bb;
-      let Lb, Qb, mb, Fb, Xb, Gb, Tb, kb, ib, ab, lb, Nb, sb, xb, zb, Pb, gb, Jb, eb, Kb, pb, Mb, ob, jb, Ib, Eb = Ab,
-        Ob = [],
-        Bb = [],
-        hb = [],
-        tb = [],
-        Cb = [],
-        qb = [],
-        ub = [],
-        cb = [],
-        yb = [],
-        Wb = [],
-        Db = [],
-        Ub = [],
-        Zb = [],
-        nb = [],
-        vb = [],
-        Rb = [],
-        db = [],
-        bL = [],
-        LL = [],
-        QL = [],
-        YL = [],
-        VL = [],
-        HL = [],
-        SL = [],
-        rL = [],
-        fL = [],
-        mL = [],
-        AL = [],
-        FL = [],
-        wL = [],
-        XL = [];
-      return bb = class extends Eb {
-        set hasAlpha(bb) {
-          this._hasAlpha = bb
+    var sx, ax = gx(44143),
+      wx = gx(44002);
+    let Nx = (() => {
+      var xx;
+      let px, gx, zx, sx, wx, Nx, lx, Ix, cx, vx, dx, Yx, qx, hx, nx, ox, Lx, Tx, Cx, Hx, Bx, ex, Xx, yx, Dx, Jx = kx,
+        Qx = [],
+        Kx = [],
+        Wx = [],
+        tx = [],
+        Ox = [],
+        Vx = [],
+        Mx = [],
+        Gx = [],
+        Sx = [],
+        ux = [],
+        ix = [],
+        rx = [],
+        mx = [],
+        Ex = [],
+        jx = [],
+        Rx = [],
+        Ax = [],
+        xp = [],
+        pp = [],
+        gp = [],
+        Zp = [],
+        Pp = [],
+        Up = [],
+        bp = [],
+        Fp = [],
+        fp = [],
+        zp = [],
+        kp = [],
+        sp = [],
+        ap = [],
+        wp = [];
+      return xx = class extends Jx {
+        set hasAlpha(xx) {
+          this._hasAlpha = xx
         }
         get hasAlpha() {
           return this._hasAlpha
         }
-        set getAlphaFromRGB(bb) {
-          this._getAlphaFromRGB !== bb && (this._getAlphaFromRGB = bb, this._scene && this._scene.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))))
+        set getAlphaFromRGB(xx) {
+          this._getAlphaFromRGB !== xx && (this._getAlphaFromRGB = xx, this._scene && this._scene.markAllMaterialsAsDirty(1, (xx => xx.hasTexture(this))))
         }
         get getAlphaFromRGB() {
           return this._getAlphaFromRGB
         }
-        set coordinatesIndex(bb) {
-          this._coordinatesIndex !== bb && (this._coordinatesIndex = bb, this._scene && this._scene.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))))
+        set coordinatesIndex(xx) {
+          this._coordinatesIndex !== xx && (this._coordinatesIndex = xx, this._scene && this._scene.markAllMaterialsAsDirty(1, (xx => xx.hasTexture(this))))
         }
         get coordinatesIndex() {
           return this._coordinatesIndex
         }
-        set coordinatesMode(bb) {
-          this._coordinatesMode !== bb && (this._coordinatesMode = bb, this._scene && this._scene.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))))
+        set coordinatesMode(xx) {
+          this._coordinatesMode !== xx && (this._coordinatesMode = xx, this._scene && this._scene.markAllMaterialsAsDirty(1, (xx => xx.hasTexture(this))))
         }
         get coordinatesMode() {
           return this._coordinatesMode
@@ -156,51 +156,51 @@ export const modules = {
         get wrapU() {
           return this._wrapU
         }
-        set wrapU(bb) {
-          this._wrapU = bb
+        set wrapU(xx) {
+          this._wrapU = xx
         }
         get wrapV() {
           return this._wrapV
         }
-        set wrapV(bb) {
-          this._wrapV = bb
+        set wrapV(xx) {
+          this._wrapV = xx
         }
         get isCube() {
           return this._texture ? this._texture.isCube : this._isCube
         }
-        set isCube(bb) {
-          this._texture ? this._texture.isCube = bb : this._isCube = bb
+        set isCube(xx) {
+          this._texture ? this._texture.isCube = xx : this._isCube = xx
         }
         get is3D() {
           return !!this._texture && this._texture.is3D
         }
-        set is3D(bb) {
-          this._texture && (this._texture.is3D = bb)
+        set is3D(xx) {
+          this._texture && (this._texture.is3D = xx)
         }
         get is2DArray() {
           return !!this._texture && this._texture.is2DArray
         }
-        set is2DArray(bb) {
-          this._texture && (this._texture.is2DArray = bb)
+        set is2DArray(xx) {
+          this._texture && (this._texture.is2DArray = xx)
         }
         get gammaSpace() {
           return this._texture ? (null === this._texture._gammaSpace && (this._texture._gammaSpace = this._gammaSpace), this._texture._gammaSpace && !this._texture._useSRGBBuffer) : this._gammaSpace
         }
-        set gammaSpace(bb) {
+        set gammaSpace(xx) {
           if (this._texture) {
-            if (this._texture._gammaSpace === bb) return;
-            this._texture._gammaSpace = bb
+            if (this._texture._gammaSpace === xx) return;
+            this._texture._gammaSpace = xx
           } else {
-            if (this._gammaSpace === bb) return;
-            this._gammaSpace = bb
+            if (this._gammaSpace === xx) return;
+            this._gammaSpace = xx
           }
-          this.N_()?.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this)))
+          this.pG()?.markAllMaterialsAsDirty(1, (xx => xx.hasTexture(this)))
         }
         get isRGBD() {
           return null != this._texture && this._texture._isRGBD
         }
-        set isRGBD(bb) {
-          bb !== this.isRGBD && (this._texture && (this._texture._isRGBD = bb), this.N_()?.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))))
+        set isRGBD(xx) {
+          xx !== this.isRGBD && (this._texture && (this._texture._isRGBD = xx), this.pG()?.markAllMaterialsAsDirty(1, (xx => xx.hasTexture(this))))
         }
         get noMipmap() {
           return !1
@@ -208,29 +208,29 @@ export const modules = {
         get lodGenerationOffset() {
           return this._texture ? this._texture._lodGenerationOffset : 0
         }
-        set lodGenerationOffset(bb) {
-          this._texture && (this._texture._lodGenerationOffset = bb)
+        set lodGenerationOffset(xx) {
+          this._texture && (this._texture._lodGenerationOffset = xx)
         }
         get lodGenerationScale() {
           return this._texture ? this._texture._lodGenerationScale : 0
         }
-        set lodGenerationScale(bb) {
-          this._texture && (this._texture._lodGenerationScale = bb)
+        set lodGenerationScale(xx) {
+          this._texture && (this._texture._lodGenerationScale = xx)
         }
         get linearSpecularLOD() {
           return !!this._texture && this._texture._linearSpecularLOD
         }
-        set linearSpecularLOD(bb) {
-          this._texture && (this._texture._linearSpecularLOD = bb)
+        set linearSpecularLOD(xx) {
+          this._texture && (this._texture._linearSpecularLOD = xx)
         }
         get irradianceTexture() {
           return this._texture ? this._texture._irradianceTexture : null
         }
-        set irradianceTexture(bb) {
-          this._texture && (this._texture._irradianceTexture = bb)
+        set irradianceTexture(xx) {
+          this._texture && (this._texture._irradianceTexture = xx)
         }
         get uid() {
-          return this._uid || (this._uid = (0, fb.b)()), this._uid
+          return this._uid || (this._uid = (0, fx.d)()), this._uid
         }
         toString() {
           return this.name
@@ -238,8 +238,8 @@ export const modules = {
         getClassName() {
           return "BaseTexture"
         }
-        set onDispose(bb) {
-          this._onDisposeObserver && this.x_.remove(this._onDisposeObserver), this._onDisposeObserver = this.x_.add(bb)
+        set onDispose(xx) {
+          this._onDisposeObserver && this.sG.remove(this._onDisposeObserver), this._onDisposeObserver = this.sG.add(xx)
         }
         get isBlocking() {
           return !0
@@ -250,21 +250,21 @@ export const modules = {
         get errorObject() {
           return this._errorObject
         }
-        constructor(Lb) {
-          let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          super(null), this.uniqueId = ((0, Yb.l)(this, Ob), (0, Yb.l)(this, Bb, void 0)), this.name = ((0, Yb.l)(this, hb), (0, Yb.l)(this, tb, void 0)), this.displayName = ((0, Yb.l)(this, Cb), (0, Yb.l)(this, qb, void 0)), this.metadata = ((0, Yb.l)(this, ub), (0, Yb.l)(this, cb, null)), this._internalMetadata = (0, Yb.l)(this, yb), this.reservedDataStore = null, this._hasAlpha = (0, Yb.l)(this, Wb, !1), this._getAlphaFromRGB = ((0, Yb.l)(this, Db), (0, Yb.l)(this, Ub, !1)), this.level = ((0, Yb.l)(this, Zb), (0, Yb.l)(this, nb, 1)), this._coordinatesIndex = ((0, Yb.l)(this, vb), (0, Yb.l)(this, Rb, 0)), this.optimizeUVAllocation = ((0, Yb.l)(this, db), (0, Yb.l)(this, bL, !0)), this._coordinatesMode = ((0, Yb.l)(this, LL), (0, Yb.l)(this, QL, 0)), this.wrapR = ((0, Yb.l)(this, YL), (0, Yb.l)(this, VL, 1)), this.anisotropicFilteringLevel = ((0, Yb.l)(this, HL), (0, Yb.l)(this, SL, bb.DEFAULT_ANISOTROPIC_FILTERING_LEVEL)), this._isCube = ((0, Yb.l)(this, rL), !1), this._gammaSpace = !0, this.invertZ = (0, Yb.l)(this, fL, !1), this.lodLevelInAlpha = ((0, Yb.l)(this, mL), (0, Yb.l)(this, AL, !1)), this._dominantDirection = ((0, Yb.l)(this, FL), null), this.isRenderTarget = (0, Yb.l)(this, wL, !1), this._prefiltered = ((0, Yb.l)(this, XL), !1), this._forceSerialize = !1, this.animations = [], this.x_ = new Hb.c, this._onDisposeObserver = null, this._scene = null, this._uid = null, this._parentContainer = null, this._loadingError = !1, Lb ? bb._IsScene(Lb) ? this._scene = Lb : this._engine = Lb : this._scene = rb.e.LastCreatedScene, this._scene && (this.uniqueId = this._scene.getUniqueId(), this._scene.addTexture(this), this._engine = this._scene.MG()), this._texture = Qb, this._uid = null
+        constructor(px) {
+          let gx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          super(null), this.uniqueId = ((0, Zx.l)(this, Qx), (0, Zx.l)(this, Kx, void 0)), this.name = ((0, Zx.l)(this, Wx), (0, Zx.l)(this, tx, void 0)), this.displayName = ((0, Zx.l)(this, Ox), (0, Zx.l)(this, Vx, void 0)), this.metadata = ((0, Zx.l)(this, Mx), (0, Zx.l)(this, Gx, null)), this._internalMetadata = (0, Zx.l)(this, Sx), this.reservedDataStore = null, this._hasAlpha = (0, Zx.l)(this, ux, !1), this._getAlphaFromRGB = ((0, Zx.l)(this, ix), (0, Zx.l)(this, rx, !1)), this.level = ((0, Zx.l)(this, mx), (0, Zx.l)(this, Ex, 1)), this._coordinatesIndex = ((0, Zx.l)(this, jx), (0, Zx.l)(this, Rx, 0)), this.optimizeUVAllocation = ((0, Zx.l)(this, Ax), (0, Zx.l)(this, xp, !0)), this._coordinatesMode = ((0, Zx.l)(this, pp), (0, Zx.l)(this, gp, 0)), this.wrapR = ((0, Zx.l)(this, Zp), (0, Zx.l)(this, Pp, 1)), this.anisotropicFilteringLevel = ((0, Zx.l)(this, Up), (0, Zx.l)(this, bp, xx.DEFAULT_ANISOTROPIC_FILTERING_LEVEL)), this._isCube = ((0, Zx.l)(this, Fp), !1), this._gammaSpace = !0, this.invertZ = (0, Zx.l)(this, fp, !1), this.lodLevelInAlpha = ((0, Zx.l)(this, zp), (0, Zx.l)(this, kp, !1)), this._dominantDirection = ((0, Zx.l)(this, sp), null), this.isRenderTarget = (0, Zx.l)(this, ap, !1), this._prefiltered = ((0, Zx.l)(this, wp), !1), this._forceSerialize = !1, this.animations = [], this.sG = new Ux.d, this._onDisposeObserver = null, this._scene = null, this._uid = null, this._parentContainer = null, this._loadingError = !1, px ? xx._IsScene(px) ? this._scene = px : this._engine = px : this._scene = Fx.b.LastCreatedScene, this._scene && (this.uniqueId = this._scene.getUniqueId(), this._scene.addTexture(this), this._engine = this._scene.uN()), this._texture = gx, this._uid = null
         }
-        N_() {
+        pG() {
           return this._scene
         }
         _getEngine() {
           return this._engine
         }
         getTextureMatrix() {
-          return Sb.c.IdentityReadOnly
+          return bx.b.IdentityReadOnly
         }
         getReflectionTextureMatrix() {
-          return Sb.c.IdentityReadOnly
+          return bx.b.IdentityReadOnly
         }
         getRefractionTextureMatrix() {
           return this.getReflectionTextureMatrix()
@@ -272,18 +272,18 @@ export const modules = {
         isReadyOrNotBlocking() {
           return !this.isBlocking || this.isReady() || this.loadingError
         }
-        scale(bb) {}
+        scale(xx) {}
         get canRescale() {
           return !1
         }
-        _getFromCache(bb, Lb, Qb, Yb, Vb, Hb) {
-          const Sb = this._getEngine();
-          if (!Sb) return null;
-          const rb = Sb._getUseSRGBBuffer(!!Vb, Lb),
-            fb = Sb.getLoadedTexturesCache();
-          for (let mb = 0; mb < fb.length; mb++) {
-            const Sb = fb[mb];
-            if ((void 0 === Vb || rb === Sb._useSRGBBuffer) && (void 0 === Yb || Yb === Sb.invertY) && Sb.url === bb && Sb.generateMipMaps === !Lb && (!Qb || Qb === Sb.samplingMode) && (void 0 === Hb || Hb === Sb.isCube)) return Sb.incrementReferences(), Sb
+        _getFromCache(xx, px, gx, Zx, Px, Ux) {
+          const bx = this._getEngine();
+          if (!bx) return null;
+          const Fx = bx._getUseSRGBBuffer(!!Px, px),
+            fx = bx.getLoadedTexturesCache();
+          for (let zx = 0; zx < fx.length; zx++) {
+            const bx = fx[zx];
+            if ((void 0 === Px || Fx === bx._useSRGBBuffer) && (void 0 === Zx || Zx === bx.invertY) && bx.url === xx && bx.generateMipMaps === !px && (!gx || gx === bx.samplingMode) && (void 0 === Ux || Ux === bx.isCube)) return bx.incrementReferences(), bx
           }
           return null
         }
@@ -298,48 +298,48 @@ export const modules = {
           return this._texture && void 0 !== this._texture.format ? this._texture.format : 5
         }
         _markAllSubMeshesAsTexturesDirty() {
-          const bb = this.N_();
-          bb && bb.markAllMaterialsAsDirty(1)
+          const xx = this.pG();
+          xx && xx.markAllMaterialsAsDirty(1)
         }
         readPixels() {
-          let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-            Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-            Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-            Yb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-            Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-            Hb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-            Sb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
-            rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Number.MAX_VALUE,
-            fb = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Number.MAX_VALUE;
+          let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+            px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            Zx = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            Px = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+            Ux = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+            bx = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
+            Fx = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Number.MAX_VALUE,
+            fx = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Number.MAX_VALUE;
           if (!this._texture) return null;
-          const mb = this._getEngine();
-          if (!mb) return null;
-          const Ab = this.getSize();
-          let Fb = Ab.width,
-            wb = Ab.height;
-          0 !== Lb && (Fb /= Math.pow(2, Lb), wb /= Math.pow(2, Lb), Fb = Math.round(Fb), wb = Math.round(wb)), rb = Math.min(Fb, rb), fb = Math.min(wb, fb);
+          const zx = this._getEngine();
+          if (!zx) return null;
+          const kx = this.getSize();
+          let sx = kx.width,
+            ax = kx.height;
+          0 !== px && (sx /= Math.pow(2, px), ax /= Math.pow(2, px), sx = Math.round(sx), ax = Math.round(ax)), Fx = Math.min(sx, Fx), fx = Math.min(ax, fx);
           try {
-            return this._texture.isCube || this._texture.is2DArray ? mb._readTexturePixels(this._texture, rb, fb, bb, Lb, Qb, Yb, Vb, Hb, Sb) : mb._readTexturePixels(this._texture, rb, fb, -1, Lb, Qb, Yb, Vb, Hb, Sb)
-          } catch (Xb) {
+            return this._texture.isCube || this._texture.is2DArray ? zx._readTexturePixels(this._texture, Fx, fx, xx, px, gx, Zx, Px, Ux, bx) : zx._readTexturePixels(this._texture, Fx, fx, -1, px, gx, Zx, Px, Ux, bx)
+          } catch (wx) {
             return null
           }
         }
         _readPixelsSync() {
-          let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-            Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-            Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-            Yb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
-            Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+          let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+            px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            Zx = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            Px = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
           if (!this._texture) return null;
-          const Hb = this.getSize();
-          let Sb = Hb.width,
-            rb = Hb.height;
-          const fb = this._getEngine();
-          if (!fb) return null;
-          0 != Lb && (Sb /= Math.pow(2, Lb), rb /= Math.pow(2, Lb), Sb = Math.round(Sb), rb = Math.round(rb));
+          const Ux = this.getSize();
+          let bx = Ux.width,
+            Fx = Ux.height;
+          const fx = this._getEngine();
+          if (!fx) return null;
+          0 != px && (bx /= Math.pow(2, px), Fx /= Math.pow(2, px), bx = Math.round(bx), Fx = Math.round(Fx));
           try {
-            return this._texture.isCube ? fb._readTexturePixelsSync(this._texture, Sb, rb, bb, Lb, Qb, Yb, Vb) : fb._readTexturePixelsSync(this._texture, Sb, rb, -1, Lb, Qb, Yb, Vb)
-          } catch (mb) {
+            return this._texture.isCube ? fx._readTexturePixelsSync(this._texture, bx, Fx, xx, px, gx, Zx, Px) : fx._readTexturePixelsSync(this._texture, bx, Fx, -1, px, gx, Zx, Px)
+          } catch (zx) {
             return null
           }
         }
@@ -355,438 +355,438 @@ export const modules = {
         dispose() {
           if (this._scene) {
             this._scene.stopAnimation && this._scene.stopAnimation(this), this._scene.removePendingData(this);
-            const bb = this._scene.textures.indexOf(this);
-            if (bb >= 0 && this._scene.textures.splice(bb, 1), this._scene.onTextureRemovedObservable.notifyObservers(this), this._scene = null, this._parentContainer) {
-              const bb = this._parentContainer.textures.indexOf(this);
-              bb > -1 && this._parentContainer.textures.splice(bb, 1), this._parentContainer = null
+            const xx = this._scene.textures.indexOf(this);
+            if (xx >= 0 && this._scene.textures.splice(xx, 1), this._scene.onTextureRemovedObservable.notifyObservers(this), this._scene = null, this._parentContainer) {
+              const xx = this._parentContainer.textures.indexOf(this);
+              xx > -1 && this._parentContainer.textures.splice(xx, 1), this._parentContainer = null
             }
           }
-          this.x_.notifyObservers(this), this.x_.clear(), this.metadata = null, super.dispose()
+          this.sG.notifyObservers(this), this.sG.clear(), this.metadata = null, super.dispose()
         }
         serialize() {
-          let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          if (!this.name && !bb) return null;
-          const Lb = wb.b.Serialize(this);
-          return wb.b.AppendSerializedAnimations(this, Lb), Lb
+          let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (!this.name && !xx) return null;
+          const px = ax.e.Serialize(this);
+          return ax.e.AppendSerializedAnimations(this, px), px
         }
-        static WhenAllReady(bb, Lb) {
-          let Qb = bb.length;
-          if (0 !== Qb)
-            for (let Yb = 0; Yb < bb.length; Yb++) {
-              const Vb = bb[Yb];
-              if (Vb.isReady()) 0 === --Qb && Lb();
+        static WhenAllReady(xx, px) {
+          let gx = xx.length;
+          if (0 !== gx)
+            for (let Zx = 0; Zx < xx.length; Zx++) {
+              const Px = xx[Zx];
+              if (Px.isReady()) 0 === --gx && px();
               else {
-                const bb = Vb.onLoadObservable;
-                bb ? bb.addOnce((() => {
-                  0 === --Qb && Lb()
-                })) : 0 === --Qb && Lb()
+                const xx = Px.onLoadObservable;
+                xx ? xx.addOnce((() => {
+                  0 === --gx && px()
+                })) : 0 === --gx && px()
               }
-            } else Lb()
+            } else px()
         }
-        static _IsScene(bb) {
-          return "Scene" === bb.getClassName()
+        static _IsScene(xx) {
+          return "Scene" === xx.getClassName()
         }
       }, (() => {
-        const Hb = "function" === typeof Symbol && Symbol.metadata ? Object.create(Eb[Symbol.metadata] ?? null) : void 0;
-        Lb = [(0, Vb.E)()], Qb = [(0, Vb.E)()], mb = [(0, Vb.E)()], Fb = [(0, Vb.E)()], Xb = [(0, Vb.E)("hasAlpha")], Gb = [(0, Vb.E)("getAlphaFromRGB")], Tb = [(0, Vb.E)()], kb = [(0, Vb.E)("coordinatesIndex")], ib = [(0, Vb.E)()], ab = [(0, Vb.E)("coordinatesMode")], lb = [(0, Vb.E)()], Nb = [(0, Vb.E)()], sb = [(0, Vb.E)()], xb = [(0, Vb.E)()], zb = [(0, Vb.E)()], Pb = [(0, Vb.E)()], gb = [(0, Vb.E)()], Jb = [(0, Vb.E)()], eb = [(0, Vb.E)()], Kb = [(0, Vb.E)()], pb = [(0, Vb.E)()], Mb = [(0, Vb.E)()], ob = [(0, Vb.E)()], jb = [(0, Vb.x)()], Ib = [(0, Vb.E)()], (0, Yb.i)(bb, null, lb, {
+        const Ux = "function" === typeof Symbol && Symbol.metadata ? Object.create(Jx[Symbol.metadata] ?? null) : void 0;
+        px = [(0, Px.L)()], gx = [(0, Px.L)()], zx = [(0, Px.L)()], sx = [(0, Px.L)()], wx = [(0, Px.L)("hasAlpha")], Nx = [(0, Px.L)("getAlphaFromRGB")], lx = [(0, Px.L)()], Ix = [(0, Px.L)("coordinatesIndex")], cx = [(0, Px.L)()], vx = [(0, Px.L)("coordinatesMode")], dx = [(0, Px.L)()], Yx = [(0, Px.L)()], qx = [(0, Px.L)()], hx = [(0, Px.L)()], nx = [(0, Px.L)()], ox = [(0, Px.L)()], Lx = [(0, Px.L)()], Tx = [(0, Px.L)()], Cx = [(0, Px.L)()], Hx = [(0, Px.L)()], Bx = [(0, Px.L)()], ex = [(0, Px.L)()], Xx = [(0, Px.L)()], yx = [(0, Px.C)()], Dx = [(0, Px.L)()], (0, Zx.h)(xx, null, dx, {
           kind: "getter",
           name: "wrapU",
           static: !1,
           private: !1,
           access: {
-            has: bb => "wrapU" in bb,
-            get: bb => bb.wrapU
+            has: xx => "wrapU" in xx,
+            get: xx => xx.wrapU
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, Nb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, Yx, {
           kind: "getter",
           name: "wrapV",
           static: !1,
           private: !1,
           access: {
-            has: bb => "wrapV" in bb,
-            get: bb => bb.wrapV
+            has: xx => "wrapV" in xx,
+            get: xx => xx.wrapV
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, zb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, nx, {
           kind: "getter",
           name: "isCube",
           static: !1,
           private: !1,
           access: {
-            has: bb => "isCube" in bb,
-            get: bb => bb.isCube
+            has: xx => "isCube" in xx,
+            get: xx => xx.isCube
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, Pb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, ox, {
           kind: "getter",
           name: "is3D",
           static: !1,
           private: !1,
           access: {
-            has: bb => "is3D" in bb,
-            get: bb => bb.is3D
+            has: xx => "is3D" in xx,
+            get: xx => xx.is3D
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, gb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, Lx, {
           kind: "getter",
           name: "is2DArray",
           static: !1,
           private: !1,
           access: {
-            has: bb => "is2DArray" in bb,
-            get: bb => bb.is2DArray
+            has: xx => "is2DArray" in xx,
+            get: xx => xx.is2DArray
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, Jb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, Tx, {
           kind: "getter",
           name: "gammaSpace",
           static: !1,
           private: !1,
           access: {
-            has: bb => "gammaSpace" in bb,
-            get: bb => bb.gammaSpace
+            has: xx => "gammaSpace" in xx,
+            get: xx => xx.gammaSpace
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, pb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, Bx, {
           kind: "getter",
           name: "lodGenerationOffset",
           static: !1,
           private: !1,
           access: {
-            has: bb => "lodGenerationOffset" in bb,
-            get: bb => bb.lodGenerationOffset
+            has: xx => "lodGenerationOffset" in xx,
+            get: xx => xx.lodGenerationOffset
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, Mb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, ex, {
           kind: "getter",
           name: "lodGenerationScale",
           static: !1,
           private: !1,
           access: {
-            has: bb => "lodGenerationScale" in bb,
-            get: bb => bb.lodGenerationScale
+            has: xx => "lodGenerationScale" in xx,
+            get: xx => xx.lodGenerationScale
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, ob, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, Xx, {
           kind: "getter",
           name: "linearSpecularLOD",
           static: !1,
           private: !1,
           access: {
-            has: bb => "linearSpecularLOD" in bb,
-            get: bb => bb.linearSpecularLOD
+            has: xx => "linearSpecularLOD" in xx,
+            get: xx => xx.linearSpecularLOD
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(bb, null, jb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(xx, null, yx, {
           kind: "getter",
           name: "irradianceTexture",
           static: !1,
           private: !1,
           access: {
-            has: bb => "irradianceTexture" in bb,
-            get: bb => bb.irradianceTexture
+            has: xx => "irradianceTexture" in xx,
+            get: xx => xx.irradianceTexture
           },
-          metadata: Hb
-        }, null, Ob), (0, Yb.i)(null, null, Lb, {
+          metadata: Ux
+        }, null, Qx), (0, Zx.h)(null, null, px, {
           kind: "field",
           name: "uniqueId",
           static: !1,
           private: !1,
           access: {
-            has: bb => "uniqueId" in bb,
-            get: bb => bb.uniqueId,
-            set: (bb, Lb) => {
-              bb.uniqueId = Lb
+            has: xx => "uniqueId" in xx,
+            get: xx => xx.uniqueId,
+            set: (xx, px) => {
+              xx.uniqueId = px
             }
           },
-          metadata: Hb
-        }, Bb, hb), (0, Yb.i)(null, null, Qb, {
+          metadata: Ux
+        }, Kx, Wx), (0, Zx.h)(null, null, gx, {
           kind: "field",
           name: "name",
           static: !1,
           private: !1,
           access: {
-            has: bb => "name" in bb,
-            get: bb => bb.name,
-            set: (bb, Lb) => {
-              bb.name = Lb
+            has: xx => "name" in xx,
+            get: xx => xx.name,
+            set: (xx, px) => {
+              xx.name = px
             }
           },
-          metadata: Hb
-        }, tb, Cb), (0, Yb.i)(null, null, mb, {
+          metadata: Ux
+        }, tx, Ox), (0, Zx.h)(null, null, zx, {
           kind: "field",
           name: "displayName",
           static: !1,
           private: !1,
           access: {
-            has: bb => "displayName" in bb,
-            get: bb => bb.displayName,
-            set: (bb, Lb) => {
-              bb.displayName = Lb
+            has: xx => "displayName" in xx,
+            get: xx => xx.displayName,
+            set: (xx, px) => {
+              xx.displayName = px
             }
           },
-          metadata: Hb
-        }, qb, ub), (0, Yb.i)(null, null, Fb, {
+          metadata: Ux
+        }, Vx, Mx), (0, Zx.h)(null, null, sx, {
           kind: "field",
           name: "metadata",
           static: !1,
           private: !1,
           access: {
-            has: bb => "metadata" in bb,
-            get: bb => bb.metadata,
-            set: (bb, Lb) => {
-              bb.metadata = Lb
+            has: xx => "metadata" in xx,
+            get: xx => xx.metadata,
+            set: (xx, px) => {
+              xx.metadata = px
             }
           },
-          metadata: Hb
-        }, cb, yb), (0, Yb.i)(null, null, Xb, {
+          metadata: Ux
+        }, Gx, Sx), (0, Zx.h)(null, null, wx, {
           kind: "field",
           name: "_hasAlpha",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_hasAlpha" in bb,
-            get: bb => bb._hasAlpha,
-            set: (bb, Lb) => {
-              bb._hasAlpha = Lb
+            has: xx => "_hasAlpha" in xx,
+            get: xx => xx._hasAlpha,
+            set: (xx, px) => {
+              xx._hasAlpha = px
             }
           },
-          metadata: Hb
-        }, Wb, Db), (0, Yb.i)(null, null, Gb, {
+          metadata: Ux
+        }, ux, ix), (0, Zx.h)(null, null, Nx, {
           kind: "field",
           name: "_getAlphaFromRGB",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_getAlphaFromRGB" in bb,
-            get: bb => bb._getAlphaFromRGB,
-            set: (bb, Lb) => {
-              bb._getAlphaFromRGB = Lb
+            has: xx => "_getAlphaFromRGB" in xx,
+            get: xx => xx._getAlphaFromRGB,
+            set: (xx, px) => {
+              xx._getAlphaFromRGB = px
             }
           },
-          metadata: Hb
-        }, Ub, Zb), (0, Yb.i)(null, null, Tb, {
+          metadata: Ux
+        }, rx, mx), (0, Zx.h)(null, null, lx, {
           kind: "field",
           name: "level",
           static: !1,
           private: !1,
           access: {
-            has: bb => "level" in bb,
-            get: bb => bb.level,
-            set: (bb, Lb) => {
-              bb.level = Lb
+            has: xx => "level" in xx,
+            get: xx => xx.level,
+            set: (xx, px) => {
+              xx.level = px
             }
           },
-          metadata: Hb
-        }, nb, vb), (0, Yb.i)(null, null, kb, {
+          metadata: Ux
+        }, Ex, jx), (0, Zx.h)(null, null, Ix, {
           kind: "field",
           name: "_coordinatesIndex",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_coordinatesIndex" in bb,
-            get: bb => bb._coordinatesIndex,
-            set: (bb, Lb) => {
-              bb._coordinatesIndex = Lb
+            has: xx => "_coordinatesIndex" in xx,
+            get: xx => xx._coordinatesIndex,
+            set: (xx, px) => {
+              xx._coordinatesIndex = px
             }
           },
-          metadata: Hb
-        }, Rb, db), (0, Yb.i)(null, null, ib, {
+          metadata: Ux
+        }, Rx, Ax), (0, Zx.h)(null, null, cx, {
           kind: "field",
           name: "optimizeUVAllocation",
           static: !1,
           private: !1,
           access: {
-            has: bb => "optimizeUVAllocation" in bb,
-            get: bb => bb.optimizeUVAllocation,
-            set: (bb, Lb) => {
-              bb.optimizeUVAllocation = Lb
+            has: xx => "optimizeUVAllocation" in xx,
+            get: xx => xx.optimizeUVAllocation,
+            set: (xx, px) => {
+              xx.optimizeUVAllocation = px
             }
           },
-          metadata: Hb
-        }, bL, LL), (0, Yb.i)(null, null, ab, {
+          metadata: Ux
+        }, xp, pp), (0, Zx.h)(null, null, vx, {
           kind: "field",
           name: "_coordinatesMode",
           static: !1,
           private: !1,
           access: {
-            has: bb => "_coordinatesMode" in bb,
-            get: bb => bb._coordinatesMode,
-            set: (bb, Lb) => {
-              bb._coordinatesMode = Lb
+            has: xx => "_coordinatesMode" in xx,
+            get: xx => xx._coordinatesMode,
+            set: (xx, px) => {
+              xx._coordinatesMode = px
             }
           },
-          metadata: Hb
-        }, QL, YL), (0, Yb.i)(null, null, sb, {
+          metadata: Ux
+        }, gp, Zp), (0, Zx.h)(null, null, qx, {
           kind: "field",
           name: "wrapR",
           static: !1,
           private: !1,
           access: {
-            has: bb => "wrapR" in bb,
-            get: bb => bb.wrapR,
-            set: (bb, Lb) => {
-              bb.wrapR = Lb
+            has: xx => "wrapR" in xx,
+            get: xx => xx.wrapR,
+            set: (xx, px) => {
+              xx.wrapR = px
             }
           },
-          metadata: Hb
-        }, VL, HL), (0, Yb.i)(null, null, xb, {
+          metadata: Ux
+        }, Pp, Up), (0, Zx.h)(null, null, hx, {
           kind: "field",
           name: "anisotropicFilteringLevel",
           static: !1,
           private: !1,
           access: {
-            has: bb => "anisotropicFilteringLevel" in bb,
-            get: bb => bb.anisotropicFilteringLevel,
-            set: (bb, Lb) => {
-              bb.anisotropicFilteringLevel = Lb
+            has: xx => "anisotropicFilteringLevel" in xx,
+            get: xx => xx.anisotropicFilteringLevel,
+            set: (xx, px) => {
+              xx.anisotropicFilteringLevel = px
             }
           },
-          metadata: Hb
-        }, SL, rL), (0, Yb.i)(null, null, eb, {
+          metadata: Ux
+        }, bp, Fp), (0, Zx.h)(null, null, Cx, {
           kind: "field",
           name: "invertZ",
           static: !1,
           private: !1,
           access: {
-            has: bb => "invertZ" in bb,
-            get: bb => bb.invertZ,
-            set: (bb, Lb) => {
-              bb.invertZ = Lb
+            has: xx => "invertZ" in xx,
+            get: xx => xx.invertZ,
+            set: (xx, px) => {
+              xx.invertZ = px
             }
           },
-          metadata: Hb
-        }, fL, mL), (0, Yb.i)(null, null, Kb, {
+          metadata: Ux
+        }, fp, zp), (0, Zx.h)(null, null, Hx, {
           kind: "field",
           name: "lodLevelInAlpha",
           static: !1,
           private: !1,
           access: {
-            has: bb => "lodLevelInAlpha" in bb,
-            get: bb => bb.lodLevelInAlpha,
-            set: (bb, Lb) => {
-              bb.lodLevelInAlpha = Lb
+            has: xx => "lodLevelInAlpha" in xx,
+            get: xx => xx.lodLevelInAlpha,
+            set: (xx, px) => {
+              xx.lodLevelInAlpha = px
             }
           },
-          metadata: Hb
-        }, AL, FL), (0, Yb.i)(null, null, Ib, {
+          metadata: Ux
+        }, kp, sp), (0, Zx.h)(null, null, Dx, {
           kind: "field",
           name: "isRenderTarget",
           static: !1,
           private: !1,
           access: {
-            has: bb => "isRenderTarget" in bb,
-            get: bb => bb.isRenderTarget,
-            set: (bb, Lb) => {
-              bb.isRenderTarget = Lb
+            has: xx => "isRenderTarget" in xx,
+            get: xx => xx.isRenderTarget,
+            set: (xx, px) => {
+              xx.isRenderTarget = px
             }
           },
-          metadata: Hb
-        }, wL, XL), Hb && Object.defineProperty(bb, Symbol.metadata, {
+          metadata: Ux
+        }, ap, wp), Ux && Object.defineProperty(xx, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Hb
+          value: Ux
         })
-      })(), bb.DEFAULT_ANISOTROPIC_FILTERING_LEVEL = 4, bb
+      })(), xx.DEFAULT_ANISOTROPIC_FILTERING_LEVEL = 4, xx
     })();
-    (Fb = Gb.prototype).forceSphericalPolynomialsRecompute ?? (Fb.forceSphericalPolynomialsRecompute = (0, Xb.e)("BaseTexture", "forceSphericalPolynomialsRecompute")), Object.getOwnPropertyDescriptor(Gb.prototype, "sphericalPolynomial") || Object.defineProperty(Gb.prototype, "sphericalPolynomial", (0, Xb.d)("BaseTexture", "sphericalPolynomial"))
+    (sx = Nx.prototype).forceSphericalPolynomialsRecompute ?? (sx.forceSphericalPolynomialsRecompute = (0, wx.l)("BaseTexture", "forceSphericalPolynomialsRecompute")), Object.getOwnPropertyDescriptor(Nx.prototype, "sphericalPolynomial") || Object.defineProperty(Nx.prototype, "sphericalPolynomial", (0, wx.h)("BaseTexture", "sphericalPolynomial"))
   },
-  44671: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => sb,
-      f: () => lb
+  44572: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => qx,
+      e: () => dx
     });
-    var Yb = Qb(44185),
-      Vb = Qb(44189),
-      Hb = Qb(40655),
-      Sb = Qb(40628),
-      rb = Qb(44180),
-      fb = Qb(40674),
-      mb = Qb(44066),
-      Ab = Qb(44076),
-      Fb = Qb(44297),
-      wb = Qb(41349),
-      Xb = Qb(44250);
+    var Zx = gx(44117),
+      Px = gx(44122),
+      Ux = gx(40693),
+      bx = gx(40666),
+      Fx = gx(44114),
+      fx = gx(40711),
+      zx = gx(44002),
+      kx = gx(44018),
+      sx = gx(44217),
+      ax = gx(41376),
+      wx = gx(44177);
 
-    function Gb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const Yb = Lb.width,
-        Vb = Lb.height;
-      if (bb instanceof Float32Array) {
-        let Lb = bb.byteLength / bb.BYTES_PER_ELEMENT;
-        const Qb = new Uint8Array(Lb);
-        for (; --Lb >= 0;) {
-          let Yb = bb[Lb];
-          Yb < 0 ? Yb = 0 : Yb > 1 && (Yb = 1), Qb[Lb] = 255 * Yb
+    function Nx(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const Zx = px.width,
+        Px = px.height;
+      if (xx instanceof Float32Array) {
+        let px = xx.byteLength / xx.BYTES_PER_ELEMENT;
+        const gx = new Uint8Array(px);
+        for (; --px >= 0;) {
+          let Zx = xx[px];
+          Zx < 0 ? Zx = 0 : Zx > 1 && (Zx = 1), gx[px] = 255 * Zx
         }
-        bb = Qb
+        xx = gx
       }
-      const Hb = document.createElement("canvas");
-      Hb.width = Yb, Hb.height = Vb;
-      const Sb = Hb.getContext("2d");
-      if (!Sb) return null;
-      const rb = Sb.createImageData(Yb, Vb);
-      if (rb.data.set(bb), Sb.putImageData(rb, 0, 0), Qb) {
-        const bb = document.createElement("canvas");
-        bb.width = Yb, bb.height = Vb;
-        const Lb = bb.getContext("2d");
-        return Lb ? (Lb.translate(0, Vb), Lb.scale(1, -1), Lb.drawImage(Hb, 0, 0), bb.toDataURL("image/png")) : null
+      const Ux = document.createElement("canvas");
+      Ux.width = Zx, Ux.height = Px;
+      const bx = Ux.getContext("2d");
+      if (!bx) return null;
+      const Fx = bx.createImageData(Zx, Px);
+      if (Fx.data.set(xx), bx.putImageData(Fx, 0, 0), gx) {
+        const xx = document.createElement("canvas");
+        xx.width = Zx, xx.height = Px;
+        const px = xx.getContext("2d");
+        return px ? (px.translate(0, Px), px.scale(1, -1), px.drawImage(Ux, 0, 0), xx.toDataURL("image/png")) : null
       }
-      return Hb.toDataURL("image/png")
+      return Ux.toDataURL("image/png")
     }
 
-    function Tb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const Yb = bb.getInternalTexture();
-      if (!Yb) return null;
-      const Vb = bb._readPixelsSync(Lb, Qb);
-      return Vb ? Gb(Vb, bb.getSize(), Yb.invertY) : null
+    function lx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const Zx = xx.getInternalTexture();
+      if (!Zx) return null;
+      const Px = xx._readPixelsSync(px, gx);
+      return Px ? Nx(Px, xx.getSize(), Zx.invertY) : null
     }
-    async function kb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const Yb = bb.getInternalTexture();
-      if (!Yb) return null;
-      const Vb = await bb.readPixels(Lb, Qb);
-      return Vb ? Gb(Vb, bb.getSize(), Yb.invertY) : null
+    async function Ix(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const Zx = xx.getInternalTexture();
+      if (!Zx) return null;
+      const Px = await xx.readPixels(px, gx);
+      return Px ? Nx(Px, xx.getSize(), Zx.invertY) : null
     }
-    var ib = Qb(44625),
-      ab = Qb(44202);
-    let lb = (() => {
-        var bb;
-        let Lb, Qb, Gb, lb, Nb, sb, xb, zb, Pb, gb, Jb, eb, Kb, pb = rb.e,
-          Mb = [],
-          ob = [],
-          jb = [],
-          Ib = [],
-          Eb = [],
-          Ob = [],
-          Bb = [],
-          hb = [],
-          tb = [],
-          Cb = [],
-          qb = [],
-          ub = [],
-          cb = [],
-          yb = [],
-          Wb = [],
-          Db = [],
-          Ub = [],
-          Zb = [],
-          nb = [],
-          vb = [],
-          Rb = [],
-          db = [],
-          bL = [],
-          LL = [],
-          QL = [];
-        return bb = class extends pb {
-          static _CreateVideoTexture(Lb, Qb, Yb) {
-            arguments.length > 5 && void 0 !== arguments[5] || bb.TRILINEAR_SAMPLINGMODE;
-            throw (0, mb.h)("VideoTexture")
+    var cx = gx(44533),
+      vx = gx(44143);
+    let dx = (() => {
+        var xx;
+        let px, gx, Nx, dx, Yx, qx, hx, nx, ox, Lx, Tx, Cx, Hx, Bx = Fx.d,
+          ex = [],
+          Xx = [],
+          yx = [],
+          Dx = [],
+          Jx = [],
+          Qx = [],
+          Kx = [],
+          Wx = [],
+          tx = [],
+          Ox = [],
+          Vx = [],
+          Mx = [],
+          Gx = [],
+          Sx = [],
+          ux = [],
+          ix = [],
+          rx = [],
+          mx = [],
+          Ex = [],
+          jx = [],
+          Rx = [],
+          Ax = [],
+          xp = [],
+          pp = [],
+          gp = [];
+        return xx = class extends Bx {
+          static _CreateVideoTexture(px, gx, Zx) {
+            arguments.length > 5 && void 0 !== arguments[5] || xx.TRILINEAR_SAMPLINGMODE;
+            throw (0, zx.m)("VideoTexture")
           }
           get noMipmap() {
             return this._noMipmap
@@ -794,8 +794,8 @@ export const modules = {
           get mimeType() {
             return this._mimeType
           }
-          set isBlocking(bb) {
-            this._isBlocking = bb
+          set isBlocking(xx) {
+            this._isBlocking = xx
           }
           get isBlocking() {
             return this._isBlocking
@@ -803,109 +803,109 @@ export const modules = {
           get invertY() {
             return this._invertY
           }
-          constructor(Lb, Qb, Vb, Sb) {
-            let rb, fb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : bb.TRILINEAR_SAMPLINGMODE,
-              mb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              Fb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              wb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              Xb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              Gb = arguments.length > 9 ? arguments[9] : void 0,
-              Tb = arguments.length > 10 ? arguments[10] : void 0,
-              kb = arguments.length > 11 ? arguments[11] : void 0,
-              ab = arguments.length > 12 ? arguments[12] : void 0,
-              lb = arguments.length > 13 ? arguments[13] : void 0;
-            super(Qb), this.url = ((0, Yb.l)(this, Mb), (0, Yb.l)(this, ob, null)), this.uOffset = ((0, Yb.l)(this, jb), (0, Yb.l)(this, Ib, 0)), this.vOffset = ((0, Yb.l)(this, Eb), (0, Yb.l)(this, Ob, 0)), this.uScale = ((0, Yb.l)(this, Bb), (0, Yb.l)(this, hb, 1)), this.vScale = ((0, Yb.l)(this, tb), (0, Yb.l)(this, Cb, 1)), this.uAng = ((0, Yb.l)(this, qb), (0, Yb.l)(this, ub, 0)), this.vAng = ((0, Yb.l)(this, cb), (0, Yb.l)(this, yb, 0)), this.wAng = ((0, Yb.l)(this, Wb), (0, Yb.l)(this, Db, 0)), this.uRotationCenter = ((0, Yb.l)(this, Ub), (0, Yb.l)(this, Zb, .5)), this.vRotationCenter = ((0, Yb.l)(this, nb), (0, Yb.l)(this, vb, .5)), this.wRotationCenter = ((0, Yb.l)(this, Rb), (0, Yb.l)(this, db, .5)), this.homogeneousRotationInUVTransform = ((0, Yb.l)(this, bL), (0, Yb.l)(this, LL, !1)), this.inspectableCustomProperties = ((0, Yb.l)(this, QL), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new Hb.c, this._isBlocking = !0, this.name = Lb || "", this.url = Lb;
-            let Nb = !1,
-              sb = null,
-              xb = !0;
-            "object" === typeof Vb && null !== Vb ? (rb = Vb.noMipmap ?? !1, Sb = Vb.invertY ?? !ib.d, fb = Vb.samplingMode ?? bb.TRILINEAR_SAMPLINGMODE, mb = Vb.onLoad ?? null, Fb = Vb.onError ?? null, wb = Vb.buffer ?? null, Xb = Vb.deleteBuffer ?? !1, Gb = Vb.format, Tb = Vb.mimeType, kb = Vb.loaderOptions, ab = Vb.creationFlags, Nb = Vb.useSRGBBuffer ?? !1, sb = Vb.internalTexture ?? null, xb = Vb.gammaSpace ?? xb, lb = Vb.forcedExtension ?? lb) : rb = !!Vb, this._gammaSpace = xb, this._noMipmap = rb, this._invertY = void 0 === Sb ? !ib.d : Sb, this._initialSamplingMode = fb, this._buffer = wb, this._deleteBuffer = Xb, this._mimeType = Tb, this._loaderOptions = kb, this._creationFlags = ab, this._useSRGBBuffer = Nb, this._forcedExtension = lb, void 0 !== Gb && (this._format = Gb);
-            const zb = this.N_(),
-              Pb = this._getEngine();
-            if (!Pb) return;
-            Pb.onBeforeTextureInitObservable.notifyObservers(this);
-            const gb = () => {
-                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), mb && mb(), !this.isBlocking && zb && zb.resetCachedMaterial()
+          constructor(px, gx, Px, bx) {
+            let Fx, fx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : xx.TRILINEAR_SAMPLINGMODE,
+              zx = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              sx = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              ax = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              wx = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              Nx = arguments.length > 9 ? arguments[9] : void 0,
+              lx = arguments.length > 10 ? arguments[10] : void 0,
+              Ix = arguments.length > 11 ? arguments[11] : void 0,
+              vx = arguments.length > 12 ? arguments[12] : void 0,
+              dx = arguments.length > 13 ? arguments[13] : void 0;
+            super(gx), this.url = ((0, Zx.l)(this, ex), (0, Zx.l)(this, Xx, null)), this.uOffset = ((0, Zx.l)(this, yx), (0, Zx.l)(this, Dx, 0)), this.vOffset = ((0, Zx.l)(this, Jx), (0, Zx.l)(this, Qx, 0)), this.uScale = ((0, Zx.l)(this, Kx), (0, Zx.l)(this, Wx, 1)), this.vScale = ((0, Zx.l)(this, tx), (0, Zx.l)(this, Ox, 1)), this.uAng = ((0, Zx.l)(this, Vx), (0, Zx.l)(this, Mx, 0)), this.vAng = ((0, Zx.l)(this, Gx), (0, Zx.l)(this, Sx, 0)), this.wAng = ((0, Zx.l)(this, ux), (0, Zx.l)(this, ix, 0)), this.uRotationCenter = ((0, Zx.l)(this, rx), (0, Zx.l)(this, mx, .5)), this.vRotationCenter = ((0, Zx.l)(this, Ex), (0, Zx.l)(this, jx, .5)), this.wRotationCenter = ((0, Zx.l)(this, Rx), (0, Zx.l)(this, Ax, .5)), this.homogeneousRotationInUVTransform = ((0, Zx.l)(this, xp), (0, Zx.l)(this, pp, !1)), this.inspectableCustomProperties = ((0, Zx.l)(this, gp), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new Ux.d, this._isBlocking = !0, this.name = px || "", this.url = px;
+            let Yx = !1,
+              qx = null,
+              hx = !0;
+            "object" === typeof Px && null !== Px ? (Fx = Px.noMipmap ?? !1, bx = Px.invertY ?? !cx.e, fx = Px.samplingMode ?? xx.TRILINEAR_SAMPLINGMODE, zx = Px.onLoad ?? null, sx = Px.onError ?? null, ax = Px.buffer ?? null, wx = Px.deleteBuffer ?? !1, Nx = Px.format, lx = Px.mimeType, Ix = Px.loaderOptions, vx = Px.creationFlags, Yx = Px.useSRGBBuffer ?? !1, qx = Px.internalTexture ?? null, hx = Px.gammaSpace ?? hx, dx = Px.forcedExtension ?? dx) : Fx = !!Px, this._gammaSpace = hx, this._noMipmap = Fx, this._invertY = void 0 === bx ? !cx.e : bx, this._initialSamplingMode = fx, this._buffer = ax, this._deleteBuffer = wx, this._mimeType = lx, this._loaderOptions = Ix, this._creationFlags = vx, this._useSRGBBuffer = Yx, this._forcedExtension = dx, void 0 !== Nx && (this._format = Nx);
+            const nx = this.pG(),
+              ox = this._getEngine();
+            if (!ox) return;
+            ox.onBeforeTextureInitObservable.notifyObservers(this);
+            const Lx = () => {
+                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), zx && zx(), !this.isBlocking && nx && nx.resetCachedMaterial()
               },
-              Jb = (Lb, Qb) => {
+              Tx = (px, gx) => {
                 this._loadingError = !0, this._errorObject = {
-                  message: Lb,
-                  exception: Qb
-                }, Fb && Fb(Lb, Qb), bb.OnTextureLoadErrorObservable.notifyObservers(this)
+                  message: px,
+                  exception: gx
+                }, sx && sx(px, gx), xx.OnTextureLoadErrorObservable.notifyObservers(this)
               };
-            if (!this.url && !sb) return this._delayedOnLoad = gb, void(this._delayedOnError = Jb);
-            if (this._texture = sb ?? this._getFromCache(this.url, rb, fb, this._invertY, Nb, this.isCube), this._texture)
-              if (this._texture.isReady) Ab.d.SetImmediate((() => gb()));
+            if (!this.url && !qx) return this._delayedOnLoad = Lx, void(this._delayedOnError = Tx);
+            if (this._texture = qx ?? this._getFromCache(this.url, Fx, fx, this._invertY, Yx, this.isCube), this._texture)
+              if (this._texture.isReady) kx.b.SetImmediate((() => Lx()));
               else {
-                const bb = this._texture.onLoadedObservable.add(gb);
-                this._texture.onErrorObservable.add((Lb => {
-                  Jb(Lb.message, Lb.exception), this._texture?.onLoadedObservable.remove(bb)
+                const xx = this._texture.onLoadedObservable.add(Lx);
+                this._texture.onErrorObservable.add((px => {
+                  Tx(px.message, px.exception), this._texture?.onLoadedObservable.remove(xx)
                 }))
               }
-            else if (zb && zb.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = gb, this._delayedOnError = Jb;
+            else if (nx && nx.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = Lx, this._delayedOnError = Tx;
             else {
               try {
-                this._texture = Pb.createTexture(this.url, rb, this._invertY, zb, fb, gb, Jb, this._buffer, void 0, this._format, this._forcedExtension, Tb, kb, ab, Nb)
-              } catch (eb) {
-                throw Jb("error loading", eb), eb
+                this._texture = ox.createTexture(this.url, Fx, this._invertY, nx, fx, Lx, Tx, this._buffer, void 0, this._format, this._forcedExtension, lx, Ix, vx, Yx)
+              } catch (Cx) {
+                throw Tx("error loading", Cx), Cx
               }
-              Xb && (this._buffer = null)
+              wx && (this._buffer = null)
             }
           }
-          updateURL(bb) {
-            let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              Qb = arguments.length > 2 ? arguments[2] : void 0,
-              Yb = arguments.length > 3 ? arguments[3] : void 0;
-            this.url && (this.releaseInternalTexture(), this.N_().markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = bb), this.url = bb, this._buffer = Lb, this._forcedExtension = Yb, this.delayLoadState = 4;
-            const Vb = this._delayedOnLoad;
+          updateURL(xx) {
+            let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              gx = arguments.length > 2 ? arguments[2] : void 0,
+              Zx = arguments.length > 3 ? arguments[3] : void 0;
+            this.url && (this.releaseInternalTexture(), this.pG().markAllMaterialsAsDirty(1, (xx => xx.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = xx), this.url = xx, this._buffer = px, this._forcedExtension = Zx, this.delayLoadState = 4;
+            const Px = this._delayedOnLoad;
             this._delayedOnLoad = () => {
-              Vb ? Vb() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), Qb && Qb()
+              Px ? Px() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), gx && gx()
             }, this.delayLoad()
           }
           delayLoad() {
             if (4 !== this.delayLoadState) return;
-            const bb = this.N_();
-            if (!bb) return;
-            let Lb = this.url;
-            !Lb && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (Lb = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(Lb, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? Ab.d.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = bb.MG().createTexture(Lb, this._noMipmap, this._invertY, bb, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
+            const xx = this.pG();
+            if (!xx) return;
+            let px = this.url;
+            !px && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (px = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(px, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? kx.b.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = xx.uN().createTexture(px, this._noMipmap, this._invertY, xx, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
           }
-          _prepareRowForTextureGeneration(bb, Lb, Qb, Yb) {
-            bb *= this._cachedUScale, Lb *= this._cachedVScale, bb -= this.uRotationCenter * this._cachedUScale, Lb -= this.vRotationCenter * this._cachedVScale, Qb -= this.wRotationCenter, Sb.l.TransformCoordinatesFromFloatsToRef(bb, Lb, Qb, this._rowGenerationMatrix, Yb), Yb.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, Yb.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, Yb.z += this.wRotationCenter
+          _prepareRowForTextureGeneration(xx, px, gx, Zx) {
+            xx *= this._cachedUScale, px *= this._cachedVScale, xx -= this.uRotationCenter * this._cachedUScale, px -= this.vRotationCenter * this._cachedVScale, gx -= this.wRotationCenter, bx.o.TransformCoordinatesFromFloatsToRef(xx, px, gx, this._rowGenerationMatrix, Zx), Zx.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, Zx.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, Zx.z += this.wRotationCenter
           }
           getTextureMatrix() {
-            let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-            if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * bb === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
-            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * bb, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = Sb.c.Zero(), this._rowGenerationMatrix = new Sb.c, this._t0 = Sb.l.Zero(), this._t1 = Sb.l.Zero(), this._t2 = Sb.l.Zero()), Sb.c.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (Sb.c.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, Sb.h.Matrix[0]), Sb.c.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, Sb.h.Matrix[1]), Sb.c.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, Sb.h.Matrix[2]), Sb.c.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, Sb.h.Matrix[3]), Sb.h.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Sb.h.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Sb.h.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Sb.h.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.EAb(this._t0), this._t2.EAb(this._t0), Sb.c.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
-            const Lb = this.N_();
-            if (!Lb) return this._cachedTextureMatrix;
-            const Qb = this._cachedIdentity3x2;
-            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && Qb !== this._cachedIdentity3x2 && Lb.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))), this._cachedTextureMatrix
+            let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+            if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * xx === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
+            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * xx, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = bx.b.Zero(), this._rowGenerationMatrix = new bx.b, this._t0 = bx.o.Zero(), this._t1 = bx.o.Zero(), this._t2 = bx.o.Zero()), bx.b.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (bx.b.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, bx.i.Matrix[0]), bx.b.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, bx.i.Matrix[1]), bx.b.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, bx.i.Matrix[2]), bx.b.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, bx.i.Matrix[3]), bx.i.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(bx.i.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(bx.i.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(bx.i.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.wzx(this._t0), this._t2.wzx(this._t0), bx.b.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
+            const px = this.pG();
+            if (!px) return this._cachedTextureMatrix;
+            const gx = this._cachedIdentity3x2;
+            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && gx !== this._cachedIdentity3x2 && px.markAllMaterialsAsDirty(1, (xx => xx.hasTexture(this))), this._cachedTextureMatrix
           }
           getReflectionTextureMatrix() {
-            const Lb = this.N_();
-            if (!Lb) return this._cachedReflectionTextureMatrix;
+            const px = this.pG();
+            if (!px) return this._cachedReflectionTextureMatrix;
             if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
-              if (this.coordinatesMode !== bb.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
-              if (this._cachedReflectionProjectionMatrixId === Lb.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
+              if (this.coordinatesMode !== xx.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
+              if (this._cachedReflectionProjectionMatrixId === px.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
             }
-            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = Sb.c.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = Sb.c.Zero());
-            const Qb = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
+            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = bx.b.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = bx.b.Zero());
+            const gx = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
             switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
-              case bb.PLANAR_MODE:
-                Sb.c.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
+              case xx.PLANAR_MODE:
+                bx.b.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
                 break;
-              case bb.PROJECTION_MODE: {
-                Sb.c.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
-                const bb = Lb.getProjectionMatrix();
-                this._cachedReflectionProjectionMatrixId = bb.updateFlag, bb.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
+              case xx.PROJECTION_MODE: {
+                bx.b.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
+                const xx = px.getProjectionMatrix();
+                this._cachedReflectionProjectionMatrixId = xx.updateFlag, xx.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
                 break
               }
               default:
-                Sb.c.IdentityToRef(this._cachedReflectionTextureMatrix)
+                bx.b.IdentityToRef(this._cachedReflectionTextureMatrix)
             }
-            return Qb && Lb.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))), this._cachedReflectionTextureMatrix
+            return gx && px.markAllMaterialsAsDirty(1, (xx => xx.hasTexture(this))), this._cachedReflectionTextureMatrix
           }
           clone() {
-            const Lb = {
+            const px = {
               noMipmap: this._noMipmap,
               invertY: this._invertY,
               samplingMode: this.samplingMode,
@@ -919,20 +919,20 @@ export const modules = {
               creationFlags: this._creationFlags,
               useSRGBBuffer: this._useSRGBBuffer
             };
-            return ab.b.Clone((() => new bb(this._texture ? this._texture.url : null, this.N_(), Lb)), this)
+            return vx.e.Clone((() => new xx(this._texture ? this._texture.url : null, this.pG(), px)), this)
           }
           serialize() {
-            const Lb = this.name;
-            bb.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
-            const Qb = super.serialize(bb._SerializeInternalTextureUniqueId);
-            if (!Qb) return null;
-            if (bb.SerializeBuffers || bb.ForceSerializeBuffers)
-              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) Qb.base64String = this._buffer, Qb.name = Qb.name.replace("data:", "");
+            const px = this.name;
+            xx.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
+            const gx = super.serialize(xx._SerializeInternalTextureUniqueId);
+            if (!gx) return null;
+            if (xx.SerializeBuffers || xx.ForceSerializeBuffers)
+              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) gx.base64String = this._buffer, gx.name = gx.name.replace("data:", "");
               else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
-              const bb = this.mimeType || "image/png";
-              Qb.base64String = `data:${bb};base64,${(0,Xb.i)(this._buffer)}`
-            } else(bb.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (Qb.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? Tb(this) : kb(this));
-            return Qb.invertY = this._invertY, Qb.samplingMode = this.samplingMode, Qb._creationFlags = this._creationFlags, Qb._useSRGBBuffer = this._useSRGBBuffer, bb._SerializeInternalTextureUniqueId && (Qb.internalTextureUniqueId = this._texture?.uniqueId), Qb.internalTextureLabel = this._texture?.label, Qb.noMipmap = this._noMipmap, this.name = Lb, Qb
+              const xx = this.mimeType || "image/png";
+              gx.base64String = `data:${xx};base64,${(0,wx.i)(this._buffer)}`
+            } else(xx.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (gx.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? lx(this) : Ix(this));
+            return gx.invertY = this._invertY, gx.samplingMode = this.samplingMode, gx._creationFlags = this._creationFlags, gx._useSRGBBuffer = this._useSRGBBuffer, xx._SerializeInternalTextureUniqueId && (gx.internalTextureUniqueId = this._texture?.uniqueId), gx.internalTextureLabel = this._texture?.label, gx.noMipmap = this._noMipmap, this.name = px, gx
           }
           getClassName() {
             return "Texture"
@@ -940,304 +940,304 @@ export const modules = {
           dispose() {
             super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
           }
-          static Parse(Lb, Qb, Yb) {
-            if (Lb.customType) {
-              const bb = Fb.b.Instantiate(Lb.customType).Parse(Lb, Qb, Yb);
-              return Lb.samplingMode && bb.updateSamplingMode && bb._samplingMode && bb._samplingMode !== Lb.samplingMode && bb.updateSamplingMode(Lb.samplingMode), bb
+          static Parse(px, gx, Zx) {
+            if (px.customType) {
+              const xx = sx.b.Instantiate(px.customType).Parse(px, gx, Zx);
+              return px.samplingMode && xx.updateSamplingMode && xx._samplingMode && xx._samplingMode !== px.samplingMode && xx.updateSamplingMode(px.samplingMode), xx
             }
-            if (Lb.isCube && !Lb.isRenderTarget) return bb._CubeTextureParser(Lb, Qb, Yb);
-            const Vb = void 0 !== Lb.internalTextureUniqueId;
-            if (!Lb.name && !Lb.isRenderTarget && !Vb) return null;
-            let Hb;
-            if (Vb) {
-              const bb = Qb.MG().getLoadedTexturesCache();
-              for (const Qb of bb)
-                if (Qb.uniqueId === Lb.internalTextureUniqueId) {
-                  Hb = Qb;
+            if (px.isCube && !px.isRenderTarget) return xx._CubeTextureParser(px, gx, Zx);
+            const Px = void 0 !== px.internalTextureUniqueId;
+            if (!px.name && !px.isRenderTarget && !Px) return null;
+            let Ux;
+            if (Px) {
+              const xx = gx.uN().getLoadedTexturesCache();
+              for (const gx of xx)
+                if (gx.uniqueId === px.internalTextureUniqueId) {
+                  Ux = gx;
                   break
                 }
             }
-            const Sb = bb => {
-              if (bb && bb._texture && (bb._texture._cachedWrapU = null, bb._texture._cachedWrapV = null, bb._texture._cachedWrapR = null), Lb.samplingMode) {
-                const Qb = Lb.samplingMode;
-                bb && bb.samplingMode !== Qb && bb.updateSamplingMode(Qb)
+            const bx = xx => {
+              if (xx && xx._texture && (xx._texture._cachedWrapU = null, xx._texture._cachedWrapV = null, xx._texture._cachedWrapR = null), px.samplingMode) {
+                const gx = px.samplingMode;
+                xx && xx.samplingMode !== gx && xx.updateSamplingMode(gx)
               }
-              if (bb && Lb.animations)
-                for (let Qb = 0; Qb < Lb.animations.length; Qb++) {
-                  const Yb = Lb.animations[Qb],
-                    Vb = (0, fb.c)("BABYLON.Animation");
-                  Vb && bb.animations.push(Vb.Parse(Yb))
+              if (xx && px.animations)
+                for (let gx = 0; gx < px.animations.length; gx++) {
+                  const Zx = px.animations[gx],
+                    Px = (0, fx.e)("BABYLON.Animation");
+                  Px && xx.animations.push(Px.Parse(Zx))
                 }
-              bb && bb._texture && (Vb && !Hb && bb._texture._setUniqueId(Lb.internalTextureUniqueId), bb._texture.label = Lb.internalTextureLabel)
+              xx && xx._texture && (Px && !Ux && xx._texture._setUniqueId(px.internalTextureUniqueId), xx._texture.label = px.internalTextureLabel)
             };
-            return ab.b.Parse((() => {
-              let Vb = !0;
-              if (Lb.noMipmap && (Vb = !1), Lb.mirrorPlane) {
-                const Yb = bb._CreateMirror(Lb.name, Lb.renderTargetSize, Qb, Vb);
-                return Yb._waitingRenderList = Lb.renderList, Yb.mirrorPlane = wb.e.FromArray(Lb.mirrorPlane), Sb(Yb), Yb
+            return vx.e.Parse((() => {
+              let Px = !0;
+              if (px.noMipmap && (Px = !1), px.mirrorPlane) {
+                const Zx = xx._CreateMirror(px.name, px.renderTargetSize, gx, Px);
+                return Zx._waitingRenderList = px.renderList, Zx.mirrorPlane = ax.d.FromArray(px.mirrorPlane), bx(Zx), Zx
               }
-              if (Lb.isRenderTarget && !Lb.base64String) {
-                let Yb = null;
-                if (Lb.isCube) {
-                  if (Qb.reflectionProbes)
-                    for (let bb = 0; bb < Qb.reflectionProbes.length; bb++) {
-                      const Yb = Qb.reflectionProbes[bb];
-                      if (Yb.name === Lb.name) return Yb.cubeTexture
+              if (px.isRenderTarget && !px.base64String) {
+                let Zx = null;
+                if (px.isCube) {
+                  if (gx.reflectionProbes)
+                    for (let xx = 0; xx < gx.reflectionProbes.length; xx++) {
+                      const Zx = gx.reflectionProbes[xx];
+                      if (Zx.name === px.name) return Zx.cubeTexture
                     }
-                } else Yb = bb._CreateRenderTargetTexture(Lb.name, Lb.renderTargetSize, Qb, Vb, Lb._creationFlags ?? 0), Yb._waitingRenderList = Lb.renderList;
-                return Sb(Yb), Yb
+                } else Zx = xx._CreateRenderTargetTexture(px.name, px.renderTargetSize, gx, Px, px._creationFlags ?? 0), Zx._waitingRenderList = px.renderList;
+                return bx(Zx), Zx
               }
-              if (Lb.isVideo) {
-                const Hb = bb._CreateVideoTexture(Yb + (Lb.url || Lb.name), Yb + (Lb.src || Lb.url), Qb, Vb, Lb.invertY, Lb.samplingMode, Lb.settings || {});
-                return Sb(Hb), Hb
+              if (px.isVideo) {
+                const Ux = xx._CreateVideoTexture(Zx + (px.url || px.name), Zx + (px.src || px.url), gx, Px, px.invertY, px.samplingMode, px.settings || {});
+                return bx(Ux), Ux
               } {
-                let rb;
-                if ("string" === typeof Lb.base64String && Lb.base64String && !Hb) {
-                  const Yb = {
-                      buffer: Lb.base64String,
-                      noMipmap: !Vb,
-                      invertY: Lb.invertY,
-                      samplingMode: Lb.samplingMode,
-                      useSRGBBuffer: Lb._useSRGBBuffer ?? !1,
-                      creationFlags: Lb._creationFlags ?? 0,
+                let Fx;
+                if ("string" === typeof px.base64String && px.base64String && !Ux) {
+                  const Zx = {
+                      buffer: px.base64String,
+                      noMipmap: !Px,
+                      invertY: px.invertY,
+                      samplingMode: px.samplingMode,
+                      useSRGBBuffer: px._useSRGBBuffer ?? !1,
+                      creationFlags: px._creationFlags ?? 0,
                       onLoad: () => {
-                        Sb(rb)
+                        bx(Fx)
                       }
                     },
-                    Hb = Lb.base64String,
-                    fb = Hb.startsWith("data:") ? Hb.substring(5) : Hb;
-                  rb = bb.CreateFromBase64String("", fb, Qb, Yb), rb.name = Lb.name
+                    Ux = px.base64String,
+                    fx = Ux.startsWith("data:") ? Ux.substring(5) : Ux;
+                  Fx = xx.CreateFromBase64String("", fx, gx, Zx), Fx.name = px.name
                 } else {
-                  let fb;
-                  fb = Lb.name && (Lb.name.indexOf("://") > 0 || Lb.name.startsWith("data:")) ? Lb.name : Yb + Lb.name, Lb.url && (Lb.url.startsWith("data:") || bb.UseSerializedUrlIfAny) && (fb = Lb.url);
-                  const mb = {
-                    noMipmap: !Vb,
-                    invertY: Lb.invertY,
-                    samplingMode: Lb.samplingMode,
-                    useSRGBBuffer: Lb._useSRGBBuffer ?? !1,
-                    creationFlags: Lb._creationFlags ?? 0,
+                  let fx;
+                  fx = px.name && (px.name.indexOf("://") > 0 || px.name.startsWith("data:")) ? px.name : Zx + px.name, px.url && (px.url.startsWith("data:") || xx.UseSerializedUrlIfAny) && (fx = px.url);
+                  const zx = {
+                    noMipmap: !Px,
+                    invertY: px.invertY,
+                    samplingMode: px.samplingMode,
+                    useSRGBBuffer: px._useSRGBBuffer ?? !1,
+                    creationFlags: px._creationFlags ?? 0,
                     onLoad: () => {
-                      Sb(rb)
+                      bx(Fx)
                     },
-                    internalTexture: Hb
+                    internalTexture: Ux
                   };
-                  rb = new bb(fb, Qb, mb)
+                  Fx = new xx(fx, gx, zx)
                 }
-                return rb
+                return Fx
               }
-            }), Lb, Qb)
+            }), px, gx)
           }
-          static CreateFromBase64String(Lb, Qb, Yb, Vb, Hb) {
-            let Sb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : bb.TRILINEAR_SAMPLINGMODE;
-            return new bb("data:" + Qb, Yb, Vb, Hb, Sb, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, Lb, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
+          static CreateFromBase64String(px, gx, Zx, Px, Ux) {
+            let bx = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : xx.TRILINEAR_SAMPLINGMODE;
+            return new xx("data:" + gx, Zx, Px, Ux, bx, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, px, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
           }
-          static LoadFromDataString(Lb, Qb, Yb) {
-            let Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              Hb = arguments.length > 4 ? arguments[4] : void 0,
-              Sb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-              rb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : bb.TRILINEAR_SAMPLINGMODE,
-              fb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              mb = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
-              Ab = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
-              Fb = arguments.length > 10 ? arguments[10] : void 0,
-              wb = arguments.length > 11 ? arguments[11] : void 0;
-            return "data:" !== Lb.substring(0, 5) && (Lb = "data:" + Lb), new bb(Lb, Yb, Hb, Sb, rb, fb, mb, Qb, Vb, Ab, void 0, void 0, Fb, wb)
+          static LoadFromDataString(px, gx, Zx) {
+            let Px = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              Ux = arguments.length > 4 ? arguments[4] : void 0,
+              bx = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+              Fx = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : xx.TRILINEAR_SAMPLINGMODE,
+              fx = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              zx = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+              kx = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
+              sx = arguments.length > 10 ? arguments[10] : void 0,
+              ax = arguments.length > 11 ? arguments[11] : void 0;
+            return "data:" !== px.substring(0, 5) && (px = "data:" + px), new xx(px, Zx, Ux, bx, Fx, fx, zx, gx, Px, kx, void 0, void 0, sx, ax)
           }
         }, (() => {
-          const Hb = "function" === typeof Symbol && Symbol.metadata ? Object.create(pb[Symbol.metadata] ?? null) : void 0;
-          Lb = [(0, Vb.E)()], Qb = [(0, Vb.E)()], Gb = [(0, Vb.E)()], lb = [(0, Vb.E)()], Nb = [(0, Vb.E)()], sb = [(0, Vb.E)()], xb = [(0, Vb.E)()], zb = [(0, Vb.E)()], Pb = [(0, Vb.E)()], gb = [(0, Vb.E)()], Jb = [(0, Vb.E)()], eb = [(0, Vb.E)()], Kb = [(0, Vb.E)()], (0, Yb.i)(bb, null, Kb, {
+          const Ux = "function" === typeof Symbol && Symbol.metadata ? Object.create(Bx[Symbol.metadata] ?? null) : void 0;
+          px = [(0, Px.L)()], gx = [(0, Px.L)()], Nx = [(0, Px.L)()], dx = [(0, Px.L)()], Yx = [(0, Px.L)()], qx = [(0, Px.L)()], hx = [(0, Px.L)()], nx = [(0, Px.L)()], ox = [(0, Px.L)()], Lx = [(0, Px.L)()], Tx = [(0, Px.L)()], Cx = [(0, Px.L)()], Hx = [(0, Px.L)()], (0, Zx.h)(xx, null, Hx, {
             kind: "getter",
             name: "isBlocking",
             static: !1,
             private: !1,
             access: {
-              has: bb => "isBlocking" in bb,
-              get: bb => bb.isBlocking
+              has: xx => "isBlocking" in xx,
+              get: xx => xx.isBlocking
             },
-            metadata: Hb
-          }, null, Mb), (0, Yb.i)(null, null, Lb, {
+            metadata: Ux
+          }, null, ex), (0, Zx.h)(null, null, px, {
             kind: "field",
             name: "url",
             static: !1,
             private: !1,
             access: {
-              has: bb => "url" in bb,
-              get: bb => bb.url,
-              set: (bb, Lb) => {
-                bb.url = Lb
+              has: xx => "url" in xx,
+              get: xx => xx.url,
+              set: (xx, px) => {
+                xx.url = px
               }
             },
-            metadata: Hb
-          }, ob, jb), (0, Yb.i)(null, null, Qb, {
+            metadata: Ux
+          }, Xx, yx), (0, Zx.h)(null, null, gx, {
             kind: "field",
             name: "uOffset",
             static: !1,
             private: !1,
             access: {
-              has: bb => "uOffset" in bb,
-              get: bb => bb.uOffset,
-              set: (bb, Lb) => {
-                bb.uOffset = Lb
+              has: xx => "uOffset" in xx,
+              get: xx => xx.uOffset,
+              set: (xx, px) => {
+                xx.uOffset = px
               }
             },
-            metadata: Hb
-          }, Ib, Eb), (0, Yb.i)(null, null, Gb, {
+            metadata: Ux
+          }, Dx, Jx), (0, Zx.h)(null, null, Nx, {
             kind: "field",
             name: "vOffset",
             static: !1,
             private: !1,
             access: {
-              has: bb => "vOffset" in bb,
-              get: bb => bb.vOffset,
-              set: (bb, Lb) => {
-                bb.vOffset = Lb
+              has: xx => "vOffset" in xx,
+              get: xx => xx.vOffset,
+              set: (xx, px) => {
+                xx.vOffset = px
               }
             },
-            metadata: Hb
-          }, Ob, Bb), (0, Yb.i)(null, null, lb, {
+            metadata: Ux
+          }, Qx, Kx), (0, Zx.h)(null, null, dx, {
             kind: "field",
             name: "uScale",
             static: !1,
             private: !1,
             access: {
-              has: bb => "uScale" in bb,
-              get: bb => bb.uScale,
-              set: (bb, Lb) => {
-                bb.uScale = Lb
+              has: xx => "uScale" in xx,
+              get: xx => xx.uScale,
+              set: (xx, px) => {
+                xx.uScale = px
               }
             },
-            metadata: Hb
-          }, hb, tb), (0, Yb.i)(null, null, Nb, {
+            metadata: Ux
+          }, Wx, tx), (0, Zx.h)(null, null, Yx, {
             kind: "field",
             name: "vScale",
             static: !1,
             private: !1,
             access: {
-              has: bb => "vScale" in bb,
-              get: bb => bb.vScale,
-              set: (bb, Lb) => {
-                bb.vScale = Lb
+              has: xx => "vScale" in xx,
+              get: xx => xx.vScale,
+              set: (xx, px) => {
+                xx.vScale = px
               }
             },
-            metadata: Hb
-          }, Cb, qb), (0, Yb.i)(null, null, sb, {
+            metadata: Ux
+          }, Ox, Vx), (0, Zx.h)(null, null, qx, {
             kind: "field",
             name: "uAng",
             static: !1,
             private: !1,
             access: {
-              has: bb => "uAng" in bb,
-              get: bb => bb.uAng,
-              set: (bb, Lb) => {
-                bb.uAng = Lb
+              has: xx => "uAng" in xx,
+              get: xx => xx.uAng,
+              set: (xx, px) => {
+                xx.uAng = px
               }
             },
-            metadata: Hb
-          }, ub, cb), (0, Yb.i)(null, null, xb, {
+            metadata: Ux
+          }, Mx, Gx), (0, Zx.h)(null, null, hx, {
             kind: "field",
             name: "vAng",
             static: !1,
             private: !1,
             access: {
-              has: bb => "vAng" in bb,
-              get: bb => bb.vAng,
-              set: (bb, Lb) => {
-                bb.vAng = Lb
+              has: xx => "vAng" in xx,
+              get: xx => xx.vAng,
+              set: (xx, px) => {
+                xx.vAng = px
               }
             },
-            metadata: Hb
-          }, yb, Wb), (0, Yb.i)(null, null, zb, {
+            metadata: Ux
+          }, Sx, ux), (0, Zx.h)(null, null, nx, {
             kind: "field",
             name: "wAng",
             static: !1,
             private: !1,
             access: {
-              has: bb => "wAng" in bb,
-              get: bb => bb.wAng,
-              set: (bb, Lb) => {
-                bb.wAng = Lb
+              has: xx => "wAng" in xx,
+              get: xx => xx.wAng,
+              set: (xx, px) => {
+                xx.wAng = px
               }
             },
-            metadata: Hb
-          }, Db, Ub), (0, Yb.i)(null, null, Pb, {
+            metadata: Ux
+          }, ix, rx), (0, Zx.h)(null, null, ox, {
             kind: "field",
             name: "uRotationCenter",
             static: !1,
             private: !1,
             access: {
-              has: bb => "uRotationCenter" in bb,
-              get: bb => bb.uRotationCenter,
-              set: (bb, Lb) => {
-                bb.uRotationCenter = Lb
+              has: xx => "uRotationCenter" in xx,
+              get: xx => xx.uRotationCenter,
+              set: (xx, px) => {
+                xx.uRotationCenter = px
               }
             },
-            metadata: Hb
-          }, Zb, nb), (0, Yb.i)(null, null, gb, {
+            metadata: Ux
+          }, mx, Ex), (0, Zx.h)(null, null, Lx, {
             kind: "field",
             name: "vRotationCenter",
             static: !1,
             private: !1,
             access: {
-              has: bb => "vRotationCenter" in bb,
-              get: bb => bb.vRotationCenter,
-              set: (bb, Lb) => {
-                bb.vRotationCenter = Lb
+              has: xx => "vRotationCenter" in xx,
+              get: xx => xx.vRotationCenter,
+              set: (xx, px) => {
+                xx.vRotationCenter = px
               }
             },
-            metadata: Hb
-          }, vb, Rb), (0, Yb.i)(null, null, Jb, {
+            metadata: Ux
+          }, jx, Rx), (0, Zx.h)(null, null, Tx, {
             kind: "field",
             name: "wRotationCenter",
             static: !1,
             private: !1,
             access: {
-              has: bb => "wRotationCenter" in bb,
-              get: bb => bb.wRotationCenter,
-              set: (bb, Lb) => {
-                bb.wRotationCenter = Lb
+              has: xx => "wRotationCenter" in xx,
+              get: xx => xx.wRotationCenter,
+              set: (xx, px) => {
+                xx.wRotationCenter = px
               }
             },
-            metadata: Hb
-          }, db, bL), (0, Yb.i)(null, null, eb, {
+            metadata: Ux
+          }, Ax, xp), (0, Zx.h)(null, null, Cx, {
             kind: "field",
             name: "homogeneousRotationInUVTransform",
             static: !1,
             private: !1,
             access: {
-              has: bb => "homogeneousRotationInUVTransform" in bb,
-              get: bb => bb.homogeneousRotationInUVTransform,
-              set: (bb, Lb) => {
-                bb.homogeneousRotationInUVTransform = Lb
+              has: xx => "homogeneousRotationInUVTransform" in xx,
+              get: xx => xx.homogeneousRotationInUVTransform,
+              set: (xx, px) => {
+                xx.homogeneousRotationInUVTransform = px
               }
             },
-            metadata: Hb
-          }, LL, QL), Hb && Object.defineProperty(bb, Symbol.metadata, {
+            metadata: Ux
+          }, pp, gp), Ux && Object.defineProperty(xx, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Hb
+            value: Ux
           })
-        })(), bb.SerializeBuffers = !0, bb.ForceSerializeBuffers = !1, bb.OnTextureLoadErrorObservable = new Hb.c, bb._SerializeInternalTextureUniqueId = !1, bb._CubeTextureParser = (bb, Lb, Qb) => {
-          throw (0, mb.h)("CubeTexture")
-        }, bb._CreateMirror = (bb, Lb, Qb, Yb) => {
-          throw (0, mb.h)("MirrorTexture")
-        }, bb._CreateRenderTargetTexture = (bb, Lb, Qb, Yb, Vb) => {
-          throw (0, mb.h)("RenderTargetTexture")
-        }, bb.NEAREST_SAMPLINGMODE = 1, bb.NEAREST_NEAREST_MIPLINEAR = 8, bb.BILINEAR_SAMPLINGMODE = 2, bb.LINEAR_LINEAR_MIPNEAREST = 11, bb.TRILINEAR_SAMPLINGMODE = 3, bb.LINEAR_LINEAR_MIPLINEAR = 3, bb.NEAREST_NEAREST_MIPNEAREST = 4, bb.NEAREST_LINEAR_MIPNEAREST = 5, bb.NEAREST_LINEAR_MIPLINEAR = 6, bb.NEAREST_LINEAR = 7, bb.NEAREST_NEAREST = 1, bb.LINEAR_NEAREST_MIPNEAREST = 9, bb.LINEAR_NEAREST_MIPLINEAR = 10, bb.LINEAR_LINEAR = 2, bb.LINEAR_NEAREST = 12, bb.EXPLICIT_MODE = 0, bb.SPHERICAL_MODE = 1, bb.PLANAR_MODE = 2, bb.CUBIC_MODE = 3, bb.PROJECTION_MODE = 4, bb.SKYBOX_MODE = 5, bb.INVCUBIC_MODE = 6, bb.EQUIRECTANGULAR_MODE = 7, bb.FIXED_EQUIRECTANGULAR_MODE = 8, bb.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, bb.CLAMP_ADDRESSMODE = 0, bb.WRAP_ADDRESSMODE = 1, bb.MIRROR_ADDRESSMODE = 2, bb.UseSerializedUrlIfAny = !1, bb
+        })(), xx.SerializeBuffers = !0, xx.ForceSerializeBuffers = !1, xx.OnTextureLoadErrorObservable = new Ux.d, xx._SerializeInternalTextureUniqueId = !1, xx._CubeTextureParser = (xx, px, gx) => {
+          throw (0, zx.m)("CubeTexture")
+        }, xx._CreateMirror = (xx, px, gx, Zx) => {
+          throw (0, zx.m)("MirrorTexture")
+        }, xx._CreateRenderTargetTexture = (xx, px, gx, Zx, Px) => {
+          throw (0, zx.m)("RenderTargetTexture")
+        }, xx.NEAREST_SAMPLINGMODE = 1, xx.NEAREST_NEAREST_MIPLINEAR = 8, xx.BILINEAR_SAMPLINGMODE = 2, xx.LINEAR_LINEAR_MIPNEAREST = 11, xx.TRILINEAR_SAMPLINGMODE = 3, xx.LINEAR_LINEAR_MIPLINEAR = 3, xx.NEAREST_NEAREST_MIPNEAREST = 4, xx.NEAREST_LINEAR_MIPNEAREST = 5, xx.NEAREST_LINEAR_MIPLINEAR = 6, xx.NEAREST_LINEAR = 7, xx.NEAREST_NEAREST = 1, xx.LINEAR_NEAREST_MIPNEAREST = 9, xx.LINEAR_NEAREST_MIPLINEAR = 10, xx.LINEAR_LINEAR = 2, xx.LINEAR_NEAREST = 12, xx.EXPLICIT_MODE = 0, xx.SPHERICAL_MODE = 1, xx.PLANAR_MODE = 2, xx.CUBIC_MODE = 3, xx.PROJECTION_MODE = 4, xx.SKYBOX_MODE = 5, xx.INVCUBIC_MODE = 6, xx.EQUIRECTANGULAR_MODE = 7, xx.FIXED_EQUIRECTANGULAR_MODE = 8, xx.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, xx.CLAMP_ADDRESSMODE = 0, xx.WRAP_ADDRESSMODE = 1, xx.MIRROR_ADDRESSMODE = 2, xx.UseSerializedUrlIfAny = !1, xx
       })(),
-      Nb = !1;
+      Yx = !1;
 
-    function sb() {
-      Nb || (Nb = !0, (0, fb.e)("BABYLON.Texture", lb), ab.b._TextureParser = lb.Parse)
+    function qx() {
+      Yx || (Yx = !0, (0, fx.f)("BABYLON.Texture", dx), vx.e._TextureParser = dx.Parse)
     }
   },
-  44197: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb
+  44134: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Zx
     });
-    class Yb {
-      constructor(bb, Lb) {
-        this.width = bb, this.height = Lb
+    class Zx {
+      constructor(xx, px) {
+        this.width = xx, this.height = px
       }
       toString() {
         return `{W: ${this.width}, H: ${this.height}}`
@@ -1246,49 +1246,49 @@ export const modules = {
         return "Size"
       }
       getHashCode() {
-        let bb = 0 | this.width;
-        return bb = 397 * bb ^ this.height, bb
+        let xx = 0 | this.width;
+        return xx = 397 * xx ^ this.height, xx
       }
-      qD(bb) {
-        this.width = bb.width, this.height = bb.height
+      iJ(xx) {
+        this.width = xx.width, this.height = xx.height
       }
-      vYb(bb, Lb) {
-        return this.width = bb, this.height = Lb, this
+      Egx(xx, px) {
+        return this.width = xx, this.height = px, this
       }
-      set(bb, Lb) {
-        return this.vYb(bb, Lb)
+      set(xx, px) {
+        return this.Egx(xx, px)
       }
-      multiplyByFloats(bb, Lb) {
-        return new Yb(this.width * bb, this.height * Lb)
+      multiplyByFloats(xx, px) {
+        return new Zx(this.width * xx, this.height * px)
       }
       clone() {
-        return new Yb(this.width, this.height)
+        return new Zx(this.width, this.height)
       }
-      equals(bb) {
-        return !!bb && (this.width === bb.width && this.height === bb.height)
+      equals(xx) {
+        return !!xx && (this.width === xx.width && this.height === xx.height)
       }
       get surface() {
         return this.width * this.height
       }
       static Zero() {
-        return new Yb(0, 0)
+        return new Zx(0, 0)
       }
-      add(bb) {
-        return new Yb(this.width + bb.width, this.height + bb.height)
+      add(xx) {
+        return new Zx(this.width + xx.width, this.height + xx.height)
       }
-      subtract(bb) {
-        return new Yb(this.width - bb.width, this.height - bb.height)
+      subtract(xx) {
+        return new Zx(this.width - xx.width, this.height - xx.height)
       }
-      scale(bb) {
-        return new Yb(this.width * bb, this.height * bb)
+      scale(xx) {
+        return new Zx(this.width * xx, this.height * xx)
       }
-      static Lerp(bb, Lb, Qb) {
-        const Vb = bb.width + (Lb.width - bb.width) * Qb,
-          Hb = bb.height + (Lb.height - bb.height) * Qb;
-        return new Yb(Vb, Hb)
+      static Lerp(xx, px, gx) {
+        const Px = xx.width + (px.width - xx.width) * gx,
+          Ux = xx.height + (px.height - xx.height) * gx;
+        return new Zx(Px, Ux)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,48 +1,48 @@
 export const id = 164;
 export const ids = [164];
 export const modules = {
-  39127: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => vb,
-      h: () => LL,
-      k: () => Ub,
-      o: () => db,
-      s: () => Zb,
-      v: () => nb
+  39226: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => jx,
+      i: () => pp,
+      k: () => rx,
+      l: () => Ax,
+      p: () => mx,
+      s: () => Ex
     });
-    var Yb = Qb(2975),
-      Vb = Qb(2997),
-      Hb = Qb(8640),
-      Sb = Qb(6655),
-      rb = Qb(2988),
-      fb = Qb(2979),
-      mb = Qb(39132),
-      Ab = Qb(39135);
-    const Fb = Reflect.apply,
-      wb = "undefined" === typeof Worker ? void 0 : Worker,
-      Xb = wb?.prototype.postMessage,
-      Gb = wb?.prototype.terminate,
-      Tb = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      kb = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      ib = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      ab = function() {
+    var Zx = gx(3027),
+      Px = gx(3038),
+      Ux = gx(8700),
+      bx = gx(6661),
+      Fx = gx(3034),
+      fx = gx(3032),
+      zx = gx(39228),
+      kx = gx(39232);
+    const sx = Reflect.apply,
+      ax = "undefined" === typeof Worker ? void 0 : Worker,
+      wx = ax?.prototype.postMessage,
+      Nx = ax?.prototype.terminate,
+      lx = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      Ix = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      cx = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      vx = function() {
         try {
-          return (0, Sb.l)(wb, "Worker", !0) && (0, Sb.l)(Xb, "postMessage") && (0, Sb.l)(Gb, "terminate") && (0, Sb.l)(ib, "buffer") && void 0 !== Tb && void 0 !== kb
+          return (0, bx.i)(ax, "Worker", !0) && (0, bx.i)(wx, "postMessage") && (0, bx.i)(Nx, "terminate") && (0, bx.i)(cx, "buffer") && void 0 !== lx && void 0 !== Ix
         } catch {
           return !1
         }
       }();
-    let lb = !1;
+    let dx = !1;
 
-    function Nb() {
-      return ab && !lb
+    function Yx() {
+      return vx && !dx
     }
-    class sb {
+    class qx {
       worker = null;
       failed = !1;
       constructor() {
-        if (Nb()) try {
-          this.worker = zb(), Fb(Tb, this.worker, ["error", () => {
+        if (Yx()) try {
+          this.worker = nx(), sx(lx, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -50,125 +50,125 @@ export const modules = {
         }
       }
       take() {
-        const bb = this.worker;
-        if (this.worker = null, null !== bb && this.failed) throw Fb(Gb, bb, []), new Error("it did not run");
-        return bb
+        const xx = this.worker;
+        if (this.worker = null, null !== xx && this.failed) throw sx(Nx, xx, []), new Error("it did not run");
+        return xx
       }
       stop() {
-        const bb = this.worker;
-        this.worker = null, null !== bb && Fb(Gb, bb, [])
+        const xx = this.worker;
+        this.worker = null, null !== xx && sx(Nx, xx, [])
       }
     }
-    class xb {
+    class hx {
       decoded;
       worker;
       reject;
-      constructor(bb, Lb, Qb, Yb, Hb) {
+      constructor(xx, px, gx, Zx, Ux) {
         try {
-          this.worker = Hb?.take() ?? zb()
-        } catch (mb) {
-          throw lb = !0, new Error(`The zstd decoder's worker did not start: ${(0,rb.d)(mb)}`)
+          this.worker = Ux?.take() ?? nx()
+        } catch (zx) {
+          throw dx = !0, new Error(`The zstd decoder's worker did not start: ${(0,Fx.f)(zx)}`)
         }
-        const Sb = this.worker;
-        this.decoded = (0, Vb.j)(((Lb, Vb) => {
-          this.reject = Vb;
-          const Hb = (bb, Lb) => {
-            Fb(Tb, Sb, [bb, Lb])
+        const bx = this.worker;
+        this.decoded = (0, Px.g)(((px, Px) => {
+          this.reject = Px;
+          const Ux = (xx, px) => {
+            sx(lx, bx, [xx, px])
           };
-          Hb("message", (bb => {
-            Yb();
+          Ux("message", (xx => {
+            Zx();
             try {
-              const Yb = Fb(kb, bb, []);
-              if (!0 === Yb) Lb();
+              const Zx = sx(Ix, xx, []);
+              if (!0 === Zx) px();
               else {
-                if ("string" === typeof Yb) throw Yb.startsWith(rb.b) && (lb = !0), new Error(Yb);
-                Qb(Yb, Fb(fb.x, Yb, []))
+                if ("string" === typeof Zx) throw Zx.startsWith(Fx.b) && (dx = !0), new Error(Zx);
+                gx(Zx, sx(fx.D, Zx, []))
               }
-            } catch (mb) {
-              Vb(mb)
+            } catch (zx) {
+              Px(zx)
             }
-          })), Hb("error", (() => {
-            lb = !0, Vb(new Error("The zstd decoder's worker did not run"))
-          })), Hb("messageerror", (() => {
-            Vb(new Error(`${bb}'s decoder sent a piece that could not be read`))
+          })), Ux("error", (() => {
+            dx = !0, Px(new Error("The zstd decoder's worker did not run"))
+          })), Ux("messageerror", (() => {
+            Px(new Error(`${xx}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, fb.U)(this.decoded), Fb(Xb, Sb, [
-          [bb, Lb]
+        })), (0, fx._)(this.decoded), sx(wx, bx, [
+          [xx, px]
         ])
       }
-      push(bb) {
-        Fb(Xb, this.worker, [bb, [Fb(ib, bb, [])]])
+      push(xx) {
+        sx(wx, this.worker, [xx, [sx(cx, xx, [])]])
       }
       end() {
-        Fb(Xb, this.worker, [null])
+        sx(wx, this.worker, [null])
       }
       markWorkerFailed() {
-        lb = !0
+        dx = !0
       }
-      fail(bb) {
-        this.reject(bb), this.terminate()
+      fail(xx) {
+        this.reject(xx), this.terminate()
       }
       terminate() {
-        Fb(Gb, this.worker, [])
+        sx(Nx, this.worker, [])
       }
     }
 
-    function zb() {
-      if (globalThis.Worker !== wb) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(Qb.p + Qb.u(88), Qb.b), {
+    function nx() {
+      if (globalThis.Worker !== ax) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(gx.p + gx.u(88), gx.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const Pb = Reflect.apply,
-      gb = ArrayBuffer,
-      Jb = "undefined" === typeof Response ? void 0 : Response,
-      eb = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      Kb = function() {
-        let bb;
-        void 0 !== eb && new eb({
+    const ox = Reflect.apply,
+      Lx = ArrayBuffer,
+      Tx = "undefined" === typeof Response ? void 0 : Response,
+      Cx = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      Hx = function() {
+        let xx;
+        void 0 !== Cx && new Cx({
           __proto__: null,
-          start(Lb) {
+          start(px) {
             const {
-              enqueue: Qb,
-              close: Yb,
-              error: Vb
-            } = Object.getPrototypeOf(Lb);
-            bb = {
-              enqueue: Qb,
-              close: Yb,
-              error: Vb
+              enqueue: gx,
+              close: Zx,
+              error: Px
+            } = Object.getPrototypeOf(px);
+            xx = {
+              enqueue: gx,
+              close: Zx,
+              error: Px
             }
           }
         }, {
           __proto__: null
         });
-        return bb
+        return xx
       }(),
-      pb = function() {
+      Bx = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Kb && (0, Sb.l)(Jb, "Response", !0) && (0, Sb.l)(eb, "ReadableStream", !0) && (0, Sb.l)(Kb.enqueue, "enqueue") && (0, Sb.l)(Kb.close, "close") && (0, Sb.l)(Kb.error, "error") && (0, Sb.l)(fb.ab, "body") && (0, Sb.l)(fb.N, "getReader") && (0, Sb.l)(fb.Y, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Hx && (0, bx.i)(Tx, "Response", !0) && (0, bx.i)(Cx, "ReadableStream", !0) && (0, bx.i)(Hx.enqueue, "enqueue") && (0, bx.i)(Hx.close, "close") && (0, bx.i)(Hx.error, "error") && (0, bx.i)(fx.fb, "body") && (0, bx.i)(fx.S, "getReader") && (0, bx.i)(fx.bb, "read")
         } catch {
           return !1
         }
       }();
-    async function Mb(bb, Lb, Qb, Yb, Hb, Sb, mb) {
-      const Ab = new gb(Lb),
+    async function ex(xx, px, gx, Zx, Ux, bx, zx) {
+      const kx = new Lx(px),
         {
-          controller: Fb,
-          compiled: wb
-        } = function(bb) {
+          controller: sx,
+          compiled: ax
+        } = function(xx) {
           try {
-            let bb;
-            const Lb = new eb({
+            let xx;
+            const px = new Cx({
                 __proto__: null,
-                start(Lb) {
-                  bb = Lb
+                start(px) {
+                  xx = px
                 }
               }, {
                 __proto__: null
               }),
-              Qb = new Jb(Lb, {
+              gx = new Tx(px, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -176,509 +176,509 @@ export const modules = {
                 }
               });
             return {
-              controller: bb,
-              compiled: (0, fb.U)((0, fb.B)((0, fb.hb)(Qb)))
+              controller: xx,
+              compiled: (0, fx._)((0, fx.H)((0, fx.mb)(gx)))
             }
-          } catch (Lb) {
-            throw new Error(`${bb} could not be streamed into a compile: ${(0,rb.d)(Lb)}`)
+          } catch (px) {
+            throw new Error(`${xx} could not be streamed into a compile: ${(0,Fx.f)(px)}`)
           }
-        }(bb),
+        }(xx),
         {
-          enqueue: Xb,
-          close: Gb,
-          error: Tb
-        } = Kb,
-        kb = bb => {
+          enqueue: wx,
+          close: Nx,
+          error: lx
+        } = Hx,
+        Ix = xx => {
           try {
-            Pb(Tb, Fb, [bb])
+            ox(lx, sx, [xx])
           } catch {}
         };
-      let ib = 0;
-      const ab = (Qb, Yb) => {
-        if (ib + Yb > Lb) throw new Error(`${bb} decoded past its module's ${Lb} bytes`);
-        Pb(fb.db, new fb.o(Ab), [new fb.o(Qb), ib]);
+      let cx = 0;
+      const vx = (gx, Zx) => {
+        if (cx + Zx > px) throw new Error(`${xx} decoded past its module's ${px} bytes`);
+        ox(fx.gb, new fx.o(kx), [new fx.o(gx), cx]);
         try {
-          Pb(Xb, Fb, [new fb.o(Ab, ib, Yb)])
+          ox(wx, sx, [new fx.o(kx, cx, Zx)])
         } catch {}
-        ib += Yb
+        cx += Zx
       };
-      let lb, Nb;
+      let dx, Yx;
       try {
-        lb = new xb(bb, Lb, ab, Yb, mb)
-      } catch (Mb) {
-        throw kb(Mb), Mb
+        dx = new hx(xx, px, vx, Zx, zx)
+      } catch (ex) {
+        throw Ix(ex), ex
       }
-      const sb = bb => {
-        lb.fail(bb), void 0 !== Nb && ob(Nb)
+      const qx = xx => {
+        dx.fail(xx), void 0 !== Yx && Xx(Yx)
       };
-      let zb = !1;
-      Qb.addEventListener("abort", (() => {
-        zb && lb.markWorkerFailed(), sb(new Error(`${bb} stalled`))
+      let nx = !1;
+      gx.addEventListener("abort", (() => {
+        nx && dx.markWorkerFailed(), qx(new Error(`${xx} stalled`))
       }), {
         once: !0
-      }), (0, Vb.u)(wb, (() => {}), sb);
+      }), (0, Px.t)(ax, (() => {}), qx);
       try {
-        let Sb;
+        let bx;
         try {
-          Sb = await fetch(bb, {
-            signal: Qb
+          bx = await fetch(xx, {
+            signal: gx
           })
-        } catch (Mb) {
-          throw new Error(`Fetching ${bb} failed: ${(0,rb.d)(Mb)}`)
+        } catch (ex) {
+          throw new Error(`Fetching ${xx} failed: ${(0,Fx.f)(ex)}`)
         }
         const {
-          ok: mb,
-          status: Ab,
-          body: Fb
-        } = function(bb, Lb) {
+          ok: zx,
+          status: kx,
+          body: sx
+        } = function(xx, px) {
           try {
             const {
-              ok: bb,
-              status: Qb
-            } = Lb;
+              ok: xx,
+              status: gx
+            } = px;
             return {
-              ok: bb,
-              status: Qb,
-              body: Pb(fb.ab, Lb, [])
+              ok: xx,
+              status: gx,
+              body: ox(fx.fb, px, [])
             }
           } catch {
-            throw new Error(`${bb} came in a response a page script made`)
+            throw new Error(`${xx} came in a response a page script made`)
           }
-        }(bb, Sb);
-        if (!mb) throw new Error(`Fetching ${bb} failed: HTTP ${Ab}`);
-        Yb();
-        const wb = Pb(fb.N, Fb, []);
-        Nb = wb;
-        const Xb = () => {
-          ob(wb)
+        }(xx, bx);
+        if (!zx) throw new Error(`Fetching ${xx} failed: HTTP ${kx}`);
+        Zx();
+        const ax = ox(fx.S, sx, []);
+        Yx = ax;
+        const wx = () => {
+          Xx(ax)
         };
-        for ((0, Vb.u)(lb.decoded, Xb, Xb);;) {
-          let Lb;
+        for ((0, Px.t)(dx.decoded, wx, wx);;) {
+          let px;
           try {
-            Lb = await Pb(fb.Y, wb, [])
-          } catch (Mb) {
-            throw new Error(`Downloading ${bb} failed: ${(0,rb.d)(Mb)}`)
+            px = await ox(fx.bb, ax, [])
+          } catch (ex) {
+            throw new Error(`Downloading ${xx} failed: ${(0,Fx.f)(ex)}`)
           }
-          if (Lb.done) break;
-          Yb(), lb.push(Lb.value)
+          if (px.done) break;
+          Zx(), dx.push(px.value)
         }
-        if (zb = !0, lb.end(), await lb.decoded, Hb(), ib !== Lb) throw new Error(`${bb} ended before its module did`)
-      } catch (Mb) {
-        throw kb(Mb), sb(Mb), Mb
+        if (nx = !0, dx.end(), await dx.decoded, Ux(), cx !== px) throw new Error(`${xx} ended before its module did`)
+      } catch (ex) {
+        throw Ix(ex), qx(ex), ex
       }
-      lb.terminate();
+      dx.terminate();
       try {
-        Pb(Gb, Fb, [])
+        ox(Nx, sx, [])
       } catch {}
-      const pb = await wb;
-      return void 0 !== Sb && await (0, fb.y)(bb, new fb.o(Ab), {
-        sha256: Sb.sha256,
+      const Bx = await ax;
+      return void 0 !== bx && await (0, fx.F)(xx, new fx.o(kx), {
+        sha256: bx.sha256,
         onMismatch: () => {}
-      }), pb
+      }), Bx
     }
 
-    function ob(bb) {
+    function Xx(xx) {
       try {
-        (0, fb.U)(bb.cancel())
+        (0, fx._)(xx.cancel())
       } catch {}
     }
-    const jb = ".zst.bin",
-      Ib = 1e3;
-    let Eb = null;
+    const yx = ".zst.bin",
+      Dx = 1e3;
+    let Jx = null;
 
-    function Ob(bb) {
-      return Eb ??= function() {
-        const bb = new Map,
-          Lb = "bloxd_wasm_webgpu:5769098,bloxd_wasm_webgl:6198671,bloxd_wasm_webgl1:5179712,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3841711";
-        for (const Qb of Lb?.split(",") ?? []) {
-          const [Lb = "", Yb] = Qb.split(":"), Vb = Number(Yb);
-          Number.isInteger(Vb) && Vb > 0 && bb.set(Lb, Vb)
+    function Qx(xx) {
+      return Jx ??= function() {
+        const xx = new Map,
+          px = "bloxd_wasm_webgpu:5768642,bloxd_wasm_webgl:6198190,bloxd_wasm_webgl1:5179240,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3841247";
+        for (const gx of px?.split(",") ?? []) {
+          const [px = "", Zx] = gx.split(":"), Px = Number(Zx);
+          Number.isInteger(Px) && Px > 0 && xx.set(px, Px)
         }
-        return bb
-      }(), Eb.get(bb)
+        return xx
+      }(), Jx.get(xx)
     }
-    async function Bb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Yb = Ob(bb.name);
-      if (void 0 === Yb) return hb(await tb(bb, Lb, Qb), "cold-wasm");
-      const Hb = pb ? new sb : null;
-      let Sb;
+    async function Kx(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Zx = Qx(xx.name);
+      if (void 0 === Zx) return Wx(await tx(xx, px, gx), "cold-wasm");
+      const Ux = Bx ? new qx : null;
+      let bx;
       try {
-        if ((0, Ab.e)(bb.url()) && await async function(bb) {
-            const Lb = new AbortController;
-            let Qb;
-            const Yb = (0, Vb.j)((bb => {
-              Qb = setTimeout((() => {
-                Lb.abort(), bb(null)
-              }), Ib)
+        if ((0, kx.e)(xx.url()) && await async function(xx) {
+            const px = new AbortController;
+            let gx;
+            const Zx = (0, Px.g)((xx => {
+              gx = setTimeout((() => {
+                px.abort(), xx(null)
+              }), Dx)
             }));
             try {
-              const Qb = fetch(bb.href, {
+              const gx = fetch(xx.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: Lb.signal
+                  signal: px.signal
                 }),
-                Hb = await (0, Vb.q)([Qb, Yb]);
-              return !!Hb?.ok && ((0, fb.U)(Hb.body.cancel()), !0)
+                Ux = await (0, Px.s)([gx, Zx]);
+              return !!Ux?.ok && ((0, fx._)(Ux.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(Qb)
+              clearTimeout(gx)
             }
-          }(bb.url())) return Hb?.stop(), await async function(bb, Lb, Qb, Yb) {
-          let Vb = !1;
-          const Hb = Qb && {
-            sha256: Qb.sha256,
+          }(xx.url())) return Ux?.stop(), await async function(xx, px, gx, Zx) {
+          let Px = !1;
+          const Ux = gx && {
+            sha256: gx.sha256,
             onMismatch: () => {
-              Vb = !0
+              Px = !0
             }
           };
           try {
-            return hb(await tb(bb, Hb, {
-              ...Yb,
+            return Wx(await tx(xx, Ux, {
+              ...Zx,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (Sb) {
-            const Hb = await Cb(bb, Lb, Qb, null);
-            if (null === Hb) {
-              if (!Vb) throw Sb;
-              console.warn(`${(0,rb.d)(Sb)}: downloading it again past the HTTP cache`);
-              const Lb = await tb(bb, Qb, {
-                ...Yb,
+          } catch (bx) {
+            const Ux = await Ox(xx, px, gx, null);
+            if (null === Ux) {
+              if (!Px) throw bx;
+              console.warn(`${(0,Fx.f)(bx)}: downloading it again past the HTTP cache`);
+              const px = await tx(xx, gx, {
+                ...Zx,
                 reload: !0
               });
-              return Qb?.onReloaded?.(), hb(Lb, "warm-reloaded")
+              return gx?.onReloaded?.(), Wx(px, "warm-reloaded")
             }
-            return console.warn(`${bb.url().href} from the HTTP cache failed: ${(0,rb.d)(Sb)}: loaded its copy instead`), (0, mb.m)(bb), hb(Hb, Vb ? "warm-refused" : "warm-broken")
+            return console.warn(`${xx.url().href} from the HTTP cache failed: ${(0,Fx.f)(bx)}: loaded its copy instead`), (0, zx.e)(xx), Wx(Ux, Px ? "warm-refused" : "warm-broken")
           }
-        }(bb, Yb, Lb, Qb);
-        Sb = await Cb(bb, Yb, Lb, Hb)
+        }(xx, Zx, px, gx);
+        bx = await Ox(xx, Zx, px, Ux)
       } finally {
-        Hb?.stop()
+        Ux?.stop()
       }
-      return null !== Sb ? ((0, mb.p)(bb), hb(Sb, "cold-worker")) : hb(await tb(bb, Lb, Qb), "cold-wasm")
+      return null !== bx ? ((0, zx.h)(xx), Wx(bx, "cold-worker")) : Wx(await tx(xx, px, gx), "cold-wasm")
     }
 
-    function hb(bb, Lb) {
+    function Wx(xx, px) {
       return {
         __proto__: null,
-        module: bb,
-        path: Lb
+        module: xx,
+        path: px
       }
     }
 
-    function tb(bb, Lb, Qb) {
-      return void 0 === Ob(bb.name) ? (0, fb.F)(bb.url(), Lb, Qb) : (0, fb.F)(bb.url(), Lb, {
-        ...Qb,
+    function tx(xx, px, gx) {
+      return void 0 === Qx(xx.name) ? (0, fx.L)(xx.url(), px, gx) : (0, fx.L)(xx.url(), px, {
+        ...gx,
         hideThen: !0,
         onDownloaded: () => {
-          (0, Ab.k)(bb.url()), Qb.onDownloaded?.()
+          (0, kx.j)(xx.url()), gx.onDownloaded?.()
         }
       })
     }
-    async function Cb(bb, Lb, Qb, Yb) {
-      if (!pb || !Nb()) return null;
-      const Vb = bb.url(),
-        Hb = `${Vb.href}${jb}`;
+    async function Ox(xx, px, gx, Zx) {
+      if (!Bx || !Yx()) return null;
+      const Px = xx.url(),
+        Ux = `${Px.href}${yx}`;
       try {
-        return await (0, fb.eb)(Hb, ((bb, Vb, Sb) => Mb(Hb, Lb, bb, Vb, Sb, Qb, Yb)))
-      } catch (Sb) {
-        return console.warn(`${(0,rb.d)(Sb)}: loading ${Vb.href} instead`), null
+        return await (0, fx.kb)(Ux, ((xx, Px, bx) => ex(Ux, px, xx, Px, bx, gx, Zx)))
+      } catch (bx) {
+        return console.warn(`${(0,Fx.f)(bx)}: loading ${Px.href} instead`), null
       }
     }
-    let qb = null,
-      ub = !1;
-    const cb = new Map,
-      yb = new Map;
-    let Wb = null;
+    let Vx = null,
+      Mx = !1;
+    const Gx = new Map,
+      Sx = new Map;
+    let ux = null;
 
-    function Db(bb) {
-      const Lb = Lb => bb.filter((bb => cb.get(bb)?.state === Lb)).length,
-        Qb = Lb("compiled");
-      return Qb > 0 && Qb === bb.length ? "compiled" : Qb + Lb("compiling") > 0 ? "compiling" : "none"
+    function ix(xx) {
+      const px = px => xx.filter((xx => Gx.get(xx)?.state === px)).length,
+        gx = px("compiled");
+      return gx > 0 && gx === xx.length ? "compiled" : gx + px("compiling") > 0 ? "compiling" : "none"
     }
 
-    function Ub() {
-      return Wb ?? Db([...cb.keys()])
+    function rx() {
+      return ux ?? ix([...Gx.keys()])
     }
 
-    function Zb(bb, Lb, Qb) {
-      return null === qb ? qb = Rb(bb, Lb, Qb?.memoryMaximumBytes) : bb !== qb.build ? console.warn(`Bloxd wasm: ${bb.name} was asked for after ${qb.build.name} started loading, which this thread keeps`) : Lb.name !== qb.workers.name && console.warn(`Bloxd wasm: ${Lb.name} was asked for workers after ${qb.workers.name}, which this thread keeps`), Qb?.reloadFailedDownload && !ub && (0, Yb.fb)() && (ub = !0, qb = Rb(qb.build, qb.workers, qb.memoryMaximumBytes)), qb.loaded
+    function mx(xx, px, gx) {
+      return null === Vx ? Vx = Rx(xx, px, gx?.memoryMaximumBytes) : xx !== Vx.build ? console.warn(`Bloxd wasm: ${xx.name} was asked for after ${Vx.build.name} started loading, which this thread keeps`) : px.name !== Vx.workers.name && console.warn(`Bloxd wasm: ${px.name} was asked for workers after ${Vx.workers.name}, which this thread keeps`), gx?.reloadFailedDownload && !Mx && (0, Zx.cb)() && (Mx = !0, Vx = Rx(Vx.build, Vx.workers, Vx.memoryMaximumBytes)), Vx.loaded
     }
 
-    function nb(bb) {
-      return null === qb ? (0, Vb.j)((bb => {
-        bb(!1)
-      })) : ((0, Yb.db)() && (qb = Rb(qb.build, qb.workers, bb ?? qb.memoryMaximumBytes)), qb.loaded)
+    function Ex(xx) {
+      return null === Vx ? (0, Px.g)((xx => {
+        xx(!1)
+      })) : ((0, Zx.$)() && (Vx = Rx(Vx.build, Vx.workers, xx ?? Vx.memoryMaximumBytes)), Vx.loaded)
     }
 
-    function vb(bb, Lb) {
-      if (null !== qb) return (0, Vb.f)([]);
-      const Qb = bb.filter((bb => !cb.has(bb.name))).map((bb => {
-        const Qb = new AbortController,
-          Yb = () => {
-            Sb.downloaded = !1, null !== qb && Qb.abort()
+    function jx(xx, px) {
+      if (null !== Vx) return (0, Px.d)([]);
+      const gx = xx.filter((xx => !Gx.has(xx.name))).map((xx => {
+        const gx = new AbortController,
+          Zx = () => {
+            bx.downloaded = !1, null !== Vx && gx.abort()
           },
-          Sb = {
-            compiled: tb(bb, (0, Hb.c)(bb.name, "ahead"), {
-              priority: Lb,
-              Hb: Qb.signal,
+          bx = {
+            compiled: tx(xx, (0, Ux.b)(xx.name, "ahead"), {
+              priority: px,
+              Fx: gx.signal,
               onDownloaded: () => {
-                Sb.downloaded = !0
+                bx.downloaded = !0
               },
-              onRefetch: Yb,
+              onRefetch: Zx,
               retries: {
-                onRetry: Yb
+                onRetry: Zx
               }
             }),
-            cancel: Qb,
+            cancel: gx,
             downloaded: !1,
             state: "compiling"
           };
-        return cb.set(bb.name, Sb), (0, Vb.j)((Lb => {
-          (0, Vb.u)(Sb.compiled, (() => {
-            Sb.downloaded = !0, Sb.state = "compiled", Lb()
-          }), (Yb => {
-            Sb.state = "failed", Qb.signal.aborted || console.warn(`Bloxd wasm: ${bb.name}'s compile ahead of the load failed: the load compiles it afresh`, Yb), Lb()
+        return Gx.set(xx.name, bx), (0, Px.g)((px => {
+          (0, Px.t)(bx.compiled, (() => {
+            bx.downloaded = !0, bx.state = "compiled", px()
+          }), (Zx => {
+            bx.state = "failed", gx.signal.aborted || console.warn(`Bloxd wasm: ${xx.name}'s compile ahead of the load failed: the load compiles it afresh`, Zx), px()
           }))
         }))
       }));
-      return (0, Vb.f)(Qb)
+      return (0, Px.d)(gx)
     }
 
-    function Rb(bb, Lb, Qb) {
-      Wb ??= Db(Lb.name === bb.name ? [bb.name] : [bb.name, Lb.name]);
-      const Hb = (0, Yb.H)((async () => {
-        (0, Sb.B)(), yb.clear();
-        const Qb = bL(bb),
-          Yb = Lb.name === bb.name ? Qb : bL(Lb);
+    function Rx(xx, px, gx) {
+      ux ??= ix(px.name === xx.name ? [xx.name] : [xx.name, px.name]);
+      const Ux = (0, Zx.G)((async () => {
+        (0, bx.E)(), Sx.clear();
+        const gx = xp(xx),
+          Zx = px.name === xx.name ? gx : xp(px);
         for (const {
-            cancel: bb
+            cancel: xx
           }
-          of cb.values()) bb.abort();
-        cb.clear(), await (0, Vb.f)([Qb, Yb]);
-        const Hb = await Qb,
-          rb = await Yb;
-        return (0, Sb.B)(), {
-          module: Hb,
-          workerModule: rb
+          of Gx.values()) xx.abort();
+        Gx.clear(), await (0, Px.d)([gx, Zx]);
+        const Ux = await gx,
+          Fx = await Zx;
+        return (0, bx.E)(), {
+          module: Ux,
+          workerModule: Fx
         }
-      }), bb, Qb);
+      }), xx, gx);
       return {
-        build: bb,
-        workers: Lb,
-        memoryMaximumBytes: Qb,
-        loaded: Hb
+        build: xx,
+        workers: px,
+        memoryMaximumBytes: gx,
+        loaded: Ux
       }
     }
 
-    function db(bb) {
-      return yb.get(bb)
+    function Ax(xx) {
+      return Sx.get(xx)
     }
 
-    function bL(bb) {
-      const Lb = performance.now(),
-        Qb = cb.get(bb.name);
-      cb.delete(bb.name);
-      const Yb = !0 === Qb?.downloaded ? Qb : void 0;
-      return void 0 !== Qb && void 0 === Yb && Qb.cancel.abort(), (0, Vb.j)(((Qb, Hb) => {
-        const Sb = (Yb, Vb) => {
-            yb.set(bb.name, {
-              path: Vb,
-              ms: performance.now() - Lb
-            }), Qb(Yb)
+    function xp(xx) {
+      const px = performance.now(),
+        gx = Gx.get(xx.name);
+      Gx.delete(xx.name);
+      const Zx = !0 === gx?.downloaded ? gx : void 0;
+      return void 0 !== gx && void 0 === Zx && gx.cancel.abort(), (0, Px.g)(((gx, Ux) => {
+        const bx = (Zx, Px) => {
+            Sx.set(xx.name, {
+              path: Px,
+              ms: performance.now() - px
+            }), gx(Zx)
           },
-          rb = () => {
-            (0, Vb.u)(QL(bb, "load"), (bb => {
+          Fx = () => {
+            (0, Px.t)(gp(xx, "load"), (xx => {
               let {
-                module: Lb,
-                path: Qb
-              } = bb;
-              Sb(Lb, Qb)
-            }), Hb)
+                module: px,
+                path: gx
+              } = xx;
+              bx(px, gx)
+            }), Ux)
           };
-        void 0 === Yb ? rb() : (0, Vb.u)(Yb.compiled, (bb => {
-          Sb(bb, "ahead")
-        }), rb)
+        void 0 === Zx ? Fx() : (0, Px.t)(Zx.compiled, (xx => {
+          bx(xx, "ahead")
+        }), Fx)
       }))
     }
-    async function LL(bb, Lb) {
+    async function pp(xx, px) {
       const {
-        module: Qb
-      } = await QL(bb, "optional", {
-        retries: Lb
+        module: gx
+      } = await gp(xx, "optional", {
+        retries: px
       });
-      return Qb
+      return gx
     }
-    async function QL(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      return await Bb(bb, (0, Hb.c)(bb.name, Lb), Qb)
+    async function gp(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      return await Kx(xx, (0, Ux.b)(xx.name, px), gx)
     }
   },
-  8640: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb
+  8700: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => bx
     });
-    var Yb = Qb(2979),
-      Vb = Qb(6668),
-      Hb = Qb(6655);
+    var Zx = gx(3032),
+      Px = gx(6668),
+      Ux = gx(6661);
 
-    function Sb(bb, Lb) {
-      const Qb = Object.prototype.hasOwnProperty.call(Vb.c, bb) ? Vb.c[bb]() : void 0;
-      if (void 0 !== Qb) return {
-        sha256: Qb,
+    function bx(xx, px) {
+      const gx = Object.prototype.hasOwnProperty.call(Px.d, xx) ? Px.d[xx]() : void 0;
+      if (void 0 !== gx) return {
+        sha256: gx,
         onMismatch: () => {
-          (0, Hb.z)(bb, Lb)
+          (0, Ux.C)(xx, px)
         },
         onReloaded: () => {
-          (0, Hb.z)(bb, "reload")
+          (0, Ux.C)(xx, "reload")
         }
       };
-      throw new Yb.i(`${bb} has no release digest, so this build refuses it`)
+      throw new Zx.j(`${xx} has no release digest, so this build refuses it`)
     }
   },
-  39132: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Ab,
-      i: () => Fb,
-      m: () => mb,
-      p: () => fb
+  39228: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => kx,
+      d: () => sx,
+      e: () => zx,
+      h: () => fx
     });
-    var Yb = Qb(2988),
-      Vb = Qb(2979),
-      Hb = Qb(39135);
-    const Sb = new Map;
-    let rb = null;
+    var Zx = gx(3034),
+      Px = gx(3032),
+      Ux = gx(39232);
+    const bx = new Map;
+    let Fx = null;
 
-    function fb(bb) {
-      const Lb = bb.url();
-      Sb.set(Lb.href, {
-        url: Lb,
-        replace: !0 === Sb.get(Lb.href)?.replace
+    function fx(xx) {
+      const px = xx.url();
+      bx.set(px.href, {
+        url: px,
+        replace: !0 === bx.get(px.href)?.replace
       })
     }
 
-    function mb(bb) {
-      const Lb = bb.url();
-      (0, Hb.j)(Lb), Sb.set(Lb.href, {
-        url: Lb,
+    function zx(xx) {
+      const px = xx.url();
+      (0, Ux.i)(px), bx.set(px.href, {
+        url: px,
         replace: !0
       })
     }
 
-    function Ab() {
-      let bb = 0;
+    function kx() {
+      let xx = 0;
       for (const {
-          url: Lb,
-          replace: Qb
+          url: px,
+          replace: gx
         }
-        of Sb.values())(0, Hb.i)(Lb, Qb) && bb++;
+        of bx.values())(0, Ux.h)(px, gx) && xx++;
       return {
-        due: Sb.size - bb,
-        filledBefore: bb
+        due: bx.size - xx,
+        filledBefore: xx
       }
     }
 
-    function Fb() {
-      return rb ??= async function() {
-        const bb = {
+    function sx() {
+      return Fx ??= async function() {
+        const xx = {
           downloaded: 0,
           failed: 0
         };
-        for (const [Qb, {
-            url: rb,
-            replace: fb
-          }] of [...Sb])
-          if ((0, Hb.i)(rb, fb)) Sb.delete(Qb);
+        for (const [gx, {
+            url: Fx,
+            replace: fx
+          }] of [...bx])
+          if ((0, Ux.h)(Fx, fx)) bx.delete(gx);
           else {
             try {
-              await (0, Vb.G)(rb, {
+              await (0, Px.M)(Fx, {
                 priority: "low",
-                cache: fb ? "reload" : "default",
+                cache: fx ? "reload" : "default",
                 keep: !1
               })
-            } catch (Lb) {
-              console.warn(`Bloxd wasm: ${Qb} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Yb.d)(Lb)}`), bb.failed++;
+            } catch (px) {
+              console.warn(`Bloxd wasm: ${gx} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Zx.f)(px)}`), xx.failed++;
               continue
             }
-            Sb.delete(Qb), (0, Hb.m)(rb, fb), bb.downloaded++
-          } return bb
+            bx.delete(gx), (0, Ux.l)(Fx, fx), xx.downloaded++
+          } return xx
       }().finally((() => {
-        rb = null
-      })), rb
+        Fx = null
+      })), Fx
     }
   },
-  39135: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Fb,
-      i: () => Tb,
-      j: () => Xb,
-      k: () => wb,
-      m: () => kb
+  39232: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => sx,
+      h: () => lx,
+      i: () => wx,
+      j: () => ax,
+      l: () => Ix
     });
-    const Yb = "bloxd-wasmDownloaded",
-      Vb = "bloxd-wasmFilled",
-      Hb = 12;
+    const Zx = "bloxd-wasmDownloaded",
+      Px = "bloxd-wasmFilled",
+      Ux = 12;
 
-    function Sb(bb) {
-      return bb.pathname.slice(bb.pathname.lastIndexOf("/") + 1)
+    function bx(xx) {
+      return xx.pathname.slice(xx.pathname.lastIndexOf("/") + 1)
     }
 
-    function rb(bb) {
+    function Fx(xx) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const Lb = JSON.parse(localStorage.getItem(bb) ?? "[]");
-        return Array.isArray(Lb) ? Lb.filter((bb => "string" === typeof bb)) : []
-      } catch (Lb) {
-        return console.warn(`Bloxd wasm: the record ${bb} could not be read: taking it as empty`, Lb), null
+        const px = JSON.parse(localStorage.getItem(xx) ?? "[]");
+        return Array.isArray(px) ? px.filter((xx => "string" === typeof xx)) : []
+      } catch (px) {
+        return console.warn(`Bloxd wasm: the record ${xx} could not be read: taking it as empty`, px), null
       }
     }
 
-    function fb(bb, Lb, Qb) {
+    function fx(xx, px, gx) {
       try {
-        localStorage.setItem(bb, JSON.stringify(Lb.slice(-Hb)))
-      } catch (Yb) {
-        console.warn(`Bloxd wasm: ${Qb}`, Yb)
+        localStorage.setItem(xx, JSON.stringify(px.slice(-Ux)))
+      } catch (Zx) {
+        console.warn(`Bloxd wasm: ${gx}`, Zx)
       }
     }
 
-    function mb(bb, Lb) {
-      return bb.filter((bb => bb !== Lb))
+    function zx(xx, px) {
+      return xx.filter((xx => xx !== px))
     }
 
-    function Ab(bb, Lb, Qb) {
-      const Yb = rb(bb);
-      null !== Yb && fb(bb, [...mb(Yb, Lb), Lb], Qb)
+    function kx(xx, px, gx) {
+      const Zx = Fx(xx);
+      null !== Zx && fx(xx, [...zx(Zx, px), px], gx)
     }
 
-    function Fb(bb) {
-      return function(bb, Lb) {
-        return rb(bb)?.includes(Sb(Lb)) ?? !1
-      }(Yb, bb)
+    function sx(xx) {
+      return function(xx, px) {
+        return Fx(xx)?.includes(bx(px)) ?? !1
+      }(Zx, xx)
     }
 
-    function wb(bb) {
-      Ab(Yb, Sb(bb), `${Sb(bb)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function ax(xx) {
+      kx(Zx, bx(xx), `${bx(xx)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function Xb(bb) {
-      const Lb = rb(Yb),
-        Qb = Sb(bb);
-      !0 === Lb?.includes(Qb) && fb(Yb, mb(Lb, Qb), `${Qb} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function wx(xx) {
+      const px = Fx(Zx),
+        gx = bx(xx);
+      !0 === px?.includes(gx) && fx(Zx, zx(px, gx), `${gx} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function Gb(bb, Lb) {
-      return Lb ? `${Sb(bb)}#replace` : Sb(bb)
+    function Nx(xx, px) {
+      return px ? `${bx(xx)}#replace` : bx(xx)
     }
 
-    function Tb(bb, Lb) {
-      return rb(Vb)?.includes(Gb(bb, Lb)) ?? !1
+    function lx(xx, px) {
+      return Fx(Px)?.includes(Nx(xx, px)) ?? !1
     }
 
-    function kb(bb, Lb) {
-      Ab(Vb, Gb(bb, Lb), `${Sb(bb)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), wb(bb)
+    function Ix(xx, px) {
+      kx(Px, Nx(xx, px), `${bx(xx)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), ax(xx)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

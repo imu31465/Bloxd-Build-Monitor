@@ -1,218 +1,218 @@
 export const id = 137;
 export const ids = [137, 196];
 export const modules = {
-  11140: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => ZL
+  11304: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => Ep
     });
-    var Yb = Qb(1905),
-      Vb = Qb(23),
-      Hb = Qb(6291),
-      Sb = Qb(73),
-      rb = Qb(1804);
-    var fb = Qb(2415),
-      mb = Qb(1889),
-      Ab = Qb(1694),
-      Fb = Qb(1477),
-      wb = Qb(11147),
-      Xb = Qb(11149),
-      Gb = Qb(11154),
-      Tb = Qb(6168),
-      kb = Qb(725),
-      ib = Qb(1403),
-      ab = Qb(1469),
-      lb = Qb(30),
-      Nb = Qb(1513),
-      sb = Qb(2169),
-      xb = Qb(111),
-      zb = Qb(810),
-      Pb = Qb(2665),
-      gb = Qb(1664),
-      Jb = Qb(1790),
-      eb = Qb(5508),
-      Kb = Qb(6103),
-      pb = Qb(5863),
-      Mb = Qb(5776),
-      ob = Qb(5320),
-      jb = Qb(3769),
-      Ib = Qb(125),
-      Eb = Qb(11156),
-      Ob = Qb(127),
-      Bb = Qb(427),
-      hb = Qb(760),
-      tb = Qb(5805),
-      Cb = Qb(424),
-      qb = Qb(5368),
-      ub = Qb(2737),
-      cb = Qb(5228),
-      yb = Qb(1702),
-      Wb = Qb(1821),
-      Db = Qb(7019),
-      Ub = Qb(1868),
-      Zb = Qb(11168),
-      nb = Qb(5111),
-      vb = Qb(1569);
+    var Zx = gx(1855),
+      Px = gx(24),
+      Ux = gx(6285),
+      bx = gx(74),
+      Fx = gx(1764);
+    var fx = gx(2406),
+      zx = gx(1844),
+      kx = gx(1648),
+      sx = gx(1429),
+      ax = gx(11312),
+      wx = gx(11321),
+      Nx = gx(11330),
+      lx = gx(6167),
+      Ix = gx(739),
+      cx = gx(1376),
+      vx = gx(1425),
+      dx = gx(32),
+      Yx = gx(1471),
+      qx = gx(2157),
+      hx = gx(110),
+      nx = gx(825),
+      ox = gx(2663),
+      Lx = gx(1620),
+      Tx = gx(1754),
+      Cx = gx(5498),
+      Hx = gx(6087),
+      Bx = gx(5862),
+      ex = gx(5792),
+      Xx = gx(5285),
+      yx = gx(3826),
+      Dx = gx(133),
+      Jx = gx(11332),
+      Qx = gx(135),
+      Kx = gx(468),
+      Wx = gx(775),
+      tx = gx(5817),
+      Ox = gx(462),
+      Vx = gx(5342),
+      Mx = gx(2751),
+      Gx = gx(5206),
+      Sx = gx(1656),
+      ux = gx(1780),
+      ix = gx(7037),
+      rx = gx(1834),
+      mx = gx(11348),
+      Ex = gx(5103),
+      jx = gx(1526);
 
-    function Rb() {
-      (0, Sb.useEffect)((() => {
-        nb.h.skipPlayWait()
+    function Rx() {
+      (0, bx.useEffect)((() => {
+        Ex.i.skipPlayWait()
       }), [])
     }
 
-    function db(bb) {
+    function Ax(xx) {
       let {
-        onApply: Lb,
-        onSkip: Qb
-      } = bb;
+        onApply: px,
+        onSkip: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)();
-      return Rb(), (0, vb.jsx)(yb.g, {
+        t: Zx
+      } = (0, sx.D)();
+      return Rx(), (0, jx.jsx)(Sx.h, {
         icon: "download",
         title: "customTexturePack:downloadTitle",
-        subtitle: (0, vb.jsxs)("div", {
+        subtitle: (0, jx.jsxs)("div", {
           className: "CustomTexturePackDownloaderSubtitleText",
-          children: [Yb("customTexturePack:downloadPrompt"), (0, vb.jsx)("div", {
+          children: [Zx("customTexturePack:downloadPrompt"), (0, jx.jsx)("div", {
             className: "CustomTexturePackDownloaderWarningText",
-            children: Yb("customTexturePack:authorWarning")
-          }), (0, vb.jsx)("div", {
+            children: Zx("customTexturePack:authorWarning")
+          }), (0, jx.jsx)("div", {
             className: "CustomTexturePackDownloaderSecondaryText",
-            children: Yb("customTexturePack:existingPackSaved")
+            children: Zx("customTexturePack:existingPackSaved")
           })]
         }),
         confirm: {
           text: "general:apply",
-          onClick: Lb
+          onClick: px
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: Qb
+          onClick: gx
         }
       })
     }
 
-    function bL(bb) {
+    function xp(xx) {
       let {
-        onRetry: Lb,
-        onSkip: Qb
-      } = bb;
-      return Rb(), (0, vb.jsx)(yb.g, {
+        onRetry: px,
+        onSkip: gx
+      } = xx;
+      return Rx(), (0, jx.jsx)(Sx.h, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
         subtitle: "customTexturePack:checkFailed",
         confirm: {
           text: "general:tryAgain",
-          onClick: Lb
+          onClick: px
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: Qb
+          onClick: gx
         }
       })
     }
-    async function LL(bb, Lb) {
-      let Qb = !1;
-      const Yb = Ab.NotificationProvider.showCustomPopup({
-          body: Lb => bb((() => {
-            Qb = !0, Lb()
-          }), Lb),
+    async function pp(xx, px) {
+      let gx = !1;
+      const Zx = kx.NotificationProvider.showCustomPopup({
+          body: px => xx((() => {
+            gx = !0, px()
+          }), px),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        Vb = () => {
-          Yb.tearDownNotification()
+        Px = () => {
+          Zx.tearDownNotification()
         };
-      return null === Lb || void 0 === Lb || Lb.addEventListener("abort", Vb, {
+      return null === px || void 0 === px || px.addEventListener("abort", Px, {
         once: !0
-      }), await Yb.getResult(), null === Lb || void 0 === Lb || Lb.removeEventListener("abort", Vb), Qb && !(null !== Lb && void 0 !== Lb && Lb.aborted)
+      }), await Zx.getResult(), null === px || void 0 === px || px.removeEventListener("abort", Px), gx && !(null !== px && void 0 !== px && px.aborted)
     }
 
-    function QL(bb) {
-      return LL(((bb, Lb) => (0, vb.jsx)(bL, {
-        onRetry: bb,
-        onSkip: Lb
-      })), bb)
+    function gp(xx) {
+      return pp(((xx, px) => (0, jx.jsx)(xp, {
+        onRetry: xx,
+        onSkip: px
+      })), xx)
     }
 
-    function YL() {
-      return LL(((bb, Lb) => (0, vb.jsx)(db, {
-        onApply: bb,
-        onSkip: Lb
+    function Zp() {
+      return pp(((xx, px) => (0, jx.jsx)(Ax, {
+        onApply: xx,
+        onSkip: px
       })))
     }
-    YL.failed = (bb, Lb) => (0, Ub.f)(Lb) ? Promise.resolve(!1) : QL();
-    let VL = {
+    Zp.failed = (xx, px) => (0, rx.h)(px) ? Promise.resolve(!1) : gp();
+    let Pp = {
       wanted: !1
     };
-    let HL = null;
+    let Up = null;
 
-    function SL(bb) {
-      bb.setGamePackConfirm(YL), HL = bb
+    function bp(xx) {
+      xx.setGamePackConfirm(Zp), Up = xx
     }
-    var rL = Qb(2713),
-      fL = Qb(40),
-      mL = Qb(5331),
-      AL = Qb(7081);
-    const FL = 1e4;
-    async function wL(bb, Lb) {
-      const Qb = await (0, Db.b)(Lb);
-      if (Qb) return {
-        pack: Qb,
-        key: Lb
+    var Fp = gx(2725),
+      fp = gx(47),
+      zp = gx(5294),
+      kp = gx(7101);
+    const sp = 1e4;
+    async function ap(xx, px) {
+      const gx = await (0, ix.d)(px);
+      if (gx) return {
+        pack: gx,
+        key: px
       };
-      const Yb = await ib.userContextManager.getCurrentUserContext(),
-        Vb = (await Ub.c.getGame(Yb, bb, !0)).customTexturePackKey;
-      if (!Vb) return null;
-      const Hb = await (0, Db.b)(Vb);
-      if (!Hb) throw new Error("The texture pack could not be found");
+      const Zx = await cx.userContextManager.getCurrentUserContext(),
+        Px = (await rx.e.getGame(Zx, xx, !0)).customTexturePackKey;
+      if (!Px) return null;
+      const Ux = await (0, ix.d)(Px);
+      if (!Ux) throw new Error("The texture pack could not be found");
       return {
-        pack: Hb,
-        key: Vb
+        pack: Ux,
+        key: Px
       }
     }
 
-    function XL(bb) {
+    function wp(xx) {
       let {
-        schematicId: Lb,
-        texturePackKey: Qb,
-        fetched: Yb,
-        onClose: Vb
-      } = bb;
-      const [Hb, rb] = (0, Sb.useState)("prompt"), [fb, mb] = (0, Sb.useState)(null), Ab = (0, rL.e)();
+        schematicId: px,
+        texturePackKey: gx,
+        fetched: Zx,
+        onClose: Px
+      } = xx;
+      const [Ux, Fx] = (0, bx.useState)("prompt"), [fx, zx] = (0, bx.useState)(null), kx = (0, Fp.c)();
 
-      function Fb() {
-        Vb()
+      function sx() {
+        Px()
       }
-      return "prompt" === Hb ? (0, vb.jsx)(db, {
+      return "prompt" === Ux ? (0, jx.jsx)(Ax, {
         onApply: async function() {
-          rb("downloading");
+          Fx("downloading");
           try {
-            const bb = null !== Yb && void 0 !== Yb ? Yb : await wL(Lb, Qb);
-            if (!Ab.current) return;
-            if (!bb) return void Vb();
-            if ((0, qb.k)(bb.pack)) return void rb("refused");
-            const Hb = cb.b.toJson(),
-              Sb = cb.b.isUsingTemporaryTexturePack() ? "customGame" : "player";
-            if (cb.b.setFromJson(bb.pack, "customGame"), await cb.b.saveTemporaryTexturePack(bb.key), Ab.current) return void(0, sb.reloadBloxd)();
-            cb.b.setFromJson(Hb, Sb), await (0, mL.s)(fL.f)
-          } catch (bb) {
-            mb(bb instanceof Error ? bb.message : String(bb)), rb("error")
+            const xx = null !== Zx && void 0 !== Zx ? Zx : await ap(px, gx);
+            if (!kx.current) return;
+            if (!xx) return void Px();
+            if ((0, Vx.k)(xx.pack)) return void Fx("refused");
+            const Ux = Gx.c.toJson(),
+              bx = Gx.c.isUsingTemporaryTexturePack() ? "customGame" : "player";
+            if (Gx.c.setFromJson(xx.pack, "customGame"), await Gx.c.saveTemporaryTexturePack(xx.key), kx.current) return void(0, qx.reloadBloxd)();
+            Gx.c.setFromJson(Ux, bx), await (0, zp.s)(fp.d)
+          } catch (xx) {
+            zx(xx instanceof Error ? xx.message : String(xx)), Fx("error")
           }
         },
-        onSkip: Fb
-      }) : "downloading" === Hb ? (0, vb.jsx)(yb.g, {
+        onSkip: sx
+      }) : "downloading" === Ux ? (0, jx.jsx)(Sx.h, {
         icon: "download",
         title: "customTexturePack:downloading",
-        subtitle: (0, vb.jsx)("div", {
+        subtitle: (0, jx.jsx)("div", {
           className: "CustomTexturePackDownloaderLogoLoaderContainer",
-          children: (0, vb.jsx)(Wb.c, {
+          children: (0, jx.jsx)(ux.e, {
             showFace: !0
           })
         })
-      }) : "error" === Hb ? (0, vb.jsx)(yb.g, {
+      }) : "error" === Ux ? (0, jx.jsx)(Sx.h, {
         icon: "face-worried",
         title: "customTexturePack:errorTitle",
-        subtitle: fb,
+        subtitle: fx,
         confirm: {
           text: "customTexturePack:refreshPage",
           onClick: () => {
@@ -221,122 +221,122 @@ export const modules = {
         },
         cancel: {
           text: "customTexturePack:skip",
-          onClick: Fb
+          onClick: sx
         }
-      }) : "refused" === Hb ? (0, vb.jsx)(yb.g, {
+      }) : "refused" === Ux ? (0, jx.jsx)(Sx.h, {
         icon: "face-worried",
         title: "customTexturePack:cantApplyTitle",
         subtitle: "customTexturePack:gamePackHasExternalUrls",
         confirm: {
           text: "general:continue",
-          onClick: Fb
+          onClick: sx
         }
       }) : null
     }
-    async function GL(bb, Lb) {
-      await cb.b.indexedDbValuesAreLoaded();
-      const Qb = await ib.userContextManager.getCurrentUserContext(),
-        Yb = (0, hb.s)(bb);
-      let Vb;
+    async function Np(xx, px) {
+      await Gx.c.indexedDbValuesAreLoaded();
+      const gx = await cx.userContextManager.getCurrentUserContext(),
+        Zx = (0, Wx.r)(xx);
+      let Px;
       try {
-        Vb = await (0, Db.f)(Qb, Yb)
-      } catch (mb) {
-        return console.error("Failed to get game", mb), void(null !== Lb && void 0 !== Lb && Lb.aborted || (0, Ub.f)(mb) || cb.b.isUsingCustomGameTexturePack(Yb) || !await QL(Lb) || await GL(bb, Lb))
+        Px = await (0, ix.f)(gx, Zx)
+      } catch (zx) {
+        return console.error("Failed to get game", zx), void(null !== px && void 0 !== px && px.aborted || (0, rx.h)(zx) || Gx.c.isUsingCustomGameTexturePack(Zx) || !await gp(px) || await Np(xx, px))
       }
-      if (null !== Lb && void 0 !== Lb && Lb.aborted) return;
-      const Hb = Vb.customTexturePackKey;
-      if (!Hb) return void(cb.b.isUsingTemporaryTexturePack() && ((0, sb.reloadBloxd)(), await new Promise((() => {}))));
-      if (cb.b.isUsingTemporaryTexturePack() && cb.b.getTemporaryTexturePackSource() === Hb) return;
-      let Sb;
-      if (!cb.b.isUsingTemporaryTexturePack() && cb.b.getId() === ub.p.CUSTOM) {
-        let bb, Qb;
+      if (null !== px && void 0 !== px && px.aborted) return;
+      const Ux = Px.customTexturePackKey;
+      if (!Ux) return void(Gx.c.isUsingTemporaryTexturePack() && ((0, qx.reloadBloxd)(), await new Promise((() => {}))));
+      if (Gx.c.isUsingTemporaryTexturePack() && Gx.c.getTemporaryTexturePackSource() === Ux) return;
+      let bx;
+      if (!Gx.c.isUsingTemporaryTexturePack() && Gx.c.getId() === Mx.o.CUSTOM) {
+        let xx, gx;
         try {
-          bb = await Promise.race([wL(Yb, Hb), new Promise((bb => {
-            Qb = window.setTimeout(bb, FL)
+          xx = await Promise.race([ap(Zx, Ux), new Promise((xx => {
+            gx = window.setTimeout(xx, sp)
           }))])
-        } catch (mb) {
-          console.error("Failed to fetch the game's texture pack to compare", mb)
+        } catch (zx) {
+          console.error("Failed to fetch the game's texture pack to compare", zx)
         } finally {
-          window.clearTimeout(Qb)
+          window.clearTimeout(gx)
         }
-        if (null !== Lb && void 0 !== Lb && Lb.aborted || null === bb) return;
-        if (void 0 !== bb && !(0, qb.k)(bb.pack) && (0, AL.d)(bb.pack, cb.b.toJson())) return void cb.b.noteOwnPackIsGamePack(bb.key);
-        Sb = bb
+        if (null !== px && void 0 !== px && px.aborted || null === xx) return;
+        if (void 0 !== xx && !(0, Vx.k)(xx.pack) && (0, kp.b)(xx.pack, Gx.c.toJson())) return void Gx.c.noteOwnPackIsGamePack(xx.key);
+        bx = xx
       }
-      const rb = Ab.NotificationProvider.showCustomPopup({
-          body: bb => (0, vb.jsx)(XL, {
-            schematicId: Yb,
-            texturePackKey: Hb,
-            fetched: Sb,
-            onClose: bb
+      const Fx = kx.NotificationProvider.showCustomPopup({
+          body: xx => (0, jx.jsx)(wp, {
+            schematicId: Zx,
+            texturePackKey: Ux,
+            fetched: bx,
+            onClose: xx
           }),
           disableExitButton: !0,
           disablePressBackgroundToClose: !0
         }),
-        fb = () => {
-          rb.tearDownNotification()
+        fx = () => {
+          Fx.tearDownNotification()
         };
-      null === Lb || void 0 === Lb || Lb.addEventListener("abort", fb, {
+      null === px || void 0 === px || px.addEventListener("abort", fx, {
         once: !0
-      }), await rb.getResult(), null === Lb || void 0 === Lb || Lb.removeEventListener("abort", fb)
+      }), await Fx.getResult(), null === px || void 0 === px || px.removeEventListener("abort", fx)
     }
-    var TL = Qb(4179),
-      kL = Qb(5790),
-      iL = Qb(5767),
-      aL = Qb(2250),
-      lL = Qb(11171),
-      NL = Qb(2219),
-      sL = Qb(11180),
-      xL = Qb(2722),
-      zL = Qb(11186),
-      PL = Qb(5553);
-    class gL extends Error {
+    var lp = gx(4210),
+      Ip = gx(5810),
+      cp = gx(5778),
+      vp = gx(2242),
+      dp = gx(11355),
+      Yp = gx(2215),
+      qp = gx(11360),
+      hp = gx(2733),
+      np = gx(11362),
+      op = gx(5560);
+    class Lp extends Error {
       constructor() {
         super("A later join started before matchmaking ahead could")
       }
     }
-    var JL = Qb(6362),
-      eL = Qb(11192),
-      KL = Qb(1589),
-      pL = Qb(2167),
-      ML = Qb(1050),
-      oL = Qb(11198),
-      jL = Qb(1239),
-      IL = Qb(1862),
-      EL = Qb(1252),
-      OL = Qb(2921),
-      BL = Qb(967);
+    var Tp = gx(6360),
+      Cp = gx(11365),
+      Hp = gx(1547),
+      Bp = gx(2149),
+      ep = gx(1046),
+      Xp = gx(11370),
+      yp = gx(1240),
+      Dp = gx(1829),
+      Jp = gx(1250),
+      Qp = gx(2968),
+      Kp = gx(967);
 
-    function hL() {
-      !(0, BL.f)("portrait_fov_v1") && (0, EL.i)() && ((0, BL.k)("portrait_fov_v1"), (0, OL.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, IL.flushClientAnalyticsEvents)())
+    function Wp() {
+      !(0, Kp.g)("portrait_fov_v1") && (0, Jp.l)() && ((0, Kp.l)("portrait_fov_v1"), (0, Qp.reportAbTestClick)("portrait_fov_v1", "portrait_fov.start"), (0, Dp.flushClientAnalyticsEvents)())
     }
-    var tL = Qb(1231);
+    var tp = gx(1233);
 
-    function CL(bb, Lb, Qb) {
-      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Eb.f)();
-      const Vb = (0, Eb.c)((0, Ib.b)(bb, Lb), Yb);
-      return void 0 === Qb ? Vb : (0, Ib.r)(Vb, Qb)
+    function Op(xx, px, gx) {
+      let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Jx.h)();
+      const Px = (0, Jx.g)((0, Dx.b)(xx, px), Zx);
+      return void 0 === gx ? Px : (0, Dx.m)(Px, gx)
     }
 
-    function qL() {
-      const bb = Vb.c.get("clientEscMenuOptions");
-      fb.gameBridge.send("setLookSensitivity", Vb.c.get("isTouchScreen") ? (0, jL.J)(bb) : bb.mouseSensitivity)
+    function Vp() {
+      const xx = Px.e.get("clientEscMenuOptions");
+      fx.gameBridge.send("setLookSensitivity", Px.e.get("isTouchScreen") ? (0, yp.D)(xx) : xx.mouseSensitivity)
     }
-    const uL = 45e3;
+    const Mp = 45e3;
 
-    function cL(bb) {
-      return Tb.d.setupDiscordLobby(bb, "classic").then((() => ({
+    function Gp(xx) {
+      return lx.b.setupDiscordLobby(xx, "classic").then((() => ({
         next: "matchmake",
-        discordContext: bb
-      }))).catch((bb => (console.error("Failed to setup discord lobby", bb), {
+        discordContext: xx
+      }))).catch((xx => (console.error("Failed to setup discord lobby", xx), {
         next: "back"
       })))
     }
 
-    function yL(bb) {
-      switch (bb.next) {
+    function Sp(xx) {
+      switch (xx.next) {
         case "joinWithContext":
-          return cL(bb.discordContext);
+          return Gp(xx.discordContext);
         case "discordLogin":
           return {
             next: "discordLogin"
@@ -348,618 +348,618 @@ export const modules = {
       }
     }
 
-    function WL(bb) {
-      if (null === bb || void 0 === bb || !bb.isError()) return !1;
-      const Lb = bb.asError();
-      return Lb.code === kb.m.REQUEST_TO_MATCHMAKING && !(0, pL.d)(Lb.debugResult.error)
+    function ip(xx) {
+      if (null === xx || void 0 === xx || !xx.isError()) return !1;
+      const px = xx.asError();
+      return px.code === Ix.i.REQUEST_TO_MATCHMAKING && !(0, Bp.c)(px.debugResult.error)
     }
 
-    function DL(bb) {
-      return !0 === (null === bb || void 0 === bb ? void 0 : bb.isError()) && !0 === bb.asError().debugResult.serverWaitEnded
+    function rp(xx) {
+      return !0 === (null === xx || void 0 === xx ? void 0 : xx.isError()) && !0 === xx.asError().debugResult.serverWaitEnded
     }
-    async function UL(bb, Lb, Qb, Yb) {
-      const Sb = (0, JL.F)(Lb);
-      async function rb(bb, Lb, Qb, rb) {
-        if (rb.aborted) return null;
-        null === Vb.c.get("gameEntrySource") && (0, Vb.i)("directPlayUrl"), ML.I && (0, Zb.loadWasmPlay)().catch((() => {})), Vb.c.set({
+    async function mp(xx, px, gx, Zx) {
+      const bx = (0, Tp.J)(px);
+      async function Fx(xx, px, gx, Fx) {
+        if (Fx.aborted) return null;
+        null === Px.e.get("gameEntrySource") && (0, Px.l)("directPlayUrl"), ep.E && (0, mx.loadWasmPlay)().catch((() => {})), Px.e.set({
           gameState: "findingLobby"
-        }), lb.i.YF("loadingScreenState", "loadingPage:findingLobby");
-        const mb = await ib.userContextManager.getCurrentUserContext();
-        mb.playerHasRank("admin") || fb.gameBridge.send("setRequestedReview", null), fb.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: Lb,
-          discordContext: bb instanceof Bb.h ? bb.getSerialisableParams() : null
+        }), dx.m.Ak("loadingScreenState", "loadingPage:findingLobby");
+        const zx = await cx.userContextManager.getCurrentUserContext();
+        zx.playerHasRank("admin") || fx.gameBridge.send("setRequestedReview", null), fx.gameBridge.send("setRequestedGame", {
+          gameNameWithVariation: px,
+          discordContext: xx instanceof Kx.f ? xx.getSerialisableParams() : null
         });
-        const Ab = nb.h.playInputAt();
-        (0, aL.i)(null !== Ab && void 0 !== Ab ? Ab : performance.now()), Yb.fromTap = null !== Ab, Yb.mark("phase_join_started");
-        const Fb = await async function(bb, Lb, Qb, Yb, Vb, Sb, rb) {
+        const kx = Ex.i.playInputAt();
+        (0, vp.g)(null !== kx && void 0 !== kx ? kx : performance.now()), Zx.fromTap = null !== kx, Zx.mark("phase_join_started");
+        const sx = await async function(xx, px, gx, Zx, Px, bx, Fx) {
           try {
-            await (0, tL.m)(Hb.reqLibsLoadedPromise, uL, "Required libraries timed out")
-          } catch (fb) {
-            const bb = fb instanceof tL.g ? `Required libraries still loading after ${uL/1e3} s: ${(0,Hb.requiredLibsPending)().join(", ")}` : fb.toString();
-            return Nb.d.errorWithCode(bb, kb.m.LOAD_REQUIRED_LIBS, {
-              error: fb,
+            await (0, tp.k)(Ux.reqLibsLoadedPromise, Mp, "Required libraries timed out")
+          } catch (fx) {
+            const xx = fx instanceof tp.c ? `Required libraries still loading after ${Mp/1e3} s: ${(0,Ux.requiredLibsPending)().join(", ")}` : fx.toString();
+            return Yx.b.errorWithCode(xx, Ix.i.LOAD_REQUIRED_LIBS, {
+              error: fx,
               severity: "medium"
             })
           }
-          return lb.i.YF("matchmakeAndPlayStepCompleted", {
-            step: kb.m.LOAD_REQUIRED_LIBS,
+          return dx.m.Ak("matchmakeAndPlayStepCompleted", {
+            step: Ix.i.LOAD_REQUIRED_LIBS,
             totalSubSteps: 1
-          }), rb.mark("phase_libs"), (0, Hb.matchmakeAndPlayMaybeUnloaded)(bb, Lb, Qb, Yb, Vb, Sb, rb)
-        }(bb, Lb, Qb, mb, rb, Sb, Yb), wb = Fb.isError() ? Fb.asError() : null;
-        if (rb.aborted) return wb && (0, sL.f)(Fb), fb.gameBridge.send("leaveGame", {
+          }), Fx.mark("phase_libs"), (0, Ux.matchmakeAndPlayMaybeUnloaded)(xx, px, gx, Zx, Px, bx, Fx)
+        }(xx, px, gx, zx, Fx, bx, Zx), ax = sx.isError() ? sx.asError() : null;
+        if (Fx.aborted) return ax && (0, qp.g)(sx), fx.gameBridge.send("leaveGame", {
           reloadPath: null
         }), null;
-        if (null !== wb && void 0 !== wb && wb.debugResult.Hb) return console.log("Join cancelled:", wb.message), null;
-        if (wb) return Fb;
+        if (null !== ax && void 0 !== ax && ax.debugResult.Fx) return console.log("Join cancelled:", ax.message), null;
+        if (ax) return sx;
         const {
-          gameNameWithVariation: Xb,
-          lobbyName: Gb
-        } = Fb.getValue();
-        return qL(), (0, KL.ib)().setGameViewShown(!0), mb.recordJoin(Xb, Gb), (0, tb.e)(Xb), (0, gb.P)(), Fb
+          gameNameWithVariation: wx,
+          lobbyName: Nx
+        } = sx.getValue();
+        return Vp(), (0, Hp.Q)().setGameViewShown(!0), zx.recordJoin(wx, Nx), (0, tx.g)(wx), (0, Lx.H)(), sx
       }
-      return Sb && (0, Vb.i)("updateRejoin"), (0, xL.l)((async Vb => {
-        Yb.mark("phase_prepared");
-        const Hb = ab.j.waitOnCheckFromPlay();
+      return bx && (0, Px.l)("updateRejoin"), (0, hp.k)((async Px => {
+        Zx.mark("phase_prepared");
+        const Ux = vx.j.waitOnCheckFromPlay();
         try {
-          var mb;
-          let Yb = bb,
-            Hb = await rb(Yb, Lb, Qb, Vb);
-          for (let bb = 0; Sb && bb < JL.i; bb++) {
-            if (DL(Hb)) {
-              if ("string" !== typeof Yb || !(0, Cb.F)(Yb)) break;
-              bb = JL.i - 1, (0, eL.l)(Vb)
+          var zx;
+          let Zx = xx,
+            Ux = await Fx(Zx, px, gx, Px);
+          for (let xx = 0; bx && xx < Tp.n; xx++) {
+            if (rp(Ux)) {
+              if ("string" !== typeof Zx || !(0, Ox.L)(Zx)) break;
+              xx = Tp.n - 1, (0, Cp.l)(Px)
             }
-            if (!WL(Hb) || !await (0, JL.I)((0, JL.o)(bb), Vb)) break;
-            Yb = (0, JL.q)(Yb, bb + 1, "string" === typeof Yb && (0, Cb.F)(Yb)), Hb = await rb(Yb, Lb, Qb, Vb)
+            if (!ip(Ux) || !await (0, Tp.K)((0, Tp.u)(xx), Px)) break;
+            Zx = (0, Tp.v)(Zx, xx + 1, "string" === typeof Zx && (0, Ox.L)(Zx)), Ux = await Fx(Zx, px, gx, Px)
           }
-          return null !== (mb = Hb) && void 0 !== mb && mb.isError() && (0, sL.f)(Hb), Hb
-        } catch (Ab) {
-          if ((0, NL.reportClientError)("matchmake_failed", Ab, "unexpected"), fb.gameBridge.send("leaveGame", {
-              reloadPath: Vb.aborted ? null : "/"
-            }), Vb.aborted) return null;
-          throw Ab
+          return null !== (zx = Ux) && void 0 !== zx && zx.isError() && (0, qp.g)(Ux), Ux
+        } catch (kx) {
+          if ((0, Yp.reportClientError)("matchmake_failed", kx, "unexpected"), fx.gameBridge.send("leaveGame", {
+              reloadPath: Px.aborted ? null : "/"
+            }), Px.aborted) return null;
+          throw kx
         } finally {
-          Hb()
+          Ux()
         }
-      }), (async bb => {
-        var Qb;
-        if (Sb) return;
-        const Yb = (0, gb.J)();
-        null !== Yb && (await Yb, bb.aborted) || (null !== (Qb = Ob.d[Lb]) && void 0 !== Qb && Qb.playAdBeforeMatchmaking ? (nb.h.skipPlayWait(), await new Promise((bb => {
-          (0, gb.db)((() => {
-            bb(!0)
+      }), (async xx => {
+        var gx;
+        if (bx) return;
+        const Zx = (0, Lx.y)();
+        null !== Zx && (await Zx, xx.aborted) || (null !== (gx = Qx.d[px]) && void 0 !== gx && gx.playAdBeforeMatchmaking ? (Ex.i.skipPlayWait(), await new Promise((xx => {
+          (0, Lx.T)((() => {
+            xx(!0)
           }), "video_start")
-        }))) : (0, gb.db)((() => {}), "video_start"))
+        }))) : (0, Lx.T)((() => {}), "video_start"))
       }))
     }
 
-    function ZL() {
+    function Ep() {
       const {
-        t: bb
-      } = (0, Fb.F)(), Lb = (0, mb.useNavigatePreserveSearch)(), Qb = (0, Yb.v)(), Tb = (0, Yb.B)(), ab = (0, Sb.useRef)({
-        t: bb,
-        navigate: Lb
+        t: xx
+      } = (0, sx.D)(), px = (0, zx.useNavigatePreserveSearch)(), gx = (0, Zx.t)(), lx = (0, Zx.y)(), vx = (0, bx.useRef)({
+        t: xx,
+        navigate: px
       });
-      ab.current = {
-        t: bb,
-        navigate: Lb
+      vx.current = {
+        t: xx,
+        navigate: px
       };
-      const Ib = (0, Sb.useRef)("");
-      Ib.current = Qb.pathname + Qb.search;
+      const Dx = (0, bx.useRef)("");
+      Dx.current = gx.pathname + gx.search;
       const {
-        gameState: Bb,
-        clientEscMenuOptions: tb
-      } = (0, Vb.m)(["gameState", "clientEscMenuOptions"]), qb = (0, Sb.useRef)(null), ub = (0, Sb.useRef)(!1), cb = (0, Sb.useRef)(!1), [yb, Wb] = (0, Sb.useState)(0);
-      var Db;
-      (0, rb.d)(KL.d, (() => {
-        cb.current = !0, Wb((bb => bb + 1))
-      })), (0, Sb.useEffect)((() => () => {
-        lb.i.YF("leftPlayPage")
-      }), []), (0, xL.n)(), (0, xL.o)(), Db = ML.I, (0, Sb.useEffect)((() => {
-        if (!Db) return;
-        let bb = !0;
-        return (0, Zb.loadWasmPlay)().then((Lb => {
-          bb && SL(Lb)
+        gameState: Kx,
+        clientEscMenuOptions: tx
+      } = (0, Px.p)(["gameState", "clientEscMenuOptions"]), Vx = (0, bx.useRef)(null), Mx = (0, bx.useRef)(!1), Gx = (0, bx.useRef)(!1), [Sx, ux] = (0, bx.useState)(0);
+      var ix;
+      (0, Fx.g)(Hp.d, (() => {
+        Gx.current = !0, ux((xx => xx + 1))
+      })), (0, bx.useEffect)((() => () => {
+        dx.m.Ak("leftPlayPage")
+      }), []), (0, hp.m)(), (0, hp.p)(), ix = ep.E, (0, bx.useEffect)((() => {
+        if (!ix) return;
+        let xx = !0;
+        return (0, mx.loadWasmPlay)().then((px => {
+          xx && bp(px)
         })).catch((() => {})), () => {
-          var Lb;
-          bb = !1, VL.wanted = !1, null === (Lb = HL) || void 0 === Lb || Lb.setGamePackConfirm(null), HL = null
+          var px;
+          xx = !1, Pp.wanted = !1, null === (px = Up) || void 0 === px || px.setGamePackConfirm(null), Up = null
         }
-      }), [Db]), (0, Sb.useEffect)((() => {
-        var bb, Lb, Yb, Sb;
-        (0, Hb.needGameClientNow)();
-        const rb = cb.current;
-        cb.current = !1;
+      }), [ix]), (0, bx.useEffect)((() => {
+        var xx, px, Zx, bx;
+        (0, Ux.needGameClientNow)();
+        const Fx = Gx.current;
+        Gx.current = !1;
         const {
-          t: Fb,
-          navigate: Jb
-        } = ab.current, eb = (0, TL.m)(Tb, Qb.search);
-        if (Tb.lobbyName && !new URLSearchParams(Qb.search).has("lobby")) return void Jb(CL(eb.gameNameWithVariation, eb.lobbyName, eb.review), {
+          t: sx,
+          navigate: Tx
+        } = vx.current, Cx = (0, lp.m)(lx, gx.search);
+        if (lx.lobbyName && !new URLSearchParams(gx.search).has("lobby")) return void Tx(Op(Cx.gameNameWithVariation, Cx.lobbyName, Cx.review), {
           replace: !0
         });
-        let Bb = Promise.resolve({
+        let Kx = Promise.resolve({
           next: "matchmake"
         });
-        const tb = new AbortController,
-          yb = (0, TL.f)(Qb.pathname, eb.lobbyName, Vb.c.get("discordContext"));
-        if (Qb.pathname === TL.e) {
-          if (null === yb) return void Jb("/")
-        } else if (!eb.gameNameWithVariation || !(0, Cb.B)(eb.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${eb.gameNameWithVariation}`), void Jb(-1);
-        const Wb = qb.current;
-        if (!rb && null !== Wb && eb.gameNameWithVariation === Wb.gameNameWithVariation && eb.lobbyName === Wb.lobbyName) return;
-        if (fb.gameBridge.latest("connectedGame").replay) return void(0, xL.i)(null);
-        if ("releaseCountdown" === (null === (bb = (0, jb.g)(eb.gameNameWithVariation)) || void 0 === bb ? void 0 : bb.type)) return console.error(`Game hasn't been released yet: ${eb.gameNameWithVariation}`), void Jb(-1);
-        null !== yb ? Bb = cL(yb) : (0, zb.isDiscordClient)() && (0, TL.h)(eb.lobbyName) && (Bb = (0, TL.j)(eb.lobbyName, {
-          getActivitySdk: () => gb.bloxdSdkManager.discordActivity(),
-          getUserContext: () => ib.userContextManager.getCurrentUserContext(),
-          activityDiscordContextWithin: kL.c
-        }).then(yL, (() => ({
+        const tx = new AbortController,
+          Sx = (0, lp.f)(gx.pathname, Cx.lobbyName, Px.e.get("discordContext"));
+        if (gx.pathname === lp.d) {
+          if (null === Sx) return void Tx("/")
+        } else if (!Cx.gameNameWithVariation || !(0, Ox.H)(Cx.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${Cx.gameNameWithVariation}`), void Tx(-1);
+        const ux = Vx.current;
+        if (!Fx && null !== ux && Cx.gameNameWithVariation === ux.gameNameWithVariation && Cx.lobbyName === ux.lobbyName) return;
+        if (fx.gameBridge.latest("connectedGame").replay) return void(0, hp.g)(null);
+        if ("releaseCountdown" === (null === (xx = (0, yx.k)(Cx.gameNameWithVariation)) || void 0 === xx ? void 0 : xx.type)) return console.error(`Game hasn't been released yet: ${Cx.gameNameWithVariation}`), void Tx(-1);
+        null !== Sx ? Kx = Gp(Sx) : (0, nx.isDiscordClient)() && (0, lp.h)(Cx.lobbyName) && (Kx = (0, lp.j)(Cx.lobbyName, {
+          getActivitySdk: () => Lx.bloxdSdkManager.discordActivity(),
+          getUserContext: () => cx.userContextManager.getCurrentUserContext(),
+          activityDiscordContextWithin: Ip.d
+        }).then(Sp, (() => ({
           next: "matchmake"
         }))));
-        const Db = ub.current;
-        ub.current = !1, (0, gb.K)(), fb.gameBridge.send("setRequestedReview", null !== (Lb = eb.review) && void 0 !== Lb ? Lb : null), Vb.c.set({
+        const ix = Mx.current;
+        Mx.current = !1, (0, Lx.B)(), fx.gameBridge.send("setRequestedReview", null !== (px = Cx.review) && void 0 !== px ? px : null), Px.e.set({
           gameState: "loadingScreen"
         });
-        const Ub = function() {
-            VL.wanted = !1;
-            const bb = {
+        const rx = function() {
+            Pp.wanted = !1;
+            const xx = {
               wanted: !0
             };
-            return VL = bb, () => bb.wanted
+            return Pp = xx, () => xx.wanted
           }(),
-          Rb = new lL.b,
-          db = eb.gameNameWithVariation,
-          bL = void 0 !== db && (0, hb.l)(db);
-        let LL = Promise.resolve();
-        if (db && (ML.I || bL)) {
-          const bb = (ML.I ? Promise.all([(0, Zb.loadWasmPlay)(), ib.userContextManager.getCurrentUserContext()]).then((bb => {
-            let [Lb, Qb] = bb;
-            if (Rb.mark("phase_pack_begin"), Ub()) return SL(Lb), Lb.packForGame(db, Qb, Ub)
-          })) : GL(db, tb.signal)).catch((bb => {
-            console.error("Failed to check for custom texture pack", bb)
+          Rx = new dp.e,
+          Ax = Cx.gameNameWithVariation,
+          xp = void 0 !== Ax && (0, Wx.l)(Ax);
+        let pp = Promise.resolve();
+        if (Ax && (ep.E || xp)) {
+          const xx = (ep.E ? Promise.all([(0, mx.loadWasmPlay)(), cx.userContextManager.getCurrentUserContext()]).then((xx => {
+            let [px, gx] = xx;
+            if (Rx.mark("phase_pack_begin"), rx()) return bp(px), px.packForGame(Ax, gx, rx)
+          })) : Np(Ax, tx.signal)).catch((xx => {
+            console.error("Failed to check for custom texture pack", xx)
           })).then((() => {
-            Rb.mark("phase_pack")
+            Rx.mark("phase_pack")
           }));
-          LL = bb;
-          const Lb = ML.I && !bL ? (0, Zb.loadWasmPlay)().catch((() => {})) : bb,
-            Qb = Bb;
-          Bb = Lb.then((() => Qb))
+          pp = xx;
+          const px = ep.E && !xp ? (0, mx.loadWasmPlay)().catch((() => {})) : xx,
+            gx = Kx;
+          Kx = px.then((() => gx))
         }
-        ML.I && (0, oL.e)(LL);
-        const QL = {
-          wasm: ML.I,
-          game: eb.gameNameWithVariation,
-          custom: bL,
-          lobbyName: null !== (Yb = eb.lobbyName) && void 0 !== Yb ? Yb : null,
-          direct: null !== eb.directJoinVmUrl && void 0 !== eb.directJoinVmUrl,
-          discord: null !== yb || (0, TL.h)(eb.lobbyName),
-          adBeforeMatchmaking: void 0 !== db && !0 === (null === (Sb = Ob.d[db]) || void 0 === Sb ? void 0 : Sb.playAdBeforeMatchmaking),
-          afterAnother: null !== qb.current || (0, xL.b)()
+        ep.E && (0, Xp.h)(pp);
+        const gp = {
+          wasm: ep.E,
+          game: Cx.gameNameWithVariation,
+          custom: xp,
+          lobbyName: null !== (Zx = Cx.lobbyName) && void 0 !== Zx ? Zx : null,
+          direct: null !== Cx.directJoinVmUrl && void 0 !== Cx.directJoinVmUrl,
+          discord: null !== Sx || (0, lp.h)(Cx.lobbyName),
+          adBeforeMatchmaking: void 0 !== Ax && !0 === (null === (bx = Qx.d[Ax]) || void 0 === bx ? void 0 : bx.playAdBeforeMatchmaking),
+          afterAnother: null !== Vx.current || (0, hp.e)()
         };
-        (0, zL.n)(null), (0, PL.c)();
-        const YL = !(HL = QL).wasm || void 0 === HL.game || HL.custom || HL.direct || HL.discord || HL.adBeforeMatchmaking || HL.afterAnother ? null : () => {
-          (0, aL.h)(function() {
-            var bb;
-            return null !== (bb = nb.h.playInputAt()) && void 0 !== bb ? bb : performance.now()
+        (0, np.h)(null), (0, op.e)();
+        const Zp = !(Up = gp).wasm || void 0 === Up.game || Up.custom || Up.direct || Up.discord || Up.adBeforeMatchmaking || Up.afterAnother ? null : () => {
+          (0, vp.f)(function() {
+            var xx;
+            return null !== (xx = Ex.i.playInputAt()) && void 0 !== xx ? xx : performance.now()
           }()),
-          function(bb, Lb, Qb, Yb) {
-            const Vb = (0, zL.l)();
-            Hb.matchmakingLibrariesPromise.then((bb => {
-              var Qb;
-              null === (Qb = bb.loadGameAheadOfCode) || void 0 === Qb || Qb.call(bb, Lb, Yb)
-            })).catch((() => {})), (0, zL.n)({
-              key: (0, zL.h)(bb, Lb),
-              settled: Promise.all([Hb.matchmakingLibrariesPromise, ib.userContextManager.getCurrentUserContext()]).then((Yb => {
-                let [Hb, Sb] = Yb;
-                if ((0, zL.l)() !== Vb) throw new gL;
-                if (void 0 === Hb.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
-                return Qb.mark("phase_ahead_sent"), Hb.matchmakeForAhead(bb, Lb, Sb).then((bb => (Qb.markAnswer("ahead", bb), bb)))
-              })).catch((bb => ({
-                result: bb instanceof gL ? Nb.d.errorWithCode(bb.message, kb.m.REQUEST_TO_MATCHMAKING, {
+          function(xx, px, gx, Zx) {
+            const Px = (0, np.g)();
+            Ux.matchmakingLibrariesPromise.then((xx => {
+              var gx;
+              null === (gx = xx.loadGameAheadOfCode) || void 0 === gx || gx.call(xx, px, Zx)
+            })).catch((() => {})), (0, np.h)({
+              key: (0, np.e)(xx, px),
+              settled: Promise.all([Ux.matchmakingLibrariesPromise, cx.userContextManager.getCurrentUserContext()]).then((Zx => {
+                let [Ux, bx] = Zx;
+                if ((0, np.g)() !== Px) throw new Lp;
+                if (void 0 === Ux.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
+                return gx.mark("phase_ahead_sent"), Ux.matchmakeForAhead(xx, px, bx).then((xx => (gx.markAnswer("ahead", xx), xx)))
+              })).catch((xx => ({
+                result: xx instanceof Lp ? Yx.b.errorWithCode(xx.message, Ix.i.REQUEST_TO_MATCHMAKING, {
                   severity: "low",
-                  Hb: !0
-                }) : Nb.d.errorWithCode(String(bb), kb.m.REQUEST_TO_MATCHMAKING, {
-                  error: bb,
+                  Fx: !0
+                }) : Yx.b.errorWithCode(String(xx), Ix.i.REQUEST_TO_MATCHMAKING, {
+                  error: xx,
                   severity: "medium"
                 }),
                 at: performance.now()
               })))
             })
-          }(QL.lobbyName, QL.game, Rb, FL)
+          }(gp.lobbyName, gp.game, Rx, sp)
         };
-        var HL;
-        const rL = null !== qb.current;
-        qb.current = null, (0, xL.i)(null);
-        const fL = () => {
-          Db || fb.gameBridge.latest("connectedGame").review ? (0, mb.navigateToHomePage)() : (ub.current = rL, Jb(-1))
+        var Up;
+        const Fp = null !== Vx.current;
+        Vx.current = null, (0, hp.g)(null);
+        const fp = () => {
+          ix || fx.gameBridge.latest("connectedGame").review ? (0, zx.navigateToHomePage)() : (Mx.current = Fp, Tx(-1))
         };
-        let mL = !1;
-        const AL = Qb.pathname + Qb.search,
-          FL = () => !mL && Ib.current === AL;
-        return (0, zL.d)(Bb, YL, (bb => {
+        let zp = !1;
+        const kp = gx.pathname + gx.search,
+          sp = () => !zp && Dx.current === kp;
+        return (0, np.c)(Kx, Zp, (xx => {
           let {
-            next: Lb,
-            discordContext: Qb
-          } = bb;
-          FL() && (Rb.mark("phase_gate"), "matchmake" === Lb ? UL(null !== Qb && void 0 !== Qb ? Qb : eb.lobbyName, Qb ? "classic" : eb.gameNameWithVariation, eb.directJoinVmUrl, Rb).then((bb => {
-            if (null !== bb && FL())
-              if (bb.isError()) {
-                var Lb, Qb;
-                const Yb = bb.asError(),
-                  Hb = null !== (Lb = Yb.debugResult.severity) && void 0 !== Lb ? Lb : "high";
-                if (lb.i.YF("joinFailed", {
-                    step: null !== (Qb = Yb.code) && void 0 !== Qb ? Qb : null,
-                    severity: Hb
-                  }), (0, pL.d)(Yb.debugResult.error)) return void pL.e.reload();
-                if (Yb.code === kb.m.SHADER_PACK) return void(0, iL.d)(Yb.message, Jb);
-                const Sb = Vb.c.get("gameEntrySource"),
-                  rb = (0, Eb.f)(),
-                  mb = Yb.code === kb.m.INITIALISE_WEBGL ? (0, pb.c)() : null,
+            next: px,
+            discordContext: gx
+          } = xx;
+          sp() && (Rx.mark("phase_gate"), "matchmake" === px ? mp(null !== gx && void 0 !== gx ? gx : Cx.lobbyName, gx ? "classic" : Cx.gameNameWithVariation, Cx.directJoinVmUrl, Rx).then((xx => {
+            if (null !== xx && sp())
+              if (xx.isError()) {
+                var px, gx;
+                const Zx = xx.asError(),
+                  Ux = null !== (px = Zx.debugResult.severity) && void 0 !== px ? px : "high";
+                if (dx.m.Ak("joinFailed", {
+                    step: null !== (gx = Zx.code) && void 0 !== gx ? gx : null,
+                    severity: Ux
+                  }), (0, Bp.c)(Zx.debugResult.error)) return void Bp.f.reload();
+                if (Zx.code === Ix.i.SHADER_PACK) return void(0, cp.d)(Zx.message, Tx);
+                const bx = Px.e.get("gameEntrySource"),
+                  Fx = (0, Jx.h)(),
+                  zx = Zx.code === Ix.i.INITIALISE_WEBGL ? (0, Bx.c)() : null,
                   {
-                    error: Tb
-                  } = Yb.debugResult;
-                let ib;
-                if ((0, Gb.d)(Fb, Yb)) ib = Promise.resolve(!1);
-                else if (null !== mb) ib = (0, pb.i)(mb);
-                else if (Tb instanceof ob.m) ib = (0, Mb.g)(Tb);
+                    error: lx
+                  } = Zx.debugResult;
+                let cx;
+                if ((0, Nx.e)(sx, Zx)) cx = Promise.resolve(!1);
+                else if (null !== zx) cx = (0, Bx.h)(zx);
+                else if (lx instanceof Xx.k) cx = (0, ex.f)(lx);
                 else {
-                  let bb;
-                  switch (Hb) {
+                  let xx;
+                  switch (Ux) {
                     case "low":
-                      bb = "face-diagonal-mouth";
+                      xx = "face-diagonal-mouth";
                       break;
                     case "medium":
-                      bb = "face-worried";
+                      xx = "face-worried";
                       break;
                     case "high":
-                      bb = "face-dizzy"
+                      xx = "face-dizzy"
                   }
-                  const Lb = Tb instanceof tL.g;
-                  let Qb = (0, wb.g)(Yb.message);
-                  Lb ? Qb = Fb("general:gameFilesStalled") : Yb.debugResult.gameServerUnreachable ? Qb = Fb((0, xb.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, Xb.g)(Yb.debugResult.joinFailure) && (Qb = Fb((0, Xb.l)()));
-                  ib = Ab.NotificationProvider.showPromptPopup({
-                    icon: bb,
-                    title: kb.H[Yb.code],
-                    subtitle: (0, vb.jsxs)(vb.Fragment, {
-                      children: [Qb, Tb instanceof Error && !Lb && (0, vb.jsx)("div", {
+                  const px = lx instanceof tp.c;
+                  let gx = (0, ax.i)(Zx.message);
+                  px ? gx = sx("general:gameFilesStalled") : Zx.debugResult.gameServerUnreachable ? gx = sx((0, hx.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable") : (0, wx.f)(Zx.debugResult.joinFailure) && (gx = sx((0, wx.i)()));
+                  cx = kx.NotificationProvider.showPromptPopup({
+                    icon: xx,
+                    title: Ix.D[Zx.code],
+                    subtitle: (0, jx.jsxs)(jx.Fragment, {
+                      children: [gx, lx instanceof Error && !px && (0, jx.jsx)("div", {
                         style: {
                           fontSize: "0.9rem",
                           paddingTop: "1rem"
                         },
-                        children: (0, vb.jsx)(Kb.c, {
-                          errorString: Tb.stack
+                        children: (0, jx.jsx)(Hx.d, {
+                          errorString: lx.stack
                         })
                       })]
                     }),
-                    confirmText: Fb("general:tryAgain"),
-                    cancelText: Fb("general:cancel")
-                  }).getResult().then((bb => !0 === bb))
+                    confirmText: sx("general:tryAgain"),
+                    cancelText: sx("general:cancel")
+                  }).getResult().then((xx => !0 === xx))
                 }
-                ib.then((bb => {
-                  if (bb) {
-                    (0, Vb.i)(Sb);
-                    const bb = CL(eb.gameNameWithVariation, eb.lobbyName, eb.review, rb);
-                    "low" === Hb ? Jb(bb) : (0, sb.reloadBloxd)(bb)
+                cx.then((xx => {
+                  if (xx) {
+                    (0, Px.l)(bx);
+                    const xx = Op(Cx.gameNameWithVariation, Cx.lobbyName, Cx.review, Fx);
+                    "low" === Ux ? Tx(xx) : (0, qx.reloadBloxd)(xx)
                   }
-                })), fb.gameBridge.send("leaveGame", {
+                })), fx.gameBridge.send("leaveGame", {
                   reloadPath: "/"
-                }), fL()
+                }), fp()
               } else {
                 const {
-                  gameNameWithVariation: Lb,
-                  lobbyName: Qb
-                } = bb.getValue();
-                qb.current = {
-                  gameNameWithVariation: Lb,
-                  lobbyName: Qb
+                  gameNameWithVariation: px,
+                  lobbyName: gx
+                } = xx.getValue();
+                Vx.current = {
+                  gameNameWithVariation: px,
+                  lobbyName: gx
                 };
-                const Yb = CL(Lb, Qb, eb.review);
-                Jb(Yb, {
+                const Zx = Op(px, gx, Cx.review);
+                Tx(Zx, {
                   replace: !0
                 })
               }
-          })).catch((bb => {
-            if (!FL()) return;
-            lb.i.YF("joinFailed", {
+          })).catch((xx => {
+            if (!sp()) return;
+            dx.m.Ak("joinFailed", {
               step: null,
               severity: "unexpected"
             });
-            const Lb = (0, Eb.f)();
-            Ab.NotificationProvider.showPromptPopup({
+            const px = (0, Jx.h)();
+            kx.NotificationProvider.showPromptPopup({
               icon: "face-dizzy",
               title: "Unexpected Error",
-              subtitle: (0, vb.jsxs)(vb.Fragment, {
-                children: [Fb("homePage:pleaseCopyError"), (0, vb.jsx)("div", {
+              subtitle: (0, jx.jsxs)(jx.Fragment, {
+                children: [sx("homePage:pleaseCopyError"), (0, jx.jsx)("div", {
                   style: {
                     fontSize: "0.9rem",
                     paddingTop: "1rem"
                   },
-                  children: (0, vb.jsx)(Kb.c, {
-                    errorString: bb.stack
+                  children: (0, jx.jsx)(Hx.d, {
+                    errorString: xx.stack
                   })
                 })]
               }),
-              confirmText: Fb("general:tryAgain"),
-              cancelText: Fb("general:cancel")
-            }).getResult().then((bb => {
-              !0 === bb && (0, sb.reloadBloxd)(CL(eb.gameNameWithVariation, eb.lobbyName, eb.review, Lb))
-            })), fL()
-          })) : "discordLogin" === Lb ? ((0, Pb.e)(), (0, mb.navigateToHomePage)()) : Jb(-1))
-        }), FL), () => {
-          mL = !0, tb.abort()
+              confirmText: sx("general:tryAgain"),
+              cancelText: sx("general:cancel")
+            }).getResult().then((xx => {
+              !0 === xx && (0, qx.reloadBloxd)(Op(Cx.gameNameWithVariation, Cx.lobbyName, Cx.review, px))
+            })), fp()
+          })) : "discordLogin" === px ? ((0, ox.b)(), (0, zx.navigateToHomePage)()) : Tx(-1))
+        }), sp), () => {
+          zp = !0, tx.abort()
         }
-      }), [Tb, Qb.search, Qb.pathname, yb]), (0, Sb.useEffect)((() => {
-        const bb = "inGame" === Bb && (0, eb.j)();
-        tb.disableFullscreen && (0, Jb.e)() ? (0, Jb.l)() : tb.disableFullscreen || !(0, Jb.i)() || bb || (0, Jb.u)({
+      }), [lx, gx.search, gx.pathname, Sx]), (0, bx.useEffect)((() => {
+        const xx = "inGame" === Kx && (0, Cx.n)();
+        tx.disableFullscreen && (0, Tx.f)() ? (0, Tx.l)() : tx.disableFullscreen || !(0, Tx.j)() || xx || (0, Tx.v)({
           automatic: !0
         })
-      }), [Bb, tb]), (0, Sb.useEffect)((() => {
-        "inGame" === Bb && qL()
-      }), [Bb, tb]), (0, Sb.useEffect)((() => {
-        if ("inGame" !== Bb) return;
-        const bb = (0, jL.M)(qL),
-          Lb = ((0, jL.x)() && hL(), (0, jL.M)((bb => {
-            bb && hL()
+      }), [Kx, tx]), (0, bx.useEffect)((() => {
+        "inGame" === Kx && Vp()
+      }), [Kx, tx]), (0, bx.useEffect)((() => {
+        if ("inGame" !== Kx) return;
+        const xx = (0, yp.G)(Vp),
+          px = ((0, yp.v)() && Wp(), (0, yp.G)((xx => {
+            xx && Wp()
           })));
         return () => {
-          bb(), Lb()
+          xx(), px()
         }
-      }), [Bb]), (0, Sb.useEffect)((() => {
-        "inGame" !== Bb && Vb.c.set({
+      }), [Kx]), (0, bx.useEffect)((() => {
+        "inGame" !== Kx && Px.e.set({
           openInGameMenuName: null
         })
-      }), [Bb]);
-      const Ub = function(bb) {
-        const Lb = (0, Vb.f)(bb),
-          [Qb, Yb] = (0, Sb.useState)(0),
-          [Hb, fb] = (0, Sb.useState)(!1);
-        (0, rb.d)("gameJoined", (() => {
-          (0, Vb.f)(Vb.c.get("gameState")) && (Yb((bb => bb + 1)), fb(!0))
-        })), (0, Sb.useEffect)((() => {
-          Lb || fb(!1)
-        }), [Lb]);
-        const mb = "inGame" === bb;
+      }), [Kx]);
+      const rx = function(xx) {
+        const px = (0, Px.k)(xx),
+          [gx, Zx] = (0, bx.useState)(0),
+          [Ux, fx] = (0, bx.useState)(!1);
+        (0, Fx.g)("gameJoined", (() => {
+          (0, Px.k)(Px.e.get("gameState")) && (Zx((xx => xx + 1)), fx(!0))
+        })), (0, bx.useEffect)((() => {
+          px || fx(!1)
+        }), [px]);
+        const zx = "inGame" === xx;
         return {
-          mounted: mb || Lb && Hb,
-          shown: mb,
-          key: Qb
+          mounted: zx || px && Ux,
+          shown: zx,
+          key: gx
         }
-      }(Bb);
-      return (0, vb.jsx)(vb.Fragment, {
-        children: Ub.mounted && (0, vb.jsx)(Hb.InGameUi, {
-          shown: Ub.shown
-        }, Ub.key)
+      }(Kx);
+      return (0, jx.jsx)(jx.Fragment, {
+        children: rx.mounted && (0, jx.jsx)(Ux.InGameUi, {
+          shown: rx.shown
+        }, rx.key)
       })
     }
   },
-  7019: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Sb,
-      f: () => Hb
+  7037: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx,
+      f: () => Ux
     });
-    var Yb = Qb(1484),
-      Vb = Qb(1868);
-    async function Hb(bb, Lb) {
+    var Zx = gx(1444),
+      Px = gx(1834);
+    async function Ux(xx, px) {
       try {
-        return await Vb.c.getGame(bb, Lb, !0)
-      } catch (Qb) {
-        if ((0, Vb.f)(Qb)) throw Qb;
-        return console.error("Failed to get game, asking again", Qb), await Vb.c.getGame(bb, Lb, !0)
+        return await Px.e.getGame(xx, px, !0)
+      } catch (gx) {
+        if ((0, Px.h)(gx)) throw gx;
+        return console.error("Failed to get game, asking again", gx), await Px.e.getGame(xx, px, !0)
       }
     }
-    async function Sb(bb) {
-      const Lb = await fetch(`${Yb.clientSideServerUrls.s3Url}/${bb}`, {
+    async function bx(xx) {
+      const px = await fetch(`${Zx.clientSideServerUrls.s3Url}/${xx}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === Lb.status || 403 === Lb.status) return null;
-      if (!Lb.ok) throw new Error(`Failed to download the texture pack (${Lb.status})`);
-      return await Lb.json()
+      if (404 === px.status || 403 === px.status) return null;
+      if (!px.ok) throw new Error(`Failed to download the texture pack (${px.status})`);
+      return await px.json()
     }
   },
-  11154: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => kb,
-      f: () => ib
+  11330: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Ix,
+      i: () => cx
     });
-    var Yb = Qb(725),
-      Vb = Qb(901),
-      Hb = Qb(760),
-      Sb = Qb(1360),
-      rb = Qb(424),
-      fb = Qb(2415),
-      mb = Qb(3769),
-      Ab = Qb(1868),
-      Fb = Qb(1694),
-      wb = Qb(1403),
-      Xb = Qb(11149),
-      Gb = Qb(1889),
-      Tb = Qb(1916);
+    var Zx = gx(739),
+      Px = gx(909),
+      Ux = gx(775),
+      bx = gx(1333),
+      Fx = gx(462),
+      fx = gx(2406),
+      zx = gx(3826),
+      kx = gx(1834),
+      sx = gx(1648),
+      ax = gx(1376),
+      wx = gx(11321),
+      Nx = gx(1844),
+      lx = gx(1867);
 
-    function kb(bb, Lb) {
-      const Qb = !0 === Lb.debugResult.gameRefused,
-        Hb = Qb || Lb.code === Yb.m.REQUEST_TO_MATCHMAKING ? (0, Xb.m)(Lb.message) : null;
-      if (null !== Hb) return sb(bb, bb((0, Xb.s)(Hb)), bb(Xb.q[Hb])), !0;
-      if (Qb) return async function(bb) {
+    function Ix(xx, px) {
+      const gx = !0 === px.debugResult.gameRefused,
+        Ux = gx || px.code === Zx.i.REQUEST_TO_MATCHMAKING ? (0, wx.l)(px.message) : null;
+      if (null !== Ux) return qx(xx, xx((0, wx.p)(Ux)), xx(wx.o[Ux])), !0;
+      if (gx) return async function(xx) {
         const {
-          gameNameWithVariation: Lb,
-          lobbyName: Qb,
-          shownLobbyName: Yb
-        } = fb.gameBridge.latest("connectedGame"), Vb = "classic" === Lb && (0, rb.z)(Qb) ? Yb : await (0, mb.d)(bb, Lb, Qb);
-        return "" !== Vb ? bb("general:cantJoinGame", {
-          game: Vb
-        }) : bb("general:cantJoinThisGame")
-      }(bb).then((Qb => {
-        sb(bb, Qb, Lb.message)
+          gameNameWithVariation: px,
+          lobbyName: gx,
+          shownLobbyName: Zx
+        } = fx.gameBridge.latest("connectedGame"), Px = "classic" === px && (0, Fx.G)(gx) ? Zx : await (0, zx.i)(xx, px, gx);
+        return "" !== Px ? xx("general:cantJoinGame", {
+          game: Px
+        }) : xx("general:cantJoinThisGame")
+      }(xx).then((gx => {
+        qx(xx, gx, px.message)
       })), !0;
       const {
-        joinFailure: Sb
-      } = Lb.debugResult, Ab = "refused" === (null === Sb || void 0 === Sb ? void 0 : Sb.at) ? Sb.code : null;
-      return Ab === Vb.d.reviewLobbyEmpty.code ? (sb(bb, bb("general:cantJoinThisGame"), Vb.d.reviewLobbyEmpty.text), !0) : Ab === Vb.d.schematicNotPublished.code ? (async function(bb, Lb) {
-        const Qb = ab(),
-          Yb = await Nb(Qb);
-        if (null === Yb || Yb.gamePublished || !await async function(bb) {
-            const Lb = await wb.userContextManager.getCurrentUserContext();
-            return !Lb.playerHasRank("developer") || Lb.getPlayerName() === bb.owner.name
-          }(Yb)) return void sb(bb, bb("general:cantJoinThisGame"), Lb);
-        await lb(bb, "rocket-launch", bb("studio:gameNotPublishedTitle", {
-          game: Yb.name
-        }), bb("studio:publishInStudio"), Qb)
-      }(bb, Lb.message), !0) : (Ab === Vb.d.schematicBanned.code || Ab === Vb.d.customGameTakenDown.code) && (Nb(ab()).then((Lb => {
-        ib(bb, Lb)
+        joinFailure: bx
+      } = px.debugResult, kx = "refused" === (null === bx || void 0 === bx ? void 0 : bx.at) ? bx.code : null;
+      return kx === Px.d.reviewLobbyEmpty.code ? (qx(xx, xx("general:cantJoinThisGame"), Px.d.reviewLobbyEmpty.text), !0) : kx === Px.d.schematicNotPublished.code ? (async function(xx, px) {
+        const gx = vx(),
+          Zx = await Yx(gx);
+        if (null === Zx || Zx.gamePublished || !await async function(xx) {
+            const px = await ax.userContextManager.getCurrentUserContext();
+            return !px.playerHasRank("developer") || px.getPlayerName() === xx.owner.name
+          }(Zx)) return void qx(xx, xx("general:cantJoinThisGame"), px);
+        await dx(xx, "rocket-launch", xx("studio:gameNotPublishedTitle", {
+          game: Zx.name
+        }), xx("studio:publishInStudio"), gx)
+      }(xx, px.message), !0) : (kx === Px.d.schematicBanned.code || kx === Px.d.customGameTakenDown.code) && (Yx(vx()).then((px => {
+        cx(xx, px)
       })), !0)
     }
 
-    function ib(bb, Lb) {
-      !0 !== (null === Lb || void 0 === Lb ? void 0 : Lb.takenDown) ? sb(bb, bb("general:cantJoinThisGame"), Vb.d.customGameTakenDown.text) : lb(bb, "lock", bb("studio:gameTakenDownTitle", {
-        game: Lb.name
-      }), bb("studio:viewInStudio"), Lb.schematicId)
+    function cx(xx, px) {
+      !0 !== (null === px || void 0 === px ? void 0 : px.takenDown) ? qx(xx, xx("general:cantJoinThisGame"), Px.d.customGameTakenDown.text) : dx(xx, "lock", xx("studio:gameTakenDownTitle", {
+        game: px.name
+      }), xx("studio:viewInStudio"), px.schematicId)
     }
 
-    function ab() {
-      return (0, Hb.s)(fb.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function vx() {
+      return (0, Ux.r)(fx.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function lb(bb, Lb, Qb, Yb, Vb) {
-      !0 === await Fb.NotificationProvider.showPromptPopup({
-        icon: Lb,
-        title: Qb,
-        confirmText: Yb,
-        cancelText: bb("general:cancel")
-      }).getResult() && (0, Gb.navigatePreserveSearch)((0, Tb.p)((0, Sb.c)(Vb), "manage"))
+    async function dx(xx, px, gx, Zx, Px) {
+      !0 === await sx.NotificationProvider.showPromptPopup({
+        icon: px,
+        title: gx,
+        confirmText: Zx,
+        cancelText: xx("general:cancel")
+      }).getResult() && (0, Nx.navigatePreserveSearch)((0, lx.p)((0, bx.c)(Px), "manage"))
     }
-    async function Nb(bb) {
+    async function Yx(xx) {
       try {
-        return await Ab.c.getGame(await wb.userContextManager.getCurrentUserContext(), bb, !0)
-      } catch (Lb) {
-        return (0, Ab.f)(Lb) || console.error(`Failed to get game ${bb}`, Lb), null
+        return await kx.e.getGame(await ax.userContextManager.getCurrentUserContext(), xx, !0)
+      } catch (px) {
+        return (0, kx.h)(px) || console.error(`Failed to get game ${xx}`, px), null
       }
     }
 
-    function sb(bb, Lb, Qb) {
-      Fb.NotificationProvider.showPromptPopup({
+    function qx(xx, px, gx) {
+      sx.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: Lb,
-        subtitle: Qb,
-        confirmText: bb("general:ok"),
+        title: px,
+        subtitle: gx,
+        confirmText: xx("general:ok"),
         cancelText: ""
       })
     }
   },
-  11171: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Hb,
-      e: () => rb
+  11355: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Ux,
+      h: () => Fx
     });
-    var Yb = Qb(885),
-      Vb = Qb(2070);
-    class Hb {
+    var Zx = gx(897),
+      Px = gx(2042);
+    class Ux {
       constructor() {
         this.marks = new Map, this.asks = new Map, this.fromTap = !1
       }
-      mark(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(bb) || this.marks.set(bb, Lb)
+      mark(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(xx) || this.marks.set(xx, px)
       }
-      markAnswer(bb, Lb) {
-        this.mark("ahead" === bb ? "phase_ahead_answered" : "phase_own_answered", Lb.at);
-        const Qb = "ahead" === bb ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === Lb.askedAt || this.asks.has(Qb) || this.asks.set(Qb, {
-          sentAtMs: Lb.askedAt,
-          readAtMs: Lb.at
+      markAnswer(xx, px) {
+        this.mark("ahead" === xx ? "phase_ahead_answered" : "phase_own_answered", px.at);
+        const gx = "ahead" === xx ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === px.askedAt || this.asks.has(gx) || this.asks.set(gx, {
+          sentAtMs: px.askedAt,
+          readAtMs: px.at
         })
       }
       arrivals() {
-        return Yb.L.flatMap((bb => {
-          const Lb = this.asks.get(bb),
-            Qb = void 0 === Lb ? void 0 : (0, Vb.f)(Lb.sentAtMs, Lb.readAtMs);
-          return void 0 === Qb ? [] : [
-            [bb, Qb]
+        return Zx.L.flatMap((xx => {
+          const px = this.asks.get(xx),
+            gx = void 0 === px ? void 0 : (0, Px.g)(px.sentAtMs, px.readAtMs);
+          return void 0 === gx ? [] : [
+            [xx, gx]
           ]
         }))
       }
       marked() {
-        return Yb.L.flatMap((bb => {
-          var Lb;
-          const Qb = null !== (Lb = this.marks.get(bb)) && void 0 !== Lb ? Lb : Sb.marks.get(bb);
-          return void 0 === Qb ? [] : [
-            [bb, Qb]
+        return Zx.L.flatMap((xx => {
+          var px;
+          const gx = null !== (px = this.marks.get(xx)) && void 0 !== px ? px : bx.marks.get(xx);
+          return void 0 === gx ? [] : [
+            [xx, gx]
           ]
         }))
       }
     }
-    const Sb = new Hb;
+    const bx = new Ux;
 
-    function rb(bb) {
-      Sb.mark(bb)
+    function Fx(xx) {
+      bx.mark(xx)
     }
   },
-  11156: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Tb,
-      c: () => Gb,
-      f: () => Xb,
-      g: () => wb
+  11332: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => lx,
+      g: () => Nx,
+      h: () => wx,
+      l: () => ax
     });
-    const Yb = {
+    const Zx = {
       reason: "matchNotKept"
     };
-    const Vb = "replays/m/",
-      Hb = "A-Za-z0-9_",
-      Sb = new RegExp(`^${Vb.replace(/\//g,"\\/")}\\d{8}\\/[${Hb}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var rb = Qb(725),
-      fb = Qb(1868),
-      mb = Qb(116),
-      Ab = Qb(1403),
-      Fb = Qb(11163);
+    const Px = "replays/m/",
+      Ux = "A-Za-z0-9_",
+      bx = new RegExp(`^${Px.replace(/\//g,"\\/")}\\d{8}\\/[${Ux}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var Fx = gx(739),
+      fx = gx(1834),
+      zx = gx(127),
+      kx = gx(1376),
+      sx = gx(11341);
 
-    function wb() {
-      const bb = mb.currentUrl.getSearchParam(mb.MATCH_REPLAY_PARAM);
-      return null === bb ? null : (mb.currentUrl.removeSearchParam(mb.MATCH_REPLAY_PARAM), function(bb) {
-        return "string" === typeof bb && Sb.test(bb)
-      }(bb) ? bb : null)
+    function ax() {
+      const xx = zx.currentUrl.getSearchParam(zx.MATCH_REPLAY_PARAM);
+      return null === xx ? null : (zx.currentUrl.removeSearchParam(zx.MATCH_REPLAY_PARAM), function(xx) {
+        return "string" === typeof xx && bx.test(xx)
+      }(xx) ? xx : null)
     }
 
-    function Xb() {
-      return mb.currentUrl.getSearchParam(mb.MATCH_REPLAY_PARAM)
+    function wx() {
+      return zx.currentUrl.getSearchParam(zx.MATCH_REPLAY_PARAM)
     }
 
-    function Gb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xb();
-      if (null === Lb) return bb;
-      const Qb = new URL(bb, window.location.origin);
-      return Qb.searchParams.set(mb.MATCH_REPLAY_PARAM, Lb), Qb.pathname + Qb.search + Qb.hash
+    function Nx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wx();
+      if (null === px) return xx;
+      const gx = new URL(xx, window.location.origin);
+      return gx.searchParams.set(zx.MATCH_REPLAY_PARAM, px), gx.pathname + gx.search + gx.hash
     }
-    async function Tb(bb) {
-      (0, Fb.h)(Fb.e.matchDownloading);
+    async function lx(xx) {
+      (0, sx.j)(sx.c.matchDownloading);
       try {
         return {
-          bytes: await fb.c.getMatchReplay(await Ab.userContextManager.getCurrentUserContext(), bb),
+          bytes: await fx.e.getMatchReplay(await kx.userContextManager.getCurrentUserContext(), xx),
           source: {
-            fileName: bb.slice(bb.lastIndexOf("/") + 1)
+            fileName: xx.slice(xx.lastIndexOf("/") + 1)
           }
         }
-      } catch (Qb) {
-        const bb = Qb instanceof rb.c && 435 === Qb.httpCode && ("object" === typeof(Lb = Qb.responseBody) && null !== Lb && Lb.reason === Yb.reason) ? Fb.e.matchNotKept : Fb.e.matchDownloadFailed;
-        throw new Error(bb.text, {
-          cause: Qb
+      } catch (gx) {
+        const xx = gx instanceof Fx.b && 435 === gx.httpCode && ("object" === typeof(px = gx.responseBody) && null !== px && px.reason === Zx.reason) ? sx.c.matchNotKept : sx.c.matchDownloadFailed;
+        throw new Error(xx.text, {
+          cause: gx
         })
       } finally {
-        (0, Fb.g)(Fb.e.matchDownloading)
+        (0, sx.f)(sx.c.matchDownloading)
       }
-      var Lb
+      var px
     }
   },
-  11163: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Sb,
-      g: () => mb,
-      h: () => Ab,
-      j: () => fb
+  11341: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => bx,
+      f: () => zx,
+      j: () => kx,
+      m: () => fx
     });
-    var Yb = Qb(30);
-    const Vb = 1500,
-      Hb = 1e3,
-      Sb = {
+    var Zx = gx(32);
+    const Px = 1500,
+      Ux = 1e3,
+      bx = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -1068,394 +1068,394 @@ export const modules = {
           type: "Error"
         }
       },
-      rb = new Set(Object.values(Sb).filter((bb => "Error" === bb.type)).map((bb => bb.text)));
+      Fx = new Set(Object.values(bx).filter((xx => "Error" === xx.type)).map((xx => xx.text)));
 
-    function fb(bb) {
-      return bb instanceof Error && rb.has(bb.message) ? bb.message : void 0
+    function fx(xx) {
+      return xx instanceof Error && Fx.has(xx.message) ? xx.message : void 0
     }
 
-    function mb(bb) {
-      Yb.i.YF("hideBottomMessage", bb.text)
+    function zx(xx) {
+      Zx.m.Ak("hideBottomMessage", xx.text)
     }
 
-    function Ab(bb) {
-      var Lb;
-      const Qb = null !== (Lb = bb.timeoutMs) && void 0 !== Lb ? Lb : "Error" === bb.type ? Vb : Hb;
-      Yb.i.YF("showBottomMessage", {
-        message: bb.text,
-        timeoutLength: Qb,
-        type: bb.type
+    function kx(xx) {
+      var px;
+      const gx = null !== (px = xx.timeoutMs) && void 0 !== px ? px : "Error" === xx.type ? Px : Ux;
+      Zx.m.Ak("showBottomMessage", {
+        message: xx.text,
+        timeoutLength: gx,
+        type: xx.type
       })
     }
   },
-  11198: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Hb,
-      e: () => Vb
+  11370: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Ux,
+      h: () => Px
     });
-    let Yb = Promise.resolve();
+    let Zx = Promise.resolve();
 
-    function Vb(bb) {
-      Yb = bb
+    function Px(xx) {
+      Zx = xx
     }
 
-    function Hb() {
-      return Yb
+    function Ux() {
+      return Zx
     }
   },
-  11186: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => mb,
-      h: () => Hb,
-      l: () => rb,
-      n: () => Sb,
-      r: () => fb
+  11362: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => zx,
+      e: () => Ux,
+      g: () => Fx,
+      h: () => bx,
+      l: () => fx
     });
-    let Yb = null,
-      Vb = 0;
+    let Zx = null,
+      Px = 0;
 
-    function Hb(bb, Lb) {
-      return `${Lb}\n${null!==bb&&void 0!==bb?bb:""}`
+    function Ux(xx, px) {
+      return `${px}\n${null!==xx&&void 0!==xx?xx:""}`
     }
 
-    function Sb(bb) {
-      null === bb && Vb++, Yb = bb
+    function bx(xx) {
+      null === xx && Px++, Zx = xx
     }
 
-    function rb() {
-      return Vb
+    function Fx() {
+      return Px
     }
 
-    function fb(bb) {
-      const Lb = Yb;
-      return Yb = null, null !== Lb && Lb.key === bb ? Lb.settled : null
+    function fx(xx) {
+      const px = Zx;
+      return Zx = null, null !== px && px.key === xx ? px.settled : null
     }
 
-    function mb(bb, Lb, Qb, Yb) {
-      let Vb = !1;
-      const Hb = () => {
-        null !== Lb && !Vb && Yb() && (Vb = !0, Lb())
+    function zx(xx, px, gx, Zx) {
+      let Px = !1;
+      const Ux = () => {
+        null !== px && !Px && Zx() && (Px = !0, px())
       };
-      null !== Lb && setTimeout(Hb, 0), bb.then((bb => {
-        Hb(), Qb(bb)
+      null !== px && setTimeout(Ux, 0), xx.then((xx => {
+        Ux(), gx(xx)
       }))
     }
   },
-  11168: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      importClientLoad: () => Fb,
-      loadWasmPlay: () => Gb,
-      loadWasmPlayAhead: () => Tb,
-      loadWasmPreviews: () => kb
+  11348: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      importClientLoad: () => sx,
+      loadWasmPlay: () => Nx,
+      loadWasmPlayAhead: () => lx,
+      loadWasmPreviews: () => Ix
     });
-    var Yb = Qb(5228),
-      Vb = Qb(2856),
-      Hb = Qb(2725),
-      Sb = Qb(6271),
-      rb = Qb(4551),
-      fb = Qb(6297),
-      mb = Qb(11171);
-    let Ab = null;
+    var Zx = gx(5206),
+      Px = gx(2884),
+      Ux = gx(2738),
+      bx = gx(6264),
+      Fx = gx(4595),
+      fx = gx(6288),
+      zx = gx(11355);
+    let kx = null;
 
-    function Fb() {
-      return Promise.all([Qb.e(100), Qb.e(119), Qb.e(147), Qb.e(269), Qb.e(164), Qb.e(165), Qb.e(274), Qb.e(79)]).then((() => Qb(44847)))
+    function sx() {
+      return Promise.all([gx.e(100), gx.e(119), gx.e(147), gx.e(269), gx.e(164), gx.e(165), gx.e(274), gx.e(79)]).then((() => gx(44742)))
     }
 
-    function wb() {
-      return Promise.all([Qb.e(96), Qb.e(100), Qb.e(119), Qb.e(147), Qb.e(269), Qb.e(164), Qb.e(165), Qb.e(244), Qb.e(193), Qb.e(307), Qb.e(118), Qb.e(274), Qb.e(258), Qb.e(342), Qb.e(84)]).then((() => Qb(44865)))
+    function ax() {
+      return Promise.all([gx.e(96), gx.e(100), gx.e(119), gx.e(147), gx.e(269), gx.e(164), gx.e(165), gx.e(244), gx.e(193), gx.e(307), gx.e(118), gx.e(274), gx.e(258), gx.e(342), gx.e(84)]).then((() => gx(44776)))
     }
 
-    function Xb() {
-      Promise.all([Qb.e(93), Qb.e(97), Qb.e(94), Qb.e(98), Qb.e(95), Qb.e(96), Qb.e(119), Qb.e(340), Qb.e(115), Qb.e(341), Qb.e(230), Qb.e(275), Qb.e(258), Qb.e(60)]).then((() => Qb(44977))).catch((() => {}))
+    function wx() {
+      Promise.all([gx.e(93), gx.e(97), gx.e(94), gx.e(98), gx.e(95), gx.e(96), gx.e(119), gx.e(340), gx.e(115), gx.e(341), gx.e(230), gx.e(275), gx.e(258), gx.e(60)]).then((() => gx(44931))).catch((() => {}))
     }
 
-    function Gb() {
-      return Sb.c.cancelDownloadForJoin(), (0, rb.b)(), (0, Vb.f)(), (0, fb.h)(), (0, Hb.j)(), Xb(), Fb().then((bb => {
+    function Nx() {
+      return bx.c.cancelDownloadForJoin(), (0, Fx.e)(), (0, Px.f)(), (0, fx.e)(), (0, Ux.i)(), wx(), sx().then((xx => {
         let {
-          startJoinLoad: Lb
-        } = bb;
-        Lb()
-      }), (() => {})), Ab ??= wb().then((bb => ((0, mb.e)("phase_chunk"), bb.startWasmPlay(), (0, mb.e)("phase_start"), bb.followPageUiPack((bb => {
-        Yb.b.showGamePack(bb)
-      })), bb)), (bb => {
-        throw Ab = null, bb
-      })), Ab
+          startJoinLoad: px
+        } = xx;
+        px()
+      }), (() => {})), kx ??= ax().then((xx => ((0, zx.h)("phase_chunk"), xx.startWasmPlay(), (0, zx.h)("phase_start"), xx.followPageUiPack((xx => {
+        Zx.c.showGamePack(xx)
+      })), xx)), (xx => {
+        throw kx = null, xx
+      })), kx
     }
 
-    function Tb() {
-      return Xb(), Qb.e(139).then((() => Qb(45021))).catch((() => {})), wb().then((() => {
-        (0, mb.e)("phase_chunk")
+    function lx() {
+      return wx(), gx.e(139).then((() => gx(44979))).catch((() => {})), ax().then((() => {
+        (0, zx.h)("phase_chunk")
       }))
     }
 
-    function kb() {
-      return wb().then((bb => {
-        bb.startWasmPreviews(), bb.prefetchWasmPreviews()
+    function Ix() {
+      return ax().then((xx => {
+        xx.startWasmPreviews(), xx.prefetchWasmPreviews()
       }))
     }
   },
-  11180: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => mb,
-      f: () => Ab
+  11360: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => zx,
+      g: () => kx
     });
-    var Yb = Qb(725),
-      Vb = Qb(2219),
-      Hb = Qb(5320),
-      Sb = Qb(5773),
-      rb = Qb(2167);
-    const fb = new WeakSet;
+    var Zx = gx(739),
+      Px = gx(2215),
+      Ux = gx(5285),
+      bx = gx(5787),
+      Fx = gx(2149);
+    const fx = new WeakSet;
 
-    function mb(bb) {
-      return !0 !== bb.Hb && !(0, rb.d)(bb.error)
+    function zx(xx) {
+      return !0 !== xx.Fx && !(0, Fx.c)(xx.error)
     }
 
-    function Ab(bb) {
-      const Lb = bb.asError(),
+    function kx(xx) {
+      const px = xx.asError(),
         {
-          debugResult: Qb
-        } = Lb;
-      if (fb.has(Qb) || !mb(Qb)) return;
-      fb.add(Qb), console.log("Failed to join lobby:", Lb.message);
-      const rb = "timedOut" === Qb.gameServerUnreachable;
-      (0, Vb.reportClientError)("matchmake_failed", Lb.message, rb ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : Yb.m[Lb.code]);
+          debugResult: gx
+        } = px;
+      if (fx.has(gx) || !zx(gx)) return;
+      fx.add(gx), console.log("Failed to join lobby:", px.message);
+      const Fx = "timedOut" === gx.gameServerUnreachable;
+      (0, Px.reportClientError)("matchmake_failed", px.message, Fx ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : Zx.i[px.code]);
       const {
-        error: Ab
-      } = Qb;
-      if (Ab instanceof Hb.m && "default" !== Ab.packSource) {
-        const bb = (0, Sb.e)("js", "game" === Ab.packSource ? "game" : "page", (0, Sb.f)(Ab));
-        (0, Vb.reportClientError)("texture_pack", Ab, bb)
+        error: kx
+      } = gx;
+      if (kx instanceof Ux.k && "default" !== kx.packSource) {
+        const xx = (0, bx.h)("js", "game" === kx.packSource ? "game" : "page", (0, bx.i)(kx));
+        (0, Px.reportClientError)("texture_pack", kx, xx)
       }
     }
   },
-  11149: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Hb,
-      g: () => fb,
-      k: () => Sb,
-      l: () => Ab,
-      m: () => Fb,
-      q: () => Xb,
-      s: () => wb
+  11321: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Ux,
+      f: () => fx,
+      h: () => bx,
+      i: () => kx,
+      l: () => sx,
+      o: () => wx,
+      p: () => ax
     });
-    var Yb = Qb(901),
-      Vb = Qb(6206);
+    var Zx = gx(909),
+      Px = gx(6198);
 
-    function Hb(bb) {
-      return Sb(bb) === Yb.d.gameOrPluginOnPlayerAuthRejected.code
+    function Ux(xx) {
+      return bx(xx) === Zx.d.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function Sb(bb) {
-      return "object" === typeof bb && null !== bb ? bb.code : void 0
+    function bx(xx) {
+      return "object" === typeof xx && null !== xx ? xx.code : void 0
     }
-    const rb = new Set([Yb.d.failedConnectionArgs.code, Yb.d.failedConnectionArgs2.code, Yb.d.failedConnectionArgs4.code, Yb.d.failedConnectionArgs5.code]);
+    const Fx = new Set([Zx.d.failedConnectionArgs.code, Zx.d.failedConnectionArgs2.code, Zx.d.failedConnectionArgs4.code, Zx.d.failedConnectionArgs5.code]);
 
-    function fb(bb) {
-      return "refused" === (null === bb || void 0 === bb ? void 0 : bb.at) && rb.has(bb.code)
+    function fx(xx) {
+      return "refused" === (null === xx || void 0 === xx ? void 0 : xx.at) && Fx.has(xx.code)
     }
-    let mb = 0;
+    let zx = 0;
 
-    function Ab() {
-      return mb++, 1 === mb ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function Fb(bb) {
-      var Lb;
-      return null !== (Lb = Object.keys(Vb.c).find((Lb => Vb.c[Lb] === bb))) && void 0 !== Lb ? Lb : null
+    function kx() {
+      return zx++, 1 === zx ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function wb(bb) {
-      return "notWhitelisted" === bb ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function sx(xx) {
+      var px;
+      return null !== (px = Object.keys(Px.e).find((px => Px.e[px] === xx))) && void 0 !== px ? px : null
     }
-    const Xb = {
+
+    function ax(xx) {
+      return "notWhitelisted" === xx ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const wx = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  11147: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => mb,
-      g: () => fb
+  11312: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => zx,
+      i: () => fx
     });
-    var Yb = Qb(445);
+    var Zx = gx(488);
 
-    function Vb(bb) {
-      if (!bb.startsWith("{")) return bb;
-      let Lb;
+    function Px(xx) {
+      if (!xx.startsWith("{")) return xx;
+      let px;
       try {
-        Lb = JSON.parse(bb)
+        px = JSON.parse(xx)
       } catch {
-        return bb
+        return xx
       }
-      return function(bb) {
-        if (null === (0, Yb.Ge)(bb)) return !1;
+      return function(xx) {
+        if (null === (0, Zx.Re)(xx)) return !1;
         const {
-          params: Lb
-        } = bb;
-        return void 0 === Lb || "object" === typeof Lb && null !== Lb && Object.values(Lb).every((bb => "string" === typeof bb))
-      }(Lb) ? Lb : bb
+          params: px
+        } = xx;
+        return void 0 === px || "object" === typeof px && null !== px && Object.values(px).every((xx => "string" === typeof xx))
+      }(px) ? px : xx
     }
-    var Hb = Qb(1477),
-      Sb = Qb(1518);
+    var Ux = gx(1429),
+      bx = gx(1480);
 
-    function rb(bb) {
-      return (0, Hb.A)(Sb.f.get().getCurrentLanguageCode(), bb.translationKey, bb.params)
-    }
-
-    function fb(bb) {
-      const Lb = Vb(bb);
-      return "string" === typeof Lb ? Lb : rb(Lb)
+    function Fx(xx) {
+      return (0, Ux.z)(bx.g.get().getCurrentLanguageCode(), xx.translationKey, xx.params)
     }
 
-    function mb(bb) {
-      const Lb = Vb(bb);
-      return "string" === typeof Lb ? Lb : rb({
+    function fx(xx) {
+      const px = Px(xx);
+      return "string" === typeof px ? px : Fx(px)
+    }
+
+    function zx(xx) {
+      const px = Px(xx);
+      return "string" === typeof px ? px : Fx({
         translationKey: "moderation:kicked",
         params: {
-          reason: rb(Lb)
+          reason: Fx(px)
         }
       })
     }
   },
-  11192: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => wb,
-      f: () => fb,
-      j: () => mb,
-      l: () => Fb,
-      n: () => Xb
+  11365: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => ax,
+      g: () => fx,
+      i: () => zx,
+      l: () => sx,
+      m: () => wx
     });
-    var Yb = Qb(725),
-      Vb = Qb(1513),
-      Hb = Qb(2214);
-    const Sb = 5e3;
+    var Zx = gx(739),
+      Px = gx(1471),
+      Ux = gx(2208);
+    const bx = 5e3;
 
-    function rb(bb) {
-      return bb.code !== Yb.m.REQUEST_TO_MATCHMAKING || !0 === bb.debugResult.Hb ? null : void 0 !== bb.debugResult.error ? (0, Hb.h)(bb.debugResult.error) ? "unreachable" : null : bb.message === Yb.n || bb.message === Yb.l ? "noServer" : null
+    function Fx(xx) {
+      return xx.code !== Zx.i.REQUEST_TO_MATCHMAKING || !0 === xx.debugResult.Fx ? null : void 0 !== xx.debugResult.error ? (0, Ux.d)(xx.debugResult.error) ? "unreachable" : null : xx.message === Zx.k || xx.message === Zx.h ? "noServer" : null
     }
 
-    function fb(bb, Lb) {
-      return Vb.d.errorWithCode(bb, Yb.m.REQUEST_TO_MATCHMAKING, {
+    function fx(xx, px) {
+      return Px.b.errorWithCode(xx, Zx.i.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== Lb && Number.isFinite(Lb) ? {
-          retryAfterMs: Lb
+        ...void 0 !== px && Number.isFinite(px) ? {
+          retryAfterMs: px
         } : {}
       })
     }
 
-    function mb(bb) {
-      return Vb.d.errorWithCode(String(bb), Yb.m.REQUEST_TO_MATCHMAKING, {
-        error: bb,
+    function zx(xx) {
+      return Px.b.errorWithCode(String(xx), Zx.i.REQUEST_TO_MATCHMAKING, {
+        error: xx,
         severity: "medium"
       })
     }
-    const Ab = new WeakSet;
+    const kx = new WeakSet;
 
-    function Fb(bb) {
-      Ab.add(bb)
+    function sx(xx) {
+      kx.add(xx)
     }
-    class wb {
-      constructor(bb, Lb) {
-        this.joinSignal = bb, this.onWaiting = Lb, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, Ab.has(bb) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class ax {
+      constructor(xx, px) {
+        this.joinSignal = xx, this.onWaiting = px, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, kx.has(xx) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const Qb = function(bb, Lb) {
-            let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const Yb = Math.min(Math.max(bb * 2 ** Lb, 2e3), 15e3);
-            return Math.round(Yb * (.75 + .5 * Qb()))
-          }(bb, null === Lb ? this.restartWaits : this.transientWaits),
-          Yb = performance.now();
-        let Vb;
-        return null === Lb ? (this.deadline ??= Yb + 18e4, Vb = this.deadline) : (this.transientDeadline ??= Lb + 6e4, Vb = this.transientDeadline), Yb + Qb > Vb ? "over" : (null === Lb ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(bb, Lb) {
-            if (Lb.aborted) return Promise.resolve(!1);
-            return new Promise((Qb => {
-              const Yb = () => {
-                  clearTimeout(Vb), Qb(!1)
+        const gx = function(xx, px) {
+            let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const Zx = Math.min(Math.max(xx * 2 ** px, 2e3), 15e3);
+            return Math.round(Zx * (.75 + .5 * gx()))
+          }(xx, null === px ? this.restartWaits : this.transientWaits),
+          Zx = performance.now();
+        let Px;
+        return null === px ? (this.deadline ??= Zx + 18e4, Px = this.deadline) : (this.transientDeadline ??= px + 6e4, Px = this.transientDeadline), Zx + gx > Px ? "over" : (null === px ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(xx, px) {
+            if (px.aborted) return Promise.resolve(!1);
+            return new Promise((gx => {
+              const Zx = () => {
+                  clearTimeout(Px), gx(!1)
                 },
-                Vb = setTimeout((() => {
-                  Lb.removeEventListener("abort", Yb), Qb(!0)
-                }), bb);
-              Lb.addEventListener("abort", Yb, {
+                Px = setTimeout((() => {
+                  px.removeEventListener("abort", Zx), gx(!0)
+                }), xx);
+              px.addEventListener("abort", Zx, {
                 once: !0
               })
             }))
-          }(Qb, this.joinSignal) ? "again" : "left")
+          }(gx, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function Xb(bb, Lb, Qb) {
-      let Yb = bb,
-        Hb = !1;
+    async function wx(xx, px, gx) {
+      let Zx = xx,
+        Ux = !1;
       for (;;) {
-        var fb;
-        if (!Yb.result.isError()) return Qb.placed(), Yb;
-        const bb = Yb.result.asError(),
+        var fx;
+        if (!Zx.result.isError()) return gx.placed(), Zx;
+        const xx = Zx.result.asError(),
           {
-            retryAfterMs: mb,
-            ...Ab
-          } = bb.debugResult,
-          Fb = void 0 === mb ? rb(bb) : null;
-        if (void 0 === mb && null === Fb) return Yb;
-        const wb = await Qb.waitToAskAgain(null !== mb && void 0 !== mb ? mb : Sb, null === Fb ? null : null !== (fb = Yb.askedAt) && void 0 !== fb ? fb : Yb.at);
-        if ("left" === wb) return null;
-        if ("over" === wb) {
-          if (null !== Fb && !Hb) return Yb;
+            retryAfterMs: zx,
+            ...kx
+          } = xx.debugResult,
+          sx = void 0 === zx ? Fx(xx) : null;
+        if (void 0 === zx && null === sx) return Zx;
+        const ax = await gx.waitToAskAgain(null !== zx && void 0 !== zx ? zx : bx, null === sx ? null : null !== (fx = Zx.askedAt) && void 0 !== fx ? fx : Zx.at);
+        if ("left" === ax) return null;
+        if ("over" === ax) {
+          if (null !== sx && !Ux) return Zx;
           return {
-            result: Vb.d.errorWithCode(bb.message, bb.code, {
-              ...Ab,
+            result: Px.b.errorWithCode(xx.message, xx.code, {
+              ...kx,
               serverWaitEnded: !0
             }),
-            at: Yb.at,
-            askedAt: Yb.askedAt
+            at: Zx.at,
+            askedAt: Zx.askedAt
           }
         }
-        Hb ||= null !== Fb, Yb = await Lb("unreachable" === Fb)
+        Ux ||= null !== sx, Zx = await px("unreachable" === sx)
       }
     }
   },
-  7081: (bb, Lb, Qb) => {
-    function Yb(bb, Lb) {
-      return Sb(bb, Lb)
+  7101: (xx, px, gx) => {
+    function Zx(xx, px) {
+      return bx(xx, px)
     }
 
-    function Vb(bb, Lb) {
-      return Sb(Hb(bb), Hb(Lb))
+    function Px(xx, px) {
+      return bx(Ux(xx), Ux(px))
     }
 
-    function Hb(bb) {
-      var Lb, Qb, Yb, Vb, Hb;
+    function Ux(xx) {
+      var px, gx, Zx, Px, Ux;
       return {
-        textureOverrides: null !== (Lb = bb.textureOverrides) && void 0 !== Lb ? Lb : {},
-        modelOverrides: null !== (Qb = bb.modelOverrides) && void 0 !== Qb ? Qb : {},
-        skyBoxes: null !== (Yb = bb.skyBoxes) && void 0 !== Yb ? Yb : {},
-        customCss: null !== (Vb = bb.customCss) && void 0 !== Vb ? Vb : {
+        textureOverrides: null !== (px = xx.textureOverrides) && void 0 !== px ? px : {},
+        modelOverrides: null !== (gx = xx.modelOverrides) && void 0 !== gx ? gx : {},
+        skyBoxes: null !== (Zx = xx.skyBoxes) && void 0 !== Zx ? Zx : {},
+        customCss: null !== (Px = xx.customCss) && void 0 !== Px ? Px : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Hb = bb.animations) && void 0 !== Hb ? Hb : {}
+        animations: null !== (Ux = xx.animations) && void 0 !== Ux ? Ux : {}
       }
     }
 
-    function Sb(bb, Lb) {
-      if (bb === Lb) return !0;
-      if ("object" !== typeof bb || "object" !== typeof Lb || null === bb || null === Lb || Array.isArray(bb) !== Array.isArray(Lb)) return !1;
-      const Qb = bb,
-        Yb = Lb,
-        Vb = Object.keys(Qb);
-      return Vb.length === Object.keys(Yb).length && Vb.every((bb => Object.prototype.hasOwnProperty.call(Yb, bb) && Sb(Qb[bb], Yb[bb])))
+    function bx(xx, px) {
+      if (xx === px) return !0;
+      if ("object" !== typeof xx || "object" !== typeof px || null === xx || null === px || Array.isArray(xx) !== Array.isArray(px)) return !1;
+      const gx = xx,
+        Zx = px,
+        Px = Object.keys(gx);
+      return Px.length === Object.keys(Zx).length && Px.every((xx => Object.prototype.hasOwnProperty.call(Zx, xx) && bx(gx[xx], Zx[xx])))
     }
-    Qb.d(Lb, {
-      d: () => Vb,
-      f: () => Yb
+    gx.d(px, {
+      b: () => Px,
+      c: () => Zx
     })
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

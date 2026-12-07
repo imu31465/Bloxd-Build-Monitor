@@ -1,72 +1,72 @@
 export const id = 76;
 export const ids = [76];
 export const modules = {
-  37019: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      announceStoredTexturePack: () => Vb.d,
-      takeOneShotTexturePack: () => Yb.h
+  37127: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      announceStoredTexturePack: () => Px.b,
+      takeOneShotTexturePack: () => Zx.k
     });
-    var Yb = Qb(37027),
-      Vb = Qb(37036)
+    var Zx = gx(37132),
+      Px = gx(37138)
   },
-  37036: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      h: () => Hb
+  37138: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Px,
+      d: () => Ux
     });
-    var Yb = Qb(5331);
+    var Zx = gx(5294);
 
-    function Vb() {
+    function Px() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const bb = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const xx = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const Lb = new BroadcastChannel(Yb.n);
-        Lb.postMessage({
-          stored: bb
-        }), Lb.close()
+        const px = new BroadcastChannel(Zx.l);
+        px.postMessage({
+          stored: xx
+        }), px.close()
       } catch {
         return null
       }
-      return bb
+      return xx
     }
 
-    function Hb(bb) {
-      const Lb = "object" === typeof bb && null !== bb ? bb.stored : null;
-      return "string" === typeof Lb ? Lb : null
+    function Ux(xx) {
+      const px = "object" === typeof xx && null !== xx ? xx.stored : null;
+      return "string" === typeof px ? px : null
     }
   },
-  37027: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Sb,
-      g: () => Vb,
-      h: () => Hb
+  37132: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx,
+      g: () => Px,
+      k: () => Ux
     });
-    var Yb = Qb(5331);
-    async function Vb(bb, Lb, Qb) {
-      let Vb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const Hb = Sb(await bb.getItem(Yb.f, Lb));
-      if (null === Hb || Vb()) return null;
-      const rb = await bb.getItem(Yb.j, Lb);
-      return Vb() ? null : (await async function(bb) {
-        await Promise.all([bb.removeItem(Yb.f), bb.removeItem(Yb.j)])
-      }(bb).catch(Qb), {
-        pack: Hb,
-        source: "string" === typeof rb ? rb : null
+    var Zx = gx(5294);
+    async function Px(xx, px, gx) {
+      let Px = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const Ux = bx(await xx.getItem(Zx.f, px));
+      if (null === Ux || Px()) return null;
+      const Fx = await xx.getItem(Zx.h, px);
+      return Px() ? null : (await async function(xx) {
+        await Promise.all([xx.removeItem(Zx.f), xx.removeItem(Zx.h)])
+      }(xx).catch(gx), {
+        pack: Ux,
+        source: "string" === typeof Fx ? Fx : null
       })
     }
 
-    function Hb(bb) {
-      return (0, Yb.u)() ? Promise.resolve(null) : Vb(bb, !1, (bb => {
-        console.error("Error removing temporary texture pack: ", bb)
-      }), Yb.u)
+    function Ux(xx) {
+      return (0, Zx.u)() ? Promise.resolve(null) : Px(xx, !1, (xx => {
+        console.error("Error removing temporary texture pack: ", xx)
+      }), Zx.u)
     }
 
-    function Sb(bb) {
-      if ("object" !== typeof bb || null === bb) return null;
-      const Lb = bb.metaData;
-      return "object" !== typeof Lb || null === Lb || "string" !== typeof Lb.id ? null : bb
+    function bx(xx) {
+      if ("object" !== typeof xx || null === xx) return null;
+      const px = xx.metaData;
+      return "object" !== typeof px || null === px || "string" !== typeof px.id ? null : xx
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

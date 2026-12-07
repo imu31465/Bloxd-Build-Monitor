@@ -1,430 +1,430 @@
 export const id = 344;
 export const ids = [344];
 export const modules = {
-  45034: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb,
-      f: () => Sb,
-      g: () => Vb
+  44998: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Ux,
+      g: () => bx,
+      k: () => Px
     });
-    var Yb = Qb(39705);
+    var Zx = gx(39739);
 
-    function Vb(bb) {
-      const Lb = new Map;
-      for (const Yb of bb) {
-        var Qb;
-        if (Yb) Lb.set(Yb.currency, (null !== (Qb = Lb.get(Yb.currency)) && void 0 !== Qb ? Qb : 0) + Yb.amount)
+    function Px(xx) {
+      const px = new Map;
+      for (const Zx of xx) {
+        var gx;
+        if (Zx) px.set(Zx.currency, (null !== (gx = px.get(Zx.currency)) && void 0 !== gx ? gx : 0) + Zx.amount)
       }
-      return [...Lb].map((bb => {
-        let [Lb, Qb] = bb;
+      return [...px].map((xx => {
+        let [px, gx] = xx;
         return {
-          currency: Lb,
-          amount: Qb
+          currency: px,
+          amount: gx
         }
       }))
     }
 
-    function Hb(bb) {
-      let Lb = 0;
-      for (const Qb of bb.achClaims) Lb += Qb.achXp;
+    function Ux(xx) {
+      let px = 0;
+      for (const gx of xx.achClaims) px += gx.achXp;
       return {
-        keys: bb.achClaims.map((bb => {
+        keys: xx.achClaims.map((xx => {
           let {
-            achKey: Lb
-          } = bb;
-          return Lb
+            achKey: px
+          } = xx;
+          return px
         })),
-        xp: Lb,
-        rewards: Vb(bb.achClaims.map((bb => {
+        xp: px,
+        rewards: Px(xx.achClaims.map((xx => {
           let {
-            achReward: Lb
-          } = bb;
-          return Lb && {
-            currency: Lb.achCurrency,
-            amount: Lb.achAmount
+            achReward: px
+          } = xx;
+          return px && {
+            currency: px.achCurrency,
+            amount: px.achAmount
           }
         }))),
-        newLevel: Yb.b ? bb.achNewLevel : null
+        newLevel: Zx.d ? xx.achNewLevel : null
       }
     }
 
-    function Sb(bb, Lb) {
-      const Qb = [bb.newLevel, Lb.newLevel].filter((bb => null !== bb));
+    function bx(xx, px) {
+      const gx = [xx.newLevel, px.newLevel].filter((xx => null !== xx));
       return {
-        keys: [...bb.keys, ...Lb.keys],
-        xp: bb.xp + Lb.xp,
-        rewards: Vb([...bb.rewards, ...Lb.rewards]),
-        newLevel: 0 === Qb.length ? null : Math.max(...Qb)
+        keys: [...xx.keys, ...px.keys],
+        xp: xx.xp + px.xp,
+        rewards: Px([...xx.rewards, ...px.rewards]),
+        newLevel: 0 === gx.length ? null : Math.max(...gx)
       }
     }
   },
-  45042: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Gb
+  45e3: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Nx
     });
-    var Yb = Qb(39660),
-      Vb = Qb(39650),
-      Hb = Qb(39652),
-      Sb = Qb(39673),
-      rb = Qb(45049),
-      fb = Qb(36931),
-      mb = Qb(39705),
-      Ab = Qb(45062),
-      Fb = Qb(39681);
-    class wb {
-      constructor(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, rb.d)(Lb, "all");
-        this.record = bb, this.XF = Lb, this.isScopeUnlockable = Qb, this.releaseNow = Yb
+    var Zx = gx(39709),
+      Px = gx(39699),
+      Ux = gx(39707),
+      bx = gx(39726),
+      Fx = gx(45002),
+      fx = gx(37048),
+      zx = gx(39739),
+      kx = gx(45015),
+      sx = gx(39733);
+    class ax {
+      constructor(xx, px) {
+        let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Fx.e)(px, "all");
+        this.record = xx, this.ks = px, this.isScopeUnlockable = gx, this.releaseNow = Zx
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(bb) {
-        return Object.hasOwn(this.record.unlocks, bb)
+      isUnlocked(xx) {
+        return Object.hasOwn(this.record.unlocks, xx)
       }
-      isClaimed(bb) {
-        return Object.hasOwn(this.record.claims, bb)
+      isClaimed(xx) {
+        return Object.hasOwn(this.record.claims, xx)
       }
-      isClaimable(bb) {
-        return this.isUnlocked(bb) && !this.isClaimed(bb) && null !== this.XF.getDefinition(bb) && this.release.isKeyShown(bb)
+      isClaimable(xx) {
+        return this.isUnlocked(xx) && !this.isClaimed(xx) && null !== this.ks.getDefinition(xx) && this.release.isKeyShown(xx)
       }
       getClaimableKeys() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((Lb => {
-          var Qb;
-          return this.isClaimable(Lb) && (null === bb || (null === (Qb = (0, Yb.n)(Lb)) || void 0 === Qb ? void 0 : Qb.scope) === bb)
-        })).sort(((bb, Lb) => this.record.unlocks[bb] - this.record.unlocks[Lb]))
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((px => {
+          var gx;
+          return this.isClaimable(px) && (null === xx || (null === (gx = (0, Zx.j)(px)) || void 0 === gx ? void 0 : gx.scope) === xx)
+        })).sort(((xx, px) => this.record.unlocks[xx] - this.record.unlocks[px]))
       }
-      getCounter(bb, Lb) {
-        var Qb;
-        return bb === Vb.db && Vb.C.includes(Lb) ? this.getDerivedCounters()[Lb] : null !== (Qb = this.record.counters[(0, Yb.g)(bb, Lb)]) && void 0 !== Qb ? Qb : 0
+      getCounter(xx, px) {
+        var gx;
+        return xx === Px.hb && Px.E.includes(px) ? this.getDerivedCounters()[px] : null !== (gx = this.record.counters[(0, Zx.f)(xx, px)]) && void 0 !== gx ? gx : 0
       }
       getDerivedCounters() {
         const {
-          shown: bb
+          shown: xx
         } = this.release;
-        let Lb = 0;
-        for (const Yb in this.record.unlocks) !Yb.startsWith(`${Vb.db}/`) && bb.getDefinition(Yb) && Lb++;
-        const Qb = bb.sets.filter((Lb => Lb !== bb.globalSet && this.isSetMastered(Lb))).length;
+        let px = 0;
+        for (const Zx in this.record.unlocks) !Zx.startsWith(`${Px.hb}/`) && xx.getDefinition(Zx) && px++;
+        const gx = xx.sets.filter((px => px !== xx.globalSet && this.isSetMastered(px))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: Lb,
+          achievements_unlocked: px,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: Qb
+          games_mastered: gx
         }
       }
       getShownDerivedCounters() {
-        const bb = this.getDerivedCounters(),
-          Lb = {};
-        for (const Qb of Vb.C) {
-          const Hb = (0, Yb.g)(Vb.db, Qb);
-          this.release.isCounterShown(Hb) && (Lb[Hb] = bb[Qb])
+        const xx = this.getDerivedCounters(),
+          px = {};
+        for (const gx of Px.E) {
+          const Ux = (0, Zx.f)(Px.hb, gx);
+          this.release.isCounterShown(Ux) && (px[Ux] = xx[gx])
         }
-        return Lb
+        return px
       }
       getAchievementXp() {
-        let bb = 0;
-        for (const Lb in this.record.claims) {
-          const Qb = this.XF.getDefinition(Lb);
-          Qb && this.isUnlocked(Lb) && (bb += (0, Vb._)(Qb))
+        let xx = 0;
+        for (const px in this.record.claims) {
+          const gx = this.ks.getDefinition(px);
+          gx && this.isUnlocked(px) && (xx += (0, Px.db)(gx))
         }
-        return bb
+        return xx
       }
       getPlayXp() {
-        var bb;
-        return Math.floor(null !== (bb = this.record.counters[Yb.c]) && void 0 !== bb ? bb : 0) * fb.d
+        var xx;
+        return Math.floor(null !== (xx = this.record.counters[Zx.c]) && void 0 !== xx ? xx : 0) * fx.b
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, mb.g)(this.getXp())
+        return (0, zx.l)(this.getXp())
       }
-      isSetMastered(bb) {
-        const Lb = (0, Vb.ab)(bb);
-        return (0, Vb.ab)(bb, Number.POSITIVE_INFINITY).length > 0 && Lb.length > 0 && Lb.every((Lb => this.isUnlocked((0, Yb.g)(bb.scope, Lb))))
+      isSetMastered(xx) {
+        const px = (0, Px.fb)(xx);
+        return (0, Px.fb)(xx, Number.POSITIVE_INFINITY).length > 0 && px.length > 0 && px.every((px => this.isUnlocked((0, Zx.f)(xx.scope, px))))
       }
-      applyIncrement(bb, Lb, Qb, Yb) {
-        const Vb = this.addToSum(bb, Lb, Qb);
-        return Vb ? this.unlockReachedTargets(Vb, Lb, Yb) : []
+      applyIncrement(xx, px, gx, Zx) {
+        const Px = this.addToSum(xx, px, gx);
+        return Px ? this.unlockReachedTargets(Px, px, Zx) : []
       }
-      unlockCounterTargets(bb, Lb, Qb) {
-        const Yb = this.getStoredCounterSet(bb, Lb, "sum");
-        return Yb ? this.unlockReachedTargets(Yb, Lb, Qb) : []
+      unlockCounterTargets(xx, px, gx) {
+        const Zx = this.getStoredCounterSet(xx, px, "sum");
+        return Zx ? this.unlockReachedTargets(Zx, px, gx) : []
       }
-      applyMax(bb, Lb, Qb, Yb) {
-        return this.raiseCounter(this.getStoredCounterSet(bb, Lb, "max"), bb, Lb, Qb, Yb)
+      applyMax(xx, px, gx, Zx) {
+        return this.raiseCounter(this.getStoredCounterSet(xx, px, "max"), xx, px, gx, Zx)
       }
-      seedCounter(bb, Lb, Qb, Yb) {
-        var Vb;
-        return this.raiseCounter(null !== (Vb = this.getStoredCounterSet(bb, Lb, "sum")) && void 0 !== Vb ? Vb : this.getStoredCounterSet(bb, Lb, "max"), bb, Lb, Qb, Yb)
+      seedCounter(xx, px, gx, Zx) {
+        var Px;
+        return this.raiseCounter(null !== (Px = this.getStoredCounterSet(xx, px, "sum")) && void 0 !== Px ? Px : this.getStoredCounterSet(xx, px, "max"), xx, px, gx, Zx)
       }
-      raiseCounter(bb, Lb, Qb, Vb, Hb) {
-        var Sb;
-        if (!bb || !(Number.isSafeInteger(Vb) && Vb >= 0)) return console.warn(`Ignored achievement counter ${Lb}/${Qb} raised to ${Vb}`), [];
-        const rb = (0, Yb.g)(Lb, Qb);
-        return Vb <= (null !== (Sb = this.record.counters[rb]) && void 0 !== Sb ? Sb : 0) ? [] : (this.record.counters[rb] = Vb, this.unlockReachedTargets(bb, Qb, Hb))
+      raiseCounter(xx, px, gx, Px, Ux) {
+        var bx;
+        if (!xx || !(Number.isSafeInteger(Px) && Px >= 0)) return console.warn(`Ignored achievement counter ${px}/${gx} raised to ${Px}`), [];
+        const Fx = (0, Zx.f)(px, gx);
+        return Px <= (null !== (bx = this.record.counters[Fx]) && void 0 !== bx ? bx : 0) ? [] : (this.record.counters[Fx] = Px, this.unlockReachedTargets(xx, gx, Ux))
       }
-      unlock(bb, Lb, Qb) {
-        return this.unlockWithoutMeta(bb, Lb, Qb) ? [(0, Yb.g)(bb, Lb), ...this.evaluateDerivedUnlocks(Qb)] : []
+      unlock(xx, px, gx) {
+        return this.unlockWithoutMeta(xx, px, gx) ? [(0, Zx.f)(xx, px), ...this.evaluateDerivedUnlocks(gx)] : []
       }
-      unlockWithoutMeta(bb, Lb, Qb) {
-        const Hb = (0, Yb.g)(bb, Lb),
-          Sb = this.XF.getDefinition(Hb);
-        return !Sb || Sb.progress || (0, Vb.hb)(Sb, 1e3 * Qb) ? (console.warn(`Ignored direct unlock of achievement ${Hb}`), !1) : !(this.isUnlocked(Hb) || !this.isScopeUnlockable(bb)) && (this.record.unlocks[Hb] = Qb, !0)
+      unlockWithoutMeta(xx, px, gx) {
+        const Ux = (0, Zx.f)(xx, px),
+          bx = this.ks.getDefinition(Ux);
+        return !bx || bx.progress || (0, Px.kb)(bx, 1e3 * gx) ? (console.warn(`Ignored direct unlock of achievement ${Ux}`), !1) : !(this.isUnlocked(Ux) || !this.isScopeUnlockable(xx)) && (this.record.unlocks[Ux] = gx, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: bb
-        } = this.record, Lb = Fb.b.filter((Lb => this.isUnlocked(Lb) && !bb.includes(Lb)));
-        return this.record.announcedOutOfGame = (0, Sb.o)([...bb, ...Lb]), Lb
+          announcedOutOfGame: xx
+        } = this.record, px = sx.d.filter((px => this.isUnlocked(px) && !xx.includes(px)));
+        return this.record.announcedOutOfGame = (0, bx.m)([...xx, ...px]), px
       }
-      markModePlayed(bb, Lb) {
-        const Qb = this.XF.getModeKey(bb);
-        return !this.record.modesPlayed.includes(Qb) && this.record.modesPlayed.length < Sb.e && this.record.modesPlayed.push(Qb), this.evaluateDerivedUnlocks(Lb)
+      markModePlayed(xx, px) {
+        const gx = this.ks.getModeKey(xx);
+        return !this.record.modesPlayed.includes(gx) && this.record.modesPlayed.length < bx.d && this.record.modesPlayed.push(gx), this.evaluateDerivedUnlocks(px)
       }
-      evaluateDerivedUnlocks(bb) {
-        const Lb = this.release.shown.globalSet,
-          Qb = [];
-        let Yb;
+      evaluateDerivedUnlocks(xx) {
+        const px = this.release.shown.globalSet,
+          gx = [];
+        let Zx;
         do {
-          Yb = Qb.length;
-          const Hb = this.getDerivedCounters();
-          for (const Yb of Vb.C) Object.hasOwn(Lb.counters, Yb) && Qb.push(...this.unlockTargetsAt(Lb, Yb, Hb[Yb], bb))
-        } while (Qb.length > Yb);
-        return Qb
+          Zx = gx.length;
+          const Ux = this.getDerivedCounters();
+          for (const Zx of Px.E) Object.hasOwn(px.counters, Zx) && gx.push(...this.unlockTargetsAt(px, Zx, Ux[Zx], xx))
+        } while (gx.length > Zx);
+        return gx
       }
-      getUnlockSteps(bb) {
-        return bb.map((bb => {
-          const Lb = this.XF.getDefinition(bb);
+      getUnlockSteps(xx) {
+        return xx.map((xx => {
+          const px = this.ks.getDefinition(xx);
           return {
-            key: bb,
-            unlockedAt: this.record.unlocks[bb],
-            xp: Lb ? (0, Vb._)(Lb) : 0
+            key: xx,
+            unlockedAt: this.record.unlocks[xx],
+            xp: px ? (0, Px.db)(px) : 0
           }
         }))
       }
-      claimWithoutMeta(bb, Lb) {
-        const Qb = (0, Yb.n)(bb);
-        return !!(Qb && this.isClaimable(bb) && this.isScopeUnlockable(Qb.scope)) && (this.record.claims[bb] = Lb, !0)
+      claimWithoutMeta(xx, px) {
+        const gx = (0, Zx.j)(xx);
+        return !!(gx && this.isClaimable(xx) && this.isScopeUnlockable(gx.scope)) && (this.record.claims[xx] = px, !0)
       }
-      getClaimSteps(bb) {
-        const Lb = bb.map((bb => {
-          const Lb = this.XF.getDefinition(bb);
-          return Lb ? (0, Vb._)(Lb) : 0
+      getClaimSteps(xx) {
+        const px = xx.map((xx => {
+          const px = this.ks.getDefinition(xx);
+          return px ? (0, Px.db)(px) : 0
         }));
-        let Qb = this.getXp();
-        for (const Vb of Lb) Qb -= Vb;
-        let Yb = (0, mb.g)(Qb).level;
-        return bb.map(((bb, Vb) => {
-          Qb += Lb[Vb];
-          const Hb = (0, mb.g)(Qb).level,
-            Sb = {
-              key: bb,
-              xp: Lb[Vb],
-              newLevel: Hb > Yb ? Hb : null
+        let gx = this.getXp();
+        for (const Px of px) gx -= Px;
+        let Zx = (0, zx.l)(gx).level;
+        return xx.map(((xx, Px) => {
+          gx += px[Px];
+          const Ux = (0, zx.l)(gx).level,
+            bx = {
+              key: xx,
+              xp: px[Px],
+              newLevel: Ux > Zx ? Ux : null
             };
-          return Yb = Hb, Sb
+          return Zx = Ux, bx
         }))
       }
-      setShowcase(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const Qb = bb.length <= Sb.f && new Set(bb).size === bb.length && bb.every((bb => this.isUnlocked(bb) && null !== this.XF.getDefinition(bb) && this.release.isKeyShown(bb)));
-        return Qb && (this.record.showcase = [...bb], this.record.showcaseChosenAt = Math.max(Lb, this.record.showcaseChosenAt + 1)), Qb
+      setShowcase(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const gx = xx.length <= bx.f && new Set(xx).size === xx.length && xx.every((xx => this.isUnlocked(xx) && null !== this.ks.getDefinition(xx) && this.release.isKeyShown(xx)));
+        return gx && (this.record.showcase = [...xx], this.record.showcaseChosenAt = Math.max(px, this.record.showcaseChosenAt + 1)), gx
       }
-      unlockStoredTargets(bb, Lb) {
-        const Qb = this.XF.getAchievementSet(bb);
-        return Qb ? Object.keys(Qb.counters).flatMap((bb => "derived" === (0, Vb.F)(Qb, bb) ? [] : this.unlockReachedTargets(Qb, bb, Lb))) : []
+      unlockStoredTargets(xx, px) {
+        const gx = this.ks.getAchievementSet(xx);
+        return gx ? Object.keys(gx.counters).flatMap((xx => "derived" === (0, Px.K)(gx, xx) ? [] : this.unlockReachedTargets(gx, xx, px))) : []
       }
-      getStoredCounterSet(bb, Lb, Qb) {
-        const Yb = this.XF.getAchievementSet(bb);
-        return Yb && Object.hasOwn(Yb.counters, Lb) && (0, Vb.F)(Yb, Lb) === Qb ? Yb : null
+      getStoredCounterSet(xx, px, gx) {
+        const Zx = this.ks.getAchievementSet(xx);
+        return Zx && Object.hasOwn(Zx.counters, px) && (0, Px.K)(Zx, px) === gx ? Zx : null
       }
-      addToSum(bb, Lb, Qb) {
-        var Vb;
-        const Hb = this.getStoredCounterSet(bb, Lb, "sum");
-        if (!Hb || !(Number.isSafeInteger(Qb) && Qb > 0)) return console.warn(`Ignored achievement increment of ${bb}/${Lb} by ${Qb}`), null;
-        const Sb = (0, Yb.g)(bb, Lb);
-        return this.record.counters[Sb] = (null !== (Vb = this.record.counters[Sb]) && void 0 !== Vb ? Vb : 0) + Qb, Hb
+      addToSum(xx, px, gx) {
+        var Px;
+        const Ux = this.getStoredCounterSet(xx, px, "sum");
+        if (!Ux || !(Number.isSafeInteger(gx) && gx > 0)) return console.warn(`Ignored achievement increment of ${xx}/${px} by ${gx}`), null;
+        const bx = (0, Zx.f)(xx, px);
+        return this.record.counters[bx] = (null !== (Px = this.record.counters[bx]) && void 0 !== Px ? Px : 0) + gx, Ux
       }
-      unlockReachedTargets(bb, Lb, Qb) {
-        const Vb = this.unlockTargetsAt(bb, Lb, this.record.counters[(0, Yb.g)(bb.scope, Lb)], Qb);
-        return Vb.length > 0 ? [...Vb, ...this.evaluateDerivedUnlocks(Qb)] : []
+      unlockReachedTargets(xx, px, gx) {
+        const Px = this.unlockTargetsAt(xx, px, this.record.counters[(0, Zx.f)(xx.scope, px)], gx);
+        return Px.length > 0 ? [...Px, ...this.evaluateDerivedUnlocks(gx)] : []
       }
-      unlockTargetsAt(bb, Lb, Qb, Hb) {
-        const Sb = [];
-        if (!this.isScopeUnlockable(bb.scope)) return Sb;
-        for (const rb of (0, Vb.N)(bb, Lb)) {
-          const Lb = (0, Yb.g)(bb.scope, rb),
-            fb = bb.achievements[rb];
-          !(0, Vb.hb)(fb, 1e3 * Hb) && !this.isUnlocked(Lb) && Qb >= fb.progress.target && (this.record.unlocks[Lb] = Hb, this.record.showcase = (0, Ab.c)(this.XF, Lb, this.record.showcase), Sb.push(Lb))
+      unlockTargetsAt(xx, px, gx, Ux) {
+        const bx = [];
+        if (!this.isScopeUnlockable(xx.scope)) return bx;
+        for (const Fx of (0, Px.S)(xx, px)) {
+          const px = (0, Zx.f)(xx.scope, Fx),
+            fx = xx.achievements[Fx];
+          !(0, Px.kb)(fx, 1e3 * Ux) && !this.isUnlocked(px) && gx >= fx.progress.target && (this.record.unlocks[px] = Ux, this.record.showcase = (0, kx.e)(this.ks, px, this.record.showcase), bx.push(px))
         }
-        return Sb
+        return bx
       }
     }
-    const Xb = (0, Yb.g)(Vb.db, "modes_played");
+    const wx = (0, Zx.f)(Px.hb, "modes_played");
 
-    function Gb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hb.e;
-      const Qb = {
-          ...(0, Sb.i)(),
+    function Nx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ux.f;
+      const gx = {
+          ...(0, bx.i)(),
           unlocks: {
-            ...bb.unlocks
+            ...xx.unlocks
           },
           claims: {
-            ...bb.claims
+            ...xx.claims
           },
           counters: {
-            ...bb.counters
+            ...xx.counters
           }
         },
-        Yb = (0, rb.d)(Lb, bb.releasedScopes),
-        Vb = new wb(Qb, Lb, void 0, Yb),
-        fb = {
-          ...bb.counters
+        Zx = (0, Fx.e)(px, xx.releasedScopes),
+        Px = new ax(gx, px, void 0, Zx),
+        fx = {
+          ...xx.counters
         };
-      for (const [Hb, Sb] of Object.entries(Vb.getShownDerivedCounters())) Hb !== Xb && (fb[Hb] = Sb);
-      const mb = Vb.getClaimableKeys();
+      for (const [Ux, bx] of Object.entries(Px.getShownDerivedCounters())) Ux !== wx && (fx[Ux] = bx);
+      const zx = Px.getClaimableKeys();
       return {
-        hasRecord: bb.hasRecord,
-        releasedScopes: bb.releasedScopes,
-        shown: Yb.shown,
-        scopes: [...bb.scopes],
-        rewardScopes: [...bb.rewardScopes],
-        unlocks: bb.unlocks,
-        claims: bb.claims,
-        counters: fb,
-        xp: Vb.getXp(),
-        level: Vb.getLevel(),
-        unclaimed: mb,
-        claimable: mb.filter((Qb => Lb.isClaimableIn(Qb, bb.rewardScopes))),
-        showcase: Yb.shown.getKnownKeys(bb.showcase),
-        creatorGames: bb.creatorGames,
-        creatorSet: bb.creatorSet,
-        companions: bb.companions,
-        ...!0 === bb.hidden && {
+        hasRecord: xx.hasRecord,
+        releasedScopes: xx.releasedScopes,
+        shown: Zx.shown,
+        scopes: [...xx.scopes],
+        rewardScopes: [...xx.rewardScopes],
+        unlocks: xx.unlocks,
+        claims: xx.claims,
+        counters: fx,
+        xp: Px.getXp(),
+        level: Px.getLevel(),
+        unclaimed: zx,
+        claimable: zx.filter((gx => px.isClaimableIn(gx, xx.rewardScopes))),
+        showcase: Zx.shown.getKnownKeys(xx.showcase),
+        creatorGames: xx.creatorGames,
+        creatorSet: xx.creatorSet,
+        companions: xx.companions,
+        ...!0 === xx.hidden && {
           hidden: !0
         }
       }
     }
   },
-  45032: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      AchievementClientState: () => ib,
-      achievementClientState: () => Nb
+  44991: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      AchievementClientState: () => cx,
+      achievementClientState: () => Yx
     });
-    var Yb = Qb(134),
-      Vb = Qb(30),
-      Hb = Qb(39652),
-      Sb = Qb(40351),
-      rb = Qb(39673),
-      fb = Qb(39660),
-      mb = Qb(45062),
-      Ab = Qb(45054),
-      Fb = Qb(45034),
-      wb = Qb(45042),
-      Xb = Qb(2415),
-      Gb = Qb(1676),
-      Tb = Qb(1687);
-    class kb {
+    var Zx = gx(142),
+      Px = gx(32),
+      Ux = gx(39707),
+      bx = gx(40375),
+      Fx = gx(39726),
+      fx = gx(39709),
+      zx = gx(45015),
+      kx = gx(45010),
+      sx = gx(44998),
+      ax = gx(45e3),
+      wx = gx(2406),
+      Nx = gx(1626),
+      lx = gx(1640);
+    class Ix {
       constructor() {
-        this.listeners = new Set, this.zA = []
+        this.listeners = new Set, this.vk = []
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), this.zA.length > 0 && queueMicrotask((() => {
-          const bb = this.zA;
-          this.zA = [];
-          for (const Lb of bb) this.tell(Lb)
+      subscribe(xx) {
+        return this.listeners.add(xx), this.vk.length > 0 && queueMicrotask((() => {
+          const xx = this.vk;
+          this.vk = [];
+          for (const px of xx) this.tell(px)
         })), () => {
-          this.listeners.delete(bb)
+          this.listeners.delete(xx)
         }
       }
-      emit(bb) {
-        0 === this.listeners.size ? this.zA.push(bb) : this.tell(bb)
+      emit(xx) {
+        0 === this.listeners.size ? this.vk.push(xx) : this.tell(xx)
       }
       dropHeld() {
-        this.zA = []
+        this.vk = []
       }
-      tell(bb) {
-        for (const Lb of this.listeners) Lb(bb)
+      tell(xx) {
+        for (const px of this.listeners) px(xx)
       }
     }
-    class ib {
-      constructor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hb.e;
-        this.sender = bb, this.XF = Lb, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new kb, this.backfills = new kb, this.claimed = new kb, this.announced = new Set, this.snapshot = this.buildSnapshot(ab())
+    class cx {
+      constructor(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ux.f;
+        this.sender = xx, this.ks = px, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new Ix, this.backfills = new Ix, this.claimed = new Ix, this.announced = new Set, this.snapshot = this.buildSnapshot(vx())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
-      onUnlock(bb) {
-        return this.unlocks.subscribe(bb)
+      onUnlock(xx) {
+        return this.unlocks.subscribe(xx)
       }
-      onBackfill(bb) {
-        return this.backfills.subscribe(bb)
+      onBackfill(xx) {
+        return this.backfills.subscribe(xx)
       }
-      onClaimed(bb) {
-        return this.claimed.subscribe(bb)
+      onClaimed(xx) {
+        return this.claimed.subscribe(xx)
       }
-      setRequestSender(bb) {
-        const Lb = this.sender;
-        return this.sender = bb, Lb
+      setRequestSender(xx) {
+        const px = this.sender;
+        return this.sender = xx, px
       }
-      applyServerMessage(bb) {
-        const Lb = (0, Sb.l)(bb);
-        Lb && this.apply(Lb)
+      applyServerMessage(xx) {
+        const px = (0, bx.j)(xx);
+        px && this.apply(px)
       }
-      setShowcase(bb) {
-        return bb.length <= rb.f && new Set(bb).size === bb.length && bb.every((bb => Object.hasOwn(this.snapshot.unlocks, bb) && null !== this.snapshot.shown.getDefinition(bb))) && this.sendShown({
+      setShowcase(xx) {
+        return xx.length <= Fx.f && new Set(xx).size === xx.length && xx.every((xx => Object.hasOwn(this.snapshot.unlocks, xx) && null !== this.snapshot.shown.getDefinition(xx))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...bb]
+          achKeys: [...xx]
         }, {
           ...this.snapshot,
-          showcase: [...bb]
+          showcase: [...xx]
         })
       }
-      claim(bb) {
-        const Lb = [...new Set(bb)].filter((bb => this.snapshot.claimable.includes(bb)));
-        let Qb = !1;
-        for (let Yb = 0; Yb < Lb.length; Yb += Sb.d) {
-          const bb = Lb.slice(Yb, Yb + Sb.d);
+      claim(xx) {
+        const px = [...new Set(xx)].filter((xx => this.snapshot.claimable.includes(xx)));
+        let gx = !1;
+        for (let Zx = 0; Zx < px.length; Zx += bx.e) {
+          const xx = px.slice(Zx, Zx + bx.e);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: bb
-            }, this.withClaimed(bb))) break;
-          Qb = !0
+              achKeys: xx
+            }, this.withClaimed(xx))) break;
+          gx = !0
         }
-        return Qb
+        return gx
       }
-      claimAll(bb) {
-        const Lb = this.snapshot.claimable.filter((Lb => {
-          var Qb;
-          return null === bb || (null === (Qb = (0, fb.n)(Lb)) || void 0 === Qb ? void 0 : Qb.scope) === bb
+      claimAll(xx) {
+        const px = this.snapshot.claimable.filter((px => {
+          var gx;
+          return null === xx || (null === (gx = (0, fx.j)(px)) || void 0 === gx ? void 0 : gx.scope) === xx
         }));
-        return Lb.length > 0 && this.sendShown({
+        return px.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: bb
-        }, this.withClaimed(Lb))
+          achScope: xx
+        }, this.withClaimed(px))
       }
-      sendShown(bb, Lb) {
-        const Qb = this.snapshot;
-        return this.snapshot = Lb, this.notify(), !!this.sender.send(bb) || (this.snapshot === Lb && (this.snapshot = Qb, this.notify()), !1)
+      sendShown(xx, px) {
+        const gx = this.snapshot;
+        return this.snapshot = px, this.notify(), !!this.sender.send(xx) || (this.snapshot === px && (this.snapshot = gx, this.notify()), !1)
       }
-      apply(bb) {
-        switch (bb.achKind) {
+      apply(xx) {
+        switch (xx.achKind) {
           case "snapshot":
-            return void this.applySnapshot(bb);
+            return void this.applySnapshot(xx);
           case "unlock":
-            return void this.applyUnlock(bb);
+            return void this.applyUnlock(xx);
           case "claimed": {
-            const Lb = (0, Fb.c)(bb);
-            return this.markClaimed(Lb.keys), this.claimed.emit(Lb), void Vb.i.YF("achievementsClaimed")
+            const px = (0, sx.e)(xx);
+            return this.markClaimed(px.keys), this.claimed.emit(px), void Px.m.Ak("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -432,185 +432,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...bb.achCounters
+                ...xx.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const Lb of bb.achKeys) this.announced.add(Lb);
+            for (const px of xx.achKeys) this.announced.add(px);
             return void this.backfills.emit({
-              scope: bb.achScope,
-              keys: bb.achKeys
+              scope: xx.achScope,
+              keys: xx.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(bb.achShown)
+            return void this.applyShown(xx.achShown)
         }
       }
-      applyShown(bb) {
-        const Lb = !bb;
-        if (Lb !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), Lb)
-            for (const bb of [this.unlocks, this.backfills, this.claimed]) bb.dropHeld();
+      applyShown(xx) {
+        const px = !xx;
+        if (px !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), px)
+            for (const xx of [this.unlocks, this.backfills, this.claimed]) xx.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...ab(),
-            ...Lb ? {
+            ...vx(),
+            ...px ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(bb) {
-        var Lb;
-        const Qb = bb.achCreatorSet;
-        for (const Yb of this.announced) Object.hasOwn(bb.achUnlocks, Yb) || this.announced.delete(Yb);
+      applySnapshot(xx) {
+        var px;
+        const gx = xx.achCreatorSet;
+        for (const Zx of this.announced) Object.hasOwn(xx.achUnlocks, Zx) || this.announced.delete(Zx);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (Lb = bb.achReleasedScopes) && void 0 !== Lb ? Lb : [],
-          scopes: bb.achScopes,
-          rewardScopes: bb.achRewardScopes,
-          unlocks: lb(bb.achUnlocks),
-          claims: lb(bb.achClaims),
-          counters: lb(bb.achCounters),
-          companions: lb(bb.achCompanions),
-          showcase: bb.achShowcase,
-          creatorGames: bb.achCreatorGames.map((bb => {
+          releasedScopes: null !== (px = xx.achReleasedScopes) && void 0 !== px ? px : [],
+          scopes: xx.achScopes,
+          rewardScopes: xx.achRewardScopes,
+          unlocks: dx(xx.achUnlocks),
+          claims: dx(xx.achClaims),
+          counters: dx(xx.achCounters),
+          companions: dx(xx.achCompanions),
+          showcase: xx.achShowcase,
+          creatorGames: xx.achCreatorGames.map((xx => {
             let {
-              achScope: Lb,
-              achGameName: Qb,
-              achPlayedAt: Yb
-            } = bb;
+              achScope: px,
+              achGameName: gx,
+              achPlayedAt: Zx
+            } = xx;
             return {
-              scope: Lb,
-              name: Qb,
-              playedAt: Yb
+              scope: px,
+              name: gx,
+              playedAt: Zx
             }
           })),
-          creatorSet: Qb && {
+          creatorSet: gx && {
             game: {
-              scope: Qb.achScope,
-              name: Qb.achGameName
+              scope: gx.achScope,
+              name: gx.achGameName
             },
-            achievements: Qb.achAchievements.map((bb => {
+            achievements: gx.achAchievements.map((xx => {
               let {
-                achId: Lb,
-                achTitle: Qb,
-                achDescription: Yb,
-                achTarget: Vb
-              } = bb;
+                achId: px,
+                achTitle: gx,
+                achDescription: Zx,
+                achTarget: Px
+              } = xx;
               return {
-                id: Lb,
-                title: Qb,
-                description: Yb,
-                ...null === Vb ? {} : {
-                  target: Vb
+                id: px,
+                title: gx,
+                description: Zx,
+                ...null === Px ? {} : {
+                  target: Px
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(bb) {
+      applyUnlock(xx) {
         const {
-          achKey: Lb
-        } = bb;
-        if (this.announced.has(Lb)) return;
-        this.announced.add(Lb);
-        const Qb = {
+          achKey: px
+        } = xx;
+        if (this.announced.has(px)) return;
+        this.announced.add(px);
+        const gx = {
             ...this.snapshot.unlocks,
-            [Lb]: bb.achUnlockedAt
+            [px]: xx.achUnlockedAt
           },
-          Yb = (0, mb.c)(this.XF, Lb, this.snapshot.showcase),
-          Vb = this.withCreatorGameFirst(Lb, bb.achUnlockedAt),
-          Hb = bb.achWith,
-          Sb = null === Hb ? this.snapshot.companions : {
+          Zx = (0, zx.e)(this.ks, px, this.snapshot.showcase),
+          Px = this.withCreatorGameFirst(px, xx.achUnlockedAt),
+          Ux = xx.achWith,
+          bx = null === Ux ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [Lb]: Hb
+            [px]: Ux
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: Qb,
-          showcase: Yb,
-          creatorGames: Vb,
-          companions: Sb
+          unlocks: gx,
+          showcase: Zx,
+          creatorGames: Px,
+          companions: bx
         }), this.notify(), this.unlocks.emit({
-          key: Lb,
-          unlockedAt: bb.achUnlockedAt,
-          companion: Hb
+          key: px,
+          unlockedAt: xx.achUnlockedAt,
+          companion: Ux
         })
       }
-      markClaimed(bb) {
-        const Lb = this.withClaimed(bb);
-        Lb !== this.snapshot && (this.snapshot = Lb, this.notify())
+      markClaimed(xx) {
+        const px = this.withClaimed(xx);
+        px !== this.snapshot && (this.snapshot = px, this.notify())
       }
-      withClaimed(bb) {
-        const Lb = bb.filter((bb => !Object.hasOwn(this.snapshot.claims, bb)));
-        if (0 === Lb.length) return this.snapshot;
-        const Qb = Math.floor(Date.now() / 1e3),
-          Yb = lb(this.snapshot.claims);
-        for (const Vb of Lb) Yb[Vb] = Qb;
+      withClaimed(xx) {
+        const px = xx.filter((xx => !Object.hasOwn(this.snapshot.claims, xx)));
+        if (0 === px.length) return this.snapshot;
+        const gx = Math.floor(Date.now() / 1e3),
+          Zx = dx(this.snapshot.claims);
+        for (const Px of px) Zx[Px] = gx;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: Yb
+          claims: Zx
         })
       }
-      withCreatorGameFirst(bb, Lb) {
-        var Qb;
+      withCreatorGameFirst(xx, px) {
+        var gx;
         const {
-          creatorGames: Yb,
-          creatorSet: Vb
-        } = this.snapshot, Hb = null === (Qb = (0, fb.n)(bb)) || void 0 === Qb ? void 0 : Qb.scope;
-        if (!Vb || Hb !== Vb.game.scope) return Yb;
-        const Sb = Yb.filter((bb => bb.scope !== Hb));
+          creatorGames: Zx,
+          creatorSet: Px
+        } = this.snapshot, Ux = null === (gx = (0, fx.j)(xx)) || void 0 === gx ? void 0 : gx.scope;
+        if (!Px || Ux !== Px.game.scope) return Zx;
+        const bx = Zx.filter((xx => xx.scope !== Ux));
         return [{
-          scope: Hb,
-          name: Vb.game.name,
-          playedAt: Lb
-        }, ...Sb].slice(0, rb.l)
+          scope: Ux,
+          name: Px.game.name,
+          playedAt: px
+        }, ...bx].slice(0, Fx.j)
       }
-      buildSnapshot(bb) {
-        return (0, wb.d)(bb, this.XF)
+      buildSnapshot(xx) {
+        return (0, ax.c)(xx, this.ks)
       }
       notify() {
-        for (const bb of this.listeners) bb()
+        for (const xx of this.listeners) xx()
       }
     }
 
-    function ab() {
+    function vx() {
       return {
         hasRecord: !1,
-        releasedScopes: Ab.e.releasedSets,
+        releasedScopes: kx.b.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, Yb.j)(),
-        claims: (0, Yb.j)(),
-        counters: (0, Yb.j)(),
+        unlocks: (0, Zx.h)(),
+        claims: (0, Zx.h)(),
+        counters: (0, Zx.h)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, Yb.j)()
+        companions: (0, Zx.h)()
       }
     }
 
-    function lb(bb) {
-      const Lb = (0, Yb.j)();
-      for (const Qb in bb) Lb[Qb] = bb[Qb];
-      return Lb
+    function dx(xx) {
+      const px = (0, Zx.h)();
+      for (const gx in xx) px[gx] = xx[gx];
+      return px
     }
-    const Nb = new ib(new class {
+    const Yx = new cx(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, Tb.c.subscribe("connectedGameChanged", (() => {
-          (0, Gb.e)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, lx.d.subscribe("connectedGameChanged", (() => {
+          (0, Nx.c)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(bb) {
-        if (null === (0, Gb.e)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, Gb.e)().websocketUrl), this.queued.push(bb);
+      send(xx) {
+        if (null === (0, Nx.c)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, Nx.c)().websocketUrl), this.queued.push(xx);
         try {
           this.flush()
-        } catch (Lb) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", Lb), !1
+        } catch (px) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", px), !1
         }
         return !0
       }
@@ -618,177 +618,177 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const bb = Date.now();
-        for (; this.sentAtMs.length > 0 && bb - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const xx = Date.now();
+        for (; this.sentAtMs.length > 0 && xx - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const Lb = this.queued.shift();
-          Xb.gameBridge.send("achievementRequest", Lb), this.sentAtMs.push(bb)
+          const px = this.queued.shift();
+          wx.gameBridge.send("achievementRequest", px), this.sentAtMs.push(xx)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (bb) {
-            this.dropQueued(), console.warn("Dropped achievement requests", bb)
+          } catch (xx) {
+            this.dropQueued(), console.warn("Dropped achievement requests", xx)
           }
-        }), this.sentAtMs[0] + 1e4 - bb))
+        }), this.sentAtMs[0] + 1e4 - xx))
       }
     })
   },
-  45054: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Ab,
-      f: () => fb,
-      g: () => mb
+  45010: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => kx,
+      e: () => fx,
+      h: () => zx
     });
-    var Yb = Qb(39667),
-      Vb = Qb(4e3),
-      Hb = Qb(39660),
-      Sb = Qb(39650);
+    var Zx = gx(39716),
+      Px = gx(4031),
+      Ux = gx(39709),
+      bx = gx(39699);
 
-    function rb(bb) {
-      return (0, Vb.f)() || Yb.g.includes(bb)
+    function Fx(xx) {
+      return (0, Px.f)() || Zx.h.includes(xx)
     }
 
-    function fb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, Vb.f)() || (0, Yb.e)(bb, Lb, Qb)
+    function fx(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, Px.f)() || (0, Zx.f)(xx, px, gx)
     }
 
-    function mb(bb, Lb) {
-      return Lb === Sb.db || (0, Hb.j)(Lb) || ("all" === bb || bb.includes(Lb)) && rb(Lb)
+    function zx(xx, px) {
+      return px === bx.hb || (0, Ux.g)(px) || ("all" === xx || xx.includes(px)) && Fx(px)
     }
-    const Ab = {
+    const kx = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, Vb.f)() ? "all" : [],
+      releasedSets: (0, Px.f)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(Ab)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(kx)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  45049: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Tb
+  45002: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => lx
     });
-    var Yb = Qb(134),
-      Vb = Qb(45054),
-      Hb = Qb(39660),
-      Sb = Qb(39652),
-      rb = Qb(39650);
+    var Zx = gx(142),
+      Px = gx(45010),
+      Ux = gx(39709),
+      bx = gx(39707),
+      Fx = gx(39699);
 
-    function fb(bb) {
-      return (0, rb.ab)(bb, Number.POSITIVE_INFINITY)
+    function fx(xx) {
+      return (0, Fx.fb)(xx, Number.POSITIVE_INFINITY)
     }
 
-    function mb(bb) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fb(bb)).reduce(((Lb, Qb) => Lb + (0, rb._)(bb.achievements[Qb])), 0)
+    function zx(xx) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fx(xx)).reduce(((px, gx) => px + (0, Fx.db)(xx.achievements[gx])), 0)
     }
 
-    function Ab(bb, Lb, Qb) {
-      return fb(bb).filter((Yb => {
-        const Vb = bb.achievements[Yb].progress;
-        return (null === Vb || void 0 === Vb ? void 0 : Vb.counter) === Lb && Vb.target > Qb
+    function kx(xx, px, gx) {
+      return fx(xx).filter((Zx => {
+        const Px = xx.achievements[Zx].progress;
+        return (null === Px || void 0 === Px ? void 0 : Px.counter) === px && Px.target > gx
       }))
     }
 
-    function Fb(bb) {
-      const Lb = Lb => (0, Vb.f)(bb.scope, Lb),
-        Qb = Lb => (0, Vb.f)(bb.scope, Lb, "counter");
-      return Object.keys(bb.achievements).every(Lb) && Object.keys(bb.counters).every(Qb) ? bb : {
-        ...bb,
-        achievements: (0, Yb.l)(bb.achievements, Lb),
-        counters: (0, Yb.l)(bb.counters, Qb)
+    function sx(xx) {
+      const px = px => (0, Px.e)(xx.scope, px),
+        gx = px => (0, Px.e)(xx.scope, px, "counter");
+      return Object.keys(xx.achievements).every(px) && Object.keys(xx.counters).every(gx) ? xx : {
+        ...xx,
+        achievements: (0, Zx.l)(xx.achievements, px),
+        counters: (0, Zx.l)(xx.counters, gx)
       }
     }
-    class wb {
-      constructor(bb, Lb) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = bb => (0, Hb.j)(bb) || null !== this.shown.getAchievementSet(bb), this.isKeyShown = bb => {
-          var Lb;
-          const Qb = null === (Lb = (0, Hb.n)(bb)) || void 0 === Lb ? void 0 : Lb.scope;
-          return void 0 !== Qb && ((0, Hb.j)(Qb) || null !== this.shown.getDefinition(bb))
-        }, this.isCounterShown = bb => {
-          const Lb = (0, Hb.n)(bb);
-          if (!Lb) return !1;
-          if ((0, Hb.j)(Lb.scope)) return !0;
-          const Qb = this.shown.getAchievementSet(Lb.scope);
-          return null !== Qb && Object.hasOwn(Qb.counters, Lb.name)
+    class ax {
+      constructor(xx, px) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = xx => (0, Ux.g)(xx) || null !== this.shown.getAchievementSet(xx), this.isKeyShown = xx => {
+          var px;
+          const gx = null === (px = (0, Ux.j)(xx)) || void 0 === px ? void 0 : px.scope;
+          return void 0 !== gx && ((0, Ux.g)(gx) || null !== this.shown.getDefinition(xx))
+        }, this.isCounterShown = xx => {
+          const px = (0, Ux.j)(xx);
+          if (!px) return !1;
+          if ((0, Ux.g)(px.scope)) return !0;
+          const gx = this.shown.getAchievementSet(px.scope);
+          return null !== gx && Object.hasOwn(gx.counters, px.name)
         };
-        const Qb = bb.sets.filter((Qb => Qb !== bb.globalSet && (0, Vb.g)(Lb, Qb.scope))).map(Fb),
-          Yb = function(bb, Lb) {
-            const Qb = Lb.reduce(((bb, Lb) => bb + fb(Lb).length), 0),
-              Yb = Lb.filter((bb => fb(bb).length > 0)).length,
-              Vb = [...Ab(bb, "achievements_unlocked", Qb), ...Ab(bb, "games_mastered", Yb)],
-              Hb = fb(bb).flatMap((Lb => {
-                const Qb = bb.achievements[Lb].progress;
-                return "achievement_xp" === (null === Qb || void 0 === Qb ? void 0 : Qb.counter) ? [{
-                  id: Lb,
-                  target: Qb.target
+        const gx = xx.sets.filter((gx => gx !== xx.globalSet && (0, Px.h)(px, gx.scope))).map(sx),
+          Zx = function(xx, px) {
+            const gx = px.reduce(((xx, px) => xx + fx(px).length), 0),
+              Zx = px.filter((xx => fx(xx).length > 0)).length,
+              Px = [...kx(xx, "achievements_unlocked", gx), ...kx(xx, "games_mastered", Zx)],
+              Ux = fx(xx).flatMap((px => {
+                const gx = xx.achievements[px].progress;
+                return "achievement_xp" === (null === gx || void 0 === gx ? void 0 : gx.counter) ? [{
+                  id: px,
+                  target: gx.target
                 }] : []
-              })).sort(((bb, Lb) => bb.target - Lb.target)),
-              Sb = fb(bb).filter((bb => !Vb.includes(bb) && !Hb.some((Lb => Lb.id === bb))));
-            let Fb = mb(bb, Sb) + Lb.reduce(((bb, Lb) => bb + mb(Lb)), 0),
-              wb = 0;
-            for (; wb < Hb.length && Hb[wb].target <= Fb;) Fb += (0, rb._)(bb.achievements[Hb[wb].id]), wb++;
-            if (Vb.push(...Hb.slice(wb).map((bb => bb.id))), 0 === Vb.length) return bb;
-            const Xb = {
-              ...bb.achievements
+              })).sort(((xx, px) => xx.target - px.target)),
+              bx = fx(xx).filter((xx => !Px.includes(xx) && !Ux.some((px => px.id === xx))));
+            let sx = zx(xx, bx) + px.reduce(((xx, px) => xx + zx(px)), 0),
+              ax = 0;
+            for (; ax < Ux.length && Ux[ax].target <= sx;) sx += (0, Fx.db)(xx.achievements[Ux[ax].id]), ax++;
+            if (Px.push(...Ux.slice(ax).map((xx => xx.id))), 0 === Px.length) return xx;
+            const wx = {
+              ...xx.achievements
             };
-            for (const rb of Vb) delete Xb[rb];
+            for (const Fx of Px) delete wx[Fx];
             return {
-              ...bb,
-              achievements: Xb
+              ...xx,
+              achievements: wx
             }
-          }(Fb(bb.globalSet), Qb),
-          wb = [Yb, ...Qb],
-          Xb = wb.length === bb.sets.length && wb.every((Lb => bb.sets.includes(Lb)));
-        this.shown = Xb ? bb : new Sb.c(wb), this.scopes = wb.map((bb => {
+          }(sx(xx.globalSet), gx),
+          ax = [Zx, ...gx],
+          wx = ax.length === xx.sets.length && ax.every((px => xx.sets.includes(px)));
+        this.shown = wx ? xx : new bx.d(ax), this.scopes = ax.map((xx => {
           let {
-            scope: Lb
-          } = bb;
-          return Lb
+            scope: px
+          } = xx;
+          return px
         }))
       }
     }
-    const Xb = new WeakMap,
-      Gb = 16;
+    const wx = new WeakMap,
+      Nx = 16;
 
-    function Tb(bb, Lb) {
-      const Qb = "all" === Lb ? "*" : [...Lb].sort().join(",");
-      let Yb = Xb.get(bb);
-      Yb || (Yb = new Map, Xb.set(bb, Yb));
-      let Vb = Yb.get(Qb);
-      return Vb || (Yb.size >= Gb && Yb.clear(), Vb = new wb(bb, Lb), Yb.set(Qb, Vb)), Vb
+    function lx(xx, px) {
+      const gx = "all" === px ? "*" : [...px].sort().join(",");
+      let Zx = wx.get(xx);
+      Zx || (Zx = new Map, wx.set(xx, Zx));
+      let Px = Zx.get(gx);
+      return Px || (Zx.size >= Nx && Zx.clear(), Px = new ax(xx, px), Zx.set(gx, Px)), Px
     }
   },
-  45062: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => rb
+  45015: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Fx
     });
-    var Yb = Qb(39660),
-      Vb = Qb(39650);
+    var Zx = gx(39709),
+      Px = gx(39699);
 
-    function Hb(bb, Lb) {
-      var Qb, Hb;
-      const Sb = (0, Yb.n)(Lb),
-        rb = Sb && bb.getAchievementSet(Sb.scope),
-        fb = null === (Qb = bb.getDefinition(Lb)) || void 0 === Qb || null === (Hb = Qb.progress) || void 0 === Hb ? void 0 : Hb.counter;
-      return rb && void 0 !== fb ? (0, Vb.U)(rb, fb).map((bb => (0, Yb.g)(rb.scope, bb))) : []
+    function Ux(xx, px) {
+      var gx, Ux;
+      const bx = (0, Zx.j)(px),
+        Fx = bx && xx.getAchievementSet(bx.scope),
+        fx = null === (gx = xx.getDefinition(px)) || void 0 === gx || null === (Ux = gx.progress) || void 0 === Ux ? void 0 : Ux.counter;
+      return Fx && void 0 !== fx ? (0, Px._)(Fx, fx).map((xx => (0, Zx.f)(Fx.scope, xx))) : []
     }
 
-    function Sb(bb, Lb, Qb) {
-      const Yb = bb.indexOf(Lb);
-      return Yb >= 0 && Yb < bb.indexOf(Qb) ? Qb : Lb
+    function bx(xx, px, gx) {
+      const Zx = xx.indexOf(px);
+      return Zx >= 0 && Zx < xx.indexOf(gx) ? gx : px
     }
 
-    function rb(bb, Lb, Qb) {
-      const Yb = Hb(bb, Lb),
-        Vb = Qb.map((bb => Sb(Yb, bb, Lb)));
-      return [...new Set(Vb)]
+    function Fx(xx, px, gx) {
+      const Zx = Ux(xx, px),
+        Px = gx.map((xx => bx(Zx, xx, px)));
+      return [...new Set(Px)]
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

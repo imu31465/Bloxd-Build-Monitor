@@ -1,57 +1,57 @@
 export const id = 274;
 export const ids = [274];
 export const modules = {
-  39200: (bb, Lb, Qb) => {
-    function Yb(bb, Lb, Qb) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(bb, Lb).getContext("2d", Qb);
-      const Yb = document.createElement("canvas");
-      return Yb.width = bb, Yb.height = Lb, Yb.getContext("2d", Qb)
+  39295: (xx, px, gx) => {
+    function Zx(xx, px, gx) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(xx, px).getContext("2d", gx);
+      const Zx = document.createElement("canvas");
+      return Zx.width = xx, Zx.height = px, Zx.getContext("2d", gx)
     }
 
-    function Vb(bb, Lb) {
-      return bb.getContext("2d", Lb)
+    function Px(xx, px) {
+      return xx.getContext("2d", px)
     }
-    Qb.d(Lb, {
-      b: () => Vb,
-      d: () => Yb
+    gx.d(px, {
+      e: () => Px,
+      h: () => Zx
     })
   },
-  39304: (bb, Lb, Qb) => {
-    function Yb() {
-      return Qb(39310)
+  39402: (xx, px, gx) => {
+    function Zx() {
+      return gx(39411)
     }
 
-    function Vb() {
-      return Qb(39319)
+    function Px() {
+      return gx(39413)
     }
 
-    function Hb(bb) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(bb)
+    function Ux(xx) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(xx)
     }
-    Qb.d(Lb, {
-      e: () => Hb,
-      g: () => Yb,
-      i: () => Vb
+    gx.d(px, {
+      b: () => Ux,
+      d: () => Zx,
+      g: () => Px
     })
   },
-  39571: (bb, Lb, Qb) => {
-    function Yb(bb) {
-      return "fetch" === bb || "timeout" === bb || "integrity" === bb ? "download" : "browser"
+  39630: (xx, px, gx) => {
+    function Zx(xx) {
+      return "fetch" === xx || "timeout" === xx || "integrity" === xx ? "download" : "browser"
     }
-    Qb.d(Lb, {
-      b: () => Vb,
-      c: () => fb,
-      e: () => Ab,
-      f: () => rb,
-      j: () => Sb,
-      m: () => mb,
-      n: () => Yb,
-      o: () => Hb
+    gx.d(px, {
+      c: () => Px,
+      f: () => fx,
+      j: () => kx,
+      l: () => Fx,
+      o: () => bx,
+      p: () => zx,
+      q: () => Zx,
+      r: () => Ux
     });
-    const Vb = "https://discord.gg/playbloxd";
+    const Px = "https://discord.gg/playbloxd";
 
-    function Hb(bb, Lb) {
-      return "download" === bb ? {
+    function Ux(xx, px) {
+      return "download" === xx ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -59,18 +59,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === bb || "noContext" === bb || "graphicsLost" === bb ? {
+      } : "memory" === xx || "noContext" === xx || "graphicsLost" === xx ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${bb}Title`,
-        help: `wasmUnsupported:${bb}Help${Lb?"App":""}`,
+        title: `wasmUnsupported:${xx}Title`,
+        help: `wasmUnsupported:${xx}Help${px?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: Lb ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: Lb ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === bb ? "noWebAssemblyHelp" : "help"),
+        title: px ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: px ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === xx ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -78,17 +78,17 @@ export const modules = {
       }
     }
 
-    function Sb(bb, Lb) {
+    function bx(xx, px) {
       return {
-        ...Hb(bb, Lb),
-        help: Lb ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${bb}StillHelp`
+        ...Ux(xx, px),
+        help: px ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${xx}StillHelp`
       }
     }
 
-    function rb(bb) {
+    function Fx(xx) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${bb}Title`,
+        title: `wasmUnsupported:${xx}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -97,21 +97,21 @@ export const modules = {
       }
     }
 
-    function fb(bb, Lb) {
+    function fx(xx, px) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: Lb ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: px ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: bb.code
+          code: xx.code
         },
-        discordLink: Lb,
+        discordLink: px,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function mb() {
+    function zx() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -123,26 +123,26 @@ export const modules = {
       }
     }
 
-    function Ab(bb, Lb, Qb) {
+    function kx(xx, px, gx) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: Qb ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: gx ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: bb.reason
+          reason: xx.reason
         },
-        discordLink: null === bb.name,
-        confirm: Lb ? "general:reconnect" : bb.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === xx.name,
+        confirm: px ? "general:reconnect" : xx.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  39310: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  39411: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  39319: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  39413: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

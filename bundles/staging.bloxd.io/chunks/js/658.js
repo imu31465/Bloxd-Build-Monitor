@@ -1,26 +1,26 @@
 export const id = 658;
 export const ids = [658];
 export const modules = {
-  56849: (bb, Lb, Qb) => {
-    function Yb() {
-      return Yb = Object.assign ? Object.assign.bind() : function(bb) {
-        for (var Lb = 1; Lb < arguments.length; Lb++) {
-          var Qb = arguments[Lb];
-          for (var Yb in Qb)({}).hasOwnProperty.call(Qb, Yb) && (bb[Yb] = Qb[Yb])
+  56671: (xx, px, gx) => {
+    function Zx() {
+      return Zx = Object.assign ? Object.assign.bind() : function(xx) {
+        for (var px = 1; px < arguments.length; px++) {
+          var gx = arguments[px];
+          for (var Zx in gx)({}).hasOwnProperty.call(gx, Zx) && (xx[Zx] = gx[Zx])
         }
-        return bb
-      }, Yb.apply(null, arguments)
+        return xx
+      }, Zx.apply(null, arguments)
     }
-    Qb.d(Lb, {
-      d: () => wb,
-      f: () => rb
+    gx.d(px, {
+      e: () => ax,
+      h: () => Fx
     });
-    var Vb = !1;
+    var Px = !1;
     try {
-      Vb = "undefined" !== typeof localStorage
-    } catch (Gb) {}
-    var Hb = "undefined" !== typeof process,
-      Sb = Vb && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || Hb && {
+      Px = "undefined" !== typeof localStorage
+    } catch (Nx) {}
+    var Ux = "undefined" !== typeof process,
+      bx = Px && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || Ux && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(bb) {
+      }.DEBUG ? console.log : function(xx) {
         return ""
       };
 
-    function rb(bb, Lb, Qb, Vb, Hb) {
-      void 0 === Vb && (Vb = {});
-      var Sb = Yb({}, Ab(Qb), Vb),
-        rb = function(bb, Lb, Qb, Vb, Hb) {
-          var Sb = [].concat(Lb),
-            rb = Xb(bb, Qb, Vb),
-            fb = rb.compilerHost,
-            mb = rb.updateFile,
-            Ab = rb.deleteFile,
-            Fb = new Map,
-            wb = 0,
-            Gb = Yb({}, fb, {
+    function Fx(xx, px, gx, Px, Ux) {
+      void 0 === Px && (Px = {});
+      var bx = Zx({}, kx(gx), Px),
+        Fx = function(xx, px, gx, Px, Ux) {
+          var bx = [].concat(px),
+            Fx = wx(xx, gx, Px),
+            fx = Fx.compilerHost,
+            zx = Fx.updateFile,
+            kx = Fx.deleteFile,
+            sx = new Map,
+            ax = 0,
+            Nx = Zx({}, fx, {
               getProjectVersion: function() {
-                return wb.toString()
+                return ax.toString()
               },
               getCompilationSettings: function() {
-                return Qb
+                return gx
               },
               getCustomTransformers: function() {
-                return Hb
+                return Ux
               },
               getScriptFileNames: function() {
-                return Sb.slice()
+                return bx.slice()
               },
-              getScriptSnapshot: function(Lb) {
-                var Qb = bb.readFile(Lb);
-                if (Qb && "string" === typeof Qb) return Vb.ScriptSnapshot.fromString(Qb)
+              getScriptSnapshot: function(px) {
+                var gx = xx.readFile(px);
+                if (gx && "string" === typeof gx) return Px.ScriptSnapshot.fromString(gx)
               },
-              getScriptVersion: function(bb) {
-                return Fb.get(bb) || "0"
+              getScriptVersion: function(xx) {
+                return sx.get(xx) || "0"
               },
-              writeFile: bb.writeFile
+              writeFile: xx.writeFile
             }),
-            Tb = {
-              languageServiceHost: Gb,
-              updateFile: function(bb) {
-                wb++, Fb.set(bb.fileName, wb.toString()), Sb.includes(bb.fileName) || Sb.push(bb.fileName), mb(bb)
+            lx = {
+              languageServiceHost: Nx,
+              updateFile: function(xx) {
+                ax++, sx.set(xx.fileName, ax.toString()), bx.includes(xx.fileName) || bx.push(xx.fileName), zx(xx)
               },
-              deleteFile: function(bb) {
-                wb++, Fb.set(bb.fileName, wb.toString());
-                var Lb = Sb.indexOf(bb.fileName); - 1 !== Lb && Sb.splice(Lb, 1), Ab(bb)
+              deleteFile: function(xx) {
+                ax++, sx.set(xx.fileName, ax.toString());
+                var px = bx.indexOf(xx.fileName); - 1 !== px && bx.splice(px, 1), kx(xx)
               }
             };
-          return Tb
-        }(bb, Lb, Sb, Qb, Hb),
-        fb = rb.languageServiceHost,
-        mb = rb.updateFile,
-        Fb = rb.deleteFile,
-        wb = Qb.createLanguageService(fb),
-        Gb = wb.getCompilerOptionsDiagnostics();
-      if (Gb.length) {
-        var Tb = Xb(bb, Vb, Qb);
-        throw new Error(Qb.formatDiagnostics(Gb, Tb.compilerHost))
+          return lx
+        }(xx, px, bx, gx, Ux),
+        fx = Fx.languageServiceHost,
+        zx = Fx.updateFile,
+        sx = Fx.deleteFile,
+        ax = gx.createLanguageService(fx),
+        Nx = ax.getCompilerOptionsDiagnostics();
+      if (Nx.length) {
+        var lx = wx(xx, Px, gx);
+        throw new Error(gx.formatDiagnostics(Nx, lx.compilerHost))
       }
       return {
         name: "vfs",
-        sys: bb,
-        languageService: wb,
-        getSourceFile: function(bb) {
-          var Lb;
-          return null == (Lb = wb.getProgram()) ? void 0 : Lb.getSourceFile(bb)
+        sys: xx,
+        languageService: ax,
+        getSourceFile: function(xx) {
+          var px;
+          return null == (px = ax.getProgram()) ? void 0 : px.getSourceFile(xx)
         },
-        createFile: function(bb, Lb) {
-          mb(Qb.createSourceFile(bb, Lb, Sb.target, !1))
+        createFile: function(xx, px) {
+          zx(gx.createSourceFile(xx, px, bx.target, !1))
         },
-        updateFile: function(bb, Lb, Yb) {
-          var Vb = wb.getProgram().getSourceFile(bb);
-          if (!Vb) throw new Error("Did not find a source file for " + bb);
-          var Hb = Vb.text,
-            Sb = null != Yb ? Yb : Qb.createTextSpan(0, Hb.length),
-            rb = Hb.slice(0, Sb.start) + Lb + Hb.slice(Sb.start + Sb.length),
-            fb = Qb.updateSourceFile(Vb, rb, {
-              span: Sb,
-              newLength: Lb.length
+        updateFile: function(xx, px, Zx) {
+          var Px = ax.getProgram().getSourceFile(xx);
+          if (!Px) throw new Error("Did not find a source file for " + xx);
+          var Ux = Px.text,
+            bx = null != Zx ? Zx : gx.createTextSpan(0, Ux.length),
+            Fx = Ux.slice(0, bx.start) + px + Ux.slice(bx.start + bx.length),
+            fx = gx.updateSourceFile(Px, Fx, {
+              span: bx,
+              newLength: px.length
             });
-          mb(fb)
+          zx(fx)
         },
-        deleteFile: function(bb) {
-          var Lb = wb.getProgram().getSourceFile(bb);
-          Lb && Fb(Lb)
+        deleteFile: function(xx) {
+          var px = ax.getProgram().getSourceFile(xx);
+          px && sx(px)
         }
       }
     }
 
-    function fb(bb) {
-      throw new Error("Method '" + bb + "' is not implemented.")
+    function fx(xx) {
+      throw new Error("Method '" + xx + "' is not implemented.")
     }
 
-    function mb(bb, Lb) {
+    function zx(xx, px) {
       return function() {
-        for (var Qb = arguments.length, Yb = new Array(Qb), Vb = 0; Vb < Qb; Vb++) Yb[Vb] = arguments[Vb];
-        var Hb = Lb.apply(void 0, Yb),
-          rb = "string" === typeof Hb ? Hb.slice(0, 80) + "..." : Hb;
-        return Sb.apply(void 0, ["> " + bb].concat(Yb)), Sb("< " + rb), Hb
+        for (var gx = arguments.length, Zx = new Array(gx), Px = 0; Px < gx; Px++) Zx[Px] = arguments[Px];
+        var Ux = px.apply(void 0, Zx),
+          Fx = "string" === typeof Ux ? Ux.slice(0, 80) + "..." : Ux;
+        return bx.apply(void 0, ["> " + xx].concat(Zx)), bx("< " + Fx), Ux
       }
     }
-    var Ab = function(bb) {
-        return Yb({}, bb.getDefaultCompilerOptions(), {
-          jsx: bb.JsxEmit.React,
+    var kx = function(xx) {
+        return Zx({}, xx.getDefaultCompilerOptions(), {
+          jsx: xx.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: bb.ModuleKind.ESNext,
+          module: xx.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, bb.versionMajorMinor && Number(bb.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, xx.versionMajorMinor && Number(xx.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: bb.ModuleResolutionKind.NodeJs
+          moduleResolution: xx.ModuleResolutionKind.NodeJs
         })
       },
-      Fb = function(bb) {
-        return bb.replace("/", "/lib.").toLowerCase()
+      sx = function(xx) {
+        return xx.replace("/", "/lib.").toLowerCase()
       };
 
-    function wb(bb) {
+    function ax(xx) {
       return {
         args: [],
         createDirectory: function() {
-          return fb("createDirectory")
+          return fx("createDirectory")
         },
-        directoryExists: mb("directoryExists", (function(Lb) {
-          return Array.from(bb.keys()).some((function(bb) {
-            return bb.startsWith(Lb)
+        directoryExists: zx("directoryExists", (function(px) {
+          return Array.from(xx.keys()).some((function(xx) {
+            return xx.startsWith(px)
           }))
         })),
         exit: function() {
-          return fb("exit")
+          return fx("exit")
         },
-        fileExists: mb("fileExists", (function(Lb) {
-          return bb.has(Lb) || bb.has(Fb(Lb))
+        fileExists: zx("fileExists", (function(px) {
+          return xx.has(px) || xx.has(sx(px))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return fb("getExecutingFilePath")
+          return fx("getExecutingFilePath")
         },
-        readDirectory: mb("readDirectory", (function(Lb) {
-          return "/" === Lb ? Array.from(bb.keys()) : []
+        readDirectory: zx("readDirectory", (function(px) {
+          return "/" === px ? Array.from(xx.keys()) : []
         })),
-        readFile: mb("readFile", (function(Lb) {
-          var Qb;
-          return null != (Qb = bb.get(Lb)) ? Qb : bb.get(Fb(Lb))
+        readFile: zx("readFile", (function(px) {
+          var gx;
+          return null != (gx = xx.get(px)) ? gx : xx.get(sx(px))
         })),
-        resolvePath: function(bb) {
-          return bb
+        resolvePath: function(xx) {
+          return xx
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return fb("write")
+          return fx("write")
         },
-        writeFile: function(Lb, Qb) {
-          bb.set(Lb, Qb)
+        writeFile: function(px, gx) {
+          xx.set(px, gx)
         },
-        deleteFile: function(Lb) {
-          bb.delete(Lb)
+        deleteFile: function(px) {
+          xx.delete(px)
         }
       }
     }
 
-    function Xb(bb, Lb, Qb) {
-      var Vb = new Map;
+    function wx(xx, px, gx) {
+      var Px = new Map;
       return {
-        compilerHost: Yb({}, bb, {
-          getCanonicalFileName: function(bb) {
-            return bb
+        compilerHost: Zx({}, xx, {
+          getCanonicalFileName: function(xx) {
+            return xx
           },
           getDefaultLibFileName: function() {
-            return "/" + Qb.getDefaultLibFileName(Lb)
+            return "/" + gx.getDefaultLibFileName(px)
           },
           getNewLine: function() {
-            return bb.newLine
+            return xx.newLine
           },
-          getSourceFile: function(Yb, Hb) {
-            var Sb, rb;
-            return Vb.get(Yb) || (rb = Qb.createSourceFile(Yb, bb.readFile(Yb), null != (Sb = null != Hb ? Hb : Lb.target) ? Sb : Ab(Qb).target, !1), Vb.set(rb.fileName, rb), rb)
+          getSourceFile: function(Zx, Ux) {
+            var bx, Fx;
+            return Px.get(Zx) || (Fx = gx.createSourceFile(Zx, xx.readFile(Zx), null != (bx = null != Ux ? Ux : px.target) ? bx : kx(gx).target, !1), Px.set(Fx.fileName, Fx), Fx)
           },
           useCaseSensitiveFileNames: function() {
-            return bb.useCaseSensitiveFileNames
+            return xx.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(Lb) {
-          var Qb = Vb.has(Lb.fileName);
-          return bb.writeFile(Lb.fileName, Lb.text), Vb.set(Lb.fileName, Lb), Qb
+        updateFile: function(px) {
+          var gx = Px.has(px.fileName);
+          return xx.writeFile(px.fileName, px.text), Px.set(px.fileName, px), gx
         },
-        deleteFile: function(Lb) {
-          var Qb = Vb.has(Lb.fileName);
-          return Vb.delete(Lb.fileName), bb.deleteFile(Lb.fileName), Qb
+        deleteFile: function(px) {
+          var gx = Px.has(px.fileName);
+          return Px.delete(px.fileName), xx.deleteFile(px.fileName), gx
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

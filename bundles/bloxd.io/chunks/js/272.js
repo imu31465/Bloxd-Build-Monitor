@@ -1,39 +1,39 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  39186: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      rasterNametag: () => Sb
+  39283: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      rasterNametag: () => bx
     });
-    var Yb = Qb(39189),
-      Vb = Qb(39195),
-      Hb = Qb(39291);
-    async function Sb(bb) {
-      var Lb;
-      await Hb.n.load();
-      const Qb = {
-          name: bb.name,
+    var Zx = gx(39289),
+      Px = gx(39293),
+      Ux = gx(39391);
+    async function bx(xx) {
+      var px;
+      await Ux.l.load();
+      const gx = {
+          name: xx.name,
           info: null,
-          colour: null !== (Lb = bb.nameColour) && void 0 !== Lb ? Lb : "default",
-          ranks: bb.ranks,
+          colour: null !== (px = xx.nameColour) && void 0 !== px ? px : "default",
+          ranks: xx.ranks,
           effects: [],
           health: null,
-          CS: null,
+          Gb: null,
           hideNameSeed: null,
-          player: !bb.isYou && void 0 === bb.relation
+          player: !xx.isYou && void 0 === xx.relation
         },
-        Sb = document.createElement("canvas");
-      Sb.getContext("2d", {
+        bx = document.createElement("canvas");
+      bx.getContext("2d", {
         willReadFrequently: !0
       });
-      const [rb, fb] = (0, Vb.e)((0, Vb.h)(Yb.b.Nametag, Qb), Sb, !0);
-      return 0 === rb || 0 === fb ? null : {
-        src: Sb.toDataURL("image/png"),
-        width: rb,
-        height: fb
+      const [Fx, fx] = (0, Px.e)((0, Px.f)(Zx.d.Nametag, gx), bx, !0);
+      return 0 === Fx || 0 === fx ? null : {
+        src: bx.toDataURL("image/png"),
+        width: Fx,
+        height: fx
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

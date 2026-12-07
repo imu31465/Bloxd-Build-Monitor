@@ -1,169 +1,169 @@
 export const id = 61;
 export const ids = [61];
 export const modules = {
-  58201: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      startPlayerCountDebug: () => rb
+  58019: (xx, px, gx) => {
+    gx.d(px, {
+      startPlayerCountDebug: () => Fx
     });
-    var Yb = Qb(44985),
-      Vb = Qb(4419);
-    let Hb = 0,
-      Sb = !1;
+    var Zx = gx(44940),
+      Px = gx(4468);
+    let Ux = 0,
+      bx = !1;
 
-    function rb() {
-      Sb || (Sb = !0, (0, Yb.d)((bb => {
-        "reset" !== bb.kind || bb.resume || (Hb = 0), fb()
-      })), fb())
+    function Fx() {
+      bx || (bx = !0, (0, Zx.d)((xx => {
+        "reset" !== xx.kind || xx.resume || (Ux = 0), fx()
+      })), fx())
     }
 
-    function fb() {
-      const bb = Yb.e.ids().length;
-      0 !== bb && bb !== Hb && (Hb = bb, (0, Vb.j)("playercount", `players ${bb}`))
+    function fx() {
+      const xx = Zx.h.ids().length;
+      0 !== xx && xx !== Ux && (Ux = xx, (0, Px.i)("playercount", `players ${xx}`))
     }
   },
-  44985: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Xb,
-      e: () => mb,
-      i: () => Fb
+  44940: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => wx,
+      h: () => zx,
+      i: () => sx
     });
-    var Yb = Qb(42688),
-      Vb = Qb(2421),
-      Hb = Qb(1583),
-      Sb = Qb(44797),
-      rb = Qb(44801),
-      fb = Qb(44813);
-    const mb = new Yb.d;
-    let Ab = {};
+    var Zx = gx(42741),
+      Px = gx(2411),
+      Ux = gx(1544),
+      bx = gx(44691),
+      Fx = gx(44695),
+      fx = gx(44714);
+    const zx = new Zx.e;
+    let kx = {};
 
-    function Fb(bb) {
-      return Ab[bb]
+    function sx(xx) {
+      return kx[xx]
     }
-    const wb = new Hb.e;
+    const ax = new Ux.d;
 
-    function Xb(bb) {
-      return wb.add(bb)
+    function wx(xx) {
+      return ax.add(xx)
     }
 
-    function Gb(bb) {
-      wb.callEach(bb, "a roster listener")
-    }(0, fb.l)(Sb.$, (bb => {
-      const Lb = (0, rb.g)(Sb.$, bb);
-      if (void 0 === Lb) return;
-      const Qb = Lb.zH.some((bb => {
+    function Nx(xx) {
+      ax.callEach(xx, "a roster listener")
+    }(0, fx.o)(bx.$, (xx => {
+      const px = (0, Fx.e)(bx.$, xx);
+      if (void 0 === px) return;
+      const gx = px.XU.some((xx => {
           let {
-            PH: Lb,
-            gH: Qb
-          } = bb;
-          return null !== Qb && mb.has(Lb) && mb.getName(Lb) !== Qb
+            yU: px,
+            DU: gx
+          } = xx;
+          return null !== gx && zx.has(px) && zx.getName(px) !== gx
         })),
         {
-          added: Yb,
-          removed: Hb,
-          settingChanges: fb
-        } = mb.apply(Lb),
-        Ab = new Set;
-      for (const Vb of fb)
-        for (const bb in Vb.settings) Ab.add(bb);
-      const Fb = Qb || Yb.length > 0 || Hb.length > 0;
-      (Fb || Ab.has("hideNameSeed")) && function() {
-        const bb = new Map;
-        for (const Lb of mb.ids()) {
-          const Qb = mb.getName(Lb),
-            Yb = mb.getSetting(Lb, "hideNameSeed");
-          void 0 !== Qb && void 0 !== Yb && null !== Yb && bb.set(Qb, Yb)
+          added: Zx,
+          removed: Ux,
+          settingChanges: fx
+        } = zx.apply(px),
+        kx = new Set;
+      for (const Px of fx)
+        for (const xx in Px.settings) kx.add(xx);
+      const sx = gx || Zx.length > 0 || Ux.length > 0;
+      (sx || kx.has("hideNameSeed")) && function() {
+        const xx = new Map;
+        for (const px of zx.ids()) {
+          const gx = zx.getName(px),
+            Zx = zx.getSetting(px, "hideNameSeed");
+          void 0 !== gx && void 0 !== Zx && null !== Zx && xx.set(gx, Zx)
         }
-        Vb.c.replaceAll(bb)
-      }(), Gb({
+        Px.b.replaceAll(xx)
+      }(), Nx({
         kind: "roster",
-        members: Fb,
-        settings: Ab
+        members: sx,
+        settings: kx
       })
-    })), (0, fb.l)(Sb.O, (bb => {
-      const Lb = (0, rb.g)(Sb.O, bb);
-      if (void 0 !== Lb) {
+    })), (0, fx.o)(bx.O, (xx => {
+      const px = (0, Fx.e)(bx.O, xx);
+      if (void 0 !== px) {
         for (const {
-            CV: bb,
-            qV: Qb,
-            uV: Yb
+            jP: xx,
+            RP: gx,
+            AP: Zx
           }
-          of Lb) Ab[bb] = {
-          ...Ab[bb],
-          [Qb]: Yb
+          of px) kx[xx] = {
+          ...kx[xx],
+          [gx]: Zx
         };
-        Gb({
+        Nx({
           kind: "cosmetics",
-          updates: Lb
+          updates: px
         })
       }
-    })), (0, fb.f)((() => {
-      mb.clear(), Ab = {}, Vb.c.clear(), Gb({
+    })), (0, fx.h)((() => {
+      zx.clear(), kx = {}, Px.b.clear(), Nx({
         kind: "reset",
         resume: !1
       })
-    })), (0, fb.h)((() => {
-      mb.clear(), Gb({
+    })), (0, fx.k)((() => {
+      zx.clear(), Nx({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  42688: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb
+  42741: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Zx
     });
-    class Yb {
+    class Zx {
       constructor() {
         this.members = new Map
       }
-      apply(bb) {
-        const Lb = {
+      apply(xx) {
+        const px = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Yb of bb.zH) {
-          let bb = this.members.get(Yb.PH);
-          if (bb || (bb = {
+        for (const Zx of xx.XU) {
+          let xx = this.members.get(Zx.yU);
+          if (xx || (xx = {
               name: null,
               settings: {}
-            }, this.members.set(Yb.PH, bb), Lb.added.push(Yb.PH)), null !== Yb.gH && (bb.name = Yb.gH), null !== Yb.JH || Yb.eH.length > 0) {
-            const Qb = null === Yb.JH ? {} : JSON.parse(Yb.JH);
-            Object.assign(bb.settings, Qb);
-            for (const Lb of Yb.eH) delete bb.settings[Lb], Qb[Lb] = void 0;
-            Lb.settingChanges.push({
-              playerId: Yb.PH,
-              settings: Qb
+            }, this.members.set(Zx.yU, xx), px.added.push(Zx.yU)), null !== Zx.DU && (xx.name = Zx.DU), null !== Zx.JU || Zx.QU.length > 0) {
+            const gx = null === Zx.JU ? {} : JSON.parse(Zx.JU);
+            Object.assign(xx.settings, gx);
+            for (const px of Zx.QU) delete xx.settings[px], gx[px] = void 0;
+            px.settingChanges.push({
+              playerId: Zx.yU,
+              settings: gx
             })
           }
         }
-        for (const Yb of bb.KH) {
-          const bb = this.members.get(Yb);
-          var Qb;
-          if (bb) this.members.delete(Yb), Lb.removed.push({
-            playerId: Yb,
-            name: null !== (Qb = bb.name) && void 0 !== Qb ? Qb : void 0
+        for (const Zx of xx.KU) {
+          const xx = this.members.get(Zx);
+          var gx;
+          if (xx) this.members.delete(Zx), px.removed.push({
+            playerId: Zx,
+            name: null !== (gx = xx.name) && void 0 !== gx ? gx : void 0
           })
         }
-        return Lb
+        return px
       }
-      has(bb) {
-        return this.members.has(bb)
+      has(xx) {
+        return this.members.has(xx)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(bb) {
-        var Lb, Qb;
-        return null !== (Lb = null === (Qb = this.members.get(bb)) || void 0 === Qb ? void 0 : Qb.name) && void 0 !== Lb ? Lb : void 0
+      getName(xx) {
+        var px, gx;
+        return null !== (px = null === (gx = this.members.get(xx)) || void 0 === gx ? void 0 : gx.name) && void 0 !== px ? px : void 0
       }
-      getSettings(bb) {
-        var Lb;
-        return null === (Lb = this.members.get(bb)) || void 0 === Lb ? void 0 : Lb.settings
+      getSettings(xx) {
+        var px;
+        return null === (px = this.members.get(xx)) || void 0 === px ? void 0 : px.settings
       }
-      getSetting(bb, Lb) {
-        var Qb;
-        return null === (Qb = this.members.get(bb)) || void 0 === Qb ? void 0 : Qb.settings[Lb]
+      getSetting(xx, px) {
+        var gx;
+        return null === (gx = this.members.get(xx)) || void 0 === gx ? void 0 : gx.settings[px]
       }
       clear() {
         this.members.clear()
@@ -172,4 +172,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

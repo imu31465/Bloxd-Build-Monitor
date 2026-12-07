@@ -1,158 +1,158 @@
 export const id = 102;
 export const ids = [102];
 export const modules = {
-  8771: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      AdinPlaySdkAdaptor: () => Fb
+  8810: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      AdinPlaySdkAdaptor: () => sx
     });
-    var Yb = Qb(1669),
-      Vb = Qb(1452),
-      Hb = Qb(907),
-      Sb = Qb(5003),
-      rb = Qb(5012);
+    var Zx = gx(1622),
+      Px = gx(1412),
+      Ux = gx(917),
+      bx = gx(5011),
+      Fx = gx(5014);
 
-    function fb(bb) {
-      let Lb = 0;
-      bb("addEventListener", 2, ((bb, Qb) => {
-        if (!Qb) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
-        !1 === bb.gdprApplies && (0, Sb.noteNoGdprChoiceComing)();
-        const Yb = function(bb) {
-          const Lb = "useractioncomplete" === bb.eventStatus || "tcloaded" === bb.eventStatus && !!bb.tcString;
-          return bb.gdprApplies && Lb ? rb.c.every((Lb => !0 === bb.purpose.consents[Lb])) : null
-        }(bb);
-        if (null === Yb) return;
-        const Vb = ++Lb;
-        if (!Yb) return void(0, Sb.updateAnalyticsConsent)(!1);
-        const Hb = window.__tcfapi;
-        Hb ? Hb("getNonIABVendorConsents", 2, ((bb, Qb) => {
-          var Yb;
-          Vb === Lb && (0, Sb.updateAnalyticsConsent)(Qb && !0 === (null === (Yb = bb.nonIabVendorConsents) || void 0 === Yb ? void 0 : Yb[5]))
+    function fx(xx) {
+      let px = 0;
+      xx("addEventListener", 2, ((xx, gx) => {
+        if (!gx) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === xx.gdprApplies && (0, bx.noteNoGdprChoiceComing)();
+        const Zx = function(xx) {
+          const px = "useractioncomplete" === xx.eventStatus || "tcloaded" === xx.eventStatus && !!xx.tcString;
+          return xx.gdprApplies && px ? Fx.c.every((px => !0 === xx.purpose.consents[px])) : null
+        }(xx);
+        if (null === Zx) return;
+        const Px = ++px;
+        if (!Zx) return void(0, bx.updateAnalyticsConsent)(!1);
+        const Ux = window.__tcfapi;
+        Ux ? Ux("getNonIABVendorConsents", 2, ((xx, gx) => {
+          var Zx;
+          Px === px && (0, bx.updateAnalyticsConsent)(gx && !0 === (null === (Zx = xx.nonIabVendorConsents) || void 0 === Zx ? void 0 : Zx[5]))
         })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-    var mb = Qb(6692);
-    const Ab = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
-    class Fb extends Yb.e {
+    var zx = gx(6699);
+    const kx = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
+    class sx extends Zx.d {
       constructor() {
-        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = Ab
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = kx
       }
       static async setup() {
-        return (0, Hb.canonicaliseZonesWhenIdle)(Ab), (0, Sb.setUpGtag)({
+        return (0, Ux.canonicaliseZonesWhenIdle)(kx), (0, bx.setUpGtag)({
             tcfCmp: !0
-          }), await (0, Vb.b)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          }), await (0, Px.b)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
           function() {
-            if (window.__tcfapi) return void fb(window.__tcfapi);
-            let bb = 0;
-            const Lb = window.setInterval((() => {
-              bb++;
-              const Qb = window.__tcfapi;
-              Qb ? (window.clearInterval(Lb), fb(Qb)) : bb >= 150 && window.clearInterval(Lb)
+            if (window.__tcfapi) return void fx(window.__tcfapi);
+            let xx = 0;
+            const px = window.setInterval((() => {
+              xx++;
+              const gx = window.__tcfapi;
+              gx ? (window.clearInterval(px), fx(gx)) : xx >= 150 && window.clearInterval(px)
             }), 200)
-          }(), new Fb
+          }(), new sx
       }
-      playRewarded(bb, Lb) {
+      playRewarded(xx, px) {
         if ("undefined" !== typeof window.aiptag.adplayer) {
           console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
-          const Qb = "video_reward";
+          const gx = "video_reward";
           window.aiptag.cmd.player.push((function() {
             window.aiptag.adplayer.startPreRoll({
-              alias: Qb
+              alias: gx
             })
-          })), window.adStartSoPause(bb, {
-            onFailCb: Lb
+          })), window.adStartSoPause(xx, {
+            onFailCb: px
           })
-        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), Lb()
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), px()
       }
-      playVideoAd(bb, Lb) {
-        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (Lb ? ` (alias: ${Lb})` : "")), window.aiptag.cmd.player.push((function() {
+      playVideoAd(xx, px) {
+        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (px ? ` (alias: ${px})` : "")), window.aiptag.cmd.player.push((function() {
           window.aiptag.adplayer.startPreRoll({
-            alias: Lb
+            alias: px
           })
-        })), window.adStartSoPause(bb)) : (bb(), console.error("AIP ad lib not loaded, no ad playing"))
+        })), window.adStartSoPause(xx)) : (xx(), console.error("AIP ad lib not loaded, no ad playing"))
       }
-      whenVideoAdShows(bb) {
-        return (0, mb.c)(bb)
+      whenVideoAdShows(xx) {
+        return (0, zx.e)(xx)
       }
       willRequestBanner() {
         return "undefined" !== typeof window.aiptag.adplayer
       }
-      renderBanner(bb) {
+      renderBanner(xx) {
         if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          divId: Lb,
-          alias: Qb
-        } = bb;
+          divId: px,
+          alias: gx
+        } = xx;
         window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.display({
-            adUnitName: Lb,
-            alias: Qb
+            adUnitName: px,
+            alias: gx
           })
-        })), console.log("AD: Requested aip banner", document.getElementById(bb.divId), Qb ? `(alias: ${Qb})` : "")
+        })), console.log("AD: Requested aip banner", document.getElementById(xx.divId), gx ? `(alias: ${gx})` : "")
       }
-      clearBanner(bb) {
+      clearBanner(xx) {
         "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.destroy(bb.divId)
-        })), console.log(`AD: Clearing aip banner ad ${bb.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+          window.aipDisplayTag.destroy(xx.divId)
+        })), console.log(`AD: Clearing aip banner ad ${xx.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      setBannerAutoRefreshEnabled(bb, Lb) {
+      setBannerAutoRefreshEnabled(xx, px) {
         window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.setAutoRefresh(bb.divId, Lb)
+          window.aipDisplayTag.setAutoRefresh(xx.divId, px)
         }))
       }
       newPageSession() {
         console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
-          window.__VM.push((function(bb, Lb) {
-            Lb.Instances.pageManager.newPageSession(!1)
+          window.__VM.push((function(xx, px) {
+            px.Instances.pageManager.newPageSession(!1)
           }))
         }))
       }
     }
   },
-  6692: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => wb,
-      f: () => Yb
+  6699: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => ax,
+      i: () => Zx
     });
-    const Yb = "preroll",
-      Vb = "PrerollWaiting",
-      Hb = 1e4,
-      Sb = /click the play icon/i,
-      rb = 200;
-    let fb = 0;
+    const Zx = "preroll",
+      Px = "PrerollWaiting",
+      Ux = 1e4,
+      bx = /click the play icon/i,
+      Fx = 200;
+    let fx = 0;
 
-    function mb(bb) {
-      const Lb = [...bb.querySelectorAll("video")];
-      for (const Qb of bb.querySelectorAll("iframe")) {
-        let bb = null;
+    function zx(xx) {
+      const px = [...xx.querySelectorAll("video")];
+      for (const gx of xx.querySelectorAll("iframe")) {
+        let xx = null;
         try {
-          bb = Qb.contentDocument
+          xx = gx.contentDocument
         } catch {}
-        null !== bb && Lb.push(...mb(bb))
+        null !== xx && px.push(...zx(xx))
       }
-      return Lb
+      return px
     }
 
-    function Ab(bb) {
-      return bb.clientWidth > 1 && bb.clientHeight > 1
+    function kx(xx) {
+      return xx.clientWidth > 1 && xx.clientHeight > 1
     }
 
-    function Fb(bb) {
-      return !bb.paused && bb.currentTime > 0
+    function sx(xx) {
+      return !xx.paused && xx.currentTime > 0
     }
 
-    function wb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hb;
-      const Qb = document.getElementById(Yb);
-      if (null === Qb) return bb(), () => {};
-      let wb = !1;
-      const Xb = Lb => {
-          wb || (wb = !0, clearInterval(zb), clearTimeout(Pb), xb.disconnect(), kb.clear(), lb.abort(), fb--, 0 === fb && Qb.classList.remove(Vb), Lb && bb())
+    function ax(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ux;
+      const gx = document.getElementById(Zx);
+      if (null === gx) return xx(), () => {};
+      let ax = !1;
+      const wx = px => {
+          ax || (ax = !0, clearInterval(nx), clearTimeout(ox), hx.disconnect(), Ix.clear(), dx.abort(), fx--, 0 === fx && gx.classList.remove(Px), px && xx())
         },
-        Gb = new WeakSet,
-        Tb = new WeakSet,
-        kb = new Set,
-        ib = bb => {
-          xb.observe(bb, {
+        Nx = new WeakSet,
+        lx = new WeakSet,
+        Ix = new Set,
+        cx = xx => {
+          hx.observe(xx, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -160,57 +160,57 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        ab = new WeakSet,
-        lb = new AbortController,
-        Nb = bb => {
-          if (wb) return;
-          ab.has(bb) || (ab.add(bb), bb.addEventListener("load", (() => {
-            Nb(bb)
+        vx = new WeakSet,
+        dx = new AbortController,
+        Yx = xx => {
+          if (ax) return;
+          vx.has(xx) || (vx.add(xx), xx.addEventListener("load", (() => {
+            Yx(xx)
           }), {
-            signal: lb.signal
+            signal: dx.signal
           }));
-          let Lb = null;
+          let px = null;
           try {
-            Lb = bb.contentDocument
+            px = xx.contentDocument
           } catch {}
-          if (null !== Lb && !kb.has(Lb)) {
-            kb.add(Lb), ib(Lb);
-            for (const bb of Lb.querySelectorAll("iframe")) Nb(bb)
+          if (null !== px && !Ix.has(px)) {
+            Ix.add(px), cx(px);
+            for (const xx of px.querySelectorAll("iframe")) Yx(xx)
           }
         },
-        sb = bb => {
-          let Lb = !1;
-          for (const Vb of bb) {
-            var Qb;
-            "characterData" === Vb.type && Sb.test(null !== (Qb = Vb.target.textContent) && void 0 !== Qb ? Qb : "") && (Lb = !0), "attributes" === Vb.type && (null === Vb.oldValue || Vb.target.hasAttribute("autoplay") || Gb.add(Vb.target));
-            for (const bb of Vb.addedNodes) {
-              var Yb;
-              if (Sb.test(null !== (Yb = bb.textContent) && void 0 !== Yb ? Yb : "") && (Lb = !0), "IFRAME" === bb.nodeName) Nb(bb);
-              else if (bb.nodeType === Node.ELEMENT_NODE)
-                for (const Lb of bb.querySelectorAll("iframe")) Nb(Lb)
+        qx = xx => {
+          let px = !1;
+          for (const Px of xx) {
+            var gx;
+            "characterData" === Px.type && bx.test(null !== (gx = Px.target.textContent) && void 0 !== gx ? gx : "") && (px = !0), "attributes" === Px.type && (null === Px.oldValue || Px.target.hasAttribute("autoplay") || Nx.add(Px.target));
+            for (const xx of Px.addedNodes) {
+              var Zx;
+              if (bx.test(null !== (Zx = xx.textContent) && void 0 !== Zx ? Zx : "") && (px = !0), "IFRAME" === xx.nodeName) Yx(xx);
+              else if (xx.nodeType === Node.ELEMENT_NODE)
+                for (const px of xx.querySelectorAll("iframe")) Yx(px)
             }
           }
-          Lb && Xb(!0)
+          px && wx(!0)
         },
-        xb = new MutationObserver(sb);
-      ib(Qb);
-      for (const Yb of Qb.querySelectorAll("iframe")) Nb(Yb);
-      fb++, Qb.classList.add(Vb);
-      const zb = setInterval((() => {
-          if (sb(xb.takeRecords()), !wb) {
-            for (const bb of Qb.querySelectorAll("iframe")) Nb(bb);
-            for (const bb of mb(Qb))
-              if (bb.autoplay ? Tb.add(bb) : Tb.has(bb) && Gb.add(bb), Ab(bb) && (Fb(bb) || Gb.has(bb) && !bb.autoplay)) return void Xb(!0)
+        hx = new MutationObserver(qx);
+      cx(gx);
+      for (const Zx of gx.querySelectorAll("iframe")) Yx(Zx);
+      fx++, gx.classList.add(Px);
+      const nx = setInterval((() => {
+          if (qx(hx.takeRecords()), !ax) {
+            for (const xx of gx.querySelectorAll("iframe")) Yx(xx);
+            for (const xx of zx(gx))
+              if (xx.autoplay ? lx.add(xx) : lx.has(xx) && Nx.add(xx), kx(xx) && (sx(xx) || Nx.has(xx) && !xx.autoplay)) return void wx(!0)
           }
-        }), rb),
-        Pb = setTimeout((() => {
-          console.warn(`AD: no ad video played in #preroll within ${Lb/1e3}s, letting it take clicks`), Xb(!0)
-        }), Lb);
+        }), Fx),
+        ox = setTimeout((() => {
+          console.warn(`AD: no ad video played in #preroll within ${px/1e3}s, letting it take clicks`), wx(!0)
+        }), px);
       return () => {
-        Xb(!1)
+        wx(!1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

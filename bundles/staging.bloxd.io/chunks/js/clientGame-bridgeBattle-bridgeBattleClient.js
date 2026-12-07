@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  43055: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => Yb
+  43103: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => Zx
     });
-    const Yb = function(bb, Lb, Qb) {
-      let Yb;
+    const Zx = function(xx, px, gx) {
+      let Zx;
       return {
-        onCreate: bb => {
-          Yb = bb
+        onCreate: xx => {
+          Zx = xx
         },
-        onPlayerAltAction: (bb, Lb, Qb, Vb, Hb, Sb) => {
-          Sb && "Mesh" === Yb.getEntityType(Sb) && ("Permanent Upgrades" === Yb.getEntityName(Sb) ? Yb.openShop(bb, !1, "Upgrades") : "Items" === Yb.getEntityName(Sb) ? Yb.openShop(bb, !1, "Items") : "Prestige" === Yb.getEntityName(Sb) && Yb.openShop(bb, !1, "Prestige"))
+        onPlayerAltAction: (xx, px, gx, Px, Ux, bx) => {
+          bx && "Mesh" === Zx.getEntityType(bx) && ("Permanent Upgrades" === Zx.getEntityName(bx) ? Zx.openShop(xx, !1, "Upgrades") : "Items" === Zx.getEntityName(bx) ? Zx.openShop(xx, !1, "Items") : "Prestige" === Zx.getEntityName(bx) && Zx.openShop(xx, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

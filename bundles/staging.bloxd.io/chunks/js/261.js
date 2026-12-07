@@ -1,14 +1,14 @@
 export const id = 261;
 export const ids = [261];
 export const modules = {
-  37050: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => ob,
-      e: () => Mb,
-      h: () => pb
+  37152: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Xx,
+      d: () => ex,
+      f: () => Bx
     });
-    var Yb = Qb(37058);
-    const Vb = {
+    var Zx = gx(37161);
+    const Px = {
         fileBytes: 4194304,
         vertices: 65535,
         indices: 196608,
@@ -20,7 +20,7 @@ export const modules = {
         images: 8,
         imageSide: 1024
       },
-      Hb = {
+      Ux = {
         items: 1024,
         perFile: 1024,
         surfaces: 256,
@@ -28,373 +28,373 @@ export const modules = {
         bounds: 16,
         attributeMembers: 32
       },
-      Sb = 1048576,
-      rb = "is not a binary glTF 2.0 file",
-      fb = "loads data from outside the file",
-      mb = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      Ab = {
+      bx = 1048576,
+      Fx = "is not a binary glTF 2.0 file",
+      fx = "loads data from outside the file",
+      zx = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      kx = {
         POSITION: "VEC3",
         NORMAL: "VEC3",
         TEXCOORD_0: "VEC2",
         COLOR_0: "VEC4"
       },
-      Fb = {
+      sx = {
         type: "VEC2",
         componentTypes: [5126, 5121, 5123]
       },
-      wb = {
+      ax = {
         TANGENT: {
           type: "VEC4",
           componentTypes: [5126]
         },
-        TEXCOORD_1: Fb,
-        TEXCOORD_2: Fb,
-        TEXCOORD_3: Fb,
-        TEXCOORD_4: Fb,
-        TEXCOORD_5: Fb
+        TEXCOORD_1: sx,
+        TEXCOORD_2: sx,
+        TEXCOORD_3: sx,
+        TEXCOORD_4: sx,
+        TEXCOORD_5: sx
       },
-      Xb = new Set(Yb.l.map((bb => {
-        let [Lb] = bb;
-        return Lb
+      wx = new Set(Zx.f.map((xx => {
+        let [px] = xx;
+        return px
       }))),
-      Gb = {
+      Nx = {
         1: "line",
         2: "line loop",
         3: "line strip",
         5: "triangle strip",
         6: "triangle fan"
       },
-      Tb = 5126;
+      lx = 5126;
 
-    function kb(bb) {
-      return bb.toLocaleString("en-US")
+    function Ix(xx) {
+      return xx.toLocaleString("en-US")
     }
 
-    function ib(bb, Lb, Qb) {
-      return bb > Lb ? `has ${kb(bb)} ${Qb} (the limit is ${kb(Lb)})` : null
+    function cx(xx, px, gx) {
+      return xx > px ? `has ${Ix(xx)} ${gx} (the limit is ${Ix(px)})` : null
     }
 
-    function ab(bb, Lb) {
-      return Number.isInteger(bb) && bb >= 0 && bb < (null !== Lb && void 0 !== Lb ? Lb : 0)
+    function vx(xx, px) {
+      return Number.isInteger(xx) && xx >= 0 && xx < (null !== px && void 0 !== px ? px : 0)
     }
 
-    function lb(bb) {
-      return Number.isInteger(bb) && bb >= 0
+    function dx(xx) {
+      return Number.isInteger(xx) && xx >= 0
     }
 
-    function Nb(bb, Lb) {
-      return void 0 !== bb && (!Array.isArray(bb) || bb.length > Lb)
+    function Yx(xx, px) {
+      return void 0 !== xx && (!Array.isArray(xx) || xx.length > px)
     }
 
-    function sb(bb, Lb) {
-      return "object" === typeof bb && null !== bb && Object.keys(bb).length > Lb
+    function qx(xx, px) {
+      return "object" === typeof xx && null !== xx && Object.keys(xx).length > px
     }
 
-    function xb(bb) {
-      var Lb;
-      return `${bb.normalized?"normalized ":""}${null!==(Lb=Yb.h[bb.componentType])&&void 0!==Lb?Lb:bb.componentType} ${bb.type}`
+    function hx(xx) {
+      var px;
+      return `${xx.normalized?"normalized ":""}${null!==(px=Zx.e[xx.componentType])&&void 0!==px?px:xx.componentType} ${xx.type}`
     }
 
-    function zb(bb) {
-      const Lb = Lb => {
-        var Qb;
-        return null !== (Qb = bb[Lb]) && void 0 !== Qb ? Qb : -1
+    function nx(xx) {
+      const px = px => {
+        var gx;
+        return null !== (gx = xx[px]) && void 0 !== gx ? gx : -1
       };
-      return 255 === Lb(0) && 216 === Lb(1) ? "JPEG" : 82 === Lb(0) && 73 === Lb(1) && 87 === Lb(8) && 69 === Lb(9) ? "WebP" : 171 === Lb(0) && 75 === Lb(1) && 84 === Lb(2) && 88 === Lb(3) ? "KTX2" : "non-PNG"
+      return 255 === px(0) && 216 === px(1) ? "JPEG" : 82 === px(0) && 73 === px(1) && 87 === px(8) && 69 === px(9) ? "WebP" : 171 === px(0) && 75 === px(1) && 84 === px(2) && 88 === px(3) ? "KTX2" : "non-PNG"
     }
 
-    function Pb(bb) {
-      return bb.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((Lb, Qb) => bb[Qb] === Lb)) && 73 === bb[12] && 72 === bb[13] && 68 === bb[14] && 82 === bb[15]
+    function ox(xx) {
+      return xx.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((px, gx) => xx[gx] === px)) && 73 === xx[12] && 72 === xx[13] && 68 === xx[14] && 82 === xx[15]
     }
 
-    function gb(bb) {
-      return /^[aeiou]/i.test(bb) ? `an ${bb}` : `a ${bb}`
+    function Lx(xx) {
+      return /^[aeiou]/i.test(xx) ? `an ${xx}` : `a ${xx}`
     }
 
-    function Jb(bb) {
-      const Lb = bb.byteStride;
-      return void 0 === Lb || Number.isInteger(Lb) && Lb >= 4 && Lb <= 252 && Lb % 4 === 0
+    function Tx(xx) {
+      const px = xx.byteStride;
+      return void 0 === px || Number.isInteger(px) && px >= 4 && px <= 252 && px % 4 === 0
     }
 
-    function eb(bb, Lb, Qb) {
-      var Yb, Vb;
-      const Hb = null === (Yb = bb.bufferViews) || void 0 === Yb ? void 0 : Yb[Qb];
-      if (!Hb || !Lb || 0 !== Hb.buffer) return null;
-      const Sb = null !== (Vb = Hb.byteOffset) && void 0 !== Vb ? Vb : 0;
-      return !lb(Sb) || !lb(Hb.byteLength) || Sb + Hb.byteLength > Lb.byteLength ? null : Lb.subarray(Sb, Sb + Hb.byteLength)
+    function Cx(xx, px, gx) {
+      var Zx, Px;
+      const Ux = null === (Zx = xx.bufferViews) || void 0 === Zx ? void 0 : Zx[gx];
+      if (!Ux || !px || 0 !== Ux.buffer) return null;
+      const bx = null !== (Px = Ux.byteOffset) && void 0 !== Px ? Px : 0;
+      return !dx(bx) || !dx(Ux.byteLength) || bx + Ux.byteLength > px.byteLength ? null : px.subarray(bx, bx + Ux.byteLength)
     }
 
-    function Kb(bb, Lb) {
-      var Qb, Vb, Hb;
-      const Sb = Yb.q[Lb.type],
-        rb = Yb.d[Lb.componentType];
-      if (!Sb || !rb || !Number.isInteger(Lb.count) || Lb.count < 0) return !1;
-      if (void 0 === Lb.bufferView) return !0;
-      const fb = null === (Qb = bb.bufferViews) || void 0 === Qb ? void 0 : Qb[Lb.bufferView],
-        mb = null !== (Vb = Lb.byteOffset) && void 0 !== Vb ? Vb : 0;
-      if (!fb || !lb(mb) || mb % rb !== 0) return !1;
-      const Ab = Sb * rb,
-        Fb = null !== (Hb = fb.byteStride) && void 0 !== Hb ? Hb : Ab;
-      if (Fb < Ab) return !1;
-      return (0 === Lb.count ? 0 : mb + Fb * (Lb.count - 1) + Ab) <= fb.byteLength
+    function Hx(xx, px) {
+      var gx, Px, Ux;
+      const bx = Zx.n[px.type],
+        Fx = Zx.d[px.componentType];
+      if (!bx || !Fx || !Number.isInteger(px.count) || px.count < 0) return !1;
+      if (void 0 === px.bufferView) return !0;
+      const fx = null === (gx = xx.bufferViews) || void 0 === gx ? void 0 : gx[px.bufferView],
+        zx = null !== (Px = px.byteOffset) && void 0 !== Px ? Px : 0;
+      if (!fx || !dx(zx) || zx % Fx !== 0) return !1;
+      const kx = bx * Fx,
+        sx = null !== (Ux = fx.byteStride) && void 0 !== Ux ? Ux : kx;
+      if (sx < kx) return !1;
+      return (0 === px.count ? 0 : zx + sx * (px.count - 1) + kx) <= fx.byteLength
     }
 
-    function pb(bb) {
-      return bb > Vb.fileBytes ? `is ${(bb/Sb).toFixed(1)} MiB (the limit is ${Vb.fileBytes/Sb} MiB)` : null
+    function Bx(xx) {
+      return xx > Px.fileBytes ? `is ${(xx/bx).toFixed(1)} MiB (the limit is ${Px.fileBytes/bx} MiB)` : null
     }
 
-    function Mb(bb, Lb) {
+    function ex(xx, px) {
       try {
-        return function(bb, Lb) {
-          var Qb, Sb, Fb, kb, lb, pb, Mb, ob, jb, Ib, Eb, Ob, Bb, hb, tb, Cb, qb;
-          const ub = Array.isArray(bb.extensionsUsed) && bb.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(bb, Lb) {
-              var Qb, Yb;
+        return function(xx, px) {
+          var gx, bx, sx, Ix, dx, Bx, ex, Xx, yx, Dx, Jx, Qx, Kx, Wx, tx, Ox, Vx;
+          const Mx = Array.isArray(xx.extensionsUsed) && xx.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(xx, px) {
+              var gx, Zx;
               const {
-                items: Vb,
-                perFile: Sb,
-                surfaces: rb,
-                few: fb,
-                bounds: mb,
-                attributeMembers: Ab
-              } = Hb;
-              if (Nb(bb.extensionsRequired, fb) || Nb(bb.animations, 1 / 0) || Nb(bb.skins, 1 / 0)) return !0;
-              if (null !== (Qb = bb.animations) && void 0 !== Qb && Qb.length || null !== (Yb = bb.skins) && void 0 !== Yb && Yb.length) return !1;
+                items: Px,
+                perFile: bx,
+                surfaces: Fx,
+                few: fx,
+                bounds: zx,
+                attributeMembers: kx
+              } = Ux;
+              if (Yx(xx.extensionsRequired, fx) || Yx(xx.animations, 1 / 0) || Yx(xx.skins, 1 / 0)) return !0;
+              if (null !== (gx = xx.animations) && void 0 !== gx && gx.length || null !== (Zx = xx.skins) && void 0 !== Zx && Zx.length) return !1;
               if ([
-                  [bb.buffers, fb],
-                  [bb.scenes, fb],
-                  [bb.bufferViews, Vb],
-                  [bb.accessors, Vb],
-                  [bb.nodes, Vb],
-                  [bb.meshes, Vb],
-                  [bb.materials, rb],
-                  [bb.textures, rb],
-                  [bb.samplers, rb],
-                  [bb.images, rb]
-                ].some((bb => {
-                  let [Lb, Qb] = bb;
-                  return Nb(Lb, Qb)
+                  [xx.buffers, fx],
+                  [xx.scenes, fx],
+                  [xx.bufferViews, Px],
+                  [xx.accessors, Px],
+                  [xx.nodes, Px],
+                  [xx.meshes, Px],
+                  [xx.materials, Fx],
+                  [xx.textures, Fx],
+                  [xx.samplers, Fx],
+                  [xx.images, Fx]
+                ].some((xx => {
+                  let [px, gx] = xx;
+                  return Yx(px, gx)
                 }))) return !0;
-              for (const Hb of null !== (Fb = bb.accessors) && void 0 !== Fb ? Fb : []) {
-                var Fb, wb, Xb;
-                if (Number.isInteger(Hb.count) && (!Number.isSafeInteger(Hb.count) || Object.is(Hb.count, -0)) || Nb(null !== (wb = Hb.min) && void 0 !== wb ? wb : void 0, mb) || Nb(null !== (Xb = Hb.max) && void 0 !== Xb ? Xb : void 0, mb)) return !0
+              for (const Ux of null !== (sx = xx.accessors) && void 0 !== sx ? sx : []) {
+                var sx, ax, wx;
+                if (Number.isInteger(Ux.count) && (!Number.isSafeInteger(Ux.count) || Object.is(Ux.count, -0)) || Yx(null !== (ax = Ux.min) && void 0 !== ax ? ax : void 0, zx) || Yx(null !== (wx = Ux.max) && void 0 !== wx ? wx : void 0, zx)) return !0
               }
-              for (const Hb of null !== (Gb = bb.scenes) && void 0 !== Gb ? Gb : []) {
-                var Gb;
-                if (Nb(Hb.nodes, Vb)) return !0
+              for (const Ux of null !== (Nx = xx.scenes) && void 0 !== Nx ? Nx : []) {
+                var Nx;
+                if (Yx(Ux.nodes, Px)) return !0
               }
-              let Tb = 0;
-              for (const Hb of null !== (kb = bb.nodes) && void 0 !== kb ? kb : []) {
-                var kb, ib, ab;
-                if (Nb(Hb.children, Sb)) return !0;
-                Tb += null !== (ib = null === (ab = Hb.children) || void 0 === ab ? void 0 : ab.length) && void 0 !== ib ? ib : 0
+              let lx = 0;
+              for (const Ux of null !== (Ix = xx.nodes) && void 0 !== Ix ? Ix : []) {
+                var Ix, cx, vx;
+                if (Yx(Ux.children, bx)) return !0;
+                lx += null !== (cx = null === (vx = Ux.children) || void 0 === vx ? void 0 : vx.length) && void 0 !== cx ? cx : 0
               }
-              if (Tb > Sb) return !0;
-              let lb = 0;
-              for (const Hb of null !== (xb = bb.meshes) && void 0 !== xb ? xb : []) {
-                var xb;
-                if (!Array.isArray(Hb.primitives)) return !0;
-                if (lb += Hb.primitives.length, lb > Sb) return !0;
-                for (const bb of Hb.primitives) {
-                  var zb;
-                  const Qb = Lb ? null === (zb = bb.extensions) || void 0 === zb ? void 0 : zb.KHR_draco_mesh_compression : void 0;
-                  if (sb(bb.attributes, Ab) || sb(null === Qb || void 0 === Qb ? void 0 : Qb.attributes, Ab)) return !0
+              if (lx > bx) return !0;
+              let dx = 0;
+              for (const Ux of null !== (hx = xx.meshes) && void 0 !== hx ? hx : []) {
+                var hx;
+                if (!Array.isArray(Ux.primitives)) return !0;
+                if (dx += Ux.primitives.length, dx > bx) return !0;
+                for (const xx of Ux.primitives) {
+                  var nx;
+                  const gx = px ? null === (nx = xx.extensions) || void 0 === nx ? void 0 : nx.KHR_draco_mesh_compression : void 0;
+                  if (qx(xx.attributes, kx) || qx(null === gx || void 0 === gx ? void 0 : gx.attributes, kx)) return !0
                 }
               }
               return !1
-            }(bb, ub)) return rb;
-          const cb = null === (Qb = bb.asset) || void 0 === Qb ? void 0 : Qb.version;
-          if ("string" !== typeof cb || !/^2\.\d+/.test(cb)) return `uses glTF version ${null!==cb&&void 0!==cb?cb:"(none)"}`;
-          const yb = null === (Sb = bb.asset) || void 0 === Sb ? void 0 : Sb.minVersion;
-          if (void 0 !== yb && "2.0" !== yb) return `uses glTF version ${yb}`;
-          for (const Yb of null !== (Wb = bb.extensionsRequired) && void 0 !== Wb ? Wb : []) {
-            var Wb;
-            if (!mb.has(Yb)) return `requires the glTF extension ${Yb}`
+            }(xx, Mx)) return Fx;
+          const Gx = null === (gx = xx.asset) || void 0 === gx ? void 0 : gx.version;
+          if ("string" !== typeof Gx || !/^2\.\d+/.test(Gx)) return `uses glTF version ${null!==Gx&&void 0!==Gx?Gx:"(none)"}`;
+          const Sx = null === (bx = xx.asset) || void 0 === bx ? void 0 : bx.minVersion;
+          if (void 0 !== Sx && "2.0" !== Sx) return `uses glTF version ${Sx}`;
+          for (const Zx of null !== (ux = xx.extensionsRequired) && void 0 !== ux ? ux : []) {
+            var ux;
+            if (!zx.has(Zx)) return `requires the glTF extension ${Zx}`
           }
-          if (null !== (Fb = bb.animations) && void 0 !== Fb && Fb.length) return "has animations";
-          if (null !== (kb = bb.skins) && void 0 !== kb && kb.length) return "uses skins";
-          const Db = null !== (lb = bb.buffers) && void 0 !== lb ? lb : [];
-          for (const [Yb, Vb] of Db.entries()) {
-            if (void 0 !== Vb.uri) return fb;
-            if (Yb > 0 || !Lb) return rb
+          if (null !== (sx = xx.animations) && void 0 !== sx && sx.length) return "has animations";
+          if (null !== (Ix = xx.skins) && void 0 !== Ix && Ix.length) return "uses skins";
+          const ix = null !== (dx = xx.buffers) && void 0 !== dx ? dx : [];
+          for (const [Zx, Px] of ix.entries()) {
+            if (void 0 !== Px.uri) return fx;
+            if (Zx > 0 || !px) return Fx
           }
-          for (const [Yb, Vb] of(null !== (Ub = bb.bufferViews) && void 0 !== Ub ? Ub : []).entries()) {
-            var Ub;
-            if (!eb(bb, Lb, Yb) || !Jb(Vb)) return rb
+          for (const [Zx, Px] of(null !== (rx = xx.bufferViews) && void 0 !== rx ? rx : []).entries()) {
+            var rx;
+            if (!Cx(xx, px, Zx) || !Tx(Px)) return Fx
           }
-          const Zb = null !== (pb = bb.accessors) && void 0 !== pb ? pb : [];
-          for (const Yb of Zb) {
-            if (void 0 !== Yb.sparse) return "uses sparse accessors";
-            const Lb = Number.isInteger(Yb.count) ? ib(Yb.count, Vb.accessorElements, "elements in an accessor") : null;
-            if (Lb) return Lb;
-            if (!Kb(bb, Yb)) return rb
+          const mx = null !== (Bx = xx.accessors) && void 0 !== Bx ? Bx : [];
+          for (const Zx of mx) {
+            if (void 0 !== Zx.sparse) return "uses sparse accessors";
+            const px = Number.isInteger(Zx.count) ? cx(Zx.count, Px.accessorElements, "elements in an accessor") : null;
+            if (px) return px;
+            if (!Hx(xx, Zx)) return Fx
           }
-          const nb = null !== (Mb = bb.scenes) && void 0 !== Mb ? Mb : [];
-          if (1 !== nb.length) return `has ${nb.length} scenes`;
-          const vb = (0, Yb.C)(bb);
-          if (void 0 !== vb && 0 !== vb) return rb;
-          const Rb = null !== (ob = bb.nodes) && void 0 !== ob ? ob : [],
-            db = null !== (jb = bb.meshes) && void 0 !== jb ? jb : [],
-            bL = null !== (Ib = bb.materials) && void 0 !== Ib ? Ib : [],
-            LL = null !== (Eb = bb.textures) && void 0 !== Eb ? Eb : [],
-            QL = null !== (Ob = bb.images) && void 0 !== Ob ? Ob : [],
-            YL = null !== (Bb = null !== (hb = null !== (tb = ib(Rb.length, Vb.nodes, "nodes")) && void 0 !== tb ? tb : ib(db.length, Vb.meshes, "meshes")) && void 0 !== hb ? hb : ib(bL.length, Vb.materials, "materials")) && void 0 !== Bb ? Bb : ib(QL.length, Vb.images, "images");
-          if (YL) return YL;
-          const VL = new Set;
-          for (const Yb of Rb)
-            for (const bb of null !== (HL = Yb.children) && void 0 !== HL ? HL : []) {
-              var HL;
-              if (!ab(bb, Rb.length) || VL.has(bb)) return rb;
-              VL.add(bb)
+          const Ex = null !== (ex = xx.scenes) && void 0 !== ex ? ex : [];
+          if (1 !== Ex.length) return `has ${Ex.length} scenes`;
+          const jx = (0, Zx.t)(xx);
+          if (void 0 !== jx && 0 !== jx) return Fx;
+          const Rx = null !== (Xx = xx.nodes) && void 0 !== Xx ? Xx : [],
+            Ax = null !== (yx = xx.meshes) && void 0 !== yx ? yx : [],
+            xp = null !== (Dx = xx.materials) && void 0 !== Dx ? Dx : [],
+            pp = null !== (Jx = xx.textures) && void 0 !== Jx ? Jx : [],
+            gp = null !== (Qx = xx.images) && void 0 !== Qx ? Qx : [],
+            Zp = null !== (Kx = null !== (Wx = null !== (tx = cx(Rx.length, Px.nodes, "nodes")) && void 0 !== tx ? tx : cx(Ax.length, Px.meshes, "meshes")) && void 0 !== Wx ? Wx : cx(xp.length, Px.materials, "materials")) && void 0 !== Kx ? Kx : cx(gp.length, Px.images, "images");
+          if (Zp) return Zp;
+          const Pp = new Set;
+          for (const Zx of Rx)
+            for (const xx of null !== (Up = Zx.children) && void 0 !== Up ? Up : []) {
+              var Up;
+              if (!vx(xx, Rx.length) || Pp.has(xx)) return Fx;
+              Pp.add(xx)
             }
-          const SL = new Set,
-            rL = bb => {
-              var Lb;
-              return !SL.has(bb) && (SL.add(bb), (null !== (Lb = Rb[bb].children) && void 0 !== Lb ? Lb : []).every(rL))
+          const bp = new Set,
+            Fp = xx => {
+              var px;
+              return !bp.has(xx) && (bp.add(xx), (null !== (px = Rx[xx].children) && void 0 !== px ? px : []).every(Fp))
             };
-          for (const Yb of null !== (fL = nb[0].nodes) && void 0 !== fL ? fL : []) {
-            var fL;
-            if (!ab(Yb, Rb.length) || VL.has(Yb) || !rL(Yb)) return rb
+          for (const Zx of null !== (fp = Ex[0].nodes) && void 0 !== fp ? fp : []) {
+            var fp;
+            if (!vx(Zx, Rx.length) || Pp.has(Zx) || !Fp(Zx)) return Fx
           }
-          for (const Yb of Rb) {
-            if (void 0 !== Yb.matrix) return "uses node matrices";
-            if (void 0 !== Yb.skin) return "uses skins";
-            if (void 0 !== Yb.weights) return "uses morph targets";
-            if (void 0 !== Yb.mesh && !ab(Yb.mesh, db.length)) return rb;
-            const bb = [
-              [Yb.translation, 3],
-              [Yb.rotation, 4],
-              [Yb.scale, 3]
+          for (const Zx of Rx) {
+            if (void 0 !== Zx.matrix) return "uses node matrices";
+            if (void 0 !== Zx.skin) return "uses skins";
+            if (void 0 !== Zx.weights) return "uses morph targets";
+            if (void 0 !== Zx.mesh && !vx(Zx.mesh, Ax.length)) return Fx;
+            const xx = [
+              [Zx.translation, 3],
+              [Zx.rotation, 4],
+              [Zx.scale, 3]
             ];
-            for (const [Lb, Qb] of bb)
-              if (void 0 !== Lb && (!Array.isArray(Lb) || Lb.length !== Qb || !Lb.every((bb => Number.isFinite(bb))))) return rb
+            for (const [px, gx] of xx)
+              if (void 0 !== px && (!Array.isArray(px) || px.length !== gx || !px.every((xx => Number.isFinite(xx))))) return Fx
           }
-          let mL = -1,
-            AL = 0,
-            FL = 0,
-            wL = null;
-          for (const Vb of db) {
-            if (void 0 !== Vb.weights) return "uses morph targets";
-            if (0 === Vb.primitives.length) return rb;
-            for (const Qb of Vb.primitives) {
-              var XL, GL;
-              const Vb = null !== (XL = Qb.mode) && void 0 !== XL ? XL : 4;
-              var TL;
-              if (4 !== Vb && 0 !== Vb) return `uses ${null!==(TL=Gb[Vb])&&void 0!==TL?TL:`mode ${Vb}`} primitives`;
-              if (void 0 !== Qb.targets) return "uses morph targets";
-              if (void 0 !== Qb.material && !ab(Qb.material, bL.length)) return rb;
-              const Hb = ub ? null === (GL = Qb.extensions) || void 0 === GL ? void 0 : GL.KHR_draco_mesh_compression : void 0;
-              if (Hb) {
-                if (4 !== Vb) return "uses Draco-compressed points";
-                if (!eb(bb, Lb, Hb.bufferView) || "object" !== typeof Hb.attributes) return rb
+          let zp = -1,
+            kp = 0,
+            sp = 0,
+            ap = null;
+          for (const Px of Ax) {
+            if (void 0 !== Px.weights) return "uses morph targets";
+            if (0 === Px.primitives.length) return Fx;
+            for (const gx of Px.primitives) {
+              var wp, Np;
+              const Px = null !== (wp = gx.mode) && void 0 !== wp ? wp : 4;
+              var lp;
+              if (4 !== Px && 0 !== Px) return `uses ${null!==(lp=Nx[Px])&&void 0!==lp?lp:`mode ${Px}`} primitives`;
+              if (void 0 !== gx.targets) return "uses morph targets";
+              if (void 0 !== gx.material && !vx(gx.material, xp.length)) return Fx;
+              const Ux = Mx ? null === (Np = gx.extensions) || void 0 === Np ? void 0 : Np.KHR_draco_mesh_compression : void 0;
+              if (Ux) {
+                if (4 !== Px) return "uses Draco-compressed points";
+                if (!Cx(xx, px, Ux.bufferView) || "object" !== typeof Ux.attributes) return Fx
               }
-              const Sb = Qb.attributes;
-              if ("object" !== typeof Sb || null === Sb) return rb;
-              if (void 0 === Sb.POSITION) return "has a primitive with no positions";
-              if (!ab(Sb.POSITION, Zb.length)) return rb;
-              const fb = Zb[Sb.POSITION].count;
-              for (const [bb, Lb] of Object.entries(Sb)) {
-                if (!ab(Lb, Zb.length)) return rb;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(bb)) return "uses skins";
-                const Qb = Zb[Lb],
-                  Yb = Ab[bb];
-                if (Yb && (Qb.componentType !== Tb || Qb.normalized || Qb.type !== Yb)) return `stores ${bb} as ${xb(Qb)}`;
-                const Vb = wb[bb];
-                if (Vb && (Qb.type !== Vb.type || !Vb.componentTypes.includes(Qb.componentType) || Qb.componentType === Tb === !!Qb.normalized)) return `stores ${bb} as ${xb(Qb)}`;
-                if (Xb.has(bb) && Qb.count !== fb) return "has vertex attributes of different lengths"
+              const bx = gx.attributes;
+              if ("object" !== typeof bx || null === bx) return Fx;
+              if (void 0 === bx.POSITION) return "has a primitive with no positions";
+              if (!vx(bx.POSITION, mx.length)) return Fx;
+              const fx = mx[bx.POSITION].count;
+              for (const [xx, px] of Object.entries(bx)) {
+                if (!vx(px, mx.length)) return Fx;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(xx)) return "uses skins";
+                const gx = mx[px],
+                  Zx = kx[xx];
+                if (Zx && (gx.componentType !== lx || gx.normalized || gx.type !== Zx)) return `stores ${xx} as ${hx(gx)}`;
+                const Px = ax[xx];
+                if (Px && (gx.type !== Px.type || !Px.componentTypes.includes(gx.componentType) || gx.componentType === lx === !!gx.normalized)) return `stores ${xx} as ${hx(gx)}`;
+                if (wx.has(xx) && gx.count !== fx) return "has vertex attributes of different lengths"
               }
-              if (Hb) {
-                if (void 0 === Qb.indices) return rb;
-                for (const Lb in Hb.attributes)
-                  if (Xb.has(Lb) && void 0 === Sb[Lb]) return rb;
-                if (void 0 === Hb.attributes.POSITION) return rb;
-                const bb = ab(Qb.indices, Zb.length) ? Zb[Qb.indices].count : -1;
-                if (0 === bb) return rb;
-                if (-1 === mL) mL = Hb.bufferView, AL = fb, FL = bb;
+              if (Ux) {
+                if (void 0 === gx.indices) return Fx;
+                for (const px in Ux.attributes)
+                  if (wx.has(px) && void 0 === bx[px]) return Fx;
+                if (void 0 === Ux.attributes.POSITION) return Fx;
+                const xx = vx(gx.indices, mx.length) ? mx[gx.indices].count : -1;
+                if (0 === xx) return Fx;
+                if (-1 === zp) zp = Ux.bufferView, kp = fx, sp = xx;
                 else {
-                  wL ??= new Map([
-                    [mL, [AL, FL]]
+                  ap ??= new Map([
+                    [zp, [kp, sp]]
                   ]);
-                  const Lb = wL.get(Hb.bufferView);
-                  if (Lb && (Lb[0] !== fb || Lb[1] !== bb)) return rb;
-                  wL.set(Hb.bufferView, null !== Lb && void 0 !== Lb ? Lb : [fb, bb])
+                  const px = ap.get(Ux.bufferView);
+                  if (px && (px[0] !== fx || px[1] !== xx)) return Fx;
+                  ap.set(Ux.bufferView, null !== px && void 0 !== px ? px : [fx, xx])
                 }
               }
-              let mb = fb;
-              if (void 0 !== Qb.indices) {
-                if (!ab(Qb.indices, Zb.length)) return rb;
-                const bb = Zb[Qb.indices];
-                if ("SCALAR" !== bb.type) return rb;
-                if (5121 === bb.componentType) return "uses 8-bit indices";
-                var kL;
-                if (5123 !== bb.componentType && 5125 !== bb.componentType) return `stores indices as ${null!==(kL=Yb.h[bb.componentType])&&void 0!==kL?kL:bb.componentType}`;
-                if (!Hb && void 0 === bb.bufferView) return rb;
-                mb = bb.count
+              let zx = fx;
+              if (void 0 !== gx.indices) {
+                if (!vx(gx.indices, mx.length)) return Fx;
+                const xx = mx[gx.indices];
+                if ("SCALAR" !== xx.type) return Fx;
+                if (5121 === xx.componentType) return "uses 8-bit indices";
+                var Ip;
+                if (5123 !== xx.componentType && 5125 !== xx.componentType) return `stores indices as ${null!==(Ip=Zx.e[xx.componentType])&&void 0!==Ip?Ip:xx.componentType}`;
+                if (!Ux && void 0 === xx.bufferView) return Fx;
+                zx = xx.count
               }
-              if (4 === Vb && mb % 3 !== 0) return rb
+              if (4 === Px && zx % 3 !== 0) return Fx
             }
           }
-          let iL = 0,
-            aL = 0,
-            lL = 0;
-          for (let Yb = 0; Yb < Rb.length; Yb++) {
-            const bb = Rb[Yb].mesh;
-            if (void 0 !== bb && SL.has(Yb))
-              for (const Lb of db[bb].primitives) lL++, iL += Zb[Lb.attributes.POSITION].count, void 0 !== Lb.indices && (aL += Zb[Lb.indices].count)
+          let cp = 0,
+            vp = 0,
+            dp = 0;
+          for (let Zx = 0; Zx < Rx.length; Zx++) {
+            const xx = Rx[Zx].mesh;
+            if (void 0 !== xx && bp.has(Zx))
+              for (const px of Ax[xx].primitives) dp++, cp += mx[px.attributes.POSITION].count, void 0 !== px.indices && (vp += mx[px.indices].count)
           }
-          const NL = null !== (Cb = null !== (qb = ib(iL, Vb.vertices, "vertices")) && void 0 !== qb ? qb : ib(aL, Vb.indices, "indices")) && void 0 !== Cb ? Cb : ib(lL, Vb.primitives, "primitives");
-          if (NL) return NL;
-          for (const Yb of bL) {
-            var sL, xL;
-            if (void 0 !== Yb.emissiveTexture) return "uses an emissive texture";
-            const Lb = null !== (sL = Yb.alphaMode) && void 0 !== sL ? sL : "OPAQUE";
-            if ("OPAQUE" !== Lb && "MASK" !== Lb && "BLEND" !== Lb) return rb;
-            const Qb = null === (xL = Yb.pbrMetallicRoughness) || void 0 === xL ? void 0 : xL.baseColorTexture;
-            if (Qb) {
-              var zL, PL, gL, JL, eL;
-              const Lb = null !== (zL = bb.extensionsUsed) && void 0 !== zL && zL.includes("KHR_texture_transform") ? null === (PL = Qb.extensions) || void 0 === PL ? void 0 : PL.KHR_texture_transform : void 0;
-              if (0 !== (null !== (gL = Qb.texCoord) && void 0 !== gL ? gL : 0) || 0 !== (null !== (JL = null === Lb || void 0 === Lb ? void 0 : Lb.texCoord) && void 0 !== JL ? JL : 0)) return "uses a second UV set";
-              const Yb = LL[Qb.index];
-              if (!Yb || !ab(Yb.source, QL.length) || void 0 !== Yb.sampler && !ab(Yb.sampler, null === (eL = bb.samplers) || void 0 === eL ? void 0 : eL.length)) return rb
+          const Yp = null !== (Ox = null !== (Vx = cx(cp, Px.vertices, "vertices")) && void 0 !== Vx ? Vx : cx(vp, Px.indices, "indices")) && void 0 !== Ox ? Ox : cx(dp, Px.primitives, "primitives");
+          if (Yp) return Yp;
+          for (const Zx of xp) {
+            var qp, hp;
+            if (void 0 !== Zx.emissiveTexture) return "uses an emissive texture";
+            const px = null !== (qp = Zx.alphaMode) && void 0 !== qp ? qp : "OPAQUE";
+            if ("OPAQUE" !== px && "MASK" !== px && "BLEND" !== px) return Fx;
+            const gx = null === (hp = Zx.pbrMetallicRoughness) || void 0 === hp ? void 0 : hp.baseColorTexture;
+            if (gx) {
+              var np, op, Lp, Tp, Cp;
+              const px = null !== (np = xx.extensionsUsed) && void 0 !== np && np.includes("KHR_texture_transform") ? null === (op = gx.extensions) || void 0 === op ? void 0 : op.KHR_texture_transform : void 0;
+              if (0 !== (null !== (Lp = gx.texCoord) && void 0 !== Lp ? Lp : 0) || 0 !== (null !== (Tp = null === px || void 0 === px ? void 0 : px.texCoord) && void 0 !== Tp ? Tp : 0)) return "uses a second UV set";
+              const Zx = pp[gx.index];
+              if (!Zx || !vx(Zx.source, gp.length) || void 0 !== Zx.sampler && !vx(Zx.sampler, null === (Cp = xx.samplers) || void 0 === Cp ? void 0 : Cp.length)) return Fx
             }
           }
-          for (const Yb of QL) {
-            if (void 0 !== Yb.uri) return fb;
-            if (void 0 === Yb.bufferView) return rb;
-            const Qb = eb(bb, Lb, Yb.bufferView);
-            if (!Qb) return rb;
-            if ("image/png" !== Yb.mimeType) {
-              var KL, pL, ML;
-              return `has ${gb(null!==(KL=null!==(pL={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(ML=Yb.mimeType)&&void 0!==ML?ML:""])&&void 0!==pL?pL:Yb.mimeType)&&void 0!==KL?KL:"untyped")} image`
+          for (const Zx of gp) {
+            if (void 0 !== Zx.uri) return fx;
+            if (void 0 === Zx.bufferView) return Fx;
+            const gx = Cx(xx, px, Zx.bufferView);
+            if (!gx) return Fx;
+            if ("image/png" !== Zx.mimeType) {
+              var Hp, Bp, ep;
+              return `has ${Lx(null!==(Hp=null!==(Bp={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(ep=Zx.mimeType)&&void 0!==ep?ep:""])&&void 0!==Bp?Bp:Zx.mimeType)&&void 0!==Hp?Hp:"untyped")} image`
             }
-            if (!Pb(Qb)) return `has ${gb(zb(Qb))} image`;
-            const Hb = new DataView(Qb.buffer, Qb.byteOffset, Qb.byteLength),
-              Sb = Hb.getUint32(16),
-              mb = Hb.getUint32(20);
-            if (Sb > Vb.imageSide || mb > Vb.imageSide) return `has a ${Sb} \xd7 ${mb} image (the limit is ${Vb.imageSide})`
+            if (!ox(gx)) return `has ${Lx(nx(gx))} image`;
+            const Ux = new DataView(gx.buffer, gx.byteOffset, gx.byteLength),
+              bx = Ux.getUint32(16),
+              zx = Ux.getUint32(20);
+            if (bx > Px.imageSide || zx > Px.imageSide) return `has a ${bx} \xd7 ${zx} image (the limit is ${Px.imageSide})`
           }
           return null
-        }(bb, Lb)
+        }(xx, px)
       } catch {
-        return rb
+        return Fx
       }
     }
 
-    function ob(bb) {
-      const Lb = pb(bb.byteLength);
-      if (Lb) return Lb;
+    function Xx(xx) {
+      const px = Bx(xx.byteLength);
+      if (px) return px;
       try {
         const {
-          json: Lb,
-          bin: Qb
-        } = (0, Yb.G)(bb);
-        return Mb(Lb, Qb)
-      } catch (Qb) {
-        if (Qb instanceof Yb.p) return Qb.reason;
-        throw Qb
+          json: px,
+          bin: gx
+        } = (0, Zx.w)(xx);
+        return ex(px, gx)
+      } catch (gx) {
+        if (gx instanceof Zx.m) return gx.reason;
+        throw gx
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

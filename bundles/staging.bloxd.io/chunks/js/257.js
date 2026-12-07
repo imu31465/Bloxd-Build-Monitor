@@ -1,63 +1,63 @@
 export const id = 257;
 export const ids = [257, 652];
 export const modules = {
-  56722: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      CharacterCustomisationUI: () => mL
+  56532: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      CharacterCustomisationUI: () => zp
     });
-    var Yb = Qb(73),
-      Vb = Qb(3552),
-      Hb = Qb(5562),
-      Sb = Qb(5532),
-      rb = Qb(1400),
-      fb = Qb(1403),
-      mb = Qb(1385),
-      Ab = Qb.n(mb),
-      Fb = Qb(773),
-      wb = Qb(717),
-      Xb = Qb(705),
-      Gb = Qb(1477),
-      Tb = Qb(2891),
-      kb = Qb(1933),
-      ib = Qb(4084),
-      ab = Qb(4089),
-      lb = Qb(2896),
-      Nb = Qb(4372),
-      sb = Qb(2476),
-      xb = Qb(1811),
-      zb = Qb(2823),
-      Pb = Qb(3738),
-      gb = Qb(23),
-      Jb = Qb(4161),
-      eb = Qb(1868),
-      Kb = Qb(2033);
-    class pb {
+    var Zx = gx(74),
+      Px = gx(3618),
+      Ux = gx(5566),
+      bx = gx(5539),
+      Fx = gx(1369),
+      fx = gx(1376),
+      zx = gx(1352),
+      kx = gx.n(zx),
+      sx = gx(792),
+      ax = gx(734),
+      wx = gx(730),
+      Nx = gx(1429),
+      lx = gx(2935),
+      Ix = gx(1887),
+      cx = gx(4117),
+      vx = gx(4121),
+      dx = gx(2942),
+      Yx = gx(4415),
+      qx = gx(2473),
+      hx = gx(1770),
+      nx = gx(2861),
+      ox = gx(3795),
+      Lx = gx(24),
+      Tx = gx(4197),
+      Cx = gx(1834),
+      Hx = gx(1994);
+    class Bx {
       constructor() {
         this.slots = new Map, this.before = new Map, this.accountId = null
       }
-      moveTo(bb) {
-        null !== bb && bb !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = bb)
+      moveTo(xx) {
+        null !== xx && xx !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = xx)
       }
-      isFor(bb) {
-        return null === this.accountId || this.accountId === bb
+      isFor(xx) {
+        return null === this.accountId || this.accountId === xx
       }
-      overlay(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return bb.map(((bb, Qb) => {
-          var Yb, Vb;
-          return null !== (Yb = null !== (Vb = this.slots.get(Qb)) && void 0 !== Vb ? Vb : Lb.get(Qb)) && void 0 !== Yb ? Yb : bb
+      overlay(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return xx.map(((xx, gx) => {
+          var Zx, Px;
+          return null !== (Zx = null !== (Px = this.slots.get(gx)) && void 0 !== Px ? Px : px.get(gx)) && void 0 !== Zx ? Zx : xx
         }))
       }
     }
-    class Mb extends Jb.e {
+    class ex extends Tx.d {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new pb;
-        super("saved outfits", (async Lb => {
-          const Qb = bb.isFor(Lb.whamm),
-            Yb = new Map(bb.slots),
-            Vb = await eb.c.getSavedOutfits(Lb);
-          return Qb ? bb.overlay(Vb, Yb) : Vb
-        })), this.unsaved = bb, this.started = !1, this.sending = !1
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Bx;
+        super("saved outfits", (async px => {
+          const gx = xx.isFor(px.whamm),
+            Zx = new Map(xx.slots),
+            Px = await Cx.e.getSavedOutfits(px);
+          return gx ? xx.overlay(Px, Zx) : Px
+        })), this.unsaved = xx, this.started = !1, this.sending = !1
       }
       ensureLoaded() {
         if (this.started) {
@@ -65,265 +65,265 @@ export const modules = {
         } else this.started = !0, this.watchAccount();
         this.refresh()
       }
-      save(bb, Lb) {
-        var Qb, Yb;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(bb)) || this.unsaved.before.set(bb, null !== (Qb = null === (Yb = this.getState().data) || void 0 === Yb ? void 0 : Yb[bb]) && void 0 !== Qb ? Qb : {});
-        this.unsaved.slots.set(bb, Lb), this.update((Qb => Qb.map(((Qb, Yb) => Yb === bb ? Lb : Qb)))), this.sending || this.sendUnsaved()
+      save(xx, px) {
+        var gx, Zx;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(xx)) || this.unsaved.before.set(xx, null !== (gx = null === (Zx = this.getState().data) || void 0 === Zx ? void 0 : Zx[xx]) && void 0 !== gx ? gx : {});
+        this.unsaved.slots.set(xx, px), this.update((gx => gx.map(((gx, Zx) => Zx === xx ? px : gx)))), this.sending || this.sendUnsaved()
       }
-      clear(bb) {
-        this.save(bb, {})
+      clear(xx) {
+        this.save(xx, {})
       }
       async sendUnsaved() {
         this.sending = !0;
-        let bb = !1;
+        let xx = !1;
         for (; this.unsaved.slots.size > 0;) {
-          const Qb = new Map(this.unsaved.slots);
-          let Yb = this.getState().accountId;
+          const gx = new Map(this.unsaved.slots);
+          let Zx = this.getState().accountId;
           try {
-            const bb = await fb.userContextManager.getCurrentUserContext();
-            if (Yb = bb.whamm, this.unsaved.moveTo(bb.whamm), 0 === this.unsaved.slots.size) {
+            const xx = await fx.userContextManager.getCurrentUserContext();
+            if (Zx = xx.whamm, this.unsaved.moveTo(xx.whamm), 0 === this.unsaved.slots.size) {
               this.refresh();
               break
             }
             const {
-              accountId: Lb,
-              data: Vb
+              accountId: px,
+              data: Px
             } = this.getState();
-            let Hb = Vb;
-            Lb === bb.whamm && null !== Hb || (Hb = this.unsaved.overlay(await eb.c.getSavedOutfits(bb)), this.refresh()), await eb.c.setSavedOutfits(bb, Hb), this.unsaved.isFor(bb.whamm) && Hb.forEach(((bb, Lb) => {
-              const Yb = this.unsaved.slots.get(Lb);
-              void 0 === Yb || Yb === Qb.get(Lb) ? this.unsaved.before.delete(Lb) : this.unsaved.before.set(Lb, bb)
+            let Ux = Px;
+            px === xx.whamm && null !== Ux || (Ux = this.unsaved.overlay(await Cx.e.getSavedOutfits(xx)), this.refresh()), await Cx.e.setSavedOutfits(xx, Ux), this.unsaved.isFor(xx.whamm) && Ux.forEach(((xx, px) => {
+              const Zx = this.unsaved.slots.get(px);
+              void 0 === Zx || Zx === gx.get(px) ? this.unsaved.before.delete(px) : this.unsaved.before.set(px, xx)
             }))
-          } catch (Lb) {
-            if (console.error("Failed to save outfits", Lb), this.getState().accountId === Yb && [...this.unsaved.slots].every((bb => {
-                let [Lb, Yb] = bb;
-                return Qb.get(Lb) === Yb
+          } catch (px) {
+            if (console.error("Failed to save outfits", px), this.getState().accountId === Zx && [...this.unsaved.slots].every((xx => {
+                let [px, Zx] = xx;
+                return gx.get(px) === Zx
               }))) {
-              const Lb = [...Qb.values()].every(ab.k);
-              Kb.h.showMessage({
-                translationKey: Lb ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              const px = [...gx.values()].every(vx.h);
+              Hx.f.showMessage({
+                translationKey: px ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
               });
-              const Yb = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((bb => bb.map(((bb, Lb) => {
-                var Qb;
-                return null !== (Qb = Yb.get(Lb)) && void 0 !== Qb ? Qb : bb
-              })))), bb = !0
+              const Zx = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((xx => xx.map(((xx, px) => {
+                var gx;
+                return null !== (gx = Zx.get(px)) && void 0 !== gx ? gx : xx
+              })))), xx = !0
             }
           }
-          for (const [bb, Lb] of Qb) this.unsaved.slots.get(bb) === Lb && this.unsaved.slots.delete(bb)
+          for (const [xx, px] of gx) this.unsaved.slots.get(xx) === px && this.unsaved.slots.delete(xx)
         }
-        this.sending = !1, bb && this.refresh()
+        this.sending = !1, xx && this.refresh()
       }
     }
-    const ob = new Mb;
-    var jb = Qb(56731),
-      Ib = Qb(1927),
-      Eb = Qb(2887),
-      Ob = Qb(4300),
-      Bb = Qb(4339),
-      hb = Qb(2828),
-      tb = Qb(1729);
-    Qb(36893), Qb(36881), Qb(4377);
+    const Xx = new ex;
+    var yx = gx(56534),
+      Dx = gx(1883),
+      Jx = gx(2931),
+      Qx = gx(4328),
+      Kx = gx(4378),
+      Wx = gx(2866),
+      tx = gx(1693);
+    gx(37019), gx(37004), gx(4421);
     Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    Qb(4553);
-    var Cb = Qb(2508),
-      qb = Qb(4397),
-      ub = Qb(4404),
-      cb = Qb(1710),
-      yb = Qb(3772),
-      Wb = Qb(1694),
-      Db = Qb(1569);
+    gx(4602);
+    var Ox = gx(2502),
+      Vx = gx(4451),
+      Mx = gx(4459),
+      Gx = gx(1662),
+      Sx = gx(3831),
+      ux = gx(1648),
+      ix = gx(1526);
 
-    function Ub(bb) {
+    function rx(xx) {
       let {
-        wornOutfit: Lb,
-        onApply: Qb,
-        onOverwrite: Vb,
-        onDelete: Hb
-      } = bb;
+        wornOutfit: px,
+        onApply: gx,
+        onOverwrite: Px,
+        onDelete: Ux
+      } = xx;
       const {
-        t: Sb
-      } = (0, Gb.F)(), {
-        accountId: fb,
-        data: mb
-      } = (0, Jb.h)(ob, !1), {
-        userContext: Fb
-      } = (0, rb.e)();
+        t: bx
+      } = (0, Nx.D)(), {
+        accountId: fx,
+        data: zx
+      } = (0, Tx.g)(Xx, !1), {
+        userContext: sx
+      } = (0, Fx.c)();
 
-      function wb(bb) {
-        var Qb;
-        return (0, ab.d)(null !== (Qb = ob.getState().data) && void 0 !== Qb ? Qb : [], Lb, bb) ? (Kb.h.showMessage({
+      function ax(xx) {
+        var gx;
+        return (0, vx.b)(null !== (gx = Xx.getState().data) && void 0 !== gx ? gx : [], px, xx) ? (Hx.f.showMessage({
           translationKey: "homePage:outfitAlreadySaved"
-        }), !1) : (ob.save(bb, Lb), !0)
+        }), !1) : (Xx.save(xx, px), !0)
       }
-      return (0, Yb.useEffect)((() => {
-        ob.ensureLoaded()
-      }), []), null === mb || fb !== Fb.whamm ? null : (0, Db.jsxs)("div", {
+      return (0, Zx.useEffect)((() => {
+        Xx.ensureLoaded()
+      }), []), null === zx || fx !== sx.whamm ? null : (0, ix.jsxs)("div", {
         className: "CosmeticPackGroup SavedOutfits",
-        children: [(0, Db.jsx)("div", {
+        children: [(0, ix.jsx)("div", {
           className: "CosmeticPackGroupLabel",
-          children: (0, Db.jsx)("span", {
+          children: (0, ix.jsx)("span", {
             className: "CosmeticPackGroupLabelName",
-            children: Sb("homePage:myOutfits")
+            children: bx("homePage:myOutfits")
           })
-        }), (0, Db.jsx)("div", {
+        }), (0, ix.jsx)("div", {
           className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: mb.map(((bb, Yb) => {
-            const rb = (0, ab.k)(bb);
-            return (0, Db.jsxs)("div", {
-              className: Ab()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !rb
+          children: zx.map(((xx, Zx) => {
+            const Fx = (0, vx.h)(xx);
+            return (0, ix.jsxs)("div", {
+              className: kx()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !Fx
               }),
-              children: [(0, Db.jsxs)("div", {
-                ...(0, xb.lb)(),
-                role: rb ? "button" : "link",
+              children: [(0, ix.jsxs)("div", {
+                ...(0, hx.$)(),
+                role: Fx ? "button" : "link",
                 "data-pad-focusable": !0,
-                className: Ab()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: rb,
-                  CharacterPresetCardActive: !rb && (0, ab.f)(bb, Lb)
+                className: kx()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: Fx,
+                  CharacterPresetCardActive: !Fx && (0, vx.c)(xx, px)
                 }),
                 onClick: () => {
-                  rb ? wb(Yb) : Qb(bb)
+                  Fx ? ax(Zx) : gx(xx)
                 },
-                children: [rb && (0, Db.jsxs)(Db.Fragment, {
-                  children: [(0, Db.jsx)(tb.b, {
+                children: [Fx && (0, ix.jsxs)(ix.Fragment, {
+                  children: [(0, ix.jsx)(tx.b, {
                     name: "plus"
-                  }), Sb("homePage:saveOutfit")]
-                }), !rb && (0, Db.jsxs)(Db.Fragment, {
-                  children: [(0, Db.jsx)("div", {
+                  }), bx("homePage:saveOutfit")]
+                }), !Fx && (0, ix.jsxs)(ix.Fragment, {
+                  children: [(0, ix.jsx)("div", {
                     className: "SavedOutfitCardPicture",
-                    children: (0, Db.jsx)(yb.c, {
-                      cosmetics: bb
+                    children: (0, ix.jsx)(Sx.c, {
+                      cosmetics: xx
                     })
-                  }), (0, Db.jsx)(xb.ab, {
+                  }), (0, ix.jsx)(hx.S, {
                     padSecondaryLabelKey: "homePage:saveOutfit",
                     stopPropagation: !0,
                     onClick: () => {
-                      (0, ab.f)(Lb, bb) || wb(Yb) && Vb(Yb, bb)
+                      (0, vx.c)(px, xx) || ax(Zx) && Px(Zx, xx)
                     },
-                    children: Sb("general:save")
+                    children: bx("general:save")
                   })]
                 })]
-              }), !rb && (0, Db.jsx)("button", {
+              }), !Fx && (0, ix.jsx)("button", {
                 type: "button",
                 className: "SavedOutfitDeleteButton",
                 "data-pad-destructive": !0,
-                "aria-label": Sb("general:delete"),
-                title: Sb("general:delete"),
+                "aria-label": bx("general:delete"),
+                title: bx("general:delete"),
                 onClick: () => {
-                  !async function(bb, Lb) {
-                    const Qb = await Wb.NotificationProvider.showPromptPopup({
+                  !async function(xx, px) {
+                    const gx = await ux.NotificationProvider.showPromptPopup({
                         title: "homePage:deleteOutfitConfirm",
                         confirmText: "general:delete",
                         cancelText: "general:cancel",
                         destructive: !0
                       }).getResult(),
                       {
-                        accountId: Yb,
-                        data: Vb
-                      } = ob.getState();
-                    !0 === Qb && Yb === fb && null !== Vb && (0, ab.j)(Vb[bb], Lb) && (ob.clear(bb), Hb(bb))
-                  }(Yb, bb)
+                        accountId: Zx,
+                        data: Px
+                      } = Xx.getState();
+                    !0 === gx && Zx === fx && null !== Px && (0, vx.e)(Px[xx], px) && (Xx.clear(xx), Ux(xx))
+                  }(Zx, xx)
                 },
-                children: (0, Db.jsx)(tb.b, {
+                children: (0, ix.jsx)(tx.b, {
                   name: "trash-can"
                 })
               })]
-            }, Yb)
+            }, Zx)
           }))
         })]
       })
     }
-    var Zb = Qb(445),
-      nb = Qb(1702);
+    var mx = gx(488),
+      Ex = gx(1656);
 
-    function vb() {
-      (0, zb.n)({
+    function jx() {
+      (0, nx.p)({
         mode: "self",
         source: "characterCustomisation",
         openItem: "superRank"
       })
     }
 
-    function Rb(bb) {
+    function Rx(xx) {
       let {
-        qV: Lb,
-        uV: Qb,
-        missingRanks: Yb,
-        playerRanks: Vb,
-        canBuy: Hb,
-        closePopup: Sb
-      } = bb;
+        RP: px,
+        AP: gx,
+        missingRanks: Zx,
+        playerRanks: Px,
+        canBuy: Ux,
+        closePopup: bx
+      } = xx;
       const {
-        t: rb
-      } = (0, Gb.F)(), fb = (0, Pb.u)(Date.now()), mb = Xb.n.find((bb => Vb.includes(bb.rank))), Ab = rb((void 0 === mb ? fb : (0, Pb.o)(mb.id)).nameKey), {
-        title: Fb,
-        subtitle: Tb,
-        textOpts: kb,
-        soldRankUnlocks: ib
-      } = function(bb, Lb, Qb, Yb) {
-        const Vb = bb.find((bb => !(0, Xb.f)(Xb.n, bb)));
-        if (void 0 === Vb) return {
-          title: Qb.unlockWithKey,
+        t: Fx
+      } = (0, Nx.D)(), fx = (0, ox.u)(Date.now()), zx = wx.m.find((xx => Px.includes(xx.rank))), kx = Fx((void 0 === zx ? fx : (0, ox.n)(zx.id)).nameKey), {
+        title: sx,
+        subtitle: lx,
+        textOpts: Ix,
+        soldRankUnlocks: cx
+      } = function(xx, px, gx, Zx) {
+        const Px = xx.find((xx => !(0, wx.g)(wx.m, xx)));
+        if (void 0 === Px) return {
+          title: gx.unlockWithKey,
           soldRankUnlocks: !0
         };
-        if ("youtuber" === Vb) return {
+        if ("youtuber" === Px) return {
           title: "homePage:youtuberCape",
           subtitle: "homePage:youtuberCapeHow",
           textOpts: {
             subtitle: {
-              tierRank: Yb
+              tierRank: Zx
             }
           },
           soldRankUnlocks: !1
         };
-        const Hb = {
-          rank: wb.i[Vb].chatTag[0].str
+        const Ux = {
+          rank: ax.k[Px].chatTag[0].str
         };
         return {
           title: "homePage:creatorCape",
-          subtitle: Lb.some(wb.o) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          subtitle: px.some(ax.u) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
           textOpts: {
-            title: Hb,
+            title: Ux,
             subtitle: {
-              ...Hb,
-              tierRank: Yb
+              ...Ux,
+              tierRank: Zx
             }
           },
           soldRankUnlocks: !1
         }
-      }(Yb, Vb, fb, Ab), ab = Hb && ib;
-      return (0, Db.jsx)(nb.g, {
+      }(Zx, Px, fx, kx), vx = Ux && cx;
+      return (0, ix.jsx)(Ex.h, {
         className: "RankLockedCosmeticPopup",
-        title: Fb,
-        subtitle: Tb,
-        textOpts: kb,
-        confirm: ab ? {
+        title: sx,
+        subtitle: lx,
+        textOpts: Ix,
+        confirm: vx ? {
           text: "general:getItNow",
           onClick: () => {
-            Sb(), vb()
+            bx(), jx()
           }
         } : {
           text: "general:ok",
-          onClick: Sb
+          onClick: bx
         },
-        cancel: ab ? {
+        cancel: vx ? {
           text: "general:cancel",
-          onClick: Sb
+          onClick: bx
         } : void 0,
-        children: (0, Db.jsx)("div", {
+        children: (0, ix.jsx)("div", {
           className: "RankLockedCosmeticPicture",
-          children: (0, Db.jsx)(ub.c, {
-            qV: Lb,
-            uV: Qb
+          children: (0, ix.jsx)(Mx.c, {
+            RP: px,
+            AP: gx
           })
         })
       })
     }
-    var db = Qb(36936),
-      bL = Qb(4055),
-      LL = Qb(3612);
-    const QL = {
+    var Ax = gx(37055),
+      xp = gx(4096),
+      pp = gx(3673);
+    const gp = {
       skin: "homePage:getTriedOnSkin",
       hat: "homePage:getTriedOnHat",
       head: "homePage:getTriedOnHead",
@@ -343,699 +343,699 @@ export const modules = {
       walk: "homePage:getTriedOnWalk"
     };
 
-    function YL(bb) {
+    function Zp(xx) {
       let {
-        gets: Lb
-      } = bb;
+        gets: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Gb.F)();
-      return (0, Db.jsx)("div", {
+        t: gx
+      } = (0, Nx.D)();
+      return (0, ix.jsx)("div", {
         className: "CharCustomisationGetTriedOn",
-        children: Lb.map((bb => {
+        children: px.map((xx => {
           let {
-            kind: Lb,
-            pack: Yb
-          } = bb;
-          return (0, Db.jsxs)(xb.m, {
+            kind: px,
+            pack: Zx
+          } = xx;
+          return (0, ix.jsxs)(hx.p, {
             className: "CharCustomisationGetPiece",
             onClick: () => {
-              (0, Ob.f)(Yb, "triedOnGet")
+              (0, Qx.j)(Zx, "triedOnGet")
             },
-            children: [(0, Db.jsx)(tb.b, {
+            children: [(0, ix.jsx)(tx.b, {
               name: "store"
-            }), "characters" === Lb ? Qb("homePage:getPack", {
-              name: (0, LL.e)(Yb)
-            }) : Qb(QL[Lb])]
-          }, Lb + Yb)
+            }), "characters" === px ? gx("homePage:getPack", {
+              name: (0, pp.g)(Zx)
+            }) : gx(gp[px])]
+          }, px + Zx)
         }))
       })
     }
-    var VL = Qb(4063);
+    var Pp = gx(4098);
 
-    function HL(bb) {
+    function Up(xx) {
       let {
-        locked: Lb,
-        children: Qb
-      } = bb;
-      return Lb ? (0, Db.jsx)(SL, {
-        children: Qb
-      }) : Qb
+        locked: px,
+        children: gx
+      } = xx;
+      return px ? (0, ix.jsx)(bp, {
+        children: gx
+      }) : gx
     }
 
-    function SL(bb) {
-      var Lb;
+    function bp(xx) {
+      var px;
       let {
-        children: Qb
-      } = bb;
+        children: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Gb.F)(), {
-        userContext: Vb
-      } = (0, rb.e)(), Hb = null !== (Lb = Vb.dailyDrop) && void 0 !== Lb && Lb.hidden ? Yb("dailyDrop:lockedFromHidden") : Yb("dailyDrop:lockedFrom");
-      return (0, Db.jsx)(cb.d, {
-        tooltipInner: (0, Db.jsx)(Db.Fragment, {
-          children: Hb
+        t: Zx
+      } = (0, Nx.D)(), {
+        userContext: Px
+      } = (0, Fx.c)(), Ux = null !== (px = Px.dailyDrop) && void 0 !== px && px.hidden ? Zx("dailyDrop:lockedFromHidden") : Zx("dailyDrop:lockedFrom");
+      return (0, ix.jsx)(Gx.h, {
+        tooltipInner: (0, ix.jsx)(ix.Fragment, {
+          children: Ux
         }),
-        children: Qb
+        children: gx
       })
     }
 
-    function rL(bb) {
+    function Fp(xx) {
       let {
-        pack: Lb,
-        ownedPacks: Qb,
-        showStoreLink: Yb = !1,
-        children: Vb
-      } = bb;
+        pack: px,
+        ownedPacks: gx,
+        showStoreLink: Zx = !1,
+        children: Px
+      } = xx;
       const {
-        t: Hb
-      } = (0, Gb.F)(), Sb = Ib.b[Lb].purchasable && !Qb.includes(Lb) && Ib.u.includes(Lb), rb = Ob.g[Lb];
-      return (0, Db.jsxs)("div", {
-        className: Ab()("CosmeticPackGroup", {
-          CosmeticPackGroupLocked: Sb
+        t: Ux
+      } = (0, Nx.D)(), bx = Dx.c[px].purchasable && !gx.includes(px) && Dx.n.includes(px), Fx = Qx.l[px];
+      return (0, ix.jsxs)("div", {
+        className: kx()("CosmeticPackGroup", {
+          CosmeticPackGroupLocked: bx
         }),
-        children: [rb && (0, Db.jsx)(rb, {}), (0, Db.jsxs)("div", {
+        children: [Fx && (0, ix.jsx)(Fx, {}), (0, ix.jsxs)("div", {
           className: "CosmeticPackGroupLabel",
-          children: [(0, Db.jsx)("span", {
+          children: [(0, ix.jsx)("span", {
             className: "CosmeticPackGroupLabelName",
-            children: (0, LL.e)(Lb)
-          }), (Sb || Yb) && (0, Db.jsxs)(xb.J, {
+            children: (0, pp.g)(px)
+          }), (bx || Zx) && (0, ix.jsxs)(hx.D, {
             onClick: () => {
-              Sb ? (0, Ob.f)(Lb) : (0, zb.n)({
+              bx ? (0, Qx.j)(px) : (0, nx.p)({
                 mode: "self",
                 source: "characterCustomisation"
               })
             },
-            children: [(0, Db.jsx)(tb.b, {
+            children: [(0, ix.jsx)(tx.b, {
               name: "store"
-            }), " ", Hb("general:viewInShop")]
+            }), " ", Ux("general:viewInShop")]
           })]
-        }), Sb && "bee" === Lb && (0, Db.jsx)(Ob.c, {}), Vb]
+        }), bx && "bee" === px && (0, ix.jsx)(Qx.e, {}), Px]
       })
     }
 
-    function fL(bb) {
+    function fp(xx) {
       let {
-        equippedEmoteIds: Lb,
-        ownedPacks: Qb,
-        canBuy: Yb,
-        onUpdateLoadout: Vb,
-        onEmoteSelected: Hb,
-        onEquipPreviewSkin: Sb
-      } = bb;
+        equippedEmoteIds: px,
+        ownedPacks: gx,
+        canBuy: Zx,
+        onUpdateLoadout: Px,
+        onEmoteSelected: Ux,
+        onEquipPreviewSkin: bx
+      } = xx;
       const {
-        t: rb
-      } = (0, Gb.F)(), fb = new Set(Lb), mb = new Map, wb = Object.keys(Tb.e.emote).sort(((bb, Lb) => {
-        var Qb, Yb, Vb, Hb;
-        return (null !== (Qb = null === (Yb = (0, Tb.k)("emote", bb)) || void 0 === Yb ? void 0 : Yb.clientIdx) && void 0 !== Qb ? Qb : 0) - (null !== (Vb = null === (Hb = (0, Tb.k)("emote", Lb)) || void 0 === Hb ? void 0 : Hb.clientIdx) && void 0 !== Vb ? Vb : 0)
-      })).filter((bb => {
-        const Lb = (0, Tb.n)("emote", bb),
-          Vb = (0, Eb.H)("emote", bb, Qb);
-        return !(Lb.purchasable && !Vb && !Yb) && (Lb.clientSelectable || Vb)
+        t: Fx
+      } = (0, Nx.D)(), fx = new Set(px), zx = new Map, ax = Object.keys(lx.i.emote).sort(((xx, px) => {
+        var gx, Zx, Px, Ux;
+        return (null !== (gx = null === (Zx = (0, lx.l)("emote", xx)) || void 0 === Zx ? void 0 : Zx.clientIdx) && void 0 !== gx ? gx : 0) - (null !== (Px = null === (Ux = (0, lx.l)("emote", px)) || void 0 === Ux ? void 0 : Ux.clientIdx) && void 0 !== Px ? Px : 0)
+      })).filter((xx => {
+        const px = (0, lx.n)("emote", xx),
+          Px = (0, Jx.z)("emote", xx, gx);
+        return !(px.purchasable && !Px && !Zx) && (px.clientSelectable || Px)
       }));
-      for (const Ab of wb) {
-        const bb = (0, Tb.k)("emote", Ab).cosmeticPack;
-        mb.has(bb) || mb.set(bb, []), mb.get(bb).push(Ab)
+      for (const kx of ax) {
+        const xx = (0, lx.l)("emote", kx).cosmeticPack;
+        zx.has(xx) || zx.set(xx, []), zx.get(xx).push(kx)
       }
-      const Xb = Array.from(mb.keys());
-      return (0, Db.jsxs)("div", {
+      const wx = Array.from(zx.keys());
+      return (0, ix.jsxs)("div", {
         className: "CharCustomisPartSelectorWrapper",
-        children: [!1, (0, Db.jsxs)("div", {
+        children: [!1, (0, ix.jsxs)("div", {
           className: "EmoteLoadoutSummary",
-          children: [(0, Db.jsx)("span", {
+          children: [(0, ix.jsx)("span", {
             className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: rb("emotes:equippedCount", {
-              count: Lb.length,
-              max: Fb.m
+            children: Fx("emotes:equippedCount", {
+              count: px.length,
+              max: sx.i
             })
-          }), (0, Db.jsx)("span", {
+          }), (0, ix.jsx)("span", {
             className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: rb("emotes:loadoutHint")
+            children: Fx("emotes:loadoutHint")
           })]
-        }), Xb.map((bb => {
-          const Yb = mb.get(bb);
-          return (0, Db.jsx)(rL, {
-            pack: bb,
-            ownedPacks: Qb,
-            children: (0, Db.jsx)("div", {
+        }), wx.map((xx => {
+          const Zx = zx.get(xx);
+          return (0, ix.jsx)(Fp, {
+            pack: xx,
+            ownedPacks: gx,
+            children: (0, ix.jsx)("div", {
               className: "CosmeticPackGroupItems",
-              children: Yb.map((bb => {
-                var Yb;
-                const Sb = Lb.indexOf(bb),
-                  mb = -1 !== Sb,
-                  wb = Lb.length >= Fb.m,
-                  Xb = (0, bL.r)("emote", bb, Qb),
-                  Gb = Xb || !mb && wb,
-                  Tb = (0, lb.e)(bb);
-                return (0, Db.jsxs)("div", {
-                  className: Ab()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                    SelectedCharCustomPartWrapper: mb
+              children: Zx.map((xx => {
+                var Zx;
+                const bx = px.indexOf(xx),
+                  zx = -1 !== bx,
+                  ax = px.length >= sx.i,
+                  wx = (0, xp.s)("emote", xx, gx),
+                  Nx = wx || !zx && ax,
+                  lx = (0, dx.h)(xx);
+                return (0, ix.jsxs)("div", {
+                  className: kx()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                    SelectedCharCustomPartWrapper: zx
                   }),
                   onClick: () => {
-                    Hb(bb)
+                    Ux(xx)
                   },
-                  children: [(0, Db.jsxs)("div", {
+                  children: [(0, ix.jsxs)("div", {
                     className: "CharCustomPart EmoteCustomPart",
-                    children: [(0, Db.jsx)("div", {
+                    children: [(0, ix.jsx)("div", {
                       className: "EmoteCustomPartIcon",
                       style: {
-                        backgroundImage: `url(${(0,qb.f)("emote",bb)})`
+                        backgroundImage: `url(${(0,Vx.e)("emote",xx)})`
                       },
                       "aria-hidden": !0
-                    }), (0, Db.jsx)("span", {
+                    }), (0, ix.jsx)("span", {
                       className: "EmoteCustomPartLabel SmallTextBold",
-                      children: null !== (Yb = null === Tb || void 0 === Tb ? void 0 : Tb.displayName) && void 0 !== Yb ? Yb : bb
+                      children: null !== (Zx = null === lx || void 0 === lx ? void 0 : lx.displayName) && void 0 !== Zx ? Zx : xx
                     })]
-                  }), (0, Db.jsxs)("div", {
+                  }), (0, ix.jsxs)("div", {
                     className: "EmoteCustomPartToggleContainer",
-                    children: [mb && (0, Db.jsx)("span", {
+                    children: [zx && (0, ix.jsx)("span", {
                       className: "EmoteCustomPartSlotBadge",
-                      children: Sb + 1
-                    }), Xb && (0, Db.jsx)(tb.b, {
+                      children: bx + 1
+                    }), wx && (0, ix.jsx)(tx.b, {
                       name: "lock",
                       className: "LockedCosmeticIcon"
-                    }), (0, Db.jsx)(cb.d, {
-                      tooltipInner: (0, Db.jsx)(Db.Fragment, {
-                        children: rb(mb ? "general:remove" : "general:add")
+                    }), (0, ix.jsx)(Gx.h, {
+                      tooltipInner: (0, ix.jsx)(ix.Fragment, {
+                        children: Fx(zx ? "general:remove" : "general:add")
                       }),
                       delayShow: 0,
                       delayHide: 0,
-                      children: (0, Db.jsx)("div", {
-                        className: Ab()("EmoteCustomPartToggle", {
-                          EmoteCustomPartToggleDisabled: Gb,
-                          EmoteCustomPartToggleEquipped: mb
+                      children: (0, ix.jsx)("div", {
+                        className: kx()("EmoteCustomPartToggle", {
+                          EmoteCustomPartToggleDisabled: Nx,
+                          EmoteCustomPartToggleEquipped: zx
                         }),
-                        onClick: Qb => {
-                          Qb.stopPropagation(), Gb || function(bb) {
-                            fb.has(bb) ? Vb(Lb.filter((Lb => Lb !== bb))) : Lb.length >= Fb.m || Vb([...Lb, bb])
-                          }(bb)
+                        onClick: gx => {
+                          gx.stopPropagation(), Nx || function(xx) {
+                            fx.has(xx) ? Px(px.filter((px => px !== xx))) : px.length >= sx.i || Px([...px, xx])
+                          }(xx)
                         },
-                        children: (0, Db.jsx)(tb.b, {
-                          name: mb ? "minus" : "plus",
+                        children: (0, ix.jsx)(tx.b, {
+                          name: zx ? "minus" : "plus",
                           "aria-hidden": !0
                         })
                       })
                     })]
                   })]
-                }, bb)
+                }, xx)
               }))
             })
-          }, bb)
+          }, xx)
         }))]
       })
     }
-    const mL = (0, Yb.memo)((function(bb) {
-      var Lb, Qb;
+    const zp = (0, Zx.memo)((function(xx) {
+      var px, gx;
       let {
-        selectedTab: mb
-      } = bb;
-      const lb = "characters" === mb ? "skin" : mb,
+        selectedTab: zx
+      } = xx;
+      const dx = "characters" === zx ? "skin" : zx,
         {
-          t: zb
-        } = (0, Gb.F)(),
+          t: nx
+        } = (0, Nx.D)(),
         {
-          userContext: Jb,
-          isUserContextUpdating: eb
-        } = (0, rb.e)(),
-        Kb = (0, Vb.d)(),
+          userContext: Tx,
+          isUserContextUpdating: Cx
+        } = (0, Fx.c)(),
+        Hx = (0, Px.b)(),
         {
-          gameState: pb
-        } = (0, gb.m)(["gameState"]),
-        [Mb, Ob] = (0, Yb.useState)({}),
-        qb = (0, Yb.useRef)(Mb);
-      qb.current = Mb;
-      const [cb, nb] = (0, Yb.useState)({}), [LL, QL] = (0, Yb.useState)(null), {
-        previewEmote: SL,
-        triggerEmote: mL
-      } = (0, Nb.c)(), AL = (0, Yb.useRef)(Fb.x.reduce(((bb, Lb) => (bb[Lb] = (0, ib.d)(Lb), bb)), {})), FL = (0, Yb.useRef)(!1), wL = (0, Yb.useRef)(null), [XL, GL] = (0, Yb.useState)(!1), TL = (0, Yb.useRef)(SL);
-      TL.current = SL;
-      const kL = (0, Yb.useRef)(null),
-        iL = (0, Yb.useRef)(null);
+          gameState: Bx
+        } = (0, Lx.p)(["gameState"]),
+        [ex, Qx] = (0, Zx.useState)({}),
+        Vx = (0, Zx.useRef)(ex);
+      Vx.current = ex;
+      const [Gx, Ex] = (0, Zx.useState)({}), [pp, gp] = (0, Zx.useState)(null), {
+        previewEmote: bp,
+        triggerEmote: zp
+      } = (0, Yx.c)(), kp = (0, Zx.useRef)(sx.n.reduce(((xx, px) => (xx[px] = (0, cx.e)(px), xx)), {})), sp = (0, Zx.useRef)(!1), ap = (0, Zx.useRef)(null), [wp, Np] = (0, Zx.useState)(!1), lp = (0, Zx.useRef)(bp);
+      lp.current = bp;
+      const Ip = (0, Zx.useRef)(null),
+        cp = (0, Zx.useRef)(null);
 
-      function aL() {
-        null !== kL.current && (clearTimeout(kL.current), kL.current = null);
-        const bb = iL.current;
-        null !== bb && (iL.current = null, (0, db.e)(Jb, [
-          ["emote", bb]
+      function vp() {
+        null !== Ip.current && (clearTimeout(Ip.current), Ip.current = null);
+        const xx = cp.current;
+        null !== xx && (cp.current = null, (0, Ax.c)(Tx, [
+          ["emote", xx]
         ]))
       }
 
-      function lL(bb, Lb, Qb) {
-        var Yb, Vb, Hb;
-        AL.current = {
-          ...AL.current,
-          [bb]: Lb
-        }, Kb(), Qb && ((0, db.e)(Jb, [
-          [bb, Lb]
-        ]), QL(null));
-        const Sb = (0, Tb.k)(bb, Lb);
-        if (null !== Sb && void 0 !== Sb && Sb.colourGroup && null !== (Yb = Ib.b[Sb.cosmeticPack].colourGroups) && void 0 !== Yb && null !== (Vb = Yb[Sb.colourGroup]) && void 0 !== Vb && Vb.showSwatchSelector) {
-          const Qb = (0, Tb.h)(Lb);
-          Qb && nb((Lb => ({
-            ...Lb,
-            [`${Sb.cosmeticPack}_${bb}_${Sb.colourGroup}`]: parseInt(Qb[1])
+      function dp(xx, px, gx) {
+        var Zx, Px, Ux;
+        kp.current = {
+          ...kp.current,
+          [xx]: px
+        }, Hx(), gx && ((0, Ax.c)(Tx, [
+          [xx, px]
+        ]), gp(null));
+        const bx = (0, lx.l)(xx, px);
+        if (null !== bx && void 0 !== bx && bx.colourGroup && null !== (Zx = Dx.c[bx.cosmeticPack].colourGroups) && void 0 !== Zx && null !== (Px = Zx[bx.colourGroup]) && void 0 !== Px && Px.showSwatchSelector) {
+          const gx = (0, lx.k)(px);
+          gx && Ex((px => ({
+            ...px,
+            [`${bx.cosmeticPack}_${xx}_${bx.colourGroup}`]: parseInt(gx[1])
           })))
         }
-        null !== (Hb = wL.current) && void 0 !== Hb && Hb.isReady() && wL.current.updateCosmetic(bb, Lb)
+        null !== (Ux = ap.current) && void 0 !== Ux && Ux.isReady() && ap.current.updateCosmetic(xx, px)
       }
 
-      function NL(bb) {
-        Ob((Lb => {
-          const Qb = {
-            ...Lb
+      function Yp(xx) {
+        Qx((px => {
+          const gx = {
+            ...px
           };
-          return delete Qb[bb], Qb
+          return delete gx[xx], gx
         }))
       }
 
-      function sL(bb, Lb) {
+      function qp(xx, px) {
         let {
-          undoable: Qb
-        } = Lb;
-        Object.keys(Mb).length > 0 && Ob({});
-        const Yb = (0, bL.j)(bb, AL.current, xL, PL);
-        if (Qb) {
-          if (Yb.length > 0) {
-            const Lb = AL.current;
-            QL({
+          undoable: gx
+        } = px;
+        Object.keys(ex).length > 0 && Qx({});
+        const Zx = (0, xp.i)(xx, kp.current, hp, op);
+        if (gx) {
+          if (Zx.length > 0) {
+            const px = kp.current;
+            gp({
               kind: "worn",
-              outfit: void 0 === bb.walk ? (0, ab.m)(Lb) : {
-                ...(0, ab.m)(Lb),
-                walk: Lb.walk
+              outfit: void 0 === xx.walk ? (0, vx.j)(px) : {
+                ...(0, vx.j)(px),
+                walk: px.walk
               }
             })
           }
-        } else QL(null);
-        for (const [Vb, Hb] of Yb) lL(Vb, Hb, !1);
-        Yb.length > 0 && (0, db.e)(Jb, Yb)
-      }(0, sb.c)("cosmeticsUpdated", (bb => {
-        let Lb = !1;
+        } else gp(null);
+        for (const [Px, Ux] of Zx) dp(Px, Ux, !1);
+        Zx.length > 0 && (0, Ax.c)(Tx, Zx)
+      }(0, qx.e)("cosmeticsUpdated", (xx => {
+        let px = !1;
         for (const {
-            local: Qb,
-            qV: Yb,
-            uV: Vb
+            local: gx,
+            RP: Zx,
+            AP: Px
           }
-          of bb) {
-          if (!Qb) return;
-          Lb = !0, FL.current || lL(Yb, Vb, !1), Kb()
+          of xx) {
+          if (!gx) return;
+          px = !0, sp.current || dp(Zx, Px, !1), Hx()
         }
-        Lb && (FL.current = !0)
-      })), (0, Yb.useEffect)((() => {
-        if (!eb) {
-          for (const [bb, Lb] of Object.entries(Jb.getPlayerCosmetics())) lL(bb, Lb, !1);
-          Kb()
+        px && (sp.current = !0)
+      })), (0, Zx.useEffect)((() => {
+        if (!Cx) {
+          for (const [xx, px] of Object.entries(Tx.getPlayerCosmetics())) dp(xx, px, !1);
+          Hx()
         }
-      }), [eb]), (0, Yb.useEffect)((() => () => {
-        aL()
+      }), [Cx]), (0, Zx.useEffect)((() => () => {
+        vp()
       }), []);
-      const xL = Jb.getOwnedCosmeticPacks(),
-        zL = (0, VL.d)(Jb.dailyDrop, xL),
-        PL = (bb, Lb) => (0, VL.e)(zL, bb, Lb),
-        gL = (0, Cb.usePurchasesAllowed)(),
-        JL = Jb.getPlayerRanks(),
-        eL = Jb === fb.NULL_USER_CONTEXT ? "" : Jb.getPlayerName(),
-        KL = null !== (Lb = null !== (Qb = Mb.nameColour) && void 0 !== Qb ? Qb : Jb.getPlayerCosmetics().nameColour) && void 0 !== Lb ? Lb : wb.d,
-        pL = (0, Yb.useMemo)((() => ({
-          name: eL,
-          ranks: JL,
-          nameColour: KL
-        })), [eL, JL, KL]),
-        ML = Object.keys(Tb.e[lb]).filter((bb => {
-          const Lb = (0, Tb.n)(lb, bb),
-            Qb = (0, Eb.H)(lb, bb, xL);
-          return !(Lb.purchasable && !Qb && !gL) && (Lb.clientSelectable || Qb)
-        })).sort(((bb, Lb) => {
-          var Qb, Yb, Vb, Hb;
-          return (null !== (Qb = null === (Yb = (0, Tb.k)(lb, bb)) || void 0 === Yb ? void 0 : Yb.clientIdx) && void 0 !== Qb ? Qb : 0) - (null !== (Vb = null === (Hb = (0, Tb.k)(lb, Lb)) || void 0 === Hb ? void 0 : Hb.clientIdx) && void 0 !== Vb ? Vb : 0)
+      const hp = Tx.getOwnedCosmeticPacks(),
+        np = (0, Pp.c)(Tx.dailyDrop, hp),
+        op = (xx, px) => (0, Pp.d)(np, xx, px),
+        Lp = (0, Ox.usePurchasesAllowed)(),
+        Tp = Tx.getPlayerRanks(),
+        Cp = Tx === fx.NULL_USER_CONTEXT ? "" : Tx.getPlayerName(),
+        Hp = null !== (px = null !== (gx = ex.nameColour) && void 0 !== gx ? gx : Tx.getPlayerCosmetics().nameColour) && void 0 !== px ? px : ax.e,
+        Bp = (0, Zx.useMemo)((() => ({
+          name: Cp,
+          ranks: Tp,
+          nameColour: Hp
+        })), [Cp, Tp, Hp]),
+        ep = Object.keys(lx.i[dx]).filter((xx => {
+          const px = (0, lx.n)(dx, xx),
+            gx = (0, Jx.z)(dx, xx, hp);
+          return !(px.purchasable && !gx && !Lp) && (px.clientSelectable || gx)
+        })).sort(((xx, px) => {
+          var gx, Zx, Px, Ux;
+          return (null !== (gx = null === (Zx = (0, lx.l)(dx, xx)) || void 0 === Zx ? void 0 : Zx.clientIdx) && void 0 !== gx ? gx : 0) - (null !== (Px = null === (Ux = (0, lx.l)(dx, px)) || void 0 === Ux ? void 0 : Ux.clientIdx) && void 0 !== Px ? Px : 0)
         })),
-        oL = new Map;
-      for (const Yb of ML) {
-        var jL;
-        const bb = null === (jL = (0, Tb.k)(lb, Yb)) || void 0 === jL ? void 0 : jL.cosmeticPack;
-        oL.has(bb) || oL.set(bb, []), oL.get(bb).push(Yb)
+        Xp = new Map;
+      for (const Zx of ep) {
+        var yp;
+        const xx = null === (yp = (0, lx.l)(dx, Zx)) || void 0 === yp ? void 0 : yp.cosmeticPack;
+        Xp.has(xx) || Xp.set(xx, []), Xp.get(xx).push(Zx)
       }
-      const IL = function(bb, Lb) {
-          const Qb = new Set,
-            Yb = new Set;
-          for (const [Vb, Hb] of Object.entries(Tb.e[bb])) {
-            if (void 0 === Hb.colourGroup) continue;
-            const Sb = `${Hb.cosmeticPack}_${Hb.colourGroup}`;
-            ((0, bL.r)(bb, Vb, Lb) ? Yb : Qb).add(Sb)
+      const Dp = function(xx, px) {
+          const gx = new Set,
+            Zx = new Set;
+          for (const [Px, Ux] of Object.entries(lx.i[xx])) {
+            if (void 0 === Ux.colourGroup) continue;
+            const bx = `${Ux.cosmeticPack}_${Ux.colourGroup}`;
+            ((0, xp.s)(xx, Px, px) ? Zx : gx).add(bx)
           }
-          return new Set([...Qb].filter((bb => Yb.has(bb))))
-        }(lb, xL),
-        EL = new Map;
-      for (const [Yb, Vb] of oL) {
-        const bb = [],
-          Lb = new Map;
-        for (const Yb of Vb) {
-          var OL, BL;
-          const Qb = null !== (OL = null === (BL = (0, Tb.k)(lb, Yb)) || void 0 === BL ? void 0 : BL.colourGroup) && void 0 !== OL ? OL : null;
-          Lb.has(Qb) || (Lb.set(Qb, []), bb.push(Qb)), Lb.get(Qb).push(Yb)
+          return new Set([...gx].filter((xx => Zx.has(xx))))
+        }(dx, hp),
+        Jp = new Map;
+      for (const [Zx, Px] of Xp) {
+        const xx = [],
+          px = new Map;
+        for (const Zx of Px) {
+          var Qp, Kp;
+          const gx = null !== (Qp = null === (Kp = (0, lx.l)(dx, Zx)) || void 0 === Kp ? void 0 : Kp.colourGroup) && void 0 !== Qp ? Qp : null;
+          px.has(gx) || (px.set(gx, []), xx.push(gx)), px.get(gx).push(Zx)
         }
-        const Qb = bb.map((bb => {
-          var Qb;
-          const Vb = Lb.get(bb),
-            Hb = bb ? null === (Qb = Ib.b[Yb].colourGroups) || void 0 === Qb ? void 0 : Qb[bb] : void 0,
-            Sb = !0 === (null === Hb || void 0 === Hb ? void 0 : Hb.showSwatchSelector) && !IL.has(`${Yb}_${bb}`);
-          if (Sb && Hb) {
-            var rb;
-            const Lb = null !== (rb = cb[`${Yb}_${lb}_${bb}`]) && void 0 !== rb ? rb : (0, Ib.i)(Hb.colours);
+        const gx = xx.map((xx => {
+          var gx;
+          const Px = px.get(xx),
+            Ux = xx ? null === (gx = Dx.c[Zx].colourGroups) || void 0 === gx ? void 0 : gx[xx] : void 0,
+            bx = !0 === (null === Ux || void 0 === Ux ? void 0 : Ux.showSwatchSelector) && !Dp.has(`${Zx}_${xx}`);
+          if (bx && Ux) {
+            var Fx;
+            const px = null !== (Fx = Gx[`${Zx}_${dx}_${xx}`]) && void 0 !== Fx ? Fx : (0, Dx.i)(Ux.colours);
             return {
-              groupName: bb,
-              showSwatch: Sb,
-              cosmetics: Vb.filter((bb => {
-                const Qb = (0, Tb.h)(bb);
-                return !Qb || Lb.toString() === Qb[1].toString()
+              groupName: xx,
+              showSwatch: bx,
+              cosmetics: Px.filter((xx => {
+                const gx = (0, lx.k)(xx);
+                return !gx || px.toString() === gx[1].toString()
               }))
             }
           }
           return {
-            groupName: bb,
-            cosmetics: Vb,
-            showSwatch: Sb
+            groupName: xx,
+            cosmetics: Px,
+            showSwatch: bx
           }
         }));
-        EL.set(Yb, Qb)
+        Jp.set(Zx, gx)
       }
-      const hL = Array.from(oL.keys()),
-        tL = new Map;
-      for (const [Yb, Vb] of Object.entries(kb.d)) {
-        const bb = Ib.b[Vb.cosmeticPack],
-          Lb = (0, Eb.F)(Vb.cosmetics, xL) || (0, bL.y)(Vb.cosmetics, xL),
-          Qb = void 0 !== (0, bL.h)(Yb);
-        (bb.clientSelectable || Qb || Lb) && ((!bb.purchasable && !Qb || Lb || gL) && (tL.has(Vb.cosmeticPack) || tL.set(Vb.cosmeticPack, []), tL.get(Vb.cosmeticPack).push([Yb, Vb])))
+      const Wp = Array.from(Xp.keys()),
+        tp = new Map;
+      for (const [Zx, Px] of Object.entries(Ix.d)) {
+        const xx = Dx.c[Px.cosmeticPack],
+          px = (0, Jx.x)(Px.cosmetics, hp) || (0, xp.z)(Px.cosmetics, hp),
+          gx = void 0 !== (0, xp.c)(Zx);
+        (xx.clientSelectable || gx || px) && ((!xx.purchasable && !gx || px || Lp) && (tp.has(Px.cosmeticPack) || tp.set(Px.cosmeticPack, []), tp.get(Px.cosmeticPack).push([Zx, Px])))
       }
-      const CL = Array.from(tL.keys()),
-        qL = gL ? (0, bL.o)(mb, Mb, xL) : [],
-        [uL, cL] = (0, Yb.useState)(!1);
+      const Op = Array.from(tp.keys()),
+        Vp = Lp ? (0, xp.p)(zx, ex, hp) : [],
+        [Mp, Gp] = (0, Zx.useState)(!1);
 
-      function yL(bb, Lb) {
-        const Qb = Lb === AL.current[bb],
-          Yb = Mb[bb] === Lb,
-          Vb = (0, bL.r)(bb, Lb, xL),
-          Hb = !Vb && (0, VL.e)(zL, bb, Lb),
-          Sb = Vb || Hb,
-          rb = Sb || Qb ? [] : function(bb, Lb, Qb) {
-            if ("cape" === bb) {
+      function Sp(xx, px) {
+        const gx = px === kp.current[xx],
+          Zx = ex[xx] === px,
+          Px = (0, xp.s)(xx, px, hp),
+          Ux = !Px && (0, Pp.d)(np, xx, px),
+          bx = Px || Ux,
+          Fx = bx || gx ? [] : function(xx, px, gx) {
+            if ("cape" === xx) {
               const {
-                needsSuperRankPerks: bb,
-                rank: Yb
-              } = wb.g[Lb];
-              return [...bb && !(0, Xb.d)(Qb) ? [Xb.r.rank] : [], ...void 0 === Yb || Qb.includes(Yb) ? [] : [Yb]]
+                needsSuperRankPerks: xx,
+                rank: Zx
+              } = ax.j[px];
+              return [...xx && !(0, wx.c)(gx) ? [wx.o.rank] : [], ...void 0 === Zx || gx.includes(Zx) ? [] : [Zx]]
             }
-            return "nameColour" !== bb || (0, Zb.Nd)(Qb, Lb) ? [] : [Xb.r.rank]
-          }(bb, Lb, JL),
-          fb = 0 === rb.length;
-        return (0, Db.jsx)(HL, {
-          locked: Hb,
-          children: (0, Db.jsxs)("div", {
+            return "nameColour" !== xx || (0, mx.ee)(gx, px) ? [] : [wx.o.rank]
+          }(xx, px, Tp),
+          fx = 0 === Fx.length;
+        return (0, ix.jsx)(Up, {
+          locked: Ux,
+          children: (0, ix.jsxs)("div", {
             "data-pad-focusable": !0,
-            className: Ab()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: Qb && !Yb,
-              TryingOnCharCustomPartWrapper: Yb,
-              DisabledCharCustomPartWrapper: !fb,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === bb
+            className: kx()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: gx && !Zx,
+              TryingOnCharCustomPartWrapper: Zx,
+              DisabledCharCustomPartWrapper: !fx,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === xx
             }),
             onClick: () => {
-              if (!fb) return Qb = {
-                qV: bb,
-                uV: Lb,
-                missingRanks: rb,
-                playerRanks: JL,
-                canBuy: gL
-              }, void Wb.NotificationProvider.showCustomPopup({
-                body: bb => (0, Db.jsx)(Rb, {
-                  ...Qb,
-                  closePopup: bb
+              if (!fx) return gx = {
+                RP: xx,
+                AP: px,
+                missingRanks: Fx,
+                playerRanks: Tp,
+                canBuy: Lp
+              }, void ux.NotificationProvider.showCustomPopup({
+                body: xx => (0, ix.jsx)(Rx, {
+                  ...gx,
+                  closePopup: xx
                 }),
                 disableExitButton: !0
               });
-              var Qb;
-              if (Sb) Ob((Qb => {
-                if (Qb[bb] === Lb) {
-                  const Lb = {
-                    ...Qb
+              var gx;
+              if (bx) Qx((gx => {
+                if (gx[xx] === px) {
+                  const px = {
+                    ...gx
                   };
-                  return delete Lb[bb], Lb
+                  return delete px[xx], px
                 }
                 return {
-                  ...Qb,
-                  [bb]: Lb
+                  ...gx,
+                  [xx]: px
                 }
               }));
               else {
-                var Yb;
-                if (Mb[bb] && NL(bb), Lb === AL.current[bb]) return;
-                (XL || null !== (Yb = wL.current) && void 0 !== Yb && Yb.isReady()) && lL(bb, Lb, !0)
+                var Zx;
+                if (ex[xx] && Yp(xx), px === kp.current[xx]) return;
+                (wp || null !== (Zx = ap.current) && void 0 !== Zx && Zx.isReady()) && dp(xx, px, !0)
               }
             },
-            children: ["profileEffect" === bb ? (0, Db.jsx)(Bb.e, {
-              profileEffect: Lb,
-              name: Jb.getPlayerName(),
-              cosmetics: Jb.getPlayerCosmetics()
-            }) : (0, Db.jsx)(ub.c, {
-              qV: bb,
-              uV: Lb
-            }), Sb && (0, Db.jsx)(tb.b, {
+            children: ["profileEffect" === xx ? (0, ix.jsx)(Kx.b, {
+              profileEffect: px,
+              name: Tx.getPlayerName(),
+              cosmetics: Tx.getPlayerCosmetics()
+            }) : (0, ix.jsx)(Mx.c, {
+              RP: xx,
+              AP: px
+            }), bx && (0, ix.jsx)(tx.b, {
               name: "lock",
               className: "LockedCosmeticIcon"
             })]
           })
-        }, Lb)
+        }, px)
       }
-      return !uL && (qL.length > 0 || null !== LL) && cL(!0), (0, Db.jsxs)("div", {
+      return !Mp && (Vp.length > 0 || null !== pp) && Gp(!0), (0, ix.jsxs)("div", {
         className: "CharCustomisationBody",
-        children: [("cape" === lb || "nameColour" === lb) && !(0, Xb.d)(JL) && (0, Db.jsxs)("div", {
+        children: [("cape" === dx || "nameColour" === dx) && !(0, wx.c)(Tp) && (0, ix.jsxs)("div", {
           className: "CharCustomisationBodyHeader",
-          children: [(0, Db.jsx)(Pb.j, {}), zb((0, Pb.u)(Date.now()).unlockWithKey), gL && (0, Db.jsx)(xb.m, {
+          children: [(0, ix.jsx)(ox.h, {}), nx((0, ox.u)(Date.now()).unlockWithKey), Lp && (0, ix.jsx)(hx.p, {
             onClick: () => {
-              vb()
+              jx()
             },
-            children: zb("general:getItNow")
+            children: nx("general:getItNow")
           })]
-        }), (0, Db.jsxs)("div", {
+        }), (0, ix.jsxs)("div", {
           className: "CharCustomisationBodyInner",
-          children: ["characters" === mb && (0, Db.jsxs)("div", {
+          children: ["characters" === zx && (0, ix.jsxs)("div", {
             className: "CharCustomisPartSelectorWrapper",
-            children: [!1, (0, Db.jsx)(Ub, {
-              wornOutfit: (0, ab.m)(AL.current),
-              onApply: bb => {
-                sL(bb, {
+            children: [!1, (0, ix.jsx)(rx, {
+              wornOutfit: (0, vx.j)(kp.current),
+              onApply: xx => {
+                qp(xx, {
                   undoable: !0
                 })
               },
-              onOverwrite: (bb, Lb) => {
-                QL({
+              onOverwrite: (xx, px) => {
+                gp({
                   kind: "slot",
-                  slot: bb,
-                  outfit: Lb
+                  slot: xx,
+                  outfit: px
                 })
               },
-              onDelete: bb => {
-                QL((Lb => "slot" === (null === Lb || void 0 === Lb ? void 0 : Lb.kind) && Lb.slot === bb ? null : Lb))
+              onDelete: xx => {
+                gp((px => "slot" === (null === px || void 0 === px ? void 0 : px.kind) && px.slot === xx ? null : px))
               }
-            }), CL.map((bb => {
-              const Lb = tL.get(bb);
-              return (0, Db.jsxs)(rL, {
-                pack: bb,
-                ownedPacks: xL,
-                showStoreLink: !Ib.q.includes(bb) && Lb.some((bb => {
-                  let [Lb, {
-                    cosmetics: Qb
-                  }] = bb;
-                  const Yb = (0, bL.h)(Lb);
-                  return (0, bL.v)(Qb, xL) && void 0 !== Yb && (0, bL.w)(Yb, xL)
+            }), Op.map((xx => {
+              const px = tp.get(xx);
+              return (0, ix.jsxs)(Fp, {
+                pack: xx,
+                ownedPacks: hp,
+                showStoreLink: !Dx.m.includes(xx) && px.some((xx => {
+                  let [px, {
+                    cosmetics: gx
+                  }] = xx;
+                  const Zx = (0, xp.c)(px);
+                  return (0, xp.w)(gx, hp) && void 0 !== Zx && (0, xp.x)(Zx, hp)
                 })),
-                children: [(0, Db.jsx)("div", {
+                children: [(0, ix.jsx)("div", {
                   className: "CharacterPresetsGrid",
-                  children: Lb.map((bb => {
-                    let [Lb, Qb] = bb;
+                  children: px.map((xx => {
+                    let [px, gx] = xx;
                     const {
-                      cosmetics: Yb
-                    } = Qb, Vb = (0, kb.f)(Qb), Hb = (0, bL.v)(Yb, xL), Sb = !Hb && function(bb, Lb) {
-                      return Object.entries(Lb).some((Lb => {
-                        let [Qb, Yb] = Lb;
-                        return (0, VL.e)(bb, Qb, Yb)
+                      cosmetics: Zx
+                    } = gx, Px = (0, Ix.h)(gx), Ux = (0, xp.w)(Zx, hp), bx = !Ux && function(xx, px) {
+                      return Object.entries(px).some((px => {
+                        let [gx, Zx] = px;
+                        return (0, Pp.d)(xx, gx, Zx)
                       }))
-                    }(zL, Yb), rb = Hb || Sb, fb = (0, ab.f)(Vb, Mb), mb = !fb && (0, ab.f)(Yb, AL.current);
-                    return (0, Db.jsx)(HL, {
-                      locked: Sb,
-                      children: (0, Db.jsxs)("div", {
+                    }(np, Zx), Fx = Ux || bx, fx = (0, vx.c)(Px, ex), zx = !fx && (0, vx.c)(Zx, kp.current);
+                    return (0, ix.jsx)(Up, {
+                      locked: bx,
+                      children: (0, ix.jsxs)("div", {
                         "data-pad-focusable": !0,
-                        className: Ab()("CharacterPresetCard", {
-                          CharacterPresetCardActive: mb,
-                          CharacterPresetCardTryingOn: fb
+                        className: kx()("CharacterPresetCard", {
+                          CharacterPresetCardActive: zx,
+                          CharacterPresetCardTryingOn: fx
                         }),
                         onClick: () => {
-                          rb && !(0, bL.y)(Yb, xL) ? function(bb) {
-                            (0, ab.f)(bb, Mb) ? Ob({}): Ob({
-                              ...bb
+                          Fx && !(0, xp.z)(Zx, hp) ? function(xx) {
+                            (0, vx.c)(xx, ex) ? Qx({}): Qx({
+                              ...xx
                             })
-                          }(Vb) : sL(Vb, {
+                          }(Px) : qp(Px, {
                             undoable: !0
                           })
                         },
-                        children: [(0, Db.jsx)("div", {
+                        children: [(0, ix.jsx)("div", {
                           className: "CharacterPresetCardPreview",
                           style: {
-                            backgroundImage: `url(${(0,hb.l)(Lb)})`
+                            backgroundImage: `url(${(0,Wx.h)(px)})`
                           }
-                        }), rb && (0, Db.jsx)(tb.b, {
+                        }), Fx && (0, ix.jsx)(tx.b, {
                           name: "lock",
                           className: "LockedCosmeticIcon"
                         })]
                       })
-                    }, Lb)
+                    }, px)
                   }))
-                }), Lb.map((bb => {
-                  let [Lb, {
-                    cosmetics: Qb
-                  }] = bb;
-                  return (0, bL.y)(Qb, xL) && (0, Db.jsx)("div", {
+                }), px.map((xx => {
+                  let [px, {
+                    cosmetics: gx
+                  }] = xx;
+                  return (0, xp.z)(gx, hp) && (0, ix.jsx)("div", {
                     className: "CosmeticPackGroupItems",
-                    children: (0, bL.d)(Qb).map((bb => {
-                      let [Lb, Qb] = bb;
-                      return yL(Lb, Qb)
+                    children: (0, xp.b)(gx).map((xx => {
+                      let [px, gx] = xx;
+                      return Sp(px, gx)
                     }))
-                  }, Lb)
+                  }, px)
                 }))]
-              }, bb)
+              }, xx)
             }))]
-          }), "emote" === mb && (0, Db.jsx)(fL, {
-            equippedEmoteIds: (0, bL.l)(AL.current.emote, xL, PL),
-            ownedPacks: xL,
-            canBuy: gL,
-            onUpdateLoadout: bb => {
-              const Lb = (0, ib.j)(bb);
-              var Qb;
-              AL.current = {
-                ...AL.current,
-                emote: Lb
-              }, Jb.setPlayerCosmetics("emote", Lb), Kb(), Qb = Lb, iL.current = Qb, null !== kL.current && clearTimeout(kL.current), kL.current = setTimeout(aL, 350)
+          }), "emote" === zx && (0, ix.jsx)(fp, {
+            equippedEmoteIds: (0, xp.m)(kp.current.emote, hp, op),
+            ownedPacks: hp,
+            canBuy: Lp,
+            onUpdateLoadout: xx => {
+              const px = (0, cx.m)(xx);
+              var gx;
+              kp.current = {
+                ...kp.current,
+                emote: px
+              }, Tx.setPlayerCosmetics("emote", px), Hx(), gx = px, cp.current = gx, null !== Ip.current && clearTimeout(Ip.current), Ip.current = setTimeout(vp, 350)
             },
-            onEmoteSelected: mL,
+            onEmoteSelected: zp,
             onEquipPreviewSkin: () => {
-              ! function(bb, Lb) {
-                for (const Qb of Fb.x)(0, kb.i)(Qb) && bb(Qb, "skin" === Qb ? "skin_preview" : `${Qb}_none`, !1);
-                Lb()
-              }(lL, Kb)
+              ! function(xx, px) {
+                for (const gx of sx.n)(0, Ix.i)(gx) && xx(gx, "skin" === gx ? "skin_preview" : `${gx}_none`, !1);
+                px()
+              }(dp, Hx)
             }
-          }), "characters" !== mb && "emote" !== mb && (0, Db.jsxs)("div", {
+          }), "characters" !== zx && "emote" !== zx && (0, ix.jsxs)("div", {
             className: "CharCustomisPartSelectorWrapper",
-            children: [!1, hL.map((bb => {
-              const Lb = EL.get(bb);
-              return (0, Db.jsx)(rL, {
-                pack: bb,
-                ownedPacks: xL,
-                children: Lb.map((Lb => {
-                  var Qb;
+            children: [!1, Wp.map((xx => {
+              const px = Jp.get(xx);
+              return (0, ix.jsx)(Fp, {
+                pack: xx,
+                ownedPacks: hp,
+                children: px.map((px => {
+                  var gx;
                   let {
-                    groupName: Yb,
-                    cosmetics: Vb,
-                    showSwatch: Hb
-                  } = Lb;
-                  const Sb = Yb ? null === (Qb = Ib.b[bb].colourGroups) || void 0 === Qb ? void 0 : Qb[Yb] : void 0,
-                    rb = `${bb}_${lb}_${Yb}`;
-                  return (0, Db.jsxs)("div", {
+                    groupName: Zx,
+                    cosmetics: Px,
+                    showSwatch: Ux
+                  } = px;
+                  const bx = Zx ? null === (gx = Dx.c[xx].colourGroups) || void 0 === gx ? void 0 : gx[Zx] : void 0,
+                    Fx = `${xx}_${dx}_${Zx}`;
+                  return (0, ix.jsxs)("div", {
                     className: "CosmeticPackGroupItems",
-                    children: [Hb && Sb && (0, Db.jsx)("div", {
+                    children: [Ux && bx && (0, ix.jsx)("div", {
                       className: "CosmeticColorSwatchCell",
-                      children: [...Sb.colours.map(((bb, Lb) => ({
-                        color: bb,
-                        index: Lb
-                      })))].sort(((bb, Lb) => bb.color.order - Lb.color.order)).map((Lb => {
-                        var Qb;
+                      children: [...bx.colours.map(((xx, px) => ({
+                        color: xx,
+                        index: px
+                      })))].sort(((xx, px) => xx.color.order - px.color.order)).map((px => {
+                        var gx;
                         let {
-                          color: Vb,
-                          index: Hb
-                        } = Lb;
-                        return (0, Db.jsx)("div", {
-                          className: Ab()("CosmeticColorOption", {
-                            CosmeticColorOptionSelected: (null !== (Qb = cb[rb]) && void 0 !== Qb ? Qb : (0, Ib.i)(Sb.colours)) === Hb
+                          color: Px,
+                          index: Ux
+                        } = px;
+                        return (0, ix.jsx)("div", {
+                          className: kx()("CosmeticColorOption", {
+                            CosmeticColorOptionSelected: (null !== (gx = Gx[Fx]) && void 0 !== gx ? gx : (0, Dx.i)(bx.colours)) === Ux
                           }),
                           style: {
-                            backgroundColor: `rgb(${Vb.rbg.join(",")})`
+                            backgroundColor: `rgb(${Px.rbg.join(",")})`
                           },
                           onClick: () => {
-                            var Lb;
-                            nb((bb => ({
-                              ...bb,
-                              [rb]: Hb
+                            var px;
+                            Ex((xx => ({
+                              ...xx,
+                              [Fx]: Ux
                             })));
-                            const Qb = Mb[lb],
-                              Vb = Qb ? (0, Tb.k)(lb, Qb) : null,
-                              Sb = (null === Vb || void 0 === Vb ? void 0 : Vb.cosmeticPack) === bb,
-                              fb = Sb ? Qb : AL.current[lb],
-                              mb = Sb ? Vb : (0, Tb.k)(lb, fb);
-                            if ((null === mb || void 0 === mb ? void 0 : mb.cosmeticPack) !== bb) return;
-                            if ((null !== (Lb = null === mb || void 0 === mb ? void 0 : mb.colourGroup) && void 0 !== Lb ? Lb : null) !== Yb) return;
-                            const Ab = (0, Tb.h)(fb);
-                            if (Ab) {
-                              const bb = `${lb}_${Ab[0]}_${Hb}`;
-                              (0, bL.r)(lb, bb, xL) || (0, VL.e)(zL, lb, bb) ? Ob((Lb => ({
-                                ...Lb,
-                                [lb]: bb
-                              }))): (Sb && NL(lb), lL(lb, bb, !0))
+                            const gx = ex[dx],
+                              Px = gx ? (0, lx.l)(dx, gx) : null,
+                              bx = (null === Px || void 0 === Px ? void 0 : Px.cosmeticPack) === xx,
+                              fx = bx ? gx : kp.current[dx],
+                              zx = bx ? Px : (0, lx.l)(dx, fx);
+                            if ((null === zx || void 0 === zx ? void 0 : zx.cosmeticPack) !== xx) return;
+                            if ((null !== (px = null === zx || void 0 === zx ? void 0 : zx.colourGroup) && void 0 !== px ? px : null) !== Zx) return;
+                            const kx = (0, lx.k)(fx);
+                            if (kx) {
+                              const xx = `${dx}_${kx[0]}_${Ux}`;
+                              (0, xp.s)(dx, xx, hp) || (0, Pp.d)(np, dx, xx) ? Qx((px => ({
+                                ...px,
+                                [dx]: xx
+                              }))): (bx && Yp(dx), dp(dx, xx, !0))
                             }
                           }
-                        }, Vb.rbg.join())
+                        }, Px.rbg.join())
                       }))
-                    }), Vb.map((bb => yL(lb, bb)))]
-                  }, null !== Yb && void 0 !== Yb ? Yb : "ungrouped")
+                    }), Px.map((xx => Sp(dx, xx)))]
+                  }, null !== Zx && void 0 !== Zx ? Zx : "ungrouped")
                 }))
-              }, bb)
+              }, xx)
             }))]
-          }), (0, Db.jsxs)("div", {
+          }), (0, ix.jsxs)("div", {
             className: "CharCustomisationPreviewColumn",
-            children: [XL ? (0, Db.jsx)("div", {
+            children: [wp ? (0, ix.jsx)("div", {
               className: "CharCustomisationPreview CharCustomisationPreviewFallback",
-              children: (0, Db.jsx)(yb.c, {
+              children: (0, ix.jsx)(Sx.c, {
                 cosmetics: {
-                  ...AL.current,
-                  ...Mb
+                  ...kp.current,
+                  ...ex
                 }
               })
-            }) : (0, Db.jsx)(jb.CharacterPreview, {
-              ref: wL,
-              forcedCosmetics: Mb,
-              PA: SL.id,
-              emotePlaySeq: SL.seq,
-              nametag: pL,
+            }) : (0, ix.jsx)(yx.CharacterPreview, {
+              ref: ap,
+              forcedCosmetics: ex,
+              dk: bp.id,
+              emotePlaySeq: bp.seq,
+              nametag: Bp,
               onReady: () => {
-                for (const bb of Fb.x) lL(bb, AL.current[bb], !1)
+                for (const xx of sx.n) dp(xx, kp.current[xx], !1)
               },
-              onDrawn: bb => {
-                var Lb, Qb;
-                const Yb = null === (Lb = wL.current) || void 0 === Lb || null === (Qb = Lb.getDevTools()) || void 0 === Qb ? void 0 : Qb.canvas(),
-                  Vb = (bb, Lb) => 0 === Object.keys(qb.current).length && JSON.stringify(Jb.getPlayerCosmetics()) === bb && TL.current.seq === Lb.seq && null === TL.current.id,
-                  rb = JSON.stringify(Jb.getPlayerCosmetics()),
-                  fb = TL.current;
-                if (!Hb.l || !bb || void 0 === Yb || !Vb(rb, fb)) return;
-                const mb = (0, Sb.e)(Jb),
-                  Ab = wL.current.hideNametag();
-                (0, Sb.d)(Yb, mb, (() => Vb(rb, fb))).catch((bb => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", bb)
-                })).finally(Ab)
+              onDrawn: xx => {
+                var px, gx;
+                const Zx = null === (px = ap.current) || void 0 === px || null === (gx = px.getDevTools()) || void 0 === gx ? void 0 : gx.canvas(),
+                  Px = (xx, px) => 0 === Object.keys(Vx.current).length && JSON.stringify(Tx.getPlayerCosmetics()) === xx && lp.current.seq === px.seq && null === lp.current.id,
+                  Fx = JSON.stringify(Tx.getPlayerCosmetics()),
+                  fx = lp.current;
+                if (!Ux.o || !xx || void 0 === Zx || !Px(Fx, fx)) return;
+                const zx = (0, bx.c)(Tx),
+                  kx = ap.current.hideNametag();
+                (0, bx.b)(Zx, zx, (() => Px(Fx, fx))).catch((xx => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", xx)
+                })).finally(kx)
               },
               onSetupFailed: () => {
-                GL(!0)
+                Np(!0)
               }
-            }), uL && (0, Db.jsxs)("div", {
+            }), Mp && (0, ix.jsxs)("div", {
               className: "CharCustomisationPreviewActions",
-              children: [qL.length > 0 && (0, Db.jsx)(YL, {
-                gets: qL
-              }), LL && (0, Db.jsxs)(xb.e, {
+              children: [Vp.length > 0 && (0, ix.jsx)(Zp, {
+                gets: Vp
+              }), pp && (0, ix.jsxs)(hx.g, {
                 className: "CharCustomisationUndo",
                 onClick: () => {
-                  "worn" === LL.kind ? sL(LL.outfit, {
+                  "worn" === pp.kind ? qp(pp.outfit, {
                     undoable: !1
-                  }) : (ob.save(LL.slot, LL.outfit), QL(null))
+                  }) : (Xx.save(pp.slot, pp.outfit), gp(null))
                 },
-                children: [(0, Db.jsx)(tb.b, {
+                children: [(0, ix.jsx)(tx.b, {
                   name: "rotate-left"
-                }), zb("general:undo")]
+                }), nx("general:undo")]
               })]
             })]
           })]
@@ -1043,297 +1043,297 @@ export const modules = {
       })
     }))
   },
-  56731: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      CharacterPreview: () => ib
+  56534: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      CharacterPreview: () => cx
     });
-    var Yb = Qb(73),
-      Vb = Qb(4805),
-      Hb = Qb(773),
-      Sb = Qb(4084),
-      rb = Qb(36893),
-      fb = Qb(36881),
-      mb = Qb(4777),
-      Ab = Qb(4423),
-      Fb = Qb(1594),
-      wb = Qb(1569);
+    var Zx = gx(74),
+      Px = gx(4833),
+      Ux = gx(792),
+      bx = gx(4117),
+      Fx = gx(37019),
+      fx = gx(37004),
+      zx = gx(4811),
+      kx = gx(4473),
+      sx = gx(1551),
+      ax = gx(1526);
 
-    function Xb(bb, Lb, Qb) {
+    function wx(xx, px, gx) {
       let {
-        framing: Yb,
-        owner: Vb
-      } = Qb;
+        framing: Zx,
+        owner: Px
+      } = gx;
       try {
-        (0, Fb.logClientErrorFromEveryPage)(Lb, {
+        (0, sx.logClientErrorFromEveryPage)(px, {
           site: "characterPreview",
-          step: bb,
-          framing: Yb,
-          owner: Vb,
-          client: fb.e.client()
+          step: xx,
+          framing: Zx,
+          owner: Px,
+          client: fx.g.client()
         })
-      } catch (Hb) {
-        console.warn("Failed to log the character preview's failure", Hb)
+      } catch (Ux) {
+        console.warn("Failed to log the character preview's failure", Ux)
       }
     }
-    let Gb = null;
-    const Tb = [],
-      kb = .6 * Math.PI,
-      ib = (0, Yb.memo)((0, Yb.forwardRef)((function(bb, Lb) {
+    let Nx = null;
+    const lx = [],
+      Ix = .6 * Math.PI,
+      cx = (0, Zx.memo)((0, Zx.forwardRef)((function(xx, px) {
         let {
-          onReady: Qb,
-          onDrawn: Fb,
-          onSetupFailed: ib,
-          owner: ab = "other",
-          framing: lb = "player",
-          forcedCosmetics: Nb,
-          PA: sb,
-          emotePlaySeq: xb,
-          turntableFromYaw: zb = null,
-          nametag: Pb
-        } = bb;
-        const gb = (0, Yb.useRef)(null),
+          onReady: gx,
+          onDrawn: sx,
+          onSetupFailed: cx,
+          owner: vx = "other",
+          framing: dx = "player",
+          forcedCosmetics: Yx,
+          dk: qx,
+          emotePlaySeq: hx,
+          turntableFromYaw: nx = null,
+          nametag: ox
+        } = xx;
+        const Lx = (0, Zx.useRef)(null),
           {
-            width: Jb,
-            height: eb
-          } = (0, Vb.c)(gb),
-          Kb = (0, Yb.useRef)({
-            width: Jb,
-            height: eb
+            width: Tx,
+            height: Cx
+          } = (0, Px.c)(Lx),
+          Hx = (0, Zx.useRef)({
+            width: Tx,
+            height: Cx
           });
-        Kb.current = {
-          width: Jb,
-          height: eb
+        Hx.current = {
+          width: Tx,
+          height: Cx
         };
-        const pb = (0, Yb.useRef)(null),
-          Mb = (0, Yb.useRef)({}),
-          ob = (0, Yb.useRef)({}),
-          [jb, Ib] = (0, Yb.useState)(!1),
-          Eb = (0, Yb.useRef)(Qb);
-        Eb.current = Qb;
-        const Ob = (0, Yb.useRef)(Fb);
-        Ob.current = Fb;
-        const Bb = (0, Yb.useRef)(ib);
-        Bb.current = ib;
-        const hb = (0, Yb.useRef)(null),
-          tb = (0, Yb.useRef)(!1),
-          Cb = (0, Yb.useRef)(Pb);
-        Cb.current = Pb;
-        const qb = (0, Yb.useRef)(0),
-          ub = (0, Yb.useRef)(!1),
-          cb = (0, Yb.useRef)({
-            framing: lb,
-            owner: ab
+        const Bx = (0, Zx.useRef)(null),
+          ex = (0, Zx.useRef)({}),
+          Xx = (0, Zx.useRef)({}),
+          [yx, Dx] = (0, Zx.useState)(!1),
+          Jx = (0, Zx.useRef)(gx);
+        Jx.current = gx;
+        const Qx = (0, Zx.useRef)(sx);
+        Qx.current = sx;
+        const Kx = (0, Zx.useRef)(cx);
+        Kx.current = cx;
+        const Wx = (0, Zx.useRef)(null),
+          tx = (0, Zx.useRef)(!1),
+          Ox = (0, Zx.useRef)(ox);
+        Ox.current = ox;
+        const Vx = (0, Zx.useRef)(0),
+          Mx = (0, Zx.useRef)(!1),
+          Gx = (0, Zx.useRef)({
+            framing: dx,
+            owner: vx
           }),
-          yb = (0, Yb.useCallback)((() => {
-            const bb = pb.current;
-            if (!bb || !Ob.current || tb.current || !ub.current) return;
-            const Lb = {};
-            hb.current = Lb, queueMicrotask((() => {
-              if (hb.current !== Lb) return;
-              const Qb = Promise.all(Hb.x.map((Lb => bb.untilDrawn(Lb)))).then((() => !0), (Lb => (console.error("Failed to draw the character preview", Lb), pb.current === bb && bb.isReady() && Xb("draw", Lb, cb.current), !1))),
-                Yb = new Promise((bb => {
+          Sx = (0, Zx.useCallback)((() => {
+            const xx = Bx.current;
+            if (!xx || !Qx.current || tx.current || !Mx.current) return;
+            const px = {};
+            Wx.current = px, queueMicrotask((() => {
+              if (Wx.current !== px) return;
+              const gx = Promise.all(Ux.n.map((px => xx.untilDrawn(px)))).then((() => !0), (px => (console.error("Failed to draw the character preview", px), Bx.current === xx && xx.isReady() && wx("draw", px, Gx.current), !1))),
+                Zx = new Promise((xx => {
                   setTimeout((() => {
-                    bb(!1)
+                    xx(!1)
                   }), 1e4)
                 }));
-              Promise.race([Qb, Yb]).then((Qb => {
-                const Yb = Ob.current;
-                pb.current === bb && hb.current === Lb && !tb.current && Yb && (tb.current = !0, Yb(Qb))
+              Promise.race([gx, Zx]).then((gx => {
+                const Zx = Qx.current;
+                Bx.current === xx && Wx.current === px && !tx.current && Zx && (tx.current = !0, Zx(gx))
               }))
             }))
           }), []);
-        return (0, Yb.useImperativeHandle)(Lb, (() => {
-          const bb = (bb, Lb) => {
-            var Qb;
-            (Mb.current[bb] = Lb, null !== Nb && void 0 !== Nb && Nb[bb]) || (null === (Qb = pb.current) || void 0 === Qb || Qb.setCosmetic(bb, Lb), yb())
+        return (0, Zx.useImperativeHandle)(px, (() => {
+          const xx = (xx, px) => {
+            var gx;
+            (ex.current[xx] = px, null !== Yx && void 0 !== Yx && Yx[xx]) || (null === (gx = Bx.current) || void 0 === gx || gx.setCosmetic(xx, px), Sx())
           };
           return {
-            updateCosmetic: bb,
-            setAllCosmetics(Lb) {
-              for (const Yb of Hb.x) {
-                var Qb;
-                bb(Yb, null !== (Qb = Lb[Yb]) && void 0 !== Qb ? Qb : (0, Sb.d)(Yb))
+            updateCosmetic: xx,
+            setAllCosmetics(px) {
+              for (const Zx of Ux.n) {
+                var gx;
+                xx(Zx, null !== (gx = px[Zx]) && void 0 !== gx ? gx : (0, bx.e)(Zx))
               }
             },
             isReady() {
-              var bb, Lb;
-              return null !== (bb = null === (Lb = pb.current) || void 0 === Lb ? void 0 : Lb.isReady()) && void 0 !== bb && bb
+              var xx, px;
+              return null !== (xx = null === (px = Bx.current) || void 0 === px ? void 0 : px.isReady()) && void 0 !== xx && xx
             },
             resetCamera() {
-              var bb;
-              null === (bb = pb.current) || void 0 === bb || bb.resetCamera()
+              var xx;
+              null === (xx = Bx.current) || void 0 === xx || xx.resetCamera()
             },
-            setOrbit(bb) {
-              var Lb;
-              null === (Lb = pb.current) || void 0 === Lb || Lb.setOrbit(bb)
+            setOrbit(xx) {
+              var px;
+              null === (px = Bx.current) || void 0 === px || px.setOrbit(xx)
             },
-            turnCamera(bb) {
-              var Lb;
-              const Qb = rb.c[lb];
-              null === (Lb = pb.current) || void 0 === Lb || Lb.setOrbit({
-                ...Qb,
-                yaw: Qb.yaw + bb
+            turnCamera(xx) {
+              var px;
+              const gx = Fx.d[dx];
+              null === (px = Bx.current) || void 0 === px || px.setOrbit({
+                ...gx,
+                yaw: gx.yaw + xx
               })
             },
-            async ensureReadyForCapture(bb) {
-              var Lb;
-              await (null === (Lb = pb.current) || void 0 === Lb ? void 0 : Lb.untilDrawn(bb))
+            async ensureReadyForCapture(xx) {
+              var px;
+              await (null === (px = Bx.current) || void 0 === px ? void 0 : px.untilDrawn(xx))
             },
             getDevTools() {
-              var bb;
-              return null !== (bb = pb.current) && void 0 !== bb && bb.isReady() ? pb.current.dev : null
+              var xx;
+              return null !== (xx = Bx.current) && void 0 !== xx && xx.isReady() ? Bx.current.dev : null
             },
             hideNametag() {
-              var bb;
-              return qb.current++, null === (bb = pb.current) || void 0 === bb || bb.setNametag(null), () => {
-                var bb, Lb;
-                (qb.current--, 0 === qb.current) && (null === (bb = pb.current) || void 0 === bb || bb.setNametag(null !== (Lb = Cb.current) && void 0 !== Lb ? Lb : null))
+              var xx;
+              return Vx.current++, null === (xx = Bx.current) || void 0 === xx || xx.setNametag(null), () => {
+                var xx, px;
+                (Vx.current--, 0 === Vx.current) && (null === (xx = Bx.current) || void 0 === xx || xx.setNametag(null !== (px = Ox.current) && void 0 !== px ? px : null))
               }
             }
           }
-        }), [Nb, lb, yb]), (0, Yb.useEffect)((() => {
-          const bb = mb.c.register(ab);
-          let Lb = !0;
-          const Qb = bb => {
-            const Qb = pb.current,
-              Yb = fb.e.openCharacter(gb.current, lb);
-            if (pb.current = Yb, Gb = Yb, Qb) {
-              Qb.close();
+        }), [Yx, dx, Sx]), (0, Zx.useEffect)((() => {
+          const xx = zx.e.register(vx);
+          let px = !0;
+          const gx = xx => {
+            const gx = Bx.current,
+              Zx = fx.g.openCharacter(Lx.current, dx);
+            if (Bx.current = Zx, Nx = Zx, gx) {
+              gx.close();
               const {
-                width: bb,
-                height: Lb
-              } = Kb.current;
-              bb > 0 && Lb > 0 && Yb.resize(bb, Lb)
+                width: xx,
+                height: px
+              } = Hx.current;
+              xx > 0 && px > 0 && Zx.resize(xx, px)
             }
-            ob.current = {}, Ib(!1), Yb.ready.then((() => {
-              if (Lb && pb.current === Yb)
-                if (Ib(!0), bb) {
-                  Yb.resetCamera();
-                  for (const bb of Hb.x) {
-                    var Qb;
-                    Yb.setCosmetic(bb, null !== (Qb = Mb.current[bb]) && void 0 !== Qb ? Qb : (0, Sb.d)(bb))
+            Xx.current = {}, Dx(!1), Zx.ready.then((() => {
+              if (px && Bx.current === Zx)
+                if (Dx(!0), xx) {
+                  Zx.resetCamera();
+                  for (const xx of Ux.n) {
+                    var gx;
+                    Zx.setCosmetic(xx, null !== (gx = ex.current[xx]) && void 0 !== gx ? gx : (0, bx.e)(xx))
                   }
-                } else Eb.current()
-            })).catch((bb => {
-              var Qb;
-              (console.error("Failed to set up the character preview", bb), Lb && pb.current === Yb) && (Xb("setup", bb, cb.current), null === (Qb = Bb.current) || void 0 === Qb || Qb.call(Bb))
+                } else Jx.current()
+            })).catch((xx => {
+              var gx;
+              (console.error("Failed to set up the character preview", xx), px && Bx.current === Zx) && (wx("setup", xx, Gx.current), null === (gx = Kx.current) || void 0 === gx || gx.call(Kx))
             }))
           };
-          Qb(!1);
-          const Yb = {
+          gx(!1);
+          const Zx = {
             reopen: () => {
-              Qb(!0)
+              gx(!0)
             }
           };
-          return Tb.push(Yb), () => {
-            Lb = !1, bb();
-            const Qb = pb.current;
-            Gb === Qb && (Qb.resetCamera(), Gb = null), Qb.close(), pb.current = null;
-            const Vb = Tb.indexOf(Yb);
-            if (Tb.splice(Vb, 1), Vb === Tb.length && Vb > 0) {
-              const bb = Tb[Vb - 1];
+          return lx.push(Zx), () => {
+            px = !1, xx();
+            const gx = Bx.current;
+            Nx === gx && (gx.resetCamera(), Nx = null), gx.close(), Bx.current = null;
+            const Px = lx.indexOf(Zx);
+            if (lx.splice(Px, 1), Px === lx.length && Px > 0) {
+              const xx = lx[Px - 1];
               queueMicrotask((() => {
-                Tb.at(-1) === bb && null === Gb && fb.e.sharesCharacter() && bb.reopen()
+                lx.at(-1) === xx && null === Nx && fx.g.sharesCharacter() && xx.reopen()
               }))
             }
           }
-        }), []), (0, Yb.useEffect)((() => {
-          Jb <= 0 || eb <= 0 || pb.current.resize(Jb, eb)
-        }), [Jb, eb]), (0, Yb.useEffect)((() => {
-          if (!jb) return;
-          const bb = ob.current;
-          for (const Lb of Hb.x) {
-            const Qb = null === Nb || void 0 === Nb ? void 0 : Nb[Lb],
-              Yb = bb[Lb];
-            Qb && Qb !== Yb ? pb.current.setCosmetic(Lb, Qb) : !Qb && Yb && Mb.current[Lb] && pb.current.setCosmetic(Lb, Mb.current[Lb])
+        }), []), (0, Zx.useEffect)((() => {
+          Tx <= 0 || Cx <= 0 || Bx.current.resize(Tx, Cx)
+        }), [Tx, Cx]), (0, Zx.useEffect)((() => {
+          if (!yx) return;
+          const xx = Xx.current;
+          for (const px of Ux.n) {
+            const gx = null === Yx || void 0 === Yx ? void 0 : Yx[px],
+              Zx = xx[px];
+            gx && gx !== Zx ? Bx.current.setCosmetic(px, gx) : !gx && Zx && ex.current[px] && Bx.current.setCosmetic(px, ex.current[px])
           }
-          ob.current = {
-            ...Nb
-          }, ub.current = !0, yb()
-        }), [Nb, jb, yb]), (0, Yb.useEffect)((() => {
-          jb && pb.current.playEmote(null !== sb && void 0 !== sb ? sb : null)
-        }), [sb, xb, jb]), (0, Yb.useEffect)((() => {
-          jb && 0 === qb.current && pb.current.setNametag(null !== Pb && void 0 !== Pb ? Pb : null)
-        }), [Pb, jb]), (0, Yb.useEffect)((() => {
-          if (!jb || null === zb) return;
-          const bb = pb.current,
+          Xx.current = {
+            ...Yx
+          }, Mx.current = !0, Sx()
+        }), [Yx, yx, Sx]), (0, Zx.useEffect)((() => {
+          yx && Bx.current.playEmote(null !== qx && void 0 !== qx ? qx : null)
+        }), [qx, hx, yx]), (0, Zx.useEffect)((() => {
+          yx && 0 === Vx.current && Bx.current.setNametag(null !== ox && void 0 !== ox ? ox : null)
+        }), [ox, yx]), (0, Zx.useEffect)((() => {
+          if (!yx || null === nx) return;
+          const xx = Bx.current,
             {
-              pitch: Lb,
-              radius: Qb
-            } = rb.c[lb];
-          if ((0, Ab.d)()) return bb.setOrbit({
-            yaw: zb + kb,
-            pitch: Lb,
-            radius: Qb
+              pitch: px,
+              radius: gx
+            } = Fx.d[dx];
+          if ((0, kx.e)()) return xx.setOrbit({
+            yaw: nx + Ix,
+            pitch: px,
+            radius: gx
           }), () => {
-            Gb === bb && bb.resetCamera()
+            Nx === xx && xx.resetCamera()
           };
-          const Yb = performance.now();
-          let Vb = 0;
-          const Hb = Sb => {
-            pb.current === bb && (bb.setOrbit({
-              yaw: zb + (Sb - Yb) / 6e3 * 2 * Math.PI,
-              pitch: Lb,
-              radius: Qb
-            }), Vb = requestAnimationFrame(Hb))
+          const Zx = performance.now();
+          let Px = 0;
+          const Ux = bx => {
+            Bx.current === xx && (xx.setOrbit({
+              yaw: nx + (bx - Zx) / 6e3 * 2 * Math.PI,
+              pitch: px,
+              radius: gx
+            }), Px = requestAnimationFrame(Ux))
           };
-          return Vb = requestAnimationFrame(Hb), () => {
-            cancelAnimationFrame(Vb), Gb === bb && bb.resetCamera()
+          return Px = requestAnimationFrame(Ux), () => {
+            cancelAnimationFrame(Px), Nx === xx && xx.resetCamera()
           }
-        }), [jb, zb]), (0, wb.jsx)("div", {
+        }), [yx, nx]), (0, ax.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: gb
+          ref: Lx
         })
       })))
   },
-  36936: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Sb
+  37055: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => bx
     });
-    var Yb = Qb(2415),
-      Vb = Qb(1868);
-    const Hb = new class {
+    var Zx = gx(2406),
+      Px = gx(1834);
+    const Ux = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(bb, Lb) {
-        bb !== this.userContext && this.sendHeld(), this.userContext = bb;
-        for (const [Yb, Vb] of Lb) this.pending.set(Yb, Vb);
+      save(xx, px) {
+        xx !== this.userContext && this.sendHeld(), this.userContext = xx;
+        for (const [Zx, Px] of px) this.pending.set(Zx, Px);
         if (null !== this.timer) return;
-        const Qb = this.lastSentAt + 1100 - Date.now();
-        Qb <= 0 ? this.send(bb) : (this.timer = setTimeout((() => {
+        const gx = this.lastSentAt + 1100 - Date.now();
+        gx <= 0 ? this.send(xx) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Qb), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), gx), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(bb) {
-        const Lb = Array.from(this.pending, (bb => {
-          let [Lb, Qb] = bb;
+      send(xx) {
+        const px = Array.from(this.pending, (xx => {
+          let [px, gx] = xx;
           return {
-            qV: Lb,
-            uV: Qb
+            RP: px,
+            AP: gx
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), Vb.c.updateCosmetics(bb, Lb).catch((bb => {
-          console.error("Failed to update cosmetics", bb)
+        this.pending.clear(), this.lastSentAt = Date.now(), Px.e.updateCosmetics(xx, px).catch((xx => {
+          console.error("Failed to update cosmetics", xx)
         }))
       }
     };
 
-    function Sb(bb, Lb) {
-      for (const [Qb, Yb] of Lb) bb.setPlayerCosmetics(Qb, Yb);
-      if (null === Yb.gameBridge.latest("connectedGame").websocketUrl) Hb.save(bb, Lb);
+    function bx(xx, px) {
+      for (const [gx, Zx] of px) xx.setPlayerCosmetics(gx, Zx);
+      if (null === Zx.gameBridge.latest("connectedGame").websocketUrl) Ux.save(xx, px);
       else
-        for (const [Qb, Vb] of Lb) Yb.gameBridge.send("updateMyCosmetic", {
-          qV: Qb,
-          uV: Vb
+        for (const [gx, Px] of px) Zx.gameBridge.send("updateMyCosmetic", {
+          RP: gx,
+          AP: Px
         })
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

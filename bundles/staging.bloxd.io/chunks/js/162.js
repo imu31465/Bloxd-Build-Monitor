@@ -1,376 +1,376 @@
 export const id = 162;
 export const ids = [162, 167];
 export const modules = {
-  8678: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      SHADER_PACK_PRESETS: () => rb,
-      isShaderPackPreset: () => fb,
-      loadShaderPackPreset: () => mb,
-      toStoredPreset: () => Ab,
-      turnOffFailedPreset: () => wb,
-      withCurrentPreset: () => Fb
+  8720: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      SHADER_PACK_PRESETS: () => Fx,
+      isShaderPackPreset: () => fx,
+      loadShaderPackPreset: () => zx,
+      toStoredPreset: () => kx,
+      turnOffFailedPreset: () => ax,
+      withCurrentPreset: () => sx
     });
-    var Yb = Qb(8628),
-      Vb = Qb(8682),
-      Hb = Qb(4886),
-      Sb = Qb(1080);
-    const rb = ["low", "high", "ultra"];
+    var Zx = gx(8687),
+      Px = gx(8724),
+      Ux = gx(4902),
+      bx = gx(1071);
+    const Fx = ["low", "high", "ultra"];
 
-    function fb(bb) {
-      return rb.includes(bb)
+    function fx(xx) {
+      return Fx.includes(xx)
     }
-    async function mb(bb) {
+    async function zx(xx) {
       const {
-        PRESET_SOURCES: Lb
-      } = await Qb.e(235).then((() => Qb(36553)));
-      return (0, Yb.g)(Lb[bb])
+        PRESET_SOURCES: px
+      } = await gx.e(235).then((() => gx(36703)));
+      return (0, Zx.d)(px[xx])
     }
 
-    function Ab(bb, Lb, Qb) {
+    function kx(xx, px, gx) {
       return {
-        ...(0, Vb.toStoredShaderPack)(bb, Lb),
-        preset: Qb
+        ...(0, Px.toStoredShaderPack)(xx, px),
+        preset: gx
       }
     }
-    async function Fb(bb, Lb) {
-      var Qb;
-      if (!fb(bb.preset)) return bb;
-      let Yb;
+    async function sx(xx, px) {
+      var gx;
+      if (!fx(xx.preset)) return xx;
+      let Zx;
       try {
-        Yb = Ab(await mb(bb.preset), null, bb.preset)
-      } catch (Fb) {
-        return console.error(`Failed to load shader pack preset ${bb.preset}`, Fb), bb
+        Zx = kx(await zx(xx.preset), null, xx.preset)
+      } catch (sx) {
+        return console.error(`Failed to load shader pack preset ${xx.preset}`, sx), xx
       }
-      const Hb = null === (Qb = bb.validation) || void 0 === Qb ? void 0 : Qb.failedInGame,
-        rb = void 0 !== Hb && (!0 === Hb || Hb.clientBuild !== (0, Sb.d)());
-      return Xb(bb, Yb) && !rb ? bb : await (0, Vb.replaceShaderPack)(bb, Yb, Lb) ? Yb : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), bb)
+      const Ux = null === (gx = xx.validation) || void 0 === gx ? void 0 : gx.failedInGame,
+        Fx = void 0 !== Ux && (!0 === Ux || Ux.clientBuild !== (0, bx.i)());
+      return wx(xx, Zx) && !Fx ? xx : await (0, Px.replaceShaderPack)(xx, Zx, px) ? Zx : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), xx)
     }
-    async function wb(bb) {
-      var Lb;
-      const Qb = await (0, Hb.f)(!0);
-      fb(bb.preset) && (null === Qb || void 0 === Qb ? void 0 : Qb.preset) === bb.preset && !0 === (null === (Lb = Qb.validation) || void 0 === Lb ? void 0 : Lb.ok) && Xb(Qb, bb) && await (0, Vb.replaceShaderPack)(Qb, {
-        ...Qb,
+    async function ax(xx) {
+      var px;
+      const gx = await (0, Ux.f)(!0);
+      fx(xx.preset) && (null === gx || void 0 === gx ? void 0 : gx.preset) === xx.preset && !0 === (null === (px = gx.validation) || void 0 === px ? void 0 : px.ok) && wx(gx, xx) && await (0, Px.replaceShaderPack)(gx, {
+        ...gx,
         validation: {
-          ...Qb.validation,
+          ...gx.validation,
           ok: !1,
           failedInGame: {
-            clientBuild: (0, Sb.d)()
+            clientBuild: (0, bx.i)()
           }
         }
       }, null)
     }
 
-    function Xb(bb, Lb) {
-      const Qb = Object.keys(bb.files);
-      return JSON.stringify(bb.manifest) === JSON.stringify(Lb.manifest) && Qb.length === Object.keys(Lb.files).length && Qb.every((Qb => Object.hasOwn(Lb.files, Qb) && bb.files[Qb] === Lb.files[Qb]))
+    function wx(xx, px) {
+      const gx = Object.keys(xx.files);
+      return JSON.stringify(xx.manifest) === JSON.stringify(px.manifest) && gx.length === Object.keys(px.files).length && gx.every((gx => Object.hasOwn(px.files, gx) && xx.files[gx] === px.files[gx]))
     }
   },
-  8628: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => mb,
-      g: () => Ab
+  8687: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => zx,
+      d: () => kx
     });
-    var Yb = Qb(4877),
-      Vb = Qb(4869),
-      Hb = Qb(5238);
-    const Sb = 33554432,
-      rb = 1024,
-      fb = 65536;
-    async function mb(bb) {
-      const Lb = (0, Hb.r)(bb);
-      if (Lb) {
-        if (Lb.size > Sb) throw new Hb.e("shaderPack:loadZipTooBig", {
-          megabytes: String(Sb / 1048576)
+    var Zx = gx(4897),
+      Px = gx(4890),
+      Ux = gx(5217);
+    const bx = 33554432,
+      Fx = 1024,
+      fx = 65536;
+    async function zx(xx) {
+      const px = (0, Ux.w)(xx);
+      if (px) {
+        if (px.size > bx) throw new Ux.d("shaderPack:loadZipTooBig", {
+          megabytes: String(bx / 1048576)
         });
-        return async function(bb) {
-          return Fb((0, Hb.i)(bb, rb).map((Lb => ({
-            path: Lb.path,
-            read: Qb => (0, Hb.o)(bb, Lb, Qb)
+        return async function(xx) {
+          return sx((0, Ux.l)(xx, Fx).map((px => ({
+            path: px.path,
+            read: gx => (0, Ux.s)(xx, px, gx)
           }))))
-        }(new Uint8Array(await Lb.arrayBuffer()))
+        }(new Uint8Array(await px.arrayBuffer()))
       }
-      return Fb(bb.map((bb => ({
-        path: (0, Hb.k)(bb),
-        read: Lb => async function(bb, Lb) {
-          return bb.size > Lb ? null : new Uint8Array(await bb.arrayBuffer())
-        }(bb, Lb)
+      return sx(xx.map((xx => ({
+        path: (0, Ux.o)(xx),
+        read: px => async function(xx, px) {
+          return xx.size > px ? null : new Uint8Array(await xx.arrayBuffer())
+        }(xx, px)
       }))))
     }
-    async function Ab(bb) {
-      return Fb(Object.keys(bb).map((Lb => {
-        const Qb = (new TextEncoder).encode(bb[Lb]);
+    async function kx(xx) {
+      return sx(Object.keys(xx).map((px => {
+        const gx = (new TextEncoder).encode(xx[px]);
         return {
-          path: Lb,
-          read: async bb => Qb.byteLength > bb ? null : Qb
+          path: px,
+          read: async xx => gx.byteLength > xx ? null : gx
         }
       })))
     }
-    async function Fb(bb) {
-      const Lb = function(bb) {
-          const Lb = bb.length > 0 ? bb[0].path.indexOf("/") : -1;
-          if (-1 === Lb) return bb;
-          const Qb = bb[0].path.slice(0, Lb + 1);
-          if (!bb.every((bb => bb.path.startsWith(Qb)))) return bb;
-          return bb.map((bb => ({
-            ...bb,
-            path: bb.path.slice(Qb.length)
+    async function sx(xx) {
+      const px = function(xx) {
+          const px = xx.length > 0 ? xx[0].path.indexOf("/") : -1;
+          if (-1 === px) return xx;
+          const gx = xx[0].path.slice(0, px + 1);
+          if (!xx.every((xx => xx.path.startsWith(gx)))) return xx;
+          return xx.map((xx => ({
+            ...xx,
+            path: xx.path.slice(gx.length)
           })))
-        }(bb.filter((bb => !(0, Hb.h)(bb.path)))),
-        Qb = Lb.filter((bb => "pack.json" === bb.path.toLowerCase()));
-      if (0 === Qb.length) throw new Hb.e("shaderPack:loadNoManifest");
-      if (Qb.length > 1) throw new Hb.e("shaderPack:loadDuplicateManifest");
-      const Sb = Qb[0],
-        rb = await Sb.read(fb);
-      if (null === rb) throw new Hb.e("shaderPack:loadManifestTooBig", {
-        kilobytes: String(fb / 1024)
+        }(xx.filter((xx => !(0, Ux.h)(xx.path)))),
+        gx = px.filter((xx => "pack.json" === xx.path.toLowerCase()));
+      if (0 === gx.length) throw new Ux.d("shaderPack:loadNoManifest");
+      if (gx.length > 1) throw new Ux.d("shaderPack:loadDuplicateManifest");
+      const bx = gx[0],
+        Fx = await bx.read(fx);
+      if (null === Fx) throw new Ux.d("shaderPack:loadManifestTooBig", {
+        kilobytes: String(fx / 1024)
       });
-      const mb = function(bb) {
-          let Lb;
+      const zx = function(xx) {
+          let px;
           try {
-            Lb = JSON.parse(bb)
-          } catch (mb) {
-            throw new Hb.e("shaderPack:loadManifestNotJson", {
-              error: mb.message
+            px = JSON.parse(xx)
+          } catch (zx) {
+            throw new Ux.d("shaderPack:loadManifestNotJson", {
+              error: zx.message
             }, {
-              cause: mb
+              cause: zx
             })
           }
-          if ("object" !== typeof Lb || null === Lb || Array.isArray(Lb)) throw new Hb.e("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof px || null === px || Array.isArray(px)) throw new Ux.d("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: Qb,
-            name: Yb,
-            author: Sb,
-            description: rb,
-            keepCircleShadows: fb
-          } = Lb;
-          if (void 0 === Qb) throw new Hb.e("shaderPack:loadNoApiVersion", {
-            version: String(Vb.d)
+            apiVersion: gx,
+            name: Zx,
+            author: bx,
+            description: Fx,
+            keepCircleShadows: fx
+          } = px;
+          if (void 0 === gx) throw new Ux.d("shaderPack:loadNoApiVersion", {
+            version: String(Px.e)
           });
-          if (!(0, Vb.h)(Qb)) throw new Hb.e("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(Qb),
-            version: String(Vb.d)
+          if (!(0, Px.l)(gx)) throw new Ux.d("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(gx),
+            version: String(Px.e)
           });
-          if ("string" !== typeof Yb || "" === Yb.trim()) throw new Hb.e("shaderPack:loadNoName");
-          if (void 0 !== Sb && null !== Sb && "string" !== typeof Sb) throw new Hb.e("shaderPack:loadAuthorNotString");
-          if (void 0 !== rb && null !== rb && "string" !== typeof rb) throw new Hb.e("shaderPack:loadDescriptionNotString");
-          if (void 0 !== fb && "boolean" !== typeof fb) throw new Hb.e("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof Zx || "" === Zx.trim()) throw new Ux.d("shaderPack:loadNoName");
+          if (void 0 !== bx && null !== bx && "string" !== typeof bx) throw new Ux.d("shaderPack:loadAuthorNotString");
+          if (void 0 !== Fx && null !== Fx && "string" !== typeof Fx) throw new Ux.d("shaderPack:loadDescriptionNotString");
+          if (void 0 !== fx && "boolean" !== typeof fx) throw new Ux.d("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: Qb,
-            name: Yb,
-            author: "string" === typeof Sb ? Sb : null,
-            description: "string" === typeof rb && "" !== rb.trim() ? rb : null,
-            keepCircleShadows: !0 === fb
+            apiVersion: gx,
+            name: Zx,
+            author: "string" === typeof bx ? bx : null,
+            description: "string" === typeof Fx && "" !== Fx.trim() ? Fx : null,
+            keepCircleShadows: !0 === fx
           }
-        }(wb(rb, Sb.path)),
-        Ab = Lb.filter((bb => bb.path.toLowerCase().endsWith(".wgsl"))).sort(((bb, Lb) => (0, Yb.j)(bb.path, Lb.path)));
-      if (0 === Ab.length) throw new Hb.e("shaderPack:loadNoWgsl");
-      if (Ab.length > Yb.b) throw new Hb.e("shaderPack:loadTooManyWgsl", {
-        count: String(Yb.b)
+        }(ax(Fx, bx.path)),
+        kx = px.filter((xx => xx.path.toLowerCase().endsWith(".wgsl"))).sort(((xx, px) => (0, Zx.k)(xx.path, px.path)));
+      if (0 === kx.length) throw new Ux.d("shaderPack:loadNoWgsl");
+      if (kx.length > Zx.b) throw new Ux.d("shaderPack:loadTooManyWgsl", {
+        count: String(Zx.b)
       });
-      const Fb = Ab.find(((bb, Lb) => Lb > 0 && bb.path === Ab[Lb - 1].path));
-      if (Fb) throw new Hb.e("shaderPack:loadDuplicatePath", {
-        path: Fb.path
+      const sx = kx.find(((xx, px) => px > 0 && xx.path === kx[px - 1].path));
+      if (sx) throw new Ux.d("shaderPack:loadDuplicatePath", {
+        path: sx.path
       });
-      const Xb = [];
-      let Gb = Yb.f;
-      for (const Vb of Ab) {
-        const bb = await Vb.read(Gb);
-        if (null === bb) throw new Hb.e("shaderPack:loadSourceTooBig", {
-          kilobytes: String(Yb.f / 1024)
+      const wx = [];
+      let Nx = Zx.c;
+      for (const Px of kx) {
+        const xx = await Px.read(Nx);
+        if (null === xx) throw new Ux.d("shaderPack:loadSourceTooBig", {
+          kilobytes: String(Zx.c / 1024)
         });
-        Gb -= bb.byteLength, Xb.push({
-          path: Vb.path,
-          source: wb(bb, Vb.path)
+        Nx -= xx.byteLength, wx.push({
+          path: Px.path,
+          source: ax(xx, Px.path)
         })
       }
       return {
-        manifest: mb,
-        files: Xb
+        manifest: zx,
+        files: wx
       }
     }
 
-    function wb(bb, Lb) {
+    function ax(xx, px) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(bb)
-      } catch (Qb) {
-        throw new Hb.e("shaderPack:loadNotUtf8", {
-          path: Lb
+        }).decode(xx)
+      } catch (gx) {
+        throw new Ux.d("shaderPack:loadNotUtf8", {
+          path: px
         }, {
-          cause: Qb
+          cause: gx
         })
       }
     }
   },
-  8682: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      forgetOwnShaderPack: () => Nb,
-      forgetShaderPackActiveHint: () => jb,
-      isOtherApiVersion: () => Kb,
-      isShaderPackActive: () => Jb,
-      loadOwnShaderPack: () => lb,
-      pageShaderPackValidationVersion: () => pb,
-      reconcileStoredShaderPackHint: () => ob,
-      removeShaderPack: () => gb,
-      replaceShaderPack: () => xb,
-      restoreOwnShaderPack: () => ab,
-      saveShaderPack: () => kb,
-      saveShaderPackIfNone: () => sb,
-      shaderPackNeedsCheck: () => Mb,
-      storedPackOutcome: () => eb,
-      storedShaderPackFiles: () => Xb,
-      switchShaderPack: () => ib,
-      toStoredShaderPack: () => wb
+  8724: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      forgetOwnShaderPack: () => Yx,
+      forgetShaderPackActiveHint: () => yx,
+      isOtherApiVersion: () => Hx,
+      isShaderPackActive: () => Tx,
+      loadOwnShaderPack: () => dx,
+      pageShaderPackValidationVersion: () => Bx,
+      reconcileStoredShaderPackHint: () => Xx,
+      removeShaderPack: () => Lx,
+      replaceShaderPack: () => hx,
+      restoreOwnShaderPack: () => vx,
+      saveShaderPack: () => Ix,
+      saveShaderPackIfNone: () => qx,
+      shaderPackNeedsCheck: () => ex,
+      storedPackOutcome: () => Cx,
+      storedShaderPackFiles: () => wx,
+      switchShaderPack: () => cx,
+      toStoredShaderPack: () => ax
     });
-    var Yb = Qb(4877),
-      Vb = Qb(4869),
-      Hb = Qb(40),
-      Sb = Qb(1179),
-      rb = Qb(4892),
-      fb = Qb(4886),
-      mb = Qb(4895);
-    const Ab = "shaderPackOwn";
-    let Fb = null;
+    var Zx = gx(4897),
+      Px = gx(4890),
+      Ux = gx(47),
+      bx = gx(1179),
+      Fx = gx(4909),
+      fx = gx(4902),
+      zx = gx(4916);
+    const kx = "shaderPackOwn";
+    let sx = null;
 
-    function wb(bb, Lb, Qb) {
+    function ax(xx, px, gx) {
       return {
-        manifest: bb.manifest,
-        files: (0, Yb.p)(bb.files),
-        validation: Lb,
-        ...Qb && {
-          listing: Qb
+        manifest: xx.manifest,
+        files: (0, Zx.w)(xx.files),
+        validation: px,
+        ...gx && {
+          listing: gx
         }
       }
     }
 
-    function Xb(bb) {
-      return Object.keys(bb.files).map((Lb => ({
-        path: Lb,
-        source: bb.files[Lb]
+    function wx(xx) {
+      return Object.keys(xx.files).map((px => ({
+        path: px,
+        source: xx.files[px]
       })))
     }
-    let Gb = Promise.resolve();
+    let Nx = Promise.resolve();
 
-    function Tb(bb) {
-      const Lb = Gb.then(bb);
-      return Gb = Lb.catch((() => {})), Lb
+    function lx(xx) {
+      const px = Nx.then(xx);
+      return Nx = px.catch((() => {})), px
     }
 
-    function kb(bb, Lb) {
-      return Tb((async () => {
-        const Qb = await zb(bb, Lb);
-        return Qb && void 0 === bb.preset && await Hb.f.removeItem(Ab), Qb
+    function Ix(xx, px) {
+      return lx((async () => {
+        const gx = await nx(xx, px);
+        return gx && void 0 === xx.preset && await Ux.d.removeItem(kx), gx
       }))
     }
 
-    function ib(bb, Lb) {
-      return Tb((async () => {
-        const Qb = await (0, fb.f)(!0);
-        return !(null !== Qb && void 0 === Qb.preset && !await Hb.f.setItem(Ab, Qb)) && (null === bb ? (await Pb(), !0) : zb(bb, Lb))
+    function cx(xx, px) {
+      return lx((async () => {
+        const gx = await (0, fx.f)(!0);
+        return !(null !== gx && void 0 === gx.preset && !await Ux.d.setItem(kx, gx)) && (null === xx ? (await ox(), !0) : nx(xx, px))
       }))
     }
 
-    function ab(bb) {
-      return Tb((async () => {
-        var Lb;
-        const Qb = null !== (Lb = await Hb.f.getItem(Ab)) && void 0 !== Lb ? Lb : null;
-        return null !== Qb && await zb(Qb, bb) ? (await Hb.f.removeItem(Ab), Qb) : null
+    function vx(xx) {
+      return lx((async () => {
+        var px;
+        const gx = null !== (px = await Ux.d.getItem(kx)) && void 0 !== px ? px : null;
+        return null !== gx && await nx(gx, xx) ? (await Ux.d.removeItem(kx), gx) : null
       }))
     }
-    async function lb() {
-      var bb;
-      return null !== (bb = await Hb.f.getItem(Ab)) && void 0 !== bb ? bb : null
+    async function dx() {
+      var xx;
+      return null !== (xx = await Ux.d.getItem(kx)) && void 0 !== xx ? xx : null
     }
 
-    function Nb() {
-      return Tb((async () => {
-        await Hb.f.removeItem(Ab)
+    function Yx() {
+      return lx((async () => {
+        await Ux.d.removeItem(kx)
       }))
     }
 
-    function sb(bb, Lb) {
-      return Tb((async () => null === await (0, fb.f)(!0) && zb(bb, Lb)))
+    function qx(xx, px) {
+      return lx((async () => null === await (0, fx.f)(!0) && nx(xx, px)))
     }
 
-    function xb(bb, Lb, Qb) {
-      return Tb((async () => JSON.stringify(await (0, fb.f)()) === JSON.stringify(bb) && (null === Lb ? (await Pb(), !0) : zb(Lb, Qb))))
+    function hx(xx, px, gx) {
+      return lx((async () => JSON.stringify(await (0, fx.f)()) === JSON.stringify(xx) && (null === px ? (await ox(), !0) : nx(px, gx))))
     }
-    async function zb(bb, Lb) {
-      const Qb = await Hb.f.setItem(fb.c, bb);
-      return Qb && Ib(bb, Lb), Qb
+    async function nx(xx, px) {
+      const gx = await Ux.d.setItem(fx.e, xx);
+      return gx && Dx(xx, px), gx
     }
-    async function Pb() {
-      await Hb.f.removeItem(fb.c), Hb.j.removeItem(Sb.e)
-    }
-
-    function gb() {
-      return Tb(Pb)
+    async function ox() {
+      await Ux.d.removeItem(fx.e), Ux.e.removeItem(bx.d)
     }
 
-    function Jb(bb, Lb) {
-      return "active" === eb(bb, Lb).kind
+    function Lx() {
+      return lx(ox)
     }
 
-    function eb(bb, Lb) {
-      var Qb;
-      if (null === bb) return {
+    function Tx(xx, px) {
+      return "active" === Cx(xx, px).kind
+    }
+
+    function Cx(xx, px) {
+      var gx;
+      if (null === xx) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (Kb(bb)) return {
+      if (Hx(xx)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Qb = bb.validation) || void 0 === Qb ? void 0 : Qb.ok) && (bb.validation.failedInGame || !bb.validation.fromRecheck)) return {
+      if (!1 === (null === (gx = xx.validation) || void 0 === gx ? void 0 : gx.ok) && (xx.validation.failedInGame || !xx.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Lb) return {
+      if (null === px) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const Yb = Mb(bb, Lb);
-      return !Yb && bb.validation.ok ? {
+      const Zx = ex(xx, px);
+      return !Zx && xx.validation.ok ? {
         kind: "active"
-      } : void 0 !== bb.preset ? {
+      } : void 0 !== xx.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: Yb ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: Zx ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Kb(bb) {
-      return !(0, Vb.h)(bb.manifest.apiVersion)
+    function Hx(xx) {
+      return !(0, Px.l)(xx.manifest.apiVersion)
     }
 
-    function pb(bb) {
-      return Fb ??= bb.o4((0, mb.shaderPackTextures)()), Fb
+    function Bx(xx) {
+      return sx ??= xx.JV((0, zx.shaderPackTextures)()), sx
     }
 
-    function Mb(bb, Lb) {
-      var Qb;
-      return (null === (Qb = bb.validation) || void 0 === Qb ? void 0 : Qb.headerVersion) !== pb(Lb)
+    function ex(xx, px) {
+      var gx;
+      return (null === (gx = xx.validation) || void 0 === gx ? void 0 : gx.headerVersion) !== Bx(px)
     }
 
-    function ob(bb) {
-      return Tb((async () => {
-        Ib(await (0, fb.f)(!0), bb)
+    function Xx(xx) {
+      return lx((async () => {
+        Dx(await (0, fx.f)(!0), xx)
       }))
     }
 
-    function jb() {
-      return Tb((async () => {
-        Hb.j.removeItem(Sb.e)
+    function yx() {
+      return lx((async () => {
+        Ux.e.removeItem(bx.d)
       }))
     }
 
-    function Ib(bb, Lb) {
-      null !== bb && Jb(bb, Lb) && !(0, rb.shaderPackPresetTestStopsForcing)(bb) ? Hb.j.setItem(Sb.e, !0) : Hb.j.removeItem(Sb.e)
+    function Dx(xx, px) {
+      null !== xx && Tx(xx, px) && !(0, Fx.shaderPackPresetTestStopsForcing)(xx) ? Ux.e.setItem(bx.d, !0) : Ux.e.removeItem(bx.d)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

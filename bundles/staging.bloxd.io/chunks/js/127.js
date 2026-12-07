@@ -1,26 +1,26 @@
 export const id = 127;
 export const ids = [127];
 export const modules = {
-  6902: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => Nb
+  6919: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => Yx
     });
-    var Yb = Qb(1905),
-      Vb = Qb(73),
-      Hb = Qb(1477),
-      Sb = Qb(1400),
-      rb = Qb(1395),
-      fb = Qb(2612),
-      mb = Qb(1889),
-      Ab = Qb(1821),
-      Fb = Qb(1390),
-      wb = Qb(23),
-      Xb = Qb(1811),
-      Gb = Qb(1729),
-      Tb = Qb(4631),
-      kb = Qb(1916),
-      ib = Qb(1569);
-    const ab = [{
+    var Zx = gx(1855),
+      Px = gx(74),
+      Ux = gx(1429),
+      bx = gx(1369),
+      Fx = gx(1363),
+      fx = gx(2627),
+      zx = gx(1844),
+      kx = gx(1780),
+      sx = gx(1359),
+      ax = gx(24),
+      wx = gx(1770),
+      Nx = gx(1693),
+      lx = gx(4663),
+      Ix = gx(1867),
+      cx = gx(1526);
+    const vx = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,77 +33,77 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      lb = {
+      dx = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function Nb() {
+    function Yx() {
       const {
-        t: bb
-      } = (0, Hb.F)(), Lb = (0, mb.useNavigatePreserveSearch)(), Qb = (0, Yb.v)(), {
-        isUserContextUpdating: Nb
-      } = (0, Sb.e)(), sb = (0, fb.d)("studio"), xb = (0, rb.k)(), zb = (Pb = Qb.pathname).startsWith(kb.t) ? null : Pb.startsWith(lb.docs) ? "docs" : Pb.startsWith(lb.leaderboard) ? "leaderboard" : "myGames";
-      var Pb;
-      const gb = function(bb) {
-        return bb.startsWith(kb.t) ? {
+        t: xx
+      } = (0, Ux.D)(), px = (0, zx.useNavigatePreserveSearch)(), gx = (0, Zx.t)(), {
+        isUserContextUpdating: Yx
+      } = (0, bx.c)(), qx = (0, fx.b)("studio"), hx = (0, Fx.m)(), nx = (ox = gx.pathname).startsWith(Ix.r) ? null : ox.startsWith(dx.docs) ? "docs" : ox.startsWith(dx.leaderboard) ? "leaderboard" : "myGames";
+      var ox;
+      const Lx = function(xx) {
+        return xx.startsWith(Ix.r) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: lb.myGames
+          to: dx.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(Qb.pathname);
-      return (0, Vb.useEffect)((() => {
-        wb.c.set({
+      }(gx.pathname);
+      return (0, Px.useEffect)((() => {
+        ax.e.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, ib.jsxs)("div", {
+      }), []), (0, cx.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [sb && (0, ib.jsx)("aside", {
+        children: [qx && (0, cx.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, ib.jsx)(Tb.d, {})
-        }), (0, ib.jsxs)("div", {
+          children: (0, cx.jsx)(lx.b, {})
+        }), (0, cx.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, ib.jsxs)("div", {
+          children: [(0, cx.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, ib.jsx)(Fb.d, {
+            children: [(0, cx.jsx)(sx.c, {
               show: !0,
-              socialBarIsDocked: sb
-            }), (0, ib.jsxs)("nav", {
+              socialBarIsDocked: qx
+            }), (0, cx.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, ib.jsx)(Xb.c, {
-                icon: gb.icon,
+              children: [(0, cx.jsx)(wx.e, {
+                icon: Lx.icon,
                 onClick: () => {
-                  Lb(gb.to)
+                  px(Lx.to)
                 },
-                children: bb(gb.title)
-              }), (0, ib.jsx)("div", {
+                children: xx(Lx.title)
+              }), (0, cx.jsx)("div", {
                 className: "StudioNavTabs",
-                children: ab.map((Qb => (0, ib.jsxs)(Xb.ab, {
-                  active: zb === Qb.id,
-                  href: lb[Qb.id],
+                children: vx.map((gx => (0, cx.jsxs)(wx.S, {
+                  active: nx === gx.id,
+                  href: dx[gx.id],
                   onClick: () => {
-                    Lb(lb[Qb.id])
+                    px(dx[gx.id])
                   },
-                  children: [(0, ib.jsx)(Gb.b, {
-                    name: Qb.icon
-                  }), !xb && bb(Qb.title)]
-                }, Qb.id)))
+                  children: [(0, cx.jsx)(Nx.b, {
+                    name: gx.icon
+                  }), !hx && xx(gx.title)]
+                }, gx.id)))
               })]
             })]
-          }), (0, ib.jsxs)("main", {
+          }), (0, cx.jsxs)("main", {
             className: "StudioBottom",
-            children: [Nb && (0, ib.jsx)("div", {
+            children: [Yx && (0, cx.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, ib.jsx)(Ab.c, {})
-            }), !Nb && (0, ib.jsx)("div", {
+              children: (0, cx.jsx)(kx.e, {})
+            }), !Yx && (0, cx.jsx)("div", {
               className: "StudioContent",
-              children: (0, ib.jsx)(Yb.g, {})
+              children: (0, cx.jsx)(Zx.h, {})
             })]
           })]
         })]
@@ -112,4 +112,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -6105,10 +6105,6 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   margin-top: auto
 }
 
-.StorePortrait .StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks li:nth-child(n+4):not(:last-child) {
-  display: none
-}
-
 .StorePortrait .StoreSuperRankTile.StoreHyperRankTile .StoreHyperRankTileStage {
   padding-bottom: .4rem
 }

@@ -1,598 +1,598 @@
 export const id = 100;
 export const ids = [100];
 export const modules = {
-  6661: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => mb,
-      f: () => rb,
-      h: () => fb,
-      k: () => Vb,
-      n: () => Hb
+  6663: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => zx,
+      d: () => Fx,
+      e: () => fx,
+      h: () => Px,
+      i: () => Ux
     });
-    var Yb = Qb(6668);
+    var Zx = gx(6668);
 
-    function Vb(bb, Lb) {
-      return "load" === Lb ? `wb:${bb}` : `wb:${bb}:${Lb}`
+    function Px(xx, px) {
+      return "load" === px ? `wb:${xx}` : `wb:${xx}:${px}`
     }
 
-    function Hb(bb) {
-      if (bb.length < 2 || "w" !== bb[0] || "b" !== bb[1]) return null;
-      if (2 === bb.length) return "load";
-      if (3 === bb.length || ":" !== bb[2]) return null;
-      let Lb = 3;
-      for (; Lb < bb.length && ":" !== bb[Lb];) Lb++;
-      return Lb === bb.length ? "load" : Sb(bb, Lb + 1, "ahead") ? "ahead" : Sb(bb, Lb + 1, "reload") ? "reload" : "optional"
+    function Ux(xx) {
+      if (xx.length < 2 || "w" !== xx[0] || "b" !== xx[1]) return null;
+      if (2 === xx.length) return "load";
+      if (3 === xx.length || ":" !== xx[2]) return null;
+      let px = 3;
+      for (; px < xx.length && ":" !== xx[px];) px++;
+      return px === xx.length ? "load" : bx(xx, px + 1, "ahead") ? "ahead" : bx(xx, px + 1, "reload") ? "reload" : "optional"
     }
 
-    function Sb(bb, Lb, Qb) {
-      if (bb.length - Lb !== Qb.length) return !1;
-      for (let Yb = 0; Yb < Qb.length; Yb++)
-        if (bb[Lb + Yb] !== Qb[Yb]) return !1;
+    function bx(xx, px, gx) {
+      if (xx.length - px !== gx.length) return !1;
+      for (let Zx = 0; Zx < gx.length; Zx++)
+        if (xx[px + Zx] !== gx[Zx]) return !1;
       return !0
     }
 
-    function rb(bb) {
-      if (null === Hb(bb) || 2 === bb.length) return null;
-      const Lb = bb.indexOf(":", 3),
-        Qb = -1 === Lb ? bb.slice(3) : bb.slice(3, Lb);
-      return Object.prototype.hasOwnProperty.call(Yb.c, Qb) ? Qb : "other"
+    function Fx(xx) {
+      if (null === Ux(xx) || 2 === xx.length) return null;
+      const px = xx.indexOf(":", 3),
+        gx = -1 === px ? xx.slice(3) : xx.slice(3, px);
+      return Object.prototype.hasOwnProperty.call(Zx.d, gx) ? gx : "other"
     }
 
-    function fb(bb) {
-      const Lb = "bloxd_wasm_";
-      return "bloxd_wasm" === bb ? "core" : bb.startsWith(Lb) ? bb.slice(11) : bb
+    function fx(xx) {
+      const px = "bloxd_wasm_";
+      return "bloxd_wasm" === xx ? "core" : xx.startsWith(px) ? xx.slice(11) : xx
     }
 
-    function mb(bb) {
-      return "load" === Hb(bb)
+    function zx(xx) {
+      return "load" === Ux(xx)
     }
   },
-  6668: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb
+  6668: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Zx
     });
-    const Yb = {
-      bloxd_wasm: () => "2510d50c7cafd2544a1491da3eee604eb589f472569e343d9a2b6d9df180701e",
-      bloxd_wasm_client: () => "dc93d1d03029671975769801111fdc3580917cc124fbd42db12fd86bb72e0b86",
-      bloxd_wasm_workers: () => "4d497318d56ea0646acb85cf223a675e61bd9a13e5bcf382549e7633703a78da",
-      bloxd_wasm_models: () => "2d3ac24c70f75217c947475bd94602105d65fba96a4b6f0fd7bd2ce94ce962b0",
-      bloxd_wasm_webgpu: () => "224f6e6d345698fe7815637d873379cbc12c21e549a8b638f477dab8f792797c",
-      bloxd_wasm_webgl: () => "4539871ee86ed11329f12accb786ca60df067b46911ce128ca5b4509838159dc",
-      bloxd_wasm_webgl1: () => "e26313c2422a941a21c54e2d183f42d28732055403951a48378b8ec82c1172ee",
-      bloxd_wasm_replay: () => "14998aeb951bf150bbd1b53fc1b4999ca2856d91edd5b27636a9d95581dbd8e3",
-      bloxd_wasm_recorder: () => "8bfe3b59d2952bb876cc4d102426879a84c74980b7a6eb2aa97457d242b08a8c",
-      bloxd_wasm_anim: () => "6e98f75f802ac7b0b66be932a499d6f9dc67a2031e75365e3d36008847d83953",
-      bloxd_wasm_textures: () => "142f069d74b5b627a3b07df43d02c57937e204c3f79b2992e3f45e6e1e82ae9a",
-      bloxd_wasm_shader_pack: () => "0c9d3697c82d82c3c8a70f92990e77eedd12e17ff3bb3ce95520f35ff47444bf"
+    const Zx = {
+      bloxd_wasm: () => "502d5b50ce12361c56afcd12d2352a527de968713dd1e8aae45e46cbe5920335",
+      bloxd_wasm_client: () => "d71de7e2a4894b4b84dca602f413ee9e2640a00366ff1475d5e8b1df5b2c73ad",
+      bloxd_wasm_workers: () => "5966fb8188b0d1bccd97ca3dbbb1e3a118e31ba97391264a19484afbbb31dda3",
+      bloxd_wasm_models: () => "2b1ce208f6e74c377e1a01cdc5388d1f864c8e62af878394ef23fbc783dab929",
+      bloxd_wasm_webgpu: () => "66f3d9eaef063afda6c439c28991fc9688164d32d521c5db30d8ad21af9c1427",
+      bloxd_wasm_webgl: () => "1e3f53d98d014c22f0d20bf0f1338e71b54a367ca1a1a3364678966902e8b072",
+      bloxd_wasm_webgl1: () => "74a81381f5e78f444b0f1c377b48c8d6806dcdc539bbfa616b74a75fe932560c",
+      bloxd_wasm_replay: () => "7fe0473b4dee9cf16fe5407b4e8432b1096e679a5e8adc5aee6267342e0de036",
+      bloxd_wasm_recorder: () => "00fb1e69b62b2e6c0241177f9f4f2ddc8fee515d0907d8ecc8cb3424edb3d485",
+      bloxd_wasm_anim: () => "724c38602ee39068e530ccfdd074b0f76f5907a12694bbe71b064ebbd75dd96a",
+      bloxd_wasm_textures: () => "59f351b0c058a1cf45a93ffb487d97c29ae9587a82baf6926e1a6b543c710c56",
+      bloxd_wasm_shader_pack: () => "d023e619f4e1aea26d62a6454ec46b43798c55d0055177f90b6ce8c7b6cf0e34"
     }
   },
-  6655: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => cL,
-      e: () => aQ,
-      h: () => dL,
-      l: () => YQ,
-      p: () => nL,
-      q: () => bQ,
-      t: () => tL,
-      w: () => DL,
-      y: () => ML,
-      z: () => iQ,
-      B: () => kQ,
-      D: () => UL,
-      G: () => hL
+  6661: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Gp,
+      d: () => dg,
+      g: () => xg,
+      i: () => Pg,
+      l: () => jp,
+      o: () => pg,
+      s: () => tp,
+      v: () => rp,
+      z: () => ep,
+      C: () => vg,
+      E: () => cg,
+      H: () => mp,
+      J: () => Wp
     });
-    var Yb = Qb(2975);
-    const Vb = Function.prototype.toString,
-      Hb = RegExp.prototype.exec,
-      Sb = Reflect.apply,
-      rb = Function.prototype.call,
-      fb = Function.prototype.apply,
-      mb = Function.prototype.bind,
-      Ab = Object.defineProperty,
-      Fb = Uint8Array;
-    let wb, Xb;
+    var Zx = gx(3027);
+    const Px = Function.prototype.toString,
+      Ux = RegExp.prototype.exec,
+      bx = Reflect.apply,
+      Fx = Function.prototype.call,
+      fx = Function.prototype.apply,
+      zx = Function.prototype.bind,
+      kx = Object.defineProperty,
+      sx = Uint8Array;
+    let ax, wx;
     try {
-      wb = globalThis.crypto, Xb = void 0 === wb || null === wb ? void 0 : wb.getRandomValues
+      ax = globalThis.crypto, wx = void 0 === ax || null === ax ? void 0 : ax.getRandomValues
     } catch {}
-    const Gb = "bloxdBindApply";
-    let Tb;
+    const Nx = "bloxdBindApply";
+    let lx;
     try {
-      const bb = rb;
-      Ab(bb, Gb, {
+      const xx = Fx;
+      kx(xx, Nx, {
         __proto__: null,
-        value: mb,
+        value: zx,
         configurable: !0
       });
       try {
-        Tb = bb[Gb](fb)
+        lx = xx[Nx](fx)
       } finally {
-        delete bb[Gb]
+        delete xx[Nx]
       }
     } catch {}
-    const kb = 16,
-      ib = 256,
-      ab = 0,
-      lb = 1,
-      Nb = 2,
-      sb = 3;
-    let xb, zb = ab,
-      Pb = Sb,
-      gb = 0;
+    const Ix = 16,
+      cx = 256,
+      vx = 0,
+      dx = 1,
+      Yx = 2,
+      qx = 3;
+    let hx, nx = vx,
+      ox = bx,
+      Lx = 0;
 
-    function Jb(bb, Lb) {
-      return bb === `function ${Lb}() { [native code] }` || bb === `function ${Lb}() {\n    [native code]\n}`
+    function Tx(xx, px) {
+      return xx === `function ${px}() { [native code] }` || xx === `function ${px}() {\n    [native code]\n}`
     }
-    const eb = 0,
-      Kb = 1,
-      pb = 2;
-    let Mb = eb;
+    const Cx = 0,
+      Hx = 1,
+      Bx = 2;
+    let ex = Cx;
 
-    function ob(bb, Lb, Qb) {
-      if (Mb === pb && zb === lb && ! function() {
-          const bb = xb;
-          return gb >= ib && (Pb(Xb, wb, [bb]), gb = 0), bb[gb++] < 256 / kb
-        }()) return function(bb, Lb, Qb) {
-        return Pb(bb, Lb, Qb ?? 0)
+    function Xx(xx, px, gx) {
+      if (ex === Bx && nx === dx && ! function() {
+          const xx = hx;
+          return Lx >= cx && (ox(wx, ax, [xx]), Lx = 0), xx[Lx++] < 256 / Ix
+        }()) return function(xx, px, gx) {
+        return ox(xx, px, gx ?? 0)
       }(...arguments);
-      if (Mb === eb || zb === Nb) return Sb(bb, Lb, Qb);
-      let Yb;
-      Mb = eb;
+      if (ex === Cx || nx === Yx) return bx(xx, px, gx);
+      let Zx;
+      ex = Cx;
       try {
-        zb === ab && (zb = sb, zb = function() {
-          const bb = Sb(Vb, Sb, []);
-          if (Jb(bb, "apply")) return Nb;
-          if (null === Sb(Hb, /\(\.\.\.arguments\)/, [bb]) && null === Sb(Hb, /^function\s*\(\.\.\.[\w$]+\)/, [bb])) return Nb;
-          if ("function" !== typeof Tb || "function" !== typeof rb || "function" !== typeof fb || "function" !== typeof mb || "function" !== typeof Ab || "function" !== typeof Xb || "function" !== typeof Fb || !Jb(Sb(Vb, rb, []), "call") || !Jb(Sb(Vb, fb, []), "apply") || !Jb(Sb(Vb, mb, []), "bind") || !Jb(Sb(Vb, Ab, []), "defineProperty") || !Jb(Sb(Vb, Xb, []), "getRandomValues") || !Jb(Sb(Vb, Fb, []), "Uint8Array")) return Nb;
-          const Lb = Tb,
-            Qb = {},
-            Yb = function(bb) {
-              return this === Qb && bb === Qb
+        nx === vx && (nx = qx, nx = function() {
+          const xx = bx(Px, bx, []);
+          if (Tx(xx, "apply")) return Yx;
+          if (null === bx(Ux, /\(\.\.\.arguments\)/, [xx]) && null === bx(Ux, /^function\s*\(\.\.\.[\w$]+\)/, [xx])) return Yx;
+          if ("function" !== typeof lx || "function" !== typeof Fx || "function" !== typeof fx || "function" !== typeof zx || "function" !== typeof kx || "function" !== typeof wx || "function" !== typeof sx || !Tx(bx(Px, Fx, []), "call") || !Tx(bx(Px, fx, []), "apply") || !Tx(bx(Px, zx, []), "bind") || !Tx(bx(Px, kx, []), "defineProperty") || !Tx(bx(Px, wx, []), "getRandomValues") || !Tx(bx(Px, sx, []), "Uint8Array")) return Yx;
+          const px = lx,
+            gx = {},
+            Zx = function(xx) {
+              return this === gx && xx === gx
             };
           try {
-            if (!0 !== Lb(Yb, Qb, [Qb])) return Nb;
-            const bb = new Fb(ib);
-            Lb(Xb, wb, [bb]), xb = bb
+            if (!0 !== px(Zx, gx, [gx])) return Yx;
+            const xx = new sx(cx);
+            px(wx, ax, [xx]), hx = xx
           } catch {
-            return Nb
+            return Yx
           }
-          return Pb = Lb, lb
-        }()), Yb = Sb(bb, Lb, Qb)
-      } catch (Gb) {
-        throw zb = Nb, Gb
+          return ox = px, dx
+        }()), Zx = bx(xx, px, gx)
+      } catch (Nx) {
+        throw nx = Yx, Nx
       }
-      return Mb = pb, Yb
+      return ex = Bx, Zx
     }
-    let jb = Sb;
+    let yx = bx;
 
-    function Ib() {
-      return (jb === Sb ? 0 : 3) + Mb
-    }
-
-    function Eb() {
-      const bb = Ib();
-      return jb = Sb, bb
+    function Dx() {
+      return (yx === bx ? 0 : 3) + ex
     }
 
-    function Ob(bb) {
-      jb = bb >= 3 ? ob : Sb, Mb = bb % 3
-    }
-    const Bb = Function.prototype.toString,
-      hb = Object.getOwnPropertyDescriptor,
-      tb = Object.prototype.hasOwnProperty,
-      Cb = RegExp.prototype.exec,
-      qb = TextEncoder.prototype.encodeInto,
-      ub = String.prototype.startsWith,
-      cb = Number.prototype.toString,
-      yb = WeakMap.prototype.get,
-      Wb = WeakMap.prototype.set,
-      Db = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      Ub = new TextEncoder,
-      Zb = new Uint8Array(1024),
-      nb = 9999999,
-      vb = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      Rb = new WeakMap;
-
-    function db(bb) {
-      if ("function" !== typeof bb) return "#a0.0";
-      const Lb = jb(yb, Rb, [bb]);
-      if (void 0 !== Lb) return Lb;
-      const Qb = jb(Bb, bb, []),
-        Yb = Qb.length > nb ? nb : Qb.length,
-        Vb = `#${function(bb,Lb){const Qb=jb(Cb,Db,[Lb]);if(null===Qb)return"s";const Yb=Qb[1];if("ProxyObject"===Yb)return"p";if(""!==Yb)return jb(ub,Yb,["bound "])?"b":"n";try{const Lb=hb(bb,"name"),Qb=void 0!==Lb&&jb(tb,Lb,["value"])?Lb.value:void 0;return"string"===typeof Qb&&jb(ub,Qb,["bound "])?"b":"p"}catch{return"p"}}(bb,Qb)}${Yb}.${function(bb){const{written:Lb}=jb(qb,Ub,[bb,Zb]);let Qb=2166136261;for(let Yb=0;Yb<Lb;Yb++)Qb=(Qb^Zb[Yb])>>>0,Qb=Qb+(Qb<<1)+(Qb<<4)+(Qb<<7)+(Qb<<8)+(Qb<<24)>>>0;return jb(cb,Qb,[36])}(Qb)}`;
-      return jb(Wb, Rb, [bb, Vb]), Vb
+    function Jx() {
+      const xx = Dx();
+      return yx = bx, xx
     }
 
-    function bL(bb) {
-      const Lb = jb(Cb, vb, [bb]);
-      return null === Lb ? bb : Lb[1]
+    function Qx(xx) {
+      yx = xx >= 3 ? Xx : bx, ex = xx % 3
     }
-    var LL = Qb(2997),
-      QL = Qb(6661);
-    const YL = Function.prototype.toString,
-      VL = Object.getOwnPropertyDescriptor,
-      HL = RegExp.prototype.exec,
-      SL = Object.prototype.hasOwnProperty,
-      rL = Set.prototype.has,
-      fL = WeakMap.prototype.get,
-      mL = WeakMap.prototype.set,
-      AL = Reflect.get,
-      FL = Object.getPrototypeOf,
-      wL = Date.now,
-      XL = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const Kx = Function.prototype.toString,
+      Wx = Object.getOwnPropertyDescriptor,
+      tx = Object.prototype.hasOwnProperty,
+      Ox = RegExp.prototype.exec,
+      Vx = TextEncoder.prototype.encodeInto,
+      Mx = String.prototype.startsWith,
+      Gx = Number.prototype.toString,
+      Sx = WeakMap.prototype.get,
+      ux = WeakMap.prototype.set,
+      ix = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      rx = new TextEncoder,
+      mx = new Uint8Array(1024),
+      Ex = 9999999,
+      jx = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      Rx = new WeakMap;
 
-    function GL(bb, Lb, Qb) {
+    function Ax(xx) {
+      if ("function" !== typeof xx) return "#a0.0";
+      const px = yx(Sx, Rx, [xx]);
+      if (void 0 !== px) return px;
+      const gx = yx(Kx, xx, []),
+        Zx = gx.length > Ex ? Ex : gx.length,
+        Px = `#${function(xx,px){const gx=yx(Ox,ix,[px]);if(null===gx)return"s";const Zx=gx[1];if("ProxyObject"===Zx)return"p";if(""!==Zx)return yx(Mx,Zx,["bound "])?"b":"n";try{const px=Wx(xx,"name"),gx=void 0!==px&&yx(tx,px,["value"])?px.value:void 0;return"string"===typeof gx&&yx(Mx,gx,["bound "])?"b":"p"}catch{return"p"}}(xx,gx)}${Zx}.${function(xx){const{written:px}=yx(Vx,rx,[xx,mx]);let gx=2166136261;for(let Zx=0;Zx<px;Zx++)gx=(gx^mx[Zx])>>>0,gx=gx+(gx<<1)+(gx<<4)+(gx<<7)+(gx<<8)+(gx<<24)>>>0;return yx(Gx,gx,[36])}(gx)}`;
+      return yx(ux, Rx, [xx, Px]), Px
+    }
+
+    function xp(xx) {
+      const px = yx(Ox, jx, [xx]);
+      return null === px ? xx : px[1]
+    }
+    var pp = gx(3038),
+      gp = gx(6663);
+    const Zp = Function.prototype.toString,
+      Pp = Object.getOwnPropertyDescriptor,
+      Up = RegExp.prototype.exec,
+      bp = Object.prototype.hasOwnProperty,
+      Fp = Set.prototype.has,
+      fp = WeakMap.prototype.get,
+      zp = WeakMap.prototype.set,
+      kp = Reflect.get,
+      sp = Object.getPrototypeOf,
+      ap = Date.now,
+      wp = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function Np(xx, px, gx) {
       return {
-        code: bb,
-        holder: Lb,
-        key: Qb,
+        code: xx,
+        holder: px,
+        key: gx,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${Qb}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${gx}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function TL() {
-      return XL
+    function lp() {
+      return wp
     }
-    const kL = XL?.Instance.prototype,
-      iL = XL?.Memory.prototype;
+    const Ip = wp?.Instance.prototype,
+      cp = wp?.Memory.prototype;
 
-    function aL() {
-      return iL
+    function vp() {
+      return cp
     }
-    let lL, NL;
+    let dp, Yp;
     try {
-      const bb = globalThis.crypto,
-        Lb = bb?.subtle;
-      lL = bb ? FL(bb) : void 0, NL = Lb ? FL(Lb) : void 0
+      const xx = globalThis.crypto,
+        px = xx?.subtle;
+      dp = xx ? sp(xx) : void 0, Yp = px ? sp(px) : void 0
     } catch {}
 
-    function sL(bb, Lb) {
-      for (let Qb = bb; void 0 !== Qb && null !== Qb; Qb = FL(Qb)) {
-        const bb = VL(Qb, Lb);
-        if (bb) return bb
+    function qp(xx, px) {
+      for (let gx = xx; void 0 !== gx && null !== gx; gx = sp(gx)) {
+        const xx = Pp(gx, px);
+        if (xx) return xx
       }
     }
-    const xL = [GL("in", TL, "instantiate", {
+    const hp = [Np("in", lp, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), GL("is", TL, "instantiateStreaming", {
+    }), Np("is", lp, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), GL("co", TL, "compile", {
+    }), Np("co", lp, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), GL("cs", TL, "compileStreaming", {
+    }), Np("cs", lp, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), GL("mo", TL, "Module", {
+    }), Np("mo", lp, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), GL("it", TL, "Instance", {
+    }), Np("it", lp, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), GL("me", TL, "Memory", {
+    }), Np("me", lp, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), GL("ex", (function() {
-      return kL
+    }), Np("ex", (function() {
+      return Ip
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), GL("bu", aL, "buffer", {
+    }), Np("bu", vp, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), GL("gr", aL, "grow", {
+    }), Np("gr", vp, "grow", {
       tier: "punished"
-    }), GL("rc", (function() {
+    }), Np("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), GL("cr", (function() {
+    }), "clone"), Np("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), GL("su", (function() {
-      return lL
+    }), Np("su", (function() {
+      return dp
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), GL("dg", (function() {
-      return NL
+    }), Np("dg", (function() {
+      return Yp
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function zL(bb) {
-      let Lb;
+    function np(xx) {
+      let px;
       try {
-        const Qb = AL(globalThis, bb);
-        Lb = "function" === typeof Qb ? Qb.prototype : void 0
+        const gx = kp(globalThis, xx);
+        px = "function" === typeof gx ? gx.prototype : void 0
       } catch {}
-      return () => Lb
+      return () => px
     }
 
-    function PL(bb, Lb, Qb) {
-      return Qb.map((Qb => GL(bb, Lb, Qb)))
+    function op(xx, px, gx) {
+      return gx.map((gx => Np(xx, px, gx)))
     }
-    const gL = GL("rx", zL("HTMLCanvasElement"), "getContext"),
-      JL = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      eL = {
-        webgpu: [...PL("gd", zL("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...PL("gq", zL("GPUQueue"), ["submit", "writeBuffer"]), ...PL("ge", zL("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...PL("gp", zL("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), gL],
-        webgl: [...PL("g2", zL("WebGL2RenderingContext"), [...JL, "drawArraysInstanced", "drawElementsInstanced"]), gL],
-        webgl1: [...PL("g1", zL("WebGLRenderingContext"), JL), gL]
+    const Lp = Np("rx", np("HTMLCanvasElement"), "getContext"),
+      Tp = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      Cp = {
+        webgpu: [...op("gd", np("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...op("gq", np("GPUQueue"), ["submit", "writeBuffer"]), ...op("ge", np("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...op("gp", np("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), Lp],
+        webgl: [...op("g2", np("WebGL2RenderingContext"), [...Tp, "drawArraysInstanced", "drawElementsInstanced"]), Lp],
+        webgl1: [...op("g1", np("WebGLRenderingContext"), Tp), Lp]
       };
-    let KL = [];
-    const pL = new WeakMap;
+    let Hp = [];
+    const Bp = new WeakMap;
 
-    function ML(bb, Lb) {
-      const Qb = Eb();
+    function ep(xx, px) {
+      const gx = Jx();
       try {
-        jb(mL, pL, [bb, Lb])
+        yx(zp, Bp, [xx, px])
       } finally {
-        Ob(Qb)
+        Qx(gx)
       }
     }
 
-    function oL(bb) {
+    function Xp(xx) {
       try {
-        const Lb = GQ(bb),
-          Qb = jb(fL, pL, [Lb]);
-        return QQ(Qb, bb) ? jL(bb, !0) : `${jL(bb,!1)}${db(Qb??Lb)}`
+        const px = lg(xx),
+          gx = yx(fp, Bp, [px]);
+        return Zg(gx, xx) ? yp(xx, !0) : `${yp(xx,!1)}${Ax(gx??px)}`
       } catch {
-        return `${jL(bb,!1)}${db(void 0)}`
+        return `${yp(xx,!1)}${Ax(void 0)}`
       }
     }
 
-    function jL(bb, Lb) {
+    function yp(xx, px) {
       let {
-        code: Qb,
-        key: Yb
-      } = bb;
-      return `wh:${Qb}${Lb?"-dbg":""}:${Yb}`
+        code: gx,
+        key: Zx
+      } = xx;
+      return `wh:${gx}${px?"-dbg":""}:${Zx}`
     }
 
-    function IL(bb) {
-      return Object.values(eL).flatMap((Lb => Lb.map((Lb => jL(Lb, bb)))))
+    function Dp(xx) {
+      return Object.values(Cp).flatMap((px => px.map((px => yp(px, xx)))))
     }
-    const EL = new Set(IL(!0)),
-      OL = new Set([...IL(!1), ...EL]),
-      BL = jL(gL, !1);
+    const Jp = new Set(Dp(!0)),
+      Qp = new Set([...Dp(!1), ...Jp]),
+      Kp = yp(Lp, !1);
 
-    function hL(bb) {
-      KL = eL[bb]
+    function Wp(xx) {
+      Hp = Cp[xx]
     }
 
-    function tL(bb) {
-      const Lb = Eb();
+    function tp(xx) {
+      const px = Jx();
       try {
-        return CL(bb) || CL(bL(bb))
+        return Op(xx) || Op(xp(xx))
       } finally {
-        Ob(Lb)
+        Qx(px)
       }
     }
 
-    function CL(bb) {
-      return jb(rL, OL, [bb])
+    function Op(xx) {
+      return yx(Fp, Qp, [xx])
     }
 
-    function qL(bb) {
-      return new Set(xL.filter((Lb => Lb.tier === bb)).map((bb => `wh:${bb.code}`)))
+    function Vp(xx) {
+      return new Set(hp.filter((px => px.tier === xx)).map((xx => `wh:${xx.code}`)))
     }
-    const uL = qL("punished"),
-      cL = !1,
-      yL = new Set(LL.b),
-      WL = qL("weighted");
+    const Mp = Vp("punished"),
+      Gp = !1,
+      Sp = new Set(pp.c),
+      ip = Vp("weighted");
 
-    function DL(bb) {
-      const Lb = Eb();
+    function rp(xx) {
+      const px = Jx();
       try {
-        return ZL(bL(bb))
+        return Ep(xp(xx))
       } finally {
-        Ob(Lb)
+        Qx(px)
       }
     }
 
-    function UL(bb) {
-      const Lb = Eb();
+    function mp(xx) {
+      const px = Jx();
       try {
-        return bL(bb)
+        return xp(xx)
       } finally {
-        Ob(Lb)
+        Qx(px)
       }
     }
 
-    function ZL(bb) {
-      return jb(rL, WL, [bb])
+    function Ep(xx) {
+      return yx(Fp, ip, [xx])
     }
 
-    function nL(bb) {
-      const Lb = Eb();
+    function jp(xx) {
+      const px = Jx();
       try {
-        return vL(bb)
+        return Rp(xx)
       } finally {
-        Ob(Lb)
+        Qx(px)
       }
     }
 
-    function vL(bb) {
-      return jb(rL, yL, [bb])
+    function Rp(xx) {
+      return yx(Fp, Sp, [xx])
     }
 
-    function RL(bb) {
-      return (0, QL.e)(bb) || jb(rL, uL, [bb])
+    function Ap(xx) {
+      return (0, gp.b)(xx) || yx(Fp, Mp, [xx])
     }
 
-    function dL(bb) {
-      const Lb = Eb();
+    function xg(xx) {
+      const px = Jx();
       try {
-        return RL(bb) || vL(bb)
+        return Ap(xx) || Rp(xx)
       } finally {
-        Ob(Lb)
+        Qx(px)
       }
     }
 
-    function bQ(bb) {
-      const Lb = Eb();
+    function pg(xx) {
+      const px = Jx();
       try {
-        return (0, QL.e)(bb) || cL && RL(bb)
+        return (0, gp.b)(xx) || Gp && Ap(xx)
       } finally {
-        Ob(Lb)
+        Qx(px)
       }
     }
 
-    function LQ(bb, Lb) {
+    function gg(xx, px) {
       let {
-        isGetter: Qb
-      } = Lb;
-      const Yb = VL(bb, Qb ? "get" : "value");
-      return void 0 === Yb ? void 0 : Yb.value
+        isGetter: gx
+      } = px;
+      const Zx = Pp(xx, gx ? "get" : "value");
+      return void 0 === Zx ? void 0 : Zx.value
     }
 
-    function QQ(bb, Lb) {
+    function Zg(xx, px) {
       let {
-        isConstructor: Qb,
-        native: Yb
-      } = Lb;
-      return "function" === typeof bb && (!(!Qb && jb(SL, bb, ["prototype"])) && null !== jb(HL, Yb, [jb(YL, bb, [])]))
+        isConstructor: gx,
+        native: Zx
+      } = px;
+      return "function" === typeof xx && (!(!gx && yx(bp, xx, ["prototype"])) && null !== yx(Up, Zx, [yx(Zp, xx, [])]))
     }
 
-    function YQ(bb, Lb) {
-      return QQ(bb, GL("", (() => {}), Lb, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function Pg(xx, px) {
+      return Zg(xx, Np("", (() => {}), px, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let VQ = null,
-      HQ = null;
-    const SQ = {
+    let Ug = null,
+      bg = null;
+    const Fg = {
       __proto__: null
     };
-    let rQ = 0,
-      fQ = null;
-    const mQ = 24,
-      AQ = 2e4;
+    let fg = 0,
+      zg = null;
+    const kg = 24,
+      sg = 2e4;
 
-    function FQ() {
+    function ag() {
       try {
-        return globalThis.WebAssembly === XL
+        return globalThis.WebAssembly === wp
       } catch {
         return !1
       }
     }
 
-    function wQ(bb) {
+    function wg(xx) {
       try {
-        return function(bb) {
+        return function(xx) {
           const {
-            holder: Lb,
-            key: Qb,
-            onNamespace: Yb,
-            inSecureContext: Vb
-          } = bb, Hb = Lb(), Sb = sL(Hb, Qb);
-          if (!Sb) return !(Vb && !0 === globalThis.isSecureContext);
-          const rb = LQ(Sb, bb);
-          if (!QQ(rb, bb)) return !1;
-          if (Yb) {
-            const Lb = globalThis.WebAssembly;
-            if (Lb !== Hb && null !== Lb && ("object" === typeof Lb || "function" === typeof Lb)) {
-              const Yb = AL(Lb, Qb);
-              return Yb === rb || void 0 === Yb || QQ(Yb, bb)
+            holder: px,
+            key: gx,
+            onNamespace: Zx,
+            inSecureContext: Px
+          } = xx, Ux = px(), bx = qp(Ux, gx);
+          if (!bx) return !(Px && !0 === globalThis.isSecureContext);
+          const Fx = gg(bx, xx);
+          if (!Zg(Fx, xx)) return !1;
+          if (Zx) {
+            const px = globalThis.WebAssembly;
+            if (px !== Ux && null !== px && ("object" === typeof px || "function" === typeof px)) {
+              const Zx = kp(px, gx);
+              return Zx === Fx || void 0 === Zx || Zg(Zx, xx)
             }
           }
           return !0
-        }(bb)
+        }(xx)
       } catch {
         return !1
       }
     }
 
-    function XQ(bb) {
-      const Lb = `wh:${bb.code}`;
-      if ("punished" === bb.tier) return Lb;
+    function Ng(xx) {
+      const px = `wh:${xx.code}`;
+      if ("punished" === xx.tier) return px;
       try {
-        return `${Lb}${db(GQ(bb))}`
+        return `${px}${Ax(lg(xx))}`
       } catch {
-        return `${Lb}${db(void 0)}`
+        return `${px}${Ax(void 0)}`
       }
     }
 
-    function GQ(bb) {
-      const Lb = sL(bb.holder(), bb.key),
-        Qb = void 0 === Lb ? void 0 : LQ(Lb, bb);
-      return bb.onNamespace && !FQ() && QQ(Qb, bb) ? AL(globalThis.WebAssembly, bb.key) : Qb
+    function lg(xx) {
+      const px = qp(xx.holder(), xx.key),
+        gx = void 0 === px ? void 0 : gg(px, xx);
+      return xx.onNamespace && !ag() && Zg(gx, xx) ? kp(globalThis.WebAssembly, xx.key) : gx
     }
 
-    function TQ(bb) {
-      if (RL(bb)) return 5;
-      const Lb = bL(bb);
-      return ZL(Lb) ? 4 : vL(bb) ? 3 : CL(Lb) ? function(bb) {
-        return jb(rL, EL, [bb])
-      }(Lb) ? -1 : Lb === BL ? 0 : 1 : 2
+    function Ig(xx) {
+      if (Ap(xx)) return 5;
+      const px = xp(xx);
+      return Ep(px) ? 4 : Rp(xx) ? 3 : Op(px) ? function(xx) {
+        return yx(Fp, Jp, [xx])
+      }(px) ? -1 : px === Kp ? 0 : 1 : 2
     }
 
-    function kQ() {
-      const bb = function() {
-        const bb = Ib();
-        return zb === ab || zb === lb ? (jb = ob, Mb = Kb) : jb = Sb, bb
+    function cg() {
+      const xx = function() {
+        const xx = Dx();
+        return nx === vx || nx === dx ? (yx = Xx, ex = Hx) : yx = bx, xx
       }();
       try {
-        if (null === VQ || !RL(VQ)) {
-          const bb = function() {
-            if (void 0 === XL) return null;
-            let bb = FQ() ? null : "wh:wa";
-            const Lb = Lb => {
-              null !== Lb && (null === bb || TQ(Lb) > TQ(bb)) && (bb = Lb)
+        if (null === Ug || !Ap(Ug)) {
+          const xx = function() {
+            if (void 0 === wp) return null;
+            let xx = ag() ? null : "wh:wa";
+            const px = px => {
+              null !== px && (null === xx || Ig(px) > Ig(xx)) && (xx = px)
             };
-            for (let Qb = 0; Qb < xL.length; Qb++) {
-              const bb = xL[Qb];
-              void 0 === bb || wQ(bb) || Lb(XQ(bb))
+            for (let gx = 0; gx < hp.length; gx++) {
+              const xx = hp[gx];
+              void 0 === xx || wg(xx) || px(Ng(xx))
             }
-            Lb((0, LL.m)());
-            for (let Qb = 0; Qb < KL.length; Qb++) {
-              const bb = KL[Qb];
-              void 0 === bb || wQ(bb) || Lb(oL(bb))
+            px((0, pp.o)());
+            for (let gx = 0; gx < Hp.length; gx++) {
+              const xx = Hp[gx];
+              void 0 === xx || wg(xx) || px(Xp(xx))
             }
-            return bb
+            return xx
           }();
-          (null === VQ || null !== bb && TQ(bb) > TQ(VQ)) && (VQ = bb)
+          (null === Ug || null !== xx && Ig(xx) > Ig(Ug)) && (Ug = xx)
         }
       } finally {
-        Ob(bb)
+        Qx(xx)
       }
     }
 
-    function iQ(bb, Lb) {
-      if ("load" === Lb) return void(HQ ??= (0, QL.k)(bb, Lb));
-      const Qb = (0, QL.k)(bb, Lb);
-      for (let Yb = 0; Yb < rQ; Yb++)
-        if (SQ[Yb] === Qb) return;
-      rQ < mQ && (SQ[rQ++] = Qb)
+    function vg(xx, px) {
+      if ("load" === px) return void(bg ??= (0, gp.h)(xx, px));
+      const gx = (0, gp.h)(xx, px);
+      for (let Zx = 0; Zx < fg; Zx++)
+        if (Fg[Zx] === gx) return;
+      fg < kg && (Fg[fg++] = gx)
     }
 
-    function aQ() {
-      let bb = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if (null !== HQ) return HQ;
-      if (bb && kQ(), null !== VQ) return VQ;
-      if (void 0 === XL) return "wn:unsupported";
-      const Lb = (0, Yb.p)();
-      return null === Lb ? function(bb) {
-        if (0 === rQ) return null;
-        if (bb || null === fQ) {
-          let bb = 0;
+    function dg() {
+      let xx = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== bg) return bg;
+      if (xx && cg(), null !== Ug) return Ug;
+      if (void 0 === wp) return "wn:unsupported";
+      const px = (0, Zx.m)();
+      return null === px ? function(xx) {
+        if (0 === fg) return null;
+        if (xx || null === zg) {
+          let xx = 0;
           try {
-            bb = (wL() / AQ | 0) % rQ
+            xx = (ap() / sg | 0) % fg
           } catch {}
-          fQ = SQ[bb] ?? SQ[0]
+          zg = Fg[xx] ?? Fg[0]
         }
-        return fQ
-      }(bb) : `wn:${Lb}`
+        return zg
+      }(xx) : `wn:${px}`
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,176 +1,176 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  8654: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => eb,
-      f: () => Kb,
-      i: () => Pb,
-      k: () => zb
+  8708: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Cx,
+      f: () => Hx,
+      h: () => ox,
+      k: () => nx
     });
-    var Yb = Qb(8663);
-    const Vb = 8,
-      Hb = 3,
-      Sb = 1,
-      rb = 2,
-      fb = 4,
-      mb = 8,
-      Ab = 16,
-      Fb = 32,
-      wb = 64,
-      Xb = 128,
-      Gb = 256,
-      Tb = 512,
-      kb = 1024,
-      ib = 2048,
-      ab = 16384,
-      lb = 32768,
-      Nb = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Yb.l, Yb.h];
+    var Zx = gx(8713);
+    const Px = 8,
+      Ux = 3,
+      bx = 1,
+      Fx = 2,
+      fx = 4,
+      zx = 8,
+      kx = 16,
+      sx = 32,
+      ax = 64,
+      wx = 128,
+      Nx = 256,
+      lx = 512,
+      Ix = 1024,
+      cx = 2048,
+      vx = 16384,
+      dx = 32768,
+      Yx = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Zx.l, Zx.h];
 
-    function sb(bb) {
-      if (!bb) return 0;
-      const Lb = Nb.indexOf(bb);
-      if (Lb <= 0) throw new Error(`"${bb}" is not a shader pack hook function`);
-      return Lb
+    function qx(xx) {
+      if (!xx) return 0;
+      const px = Yx.indexOf(xx);
+      if (px <= 0) throw new Error(`"${xx}" is not a shader pack hook function`);
+      return px
     }
 
-    function xb(bb) {
-      if (0 === bb) return null;
-      const Lb = Nb[bb];
-      if (void 0 === Lb) throw new Error(`${bb} is not a shader pack hook function id`);
-      return Lb
+    function hx(xx) {
+      if (0 === xx) return null;
+      const px = Yx[xx];
+      if (void 0 === px) throw new Error(`${xx} is not a shader pack hook function id`);
+      return px
     }
 
-    function zb(bb) {
-      const Lb = Yb.c.length;
+    function nx(xx) {
+      const px = Zx.e.length;
       return {
-        strict: bb >= Lb,
-        program: Yb.c[bb % Lb]
+        strict: xx >= px,
+        program: Zx.e[xx % px]
       }
     }
 
-    function Pb(bb) {
-      return Number(bb.strict) * Yb.c.length + Yb.c.indexOf(bb.program)
+    function ox(xx) {
+      return Number(xx.strict) * Zx.e.length + Zx.e.indexOf(xx.program)
     }
 
-    function gb(bb) {
-      return "" === bb ? [] : bb.split(" ")
+    function Lx(xx) {
+      return "" === xx ? [] : xx.split(" ")
     }
 
-    function Jb(bb) {
-      if (null === bb) return 0;
-      if (bb === Yb.l) return Gb;
-      if (bb === Yb.h) return Tb;
-      throw new Error(`"${bb}" is not what bloxdSky calls`)
+    function Tx(xx) {
+      if (null === xx) return 0;
+      if (xx === Zx.l) return Nx;
+      if (xx === Zx.h) return lx;
+      throw new Error(`"${xx}" is not what bloxdSky calls`)
     }
 
-    function eb(bb) {
-      const Lb = {
-        variantFlags: new Uint16Array(Vb),
-        hooks: new Uint8Array(Vb * Hb),
-        moduleCodes: Array(Vb).fill(""),
-        reads: Array(2 * Vb).fill("")
+    function Cx(xx) {
+      const px = {
+        variantFlags: new Uint16Array(Px),
+        hooks: new Uint8Array(Px * Ux),
+        moduleCodes: Array(Px).fill(""),
+        reads: Array(2 * Px).fill("")
       };
-      for (const Qb of bb) {
-        const bb = Pb(Qb.key),
-          Yb = (bb, Lb) => null === Qb.hooks.surface || Qb.reads.fragment.includes(bb) ? 0 : Lb;
-        Lb.variantFlags[bb] = (Qb.sceneDepth ? Sb : 0) | (Qb.movesVertices ? rb : 0) | (Qb.sunShadow ? fb : 0) | (Qb.airShadow ? mb : 0) | (Qb.discards ? Ab : 0) | Yb("localPosition", Fb) | Yb("enchantSpeed", wb) | Yb("enchantTier", Xb) | Jb(Qb.sky) | (Qb.noise ? kb : 0) | (Qb.stars ? ib : 0) | (Qb.texel ? ab : 0) | (Qb.skyCells ? lb : 0), Lb.hooks[bb * Hb] = sb(Qb.hooks.vertex), Lb.hooks[bb * Hb + 1] = sb(Qb.hooks.surface), Lb.hooks[bb * Hb + 2] = sb(Qb.hooks.light), Lb.moduleCodes[bb] = Qb.moduleCode, Lb.reads[2 * bb] = Qb.reads.vertex.join(" "), Lb.reads[2 * bb + 1] = Qb.reads.fragment.join(" ")
+      for (const gx of xx) {
+        const xx = ox(gx.key),
+          Zx = (xx, px) => null === gx.hooks.surface || gx.reads.fragment.includes(xx) ? 0 : px;
+        px.variantFlags[xx] = (gx.sceneDepth ? bx : 0) | (gx.movesVertices ? Fx : 0) | (gx.sunShadow ? fx : 0) | (gx.airShadow ? zx : 0) | (gx.discards ? kx : 0) | Zx("localPosition", sx) | Zx("enchantSpeed", ax) | Zx("enchantTier", wx) | Tx(gx.sky) | (gx.noise ? Ix : 0) | (gx.stars ? cx : 0) | (gx.texel ? vx : 0) | (gx.skyCells ? dx : 0), px.hooks[xx * Ux] = qx(gx.hooks.vertex), px.hooks[xx * Ux + 1] = qx(gx.hooks.surface), px.hooks[xx * Ux + 2] = qx(gx.hooks.light), px.moduleCodes[xx] = gx.moduleCode, px.reads[2 * xx] = gx.reads.vertex.join(" "), px.reads[2 * xx + 1] = gx.reads.fragment.join(" ")
       }
-      if (bb.some((bb => void 0 !== bb.retryModuleCode))) {
-        const Qb = Array(Vb).fill("");
-        for (const Lb of bb) Qb[Pb(Lb.key)] = Lb.retryModuleCode ?? "";
-        Lb.moduleCodes.push(...Qb)
+      if (xx.some((xx => void 0 !== xx.retryModuleCode))) {
+        const gx = Array(Px).fill("");
+        for (const px of xx) gx[ox(px.key)] = px.retryModuleCode ?? "";
+        px.moduleCodes.push(...gx)
       }
-      return Lb
+      return px
     }
 
-    function Kb(bb) {
+    function Hx(xx) {
       const {
-        hooks: Lb,
-        moduleCodes: Qb,
-        reads: Fb
-      } = bb;
-      return Array.from(bb.variantFlags, ((bb, wb) => {
-        const Xb = wb * Hb,
-          Nb = Qb[Vb + wb];
+        hooks: px,
+        moduleCodes: gx,
+        reads: sx
+      } = xx;
+      return Array.from(xx.variantFlags, ((xx, ax) => {
+        const wx = ax * Ux,
+          Yx = gx[Px + ax];
         return {
-          key: zb(wb),
+          key: nx(ax),
           hooks: {
-            vertex: xb(Lb[Xb]),
-            surface: xb(Lb[Xb + 1]),
-            light: xb(Lb[Xb + 2])
+            vertex: hx(px[wx]),
+            surface: hx(px[wx + 1]),
+            light: hx(px[wx + 2])
           },
-          moduleCode: Qb[wb],
-          sceneDepth: 0 !== (bb & Sb),
-          sunShadow: 0 !== (bb & fb),
-          airShadow: 0 !== (bb & mb),
-          movesVertices: 0 !== (bb & rb),
-          discards: 0 !== (bb & Ab),
-          sky: 0 !== (bb & Gb) ? Yb.l : 0 !== (bb & Tb) ? Yb.h : null,
-          noise: 0 !== (bb & kb),
-          stars: 0 !== (bb & ib),
-          texel: 0 !== (bb & ab),
-          skyCells: 0 !== (bb & lb),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Qb[wb]),
+          moduleCode: gx[ax],
+          sceneDepth: 0 !== (xx & bx),
+          sunShadow: 0 !== (xx & fx),
+          airShadow: 0 !== (xx & zx),
+          movesVertices: 0 !== (xx & Fx),
+          discards: 0 !== (xx & kx),
+          sky: 0 !== (xx & Nx) ? Zx.l : 0 !== (xx & lx) ? Zx.h : null,
+          noise: 0 !== (xx & Ix),
+          stars: 0 !== (xx & cx),
+          texel: 0 !== (xx & vx),
+          skyCells: 0 !== (xx & dx),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(gx[ax]),
           reads: {
-            vertex: gb(Fb[2 * wb]),
-            fragment: gb(Fb[2 * wb + 1])
+            vertex: Lx(sx[2 * ax]),
+            fragment: Lx(sx[2 * ax + 1])
           },
-          ...Nb ? {
-            retryModuleCode: Nb
+          ...Yx ? {
+            retryModuleCode: Yx
           } : {}
         }
       }))
     }
   },
-  39531: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      B: () => fb,
-      F: () => Sb,
-      I: () => lb,
-      M: () => kb,
-      Q: () => ib,
-      S: () => ab,
-      d: () => Vb,
-      h: () => Yb,
-      i: () => Tb,
-      m: () => Xb,
-      n: () => Nb,
-      q: () => Ab,
-      r: () => Fb,
-      v: () => Hb,
-      x: () => mb,
-      y: () => rb
+  39596: (xx, px, gx) => {
+    gx.d(px, {
+      A: () => Fx,
+      D: () => fx,
+      G: () => bx,
+      J: () => dx,
+      K: () => Ix,
+      L: () => cx,
+      M: () => vx,
+      c: () => Px,
+      d: () => Zx,
+      f: () => lx,
+      h: () => wx,
+      k: () => Yx,
+      n: () => kx,
+      p: () => sx,
+      s: () => Ux,
+      w: () => zx
     });
-    const Yb = 3,
-      Vb = 0,
-      Hb = 1,
-      Sb = 2,
-      rb = {
+    const Zx = 3,
+      Px = 0,
+      Ux = 1,
+      bx = 2,
+      Fx = {
         uniform: 3,
-        Uw: 4,
+        fw: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      fb = 10,
-      mb = {
+      fx = 10,
+      zx = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      Ab = {
+      kx = {
         texture: 14,
         sampler: 15
       },
-      Fb = 256,
-      wb = "BloxdPackInputs",
-      Xb = "bloxdPackInputs",
-      Gb = [{
+      sx = 256,
+      ax = "BloxdPackInputs",
+      wx = "bloxdPackInputs",
+      Nx = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -195,123 +195,123 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Tb = 80;
+      lx = 80;
 
-    function kb() {
-      const bb = Gb.map((bb => {
+    function Ix() {
+      const xx = Nx.map((xx => {
           let {
-            name: Lb,
-            type: Qb
-          } = bb;
-          return `    ${Lb}: ${Qb},\n`
+            name: px,
+            type: gx
+          } = xx;
+          return `    ${px}: ${gx},\n`
         })).join(""),
-        Lb = `@group(${Yb})`,
-        Qb = Ab;
-      return `struct ${wb} {\n${bb}}\n${Lb} @binding(${Vb}) var<uniform> ${Xb}: ${wb};\n${Lb} @binding(${Qb.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Lb} @binding(${Qb.sampler}) var bloxdNoiseSampler: sampler;\n`
+        px = `@group(${Zx})`,
+        gx = kx;
+      return `struct ${ax} {\n${xx}}\n${px} @binding(${Px}) var<uniform> ${wx}: ${ax};\n${px} @binding(${gx.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${px} @binding(${gx.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function ib() {
-      const bb = new Uint8Array(Fb * Fb * 4);
-      for (let Lb = 0; Lb < bb.length; Lb++) {
-        let Qb = Lb ^ Lb >>> 16;
-        Qb = Math.imul(Qb, 2146121005), Qb ^= Qb >>> 15, Qb = Math.imul(Qb, 2221713035), bb[Lb] = (Qb ^ Qb >>> 16) >>> 24
+    function cx() {
+      const xx = new Uint8Array(sx * sx * 4);
+      for (let px = 0; px < xx.length; px++) {
+        let gx = px ^ px >>> 16;
+        gx = Math.imul(gx, 2146121005), gx ^= gx >>> 15, gx = Math.imul(gx, 2221713035), xx[px] = (gx ^ gx >>> 16) >>> 24
       }
-      return bb
+      return xx
     }
 
-    function ab(bb, Lb) {
-      const Qb = new DataView(bb, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Tb),
-        [Yb, Vb, Hb, Sb, rb, fb] = Gb;
-      Qb.setFloat32(Yb.offset, Lb.seconds, !0), Qb.setUint32(Vb.offset, Lb.lit ? 1 : 0, !0);
-      for (let mb = 0; mb < 3; mb++) Qb.setInt32(Hb.offset + 4 * mb, Lb.renderOffset[mb], !0), Qb.setFloat32(Sb.offset + 4 * mb, Lb.sunDirection[mb], !0), Qb.setFloat32(rb.offset + 4 * mb, Lb.eyePosition[mb], !0), Qb.setFloat32(fb.offset + 4 * mb, Lb.shadowDirection[mb], !0)
+    function vx(xx, px) {
+      const gx = new DataView(xx, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, lx),
+        [Zx, Px, Ux, bx, Fx, fx] = Nx;
+      gx.setFloat32(Zx.offset, px.seconds, !0), gx.setUint32(Px.offset, px.lit ? 1 : 0, !0);
+      for (let zx = 0; zx < 3; zx++) gx.setInt32(Ux.offset + 4 * zx, px.renderOffset[zx], !0), gx.setFloat32(bx.offset + 4 * zx, px.sunDirection[zx], !0), gx.setFloat32(Fx.offset + 4 * zx, px.eyePosition[zx], !0), gx.setFloat32(fx.offset + 4 * zx, px.shadowDirection[zx], !0)
     }
 
-    function lb(bb) {
-      const Lb = new Uint32Array(Math.max(1, bb.length));
-      return bb.forEach(((bb, Qb) => {
+    function dx(xx) {
+      const px = new Uint32Array(Math.max(1, xx.length));
+      return xx.forEach(((xx, gx) => {
         let {
-          id: Yb,
-          rotation: Vb
-        } = bb;
-        Lb[Qb] = 65535 & Yb | (3 & Vb) << 16
-      })), Lb
+          id: Zx,
+          rotation: Px
+        } = xx;
+        px[gx] = 65535 & Zx | (3 & Px) << 16
+      })), px
     }
-    const Nb = {
+    const Yx = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  8663: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb,
-      g: () => Hb,
-      h: () => Sb,
-      l: () => Vb,
-      n: () => mb,
-      o: () => Ab,
-      p: () => rb,
-      t: () => fb
+  8713: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Zx,
+      g: () => Ux,
+      h: () => bx,
+      l: () => Px,
+      o: () => zx,
+      r: () => kx,
+      s: () => Fx,
+      t: () => fx
     });
-    const Yb = ["terrain", "liquid", "model", "sky"],
-      Vb = "bloxdSkyLight",
-      Hb = "bloxdSky",
-      Sb = "bloxdDefaultSkyLight";
+    const Zx = ["terrain", "liquid", "model", "sky"],
+      Px = "bloxdSkyLight",
+      Ux = "bloxdSky",
+      bx = "bloxdDefaultSkyLight";
 
-    function rb() {
-      const bb = [];
-      for (const Lb of [!1, !0])
-        for (const Qb of Yb) bb.push({
-          strict: Lb,
-          program: Qb
+    function Fx() {
+      const xx = [];
+      for (const px of [!1, !0])
+        for (const gx of Zx) xx.push({
+          strict: px,
+          program: gx
         });
-      return bb
+      return xx
     }
 
-    function fb(bb) {
-      return `${bb.strict?"strict":"allow"}.${bb.program}`
+    function fx(xx) {
+      return `${xx.strict?"strict":"allow"}.${xx.program}`
     }
 
-    function mb(bb) {
-      return !bb.hooks.vertex && !bb.hooks.surface && !bb.hooks.light
+    function zx(xx) {
+      return !xx.hooks.vertex && !xx.hooks.surface && !xx.hooks.light
     }
 
-    function Ab(bb, Lb) {
-      return "off" !== Lb && (null === bb || bb.some((bb => bb.key.strict === ("strict" === Lb) && !mb(bb))))
+    function kx(xx, px) {
+      return "off" !== px && (null === xx || xx.some((xx => xx.key.strict === ("strict" === px) && !zx(xx))))
     }
   },
-  56716: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      SHADER_PACK_INPUTS_BINDING: () => Hb.d,
-      SHADER_PACK_INPUTS_GROUP: () => Hb.h,
-      SHADER_PACK_INPUTS_SIZE: () => Hb.i,
-      SHADER_PACK_INPUTS_VAR: () => Hb.m,
-      SHADER_PACK_MODES: () => Hb.n,
-      SHADER_PACK_NOISE_BINDINGS: () => Hb.q,
-      SHADER_PACK_NOISE_SIZE: () => Hb.r,
-      SHADER_PACK_PROGRAMS: () => Yb.c,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => Hb.v,
-      SHADER_PACK_SKY_BINDINGS: () => Hb.x,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Hb.y,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Hb.B,
-      SHADER_PACK_TEXTURES_BINDING: () => Hb.F,
-      SKY_ACCESSOR: () => Yb.g,
-      SKY_DEFAULT_ACCESSOR: () => Yb.h,
-      SKY_HOOK: () => Yb.l,
-      encodeTextureLayers: () => Hb.I,
-      flattenVariants: () => Vb.c,
-      isVariantOff: () => Yb.n,
-      packRunsIn: () => Yb.o,
-      shaderPackInputsWgsl: () => Hb.M,
-      shaderPackNoiseTexels: () => Hb.Q,
-      shaderPackVariantKeys: () => Yb.p,
-      variantKeyId: () => Yb.t,
-      writeShaderPackInputs: () => Hb.S
+  56523: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      SHADER_PACK_INPUTS_BINDING: () => Ux.c,
+      SHADER_PACK_INPUTS_GROUP: () => Ux.d,
+      SHADER_PACK_INPUTS_SIZE: () => Ux.f,
+      SHADER_PACK_INPUTS_VAR: () => Ux.h,
+      SHADER_PACK_MODES: () => Ux.k,
+      SHADER_PACK_NOISE_BINDINGS: () => Ux.n,
+      SHADER_PACK_NOISE_SIZE: () => Ux.p,
+      SHADER_PACK_PROGRAMS: () => Zx.e,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => Ux.s,
+      SHADER_PACK_SKY_BINDINGS: () => Ux.w,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Ux.A,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Ux.D,
+      SHADER_PACK_TEXTURES_BINDING: () => Ux.G,
+      SKY_ACCESSOR: () => Zx.g,
+      SKY_DEFAULT_ACCESSOR: () => Zx.h,
+      SKY_HOOK: () => Zx.l,
+      encodeTextureLayers: () => Ux.J,
+      flattenVariants: () => Px.c,
+      isVariantOff: () => Zx.o,
+      packRunsIn: () => Zx.r,
+      shaderPackInputsWgsl: () => Ux.K,
+      shaderPackNoiseTexels: () => Ux.L,
+      shaderPackVariantKeys: () => Zx.s,
+      variantKeyId: () => Zx.t,
+      writeShaderPackInputs: () => Ux.M
     });
-    var Yb = Qb(8663),
-      Vb = Qb(8654),
-      Hb = Qb(39531)
+    var Zx = gx(8713),
+      Px = gx(8708),
+      Ux = gx(39596)
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,142 +1,142 @@
 export const id = 281;
 export const ids = [281];
 export const modules = {
-  39623: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => Pb
+  39670: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => ox
     });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(1905),
-      Sb = Qb(1378),
-      rb = Qb(127),
-      fb = Qb(1477),
-      mb = Qb(1811),
-      Ab = Qb(1889),
-      Fb = Qb(5643),
-      wb = Qb(1729),
-      Xb = Qb(5576),
-      Gb = Qb(4129),
-      Tb = Qb(1569);
-    const kb = 2;
+    var Zx = gx(1352),
+      Px = gx.n(Zx),
+      Ux = gx(1855),
+      bx = gx(1348),
+      Fx = gx(135),
+      fx = gx(1429),
+      zx = gx(1770),
+      kx = gx(1844),
+      sx = gx(5638),
+      ax = gx(1693),
+      wx = gx(5580),
+      Nx = gx(4167),
+      lx = gx(1526);
+    const Ix = 2;
 
-    function ib(bb) {
-      return "firstPartyGame" === bb.type ? {
+    function cx(xx) {
+      return "firstPartyGame" === xx.type ? {
         type: "game",
-        gameNameWithVariation: bb.gameNameWithVariation
+        gameNameWithVariation: xx.gameNameWithVariation
       } : {
         type: "preview",
-        preview: bb.preview
+        preview: xx.preview
       }
     }
 
-    function ab(bb) {
+    function vx(xx) {
       let {
-        game: Lb,
-        disabled: Qb,
-        showPlaceholder: Yb
-      } = bb;
-      return null !== Lb ? (0, Tb.jsx)(Xb.f, {
-        source: ib(Lb),
+        game: px,
+        disabled: gx,
+        showPlaceholder: Zx
+      } = xx;
+      return null !== px ? (0, lx.jsx)(wx.e, {
+        source: cx(px),
         gameWidth: "100%",
         useLongRatio: !0,
-        disabled: Qb,
+        disabled: gx,
         entrySource: "customGamePlace"
-      }) : Yb ? (0, Tb.jsx)(Xb.b, {
+      }) : Zx ? (0, lx.jsx)(wx.b, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function lb(bb) {
-      var Lb;
+    function dx(xx) {
+      var px;
       let {
-        category: Qb,
-        title: Yb,
-        tintColour: Vb,
-        layout: Hb,
-        gameCount: Sb,
-        games: rb,
-        landscape: fb = !1
-      } = bb;
+        category: gx,
+        title: Zx,
+        tintColour: Px,
+        layout: Ux,
+        gameCount: bx,
+        games: Fx,
+        landscape: fx = !1
+      } = xx;
       const {
-        followsLeader: mb
-      } = (0, Gb.g)(), Fb = null !== (Lb = null === rb || void 0 === rb ? void 0 : rb.slice(0, Sb)) && void 0 !== Lb ? Lb : [], Xb = {
-        "--custom-game-place-tint": Vb
-      }, ib = Hb.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)", lb = Hb.bigTiles ? 1 : kb;
-      return (0, Tb.jsxs)("div", {
+        followsLeader: zx
+      } = (0, Nx.d)(), sx = null !== (px = null === Fx || void 0 === Fx ? void 0 : Fx.slice(0, bx)) && void 0 !== px ? px : [], wx = {
+        "--custom-game-place-tint": Px
+      }, cx = Ux.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)", dx = Ux.bigTiles ? 1 : Ix;
+      return (0, lx.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: Xb,
-        children: [(0, Tb.jsx)("h2", {
+        style: wx,
+        children: [(0, lx.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, Tb.jsxs)(Ab.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(Qb)}`,
+          children: (0, lx.jsxs)(kx.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(gx)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, Tb.jsx)("span", {
-              children: Yb
-            }), (0, Tb.jsx)(wb.b, {
+            children: [(0, lx.jsx)("span", {
+              children: Zx
+            }), (0, lx.jsx)(ax.b, {
               name: "arrow-up"
             })]
           })
-        }), (0, Tb.jsx)("div", {
+        }), (0, lx.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${fb?Hb.columnCount:lb}, ${fb?ib:"minmax(0, 1fr)"})`,
-            rowGap: fb && Hb.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+            gridTemplateColumns: `repeat(${fx?Ux.columnCount:dx}, ${fx?cx:"minmax(0, 1fr)"})`,
+            rowGap: fx && Ux.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
           },
           children: Array.from({
-            length: Sb
-          }, ((bb, Lb) => {
-            var Qb;
-            return (0, Tb.jsx)(ab, {
-              game: null !== (Qb = Fb[Lb]) && void 0 !== Qb ? Qb : null,
-              disabled: mb,
-              showPlaceholder: !rb
-            }, Lb)
+            length: bx
+          }, ((xx, px) => {
+            var gx;
+            return (0, lx.jsx)(vx, {
+              game: null !== (gx = sx[px]) && void 0 !== gx ? gx : null,
+              disabled: zx,
+              showPlaceholder: !Fx
+            }, px)
           }))
         })]
       })
     }
-    const Nb = {
-      parkourPlace: bb => (0, Tb.jsxs)("div", {
+    const Yx = {
+      parkourPlace: xx => (0, lx.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, Tb.jsxs)("div", {
+        children: [(0, lx.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, Tb.jsxs)("div", {
+          children: [(0, lx.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, Tb.jsxs)("div", {
+            children: [(0, lx.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [bb(0), bb(2)]
-            }), bb(1)]
-          }), bb(4)]
-        }), (0, Tb.jsxs)("div", {
+              children: [xx(0), xx(2)]
+            }), xx(1)]
+          }), xx(4)]
+        }), (0, lx.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [bb(3), bb(5)]
+          children: [xx(3), xx(5)]
         })]
       }),
-      holidayPlace: bb => (0, Tb.jsx)("div", {
+      holidayPlace: xx => (0, lx.jsx)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, Tb.jsxs)("div", {
+        children: (0, lx.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [bb(0), bb(1)]
+          children: [xx(0), xx(1)]
         })
       })
     };
 
-    function sb(bb) {
+    function qx(xx) {
       let {
-        place: Lb,
-        categories: Qb
-      } = bb;
-      return Nb[Lb]((bb => {
-        const Lb = Qb[bb];
-        return (0, Tb.jsx)(lb, {
-          ...Lb,
+        place: px,
+        categories: gx
+      } = xx;
+      return Yx[px]((xx => {
+        const px = gx[xx];
+        return (0, lx.jsx)(dx, {
+          ...px,
           landscape: !0
-        }, Lb.id)
+        }, px.id)
       }))
     }
-    const xb = {
+    const hx = {
       parkourPlace: [{
         columnCount: 2
       }, {
@@ -157,64 +157,64 @@ export const modules = {
         columnCount: 5
       }]
     };
-    var zb = Qb(1395);
+    var nx = gx(1363);
 
-    function Pb() {
-      var bb;
+    function ox() {
+      var xx;
       const {
-        t: Lb
-      } = (0, fb.F)(), Qb = (0, Hb.B)(), Yb = (0, zb.k)(), wb = (0, Fb.e)({
+        t: px
+      } = (0, fx.D)(), gx = (0, Ux.y)(), Zx = (0, nx.m)(), ax = (0, sx.c)({
         refresh: !0
-      }), Xb = Qb.customGamePlace;
-      if (!(0, Sb.o)(Xb)) return (0, Tb.jsx)(Ab.NavigatePreserveSearch, {
+      }), wx = gx.customGamePlace;
+      if (!(0, bx.p)(wx)) return (0, lx.jsx)(kx.NavigatePreserveSearch, {
         to: "/"
       });
-      const Gb = rb.d[Xb],
-        kb = Sb.d[Xb],
-        ib = null !== (bb = null === wb || void 0 === wb ? void 0 : wb[Xb]) && void 0 !== bb ? bb : null,
-        ab = xb[Xb],
-        Nb = kb.map(((bb, Qb) => {
-          var Yb;
+      const Nx = Fx.d[wx],
+        Ix = bx.d[wx],
+        cx = null !== (xx = null === ax || void 0 === ax ? void 0 : ax[wx]) && void 0 !== xx ? xx : null,
+        vx = hx[wx],
+        Yx = Ix.map(((xx, gx) => {
+          var Zx;
           return {
-            id: bb.id,
-            category: bb.category,
-            title: Lb(bb.displayTranslationKey),
-            tintColour: bb.tintColour,
-            layout: ab[Qb],
-            gameCount: bb.maxGames,
-            games: null !== (Yb = null === ib || void 0 === ib ? void 0 : ib[bb.id]) && void 0 !== Yb ? Yb : null
+            id: xx.id,
+            category: xx.category,
+            title: px(xx.displayTranslationKey),
+            tintColour: xx.tintColour,
+            layout: vx[gx],
+            gameCount: xx.maxGames,
+            games: null !== (Zx = null === cx || void 0 === cx ? void 0 : cx[xx.id]) && void 0 !== Zx ? Zx : null
           }
         }));
-      return (0, Tb.jsxs)("div", {
-        className: Vb()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === Xb
+      return (0, lx.jsxs)("div", {
+        className: Px()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === wx
         }),
-        children: [(0, Tb.jsx)("div", {
+        children: [(0, lx.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${Xb}/${Gb.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${wx}/${Nx.largePicture}.png)`
           }
-        }), (0, Tb.jsx)("h1", {
+        }), (0, lx.jsx)("h1", {
           className: "VisuallyHidden",
-          children: Lb(Gb.title)
-        }), (0, Tb.jsx)("div", {
+          children: px(Nx.title)
+        }), (0, lx.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, Tb.jsx)(mb.c, {
-            onClick: () => (0, Ab.navigatePreserveSearch)("/"),
-            children: Lb("homePage:backToGames")
+          children: (0, lx.jsx)(zx.e, {
+            onClick: () => (0, kx.navigatePreserveSearch)("/"),
+            children: px("homePage:backToGames")
           })
-        }), !Yb && (0, Tb.jsx)(sb, {
-          place: Xb,
-          categories: Nb
-        }), Yb && (0, Tb.jsx)("div", {
-          className: Vb()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: Nb.map((bb => (0, Tb.jsx)(lb, {
-            ...bb
-          }, bb.id)))
+        }), !Zx && (0, lx.jsx)(qx, {
+          place: wx,
+          categories: Yx
+        }), Zx && (0, lx.jsx)("div", {
+          className: Px()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: Yx.map((xx => (0, lx.jsx)(dx, {
+            ...xx
+          }, xx.id)))
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

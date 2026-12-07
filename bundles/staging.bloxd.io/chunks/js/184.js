@@ -1,1068 +1,1068 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  11112: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      C: () => Gb,
-      D: () => wb,
-      G: () => fb,
-      H: () => Xb,
-      K: () => xb,
-      L: () => zb,
-      O: () => mb,
-      e: () => Vb,
-      g: () => Hb,
-      i: () => Tb,
-      m: () => Sb,
-      n: () => lb,
-      p: () => Ab,
-      t: () => sb,
-      u: () => rb,
-      y: () => ab
+  11270: (xx, px, gx) => {
+    gx.d(px, {
+      A: () => Nx,
+      B: () => ax,
+      D: () => fx,
+      G: () => wx,
+      H: () => hx,
+      K: () => nx,
+      L: () => zx,
+      c: () => Px,
+      g: () => Ux,
+      k: () => lx,
+      l: () => bx,
+      p: () => dx,
+      s: () => kx,
+      u: () => qx,
+      v: () => Fx,
+      z: () => vx
     });
-    var Yb = Qb(11104);
-    const Vb = 6,
-      Hb = 4,
-      Sb = ["HudMove-inventory", "HudLocked-inventory"];
+    var Zx = gx(11264);
+    const Px = 6,
+      Ux = 4,
+      bx = ["HudMove-inventory", "HudLocked-inventory"];
 
-    function rb(bb) {
-      return bb.contains("TouchHotbar") && !bb.contains("TouchHotbarKeysAbove") && !Sb.some((Lb => bb.contains(Lb)))
+    function Fx(xx) {
+      return xx.contains("TouchHotbar") && !xx.contains("TouchHotbarKeysAbove") && !bx.some((px => xx.contains(px)))
     }
 
-    function fb(bb) {
+    function fx(xx) {
       let {
-        left: Lb,
-        right: Qb,
-        height: Yb,
-        rowTop: Sb,
-        besideBottom: rb,
-        obstacles: fb
-      } = bb;
-      const mb = fb.filter((bb => bb.left < Qb + Vb && bb.right > Lb - Vb));
-      let Ab = rb;
-      for (let Vb = 0; Vb <= mb.length; Vb++) {
-        const bb = mb.filter((bb => bb.top < Ab + Hb && bb.bottom > Ab - Yb - Hb));
-        if (0 === bb.length) break;
-        Ab = Math.min(...bb.map((bb => bb.top))) - Hb
+        left: px,
+        right: gx,
+        height: Zx,
+        rowTop: bx,
+        besideBottom: Fx,
+        obstacles: fx
+      } = xx;
+      const zx = fx.filter((xx => xx.left < gx + Px && xx.right > px - Px));
+      let kx = Fx;
+      for (let Px = 0; Px <= zx.length; Px++) {
+        const xx = zx.filter((xx => xx.top < kx + Ux && xx.bottom > kx - Zx - Ux));
+        if (0 === xx.length) break;
+        kx = Math.min(...xx.map((xx => xx.top))) - Ux
       }
-      return Ab === rb ? null : Math.ceil(Sb - Ab)
+      return kx === Fx ? null : Math.ceil(bx - kx)
     }
 
-    function mb(bb) {
+    function zx(xx) {
       let {
-        start: Lb,
-        end: Qb,
-        width: Yb,
-        zoneRight: Hb
-      } = bb;
-      const Sb = Math.max(0, Math.floor(Qb - Lb - Yb));
-      return null === Hb ? 0 : Math.min(Sb, Math.max(0, Math.ceil(Hb + Vb - Lb)))
+        start: px,
+        end: gx,
+        width: Zx,
+        zoneRight: Ux
+      } = xx;
+      const bx = Math.max(0, Math.floor(gx - px - Zx));
+      return null === Ux ? 0 : Math.min(bx, Math.max(0, Math.ceil(Ux + Px - px)))
     }
 
-    function Ab(bb) {
-      var Lb;
-      const Qb = bb.querySelector(".JoystickZone"),
-        Yb = null === Qb || void 0 === Qb ? void 0 : Qb.getBoundingClientRect();
-      if (!Qb || !Yb || 0 === Yb.width) return null;
-      const Vb = null === (Lb = Qb.parentElement) || void 0 === Lb ? void 0 : Lb.getBoundingClientRect();
-      return Vb && Vb.width > 0 ? Math.min(Yb.right, Vb.left + Vb.width * Fb) : Yb.right
+    function kx(xx) {
+      var px;
+      const gx = xx.querySelector(".JoystickZone"),
+        Zx = null === gx || void 0 === gx ? void 0 : gx.getBoundingClientRect();
+      if (!gx || !Zx || 0 === Zx.width) return null;
+      const Px = null === (px = gx.parentElement) || void 0 === px ? void 0 : px.getBoundingClientRect();
+      return Px && Px.width > 0 ? Math.min(Zx.right, Px.left + Px.width * sx) : Zx.right
     }
-    const Fb = .35;
+    const sx = .35;
 
-    function wb(bb) {
-      return Array.from(bb.children).filter((bb => !bb.classList.contains("HotBarRow")))
+    function ax(xx) {
+      return Array.from(xx.children).filter((xx => !xx.classList.contains("HotBarRow")))
     }
 
-    function Xb(bb, Lb, Qb, Yb) {
-      let Vb = bb;
-      for (let Hb = 0; Hb < Lb.length; Hb++) {
-        const bb = Qb(Vb),
-          Hb = Lb.filter((Lb => Lb.left < bb.right && Lb.right > bb.left && Lb.top < bb.bottom && Lb.bottom > bb.top));
-        if (0 === Hb.length) break;
-        Vb = Yb(Math.min(...Hb.map((bb => bb.top))))
+    function wx(xx, px, gx, Zx) {
+      let Px = xx;
+      for (let Ux = 0; Ux < px.length; Ux++) {
+        const xx = gx(Px),
+          Ux = px.filter((px => px.left < xx.right && px.right > xx.left && px.top < xx.bottom && px.bottom > xx.top));
+        if (0 === Ux.length) break;
+        Px = Zx(Math.min(...Ux.map((xx => xx.top))))
       }
-      return Vb
+      return Px
     }
 
-    function Gb(bb) {
-      return function(bb) {
-        const Lb = [],
-          Qb = (bb, Yb) => {
-            const Vb = bb.getBoundingClientRect();
-            if (Vb.width > 0 && Vb.height > 0) Lb.push(bb);
-            else if (Yb < 2)
-              for (const Lb of Array.from(bb.children)) Qb(Lb, Yb + 1)
+    function Nx(xx) {
+      return function(xx) {
+        const px = [],
+          gx = (xx, Zx) => {
+            const Px = xx.getBoundingClientRect();
+            if (Px.width > 0 && Px.height > 0) px.push(xx);
+            else if (Zx < 2)
+              for (const px of Array.from(xx.children)) gx(px, Zx + 1)
           };
-        for (const Yb of bb) Qb(Yb, 0);
-        return Lb
-      }(wb(bb).flatMap((bb => bb.classList.contains("AuraBarWrapper") ? [] : bb.classList.contains("BottomScreenStatBarList") ? Array.from(bb.children) : [bb]))).filter((bb => !bb.matches(Tb)))
+        for (const Zx of xx) gx(Zx, 0);
+        return px
+      }(ax(xx).flatMap((xx => xx.classList.contains("AuraBarWrapper") ? [] : xx.classList.contains("BottomScreenStatBarList") ? Array.from(xx.children) : [xx]))).filter((xx => !xx.matches(lx)))
     }
-    const Tb = "[data-over-keys]",
-      kb = 8;
+    const lx = "[data-over-keys]",
+      Ix = 8;
 
-    function ib(bb, Lb, Qb) {
-      const Yb = (bb.top + bb.bottom) / 2;
-      let Vb = bb.bottom;
-      for (let Sb = 0; Sb <= Lb.length; Sb++) {
-        const Qb = Vb - (bb.bottom - bb.top),
-          Hb = Lb.filter((Lb => Lb.left < bb.right && Lb.right > bb.left && Lb.top < Vb + kb && Lb.bottom > Qb));
-        if (0 === Hb.length) break;
-        const Sb = Hb.reduce(((bb, Lb) => Lb.top < bb.top ? Lb : bb));
-        if (Sb.top < Yb && Sb.bottom < bb.bottom) return 0;
-        Vb = Sb.top - kb
+    function cx(xx, px, gx) {
+      const Zx = (xx.top + xx.bottom) / 2;
+      let Px = xx.bottom;
+      for (let bx = 0; bx <= px.length; bx++) {
+        const gx = Px - (xx.bottom - xx.top),
+          Ux = px.filter((px => px.left < xx.right && px.right > xx.left && px.top < Px + Ix && px.bottom > gx));
+        if (0 === Ux.length) break;
+        const bx = Ux.reduce(((xx, px) => px.top < xx.top ? px : xx));
+        if (bx.top < Zx && bx.bottom < xx.bottom) return 0;
+        Px = bx.top - Ix
       }
-      const Hb = Math.ceil(bb.bottom - Vb);
-      return bb.top - Hb < Qb ? 0 : Hb
+      const Ux = Math.ceil(xx.bottom - Px);
+      return xx.top - Ux < gx ? 0 : Ux
     }
 
-    function ab(bb) {
-      const Lb = bb.querySelector(".BottomMiddleElements"),
-        Qb = Lb ? Array.from(Lb.querySelectorAll(Tb)) : [];
-      if (0 === Qb.length || bb.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const Vb = Array.from(bb.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(Yb.h).filter((bb => null !== bb));
-      for (const Yb of Qb) {
-        const bb = Yb.getBoundingClientRect(),
-          Lb = parseFloat(Yb.style.getPropertyValue("--over-keys-lift")) || 0,
-          Qb = bb.width > 0 ? ib({
-            left: bb.left,
-            top: bb.top + Lb,
-            right: bb.right,
-            bottom: bb.bottom + Lb
-          }, Vb, 0) : 0;
-        Qb !== Lb && (0 === Qb ? Yb.style.removeProperty("--over-keys-lift") : Yb.style.setProperty("--over-keys-lift", `${Qb}px`))
+    function vx(xx) {
+      const px = xx.querySelector(".BottomMiddleElements"),
+        gx = px ? Array.from(px.querySelectorAll(lx)) : [];
+      if (0 === gx.length || xx.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const Px = Array.from(xx.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(Zx.e).filter((xx => null !== xx));
+      for (const Zx of gx) {
+        const xx = Zx.getBoundingClientRect(),
+          px = parseFloat(Zx.style.getPropertyValue("--over-keys-lift")) || 0,
+          gx = xx.width > 0 ? cx({
+            left: xx.left,
+            top: xx.top + px,
+            right: xx.right,
+            bottom: xx.bottom + px
+          }, Px, 0) : 0;
+        gx !== px && (0 === gx ? Zx.style.removeProperty("--over-keys-lift") : Zx.style.setProperty("--over-keys-lift", `${gx}px`))
       }
     }
 
-    function lb(bb, Lb) {
-      var Qb;
-      const Yb = null === (Qb = bb.querySelector(":scope > .AuraBarWrapper")) || void 0 === Qb ? void 0 : Qb.getBoundingClientRect();
-      return (Yb && Yb.height > 0 ? Yb.top : Lb) - Hb
+    function dx(xx, px) {
+      var gx;
+      const Zx = null === (gx = xx.querySelector(":scope > .AuraBarWrapper")) || void 0 === gx ? void 0 : gx.getBoundingClientRect();
+      return (Zx && Zx.height > 0 ? Zx.top : px) - Ux
     }
-    const Nb = ".BottomScreenMessage, [data-passing-over-row]";
+    const Yx = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function sb(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb => bb.map((bb => bb.getBoundingClientRect())),
-        Sb = fb({
-          ...Qb,
-          obstacles: Hb(Qb.obstacles.filter((bb => !bb.matches(Nb))))
+    function qx(xx, px, gx, Zx, Px) {
+      const Ux = xx => xx.map((xx => xx.getBoundingClientRect())),
+        bx = fx({
+          ...gx,
+          obstacles: Ux(gx.obstacles.filter((xx => !xx.matches(Yx))))
         }),
-        rb = Lb.ownerDocument.defaultView,
-        mb = `${null===rb||void 0===rb?void 0:rb.innerWidth}x${null===rb||void 0===rb?void 0:rb.innerHeight}:${Yb}:${Math.round(Qb.rowTop)}`,
-        Ab = bb.get(Lb),
-        Fb = (null === Ab || void 0 === Ab ? void 0 : Ab.at) === mb ? (wb = Ab.rise, Xb = Sb, null === wb ? Xb : null === Xb ? wb : Math.max(wb, Xb)) : Sb;
-      var wb, Xb;
-      const Gb = fb({
-        ...Qb,
-        besideBottom: null === Fb ? Qb.besideBottom : Qb.rowTop - Fb,
-        obstacles: Hb(Qb.obstacles)
+        Fx = px.ownerDocument.defaultView,
+        zx = `${null===Fx||void 0===Fx?void 0:Fx.innerWidth}x${null===Fx||void 0===Fx?void 0:Fx.innerHeight}:${Zx}:${Math.round(gx.rowTop)}`,
+        kx = xx.get(px),
+        sx = (null === kx || void 0 === kx ? void 0 : kx.at) === zx ? (ax = kx.rise, wx = bx, null === ax ? wx : null === wx ? ax : Math.max(ax, wx)) : bx;
+      var ax, wx;
+      const Nx = fx({
+        ...gx,
+        besideBottom: null === sx ? gx.besideBottom : gx.rowTop - sx,
+        obstacles: Ux(gx.obstacles)
       });
-      return Vb && bb.set(Lb, {
-        at: mb,
-        rise: Fb
-      }), null !== Gb && void 0 !== Gb ? Gb : Fb
+      return Px && xx.set(px, {
+        at: zx,
+        rise: sx
+      }), null !== Nx && void 0 !== Nx ? Nx : sx
     }
 
-    function xb(bb, Lb, Qb, Yb) {
-      var Vb;
-      return (null === Lb || void 0 === Lb ? void 0 : Lb.shift) !== Qb.shift && bb.style.setProperty(Yb.shift, `${Qb.shift}px`), (null === Lb || void 0 === Lb ? void 0 : Lb.rise) !== Qb.rise && zb(bb, Yb.riseClass, Yb.rise, Qb.rise), (null !== (Vb = null === Lb || void 0 === Lb ? void 0 : Lb.shift) && void 0 !== Vb ? Vb : 0) !== Qb.shift
+    function hx(xx, px, gx, Zx) {
+      var Px;
+      return (null === px || void 0 === px ? void 0 : px.shift) !== gx.shift && xx.style.setProperty(Zx.shift, `${gx.shift}px`), (null === px || void 0 === px ? void 0 : px.rise) !== gx.rise && nx(xx, Zx.riseClass, Zx.rise, gx.rise), (null !== (Px = null === px || void 0 === px ? void 0 : px.shift) && void 0 !== Px ? Px : 0) !== gx.shift
     }
 
-    function zb(bb, Lb, Qb, Yb) {
-      bb.classList.toggle(Lb, null !== Yb), null === Yb ? bb.style.removeProperty(Qb) : bb.style.setProperty(Qb, `${Yb}px`)
+    function nx(xx, px, gx, Zx) {
+      xx.classList.toggle(px, null !== Zx), null === Zx ? xx.style.removeProperty(gx) : xx.style.setProperty(gx, `${Zx}px`)
     }
   },
-  11120: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => fb,
-      h: () => Ab
+  11273: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => fx,
+      f: () => kx
     });
-    var Yb = Qb(11112);
-    const Vb = new WeakMap,
-      Hb = new WeakMap,
-      Sb = new WeakMap,
-      rb = new WeakMap,
-      fb = "(orientation: portrait) and (max-width: 600px)";
+    var Zx = gx(11270);
+    const Px = new WeakMap,
+      Ux = new WeakMap,
+      bx = new WeakMap,
+      Fx = new WeakMap,
+      fx = "(orientation: portrait) and (max-width: 600px)";
 
-    function mb(bb, Lb) {
-      const Qb = bb.getBoundingClientRect();
-      if (0 === Qb.width) return null;
-      const Yb = [Qb, ...Array.from(bb.children).filter((bb => !(bb => Lb.contains(bb.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(bb))).map((bb => bb.getBoundingClientRect())).filter((bb => bb.width > 0))];
+    function zx(xx, px) {
+      const gx = xx.getBoundingClientRect();
+      if (0 === gx.width) return null;
+      const Zx = [gx, ...Array.from(xx.children).filter((xx => !(xx => px.contains(xx.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(xx))).map((xx => xx.getBoundingClientRect())).filter((xx => xx.width > 0))];
       return {
-        left: Math.min(...Yb.map((bb => bb.left))),
-        top: Math.min(...Yb.map((bb => bb.top))),
-        right: Math.max(...Yb.map((bb => bb.right))),
-        bottom: Math.max(...Yb.map((bb => bb.bottom)))
+        left: Math.min(...Zx.map((xx => xx.left))),
+        top: Math.min(...Zx.map((xx => xx.top))),
+        right: Math.max(...Zx.map((xx => xx.right))),
+        bottom: Math.max(...Zx.map((xx => xx.bottom)))
       }
     }
 
-    function Ab(bb) {
-      Fb(bb) && Fb(bb)
+    function kx(xx) {
+      sx(xx) && sx(xx)
     }
 
-    function Fb(bb) {
-      var Lb, Qb, Ab;
-      const Fb = bb.documentElement.classList;
-      if (!Fb.contains("TouchHotbar") || !Fb.contains("TouchHotbarKeysAbove") || Yb.m.some((bb => Fb.contains(bb))) || !1 !== (null === (Lb = bb.defaultView) || void 0 === Lb || null === (Qb = Lb.matchMedia) || void 0 === Qb ? void 0 : Qb.call(Lb, fb).matches)) return !1;
-      const wb = bb.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        Xb = null === wb || void 0 === wb ? void 0 : wb.closest(".BottomMiddleElements"),
-        Gb = null === wb || void 0 === wb ? void 0 : wb.parentElement,
-        Tb = null === Gb || void 0 === Gb ? void 0 : Gb.querySelector(".HotBarGameItemsContainer");
-      if (!wb || !Xb || !Gb || !Tb || Xb.classList.contains("TouchInventoryOpen") || wb.querySelector("[data-pressing]")) return !1;
-      const kb = mb(wb, Fb),
-        ib = Sb.get(Xb),
-        ab = {
+    function sx(xx) {
+      var px, gx, kx;
+      const sx = xx.documentElement.classList;
+      if (!sx.contains("TouchHotbar") || !sx.contains("TouchHotbarKeysAbove") || Zx.l.some((xx => sx.contains(xx))) || !1 !== (null === (px = xx.defaultView) || void 0 === px || null === (gx = px.matchMedia) || void 0 === gx ? void 0 : gx.call(px, fx).matches)) return !1;
+      const ax = xx.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        wx = null === ax || void 0 === ax ? void 0 : ax.closest(".BottomMiddleElements"),
+        Nx = null === ax || void 0 === ax ? void 0 : ax.parentElement,
+        lx = null === Nx || void 0 === Nx ? void 0 : Nx.querySelector(".HotBarGameItemsContainer");
+      if (!ax || !wx || !Nx || !lx || wx.classList.contains("TouchInventoryOpen") || ax.querySelector("[data-pressing]")) return !1;
+      const Ix = zx(ax, sx),
+        cx = bx.get(wx),
+        vx = {
           shift: 0,
           rise: null
         };
-      let lb = 0;
-      if (kb) {
-        var Nb;
-        const Lb = Tb.getBoundingClientRect(),
-          Qb = kb.right - kb.left,
-          Sb = kb.bottom - kb.top;
-        ab.shift = (0, Yb.O)({
-          start: Lb.left,
-          end: Lb.right,
-          width: Qb,
-          zoneRight: (0, Yb.p)(bb)
+      let dx = 0;
+      if (Ix) {
+        var Yx;
+        const px = lx.getBoundingClientRect(),
+          gx = Ix.right - Ix.left,
+          bx = Ix.bottom - Ix.top;
+        vx.shift = (0, Zx.L)({
+          start: px.left,
+          end: px.right,
+          width: gx,
+          zoneRight: (0, Zx.s)(xx)
         });
-        const rb = Gb.getBoundingClientRect().top,
-          fb = (0, Yb.n)(Xb, rb),
-          mb = (0, Yb.C)(Xb).filter((bb => !bb.classList.contains("BottomScreenMessage"))),
-          Ab = (null !== (Nb = null === ib || void 0 === ib ? void 0 : ib.shift) && void 0 !== Nb ? Nb : 0) === ab.shift,
-          wb = (bb, Vb) => {
-            const Hb = Lb.left + Vb;
-            return (0, Yb.t)(bb, Xb, {
-              left: Hb,
-              right: Hb + Qb,
-              height: Sb,
-              rowTop: rb,
-              besideBottom: fb,
-              obstacles: mb
-            }, `${Math.round(Lb.left)}+${Vb}:${Math.round(Qb)}x${Math.round(Sb)}`, Ab)
+        const Fx = Nx.getBoundingClientRect().top,
+          fx = (0, Zx.p)(wx, Fx),
+          zx = (0, Zx.A)(wx).filter((xx => !xx.classList.contains("BottomScreenMessage"))),
+          kx = (null !== (Yx = null === cx || void 0 === cx ? void 0 : cx.shift) && void 0 !== Yx ? Yx : 0) === vx.shift,
+          ax = (xx, Px) => {
+            const Ux = px.left + Px;
+            return (0, Zx.u)(xx, wx, {
+              left: Ux,
+              right: Ux + gx,
+              height: bx,
+              rowTop: Fx,
+              besideBottom: fx,
+              obstacles: zx
+            }, `${Math.round(px.left)}+${Px}:${Math.round(gx)}x${Math.round(bx)}`, kx)
           };
-        if (ab.rise = wb(Vb, ab.shift), 0 !== ab.shift && (Fb.contains("HudMove-shop") || Fb.contains("HudMove-bag"))) {
-          const bb = bb => null === bb ? fb : rb - bb;
-          lb = Math.round(bb(wb(Hb, 0)) - bb(ab.rise))
+        if (vx.rise = ax(Px, vx.shift), 0 !== vx.shift && (sx.contains("HudMove-shop") || sx.contains("HudMove-bag"))) {
+          const xx = xx => null === xx ? fx : Fx - xx;
+          dx = Math.round(xx(ax(Ux, 0)) - xx(vx.rise))
         }
       }
-      return Sb.set(Xb, ab), (null !== (Ab = rb.get(Xb)) && void 0 !== Ab ? Ab : 0) !== lb && (0 === lb ? Xb.style.removeProperty("--touch-keys-above-moved-drop") : Xb.style.setProperty("--touch-keys-above-moved-drop", `${lb}px`), rb.set(Xb, lb)), (0, Yb.K)(Xb, ib, ab, {
+      return bx.set(wx, vx), (null !== (kx = Fx.get(wx)) && void 0 !== kx ? kx : 0) !== dx && (0 === dx ? wx.style.removeProperty("--touch-keys-above-moved-drop") : wx.style.setProperty("--touch-keys-above-moved-drop", `${dx}px`), Fx.set(wx, dx)), (0, Zx.H)(wx, cx, vx, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  11098: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => gb,
-      f: () => Mb
+  11255: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Lx,
+      g: () => ex
     });
-    var Yb = Qb(73),
-      Vb = Qb(30),
-      Hb = Qb(11082),
-      Sb = Qb(3961),
-      rb = Qb(11104),
-      fb = Qb(5472),
-      mb = Qb(1395),
-      Ab = Qb(11112),
-      Fb = Qb(11120);
-    const wb = 8,
-      Xb = 10,
-      Gb = 6.5;
+    var Zx = gx(74),
+      Px = gx(32),
+      Ux = gx(11245),
+      bx = gx(3995),
+      Fx = gx(11264),
+      fx = gx(5451),
+      zx = gx(1363),
+      kx = gx(11270),
+      sx = gx(11273);
+    const ax = 8,
+      wx = 10,
+      Nx = 6.5;
 
-    function Tb(bb) {
-      var Lb, Qb, Yb, Vb;
-      const Hb = bb.querySelector(".BottomMiddleElements"),
-        Sb = null === Hb || void 0 === Hb || null === (Lb = Hb.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === Lb ? void 0 : Lb.getBoundingClientRect();
-      if (!Hb || !Sb || 0 === Sb.width || Hb.classList.contains("TouchInventoryOpen")) return;
-      const fb = null === (Qb = Hb.querySelector(":scope > .AuraBarWrapper")) || void 0 === Qb ? void 0 : Qb.getBoundingClientRect(),
-        mb = parseFloat(null !== (Yb = null === (Vb = bb.defaultView) || void 0 === Vb ? void 0 : Vb.getComputedStyle(bb.documentElement).fontSize) && void 0 !== Yb ? Yb : "") || 16,
-        Fb = [...(0, Ab.C)(Hb), ...Array.from(Hb.querySelectorAll(Ab.i)), ...Array.from(Hb.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((bb => bb.classList.contains("TouchInventoryKey") ? (0, rb.h)(bb) : bb.getBoundingClientRect())).filter((bb => null !== bb && bb.right > bb.left && bb.bottom > bb.top)),
-        Tb = fb && fb.height > 0 ? null : function(bb) {
+    function lx(xx) {
+      var px, gx, Zx, Px;
+      const Ux = xx.querySelector(".BottomMiddleElements"),
+        bx = null === Ux || void 0 === Ux || null === (px = Ux.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === px ? void 0 : px.getBoundingClientRect();
+      if (!Ux || !bx || 0 === bx.width || Ux.classList.contains("TouchInventoryOpen")) return;
+      const fx = null === (gx = Ux.querySelector(":scope > .AuraBarWrapper")) || void 0 === gx ? void 0 : gx.getBoundingClientRect(),
+        zx = parseFloat(null !== (Zx = null === (Px = xx.defaultView) || void 0 === Px ? void 0 : Px.getComputedStyle(xx.documentElement).fontSize) && void 0 !== Zx ? Zx : "") || 16,
+        sx = [...(0, kx.A)(Ux), ...Array.from(Ux.querySelectorAll(kx.k)), ...Array.from(Ux.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((xx => xx.classList.contains("TouchInventoryKey") ? (0, Fx.e)(xx) : xx.getBoundingClientRect())).filter((xx => null !== xx && xx.right > xx.left && xx.bottom > xx.top)),
+        lx = fx && fx.height > 0 ? null : function(xx) {
           let {
-            slotsLeft: Lb,
-            slotsRight: Qb,
-            slotsTop: Yb,
-            reach: Vb,
-            minRoom: Hb,
-            boxes: Sb
-          } = bb, rb = Qb + wb;
-          for (const mb of Sb) mb.left < Qb && mb.right > Lb && mb.top < Yb && mb.bottom > Yb - Vb && (rb = Math.min(rb, mb.left));
-          const fb = Math.floor(rb - wb - Lb);
-          return fb >= Hb ? fb : null
+            slotsLeft: px,
+            slotsRight: gx,
+            slotsTop: Zx,
+            reach: Px,
+            minRoom: Ux,
+            boxes: bx
+          } = xx, Fx = gx + ax;
+          for (const zx of bx) zx.left < gx && zx.right > px && zx.top < Zx && zx.bottom > Zx - Px && (Fx = Math.min(Fx, zx.left));
+          const fx = Math.floor(Fx - ax - px);
+          return fx >= Ux ? fx : null
         }({
-          slotsLeft: Sb.left,
-          slotsRight: Sb.right,
-          slotsTop: Sb.top,
-          reach: Gb * mb,
-          minRoom: Xb * mb,
-          boxes: Fb
+          slotsLeft: bx.left,
+          slotsRight: bx.right,
+          slotsTop: bx.top,
+          reach: Nx * zx,
+          minRoom: wx * zx,
+          boxes: sx
         }),
-        kb = null === Tb ? "" : `${Tb}px`;
-      Hb.style.getPropertyValue("--selected-name-room") !== kb && (0, Ab.L)(Hb, "NameOverSlots", "--selected-name-room", Tb)
+        Ix = null === lx ? "" : `${lx}px`;
+      Ux.style.getPropertyValue("--selected-name-room") !== Ix && (0, kx.K)(Ux, "NameOverSlots", "--selected-name-room", lx)
     }
-    var kb = Qb(11127);
+    var Ix = gx(11280);
 
-    function ib(bb) {
-      var Lb, Qb, Yb, Vb;
-      let Hb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lb => (0, Ab.G)({
-        ...bb,
-        ...Lb
+    function cx(xx) {
+      var px, gx, Zx, Px;
+      let Ux = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : px => (0, kx.D)({
+        ...xx,
+        ...px
       });
-      if (bb.shopMoved) {
-        const Lb = (0, Ab.O)({
-            start: bb.slotsLeft,
-            end: bb.slotsRight,
-            width: bb.width,
-            zoneRight: bb.zoneRight
+      if (xx.shopMoved) {
+        const px = (0, kx.L)({
+            start: xx.slotsLeft,
+            end: xx.slotsRight,
+            width: xx.width,
+            zoneRight: xx.zoneRight
           }),
-          Qb = bb.slotsLeft + Lb;
+          gx = xx.slotsLeft + px;
         return {
           overSlots: !0,
-          shift: Lb,
-          rise: Hb({
+          shift: px,
+          rise: Ux({
             overSlots: !0,
-            left: Qb,
-            right: Qb + bb.width,
-            height: bb.height,
-            besideBottom: bb.besideBottom
+            left: gx,
+            right: gx + xx.width,
+            height: xx.height,
+            besideBottom: xx.besideBottom
           })
         }
       }
-      const Sb = null !== (Lb = bb.endLift) && void 0 !== Lb ? Lb : 0,
-        rb = Math.min(null !== (Qb = bb.roomWidth) && void 0 !== Qb ? Qb : bb.width, bb.width),
-        fb = Math.min(null !== (Yb = bb.roomHeight) && void 0 !== Yb ? Yb : bb.height, bb.height),
-        mb = Sb > 0 || rb !== bb.width || fb !== bb.height,
-        Fb = {
+      const bx = null !== (px = xx.endLift) && void 0 !== px ? px : 0,
+        Fx = Math.min(null !== (gx = xx.roomWidth) && void 0 !== gx ? gx : xx.width, xx.width),
+        fx = Math.min(null !== (Zx = xx.roomHeight) && void 0 !== Zx ? Zx : xx.height, xx.height),
+        zx = bx > 0 || Fx !== xx.width || fx !== xx.height,
+        sx = {
           overSlots: !1,
-          left: bb.endRight - rb,
-          right: bb.endRight,
-          height: fb,
-          besideBottom: bb.endBottom,
-          judge: mb
+          left: xx.endRight - Fx,
+          right: xx.endRight,
+          height: fx,
+          besideBottom: xx.endBottom,
+          judge: zx
         },
-        wb = function(bb, Lb, Qb, Yb) {
-          const Vb = Ab.e;
-          return Nb(bb, Lb, Qb, Yb, bb.touchKeys, Vb, (bb => ({
-            left: Lb.left - Vb,
-            top: bb - Lb.height - Vb,
-            right: Lb.right + Vb,
-            bottom: bb + Vb
+        ax = function(xx, px, gx, Zx) {
+          const Px = kx.c;
+          return Yx(xx, px, gx, Zx, xx.touchKeys, Px, (xx => ({
+            left: px.left - Px,
+            top: xx - px.height - Px,
+            right: px.right + Px,
+            bottom: xx + Px
           })))
-        }(bb, Fb, Hb(Fb), Hb);
-      if (!mb) return {
+        }(xx, sx, Ux(sx), Ux);
+      if (!zx) return {
         overSlots: !1,
         shift: 0,
-        rise: ab(bb, lb(bb, Fb, wb, Hb))
+        rise: vx(xx, dx(xx, sx, ax, Ux))
       };
-      const Xb = bb.endBottom - Sb,
-        Gb = null === wb ? Xb : Math.min(Xb, bb.rowTop - wb),
-        Tb = {
+      const wx = xx.endBottom - bx,
+        Nx = null === ax ? wx : Math.min(wx, xx.rowTop - ax),
+        lx = {
           overSlots: !1,
-          left: bb.endRight - bb.width,
-          right: bb.endRight,
-          height: bb.height,
-          besideBottom: Gb
+          left: xx.endRight - xx.width,
+          right: xx.endRight,
+          height: xx.height,
+          besideBottom: Nx
         },
-        kb = Gb === Xb ? Hb(Tb) : null !== (Vb = Hb(Tb)) && void 0 !== Vb ? Vb : Math.ceil(bb.rowTop - Gb);
+        Ix = Nx === wx ? Ux(lx) : null !== (Px = Ux(lx)) && void 0 !== Px ? Px : Math.ceil(xx.rowTop - Nx);
       return {
         overSlots: !1,
         shift: 0,
-        rise: ab(bb, lb(bb, Tb, kb, Hb))
+        rise: vx(xx, dx(xx, lx, Ix, Ux))
       }
     }
 
-    function ab(bb, Lb) {
-      return null === Lb ? null : Math.min(Lb, Math.max(0, Math.floor(bb.rowTop - bb.height)))
+    function vx(xx, px) {
+      return null === px ? null : Math.min(px, Math.max(0, Math.floor(xx.rowTop - xx.height)))
     }
 
-    function lb(bb, Lb, Qb, Yb) {
-      var Vb;
-      const Hb = Lb.right - Math.max(bb.width, sb);
-      return Nb(bb, Lb, Qb, Yb, null !== (Vb = bb.keyFaces) && void 0 !== Vb ? Vb : [], Ab.g, (Qb => ({
-        left: Hb,
-        top: Qb - Math.max(bb.height, sb),
-        right: Lb.right,
-        bottom: Qb
+    function dx(xx, px, gx, Zx) {
+      var Px;
+      const Ux = px.right - Math.max(xx.width, qx);
+      return Yx(xx, px, gx, Zx, null !== (Px = xx.keyFaces) && void 0 !== Px ? Px : [], kx.g, (gx => ({
+        left: Ux,
+        top: gx - Math.max(xx.height, qx),
+        right: px.right,
+        bottom: gx
       })))
     }
 
-    function Nb(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
-      return (0, Ab.H)(Qb, Vb, (Qb => Sb(null === Qb ? Lb.besideBottom : bb.rowTop - Qb)), (Qb => {
-        var Vb;
-        const Sb = Qb - Hb;
-        return null !== (Vb = Yb({
-          ...Lb,
-          besideBottom: Sb,
+    function Yx(xx, px, gx, Zx, Px, Ux, bx) {
+      return (0, kx.G)(gx, Px, (gx => bx(null === gx ? px.besideBottom : xx.rowTop - gx)), (gx => {
+        var Px;
+        const bx = gx - Ux;
+        return null !== (Px = Zx({
+          ...px,
+          besideBottom: bx,
           judge: !0
-        })) && void 0 !== Vb ? Vb : Math.ceil(bb.rowTop - Sb)
+        })) && void 0 !== Px ? Px : Math.ceil(xx.rowTop - bx)
       }))
     }
-    const sb = 36,
-      xb = 6,
-      zb = new WeakMap,
-      Pb = new WeakMap;
+    const qx = 36,
+      hx = 6,
+      nx = new WeakMap,
+      ox = new WeakMap;
 
-    function gb(bb) {
-      Jb(bb) && Jb(bb), (0, Fb.h)(bb), (0, kb.e)(bb), (0, Ab.y)(bb), Tb(bb)
+    function Lx(xx) {
+      Tx(xx) && Tx(xx), (0, sx.f)(xx), (0, Ix.d)(xx), (0, kx.z)(xx), lx(xx)
     }
 
-    function Jb(bb) {
-      var Lb, Qb, Yb;
-      const Vb = bb.documentElement.classList;
-      if (!(0, Ab.u)(Vb) || Vb.contains("HudMove-shop") && (null === (Lb = bb.defaultView) || void 0 === Lb || null === (Qb = Lb.matchMedia) || void 0 === Qb || !Qb.call(Lb, mb.d).matches)) return !1;
-      const Hb = bb.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        Sb = null === Hb || void 0 === Hb ? void 0 : Hb.parentElement,
-        rb = null === Hb || void 0 === Hb ? void 0 : Hb.closest(".BottomMiddleElements"),
-        fb = null === rb || void 0 === rb ? void 0 : rb.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!Hb || !Sb || !rb || !fb || rb.classList.contains("TouchInventoryOpen")) return !1;
-      const Fb = Hb.getBoundingClientRect(),
-        wb = function(bb, Lb) {
-          var Qb;
-          const Yb = Lb.querySelector(".BagKey");
-          if (bb.documentElement.classList.contains("TouchHotbarHasBag") && Yb) {
-            const bb = Lb.getBoundingClientRect(),
-              Qb = Yb.offsetHeight,
-              Vb = Math.max(0, Yb.getBoundingClientRect().height - Qb);
-            return Qb > 0 ? {
-              right: bb.right,
-              bottom: bb.bottom - Qb - xb,
-              lift: Vb
+    function Tx(xx) {
+      var px, gx, Zx;
+      const Px = xx.documentElement.classList;
+      if (!(0, kx.v)(Px) || Px.contains("HudMove-shop") && (null === (px = xx.defaultView) || void 0 === px || null === (gx = px.matchMedia) || void 0 === gx || !gx.call(px, zx.e).matches)) return !1;
+      const Ux = xx.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        bx = null === Ux || void 0 === Ux ? void 0 : Ux.parentElement,
+        Fx = null === Ux || void 0 === Ux ? void 0 : Ux.closest(".BottomMiddleElements"),
+        fx = null === Fx || void 0 === Fx ? void 0 : Fx.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!Ux || !bx || !Fx || !fx || Fx.classList.contains("TouchInventoryOpen")) return !1;
+      const sx = Ux.getBoundingClientRect(),
+        ax = function(xx, px) {
+          var gx;
+          const Zx = px.querySelector(".BagKey");
+          if (xx.documentElement.classList.contains("TouchHotbarHasBag") && Zx) {
+            const xx = px.getBoundingClientRect(),
+              gx = Zx.offsetHeight,
+              Px = Math.max(0, Zx.getBoundingClientRect().height - gx);
+            return gx > 0 ? {
+              right: xx.right,
+              bottom: xx.bottom - gx - hx,
+              lift: Px
             } : null
           }
-          const Vb = bb.querySelector(".HotBarContainer.Touch .HotBarArrow.Next"),
-            Hb = null === Vb || void 0 === Vb || null === (Qb = Vb.querySelector(":scope > .UiItemIcon")) || void 0 === Qb ? void 0 : Qb.getBoundingClientRect();
-          return Vb && Hb && Hb.height > 0 ? {
-            right: Vb.getBoundingClientRect().right,
-            bottom: Hb.top - xb,
+          const Px = xx.querySelector(".HotBarContainer.Touch .HotBarArrow.Next"),
+            Ux = null === Px || void 0 === Px || null === (gx = Px.querySelector(":scope > .UiItemIcon")) || void 0 === gx ? void 0 : gx.getBoundingClientRect();
+          return Px && Ux && Ux.height > 0 ? {
+            right: Px.getBoundingClientRect().right,
+            bottom: Ux.top - hx,
             lift: 0
           } : null
-        }(bb, Sb);
-      if (0 === Fb.width || null === wb) return !1;
-      const Xb = fb.getBoundingClientRect(),
-        Gb = Sb.getBoundingClientRect().top,
-        Tb = zb.get(rb),
-        kb = (0, Ab.C)(rb),
-        ab = ib({
-          slotsLeft: Xb.left,
-          slotsRight: Xb.right,
-          width: Fb.width,
-          height: Fb.height,
-          roomWidth: Hb.offsetWidth || Fb.width,
-          roomHeight: Hb.offsetHeight || Fb.height,
-          zoneRight: (0, Ab.p)(bb),
-          rowTop: Gb,
-          besideBottom: (0, Ab.n)(rb, Gb),
+        }(xx, bx);
+      if (0 === sx.width || null === ax) return !1;
+      const wx = fx.getBoundingClientRect(),
+        Nx = bx.getBoundingClientRect().top,
+        lx = nx.get(Fx),
+        Ix = (0, kx.A)(Fx),
+        vx = cx({
+          slotsLeft: wx.left,
+          slotsRight: wx.right,
+          width: sx.width,
+          height: sx.height,
+          roomWidth: Ux.offsetWidth || sx.width,
+          roomHeight: Ux.offsetHeight || sx.height,
+          zoneRight: (0, kx.s)(xx),
+          rowTop: Nx,
+          besideBottom: (0, kx.p)(Fx, Nx),
           obstacles: [],
-          endRight: wb.right,
-          endBottom: wb.bottom,
-          endLift: wb.lift,
-          touchKeys: pb(bb),
-          keyFaces: eb(bb),
-          shopMoved: Vb.contains("HudMove-shop")
-        }, (bb => {
-          var Lb;
+          endRight: ax.right,
+          endBottom: ax.bottom,
+          endLift: ax.lift,
+          touchKeys: Bx(xx),
+          keyFaces: Cx(xx),
+          shopMoved: Px.contains("HudMove-shop")
+        }, (xx => {
+          var px;
           const {
-            overSlots: Qb,
-            judge: Yb = !1
-          } = bb, Vb = Math.round(bb.left - Xb.left);
-          return (0, Ab.t)(Pb, rb, {
-            ...bb,
-            rowTop: Gb,
-            obstacles: kb
-          }, `${Qb?`slots ${Vb}`:`end ${Math.round(wb.bottom-bb.besideBottom)}`}:${Math.round(bb.right-bb.left)}x${Math.round(bb.height)}`, !Yb && (null !== (Lb = null === Tb || void 0 === Tb ? void 0 : Tb.overSlots) && void 0 !== Lb && Lb) === Qb && (!Qb || (null === Tb || void 0 === Tb ? void 0 : Tb.shift) === Vb))
+            overSlots: gx,
+            judge: Zx = !1
+          } = xx, Px = Math.round(xx.left - wx.left);
+          return (0, kx.u)(ox, Fx, {
+            ...xx,
+            rowTop: Nx,
+            obstacles: Ix
+          }, `${gx?`slots ${Px}`:`end ${Math.round(ax.bottom-xx.besideBottom)}`}:${Math.round(xx.right-xx.left)}x${Math.round(xx.height)}`, !Zx && (null !== (px = null === lx || void 0 === lx ? void 0 : lx.overSlots) && void 0 !== px && px) === gx && (!gx || (null === lx || void 0 === lx ? void 0 : lx.shift) === Px))
         }));
-      zb.set(rb, ab), (null === Tb || void 0 === Tb ? void 0 : Tb.overSlots) !== ab.overSlots && rb.classList.toggle("ShopOverSlots", ab.overSlots);
-      return (0, Ab.K)(rb, Tb, ab, {
+      nx.set(Fx, vx), (null === lx || void 0 === lx ? void 0 : lx.overSlots) !== vx.overSlots && Fx.classList.toggle("ShopOverSlots", vx.overSlots);
+      return (0, kx.H)(Fx, lx, vx, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (Yb = null === Tb || void 0 === Tb ? void 0 : Tb.overSlots) && void 0 !== Yb && Yb) !== ab.overSlots
+      }) || (null !== (Zx = null === lx || void 0 === lx ? void 0 : lx.overSlots) && void 0 !== Zx && Zx) !== vx.overSlots
     }
 
-    function eb(bb) {
-      return Array.from(bb.querySelectorAll(Kb)).flatMap((bb => {
-        const Lb = bb.firstElementChild ? (0, rb.e)(bb) : null;
-        return Lb && Lb.right > Lb.left && Lb.bottom > Lb.top ? [Lb] : []
+    function Cx(xx) {
+      return Array.from(xx.querySelectorAll(Hx)).flatMap((xx => {
+        const px = xx.firstElementChild ? (0, Fx.d)(xx) : null;
+        return px && px.right > px.left && px.bottom > px.top ? [px] : []
       }))
     }
-    const Kb = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
+    const Hx = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
 
-    function pb(bb) {
-      return Array.from(bb.querySelectorAll(Kb)).flatMap((bb => {
-        const Lb = bb.getBoundingClientRect();
-        return Lb.width > 0 && Lb.height > 0 ? [(0, Hb.k)(Lb)] : []
+    function Bx(xx) {
+      return Array.from(xx.querySelectorAll(Hx)).flatMap((xx => {
+        const px = xx.getBoundingClientRect();
+        return px.width > 0 && px.height > 0 ? [(0, Ux.e)(px)] : []
       }))
     }
 
-    function Mb(bb, Lb, Qb) {
-      (0, Yb.useLayoutEffect)((() => {
-        var Lb;
-        const Yb = null === (Lb = bb.current) || void 0 === Lb ? void 0 : Lb.closest(".BottomMiddleElements");
-        if (!Yb || Qb) return;
-        const Hb = new ResizeObserver((() => {
-          Gb(!1)
+    function ex(xx, px, gx) {
+      (0, Zx.useLayoutEffect)((() => {
+        var px;
+        const Zx = null === (px = xx.current) || void 0 === px ? void 0 : px.closest(".BottomMiddleElements");
+        if (!Zx || gx) return;
+        const Ux = new ResizeObserver((() => {
+          Nx(!1)
         }));
-        let rb = "";
-        const mb = new MutationObserver((bb => {
-            const Lb = (0, kb.g)(bb[0].target);
-            Lb !== rb && (rb = Lb, Gb(!1))
+        let Fx = "";
+        const zx = new MutationObserver((xx => {
+            const px = (0, Ix.e)(xx[0].target);
+            px !== Fx && (Fx = px, Nx(!1))
           })),
-          Fb = () => {
-            Hb.disconnect(), mb.disconnect();
-            const bb = document.querySelector(".JoystickZone"),
-              Lb = null === bb || void 0 === bb ? void 0 : bb.querySelector(".Joystick");
-            Lb && (rb = (0, kb.g)(Lb), mb.observe(Lb, {
+          sx = () => {
+            Ux.disconnect(), zx.disconnect();
+            const xx = document.querySelector(".JoystickZone"),
+              px = null === xx || void 0 === xx ? void 0 : xx.querySelector(".Joystick");
+            px && (Fx = (0, Ix.e)(px), zx.observe(px, {
               attributes: !0,
               attributeFilter: ["class", "style"]
             }));
-            for (const Qb of [bb, document.querySelector(".BottomRightElements"), Yb, Yb.querySelector(".HotBarGameItemsContainer"), ...(0, Ab.C)(Yb), ...Yb.querySelectorAll(Ab.i)]) Qb && Hb.observe(Qb)
+            for (const gx of [xx, document.querySelector(".BottomRightElements"), Zx, Zx.querySelector(".HotBarGameItemsContainer"), ...(0, kx.A)(Zx), ...Zx.querySelectorAll(kx.k)]) gx && Ux.observe(gx)
           };
-        let wb = null,
-          Xb = !1;
-        const Gb = bb => {
-            Xb ||= bb, wb ??= requestAnimationFrame((() => {
-              wb = null, Xb && (Xb = !1, Fb()), gb(document)
+        let ax = null,
+          wx = !1;
+        const Nx = xx => {
+            wx ||= xx, ax ??= requestAnimationFrame((() => {
+              ax = null, wx && (wx = !1, sx()), Lx(document)
             }))
           },
-          Tb = new MutationObserver((() => {
-            Gb(!0)
+          lx = new MutationObserver((() => {
+            Nx(!0)
           }));
-        Tb.observe(Yb, {
+        lx.observe(Zx, {
           childList: !0
         });
-        for (const bb of (0, Ab.D)(Yb)) Tb.observe(bb, {
+        for (const xx of (0, kx.B)(Zx)) lx.observe(xx, {
           childList: !0,
           subtree: !0
         });
-        gb(document), Fb();
-        const ib = () => {
-            Gb(!0)
+        Lx(document), sx();
+        const cx = () => {
+            Nx(!0)
           },
-          ab = [(0, Vb.j)(Sb.f, ib), (0, Vb.j)(fb.e, ib)],
-          lb = new MutationObserver((() => {
-            Gb(!1)
+          vx = [(0, Px.n)(bx.h, cx), (0, Px.n)(fx.e, cx)],
+          dx = new MutationObserver((() => {
+            Nx(!1)
           }));
-        return bb.current && lb.observe(bb.current, {
+        return xx.current && dx.observe(xx.current, {
           attributes: !0,
           attributeFilter: ["data-pressing"],
           subtree: !0
         }), () => {
-          lb.disconnect(), null !== wb && cancelAnimationFrame(wb), Hb.disconnect(), mb.disconnect(), Tb.disconnect();
-          for (const bb of ab) bb()
+          dx.disconnect(), null !== ax && cancelAnimationFrame(ax), Ux.disconnect(), zx.disconnect(), lx.disconnect();
+          for (const xx of vx) xx()
         }
-      }), [bb, Lb, Qb])
+      }), [xx, px, gx])
     }
   },
-  11127: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Tb,
-      g: () => Gb
+  11280: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => lx,
+      e: () => Nx
     });
-    var Yb = Qb(11082),
-      Vb = Qb(11112),
-      Hb = Qb(11120),
-      Sb = Qb(5961);
-    const rb = 36;
+    var Zx = gx(11245),
+      Px = gx(11270),
+      Ux = gx(11273),
+      bx = gx(5970);
+    const Fx = 36;
 
-    function fb(bb, Lb, Qb, Hb) {
-      var Sb, rb;
-      let fb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Vb.e;
-      if (!Lb) return {
+    function fx(xx, px, gx, Ux) {
+      var bx, Fx;
+      let fx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Px.c;
+      if (!px) return {
         x: 0,
         y: 0
       };
-      const mb = {
-        left: Lb.left - fb,
-        top: Lb.top - fb,
-        right: Lb.right + fb,
-        bottom: Lb.bottom + fb
+      const zx = {
+        left: px.left - fx,
+        top: px.top - fx,
+        right: px.right + fx,
+        bottom: px.bottom + fx
       };
-      if (!(0, Yb.o)(bb, mb, 0)) return {
+      if (!(0, Zx.j)(xx, zx, 0)) return {
         x: 0,
         y: 0
       };
-      const Ab = [{
+      const kx = [{
           x: 0,
-          y: mb.top - bb.bottom
+          y: zx.top - xx.bottom
         }, {
           x: 0,
-          y: mb.bottom - bb.top
+          y: zx.bottom - xx.top
         }, {
-          x: mb.left - bb.right,
+          x: zx.left - xx.right,
           y: 0
         }, {
-          x: mb.right - bb.left,
+          x: zx.right - xx.left,
           y: 0
-        }].sort(((bb, Lb) => Math.abs(bb.x) + Math.abs(bb.y) - (Math.abs(Lb.x) + Math.abs(Lb.y)))),
-        Fb = Lb => ({
-          left: bb.left + Lb.x,
-          top: bb.top + Lb.y,
-          right: bb.right + Lb.x,
-          bottom: bb.bottom + Lb.y
+        }].sort(((xx, px) => Math.abs(xx.x) + Math.abs(xx.y) - (Math.abs(px.x) + Math.abs(px.y)))),
+        sx = px => ({
+          left: xx.left + px.x,
+          top: xx.top + px.y,
+          right: xx.right + px.x,
+          bottom: xx.bottom + px.y
         }),
-        wb = bb => {
-          const Lb = Fb(bb);
-          return Lb.left >= Qb.left && Lb.top >= Qb.top && Lb.right <= Qb.right && Lb.bottom <= Qb.bottom
+        ax = xx => {
+          const px = sx(xx);
+          return px.left >= gx.left && px.top >= gx.top && px.right <= gx.right && px.bottom <= gx.bottom
         },
-        Xb = null !== (Sb = null !== (rb = Ab.find((bb => wb(bb) && (bb => !Hb.some((Lb => (0, Yb.o)(Fb(bb), Lb, 0))))(bb)))) && void 0 !== rb ? rb : Ab.find(wb)) && void 0 !== Sb ? Sb : Ab[0];
+        wx = null !== (bx = null !== (Fx = kx.find((xx => ax(xx) && (xx => !Ux.some((px => (0, Zx.j)(sx(xx), px, 0))))(xx)))) && void 0 !== Fx ? Fx : kx.find(ax)) && void 0 !== bx ? bx : kx[0];
       return {
-        x: Math.round(Xb.x),
-        y: Math.round(Xb.y)
+        x: Math.round(wx.x),
+        y: Math.round(wx.y)
       }
     }
 
-    function mb(bb, Lb, Qb, Hb) {
-      let Sb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Vb.e;
-      if (!Lb || !(0, Yb.o)(bb, {
-          left: Lb.left - Sb,
-          top: Lb.top - Sb,
-          right: Lb.right + Sb,
-          bottom: Lb.bottom + Sb
+    function zx(xx, px, gx, Ux) {
+      let bx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Px.c;
+      if (!px || !(0, Zx.j)(xx, {
+          left: px.left - bx,
+          top: px.top - bx,
+          right: px.right + bx,
+          bottom: px.bottom + bx
         }, 0)) return {
         x: 0,
         y: 0
       };
-      const rb = (0, Vb.H)(Math.floor(Lb.top - Sb - bb.bottom), Hb, (Lb => ({
-        left: bb.left,
-        top: bb.top + Lb,
-        right: bb.right,
-        bottom: bb.bottom + Lb
-      })), (Lb => Math.floor(Lb - Sb - bb.bottom)));
-      return bb.top + rb >= Qb.top ? {
+      const Fx = (0, Px.G)(Math.floor(px.top - bx - xx.bottom), Ux, (px => ({
+        left: xx.left,
+        top: xx.top + px,
+        right: xx.right,
+        bottom: xx.bottom + px
+      })), (px => Math.floor(px - bx - xx.bottom)));
+      return xx.top + Fx >= gx.top ? {
         x: 0,
-        y: rb
+        y: Fx
       } : {
         x: 0,
         y: 0
       }
     }
-    const Ab = new WeakMap,
-      Fb = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const kx = new WeakMap,
+      sx = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function wb(bb, Lb) {
-      var Qb;
-      const Yb = `${Lb.x},${Lb.y}`;
-      if ((null !== (Qb = Ab.get(bb)) && void 0 !== Qb ? Qb : "0,0") !== Yb) {
-        Ab.set(bb, Yb);
-        for (const [Qb, Vb] of [
-            [Fb[0], 0 === Lb.x ? "" : `${Lb.x}px`],
-            [Fb[1], 0 === Lb.y ? "" : `${Lb.y}px`],
-            [Fb[2], "0,0" === Yb ? "" : "1"]
-          ]) "" === Vb ? bb.style.removeProperty(Qb) : bb.style.setProperty(Qb, Vb)
+    function ax(xx, px) {
+      var gx;
+      const Zx = `${px.x},${px.y}`;
+      if ((null !== (gx = kx.get(xx)) && void 0 !== gx ? gx : "0,0") !== Zx) {
+        kx.set(xx, Zx);
+        for (const [gx, Px] of [
+            [sx[0], 0 === px.x ? "" : `${px.x}px`],
+            [sx[1], 0 === px.y ? "" : `${px.y}px`],
+            [sx[2], "0,0" === Zx ? "" : "1"]
+          ]) "" === Px ? xx.style.removeProperty(gx) : xx.style.setProperty(gx, Px)
       }
     }
-    const Xb = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".HotBarContainer.Touch .HotBarArrow", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
+    const wx = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".HotBarContainer.Touch .HotBarArrow", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
 
-    function Gb(bb) {
+    function Nx(xx) {
       const {
-        classList: Lb,
-        style: Qb
-      } = bb, Yb = Lb.contains("Resting") || Lb.contains("AutorunHome");
-      return [Lb.contains("Resting"), Yb, Qb.display, Qb.width, Yb ? Qb.transform : "" !== Qb.transform].join("|")
+        classList: px,
+        style: gx
+      } = xx, Zx = px.contains("Resting") || px.contains("AutorunHome");
+      return [px.contains("Resting"), Zx, gx.display, gx.width, Zx ? gx.transform : "" !== gx.transform].join("|")
     }
 
-    function Tb(bb) {
-      var Lb;
-      const Qb = bb.documentElement.classList,
-        Yb = bb.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        Ab = null === Yb || void 0 === Yb ? void 0 : Yb.closest(".BottomMiddleElements"),
-        Fb = null !== Ab && void 0 !== Ab ? Ab : bb.querySelector(".BottomMiddleElements"),
-        Gb = bb.defaultView,
-        Tb = (0, Vb.u)(Qb) && !Qb.contains("HudMove-shop");
-      if (!Yb || !Ab || !Gb || !Qb.contains("TouchHotbar") || !Tb && (!Qb.contains("TouchHotbarKeysAbove") || !0 !== (null === (Lb = Gb.matchMedia) || void 0 === Lb ? void 0 : Lb.call(Gb, Hb.d).matches)) || "hidden" === getComputedStyle(Yb).visibility) return void(Fb && wb(Fb, {
+    function lx(xx) {
+      var px;
+      const gx = xx.documentElement.classList,
+        Zx = xx.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        kx = null === Zx || void 0 === Zx ? void 0 : Zx.closest(".BottomMiddleElements"),
+        sx = null !== kx && void 0 !== kx ? kx : xx.querySelector(".BottomMiddleElements"),
+        Nx = xx.defaultView,
+        lx = (0, Px.v)(gx) && !gx.contains("HudMove-shop");
+      if (!Zx || !kx || !Nx || !gx.contains("TouchHotbar") || !lx && (!gx.contains("TouchHotbarKeysAbove") || !0 !== (null === (px = Nx.matchMedia) || void 0 === px ? void 0 : px.call(Nx, Ux.e).matches)) || "hidden" === getComputedStyle(Zx).visibility) return void(sx && ax(sx, {
         x: 0,
         y: 0
       }));
-      if (Yb.closest(".InventoryOpen") || bb.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const kb = function(bb, Lb) {
-        const Qb = bb.querySelector(".JoystickZone .Joystick"),
-          Yb = null === Qb || void 0 === Qb ? void 0 : Qb.closest(".JoystickZone");
-        if (!Qb || !Yb) return null;
-        const Vb = Qb.classList.contains("Resting"),
-          Hb = Vb && bb.documentElement.classList.contains(Sb.b),
-          rb = function(bb) {
+      if (Zx.closest(".InventoryOpen") || xx.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const Ix = function(xx, px) {
+        const gx = xx.querySelector(".JoystickZone .Joystick"),
+          Zx = null === gx || void 0 === gx ? void 0 : gx.closest(".JoystickZone");
+        if (!gx || !Zx) return null;
+        const Px = gx.classList.contains("Resting"),
+          Ux = Px && xx.documentElement.classList.contains(bx.d),
+          Fx = function(xx) {
             let {
-              resting: Lb,
-              shown: Qb,
-              placed: Yb
-            } = bb;
-            return Lb ? Qb ? "drawn" : "none" : Qb ? Yb ? "hold" : "drawn" : "placeholder"
+              resting: px,
+              shown: gx,
+              placed: Zx
+            } = xx;
+            return px ? gx ? "drawn" : "none" : gx ? Zx ? "hold" : "drawn" : "placeholder"
           }({
-            resting: Vb || Qb.classList.contains("AutorunHome"),
-            shown: !Hb && "none" !== Lb.getComputedStyle(Qb).display,
-            placed: "" !== Qb.style.transform
+            resting: Px || gx.classList.contains("AutorunHome"),
+            shown: !Ux && "none" !== px.getComputedStyle(gx).display,
+            placed: "" !== gx.style.transform
           });
-        if ("hold" === rb || "none" === rb) return "hold" === rb ? "hold" : null;
-        const fb = Yb.getBoundingClientRect();
-        if (0 === fb.width || 0 === fb.height) return null;
-        const mb = "drawn" === rb && (Vb || Qb.classList.contains("AutorunHome")) ? function(bb, Lb) {
-          const Qb = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(bb.style.transform),
-            Yb = parseFloat(bb.style.width);
-          if (!Qb || !(Yb > 0)) return null;
-          const Vb = Lb.left + Number(Qb[1]),
-            Hb = Lb.top + Number(Qb[2]);
+        if ("hold" === Fx || "none" === Fx) return "hold" === Fx ? "hold" : null;
+        const fx = Zx.getBoundingClientRect();
+        if (0 === fx.width || 0 === fx.height) return null;
+        const zx = "drawn" === Fx && (Px || gx.classList.contains("AutorunHome")) ? function(xx, px) {
+          const gx = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(xx.style.transform),
+            Zx = parseFloat(xx.style.width);
+          if (!gx || !(Zx > 0)) return null;
+          const Px = px.left + Number(gx[1]),
+            Ux = px.top + Number(gx[2]);
           return {
-            left: Vb,
-            top: Hb,
-            right: Vb + Yb,
-            bottom: Hb + Yb
+            left: Px,
+            top: Ux,
+            right: Px + Zx,
+            bottom: Ux + Zx
           }
-        }(Qb, fb) : null;
-        if (mb) return mb;
-        if ("drawn" === rb) {
-          var Ab;
-          const bb = (null !== (Ab = Qb.querySelector(".JoystickBase")) && void 0 !== Ab ? Ab : Qb).getBoundingClientRect();
-          return bb.width > 0 ? {
-            left: bb.left,
-            top: bb.top,
-            right: bb.right,
-            bottom: bb.bottom
+        }(gx, fx) : null;
+        if (zx) return zx;
+        if ("drawn" === Fx) {
+          var kx;
+          const xx = (null !== (kx = gx.querySelector(".JoystickBase")) && void 0 !== kx ? kx : gx).getBoundingClientRect();
+          return xx.width > 0 ? {
+            left: xx.left,
+            top: xx.top,
+            right: xx.right,
+            bottom: xx.bottom
           } : null
         }
-        const Fb = parseFloat(Qb.style.width);
-        if (!(Fb > 0)) return null;
-        const wb = fb.left + .15 * Lb.innerWidth,
-          Xb = fb.top + .5 * Lb.innerHeight;
+        const sx = parseFloat(gx.style.width);
+        if (!(sx > 0)) return null;
+        const ax = fx.left + .15 * px.innerWidth,
+          wx = fx.top + .5 * px.innerHeight;
         return {
-          left: wb,
-          top: Xb,
-          right: wb + Fb,
-          bottom: Xb + Fb
+          left: ax,
+          top: wx,
+          right: ax + sx,
+          bottom: wx + sx
         }
-      }(bb, Gb);
-      if ("hold" === kb) return;
-      wb(Ab, {
+      }(xx, Nx);
+      if ("hold" === Ix) return;
+      ax(kx, {
         x: 0,
         y: 0
       });
-      const ib = Yb.getBoundingClientRect();
-      if (0 === ib.width) return;
-      const ab = {
-          left: Math.min(ib.left, ib.right - rb),
-          top: Math.min(ib.top, ib.bottom - rb),
-          right: ib.right,
-          bottom: ib.bottom
+      const cx = Zx.getBoundingClientRect();
+      if (0 === cx.width) return;
+      const vx = {
+          left: Math.min(cx.left, cx.right - Fx),
+          top: Math.min(cx.top, cx.bottom - Fx),
+          right: cx.right,
+          bottom: cx.bottom
         },
-        lb = bb.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        Nb = lb && "hidden" !== getComputedStyle(lb).visibility ? lb.getBoundingClientRect() : null,
-        sb = Nb && Nb.width > 0 && Nb.height > 0 ? [{
-          left: Nb.left,
-          top: Math.min(Nb.top, Nb.bottom - rb),
-          right: Math.max(Nb.right, Nb.left + rb),
-          bottom: Nb.bottom
+        dx = xx.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        Yx = dx && "hidden" !== getComputedStyle(dx).visibility ? dx.getBoundingClientRect() : null,
+        qx = Yx && Yx.width > 0 && Yx.height > 0 ? [{
+          left: Yx.left,
+          top: Math.min(Yx.top, Yx.bottom - Fx),
+          right: Math.max(Yx.right, Yx.left + Fx),
+          bottom: Yx.bottom
         }] : [],
-        xb = Tb ? (0, Vb.C)(Ab) : [],
-        zb = sb.concat(Array.from(bb.querySelectorAll(Xb)).concat(xb).flatMap((bb => {
-          const Lb = bb.getBoundingClientRect();
-          return Lb.width > 0 && Lb.height > 0 ? [{
-            left: Lb.left,
-            top: Lb.top,
-            right: Lb.right,
-            bottom: Lb.bottom
+        hx = lx ? (0, Px.A)(kx) : [],
+        nx = qx.concat(Array.from(xx.querySelectorAll(wx)).concat(hx).flatMap((xx => {
+          const px = xx.getBoundingClientRect();
+          return px.width > 0 && px.height > 0 ? [{
+            left: px.left,
+            top: px.top,
+            right: px.right,
+            bottom: px.bottom
           }] : []
         })));
-      wb(Ab, (Tb ? mb : fb)(ab, kb, {
+      ax(kx, (lx ? zx : fx)(vx, Ix, {
         left: 0,
         top: 0,
-        right: Gb.innerWidth,
-        bottom: Gb.innerHeight
-      }, zb))
+        right: Nx.innerWidth,
+        bottom: Nx.innerHeight
+      }, nx))
     }
   },
-  11104: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => wb,
-      h: () => Fb,
-      i: () => Tb
+  11264: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => ax,
+      e: () => sx,
+      g: () => lx
     });
-    var Yb = Qb(73),
-      Vb = Qb(30),
-      Hb = Qb(11082),
-      Sb = Qb(3961),
-      rb = Qb(11093),
-      fb = Qb(11089),
-      mb = Qb(5472);
+    var Zx = gx(74),
+      Px = gx(32),
+      Ux = gx(11245),
+      bx = gx(3995),
+      Fx = gx(11252),
+      fx = gx(11248),
+      zx = gx(5451);
 
-    function Ab(bb) {
-      const Lb = bb.getBoundingClientRect();
-      return Lb.width > 0 && Lb.height > 0 ? (0, Hb.k)(Lb) : null
+    function kx(xx) {
+      const px = xx.getBoundingClientRect();
+      return px.width > 0 && px.height > 0 ? (0, Ux.e)(px) : null
     }
 
-    function Fb(bb) {
-      if (bb.classList.contains("TouchInventoryKey") && bb.classList.contains("Hidden")) return null;
-      const Lb = bb.ownerDocument.documentElement.classList,
-        Qb = bb.classList.contains("ShopKey") ? "HudHide-shop" : bb.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== Qb && (Lb.contains(Qb) || Lb.contains("HudHide-inventory")) ? null : Ab(bb)
+    function sx(xx) {
+      if (xx.classList.contains("TouchInventoryKey") && xx.classList.contains("Hidden")) return null;
+      const px = xx.ownerDocument.documentElement.classList,
+        gx = xx.classList.contains("ShopKey") ? "HudHide-shop" : xx.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== gx && (px.contains(gx) || px.contains("HudHide-inventory")) ? null : kx(xx)
     }
 
-    function wb(bb) {
-      const Lb = Ab(bb),
-        Qb = bb.firstElementChild;
-      if (null === Lb) return null;
+    function ax(xx) {
+      const px = kx(xx),
+        gx = xx.firstElementChild;
+      if (null === px) return null;
       const {
-        x: Yb,
-        y: Vb
-      } = (0, Hb.c)(Lb), Sb = Qb.offsetWidth / 2, rb = Qb.offsetHeight / 2;
+        x: Zx,
+        y: Px
+      } = (0, Ux.b)(px), bx = gx.offsetWidth / 2, Fx = gx.offsetHeight / 2;
       return {
-        left: Yb - Sb,
-        top: Vb - rb,
-        right: Yb + Sb,
-        bottom: Vb + rb
+        left: Zx - bx,
+        top: Px - Fx,
+        right: Zx + bx,
+        bottom: Px + Fx
       }
     }
-    const Xb = `.TouchInventoryKey, .TouchSprintKey, ${Sb.e}`;
+    const wx = `.TouchInventoryKey, .TouchSprintKey, ${bx.e}`;
 
-    function Gb(bb, Lb) {
-      const Qb = Lb.map((Lb => {
-        const Qb = bb.ownerDocument.createElement("div");
-        return Qb.className = `TouchSlotProbe TouchSlot${Lb}`, {
-          slot: Lb,
-          probe: Qb
+    function Nx(xx, px) {
+      const gx = px.map((px => {
+        const gx = xx.ownerDocument.createElement("div");
+        return gx.className = `TouchSlotProbe TouchSlot${px}`, {
+          slot: px,
+          probe: gx
         }
       }));
-      bb.append(...Qb.map((bb => {
+      xx.append(...gx.map((xx => {
         let {
-          probe: Lb
-        } = bb;
-        return Lb
+          probe: px
+        } = xx;
+        return px
       })));
       try {
-        const Yb = Qb.map((bb => {
+        const Zx = gx.map((xx => {
           let {
-            slot: Lb,
-            probe: Qb
-          } = bb;
+            slot: px,
+            probe: gx
+          } = xx;
           return {
-            slot: Lb,
-            face: Ab(Qb)
+            slot: px,
+            face: kx(gx)
           }
         }));
-        if (Yb.every((bb => {
+        if (Zx.every((xx => {
             let {
-              face: Lb
-            } = bb;
-            return null === Lb
+              face: px
+            } = xx;
+            return null === px
           }))) return null;
-        const Vb = [...bb.querySelectorAll(":scope > .TouchKeyHit")].filter((bb => bb.classList.contains("BoostKey") || !Lb.some((Lb => bb.classList.contains(`TouchSlot${Lb}`))))).map(wb),
-          Sb = [...bb.ownerDocument.querySelectorAll(Xb)].map(Fb);
-        return function(bb, Lb) {
-          const Qb = [...Lb],
-            Yb = [],
-            Vb = [];
+        const Px = [...xx.querySelectorAll(":scope > .TouchKeyHit")].filter((xx => xx.classList.contains("BoostKey") || !px.some((px => xx.classList.contains(`TouchSlot${px}`))))).map(ax),
+          bx = [...xx.ownerDocument.querySelectorAll(wx)].map(sx);
+        return function(xx, px) {
+          const gx = [...px],
+            Zx = [],
+            Px = [];
           for (const {
-              face: rb,
-              slot: mb
+              face: Fx,
+              slot: zx
             }
-            of bb) null !== rb && (Qb.some((bb => (0, Hb.o)(rb, bb, fb.e))) ? Vb.push(mb) : (Yb.push(mb), Qb.push(rb)));
-          const Sb = [...Yb, ...Vb];
-          return bb.map((bb => {
+            of xx) null !== Fx && (gx.some((xx => (0, Ux.j)(Fx, xx, fx.d))) ? Px.push(zx) : (Zx.push(zx), gx.push(Fx)));
+          const bx = [...Zx, ...Px];
+          return xx.map((xx => {
             let {
-              slot: Lb,
-              face: Qb
-            } = bb;
-            return null === Qb ? Lb : Sb.shift()
+              slot: px,
+              face: gx
+            } = xx;
+            return null === gx ? px : bx.shift()
           }))
-        }(Yb, [...Vb, ...Sb].filter((bb => null !== bb)))
+        }(Zx, [...Px, ...bx].filter((xx => null !== xx)))
       } finally {
         for (const {
-            probe: bb
+            probe: xx
           }
-          of Qb) bb.remove()
+          of gx) xx.remove()
       }
     }
 
-    function Tb(bb, Lb) {
-      const [Qb, Hb] = (0, Yb.useState)((() => (0, rb.l)(bb)));
-      return (0, Yb.useLayoutEffect)((() => {
-        var Qb;
-        const Yb = Lb.current;
-        if (!Yb) return;
-        const fb = (0, rb.l)(bb),
-          Ab = () => {
-            const bb = Gb(Yb, fb);
-            Hb((Lb => {
-              const Qb = null !== bb && void 0 !== bb ? bb : Lb.length === fb.length ? Lb : fb;
-              return Qb.join() === Lb.join() ? Lb : Qb
+    function lx(xx, px) {
+      const [gx, Ux] = (0, Zx.useState)((() => (0, Fx.k)(xx)));
+      return (0, Zx.useLayoutEffect)((() => {
+        var gx;
+        const Zx = px.current;
+        if (!Zx) return;
+        const fx = (0, Fx.k)(xx),
+          kx = () => {
+            const xx = Nx(Zx, fx);
+            Ux((px => {
+              const gx = null !== xx && void 0 !== xx ? xx : px.length === fx.length ? px : fx;
+              return gx.join() === px.join() ? px : gx
             }))
           };
-        Ab(), window.addEventListener("resize", Ab);
-        const Fb = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(Ab);
-        null === Fb || void 0 === Fb || Fb.observe(null !== (Qb = Yb.closest(".BottomRightElements")) && void 0 !== Qb ? Qb : Yb);
-        const wb = [(0, Vb.j)(Sb.f, Ab), (0, Vb.j)(mb.e, Ab), (0, Vb.j)(Sb.m, Ab)];
+        kx(), window.addEventListener("resize", kx);
+        const sx = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(kx);
+        null === sx || void 0 === sx || sx.observe(null !== (gx = Zx.closest(".BottomRightElements")) && void 0 !== gx ? gx : Zx);
+        const ax = [(0, Px.n)(bx.h, kx), (0, Px.n)(zx.e, kx), (0, Px.n)(bx.t, kx)];
         return () => {
-          window.removeEventListener("resize", Ab), null === Fb || void 0 === Fb || Fb.disconnect();
-          for (const bb of wb) bb()
+          window.removeEventListener("resize", kx), null === sx || void 0 === sx || sx.disconnect();
+          for (const xx of ax) xx()
         }
-      }), [bb, Lb]), Qb.length === (0, rb.l)(bb).length ? Qb : (0, rb.l)(bb)
+      }), [xx, px]), gx.length === (0, Fx.k)(xx).length ? gx : (0, Fx.k)(xx)
     }
   },
-  11082: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      C: () => fb,
-      E: () => wb,
-      H: () => mb,
-      J: () => Gb,
-      M: () => Hb,
-      c: () => Vb,
-      g: () => rb,
-      k: () => Yb,
-      m: () => Tb,
-      o: () => Xb,
-      r: () => Ab,
-      u: () => Sb,
-      x: () => kb,
-      y: () => Fb
+  11245: (xx, px, gx) => {
+    gx.d(px, {
+      A: () => Nx,
+      C: () => Ux,
+      b: () => Px,
+      c: () => Fx,
+      e: () => Zx,
+      i: () => lx,
+      j: () => wx,
+      n: () => kx,
+      p: () => bx,
+      q: () => Ix,
+      r: () => sx,
+      u: () => fx,
+      v: () => ax,
+      y: () => zx
     });
-    const Yb = bb => ({
-      left: bb.left,
-      top: bb.top,
-      right: bb.right,
-      bottom: bb.bottom
+    const Zx = xx => ({
+      left: xx.left,
+      top: xx.top,
+      right: xx.right,
+      bottom: xx.bottom
     });
 
-    function Vb(bb) {
+    function Px(xx) {
       return {
-        x: (bb.left + bb.right) / 2,
-        y: (bb.top + bb.bottom) / 2
+        x: (xx.left + xx.right) / 2,
+        y: (xx.top + xx.bottom) / 2
       }
     }
 
-    function Hb(bb) {
-      return 0 === bb.length ? null : bb.reduce(((bb, Lb) => ({
-        left: Math.min(bb.left, Lb.left),
-        top: Math.min(bb.top, Lb.top),
-        right: Math.max(bb.right, Lb.right),
-        bottom: Math.max(bb.bottom, Lb.bottom)
+    function Ux(xx) {
+      return 0 === xx.length ? null : xx.reduce(((xx, px) => ({
+        left: Math.min(xx.left, px.left),
+        top: Math.min(xx.top, px.top),
+        right: Math.max(xx.right, px.right),
+        bottom: Math.max(xx.bottom, px.bottom)
       })))
     }
 
-    function Sb(bb, Lb) {
-      const Qb = Math.max(0, (Lb - (bb.right - bb.left)) / 2),
-        Yb = Math.max(0, (Lb - (bb.bottom - bb.top)) / 2);
+    function bx(xx, px) {
+      const gx = Math.max(0, (px - (xx.right - xx.left)) / 2),
+        Zx = Math.max(0, (px - (xx.bottom - xx.top)) / 2);
       return {
-        left: bb.left - Qb,
-        top: bb.top - Yb,
-        right: bb.right + Qb,
-        bottom: bb.bottom + Yb
+        left: xx.left - gx,
+        top: xx.top - Zx,
+        right: xx.right + gx,
+        bottom: xx.bottom + Zx
       }
     }
 
-    function rb(bb, Lb) {
-      return Lb.x >= bb.left && Lb.x <= bb.right && Lb.y >= bb.top && Lb.y <= bb.bottom
+    function Fx(xx, px) {
+      return px.x >= xx.left && px.x <= xx.right && px.y >= xx.top && px.y <= xx.bottom
     }
 
-    function fb(bb, Lb, Qb) {
-      let Yb = null,
-        Hb = 1 / 0;
+    function fx(xx, px, gx) {
+      let Zx = null,
+        Ux = 1 / 0;
       for (const {
-          id: Vb,
-          box: Sb
+          id: Px,
+          box: bx
         }
-        of Lb) {
-        const Lb = (Sb.right - Sb.left) * (Sb.bottom - Sb.top);
-        rb(Sb, bb) && Lb < Hb && (Hb = Lb, Yb = Vb)
+        of px) {
+        const px = (bx.right - bx.left) * (bx.bottom - bx.top);
+        Fx(bx, xx) && px < Ux && (Ux = px, Zx = Px)
       }
-      if (null !== Yb) return Yb;
-      let fb = 1 / 0;
+      if (null !== Zx) return Zx;
+      let fx = 1 / 0;
       for (const {
-          id: mb,
-          box: Ab
+          id: zx,
+          box: kx
         }
-        of Lb) {
-        if (!rb(Sb(Ab, Qb), bb)) continue;
-        const Lb = Vb(Ab),
-          Hb = Math.hypot(bb.x - Lb.x, bb.y - Lb.y);
-        Hb < fb && (fb = Hb, Yb = mb)
+        of px) {
+        if (!Fx(bx(kx, gx), xx)) continue;
+        const px = Px(kx),
+          Ux = Math.hypot(xx.x - px.x, xx.y - px.y);
+        Ux < fx && (fx = Ux, Zx = zx)
       }
-      return Yb
+      return Zx
     }
 
-    function mb(bb, Lb, Qb) {
+    function zx(xx, px, gx) {
       return {
-        left: Qb.left,
-        top: Qb.top,
-        right: bb - Qb.right,
-        bottom: Lb - Qb.bottom
+        left: gx.left,
+        top: gx.top,
+        right: xx - gx.right,
+        bottom: px - gx.bottom
       }
     }
 
-    function Ab(bb, Lb, Qb, Yb) {
-      const Vb = (bb, Lb, Qb) => Math.max(Math.min(Lb, 0), Math.min(Math.max(Qb, 0), bb));
+    function kx(xx, px, gx, Zx) {
+      const Px = (xx, px, gx) => Math.max(Math.min(px, 0), Math.min(Math.max(gx, 0), xx));
       return {
-        x: Vb(Lb, Yb.left - bb.left, Yb.right - bb.right),
-        y: Vb(Qb, Yb.top - bb.top, Yb.bottom - bb.bottom)
+        x: Px(px, Zx.left - xx.left, Zx.right - xx.right),
+        y: Px(gx, Zx.top - xx.top, Zx.bottom - xx.bottom)
       }
     }
 
-    function Fb(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb.dx * Yb + Lb,
-        Sb = bb.dy * Vb + Qb,
-        rb = bb => Math.max(-1, Math.min(1, bb));
+    function sx(xx, px, gx, Zx, Px) {
+      const Ux = xx.dx * Zx + px,
+        bx = xx.dy * Px + gx,
+        Fx = xx => Math.max(-1, Math.min(1, xx));
       return {
-        dx: rb(Hb / Yb),
-        dy: rb(Sb / Vb)
+        dx: Fx(Ux / Zx),
+        dy: Fx(bx / Px)
       }
     }
 
-    function wb(bb, Lb, Qb, Yb) {
-      return Lb <= 0 || Qb <= 0 ? 1 : Math.max(.05, Math.min(1, bb / Lb, Yb / Qb))
+    function ax(xx, px, gx, Zx) {
+      return px <= 0 || gx <= 0 ? 1 : Math.max(.05, Math.min(1, xx / px, Zx / gx))
     }
 
-    function Xb(bb, Lb, Qb) {
-      return Math.min(bb.right, Lb.right) - Math.max(bb.left, Lb.left) > Qb && Math.min(bb.bottom, Lb.bottom) - Math.max(bb.top, Lb.top) > Qb
+    function wx(xx, px, gx) {
+      return Math.min(xx.right, px.right) - Math.max(xx.left, px.left) > gx && Math.min(xx.bottom, px.bottom) - Math.max(xx.top, px.top) > gx
     }
 
-    function Gb(bb, Lb) {
-      const Qb = (bb, Lb, Qb, Yb) => Lb - bb > Yb - Qb ? Qb - bb > Lb - Yb ? Yb - Lb : Qb - bb : bb < Qb ? Qb - bb : Lb > Yb ? Yb - Lb : 0;
+    function Nx(xx, px) {
+      const gx = (xx, px, gx, Zx) => px - xx > Zx - gx ? gx - xx > px - Zx ? Zx - px : gx - xx : xx < gx ? gx - xx : px > Zx ? Zx - px : 0;
       return {
-        x: Qb(bb.left, bb.right, Lb.left, Lb.right),
-        y: Qb(bb.top, bb.bottom, Lb.top, Lb.bottom)
+        x: gx(xx.left, xx.right, px.left, px.right),
+        y: gx(xx.top, xx.bottom, px.top, px.bottom)
       }
     }
 
-    function Tb(bb, Lb, Qb) {
-      return Xb(bb, {
+    function lx(xx, px, gx) {
+      return wx(xx, {
         left: 0,
         top: 0,
-        right: Lb,
-        bottom: Qb
+        right: px,
+        bottom: gx
       }, 0)
     }
 
-    function kb(bb, Lb) {
+    function Ix(xx, px) {
       let {
-        avoid: Qb = null,
-        bounds: Yb = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, Vb = 0, Hb = 1 / 0;
-      return bb.forEach(((bb, Sb) => {
-        const rb = Lb.filter((Lb => Xb(bb, Lb, 0))).length,
-          fb = null !== Yb && (bb.left < Yb.left || bb.top < Yb.top || bb.right > Yb.right || bb.bottom > Yb.bottom),
-          mb = rb + (Qb && Xb(bb, Qb, 0) ? 1e3 : 0) + (fb ? 1e6 : 0);
-        mb < Hb && (Vb = Sb, Hb = mb)
-      })), Vb
+        avoid: gx = null,
+        bounds: Zx = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, Px = 0, Ux = 1 / 0;
+      return xx.forEach(((xx, bx) => {
+        const Fx = px.filter((px => wx(xx, px, 0))).length,
+          fx = null !== Zx && (xx.left < Zx.left || xx.top < Zx.top || xx.right > Zx.right || xx.bottom > Zx.bottom),
+          zx = Fx + (gx && wx(xx, gx, 0) ? 1e3 : 0) + (fx ? 1e6 : 0);
+        zx < Ux && (Px = bx, Ux = zx)
+      })), Px
     }
   },
-  11077: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      A: () => wb,
-      D: () => Fb,
-      b: () => rb,
-      c: () => Nb,
-      d: () => lb,
-      h: () => ab,
-      i: () => fb,
-      l: () => Gb,
-      p: () => Ab,
-      q: () => xb,
-      s: () => sb,
-      u: () => mb,
-      w: () => Xb
+  11240: (xx, px, gx) => {
+    gx.d(px, {
+      A: () => qx,
+      B: () => zx,
+      F: () => wx,
+      J: () => ax,
+      N: () => sx,
+      c: () => Fx,
+      f: () => Yx,
+      i: () => dx,
+      j: () => vx,
+      n: () => fx,
+      r: () => Nx,
+      v: () => kx,
+      y: () => hx
     });
-    var Yb = Qb(11082),
-      Vb = Qb(3879);
-    const Hb = {
+    var Zx = gx(11245),
+      Px = gx(3929);
+    const Ux = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1077,88 +1077,88 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(Vb.G.map((bb => [bb, "menu"])))
+        ...Object.fromEntries(Px.H.map((xx => [xx, "menu"])))
       },
-      Sb = bb => Vb.z.filter((Lb => Hb[Lb] === bb)),
-      rb = new Set(Sb("cluster")),
-      fb = new Set(Sb("inventory")),
-      mb = bb => "inventory" === bb || fb.has(bb),
-      Ab = bb => {
-        const Lb = Hb[bb];
-        return void 0 === Lb ? [] : [Lb, ...Ab(Lb)]
+      bx = xx => Px.y.filter((px => Ux[px] === xx)),
+      Fx = new Set(bx("cluster")),
+      fx = new Set(bx("inventory")),
+      zx = xx => "inventory" === xx || fx.has(xx),
+      kx = xx => {
+        const px = Ux[xx];
+        return void 0 === px ? [] : [px, ...kx(px)]
       },
-      Fb = bb => [bb, ...Ab(bb)],
-      wb = (bb, Lb, Qb) => "bag" === bb && Lb ? Qb("inventory") ? ["inventory"] : Qb("shop") ? [bb, "shop"] : [bb] : [bb],
-      Xb = (bb, Lb, Qb, Vb) => {
-        const Hb = bb => {
-          const Hb = Lb[bb],
+      sx = xx => [xx, ...kx(xx)],
+      ax = (xx, px, gx) => "bag" === xx && px ? gx("inventory") ? ["inventory"] : gx("shop") ? [xx, "shop"] : [xx] : [xx],
+      wx = (xx, px, gx, Px) => {
+        const Ux = xx => {
+          const Ux = px[xx],
             {
-              x: Sb,
-              y: rb
-            } = Hb && Vb(bb) ? (0, Yb.J)(Hb, Qb) : {
+              x: bx,
+              y: Fx
+            } = Ux && Px(xx) ? (0, Zx.A)(Ux, gx) : {
               x: 0,
               y: 0
             };
-          return Hb && {
-            left: Hb.left + Sb,
-            top: Hb.top + rb,
-            right: Hb.right + Sb,
-            bottom: Hb.bottom + rb
+          return Ux && {
+            left: Ux.left + bx,
+            top: Ux.top + Fx,
+            right: Ux.right + bx,
+            bottom: Ux.bottom + Fx
           }
         };
-        return bb.flatMap((bb => {
-          const Sb = Lb[bb];
-          if ("inventory" !== bb || !Sb || Sb.right - Sb.left <= Qb.right - Qb.left && Sb.bottom - Sb.top <= Qb.bottom - Qb.top) return [bb];
-          const [rb, fb] = [Hb("shop"), Hb("bag")];
-          return rb && fb && !(0, Yb.o)(rb, fb, 0) ? ["shop", "bag"].filter(Vb) : [bb]
+        return xx.flatMap((xx => {
+          const bx = px[xx];
+          if ("inventory" !== xx || !bx || bx.right - bx.left <= gx.right - gx.left && bx.bottom - bx.top <= gx.bottom - gx.top) return [xx];
+          const [Fx, fx] = [Ux("shop"), Ux("bag")];
+          return Fx && fx && !(0, Zx.j)(Fx, fx, 0) ? ["shop", "bag"].filter(Px) : [xx]
         }))
       },
-      Gb = new Map([
-        ["cluster", rb],
-        ["inventory", fb]
+      Nx = new Map([
+        ["cluster", Fx],
+        ["inventory", fx]
       ]),
-      Tb = ["cluster"],
-      kb = [...Tb, ...Vb.z.filter((bb => !Tb.includes(bb) && !Hb[bb]))],
-      ib = bb => [bb, ...Sb(bb).flatMap(ib)],
-      ab = kb.flatMap(ib).map((bb => ({
-        id: bb,
-        label: `hudLayout:${bb}`,
-        ...Vb.x[bb],
-        parent: Hb[bb]
+      lx = ["cluster"],
+      Ix = [...lx, ...Px.y.filter((xx => !lx.includes(xx) && !Ux[xx]))],
+      cx = xx => [xx, ...bx(xx).flatMap(cx)],
+      vx = Ix.flatMap(cx).map((xx => ({
+        id: xx,
+        label: `hudLayout:${xx}`,
+        ...Px.x[xx],
+        parent: Ux[xx]
       }))),
-      lb = Object.fromEntries(ab.map((bb => [bb.id, bb]))),
-      Nb = "data-hud-el";
+      dx = Object.fromEntries(vx.map((xx => [xx.id, xx]))),
+      Yx = "data-hud-el";
 
-    function sb(bb, Lb, Qb, Yb) {
-      const Vb = Qb(function(bb, Lb) {
-          return "attack" !== bb || Lb ? lb[bb].label : "hudLayout:attackContext"
-        }(bb, Lb)),
-        Hb = Yb[bb];
-      return Hb ? Qb("hudLayout:slotWithKey", {
-        slot: Vb,
-        key: Hb
-      }) : Vb
+    function qx(xx, px, gx, Zx) {
+      const Px = gx(function(xx, px) {
+          return "attack" !== xx || px ? dx[xx].label : "hudLayout:attackContext"
+        }(xx, px)),
+        Ux = Zx[xx];
+      return Ux ? gx("hudLayout:slotWithKey", {
+        slot: Px,
+        key: Ux
+      }) : Px
     }
 
-    function xb(bb, Lb, Qb, Yb) {
-      return bb.map((bb => sb(bb, Lb, Qb, Yb))).join(", ")
+    function hx(xx, px, gx, Zx) {
+      return xx.map((xx => qx(xx, px, gx, Zx))).join(", ")
     }
   },
-  11093: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => rb,
-      g: () => Hb,
-      j: () => Vb,
-      l: () => Sb,
-      n: () => wb,
-      r: () => mb,
-      s: () => Fb,
-      w: () => Ab,
-      z: () => fb
+  11252: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      e: () => Ux,
+      g: () => Px,
+      k: () => bx,
+      l: () => ax,
+      p: () => zx,
+      r: () => sx,
+      t: () => kx,
+      w: () => fx
     });
-    var Yb = Qb(3879);
-    const Vb = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      Hb = {
+    var Zx = gx(3929);
+    const Px = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      Ux = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1170,156 +1170,156 @@ export const modules = {
         D: "drop"
       };
 
-    function Sb(bb) {
-      return bb ? ["X"] : ["P", "X"]
+    function bx(xx) {
+      return xx ? ["X"] : ["P", "X"]
     }
-    const rb = Object.freeze({
+    const Fx = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
       bag: !0,
       sprint: !0,
       items: null,
-      rowIcons: Yb.G,
+      rowIcons: Zx.H,
       pinnedIcons: Object.freeze({
         rightOfCamera: null,
         leftEnd: null
       })
     });
 
-    function fb(bb, Lb, Qb) {
-      const Yb = bb.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!Yb) return rb;
-      const Hb = {},
-        Sb = {};
-      for (const rb of Vb) {
-        const bb = Yb.querySelector(`.TouchSlot${rb} > .TouchKey`);
-        if (bb) {
-          var fb, mb;
-          Hb[rb] = bb.cloneNode(!0);
-          const Lb = (null !== (fb = null === (mb = bb.querySelector(".TouchKeyLabel")) || void 0 === mb ? void 0 : mb.textContent) && void 0 !== fb ? fb : "").split(/\s+/).filter((bb => !/[\d\xd7]/.test(bb))).join(" ");
-          Lb && (Sb[rb] = Lb)
+    function fx(xx, px, gx) {
+      const Zx = xx.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!Zx) return Fx;
+      const Ux = {},
+        bx = {};
+      for (const Fx of Px) {
+        const xx = Zx.querySelector(`.TouchSlot${Fx} > .TouchKey`);
+        if (xx) {
+          var fx, zx;
+          Ux[Fx] = xx.cloneNode(!0);
+          const px = (null !== (fx = null === (zx = xx.querySelector(".TouchKeyLabel")) || void 0 === zx ? void 0 : zx.textContent) && void 0 !== fx ? fx : "").split(/\s+/).filter((xx => !/[\d\xd7]/.test(xx))).join(" ");
+          px && (bx[Fx] = px)
         }
       }
-      const Ab = Lb => {
-          const Qb = bb.querySelector(`.InGameUi ${Lb}`);
-          return null !== Qb && !Qb.classList.contains("Hidden")
+      const kx = px => {
+          const gx = xx.querySelector(`.InGameUi ${px}`);
+          return null !== gx && !gx.classList.contains("Hidden")
         },
-        Fb = [...bb.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((bb => bb.cloneNode(!0)));
+        sx = [...xx.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((xx => xx.cloneNode(!0)));
       return {
-        faces: Object.keys(Hb).length > 0 ? Hb : null,
-        names: Sb,
-        shop: Ab(".TouchInventoryKey.ShopKey"),
-        bag: Ab(".TouchInventoryKey.BagKey"),
-        sprint: Ab(".TouchSprintHit"),
-        items: Fb.length > 0 ? Fb : null,
-        rowIcons: Lb,
-        pinnedIcons: Qb
+        faces: Object.keys(Ux).length > 0 ? Ux : null,
+        names: bx,
+        shop: kx(".TouchInventoryKey.ShopKey"),
+        bag: kx(".TouchInventoryKey.BagKey"),
+        sprint: kx(".TouchSprintHit"),
+        items: sx.length > 0 ? sx : null,
+        rowIcons: px,
+        pinnedIcons: gx
       }
     }
 
-    function mb(bb, Lb) {
+    function zx(xx, px) {
       const {
-        faces: Qb
-      } = bb;
-      return null === Qb || Vb.some((bb => Hb[bb] === Lb && void 0 !== Qb[bb]))
+        faces: gx
+      } = xx;
+      return null === gx || Px.some((xx => Ux[xx] === px && void 0 !== gx[xx]))
     }
 
-    function Ab(bb, Lb) {
-      const Qb = {};
-      for (const Yb of [...Sb(Lb), "G"]) {
-        const Lb = bb.names[Yb];
-        Lb && (Qb[Hb[Yb]] = Lb)
+    function kx(xx, px) {
+      const gx = {};
+      for (const Zx of [...bx(px), "G"]) {
+        const px = xx.names[Zx];
+        px && (gx[Ux[Zx]] = px)
       }
-      return Qb
+      return gx
     }
 
-    function Fb(bb, Lb) {
+    function sx(xx, px) {
       const {
-        faces: Qb
-      } = bb;
-      if (null === Qb) return [];
-      const Yb = new Set(Object.keys(Qb).map((bb => Hb[bb])));
-      return Sb(Lb).filter((bb => !Yb.has(Hb[bb])))
+        faces: gx
+      } = xx;
+      if (null === gx) return [];
+      const Zx = new Set(Object.keys(gx).map((xx => Ux[xx])));
+      return bx(px).filter((xx => !Zx.has(Ux[xx])))
     }
 
-    function wb(bb, Lb) {
-      bb.replaceChildren(...[...Lb.childNodes].map((bb => bb.cloneNode(!0))))
+    function ax(xx, px) {
+      xx.replaceChildren(...[...px.childNodes].map((xx => xx.cloneNode(!0))))
     }
   },
-  11089: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => rb,
-      g: () => Ab
+  11248: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      e: () => kx
     });
-    var Yb = Qb(11082),
-      Vb = Qb(11077),
-      Hb = Qb(3879),
-      Sb = Qb(3945);
-    const rb = 2,
-      fb = new Set(["effects"]),
-      mb = (bb, Lb, Qb) => {
-        const Yb = (0, Vb.p)(Lb).includes(bb) ? bb : (0, Vb.p)(bb).includes(Lb) ? Lb : null;
-        if (null === Yb || "joystick" === Yb || "chat" === Yb) return !1;
-        const rb = Yb === bb ? Lb : bb;
-        if ("menu" === Yb) return (0, Sb.C)(rb, Qb.hudElements[rb]);
-        if ("hotbar" !== Yb || !(0, Vb.u)(rb)) return !0;
-        if ((0, Hb.O)(Qb.hudElements[rb]) || (0, Hb.O)(Qb.hudElements.inventory)) return !1;
-        return !(Qb.hudLocked.includes(rb) || Qb.hudLocked.includes("inventory")) || (0, Hb.M)(Qb.hudElements.hotbar)
+    var Zx = gx(11245),
+      Px = gx(11240),
+      Ux = gx(3929),
+      bx = gx(3985);
+    const Fx = 2,
+      fx = new Set(["effects"]),
+      zx = (xx, px, gx) => {
+        const Zx = (0, Px.v)(px).includes(xx) ? xx : (0, Px.v)(xx).includes(px) ? px : null;
+        if (null === Zx || "joystick" === Zx || "chat" === Zx) return !1;
+        const Fx = Zx === xx ? px : xx;
+        if ("menu" === Zx) return (0, bx.A)(Fx, gx.hudElements[Fx]);
+        if ("hotbar" !== Zx || !(0, Px.B)(Fx)) return !0;
+        if ((0, Ux.N)(gx.hudElements[Fx]) || (0, Ux.N)(gx.hudElements.inventory)) return !1;
+        return !(gx.hudLocked.includes(Fx) || gx.hudLocked.includes("inventory")) || (0, Ux.M)(gx.hudElements.hotbar)
       };
 
-    function Ab(bb, Lb, Qb, Ab) {
-      const Fb = bb => (0, Vb.D)(bb).some((bb => (0, Hb.t)(Qb.hudElements, bb) || (0, Sb.z)(bb, Qb, Ab)));
-      if (Fb(bb) || fb.has(bb)) return [];
-      const wb = bb => {
-          var Lb, Yb;
-          return "shop" === bb && 1 !== (null !== (Lb = null === (Yb = Qb.hudElements.bag) || void 0 === Yb ? void 0 : Yb[2]) && void 0 !== Lb ? Lb : 1) || (0, Vb.D)(bb).some((bb => void 0 !== Qb.hudElements[bb]))
+    function kx(xx, px, gx, kx) {
+      const sx = xx => (0, Px.N)(xx).some((xx => (0, Ux.t)(gx.hudElements, xx) || (0, bx.y)(xx, gx, kx)));
+      if (sx(xx) || fx.has(xx)) return [];
+      const ax = xx => {
+          var px, Zx;
+          return "shop" === xx && 1 !== (null !== (px = null === (Zx = gx.hudElements.bag) || void 0 === Zx ? void 0 : Zx[2]) && void 0 !== px ? px : 1) || (0, Px.N)(xx).some((xx => void 0 !== gx.hudElements[xx]))
         },
-        Xb = Vb.l.get(bb),
-        Gb = Lb.filter((Lb => {
+        wx = Px.r.get(xx),
+        Nx = px.filter((px => {
           let {
-            id: Qb
-          } = Lb;
-          return Xb ? Xb.has(Qb) && !Fb(Qb) : Qb === bb
+            id: gx
+          } = px;
+          return wx ? wx.has(gx) && !sx(gx) : gx === xx
         })),
-        Tb = new Set;
-      for (const Vb of Lb) Vb.id === bb || null !== Xb && void 0 !== Xb && Xb.has(Vb.id) || Tb.has(Vb.id) || Fb(Vb.id) || fb.has(Vb.id) || Gb.some((bb => {
+        lx = new Set;
+      for (const Px of px) Px.id === xx || null !== wx && void 0 !== wx && wx.has(Px.id) || lx.has(Px.id) || sx(Px.id) || fx.has(Px.id) || Nx.some((xx => {
         let {
-          id: Lb,
-          box: Hb
-        } = bb;
-        return !mb(Lb, Vb.id, Qb) && (wb(Lb) || wb(Vb.id)) && (0, Yb.o)(Hb, Vb.box, rb)
-      })) && Tb.add(Vb.id);
-      return [...Tb]
+          id: px,
+          box: Ux
+        } = xx;
+        return !zx(px, Px.id, gx) && (ax(px) || ax(Px.id)) && (0, Zx.j)(Ux, Px.box, Fx)
+      })) && lx.add(Px.id);
+      return [...lx]
     }
   },
-  10871: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Vb,
-      c: () => Yb
+  11011: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Px,
+      c: () => Zx
     });
-    const Yb = "controllerOpenKeyboard",
-      Vb = "controllerKeyboardVisible"
+    const Zx = "controllerOpenKeyboard",
+      Px = "controllerKeyboardVisible"
   },
-  10968: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => ib,
-      g: () => sb,
-      i: () => Nb,
-      j: () => lb,
-      n: () => xb,
-      o: () => zb
+  11133: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => cx,
+      h: () => qx,
+      k: () => Yx,
+      l: () => dx,
+      p: () => hx,
+      s: () => nx
     });
-    var Yb = Qb(445),
-      Vb = Qb(73),
-      Hb = Qb(1804),
-      Sb = Qb(1477),
-      rb = Qb(30),
-      fb = Qb(40),
-      mb = Qb(10961);
-    const Ab = "quickChatPhrases",
-      Fb = "quickChatCustomPhrasesChanged",
-      wb = {
+    var Zx = gx(488),
+      Px = gx(74),
+      Ux = gx(1764),
+      bx = gx(1429),
+      Fx = gx(32),
+      fx = gx(47),
+      zx = gx(11131);
+    const kx = "quickChatPhrases",
+      sx = "quickChatCustomPhrasesChanged",
+      ax = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -1329,106 +1329,106 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      Xb = bb => {
-        if ("string" !== typeof bb) return null;
-        const Lb = bb.trim().slice(0, Yb.jd).trim();
-        return "" === Lb || Lb.startsWith("/") ? null : Lb
+      wx = xx => {
+        if ("string" !== typeof xx) return null;
+        const px = xx.trim().slice(0, Zx.xd).trim();
+        return "" === px || px.startsWith("/") ? null : px
       },
-      Gb = bb => {
-        const Lb = {};
-        if (!Array.isArray(bb)) return Lb;
-        for (const Qb of bb) {
-          if (!Array.isArray(Qb)) continue;
-          const bb = mb.f.find((bb => wb[bb] === Qb[0])),
-            Yb = Xb(Qb[1]);
-          void 0 !== bb && null !== Yb && (Lb[bb] = Yb)
+      Nx = xx => {
+        const px = {};
+        if (!Array.isArray(xx)) return px;
+        for (const gx of xx) {
+          if (!Array.isArray(gx)) continue;
+          const xx = zx.e.find((xx => ax[xx] === gx[0])),
+            Zx = wx(gx[1]);
+          void 0 !== xx && null !== Zx && (px[xx] = Zx)
         }
-        return Lb
+        return px
       };
-    let Tb = Gb(fb.j.getItem(Ab));
-    const kb = () => {
-      Tb = Gb(fb.j.getItem(Ab))
+    let lx = Nx(fx.e.getItem(kx));
+    const Ix = () => {
+      lx = Nx(fx.e.getItem(kx))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (bb => {
-      bb.key !== fb.j.userKeyToStorageKey(Ab) && null !== bb.key || (kb(), rb.i.YF(Fb, Tb))
+    "undefined" !== typeof window && window.addEventListener("storage", (xx => {
+      xx.key !== fx.e.userKeyToStorageKey(kx) && null !== xx.key || (Ix(), Fx.m.Ak(sx, lx))
     }));
-    const ib = () => Tb,
-      ab = bb => {
-        Tb = bb;
-        const Lb = (bb => mb.f.flatMap((Lb => {
-          const Qb = bb[Lb];
-          return void 0 === Qb ? [] : [
-            [wb[Lb], Qb]
+    const cx = () => lx,
+      vx = xx => {
+        lx = xx;
+        const px = (xx => zx.e.flatMap((px => {
+          const gx = xx[px];
+          return void 0 === gx ? [] : [
+            [ax[px], gx]
           ]
-        })))(bb);
-        0 === Lb.length ? fb.j.removeItem(Ab) : fb.j.setItem(Ab, Lb), rb.i.YF(Fb, bb)
+        })))(xx);
+        0 === px.length ? fx.e.removeItem(kx) : fx.e.setItem(kx, px), Fx.m.Ak(sx, xx)
       },
-      lb = (bb, Lb, Qb) => {
-        const Yb = Xb(Lb),
-          Vb = {
-            ...Tb
+      dx = (xx, px, gx) => {
+        const Zx = wx(px),
+          Px = {
+            ...lx
           };
-        null === Yb || Yb === Qb ? delete Vb[bb] : Vb[bb] = Yb, Vb[bb] !== Tb[bb] && ab(Vb)
+        null === Zx || Zx === gx ? delete Px[xx] : Px[xx] = Zx, Px[xx] !== lx[xx] && vx(Px)
       },
-      Nb = bb => {
-        if (void 0 !== Tb[bb]) {
-          const Lb = {
-            ...Tb
+      Yx = xx => {
+        if (void 0 !== lx[xx]) {
+          const px = {
+            ...lx
           };
-          delete Lb[bb], ab(Lb)
+          delete px[xx], vx(px)
         }
       },
-      sb = () => {
-        Object.keys(Tb).length > 0 && ab({})
+      qx = () => {
+        Object.keys(lx).length > 0 && vx({})
       },
-      xb = () => (0, Hb.h)(Fb, Tb),
-      zb = () => {
+      hx = () => (0, Ux.h)(sx, lx),
+      nx = () => {
         const {
-          t: bb
-        } = (0, Sb.F)(), Lb = xb();
-        return (0, Vb.useMemo)((() => mb.f.map((Qb => {
-          var Yb;
-          return null !== (Yb = Lb[Qb]) && void 0 !== Yb ? Yb : bb(Qb)
-        }))), [bb, Lb])
+          t: xx
+        } = (0, bx.D)(), px = hx();
+        return (0, Px.useMemo)((() => zx.e.map((gx => {
+          var Zx;
+          return null !== (Zx = px[gx]) && void 0 !== Zx ? Zx : xx(gx)
+        }))), [xx, px])
       }
   },
-  10961: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb,
-      f: () => Yb,
-      g: () => Vb
+  11131: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Ux,
+      e: () => Zx,
+      g: () => Px
     });
-    const Yb = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const Vb = new class {
+    const Zx = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const Px = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(bb) {
-          return !(bb - this.lastSendMs < 2e3) && (this.lastSendMs = bb, !0)
+        claim(xx) {
+          return !(xx - this.lastSendMs < 2e3) && (this.lastSendMs = xx, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      Hb = (bb, Lb, Qb) => {
-        if (!bb.startsWith("/")) return [];
-        const Yb = [];
-        for (let Vb = Lb.length - 1; Vb >= 0 && Yb.length < Qb; Vb--) {
-          const Qb = Lb[Vb].trim();
-          Qb.startsWith(bb) && Qb !== bb && !Yb.includes(Qb) && Yb.push(Qb)
+      Ux = (xx, px, gx) => {
+        if (!xx.startsWith("/")) return [];
+        const Zx = [];
+        for (let Px = px.length - 1; Px >= 0 && Zx.length < gx; Px--) {
+          const gx = px[Px].trim();
+          gx.startsWith(xx) && gx !== xx && !Zx.includes(gx) && Zx.push(gx)
         }
-        return Yb
+        return Zx
       }
   },
-  11067: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => rb,
-      e: () => fb
+  11229: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      e: () => fx
     });
-    var Yb = Qb(23),
-      Vb = Qb(1676),
-      Hb = Qb(111);
-    const Sb = {
+    var Zx = gx(24),
+      Px = gx(1626),
+      Ux = gx(110);
+    const bx = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1476,84 +1476,84 @@ export const modules = {
       }
     };
 
-    function rb() {
-      return (0, Hb.isMobile)() && "function" === typeof navigator.vibrate
+    function Fx() {
+      return (0, Ux.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const fb = new class {
-      constructor(bb) {
-        this.deps = bb, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const fx = new class {
+      constructor(xx) {
+        this.deps = xx, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(bb, Lb) {
-        var Qb;
+      play(xx, px) {
+        var gx;
         if (!this.deps.enabled()) return;
-        const Yb = Sb[bb],
-          Vb = null !== Lb && void 0 !== Lb ? Lb : Yb.pattern;
-        if (null === Vb) return void console.warn("No vibration pattern for", bb);
-        const Hb = this.deps.now();
-        Hb - this.lastAnyAt < 40 && Yb.priority < this.playingPriority || Hb - (null !== (Qb = this.lastAt.get(bb)) && void 0 !== Qb ? Qb : -1 / 0) < Yb.minGapMs || Hb < this.playingUntil && Yb.priority < this.playingPriority || (this.lastAt.set(bb, Hb), this.lastAnyAt = Hb, this.playingUntil = Hb + Vb.reduce(((bb, Lb) => bb + Lb), 0), this.playingPriority = Yb.priority, this.deps.vibrate(Vb))
+        const Zx = bx[xx],
+          Px = null !== px && void 0 !== px ? px : Zx.pattern;
+        if (null === Px) return void console.warn("No vibration pattern for", xx);
+        const Ux = this.deps.now();
+        Ux - this.lastAnyAt < 40 && Zx.priority < this.playingPriority || Ux - (null !== (gx = this.lastAt.get(xx)) && void 0 !== gx ? gx : -1 / 0) < Zx.minGapMs || Ux < this.playingUntil && Zx.priority < this.playingPriority || (this.lastAt.set(xx, Ux), this.lastAnyAt = Ux, this.playingUntil = Ux + Px.reduce(((xx, px) => xx + px), 0), this.playingPriority = Zx.priority, this.deps.vibrate(Px))
       }
     }({
-      vibrate: bb => {
-        navigator.vibrate([...bb])
+      vibrate: xx => {
+        navigator.vibrate([...xx])
       },
       now: () => performance.now(),
-      enabled: () => rb() && Yb.c.get("isTouchScreen") && Yb.c.get("clientEscMenuOptions").vibration && !(0, Vb.f)()
+      enabled: () => Fx() && Zx.e.get("isTouchScreen") && Zx.e.get("clientEscMenuOptions").vibration && !(0, Px.d)()
     })
   },
-  11061: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      g: () => Sb,
-      i: () => rb,
-      j: () => fb
+  11221: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Px,
+      d: () => bx,
+      g: () => Fx,
+      j: () => fx
     });
-    var Yb = Qb(30);
-    const Vb = "touchSprintChanged";
-    let Hb = !0;
+    var Zx = gx(32);
+    const Px = "touchSprintChanged";
+    let Ux = !0;
 
-    function Sb() {
-      return Hb
+    function bx() {
+      return Ux
     }
 
-    function rb(bb) {
-      bb !== Hb && (Hb = bb, Yb.i.YF(Vb, bb))
+    function Fx(xx) {
+      xx !== Ux && (Ux = xx, Zx.m.Ak(Px, xx))
     }
 
-    function fb(bb, Lb) {
-      return null !== bb && null !== Lb && bb > Lb
+    function fx(xx, px) {
+      return null !== xx && null !== px && xx > px
     }
   },
-  10957: (bb, Lb, Qb) => {
-    function Yb(bb, Lb) {
-      return !bb.hidden && (Lb || !bb.isRewardedAd)
+  11123: (xx, px, gx) => {
+    function Zx(xx, px) {
+      return !xx.hidden && (px || !xx.isRewardedAd)
     }
 
-    function Vb(bb) {
-      return "object" === typeof bb ? bb.option : bb
+    function Px(xx) {
+      return "object" === typeof xx ? xx.option : xx
     }
 
-    function Hb(bb, Lb) {
-      var Qb;
-      if ("dropdown" === (null === (Qb = bb.userInput) || void 0 === Qb ? void 0 : Qb.type) && "object" === typeof bb.userInput.dropdownOptions[0]) {
-        for (const Qb of bb.userInput.dropdownOptions)
-          if (Vb(Qb) === Lb) return "object" === typeof Qb ? Qb.cost : bb.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", bb, "input:", Lb)
+    function Ux(xx, px) {
+      var gx;
+      if ("dropdown" === (null === (gx = xx.userInput) || void 0 === gx ? void 0 : gx.type) && "object" === typeof xx.userInput.dropdownOptions[0]) {
+        for (const gx of xx.userInput.dropdownOptions)
+          if (Px(gx) === px) return "object" === typeof gx ? gx.cost : xx.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", xx, "input:", px)
       }
-      return bb.cost
+      return xx.cost
     }
 
-    function Sb(bb, Lb, Qb) {
-      var Yb;
-      const Vb = null !== (Yb = Qb.excludedPlayers) && void 0 !== Yb ? Yb : [Lb];
-      return bb.filter((bb => !Vb.includes(bb)))
+    function bx(xx, px, gx) {
+      var Zx;
+      const Px = null !== (Zx = gx.excludedPlayers) && void 0 !== Zx ? Zx : [px];
+      return xx.filter((xx => !Px.includes(xx)))
     }
-    Qb.d(Lb, {
-      d: () => Hb,
-      e: () => Vb,
-      f: () => Sb,
-      j: () => Yb
+    gx.d(px, {
+      e: () => Ux,
+      i: () => Px,
+      l: () => bx,
+      m: () => Zx
     })
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

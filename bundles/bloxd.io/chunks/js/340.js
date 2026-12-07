@@ -1,159 +1,159 @@
 export const id = 340;
 export const ids = [340];
 export const modules = {
-  44771: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      $b: () => Rb,
-      $d: () => CL,
-      A: () => DL,
-      Ab: () => QQ,
-      Af: () => pQ,
-      Bb: () => LQ,
-      Bc: () => AL,
-      Be: () => sQ,
-      Bf: () => eQ,
-      Cc: () => mb,
-      Cg: () => GQ,
-      D: () => wb,
-      Dd: () => Ib,
-      E: () => VL,
-      Ec: () => yL,
-      Ef: () => JQ,
-      F: () => eb,
-      Fb: () => XL,
-      Fe: () => cQ,
-      Gd: () => jb,
-      H: () => pb,
-      Hd: () => Ob,
-      He: () => XQ,
-      Hf: () => HY,
-      Ib: () => rL,
-      Ic: () => qb,
-      Id: () => Eb,
-      Jd: () => GL,
-      K: () => Kb,
-      Kb: () => Vb,
-      Kd: () => fb,
-      Ke: () => UQ,
-      L: () => uL,
-      Lf: () => bY,
-      Mc: () => Wb,
-      Nd: () => Ab,
-      Ne: () => WQ,
-      O: () => Xb,
-      Ob: () => ib,
-      Oe: () => jQ,
-      Of: () => QY,
-      Pc: () => UL,
-      Qd: () => kL,
-      Qe: () => EQ,
-      S: () => cb,
-      Sb: () => aL,
-      Sf: () => dQ,
-      Tb: () => nb,
-      Tc: () => YL,
-      Ub: () => bQ,
-      Uc: () => FL,
-      Ud: () => WL,
-      Ue: () => IQ,
-      V: () => rY,
-      Vd: () => Cb,
-      Vf: () => LY,
-      Wc: () => Jb,
-      Wd: () => wL,
-      Wf: () => YY,
-      Xb: () => Mb,
-      Ye: () => vQ,
-      Yf: () => ZQ,
-      Z: () => dL,
-      Zd: () => ZL,
-      Zf: () => xQ,
-      _c: () => mL,
-      _f: () => kQ,
-      ab: () => Zb,
-      af: () => oQ,
-      bb: () => vL,
-      bd: () => fL,
-      cc: () => vb,
-      cg: () => nQ,
-      de: () => bL,
-      e: () => Hb,
-      eb: () => RL,
-      ec: () => LL,
-      ed: () => QL,
-      ee: () => db,
-      ef: () => tQ,
-      ff: () => MQ,
-      g: () => Sb,
-      gd: () => gb,
-      gg: () => BQ,
-      hb: () => Ub,
-      hc: () => TL,
-      he: () => ub,
-      hf: () => uQ,
-      i: () => zb,
-      ig: () => hQ,
-      j: () => Bb,
-      jd: () => Nb,
-      je: () => sb,
-      kc: () => Db,
-      kd: () => Yb,
-      kf: () => qQ,
-      kg: () => lQ,
-      l: () => mQ,
-      lb: () => nL,
-      le: () => Fb,
-      md: () => Pb,
-      mg: () => TQ,
-      nc: () => ob,
-      ne: () => fQ,
-      ng: () => OQ,
-      o: () => rQ,
-      ob: () => hb,
-      of: () => CQ,
-      og: () => zQ,
-      pg: () => NQ,
-      qc: () => HL,
-      qd: () => SL,
-      qf: () => SY,
-      qg: () => DQ,
-      r: () => rb,
-      rb: () => YQ,
-      re: () => VY,
-      s: () => qL,
-      sb: () => VQ,
-      sd: () => kb,
-      sg: () => aQ,
-      t: () => cL,
-      td: () => Tb,
-      te: () => RQ,
-      tf: () => PQ,
-      uc: () => ab,
-      uf: () => KQ,
-      wb: () => tb,
-      wd: () => Gb,
-      wg: () => yQ,
-      x: () => yb,
-      xc: () => lb,
-      xd: () => HQ,
-      xe: () => iQ,
-      xf: () => gQ,
-      yd: () => SQ,
-      yg: () => wQ,
-      zd: () => xb
+  44670: (xx, px, gx) => {
+    gx.d(px, {
+      $c: () => hx,
+      $e: () => eg,
+      A: () => rp,
+      Ac: () => Yx,
+      Ad: () => ap,
+      Af: () => jg,
+      Be: () => yg,
+      Cb: () => vp,
+      Cd: () => Ep,
+      Dc: () => Zx,
+      De: () => Og,
+      E: () => ax,
+      Ed: () => Op,
+      Ef: () => Wg,
+      Fb: () => Ex,
+      Fd: () => xp,
+      G: () => Pp,
+      Gb: () => pg,
+      Gc: () => ox,
+      Ge: () => Xg,
+      Gf: () => tg,
+      H: () => Cx,
+      He: () => Gg,
+      I: () => Bx,
+      Ib: () => ex,
+      Ic: () => bp,
+      If: () => Yg,
+      J: () => Hx,
+      Jd: () => Ax,
+      Kd: () => Mx,
+      Lc: () => Ix,
+      Le: () => Mg,
+      Lf: () => Ig,
+      M: () => Mp,
+      Mb: () => Rx,
+      Md: () => qx,
+      Mf: () => Kg,
+      Ob: () => jx,
+      Oc: () => lx,
+      Od: () => sx,
+      Of: () => og,
+      Pd: () => zg,
+      Pe: () => Vg,
+      Q: () => wx,
+      Qb: () => pp,
+      Qc: () => Nx,
+      Sb: () => lp,
+      Sd: () => UZ,
+      Se: () => FZ,
+      Sf: () => qg,
+      T: () => Gx,
+      Tb: () => ix,
+      U: () => fZ,
+      Uc: () => bg,
+      Ud: () => Ag,
+      Vb: () => Xx,
+      Ve: () => Lg,
+      W: () => xg,
+      Wf: () => rg,
+      Xe: () => Bg,
+      Yc: () => Fg,
+      Yd: () => vg,
+      Ye: () => Tg,
+      Z: () => mx,
+      Zb: () => Up,
+      _b: () => vx,
+      _f: () => dg,
+      ae: () => hg,
+      bb: () => Rp,
+      bc: () => dx,
+      bd: () => Dx,
+      bg: () => ug,
+      c: () => Ux,
+      cb: () => Ap,
+      cf: () => Hg,
+      cg: () => wg,
+      dc: () => kp,
+      de: () => Sg,
+      e: () => bx,
+      eb: () => rx,
+      ec: () => zx,
+      ed: () => yx,
+      eg: () => lg,
+      fc: () => Sp,
+      ff: () => Cg,
+      gb: () => jp,
+      gc: () => Vx,
+      gd: () => Qx,
+      gf: () => bZ,
+      h: () => nx,
+      hb: () => Wx,
+      hd: () => Jx,
+      he: () => Ng,
+      ib: () => Pg,
+      jb: () => Ug,
+      jc: () => ux,
+      jd: () => Np,
+      k: () => Kx,
+      kd: () => fx,
+      kf: () => pZ,
+      le: () => mg,
+      m: () => kg,
+      mb: () => tx,
+      mc: () => mp,
+      nc: () => Zp,
+      nf: () => ZZ,
+      ob: () => Zg,
+      oc: () => sp,
+      od: () => kx,
+      oe: () => ig,
+      p: () => fg,
+      pd: () => Ip,
+      qb: () => gg,
+      qf: () => xZ,
+      r: () => Fx,
+      rb: () => wp,
+      rc: () => Tx,
+      rf: () => gZ,
+      s: () => Vp,
+      sd: () => ip,
+      se: () => Dg,
+      sf: () => PZ,
+      tc: () => zp,
+      tf: () => Eg,
+      v: () => Gp,
+      vb: () => Fp,
+      ve: () => Qg,
+      vf: () => ng,
+      wc: () => fp,
+      wd: () => Ox,
+      we: () => Jg,
+      xe: () => Rg,
+      xf: () => cg,
+      y: () => Sx,
+      yb: () => Px,
+      yc: () => gp,
+      zb: () => cx,
+      zc: () => Lx
     });
-    const Yb = -2147483648,
-      Vb = 12,
-      Hb = 12,
-      Sb = 4095,
-      rb = {
+    const Zx = -2147483648,
+      Px = 12,
+      Ux = 12,
+      bx = 4095,
+      Fx = {
         Lifeform: 1,
         Throwable: 2,
         Mesh: 3,
         Audio: 4,
         Item: 5
       },
-      fb = {
+      fx = {
         Alive: 1,
         Crouching: 2,
         OnGround: 4,
@@ -174,7 +174,7 @@ export const modules = {
         DropAhead: 131072,
         FreeCamMoves: 262144
       },
-      mb = {
+      zx = {
         None: 0,
         Entity: 1,
         Open: 2,
@@ -186,21 +186,21 @@ export const modules = {
         Feed: 8,
         Ride: 9
       },
-      Ab = {
+      kx = {
         Off: 0,
         Key: 1,
         Touch: 2
       },
-      Fb = {
+      sx = {
         Alive: 16
       },
-      wb = 32,
-      Xb = {
+      ax = 32,
+      wx = {
         Stored: 1,
         Unloaded: 2,
         ResetAll: 4
       },
-      Gb = {
+      Nx = {
         opacity: 0,
         zIndex: 1,
         overlayColour: 2,
@@ -231,31 +231,31 @@ export const modules = {
         _protectionEnchantSum: 27,
         _receivingDamageMultiplier: 28
       },
-      Tb = 4294967295,
-      kb = 0,
-      ib = 4294967295,
-      ab = 4,
-      lb = 123,
-      Nb = -2147483648,
-      sb = {
+      lx = 4294967295,
+      Ix = 0,
+      cx = 4294967295,
+      vx = 4,
+      dx = 123,
+      Yx = -2147483648,
+      qx = {
         Off: 0,
         All: 1,
         Filter: 2
       },
-      xb = 51,
-      zb = 5,
-      Pb = 4294967295,
-      gb = 4294967295,
-      Jb = 128,
-      eb = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
-      Kb = 16,
-      pb = 255,
-      Mb = {
+      hx = 51,
+      nx = 5,
+      ox = 4294967295,
+      Lx = 4294967295,
+      Tx = 128,
+      Cx = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
+      Hx = 16,
+      Bx = 255,
+      ex = {
         Off: 0,
         On: 1,
         Keep: 2
       },
-      ob = {
+      Xx = {
         AltVeto: 1,
         AltAction: 2,
         Click: 3,
@@ -266,21 +266,21 @@ export const modules = {
         Create: 8,
         Director: 11
       },
-      jb = {
+      yx = {
         Hotbar: 256,
         Drop: 257
       },
-      Ib = {
+      Dx = {
         Down: 1,
         Next: 2,
         Stack: 4,
         Repeat: 8
       },
-      Eb = {
+      Jx = {
         Rate: 0,
         Gyro: 1
       },
-      Ob = {
+      Qx = {
         Active: 1,
         JumpHeld: 2,
         JumpPressed: 4,
@@ -291,24 +291,24 @@ export const modules = {
         Peek: 128,
         EndToggle: 256
       },
-      Bb = {
+      Kx = {
         Prevent: 0,
         Allow: 1,
         PreventPlacement: 2
       },
-      hb = {
+      Wx = {
         None: 0,
         Pose: 1,
         FaceMovement: 2,
         FaceCamera: 3,
         FaceCursor: 4
       },
-      tb = {
+      tx = {
         LookPointed: 1,
         Held: 2
       },
-      Cb = 3,
-      qb = {
+      Ox = 3,
+      Vx = {
         Synced: 0,
         ChestOpened: 1,
         ChestClosed: 2,
@@ -319,7 +319,7 @@ export const modules = {
         NumberKey: 7,
         DropRequested: 8
       },
-      ub = {
+      Mx = {
         ToggleMenu: 0,
         EditBoard: 1,
         EditCodeBlock: 2,
@@ -340,84 +340,84 @@ export const modules = {
         EmoteWheelClose: 17,
         BlockMined: 18
       },
-      cb = {
+      Gx = {
         Alt: 1,
         Up: 2,
         HasPos: 4,
         AttackOnly: 8
       },
-      yb = {
+      Sx = {
         Solid: 1,
         Fluid: 2,
         PlaceOver: 4
       },
-      Wb = {
+      ux = {
         Stackable: 1
       },
-      Db = {
+      ix = {
         granule: 1,
         wood: 2,
         rock: 3,
         cuttable: 4
       },
-      Ub = {
+      rx = {
         Detail: 1,
         RoomForOne: 2
       },
-      Zb = {
+      mx = {
         HaveIngredients: 1,
         Listed: 2
       },
-      nb = {
+      Ex = {
         HasOpts: 1
       },
-      vb = {
+      jx = {
         Flat: 0,
         Chevrons: 1,
         FurnaceFire: 2,
         FlatOpaque: 3,
         FlatOnTop: 4
       },
-      Rb = {
+      Rx = {
         Up: 1,
         Down: 2
       },
-      db = {
+      Ax = {
         TwoD: 1,
         Loop: 2
       },
-      bL = {
+      xp = {
         StopAfter: 1
       },
-      LL = {
+      pp = {
         Anchor: 1,
         Visible: 2,
         UvOffset: 4,
         Visibility: 8,
         Scale: 16
       },
-      QL = {
+      gp = {
         Pose: 1,
         Visible: 2,
         Clip: 4,
         Perch: 8
       },
-      YL = 255,
-      VL = 65535,
-      HL = 255,
-      SL = 65535,
-      rL = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
-      fL = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
-      mL = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
-      AL = {
+      Zp = 255,
+      Pp = 65535,
+      Up = 255,
+      bp = 65535,
+      Fp = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
+      fp = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
+      zp = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
+      kp = {
         Bytes: 16,
         Hidden: 2147483648,
         Max: 262144
       },
-      FL = 4294967295,
-      wL = 4294967295,
-      XL = 255,
-      GL = {
+      sp = 4294967295,
+      ap = 4294967295,
+      wp = 255,
+      Np = {
         PresetNone: 65535,
         HasBox: 1,
         Anchored: 1,
@@ -428,350 +428,350 @@ export const modules = {
         MaxKey: 1073741823,
         MaxLiveKeys: 256
       },
-      TL = {
+      lp = {
         critical: 123
       },
-      kL = 4294967295,
-      iL = {
+      Ip = 4294967295,
+      cp = {
         BYTES: 4,
-        pF: (bb, Lb) => bb.getUint32(Lb + 0, !0)
+        Hs: (xx, px) => xx.getUint32(px + 0, !0)
       },
-      aL = {
+      vp = {
         BYTES: 12,
-        serverId: (bb, Lb) => bb.getInt32(Lb + 0, !0),
-        index: (bb, Lb) => bb.getUint32(Lb + 4, !0),
-        kind: (bb, Lb) => bb.getUint16(Lb + 8, !0)
+        serverId: (xx, px) => xx.getInt32(px + 0, !0),
+        index: (xx, px) => xx.getUint32(px + 4, !0),
+        kind: (xx, px) => xx.getUint16(px + 8, !0)
       },
-      lL = {
+      dp = {
         BYTES: 20,
-        pos: (bb, Lb, Qb) => bb.getInt32(Lb + 0 + 4 * Qb, !0),
-        actual: (bb, Lb) => bb.getUint32(Lb + 12, !0),
-        dataLen: (bb, Lb) => bb.getUint32(Lb + 16, !0)
+        pos: (xx, px, gx) => xx.getInt32(px + 0 + 4 * gx, !0),
+        actual: (xx, px) => xx.getUint32(px + 12, !0),
+        dataLen: (xx, px) => xx.getUint32(px + 16, !0)
       },
-      NL = {
+      Yp = {
         BYTES: 20,
-        what: (bb, Lb) => bb.getUint8(Lb + 0),
-        value: (bb, Lb) => bb.getInt16(Lb + 2, !0),
-        pos: (bb, Lb, Qb) => bb.getInt32(Lb + 4 + 4 * Qb, !0),
-        block: (bb, Lb) => bb.getUint32(Lb + 16, !0)
+        what: (xx, px) => xx.getUint8(px + 0),
+        value: (xx, px) => xx.getInt16(px + 2, !0),
+        pos: (xx, px, gx) => xx.getInt32(px + 4 + 4 * gx, !0),
+        block: (xx, px) => xx.getUint32(px + 16, !0)
       },
-      sL = {
+      qp = {
         BYTES: 4,
-        item: (bb, Lb) => bb.getUint16(Lb + 0, !0),
-        slot: (bb, Lb) => bb.getUint8(Lb + 2)
+        item: (xx, px) => xx.getUint16(px + 0, !0),
+        slot: (xx, px) => xx.getUint8(px + 2)
       },
-      xL = {
+      hp = {
         BYTES: 16,
-        target: (bb, Lb) => bb.getInt32(Lb + 0, !0),
-        damage: (bb, Lb) => bb.getFloat32(Lb + 4, !0),
-        distance: (bb, Lb) => bb.getFloat32(Lb + 8, !0),
-        crit: (bb, Lb) => bb.getUint8(Lb + 12)
+        target: (xx, px) => xx.getInt32(px + 0, !0),
+        damage: (xx, px) => xx.getFloat32(px + 4, !0),
+        distance: (xx, px) => xx.getFloat32(px + 8, !0),
+        crit: (xx, px) => xx.getUint8(px + 12)
       },
-      zL = {
+      np = {
         BYTES: 4,
-        slot: (bb, Lb) => bb.getUint16(Lb + 0, !0)
+        slot: (xx, px) => xx.getUint16(px + 0, !0)
       },
-      PL = {
+      op = {
         BYTES: 20,
-        what: (bb, Lb) => bb.getUint8(Lb + 0),
-        value: (bb, Lb) => bb.getInt16(Lb + 2, !0),
-        pos: (bb, Lb, Qb) => bb.getInt32(Lb + 4 + 4 * Qb, !0),
-        block: (bb, Lb) => bb.getUint32(Lb + 16, !0)
+        what: (xx, px) => xx.getUint8(px + 0),
+        value: (xx, px) => xx.getInt16(px + 2, !0),
+        pos: (xx, px, gx) => xx.getInt32(px + 4 + 4 * gx, !0),
+        block: (xx, px) => xx.getUint32(px + 16, !0)
       },
-      gL = {
+      Lp = {
         BYTES: 12,
-        serverId: (bb, Lb) => bb.getInt32(Lb + 0, !0),
-        index: (bb, Lb) => bb.getUint32(Lb + 4, !0),
-        what: (bb, Lb) => bb.getUint16(Lb + 8, !0)
+        serverId: (xx, px) => xx.getInt32(px + 0, !0),
+        index: (xx, px) => xx.getUint32(px + 4, !0),
+        what: (xx, px) => xx.getUint16(px + 8, !0)
       },
-      JL = {
+      Tp = {
         BYTES: 24,
-        cx: (bb, Lb) => bb.getInt32(Lb + 0, !0),
-        cy: (bb, Lb) => bb.getInt32(Lb + 4, !0),
-        cz: (bb, Lb) => bb.getInt32(Lb + 8, !0),
-        slot: (bb, Lb) => bb.getUint32(Lb + 12, !0),
-        generation: (bb, Lb) => bb.getUint32(Lb + 16, !0),
-        flags: (bb, Lb) => bb.getUint32(Lb + 20, !0)
+        cx: (xx, px) => xx.getInt32(px + 0, !0),
+        cy: (xx, px) => xx.getInt32(px + 4, !0),
+        cz: (xx, px) => xx.getInt32(px + 8, !0),
+        slot: (xx, px) => xx.getUint32(px + 12, !0),
+        generation: (xx, px) => xx.getUint32(px + 16, !0),
+        flags: (xx, px) => xx.getUint32(px + 20, !0)
       },
-      eL = {
+      Cp = {
         BYTES: 44,
-        pos: (bb, Lb, Qb) => bb.getFloat64(Lb + 0 + 8 * Qb, !0),
-        sound: (bb, Lb) => bb.getUint16(Lb + 24, !0),
-        flags: (bb, Lb) => bb.getUint16(Lb + 26, !0),
-        handle: (bb, Lb) => bb.getUint32(Lb + 28, !0),
-        volume: (bb, Lb) => bb.getFloat32(Lb + 32, !0),
-        rate: (bb, Lb) => bb.getFloat32(Lb + 36, !0),
-        refDist: (bb, Lb) => bb.getFloat32(Lb + 40, !0)
+        pos: (xx, px, gx) => xx.getFloat64(px + 0 + 8 * gx, !0),
+        sound: (xx, px) => xx.getUint16(px + 24, !0),
+        flags: (xx, px) => xx.getUint16(px + 26, !0),
+        handle: (xx, px) => xx.getUint32(px + 28, !0),
+        volume: (xx, px) => xx.getFloat32(px + 32, !0),
+        rate: (xx, px) => xx.getFloat32(px + 36, !0),
+        refDist: (xx, px) => xx.getFloat32(px + 40, !0)
       },
-      KL = {
+      Hp = {
         BYTES: 28,
-        pos: (bb, Lb, Qb) => bb.getFloat64(Lb + 0 + 8 * Qb, !0),
-        handle: (bb, Lb) => bb.getUint32(Lb + 24, !0)
+        pos: (xx, px, gx) => xx.getFloat64(px + 0 + 8 * gx, !0),
+        handle: (xx, px) => xx.getUint32(px + 24, !0)
       },
-      pL = {
+      Bp = {
         BYTES: 16,
-        handle: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        volume: (bb, Lb) => bb.getFloat32(Lb + 4, !0),
-        rate: (bb, Lb) => bb.getFloat32(Lb + 8, !0),
-        refDist: (bb, Lb) => bb.getFloat32(Lb + 12, !0)
+        handle: (xx, px) => xx.getUint32(px + 0, !0),
+        volume: (xx, px) => xx.getFloat32(px + 4, !0),
+        rate: (xx, px) => xx.getFloat32(px + 8, !0),
+        refDist: (xx, px) => xx.getFloat32(px + 12, !0)
       },
-      ML = {
+      ep = {
         BYTES: 12,
-        handle: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        to: (bb, Lb) => bb.getFloat32(Lb + 4, !0),
-        ms: (bb, Lb) => bb.getUint16(Lb + 8, !0),
-        flags: (bb, Lb) => bb.getUint16(Lb + 10, !0)
+        handle: (xx, px) => xx.getUint32(px + 0, !0),
+        to: (xx, px) => xx.getFloat32(px + 4, !0),
+        ms: (xx, px) => xx.getUint16(px + 8, !0),
+        flags: (xx, px) => xx.getUint16(px + 10, !0)
       },
-      oL = {
+      Xp = {
         BYTES: 4,
-        handle: (bb, Lb) => bb.getUint32(Lb + 0, !0)
+        handle: (xx, px) => xx.getUint32(px + 0, !0)
       },
-      jL = {
+      yp = {
         BYTES: 8,
-        reason: (bb, Lb) => bb.getUint8(Lb + 0),
-        code: (bb, Lb) => bb.getUint8(Lb + 1),
-        version: (bb, Lb) => bb.getUint32(Lb + 4, !0)
+        reason: (xx, px) => xx.getUint8(px + 0),
+        code: (xx, px) => xx.getUint8(px + 1),
+        version: (xx, px) => xx.getUint32(px + 4, !0)
       },
-      IL = {
+      Dp = {
         BYTES: 4,
-        key: (bb, Lb) => bb.getUint8(Lb + 0),
-        tag: (bb, Lb) => bb.getUint8(Lb + 1)
+        key: (xx, px) => xx.getUint8(px + 0),
+        tag: (xx, px) => xx.getUint8(px + 1)
       },
-      EL = {
+      Jp = {
         BYTES: 16,
-        save: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        index: (bb, Lb) => bb.getUint32(Lb + 4, !0),
-        ptr: (bb, Lb) => bb.getUint32(Lb + 8, !0),
-        len: (bb, Lb) => bb.getUint32(Lb + 12, !0)
+        save: (xx, px) => xx.getUint32(px + 0, !0),
+        index: (xx, px) => xx.getUint32(px + 4, !0),
+        ptr: (xx, px) => xx.getUint32(px + 8, !0),
+        len: (xx, px) => xx.getUint32(px + 12, !0)
       },
-      OL = {
+      Qp = {
         BYTES: 16,
-        save: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        kind: (bb, Lb) => bb.getUint8(Lb + 4),
-        parts: (bb, Lb) => bb.getUint32(Lb + 8, !0),
-        bytes: (bb, Lb) => bb.getUint32(Lb + 12, !0)
+        save: (xx, px) => xx.getUint32(px + 0, !0),
+        kind: (xx, px) => xx.getUint8(px + 4),
+        parts: (xx, px) => xx.getUint32(px + 8, !0),
+        bytes: (xx, px) => xx.getUint32(px + 12, !0)
       },
-      BL = {
+      Kp = {
         BYTES: 4,
-        totalTicks: (bb, Lb) => bb.getUint32(Lb + 0, !0)
+        totalTicks: (xx, px) => xx.getUint32(px + 0, !0)
       },
-      hL = {
+      Wp = {
         BYTES: 24,
-        what: (bb, Lb) => bb.getUint8(Lb + 0),
-        int: (bb, Lb) => bb.getInt32(Lb + 4, !0),
-        x: (bb, Lb) => bb.getFloat64(Lb + 8, !0),
-        y: (bb, Lb) => bb.getFloat64(Lb + 16, !0)
+        what: (xx, px) => xx.getUint8(px + 0),
+        int: (xx, px) => xx.getInt32(px + 4, !0),
+        x: (xx, px) => xx.getFloat64(px + 8, !0),
+        y: (xx, px) => xx.getFloat64(px + 16, !0)
       },
-      tL = {
+      tp = {
         BYTES: 8,
-        what: (bb, Lb) => bb.getUint8(Lb + 0),
-        kind: (bb, Lb) => bb.getUint8(Lb + 1),
-        save: (bb, Lb) => bb.getUint32(Lb + 4, !0)
+        what: (xx, px) => xx.getUint8(px + 0),
+        kind: (xx, px) => xx.getUint8(px + 1),
+        save: (xx, px) => xx.getUint32(px + 4, !0)
       },
-      CL = {
+      Op = {
         BYTES: 4,
-        Nm: (bb, Lb) => bb.getUint16(Lb + 0, !0)
+        vz: (xx, px) => xx.getUint16(px + 0, !0)
       },
-      qL = {
+      Vp = {
         BYTES: 360,
-        eye: (bb, Lb, Qb) => bb.getFloat64(Lb + 0 + 8 * Qb, !0),
-        localPos: (bb, Lb, Qb) => bb.getFloat64(Lb + 24 + 8 * Qb, !0),
-        uVb: (bb, Lb, Qb) => bb.getFloat64(Lb + 48 + 8 * Qb, !0),
-        viewProj: (bb, Lb, Qb) => bb.getFloat32(Lb + 72 + 4 * Qb, !0),
-        origin: (bb, Lb, Qb) => bb.getInt32(Lb + 136 + 4 * Qb, !0),
-        heading: (bb, Lb) => bb.getFloat32(Lb + 148, !0),
-        pitch: (bb, Lb) => bb.getFloat32(Lb + 152, !0),
-        tanHalfFovX: (bb, Lb) => bb.getFloat32(Lb + 156, !0),
-        tanHalfFovY: (bb, Lb) => bb.getFloat32(Lb + 160, !0),
-        viewportCss: (bb, Lb, Qb) => bb.getFloat32(Lb + 164 + 4 * Qb, !0),
-        localVel: (bb, Lb, Qb) => bb.getFloat32(Lb + 172 + 4 * Qb, !0),
-        actionDir: (bb, Lb, Qb) => bb.getFloat32(Lb + 184 + 4 * Qb, !0),
-        localId: (bb, Lb) => bb.getInt32(Lb + 196, !0),
-        playerFlags: (bb, Lb) => bb.getUint32(Lb + 200, !0),
-        targetBlock: (bb, Lb, Qb) => bb.getInt32(Lb + 204 + 4 * Qb, !0),
-        targetAdjacent: (bb, Lb, Qb) => bb.getInt32(Lb + 216 + 4 * Qb, !0),
-        targetBlockId: (bb, Lb) => bb.getUint32(Lb + 228, !0),
-        targetNormal: (bb, Lb, Qb) => bb.getInt8(Lb + 232 + 1 * Qb),
-        targetFlags: (bb, Lb) => bb.getUint8(Lb + 235),
-        pickedEntity: (bb, Lb) => bb.getInt32(Lb + 236, !0),
-        breakingPos: (bb, Lb, Qb) => bb.getInt32(Lb + 240 + 4 * Qb, !0),
-        breakingProgress: (bb, Lb) => bb.getFloat32(Lb + 252, !0),
-        TE: (bb, Lb) => bb.getUint16(Lb + 256, !0),
-        selectedSlot: (bb, Lb) => bb.getUint8(Lb + 258),
-        heldFlags: (bb, Lb) => bb.getUint8(Lb + 259),
-        heldAttrVersion: (bb, Lb) => bb.getUint32(Lb + 260, !0),
-        inventoryVersion: (bb, Lb) => bb.getUint32(Lb + 264, !0),
-        effectsVersion: (bb, Lb) => bb.getUint32(Lb + 268, !0),
-        entitiesVersion: (bb, Lb) => bb.getUint32(Lb + 272, !0),
-        entRenderPtr: (bb, Lb) => bb.getUint32(Lb + 276, !0),
-        entCapacity: (bb, Lb) => bb.getUint32(Lb + 280, !0),
-        frameMs: (bb, Lb) => bb.getFloat32(Lb + 284, !0),
-        fps: (bb, Lb) => bb.getFloat32(Lb + 288, !0),
-        entVisPtr: (bb, Lb) => bb.getUint32(Lb + 292, !0),
-        momentumFrac: (bb, Lb) => bb.getFloat32(Lb + 296, !0),
-        chunkSlotsPtr: (bb, Lb) => bb.getUint32(Lb + 300, !0),
-        chunkSlotsLen: (bb, Lb) => bb.getUint32(Lb + 304, !0),
-        walkThroughPtr: (bb, Lb) => bb.getUint32(Lb + 308, !0),
-        walkThroughLen: (bb, Lb) => bb.getUint32(Lb + 312, !0),
-        audioViewPtr: (bb, Lb) => bb.getUint32(Lb + 316, !0),
-        inventoryViewPtr: (bb, Lb) => bb.getUint32(Lb + 320, !0),
-        eventOverflowGen: (bb, Lb) => bb.getUint32(Lb + 324, !0),
-        eventOverflowMask: (bb, Lb) => bb.getUint32(Lb + 328, !0),
-        promptEntity: (bb, Lb) => bb.getInt32(Lb + 332, !0),
-        replayViewPtr: (bb, Lb) => bb.getUint32(Lb + 336, !0),
-        slotIcon: (bb, Lb) => bb.getUint32(Lb + 340, !0),
-        localDeaths: (bb, Lb) => bb.getUint32(Lb + 344, !0),
-        cameraFar: (bb, Lb) => bb.getFloat32(Lb + 348, !0),
-        gliderBoostFuel: (bb, Lb) => bb.getUint32(Lb + 352, !0),
-        interactLabel: (bb, Lb) => bb.getUint16(Lb + 356, !0),
-        interactIcon: (bb, Lb) => bb.getUint16(Lb + 358, !0)
+        eye: (xx, px, gx) => xx.getFloat64(px + 0 + 8 * gx, !0),
+        localPos: (xx, px, gx) => xx.getFloat64(px + 24 + 8 * gx, !0),
+        tZx: (xx, px, gx) => xx.getFloat64(px + 48 + 8 * gx, !0),
+        viewProj: (xx, px, gx) => xx.getFloat32(px + 72 + 4 * gx, !0),
+        origin: (xx, px, gx) => xx.getInt32(px + 136 + 4 * gx, !0),
+        heading: (xx, px) => xx.getFloat32(px + 148, !0),
+        pitch: (xx, px) => xx.getFloat32(px + 152, !0),
+        tanHalfFovX: (xx, px) => xx.getFloat32(px + 156, !0),
+        tanHalfFovY: (xx, px) => xx.getFloat32(px + 160, !0),
+        viewportCss: (xx, px, gx) => xx.getFloat32(px + 164 + 4 * gx, !0),
+        localVel: (xx, px, gx) => xx.getFloat32(px + 172 + 4 * gx, !0),
+        actionDir: (xx, px, gx) => xx.getFloat32(px + 184 + 4 * gx, !0),
+        localId: (xx, px) => xx.getInt32(px + 196, !0),
+        playerFlags: (xx, px) => xx.getUint32(px + 200, !0),
+        targetBlock: (xx, px, gx) => xx.getInt32(px + 204 + 4 * gx, !0),
+        targetAdjacent: (xx, px, gx) => xx.getInt32(px + 216 + 4 * gx, !0),
+        targetBlockId: (xx, px) => xx.getUint32(px + 228, !0),
+        targetNormal: (xx, px, gx) => xx.getInt8(px + 232 + 1 * gx),
+        targetFlags: (xx, px) => xx.getUint8(px + 235),
+        pickedEntity: (xx, px) => xx.getInt32(px + 236, !0),
+        breakingPos: (xx, px, gx) => xx.getInt32(px + 240 + 4 * gx, !0),
+        breakingProgress: (xx, px) => xx.getFloat32(px + 252, !0),
+        WC: (xx, px) => xx.getUint16(px + 256, !0),
+        selectedSlot: (xx, px) => xx.getUint8(px + 258),
+        heldFlags: (xx, px) => xx.getUint8(px + 259),
+        heldAttrVersion: (xx, px) => xx.getUint32(px + 260, !0),
+        inventoryVersion: (xx, px) => xx.getUint32(px + 264, !0),
+        effectsVersion: (xx, px) => xx.getUint32(px + 268, !0),
+        entitiesVersion: (xx, px) => xx.getUint32(px + 272, !0),
+        entRenderPtr: (xx, px) => xx.getUint32(px + 276, !0),
+        entCapacity: (xx, px) => xx.getUint32(px + 280, !0),
+        frameMs: (xx, px) => xx.getFloat32(px + 284, !0),
+        fps: (xx, px) => xx.getFloat32(px + 288, !0),
+        entVisPtr: (xx, px) => xx.getUint32(px + 292, !0),
+        momentumFrac: (xx, px) => xx.getFloat32(px + 296, !0),
+        chunkSlotsPtr: (xx, px) => xx.getUint32(px + 300, !0),
+        chunkSlotsLen: (xx, px) => xx.getUint32(px + 304, !0),
+        walkThroughPtr: (xx, px) => xx.getUint32(px + 308, !0),
+        walkThroughLen: (xx, px) => xx.getUint32(px + 312, !0),
+        audioViewPtr: (xx, px) => xx.getUint32(px + 316, !0),
+        inventoryViewPtr: (xx, px) => xx.getUint32(px + 320, !0),
+        eventOverflowGen: (xx, px) => xx.getUint32(px + 324, !0),
+        eventOverflowMask: (xx, px) => xx.getUint32(px + 328, !0),
+        promptEntity: (xx, px) => xx.getInt32(px + 332, !0),
+        replayViewPtr: (xx, px) => xx.getUint32(px + 336, !0),
+        slotIcon: (xx, px) => xx.getUint32(px + 340, !0),
+        localDeaths: (xx, px) => xx.getUint32(px + 344, !0),
+        cameraFar: (xx, px) => xx.getFloat32(px + 348, !0),
+        gliderBoostFuel: (xx, px) => xx.getUint32(px + 352, !0),
+        interactLabel: (xx, px) => xx.getUint16(px + 356, !0),
+        interactIcon: (xx, px) => xx.getUint16(px + 358, !0)
       },
-      uL = {
+      Mp = {
         BYTES: 16,
-        voxelsPtr: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        version: (bb, Lb) => bb.getUint32(Lb + 4, !0),
-        generation: (bb, Lb) => bb.getUint32(Lb + 8, !0),
-        zA: (bb, Lb) => bb.getUint32(Lb + 12, !0)
+        voxelsPtr: (xx, px) => xx.getUint32(px + 0, !0),
+        version: (xx, px) => xx.getUint32(px + 4, !0),
+        generation: (xx, px) => xx.getUint32(px + 8, !0),
+        vk: (xx, px) => xx.getUint32(px + 12, !0)
       },
-      cL = {
+      Gp = {
         BYTES: 64,
-        listener: (bb, Lb, Qb) => bb.getFloat64(Lb + 0 + 8 * Qb, !0),
-        forward: (bb, Lb, Qb) => bb.getFloat32(Lb + 24 + 4 * Qb, !0),
-        up: (bb, Lb, Qb) => bb.getFloat32(Lb + 36 + 4 * Qb, !0),
-        dropped: (bb, Lb) => bb.getUint32(Lb + 48, !0),
-        unfollowed: (bb, Lb) => bb.getUint32(Lb + 52, !0),
-        underwater: (bb, Lb) => bb.getUint32(Lb + 56, !0),
-        waterNear: (bb, Lb) => bb.getUint32(Lb + 60, !0)
+        listener: (xx, px, gx) => xx.getFloat64(px + 0 + 8 * gx, !0),
+        forward: (xx, px, gx) => xx.getFloat32(px + 24 + 4 * gx, !0),
+        up: (xx, px, gx) => xx.getFloat32(px + 36 + 4 * gx, !0),
+        dropped: (xx, px) => xx.getUint32(px + 48, !0),
+        unfollowed: (xx, px) => xx.getUint32(px + 52, !0),
+        underwater: (xx, px) => xx.getUint32(px + 56, !0),
+        waterNear: (xx, px) => xx.getUint32(px + 60, !0)
       },
-      yL = {
+      Sp = {
         BYTES: 8,
-        item: (bb, Lb) => bb.getUint16(Lb + 0, !0),
-        amount: (bb, Lb) => bb.getUint16(Lb + 2, !0),
-        attrVersion: (bb, Lb) => bb.getUint32(Lb + 4, !0)
+        item: (xx, px) => xx.getUint16(px + 0, !0),
+        amount: (xx, px) => xx.getUint16(px + 2, !0),
+        attrVersion: (xx, px) => xx.getUint32(px + 4, !0)
       },
-      WL = {
+      ip = {
         BYTES: 76,
-        version: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        state: (bb, Lb) => bb.getUint8(Lb + 4),
-        cameraMode: (bb, Lb) => bb.getUint8(Lb + 5),
-        pF: (bb, Lb) => bb.getUint32(Lb + 8, !0),
-        totalTicks: (bb, Lb) => bb.getUint32(Lb + 12, !0),
-        speed: (bb, Lb) => bb.getFloat32(Lb + 16, !0),
-        markIn: (bb, Lb) => bb.getUint32(Lb + 20, !0),
-        markOut: (bb, Lb) => bb.getUint32(Lb + 24, !0),
-        editVersion: (bb, Lb) => bb.getUint32(Lb + 28, !0),
-        drops: (bb, Lb, Qb) => bb.getUint32(Lb + 32 + 4 * Qb, !0)
+        version: (xx, px) => xx.getUint32(px + 0, !0),
+        state: (xx, px) => xx.getUint8(px + 4),
+        cameraMode: (xx, px) => xx.getUint8(px + 5),
+        Hs: (xx, px) => xx.getUint32(px + 8, !0),
+        totalTicks: (xx, px) => xx.getUint32(px + 12, !0),
+        speed: (xx, px) => xx.getFloat32(px + 16, !0),
+        markIn: (xx, px) => xx.getUint32(px + 20, !0),
+        markOut: (xx, px) => xx.getUint32(px + 24, !0),
+        editVersion: (xx, px) => xx.getUint32(px + 28, !0),
+        drops: (xx, px, gx) => xx.getUint32(px + 32 + 4 * gx, !0)
       },
-      DL = {
+      rp = {
         BYTES: 6,
-        flags: (bb, Lb) => bb.getUint8(Lb + 0),
-        harvestType: (bb, Lb) => bb.getUint8(Lb + 1),
-        harvestLevel: (bb, Lb) => bb.getUint8(Lb + 2),
-        attachedTop: (bb, Lb) => bb.getUint16(Lb + 4, !0)
+        flags: (xx, px) => xx.getUint8(px + 0),
+        harvestType: (xx, px) => xx.getUint8(px + 1),
+        harvestLevel: (xx, px) => xx.getUint8(px + 2),
+        attachedTop: (xx, px) => xx.getUint16(px + 4, !0)
       },
-      UL = {
+      mp = {
         BYTES: 3,
-        flags: (bb, Lb) => bb.getUint8(Lb + 0),
-        harvests: (bb, Lb) => bb.getUint8(Lb + 1),
-        level: (bb, Lb) => bb.getUint8(Lb + 2)
+        flags: (xx, px) => xx.getUint8(px + 0),
+        harvests: (xx, px) => xx.getUint8(px + 1),
+        level: (xx, px) => xx.getUint8(px + 2)
       },
-      ZL = {
+      Ep = {
         BYTES: 12,
-        item: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        amount: (bb, Lb) => bb.getFloat64(Lb + 4, !0)
+        item: (xx, px) => xx.getUint32(px + 0, !0),
+        amount: (xx, px) => xx.getFloat64(px + 4, !0)
       },
-      nL = {
+      jp = {
         BYTES: 16,
-        recipes: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        ingredients: (bb, Lb) => bb.getUint32(Lb + 4, !0),
-        craftAllTimes: (bb, Lb) => bb.getUint32(Lb + 8, !0),
-        flags: (bb, Lb) => bb.getUint32(Lb + 12, !0)
+        recipes: (xx, px) => xx.getUint32(px + 0, !0),
+        ingredients: (xx, px) => xx.getUint32(px + 4, !0),
+        craftAllTimes: (xx, px) => xx.getUint32(px + 8, !0),
+        flags: (xx, px) => xx.getUint32(px + 12, !0)
       },
-      vL = {
+      Rp = {
         BYTES: 10,
-        item: (bb, Lb) => bb.getUint16(Lb + 0, !0),
-        recipe: (bb, Lb) => bb.getUint16(Lb + 2, !0),
-        produces: (bb, Lb) => bb.getUint16(Lb + 4, !0),
-        requires: (bb, Lb) => bb.getUint16(Lb + 6, !0),
-        flags: (bb, Lb) => bb.getUint8(Lb + 8)
+        item: (xx, px) => xx.getUint16(px + 0, !0),
+        recipe: (xx, px) => xx.getUint16(px + 2, !0),
+        produces: (xx, px) => xx.getUint16(px + 4, !0),
+        requires: (xx, px) => xx.getUint16(px + 6, !0),
+        flags: (xx, px) => xx.getUint8(px + 8)
       },
-      RL = {
+      Ap = {
         BYTES: 4,
-        amount: (bb, Lb) => bb.getUint16(Lb + 0, !0),
-        items: (bb, Lb) => bb.getUint16(Lb + 2, !0)
+        amount: (xx, px) => xx.getUint16(px + 0, !0),
+        items: (xx, px) => xx.getUint16(px + 2, !0)
       },
-      dL = {
+      xg = {
         BYTES: 8,
-        amount: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        item: (bb, Lb) => bb.getUint16(Lb + 4, !0),
-        from: (bb, Lb) => bb.getUint16(Lb + 6, !0)
+        amount: (xx, px) => xx.getUint32(px + 0, !0),
+        item: (xx, px) => xx.getUint16(px + 4, !0),
+        from: (xx, px) => xx.getUint16(px + 6, !0)
       },
-      bQ = {
+      pg = {
         BYTES: 16,
-        serverId: (bb, Lb) => bb.getInt32(Lb + 0, !0),
-        len: (bb, Lb) => bb.getUint32(Lb + 4, !0),
-        kind: (bb, Lb) => bb.getUint16(Lb + 8, !0),
-        variation: (bb, Lb) => bb.getUint16(Lb + 10, !0),
-        pose: (bb, Lb) => bb.getUint8(Lb + 12),
-        meta: (bb, Lb) => bb.getUint8(Lb + 13),
-        mesh: (bb, Lb) => bb.getUint8(Lb + 14),
-        flags: (bb, Lb) => bb.getUint8(Lb + 15)
+        serverId: (xx, px) => xx.getInt32(px + 0, !0),
+        len: (xx, px) => xx.getUint32(px + 4, !0),
+        kind: (xx, px) => xx.getUint16(px + 8, !0),
+        variation: (xx, px) => xx.getUint16(px + 10, !0),
+        pose: (xx, px) => xx.getUint8(px + 12),
+        meta: (xx, px) => xx.getUint8(px + 13),
+        mesh: (xx, px) => xx.getUint8(px + 14),
+        flags: (xx, px) => xx.getUint8(px + 15)
       },
-      LQ = {
+      gg = {
         BYTES: 104,
-        terrainOpaque: (bb, Lb) => bb.getUint32(Lb + 0, !0),
-        terrainTransparent: (bb, Lb) => bb.getUint32(Lb + 4, !0),
-        terrainPack: (bb, Lb) => bb.getUint32(Lb + 8, !0),
-        earthSky: (bb, Lb) => bb.getUint32(Lb + 12, !0),
-        skyMeshes: (bb, Lb) => bb.getUint32(Lb + 16, !0),
-        regular: (bb, Lb) => bb.getUint32(Lb + 20, !0),
-        thin: (bb, Lb) => bb.getUint32(Lb + 24, !0),
-        line: (bb, Lb) => bb.getUint32(Lb + 28, !0),
-        text: (bb, Lb) => bb.getUint32(Lb + 32, !0),
-        particles: (bb, Lb) => bb.getUint32(Lb + 36, !0),
-        terrainParts: (bb, Lb) => bb.getUint32(Lb + 40, !0),
-        terrainCompiling: (bb, Lb) => bb.getUint32(Lb + 44, !0),
-        ringCopiesMax: (bb, Lb) => bb.getUint32(Lb + 48, !0),
-        ringBusyWrites: (bb, Lb) => bb.getUint32(Lb + 52, !0),
-        glCalls: (bb, Lb) => bb.getUint32(Lb + 56, !0),
-        glDraws: (bb, Lb) => bb.getUint32(Lb + 60, !0),
-        glBufferBinds: (bb, Lb) => bb.getUint32(Lb + 64, !0),
-        glRangeBinds: (bb, Lb) => bb.getUint32(Lb + 68, !0),
-        glAttributes: (bb, Lb) => bb.getUint32(Lb + 72, !0),
-        glUniforms: (bb, Lb) => bb.getUint32(Lb + 76, !0),
-        glBufferWrites: (bb, Lb) => bb.getUint32(Lb + 80, !0),
-        glBufferBytes: (bb, Lb) => bb.getUint32(Lb + 84, !0),
-        glTextureUploads: (bb, Lb) => bb.getUint32(Lb + 88, !0),
-        glTextureBytes: (bb, Lb) => bb.getUint32(Lb + 92, !0),
-        glPrograms: (bb, Lb) => bb.getUint32(Lb + 96, !0),
-        glTextureBinds: (bb, Lb) => bb.getUint32(Lb + 100, !0)
+        terrainOpaque: (xx, px) => xx.getUint32(px + 0, !0),
+        terrainTransparent: (xx, px) => xx.getUint32(px + 4, !0),
+        terrainPack: (xx, px) => xx.getUint32(px + 8, !0),
+        earthSky: (xx, px) => xx.getUint32(px + 12, !0),
+        skyMeshes: (xx, px) => xx.getUint32(px + 16, !0),
+        regular: (xx, px) => xx.getUint32(px + 20, !0),
+        thin: (xx, px) => xx.getUint32(px + 24, !0),
+        line: (xx, px) => xx.getUint32(px + 28, !0),
+        text: (xx, px) => xx.getUint32(px + 32, !0),
+        particles: (xx, px) => xx.getUint32(px + 36, !0),
+        terrainParts: (xx, px) => xx.getUint32(px + 40, !0),
+        terrainCompiling: (xx, px) => xx.getUint32(px + 44, !0),
+        ringCopiesMax: (xx, px) => xx.getUint32(px + 48, !0),
+        ringBusyWrites: (xx, px) => xx.getUint32(px + 52, !0),
+        glCalls: (xx, px) => xx.getUint32(px + 56, !0),
+        glDraws: (xx, px) => xx.getUint32(px + 60, !0),
+        glBufferBinds: (xx, px) => xx.getUint32(px + 64, !0),
+        glRangeBinds: (xx, px) => xx.getUint32(px + 68, !0),
+        glAttributes: (xx, px) => xx.getUint32(px + 72, !0),
+        glUniforms: (xx, px) => xx.getUint32(px + 76, !0),
+        glBufferWrites: (xx, px) => xx.getUint32(px + 80, !0),
+        glBufferBytes: (xx, px) => xx.getUint32(px + 84, !0),
+        glTextureUploads: (xx, px) => xx.getUint32(px + 88, !0),
+        glTextureBytes: (xx, px) => xx.getUint32(px + 92, !0),
+        glPrograms: (xx, px) => xx.getUint32(px + 96, !0),
+        glTextureBinds: (xx, px) => xx.getUint32(px + 100, !0)
       },
-      QQ = {
+      Zg = {
         BYTES: 16,
-        fov: (bb, Lb) => bb.getFloat32(Lb + 0, !0),
-        baseFov: (bb, Lb) => bb.getFloat32(Lb + 4, !0),
-        aspect: (bb, Lb) => bb.getFloat32(Lb + 8, !0),
-        bodyHeading: (bb, Lb) => bb.getFloat32(Lb + 12, !0)
+        fov: (xx, px) => xx.getFloat32(px + 0, !0),
+        baseFov: (xx, px) => xx.getFloat32(px + 4, !0),
+        aspect: (xx, px) => xx.getFloat32(px + 8, !0),
+        bodyHeading: (xx, px) => xx.getFloat32(px + 12, !0)
       },
-      YQ = {
+      Pg = {
         BYTES: 32,
-        eye: (bb, Lb, Qb) => bb.getFloat64(Lb + 0 + 8 * Qb, !0),
-        heading: (bb, Lb) => bb.getFloat32(Lb + 24, !0),
-        pitch: (bb, Lb) => bb.getFloat32(Lb + 28, !0)
+        eye: (xx, px, gx) => xx.getFloat64(px + 0 + 8 * gx, !0),
+        heading: (xx, px) => xx.getFloat32(px + 24, !0),
+        pitch: (xx, px) => xx.getFloat32(px + 28, !0)
       },
-      VQ = {
+      Ug = {
         BYTES: 48,
-        feet: (bb, Lb, Qb) => bb.getFloat64(Lb + 0 + 8 * Qb, !0),
-        eyeHeight: (bb, Lb) => bb.getFloat32(Lb + 24, !0),
-        heading: (bb, Lb) => bb.getFloat32(Lb + 28, !0),
-        headingIsDrawn: (bb, Lb) => bb.getUint32(Lb + 32, !0),
-        pitch: (bb, Lb) => bb.getFloat32(Lb + 36, !0),
-        lookHeading: (bb, Lb) => bb.getFloat32(Lb + 40, !0),
-        armourWorn: (bb, Lb) => bb.getUint32(Lb + 44, !0)
+        feet: (xx, px, gx) => xx.getFloat64(px + 0 + 8 * gx, !0),
+        eyeHeight: (xx, px) => xx.getFloat32(px + 24, !0),
+        heading: (xx, px) => xx.getFloat32(px + 28, !0),
+        headingIsDrawn: (xx, px) => xx.getUint32(px + 32, !0),
+        pitch: (xx, px) => xx.getFloat32(px + 36, !0),
+        lookHeading: (xx, px) => xx.getFloat32(px + 40, !0),
+        armourWorn: (xx, px) => xx.getUint32(px + 44, !0)
       },
-      HQ = 32,
-      SQ = 63,
-      rQ = {
+      bg = 32,
+      Fg = 63,
+      fg = {
         TickEnd: 32,
         EntitySpawned: 33,
         EntityDespawned: 34,
@@ -799,64 +799,64 @@ export const modules = {
         RecorderEvent: 62
       };
 
-    function fQ(bb, Lb, Qb, Yb, Vb) {
-      var Hb, Sb, rb, fb, mb, Ab, Fb, wb, Xb, Gb, Tb, kb, ib, ab, lb, Nb, sb, xb, zb, Pb, gb, Jb, eb, Kb, pb;
-      switch (bb) {
+    function zg(xx, px, gx, Zx, Px) {
+      var Ux, bx, Fx, fx, zx, kx, sx, ax, wx, Nx, lx, Ix, cx, vx, dx, Yx, qx, hx, nx, ox, Lx, Tx, Cx, Hx, Bx;
+      switch (xx) {
         case 32:
-          return 4 === Yb && (null === (Hb = Vb.tickEnd) || void 0 === Hb || Hb.call(Vb, iL.pF(Lb, Qb)), !0);
+          return 4 === Zx && (null === (Ux = Px.tickEnd) || void 0 === Ux || Ux.call(Px, cp.Hs(px, gx)), !0);
         case 33:
-          return 12 === Yb && (null === (Sb = Vb.entitySpawned) || void 0 === Sb || Sb.call(Vb, aL.serverId(Lb, Qb), aL.index(Lb, Qb), aL.kind(Lb, Qb)), !0);
+          return 12 === Zx && (null === (bx = Px.entitySpawned) || void 0 === bx || bx.call(Px, vp.serverId(px, gx), vp.index(px, gx), vp.kind(px, gx)), !0);
         case 34:
-          return 12 === Yb && (null === (rb = Vb.entityDespawned) || void 0 === rb || rb.call(Vb, aL.serverId(Lb, Qb), aL.index(Lb, Qb), aL.kind(Lb, Qb)), !0);
+          return 12 === Zx && (null === (Fx = Px.entityDespawned) || void 0 === Fx || Fx.call(Px, vp.serverId(px, gx), vp.index(px, gx), vp.kind(px, gx)), !0);
         case 39:
-          return !(Yb < 20) && (null === (fb = Vb.changeBlockFail) || void 0 === fb || fb.call(Vb, lL.pos(Lb, Qb, 0), lL.pos(Lb, Qb, 1), lL.pos(Lb, Qb, 2), lL.actual(Lb, Qb), lL.dataLen(Lb, Qb), Qb + 20, Yb - 20), !0);
+          return !(Zx < 20) && (null === (fx = Px.changeBlockFail) || void 0 === fx || fx.call(Px, dp.pos(px, gx, 0), dp.pos(px, gx, 1), dp.pos(px, gx, 2), dp.actual(px, gx), dp.dataLen(px, gx), gx + 20, Zx - 20), !0);
         case 46:
-          return 0 === Yb && (null === (mb = Vb.changeBlockFailEnd) || void 0 === mb || mb.call(Vb), !0);
+          return 0 === Zx && (null === (zx = Px.changeBlockFailEnd) || void 0 === zx || zx.call(Px), !0);
         case 48:
-          return 20 === Yb && (null === (Ab = Vb.inventoryEvent) || void 0 === Ab || Ab.call(Vb, NL.what(Lb, Qb), NL.value(Lb, Qb), NL.pos(Lb, Qb, 0), NL.pos(Lb, Qb, 1), NL.pos(Lb, Qb, 2), NL.block(Lb, Qb)), !0);
+          return 20 === Zx && (null === (kx = Px.inventoryEvent) || void 0 === kx || kx.call(Px, Yp.what(px, gx), Yp.value(px, gx), Yp.pos(px, gx, 0), Yp.pos(px, gx, 1), Yp.pos(px, gx, 2), Yp.block(px, gx)), !0);
         case 49:
-          return 4 === Yb && (null === (Fb = Vb.heldItemChanged) || void 0 === Fb || Fb.call(Vb, sL.item(Lb, Qb), sL.slot(Lb, Qb)), !0);
+          return 4 === Zx && (null === (sx = Px.heldItemChanged) || void 0 === sx || sx.call(Px, qp.item(px, gx), qp.slot(px, gx)), !0);
         case 50:
-          return 16 === Yb && (null === (wb = Vb.shotDamage) || void 0 === wb || wb.call(Vb, xL.target(Lb, Qb), xL.damage(Lb, Qb), xL.distance(Lb, Qb), xL.crit(Lb, Qb)), !0);
+          return 16 === Zx && (null === (ax = Px.shotDamage) || void 0 === ax || ax.call(Px, hp.target(px, gx), hp.damage(px, gx), hp.distance(px, gx), hp.crit(px, gx)), !0);
         case 51:
-          return !(Yb < 4) && (null === (Xb = Vb.enchantOffer) || void 0 === Xb || Xb.call(Vb, zL.slot(Lb, Qb), Qb + 4, Yb - 4), !0);
+          return !(Zx < 4) && (null === (wx = Px.enchantOffer) || void 0 === wx || wx.call(Px, np.slot(px, gx), gx + 4, Zx - 4), !0);
         case 52:
-          return !(Yb < 20) && (null === (Gb = Vb.uiEvent) || void 0 === Gb || Gb.call(Vb, PL.what(Lb, Qb), PL.value(Lb, Qb), PL.pos(Lb, Qb, 0), PL.pos(Lb, Qb, 1), PL.pos(Lb, Qb, 2), PL.block(Lb, Qb), Qb + 20, Yb - 20), !0);
+          return !(Zx < 20) && (null === (Nx = Px.uiEvent) || void 0 === Nx || Nx.call(Px, op.what(px, gx), op.value(px, gx), op.pos(px, gx, 0), op.pos(px, gx, 1), op.pos(px, gx, 2), op.block(px, gx), gx + 20, Zx - 20), !0);
         case 53:
-          return 12 === Yb && (null === (Tb = Vb.entityInfoChanged) || void 0 === Tb || Tb.call(Vb, gL.serverId(Lb, Qb), gL.index(Lb, Qb), gL.what(Lb, Qb)), !0);
+          return 12 === Zx && (null === (lx = Px.entityInfoChanged) || void 0 === lx || lx.call(Px, Lp.serverId(px, gx), Lp.index(px, gx), Lp.what(px, gx)), !0);
         case 55:
-          return 24 === Yb && (null === (kb = Vb.chunkSlot) || void 0 === kb || kb.call(Vb, JL.cx(Lb, Qb), JL.cy(Lb, Qb), JL.cz(Lb, Qb), JL.slot(Lb, Qb), JL.generation(Lb, Qb), JL.flags(Lb, Qb)), !0);
+          return 24 === Zx && (null === (Ix = Px.chunkSlot) || void 0 === Ix || Ix.call(Px, Tp.cx(px, gx), Tp.cy(px, gx), Tp.cz(px, gx), Tp.slot(px, gx), Tp.generation(px, gx), Tp.flags(px, gx)), !0);
         case 40:
-          return 44 === Yb && (null === (ib = Vb.playSound) || void 0 === ib || ib.call(Vb, eL.pos(Lb, Qb, 0), eL.pos(Lb, Qb, 1), eL.pos(Lb, Qb, 2), eL.sound(Lb, Qb), eL.flags(Lb, Qb), eL.handle(Lb, Qb), eL.volume(Lb, Qb), eL.rate(Lb, Qb), eL.refDist(Lb, Qb)), !0);
+          return 44 === Zx && (null === (cx = Px.playSound) || void 0 === cx || cx.call(Px, Cp.pos(px, gx, 0), Cp.pos(px, gx, 1), Cp.pos(px, gx, 2), Cp.sound(px, gx), Cp.flags(px, gx), Cp.handle(px, gx), Cp.volume(px, gx), Cp.rate(px, gx), Cp.refDist(px, gx)), !0);
         case 41:
-          return 28 === Yb && (null === (ab = Vb.soundPos) || void 0 === ab || ab.call(Vb, KL.pos(Lb, Qb, 0), KL.pos(Lb, Qb, 1), KL.pos(Lb, Qb, 2), KL.handle(Lb, Qb)), !0);
+          return 28 === Zx && (null === (vx = Px.soundPos) || void 0 === vx || vx.call(Px, Hp.pos(px, gx, 0), Hp.pos(px, gx, 1), Hp.pos(px, gx, 2), Hp.handle(px, gx)), !0);
         case 42:
-          return 16 === Yb && (null === (lb = Vb.soundSet) || void 0 === lb || lb.call(Vb, pL.handle(Lb, Qb), pL.volume(Lb, Qb), pL.rate(Lb, Qb), pL.refDist(Lb, Qb)), !0);
+          return 16 === Zx && (null === (dx = Px.soundSet) || void 0 === dx || dx.call(Px, Bp.handle(px, gx), Bp.volume(px, gx), Bp.rate(px, gx), Bp.refDist(px, gx)), !0);
         case 43:
-          return 12 === Yb && (null === (Nb = Vb.soundFade) || void 0 === Nb || Nb.call(Vb, ML.handle(Lb, Qb), ML.to(Lb, Qb), ML.ms(Lb, Qb), ML.flags(Lb, Qb)), !0);
+          return 12 === Zx && (null === (Yx = Px.soundFade) || void 0 === Yx || Yx.call(Px, ep.handle(px, gx), ep.to(px, gx), ep.ms(px, gx), ep.flags(px, gx)), !0);
         case 44:
-          return 4 === Yb && (null === (sb = Vb.soundStop) || void 0 === sb || sb.call(Vb, oL.handle(Lb, Qb)), !0);
+          return 4 === Zx && (null === (qx = Px.soundStop) || void 0 === qx || qx.call(Px, Xp.handle(px, gx)), !0);
         case 45:
-          return 0 === Yb && (null === (xb = Vb.soundReset) || void 0 === xb || xb.call(Vb), !0);
+          return 0 === Zx && (null === (hx = Px.soundReset) || void 0 === hx || hx.call(Px), !0);
         case 56:
-          return 8 === Yb && (null === (zb = Vb.replayFailed) || void 0 === zb || zb.call(Vb, jL.reason(Lb, Qb), jL.code(Lb, Qb), jL.version(Lb, Qb)), !0);
+          return 8 === Zx && (null === (nx = Px.replayFailed) || void 0 === nx || nx.call(Px, yp.reason(px, gx), yp.code(px, gx), yp.version(px, gx)), !0);
         case 57:
-          return !(Yb < 4) && (null === (Pb = Vb.replayOption) || void 0 === Pb || Pb.call(Vb, IL.key(Lb, Qb), IL.tag(Lb, Qb), Qb + 4, Yb - 4), !0);
+          return !(Zx < 4) && (null === (ox = Px.replayOption) || void 0 === ox || ox.call(Px, Dp.key(px, gx), Dp.tag(px, gx), gx + 4, Zx - 4), !0);
         case 58:
-          return 16 === Yb && (null === (gb = Vb.replayFilePart) || void 0 === gb || gb.call(Vb, EL.save(Lb, Qb), EL.index(Lb, Qb), EL.ptr(Lb, Qb), EL.len(Lb, Qb)), !0);
+          return 16 === Zx && (null === (Lx = Px.replayFilePart) || void 0 === Lx || Lx.call(Px, Jp.save(px, gx), Jp.index(px, gx), Jp.ptr(px, gx), Jp.len(px, gx)), !0);
         case 59:
-          return 16 === Yb && (null === (Jb = Vb.replayFileReady) || void 0 === Jb || Jb.call(Vb, OL.save(Lb, Qb), OL.kind(Lb, Qb), OL.parts(Lb, Qb), OL.bytes(Lb, Qb)), !0);
+          return 16 === Zx && (null === (Tx = Px.replayFileReady) || void 0 === Tx || Tx.call(Px, Qp.save(px, gx), Qp.kind(px, gx), Qp.parts(px, gx), Qp.bytes(px, gx)), !0);
         case 60:
-          return !(Yb < 4) && (null === (eb = Vb.replayOpened) || void 0 === eb || eb.call(Vb, BL.totalTicks(Lb, Qb), Qb + 4, Yb - 4), !0);
+          return !(Zx < 4) && (null === (Cx = Px.replayOpened) || void 0 === Cx || Cx.call(Px, Kp.totalTicks(px, gx), gx + 4, Zx - 4), !0);
         case 61:
-          return !(Yb < 24) && (null === (Kb = Vb.replayUiEvent) || void 0 === Kb || Kb.call(Vb, hL.what(Lb, Qb), hL.int(Lb, Qb), hL.x(Lb, Qb), hL.y(Lb, Qb), Qb + 24, Yb - 24), !0);
+          return !(Zx < 24) && (null === (Hx = Px.replayUiEvent) || void 0 === Hx || Hx.call(Px, Wp.what(px, gx), Wp.int(px, gx), Wp.x(px, gx), Wp.y(px, gx), gx + 24, Zx - 24), !0);
         case 62:
-          return 8 === Yb && (null === (pb = Vb.recorderEvent) || void 0 === pb || pb.call(Vb, tL.what(Lb, Qb), tL.kind(Lb, Qb), tL.save(Lb, Qb)), !0);
+          return 8 === Zx && (null === (Bx = Px.recorderEvent) || void 0 === Bx || Bx.call(Px, tp.what(px, gx), tp.kind(px, gx), tp.save(px, gx)), !0);
         default:
           return !1
       }
     }
-    const mQ = {
+    const kg = {
       SetChunkAddDistance: 2,
       WatchEntityInfo: 66,
       EventResync: 67,
@@ -910,504 +910,504 @@ export const modules = {
       PressCustomButton: 578,
       PadMove: 579
     };
-    let AQ = new Uint8Array(0);
+    let sg = new Uint8Array(0);
 
-    function FQ(bb) {
-      return AQ.buffer !== bb.buffer && (AQ = new Uint8Array(bb.buffer)), AQ
+    function ag(xx) {
+      return sg.buffer !== xx.buffer && (sg = new Uint8Array(xx.buffer)), sg
     }
 
-    function wQ(bb, Lb, Qb) {
-      const Yb = bb.NF(66, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint8(Yb + 0, Qb), !0
+    function wg(xx, px, gx) {
+      const Zx = xx.vs(66, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint8(Zx + 0, gx), !0
     }
 
-    function XQ(bb, Lb, Qb) {
-      const Yb = bb.NF(67, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint32(Yb + 0, Qb, !0), !0
+    function Ng(xx, px, gx) {
+      const Zx = xx.vs(67, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint32(Zx + 0, gx, !0), !0
     }
 
-    function GQ(bb, Lb, Qb) {
-      const Yb = bb.NF(68, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint8(Yb + 0, Qb), !0
+    function lg(xx, px, gx) {
+      const Zx = xx.vs(68, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint8(Zx + 0, gx), !0
     }
 
-    function TQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(69, Lb, 4 + Yb.length);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      return Hb.setUint8(Vb + 0, Qb), FQ(Hb).set(Yb, Hb.byteOffset + Vb + 4), !0
+    function Ig(xx, px, gx, Zx) {
+      const Px = xx.vs(69, px, 4 + Zx.length);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      return Ux.setUint8(Px + 0, gx), ag(Ux).set(Zx, Ux.byteOffset + Px + 4), !0
     }
 
-    function kQ(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb.NF(128, Lb, 4 + Vb.length);
-      if (Hb < 0) return !1;
-      const Sb = bb.view;
-      return Sb.setUint8(Hb + 0, Qb), Sb.setUint16(Hb + 2, Yb, !0), FQ(Sb).set(Vb, Sb.byteOffset + Hb + 4), !0
+    function cg(xx, px, gx, Zx, Px) {
+      const Ux = xx.vs(128, px, 4 + Px.length);
+      if (Ux < 0) return !1;
+      const bx = xx.view;
+      return bx.setUint8(Ux + 0, gx), bx.setUint16(Ux + 2, Zx, !0), ag(bx).set(Px, bx.byteOffset + Ux + 4), !0
     }
 
-    function iQ(bb, Lb, Qb) {
-      const Yb = bb.NF(131, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setInt32(Yb + 0, Qb, !0), !0
+    function vg(xx, px, gx) {
+      const Zx = xx.vs(131, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setInt32(Zx + 0, gx, !0), !0
     }
 
-    function aQ(bb, Lb, Qb) {
-      const Yb = bb.NF(132, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint32(Yb + 0, Qb, !0), !0
+    function dg(xx, px, gx) {
+      const Zx = xx.vs(132, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint32(Zx + 0, gx, !0), !0
     }
 
-    function lQ(bb, Lb, Qb) {
-      const Yb = bb.NF(133, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint32(Yb + 0, Qb, !0), !0
+    function Yg(xx, px, gx) {
+      const Zx = xx.vs(133, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint32(Zx + 0, gx, !0), !0
     }
 
-    function NQ(bb, Lb, Qb) {
-      const Yb = bb.NF(144, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint8(Yb + 0, Qb), !0
+    function qg(xx, px, gx) {
+      const Zx = xx.vs(144, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint8(Zx + 0, gx), !0
     }
 
-    function sQ(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb.NF(145, Lb, 12);
-      if (Hb < 0) return !1;
-      const Sb = bb.view;
-      return Sb.setInt32(Hb + 0, Qb, !0), Sb.setInt32(Hb + 4, Yb, !0), Sb.setInt32(Hb + 8, Vb, !0), !0
+    function hg(xx, px, gx, Zx, Px) {
+      const Ux = xx.vs(145, px, 12);
+      if (Ux < 0) return !1;
+      const bx = xx.view;
+      return bx.setInt32(Ux + 0, gx, !0), bx.setInt32(Ux + 4, Zx, !0), bx.setInt32(Ux + 8, Px, !0), !0
     }
 
-    function xQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(256, Lb, 4 + Yb.length);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      return Hb.setUint16(Vb + 0, Qb, !0), FQ(Hb).set(Yb, Hb.byteOffset + Vb + 4), !0
+    function ng(xx, px, gx, Zx) {
+      const Px = xx.vs(256, px, 4 + Zx.length);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      return Ux.setUint16(Px + 0, gx, !0), ag(Ux).set(Zx, Ux.byteOffset + Px + 4), !0
     }
 
-    function zQ(bb, Lb, Qb) {
-      const Yb = bb.NF(258, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint8(Yb + 0, Qb), !0
+    function og(xx, px, gx) {
+      const Zx = xx.vs(258, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint8(Zx + 0, gx), !0
     }
 
-    function PQ(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-      const mb = bb.NF(320, Lb, 48 + fb.length);
-      if (mb < 0) return !1;
-      const Ab = bb.view;
-      Ab.setUint32(mb + 0, Qb, !0), Ab.setUint16(mb + 4, Yb, !0), Ab.setUint16(mb + 6, Vb, !0), Ab.setUint32(mb + 8, Hb, !0);
-      for (let Fb = 0; Fb < 3; Fb++) Ab.setFloat64(mb + 12 + 8 * Fb, Sb[Fb], !0);
-      for (let Fb = 0; Fb < 3; Fb++) Ab.setFloat32(mb + 36 + 4 * Fb, rb[Fb], !0);
-      return FQ(Ab).set(fb, Ab.byteOffset + mb + 48), !0
+    function Lg(xx, px, gx, Zx, Px, Ux, bx, Fx, fx) {
+      const zx = xx.vs(320, px, 48 + fx.length);
+      if (zx < 0) return !1;
+      const kx = xx.view;
+      kx.setUint32(zx + 0, gx, !0), kx.setUint16(zx + 4, Zx, !0), kx.setUint16(zx + 6, Px, !0), kx.setUint32(zx + 8, Ux, !0);
+      for (let sx = 0; sx < 3; sx++) kx.setFloat64(zx + 12 + 8 * sx, bx[sx], !0);
+      for (let sx = 0; sx < 3; sx++) kx.setFloat32(zx + 36 + 4 * sx, Fx[sx], !0);
+      return ag(kx).set(fx, kx.byteOffset + zx + 48), !0
     }
 
-    function gQ(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-      const mb = bb.NF(321, Lb, 48 + fb.length);
-      if (mb < 0) return !1;
-      const Ab = bb.view;
-      Ab.setUint32(mb + 0, Qb, !0), Ab.setInt32(mb + 4, Yb, !0), Ab.setUint16(mb + 8, Vb, !0), Ab.setUint16(mb + 10, Hb, !0);
-      for (let Fb = 0; Fb < 3; Fb++) Ab.setFloat64(mb + 12 + 8 * Fb, Sb[Fb], !0);
-      for (let Fb = 0; Fb < 3; Fb++) Ab.setFloat32(mb + 36 + 4 * Fb, rb[Fb], !0);
-      return FQ(Ab).set(fb, Ab.byteOffset + mb + 48), !0
+    function Tg(xx, px, gx, Zx, Px, Ux, bx, Fx, fx) {
+      const zx = xx.vs(321, px, 48 + fx.length);
+      if (zx < 0) return !1;
+      const kx = xx.view;
+      kx.setUint32(zx + 0, gx, !0), kx.setInt32(zx + 4, Zx, !0), kx.setUint16(zx + 8, Px, !0), kx.setUint16(zx + 10, Ux, !0);
+      for (let sx = 0; sx < 3; sx++) kx.setFloat64(zx + 12 + 8 * sx, bx[sx], !0);
+      for (let sx = 0; sx < 3; sx++) kx.setFloat32(zx + 36 + 4 * sx, Fx[sx], !0);
+      return ag(kx).set(fx, kx.byteOffset + zx + 48), !0
     }
 
-    function JQ(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
-      const rb = bb.NF(322, Lb, 44 + Sb.length);
-      if (rb < 0) return !1;
-      const fb = bb.view;
-      fb.setUint32(rb + 0, Qb, !0), fb.setUint32(rb + 4, Yb, !0);
-      for (let mb = 0; mb < 3; mb++) fb.setFloat64(rb + 8 + 8 * mb, Vb[mb], !0);
-      for (let mb = 0; mb < 3; mb++) fb.setFloat32(rb + 32 + 4 * mb, Hb[mb], !0);
-      return FQ(fb).set(Sb, fb.byteOffset + rb + 44), !0
+    function Cg(xx, px, gx, Zx, Px, Ux, bx) {
+      const Fx = xx.vs(322, px, 44 + bx.length);
+      if (Fx < 0) return !1;
+      const fx = xx.view;
+      fx.setUint32(Fx + 0, gx, !0), fx.setUint32(Fx + 4, Zx, !0);
+      for (let zx = 0; zx < 3; zx++) fx.setFloat64(Fx + 8 + 8 * zx, Px[zx], !0);
+      for (let zx = 0; zx < 3; zx++) fx.setFloat32(Fx + 32 + 4 * zx, Ux[zx], !0);
+      return ag(fx).set(bx, fx.byteOffset + Fx + 44), !0
     }
 
-    function eQ(bb, Lb, Qb) {
-      const Yb = bb.NF(323, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint32(Yb + 0, Qb, !0), !0
+    function Hg(xx, px, gx) {
+      const Zx = xx.vs(323, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint32(Zx + 0, gx, !0), !0
     }
 
-    function KQ(bb, Lb, Qb, Yb, Vb, Hb) {
-      const Sb = bb.NF(324, Lb, 32 + Hb.length);
-      if (Sb < 0) return !1;
-      const rb = bb.view;
-      rb.setUint32(Sb + 0, Qb, !0), rb.setUint32(Sb + 4, Yb, !0);
-      for (let fb = 0; fb < 3; fb++) rb.setFloat64(Sb + 8 + 8 * fb, Vb[fb], !0);
-      return FQ(rb).set(Hb, rb.byteOffset + Sb + 32), !0
+    function Bg(xx, px, gx, Zx, Px, Ux) {
+      const bx = xx.vs(324, px, 32 + Ux.length);
+      if (bx < 0) return !1;
+      const Fx = xx.view;
+      Fx.setUint32(bx + 0, gx, !0), Fx.setUint32(bx + 4, Zx, !0);
+      for (let fx = 0; fx < 3; fx++) Fx.setFloat64(bx + 8 + 8 * fx, Px[fx], !0);
+      return ag(Fx).set(Ux, Fx.byteOffset + bx + 32), !0
     }
 
-    function pQ(bb, Lb) {
-      return !(bb.NF(325, Lb, 0) < 0)
+    function eg(xx, px) {
+      return !(xx.vs(325, px, 0) < 0)
     }
 
-    function MQ(bb, Lb, Qb, Yb, Vb, Hb) {
-      const Sb = bb.NF(384, Lb, 16);
-      if (Sb < 0) return !1;
-      const rb = bb.view;
-      return rb.setUint32(Sb + 0, Qb, !0), rb.setUint32(Sb + 4, Yb, !0), rb.setFloat32(Sb + 8, Vb, !0), rb.setFloat32(Sb + 12, Hb, !0), !0
+    function Xg(xx, px, gx, Zx, Px, Ux) {
+      const bx = xx.vs(384, px, 16);
+      if (bx < 0) return !1;
+      const Fx = xx.view;
+      return Fx.setUint32(bx + 0, gx, !0), Fx.setUint32(bx + 4, Zx, !0), Fx.setFloat32(bx + 8, Px, !0), Fx.setFloat32(bx + 12, Ux, !0), !0
     }
 
-    function oQ(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
-      const rb = bb.NF(385, Lb, 36 + Sb.length);
-      if (rb < 0) return !1;
-      const fb = bb.view;
-      fb.setUint32(rb + 0, Qb, !0), fb.setUint32(rb + 4, Yb, !0);
-      for (let mb = 0; mb < 3; mb++) fb.setFloat64(rb + 8 + 8 * mb, Vb[mb], !0);
-      return fb.setUint32(rb + 32, Hb, !0), FQ(fb).set(Sb, fb.byteOffset + rb + 36), !0
+    function yg(xx, px, gx, Zx, Px, Ux, bx) {
+      const Fx = xx.vs(385, px, 36 + bx.length);
+      if (Fx < 0) return !1;
+      const fx = xx.view;
+      fx.setUint32(Fx + 0, gx, !0), fx.setUint32(Fx + 4, Zx, !0);
+      for (let zx = 0; zx < 3; zx++) fx.setFloat64(Fx + 8 + 8 * zx, Px[zx], !0);
+      return fx.setUint32(Fx + 32, Ux, !0), ag(fx).set(bx, fx.byteOffset + Fx + 36), !0
     }
 
-    function jQ(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-      const mb = bb.NF(386, Lb, 56 + fb.length);
-      if (mb < 0) return !1;
-      const Ab = bb.view;
-      Ab.setUint32(mb + 0, Qb, !0), Ab.setUint8(mb + 4, Yb);
-      for (let Fb = 0; Fb < 4; Fb++) Ab.setFloat32(mb + 8 + 4 * Fb, Vb[Fb], !0);
-      for (let Fb = 0; Fb < 3; Fb++) Ab.setFloat64(mb + 24 + 8 * Fb, Hb[Fb], !0);
-      return Ab.setUint32(mb + 48, Sb, !0), Ab.setUint32(mb + 52, rb, !0), FQ(Ab).set(fb, Ab.byteOffset + mb + 56), !0
+    function Dg(xx, px, gx, Zx, Px, Ux, bx, Fx, fx) {
+      const zx = xx.vs(386, px, 56 + fx.length);
+      if (zx < 0) return !1;
+      const kx = xx.view;
+      kx.setUint32(zx + 0, gx, !0), kx.setUint8(zx + 4, Zx);
+      for (let sx = 0; sx < 4; sx++) kx.setFloat32(zx + 8 + 4 * sx, Px[sx], !0);
+      for (let sx = 0; sx < 3; sx++) kx.setFloat64(zx + 24 + 8 * sx, Ux[sx], !0);
+      return kx.setUint32(zx + 48, bx, !0), kx.setUint32(zx + 52, Fx, !0), ag(kx).set(fx, kx.byteOffset + zx + 56), !0
     }
 
-    function IQ(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-      const mb = bb.NF(387, Lb, 56);
-      if (mb < 0) return !1;
-      const Ab = bb.view;
-      Ab.setUint32(mb + 0, Qb, !0), Ab.setUint16(mb + 4, Yb, !0), Ab.setUint8(mb + 6, Vb);
-      for (let Fb = 0; Fb < 3; Fb++) Ab.setFloat64(mb + 8 + 8 * Fb, Hb[Fb], !0);
-      for (let Fb = 0; Fb < 2; Fb++) Ab.setFloat32(mb + 32 + 4 * Fb, Sb[Fb], !0);
-      Ab.setFloat32(mb + 40, rb, !0);
-      for (let Fb = 0; Fb < 3; Fb++) Ab.setFloat32(mb + 44 + 4 * Fb, fb[Fb], !0);
+    function Jg(xx, px, gx, Zx, Px, Ux, bx, Fx, fx) {
+      const zx = xx.vs(387, px, 56);
+      if (zx < 0) return !1;
+      const kx = xx.view;
+      kx.setUint32(zx + 0, gx, !0), kx.setUint16(zx + 4, Zx, !0), kx.setUint8(zx + 6, Px);
+      for (let sx = 0; sx < 3; sx++) kx.setFloat64(zx + 8 + 8 * sx, Ux[sx], !0);
+      for (let sx = 0; sx < 2; sx++) kx.setFloat32(zx + 32 + 4 * sx, bx[sx], !0);
+      kx.setFloat32(zx + 40, Fx, !0);
+      for (let sx = 0; sx < 3; sx++) kx.setFloat32(zx + 44 + 4 * sx, fx[sx], !0);
       return !0
     }
 
-    function EQ(bb, Lb, Qb) {
-      const Yb = bb.NF(388, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint32(Yb + 0, Qb, !0), !0
+    function Qg(xx, px, gx) {
+      const Zx = xx.vs(388, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint32(Zx + 0, gx, !0), !0
     }
 
-    function OQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(389, Lb, 8);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      return Hb.setInt32(Vb + 0, Qb, !0), Hb.setFloat32(Vb + 4, Yb, !0), !0
+    function Kg(xx, px, gx, Zx) {
+      const Px = xx.vs(389, px, 8);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      return Ux.setInt32(Px + 0, gx, !0), Ux.setFloat32(Px + 4, Zx, !0), !0
     }
 
-    function BQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(390, Lb, 8);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      return Hb.setInt32(Vb + 0, Qb, !0), Hb.setFloat32(Vb + 4, Yb, !0), !0
+    function Wg(xx, px, gx, Zx) {
+      const Px = xx.vs(390, px, 8);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      return Ux.setInt32(Px + 0, gx, !0), Ux.setFloat32(Px + 4, Zx, !0), !0
     }
 
-    function hQ(bb, Lb, Qb, Yb, Vb, Hb) {
-      const Sb = bb.NF(391, Lb, 12);
-      if (Sb < 0) return !1;
-      const rb = bb.view;
-      return rb.setFloat32(Sb + 0, Qb, !0), rb.setFloat32(Sb + 4, Yb, !0), rb.setUint8(Sb + 8, Vb), rb.setUint8(Sb + 9, Hb), !0
+    function tg(xx, px, gx, Zx, Px, Ux) {
+      const bx = xx.vs(391, px, 12);
+      if (bx < 0) return !1;
+      const Fx = xx.view;
+      return Fx.setFloat32(bx + 0, gx, !0), Fx.setFloat32(bx + 4, Zx, !0), Fx.setUint8(bx + 8, Px), Fx.setUint8(bx + 9, Ux), !0
     }
 
-    function tQ(bb, Lb, Qb) {
-      const Yb = bb.NF(392, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint32(Yb + 0, Qb, !0), !0
+    function Og(xx, px, gx) {
+      const Zx = xx.vs(392, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint32(Zx + 0, gx, !0), !0
     }
 
-    function CQ(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb.NF(393, Lb, 12);
-      if (Hb < 0) return !1;
-      const Sb = bb.view;
-      return Sb.setUint32(Hb + 0, Qb, !0), Sb.setUint16(Hb + 4, Yb, !0), Sb.setFloat32(Hb + 8, Vb, !0), !0
+    function Vg(xx, px, gx, Zx, Px) {
+      const Ux = xx.vs(393, px, 12);
+      if (Ux < 0) return !1;
+      const bx = xx.view;
+      return bx.setUint32(Ux + 0, gx, !0), bx.setUint16(Ux + 4, Zx, !0), bx.setFloat32(Ux + 8, Px, !0), !0
     }
 
-    function qQ(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab, Fb) {
-      const wb = bb.NF(394, Lb, 56 + Fb.length);
-      if (wb < 0) return !1;
-      const Xb = bb.view;
-      Xb.setUint32(wb + 0, Qb, !0), Xb.setUint16(wb + 4, Yb, !0), Xb.setUint8(wb + 6, Vb), Xb.setUint8(wb + 7, Hb);
-      for (let Gb = 0; Gb < 3; Gb++) Xb.setFloat64(wb + 8 + 8 * Gb, Sb[Gb], !0);
-      Xb.setFloat32(wb + 32, rb, !0), Xb.setInt32(wb + 36, fb, !0);
-      for (let Gb = 0; Gb < 3; Gb++) Xb.setFloat32(wb + 40 + 4 * Gb, mb[Gb], !0);
-      return Xb.setFloat32(wb + 52, Ab, !0), FQ(Xb).set(Fb, Xb.byteOffset + wb + 56), !0
+    function Mg(xx, px, gx, Zx, Px, Ux, bx, Fx, fx, zx, kx, sx) {
+      const ax = xx.vs(394, px, 56 + sx.length);
+      if (ax < 0) return !1;
+      const wx = xx.view;
+      wx.setUint32(ax + 0, gx, !0), wx.setUint16(ax + 4, Zx, !0), wx.setUint8(ax + 6, Px), wx.setUint8(ax + 7, Ux);
+      for (let Nx = 0; Nx < 3; Nx++) wx.setFloat64(ax + 8 + 8 * Nx, bx[Nx], !0);
+      wx.setFloat32(ax + 32, Fx, !0), wx.setInt32(ax + 36, fx, !0);
+      for (let Nx = 0; Nx < 3; Nx++) wx.setFloat32(ax + 40 + 4 * Nx, zx[Nx], !0);
+      return wx.setFloat32(ax + 52, kx, !0), ag(wx).set(sx, wx.byteOffset + ax + 56), !0
     }
 
-    function uQ(bb, Lb, Qb) {
-      const Yb = bb.NF(398, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setUint32(Yb + 0, Qb, !0), !0
+    function Gg(xx, px, gx) {
+      const Zx = xx.vs(398, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setUint32(Zx + 0, gx, !0), !0
     }
 
-    function cQ(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb.NF(399, Lb, 12);
-      if (Hb < 0) return !1;
-      const Sb = bb.view;
-      return Sb.setUint32(Hb + 0, Qb, !0), Sb.setUint32(Hb + 4, Yb, !0), Sb.setFloat32(Hb + 8, Vb, !0), !0
+    function Sg(xx, px, gx, Zx, Px) {
+      const Ux = xx.vs(399, px, 12);
+      if (Ux < 0) return !1;
+      const bx = xx.view;
+      return bx.setUint32(Ux + 0, gx, !0), bx.setUint32(Ux + 4, Zx, !0), bx.setFloat32(Ux + 8, Px, !0), !0
     }
 
-    function yQ(bb, Lb, Qb) {
-      const Yb = bb.NF(448, Lb, 4);
-      if (Yb < 0) return !1;
-      return bb.view.setFloat32(Yb + 0, Qb, !0), !0
+    function ug(xx, px, gx) {
+      const Zx = xx.vs(448, px, 4);
+      if (Zx < 0) return !1;
+      return xx.view.setFloat32(Zx + 0, gx, !0), !0
     }
 
-    function WQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(450, Lb, 12);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      for (let Sb = 0; Sb < 2; Sb++) Hb.setFloat32(Vb + 0 + 4 * Sb, Qb[Sb], !0);
-      return Hb.setUint8(Vb + 8, Yb), !0
+    function ig(xx, px, gx, Zx) {
+      const Px = xx.vs(450, px, 12);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      for (let bx = 0; bx < 2; bx++) Ux.setFloat32(Px + 0 + 4 * bx, gx[bx], !0);
+      return Ux.setUint8(Px + 8, Zx), !0
     }
 
-    function DQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(452, Lb, 8);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      return Hb.setFloat32(Vb + 0, Qb, !0), Hb.setUint8(Vb + 4, Yb), !0
+    function rg(xx, px, gx, Zx) {
+      const Px = xx.vs(452, px, 8);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      return Ux.setFloat32(Px + 0, gx, !0), Ux.setUint8(Px + 4, Zx), !0
     }
 
-    function UQ(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb.NF(454, Lb, 4);
-      if (Hb < 0) return !1;
-      const Sb = bb.view;
-      return Sb.setUint8(Hb + 0, Qb), Sb.setUint8(Hb + 1, Yb), Sb.setUint8(Hb + 2, Vb), !0
+    function mg(xx, px, gx, Zx, Px) {
+      const Ux = xx.vs(454, px, 4);
+      if (Ux < 0) return !1;
+      const bx = xx.view;
+      return bx.setUint8(Ux + 0, gx), bx.setUint8(Ux + 1, Zx), bx.setUint8(Ux + 2, Px), !0
     }
 
-    function ZQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(455, Lb, 40);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      for (let Sb = 0; Sb < 9; Sb++) Hb.setInt32(Vb + 0 + 4 * Sb, Qb[Sb], !0);
-      return Hb.setUint32(Vb + 36, Yb, !0), !0
+    function Eg(xx, px, gx, Zx) {
+      const Px = xx.vs(455, px, 40);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      for (let bx = 0; bx < 9; bx++) Ux.setInt32(Px + 0 + 4 * bx, gx[bx], !0);
+      return Ux.setUint32(Px + 36, Zx, !0), !0
     }
 
-    function nQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(456, Lb, 8);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      return Hb.setFloat32(Vb + 0, Qb, !0), Hb.setUint8(Vb + 4, Yb), !0
+    function jg(xx, px, gx, Zx) {
+      const Px = xx.vs(456, px, 8);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      return Ux.setFloat32(Px + 0, gx, !0), Ux.setUint8(Px + 4, Zx), !0
     }
 
-    function vQ(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb.NF(457, Lb, 16);
-      if (Hb < 0) return !1;
-      const Sb = bb.view;
-      for (let rb = 0; rb < 3; rb++) Sb.setInt32(Hb + 0 + 4 * rb, Qb[rb], !0);
-      for (let rb = 0; rb < 3; rb++) Sb.setInt8(Hb + 12 + 1 * rb, Yb[rb]);
-      return Sb.setUint8(Hb + 15, Vb), !0
+    function Rg(xx, px, gx, Zx, Px) {
+      const Ux = xx.vs(457, px, 16);
+      if (Ux < 0) return !1;
+      const bx = xx.view;
+      for (let Fx = 0; Fx < 3; Fx++) bx.setInt32(Ux + 0 + 4 * Fx, gx[Fx], !0);
+      for (let Fx = 0; Fx < 3; Fx++) bx.setInt8(Ux + 12 + 1 * Fx, Zx[Fx]);
+      return bx.setUint8(Ux + 15, Px), !0
     }
 
-    function RQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(458, Lb, 16);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      for (let Sb = 0; Sb < 3; Sb++) Hb.setFloat32(Vb + 0 + 4 * Sb, Qb[Sb], !0);
-      return Hb.setFloat32(Vb + 12, Yb, !0), !0
+    function Ag(xx, px, gx, Zx) {
+      const Px = xx.vs(458, px, 16);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      for (let bx = 0; bx < 3; bx++) Ux.setFloat32(Px + 0 + 4 * bx, gx[bx], !0);
+      return Ux.setFloat32(Px + 12, Zx, !0), !0
     }
 
-    function dQ(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(530, Lb, 4 + Yb.length);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      return Hb.setUint8(Vb + 0, Qb), FQ(Hb).set(Yb, Hb.byteOffset + Vb + 4), !0
+    function xZ(xx, px, gx, Zx) {
+      const Px = xx.vs(530, px, 4 + Zx.length);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      return Ux.setUint8(Px + 0, gx), ag(Ux).set(Zx, Ux.byteOffset + Px + 4), !0
     }
 
-    function bY(bb, Lb, Qb, Yb, Vb, Hb) {
-      const Sb = bb.NF(531, Lb, 12 + Hb.length);
-      if (Sb < 0) return !1;
-      const rb = bb.view;
-      return rb.setFloat32(Sb + 0, Qb, !0), rb.setFloat32(Sb + 4, Yb, !0), rb.setUint32(Sb + 8, Vb, !0), FQ(rb).set(Hb, rb.byteOffset + Sb + 12), !0
+    function pZ(xx, px, gx, Zx, Px, Ux) {
+      const bx = xx.vs(531, px, 12 + Ux.length);
+      if (bx < 0) return !1;
+      const Fx = xx.view;
+      return Fx.setFloat32(bx + 0, gx, !0), Fx.setFloat32(bx + 4, Zx, !0), Fx.setUint32(bx + 8, Px, !0), ag(Fx).set(Ux, Fx.byteOffset + bx + 12), !0
     }
 
-    function LY(bb, Lb, Qb, Yb, Vb, Hb) {
-      const Sb = bb.NF(532, Lb, 12 + Hb.length);
-      if (Sb < 0) return !1;
-      const rb = bb.view;
-      return rb.setInt32(Sb + 0, Qb, !0), rb.setInt32(Sb + 4, Yb, !0), rb.setUint32(Sb + 8, Vb, !0), FQ(rb).set(Hb, rb.byteOffset + Sb + 12), !0
+    function gZ(xx, px, gx, Zx, Px, Ux) {
+      const bx = xx.vs(532, px, 12 + Ux.length);
+      if (bx < 0) return !1;
+      const Fx = xx.view;
+      return Fx.setInt32(bx + 0, gx, !0), Fx.setInt32(bx + 4, Zx, !0), Fx.setUint32(bx + 8, Px, !0), ag(Fx).set(Ux, Fx.byteOffset + bx + 12), !0
     }
 
-    function QY(bb, Lb, Qb, Yb, Vb) {
-      const Hb = bb.NF(533, Lb, 8 + Vb.length);
-      if (Hb < 0) return !1;
-      const Sb = bb.view;
-      return Sb.setInt32(Hb + 0, Qb, !0), Sb.setInt32(Hb + 4, Yb, !0), FQ(Sb).set(Vb, Sb.byteOffset + Hb + 8), !0
+    function ZZ(xx, px, gx, Zx, Px) {
+      const Ux = xx.vs(533, px, 8 + Px.length);
+      if (Ux < 0) return !1;
+      const bx = xx.view;
+      return bx.setInt32(Ux + 0, gx, !0), bx.setInt32(Ux + 4, Zx, !0), ag(bx).set(Px, bx.byteOffset + Ux + 8), !0
     }
 
-    function YY(bb, Lb) {
-      return !(bb.NF(576, Lb, 0) < 0)
+    function PZ(xx, px) {
+      return !(xx.vs(576, px, 0) < 0)
     }
 
-    function VY(bb, Lb, Qb, Yb, Vb, Hb) {
-      const Sb = bb.NF(577, Lb, 36 + Hb.length);
-      if (Sb < 0) return !1;
-      const rb = bb.view;
-      rb.setUint8(Sb + 0, Qb);
-      for (let fb = 0; fb < 16; fb++) rb.setUint8(Sb + 4 + 1 * fb, Yb[fb]);
-      for (let fb = 0; fb < 16; fb++) rb.setUint8(Sb + 20 + 1 * fb, Vb[fb]);
-      return FQ(rb).set(Hb, rb.byteOffset + Sb + 36), !0
+    function UZ(xx, px, gx, Zx, Px, Ux) {
+      const bx = xx.vs(577, px, 36 + Ux.length);
+      if (bx < 0) return !1;
+      const Fx = xx.view;
+      Fx.setUint8(bx + 0, gx);
+      for (let fx = 0; fx < 16; fx++) Fx.setUint8(bx + 4 + 1 * fx, Zx[fx]);
+      for (let fx = 0; fx < 16; fx++) Fx.setUint8(bx + 20 + 1 * fx, Px[fx]);
+      return ag(Fx).set(Ux, Fx.byteOffset + bx + 36), !0
     }
 
-    function HY(bb, Lb, Qb, Yb) {
-      const Vb = bb.NF(578, Lb, 4 + Yb.length);
-      if (Vb < 0) return !1;
-      const Hb = bb.view;
-      return Hb.setUint8(Vb + 0, Qb), FQ(Hb).set(Yb, Hb.byteOffset + Vb + 4), !0
+    function bZ(xx, px, gx, Zx) {
+      const Px = xx.vs(578, px, 4 + Zx.length);
+      if (Px < 0) return !1;
+      const Ux = xx.view;
+      return Ux.setUint8(Px + 0, gx), ag(Ux).set(Zx, Ux.byteOffset + Px + 4), !0
     }
 
-    function SY(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb) {
-      const fb = bb.NF(579, Lb, 36);
-      if (fb < 0) return !1;
-      const mb = bb.view;
-      return mb.setFloat64(fb + 0, Qb, !0), mb.setFloat64(fb + 8, Yb, !0), mb.setFloat64(fb + 16, Vb, !0), mb.setFloat64(fb + 24, Hb, !0), mb.setUint16(fb + 32, Sb, !0), mb.setUint8(fb + 34, rb), !0
+    function FZ(xx, px, gx, Zx, Px, Ux, bx, Fx) {
+      const fx = xx.vs(579, px, 36);
+      if (fx < 0) return !1;
+      const zx = xx.view;
+      return zx.setFloat64(fx + 0, gx, !0), zx.setFloat64(fx + 8, Zx, !0), zx.setFloat64(fx + 16, Px, !0), zx.setFloat64(fx + 24, Ux, !0), zx.setUint16(fx + 32, bx, !0), zx.setUint8(fx + 34, Fx), !0
     }
-    class rY {
-      constructor(bb, Lb) {
-        this.core = bb, this.afterCall = Lb
+    class fZ {
+      constructor(xx, px) {
+        this.core = xx, this.afterCall = px
       }
-      canModify(bb, Lb, Qb) {
-        const Yb = this.core.Qfb(bb, Lb, Qb);
-        return this.afterCall(), Yb
+      canModify(xx, px, gx) {
+        const Zx = this.core.Kbx(xx, px, gx);
+        return this.afterCall(), Zx
       }
-      terrainBlocked(bb, Lb, Qb, Yb, Vb) {
-        const Hb = this.core.xmb(bb, Lb, Qb, Yb, Vb);
-        return this.afterCall(), Hb
+      terrainBlocked(xx, px, gx, Zx, Px) {
+        const Ux = this.core.xfx(xx, px, gx, Zx, Px);
+        return this.afterCall(), Ux
       }
-      Dk(bb, Lb, Qb, Yb) {
-        const Vb = this.core.iX(bb, Lb, Qb, Yb);
-        return this.afterCall(), Vb
+      Zc(xx, px, gx, Zx) {
+        const Px = this.core.yw(xx, px, gx, Zx);
+        return this.afterCall(), Px
       }
-      blockData(bb, Lb, Qb) {
-        const Yb = this.core.mrb(bb, Lb, Qb);
-        return this.afterCall(), Yb
+      blockData(xx, px, gx) {
+        const Zx = this.core.EUx(xx, px, gx);
+        return this.afterCall(), Zx
       }
-      cameraSweep(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
-        const rb = this.core.Lfb(bb, Lb, Qb, Yb, Vb, Hb, Sb);
-        return this.afterCall(), rb
+      cameraSweep(xx, px, gx, Zx, Px, Ux, bx) {
+        const Fx = this.core.Qbx(xx, px, gx, Zx, Px, Ux, bx);
+        return this.afterCall(), Fx
       }
-      hasServerTarget(bb) {
-        const Lb = this.core.sfb(bb);
-        return this.afterCall(), Lb
+      hasServerTarget(xx) {
+        const px = this.core.PFx(xx);
+        return this.afterCall(), px
       }
-      entityInteractable(bb) {
-        const Lb = this.core.kfb(bb);
-        return this.afterCall(), Lb
+      entityInteractable(xx) {
+        const px = this.core.Abx(xx);
+        return this.afterCall(), px
       }
-      entityCrouching(bb) {
-        const Lb = this.core.Xfb(bb);
-        return this.afterCall(), Lb
+      entityCrouching(xx) {
+        const px = this.core.Ebx(xx);
+        return this.afterCall(), px
       }
-      entityDrawn(bb) {
-        const Lb = this.core.Gfb(bb);
-        return this.afterCall(), Lb
+      entityDrawn(xx) {
+        const px = this.core.jbx(xx);
+        return this.afterCall(), px
       }
-      predictServerPosition(bb, Lb, Qb, Yb) {
-        const Vb = this.core.Cfb(bb, Lb, Qb, Yb);
-        return this.afterCall(), Vb
+      predictServerPosition(xx, px, gx, Zx) {
+        const Px = this.core.YFx(xx, px, gx, Zx);
+        return this.afterCall(), Px
       }
-      setOtherEntitySetting(bb, Lb, Qb) {
-        const Yb = this.core.fmb(bb, Lb, Qb);
-        return this.afterCall(), Yb
+      setOtherEntitySetting(xx, px, gx) {
+        const Zx = this.core.VFx(xx, px, gx);
+        return this.afterCall(), Zx
       }
-      entityInfoBatch(bb) {
-        const Lb = this.core.Tfb(bb);
-        return this.afterCall(), Lb
+      entityInfoBatch(xx) {
+        const px = this.core.Rbx(xx);
+        return this.afterCall(), px
       }
-      entityName(bb) {
-        const Lb = this.core.Srb(bb);
-        return this.afterCall(), Lb
+      entityName(xx) {
+        const px = this.core.rUx(xx);
+        return this.afterCall(), px
       }
-      hasEffect(bb, Lb) {
-        const Qb = this.core.frb(bb, Lb);
-        return this.afterCall(), Qb
+      hasEffect(xx, px) {
+        const gx = this.core.mUx(xx, px);
+        return this.afterCall(), gx
       }
       scratchPtr() {
-        const bb = this.core.dfb();
-        return this.afterCall(), bb
+        const xx = this.core.yFx();
+        return this.afterCall(), xx
       }
-      invSwap(bb, Lb) {
-        const Qb = this.core.Kfb(bb, Lb);
-        return this.afterCall(), Qb
+      invSwap(xx, px) {
+        const gx = this.core.kFx(xx, px);
+        return this.afterCall(), gx
       }
-      invMove(bb, Lb, Qb) {
-        const Yb = this.core.gfb(bb, Lb, Qb);
-        return this.afterCall(), Yb
+      invMove(xx, px, gx) {
+        const Zx = this.core.FFx(xx, px, gx);
+        return this.afterCall(), Zx
       }
-      invQuickMove(bb, Lb, Qb, Yb) {
-        const Vb = this.core.Jfb(bb, Lb, Qb, Yb);
-        return this.afterCall(), Vb
+      invQuickMove(xx, px, gx, Zx) {
+        const Px = this.core.fFx(xx, px, gx, Zx);
+        return this.afterCall(), Px
       }
-      invRemove(bb, Lb, Qb) {
-        const Yb = this.core.efb(bb, Lb, Qb);
-        return this.afterCall(), Yb
+      invRemove(xx, px, gx) {
+        const Zx = this.core.zFx(xx, px, gx);
+        return this.afterCall(), Zx
       }
-      invEnchant(bb, Lb, Qb, Yb, Vb) {
-        const Hb = this.core.Pfb(bb, Lb, Qb, Yb, Vb);
-        return this.afterCall(), Hb
+      invEnchant(xx, px, gx, Zx, Px) {
+        const Ux = this.core.bFx(xx, px, gx, Zx, Px);
+        return this.afterCall(), Ux
       }
-      craft(bb, Lb, Qb) {
-        const Yb = this.core.craft(bb, Lb, Qb);
-        return this.afterCall(), Yb
+      craft(xx, px, gx) {
+        const Zx = this.core.craft(xx, px, gx);
+        return this.afterCall(), Zx
       }
-      salvage(bb, Lb, Qb) {
-        const Yb = this.core.salvage(bb, Lb, Qb);
-        return this.afterCall(), Yb
+      salvage(xx, px, gx) {
+        const Zx = this.core.salvage(xx, px, gx);
+        return this.afterCall(), Zx
       }
-      selectSlot(bb) {
-        const Lb = this.core.bmb(bb);
-        return this.afterCall(), Lb
+      selectSlot(xx) {
+        const px = this.core.DFx(xx);
+        return this.afterCall(), px
       }
       closeChest() {
-        const bb = this.core.Yfb();
-        return this.afterCall(), bb
+        const xx = this.core.Wbx();
+        return this.afterCall(), xx
       }
-      itemAttributesBatch(bb) {
-        const Lb = this.core.pfb(bb);
-        return this.afterCall(), Lb
+      itemAttributesBatch(xx) {
+        const px = this.core.sFx(xx);
+        return this.afterCall(), px
       }
       itemNames() {
-        const bb = this.core.dD();
-        return this.afterCall(), bb
+        const xx = this.core.FQ();
+        return this.afterCall(), xx
       }
       blockProps() {
-        const bb = this.core.drb();
-        return this.afterCall(), bb
+        const xx = this.core.Jbx();
+        return this.afterCall(), xx
       }
       itemProps() {
-        const bb = this.core.Mfb();
-        return this.afterCall(), bb
+        const xx = this.core.aFx();
+        return this.afterCall(), xx
       }
-      salvageRecipe(bb) {
-        const Lb = this.core.Rfb(bb);
-        return this.afterCall(), Lb
+      salvageRecipe(xx) {
+        const px = this.core.XFx(xx);
+        return this.afterCall(), px
       }
-      craftingView(bb, Lb, Qb) {
-        const Yb = this.core.rfb(bb, Lb, Qb);
-        return this.afterCall(), Yb
+      craftingView(xx, px, gx) {
+        const Zx = this.core.Mbx(xx, px, gx);
+        return this.afterCall(), Zx
       }
       directorView() {
-        const bb = this.core.Ffb();
-        return this.afterCall(), bb
+        const xx = this.core.rbx();
+        return this.afterCall(), xx
       }
       directorDefaultPose() {
-        const bb = this.core.ffb();
-        return this.afterCall(), bb
+        const xx = this.core.Sbx();
+        return this.afterCall(), xx
       }
-      directorEntity(bb) {
-        const Lb = this.core.mfb(bb);
-        return this.afterCall(), Lb
+      directorEntity(xx) {
+        const px = this.core.ubx(xx);
+        return this.afterCall(), px
       }
-      directorPose(bb, Lb, Qb, Yb, Vb, Hb) {
-        const Sb = this.core.Afb(bb, Lb, Qb, Yb, Vb, Hb);
-        return this.afterCall(), Sb
+      directorPose(xx, px, gx, Zx, Px, Ux) {
+        const bx = this.core.ibx(xx, px, gx, Zx, Px, Ux);
+        return this.afterCall(), bx
       }
-      passTimings(bb) {
-        const Lb = this.core.Ofb(bb);
-        return this.afterCall(), Lb
+      passTimings(xx) {
+        const px = this.core.IFx(xx);
+        return this.afterCall(), px
       }
       drawCensus() {
-        const bb = this.core.wfb();
-        return this.afterCall(), bb
+        const xx = this.core.mbx();
+        return this.afterCall(), xx
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

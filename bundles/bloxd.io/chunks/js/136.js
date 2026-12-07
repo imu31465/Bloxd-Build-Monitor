@@ -1,116 +1,116 @@
 export const id = 136;
 export const ids = [136, 141];
 export const modules = {
-  7e3: (bb, Lb, Qb) => {
-    var Yb = Qb(7006);
+  7025: (xx, px, gx) => {
+    var Zx = gx(7027);
 
-    function Vb() {}
+    function Px() {}
 
-    function Hb() {}
-    Hb.resetWarningCache = Vb, bb.exports = function() {
-      function bb(bb, Lb, Qb, Vb, Hb, Sb) {
-        if (Sb !== Yb) {
-          var rb = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw rb.name = "Invariant Violation", rb
+    function Ux() {}
+    Ux.resetWarningCache = Px, xx.exports = function() {
+      function xx(xx, px, gx, Px, Ux, bx) {
+        if (bx !== Zx) {
+          var Fx = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw Fx.name = "Invariant Violation", Fx
         }
       }
 
-      function Lb() {
-        return bb
+      function px() {
+        return xx
       }
-      bb.isRequired = bb;
-      var Qb = {
-        array: bb,
-        bigint: bb,
-        bool: bb,
-        func: bb,
-        number: bb,
-        object: bb,
-        string: bb,
-        symbol: bb,
-        any: bb,
-        arrayOf: Lb,
-        element: bb,
-        elementType: bb,
-        instanceOf: Lb,
-        node: bb,
-        objectOf: Lb,
-        oneOf: Lb,
-        oneOfType: Lb,
-        shape: Lb,
-        exact: Lb,
-        checkPropTypes: Hb,
-        resetWarningCache: Vb
+      xx.isRequired = xx;
+      var gx = {
+        array: xx,
+        bigint: xx,
+        bool: xx,
+        func: xx,
+        number: xx,
+        object: xx,
+        string: xx,
+        symbol: xx,
+        any: xx,
+        arrayOf: px,
+        element: xx,
+        elementType: xx,
+        instanceOf: px,
+        node: xx,
+        objectOf: px,
+        oneOf: px,
+        oneOfType: px,
+        shape: px,
+        exact: px,
+        checkPropTypes: Ux,
+        resetWarningCache: Px
       };
-      return Qb.PropTypes = Qb, Qb
+      return gx.PropTypes = gx, gx
     }
   },
-  6997: (bb, Lb, Qb) => {
-    bb.exports = Qb(7e3)()
+  7019: (xx, px, gx) => {
+    xx.exports = gx(7025)()
   },
-  7006: bb => {
-    bb.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7027: xx => {
+    xx.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  7070: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Ab,
-      c: () => mb
+  7090: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => kx,
+      g: () => zx
     });
-    var Yb = Qb(73),
-      Vb = Qb(1811),
-      Hb = Qb(1477),
-      Sb = Qb(111),
-      rb = Qb(5178),
-      fb = Qb(1569);
+    var Zx = gx(74),
+      Px = gx(1770),
+      Ux = gx(1429),
+      bx = gx(110),
+      Fx = gx(5164),
+      fx = gx(1526);
 
-    function mb() {
-      return !(0, Sb.isMobile)()
+    function zx() {
+      return !(0, bx.isMobile)()
     }
 
-    function Ab(bb) {
+    function kx(xx) {
       let {
-        disabled: Lb,
-        openFolderPicker: Qb,
-        onFiles: Sb
-      } = bb;
+        disabled: px,
+        openFolderPicker: gx,
+        onFiles: bx
+      } = xx;
       const {
-        t: Ab
-      } = (0, Hb.F)(), Fb = (0, Yb.useRef)(null);
-      return (0, fb.jsxs)("div", {
+        t: kx
+      } = (0, Ux.D)(), sx = (0, Zx.useRef)(null);
+      return (0, fx.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, fb.jsx)("input", {
-          ref: Fb,
+        children: [(0, fx.jsx)("input", {
+          ref: sx,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(bb) {
-            const Lb = Array.from(bb.target.files);
-            bb.target.value = "", Sb(Lb)
+          onChange: function(xx) {
+            const px = Array.from(xx.target.files);
+            xx.target.value = "", bx(px)
           }
-        }), mb() && (0, fb.jsx)(Vb.e, {
-          disabled: Lb,
-          onClick: Qb,
-          children: Ab("general:chooseFolder")
-        }), (0, fb.jsx)(Vb.e, {
-          disabled: Lb,
+        }), zx() && (0, fx.jsx)(Px.g, {
+          disabled: px,
+          onClick: gx,
+          children: kx("general:chooseFolder")
+        }), (0, fx.jsx)(Px.g, {
+          disabled: px,
           onClick: () => {
-            (0, rb.g)(Fb.current)
+            (0, Fx.f)(sx.current)
           },
-          children: Ab("general:chooseZip")
+          children: kx("general:chooseZip")
         })]
       })
     }
   },
-  8613: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => rb,
-      e: () => fb
+  8673: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Fx,
+      c: () => fx
     });
-    var Yb = Qb(1729),
-      Vb = Qb(7066),
-      Hb = Qb(1569);
-    const Sb = {
+    var Zx = gx(1693),
+      Px = gx(7083),
+      Ux = gx(1526);
+    const bx = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -119,477 +119,477 @@ export const modules = {
       sky: "shaderPack:variantSky"
     };
 
-    function rb(bb) {
+    function Fx(xx) {
       let {
-        diagnostics: Lb,
-        more: Qb = 0,
-        t: Yb
-      } = bb;
-      return (0, Hb.jsxs)("ul", {
+        diagnostics: px,
+        more: gx = 0,
+        t: Zx
+      } = xx;
+      return (0, Ux.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [Lb.map(((bb, Lb) => {
-          const Qb = (0, Vb.e)(bb),
-            rb = function(bb, Lb) {
-              const Qb = (0, Vb.b)(null !== bb && void 0 !== bb ? bb : []);
-              if (0 === Qb.length) return null;
-              return Qb.map((bb => bb.map((bb => Lb(Sb[bb]))).join(", "))).join("; ")
-            }(bb.variants, Yb);
-          return (0, Hb.jsxs)("li", {
-            children: [Qb && (0, Hb.jsx)("span", {
+        children: [px.map(((xx, px) => {
+          const gx = (0, Px.h)(xx),
+            Fx = function(xx, px) {
+              const gx = (0, Px.e)(null !== xx && void 0 !== xx ? xx : []);
+              if (0 === gx.length) return null;
+              return gx.map((xx => xx.map((xx => px(bx[xx]))).join(", "))).join("; ")
+            }(xx.variants, Zx);
+          return (0, Ux.jsxs)("li", {
+            children: [gx && (0, Ux.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: Qb
-            }), bb.message, rb && (0, Hb.jsx)("span", {
+              children: gx
+            }), xx.message, Fx && (0, Ux.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: Yb("shaderPack:onlyIn", {
-                variants: rb
+              children: Zx("shaderPack:onlyIn", {
+                variants: Fx
               })
             })]
-          }, Lb)
-        })), Qb > 0 && (0, Hb.jsx)("li", {
-          children: Yb("shaderPack:moreErrors", {
-            count: String(Qb)
+          }, px)
+        })), gx > 0 && (0, Ux.jsx)("li", {
+          children: Zx("shaderPack:moreErrors", {
+            count: String(gx)
           })
         })]
       })
     }
 
-    function fb(bb) {
+    function fx(xx) {
       let {
-        className: Lb,
-        label: Qb,
-        diagnostics: Vb,
-        t: Sb
-      } = bb;
-      return 0 === Vb.length ? null : (0, Hb.jsxs)(Hb.Fragment, {
-        children: [(0, Hb.jsxs)("div", {
-          className: Lb,
-          children: [(0, Hb.jsx)(Yb.b, {
+        className: px,
+        label: gx,
+        diagnostics: Px,
+        t: bx
+      } = xx;
+      return 0 === Px.length ? null : (0, Ux.jsxs)(Ux.Fragment, {
+        children: [(0, Ux.jsxs)("div", {
+          className: px,
+          children: [(0, Ux.jsx)(Zx.b, {
             name: "triangle-exclamation"
-          }), " ", Sb(Qb)]
-        }), (0, Hb.jsx)(rb, {
-          diagnostics: Vb,
-          t: Sb
+          }), " ", bx(gx)]
+        }), (0, Ux.jsx)(Fx, {
+          diagnostics: Px,
+          t: bx
         })]
       })
     }
   },
-  8620: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Tb,
-      f: () => kb
+  8682: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => lx,
+      d: () => Ix
     });
-    var Yb = Qb(73),
-      Vb = Qb(1385),
-      Hb = Qb.n(Vb),
-      Sb = Qb(6988),
-      rb = Qb(1821),
-      fb = Qb(1729),
-      mb = Qb(1477),
-      Ab = Qb(8628),
-      Fb = Qb(5238),
-      wb = Qb(7066),
-      Xb = Qb(7070),
-      Gb = Qb(1569);
+    var Zx = gx(74),
+      Px = gx(1352),
+      Ux = gx.n(Px),
+      bx = gx(7013),
+      Fx = gx(1780),
+      fx = gx(1693),
+      zx = gx(1429),
+      kx = gx(8687),
+      sx = gx(5217),
+      ax = gx(7083),
+      wx = gx(7090),
+      Nx = gx(1526);
 
-    function Tb(bb) {
+    function lx(xx) {
       let {
-        busy: Lb,
-        disabled: Qb,
-        onFiles: Yb
-      } = bb;
+        busy: px,
+        disabled: gx,
+        onFiles: Zx
+      } = xx;
       const {
-        t: Vb
-      } = (0, mb.F)(), {
-        getRootProps: Ab,
-        getInputProps: Fb,
-        isDragActive: wb,
-        open: Tb
-      } = (0, Sb.c)({
-        onDrop: Yb,
+        t: Px
+      } = (0, zx.D)(), {
+        getRootProps: kx,
+        getInputProps: sx,
+        isDragActive: ax,
+        open: lx
+      } = (0, bx.d)({
+        onDrop: Zx,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Qb
+        disabled: gx
       });
-      return (0, Gb.jsxs)("div", {
-        ...Ab({
-          className: Hb()("ShaderPackDropZone", {
-            ActiveDrag: wb,
-            Disabled: Qb
+      return (0, Nx.jsxs)("div", {
+        ...kx({
+          className: Ux()("ShaderPackDropZone", {
+            ActiveDrag: ax,
+            Disabled: gx
           })
         }),
-        children: [(0, Gb.jsx)("input", {
-          ...Fb({
+        children: [(0, Nx.jsx)("input", {
+          ...sx({
             webkitdirectory: "true"
           })
-        }), Lb && (0, Gb.jsx)(rb.c, {}), !Lb && (0, Gb.jsxs)(Gb.Fragment, {
-          children: [(0, Gb.jsx)("div", {
+        }), px && (0, Nx.jsx)(Fx.e, {}), !px && (0, Nx.jsxs)(Nx.Fragment, {
+          children: [(0, Nx.jsx)("div", {
             className: "ShaderPackDropZoneIcon",
-            children: (0, Gb.jsx)(fb.b, {
+            children: (0, Nx.jsx)(fx.b, {
               name: "up-from-bracket"
             })
-          }), (0, Gb.jsx)("div", {
+          }), (0, Nx.jsx)("div", {
             className: "ShaderPackDropZoneInstructions",
-            children: Vb((0, Xb.c)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-          }), (0, Gb.jsx)(Xb.b, {
-            disabled: Qb,
-            openFolderPicker: Tb,
-            onFiles: Yb
+            children: Px((0, wx.g)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+          }), (0, Nx.jsx)(wx.d, {
+            disabled: gx,
+            openFolderPicker: lx,
+            onFiles: Zx
           })]
         })]
       })
     }
 
-    function kb(bb) {
+    function Ix(xx) {
       const {
-        t: Lb
-      } = (0, mb.F)(), [Qb, Vb] = (0, Yb.useState)(!1), [Hb, Sb] = (0, Yb.useState)(null), rb = (0, Yb.useRef)(!1);
+        t: px
+      } = (0, zx.D)(), [gx, Px] = (0, Zx.useState)(!1), [Ux, bx] = (0, Zx.useState)(null), Fx = (0, Zx.useRef)(!1);
       return {
-        loading: Qb,
-        error: Hb,
-        setError: Sb,
-        onFiles: async function(Qb) {
-          if (!rb.current) {
-            rb.current = !0, Vb(!0), Sb(null);
+        loading: gx,
+        error: Ux,
+        setError: bx,
+        onFiles: async function(gx) {
+          if (!Fx.current) {
+            Fx.current = !0, Px(!0), bx(null);
             try {
-              await bb(await (0, Ab.d)(Qb))
-            } catch (Yb) {
-              Yb instanceof Fb.e ? Sb((0, wb.i)(Lb, Yb.translationKey, Yb.params)) : (console.error("Failed to load the shader pack", Yb), Sb(Lb("shaderPack:unexpectedError")))
+              await xx(await (0, kx.b)(gx))
+            } catch (Zx) {
+              Zx instanceof sx.d ? bx((0, ax.k)(px, Zx.translationKey, Zx.params)) : (console.error("Failed to load the shader pack", Zx), bx(px("shaderPack:unexpectedError")))
             } finally {
-              rb.current = !1, Vb(!1)
+              Fx.current = !1, Px(!1)
             }
           }
         }
       }
     }
   },
-  7066: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => rb,
-      e: () => Sb,
-      i: () => Hb
+  7083: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Fx,
+      h: () => bx,
+      k: () => Ux
     });
-    var Yb = Qb(4869);
-    const Vb = [bb => bb.strict ? "strict" : "nonStrict", bb => bb.program];
+    var Zx = gx(4890);
+    const Px = [xx => xx.strict ? "strict" : "nonStrict", xx => xx.program];
 
-    function Hb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Yb = {};
-      for (const Vb in Qb) Yb[Vb] = `\0${Vb}\0`;
-      return bb(Lb, Yb).replace(/\0(\w+)\0/g, ((bb, Lb) => Qb[Lb]))
+    function Ux(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Zx = {};
+      for (const Px in gx) Zx[Px] = `\0${Px}\0`;
+      return xx(px, Zx).replace(/\0(\w+)\0/g, ((xx, px) => gx[px]))
     }
 
-    function Sb(bb) {
-      return null === bb.file ? null : bb.line > 0 ? `${bb.file}:${bb.line}` : bb.file
+    function bx(xx) {
+      return null === xx.file ? null : xx.line > 0 ? `${xx.file}:${xx.line}` : xx.file
     }
 
-    function rb(bb) {
-      const Lb = new Map(bb.map((bb => [fb(bb).join("."), bb])));
-      if (0 === Lb.size) return [];
-      const Qb = Ab([...Lb.values()]);
-      return 0 === Qb[0].length ? [] : Qb
+    function Fx(xx) {
+      const px = new Map(xx.map((xx => [fx(xx).join("."), xx])));
+      if (0 === px.size) return [];
+      const gx = kx([...px.values()]);
+      return 0 === gx[0].length ? [] : gx
     }
 
-    function fb(bb) {
-      return Vb.map((Lb => Lb(bb)))
+    function fx(xx) {
+      return Px.map((px => px(xx)))
     }
-    const mb = Vb.map((bb => new Set(Yb.e.map(bb)).size));
+    const zx = Px.map((xx => new Set(Zx.h.map(xx)).size));
 
-    function Ab(bb) {
-      const Lb = Vb.map((Lb => new Set(bb.map(Lb)))),
-        Qb = Lb.reduce(((bb, Lb) => bb * Lb.size), 1),
-        Yb = Lb.every(((bb, Lb) => 1 === bb.size || bb.size === mb[Lb]));
-      if (Qb === bb.length && Yb) return [Vb.filter(((bb, Qb) => 1 === Lb[Qb].size)).map((Lb => Lb(bb[0])))];
-      let Hb = null;
-      for (let Sb = 0; Sb < Vb.length; Sb++) {
-        if (1 === Lb[Sb].size) continue;
-        const Qb = Fb(bb, Vb[Sb]).flatMap(Ab);
-        (null === Hb || Qb.length < Hb.length) && (Hb = Qb)
+    function kx(xx) {
+      const px = Px.map((px => new Set(xx.map(px)))),
+        gx = px.reduce(((xx, px) => xx * px.size), 1),
+        Zx = px.every(((xx, px) => 1 === xx.size || xx.size === zx[px]));
+      if (gx === xx.length && Zx) return [Px.filter(((xx, gx) => 1 === px[gx].size)).map((px => px(xx[0])))];
+      let Ux = null;
+      for (let bx = 0; bx < Px.length; bx++) {
+        if (1 === px[bx].size) continue;
+        const gx = sx(xx, Px[bx]).flatMap(kx);
+        (null === Ux || gx.length < Ux.length) && (Ux = gx)
       }
-      return Hb
+      return Ux
     }
 
-    function Fb(bb, Lb) {
-      const Qb = new Map;
-      for (const Vb of bb) {
-        var Yb;
-        const bb = Lb(Vb);
-        Qb.set(bb, [...null !== (Yb = Qb.get(bb)) && void 0 !== Yb ? Yb : [], Vb])
+    function sx(xx, px) {
+      const gx = new Map;
+      for (const Px of xx) {
+        var Zx;
+        const xx = px(Px);
+        gx.set(xx, [...null !== (Zx = gx.get(xx)) && void 0 !== Zx ? Zx : [], Px])
       }
-      return [...Qb.values()]
+      return [...gx.values()]
     }
   },
-  8610: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      ShaderPackPublishForm: () => lb
+  8671: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      ShaderPackPublishForm: () => dx
     });
-    var Yb = Qb(73),
-      Vb = Qb(8572),
-      Hb = Qb(391),
-      Sb = Qb(4877),
-      rb = Qb(1729),
-      fb = Qb(1811),
-      mb = Qb(2100),
-      Ab = Qb(1400),
-      Fb = Qb(8613),
-      wb = Qb(8620),
-      Xb = Qb(1868),
-      Gb = Qb(1477),
-      Tb = Qb(8637),
-      kb = Qb(8671),
-      ib = Qb(8567),
-      ab = Qb(1569);
+    var Zx = gx(74),
+      Px = gx(8645),
+      Ux = gx(441),
+      bx = gx(4897),
+      Fx = gx(1693),
+      fx = gx(1770),
+      zx = gx(2074),
+      kx = gx(1369),
+      sx = gx(8673),
+      ax = gx(8682),
+      wx = gx(1834),
+      Nx = gx(1429),
+      lx = gx(8695),
+      Ix = gx(8715),
+      cx = gx(8642),
+      vx = gx(1526);
 
-    function lb(bb) {
-      var Lb, Qb, Fb;
+    function dx(xx) {
+      var px, gx, sx;
       let {
-        existing: lb,
-        onPublished: sb
-      } = bb;
+        existing: dx,
+        onPublished: qx
+      } = xx;
       const {
-        t: zb
-      } = (0, Gb.F)(), {
-        userContext: Pb,
-        isUserContextUpdating: gb
-      } = (0, Ab.e)(), [Jb, eb] = (0, Yb.useState)(null), [Kb, pb] = (0, Yb.useState)(0), [Mb, ob] = (0, Yb.useState)(null !== (Lb = null === lb || void 0 === lb ? void 0 : lb.name) && void 0 !== Lb ? Lb : ""), jb = (0, Yb.useRef)(Mb), Ib = (0, Yb.useRef)(""), Eb = bb => {
-        jb.current = bb, ob(bb)
-      }, [Ob, Bb] = (0, Yb.useState)(null !== (Qb = null === lb || void 0 === lb ? void 0 : lb.description) && void 0 !== Qb ? Qb : ""), hb = (0, Yb.useRef)(Ob), tb = (0, Yb.useRef)(""), Cb = bb => {
-        hb.current = bb, Bb(bb)
-      }, [qb, ub] = (0, Yb.useState)(!1), {
-        loading: cb,
-        error: yb,
-        setError: Wb,
-        onFiles: Db
-      } = (0, wb.f)((async bb => {
-        const Lb = await (0, Tb.loadPageShaderPackCompiler)();
-        if (!Lb) return void Wb(zb("shaderPack:compilerUnavailable"));
-        const Qb = await (0, kb.g)(Lb, bb.files, !1);
-        if (eb({
-            pack: bb,
-            validation: Qb,
-            sourceBytes: (0, Sb.t)(bb.files)
-          }), !lb) {
-          var Yb;
-          if ("" !== jb.current.trim() && jb.current !== Ib.current || (Ib.current = (0, Vb.W)(bb.manifest.name.trim(), Vb.H), Eb(Ib.current)), "" === hb.current.trim() || hb.current === tb.current) tb.current = (0, Vb.W)((null !== (Yb = bb.manifest.description) && void 0 !== Yb ? Yb : "").trim(), Vb.s), Cb(tb.current);
-          pb((bb => bb + 1))
+        t: nx
+      } = (0, Nx.D)(), {
+        userContext: ox,
+        isUserContextUpdating: Lx
+      } = (0, kx.c)(), [Tx, Cx] = (0, Zx.useState)(null), [Hx, Bx] = (0, Zx.useState)(0), [ex, Xx] = (0, Zx.useState)(null !== (px = null === dx || void 0 === dx ? void 0 : dx.name) && void 0 !== px ? px : ""), yx = (0, Zx.useRef)(ex), Dx = (0, Zx.useRef)(""), Jx = xx => {
+        yx.current = xx, Xx(xx)
+      }, [Qx, Kx] = (0, Zx.useState)(null !== (gx = null === dx || void 0 === dx ? void 0 : dx.description) && void 0 !== gx ? gx : ""), Wx = (0, Zx.useRef)(Qx), tx = (0, Zx.useRef)(""), Ox = xx => {
+        Wx.current = xx, Kx(xx)
+      }, [Vx, Mx] = (0, Zx.useState)(!1), {
+        loading: Gx,
+        error: Sx,
+        setError: ux,
+        onFiles: ix
+      } = (0, ax.d)((async xx => {
+        const px = await (0, lx.loadPageShaderPackCompiler)();
+        if (!px) return void ux(nx("shaderPack:compilerUnavailable"));
+        const gx = await (0, Ix.g)(px, xx.files, !1);
+        if (Cx({
+            pack: xx,
+            validation: gx,
+            sourceBytes: (0, bx.A)(xx.files)
+          }), !dx) {
+          var Zx;
+          if ("" !== yx.current.trim() && yx.current !== Dx.current || (Dx.current = (0, Px.Y)(xx.manifest.name.trim(), Px.E), Jx(Dx.current)), "" === Wx.current.trim() || Wx.current === tx.current) tx.current = (0, Px.Y)((null !== (Zx = xx.manifest.description) && void 0 !== Zx ? Zx : "").trim(), Px.u), Ox(tx.current);
+          Bx((xx => xx + 1))
         }
-      })), Ub = !gb && !Pb.isLoggedIn() && !Hb.d.offlineMode, Zb = Mb.trim(), nb = Zb.length < Vb.K, vb = null !== Jb && !1 !== (null === (Fb = Jb.validation) || void 0 === Fb ? void 0 : Fb.ok) && !cb && !nb && !Ub && !gb;
-      return (0, ab.jsxs)("div", {
+      })), rx = !Lx && !ox.isLoggedIn() && !Ux.b.offlineMode, mx = ex.trim(), Ex = mx.length < Px.F, jx = null !== Tx && !1 !== (null === (sx = Tx.validation) || void 0 === sx ? void 0 : sx.ok) && !Gx && !Ex && !rx && !Lx;
+      return (0, vx.jsxs)("div", {
         className: "ShaderPackPublishForm",
-        children: [(0, ab.jsx)("p", {
+        children: [(0, vx.jsx)("p", {
           className: "ShaderPackPublishIntro",
-          children: lb ? zb("shaderPackListing:uploadIntro", {
-            minutes: String(Vb.P / 6e4)
-          }) : zb("shaderPackListing:publishIntro")
-        }), (0, ab.jsx)(xb, {}), Ub && (0, ab.jsx)("div", {
+          children: dx ? nx("shaderPackListing:uploadIntro", {
+            minutes: String(Px.K / 6e4)
+          }) : nx("shaderPackListing:publishIntro")
+        }), (0, vx.jsx)(hx, {}), rx && (0, vx.jsx)("div", {
           className: "ShaderPackPublishNote Warning",
-          children: zb("shaderPackListing:publishNeedsLogin")
-        }), (0, ab.jsx)(wb.d, {
-          busy: cb,
-          disabled: cb || qb,
-          onFiles: bb => {
-            eb(null), Db(bb)
+          children: nx("shaderPackListing:publishNeedsLogin")
+        }), (0, vx.jsx)(ax.b, {
+          busy: Gx,
+          disabled: Gx || Vx,
+          onFiles: xx => {
+            Cx(null), ix(xx)
           }
-        }), Jb && (0, ab.jsxs)("div", {
+        }), Tx && (0, vx.jsxs)("div", {
           className: "ShaderPackPublishSummary",
-          children: [(0, ab.jsx)("div", {
+          children: [(0, vx.jsx)("div", {
             className: "ShaderPackPublishPackName",
-            children: Jb.pack.manifest.name
-          }), (0, ab.jsxs)("div", {
+            children: Tx.pack.manifest.name
+          }), (0, vx.jsxs)("div", {
             className: "ShaderPackPublishPackSize",
-            children: [zb("shaderPackListing:sizeValue", {
-              kilobytes: String((0, ib.P)(Jb.sourceBytes))
-            }), " \xb7", " ", zb("shaderPackListing:filesValue", {
-              files: String(Jb.pack.files.length)
+            children: [nx("shaderPackListing:sizeValue", {
+              kilobytes: String((0, cx.W)(Tx.sourceBytes))
+            }), " \xb7", " ", nx("shaderPackListing:filesValue", {
+              files: String(Tx.pack.files.length)
             })]
-          }), (0, ab.jsx)(Nb, {
-            picked: Jb
+          }), (0, vx.jsx)(Yx, {
+            picked: Tx
           })]
-        }), !lb && (0, ab.jsxs)(ab.Fragment, {
-          children: [(0, ab.jsxs)("label", {
+        }), !dx && (0, vx.jsxs)(vx.Fragment, {
+          children: [(0, vx.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, ab.jsx)("span", {
-              children: zb("general:name")
-            }), (0, ab.jsx)(mb.d, {
+            children: [(0, vx.jsx)("span", {
+              children: nx("general:name")
+            }), (0, vx.jsx)(zx.d, {
               className: "ShaderPackPublishInput",
-              defaultValue: Mb,
-              maxLength: Vb.H,
-              onValueChange: Eb
-            }, Kb), Jb && nb && (0, ab.jsx)("span", {
+              defaultValue: ex,
+              maxLength: Px.E,
+              onValueChange: Jx
+            }, Hx), Tx && Ex && (0, vx.jsx)("span", {
               className: "ShaderPackPublishHint",
-              children: zb("shaderPackListing:nameTooShort", {
-                min: String(Vb.K)
+              children: nx("shaderPackListing:nameTooShort", {
+                min: String(Px.F)
               })
             })]
-          }), (0, ab.jsxs)("label", {
+          }), (0, vx.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, ab.jsx)("span", {
-              children: zb("general:description")
-            }), (0, ab.jsx)(mb.d, {
+            children: [(0, vx.jsx)("span", {
+              children: nx("general:description")
+            }), (0, vx.jsx)(zx.d, {
               className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: Ob,
-              maxLength: Vb.s,
-              onValueChange: Cb,
+              defaultValue: Qx,
+              maxLength: Px.u,
+              onValueChange: Ox,
               useTextarea: !0
-            }, Kb)]
+            }, Hx)]
           })]
-        }), yb && (0, ab.jsx)("div", {
+        }), Sx && (0, vx.jsx)("div", {
           className: "ShaderPackPublishNote Error",
-          children: yb
-        }), (0, ab.jsxs)(fb.m, {
+          children: Sx
+        }), (0, vx.jsxs)(fx.p, {
           className: "ShaderPackPublishButton",
-          disabled: !vb,
-          loading: qb,
+          disabled: !jx,
+          loading: Vx,
           onClick: () => {
             !async function() {
-              var bb;
-              if (!Jb) return;
+              var xx;
+              if (!Tx) return;
               const {
-                name: Lb,
-                description: Qb
-              } = null !== lb && void 0 !== lb ? lb : {
-                name: Zb,
-                description: Ob.trim()
-              }, Yb = {
-                packId: null !== (bb = null === lb || void 0 === lb ? void 0 : lb.packId) && void 0 !== bb ? bb : null,
-                name: Lb,
-                description: Qb,
-                apiVersion: Jb.pack.manifest.apiVersion,
-                files: (0, Sb.p)(Jb.pack.files),
-                keepCircleShadows: !0 === Jb.pack.manifest.keepCircleShadows
+                name: px,
+                description: gx
+              } = null !== dx && void 0 !== dx ? dx : {
+                name: mx,
+                description: Qx.trim()
+              }, Zx = {
+                packId: null !== (xx = null === dx || void 0 === dx ? void 0 : dx.packId) && void 0 !== xx ? xx : null,
+                name: px,
+                description: gx,
+                apiVersion: Tx.pack.manifest.apiVersion,
+                files: (0, bx.w)(Tx.pack.files),
+                keepCircleShadows: !0 === Tx.pack.manifest.keepCircleShadows
               };
-              if ((new TextEncoder).encode(JSON.stringify(Yb)).byteLength > 1024 * Vb.V) Wb(zb("shaderPackListing:publishTooBig", {
-                kilobytes: String(Vb.V)
+              if ((new TextEncoder).encode(JSON.stringify(Zx)).byteLength > 1024 * Px.U) ux(nx("shaderPackListing:publishTooBig", {
+                kilobytes: String(Px.U)
               }));
               else {
-                ub(!0), Wb(null);
+                Mx(!0), ux(null);
                 try {
-                  sb(await Xb.c.publishShaderPack(Pb, Yb))
-                } catch (Hb) {
-                  console.error("Failed to publish the shader pack", Hb), Wb((0, ib.A)(Hb, zb, "shaderPackListing:publishFailed"))
+                  qx(await wx.e.publishShaderPack(ox, Zx))
+                } catch (Ux) {
+                  console.error("Failed to publish the shader pack", Ux), ux((0, cx.y)(Ux, nx, "shaderPackListing:publishFailed"))
                 } finally {
-                  ub(!1)
+                  Mx(!1)
                 }
               }
             }()
           },
-          children: [(0, ab.jsx)(rb.b, {
+          children: [(0, vx.jsx)(Fx.b, {
             name: "upload"
-          }), " ", zb(lb ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+          }), " ", nx(dx ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
         })]
       })
     }
 
-    function Nb(bb) {
-      var Lb;
+    function Yx(xx) {
+      var px;
       let {
-        picked: Qb
-      } = bb;
+        picked: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Gb.F)(), {
-        validation: Vb
-      } = Qb;
-      if (null === Vb) return (0, ab.jsx)("div", {
+        t: Zx
+      } = (0, Nx.D)(), {
+        validation: Px
+      } = gx;
+      if (null === Px) return (0, vx.jsx)("div", {
         className: "ShaderPackPublishNote",
-        children: Yb("shaderPackListing:publishUnchecked")
+        children: Zx("shaderPackListing:publishUnchecked")
       });
-      if (!Vb.ok) {
+      if (!Px.ok) {
         const {
-          forWarnings: bb,
-          errors: Lb,
-          warnings: Qb
-        } = (0, kb.c)(Vb);
-        return (0, ab.jsxs)(ab.Fragment, {
-          children: [(0, ab.jsxs)("div", {
+          forWarnings: xx,
+          errors: px,
+          warnings: gx
+        } = (0, Ix.e)(Px);
+        return (0, vx.jsxs)(vx.Fragment, {
+          children: [(0, vx.jsxs)("div", {
             className: "ShaderPackPublishNote Error",
-            children: [(0, ab.jsx)(rb.b, {
+            children: [(0, vx.jsx)(Fx.b, {
               name: "triangle-exclamation"
-            }), " ", Yb(bb ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
-          }), (0, ab.jsx)(Fb.d, {
-            diagnostics: Lb,
-            more: Vb.moreErrors,
-            t: Yb
-          }), (0, ab.jsx)(Fb.e, {
+            }), " ", Zx(xx ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
+          }), (0, vx.jsx)(sx.b, {
+            diagnostics: px,
+            more: Px.moreErrors,
+            t: Zx
+          }), (0, vx.jsx)(sx.c, {
             className: "ShaderPackPublishNote Warning",
             label: "shaderPack:notEveryBrowser",
-            diagnostics: Qb,
-            t: Yb
+            diagnostics: gx,
+            t: Zx
           })]
         })
       }
-      return (0, ab.jsxs)(ab.Fragment, {
-        children: [(0, ab.jsxs)("div", {
+      return (0, vx.jsxs)(vx.Fragment, {
+        children: [(0, vx.jsxs)("div", {
           className: "ShaderPackPublishNote Ready",
-          children: [(0, ab.jsx)(rb.b, {
+          children: [(0, vx.jsx)(Fx.b, {
             name: "circle-check"
-          }), " ", Yb("shaderPackListing:publishReady")]
-        }), (0, ab.jsx)(Fb.e, {
+          }), " ", Zx("shaderPackListing:publishReady")]
+        }), (0, vx.jsx)(sx.c, {
           className: "ShaderPackPublishNote Warning",
           label: "shaderPack:offInStrict",
-          diagnostics: Vb.offInStrict,
-          t: Yb
-        }), (0, ab.jsx)(Fb.e, {
+          diagnostics: Px.offInStrict,
+          t: Zx
+        }), (0, vx.jsx)(sx.c, {
           className: "ShaderPackPublishNote Warning",
           label: "shaderPack:notEveryBrowser",
-          diagnostics: null !== (Lb = Vb.warnings) && void 0 !== Lb ? Lb : [],
-          t: Yb
+          diagnostics: null !== (px = Px.warnings) && void 0 !== px ? px : [],
+          t: Zx
         })]
       })
     }
-    const sb = "\0";
+    const qx = "\0";
 
-    function xb() {
+    function hx() {
       const {
-        t: bb
-      } = (0, Gb.F)(), [Lb, Qb] = bb("shaderPackListing:bloxdhubHelp", {
-        site: sb
-      }).split(sb);
-      return (0, ab.jsxs)("p", {
+        t: xx
+      } = (0, Nx.D)(), [px, gx] = xx("shaderPackListing:bloxdhubHelp", {
+        site: qx
+      }).split(qx);
+      return (0, vx.jsxs)("p", {
         className: "ShaderPackPublishIntro",
-        children: [Lb, (0, ab.jsx)("a", {
+        children: [px, (0, vx.jsx)("a", {
           className: "ShaderPackPublishLink",
-          href: Vb.g,
+          href: Px.j,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: Vb.c
-        }), Qb]
+          children: Px.e
+        }), gx]
       })
     }
   },
-  8602: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => Ab
+  8664: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => kx
     });
-    var Yb = Qb(1889),
-      Vb = Qb(1811),
-      Hb = Qb(1477),
-      Sb = Qb(8610),
-      rb = Qb(8588),
-      fb = Qb(8567),
-      mb = Qb(1569);
+    var Zx = gx(1844),
+      Px = gx(1770),
+      Ux = gx(1429),
+      bx = gx(8671),
+      Fx = gx(8652),
+      fx = gx(8642),
+      zx = gx(1526);
 
-    function Ab() {
+    function kx() {
       const {
-        t: bb
-      } = (0, Hb.F)(), Lb = (0, Yb.useNavigatePreserveSearch)();
-      return (0, rb.e)(), (0, mb.jsxs)("div", {
+        t: xx
+      } = (0, Ux.D)(), px = (0, Zx.useNavigatePreserveSearch)();
+      return (0, Fx.b)(), (0, zx.jsxs)("div", {
         className: "ShaderPackPublishPage AnimFadeIn",
-        children: [(0, mb.jsx)("div", {
+        children: [(0, zx.jsx)("div", {
           className: "ShaderPackPublishBack",
-          children: (0, mb.jsx)(Vb.c, {
+          children: (0, zx.jsx)(Px.e, {
             onClick: () => {
-              Lb(fb.T)
+              px(fx.$)
             },
-            children: bb("shaderPackListing:backToPacks")
+            children: xx("shaderPackListing:backToPacks")
           })
-        }), (0, mb.jsx)("h1", {
+        }), (0, zx.jsx)("h1", {
           className: "ShaderPackPublishTitle",
-          children: bb("shaderPackListing:publishTitle")
-        }), (0, mb.jsx)(Sb.ShaderPackPublishForm, {
+          children: xx("shaderPackListing:publishTitle")
+        }), (0, zx.jsx)(bx.ShaderPackPublishForm, {
           existing: null,
-          onPublished: bb => {
-            Lb((0, fb.Y)(bb.packId), {
+          onPublished: xx => {
+            px((0, fx.bb)(xx.packId), {
               replace: !0
             })
           }
@@ -599,4 +599,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

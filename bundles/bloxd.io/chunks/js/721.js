@@ -1,29 +1,29 @@
 export const id = 721;
 export const ids = [721];
 export const modules = {
-  68157: (bb, Lb, Qb) => {
-    function Yb(bb, Lb) {
-      for (const Qb of bb._frameGraph._tasks)
-        if (Qb?._config && Qb._colorAttachment && (Qb._config.rt === Lb.scRT || Qb._config.rst === Lb.scRT)) return Qb
+  67724: (xx, px, gx) => {
+    function Zx(xx, px) {
+      for (const gx of xx._frameGraph._tasks)
+        if (gx?._config && gx._colorAttachment && (gx._config.rt === px.scRT || gx._config.rst === px.scRT)) return gx
     }
 
-    function Vb(bb, Lb) {
-      const Qb = bb._renderingContexts[bb._renderingContexts.length - 1];
-      if (!Qb?._frameGraph) return;
-      const Vb = Yb(Lb, bb);
-      if (!Vb) return;
-      if (1 === bb.msaaSamples) return void(Vb._config.clr = !1);
-      const Hb = Vb.enabled;
-      Vb._config.clr = !0, Vb.enabled = !1, Lb._beforeRender.unshift((() => {
-        const Lb = Yb(Qb, bb),
-          Sb = Lb?._config.rst === bb.scRT && Lb._config.rt._colorView;
-        Vb.enabled = !!Sb && Hb, Vb._config.clr = !Sb, Sb && (Vb._colorAttachment.view = Sb)
+    function Px(xx, px) {
+      const gx = xx._renderingContexts[xx._renderingContexts.length - 1];
+      if (!gx?._frameGraph) return;
+      const Px = Zx(px, xx);
+      if (!Px) return;
+      if (1 === xx.msaaSamples) return void(Px._config.clr = !1);
+      const Ux = Px.enabled;
+      Px._config.clr = !0, Px.enabled = !1, px._beforeRender.unshift((() => {
+        const px = Zx(gx, xx),
+          bx = px?._config.rst === xx.scRT && px._config.rt._colorView;
+        Px.enabled = !!bx && Ux, Px._config.clr = !bx, bx && (Px._colorAttachment.view = bx)
       }))
     }
-    Qb.r(Lb), Qb.d(Lb, {
-      configureSwapchainOverlayScene: () => Vb
+    gx.r(px), gx.d(px, {
+      configureSwapchainOverlayScene: () => Px
     })
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

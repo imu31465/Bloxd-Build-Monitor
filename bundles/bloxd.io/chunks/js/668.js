@@ -1,467 +1,467 @@
 export const id = 668;
 export const ids = [668];
 export const modules = {
-  57415: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      _ENVTextureLoader: () => gb
+  57215: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      _ENVTextureLoader: () => Lx
     });
-    var Yb = Qb(44115),
-      Vb = Qb(40628),
-      Hb = Qb(40659),
-      Sb = Qb(44178),
-      rb = Qb(44007),
-      fb = Qb(44180),
-      mb = (Qb(44283), Qb(57417)),
-      Ab = Qb(42366),
-      Fb = (Qb(57424), Qb(57446), Qb(44258));
-    const wb = "image/png",
-      Xb = [134, 22, 135, 150, 246, 214, 150, 54];
+    var Zx = gx(44051),
+      Px = gx(40666),
+      Ux = gx(40700),
+      bx = gx(44107),
+      Fx = gx(43959),
+      fx = gx(44114),
+      zx = (gx(44208), gx(57221)),
+      kx = gx(42401),
+      sx = (gx(57239), gx(57260), gx(44181));
+    const ax = "image/png",
+      wx = [134, 22, 135, 150, 246, 214, 150, 54];
 
-    function Gb(bb) {
-      const Lb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
-      let Qb = 0;
-      for (let Sb = 0; Sb < Xb.length; Sb++)
-        if (Lb.getUint8(Qb++) !== Xb[Sb]) return Ab.d.Error("Not a babylon environment map"), null;
-      let Yb, Vb = "";
-      for (; Yb = Lb.getUint8(Qb++);) Vb += String.fromCharCode(Yb);
-      let Hb = JSON.parse(Vb);
-      return Hb = Tb(Hb), Hb.binaryDataPosition = Qb, Hb.specular && (Hb.specular.lodGenerationScale = Hb.specular.lodGenerationScale || .8), Hb
+    function Nx(xx) {
+      const px = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
+      let gx = 0;
+      for (let bx = 0; bx < wx.length; bx++)
+        if (px.getUint8(gx++) !== wx[bx]) return kx.c.Error("Not a babylon environment map"), null;
+      let Zx, Px = "";
+      for (; Zx = px.getUint8(gx++);) Px += String.fromCharCode(Zx);
+      let Ux = JSON.parse(Px);
+      return Ux = lx(Ux), Ux.binaryDataPosition = gx, Ux.specular && (Ux.specular.lodGenerationScale = Ux.specular.lodGenerationScale || .8), Ux
     }
 
-    function Tb(bb) {
-      if (bb.version > 2) throw new Error(`Unsupported babylon environment map version "${bb.version}". Latest supported version is "2".`);
-      return 2 === bb.version ? bb : bb = {
-        ...bb,
+    function lx(xx) {
+      if (xx.version > 2) throw new Error(`Unsupported babylon environment map version "${xx.version}". Latest supported version is "2".`);
+      return 2 === xx.version ? xx : xx = {
+        ...xx,
         version: 2,
-        imageType: wb
+        imageType: ax
       }
     }
 
-    function kb(bb, Lb) {
-      const Qb = (Lb = Tb(Lb)).specular;
-      let Yb = Math.log2(Lb.width);
-      if (Yb = Math.round(Yb) + 1, Qb.mipmaps.length !== 6 * Yb) throw new Error(`Unsupported specular mipmaps number "${Qb.mipmaps.length}"`);
-      const Vb = new Array(Yb);
-      for (let Hb = 0; Hb < Yb; Hb++) {
-        Vb[Hb] = new Array(6);
-        for (let Yb = 0; Yb < 6; Yb++) {
-          const Sb = Qb.mipmaps[6 * Hb + Yb];
-          Vb[Hb][Yb] = new Uint8Array(bb.buffer, bb.byteOffset + Lb.binaryDataPosition + Sb.position, Sb.length)
+    function Ix(xx, px) {
+      const gx = (px = lx(px)).specular;
+      let Zx = Math.log2(px.width);
+      if (Zx = Math.round(Zx) + 1, gx.mipmaps.length !== 6 * Zx) throw new Error(`Unsupported specular mipmaps number "${gx.mipmaps.length}"`);
+      const Px = new Array(Zx);
+      for (let Ux = 0; Ux < Zx; Ux++) {
+        Px[Ux] = new Array(6);
+        for (let Zx = 0; Zx < 6; Zx++) {
+          const bx = gx.mipmaps[6 * Ux + Zx];
+          Px[Ux][Zx] = new Uint8Array(xx.buffer, xx.byteOffset + px.binaryDataPosition + bx.position, bx.length)
         }
       }
-      return Vb
+      return Px
     }
 
-    function ib(bb, Lb) {
-      Lb = Tb(Lb);
-      const Qb = new Array(6),
-        Yb = Lb.irradiance?.irradianceTexture;
-      if (Yb) {
-        if (6 !== Yb.faces.length) throw new Error(`Incorrect irradiance texture faces number "${Yb.faces.length}"`);
-        for (let Vb = 0; Vb < 6; Vb++) {
-          const Hb = Yb.faces[Vb];
-          Qb[Vb] = new Uint8Array(bb.buffer, bb.byteOffset + Lb.binaryDataPosition + Hb.position, Hb.length)
+    function cx(xx, px) {
+      px = lx(px);
+      const gx = new Array(6),
+        Zx = px.irradiance?.irradianceTexture;
+      if (Zx) {
+        if (6 !== Zx.faces.length) throw new Error(`Incorrect irradiance texture faces number "${Zx.faces.length}"`);
+        for (let Px = 0; Px < 6; Px++) {
+          const Ux = Zx.faces[Px];
+          gx[Px] = new Uint8Array(xx.buffer, xx.byteOffset + px.binaryDataPosition + Ux.position, Ux.length)
         }
       }
-      return Qb
+      return gx
     }
 
-    function ab(bb, Lb, Qb) {
-      const Yb = (Qb = Tb(Qb)).specular;
-      if (!Yb) return Promise.resolve([]);
-      bb._lodGenerationScale = Yb.lodGenerationScale;
-      const Hb = [],
-        Sb = kb(Lb, Qb);
-      Hb.push(Nb(bb, Sb, Qb.imageType));
-      const rb = Qb.irradiance?.irradianceTexture;
-      if (rb) {
-        const Yb = ib(Lb, Qb);
-        let Sb = null;
-        Qb.irradiance?.irradianceTexture?.dominantDirection && (Sb = Vb.l.FromArray(Qb.irradiance.irradianceTexture.dominantDirection)), Hb.push(sb(bb, Yb, rb.size, Qb.imageType, Sb))
+    function vx(xx, px, gx) {
+      const Zx = (gx = lx(gx)).specular;
+      if (!Zx) return Promise.resolve([]);
+      xx._lodGenerationScale = Zx.lodGenerationScale;
+      const Ux = [],
+        bx = Ix(px, gx);
+      Ux.push(Yx(xx, bx, gx.imageType));
+      const Fx = gx.irradiance?.irradianceTexture;
+      if (Fx) {
+        const Zx = cx(px, gx);
+        let bx = null;
+        gx.irradiance?.irradianceTexture?.dominantDirection && (bx = Px.o.FromArray(gx.irradiance.irradianceTexture.dominantDirection)), Ux.push(qx(xx, Zx, Fx.size, gx.imageType, bx))
       }
-      return Promise.all(Hb)
+      return Promise.all(Ux)
     }
-    async function lb(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab) {
-      return await new Promise(((Fb, wb) => {
-        if (Qb) {
-          const Qb = Lb.createTexture(null, !0, !0, null, 1, null, (bb => {
-            wb(bb)
-          }), bb);
-          Yb?.onEffectCreatedObservable.addOnce((rb => {
-            rb.executeWhenCompiled((() => {
-              Yb.externalTextureSamplerBinding = !0, Yb.onApply = Yb => {
-                Yb._bindTexture("textureSampler", Qb), Yb.setFloat2("scale", 1, Lb._features.needsInvertingBitmap && bb instanceof ImageBitmap ? -1 : 1)
-              }, Lb.scenes.length && (Lb.scenes[0].postProcessManager.directRender([Yb], mb, !0, Hb, Sb), Lb.restoreDefaultFramebuffer(), Qb.dispose(), URL.revokeObjectURL(Vb), Fb())
+    async function dx(xx, px, gx, Zx, Px, Ux, bx, Fx, fx, zx, kx) {
+      return await new Promise(((sx, ax) => {
+        if (gx) {
+          const gx = px.createTexture(null, !0, !0, null, 1, null, (xx => {
+            ax(xx)
+          }), xx);
+          Zx?.onEffectCreatedObservable.addOnce((Fx => {
+            Fx.executeWhenCompiled((() => {
+              Zx.externalTextureSamplerBinding = !0, Zx.onApply = Zx => {
+                Zx._bindTexture("textureSampler", gx), Zx.setFloat2("scale", 1, px._features.needsInvertingBitmap && xx instanceof ImageBitmap ? -1 : 1)
+              }, px.scenes.length && (px.scenes[0].postProcessManager.directRender([Zx], zx, !0, Ux, bx), px.restoreDefaultFramebuffer(), gx.dispose(), URL.revokeObjectURL(Px), sx())
             }))
           }))
         } else {
-          if (Lb._uploadImageToTexture(Ab, bb, Hb, Sb), rb) {
-            const Qb = fb[Sb];
-            Qb && Lb._uploadImageToTexture(Qb._texture, bb, Hb, 0)
+          if (px._uploadImageToTexture(kx, xx, Ux, bx), Fx) {
+            const gx = fx[bx];
+            gx && px._uploadImageToTexture(gx._texture, xx, Ux, 0)
           }
-          Fb()
+          sx()
         }
       }))
     }
-    async function Nb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wb;
-      const Yb = bb.MG();
-      bb.format = 5, bb.type = 0, bb.generateMipMaps = !0, bb._cachedAnisotropicFilteringLevel = null, Yb.updateTextureSamplingMode(3, bb), await xb(bb, Lb, !0, Qb), bb.isReady = !0
+    async function Yx(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ax;
+      const Zx = xx.uN();
+      xx.format = 5, xx.type = 0, xx.generateMipMaps = !0, xx._cachedAnisotropicFilteringLevel = null, Zx.updateTextureSamplingMode(3, xx), await hx(xx, px, !0, gx), xx.isReady = !0
     }
-    async function sb(bb, Lb, Qb) {
-      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : wb,
-        Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const Hb = bb.MG(),
-        Sb = new rb.e(Hb, 5),
-        mb = new fb.e(Hb, Sb);
-      bb._irradianceTexture = mb, mb._dominantDirection = Vb, Sb.isCube = !0, Sb.format = 5, Sb.type = 0, Sb.generateMipMaps = !0, Sb._cachedAnisotropicFilteringLevel = null, Sb.generateMipMaps = !0, Sb.width = Qb, Sb.height = Qb, Hb.updateTextureSamplingMode(3, Sb), await xb(Sb, [Lb], !1, Yb), Hb.generateMipMapsForCubemap(Sb), Sb.isReady = !0
+    async function qx(xx, px, gx) {
+      let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ax,
+        Px = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const Ux = xx.uN(),
+        bx = new Fx.d(Ux, 5),
+        zx = new fx.d(Ux, bx);
+      xx._irradianceTexture = zx, zx._dominantDirection = Px, bx.isCube = !0, bx.format = 5, bx.type = 0, bx.generateMipMaps = !0, bx._cachedAnisotropicFilteringLevel = null, bx.generateMipMaps = !0, bx.width = gx, bx.height = gx, Ux.updateTextureSamplingMode(3, bx), await hx(bx, [px], !1, Zx), Ux.generateMipMapsForCubemap(bx), bx.isReady = !0
     }
-    async function xb(bb, Lb, Vb) {
-      let Sb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : wb;
-      if (!(0, Yb.i)(bb.width)) throw new Error("Texture size must be a power of two");
-      const Ab = (0, Hb.ILog2)(bb.width) + 1,
-        Xb = bb.MG();
-      let Gb = !1,
-        Tb = !1,
-        kb = null,
-        ib = null,
-        ab = null;
-      const Nb = Xb.getCaps();
-      Nb.textureLOD ? Xb._features.supportRenderAndCopyToLodForFloatTextures ? Nb.textureHalfFloatRender && Nb.textureHalfFloatLinearFiltering ? (Gb = !0, bb.type = 2) : Nb.textureFloatRender && Nb.textureFloatLinearFiltering && (Gb = !0, bb.type = 1) : Gb = !1 : (Gb = !1, Tb = Vb);
-      let sb = 0;
-      if (Gb) Xb.isWebGPU ? (sb = 1, await Qb.e(702).then((() => Qb(68174)))) : await Qb.e(684).then((() => Qb(68183))), kb = new mb.d("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, Xb, !1, void 0, bb.type, void 0, null, !1, void 0, sb), bb._isRGBD = !1, bb.invertY = !1, ib = Xb.createRenderTargetCubeTexture(bb.width, {
+    async function hx(xx, px, Px) {
+      let bx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ax;
+      if (!(0, Zx.h)(xx.width)) throw new Error("Texture size must be a power of two");
+      const kx = (0, Ux.ILog2)(xx.width) + 1,
+        wx = xx.uN();
+      let Nx = !1,
+        lx = !1,
+        Ix = null,
+        cx = null,
+        vx = null;
+      const Yx = wx.getCaps();
+      Yx.textureLOD ? wx._features.supportRenderAndCopyToLodForFloatTextures ? Yx.textureHalfFloatRender && Yx.textureHalfFloatLinearFiltering ? (Nx = !0, xx.type = 2) : Yx.textureFloatRender && Yx.textureFloatLinearFiltering && (Nx = !0, xx.type = 1) : Nx = !1 : (Nx = !1, lx = Px);
+      let qx = 0;
+      if (Nx) wx.isWebGPU ? (qx = 1, await gx.e(702).then((() => gx(67745)))) : await gx.e(684).then((() => gx(67747))), Ix = new zx.e("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, wx, !1, void 0, xx.type, void 0, null, !1, void 0, qx), xx._isRGBD = !1, xx.invertY = !1, cx = wx.createRenderTargetCubeTexture(xx.width, {
         generateDepthBuffer: !1,
         generateMipMaps: !0,
         generateStencilBuffer: !1,
         samplingMode: 3,
-        type: bb.type,
+        type: xx.type,
         format: 5
       });
-      else if (bb._isRGBD = !0, bb.invertY = !0, Tb) {
-        const Lb = 3;
-        ab = {};
-        const Qb = bb._lodGenerationScale,
-          Yb = bb._lodGenerationOffset;
-        for (let Vb = 0; Vb < Lb; Vb++) {
-          const Hb = (Ab - 1) * Qb + Yb,
-            Sb = Yb + (Hb - Yb) * (1 - Vb / (Lb - 1)),
-            mb = Math.round(Math.min(Math.max(Sb, 0), Hb)),
-            Fb = new rb.e(Xb, 2);
-          Fb.isCube = !0, Fb.invertY = !0, Fb.generateMipMaps = !1, Xb.updateTextureSamplingMode(2, Fb);
-          const wb = new fb.e(null);
-          switch (wb._isCube = !0, wb._texture = Fb, ab[mb] = wb, Vb) {
+      else if (xx._isRGBD = !0, xx.invertY = !0, lx) {
+        const px = 3;
+        vx = {};
+        const gx = xx._lodGenerationScale,
+          Zx = xx._lodGenerationOffset;
+        for (let Px = 0; Px < px; Px++) {
+          const Ux = (kx - 1) * gx + Zx,
+            bx = Zx + (Ux - Zx) * (1 - Px / (px - 1)),
+            zx = Math.round(Math.min(Math.max(bx, 0), Ux)),
+            sx = new Fx.d(wx, 2);
+          sx.isCube = !0, sx.invertY = !0, sx.generateMipMaps = !1, wx.updateTextureSamplingMode(2, sx);
+          const ax = new fx.d(null);
+          switch (ax._isCube = !0, ax._texture = sx, vx[zx] = ax, Px) {
             case 0:
-              bb._lodTextureLow = wb;
+              xx._lodTextureLow = ax;
               break;
             case 1:
-              bb._lodTextureMid = wb;
+              xx._lodTextureMid = ax;
               break;
             case 2:
-              bb._lodTextureHigh = wb
+              xx._lodTextureHigh = ax
           }
         }
       }
-      const xb = [];
-      for (let Qb = 0; Qb < Lb.length; Qb++)
-        for (let Yb = 0; Yb < 6; Yb++) {
-          const Vb = Lb[Qb][Yb],
-            Hb = (0, Fb.l)(Vb),
-            rb = new Blob([Hb], {
-              type: Sb
+      const hx = [];
+      for (let gx = 0; gx < px.length; gx++)
+        for (let Zx = 0; Zx < 6; Zx++) {
+          const Px = px[gx][Zx],
+            Ux = (0, sx.k)(Px),
+            Fx = new Blob([Ux], {
+              type: bx
             }),
-            fb = URL.createObjectURL(rb);
-          let mb;
-          if (Xb._features.forceBitmapOverHTMLImageElement) mb = Xb.createImageBitmap(rb, {
+            fx = URL.createObjectURL(Fx);
+          let zx;
+          if (wx._features.forceBitmapOverHTMLImageElement) zx = wx.createImageBitmap(Fx, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
-          }).then((async Lb => await lb(Lb, Xb, Gb, kb, fb, Yb, Qb, Tb, ab, ib, bb)));
+          }).then((async px => await dx(px, wx, Nx, Ix, fx, Zx, gx, lx, vx, cx, xx)));
           else {
-            const Lb = new Image;
-            Lb.src = fb, mb = new Promise(((Vb, Hb) => {
-              Lb.onload = () => {
-                lb(Lb, Xb, Gb, kb, fb, Yb, Qb, Tb, ab, ib, bb).then((() => Vb())).catch((bb => {
-                  Hb(bb)
+            const px = new Image;
+            px.src = fx, zx = new Promise(((Px, Ux) => {
+              px.onload = () => {
+                dx(px, wx, Nx, Ix, fx, Zx, gx, lx, vx, cx, xx).then((() => Px())).catch((xx => {
+                  Ux(xx)
                 }))
-              }, Lb.onerror = bb => {
-                Hb(bb)
+              }, px.onerror = xx => {
+                Ux(xx)
               }
             }))
           }
-          xb.push(mb)
+          hx.push(zx)
         }
-      if (await Promise.all(xb), Lb.length < Ab) {
-        let Qb;
-        const Yb = Math.pow(2, Ab - 1 - Lb.length),
-          Vb = Yb * Yb * 4;
-        switch (bb.type) {
+      if (await Promise.all(hx), px.length < kx) {
+        let gx;
+        const Zx = Math.pow(2, kx - 1 - px.length),
+          Px = Zx * Zx * 4;
+        switch (xx.type) {
           case 0:
-            Qb = new Uint8Array(Vb);
+            gx = new Uint8Array(Px);
             break;
           case 2:
-            Qb = new Uint16Array(Vb);
+            gx = new Uint16Array(Px);
             break;
           case 1:
-            Qb = new Float32Array(Vb)
+            gx = new Float32Array(Px)
         }
-        for (let Hb = Lb.length; Hb < Ab; Hb++)
-          for (let Lb = 0; Lb < 6; Lb++) Xb._uploadArrayBufferViewToTexture(ib?.texture || bb, Qb, Lb, Hb)
+        for (let Ux = px.length; Ux < kx; Ux++)
+          for (let px = 0; px < 6; px++) wx._uploadArrayBufferViewToTexture(cx?.texture || xx, gx, px, Ux)
       }
-      if (ib) {
-        const Lb = bb._irradianceTexture;
-        bb._irradianceTexture = null, Xb._releaseTexture(bb), ib._swapAndDie(bb), bb._irradianceTexture = Lb
+      if (cx) {
+        const px = xx._irradianceTexture;
+        xx._irradianceTexture = null, wx._releaseTexture(xx), cx._swapAndDie(xx), xx._irradianceTexture = px
       }
-      kb && kb.dispose(), Tb && (bb._lodTextureHigh && bb._lodTextureHigh._texture && (bb._lodTextureHigh._texture.isReady = !0), bb._lodTextureMid && bb._lodTextureMid._texture && (bb._lodTextureMid._texture.isReady = !0), bb._lodTextureLow && bb._lodTextureLow._texture && (bb._lodTextureLow._texture.isReady = !0))
+      Ix && Ix.dispose(), lx && (xx._lodTextureHigh && xx._lodTextureHigh._texture && (xx._lodTextureHigh._texture.isReady = !0), xx._lodTextureMid && xx._lodTextureMid._texture && (xx._lodTextureMid._texture.isReady = !0), xx._lodTextureLow && xx._lodTextureLow._texture && (xx._lodTextureLow._texture.isReady = !0))
     }
 
-    function zb(bb, Lb) {
-      const Qb = (Lb = Tb(Lb)).irradiance;
-      if (!Qb) return;
-      const Yb = new Sb.h;
-      Vb.l.FromArrayToRef(Qb.x, 0, Yb.x), Vb.l.FromArrayToRef(Qb.y, 0, Yb.y), Vb.l.FromArrayToRef(Qb.z, 0, Yb.z), Vb.l.FromArrayToRef(Qb.xx, 0, Yb.xx), Vb.l.FromArrayToRef(Qb.yy, 0, Yb.yy), Vb.l.FromArrayToRef(Qb.zz, 0, Yb.zz), Vb.l.FromArrayToRef(Qb.yz, 0, Yb.yz), Vb.l.FromArrayToRef(Qb.zx, 0, Yb.zx), Vb.l.FromArrayToRef(Qb.xy, 0, Yb.xy), bb._sphericalPolynomial = Yb
+    function nx(xx, px) {
+      const gx = (px = lx(px)).irradiance;
+      if (!gx) return;
+      const Zx = new bx.c;
+      Px.o.FromArrayToRef(gx.x, 0, Zx.x), Px.o.FromArrayToRef(gx.y, 0, Zx.y), Px.o.FromArrayToRef(gx.z, 0, Zx.z), Px.o.FromArrayToRef(gx.xx, 0, Zx.xx), Px.o.FromArrayToRef(gx.yy, 0, Zx.yy), Px.o.FromArrayToRef(gx.zz, 0, Zx.zz), Px.o.FromArrayToRef(gx.yz, 0, Zx.yz), Px.o.FromArrayToRef(gx.zx, 0, Zx.zx), Px.o.FromArrayToRef(gx.xy, 0, Zx.xy), xx._sphericalPolynomial = Zx
     }
-    var Pb = Qb(57452);
-    class gb {
+    var ox = gx(57266);
+    class Lx {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(bb, Lb, Qb, Yb, Vb) {
-        if (Array.isArray(bb)) return;
-        const Hb = Gb(bb);
-        if (Hb) {
-          Lb.width = Hb.width, Lb.height = Hb.width;
+      loadCubeData(xx, px, gx, Zx, Px) {
+        if (Array.isArray(xx)) return;
+        const Ux = Nx(xx);
+        if (Ux) {
+          px.width = Ux.width, px.height = Ux.width;
           try {
-            (0, Pb.e)(), zb(Lb, Hb), ab(Lb, bb, Hb).then((() => {
-              Lb.isReady = !0, Lb.onLoadedObservable.notifyObservers(Lb), Lb.onLoadedObservable.clear(), Yb && Yb()
-            }), (bb => {
-              Vb?.("Can not upload environment levels", bb)
+            (0, ox.d)(), nx(px, Ux), vx(px, xx, Ux).then((() => {
+              px.isReady = !0, px.onLoadedObservable.notifyObservers(px), px.onLoadedObservable.clear(), Zx && Zx()
+            }), (xx => {
+              Px?.("Can not upload environment levels", xx)
             }))
-          } catch (Sb) {
-            Vb?.("Can not upload environment file", Sb)
+          } catch (bx) {
+            Px?.("Can not upload environment file", bx)
           }
-        } else Vb && Vb("Can not parse the environment file", null)
+        } else Px && Px("Can not parse the environment file", null)
       }
       loadData() {
         throw ".env not supported in 2d."
       }
     }
   },
-  57452: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Sb
+  57266: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx
     });
-    var Yb = Qb(57397),
-      Vb = Qb(44180);
-    let Hb = !1;
+    var Zx = gx(57191),
+      Px = gx(44114);
+    let Ux = !1;
 
-    function Sb() {
-      Hb || (Hb = !0, Vb.e.prototype._sphericalPolynomialTargetSize = 0, Vb.e.prototype.forceSphericalPolynomialsRecompute = function() {
+    function bx() {
+      Ux || (Ux = !0, Px.d.prototype._sphericalPolynomialTargetSize = 0, Px.d.prototype.forceSphericalPolynomialsRecompute = function() {
         this._texture && (this._texture._sphericalPolynomial = null, this._texture._sphericalPolynomialPromise = null, this._texture._sphericalPolynomialComputed = !1)
-      }, Object.defineProperty(Vb.e.prototype, "sphericalPolynomial", {
+      }, Object.defineProperty(Px.d.prototype, "sphericalPolynomial", {
         get: function() {
           if (this._texture) {
             if (this._texture._sphericalPolynomial || this._texture._sphericalPolynomialComputed) return this._texture._sphericalPolynomial;
-            if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = Yb.b.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((bb => {
-              this._texture._sphericalPolynomial = bb, this._texture._sphericalPolynomialComputed = !0
+            if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = Zx.e.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((xx => {
+              this._texture._sphericalPolynomial = xx, this._texture._sphericalPolynomialComputed = !0
             }))), null
           }
           return null
         },
-        set: function(bb) {
-          this._texture && (this._texture._sphericalPolynomial = bb)
+        set: function(xx) {
+          this._texture && (this._texture._sphericalPolynomial = xx)
         },
         enumerable: !0,
         configurable: !0
       }))
     }
   },
-  57397: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => mb
+  57191: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => zx
     });
-    var Yb = Qb(40628),
-      Vb = Qb(40659),
-      Hb = Qb(44178),
-      Sb = Qb(40630),
-      rb = Qb(40749);
-    class fb {
-      constructor(bb, Lb, Qb, Yb) {
-        this.name = bb, this.worldAxisForNormal = Lb, this.worldAxisForFileX = Qb, this.worldAxisForFileY = Yb
+    var Zx = gx(40666),
+      Px = gx(40700),
+      Ux = gx(44107),
+      bx = gx(40670),
+      Fx = gx(40779);
+    class fx {
+      constructor(xx, px, gx, Zx) {
+        this.name = xx, this.worldAxisForNormal = px, this.worldAxisForFileX = gx, this.worldAxisForFileY = Zx
       }
     }
-    class mb {
-      static _NearestPow2Floor(bb) {
-        return bb <= 1 ? 1 : 1 << Math.floor(Math.log2(bb))
+    class zx {
+      static _NearestPow2Floor(xx) {
+        return xx <= 1 ? 1 : 1 << Math.floor(Math.log2(xx))
       }
-      static ConvertCubeMapTextureToSphericalPolynomial(bb) {
-        if (!bb.isCube) return null;
-        bb.N_()?.MG().flushFramebuffer();
-        const Lb = bb.getSize().width,
-          Qb = bb._sphericalPolynomialTargetSize,
-          Yb = Qb > 0 ? this._NearestPow2Floor(Qb) : 0,
-          Vb = !bb.noMipmap && !0 === bb._texture?.generateMipMaps,
-          Hb = Yb > 0 && Yb < Lb && Vb,
-          Sb = Hb ? Math.max(0, Math.round(Math.log2(Lb / Yb))) : 0,
-          rb = Hb ? Math.max(1, Math.floor(Lb / Math.pow(2, Sb))) : Lb,
-          fb = bb.readPixels(0, Sb, void 0, !1),
-          mb = bb.readPixels(1, Sb, void 0, !1);
-        let Ab, Fb;
-        bb.isRenderTarget ? (Ab = bb.readPixels(3, Sb, void 0, !1), Fb = bb.readPixels(2, Sb, void 0, !1)) : (Ab = bb.readPixels(2, Sb, void 0, !1), Fb = bb.readPixels(3, Sb, void 0, !1));
-        const wb = bb.readPixels(4, Sb, void 0, !1),
-          Xb = bb.readPixels(5, Sb, void 0, !1),
-          Gb = bb.gammaSpace,
-          Tb = Yb > 0 && Yb < Lb && !Hb;
-        return new Promise((bb => {
-          Promise.all([mb, fb, Ab, Fb, wb, Xb]).then((Qb => {
-            let [Vb, Hb, Sb, fb, mb, Ab] = Qb, Fb = rb;
-            if (Tb) {
-              const bb = 4;
-              Vb = this._DownsampleFace(Vb, Lb, Yb, bb), Hb = this._DownsampleFace(Hb, Lb, Yb, bb), Sb = this._DownsampleFace(Sb, Lb, Yb, bb), fb = this._DownsampleFace(fb, Lb, Yb, bb), mb = this._DownsampleFace(mb, Lb, Yb, bb), Ab = this._DownsampleFace(Ab, Lb, Yb, bb), Fb = Yb
+      static ConvertCubeMapTextureToSphericalPolynomial(xx) {
+        if (!xx.isCube) return null;
+        xx.pG()?.uN().flushFramebuffer();
+        const px = xx.getSize().width,
+          gx = xx._sphericalPolynomialTargetSize,
+          Zx = gx > 0 ? this._NearestPow2Floor(gx) : 0,
+          Px = !xx.noMipmap && !0 === xx._texture?.generateMipMaps,
+          Ux = Zx > 0 && Zx < px && Px,
+          bx = Ux ? Math.max(0, Math.round(Math.log2(px / Zx))) : 0,
+          Fx = Ux ? Math.max(1, Math.floor(px / Math.pow(2, bx))) : px,
+          fx = xx.readPixels(0, bx, void 0, !1),
+          zx = xx.readPixels(1, bx, void 0, !1);
+        let kx, sx;
+        xx.isRenderTarget ? (kx = xx.readPixels(3, bx, void 0, !1), sx = xx.readPixels(2, bx, void 0, !1)) : (kx = xx.readPixels(2, bx, void 0, !1), sx = xx.readPixels(3, bx, void 0, !1));
+        const ax = xx.readPixels(4, bx, void 0, !1),
+          wx = xx.readPixels(5, bx, void 0, !1),
+          Nx = xx.gammaSpace,
+          lx = Zx > 0 && Zx < px && !Ux;
+        return new Promise((xx => {
+          Promise.all([zx, fx, kx, sx, ax, wx]).then((gx => {
+            let [Px, Ux, bx, fx, zx, kx] = gx, sx = Fx;
+            if (lx) {
+              const xx = 4;
+              Px = this._DownsampleFace(Px, px, Zx, xx), Ux = this._DownsampleFace(Ux, px, Zx, xx), bx = this._DownsampleFace(bx, px, Zx, xx), fx = this._DownsampleFace(fx, px, Zx, xx), zx = this._DownsampleFace(zx, px, Zx, xx), kx = this._DownsampleFace(kx, px, Zx, xx), sx = Zx
             }
-            const wb = {
-              size: Fb,
-              right: Hb,
-              left: Vb,
-              up: Sb,
-              down: fb,
-              front: mb,
-              back: Ab,
+            const ax = {
+              size: sx,
+              right: Ux,
+              left: Px,
+              up: bx,
+              down: fx,
+              front: zx,
+              back: kx,
               format: 5,
-              type: Vb instanceof Float32Array ? 1 : 0,
-              gammaSpace: Gb
+              type: Px instanceof Float32Array ? 1 : 0,
+              gammaSpace: Nx
             };
-            bb(this.ConvertCubeMapToSphericalPolynomial(wb))
+            xx(this.ConvertCubeMapToSphericalPolynomial(ax))
           }))
         }))
       }
-      static _AreaElement(bb, Lb) {
-        return Math.atan2(bb * Lb, Math.sqrt(bb * bb + Lb * Lb + 1))
+      static _AreaElement(xx, px) {
+        return Math.atan2(xx * px, Math.sqrt(xx * xx + px * px + 1))
       }
-      static _DownsampleFace(bb, Lb, Qb, Yb) {
-        const Vb = bb instanceof Float32Array ? bb : Float32Array.from(bb),
-          Hb = Qb * Qb * Yb,
-          Sb = new Float32Array(Hb),
-          rb = Lb / Qb,
-          fb = 1 / (rb * rb);
-        for (let Ab = 0; Ab < Qb; Ab++) {
-          const bb = Math.floor(Ab * rb),
-            Hb = Math.floor((Ab + 1) * rb);
-          for (let mb = 0; mb < Qb; mb++) {
-            const Fb = Math.floor(mb * rb),
-              wb = Math.floor((mb + 1) * rb),
-              Xb = (Ab * Qb + mb) * Yb;
-            for (let Qb = 0; Qb < Yb; Qb++) {
-              let rb = 0;
-              for (let Sb = bb; Sb < Hb; Sb++)
-                for (let bb = Fb; bb < wb; bb++) rb += Vb[(Sb * Lb + bb) * Yb + Qb];
-              Sb[Xb + Qb] = rb * fb
+      static _DownsampleFace(xx, px, gx, Zx) {
+        const Px = xx instanceof Float32Array ? xx : Float32Array.from(xx),
+          Ux = gx * gx * Zx,
+          bx = new Float32Array(Ux),
+          Fx = px / gx,
+          fx = 1 / (Fx * Fx);
+        for (let kx = 0; kx < gx; kx++) {
+          const xx = Math.floor(kx * Fx),
+            Ux = Math.floor((kx + 1) * Fx);
+          for (let zx = 0; zx < gx; zx++) {
+            const sx = Math.floor(zx * Fx),
+              ax = Math.floor((zx + 1) * Fx),
+              wx = (kx * gx + zx) * Zx;
+            for (let gx = 0; gx < Zx; gx++) {
+              let Fx = 0;
+              for (let bx = xx; bx < Ux; bx++)
+                for (let xx = sx; xx < ax; xx++) Fx += Px[(bx * px + xx) * Zx + gx];
+              bx[wx + gx] = Fx * fx
             }
           }
         }
-        if (bb instanceof Float32Array) return Sb;
-        const mb = new(0, bb.constructor)(Hb);
-        for (let Ab = 0; Ab < Hb; Ab++) mb[Ab] = Sb[Ab] + .5 | 0;
-        return mb
+        if (xx instanceof Float32Array) return bx;
+        const zx = new(0, xx.constructor)(Ux);
+        for (let kx = 0; kx < Ux; kx++) zx[kx] = bx[kx] + .5 | 0;
+        return zx
       }
-      static ConvertCubeMapToSphericalPolynomial(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const Qb = Lb > 0 ? this._NearestPow2Floor(Lb) : 0;
-        if (Qb > 0 && bb.size > Qb) {
-          const Lb = 5 === bb.format ? 4 : 3,
-            Yb = ["right", "left", "up", "down", "front", "back"],
-            Vb = {};
-          for (const Hb of Yb) Vb[Hb] = this._DownsampleFace(bb[Hb], bb.size, Qb, Lb);
-          bb = {
-            ...bb,
-            ...Vb,
-            size: Qb
+      static ConvertCubeMapToSphericalPolynomial(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const gx = px > 0 ? this._NearestPow2Floor(px) : 0;
+        if (gx > 0 && xx.size > gx) {
+          const px = 5 === xx.format ? 4 : 3,
+            Zx = ["right", "left", "up", "down", "front", "back"],
+            Px = {};
+          for (const Ux of Zx) Px[Ux] = this._DownsampleFace(xx[Ux], xx.size, gx, px);
+          xx = {
+            ...xx,
+            ...Px,
+            size: gx
           }
         }
-        const Yb = new Hb.e;
-        let fb = 0;
-        const mb = 2 / bb.size,
-          Ab = mb,
-          Fb = .5 * mb,
-          wb = Fb - 1;
-        for (let Hb = 0; Hb < 6; Hb++) {
-          const Lb = this._FileFaces[Hb],
-            Qb = bb[Lb.name];
-          let Xb = wb;
-          const Gb = 5 === bb.format ? 4 : 3;
-          for (let Hb = 0; Hb < bb.size; Hb++) {
-            let Tb = wb;
-            for (let Ab = 0; Ab < bb.size; Ab++) {
-              const wb = Lb.worldAxisForFileX.scale(Tb).add(Lb.worldAxisForFileY.scale(Xb)).add(Lb.worldAxisForNormal);
-              wb.normalize();
-              const kb = this._AreaElement(Tb - Fb, Xb - Fb) - this._AreaElement(Tb - Fb, Xb + Fb) - this._AreaElement(Tb + Fb, Xb - Fb) + this._AreaElement(Tb + Fb, Xb + Fb);
-              let ib = Qb[Hb * bb.size * Gb + Ab * Gb + 0],
-                ab = Qb[Hb * bb.size * Gb + Ab * Gb + 1],
-                lb = Qb[Hb * bb.size * Gb + Ab * Gb + 2];
-              isNaN(ib) && (ib = 0), isNaN(ab) && (ab = 0), isNaN(lb) && (lb = 0), 0 === bb.type && (ib /= 255, ab /= 255, lb /= 255), bb.gammaSpace && (ib = Math.pow((0, Vb.Clamp)(ib), Sb.i), ab = Math.pow((0, Vb.Clamp)(ab), Sb.i), lb = Math.pow((0, Vb.Clamp)(lb), Sb.i));
-              const Nb = this.MAX_HDRI_VALUE;
+        const Zx = new Ux.b;
+        let fx = 0;
+        const zx = 2 / xx.size,
+          kx = zx,
+          sx = .5 * zx,
+          ax = sx - 1;
+        for (let Ux = 0; Ux < 6; Ux++) {
+          const px = this._FileFaces[Ux],
+            gx = xx[px.name];
+          let wx = ax;
+          const Nx = 5 === xx.format ? 4 : 3;
+          for (let Ux = 0; Ux < xx.size; Ux++) {
+            let lx = ax;
+            for (let kx = 0; kx < xx.size; kx++) {
+              const ax = px.worldAxisForFileX.scale(lx).add(px.worldAxisForFileY.scale(wx)).add(px.worldAxisForNormal);
+              ax.normalize();
+              const Ix = this._AreaElement(lx - sx, wx - sx) - this._AreaElement(lx - sx, wx + sx) - this._AreaElement(lx + sx, wx - sx) + this._AreaElement(lx + sx, wx + sx);
+              let cx = gx[Ux * xx.size * Nx + kx * Nx + 0],
+                vx = gx[Ux * xx.size * Nx + kx * Nx + 1],
+                dx = gx[Ux * xx.size * Nx + kx * Nx + 2];
+              isNaN(cx) && (cx = 0), isNaN(vx) && (vx = 0), isNaN(dx) && (dx = 0), 0 === xx.type && (cx /= 255, vx /= 255, dx /= 255), xx.gammaSpace && (cx = Math.pow((0, Px.Clamp)(cx), bx.i), vx = Math.pow((0, Px.Clamp)(vx), bx.i), dx = Math.pow((0, Px.Clamp)(dx), bx.i));
+              const Yx = this.MAX_HDRI_VALUE;
               if (this.PRESERVE_CLAMPED_COLORS) {
-                const bb = Math.max(ib, ab, lb);
-                if (bb > Nb) {
-                  const Lb = Nb / bb;
-                  ib *= Lb, ab *= Lb, lb *= Lb
+                const xx = Math.max(cx, vx, dx);
+                if (xx > Yx) {
+                  const px = Yx / xx;
+                  cx *= px, vx *= px, dx *= px
                 }
-              } else ib = (0, Vb.Clamp)(ib, 0, Nb), ab = (0, Vb.Clamp)(ab, 0, Nb), lb = (0, Vb.Clamp)(lb, 0, Nb);
-              const sb = new rb.c(ib, ab, lb);
-              Yb.addLight(wb, sb, kb), fb += kb, Tb += mb
+              } else cx = (0, Px.Clamp)(cx, 0, Yx), vx = (0, Px.Clamp)(vx, 0, Yx), dx = (0, Px.Clamp)(dx, 0, Yx);
+              const qx = new Fx.b(cx, vx, dx);
+              Zx.addLight(ax, qx, Ix), fx += Ix, lx += zx
             }
-            Xb += Ab
+            wx += kx
           }
         }
-        const Xb = 6 * (4 * Math.PI) / 6 / fb;
-        return Yb.scaleInPlace(Xb), Yb.convertIncidentRadianceToIrradiance(), Yb.convertIrradianceToLambertianRadiance(), Hb.h.FromHarmonics(Yb)
+        const wx = 6 * (4 * Math.PI) / 6 / fx;
+        return Zx.scaleInPlace(wx), Zx.convertIncidentRadianceToIrradiance(), Zx.convertIrradianceToLambertianRadiance(), Ux.c.FromHarmonics(Zx)
       }
     }
-    mb._FileFaces = [new fb("right", new Yb.l(1, 0, 0), new Yb.l(0, 0, -1), new Yb.l(0, -1, 0)), new fb("left", new Yb.l(-1, 0, 0), new Yb.l(0, 0, 1), new Yb.l(0, -1, 0)), new fb("up", new Yb.l(0, 1, 0), new Yb.l(1, 0, 0), new Yb.l(0, 0, 1)), new fb("down", new Yb.l(0, -1, 0), new Yb.l(1, 0, 0), new Yb.l(0, 0, -1)), new fb("front", new Yb.l(0, 0, 1), new Yb.l(1, 0, 0), new Yb.l(0, -1, 0)), new fb("back", new Yb.l(0, 0, -1), new Yb.l(-1, 0, 0), new Yb.l(0, -1, 0))], mb.MAX_HDRI_VALUE = 4096, mb.PRESERVE_CLAMPED_COLORS = !1
+    zx._FileFaces = [new fx("right", new Zx.o(1, 0, 0), new Zx.o(0, 0, -1), new Zx.o(0, -1, 0)), new fx("left", new Zx.o(-1, 0, 0), new Zx.o(0, 0, 1), new Zx.o(0, -1, 0)), new fx("up", new Zx.o(0, 1, 0), new Zx.o(1, 0, 0), new Zx.o(0, 0, 1)), new fx("down", new Zx.o(0, -1, 0), new Zx.o(1, 0, 0), new Zx.o(0, 0, -1)), new fx("front", new Zx.o(0, 0, 1), new Zx.o(1, 0, 0), new Zx.o(0, -1, 0)), new fx("back", new Zx.o(0, 0, -1), new Zx.o(-1, 0, 0), new Zx.o(0, -1, 0))], zx.MAX_HDRI_VALUE = 4096, zx.PRESERVE_CLAMPED_COLORS = !1
   },
-  57424: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Hb
+  57239: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Ux
     });
-    var Yb = Qb(57417),
-      Vb = Qb(57427);
-    class Hb {
-      static ExpandRGBDTexture(bb) {
-        const Lb = bb._texture;
-        if (!Lb || !bb.isRGBD) return;
-        const Vb = Lb.MG(),
-          Hb = Vb.getCaps(),
-          Sb = Lb.isReady;
-        let rb = !1;
-        Hb.textureHalfFloatRender && Hb.textureHalfFloatLinearFiltering ? (rb = !0, Lb.type = 2) : Hb.textureFloatRender && Hb.textureFloatLinearFiltering && (rb = !0, Lb.type = 1), rb && (Lb.isReady = !1, Lb._isRGBD = !1, Lb.invertY = !1);
-        const fb = async () => {
-          const Hb = Vb.isWebGPU,
-            Sb = Hb ? 1 : 0;
-          Lb.isReady = !1, Hb ? await Qb.e(702).then((() => Qb(68174))) : await Qb.e(684).then((() => Qb(68183)));
-          const rb = new Yb.d("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, Vb, !1, void 0, Lb.type, void 0, null, !1, void 0, Sb);
-          rb.externalTextureSamplerBinding = !0;
-          const fb = Vb.createRenderTargetTexture(Lb.width, {
+    var Zx = gx(57221),
+      Px = gx(57245);
+    class Ux {
+      static ExpandRGBDTexture(xx) {
+        const px = xx._texture;
+        if (!px || !xx.isRGBD) return;
+        const Px = px.uN(),
+          Ux = Px.getCaps(),
+          bx = px.isReady;
+        let Fx = !1;
+        Ux.textureHalfFloatRender && Ux.textureHalfFloatLinearFiltering ? (Fx = !0, px.type = 2) : Ux.textureFloatRender && Ux.textureFloatLinearFiltering && (Fx = !0, px.type = 1), Fx && (px.isReady = !1, px._isRGBD = !1, px.invertY = !1);
+        const fx = async () => {
+          const Ux = Px.isWebGPU,
+            bx = Ux ? 1 : 0;
+          px.isReady = !1, Ux ? await gx.e(702).then((() => gx(67745))) : await gx.e(684).then((() => gx(67747)));
+          const Fx = new Zx.e("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, Px, !1, void 0, px.type, void 0, null, !1, void 0, bx);
+          Fx.externalTextureSamplerBinding = !0;
+          const fx = Px.createRenderTargetTexture(px.width, {
             generateDepthBuffer: !1,
             generateMipMaps: !1,
             generateStencilBuffer: !1,
-            samplingMode: Lb.samplingMode,
-            type: Lb.type,
+            samplingMode: px.samplingMode,
+            type: px.type,
             format: 5
           });
-          rb.onEffectCreatedObservable.addOnce((Qb => {
-            Qb.executeWhenCompiled((() => {
-              rb.onApply = bb => {
-                bb._bindTexture("textureSampler", Lb), bb.setFloat2("scale", 1, 1)
-              }, bb.N_()?.postProcessManager.directRender([rb], fb, !0), Vb.restoreDefaultFramebuffer(), Vb._releaseTexture(Lb), rb && rb.dispose(), fb._swapAndDie(Lb), Lb.isReady = !0
+          Fx.onEffectCreatedObservable.addOnce((gx => {
+            gx.executeWhenCompiled((() => {
+              Fx.onApply = xx => {
+                xx._bindTexture("textureSampler", px), xx.setFloat2("scale", 1, 1)
+              }, xx.pG()?.postProcessManager.directRender([Fx], fx, !0), Px.restoreDefaultFramebuffer(), Px._releaseTexture(px), Fx && Fx.dispose(), fx._swapAndDie(px), px.isReady = !0
             }))
           }))
         };
-        rb && (Sb ? fb() : bb.onLoadObservable.addOnce(fb))
+        Fx && (bx ? fx() : xx.onLoadObservable.addOnce(fx))
       }
-      static async EncodeTextureToRGBD(bb, Lb) {
-        let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        return Lb.MG().isWebGPU ? await Qb.e(703).then((() => Qb(68202))) : await Qb.e(685).then((() => Qb(68197))), await (0, Vb.d)("rgbdEncode", bb, Lb, Yb, 1, 5)
+      static async EncodeTextureToRGBD(xx, px) {
+        let Zx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        return px.uN().isWebGPU ? await gx.e(703).then((() => gx(67767))) : await gx.e(685).then((() => gx(67761))), await (0, Px.e)("rgbdEncode", xx, px, Zx, 1, 5)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

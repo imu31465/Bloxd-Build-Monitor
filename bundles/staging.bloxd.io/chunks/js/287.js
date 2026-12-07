@@ -1,106 +1,106 @@
 export const id = 287;
 export const ids = [287];
 export const modules = {
-  42901: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      reportShaderPackCouldntRun: () => Fb,
-      reportShaderPackFailedInGame: () => wb,
-      reportShaderPackSession: () => Xb
+  42954: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      reportShaderPackCouldntRun: () => sx,
+      reportShaderPackFailedInGame: () => ax,
+      reportShaderPackSession: () => wx
     });
-    var Yb = Qb(725),
-      Vb = Qb(885),
-      Hb = Qb(1858),
-      Sb = Qb(2219),
-      rb = Qb(1868),
-      fb = Qb(39928),
-      mb = Qb(1066),
-      Ab = Qb(4848);
+    var Zx = gx(739),
+      Px = gx(897),
+      Ux = gx(1825),
+      bx = gx(2215),
+      Fx = gx(1834),
+      fx = gx(39935),
+      zx = gx(1061),
+      kx = gx(4873);
 
-    function Fb(bb) {
-      (0, Sb.reportClientError)("matchmake_failed", bb, Yb.m[Yb.m.SHADER_PACK])
+    function sx(xx) {
+      (0, bx.reportClientError)("matchmake_failed", xx, Zx.i[Zx.i.SHADER_PACK])
     }
 
-    function wb() {
-      Fb("shaderPack:failedToCompile"), Ab.shaderPackPage.loadActive().then((async bb => {
-        if (null !== bb && void 0 !== bb && bb.presetCopy) {
+    function ax() {
+      sx("shaderPack:failedToCompile"), kx.shaderPackPage.loadActive().then((async xx => {
+        if (null !== xx && void 0 !== xx && xx.presetCopy) {
           const {
-            turnOffFailedPreset: Lb
-          } = await Qb.e(162).then((() => Qb(8678)));
-          await Lb(bb.presetCopy)
+            turnOffFailedPreset: px
+          } = await gx.e(162).then((() => gx(8720)));
+          await px(xx.presetCopy)
         }
-      })).catch((bb => {
-        console.error("Failed to turn off the shader pack preset", bb)
+      })).catch((xx => {
+        console.error("Failed to turn off the shader pack preset", xx)
       }))
     }
-    async function Xb(bb, Lb) {
-      var Qb;
-      const Yb = null === (Qb = await Ab.shaderPackPage.preload()) || void 0 === Qb ? void 0 : Qb.listing,
-        Sb = (0, fb.e)();
-      Yb && null !== Sb && await rb.c.reportShaderPackSession(bb, {
-        packId: Yb.packId,
-        sourceHash: Yb.sourceHash,
-        game: (0, Hb.c)(Lb, Vb.x, "other"),
-        playSessionId: Sb,
-        visitSessionId: (0, mb.getVisitSessionId)()
+    async function wx(xx, px) {
+      var gx;
+      const Zx = null === (gx = await kx.shaderPackPage.preload()) || void 0 === gx ? void 0 : gx.listing,
+        bx = (0, fx.d)();
+      Zx && null !== bx && await Fx.e.reportShaderPackSession(xx, {
+        packId: Zx.packId,
+        sourceHash: Zx.sourceHash,
+        game: (0, Ux.e)(px, Px.A, "other"),
+        playSessionId: bx,
+        visitSessionId: (0, zx.getVisitSessionId)()
       })
     }
   },
-  39928: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => wb,
-      h: () => Ab,
-      j: () => Xb,
-      n: () => Fb
+  39935: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => ax,
+      f: () => kx,
+      i: () => wx,
+      j: () => sx
     });
-    var Yb = Qb(445),
-      Vb = Qb(1060),
-      Hb = Qb(1074),
-      Sb = Qb(40);
-    const rb = {
+    var Zx = gx(488),
+      Px = gx(1056),
+      Ux = gx(1064),
+      bx = gx(47);
+    const Fx = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      fb = "playSessionGameNameWithVariation",
-      mb = "wasMatchmakePlayer";
+      fx = "playSessionGameNameWithVariation",
+      zx = "wasMatchmakePlayer";
 
-    function Ab() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m;
-      (0, Hb.l)(bb, rb)
+    function kx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bx.g;
+      (0, Ux.h)(xx, Fx)
     }
 
-    function Fb() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m).setItem(mb, !0)
+    function sx() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bx.g).setItem(zx, !0)
     }
 
-    function wb() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m;
-      return (0, Hb.e)(bb, rb)
+    function ax() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bx.g;
+      return (0, Ux.c)(xx, Fx)
     }
 
-    function Xb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Sb.m;
-      const Qb = (0, Hb.e)(Lb, rb),
-        Ab = function(bb) {
-          const Lb = bb.getItem(fb);
-          return "string" !== typeof Lb ? null : Lb
-        }(Lb),
-        Fb = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m).getItem(mb)
-        }(Lb);
-      let wb;
-      return wb = null !== Qb && null !== Ab && (0, Hb.h)(Lb, rb) && function(bb, Lb, Qb) {
-          const Vb = (0, Yb.dc)(bb),
-            Hb = (0, Yb.dc)(Lb),
-            Sb = (0, Yb.Zb)(bb),
-            rb = (0, Yb.Zb)(Lb);
-          return !(Vb !== Hb || !Qb) || Vb === Hb && Sb === rb
-        }(Ab, bb, Fb) ? Qb : (0, Vb.d)(), (0, Hb.p)(Lb, rb, wb), Lb.setItem(fb, bb),
+    function wx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bx.g;
+      const gx = (0, Ux.c)(px, Fx),
+        kx = function(xx) {
+          const px = xx.getItem(fx);
+          return "string" !== typeof px ? null : px
+        }(px),
+        sx = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bx.g).getItem(zx)
+        }(px);
+      let ax;
+      return ax = null !== gx && null !== kx && (0, Ux.f)(px, Fx) && function(xx, px, gx) {
+          const Px = (0, Zx.ac)(xx),
+            Ux = (0, Zx.ac)(px),
+            bx = (0, Zx.Zb)(xx),
+            Fx = (0, Zx.Zb)(px);
+          return !(Px !== Ux || !gx) || Px === Ux && bx === Fx
+        }(kx, xx, sx) ? gx : (0, Px.e)(), (0, Ux.l)(px, Fx, ax), px.setItem(fx, xx),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m).removeItem(mb)
-        }(Lb), wb
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bx.g).removeItem(zx)
+        }(px), ax
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

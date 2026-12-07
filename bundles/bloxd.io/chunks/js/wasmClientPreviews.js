@@ -1,406 +1,406 @@
 export const id = 80;
 export const ids = [80];
 export const modules = {
-  42849: (bb, Lb, Qb) => {
-    function Yb(bb) {
-      return void 0 === bb ? void 0 : [bb[0], bb[1], bb[2]]
+  42889: (xx, px, gx) => {
+    function Zx(xx) {
+      return void 0 === xx ? void 0 : [xx[0], xx[1], xx[2]]
     }
 
-    function Vb(bb) {
-      const Lb = bb.particles;
+    function Px(xx) {
+      const px = xx.particles;
       return {
         opts: {
-          texture: Lb.texture,
-          capacity: Lb.capacity,
-          minLifeTime: Lb.minLifeTime,
-          maxLifeTime: Lb.maxLifeTime,
-          minSize: Lb.minSize,
-          maxSize: Lb.maxSize,
-          minEmitPower: Lb.minEmitPower,
-          maxEmitPower: Lb.maxEmitPower,
-          emitRate: Lb.emitRate,
-          gravity: Yb(Lb.gravity),
-          dir1: Yb(Lb.dir1),
-          dir2: Yb(Lb.dir2),
-          colorGradients: Lb.colorGradients,
-          blendMode: Lb.blendMode
+          texture: px.texture,
+          capacity: px.capacity,
+          minLifeTime: px.minLifeTime,
+          maxLifeTime: px.maxLifeTime,
+          minSize: px.minSize,
+          maxSize: px.maxSize,
+          minEmitPower: px.minEmitPower,
+          maxEmitPower: px.maxEmitPower,
+          emitRate: px.emitRate,
+          gravity: Zx(px.gravity),
+          dir1: Zx(px.dir1),
+          dir2: Zx(px.dir2),
+          colorGradients: px.colorGradients,
+          blendMode: px.blendMode
         },
-        half: [Lb.width / 2, Lb.height / 2, Lb.depth / 2]
+        half: [px.width / 2, px.height / 2, px.depth / 2]
       }
     }
-    Qb.d(Lb, {
-      e: () => Vb
+    gx.d(px, {
+      e: () => Px
     })
   },
-  40830: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Hb,
-      e: () => mb,
-      h: () => fb,
-      k: () => Sb
+  40861: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Ux,
+      h: () => zx,
+      k: () => fx,
+      n: () => bx
     });
-    var Yb = Qb(134);
-    const Vb = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      Hb = "PetRoot";
-    let Sb = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      rb = Vb;
+    var Zx = gx(142);
+    const Px = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      Ux = "PetRoot";
+    let bx = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Fx = Px;
     new Map, new Map, new Map;
 
-    function fb(bb) {
-      var Lb;
-      return null !== (Lb = (0, Yb.b)(Sb, bb)) && void 0 !== Lb ? Lb : null
+    function fx(xx) {
+      var px;
+      return null !== (px = (0, Zx.d)(bx, xx)) && void 0 !== px ? px : null
     }
 
-    function mb(bb) {
-      var Lb;
-      return null !== (Lb = (0, Yb.b)(rb, bb)) && void 0 !== Lb ? Lb : null
+    function zx(xx) {
+      var px;
+      return null !== (px = (0, Zx.d)(Fx, xx)) && void 0 !== px ? px : null
     }
   },
-  42316: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      e: () => Hb
+  42354: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Px,
+      g: () => Ux
     });
-    const Yb = new WeakMap;
+    const Zx = new WeakMap;
 
-    function Vb(bb, Lb) {
-      return Yb.set(bb, Lb), bb
+    function Px(xx, px) {
+      return Zx.set(xx, px), xx
     }
 
-    function Hb(bb) {
-      var Lb;
-      return null !== (Lb = Yb.get(bb)) && void 0 !== Lb ? Lb : null
+    function Ux(xx) {
+      var px;
+      return null !== (px = Zx.get(xx)) && void 0 !== px ? px : null
     }
   },
-  45290: (bb, Lb, Qb) => {
-    function Yb(bb, Lb, Qb) {
-      return new Promise((Yb => {
-        const Vb = setTimeout((() => {
-            Hb(), Yb(null)
-          }), Qb),
-          Hb = Lb((() => {
-            clearTimeout(Vb);
-            const Lb = bb();
-            Yb(null === Lb ? null : function(bb) {
-              if (0 === bb.width || 0 === bb.height) return null;
-              const Lb = document.createElement("canvas");
-              Lb.width = bb.width, Lb.height = bb.height;
-              const Qb = Lb.getContext("2d");
-              return Qb ? (Qb.drawImage(bb, 0, 0), Lb) : null
-            }(Lb))
+  45273: (xx, px, gx) => {
+    function Zx(xx, px, gx) {
+      return new Promise((Zx => {
+        const Px = setTimeout((() => {
+            Ux(), Zx(null)
+          }), gx),
+          Ux = px((() => {
+            clearTimeout(Px);
+            const px = xx();
+            Zx(null === px ? null : function(xx) {
+              if (0 === xx.width || 0 === xx.height) return null;
+              const px = document.createElement("canvas");
+              px.width = xx.width, px.height = xx.height;
+              const gx = px.getContext("2d");
+              return gx ? (gx.drawImage(xx, 0, 0), px) : null
+            }(px))
           }))
       }))
     }
-    Qb.d(Lb, {
-      b: () => Yb
+    gx.d(px, {
+      c: () => Zx
     })
   },
-  39152: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb,
-      h: () => Hb
+  39257: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Zx,
+      i: () => Ux
     });
-    const Yb = 4e5,
-      Vb = 2;
+    const Zx = 4e5,
+      Px = 2;
 
-    function Hb(bb, Lb, Qb) {
-      let [Hb, Sb] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [bb, Lb], rb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Yb, fb = Math.min(Number.isFinite(Qb) && Qb > 0 ? Qb : 1, Vb);
-      const mb = Math.max(0, Hb, bb) * Math.max(0, Sb, Lb) * fb * fb;
-      return mb > rb && (fb *= Math.sqrt(rb / mb)), [Math.max(1, Math.floor(Math.max(0, bb) * fb)), Math.max(1, Math.floor(Math.max(0, Lb) * fb))]
+    function Ux(xx, px, gx) {
+      let [Ux, bx] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [xx, px], Fx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Zx, fx = Math.min(Number.isFinite(gx) && gx > 0 ? gx : 1, Px);
+      const zx = Math.max(0, Ux, xx) * Math.max(0, bx, px) * fx * fx;
+      return zx > Fx && (fx *= Math.sqrt(Fx / zx)), [Math.max(1, Math.floor(Math.max(0, xx) * fx)), Math.max(1, Math.floor(Math.max(0, px) * fx))]
     }
   },
-  56735: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      WasmPreviewHost: () => qL,
-      pageBuiltInAnimationPack: () => wb,
-      pagePreviews: () => AL,
-      previewModule: () => LL
+  56545: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      WasmPreviewHost: () => Vp,
+      pageBuiltInAnimationPack: () => ax,
+      pagePreviews: () => kp,
+      previewModule: () => pp
     });
-    var Yb = Qb(2979),
-      Vb = Qb(753);
-    const Hb = "[bloxd-wasm-client]";
+    var Zx = gx(3032),
+      Px = gx(766);
+    const Ux = "[bloxd-wasm-client]";
 
-    function Sb(bb) {
-      const Lb = {
+    function bx(xx) {
+      const px = {
         wasm: "unknown",
-        client: String(Vb.e)
+        client: String(Px.e)
       };
       try {
-        var Qb;
-        Lb.wasm = null !== (Qb = null === bb || void 0 === bb ? void 0 : bb.WF()) && void 0 !== Qb ? Qb : Lb.wasm
+        var gx;
+        px.wasm = null !== (gx = null === xx || void 0 === xx ? void 0 : xx.Ua()) && void 0 !== gx ? gx : px.wasm
       } catch {}
-      return Lb
+      return px
     }
-    async function rb(bb) {
-      if (bb.length < 2 || 31 !== bb[0] || 139 !== bb[1]) return bb;
+    async function Fx(xx) {
+      if (xx.length < 2 || 31 !== xx[0] || 139 !== xx[1]) return xx;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: Lb
-        } = await Promise.resolve().then((() => Qb(4926)));
-        return Lb(bb)
+          ungzip: px
+        } = await Promise.resolve().then((() => gx(4943)));
+        return px(xx)
       }
-      const Lb = new Blob([bb]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(Lb).arrayBuffer())
+      const px = new Blob([xx]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(px).arrayBuffer())
     }
 
-    function fb(bb, Lb, Yb, Vb) {
-      Promise.resolve().then((() => Qb(39413))).then((Qb => {
+    function fx(xx, px, Zx, Px) {
+      Promise.resolve().then((() => gx(39504))).then((gx => {
         let {
-          reportDataLoadFailure: Hb
-        } = Qb;
-        Hb(bb, Lb, Yb, Vb)
-      }), (Lb => {
-        console.warn(`${Hb} ${bb} didn't load, and the report couldn't be sent`, Yb.error, Lb)
+          reportDataLoadFailure: Ux
+        } = gx;
+        Ux(xx, px, Zx, Px)
+      }), (px => {
+        console.warn(`${Ux} ${xx} didn't load, and the report couldn't be sent`, Zx.error, px)
       }))
     }
-    const mb = [3e4, 12e4, 3e5];
-    class Ab {
-      constructor(bb) {
-        this.deps = bb, this.loading = null, this.reported = !1, this.retries = 0, this.resolveSet = () => {}, this.set = new Promise((bb => {
-          this.resolveSet = bb
+    const zx = [3e4, 12e4, 3e5];
+    class kx {
+      constructor(xx) {
+        this.deps = xx, this.loading = null, this.reported = !1, this.retries = 0, this.resolveSet = () => {}, this.set = new Promise((xx => {
+          this.resolveSet = xx
         }))
       }
-      provide(bb) {
-        return this.loading ??= this.load(bb), this.loading
+      provide(xx) {
+        return this.loading ??= this.load(xx), this.loading
       }
       whenSet() {
         return this.set
       }
-      async load(bb) {
-        const Lb = Sb(bb),
-          Qb = await async function(bb, Lb) {
-            let Qb;
+      async load(xx) {
+        const px = bx(xx),
+          gx = await async function(xx, px) {
+            let gx;
             try {
-              Qb = await bb()
-            } catch (Yb) {
+              gx = await xx()
+            } catch (Zx) {
               return {
                 stage: "fetch",
-                error: Yb
+                error: Zx
               }
             }
             try {
-              return Lb(Qb) ? null : {
+              return px(gx) ? null : {
                 stage: "decode",
                 error: null
               }
-            } catch (Yb) {
+            } catch (Zx) {
               return {
                 stage: "decode",
-                error: Yb
+                error: Zx
               }
             }
-          }((() => this.deps.fetch()), (Lb => {
-            const Qb = bb.Urb(Lb);
-            return Qb && this.resolveSet(Lb), Qb
+          }((() => this.deps.fetch()), (px => {
+            const gx = xx.Bbx(px);
+            return gx && this.resolveSet(px), gx
           }));
-        if (null !== Qb) {
-          if ("fetch" === Qb.stage) {
+        if (null !== gx) {
+          if ("fetch" === gx.stage) {
             this.loading = null;
-            const Lb = mb[this.retries++];
-            void 0 !== Lb && this.deps.later((() => {
-              this.provide(bb)
-            }), Lb)
+            const px = zx[this.retries++];
+            void 0 !== px && this.deps.later((() => {
+              this.provide(xx)
+            }), px)
           }
-          this.reported || (this.reported = !0, this.deps.onFailed(Qb, Lb))
+          this.reported || (this.reported = !0, this.deps.onFailed(gx, px))
         }
       }
     }
-    let Fb = null;
+    let sx = null;
 
-    function wb() {
-      return Fb ??= new Ab({
-        fetch: async () => rb(await (0, Yb.G)(Xb(), {
+    function ax() {
+      return sx ??= new kx({
+        fetch: async () => Fx(await (0, Zx.M)(wx(), {
           priority: "low"
         })),
-        onFailed: (bb, Lb) => {
-          fb("builtInAnimations", Xb(), bb, Lb)
+        onFailed: (xx, px) => {
+          fx("builtInAnimations", wx(), xx, px)
         },
-        later: (bb, Lb) => {
-          setTimeout(bb, Lb)
+        later: (xx, px) => {
+          setTimeout(xx, px)
         }
-      }), Fb
+      }), sx
     }
 
-    function Xb() {
-      return Qb(56737)
+    function wx() {
+      return gx(56553)
     }
-    var Gb = Qb(2975),
-      Tb = Qb(1484),
-      kb = Qb(1016),
-      ib = Qb(1014),
-      ab = Qb(1050),
-      lb = Qb(6814),
-      Nb = Qb(39343),
-      sb = Qb(39374),
-      xb = Qb(44931),
-      zb = (Qb(39452), Qb(39147)),
-      Pb = Qb(39540),
-      gb = Qb(39543),
-      Jb = Qb(39551),
-      eb = Qb(39353),
-      Kb = Qb(44943),
-      pb = Qb(44952),
-      Mb = Qb(39335),
-      ob = Qb(44862),
-      jb = Qb(44882),
-      Ib = Qb(39573),
-      Eb = Qb(44892),
-      Ob = Qb(44938),
-      Bb = Qb(39195),
-      hb = Qb(39109),
-      tb = Qb(2972),
-      Cb = Qb(39152);
-    const qb = "[bloxd-previews]",
-      ub = "their module trapped elsewhere",
-      cb = "it has no renderer build",
-      yb = 0,
-      Wb = 1,
-      Db = 2,
-      Ub = 3,
-      Zb = 1,
-      nb = 2,
-      vb = 3,
-      Rb = 0,
-      db = 1,
-      bL = 2;
+    var Nx = gx(3027),
+      lx = gx(1444),
+      Ix = gx(1025),
+      cx = gx(1018),
+      vx = gx(1046),
+      dx = gx(6824),
+      Yx = gx(39438),
+      qx = gx(39469),
+      hx = gx(44875),
+      nx = (gx(39524), gx(39250)),
+      ox = gx(39601),
+      Lx = gx(39609),
+      Tx = gx(39614),
+      Cx = gx(39452),
+      Hx = gx(44891),
+      Bx = gx(44893),
+      ex = gx(39433),
+      Xx = gx(44771),
+      yx = gx(44797),
+      Dx = gx(39633),
+      Jx = gx(44811),
+      Qx = gx(44886),
+      Kx = gx(39293),
+      Wx = gx(39188),
+      tx = gx(3019),
+      Ox = gx(39257);
+    const Vx = "[bloxd-previews]",
+      Mx = "their module trapped elsewhere",
+      Gx = "it has no renderer build",
+      Sx = 0,
+      ux = 1,
+      ix = 2,
+      rx = 3,
+      mx = 1,
+      Ex = 2,
+      jx = 3,
+      Rx = 0,
+      Ax = 1,
+      xp = 2;
 
-    function LL(bb) {
-      const Lb = bb,
-        Qb = (0, Nb.Y)(bb),
-        Yb = (0, Nb.j)(bb);
-      return null !== Qb && null !== Yb && "function" === typeof Lb.Crb && "function" === typeof Lb.crb && "function" === typeof Lb.Drb && "function" === typeof Lb.Frb ? Lb : null
+    function pp(xx) {
+      const px = xx,
+        gx = (0, Yx.U)(xx),
+        Zx = (0, Yx.i)(xx);
+      return null !== gx && null !== Zx && "function" === typeof px.hbx && "function" === typeof px.Lbx && "function" === typeof px.Hbx && "function" === typeof px.RUx ? px : null
     }
 
-    function QL() {
-      return Qb(56744)
+    function gp() {
+      return gx(56561)
     }
-    async function YL(bb, Lb, Yb) {
-      var Vb;
-      let Hb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      "lost" === bb && (0, Mb.x)();
-      const rb = await (0, Mb.L)();
-      if (null === rb || (0, Nb.k)(rb) || (0, Mb.e)()) return;
-      const fb = "webgpu" === rb.backend;
-      if (!fb && "lost" !== bb) return;
-      const mb = fb && (0, ib.s)(rb.adapter, null !== Yb && void 0 !== Yb ? Yb : null, "lost" === bb, Hb),
-        Ab = null !== (Vb = "lost" === bb ? (0, sb.k)((0, Gb.R)() ? (0, Nb.Y)((0, Gb.D)()) : null) : void 0) && void 0 !== Vb ? Vb : Lb,
-        Fb = fb ? (0, Nb.jb)(bb, void 0, (0, sb.d)(Ab)) : (0, ab.q)() ? null : ab.e;
-      if (null === Fb) {
-        (0, Mb.p)();
+    async function Zp(xx, px, Zx) {
+      var Px;
+      let Ux = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      "lost" === xx && (0, ex.t)();
+      const Fx = await (0, ex.M)();
+      if (null === Fx || (0, Yx.m)(Fx) || (0, ex.b)()) return;
+      const fx = "webgpu" === Fx.backend;
+      if (!fx && "lost" !== xx) return;
+      const zx = fx && (0, cx.n)(Fx.adapter, null !== Zx && void 0 !== Zx ? Zx : null, "lost" === xx, Ux),
+        kx = null !== (Px = "lost" === xx ? (0, qx.l)((0, Nx.S)() ? (0, Yx.U)((0, Nx.A)()) : null) : void 0) && void 0 !== Px ? Px : px,
+        sx = fx ? (0, Yx.eb)(xx, void 0, (0, qx.e)(kx)) : (0, vx.o)() ? null : vx.f;
+      if (null === sx) {
+        (0, ex.o)();
         try {
-          await async function(bb, Lb, Yb, Vb, Hb) {
+          await async function(xx, px, Zx, Px, Ux) {
             let {
-              restoreLost: rb,
-              adapterRemembered: fb
-            } = Hb;
-            const mb = (0, Gb.R)(),
+              restoreLost: Fx,
+              adapterRemembered: fx
+            } = Ux;
+            const zx = (0, Nx.S)(),
               {
-                flushCrashReports: Ab,
-                reportRenderReload: Fb
-              } = await Promise.resolve().then((() => Qb(39413)));
-            Fb(bb.backend, Vb, Sb(mb ? (0, Gb.D)() : null), {
+                flushCrashReports: kx,
+                reportRenderReload: sx
+              } = await Promise.resolve().then((() => gx(39504)));
+            sx(xx.backend, Px, bx(zx ? (0, Nx.A)() : null), {
               from: "home",
-              cause: Lb,
-              restoreLost: rb,
-              adapterRemembered: fb,
-              ...VL(bb, Lb, Yb)
-            }), await Ab(jb.b)
-          }(rb, bb, Ab, null !== Yb && void 0 !== Yb ? Yb : "start_failed" === bb ? 0 : 1, {
-            restoreLost: Hb,
-            adapterRemembered: mb
+              cause: px,
+              restoreLost: Fx,
+              adapterRemembered: fx,
+              ...Pp(xx, px, Zx)
+            }), await kx(yx.c)
+          }(Fx, xx, kx, null !== Zx && void 0 !== Zx ? Zx : "start_failed" === xx ? 0 : 1, {
+            restoreLost: Ux,
+            adapterRemembered: zx
           })
-        } catch (Xb) {
-          console.warn(`${qb} ${rb.backend} failed at home (${bb}), and its report couldn't be sent`, Xb)
-        }(0, jb.h)()
+        } catch (wx) {
+          console.warn(`${Vx} ${Fx.backend} failed at home (${xx}), and its report couldn't be sent`, wx)
+        }(0, yx.h)()
       } else {
-        var wb;
-        const Lb = VL(rb, bb, Ab),
-          Yb = `${fb?"WebGPU":"WebGL"} failed at home (${bb}${void 0===Lb.error?"":`: ${Lb.error instanceof Error?Lb.error.message:(0,hb.i)(Lb.error)}`}) and ${Fb}`;
-        console.warn(`${qb} ${Yb}: the previews stop`, null !== (wb = Lb.error) && void 0 !== wb ? wb : ""), (0, Mb.s)({
-          why: Yb,
-          webgpu: fb
+        var ax;
+        const px = Pp(Fx, xx, kx),
+          Zx = `${fx?"WebGPU":"WebGL"} failed at home (${xx}${void 0===px.error?"":`: ${px.error instanceof Error?px.error.message:(0,Wx.m)(px.error)}`}) and ${sx}`;
+        console.warn(`${Vx} ${Zx}: the previews stop`, null !== (ax = px.error) && void 0 !== ax ? ax : ""), (0, ex.p)({
+          why: Zx,
+          webgpu: fx
         });
         try {
           const {
-            countRenderLost: Yb
-          } = await Promise.resolve().then((() => Qb(39413)));
-          Yb(bb, Lb.error, Lb.context)
-        } catch (Tb) {
-          console.warn(`${qb} ${rb.backend} failed at home (${bb}), and its count couldn't be sent`, Tb)
+            countRenderLost: Zx
+          } = await Promise.resolve().then((() => gx(39504)));
+          Zx(xx, px.error, px.context)
+        } catch (lx) {
+          console.warn(`${Vx} ${Fx.backend} failed at home (${xx}), and its count couldn't be sent`, lx)
         }
       }
     }
 
-    function VL(bb, Lb, Qb) {
+    function Pp(xx, px, gx) {
       let {
-        adapter: Yb
-      } = bb;
+        adapter: Zx
+      } = xx;
       return {
-        error: Qb,
+        error: gx,
         context: {
-          adapter: Yb,
-          boundAtMs: "start_failed" === Lb ? null : (0, Mb.I)(),
-          indirectHangs: (0, Mb.B)(),
-          restoresSkipped: (0, Mb.K)()
+          adapter: Zx,
+          boundAtMs: "start_failed" === px ? null : (0, ex.F)(),
+          indirectHangs: (0, ex.x)(),
+          restoresSkipped: (0, ex.J)()
         }
       }
     }
-    let HL = cb;
-    async function SL(bb) {
-      if (!(0, Gb.R)()) {
-        await (null === bb || void 0 === bb ? void 0 : bb("renderer pick", {
+    let Up = Gx;
+    async function bp(xx) {
+      if (!(0, Nx.S)()) {
+        await (null === xx || void 0 === xx ? void 0 : xx("renderer pick", {
           longStep: !0
         }));
-        const Lb = await (0, Mb.L)();
-        if (null === Lb) return HL = cb, null;
-        if ((0, Nb.k)(Lb)) return HL = function(bb) {
-          return (0, Nb.m)(bb) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${bb.missing.join(", ")}`
-        }(Lb), null;
-        const Qb = await Lb.load();
-        if (await (null === bb || void 0 === bb ? void 0 : bb("renderer instantiation", {
+        const px = await (0, ex.M)();
+        if (null === px) return Up = Gx, null;
+        if ((0, Yx.m)(px)) return Up = function(xx) {
+          return (0, Yx.q)(xx) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${xx.missing.join(", ")}`
+        }(px), null;
+        const gx = await px.load();
+        if (await (null === xx || void 0 === xx ? void 0 : xx("renderer instantiation", {
             longStep: !0
-          })), await (0, ob.c)(Qb), !(0, Gb.R)()) return HL = `its ${Lb.backend} renderer build didn't load`, null
+          })), await (0, Xx.d)(gx), !(0, Nx.S)()) return Up = `its ${px.backend} renderer build didn't load`, null
       }
-      const Lb = LL((0, Gb.D)());
-      return null === Lb && (HL = "its module has no previews"), Lb
+      const px = pp((0, Nx.A)());
+      return null === px && (Up = "its module has no previews"), px
     }
-    class rL {
-      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
-        this.page = bb, this.host = Lb, this.id = Qb, this.canvas = Yb, this.size = Vb, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.drawnSinceBusy = !1, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [];
-        const Sb = {
-            ...Hb.images,
-            glbUrl: bb => {
-              var Lb;
-              return null !== (Lb = this.models.drawnUrl(bb)) && void 0 !== Lb ? Lb : Hb.images.glbUrl(bb)
+    class Fp {
+      constructor(xx, px, gx, Zx, Px, Ux) {
+        this.page = xx, this.host = px, this.id = gx, this.canvas = Zx, this.size = Px, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.drawnSinceBusy = !1, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [];
+        const bx = {
+            ...Ux.images,
+            glbUrl: xx => {
+              var px;
+              return null !== (px = this.models.drawnUrl(xx)) && void 0 !== px ? px : Ux.images.glbUrl(xx)
             }
           },
-          rb = Lb => bb.modelFile(Lb);
-        this.images = new xb.f(Sb, (bb => {
-          console.warn(`${qb} image ${bb.key.kind}:${bb.key.index}:${bb.key.word} failed`, bb.error)
+          Fx = px => xx.modelFile(px);
+        this.images = new hx.e(bx, (xx => {
+          console.warn(`${Vx} image ${xx.key.kind}:${xx.key.index}:${xx.key.word} failed`, xx.error)
         }), {
-          fetchFile: rb,
-          fetchImage: Lb => bb.imageFile(Lb)
-        }), bb.startModels(), this.models = new Pb.h(Hb.files, ((Lb, Qb) => bb.buildModel(Lb, Qb)), (bb => {
-          console.warn(`${qb} model file ${bb.file} (${bb.url}) failed`, bb.error)
+          fetchFile: Fx,
+          fetchImage: px => xx.imageFile(px)
+        }), xx.startModels(), this.models = new ox.h(Ux.files, ((px, gx) => xx.buildModel(px, gx)), (xx => {
+          console.warn(`${Vx} model file ${xx.file} (${xx.url}) failed`, xx.error)
         }), {
-          fetchFile: rb,
-          onWritten: (bb, Lb) => {
-            this.images.glbWritten(bb, Lb)
+          fetchFile: Fx,
+          onWritten: (xx, px) => {
+            this.images.glbWritten(xx, px)
           },
-          onTaken: (bb, Lb) => {
-            this.images.glbTaken(bb, Lb)
+          onTaken: (xx, px) => {
+            this.images.glbTaken(xx, px)
           }
-        }), this.write = (bb, Lb, Qb) => {
+        }), this.write = (xx, px, gx) => {
           if (this.closed) return !0;
-          if (bb === Pb.b) {
-            const bb = new DataView(Qb.buffer, Qb.byteOffset, Jb.b),
-              Yb = bb.getUint32(0, !0),
-              Vb = bb.getUint32(Jb.f, !0),
-              Hb = this.page.hostCall(bL, (() => this.host.pmb(this.id, Yb, Lb, Qb.subarray(Jb.b))));
-            return this.outcomes.push([Vb, Hb]), !0
+          if (xx === ox.c) {
+            const xx = new DataView(gx.buffer, gx.byteOffset, Tx.e),
+              Zx = xx.getUint32(0, !0),
+              Px = xx.getUint32(Tx.f, !0),
+              Ux = this.page.hostCall(xp, (() => this.host.ffx(this.id, Zx, px, gx.subarray(Tx.e))));
+            return this.outcomes.push([Px, Ux]), !0
           }
-          return bb === xb.b && (this.page.hostCall(void 0, (() => {
-            this.host.omb(this.id, Qb)
+          return xx === hx.b && (this.page.hostCall(void 0, (() => {
+            this.host.kfx(this.id, gx)
           })), !0)
         }
       }
@@ -413,65 +413,65 @@ export const modules = {
       get whyStopped() {
         return this.page.whyStopped
       }
-      resize(bb, Lb, Qb, Yb) {
+      resize(xx, px, gx, Zx) {
         if (this.closed) return;
-        const [Vb, Hb] = (0, Cb.h)(bb, Lb, this.page.dpr(), Qb, Yb);
-        Vb === this.size[0] && Hb === this.size[1] || (this.size = [Vb, Hb], this.page.hostCall(void 0, (() => {
-          this.host.resize(this.id, Vb, Hb)
+        const [Px, Ux] = (0, Ox.i)(xx, px, this.page.dpr(), gx, Zx);
+        Px === this.size[0] && Ux === this.size[1] || (this.size = [Px, Ux], this.page.hostCall(void 0, (() => {
+          this.host.resize(this.id, Px, Ux)
         })), this.changed())
       }
-      setMob(bb, Lb, Qb, Yb) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.hmb(this.id, bb, Lb, Qb, Yb))))
+      setMob(xx, px, gx, Zx) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Ifx(this.id, xx, px, gx, Zx))))
       }
-      setPet(bb, Lb, Qb, Yb) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.qmb(this.id, bb, Lb, Qb, Yb))))
+      setPet(xx, px, gx, Zx) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.dfx(this.id, xx, px, gx, Zx))))
       }
-      setPlayer(bb, Lb, Qb) {
-        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Emb(this.id, bb, Lb, Qb))))
+      setPlayer(xx, px, gx) {
+        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.wfx(this.id, xx, px, gx))))
       }
-      setCompanions(bb) {
-        var Lb;
+      setCompanions(xx) {
+        var px;
         let {
-          pet: Qb,
-          aura: Yb
-        } = bb;
+          pet: gx,
+          aura: Zx
+        } = xx;
         if (this.closed) return;
-        const Vb = null !== (Lb = null === Qb || void 0 === Qb ? void 0 : Qb.model) && void 0 !== Lb ? Lb : -1,
-          Hb = new Float64Array(Qb ? [Qb.scale, ...Qb.offset, Qb.yawOffset, Qb.bobAmplitude, Qb.bobHz] : []),
-          Sb = new Float64Array(Yb ? [...Yb.offset, ...Yb.half] : []);
+        const Px = null !== (px = null === gx || void 0 === gx ? void 0 : gx.model) && void 0 !== px ? px : -1,
+          Ux = new Float64Array(gx ? [gx.scale, ...gx.offset, gx.yawOffset, gx.bobAmplitude, gx.bobHz] : []),
+          bx = new Float64Array(Zx ? [...Zx.offset, ...Zx.half] : []);
         this.changed(), this.page.hostCall(void 0, (() => {
-          var bb, Lb;
-          this.host.Imb(this.id, Vb, Hb, null !== (bb = null === Qb || void 0 === Qb ? void 0 : Qb.flyClip) && void 0 !== bb ? bb : "", null !== (Lb = null === Yb || void 0 === Yb ? void 0 : Yb.opts) && void 0 !== Lb ? Lb : "", Sb)
+          var xx, px;
+          this.host.afx(this.id, Px, Ux, null !== (xx = null === gx || void 0 === gx ? void 0 : gx.flyClip) && void 0 !== xx ? xx : "", null !== (px = null === Zx || void 0 === Zx ? void 0 : Zx.opts) && void 0 !== px ? px : "", bx)
         }))
       }
-      setNametag(bb, Lb, Qb) {
+      setNametag(xx, px, gx) {
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.tmb(this.id, bb, Lb, Qb)
+          this.host.cfx(this.id, xx, px, gx)
         })))
       }
-      setFigure(bb, Lb, Qb, Yb) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Omb(this.id, bb, Lb, Qb, Yb))))
+      setFigure(xx, px, gx, Zx) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Nfx(this.id, xx, px, gx, Zx))))
       }
       replay() {
         return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.replay(this.id))))
       }
       get orbit() {
         if (this.closed) return null;
-        const bb = this.page.hostCall(null, (() => this.host.orbit(this.id)));
-        return null === bb || bb.length < 3 ? null : {
-          alpha: bb[0],
-          beta: bb[1],
-          radius: bb[2]
+        const xx = this.page.hostCall(null, (() => this.host.orbit(this.id)));
+        return null === xx || xx.length < 3 ? null : {
+          alpha: xx[0],
+          beta: xx[1],
+          radius: xx[2]
         }
       }
-      setOrbit(bb) {
+      setOrbit(xx) {
         let {
-          alpha: Lb,
-          beta: Qb,
-          radius: Yb
-        } = bb;
+          alpha: px,
+          beta: gx,
+          radius: Zx
+        } = xx;
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.Cmb(this.id, Lb, Qb, Yb)
+          this.host.vfx(this.id, px, gx, Zx)
         })))
       }
       get skipsFrames() {
@@ -489,22 +489,22 @@ export const modules = {
       get loading() {
         return (this.page.modelsUnavailable ? 0 : this.models.asking + this.models.unanswered) > 0 || this.images.waiting > 0 || this.images.inFlight > 0
       }
-      setParked(bb) {
-        this.closed || bb === this.parked || (this.parked = bb, bb ? this.isSettled || this.startRestage() : (this.endRestage(), this.stirIfStill(), this.page.wake()))
+      setParked(xx) {
+        this.closed || xx === this.parked || (this.parked = xx, xx ? this.isSettled || this.startRestage() : (this.endRestage(), this.stirIfStill(), this.page.wake()))
       }
-      setStill(bb) {
-        this.closed || bb === this.still || (this.still = bb, bb || this.page.wake())
+      setStill(xx) {
+        this.closed || xx === this.still || (this.still = xx, xx || this.page.wake())
       }
       stirIfStill() {
         this.still && !this.closed && (this.quiet = 0, this.drawnSinceBusy = !1, this.page.wake())
       }
       untilSettled() {
-        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((bb => {
-          this.settled.push(bb)
+        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((xx => {
+          this.settled.push(xx)
         })))
       }
       packChanged() {
-        this.changed(), this.quiet = 0, this.models.refresh(), (0, Kb.i)(this.images)
+        this.changed(), this.quiet = 0, this.models.refresh(), (0, Hx.i)(this.images)
       }
       changed() {
         this.restageIfParked(), this.stirIfStill()
@@ -513,31 +513,31 @@ export const modules = {
         this.parked && !this.closed && (this.quiet = 0, this.startRestage())
       }
       startRestage() {
-        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, zb.j)(), this.page.wake()
+        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, nx.n)(), this.page.wake()
       }
       endRestage() {
-        var bb;
-        this.restaging = !1, null === (bb = this.restageHold) || void 0 === bb || bb.call(this), this.restageHold = null
+        var xx;
+        this.restaging = !1, null === (xx = this.restageHold) || void 0 === xx || xx.call(this), this.restageHold = null
       }
       feed() {
         this.models.drain(this.write);
-        for (const [bb, Lb] of this.outcomes) {
-          const Qb = Lb === Rb ? [] : [Lb === db ? bb : (bb | Pb.f) >>> 0];
-          this.models.taken(bb, Qb)
+        for (const [xx, px] of this.outcomes) {
+          const gx = px === Rx ? [] : [px === Ax ? xx : (xx | ox.e) >>> 0];
+          this.models.taken(xx, gx)
         }
         this.outcomes.length = 0, this.images.drain(this.write)
       }
-      collect(bb) {
-        let Lb = !1;
-        if (bb) {
-          const bb = this.host.ymb(this.id);
-          for (const Lb of bb) this.models.request(Lb);
-          const Qb = this.host.cmb(this.id);
-          Qb.length > 0 && this.images.onEvent(Qb), Lb = bb.length > 0 || Qb.length > 0
+      collect(xx) {
+        let px = !1;
+        if (xx) {
+          const xx = this.host.hfx(this.id);
+          for (const px of xx) this.models.request(px);
+          const gx = this.host.qfx(this.id);
+          gx.length > 0 && this.images.onEvent(gx), px = xx.length > 0 || gx.length > 0
         }
         this.changedSinceFrame = !1;
-        const Qb = Lb || this.loading;
-        this.quiet = Qb ? 0 : this.quiet + 1, Qb ? this.drawnSinceBusy = !1 : this.page.lastFrameDrew && (this.drawnSinceBusy = !0), this.quiet >= 3 ? (this.endRestage(), this.resolveSettled()) : this.restaging && performance.now() - this.restageStart > 1e4 && this.endRestage()
+        const gx = px || this.loading;
+        this.quiet = gx ? 0 : this.quiet + 1, gx ? this.drawnSinceBusy = !1 : this.page.lastFrameDrew && (this.drawnSinceBusy = !0), this.quiet >= 3 ? (this.endRestage(), this.resolveSettled()) : this.restaging && performance.now() - this.restageStart > 1e4 && this.endRestage()
       }
       close() {
         this.closed || (this.closed = !0, this.endRestage(), this.page.closePreview(this), this.resolveSettled())
@@ -545,467 +545,467 @@ export const modules = {
       abandon() {
         this.endRestage(), this.resolveSettled()
       }
-      dispose(bb) {
+      dispose(xx) {
         this.page.hostCall(void 0, (() => {
-          const Lb = this.host.close(this.id);
-          Lb.length > 0 && this.images.onEvent(Lb), this.page.isTrapped || bb.Drb(this.id)
+          const px = this.host.close(this.id);
+          px.length > 0 && this.images.onEvent(px), this.page.isTrapped || xx.Hbx(this.id)
         })), this.images.dispose(), this.canvas.remove()
       }
       resolveSettled() {
-        const bb = this.settled;
+        const xx = this.settled;
         this.settled = [];
-        for (const Lb of bb) Lb()
+        for (const px of xx) px()
       }
     }
-    class fL {
-      constructor(bb) {
-        this.deps = bb, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.nextId = 1, this.frameId = null, this.stopped = !1, this.stopCause = null, this.noHostWhy = cb, this.loggedErrors = new Set, this.modelsListener = {
-          onUnavailable: bb => {
-            this.modelsFailed(bb)
+    class fp {
+      constructor(xx) {
+        this.deps = xx, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.nextId = 1, this.frameId = null, this.stopped = !1, this.stopCause = null, this.noHostWhy = Gx, this.loggedErrors = new Set, this.modelsListener = {
+          onUnavailable: xx => {
+            this.modelsFailed(xx)
           },
-          onWorkerLost: bb => {
-            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${qb} a model worker was lost: ${bb}`))
+          onWorkerLost: xx => {
+            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${Vx} a model worker was lost: ${xx}`))
           },
           onModuleRetry: () => {}
-        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackArgs = null, this.FG = {
-          setShaderPack: (bb, Lb, Qb, Yb, Vb) => (this.shaderPackArgs = [bb, Lb, Qb, Yb, Vb], this.handOverShaderPack(), !0)
-        }, this.frame = bb => {
+        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackArgs = null, this.LN = {
+          setShaderPack: (xx, px, gx, Zx, Px) => (this.shaderPackArgs = [xx, px, gx, Zx, Px], this.handOverShaderPack(), !0)
+        }, this.frame = xx => {
           this.frameId = null;
-          const Lb = this.host;
-          if (!(null === Lb || 0 === this.previews.size || this.settleIfTrapped() || this.stopped || this.allSkipFrames))
-            if (this.deps.frameDue(bb)) try {
-              this.drawFrame(Lb, bb)
-            } catch (Qb) {
-              if (!this.stopIfTrapped(Qb) && (this.stop(`their frame threw: ${(0,hb.i)(Qb)}`), (0, Nb.n)(Qb))) return void this.deps.onRenderFailed("frames_refused", Qb);
-              console.warn(`${qb} the previews stopped: their frame threw`, Qb)
+          const px = this.host;
+          if (!(null === px || 0 === this.previews.size || this.settleIfTrapped() || this.stopped || this.allSkipFrames))
+            if (this.deps.frameDue(xx)) try {
+              this.drawFrame(px, xx)
+            } catch (gx) {
+              if (!this.stopIfTrapped(gx) && (this.stop(`their frame threw: ${(0,Wx.m)(gx)}`), (0, Yx.t)(gx))) return void this.deps.onRenderFailed("frames_refused", gx);
+              console.warn(`${Vx} the previews stopped: their frame threw`, gx)
             } else this.startFrames()
-        }, bb.pack.onChange((() => {
+        }, xx.pack.onChange((() => {
           this.packChanged()
-        })), bb.game.onGameChange((() => {
+        })), xx.game.onGameChange((() => {
           this.tellInGame(), this.stirStill()
         })), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
           "visible" === document.visibilityState && this.stirStill()
         }))
       }
       stirStill() {
-        for (const bb of this.previews.values()) bb.stirIfStill()
+        for (const xx of this.previews.values()) xx.stirIfStill()
       }
       packChanged() {
         if (!this.stopped)
-          for (const bb of this.previews.values()) bb.packChanged()
+          for (const xx of this.previews.values()) xx.packChanged()
       }
       dpr() {
         return this.deps.dpr()
       }
       get sessionBound() {
-        var bb, Lb;
-        return null !== (bb = null === (Lb = this.host) || void 0 === Lb ? void 0 : Lb.attached()) && void 0 !== bb && bb
+        var xx, px;
+        return null !== (xx = null === (px = this.host) || void 0 === px ? void 0 : px.attached()) && void 0 !== xx && xx
       }
       get open() {
         return this.previews.size
       }
       get frameCostMs() {
-        return 0 === this.costs.length ? 0 : this.costs.reduce(((bb, Lb) => bb + Lb), 0) / this.costs.length
+        return 0 === this.costs.length ? 0 : this.costs.reduce(((xx, px) => xx + px), 0) / this.costs.length
       }
-      async bindSession(bb, Lb, Qb) {
-        const Yb = this.binding,
-          Vb = this.sessionEnds;
+      async bindSession(xx, px, gx) {
+        const Zx = this.binding,
+          Px = this.sessionEnds;
         try {
-          const Hb = this.hostOf(bb);
-          if (!Hb.Mmb()) {
-            const Lb = (0, Eb.e)().sampleCount,
-              Sb = await Qb(Lb);
-            if (this.sessionEnds !== Vb) return this.keepRendererOfEndedSession(bb, Hb, Sb, Lb, Yb), Lb;
-            if (!Hb.Fmb(Sb)) throw new Error("the page has a renderer already");
-            (0, Mb.w)(performance.now()), this.samples = Lb, (0, Ob.f)((0, Nb.j)(bb))
+          const Ux = this.hostOf(xx);
+          if (!Ux.zfx()) {
+            const px = (0, Jx.g)().sampleCount,
+              bx = await gx(px);
+            if (this.sessionEnds !== Px) return this.keepRendererOfEndedSession(xx, Ux, bx, px, Zx), px;
+            if (!Ux.SFx(bx)) throw new Error("the page has a renderer already");
+            (0, ex.q)(performance.now()), this.samples = px, (0, Qx.i)((0, Yx.i)(xx))
           }
-          if (!Hb.attach(Lb)) throw new Error("the page's renderer is lent to another session");
+          if (!Ux.attach(px)) throw new Error("the page's renderer is lent to another session");
           return this.samples
         } finally {
-          this.binding === Yb && this.endBinding()
+          this.binding === Zx && this.endBinding()
         }
       }
-      keepRendererOfEndedSession(bb, Lb, Qb, Yb, Vb) {
-        if (!this.lastEndReturned || null !== this.binding && this.binding !== Vb) try {
-          Qb.free()
-        } catch (Hb) {
-          console.warn(`${qb} an ended session's renderer didn't free`, Hb)
-        } else Lb.Fmb(Qb) && ((0, Mb.w)(performance.now()), this.samples = Yb, (0, Ob.f)(this.registryOf(bb)))
+      keepRendererOfEndedSession(xx, px, gx, Zx, Px) {
+        if (!this.lastEndReturned || null !== this.binding && this.binding !== Px) try {
+          gx.free()
+        } catch (Ux) {
+          console.warn(`${Vx} an ended session's renderer didn't free`, Ux)
+        } else px.SFx(gx) && ((0, ex.q)(performance.now()), this.samples = Zx, (0, Qx.i)(this.registryOf(xx)))
       }
       async beginSession() {
-        var bb;
-        let Lb = () => {};
-        const Qb = new Promise((bb => {
-          Lb = bb
+        var xx;
+        let px = () => {};
+        const gx = new Promise((xx => {
+          px = xx
         }));
         this.binding = {
-          done: Qb,
-          release: Lb
-        }, await (null === (bb = this.opening) || void 0 === bb ? void 0 : bb.catch((() => null)));
-        const Yb = this.pageCanvas;
-        return this.pageCanvas = null, Yb
+          done: gx,
+          release: px
+        }, await (null === (xx = this.opening) || void 0 === xx ? void 0 : xx.catch((() => null)));
+        const Zx = this.pageCanvas;
+        return this.pageCanvas = null, Zx
       }
-      endSession(bb) {
-        var Lb, Qb;
-        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = bb, this.endBinding(), bb) {
+      endSession(xx) {
+        var px, gx;
+        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = xx, this.endBinding(), xx) {
           try {
-            var Yb;
-            null === (Yb = this.host) || void 0 === Yb || Yb.detach()
-          } catch (Vb) {
-            return void console.warn(`${qb} the session's core kept the page's renderer`, Vb)
-          }!0 === (null === (Lb = this.host) || void 0 === Lb ? void 0 : Lb.attached()) && console.warn(`${qb} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (Qb = this.host) || void 0 === Qb ? void 0 : Qb.Mmb()) && (0, Ob.f)(this.registryOf(this.module))
+            var Zx;
+            null === (Zx = this.host) || void 0 === Zx || Zx.detach()
+          } catch (Px) {
+            return void console.warn(`${Vx} the session's core kept the page's renderer`, Px)
+          }!0 === (null === (px = this.host) || void 0 === px ? void 0 : px.attached()) && console.warn(`${Vx} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (gx = this.host) || void 0 === gx ? void 0 : gx.zfx()) && (0, Qx.i)(this.registryOf(this.module))
         }
       }
       endBinding() {
-        var bb;
-        null === (bb = this.binding) || void 0 === bb || bb.release(), this.binding = null
+        var xx;
+        null === (xx = this.binding) || void 0 === xx || xx.release(), this.binding = null
       }
-      async openPreview(bb, Lb, Qb, Yb) {
-        const Vb = await this.renderingHost(),
-          Hb = this.module;
-        if (null === Vb || null === Hb) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
-        if (this.animations ??= this.loadAnimations(Vb), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
+      async openPreview(xx, px, gx, Zx) {
+        const Px = await this.renderingHost(),
+          Ux = this.module;
+        if (null === Px || null === Ux) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
+        if (this.animations ??= this.loadAnimations(Px), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
         this.guarded((() => {
-          this.deps.provideBuiltInAnimationPack(Hb)
+          this.deps.provideBuiltInAnimationPack(Ux)
         }));
-        const Sb = this.nextId++,
-          rb = this.deps.createCanvas(),
-          [fb, mb] = (0, Cb.h)(Lb, Qb, this.deps.dpr(), Yb);
-        rb.width = fb, rb.height = mb;
-        if (!this.guarded((() => (Hb.crb(Sb, rb), Vb.open(Sb, fb, mb, bb))))) throw this.hostCall(void 0, (() => {
-          Hb.Drb(Sb)
+        const bx = this.nextId++,
+          Fx = this.deps.createCanvas(),
+          [fx, zx] = (0, Ox.i)(px, gx, this.deps.dpr(), Zx);
+        Fx.width = fx, Fx.height = zx;
+        if (!this.guarded((() => (Ux.Lbx(bx, Fx), Px.open(bx, fx, zx, xx))))) throw this.hostCall(void 0, (() => {
+          Ux.Hbx(bx)
         })), new Error("the page's renderer is lent to a session that is running");
         this.restartModelsIfFailed();
-        const Ab = new rL(this, Vb, Sb, rb, [fb, mb], this.deps);
-        return this.previews.set(Sb, Ab), this.startFrames(), Ab
+        const kx = new Fp(this, Px, bx, Fx, [fx, zx], this.deps);
+        return this.previews.set(bx, kx), this.startFrames(), kx
       }
-      prefetch(bb) {
+      prefetch(xx) {
         if (this.prefetched || !this.mayPrefetch) return;
         this.prefetched = !0;
-        (null === this.module ? this.loadModule(bb) : Promise.resolve(this.module)).then((async Lb => {
-          null !== Lb && (await (null === bb || void 0 === bb ? void 0 : bb("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
+        (null === this.module ? this.loadModule(xx) : Promise.resolve(this.module)).then((async px => {
+          null !== px && (await (null === xx || void 0 === xx ? void 0 : xx("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
         }), (() => {}))
       }
-      modelFile(bb) {
-        return this.prefetchedOr(bb, this.deps.fetchModel)
+      modelFile(xx) {
+        return this.prefetchedOr(xx, this.deps.fetchModel)
       }
-      imageFile(bb) {
-        return this.prefetchedOr(bb, Yb.G)
+      imageFile(xx) {
+        return this.prefetchedOr(xx, Zx.M)
       }
-      prefetchedOr(bb, Lb) {
-        const Qb = this.prefetchedFiles.get(bb);
-        return void 0 === Qb ? Lb(bb) : Qb.catch((() => Lb(bb)))
+      prefetchedOr(xx, px) {
+        const gx = this.prefetchedFiles.get(xx);
+        return void 0 === gx ? px(xx) : gx.catch((() => px(xx)))
       }
       async prefetchPlayerFiles() {
-        const bb = this.deps.playerFile().then((bb => this.deps.files.url(bb))),
-          Lb = await Promise.all([bb, this.deps.images.lifeformAtlasUrl(Kb.e)]).catch((() => null));
-        if (null === Lb) return;
-        const [Qb, Yb] = Lb, Vb = (bb, Lb) => {
-          if (null === bb) return;
-          const Qb = Lb(bb);
-          this.prefetchedFiles.set(bb, Qb), Qb.catch((() => {
-            this.prefetchedFiles.delete(bb)
+        const xx = this.deps.playerFile().then((xx => this.deps.files.url(xx))),
+          px = await Promise.all([xx, this.deps.images.lifeformAtlasUrl(Hx.e)]).catch((() => null));
+        if (null === px) return;
+        const [gx, Zx] = px, Px = (xx, px) => {
+          if (null === xx) return;
+          const gx = px(xx);
+          this.prefetchedFiles.set(xx, gx), gx.catch((() => {
+            this.prefetchedFiles.delete(xx)
           }))
         };
-        Vb(Qb, (bb => this.modelFile(bb))), Vb(Yb, (bb => this.imageFile(bb)))
+        Px(gx, (xx => this.modelFile(xx))), Px(Zx, (xx => this.imageFile(xx)))
       }
-      loadModule(bb) {
-        return this.moduleLoad ??= this.deps.loadModule(bb).then((bb => (null === bb && (this.moduleLoad = null), bb)), (bb => {
-          throw this.moduleLoad = null, bb
+      loadModule(xx) {
+        return this.moduleLoad ??= this.deps.loadModule(xx).then((xx => (null === xx && (this.moduleLoad = null), xx)), (xx => {
+          throw this.moduleLoad = null, xx
         })), this.moduleLoad
       }
       fetchAnimationTable() {
-        return this.animationTable ??= this.deps.fetchAnimations().catch((bb => {
-          throw this.animationTable = null, bb
+        return this.animationTable ??= this.deps.fetchAnimations().catch((xx => {
+          throw this.animationTable = null, xx
         })), this.animationTable
       }
       get modelsUnavailable() {
         return this.unavailable
       }
       startModels() {
-        this.models ??= this.deps.startModels(this.modelsListener).catch((bb => (this.modelsFailed(bb), () => new Promise((() => {})))))
+        this.models ??= this.deps.startModels(this.modelsListener).catch((xx => (this.modelsFailed(xx), () => new Promise((() => {})))))
       }
-      buildModel(bb, Lb) {
-        return this.startModels(), this.models.then((Qb => Qb(bb, Lb))).then((bb => this.unavailable ? new Promise((() => {})) : bb))
+      buildModel(xx, px) {
+        return this.startModels(), this.models.then((gx => gx(xx, px))).then((xx => this.unavailable ? new Promise((() => {})) : xx))
       }
       restartModelsIfFailed() {
-        const bb = [...this.previews.values()].some((bb => !bb.idleParked));
-        !this.unavailable || this.modelsRestarted || bb || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
+        const xx = [...this.previews.values()].some((xx => !xx.idleParked));
+        !this.unavailable || this.modelsRestarted || xx || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
       }
-      modelsFailed(bb) {
-        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${qb} the model workers didn't start: models won't draw in the previews`, bb))
+      modelsFailed(xx) {
+        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${Vx} the model workers didn't start: models won't draw in the previews`, xx))
       }
-      called(bb) {
-        return 0 !== bb && this.logError(bb, 0), bb
+      called(xx) {
+        return 0 !== xx && this.logError(xx, 0), xx
       }
-      closePreview(bb) {
-        this.previews.delete(bb.id), null !== this.module && bb.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null)
+      closePreview(xx) {
+        this.previews.delete(xx.id), null !== this.module && xx.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null)
       }
-      hostOf(bb) {
-        if (null !== this.module && this.module !== bb) throw new Error("a second renderer module on one page");
-        return this.module = bb, null === this.host && (this.host = this.guarded((() => new bb.Crb)), this.tellInGame(), this.handOverShaderPack()), this.host
+      hostOf(xx) {
+        if (null !== this.module && this.module !== xx) throw new Error("a second renderer module on one page");
+        return this.module = xx, null === this.host && (this.host = this.guarded((() => new xx.hbx)), this.tellInGame(), this.handOverShaderPack()), this.host
       }
       tellInGame() {
         const {
-          host: bb
+          host: xx
         } = this;
-        null !== bb && this.outsideCall("the game's start or end", (() => {
-          bb.Bmb(this.deps.game.inGame())
+        null !== xx && this.outsideCall("the game's start or end", (() => {
+          xx.lfx(this.deps.game.inGame())
         }))
       }
       handOverShaderPack() {
         const {
-          host: bb,
-          shaderPackArgs: Lb
+          host: xx,
+          shaderPackArgs: px
         } = this;
-        null !== bb && null !== Lb && (this.outsideCall("the shader pack's hand-over", (() => {
-          bb.wmb(...Lb) || console.warn(`${qb} the host refused the shader pack: previews draw without it at home`)
+        null !== xx && null !== px && (this.outsideCall("the shader pack's hand-over", (() => {
+          xx.uFx(...px) || console.warn(`${Vx} the host refused the shader pack: previews draw without it at home`)
         })), this.stirStill())
       }
-      outsideCall(bb, Lb) {
+      outsideCall(xx, px) {
         try {
-          this.hostCall(void 0, Lb)
-        } catch (Qb) {
-          this.stop(`${bb} threw: ${(0,hb.i)(Qb)}`), console.warn(`${qb} the previews stopped: ${bb} threw`, Qb)
+          this.hostCall(void 0, px)
+        } catch (gx) {
+          this.stop(`${xx} threw: ${(0,Wx.m)(gx)}`), console.warn(`${Vx} the previews stopped: ${xx} threw`, gx)
         }
       }
-      async loadAnimations(bb) {
-        const Lb = Sb(null),
-          Qb = this.module;
+      async loadAnimations(xx) {
+        const px = bx(null),
+          gx = this.module;
         try {
-          Lb.wasm = null === Qb ? Lb.wasm : this.hostCall(Lb.wasm, (() => Qb.WF()))
+          px.wasm = null === gx ? px.wasm : this.hostCall(px.wasm, (() => gx.Ua()))
         } catch {}
-        let Yb, Vb;
+        let Zx, Px;
         try {
-          Yb = await this.fetchAnimationTable()
-        } catch (Hb) {
+          Zx = await this.fetchAnimationTable()
+        } catch (Ux) {
           return void this.deps.onAnimationsFailed({
             stage: "fetch",
-            error: Hb
-          }, Lb)
+            error: Ux
+          }, px)
         }
         if (!this.settleIfTrapped()) {
           try {
-            Vb = bb.jmb(Yb)
-          } catch (Hb) {
-            if (this.stopIfTrapped(Hb)) return;
+            Px = xx.sfx(Zx)
+          } catch (Ux) {
+            if (this.stopIfTrapped(Ux)) return;
             return void this.deps.onAnimationsFailed({
               stage: "decode",
-              error: Hb
-            }, Lb)
+              error: Ux
+            }, px)
           }
-          Vb || this.deps.onAnimationsFailed({
+          Px || this.deps.onAnimationsFailed({
             stage: "decode",
             error: null
-          }, Lb)
+          }, px)
         }
       }
       async renderingHost() {
-        if (null !== this.binding && await this.binding.done, this.settleIfTrapped()) return this.noHostWhy = ub, null;
-        const bb = this.host;
-        return null !== bb && this.guarded((() => bb.Mmb())) ? bb : (this.opening ??= this.openAtHome().finally((() => {
+        if (null !== this.binding && await this.binding.done, this.settleIfTrapped()) return this.noHostWhy = Mx, null;
+        const xx = this.host;
+        return null !== xx && this.guarded((() => xx.zfx())) ? xx : (this.opening ??= this.openAtHome().finally((() => {
           this.opening = null
         })), this.opening)
       }
       async openAtHome() {
-        var bb;
-        const Lb = null !== (bb = this.module) && void 0 !== bb ? bb : await this.loadModule();
-        if (null === Lb) return this.noHostWhy = HL, null;
-        const Qb = this.hostOf(Lb),
-          Yb = () => this.guarded((() => Qb.Mmb()));
-        if (Yb()) return Qb;
-        const Vb = (0, Mb.F)();
-        if (null !== Vb || (0, Mb.e)()) return this.noHostWhy = null !== Vb ? `its renderer was lost at home: ${Vb.why}` : "it is reloading", null;
-        const Hb = this.deps.createCanvas();
-        Hb.width = 1, Hb.height = 1;
-        const Sb = await this.deps.openExtras();
-        if (this.settleIfTrapped()) return this.noHostWhy = ub, null;
-        const rb = (0, Eb.e)().sampleCount;
-        let fb;
+        var xx;
+        const px = null !== (xx = this.module) && void 0 !== xx ? xx : await this.loadModule();
+        if (null === px) return this.noHostWhy = Up, null;
+        const gx = this.hostOf(px),
+          Zx = () => this.guarded((() => gx.zfx()));
+        if (Zx()) return gx;
+        const Px = (0, ex.E)();
+        if (null !== Px || (0, ex.b)()) return this.noHostWhy = null !== Px ? `its renderer was lost at home: ${Px.why}` : "it is reloading", null;
+        const Ux = this.deps.createCanvas();
+        Ux.width = 1, Ux.height = 1;
+        const bx = await this.deps.openExtras();
+        if (this.settleIfTrapped()) return this.noHostWhy = Mx, null;
+        const Fx = (0, Jx.g)().sampleCount;
+        let fx;
         try {
-          fb = await (0, Nb.s)(Lb, "previewRenderer", Hb, rb, Bb.e, Sb)
-        } catch (mb) {
-          throw mb instanceof eb.b ? this.stopForTrap(mb) : (0, Nb.o)(mb) && await this.deps.onRenderFailed("start_failed", mb), mb
+          fx = await (0, Yx.y)(px, "previewRenderer", Ux, Fx, Kx.e, bx)
+        } catch (zx) {
+          throw zx instanceof Cx.e ? this.stopForTrap(zx) : (0, Yx.x)(zx) && await this.deps.onRenderFailed("start_failed", zx), zx
         }
-        return this.guarded((() => Qb.Fmb(fb))) ? ((0, Mb.w)(performance.now()), this.samples = rb, this.pageCanvas = Hb, (0, Ob.f)(this.registryOf(Lb)), Qb) : Yb() ? Qb : (this.noHostWhy = "its host refused the renderer it opened", null)
+        return this.guarded((() => gx.SFx(fx))) ? ((0, ex.q)(performance.now()), this.samples = Fx, this.pageCanvas = Ux, (0, Qx.i)(this.registryOf(px)), gx) : Zx() ? gx : (this.noHostWhy = "its host refused the renderer it opened", null)
       }
       wake() {
         this.startFrames()
       }
       get allSkipFrames() {
-        for (const bb of this.previews.values())
-          if (!bb.skipsFrames) return !1;
+        for (const xx of this.previews.values())
+          if (!xx.skipsFrames) return !1;
         return !0
       }
       startFrames() {
         null !== this.frameId || this.isStopped || (this.frameId = this.deps.requestFrame(this.frame))
       }
-      drawFrame(bb, Lb) {
-        for (const Sb of this.previews.values()) Sb.feed();
+      drawFrame(xx, px) {
+        for (const bx of this.previews.values()) bx.feed();
         if (this.stopped) return;
-        this.module.Frb(this.deps.heldLow());
-        const Qb = this.deps.now(),
-          Yb = bb.frame(Lb);
-        this.costs.push(this.deps.now() - Qb), this.costs.length > 120 && this.costs.shift();
-        const Vb = 0 !== (256 & Yb),
-          Hb = 255 & Yb;
-        this.lastFrameDrew = 0 !== (512 & Yb);
-        for (const Sb of this.previews.values()) {
+        this.module.RUx(this.deps.heldLow());
+        const gx = this.deps.now(),
+          Zx = xx.frame(px);
+        this.costs.push(this.deps.now() - gx), this.costs.length > 120 && this.costs.shift();
+        const Px = 0 !== (256 & Zx),
+          Ux = 255 & Zx;
+        this.lastFrameDrew = 0 !== (512 & Zx);
+        for (const bx of this.previews.values()) {
           if (this.stopped) return;
-          Sb.collect(Vb)
+          bx.collect(Px)
         }
         if (!this.stopped) {
-          if (0 !== (512 & Yb) && this.deps.onDrew(), Vb) {
-            const Lb = bb.umb();
-            for (let bb = 0; bb + 1 < Lb.length; bb += 2) Lb[bb] === lb.D.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(Lb[bb], Lb[bb + 1])
+          if (0 !== (512 & Zx) && this.deps.onDrew(), Px) {
+            const px = xx.Yfx();
+            for (let xx = 0; xx + 1 < px.length; xx += 2) px[xx] === dx.P.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(px[xx], px[xx + 1])
           }
-          if (Hb === Zb) {
-            const Lb = bb.Kmb(),
-              Qb = Lb[2] === lb.ed.PIPELINE_FAILED ? "pipeline_failed" : "lost";
-            return this.stop(`the renderer asked for a reload (${Qb})`), void this.deps.onRenderFailed(Qb, void 0, Lb[1], Lb[2] === lb.ed.RESTORE_LOST)
+          if (Ux === mx) {
+            const px = xx.Ffx(),
+              gx = px[2] === dx.ad.PIPELINE_FAILED ? "pipeline_failed" : "lost";
+            return this.stop(`the renderer asked for a reload (${gx})`), void this.deps.onRenderFailed(gx, void 0, px[1], px[2] === dx.ad.RESTORE_LOST)
           }
-          if (Hb === nb) return this.stop(`renderer error ${bb.Jmb()} (detail ${bb.emb()})`), void this.deps.onFatal(bb.Jmb(), bb.emb());
-          if (Hb === vb) return this.stop("the page's renderer went with its session"), void console.warn(`${qb} the previews stopped: the page's renderer went with its session`);
-          (0, kb.c)(Lb), this.startFrames()
+          if (Ux === Ex) return this.stop(`renderer error ${xx.Ufx()} (detail ${xx.bfx()})`), void this.deps.onFatal(xx.Ufx(), xx.bfx());
+          if (Ux === jx) return this.stop("the page's renderer went with its session"), void console.warn(`${Vx} the previews stopped: the page's renderer went with its session`);
+          (0, Ix.e)(px), this.startFrames()
         }
       }
       get isStopped() {
         return this.stopped || this.isTrapped
       }
       get whyStopped() {
-        return null !== this.stopCause ? this.stopCause : this.isTrapped ? ub : null
+        return null !== this.stopCause ? this.stopCause : this.isTrapped ? Mx : null
       }
       get mayPrefetch() {
-        return !this.isStopped && !(0, Mb.e)() && null === (0, Mb.F)()
+        return !this.isStopped && !(0, ex.b)() && null === (0, ex.E)()
       }
       get isTrapped() {
-        return null !== this.module && ((0, eb.f)(this.module) || "failed" === (0, Gb.C)())
+        return null !== this.module && ((0, Cx.j)(this.module) || "failed" === (0, Nx.w)())
       }
-      hostCall(bb, Lb) {
-        if (this.settleIfTrapped()) return bb;
+      hostCall(xx, px) {
+        if (this.settleIfTrapped()) return xx;
         try {
-          return Lb()
-        } catch (Qb) {
-          if (this.stopIfTrapped(Qb)) return bb;
-          throw Qb
+          return px()
+        } catch (gx) {
+          if (this.stopIfTrapped(gx)) return xx;
+          throw gx
         }
       }
-      guarded(bb) {
+      guarded(xx) {
         if (this.settleIfTrapped()) throw new Error("the previews stopped: their module trapped");
         try {
-          return bb()
-        } catch (Lb) {
-          throw this.stopIfTrapped(Lb), Lb
+          return xx()
+        } catch (px) {
+          throw this.stopIfTrapped(px), px
         }
       }
-      registryOf(bb) {
+      registryOf(xx) {
         return {
-          urb: (Lb, Qb) => {
+          obx: (px, gx) => {
             this.hostCall(void 0, (() => {
-              bb.urb(Lb, Qb)
+              xx.obx(px, gx)
             }))
           },
-          Wrb: Lb => {
+          Cbx: px => {
             this.hostCall(void 0, (() => {
-              bb.Wrb(Lb)
+              xx.Cbx(px)
             }))
           },
-          ...void 0 === bb.yrb ? {} : {
-            yrb: (Lb, Qb) => {
+          ...void 0 === xx.Tbx ? {} : {
+            Tbx: (px, gx) => {
               this.hostCall(void 0, (() => {
-                var Yb;
-                null === (Yb = bb.yrb) || void 0 === Yb || Yb.call(bb, Lb, Qb)
+                var Zx;
+                null === (Zx = xx.Tbx) || void 0 === Zx || Zx.call(xx, px, gx)
               }))
             }
           },
-          ...void 0 === bb.qrb ? {} : {
-            qrb: Lb => {
+          ...void 0 === xx.nbx ? {} : {
+            nbx: px => {
               this.hostCall(void 0, (() => {
-                var Qb;
-                null === (Qb = bb.qrb) || void 0 === Qb || Qb.call(bb, Lb)
+                var gx;
+                null === (gx = xx.nbx) || void 0 === gx || gx.call(xx, px)
               }))
             }
           }
         }
       }
       settleIfTrapped() {
-        return !!this.isTrapped && (this.stopped || (this.stop(ub), (0, Ob.f)(null)), !0)
+        return !!this.isTrapped && (this.stopped || (this.stop(Mx), (0, Qx.i)(null)), !0)
       }
-      stopIfTrapped(bb) {
-        return !(null === this.module || !(0, eb.i)(this.module, bb)) && (this.stopForTrap(bb), !0)
+      stopIfTrapped(xx) {
+        return !(null === this.module || !(0, Cx.l)(this.module, xx)) && (this.stopForTrap(xx), !0)
       }
-      stopForTrap(bb) {
-        this.stop(`their module trapped: ${(0,hb.i)(bb)}`), (0, Ob.f)(null), (0, tb.f)("previews", bb)
+      stopForTrap(xx) {
+        this.stop(`their module trapped: ${(0,Wx.m)(xx)}`), (0, Qx.i)(null), (0, tx.h)("previews", xx)
       }
-      stop(bb) {
-        this.stopped = !0, this.stopCause ??= bb;
-        for (const Lb of this.previews.values()) Lb.abandon()
+      stop(xx) {
+        this.stopped = !0, this.stopCause ??= xx;
+        for (const px of this.previews.values()) px.abandon()
       }
-      logError(bb, Lb) {
-        const Qb = `${bb}:${Lb}`;
-        this.loggedErrors.has(Qb) || (this.loggedErrors.add(Qb), console.warn(`${qb} error ${bb} (detail ${Lb})`))
+      logError(xx, px) {
+        const gx = `${xx}:${px}`;
+        this.loggedErrors.has(gx) || (this.loggedErrors.add(gx), console.warn(`${Vx} error ${xx} (detail ${px})`))
       }
     }
-    let mL = null;
+    let zp = null;
 
-    function AL() {
-      return mL ??= new fL(function() {
-        const bb = (0, gb.n)(Tb.clientSideServerUrls.staticUrl, {
-          packUrl: bb => {
-            var Lb, Qb;
-            return null !== (Lb = null === (Qb = Kb.f.current) || void 0 === Qb ? void 0 : Qb.modelUrl(bb)) && void 0 !== Lb ? Lb : null
+    function kp() {
+      return zp ??= new fp(function() {
+        const xx = (0, Lx.s)(lx.clientSideServerUrls.staticUrl, {
+          packUrl: xx => {
+            var px, gx;
+            return null !== (px = null === (gx = Hx.h.current) || void 0 === gx ? void 0 : gx.modelUrl(xx)) && void 0 !== px ? px : null
           }
         });
         return {
-          loadModule: SL,
-          startModels: async bb => {
+          loadModule: bp,
+          startModels: async xx => {
             const {
-              pageModelPool: Lb
-            } = await Qb.e(56).then((() => Qb(58258))), {
-              pool: Yb
-            } = Lb(bb);
-            return (bb, Lb) => Yb.build(bb, Lb)
+              pageModelPool: px
+            } = await gx.e(56).then((() => gx(58074))), {
+              pool: Zx
+            } = px(xx);
+            return (xx, px) => Zx.build(xx, px)
           },
-          fetchAnimations: async () => rb(await (0, Yb.G)(QL())),
-          playerFile: async () => (await (0, gb.k)()).PLAYER_FILE,
-          onAnimationsFailed: (bb, Lb) => {
-            fb("previewAnimations", QL(), bb, Lb)
+          fetchAnimations: async () => Fx(await (0, Zx.M)(gp())),
+          playerFile: async () => (await (0, Lx.q)()).PLAYER_FILE,
+          onAnimationsFailed: (xx, px) => {
+            fx("previewAnimations", gp(), xx, px)
           },
-          provideBuiltInAnimationPack: bb => {
-            wb().provide(bb)
+          provideBuiltInAnimationPack: xx => {
+            ax().provide(xx)
           },
-          openExtras: Mb.C,
-          files: bb,
-          images: (0, Kb.m)((0, xb.l)(bb.url), (() => Kb.f.current)),
-          pack: Kb.f,
-          game: pb.c,
-          fetchModel: bb => (0, gb.f)(bb),
+          openExtras: ex.A,
+          files: xx,
+          images: (0, Hx.k)((0, hx.n)(xx.url), (() => Hx.h.current)),
+          pack: Hx.h,
+          game: Bx.b,
+          fetchModel: xx => (0, Lx.i)(xx),
           createCanvas: () => document.createElement("canvas"),
           dpr: () => window.devicePixelRatio,
           now: () => performance.now(),
-          requestFrame: bb => requestAnimationFrame(bb),
-          cancelFrame: bb => {
-            cancelAnimationFrame(bb)
+          requestFrame: xx => requestAnimationFrame(xx),
+          cancelFrame: xx => {
+            cancelAnimationFrame(xx)
           },
-          onRenderFailed: YL,
-          onFatal: (bb, Lb) => {
-            console.error(`${qb} the previews stopped: renderer error ${bb} (detail ${Lb})`)
+          onRenderFailed: Zp,
+          onFatal: (xx, px) => {
+            console.error(`${Vx} the previews stopped: renderer error ${xx} (detail ${px})`)
           },
           onDeviceLost: () => {
-            (0, Mb.E)() === Ib.d.webgpu && ((0, sb.e)((0, Gb.R)() ? (0, Nb.Y)((0, Gb.D)()) : null), ib.N.lost())
+            (0, ex.D)() === Dx.c.webgpu && ((0, qx.g)((0, Nx.S)() ? (0, Yx.U)((0, Nx.A)()) : null), cx.C.lost())
           },
           onDrew: () => {
-            ib.N.drew(), (0, zb.n)()
+            cx.C.drew(), (0, nx.r)()
           },
-          frameDue: zb.q,
-          heldLow: zb.p
+          frameDue: nx.v,
+          heldLow: nx.t
         }
-      }()), mL
+      }()), zp
     }
-    var FL = Qb(734),
-      wL = Qb(42316),
-      XL = Qb(5354);
-    const GL = {
+    var sp = gx(742),
+      ap = gx(42354),
+      wp = gx(5328);
+    const Np = {
       wave: 0,
       clap: 1,
       point: 2,
@@ -1025,349 +1025,349 @@ export const modules = {
       gunReady: 16,
       gunAimed: 17
     };
-    var TL = Qb(42849),
-      kL = Qb(40830),
-      iL = Qb(46023);
-    class aL {
+    var lp = gx(42889),
+      Ip = gx(40861),
+      cp = gx(45948);
+    class vp {
       constructor() {
         this.pet = null, this.aura = null, this.companions = {
           pet: null,
           aura: null
         }
       }
-      of(bb, Lb) {
-        const Qb = void 0 === bb ? null : (0, kL.h)(bb),
-          Yb = void 0 === Lb ? null : (0, kL.e)(Lb);
-        return Qb === this.pet && Yb === this.aura || (this.pet = Qb, this.aura = Yb, this.companions = {
-          pet: Qb && lL(Qb),
-          aura: Yb && NL(Yb)
+      of(xx, px) {
+        const gx = void 0 === xx ? null : (0, Ip.k)(xx),
+          Zx = void 0 === px ? null : (0, Ip.h)(px);
+        return gx === this.pet && Zx === this.aura || (this.pet = gx, this.aura = Zx, this.companions = {
+          pet: gx && dp(gx),
+          aura: Zx && Yp(Zx)
         }), this.companions
       }
     }
 
-    function lL(bb) {
-      var Lb;
-      const Qb = iL.COSMETIC_MODEL_KEYS.get(bb.model);
-      if (void 0 === Qb) return console.warn(`[bloxd-previews] pet model ${bb.model} isn't a Player attachment model`), null;
+    function dp(xx) {
+      var px;
+      const gx = cp.COSMETIC_MODEL_KEYS.get(xx.model);
+      if (void 0 === gx) return console.warn(`[bloxd-previews] pet model ${xx.model} isn't a Player attachment model`), null;
       const {
-        scale: Yb,
-        followOffset: Vb,
-        yawOffset: Hb,
-        bobAmplitude: Sb,
-        bobHz: rb,
-        clips: fb
-      } = bb;
+        scale: Zx,
+        followOffset: Px,
+        yawOffset: Ux,
+        bobAmplitude: bx,
+        bobHz: Fx,
+        clips: fx
+      } = xx;
       return {
-        model: Qb,
-        scale: Yb,
-        offset: Vb,
-        yawOffset: Hb,
-        bobAmplitude: Sb,
-        bobHz: rb,
-        flyClip: null !== (Lb = null === fb || void 0 === fb ? void 0 : fb.fly) && void 0 !== Lb ? Lb : null
+        model: gx,
+        scale: Zx,
+        offset: Px,
+        yawOffset: Ux,
+        bobAmplitude: bx,
+        bobHz: Fx,
+        flyClip: null !== (px = null === fx || void 0 === fx ? void 0 : fx.fly) && void 0 !== px ? px : null
       }
     }
 
-    function NL(bb) {
+    function Yp(xx) {
       const {
-        opts: Lb,
-        half: Qb
-      } = (0, TL.e)(bb);
+        opts: px,
+        half: gx
+      } = (0, lp.e)(xx);
       return {
-        opts: JSON.stringify(Lb),
-        offset: bb.offset,
-        half: Qb
+        opts: JSON.stringify(px),
+        offset: xx.offset,
+        half: gx
       }
     }
-    var sL = Qb(4768),
-      xL = Qb(39291),
-      zL = Qb(45290);
-    const PL = "[bloxd-previews]",
-      gL = new Uint32Array(5);
+    var qp = gx(4809),
+      hp = gx(39391),
+      np = gx(45273);
+    const op = "[bloxd-previews]",
+      Lp = new Uint32Array(5);
 
-    function JL(bb) {
-      return FL.l.indexOf(bb)
+    function Tp(xx) {
+      return sp.h.indexOf(xx)
     }
-    const eL = new WeakSet;
+    const Cp = new WeakSet;
 
-    function KL(bb) {
-      const Lb = (0, wL.e)(bb),
-        Qb = null === Lb ? -1 : pL(Lb);
-      return -1 !== Qb ? Qb : (eL.has(bb) || (eL.add(bb), console.warn(`${PL} an animation the previews' table lacks: the mob idles instead`)), -1)
-    }
-
-    function pL(bb) {
-      var Lb;
-      return null !== (Lb = GL[bb]) && void 0 !== Lb ? Lb : -1
+    function Hp(xx) {
+      const px = (0, ap.g)(xx),
+        gx = null === px ? -1 : Bp(px);
+      return -1 !== gx ? gx : (Cp.has(xx) || (Cp.add(xx), console.warn(`${op} an animation the previews' table lacks: the mob idles instead`)), -1)
     }
 
-    function ML(bb, Lb) {
+    function Bp(xx) {
+      var px;
+      return null !== (px = Np[xx]) && void 0 !== px ? px : -1
+    }
+
+    function ep(xx, px) {
       const {
-        canvas: Qb
-      } = Lb;
-      Qb.style.width = "100%", Qb.style.height = "100%", Qb.style.display = "block", bb.appendChild(Qb)
+        canvas: gx
+      } = px;
+      gx.style.width = "100%", gx.style.height = "100%", gx.style.display = "block", xx.appendChild(gx)
     }
 
-    function oL(bb) {
-      const Lb = bb.getBoundingClientRect();
-      return [Lb.width, Lb.height]
+    function Xp(xx) {
+      const px = xx.getBoundingClientRect();
+      return [px.width, px.height]
     }
-    class jL {
-      constructor(bb, Lb) {
-        this.preview = bb, this.showView = Lb
+    class yp {
+      constructor(xx, px) {
+        this.preview = xx, this.showView = px
       }
-      show(bb) {
-        this.showView(this.preview, bb)
+      show(xx) {
+        this.showView(this.preview, xx)
       }
-      resize(bb, Lb) {
-        this.preview.resize(bb, Lb)
+      resize(xx, px) {
+        this.preview.resize(xx, px)
       }
       close() {
         this.preview.close()
       }
     }
-    class IL {
-      constructor(bb) {
-        this.preview = bb, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = gL, this.tunings = new aL, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.detachControls = (0, sL.g)(bb), this.dev = {
-          canvas: () => bb.canvas,
-          captureFrame: Lb => (0, zL.b)((() => bb.isClosed ? null : bb.canvas), zb.b, Lb),
+    class Dp {
+      constructor(xx) {
+        this.preview = xx, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = Lp, this.tunings = new vp, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.detachControls = (0, qp.f)(xx), this.dev = {
+          canvas: () => xx.canvas,
+          captureFrame: px => (0, np.c)((() => xx.isClosed ? null : xx.canvas), nx.b, px),
           isolateHead: () => {
-            console.warn(`${PL} isolateHead: noa's character preview only`)
+            console.warn(`${op} isolateHead: noa's character preview only`)
           },
           isolatePet: () => {
-            console.warn(`${PL} isolatePet: noa's character preview only`)
+            console.warn(`${op} isolatePet: noa's character preview only`)
           },
           fitOutfit: () => {
-            console.warn(`${PL} fitOutfit: noa's character preview only`)
+            console.warn(`${op} fitOutfit: noa's character preview only`)
           }
-        }, this.apply(), this.ready = bb.untilSettled().then((() => {
-          if (bb.isStopped) throw new Error(`${PL} the previews stopped before the character drew: ${bb.whyStopped}`);
+        }, this.apply(), this.ready = xx.untilSettled().then((() => {
+          if (xx.isStopped) throw new Error(`${op} the previews stopped before the character drew: ${xx.whyStopped}`);
           this.built = !0
         }))
       }
       isReady() {
         return this.built && !this.preview.isClosed
       }
-      setCosmetic(bb, Lb) {
-        this.cosmetics[bb] = Lb, this.apply()
+      setCosmetic(xx, px) {
+        this.cosmetics[xx] = px, this.apply()
       }
-      setArmour(bb) {
-        bb.length === this.armour.length && bb.every(((bb, Lb) => bb === this.armour[Lb])) || (this.armour = bb, this.apply())
+      setArmour(xx) {
+        xx.length === this.armour.length && xx.every(((xx, px) => xx === this.armour[px])) || (this.armour = xx, this.apply())
       }
-      setParked(bb) {
-        this.preview.setParked(bb)
+      setParked(xx) {
+        this.preview.setParked(xx)
       }
-      setStill(bb) {
-        this.preview.setStill(bb)
+      setStill(xx) {
+        this.preview.setStill(xx)
       }
-      setNametag(bb) {
-        var Lb;
-        if (this.nametag = bb, null === (Lb = this.stopRasteringNametag) || void 0 === Lb || Lb.call(this), this.stopRasteringNametag = null, null === bb || void 0 === bb || !bb.name) return void this.preview.setNametag("", "null", "null");
-        const Qb = () => {
-          this.preview.setNametag(bb.name, JSON.stringify(bb.nameColour), JSON.stringify(bb.ranks))
+      setNametag(xx) {
+        var px;
+        if (this.nametag = xx, null === (px = this.stopRasteringNametag) || void 0 === px || px.call(this), this.stopRasteringNametag = null, null === xx || void 0 === xx || !xx.name) return void this.preview.setNametag("", "null", "null");
+        const gx = () => {
+          this.preview.setNametag(xx.name, JSON.stringify(xx.nameColour), JSON.stringify(xx.ranks))
         };
-        xL.n.untilLoadedFor(bb.name).then((() => {
-          this.nametag !== bb || this.preview.isClosed || (Qb(), this.stopRasteringNametag = (0, xL.j)(Qb))
+        hp.l.untilLoadedFor(xx.name).then((() => {
+          this.nametag !== xx || this.preview.isClosed || (gx(), this.stopRasteringNametag = (0, hp.h)(gx))
         }))
       }
-      playEmote(bb) {
-        null === bb || bb !== this.emote ? (this.emote = bb, this.apply()) : this.preview.replay()
+      playEmote(xx) {
+        null === xx || xx !== this.emote ? (this.emote = xx, this.apply()) : this.preview.replay()
       }
-      untilDrawn(bb) {
+      untilDrawn(xx) {
         return this.preview.untilSettled()
       }
-      setOrbit(bb) {
+      setOrbit(xx) {
         let {
-          yaw: Lb,
-          pitch: Qb,
-          radius: Yb
-        } = bb;
-        const Vb = this.preview.orbit;
-        null !== Vb && this.preview.setOrbit({
-          alpha: Lb,
-          beta: Qb,
-          radius: null !== Yb && void 0 !== Yb ? Yb : Vb.radius
+          yaw: px,
+          pitch: gx,
+          radius: Zx
+        } = xx;
+        const Px = this.preview.orbit;
+        null !== Px && this.preview.setOrbit({
+          alpha: px,
+          beta: gx,
+          radius: null !== Zx && void 0 !== Zx ? Zx : Px.radius
         })
       }
       resetCamera() {}
-      resize(bb, Lb, Qb) {
-        this.preview.resize(bb, Lb, void 0, Qb)
+      resize(xx, px, gx) {
+        this.preview.resize(xx, px, void 0, gx)
       }
       close() {
-        var bb;
-        null === (bb = this.stopRasteringNametag) || void 0 === bb || bb.call(this), this.detachControls(), this.preview.close()
+        var xx;
+        null === (xx = this.stopRasteringNametag) || void 0 === xx || xx.call(this), this.detachControls(), this.preview.close()
       }
       apply() {
-        var bb;
-        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, null === (bb = this.emote) ? -1 : pL(bb));
-        const Lb = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
-        Lb !== this.companions && (this.companions = Lb, this.preview.setCompanions(Lb))
+        var xx;
+        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, null === (xx = this.emote) ? -1 : Bp(xx));
+        const px = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
+        px !== this.companions && (this.companions = px, this.preview.setCompanions(px))
       }
     }
 
-    function EL(bb, Lb) {
+    function Jp(xx, px) {
       let {
-        mobType: Qb,
-        variation: Yb,
-        animation: Vb
-      } = Lb;
-      bb.setMob(JL(Qb), null !== Yb && void 0 !== Yb ? Yb : "", 1, KL(Vb))
+        mobType: gx,
+        variation: Zx,
+        animation: Px
+      } = px;
+      xx.setMob(Tp(gx), null !== Zx && void 0 !== Zx ? Zx : "", 1, Hp(Px))
     }
 
-    function OL(bb, Lb) {
+    function Qp(xx, px) {
       let {
-        mobType: Qb,
-        variation: Yb,
-        metaInfo: Vb,
-        tamed: Hb
-      } = Lb;
-      bb.setPet(JL(Qb), Yb, Vb, Hb)
+        mobType: gx,
+        variation: Zx,
+        metaInfo: Px,
+        tamed: Ux
+      } = px;
+      xx.setPet(Tp(gx), Zx, Px, Ux)
     }
-    const BL = {
+    const Kp = {
       aimed: .533 / 1.15 * 1.1,
       ready: .16 / .85 * 1.1
     };
-    class hL {
-      constructor(bb, Lb, Qb, Yb) {
+    class Wp {
+      constructor(xx, px, gx, Zx) {
         this.preview = null, this.closed = !1, this.figure = null, this.shown = !1, this.order = "", this.span = {
           left: 0,
           width: 0
-        }, this.lineup = [0, 0], this.given = null, this.loaded = !1, bb(Qb.width, Yb[1], Yb).then((bb => {
-          if (this.closed) return void bb.close();
+        }, this.lineup = [0, 0], this.given = null, this.loaded = !1, xx(gx.width, Zx[1], Zx).then((xx => {
+          if (this.closed) return void xx.close();
           const {
-            style: Qb
-          } = bb.canvas;
-          Qb.position = "absolute", Qb.top = "0", Qb.visibility = "hidden", ML(Lb, bb), this.preview = bb, this.apply()
-        })).catch((bb => {
-          console.error(`${PL} couldn't open a lineup figure`, bb)
+            style: gx
+          } = xx.canvas;
+          gx.position = "absolute", gx.top = "0", gx.visibility = "hidden", ep(px, xx), this.preview = xx, this.apply()
+        })).catch((xx => {
+          console.error(`${op} couldn't open a lineup figure`, xx)
         }))
       }
-      update(bb, Lb, Qb, Yb, Vb) {
-        this.figure = bb, this.shown = Lb, this.order = Qb, this.span = Yb, this.lineup = Vb, this.apply()
+      update(xx, px, gx, Zx, Px) {
+        this.figure = xx, this.shown = px, this.order = gx, this.span = Zx, this.lineup = Px, this.apply()
       }
       close() {
-        var bb;
-        this.closed = !0, null === (bb = this.preview) || void 0 === bb || bb.close(), this.preview = null
+        var xx;
+        this.closed = !0, null === (xx = this.preview) || void 0 === xx || xx.close(), this.preview = null
       }
       apply() {
-        var bb;
+        var xx;
         const {
-          preview: Lb,
-          figure: Qb,
-          lineup: Yb
+          preview: px,
+          figure: gx,
+          lineup: Zx
         } = this;
-        if (null === Lb || null === Qb) return;
-        if (this.given !== Qb) {
-          var Vb;
-          this.given = Qb, this.loaded = !1;
-          const bb = null === Qb.TE ? 0 : null !== (Vb = (0, XL.c)(Qb.TE)) && void 0 !== Vb ? Vb : 0;
-          Lb.setFigure(function(bb) {
-            return JSON.stringify(Object.fromEntries(bb.cosmetics))
-          }(Qb), bb, KL(Qb.animation), Qb.size), Lb.untilSettled().then((() => {
-            this.given === Qb && (this.loaded = !0, this.apply())
+        if (null === px || null === gx) return;
+        if (this.given !== gx) {
+          var Px;
+          this.given = gx, this.loaded = !1;
+          const xx = null === gx.WC ? 0 : null !== (Px = (0, wp.d)(gx.WC)) && void 0 !== Px ? Px : 0;
+          px.setFigure(function(xx) {
+            return JSON.stringify(Object.fromEntries(xx.cosmetics))
+          }(gx), xx, Hp(gx.animation), gx.size), px.untilSettled().then((() => {
+            this.given === gx && (this.loaded = !0, this.apply())
           }))
         }
         const {
-          left: Hb,
-          width: Sb
+          left: Ux,
+          width: bx
         } = this.span;
-        Lb.resize(Sb, Yb[1], Yb);
+        px.resize(bx, Zx[1], Zx);
         const {
-          style: rb
-        } = Lb.canvas;
-        rb.top = -(null !== (bb = Qb.lift) && void 0 !== bb ? bb : 0) * Yb[1] + "px", rb.left = `${Hb}px`, rb.width = `${Sb}px`, rb.zIndex = this.order, rb.visibility = this.shown && this.loaded ? "visible" : "hidden"
+          style: Fx
+        } = px.canvas;
+        Fx.top = -(null !== (xx = gx.lift) && void 0 !== xx ? xx : 0) * Zx[1] + "px", Fx.left = `${Ux}px`, Fx.width = `${bx}px`, Fx.zIndex = this.order, Fx.visibility = this.shown && this.loaded ? "visible" : "hidden"
       }
     }
-    class tL {
-      constructor(bb, Lb) {
-        this.open = Lb, this.layer = void 0, this.figures = [], this.view = {
+    class tp {
+      constructor(xx, px) {
+        this.open = px, this.layer = void 0, this.figures = [], this.view = {
           figures: [],
           shown: []
-        }, this.size = void 0, this.size = oL(bb), this.layer = document.createElement("div");
+        }, this.size = void 0, this.size = Xp(xx), this.layer = document.createElement("div");
         const {
-          style: Qb
+          style: gx
         } = this.layer;
-        Qb.position = "relative", Qb.isolation = "isolate", Qb.overflow = "hidden", Qb.width = "100%", Qb.height = "100%", Qb.pointerEvents = "none", bb.appendChild(this.layer)
+        gx.position = "relative", gx.isolation = "isolate", gx.overflow = "hidden", gx.width = "100%", gx.height = "100%", gx.pointerEvents = "none", xx.appendChild(this.layer)
       }
-      show(bb) {
-        this.view = bb, this.place()
+      show(xx) {
+        this.view = xx, this.place()
       }
-      resize(bb, Lb) {
-        this.size = [bb, Lb], this.place()
+      resize(xx, px) {
+        this.size = [xx, px], this.place()
       }
       close() {
-        for (const bb of this.figures) bb.close();
+        for (const xx of this.figures) xx.close();
         this.figures = [], this.layer.remove()
       }
       place() {
         const {
-          figures: bb,
-          shown: Lb
+          figures: xx,
+          shown: px
         } = this.view;
-        for (const Yb of this.figures.splice(bb.length)) Yb.close();
+        for (const Zx of this.figures.splice(xx.length)) Zx.close();
         const {
-          size: Qb
+          size: gx
         } = this;
-        bb.forEach(((Yb, Vb) => {
-          var Hb;
-          const Sb = function(bb, Lb, Qb, Yb) {
-            let [Vb, Hb] = Yb;
-            const Sb = (bb + .5) * Vb / Lb,
-              rb = Math.min(Math.max(Vb / Lb, 2 * Qb * Hb), 2 * Math.max(Sb, Vb - Sb));
+        xx.forEach(((Zx, Px) => {
+          var Ux;
+          const bx = function(xx, px, gx, Zx) {
+            let [Px, Ux] = Zx;
+            const bx = (xx + .5) * Px / px,
+              Fx = Math.min(Math.max(Px / px, 2 * gx * Ux), 2 * Math.max(bx, Px - bx));
             return {
-              left: Sb - rb / 2,
-              width: rb
+              left: bx - Fx / 2,
+              width: Fx
             }
-          }(Vb, bb.length, function(bb) {
+          }(Px, xx.length, function(xx) {
             let {
-              animation: Lb,
-              size: Qb
-            } = bb;
+              animation: px,
+              size: gx
+            } = xx;
             const {
-              aimed: Yb,
-              ready: Vb
-            } = BL;
-            return (KL(Lb) === GL.gunAimed ? Yb : Vb) * Qb
-          }(Yb), Qb);
-          this.figures[Vb] ??= new hL(this.open, this.layer, Sb, Qb), this.figures[Vb].update(Yb, null !== (Hb = Lb[Vb]) && void 0 !== Hb && Hb, function(bb, Lb) {
-            return String(Math.round(1e3 * bb) + Lb)
-          }(Yb.size, Vb), Sb, Qb)
+              aimed: Zx,
+              ready: Px
+            } = Kp;
+            return (Hp(px) === Np.gunAimed ? Zx : Px) * gx
+          }(Zx), gx);
+          this.figures[Px] ??= new Wp(this.open, this.layer, bx, gx), this.figures[Px].update(Zx, null !== (Ux = px[Px]) && void 0 !== Ux && Ux, function(xx, px) {
+            return String(Math.round(1e3 * xx) + px)
+          }(Zx.size, Px), bx, gx)
         }))
       }
     }
-    const CL = {
-      player: Wb,
-      store: Db,
-      showcase: Ub
+    const Op = {
+      player: ux,
+      store: ix,
+      showcase: rx
     };
-    class qL {
-      constructor(bb) {
-        this.page = bb, this.client = "wasm"
+    class Vp {
+      constructor(xx) {
+        this.page = xx, this.client = "wasm"
       }
-      async openMob(bb) {
-        return new jL(await this.open(bb, yb), EL)
+      async openMob(xx) {
+        return new yp(await this.open(xx, Sx), Jp)
       }
-      async openPet(bb) {
-        return new jL(await this.open(bb, yb), OL)
+      async openPet(xx) {
+        return new yp(await this.open(xx, Sx), Qp)
       }
-      openMobLineup(bb) {
-        return new tL(bb, ((bb, Lb, Qb) => this.page.openPreview(yb, bb, Lb, Qb)))
+      openMobLineup(xx) {
+        return new tp(xx, ((xx, px, gx) => this.page.openPreview(Sx, xx, px, gx)))
       }
-      async openCharacter(bb, Lb) {
-        return new IL(await this.open(bb, CL[Lb]))
+      async openCharacter(xx, px) {
+        return new Dp(await this.open(xx, Op[px]))
       }
-      async open(bb, Lb) {
-        const [Qb, Yb] = oL(bb), Vb = await this.page.openPreview(Lb, Qb, Yb);
-        return ML(bb, Vb), Vb
+      async open(xx, px) {
+        const [gx, Zx] = Xp(xx), Px = await this.page.openPreview(px, gx, Zx);
+        return ep(xx, Px), Px
       }
     }
   },
-  56737: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
+  56553: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
   },
-  56744: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
+  56561: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

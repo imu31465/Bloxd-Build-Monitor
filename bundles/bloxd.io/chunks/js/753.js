@@ -1,197 +1,197 @@
 export const id = 753;
 export const ids = [753];
 export const modules = {
-  68685: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      rebuildScenePbrPipelines: () => rb,
-      rebuildSceneRenderables: () => fb
+  68253: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      rebuildScenePbrPipelines: () => Fx,
+      rebuildSceneRenderables: () => fx
     });
-    var Yb = Qb(57347),
-      Vb = (bb, Lb) => bb.order - Lb.order,
-      Hb = 8,
-      Sb = bb => fb(bb);
-    async function rb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      await mb(bb, "pbr", Lb)
+    var Zx = gx(57146),
+      Px = (xx, px) => xx.order - px.order,
+      Ux = 8,
+      bx = xx => fx(xx);
+    async function Fx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      await zx(xx, "pbr", px)
     }
-    async function fb(bb) {
-      await mb(bb, void 0, !1)
+    async function fx(xx) {
+      await zx(xx, void 0, !1)
     }
-    async function mb(bb, Lb, rb) {
-      const fb = bb;
-      if (!fb._built && !rb) return;
-      const mb = fb._lightListVersion ?? 0,
-        Ab = fb.surface.engine,
-        Fb = bb => {
-          fb._z ? bb.forEach((bb => bb())) : (0, Yb.f)(Ab, (() => bb.forEach((bb => bb()))))
+    async function zx(xx, px, Fx) {
+      const fx = xx;
+      if (!fx._built && !Fx) return;
+      const zx = fx._lightListVersion ?? 0,
+        kx = fx.surface.engine,
+        sx = xx => {
+          fx._z ? xx.forEach((xx => xx())) : (0, Zx.f)(kx, (() => xx.forEach((xx => xx()))))
         };
-      let wb = !1,
-        Xb = !1,
-        Gb = !1,
-        Tb = !1;
+      let ax = !1,
+        wx = !1,
+        Nx = !1,
+        lx = !1;
       try {
-        for (let bb = 1;; bb++) {
-          if (void 0 !== Lb) {
-            await kb();
+        for (let xx = 1;; xx++) {
+          if (void 0 !== px) {
+            await Ix();
             break
           }
-          if (ab(fb), await kb(), !ib(fb)) break;
-          if (bb >= Hb) {
-            fb._rebuildHook = Sb, Tb = !0, Xb = !0;
+          if (vx(fx), await Ix(), !cx(fx)) break;
+          if (xx >= Ux) {
+            fx._rebuildHook = bx, lx = !0, wx = !0;
             break
           }
         }
-        Gb = !0
+        Nx = !0
       } finally {
-        if (wb && (fb._renderables.sort(Vb), fb._renderableVersion++, fb._materialEpoch++, fb._built && fb._frameGraph.build()), void 0 === Lb && Gb && !Xb && (fb._lightListVersion ?? 0) === mb) {
-          const bb = fb._pendingTopologyRetirements?.splice(0);
-          bb?.length && Fb(bb), Tb || (fb._rebuildHook = void 0)
+        if (ax && (fx._renderables.sort(Px), fx._renderableVersion++, fx._materialEpoch++, fx._built && fx._frameGraph.build()), void 0 === px && Nx && !wx && (fx._lightListVersion ?? 0) === zx) {
+          const xx = fx._pendingTopologyRetirements?.splice(0);
+          xx?.length && sx(xx), lx || (fx._rebuildHook = void 0)
         }
       }
-      async function kb() {
-        for (const [bb, Yb] of fb._groups) {
-          if (void 0 !== Lb && bb._materialFamily !== Lb) continue;
-          if (0 === Yb.length) {
-            (Yb.o || Yb.r) && (lb(bb, Yb), wb = !0);
+      async function Ix() {
+        for (const [xx, Zx] of fx._groups) {
+          if (void 0 !== px && xx._materialFamily !== px) continue;
+          if (0 === Zx.length) {
+            (Zx.o || Zx.r) && (dx(xx, Zx), ax = !0);
             continue
           }
-          const Vb = fb._runtimeBuilds;
-          await (Vb?.wait(Yb));
-          let Hb = !1;
-          const rb = async () => {
-            const Lb = fb._runtimeBuilds,
-              Qb = [...Yb].filter((Lb => fb.meshes.includes(Lb) && Lb.material?._buildGroup === bb));
-            if (0 === Qb.length) return void lb(bb, Yb);
-            const Sb = !!Yb.r,
-              rb = fb._disposables.length,
-              mb = new Map,
-              Ab = new Map(Qb.map((bb => [bb, bb.material])));
-            for (const bb of Qb) {
-              const Qb = fb._meshDisposables.get(bb);
-              Qb && (mb.set(bb, Qb), fb._meshDisposables.delete(bb), Lb?.holdPendingDisposers(bb, Qb))
+          const Px = fx._runtimeBuilds;
+          await (Px?.wait(Zx));
+          let Ux = !1;
+          const Fx = async () => {
+            const px = fx._runtimeBuilds,
+              gx = [...Zx].filter((px => fx.meshes.includes(px) && px.material?._buildGroup === xx));
+            if (0 === gx.length) return void dx(xx, Zx);
+            const bx = !!Zx.r,
+              Fx = fx._disposables.length,
+              zx = new Map,
+              kx = new Map(gx.map((xx => [xx, xx.material])));
+            for (const xx of gx) {
+              const gx = fx._meshDisposables.get(xx);
+              gx && (zx.set(xx, gx), fx._meshDisposables.delete(xx), px?.holdPendingDisposers(xx, gx))
             }
-            let wb, Xb;
-            fb._p = bb => (Xb = bb, !0);
+            let ax, wx;
+            fx._p = xx => (wx = xx, !0);
             try {
-              wb = await bb(fb, Qb)
-            } catch (xb) {
-              Xb?.[1]();
-              for (const Vb of Qb) {
-                const Qb = mb.get(Vb),
-                  Hb = fb._meshDisposables.get(Vb);
-                if (Hb && Hb !== Qb)
-                  for (const bb of Hb) bb();
-                const Sb = fb.meshes.includes(Vb) && Vb.material === Ab.get(Vb) && Vb.material?._buildGroup === bb && Yb.includes(Vb);
-                Qb && Sb ? fb._meshDisposables.set(Vb, Qb) : (fb._meshDisposables.delete(Vb), Qb && Fb(Qb)), Qb && Lb?.releasePendingDisposers(Vb, Qb)
+              ax = await xx(fx, gx)
+            } catch (hx) {
+              wx?.[1]();
+              for (const Px of gx) {
+                const gx = zx.get(Px),
+                  Ux = fx._meshDisposables.get(Px);
+                if (Ux && Ux !== gx)
+                  for (const xx of Ux) xx();
+                const bx = fx.meshes.includes(Px) && Px.material === kx.get(Px) && Px.material?._buildGroup === xx && Zx.includes(Px);
+                gx && bx ? fx._meshDisposables.set(Px, gx) : (fx._meshDisposables.delete(Px), gx && sx(gx)), gx && px?.releasePendingDisposers(Px, gx)
               }
-              throw xb
+              throw hx
             } finally {
-              delete fb._p
+              delete fx._p
             }
-            if (fb._z || Vb?._d()) {
-              Xb?.[1]();
-              for (const Lb of Qb) {
-                const bb = fb._meshDisposables.get(Lb),
-                  Qb = mb.get(Lb);
-                if (bb && bb !== Qb)
-                  for (const Lb of bb) Lb();
-                fb._meshDisposables.delete(Lb)
+            if (fx._z || Px?._d()) {
+              wx?.[1]();
+              for (const px of gx) {
+                const xx = fx._meshDisposables.get(px),
+                  gx = zx.get(px);
+                if (xx && xx !== gx)
+                  for (const px of xx) px();
+                fx._meshDisposables.delete(px)
               }
-              for (const Lb of fb._disposables.splice(0)) Lb();
-              const bb = [...mb.values()].flat();
-              Fb(bb);
-              for (const [Qb, Yb] of mb) Lb?.releasePendingDisposers(Qb, Yb);
+              for (const px of fx._disposables.splice(0)) px();
+              const xx = [...zx.values()].flat();
+              sx(xx);
+              for (const [gx, Zx] of zx) px?.releasePendingDisposers(gx, Zx);
               return
             }
-            Xb?.[0](), bb._rebuildSingle = wb.rebuildSingle, Yb.r = fb._runtimeBuilds?.base(bb, wb.rebuildSingle) ?? wb.rebuildSingle, "pbr" === bb._materialFamily && wb._G && (Yb._w = null), Sb && Nb(fb, rb);
-            const Gb = new Set(Qb.filter((Lb => fb.meshes.includes(Lb) && Lb.material === Ab.get(Lb) && Lb.material?._buildGroup === bb && Yb.includes(Lb))));
-            if (Gb.size !== Qb.length && wb.renderables.some((bb => !bb.mesh))) {
-              for (const bb of Qb) {
-                const Qb = fb._meshDisposables.get(bb),
-                  Yb = mb.get(bb);
-                if (Qb && Qb !== Yb)
-                  for (const bb of Qb) bb();
-                Yb && fb.meshes.includes(bb) ? fb._meshDisposables.set(bb, Yb) : (fb._meshDisposables.delete(bb), Yb && Fb(Yb)), Yb && Lb?.releasePendingDisposers(bb, Yb)
+            wx?.[0](), xx._rebuildSingle = ax.rebuildSingle, Zx.r = fx._runtimeBuilds?.base(xx, ax.rebuildSingle) ?? ax.rebuildSingle, "pbr" === xx._materialFamily && ax._G && (Zx._w = null), bx && Yx(fx, Fx);
+            const Nx = new Set(gx.filter((px => fx.meshes.includes(px) && px.material === kx.get(px) && px.material?._buildGroup === xx && Zx.includes(px))));
+            if (Nx.size !== gx.length && ax.renderables.some((xx => !xx.mesh))) {
+              for (const xx of gx) {
+                const gx = fx._meshDisposables.get(xx),
+                  Zx = zx.get(xx);
+                if (gx && gx !== Zx)
+                  for (const xx of gx) xx();
+                Zx && fx.meshes.includes(xx) ? fx._meshDisposables.set(xx, Zx) : (fx._meshDisposables.delete(xx), Zx && sx(Zx)), Zx && px?.releasePendingDisposers(xx, Zx)
               }
-              return void(Hb = !0)
+              return void(Ux = !0)
             }
-            const Tb = new Set;
-            for (const bb of Qb)
-              if (Gb.has(bb)) Tb.add(bb.material), fb._runtimeBuilds?.reset(bb);
+            const lx = new Set;
+            for (const xx of gx)
+              if (Nx.has(xx)) lx.add(xx.material), fx._runtimeBuilds?.reset(xx);
               else {
-                const Qb = mb.get(bb),
-                  Yb = fb._meshDisposables.get(bb);
-                if (Yb && Yb !== Qb)
-                  for (const bb of Yb) bb();
-                Qb && fb.meshes.includes(bb) ? (fb._meshDisposables.set(bb, Qb), mb.delete(bb), Lb?.releasePendingDisposers(bb, Qb)) : fb._meshDisposables.delete(bb)
-              } for (const bb of Tb) bb._csmGen = (bb._csmGen ?? 0) + 1;
-            const kb = Yb.o,
-              ib = kb?.length ? new Set(kb) : null;
-            for (let bb = fb._renderables.length - 1; bb >= 0; bb--) {
-              const Lb = fb._renderables[bb];
-              (Gb.has(Lb.mesh) || ib?.has(Lb)) && fb._renderables.splice(bb, 1)
+                const gx = zx.get(xx),
+                  Zx = fx._meshDisposables.get(xx);
+                if (Zx && Zx !== gx)
+                  for (const xx of Zx) xx();
+                gx && fx.meshes.includes(xx) ? (fx._meshDisposables.set(xx, gx), zx.delete(xx), px?.releasePendingDisposers(xx, gx)) : fx._meshDisposables.delete(xx)
+              } for (const xx of lx) xx._csmGen = (xx._csmGen ?? 0) + 1;
+            const Ix = Zx.o,
+              cx = Ix?.length ? new Set(Ix) : null;
+            for (let xx = fx._renderables.length - 1; xx >= 0; xx--) {
+              const px = fx._renderables[xx];
+              (Nx.has(px.mesh) || cx?.has(px)) && fx._renderables.splice(xx, 1)
             }
-            const ab = wb.renderables.filter((bb => !bb.mesh || Gb.has(bb.mesh)));
-            fb._renderables.push(...ab), Yb.o = ab;
-            const sb = [...mb.values()].flat();
-            Fb(sb);
-            for (const [bb, Yb] of mb) Lb?.releasePendingDisposers(bb, Yb)
+            const vx = ax.renderables.filter((xx => !xx.mesh || Nx.has(xx.mesh)));
+            fx._renderables.push(...vx), Zx.o = vx;
+            const qx = [...zx.values()].flat();
+            sx(qx);
+            for (const [xx, Zx] of zx) px?.releasePendingDisposers(xx, Zx)
           }, {
-            X: mb
-          } = await Promise.resolve().then((() => Qb(68167))), Ab = 3;
-          for (let Lb = 1;; Lb++) {
-            if (Hb = !1, await mb(fb, bb, rb), fb._z || Vb?._d()) return void(Xb = !0);
-            if (!Hb) break;
-            if (Lb >= Ab) {
-              lb(bb, Yb), fb._rebuildHook = Sb, Tb = !0, Xb = !0;
+            X: zx
+          } = await Promise.resolve().then((() => gx(67730))), kx = 3;
+          for (let px = 1;; px++) {
+            if (Ux = !1, await zx(fx, xx, Fx), fx._z || Px?._d()) return void(wx = !0);
+            if (!Ux) break;
+            if (px >= kx) {
+              dx(xx, Zx), fx._rebuildHook = bx, lx = !0, wx = !0;
               break
             }
           }
-          Hb ? wb = !0 : wb = !0
+          Ux ? ax = !0 : ax = !0
         }
       }
 
-      function ib(bb) {
-        for (const Lb of bb.meshes) {
-          const Qb = Lb.material?._buildGroup;
-          if (Qb && !bb._groups.get(Qb)?.includes(Lb)) return !0
+      function cx(xx) {
+        for (const px of xx.meshes) {
+          const gx = px.material?._buildGroup;
+          if (gx && !xx._groups.get(gx)?.includes(px)) return !0
         }
         return !1
       }
 
-      function ab(bb) {
-        const Lb = new Map;
-        for (const Qb of bb.meshes) {
-          const bb = Qb.material?._buildGroup;
-          if (!bb) continue;
-          const Yb = Lb.get(bb);
-          Yb ? Yb.push(Qb) : Lb.set(bb, [Qb])
+      function vx(xx) {
+        const px = new Map;
+        for (const gx of xx.meshes) {
+          const xx = gx.material?._buildGroup;
+          if (!xx) continue;
+          const Zx = px.get(xx);
+          Zx ? Zx.push(gx) : px.set(xx, [gx])
         }
-        for (const [Qb, Yb] of bb._groups) {
-          const bb = Lb.get(Qb) ?? [];
-          (Yb.length !== bb.length || bb.some(((bb, Lb) => Yb[Lb] !== bb))) && (Yb.length = 0, Yb.push(...bb)), Lb.delete(Qb)
+        for (const [gx, Zx] of xx._groups) {
+          const xx = px.get(gx) ?? [];
+          (Zx.length !== xx.length || xx.some(((xx, px) => Zx[px] !== xx))) && (Zx.length = 0, Zx.push(...xx)), px.delete(gx)
         }
-        for (const [Qb, Yb] of Lb) {
-          const Lb = Yb;
-          bb._groups.set(Qb, Lb)
+        for (const [gx, Zx] of px) {
+          const px = Zx;
+          xx._groups.set(gx, px)
         }
       }
 
-      function lb(bb, Lb) {
-        const Qb = Lb.o;
-        if (Qb?.length) {
-          const bb = new Set(Qb);
-          for (let Lb = fb._renderables.length - 1; Lb >= 0; Lb--) bb.has(fb._renderables[Lb]) && fb._renderables.splice(Lb, 1)
+      function dx(xx, px) {
+        const gx = px.o;
+        if (gx?.length) {
+          const xx = new Set(gx);
+          for (let px = fx._renderables.length - 1; px >= 0; px--) xx.has(fx._renderables[px]) && fx._renderables.splice(px, 1)
         }
-        Lb.o = void 0, Lb.r = void 0, fb._runtimeBuilds?.dropBase(bb), fb._rebuildHook = Sb, Tb = !0
+        px.o = void 0, px.r = void 0, fx._runtimeBuilds?.dropBase(xx), fx._rebuildHook = bx, lx = !0
       }
 
-      function Nb(bb, Lb) {
-        const Qb = new Set(bb._disposables.slice(0, Lb));
-        for (let Yb = bb._disposables.length - 1; Yb >= Lb; Yb--) Qb.has(bb._disposables[Yb]) && bb._disposables.splice(Yb, 1)
+      function Yx(xx, px) {
+        const gx = new Set(xx._disposables.slice(0, px));
+        for (let Zx = xx._disposables.length - 1; Zx >= px; Zx--) gx.has(xx._disposables[Zx]) && xx._disposables.splice(Zx, 1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

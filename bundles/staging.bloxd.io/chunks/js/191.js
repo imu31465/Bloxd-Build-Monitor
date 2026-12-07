@@ -1,777 +1,777 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  45215: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => kb,
-      e: () => wb,
-      i: () => Gb,
-      m: () => Xb,
-      p: () => Tb
+  45188: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Ix,
+      h: () => ax,
+      j: () => Nx,
+      m: () => wx,
+      n: () => lx
     });
-    var Yb = Qb(424),
-      Vb = Qb(2891),
-      Hb = Qb(134),
-      Sb = Qb(40620),
-      rb = Qb(40850),
-      fb = Qb(40710),
-      mb = Qb(41086);
-    class Ab {
-      constructor(bb, Lb) {
-        this.pose = bb, this.nodes = void 0, this.nodes = bb.boneNames.map((bb => Lb.get(bb)))
+    var Zx = gx(462),
+      Px = gx(2935),
+      Ux = gx(142),
+      bx = gx(40660),
+      Fx = gx(40893),
+      fx = gx(40750),
+      zx = gx(41132);
+    class kx {
+      constructor(xx, px) {
+        this.pose = xx, this.nodes = void 0, this.nodes = xx.boneNames.map((xx => px.get(xx)))
       }
       get lengthSeconds() {
         return this.pose.clip.lengthSeconds
       }
-      write(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.pose.pose(bb, Lb), (0, mb.p)(this.pose, this.nodes)
+      write(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.pose.pose(xx, px), (0, zx.o)(this.pose, this.nodes)
       }
     }
 
-    function Fb(bb) {
-      bb.unfreezeWorldMatrix();
-      for (const Lb of bb.getChildren()) Fb(Lb)
+    function sx(xx) {
+      xx.unfreezeWorldMatrix();
+      for (const px of xx.getChildren()) sx(px)
     }
-    async function wb(bb, Lb, Qb, Yb) {
+    async function ax(xx, px, gx, Zx) {
       let {
-        keepTransforms: Vb,
-        backFaceCulling: Hb
-      } = Yb;
-      const Sb = await (0, fb.k)(Lb, bb),
-        rb = (0, fb.e)(null !== Qb && void 0 !== Qb ? Qb : Lb, bb, void 0, Hb);
-      (0, fb.l)(Sb, rb, {
-        keepTransforms: Vb,
-        backFaceCulling: Hb,
-        onProcessedMesh: Lb => {
-          bb.Mrb(Lb, !1), Lb.isVisible = !1
+        keepTransforms: Px,
+        backFaceCulling: Ux
+      } = Zx;
+      const bx = await (0, fx.l)(px, xx),
+        Fx = (0, fx.d)(null !== gx && void 0 !== gx ? gx : px, xx, void 0, Ux);
+      (0, fx.m)(bx, Fx, {
+        keepTransforms: Px,
+        backFaceCulling: Ux,
+        onProcessedMesh: px => {
+          xx.Ibx(px, !1), px.isVisible = !1
         }
       });
-      for (const fb of Sb.rootNodes) Fb(fb);
-      return Sb
+      for (const fx of bx.rootNodes) sx(fx);
+      return bx
     }
 
-    function Xb(bb, Lb) {
-      for (const Qb of [bb, ...bb.getChildMeshes()]) "isVisible" in Qb && (Qb.isVisible = Lb)
+    function wx(xx, px) {
+      for (const gx of [xx, ...xx.getChildMeshes()]) "isVisible" in gx && (gx.isVisible = px)
     }
 
-    function Gb(bb) {
-      const Lb = new Map;
-      for (const Qb of bb.getNodes()) Lb.set(Qb.name, Qb);
-      return Lb
+    function Nx(xx) {
+      const px = new Map;
+      for (const gx of xx.getNodes()) px.set(gx.name, gx);
+      return px
     }
 
-    function Tb(bb, Lb, Qb, Yb) {
-      Xb(bb, !0), (0, fb.t)(bb, Lb.overlayColour), Qb.attachTransformNode(bb, Yb, Qb.getNamedNode(Yb, Lb.destNode))
+    function lx(xx, px, gx, Zx) {
+      wx(xx, !0), (0, fx.p)(xx, px.overlayColour), gx.attachTransformNode(xx, Zx, gx.getNamedNode(Zx, px.destNode))
     }
-    class kb {
-      constructor(bb, Lb, Qb) {
-        this.hT = bb, this.thinInstMgr = Lb, this.p_ = Qb, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
+    class Ix {
+      constructor(xx, px, gx) {
+        this.Rl = xx, this.thinInstMgr = px, this.vG = gx, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-      loadModel(bb) {
+      loadModel(xx) {
         const {
-          modelGlb: Lb,
-          texture: Qb,
-          animation: Yb
-        } = bb, Vb = (0, fb.h)(Lb, Qb);
-        return Vb in this.modelCache || (this.modelCache[Vb] = (async () => {
+          modelGlb: px,
+          texture: gx,
+          animation: Zx
+        } = xx, Px = (0, fx.h)(px, gx);
+        return Px in this.modelCache || (this.modelCache[Px] = (async () => {
           try {
-            const Vb = Gb(await wb(this.hT, Lb, Qb, (0, rb.e)(bb))),
-              Hb = void 0 === Yb ? null : (0, mb.i)(Yb, (bb => {
-                const Lb = Vb.get(bb);
-                return Lb ? (0, mb.h)(Lb) : null
+            const Px = Nx(await ax(this.Rl, px, gx, (0, Fx.c)(xx))),
+              Ux = void 0 === Zx ? null : (0, zx.j)(Zx, (xx => {
+                const px = Px.get(xx);
+                return px ? (0, zx.i)(px) : null
               }));
             return {
-              nodesByName: Vb,
-              bones: null === Hb ? null : new Ab(Hb, Vb)
+              nodesByName: Px,
+              bones: null === Ux ? null : new kx(Ux, Px)
             }
-          } catch (Hb) {
-            throw delete this.modelCache[Vb], console.error(`Failed to load preview attachment ${Vb}:`, Hb), Hb
+          } catch (Ux) {
+            throw delete this.modelCache[Px], console.error(`Failed to load preview attachment ${Px}:`, Ux), Ux
           }
-        })()), this.modelCache[Vb]
+        })()), this.modelCache[Px]
       }
-      async update(bb, Lb) {
-        var Qb;
+      async update(xx, px) {
+        var gx;
         const {
-          thinInstMgr: Hb,
-          p_: Sb
+          thinInstMgr: Ux,
+          vG: bx
         } = this;
-        this.cosmeticNames[bb] = Lb;
-        const rb = this.attachmentsByType[bb];
-        if (rb)
+        this.cosmeticNames[xx] = px;
+        const Fx = this.attachmentsByType[xx];
+        if (Fx)
           for (const {
-              mesh: Vb,
-              destNode: mb,
-              bones: Ab,
-              walkPosed: Fb
+              mesh: Px,
+              destNode: zx,
+              bones: kx,
+              walkPosed: sx
             }
-            of rb) {
-            null !== Ab && (0, Yb.gb)(this.shownBones, Ab), null === Fb || void 0 === Fb || Fb.write(0, 0), Xb(Vb, !1);
-            const bb = Hb.getNamedNode(Sb, mb);
-            Hb.detachTransformNodeIfFound(Vb, Sb, bb)
+            of Fx) {
+            null !== kx && (0, Zx.nb)(this.shownBones, kx), null === sx || void 0 === sx || sx.write(0, 0), wx(Px, !1);
+            const xx = Ux.getNamedNode(bx, zx);
+            Ux.detachTransformNodeIfFound(Px, bx, xx)
           }
-        this.attachmentsByType[bb] = [];
-        const fb = (0, Vb.k)(bb, Lb);
-        if (null !== fb && void 0 !== fb && null !== (Qb = fb.attachments) && void 0 !== Qb && Qb.length)
-          for (const Yb of fb.attachments) {
-            let Qb;
+        this.attachmentsByType[xx] = [];
+        const fx = (0, Px.l)(xx, px);
+        if (null !== fx && void 0 !== fx && null !== (gx = fx.attachments) && void 0 !== gx && gx.length)
+          for (const Zx of fx.attachments) {
+            let gx;
             try {
-              Qb = await this.loadModel(Yb)
+              gx = await this.loadModel(Zx)
             } catch {
               continue
             }
-            if (this.cosmeticNames[bb] !== Lb) return;
-            const Vb = Qb.nodesByName.get(Yb.modelNode);
-            Vb ? (Tb(Vb, Yb, Hb, Sb), this.attachmentsByType[bb].push({
-              mesh: Vb,
-              modelGlb: Yb.modelGlb,
-              destNode: Yb.destNode,
-              nodesByName: Qb.nodesByName,
-              bones: Qb.bones,
+            if (this.cosmeticNames[xx] !== px) return;
+            const Px = gx.nodesByName.get(Zx.modelNode);
+            Px ? (lx(Px, Zx, Ux, bx), this.attachmentsByType[xx].push({
+              mesh: Px,
+              modelGlb: Zx.modelGlb,
+              destNode: Zx.destNode,
+              nodesByName: gx.nodesByName,
+              bones: gx.bones,
               walkBones: new Map,
               walkPosed: null
-            }), null !== Qb.bones && this.shownBones.push(Qb.bones)) : console.error(`Preview attachment node ${Yb.modelNode} not found in ${Yb.modelGlb}`)
+            }), null !== gx.bones && this.shownBones.push(gx.bones)) : console.error(`Preview attachment node ${Zx.modelNode} not found in ${Zx.modelGlb}`)
           }
       }
-      writeWalk(bb, Lb, Qb) {
-        for (const Yb in this.attachmentsByType)
-          for (const Vb of this.attachmentsByType[Yb]) {
-            const Yb = null === Vb.bones ? (0, Hb.b)(bb.attachmentClips, Vb.modelGlb) : void 0,
-              Sb = void 0 === Yb ? null : ib(Vb, Yb);
-            null !== Sb && (Sb.write(Lb * Sb.lengthSeconds, Qb), Vb.walkPosed = 0 === Qb ? null : Sb)
+      writeWalk(xx, px, gx) {
+        for (const Zx in this.attachmentsByType)
+          for (const Px of this.attachmentsByType[Zx]) {
+            const Zx = null === Px.bones ? (0, Ux.d)(xx.attachmentClips, Px.modelGlb) : void 0,
+              bx = void 0 === Zx ? null : cx(Px, Zx);
+            null !== bx && (bx.write(px * bx.lengthSeconds, gx), Px.walkPosed = 0 === gx ? null : bx)
           }
       }
-      writePoses(bb) {
-        for (const Lb of this.shownBones) Lb.write(bb)
+      writePoses(xx) {
+        for (const px of this.shownBones) px.write(xx)
       }
     }
 
-    function ib(bb, Lb) {
-      let Qb = bb.walkBones.get(Lb);
-      if (void 0 === Qb) {
+    function cx(xx, px) {
+      let gx = xx.walkBones.get(px);
+      if (void 0 === gx) {
         const {
-          nodesByName: Yb
-        } = bb, Vb = (0, mb.i)(Lb, (bb => {
-          const Lb = Yb.get(bb);
-          return Lb ? (Lb.rotationQuaternion ??= Sb.Quaternion.FromEulerVector(Lb.rotation), (0, mb.h)(Lb)) : null
+          nodesByName: Zx
+        } = xx, Px = (0, zx.j)(px, (xx => {
+          const px = Zx.get(xx);
+          return px ? (px.rotationQuaternion ??= bx.Quaternion.FromEulerVector(px.rotation), (0, zx.i)(px)) : null
         }));
-        Qb = null === Vb ? null : new Ab(Vb, Yb), bb.walkBones.set(Lb, Qb)
+        gx = null === Px ? null : new kx(Px, Zx), xx.walkBones.set(px, gx)
       }
-      return Qb
+      return gx
     }
   },
-  45183: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      openMobLineupPreview: () => Ub,
-      openMobPreview: () => Db,
-      openPetPreview: () => Zb
+  45152: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      openMobLineupPreview: () => rx,
+      openMobPreview: () => ix,
+      openPetPreview: () => mx
     });
-    var Yb = Qb(43994),
-      Vb = Qb(44275),
-      Hb = Qb(45190),
-      Sb = Qb(40741),
-      rb = Qb(40620),
-      fb = Qb(44442),
-      mb = Qb(45212),
-      Ab = Qb(42060),
-      Fb = Qb(40704),
-      wb = Qb(40680),
-      Xb = Qb(40612),
-      Gb = Qb(41947),
-      Tb = Qb(41940),
-      kb = Qb(41683),
-      ib = Qb(40850),
-      ab = Qb(40710),
-      lb = Qb(2962),
-      Nb = Qb(45215),
-      sb = Qb(2891);
-    const xb = new Map;
+    var Zx = gx(43953),
+      Px = gx(44206),
+      Ux = gx(45161),
+      bx = gx(40777),
+      Fx = gx(40660),
+      fx = gx(44353),
+      zx = gx(45179),
+      kx = gx(42111),
+      sx = gx(40746),
+      ax = gx(40724),
+      wx = gx(40656),
+      Nx = gx(42002),
+      lx = gx(41998),
+      Ix = gx(41729),
+      cx = gx(40893),
+      vx = gx(40750),
+      dx = gx(3009),
+      Yx = gx(45188),
+      qx = gx(2935);
+    const hx = new Map;
 
-    function zb(bb, Lb) {
-      const Qb = function(bb) {
-        return bb.flatMap((bb => {
-          var Lb;
-          let [Qb, Yb] = bb;
-          const Vb = void 0 === Yb || null === (Lb = (0, sb.k)(Qb, Yb)) || void 0 === Lb ? void 0 : Lb.attachments;
-          return null !== Vb && void 0 !== Vb ? Vb : []
+    function nx(xx, px) {
+      const gx = function(xx) {
+        return xx.flatMap((xx => {
+          var px;
+          let [gx, Zx] = xx;
+          const Px = void 0 === Zx || null === (px = (0, qx.l)(gx, Zx)) || void 0 === px ? void 0 : px.attachments;
+          return null !== Px && void 0 !== Px ? Px : []
         }))
-      }(Lb).map((Lb => function(bb, Lb) {
+      }(px).map((px => function(xx, px) {
         const {
-          modelGlb: Qb,
-          texture: Yb
-        } = Lb, Vb = (0, ib.e)(Lb), Hb = `${(0,ab.h)(Qb,Yb)}|${Vb.keepTransforms}`;
-        let Sb = xb.get(Hb);
-        return Sb || (Sb = (0, Nb.e)(bb, Qb, Yb, Vb).then(Nb.i, (bb => {
-          throw xb.delete(Hb), bb
-        })), xb.set(Hb, Sb)), Sb
-      }(bb, Lb).then((bb => ({
-        attachment: Lb,
-        nodes: bb
-      })), (bb => (console.error(`Mob preview: could not load ${Lb.modelGlb}`, bb), null)))));
-      return Promise.all(Qb).then((bb => bb.filter((bb => null !== bb))))
+          modelGlb: gx,
+          texture: Zx
+        } = px, Px = (0, cx.c)(px), Ux = `${(0,vx.h)(gx,Zx)}|${Px.keepTransforms}`;
+        let bx = hx.get(Ux);
+        return bx || (bx = (0, Yx.h)(xx, gx, Zx, Px).then(Yx.j, (xx => {
+          throw hx.delete(Ux), xx
+        })), hx.set(Ux, bx)), bx
+      }(xx, px).then((xx => ({
+        attachment: px,
+        nodes: xx
+      })), (xx => (console.error(`Mob preview: could not load ${px.modelGlb}`, xx), null)))));
+      return Promise.all(gx).then((xx => xx.filter((xx => null !== xx))))
     }
-    var Pb = Qb(41743),
-      gb = Qb(41704),
-      Jb = Qb(41375),
-      eb = Qb(41200);
-    Qb(45222), Qb(44679), Qb(45227);
-    const Kb = 22,
-      pb = 13,
-      Mb = Math.PI - Math.PI / 16,
-      ob = 6,
-      jb = Math.PI / 4;
-    let Ib = null;
-    const Eb = {},
-      Ob = new Map;
+    var ox = gx(41781),
+      Lx = gx(41749),
+      Tx = gx(41404),
+      Cx = gx(41227);
+    gx(45191), gx(44574), gx(45194);
+    const Hx = 22,
+      Bx = 13,
+      ex = Math.PI - Math.PI / 16,
+      Xx = 6,
+      yx = Math.PI / 4;
+    let Dx = null;
+    const Jx = {},
+      Qx = new Map;
 
-    function Bb() {
-      if (null !== Ib) return Ib;
-      const bb = document.createElement("canvas");
-      bb.classList.add("MobPreviewCanvas");
-      const Lb = new Yb.e(bb, !0, {
+    function Kx() {
+      if (null !== Dx) return Dx;
+      const xx = document.createElement("canvas");
+      xx.classList.add("MobPreviewCanvas");
+      const px = new Zx.c(xx, !0, {
         preserveDrawingBuffer: !0
       });
-      Lb.Irb = (0, lb.i)().eF.engine.Irb;
-      const Qb = new Vb.c(Lb);
-      Qb.clearColor = new Sb.c(0, 0, 0, 0), Qb.ambientColor = new Sb.Color3(1, 1, 1);
-      const mb = new Hb.b("ri", Math.PI / 2, Math.PI / 2, Kb, rb.jG.Zero(), Qb),
-        Ab = new fb.e("light", new rb.jG(-.1, 1, -.3), Qb);
-      return Ab.diffuse = new Sb.Color3(1, 1, 1), Ab.specular = new Sb.Color3(1, 1, 1), Ab.groundColor = new Sb.Color3(.5, .5, .5), Ib = {
-        engine: Lb,
-        hT: Qb,
-        canvas: bb,
-        camera: mb
-      }, Ib
+      px.cbx = (0, dx.g)().Ts.engine.cbx;
+      const gx = new Px.c(px);
+      gx.clearColor = new bx.b(0, 0, 0, 0), gx.ambientColor = new bx.Color3(1, 1, 1);
+      const zx = new Ux.b("Ic", Math.PI / 2, Math.PI / 2, Hx, Fx.rN.Zero(), gx),
+        kx = new fx.d("light", new Fx.rN(-.1, 1, -.3), gx);
+      return kx.diffuse = new bx.Color3(1, 1, 1), kx.specular = new bx.Color3(1, 1, 1), kx.groundColor = new bx.Color3(.5, .5, .5), Dx = {
+        engine: px,
+        Rl: gx,
+        canvas: xx,
+        camera: zx
+      }, Dx
     }
 
-    function hb(bb) {
-      return Eb[bb] ??= (0, kb.v)(bb, Bb().hT, !0).catch((Lb => {
-        throw delete Eb[bb], Lb
-      })), Eb[bb]
+    function Wx(xx) {
+      return Jx[xx] ??= (0, Ix.w)(xx, Kx().Rl, !0).catch((px => {
+        throw delete Jx[xx], px
+      })), Jx[xx]
     }
 
-    function tb(bb) {
-      let Lb = Ob.get(bb);
-      return Lb || (Lb = Jb.t[bb].loadModel(Bb().hT, !1).then((bb => (bb.NK(!1), bb)), (Lb => {
-        throw Ob.delete(bb), Lb
-      })), Ob.set(bb, Lb)), Lb
+    function tx(xx) {
+      let px = Qx.get(xx);
+      return px || (px = Tx.v[xx].loadModel(Kx().Rl, !1).then((xx => (xx.pT(!1), xx)), (px => {
+        throw Qx.delete(xx), px
+      })), Qx.set(xx, px)), px
     }
 
-    function Cb() {
-      return 2 * Kb * Math.tan(Bb().camera.fov / 2)
+    function Ox() {
+      return 2 * Hx * Math.tan(Kx().camera.fov / 2)
     }
 
-    function qb(bb) {
-      var Lb, Qb, Yb;
+    function Vx(xx) {
+      var px, gx, Zx;
       let {
-        mobType: Vb,
-        variation: Hb,
-        animation: Sb
-      } = bb, fb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, ib = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const sb = null !== (Lb = null === fb || void 0 === fb ? void 0 : fb.size) && void 0 !== Lb ? Lb : 1,
-        xb = null !== (Qb = null === fb || void 0 === fb ? void 0 : fb.cosmetics) && void 0 !== Qb ? Qb : [],
-        Kb = null !== (Yb = null === fb || void 0 === fb ? void 0 : fb.TE) && void 0 !== Yb ? Yb : null;
-      let ob = !1,
-        jb = null,
-        Ib = null;
+        mobType: Px,
+        variation: Ux,
+        animation: bx
+      } = xx, fx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, cx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const qx = null !== (px = null === fx || void 0 === fx ? void 0 : fx.size) && void 0 !== px ? px : 1,
+        hx = null !== (gx = null === fx || void 0 === fx ? void 0 : fx.cosmetics) && void 0 !== gx ? gx : [],
+        Hx = null !== (Zx = null === fx || void 0 === fx ? void 0 : fx.WC) && void 0 !== Zx ? Zx : null;
+      let Xx = !1,
+        yx = null,
+        Dx = null;
       const {
-        engine: Eb,
-        hT: Ob
-      } = Bb(), qb = Ob.onBeforeRenderObservable.add((() => {
-        var bb;
-        null === (bb = Ib) || void 0 === bb || bb.render(Eb.getDeltaTime())
-      })), ub = null === Kb ? null : tb(Kb).catch((bb => (console.error(`Mob preview: could not load ${Kb}`, bb), null)));
-      return Promise.all([hb(Vb), ub, zb(Bb().hT, xb)]).then((bb => {
-        var Lb, Qb, Yb, zb;
-        let [Eb, Ob, hb] = bb;
-        if (ob) return;
-        const tb = (0, lb.i)().eF.e_,
+        engine: Jx,
+        Rl: Qx
+      } = Kx(), Vx = Qx.onBeforeRenderObservable.add((() => {
+        var xx;
+        null === (xx = Dx) || void 0 === xx || xx.render(Jx.getDeltaTime())
+      })), Mx = null === Hx ? null : tx(Hx).catch((xx => (console.error(`Mob preview: could not load ${Hx}`, xx), null)));
+      return Promise.all([Wx(Px), Mx, nx(Kx().Rl, hx)]).then((xx => {
+        var px, gx, Zx, nx;
+        let [Jx, Qx, Wx] = xx;
+        if (Xx) return;
+        const tx = (0, dx.g)().Ts.lG,
           {
-            hitBoxDimensions: qb
-          } = (0, Ab.e)(Vb),
-          ub = pb / Math.max(qb.height, qb.width);
-        if (jb = (0, kb.i)(Vb, ub * sb, !0, !0), tb.setPosition(jb, ib, -qb.height * ub / 2 + (null !== (Lb = null === fb || void 0 === fb ? void 0 : fb.lift) && void 0 !== Lb ? Lb : 0) * Cb(), 0), tb.setRotationEulerY(jb, Mb), Eb.meshApi instanceof gb.c && xb.length > 0) {
-          for (const [bb, Lb] of xb) Eb.meshApi.updatePlayerCosmetic(null, jb, bb, Lb, !0);
-          ! function(bb, Lb) {
-            const Qb = (0, lb.i)().eF.e_;
+            hitBoxDimensions: Vx
+          } = (0, kx.g)(Px),
+          Mx = Bx / Math.max(Vx.height, Vx.width);
+        if (yx = (0, Ix.m)(Px, Mx * qx, !0, !0), tx.setPosition(yx, cx, -Vx.height * Mx / 2 + (null !== (px = null === fx || void 0 === fx ? void 0 : fx.lift) && void 0 !== px ? px : 0) * Ox(), 0), tx.setRotationEulerY(yx, ex), Jx.meshApi instanceof Lx.c && hx.length > 0) {
+          for (const [xx, px] of hx) Jx.meshApi.updatePlayerCosmetic(null, yx, xx, px, !0);
+          ! function(xx, px) {
+            const gx = (0, dx.g)().Ts.lG;
             for (const {
-                attachment: Hb,
-                nodes: Sb
+                attachment: Ux,
+                nodes: bx
               }
-              of bb) {
-              const bb = Sb.get(Hb.modelNode);
-              if (!bb) {
-                console.error(`Mob preview: attachment node ${Hb.modelNode} not found in ${Hb.modelGlb}`);
+              of xx) {
+              const xx = bx.get(Ux.modelNode);
+              if (!xx) {
+                console.error(`Mob preview: attachment node ${Ux.modelNode} not found in ${Ux.modelGlb}`);
                 continue
               }
-              let rb = null;
+              let Fx = null;
               try {
-                rb = (0, ab.b)(bb, `${bb.name}Worn`), (0, Nb.p)(rb, Hb, Qb, Lb)
-              } catch (Vb) {
-                var Yb;
-                console.error(`Mob preview: could not wear ${Hb.modelNode} of ${Hb.modelGlb}`, Vb), null === (Yb = rb) || void 0 === Yb || Yb.dispose()
+                Fx = (0, vx.b)(xx, `${xx.name}Worn`), (0, Yx.n)(Fx, Ux, gx, px)
+              } catch (Px) {
+                var Zx;
+                console.error(`Mob preview: could not wear ${Ux.modelNode} of ${Ux.modelGlb}`, Px), null === (Zx = Fx) || void 0 === Zx || Zx.dispose()
               }
             }
-          }(hb, jb)
-        } else Eb.meshApi.updateVariation(jb, Vb, null !== Hb && void 0 !== Hb ? Hb : "default");
-        null !== Kb && null !== Ob && function(bb, Lb, Qb, Yb) {
-          var Vb;
-          const Hb = Jb.t[bb],
-            Sb = (0, Gb.k)();
-          (0, Gb.e)(Hb, null === (Vb = (0, Pb.c)(Qb).meshMetadata.heldItemPositionParams) || void 0 === Vb ? void 0 : Vb.itemOffset, Sb);
-          const fb = eb.d * Sb.gF.y,
-            Ab = Sb.usesQuaternion ? Sb.quaternion : rb.Quaternion.FromEulerVector(Sb.rotation),
-            Fb = new mb.b(`${Lb.name}Hand`, Bb().hT);
-          Fb.position.qD((0, Tb.d)(Sb.position, Ab, fb, Hb.heldModelOffsetY())), Fb.rotationQuaternion = Ab, Fb.gF.set(Sb.gF.x, fb, Sb.gF.z), Lb.clone(`${Lb.name}Held`, Fb).NK(!0);
-          const wb = (0, lb.i)().eF.e_;
-          wb.attachTransformNode(Fb, Yb, wb.getNamedNode(Yb, "ArmRightMesh"))
-        }(Kb, Ob, Vb, jb), tb.set(jb, "aOpacity", 1);
-        const cb = null !== (Qb = (0, Pb.c)(Vb).meshMetadata.lifeformTypeForModelOverride) && void 0 !== Qb ? Qb : Vb;
-        Ib = new Xb.AnimatorState, Ib.thinInstMgr = tb, Ib.p_ = jb, Ib.ESb = tb.RSb(jb, 0), Ib.modelLifeformType = cb, Ib.nodeNameAliases = null !== (Yb = null === (zb = (0, Fb.b)(cb)) || void 0 === zb ? void 0 : zb.nodeNameAliases) && void 0 !== Yb ? Yb : null, Ib.startAnimation(Sb, wb.h.Movement)
-      })).catch((bb => {
-        console.error(`Mob preview: could not load ${Vb}`, bb)
+          }(Wx, yx)
+        } else Jx.meshApi.updateVariation(yx, Px, null !== Ux && void 0 !== Ux ? Ux : "default");
+        null !== Hx && null !== Qx && function(xx, px, gx, Zx) {
+          var Px;
+          const Ux = Tx.v[xx],
+            bx = (0, Nx.m)();
+          (0, Nx.h)(Ux, null === (Px = (0, ox.b)(gx).meshMetadata.heldItemPositionParams) || void 0 === Px ? void 0 : Px.itemOffset, bx);
+          const fx = Cx.c * bx.os.y,
+            kx = bx.usesQuaternion ? bx.quaternion : Fx.Quaternion.FromEulerVector(bx.rotation),
+            sx = new zx.d(`${px.name}Hand`, Kx().Rl);
+          sx.position.iJ((0, lx.d)(bx.position, kx, fx, Ux.heldModelOffsetY())), sx.rotationQuaternion = kx, sx.os.set(bx.os.x, fx, bx.os.z), px.clone(`${px.name}Held`, sx).pT(!0);
+          const ax = (0, dx.g)().Ts.lG;
+          ax.attachTransformNode(sx, Zx, ax.getNamedNode(Zx, "ArmRightMesh"))
+        }(Hx, Qx, Px, yx), tx.set(yx, "aOpacity", 1);
+        const Gx = null !== (gx = (0, ox.b)(Px).meshMetadata.lifeformTypeForModelOverride) && void 0 !== gx ? gx : Px;
+        Dx = new wx.AnimatorState, Dx.thinInstMgr = tx, Dx.vG = yx, Dx.CUx = tx.VUx(yx, 0), Dx.modelLifeformType = Gx, Dx.nodeNameAliases = null !== (Zx = null === (nx = (0, sx.e)(Gx)) || void 0 === nx ? void 0 : nx.nodeNameAliases) && void 0 !== Zx ? Zx : null, Dx.startAnimation(bx, ax.g.Movement)
+      })).catch((xx => {
+        console.error(`Mob preview: could not load ${Px}`, xx)
       })), () => {
-        ob = !0, Ob.onBeforeRenderObservable.remove(qb), null !== jb && (0, lb.i)().eF.e_.delete(jb)
+        Xx = !0, Qx.onBeforeRenderObservable.remove(Vx), null !== yx && (0, dx.g)().Ts.lG.delete(yx)
       }
     }
 
-    function ub(bb, Lb) {
-      return qb({
+    function Mx(xx, px) {
+      return Vx({
         mobType: "NPC",
         variation: null,
-        animation: bb.animation
-      }, bb, Lb)
+        animation: xx.animation
+      }, xx, px)
     }
 
-    function cb(bb) {
+    function Gx(xx) {
       let {
-        mobType: Lb,
-        variation: Qb,
-        metaInfo: Yb,
-        tamed: Vb
-      } = bb, Hb = !1, Sb = null, rb = 0;
-      const fb = (0, lb.i)(),
-        mb = fb.eF.e_,
-        Ab = bb => {
-          rb += jb * (bb / 1e3) % (2 * Math.PI), mb.setRotationEulerY(Sb, rb)
+        mobType: px,
+        variation: gx,
+        metaInfo: Zx,
+        tamed: Px
+      } = xx, Ux = !1, bx = null, Fx = 0;
+      const fx = (0, dx.g)(),
+        zx = fx.Ts.lG,
+        kx = xx => {
+          Fx += yx * (xx / 1e3) % (2 * Math.PI), zx.setRotationEulerY(bx, Fx)
         };
-      return hb(Lb).then((bb => {
-        if (Hb) return;
-        Sb = (0, kb.i)(Lb, ob, !0, !0), mb.setPosition(Sb, 0, -ob, 0), bb.meshApi.updateVariation(Sb, Lb, Qb);
-        const rb = {
-          wool: "Sheared" !== Yb,
-          saddle: "Saddled" === Yb,
-          antlers: "Antlers" === Yb,
-          collar: Vb
+      return Wx(px).then((xx => {
+        if (Ux) return;
+        bx = (0, Ix.m)(px, Xx, !0, !0), zx.setPosition(bx, 0, -Xx, 0), xx.meshApi.updateVariation(bx, px, gx);
+        const Fx = {
+          wool: "Sheared" !== Zx,
+          saddle: "Saddled" === Zx,
+          antlers: "Antlers" === Zx,
+          collar: Px
         };
-        for (const [Lb, Qb] of Object.entries(rb)) mb.hasGroup(Sb, Lb) && bb.meshApi.setMeshGroupVisibility(Sb, Lb, Qb);
-        mb.set(Sb, "aOpacity", 1), fb.on("renderTickBegin", Ab)
-      })).catch((bb => {
-        console.error(`Pet preview: could not load ${Lb}`, bb)
+        for (const [px, gx] of Object.entries(Fx)) zx.hasGroup(bx, px) && xx.meshApi.setMeshGroupVisibility(bx, px, gx);
+        zx.set(bx, "aOpacity", 1), fx.on("renderTickBegin", kx)
+      })).catch((xx => {
+        console.error(`Pet preview: could not load ${px}`, xx)
       })), () => {
-        Hb = !0, fb.off("renderTickBegin", Ab), null !== Sb && mb.delete(Sb)
+        Ux = !0, fx.off("renderTickBegin", kx), null !== bx && zx.delete(bx)
       }
     }
-    class yb {
-      constructor(bb, Lb) {
-        this.place = Lb, this.remove = null;
+    class Sx {
+      constructor(xx, px) {
+        this.place = px, this.remove = null;
         const {
-          engine: Qb,
-          hT: Yb,
-          canvas: Vb
-        } = Bb();
-        bb.appendChild(Vb), Qb.resize(), Qb.runRenderLoop((() => {
-          Yb.render()
+          engine: gx,
+          Rl: Zx,
+          canvas: Px
+        } = Kx();
+        xx.appendChild(Px), gx.resize(), gx.runRenderLoop((() => {
+          Zx.render()
         }))
       }
-      show(bb) {
-        var Lb;
-        null === (Lb = this.remove) || void 0 === Lb || Lb.call(this), this.remove = this.place(bb)
+      show(xx) {
+        var px;
+        null === (px = this.remove) || void 0 === px || px.call(this), this.remove = this.place(xx)
       }
-      resize(bb, Lb) {
+      resize(xx, px) {
         const {
-          engine: Qb,
-          canvas: Yb
-        } = Bb();
-        Yb.width = bb, Yb.height = Lb, Qb.resize()
+          engine: gx,
+          canvas: Zx
+        } = Kx();
+        Zx.width = xx, Zx.height = px, gx.resize()
       }
       close() {
-        var bb;
-        Bb().engine.stopRenderLoop(), null === (bb = this.remove) || void 0 === bb || bb.call(this), this.remove = null
+        var xx;
+        Kx().engine.stopRenderLoop(), null === (xx = this.remove) || void 0 === xx || xx.call(this), this.remove = null
       }
     }
-    class Wb {
-      constructor(bb) {
+    class ux {
+      constructor(xx) {
         this.preview = void 0, this.view = {
           figures: [],
           shown: []
-        }, this.aspect = 1, this.placed = [], this.preview = new yb(bb, (() => () => {}))
+        }, this.aspect = 1, this.placed = [], this.preview = new Sx(xx, (() => () => {}))
       }
-      show(bb) {
-        bb.figures !== this.view.figures && this.preload(bb.figures), this.view = bb, this.place()
+      show(xx) {
+        xx.figures !== this.view.figures && this.preload(xx.figures), this.view = xx, this.place()
       }
-      resize(bb, Lb) {
-        this.preview.resize(bb, Lb), this.aspect = bb / Lb, this.place()
+      resize(xx, px) {
+        this.preview.resize(xx, px), this.aspect = xx / px, this.place()
       }
       close() {
         this.preview.close();
-        for (const bb of this.placed) null === bb || void 0 === bb || bb.remove();
+        for (const xx of this.placed) null === xx || void 0 === xx || xx.remove();
         this.placed = []
       }
-      preload(bb) {
-        const Lb = () => {};
-        hb("NPC").catch(Lb);
+      preload(xx) {
+        const px = () => {};
+        Wx("NPC").catch(px);
         for (const {
-            TE: Qb,
-            cosmetics: Yb
+            WC: gx,
+            cosmetics: Zx
           }
-          of bb) null !== Qb && tb(Qb).catch(Lb), zb(Bb().hT, Yb).catch(Lb)
+          of xx) null !== gx && tx(gx).catch(px), nx(Kx().Rl, Zx).catch(px)
       }
       place() {
         const {
-          figures: bb,
-          shown: Lb
-        } = this.view, Qb = bb.map(((Qb, Yb) => {
-          var Vb;
-          const Hb = null !== (Vb = this.placed[Yb]) && void 0 !== Vb ? Vb : null;
-          if (!Lb[Yb]) return null === Hb || void 0 === Hb || Hb.remove(), null;
-          const Sb = (rb = (Yb + .5) / bb.length, fb = this.aspect, (.5 - rb) * Cb() * fb);
-          var rb, fb;
-          return null !== Hb && Hb.figure === Qb && Hb.x === Sb ? Hb : (null === Hb || void 0 === Hb || Hb.remove(), {
-            figure: Qb,
-            x: Sb,
-            remove: ub(Qb, Sb)
+          figures: xx,
+          shown: px
+        } = this.view, gx = xx.map(((gx, Zx) => {
+          var Px;
+          const Ux = null !== (Px = this.placed[Zx]) && void 0 !== Px ? Px : null;
+          if (!px[Zx]) return null === Ux || void 0 === Ux || Ux.remove(), null;
+          const bx = (Fx = (Zx + .5) / xx.length, fx = this.aspect, (.5 - Fx) * Ox() * fx);
+          var Fx, fx;
+          return null !== Ux && Ux.figure === gx && Ux.x === bx ? Ux : (null === Ux || void 0 === Ux || Ux.remove(), {
+            figure: gx,
+            x: bx,
+            remove: Mx(gx, bx)
           })
         }));
-        for (const Yb of this.placed.slice(bb.length)) null === Yb || void 0 === Yb || Yb.remove();
-        this.placed = Qb
+        for (const Zx of this.placed.slice(xx.length)) null === Zx || void 0 === Zx || Zx.remove();
+        this.placed = gx
       }
     }
 
-    function Db(bb) {
-      return new yb(bb, qb)
+    function ix(xx) {
+      return new Sx(xx, Vx)
     }
 
-    function Ub(bb) {
-      return new Wb(bb)
+    function rx(xx) {
+      return new ux(xx)
     }
 
-    function Zb(bb) {
-      return new yb(bb, cb)
+    function mx(xx) {
+      return new Sx(xx, Gx)
     }
   },
-  42478: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => wb
+  42529: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => ax
     });
-    var Yb = Qb(40758),
-      Vb = Qb(40863),
-      Hb = Qb(40848),
-      Sb = Qb(40775),
-      rb = Qb(40765);
+    var Zx = gx(40787),
+      Px = gx(40908),
+      Ux = gx(40887),
+      bx = gx(40803),
+      Fx = gx(40791);
 
-    function fb(bb) {
-      return `\n\t\t\t\t${(0,rb.y)(bb,"mat2","rotate",[{name:"ang",type:"float"}],`\
+    function fx(xx) {
+      return `\n\t\t\t\t${(0,Fx.v)(xx,"mat2","rotate",[{name:"ang",type:"float"}],`\
       n\ t\ t\ t\ t\ t$ {
-        (0, rb.A)(bb, "float", "s", "sin(ang)")
+        (0, Fx.A)(xx, "float", "s", "sin(ang)")
       }\
       n\ t\ t\ t\ t\ t$ {
-        (0, rb.A)(bb, "float", "c", "cos(ang)")
+        (0, Fx.A)(xx, "float", "c", "cos(ang)")
       }\
       n\ t\ t\ t\ t\ treturn $ {
-        (0, rb.p)(bb, "mat2", "c", "s", "-s", "c")
+        (0, Fx.n)(xx, "mat2", "c", "s", "-s", "c")
       };\
       n\ t\ t\ t\ t`)}\n\t\t\t`
     }
 
-    function mb(bb, Lb) {
-      let Qb = (0, rb.ub)(bb, "skele" + (Lb - 1));
-      for (let Vb = Lb - 2; Vb >= 0; Vb--) Qb = (0, rb.nb)(bb, `boneIdx == ${Vb}`, (0, rb.ub)(bb, `skele${Vb}`), Qb);
-      const Yb = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,rb.A)(bb,"int","boneIdx",(0,rb.qb)(bb,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,rb.A)(bb,"vec3","bone",Qb)}\n\t\t\t\t${(0,rb.A)(bb,"vec2","pivot",(0,rb.p)(bb,"vec2","0.0",`${(0,rb.Ab)(bb,"position")}.z`))}\n\t\t\t\t${(0,rb.V)(bb)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${Yb}));`:`positionUpdated.yz += ${Yb};`}\n\t\t`
+    function zx(xx, px) {
+      let gx = (0, Fx.Cb)(xx, "skele" + (px - 1));
+      for (let Px = px - 2; Px >= 0; Px--) gx = (0, Fx.tb)(xx, `boneIdx == ${Px}`, (0, Fx.Cb)(xx, `skele${Px}`), gx);
+      const Zx = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,Fx.A)(xx,"int","boneIdx",(0,Fx.xb)(xx,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,Fx.A)(xx,"vec3","bone",gx)}\n\t\t\t\t${(0,Fx.A)(xx,"vec2","pivot",(0,Fx.n)(xx,"vec2","0.0",`${(0,Fx.Kb)(xx,"position")}.z`))}\n\t\t\t\t${(0,Fx.bb)(xx)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${Zx}));`:`positionUpdated.yz += ${Zx};`}\n\t\t`
     }
 
-    function Ab(bb) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,rb.p)(bb,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    function kx(xx) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,Fx.n)(xx,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
     }
-    const Fb = {
+    const sx = {
         x: 0,
         y: 0,
         z: 0,
-        HF(bb, Lb) {
-          return this.x = bb[Lb], this.y = bb[Lb + 1], this.z = bb[Lb + 2], this
+        ps(xx, px) {
+          return this.x = xx[px], this.y = xx[px + 1], this.z = xx[px + 2], this
         }
       },
-      wb = {
+      ax = {
         name: "Cape",
         className: "CapeMaterialPlugin",
         priority: 200,
-        defines: (bb, Lb) => ({
-          ...(0, Yb.d)("CAPE"),
-          BLOXD_CAPE_BONES: `${bb}`,
-          BLOXD_CAPE_MAX_Y: (0, Vb.zb)(Lb)
+        defines: (xx, px) => ({
+          ...(0, Zx.b)("CAPE"),
+          BLOXD_CAPE_BONES: `${xx}`,
+          BLOXD_CAPE_MAX_Y: (0, Px.Cb)(px)
         }),
-        getUniforms(bb) {
-          return (0, Hb.b)(function(bb) {
-            const Lb = [];
-            for (let Qb = 0; Qb < bb; Qb++) Lb.push({
-              name: `skele${Qb}`,
+        getUniforms(xx) {
+          return (0, Ux.c)(function(xx) {
+            const px = [];
+            for (let gx = 0; gx < xx; gx++) px.push({
+              name: `skele${gx}`,
               type: "highp vec3"
             });
-            return Lb
-          }(this.skeleLen), "vertex", bb)
+            return px
+          }(this.skeleLen), "vertex", xx)
         },
-        bind(bb) {
-          for (let Lb = 0; Lb < this.skeleLen; Lb++) bb.updateVector3(`skele${Lb}`, Fb.HF(this.skele, 3 * Lb))
+        bind(xx) {
+          for (let px = 0; px < this.skeleLen; px++) xx.updateVector3(`skele${px}`, sx.ps(this.skele, 3 * px))
         },
         uniformsVersion() {
           return this.bonesVersion
         },
-        getCustomCode(bb, Lb) {
-          return "vertex" !== bb ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: fb(Lb),
-            CUSTOM_VERTEX_UPDATE_POSITION: mb(Lb, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: Ab(Lb)
+        getCustomCode(xx, px) {
+          return "vertex" !== xx ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: fx(px),
+            CUSTOM_VERTEX_UPDATE_POSITION: zx(px, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: kx(px)
           }
         }
       };
-    (0, Sb.n)(wb)
+    (0, bx.k)(ax)
   },
-  42371: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Ab,
-      f: () => Fb
+  42416: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => kx,
+      d: () => sx
     });
-    var Yb = Qb(40758),
-      Vb = Qb(40848),
-      Hb = Qb(40765),
-      Sb = Qb(40775);
-    const rb = "bloxdTextLodBias",
-      fb = [{
-        name: rb,
+    var Zx = gx(40787),
+      Px = gx(40887),
+      Ux = gx(40791),
+      bx = gx(40803);
+    const Fx = "bloxdTextLodBias",
+      fx = [{
+        name: Fx,
         type: "float"
       }],
-      mb = "bloxdTextSample",
-      Ab = {
+      zx = "bloxdTextSample",
+      kx = {
         planes: -.5,
         boards: -.5
       },
-      Fb = {
+      sx = {
         name: "TextSampler",
         className: "TextSamplerMaterialPlugin",
         priority: 60,
-        defines: () => (0, Yb.d)("TEXT_SAMPLER"),
-        getUniforms: bb => (0, Vb.b)(fb, "fragment", bb),
-        bind(bb) {
-          bb.updateFloat(rb, this.lodBias)
+        defines: () => (0, Zx.b)("TEXT_SAMPLER"),
+        getUniforms: xx => (0, Px.c)(fx, "fragment", xx),
+        bind(xx) {
+          xx.updateFloat(Fx, this.lodBias)
         },
         uniformsVersion: () => 0,
-        getCustomCode(bb, Lb) {
-          if ("fragment" !== bb) return null;
-          const Qb = (0, Hb.E)(Lb, `vec4 ${mb}(sampler2D s, vec2 uv, float bias)`, `fn ${mb}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            Yb = (0, Hb.E)(Lb, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            Vb = `${(0,Hb.L)(Lb,"vDiffuseUV")} + uvOffset`,
-            Sb = (0, Hb.E)(Lb, `${mb}(diffuseSampler, ${Vb}, ${(0,Hb.ub)(Lb,rb)})`, `${mb}(diffuseSampler, diffuseSamplerSampler, ${Vb}, ${(0,Hb.ub)(Lb,rb)})`);
+        getCustomCode(xx, px) {
+          if ("fragment" !== xx) return null;
+          const gx = (0, Ux.K)(px, `vec4 ${zx}(sampler2D s, vec2 uv, float bias)`, `fn ${zx}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            Zx = (0, Ux.K)(px, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            Px = `${(0,Ux.W)(px,"vDiffuseUV")} + uvOffset`,
+            bx = (0, Ux.K)(px, `${zx}(diffuseSampler, ${Px}, ${(0,Ux.Cb)(px,Fx)})`, `${zx}(diffuseSampler, diffuseSamplerSampler, ${Px}, ${(0,Ux.Cb)(px,Fx)})`);
           return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${Qb} {\n\t\t\t\t\t${(0,Hb.A)(Lb,"vec4","texel",Yb)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,Hb.p)(Lb,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,Hb.p)(Lb,"vec3","0.0")}, ${(0,Hb.p)(Lb,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, Hb.B)(Lb)]: `baseColor = ${Sb};`
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${gx} {\n\t\t\t\t\t${(0,Ux.A)(px,"vec4","texel",Zx)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,Ux.n)(px,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,Ux.n)(px,"vec3","0.0")}, ${(0,Ux.n)(px,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, Ux.E)(px)]: `baseColor = ${bx};`
           }
         }
       };
-    (0, Sb.n)(Fb)
+    (0, bx.k)(sx)
   },
-  45227: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      CapeMaterialPlugin: () => Nb,
-      HueTintMaterialPlugin: () => sb,
-      LifeformMaterialPlugin: () => xb,
-      OverlayMaterialPlugin: () => zb
+  45194: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      CapeMaterialPlugin: () => Yx,
+      HueTintMaterialPlugin: () => qx,
+      LifeformMaterialPlugin: () => hx,
+      OverlayMaterialPlugin: () => nx
     });
-    var Yb = Qb(45233),
-      Vb = Qb(41601);
-    class Hb extends((0, Yb.c)(Vb.d)) {}(0, Yb.f)(Vb.d, Hb);
-    var Sb = Qb(40857);
-    class rb extends((0, Yb.c)(Sb.d)) {}(0, Yb.f)(Sb.d, rb);
-    var fb = Qb(41442);
-    class mb extends((0, Yb.c)(fb.g)) {}(0, Yb.f)(fb.g, mb);
-    var Ab = Qb(40872),
-      Fb = Qb(44453),
-      wb = Qb(40868);
-    class Xb extends((0, Yb.c)(wb.f)) {
-      constructor(bb, Lb, Qb) {
-        super(bb, Lb, Qb), (0, Ab.j)(bb)
+    var Zx = gx(45202),
+      Px = gx(41641);
+    class Ux extends((0, Zx.c)(Px.c)) {}(0, Zx.e)(Px.c, Ux);
+    var bx = gx(40900);
+    class Fx extends((0, Zx.c)(bx.f)) {}(0, Zx.e)(bx.f, Fx);
+    var fx = gx(41465);
+    class zx extends((0, Zx.c)(fx.f)) {}(0, Zx.e)(fx.f, zx);
+    var kx = gx(40926),
+      sx = gx(44367),
+      ax = gx(40919);
+    class wx extends((0, Zx.c)(ax.f)) {
+      constructor(xx, px, gx) {
+        super(xx, px, gx), (0, kx.k)(xx)
       }
-      dispose(bb) {
-        (0, Ab.n)(this._material), super.dispose(bb)
+      dispose(xx) {
+        (0, kx.n)(this._material), super.dispose(xx)
       }
-    }(0, Yb.f)(wb.f, Xb), (0, wb.h)({
-      disableUnusedSpecularTerm: Yb.b,
-      isLightingDisabled: bb => bb instanceof Fb.StandardMaterial && bb.disableLighting
+    }(0, Zx.e)(ax.f, wx), (0, ax.g)({
+      disableUnusedSpecularTerm: Zx.b,
+      isLightingDisabled: xx => xx instanceof sx.StandardMaterial && xx.disableLighting
     });
-    var Gb = Qb(42371);
-    class Tb extends((0, Yb.c)(Gb.f)) {}(0, Yb.f)(Gb.f, Tb);
-    var kb = Qb(42478),
-      ib = Qb(40756),
-      ab = Qb(41714),
-      lb = Qb(40866);
-    class Nb extends((0, Yb.c)(kb.b)) {}(0, Yb.f)(kb.b, Nb);
-    class sb extends((0, Yb.c)(ib.e)) {}(0, Yb.f)(ib.e, sb);
-    class xb extends((0, Yb.c)(ab.l)) {}(0, Yb.f)(ab.l, xb);
-    class zb extends((0, Yb.c)(lb.c)) {}(0, Yb.f)(lb.c, zb)
+    var Nx = gx(42416);
+    class lx extends((0, Zx.c)(Nx.d)) {}(0, Zx.e)(Nx.d, lx);
+    var Ix = gx(42529),
+      cx = gx(40785),
+      vx = gx(41759),
+      dx = gx(40911);
+    class Yx extends((0, Zx.c)(Ix.e)) {}(0, Zx.e)(Ix.e, Yx);
+    class qx extends((0, Zx.c)(cx.b)) {}(0, Zx.e)(cx.b, qx);
+    class hx extends((0, Zx.c)(vx.l)) {}(0, Zx.e)(vx.l, hx);
+    class nx extends((0, Zx.c)(dx.b)) {}(0, Zx.e)(dx.b, nx)
   },
-  11061: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      g: () => Sb,
-      i: () => rb,
-      j: () => fb
+  11221: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Px,
+      d: () => bx,
+      g: () => Fx,
+      j: () => fx
     });
-    var Yb = Qb(30);
-    const Vb = "touchSprintChanged";
-    let Hb = !0;
+    var Zx = gx(32);
+    const Px = "touchSprintChanged";
+    let Ux = !0;
 
-    function Sb() {
-      return Hb
+    function bx() {
+      return Ux
     }
 
-    function rb(bb) {
-      bb !== Hb && (Hb = bb, Yb.i.YF(Vb, bb))
+    function Fx(xx) {
+      xx !== Ux && (Ux = xx, Zx.m.Ak(Px, xx))
     }
 
-    function fb(bb, Lb) {
-      return null !== bb && null !== Lb && bb > Lb
+    function fx(xx, px) {
+      return null !== xx && null !== px && xx > px
     }
   },
-  45233: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => ub,
-      c: () => lb,
-      f: () => nb
+  45202: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Mx,
+      c: () => dx,
+      e: () => Ex
     });
-    var Yb = Qb(44453),
-      Vb = Qb(45239),
-      Hb = Qb(45284),
-      Sb = Qb(45242),
-      rb = Qb(41415),
-      fb = Qb(41420),
-      mb = Qb(41424),
-      Ab = Qb(41432),
-      Fb = Qb(40841),
-      wb = Qb(40806),
-      Xb = Qb(40811),
-      Gb = Qb(45250),
-      Tb = Qb(40775),
-      kb = Qb(40792),
-      ib = Qb(40765);
+    var Zx = gx(44367),
+      Px = gx(45208),
+      Ux = gx(45262),
+      bx = gx(45213),
+      Fx = gx(41434),
+      fx = gx(41442),
+      zx = gx(41447),
+      kx = gx(41455),
+      sx = gx(40881),
+      ax = gx(40833),
+      wx = gx(40835),
+      Nx = gx(45219),
+      lx = gx(40803),
+      Ix = gx(40822),
+      cx = gx(40791);
 
-    function ab(bb, Lb) {
-      return Object.assign((function(bb, Qb, Yb, Vb) {
-        return Lb(this.featureState, bb, Qb, Yb, Vb)
+    function vx(xx, px) {
+      return Object.assign((function(xx, gx, Zx, Px) {
+        return px(this.featureState, xx, gx, Zx, Px)
       }), {
-        AF: bb
+        bs: xx
       })
     }
 
-    function lb(bb) {
-      const Lb = class extends Gb.c {
-          constructor(Lb, Qb) {
-            const Yb = (0, kb.cb)(Lb),
-              Vb = Yb && (0, kb.z)(Yb, bb.name);
-            for (var Hb = arguments.length, Sb = new Array(Hb > 2 ? Hb - 2 : 0), rb = 2; rb < Hb; rb++) Sb[rb - 2] = arguments[rb];
-            super(Lb, bb.name, bb.priority, Vb ? Vb.defines : bb.defines(...Sb), !1), this.featureState = void 0, this.featureState = Qb, this._pluginManager._addPlugin(this), this._enable(!0), (0, kb.B)(this._material, bb, this.featureState, this._pluginDefineNames)
+    function dx(xx) {
+      const px = class extends Nx.d {
+          constructor(px, gx) {
+            const Zx = (0, Ix.db)(px),
+              Px = Zx && (0, Ix.z)(Zx, xx.name);
+            for (var Ux = arguments.length, bx = new Array(Ux > 2 ? Ux - 2 : 0), Fx = 2; Fx < Ux; Fx++) bx[Fx - 2] = arguments[Fx];
+            super(px, xx.name, xx.priority, Px ? Px.defines : xx.defines(...bx), !1), this.featureState = void 0, this.featureState = gx, this._pluginManager._addPlugin(this), this._enable(!0), (0, Ix.C)(this._material, xx, this.featureState, this._pluginDefineNames)
           }
           getClassName() {
-            return bb.className
+            return xx.className
           }
-          isCompatible(bb) {
-            return bb === ib.d.GLSL || bb === ib.d.WGSL
+          isCompatible(xx) {
+            return xx === cx.e.GLSL || xx === cx.e.WGSL
           }
         },
-        Qb = (0, Tb.g)(bb);
-      for (const [Yb, Vb] of Object.entries(Tb.b)) {
-        const Hb = bb[Yb];
-        if (Hb) {
-          const bb = Qb[Yb];
-          Object.defineProperty(Lb.prototype, Vb, {
-            value: ab(Hb, bb),
+        gx = (0, lx.h)(xx);
+      for (const [Zx, Px] of Object.entries(lx.c)) {
+        const Ux = xx[Zx];
+        if (Ux) {
+          const xx = gx[Zx];
+          Object.defineProperty(px.prototype, Px, {
+            value: vx(Ux, xx),
             writable: !0,
             configurable: !0
           })
         }
       }
-      return Lb
+      return px
     }
-    class Nb extends(lb(rb.b)) {}
-    var sb = Qb(43994),
-      xb = Qb(45254),
-      zb = Qb(45262);
+    class Yx extends(dx(Fx.d)) {}
+    var qx = gx(43953),
+      hx = gx(45228),
+      nx = gx(45235);
 
-    function Pb(bb, Lb, Qb) {
-      return (0, zb.e)(Qb, Lb.urls, (() => async function(bb, Lb, Qb) {
+    function ox(xx, px, gx) {
+      return (0, nx.f)(gx, px.urls, (() => async function(xx, px, gx) {
         const {
-          width: Yb
-        } = bb[0].getSize(), Vb = bb.map(((bb, Qb) => {
-          var Vb;
-          const Hb = Math.round(bb.getSize().height / Yb),
-            Sb = null === Lb || void 0 === Lb ? void 0 : Lb[Qb];
+          width: Zx
+        } = xx[0].getSize(), Px = xx.map(((xx, gx) => {
+          var Px;
+          const Ux = Math.round(xx.getSize().height / Zx),
+            bx = null === px || void 0 === px ? void 0 : px[gx];
           return {
-            pixels: Sb && Sb.byteLength === Yb * Yb * Hb * 4 ? Sb : null !== (Vb = gb.get(bb.getInternalTexture())) && void 0 !== Vb ? Vb : bb._readPixelsSync(),
-            layers: Hb
+            pixels: bx && bx.byteLength === Zx * Zx * Ux * 4 ? bx : null !== (Px = Lx.get(xx.getInternalTexture())) && void 0 !== Px ? Px : xx._readPixelsSync(),
+            layers: Ux
           }
-        })), Hb = Math.min(Qb.MG().getCaps().texture2DArrayMaxLayerCount, 256), rb = (0, zb.b)(Vb, Yb, Hb).map((bb => {
+        })), Ux = Math.min(gx.uN().getCaps().texture2DArrayMaxLayerCount, 256), Fx = (0, nx.e)(Px, Zx, Ux).map((xx => {
           let {
-            pixels: Lb,
-            layers: Vb
-          } = bb;
+            pixels: px,
+            layers: Px
+          } = xx;
           return {
-            atlas: new xb.d(Lb, Yb, Yb, Vb, sb.e.TEXTUREFORMAT_RGBA, Qb, !0, !1, Sb.c.NEAREST_NEAREST_MIPLINEAR),
-            layers: Vb
+            atlas: new hx.d(px, Zx, Zx, Px, qx.c.TEXTUREFORMAT_RGBA, gx, !0, !1, bx.b.NEAREST_NEAREST_MIPLINEAR),
+            layers: Px
           }
         }));
-        return bb.forEach(((bb, Lb) => {
-          const Yb = bb.getInternalTexture();
-          gb.has(Yb) || (! function(bb, Lb) {
-            const Qb = Lb.createRawTexture(new Uint8Array(4), 1, 1, sb.e.TEXTUREFORMAT_RGBA, !1, !1, Sb.c.NEAREST_SAMPLINGMODE);
-            bb._hardwareTexture.release(), Lb.unbindAllTextures(), Qb._swapAndDie(bb, !1)
-          }(Yb, Qb.MG()), gb.set(Yb, Vb[Lb].pixels))
-        })), rb
-      }(bb, Lb.pixels, Qb)))
+        return xx.forEach(((xx, px) => {
+          const Zx = xx.getInternalTexture();
+          Lx.has(Zx) || (! function(xx, px) {
+            const gx = px.createRawTexture(new Uint8Array(4), 1, 1, qx.c.TEXTUREFORMAT_RGBA, !1, !1, bx.b.NEAREST_SAMPLINGMODE);
+            xx._hardwareTexture.release(), px.unbindAllTextures(), gx._swapAndDie(xx, !1)
+          }(Zx, gx.uN()), Lx.set(Zx, Px[px].pixels))
+        })), Fx
+      }(xx, px.pixels, gx)))
     }
-    const gb = new WeakMap;
-    var Jb = Qb(41437);
-    class eb extends(lb(fb.f)) {
-      constructor(bb, Lb) {
-        super(bb, Lb), this.loaded = new Set, this.mirrors = void 0, this.mirrors = Lb.textures.map((bb => bb.mirror)), Lb.useWebGL2 && !Lb.imagesPerAtlas.length && Lb.textureAtlases.splice(0, Lb.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((bb, Lb) => {
-          bb.onLoadObservable.add((bb => {
-            this.setTextureArrayData(bb, Lb).catch((bb => {
-              console.error(`Failed to build the texture arrays, at atlas ${Lb}`, bb)
+    const Lx = new WeakMap;
+    var Tx = gx(41460);
+    class Cx extends(dx(fx.g)) {
+      constructor(xx, px) {
+        super(xx, px), this.loaded = new Set, this.mirrors = void 0, this.mirrors = px.textures.map((xx => xx.mirror)), px.useWebGL2 && !px.imagesPerAtlas.length && px.textureAtlases.splice(0, px.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((xx, px) => {
+          xx.onLoadObservable.add((xx => {
+            this.setTextureArrayData(xx, px).catch((xx => {
+              console.error(`Failed to build the texture arrays, at atlas ${px}`, xx)
             }))
           }))
-        })), (0, Jb.g)(Lb, bb.shaderLanguage)
+        })), (0, Tx.i)(px, xx.shaderLanguage)
       }
-      async setTextureArrayData(bb, Lb) {
-        const Qb = this.featureState,
+      async setTextureArrayData(xx, px) {
+        const gx = this.featureState,
           {
-            width: Yb,
-            height: Vb
-          } = bb.getSize(),
-          Hb = this._material.shaderLanguage;
-        if (!Qb.useWebGL2) return void(0, Jb.d)(this._material, Qb, Lb, Yb, Math.round(Vb / Yb), Hb);
-        if (this.loaded.add(Lb), this.loaded.size < this.mirrors.length) return;
-        const Sb = await Pb(this.mirrors, Qb.sources, this._material.N_());
-        (0, Jb.b)(this._material, Qb, Sb, Yb, Hb)
+            width: Zx,
+            height: Px
+          } = xx.getSize(),
+          Ux = this._material.shaderLanguage;
+        if (!gx.useWebGL2) return void(0, Tx.f)(this._material, gx, px, Zx, Math.round(Px / Zx), Ux);
+        if (this.loaded.add(px), this.loaded.size < this.mirrors.length) return;
+        const bx = await ox(this.mirrors, gx.sources, this._material.pG());
+        (0, Tx.d)(this._material, gx, bx, Zx, Ux)
       }
     }
-    var Kb = Qb(45270),
-      pb = Qb(44495),
-      Mb = Qb(40620),
-      ob = Qb(45277),
-      jb = Qb(44613),
-      Ib = Qb(44484),
-      Eb = Qb(45212),
-      Ob = Qb(41056),
-      Bb = Qb(45280);
-    class hb extends Kb.e {
+    var Hx = gx(45242),
+      Bx = gx(44403),
+      ex = gx(40660),
+      Xx = gx(45247),
+      yx = gx(44517),
+      Dx = gx(44397),
+      Jx = gx(45179),
+      Qx = gx(41103),
+      Kx = gx(45256);
+    class Wx extends Hx.d {
       getData() {
         return null
       }
@@ -780,371 +780,371 @@ export const modules = {
         super._rebuild()
       }
     }
-    const tb = {
-      Mesh: ob.d,
-      TransformNode: Eb.b,
-      VF: Kb.e,
-      VertexBuffer: Kb.h,
-      BoundingInfo: pb.b,
-      jG: Mb.jG,
-      ArenaBuffer: hb,
-      SubMesh: Ib.b,
-      VertexData: jb.c,
-      MirroredGeometry: Bb.b,
-      meshFromArrays: Bb.c,
-      plainMeshFromArrays: Bb.d
+    const tx = {
+      Mesh: Xx.d,
+      TransformNode: Jx.d,
+      xs: Hx.d,
+      VertexBuffer: Hx.g,
+      BoundingInfo: Bx.d,
+      rN: ex.rN,
+      ArenaBuffer: Wx,
+      SubMesh: Dx.e,
+      VertexData: yx.b,
+      MirroredGeometry: Kx.d,
+      meshFromArrays: Kx.e,
+      plainMeshFromArrays: Kx.g
     };
-    (0, Ob.f)(tb);
-    var Cb = Qb(40872);
-    class qb extends(lb(Ab.g)) {
-      constructor(bb, Lb) {
-        if (super(bb, Lb), bb instanceof Yb.StandardMaterial && Lb.dirLightCount > 0) {
-          const Lb = bb,
-            Qb = Lb._blockDirtyMechanism;
-          Lb._blockDirtyMechanism = !0, bb.disableLighting = !0, Lb._blockDirtyMechanism = Qb;
-          const Yb = (0, kb.cb)(bb);
-          Yb && (Yb.disableLighting = !0, (0, kb.bb)(Yb))
-        }(0, Cb.j)(bb)
+    (0, Qx.i)(tx);
+    var Ox = gx(40926);
+    class Vx extends(dx(kx.j)) {
+      constructor(xx, px) {
+        if (super(xx, px), xx instanceof Zx.StandardMaterial && px.dirLightCount > 0) {
+          const px = xx,
+            gx = px._blockDirtyMechanism;
+          px._blockDirtyMechanism = !0, xx.disableLighting = !0, px._blockDirtyMechanism = gx;
+          const Zx = (0, Ix.db)(xx);
+          Zx && (Zx.disableLighting = !0, (0, Ix.$)(Zx))
+        }(0, Ox.k)(xx)
       }
-      dispose(bb) {
-        (0, Cb.n)(this._material), super.dispose(bb)
+      dispose(xx) {
+        (0, Ox.n)(this._material), super.dispose(xx)
       }
     }
 
-    function ub(bb, Lb) {
-      if (!(Lb instanceof Yb.StandardMaterial) || Lb.specularTexture) return;
+    function Mx(xx, px) {
+      if (!(px instanceof Zx.StandardMaterial) || px.specularTexture) return;
       const {
-        r: Qb,
-        g: Vb,
-        b: Hb
-      } = Lb.specularColor;
-      0 === Qb && 0 === Vb && 0 === Hb && (bb.SPECULARTERM = !1)
-    }(0, Ab.f)({
-      disableUnusedSpecularTerm: ub
+        r: gx,
+        g: Px,
+        b: Ux
+      } = px.specularColor;
+      0 === gx && 0 === Px && 0 === Ux && (xx.SPECULARTERM = !1)
+    }(0, kx.h)({
+      disableUnusedSpecularTerm: Mx
     });
-    var cb = Qb(40822),
-      yb = Qb(41069);
-    const Wb = new RegExp(`^#define ${mb.c}\\s*$`, "m");
-    class Db extends(lb(mb.e)) {
-      constructor(bb, Lb) {
-        super(bb, Lb), this.lG = !1, Lb.ditherOnlyWhileFading && (yb.d.add(bb), this.prewarmDitherTwins(bb))
+    var Gx = gx(40844),
+      Sx = gx(41115);
+    const ux = new RegExp(`^#define ${zx.b}\\s*$`, "m");
+    class ix extends(dx(zx.g)) {
+      constructor(xx, px) {
+        super(xx, px), this.DN = !1, px.ditherOnlyWhileFading && (Sx.g.add(xx), this.prewarmDitherTwins(xx))
       }
-      prewarmDitherTwins(bb) {
-        const Lb = new WeakSet;
-        bb.onEffectCreatedObservable.add((Qb => {
+      prewarmDitherTwins(xx) {
+        const px = new WeakSet;
+        xx.onEffectCreatedObservable.add((gx => {
           let {
-            effect: Yb,
-            subMesh: Vb
-          } = Qb;
-          if (this.featureState.prewarmingDither || Lb.has(Yb)) return;
-          Lb.add(Yb);
-          const Hb = null === Vb || void 0 === Vb ? void 0 : Vb.getMesh();
-          Hb && !Wb.test(Yb.defines) && bb.N_().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(Hb) || Lb.delete(Yb)
+            effect: Zx,
+            subMesh: Px
+          } = gx;
+          if (this.featureState.prewarmingDither || px.has(Zx)) return;
+          px.add(Zx);
+          const Ux = null === Px || void 0 === Px ? void 0 : Px.getMesh();
+          Ux && !ux.test(Zx.defines) && xx.pG().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(Ux) || px.delete(Zx)
           }))
         }))
       }
-      prewarmDither(bb) {
-        if (this.lG || bb.nC()) return !1;
-        const Lb = new Ib.b(0, 0, 0, 0, 0, bb, void 0, !1, !1);
+      prewarmDither(xx) {
+        if (this.DN || xx.Iy()) return !1;
+        const px = new Dx.e(0, 0, 0, 0, 0, xx, void 0, !1, !1);
         this.featureState.prewarmingDither = !0;
         try {
-          this._material.isReadyForSubMesh(bb, Lb)
+          this._material.isReadyForSubMesh(xx, px)
         } finally {
           this.featureState.prewarmingDither = !1
         }
-        return null !== Lb.effect
+        return null !== px.effect
       }
-      dispose(bb) {
-        this.lG = !0, super.dispose(bb)
+      dispose(xx) {
+        this.DN = !0, super.dispose(xx)
       }
     }
-    class Ub extends(lb(Fb.c)) {}
-    const Zb = new Map;
+    class rx extends(dx(sx.c)) {}
+    const mx = new Map;
 
-    function nb(bb, Lb) {
-      Zb.set(bb, Lb)
+    function Ex(xx, px) {
+      mx.set(xx, px)
     }
-    nb(rb.b, Nb), nb(fb.f, eb), nb(mb.e, Db), nb(Ab.g, qb), nb(Fb.c, Ub), (0, wb.b)({
-      create: (bb, Lb) => {
-        const Qb = new Yb.StandardMaterial(bb.name, Lb);
-        return (0, cb.n)(bb, Qb), Qb.detailMap._pluginDefineNames
+    Ex(Fx.d, Yx), Ex(fx.g, Cx), Ex(zx.g, ix), Ex(kx.j, Vx), Ex(sx.c, rx), (0, ax.d)({
+      create: (xx, px) => {
+        const gx = new Zx.StandardMaterial(xx.name, px);
+        return (0, Gx.p)(xx, gx), gx.detailMap._pluginDefineNames
       },
-      write: (bb, Lb, Qb) => {
-        (0, cb.P)(bb.mirror, Lb, Qb)
+      write: (xx, px, gx) => {
+        (0, Gx.Q)(xx.mirror, px, gx)
       },
-      addFeature: (bb, Lb, Qb) => {
-        const Yb = Zb.get(Lb.feature);
-        if (!Yb) throw new Error(`${Lb.feature.name} has no plugin class (registerPluginClass)`);
-        new Yb(bb.mirror, Lb.state, ...Qb)
+      addFeature: (xx, px, gx) => {
+        const Zx = mx.get(px.feature);
+        if (!Zx) throw new Error(`${px.feature.name} has no plugin class (registerPluginClass)`);
+        new Zx(xx.mirror, px.state, ...gx)
       },
-      texture: (bb, Lb, Qb) => {
+      texture: (xx, px, gx) => {
         let {
-          url: Yb,
-          noMipmap: Vb,
-          invertY: Hb,
-          samplingMode: rb,
-          data: fb,
-          sets: mb
-        } = Qb;
-        if (!fb) {
-          const Qb = new Sb.c(Yb, Lb, Vb, Hb, rb, null, ((bb, Lb) => {
-            (0, Xb.ab)(Yb, (0, Xb.pb)(bb, Lb))
+          url: Zx,
+          noMipmap: Px,
+          invertY: Ux,
+          samplingMode: Fx,
+          data: fx,
+          sets: zx
+        } = gx;
+        if (!fx) {
+          const gx = new bx.b(Zx, px, Px, Ux, Fx, null, ((xx, px) => {
+            (0, wx.Y)(Zx, (0, wx.jb)(xx, px))
           }));
-          return Object.assign(Qb, mb), void(0, Xb.R)(bb, Qb)
+          return Object.assign(gx, zx), void(0, wx.L)(xx, gx)
         }
-        const Ab = {},
-          Fb = new Promise(((bb, Lb) => {
-            Ab.onLoad = bb, Ab.onError = (bb, Qb) => {
-              Lb(new Error(`${fb.context}: ${(null===Qb||void 0===Qb?void 0:Qb.message)||bb||"Failed to load texture"}`))
+        const kx = {},
+          sx = new Promise(((xx, px) => {
+            kx.onLoad = xx, kx.onError = (xx, gx) => {
+              px(new Error(`${fx.context}: ${(null===gx||void 0===gx?void 0:gx.message)||xx||"Failed to load texture"}`))
             }
           })),
           {
-            mimeType: wb,
-            bytes: Gb,
-            label: Tb
-          } = fb,
-          kb = {
-            noMipmap: Vb,
+            mimeType: ax,
+            bytes: Nx,
+            label: lx
+          } = fx,
+          Ix = {
+            noMipmap: Px,
             invertY: !1,
-            samplingMode: rb,
-            ...Ab,
-            mimeType: wb,
+            samplingMode: Fx,
+            ...kx,
+            mimeType: ax,
             loaderOptions: void 0,
             useSRGBBuffer: !1
           },
-          ib = new Sb.c(null, Lb, kb);
-        cb.q.set(ib, Fb), Object.assign(ib, mb), ib.updateURL(Yb, Gb);
-        const ab = ib.getInternalTexture();
-        ab && (ab.label = Tb), bb.uvSet = ib.coordinatesIndex, bb.matrix.set((0, cb.K)(ib)), (0, Xb.R)(bb, ib)
+          cx = new bx.b(null, px, Ix);
+        Gx.s.set(cx, sx), Object.assign(cx, zx), cx.updateURL(Zx, Nx);
+        const vx = cx.getInternalTexture();
+        vx && (vx.label = lx), xx.uvSet = cx.coordinatesIndex, xx.matrix.set((0, Gx.J)(cx)), (0, wx.L)(xx, cx)
       },
-      cube: (bb, Lb, Qb) => {
+      cube: (xx, px, gx) => {
         let {
-          rootUrl: Yb,
-          files: Hb,
-          noMipmap: rb,
-          luminance: fb
-        } = Qb;
+          rootUrl: Zx,
+          files: Ux,
+          noMipmap: Fx,
+          luminance: fx
+        } = gx;
         const {
-          samplingMode: mb
-        } = bb.sampler, Ab = mb === (0, Xb.I)(rb) ? null : () => {
-          (0, cb.J)(Fb, mb)
-        }, Fb = new Vb.c(Yb, Lb, null, rb, Hb, Ab, null, (0, Xb.E)(fb));
-        Fb.coordinatesMode = Sb.c.SKYBOX_MODE, (0, Xb.R)(bb, Fb)
+          samplingMode: zx
+        } = xx.sampler, kx = zx === (0, wx.A)(Fx) ? null : () => {
+          (0, Gx.G)(sx, zx)
+        }, sx = new Px.d(Zx, px, null, Fx, Ux, kx, null, (0, wx.w)(fx));
+        sx.coordinatesMode = bx.b.SKYBOX_MODE, (0, wx.L)(xx, sx)
       },
-      canvas: (bb, Lb, Qb) => {
+      canvas: (xx, px, gx) => {
         let {
-          width: Yb,
-          height: Vb,
-          mipmaps: rb,
-          samplingMode: fb,
-          hasAlpha: mb = !1,
-          wrap: Ab = Sb.c.CLAMP_ADDRESSMODE
-        } = Qb;
-        const Fb = new Hb.b(Lb, {
-          width: Yb,
-          height: Vb
-        }, bb, rb, fb);
-        Fb.hasAlpha = mb, Fb.wrapU = Ab, Fb.wrapV = Ab;
-        const wb = (0, cb.y)(Fb);
-        return (0, cb.z)(wb, Fb), wb
+          width: Zx,
+          height: Px,
+          mipmaps: Fx,
+          samplingMode: fx,
+          hasAlpha: zx = !1,
+          wrap: kx = bx.b.CLAMP_ADDRESSMODE
+        } = gx;
+        const sx = new Ux.c(px, {
+          width: Zx,
+          height: Px
+        }, xx, Fx, fx);
+        sx.hasAlpha = zx, sx.wrapU = kx, sx.wrapV = kx;
+        const ax = (0, Gx.y)(sx);
+        return (0, Gx.z)(ax, sx), ax
       }
     })
   },
-  45280: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Ab,
-      c: () => Fb,
-      d: () => wb
+  45256: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => kx,
+      e: () => sx,
+      g: () => ax
     });
-    var Yb = Qb(45270),
-      Vb = Qb(44258),
-      Hb = Qb(44495),
-      Sb = Qb(44617),
-      rb = Qb(45277),
-      fb = Qb(44613),
-      mb = Qb(40919);
-    class Ab extends Sb.b {
+    var Zx = gx(45242),
+      Px = gx(44181),
+      Ux = gx(44403),
+      bx = gx(44521),
+      Fx = gx(45247),
+      fx = gx(44517),
+      zx = gx(40989);
+    class kx extends bx.c {
       constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (bb, Lb) => {
-          this.releaseUnlessInstanced(Lb)
+        super(...arguments), this.model = null, this.onGeometryUpdated = (xx, px) => {
+          this.releaseUnlessInstanced(px)
         }, this.onLinked = null
       }
-      link(bb) {
-        var Lb;
-        (0, mb.n)(bb), this.model = bb, null === (Lb = this.onLinked) || void 0 === Lb || Lb.call(this, bb)
+      link(xx) {
+        var px;
+        (0, zx.n)(xx), this.model = xx, null === (px = this.onLinked) || void 0 === px || px.call(this, xx)
       }
       relink() {
         this.release();
-        const bb = [];
-        for (const Vb of Object.values(this._vertexBuffers))
-          if (!Vb.getIsInstanced()) {
+        const xx = [];
+        for (const Px of Object.values(this._vertexBuffers))
+          if (!Px.getIsInstanced()) {
             const {
-              byteOffset: Lb,
-              byteStride: Qb,
-              type: Yb,
-              normalized: Hb
-            } = Vb;
-            bb.push({
-              kind: Vb.getKind(),
-              data: Vb.getData(),
-              offset: Lb,
-              stride: Qb,
-              components: Vb.getSize(),
-              glType: Yb,
-              isNormalized: Hb
+              byteOffset: px,
+              byteStride: gx,
+              type: Zx,
+              normalized: Ux
+            } = Px;
+            xx.push({
+              kind: Px.getKind(),
+              data: Px.getData(),
+              offset: px,
+              stride: gx,
+              components: Px.getSize(),
+              glType: Zx,
+              isNormalized: Ux
             })
-          } const Lb = this._indices.length ? this._indices : null,
+          } const px = this._indices.length ? this._indices : null,
           {
-            minimum: Qb,
-            maximum: Yb
+            minimum: gx,
+            maximum: Zx
           } = this.extend;
-        this.link(new mb.e(bb, Lb, this.getTotalVertices(), new Float64Array(Qb.hrb()), new Float64Array(Yb.hrb())))
+        this.link(new zx.i(xx, px, this.getTotalVertices(), new Float64Array(gx.dbx()), new Float64Array(Zx.dbx())))
       }
-      copy(bb) {
-        if (!this.model) return super.copy(bb);
-        const Lb = new Ab(bb, this.N_()),
-          Qb = this.trb(void 0, !0);
-        Qb && Lb.setIndices(Qb);
-        let Sb = !1;
-        for (const Hb in this._vertexBuffers) {
-          const bb = this._vertexBuffers[Hb],
-            Qb = bb.getData();
-          if (!Qb) continue;
-          const rb = bb.getSize(),
+      copy(xx) {
+        if (!this.model) return super.copy(xx);
+        const px = new kx(xx, this.pG()),
+          gx = this.qbx(void 0, !0);
+        gx && px.setIndices(gx);
+        let bx = !1;
+        for (const Ux in this._vertexBuffers) {
+          const xx = this._vertexBuffers[Ux],
+            gx = xx.getData();
+          if (!gx) continue;
+          const Fx = xx.getSize(),
             {
-              type: fb,
-              byteOffset: mb,
-              byteStride: Ab,
-              normalized: Fb
-            } = bb;
-          Sb ||= bb.isUpdatable();
-          const wb = bb.getIsInstanced() ? (Qb instanceof Array ? 4 * Qb.length : Qb.byteLength) / Ab : this.getTotalVertices(),
-            Xb = (0, Vb.u)(Qb, rb, fb, mb, Ab, wb, !0),
-            Gb = {
-              updatable: bb.isUpdatable(),
-              stride: rb,
-              type: fb,
-              normalized: Fb,
+              type: fx,
+              byteOffset: zx,
+              byteStride: kx,
+              normalized: sx
+            } = xx;
+          bx ||= xx.isUpdatable();
+          const ax = xx.getIsInstanced() ? (gx instanceof Array ? 4 * gx.length : gx.byteLength) / kx : this.getTotalVertices(),
+            wx = (0, Px.p)(gx, Fx, fx, zx, kx, ax, !0),
+            Nx = {
+              updatable: xx.isUpdatable(),
+              stride: Fx,
+              type: fx,
+              normalized: sx,
               takeBufferOwnership: !0,
-              instanced: bb.getIsInstanced()
+              instanced: xx.getIsInstanced()
             };
-          Lb.setVerticesBuffer(new Yb.h(this.MG(), Xb, Hb, Gb), wb)
+          px.setVerticesBuffer(new Zx.g(this.uN(), wx, Ux, Nx), ax)
         }
-        return Lb._updatable = Sb, Lb._boundingInfo = new Hb.b(this.extend.minimum, this.extend.maximum), Lb.relink(), Lb
+        return px._updatable = bx, px._boundingInfo = new Ux.d(this.extend.minimum, this.extend.maximum), px.relink(), px
       }
-      static mergeMeshes(bb, Lb, Qb, Yb, Vb, Hb) {
-        const fb = bb[0].N_(),
-          mb = new rb.d(bb[0].name + "_merged", fb),
-          Fb = new Ab(Sb.b.RandomId(), fb, void 0, !1, mb);
+      static mergeMeshes(xx, px, gx, Zx, Px, Ux) {
+        const fx = xx[0].pG(),
+          zx = new Fx.d(xx[0].name + "_merged", fx),
+          sx = new kx(bx.c.RandomId(), fx, void 0, !1, zx);
         try {
-          if (!rb.d.MergeMeshes(bb, Lb, Qb, mb, Vb, Hb)) return mb.dispose(), null
-        } catch (wb) {
-          throw mb.dispose(), wb
+          if (!Fx.d.MergeMeshes(xx, px, gx, zx, Px, Ux)) return zx.dispose(), null
+        } catch (ax) {
+          throw zx.dispose(), ax
         }
-        return Fb.relink(), mb
+        return sx.relink(), zx
       }
-      removeVerticesData(bb) {
-        this.releaseUnlessInstanced(bb), super.removeVerticesData(bb)
+      removeVerticesData(xx) {
+        this.releaseUnlessInstanced(xx), super.removeVerticesData(xx)
       }
       dispose() {
         this.release(), super.dispose()
       }
-      releaseUnlessInstanced(bb) {
-        var Lb;
-        bb && null !== (Lb = this.getVertexBuffer(bb)) && void 0 !== Lb && Lb.getIsInstanced() || this.release()
+      releaseUnlessInstanced(xx) {
+        var px;
+        xx && null !== (px = this.getVertexBuffer(xx)) && void 0 !== px && px.getIsInstanced() || this.release()
       }
       release() {
-        this.model && ((0, mb.u)(this.model), this.model = null)
+        this.model && ((0, zx.s)(this.model), this.model = null)
       }
     }
 
-    function Fb(bb, Lb, Qb) {
-      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new rb.d(bb, Qb);
-      const Vb = (0, mb.j)(Lb),
+    function sx(xx, px, gx) {
+      let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Fx.d(xx, gx);
+      const Px = (0, zx.m)(px),
         {
-          positions: Hb,
-          normals: Fb,
-          uvs: wb,
-          indices: Xb,
-          named: Gb = {}
-        } = Lb,
-        Tb = new fb.c;
-      Tb.positions = Hb, Tb.normals = null !== Fb && void 0 !== Fb ? Fb : null, Tb.uvs = null !== wb && void 0 !== wb ? wb : null, Tb.indices = Xb;
-      const kb = new Ab(Sb.b.RandomId(), Qb, Tb, !1, Yb);
+          positions: Ux,
+          normals: sx,
+          uvs: ax,
+          indices: wx,
+          named: Nx = {}
+        } = px,
+        lx = new fx.b;
+      lx.positions = Ux, lx.normals = null !== sx && void 0 !== sx ? sx : null, lx.uvs = null !== ax && void 0 !== ax ? ax : null, lx.indices = wx;
+      const Ix = new kx(bx.c.RandomId(), gx, lx, !1, Zx);
       for (const {
-          kind: Sb,
-          components: rb
+          kind: bx,
+          components: Fx
         }
-        of Vb.vertexAttributes) Sb in Gb && Yb.setVerticesData(Sb, Gb[Sb], !1, rb);
-      return kb.link(Vb), Yb
+        of Px.vertexAttributes) bx in Nx && Zx.setVerticesData(bx, Nx[bx], !1, Fx);
+      return Ix.link(Px), Zx
     }
 
-    function wb(bb, Lb, Qb) {
-      let Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Vb = new rb.d(bb, Qb),
+    function ax(xx, px, gx) {
+      let Zx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Px = new Fx.d(xx, gx),
         {
-          positions: Hb,
-          normals: Sb,
-          uvs: mb,
-          indices: Ab
-        } = Lb;
-      return Object.assign(new fb.c, {
-        positions: Hb,
-        normals: Sb,
-        uvs: mb,
-        indices: Ab
-      }).applyToMesh(Vb, Yb), Vb
+          positions: Ux,
+          normals: bx,
+          uvs: zx,
+          indices: kx
+        } = px;
+      return Object.assign(new fx.b, {
+        positions: Ux,
+        normals: bx,
+        uvs: zx,
+        indices: kx
+      }).applyToMesh(Px, Zx), Px
     }
   },
-  45262: (bb, Lb, Qb) => {
-    function Yb(bb, Lb, Qb) {
-      const Yb = Lb * Lb * 4,
-        Vb = bb[0].layers,
-        Hb = Vb * (bb.length - 1) + bb[bb.length - 1].layers,
-        Sb = new Uint8Array(Hb * Yb);
-      bb.forEach(((Lb, Qb) => {
-        const Hb = Qb + 1 < bb.length ? Math.min(Lb.layers, Vb) : Lb.layers;
-        Sb.set(new Uint8Array(Lb.pixels.buffer, Lb.pixels.byteOffset, Hb * Yb), Qb * Vb * Yb)
+  45235: (xx, px, gx) => {
+    function Zx(xx, px, gx) {
+      const Zx = px * px * 4,
+        Px = xx[0].layers,
+        Ux = Px * (xx.length - 1) + xx[xx.length - 1].layers,
+        bx = new Uint8Array(Ux * Zx);
+      xx.forEach(((px, gx) => {
+        const Ux = gx + 1 < xx.length ? Math.min(px.layers, Px) : px.layers;
+        bx.set(new Uint8Array(px.pixels.buffer, px.pixels.byteOffset, Ux * Zx), gx * Px * Zx)
       }));
-      const rb = Math.max(1, Math.min(Hb, Qb || Hb));
-      if (rb === Hb) return [{
-        pixels: Sb,
-        layers: Hb
+      const Fx = Math.max(1, Math.min(Ux, gx || Ux));
+      if (Fx === Ux) return [{
+        pixels: bx,
+        layers: Ux
       }];
-      const fb = [];
-      for (let mb = 0; mb < Hb; mb += rb) {
-        const bb = Math.min(Hb, mb + rb);
-        fb.push({
-          pixels: Sb.slice(mb * Yb, bb * Yb),
-          layers: bb - mb
+      const fx = [];
+      for (let zx = 0; zx < Ux; zx += Fx) {
+        const xx = Math.min(Ux, zx + Fx);
+        fx.push({
+          pixels: bx.slice(zx * Zx, xx * Zx),
+          layers: xx - zx
         })
       }
-      return fb
+      return fx
     }
-    Qb.d(Lb, {
-      b: () => Yb,
-      e: () => Hb
+    gx.d(px, {
+      e: () => Zx,
+      f: () => Ux
     });
-    const Vb = new WeakMap;
+    const Px = new WeakMap;
 
-    function Hb(bb, Lb, Qb) {
-      var Yb, Hb;
-      const Sb = null !== (Yb = Vb.get(bb)) && void 0 !== Yb ? Yb : new Map;
-      Vb.set(bb, Sb);
-      const rb = null !== (Hb = Sb.get(Lb[0])) && void 0 !== Hb ? Hb : [];
-      Sb.set(Lb[0], rb);
-      const fb = rb.find((bb => bb.urls.length === Lb.length && bb.urls.every(((bb, Qb) => bb === Lb[Qb]))));
-      if (fb) return fb.built;
-      const mb = {
-        urls: [...Lb],
-        built: Qb()
+    function Ux(xx, px, gx) {
+      var Zx, Ux;
+      const bx = null !== (Zx = Px.get(xx)) && void 0 !== Zx ? Zx : new Map;
+      Px.set(xx, bx);
+      const Fx = null !== (Ux = bx.get(px[0])) && void 0 !== Ux ? Ux : [];
+      bx.set(px[0], Fx);
+      const fx = Fx.find((xx => xx.urls.length === px.length && xx.urls.every(((xx, gx) => xx === px[gx]))));
+      if (fx) return fx.built;
+      const zx = {
+        urls: [...px],
+        built: gx()
       };
-      return rb.push(mb), mb.built.catch((() => {
-        rb.splice(rb.indexOf(mb), 1)
-      })), mb.built
+      return Fx.push(zx), zx.built.catch((() => {
+        Fx.splice(Fx.indexOf(zx), 1)
+      })), zx.built
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

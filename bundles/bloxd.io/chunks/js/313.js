@@ -1,55 +1,55 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  43423: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => uQ
+  43475: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => Gg
     });
-    const Yb = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
-    var Vb = Qb(73),
-      Hb = Qb(3852),
-      Sb = Qb(1385),
-      rb = Qb.n(Sb),
-      fb = Qb(23),
-      mb = Qb(1744),
-      Ab = Qb(40),
-      Fb = Qb(1477),
-      wb = Qb(39963),
-      Xb = Qb(1804),
-      Gb = Qb(30);
-    var Tb = Qb(42160),
-      kb = Qb(42156);
-    const ib = 2 * Math.PI * 17;
+    const Zx = ["gingerbreadLane", "toyRow", "iceRink", "carousel", "greatTree", "cocoaCorner", "lanternWalk", "marketGate", "santasGrotto"];
+    var Px = gx(74),
+      Ux = gx(3903),
+      bx = gx(1352),
+      Fx = gx.n(bx),
+      fx = gx(24),
+      zx = gx(1715),
+      kx = gx(47),
+      sx = gx(1429),
+      ax = gx(39974),
+      wx = gx(1764),
+      Nx = gx(32);
+    var lx = gx(42192),
+      Ix = gx(42184);
+    const cx = 2 * Math.PI * 17;
 
-    function ab(bb, Lb, Qb) {
+    function vx(xx, px, gx) {
       const {
-        santaMarketMinX: Yb,
-        santaMarketMinZ: Vb,
-        santaMarketSize: Hb
-      } = bb;
-      return (0, kb.d)(Lb, Qb, {
-        mapMinX: Yb,
-        mapMaxX: Yb + Hb,
-        mapMinZ: Vb,
-        mapMaxZ: Vb + Hb
+        santaMarketMinX: Zx,
+        santaMarketMinZ: Px,
+        santaMarketSize: Ux
+      } = xx;
+      return (0, Ix.e)(px, gx, {
+        mapMinX: Zx,
+        mapMaxX: Zx + Ux,
+        mapMinZ: Px,
+        mapMaxZ: Px + Ux
       })
     }
 
-    function lb(bb) {
-      const Lb = 100 / 3;
-      return [bb % 3 * Lb, Math.floor(bb / 3) * Lb]
+    function dx(xx) {
+      const px = 100 / 3;
+      return [xx % 3 * px, Math.floor(xx / 3) * px]
     }
 
-    function Nb(bb, Lb, Qb) {
-      return function(bb, Lb, Qb, Yb, Vb) {
-        const Hb = Qb / 3,
-          Sb = bb => Math.min(2, Math.max(0, Math.floor(bb / Hb)));
-        return 3 * Sb(Vb - Lb) + 2 - Sb(Yb - bb)
-      }(bb.santaMarketMinX, bb.santaMarketMinZ, bb.santaMarketSize, Lb, Qb)
+    function Yx(xx, px, gx) {
+      return function(xx, px, gx, Zx, Px) {
+        const Ux = gx / 3,
+          bx = xx => Math.min(2, Math.max(0, Math.floor(xx / Ux)));
+        return 3 * bx(Px - px) + 2 - bx(Zx - xx)
+      }(xx.santaMarketMinX, xx.santaMarketMinZ, xx.santaMarketSize, px, gx)
     }
-    const sb = "secretSantaDistrictEntered",
-      xb = "data-here";
-    class zb {
+    const qx = "secretSantaDistrictEntered",
+      hx = "data-here";
+    class nx {
       constructor() {
         this.here = -1, this.lastLeft = 0, this.lastTop = 0, this.lastAt = 0, this.drawnHere = -1, this.drawnCell = null, this.bannerAt = [], this.banner = null, this.bannerSeq = 0
       }
@@ -62,42 +62,42 @@ export const modules = {
       getBanner() {
         return this.banner && performance.now() - this.banner.at < 2200 ? this.banner : null
       }
-      update(bb, Lb, Qb, Yb, Vb) {
-        const Hb = performance.now(),
-          Sb = 100 / bb.santaMarketSize,
-          rb = 4 + .008 * Math.min(1e3, Hb - this.lastAt),
-          fb = Math.hypot(Lb - this.lastLeft, Qb - this.lastTop) > rb * Sb;
-        this.lastLeft = Lb, this.lastTop = Qb, this.lastAt = Hb;
-        const mb = fb ? -1 : this.here,
-          Ab = function(bb, Lb, Qb, Yb, Vb) {
-            if (bb >= 0) {
-              const Lb = 100 / 3,
-                [Hb, Sb] = lb(bb);
-              if (Qb >= Hb - Vb && Qb <= Hb + Lb + Vb && Yb >= Sb - Vb && Yb <= Sb + Lb + Vb) return bb
+      update(xx, px, gx, Zx, Px) {
+        const Ux = performance.now(),
+          bx = 100 / xx.santaMarketSize,
+          Fx = 4 + .008 * Math.min(1e3, Ux - this.lastAt),
+          fx = Math.hypot(px - this.lastLeft, gx - this.lastTop) > Fx * bx;
+        this.lastLeft = px, this.lastTop = gx, this.lastAt = Ux;
+        const zx = fx ? -1 : this.here,
+          kx = function(xx, px, gx, Zx, Px) {
+            if (xx >= 0) {
+              const px = 100 / 3,
+                [Ux, bx] = dx(xx);
+              if (gx >= Ux - Px && gx <= Ux + px + Px && Zx >= bx - Px && Zx <= bx + px + Px) return xx
             }
-            return Lb
-          }(mb, Yb, Lb, Qb, 1.5 * Sb);
-        if (Ab !== this.here) {
-          var Fb, wb;
-          this.here = Ab;
-          const Lb = bb.santaMarketDistricts[Ab];
-          mb >= 0 && Hb - (null !== (Fb = this.bannerAt[Ab]) && void 0 !== Fb ? Fb : -1 / 0) >= 8e3 ? (this.bannerAt[Ab] = Hb, this.bannerSeq++, this.setBanner({
-            key: Lb,
+            return px
+          }(zx, Zx, px, gx, 1.5 * bx);
+        if (kx !== this.here) {
+          var sx, ax;
+          this.here = kx;
+          const px = xx.santaMarketDistricts[kx];
+          zx >= 0 && Ux - (null !== (sx = this.bannerAt[kx]) && void 0 !== sx ? sx : -1 / 0) >= 8e3 ? (this.bannerAt[kx] = Ux, this.bannerSeq++, this.setBanner({
+            key: px,
             seq: this.bannerSeq,
-            at: Hb
-          })) : (null === (wb = this.getBanner()) || void 0 === wb ? void 0 : wb.key) !== Lb && this.setBanner(null)
+            at: Ux
+          })) : (null === (ax = this.getBanner()) || void 0 === ax ? void 0 : ax.key) !== px && this.setBanner(null)
         }
-        var Xb, Gb;
-        this.here !== this.drawnHere && (null === (Xb = this.drawnCell) || void 0 === Xb || Xb.removeAttribute(xb), this.drawnCell = Vb.querySelector(`[data-district="${this.here}"]`), null === (Gb = this.drawnCell) || void 0 === Gb || Gb.setAttribute(xb, ""), this.drawnHere = this.here)
+        var wx, Nx;
+        this.here !== this.drawnHere && (null === (wx = this.drawnCell) || void 0 === wx || wx.removeAttribute(hx), this.drawnCell = Px.querySelector(`[data-district="${this.here}"]`), null === (Nx = this.drawnCell) || void 0 === Nx || Nx.setAttribute(hx, ""), this.drawnHere = this.here)
       }
       dispose() {
         this.unbind(), this.reset()
       }
-      setBanner(bb) {
-        null === bb && null === this.banner || (this.banner = bb, Gb.i.YF(sb, bb))
+      setBanner(xx) {
+        null === xx && null === this.banner || (this.banner = xx, Nx.m.Ak(qx, xx))
       }
     }
-    const Pb = {
+    const ox = {
         blend: "person-walking",
         clues: "magnifying-glass",
         bells: "bells",
@@ -107,43 +107,43 @@ export const modules = {
         coaled: "user-secret",
         give: "gift"
       },
-      gb = ["blend", "clues", "bells", "tree", "coal"],
-      Jb = "secretSantaGiftedTipNext";
-    const eb = "secretSantaTipChanged";
-    class Kb {
+      Lx = ["blend", "clues", "bells", "tree", "coal"],
+      Tx = "secretSantaGiftedTipNext";
+    const Cx = "secretSantaTipChanged";
+    class Hx {
       constructor() {
-        this.shown = null, this.count = 0, this.FQ = null, this.hideTimer = null
+        this.shown = null, this.count = 0, this.qg = null, this.hideTimer = null
       }
-      JF(bb) {
-        this.clearTimers(), this.FQ = setTimeout((() => {
-          var Lb;
-          this.FQ = null;
+      Ls(xx) {
+        this.clearTimers(), this.qg = setTimeout((() => {
+          var px;
+          this.qg = null;
           const {
-            tip: Qb,
-            next: Yb
-          } = function(bb, Lb) {
-            if ("caught" === bb || "coaled" === bb) return {
-              tip: bb,
-              next: Lb
+            tip: gx,
+            next: Zx
+          } = function(xx, px) {
+            if ("caught" === xx || "coaled" === xx) return {
+              tip: xx,
+              next: px
             };
-            const Qb = Lb % gb.length;
+            const gx = px % Lx.length;
             return {
-              tip: gb[Qb],
-              next: Qb + 1
+              tip: Lx[gx],
+              next: gx + 1
             }
-          }(bb, null !== (Lb = Ab.j.getItem(Jb)) && void 0 !== Lb ? Lb : 0);
-          "gifted" === bb && Ab.j.setItem(Jb, Yb), this.showNow(Qb)
+          }(xx, null !== (px = kx.e.getItem(Tx)) && void 0 !== px ? px : 0);
+          "gifted" === xx && kx.e.setItem(Tx, Zx), this.showNow(gx)
         }), 700)
       }
-      show(bb) {
-        this.clearTimers(), this.showNow(bb)
+      show(xx) {
+        this.clearTimers(), this.showNow(xx)
       }
       clear() {
         this.clearTimers(), this.set(null)
       }
-      showNow(bb) {
+      showNow(xx) {
         this.set({
-          tip: bb,
+          tip: xx,
           id: ++this.count
         }), this.hideTimer = setTimeout((() => {
           this.hideTimer = null, this.set(null)
@@ -152,100 +152,100 @@ export const modules = {
       getShown() {
         return this.shown
       }
-      set(bb) {
-        bb !== this.shown && (this.shown = bb, Gb.i.YF(eb, bb))
+      set(xx) {
+        xx !== this.shown && (this.shown = xx, Nx.m.Ak(Cx, xx))
       }
       clearTimers() {
-        this.FQ && (clearTimeout(this.FQ), this.FQ = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
+        this.qg && (clearTimeout(this.qg), this.qg = null), this.hideTimer && (clearTimeout(this.hideTimer), this.hideTimer = null)
       }
     }
-    class pb {
-      constructor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.at = bb, this.minSpanMs = Lb, this.element = null, this.animation = null
+    class Bx {
+      constructor(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.at = xx, this.minSpanMs = px, this.element = null, this.animation = null
       }
-      bind(bb, Lb, Qb) {
-        this.element = bb, this.run(Lb, Qb)
+      bind(xx, px, gx) {
+        this.element = xx, this.run(px, gx)
       }
-      run(bb) {
-        var Lb;
-        let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
-        if (null === (Lb = this.animation) || void 0 === Lb || Lb.cancel(), this.animation = null, !this.element || null === bb) return;
-        const Yb = Math.max(1, Qb, this.minSpanMs),
-          Vb = Yb - Qb,
-          Hb = bb => Math.max(0, Math.min(1, bb / Yb));
-        this.animation = this.element.animate([this.at(Hb(Math.max(0, bb) + Vb)), this.at(Hb(Vb))], {
-          duration: Math.max(1, bb),
+      run(xx) {
+        var px;
+        let gx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e4;
+        if (null === (px = this.animation) || void 0 === px || px.cancel(), this.animation = null, !this.element || null === xx) return;
+        const Zx = Math.max(1, gx, this.minSpanMs),
+          Px = Zx - gx,
+          Ux = xx => Math.max(0, Math.min(1, xx / Zx));
+        this.animation = this.element.animate([this.at(Ux(Math.max(0, xx) + Px)), this.at(Ux(Px))], {
+          duration: Math.max(1, xx),
           fill: "forwards"
         })
       }
     }
 
-    function Mb() {
-      return new pb((bb => ({
-        opacity: .5 + .5 * bb
+    function ex() {
+      return new Bx((xx => ({
+        opacity: .5 + .5 * xx
       })), 5e3)
     }
-    class ob {
+    class Xx {
       constructor() {
         this.state = "idle", this.lastPressAt = -1 / 0, this.predictedAt = 0, this.timedOutPressAt = null, this.cooldownUntil = 0, this.averageRoundTrip = null, this.recentRoundTrips = []
       }
-      press(bb, Lb, Qb) {
-        var Yb, Vb;
-        this.forgetOldRoundTrips(bb);
-        const Hb = bb - this.lastPressAt;
-        if (this.lastPressAt = bb, Hb < this.quietMs() || this.awaitingTimedOut(bb) || "idle" !== this.state || Qb || bb < this.cooldownUntil || null === Lb) return 0;
-        const Sb = Math.max(0, Lb.awaySpeed) * ((null !== (Yb = this.averageRoundTrip) && void 0 !== Yb ? Yb : 300) / 1e3);
-        return Lb.distance + Sb > 5 ? 0 : (this.state = "predicted", this.predictedAt = bb, 500 + (null !== (Vb = this.averageRoundTrip) && void 0 !== Vb ? Vb : 0))
+      press(xx, px, gx) {
+        var Zx, Px;
+        this.forgetOldRoundTrips(xx);
+        const Ux = xx - this.lastPressAt;
+        if (this.lastPressAt = xx, Ux < this.quietMs() || this.awaitingTimedOut(xx) || "idle" !== this.state || gx || xx < this.cooldownUntil || null === px) return 0;
+        const bx = Math.max(0, px.awaySpeed) * ((null !== (Zx = this.averageRoundTrip) && void 0 !== Zx ? Zx : 300) / 1e3);
+        return px.distance + bx > 5 ? 0 : (this.state = "predicted", this.predictedAt = xx, 500 + (null !== (Px = this.averageRoundTrip) && void 0 !== Px ? Px : 0))
       }
-      JF(bb, Lb, Qb) {
-        const Yb = Lb > 0 || !Qb,
-          Vb = "predicted" === this.state;
-        return Qb && (this.cooldownUntil = bb + 1e3), Yb && Vb ? this.learnRoundTrip(bb, bb - this.predictedAt) : Yb && this.awaitingTimedOut(bb) && (this.timedOutPressAt = null), Lb > 0 ? (this.state = "confirmed", Vb ? null : {
+      Ls(xx, px, gx) {
+        const Zx = px > 0 || !gx,
+          Px = "predicted" === this.state;
+        return gx && (this.cooldownUntil = xx + 1e3), Zx && Px ? this.learnRoundTrip(xx, xx - this.predictedAt) : Zx && this.awaitingTimedOut(xx) && (this.timedOutPressAt = null), px > 0 ? (this.state = "confirmed", Px ? null : {
           kind: "start",
-          ms: Lb
+          ms: px
         }) : "idle" === this.state ? null : (this.state = "idle", {
           kind: "end",
-          done: Qb
+          done: gx
         })
       }
-      expired(bb) {
-        var Lb;
-        return !("predicted" !== this.state || bb - this.predictedAt < 1200 + (null !== (Lb = this.averageRoundTrip) && void 0 !== Lb ? Lb : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(bb, bb - this.predictedAt), !0)
+      expired(xx) {
+        var px;
+        return !("predicted" !== this.state || xx - this.predictedAt < 1200 + (null !== (px = this.averageRoundTrip) && void 0 !== px ? px : 0)) && (this.state = "idle", this.timedOutPressAt = this.predictedAt, this.learnRoundTrip(xx, xx - this.predictedAt), !0)
       }
       stop() {
         this.state = "idle", this.cooldownUntil = 0, this.timedOutPressAt = null
       }
       quietMs() {
-        var bb;
-        const Lb = this.recentRoundTrips.reduce(((bb, Lb) => {
+        var xx;
+        const px = this.recentRoundTrips.reduce(((xx, px) => {
           let {
-            ms: Qb
-          } = Lb;
-          return Math.max(bb, Qb)
-        }), null !== (bb = this.averageRoundTrip) && void 0 !== bb ? bb : 0);
-        return Math.max(300, Lb > 0 ? 1.5 * Lb + 300 : 1e3)
+            ms: gx
+          } = px;
+          return Math.max(xx, gx)
+        }), null !== (xx = this.averageRoundTrip) && void 0 !== xx ? xx : 0);
+        return Math.max(300, px > 0 ? 1.5 * px + 300 : 1e3)
       }
-      awaitingTimedOut(bb) {
-        return null !== this.timedOutPressAt && bb - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
+      awaitingTimedOut(xx) {
+        return null !== this.timedOutPressAt && xx - this.timedOutPressAt >= 3500 && (this.timedOutPressAt = null), null !== this.timedOutPressAt
       }
-      forgetOldRoundTrips(bb) {
-        for (; this.recentRoundTrips.length > 0 && bb - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
+      forgetOldRoundTrips(xx) {
+        for (; this.recentRoundTrips.length > 0 && xx - this.recentRoundTrips[0].at > 3e4;) this.recentRoundTrips.shift()
       }
-      learnRoundTrip(bb, Lb) {
-        const Qb = Math.min(2e3, Math.max(0, Lb));
-        this.averageRoundTrip = null === this.averageRoundTrip ? Qb : this.averageRoundTrip + .3 * (Qb - this.averageRoundTrip), this.recentRoundTrips.push({
-          at: bb,
-          ms: Qb
+      learnRoundTrip(xx, px) {
+        const gx = Math.min(2e3, Math.max(0, px));
+        this.averageRoundTrip = null === this.averageRoundTrip ? gx : this.averageRoundTrip + .3 * (gx - this.averageRoundTrip), this.recentRoundTrips.push({
+          at: xx,
+          ms: gx
         })
       }
     }
-    const jb = "secretSantaHudChanged",
-      Ib = "SecretSantaHudShown",
-      Eb = "SecretSantaMatchOrFinish",
-      Ob = "SecretSantaNaughtyLock",
-      Bb = ["Wrapping", "Naughty", "Cancelled"],
-      hb = {
+    const yx = "secretSantaHudChanged",
+      Dx = "SecretSantaHudShown",
+      Jx = "SecretSantaMatchOrFinish",
+      Qx = "SecretSantaNaughtyLock",
+      Kx = ["Wrapping", "Naughty", "Cancelled"],
+      Wx = {
         shown: !1,
         market: null,
         hint: null,
@@ -259,95 +259,95 @@ export const modules = {
         rush: !1,
         rushBannerAt: 0
       };
-    class tb {
-      constructor(bb) {
-        this.onWrapStart = bb, this.view = hb, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new pb((bb => ({
-          strokeDashoffset: 1 - bb
-        }))), this.targetGlow = Mb(), this.circleFade = Mb(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new ob, this.district = new zb, this.tips = new Kb, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = bb => {
-          this.map = bb, this.drawnInCircle = !1, this.district.unbind()
-        }, this.bindArrow = bb => {
-          this.arrow = bb, this.drawnArrow = ""
-        }, this.bindCountdown = bb => {
-          this.countdown.bind(bb, this.hintMsLeft())
-        }, this.bindTargetGlow = bb => {
-          this.targetGlow.bind(bb, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindCircleFade = bb => {
-          this.circleFade.bind(bb, this.hintMsLeft(), this.targetFadeMs())
-        }, this.bindRing = bb => {
-          var Lb;
-          this.stopRing(), this.ring = bb, this.ringFill = null !== (Lb = null === bb || void 0 === bb ? void 0 : bb.querySelector(".SecretSantaRingFill")) && void 0 !== Lb ? Lb : null;
-          const Qb = this.view.naughtyEndsAt - performance.now();
-          bb && Qb > 0 && this.runRing("Naughty", Qb)
-        }, this.bindFlash = bb => {
-          var Lb;
-          null === (Lb = this.flashAnimation) || void 0 === Lb || Lb.cancel(), this.flashAnimation = null, this.flash = bb
+    class tx {
+      constructor(xx) {
+        this.onWrapStart = xx, this.view = Wx, this.endTimer = null, this.finishEndTimer = null, this.map = null, this.arrow = null, this.countdown = new Bx((xx => ({
+          strokeDashoffset: 1 - xx
+        }))), this.targetGlow = ex(), this.circleFade = ex(), this.targetFreshAt = 0, this.ring = null, this.ringFill = null, this.ringAnimation = null, this.ringEndAnimation = null, this.flash = null, this.flashAnimation = null, this.wrap = new Xx, this.district = new nx, this.tips = new Hx, this.drawnArrow = "", this.drawnInCircle = !1, this.bindMap = xx => {
+          this.map = xx, this.drawnInCircle = !1, this.district.unbind()
+        }, this.bindArrow = xx => {
+          this.arrow = xx, this.drawnArrow = ""
+        }, this.bindCountdown = xx => {
+          this.countdown.bind(xx, this.hintMsLeft())
+        }, this.bindTargetGlow = xx => {
+          this.targetGlow.bind(xx, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindCircleFade = xx => {
+          this.circleFade.bind(xx, this.hintMsLeft(), this.targetFadeMs())
+        }, this.bindRing = xx => {
+          var px;
+          this.stopRing(), this.ring = xx, this.ringFill = null !== (px = null === xx || void 0 === xx ? void 0 : xx.querySelector(".SecretSantaRingFill")) && void 0 !== px ? px : null;
+          const gx = this.view.naughtyEndsAt - performance.now();
+          xx && gx > 0 && this.runRing("Naughty", gx)
+        }, this.bindFlash = xx => {
+          var px;
+          null === (px = this.flashAnimation) || void 0 === px || px.cancel(), this.flashAnimation = null, this.flash = xx
         }
       }
       getView() {
         return this.view
       }
-      receiveMarket(bb) {
-        this.district.reset(), this.tips.clear(), this.YF({
+      receiveMarket(xx) {
+        this.district.reset(), this.tips.clear(), this.Ak({
           ...this.view,
-          market: bb,
+          market: xx,
           bells: 0,
           rush: !1,
           rushBannerAt: 0
         })
       }
-      receiveBells(bb) {
-        bb !== this.view.bells && this.YF({
+      receiveBells(xx) {
+        xx !== this.view.bells && this.Ak({
           ...this.view,
-          bells: bb
+          bells: xx
         })
       }
-      receiveHint(bb) {
-        const Lb = this.view.hint,
-          Qb = Cb(this.view.nextHintAt, performance.now() + bb.santaHintNextInMs, 1e3),
-          Yb = Qb > this.view.nextHintAt,
-          Vb = !Lb || Lb.santaHintContract !== bb.santaHintContract || Lb.santaHintDistrict !== bb.santaHintDistrict || Lb.santaHintCircleX !== bb.santaHintCircleX || Lb.santaHintCircleZ !== bb.santaHintCircleZ,
-          Hb = "hunting" === bb.santaHintState && (Yb || Vb) ? this.view.pulse + 1 : this.view.pulse;
-        Hb !== this.view.pulse && (this.targetFreshAt = performance.now()), this.YF({
+      receiveHint(xx) {
+        const px = this.view.hint,
+          gx = Ox(this.view.nextHintAt, performance.now() + xx.santaHintNextInMs, 1e3),
+          Zx = gx > this.view.nextHintAt,
+          Px = !px || px.santaHintContract !== xx.santaHintContract || px.santaHintDistrict !== xx.santaHintDistrict || px.santaHintCircleX !== xx.santaHintCircleX || px.santaHintCircleZ !== xx.santaHintCircleZ,
+          Ux = "hunting" === xx.santaHintState && (Zx || Px) ? this.view.pulse + 1 : this.view.pulse;
+        Ux !== this.view.pulse && (this.targetFreshAt = performance.now()), this.Ak({
           ...this.view,
-          hint: bb,
-          nextHintAt: Qb,
-          pulse: Hb
+          hint: xx,
+          nextHintAt: gx,
+          pulse: Ux
         }), this.restartCountdown()
       }
-      receiveStatus(bb) {
-        var Lb, Qb;
-        const Yb = performance.now(),
-          Vb = Cb(this.view.endsAt, Yb + bb.santaStatusMsLeft),
-          Hb = bb.santaStatusNaughtyMs > 0 ? Cb(this.view.naughtyEndsAt, Yb + bb.santaStatusNaughtyMs) : 0,
-          Sb = 0 !== Hb && 0 === this.view.naughtyEndsAt,
-          rb = null !== (Lb = bb.santaStatusTreeLitInMs) && void 0 !== Lb ? Lb : null,
-          fb = null === rb ? 0 : Cb(this.view.treeLitAt, Yb + rb),
-          mb = !0 === bb.santaStatusRush,
-          Ab = mb && 0 === this.view.rushBannerAt ? Yb : this.view.rushBannerAt;
-        this.YF({
+      receiveStatus(xx) {
+        var px, gx;
+        const Zx = performance.now(),
+          Px = Ox(this.view.endsAt, Zx + xx.santaStatusMsLeft),
+          Ux = xx.santaStatusNaughtyMs > 0 ? Ox(this.view.naughtyEndsAt, Zx + xx.santaStatusNaughtyMs) : 0,
+          bx = 0 !== Ux && 0 === this.view.naughtyEndsAt,
+          Fx = null !== (px = xx.santaStatusTreeLitInMs) && void 0 !== px ? px : null,
+          fx = null === Fx ? 0 : Ox(this.view.treeLitAt, Zx + Fx),
+          zx = !0 === xx.santaStatusRush,
+          kx = zx && 0 === this.view.rushBannerAt ? Zx : this.view.rushBannerAt;
+        this.Ak({
           ...this.view,
-          status: bb,
-          endsAt: Vb,
-          naughtyEndsAt: Hb,
-          treeLitAt: fb,
-          rush: mb,
-          rushBannerAt: Ab,
-          shown: bb.santaStatusMsLeft > 0
-        }), this.scheduleEnd(Vb - Yb), Sb ? this.runRing("Naughty", bb.santaStatusNaughtyMs) : 0 === Hb && null !== (Qb = this.ring) && void 0 !== Qb && Qb.classList.contains("Naughty") && this.stopRing()
+          status: xx,
+          endsAt: Px,
+          naughtyEndsAt: Ux,
+          treeLitAt: fx,
+          rush: zx,
+          rushBannerAt: kx,
+          shown: xx.santaStatusMsLeft > 0
+        }), this.scheduleEnd(Px - Zx), bx ? this.runRing("Naughty", xx.santaStatusNaughtyMs) : 0 === Ux && null !== (gx = this.ring) && void 0 !== gx && gx.classList.contains("Naughty") && this.stopRing()
       }
-      pressGift(bb, Lb) {
+      pressGift(xx, px) {
         if (!this.view.shown) return;
-        const Qb = this.wrap.press(bb, Lb, this.view.naughtyEndsAt > bb);
-        Qb > 0 && this.startWrapRing(Math.max(1, Qb - (performance.now() - bb)))
+        const gx = this.wrap.press(xx, px, this.view.naughtyEndsAt > xx);
+        gx > 0 && this.startWrapRing(Math.max(1, gx - (performance.now() - xx)))
       }
-      receiveWrap(bb, Lb) {
-        const Qb = this.wrap.JF(performance.now(), bb, Lb);
-        "start" === (null === Qb || void 0 === Qb ? void 0 : Qb.kind) ? this.startWrapRing(Qb.ms): "end" === (null === Qb || void 0 === Qb ? void 0 : Qb.kind) && this.endWrapRing(Qb.done)
+      receiveWrap(xx, px) {
+        const gx = this.wrap.Ls(performance.now(), xx, px);
+        "start" === (null === gx || void 0 === gx ? void 0 : gx.kind) ? this.startWrapRing(gx.ms): "end" === (null === gx || void 0 === gx ? void 0 : gx.kind) && this.endWrapRing(gx.done)
       }
       snowBlink() {
-        var bb, Lb, Qb;
-        null === (bb = this.flashAnimation) || void 0 === bb || bb.cancel();
-        this.flashAnimation = null !== (Lb = null === (Qb = this.flash) || void 0 === Qb ? void 0 : Qb.animate([{
+        var xx, px, gx;
+        null === (xx = this.flashAnimation) || void 0 === xx || xx.cancel();
+        this.flashAnimation = null !== (px = null === (gx = this.flash) || void 0 === gx ? void 0 : gx.animate([{
           opacity: 1
         }, {
           opacity: 1,
@@ -357,41 +357,41 @@ export const modules = {
           opacity: 0
         }], {
           duration: 500
-        })) && void 0 !== Lb ? Lb : null
+        })) && void 0 !== px ? px : null
       }
-      frame(bb, Lb) {
+      frame(xx, px) {
         this.wrap.expired(performance.now()) && this.endWrapRing(!1);
         const {
-          market: Qb,
-          hint: Yb
+          market: gx,
+          hint: Zx
         } = this.view;
-        if (!this.view.shown || !Qb || !Lb || !this.arrow || !this.map) return;
-        const [Vb, Hb] = ab(Qb, Lb[0], Lb[2]), Sb = Math.min(100, Math.max(0, Vb)), rb = Math.min(100, Math.max(0, Hb)), fb = Math.min(95, Math.max(5, Sb)), mb = Math.min(95, Math.max(5, rb)), Ab = Math.round(180 * function(bb) {
-          return bb - Tb.f
-        }(bb) / Math.PI), Fb = `${fb.toFixed(1)}% ${mb.toFixed(1)}% ${Ab}`;
-        Fb !== this.drawnArrow && (this.drawnArrow = Fb, this.arrow.style.left = `${fb.toFixed(1)}%`, this.arrow.style.top = `${mb.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${Ab}deg)`), this.district.update(Qb, Sb, rb, Nb(Qb, Lb[0], Lb[2]), this.map);
-        const wb = "hunting" === (null === Yb || void 0 === Yb ? void 0 : Yb.santaHintState) ? Yb : null,
-          Xb = null !== wb && function(bb, Lb) {
-            let [Qb, , Yb] = Lb;
+        if (!this.view.shown || !gx || !px || !this.arrow || !this.map) return;
+        const [Px, Ux] = vx(gx, px[0], px[2]), bx = Math.min(100, Math.max(0, Px)), Fx = Math.min(100, Math.max(0, Ux)), fx = Math.min(95, Math.max(5, bx)), zx = Math.min(95, Math.max(5, Fx)), kx = Math.round(180 * function(xx) {
+          return xx - lx.g
+        }(xx) / Math.PI), sx = `${fx.toFixed(1)}% ${zx.toFixed(1)}% ${kx}`;
+        sx !== this.drawnArrow && (this.drawnArrow = sx, this.arrow.style.left = `${fx.toFixed(1)}%`, this.arrow.style.top = `${zx.toFixed(1)}%`, this.arrow.style.transform = `translate(-50%, -50%) rotate(${kx}deg)`), this.district.update(gx, bx, Fx, Yx(gx, px[0], px[2]), this.map);
+        const ax = "hunting" === (null === Zx || void 0 === Zx ? void 0 : Zx.santaHintState) ? Zx : null,
+          wx = null !== ax && function(xx, px) {
+            let [gx, , Zx] = px;
             const {
-              santaHintCircleX: Vb,
-              santaHintCircleZ: Hb,
-              santaHintCircleR: Sb
-            } = bb;
-            return null !== Vb && null !== Hb && Sb > 0 && Math.hypot(Qb - Vb, Yb - Hb) <= Sb
-          }(wb, Lb);
-        Xb !== this.drawnInCircle && (this.drawnInCircle = Xb, this.map.toggleAttribute("data-in-circle", Xb))
+              santaHintCircleX: Px,
+              santaHintCircleZ: Ux,
+              santaHintCircleR: bx
+            } = xx;
+            return null !== Px && null !== Ux && bx > 0 && Math.hypot(gx - Px, Zx - Ux) <= bx
+          }(ax, px);
+        wx !== this.drawnInCircle && (this.drawnInCircle = wx, this.map.toggleAttribute("data-in-circle", wx))
       }
       dispose() {
-        var bb;
-        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(Eb), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (bb = this.flashAnimation) || void 0 === bb || bb.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(Ib, Ob), this.view = hb
+        var xx;
+        null !== this.endTimer && (window.clearTimeout(this.endTimer), this.endTimer = null), this.clearFinishEnd(), document.body.classList.remove(Jx), this.countdown.bind(null, null), this.targetGlow.bind(null, null), this.circleFade.bind(null, null), this.stopRing(), null === (xx = this.flashAnimation) || void 0 === xx || xx.cancel(), this.flashAnimation = null, this.map = this.arrow = this.ring = this.flash = null, this.ringFill = null, this.district.dispose(), this.tips.clear(), document.body.classList.remove(Dx, Qx), this.view = Wx
       }
-      YF(bb) {
-        this.view = bb, document.body.classList.toggle(Ib, bb.shown), document.body.classList.toggle(Ob, bb.shown && 0 !== bb.naughtyEndsAt), bb.shown && (this.clearFinishEnd(), document.body.classList.add(Eb)), Gb.i.YF(jb, bb, !0)
+      Ak(xx) {
+        this.view = xx, document.body.classList.toggle(Dx, xx.shown), document.body.classList.toggle(Qx, xx.shown && 0 !== xx.naughtyEndsAt), xx.shown && (this.clearFinishEnd(), document.body.classList.add(Jx)), Nx.m.Ak(yx, xx, !0)
       }
-      scheduleEnd(bb) {
+      scheduleEnd(xx) {
         null !== this.endTimer && window.clearTimeout(this.endTimer), this.endTimer = window.setTimeout((() => {
-          this.endTimer = null, this.wrap.stop(), this.YF({
+          this.endTimer = null, this.wrap.stop(), this.Ak({
             ...this.view,
             shown: !1,
             endsAt: 0,
@@ -400,9 +400,9 @@ export const modules = {
             bells: 0,
             rush: !1
           }), this.stopRing(), this.clearFinishEnd(), this.finishEndTimer = window.setTimeout((() => {
-            this.finishEndTimer = null, document.body.classList.remove(Eb)
+            this.finishEndTimer = null, document.body.classList.remove(Jx)
           }), 13e3)
-        }), bb)
+        }), xx)
       }
       clearFinishEnd() {
         null !== this.finishEndTimer && (window.clearTimeout(this.finishEndTimer), this.finishEndTimer = null)
@@ -411,337 +411,337 @@ export const modules = {
         return this.view.nextHintAt - this.targetFreshAt
       }
       hintMsLeft() {
-        var bb;
-        return "hunting" === (null === (bb = this.view.hint) || void 0 === bb ? void 0 : bb.santaHintState) ? this.view.nextHintAt - performance.now() : null
+        var xx;
+        return "hunting" === (null === (xx = this.view.hint) || void 0 === xx ? void 0 : xx.santaHintState) ? this.view.nextHintAt - performance.now() : null
       }
       restartCountdown() {
-        const bb = this.hintMsLeft();
-        this.countdown.run(bb), this.targetGlow.run(bb, this.targetFadeMs()), this.circleFade.run(bb, this.targetFadeMs())
+        const xx = this.hintMsLeft();
+        this.countdown.run(xx), this.targetGlow.run(xx, this.targetFadeMs()), this.circleFade.run(xx, this.targetFadeMs())
       }
-      runRing(bb, Lb) {
+      runRing(xx, px) {
         if (this.stopRing(), !this.ring || !this.ringFill) return;
-        this.ring.classList.add(bb);
-        const [Qb, Yb] = "Wrapping" === bb ? [ib, 0] : [0, ib], Vb = [{
-          strokeDashoffset: Qb
+        this.ring.classList.add(xx);
+        const [gx, Zx] = "Wrapping" === xx ? [cx, 0] : [0, cx], Px = [{
+          strokeDashoffset: gx
         }, {
-          strokeDashoffset: Yb
-        }], Hb = this.ringFill.animate(Vb, {
-          duration: Lb,
+          strokeDashoffset: Zx
+        }], Ux = this.ringFill.animate(Px, {
+          duration: px,
           fill: "forwards"
         });
-        this.ringAnimation = Hb, "Naughty" === bb && (Hb.onfinish = () => {
-          this.ringAnimation === Hb && this.stopRing()
+        this.ringAnimation = Ux, "Naughty" === xx && (Ux.onfinish = () => {
+          this.ringAnimation === Ux && this.stopRing()
         })
       }
-      startWrapRing(bb) {
-        this.runRing("Wrapping", bb), this.onWrapStart()
+      startWrapRing(xx) {
+        this.runRing("Wrapping", xx), this.onWrapStart()
       }
-      endWrapRing(bb) {
-        const Lb = this.ring;
-        if (null === Lb || void 0 === Lb || !Lb.classList.contains("Wrapping")) return;
-        var Qb, Yb;
-        bb ? null === (Qb = this.ringAnimation) || void 0 === Qb || Qb.finish() : null === (Yb = this.ringAnimation) || void 0 === Yb || Yb.pause();
-        Lb.classList.toggle("Cancelled", !bb);
-        const Vb = Lb.animate([{
+      endWrapRing(xx) {
+        const px = this.ring;
+        if (null === px || void 0 === px || !px.classList.contains("Wrapping")) return;
+        var gx, Zx;
+        xx ? null === (gx = this.ringAnimation) || void 0 === gx || gx.finish() : null === (Zx = this.ringAnimation) || void 0 === Zx || Zx.pause();
+        px.classList.toggle("Cancelled", !xx);
+        const Px = px.animate([{
           opacity: 1,
           scale: 1
         }, {
           opacity: 0,
-          scale: bb ? 1.6 : .8
+          scale: xx ? 1.6 : .8
         }], {
-          duration: bb ? 350 : 300,
-          easing: bb ? "ease-out" : "ease-in",
+          duration: xx ? 350 : 300,
+          easing: xx ? "ease-out" : "ease-in",
           fill: "forwards"
         });
-        this.ringEndAnimation = Vb, Vb.onfinish = () => {
-          this.ringEndAnimation === Vb && this.stopRing()
+        this.ringEndAnimation = Px, Px.onfinish = () => {
+          this.ringEndAnimation === Px && this.stopRing()
         }
       }
       stopRing() {
-        var bb, Lb, Qb;
-        null === (bb = this.ringAnimation) || void 0 === bb || bb.cancel(), null === (Lb = this.ringEndAnimation) || void 0 === Lb || Lb.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (Qb = this.ring) || void 0 === Qb || Qb.classList.remove(...Bb)
+        var xx, px, gx;
+        null === (xx = this.ringAnimation) || void 0 === xx || xx.cancel(), null === (px = this.ringEndAnimation) || void 0 === px || px.cancel(), this.ringAnimation = this.ringEndAnimation = null, null === (gx = this.ring) || void 0 === gx || gx.classList.remove(...Kx)
       }
     }
 
-    function Cb(bb, Lb) {
-      return 0 === bb || Lb - bb > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? Lb : Math.min(bb, Lb)
+    function Ox(xx, px) {
+      return 0 === xx || px - xx > (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 5e3) ? px : Math.min(xx, px)
     }
-    var qb = Qb(1569);
-    const ub = "secretSantaControlsShown",
-      cb = (0, Vb.memo)((function(bb) {
+    var Vx = gx(1526);
+    const Mx = "secretSantaControlsShown",
+      Gx = (0, Px.memo)((function(xx) {
         let {
-          controller: Lb
-        } = bb;
+          controller: px
+        } = xx;
         const {
-          isTouchScreen: Qb
-        } = (0, fb.m)(["isTouchScreen"]), Yb = (0, mb.v)(), {
-          t: Hb
-        } = (0, Fb.F)(), Sb = (0, Xb.h)(jb, Lb.getView()).shown, Gb = (0, wb.n)(), [Tb] = (0, Vb.useState)((() => {
-          var bb;
-          return null !== (bb = Ab.j.getItem(ub)) && void 0 !== bb ? bb : 0
-        })), [kb, ib] = (0, Vb.useState)(Tb >= 2), [ab, lb] = (0, Vb.useState)(!1), Nb = (0, Vb.useRef)(!1), sb = Qb && !Yb, xb = !kb && ab && Sb && !sb;
-        return (0, Vb.useEffect)((() => {
-          if (!Sb || ab || kb) return;
-          const bb = setTimeout((() => {
-            lb(!0)
+          isTouchScreen: gx
+        } = (0, fx.p)(["isTouchScreen"]), Zx = (0, zx.w)(), {
+          t: Ux
+        } = (0, sx.D)(), bx = (0, wx.h)(yx, px.getView()).shown, Nx = (0, ax.m)(), [lx] = (0, Px.useState)((() => {
+          var xx;
+          return null !== (xx = kx.e.getItem(Mx)) && void 0 !== xx ? xx : 0
+        })), [Ix, cx] = (0, Px.useState)(lx >= 2), [vx, dx] = (0, Px.useState)(!1), Yx = (0, Px.useRef)(!1), qx = gx && !Zx, hx = !Ix && vx && bx && !qx;
+        return (0, Px.useEffect)((() => {
+          if (!bx || vx || Ix) return;
+          const xx = setTimeout((() => {
+            dx(!0)
           }), 16500);
           return () => {
-            clearTimeout(bb)
+            clearTimeout(xx)
           }
-        }), [Sb, ab, kb]), (0, Vb.useEffect)((() => {
-          !xb || Gb || Nb.current || (Nb.current = !0, Ab.j.setItem(ub, Tb + 1))
-        }), [xb, Gb, Tb]), (0, Vb.useEffect)((() => {
-          !kb && ab && Sb && sb && (Lb.tips.show("give"), Ab.j.setItem(ub, Tb + 1), ib(!0))
-        }), [kb, ab, Sb, sb, Lb, Tb]), (0, wb.o)(xb ? "secretSanta" : null, Gb, (() => {
-          ib(!0)
-        })), xb ? (0, qb.jsxs)("div", {
-          className: rb()("ControlsTutorialDiv", {
-            Covered: Gb
+        }), [bx, vx, Ix]), (0, Px.useEffect)((() => {
+          !hx || Nx || Yx.current || (Yx.current = !0, kx.e.setItem(Mx, lx + 1))
+        }), [hx, Nx, lx]), (0, Px.useEffect)((() => {
+          !Ix && vx && bx && qx && (px.tips.show("give"), kx.e.setItem(Mx, lx + 1), cx(!0))
+        }), [Ix, vx, bx, qx, px, lx]), (0, ax.p)(hx ? "secretSanta" : null, Nx, (() => {
+          cx(!0)
+        })), hx ? (0, Vx.jsxs)("div", {
+          className: Fx()("ControlsTutorialDiv", {
+            Covered: Nx
           }),
-          children: [(0, qb.jsx)(wb.j, {}), (0, qb.jsx)(wb.c, {
+          children: [(0, Vx.jsx)(ax.k, {}), (0, Vx.jsx)(ax.e, {
             header: "Jump",
             noaAction: "jump"
-          }), (0, qb.jsx)(wb.c, {
-            header: Hb("secretSantaHud:givePresent"),
+          }), (0, Vx.jsx)(ax.e, {
+            header: Ux("secretSantaHud:givePresent"),
             noaAction: "alt-fire"
-          }), Yb && (0, qb.jsx)(wb.c, {
-            header: Hb("controller:tutorialPause"),
+          }), Zx && (0, Vx.jsx)(ax.e, {
+            header: Ux("controller:tutorialPause"),
             noaAction: "OpenSettings"
           })]
         }) : null
       }));
-    var yb = Qb(90),
-      Wb = Qb(1729),
-      Db = Qb(40160),
-      Ub = Qb(5472);
+    var Sx = gx(92),
+      ux = gx(1693),
+      ix = gx(40180),
+      rx = gx(5451);
 
-    function Zb() {
+    function mx() {
       return document.querySelector(".TouchComponentsButtons")
     }
-    const nb = (0, Vb.memo)((function(bb) {
+    const Ex = (0, Px.memo)((function(xx) {
       let {
-        controller: Lb,
-        aim: Qb
-      } = bb;
-      const Yb = (0, Xb.h)(jb, Lb.getView()).shown,
+        controller: px,
+        aim: gx
+      } = xx;
+      const Zx = (0, wx.h)(yx, px.getView()).shown,
         {
-          clientEscMenuOptions: Hb
-        } = (0, fb.m)(["clientEscMenuOptions"]),
-        Sb = Hb.touchActionButtons ? Db.f.Context : Db.f.Primary,
-        [rb, mb] = (0, Vb.useState)(Zb);
-      return (0, Xb.d)(Ub.e, (() => {
-        mb(Zb())
-      })), Yb && null !== rb && void 0 !== rb && rb.isConnected ? (0, yb.createPortal)((0, qb.jsx)(vb, {
-        aim: Qb,
-        slot: Sb
-      }, Sb), rb) : null
+          clientEscMenuOptions: Ux
+        } = (0, fx.p)(["clientEscMenuOptions"]),
+        bx = Ux.touchActionButtons ? ix.d.Context : ix.d.Primary,
+        [Fx, zx] = (0, Px.useState)(mx);
+      return (0, wx.g)(rx.e, (() => {
+        zx(mx())
+      })), Zx && null !== Fx && void 0 !== Fx && Fx.isConnected ? (0, Sx.createPortal)((0, Vx.jsx)(jx, {
+        aim: gx,
+        slot: bx
+      }, bx), Fx) : null
     }));
 
-    function vb(bb) {
+    function jx(xx) {
       let {
-        aim: Lb,
-        slot: Qb
-      } = bb;
+        aim: px,
+        slot: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)();
-      return (0, qb.jsx)(Db.d, {
-        ref: Lb.bindKey,
-        slot: Qb,
+        t: Zx
+      } = (0, sx.D)();
+      return (0, Vx.jsx)(ix.b, {
+        ref: px.bindKey,
+        slot: gx,
         className: "SecretSantaGiveKey",
-        label: Yb("secretSantaHud:giveKey"),
-        ...(0, Db.i)((bb => {
-          bb && Lb.press()
+        label: Zx("secretSantaHud:giveKey"),
+        ...(0, ix.g)((xx => {
+          xx && px.press()
         })),
-        children: (0, qb.jsx)(Wb.b, {
+        children: (0, Vx.jsx)(ux.b, {
           name: "gift"
         })
       })
     }
-    var Rb = Qb(901);
+    var Rx = gx(909);
 
-    function db(bb, Lb, Qb) {
-      const Yb = Qb[0] - bb[0],
-        Vb = Qb[2] - bb[2],
-        Hb = Math.hypot(Lb[0], Lb[2]);
-      let Sb = bb[1];
-      const rb = Hb > 0 ? (Yb * Lb[0] + Vb * Lb[2]) / Hb : 0;
-      rb > 0 && (Sb += Lb[1] / Hb * rb), Sb = Math.max(Qb[1], Math.min(Qb[1] + 1.8, Sb));
-      const fb = [Yb, Sb - bb[1], Vb],
-        mb = Math.hypot(fb[0], fb[1], fb[2]),
-        Ab = Math.hypot(Lb[0], Lb[1], Lb[2]);
-      if (0 === mb || 0 === Ab) return 0;
-      const Fb = (fb[0] * Lb[0] + fb[1] * Lb[1] + fb[2] * Lb[2]) / (mb * Ab);
-      return 180 * Math.acos(Math.max(-1, Math.min(1, Fb))) / Math.PI
+    function Ax(xx, px, gx) {
+      const Zx = gx[0] - xx[0],
+        Px = gx[2] - xx[2],
+        Ux = Math.hypot(px[0], px[2]);
+      let bx = xx[1];
+      const Fx = Ux > 0 ? (Zx * px[0] + Px * px[2]) / Ux : 0;
+      Fx > 0 && (bx += px[1] / Ux * Fx), bx = Math.max(gx[1], Math.min(gx[1] + 1.8, bx));
+      const fx = [Zx, bx - xx[1], Px],
+        zx = Math.hypot(fx[0], fx[1], fx[2]),
+        kx = Math.hypot(px[0], px[1], px[2]);
+      if (0 === zx || 0 === kx) return 0;
+      const sx = (fx[0] * px[0] + fx[1] * px[1] + fx[2] * px[2]) / (zx * kx);
+      return 180 * Math.acos(Math.max(-1, Math.min(1, sx))) / Math.PI
     }
-    const bL = [1, .82, .3],
-      LL = Rb.f.Xi * Rb.f.playerEyeToHeightRatio;
-    class QL {
-      constructor(bb, Lb) {
-        this.api = bb, this.give = Lb, this.key = null, this.picked = null, this.ring = 0, this.lastSentAt = -1 / 0, this.shown = !1, this.shownCheckedAt = -1 / 0, this.candidates = [], this.feet = [], this.drawn = [0, 0, 0], this.eye = [0, 0, 0], this.anchor = [0, 0, 0], this.ringScale = [1, 1, 1], this.bindKey = bb => {
-          this.key = bb, this.shownCheckedAt = -1 / 0, bb || (this.setShown(!1), this.setPicked(null))
+    const xp = [1, .82, .3],
+      pp = Rx.f.hc * Rx.f.playerEyeToHeightRatio;
+    class gp {
+      constructor(xx, px) {
+        this.api = xx, this.give = px, this.key = null, this.picked = null, this.ring = 0, this.lastSentAt = -1 / 0, this.shown = !1, this.shownCheckedAt = -1 / 0, this.candidates = [], this.feet = [], this.drawn = [0, 0, 0], this.eye = [0, 0, 0], this.anchor = [0, 0, 0], this.ringScale = [1, 1, 1], this.bindKey = xx => {
+          this.key = xx, this.shownCheckedAt = -1 / 0, xx || (this.setShown(!1), this.setPicked(null))
         }
       }
-      frame(bb, Lb, Qb) {
+      frame(xx, px, gx) {
         this.refreshShown();
-        const Yb = this.shown && Lb && !Qb ? this.wX(bb, Lb) : null;
-        this.setPicked(Yb), null !== Yb && this.drawRing(Yb)
+        const Zx = this.shown && px && !gx ? this.Cw(xx, px) : null;
+        this.setPicked(Zx), null !== Zx && this.drawRing(Zx)
       }
       press() {
-        const bb = performance.now();
-        null === this.picked || bb - this.lastSentAt < 300 || (this.lastSentAt = bb, this.give(this.picked))
+        const xx = performance.now();
+        null === this.picked || xx - this.lastSentAt < 300 || (this.lastSentAt = xx, this.give(this.picked))
       }
       dispose() {
         this.setShown(!1), this.setPicked(null), 0 !== this.ring && (this.api.disposeGameMesh(this.ring), this.ring = 0), this.key = null
       }
       refreshShown() {
-        const bb = performance.now();
-        if (bb - this.shownCheckedAt >= 250) {
-          this.shownCheckedAt = bb;
-          const Lb = this.key;
-          this.setShown(null !== Lb && null !== Lb.offsetParent && "visible" === getComputedStyle(Lb).visibility)
+        const xx = performance.now();
+        if (xx - this.shownCheckedAt >= 250) {
+          this.shownCheckedAt = xx;
+          const px = this.key;
+          this.setShown(null !== px && null !== px.offsetParent && "visible" === getComputedStyle(px).visibility)
         }
       }
-      setShown(bb) {
-        bb !== this.shown && (this.shown = bb, document.body.classList.toggle("SecretSantaGiveKeyOn", bb))
+      setShown(xx) {
+        xx !== this.shown && (this.shown = xx, document.body.classList.toggle("SecretSantaGiveKeyOn", xx))
       }
-      wX(bb, Lb) {
+      Cw(xx, px) {
         const {
-          api: Qb,
-          drawn: Yb,
-          eye: Vb
+          api: gx,
+          drawn: Zx,
+          eye: Px
         } = this;
-        return Vb[0] = Lb[0], Vb[1] = Lb[1] + LL, Vb[2] = Lb[2], this.candidates.length = 0, Qb.forEachEntity((Hb => {
-            if (Qb.isLocalPlayer(Hb) || !Qb.isEntityInteractable(Hb) || !Qb.isEntityDrawn(Hb) || !Qb.readDrawnPosition(Hb, Yb)) return;
-            const Sb = Math.hypot(Yb[0] - Lb[0], Yb[1] - Lb[1], Yb[2] - Lb[2]);
-            if (Sb > 5 || db(Vb, bb.cameraDirection, Yb) > 90) return;
-            const rb = this.feet[this.candidates.length] ??= [0, 0, 0];
-            rb[0] = Yb[0], rb[1] = Yb[1], rb[2] = Yb[2], this.candidates.push({
-              id: Hb,
-              feet: rb,
-              distance: Sb
+        return Px[0] = px[0], Px[1] = px[1] + pp, Px[2] = px[2], this.candidates.length = 0, gx.forEachEntity((Ux => {
+            if (gx.isLocalPlayer(Ux) || !gx.isEntityInteractable(Ux) || !gx.isEntityDrawn(Ux) || !gx.readDrawnPosition(Ux, Zx)) return;
+            const bx = Math.hypot(Zx[0] - px[0], Zx[1] - px[1], Zx[2] - px[2]);
+            if (bx > 5 || Ax(Px, xx.cameraDirection, Zx) > 90) return;
+            const Fx = this.feet[this.candidates.length] ??= [0, 0, 0];
+            Fx[0] = Zx[0], Fx[1] = Zx[1], Fx[2] = Zx[2], this.candidates.push({
+              id: Ux,
+              feet: Fx,
+              distance: bx
             })
           })),
-          function(bb, Lb, Qb, Yb) {
-            var Vb, Hb;
-            let Sb = null,
-              rb = 1 / 0;
-            for (const fb of Qb) {
-              const Qb = db(bb, Lb, fb.feet);
-              Qb > 20 || (Qb < rb || Qb === rb && null !== Sb && fb.distance < Sb.distance) && Yb(fb) && (Sb = fb, rb = Qb)
+          function(xx, px, gx, Zx) {
+            var Px, Ux;
+            let bx = null,
+              Fx = 1 / 0;
+            for (const fx of gx) {
+              const gx = Ax(xx, px, fx.feet);
+              gx > 20 || (gx < Fx || gx === Fx && null !== bx && fx.distance < bx.distance) && Zx(fx) && (bx = fx, Fx = gx)
             }
-            return null !== (Vb = null === (Hb = Sb) || void 0 === Hb ? void 0 : Hb.id) && void 0 !== Vb ? Vb : null
-          }(bb.cameraPosition, bb.cameraDirection, this.candidates, (bb => this.canSee(Vb, bb.feet)))
+            return null !== (Px = null === (Ux = bx) || void 0 === Ux ? void 0 : Ux.id) && void 0 !== Px ? Px : null
+          }(xx.cameraPosition, xx.cameraDirection, this.candidates, (xx => this.canSee(Px, xx.feet)))
       }
-      canSee(bb, Lb) {
+      canSee(xx, px) {
         const {
-          api: Qb
-        } = this, Yb = Lb[0] - bb[0], Vb = Lb[1] + 1.2 - bb[1], Hb = Lb[2] - bb[2], Sb = Math.ceil(Math.hypot(Yb, Vb, Hb) / .25);
-        for (let rb = 1; rb < Sb; rb++) {
-          const Lb = rb / Sb;
-          if (Qb.isSolidToPlayerBlockId(Qb.getBlockId(Math.floor(bb[0] + Yb * Lb), Math.floor(bb[1] + Vb * Lb), Math.floor(bb[2] + Hb * Lb)))) return !1
+          api: gx
+        } = this, Zx = px[0] - xx[0], Px = px[1] + 1.2 - xx[1], Ux = px[2] - xx[2], bx = Math.ceil(Math.hypot(Zx, Px, Ux) / .25);
+        for (let Fx = 1; Fx < bx; Fx++) {
+          const px = Fx / bx;
+          if (gx.isSolidToPlayerBlockId(gx.getBlockId(Math.floor(xx[0] + Zx * px), Math.floor(xx[1] + Px * px), Math.floor(xx[2] + Ux * px)))) return !1
         }
         return !0
       }
-      setPicked(bb) {
-        var Lb, Qb;
-        bb !== this.picked && (this.picked = bb, null === (Lb = this.key) || void 0 === Lb || null === (Qb = Lb.firstElementChild) || void 0 === Qb || Qb.classList.toggle("Lit", null !== bb), null === bb && 0 !== this.ring && this.api.setGameMesh(this.ring, {
+      setPicked(xx) {
+        var px, gx;
+        xx !== this.picked && (this.picked = xx, null === (px = this.key) || void 0 === px || null === (gx = px.firstElementChild) || void 0 === gx || gx.classList.toggle("Lit", null !== xx), null === xx && 0 !== this.ring && this.api.setGameMesh(this.ring, {
           visible: !1
         }))
       }
-      drawRing(bb) {
+      drawRing(xx) {
         const {
-          anchor: Lb
+          anchor: px
         } = this;
-        if (!this.api.readDrawnPosition(bb, Lb)) return;
-        Lb[1] += .06, 0 === this.ring && (this.ring = this.api.createGameMesh(function() {
-          const bb = [],
-            Lb = [];
-          for (let Qb = 0; Qb < 40; Qb++) {
-            const Yb = Qb / 40 * Math.PI * 2,
-              [Vb, Hb] = [Math.cos(Yb), Math.sin(Yb)];
-            bb.push(.48 * Vb, 0, .48 * Hb, .66 * Vb, 0, .66 * Hb);
-            const [Sb, rb] = [2 * Qb, 2 * Qb + 1], [fb, mb] = [(Qb + 1) % 40 * 2, (Qb + 1) % 40 * 2 + 1];
-            Lb.push(Sb, rb, mb, Sb, mb, fb, Sb, mb, rb, Sb, fb, mb)
+        if (!this.api.readDrawnPosition(xx, px)) return;
+        px[1] += .06, 0 === this.ring && (this.ring = this.api.createGameMesh(function() {
+          const xx = [],
+            px = [];
+          for (let gx = 0; gx < 40; gx++) {
+            const Zx = gx / 40 * Math.PI * 2,
+              [Px, Ux] = [Math.cos(Zx), Math.sin(Zx)];
+            xx.push(.48 * Px, 0, .48 * Ux, .66 * Px, 0, .66 * Ux);
+            const [bx, Fx] = [2 * gx, 2 * gx + 1], [fx, zx] = [(gx + 1) % 40 * 2, (gx + 1) % 40 * 2 + 1];
+            px.push(bx, Fx, zx, bx, zx, fx, bx, zx, Fx, bx, fx, zx)
           }
           return {
-            positions: bb,
-            indices: Lb
+            positions: xx,
+            indices: px
           }
         }(), {
-          rgb: bL,
+          rgb: xp,
           alpha: .9
-        }, Lb));
-        const Qb = 1 + .08 * Math.sin(performance.now() / 900 * Math.PI * 2);
-        this.ringScale[0] = Qb, this.ringScale[2] = Qb, this.api.setGameMesh(this.ring, {
-          anchor: Lb,
+        }, px));
+        const gx = 1 + .08 * Math.sin(performance.now() / 900 * Math.PI * 2);
+        this.ringScale[0] = gx, this.ringScale[2] = gx, this.api.setGameMesh(this.ring, {
+          anchor: px,
           visible: !0,
           scale: this.ringScale
         })
       }
     }
-    var YL = Qb(40172),
-      VL = Qb(37009),
-      HL = Qb(1395),
-      SL = Qb(40198);
-    const rL = (0, Vb.memo)((function(bb) {
+    var Zp = gx(40193),
+      Pp = gx(37116),
+      Up = gx(1363),
+      bp = gx(40219);
+    const Fp = (0, Px.memo)((function(xx) {
       let {
-        controller: Lb,
-        naughtyEndsAt: Qb
-      } = bb;
-      return (0, qb.jsxs)("div", {
-        ref: Lb.bindRing,
+        controller: px,
+        naughtyEndsAt: gx
+      } = xx;
+      return (0, Vx.jsxs)("div", {
+        ref: px.bindRing,
         className: "SecretSantaRing",
-        children: [(0, qb.jsxs)("svg", {
+        children: [(0, Vx.jsxs)("svg", {
           viewBox: "0 0 40 40",
           "aria-hidden": "true",
-          children: [(0, qb.jsx)("circle", {
+          children: [(0, Vx.jsx)("circle", {
             className: "SecretSantaRingTrack",
             cx: "20",
             cy: "20",
             r: 17
-          }), (0, qb.jsx)("circle", {
+          }), (0, Vx.jsx)("circle", {
             className: "SecretSantaRingFill",
             cx: "20",
             cy: "20",
             r: 17,
             style: {
-              strokeDasharray: ib,
-              strokeDashoffset: ib
+              strokeDasharray: cx,
+              strokeDashoffset: cx
             }
           })]
-        }), Qb > 0 && (0, qb.jsx)(fL, {
-          endsAt: Qb
+        }), gx > 0 && (0, Vx.jsx)(fp, {
+          endsAt: gx
         })]
       })
     }));
 
-    function fL(bb) {
+    function fp(xx) {
       let {
-        endsAt: Lb
-      } = bb;
+        endsAt: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Fb.F)(), Yb = (0, SL.h)(Lb);
-      return Yb <= 0 ? null : (0, qb.jsxs)("div", {
+        t: gx
+      } = (0, sx.D)(), Zx = (0, bp.e)(px);
+      return Zx <= 0 ? null : (0, Vx.jsxs)("div", {
         className: "SecretSantaNaughty SmallTextBold",
-        children: [(0, qb.jsxs)("span", {
+        children: [(0, Vx.jsxs)("span", {
           className: "SecretSantaNaughtyTitle",
-          children: [(0, qb.jsx)(Wb.b, {
+          children: [(0, Vx.jsx)(ux.b, {
             name: "ban",
             "aria-hidden": "true"
-          }), " ", Qb("secretSantaHud:naughty")]
-        }), (0, qb.jsx)("span", {
-          children: Qb("secretSantaHud:naughtyWait", {
-            seconds: Yb
+          }), " ", gx("secretSantaHud:naughty")]
+        }), (0, Vx.jsx)("span", {
+          children: gx("secretSantaHud:naughtyWait", {
+            seconds: Zx
           })
         })]
       })
     }
-    const mL = "user-magnifying-glass",
-      AL = "eyes",
-      FL = "tree-christmas",
-      wL = {
+    const zp = "user-magnifying-glass",
+      kp = "eyes",
+      sp = "tree-christmas",
+      ap = {
         gingerbreadLane: "gingerbread-man",
         toyRow: "teddy-bear",
         iceRink: "ice-skate",
@@ -753,241 +753,241 @@ export const modules = {
         santasGrotto: "hat-santa"
       };
 
-    function XL(bb) {
-      return bb && wL[bb] || "snowflake"
+    function wp(xx) {
+      return xx && ap[xx] || "snowflake"
     }
-    const GL = "SecretSantaDistrictBanner",
-      TL = {
+    const Np = "SecretSantaDistrictBanner",
+      lp = {
         animationDuration: "2200ms"
       },
-      kL = (0, Vb.memo)((function(bb) {
+      Ip = (0, Px.memo)((function(xx) {
         let {
-          controller: Lb
-        } = bb;
+          controller: px
+        } = xx;
         const {
-          t: Qb
-        } = (0, Fb.F)(), Yb = (0, Xb.h)(sb, Lb.district.getBanner());
-        return Yb ? (0, qb.jsxs)("div", {
-          className: rb()(GL, `District-${Yb.key}`),
-          style: TL,
-          children: [(0, qb.jsx)("span", {
+          t: gx
+        } = (0, sx.D)(), Zx = (0, wx.h)(qx, px.district.getBanner());
+        return Zx ? (0, Vx.jsxs)("div", {
+          className: Fx()(Np, `District-${Zx.key}`),
+          style: lp,
+          children: [(0, Vx.jsx)("span", {
             className: "SecretSantaDistrictBannerIcon",
-            children: (0, qb.jsx)(Wb.b, {
-              name: XL(Yb.key)
+            children: (0, Vx.jsx)(ux.b, {
+              name: wp(Zx.key)
             })
-          }), Qb(`secretSantaHud:district_${Yb.key}`)]
-        }, Yb.seq) : null
+          }), gx(`secretSantaHud:district_${Zx.key}`)]
+        }, Zx.seq) : null
       }));
-    var iL = Qb(2476),
-      aL = Qb(1529);
-    const lL = "\x01",
-      NL = "\x02";
+    var cp = gx(2473),
+      vp = gx(1495);
+    const dp = "\x01",
+      Yp = "\x02";
 
-    function sL(bb) {
+    function qp(xx) {
       let {
-        scarf: Lb,
-        className: Qb
-      } = bb;
+        scarf: px,
+        className: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)();
-      return (0, qb.jsxs)("span", {
-        className: rb()("SecretSantaScarf", `Scarf-${Lb}`, Qb),
-        children: [(0, qb.jsx)("span", {
+        t: Zx
+      } = (0, sx.D)();
+      return (0, Vx.jsxs)("span", {
+        className: Fx()("SecretSantaScarf", `Scarf-${px}`, gx),
+        children: [(0, Vx.jsx)("span", {
           className: "SecretSantaScarfSwatch"
-        }), Yb(`secretSantaHud:scarfName_${Lb}`)]
+        }), Zx(`secretSantaHud:scarfName_${px}`)]
       })
     }
-    const xL = {
+    const hp = {
       santa: "data:image/png;base64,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",
       elf: "data:image/png;base64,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",
       bobble: "data:image/png;base64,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",
       antlers: "data:image/png;base64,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"
     };
 
-    function zL(bb) {
+    function np(xx) {
       let {
-        hat: Lb,
-        className: Qb
-      } = bb;
+        hat: px,
+        className: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)();
-      return (0, qb.jsxs)("span", {
-        className: rb()("SecretSantaHat", `Hat-${Lb}`, Qb),
-        children: [(0, qb.jsx)("img", {
+        t: Zx
+      } = (0, sx.D)();
+      return (0, Vx.jsxs)("span", {
+        className: Fx()("SecretSantaHat", `Hat-${px}`, gx),
+        children: [(0, Vx.jsx)("img", {
           className: "SecretSantaHatIcon",
-          src: xL[Lb],
+          src: hp[px],
           alt: "",
           draggable: !1
-        }), Yb(`secretSantaHud:hatName_${Lb}`)]
+        }), Zx(`secretSantaHud:hatName_${px}`)]
       })
     }
 
-    function PL(bb) {
+    function op(xx) {
       let {
-        scarf: Lb,
-        hat: Qb
-      } = bb;
+        scarf: px,
+        hat: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)();
-      return (0, qb.jsx)(qb.Fragment, {
-        children: gL(Yb("secretSantaHud:lookName", {
-          scarf: lL,
-          hat: NL
-        }), (0, qb.jsx)(sL, {
-          scarf: Lb
-        }), (0, qb.jsx)(zL, {
-          hat: Qb
+        t: Zx
+      } = (0, sx.D)();
+      return (0, Vx.jsx)(Vx.Fragment, {
+        children: Lp(Zx("secretSantaHud:lookName", {
+          scarf: dp,
+          hat: Yp
+        }), (0, Vx.jsx)(qp, {
+          scarf: px
+        }), (0, Vx.jsx)(np, {
+          hat: gx
         }))
       })
     }
 
-    function gL(bb) {
-      for (var Lb = arguments.length, Qb = new Array(Lb > 1 ? Lb - 1 : 0), Yb = 1; Yb < Lb; Yb++) Qb[Yb - 1] = arguments[Yb];
-      const Hb = [];
-      return bb.split(lL).forEach(((bb, Lb) => {
-        Lb > 0 && Hb.push(Qb[0]), bb.split(NL).forEach(((bb, Lb) => {
-          Lb > 0 && Hb.push(Qb[1]), Hb.push(bb)
+    function Lp(xx) {
+      for (var px = arguments.length, gx = new Array(px > 1 ? px - 1 : 0), Zx = 1; Zx < px; Zx++) gx[Zx - 1] = arguments[Zx];
+      const Ux = [];
+      return xx.split(dp).forEach(((xx, px) => {
+        px > 0 && Ux.push(gx[0]), xx.split(Yp).forEach(((xx, px) => {
+          px > 0 && Ux.push(gx[1]), Ux.push(xx)
         }))
-      })), Hb.map(((bb, Lb) => (0, qb.jsx)(Vb.Fragment, {
-        children: bb
-      }, Lb)))
+      })), Ux.map(((xx, px) => (0, Vx.jsx)(Px.Fragment, {
+        children: xx
+      }, px)))
     }
-    const JL = {
+    const Tp = {
         circle: {
-          icon: mL,
+          icon: zp,
           text: "secretSantaHud:circleNote"
         },
         catchUp: {
-          icon: mL,
+          icon: zp,
           text: "secretSantaHud:catchUpNote"
         },
         lit: {
-          icon: FL,
+          icon: sp,
           text: "secretSantaHud:targetLit"
         }
       },
-      eL = (0, Vb.memo)((function(bb) {
-        var Lb, Qb, Yb;
+      Cp = (0, Px.memo)((function(xx) {
+        var px, gx, Zx;
         let {
-          controller: Hb,
-          market: Sb,
-          hint: fb,
-          nextHintAt: mb,
-          pulse: Ab,
-          rush: wb
-        } = bb;
+          controller: Ux,
+          market: bx,
+          hint: fx,
+          nextHintAt: zx,
+          pulse: kx,
+          rush: ax
+        } = xx;
         const {
-          t: Xb
-        } = (0, Fb.F)(), Gb = (0, iL.g)("hiddenPlayerNames"), Tb = null !== (Lb = null === fb || void 0 === fb ? void 0 : fb.santaHintState) && void 0 !== Lb ? Lb : "none", kb = null !== (Qb = null === fb || void 0 === fb ? void 0 : fb.santaHintTargetName) && void 0 !== Qb ? Qb : null, ib = null !== kb && (0, qb.jsx)("span", {
+          t: wx
+        } = (0, sx.D)(), Nx = (0, cp.g)("hiddenPlayerNames"), lx = null !== (px = null === fx || void 0 === fx ? void 0 : fx.santaHintState) && void 0 !== px ? px : "none", Ix = null !== (gx = null === fx || void 0 === fx ? void 0 : fx.santaHintTargetName) && void 0 !== gx ? gx : null, cx = null !== Ix && (0, Vx.jsx)("span", {
           className: "SecretSantaTargetName",
-          children: (0, aL.g)(kb, Gb)
-        }), ab = "hunting" === Tb && null !== fb, lb = ab && !0 === fb.santaHintTreeLit, Nb = function(bb, Lb) {
-          const [Qb, Yb] = (0, Vb.useState)(null);
-          Lb && (null === Qb || void 0 === Qb ? void 0 : Qb.contract) !== bb && Yb({
-            contract: bb,
+          children: (0, vp.e)(Ix, Nx)
+        }), vx = "hunting" === lx && null !== fx, dx = vx && !0 === fx.santaHintTreeLit, Yx = function(xx, px) {
+          const [gx, Zx] = (0, Px.useState)(null);
+          px && (null === gx || void 0 === gx ? void 0 : gx.contract) !== xx && Zx({
+            contract: xx,
             until: performance.now() + 1e4
           });
-          const Hb = (null === Qb || void 0 === Qb ? void 0 : Qb.contract) === bb ? Qb.until : 0,
-            Sb = (0, SL.h)(Hb);
-          0 !== Hb && 0 === Sb && Yb({
-            contract: bb,
+          const Ux = (null === gx || void 0 === gx ? void 0 : gx.contract) === xx ? gx.until : 0,
+            bx = (0, bp.e)(Ux);
+          0 !== Ux && 0 === bx && Zx({
+            contract: xx,
             until: 0
           });
-          return Lb && Sb > 0
-        }(null !== (Yb = null === fb || void 0 === fb ? void 0 : fb.santaHintContract) && void 0 !== Yb ? Yb : 0, ab && fb.santaHintCircleR > 0 && !lb && !wb), sb = ab && !0 === fb.santaHintCatchUp;
-        let xb, zb = `${Tb}-${null!==kb&&void 0!==kb?kb:""}`;
-        if (fb && "none" !== Tb && ib)
-          if ("lost" === Tb) xb = (0, qb.jsxs)(qb.Fragment, {
-            children: [(0, qb.jsx)(Wb.b, {
+          return px && bx > 0
+        }(null !== (Zx = null === fx || void 0 === fx ? void 0 : fx.santaHintContract) && void 0 !== Zx ? Zx : 0, vx && fx.santaHintCircleR > 0 && !dx && !ax), qx = vx && !0 === fx.santaHintCatchUp;
+        let hx, nx = `${lx}-${null!==Ix&&void 0!==Ix?Ix:""}`;
+        if (fx && "none" !== lx && cx)
+          if ("lost" === lx) hx = (0, Vx.jsxs)(Vx.Fragment, {
+            children: [(0, Vx.jsx)(ux.b, {
               name: "snowflake",
               className: "SecretSantaLostLineIcon"
-            }), " ", gL(Xb("secretSantaHud:lostLine", {
-              name: lL
-            }), ib)]
+            }), " ", Lp(wx("secretSantaHud:lostLine", {
+              name: dp
+            }), cx)]
           });
-          else if (null !== fb.santaHintScarf) {
-          var Pb, gb;
-          zb += `-scarf-${fb.santaHintScarf}-${null!==(Pb=fb.santaHintHat)&&void 0!==Pb?Pb:""}`, xb = gL(Xb("secretSantaHud:lookingFor", {
-            name: lL,
-            clue: NL
-          }), ib, (0, qb.jsx)(pL, {
-            scarf: fb.santaHintScarf,
-            hat: null !== (gb = fb.santaHintHat) && void 0 !== gb ? gb : null
+          else if (null !== fx.santaHintScarf) {
+          var ox, Lx;
+          nx += `-scarf-${fx.santaHintScarf}-${null!==(ox=fx.santaHintHat)&&void 0!==ox?ox:""}`, hx = Lp(wx("secretSantaHud:lookingFor", {
+            name: dp,
+            clue: Yp
+          }), cx, (0, Vx.jsx)(Bp, {
+            scarf: fx.santaHintScarf,
+            hat: null !== (Lx = fx.santaHintHat) && void 0 !== Lx ? Lx : null
           }))
         } else {
-          const bb = null === Sb || void 0 === Sb ? void 0 : Sb.santaMarketDistricts[fb.santaHintDistrict];
-          zb += `-district-${null!==bb&&void 0!==bb?bb:"?"}`, xb = gL(Xb("secretSantaHud:findIn", {
-            name: lL,
-            district: NL
-          }), ib, (0, qb.jsxs)("span", {
-            className: rb()("SecretSantaClueChip", "SecretSantaDistrictName", void 0 !== bb && `District-${bb}`),
-            children: [(0, qb.jsx)(Wb.b, {
-              name: XL(bb)
-            }), " ", void 0 !== bb ? Xb(`secretSantaHud:district_${bb}`) : "?"]
+          const xx = null === bx || void 0 === bx ? void 0 : bx.santaMarketDistricts[fx.santaHintDistrict];
+          nx += `-district-${null!==xx&&void 0!==xx?xx:"?"}`, hx = Lp(wx("secretSantaHud:findIn", {
+            name: dp,
+            district: Yp
+          }), cx, (0, Vx.jsxs)("span", {
+            className: Fx()("SecretSantaClueChip", "SecretSantaDistrictName", void 0 !== xx && `District-${xx}`),
+            children: [(0, Vx.jsx)(ux.b, {
+              name: wp(xx)
+            }), " ", void 0 !== xx ? wx(`secretSantaHud:district_${xx}`) : "?"]
           }))
-        } else xb = Xb("secretSantaHud:finding");
-        const [Jb, eb] = (0, Vb.useState)({
-          key: zb,
-          pulse: Ab
+        } else hx = wx("secretSantaHud:finding");
+        const [Tx, Cx] = (0, Px.useState)({
+          key: nx,
+          pulse: kx
         });
-        Jb.key !== zb && eb({
-          key: zb,
-          pulse: Ab
+        Tx.key !== nx && Cx({
+          key: nx,
+          pulse: kx
         });
-        const Kb = Jb.key === zb && Ab !== Jb.pulse;
-        return (0, qb.jsxs)("div", {
-          className: rb()("SecretSantaTarget", `State-${Tb}`),
-          children: [xb, "hunting" === Tb && (0, qb.jsxs)(qb.Fragment, {
-            children: [(0, qb.jsx)(KL, {
-              controller: Hb,
-              nextHintAt: mb,
-              note: lb ? "lit" : Nb ? sb ? "catchUp" : "circle" : null
-            }), Kb && (0, qb.jsx)("div", {
+        const Hx = Tx.key === nx && kx !== Tx.pulse;
+        return (0, Vx.jsxs)("div", {
+          className: Fx()("SecretSantaTarget", `State-${lx}`),
+          children: [hx, "hunting" === lx && (0, Vx.jsxs)(Vx.Fragment, {
+            children: [(0, Vx.jsx)(Hp, {
+              controller: Ux,
+              nextHintAt: zx,
+              note: dx ? "lit" : Yx ? qx ? "catchUp" : "circle" : null
+            }), Hx && (0, Vx.jsx)("div", {
               className: "SecretSantaClueFlash",
               "aria-hidden": "true"
-            }, Ab)]
+            }, kx)]
           })]
-        }, zb)
+        }, nx)
       }));
 
-    function KL(bb) {
+    function Hp(xx) {
       let {
-        controller: Lb,
-        nextHintAt: Qb,
-        note: Yb
-      } = bb;
+        controller: px,
+        nextHintAt: gx,
+        note: Zx
+      } = xx;
       const {
-        t: Hb
-      } = (0, Fb.F)(), Sb = (0, SL.h)(Qb), [rb, fb] = (0, Vb.useState)(null), [mb, Ab] = (0, Vb.useState)(null);
-      (0, Vb.useLayoutEffect)((() => {
-        if (!rb) return;
-        const bb = () => {
-          const bb = rb.offsetWidth,
-            Lb = rb.offsetHeight;
-          Ab((Qb => Qb && Qb.width === bb && Qb.height === Lb ? Qb : {
-            width: bb,
-            height: Lb
+        t: Ux
+      } = (0, sx.D)(), bx = (0, bp.e)(gx), [Fx, fx] = (0, Px.useState)(null), [zx, kx] = (0, Px.useState)(null);
+      (0, Px.useLayoutEffect)((() => {
+        if (!Fx) return;
+        const xx = () => {
+          const xx = Fx.offsetWidth,
+            px = Fx.offsetHeight;
+          kx((gx => gx && gx.width === xx && gx.height === px ? gx : {
+            width: xx,
+            height: px
           }))
         };
-        bb();
-        const Lb = new ResizeObserver(bb);
-        return Lb.observe(rb), () => {
-          Lb.disconnect()
+        xx();
+        const px = new ResizeObserver(xx);
+        return px.observe(Fx), () => {
+          px.disconnect()
         }
-      }), [rb]);
-      return (0, qb.jsxs)(qb.Fragment, {
-        children: [(0, qb.jsx)("div", {
-          ref: fb,
+      }), [Fx]);
+      return (0, Vx.jsxs)(Vx.Fragment, {
+        children: [(0, Vx.jsx)("div", {
+          ref: fx,
           className: "SecretSantaClueCountdown",
           "aria-hidden": "true",
-          children: mb && mb.width > 8 && mb.height > 8 && (0, qb.jsx)("svg", {
-            viewBox: `0 0 ${mb.width} ${mb.height}`,
-            children: (0, qb.jsx)("path", {
-              ref: Lb.bindCountdown,
-              d: `M${mb.width/2} 2H${mb.width-2}V${mb.height-2}H2V2Z`,
+          children: zx && zx.width > 8 && zx.height > 8 && (0, Vx.jsx)("svg", {
+            viewBox: `0 0 ${zx.width} ${zx.height}`,
+            children: (0, Vx.jsx)("path", {
+              ref: px.bindCountdown,
+              d: `M${zx.width/2} 2H${zx.width-2}V${zx.height-2}H2V2Z`,
               pathLength: 1,
               strokeWidth: 4,
               style: {
@@ -996,119 +996,119 @@ export const modules = {
               }
             })
           })
-        }), null === Yb ? (0, qb.jsxs)("div", {
+        }), null === Zx ? (0, Vx.jsxs)("div", {
           className: "SecretSantaClueTimer",
-          children: [(0, qb.jsx)(Wb.b, {
+          children: [(0, Vx.jsx)(ux.b, {
             name: "arrows-rotate"
-          }), " ", Hb("secretSantaHud:mapUpdateIn", {
-            seconds: Math.max(1, Sb)
+          }), " ", Ux("secretSantaHud:mapUpdateIn", {
+            seconds: Math.max(1, bx)
           })]
-        }) : (0, qb.jsx)(ML, {
-          kind: Yb
-        }, Yb)]
+        }) : (0, Vx.jsx)(ep, {
+          kind: Zx
+        }, Zx)]
       })
     }
 
-    function pL(bb) {
+    function Bp(xx) {
       let {
-        scarf: Lb,
-        hat: Qb
-      } = bb;
-      return (0, qb.jsxs)(qb.Fragment, {
-        children: [(0, qb.jsx)(sL, {
-          scarf: Lb,
+        scarf: px,
+        hat: gx
+      } = xx;
+      return (0, Vx.jsxs)(Vx.Fragment, {
+        children: [(0, Vx.jsx)(qp, {
+          scarf: px,
           className: "SecretSantaClueChip"
-        }), null !== Qb && (0, qb.jsxs)(qb.Fragment, {
-          children: [(0, qb.jsx)("span", {
+        }), null !== gx && (0, Vx.jsxs)(Vx.Fragment, {
+          children: [(0, Vx.jsx)("span", {
             className: "SecretSantaClueJoin",
             children: "+"
-          }), (0, qb.jsx)(zL, {
-            hat: Qb,
+          }), (0, Vx.jsx)(np, {
+            hat: gx,
             className: "SecretSantaClueChip"
           })]
         })]
       })
     }
 
-    function ML(bb) {
+    function ep(xx) {
       let {
-        kind: Lb
-      } = bb;
+        kind: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Fb.F)(), {
-        icon: Yb,
-        text: Vb
-      } = JL[Lb];
-      return (0, qb.jsxs)("div", {
-        className: rb()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${Lb}`),
-        children: [(0, qb.jsx)("span", {
+        t: gx
+      } = (0, sx.D)(), {
+        icon: Zx,
+        text: Px
+      } = Tp[px];
+      return (0, Vx.jsxs)("div", {
+        className: Fx()("SecretSantaClueTimer", "SecretSantaClueNote", `Note-${px}`),
+        children: [(0, Vx.jsx)("span", {
           className: "SecretSantaClueNoteIcon",
-          children: (0, qb.jsx)(Wb.b, {
-            name: Yb
+          children: (0, Vx.jsx)(ux.b, {
+            name: Zx
           })
-        }), " ", Qb(Vb)]
+        }), " ", gx(Px)]
       })
     }
-    const oL = "SecretSantaTip",
-      jL = (0, Vb.memo)((function(bb) {
+    const Xp = "SecretSantaTip",
+      yp = (0, Px.memo)((function(xx) {
         let {
-          controller: Lb
-        } = bb;
+          controller: px
+        } = xx;
         const {
-          t: Qb
-        } = (0, Fb.F)(), Yb = (0, Xb.h)(eb, Lb.tips.getShown());
-        return Yb ? (0, qb.jsxs)("div", {
-          className: oL,
+          t: gx
+        } = (0, sx.D)(), Zx = (0, wx.h)(Cx, px.tips.getShown());
+        return Zx ? (0, Vx.jsxs)("div", {
+          className: Xp,
           style: {
             animationDuration: "6000ms"
           },
-          children: [(0, qb.jsx)("span", {
+          children: [(0, Vx.jsx)("span", {
             className: "SecretSantaTipIcon",
-            children: (0, qb.jsx)(Wb.b, {
-              name: Pb[Yb.tip]
+            children: (0, Vx.jsx)(ux.b, {
+              name: ox[Zx.tip]
             })
-          }), (0, qb.jsxs)("span", {
+          }), (0, Vx.jsxs)("span", {
             className: "SecretSantaTipText",
-            children: [(0, qb.jsxs)("span", {
+            children: [(0, Vx.jsxs)("span", {
               className: "SecretSantaTipTitle",
-              children: [(0, qb.jsx)(Wb.b, {
+              children: [(0, Vx.jsx)(ux.b, {
                 name: "lightbulb"
-              }), " ", Qb("secretSantaHud:tipTitle")]
-            }), (0, qb.jsx)("span", {
+              }), " ", gx("secretSantaHud:tipTitle")]
+            }), (0, Vx.jsx)("span", {
               className: "SecretSantaTipLine",
-              children: Qb(`secretSantaHud:tip_${Yb.tip}`)
+              children: gx(`secretSantaHud:tip_${Zx.tip}`)
             })]
           })]
-        }, Yb.id) : null
+        }, Zx.id) : null
       })),
-      IL = "SecretSantaRushBanner",
-      EL = {
+      Dp = "SecretSantaRushBanner",
+      Jp = {
         animationDuration: "4500ms"
       },
-      OL = (0, Vb.memo)((function(bb) {
+      Qp = (0, Px.memo)((function(xx) {
         let {
-          shownAt: Lb
-        } = bb;
+          shownAt: px
+        } = xx;
         const {
-          t: Qb
-        } = (0, Fb.F)(), Yb = (0, SL.h)(0 === Lb ? 0 : Lb + 4500);
-        return 0 === Lb || 0 === Yb ? null : (0, qb.jsxs)("div", {
-          className: IL,
-          style: EL,
-          children: [(0, qb.jsx)("span", {
+          t: gx
+        } = (0, sx.D)(), Zx = (0, bp.e)(0 === px ? 0 : px + 4500);
+        return 0 === px || 0 === Zx ? null : (0, Vx.jsxs)("div", {
+          className: Dp,
+          style: Jp,
+          children: [(0, Vx.jsx)("span", {
             className: "SecretSantaRushIcon",
-            children: (0, qb.jsx)(Wb.b, {
+            children: (0, Vx.jsx)(ux.b, {
               name: "bells"
             })
-          }), (0, qb.jsxs)("span", {
+          }), (0, Vx.jsxs)("span", {
             className: "SecretSantaRushText",
-            children: [(0, qb.jsx)("span", {
+            children: [(0, Vx.jsx)("span", {
               className: "SecretSantaRushTitle",
-              children: Qb("secretSantaHud:rushTitle")
-            }), (0, qb.jsx)("span", {
+              children: gx("secretSantaHud:rushTitle")
+            }), (0, Vx.jsx)("span", {
               className: "SecretSantaRushLine",
-              children: Qb("secretSantaHud:rushLine", {
+              children: gx("secretSantaHud:rushLine", {
                 points: 150
               })
             })]
@@ -1116,155 +1116,155 @@ export const modules = {
         })
       }));
 
-    function BL(bb) {
+    function Kp(xx) {
       let {
-        litAt: Lb,
-        hunters: Qb
-      } = bb;
+        litAt: px,
+        hunters: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = (0, SL.h)(Lb);
-      return (0, qb.jsxs)("span", {
-        className: rb()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
-          Lit: Vb <= 0
+        t: Zx
+      } = (0, sx.D)(), Px = (0, bp.e)(px);
+      return (0, Vx.jsxs)("span", {
+        className: Fx()("SecretSantaHuntedBanner", "SecretSantaTreeLights", {
+          Lit: Px <= 0
         }),
-        children: [(0, qb.jsx)("span", {
+        children: [(0, Vx.jsx)("span", {
           className: "SecretSantaTreeLightsIcon",
-          children: (0, qb.jsx)(Wb.b, {
-            name: FL
+          children: (0, Vx.jsx)(ux.b, {
+            name: sp
           })
-        }), " ", Vb > 0 ? Yb("secretSantaHud:treeLightsOn", {
-          seconds: Vb
-        }) : Yb(Qb > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
+        }), " ", Px > 0 ? Zx("secretSantaHud:treeLightsOn", {
+          seconds: Px
+        }) : Zx(gx > 1 ? "secretSantaHud:treeLit2" : "secretSantaHud:treeLit")]
       })
     }
 
-    function hL(bb) {
+    function Wp(xx) {
       let {
-        on: Lb
-      } = bb;
-      return (0, qb.jsx)("span", {
-        className: rb()("SecretSantaTreeLightString", {
-          On: Lb
+        on: px
+      } = xx;
+      return (0, Vx.jsx)("span", {
+        className: Fx()("SecretSantaTreeLightString", {
+          On: px
         }),
         "aria-hidden": "true"
       })
     }
-    const tL = (0, Vb.memo)((function(bb) {
-      var Lb, Qb;
+    const tp = (0, Px.memo)((function(xx) {
+      var px, gx;
       let {
-        controller: Vb,
-        market: Hb,
-        hint: Sb,
-        pulse: fb,
-        treeLightsOn: mb,
-        santaDistricts: Ab
-      } = bb;
+        controller: Px,
+        market: Ux,
+        hint: bx,
+        pulse: fx,
+        treeLightsOn: zx,
+        santaDistricts: kx
+      } = xx;
       const {
-        t: wb
-      } = (0, Fb.F)(), Xb = null !== (Lb = null === Sb || void 0 === Sb ? void 0 : Sb.santaHintState) && void 0 !== Lb ? Lb : "none", Gb = "hunting" === Xb && Sb ? Sb.santaHintDistrict : -1, Tb = null !== (Qb = null === Hb || void 0 === Hb ? void 0 : Hb.santaMarketDistricts) && void 0 !== Qb ? Qb : Yb, kb = "hunting" === Xb && Hb && Sb ? function(bb, Lb) {
+        t: ax
+      } = (0, sx.D)(), wx = null !== (px = null === bx || void 0 === bx ? void 0 : bx.santaHintState) && void 0 !== px ? px : "none", Nx = "hunting" === wx && bx ? bx.santaHintDistrict : -1, lx = null !== (gx = null === Ux || void 0 === Ux ? void 0 : Ux.santaMarketDistricts) && void 0 !== gx ? gx : Zx, Ix = "hunting" === wx && Ux && bx ? function(xx, px) {
         const {
-          santaHintCircleX: Qb,
-          santaHintCircleZ: Yb,
-          santaHintCircleR: Vb,
-          santaHintContract: Hb
-        } = Lb;
-        if (null === Qb || null === Yb || Vb <= 0) return null;
-        const [Sb, rb] = ab(bb, Qb, Yb), fb = 200 * Vb / bb.santaMarketSize, mb = qL(Sb), Ab = Math.sqrt(Math.max(0, (fb / 2) ** 2 - (mb - Sb) ** 2)), Fb = qL(rb - Ab >= 9 ? rb - Ab : rb + Ab);
+          santaHintCircleX: gx,
+          santaHintCircleZ: Zx,
+          santaHintCircleR: Px,
+          santaHintContract: Ux
+        } = px;
+        if (null === gx || null === Zx || Px <= 0) return null;
+        const [bx, Fx] = vx(xx, gx, Zx), fx = 200 * Px / xx.santaMarketSize, zx = Vp(bx), kx = Math.sqrt(Math.max(0, (fx / 2) ** 2 - (zx - bx) ** 2)), sx = Vp(Fx - kx >= 9 ? Fx - kx : Fx + kx);
         return {
-          left: Sb,
-          top: rb,
-          size: fb,
-          contract: Hb,
-          badgeLeft: mb,
-          badgeTop: Fb
+          left: bx,
+          top: Fx,
+          size: fx,
+          contract: Ux,
+          badgeLeft: zx,
+          badgeTop: sx
         }
-      }(Hb, Sb) : null;
-      return (0, qb.jsxs)("div", {
-        ref: Vb.bindMap,
-        className: rb()("SecretSantaMinimap", `State-${Xb}`, {
-          WithCircle: null !== kb
+      }(Ux, bx) : null;
+      return (0, Vx.jsxs)("div", {
+        ref: Px.bindMap,
+        className: Fx()("SecretSantaMinimap", `State-${wx}`, {
+          WithCircle: null !== Ix
         }),
-        children: [(0, qb.jsx)("img", {
+        children: [(0, Vx.jsx)("img", {
           className: "SecretSantaMinimapTerrain",
           src: "data:image/png;base64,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",
           alt: "",
           draggable: !1
-        }), (0, qb.jsx)("div", {
+        }), (0, Vx.jsx)("div", {
           className: "SecretSantaMinimapGrid",
-          children: Tb.map(((bb, Lb) => (0, qb.jsxs)("div", {
-            className: rb()("SecretSantaDistrict", `District-${bb}`, {
-              Target: Lb === Gb
+          children: lx.map(((xx, px) => (0, Vx.jsxs)("div", {
+            className: Fx()("SecretSantaDistrict", `District-${xx}`, {
+              Target: px === Nx
             }),
-            "data-district": Lb,
-            children: [(0, qb.jsx)("span", {
+            "data-district": px,
+            children: [(0, Vx.jsx)("span", {
               className: "SecretSantaDistrictIcon",
-              children: (0, qb.jsx)(Wb.b, {
-                name: XL(bb)
+              children: (0, Vx.jsx)(ux.b, {
+                name: wp(xx)
               })
-            }), (0, qb.jsx)("span", {
+            }), (0, Vx.jsx)("span", {
               className: "SecretSantaDistrictLabel",
-              children: wb(`secretSantaHud:district_${bb}`)
-            }), "greatTree" === bb && (0, qb.jsx)(hL, {
-              on: mb
+              children: ax(`secretSantaHud:district_${xx}`)
+            }), "greatTree" === xx && (0, Vx.jsx)(Wp, {
+              on: zx
             })]
-          }, bb)))
-        }), Gb >= 0 && (0, qb.jsxs)("div", {
+          }, xx)))
+        }), Nx >= 0 && (0, Vx.jsxs)("div", {
           className: "SecretSantaTargetCell",
-          style: CL(Gb),
-          children: [(0, qb.jsx)("div", {
-            ref: Vb.bindTargetGlow,
+          style: Op(Nx),
+          children: [(0, Vx.jsx)("div", {
+            ref: Px.bindTargetGlow,
             className: "SecretSantaTargetGlow"
-          }), (0, qb.jsx)("div", {
+          }), (0, Vx.jsx)("div", {
             className: "SecretSantaDistrictPulse"
-          }, fb)]
-        }), Ab.map((bb => (0, qb.jsx)("div", {
+          }, fx)]
+        }), kx.map((xx => (0, Vx.jsx)("div", {
           className: "SecretSantaSantaCell",
-          style: CL(bb),
-          "aria-label": wb("secretSantaHud:santaArea"),
-          children: (0, qb.jsx)("span", {
+          style: Op(xx),
+          "aria-label": ax("secretSantaHud:santaArea"),
+          children: (0, Vx.jsx)("span", {
             className: "SecretSantaSantaBadge",
-            children: (0, qb.jsx)(Wb.b, {
-              name: AL
+            children: (0, Vx.jsx)(ux.b, {
+              name: kp
             })
           })
-        }, bb))), kb && (0, qb.jsxs)("div", {
-          ref: Vb.bindCircleFade,
+        }, xx))), Ix && (0, Vx.jsxs)("div", {
+          ref: Px.bindCircleFade,
           className: "SecretSantaCircleClip",
-          children: [(0, qb.jsx)("div", {
+          children: [(0, Vx.jsx)("div", {
             className: "SecretSantaCircle",
             style: {
-              left: `${kb.left}%`,
-              top: `${kb.top}%`,
-              width: `${kb.size}%`,
-              height: `${kb.size}%`
+              left: `${Ix.left}%`,
+              top: `${Ix.top}%`,
+              width: `${Ix.size}%`,
+              height: `${Ix.size}%`
             }
-          }, kb.contract), (0, qb.jsx)("span", {
+          }, Ix.contract), (0, Vx.jsx)("span", {
             className: "SecretSantaCircleBadge",
             style: {
-              left: `${kb.badgeLeft}%`,
-              top: `${kb.badgeTop}%`
+              left: `${Ix.badgeLeft}%`,
+              top: `${Ix.badgeTop}%`
             },
-            children: (0, qb.jsx)(Wb.b, {
-              name: mL
+            children: (0, Vx.jsx)(ux.b, {
+              name: zp
             })
-          }, `badge-${kb.contract}`)]
-        }), (0, qb.jsx)("div", {
+          }, `badge-${Ix.contract}`)]
+        }), (0, Vx.jsx)("div", {
           className: "SecretSantaMinimapArrowClip",
-          children: (0, qb.jsx)("div", {
-            ref: Vb.bindArrow,
+          children: (0, Vx.jsx)("div", {
+            ref: Px.bindArrow,
             className: "SecretSantaMinimapArrow",
-            children: (0, qb.jsxs)("svg", {
+            children: (0, Vx.jsxs)("svg", {
               viewBox: "0 2 20 20",
-              children: [(0, qb.jsx)("path", {
+              children: [(0, Vx.jsx)("path", {
                 className: "SecretSantaMinimapArrowBody",
                 d: "M10 1.5 14.2 6.4H5.8Z"
-              }), (0, qb.jsx)("circle", {
+              }), (0, Vx.jsx)("circle", {
                 className: "SecretSantaMinimapArrowBody",
                 cx: "10",
                 cy: "12",
                 r: "5"
-              }), (0, qb.jsx)("circle", {
+              }), (0, Vx.jsx)("circle", {
                 className: "SecretSantaMinimapArrowDot",
                 cx: "10",
                 cy: "12",
@@ -1272,435 +1272,435 @@ export const modules = {
               })]
             })
           })
-        }), "lost" === Xb && (0, qb.jsxs)("div", {
+        }), "lost" === wx && (0, Vx.jsxs)("div", {
           className: "SecretSantaLost",
-          children: [(0, qb.jsx)("span", {
+          children: [(0, Vx.jsx)("span", {
             className: "SecretSantaLostIcon",
-            children: (0, qb.jsx)(Wb.b, {
+            children: (0, Vx.jsx)(ux.b, {
               name: "snowflake"
             })
-          }), (0, qb.jsx)("span", {
+          }), (0, Vx.jsx)("span", {
             className: "SmallTextBold",
-            children: wb("secretSantaHud:lost")
+            children: ax("secretSantaHud:lost")
           })]
         })]
       })
     }));
 
-    function CL(bb) {
-      const [Lb, Qb] = lb(bb);
+    function Op(xx) {
+      const [px, gx] = dx(xx);
       return {
-        left: `${Lb}%`,
-        top: `${Qb}%`
+        left: `${px}%`,
+        top: `${gx}%`
       }
     }
 
-    function qL(bb) {
-      return Math.min(91, Math.max(9, bb))
+    function Vp(xx) {
+      return Math.min(91, Math.max(9, xx))
     }
 
-    function uL(bb) {
+    function Mp(xx) {
       let {
-        bells: Lb
-      } = bb;
-      return (0, qb.jsx)("div", {
-        className: rb()("SecretSantaFrost", `Bells-${Lb}`),
+        bells: px
+      } = xx;
+      return (0, Vx.jsx)("div", {
+        className: Fx()("SecretSantaFrost", `Bells-${px}`),
         "aria-hidden": "true",
-        children: (0, qb.jsx)("div", {
+        children: (0, Vx.jsx)("div", {
           className: "SecretSantaFrostPulse"
         })
       })
     }
 
-    function cL(bb) {
+    function Gp(xx) {
       let {
-        bells: Lb
-      } = bb;
+        bells: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Fb.F)();
-      return (0, qb.jsxs)("span", {
-        className: rb()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${Lb}`),
-        children: [(0, qb.jsx)("span", {
+        t: gx
+      } = (0, sx.D)();
+      return (0, Vx.jsxs)("span", {
+        className: Fx()("SecretSantaHuntedBanner", "SecretSantaClose", `Bells-${px}`),
+        children: [(0, Vx.jsx)("span", {
           className: "SecretSantaBell",
-          children: (0, qb.jsx)(Wb.b, {
+          children: (0, Vx.jsx)(ux.b, {
             name: "bell"
           })
-        }), " ", Qb(2 === Lb ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
+        }), " ", gx(2 === px ? "secretSantaHud:santaClose" : "secretSantaHud:santaNear")]
       })
     }
-    const yL = [],
-      WL = [GL, IL, oL];
+    const Sp = [],
+      ip = [Np, Dp, Xp];
 
-    function DL(bb) {
-      var Lb, Qb;
+    function rp(xx) {
+      var px, gx;
       let {
-        controller: Yb
-      } = bb;
-      const Vb = (0, Xb.h)(jb, Yb.getView());
-      return (0, qb.jsxs)(qb.Fragment, {
-        children: [Vb.shown && (0, qb.jsx)(uL, {
-          bells: Vb.bells
-        }), (0, qb.jsx)("div", {
-          ref: Yb.bindFlash,
+        controller: Zx
+      } = xx;
+      const Px = (0, wx.h)(yx, Zx.getView());
+      return (0, Vx.jsxs)(Vx.Fragment, {
+        children: [Px.shown && (0, Vx.jsx)(Mp, {
+          bells: Px.bells
+        }), (0, Vx.jsx)("div", {
+          ref: Zx.bindFlash,
           className: "SecretSantaFlash",
           "aria-hidden": "true"
-        }), (0, qb.jsx)(rL, {
-          controller: Yb,
-          naughtyEndsAt: Vb.naughtyEndsAt
-        }), Vb.shown && (0, qb.jsxs)(qb.Fragment, {
-          children: [(0, qb.jsx)(dL, {
-            controller: Yb,
-            status: Vb.status,
-            endsAt: Vb.endsAt,
-            bells: Vb.bells,
-            treeLitAt: Vb.treeLitAt,
-            rush: Vb.rush,
-            rushBannerAt: Vb.rushBannerAt
-          }), (0, qb.jsx)(UL, {
-            controller: Yb,
-            market: Vb.market,
-            hint: Vb.hint,
-            pulse: Vb.pulse,
-            treeLightsOn: 0 !== Vb.treeLitAt,
-            rush: Vb.rush,
-            santaDistricts: null !== (Lb = null === (Qb = Vb.status) || void 0 === Qb ? void 0 : Qb.santaStatusSantaDistricts) && void 0 !== Lb ? Lb : yL
-          }), (0, qb.jsx)(YL.e, {
-            children: (0, qb.jsx)(eL, {
-              controller: Yb,
-              market: Vb.market,
-              hint: Vb.hint,
-              nextHintAt: Vb.nextHintAt,
-              pulse: Vb.pulse,
-              rush: Vb.rush
+        }), (0, Vx.jsx)(Fp, {
+          controller: Zx,
+          naughtyEndsAt: Px.naughtyEndsAt
+        }), Px.shown && (0, Vx.jsxs)(Vx.Fragment, {
+          children: [(0, Vx.jsx)(xg, {
+            controller: Zx,
+            status: Px.status,
+            endsAt: Px.endsAt,
+            bells: Px.bells,
+            treeLitAt: Px.treeLitAt,
+            rush: Px.rush,
+            rushBannerAt: Px.rushBannerAt
+          }), (0, Vx.jsx)(mp, {
+            controller: Zx,
+            market: Px.market,
+            hint: Px.hint,
+            pulse: Px.pulse,
+            treeLightsOn: 0 !== Px.treeLitAt,
+            rush: Px.rush,
+            santaDistricts: null !== (px = null === (gx = Px.status) || void 0 === gx ? void 0 : gx.santaStatusSantaDistricts) && void 0 !== px ? px : Sp
+          }), (0, Vx.jsx)(Zp.g, {
+            children: (0, Vx.jsx)(Cp, {
+              controller: Zx,
+              market: Px.market,
+              hint: Px.hint,
+              nextHintAt: Px.nextHintAt,
+              pulse: Px.pulse,
+              rush: Px.rush
             })
           })]
         })]
       })
     }
 
-    function UL(bb) {
+    function mp(xx) {
       let {
-        controller: Lb,
-        market: Qb,
-        hint: Yb,
-        pulse: Hb,
-        treeLightsOn: Sb,
-        rush: fb,
-        santaDistricts: mb
-      } = bb;
+        controller: px,
+        market: gx,
+        hint: Zx,
+        pulse: Ux,
+        treeLightsOn: bx,
+        rush: fx,
+        santaDistricts: zx
+      } = xx;
       const {
-        t: Ab
-      } = (0, Fb.F)(), [wb, Xb] = (0, Vb.useState)(null);
-      (0, Ub.r)(wb, ZL);
-      const Gb = fb ? mb : yL;
-      return (0, qb.jsx)("div", {
-        ref: Xb,
-        className: rb()("SecretSantaMapPanel", {
-          WithLegendRoom: fb
+        t: kx
+      } = (0, sx.D)(), [ax, wx] = (0, Px.useState)(null);
+      (0, rx.o)(ax, Ep);
+      const Nx = fx ? zx : Sp;
+      return (0, Vx.jsx)("div", {
+        ref: wx,
+        className: Fx()("SecretSantaMapPanel", {
+          WithLegendRoom: fx
         }),
-        children: (0, qb.jsxs)("div", {
+        children: (0, Vx.jsxs)("div", {
           className: "SecretSantaMapStack",
-          children: [(0, qb.jsx)(tL, {
-            controller: Lb,
-            market: Qb,
-            hint: Yb,
-            pulse: Hb,
-            treeLightsOn: Sb,
-            santaDistricts: Gb
-          }), fb && (0, qb.jsxs)("div", {
-            className: rb()("SecretSantaMapLegend", {
-              Empty: 0 === Gb.length
+          children: [(0, Vx.jsx)(tp, {
+            controller: px,
+            market: gx,
+            hint: Zx,
+            pulse: Ux,
+            treeLightsOn: bx,
+            santaDistricts: Nx
+          }), fx && (0, Vx.jsxs)("div", {
+            className: Fx()("SecretSantaMapLegend", {
+              Empty: 0 === Nx.length
             }),
-            children: [(0, qb.jsx)("span", {
+            children: [(0, Vx.jsx)("span", {
               className: "SecretSantaMapLegendSwatch",
               "aria-hidden": "true",
-              children: (0, qb.jsx)(Wb.b, {
-                name: AL
+              children: (0, Vx.jsx)(ux.b, {
+                name: kp
               })
-            }), (0, qb.jsx)("span", {
-              children: Ab("secretSantaHud:santaArea")
+            }), (0, Vx.jsx)("span", {
+              children: kx("secretSantaHud:santaArea")
             })]
           })]
         })
       })
     }
 
-    function ZL(bb) {
-      const Lb = () => {
-        const Lb = bb.getBoundingClientRect();
-        let Qb = 0;
-        for (const bb of RL()) bb.left < Lb.right && bb.right > Lb.left && (Qb = Math.max(Qb, bb.bottom));
-        const Yb = (0, Ub.j)(Lb.left, Lb.right, Qb);
-        nL(bb, "--ss-map-top", Qb + 6), nL(bb, "--ss-map-bottom", null === Yb ? null : (0, Ub.h)(bb) - Yb + 6)
+    function Ep(xx) {
+      const px = () => {
+        const px = xx.getBoundingClientRect();
+        let gx = 0;
+        for (const xx of Ap()) xx.left < px.right && xx.right > px.left && (gx = Math.max(gx, xx.bottom));
+        const Zx = (0, rx.l)(px.left, px.right, gx);
+        jp(xx, "--ss-map-top", gx + 6), jp(xx, "--ss-map-bottom", null === Zx ? null : (0, rx.i)(xx) - Zx + 6)
       };
-      Lb();
-      const Qb = vL(Lb);
+      px();
+      const gx = Rp(px);
       return {
-        layout: Lb,
+        layout: px,
         clear: () => {
-          Qb(), bb.style.removeProperty("--ss-map-top"), bb.style.removeProperty("--ss-map-bottom")
+          gx(), xx.style.removeProperty("--ss-map-top"), xx.style.removeProperty("--ss-map-bottom")
         }
       }
     }
 
-    function nL(bb, Lb, Qb) {
-      const Yb = null === Qb ? "" : `${Math.ceil(Qb)}px`;
-      bb.style.getPropertyValue(Lb) !== Yb && bb.style.setProperty(Lb, Yb)
+    function jp(xx, px, gx) {
+      const Zx = null === gx ? "" : `${Math.ceil(gx)}px`;
+      xx.style.getPropertyValue(px) !== Zx && xx.style.setProperty(px, Zx)
     }
 
-    function vL(bb) {
-      const Lb = document.querySelector(`.${VL.i}`),
-        Qb = new ResizeObserver(bb);
-      for (const Hb of [document.querySelector(`.${VL.h}`), Lb]) Hb && Qb.observe(Hb);
-      const Yb = new MutationObserver(bb),
-        Vb = null === Lb || void 0 === Lb ? void 0 : Lb.querySelector(".TopRightElementsRight");
-      return Vb && Yb.observe(Vb, {
+    function Rp(xx) {
+      const px = document.querySelector(`.${Pp.i}`),
+        gx = new ResizeObserver(xx);
+      for (const Ux of [document.querySelector(`.${Pp.f}`), px]) Ux && gx.observe(Ux);
+      const Zx = new MutationObserver(xx),
+        Px = null === px || void 0 === px ? void 0 : px.querySelector(".TopRightElementsRight");
+      return Px && Zx.observe(Px, {
         childList: !0,
         subtree: !0,
         characterData: !0
       }), () => {
-        Qb.disconnect(), Yb.disconnect()
+        gx.disconnect(), Zx.disconnect()
       }
     }
 
-    function RL() {
-      const bb = `.${VL.i}`,
-        Lb = document.querySelectorAll(`.${VL.h}, ${bb} .TopRightIcon:not(.TopRightTray *), ${bb} .CondensedSocialBarInner`);
-      return Array.from(Lb, (bb => bb.getBoundingClientRect())).filter((bb => bb.width > 0 && bb.height > 0))
+    function Ap() {
+      const xx = `.${Pp.i}`,
+        px = document.querySelectorAll(`.${Pp.f}, ${xx} .TopRightIcon:not(.TopRightTray *), ${xx} .CondensedSocialBarInner`);
+      return Array.from(px, (xx => xx.getBoundingClientRect())).filter((xx => xx.width > 0 && xx.height > 0))
     }
-    const dL = (0, Vb.memo)((function(bb) {
+    const xg = (0, Px.memo)((function(xx) {
       let {
-        controller: Lb,
-        status: Qb,
-        endsAt: Yb,
-        bells: Hb,
-        treeLitAt: Sb,
-        rush: rb,
-        rushBannerAt: fb
-      } = bb;
+        controller: px,
+        status: gx,
+        endsAt: Zx,
+        bells: Ux,
+        treeLitAt: bx,
+        rush: Fx,
+        rushBannerAt: fx
+      } = xx;
       const {
-        t: mb
-      } = (0, Fb.F)(), [Ab, wb] = (0, Vb.useState)(null);
-      return function(bb) {
-        (0, Vb.useLayoutEffect)((() => {
-          if (!bb) return;
-          const Lb = document.documentElement;
-          let Qb = 0,
-            Yb = window.innerWidth;
-          const Vb = () => {
-              bb.style.removeProperty("top");
-              const Yb = RL(),
-                Vb = Array.from(bb.children).filter((bb => bb instanceof HTMLElement && !WL.some((Lb => bb.classList.contains(Lb))))),
-                Hb = bb.getBoundingClientRect(),
-                Sb = Vb.map((bb => {
-                  const Lb = Hb.left + bb.offsetLeft,
-                    Qb = Hb.top + bb.offsetTop;
+        t: zx
+      } = (0, sx.D)(), [kx, ax] = (0, Px.useState)(null);
+      return function(xx) {
+        (0, Px.useLayoutEffect)((() => {
+          if (!xx) return;
+          const px = document.documentElement;
+          let gx = 0,
+            Zx = window.innerWidth;
+          const Px = () => {
+              xx.style.removeProperty("top");
+              const Zx = Ap(),
+                Px = Array.from(xx.children).filter((xx => xx instanceof HTMLElement && !ip.some((px => xx.classList.contains(px))))),
+                Ux = xx.getBoundingClientRect(),
+                bx = Px.map((xx => {
+                  const px = Ux.left + xx.offsetLeft,
+                    gx = Ux.top + xx.offsetTop;
                   return {
-                    left: Lb,
-                    right: Lb + bb.offsetWidth,
-                    top: Qb,
-                    bottom: Qb + bb.offsetHeight
+                    left: px,
+                    right: px + xx.offsetWidth,
+                    top: gx,
+                    bottom: gx + xx.offsetHeight
                   }
                 }));
-              let rb = 0;
-              for (let bb = 0; bb < Yb.length; bb++) {
-                let bb = rb;
-                for (const Lb of Sb)
-                  for (const Qb of Yb) {
-                    Lb.left < Qb.right + VL.d && Lb.right > Qb.left - VL.d && Lb.top + rb < Qb.bottom + 4 && Lb.bottom + rb > Qb.top && (bb = Math.max(bb, Math.ceil(Qb.bottom + 4 - Lb.top)))
+              let Fx = 0;
+              for (let xx = 0; xx < Zx.length; xx++) {
+                let xx = Fx;
+                for (const px of bx)
+                  for (const gx of Zx) {
+                    px.left < gx.right + Pp.c && px.right > gx.left - Pp.c && px.top + Fx < gx.bottom + 4 && px.bottom + Fx > gx.top && (xx = Math.max(xx, Math.ceil(gx.bottom + 4 - px.top)))
                   }
-                if (bb === rb) break;
-                rb = bb
+                if (xx === Fx) break;
+                Fx = xx
               }
-              rb > 0 && (bb.style.top = `${bb.getBoundingClientRect().top+rb}px`);
-              const fb = Math.max(0, ...Sb.map((bb => bb.bottom - Hb.top)));
-              (0, HL.h)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (Qb = Math.max(Qb, Math.ceil(bb.getBoundingClientRect().top + fb)), Lb.style.setProperty("--ss-top-bar-bottom", `${Qb}px`))
+              Fx > 0 && (xx.style.top = `${xx.getBoundingClientRect().top+Fx}px`);
+              const fx = Math.max(0, ...bx.map((xx => xx.bottom - Ux.top)));
+              (0, Up.l)(window.innerWidth, window.innerHeight) && !document.querySelector(".Chat.Chatting") && (gx = Math.max(gx, Math.ceil(xx.getBoundingClientRect().top + fx)), px.style.setProperty("--ss-top-bar-bottom", `${gx}px`))
             },
-            Hb = () => {
-              window.innerWidth !== Yb && (Yb = window.innerWidth, Qb = 0), Vb()
+            Ux = () => {
+              window.innerWidth !== Zx && (Zx = window.innerWidth, gx = 0), Px()
             };
-          Vb();
-          const Sb = new ResizeObserver(Vb);
-          Sb.observe(bb);
-          const rb = vL(Vb),
-            fb = new MutationObserver((bb => {
-              bb.some((bb => {
-                const Lb = bb.target instanceof Element ? bb.target : bb.target.parentElement;
-                return !(null !== Lb && void 0 !== Lb && Lb.closest(".SecretSantaClock"))
-              })) && Vb()
+          Px();
+          const bx = new ResizeObserver(Px);
+          bx.observe(xx);
+          const Fx = Rp(Px),
+            fx = new MutationObserver((xx => {
+              xx.some((xx => {
+                const px = xx.target instanceof Element ? xx.target : xx.target.parentElement;
+                return !(null !== px && void 0 !== px && px.closest(".SecretSantaClock"))
+              })) && Px()
             }));
-          fb.observe(bb, {
+          fx.observe(xx, {
             childList: !0,
             subtree: !0,
             characterData: !0
           });
-          const mb = new MutationObserver((bb => {
-              bb.some((bb => bb.target instanceof Element && bb.target.classList.contains("Chat"))) && Vb()
+          const zx = new MutationObserver((xx => {
+              xx.some((xx => xx.target instanceof Element && xx.target.classList.contains("Chat"))) && Px()
             })),
-            Ab = document.querySelector(".TopLeftElements");
-          return Ab && mb.observe(Ab, {
+            kx = document.querySelector(".TopLeftElements");
+          return kx && zx.observe(kx, {
             attributes: !0,
             attributeFilter: ["class"],
             subtree: !0
-          }), window.addEventListener("resize", Hb), () => {
-            Sb.disconnect(), rb(), fb.disconnect(), mb.disconnect(), window.removeEventListener("resize", Hb), Lb.style.removeProperty("--ss-top-bar-bottom")
+          }), window.addEventListener("resize", Ux), () => {
+            bx.disconnect(), Fx(), fx.disconnect(), zx.disconnect(), window.removeEventListener("resize", Ux), px.style.removeProperty("--ss-top-bar-bottom")
           }
-        }), [bb])
-      }(Ab), (0, qb.jsxs)("div", {
-        ref: wb,
+        }), [xx])
+      }(kx), (0, Vx.jsxs)("div", {
+        ref: ax,
         className: "SecretSantaTop",
-        children: [(0, qb.jsxs)("div", {
+        children: [(0, Vx.jsxs)("div", {
           className: "SecretSantaTopBar",
-          children: [(0, qb.jsx)(bQ, {
-            endsAt: Yb,
-            rush: rb
-          }), Qb && (0, qb.jsxs)("span", {
+          children: [(0, Vx.jsx)(pg, {
+            endsAt: Zx,
+            rush: Fx
+          }), gx && (0, Vx.jsxs)("span", {
             className: "SecretSantaScore",
-            children: [(0, qb.jsxs)("span", {
+            children: [(0, Vx.jsxs)("span", {
               className: "SecretSantaPoints",
-              children: [(0, qb.jsx)(Wb.b, {
+              children: [(0, Vx.jsx)(ux.b, {
                 name: "star"
-              }), " ", Qb.santaStatusPoints]
-            }, Qb.santaStatusPoints), (0, qb.jsx)("span", {
+              }), " ", gx.santaStatusPoints]
+            }, gx.santaStatusPoints), (0, Vx.jsx)("span", {
               className: "SecretSantaRank",
-              children: mb("secretSantaHud:rank", {
-                rank: Qb.santaStatusRank,
-                players: Qb.santaStatusPlayers
+              children: zx("secretSantaHud:rank", {
+                rank: gx.santaStatusRank,
+                players: gx.santaStatusPlayers
               })
             })]
           })]
-        }), Qb && (0, qb.jsx)(LQ, {
-          status: Qb,
-          bells: Hb,
-          treeLitAt: Sb
-        }), (0, qb.jsx)(kL, {
-          controller: Lb
-        }), (0, qb.jsx)(OL, {
-          shownAt: fb
-        }), (0, qb.jsx)(jL, {
-          controller: Lb
+        }), gx && (0, Vx.jsx)(gg, {
+          status: gx,
+          bells: Ux,
+          treeLitAt: bx
+        }), (0, Vx.jsx)(Ip, {
+          controller: px
+        }), (0, Vx.jsx)(Qp, {
+          shownAt: fx
+        }), (0, Vx.jsx)(yp, {
+          controller: px
         })]
       })
     }));
 
-    function bQ(bb) {
+    function pg(xx) {
       let {
-        endsAt: Lb,
-        rush: Qb
-      } = bb;
-      const Yb = (0, SL.h)(Lb);
-      return 0 === Lb ? (0, qb.jsx)("span", {
+        endsAt: px,
+        rush: gx
+      } = xx;
+      const Zx = (0, bp.e)(px);
+      return 0 === px ? (0, Vx.jsx)("span", {
         className: "SecretSantaClock"
-      }) : (0, qb.jsxs)("span", {
-        className: rb()("SecretSantaClock", {
-          Rush: Qb,
-          Urgent: Yb <= 30
+      }) : (0, Vx.jsxs)("span", {
+        className: Fx()("SecretSantaClock", {
+          Rush: gx,
+          Urgent: Zx <= 30
         }),
-        children: [(0, qb.jsx)(Wb.b, {
+        children: [(0, Vx.jsx)(ux.b, {
           name: "stopwatch",
           className: "SecretSantaClockIcon",
           "aria-hidden": "true"
-        }), (0, qb.jsx)("span", {
+        }), (0, Vx.jsx)("span", {
           className: "SecretSantaClockBeat",
-          children: (0, SL.c)(Yb)
-        }, Qb ? Yb : void 0)]
+          children: (0, bp.c)(Zx)
+        }, gx ? Zx : void 0)]
       })
     }
-    const LQ = (0, Vb.memo)((function(bb) {
+    const gg = (0, Px.memo)((function(xx) {
       let {
-        status: Lb,
-        bells: Qb,
-        treeLitAt: Yb
-      } = bb;
+        status: px,
+        bells: gx,
+        treeLitAt: Zx
+      } = xx;
       const {
-        t: Vb
-      } = (0, Fb.F)(), Hb = Math.min(2, Math.max(0, Lb.santaStatusHunters)), Sb = Lb.santaStatusScarf, rb = (0, qb.jsx)(PL, {
-        scarf: Sb,
-        hat: Lb.santaStatusHat
+        t: Px
+      } = (0, sx.D)(), Ux = Math.min(2, Math.max(0, px.santaStatusHunters)), bx = px.santaStatusScarf, Fx = (0, Vx.jsx)(op, {
+        scarf: bx,
+        hat: px.santaStatusHat
       });
-      let fb = (0, qb.jsx)("span", {
-        children: gL(Vb("secretSantaHud:youWearLook", {
-          look: lL
-        }), rb)
+      let fx = (0, Vx.jsx)("span", {
+        children: Lp(Px("secretSantaHud:youWearLook", {
+          look: dp
+        }), Fx)
       });
-      if (Lb.santaStatusKnown) {
-        const bb = Lb.santaStatusHatKnown ? gL(Vb("secretSantaHud:spottedLook", {
-          look: lL
-        }), rb) : gL(Vb("secretSantaHud:spottedScarf", {
-          scarf: lL
-        }), (0, qb.jsx)(sL, {
-          scarf: Sb
+      if (px.santaStatusKnown) {
+        const xx = px.santaStatusHatKnown ? Lp(Px("secretSantaHud:spottedLook", {
+          look: dp
+        }), Fx) : Lp(Px("secretSantaHud:spottedScarf", {
+          scarf: dp
+        }), (0, Vx.jsx)(qp, {
+          scarf: bx
         }));
-        fb = (0, qb.jsxs)("span", {
+        fx = (0, Vx.jsxs)("span", {
           className: "SecretSantaSpotted",
-          children: [(0, qb.jsx)(Wb.b, {
+          children: [(0, Vx.jsx)(ux.b, {
             name: "eye"
-          }), " ", bb]
+          }), " ", xx]
         })
       }
-      let mb = null;
-      return 0 !== Yb ? mb = (0, qb.jsx)(BL, {
-        litAt: Yb,
-        hunters: Hb
-      }) : 0 !== Qb ? mb = (0, qb.jsx)(cL, {
-        bells: Qb
-      }) : Hb > 0 && (mb = (0, qb.jsxs)("span", {
+      let zx = null;
+      return 0 !== Zx ? zx = (0, Vx.jsx)(Kp, {
+        litAt: Zx,
+        hunters: Ux
+      }) : 0 !== gx ? zx = (0, Vx.jsx)(Gp, {
+        bells: gx
+      }) : Ux > 0 && (zx = (0, Vx.jsxs)("span", {
         className: "SecretSantaHuntedBanner",
-        children: [(0, qb.jsx)(Wb.b, {
+        children: [(0, Vx.jsx)(ux.b, {
           name: "eyes",
           "aria-hidden": "true"
-        }), " ", Vb(1 === Hb ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
-      })), (0, qb.jsxs)("div", {
+        }), " ", Px(1 === Ux ? "secretSantaHud:hunters1" : "secretSantaHud:hunters2")]
+      })), (0, Vx.jsxs)("div", {
         className: "SecretSantaYouTab",
-        children: [mb, fb]
-      }, Hb)
+        children: [zx, fx]
+      }, Ux)
     }));
-    var QQ = Qb(3524);
-    const YQ = [226, 36, 52],
-      VQ = [246, 250, 255],
-      HQ = [168, 214, 255],
-      SQ = [24, 24, 28],
-      rQ = [44, 44, 50],
-      fQ = [112, 112, 122],
-      mQ = [255, 112, 36];
+    var Zg = gx(3595);
+    const Pg = [226, 36, 52],
+      Ug = [246, 250, 255],
+      bg = [168, 214, 255],
+      Fg = [24, 24, 28],
+      fg = [44, 44, 50],
+      zg = [112, 112, 122],
+      kg = [255, 112, 36];
 
-    function AQ(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+    function sg(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
       return [{
         timeFraction: 0,
-        minColor: [bb[0], bb[1], bb[2], Qb],
-        maxColor: [Lb[0], Lb[1], Lb[2], Qb]
+        minColor: [xx[0], xx[1], xx[2], gx],
+        maxColor: [px[0], px[1], px[2], gx]
       }, {
         timeFraction: 1,
-        minColor: [bb[0], bb[1], bb[2], 0],
-        maxColor: [Lb[0], Lb[1], Lb[2], 0]
+        minColor: [xx[0], xx[1], xx[2], 0],
+        maxColor: [px[0], px[1], px[2], 0]
       }]
     }
 
-    function FQ(bb, Lb, Qb) {
-      let [Yb, Vb, Hb] = bb;
+    function ag(xx, px, gx) {
+      let [Zx, Px, Ux] = xx;
       return {
-        pos1: [Yb - Lb, Vb, Hb - Lb],
-        pos2: [Yb + Lb, Vb + Qb, Hb + Lb]
+        pos1: [Zx - px, Px, Ux - px],
+        pos2: [Zx + px, Px + gx, Ux + px]
       }
     }
 
-    function wQ(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Qb = .45 * Lb;
+    function wg(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const gx = .45 * px;
       return [{
         texture: "square_particle",
-        ...FQ(bb, Qb, 1.4 * Lb),
+        ...ag(xx, gx, 1.4 * px),
         dir1: [-.7, .5, -.7],
         dir2: [.7, 1.4, .7],
         minEmitPower: .5,
         maxEmitPower: 1,
         minLifeTime: .8,
         maxLifeTime: 1.4,
-        minSize: .18 * Lb,
-        maxSize: .34 * Lb,
-        manualEmitCount: Math.round(26 * Lb),
+        minSize: .18 * px,
+        maxSize: .34 * px,
+        manualEmitCount: Math.round(26 * px),
         gravity: [0, .6, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -1711,12 +1711,12 @@ export const modules = {
           factor: .2,
           factor2: .3
         }],
-        colorGradients: AQ(rQ, fQ, .95),
+        colorGradients: sg(fg, zg, .95),
         hideDist: 48,
-        blendMode: QQ.g.Standard
+        blendMode: Zg.g.Standard
       }, {
         texture: "square_particle",
-        ...FQ(bb, .6 * Qb, 1.2 * Lb),
+        ...ag(xx, .6 * gx, 1.2 * px),
         dir1: [-1.4, 1.2, -1.4],
         dir2: [1.4, 2.6, 1.4],
         minEmitPower: 1.2,
@@ -1725,7 +1725,7 @@ export const modules = {
         maxLifeTime: 1,
         minSize: .1,
         maxSize: .18,
-        manualEmitCount: Math.round(14 * Lb),
+        manualEmitCount: Math.round(14 * px),
         gravity: [0, -14, 0],
         velocityGradients: [{
           timeFraction: 0,
@@ -1734,18 +1734,18 @@ export const modules = {
         }],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [SQ[0], SQ[1], SQ[2], 1],
+          minColor: [Fg[0], Fg[1], Fg[2], 1],
           maxColor: [58, 52, 48, 1]
         }, {
           timeFraction: 1,
-          minColor: [SQ[0], SQ[1], SQ[2], 1],
+          minColor: [Fg[0], Fg[1], Fg[2], 1],
           maxColor: [58, 52, 48, 1]
         }],
         hideDist: 48,
-        blendMode: QQ.g.Standard
+        blendMode: Zg.g.Standard
       }, {
         texture: "glint",
-        ...FQ(bb, .7 * Qb, 1.2 * Lb),
+        ...ag(xx, .7 * gx, 1.2 * px),
         dir1: [-.8, .8, -.8],
         dir2: [.8, 2, .8],
         minEmitPower: .6,
@@ -1754,23 +1754,23 @@ export const modules = {
         maxLifeTime: .8,
         minSize: .06,
         maxSize: .14,
-        manualEmitCount: Math.round(6 * Lb),
+        manualEmitCount: Math.round(6 * px),
         gravity: [0, 1, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: AQ(mQ, YQ),
+        colorGradients: sg(kg, Pg),
         hideDist: 48,
-        blendMode: QQ.g.Add
+        blendMode: Zg.g.Add
       }]
     }
 
-    function XQ(bb, Lb) {
+    function Ng(xx, px) {
       return {
         texture: "glint",
-        ...FQ(bb, .9, 1.9),
+        ...ag(xx, .9, 1.9),
         dir1: [-.5, .6, -.5],
         dir2: [.5, 1.6, .5],
         minEmitPower: .6,
@@ -1779,41 +1779,41 @@ export const modules = {
         maxLifeTime: 1.5,
         minSize: .05,
         maxSize: .13,
-        manualEmitCount: Lb,
+        manualEmitCount: px,
         gravity: [0, .4, 0],
         velocityGradients: [{
           timeFraction: 0,
           factor: 1,
           factor2: 1
         }],
-        colorGradients: AQ(VQ, HQ),
+        colorGradients: sg(Ug, bg),
         hideDist: 16,
-        blendMode: QQ.g.Add
+        blendMode: Zg.g.Add
       }
     }
-    var GQ = Qb(111);
-    const TQ = "harp_pling",
-      kQ = "cloth1",
-      iQ = [
+    var lg = gx(110);
+    const Ig = "harp_pling",
+      cg = "cloth1",
+      vg = [
         [0, .55, 1],
         [110, .55, 1.5]
       ],
-      aQ = [
+      dg = [
         [0, .5, 1],
         [85, .5, 1.26],
         [170, .5, 1.5],
         [255, .45, 2]
       ],
-      lQ = [
+      Yg = [
         [0, .5, 1.5],
         [85, .45, 2]
       ],
-      NQ = [
+      qg = [
         [0, .4, .75],
         [170, .4, .63]
       ],
-      sQ = "keysJingle",
-      xQ = [
+      hg = "keysJingle",
+      ng = [
         [],
         [
           [.45, 1]
@@ -1823,8 +1823,8 @@ export const modules = {
           [.4, 1.6]
         ]
       ],
-      zQ = [.6, 1.35],
-      PQ = [
+      og = [.6, 1.35],
+      Lg = [
         [0, .5, 1],
         [70, .5, 1.26],
         [140, .5, 1.5],
@@ -1832,15 +1832,15 @@ export const modules = {
         [280, .45, 2.52]
       ];
 
-    function gQ(bb, Lb) {
-      return 1 === Lb ? bb : {
-        ...bb,
-        manualEmitCount: Math.max(1, Math.round(bb.manualEmitCount * Lb))
+    function Tg(xx, px) {
+      return 1 === px ? xx : {
+        ...xx,
+        manualEmitCount: Math.max(1, Math.round(xx.manualEmitCount * px))
       }
     }
-    class JQ {
-      constructor(bb, Lb) {
-        this.api = bb, this.localPlayerId = Lb, this.layers = [{
+    class Cg {
+      constructor(xx, px) {
+        this.api = xx, this.localPlayerId = px, this.layers = [{
           sound: null,
           volume: 0,
           target: 0,
@@ -1850,198 +1850,198 @@ export const modules = {
           volume: 0,
           target: 0,
           rate: 1
-        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, GQ.isMobile)() ? .6 : 1, bb.preloadSounds([TQ, sQ, kQ])
+        }], this.timers = new Set, this.camera = [0, 0, 0], this.look = [0, 0, 1], this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.bells = 0, this.rush = !1, this.lastFrameAt = 0, this.particleShare = (0, lg.isMobile)() ? .6 : 1, xx.preloadSounds([Ig, hg, cg])
       }
       reset() {
         this.hint = null, this.spotted = !1, this.hatSpotted = !1, this.rush = !1, this.setBells(0)
       }
-      receiveHint(bb) {
-        const Lb = this.hint;
-        this.hint = bb, "none" !== bb.santaHintState && (Lb && Lb.santaHintContract === bb.santaHintContract ? null === Lb.santaHintScarf && null !== bb.santaHintScarf ? this.play(aQ) : null === Lb.santaHintHat && null !== bb.santaHintHat && this.play(lQ) : this.play(iQ))
+      receiveHint(xx) {
+        const px = this.hint;
+        this.hint = xx, "none" !== xx.santaHintState && (px && px.santaHintContract === xx.santaHintContract ? null === px.santaHintScarf && null !== xx.santaHintScarf ? this.play(dg) : null === px.santaHintHat && null !== xx.santaHintHat && this.play(Yg) : this.play(vg))
       }
-      receiveStatus(bb) {
-        (bb.santaStatusKnown && !this.spotted || bb.santaStatusHatKnown && !this.hatSpotted) && this.play(NQ), this.spotted = bb.santaStatusKnown, this.hatSpotted = bb.santaStatusHatKnown;
-        const Lb = !0 === bb.santaStatusRush;
-        if (Lb !== this.rush) {
-          if (this.rush = Lb, Lb) {
-            const [bb, Lb] = zQ;
-            this.api.playSound(this.localPlayerId, sQ, bb, Lb), this.play(PQ)
+      receiveStatus(xx) {
+        (xx.santaStatusKnown && !this.spotted || xx.santaStatusHatKnown && !this.hatSpotted) && this.play(qg), this.spotted = xx.santaStatusKnown, this.hatSpotted = xx.santaStatusHatKnown;
+        const px = !0 === xx.santaStatusRush;
+        if (px !== this.rush) {
+          if (this.rush = px, px) {
+            const [xx, px] = og;
+            this.api.playSound(this.localPlayerId, hg, xx, px), this.play(Lg)
           }
           this.setBells(this.bells)
         }
       }
       wrapStarted() {
-        this.api.playSound(this.localPlayerId, kQ, .5, 1.2)
+        this.api.playSound(this.localPlayerId, cg, .5, 1.2)
       }
-      setBells(bb) {
-        this.bells = bb;
-        const Lb = xQ[bb],
-          [Qb, Yb] = this.rush ? [1.25, 1.2] : [1, 1];
-        this.layers.forEach(((bb, Vb) => {
-          var Hb;
-          const [Sb, rb] = null !== (Hb = Lb[Vb]) && void 0 !== Hb ? Hb : [0, 1], fb = Math.min(1, Sb * Qb), mb = rb * Yb;
-          var Ab;
-          (0 === fb && bb.target > 0 && bb.sound && this.stopLater(bb), bb.target = fb, fb > 0 && mb !== bb.rate) && (bb.rate = mb, null === (Ab = bb.sound) || void 0 === Ab || Ab.rate(mb))
+      setBells(xx) {
+        this.bells = xx;
+        const px = ng[xx],
+          [gx, Zx] = this.rush ? [1.25, 1.2] : [1, 1];
+        this.layers.forEach(((xx, Px) => {
+          var Ux;
+          const [bx, Fx] = null !== (Ux = px[Px]) && void 0 !== Ux ? Ux : [0, 1], fx = Math.min(1, bx * gx), zx = Fx * Zx;
+          var kx;
+          (0 === fx && xx.target > 0 && xx.sound && this.stopLater(xx), xx.target = fx, fx > 0 && zx !== xx.rate) && (xx.rate = zx, null === (kx = xx.sound) || void 0 === kx || kx.rate(zx))
         }))
       }
-      receiveFx(bb) {
+      receiveFx(xx) {
         let {
-          santaFxKind: Lb,
-          santaFxAt: Qb
-        } = bb;
+          santaFxKind: px,
+          santaFxAt: gx
+        } = xx;
         if (this.api.particlesEnabled())
-          if ("caughtSanta" === Lb) Qb && this.burst(wQ(Qb));
-          else if ("toTunnel" === Lb) this.later(300, (() => {
-          const [bb, Lb, Qb] = this.ahead();
-          this.burst([XQ([bb, Lb - 1, Qb], 36)])
+          if ("caughtSanta" === px) gx && this.burst(wg(gx));
+          else if ("toTunnel" === px) this.later(300, (() => {
+          const [xx, px, gx] = this.ahead();
+          this.burst([Ng([xx, px - 1, gx], 36)])
         }));
         else {
-          const [bb, Lb, Qb] = this.ahead();
-          this.burst(wQ([bb, Lb - .6, Qb], .8))
+          const [xx, px, gx] = this.ahead();
+          this.burst(wg([xx, px - .6, gx], .8))
         }
       }
-      frame(bb) {
+      frame(xx) {
         const {
-          cameraPosition: Lb,
-          cameraDirection: Qb
-        } = bb;
-        this.camera[0] = Lb[0], this.camera[1] = Lb[1], this.camera[2] = Lb[2], this.look[0] = Qb[0], this.look[1] = Qb[1], this.look[2] = Qb[2];
-        const Yb = performance.now(),
-          Vb = Math.min(.1, (Yb - (this.lastFrameAt || Yb)) / 1e3);
-        this.lastFrameAt = Yb;
-        for (const Sb of this.layers) {
-          if (0 === Sb.volume && 0 === Sb.target && !Sb.sound) continue;
-          Sb.target > 0 && !Sb.sound && (Sb.sound = this.api.playSound(this.localPlayerId, sQ, 0, Sb.rate, void 0, !0));
-          const bb = (Sb.target > Sb.volume ? 3 : 1.2) * Vb;
-          var Hb;
-          if (Sb.volume = Sb.target > Sb.volume ? Math.min(Sb.target, Sb.volume + bb) : Math.max(Sb.target, Sb.volume - bb), Sb.volume <= 0 && 0 === Sb.target) this.silence(Sb);
-          else null === (Hb = Sb.sound) || void 0 === Hb || Hb.setRelativeVolume(Sb.volume)
+          cameraPosition: px,
+          cameraDirection: gx
+        } = xx;
+        this.camera[0] = px[0], this.camera[1] = px[1], this.camera[2] = px[2], this.look[0] = gx[0], this.look[1] = gx[1], this.look[2] = gx[2];
+        const Zx = performance.now(),
+          Px = Math.min(.1, (Zx - (this.lastFrameAt || Zx)) / 1e3);
+        this.lastFrameAt = Zx;
+        for (const bx of this.layers) {
+          if (0 === bx.volume && 0 === bx.target && !bx.sound) continue;
+          bx.target > 0 && !bx.sound && (bx.sound = this.api.playSound(this.localPlayerId, hg, 0, bx.rate, void 0, !0));
+          const xx = (bx.target > bx.volume ? 3 : 1.2) * Px;
+          var Ux;
+          if (bx.volume = bx.target > bx.volume ? Math.min(bx.target, bx.volume + xx) : Math.max(bx.target, bx.volume - xx), bx.volume <= 0 && 0 === bx.target) this.silence(bx);
+          else null === (Ux = bx.sound) || void 0 === Ux || Ux.setRelativeVolume(bx.volume)
         }
       }
       dispose() {
-        for (const bb of this.timers) window.clearTimeout(bb);
+        for (const xx of this.timers) window.clearTimeout(xx);
         this.timers.clear();
-        for (const bb of this.layers) bb.target = 0, this.silence(bb)
+        for (const xx of this.layers) xx.target = 0, this.silence(xx)
       }
-      silence(bb) {
-        var Lb;
-        null === (Lb = bb.sound) || void 0 === Lb || Lb.stop(), bb.sound = null, bb.volume = 0
+      silence(xx) {
+        var px;
+        null === (px = xx.sound) || void 0 === px || px.stop(), xx.sound = null, xx.volume = 0
       }
-      stopLater(bb) {
-        const Lb = bb.sound,
-          Qb = window.setTimeout((() => {
-            this.timers.delete(Qb), bb.sound === Lb && 0 === bb.target && this.silence(bb)
-          }), bb.volume / 1.2 * 1e3 + 150);
-        this.timers.add(Qb)
+      stopLater(xx) {
+        const px = xx.sound,
+          gx = window.setTimeout((() => {
+            this.timers.delete(gx), xx.sound === px && 0 === xx.target && this.silence(xx)
+          }), xx.volume / 1.2 * 1e3 + 150);
+        this.timers.add(gx)
       }
       ahead() {
-        const [bb, Lb, Qb] = this.camera, [Yb, Vb, Hb] = this.look;
-        return [bb + 1.8 * Yb, Lb + 1.8 * Vb - .35, Qb + 1.8 * Hb]
+        const [xx, px, gx] = this.camera, [Zx, Px, Ux] = this.look;
+        return [xx + 1.8 * Zx, px + 1.8 * Px - .35, gx + 1.8 * Ux]
       }
-      later(bb, Lb) {
-        const Qb = window.setTimeout((() => {
-          this.timers.delete(Qb), Lb()
-        }), bb);
-        this.timers.add(Qb)
+      later(xx, px) {
+        const gx = window.setTimeout((() => {
+          this.timers.delete(gx), px()
+        }), xx);
+        this.timers.add(gx)
       }
-      play(bb) {
-        for (const [Lb, Qb, Yb] of bb) 0 === Lb ? this.api.playSound(this.localPlayerId, TQ, Qb, Yb) : this.later(Lb, (() => {
-          this.api.playSound(this.localPlayerId, TQ, Qb, Yb)
+      play(xx) {
+        for (const [px, gx, Zx] of xx) 0 === px ? this.api.playSound(this.localPlayerId, Ig, gx, Zx) : this.later(px, (() => {
+          this.api.playSound(this.localPlayerId, Ig, gx, Zx)
         }))
       }
-      burst(bb) {
-        for (const Lb of bb) this.api.playParticleEffect(gQ(Lb, this.particleShare))
+      burst(xx) {
+        for (const px of xx) this.api.playParticleEffect(Tg(px, this.particleShare))
       }
     }
-    class eQ {
-      constructor(bb) {
-        this.api = bb, this.wait = null
+    class Hg {
+      constructor(xx) {
+        this.api = xx, this.wait = null
       }
-      JF(bb) {
-        const Lb = performance.now();
+      Ls(xx) {
+        const px = performance.now();
         this.wait = {
-          min: bb.santaFlyoverMin,
-          max: bb.santaFlyoverMax,
-          start: bb.santaFlyoverStart,
-          until: Lb + bb.santaFlyoverWaitMs,
+          min: xx.santaFlyoverMin,
+          max: xx.santaFlyoverMax,
+          start: xx.santaFlyoverStart,
+          until: px + xx.santaFlyoverWaitMs,
           loadedAt: null,
           settledFrames: 0,
-          lastFrameAt: Lb
+          lastFrameAt: px
         }
       }
-      frame(bb) {
-        const Lb = this.wait;
-        if (!Lb) return;
-        const Qb = performance.now(),
-          Yb = Qb - Lb.lastFrameAt;
-        Lb.lastFrameAt = Qb, Qb > Lb.until ? this.wait = null : null !== Lb.loadedAt ? (Lb.settledFrames = Yb <= 60 ? Lb.settledFrames + 1 : 0, Lb.settledFrames >= 6 && Qb - Lb.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : bb && this.isLoaded(Lb, bb) && (Lb.loadedAt = Qb)
+      frame(xx) {
+        const px = this.wait;
+        if (!px) return;
+        const gx = performance.now(),
+          Zx = gx - px.lastFrameAt;
+        px.lastFrameAt = gx, gx > px.until ? this.wait = null : null !== px.loadedAt ? (px.settledFrames = Zx <= 60 ? px.settledFrames + 1 : 0, px.settledFrames >= 6 && gx - px.loadedAt >= 300 && (this.wait = null, this.api.sendMessageToServer("secretSantaFlyoverReady", null))) : xx && this.isLoaded(px, xx) && (px.loadedAt = gx)
       }
-      isLoaded(bb, Lb) {
+      isLoaded(xx, px) {
         let {
-          min: Qb,
-          max: Yb,
-          start: Vb
-        } = bb;
-        if (Lb[0] < Qb[0] || Lb[0] > Yb[0] || Lb[2] < Qb[2] || Lb[2] > Yb[2]) return !1;
-        const Hb = Rb.f.aF,
-          Sb = bb => bb.map((bb => Math.floor(bb / Hb))),
-          rb = [Sb(Lb), Sb(Vb)],
-          [fb, mb] = [Sb(Qb), Sb(Yb)];
-        for (let Ab = fb[0]; Ab <= mb[0]; Ab++)
-          for (let bb = fb[1]; bb <= mb[1]; bb++)
-            for (let Lb = fb[2]; Lb <= mb[2]; Lb++) {
-              if (rb.some((Qb => {
-                  let [Yb, Vb, Hb] = Qb;
-                  return (Ab - Yb) ** 2 + (bb - Vb) ** 2 + (Lb - Hb) ** 2 <= 4
-                })) && !this.api.isBlockInLoadedChunk(Ab * Hb, bb * Hb, Lb * Hb)) return !1
+          min: gx,
+          max: Zx,
+          start: Px
+        } = xx;
+        if (px[0] < gx[0] || px[0] > Zx[0] || px[2] < gx[2] || px[2] > Zx[2]) return !1;
+        const Ux = Rx.f.Is,
+          bx = xx => xx.map((xx => Math.floor(xx / Ux))),
+          Fx = [bx(px), bx(Px)],
+          [fx, zx] = [bx(gx), bx(Zx)];
+        for (let kx = fx[0]; kx <= zx[0]; kx++)
+          for (let xx = fx[1]; xx <= zx[1]; xx++)
+            for (let px = fx[2]; px <= zx[2]; px++) {
+              if (Fx.some((gx => {
+                  let [Zx, Px, Ux] = gx;
+                  return (kx - Zx) ** 2 + (xx - Px) ** 2 + (px - Ux) ** 2 <= 4
+                })) && !this.api.isBlockInLoadedChunk(kx * Ux, xx * Ux, px * Ux)) return !1
             }
         return !0
       }
     }
-    var KQ = Qb(42567),
-      pQ = Qb(1589);
-    class MQ {
-      constructor(bb) {
-        this.api = bb, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
-          this.FF()
+    var Bg = gx(42607),
+      eg = gx(1547);
+    class Xg {
+      constructor(xx) {
+        this.api = xx, this.sent = null, this.timer = null, this.recheck = setInterval((() => {
+          this.Fs()
         }), 5e3), this.resized = () => {
           null !== this.timer && clearTimeout(this.timer), this.timer = setTimeout((() => {
-            this.timer = null, this.FF()
+            this.timer = null, this.Fs()
           }), 400)
-        }, window.addEventListener("resize", this.resized), this.FF()
+        }, window.addEventListener("resize", this.resized), this.Fs()
       }
       resend() {
-        this.sent = null, this.FF()
+        this.sent = null, this.Fs()
       }
       dispose() {
         window.removeEventListener("resize", this.resized), clearInterval(this.recheck), null !== this.timer && clearTimeout(this.timer)
       }
-      FF() {
-        var bb, Lb, Qb;
-        const Yb = (0, pQ.ib)().gameRender(),
-          Vb = null !== (bb = null === Yb || void 0 === Yb ? void 0 : Yb.backing) && void 0 !== bb ? bb : null === Yb || void 0 === Yb ? void 0 : Yb.canvas,
-          Hb = null !== (Lb = null === Vb || void 0 === Vb ? void 0 : Vb.width) && void 0 !== Lb ? Lb : 0,
-          Sb = null !== (Qb = null === Vb || void 0 === Vb ? void 0 : Vb.height) && void 0 !== Qb ? Qb : 0;
-        if (Hb <= 0 || Sb <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
-        const rb = window.innerWidth / window.innerHeight,
-          fb = (0, KQ.h)(Hb, Sb),
-          mb = this.sent;
-        if (mb && Math.abs(rb / mb.aspect - 1) < .02 && Math.abs(fb / mb.tagScale - 1) < .02) return;
+      Fs() {
+        var xx, px, gx;
+        const Zx = (0, eg.Q)().gameRender(),
+          Px = null !== (xx = null === Zx || void 0 === Zx ? void 0 : Zx.backing) && void 0 !== xx ? xx : null === Zx || void 0 === Zx ? void 0 : Zx.canvas,
+          Ux = null !== (px = null === Px || void 0 === Px ? void 0 : Px.width) && void 0 !== px ? px : 0,
+          bx = null !== (gx = null === Px || void 0 === Px ? void 0 : Px.height) && void 0 !== gx ? gx : 0;
+        if (Ux <= 0 || bx <= 0 || window.innerWidth <= 0 || window.innerHeight <= 0) return;
+        const Fx = window.innerWidth / window.innerHeight,
+          fx = (0, Bg.g)(Ux, bx),
+          zx = this.sent;
+        if (zx && Math.abs(Fx / zx.aspect - 1) < .02 && Math.abs(fx / zx.tagScale - 1) < .02) return;
         this.sent = {
-          aspect: rb,
-          tagScale: fb
+          aspect: Fx,
+          tagScale: fx
         };
-        const Ab = {
-          santaViewAspect: rb,
-          santaTagScale: fb
+        const kx = {
+          santaViewAspect: Fx,
+          santaTagScale: fx
         };
-        this.api.sendMessageToServer("secretSantaView", Ab)
+        this.api.sendMessageToServer("secretSantaView", kx)
       }
     }
-    var oQ = Qb(43295),
-      jQ = Qb(43303),
-      IQ = Qb(40031);
-    const EQ = [{
+    var yg = gx(43345),
+      Dg = gx(43348),
+      Jg = gx(40056);
+    const Qg = [{
         icon: "user-secret",
         title: "secretSantaHud:introHideTitle",
         line: "secretSantaHud:introHide"
@@ -2055,306 +2055,306 @@ export const modules = {
         line: "secretSantaHud:introWatch",
         points: 100
       }],
-      OQ = (0, Vb.memo)((function() {
+      Kg = (0, Px.memo)((function() {
         const {
-          t: bb
-        } = (0, Fb.F)();
-        return (0, qb.jsxs)("div", {
+          t: xx
+        } = (0, sx.D)();
+        return (0, Vx.jsxs)("div", {
           className: "SecretSantaIntroSteps",
-          children: [EQ.map((Lb => {
+          children: [Qg.map((px => {
             let {
-              icon: Qb,
-              title: Yb,
-              line: Vb,
-              points: Hb
-            } = Lb;
-            return (0, qb.jsxs)("div", {
+              icon: gx,
+              title: Zx,
+              line: Px,
+              points: Ux
+            } = px;
+            return (0, Vx.jsxs)("div", {
               className: "SecretSantaIntroStep",
-              children: [(0, qb.jsx)("span", {
+              children: [(0, Vx.jsx)("span", {
                 className: "SecretSantaIntroBadge",
-                children: (0, qb.jsx)(Wb.b, {
-                  name: Qb
+                children: (0, Vx.jsx)(ux.b, {
+                  name: gx
                 })
-              }), (0, qb.jsxs)("span", {
+              }), (0, Vx.jsxs)("span", {
                 className: "SecretSantaIntroText",
-                children: [(0, qb.jsx)("span", {
+                children: [(0, Vx.jsx)("span", {
                   className: "SecretSantaIntroTitle",
-                  children: bb(Yb)
-                }), (0, qb.jsx)("span", {
+                  children: xx(Zx)
+                }), (0, Vx.jsx)("span", {
                   className: "SecretSantaIntroLine",
-                  children: bb(Vb, {
-                    points: Hb
+                  children: xx(Px, {
+                    points: Ux
                   })
                 })]
               })]
-            }, Yb)
-          })), (0, qb.jsxs)("div", {
+            }, Zx)
+          })), (0, Vx.jsxs)("div", {
             className: "SecretSantaIntroCoal",
-            children: [(0, qb.jsx)(Wb.b, {
+            children: [(0, Vx.jsx)(ux.b, {
               name: "coins",
               fixedWidth: !0
-            }), (0, qb.jsx)("span", {
-              children: bb("secretSantaHud:introCoal")
+            }), (0, Vx.jsx)("span", {
+              children: xx("secretSantaHud:introCoal")
             })]
           })]
         })
       })),
-      BQ = "secretSantaIntroShown";
-    class hQ {
+      Wg = "secretSantaIntroShown";
+    class tg {
       constructor() {
-        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = bb => {
-          this.element = bb, this.drawn = -1, this.drawnClosable = !1
+        this.element = null, this.fade = null, this.fadeLookedAt = -1 / 0, this.armedUntil = 0, this.stage = "off", this.stageAt = 0, this.introUntil = 0, this.snowCleared = !1, this.outFrom = 0, this.drawn = -1, this.drawnClosable = !1, this.bind = xx => {
+          this.element = xx, this.drawn = -1, this.drawnClosable = !1
         }
       }
       isFirstMatches() {
         return this.introCount() < 3
       }
-      receiveFlyover(bb) {
-        this.armedUntil = performance.now() + bb + 3e3
+      receiveFlyover(xx) {
+        this.armedUntil = performance.now() + xx + 3e3
       }
       close() {
-        const bb = performance.now();
-        this.closable(bb) && this.fadeOut(bb, 1)
+        const xx = performance.now();
+        this.closable(xx) && this.fadeOut(xx, 1)
       }
-      frame(bb) {
-        const Lb = performance.now(),
-          Qb = this.snowAlpha(Lb);
+      frame(xx) {
+        const px = performance.now(),
+          gx = this.snowAlpha(px);
         if ("off" === this.stage) {
-          if (!(Qb >= 1 && (!bb || Lb < this.armedUntil))) return void this.draw(0);
-          this.setStage("hold", Lb)
+          if (!(gx >= 1 && (!xx || px < this.armedUntil))) return void this.draw(0);
+          this.setStage("hold", px)
         }
-        const Yb = Math.min(1, (Lb - this.stageAt) / 300);
+        const Zx = Math.min(1, (px - this.stageAt) / 300);
         if ("hold" === this.stage) {
-          if (Qb >= 1) return void this.draw(Yb);
-          if (!(Lb < this.armedUntil)) return Qb > 0 ? void this.draw(Yb * Qb) : (this.setStage("off", Lb), void this.draw(0));
-          this.armedUntil = 0, this.startIntro(Lb, Yb)
+          if (gx >= 1) return void this.draw(Zx);
+          if (!(px < this.armedUntil)) return gx > 0 ? void this.draw(Zx * gx) : (this.setStage("off", px), void this.draw(0));
+          this.armedUntil = 0, this.startIntro(px, Zx)
         }
         if ("intro" === this.stage) {
-          if (this.drawClosable(this.closable(Lb)), this.snowCleared ||= Qb <= 0, !(Lb >= this.introUntil || this.snowCleared && Qb > 0)) return void this.draw(Yb);
-          this.fadeOut(Lb, this.drawn)
+          if (this.drawClosable(this.closable(px)), this.snowCleared ||= gx <= 0, !(px >= this.introUntil || this.snowCleared && gx > 0)) return void this.draw(Zx);
+          this.fadeOut(px, this.drawn)
         }
-        const Vb = this.outFrom * (1 - (Lb - this.stageAt) / 200);
-        Vb <= 0 && this.setStage("off", Lb), this.draw(Math.max(0, Vb))
+        const Px = this.outFrom * (1 - (px - this.stageAt) / 200);
+        Px <= 0 && this.setStage("off", px), this.draw(Math.max(0, Px))
       }
-      closable(bb) {
-        return "intro" === this.stage && bb - this.stageAt >= 1e3
+      closable(xx) {
+        return "intro" === this.stage && xx - this.stageAt >= 1e3
       }
-      setStage(bb, Lb) {
-        this.stage = bb, this.stageAt = Lb, this.drawClosable(!1)
+      setStage(xx, px) {
+        this.stage = xx, this.stageAt = px, this.drawClosable(!1)
       }
-      startIntro(bb, Lb) {
-        const Qb = this.introCount();
-        Ab.j.setItem(BQ, Qb + 1), this.introUntil = bb + (Qb < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", bb), this.stageAt = bb - 300 * Lb
+      startIntro(xx, px) {
+        const gx = this.introCount();
+        kx.e.setItem(Wg, gx + 1), this.introUntil = xx + (gx < 3 ? 9e3 : 3600), this.snowCleared = !1, this.setStage("intro", xx), this.stageAt = xx - 300 * px
       }
-      fadeOut(bb, Lb) {
-        this.outFrom = Math.max(0, Lb), this.setStage("out", bb)
+      fadeOut(xx, px) {
+        this.outFrom = Math.max(0, px), this.setStage("out", xx)
       }
       introCount() {
-        var bb;
-        return null !== (bb = Ab.j.getItem(BQ)) && void 0 !== bb ? bb : 0
+        var xx;
+        return null !== (xx = kx.e.getItem(Wg)) && void 0 !== xx ? xx : 0
       }
-      snowAlpha(bb) {
-        var Lb, Qb, Yb, Vb;
-        (null === (Lb = this.fade) || void 0 === Lb || !Lb.isConnected) && bb - this.fadeLookedAt >= 250 && (this.fadeLookedAt = bb, this.fade = document.querySelector(`[${IQ.e}]`));
-        const Hb = null === (Qb = this.fade) || void 0 === Qb ? void 0 : Qb.style;
-        if (!Hb || "none" === Hb.display) return 0;
-        const Sb = null !== (Yb = null === (Vb = Hb.backgroundColor.match(/\d+/g)) || void 0 === Vb ? void 0 : Vb.slice(0, 3).map(Number)) && void 0 !== Yb ? Yb : [];
-        return 3 === Sb.length && Sb.every((bb => bb >= 200)) && Number(Hb.opacity) || 0
+      snowAlpha(xx) {
+        var px, gx, Zx, Px;
+        (null === (px = this.fade) || void 0 === px || !px.isConnected) && xx - this.fadeLookedAt >= 250 && (this.fadeLookedAt = xx, this.fade = document.querySelector(`[${Jg.d}]`));
+        const Ux = null === (gx = this.fade) || void 0 === gx ? void 0 : gx.style;
+        if (!Ux || "none" === Ux.display) return 0;
+        const bx = null !== (Zx = null === (Px = Ux.backgroundColor.match(/\d+/g)) || void 0 === Px ? void 0 : Px.slice(0, 3).map(Number)) && void 0 !== Zx ? Zx : [];
+        return 3 === bx.length && bx.every((xx => xx >= 200)) && Number(Ux.opacity) || 0
       }
-      draw(bb) {
-        const Lb = Math.round(100 * bb) / 100;
-        this.element && Lb !== this.drawn && (this.drawn = Lb, this.element.style.opacity = String(Lb), this.element.style.display = Lb > 0 ? "flex" : "none")
+      draw(xx) {
+        const px = Math.round(100 * xx) / 100;
+        this.element && px !== this.drawn && (this.drawn = px, this.element.style.opacity = String(px), this.element.style.display = px > 0 ? "flex" : "none")
       }
-      drawClosable(bb) {
-        this.element && bb !== this.drawnClosable && (this.drawnClosable = bb, this.element.classList.toggle("Closable", bb))
+      drawClosable(xx) {
+        this.element && xx !== this.drawnClosable && (this.drawnClosable = xx, this.element.classList.toggle("Closable", xx))
       }
     }
-    const tQ = (0, Vb.memo)((function(bb) {
+    const Og = (0, Px.memo)((function(xx) {
         let {
-          controller: Lb
-        } = bb;
+          controller: px
+        } = xx;
         const {
-          t: Qb
-        } = (0, Fb.F)(), {
-          isTouchScreen: Yb
-        } = (0, fb.m)(["isTouchScreen"]), Hb = (0, mb.v)();
-        return (0, Vb.useEffect)((() => {
-          const bb = () => {
-            Lb.close()
+          t: gx
+        } = (0, sx.D)(), {
+          isTouchScreen: Zx
+        } = (0, fx.p)(["isTouchScreen"]), Ux = (0, zx.w)();
+        return (0, Px.useEffect)((() => {
+          const xx = () => {
+            px.close()
           };
-          return window.addEventListener("pointerdown", bb, !0), () => {
-            window.removeEventListener("pointerdown", bb, !0)
+          return window.addEventListener("pointerdown", xx, !0), () => {
+            window.removeEventListener("pointerdown", xx, !0)
           }
-        }), [Lb]), (0, qb.jsx)("div", {
-          ref: Lb.bind,
+        }), [px]), (0, Vx.jsx)("div", {
+          ref: px.bind,
           className: "SecretSantaSnowTitle",
           "data-camera-keeper": "",
           "aria-hidden": "true",
-          children: (0, qb.jsxs)("div", {
+          children: (0, Vx.jsxs)("div", {
             className: "SecretSantaSnowTitleCard",
-            children: [(0, qb.jsxs)("div", {
+            children: [(0, Vx.jsxs)("div", {
               className: "SecretSantaSnowTitleName",
-              children: [(0, qb.jsx)(Wb.b, {
+              children: [(0, Vx.jsx)(ux.b, {
                 name: "hat-santa",
                 className: "SecretSantaSnowTitleIcon"
-              }), Qb("secretSantaHud:titleName")]
-            }), (0, qb.jsx)(OQ, {}), !Hb && (0, qb.jsxs)("div", {
+              }), gx("secretSantaHud:titleName")]
+            }), (0, Vx.jsx)(Kg, {}), !Ux && (0, Vx.jsxs)("div", {
               className: "SecretSantaSnowTitleClose",
-              children: [(0, qb.jsx)(Wb.b, {
-                name: Yb ? "hand-back-point-up" : "computer-mouse"
-              }), Qb(Yb ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
+              children: [(0, Vx.jsx)(ux.b, {
+                name: Zx ? "hand-back-point-up" : "computer-mouse"
+              }), gx(Zx ? "secretSantaHud:cardCloseTouch" : "secretSantaHud:cardClose")]
             })]
           })
         })
       })),
-      CQ = "SecretSantaMode";
+      Vg = "SecretSantaMode";
 
-    function qQ(bb) {
-      document.body.classList.toggle("SecretSantaPodium", bb)
+    function Mg(xx) {
+      document.body.classList.toggle("SecretSantaPodium", xx)
     }
-    const uQ = function(bb, Lb, Qb, Yb) {
+    const Gg = function(xx, px, gx, Zx) {
       let {
-        localPlayerId: Sb
-      } = Yb;
-      const rb = new tb((() => {
-          var bb;
-          null === (bb = wb) || void 0 === bb || bb.wrapStarted()
+        localPlayerId: bx
+      } = Zx;
+      const Fx = new tx((() => {
+          var xx;
+          null === (xx = ax) || void 0 === xx || xx.wrapStarted()
         })),
-        fb = new hQ,
-        mb = [0, 0, 0];
-      let Ab = null,
-        Fb = null,
-        wb = null,
-        Xb = null,
-        Gb = null,
-        Tb = null,
-        kb = null,
-        ib = null;
-      const ab = bb => {
-          Ab && null !== bb && bb !== Sb && !ib && (ib = {
-            target: bb,
+        fx = new tg,
+        zx = [0, 0, 0];
+      let kx = null,
+        sx = null,
+        ax = null,
+        wx = null,
+        Nx = null,
+        lx = null,
+        Ix = null,
+        cx = null;
+      const vx = xx => {
+          kx && null !== xx && xx !== bx && !cx && (cx = {
+            target: xx,
             at: performance.now(),
             first: null
           })
         },
-        lb = (bb, Lb) => {
-          ib = null, rb.pressGift(bb.at, Lb)
+        dx = (xx, px) => {
+          cx = null, Fx.pressGift(xx.at, px)
         },
-        Nb = (bb, Lb, Qb) => {
-          const Yb = [0, 0, 0];
-          Qb && bb.readDrawnPosition(Lb.target, Yb) ? Lb.first ? lb(Lb, function(bb, Lb, Qb, Yb) {
-            const Vb = Qb[0] - bb[0],
-              Hb = Qb[1] - bb[1],
-              Sb = Qb[2] - bb[2],
-              rb = Math.hypot(Vb, Hb, Sb);
-            return 0 === rb || Yb <= 0 ? {
-              distance: rb,
+        Yx = (xx, px, gx) => {
+          const Zx = [0, 0, 0];
+          gx && xx.readDrawnPosition(px.target, Zx) ? px.first ? dx(px, function(xx, px, gx, Zx) {
+            const Px = gx[0] - xx[0],
+              Ux = gx[1] - xx[1],
+              bx = gx[2] - xx[2],
+              Fx = Math.hypot(Px, Ux, bx);
+            return 0 === Fx || Zx <= 0 ? {
+              distance: Fx,
               awaySpeed: 0
             } : {
-              distance: rb,
-              awaySpeed: (Vb * (Qb[0] - Lb[0]) + Hb * (Qb[1] - Lb[1]) + Sb * (Qb[2] - Lb[2])) / rb / Yb
+              distance: Fx,
+              awaySpeed: (Px * (gx[0] - px[0]) + Ux * (gx[1] - px[1]) + bx * (gx[2] - px[2])) / Fx / Zx
             }
-          }(Qb, Lb.first.pos, Yb, (performance.now() - Lb.first.at) / 1e3)) : Lb.first = {
-            pos: Yb,
+          }(gx, px.first.pos, Zx, (performance.now() - px.first.at) / 1e3)) : px.first = {
+            pos: Zx,
             at: performance.now()
-          } : lb(Lb, null)
+          } : dx(px, null)
         };
       return {
-        onCreate: bb => {
-          Ab = bb, document.body.classList.add(CQ), wb = new JQ(bb, Sb), Xb = new oQ.d(bb, jQ.f), Gb = new eQ(bb), Tb = new MQ(bb);
-          const Lb = new QL(bb, (Lb => {
-            const Qb = {
-              santaGiveTarget: Lb
+        onCreate: xx => {
+          kx = xx, document.body.classList.add(Vg), ax = new Cg(xx, bx), wx = new yg.b(xx, Dg.d), Nx = new Hg(xx), lx = new Xg(xx);
+          const px = new gp(xx, (px => {
+            const gx = {
+              santaGiveTarget: px
             };
-            bb.sendMessageToServer("secretSantaGive", Qb), ab(Lb)
+            xx.sendMessageToServer("secretSantaGive", gx), vx(px)
           }));
-          kb = Lb, Fb = (0, Hb.J)((0, Vb.createElement)(Vb.Fragment, null, (0, Vb.createElement)(DL, {
-            controller: rb
-          }), (0, Vb.createElement)(nb, {
-            controller: rb,
-            aim: Lb
-          }), (0, Vb.createElement)(cb, {
-            controller: rb
-          }), (0, Vb.createElement)(tQ, {
-            controller: fb
+          Ix = px, sx = (0, Ux.W)((0, Px.createElement)(Px.Fragment, null, (0, Px.createElement)(rp, {
+            controller: Fx
+          }), (0, Px.createElement)(Ex, {
+            controller: Fx,
+            aim: px
+          }), (0, Px.createElement)(Gx, {
+            controller: Fx
+          }), (0, Px.createElement)(Og, {
+            controller: fx
           })))
         },
         onClose: () => {
-          var bb, Lb, Qb, Yb, Vb;
-          document.body.classList.remove(CQ), qQ(!1), null === (bb = Fb) || void 0 === bb || bb(), Fb = null, rb.dispose(), null === (Lb = wb) || void 0 === Lb || Lb.dispose(), wb = null, null === (Qb = Xb) || void 0 === Qb || Qb.dispose(), Xb = null, Gb = null, null === (Yb = Tb) || void 0 === Yb || Yb.dispose(), Tb = null, null === (Vb = kb) || void 0 === Vb || Vb.dispose(), kb = null, Ab = null
+          var xx, px, gx, Zx, Px;
+          document.body.classList.remove(Vg), Mg(!1), null === (xx = sx) || void 0 === xx || xx(), sx = null, Fx.dispose(), null === (px = ax) || void 0 === px || px.dispose(), ax = null, null === (gx = wx) || void 0 === gx || gx.dispose(), wx = null, Nx = null, null === (Zx = lx) || void 0 === Zx || Zx.dispose(), lx = null, null === (Px = Ix) || void 0 === Px || Px.dispose(), Ix = null, kx = null
         },
-        onPlayerAltAction: (bb, Lb, Qb, Yb, Vb, Hb) => {
-          ab(Hb)
+        onPlayerAltAction: (xx, px, gx, Zx, Px, Ux) => {
+          vx(Ux)
         },
-        onPlayerAttackEntity: (bb, Lb) => {
-          ab(Lb)
+        onPlayerAttackEntity: (xx, px) => {
+          vx(px)
         },
-        onAfterRender: (bb, Lb) => {
-          var Qb, Yb, Vb, Hb, Fb;
-          const Tb = null !== (Qb = Ab) && void 0 !== Qb && Qb.readDrawnPosition(Sb, mb) ? mb : null;
-          ib && Ab && Nb(Ab, ib, Tb), null === (Yb = kb) || void 0 === Yb || Yb.frame(Lb, Tb, rb.getView().naughtyEndsAt > performance.now()), rb.frame(Lb.cameraHeading, Tb), null === (Vb = wb) || void 0 === Vb || Vb.frame(Lb), null === (Hb = Xb) || void 0 === Hb || Hb.onAfterRender(Lb.cameraPosition), null === (Fb = Gb) || void 0 === Fb || Fb.frame(Tb), fb.frame(rb.getView().shown)
+        onAfterRender: (xx, px) => {
+          var gx, Zx, Px, Ux, sx;
+          const lx = null !== (gx = kx) && void 0 !== gx && gx.readDrawnPosition(bx, zx) ? zx : null;
+          cx && kx && Yx(kx, cx, lx), null === (Zx = Ix) || void 0 === Zx || Zx.frame(px, lx, Fx.getView().naughtyEndsAt > performance.now()), Fx.frame(px.cameraHeading, lx), null === (Px = ax) || void 0 === Px || Px.frame(px), null === (Ux = wx) || void 0 === Ux || Ux.onAfterRender(px.cameraPosition), null === (sx = Nx) || void 0 === sx || sx.frame(lx), fx.frame(Fx.getView().shown)
         },
-        onReceivedMessageFromServer: (bb, Lb) => {
-          var Qb;
-          if ("secretSantaHint" === bb) rb.receiveHint(Lb), null === (Qb = wb) || void 0 === Qb || Qb.receiveHint(Lb);
-          else if ("secretSantaStatus" === bb) {
-            var Yb;
-            rb.receiveStatus(Lb), null === (Yb = wb) || void 0 === Yb || Yb.receiveStatus(Lb)
-          } else if ("secretSantaWrap" === bb) {
-            ib && lb(ib, null);
+        onReceivedMessageFromServer: (xx, px) => {
+          var gx;
+          if ("secretSantaHint" === xx) Fx.receiveHint(px), null === (gx = ax) || void 0 === gx || gx.receiveHint(px);
+          else if ("secretSantaStatus" === xx) {
+            var Zx;
+            Fx.receiveStatus(px), null === (Zx = ax) || void 0 === Zx || Zx.receiveStatus(px)
+          } else if ("secretSantaWrap" === xx) {
+            cx && dx(cx, null);
             const {
-              santaWrapMs: bb,
-              santaWrapDone: Qb
-            } = Lb;
-            rb.receiveWrap(bb, Qb)
-          } else if ("secretSantaMarket" === bb) {
-            var Vb;
-            null === (Vb = wb) || void 0 === Vb || Vb.reset(), rb.receiveMarket(Lb)
-          } else if ("secretSantaBells" === bb) {
-            var Hb;
+              santaWrapMs: xx,
+              santaWrapDone: gx
+            } = px;
+            Fx.receiveWrap(xx, gx)
+          } else if ("secretSantaMarket" === xx) {
+            var Px;
+            null === (Px = ax) || void 0 === Px || Px.reset(), Fx.receiveMarket(px)
+          } else if ("secretSantaBells" === xx) {
+            var Ux;
             const {
-              santaBellsLevel: bb
-            } = Lb;
-            rb.receiveBells(bb), null === (Hb = wb) || void 0 === Hb || Hb.setBells(bb)
-          } else if ("secretSantaFx" === bb) {
-            var Sb;
-            const bb = Lb;
-            "toTunnel" === bb.santaFxKind && rb.snowBlink(), null === (Sb = wb) || void 0 === Sb || Sb.receiveFx(bb)
-          } else if ("secretSantaTip" === bb) rb.tips.JF(Lb.santaTipMoment);
-          else if ("secretSantaFlyover" === bb) {
-            var mb, Fb;
-            if (null === (mb = Gb) || void 0 === mb || mb.JF(Lb), fb.receiveFlyover(Lb.santaFlyoverWaitMs), fb.isFirstMatches()) null === (Fb = Ab) || void 0 === Fb || Fb.sendMessageToServer("secretSantaLongIntro", null)
-          } else if ("secretSantaPodium" === bb) {
+              santaBellsLevel: xx
+            } = px;
+            Fx.receiveBells(xx), null === (Ux = ax) || void 0 === Ux || Ux.setBells(xx)
+          } else if ("secretSantaFx" === xx) {
+            var bx;
+            const xx = px;
+            "toTunnel" === xx.santaFxKind && Fx.snowBlink(), null === (bx = ax) || void 0 === bx || bx.receiveFx(xx)
+          } else if ("secretSantaTip" === xx) Fx.tips.Ls(px.santaTipMoment);
+          else if ("secretSantaFlyover" === xx) {
+            var zx, sx;
+            if (null === (zx = Nx) || void 0 === zx || zx.Ls(px), fx.receiveFlyover(px.santaFlyoverWaitMs), fx.isFirstMatches()) null === (sx = kx) || void 0 === sx || sx.sendMessageToServer("secretSantaLongIntro", null)
+          } else if ("secretSantaPodium" === xx) {
             const {
-              santaPodiumShown: bb
-            } = Lb;
-            var Xb;
-            if (qQ(bb), !bb) null === (Xb = Tb) || void 0 === Xb || Xb.resend()
+              santaPodiumShown: xx
+            } = px;
+            var wx;
+            if (Mg(xx), !xx) null === (wx = lx) || void 0 === wx || wx.resend()
           }
         }
       }
     }
   },
-  42567: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => rb,
-      h: () => Hb
+  42607: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Fx,
+      g: () => Ux
     });
-    const Yb = 1400,
-      Vb = .45;
+    const Zx = 1400,
+      Px = .45;
 
-    function Hb(bb, Lb) {
-      const Qb = Math.max(bb, Lb);
-      return Qb < Yb ? Math.pow(Yb / Qb, Vb) : 1
+    function Ux(xx, px) {
+      const gx = Math.max(xx, px);
+      return gx < Zx ? Math.pow(Zx / gx, Px) : 1
     }
-    const Sb = .9;
+    const bx = .9;
 
-    function rb(bb, Lb, Qb, Yb, Vb, Hb) {
-      if (!(Vb > 0 && Vb < Hb && Lb > 0)) return bb;
-      const rb = 2 * Qb * Yb * (Vb / Hb);
-      return rb > 0 ? Math.min(bb, Sb * rb / Lb) : bb
+    function Fx(xx, px, gx, Zx, Px, Ux) {
+      if (!(Px > 0 && Px < Ux && px > 0)) return xx;
+      const Fx = 2 * gx * Zx * (Px / Ux);
+      return Fx > 0 ? Math.min(xx, bx * Fx / px) : xx
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

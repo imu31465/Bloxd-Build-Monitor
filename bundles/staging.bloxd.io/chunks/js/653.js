@@ -1,66 +1,66 @@
 export const id = 653;
 export const ids = [653];
 export const modules = {
-  56769: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => ZL
+  56580: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => Ep
     });
-    var Yb = Qb(56775),
-      Vb = Qb(56819),
-      Hb = Qb(56823),
-      Sb = Qb(73),
-      rb = Qb(90),
-      fb = Qb(56840),
-      mb = Qb(56844),
-      Ab = Qb(6786),
-      Fb = Qb(56847),
-      wb = Qb(2367),
-      Xb = Qb(56849),
-      Gb = Qb(56862),
-      Tb = Qb.n(Gb),
-      kb = Qb(56829),
-      ib = Qb(56836),
-      ab = Qb(1821),
-      lb = Qb(40355),
-      Nb = Qb(773),
-      sb = Qb(3808),
-      xb = Qb(39284),
-      zb = Qb(1804),
-      Pb = Qb(745),
-      gb = Qb(1513),
-      Jb = Qb(56922),
-      eb = Qb(56777),
-      Kb = Qb(56779),
-      pb = Qb(2415),
-      Mb = Qb(3067),
-      ob = Qb(30),
-      jb = Qb(1403);
-    const Ib = 1e4,
-      Eb = 250,
-      Ob = 250;
-    var Bb = Qb(56802);
-    const hb = 50,
-      tb = 100;
-    const Cb = 2e3,
-      qb = eb.G.define(),
-      ub = eb.G.define(),
-      cb = eb.G.define();
-    class yb extends Kb.m {
-      constructor(bb, Lb, Qb) {
-        super(), this.colour = bb, this.playerName = Lb, this.showName = Qb
+    var Zx = gx(56582),
+      Px = gx(56626),
+      Ux = gx(56633),
+      bx = gx(74),
+      Fx = gx(92),
+      fx = gx(56655),
+      zx = gx(56663),
+      kx = gx(6793),
+      sx = gx(56669),
+      ax = gx(2357),
+      wx = gx(56671),
+      Nx = gx(56680),
+      lx = gx.n(Nx),
+      Ix = gx(56642),
+      cx = gx(56647),
+      vx = gx(1780),
+      dx = gx(40383),
+      Yx = gx(792),
+      qx = gx(3874),
+      hx = gx(39382),
+      nx = gx(1764),
+      ox = gx(757),
+      Lx = gx(1471),
+      Tx = gx(56737),
+      Cx = gx(56585),
+      Hx = gx(56594),
+      Bx = gx(2406),
+      ex = gx(3107),
+      Xx = gx(32),
+      yx = gx(1376);
+    const Dx = 1e4,
+      Jx = 250,
+      Qx = 250;
+    var Kx = gx(56608);
+    const Wx = 50,
+      tx = 100;
+    const Ox = 2e3,
+      Vx = Cx.D.define(),
+      Mx = Cx.D.define(),
+      Gx = Cx.D.define();
+    class Sx extends Hx.o {
+      constructor(xx, px, gx) {
+        super(), this.colour = xx, this.playerName = px, this.showName = gx
       }
       toDOM() {
-        const bb = document.createElement("span");
-        bb.className = "cm-remote-cursor-wrapper", bb.style.borderLeftColor = this.colour;
-        const Lb = document.createElement("span");
-        if (Lb.className = "cm-remote-cursor", Lb.style.borderLeftColor = this.colour, bb.appendChild(Lb), this.showName) {
-          const Lb = document.createElement("span");
-          Lb.className = "cm-remote-cursor-name", Lb.style.backgroundColor = this.colour, Lb.textContent = this.playerName, bb.appendChild(Lb)
+        const xx = document.createElement("span");
+        xx.className = "cm-remote-cursor-wrapper", xx.style.borderLeftColor = this.colour;
+        const px = document.createElement("span");
+        if (px.className = "cm-remote-cursor", px.style.borderLeftColor = this.colour, xx.appendChild(px), this.showName) {
+          const px = document.createElement("span");
+          px.className = "cm-remote-cursor-name", px.style.backgroundColor = this.colour, px.textContent = this.playerName, xx.appendChild(px)
         }
-        return bb
+        return xx
       }
-      eq(bb) {
-        return this.colour === bb.colour && this.playerName === bb.playerName && this.showName === bb.showName
+      eq(xx) {
+        return this.colour === xx.colour && this.playerName === xx.playerName && this.showName === xx.showName
       }
       get estimatedHeight() {
         return -1
@@ -70,270 +70,270 @@ export const modules = {
       }
     }
 
-    function Wb(bb, Lb) {
-      const Qb = [],
-        Yb = [];
-      for (const [, Sb] of bb) {
-        const bb = Lb - Sb.lastMoved < Cb;
-        if (Qb.push({
-            pos: Sb.head,
-            decoration: Kb.c.widget({
-              widget: new yb(Sb.colour, Sb.playerName, bb),
+    function ux(xx, px) {
+      const gx = [],
+        Zx = [];
+      for (const [, bx] of xx) {
+        const xx = px - bx.lastMoved < Ox;
+        if (gx.push({
+            pos: bx.head,
+            decoration: Hx.d.widget({
+              widget: new Sx(bx.colour, bx.playerName, xx),
               side: 1
             })
-          }), Sb.anchor !== Sb.head) {
-          const bb = Math.min(Sb.anchor, Sb.head),
-            Lb = Math.max(Sb.anchor, Sb.head);
-          Yb.push({
-            from: bb,
-            to: Lb,
-            decoration: Kb.c.mark({
+          }), bx.anchor !== bx.head) {
+          const xx = Math.min(bx.anchor, bx.head),
+            px = Math.max(bx.anchor, bx.head);
+          Zx.push({
+            from: xx,
+            to: px,
+            decoration: Hx.d.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${Sb.colour}33`
+                style: `background-color: ${bx.colour}33`
               }
             })
           })
         }
       }
-      const Vb = new eb.u,
-        Hb = [];
-      for (const Sb of Qb) Hb.push({
+      const Px = new Cx.w,
+        Ux = [];
+      for (const bx of gx) Ux.push({
         bias: 1,
-        deco: Sb.decoration,
-        from: Sb.pos,
-        to: Sb.pos
+        deco: bx.decoration,
+        from: bx.pos,
+        to: bx.pos
       });
-      for (const Sb of Yb) Hb.push({
+      for (const bx of Zx) Ux.push({
         bias: 0,
-        deco: Sb.decoration,
-        from: Sb.from,
-        to: Sb.to
+        deco: bx.decoration,
+        from: bx.from,
+        to: bx.to
       });
-      Hb.sort(((bb, Lb) => bb.from - Lb.from || bb.deco.startSide - Lb.deco.startSide || bb.bias - Lb.bias));
-      for (const Sb of Hb) Vb.add(Sb.from, Sb.to, Sb.deco);
-      return Vb.finish()
+      Ux.sort(((xx, px) => xx.from - px.from || xx.deco.startSide - px.deco.startSide || xx.bias - px.bias));
+      for (const bx of Ux) Px.add(bx.from, bx.to, bx.deco);
+      return Px.finish()
     }
-    const Db = eb.K.define({
+    const ix = Cx.F.define({
       create: () => ({
         cursors: new Map,
-        nQ: Kb.c.none
+        UZ: Hx.d.none
       }),
-      update(bb, Lb) {
-        let Qb = bb.cursors,
-          Yb = !1;
-        if (Lb.docChanged) {
-          const bb = new Map;
-          for (const [Yb, Vb] of Qb) bb.set(Yb, {
-            ...Vb,
-            anchor: Lb.changes.mapPos(Vb.anchor, 1),
-            head: Lb.changes.mapPos(Vb.head, 1)
+      update(xx, px) {
+        let gx = xx.cursors,
+          Zx = !1;
+        if (px.docChanged) {
+          const xx = new Map;
+          for (const [Zx, Px] of gx) xx.set(Zx, {
+            ...Px,
+            anchor: px.changes.mapPos(Px.anchor, 1),
+            head: px.changes.mapPos(Px.head, 1)
           });
-          Qb = bb, Yb = !0
+          gx = xx, Zx = !0
         }
-        for (const Vb of Lb.effects)
-          if (Vb.is(qb)) {
-            if (!Number.isInteger(Vb.value.anchor) || !Number.isInteger(Vb.value.head)) {
-              console.warn(`Code Editor: ignored player ${Vb.value.playerId}'s cursor at ${Vb.value.anchor}-${Vb.value.head}`);
+        for (const Px of px.effects)
+          if (Px.is(Vx)) {
+            if (!Number.isInteger(Px.value.anchor) || !Number.isInteger(Px.value.head)) {
+              console.warn(`Code Editor: ignored player ${Px.value.playerId}'s cursor at ${Px.value.anchor}-${Px.value.head}`);
               continue
             }
-            const Hb = Lb.state.doc.length,
-              Sb = {
-                ...Vb.value,
-                anchor: Math.min(Vb.value.anchor, Hb),
-                head: Math.min(Vb.value.head, Hb)
+            const Ux = px.state.doc.length,
+              bx = {
+                ...Px.value,
+                anchor: Math.min(Px.value.anchor, Ux),
+                head: Math.min(Px.value.head, Ux)
               };
-            Qb === bb.cursors && (Qb = new Map(Qb)), Qb.set(Sb.playerId, Sb), Yb = !0
-          } else Vb.is(ub) ? Qb.has(Vb.value) && (Qb === bb.cursors && (Qb = new Map(Qb)), Qb.delete(Vb.value), Yb = !0) : Vb.is(cb) && (Yb = !0);
-        return Yb ? {
-          cursors: Qb,
-          nQ: Wb(Qb, Date.now())
-        } : bb
+            gx === xx.cursors && (gx = new Map(gx)), gx.set(bx.playerId, bx), Zx = !0
+          } else Px.is(Mx) ? gx.has(Px.value) && (gx === xx.cursors && (gx = new Map(gx)), gx.delete(Px.value), Zx = !0) : Px.is(Gx) && (Zx = !0);
+        return Zx ? {
+          cursors: gx,
+          UZ: ux(gx, Date.now())
+        } : xx
       },
-      provide: bb => Kb.g.nQ.from(bb, (bb => bb.nQ))
+      provide: xx => Hx.j.UZ.from(xx, (xx => xx.UZ))
     });
-    const Ub = eb.G.define(),
-      Zb = Kb.c.mark({
+    const rx = Cx.D.define(),
+      mx = Hx.d.mark({
         class: "CodeInsertFlash"
       }),
-      nb = eb.K.define({
-        create: () => Kb.c.none,
-        update(bb, Lb) {
-          let Qb = bb.map(Lb.changes);
-          for (const Yb of Lb.effects) Yb.is(Ub) && (Qb = Yb.value ? Kb.c.set(Zb.range(Yb.value.from, Yb.value.to)) : Kb.c.none);
-          return Qb
+      Ex = Cx.F.define({
+        create: () => Hx.d.none,
+        update(xx, px) {
+          let gx = xx.map(px.changes);
+          for (const Zx of px.effects) Zx.is(rx) && (gx = Zx.value ? Hx.d.set(mx.range(Zx.value.from, Zx.value.to)) : Hx.d.none);
+          return gx
         },
-        provide: bb => Kb.g.nQ.from(bb)
+        provide: xx => Hx.j.UZ.from(xx)
       }),
-      vb = eb.K.define({
+      jx = Cx.F.define({
         create: () => !1,
-        update: (bb, Lb) => bb || void 0 !== Lb.annotation(eb.O.userEvent) && !Lb.annotation(eb.O.remote)
+        update: (xx, px) => xx || void 0 !== px.annotation(Cx.L.userEvent) && !px.annotation(Cx.L.remote)
       }),
-      Rb = [nb, vb];
+      Rx = [Ex, jx];
 
-    function db(bb) {
-      return bb.field(vb)
+    function Ax(xx) {
+      return xx.field(jx)
     }
-    const bL = 3e4;
+    const xp = 3e4;
 
-    function LL(bb, Lb) {
-      const Qb = (0, Sb.useRef)(null);
-      (0, Sb.useEffect)((() => {
-        var bb;
-        (null === (bb = Qb.current) || void 0 === bb ? void 0 : bb.path) !== Lb && (Qb.current = null)
-      }), [Lb]);
-      const Yb = bb => {
-        var Yb;
-        const Vb = Qb.current;
-        if (null === bb || void 0 === bb || !bb.dom.isConnected || !Vb || Vb.path !== Lb) return;
-        Qb.current = null;
+    function pp(xx, px) {
+      const gx = (0, bx.useRef)(null);
+      (0, bx.useEffect)((() => {
+        var xx;
+        (null === (xx = gx.current) || void 0 === xx ? void 0 : xx.path) !== px && (gx.current = null)
+      }), [px]);
+      const Zx = xx => {
+        var Zx;
+        const Px = gx.current;
+        if (null === xx || void 0 === xx || !xx.dom.isConnected || !Px || Px.path !== px) return;
+        gx.current = null;
         const {
-          SF: Sb
-        } = Vb;
-        if (Sb && null !== Sb.text && performance.now() - Sb.at < bL) {
-          const Lb = function(bb, Lb) {
-            if (bb === Lb) return null;
-            const Qb = Math.min(bb.length, Lb.length);
-            let Yb = 0;
-            for (; Yb < Qb && bb[Yb] === Lb[Yb];) Yb++;
-            let Vb = 0;
-            for (; Vb < Qb - Yb && bb[bb.length - 1 - Vb] === Lb[Lb.length - 1 - Vb];) Vb++;
+          gs: bx
+        } = Px;
+        if (bx && null !== bx.text && performance.now() - bx.at < xp) {
+          const px = function(xx, px) {
+            if (xx === px) return null;
+            const gx = Math.min(xx.length, px.length);
+            let Zx = 0;
+            for (; Zx < gx && xx[Zx] === px[Zx];) Zx++;
+            let Px = 0;
+            for (; Px < gx - Zx && xx[xx.length - 1 - Px] === px[px.length - 1 - Px];) Px++;
             return {
-              from: Yb,
-              to: bb.length - Vb,
-              insert: Lb.slice(Yb, Lb.length - Vb)
+              from: Zx,
+              to: xx.length - Px,
+              insert: px.slice(Zx, px.length - Px)
             }
-          }(bb.state.doc.toString(), Sb.text);
-          null !== Lb && bb.dispatch({
-            changes: Lb,
-            userEvent: Sb.placed ? "input" : void 0
+          }(xx.state.doc.toString(), bx.text);
+          null !== px && xx.dispatch({
+            changes: px,
+            userEvent: bx.placed ? "input" : void 0
           })
         }
         const {
-          doc: rb
-        } = bb.state, fb = rb.line(Math.min(Math.max(Vb.line, 1), rb.lines)), mb = fb.from + Math.min(null !== (Yb = Vb.column) && void 0 !== Yb ? Yb : 0, fb.length);
-        bb.dispatch({
+          doc: Fx
+        } = xx.state, fx = Fx.line(Math.min(Math.max(Px.line, 1), Fx.lines)), zx = fx.from + Math.min(null !== (Zx = Px.column) && void 0 !== Zx ? Zx : 0, fx.length);
+        xx.dispatch({
           selection: {
-            anchor: mb
+            anchor: zx
           },
-          effects: Hb.b.scrollIntoView(mb, {
+          effects: Ux.b.scrollIntoView(zx, {
             y: "center"
           }),
-          userEvent: null !== Sb && void 0 !== Sb && Sb.placed ? "select" : void 0
-        }), !1 !== (null === Sb || void 0 === Sb ? void 0 : Sb.focused) && bb.focus()
+          userEvent: null !== bx && void 0 !== bx && bx.placed ? "select" : void 0
+        }), !1 !== (null === bx || void 0 === bx ? void 0 : bx.focused) && xx.focus()
       };
-      return (0, zb.d)("CodeEditorGoToLine", (Lb => {
-        Qb.current = Lb, Yb(bb.current)
-      })), (0, zb.d)("CodeEditorKeepEdits", (() => {
-        const Yb = bb.current;
-        if (null === Yb || !Yb.dom.isConnected || null === Lb) return;
+      return (0, nx.g)("CodeEditorGoToLine", (px => {
+        gx.current = px, Zx(xx.current)
+      })), (0, nx.g)("CodeEditorKeepEdits", (() => {
+        const Zx = xx.current;
+        if (null === Zx || !Zx.dom.isConnected || null === px) return;
         const {
-          doc: Vb,
-          selection: Hb
-        } = Yb.state, {
-          head: Sb
-        } = Hb.main, rb = Vb.lineAt(Sb), fb = {
-          text: (0, Jb.j)(Yb.state).length > 0 ? Vb.toString() : null,
+          doc: Px,
+          selection: Ux
+        } = Zx.state, {
+          head: bx
+        } = Ux.main, Fx = Px.lineAt(bx), fx = {
+          text: (0, Tx.m)(Zx.state).length > 0 ? Px.toString() : null,
           at: performance.now(),
-          focused: Yb.hasFocus,
-          placed: db(Yb.state)
+          focused: Zx.hasFocus,
+          placed: Ax(Zx.state)
         };
-        Qb.current = {
-          path: Lb,
-          line: rb.number,
-          column: Sb - rb.from,
-          SF: fb
+        gx.current = {
+          path: px,
+          line: Fx.number,
+          column: bx - Fx.from,
+          gs: fx
         }
-      })), bb => {
-        var Vb;
-        const Hb = Qb.current;
-        !1 === (null === Hb || void 0 === Hb || null === (Vb = Hb.SF) || void 0 === Vb ? void 0 : Vb.focused) && Hb.path === Lb || bb.focus(), Yb(bb)
+      })), xx => {
+        var Px;
+        const Ux = gx.current;
+        !1 === (null === Ux || void 0 === Ux || null === (Px = Ux.gs) || void 0 === Px ? void 0 : Px.focused) && Ux.path === px || xx.focus(), Zx(xx)
       }
     }
-    var QL = Qb(5872),
-      YL = Qb(1477);
+    var gp = gx(5864),
+      Zp = gx(1429);
 
-    function VL(bb, Lb) {
+    function Pp(xx, px) {
       const {
-        t: Qb
-      } = (0, YL.F)();
-      (0, zb.d)("CodeEditorInsertText", (Yb => {
+        t: gx
+      } = (0, Zp.D)();
+      (0, nx.g)("CodeEditorInsertText", (Zx => {
         let {
-          text: Vb,
-          focus: Hb
-        } = Yb;
-        const Sb = bb.current,
-          rb = null !== Sb && void 0 !== Sb && Sb.dom.isConnected ? function(bb, Lb) {
-            if (!db(bb)) return null;
+          text: Px,
+          focus: Ux
+        } = Zx;
+        const bx = xx.current,
+          Fx = null !== bx && void 0 !== bx && bx.dom.isConnected ? function(xx, px) {
+            if (!Ax(xx)) return null;
             const {
-              from: Qb,
-              to: Yb
-            } = bb.selection.main, Vb = Qb + Lb.length;
+              from: gx,
+              to: Zx
+            } = xx.selection.main, Px = gx + px.length;
             return {
               changes: {
-                from: Qb,
-                to: Yb,
-                insert: Lb
+                from: gx,
+                to: Zx,
+                insert: px
               },
               selection: {
-                anchor: Vb
+                anchor: Px
               },
-              effects: [Kb.g.scrollIntoView(Vb, {
+              effects: [Hx.j.scrollIntoView(Px, {
                 y: "center"
-              }), Ub.of({
-                from: Qb,
-                to: Vb
+              }), rx.of({
+                from: gx,
+                to: Px
               })],
               userEvent: "input"
             }
-          }(Sb.state, Vb) : null;
-        null !== Sb && null !== rb ? (Sb.dispatch(rb), Hb && Sb.focus(), setTimeout((() => {
-          Sb.dom.isConnected && Sb.dispatch({
-            effects: Ub.of(null)
+          }(bx.state, Px) : null;
+        null !== bx && null !== Fx ? (bx.dispatch(Fx), Ux && bx.focus(), setTimeout((() => {
+          bx.dom.isConnected && bx.dispatch({
+            effects: rx.of(null)
           })
-        }), 1500)) : (0, QL.c)(Vb).then((() => {
-          Lb({
-            message: Qb("codeEditorWorld:pickCopied", {
-              coords: Vb
+        }), 1500)) : (0, gp.c)(Px).then((() => {
+          px({
+            message: gx("codeEditorWorld:pickCopied", {
+              coords: Px
             }),
             type: "success"
           })
-        }), (bb => {
-          console.error("Pick could not copy the coordinates", bb), Lb({
-            message: Qb("codeEditorWorld:pickPlaceCursor", {
-              coords: Vb
+        }), (xx => {
+          console.error("Pick could not copy the coordinates", xx), px({
+            message: gx("codeEditorWorld:pickPlaceCursor", {
+              coords: Px
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var HL = Qb(56811);
-    const SL = "#e45649",
-      rL = "#383a42",
-      fL = "#696c77",
-      mL = "#986801",
-      AL = "#e5e5e6",
-      FL = "#fafafa",
-      wL = "#eaeaeb",
-      XL = "#526fff",
-      GL = Kb.g.theme({
+    var Up = gx(56620);
+    const bp = "#e45649",
+      Fp = "#383a42",
+      fp = "#696c77",
+      zp = "#986801",
+      kp = "#e5e5e6",
+      sp = "#fafafa",
+      ap = "#eaeaeb",
+      wp = "#526fff",
+      Np = Hx.j.theme({
         "&": {
-          color: rL,
-          backgroundColor: FL
+          color: Fp,
+          backgroundColor: sp
         },
         ".cm-content": {
-          caretColor: XL
+          caretColor: wp
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: XL
+          borderLeftColor: wp
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: rL
+          color: Fp
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -358,12 +358,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: FL,
-          color: fL,
+          backgroundColor: sp,
+          color: fp,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: AL
+          backgroundColor: kp
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -372,88 +372,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: wL
+          backgroundColor: ap
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: wL,
-          borderBottomColor: wL
+          borderTopColor: ap,
+          borderBottomColor: ap
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: AL,
-            color: rL
+            backgroundColor: kp,
+            color: Fp
           }
         }
       }, {
         dark: !1
       }),
-      TL = Bb.c.define([{
-        tag: HL.i.keyword,
+      lp = Kx.b.define([{
+        tag: Up.j.keyword,
         color: "#a626a4"
       }, {
-        tag: [HL.i.name, HL.i.deleted, HL.i.character, HL.i.propertyName, HL.i.macroName],
-        color: SL
+        tag: [Up.j.name, Up.j.deleted, Up.j.character, Up.j.propertyName, Up.j.macroName],
+        color: bp
       }, {
-        tag: [HL.i.function(HL.i.variableName), HL.i.labelName],
+        tag: [Up.j.function(Up.j.variableName), Up.j.labelName],
         color: "#4078f2"
       }, {
-        tag: [HL.i.color, HL.i.constant(HL.i.name), HL.i.standard(HL.i.name)],
-        color: mL
+        tag: [Up.j.color, Up.j.constant(Up.j.name), Up.j.standard(Up.j.name)],
+        color: zp
       }, {
-        tag: [HL.i.definition(HL.i.name), HL.i.separator],
-        color: rL
+        tag: [Up.j.definition(Up.j.name), Up.j.separator],
+        color: Fp
       }, {
-        tag: [HL.i.typeName, HL.i.className, HL.i.number, HL.i.changed, HL.i.annotation, HL.i.modifier, HL.i.self, HL.i.namespace],
+        tag: [Up.j.typeName, Up.j.className, Up.j.number, Up.j.changed, Up.j.annotation, Up.j.modifier, Up.j.self, Up.j.namespace],
         color: "#c18401"
       }, {
-        tag: [HL.i.operator, HL.i.operatorKeyword, HL.i.url, HL.i.escape, HL.i.regexp, HL.i.link, HL.i.special(HL.i.string)],
+        tag: [Up.j.operator, Up.j.operatorKeyword, Up.j.url, Up.j.escape, Up.j.regexp, Up.j.link, Up.j.special(Up.j.string)],
         color: "#0184bc"
       }, {
-        tag: [HL.i.meta, HL.i.comment],
-        color: fL
+        tag: [Up.j.meta, Up.j.comment],
+        color: fp
       }, {
-        tag: HL.i.strong,
+        tag: Up.j.strong,
         fontWeight: "bold"
       }, {
-        tag: HL.i.emphasis,
+        tag: Up.j.emphasis,
         fontStyle: "italic"
       }, {
-        tag: HL.i.strikethrough,
+        tag: Up.j.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: HL.i.link,
-        color: fL,
+        tag: Up.j.link,
+        color: fp,
         textDecoration: "underline"
       }, {
-        tag: HL.i.heading,
+        tag: Up.j.heading,
         fontWeight: "bold",
-        color: SL
+        color: bp
       }, {
-        tag: [HL.i.atom, HL.i.bool, HL.i.special(HL.i.variableName)],
-        color: mL
+        tag: [Up.j.atom, Up.j.bool, Up.j.special(Up.j.variableName)],
+        color: zp
       }, {
-        tag: [HL.i.processingInstruction, HL.i.string, HL.i.inserted],
+        tag: [Up.j.processingInstruction, Up.j.string, Up.j.inserted],
         color: "#50a14f"
       }, {
-        tag: HL.i.invalid,
+        tag: Up.j.invalid,
         color: "#000000"
       }]),
-      kL = [GL, (0, Bb.W)(TL)];
-    var iL = Qb(40441),
-      aL = Qb(56931);
-    const lL = Hb.g.define(),
-      NL = Hb.i.define({
+      Ip = [Np, (0, Kx.db)(lp)];
+    var cp = gx(40473),
+      vp = gx(56744);
+    const dp = Ux.h.define(),
+      Yp = Ux.i.define({
         create: () => !1,
-        update(bb, Lb) {
-          for (const Qb of Lb.effects) Qb.is(lL) && (bb = Qb.value);
-          return bb
+        update(xx, px) {
+          for (const gx of px.effects) gx.is(dp) && (xx = gx.value);
+          return xx
         }
       }),
-      sL = [{
+      qp = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -464,165 +464,165 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function xL(bb, Lb) {
-      return [NL, Hb.l.fromClass(class {
-        constructor(bb) {
-          this.view = bb, this.onDown = bb => {
-            const Lb = bb.target instanceof Element && null !== bb.target.closest(".cm-tooltip");
-            0 !== bb.button || Lb || this.view.state.field(NL) || this.view.dispatch({
-              effects: lL.of(!0)
+    function hp(xx, px) {
+      return [Yp, Ux.j.fromClass(class {
+        constructor(xx) {
+          this.view = xx, this.onDown = xx => {
+            const px = xx.target instanceof Element && null !== xx.target.closest(".cm-tooltip");
+            0 !== xx.button || px || this.view.state.field(Yp) || this.view.dispatch({
+              effects: dp.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(NL) && this.view.dispatch({
-              effects: lL.of(!1)
+            this.view.state.field(Yp) && this.view.dispatch({
+              effects: dp.of(!1)
             })
-          }, bb.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, xx.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), Hb.s.compute(["selection", NL], (Qb => function(bb, Lb, Qb) {
-        const Yb = bb.selection.main;
-        return Yb.empty || bb.field(NL) || bb.sliceDoc(Yb.from, Yb.to).trim().length < 2 ? null : {
-          pos: Yb.from,
+      }), Ux.p.compute(["selection", Yp], (gx => function(xx, px, gx) {
+        const Zx = xx.selection.main;
+        return Zx.empty || xx.field(Yp) || xx.sliceDoc(Zx.from, Zx.to).trim().length < 2 ? null : {
+          pos: Zx.from,
           above: !0,
-          create: bb => {
-            const Yb = document.createElement("div");
-            Yb.className = "CodeSelectionActions", Yb.setAttribute("role", "toolbar"), Yb.setAttribute("aria-label", "AI Helper: picked code");
+          create: xx => {
+            const Zx = document.createElement("div");
+            Zx.className = "CodeSelectionActions", Zx.setAttribute("role", "toolbar"), Zx.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: Vb,
-                label: Hb
+                action: Px,
+                label: Ux
               }
-              of sL) {
-              if (!Qb && "explain" !== Vb) continue;
-              const Sb = document.createElement("button");
-              Sb.type = "button", Sb.textContent = Hb, "change" !== Vb && (Sb.title = aL.b, Sb.dataset.asksAi = "true"), Sb.addEventListener("mousedown", (bb => {
-                bb.preventDefault()
-              })), Sb.addEventListener("click", (() => {
-                const Qb = bb.state.selection.main;
-                if (Qb.empty) return;
-                const Yb = {
-                  action: Vb,
-                  path: Lb,
-                  fromLine: bb.state.doc.lineAt(Qb.from).number,
-                  toLine: bb.state.doc.lineAt(Qb.to > Qb.from && bb.state.doc.lineAt(Qb.to).from === Qb.to ? Qb.to - 1 : Qb.to).number,
-                  text: bb.state.sliceDoc(Qb.from, Qb.to)
+              of qp) {
+              if (!gx && "explain" !== Px) continue;
+              const bx = document.createElement("button");
+              bx.type = "button", bx.textContent = Ux, "change" !== Px && (bx.title = vp.e, bx.dataset.asksAi = "true"), bx.addEventListener("mousedown", (xx => {
+                xx.preventDefault()
+              })), bx.addEventListener("click", (() => {
+                const gx = xx.state.selection.main;
+                if (gx.empty) return;
+                const Zx = {
+                  action: Px,
+                  path: px,
+                  fromLine: xx.state.doc.lineAt(gx.from).number,
+                  toLine: xx.state.doc.lineAt(gx.to > gx.from && xx.state.doc.lineAt(gx.to).from === gx.to ? gx.to - 1 : gx.to).number,
+                  text: xx.state.sliceDoc(gx.from, gx.to)
                 };
-                ob.i.YF("WorldCodeAiSelection", Yb), bb.dispatch({
+                Xx.m.Ak("WorldCodeAiSelection", Zx), xx.dispatch({
                   selection: {
-                    anchor: Qb.to
+                    anchor: gx.to
                   }
                 })
-              })), Yb.appendChild(Sb)
+              })), Zx.appendChild(bx)
             }
             return {
-              dom: Yb
+              dom: Zx
             }
           }
         }
-      }(Qb, bb, Lb)))]
+      }(gx, xx, px)))]
     }
 
-    function zL(bb, Lb, Qb) {
-      const Yb = Qb || "\n",
-        Vb = bb.getSourceFile(Lb);
-      (null === Vb || void 0 === Vb ? void 0 : Vb.text) !== Yb && (Vb && bb.deleteFile(Lb), bb.createFile(Lb, Yb))
+    function np(xx, px, gx) {
+      const Zx = gx || "\n",
+        Px = xx.getSourceFile(px);
+      (null === Px || void 0 === Px ? void 0 : Px.text) !== Zx && (Px && xx.deleteFile(px), xx.createFile(px, Zx))
     }
-    const PL = new WeakMap;
+    const op = new WeakMap;
 
-    function gL(bb, Lb) {
-      let Qb;
-      const Yb = new Map;
-      return Vb => {
-        var Hb, Sb, rb;
-        null === (Hb = Qb) || void 0 === Hb || Hb.disconnect(), Qb = new eL;
-        const fb = Qb.whenVisible,
-          mb = bb.languageService.getCompletionsAtPosition(Lb, Vb.pos, {}),
-          Ab = bb.getSourceFile(Lb);
-        if (!mb) return {
-          from: Vb.pos,
+    function Lp(xx, px) {
+      let gx;
+      const Zx = new Map;
+      return Px => {
+        var Ux, bx, Fx;
+        null === (Ux = gx) || void 0 === Ux || Ux.disconnect(), gx = new Cp;
+        const fx = gx.whenVisible,
+          zx = xx.languageService.getCompletionsAtPosition(px, Px.pos, {}),
+          kx = xx.getSourceFile(px);
+        if (!zx) return {
+          from: Px.pos,
           options: []
         };
-        let Fb = null !== (Sb = null === (rb = mb.optionalReplacementSpan) || void 0 === rb ? void 0 : rb.start) && void 0 !== Sb ? Sb : Vb.pos;
-        if (!mb.optionalReplacementSpan) {
-          const bb = Vb.state.doc.sliceString(0, Vb.pos);
-          for (; Fb > 0 && /[\w$]/.test(bb[Fb - 1]);) Fb--
+        let sx = null !== (bx = null === (Fx = zx.optionalReplacementSpan) || void 0 === Fx ? void 0 : Fx.start) && void 0 !== bx ? bx : Px.pos;
+        if (!zx.optionalReplacementSpan) {
+          const xx = Px.state.doc.sliceString(0, Px.pos);
+          for (; sx > 0 && /[\w$]/.test(xx[sx - 1]);) sx--
         }
-        const wb = mb.entries.filter((bb => bb.kind !== Tb().ScriptElementKind.warning));
+        const ax = zx.entries.filter((xx => xx.kind !== lx().ScriptElementKind.warning));
         return {
-          from: Fb,
-          options: wb.map((Qb => {
-            var Hb, Sb, rb, mb;
-            const wb = null !== (Hb = null === (Sb = Qb.replacementSpan) || void 0 === Sb ? void 0 : Sb.start) && void 0 !== Hb ? Hb : Fb,
-              Xb = Qb.replacementSpan ? Qb.replacementSpan.start + Qb.replacementSpan.length : Vb.pos,
-              Gb = null !== (rb = Qb.insertText) && void 0 !== rb ? rb : Qb.name;
-            let kb;
-            const ib = () => (kb || bb.getSourceFile(Lb) !== Ab || (kb = bb.languageService.getCompletionEntryDetails(Lb, Vb.pos, Qb.name, {}, Qb.source, {}, Qb.data)), kb),
-              ab = {
-                label: Qb.name,
+          from: sx,
+          options: ax.map((gx => {
+            var Ux, bx, Fx, zx;
+            const ax = null !== (Ux = null === (bx = gx.replacementSpan) || void 0 === bx ? void 0 : bx.start) && void 0 !== Ux ? Ux : sx,
+              wx = gx.replacementSpan ? gx.replacementSpan.start + gx.replacementSpan.length : Px.pos,
+              Nx = null !== (Fx = gx.insertText) && void 0 !== Fx ? Fx : gx.name;
+            let Ix;
+            const cx = () => (Ix || xx.getSourceFile(px) !== kx || (Ix = xx.languageService.getCompletionEntryDetails(px, Px.pos, gx.name, {}, gx.source, {}, gx.data)), Ix),
+              vx = {
+                label: gx.name,
                 info: () => {
-                  var bb;
-                  const Lb = Tb().displayPartsToString(null === (bb = ib()) || void 0 === bb ? void 0 : bb.documentation);
-                  return Lb ? document.createTextNode(Lb) : null
+                  var xx;
+                  const px = lx().displayPartsToString(null === (xx = cx()) || void 0 === xx ? void 0 : xx.documentation);
+                  return px ? document.createTextNode(px) : null
                 },
-                apply: bb => {
-                  bb.dispatch({
+                apply: xx => {
+                  xx.dispatch({
                     changes: {
-                      from: wb,
-                      to: Xb,
-                      insert: Gb
+                      from: ax,
+                      to: wx,
+                      insert: Nx
                     },
                     selection: {
-                      anchor: wb + Gb.length
+                      anchor: ax + Nx.length
                     }
                   })
                 }
               };
-            return PL.set(ab, {
-              details: ib,
-              whenVisible: fb,
-              knownType: Yb,
-              typeKey: `${Qb.name}\0${null!==(mb=Qb.source)&&void 0!==mb?mb:""}`
-            }), ab
+            return op.set(vx, {
+              details: cx,
+              whenVisible: fx,
+              knownType: Zx,
+              typeKey: `${gx.name}\0${null!==(zx=gx.source)&&void 0!==zx?zx:""}`
+            }), vx
           }))
         }
       }
     }
-    const JL = {
+    const Tp = {
       position: 80,
-      render(bb) {
-        const Lb = PL.get(bb);
-        if (!Lb) return null;
-        const Qb = document.createElement("span");
-        return Qb.className = "cm-completionDetail", Qb.textContent = Lb.knownType.get(Lb.typeKey) || "\xa0", Lb.whenVisible(Qb, (() => {
-          const bb = Lb.details();
-          if (bb) {
-            const Yb = Tb().displayPartsToString(bb.displayParts);
-            Lb.knownType.set(Lb.typeKey, Yb), Qb.textContent = Yb || "\xa0"
+      render(xx) {
+        const px = op.get(xx);
+        if (!px) return null;
+        const gx = document.createElement("span");
+        return gx.className = "cm-completionDetail", gx.textContent = px.knownType.get(px.typeKey) || "\xa0", px.whenVisible(gx, (() => {
+          const xx = px.details();
+          if (xx) {
+            const Zx = lx().displayPartsToString(xx.displayParts);
+            px.knownType.set(px.typeKey, Zx), gx.textContent = Zx || "\xa0"
           }
-        })), Qb
+        })), gx
       }
     };
-    class eL {
+    class Cp {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((bb => {
-          for (const Yb of bb) {
-            var Lb, Qb;
-            if (Yb.isIntersecting) null === (Lb = this.observer) || void 0 === Lb || Lb.unobserve(Yb.target), null === (Qb = this.callbacks.get(Yb.target)) || void 0 === Qb || Qb()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((xx => {
+          for (const Zx of xx) {
+            var px, gx;
+            if (Zx.isIntersecting) null === (px = this.observer) || void 0 === px || px.unobserve(Zx.target), null === (gx = this.callbacks.get(Zx.target)) || void 0 === gx || gx()
           }
-        })), this.whenVisible = (bb, Lb) => {
-          this.observer ? (this.callbacks.set(bb, Lb), this.observer.observe(bb)) : Lb()
+        })), this.whenVisible = (xx, px) => {
+          this.observer ? (this.callbacks.set(xx, px), this.observer.observe(xx)) : px()
         }
       }
       disconnect() {
-        var bb;
-        null === (bb = this.observer) || void 0 === bb || bb.disconnect()
+        var xx;
+        null === (xx = this.observer) || void 0 === xx || xx.disconnect()
       }
     }
-    var KL = Qb(1569);
-    const pL = new Set(["(", "{", "[", "<"]),
-      ML = new Set([")", "}", "]", ">"]),
-      oL = {
+    var Hp = gx(1526);
+    const Bp = new Set(["(", "{", "[", "<"]),
+      ep = new Set([")", "}", "]", ">"]),
+      Xp = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -630,170 +630,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function jL(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function yp(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function Qb(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Yb = [];
-        for (const Vb of bb) {
-          let bb;
-          bb = "punctuation" === Vb.kind ? oL.text : "parameterName" === Vb.kind ? oL.parameterName : Lb, Yb.push({
-            str: Vb.text,
+      function gx(xx, px) {
+        let gx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const Zx = [];
+        for (const Px of xx) {
+          let xx;
+          xx = "punctuation" === Px.kind ? Xp.text : "parameterName" === Px.kind ? Xp.parameterName : px, Zx.push({
+            str: Px.text,
             style: {
-              color: bb,
-              opacity: Qb ? .5 : void 0
+              color: xx,
+              opacity: gx ? .5 : void 0
             }
           })
         }
-        return Yb
+        return Zx
       }
-      const Yb = [];
-      if (Yb.push(...Qb(bb.prefixDisplayParts, oL.text)), bb.parameters.length > 0) {
-        Yb.push("\n");
-        for (let Vb = 0; Vb < bb.parameters.length; Vb++) {
-          const Hb = bb.parameters[Vb];
-          Yb.push("\t"), Yb.push(...Qb(Hb.displayParts, oL.parameter, null !== Lb && Vb !== Lb)), Yb.push("\n")
+      const Zx = [];
+      if (Zx.push(...gx(xx.prefixDisplayParts, Xp.text)), xx.parameters.length > 0) {
+        Zx.push("\n");
+        for (let Px = 0; Px < xx.parameters.length; Px++) {
+          const Ux = xx.parameters[Px];
+          Zx.push("\t"), Zx.push(...gx(Ux.displayParts, Xp.parameter, null !== px && Px !== px)), Zx.push("\n")
         }
       }
-      return Yb.push(...Qb(bb.suffixDisplayParts, oL.suffix)), bb.documentation && (Yb.push("\n\n"), Yb.push(...Qb(bb.documentation, oL.docs))), Yb
+      return Zx.push(...gx(xx.suffixDisplayParts, Xp.suffix)), xx.documentation && (Zx.push("\n\n"), Zx.push(...gx(xx.documentation, Xp.docs))), Zx
     }
-    var IL = function(bb) {
-      return bb[bb.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", bb[bb.DuplicateIdentifier = 2300] = "DuplicateIdentifier", bb
-    }(IL || {});
-    const EL = new Set([IL.DuplicateIdentifier]),
-      OL = new Set([IL.VariableDefinedElsewhere]),
-      BL = new Set([]),
-      hL = "/index.js";
+    var Dp = function(xx) {
+      return xx[xx.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", xx[xx.DuplicateIdentifier = 2300] = "DuplicateIdentifier", xx
+    }(Dp || {});
+    const Jp = new Set([Dp.DuplicateIdentifier]),
+      Qp = new Set([Dp.VariableDefinedElsewhere]),
+      Kp = new Set([]),
+      Wp = "/index.js";
 
-    function tL(bb) {
-      return "/" + bb
-    }
-
-    function CL(bb) {
-      return !!bb && ((0, sb.m)(bb) || (0, sb.k)(bb))
+    function tp(xx) {
+      return "/" + xx
     }
 
-    function qL(bb, Lb, Qb) {
+    function Op(xx) {
+      return !!xx && ((0, qx.t)(xx) || (0, qx.r)(xx))
+    }
+
+    function Vp(xx, px, gx) {
       return () => {
-        let Yb = [...Lb.languageService.getSemanticDiagnostics(Qb), ...Lb.languageService.getSyntacticDiagnostics(Qb)];
-        return Yb = Yb.filter((bb => !(0, Pb.I)(bb.start) && !(0, Pb.I)(bb.length) && !EL.has(bb.code))), bb || (Yb = Yb.filter((bb => !OL.has(bb.code)))), Yb.map((bb => ({
-          from: bb.start,
-          to: bb.start + bb.length,
-          message: "string" === typeof bb.messageText ? bb.messageText : bb.messageText.messageText,
-          severity: BL.has(bb.code) ? "warning" : "error"
+        let Zx = [...px.languageService.getSemanticDiagnostics(gx), ...px.languageService.getSyntacticDiagnostics(gx)];
+        return Zx = Zx.filter((xx => !(0, ox.P)(xx.start) && !(0, ox.P)(xx.length) && !Jp.has(xx.code))), xx || (Zx = Zx.filter((xx => !Qp.has(xx.code)))), Zx.map((xx => ({
+          from: xx.start,
+          to: xx.start + xx.length,
+          message: "string" === typeof xx.messageText ? xx.messageText : xx.messageText.messageText,
+          severity: Kp.has(xx.code) ? "warning" : "error"
         })))
       }
     }
 
-    function uL(bb) {
-      return Lb => {
-        const Qb = document.createElement("div");
-        Qb.className = "CodeEditorTooltip";
-        let Yb = !1;
+    function Mp(xx) {
+      return px => {
+        const gx = document.createElement("div");
+        gx.className = "CodeEditorTooltip";
+        let Zx = !1;
         return queueMicrotask((() => {
-          Yb || (rb.render((0, KL.jsx)(wb.d, {
-            text: bb
-          }), Qb), Lb.requestMeasure())
+          Zx || (Fx.render((0, Hp.jsx)(ax.e, {
+            text: xx
+          }), gx), px.requestMeasure())
         })), {
-          dom: Qb,
+          dom: gx,
           destroy() {
-            Yb = !0, queueMicrotask((() => {
-              rb.unmountComponentAtNode(Qb)
+            Zx = !0, queueMicrotask((() => {
+              Fx.unmountComponentAtNode(gx)
             }))
           }
         }
       }
     }
 
-    function cL(bb, Lb, Qb) {
-      return Yb => {
-        var Vb;
-        if (!Lb) return [];
-        const Hb = null === (Vb = Yb.selection.mk[0]) || void 0 === Vb ? void 0 : Vb.head;
-        if (void 0 === Hb) return [];
-        const Sb = bb.languageService.getSignatureHelpItems(Qb, Hb, {});
-        if (!Sb || !Sb.items.length) return [];
-        const rb = Sb.applicableSpan.start - Sb.items[0].prefixDisplayParts.map((bb => bb.text)).join("").length,
-          fb = Sb.applicableSpan.start,
-          mb = Yb.doc.lineAt(Hb),
-          Ab = mb.from,
-          Fb = Math.min(mb.to, Hb);
-        let wb, Xb;
-        return rb < Ab ? (wb = Ab, Xb = Fb) : (wb = rb, Xb = fb), [{
-          pos: wb,
-          end: Xb,
+    function Gp(xx, px, gx) {
+      return Zx => {
+        var Px;
+        if (!px) return [];
+        const Ux = null === (Px = Zx.selection.hI[0]) || void 0 === Px ? void 0 : Px.head;
+        if (void 0 === Ux) return [];
+        const bx = xx.languageService.getSignatureHelpItems(gx, Ux, {});
+        if (!bx || !bx.items.length) return [];
+        const Fx = bx.applicableSpan.start - bx.items[0].prefixDisplayParts.map((xx => xx.text)).join("").length,
+          fx = bx.applicableSpan.start,
+          zx = Zx.doc.lineAt(Ux),
+          kx = zx.from,
+          sx = Math.min(zx.to, Ux);
+        let ax, wx;
+        return Fx < kx ? (ax = kx, wx = sx) : (ax = Fx, wx = fx), [{
+          pos: ax,
+          end: wx,
           above: !1,
-          create: uL(jL(Sb.items[0], Sb.argumentIndex))
+          create: Mp(yp(bx.items[0], bx.argumentIndex))
         }]
       }
     }
 
-    function yL(bb, Lb) {
-      return (Qb, Yb, Vb) => {
-        const Hb = bb.languageService.getQuickInfoAtPosition(Lb, Yb);
-        if (!Hb) return [];
-        const Sb = Hb.textSpan.start,
-          rb = Hb.textSpan.start + Hb.textSpan.length;
-        if (Yb < Sb || Yb >= rb) return [];
-        if (Hb.kind === Tb().ScriptElementKind.memberFunctionElement || Hb.kind === Tb().ScriptElementKind.variableElement && "declare" === Hb.kindModifiers) {
-          const bb = Hb.displayParts.findIndex((bb => "space" === bb.kind)); - 1 !== bb && (Hb.displayParts = Hb.displayParts.slice(bb));
-          const Lb = {
+    function Sp(xx, px) {
+      return (gx, Zx, Px) => {
+        const Ux = xx.languageService.getQuickInfoAtPosition(px, Zx);
+        if (!Ux) return [];
+        const bx = Ux.textSpan.start,
+          Fx = Ux.textSpan.start + Ux.textSpan.length;
+        if (Zx < bx || Zx >= Fx) return [];
+        if (Ux.kind === lx().ScriptElementKind.memberFunctionElement || Ux.kind === lx().ScriptElementKind.variableElement && "declare" === Ux.kindModifiers) {
+          const xx = Ux.displayParts.findIndex((xx => "space" === xx.kind)); - 1 !== xx && (Ux.displayParts = Ux.displayParts.slice(xx));
+          const px = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            Qb = Hb.displayParts.findIndex((bb => "punctuation" === bb.kind && "(" === bb.text)); - 1 !== Qb && (Lb.prefixDisplayParts = Hb.displayParts.slice(0, Qb + 1), Hb.displayParts = Hb.displayParts.slice(Qb + 1));
-          const Yb = Hb.displayParts.findLastIndex((bb => "punctuation" === bb.kind && ")" === bb.text)); - 1 !== Yb && (Lb.suffixDisplayParts = Hb.displayParts.slice(Yb), Hb.displayParts = Hb.displayParts.slice(0, Yb));
-          let Vb = 0,
-            fb = [];
-          for (const Sb of Hb.displayParts)
-            if (pL.has(Sb.text) ? Vb++ : ML.has(Sb.text) && Vb--, "lineBreak" !== Sb.kind) {
-              if ("space" === Sb.kind) {
-                if (0 === fb.length) continue;
-                fb.push({
+            gx = Ux.displayParts.findIndex((xx => "punctuation" === xx.kind && "(" === xx.text)); - 1 !== gx && (px.prefixDisplayParts = Ux.displayParts.slice(0, gx + 1), Ux.displayParts = Ux.displayParts.slice(gx + 1));
+          const Zx = Ux.displayParts.findLastIndex((xx => "punctuation" === xx.kind && ")" === xx.text)); - 1 !== Zx && (px.suffixDisplayParts = Ux.displayParts.slice(Zx), Ux.displayParts = Ux.displayParts.slice(0, Zx));
+          let Px = 0,
+            fx = [];
+          for (const bx of Ux.displayParts)
+            if (Bp.has(bx.text) ? Px++ : ep.has(bx.text) && Px--, "lineBreak" !== bx.kind) {
+              if ("space" === bx.kind) {
+                if (0 === fx.length) continue;
+                fx.push({
                   kind: "space",
                   text: " "
                 })
-              } else fb.push(Sb);
-              0 === Vb && "," === Sb.text && (Lb.parameters.push({
-                displayParts: fb
-              }), fb = [])
-            } return fb.length > 0 && Lb.parameters.push({
-            displayParts: fb
-          }), Lb.documentation = Hb.documentation, [{
-            pos: Sb,
-            end: rb,
+              } else fx.push(bx);
+              0 === Px && "," === bx.text && (px.parameters.push({
+                displayParts: fx
+              }), fx = [])
+            } return fx.length > 0 && px.parameters.push({
+            displayParts: fx
+          }), px.documentation = Ux.documentation, [{
+            pos: bx,
+            end: Fx,
             above: !0,
-            create: uL(jL(Lb))
+            create: Mp(yp(px))
           }]
         }
-        const fb = [];
-        for (const bb of Hb.displayParts) fb.push({
-          str: bb.text,
+        const fx = [];
+        for (const xx of Ux.displayParts) fx.push({
+          str: xx.text,
           style: {
-            color: oL.text
+            color: Xp.text
           }
         });
-        if (Hb.documentation) {
-          fb.push("\n\n");
-          for (const bb of Hb.documentation) fb.push({
-            str: bb.text,
+        if (Ux.documentation) {
+          fx.push("\n\n");
+          for (const xx of Ux.documentation) fx.push({
+            str: xx.text,
             style: {
-              color: oL.docs
+              color: Xp.docs
             }
           })
         }
         return [{
-          pos: Sb,
-          end: rb,
+          pos: bx,
+          end: Fx,
           above: !0,
-          create: uL(fb)
+          create: Mp(fx)
         }]
       }
     }
-    const WL = {
+    const ip = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -812,210 +812,210 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: Tb().SemicolonPreference.Insert
+      semicolons: lx().SemicolonPreference.Insert
     };
-    const DL = Hb.g.define(),
-      UL = {
+    const rp = Ux.h.define(),
+      mp = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function ZL(bb) {
+    function Ep(xx) {
       let {
-        isLobbyCode: Lb,
-        code: Qb,
-        onChange: rb,
-        canEditCode: wb,
-        setTemporaryMessage: Gb,
-        close: Pb,
-        showTooltips: yb,
-        lightMode: Wb,
-        collabState: Ub,
-        onRemoteDocChange: Zb,
-        files: nb,
-        activePath: vb,
-        pluginName: db,
-        pluginFile: bL,
-        pluginSource: QL,
-        setActiveDocReplacer: YL,
-        showAiHints: HL,
-        canAiChangeCode: SL = wb
-      } = bb;
-      const [rL, fL] = (0, Sb.useState)(null), mL = null === Ub || void 0 === Ub ? void 0 : Ub.version, AL = null === Ub || void 0 === Ub ? void 0 : Ub.clientID, FL = (0, Sb.useRef)({
-        isLobbyCode: Lb,
-        files: nb,
-        code: Qb,
-        activePath: vb
-      }), wL = (0, Sb.useRef)(Zb);
-      wL.current = Zb;
-      const XL = (0, Sb.useRef)(null),
-        GL = (0, Sb.useRef)(Ub);
-      GL.current = Ub;
-      const TL = (0, Sb.useRef)(null),
-        aL = (0, Sb.useRef)(null),
-        lL = (0, Sb.useRef)(null),
-        NL = (0, Sb.useRef)(Pb);
-      NL.current = Pb;
-      const sL = (0, Sb.useRef)(Qb);
-      sL.current = Qb;
-      const PL = (0, Sb.useRef)(QL);
-      PL.current = QL;
-      const eL = function(bb, Lb, Qb, Yb) {
-        return Qb ? `/plugin-preview/${Qb}/${null!==Yb&&void 0!==Yb?Yb:"index.ts"}` : bb ? tL(null !== Lb && void 0 !== Lb ? Lb : Nb.g) : hL
-      }(Lb, vb, db, bL);
-      (0, Sb.useEffect)((() => {
+        isLobbyCode: px,
+        code: gx,
+        onChange: Fx,
+        canEditCode: ax,
+        setTemporaryMessage: Nx,
+        close: ox,
+        showTooltips: Sx,
+        lightMode: ux,
+        collabState: rx,
+        onRemoteDocChange: mx,
+        files: Ex,
+        activePath: jx,
+        pluginName: Ax,
+        pluginFile: xp,
+        pluginSource: gp,
+        setActiveDocReplacer: Zp,
+        showAiHints: Up,
+        canAiChangeCode: bp = ax
+      } = xx;
+      const [Fp, fp] = (0, bx.useState)(null), zp = null === rx || void 0 === rx ? void 0 : rx.version, kp = null === rx || void 0 === rx ? void 0 : rx.clientID, sp = (0, bx.useRef)({
+        isLobbyCode: px,
+        files: Ex,
+        code: gx,
+        activePath: jx
+      }), ap = (0, bx.useRef)(mx);
+      ap.current = mx;
+      const wp = (0, bx.useRef)(null),
+        Np = (0, bx.useRef)(rx);
+      Np.current = rx;
+      const lp = (0, bx.useRef)(null),
+        vp = (0, bx.useRef)(null),
+        dp = (0, bx.useRef)(null),
+        Yp = (0, bx.useRef)(ox);
+      Yp.current = ox;
+      const qp = (0, bx.useRef)(gx);
+      qp.current = gx;
+      const op = (0, bx.useRef)(gp);
+      op.current = gp;
+      const Cp = function(xx, px, gx, Zx) {
+        return gx ? `/plugin-preview/${gx}/${null!==Zx&&void 0!==Zx?Zx:"index.ts"}` : xx ? tp(null !== px && void 0 !== px ? px : Yx.f) : Wp
+      }(px, jx, Ax, xp);
+      (0, bx.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: bb,
-            files: Lb,
-            code: Qb,
-            activePath: Yb
-          } = FL.current, Vb = {
+            isLobbyCode: xx,
+            files: px,
+            code: gx,
+            activePath: Zx
+          } = sp.current, Px = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: Tb().ModuleKind.ESNext,
-            moduleResolution: Tb().ModuleResolutionKind.Bundler,
-            target: Tb().ScriptTarget.ES2015,
+            module: lx().ModuleKind.ESNext,
+            moduleResolution: lx().ModuleResolutionKind.Bundler,
+            target: lx().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(lb.f).map((bb => [bb.specifier, [bb.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(dx.f).map((xx => [xx.specifier, [xx.typesVfsPath]])))
             }
-          }, Hb = new Map, Sb = [];
-          if (bb) {
-            const bb = null !== Lb && void 0 !== Lb ? Lb : {
-              [Nb.g]: Qb || "\n"
+          }, Ux = new Map, bx = [];
+          if (xx) {
+            const xx = null !== px && void 0 !== px ? px : {
+              [Yx.f]: gx || "\n"
             };
-            for (const [Lb, Qb] of Object.entries(bb)) {
-              const bb = tL(Lb);
-              Hb.set(bb, Qb || "\n"), Sb.push(bb)
+            for (const [px, gx] of Object.entries(xx)) {
+              const xx = tp(px);
+              Ux.set(xx, gx || "\n"), bx.push(xx)
             }
-            const Vb = tL(null !== Yb && void 0 !== Yb ? Yb : Nb.g);
-            Hb.has(Vb) ? Hb.set(Vb, Qb || "\n") : (Hb.set(Vb, Qb || "\n"), Sb.push(Vb)), Hb.set("/node_modules/@bloxd/index.d.ts", Ab.default), Sb.push("/node_modules/@bloxd/index.d.ts");
-            for (const Lb of Object.values(lb.f)) {
-              Hb.set(Lb.typesVfsPath, Lb.types), Sb.push(Lb.typesVfsPath);
-              for (const [bb, Qb] of Object.entries(Lb.files)) {
-                const Yb = `/plugin-preview/${Lb.name}/${bb}`;
-                Hb.set(Yb, Qb || "\n"), Sb.push(Yb)
+            const Px = tp(null !== Zx && void 0 !== Zx ? Zx : Yx.f);
+            Ux.has(Px) ? Ux.set(Px, gx || "\n") : (Ux.set(Px, gx || "\n"), bx.push(Px)), Ux.set("/node_modules/@bloxd/index.d.ts", kx.default), bx.push("/node_modules/@bloxd/index.d.ts");
+            for (const px of Object.values(dx.f)) {
+              Ux.set(px.typesVfsPath, px.types), bx.push(px.typesVfsPath);
+              for (const [xx, gx] of Object.entries(px.files)) {
+                const Zx = `/plugin-preview/${px.name}/${xx}`;
+                Ux.set(Zx, gx || "\n"), bx.push(Zx)
               }
             }
-          } else Hb.set(hL, Qb || "\n"), Sb.push(hL);
-          Hb.set("/globals.d.ts", bb ? mb.b : fb.d), Hb.set("/lib.d.ts", Fb.e), Sb.push("/globals.d.ts", "/lib.d.ts");
-          const rb = Xb.d(Hb),
-            wb = Xb.f(rb, Sb, Tb(), Vb);
-          fL({
-            xF: wb,
-            fsMap: Hb
+          } else Ux.set(Wp, gx || "\n"), bx.push(Wp);
+          Ux.set("/globals.d.ts", xx ? zx.b : fx.d), Ux.set("/lib.d.ts", sx.d), bx.push("/globals.d.ts", "/lib.d.ts");
+          const Fx = wx.e(Ux),
+            ax = wx.h(Fx, bx, lx(), Px);
+          fp({
+            Ys: ax,
+            fsMap: Ux
           })
         }()
-      }), []), (0, Sb.useEffect)((() => {
-        var bb, Yb;
-        if (!rL || !Lb) return;
+      }), []), (0, bx.useEffect)((() => {
+        var xx, Zx;
+        if (!Fp || !px) return;
         const {
-          xF: Vb,
-          fsMap: Hb
-        } = rL;
-        if (function(bb, Lb, Qb) {
-            const Yb = new Set;
-            for (const [Vb, Hb] of Object.entries(Qb)) {
-              const Qb = tL(Vb);
-              Yb.add(Qb);
-              const Sb = Hb || "\n";
-              Lb.get(Qb) !== Sb && (Lb.set(Qb, Sb), zL(bb, Qb, Sb))
+          Ys: Px,
+          fsMap: Ux
+        } = Fp;
+        if (function(xx, px, gx) {
+            const Zx = new Set;
+            for (const [Px, Ux] of Object.entries(gx)) {
+              const gx = tp(Px);
+              Zx.add(gx);
+              const bx = Ux || "\n";
+              px.get(gx) !== bx && (px.set(gx, bx), np(xx, gx, bx))
             }
-            for (const Vb of [...Lb.keys()]) "/globals.d.ts" === Vb || "/lib.d.ts" === Vb || Vb.startsWith("/node_modules/") || Vb.startsWith("/plugin-preview/") || Yb.has(Vb) || (Lb.delete(Vb), bb.getSourceFile(Vb) && bb.deleteFile(Vb))
-          }(Vb, Hb, null !== nb && void 0 !== nb ? nb : {
-            [Nb.g]: Qb || "\n"
-          }), db) return void zL(Vb, eL, QL || "\n");
-        const Sb = null !== (bb = null === (Yb = XL.current) || void 0 === Yb ? void 0 : Yb.state.doc.toString()) && void 0 !== bb ? bb : Qb;
-        zL(Vb, eL, Sb || "\n")
-      }), [nb, vb, rL, db, QL, eL, Qb, Lb]), (0, Sb.useEffect)((() => {
-        if (!rL) return;
+            for (const Px of [...px.keys()]) "/globals.d.ts" === Px || "/lib.d.ts" === Px || Px.startsWith("/node_modules/") || Px.startsWith("/plugin-preview/") || Zx.has(Px) || (px.delete(Px), xx.getSourceFile(Px) && xx.deleteFile(Px))
+          }(Px, Ux, null !== Ex && void 0 !== Ex ? Ex : {
+            [Yx.f]: gx || "\n"
+          }), Ax) return void np(Px, Cp, gp || "\n");
+        const bx = null !== (xx = null === (Zx = wp.current) || void 0 === Zx ? void 0 : Zx.state.doc.toString()) && void 0 !== xx ? xx : gx;
+        np(Px, Cp, bx || "\n")
+      }), [Ex, jx, Fp, Ax, gp, Cp, gx, px]), (0, bx.useEffect)((() => {
+        if (!Fp) return;
         const {
-          xF: bb
-        } = rL;
-        zL(bb, eL, (db ? QL : Qb) || "\n")
-      }), [Qb, db, QL, eL, rL]), (0, Sb.useEffect)((() => () => {
-        aL.current && (aL.current(), aL.current = null)
-      }), []), (0, Sb.useEffect)((() => (YL(((bb, Lb) => {
-        if (db) return !1;
-        const Qb = XL.current,
-          Yb = GL.current,
-          Vb = Yb ? (0, sb.v)(Yb.docKey) : null;
-        if (!Qb || !Yb || TL.current !== Yb.clientID || bb !== Vb) return !1;
-        const Hb = Qb.state.doc.toString();
-        return Hb !== Lb && Qb.dispatch({
+          Ys: xx
+        } = Fp;
+        np(xx, Cp, (Ax ? gp : gx) || "\n")
+      }), [gx, Ax, gp, Cp, Fp]), (0, bx.useEffect)((() => () => {
+        vp.current && (vp.current(), vp.current = null)
+      }), []), (0, bx.useEffect)((() => (Zp(((xx, px) => {
+        if (Ax) return !1;
+        const gx = wp.current,
+          Zx = Np.current,
+          Px = Zx ? (0, qx.E)(Zx.docKey) : null;
+        if (!gx || !Zx || lp.current !== Zx.clientID || xx !== Px) return !1;
+        const Ux = gx.state.doc.toString();
+        return Ux !== px && gx.dispatch({
           changes: {
             from: 0,
-            to: Hb.length,
-            insert: Lb
+            to: Ux.length,
+            insert: px
           }
         }), !0
       })), () => {
-        XL.current = null, TL.current = null, YL(null)
-      })), [YL, db]);
-      const pL = Lb ? db ? null : null !== vb && void 0 !== vb ? vb : Nb.g : iL.e,
-        ML = LL(XL, pL);
-      VL(XL, Gb), (0, zb.d)("FormatCode", (() => {
-        if (!rL || !XL.current || db) return;
+        wp.current = null, lp.current = null, Zp(null)
+      })), [Zp, Ax]);
+      const Bp = px ? Ax ? null : null !== jx && void 0 !== jx ? jx : Yx.f : cp.d,
+        ep = pp(wp, Bp);
+      Pp(wp, Nx), (0, nx.g)("FormatCode", (() => {
+        if (!Fp || !wp.current || Ax) return;
         const {
-          xF: bb,
-          fsMap: Qb
-        } = rL, Yb = bb.getSourceFile(eL).getFullText();
-        let Vb = 0;
-        if (Lb && nb)
-          for (const [Lb, rb] of Object.entries(nb)) Lb !== (null !== vb && void 0 !== vb ? vb : Nb.g) && (Vb += rb.length);
-        const Hb = function(bb, Lb, Qb, Yb, Vb) {
-          const Hb = bb.languageService.getFormattingEditsForDocument(Yb, WL);
-          if (!Hb.length) return gb.d.error("Code is already formatted.");
-          Hb.sort(((bb, Lb) => Lb.span.start - bb.span.start));
-          let Sb = bb.getSourceFile(Yb).getFullText();
-          for (const rb of Hb) Sb = Sb.slice(0, rb.span.start) + rb.cS + Sb.slice(rb.span.start + rb.span.length);
-          return Sb !== (Qb ? (0, xb.n)(Sb, Vb) : (0, xb.m)(Sb)) ? gb.d.error("Formatting the code will go beyond the character limit.") : gb.d.value(Sb)
-        }(bb, 0, Lb, eL, Vb);
-        if (Hb.isError()) return void Gb({
-          message: Hb.asError().message,
+          Ys: xx,
+          fsMap: gx
+        } = Fp, Zx = xx.getSourceFile(Cp).getFullText();
+        let Px = 0;
+        if (px && Ex)
+          for (const [px, Fx] of Object.entries(Ex)) px !== (null !== jx && void 0 !== jx ? jx : Yx.f) && (Px += Fx.length);
+        const Ux = function(xx, px, gx, Zx, Px) {
+          const Ux = xx.languageService.getFormattingEditsForDocument(Zx, ip);
+          if (!Ux.length) return Lx.b.error("Code is already formatted.");
+          Ux.sort(((xx, px) => px.span.start - xx.span.start));
+          let bx = xx.getSourceFile(Zx).getFullText();
+          for (const Fx of Ux) bx = bx.slice(0, Fx.span.start) + Fx.ib + bx.slice(Fx.span.start + Fx.span.length);
+          return bx !== (gx ? (0, hx.p)(bx, Px) : (0, hx.l)(bx)) ? Lx.b.error("Formatting the code will go beyond the character limit.") : Lx.b.value(bx)
+        }(xx, 0, px, Cp, Px);
+        if (Ux.isError()) return void Nx({
+          message: Ux.asError().message,
           type: "warning"
         });
-        const Sb = Hb.getValue();
-        Sb && (XL.current.dispatch({
+        const bx = Ux.getValue();
+        bx && (wp.current.dispatch({
           changes: {
             from: 0,
-            to: Yb.length,
-            insert: Sb
+            to: Zx.length,
+            insert: bx
           },
           selection: {
-            anchor: Sb.length
+            anchor: bx.length
           }
-        }), zL(bb, eL, Sb), rb(Sb))
+        }), np(xx, Cp, bx), Fx(bx))
       }));
-      const oL = (0, Sb.useMemo)((() => {
-        if (!rL) return [];
+      const Xp = (0, bx.useMemo)((() => {
+        if (!Fp) return [];
         const {
-          xF: bb,
-          fsMap: Qb
-        } = rL;
-        ! function(bb, Lb, Qb, Yb) {
-          if (bb.getSourceFile(Qb)) return;
-          const Vb = Yb || "\n";
-          Lb.set(Qb, Vb), bb.createFile(Qb, Vb)
-        }(bb, Qb, eL, (db ? PL.current : sL.current) || "\n");
-        const Sb = Lb && CL(db ? null !== bL && void 0 !== bL ? bL : "index.ts" : vb),
-          rb = [(0, Vb.d)({
+          Ys: xx,
+          fsMap: gx
+        } = Fp;
+        ! function(xx, px, gx, Zx) {
+          if (xx.getSourceFile(gx)) return;
+          const Px = Zx || "\n";
+          px.set(gx, Px), xx.createFile(gx, Px)
+        }(xx, gx, Cp, (Ax ? op.current : qp.current) || "\n");
+        const bx = px && Op(Ax ? null !== xp && void 0 !== xp ? xp : "index.ts" : jx),
+          Fx = [(0, Px.b)({
             jsx: !1,
-            typescript: Sb
-          }), Hb.d.highest(Hb.b.domEventHandlers({
-            keydown: bb => "Escape" === bb.key ? (NL.current(), bb.stopPropagation(), !0) : (bb.stopPropagation(), !1)
-          })), (0, Yb.e)({
-            override: [gL(bb, eL)],
-            addToOptions: [JL]
-          }), Kb.k.fromClass(class {
-            constructor(bb) {
-              this.view = bb, this.timeout = null, this.scheduleParse()
+            typescript: bx
+          }), Ux.e.highest(Ux.b.domEventHandlers({
+            keydown: xx => "Escape" === xx.key ? (Yp.current(), xx.stopPropagation(), !0) : (xx.stopPropagation(), !1)
+          })), (0, Zx.b)({
+            override: [Lp(xx, Cp)],
+            addToOptions: [Tp]
+          }), Hx.n.fromClass(class {
+            constructor(xx) {
+              this.view = xx, this.timeout = null, this.scheduleParse()
             }
-            update(bb) {
-              (bb.docChanged || bb.viewportChanged) && this.scheduleParse()
+            update(xx) {
+              (xx.docChanged || xx.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1023,215 +1023,215 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const bb = this.view.viewport.to;
-                (0, Bb.X)(this.view.state, bb) || (0, Bb.D)(this.view, bb, hb) || this.scheduleParse()
-              }), tb))
+                const xx = this.view.viewport.to;
+                (0, Kx.eb)(this.view.state, xx) || (0, Kx.O)(this.view, xx, Wx) || this.scheduleParse()
+              }), tx))
             }
-          }), ...Rb, Hb.b.lineWrapping, Hb.i.define({
-            create: cL(bb, yb, eL),
-            update(Lb, Qb) {
-              const Yb = Qb.effects.some((bb => bb.is(DL)));
-              return Qb.docChanged || Qb.selection || Yb ? (zL(bb, eL, Qb.state.doc.toString()), cL(bb, yb, eL)(Qb.state)) : Lb
+          }), ...Rx, Ux.b.lineWrapping, Ux.i.define({
+            create: Gp(xx, Sx, Cp),
+            update(px, gx) {
+              const Zx = gx.effects.some((xx => xx.is(rp)));
+              return gx.docChanged || gx.selection || Zx ? (np(xx, Cp, gx.state.doc.toString()), Gp(xx, Sx, Cp)(gx.state)) : px
             },
-            provide: bb => Hb.s.computeN([bb], (Lb => Lb.field(bb)))
-          }), (0, Hb.o)(yL(bb, eL)), (0, ib.g)(qL(Lb, bb, eL)), Hb.l.fromClass(class {
-            constructor(bb) {
-              this.view = bb, this.searchPanel = null
+            provide: xx => Ux.p.computeN([xx], (px => px.field(xx)))
+          }), (0, Ux.o)(Sp(xx, Cp)), (0, cx.g)(Vp(px, xx, Cp)), Ux.j.fromClass(class {
+            constructor(xx) {
+              this.view = xx, this.searchPanel = null
             }
-            update(bb) {
-              const Lb = bb.view.dom.querySelector(".cm-search");
-              if (Lb !== this.searchPanel) {
-                if (this.searchPanel = Lb, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (bb => {
-                  "Escape" === bb.key && (0, kb.d)(this.view), bb.stopPropagation()
+            update(xx) {
+              const px = xx.view.dom.querySelector(".cm-search");
+              if (px !== this.searchPanel) {
+                if (this.searchPanel = px, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (xx => {
+                  "Escape" === xx.key && (0, Ix.e)(this.view), xx.stopPropagation()
                 }))
               }
             }
           })];
-        HL && !db && rb.push(xL(Lb ? null !== vb && void 0 !== vb ? vb : Nb.g : iL.e, SL));
-        const fb = GL.current;
-        if (fb && !db) {
-          rb.push(... function(bb, Lb, Qb, Yb, Vb) {
-            let Hb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const Sb = (0, sb.v)(Qb),
-              rb = Kb.k.fromClass(class {
-                constructor(bb) {
-                  this.view = bb, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = ob.i.subscribe("codeCollab", (bb => {
-                    bb.docKey === Sb && bb.type === sb.d.Updates && (bb.updates ? this.applyUpdates(bb.updates) : this.pull())
+        Up && !Ax && Fx.push(hp(px ? null !== jx && void 0 !== jx ? jx : Yx.f : cp.d, bp));
+        const fx = Np.current;
+        if (fx && !Ax) {
+          Fx.push(... function(xx, px, gx, Zx, Px) {
+            let Ux = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const bx = (0, qx.E)(gx),
+              Fx = Hx.n.fromClass(class {
+                constructor(xx) {
+                  this.view = xx, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = Xx.m.subscribe("codeCollab", (xx => {
+                    xx.docKey === bx && xx.type === qx.h.Updates && (xx.updates ? this.applyUpdates(xx.updates) : this.pull())
                   })), this.pull()
                 }
-                applyUpdates(bb) {
-                  const Lb = JSON.parse(bb).map((bb => ({
-                    clientID: bb.clientID,
-                    changes: eb.ChangeSet.fromJSON(bb.changes)
+                applyUpdates(xx) {
+                  const px = JSON.parse(xx).map((xx => ({
+                    clientID: xx.clientID,
+                    changes: Cx.ChangeSet.fromJSON(xx.changes)
                   })));
-                  Lb.length > 0 && (this.view.dispatch((0, Jb.h)(this.view.state, Lb)), Vb && Vb(this.view.state.doc.toString())), this.clearPushState(), this.push()
+                  px.length > 0 && (this.view.dispatch((0, Tx.i)(this.view.state, px)), Px && Px(this.view.state.doc.toString())), this.clearPushState(), this.push()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(bb) {
-                  Hb && (bb.docChanged && this.push(), this.sendCursor())
+                update(xx) {
+                  Ux && (xx.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const bb = (0, Jb.j)(this.view.state);
-                  if (this.pushing || !bb.length) return;
-                  const Lb = Date.now() - this.lastPushTime;
-                  if (Lb < Ob) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const xx = (0, Tx.m)(this.view.state);
+                  if (this.pushing || !xx.length) return;
+                  const px = Date.now() - this.lastPushTime;
+                  if (px < Qx) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), Ob - Lb)));
+                  }), Qx - px)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), Ib);
-                  const Qb = (0, Jb.d)(this.view.state),
-                    Vb = bb.map((bb => ({
-                      clientID: bb.clientID,
-                      changes: bb.changes.toJSON()
+                  }), Dx);
+                  const gx = (0, Tx.f)(this.view.state),
+                    Px = xx.map((xx => ({
+                      clientID: xx.clientID,
+                      changes: xx.changes.toJSON()
                     }))),
-                    Hb = JSON.stringify(Vb);
-                  Hb.length <= sb.f ? pb.gameBridge.send("sendCodeCollab", {
-                    XL: sb.b.Push,
-                    GL: Sb,
-                    TL: Qb,
-                    aL: Hb
-                  }) : (0, jb.postJsonWithMetricsCookiesAndJsonResponse)(`${Yb.gsUrl}/code/collab-push`, Mb.t["collab-push"].toBuffer({
-                    gameNameWithVariation: Yb.gameNameWithVariation,
-                    lobbyName: Yb.lobbyName,
-                    docKey: Sb,
-                    version: Qb,
-                    updates: Hb
+                    Ux = JSON.stringify(Px);
+                  Ux.length <= qx.l ? Bx.gameBridge.send("sendCodeCollab", {
+                    Yp: qx.e.Push,
+                    qp: bx,
+                    hp: gx,
+                    Tp: Ux
+                  }) : (0, yx.postJsonWithMetricsCookiesAndJsonResponse)(`${Zx.gsUrl}/code/collab-push`, ex.p["collab-push"].toBuffer({
+                    gameNameWithVariation: Zx.gameNameWithVariation,
+                    lobbyName: Zx.lobbyName,
+                    docKey: bx,
+                    version: gx,
+                    updates: Ux
                   }), {
                     retries: 0
-                  }).catch((bb => {
-                    console.error("[CodeCollab] HTTP push failed", bb)
+                  }).catch((xx => {
+                    console.error("[CodeCollab] HTTP push failed", xx)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const bb = (0, Jb.d)(this.view.state);
-                  (0, jb.postJsonWithMetricsCookiesAndJsonResponse)(`${Yb.gsUrl}/code/collab-pull`, Mb.t["collab-pull"].toBuffer({
-                    gameNameWithVariation: Yb.gameNameWithVariation,
-                    lobbyName: Yb.lobbyName,
-                    docKey: Sb,
-                    fromVersion: bb
+                  const xx = (0, Tx.f)(this.view.state);
+                  (0, yx.postJsonWithMetricsCookiesAndJsonResponse)(`${Zx.gsUrl}/code/collab-pull`, ex.p["collab-pull"].toBuffer({
+                    gameNameWithVariation: Zx.gameNameWithVariation,
+                    lobbyName: Zx.lobbyName,
+                    docKey: bx,
+                    fromVersion: xx
                   }), {
                     retries: 1
-                  }).then((bb => {
-                    this.destroyed || (bb.fullDoc ? ob.i.YF("codeCollabRejoin", {
-                      docKey: Sb,
-                      doc: bb.fullDoc,
-                      version: bb.version
-                    }) : this.applyUpdates(bb.updates))
-                  })).catch((bb => {
-                    console.error("[CodeCollab] Pull failed", bb)
+                  }).then((xx => {
+                    this.destroyed || (xx.fullDoc ? Xx.m.Ak("codeCollabRejoin", {
+                      docKey: bx,
+                      doc: xx.fullDoc,
+                      version: xx.version
+                    }) : this.applyUpdates(xx.updates))
+                  })).catch((xx => {
+                    console.error("[CodeCollab] Pull failed", xx)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const bb = Date.now();
-                  if (bb - this.lastCursorSent < Eb) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const xx = Date.now();
+                  if (xx - this.lastCursorSent < Jx) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), Eb)));
-                  this.lastCursorSent = bb;
-                  const Lb = this.view.state.selection.main;
-                  pb.gameBridge.send("sendCodeCollab", {
-                    XL: sb.b.Cursor,
-                    GL: Sb,
-                    xL: Lb.anchor,
-                    zL: Lb.head
+                  }), Jx)));
+                  this.lastCursorSent = xx;
+                  const px = this.view.state.selection.main;
+                  Bx.gameBridge.send("sendCodeCollab", {
+                    Yp: qx.e.Cursor,
+                    qp: bx,
+                    ep: px.anchor,
+                    Xp: px.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, ob.i.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, Xx.m.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, Jb.b)({
-              startVersion: bb,
-              clientID: Lb
-            }), rb]
-          }(mL, AL, fb.docKey, fb.httpConfig, (bb => {
-            var Lb;
-            null === (Lb = wL.current) || void 0 === Lb || Lb.call(wL, bb)
-          }), wb));
-          const bb = function(bb, Lb) {
-            const Qb = (0, sb.v)(bb);
+            return [(0, Tx.b)({
+              startVersion: xx,
+              clientID: px
+            }), Fx]
+          }(zp, kp, fx.docKey, fx.httpConfig, (xx => {
+            var px;
+            null === (px = ap.current) || void 0 === px || px.call(ap, xx)
+          }), ax));
+          const xx = function(xx, px) {
+            const gx = (0, qx.E)(xx);
             return {
-              extensions: [Db],
-              connect(bb) {
-                if (Lb) {
-                  const Qb = Lb.map((bb => qb.of({
-                    playerId: bb.playerId,
-                    playerName: bb.playerName,
-                    colour: bb.colour,
-                    anchor: bb.anchor,
-                    head: bb.head,
+              extensions: [ix],
+              connect(xx) {
+                if (px) {
+                  const gx = px.map((xx => Vx.of({
+                    playerId: xx.playerId,
+                    playerName: xx.playerName,
+                    colour: xx.colour,
+                    anchor: xx.anchor,
+                    head: xx.head,
                     lastMoved: Date.now()
                   })));
-                  Qb.length > 0 && bb.dispatch({
-                    effects: Qb
+                  gx.length > 0 && xx.dispatch({
+                    effects: gx
                   })
                 }
-                const Yb = ob.i.subscribe("codeCollab", (Lb => {
-                    if (Lb.docKey === Qb)
-                      if (Lb.type === sb.d.RemoteCursor) bb.dispatch({
-                        effects: qb.of({
-                          playerId: Lb.playerId,
-                          playerName: Lb.playerName,
-                          colour: Lb.colour,
-                          anchor: Lb.anchor,
-                          head: Lb.head,
+                const Zx = Xx.m.subscribe("codeCollab", (px => {
+                    if (px.docKey === gx)
+                      if (px.type === qx.h.RemoteCursor) xx.dispatch({
+                        effects: Vx.of({
+                          playerId: px.playerId,
+                          playerName: px.playerName,
+                          colour: px.colour,
+                          anchor: px.anchor,
+                          head: px.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (Lb.type === sb.d.Presence) {
-                      const Qb = JSON.parse(Lb.peers),
-                        Yb = new Set(Qb.map((bb => bb.playerId))),
-                        Vb = bb.state.field(Db),
-                        Hb = [];
-                      for (const [bb] of Vb.cursors) Yb.has(bb) || Hb.push(ub.of(bb));
-                      Hb.length > 0 && bb.dispatch({
-                        effects: Hb
+                      else if (px.type === qx.h.Presence) {
+                      const gx = JSON.parse(px.peers),
+                        Zx = new Set(gx.map((xx => xx.playerId))),
+                        Px = xx.state.field(ix),
+                        Ux = [];
+                      for (const [xx] of Px.cursors) Zx.has(xx) || Ux.push(Mx.of(xx));
+                      Ux.length > 0 && xx.dispatch({
+                        effects: Ux
                       })
                     }
                   })),
-                  Vb = setInterval((() => {
-                    bb.dom.isConnected ? bb.dispatch({
-                      effects: cb.of(Date.now())
-                    }) : clearInterval(Vb)
-                  }), Cb);
+                  Px = setInterval((() => {
+                    xx.dom.isConnected ? xx.dispatch({
+                      effects: Gx.of(Date.now())
+                    }) : clearInterval(Px)
+                  }), Ox);
                 return () => {
-                  ob.i.unsubscribe(Yb), clearInterval(Vb)
+                  Xx.m.unsubscribe(Zx), clearInterval(Px)
                 }
               }
             }
-          }(fb.docKey, fb.existingCursors);
-          rb.push(...bb.extensions), lL.current = bb.connect
-        } else lL.current = null;
-        return rb
-      }), [Lb, rL, yb, mL, AL, eL, vb, db, bL, wb, HL, SL]);
-      if (!rL || !Ub && !db) return (0, KL.jsx)("div", {
+          }(fx.docKey, fx.existingCursors);
+          Fx.push(...xx.extensions), dp.current = xx.connect
+        } else dp.current = null;
+        return Fx
+      }), [px, Fp, Sx, zp, kp, Cp, jx, Ax, xp, ax, Up, bp]);
+      if (!Fp || !rx && !Ax) return (0, Hp.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, KL.jsx)(ab.c, {})
+        children: (0, Hp.jsx)(vx.e, {})
       });
-      const jL = db ? `plugin-${db}-${null!==bL&&void 0!==bL?bL:"index.ts"}` : Ub ? `collab-${Ub.clientID}` : `local-${Lb}`;
-      return (0, KL.jsx)(Hb.m, {
-        value: db ? null !== QL && void 0 !== QL ? QL : "" : Qb,
-        onChange: rb,
-        extensions: oL,
+      const yp = Ax ? `plugin-${Ax}-${null!==xp&&void 0!==xp?xp:"index.ts"}` : rx ? `collab-${rx.clientID}` : `local-${px}`;
+      return (0, Hp.jsx)(Ux.m, {
+        value: Ax ? null !== gp && void 0 !== gp ? gp : "" : gx,
+        onChange: Fx,
+        extensions: Xp,
         className: "CodeEditorContent",
-        theme: Wb ? kL : "dark",
-        editable: wb && !db,
-        basicSetup: UL,
-        onCreateEditor: bb => {
-          var Lb;
-          XL.current = bb, TL.current = null !== (Lb = null === Ub || void 0 === Ub ? void 0 : Ub.clientID) && void 0 !== Lb ? Lb : null, ML(bb), aL.current && aL.current(), lL.current && (aL.current = lL.current(bb))
+        theme: ux ? Ip : "dark",
+        editable: ax && !Ax,
+        basicSetup: mp,
+        onCreateEditor: xx => {
+          var px;
+          wp.current = xx, lp.current = null !== (px = null === rx || void 0 === rx ? void 0 : rx.clientID) && void 0 !== px ? px : null, ep(xx), vp.current && vp.current(), dp.current && (vp.current = dp.current(xx))
         }
-      }, jL)
+      }, yp)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,25 +1,25 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  6713: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => rb,
-      f: () => fb,
-      i: () => wb,
-      k: () => Sb,
-      l: () => Xb,
-      o: () => Gb
+  6710: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      f: () => fx,
+      g: () => ax,
+      h: () => bx,
+      i: () => wx,
+      m: () => Nx
     });
-    var Yb = Qb(1676),
-      Vb = Qb(6720);
-    const Hb = "skyblock_hub";
+    var Zx = gx(1626),
+      Px = gx(6714);
+    const Ux = "skyblock_hub";
 
-    function Sb() {
-      var bb;
-      const Lb = (0, Yb.e)();
-      return Lb.gameNameWithVariation !== Hb || null === Lb.websocketUrl ? null : `${Lb.websocketUrl} ${null!==(bb=Lb.lobbyName)&&void 0!==bb?bb:""}`
+    function bx() {
+      var xx;
+      const px = (0, Zx.c)();
+      return px.gameNameWithVariation !== Ux || null === px.websocketUrl ? null : `${px.websocketUrl} ${null!==(xx=px.lobbyName)&&void 0!==xx?xx:""}`
     }
-    const rb = new Map([
+    const Fx = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      fb = "other",
-      mb = new Map;
-    let Ab = null,
-      Fb = new Map;
+      fx = "other",
+      zx = new Map;
+    let kx = null,
+      sx = new Map;
 
-    function wb() {
-      mb.clear(), Ab = null
+    function ax() {
+      zx.clear(), kx = null
     }
 
-    function Xb(bb, Lb, Qb, Yb) {
-      var Hb, wb;
-      const Xb = Sb();
-      if (null === Xb) return;
-      Xb !== Ab && (mb.clear(), Ab = Xb);
-      const Gb = (0, Vb.j)(bb, {}),
-        Tb = "string" === typeof Gb.opts ? Gb.opts : null,
-        kb = "string" === typeof Gb.top ? Gb.top : null,
-        ib = JSON.stringify(null !== (Hb = Gb.around) && void 0 !== Hb ? Hb : null),
-        ab = function(bb) {
-          var Lb;
-          const Qb = null === (Lb = (0, Vb.j)(bb, null)) || void 0 === Lb ? void 0 : Lb.leaderboard;
-          return "string" === typeof Qb ? Qb : ""
-        }(Tb),
-        lb = null !== (wb = rb.get(ab)) && void 0 !== wb ? wb : fb;
-      let Nb = Fb.get(lb);
-      void 0 === Nb && (Nb = {
+    function wx(xx, px, gx, Zx) {
+      var Ux, ax;
+      const wx = bx();
+      if (null === wx) return;
+      wx !== kx && (zx.clear(), kx = wx);
+      const Nx = (0, Px.i)(xx, {}),
+        lx = "string" === typeof Nx.opts ? Nx.opts : null,
+        Ix = "string" === typeof Nx.top ? Nx.top : null,
+        cx = JSON.stringify(null !== (Ux = Nx.around) && void 0 !== Ux ? Ux : null),
+        vx = function(xx) {
+          var px;
+          const gx = null === (px = (0, Px.i)(xx, null)) || void 0 === px ? void 0 : px.leaderboard;
+          return "string" === typeof gx ? gx : ""
+        }(lx),
+        dx = null !== (ax = Fx.get(vx)) && void 0 !== ax ? ax : fx;
+      let Yx = sx.get(dx);
+      void 0 === Yx && (Yx = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,58 +61,58 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, Fb.set(lb, Nb)), Nb.rasters++, Nb.pixels += Lb * Qb, Nb.ms += Yb;
-      const sb = mb.get(ab);
-      void 0 === sb ? Nb.first++ : sb.text === bb ? Nb.same++ : sb.top !== kb ? Nb.top++ : sb.around !== ib ? Nb.around++ : Nb.opts++, mb.set(ab, {
-        text: bb,
-        top: kb,
-        around: ib
+      }, sx.set(dx, Yx)), Yx.rasters++, Yx.pixels += px * gx, Yx.ms += Zx;
+      const qx = zx.get(vx);
+      void 0 === qx ? Yx.first++ : qx.text === xx ? Yx.same++ : qx.top !== Ix ? Yx.top++ : qx.around !== cx ? Yx.around++ : Yx.opts++, zx.set(vx, {
+        text: xx,
+        top: Ix,
+        around: cx
       })
     }
 
-    function Gb() {
-      const bb = Fb;
-      return Fb = new Map, bb
+    function Nx() {
+      const xx = sx;
+      return sx = new Map, xx
     }
   },
-  39189: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Yb
+  39289: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Zx
     });
-    const Yb = {
+    const Zx = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  39195: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => cb,
-      h: () => ob,
-      j: () => Eb
+  39293: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Gx,
+      f: () => Xx,
+      j: () => Jx
     });
-    var Yb = Qb(39284),
-      Vb = Qb(6713),
-      Hb = Qb(4419),
-      Sb = Qb(39200),
-      rb = Qb(39202),
-      fb = Qb(39208);
+    var Zx = gx(39382),
+      Px = gx(6710),
+      Ux = gx(4468),
+      bx = gx(39295),
+      Fx = gx(39298),
+      fx = gx(39307);
 
-    function mb(bb, Lb, Qb) {
-      const Yb = "object" === typeof bb && null !== bb ? bb : {},
-        Vb = function(bb, Lb, Qb) {
-          if (!Array.isArray(bb) || 0 === bb.length) return [];
-          const Yb = [{
+    function zx(xx, px, gx) {
+      const Zx = "object" === typeof xx && null !== xx ? xx : {},
+        Px = function(xx, px, gx) {
+          if (!Array.isArray(xx) || 0 === xx.length) return [];
+          const Zx = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const Hb of (0, fb.l)(bb, fb.e.DEFAULT_FONT_SIZE, Qb)) {
-            if ("text" !== Hb.kind) {
-              Yb[Yb.length - 1].items.push({
-                content: Hb,
+          for (const Ux of (0, fx.g)(xx, fx.e.DEFAULT_FONT_SIZE, gx)) {
+            if ("text" !== Ux.kind) {
+              Zx[Zx.length - 1].items.push({
+                content: Ux,
                 chars: 1,
                 size: {
                   x: 0,
@@ -121,20 +121,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === Hb.text.length) continue;
-            const bb = Yb[Yb.length - 1].items.reduce(((bb, Lb) => bb + ("text" === Lb.content.kind ? (0, rb.e)(Lb.content.text) : Lb.chars)), 0);
-            (0, rb.i)(Hb.text, bb).forEach(((bb, Lb) => {
-              Lb > 0 && Yb.push({
+            if (0 === Ux.text.length) continue;
+            const xx = Zx[Zx.length - 1].items.reduce(((xx, px) => xx + ("text" === px.content.kind ? (0, Fx.e)(px.content.text) : px.chars)), 0);
+            (0, Fx.f)(Ux.text, xx).forEach(((xx, px) => {
+              px > 0 && Zx.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), bb.length > 0 && Yb[Yb.length - 1].items.push({
+              }), xx.length > 0 && Zx[Zx.length - 1].items.push({
                 content: {
-                  ...Hb,
-                  text: bb
+                  ...Ux,
+                  text: xx
                 },
-                chars: bb.length,
+                chars: xx.length,
                 size: {
                   x: 0,
                   width: 0
@@ -142,274 +142,274 @@ export const modules = {
               })
             }))
           }
-          let Vb = fb.e.VERTICAL_PADDING / 2;
-          for (const Hb of Yb) {
-            if (0 === Hb.items.length) continue;
+          let Px = fx.e.VERTICAL_PADDING / 2;
+          for (const Ux of Zx) {
+            if (0 === Ux.items.length) continue;
             const {
-              width: bb,
-              height: Yb,
-              sizes: Sb
-            } = (0, fb.i)(Hb.items.map((bb => bb.content)), Lb, Qb);
-            Hb.items.forEach(((bb, Lb) => {
-              bb.size = Sb[Lb]
-            })), Hb.width = bb, Hb.height = Yb, Hb.y = Vb, Vb += Yb + fb.e.LINE_SPACING
+              width: xx,
+              height: Zx,
+              sizes: bx
+            } = (0, fx.f)(Ux.items.map((xx => xx.content)), px, gx);
+            Ux.items.forEach(((xx, px) => {
+              xx.size = bx[px]
+            })), Ux.width = xx, Ux.height = Zx, Ux.y = Px, Px += Zx + fx.e.LINE_SPACING
           }
-          return Yb
-        }(Yb.content, Lb, Qb);
-      let Hb = 0,
-        Sb = fb.e.VERTICAL_PADDING,
-        mb = 0;
-      for (const rb of Vb) {
-        Hb = Math.max(Hb, rb.width + 2 * fb.e.HORIZONTAL_PADDING), Sb += rb.height + fb.e.LINE_SPACING;
-        for (const bb of rb.items) mb += bb.chars
+          return Zx
+        }(Zx.content, px, gx);
+      let Ux = 0,
+        bx = fx.e.VERTICAL_PADDING,
+        zx = 0;
+      for (const Fx of Px) {
+        Ux = Math.max(Ux, Fx.width + 2 * fx.e.HORIZONTAL_PADDING), bx += Fx.height + fx.e.LINE_SPACING;
+        for (const xx of Fx.items) zx += xx.chars
       }
-      const Ab = "string" === typeof Yb.backgroundColor ? Yb.backgroundColor : "#22283b";
+      const kx = "string" === typeof Zx.backgroundColor ? Zx.backgroundColor : "#22283b";
       return {
-        width: Hb,
-        height: Sb,
-        chars: mb,
-        draw: (bb, Lb) => {
-          const Yb = [];
-          if (bb.fillStyle = Ab, bb.fillRect(0, 0, Hb, Sb), null === Lb)
-            for (const Hb of Vb) Hb.items.length > 0 && (0, fb.u)(Hb.items.map((bb => bb.content)), 0, Hb.y, Hb.height, bb, Qb, Yb);
+        width: Ux,
+        height: bx,
+        chars: zx,
+        draw: (xx, px) => {
+          const Zx = [];
+          if (xx.fillStyle = kx, xx.fillRect(0, 0, Ux, bx), null === px)
+            for (const Ux of Px) Ux.items.length > 0 && (0, fx.l)(Ux.items.map((xx => xx.content)), 0, Ux.y, Ux.height, xx, gx, Zx);
           else {
-            let Hb = 0;
-            for (const Sb of Vb)
-              for (const Vb of Sb.items) {
-                if (Hb >= Lb) break;
-                const rb = "text" === Vb.content.kind ? {
-                  ...Vb.content,
-                  text: Vb.content.text.substring(0, Lb - Hb)
-                } : Vb.content;
-                (0, fb.q)(rb, Vb.size.x, Sb.y, Sb.height, bb, Qb, Yb, Vb.size.width), Hb += Vb.chars
+            let Ux = 0;
+            for (const bx of Px)
+              for (const Px of bx.items) {
+                if (Ux >= px) break;
+                const Fx = "text" === Px.content.kind ? {
+                  ...Px.content,
+                  text: Px.content.text.substring(0, px - Ux)
+                } : Px.content;
+                (0, fx.k)(Fx, Px.size.x, bx.y, bx.height, xx, gx, Zx, Px.size.width), Ux += Px.chars
               }
-          }(0, fb.o)(Yb, bb)
+          }(0, fx.j)(Zx, xx)
         }
       }
     }
-    var Ab = Qb(39215),
-      Fb = Qb(39276);
-    const wb = 256,
-      Xb = 1024,
-      Gb = {
+    var kx = gx(39322),
+      sx = gx(39379);
+    const ax = 256,
+      wx = 1024,
+      Nx = {
         width: 1,
         height: 7 / 8
       };
-    var Tb = Qb(6720);
-    const kb = {
+    var lx = gx(6714);
+    const Ix = {
       leaderboard: ""
     };
-    var ib = Qb(39291),
-      ab = Qb(39189);
-    const lb = 2048,
-      Nb = 256,
-      sb = 10,
-      xb = 4,
-      zb = 65536,
-      Pb = new TextDecoder;
-    let gb = ib.t,
-      Jb = -1;
-    const eb = new Map,
-      Kb = new Map;
-    let pb = 0;
-    const Mb = new TextEncoder;
+    var cx = gx(39391),
+      vx = gx(39289);
+    const dx = 2048,
+      Yx = 256,
+      qx = 10,
+      hx = 4,
+      nx = 65536,
+      ox = new TextDecoder;
+    let Lx = cx.r,
+      Tx = -1;
+    const Cx = new Map,
+      Hx = new Map;
+    let Bx = 0;
+    const ex = new TextEncoder;
 
-    function ob(bb, Lb) {
-      const Qb = Mb.encode(JSON.stringify(Lb)),
-        Yb = new Uint8Array(Qb.length + 1);
-      return Yb[0] = bb, Yb.set(Qb, 1), Yb
+    function Xx(xx, px) {
+      const gx = ex.encode(JSON.stringify(px)),
+        Zx = new Uint8Array(gx.length + 1);
+      return Zx[0] = xx, Zx.set(gx, 1), Zx
     }
-    const jb = {
+    const yx = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        CS: null,
+        Gb: null,
         hideNameSeed: null
       },
-      Ib = [ob(ab.b.Nametag, jb), ob(ab.b.Nametag, {
-        ...jb,
+      Dx = [Xx(vx.d.Nametag, yx), Xx(vx.d.Nametag, {
+        ...yx,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), ob(ab.b.MultilineText, {
+      }), Xx(vx.d.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...Yb.e.map(((bb, Lb) => ob(ab.b.Board, {
+      }), ...Zx.b.map(((xx, px) => Xx(vx.d.Board, {
         shared: {
           text: "Ag",
-          textSize: Lb
+          textSize: px
         },
         w: 0,
         h: 0
       })))];
 
-    function Eb(bb) {
-      ib.n.load().then((() => {
-        if (bb()) return;
-        const Lb = (0, Sb.d)(1, 1, {
+    function Jx(xx) {
+      cx.l.load().then((() => {
+        if (xx()) return;
+        const px = (0, bx.h)(1, 1, {
           willReadFrequently: !0
         });
-        var Qb;
-        Lb && (Qb = Lb.canvas, Ib.map((bb => cb(bb, Qb))))
+        var gx;
+        px && (gx = px.canvas, Dx.map((xx => Gx(xx, gx))))
       }))
     }
-    let Ob = ib.A;
+    let Qx = cx.u;
 
-    function Bb() {
-      eb.clear(), Kb.clear()
+    function Kx() {
+      Cx.clear(), Hx.clear()
     }
 
-    function hb(bb, Lb) {
-      const Qb = bb.get(Lb);
-      return void 0 !== Qb && (bb.delete(Lb), bb.set(Lb, Qb)), Qb
+    function Wx(xx, px) {
+      const gx = xx.get(px);
+      return void 0 !== gx && (xx.delete(px), xx.set(px, gx)), gx
     }
 
-    function tb(bb, Lb, Qb) {
-      bb.set(Lb, Qb), bb.size > Nb && bb.delete(bb.keys().next().value)
+    function tx(xx, px, gx) {
+      xx.set(px, gx), xx.size > Yx && xx.delete(xx.keys().next().value)
     }
 
-    function Cb(bb, Lb, Qb) {
-      if (bb === ab.b.Nametag) {
-        let bb = hb(eb, Lb);
-        return void 0 === bb && (bb = (0, Ab.b)(JSON.parse(Lb), Qb, gb), tb(eb, Lb, bb)), bb
+    function Ox(xx, px, gx) {
+      if (xx === vx.d.Nametag) {
+        let xx = Wx(Cx, px);
+        return void 0 === xx && (xx = (0, kx.c)(JSON.parse(px), gx, Lx), tx(Cx, px, xx)), xx
       }
-      if (bb === ab.b.MultilineText) {
-        var Vb;
-        const bb = JSON.parse(Lb),
-          Yb = JSON.stringify(null !== (Vb = bb.box) && void 0 !== Vb ? Vb : null),
-          Hb = "number" === typeof bb.shown ? bb.shown : null;
-        let Sb = hb(Kb, Yb);
-        void 0 === Sb && (Sb = mb(bb.box, Qb, gb), tb(Kb, Yb, Sb));
-        const rb = null === Hb ? null : Math.min(Math.max(0, Math.floor(Hb)), Sb.chars),
-          fb = Sb;
+      if (xx === vx.d.MultilineText) {
+        var Px;
+        const xx = JSON.parse(px),
+          Zx = JSON.stringify(null !== (Px = xx.box) && void 0 !== Px ? Px : null),
+          Ux = "number" === typeof xx.shown ? xx.shown : null;
+        let bx = Wx(Hx, Zx);
+        void 0 === bx && (bx = zx(xx.box, gx, Lx), tx(Hx, Zx, bx));
+        const Fx = null === Ux ? null : Math.min(Math.max(0, Math.floor(Ux)), bx.chars),
+          fx = bx;
         return {
-          width: fb.width,
-          height: fb.height,
-          draw: bb => {
-            fb.draw(bb, rb)
+          width: fx.width,
+          height: fx.height,
+          draw: xx => {
+            fx.draw(xx, Fx)
           }
         }
       }
-      if (bb === ab.b.Board) return function(bb, Lb) {
-        var Qb;
-        if (!Lb.canSeePlayerWrittenText) return null;
+      if (xx === vx.d.Board) return function(xx, px) {
+        var gx;
+        if (!px.canSeePlayerWrittenText) return null;
         const {
-          shared: Vb,
-          w: Hb = 0,
-          h: Sb = 0
-        } = bb, rb = !Hb;
-        let fb;
-        if (rb) {
-          var mb, Ab;
-          fb = null !== (mb = null === Vb || void 0 === Vb || null === (Ab = Vb.text) || void 0 === Ab ? void 0 : Ab.toString()) && void 0 !== mb ? mb : ""
+          shared: Px,
+          w: Ux = 0,
+          h: bx = 0
+        } = xx, Fx = !Ux;
+        let fx;
+        if (Fx) {
+          var zx, kx;
+          fx = null !== (zx = null === Px || void 0 === Px || null === (kx = Px.text) || void 0 === kx ? void 0 : kx.toString()) && void 0 !== zx ? zx : ""
         } else {
-          if ("string" !== typeof(null === Vb || void 0 === Vb ? void 0 : Vb.text)) return null;
-          fb = Vb.text
+          if ("string" !== typeof(null === Px || void 0 === Px ? void 0 : Px.text)) return null;
+          fx = Px.text
         }
-        if ("" === fb.trim()) return null;
-        const Tb = null !== (Qb = null === Vb || void 0 === Vb ? void 0 : Vb.textSize) && void 0 !== Qb ? Qb : 0,
-          kb = Yb.e[Tb].ingameFontSize;
-        let ib = Gb,
-          ab = wb;
-        rb || (fb = (0, Yb.p)(fb, Tb, Hb, Sb), ib = (0, Yb.x)(Hb, Sb), ab = Math.min(wb, Xb / Math.max(ib.width, ib.height)));
-        const lb = Math.round(ab * ib.width),
-          Nb = Math.round(ab * ib.height),
-          sb = ab / wb;
+        if ("" === fx.trim()) return null;
+        const lx = null !== (gx = null === Px || void 0 === Px ? void 0 : Px.textSize) && void 0 !== gx ? gx : 0,
+          Ix = Zx.b[lx].ingameFontSize;
+        let cx = Nx,
+          vx = ax;
+        Fx || (fx = (0, Zx.s)(fx, lx, Ux, bx), cx = (0, Zx.B)(Ux, bx), vx = Math.min(ax, wx / Math.max(cx.width, cx.height)));
+        const dx = Math.round(vx * cx.width),
+          Yx = Math.round(vx * cx.height),
+          qx = vx / ax;
         return {
-          width: lb,
-          height: Nb,
-          draw: bb => {
-            Fb.d.fontSize = kb * sb, Fb.d.fontWeight = "bold", Fb.d.font = "'Jetbrains Mono', monospace", Fb.d.drawText(bb, fb, 0, (-10 - 7 * Tb) * sb, lb, Nb)
+          width: dx,
+          height: Yx,
+          draw: xx => {
+            sx.e.fontSize = Ix * qx, sx.e.fontWeight = "bold", sx.e.font = "'Jetbrains Mono', monospace", sx.e.drawText(xx, fx, 0, (-10 - 7 * lx) * qx, dx, Yx)
           }
         }
-      }(JSON.parse(Lb), gb);
-      if (bb === ab.b.Leaderboard) return function(bb, Lb, Qb) {
-        var Yb;
-        const Vb = (0, Tb.j)(bb.opts, kb),
-          Hb = (0, Tb.e)(Vb, Qb),
-          Sb = {
-            top: (0, Tb.i)(Vb, (0, Tb.l)(bb.top)),
-            around: null !== (Yb = bb.around) && void 0 !== Yb ? Yb : null,
-            showPlayerText: Lb.canSeePlayerWrittenText,
-            localPlayerDbId: Lb.localPlayerDbId
+      }(JSON.parse(px), Lx);
+      if (xx === vx.d.Leaderboard) return function(xx, px, gx) {
+        var Zx;
+        const Px = (0, lx.i)(xx.opts, Ix),
+          Ux = (0, lx.e)(Px, gx),
+          bx = {
+            top: (0, lx.f)(Px, (0, lx.j)(xx.top)),
+            around: null !== (Zx = xx.around) && void 0 !== Zx ? Zx : null,
+            showPlayerText: px.canSeePlayerWrittenText,
+            localPlayerDbId: px.localPlayerDbId
           };
         return {
-          width: Hb.pixelWidth,
-          height: Hb.pixelHeight,
-          draw: bb => {
+          width: Ux.pixelWidth,
+          height: Ux.pixelHeight,
+          draw: xx => {
             const {
-              a: Lb,
-              d: Qb
-            } = bb.getTransform();
-            (0, Tb.b)(bb, Math.round(Hb.pixelWidth * Lb), Math.round(Hb.pixelHeight * Qb), Hb, Vb, Sb)
+              a: px,
+              d: gx
+            } = xx.getTransform();
+            (0, lx.b)(xx, Math.round(Ux.pixelWidth * px), Math.round(Ux.pixelHeight * gx), Ux, Px, bx)
           }
         }
-      }(JSON.parse(Lb), gb, lb);
-      throw new Error(`unknown text plane kind ${bb}`)
+      }(JSON.parse(px), Lx, dx);
+      throw new Error(`unknown text plane kind ${xx}`)
     }
 
-    function qb(bb, Lb) {
-      pb < sb && (pb++, console.warn(`[bloxd-wasm-client] ${bb}`, Lb))
+    function Vx(xx, px) {
+      Bx < qx && (Bx++, console.warn(`[bloxd-wasm-client] ${xx}`, px))
     }
-    const ub = 2 ** Math.floor(Math.log2(lb));
+    const Mx = 2 ** Math.floor(Math.log2(dx));
 
-    function cb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function Gx(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Zx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (bb.length < 2) return [0, 0];
-        const fb = (0, Sb.b)(Lb);
-        if (!fb) return [0, 0];
-        const mb = Ob();
-        mb !== Jb && (Jb = mb, Bb());
-        const [Ab] = bb, Fb = Pb.decode(bb.subarray(1));
-        Ab !== ab.b.Board && Ab !== ab.b.Leaderboard || (gb.boardDrawn(Fb, Ab === ab.b.Leaderboard), gb.canSeePlayerWrittenText && gb.glyphsShown(Fb));
-        const wb = Ab === ab.b.Leaderboard && (0, Hb.p)("boards") ? performance.now() : null;
-        let Xb;
-        fb.save();
+        if (xx.length < 2) return [0, 0];
+        const fx = (0, bx.e)(px);
+        if (!fx) return [0, 0];
+        const zx = Qx();
+        zx !== Tx && (Tx = zx, Kx());
+        const [kx] = xx, sx = ox.decode(xx.subarray(1));
+        kx !== vx.d.Board && kx !== vx.d.Leaderboard || (Lx.boardDrawn(sx, kx === vx.d.Leaderboard), Lx.canSeePlayerWrittenText && Lx.glyphsShown(sx));
+        const ax = kx === vx.d.Leaderboard && (0, Ux.k)("boards") ? performance.now() : null;
+        let wx;
+        fx.save();
         try {
-          Xb = Cb(Ab, Fb, fb)
+          wx = Ox(kx, sx, fx)
         } finally {
-          fb.restore()
+          fx.restore()
         }
-        if (null === Xb || !(Xb.width > 0 && Xb.height > 0)) return [0, 0];
-        const Gb = Math.min(1, lb / Xb.width, lb / Xb.height),
-          Tb = bb => Yb ? function(bb) {
-            const Lb = 2 ** Math.ceil(Math.log2(bb));
-            return Math.min(ub, Lb - bb > bb - Lb / 2 ? Lb / 2 : Lb)
-          }(bb) : Math.min(lb, Math.ceil(bb * Gb)),
-          [kb, ib] = [Tb(Xb.width), Tb(Xb.height)];
-        ! function(bb, Lb, Qb, Yb, Vb) {
-          const Hb = Math.max(bb.width, Qb),
-            Sb = Math.max(bb.height, Yb),
-            rb = Vb || Hb * Sb > Math.max(xb * Qb * Yb, zb),
-            [fb, mb] = rb ? [Qb, Yb] : [Hb, Sb];
-          fb === bb.width && mb === bb.height ? Lb.clearRect(0, 0, fb, mb) : (bb.width = fb, bb.height = mb)
-        }(Lb, fb, kb, ib, Qb), fb.save();
+        if (null === wx || !(wx.width > 0 && wx.height > 0)) return [0, 0];
+        const Nx = Math.min(1, dx / wx.width, dx / wx.height),
+          lx = xx => Zx ? function(xx) {
+            const px = 2 ** Math.ceil(Math.log2(xx));
+            return Math.min(Mx, px - xx > xx - px / 2 ? px / 2 : px)
+          }(xx) : Math.min(dx, Math.ceil(xx * Nx)),
+          [Ix, cx] = [lx(wx.width), lx(wx.height)];
+        ! function(xx, px, gx, Zx, Px) {
+          const Ux = Math.max(xx.width, gx),
+            bx = Math.max(xx.height, Zx),
+            Fx = Px || Ux * bx > Math.max(hx * gx * Zx, nx),
+            [fx, zx] = Fx ? [gx, Zx] : [Ux, bx];
+          fx === xx.width && zx === xx.height ? px.clearRect(0, 0, fx, zx) : (xx.width = fx, xx.height = zx)
+        }(px, fx, Ix, cx, gx), fx.save();
         try {
-          const [bb, Lb] = Yb ? [kb / Xb.width, ib / Xb.height] : [Gb, Gb];
-          1 === bb && 1 === Lb || fb.scale(bb, Lb), Xb.draw(fb)
+          const [xx, px] = Zx ? [Ix / wx.width, cx / wx.height] : [Nx, Nx];
+          1 === xx && 1 === px || fx.scale(xx, px), wx.draw(fx)
         } finally {
-          fb.restore()
+          fx.restore()
         }
-        if (null !== wb) try {
-          (0, Vb.l)(Fb, kb, ib, performance.now() - wb)
-        } catch (rb) {
-          qb("could not count a leaderboard raster", rb)
+        if (null !== ax) try {
+          (0, Px.i)(sx, Ix, cx, performance.now() - ax)
+        } catch (Fx) {
+          Vx("could not count a leaderboard raster", Fx)
         }
-        return [kb, ib]
-      } catch (rb) {
-        qb("could not raster a text plane", rb);
+        return [Ix, cx]
+      } catch (Fx) {
+        Vx("could not raster a text plane", Fx);
         try {
-          Lb.width = 1
+          px.width = 1
         } catch {}
         return [0, 0]
       }
@@ -417,4 +417,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

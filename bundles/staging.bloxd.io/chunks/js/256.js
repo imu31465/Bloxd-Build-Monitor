@@ -1,113 +1,113 @@
 export const id = 256;
 export const ids = [253, 256];
 export const modules = {
-  54656: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      GameAchievementsPanel: () => pb,
-      default: () => Kb
+  54529: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      GameAchievementsPanel: () => Bx,
+      default: () => Hx
     });
-    Qb(39640);
-    var Yb = Qb(73),
-      Vb = Qb(1385),
-      Hb = Qb.n(Vb),
-      Sb = Qb(1360),
-      rb = Qb(39652),
-      fb = Qb(45054),
-      mb = Qb(1477),
-      Ab = Qb(45042),
-      Fb = Qb(1811),
-      wb = Qb(1729),
-      Xb = Qb(45064),
-      Gb = Qb(45109),
-      Tb = (Qb(45118), Qb(39650)),
-      kb = Qb(39645),
-      ib = Qb(45091),
-      ab = Qb(45099),
-      lb = Qb(45114),
-      Nb = Qb(39669),
-      sb = Qb(1569);
+    gx(39682);
+    var Zx = gx(74),
+      Px = gx(1352),
+      Ux = gx.n(Px),
+      bx = gx(1333),
+      Fx = gx(39707),
+      fx = gx(45010),
+      zx = gx(1429),
+      kx = gx(45e3),
+      sx = gx(1770),
+      ax = gx(1693),
+      wx = gx(45019),
+      Nx = gx(45067),
+      lx = (gx(45081), gx(39699)),
+      Ix = gx(39691),
+      cx = gx(45048),
+      vx = gx(45059),
+      dx = gx(45074),
+      Yx = gx(39722),
+      qx = gx(1526);
 
-    function xb(bb) {
+    function hx(xx) {
       let {
-        view: Lb,
-        className: Qb
-      } = bb;
+        view: px,
+        className: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, mb.F)(), Vb = (0, Nb.q)(Yb, Lb);
-      return null !== Vb && (0, sb.jsx)("span", {
-        className: Hb()("AchievementProgressNote", Qb),
-        title: Yb("achievements:progressLimitDetail"),
-        children: Vb
+        t: Zx
+      } = (0, zx.D)(), Px = (0, Yx.m)(Zx, px);
+      return null !== Px && (0, qx.jsx)("span", {
+        className: Ux()("AchievementProgressNote", gx),
+        title: Zx("achievements:progressLimitDetail"),
+        children: Px
       })
     }
-    var zb = Qb(45078);
+    var nx = gx(45035);
 
-    function Pb(bb) {
+    function ox(xx) {
       let {
-        view: Lb,
-        context: Qb
-      } = bb;
+        view: px,
+        context: gx
+      } = xx;
       const {
-        t: Yb,
-        selectedLanguage: Vb
-      } = (0, mb.F)(), Sb = null === Lb.unlockedAt, rb = (0, Nb.j)(Yb, Lb), fb = Sb || Lb.toClaim ? (0, Nb.M)(Yb, Vb.code, Lb.xp) : null, Ab = Qb.rarities.get(Lb.key), Fb = (0, ab.j)(Yb, Vb.code, Lb, Date.now()), Xb = null === Qb.claims && Lb.scope !== Tb.db ? Yb("achievements:claimIn", {
-        game: (0, Nb.u)(Yb, Lb.scope)
-      }) : Yb("achievements:toClaimTag");
-      return (0, sb.jsxs)("div", {
-        className: Hb()("AchievementRow", (0, ib.h)(Lb.difficulty), {
-          Locked: Sb
+        t: Zx,
+        selectedLanguage: Px
+      } = (0, zx.D)(), bx = null === px.unlockedAt, Fx = (0, Yx.i)(Zx, px), fx = bx || px.toClaim ? (0, Yx.M)(Zx, Px.code, px.xp) : null, kx = gx.rarities.get(px.key), sx = (0, vx.m)(Zx, Px.code, px, Date.now()), wx = null === gx.claims && px.scope !== lx.hb ? Zx("achievements:claimIn", {
+        game: (0, Yx.r)(Zx, px.scope)
+      }) : Zx("achievements:toClaimTag");
+      return (0, qx.jsxs)("div", {
+        className: Ux()("AchievementRow", (0, cx.c)(px.difficulty), {
+          Locked: bx
         }),
-        children: [(0, sb.jsx)(kb.c, {
+        children: [(0, qx.jsx)(Ix.e, {
           className: "AchievementRowIcon",
-          scope: Lb.scope,
-          id: Lb.id,
-          locked: Sb,
-          hidden: Lb.hidden
-        }), (0, sb.jsxs)("div", {
+          scope: px.scope,
+          id: px.id,
+          locked: bx,
+          hidden: px.hidden
+        }), (0, qx.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, sb.jsxs)("div", {
+          children: [(0, qx.jsxs)("div", {
             className: "AchievementRowHeading",
-            children: [(0, sb.jsxs)("span", {
+            children: [(0, qx.jsxs)("span", {
               className: "AchievementRowTitle",
-              children: [(0, Nb.B)(Yb, Lb), Lb.tier && (0, sb.jsx)("span", {
+              children: [(0, Yx.B)(Zx, px), px.tier && (0, qx.jsx)("span", {
                 className: "AchievementRowTier",
-                title: (0, Nb.w)(Yb, Lb.tier),
-                children: `${(0,zb.t)(Lb.tier.index)}/${(0,zb.t)(Lb.tier.count)}`
+                title: (0, Yx.u)(Zx, px.tier),
+                children: `${(0,nx.D)(px.tier.index)}/${(0,nx.D)(px.tier.count)}`
               })]
-            }), null !== fb && (0, sb.jsx)("span", {
+            }), null !== fx && (0, qx.jsx)("span", {
               className: "AchievementRowXp",
-              children: fb
-            }), (0, sb.jsx)(ib.e, {
-              difficulty: Lb.difficulty
+              children: fx
+            }), (0, qx.jsx)(cx.b, {
+              difficulty: px.difficulty
             })]
-          }), rb && (0, sb.jsx)("span", {
+          }), Fx && (0, qx.jsx)("span", {
             className: "AchievementRowDescription",
-            children: rb
-          }), (0, sb.jsx)(xb, {
-            view: Lb
-          }), (0, sb.jsxs)("div", {
+            children: Fx
+          }), (0, qx.jsx)(hx, {
+            view: px
+          }), (0, qx.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [Lb.progress && (0, sb.jsx)(Gb.c, {
-              value: Lb.progress.value,
-              target: Lb.progress.target
-            }), !Sb && (0, sb.jsx)("span", {
-              children: Yb("achievements:unlockedOn", {
-                date: (0, Nb.d)(Vb.code, Lb.unlockedAt)
+            children: [px.progress && (0, qx.jsx)(Nx.b, {
+              value: px.progress.value,
+              target: px.progress.target
+            }), !bx && (0, qx.jsx)("span", {
+              children: Zx("achievements:unlockedOn", {
+                date: (0, Yx.c)(Px.code, px.unlockedAt)
               })
-            }), Lb.toClaim && (0, sb.jsx)("span", {
+            }), px.toClaim && (0, qx.jsx)("span", {
               className: "AchievementRowToClaim",
-              children: Xb
-            }), null !== Fb && (0, sb.jsx)("span", {
-              children: Fb
-            }), Ab && (0, sb.jsx)(lb.c, {
-              rarity: Ab
-            }), null !== Lb.companion && (0, sb.jsxs)("span", {
+              children: wx
+            }), null !== sx && (0, qx.jsx)("span", {
+              children: sx
+            }), kx && (0, qx.jsx)(dx.d, {
+              rarity: kx
+            }), null !== px.companion && (0, qx.jsxs)("span", {
               className: "AchievementRowCompanion",
-              children: [(0, sb.jsx)(wb.b, {
+              children: [(0, qx.jsx)(ax.b, {
                 name: "user-group"
-              }), Yb("achievements:earnedWith", {
-                name: Lb.companion
+              }), Zx("achievements:earnedWith", {
+                name: px.companion
               })]
             })]
           })]
@@ -115,148 +115,148 @@ export const modules = {
       })
     }
 
-    function gb(bb) {
+    function Lx(xx) {
       let {
-        secrets: Lb
-      } = bb;
+        secrets: px
+      } = xx;
       const {
-        t: Qb,
-        selectedLanguage: Yb
-      } = (0, mb.F)();
-      return (0, sb.jsxs)("div", {
+        t: gx,
+        selectedLanguage: Zx
+      } = (0, zx.D)();
+      return (0, qx.jsxs)("div", {
         className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, sb.jsx)(kb.c, {
+        children: [(0, qx.jsx)(Ix.e, {
           className: "AchievementRowIcon",
-          scope: Lb[0].scope,
-          id: Lb[0].id,
+          scope: px[0].scope,
+          id: px[0].id,
           locked: !0,
           hidden: !0
-        }), (0, sb.jsxs)("div", {
+        }), (0, qx.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, sb.jsx)("span", {
+          children: [(0, qx.jsx)("span", {
             className: "AchievementRowTitle",
-            children: 1 === Lb.length ? Qb("achievements:secretCountOne") : Qb("achievements:secretCountMany", {
-              count: Lb.length.toLocaleString(Yb.code)
+            children: 1 === px.length ? gx("achievements:secretCountOne") : gx("achievements:secretCountMany", {
+              count: px.length.toLocaleString(Zx.code)
             })
-          }), (0, zb.l)(Lb).map((bb => {
-            let [Lb, Vb] = bb;
-            return (0, sb.jsx)("span", {
+          }), (0, nx.m)(px).map((xx => {
+            let [px, Px] = xx;
+            return (0, qx.jsx)("span", {
               className: "AchievementRowDescription",
-              children: 1 === Vb ? Qb("achievements:secretHint", {
-                hint: Lb
-              }) : Qb("achievements:secretHintShared", {
-                hint: Lb,
-                count: Vb.toLocaleString(Yb.code)
+              children: 1 === Px ? gx("achievements:secretHint", {
+                hint: px
+              }) : gx("achievements:secretHintShared", {
+                hint: px,
+                count: Px.toLocaleString(Zx.code)
               })
-            }, Lb)
+            }, px)
           }))]
         })]
       })
     }
-    var Jb = Qb(39688);
-    const eb = 6;
+    var Tx = gx(39735);
+    const Cx = 6;
 
-    function Kb(bb) {
-      var Lb;
+    function Hx(xx) {
+      var px;
       let {
-        gameNameWithVariation: Qb,
-        inEventPanel: Yb
-      } = bb;
-      const Vb = function(bb) {
-          var Lb;
-          return null !== (Lb = rb.e.getAchievementSetsForGame((0, Sb.e)(bb, !0))[0]) && void 0 !== Lb ? Lb : null
-        }(Qb),
-        Hb = (0, Jb.h)(Vb && {
-          achScope: Vb.scope
+        gameNameWithVariation: gx,
+        inEventPanel: Zx
+      } = xx;
+      const Px = function(xx) {
+          var px;
+          return null !== (px = Fx.f.getAchievementSetsForGame((0, bx.d)(xx, !0))[0]) && void 0 !== px ? px : null
+        }(gx),
+        Ux = (0, Tx.h)(Px && {
+          achScope: Px.scope
         }),
-        mb = "loaded" === Hb.status ? Hb.response : null;
-      return Vb && null !== (null === mb || void 0 === mb ? void 0 : mb.achView) && (0, fb.g)(null !== (Lb = null === mb || void 0 === mb ? void 0 : mb.achReleasedScopes) && void 0 !== Lb ? Lb : fb.e.releasedSets, Vb.scope) ? (0, sb.jsx)(pb, {
-        set: Vb,
-        response: mb,
-        inEventPanel: Yb
+        zx = "loaded" === Ux.status ? Ux.response : null;
+      return Px && null !== (null === zx || void 0 === zx ? void 0 : zx.achView) && (0, fx.h)(null !== (px = null === zx || void 0 === zx ? void 0 : zx.achReleasedScopes) && void 0 !== px ? px : fx.b.releasedSets, Px.scope) ? (0, qx.jsx)(Bx, {
+        set: Px,
+        response: zx,
+        inEventPanel: Zx
       }) : null
     }
 
-    function pb(bb) {
+    function Bx(xx) {
       let {
-        set: Lb,
-        response: Qb,
-        inEventPanel: Vb
-      } = bb;
+        set: px,
+        response: gx,
+        inEventPanel: Px
+      } = xx;
       const {
-        t: Sb,
-        selectedLanguage: rb
-      } = (0, mb.F)(), [Tb, kb] = (0, Yb.useState)(!1), ib = (0, Yb.useMemo)((() => function(bb) {
-        var Lb, Qb, Yb, Vb, Hb, Sb, rb, mb;
-        return (0, Ab.d)({
-          hasRecord: null !== bb,
-          releasedScopes: null !== (Lb = null === bb || void 0 === bb ? void 0 : bb.achReleasedScopes) && void 0 !== Lb ? Lb : fb.e.releasedSets,
+        t: bx,
+        selectedLanguage: Fx
+      } = (0, zx.D)(), [lx, Ix] = (0, Zx.useState)(!1), cx = (0, Zx.useMemo)((() => function(xx) {
+        var px, gx, Zx, Px, Ux, bx, Fx, zx;
+        return (0, kx.c)({
+          hasRecord: null !== xx,
+          releasedScopes: null !== (px = null === xx || void 0 === xx ? void 0 : xx.achReleasedScopes) && void 0 !== px ? px : fx.b.releasedSets,
           scopes: [],
           rewardScopes: [],
-          unlocks: null !== (Qb = null === bb || void 0 === bb || null === (Yb = bb.achOwnSet) || void 0 === Yb ? void 0 : Yb.achUnlocks) && void 0 !== Qb ? Qb : {},
-          claims: null !== (Vb = null === bb || void 0 === bb || null === (Hb = bb.achOwnSet) || void 0 === Hb ? void 0 : Hb.achClaims) && void 0 !== Vb ? Vb : {},
-          counters: null !== (Sb = null === bb || void 0 === bb || null === (rb = bb.achOwnSet) || void 0 === rb ? void 0 : rb.achCounters) && void 0 !== Sb ? Sb : {},
-          showcase: null !== (mb = null === bb || void 0 === bb ? void 0 : bb.achView.achShowcase) && void 0 !== mb ? mb : [],
+          unlocks: null !== (gx = null === xx || void 0 === xx || null === (Zx = xx.achOwnSet) || void 0 === Zx ? void 0 : Zx.achUnlocks) && void 0 !== gx ? gx : {},
+          claims: null !== (Px = null === xx || void 0 === xx || null === (Ux = xx.achOwnSet) || void 0 === Ux ? void 0 : Ux.achClaims) && void 0 !== Px ? Px : {},
+          counters: null !== (bx = null === xx || void 0 === xx || null === (Fx = xx.achOwnSet) || void 0 === Fx ? void 0 : Fx.achCounters) && void 0 !== bx ? bx : {},
+          showcase: null !== (zx = null === xx || void 0 === xx ? void 0 : xx.achView.achShowcase) && void 0 !== zx ? zx : [],
           creatorGames: [],
           creatorSet: null,
           companions: {}
         })
-      }(Qb)), [Qb]), ab = (0, zb.m)(ib, Lb), lb = ab.filter((bb => !bb.hidden)), Nb = ab.filter((bb => bb.hidden)), xb = (0, zb.r)(ib, Lb), Jb = {
+      }(gx)), [gx]), vx = (0, nx.o)(cx, px), dx = vx.filter((xx => !xx.hidden)), Yx = vx.filter((xx => xx.hidden)), hx = (0, nx.A)(cx, px), Tx = {
         claims: null,
         saveShowcase: null,
-        rarities: (0, Xb.b)(),
+        rarities: (0, wx.c)(),
         friends: null
-      }, Kb = lb.length > eb || Nb.length > 0;
-      return 0 === ab.length ? null : (0, sb.jsx)("section", {
-        className: Hb()("GameAchievementsPanel", {
-          InEventPanel: Vb
+      }, Hx = dx.length > Cx || Yx.length > 0;
+      return 0 === vx.length ? null : (0, qx.jsx)("section", {
+        className: Ux()("GameAchievementsPanel", {
+          InEventPanel: Px
         }),
-        children: (0, sb.jsxs)("div", {
+        children: (0, qx.jsxs)("div", {
           className: "GameAchievementsPanelCard",
-          children: [(0, sb.jsxs)("div", {
+          children: [(0, qx.jsxs)("div", {
             className: "GameAchievementsPanelHeader",
-            children: [(0, sb.jsxs)("h2", {
+            children: [(0, qx.jsxs)("h2", {
               className: "GameAchievementsPanelTitle",
-              children: [(0, sb.jsx)(wb.b, {
+              children: [(0, qx.jsx)(ax.b, {
                 name: "trophy"
-              }), Sb("achievements:tab")]
-            }), null !== Qb && xb.total > 0 && (0, sb.jsx)(Gb.c, {
-              value: xb.unlocked,
-              target: xb.total,
+              }), bx("achievements:tab")]
+            }), null !== gx && hx.total > 0 && (0, qx.jsx)(Nx.b, {
+              value: hx.unlocked,
+              target: hx.total,
               compact: !0
-            }), null === Qb && xb.total > 0 && (0, sb.jsx)("span", {
+            }), null === gx && hx.total > 0 && (0, qx.jsx)("span", {
               className: "GameAchievementsPanelCount",
-              children: Sb("achievements:gameToEarn", {
-                count: xb.total.toLocaleString(rb.code)
+              children: bx("achievements:gameToEarn", {
+                count: hx.total.toLocaleString(Fx.code)
               })
             })]
-          }), (0, sb.jsxs)("div", {
+          }), (0, qx.jsxs)("div", {
             className: "GameAchievementsPanelList",
-            children: [(Tb ? lb : lb.slice(0, eb)).map((bb => (0, sb.jsx)(Pb, {
-              view: bb,
-              context: Jb
-            }, bb.key))), Tb && Nb.length > 0 && (0, sb.jsx)(gb, {
-              secrets: Nb
+            children: [(lx ? dx : dx.slice(0, Cx)).map((xx => (0, qx.jsx)(ox, {
+              view: xx,
+              context: Tx
+            }, xx.key))), lx && Yx.length > 0 && (0, qx.jsx)(Lx, {
+              secrets: Yx
             })]
-          }), Kb && (0, sb.jsx)(Fb.ab, {
+          }), Hx && (0, qx.jsx)(sx.S, {
             className: "GameAchievementsPanelMore SmallTextLight",
             onClick: () => {
-              kb(!Tb)
+              Ix(!lx)
             },
-            children: Tb ? Sb("achievements:showLess") : Sb("achievements:showAll", {
-              count: ab.length.toLocaleString(rb.code)
+            children: lx ? bx("achievements:showLess") : bx("achievements:showAll", {
+              count: vx.length.toLocaleString(Fx.code)
             })
           })]
         })
       })
     }
   },
-  36931: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb
+  37048: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Zx
     });
-    const Yb = 10
+    const Zx = 10
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

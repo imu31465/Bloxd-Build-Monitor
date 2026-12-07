@@ -1,335 +1,335 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  11056: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => rb
+  11218: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Fx
     });
-    var Yb = Qb(23),
-      Vb = Qb(1477),
-      Hb = Qb(7026),
-      Sb = Qb(1569);
+    var Zx = gx(24),
+      Px = gx(1429),
+      Ux = gx(7045),
+      bx = gx(1526);
 
-    function rb(bb) {
+    function Fx(xx) {
       let {
-        note: Lb
-      } = bb;
+        note: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Vb.F)(), {
-        clientEscMenuOptions: rb
-      } = (0, Yb.m)(["clientEscMenuOptions"]);
-      return (0, Sb.jsx)(Hb.c, {
-        label: Qb("touchSettings:actionButtons"),
-        checked: rb.touchActionButtons,
-        onClick: bb => {
-          Yb.c.setClientEscMenuOptions({
-            touchActionButtons: bb
+        t: gx
+      } = (0, Px.D)(), {
+        clientEscMenuOptions: Fx
+      } = (0, Zx.p)(["clientEscMenuOptions"]);
+      return (0, bx.jsx)(Ux.b, {
+        label: gx("touchSettings:actionButtons"),
+        checked: Fx.touchActionButtons,
+        onClick: xx => {
+          Zx.e.setClientEscMenuOptions({
+            touchActionButtons: xx
           })
         },
-        circleInfoText: Qb("touchSettings:actionButtonsInfo"),
-        note: Lb
+        circleInfoText: gx("touchSettings:actionButtonsInfo"),
+        note: px
       })
     }
   },
-  11046: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => uQ,
-      f: () => qQ
+  11206: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Gg,
+      g: () => Mg
     });
-    var Yb = Qb(1477),
-      Vb = Qb(73),
-      Hb = Qb(2383),
-      Sb = Qb(2395),
-      rb = Qb(1385),
-      fb = Qb.n(rb),
-      mb = Qb(1811),
-      Ab = Qb(23),
-      Fb = Qb(111),
-      wb = Qb(787),
-      Xb = Qb(7026),
-      Gb = Qb(3813),
-      Tb = Qb(967),
-      kb = Qb(2404),
-      ib = Qb(2407),
-      ab = Qb(11051),
-      lb = Qb(11056),
-      Nb = Qb(430),
-      sb = Qb(1569);
-    const xb = {
+    var Zx = gx(1429),
+      Px = gx(74),
+      Ux = gx(2378),
+      bx = gx(2386),
+      Fx = gx(1352),
+      fx = gx.n(Fx),
+      zx = gx(1770),
+      kx = gx(24),
+      sx = gx(110),
+      ax = gx(806),
+      wx = gx(7045),
+      Nx = gx(3876),
+      lx = gx(967),
+      Ix = gx(2388),
+      cx = gx(2395),
+      vx = gx(11210),
+      dx = gx(11218),
+      Yx = gx(475),
+      qx = gx(1526);
+    const hx = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
-    var zb = Qb(1852),
-      Pb = Qb(11061),
-      gb = Qb(3879),
-      Jb = Qb(3954);
-    var eb = Qb(11067);
-    var Kb = Qb(1694),
-      pb = Qb(11072),
-      Mb = Qb(1763),
-      ob = Qb(1729),
-      jb = Qb(11077);
+    var nx = gx(1812),
+      ox = gx(11221),
+      Lx = gx(3929),
+      Tx = gx(3993);
+    var Cx = gx(11229);
+    var Hx = gx(1648),
+      Bx = gx(11234),
+      ex = gx(1727),
+      Xx = gx(1693),
+      yx = gx(11240);
 
-    function Ib(bb) {
+    function Dx(xx) {
       let {
-        className: Lb,
-        keepPlace: Qb
-      } = bb;
-      return Qb ? (0, sb.jsx)("div", {
-        className: fb()(Lb, "Placeholder")
+        className: px,
+        keepPlace: gx
+      } = xx;
+      return gx ? (0, qx.jsx)("div", {
+        className: fx()(px, "Placeholder")
       }) : null
     }
 
-    function Eb(bb) {
+    function Jx(xx) {
       let {
-        id: Lb,
-        elements: Qb,
-        actionButtons: Vb,
-        keyNames: Hb,
-        className: Sb,
-        keepPlace: rb,
-        onHidden: fb
-      } = bb;
+        id: px,
+        elements: gx,
+        actionButtons: Px,
+        keyNames: Ux,
+        className: bx,
+        keepPlace: Fx,
+        onHidden: fx
+      } = xx;
       const {
-        t: Ab
-      } = (0, Yb.F)();
-      if (!jb.d[Lb].hide) return (0, sb.jsx)(Ib, {
-        className: Sb,
-        keepPlace: rb
+        t: kx
+      } = (0, Zx.D)();
+      if (!yx.i[px].hide) return (0, qx.jsx)(Dx, {
+        className: bx,
+        keepPlace: Fx
       });
-      const Fb = (0, gb.t)(Qb, Lb);
-      return (0, sb.jsx)(mb.ab, {
-        className: Sb,
-        ariaLabel: Ab(Fb ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, jb.s)(Lb, Vb, Ab, Hb)
+      const sx = (0, Lx.t)(gx, px);
+      return (0, qx.jsx)(zx.S, {
+        className: bx,
+        ariaLabel: kx(sx ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, yx.A)(px, Px, kx, Ux)
         }),
-        pressed: !Fb,
+        pressed: !sx,
         onClick: () => {
-          fb(Lb, !Fb)
+          fx(px, !sx)
         },
-        children: (0, sb.jsx)(ob.b, {
-          name: Fb ? "eye-slash" : "eye"
+        children: (0, qx.jsx)(Xx.b, {
+          name: sx ? "eye-slash" : "eye"
         })
       })
     }
 
-    function Ob(bb) {
+    function Qx(xx) {
       let {
-        id: Lb,
-        elements: Qb,
-        actionButtons: Vb,
-        keyNames: Hb,
-        className: Sb,
-        keepPlace: rb,
-        onlyWhenMoved: fb,
-        locked: Ab,
-        onReset: Fb
-      } = bb;
+        id: px,
+        elements: gx,
+        actionButtons: Px,
+        keyNames: Ux,
+        className: bx,
+        keepPlace: Fx,
+        onlyWhenMoved: fx,
+        locked: kx,
+        onReset: sx
+      } = xx;
       const {
-        t: wb
-      } = (0, Yb.F)(), Xb = jb.d[Lb], Gb = (0, gb.M)(Qb[Lb]);
-      return !Xb.move && !Xb.scale || fb && Gb ? (0, sb.jsx)(Ib, {
-        className: Sb,
-        keepPlace: rb
-      }) : (0, sb.jsx)(mb.ab, {
-        className: Sb,
-        disabled: Gb || Ab,
-        ariaLabel: wb("hudLayout:resetElement", {
-          name: (0, jb.s)(Lb, Vb, wb, Hb)
+        t: ax
+      } = (0, Zx.D)(), wx = yx.i[px], Nx = (0, Lx.M)(gx[px]);
+      return !wx.move && !wx.scale || fx && Nx ? (0, qx.jsx)(Dx, {
+        className: bx,
+        keepPlace: Fx
+      }) : (0, qx.jsx)(zx.S, {
+        className: bx,
+        disabled: Nx || kx,
+        ariaLabel: ax("hudLayout:resetElement", {
+          name: (0, yx.A)(px, Px, ax, Ux)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: Lb
+          value: px
         },
-        onClick: bb => {
-          fb && Cb(bb.currentTarget), Fb(Lb)
+        onClick: xx => {
+          fx && Ox(xx.currentTarget), sx(px)
         },
-        children: (0, sb.jsx)(ob.b, {
+        children: (0, qx.jsx)(Xx.b, {
           name: "rotate-left"
         })
       })
     }
 
-    function Bb(bb) {
+    function Kx(xx) {
       let {
-        id: Lb,
-        actionButtons: Qb,
-        keyNames: Vb,
-        className: Hb,
-        keepPlace: Sb,
-        locked: rb,
-        lockable: fb,
-        onLocked: Ab
-      } = bb;
+        id: px,
+        actionButtons: gx,
+        keyNames: Px,
+        className: Ux,
+        keepPlace: bx,
+        locked: Fx,
+        lockable: fx,
+        onLocked: kx
+      } = xx;
       const {
-        t: Fb
-      } = (0, Yb.F)();
-      return fb || rb ? (0, sb.jsx)(mb.ab, {
-        className: Hb,
-        ariaLabel: Fb(rb ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, jb.s)(Lb, Qb, Fb, Vb)
+        t: sx
+      } = (0, Zx.D)();
+      return fx || Fx ? (0, qx.jsx)(zx.S, {
+        className: Ux,
+        ariaLabel: sx(Fx ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, yx.A)(px, gx, sx, Px)
         }),
-        pressed: rb,
-        active: rb,
+        pressed: Fx,
+        active: Fx,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${rb?"unlock":"lock"}:${Lb}`
+          value: `${Fx?"unlock":"lock"}:${px}`
         },
         onClick: () => {
-          Ab(Lb, !rb)
+          kx(px, !Fx)
         },
-        children: (0, sb.jsx)(ob.b, {
-          name: rb ? "lock" : "lock-open"
+        children: (0, qx.jsx)(Xx.b, {
+          name: Fx ? "lock" : "lock-open"
         })
-      }) : (0, sb.jsx)(Ib, {
-        className: Hb,
-        keepPlace: Sb
+      }) : (0, qx.jsx)(Dx, {
+        className: Ux,
+        keepPlace: bx
       })
     }
 
-    function hb(bb) {
+    function Wx(xx) {
       let {
-        className: Lb,
-        open: Qb,
-        name: Vb,
-        onToggle: Hb
-      } = bb;
+        className: px,
+        open: gx,
+        name: Px,
+        onToggle: Ux
+      } = xx;
       const {
-        t: Sb
-      } = (0, Yb.F)();
-      return (0, sb.jsx)(mb.ab, {
-        className: Lb,
-        ariaLabel: Sb(Qb ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: Vb
+        t: bx
+      } = (0, Zx.D)();
+      return (0, qx.jsx)(zx.S, {
+        className: px,
+        ariaLabel: bx(gx ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: Px
         }),
-        pressed: Qb,
+        pressed: gx,
         analyticsClick: {
           id: "hud_layout.children",
-          value: Qb ? "close" : "open"
+          value: gx ? "close" : "open"
         },
         onClick: () => {
-          Hb(!Qb)
+          Ux(!gx)
         },
-        children: (0, sb.jsx)(ob.b, {
-          name: Qb ? "angle-up" : "angle-down"
+        children: (0, qx.jsx)(Xx.b, {
+          name: gx ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function tb(bb, Lb) {
-      var Qb;
-      bb.contains(document.activeElement) && Lb.focus({
+    function tx(xx, px) {
+      var gx;
+      xx.contains(document.activeElement) && px.focus({
         preventScroll: !0
-      }), null === (Qb = (0, Mb.d)()) || void 0 === Qb || Qb.handOverPadFocus(bb, Lb)
+      }), null === (gx = (0, ex.f)()) || void 0 === gx || gx.handOverPadFocus(xx, px)
     }
 
-    function Cb(bb) {
-      const Lb = bb.closest("[data-hud-row]"),
-        Qb = null === Lb || void 0 === Lb ? void 0 : Lb.querySelector(".HudElementRowName");
-      return !(!Lb || !Qb) && (tb(Lb, Qb), !0)
+    function Ox(xx) {
+      const px = xx.closest("[data-hud-row]"),
+        gx = null === px || void 0 === px ? void 0 : px.querySelector(".HudElementRowName");
+      return !(!px || !gx) && (tx(px, gx), !0)
     }
-    const qb = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
+    const Vx = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
 
-    function ub(bb, Lb) {
-      return "joystick" === bb && !Lb
+    function Mx(xx, px) {
+      return "joystick" === xx && !px
     }
 
-    function cb() {
+    function Gx() {
       const {
-        t: bb
-      } = (0, Yb.F)();
-      return (0, sb.jsx)(mb.ab, {
+        t: xx
+      } = (0, Zx.D)();
+      return (0, qx.jsx)(zx.S, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
-        onClick: bb => {
-          const Lb = bb.currentTarget;
-          if (!Cb(Lb)) {
-            const bb = function(bb) {
-              var Lb, Qb;
-              const Yb = [bb.previousElementSibling, bb.nextElementSibling].find((bb => bb instanceof HTMLElement && bb.matches(qb)));
-              return null !== (Lb = null !== Yb && void 0 !== Yb ? Yb : null === (Qb = bb.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === Qb ? void 0 : Qb.querySelector(`:is(${qb}):not(.HudFixJoystickButton)`)) && void 0 !== Lb ? Lb : null
-            }(Lb);
-            bb && tb(Lb, bb)
+        onClick: xx => {
+          const px = xx.currentTarget;
+          if (!Ox(px)) {
+            const xx = function(xx) {
+              var px, gx;
+              const Zx = [xx.previousElementSibling, xx.nextElementSibling].find((xx => xx instanceof HTMLElement && xx.matches(Vx)));
+              return null !== (px = null !== Zx && void 0 !== Zx ? Zx : null === (gx = xx.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === gx ? void 0 : gx.querySelector(`:is(${Vx}):not(.HudFixJoystickButton)`)) && void 0 !== px ? px : null
+            }(px);
+            xx && tx(px, xx)
           }
-          Ab.c.setClientEscMenuOptions({
+          kx.e.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
-        children: bb("hudLayout:fixJoystick")
+        children: xx("hudLayout:fixJoystick")
       })
     }
-    var yb = Qb(90),
-      Wb = Qb(1551),
-      Db = Qb(4409),
-      Ub = Qb(4805),
-      Zb = Qb(11082),
-      nb = Qb(11089),
-      vb = Qb(3945),
-      Rb = Qb(3961),
-      db = Qb(5228),
-      bL = Qb(445),
-      LL = Qb(11093);
-    const QL = bb => ({
-      [jb.c]: bb
+    var Sx = gx(92),
+      ux = gx(1511),
+      ix = gx(4462),
+      rx = gx(4833),
+      mx = gx(11245),
+      Ex = gx(11248),
+      jx = gx(3985),
+      Rx = gx(3995),
+      Ax = gx(5206),
+      xp = gx(488),
+      pp = gx(11252);
+    const gp = xx => ({
+      [yx.f]: xx
     });
 
-    function YL(bb) {
+    function Zp(xx) {
       let {
-        id: Lb,
-        slot: Qb,
-        icon: Yb,
-        label: Hb,
-        hidden: Sb,
-        className: rb,
-        face: mb
-      } = bb;
-      const Ab = (0, Vb.useRef)(null);
-      return (0, Vb.useLayoutEffect)((() => {
-        mb && Ab.current && (0, LL.n)(Ab.current, mb)
-      }), [mb]), (0, sb.jsxs)("div", {
-        className: fb()("TouchKeyHit", `TouchSlot${Qb}`, rb, {
-          HudPreviewGhost: Sb.has(Lb)
+        id: px,
+        slot: gx,
+        icon: Zx,
+        label: Ux,
+        hidden: bx,
+        className: Fx,
+        face: zx
+      } = xx;
+      const kx = (0, Px.useRef)(null);
+      return (0, Px.useLayoutEffect)((() => {
+        zx && kx.current && (0, pp.l)(kx.current, zx)
+      }), [zx]), (0, qx.jsxs)("div", {
+        className: fx()("TouchKeyHit", `TouchSlot${gx}`, Fx, {
+          HudPreviewGhost: bx.has(px)
         }),
-        ...QL(Lb),
-        children: [mb && (0, sb.jsx)("div", {
-          ref: Ab,
-          className: fb()("TouchKey", {
-            Labelled: mb.classList.contains("Labelled")
+        ...gp(px),
+        children: [zx && (0, qx.jsx)("div", {
+          ref: kx,
+          className: fx()("TouchKey", {
+            Labelled: zx.classList.contains("Labelled")
           })
-        }), !mb && (0, sb.jsxs)("div", {
-          className: fb()("TouchKey", {
-            Labelled: void 0 !== Hb
+        }), !zx && (0, qx.jsxs)("div", {
+          className: fx()("TouchKey", {
+            Labelled: void 0 !== Ux
           }),
-          children: [Yb && (0, sb.jsx)(ob.b, {
-            name: Yb
-          }), void 0 !== Hb && (0, sb.jsx)("span", {
+          children: [Zx && (0, qx.jsx)(Xx.b, {
+            name: Zx
+          }), void 0 !== Ux && (0, qx.jsx)("span", {
             className: "TouchKeyLabel",
-            children: Hb
+            children: Ux
           })]
         })]
       })
     }
 
-    function VL(bb) {
+    function Pp(xx) {
       let {
-        item: Lb,
-        selected: Qb
-      } = bb;
-      const Yb = (0, Vb.useRef)(null);
-      return (0, Vb.useLayoutEffect)((() => {
-        Yb.current && (0, LL.n)(Yb.current, Lb)
-      }), [Lb]), (0, sb.jsx)("div", {
-        ref: Yb,
-        className: fb()("InvenItem", {
-          Selected: Qb
+        item: px,
+        selected: gx
+      } = xx;
+      const Zx = (0, Px.useRef)(null);
+      return (0, Px.useLayoutEffect)((() => {
+        Zx.current && (0, pp.l)(Zx.current, px)
+      }), [px]), (0, qx.jsx)("div", {
+        ref: Zx,
+        className: fx()("InvenItem", {
+          Selected: gx
         })
       })
     }
-    const HL = {
+    const Up = {
         emotes: "face-smile",
         perspective: "video",
         scoreboard: "list",
@@ -338,173 +338,173 @@ export const modules = {
         invite: "user-plus",
         settings: "gear"
       },
-      SL = bb => void 0 === bb ? {} : {
+      bp = xx => void 0 === xx ? {} : {
         style: {
-          "--parked": bb
+          "--parked": xx
         }
       };
 
-    function rL(bb) {
+    function Fp(xx) {
       let {
-        id: Lb,
-        hidden: Qb,
-        parked: Yb,
-        unslotted: Vb = !1
-      } = bb;
-      return (0, sb.jsx)("div", {
-        className: fb()("TopRightIcon", Rb.j[Lb], {
-          HudPreviewGhost: Qb.has(Lb),
-          [vb.d]: void 0 !== Yb,
-          [vb.g]: Vb
+        id: px,
+        hidden: gx,
+        parked: Zx,
+        unslotted: Px = !1
+      } = xx;
+      return (0, qx.jsx)("div", {
+        className: fx()("TopRightIcon", Rx.r[px], {
+          HudPreviewGhost: gx.has(px),
+          [jx.d]: void 0 !== Zx,
+          [jx.f]: Px
         }),
-        ...SL(Yb),
-        children: (0, sb.jsx)("div", {
+        ...bp(Zx),
+        children: (0, qx.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...QL(Lb),
-          children: (0, sb.jsx)("div", {
+          ...gp(px),
+          children: (0, qx.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, sb.jsx)(ob.b, {
-              name: HL[Lb]
+            children: (0, qx.jsx)(Xx.b, {
+              name: Up[px]
             })
           })
         })
       })
     }
 
-    function fL(bb) {
+    function fp(xx) {
       let {
-        portraitPhone: Lb,
-        icons: Qb,
-        pinnedIcons: Yb,
-        hidden: Hb,
-        moved: Sb,
-        trayState: rb
-      } = bb;
-      const mb = Lb ? (0, vb.N)(Qb) : [],
-        Ab = Qb.filter((bb => "settings" === bb)),
-        Fb = Qb.filter((bb => "settings" !== bb && !mb.includes(bb))).reverse(),
-        wb = mb.length > 0 && "gone" === rb,
-        Xb = [...Ab, ...wb ? ["tray"] : [], ...Fb].filter((bb => "tray" === bb || Hb.has(bb) && !Sb.has(bb))),
-        Gb = bb => {
-          const Lb = Xb.indexOf(bb);
-          return Lb < 0 ? void 0 : Lb
+        portraitPhone: px,
+        icons: gx,
+        pinnedIcons: Zx,
+        hidden: Ux,
+        moved: bx,
+        trayState: Fx
+      } = xx;
+      const zx = px ? (0, jx.J)(gx) : [],
+        kx = gx.filter((xx => "settings" === xx)),
+        sx = gx.filter((xx => "settings" !== xx && !zx.includes(xx))).reverse(),
+        ax = zx.length > 0 && "gone" === Fx,
+        wx = [...kx, ...ax ? ["tray"] : [], ...sx].filter((xx => "tray" === xx || Ux.has(xx) && !bx.has(xx))),
+        Nx = xx => {
+          const px = wx.indexOf(xx);
+          return px < 0 ? void 0 : px
         },
-        Tb = (bb, Lb) => (0, sb.jsx)(rL, {
-          id: bb,
-          hidden: Hb,
-          parked: Lb ? Gb(bb) : void 0,
-          unslotted: Lb && Hb.has(bb) && Sb.has(bb)
-        }, bb);
-      return (0, sb.jsxs)("div", {
-        className: fb()("TopRightIcons TouchInGame", {
-          Column: Lb
+        lx = (xx, px) => (0, qx.jsx)(Fp, {
+          id: xx,
+          hidden: Ux,
+          parked: px ? Nx(xx) : void 0,
+          unslotted: px && Ux.has(xx) && bx.has(xx)
+        }, xx);
+      return (0, qx.jsxs)("div", {
+        className: fx()("TopRightIcons TouchInGame", {
+          Column: px
         }),
-        children: [Ab.map((bb => Tb(bb, !0))), mb.length > 0 && (0, sb.jsxs)("div", {
-          className: fb()("TopRightIcon TopRightTrayToggle Open", {
-            [vb.d]: wb
+        children: [kx.map((xx => lx(xx, !0))), zx.length > 0 && (0, qx.jsxs)("div", {
+          className: fx()("TopRightIcon TopRightTrayToggle Open", {
+            [jx.d]: ax
           }),
-          ...SL(Gb("tray")),
-          children: [(0, sb.jsx)("div", {
-            className: fb()("UiItemIcon SmallTextBold", {
-              HudPreviewGhost: "filled" !== rb
+          ...bp(Nx("tray")),
+          children: [(0, qx.jsx)("div", {
+            className: fx()("UiItemIcon SmallTextBold", {
+              HudPreviewGhost: "filled" !== Fx
             }),
-            children: (0, sb.jsx)("div", {
+            children: (0, qx.jsx)("div", {
               className: "ScaleOnHover",
-              children: (0, sb.jsx)(ob.b, {
+              children: (0, qx.jsx)(Xx.b, {
                 name: "ellipsis"
               })
             })
-          }), (0, sb.jsx)("div", {
+          }), (0, qx.jsx)("div", {
             className: "TopRightTray",
-            children: mb.map((bb => Tb(bb, !1)))
+            children: zx.map((xx => lx(xx, !1)))
           })]
-        }), Fb.map((bb => (0, sb.jsxs)(Vb.Fragment, {
-          children: ["perspective" === bb && null !== Yb.rightOfCamera && (0, sb.jsx)(mL, {
-            icon: Yb.rightOfCamera
-          }), Tb(bb, !0)]
-        }, bb))), null !== Yb.leftEnd && (0, sb.jsx)(mL, {
-          icon: Yb.leftEnd
+        }), sx.map((xx => (0, qx.jsxs)(Px.Fragment, {
+          children: ["perspective" === xx && null !== Zx.rightOfCamera && (0, qx.jsx)(zp, {
+            icon: Zx.rightOfCamera
+          }), lx(xx, !0)]
+        }, xx))), null !== Zx.leftEnd && (0, qx.jsx)(zp, {
+          icon: Zx.leftEnd
         })]
       })
     }
 
-    function mL(bb) {
+    function zp(xx) {
       let {
-        icon: Lb
-      } = bb;
-      return (0, sb.jsx)("div", {
+        icon: px
+      } = xx;
+      return (0, qx.jsx)("div", {
         className: "TopRightIcon",
-        children: (0, sb.jsx)("div", {
+        children: (0, qx.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, sb.jsx)("div", {
+          children: (0, qx.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, sb.jsx)(ob.b, {
-              name: Lb
+            children: (0, qx.jsx)(Xx.b, {
+              name: px
             })
           })
         })
       })
     }
 
-    function AL(bb) {
+    function kp(xx) {
       let {
-        next: Lb,
-        hidden: Qb
-      } = bb;
-      return (0, sb.jsx)("div", {
-        className: fb()("HotBarArrow", Lb ? "Next" : "Previous", {
-          HudPreviewGhost: Qb
+        next: px,
+        hidden: gx
+      } = xx;
+      return (0, qx.jsx)("div", {
+        className: fx()("HotBarArrow", px ? "Next" : "Previous", {
+          HudPreviewGhost: gx
         }),
-        ...QL("arrows"),
-        children: (0, sb.jsx)("div", {
+        ...gp("arrows"),
+        children: (0, qx.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, sb.jsx)("div", {
+          children: (0, qx.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, sb.jsx)(ob.b, {
-              name: Lb ? "caret-right" : "caret-left"
+            children: (0, qx.jsx)(Xx.b, {
+              name: px ? "caret-right" : "caret-left"
             })
           })
         })
       })
     }
 
-    function FL() {
-      return (0, sb.jsx)("div", {
+    function sp() {
+      return (0, qx.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, sb.jsx)("div", {
+        children: (0, qx.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, sb.jsx)("div", {
+          children: (0, qx.jsx)("div", {
             className: "SocialBar",
-            children: (0, sb.jsx)("div", {
+            children: (0, qx.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, sb.jsx)("div", {
+              children: (0, qx.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, sb.jsxs)("div", {
+                children: (0, qx.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, sb.jsxs)("div", {
+                  children: [(0, qx.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, sb.jsx)("div", {
+                    children: [(0, qx.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, sb.jsx)("div", {
+                    }), (0, qx.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, sb.jsx)(ob.b, {
+                      children: (0, qx.jsx)(Xx.b, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, sb.jsx)("div", {
+                  }), (0, qx.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, sb.jsx)("div", {
+                    children: (0, qx.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, sb.jsxs)("div", {
+                  }), (0, qx.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, sb.jsx)("div", {
+                    children: [(0, qx.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, sb.jsx)("div", {
+                    }), (0, qx.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, sb.jsx)(ob.b, {
+                      children: (0, qx.jsx)(Xx.b, {
                         name: "user"
                       })
                     })]
@@ -516,7 +516,7 @@ export const modules = {
         })
       })
     }
-    const wL = [{
+    const ap = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -533,59 +533,59 @@ export const modules = {
       leftMs: null
     }];
 
-    function XL(bb) {
+    function wp(xx) {
       let {
-        ghost: Lb
-      } = bb;
+        ghost: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Yb.F)();
-      return (0, sb.jsx)("div", {
-        className: fb()("EffectInfosWrapper", {
-          HudPreviewGhost: Lb
+        t: gx
+      } = (0, Zx.D)();
+      return (0, qx.jsx)("div", {
+        className: fx()("EffectInfosWrapper", {
+          HudPreviewGhost: px
         }),
-        ...QL("effects"),
-        children: wL.map((bb => {
+        ...gp("effects"),
+        children: ap.map((xx => {
           let {
-            icon: Lb,
-            labelKey: Yb,
-            level: Vb,
-            leftMs: Hb
-          } = bb;
-          return (0, sb.jsxs)("div", {
+            icon: px,
+            labelKey: Zx,
+            level: Px,
+            leftMs: Ux
+          } = xx;
+          return (0, qx.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, sb.jsx)("span", {
+            children: [(0, qx.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, sb.jsx)(ob.b, {
-                name: Lb
+              children: (0, qx.jsx)(Xx.b, {
+                name: px
               })
-            }), (0, sb.jsxs)("div", {
-              className: fb()("EffectInfoRightSide", {
-                Untimed: null === Hb
+            }), (0, qx.jsxs)("div", {
+              className: fx()("EffectInfoRightSide", {
+                Untimed: null === Ux
               }),
-              children: [(0, sb.jsxs)("div", {
+              children: [(0, qx.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, sb.jsx)("div", {
+                children: [(0, qx.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: Qb(Yb)
-                }), Vb > 1 && (0, sb.jsx)("div", {
+                  children: gx(Zx)
+                }), Px > 1 && (0, qx.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, bL.R)(Vb)
+                  children: (0, xp.O)(Px)
                 })]
-              }), null !== Hb && (0, sb.jsx)("div", {
+              }), null !== Ux && (0, qx.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, bL.gb)(Hb)
+                children: (0, xp.cb)(Ux)
               })]
             })]
-          }, Yb)
+          }, Zx)
         }))
       })
     }
-    const GL = {
+    const Np = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      TL = {
+      lp = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -595,8 +595,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      kL = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      iL = {
+      Ip = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      cp = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -604,83 +604,83 @@ export const modules = {
         5: "cookie"
       };
 
-    function aL(bb) {
+    function vp(xx) {
       let {
-        presence: Lb,
-        portraitPhone: Qb,
-        hidden: Vb,
-        actionButtons: Hb,
-        joystickFixed: Sb,
-        keysAbove: rb,
-        auraBar: mb,
-        trayState: Ab,
-        moved: wb
-      } = bb;
+        presence: px,
+        portraitPhone: gx,
+        hidden: Px,
+        actionButtons: Ux,
+        joystickFixed: bx,
+        keysAbove: Fx,
+        auraBar: zx,
+        trayState: kx,
+        moved: ax
+      } = xx;
       const {
-        t: Xb
-      } = (0, Yb.F)(), {
-        faces: Gb,
-        items: Tb
-      } = Lb, kb = bb => ({
-        HudPreviewGhost: (0, jb.D)(bb).some((bb => Vb.has(bb)))
+        t: wx
+      } = (0, Zx.D)(), {
+        faces: Nx,
+        items: lx
+      } = px, Ix = xx => ({
+        HudPreviewGhost: (0, yx.N)(xx).some((xx => Px.has(xx)))
       });
-      return (0, sb.jsxs)("div", {
+      return (0, qx.jsxs)("div", {
         className: "InGameUi HudPreviewInGameUi",
-        children: [(0, sb.jsx)("div", {
+        children: [(0, qx.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: (0, sb.jsxs)("div", {
+          children: (0, qx.jsxs)("div", {
             className: "InGameHeader",
-            children: [(0, sb.jsx)("div", {
+            children: [(0, qx.jsx)("div", {
               className: "InGameHeaderLogo",
               children: "bloxd.io"
-            }), (0, sb.jsx)("div", {
+            }), (0, qx.jsx)("div", {
               className: "InGameHeaderSpacer"
-            }), (0, sb.jsx)("div", {
+            }), (0, qx.jsx)("div", {
               className: "InGameHeaderGameName",
-              children: Xb("hudLayout:previewGameName")
+              children: wx("hudLayout:previewGameName")
             })]
           })
-        }), (0, sb.jsx)("div", {
+        }), (0, qx.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, sb.jsx)("div", {
+          children: (0, qx.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, sb.jsxs)("div", {
+            children: (0, qx.jsxs)("div", {
               className: "Chat",
-              children: [(0, sb.jsx)("div", {
+              children: [(0, qx.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [Xb("hudLayout:previewChatLine"), Xb("hudLayout:previewChatJoined", {
+                children: [wx("hudLayout:previewChatLine"), wx("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), Xb("hudLayout:previewChatJoined", {
+                }), wx("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((bb => (0, sb.jsx)("div", {
+                })].map((xx => (0, qx.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, sb.jsx)("div", {
+                  children: (0, qx.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, sb.jsx)("div", {
+                    children: (0, qx.jsx)("div", {
                       className: "IndividualText",
-                      children: bb
+                      children: xx
                     })
                   })
-                }, bb)))
-              }), (0, sb.jsxs)("div", {
+                }, xx)))
+              }), (0, qx.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, sb.jsx)("button", {
+                children: [(0, qx.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: fb()("ChatIconWrapper SmallTextLight", kb("chat")),
-                  ...QL("chat"),
-                  children: (0, sb.jsx)(ob.b, {
+                  className: fx()("ChatIconWrapper SmallTextLight", Ix("chat")),
+                  ...gp("chat"),
+                  children: (0, qx.jsx)(Xx.b, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, sb.jsx)("div", {
+                }), (0, qx.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, sb.jsx)("button", {
+                  children: (0, qx.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: fb()("QuickChatIconWrapper SmallTextLight", kb("quickChat")),
-                    ...QL("quickChat"),
-                    children: (0, sb.jsx)(ob.b, {
+                    className: fx()("QuickChatIconWrapper SmallTextLight", Ix("quickChat")),
+                    ...gp("quickChat"),
+                    children: (0, qx.jsx)(Xx.b, {
                       name: "comment-smile",
                       className: "QuickChatIcon"
                     })
@@ -689,269 +689,269 @@ export const modules = {
               })]
             })
           })
-        }), (0, sb.jsx)("div", {
+        }), (0, qx.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, sb.jsxs)("div", {
+          children: (0, qx.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, sb.jsx)("div", {
+            children: [(0, qx.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, sb.jsx)("div", {
+              children: (0, qx.jsx)("div", {
                 className: "TopRightIconsContainer",
-                ...QL("menu"),
-                children: (0, sb.jsx)(fL, {
-                  portraitPhone: Qb,
-                  icons: Lb.rowIcons,
-                  pinnedIcons: Lb.pinnedIcons,
-                  hidden: Vb,
-                  trayState: Ab,
-                  moved: wb
+                ...gp("menu"),
+                children: (0, qx.jsx)(fp, {
+                  portraitPhone: gx,
+                  icons: px.rowIcons,
+                  pinnedIcons: px.pinnedIcons,
+                  hidden: Px,
+                  trayState: kx,
+                  moved: ax
                 })
               })
-            }), Fb.featureFlags.useSocialFeatures && (0, sb.jsx)("div", {
+            }), sx.featureFlags.useSocialFeatures && (0, qx.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, sb.jsx)(FL, {})
+              children: (0, qx.jsx)(sp, {})
             })]
           })
-        }), (0, sb.jsx)("div", {
+        }), (0, qx.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, sb.jsx)("div", {
+        }), (0, qx.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, sb.jsxs)("div", {
+          children: (0, qx.jsxs)("div", {
             className: "TouchInteractKey",
-            ...QL("interact"),
-            children: [(0, sb.jsx)("div", {
+            ...gp("interact"),
+            children: [(0, qx.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, sb.jsx)(ob.b, {
+              children: (0, qx.jsx)(Xx.b, {
                 name: "hand-back-point-up"
               })
-            }), (0, sb.jsx)("div", {
-              children: Xb("hudLayout:previewInteract")
+            }), (0, qx.jsx)("div", {
+              children: wx("hudLayout:previewInteract")
             })]
           })
-        }), (0, sb.jsx)("div", {
+        }), (0, qx.jsx)("div", {
           className: "BottomCentre",
-          children: (0, sb.jsxs)("div", {
+          children: (0, qx.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, sb.jsx)("div", {
+            children: [(0, qx.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, sb.jsx)(XL, {
-                ghost: Vb.has("effects")
+              children: (0, qx.jsx)(wp, {
+                ghost: Px.has("effects")
               })
-            }), (0, sb.jsxs)("div", {
+            }), (0, qx.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, sb.jsx)("div", {
+              children: [(0, qx.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...QL("hotbar"),
-                children: (0, sb.jsx)("div", {
+                ...gp("hotbar"),
+                children: (0, qx.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, sb.jsxs)("div", {
+                  children: (0, qx.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, sb.jsx)("div", {
+                    children: [(0, qx.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, sb.jsxs)("div", {
+                    }), (0, qx.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, sb.jsx)(ob.b, {
+                      children: [(0, qx.jsx)(Xx.b, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), mb && (0, sb.jsxs)("div", {
+              }), zx && (0, qx.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, sb.jsxs)("div", {
+                children: [(0, qx.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, sb.jsx)("img", {
+                  children: [(0, qx.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, db.f)("glint"),
+                    src: (0, Ax.e)("glint"),
                     alt: ""
-                  }), (0, sb.jsx)("div", {
+                  }), (0, qx.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, sb.jsx)("div", {
+                }), (0, qx.jsx)("div", {
                   className: "AuraBar",
-                  children: (0, sb.jsx)("div", {
+                  children: (0, qx.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, sb.jsx)("div", {
+              }), (0, qx.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, sb.jsx)("div", {
-                  className: fb()("HotBarContainer Touch", {
-                    KeysAbove: rb
+                children: (0, qx.jsx)("div", {
+                  className: fx()("HotBarContainer Touch", {
+                    KeysAbove: Fx
                   }),
-                  children: (0, sb.jsxs)("div", {
+                  children: (0, qx.jsxs)("div", {
                     className: "HotBar",
-                    ...QL("hotbar"),
-                    children: [(0, sb.jsxs)("div", {
-                      className: fb()("TouchInventoryKeys", {
-                        NoAuraBar: !mb
+                    ...gp("hotbar"),
+                    children: [(0, qx.jsxs)("div", {
+                      className: fx()("TouchInventoryKeys", {
+                        NoAuraBar: !zx
                       }),
-                      children: [(0, sb.jsx)("div", {
-                        className: fb()("TouchInventoryKey ShopKey", kb("shop"), {
-                          Hidden: !Lb.shop
+                      children: [(0, qx.jsx)("div", {
+                        className: fx()("TouchInventoryKey ShopKey", Ix("shop"), {
+                          Hidden: !px.shop
                         }),
-                        ...QL("shop"),
-                        children: (0, sb.jsx)("div", {
+                        ...gp("shop"),
+                        children: (0, qx.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, sb.jsx)("div", {
+                          children: (0, qx.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, sb.jsx)(ob.b, {
+                            children: (0, qx.jsx)(Xx.b, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, sb.jsx)("div", {
-                        className: fb()("TouchInventoryKey BagKey", kb("bag"), {
-                          Hidden: !Lb.bag
+                      }), (0, qx.jsx)("div", {
+                        className: fx()("TouchInventoryKey BagKey", Ix("bag"), {
+                          Hidden: !px.bag
                         }),
-                        ...QL("bag"),
-                        children: (0, sb.jsx)("div", {
+                        ...gp("bag"),
+                        children: (0, qx.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, sb.jsx)("div", {
+                          children: (0, qx.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, sb.jsx)(ob.b, {
+                            children: (0, qx.jsx)(Xx.b, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, sb.jsx)(AL, {
+                    }), (0, qx.jsx)(kp, {
                       next: !1,
-                      hidden: Vb.has("arrows")
-                    }), (0, sb.jsxs)("div", {
+                      hidden: Px.has("arrows")
+                    }), (0, qx.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== Tb && Tb.map(((bb, Lb) => (0, sb.jsx)(VL, {
-                        item: bb,
-                        selected: bb.classList.contains("Selected")
-                      }, Lb))), null === Tb && kL.map((bb => {
-                        const Lb = iL[bb];
-                        return (0, sb.jsx)("div", {
-                          className: fb()("InvenItem", {
-                            Selected: 0 === bb
+                      children: [null !== lx && lx.map(((xx, px) => (0, qx.jsx)(Pp, {
+                        item: xx,
+                        selected: xx.classList.contains("Selected")
+                      }, px))), null === lx && Ip.map((xx => {
+                        const px = cp[xx];
+                        return (0, qx.jsx)("div", {
+                          className: fx()("InvenItem", {
+                            Selected: 0 === xx
                           }),
-                          children: Lb && (0, sb.jsx)("div", {
+                          children: px && (0, qx.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, sb.jsx)(ob.b, {
-                              name: Lb
+                            children: (0, qx.jsx)(Xx.b, {
+                              name: px
                             })
                           })
-                        }, bb)
+                        }, xx)
                       }))]
-                    }), (0, sb.jsx)(AL, {
+                    }), (0, qx.jsx)(kp, {
                       next: !0,
-                      hidden: Vb.has("arrows")
+                      hidden: Px.has("arrows")
                     })]
                   })
                 })
               })]
-            }), (0, sb.jsx)("div", {
+            }), (0, qx.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, sb.jsxs)("div", {
+              children: (0, qx.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== Gb && LL.j.map((bb => {
-                  const Lb = Gb[bb];
-                  return !Lb && "U" === bb && Hb && Gb.A ? (0, sb.jsx)(YL, {
+                children: [null !== Nx && pp.g.map((xx => {
+                  const px = Nx[xx];
+                  return !px && "U" === xx && Ux && Nx.A ? (0, qx.jsx)(Zp, {
                     id: "use",
-                    slot: bb,
+                    slot: xx,
                     icon: "hand-back-point-up",
                     className: "HudPreviewContextSlot",
-                    hidden: Vb
-                  }, bb) : Lb && (0, sb.jsx)(YL, {
-                    id: LL.g[bb],
-                    slot: bb,
-                    face: Lb,
-                    className: GL[bb],
-                    hidden: Vb
-                  }, bb)
-                })), (0, LL.s)(Lb, Hb).map((bb => (0, sb.jsx)(YL, {
-                  id: LL.g[bb],
-                  slot: bb,
-                  icon: TL[bb].icon,
-                  label: Xb(TL[bb].labelKey),
+                    hidden: Px
+                  }, xx) : px && (0, qx.jsx)(Zp, {
+                    id: pp.e[xx],
+                    slot: xx,
+                    face: px,
+                    className: Np[xx],
+                    hidden: Px
+                  }, xx)
+                })), (0, pp.r)(px, Ux).map((xx => (0, qx.jsx)(Zp, {
+                  id: pp.e[xx],
+                  slot: xx,
+                  icon: lp[xx].icon,
+                  label: wx(lp[xx].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: Vb
-                }, bb))), null === Gb && (0, sb.jsxs)(sb.Fragment, {
-                  children: [(0, sb.jsx)(YL, {
+                  hidden: Px
+                }, xx))), null === Nx && (0, qx.jsxs)(qx.Fragment, {
+                  children: [(0, qx.jsx)(Zp, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: Vb
-                  }), (0, sb.jsx)(YL, {
+                    hidden: Px
+                  }), (0, qx.jsx)(Zp, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: Vb
-                  }), Hb && (0, sb.jsxs)(sb.Fragment, {
-                    children: [(0, sb.jsx)(YL, {
+                    hidden: Px
+                  }), Ux && (0, qx.jsxs)(qx.Fragment, {
+                    children: [(0, qx.jsx)(Zp, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: Vb
-                    }), (0, sb.jsx)(YL, {
+                      hidden: Px
+                    }), (0, qx.jsx)(Zp, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: Vb
+                      hidden: Px
                     })]
-                  }), (0, LL.l)(Hb).map((bb => (0, sb.jsx)(YL, {
-                    id: LL.g[bb],
-                    slot: bb,
-                    icon: TL[bb].icon,
-                    label: Xb(TL[bb].labelKey),
-                    hidden: Vb
-                  }, bb))), (0, sb.jsx)(YL, {
+                  }), (0, pp.k)(Ux).map((xx => (0, qx.jsx)(Zp, {
+                    id: pp.e[xx],
+                    slot: xx,
+                    icon: lp[xx].icon,
+                    label: wx(lp[xx].labelKey),
+                    hidden: Px
+                  }, xx))), (0, qx.jsx)(Zp, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: Vb
-                  }), (0, sb.jsx)(YL, {
+                    hidden: Px
+                  }), (0, qx.jsx)(Zp, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: Vb
-                  }), (0, sb.jsx)(YL, {
+                    hidden: Px
+                  }), (0, qx.jsx)(Zp, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: Vb
+                    hidden: Px
                   })]
                 })]
               })
             })]
           })
-        }), (0, sb.jsxs)("div", {
+        }), (0, qx.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, sb.jsx)("div", {
+          children: [(0, qx.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, sb.jsxs)("div", {
-              className: fb()("Joystick Resting HudPreviewJoystick", {
-                Floating: !Sb
+            children: (0, qx.jsxs)("div", {
+              className: fx()("Joystick Resting HudPreviewJoystick", {
+                Floating: !bx
               }),
-              ...QL("joystick"),
-              children: [(0, sb.jsx)("div", {
+              ...gp("joystick"),
+              children: [(0, qx.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, sb.jsx)("div", {
+              }), (0, qx.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), Lb.sprint && (0, sb.jsx)("div", {
-            className: fb()("TouchSprintHit", kb("sprint"), {
-              AtHome: !Sb
+          }), px.sprint && (0, qx.jsx)("div", {
+            className: fx()("TouchSprintHit", Ix("sprint"), {
+              AtHome: !bx
             }),
-            ...QL("sprint"),
-            children: (0, sb.jsx)("div", {
+            ...gp("sprint"),
+            children: (0, qx.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, sb.jsx)(ob.b, {
+              children: (0, qx.jsx)(Xx.b, {
                 name: "person-running"
               })
             })
@@ -960,1186 +960,1186 @@ export const modules = {
       })
     }
 
-    function lL() {
-      const [bb, Lb] = (0, Vb.useState)({}), Qb = (0, Vb.useCallback)((bb => {
-        Lb((Lb => [...new Set([...Object.keys(Lb), ...Object.keys(bb)])].every((Qb => Lb[Qb] === bb[Qb])) ? Lb : bb))
+    function dp() {
+      const [xx, px] = (0, Px.useState)({}), gx = (0, Px.useCallback)((xx => {
+        px((px => [...new Set([...Object.keys(px), ...Object.keys(xx)])].every((gx => px[gx] === xx[gx])) ? px : xx))
       }), []);
-      return [bb, Qb]
+      return [xx, gx]
     }
-    const NL = .05;
+    const Yp = .05;
 
-    function sL(bb) {
-      var Lb;
+    function qp(xx) {
+      var px;
       let {
-        selected: Qb,
-        layout: Vb,
-        actionButtons: Hb,
-        keyNames: Sb,
-        overlaps: rb,
-        scaleCaps: Ab,
-        joystickFixed: Fb,
-        onScale: wb,
-        onHidden: Xb,
-        onReset: Gb,
-        locked: Tb,
-        lockable: kb,
-        onLocked: ib,
-        extra: ab
-      } = bb;
+        selected: gx,
+        layout: Px,
+        actionButtons: Ux,
+        keyNames: bx,
+        overlaps: Fx,
+        scaleCaps: kx,
+        joystickFixed: sx,
+        onScale: ax,
+        onHidden: wx,
+        onReset: Nx,
+        locked: lx,
+        lockable: Ix,
+        onLocked: cx,
+        extra: vx
+      } = xx;
       const {
-        t: lb
-      } = (0, Yb.F)(), Nb = Qb ? jb.d[Qb] : null, xb = null !== Qb && Tb.has(Qb), zb = Qb ? (0, gb.F)(Vb.hudElements, Qb)[2] : 1, Pb = null !== (Lb = Qb && Ab[Qb]) && void 0 !== Lb ? Lb : gb.g, Jb = bb => {
-        Qb && wb(Qb, Math.min(Pb, Math.round(100 * (zb + .1 * bb)) / 100))
+        t: dx
+      } = (0, Zx.D)(), Yx = gx ? yx.i[gx] : null, hx = null !== gx && lx.has(gx), nx = gx ? (0, Lx.F)(Px.hudElements, gx)[2] : 1, ox = null !== (px = gx && kx[gx]) && void 0 !== px ? px : Lx.l, Tx = xx => {
+        gx && ax(gx, Math.min(ox, Math.round(100 * (nx + .1 * xx)) / 100))
       };
-      return (0, sb.jsxs)(sb.Fragment, {
-        children: [(0, sb.jsxs)("div", {
-          className: fb()("HudQuickName SmallTextBold", {
-            Overlap: rb.length > 0
+      return (0, qx.jsxs)(qx.Fragment, {
+        children: [(0, qx.jsxs)("div", {
+          className: fx()("HudQuickName SmallTextBold", {
+            Overlap: Fx.length > 0
           }),
-          children: [rb.length > 0 && (0, sb.jsx)(ob.b, {
+          children: [Fx.length > 0 && (0, qx.jsx)(Xx.b, {
             name: "triangle-exclamation"
-          }), Nb ? (0, jb.s)(Nb.id, Hb, lb, Sb) : lb("hudLayout:fullScreenHint"), rb.length > 0 && (0, sb.jsx)("span", {
+          }), Yx ? (0, yx.A)(Yx.id, Ux, dx, bx) : dx("hudLayout:fullScreenHint"), Fx.length > 0 && (0, qx.jsx)("span", {
             className: "HudQuickOverlap",
-            children: lb("hudLayout:overlapsShort", {
-              names: (0, jb.q)(rb, Hb, lb, Sb)
+            children: dx("hudLayout:overlapsShort", {
+              names: (0, yx.y)(Fx, Ux, dx, bx)
             })
           })]
-        }), (null === Nb || void 0 === Nb ? void 0 : Nb.scale) && (0, sb.jsxs)("div", {
+        }), (null === Yx || void 0 === Yx ? void 0 : Yx.scale) && (0, qx.jsxs)("div", {
           className: "HudQuickSize",
-          children: [(0, sb.jsx)(mb.ab, {
-            disabled: xb || zb <= gb.h,
-            ariaLabel: lb("hudLayout:smaller"),
+          children: [(0, qx.jsx)(zx.S, {
+            disabled: hx || nx <= Lx.n,
+            ariaLabel: dx("hudLayout:smaller"),
             onClick: () => {
-              Jb(-1)
+              Tx(-1)
             },
-            children: (0, sb.jsx)(ob.b, {
+            children: (0, qx.jsx)(Xx.b, {
               name: "minus"
             })
-          }), (0, sb.jsx)("span", {
+          }), (0, qx.jsx)("span", {
             className: "HudQuickSizeValue",
-            children: `${Math.round(100*zb)}%`
-          }), (0, sb.jsx)(mb.ab, {
-            disabled: xb || zb >= Pb,
-            ariaLabel: lb("hudLayout:larger"),
+            children: `${Math.round(100*nx)}%`
+          }), (0, qx.jsx)(zx.S, {
+            disabled: hx || nx >= ox,
+            ariaLabel: dx("hudLayout:larger"),
             onClick: () => {
-              Jb(1)
+              Tx(1)
             },
-            children: (0, sb.jsx)(ob.b, {
+            children: (0, qx.jsx)(Xx.b, {
               name: "plus"
             })
           })]
-        }), (Nb || ab) && (0, sb.jsxs)("div", {
+        }), (Yx || vx) && (0, qx.jsxs)("div", {
           className: "HudQuickActions",
-          children: [Nb && (0, sb.jsxs)(sb.Fragment, {
-            children: [(0, sb.jsx)(Bb, {
-              id: Nb.id,
-              actionButtons: Hb,
-              keyNames: Sb,
-              locked: xb,
-              lockable: kb(Nb.id),
-              onLocked: ib
-            }), (0, sb.jsx)(Eb, {
-              id: Nb.id,
-              elements: Vb.hudElements,
-              actionButtons: Hb,
-              keyNames: Sb,
-              onHidden: Xb
-            }), (0, sb.jsx)(Ob, {
-              id: Nb.id,
-              elements: Vb.hudElements,
-              actionButtons: Hb,
-              keyNames: Sb,
-              locked: xb,
-              onReset: Gb
-            }), ub(Nb.id, Fb) && (0, sb.jsx)(cb, {})]
-          }), ab]
+          children: [Yx && (0, qx.jsxs)(qx.Fragment, {
+            children: [(0, qx.jsx)(Kx, {
+              id: Yx.id,
+              actionButtons: Ux,
+              keyNames: bx,
+              locked: hx,
+              lockable: Ix(Yx.id),
+              onLocked: cx
+            }), (0, qx.jsx)(Jx, {
+              id: Yx.id,
+              elements: Px.hudElements,
+              actionButtons: Ux,
+              keyNames: bx,
+              onHidden: wx
+            }), (0, qx.jsx)(Qx, {
+              id: Yx.id,
+              elements: Px.hudElements,
+              actionButtons: Ux,
+              keyNames: bx,
+              locked: hx,
+              onReset: Nx
+            }), Mx(Yx.id, sx) && (0, qx.jsx)(Gx, {})]
+          }), vx]
         })]
       })
     }
-    var xL = Qb(1395),
-      zL = Qb(5963);
-    const PL = "HudPreviewDoc",
-      gL = {
+    var hp = gx(1363),
+      np = gx(5977);
+    const op = "HudPreviewDoc",
+      Lp = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      JL = new Set([PL, ...Object.values(gL)]),
-      eL = new Set(gb.z.map(Rb.v)),
-      KL = new Set(Rb.g),
-      pL = 'style, link[rel="stylesheet"]';
+      Tp = new Set([op, ...Object.values(Lp)]),
+      Cp = new Set(Lx.y.map(Rx.D)),
+      Hp = new Set(Rx.l),
+      Bp = 'style, link[rel="stylesheet"]';
 
-    function ML(bb, Lb, Qb, Yb) {
-      const Vb = new Map,
-        Hb = new Set,
-        Sb = new URL(bb.baseURI).origin,
-        rb = Lb => {
-          var Qb;
-          if ("LINK" !== Lb.nodeName) return !0;
-          const Yb = null === (Qb = Lb.getAttribute("href")) || void 0 === Qb ? void 0 : Qb.trim();
-          if (!Yb) return !1;
+    function ep(xx, px, gx, Zx) {
+      const Px = new Map,
+        Ux = new Set,
+        bx = new URL(xx.baseURI).origin,
+        Fx = px => {
+          var gx;
+          if ("LINK" !== px.nodeName) return !0;
+          const Zx = null === (gx = px.getAttribute("href")) || void 0 === gx ? void 0 : gx.trim();
+          if (!Zx) return !1;
           try {
-            return new URL(Yb, bb.baseURI).origin === Sb
+            return new URL(Zx, xx.baseURI).origin === bx
           } catch {
             return !1
           }
         };
-      let fb = null;
-      const mb = () => {
-          fb !== (0 === Hb.size) && (fb = 0 === Hb.size, null === Yb || void 0 === Yb || Yb(fb))
+      let fx = null;
+      const zx = () => {
+          fx !== (0 === Ux.size) && (fx = 0 === Ux.size, null === Zx || void 0 === Zx || Zx(fx))
         },
-        Ab = bb => {
-          const Lb = bb.cloneNode(!0);
-          if ("LINK" === Lb.tagName) {
-            Hb.add(Lb);
-            const bb = () => {
-              Hb.delete(Lb), mb()
+        kx = xx => {
+          const px = xx.cloneNode(!0);
+          if ("LINK" === px.tagName) {
+            Ux.add(px);
+            const xx = () => {
+              Ux.delete(px), zx()
             };
-            Lb.addEventListener("load", bb), Lb.addEventListener("error", bb), Qb && Lb.addEventListener("load", Qb)
+            px.addEventListener("load", xx), px.addEventListener("error", xx), gx && px.addEventListener("load", gx)
           }
-          return Lb
+          return px
         },
-        Fb = () => {
-          const Yb = function(bb) {
-              const Lb = [...bb.body.children].filter((bb => bb.matches(pL)));
-              return [...bb.head.querySelectorAll(pL), ...Lb]
-            }(bb).filter(rb),
-            Sb = new Set(Yb);
-          for (const [bb, Lb] of Vb) Sb.has(bb) || (Lb.remove(), Vb.delete(bb), Hb.delete(Lb));
-          let fb = null;
-          for (let bb = Yb.length - 1; bb >= 0; bb--) {
-            const Hb = Yb[bb];
-            let Sb = Vb.get(Hb);
-            Sb ? "STYLE" === Hb.tagName && Sb.textContent !== Hb.textContent && (Sb.textContent = Hb.textContent, null === Qb || void 0 === Qb || Qb()) : (Sb = Ab(Hb), Vb.set(Hb, Sb), Lb.head.insertBefore(Sb, fb)), fb = Sb
+        sx = () => {
+          const Zx = function(xx) {
+              const px = [...xx.body.children].filter((xx => xx.matches(Bp)));
+              return [...xx.head.querySelectorAll(Bp), ...px]
+            }(xx).filter(Fx),
+            bx = new Set(Zx);
+          for (const [xx, px] of Px) bx.has(xx) || (px.remove(), Px.delete(xx), Ux.delete(px));
+          let fx = null;
+          for (let xx = Zx.length - 1; xx >= 0; xx--) {
+            const Ux = Zx[xx];
+            let bx = Px.get(Ux);
+            bx ? "STYLE" === Ux.tagName && bx.textContent !== Ux.textContent && (bx.textContent = Ux.textContent, null === gx || void 0 === gx || gx()) : (bx = kx(Ux), Px.set(Ux, bx), px.head.insertBefore(bx, fx)), fx = bx
           }
-          mb()
+          zx()
         };
-      Fb();
-      const wb = new MutationObserver(Fb);
-      return wb.observe(bb.head, {
+      sx();
+      const ax = new MutationObserver(sx);
+      return ax.observe(xx.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), wb.observe(bb.body, {
+      }), ax.observe(xx.body, {
         childList: !0
       }), () => {
-        wb.disconnect()
+        ax.disconnect()
       }
     }
 
-    function oL(bb, Lb, Qb) {
+    function Xp(xx, px, gx) {
       let {
-        keysAbove: Yb
-      } = Qb;
-      const Vb = [...bb.documentElement.classList].filter((bb => !JL.has(bb) && !KL.has(bb))),
-        Hb = [...Lb.documentElement.classList].filter((bb => KL.has(bb))),
-        Sb = [PL, gL.hotbar, gL.hasShop, gL.hasBag];
-      Yb && Sb.push(gL.keysAbove), Lb.documentElement.className = [...Vb, ...Sb, ...Hb].join(" ")
+        keysAbove: Zx
+      } = gx;
+      const Px = [...xx.documentElement.classList].filter((xx => !Tp.has(xx) && !Hp.has(xx))),
+        Ux = [...px.documentElement.classList].filter((xx => Hp.has(xx))),
+        bx = [op, Lp.hotbar, Lp.hasShop, Lp.hasBag];
+      Zx && bx.push(Lp.keysAbove), px.documentElement.className = [...Px, ...bx, ...Ux].join(" ")
     }
-    const jL = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
+    const yp = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
 
-    function IL(bb, Lb, Qb, Yb, Vb) {
-      const Hb = (0, gb.D)(Qb, Yb, "joystick"),
-        Sb = (0, Rb.w)((0, Rb.G)(Qb, Yb, Vb), Yb),
-        rb = Sb.classes.filter((bb => !eL.has(bb))),
-        fb = Lb.documentElement,
-        mb = Qb.hudLayouts[Yb].hudSafe,
-        Ab = (0, Rb.A)(mb, window.innerWidth, window.innerHeight, EL(), mb ? (0, Rb.I)(Lb) : 0);
-      (0, Rb.M)({
-        ...Sb,
-        classes: rb
+    function Dp(xx, px, gx, Zx, Px) {
+      const Ux = (0, Lx.B)(gx, Zx, "joystick"),
+        bx = (0, Rx.H)((0, Rx.S)(gx, Zx, Px), Zx),
+        Fx = bx.classes.filter((xx => !Cp.has(xx))),
+        fx = px.documentElement,
+        zx = gx.hudLayouts[Zx].hudSafe,
+        kx = (0, Rx.N)(zx, window.innerWidth, window.innerHeight, Jp(), zx ? (0, Rx.W)(px) : 0);
+      (0, Rx.X)({
+        ...bx,
+        classes: Fx
       }, {
-        vars: fb,
-        safe: fb,
-        classes: fb
-      }), fb.style.setProperty("--preview-joystick-shift-left", `${Ab[3]}px`), fb.style.setProperty("--preview-joystick-shift-bottom", `${Ab[2]}px`), fb.style.setProperty("--preview-joystick-scale", String(Hb[2])), (0, zL.e)(fb, Lb, Qb, Yb);
-      for (const Fb of jL) fb.style.setProperty(Fb, bb.documentElement.style.getPropertyValue(Fb) || "0px")
+        vars: fx,
+        safe: fx,
+        classes: fx
+      }), fx.style.setProperty("--preview-joystick-shift-left", `${kx[3]}px`), fx.style.setProperty("--preview-joystick-shift-bottom", `${kx[2]}px`), fx.style.setProperty("--preview-joystick-scale", String(Ux[2])), (0, np.f)(fx, px, gx, Zx);
+      for (const sx of yp) fx.style.setProperty(sx, xx.documentElement.style.getPropertyValue(sx) || "0px")
     }
 
-    function EL() {
-      return (0, Rb.D)(Ab.c.get("notchSize"), window.innerWidth, window.innerHeight)
+    function Jp() {
+      return (0, Rx.P)(kx.e.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function OL(bb) {
-      return (0, Rb.p)(EL(), (0, Rb.I)(bb))
+    function Qp(xx) {
+      return (0, Rx.x)(Jp(), (0, Rx.W)(xx))
     }
 
-    function BL(bb, Lb, Qb) {
-      const Yb = bb.documentElement.style,
-        Vb = (0, Rb.C)(Lb),
-        Hb = Yb.getPropertyValue(Vb);
+    function Kp(xx, px, gx) {
+      const Zx = xx.documentElement.style,
+        Px = (0, Rx.O)(px),
+        Ux = Zx.getPropertyValue(Px);
       try {
-        return Qb((bb => {
-          Yb.setProperty(Vb, String(bb))
+        return gx((xx => {
+          Zx.setProperty(Px, String(xx))
         }))
       } finally {
-        "" === Hb ? Yb.removeProperty(Vb) : Yb.setProperty(Vb, Hb)
+        "" === Ux ? Zx.removeProperty(Px) : Zx.setProperty(Px, Ux)
       }
     }
 
-    function hL(bb, Lb) {
-      const [Qb, Yb] = BL(bb, "hotbar", (Lb => {
-        const Qb = Qb => {
-          var Yb, Vb;
-          return Lb(Qb), null !== (Yb = null === (Vb = bb.querySelector(".HotBarGameItemsContainer")) || void 0 === Vb ? void 0 : Vb.getBoundingClientRect().width) && void 0 !== Yb ? Yb : 0
+    function Wp(xx, px) {
+      const [gx, Zx] = Kp(xx, "hotbar", (px => {
+        const gx = gx => {
+          var Zx, Px;
+          return px(gx), null !== (Zx = null === (Px = xx.querySelector(".HotBarGameItemsContainer")) || void 0 === Px ? void 0 : Px.getBoundingClientRect().width) && void 0 !== Zx ? Zx : 0
         };
-        return [Qb(1), Qb(gb.g)]
+        return [gx(1), gx(Lx.l)]
       }));
-      return Qb <= 0 ? gb.g : Math.min(gb.g, Math.max(1, Math.floor(Yb / Qb / Lb + 1e-6) * Lb))
+      return gx <= 0 ? Lx.l : Math.min(Lx.l, Math.max(1, Math.floor(Zx / gx / px + 1e-6) * px))
     }
-    const tL = 3,
-      CL = .5,
-      qL = bb => bb.right - bb.left;
-    const uL = (bb, Lb) => Math.abs((0, Zb.c)(bb).x - (0, Zb.c)(Lb).x) + Math.abs((0, Zb.c)(bb).y - (0, Zb.c)(Lb).y) + Math.abs(qL(bb) - qL(Lb));
+    const tp = 3,
+      Op = .5,
+      Vp = xx => xx.right - xx.left;
+    const Mp = (xx, px) => Math.abs((0, mx.b)(xx).x - (0, mx.b)(px).x) + Math.abs((0, mx.b)(xx).y - (0, mx.b)(px).y) + Math.abs(Vp(xx) - Vp(px));
 
-    function cL(bb, Lb, Qb, Yb, Vb) {
+    function Gp(xx, px, gx, Zx, Px) {
       let {
-        canKeep: Hb = () => !0,
-        passes: Sb = tL,
-        before: rb
+        canKeep: Ux = () => !0,
+        passes: bx = tp,
+        before: Fx
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const fb = Lb.hudLayouts[Qb].hudLocked.filter(Hb);
-      if (0 === fb.length) return Lb;
-      const mb = [...jb.b].filter((Yb => !fb.includes(Yb) && (0, gb.D)(bb, Qb, Yb).join() === (0, gb.D)(Lb, Qb, Yb).join())),
-        Ab = bb => {
-          const Lb = (0, Zb.M)(mb.flatMap((Lb => bb[Lb] ? [bb[Lb]] : [])));
+      const fx = px.hudLayouts[gx].hudLocked.filter(Ux);
+      if (0 === fx.length) return px;
+      const zx = [...yx.c].filter((Zx => !fx.includes(Zx) && (0, Lx.B)(xx, gx, Zx).join() === (0, Lx.B)(px, gx, Zx).join())),
+        kx = xx => {
+          const px = (0, mx.C)(zx.flatMap((px => xx[px] ? [xx[px]] : [])));
           return {
-            ...bb,
-            cluster: null !== Lb && void 0 !== Lb ? Lb : void 0
+            ...xx,
+            cluster: null !== px && void 0 !== px ? px : void 0
           }
         };
-      let Fb = null;
-      const wb = bb => {
-          Fb = bb;
-          const Lb = Vb(bb);
-          return Lb && {
-            ...Lb,
-            boxes: Ab(Lb.boxes)
+      let sx = null;
+      const ax = xx => {
+          sx = xx;
+          const px = Px(xx);
+          return px && {
+            ...px,
+            boxes: kx(px.boxes)
           }
         },
-        Xb = rb ? {
-          ...rb,
-          boxes: Ab(rb.boxes)
-        } : wb(bb),
-        Gb = Xb && wb(Lb);
-      if (!Xb || !Gb) return Lb;
-      const Tb = Xb.boxes;
-      let kb = Gb.boxes;
-      const ib = Xb.keysAbove !== Gb.keysAbove,
-        ab = ib || Boolean(Xb.shopAlone) !== Boolean(Gb.shopAlone),
-        lb = new Set(fb.filter((bb => !(0, jb.u)(bb) || !("bag" === bb ? ib : ab))));
-      let Nb = Lb;
-      for (let zb = 0; zb < Sb && lb.size > 0; zb++) {
-        var sb, xb;
-        const bb = new Map;
-        for (const Lb of lb) {
-          const Vb = Tb[Lb],
-            Hb = kb[Lb],
-            Sb = Vb && Hb ? yL(Lb, (0, gb.D)(Nb, Qb, Lb), Vb, Hb, Yb) : null;
-          Sb ? bb.set(Lb, Sb) : lb.delete(Lb)
+        wx = Fx ? {
+          ...Fx,
+          boxes: kx(Fx.boxes)
+        } : ax(xx),
+        Nx = wx && ax(px);
+      if (!wx || !Nx) return px;
+      const lx = wx.boxes;
+      let Ix = Nx.boxes;
+      const cx = wx.keysAbove !== Nx.keysAbove,
+        vx = cx || Boolean(wx.shopAlone) !== Boolean(Nx.shopAlone),
+        dx = new Set(fx.filter((xx => !(0, yx.B)(xx) || !("bag" === xx ? cx : vx))));
+      let Yx = px;
+      for (let nx = 0; nx < bx && dx.size > 0; nx++) {
+        var qx, hx;
+        const xx = new Map;
+        for (const px of dx) {
+          const Px = lx[px],
+            Ux = Ix[px],
+            bx = Px && Ux ? Sp(px, (0, Lx.B)(Yx, gx, px), Px, Ux, Zx) : null;
+          bx ? xx.set(px, bx) : dx.delete(px)
         }
-        if (0 === bb.size) break;
-        let Vb = Nb;
-        for (const [Lb, Yb] of bb) Vb = (0, gb.pb)(Vb, Qb, Lb, Yb);
-        const Hb = null === (sb = wb(Vb)) || void 0 === sb ? void 0 : sb.boxes;
-        if (!Hb) return Lb;
-        let Sb = Nb;
-        for (const [Lb, Yb] of bb) {
-          const bb = Hb[Lb];
-          bb && uL(Tb[Lb], bb) < uL(Tb[Lb], kb[Lb]) - CL ? Sb = (0, gb.pb)(Sb, Qb, Lb, Yb) : lb.delete(Lb)
+        if (0 === xx.size) break;
+        let Px = Yx;
+        for (const [px, Zx] of xx) Px = (0, Lx.kb)(Px, gx, px, Zx);
+        const Ux = null === (qx = ax(Px)) || void 0 === qx ? void 0 : qx.boxes;
+        if (!Ux) return px;
+        let bx = Yx;
+        for (const [px, Zx] of xx) {
+          const xx = Ux[px];
+          xx && Mp(lx[px], xx) < Mp(lx[px], Ix[px]) - Op ? bx = (0, Lx.kb)(bx, gx, px, Zx) : dx.delete(px)
         }
-        if (Sb === Nb) break;
-        const rb = [...bb.keys()].every((bb => lb.has(bb)));
-        Nb = rb ? Vb : Sb;
-        const fb = rb ? Hb : null === (xb = wb(Nb)) || void 0 === xb ? void 0 : xb.boxes;
-        if (!fb) return Lb;
-        kb = fb
+        if (bx === Yx) break;
+        const Fx = [...xx.keys()].every((xx => dx.has(xx)));
+        Yx = Fx ? Px : bx;
+        const fx = Fx ? Ux : null === (hx = ax(Yx)) || void 0 === hx ? void 0 : hx.boxes;
+        if (!fx) return px;
+        Ix = fx
       }
-      return Fb !== Nb && Vb(Nb), Nb
+      return sx !== Yx && Px(Yx), Yx
     }
 
-    function yL(bb, Lb, Qb, Yb, Vb) {
-      let [Hb, Sb, rb] = Lb;
-      const fb = gb.x[bb],
-        mb = {};
-      fb.scale && qL(Yb) > 0 && Math.abs(qL(Qb) - qL(Yb)) > CL && (mb.scale = Math.max(gb.h, Math.min(gb.g, rb * qL(Qb) / qL(Yb))));
-      const Ab = (0, Zb.c)(Qb).x - (0, Zb.c)(Yb).x,
-        Fb = (0, Zb.c)(Qb).y - (0, Zb.c)(Yb).y;
-      return fb.move && (Math.abs(Ab) > CL || Math.abs(Fb) > CL) && (mb.dx = Hb + Ab / Vb.width, mb.dy = Sb + Fb / Vb.height), void 0 === mb.scale && void 0 === mb.dx ? null : mb
+    function Sp(xx, px, gx, Zx, Px) {
+      let [Ux, bx, Fx] = px;
+      const fx = Lx.x[xx],
+        zx = {};
+      fx.scale && Vp(Zx) > 0 && Math.abs(Vp(gx) - Vp(Zx)) > Op && (zx.scale = Math.max(Lx.n, Math.min(Lx.l, Fx * Vp(gx) / Vp(Zx))));
+      const kx = (0, mx.b)(gx).x - (0, mx.b)(Zx).x,
+        sx = (0, mx.b)(gx).y - (0, mx.b)(Zx).y;
+      return fx.move && (Math.abs(kx) > Op || Math.abs(sx) > Op) && (zx.dx = Ux + kx / Px.width, zx.dy = bx + sx / Px.height), void 0 === zx.scale && void 0 === zx.dx ? null : zx
     }
-    let WL = 0;
+    let ip = 0;
 
-    function DL() {
-      return WL > 0
+    function rp() {
+      return ip > 0
     }
-    const UL = bb => 0 === bb.dx && 0 === bb.dy,
-      ZL = .001,
-      nL = bb => Math.abs(bb.dx) >= 5e-4 || Math.abs(bb.dy) >= 5e-4 ? bb : {
-        dx: bb.dx,
-        dy: bb.dy < 0 ? -.001 : ZL
+    const mp = xx => 0 === xx.dx && 0 === xx.dy,
+      Ep = .001,
+      jp = xx => Math.abs(xx.dx) >= 5e-4 || Math.abs(xx.dy) >= 5e-4 ? xx : {
+        dx: xx.dx,
+        dy: xx.dy < 0 ? -.001 : Ep
       };
 
-    function vL(bb) {
+    function Rp(xx) {
       let {
-        preview: Lb,
-        stageRef: Qb,
-        ringRef: Yb,
-        centreLineRef: Hb,
-        snapCentre: Sb,
-        ready: rb,
-        measure: fb,
-        k: mb,
-        viewport: Ab,
-        boxes: Fb,
-        pieces: wb,
-        selected: Xb,
-        insets: Gb,
-        layout: Tb,
-        canMove: kb,
-        onSelect: ib,
-        onMove: ab
-      } = bb;
-      const lb = (0, Vb.useRef)(null),
-        Nb = (0, Vb.useCallback)((() => null !== lb.current), []),
-        sb = (bb, Lb) => {
-          if (!Lb) return null;
-          const Qb = (0, Zb.c)(bb.origin),
-            Yb = (0, Zb.c)(Lb),
-            Vb = (bb.to.dx - bb.from.dx) * Ab.width,
-            Hb = (bb.to.dy - bb.from.dy) * Ab.height,
-            Sb = Lb.right - Lb.left,
-            rb = Lb.bottom - Lb.top;
+        preview: px,
+        stageRef: gx,
+        ringRef: Zx,
+        centreLineRef: Ux,
+        snapCentre: bx,
+        ready: Fx,
+        measure: fx,
+        k: zx,
+        viewport: kx,
+        boxes: sx,
+        pieces: ax,
+        selected: wx,
+        insets: Nx,
+        layout: lx,
+        canMove: Ix,
+        onSelect: cx,
+        onMove: vx
+      } = xx;
+      const dx = (0, Px.useRef)(null),
+        Yx = (0, Px.useCallback)((() => null !== dx.current), []),
+        qx = (xx, px) => {
+          if (!px) return null;
+          const gx = (0, mx.b)(xx.origin),
+            Zx = (0, mx.b)(px),
+            Px = (xx.to.dx - xx.from.dx) * kx.width,
+            Ux = (xx.to.dy - xx.from.dy) * kx.height,
+            bx = px.right - px.left,
+            Fx = px.bottom - px.top;
           return {
             skew: {
-              x: Yb.x - Qb.x - Vb,
-              y: Yb.y - Qb.y - Hb
+              x: Zx.x - gx.x - Px,
+              y: Zx.y - gx.y - Ux
             },
             box: {
-              left: Qb.x - Sb / 2,
-              top: Qb.y - rb / 2,
-              right: Qb.x + Sb / 2,
-              bottom: Qb.y + rb / 2
+              left: gx.x - bx / 2,
+              top: gx.y - Fx / 2,
+              right: gx.x + bx / 2,
+              bottom: gx.y + Fx / 2
             }
           }
         },
-        xb = (bb, Qb) => {
-          var Vb;
-          const Sb = lb.current;
-          if (!Sb || Sb.pointerId !== bb.pointerId) return;
-          lb.current = null, null === (Vb = Hb.current) || void 0 === Vb || Vb.classList.remove("Shown", "Snapped");
-          const rb = Yb.current;
-          if (rb && null !== Sb.ringStyle && rb.setAttribute("style", Sb.ringStyle), Qb && Sb.moved) {
-            const bb = UL(Sb.to) ? null : fb(Sb.id),
-              Lb = bb ? (0, Zb.J)(bb, (0, Zb.H)(Ab.width, Ab.height, Gb)) : {
+        hx = (xx, gx) => {
+          var Px;
+          const bx = dx.current;
+          if (!bx || bx.pointerId !== xx.pointerId) return;
+          dx.current = null, null === (Px = Ux.current) || void 0 === Px || Px.classList.remove("Shown", "Snapped");
+          const Fx = Zx.current;
+          if (Fx && null !== bx.ringStyle && Fx.setAttribute("style", bx.ringStyle), gx && bx.moved) {
+            const xx = mp(bx.to) ? null : fx(bx.id),
+              px = xx ? (0, mx.A)(xx, (0, mx.y)(kx.width, kx.height, Nx)) : {
                 x: 0,
                 y: 0
               },
-              Qb = {
-                dx: Sb.to.dx + Lb.x / Ab.width,
-                dy: Sb.to.dy + Lb.y / Ab.height
+              gx = {
+                dx: bx.to.dx + px.x / kx.width,
+                dy: bx.to.dy + px.y / kx.height
               },
-              Yb = UL(Sb.to) ? Qb : nL(Qb);
-            ab(Sb.id, Yb.dx, Yb.dy)
-          } else Lb(Sb.id, null), Qb && Sb.tapPick && ib(Sb.tapPick)
+              Zx = mp(bx.to) ? gx : jp(gx);
+            vx(bx.id, Zx.dx, Zx.dy)
+          } else px(bx.id, null), gx && bx.tapPick && cx(bx.tapPick)
         };
       return {
-        busy: Nb,
+        busy: Yx,
         handlers: {
-          onPointerDown: bb => {
-            var Lb;
-            if (!rb || lb.current || !bb.target.closest(".HudPreviewHandle")) return;
-            const Yb = Qb.current.getBoundingClientRect(),
-              Vb = {
-                x: (bb.clientX - Yb.left) / mb,
-                y: (bb.clientY - Yb.top) / mb
+          onPointerDown: xx => {
+            var px;
+            if (!Fx || dx.current || !xx.target.closest(".HudPreviewHandle")) return;
+            const Zx = gx.current.getBoundingClientRect(),
+              Px = {
+                x: (xx.clientX - Zx.left) / zx,
+                y: (xx.clientY - Zx.top) / zx
               },
-              Hb = (0, Zb.C)(Vb, wb, 40 / mb),
-              Sb = null !== Xb ? jb.l.get(Xb) : void 0,
-              fb = void 0 !== Sb && null !== (0, Zb.C)(Vb, wb.filter((bb => {
+              Ux = (0, mx.u)(Px, ax, 40 / zx),
+              bx = null !== wx ? yx.r.get(wx) : void 0,
+              fx = void 0 !== bx && null !== (0, mx.u)(Px, ax.filter((xx => {
                 let {
-                  id: Lb
-                } = bb;
-                return Sb.has(Lb)
-              })), 40 / mb),
-              Ab = "menu" === Xb && void 0 !== Fb.menu && (0, Zb.g)(Fb.menu, Vb) && ("menu" === Hb || null !== Hb && (0, vb.C)(Hb, Tb.hudElements[Hb])),
-              Gb = fb ? Xb : Ab ? "menu" : null,
-              ab = null !== Gb,
-              Nb = null !== Gb && void 0 !== Gb ? Gb : Hb;
-            if (!Nb) return;
-            if (function(bb) {
-                WL++;
-                const Lb = Qb => {
-                  Qb.pointerId === bb && (WL = Math.max(0, WL - 1), window.removeEventListener("pointerup", Lb, !0), window.removeEventListener("pointercancel", Lb, !0))
+                  id: px
+                } = xx;
+                return bx.has(px)
+              })), 40 / zx),
+              kx = "menu" === wx && void 0 !== sx.menu && (0, mx.c)(sx.menu, Px) && ("menu" === Ux || null !== Ux && (0, jx.A)(Ux, lx.hudElements[Ux])),
+              Nx = fx ? wx : kx ? "menu" : null,
+              vx = null !== Nx,
+              Yx = null !== Nx && void 0 !== Nx ? Nx : Ux;
+            if (!Yx) return;
+            if (function(xx) {
+                ip++;
+                const px = gx => {
+                  gx.pointerId === xx && (ip = Math.max(0, ip - 1), window.removeEventListener("pointerup", px, !0), window.removeEventListener("pointercancel", px, !0))
                 };
-                window.addEventListener("pointerup", Lb, !0), window.addEventListener("pointercancel", Lb, !0)
-              }(bb.pointerId), !kb(Nb)) return void ib(ab && Hb ? Hb : Nb);
-            ib(Nb);
-            const [sb, xb] = null !== (Lb = Tb.hudElements[Nb]) && void 0 !== Lb ? Lb : [0, 0], zb = {
-              dx: sb,
-              dy: xb
-            }, Pb = {
+                window.addEventListener("pointerup", px, !0), window.addEventListener("pointercancel", px, !0)
+              }(xx.pointerId), !Ix(Yx)) return void cx(vx && Ux ? Ux : Yx);
+            cx(Yx);
+            const [qx, hx] = null !== (px = lx.hudElements[Yx]) && void 0 !== px ? px : [0, 0], nx = {
+              dx: qx,
+              dy: hx
+            }, ox = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: Fb[Nb]
+              box: sx[Yx]
             };
-            lb.current = {
-              id: Nb,
-              pointerId: bb.pointerId,
-              startX: bb.clientX,
-              startY: bb.clientY,
-              origin: Fb[Nb],
-              from: zb,
-              to: zb,
+            dx.current = {
+              id: Yx,
+              pointerId: xx.pointerId,
+              startX: xx.clientX,
+              startY: xx.clientY,
+              origin: sx[Yx],
+              from: nx,
+              to: nx,
               moved: !1,
-              home: UL(zb) ? {
-                centre: (0, Zb.c)(Fb[Nb]),
-                anchor: Pb
+              home: mp(nx) ? {
+                centre: (0, mx.b)(sx[Yx]),
+                anchor: ox
               } : null,
-              away: UL(zb) ? null : Pb,
-              anchor: Pb,
+              away: mp(nx) ? null : ox,
+              anchor: ox,
               ringStyle: null,
-              tapPick: ab ? Hb : null
-            }, bb.currentTarget.setPointerCapture(bb.pointerId)
+              tapPick: vx ? Ux : null
+            }, xx.currentTarget.setPointerCapture(xx.pointerId)
           },
-          onPointerMove: bb => {
-            const Qb = lb.current;
-            if (!Qb || Qb.pointerId !== bb.pointerId) return;
-            const Vb = bb.clientX - Qb.startX,
-              rb = bb.clientY - Qb.startY;
-            if (!Qb.moved && Math.hypot(Vb, rb) < 5) return;
-            const Fb = !Qb.moved;
-            var wb, Xb;
-            (Qb.moved = !0, Fb) && (Qb.ringStyle = null !== (wb = null === (Xb = Yb.current) || void 0 === Xb ? void 0 : Xb.getAttribute("style")) && void 0 !== wb ? wb : null);
-            const Tb = (0, Zb.H)(Ab.width, Ab.height, Gb);
-            if (!Qb.home) {
-              var kb;
-              Qb.to = {
+          onPointerMove: xx => {
+            const gx = dx.current;
+            if (!gx || gx.pointerId !== xx.pointerId) return;
+            const Px = xx.clientX - gx.startX,
+              Fx = xx.clientY - gx.startY;
+            if (!gx.moved && Math.hypot(Px, Fx) < 5) return;
+            const sx = !gx.moved;
+            var ax, wx;
+            (gx.moved = !0, sx) && (gx.ringStyle = null !== (ax = null === (wx = Zx.current) || void 0 === wx ? void 0 : wx.getAttribute("style")) && void 0 !== ax ? ax : null);
+            const lx = (0, mx.y)(kx.width, kx.height, Nx);
+            if (!gx.home) {
+              var Ix;
+              gx.to = {
                 dx: 0,
                 dy: 0
-              }, Lb(Qb.id, Qb.to);
-              const bb = fb(Qb.id),
-                Yb = null !== (kb = sb(Qb, bb)) && void 0 !== kb ? kb : {
+              }, px(gx.id, gx.to);
+              const xx = fx(gx.id),
+                Zx = null !== (Ix = qx(gx, xx)) && void 0 !== Ix ? Ix : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: Qb.origin
+                  box: gx.origin
                 },
-                Vb = (0, Zb.c)(Qb.origin);
-              Qb.home = {
-                centre: bb ? (0, Zb.c)(bb) : {
-                  x: Vb.x - Qb.from.dx * Ab.width,
-                  y: Vb.y - Qb.from.dy * Ab.height
+                Px = (0, mx.b)(gx.origin);
+              gx.home = {
+                centre: xx ? (0, mx.b)(xx) : {
+                  x: Px.x - gx.from.dx * kx.width,
+                  y: Px.y - gx.from.dy * kx.height
                 },
-                anchor: Yb
+                anchor: Zx
               }
             }
-            const ib = Qb.home;
-            let ab = !1;
-            const Nb = bb => {
-                ab = !1;
-                let Yb = (0, Zb.r)(bb.box, Vb / mb, rb / mb, Tb);
-                const Hb = Ab.width / 2;
-                if (Sb && Math.abs((0, Zb.c)(Qb.origin).x + Yb.x - Hb) <= 8 / mb) {
-                  const Lb = Hb - (0, Zb.c)(Qb.origin).x,
-                    Vb = (0, Zb.r)(bb.box, Lb, Yb.y, Tb);
-                  ab = Math.abs(Vb.x - Lb) < .01, ab && (Yb = Vb)
+            const cx = gx.home;
+            let vx = !1;
+            const Yx = xx => {
+                vx = !1;
+                let Zx = (0, mx.n)(xx.box, Px / zx, Fx / zx, lx);
+                const Ux = kx.width / 2;
+                if (bx && Math.abs((0, mx.b)(gx.origin).x + Zx.x - Ux) <= 8 / zx) {
+                  const px = Ux - (0, mx.b)(gx.origin).x,
+                    Px = (0, mx.n)(xx.box, px, Zx.y, lx);
+                  vx = Math.abs(Px.x - px) < .01, vx && (Zx = Px)
                 }
-                const fb = (0, Zb.y)(Qb.from, Yb.x - bb.skew.x, Yb.y - bb.skew.y, Ab.width, Ab.height);
-                Qb.to = nL(fb), Qb.anchor = bb, Lb(Qb.id, Qb.to)
+                const fx = (0, mx.r)(gx.from, Zx.x - xx.skew.x, Zx.y - xx.skew.y, kx.width, kx.height);
+                gx.to = jp(fx), gx.anchor = xx, px(gx.id, gx.to)
               },
-              xb = (0, Zb.r)(ib.anchor.box, Vb / mb, rb / mb, Tb),
-              zb = Hb.current,
-              Pb = (0, Zb.c)(Qb.origin),
-              Jb = ((0, gb.P)(Qb.id) ? 20 : 6) / mb;
-            if (Math.abs(Pb.x + xb.x - ib.centre.x) <= Jb && Math.abs(Pb.y + xb.y - ib.centre.y) <= Jb) Qb.to = {
+              hx = (0, mx.n)(cx.anchor.box, Px / zx, Fx / zx, lx),
+              nx = Ux.current,
+              ox = (0, mx.b)(gx.origin),
+              Tx = ((0, Lx.P)(gx.id) ? 20 : 6) / zx;
+            if (Math.abs(ox.x + hx.x - cx.centre.x) <= Tx && Math.abs(ox.y + hx.y - cx.centre.y) <= Tx) gx.to = {
               dx: 0,
               dy: 0
-            }, Qb.anchor = ib.anchor, ab = Sb && Math.abs(ib.centre.x - Ab.width / 2) < 1, Lb(Qb.id, Qb.to);
-            else if (Qb.away) Nb(Qb.away);
+            }, gx.anchor = cx.anchor, vx = bx && Math.abs(cx.centre.x - kx.width / 2) < 1, px(gx.id, gx.to);
+            else if (gx.away) Yx(gx.away);
             else {
-              var eb;
-              Nb(ib.anchor), Qb.away = null !== (eb = sb(Qb, fb(Qb.id))) && void 0 !== eb ? eb : ib.anchor, Nb(Qb.away)
+              var Cx;
+              Yx(cx.anchor), gx.away = null !== (Cx = qx(gx, fx(gx.id))) && void 0 !== Cx ? Cx : cx.anchor, Yx(gx.away)
             }
-            null === zb || void 0 === zb || zb.classList.add("Shown"), null === zb || void 0 === zb || zb.classList.toggle("Snapped", ab), (bb => {
-              const Lb = Yb.current;
-              if (Lb) {
+            null === nx || void 0 === nx || nx.classList.add("Shown"), null === nx || void 0 === nx || nx.classList.toggle("Snapped", vx), (xx => {
+              const px = Zx.current;
+              if (px) {
                 const {
-                  skew: Qb,
-                  box: Yb
-                } = bb.anchor;
-                Lb.style.left = Yb.left * mb + "px", Lb.style.top = Yb.top * mb + "px", Lb.style.width = (Yb.right - Yb.left) * mb + "px", Lb.style.height = (Yb.bottom - Yb.top) * mb + "px", Lb.style.translate = `${((bb.to.dx-bb.from.dx)*Ab.width+Qb.x)*mb}px ${((bb.to.dy-bb.from.dy)*Ab.height+Qb.y)*mb}px`
+                  skew: gx,
+                  box: Zx
+                } = xx.anchor;
+                px.style.left = Zx.left * zx + "px", px.style.top = Zx.top * zx + "px", px.style.width = (Zx.right - Zx.left) * zx + "px", px.style.height = (Zx.bottom - Zx.top) * zx + "px", px.style.translate = `${((xx.to.dx-xx.from.dx)*kx.width+gx.x)*zx}px ${((xx.to.dy-xx.from.dy)*kx.height+gx.y)*zx}px`
               }
-            })(Qb)
+            })(gx)
           },
-          onPointerUp: bb => {
-            xb(bb, !0)
+          onPointerUp: xx => {
+            hx(xx, !0)
           },
-          onPointerCancel: bb => {
-            xb(bb, !1)
+          onPointerCancel: xx => {
+            hx(xx, !1)
           }
         }
       }
     }
-    var RL = Qb(11098),
-      dL = Qb(11127);
+    var Ap = gx(11255),
+      xg = gx(11280);
 
-    function bQ(bb, Lb) {
-      return Object.keys(bb).filter((bb => bb !== Lb)).map((Lb => bb[Lb]))
+    function pg(xx, px) {
+      return Object.keys(xx).filter((xx => xx !== px)).map((px => xx[px]))
     }
 
-    function LQ(bb) {
-      return bb.map((bb => {
+    function gg(xx) {
+      return xx.map((xx => {
         let {
-          id: Lb,
-          box: Qb
-        } = bb;
-        return `${Lb}:${Qb.left},${Qb.top},${Qb.right},${Qb.bottom}`
+          id: px,
+          box: gx
+        } = xx;
+        return `${px}:${gx.left},${gx.top},${gx.right},${gx.bottom}`
       })).join(";")
     }
 
-    function QQ(bb) {
-      const Lb = [],
-        Qb = Lb => (0, gb.P)(Lb) && !bb.documentElement.classList.contains((0, Rb.z)(Lb));
-      for (const rb of bb.querySelectorAll(`[${jb.c}]`)) {
-        if (rb.matches(".TouchInventoryKey.Hidden")) continue;
-        const bb = Qb(rb.getAttribute(jb.c)) ? rb.querySelector(".ScaleOnHover") : null,
-          Yb = (null !== bb && void 0 !== bb ? bb : rb).getBoundingClientRect();
-        (Yb.width > 0 || Yb.height > 0) && Lb.push({
-          id: rb.getAttribute(jb.c),
-          box: (0, Zb.k)(Yb)
+    function Zg(xx) {
+      const px = [],
+        gx = px => (0, Lx.P)(px) && !xx.documentElement.classList.contains((0, Rx.K)(px));
+      for (const Fx of xx.querySelectorAll(`[${yx.f}]`)) {
+        if (Fx.matches(".TouchInventoryKey.Hidden")) continue;
+        const xx = gx(Fx.getAttribute(yx.f)) ? Fx.querySelector(".ScaleOnHover") : null,
+          Zx = (null !== xx && void 0 !== xx ? xx : Fx).getBoundingClientRect();
+        (Zx.width > 0 || Zx.height > 0) && px.push({
+          id: Fx.getAttribute(yx.f),
+          box: (0, mx.e)(Zx)
         })
       }
-      const Yb = bb => (0, Zb.M)(Lb.filter((Lb => {
+      const Zx = xx => (0, mx.C)(px.filter((px => {
           let {
-            id: Qb
-          } = Lb;
-          return bb(Qb)
-        })).map((bb => {
+            id: gx
+          } = px;
+          return xx(gx)
+        })).map((xx => {
           let {
-            box: Lb
-          } = bb;
-          return Lb
+            box: px
+          } = xx;
+          return px
         }))),
-        Vb = {};
-      for (const rb of new Set(Lb.map((bb => bb.id)))) Vb[rb] = Yb((bb => bb === rb));
-      for (const [rb, fb] of jb.l) {
-        const bb = Yb((bb => fb.has(bb)));
-        bb && (Vb[rb] = bb)
+        Px = {};
+      for (const Fx of new Set(px.map((xx => xx.id)))) Px[Fx] = Zx((xx => xx === Fx));
+      for (const [Fx, fx] of yx.r) {
+        const xx = Zx((xx => fx.has(xx)));
+        xx && (Px[Fx] = xx)
       }
-      const Hb = bb.querySelector(".TouchInventoryKeys"),
-        Sb = Hb ? (0, Zb.k)(Hb.getBoundingClientRect()) : null;
+      const Ux = xx.querySelector(".TouchInventoryKeys"),
+        bx = Ux ? (0, mx.e)(Ux.getBoundingClientRect()) : null;
       return {
-        boxes: Vb,
-        pieces: Lb,
-        pairHome: Sb
+        boxes: Px,
+        pieces: px,
+        pairHome: bx
       }
     }
 
-    function YQ(bb, Lb, Qb) {
-      const Yb = Lb.right - Lb.left,
-        Vb = Lb.bottom - Lb.top;
-      return BL(bb, "cluster", (Lb => {
-        const Hb = Qb => {
-            Lb(Qb);
-            const Yb = [...bb.querySelectorAll(`[${jb.c}]:not(.HudPreviewGhost)`)].filter((bb => jb.b.has(bb.getAttribute(jb.c)))).map((bb => (0, Zb.k)(bb.getBoundingClientRect()))),
-              Vb = (0, Zb.M)(Yb);
-            return Vb ? {
-              w: Vb.right - Vb.left,
-              h: Vb.bottom - Vb.top
+    function Pg(xx, px, gx) {
+      const Zx = px.right - px.left,
+        Px = px.bottom - px.top;
+      return Kp(xx, "cluster", (px => {
+        const Ux = gx => {
+            px(gx);
+            const Zx = [...xx.querySelectorAll(`[${yx.f}]:not(.HudPreviewGhost)`)].filter((xx => yx.c.has(xx.getAttribute(yx.f)))).map((xx => (0, mx.e)(xx.getBoundingClientRect()))),
+              Px = (0, mx.C)(Zx);
+            return Px ? {
+              w: Px.right - Px.left,
+              h: Px.bottom - Px.top
             } : null
           },
-          Sb = bb => !bb || bb.w <= Yb && bb.h <= Vb,
-          rb = Hb(1),
-          fb = Hb(gb.g);
-        if (!rb || Sb(fb)) return gb.g;
-        const mb = (bb, Lb, Qb) => Lb > bb ? 1 + (Qb - bb) * (gb.g - 1) / (Lb - bb) : gb.g;
-        let Ab = Math.floor(Math.min(gb.g, mb(rb.w, fb.w, Yb), mb(rb.h, fb.h, Vb)) / Qb + 1e-6) * Qb;
-        for (; Ab > 1 && !Sb(Hb(Ab));) Ab = Math.round(100 * (Ab - Qb)) / 100;
-        return Math.max(1, Ab)
+          bx = xx => !xx || xx.w <= Zx && xx.h <= Px,
+          Fx = Ux(1),
+          fx = Ux(Lx.l);
+        if (!Fx || bx(fx)) return Lx.l;
+        const zx = (xx, px, gx) => px > xx ? 1 + (gx - xx) * (Lx.l - 1) / (px - xx) : Lx.l;
+        let kx = Math.floor(Math.min(Lx.l, zx(Fx.w, fx.w, Zx), zx(Fx.h, fx.h, Px)) / gx + 1e-6) * gx;
+        for (; kx > 1 && !bx(Ux(kx));) kx = Math.round(100 * (kx - gx)) / 100;
+        return Math.max(1, kx)
       }))
     }
 
-    function VQ(bb) {
-      oL(document, bb, {
+    function Ug(xx) {
+      Xp(document, xx, {
         keysAbove: !1
       });
-      const Lb = parseFloat(getComputedStyle(bb.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
-        Qb = Number.isFinite(Lb) && Lb < 0;
-      return oL(document, bb, {
-        keysAbove: Qb
-      }), (0, RL.b)(bb), Qb
+      const px = parseFloat(getComputedStyle(xx.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
+        gx = Number.isFinite(px) && px < 0;
+      return Xp(document, xx, {
+        keysAbove: gx
+      }), (0, Ap.e)(xx), gx
     }
 
-    function HQ(bb) {
-      const Lb = bb.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== Lb && "1" === getComputedStyle(Lb).getPropertyValue("--touch-shop-above").trim()
+    function bg(xx) {
+      const px = xx.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== px && "1" === getComputedStyle(px).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function SQ(bb, Lb) {
+    function Fg(xx, px) {
       let {
-        layout: Qb,
-        orientation: Yb,
-        viewport: Hb,
-        replicaKey: Sb,
-        joystickFixed: rb,
-        busy: fb
-      } = Lb;
-      const [mb, Ab] = (0, Vb.useState)(null), [Fb, wb] = (0, Vb.useState)({
+        layout: gx,
+        orientation: Zx,
+        viewport: Ux,
+        replicaKey: bx,
+        joystickFixed: Fx,
+        busy: fx
+      } = px;
+      const [zx, kx] = (0, Px.useState)(null), [sx, ax] = (0, Px.useState)({
         boxes: {},
         pieces: []
-      }), [Xb, Gb] = (0, Vb.useState)({
+      }), [wx, Nx] = (0, Px.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [Tb, kb] = (0, Vb.useState)(!1), [ib, ab] = (0, Vb.useState)(!1), [lb, Nb] = (0, Vb.useState)(!1), sb = (0, Vb.useCallback)((bb => {
-        ab(bb), bb && Nb(!0)
-      }), []), xb = Qb.hudLayouts[Yb].hudSafe;
-      (0, Vb.useLayoutEffect)((() => {
-        const Lb = bb.current.contentDocument;
-        Lb.open(), Lb.write("<!DOCTYPE html><html><head></head><body></body></html>"), Lb.close(), Ab(Lb)
-      }), [bb]);
-      const zb = (0, Vb.useCallback)((() => {
-          mb && ((0, vb.F)(mb), wb(QQ(mb)), Gb(function(bb, Lb) {
-            const Qb = OL(bb),
-              [Yb, Vb, Hb, Sb] = Lb ? (0, Rb.s)(Lb, window.innerWidth, window.innerHeight, Qb) : Qb;
+      }), [lx, Ix] = (0, Px.useState)(!1), [cx, vx] = (0, Px.useState)(!1), [dx, Yx] = (0, Px.useState)(!1), qx = (0, Px.useCallback)((xx => {
+        vx(xx), xx && Yx(!0)
+      }), []), hx = gx.hudLayouts[Zx].hudSafe;
+      (0, Px.useLayoutEffect)((() => {
+        const px = xx.current.contentDocument;
+        px.open(), px.write("<!DOCTYPE html><html><head></head><body></body></html>"), px.close(), kx(px)
+      }), [xx]);
+      const nx = (0, Px.useCallback)((() => {
+          zx && ((0, jx.E)(zx), ax(Zg(zx)), Nx(function(xx, px) {
+            const gx = Qp(xx),
+              [Zx, Px, Ux, bx] = px ? (0, Rx.z)(px, window.innerWidth, window.innerHeight, gx) : gx;
             return {
-              top: Yb,
-              right: Vb,
-              bottom: Hb,
-              left: Sb
+              top: Zx,
+              right: Px,
+              bottom: Ux,
+              left: bx
             }
-          }(mb, xb)))
-        }), [mb, xb]),
-        Pb = (0, Vb.useCallback)((() => {
-          mb && kb(VQ(mb))
-        }), [mb]),
-        gb = (0, Vb.useRef)((() => {}));
-      return gb.current = () => {
-        Pb(), fb() || zb()
-      }, (0, Vb.useLayoutEffect)((() => {
-        if (mb) return ML(document, mb, (() => {
-          gb.current()
-        }), sb)
-      }), [mb, sb]), (0, Vb.useLayoutEffect)(Pb, [Pb, Hb]), (0, Vb.useLayoutEffect)((() => {
-        mb && (oL(document, mb, {
-          keysAbove: Tb
-        }), IL(document, mb, Qb, Yb, rb), Pb(), zb())
-      }), [mb, Qb, Yb, Tb, Sb, rb, Hb, zb, Pb]), (0, Vb.useEffect)((() => {
-        var bb;
-        if (!mb) return;
-        const Lb = new ResizeObserver((() => {
-          fb() || zb()
+          }(zx, hx)))
+        }), [zx, hx]),
+        ox = (0, Px.useCallback)((() => {
+          zx && Ix(Ug(zx))
+        }), [zx]),
+        Lx = (0, Px.useRef)((() => {}));
+      return Lx.current = () => {
+        ox(), fx() || nx()
+      }, (0, Px.useLayoutEffect)((() => {
+        if (zx) return ep(document, zx, (() => {
+          Lx.current()
+        }), qx)
+      }), [zx, qx]), (0, Px.useLayoutEffect)(ox, [ox, Ux]), (0, Px.useLayoutEffect)((() => {
+        zx && (Xp(document, zx, {
+          keysAbove: lx
+        }), Dp(document, zx, gx, Zx, Fx), ox(), nx())
+      }), [zx, gx, Zx, lx, bx, Fx, Ux, nx, ox]), (0, Px.useEffect)((() => {
+        var xx;
+        if (!zx) return;
+        const px = new ResizeObserver((() => {
+          fx() || nx()
         }));
-        for (const Qb of mb.querySelectorAll(`[${jb.c}]`)) Lb.observe(Qb);
-        return null === (bb = mb.fonts) || void 0 === bb || bb.ready.then(zb), () => {
-          Lb.disconnect()
+        for (const gx of zx.querySelectorAll(`[${yx.f}]`)) px.observe(gx);
+        return null === (xx = zx.fonts) || void 0 === xx || xx.ready.then(nx), () => {
+          px.disconnect()
         }
-      }), [mb, zb, fb, Sb]), {
-        doc: mb,
-        boxes: Fb.boxes,
-        pieces: Fb.pieces,
-        insets: Xb,
-        keysAbove: Tb,
-        ready: ib,
-        settled: lb
+      }), [zx, nx, fx, bx]), {
+        doc: zx,
+        boxes: sx.boxes,
+        pieces: sx.pieces,
+        insets: wx,
+        keysAbove: lx,
+        ready: cx,
+        settled: dx
       }
     }
-    const rQ = ["Above", "Below", "Left", "Right"];
+    const fg = ["Above", "Below", "Left", "Right"];
 
-    function fQ(bb, Lb, Qb, Yb, Vb) {
-      const Hb = Qb[bb],
-        Sb = (Hb.left + Hb.right) / 2,
-        rb = (Hb.top + Hb.bottom) / 2,
-        fb = (7.5 * Lb.length + 14) / Yb,
-        mb = 18 / Yb,
-        Ab = {
+    function zg(xx, px, gx, Zx, Px) {
+      const Ux = gx[xx],
+        bx = (Ux.left + Ux.right) / 2,
+        Fx = (Ux.top + Ux.bottom) / 2,
+        fx = (7.5 * px.length + 14) / Zx,
+        zx = 18 / Zx,
+        kx = {
           Above: {
-            left: Sb - fb / 2,
-            top: Hb.top - mb,
-            right: Sb + fb / 2,
-            bottom: Hb.top
+            left: bx - fx / 2,
+            top: Ux.top - zx,
+            right: bx + fx / 2,
+            bottom: Ux.top
           },
           Below: {
-            left: Sb - fb / 2,
-            top: Hb.bottom,
-            right: Sb + fb / 2,
-            bottom: Hb.bottom + mb
+            left: bx - fx / 2,
+            top: Ux.bottom,
+            right: bx + fx / 2,
+            bottom: Ux.bottom + zx
           },
           Left: {
-            left: Hb.left - fb,
-            top: rb - mb / 2,
-            right: Hb.left,
-            bottom: rb + mb / 2
+            left: Ux.left - fx,
+            top: Fx - zx / 2,
+            right: Ux.left,
+            bottom: Fx + zx / 2
           },
           Right: {
-            left: Hb.right,
-            top: rb - mb / 2,
-            right: Hb.right + fb,
-            bottom: rb + mb / 2
+            left: Ux.right,
+            top: Fx - zx / 2,
+            right: Ux.right + fx,
+            bottom: Fx + zx / 2
           }
         },
-        Fb = bQ(Qb, bb),
-        wb = {
+        sx = pg(gx, xx),
+        ax = {
           left: 0,
           top: 0,
-          right: Vb.width,
-          bottom: Vb.height
+          right: Px.width,
+          bottom: Px.height
         };
-      return rQ[(0, Zb.x)(rQ.map((bb => Ab[bb])), Fb, {
-        bounds: wb
+      return fg[(0, mx.q)(fg.map((xx => kx[xx])), sx, {
+        bounds: ax
       })]
     }
 
-    function mQ() {
-      const [bb, Lb] = (0, Db.e)();
-      return (0, Vb.useMemo)((() => ({
-        width: bb,
-        height: Lb
-      })), [bb, Lb])
+    function kg() {
+      const [xx, px] = (0, ix.c)();
+      return (0, Px.useMemo)((() => ({
+        width: xx,
+        height: px
+      })), [xx, px])
     }
 
-    function AQ(bb) {
-      var Lb;
+    function sg(xx) {
+      var px;
       const {
-        layout: Qb,
-        orientation: Hb,
-        selected: Sb,
-        onSelect: rb,
-        onMove: mb,
-        canMove: Ab,
-        actionButtons: Fb,
-        joystickFixed: wb,
-        presence: Xb,
-        keyNames: Tb,
-        maxHeight: kb,
-        fill: ib = !1,
-        apiRef: ab
-      } = bb, {
-        t: lb
-      } = (0, Yb.F)(), Nb = mQ(), xb = (null !== (Lb = (0, Gb.f)("maxAuraLevel")) && void 0 !== Lb ? Lb : 0) > 0, zb = Qb.hudLayouts[Hb], Pb = (0, Vb.useRef)(null), Jb = (0, Vb.useRef)(null), eb = (0, Vb.useRef)(null), Kb = (0, Vb.useRef)(null), pb = (0, Vb.useRef)(null), Mb = (0, Vb.useRef)(null), Ib = (0, Ub.c)(Pb).width, Eb = ib ? 1 : Ib > 0 ? (0, Zb.E)(Ib, Nb.width, Nb.height, kb) : 0, Ob = (0, Vb.useRef)((() => !1)), Bb = (0, Vb.useCallback)((() => Ob.current()), []), hb = `${Fb}:${wb}:${xb}`, {
-        doc: tb,
-        boxes: Cb,
-        pieces: qb,
-        insets: ub,
-        keysAbove: cb,
-        ready: Wb,
-        settled: Db
-      } = SQ(eb, {
-        layout: Qb,
-        orientation: Hb,
-        viewport: Nb,
-        replicaKey: hb,
-        joystickFixed: wb,
-        busy: Bb
-      }), db = (0, Vb.useCallback)((function(bb) {
-        tb && function(bb, Lb, Qb, Yb, Vb) {
-          IL(document, bb, Lb, Qb, Yb), "shop" === Vb ? VQ(bb) : (0, dL.e)(bb)
-        }(tb, bb, Hb, wb, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-      }), [tb, Hb, wb]), bL = (0, Vb.useCallback)((bb => {
-        if (!tb || !Db) return null;
-        db(bb);
-        const Lb = VQ(tb),
-          Qb = function(bb, Lb) {
+        layout: gx,
+        orientation: Ux,
+        selected: bx,
+        onSelect: Fx,
+        onMove: zx,
+        canMove: kx,
+        actionButtons: sx,
+        joystickFixed: ax,
+        presence: wx,
+        keyNames: lx,
+        maxHeight: Ix,
+        fill: cx = !1,
+        apiRef: vx
+      } = xx, {
+        t: dx
+      } = (0, Zx.D)(), Yx = kg(), hx = (null !== (px = (0, Nx.i)("maxAuraLevel")) && void 0 !== px ? px : 0) > 0, nx = gx.hudLayouts[Ux], ox = (0, Px.useRef)(null), Tx = (0, Px.useRef)(null), Cx = (0, Px.useRef)(null), Hx = (0, Px.useRef)(null), Bx = (0, Px.useRef)(null), ex = (0, Px.useRef)(null), Dx = (0, rx.c)(ox).width, Jx = cx ? 1 : Dx > 0 ? (0, mx.v)(Dx, Yx.width, Yx.height, Ix) : 0, Qx = (0, Px.useRef)((() => !1)), Kx = (0, Px.useCallback)((() => Qx.current()), []), Wx = `${sx}:${ax}:${hx}`, {
+        doc: tx,
+        boxes: Ox,
+        pieces: Vx,
+        insets: Mx,
+        keysAbove: Gx,
+        ready: ux,
+        settled: ix
+      } = Fg(Cx, {
+        layout: gx,
+        orientation: Ux,
+        viewport: Yx,
+        replicaKey: Wx,
+        joystickFixed: ax,
+        busy: Kx
+      }), Ax = (0, Px.useCallback)((function(xx) {
+        tx && function(xx, px, gx, Zx, Px) {
+          Dp(document, xx, px, gx, Zx), "shop" === Px ? Ug(xx) : (0, xg.d)(xx)
+        }(tx, xx, Ux, ax, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+      }), [tx, Ux, ax]), xp = (0, Px.useCallback)((xx => {
+        if (!tx || !ix) return null;
+        Ax(xx);
+        const px = Ug(tx),
+          gx = function(xx, px) {
             let {
-              boxes: Qb,
-              pieces: Yb,
-              pairHome: Vb
-            } = bb;
-            const Hb = Yb.find((bb => jb.i.has(bb.id)));
-            if (!Hb || !Vb) return Qb;
-            const Sb = (0, Zb.c)(Vb),
-              rb = Lb(Hb.id),
-              fb = qL(Hb.box) / rb / 2,
-              mb = (Hb.box.bottom - Hb.box.top) / rb / 2;
+              boxes: gx,
+              pieces: Zx,
+              pairHome: Px
+            } = xx;
+            const Ux = Zx.find((xx => yx.n.has(xx.id)));
+            if (!Ux || !Px) return gx;
+            const bx = (0, mx.b)(Px),
+              Fx = px(Ux.id),
+              fx = Vp(Ux.box) / Fx / 2,
+              zx = (Ux.box.bottom - Ux.box.top) / Fx / 2;
             return {
-              ...Qb,
+              ...gx,
               inventory: {
-                left: Sb.x - fb,
-                top: Sb.y - mb,
-                right: Sb.x + fb,
-                bottom: Sb.y + mb
+                left: bx.x - fx,
+                top: bx.y - zx,
+                right: bx.x + fx,
+                bottom: bx.y + zx
               }
             }
-          }(QQ(tb), (Lb => (0, gb.D)(bb, Hb, Lb)[2]));
+          }(Zg(tx), (px => (0, Lx.B)(xx, Ux, px)[2]));
         return {
-          boxes: Qb,
-          keysAbove: Lb,
-          shopAlone: HQ(tb)
+          boxes: gx,
+          keysAbove: px,
+          shopAlone: bg(tx)
         }
-      }), [tb, Db, db, Hb]), LL = (0, Vb.useRef)(null), QL = (0, Vb.useRef)(null), YL = (0, Vb.useRef)(Qb);
-      YL.current = Qb;
-      const VL = (0, Vb.useCallback)((() => {
-        null !== LL.current && (cancelAnimationFrame(LL.current), LL.current = null)
+      }), [tx, ix, Ax, Ux]), pp = (0, Px.useRef)(null), gp = (0, Px.useRef)(null), Zp = (0, Px.useRef)(gx);
+      Zp.current = gx;
+      const Pp = (0, Px.useCallback)((() => {
+        null !== pp.current && (cancelAnimationFrame(pp.current), pp.current = null)
       }), []);
-      (0, Vb.useEffect)((() => VL), [Qb, VL]);
-      const HL = (0, Vb.useRef)(-1 / 0),
+      (0, Px.useEffect)((() => Pp), [gx, Pp]);
+      const Up = (0, Px.useRef)(-1 / 0),
         {
-          lockable: SL
-        } = bb,
-        rL = (0, Vb.useCallback)((function(bb) {
-          let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          if (db(bb, Lb), HL.current = performance.now(), !Db || 0 === Qb.hudLayouts[Hb].hudLocked.length) return;
-          const Yb = Qb;
-          VL(), LL.current = requestAnimationFrame((() => {
-            var Qb;
-            if (LL.current = null, YL.current !== Yb) return;
-            const Vb = (null === (Qb = QL.current) || void 0 === Qb ? void 0 : Qb.from) === Yb ? QL.current.measured : bL(Yb);
-            Vb && (QL.current = {
-              from: Yb,
-              measured: Vb
-            }), db(Vb ? cL(Yb, bb, Hb, Nb, bL, {
-              canKeep: SL,
+          lockable: bp
+        } = xx,
+        Fp = (0, Px.useCallback)((function(xx) {
+          let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (Ax(xx, px), Up.current = performance.now(), !ix || 0 === gx.hudLayouts[Ux].hudLocked.length) return;
+          const Zx = gx;
+          Pp(), pp.current = requestAnimationFrame((() => {
+            var gx;
+            if (pp.current = null, Zp.current !== Zx) return;
+            const Px = (null === (gx = gp.current) || void 0 === gx ? void 0 : gx.from) === Zx ? gp.current.measured : xp(Zx);
+            Px && (gp.current = {
+              from: Zx,
+              measured: Px
+            }), Ax(Px ? Gp(Zx, xx, Ux, Yx, xp, {
+              canKeep: bp,
               passes: 1,
-              before: Vb
-            }) : bb, Lb)
+              before: Px
+            }) : xx, px)
           }))
-        }), [db, Db, Qb, Hb, Nb, bL, SL, VL]),
-        fL = vL({
-          preview: (bb, Lb) => {
-            Lb ? rL((0, gb.pb)(Qb, Hb, bb, Lb), bb) : (VL(), db(Qb, bb))
+        }), [Ax, ix, gx, Ux, Yx, xp, bp, Pp]),
+        fp = Rp({
+          preview: (xx, px) => {
+            px ? Fp((0, Lx.kb)(gx, Ux, xx, px), xx) : (Pp(), Ax(gx, xx))
           },
-          stageRef: Jb,
-          ringRef: Kb,
-          centreLineRef: pb,
-          snapCentre: Qb.hudSnapCentre,
-          ready: Db,
-          measure: bb => {
-            const Lb = tb && Wb ? QQ(tb).boxes[bb] : void 0;
-            return Lb && (0, Zb.m)(Lb, Nb.width, Nb.height) ? Lb : null
+          stageRef: Tx,
+          ringRef: Hx,
+          centreLineRef: Bx,
+          snapCentre: gx.hudSnapCentre,
+          ready: ix,
+          measure: xx => {
+            const px = tx && ux ? Zg(tx).boxes[xx] : void 0;
+            return px && (0, mx.i)(px, Yx.width, Yx.height) ? px : null
           },
-          k: Eb,
-          viewport: Nb,
-          boxes: Cb,
-          pieces: qb,
-          selected: Sb,
-          insets: ub,
-          layout: zb,
-          canMove: Ab,
-          onSelect: rb,
-          onMove: (bb, Lb, Qb) => {
-            VL(), mb(bb, Lb, Qb)
+          k: Jx,
+          viewport: Yx,
+          boxes: Ox,
+          pieces: Vx,
+          selected: bx,
+          insets: Mx,
+          layout: nx,
+          canMove: kx,
+          onSelect: Fx,
+          onMove: (xx, px, gx) => {
+            Pp(), zx(xx, px, gx)
           }
         });
-      (0, Vb.useLayoutEffect)((() => {
-        Ob.current = fL.busy
-      }), [fL.busy]);
-      const mL = (0, Vb.useRef)([]),
-        AL = (0, Vb.useRef)(zb.hudElements);
-      (0, Vb.useEffect)((() => {
-        for (const Vb of Object.keys(zb.hudElements)) {
-          var bb, Lb, Qb, Yb;
-          (null !== (bb = null === (Lb = zb.hudElements[Vb]) || void 0 === Lb ? void 0 : Lb[2]) && void 0 !== bb ? bb : 1) > (null !== (Qb = null === (Yb = AL.current[Vb]) || void 0 === Yb ? void 0 : Yb[2]) && void 0 !== Qb ? Qb : 1) && Ab(Vb) && !(0, vb.C)(Vb, zb.hudElements[Vb]) && mL.current.push(...(0, jb.A)(Vb, cb, Ab))
+      (0, Px.useLayoutEffect)((() => {
+        Qx.current = fp.busy
+      }), [fp.busy]);
+      const zp = (0, Px.useRef)([]),
+        kp = (0, Px.useRef)(nx.hudElements);
+      (0, Px.useEffect)((() => {
+        for (const Px of Object.keys(nx.hudElements)) {
+          var xx, px, gx, Zx;
+          (null !== (xx = null === (px = nx.hudElements[Px]) || void 0 === px ? void 0 : px[2]) && void 0 !== xx ? xx : 1) > (null !== (gx = null === (Zx = kp.current[Px]) || void 0 === Zx ? void 0 : Zx[2]) && void 0 !== gx ? gx : 1) && kx(Px) && !(0, jx.A)(Px, nx.hudElements[Px]) && zp.current.push(...(0, yx.J)(Px, Gx, kx))
         }
-        AL.current = zb.hudElements
-      }), [zb.hudElements, Ab, cb]), (0, Vb.useEffect)((() => {
-        if (!Wb) return;
-        const bb = (0, Zb.H)(Nb.width, Nb.height, ub);
-        for (const Qb of (0, jb.w)(mL.current.splice(0), Cb, bb, Ab)) {
-          const Yb = Cb[Qb];
-          if (!Yb || fL.busy() || !(0, Zb.m)(Yb, Nb.width, Nb.height)) continue;
-          const Vb = (0, Zb.J)(Yb, bb);
-          if (0 !== Vb.x || 0 !== Vb.y) {
-            var Lb;
-            const [bb, Yb] = null !== (Lb = zb.hudElements[Qb]) && void 0 !== Lb ? Lb : [0, 0];
-            mb(Qb, bb + Vb.x / Nb.width, Yb + Vb.y / Nb.height)
+        kp.current = nx.hudElements
+      }), [nx.hudElements, kx, Gx]), (0, Px.useEffect)((() => {
+        if (!ux) return;
+        const xx = (0, mx.y)(Yx.width, Yx.height, Mx);
+        for (const gx of (0, yx.F)(zp.current.splice(0), Ox, xx, kx)) {
+          const Zx = Ox[gx];
+          if (!Zx || fp.busy() || !(0, mx.i)(Zx, Yx.width, Yx.height)) continue;
+          const Px = (0, mx.A)(Zx, xx);
+          if (0 !== Px.x || 0 !== Px.y) {
+            var px;
+            const [xx, Zx] = null !== (px = nx.hudElements[gx]) && void 0 !== px ? px : [0, 0];
+            zx(gx, xx + Px.x / Yx.width, Zx + Px.y / Yx.height)
           }
         }
-      }), [Cb, Wb]), (0, Vb.useImperativeHandle)(ab, (() => ({
-        setScale: (bb, Lb) => {
-          rL((0, gb.pb)(Qb, Hb, bb, {
-            scale: Lb
+      }), [Ox, ux]), (0, Px.useImperativeHandle)(vx, (() => ({
+        setScale: (xx, px) => {
+          Fp((0, Lx.kb)(gx, Ux, xx, {
+            scale: px
           }))
         },
-        setKeyStyle: bb => {
-          db({
-            ...Qb,
-            ...bb
+        setKeyStyle: xx => {
+          Ax({
+            ...gx,
+            ...xx
           })
         },
-        keepLocks: (bb, Lb) => (VL(), cL(bb, Lb, Hb, Nb, bL, {
-          canKeep: SL
+        keepLocks: (xx, px) => (Pp(), Gp(xx, px, Ux, Yx, xp, {
+          canKeep: bp
         })),
-        setSafe: bb => {
-          const Lb = (0, Rb.s)(bb, Nb.width, Nb.height, OL(null !== tb && void 0 !== tb ? tb : document));
-          rL((0, gb.tb)(Qb, Hb, bb)), Mb.current && (Mb.current.style.inset = Lb.map((bb => bb * Eb + "px")).join(" "))
+        setSafe: xx => {
+          const px = (0, Rx.z)(xx, Yx.width, Yx.height, Qp(null !== tx && void 0 !== tx ? tx : document));
+          Fp((0, Lx.sb)(gx, Ux, xx)), ex.current && (ex.current.style.inset = px.map((xx => xx * Jx + "px")).join(" "))
         }
-      })), [db, rL, bL, VL, SL, tb, Qb, Hb, Nb, Eb]);
-      const FL = (0, gb.p)(zb.hudElements),
-        wL = Sb ? Cb[Sb] : void 0,
-        XL = Sb ? (0, jb.s)(Sb, Fb, lb, Tb) : "",
-        GL = (0, xL.h)(Nb.width, Nb.height),
-        TL = Sb ? (0, nb.g)(Sb, qb, zb, GL) : [],
-        kL = new Set((0, vb.v)(zb.hudElements)),
-        iL = (0, vb.P)(zb, (0, vb.N)(Xb.rowIcons)).state,
-        lL = TL.join(),
-        sL = (0, Vb.useRef)(bb.onReady);
-      sL.current = bb.onReady, (0, Vb.useEffect)((() => {
-        var bb;
-        null === (bb = sL.current) || void 0 === bb || bb.call(sL, Db)
-      }), [Db]);
-      const zL = (0, Vb.useRef)(bb.onMeasured);
-      (0, Vb.useLayoutEffect)((() => {
-        zL.current = bb.onMeasured
+      })), [Ax, Fp, xp, Pp, bp, tx, gx, Ux, Yx, Jx]);
+      const sp = (0, Lx.s)(nx.hudElements),
+        ap = bx ? Ox[bx] : void 0,
+        wp = bx ? (0, yx.A)(bx, sx, dx, lx) : "",
+        Np = (0, hp.l)(Yx.width, Yx.height),
+        lp = bx ? (0, Ex.e)(bx, Vx, nx, Np) : [],
+        Ip = new Set((0, jx.w)(nx.hudElements)),
+        cp = (0, jx.N)(nx, (0, jx.J)(wx.rowIcons)).state,
+        dp = lp.join(),
+        qp = (0, Px.useRef)(xx.onReady);
+      qp.current = xx.onReady, (0, Px.useEffect)((() => {
+        var xx;
+        null === (xx = qp.current) || void 0 === xx || xx.call(qp, ix)
+      }), [ix]);
+      const np = (0, Px.useRef)(xx.onMeasured);
+      (0, Px.useLayoutEffect)((() => {
+        np.current = xx.onMeasured
       }));
-      const PL = (0, Vb.useRef)({
+      const op = (0, Px.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        gL = [LQ(qb), Nb.width, Nb.height, ub.top, ub.right, ub.bottom, ub.left, Wb, hb].join("|");
-      (0, Vb.useEffect)((() => {
-        const bb = lL ? lL.split(",") : [],
-          Lb = () => {
-            var Lb;
-            null === (Lb = zL.current) || void 0 === Lb || Lb.call(zL, Cb, bb, PL.current.caps)
+        Lp = [gg(Vx), Yx.width, Yx.height, Mx.top, Mx.right, Mx.bottom, Mx.left, ux, Wx].join("|");
+      (0, Px.useEffect)((() => {
+        const xx = dp ? dp.split(",") : [],
+          px = () => {
+            var px;
+            null === (px = np.current) || void 0 === px || px.call(np, Ox, xx, op.current.caps)
           };
-        let Qb;
-        const Yb = () => {
-          const bb = YL.current;
-          if (!tb || bb === PL.current.layout && gL === PL.current.input) return !1;
-          const Vb = HL.current + 250 - performance.now();
-          return bb === PL.current.layout && (Vb > 0 || Bb()) ? (Qb = setTimeout((() => {
-            Yb() && Lb()
-          }), Math.max(Vb, 62.5)), !1) : (PL.current = {
-            layout: bb,
-            input: gL,
+        let gx;
+        const Zx = () => {
+          const xx = Zp.current;
+          if (!tx || xx === op.current.layout && Lp === op.current.input) return !1;
+          const Px = Up.current + 250 - performance.now();
+          return xx === op.current.layout && (Px > 0 || Kx()) ? (gx = setTimeout((() => {
+            Zx() && px()
+          }), Math.max(Px, 62.5)), !1) : (op.current = {
+            layout: xx,
+            input: Lp,
             caps: {
-              hotbar: hL(tb, NL),
-              cluster: YQ(tb, (0, Zb.H)(Nb.width, Nb.height, ub), NL)
+              hotbar: Wp(tx, Yp),
+              cluster: Pg(tx, (0, mx.y)(Yx.width, Yx.height, Mx), Yp)
             }
           }, !0)
         };
-        return Yb(), Lb(), () => {
-          clearTimeout(Qb)
+        return Zx(), px(), () => {
+          clearTimeout(gx)
         }
-      }), [Cb, lL, tb, Nb, ub, gL, Bb]);
-      const JL = bb => ({
-        left: bb.left * Eb,
-        top: bb.top * Eb,
-        width: (bb.right - bb.left) * Eb,
-        height: (bb.bottom - bb.top) * Eb
+      }), [Ox, dp, tx, Yx, Mx, Lp, Kx]);
+      const Tp = xx => ({
+        left: xx.left * Jx,
+        top: xx.top * Jx,
+        width: (xx.right - xx.left) * Jx,
+        height: (xx.bottom - xx.top) * Jx
       });
-      return (0, sb.jsx)("div", {
-        ref: Pb,
-        className: fb()("HudPreviewBox", {
-          Fill: ib
+      return (0, qx.jsx)("div", {
+        ref: ox,
+        className: fx()("HudPreviewBox", {
+          Fill: cx
         }),
         style: {
-          height: Nb.height * Eb
+          height: Yx.height * Jx
         },
-        children: (0, sb.jsxs)("div", {
-          ref: Jb,
+        children: (0, qx.jsxs)("div", {
+          ref: Tx,
           className: "HudPreviewStage",
           style: {
-            width: Nb.width * Eb,
-            height: Nb.height * Eb
+            width: Yx.width * Jx,
+            height: Yx.height * Jx
           },
-          children: [(0, sb.jsx)("iframe", {
-            ref: eb,
+          children: [(0, qx.jsx)("iframe", {
+            ref: Cx,
             className: "HudPreviewFrame",
-            title: lb("hudLayout:preview"),
+            title: dx("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: Nb.width,
-              height: Nb.height,
-              transform: `scale(${Eb})`
+              width: Yx.width,
+              height: Yx.height,
+              transform: `scale(${Jx})`
             }
-          }), tb && (0, yb.createPortal)((0, sb.jsx)(aL, {
-            presence: Xb,
-            portraitPhone: GL,
-            hidden: FL,
-            actionButtons: Fb,
-            joystickFixed: wb,
-            keysAbove: cb,
-            auraBar: xb,
-            trayState: iL,
-            moved: kL
-          }), tb.body), (0, sb.jsxs)("div", {
+          }), tx && (0, Sx.createPortal)((0, qx.jsx)(vp, {
+            presence: wx,
+            portraitPhone: Np,
+            hidden: sp,
+            actionButtons: sx,
+            joystickFixed: ax,
+            keysAbove: Gx,
+            auraBar: hx,
+            trayState: cp,
+            moved: Ip
+          }), tx.body), (0, qx.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...fL.handlers,
-            children: [(0, sb.jsx)("div", {
-              ref: Mb,
+            ...fp.handlers,
+            children: [(0, qx.jsx)("div", {
+              ref: ex,
               className: "HudPreviewSafeZone",
               style: {
-                top: ub.top * Eb,
-                right: ub.right * Eb,
-                bottom: ub.bottom * Eb,
-                left: ub.left * Eb
+                top: Mx.top * Jx,
+                right: Mx.right * Jx,
+                bottom: Mx.bottom * Jx,
+                left: Mx.left * Jx
               }
-            }), qb.map(((bb, Lb) => {
+            }), Vx.map(((xx, px) => {
               let {
-                id: Qb,
-                box: Yb
-              } = bb;
-              return (0, sb.jsx)("div", {
+                id: gx,
+                box: Zx
+              } = xx;
+              return (0, qx.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: JL((0, Zb.u)(Yb, 40 / Eb))
-              }, `${Qb}:${Lb}`)
-            })), zb.hudLocked.map((bb => {
-              const Lb = Cb[bb];
-              return Lb && (0, sb.jsx)("span", {
+                style: Tp((0, mx.p)(Zx, 40 / Jx))
+              }, `${gx}:${px}`)
+            })), nx.hudLocked.map((xx => {
+              const px = Ox[xx];
+              return px && (0, qx.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: Lb.right * Eb,
-                  top: Lb.top * Eb
+                  left: px.right * Jx,
+                  top: px.top * Jx
                 },
-                children: (0, sb.jsx)(ob.b, {
+                children: (0, qx.jsx)(Xx.b, {
                   name: "lock"
                 })
-              }, bb)
-            })), (0, sb.jsx)("div", {
-              ref: pb,
+              }, xx)
+            })), (0, qx.jsx)("div", {
+              ref: Bx,
               className: "HudPreviewCentreLine",
               style: {
-                left: Nb.width / 2 * Eb
+                left: Yx.width / 2 * Jx
               }
-            }), Sb && wL && (0, sb.jsx)("div", {
-              ref: Kb,
-              className: fb()("HudPreviewRing", {
-                Fixed: !Ab(Sb),
-                Overlap: TL.length > 0
+            }), bx && ap && (0, qx.jsx)("div", {
+              ref: Hx,
+              className: fx()("HudPreviewRing", {
+                Fixed: !kx(bx),
+                Overlap: lp.length > 0
               }),
-              style: JL(wL),
-              children: (0, sb.jsx)("span", {
-                className: fb()("HudPreviewRingLabel", fQ(Sb, XL, Cb, Eb, Nb)),
-                children: XL
+              style: Tp(ap),
+              children: (0, qx.jsx)("span", {
+                className: fx()("HudPreviewRingLabel", zg(bx, wp, Ox, Jx, Yx)),
+                children: wp
               })
             })]
           })]
         })
       })
     }
-    var FQ = Qb(11132);
-    const wQ = "hudFullScreen";
+    var ag = gx(11287);
+    const wg = "hudFullScreen";
 
-    function XQ(bb) {
+    function Ng(xx) {
       let {
-        onScale: Lb,
-        onHidden: Qb,
-        onReset: Hb,
-        locked: Sb,
-        lockable: rb,
-        onLocked: fb,
-        onClose: Ab,
-        ...Fb
-      } = bb;
+        onScale: px,
+        onHidden: gx,
+        onReset: Ux,
+        locked: bx,
+        lockable: Fx,
+        onLocked: fx,
+        onClose: kx,
+        ...sx
+      } = xx;
       const {
-        t: wb
-      } = (0, Yb.F)(), Xb = (0, Vb.useRef)(null);
-      (0, Wb.o)("popup", Xb, Ab),
-      function(bb) {
-        const Lb = (0, Vb.useRef)(bb);
-        Lb.current = bb, (0, Vb.useEffect)((() => {
+        t: ax
+      } = (0, Zx.D)(), wx = (0, Px.useRef)(null);
+      (0, ux.s)("popup", wx, kx),
+      function(xx) {
+        const px = (0, Px.useRef)(xx);
+        px.current = xx, (0, Px.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [wQ]: !0
+            [wg]: !0
           }, "");
-          let bb = !1;
-          const Qb = () => {
-            bb = !0, Lb.current()
+          let xx = !1;
+          const gx = () => {
+            xx = !0, px.current()
           };
-          return window.addEventListener("popstate", Qb), () => {
-            var Lb;
-            window.removeEventListener("popstate", Qb), !bb && null !== (Lb = window.history.state) && void 0 !== Lb && Lb[wQ] && window.history.back()
+          return window.addEventListener("popstate", gx), () => {
+            var px;
+            window.removeEventListener("popstate", gx), !xx && null !== (px = window.history.state) && void 0 !== px && px[wg] && window.history.back()
           }
         }), [])
-      }(Ab), (0, Vb.useEffect)((() => {
-        function bb(bb) {
-          "Escape" === bb.key && (bb.stopPropagation(), Ab())
+      }(kx), (0, Px.useEffect)((() => {
+        function xx(xx) {
+          "Escape" === xx.key && (xx.stopPropagation(), kx())
         }
-        return window.addEventListener("keydown", bb, !0), () => {
-          window.removeEventListener("keydown", bb, !0)
+        return window.addEventListener("keydown", xx, !0), () => {
+          window.removeEventListener("keydown", xx, !0)
         }
-      }), [Ab]);
+      }), [kx]);
       const {
-        selected: Gb
-      } = Fb, Tb = (0, Vb.useRef)(null), kb = (0, Vb.useRef)(null), [ib, ab] = (0, Vb.useState)(!1);
-      (0, FQ.e)(kb, !ib);
-      const [lb, Nb] = (0, Vb.useState)(null), [xb, zb] = (0, Vb.useState)([]), [Pb, gb] = lL(), Jb = (0, Vb.useRef)(Fb.selected);
-      Jb.current = Fb.selected;
-      const eb = (0, Vb.useRef)({}),
-        Kb = (0, Vb.useCallback)((() => {
-          const bb = Tb.current;
-          bb && Nb(function(bb, Lb, Qb) {
-            var Yb;
+        selected: Nx
+      } = sx, lx = (0, Px.useRef)(null), Ix = (0, Px.useRef)(null), [cx, vx] = (0, Px.useState)(!1);
+      (0, ag.c)(Ix, !cx);
+      const [dx, Yx] = (0, Px.useState)(null), [hx, nx] = (0, Px.useState)([]), [ox, Lx] = dp(), Tx = (0, Px.useRef)(sx.selected);
+      Tx.current = sx.selected;
+      const Cx = (0, Px.useRef)({}),
+        Hx = (0, Px.useCallback)((() => {
+          const xx = lx.current;
+          xx && Yx(function(xx, px, gx) {
+            var Zx;
             const {
-              innerWidth: Vb,
-              innerHeight: Hb
-            } = window, Sb = bb.offsetWidth, rb = bb.offsetHeight, fb = Math.max(EL()[0], 6), mb = [];
-            for (const wb of [fb, .2 * Hb, .5 * Hb - rb / 2, .33 * Hb])
-              for (const bb of [.5, .3, .7]) mb.push({
-                left: Math.max(0, Math.min(Vb - Sb - 6, Math.max(6, Vb * bb - Sb / 2))),
-                top: wb
+              innerWidth: Px,
+              innerHeight: Ux
+            } = window, bx = xx.offsetWidth, Fx = xx.offsetHeight, fx = Math.max(Jp()[0], 6), zx = [];
+            for (const ax of [fx, .2 * Ux, .5 * Ux - Fx / 2, .33 * Ux])
+              for (const xx of [.5, .3, .7]) zx.push({
+                left: Math.max(0, Math.min(Px - bx - 6, Math.max(6, Px * xx - bx / 2))),
+                top: ax
               });
-            const Ab = mb.map((bb => ({
-                left: bb.left - 6,
-                top: bb.top - 6,
-                right: bb.left + Sb + 6,
-                bottom: bb.top + rb + 6
+            const kx = zx.map((xx => ({
+                left: xx.left - 6,
+                top: xx.top - 6,
+                right: xx.left + bx + 6,
+                bottom: xx.top + Fx + 6
               }))),
-              Fb = bQ(Lb, Qb);
-            return mb[(0, Zb.x)(Ab, Fb, {
-              avoid: Qb && null !== (Yb = Lb[Qb]) && void 0 !== Yb ? Yb : null
+              sx = pg(px, gx);
+            return zx[(0, mx.q)(kx, sx, {
+              avoid: gx && null !== (Zx = px[gx]) && void 0 !== Zx ? Zx : null
             })]
-          }(bb, eb.current, Jb.current))
+          }(xx, Cx.current, Tx.current))
         }), []),
-        pb = (0, Vb.useCallback)(((bb, Lb, Qb) => {
-          zb(Lb), gb(Qb), eb.current = bb, Kb()
-        }), [Kb, gb]);
-      return (0, Vb.useLayoutEffect)(Kb, [Fb.selected, Kb]), (0, yb.createPortal)((0, sb.jsxs)("div", {
-        ref: Xb,
+        Bx = (0, Px.useCallback)(((xx, px, gx) => {
+          nx(px), Lx(gx), Cx.current = xx, Hx()
+        }), [Hx, Lx]);
+      return (0, Px.useLayoutEffect)(Hx, [sx.selected, Hx]), (0, Sx.createPortal)((0, qx.jsxs)("div", {
+        ref: wx,
         className: "HudFullScreenEditor",
-        children: [(0, sb.jsx)(AQ, {
-          ...Fb,
+        children: [(0, qx.jsx)(sg, {
+          ...sx,
           maxHeight: window.innerHeight,
           fill: !0,
-          onMeasured: pb,
-          onReady: ab,
-          lockable: rb
-        }), (0, sb.jsxs)("div", {
-          ref: Tb,
+          onMeasured: Bx,
+          onReady: vx,
+          lockable: Fx
+        }), (0, qx.jsxs)("div", {
+          ref: lx,
           className: "HudFullScreenToolbar",
-          style: null === lb ? void 0 : {
-            left: lb.left,
-            top: lb.top,
+          style: null === dx ? void 0 : {
+            left: dx.left,
+            top: dx.top,
             transform: "none"
           },
-          children: [(0, sb.jsx)("div", {
-            ref: kb,
+          children: [(0, qx.jsx)("div", {
+            ref: Ix,
             className: "HudFullScreenControls",
-            children: (0, sb.jsx)(sL, {
-              selected: Gb,
-              layout: Fb.layout.hudLayouts[Fb.orientation],
-              actionButtons: Fb.actionButtons,
-              keyNames: Fb.keyNames,
-              overlaps: xb,
-              scaleCaps: Pb,
-              onScale: Lb,
-              onHidden: Qb,
-              onReset: Hb,
-              locked: Sb,
-              lockable: rb,
-              onLocked: fb,
-              joystickFixed: Fb.joystickFixed
+            children: (0, qx.jsx)(qp, {
+              selected: Nx,
+              layout: sx.layout.hudLayouts[sx.orientation],
+              actionButtons: sx.actionButtons,
+              keyNames: sx.keyNames,
+              overlaps: hx,
+              scaleCaps: ox,
+              onScale: px,
+              onHidden: gx,
+              onReset: Ux,
+              locked: bx,
+              lockable: Fx,
+              onLocked: fx,
+              joystickFixed: sx.joystickFixed
             })
-          }), (0, sb.jsx)(mb.e, {
+          }), (0, qx.jsx)(zx.g, {
             className: "HudFullScreenDone",
-            onClick: Ab,
+            onClick: kx,
             padDefaultFocus: !0,
-            children: wb("hudLayout:done")
+            children: ax("hudLayout:done")
           })]
         })]
       }), document.body)
     }
-    var GQ = Qb(11138);
-    const TQ = [{
-      colour: Qb(3888).d,
+    var lg = gx(11295);
+    const Ig = [{
+      colour: gx(3933).b,
       name: "default"
     }, {
       colour: "#e34f4f",
@@ -2164,339 +2164,339 @@ export const modules = {
       name: "black"
     }];
 
-    function kQ(bb) {
+    function cg(xx) {
       let {
-        colour: Lb,
-        previewApi: Qb
-      } = bb;
+        colour: px,
+        previewApi: gx
+      } = xx;
       const {
-        t: Hb
-      } = (0, Yb.F)(), [Sb, rb] = (0, Vb.useState)(null), fb = (0, Vb.useRef)(null), mb = (0, Vb.useRef)(), Ab = (0, Vb.useRef)(!1), Fb = (0, Vb.useCallback)((() => {
-        clearTimeout(mb.current), null !== fb.current && ((0, gb.Y)(fb.current), fb.current = null)
+        t: Ux
+      } = (0, Zx.D)(), [bx, Fx] = (0, Px.useState)(null), fx = (0, Px.useRef)(null), zx = (0, Px.useRef)(), kx = (0, Px.useRef)(!1), sx = (0, Px.useCallback)((() => {
+        clearTimeout(zx.current), null !== fx.current && ((0, Lx.U)(fx.current), fx.current = null)
       }), []);
-      return (0, Vb.useEffect)((() => Fb), [Fb]), (0, sb.jsx)(GQ.d, {
-        label: Hb("hudLayout:keyColour"),
-        value: null !== Sb && void 0 !== Sb ? Sb : Lb,
-        swatches: TQ.map((bb => ({
-          colour: bb.colour,
-          label: Hb(`hudLayout:keyColour_${bb.name}`)
+      return (0, Px.useEffect)((() => sx), [sx]), (0, qx.jsx)(lg.d, {
+        label: Ux("hudLayout:keyColour"),
+        value: null !== bx && void 0 !== bx ? bx : px,
+        swatches: Ig.map((xx => ({
+          colour: xx.colour,
+          label: Ux(`hudLayout:keyColour_${xx.name}`)
         }))),
-        customLabel: Hb("hudLayout:keyColourCustom"),
-        onChange: bb => {
-          var Lb;
-          fb.current = bb, rb(bb), null === (Lb = Qb.current) || void 0 === Lb || Lb.setKeyStyle({
-            hudKeyColour: bb
-          }), clearTimeout(mb.current), mb.current = setTimeout((() => {
-            Fb(), rb(null)
-          }), 250), Ab.current || (Ab.current = !0, (0, zb.reportAnalyticsClick)({
+        customLabel: Ux("hudLayout:keyColourCustom"),
+        onChange: xx => {
+          var px;
+          fx.current = xx, Fx(xx), null === (px = gx.current) || void 0 === px || px.setKeyStyle({
+            hudKeyColour: xx
+          }), clearTimeout(zx.current), zx.current = setTimeout((() => {
+            sx(), Fx(null)
+          }), 250), kx.current || (kx.current = !0, (0, nx.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const iQ = bb => `${Math.round(100*bb)}%`;
+    const vg = xx => `${Math.round(100*xx)}%`;
 
-    function aQ(bb) {
+    function dg(xx) {
       let {
-        info: Lb,
-        tuple: Qb,
-        props: Vb
-      } = bb;
+        info: px,
+        tuple: gx,
+        props: Px
+      } = xx;
       const {
-        t: Hb
-      } = (0, Yb.F)();
-      return (0, sb.jsx)(Xb.j, {
-        name: Hb("hudLayout:size"),
-        min: gb.h,
-        max: gb.g,
-        step: NL,
-        initValue: Qb[2],
-        disabled: Vb.locked.has(Lb.id),
-        selectableMax: Vb.scaleCaps[Lb.id],
-        cappedNote: Hb("hudLayout:sizeCapped"),
-        format: iQ,
-        onChange: bb => {
-          Vb.onScalePreview(Lb.id, bb)
+        t: Ux
+      } = (0, Zx.D)();
+      return (0, qx.jsx)(wx.h, {
+        name: Ux("hudLayout:size"),
+        min: Lx.n,
+        max: Lx.l,
+        step: Yp,
+        initValue: gx[2],
+        disabled: Px.locked.has(px.id),
+        selectableMax: Px.scaleCaps[px.id],
+        cappedNote: Ux("hudLayout:sizeCapped"),
+        format: vg,
+        onChange: xx => {
+          Px.onScalePreview(px.id, xx)
         },
-        onChangeComplete: bb => {
-          Vb.onScale(Lb.id, bb)
+        onChangeComplete: xx => {
+          Px.onScale(px.id, xx)
         }
       })
     }
 
-    function lQ(bb) {
+    function Yg(xx) {
       const {
-        t: Lb
-      } = (0, Yb.F)(), {
-        present: Qb,
-        elements: Hb,
-        selected: Sb,
-        onSelect: rb,
-        onHidden: mb,
-        onReset: Ab,
-        note: Fb,
-        actionButtons: wb,
-        keyNames: Xb,
-        sizeBesidePreview: Gb,
-        locked: Tb,
-        lockable: kb,
-        onLocked: ib
-      } = bb, {
-        rowIconsOpen: ab,
-        onRowIconsOpen: lb
-      } = bb, Nb = (0, Vb.useRef)(null), xb = null !== Sb && (ab || !(0, gb.P)(Sb));
-      return (0, Vb.useEffect)((() => {
-        var bb;
-        const Lb = Sb ? null === (bb = Nb.current) || void 0 === bb ? void 0 : bb.querySelector(`[data-hud-row="${Sb}"]`) : null;
-        if (!Lb) return;
-        const Qb = Lb.closest(".SettingsMenuRight"),
-          Yb = performance.now();
-        let Vb = null;
-        const Hb = () => {
-            clearInterval(fb), null === Qb || void 0 === Qb || Qb.removeEventListener("scroll", rb)
+        t: px
+      } = (0, Zx.D)(), {
+        present: gx,
+        elements: Ux,
+        selected: bx,
+        onSelect: Fx,
+        onHidden: zx,
+        onReset: kx,
+        note: sx,
+        actionButtons: ax,
+        keyNames: wx,
+        sizeBesidePreview: Nx,
+        locked: lx,
+        lockable: Ix,
+        onLocked: cx
+      } = xx, {
+        rowIconsOpen: vx,
+        onRowIconsOpen: dx
+      } = xx, Yx = (0, Px.useRef)(null), hx = null !== bx && (vx || !(0, Lx.P)(bx));
+      return (0, Px.useEffect)((() => {
+        var xx;
+        const px = bx ? null === (xx = Yx.current) || void 0 === xx ? void 0 : xx.querySelector(`[data-hud-row="${bx}"]`) : null;
+        if (!px) return;
+        const gx = px.closest(".SettingsMenuRight"),
+          Zx = performance.now();
+        let Px = null;
+        const Ux = () => {
+            clearInterval(fx), null === gx || void 0 === gx || gx.removeEventListener("scroll", Fx)
           },
-          rb = () => {
-            DL() || Hb()
+          Fx = () => {
+            rp() || Ux()
           },
-          fb = setInterval((() => {
-            const bb = performance.now();
-            bb - Yb > 1500 ? Hb() : DL() ? Vb = null : null === Vb ? Vb = bb : bb - Vb >= 150 && (Hb(), function(bb) {
-              var Lb;
-              const Qb = bb.closest(".SettingsMenuRight"),
-                Yb = null === (Lb = bb.closest(".HudLayoutSettings")) || void 0 === Lb ? void 0 : Lb.querySelector(".HudLayoutPreviewBox");
-              if (!Qb || !Yb) return;
-              const Vb = Yb.getBoundingClientRect().bottom + 8,
-                Hb = Qb.getBoundingClientRect().bottom - 8,
-                Sb = bb.getBoundingClientRect();
-              Sb.top < Vb ? Qb.scrollBy({
-                top: Sb.top - Vb,
+          fx = setInterval((() => {
+            const xx = performance.now();
+            xx - Zx > 1500 ? Ux() : rp() ? Px = null : null === Px ? Px = xx : xx - Px >= 150 && (Ux(), function(xx) {
+              var px;
+              const gx = xx.closest(".SettingsMenuRight"),
+                Zx = null === (px = xx.closest(".HudLayoutSettings")) || void 0 === px ? void 0 : px.querySelector(".HudLayoutPreviewBox");
+              if (!gx || !Zx) return;
+              const Px = Zx.getBoundingClientRect().bottom + 8,
+                Ux = gx.getBoundingClientRect().bottom - 8,
+                bx = xx.getBoundingClientRect();
+              bx.top < Px ? gx.scrollBy({
+                top: bx.top - Px,
                 behavior: "smooth"
-              }) : Sb.bottom > Hb && Qb.scrollBy({
-                top: Math.min(Sb.bottom - Hb, Sb.top - Vb),
+              }) : bx.bottom > Ux && gx.scrollBy({
+                top: Math.min(bx.bottom - Ux, bx.top - Px),
                 behavior: "smooth"
               })
-            }(Lb))
+            }(px))
           }), 50);
-        return null === Qb || void 0 === Qb || Qb.addEventListener("scroll", rb, {
+        return null === gx || void 0 === gx || gx.addEventListener("scroll", Fx, {
           passive: !0
-        }), Hb
-      }), [Sb, xb]), (0, sb.jsx)("div", {
-        ref: Nb,
+        }), Ux
+      }), [bx, hx]), (0, qx.jsx)("div", {
+        ref: Yx,
         className: "SettingBoxGroup HudElementList",
-        children: jb.h.filter((bb => Qb.has(bb.id) && (ab || !(0, gb.P)(bb.id)))).map((Qb => {
-          const Yb = (0, gb.F)(Hb, Qb.id),
-            Vb = (0, gb.t)(Hb, Qb.id),
-            Nb = Qb.id === Sb,
-            xb = Qb.scale && !Gb,
-            zb = Fb(Qb.id, Nb);
-          return (0, sb.jsxs)("div", {
-            "data-hud-row": Qb.id,
-            className: fb()("SettingBox HudElementRow", {
-              Open: Nb,
-              Hidden: Vb,
-              Child: void 0 !== Qb.parent,
-              Grandchild: (0, jb.p)(Qb.id).length > 1
+        children: yx.j.filter((xx => gx.has(xx.id) && (vx || !(0, Lx.P)(xx.id)))).map((gx => {
+          const Zx = (0, Lx.F)(Ux, gx.id),
+            Px = (0, Lx.t)(Ux, gx.id),
+            Yx = gx.id === bx,
+            hx = gx.scale && !Nx,
+            nx = sx(gx.id, Yx);
+          return (0, qx.jsxs)("div", {
+            "data-hud-row": gx.id,
+            className: fx()("SettingBox HudElementRow", {
+              Open: Yx,
+              Hidden: Px,
+              Child: void 0 !== gx.parent,
+              Grandchild: (0, yx.v)(gx.id).length > 1
             }),
-            children: [(0, sb.jsxs)("div", {
+            children: [(0, qx.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, sb.jsx)("button", {
+              children: [(0, qx.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": xb ? Nb : void 0,
+                "aria-expanded": hx ? Yx : void 0,
                 onClick: () => {
-                  rb(Qb.id)
+                  Fx(gx.id)
                 },
-                children: (0, sb.jsxs)("span", {
+                children: (0, qx.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, jb.s)(Qb.id, wb, Lb, Xb), Qb.scale && 1 !== Yb[2] && !(Nb && xb) && (0, sb.jsxs)(sb.Fragment, {
-                    children: [" ", (0, sb.jsx)("span", {
+                  children: [(0, yx.A)(gx.id, ax, px, wx), gx.scale && 1 !== Zx[2] && !(Yx && hx) && (0, qx.jsxs)(qx.Fragment, {
+                    children: [" ", (0, qx.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: iQ(Yb[2])
+                      children: vg(Zx[2])
                     })]
-                  }), xb && (0, sb.jsxs)(sb.Fragment, {
-                    children: [" ", (0, sb.jsx)("span", {
+                  }), hx && (0, qx.jsxs)(qx.Fragment, {
+                    children: [" ", (0, qx.jsx)("span", {
                       className: "HudElementRowChevron",
                       children: "\u25be"
                     })]
                   })]
                 })
-              }), (0, sb.jsx)(Bb, {
+              }), (0, qx.jsx)(Kx, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: Qb.id,
-                actionButtons: wb,
-                keyNames: Xb,
-                locked: Tb.has(Qb.id),
-                lockable: kb(Qb.id),
-                onLocked: ib
-              }), "menu" === Qb.id && (0, sb.jsx)(hb, {
+                id: gx.id,
+                actionButtons: ax,
+                keyNames: wx,
+                locked: lx.has(gx.id),
+                lockable: Ix(gx.id),
+                onLocked: cx
+              }), "menu" === gx.id && (0, qx.jsx)(Wx, {
                 className: "HudElementRowIcon",
-                open: ab,
-                name: (0, jb.s)(Qb.id, wb, Lb, Xb),
-                onToggle: lb
-              }), "menu" !== Qb.id && (0, sb.jsx)(Eb, {
+                open: vx,
+                name: (0, yx.A)(gx.id, ax, px, wx),
+                onToggle: dx
+              }), "menu" !== gx.id && (0, qx.jsx)(Jx, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: Qb.id,
-                elements: Hb,
-                actionButtons: wb,
-                keyNames: Xb,
-                onHidden: mb
-              }), (0, sb.jsx)(Ob, {
+                id: gx.id,
+                elements: Ux,
+                actionButtons: ax,
+                keyNames: wx,
+                onHidden: zx
+              }), (0, qx.jsx)(Qx, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: Tb.has(Qb.id),
-                id: Qb.id,
-                elements: Hb,
-                actionButtons: wb,
-                keyNames: Xb,
-                onReset: Ab
+                locked: lx.has(gx.id),
+                id: gx.id,
+                elements: Ux,
+                actionButtons: ax,
+                keyNames: wx,
+                onReset: kx
               })]
-            }), Nb && xb && (0, sb.jsx)(aQ, {
-              info: Qb,
-              tuple: Yb,
-              props: bb
-            }), zb && (0, sb.jsx)("div", {
+            }), Yx && hx && (0, qx.jsx)(dg, {
+              info: gx,
+              tuple: Zx,
+              props: xx
+            }), nx && (0, qx.jsx)("div", {
               className: "HudElementNote",
-              children: zb
+              children: nx
             })]
-          }, Qb.id)
+          }, gx.id)
         }))
       })
     }
 
-    function NQ(bb) {
+    function qg(xx) {
       let {
-        preview: Lb,
-        quick: Qb,
-        onFullScreen: Hb,
-        resting: Sb,
-        onSidePanel: rb
-      } = bb;
+        preview: px,
+        quick: gx,
+        onFullScreen: Ux,
+        resting: bx,
+        onSidePanel: Fx
+      } = xx;
       const {
-        t: fb
-      } = (0, Yb.F)(), Ab = mQ(), Fb = (0, Vb.useRef)(null), {
-        width: wb
-      } = (0, Ub.c)(Fb), Xb = Math.floor(Ab.width * Math.min(1, Lb.maxHeight / Ab.height)), Gb = wb - Xb - 12, Tb = Gb >= 130, kb = wb > 0;
-      (0, Vb.useEffect)((() => {
-        kb && rb(Tb)
-      }), [kb, Tb, rb]);
-      const ib = (0, Zb.E)(Tb ? Xb : wb, Ab.width, Ab.height, Lb.maxHeight),
-        ab = Sb ? (0, sb.jsx)("div", {
+        t: fx
+      } = (0, Zx.D)(), kx = kg(), sx = (0, Px.useRef)(null), {
+        width: ax
+      } = (0, rx.c)(sx), wx = Math.floor(kx.width * Math.min(1, px.maxHeight / kx.height)), Nx = ax - wx - 12, lx = Nx >= 130, Ix = ax > 0;
+      (0, Px.useEffect)((() => {
+        Ix && Fx(lx)
+      }), [Ix, lx, Fx]);
+      const cx = (0, mx.v)(lx ? wx : ax, kx.width, kx.height, px.maxHeight),
+        vx = bx ? (0, qx.jsx)("div", {
           className: "HudPreviewResting",
           style: {
-            height: Ab.height * ib
+            height: kx.height * cx
           }
-        }) : (0, sb.jsx)(AQ, {
-          ...Lb
+        }) : (0, qx.jsx)(sg, {
+          ...px
         }),
-        lb = bb => (0, sb.jsxs)(mb.ab, {
+        dx = xx => (0, qx.jsxs)(zx.S, {
           className: "HudLayoutFullScreenButton",
-          ariaLabel: fb("hudLayout:fullScreen"),
+          ariaLabel: fx("hudLayout:fullScreen"),
           analyticsClick: {
             id: "hud_layout.full_screen"
           },
-          onClick: Hb,
-          children: [(0, sb.jsx)(ob.b, {
+          onClick: Ux,
+          children: [(0, qx.jsx)(Xx.b, {
             name: "expand"
-          }), bb && (0, sb.jsx)("span", {
-            children: fb("hudLayout:fullScreen")
+          }), xx && (0, qx.jsx)("span", {
+            children: fx("hudLayout:fullScreen")
           })]
         });
-      return (0, sb.jsxs)("div", {
-        ref: Fb,
+      return (0, qx.jsxs)("div", {
+        ref: sx,
         className: "SettingBox HudLayoutPreviewBox",
-        children: [wb > 0 && Tb && (0, sb.jsxs)("div", {
+        children: [ax > 0 && lx && (0, qx.jsxs)("div", {
           className: "HudLayoutPreviewRow",
-          children: [(0, sb.jsx)("div", {
+          children: [(0, qx.jsx)("div", {
             style: {
-              width: Xb
+              width: wx
             },
-            children: ab
-          }), (0, sb.jsx)("div", {
+            children: vx
+          }), (0, qx.jsx)("div", {
             className: "HudLayoutSidePanel",
-            children: (0, sb.jsx)(sL, {
-              selected: Lb.selected,
-              ...Qb,
-              joystickFixed: Lb.joystickFixed,
-              extra: lb(!Lb.selected || Gb >= 278)
+            children: (0, qx.jsx)(qp, {
+              selected: px.selected,
+              ...gx,
+              joystickFixed: px.joystickFixed,
+              extra: dx(!px.selected || Nx >= 278)
             })
           })]
-        }), wb > 0 && !Tb && (0, sb.jsxs)(sb.Fragment, {
-          children: [ab, (0, sb.jsx)("div", {
+        }), ax > 0 && !lx && (0, qx.jsxs)(qx.Fragment, {
+          children: [vx, (0, qx.jsx)("div", {
             className: "HudLayoutCornerButton",
-            children: lb(!1)
+            children: dx(!1)
           })]
         })]
       })
     }
-    var sQ = Qb(5961),
-      xQ = Qb(3873),
-      zQ = Qb(3800);
-    const PQ = bb => {
-      const Lb = Rb.l * ("sides" === bb ? window.innerWidth : window.innerHeight);
-      return Math.min(64, 2 * Math.floor(Lb / 2))
+    var hg = gx(5970),
+      ng = gx(3925),
+      og = gx(3866);
+    const Lg = xx => {
+      const px = Rx.s * ("sides" === xx ? window.innerWidth : window.innerHeight);
+      return Math.min(64, 2 * Math.floor(px / 2))
     };
 
-    function gQ(bb, Lb, Qb) {
-      const [Yb, Vb, Hb, Sb] = bb;
-      return "sides" === Lb ? [Yb, Qb, Hb, Qb] : [Qb, Vb, Qb, Sb]
+    function Tg(xx, px, gx) {
+      const [Zx, Px, Ux, bx] = xx;
+      return "sides" === px ? [Zx, gx, Ux, gx] : [gx, Px, gx, bx]
     }
-    const JQ = [null, null, null, null],
-      eQ = bb => `${bb}px`;
+    const Cg = [null, null, null, null],
+      Hg = xx => `${xx}px`;
 
-    function KQ(bb) {
+    function Bg(xx) {
       let {
-        safe: Lb,
-        onPreview: Qb,
-        onCommit: Hb
-      } = bb;
+        safe: px,
+        onPreview: gx,
+        onCommit: Ux
+      } = xx;
       const {
-        t: Sb
-      } = (0, Yb.F)(), rb = (0, Rb.s)(null !== Lb && void 0 !== Lb ? Lb : JQ, window.innerWidth, window.innerHeight, OL(document).map(Math.round)), fb = (0, Vb.useRef)(null !== Lb && void 0 !== Lb ? Lb : JQ);
-      fb.current = null !== Lb && void 0 !== Lb ? Lb : JQ;
-      const Ab = bb => {
-        const Lb = Math.min(PQ(bb), "sides" === bb ? Math.max(rb[1], rb[3]) : Math.max(rb[0], rb[2]));
-        return (0, sb.jsx)(Xb.j, {
-          name: Sb("sides" === bb ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: bx
+      } = (0, Zx.D)(), Fx = (0, Rx.z)(null !== px && void 0 !== px ? px : Cg, window.innerWidth, window.innerHeight, Qp(document).map(Math.round)), fx = (0, Px.useRef)(null !== px && void 0 !== px ? px : Cg);
+      fx.current = null !== px && void 0 !== px ? px : Cg;
+      const kx = xx => {
+        const px = Math.min(Lg(xx), "sides" === xx ? Math.max(Fx[1], Fx[3]) : Math.max(Fx[0], Fx[2]));
+        return (0, qx.jsx)(wx.h, {
+          name: bx("sides" === xx ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: PQ(bb),
+          max: Lg(xx),
           step: 2,
-          initValue: Lb,
-          format: eQ,
-          onChange: Lb => {
-            Qb(gQ(fb.current, bb, Lb))
+          initValue: px,
+          format: Hg,
+          onChange: px => {
+            gx(Tg(fx.current, xx, px))
           },
-          onChangeComplete: Yb => {
-            if (Yb === Lb) return void Qb(fb.current);
-            const Vb = gQ(fb.current, bb, Yb);
-            fb.current = Vb, Hb(Vb), (0, zb.reportAnalyticsClick)({
+          onChangeComplete: Zx => {
+            if (Zx === px) return void gx(fx.current);
+            const Px = Tg(fx.current, xx, Zx);
+            fx.current = Px, Ux(Px), (0, nx.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
-              value: bb
+              value: xx
             })
           }
         })
       };
-      return (0, sb.jsxs)("div", {
+      return (0, qx.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, sb.jsxs)("div", {
+        children: [(0, qx.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, sb.jsx)("div", {
-            children: Sb("hudLayout:safeZone")
-          }), (0, sb.jsx)(mb.ab, {
-            active: null === Lb,
-            pressed: null === Lb,
+          children: [(0, qx.jsx)("div", {
+            children: bx("hudLayout:safeZone")
+          }), (0, qx.jsx)(zx.S, {
+            active: null === px,
+            pressed: null === px,
             onClick: () => {
-              Hb(null)
+              Ux(null)
             },
-            children: Sb("hudLayout:safeZoneAuto")
+            children: bx("hudLayout:safeZoneAuto")
           })]
-        }), Ab("sides"), Ab("ends")]
+        }), kx("sides"), kx("ends")]
       })
     }
-    const pQ = {
+    const eg = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -2507,864 +2507,864 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function MQ() {
+    function Xg() {
       const {
-        t: bb
-      } = (0, Yb.F)(), Lb = (0, gb.lb)(), {
-        clientEscMenuOptions: Qb
-      } = (0, Ab.m)(["clientEscMenuOptions"]), Hb = (0, Jb.h)(), Sb = Lb.hudLayouts[Hb], [rb, fb] = (0, Vb.useState)(null), {
-        rowIconsOpen: Fb,
-        onRowIconsOpen: wb,
-        select: Gb
-      } = function(bb, Lb) {
-        const [Qb, Yb] = (0, Vb.useState)((() => gb.G.some((Lb => void 0 !== bb.hudElements[Lb] || bb.hudLocked.includes(Lb))))), Hb = (0, Vb.useCallback)((bb => {
-          Lb(bb), (0, gb.P)(bb) && Yb(!0)
-        }), [Lb]);
+        t: xx
+      } = (0, Zx.D)(), px = (0, Lx.gb)(), {
+        clientEscMenuOptions: gx
+      } = (0, kx.p)(["clientEscMenuOptions"]), Ux = (0, Tx.f)(), bx = px.hudLayouts[Ux], [Fx, fx] = (0, Px.useState)(null), {
+        rowIconsOpen: sx,
+        onRowIconsOpen: ax,
+        select: Nx
+      } = function(xx, px) {
+        const [gx, Zx] = (0, Px.useState)((() => Lx.H.some((px => void 0 !== xx.hudElements[px] || xx.hudLocked.includes(px))))), Ux = (0, Px.useCallback)((xx => {
+          px(xx), (0, Lx.P)(xx) && Zx(!0)
+        }), [px]);
         return {
-          rowIconsOpen: Qb,
-          onRowIconsOpen: Yb,
-          select: Hb
+          rowIconsOpen: gx,
+          onRowIconsOpen: Zx,
+          select: Ux
         }
-      }(Sb, fb), [Tb, kb] = (0, Vb.useState)([]), [ib, ab] = (0, Vb.useState)(null), [lb, Nb] = lL(), xb = (0, Vb.useCallback)(((bb, Lb, Qb) => {
-        kb(Lb), Nb(Qb);
-        const Yb = Object.keys(bb);
-        ab((bb => (null === bb || void 0 === bb ? void 0 : bb.size) === Yb.length && Yb.every((Lb => bb.has(Lb))) ? bb : new Set(Yb)))
-      }), [Nb]), {
-        gameState: Pb
-      } = (0, Ab.m)(["gameState"]), eb = (0, xQ.i)(), pb = (0, zQ.u)(), [Mb] = (0, Vb.useState)((() => {
-        var bb, Lb, Qb, Yb;
-        return "inGame" === Pb ? (0, LL.z)(document, eb, {
-          rightOfCamera: null !== (bb = null === (Lb = pb.rightOfCamera) || void 0 === Lb ? void 0 : Lb.icon) && void 0 !== bb ? bb : null,
-          leftEnd: null !== (Qb = null === (Yb = pb.leftEnd) || void 0 === Yb ? void 0 : Yb.icon) && void 0 !== Qb ? Qb : null
-        }) : LL.c
-      })), ob = (0, Vb.useRef)(null), Ib = (0, Vb.useRef)(null), Eb = function(bb) {
-        const [Lb, Qb] = (0, Vb.useState)((() => .4 * window.innerHeight));
-        return (0, Vb.useLayoutEffect)((() => {
-          var Lb;
-          const Yb = null === (Lb = bb.current) || void 0 === Lb ? void 0 : Lb.closest(".SettingsMenuRight");
-          if (!Yb) return;
-          const Vb = () => {
-            const bb = Yb.clientHeight < oQ ? .4 : .5;
-            Qb(Math.max(80, Yb.clientHeight * bb - 24))
+      }(bx, fx), [lx, Ix] = (0, Px.useState)([]), [cx, vx] = (0, Px.useState)(null), [dx, Yx] = dp(), hx = (0, Px.useCallback)(((xx, px, gx) => {
+        Ix(px), Yx(gx);
+        const Zx = Object.keys(xx);
+        vx((xx => (null === xx || void 0 === xx ? void 0 : xx.size) === Zx.length && Zx.every((px => xx.has(px))) ? xx : new Set(Zx)))
+      }), [Yx]), {
+        gameState: ox
+      } = (0, kx.p)(["gameState"]), Cx = (0, ng.h)(), Bx = (0, og.n)(), [ex] = (0, Px.useState)((() => {
+        var xx, px, gx, Zx;
+        return "inGame" === ox ? (0, pp.w)(document, Cx, {
+          rightOfCamera: null !== (xx = null === (px = Bx.rightOfCamera) || void 0 === px ? void 0 : px.icon) && void 0 !== xx ? xx : null,
+          leftEnd: null !== (gx = null === (Zx = Bx.leftEnd) || void 0 === Zx ? void 0 : Zx.icon) && void 0 !== gx ? gx : null
+        }) : pp.d
+      })), Xx = (0, Px.useRef)(null), Dx = (0, Px.useRef)(null), Jx = function(xx) {
+        const [px, gx] = (0, Px.useState)((() => .4 * window.innerHeight));
+        return (0, Px.useLayoutEffect)((() => {
+          var px;
+          const Zx = null === (px = xx.current) || void 0 === px ? void 0 : px.closest(".SettingsMenuRight");
+          if (!Zx) return;
+          const Px = () => {
+            const xx = Zx.clientHeight < yg ? .4 : .5;
+            gx(Math.max(80, Zx.clientHeight * xx - 24))
           };
-          Vb();
-          const Hb = new ResizeObserver(Vb);
-          return Hb.observe(Yb), () => {
-            Hb.disconnect()
+          Px();
+          const Ux = new ResizeObserver(Px);
+          return Ux.observe(Zx), () => {
+            Ux.disconnect()
           }
-        }), [bb]), Lb
-      }(Ib), Ob = (0, sQ.n)(Qb.joystickMode), Bb = Qb.touchActionButtons, hb = (0, Vb.useMemo)((() => (0, LL.w)(Mb, Bb)), [Mb, Bb]), tb = (0, Vb.useMemo)((() => new Set((0, LL.s)(Mb, Bb).map((bb => LL.g[bb])))), [Mb, Bb]);
-      (0, Vb.useEffect)((() => {
-        (0, zb.reportAnalyticsClick)({
+        }), [xx]), px
+      }(Dx), Qx = (0, hg.v)(gx.joystickMode), Kx = gx.touchActionButtons, Wx = (0, Px.useMemo)((() => (0, pp.t)(ex, Kx)), [ex, Kx]), tx = (0, Px.useMemo)((() => new Set((0, pp.r)(ex, Kx).map((xx => pp.e[xx])))), [ex, Kx]);
+      (0, Px.useEffect)((() => {
+        (0, nx.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const [Cb, qb] = (0, Vb.useState)(!1), [yb, Wb] = (0, Vb.useState)(!1), Db = (0, Vb.useRef)(null);
-      (0, FQ.e)(Db, !yb);
-      const [Ub, Zb] = (0, Vb.useState)(!1), nb = (0, Vb.useCallback)((() => {
-        Zb(!1)
-      }), []), Rb = (0, Vb.useMemo)((() => new Set(Sb.hudLocked)), [Sb.hudLocked]), db = bb => {
-        var Lb, Qb;
-        const Yb = (0, gb.n)(),
-          Vb = bb(Yb);
-        (0, gb.eb)(null !== (Lb = null === (Qb = ob.current) || void 0 === Qb ? void 0 : Qb.keepLocks(Yb, Vb)) && void 0 !== Lb ? Lb : Vb)
-      }, bL = (bb, Lb) => {
-        db((Qb => (0, gb.pb)(Qb, Hb, bb, Lb)))
-      }, QL = (bb, Lb, Qb) => {
-        bL(bb, {
-          dx: Lb,
-          dy: Qb
-        }), (0, zb.reportAnalyticsClick)({
+      const [Ox, Vx] = (0, Px.useState)(!1), [Sx, ux] = (0, Px.useState)(!1), ix = (0, Px.useRef)(null);
+      (0, ag.c)(ix, !Sx);
+      const [rx, mx] = (0, Px.useState)(!1), Ex = (0, Px.useCallback)((() => {
+        mx(!1)
+      }), []), Rx = (0, Px.useMemo)((() => new Set(bx.hudLocked)), [bx.hudLocked]), Ax = xx => {
+        var px, gx;
+        const Zx = (0, Lx.q)(),
+          Px = xx(Zx);
+        (0, Lx.ab)(null !== (px = null === (gx = Xx.current) || void 0 === gx ? void 0 : gx.keepLocks(Zx, Px)) && void 0 !== px ? px : Px)
+      }, xp = (xx, px) => {
+        Ax((gx => (0, Lx.kb)(gx, Ux, xx, px)))
+      }, gp = (xx, px, gx) => {
+        xp(xx, {
+          dx: px,
+          dy: gx
+        }), (0, nx.reportAnalyticsClick)({
           id: "hud_layout.edit",
-          value: `move:${bb}`
+          value: `move:${xx}`
         })
-      }, YL = (bb, Lb) => {
-        db((Qb => (0, gb.qb)(Qb, Hb, bb, Lb)))
-      }, VL = bb => {
-        const Lb = jb.d[bb];
-        return (Lb.move || Lb.scale) && ("joystick" !== bb || Ob) && !(0, vb.C)(bb, Sb.hudElements[bb])
-      }, HL = bb => jb.d[bb].move && ("joystick" !== bb || Ob) && !Rb.has(bb), SL = new Set(jb.h.map((bb => bb.id)).filter((bb => {
-        const Lb = (0, gb.P)(bb) && !Mb.rowIcons.includes(bb) || gb.x[bb].hiddenByDefault && !(0, LL.r)(Mb, bb);
-        return null === ib || ib.has(bb) || (0, gb.t)(Sb.hudElements, bb) && !Lb
-      }))), rL = {
-        present: SL,
-        actionButtons: Bb,
-        keyNames: hb,
-        scaleCaps: lb,
-        sizeBesidePreview: Cb,
-        elements: Sb.hudElements,
-        selected: rb,
-        onSelect: Gb,
-        rowIconsOpen: Fb,
-        onRowIconsOpen: wb,
-        onScalePreview: (bb, Lb) => {
-          var Qb;
-          null === (Qb = ob.current) || void 0 === Qb || Qb.setScale(bb, Lb)
+      }, Zp = (xx, px) => {
+        Ax((gx => (0, Lx.ob)(gx, Ux, xx, px)))
+      }, Pp = xx => {
+        const px = yx.i[xx];
+        return (px.move || px.scale) && ("joystick" !== xx || Qx) && !(0, jx.A)(xx, bx.hudElements[xx])
+      }, Up = xx => yx.i[xx].move && ("joystick" !== xx || Qx) && !Rx.has(xx), bp = new Set(yx.j.map((xx => xx.id)).filter((xx => {
+        const px = (0, Lx.P)(xx) && !ex.rowIcons.includes(xx) || Lx.x[xx].hiddenByDefault && !(0, pp.p)(ex, xx);
+        return null === cx || cx.has(xx) || (0, Lx.t)(bx.hudElements, xx) && !px
+      }))), Fp = {
+        present: bp,
+        actionButtons: Kx,
+        keyNames: Wx,
+        scaleCaps: dx,
+        sizeBesidePreview: Ox,
+        elements: bx.hudElements,
+        selected: Fx,
+        onSelect: Nx,
+        rowIconsOpen: sx,
+        onRowIconsOpen: ax,
+        onScalePreview: (xx, px) => {
+          var gx;
+          null === (gx = Xx.current) || void 0 === gx || gx.setScale(xx, px)
         },
-        onScale: (bb, Lb) => {
-          bL(bb, {
-            scale: Lb
-          }), (0, zb.reportAnalyticsClick)({
+        onScale: (xx, px) => {
+          xp(xx, {
+            scale: px
+          }), (0, nx.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `size:${bb}`
+            value: `size:${xx}`
           })
         },
-        onHidden: (bb, Lb) => {
-          bL(bb, {
-            hidden: Lb
-          }), (0, zb.reportAnalyticsClick)({
+        onHidden: (xx, px) => {
+          xp(xx, {
+            hidden: px
+          }), (0, nx.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `${Lb?"hide":"show"}:${bb}`
+            value: `${px?"hide":"show"}:${xx}`
           })
         },
-        onReset: bb => {
-          bL(bb, gb.b)
+        onReset: xx => {
+          xp(xx, Lx.e)
         },
-        locked: Rb,
-        lockable: VL,
-        onLocked: YL,
-        note: (Lb, Qb) => {
-          const Yb = Qb && Tb.length > 0 ? bb("hudLayout:overlapsNote", {
-            names: (0, jb.q)(Tb, Bb, bb, hb)
+        locked: Rx,
+        lockable: Pp,
+        onLocked: Zp,
+        note: (px, gx) => {
+          const Zx = gx && lx.length > 0 ? xx("hudLayout:overlapsNote", {
+            names: (0, yx.y)(lx, Kx, xx, Wx)
           }) : null;
-          if (Qb && ub(Lb, Ob)) return (0, sb.jsxs)(sb.Fragment, {
-            children: [Yb && (0, sb.jsx)("span", {
-              children: Yb
-            }), (0, sb.jsx)("span", {
-              children: bb("hudLayout:floatingJoystickNote")
-            }), !Cb && (0, sb.jsx)(cb, {})]
+          if (gx && Mx(px, Qx)) return (0, qx.jsxs)(qx.Fragment, {
+            children: [Zx && (0, qx.jsx)("span", {
+              children: Zx
+            }), (0, qx.jsx)("span", {
+              children: xx("hudLayout:floatingJoystickNote")
+            }), !Ox && (0, qx.jsx)(Gx, {})]
           });
-          if (Yb) return Yb;
-          const Vb = Qb && Rb.has(Lb) ? bb("hudLayout:lockedNote") : null,
-            Hb = Qb && tb.has(Lb) ? bb("hudLayout:contextSlotNote") : null;
-          if (Vb || Hb) return (0, sb.jsxs)(sb.Fragment, {
-            children: [Vb && (0, sb.jsx)("span", {
-              children: Vb
-            }), Hb && (0, sb.jsx)("span", {
-              children: Hb
+          if (Zx) return Zx;
+          const Px = gx && Rx.has(px) ? xx("hudLayout:lockedNote") : null,
+            Ux = gx && tx.has(px) ? xx("hudLayout:contextSlotNote") : null;
+          if (Px || Ux) return (0, qx.jsxs)(qx.Fragment, {
+            children: [Px && (0, qx.jsx)("span", {
+              children: Px
+            }), Ux && (0, qx.jsx)("span", {
+              children: Ux
             })]
           });
-          if (Qb && (0, vb.C)(Lb, Sb.hudElements[Lb]) && HL(Lb)) return bb("hudLayout:rowIconNote");
-          const rb = pQ[Lb];
-          return Qb && rb ? bb(rb) : (0, jb.u)(Lb) && (0, gb.t)(Sb.hudElements, Lb) ? bb("hudLayout:inventoryHiddenNote", {
-            name: (0, jb.s)(Lb, Bb, bb, hb)
+          if (gx && (0, jx.A)(px, bx.hudElements[px]) && Up(px)) return xx("hudLayout:rowIconNote");
+          const Fx = eg[px];
+          return gx && Fx ? xx(Fx) : (0, yx.B)(px) && (0, Lx.t)(bx.hudElements, px) ? xx("hudLayout:inventoryHiddenNote", {
+            name: (0, yx.A)(px, Kx, xx, Wx)
           }) : null
         }
       };
-      return (0, sb.jsxs)("div", {
-        ref: Ib,
+      return (0, qx.jsxs)("div", {
+        ref: Dx,
         className: "HudLayoutSettings",
-        children: [(0, sb.jsxs)("div", {
-          ref: Db,
+        children: [(0, qx.jsxs)("div", {
+          ref: ix,
           className: "HudLayoutBody",
-          children: [(0, sb.jsx)("div", {
+          children: [(0, qx.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: bb("landscape" === Hb ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, sb.jsx)(NQ, {
+            children: xx("landscape" === Ux ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, qx.jsx)(qg, {
             preview: {
-              layout: Lb,
-              orientation: Hb,
-              selected: rb,
-              onSelect: Gb,
-              onMove: QL,
-              canMove: HL,
-              actionButtons: Bb,
-              joystickFixed: Ob,
-              presence: Mb,
-              keyNames: hb,
-              maxHeight: Eb,
-              apiRef: ob,
-              onMeasured: xb,
-              onReady: Wb,
-              lockable: VL
+              layout: px,
+              orientation: Ux,
+              selected: Fx,
+              onSelect: Nx,
+              onMove: gp,
+              canMove: Up,
+              actionButtons: Kx,
+              joystickFixed: Qx,
+              presence: ex,
+              keyNames: Wx,
+              maxHeight: Jx,
+              apiRef: Xx,
+              onMeasured: hx,
+              onReady: ux,
+              lockable: Pp
             },
             quick: {
-              layout: Sb,
-              actionButtons: Bb,
-              keyNames: hb,
-              scaleCaps: lb,
-              overlaps: Tb,
-              onScale: rL.onScale,
-              onHidden: rL.onHidden,
-              onReset: rL.onReset,
-              locked: Rb,
-              lockable: VL,
-              onLocked: YL
+              layout: bx,
+              actionButtons: Kx,
+              keyNames: Wx,
+              scaleCaps: dx,
+              overlaps: lx,
+              onScale: Fp.onScale,
+              onHidden: Fp.onHidden,
+              onReset: Fp.onReset,
+              locked: Rx,
+              lockable: Pp,
+              onLocked: Zp
             },
             onFullScreen: () => {
-              Zb(!0)
+              mx(!0)
             },
-            resting: Ub,
-            onSidePanel: qb
-          }), Ub && (0, sb.jsx)(XQ, {
-            layout: Lb,
-            orientation: Hb,
-            selected: rb,
-            onSelect: Gb,
-            onMove: QL,
-            canMove: HL,
-            actionButtons: Bb,
-            joystickFixed: Ob,
-            presence: Mb,
-            keyNames: hb,
-            onScale: rL.onScale,
-            onHidden: rL.onHidden,
-            onReset: rL.onReset,
-            locked: Rb,
-            lockable: VL,
-            onLocked: YL,
-            apiRef: ob,
-            onClose: nb
-          }), (0, sb.jsx)(KQ, {
-            safe: Sb.hudSafe,
-            onCommit: bb => {
-              db((Lb => (0, gb.tb)(Lb, Hb, bb)))
+            resting: rx,
+            onSidePanel: Vx
+          }), rx && (0, qx.jsx)(Ng, {
+            layout: px,
+            orientation: Ux,
+            selected: Fx,
+            onSelect: Nx,
+            onMove: gp,
+            canMove: Up,
+            actionButtons: Kx,
+            joystickFixed: Qx,
+            presence: ex,
+            keyNames: Wx,
+            onScale: Fp.onScale,
+            onHidden: Fp.onHidden,
+            onReset: Fp.onReset,
+            locked: Rx,
+            lockable: Pp,
+            onLocked: Zp,
+            apiRef: Xx,
+            onClose: Ex
+          }), (0, qx.jsx)(Bg, {
+            safe: bx.hudSafe,
+            onCommit: xx => {
+              Ax((px => (0, Lx.sb)(px, Ux, xx)))
             },
-            onPreview: bb => {
-              var Lb;
-              null === (Lb = ob.current) || void 0 === Lb || Lb.setSafe(bb)
+            onPreview: xx => {
+              var px;
+              null === (px = Xx.current) || void 0 === px || px.setSafe(xx)
             }
-          }), (0, sb.jsx)(Xb.c, {
-            label: bb("hudLayout:snapCentre"),
-            checked: Lb.hudSnapCentre,
-            onClick: bb => {
-              (0, gb.db)(bb)
+          }), (0, qx.jsx)(wx.b, {
+            label: xx("hudLayout:snapCentre"),
+            checked: px.hudSnapCentre,
+            onClick: xx => {
+              (0, Lx.$)(xx)
             },
-            circleInfoText: bb("hudLayout:snapCentreInfo")
-          }), (0, sb.jsx)(lQ, {
-            ...rL
-          }), (0, sb.jsx)(Xb.g, {
-            label: bb("hudLayout:shape"),
-            options: gb.I.map((Lb => ({
-              value: Lb,
-              label: bb(`hudLayout:shape_${Lb}`)
+            circleInfoText: xx("hudLayout:snapCentreInfo")
+          }), (0, qx.jsx)(Yg, {
+            ...Fp
+          }), (0, qx.jsx)(wx.f, {
+            label: xx("hudLayout:shape"),
+            options: Lx.K.map((px => ({
+              value: px,
+              label: xx(`hudLayout:shape_${px}`)
             }))),
-            value: Lb.hudShape,
-            onChange: bb => {
-              db((Lb => ({
-                ...Lb,
-                hudShape: bb
-              }))), (0, zb.reportAnalyticsClick)({
+            value: px.hudShape,
+            onChange: xx => {
+              Ax((px => ({
+                ...px,
+                hudShape: xx
+              }))), (0, nx.reportAnalyticsClick)({
                 id: "hud_layout.shape",
-                value: bb
+                value: xx
               })
             }
-          }), (0, sb.jsx)(Xb.j, {
-            name: bb("hudLayout:opacity"),
-            min: gb.f,
+          }), (0, qx.jsx)(wx.h, {
+            name: xx("hudLayout:opacity"),
+            min: Lx.i,
             max: 1,
             step: .05,
-            initValue: Lb.hudKeyOpacity,
-            format: bb => `${Math.round(100*bb)}%`,
-            circleInfoText: bb("hudLayout:opacityInfo"),
-            onChange: bb => {
-              var Lb;
-              null === (Lb = ob.current) || void 0 === Lb || Lb.setKeyStyle({
-                hudKeyOpacity: bb
+            initValue: px.hudKeyOpacity,
+            format: xx => `${Math.round(100*xx)}%`,
+            circleInfoText: xx("hudLayout:opacityInfo"),
+            onChange: xx => {
+              var px;
+              null === (px = Xx.current) || void 0 === px || px.setKeyStyle({
+                hudKeyOpacity: xx
               })
             },
-            onChangeComplete: bb => {
-              (0, gb.$)(bb), (0, zb.reportAnalyticsClick)({
+            onChangeComplete: xx => {
+              (0, Lx.X)(xx), (0, nx.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, sb.jsx)(kQ, {
-            colour: Lb.hudKeyColour,
-            previewApi: ob
+          }), (0, qx.jsx)(cg, {
+            colour: px.hudKeyColour,
+            previewApi: Xx
           })]
-        }), (0, sb.jsx)(mb.S, {
+        }), (0, qx.jsx)(zx.L, {
           className: "HudLayoutResetAll",
           analyticsClick: {
             id: "hud_layout.reset_all"
           },
           onClick: () => {
             !async function() {
-              const bb = Kb.NotificationProvider.showPromptPopup({
+              const xx = Hx.NotificationProvider.showPromptPopup({
                 title: "hudLayout:resetAllTitle",
                 subtitle: "hudLayout:resetAllSubtitle",
                 confirmText: "hudLayout:resetAllConfirm",
                 cancelText: "general:cancel",
                 destructive: !0
               });
-              !0 === await bb.getResult() && (0, gb.S)()
+              !0 === await xx.getResult() && (0, Lx.R)()
             }()
           },
-          children: bb("hudLayout:resetAll")
+          children: xx("hudLayout:resetAll")
         })]
       })
     }
-    const oQ = 350;
-    const jQ = [function() {
+    const yg = 350;
+    const Dg = [function() {
       const {
-        t: bb
-      } = (0, Yb.F)(), [Lb, Qb] = (0, Vb.useState)(!1), Hb = (0, Vb.useRef)(null);
-      return (0, Vb.useEffect)((() => {
-        var bb;
-        Lb && (null === (bb = Hb.current) || void 0 === bb || bb.scrollIntoView({
+        t: xx
+      } = (0, Zx.D)(), [px, gx] = (0, Px.useState)(!1), Ux = (0, Px.useRef)(null);
+      return (0, Px.useEffect)((() => {
+        var xx;
+        px && (null === (xx = Ux.current) || void 0 === xx || xx.scrollIntoView({
           block: "start",
           behavior: "smooth"
         }))
-      }), [Lb]), (0, sb.jsxs)("div", {
+      }), [px]), (0, qx.jsxs)("div", {
         className: "HudLayoutSection",
-        children: [(0, sb.jsx)(pb.e, {
-          ref: Hb,
+        children: [(0, qx.jsx)(Bx.b, {
+          ref: Ux,
           icon: "arrows-up-down-left-right",
-          title: bb("hudLayout:title"),
-          sub: bb("hudLayout:entrySub"),
-          expanded: Lb,
+          title: xx("hudLayout:title"),
+          sub: xx("hudLayout:entrySub"),
+          expanded: px,
           onClick: () => {
-            Qb(!Lb)
+            gx(!px)
           }
-        }), Lb && (0, sb.jsx)(MQ, {})]
+        }), px && (0, qx.jsx)(Xg, {})]
       })
     }, function() {
       const {
-        t: bb
-      } = (0, Yb.F)(), {
-        gameState: Lb
-      } = (0, Ab.m)(["gameState"]), Qb = (0, Pb.j)((0, Gb.j)("runningSpeed"), (0, Gb.j)("walkingSpeed")), Vb = !(0, gb.t)((0, Jb.f)().hudElements, "sprint");
-      return "inGame" !== Lb || Qb ? (0, sb.jsx)(Xb.c, {
-        label: bb("touchSettings:sprintKey"),
-        checked: Vb,
-        onClick: bb => {
-          (0, gb.V)("sprint", !bb), (0, zb.reportAnalyticsClick)({
+        t: xx
+      } = (0, Zx.D)(), {
+        gameState: px
+      } = (0, kx.p)(["gameState"]), gx = (0, ox.j)((0, Nx.p)("runningSpeed"), (0, Nx.p)("walkingSpeed")), Px = !(0, Lx.t)((0, Tx.e)().hudElements, "sprint");
+      return "inGame" !== px || gx ? (0, qx.jsx)(wx.b, {
+        label: xx("touchSettings:sprintKey"),
+        checked: Px,
+        onClick: xx => {
+          (0, Lx.T)("sprint", !xx), (0, nx.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
-            value: bb ? "show" : "hide"
+            value: xx ? "show" : "hide"
           })
         },
-        circleInfoText: bb("touchSettings:sprintKeyInfo")
+        circleInfoText: xx("touchSettings:sprintKeyInfo")
       }) : null
     }, function() {
       const {
-        t: bb
-      } = (0, Yb.F)(), {
-        joystickMode: Lb,
-        touchSpeedCurve: Qb,
-        autorun: Vb,
-        jumpLock: Hb,
-        touchEdgeGuard: Sb
-      } = (0, Ab.m)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, sb.jsxs)(sb.Fragment, {
-        children: [(0, sb.jsx)(Xb.g, {
-          label: bb("settingsMenu:joystick"),
-          options: Nb.Bb.map((Lb => ({
-            value: Lb,
-            label: bb(xb[Lb])
+        t: xx
+      } = (0, Zx.D)(), {
+        joystickMode: px,
+        touchSpeedCurve: gx,
+        autorun: Px,
+        jumpLock: Ux,
+        touchEdgeGuard: bx
+      } = (0, kx.p)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, qx.jsxs)(qx.Fragment, {
+        children: [(0, qx.jsx)(wx.f, {
+          label: xx("settingsMenu:joystick"),
+          options: Yx.wb.map((px => ({
+            value: px,
+            label: xx(hx[px])
           }))),
-          value: Lb,
-          onChange: bb => {
-            Ab.c.setClientEscMenuOptions({
-              joystickMode: bb
+          value: px,
+          onChange: xx => {
+            kx.e.setClientEscMenuOptions({
+              joystickMode: xx
             })
           },
-          circleInfoText: bb("settingsMenu:joystickInfo")
-        }), (0, sb.jsx)(Xb.c, {
-          label: bb("settingsMenu:preciseWalking"),
-          checked: Qb,
-          onClick: bb => {
-            Ab.c.setClientEscMenuOptions({
-              touchSpeedCurve: bb
+          circleInfoText: xx("settingsMenu:joystickInfo")
+        }), (0, qx.jsx)(wx.b, {
+          label: xx("settingsMenu:preciseWalking"),
+          checked: gx,
+          onClick: xx => {
+            kx.e.setClientEscMenuOptions({
+              touchSpeedCurve: xx
             })
           },
-          circleInfoText: bb("settingsMenu:preciseWalkingInfo")
-        }), (0, sb.jsx)(Xb.c, {
-          label: bb("settingsMenu:autoRun"),
-          checked: Vb,
-          onClick: bb => {
-            Ab.c.setClientEscMenuOptions({
-              autorun: bb
+          circleInfoText: xx("settingsMenu:preciseWalkingInfo")
+        }), (0, qx.jsx)(wx.b, {
+          label: xx("settingsMenu:autoRun"),
+          checked: Px,
+          onClick: xx => {
+            kx.e.setClientEscMenuOptions({
+              autorun: xx
             })
           },
-          circleInfoText: bb("settingsMenu:autoRunInfo")
-        }), (0, sb.jsx)(Xb.c, {
-          label: bb("settingsMenu:jumpLock"),
-          checked: Hb,
-          onClick: bb => {
-            Ab.c.setClientEscMenuOptions({
-              jumpLock: bb
+          circleInfoText: xx("settingsMenu:autoRunInfo")
+        }), (0, qx.jsx)(wx.b, {
+          label: xx("settingsMenu:jumpLock"),
+          checked: Ux,
+          onClick: xx => {
+            kx.e.setClientEscMenuOptions({
+              jumpLock: xx
             })
           },
-          circleInfoText: bb("settingsMenu:jumpLockInfo")
-        }), (0, sb.jsx)(Xb.c, {
-          label: bb("touchSettings:stopAtEdges"),
-          checked: Sb,
-          onClick: bb => {
-            Ab.c.setClientEscMenuOptions({
-              touchEdgeGuard: bb
+          circleInfoText: xx("settingsMenu:jumpLockInfo")
+        }), (0, qx.jsx)(wx.b, {
+          label: xx("touchSettings:stopAtEdges"),
+          checked: bx,
+          onClick: xx => {
+            kx.e.setClientEscMenuOptions({
+              touchEdgeGuard: xx
             })
           },
-          circleInfoText: bb("touchSettings:stopAtEdgesInfo")
+          circleInfoText: xx("touchSettings:stopAtEdgesInfo")
         })]
       })
     }, function() {
-      return (0, sb.jsx)(lb.d, {})
+      return (0, qx.jsx)(dx.c, {})
     }, function() {
       const {
-        t: bb
-      } = (0, Yb.F)(), {
-        clientEscMenuOptions: Lb
-      } = (0, Ab.m)(["clientEscMenuOptions"]);
-      return (0, eb.b)() ? (0, sb.jsx)(Xb.c, {
-        label: bb("settingsMenu:vibration"),
-        checked: Lb.vibration,
-        onClick: bb => {
-          Ab.c.setClientEscMenuOptions({
-            vibration: bb
+        t: xx
+      } = (0, Zx.D)(), {
+        clientEscMenuOptions: px
+      } = (0, kx.p)(["clientEscMenuOptions"]);
+      return (0, Cx.d)() ? (0, qx.jsx)(wx.b, {
+        label: xx("settingsMenu:vibration"),
+        checked: px.vibration,
+        onClick: xx => {
+          kx.e.setClientEscMenuOptions({
+            vibration: xx
           })
         },
-        circleInfoText: bb("settingsMenu:vibrationInfo")
+        circleInfoText: xx("settingsMenu:vibrationInfo")
       }) : null
     }];
 
-    function IQ() {
-      return (0, sb.jsx)(sb.Fragment, {
-        children: jQ.map(((bb, Lb) => (0, sb.jsx)(bb, {}, Lb)))
+    function Jg() {
+      return (0, qx.jsx)(qx.Fragment, {
+        children: Dg.map(((xx, px) => (0, qx.jsx)(xx, {}, px)))
       })
     }
-    var EQ = Qb(10968),
-      OQ = Qb(10961),
-      BQ = Qb(2100);
+    var Qg = gx(11133),
+      Kg = gx(11131),
+      Wg = gx(2074);
 
-    function hQ() {
+    function tg() {
       const {
-        t: bb
-      } = (0, Yb.F)(), Lb = (0, EQ.n)(), Qb = OQ.f.filter((bb => void 0 !== Lb[bb])).length;
-      return (0, sb.jsx)("div", {
+        t: xx
+      } = (0, Zx.D)(), px = (0, Qg.p)(), gx = Kg.e.filter((xx => void 0 !== px[xx])).length;
+      return (0, qx.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, sb.jsxs)(uQ, {
-          title: bb("quickChat:settingsTitle"),
+        children: (0, qx.jsxs)(Gg, {
+          title: xx("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [OQ.f.map(((bb, Qb) => (0, sb.jsx)(tQ, {
-            phraseKey: bb,
-            number: Qb + 1,
-            custom: Lb[bb]
-          }, bb))), Qb > 1 && (0, sb.jsx)(mb.S, {
+          children: [Kg.e.map(((xx, gx) => (0, qx.jsx)(Og, {
+            phraseKey: xx,
+            number: gx + 1,
+            custom: px[xx]
+          }, xx))), gx > 1 && (0, qx.jsx)(zx.L, {
             className: "QuickChatPhrasesResetAll",
-            onClick: EQ.g,
-            children: bb("quickChat:resetAll")
+            onClick: Qg.h,
+            children: xx("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function tQ(bb) {
+    function Og(xx) {
       let {
-        phraseKey: Lb,
-        number: Qb,
-        custom: Hb
-      } = bb;
+        phraseKey: px,
+        number: gx,
+        custom: Ux
+      } = xx;
       const {
-        t: Sb
-      } = (0, Yb.F)(), rb = Sb(Lb), fb = null !== Hb && void 0 !== Hb ? Hb : rb, Ab = (0, Vb.useRef)(null);
-      return (0, Vb.useEffect)((() => {
-        const bb = Ab.current;
+        t: bx
+      } = (0, Zx.D)(), Fx = bx(px), fx = null !== Ux && void 0 !== Ux ? Ux : Fx, kx = (0, Px.useRef)(null);
+      return (0, Px.useEffect)((() => {
+        const xx = kx.current;
         return () => {
-          var Qb;
-          bb && (null !== (Qb = (0, EQ.c)()[Lb]) && void 0 !== Qb ? Qb : rb) === fb && (0, EQ.j)(Lb, bb.value, rb)
+          var gx;
+          xx && (null !== (gx = (0, Qg.d)()[px]) && void 0 !== gx ? gx : Fx) === fx && (0, Qg.l)(px, xx.value, Fx)
         }
-      }), [Lb, rb, fb]), (0, sb.jsxs)("div", {
+      }), [px, Fx, fx]), (0, qx.jsxs)("div", {
         className: "ControlRow QuickChatPhraseRow",
-        children: [(0, sb.jsx)(BQ.d, {
-          domRef: Ab,
+        children: [(0, qx.jsx)(Wg.d, {
+          domRef: kx,
           className: "QuickChatPhraseInput",
-          defaultValue: fb,
-          maxLength: bL.jd,
-          ariaLabel: Sb("quickChat:phraseNumber", {
-            number: Qb
+          defaultValue: fx,
+          maxLength: xp.xd,
+          ariaLabel: bx("quickChat:phraseNumber", {
+            number: gx
           }),
           onEnter: () => {
-            var bb;
-            null === (bb = Ab.current) || void 0 === bb || bb.blur()
+            var xx;
+            null === (xx = kx.current) || void 0 === xx || xx.blur()
           },
           onBlur: () => {
-            var bb;
-            const Qb = Ab.current;
-            Qb && ((0, EQ.j)(Lb, Qb.value, rb), Qb.value = null !== (bb = (0, EQ.c)()[Lb]) && void 0 !== bb ? bb : rb)
+            var xx;
+            const gx = kx.current;
+            gx && ((0, Qg.l)(px, gx.value, Fx), gx.value = null !== (xx = (0, Qg.d)()[px]) && void 0 !== xx ? xx : Fx)
           }
-        }, fb), (0, sb.jsx)(mb.ab, {
+        }, fx), (0, qx.jsx)(zx.S, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === Hb,
-          ariaLabel: Sb("quickChat:resetPhrase", {
-            number: Qb
+          disabled: void 0 === Ux,
+          ariaLabel: bx("quickChat:resetPhrase", {
+            number: gx
           }),
           onClick: () => {
-            (0, EQ.i)(Lb)
+            (0, Qg.k)(px)
           },
-          children: (0, sb.jsx)(ob.b, {
+          children: (0, qx.jsx)(Xx.b, {
             name: "rotate-left"
           })
         })]
       })
     }
-    var CQ = Qb(5882);
+    var Vg = gx(5878);
 
-    function qQ() {
+    function Mg() {
       const {
-        t: bb
-      } = (0, Yb.F)(), {
-        isTouchScreen: Lb,
-        clientEscMenuOptions: Qb,
-        gameState: Sb
-      } = (0, Ab.m)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), rb = (0, Gb.j)("ezBridging"), fb = (0, Gb.j)("ezTowering"), kb = "inGame" !== Sb || !0 === rb, ib = (0, Tb.d)(), lb = null !== ib && ("inGame" !== Sb || !0 === fb), [, Nb] = (0, Vb.useReducer)((bb => bb + 1), 0), xb = (0, ab.h)(), [zb, Pb] = (0, Vb.useState)(CQ.f);
-      return (0, sb.jsxs)("div", {
+        t: xx
+      } = (0, Zx.D)(), {
+        isTouchScreen: px,
+        clientEscMenuOptions: gx,
+        gameState: bx
+      } = (0, kx.p)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), Fx = (0, Nx.p)("ezBridging"), fx = (0, Nx.p)("ezTowering"), Ix = "inGame" !== bx || !0 === Fx, cx = (0, lx.f)(), dx = null !== cx && ("inGame" !== bx || !0 === fx), [, Yx] = (0, Px.useReducer)((xx => xx + 1), 0), hx = (0, vx.f)(), [nx, ox] = (0, Px.useState)(Vg.i);
+      return (0, qx.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [xb && (0, sb.jsxs)("div", {
+        children: [hx && (0, qx.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, sb.jsx)("div", {
-            children: bb("controller:settingsControlsNote")
-          }), (0, sb.jsx)(mb.ab, {
+          children: [(0, qx.jsx)("div", {
+            children: xx("controller:settingsControlsNote")
+          }), (0, qx.jsx)(zx.S, {
             onClick: () => {
-              Ab.c.set({
+              kx.e.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: bb("controller:settingsOpenController")
+            children: xx("controller:settingsOpenController")
           })]
-        }), (0, Fb.isTouchscreen)() && !(0, Fb.isMobile)() ? (0, sb.jsx)(sb.Fragment, {
-          children: (0, sb.jsx)(Xb.c, {
-            label: bb("settingsMenu:useTouchControls"),
-            checked: zb,
-            onClick: bb => {
-              (0, CQ.b)(bb), Pb(bb)
+        }), (0, sx.isTouchscreen)() && !(0, sx.isMobile)() ? (0, qx.jsx)(qx.Fragment, {
+          children: (0, qx.jsx)(wx.b, {
+            label: xx("settingsMenu:useTouchControls"),
+            checked: nx,
+            onClick: xx => {
+              (0, Vg.e)(xx), ox(xx)
             }
           })
-        }) : null, Lb && (0, sb.jsx)(IQ, {}), (Lb || xb) && (0, sb.jsx)(hQ, {}), kb && (0, sb.jsx)(Xb.c, {
-          label: bb("settingsMenu:ezBridging"),
-          checked: Qb.ezBridging,
-          onClick: bb => {
-            Ab.c.setClientEscMenuOptions({
-              ezBridging: bb
+        }) : null, px && (0, qx.jsx)(Jg, {}), (px || hx) && (0, qx.jsx)(tg, {}), Ix && (0, qx.jsx)(wx.b, {
+          label: xx("settingsMenu:ezBridging"),
+          checked: gx.ezBridging,
+          onClick: xx => {
+            kx.e.setClientEscMenuOptions({
+              ezBridging: xx
             })
           },
-          circleInfoText: bb("settingsMenu:ezBridgingInfo")
-        }), lb && (0, sb.jsx)(Xb.c, {
-          label: bb("settingsMenu:ezTowering"),
-          checked: Qb.ezTowering,
-          onClick: bb => {
-            Ab.c.setClientEscMenuOptions({
-              ezTowering: bb
+          circleInfoText: xx("settingsMenu:ezBridgingInfo")
+        }), dx && (0, qx.jsx)(wx.b, {
+          label: xx("settingsMenu:ezTowering"),
+          checked: gx.ezTowering,
+          onClick: xx => {
+            kx.e.setClientEscMenuOptions({
+              ezTowering: xx
             })
           },
-          circleInfoText: bb("jump" === ib ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
-        }), (0, sb.jsx)(Xb.c, {
-          label: bb("settingsMenu:crouchToggle"),
-          checked: Qb.crouchIsToggle,
-          onClick: bb => {
-            Ab.c.setClientEscMenuOptions({
-              crouchIsToggle: bb
+          circleInfoText: xx("jump" === cx ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, qx.jsx)(wx.b, {
+          label: xx("settingsMenu:crouchToggle"),
+          checked: gx.crouchIsToggle,
+          onClick: xx => {
+            kx.e.setClientEscMenuOptions({
+              crouchIsToggle: xx
             })
           },
-          circleInfoText: bb("settingsMenu:crouchToggleInfo")
-        }), (0, sb.jsx)(Xb.c, {
-          label: bb("settingsMenu:hideUiToggle"),
-          checked: Qb.hideUiIsToggle,
-          onClick: bb => {
-            Ab.c.setClientEscMenuOptions({
-              hideUiIsToggle: bb
+          circleInfoText: xx("settingsMenu:crouchToggleInfo")
+        }), (0, qx.jsx)(wx.b, {
+          label: xx("settingsMenu:hideUiToggle"),
+          checked: gx.hideUiIsToggle,
+          onClick: xx => {
+            kx.e.setClientEscMenuOptions({
+              hideUiIsToggle: xx
             })
           },
-          circleInfoText: bb("settingsMenu:hideUiToggleInfo")
-        }), "mouseOnly" !== (0, wb.b)() && (0, sb.jsx)(Xb.j, {
-          name: bb("settingsMenu:touchscreenSensitivity"),
+          circleInfoText: xx("settingsMenu:hideUiToggleInfo")
+        }), "mouseOnly" !== (0, ax.d)() && (0, qx.jsx)(wx.h, {
+          name: xx("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: Qb.touchscreenSensitivity,
-          onChange: bb => {
-            Ab.c.setClientEscMenuOptions({
-              touchscreenSensitivity: bb
+          initValue: gx.touchscreenSensitivity,
+          onChange: xx => {
+            kx.e.setClientEscMenuOptions({
+              touchscreenSensitivity: xx
             })
           }
-        }), !(0, Fb.isMobile)() && (0, sb.jsx)(Xb.j, {
-          name: bb("settingsMenu:mouseSensitivity"),
+        }), !(0, sx.isMobile)() && (0, qx.jsx)(wx.h, {
+          name: xx("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: Qb.mouseSensitivity,
-          onChange: bb => {
-            Ab.c.setClientEscMenuOptions({
-              mouseSensitivity: bb
+          initValue: gx.mouseSensitivity,
+          onChange: xx => {
+            kx.e.setClientEscMenuOptions({
+              mouseSensitivity: xx
             })
           }
-        }), !(0, Fb.isMobile)() && (0, sb.jsxs)("div", {
+        }), !(0, sx.isMobile)() && (0, qx.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, sb.jsx)("div", {
+          children: [(0, qx.jsx)("div", {
             className: "SliderText",
-            children: bb("settingsMenu:keyBindings")
-          }), Hb.g.map((Lb => (0, sb.jsx)(uQ, {
-            title: bb(Lb.name.translationKey, Lb.name.params),
-            defaultOpen: Hb.h.has(Lb.id),
-            children: Lb.actions.map((bb => (0, sb.jsx)(cQ, {
-              noaAction: bb,
-              forceUpdate: Nb,
-              clashesWith: Lb.clashesWith,
-              showPadGlyph: xb
-            }, bb)))
-          }, Lb.name.translationKey))), (0, sb.jsx)(mb.S, {
+            children: xx("settingsMenu:keyBindings")
+          }), Ux.e.map((px => (0, qx.jsx)(Gg, {
+            title: xx(px.name.translationKey, px.name.params),
+            defaultOpen: Ux.h.has(px.id),
+            children: px.actions.map((xx => (0, qx.jsx)(Sg, {
+              noaAction: xx,
+              forceUpdate: Yx,
+              clashesWith: px.clashesWith,
+              showPadGlyph: hx
+            }, xx)))
+          }, px.name.translationKey))), (0, qx.jsx)(zx.L, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, Hb.B)(), Nb()
+              (0, Ux.E)(), Yx()
             },
-            children: bb("controls:resetBindings")
+            children: xx("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function uQ(bb) {
+    function Gg(xx) {
       let {
-        title: Lb,
-        defaultOpen: Qb,
-        children: Yb
-      } = bb;
-      const [Hb, Sb] = (0, Vb.useState)(Qb);
-      return (0, sb.jsxs)("div", {
-        className: fb()("ControlsSection", {
-          Collapsed: !Hb
+        title: px,
+        defaultOpen: gx,
+        children: Zx
+      } = xx;
+      const [Ux, bx] = (0, Px.useState)(gx);
+      return (0, qx.jsxs)("div", {
+        className: fx()("ControlsSection", {
+          Collapsed: !Ux
         }),
-        children: [(0, sb.jsxs)("div", {
+        children: [(0, qx.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            Sb(!Hb)
+            bx(!Ux)
           },
-          children: [(0, sb.jsx)("div", {
+          children: [(0, qx.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: Lb
-          }), (0, sb.jsx)("div", {
+            children: px
+          }), (0, qx.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), Hb && (0, sb.jsx)("div", {
+        }), Ux && (0, qx.jsx)("div", {
           className: "ControlsSectionRows",
-          children: Yb
+          children: Zx
         })]
       })
     }
 
-    function cQ(bb) {
+    function Sg(xx) {
       let {
-        noaAction: Lb,
-        forceUpdate: Qb,
-        clashesWith: rb,
-        showPadGlyph: Ab
-      } = bb;
+        noaAction: px,
+        forceUpdate: gx,
+        clashesWith: Fx,
+        showPadGlyph: kx
+      } = xx;
       const {
-        t: Fb
-      } = (0, Yb.F)(), wb = (0, ib.c)(Lb), [Xb, Gb] = (0, Vb.useState)(!1), [Tb, ab] = (0, Vb.useState)("controls:clickToEnterNewBinding"), [lb, Nb] = (0, Vb.useState)(null), [xb, zb] = (0, Vb.useState)(null), Pb = (0, Vb.useRef)(null);
-      (0, Vb.useEffect)((() => {
-        Xb && Pb.current && Pb.current.focus()
-      }), [Xb]);
-      const gb = Hb.p[Lb].filter((bb => Sb.i[bb]));
-      let Jb = null;
-      const eb = [],
-        Kb = rb.flatMap((bb => {
-          var Lb, Qb;
-          return null !== (Lb = null === (Qb = Hb.g.find((Lb => Lb.id === bb))) || void 0 === Qb ? void 0 : Qb.actions) && void 0 !== Lb ? Lb : []
+        t: sx
+      } = (0, Zx.D)(), ax = (0, cx.e)(px), [wx, Nx] = (0, Px.useState)(!1), [lx, vx] = (0, Px.useState)("controls:clickToEnterNewBinding"), [dx, Yx] = (0, Px.useState)(null), [hx, nx] = (0, Px.useState)(null), ox = (0, Px.useRef)(null);
+      (0, Px.useEffect)((() => {
+        wx && ox.current && ox.current.focus()
+      }), [wx]);
+      const Lx = Ux.r[px].filter((xx => bx.h[xx]));
+      let Tx = null;
+      const Cx = [],
+        Hx = Fx.flatMap((xx => {
+          var px, gx;
+          return null !== (px = null === (gx = Ux.e.find((px => px.id === xx))) || void 0 === gx ? void 0 : gx.actions) && void 0 !== px ? px : []
         }));
-      for (const Yb of Kb) {
-        if (Yb === Lb) continue;
-        const bb = Hb.p[Yb];
-        for (const Lb of bb) gb.includes(Lb) && eb.push(Fb(Hb.t[Yb].translationKey, Hb.t[Yb].params))
+      for (const Zx of Hx) {
+        if (Zx === px) continue;
+        const xx = Ux.r[Zx];
+        for (const px of xx) Lx.includes(px) && Cx.push(sx(Ux.v[Zx].translationKey, Ux.v[Zx].params))
       }
-      eb.length > 0 && (Jb = Fb("controls:sharedBindingsWarning") + " ", Jb += eb.join(", "));
-      const pb = () => {
-          Gb(!1), Nb(null), ab("controls:clickToEnterNewBinding"), zb(null)
+      Cx.length > 0 && (Tx = sx("controls:sharedBindingsWarning") + " ", Tx += Cx.join(", "));
+      const Bx = () => {
+          Nx(!1), Yx(null), vx("controls:clickToEnterNewBinding"), nx(null)
         },
-        Mb = () => "BindingInput_" + Lb;
-      return (0, sb.jsxs)("div", {
-        className: fb()("ControlRow", {
-          WarningBorder: null !== Jb
+        ex = () => "BindingInput_" + px;
+      return (0, qx.jsxs)("div", {
+        className: fx()("ControlRow", {
+          WarningBorder: null !== Tx
         }),
-        children: [(0, sb.jsxs)("div", {
+        children: [(0, qx.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, sb.jsxs)("div", {
+          children: [(0, qx.jsxs)("div", {
             className: "ControlName",
-            children: [Fb(Hb.t[Lb].translationKey, Hb.t[Lb].params), Ab && wb && (0, sb.jsx)(kb.e, {
-              glyph: wb,
+            children: [sx(Ux.v[px].translationKey, Ux.v[px].params), kx && ax && (0, qx.jsx)(Ix.d, {
+              glyph: ax,
               className: "ControlPadGlyph"
             })]
-          }), (0, sb.jsxs)("div", {
+          }), (0, qx.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, sb.jsxs)("div", {
+            children: [(0, qx.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [gb.map((bb => (0, sb.jsxs)("div", {
+              children: [Lx.map((xx => (0, qx.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, sb.jsx)("div", {
-                  children: (0, Hb.j)(bb)
-                }), (0, sb.jsx)("div", {
+                children: [(0, qx.jsx)("div", {
+                  children: (0, Ux.m)(xx)
+                }), (0, qx.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const Yb = (0, Hb.u)(Lb, bb);
-                    Yb.isError() ? zb(Yb.asError().message) : zb(null), Qb()
+                    const Zx = (0, Ux.y)(px, xx);
+                    Zx.isError() ? nx(Zx.asError().message) : nx(null), gx()
                   },
                   children: "\xd7"
                 })]
-              }, bb))), !Xb && (0, sb.jsx)("div", {
+              }, xx))), !wx && (0, qx.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  Gb(!0), zb(null)
+                  Nx(!0), nx(null)
                 },
-                children: (0, sb.jsx)("div", {
+                children: (0, qx.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), Xb && (0, sb.jsxs)("div", {
+            }), wx && (0, qx.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, sb.jsxs)("div", {
+              children: [(0, qx.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, sb.jsx)("div", {
+                children: [(0, qx.jsx)("div", {
                   className: "InputOverlay",
-                  children: lb ? (0, Hb.j)(lb) : (0, sb.jsx)("div", {
+                  children: dx ? (0, Ux.m)(dx) : (0, qx.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: Fb(Tb)
+                    children: sx(lx)
                   })
-                }), (0, sb.jsx)("input", {
-                  ref: Pb,
-                  id: Mb(),
+                }), (0, qx.jsx)("input", {
+                  ref: ox,
+                  id: ex(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: bb => {
-                    if ("Escape" === bb.code) return pb(), bb.preventDefault(), void bb.stopPropagation();
-                    const Lb = bb.code;
-                    Sb.d.includes(Lb) ? (zb(null), Nb(Lb)) : (zb("controls:keyIsReserved"), Nb(null)), bb.preventDefault(), bb.stopPropagation()
+                  onKeyDown: xx => {
+                    if ("Escape" === xx.code) return Bx(), xx.preventDefault(), void xx.stopPropagation();
+                    const px = xx.code;
+                    bx.c.includes(px) ? (nx(null), Yx(px)) : (nx("controls:keyIsReserved"), Yx(null)), xx.preventDefault(), xx.stopPropagation()
                   },
-                  onMouseDown: bb => {
-                    const Lb = "Mouse" + (bb.button + 1);
-                    document.activeElement && document.activeElement.id === Mb() ? Sb.d.includes(Lb) ? (zb(null), Nb(Lb)) : (zb("controls:keyIsReserved"), Nb(null)) : ab("controls:enterNewBinding"), bb.stopPropagation()
+                  onMouseDown: xx => {
+                    const px = "Mouse" + (xx.button + 1);
+                    document.activeElement && document.activeElement.id === ex() ? bx.c.includes(px) ? (nx(null), Yx(px)) : (nx("controls:keyIsReserved"), Yx(null)) : vx("controls:enterNewBinding"), xx.stopPropagation()
                   },
                   onBlur: () => {
-                    ab("controls:clickToEnterNewBinding")
+                    vx("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, sb.jsx)(mb.e, {
-                onPointerDown: bb => {
-                  bb.preventDefault()
+              }), (0, qx.jsx)(zx.g, {
+                onPointerDown: xx => {
+                  xx.preventDefault()
                 },
                 onClick: () => {
-                  (0, Hb.d)(Lb, lb), Qb(), pb()
+                  (0, Ux.c)(px, dx), gx(), Bx()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === lb,
-                children: Fb("general:add")
-              }), (0, sb.jsx)("div", {
+                disabled: null === dx,
+                children: sx("general:add")
+              }), (0, qx.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  pb()
+                  Bx()
                 },
                 children: "\xd7"
               })]
-            }), xb && (0, sb.jsx)("div", {
+            }), hx && (0, qx.jsx)("div", {
               className: "ControlBindingError",
-              children: Fb(xb)
+              children: sx(hx)
             })]
           })]
-        }), Jb && (0, sb.jsx)("div", {
+        }), Tx && (0, qx.jsx)("div", {
           className: "ControlRowWarning",
-          children: Jb
+          children: Tx
         })]
       })
     }
   },
-  11072: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Sb
+  11234: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => bx
     });
-    var Yb = Qb(73),
-      Vb = Qb(1729),
-      Hb = Qb(1569);
-    const Sb = (0, Yb.forwardRef)((function(bb, Lb) {
+    var Zx = gx(74),
+      Px = gx(1693),
+      Ux = gx(1526);
+    const bx = (0, Zx.forwardRef)((function(xx, px) {
       let {
-        icon: Qb,
-        title: Yb,
-        sub: Sb,
-        expanded: rb,
-        onClick: fb
-      } = bb;
-      return (0, Hb.jsxs)("button", {
-        ref: Lb,
+        icon: gx,
+        title: Zx,
+        sub: bx,
+        expanded: Fx,
+        onClick: fx
+      } = xx;
+      return (0, Ux.jsxs)("button", {
+        ref: px,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": rb,
-        onClick: fb,
-        children: [(0, Hb.jsx)(Vb.b, {
-          name: Qb,
+        "aria-expanded": Fx,
+        onClick: fx,
+        children: [(0, Ux.jsx)(Px.b, {
+          name: gx,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, Hb.jsxs)("span", {
+        }), (0, Ux.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, Hb.jsx)("span", {
+          children: [(0, Ux.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: Yb
-          }), (0, Hb.jsx)("span", {
+            children: Zx
+          }), (0, Ux.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: Sb
+            children: bx
           })]
-        }), (0, Hb.jsx)("span", {
+        }), (0, Ux.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  11138: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Sb
+  11295: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx
     });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(1569);
+    var Zx = gx(1352),
+      Px = gx.n(Zx),
+      Ux = gx(1526);
 
-    function Sb(bb) {
+    function bx(xx) {
       let {
-        label: Lb,
-        value: Qb,
-        swatches: Yb,
-        customLabel: Sb,
-        onChange: rb
-      } = bb;
-      const fb = !Yb.some((bb => bb.colour === Qb));
-      return (0, Hb.jsxs)("div", {
+        label: px,
+        value: gx,
+        swatches: Zx,
+        customLabel: bx,
+        onChange: Fx
+      } = xx;
+      const fx = !Zx.some((xx => xx.colour === gx));
+      return (0, Ux.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, Hb.jsx)("div", {
+        children: [(0, Ux.jsx)("div", {
           className: "SliderText",
-          children: Lb
-        }), (0, Hb.jsxs)("div", {
+          children: px
+        }), (0, Ux.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": Lb,
-          children: [Yb.map((bb => (0, Hb.jsx)("button", {
+          "aria-label": px,
+          children: [Zx.map((xx => (0, Ux.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": bb.colour === Qb,
-            "aria-label": bb.label,
+            "aria-checked": xx.colour === gx,
+            "aria-label": xx.label,
             "data-pad-focusable": !0,
-            className: Vb()("SettingsSwatch", {
-              Selected: bb.colour === Qb
+            className: Px()("SettingsSwatch", {
+              Selected: xx.colour === gx
             }),
             style: {
-              background: bb.colour
+              background: xx.colour
             },
             onClick: () => {
-              rb(bb.colour)
+              Fx(xx.colour)
             }
-          }, bb.colour))), (0, Hb.jsx)("label", {
-            className: Vb()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: fb
+          }, xx.colour))), (0, Ux.jsx)("label", {
+            className: Px()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: fx
             }),
-            style: fb ? {
-              background: Qb
+            style: fx ? {
+              background: gx
             } : void 0,
-            title: Sb,
+            title: bx,
             "data-pad-focusable": !0,
-            children: (0, Hb.jsx)("input", {
+            children: (0, Ux.jsx)("input", {
               type: "color",
-              "aria-label": Sb,
-              value: Qb,
-              onChange: bb => {
-                rb(bb.target.value)
+              "aria-label": bx,
+              value: gx,
+              onChange: xx => {
+                Fx(xx.target.value)
               }
             })
           })]
@@ -3372,317 +3372,317 @@ export const modules = {
       })
     }
   },
-  11132: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Vb
+  11287: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Px
     });
-    var Yb = Qb(73);
+    var Zx = gx(74);
 
-    function Vb(bb, Lb) {
-      (0, Yb.useEffect)((() => {
-        var Qb;
-        null === (Qb = bb.current) || void 0 === Qb || Qb.toggleAttribute("inert", Lb)
-      }), [bb, Lb])
+    function Px(xx, px) {
+      (0, Zx.useEffect)((() => {
+        var gx;
+        null === (gx = xx.current) || void 0 === gx || gx.toggleAttribute("inert", px)
+      }), [xx, px])
     }
   },
-  10873: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => ib,
-      g: () => kb,
-      i: () => Ab,
-      j: () => ab,
-      n: () => lb,
-      o: () => wb
+  11013: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => cx,
+      f: () => Ix,
+      g: () => kx,
+      i: () => vx,
+      m: () => dx,
+      o: () => ax
     });
-    var Yb = Qb(2087),
-      Vb = Qb(2173);
-    const Hb = bb => bb >= 56320 && bb <= 57343,
-      Sb = bb => bb >= 55296 && bb <= 56319,
-      rb = (bb, Lb) => Lb >= 2 && Hb(bb.charCodeAt(Lb - 1)) && Sb(bb.charCodeAt(Lb - 2)) ? Lb - 2 : Math.max(0, Lb - 1),
-      fb = (bb, Lb) => {
-        let Qb;
-        var Yb, Vb;
-        return Qb = bb.start !== bb.end ? Lb < 0 ? bb.start : bb.end : Lb < 0 ? rb(bb.value, bb.start) : (Yb = bb.value, (Vb = bb.start) + 1 < Yb.length && Sb(Yb.charCodeAt(Vb)) && Hb(Yb.charCodeAt(Vb + 1)) ? Vb + 2 : Math.min(Yb.length, Vb + 1)), {
-          value: bb.value,
-          start: Qb,
-          end: Qb
+    var Zx = gx(2064),
+      Px = gx(2166);
+    const Ux = xx => xx >= 56320 && xx <= 57343,
+      bx = xx => xx >= 55296 && xx <= 56319,
+      Fx = (xx, px) => px >= 2 && Ux(xx.charCodeAt(px - 1)) && bx(xx.charCodeAt(px - 2)) ? px - 2 : Math.max(0, px - 1),
+      fx = (xx, px) => {
+        let gx;
+        var Zx, Px;
+        return gx = xx.start !== xx.end ? px < 0 ? xx.start : xx.end : px < 0 ? Fx(xx.value, xx.start) : (Zx = xx.value, (Px = xx.start) + 1 < Zx.length && bx(Zx.charCodeAt(Px)) && Ux(Zx.charCodeAt(Px + 1)) ? Px + 2 : Math.min(Zx.length, Px + 1)), {
+          value: xx.value,
+          start: gx,
+          end: gx
         }
       },
-      mb = ["text", "search", "url", "email", "tel", "password", "number"],
-      Ab = bb => !(!(0, Vb.b)(bb) || bb.isContentEditable || bb.hasAttribute("data-pad-no-osk")) && (bb instanceof HTMLTextAreaElement || bb instanceof HTMLInputElement && mb.includes(bb.type)),
-      Fb = bb => null !== bb.selectionStart,
-      wb = bb => {
-        var Lb, Qb;
+      zx = ["text", "search", "url", "email", "tel", "password", "number"],
+      kx = xx => !(!(0, Px.c)(xx) || xx.isContentEditable || xx.hasAttribute("data-pad-no-osk")) && (xx instanceof HTMLTextAreaElement || xx instanceof HTMLInputElement && zx.includes(xx.type)),
+      sx = xx => null !== xx.selectionStart,
+      ax = xx => {
+        var px, gx;
         const {
-          value: Yb
-        } = bb;
+          value: Zx
+        } = xx;
         return {
-          value: Yb,
-          start: null !== (Lb = bb.selectionStart) && void 0 !== Lb ? Lb : Yb.length,
-          end: null !== (Qb = bb.selectionEnd) && void 0 !== Qb ? Qb : Yb.length
+          value: Zx,
+          start: null !== (px = xx.selectionStart) && void 0 !== px ? px : Zx.length,
+          end: null !== (gx = xx.selectionEnd) && void 0 !== gx ? gx : Zx.length
         }
       },
-      Xb = (bb, Lb, Qb) => {
-        if (bb.readOnly) return;
-        const Vb = bb instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(Vb, "value").set.call(bb, Lb.value), Fb(bb) && bb.setSelectionRange(Lb.start, Lb.end), (0, Yb.e)(bb, new InputEvent("input", {
+      wx = (xx, px, gx) => {
+        if (xx.readOnly) return;
+        const Px = xx instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(Px, "value").set.call(xx, px.value), sx(xx) && xx.setSelectionRange(px.start, px.end), (0, Zx.f)(xx, new InputEvent("input", {
           bubbles: !0,
-          inputType: Qb
+          inputType: gx
         }))
       };
-    let Gb = !1;
-    const Tb = (bb, Lb) => !!document.execCommand(bb, !1, Lb) || (Gb || (Gb = !0, console.warn(`execCommand("${bb}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      kb = (bb, Lb) => {
-        Tb("insertText", Lb) || Xb(bb, function(bb, Lb) {
-          let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const Yb = bb.value.slice(0, bb.start),
-            Vb = bb.value.slice(bb.end);
-          let Hb = Qb < 0 ? Lb.length : Math.max(0, Qb - Yb.length - Vb.length);
-          Hb > 0 && Hb < Lb.length && Sb(Lb.charCodeAt(Hb - 1)) && Hb--;
-          const rb = Lb.slice(0, Hb),
-            fb = Yb.length + rb.length;
+    let Nx = !1;
+    const lx = (xx, px) => !!document.execCommand(xx, !1, px) || (Nx || (Nx = !0, console.warn(`execCommand("${xx}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      Ix = (xx, px) => {
+        lx("insertText", px) || wx(xx, function(xx, px) {
+          let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const Zx = xx.value.slice(0, xx.start),
+            Px = xx.value.slice(xx.end);
+          let Ux = gx < 0 ? px.length : Math.max(0, gx - Zx.length - Px.length);
+          Ux > 0 && Ux < px.length && bx(px.charCodeAt(Ux - 1)) && Ux--;
+          const Fx = px.slice(0, Ux),
+            fx = Zx.length + Fx.length;
           return {
-            value: Yb + rb + Vb,
-            start: fb,
-            end: fb
+            value: Zx + Fx + Px,
+            start: fx,
+            end: fx
           }
-        }(wb(bb), Lb, bb.maxLength), "insertText")
+        }(ax(xx), px, xx.maxLength), "insertText")
       },
-      ib = bb => {
-        Tb("delete") || Xb(bb, (bb => {
-          const Lb = bb.start === bb.end ? rb(bb.value, bb.start) : bb.start;
+      cx = xx => {
+        lx("delete") || wx(xx, (xx => {
+          const px = xx.start === xx.end ? Fx(xx.value, xx.start) : xx.start;
           return {
-            value: bb.value.slice(0, Lb) + bb.value.slice(bb.end),
-            start: Lb,
-            end: Lb
+            value: xx.value.slice(0, px) + xx.value.slice(xx.end),
+            start: px,
+            end: px
           }
-        })(wb(bb)), "deleteContentBackward")
+        })(ax(xx)), "deleteContentBackward")
       },
-      ab = (bb, Lb) => {
-        if (!Fb(bb)) return;
-        const Qb = fb(wb(bb), Lb);
-        bb.setSelectionRange(Qb.start, Qb.end)
+      vx = (xx, px) => {
+        if (!sx(xx)) return;
+        const gx = fx(ax(xx), px);
+        xx.setSelectionRange(gx.start, gx.end)
       },
-      lb = bb => {
-        Fb(bb) && 0 === bb.selectionStart && 0 === bb.selectionEnd && bb.setSelectionRange(bb.value.length, bb.value.length)
+      dx = xx => {
+        sx(xx) && 0 === xx.selectionStart && 0 === xx.selectionEnd && xx.setSelectionRange(xx.value.length, xx.value.length)
       }
   },
-  11025: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => fb
+  11187: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => fx
     });
-    var Yb = Qb(23),
-      Vb = Qb(2722),
-      Hb = Qb(1694),
-      Sb = Qb(1744),
-      rb = Qb(5752);
-    const fb = async () => {
-      if ((0, Sb.m)()) {
-        if (!0 !== await Hb.NotificationProvider.showPromptPopup({
+    var Zx = gx(24),
+      Px = gx(2733),
+      Ux = gx(1648),
+      bx = gx(1715),
+      Fx = gx(5768);
+    const fx = async () => {
+      if ((0, bx.j)()) {
+        if (!0 !== await Ux.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             destructive: !0
-          }).getResult() || "inGame" !== Yb.c.get("gameState")) return
+          }).getResult() || "inGame" !== Zx.e.get("gameState")) return
       }
-      const bb = await (0, rb.e)();
-      "stay" !== bb && "inGame" === Yb.c.get("gameState") && ("save" === bb && (0, rb.i)(), (0, Vb.f)())
+      const xx = await (0, Fx.c)();
+      "stay" !== xx && "inGame" === Zx.e.get("gameState") && ("save" === xx && (0, Fx.h)(), (0, Px.f)())
     }
   },
-  11029: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => fb,
-      e: () => Hb,
-      g: () => Sb,
-      k: () => Vb,
-      m: () => rb
+  11193: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => fx,
+      d: () => Ux,
+      g: () => bx,
+      i: () => Px,
+      l: () => Fx
     });
-    var Yb = Qb(2457);
-    const Vb = "controllerPadShopOpen",
-      Hb = bb => Yb.p.includes(bb),
-      Sb = bb => Object.values(bb).some((bb => !1 !== bb.canBuy && !bb.isRewardedAd)),
-      rb = (bb, Lb, Qb) => {
-        var Yb, Vb, Sb, rb;
-        const fb = bb.filter((bb => !Hb(bb))),
-          mb = null !== Lb && bb.includes(Lb) ? Lb : null;
-        return null !== mb && !Hb(mb) && Qb(mb) ? mb : null !== (Yb = null !== (Vb = null !== (Sb = null !== (rb = fb.find(Qb)) && void 0 !== rb ? rb : fb[0]) && void 0 !== Sb ? Sb : mb) && void 0 !== Vb ? Vb : bb[0]) && void 0 !== Yb ? Yb : null
+    var Zx = gx(2439);
+    const Px = "controllerPadShopOpen",
+      Ux = xx => Zx.v.includes(xx),
+      bx = xx => Object.values(xx).some((xx => !1 !== xx.canBuy && !xx.isRewardedAd)),
+      Fx = (xx, px, gx) => {
+        var Zx, Px, bx, Fx;
+        const fx = xx.filter((xx => !Ux(xx))),
+          zx = null !== px && xx.includes(px) ? px : null;
+        return null !== zx && !Ux(zx) && gx(zx) ? zx : null !== (Zx = null !== (Px = null !== (bx = null !== (Fx = fx.find(gx)) && void 0 !== Fx ? Fx : fx[0]) && void 0 !== bx ? bx : zx) && void 0 !== Px ? Px : xx[0]) && void 0 !== Zx ? Zx : null
       },
-      fb = bb => bb.userInput || bb.isRewardedAd || "boolean" === typeof bb.isSelected ? null : JSON.stringify([bb.image, bb.cost, bb.currency, bb.amount, bb.customTitle, bb.buyButtonText, bb.description, bb.canBuy])
+      fx = xx => xx.userInput || xx.isRewardedAd || "boolean" === typeof xx.isSelected ? null : JSON.stringify([xx.image, xx.cost, xx.currency, xx.amount, xx.customTitle, xx.buyButtonText, xx.description, xx.canBuy])
   },
-  11051: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => mb,
-      h: () => Ab
+  11210: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => zx,
+      f: () => kx
     });
-    var Yb = Qb(73),
-      Vb = Qb(1804),
-      Hb = Qb(2412),
-      Sb = Qb(1763),
-      rb = Qb(1787),
-      fb = Qb(1569);
-    const mb = () => {
-        const bb = (0, Sb.s)();
-        if ((0, Yb.useEffect)((() => {
-            (0, Sb.i)()
-          }), []), !bb) return null;
+    var Zx = gx(74),
+      Px = gx(1764),
+      Ux = gx(2404),
+      bx = gx(1727),
+      Fx = gx(1751),
+      fx = gx(1526);
+    const zx = () => {
+        const xx = (0, bx.u)();
+        if ((0, Zx.useEffect)((() => {
+            (0, bx.l)()
+          }), []), !xx) return null;
         const {
-          ControllerCategory: Lb
-        } = bb;
-        return (0, fb.jsx)(rb.d, {
-          children: (0, fb.jsx)(Lb, {})
+          ControllerCategory: px
+        } = xx;
+        return (0, fx.jsx)(Fx.d, {
+          children: (0, fx.jsx)(px, {})
         })
       },
-      Ab = () => {
-        var bb;
-        const Lb = (0, Sb.s)(),
-          [, Qb] = (0, Yb.useReducer)((bb => bb + 1), 0);
-        return (0, Vb.d)(Hb.c, Qb), null !== (bb = null === Lb || void 0 === Lb ? void 0 : Lb.hasActivePad()) && void 0 !== bb && bb
+      kx = () => {
+        var xx;
+        const px = (0, bx.u)(),
+          [, gx] = (0, Zx.useReducer)((xx => xx + 1), 0);
+        return (0, Px.g)(Ux.b, gx), null !== (xx = null === px || void 0 === px ? void 0 : px.hasActivePad()) && void 0 !== xx && xx
       }
   },
-  10867: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      A: () => mb,
-      B: () => Jb,
-      F: () => xb,
-      J: () => zb,
-      N: () => kb,
-      P: () => fb,
-      T: () => Ab,
-      e: () => ib,
-      g: () => gb,
-      j: () => sb,
-      k: () => Nb,
-      n: () => Gb,
-      q: () => Tb,
-      s: () => wb,
-      v: () => Xb,
-      w: () => Pb
+  11007: (xx, px, gx) => {
+    gx.d(px, {
+      C: () => Tx,
+      F: () => hx,
+      J: () => nx,
+      K: () => Ix,
+      M: () => fx,
+      O: () => kx,
+      c: () => cx,
+      e: () => Lx,
+      i: () => qx,
+      j: () => Yx,
+      n: () => Nx,
+      o: () => lx,
+      s: () => ax,
+      t: () => wx,
+      x: () => ox,
+      z: () => zx
     });
-    var Yb = Qb(30),
-      Vb = Qb(2087),
-      Hb = Qb(10871),
-      Sb = Qb(10873),
-      rb = Qb(2778);
-    const fb = bb => (0, Sb.i)(bb),
-      mb = bb => {
-        const Lb = bb.getBoundingClientRect();
+    var Zx = gx(32),
+      Px = gx(2064),
+      Ux = gx(11011),
+      bx = gx(11013),
+      Fx = gx(2810);
+    const fx = xx => (0, bx.g)(xx),
+      zx = xx => {
+        const px = xx.getBoundingClientRect();
         return {
-          x: Lb.left + Lb.width / 2,
-          y: Lb.top + Lb.height / 2
+          x: px.left + px.width / 2,
+          y: px.top + px.height / 2
         }
       },
-      Ab = (bb, Lb, Qb) => ({
+      kx = (xx, px, gx) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
         view: window,
-        clientX: bb.x,
-        clientY: bb.y,
-        screenX: bb.x,
-        screenY: bb.y,
-        button: Lb,
-        buttons: Qb,
+        clientX: xx.x,
+        clientY: xx.y,
+        screenX: xx.x,
+        screenY: xx.y,
+        button: px,
+        buttons: gx,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      Fb = (bb, Lb) => {
-        (0, Vb.e)(bb, Lb)
+      sx = (xx, px) => {
+        (0, Px.f)(xx, px)
       },
-      wb = function(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const Yb = 0 === Qb ? 1 : 2;
-        Fb(bb, new PointerEvent("pointerdown", Ab(Lb, Qb, Yb))), Fb(bb, new MouseEvent("mousedown", Ab(Lb, Qb, Yb)))
+      ax = function(xx, px) {
+        let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const Zx = 0 === gx ? 1 : 2;
+        sx(xx, new PointerEvent("pointerdown", kx(px, gx, Zx))), sx(xx, new MouseEvent("mousedown", kx(px, gx, Zx)))
       },
-      Xb = function(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        Fb(bb, new PointerEvent("pointerup", Ab(Lb, Qb, 0))), Fb(bb, new MouseEvent("mouseup", Ab(Lb, Qb, 0)))
+      wx = function(xx, px) {
+        let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        sx(xx, new PointerEvent("pointerup", kx(px, gx, 0))), sx(xx, new MouseEvent("mouseup", kx(px, gx, 0)))
       },
-      Gb = function(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        wb(bb, Lb, Qb), Xb(bb, Lb, Qb), Fb(bb, 0 === Qb ? new MouseEvent("click", Ab(Lb, 0, 0)) : new MouseEvent("contextmenu", Ab(Lb, 2, 0)))
+      Nx = function(xx, px) {
+        let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        ax(xx, px, gx), wx(xx, px, gx), sx(xx, 0 === gx ? new MouseEvent("click", kx(px, 0, 0)) : new MouseEvent("contextmenu", kx(px, 2, 0)))
       },
-      Tb = function(bb, Lb, Qb) {
+      lx = function(xx, px, gx) {
         let {
-          leaveBelow: Yb = null,
-          enterBelow: Vb = null
+          leaveBelow: Zx = null,
+          enterBelow: Px = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (bb !== Lb) {
-          if (null !== bb && void 0 !== bb && bb.isConnected) {
-            const Vb = {
-              ...Ab(Qb, 0, 0),
-              relatedTarget: Lb
+        if (xx !== px) {
+          if (null !== xx && void 0 !== xx && xx.isConnected) {
+            const Px = {
+              ...kx(gx, 0, 0),
+              relatedTarget: px
             };
-            Fb(bb, new PointerEvent("pointerout", Vb)), Fb(bb, new MouseEvent("mouseout", Vb));
-            const Hb = bb => !!Lb && bb.contains(Lb) || !!Yb && bb.contains(Yb);
-            for (let Lb = bb; Lb && !Hb(Lb); Lb = Lb.parentElement) Fb(Lb, new PointerEvent("pointerleave", {
-              ...Vb,
+            sx(xx, new PointerEvent("pointerout", Px)), sx(xx, new MouseEvent("mouseout", Px));
+            const Ux = xx => !!px && xx.contains(px) || !!Zx && xx.contains(Zx);
+            for (let px = xx; px && !Ux(px); px = px.parentElement) sx(px, new PointerEvent("pointerleave", {
+              ...Px,
               bubbles: !1
-            })), Fb(Lb, new MouseEvent("mouseleave", {
-              ...Vb,
+            })), sx(px, new MouseEvent("mouseleave", {
+              ...Px,
               bubbles: !1
             }))
           }
-          if (Lb) {
-            const Yb = {
-              ...Ab(Qb, 0, 0),
-              relatedTarget: bb
+          if (px) {
+            const Zx = {
+              ...kx(gx, 0, 0),
+              relatedTarget: xx
             };
-            Fb(Lb, new PointerEvent("pointerover", Yb)), Fb(Lb, new MouseEvent("mouseover", Yb));
-            const Hb = [],
-              Sb = Lb => !(null === bb || void 0 === bb || !bb.isConnected) && Lb.contains(bb) || !!Vb && Lb.contains(Vb);
-            for (let bb = Lb; bb && !Sb(bb); bb = bb.parentElement) Hb.push(bb);
-            for (const bb of Hb.reverse()) Fb(bb, new PointerEvent("pointerenter", {
-              ...Yb,
+            sx(px, new PointerEvent("pointerover", Zx)), sx(px, new MouseEvent("mouseover", Zx));
+            const Ux = [],
+              bx = px => !(null === xx || void 0 === xx || !xx.isConnected) && px.contains(xx) || !!Px && px.contains(Px);
+            for (let xx = px; xx && !bx(xx); xx = xx.parentElement) Ux.push(xx);
+            for (const xx of Ux.reverse()) sx(xx, new PointerEvent("pointerenter", {
+              ...Zx,
               bubbles: !1
-            })), Fb(bb, new MouseEvent("mouseenter", {
-              ...Yb,
+            })), sx(xx, new MouseEvent("mouseenter", {
+              ...Zx,
               bubbles: !1
             }));
-            Fb(Lb, new PointerEvent("pointermove", Ab(Qb, 0, 0))), Fb(Lb, new MouseEvent("mousemove", Ab(Qb, 0, 0)))
+            sx(px, new PointerEvent("pointermove", kx(gx, 0, 0))), sx(px, new MouseEvent("mousemove", kx(gx, 0, 0)))
           }
-        } else Lb && (Fb(Lb, new PointerEvent("pointermove", Ab(Qb, 0, 0))), Fb(Lb, new MouseEvent("mousemove", Ab(Qb, 0, 0))))
+        } else px && (sx(px, new PointerEvent("pointermove", kx(gx, 0, 0))), sx(px, new MouseEvent("mousemove", kx(gx, 0, 0))))
       },
-      kb = bb => {
-        Yb.i.YF(Hb.c, bb)
+      Ix = xx => {
+        Zx.m.Ak(Ux.c, xx)
       },
-      ib = bb => {
-        if (fb(bb)) return void kb(bb);
-        const Lb = bb.hasAttribute("data-pad-focusable") ? bb.querySelector("a[href]") : null,
-          Qb = null !== Lb && void 0 !== Lb ? Lb : bb;
-        Gb(Qb, mb(Qb))
+      cx = xx => {
+        if (fx(xx)) return void Ix(xx);
+        const px = xx.hasAttribute("data-pad-focusable") ? xx.querySelector("a[href]") : null,
+          gx = null !== px && void 0 !== px ? px : xx;
+        Nx(gx, zx(gx))
       },
-      ab = ".Dropdown-root.is-open",
-      lb = bb => {
-        const Lb = bb.querySelector(".Dropdown-control");
-        return ib(Lb), Lb
+      vx = ".Dropdown-root.is-open",
+      dx = xx => {
+        const px = xx.querySelector(".Dropdown-control");
+        return cx(px), px
       },
-      Nb = bb => {
-        var Lb;
-        const Qb = null !== (Lb = bb.closest(ab)) && void 0 !== Lb ? Lb : bb.querySelector(ab);
-        return Qb ? lb(Qb) : null
+      Yx = xx => {
+        var px;
+        const gx = null !== (px = xx.closest(vx)) && void 0 !== px ? px : xx.querySelector(vx);
+        return gx ? dx(gx) : null
       },
-      sb = bb => {
-        for (const Lb of document.querySelectorAll(ab)) Lb.contains(bb) || lb(Lb)
+      qx = xx => {
+        for (const px of document.querySelectorAll(vx)) px.contains(xx) || dx(px)
       },
-      xb = bb => null !== bb.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      zb = bb => {
-        const Lb = bb ? document.elementFromPoint(bb.x, bb.y) : null;
-        return !(null === Lb || void 0 === Lb || !Lb.closest("[data-pad-repeat]"))
+      hx = xx => null !== xx.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      nx = xx => {
+        const px = xx ? document.elementFromPoint(xx.x, xx.y) : null;
+        return !(null === px || void 0 === px || !px.closest("[data-pad-repeat]"))
       },
-      Pb = bb => {
-        var Lb;
-        return null !== (Lb = [...bb.querySelectorAll("[data-pad-back]")].find(rb.n)) && void 0 !== Lb ? Lb : null
+      ox = xx => {
+        var px;
+        return null !== (px = [...xx.querySelectorAll("[data-pad-back]")].find(Fx.s)) && void 0 !== px ? px : null
       },
-      gb = bb => {
-        const Lb = Pb(bb);
-        return !!Lb && (ib(Lb), !0)
+      Lx = xx => {
+        const px = ox(xx);
+        return !!px && (cx(px), !0)
       },
-      Jb = bb => {
-        var Lb, Qb, Yb, Vb;
-        return null !== (Lb = null !== (Qb = null !== (Yb = bb.getAttribute("data-pad-key")) && void 0 !== Yb ? Yb : bb.getAttribute("href")) && void 0 !== Qb ? Qb : null === (Vb = bb.querySelector("a[href]")) || void 0 === Vb ? void 0 : Vb.getAttribute("href")) && void 0 !== Lb ? Lb : null
+      Tx = xx => {
+        var px, gx, Zx, Px;
+        return null !== (px = null !== (gx = null !== (Zx = xx.getAttribute("data-pad-key")) && void 0 !== Zx ? Zx : xx.getAttribute("href")) && void 0 !== gx ? gx : null === (Px = xx.querySelector("a[href]")) || void 0 === Px ? void 0 : Px.getAttribute("href")) && void 0 !== px ? px : null
       }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

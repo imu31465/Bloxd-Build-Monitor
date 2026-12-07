@@ -1,14 +1,12 @@
 # WASM module: `bloxd_wasm_models_bg`
 
-> environment **staging.bloxd.io** · build `c6caxy.bad429cd` · analyzed 2026-12-08T00:22:03+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_models_bg.cfd43b2223bae0119a43.wasm
-> 479,401 bytes (468.2 KB) · sha256 `2d3ac24c70f75217…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `0b7cto.2022fe5f` · analyzed 2026-12-08T03:49:03+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_models_bg.8a4767aec6c64ed36210.wasm
+> 479,401 bytes (468.2 KB) · sha256 `2b1ce208f6e74c37…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 479,395 → 479,401 bytes (+6)
-- data bytes 76,946 → 76,952
-- name-section module id `6813a5c4f7c0348a.893` → `8e33c7002ddda3ee.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `8e33c7002ddda3ee.893` → `7bacd013336d5cfd.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/22 names kept (identifier names are randomly assigned per build; compare signatures instead)
 
 ## Overview
@@ -23,7 +21,7 @@
 | Data segments / bytes | 195 / 76,952 |
 | Element segments / entries | 1 / 46 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `8e33c7002ddda3ee.893` |
+| name-section module id | `7bacd013336d5cfd.893` |
 | Sections | 12 |
 
 ## Sections
@@ -53,11 +51,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `rkdf.CJO6` | func | `(i32) -> ()` |
-| 1 | `rkdf.aXd4` | func | `(i32) -> ()` |
-| 2 | `rkdf.dFjw` | func | `(i32 i32) -> ()` |
-| 3 | `rkdf.ckkE` | func | `(i32 i32) -> (i32)` |
-| 4 | `rkdf.x5Uq` | func | `(i32 i32) -> ()` |
+| 0 | `bME1.RuWJ` | func | `(i32) -> ()` |
+| 1 | `bME1.T7Wg` | func | `(i32) -> ()` |
+| 2 | `bME1.rf0a` | func | `(i32 i32) -> ()` |
+| 3 | `bME1.kmD8` | func | `(i32 i32) -> (i32)` |
+| 4 | `bME1.MJ7y` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -65,28 +63,28 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `JB6v` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
-| `ds7d` | func | 74 | `() -> (i32)` |
-| `RwVf` | func | 137 | `(i32 i32) -> ()` |
-| `Rv2R` | global | 2 | `` |
-| `Zx8y` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
-| `WtBI` | func | 213 | `(i32) -> (i32)` |
-| `STy9` | func | 293 | `() -> (i32)` |
+| `kZ6Y` | func | 93 | `() -> (i32)` |
+| `TH7l` | func | 245 | `() -> ()` |
+| `Q1iK` | global | 2 | `` |
+| `R9RC` | func | 290 | `(i32) -> (i32)` |
+| `mspd` | func | 291 | `(i32) -> ()` |
+| `psG4` | func | 245 | `() -> ()` |
+| `L3rg` | func | 213 | `(i32) -> (i32)` |
+| `lOcg` | func | 137 | `(i32 i32) -> ()` |
+| `kh3g` | func | 258 | `() -> (i32 i32)` |
+| `TgSi` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
+| `AeFg` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
+| `XS3O` | func | 293 | `() -> (i32)` |
+| `n6q0` | func | 267 | `() -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `wwFT` | func | 220 | `(i32) -> ()` |
-| `enNq` | func | 245 | `() -> ()` |
-| `a2Fw` | global | 1 | `` |
-| `U9Cc` | func | 258 | `() -> (i32 i32)` |
-| `VwKN` | func | 245 | `() -> ()` |
-| `fL6d` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
-| `zUD5` | func | 273 | `(i32 i32 i32) -> ()` |
-| `QoeV` | func | 291 | `(i32) -> ()` |
-| `plHY` | func | 49 | `() -> (i32)` |
-| `ANBg` | func | 267 | `() -> (i32)` |
-| `tqP0` | func | 93 | `() -> (i32)` |
-| `lWwc` | func | 246 | `(i32 i32) -> (i32)` |
-| `q4qy` | func | 290 | `(i32) -> (i32)` |
-| `L54g` | func | 152 | `() -> (i32)` |
+| `kU8D` | func | 220 | `(i32) -> ()` |
+| `AduU` | func | 152 | `() -> (i32)` |
+| `BO8S` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
+| `xbVu` | func | 246 | `(i32 i32) -> (i32)` |
+| `rqh4` | func | 49 | `() -> (i32)` |
+| `gSzJ` | global | 1 | `` |
+| `caqI` | func | 273 | `(i32 i32 i32) -> ()` |
+| `yi1U` | func | 74 | `() -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

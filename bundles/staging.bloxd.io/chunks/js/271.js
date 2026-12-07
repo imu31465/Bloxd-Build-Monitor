@@ -1,151 +1,151 @@
 export const id = 271;
 export const ids = [271];
 export const modules = {
-  39145: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      capturePreviewPicture: () => ab,
-      holdPreviewsLow: () => Hb.d,
-      openLiveFigure: () => ib,
-      pageRenderBackend: () => Xb.E,
-      rasterNametag: () => wb.rasterNametag,
-      yoursOnly: () => Gb
+  39248: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      capturePreviewPicture: () => vx,
+      holdPreviewsLow: () => Ux.f,
+      openLiveFigure: () => cx,
+      pageRenderBackend: () => wx.D,
+      rasterNametag: () => ax.rasterNametag,
+      yoursOnly: () => Nx
     });
-    var Yb = Qb(36893),
-      Vb = Qb(36881),
-      Hb = Qb(39147),
-      Sb = Qb(39152),
-      rb = Qb(4768),
-      fb = Qb(5524);
-    var mb = Qb(39157),
-      Ab = Qb(39177),
-      Fb = Qb(39181),
-      wb = Qb(39186),
-      Xb = Qb(39335);
-    const Gb = !1,
-      Tb = {
+    var Zx = gx(37019),
+      Px = gx(37004),
+      Ux = gx(39250),
+      bx = gx(39257),
+      Fx = gx(4809),
+      fx = gx(5530);
+    var zx = gx(39262),
+      kx = gx(39277),
+      sx = gx(39280),
+      ax = gx(39283),
+      wx = gx(39433);
+    const Nx = !1,
+      lx = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: Hb.s
+        skip: Ux.x
       },
-      kb = Sb.d * fb.i / fb.e;
+      Ix = bx.e * fx.e / fx.d;
 
-    function ib(bb, Lb, Qb, fb) {
-      const wb = Vb.e.openCharacter(bb, "player");
-      let Xb = !1,
-        Gb = !1,
-        ib = null,
-        ab = {
-          alpha: Yb.c.player.yaw,
-          beta: Yb.c.player.pitch
+    function cx(xx, px, gx, fx) {
+      const ax = Px.g.openCharacter(xx, "player");
+      let wx = !1,
+        Nx = !1,
+        cx = null,
+        vx = {
+          alpha: Zx.d.player.yaw,
+          beta: Zx.d.player.pitch
         };
-      let lb = null,
-        Nb = null;
-      const sb = async () => {
-        const bb = wb.dev.canvas(),
-          Lb = await (Yb = () => bb.isConnected && (0, Ab.d)(bb), Vb = Hb.b, Sb = () => !Xb && wb.isReady(), rb = Tb, new Promise((bb => {
-            let Lb = Number.NEGATIVE_INFINITY;
-            const Qb = () => {
-              Vb((() => {
+      let dx = null,
+        Yx = null;
+      const qx = async () => {
+        const xx = ax.dev.canvas(),
+          px = await (Zx = () => xx.isConnected && (0, kx.e)(xx), Px = Ux.b, bx = () => !wx && ax.isReady(), Fx = lx, new Promise((xx => {
+            let px = Number.NEGATIVE_INFINITY;
+            const gx = () => {
+              Px((() => {
                 try {
-                  if (!Sb()) return void bb(!1);
-                  if (rb.skip()) return void bb(!0);
-                  const Vb = rb.now();
-                  if (Vb - Lb >= rb.minGapMs && (Lb = Vb, Yb())) return void bb(!0);
-                  Qb()
-                } catch (Vb) {
-                  console.warn("[loading-character] couldn't read a figure's frame", Vb), bb(!1)
+                  if (!bx()) return void xx(!1);
+                  if (Fx.skip()) return void xx(!0);
+                  const Px = Fx.now();
+                  if (Px - px >= Fx.minGapMs && (px = Px, Zx())) return void xx(!0);
+                  gx()
+                } catch (Px) {
+                  console.warn("[loading-character] couldn't read a figure's frame", Px), xx(!1)
                 }
               }))
             };
-            Qb()
+            gx()
           })));
-        var Yb, Vb, Sb, rb;
-        return !Lb || Xb || Gb || (Gb = !0, Qb(!0)), Lb
+        var Zx, Px, bx, Fx;
+        return !px || wx || Nx || (Nx = !0, gx(!0)), px
       };
-      return wb.ready.then((() => !Xb && (0, Fb.f)(wb, Lb, Hb.b))).then((async bb => {
-        if (!Xb && wb.isReady() && await sb() && bb) return (0, mb.g)(wb.dev.canvas(), (() => !Xb && wb.isReady()), fb, Fb.e)
-      })).catch((bb => {
-        console.warn("[loading-character] a figure couldn't draw", bb)
+      return ax.ready.then((() => !wx && (0, sx.f)(ax, px, Ux.b))).then((async xx => {
+        if (!wx && ax.isReady() && await qx() && xx) return (0, zx.g)(ax.dev.canvas(), (() => !wx && ax.isReady()), fx, sx.b)
+      })).catch((xx => {
+        console.warn("[loading-character] a figure couldn't draw", xx)
       })), {
-        resize: (bb, Lb) => {
-          const Yb = (0, Sb.h)(bb, Lb, window.devicePixelRatio, void 0, kb),
-            Vb = null !== ib && (ib[0] !== Yb[0] || ib[1] !== Yb[1]);
-          ib = Yb, wb.resize(bb, Lb, kb), Vb && Gb && (Gb = !1, Qb(!1), sb())
+        resize: (xx, px) => {
+          const Zx = (0, bx.i)(xx, px, window.devicePixelRatio, void 0, Ix),
+            Px = null !== cx && (cx[0] !== Zx[0] || cx[1] !== Zx[1]);
+          cx = Zx, ax.resize(xx, px, Ix), Px && Nx && (Nx = !1, gx(!1), qx())
         },
-        turn: (bb, Lb) => {
-          !Xb && wb.isReady() && ((bb, Lb) => {
-            ab = (0, rb.k)(ab, bb, Lb), wb.setOrbit({
-              yaw: ab.alpha,
-              pitch: ab.beta
+        turn: (xx, px) => {
+          !wx && ax.isReady() && ((xx, px) => {
+            vx = (0, Fx.j)(vx, xx, px), ax.setOrbit({
+              yaw: vx.alpha,
+              pitch: vx.beta
             })
-          })(bb, Lb)
+          })(xx, px)
         },
         readHitMask: () => {
-          var bb;
-          null === (bb = Nb) || void 0 === bb || bb();
-          const Lb = bb => {
-            Nb = (0, Hb.b)((() => {
-              Nb = null;
-              const Qb = wb.dev.canvas(),
-                Yb = !Xb && wb.isReady() && Qb.isConnected ? (0, Ab.h)(Qb) : null;
-              null !== Yb ? lb = Yb : bb > 1 && !Xb && Lb(bb - 1)
+          var xx;
+          null === (xx = Yx) || void 0 === xx || xx();
+          const px = xx => {
+            Yx = (0, Ux.b)((() => {
+              Yx = null;
+              const gx = ax.dev.canvas(),
+                Zx = !wx && ax.isReady() && gx.isConnected ? (0, kx.f)(gx) : null;
+              null !== Zx ? dx = Zx : xx > 1 && !wx && px(xx - 1)
             }))
           };
-          Lb(Fb.e)
+          px(sx.b)
         },
-        hitMask: () => lb,
+        hitMask: () => dx,
         close: () => {
-          var bb;
-          Xb = !0, null === (bb = Nb) || void 0 === bb || bb(), wb.close()
+          var xx;
+          wx = !0, null === (xx = Yx) || void 0 === xx || xx(), ax.close()
         }
       }
     }
 
-    function ab(bb, Lb) {
-      return new Promise((Qb => {
-        const Yb = Vb => {
-          (0, Hb.b)((() => {
-            if (!Lb()) return void Qb(null);
-            const Hb = bb.isConnected ? (0, mb.i)((0, mb.d)(bb)) : null;
-            null !== Hb || Vb <= 1 || !bb.isConnected ? Qb(Hb) : Yb(Vb - 1)
+    function vx(xx, px) {
+      return new Promise((gx => {
+        const Zx = Px => {
+          (0, Ux.b)((() => {
+            if (!px()) return void gx(null);
+            const Ux = xx.isConnected ? (0, zx.k)((0, zx.c)(xx)) : null;
+            null !== Ux || Px <= 1 || !xx.isConnected ? gx(Ux) : Zx(Px - 1)
           }))
         };
-        Yb(Fb.e)
+        Zx(sx.b)
       }))
     }
   },
-  39152: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb,
-      h: () => Hb
+  39257: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Zx,
+      i: () => Ux
     });
-    const Yb = 4e5,
-      Vb = 2;
+    const Zx = 4e5,
+      Px = 2;
 
-    function Hb(bb, Lb, Qb) {
-      let [Hb, Sb] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [bb, Lb], rb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Yb, fb = Math.min(Number.isFinite(Qb) && Qb > 0 ? Qb : 1, Vb);
-      const mb = Math.max(0, Hb, bb) * Math.max(0, Sb, Lb) * fb * fb;
-      return mb > rb && (fb *= Math.sqrt(rb / mb)), [Math.max(1, Math.floor(Math.max(0, bb) * fb)), Math.max(1, Math.floor(Math.max(0, Lb) * fb))]
+    function Ux(xx, px, gx) {
+      let [Ux, bx] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [xx, px], Fx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Zx, fx = Math.min(Number.isFinite(gx) && gx > 0 ? gx : 1, Px);
+      const zx = Math.max(0, Ux, xx) * Math.max(0, bx, px) * fx * fx;
+      return zx > Fx && (fx *= Math.sqrt(Fx / zx)), [Math.max(1, Math.floor(Math.max(0, xx) * fx)), Math.max(1, Math.floor(Math.max(0, px) * fx))]
     }
   },
-  39571: (bb, Lb, Qb) => {
-    function Yb(bb) {
-      return "fetch" === bb || "timeout" === bb || "integrity" === bb ? "download" : "browser"
+  39630: (xx, px, gx) => {
+    function Zx(xx) {
+      return "fetch" === xx || "timeout" === xx || "integrity" === xx ? "download" : "browser"
     }
-    Qb.d(Lb, {
-      b: () => Vb,
-      c: () => fb,
-      e: () => Ab,
-      f: () => rb,
-      j: () => Sb,
-      m: () => mb,
-      n: () => Yb,
-      o: () => Hb
+    gx.d(px, {
+      c: () => Px,
+      f: () => fx,
+      j: () => kx,
+      l: () => Fx,
+      o: () => bx,
+      p: () => zx,
+      q: () => Zx,
+      r: () => Ux
     });
-    const Vb = "https://discord.gg/playbloxd";
+    const Px = "https://discord.gg/playbloxd";
 
-    function Hb(bb, Lb) {
-      return "download" === bb ? {
+    function Ux(xx, px) {
+      return "download" === xx ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -153,18 +153,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === bb || "noContext" === bb || "graphicsLost" === bb ? {
+      } : "memory" === xx || "noContext" === xx || "graphicsLost" === xx ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${bb}Title`,
-        help: `wasmUnsupported:${bb}Help${Lb?"App":""}`,
+        title: `wasmUnsupported:${xx}Title`,
+        help: `wasmUnsupported:${xx}Help${px?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: Lb ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: Lb ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === bb ? "noWebAssemblyHelp" : "help"),
+        title: px ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: px ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === xx ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -172,17 +172,17 @@ export const modules = {
       }
     }
 
-    function Sb(bb, Lb) {
+    function bx(xx, px) {
       return {
-        ...Hb(bb, Lb),
-        help: Lb ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${bb}StillHelp`
+        ...Ux(xx, px),
+        help: px ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${xx}StillHelp`
       }
     }
 
-    function rb(bb) {
+    function Fx(xx) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${bb}Title`,
+        title: `wasmUnsupported:${xx}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -191,21 +191,21 @@ export const modules = {
       }
     }
 
-    function fb(bb, Lb) {
+    function fx(xx, px) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: Lb ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: px ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: bb.code
+          code: xx.code
         },
-        discordLink: Lb,
+        discordLink: px,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function mb() {
+    function zx() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -217,20 +217,20 @@ export const modules = {
       }
     }
 
-    function Ab(bb, Lb, Qb) {
+    function kx(xx, px, gx) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: Qb ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: gx ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: bb.reason
+          reason: xx.reason
         },
-        discordLink: null === bb.name,
-        confirm: Lb ? "general:reconnect" : bb.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === xx.name,
+        confirm: px ? "general:reconnect" : xx.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

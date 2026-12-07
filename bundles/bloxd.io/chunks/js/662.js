@@ -1,34 +1,34 @@
 export const id = 662;
 export const ids = [662];
 export const modules = {
-  57120: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      openSeasonPassRewardsCreditedPopup: () => Sb
+  56929: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      openSeasonPassRewardsCreditedPopup: () => bx
     });
-    var Yb = Qb(1694),
-      Vb = Qb(1702),
-      Hb = Qb(1569);
+    var Zx = gx(1648),
+      Px = gx(1656),
+      Ux = gx(1526);
 
-    function Sb(bb) {
-      Yb.NotificationProvider.showCustomPopup({
-        body: Lb => (0, Hb.jsx)(Vb.g, {
+    function bx(xx) {
+      Zx.NotificationProvider.showCustomPopup({
+        body: px => (0, Ux.jsx)(Px.h, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: Lb
+            onClick: px
           },
-          children: (0, Hb.jsx)("ul", {
+          children: (0, Ux.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: bb.map((bb => {
+            children: xx.map((xx => {
               let {
-                name: Lb,
-                amount: Qb
-              } = bb;
-              return (0, Hb.jsx)("li", {
-                children: `+${Qb.toLocaleString()} ${Lb}`
-              }, Lb)
+                name: px,
+                amount: gx
+              } = xx;
+              return (0, Ux.jsx)("li", {
+                children: `+${gx.toLocaleString()} ${px}`
+              }, px)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

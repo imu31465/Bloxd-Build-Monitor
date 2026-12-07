@@ -1,173 +1,173 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  7038: (bb, Lb, Qb) => {
-    function Yb(bb) {
-      return Yb = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(bb) {
-        return typeof bb
-      } : function(bb) {
-        return bb && "function" == typeof Symbol && bb.constructor === Symbol && bb !== Symbol.prototype ? "symbol" : typeof bb
-      }, Yb(bb)
+  7050: (xx, px, gx) => {
+    function Zx(xx) {
+      return Zx = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(xx) {
+        return typeof xx
+      } : function(xx) {
+        return xx && "function" == typeof Symbol && xx.constructor === Symbol && xx !== Symbol.prototype ? "symbol" : typeof xx
+      }, Zx(xx)
     }
-    Object.defineProperty(Lb, "__esModule", {
+    Object.defineProperty(px, "__esModule", {
       value: !0
-    }), Lb.default = void 0;
-    var Vb = Fb(Qb(1385)),
-      Hb = function(bb, Lb) {
-        if (!Lb && bb && bb.__esModule) return bb;
-        if (null === bb || "object" !== Yb(bb) && "function" !== typeof bb) return {
-          default: bb
+    }), px.default = void 0;
+    var Px = sx(gx(1352)),
+      Ux = function(xx, px) {
+        if (!px && xx && xx.__esModule) return xx;
+        if (null === xx || "object" !== Zx(xx) && "function" !== typeof xx) return {
+          default: xx
         };
-        var Qb = Ab(Lb);
-        if (Qb && Qb.has(bb)) return Qb.get(bb);
-        var Vb = {},
-          Hb = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var Sb in bb)
-          if ("default" !== Sb && Object.prototype.hasOwnProperty.call(bb, Sb)) {
-            var rb = Hb ? Object.getOwnPropertyDescriptor(bb, Sb) : null;
-            rb && (rb.get || rb.set) ? Object.defineProperty(Vb, Sb, rb) : Vb[Sb] = bb[Sb]
-          } Vb.default = bb, Qb && Qb.set(bb, Vb);
-        return Vb
-      }(Qb(73)),
-      Sb = Fb(Qb(6997)),
-      rb = Fb(Qb(7045)),
-      fb = Qb(7054),
-      mb = Qb(1569);
+        var gx = kx(px);
+        if (gx && gx.has(xx)) return gx.get(xx);
+        var Px = {},
+          Ux = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var bx in xx)
+          if ("default" !== bx && Object.prototype.hasOwnProperty.call(xx, bx)) {
+            var Fx = Ux ? Object.getOwnPropertyDescriptor(xx, bx) : null;
+            Fx && (Fx.get || Fx.set) ? Object.defineProperty(Px, bx, Fx) : Px[bx] = xx[bx]
+          } Px.default = xx, gx && gx.set(xx, Px);
+        return Px
+      }(gx(74)),
+      bx = sx(gx(7019)),
+      Fx = sx(gx(7059)),
+      fx = gx(7064),
+      zx = gx(1526);
 
-    function Ab(bb) {
+    function kx(xx) {
       if ("function" !== typeof WeakMap) return null;
-      var Lb = new WeakMap,
-        Qb = new WeakMap;
-      return (Ab = function(bb) {
-        return bb ? Qb : Lb
-      })(bb)
+      var px = new WeakMap,
+        gx = new WeakMap;
+      return (kx = function(xx) {
+        return xx ? gx : px
+      })(xx)
     }
 
-    function Fb(bb) {
-      return bb && bb.__esModule ? bb : {
-        default: bb
+    function sx(xx) {
+      return xx && xx.__esModule ? xx : {
+        default: xx
       }
     }
 
-    function wb(bb, Lb) {
-      var Qb = "undefined" !== typeof Symbol && bb[Symbol.iterator] || bb["@@iterator"];
-      if (!Qb) {
-        if (Array.isArray(bb) || (Qb = function(bb, Lb) {
-            if (!bb) return;
-            if ("string" === typeof bb) return Xb(bb, Lb);
-            var Qb = Object.prototype.toString.call(bb).slice(8, -1);
-            "Object" === Qb && bb.constructor && (Qb = bb.constructor.name);
-            if ("Map" === Qb || "Set" === Qb) return Array.from(bb);
-            if ("Arguments" === Qb || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(Qb)) return Xb(bb, Lb)
-          }(bb)) || Lb && bb && "number" === typeof bb.length) {
-          Qb && (bb = Qb);
-          var Yb = 0,
-            Vb = function() {};
+    function ax(xx, px) {
+      var gx = "undefined" !== typeof Symbol && xx[Symbol.iterator] || xx["@@iterator"];
+      if (!gx) {
+        if (Array.isArray(xx) || (gx = function(xx, px) {
+            if (!xx) return;
+            if ("string" === typeof xx) return wx(xx, px);
+            var gx = Object.prototype.toString.call(xx).slice(8, -1);
+            "Object" === gx && xx.constructor && (gx = xx.constructor.name);
+            if ("Map" === gx || "Set" === gx) return Array.from(xx);
+            if ("Arguments" === gx || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(gx)) return wx(xx, px)
+          }(xx)) || px && xx && "number" === typeof xx.length) {
+          gx && (xx = gx);
+          var Zx = 0,
+            Px = function() {};
           return {
-            s: Vb,
+            s: Px,
             n: function() {
-              return Yb >= bb.length ? {
+              return Zx >= xx.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: bb[Yb++]
+                value: xx[Zx++]
               }
             },
-            e: function(bb) {
-              throw bb
+            e: function(xx) {
+              throw xx
             },
-            f: Vb
+            f: Px
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var Hb, Sb = !0,
-        rb = !1;
+      var Ux, bx = !0,
+        Fx = !1;
       return {
         s: function() {
-          Qb = Qb.call(bb)
+          gx = gx.call(xx)
         },
         n: function() {
-          var bb = Qb.next();
-          return Sb = bb.done, bb
+          var xx = gx.next();
+          return bx = xx.done, xx
         },
-        e: function(bb) {
-          rb = !0, Hb = bb
+        e: function(xx) {
+          Fx = !0, Ux = xx
         },
         f: function() {
           try {
-            Sb || null == Qb.return || Qb.return()
+            bx || null == gx.return || gx.return()
           } finally {
-            if (rb) throw Hb
+            if (Fx) throw Ux
           }
         }
       }
     }
 
-    function Xb(bb, Lb) {
-      (null == Lb || Lb > bb.length) && (Lb = bb.length);
-      for (var Qb = 0, Yb = new Array(Lb); Qb < Lb; Qb++) Yb[Qb] = bb[Qb];
-      return Yb
+    function wx(xx, px) {
+      (null == px || px > xx.length) && (px = xx.length);
+      for (var gx = 0, Zx = new Array(px); gx < px; gx++) Zx[gx] = xx[gx];
+      return Zx
     }
 
-    function Gb(bb, Lb) {
-      for (var Qb = 0; Qb < Lb.length; Qb++) {
-        var Yb = Lb[Qb];
-        Yb.enumerable = Yb.enumerable || !1, Yb.configurable = !0, "value" in Yb && (Yb.writable = !0), Object.defineProperty(bb, Yb.key, Yb)
+    function Nx(xx, px) {
+      for (var gx = 0; gx < px.length; gx++) {
+        var Zx = px[gx];
+        Zx.enumerable = Zx.enumerable || !1, Zx.configurable = !0, "value" in Zx && (Zx.writable = !0), Object.defineProperty(xx, Zx.key, Zx)
       }
     }
 
-    function Tb(bb, Lb) {
-      return Tb = Object.setPrototypeOf || function(bb, Lb) {
-        return bb.__proto__ = Lb, bb
-      }, Tb(bb, Lb)
+    function lx(xx, px) {
+      return lx = Object.setPrototypeOf || function(xx, px) {
+        return xx.__proto__ = px, xx
+      }, lx(xx, px)
     }
 
-    function kb(bb) {
-      var Lb = function() {
+    function Ix(xx) {
+      var px = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (bb) {
+        } catch (xx) {
           return !1
         }
       }();
       return function() {
-        var Qb, Vb = ab(bb);
-        if (Lb) {
-          var Hb = ab(this).constructor;
-          Qb = Reflect.construct(Vb, arguments, Hb)
-        } else Qb = Vb.apply(this, arguments);
-        return function(bb, Lb) {
-          if (Lb && ("object" === Yb(Lb) || "function" === typeof Lb)) return Lb;
-          if (void 0 !== Lb) throw new TypeError("Derived constructors may only return object or undefined");
-          return ib(bb)
-        }(this, Qb)
+        var gx, Px = vx(xx);
+        if (px) {
+          var Ux = vx(this).constructor;
+          gx = Reflect.construct(Px, arguments, Ux)
+        } else gx = Px.apply(this, arguments);
+        return function(xx, px) {
+          if (px && ("object" === Zx(px) || "function" === typeof px)) return px;
+          if (void 0 !== px) throw new TypeError("Derived constructors may only return object or undefined");
+          return cx(xx)
+        }(this, gx)
       }
     }
 
-    function ib(bb) {
-      if (void 0 === bb) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return bb
+    function cx(xx) {
+      if (void 0 === xx) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return xx
     }
 
-    function ab(bb) {
-      return ab = Object.setPrototypeOf ? Object.getPrototypeOf : function(bb) {
-        return bb.__proto__ || Object.getPrototypeOf(bb)
-      }, ab(bb)
+    function vx(xx) {
+      return vx = Object.setPrototypeOf ? Object.getPrototypeOf : function(xx) {
+        return xx.__proto__ || Object.getPrototypeOf(xx)
+      }, vx(xx)
     }
 
-    function lb(bb, Lb, Qb) {
-      return Lb in bb ? Object.defineProperty(bb, Lb, {
-        value: Qb,
+    function dx(xx, px, gx) {
+      return px in xx ? Object.defineProperty(xx, px, {
+        value: gx,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : bb[Lb] = Qb, bb
+      }) : xx[px] = gx, xx
     }
-    var Nb = {
+    var Yx = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      sb = function(bb) {
-        ! function(bb, Lb) {
-          if ("function" !== typeof Lb && null !== Lb) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(bb, "prototype", {
-            value: Object.create(Lb && Lb.prototype, {
+      qx = function(xx) {
+        ! function(xx, px) {
+          if ("function" !== typeof px && null !== px) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(xx, "prototype", {
+            value: Object.create(px && px.prototype, {
               constructor: {
-                value: bb,
+                value: xx,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), Lb && Tb(bb, Lb)
-        }(Sb, bb);
-        var Lb, Qb, Yb, Hb = kb(Sb);
+          }), px && lx(xx, px)
+        }(bx, xx);
+        var px, gx, Zx, Ux = Ix(bx);
 
-        function Sb(bb, Lb) {
-          var Qb;
-          return function(bb, Lb) {
-            if (!(bb instanceof Lb)) throw new TypeError("Cannot call a class as a function")
-          }(this, Sb), lb(ib(Qb = Hb.call(this, bb, Lb)), "handleFormat", (function(bb) {
-            var Lb = Qb.props.format;
-            return Lb ? Lb(bb) : bb
-          })), lb(ib(Qb), "handleUpdate", (function() {
-            if (Qb.slider) {
-              var bb = Qb.props.orientation,
-                Lb = (0, fb.capitalize)(Nb.orientation[bb].dimension),
-                Yb = Qb.slider["offset".concat(Lb)],
-                Vb = Qb.handle["offset".concat(Lb)];
-              Qb.setState({
-                limit: Yb - Vb,
-                grab: Vb / 2
+        function bx(xx, px) {
+          var gx;
+          return function(xx, px) {
+            if (!(xx instanceof px)) throw new TypeError("Cannot call a class as a function")
+          }(this, bx), dx(cx(gx = Ux.call(this, xx, px)), "handleFormat", (function(xx) {
+            var px = gx.props.format;
+            return px ? px(xx) : xx
+          })), dx(cx(gx), "handleUpdate", (function() {
+            if (gx.slider) {
+              var xx = gx.props.orientation,
+                px = (0, fx.capitalize)(Yx.orientation[xx].dimension),
+                Zx = gx.slider["offset".concat(px)],
+                Px = gx.handle["offset".concat(px)];
+              gx.setState({
+                limit: Zx - Px,
+                grab: Px / 2
               })
             }
-          })), lb(ib(Qb), "handleStart", (function(bb) {
-            var Lb = Qb.props.onChangeStart;
-            document.addEventListener("mousemove", Qb.handleDrag), document.addEventListener("mouseup", Qb.handleEnd), Qb.setState({
+          })), dx(cx(gx), "handleStart", (function(xx) {
+            var px = gx.props.onChangeStart;
+            document.addEventListener("mousemove", gx.handleDrag), document.addEventListener("mouseup", gx.handleEnd), gx.setState({
               active: !0
             }, (function() {
-              Lb && Lb(bb)
+              px && px(xx)
             }))
-          })), lb(ib(Qb), "handleDrag", (function(bb) {
-            bb.stopPropagation();
-            var Lb = Qb.props.onChange,
-              Yb = bb.target,
-              Vb = Yb.className,
-              Hb = Yb.classList,
-              Sb = Yb.dataset;
-            if (Lb && "rangeslider__labels" !== Vb) {
-              var rb = Qb.position(bb);
-              Hb && Hb.contains("rangeslider__label-item") && Sb.value && (rb = parseFloat(Sb.value)), Lb && Lb(rb, bb)
+          })), dx(cx(gx), "handleDrag", (function(xx) {
+            xx.stopPropagation();
+            var px = gx.props.onChange,
+              Zx = xx.target,
+              Px = Zx.className,
+              Ux = Zx.classList,
+              bx = Zx.dataset;
+            if (px && "rangeslider__labels" !== Px) {
+              var Fx = gx.position(xx);
+              Ux && Ux.contains("rangeslider__label-item") && bx.value && (Fx = parseFloat(bx.value)), px && px(Fx, xx)
             }
-          })), lb(ib(Qb), "handleEnd", (function(bb) {
-            var Lb = Qb.props.onChangeComplete;
-            Qb.setState({
+          })), dx(cx(gx), "handleEnd", (function(xx) {
+            var px = gx.props.onChangeComplete;
+            gx.setState({
               active: !1
             }, (function() {
-              Lb && Lb(bb)
-            })), document.removeEventListener("mousemove", Qb.handleDrag), document.removeEventListener("mouseup", Qb.handleEnd)
-          })), lb(ib(Qb), "handleKeyDown", (function(bb) {
-            bb.preventDefault();
-            var Lb, Yb = bb.keyCode,
-              Vb = Qb.props,
-              Hb = Vb.value,
-              Sb = Vb.min,
-              rb = Vb.max,
-              fb = Vb.step,
-              mb = Vb.onChange;
-            switch (Yb) {
+              px && px(xx)
+            })), document.removeEventListener("mousemove", gx.handleDrag), document.removeEventListener("mouseup", gx.handleEnd)
+          })), dx(cx(gx), "handleKeyDown", (function(xx) {
+            xx.preventDefault();
+            var px, Zx = xx.keyCode,
+              Px = gx.props,
+              Ux = Px.value,
+              bx = Px.min,
+              Fx = Px.max,
+              fx = Px.step,
+              zx = Px.onChange;
+            switch (Zx) {
               case 38:
               case 39:
-                Lb = Hb + fb > rb ? rb : Hb + fb, mb && mb(Lb, bb);
+                px = Ux + fx > Fx ? Fx : Ux + fx, zx && zx(px, xx);
                 break;
               case 37:
               case 40:
-                Lb = Hb - fb < Sb ? Sb : Hb - fb, mb && mb(Lb, bb)
+                px = Ux - fx < bx ? bx : Ux - fx, zx && zx(px, xx)
             }
-          })), lb(ib(Qb), "getPositionFromValue", (function(bb) {
-            var Lb = Qb.state.limit,
-              Yb = Qb.props,
-              Vb = Yb.min,
-              Hb = (bb - Vb) / (Yb.max - Vb);
-            return Math.round(Hb * Lb)
-          })), lb(ib(Qb), "getValueFromPosition", (function(bb) {
-            var Lb = Qb.state.limit,
-              Yb = Qb.props,
-              Vb = Yb.orientation,
-              Hb = Yb.min,
-              Sb = Yb.max,
-              rb = Yb.step,
-              mb = (0, fb.clamp)(bb, 0, Lb) / (Lb || 1),
-              Ab = rb * Math.round(mb * (Sb - Hb) / rb),
-              Fb = "horizontal" === Vb ? Ab + Hb : Sb - Ab;
-            return (0, fb.clamp)(Fb, Hb, Sb)
-          })), lb(ib(Qb), "position", (function(bb) {
-            var Lb = Qb.state.grab,
-              Yb = Qb.props,
-              Vb = Yb.orientation,
-              Hb = Yb.reverse,
-              Sb = Qb.slider,
-              rb = Nb.orientation[Vb].coordinate,
-              mb = Hb ? Nb.orientation[Vb].reverseDirection : Nb.orientation[Vb].direction,
-              Ab = "client".concat((0, fb.capitalize)(rb)),
-              Fb = bb.touches ? bb.touches[0][Ab] : bb[Ab],
-              wb = Sb.getBoundingClientRect()[mb],
-              Xb = Hb ? wb - Fb - Lb : Fb - wb - Lb;
-            return Qb.getValueFromPosition(Xb)
-          })), lb(ib(Qb), "coordinates", (function(bb) {
-            var Lb = Qb.state,
-              Yb = Lb.limit,
-              Vb = Lb.grab,
-              Hb = Qb.props.orientation,
-              Sb = Qb.getValueFromPosition(bb),
-              rb = Qb.getPositionFromValue(Sb),
-              fb = "horizontal" === Hb ? rb + Vb : rb;
+          })), dx(cx(gx), "getPositionFromValue", (function(xx) {
+            var px = gx.state.limit,
+              Zx = gx.props,
+              Px = Zx.min,
+              Ux = (xx - Px) / (Zx.max - Px);
+            return Math.round(Ux * px)
+          })), dx(cx(gx), "getValueFromPosition", (function(xx) {
+            var px = gx.state.limit,
+              Zx = gx.props,
+              Px = Zx.orientation,
+              Ux = Zx.min,
+              bx = Zx.max,
+              Fx = Zx.step,
+              zx = (0, fx.clamp)(xx, 0, px) / (px || 1),
+              kx = Fx * Math.round(zx * (bx - Ux) / Fx),
+              sx = "horizontal" === Px ? kx + Ux : bx - kx;
+            return (0, fx.clamp)(sx, Ux, bx)
+          })), dx(cx(gx), "position", (function(xx) {
+            var px = gx.state.grab,
+              Zx = gx.props,
+              Px = Zx.orientation,
+              Ux = Zx.reverse,
+              bx = gx.slider,
+              Fx = Yx.orientation[Px].coordinate,
+              zx = Ux ? Yx.orientation[Px].reverseDirection : Yx.orientation[Px].direction,
+              kx = "client".concat((0, fx.capitalize)(Fx)),
+              sx = xx.touches ? xx.touches[0][kx] : xx[kx],
+              ax = bx.getBoundingClientRect()[zx],
+              wx = Ux ? ax - sx - px : sx - ax - px;
+            return gx.getValueFromPosition(wx)
+          })), dx(cx(gx), "coordinates", (function(xx) {
+            var px = gx.state,
+              Zx = px.limit,
+              Px = px.grab,
+              Ux = gx.props.orientation,
+              bx = gx.getValueFromPosition(xx),
+              Fx = gx.getPositionFromValue(bx),
+              fx = "horizontal" === Ux ? Fx + Px : Fx;
             return {
-              fill: "horizontal" === Hb ? fb : Yb - fb,
-              handle: fb,
-              label: fb
+              fill: "horizontal" === Ux ? fx : Zx - fx,
+              handle: fx,
+              label: fx
             }
-          })), lb(ib(Qb), "renderLabels", (function(bb) {
-            return (0, mb.jsx)("ul", {
-              ref: function(bb) {
-                Qb.labels = bb
+          })), dx(cx(gx), "renderLabels", (function(xx) {
+            return (0, zx.jsx)("ul", {
+              ref: function(xx) {
+                gx.labels = xx
               },
-              className: (0, Vb.default)("rangeslider__labels"),
-              children: bb
+              className: (0, Px.default)("rangeslider__labels"),
+              children: xx
             })
-          })), Qb.state = {
+          })), gx.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, Qb
+          }, gx
         }
-        return Lb = Sb, (Qb = [{
+        return px = bx, (gx = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new rb.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new Fx.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var bb = this,
-              Lb = this.props,
-              Qb = Lb.value,
-              Yb = Lb.orientation,
-              Hb = Lb.className,
-              Sb = Lb.tooltip,
-              rb = Lb.reverse,
-              fb = Lb.labels,
-              Ab = Lb.min,
-              Fb = Lb.max,
-              Xb = Lb.handleLabel,
-              Gb = this.state.active,
-              Tb = Nb.orientation[Yb].dimension,
-              kb = rb ? Nb.orientation[Yb].reverseDirection : Nb.orientation[Yb].direction,
-              ib = this.getPositionFromValue(Qb),
-              ab = this.coordinates(ib),
-              sb = lb({}, Tb, "".concat(ab.fill, "px")),
-              xb = lb({}, kb, "".concat(ab.handle, "px")),
-              zb = Sb && Gb,
-              Pb = [],
-              gb = Object.keys(fb);
-            if (gb.length > 0) {
-              var Jb, eb = wb(gb = gb.sort((function(bb, Lb) {
-                return rb ? bb - Lb : Lb - bb
+            var xx = this,
+              px = this.props,
+              gx = px.value,
+              Zx = px.orientation,
+              Ux = px.className,
+              bx = px.tooltip,
+              Fx = px.reverse,
+              fx = px.labels,
+              kx = px.min,
+              sx = px.max,
+              wx = px.handleLabel,
+              Nx = this.state.active,
+              lx = Yx.orientation[Zx].dimension,
+              Ix = Fx ? Yx.orientation[Zx].reverseDirection : Yx.orientation[Zx].direction,
+              cx = this.getPositionFromValue(gx),
+              vx = this.coordinates(cx),
+              qx = dx({}, lx, "".concat(vx.fill, "px")),
+              hx = dx({}, Ix, "".concat(vx.handle, "px")),
+              nx = bx && Nx,
+              ox = [],
+              Lx = Object.keys(fx);
+            if (Lx.length > 0) {
+              var Tx, Cx = ax(Lx = Lx.sort((function(xx, px) {
+                return Fx ? xx - px : px - xx
               })));
               try {
-                for (eb.s(); !(Jb = eb.n()).done;) {
-                  var Kb = Jb.value,
-                    pb = this.getPositionFromValue(Kb),
-                    Mb = this.coordinates(pb),
-                    ob = lb({}, kb, "".concat(Mb.label, "px"));
-                  Pb.push((0, mb.jsx)("li", {
-                    className: (0, Vb.default)("rangeslider__label-item"),
-                    "data-value": Kb,
+                for (Cx.s(); !(Tx = Cx.n()).done;) {
+                  var Hx = Tx.value,
+                    Bx = this.getPositionFromValue(Hx),
+                    ex = this.coordinates(Bx),
+                    Xx = dx({}, Ix, "".concat(ex.label, "px"));
+                  ox.push((0, zx.jsx)("li", {
+                    className: (0, Px.default)("rangeslider__label-item"),
+                    "data-value": Hx,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: ob,
-                    children: this.props.labels[Kb]
-                  }, Kb))
+                    style: Xx,
+                    children: this.props.labels[Hx]
+                  }, Hx))
                 }
-              } catch (jb) {
-                eb.e(jb)
+              } catch (yx) {
+                Cx.e(yx)
               } finally {
-                eb.f()
+                Cx.f()
               }
             }
-            return (0, mb.jsxs)("div", {
-              ref: function(Lb) {
-                bb.slider = Lb
+            return (0, zx.jsxs)("div", {
+              ref: function(px) {
+                xx.slider = px
               },
-              className: (0, Vb.default)("rangeslider", "rangeslider-".concat(Yb), {
-                "rangeslider-reverse": rb
-              }, Hb),
+              className: (0, Px.default)("rangeslider", "rangeslider-".concat(Zx), {
+                "rangeslider-reverse": Fx
+              }, Ux),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": Ab,
-              "aria-valuemax": Fb,
-              "aria-valuenow": Qb,
-              "aria-orientation": Yb,
-              children: [(0, mb.jsx)("div", {
+              "aria-valuemin": kx,
+              "aria-valuemax": sx,
+              "aria-valuenow": gx,
+              "aria-orientation": Zx,
+              children: [(0, zx.jsx)("div", {
                 className: "rangeslider__fill",
-                style: sb
-              }), (0, mb.jsxs)("div", {
-                ref: function(Lb) {
-                  bb.handle = Lb
+                style: qx
+              }), (0, zx.jsxs)("div", {
+                ref: function(px) {
+                  xx.handle = px
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: xb,
+                style: hx,
                 tabIndex: 0,
-                children: [zb && (0, mb.jsx)("div", {
-                  ref: function(Lb) {
-                    bb.tooltip = Lb
+                children: [nx && (0, zx.jsx)("div", {
+                  ref: function(px) {
+                    xx.tooltip = px
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, mb.jsx)("span", {
-                    children: this.handleFormat(Qb)
+                  children: (0, zx.jsx)("span", {
+                    children: this.handleFormat(gx)
                   })
-                }), (0, mb.jsx)("div", {
+                }), (0, zx.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: Xb
+                  children: wx
                 })]
-              }), fb && this.renderLabels(Pb)]
+              }), fx && this.renderLabels(ox)]
             })
           }
-        }]) && Gb(Lb.prototype, Qb), Yb && Gb(Lb, Yb), Object.defineProperty(Lb, "prototype", {
+        }]) && Nx(px.prototype, gx), Zx && Nx(px, Zx), Object.defineProperty(px, "prototype", {
           writable: !1
-        }), Sb
-      }(Hb.Component);
-    lb(sb, "propTypes", {
-      min: Sb.default.number,
-      max: Sb.default.number,
-      step: Sb.default.number,
-      value: Sb.default.number,
-      orientation: Sb.default.string,
-      tooltip: Sb.default.bool,
-      reverse: Sb.default.bool,
-      labels: Sb.default.object,
-      handleLabel: Sb.default.string,
-      format: Sb.default.func,
-      onChangeStart: Sb.default.func,
-      onChange: Sb.default.func,
-      onChangeComplete: Sb.default.func
-    }), lb(sb, "defaultProps", {
+        }), bx
+      }(Ux.Component);
+    dx(qx, "propTypes", {
+      min: bx.default.number,
+      max: bx.default.number,
+      step: bx.default.number,
+      value: bx.default.number,
+      orientation: bx.default.string,
+      tooltip: bx.default.bool,
+      reverse: bx.default.bool,
+      labels: bx.default.object,
+      handleLabel: bx.default.string,
+      format: bx.default.func,
+      onChangeStart: bx.default.func,
+      onChange: bx.default.func,
+      onChangeComplete: bx.default.func
+    }), dx(qx, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var xb = sb;
-    Lb.default = xb
+    var hx = qx;
+    px.default = hx
   },
-  7034: (bb, Lb, Qb) => {
-    var Yb;
-    Lb.b = void 0;
-    var Vb = ((Yb = Qb(7038)) && Yb.__esModule ? Yb : {
-      default: Yb
+  7048: (xx, px, gx) => {
+    var Zx;
+    px.d = void 0;
+    var Px = ((Zx = gx(7050)) && Zx.__esModule ? Zx : {
+      default: Zx
     }).default;
-    Lb.b = Vb
+    px.d = Px
   },
-  7054: (bb, Lb) => {
-    Object.defineProperty(Lb, "__esModule", {
+  7064: (xx, px) => {
+    Object.defineProperty(px, "__esModule", {
       value: !0
-    }), Lb.capitalize = function(bb) {
-      return bb.charAt(0).toUpperCase() + bb.substr(1)
-    }, Lb.clamp = function(bb, Lb, Qb) {
-      return Math.min(Math.max(bb, Lb), Qb)
+    }), px.capitalize = function(xx) {
+      return xx.charAt(0).toUpperCase() + xx.substr(1)
+    }, px.clamp = function(xx, px, gx) {
+      return Math.min(Math.max(xx, px), gx)
     }
   },
-  7e3: (bb, Lb, Qb) => {
-    var Yb = Qb(7006);
+  7025: (xx, px, gx) => {
+    var Zx = gx(7027);
 
-    function Vb() {}
+    function Px() {}
 
-    function Hb() {}
-    Hb.resetWarningCache = Vb, bb.exports = function() {
-      function bb(bb, Lb, Qb, Vb, Hb, Sb) {
-        if (Sb !== Yb) {
-          var rb = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw rb.name = "Invariant Violation", rb
+    function Ux() {}
+    Ux.resetWarningCache = Px, xx.exports = function() {
+      function xx(xx, px, gx, Px, Ux, bx) {
+        if (bx !== Zx) {
+          var Fx = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw Fx.name = "Invariant Violation", Fx
         }
       }
 
-      function Lb() {
-        return bb
+      function px() {
+        return xx
       }
-      bb.isRequired = bb;
-      var Qb = {
-        array: bb,
-        bigint: bb,
-        bool: bb,
-        func: bb,
-        number: bb,
-        object: bb,
-        string: bb,
-        symbol: bb,
-        any: bb,
-        arrayOf: Lb,
-        element: bb,
-        elementType: bb,
-        instanceOf: Lb,
-        node: bb,
-        objectOf: Lb,
-        oneOf: Lb,
-        oneOfType: Lb,
-        shape: Lb,
-        exact: Lb,
-        checkPropTypes: Hb,
-        resetWarningCache: Vb
+      xx.isRequired = xx;
+      var gx = {
+        array: xx,
+        bigint: xx,
+        bool: xx,
+        func: xx,
+        number: xx,
+        object: xx,
+        string: xx,
+        symbol: xx,
+        any: xx,
+        arrayOf: px,
+        element: xx,
+        elementType: xx,
+        instanceOf: px,
+        node: xx,
+        objectOf: px,
+        oneOf: px,
+        oneOfType: px,
+        shape: px,
+        exact: px,
+        checkPropTypes: Ux,
+        resetWarningCache: Px
       };
-      return Qb.PropTypes = Qb, Qb
+      return gx.PropTypes = gx, gx
     }
   },
-  6997: (bb, Lb, Qb) => {
-    bb.exports = Qb(7e3)()
+  7019: (xx, px, gx) => {
+    xx.exports = gx(7025)()
   },
-  7006: bb => {
-    bb.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7027: xx => {
+    xx.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  7045: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => Pb
+  7059: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => ox
     });
-    var Yb = function() {
+    var Zx = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function bb(bb, Lb) {
-          var Qb = -1;
-          return bb.some((function(bb, Yb) {
-            return bb[0] === Lb && (Qb = Yb, !0)
-          })), Qb
+        function xx(xx, px) {
+          var gx = -1;
+          return xx.some((function(xx, Zx) {
+            return xx[0] === px && (gx = Zx, !0)
+          })), gx
         }
         return function() {
-          function Lb() {
+          function px() {
             this.__entries__ = []
           }
-          return Object.defineProperty(Lb.prototype, "size", {
+          return Object.defineProperty(px.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), Lb.prototype.get = function(Lb) {
-            var Qb = bb(this.__entries__, Lb),
-              Yb = this.__entries__[Qb];
-            return Yb && Yb[1]
-          }, Lb.prototype.set = function(Lb, Qb) {
-            var Yb = bb(this.__entries__, Lb);
-            ~Yb ? this.__entries__[Yb][1] = Qb : this.__entries__.push([Lb, Qb])
-          }, Lb.prototype.delete = function(Lb) {
-            var Qb = this.__entries__,
-              Yb = bb(Qb, Lb);
-            ~Yb && Qb.splice(Yb, 1)
-          }, Lb.prototype.has = function(Lb) {
-            return !!~bb(this.__entries__, Lb)
-          }, Lb.prototype.clear = function() {
+          }), px.prototype.get = function(px) {
+            var gx = xx(this.__entries__, px),
+              Zx = this.__entries__[gx];
+            return Zx && Zx[1]
+          }, px.prototype.set = function(px, gx) {
+            var Zx = xx(this.__entries__, px);
+            ~Zx ? this.__entries__[Zx][1] = gx : this.__entries__.push([px, gx])
+          }, px.prototype.delete = function(px) {
+            var gx = this.__entries__,
+              Zx = xx(gx, px);
+            ~Zx && gx.splice(Zx, 1)
+          }, px.prototype.has = function(px) {
+            return !!~xx(this.__entries__, px)
+          }, px.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, Lb.prototype.forEach = function(bb, Lb) {
-            void 0 === Lb && (Lb = null);
-            for (var Qb = 0, Yb = this.__entries__; Qb < Yb.length; Qb++) {
-              var Vb = Yb[Qb];
-              bb.call(Lb, Vb[1], Vb[0])
+          }, px.prototype.forEach = function(xx, px) {
+            void 0 === px && (px = null);
+            for (var gx = 0, Zx = this.__entries__; gx < Zx.length; gx++) {
+              var Px = Zx[gx];
+              xx.call(px, Px[1], Px[0])
             }
-          }, Lb
+          }, px
         }()
       }(),
-      Vb = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      Hb = "undefined" !== typeof Qb.g && Qb.g.Math === Math ? Qb.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      Sb = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(Hb) : function(bb) {
+      Px = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      Ux = "undefined" !== typeof gx.g && gx.g.Math === Math ? gx.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      bx = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(Ux) : function(xx) {
         return setTimeout((function() {
-          return bb(Date.now())
+          return xx(Date.now())
         }), 1e3 / 60)
       };
-    var rb = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      fb = "undefined" !== typeof MutationObserver,
-      mb = function() {
-        function bb() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(bb, Lb) {
-            var Qb = !1,
-              Yb = !1,
-              Vb = 0;
+    var Fx = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      fx = "undefined" !== typeof MutationObserver,
+      zx = function() {
+        function xx() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(xx, px) {
+            var gx = !1,
+              Zx = !1,
+              Px = 0;
 
-            function Hb() {
-              Qb && (Qb = !1, bb()), Yb && fb()
+            function Ux() {
+              gx && (gx = !1, xx()), Zx && fx()
             }
 
-            function rb() {
-              Sb(Hb)
+            function Fx() {
+              bx(Ux)
             }
 
-            function fb() {
-              var bb = Date.now();
-              if (Qb) {
-                if (bb - Vb < 2) return;
-                Yb = !0
-              } else Qb = !0, Yb = !1, setTimeout(rb, Lb);
-              Vb = bb
+            function fx() {
+              var xx = Date.now();
+              if (gx) {
+                if (xx - Px < 2) return;
+                Zx = !0
+              } else gx = !0, Zx = !1, setTimeout(Fx, px);
+              Px = xx
             }
-            return fb
+            return fx
           }(this.refresh.bind(this), 20)
         }
-        return bb.prototype.addObserver = function(bb) {
-          ~this.observers_.indexOf(bb) || this.observers_.push(bb), this.connected_ || this.connect_()
-        }, bb.prototype.removeObserver = function(bb) {
-          var Lb = this.observers_,
-            Qb = Lb.indexOf(bb);
-          ~Qb && Lb.splice(Qb, 1), !Lb.length && this.connected_ && this.disconnect_()
-        }, bb.prototype.refresh = function() {
+        return xx.prototype.addObserver = function(xx) {
+          ~this.observers_.indexOf(xx) || this.observers_.push(xx), this.connected_ || this.connect_()
+        }, xx.prototype.removeObserver = function(xx) {
+          var px = this.observers_,
+            gx = px.indexOf(xx);
+          ~gx && px.splice(gx, 1), !px.length && this.connected_ && this.disconnect_()
+        }, xx.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, bb.prototype.updateObservers_ = function() {
-          var bb = this.observers_.filter((function(bb) {
-            return bb.gatherActive(), bb.hasActive()
+        }, xx.prototype.updateObservers_ = function() {
+          var xx = this.observers_.filter((function(xx) {
+            return xx.gatherActive(), xx.hasActive()
           }));
-          return bb.forEach((function(bb) {
-            return bb.broadcastActive()
-          })), bb.length > 0
-        }, bb.prototype.connect_ = function() {
-          Vb && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), fb ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return xx.forEach((function(xx) {
+            return xx.broadcastActive()
+          })), xx.length > 0
+        }, xx.prototype.connect_ = function() {
+          Px && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), fx ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, bb.prototype.disconnect_ = function() {
-          Vb && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, bb.prototype.onTransitionEnd_ = function(bb) {
-          var Lb = bb.propertyName,
-            Qb = void 0 === Lb ? "" : Lb;
-          rb.some((function(bb) {
-            return !!~Qb.indexOf(bb)
+        }, xx.prototype.disconnect_ = function() {
+          Px && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, xx.prototype.onTransitionEnd_ = function(xx) {
+          var px = xx.propertyName,
+            gx = void 0 === px ? "" : px;
+          Fx.some((function(xx) {
+            return !!~gx.indexOf(xx)
           })) && this.refresh()
-        }, bb.getInstance = function() {
-          return this.instance_ || (this.instance_ = new bb), this.instance_
-        }, bb.instance_ = null, bb
+        }, xx.getInstance = function() {
+          return this.instance_ || (this.instance_ = new xx), this.instance_
+        }, xx.instance_ = null, xx
       }(),
-      Ab = function(bb, Lb) {
-        for (var Qb = 0, Yb = Object.keys(Lb); Qb < Yb.length; Qb++) {
-          var Vb = Yb[Qb];
-          Object.defineProperty(bb, Vb, {
-            value: Lb[Vb],
+      kx = function(xx, px) {
+        for (var gx = 0, Zx = Object.keys(px); gx < Zx.length; gx++) {
+          var Px = Zx[gx];
+          Object.defineProperty(xx, Px, {
+            value: px[Px],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return bb
+        return xx
       },
-      Fb = function(bb) {
-        return bb && bb.ownerDocument && bb.ownerDocument.defaultView || Hb
+      sx = function(xx) {
+        return xx && xx.ownerDocument && xx.ownerDocument.defaultView || Ux
       },
-      wb = ab(0, 0, 0, 0);
+      ax = vx(0, 0, 0, 0);
 
-    function Xb(bb) {
-      return parseFloat(bb) || 0
+    function wx(xx) {
+      return parseFloat(xx) || 0
     }
 
-    function Gb(bb) {
-      for (var Lb = [], Qb = 1; Qb < arguments.length; Qb++) Lb[Qb - 1] = arguments[Qb];
-      return Lb.reduce((function(Lb, Qb) {
-        return Lb + Xb(bb["border-" + Qb + "-width"])
+    function Nx(xx) {
+      for (var px = [], gx = 1; gx < arguments.length; gx++) px[gx - 1] = arguments[gx];
+      return px.reduce((function(px, gx) {
+        return px + wx(xx["border-" + gx + "-width"])
       }), 0)
     }
 
-    function Tb(bb) {
-      var Lb = bb.clientWidth,
-        Qb = bb.clientHeight;
-      if (!Lb && !Qb) return wb;
-      var Yb = Fb(bb).getComputedStyle(bb),
-        Vb = function(bb) {
-          for (var Lb = {}, Qb = 0, Yb = ["top", "right", "bottom", "left"]; Qb < Yb.length; Qb++) {
-            var Vb = Yb[Qb],
-              Hb = bb["padding-" + Vb];
-            Lb[Vb] = Xb(Hb)
+    function lx(xx) {
+      var px = xx.clientWidth,
+        gx = xx.clientHeight;
+      if (!px && !gx) return ax;
+      var Zx = sx(xx).getComputedStyle(xx),
+        Px = function(xx) {
+          for (var px = {}, gx = 0, Zx = ["top", "right", "bottom", "left"]; gx < Zx.length; gx++) {
+            var Px = Zx[gx],
+              Ux = xx["padding-" + Px];
+            px[Px] = wx(Ux)
           }
-          return Lb
-        }(Yb),
-        Hb = Vb.left + Vb.right,
-        Sb = Vb.top + Vb.bottom,
-        rb = Xb(Yb.width),
-        fb = Xb(Yb.height);
-      if ("border-box" === Yb.boxSizing && (Math.round(rb + Hb) !== Lb && (rb -= Gb(Yb, "left", "right") + Hb), Math.round(fb + Sb) !== Qb && (fb -= Gb(Yb, "top", "bottom") + Sb)), ! function(bb) {
-          return bb === Fb(bb).document.documentElement
-        }(bb)) {
-        var mb = Math.round(rb + Hb) - Lb,
-          Ab = Math.round(fb + Sb) - Qb;
-        1 !== Math.abs(mb) && (rb -= mb), 1 !== Math.abs(Ab) && (fb -= Ab)
+          return px
+        }(Zx),
+        Ux = Px.left + Px.right,
+        bx = Px.top + Px.bottom,
+        Fx = wx(Zx.width),
+        fx = wx(Zx.height);
+      if ("border-box" === Zx.boxSizing && (Math.round(Fx + Ux) !== px && (Fx -= Nx(Zx, "left", "right") + Ux), Math.round(fx + bx) !== gx && (fx -= Nx(Zx, "top", "bottom") + bx)), ! function(xx) {
+          return xx === sx(xx).document.documentElement
+        }(xx)) {
+        var zx = Math.round(Fx + Ux) - px,
+          kx = Math.round(fx + bx) - gx;
+        1 !== Math.abs(zx) && (Fx -= zx), 1 !== Math.abs(kx) && (fx -= kx)
       }
-      return ab(Vb.left, Vb.top, rb, fb)
+      return vx(Px.left, Px.top, Fx, fx)
     }
-    var kb = "undefined" !== typeof SVGGraphicsElement ? function(bb) {
-      return bb instanceof Fb(bb).SVGGraphicsElement
-    } : function(bb) {
-      return bb instanceof Fb(bb).SVGElement && "function" === typeof bb.getBBox
+    var Ix = "undefined" !== typeof SVGGraphicsElement ? function(xx) {
+      return xx instanceof sx(xx).SVGGraphicsElement
+    } : function(xx) {
+      return xx instanceof sx(xx).SVGElement && "function" === typeof xx.getBBox
     };
 
-    function ib(bb) {
-      return Vb ? kb(bb) ? function(bb) {
-        var Lb = bb.getBBox();
-        return ab(0, 0, Lb.width, Lb.height)
-      }(bb) : Tb(bb) : wb
+    function cx(xx) {
+      return Px ? Ix(xx) ? function(xx) {
+        var px = xx.getBBox();
+        return vx(0, 0, px.width, px.height)
+      }(xx) : lx(xx) : ax
     }
 
-    function ab(bb, Lb, Qb, Yb) {
+    function vx(xx, px, gx, Zx) {
       return {
-        x: bb,
-        y: Lb,
-        width: Qb,
-        height: Yb
+        x: xx,
+        y: px,
+        width: gx,
+        height: Zx
       }
     }
-    var lb = function() {
-        function bb(bb) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = ab(0, 0, 0, 0), this.target = bb
+    var dx = function() {
+        function xx(xx) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = vx(0, 0, 0, 0), this.target = xx
         }
-        return bb.prototype.isActive = function() {
-          var bb = ib(this.target);
-          return this.contentRect_ = bb, bb.width !== this.broadcastWidth || bb.height !== this.broadcastHeight
-        }, bb.prototype.broadcastRect = function() {
-          var bb = this.contentRect_;
-          return this.broadcastWidth = bb.width, this.broadcastHeight = bb.height, bb
-        }, bb
+        return xx.prototype.isActive = function() {
+          var xx = cx(this.target);
+          return this.contentRect_ = xx, xx.width !== this.broadcastWidth || xx.height !== this.broadcastHeight
+        }, xx.prototype.broadcastRect = function() {
+          var xx = this.contentRect_;
+          return this.broadcastWidth = xx.width, this.broadcastHeight = xx.height, xx
+        }, xx
       }(),
-      Nb = function(bb, Lb) {
-        var Qb = function(bb) {
-          var Lb = bb.x,
-            Qb = bb.y,
-            Yb = bb.width,
-            Vb = bb.height,
-            Hb = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            Sb = Object.create(Hb.prototype);
-          return Ab(Sb, {
-            x: Lb,
-            y: Qb,
-            width: Yb,
-            height: Vb,
-            top: Qb,
-            right: Lb + Yb,
-            bottom: Vb + Qb,
-            left: Lb
-          }), Sb
-        }(Lb);
-        Ab(this, {
-          target: bb,
-          contentRect: Qb
+      Yx = function(xx, px) {
+        var gx = function(xx) {
+          var px = xx.x,
+            gx = xx.y,
+            Zx = xx.width,
+            Px = xx.height,
+            Ux = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            bx = Object.create(Ux.prototype);
+          return kx(bx, {
+            x: px,
+            y: gx,
+            width: Zx,
+            height: Px,
+            top: gx,
+            right: px + Zx,
+            bottom: Px + gx,
+            left: px
+          }), bx
+        }(px);
+        kx(this, {
+          target: xx,
+          contentRect: gx
         })
       },
-      sb = function() {
-        function bb(bb, Lb, Qb) {
-          if (this.activeObservations_ = [], this.observations_ = new Yb, "function" !== typeof bb) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = bb, this.controller_ = Lb, this.callbackCtx_ = Qb
+      qx = function() {
+        function xx(xx, px, gx) {
+          if (this.activeObservations_ = [], this.observations_ = new Zx, "function" !== typeof xx) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = xx, this.controller_ = px, this.callbackCtx_ = gx
         }
-        return bb.prototype.observe = function(bb) {
+        return xx.prototype.observe = function(xx) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(bb instanceof Fb(bb).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var Lb = this.observations_;
-            Lb.has(bb) || (Lb.set(bb, new lb(bb)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(xx instanceof sx(xx).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var px = this.observations_;
+            px.has(xx) || (px.set(xx, new dx(xx)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, bb.prototype.unobserve = function(bb) {
+        }, xx.prototype.unobserve = function(xx) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(bb instanceof Fb(bb).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var Lb = this.observations_;
-            Lb.has(bb) && (Lb.delete(bb), Lb.size || this.controller_.removeObserver(this))
+            if (!(xx instanceof sx(xx).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var px = this.observations_;
+            px.has(xx) && (px.delete(xx), px.size || this.controller_.removeObserver(this))
           }
-        }, bb.prototype.disconnect = function() {
+        }, xx.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, bb.prototype.gatherActive = function() {
-          var bb = this;
-          this.clearActive(), this.observations_.forEach((function(Lb) {
-            Lb.isActive() && bb.activeObservations_.push(Lb)
+        }, xx.prototype.gatherActive = function() {
+          var xx = this;
+          this.clearActive(), this.observations_.forEach((function(px) {
+            px.isActive() && xx.activeObservations_.push(px)
           }))
-        }, bb.prototype.broadcastActive = function() {
+        }, xx.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var bb = this.callbackCtx_,
-              Lb = this.activeObservations_.map((function(bb) {
-                return new Nb(bb.target, bb.broadcastRect())
+            var xx = this.callbackCtx_,
+              px = this.activeObservations_.map((function(xx) {
+                return new Yx(xx.target, xx.broadcastRect())
               }));
-            this.callback_.call(bb, Lb, bb), this.clearActive()
+            this.callback_.call(xx, px, xx), this.clearActive()
           }
-        }, bb.prototype.clearActive = function() {
+        }, xx.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, bb.prototype.hasActive = function() {
+        }, xx.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, bb
+        }, xx
       }(),
-      xb = "undefined" !== typeof WeakMap ? new WeakMap : new Yb,
-      zb = function bb(Lb) {
-        if (!(this instanceof bb)) throw new TypeError("Cannot call a class as a function.");
+      hx = "undefined" !== typeof WeakMap ? new WeakMap : new Zx,
+      nx = function xx(px) {
+        if (!(this instanceof xx)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var Qb = mb.getInstance(),
-          Yb = new sb(Lb, Qb, this);
-        xb.set(this, Yb)
+        var gx = zx.getInstance(),
+          Zx = new qx(px, gx, this);
+        hx.set(this, Zx)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(bb) {
-      zb.prototype[bb] = function() {
-        var Lb;
-        return (Lb = xb.get(this))[bb].apply(Lb, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(xx) {
+      nx.prototype[xx] = function() {
+        var px;
+        return (px = hx.get(this))[xx].apply(px, arguments)
       }
     }));
-    const Pb = "undefined" !== typeof Hb.ResizeObserver ? Hb.ResizeObserver : zb
+    const ox = "undefined" !== typeof Ux.ResizeObserver ? Ux.ResizeObserver : nx
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

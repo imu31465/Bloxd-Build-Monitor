@@ -1,92 +1,92 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  39667: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Ab,
-      e: () => wb,
-      g: () => Fb
+  39716: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => kx,
+      f: () => ax,
+      h: () => sx
     });
-    var Yb = Qb(39650);
+    var Zx = gx(39699);
 
-    function Vb(bb) {
-      return Number.isInteger(bb) && bb > 0 && bb <= Yb.q
+    function Px(xx) {
+      return Number.isInteger(xx) && xx > 0 && xx <= Zx.t
     }
 
-    function Hb(bb, Lb, Qb, Hb) {
-      const fb = (0, Yb.lb)(Lb);
-      return void 0 === Lb.reward || Hb && Vb(Lb.reward) || fb.push(`reward must be an integer 1-${Yb.q}, in a set with a reward`), (0, Yb.jb)(bb) || fb.push(`id must match ${Yb.f} and not be a prototype key`), Lb.progress && (Object.hasOwn(Qb, Lb.progress.counter) || fb.push(`progress counter "${Lb.progress.counter}" is not declared`), (0, Yb.kb)(Lb.progress.target, Yb.E) || fb.push(`progress target must be an integer ${Yb.E}-${Yb.n}`)), void 0 === Lb.xp || Number.isInteger(Lb.xp) && Lb.xp > 0 && Lb.xp <= Yb.w || fb.push(`xp must be an integer 1-${Yb.w}`), void 0 === Lb.category || Yb.c.includes(Lb.category) || fb.push(`category must be one of ${Yb.c.join(", ")}`), void 0 !== Lb.addedAt && Number.isNaN(Date.parse(Lb.addedAt)) && fb.push("addedAt must be an ISO date"), rb(Lb.retiresAt) || fb.push(Sb), fb.map((Lb => `${bb}: ${Lb}`))
+    function Ux(xx, px, gx, Ux) {
+      const fx = (0, Zx.pb)(px);
+      return void 0 === px.reward || Ux && Px(px.reward) || fx.push(`reward must be an integer 1-${Zx.t}, in a set with a reward`), (0, Zx.lb)(xx) || fx.push(`id must match ${Zx.k} and not be a prototype key`), px.progress && (Object.hasOwn(gx, px.progress.counter) || fx.push(`progress counter "${px.progress.counter}" is not declared`), (0, Zx.ob)(px.progress.target, Zx.G) || fx.push(`progress target must be an integer ${Zx.G}-${Zx.p}`)), void 0 === px.xp || Number.isInteger(px.xp) && px.xp > 0 && px.xp <= Zx.y || fx.push(`xp must be an integer 1-${Zx.y}`), void 0 === px.category || Zx.d.includes(px.category) || fx.push(`category must be one of ${Zx.d.join(", ")}`), void 0 !== px.addedAt && Number.isNaN(Date.parse(px.addedAt)) && fx.push("addedAt must be an ISO date"), Fx(px.retiresAt) || fx.push(bx), fx.map((px => `${xx}: ${px}`))
     }
-    const Sb = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const bx = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function rb(bb) {
-      return void 0 === bb || /(Z|[+-]\d\d:\d\d)$/.test(bb) && !Number.isNaN(Date.parse(bb))
+    function Fx(xx) {
+      return void 0 === xx || /(Z|[+-]\d\d:\d\d)$/.test(xx) && !Number.isNaN(Date.parse(xx))
     }
 
-    function fb(bb, Lb) {
-      return void 0 === Lb || void 0 !== bb.retiresAt && Date.parse(bb.retiresAt) <= Date.parse(Lb) ? bb : {
-        ...bb,
-        retiresAt: Lb
+    function fx(xx, px) {
+      return void 0 === px || void 0 !== xx.retiresAt && Date.parse(xx.retiresAt) <= Date.parse(px) ? xx : {
+        ...xx,
+        retiresAt: px
       }
     }
-    const mb = function(bb) {
-        var Lb, Qb, mb, Ab, Fb;
-        const wb = null !== (Lb = bb.counters) && void 0 !== Lb ? Lb : {},
-          Xb = function(bb) {
-            const Lb = [],
-              Qb = bb.scope === Yb.db;
-            (0, Yb.jb)(bb.scope) || Lb.push(`scope must match ${Yb.f} and not be a prototype key`), Qb !== (bb.games === Yb.z) ? Lb.push(`games is "${Yb.z}" exactly for the ${Yb.db} set`) : 0 === bb.games.length && Lb.push("games must list at least one analytics id"), Number.isNaN(Date.parse(bb.launchedAt)) && Lb.push("launchedAt must be an ISO date"), rb(bb.retiresAt) || Lb.push(Sb), void 0 === bb.killsPerVictim || Number.isInteger(bb.killsPerVictim) && bb.killsPerVictim > 0 || Lb.push("killsPerVictim must be a positive integer");
+    const zx = function(xx) {
+        var px, gx, zx, kx, sx;
+        const ax = null !== (px = xx.counters) && void 0 !== px ? px : {},
+          wx = function(xx) {
+            const px = [],
+              gx = xx.scope === Zx.hb;
+            (0, Zx.lb)(xx.scope) || px.push(`scope must match ${Zx.k} and not be a prototype key`), gx !== (xx.games === Zx.B) ? px.push(`games is "${Zx.B}" exactly for the ${Zx.hb} set`) : 0 === xx.games.length && px.push("games must list at least one analytics id"), Number.isNaN(Date.parse(xx.launchedAt)) && px.push("launchedAt must be an ISO date"), Fx(xx.retiresAt) || px.push(bx), void 0 === xx.killsPerVictim || Number.isInteger(xx.killsPerVictim) && xx.killsPerVictim > 0 || px.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: Vb = null
-            } = bb;
-            null === Vb || Number.isInteger(Vb) && Vb > 0 || Lb.push("seedVersion must be a positive integer");
-            for (const Hb in bb.counters) {
-              (0, Yb.jb)(Hb) || Lb.push(`counter ${Hb} must match ${Yb.f} and not be a prototype key`);
+              seedVersion: Px = null
+            } = xx;
+            null === Px || Number.isInteger(Px) && Px > 0 || px.push("seedVersion must be a positive integer");
+            for (const Ux in xx.counters) {
+              (0, Zx.lb)(Ux) || px.push(`counter ${Ux} must match ${Zx.k} and not be a prototype key`);
               const {
-                kind: Vb = "sum",
-                mirrorsStat: Sb,
-                mirrorsMatch: rb,
-                maxPerMinute: fb,
-                counts: mb,
-                skipsCreative: Ab,
-                showsMaxPerMinute: Fb
-              } = bb.counters[Hb];
-              Ab && !Qb && Lb.push(`counter ${Hb}: only the ${Yb.db} set's counters skip creative (achievementsPlugin)`), "derived" !== Vb || Qb && Yb.C.includes(Hb) || Lb.push(`counter ${Hb}: only the ${Yb.db} set has derived counters, named ${Yb.C.join(", ")}`), void 0 === Sb || !Qb && "derived" !== Vb && 0 !== Sb.length || Lb.push(`counter ${Hb}: only a game set's stored counters mirror a stat`), void 0 === rb || !Qb && "sum" === Vb && "won" === rb === ("matchResults" === mb) || Lb.push(`counter ${Hb}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === fb ? Qb && "sum" === Vb : "sum" !== Vb || !(Number.isInteger(fb) && fb > 0)) && Lb.push(`counter ${Hb}: the ${Yb.db} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), Fb && void 0 === fb && Lb.push(`counter ${Hb}: only a counter with a maxPerMinute shows it`), void 0 !== mb && "sum" !== Vb && Lb.push(`counter ${Hb}: only a "sum" counter counts events`)
+                kind: Px = "sum",
+                mirrorsStat: bx,
+                mirrorsMatch: Fx,
+                maxPerMinute: fx,
+                counts: zx,
+                skipsCreative: kx,
+                showsMaxPerMinute: sx
+              } = xx.counters[Ux];
+              kx && !gx && px.push(`counter ${Ux}: only the ${Zx.hb} set's counters skip creative (achievementsPlugin)`), "derived" !== Px || gx && Zx.E.includes(Ux) || px.push(`counter ${Ux}: only the ${Zx.hb} set has derived counters, named ${Zx.E.join(", ")}`), void 0 === bx || !gx && "derived" !== Px && 0 !== bx.length || px.push(`counter ${Ux}: only a game set's stored counters mirror a stat`), void 0 === Fx || !gx && "sum" === Px && "won" === Fx === ("matchResults" === zx) || px.push(`counter ${Ux}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === fx ? gx && "sum" === Px : "sum" !== Px || !(Number.isInteger(fx) && fx > 0)) && px.push(`counter ${Ux}: the ${Zx.hb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), sx && void 0 === fx && px.push(`counter ${Ux}: only a counter with a maxPerMinute shows it`), void 0 !== zx && "sum" !== Px && px.push(`counter ${Ux}: only a "sum" counter counts events`)
             }
-            return Lb
-          }(bb),
-          Gb = null !== (Qb = bb.reward) && void 0 !== Qb ? Qb : null,
-          Tb = Gb && function(bb, Lb) {
-            return !Lb && Yb.u.includes(bb.currency) && Yb.e.every((Lb => {
-              var Qb;
-              return Vb(null === (Qb = bb.byDifficulty) || void 0 === Qb ? void 0 : Qb[Lb])
+            return px
+          }(xx),
+          Nx = null !== (gx = xx.reward) && void 0 !== gx ? gx : null,
+          lx = Nx && function(xx, px) {
+            return !px && Zx.x.includes(xx.currency) && Zx.g.every((px => {
+              var gx;
+              return Px(null === (gx = xx.byDifficulty) || void 0 === gx ? void 0 : gx[px])
             }))
-          }(Gb, bb.scope === Yb.db) ? Gb : null;
-        null !== Gb && null === Tb && Xb.push(`reward: only a game set pays one, in a known currency, an integer 1-${Yb.q} for each difficulty`);
-        const kb = rb(bb.retiresAt) ? bb.retiresAt : void 0,
-          ib = {};
-        for (const Yb in bb.achievements) {
-          const Lb = Hb(Yb, bb.achievements[Yb], wb, null !== Gb);
-          0 === Lb.length && (ib[Yb] = fb(bb.achievements[Yb], kb)), Xb.push(...Lb)
+          }(Nx, xx.scope === Zx.hb) ? Nx : null;
+        null !== Nx && null === lx && wx.push(`reward: only a game set pays one, in a known currency, an integer 1-${Zx.t} for each difficulty`);
+        const Ix = Fx(xx.retiresAt) ? xx.retiresAt : void 0,
+          cx = {};
+        for (const Zx in xx.achievements) {
+          const px = Ux(Zx, xx.achievements[Zx], ax, null !== Nx);
+          0 === px.length && (cx[Zx] = fx(xx.achievements[Zx], Ix)), wx.push(...px)
         }
-        if (Xb.length > 0) {
-          const Lb = `Invalid achievement set "${bb.scope}":\n${Xb.join("\n")}`;
-          0, console.error(Lb)
+        if (wx.length > 0) {
+          const px = `Invalid achievement set "${xx.scope}":\n${wx.join("\n")}`;
+          0, console.error(px)
         }
         return {
-          scope: bb.scope,
-          games: bb.games,
-          earnIn: null !== (mb = bb.earnIn) && void 0 !== mb ? mb : "publicLobbies",
-          seedVersion: null !== (Ab = bb.seedVersion) && void 0 !== Ab ? Ab : null,
-          killsPerVictim: null !== (Fb = bb.killsPerVictim) && void 0 !== Fb ? Fb : 3,
-          reward: Tb,
-          launchedAt: bb.launchedAt,
-          counters: wb,
-          achievements: ib
+          scope: xx.scope,
+          games: xx.games,
+          earnIn: null !== (zx = xx.earnIn) && void 0 !== zx ? zx : "publicLobbies",
+          seedVersion: null !== (kx = xx.seedVersion) && void 0 !== kx ? kx : null,
+          killsPerVictim: null !== (sx = xx.killsPerVictim) && void 0 !== sx ? sx : 3,
+          reward: lx,
+          launchedAt: xx.launchedAt,
+          counters: ax,
+          achievements: cx
         }
       }({
-        scope: Yb.db,
-        games: Yb.z,
+        scope: Zx.hb,
+        games: Zx.B,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -683,91 +683,91 @@ export const modules = {
           }
         }
       }),
-      Ab = [{
-        set: mb
+      kx = [{
+        set: zx
       }],
-      Fb = Ab.map((bb => {
+      sx = kx.map((xx => {
         let {
-          set: Lb
-        } = bb;
-        return Lb.scope
+          set: px
+        } = xx;
+        return px.scope
       }));
 
-    function wb(bb, Lb) {
-      var Qb;
-      let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const Vb = null === (Qb = Ab.find((Lb => Lb.set.scope === bb))) || void 0 === Qb ? void 0 : Qb.set;
-      return void 0 !== Vb && Object.hasOwn("achievement" === Yb ? Vb.achievements : Vb.counters, Lb)
+    function ax(xx, px) {
+      var gx;
+      let Zx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const Px = null === (gx = kx.find((px => px.set.scope === xx))) || void 0 === gx ? void 0 : gx.set;
+      return void 0 !== Px && Object.hasOwn("achievement" === Zx ? Px.achievements : Px.counters, px)
     }
   },
-  39660: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      g: () => Hb,
-      j: () => rb,
-      n: () => fb
+  39709: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => bx,
+      f: () => Ux,
+      g: () => Fx,
+      j: () => fx
     });
-    var Yb = Qb(39650);
-    const Vb = /^custom_[A-Za-z0-9_-]{21}$/;
+    var Zx = gx(39699);
+    const Px = /^custom_[A-Za-z0-9_-]{21}$/;
 
-    function Hb(bb, Lb) {
-      return `${bb}/${Lb}`
+    function Ux(xx, px) {
+      return `${xx}/${px}`
     }
-    const Sb = Hb(Yb.db, Yb.j);
+    const bx = Ux(Zx.hb, Zx.m);
 
-    function rb(bb) {
-      return Vb.test(bb)
+    function Fx(xx) {
+      return Px.test(xx)
     }
 
-    function fb(bb) {
-      const Lb = bb.indexOf("/"),
-        Qb = bb.slice(0, Lb),
-        Vb = bb.slice(Lb + 1);
-      return Lb > 0 && ((0, Yb.jb)(Qb) || rb(Qb)) && (0, Yb.jb)(Vb) ? {
-        scope: Qb,
-        name: Vb
+    function fx(xx) {
+      const px = xx.indexOf("/"),
+        gx = xx.slice(0, px),
+        Px = xx.slice(px + 1);
+      return px > 0 && ((0, Zx.lb)(gx) || Fx(gx)) && (0, Zx.lb)(Px) ? {
+        scope: gx,
+        name: Px
       } : null
     }
   },
-  39705: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Vb,
-      d: () => Gb,
-      g: () => Fb
+  39739: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Px,
+      h: () => Nx,
+      l: () => sx
     });
-    var Yb = Qb(36931);
-    const Vb = !1,
-      Hb = 12e3,
-      Sb = 101,
-      rb = Yb.d,
-      fb = (() => {
-        const bb = (Hb / 1e3) ** (1 / (Sb - 2)),
-          Lb = 1e3 / rb,
-          Qb = [0, 0];
-        for (let Yb = 2; Yb <= Sb; Yb++) Qb.push(Qb[Yb - 1] + Math.round(Lb * bb ** (Yb - 2)) * rb);
-        return Qb
+    var Zx = gx(37048);
+    const Px = !1,
+      Ux = 12e3,
+      bx = 101,
+      Fx = Zx.b,
+      fx = (() => {
+        const xx = (Ux / 1e3) ** (1 / (bx - 2)),
+          px = 1e3 / Fx,
+          gx = [0, 0];
+        for (let Zx = 2; Zx <= bx; Zx++) gx.push(gx[Zx - 1] + Math.round(px * xx ** (Zx - 2)) * Fx);
+        return gx
       })();
 
-    function mb(bb) {
-      return bb < Sb ? fb[bb + 1] - fb[bb] : Hb
+    function zx(xx) {
+      return xx < bx ? fx[xx + 1] - fx[xx] : Ux
     }
 
-    function Ab(bb) {
-      return bb <= Sb ? fb[Math.max(bb, 1)] : fb[Sb] + (bb - Sb) * Hb
+    function kx(xx) {
+      return xx <= bx ? fx[Math.max(xx, 1)] : fx[bx] + (xx - bx) * Ux
     }
 
-    function Fb(bb) {
-      let Lb;
-      if (bb >= fb[Sb]) Lb = Sb + Math.floor((bb - fb[Sb]) / Hb);
+    function sx(xx) {
+      let px;
+      if (xx >= fx[bx]) px = bx + Math.floor((xx - fx[bx]) / Ux);
       else
-        for (Lb = 1; fb[Lb + 1] <= bb;) Lb++;
+        for (px = 1; fx[px + 1] <= xx;) px++;
       return {
-        level: Lb,
-        xpIntoLevel: bb - Ab(Lb),
-        xpForNextLevel: mb(Lb)
+        level: px,
+        xpIntoLevel: xx - kx(px),
+        xpForNextLevel: zx(px)
       }
     }
-    const wb = [
+    const ax = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -777,7 +777,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      Xb = {
+      wx = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -788,293 +788,293 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function Gb(bb) {
-      return Xb[function(bb) {
-        var Lb;
-        return (null !== (Lb = wb.findLast((Lb => {
-          let [, Qb] = Lb;
-          return bb >= Qb
-        }))) && void 0 !== Lb ? Lb : wb[0])[0]
-      }(bb)]
+    function Nx(xx) {
+      return wx[function(xx) {
+        var px;
+        return (null !== (px = ax.findLast((px => {
+          let [, gx] = px;
+          return xx >= gx
+        }))) && void 0 !== px ? px : ax[0])[0]
+      }(xx)]
     }
   },
-  39673: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => fb,
-      f: () => rb,
-      i: () => wb,
-      l: () => mb,
-      o: () => Xb
+  39726: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => fx,
+      f: () => Fx,
+      i: () => ax,
+      j: () => zx,
+      m: () => wx
     });
-    var Yb = Qb(134),
-      Vb = Qb(39660),
-      Hb = Qb(39650),
-      Sb = Qb(39681);
-    const rb = 3,
-      fb = 64,
-      mb = 20,
-      Ab = 64,
-      Fb = 1;
+    var Zx = gx(142),
+      Px = gx(39709),
+      Ux = gx(39699),
+      bx = gx(39733);
+    const Fx = 3,
+      fx = 64,
+      zx = 20,
+      kx = 64,
+      sx = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function wb() {
+    function ax() {
       return {
-        unlocks: (0, Yb.j)(),
-        claims: (0, Yb.j)(),
-        counters: (0, Yb.j)(),
+        unlocks: (0, Zx.h)(),
+        claims: (0, Zx.h)(),
+        counters: (0, Zx.h)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, Yb.j)(),
-        companions: (0, Yb.j)(),
+        seeds: (0, Zx.h)(),
+        companions: (0, Zx.h)(),
         announcedOutOfGame: [],
-        schema: Fb,
-        unknownFields: (0, Yb.j)()
+        schema: sx,
+        unknownFields: (0, Zx.h)()
       }
     }
 
-    function Xb(bb) {
-      const Lb = new Set(bb.filter((bb => {
-          var Lb;
-          return "string" === typeof bb && (null === (Lb = (0, Vb.n)(bb)) || void 0 === Lb ? void 0 : Lb.scope) === Hb.db
+    function wx(xx) {
+      const px = new Set(xx.filter((xx => {
+          var px;
+          return "string" === typeof xx && (null === (px = (0, Px.j)(xx)) || void 0 === px ? void 0 : px.scope) === Ux.hb
         }))),
-        Qb = Sb.b.filter((bb => Lb.has(bb)));
-      return [...new Set([...Qb, ...Lb])].slice(0, Ab)
+        gx = bx.d.filter((xx => px.has(xx)));
+      return [...new Set([...gx, ...px])].slice(0, kx)
     }
   },
-  39652: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      e: () => rb
+  39707: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx,
+      f: () => Fx
     });
-    var Yb = Qb(39660),
-      Vb = Qb(39650),
-      Hb = Qb(39667);
-    class Sb {
-      constructor(bb) {
-        this.sets = bb, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const Lb = bb.filter((bb => bb.games === Vb.z));
-        if (1 !== Lb.length) throw new Error(`Expected one global achievement set, got ${Lb.length}`);
-        this.globalSet = Lb[0];
-        for (const Qb of bb) this.add(Qb);
-        for (const Qb of this.setsByGame.values()) Qb.sort(((bb, Lb) => bb.games.length - Lb.games.length))
+    var Zx = gx(39709),
+      Px = gx(39699),
+      Ux = gx(39716);
+    class bx {
+      constructor(xx) {
+        this.sets = xx, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const px = xx.filter((xx => xx.games === Px.B));
+        if (1 !== px.length) throw new Error(`Expected one global achievement set, got ${px.length}`);
+        this.globalSet = px[0];
+        for (const gx of xx) this.add(gx);
+        for (const gx of this.setsByGame.values()) gx.sort(((xx, px) => xx.games.length - px.games.length))
       }
-      add(bb) {
-        if (this.setByScope.has(bb.scope) || (0, Yb.j)(bb.scope)) throw new Error(`Achievement set scope ${bb.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(bb.scope, bb), bb.games !== Vb.z)
-          for (const Qb of bb.games) {
-            var Lb;
-            const Yb = null !== (Lb = this.setsByGame.get(Qb)) && void 0 !== Lb ? Lb : [];
-            Yb.push(bb), this.setsByGame.set(Qb, Yb)
+      add(xx) {
+        if (this.setByScope.has(xx.scope) || (0, Zx.g)(xx.scope)) throw new Error(`Achievement set scope ${xx.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(xx.scope, xx), xx.games !== Px.B)
+          for (const gx of xx.games) {
+            var px;
+            const Zx = null !== (px = this.setsByGame.get(gx)) && void 0 !== px ? px : [];
+            Zx.push(xx), this.setsByGame.set(gx, Zx)
           }
       }
-      getAchievementSet(bb) {
-        var Lb;
-        return null !== (Lb = this.setByScope.get(bb)) && void 0 !== Lb ? Lb : null
+      getAchievementSet(xx) {
+        var px;
+        return null !== (px = this.setByScope.get(xx)) && void 0 !== px ? px : null
       }
-      getAchievementSetsForGame(bb) {
-        var Lb;
-        return null !== (Lb = this.setsByGame.get(bb)) && void 0 !== Lb ? Lb : []
+      getAchievementSetsForGame(xx) {
+        var px;
+        return null !== (px = this.setsByGame.get(xx)) && void 0 !== px ? px : []
       }
-      getModeKey(bb) {
-        var Lb, Qb;
-        return null !== (Lb = null === (Qb = this.getAchievementSetsForGame(bb)[0]) || void 0 === Qb ? void 0 : Qb.scope) && void 0 !== Lb ? Lb : bb
+      getModeKey(xx) {
+        var px, gx;
+        return null !== (px = null === (gx = this.getAchievementSetsForGame(xx)[0]) || void 0 === gx ? void 0 : gx.scope) && void 0 !== px ? px : xx
       }
-      getDefinition(bb) {
-        const Lb = (0, Yb.n)(bb),
-          Qb = Lb && this.getAchievementSet(Lb.scope);
-        return Qb && Object.hasOwn(Qb.achievements, Lb.name) ? Qb.achievements[Lb.name] : null
+      getDefinition(xx) {
+        const px = (0, Zx.j)(xx),
+          gx = px && this.getAchievementSet(px.scope);
+        return gx && Object.hasOwn(gx.achievements, px.name) ? gx.achievements[px.name] : null
       }
-      getReward(bb) {
-        const Lb = (0, Yb.n)(bb),
-          Qb = Lb && this.getAchievementSet(Lb.scope);
-        return Qb ? (0, Vb.S)(Qb, Lb.name) : null
+      getReward(xx) {
+        const px = (0, Zx.j)(xx),
+          gx = px && this.getAchievementSet(px.scope);
+        return gx ? (0, Px.Z)(gx, px.name) : null
       }
-      isClaimableIn(bb, Lb) {
-        var Qb;
-        if (null === this.getReward(bb)) return !0;
-        const Vb = null === (Qb = (0, Yb.n)(bb)) || void 0 === Qb ? void 0 : Qb.scope;
-        return void 0 !== Vb && Lb.includes(Vb)
+      isClaimableIn(xx, px) {
+        var gx;
+        if (null === this.getReward(xx)) return !0;
+        const Px = null === (gx = (0, Zx.j)(xx)) || void 0 === gx ? void 0 : gx.scope;
+        return void 0 !== Px && px.includes(Px)
       }
-      getKnownKeys(bb) {
-        return bb.filter((bb => null !== this.getDefinition(bb)))
+      getKnownKeys(xx) {
+        return xx.filter((xx => null !== this.getDefinition(xx)))
       }
     }
-    const rb = new Sb(Hb.c.map((bb => {
+    const Fx = new bx(Ux.d.map((xx => {
       let {
-        set: Lb
-      } = bb;
-      return Lb
-    })).sort(((bb, Lb) => Number(Lb.games === Vb.z) - Number(bb.games === Vb.z) || (bb.scope < Lb.scope ? -1 : bb.scope > Lb.scope ? 1 : 0))))
+        set: px
+      } = xx;
+      return px
+    })).sort(((xx, px) => Number(px.games === Px.B) - Number(xx.games === Px.B) || (xx.scope < px.scope ? -1 : xx.scope > px.scope ? 1 : 0))))
   },
-  39650: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      C: () => kb,
-      E: () => xb,
-      F: () => jb,
-      J: () => Ib,
-      K: () => pb,
-      N: () => Bb,
-      P: () => gb,
-      R: () => Jb,
-      S: () => ob,
-      U: () => hb,
-      W: () => tb,
-      _: () => Mb,
-      ab: () => Ob,
-      c: () => mb,
-      db: () => Fb,
-      e: () => Vb,
-      f: () => ib,
-      hb: () => Eb,
-      j: () => wb,
-      jb: () => ab,
-      kb: () => Kb,
-      lb: () => eb,
-      m: () => Tb,
-      n: () => zb,
-      q: () => fb,
-      u: () => rb,
-      w: () => Sb,
-      z: () => Ab
+  39699: (xx, px, gx) => {
+    gx.d(px, {
+      B: () => kx,
+      E: () => Ix,
+      G: () => hx,
+      K: () => yx,
+      M: () => Dx,
+      Q: () => Bx,
+      S: () => Kx,
+      U: () => Lx,
+      Y: () => Tx,
+      Z: () => Xx,
+      _: () => Wx,
+      bb: () => tx,
+      d: () => zx,
+      db: () => ex,
+      fb: () => Qx,
+      g: () => Px,
+      hb: () => sx,
+      k: () => cx,
+      kb: () => Jx,
+      lb: () => vx,
+      m: () => ax,
+      n: () => lx,
+      ob: () => Hx,
+      p: () => nx,
+      pb: () => Cx,
+      t: () => fx,
+      x: () => Fx,
+      y: () => bx
     });
-    var Yb = Qb(134);
-    const Vb = ["easy", "medium", "hard"],
-      Hb = {
+    var Zx = gx(142);
+    const Px = ["easy", "medium", "hard"],
+      Ux = {
         easy: 100,
         medium: 250,
         hard: 500
       },
-      Sb = 5e3,
-      rb = ["coins", "diamonds"],
-      fb = 1e3,
-      mb = ["general", "combat", "building", "exploration", "social", "mastery"],
-      Ab = "*",
-      Fb = "account",
-      wb = "play_minutes",
-      Xb = "games_played",
-      Gb = "modes_played",
-      Tb = 2,
-      kb = [Gb, "achievements_unlocked", "achievement_xp", "games_mastered"],
-      ib = /^[a-z0-9_]{1,32}$/;
+      bx = 5e3,
+      Fx = ["coins", "diamonds"],
+      fx = 1e3,
+      zx = ["general", "combat", "building", "exploration", "social", "mastery"],
+      kx = "*",
+      sx = "account",
+      ax = "play_minutes",
+      wx = "games_played",
+      Nx = "modes_played",
+      lx = 2,
+      Ix = [Nx, "achievements_unlocked", "achievement_xp", "games_mastered"],
+      cx = /^[a-z0-9_]{1,32}$/;
 
-    function ab(bb) {
-      return ib.test(bb) && !(0, Yb.f)(bb)
+    function vx(xx) {
+      return cx.test(xx) && !(0, Zx.f)(xx)
     }
-    const lb = 32,
-      Nb = 80,
-      sb = 60,
-      xb = 1,
-      zb = 1e6;
+    const dx = 32,
+      Yx = 80,
+      qx = 60,
+      hx = 1,
+      nx = 1e6;
 
-    function Pb(bb) {
-      return !0 === bb.publicOnly || "matchResults" === bb.counts || void 0 !== bb.mirrorsMatch
-    }
-
-    function gb(bb, Lb) {
-      var Qb;
-      const Yb = null === (Qb = Lb.progress) || void 0 === Qb ? void 0 : Qb.counter,
-        Vb = void 0 !== Yb && Object.hasOwn(bb.counters, Yb) ? bb.counters[Yb] : void 0;
-      return (bb.games === Ab || "anyLobby" === bb.earnIn) && void 0 !== Vb && Pb(Vb) ? Vb.skipsCreative ? "publicGamesNotCreative" : "publicGames" : null
+    function ox(xx) {
+      return !0 === xx.publicOnly || "matchResults" === xx.counts || void 0 !== xx.mirrorsMatch
     }
 
-    function Jb(bb, Lb) {
-      var Qb, Yb;
-      const Vb = null === (Qb = Lb.progress) || void 0 === Qb ? void 0 : Qb.counter,
-        Hb = void 0 !== Vb && Object.hasOwn(bb.counters, Vb) ? bb.counters[Vb] : void 0;
-      return null !== Hb && void 0 !== Hb && Hb.showsMaxPerMinute && null !== (Yb = Hb.maxPerMinute) && void 0 !== Yb ? Yb : null
+    function Lx(xx, px) {
+      var gx;
+      const Zx = null === (gx = px.progress) || void 0 === gx ? void 0 : gx.counter,
+        Px = void 0 !== Zx && Object.hasOwn(xx.counters, Zx) ? xx.counters[Zx] : void 0;
+      return (xx.games === kx || "anyLobby" === xx.earnIn) && void 0 !== Px && ox(Px) ? Px.skipsCreative ? "publicGamesNotCreative" : "publicGames" : null
     }
 
-    function eb(bb) {
-      const Lb = [];
-      return (0 === bb.title.trim().length || bb.title.length > lb) && Lb.push(`title must be 1-${lb} characters`), (0 === bb.description.trim().length || bb.description.length > Nb) && Lb.push(`description must be 1-${Nb} characters`), void 0 !== bb.hint && (0 === bb.hint.trim().length || bb.hint.length > sb) && Lb.push(`hint must be 1-${sb} characters`), void 0 === bb.hint || bb.secret || Lb.push("only secret achievements have hints"), Lb
+    function Tx(xx, px) {
+      var gx, Zx;
+      const Px = null === (gx = px.progress) || void 0 === gx ? void 0 : gx.counter,
+        Ux = void 0 !== Px && Object.hasOwn(xx.counters, Px) ? xx.counters[Px] : void 0;
+      return null !== Ux && void 0 !== Ux && Ux.showsMaxPerMinute && null !== (Zx = Ux.maxPerMinute) && void 0 !== Zx ? Zx : null
     }
 
-    function Kb(bb, Lb) {
-      return Number.isInteger(bb) && bb >= Lb && bb <= zb
+    function Cx(xx) {
+      const px = [];
+      return (0 === xx.title.trim().length || xx.title.length > dx) && px.push(`title must be 1-${dx} characters`), (0 === xx.description.trim().length || xx.description.length > Yx) && px.push(`description must be 1-${Yx} characters`), void 0 !== xx.hint && (0 === xx.hint.trim().length || xx.hint.length > qx) && px.push(`hint must be 1-${qx} characters`), void 0 === xx.hint || xx.secret || px.push("only secret achievements have hints"), px
     }
 
-    function pb(bb) {
-      var Lb;
-      return null !== (Lb = bb.difficulty) && void 0 !== Lb ? Lb : "easy"
+    function Hx(xx, px) {
+      return Number.isInteger(xx) && xx >= px && xx <= nx
     }
 
-    function Mb(bb) {
-      var Lb;
-      return null !== (Lb = bb.xp) && void 0 !== Lb ? Lb : Hb[pb(bb)]
+    function Bx(xx) {
+      var px;
+      return null !== (px = xx.difficulty) && void 0 !== px ? px : "easy"
     }
 
-    function ob(bb, Lb) {
-      var Qb;
-      if (!bb.reward || !Object.hasOwn(bb.achievements, Lb)) return null;
-      const Yb = bb.achievements[Lb];
+    function ex(xx) {
+      var px;
+      return null !== (px = xx.xp) && void 0 !== px ? px : Ux[Bx(xx)]
+    }
+
+    function Xx(xx, px) {
+      var gx;
+      if (!xx.reward || !Object.hasOwn(xx.achievements, px)) return null;
+      const Zx = xx.achievements[px];
       return {
-        currency: bb.reward.currency,
-        amount: null !== (Qb = Yb.reward) && void 0 !== Qb ? Qb : bb.reward.byDifficulty[pb(Yb)]
+        currency: xx.reward.currency,
+        amount: null !== (gx = Zx.reward) && void 0 !== gx ? gx : xx.reward.byDifficulty[Bx(Zx)]
       }
     }
 
-    function jb(bb, Lb) {
-      var Qb;
-      return null !== (Qb = bb.counters[Lb].kind) && void 0 !== Qb ? Qb : "sum"
+    function yx(xx, px) {
+      var gx;
+      return null !== (gx = xx.counters[px].kind) && void 0 !== gx ? gx : "sum"
     }
 
-    function Ib(bb, Lb) {
-      var Qb;
-      const Yb = null === (Qb = bb.achievements[Lb].progress) || void 0 === Qb ? void 0 : Qb.counter;
-      if (bb.scope !== Fb) {
-        return "publicLobbies" === bb.earnIn || void 0 !== Yb && Pb(bb.counters[Yb]) ? "publicLobbies" : "anyLobby"
+    function Dx(xx, px) {
+      var gx;
+      const Zx = null === (gx = xx.achievements[px].progress) || void 0 === gx ? void 0 : gx.counter;
+      if (xx.scope !== sx) {
+        return "publicLobbies" === xx.earnIn || void 0 !== Zx && ox(xx.counters[Zx]) ? "publicLobbies" : "anyLobby"
       }
-      if (void 0 === Yb) return null;
-      if (Yb === wb) return "everywhere";
-      if (Yb === Gb) return "publicGameVisits";
-      if (Yb === Xb) return "publicGamesPlayed";
-      const Vb = bb.counters[Yb];
-      return Pb(Vb) || "publicLobbies" === bb.earnIn && "derived" !== Vb.kind ? !0 === Vb.skipsCreative ? "publicNonCreativeGames" : "publicGames" : null
+      if (void 0 === Zx) return null;
+      if (Zx === ax) return "everywhere";
+      if (Zx === Nx) return "publicGameVisits";
+      if (Zx === wx) return "publicGamesPlayed";
+      const Px = xx.counters[Zx];
+      return ox(Px) || "publicLobbies" === xx.earnIn && "derived" !== Px.kind ? !0 === Px.skipsCreative ? "publicNonCreativeGames" : "publicGames" : null
     }
 
-    function Eb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      return !0 === bb.retired || void 0 !== bb.retiresAt && Lb >= Date.parse(bb.retiresAt)
+    function Jx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      return !0 === xx.retired || void 0 !== xx.retiresAt && px >= Date.parse(xx.retiresAt)
     }
 
-    function Ob(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      return Object.keys(bb.achievements).filter((Qb => !Eb(bb.achievements[Qb], Lb)))
+    function Qx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      return Object.keys(xx.achievements).filter((gx => !Jx(xx.achievements[gx], px)))
     }
 
-    function Bb(bb, Lb) {
-      return Object.keys(bb.achievements).filter((Qb => {
-        var Yb;
-        return (null === (Yb = bb.achievements[Qb].progress) || void 0 === Yb ? void 0 : Yb.counter) === Lb
-      })).sort(((Lb, Qb) => bb.achievements[Lb].progress.target - bb.achievements[Qb].progress.target))
+    function Kx(xx, px) {
+      return Object.keys(xx.achievements).filter((gx => {
+        var Zx;
+        return (null === (Zx = xx.achievements[gx].progress) || void 0 === Zx ? void 0 : Zx.counter) === px
+      })).sort(((px, gx) => xx.achievements[px].progress.target - xx.achievements[gx].progress.target))
     }
 
-    function hb(bb, Lb) {
-      return Bb(bb, Lb).filter((Lb => !Eb(bb.achievements[Lb])))
+    function Wx(xx, px) {
+      return Kx(xx, px).filter((px => !Jx(xx.achievements[px])))
     }
 
-    function tb(bb) {
-      const Lb = [];
-      for (const Qb in bb.counters) {
-        const Yb = hb(bb, Qb);
-        Yb.length >= 2 && Lb.push({
-          counter: Qb,
-          ids: Yb
+    function tx(xx) {
+      const px = [];
+      for (const gx in xx.counters) {
+        const Zx = Wx(xx, gx);
+        Zx.length >= 2 && px.push({
+          counter: gx,
+          ids: Zx
         })
       }
-      return Lb
+      return px
     }
   },
-  39681: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Hb
+  39733: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Ux
     });
-    var Yb = Qb(39660),
-      Vb = Qb(39650);
-    const Hb = ["create_party", "add_friend", "publish_game", "own_world", "youtube_visit", "discord_visit"].map((bb => (0, Yb.g)(Vb.db, bb)))
+    var Zx = gx(39709),
+      Px = gx(39699);
+    const Ux = ["create_party", "add_friend", "publish_game", "own_world", "youtube_visit", "discord_visit"].map((xx => (0, Zx.f)(Px.hb, xx)))
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

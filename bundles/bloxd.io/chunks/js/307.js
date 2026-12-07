@@ -1,113 +1,113 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  44956: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Sb,
-      h: () => Hb
+  44902: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx,
+      g: () => Ux
     });
-    var Yb = Qb(2737),
-      Vb = Qb(760);
+    var Zx = gx(2751),
+      Px = gx(775);
 
-    function Hb(bb, Lb) {
-      return null !== bb.gameSource && (0, Yb.n)(Lb, bb.gameSource)
+    function Ux(xx, px) {
+      return null !== xx.gameSource && (0, Zx.n)(px, xx.gameSource)
     }
 
-    function Sb(bb, Lb) {
-      if (null === bb.gameSource || "" === bb.gameSource || null === Lb) return !0;
-      const Qb = (0, Vb.l)(Lb) ? (0, Vb.s)(Lb) : null;
-      return null !== Qb && Hb(bb, Qb)
+    function bx(xx, px) {
+      if (null === xx.gameSource || "" === xx.gameSource || null === px) return !0;
+      const gx = (0, Px.l)(px) ? (0, Px.r)(px) : null;
+      return null !== gx && Ux(xx, gx)
     }
   },
-  44935: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => rb
+  44884: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx
     });
-    var Yb = Qb(734),
-      Vb = Qb(44938),
-      Hb = Qb(39557);
-    async function Sb(bb) {
-      const Lb = await (0, Vb.h)({
-        Helmet: Qb(41555),
-        Chestplate: Qb(41560),
-        Gauntlets: Qb(41576),
-        Leggings: Qb(41563),
-        Boots: Qb(41568)
-      } [Yb.b[bb]]);
+    var Zx = gx(742),
+      Px = gx(44886),
+      Ux = gx(39619);
+    async function bx(xx) {
+      const px = await (0, Px.m)({
+        Helmet: gx(41589),
+        Chestplate: gx(41598),
+        Gauntlets: gx(41613),
+        Leggings: gx(41600),
+        Boots: gx(41606)
+      } [Zx.d[xx]]);
       try {
-        return (0, Hb.q)(Lb)
+        return (0, Ux.r)(px)
       } finally {
-        Lb.close()
+        px.close()
       }
     }
-    const rb = new class {
+    const Fx = new class {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb,
-          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vb.k;
-        this.decode = bb, this.register = Lb, this.decoded = new Map
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bx,
+          px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Px.r;
+        this.decode = xx, this.register = px, this.decoded = new Map
       }
       warm() {
-        for (let bb = 0; bb < Yb.b.length; bb++) this.part(bb).catch((Lb => {
-          console.warn(`The grayscale armour ${Yb.b[bb]} image didn't decode ahead of use`, Lb)
+        for (let xx = 0; xx < Zx.d.length; xx++) this.part(xx).catch((px => {
+          console.warn(`The grayscale armour ${Zx.d[xx]} image didn't decode ahead of use`, px)
         }))
       }
-      async load(bb, Lb) {
+      async load(xx, px) {
         const {
-          width: Qb,
-          height: Hb,
-          pixels: Sb
-        } = await this.part(bb), rb = new ImageData(function(bb, Lb) {
-          const Qb = new Uint8ClampedArray(bb.length);
-          for (let Yb = 0; Yb < bb.length; Yb += 4) Qb[Yb] = Math.round(bb[Yb] * Lb[0] / 255), Qb[Yb + 1] = Math.round(bb[Yb + 1] * Lb[1] / 255), Qb[Yb + 2] = Math.round(bb[Yb + 2] * Lb[2] / 255), Qb[Yb + 3] = bb[Yb + 3];
-          return Qb
-        }(Sb, function(bb) {
-          return [bb >>> 16 & 255, bb >>> 8 & 255, 255 & bb]
-        }(Lb)), Qb, Hb);
-        let fb;
+          width: gx,
+          height: Ux,
+          pixels: bx
+        } = await this.part(xx), Fx = new ImageData(function(xx, px) {
+          const gx = new Uint8ClampedArray(xx.length);
+          for (let Zx = 0; Zx < xx.length; Zx += 4) gx[Zx] = Math.round(xx[Zx] * px[0] / 255), gx[Zx + 1] = Math.round(xx[Zx + 1] * px[1] / 255), gx[Zx + 2] = Math.round(xx[Zx + 2] * px[2] / 255), gx[Zx + 3] = xx[Zx + 3];
+          return gx
+        }(bx, function(xx) {
+          return [xx >>> 16 & 255, xx >>> 8 & 255, 255 & xx]
+        }(px)), gx, Ux);
+        let fx;
         try {
-          fb = await createImageBitmap(rb, {
+          fx = await createImageBitmap(Fx, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (mb) {
-          throw new Vb.d("decode", `grayscale armour ${Yb.b[bb]}`, {
-            cause: mb
+        } catch (zx) {
+          throw new Px.e("decode", `grayscale armour ${Zx.d[xx]}`, {
+            cause: zx
           })
         }
         return {
-          id: this.register(fb),
-          width: Qb,
-          height: Hb
+          id: this.register(fx),
+          width: gx,
+          height: Ux
         }
       }
-      part(bb) {
-        const Lb = this.decoded.get(bb);
-        if (void 0 !== Lb) return Lb;
-        const Qb = this.decode(bb).catch((Lb => {
-          throw this.decoded.delete(bb), Lb instanceof Vb.d ? Lb : new Vb.d("decode", `grayscale armour ${Yb.b[bb]}`, {
-            cause: Lb
+      part(xx) {
+        const px = this.decoded.get(xx);
+        if (void 0 !== px) return px;
+        const gx = this.decode(xx).catch((px => {
+          throw this.decoded.delete(xx), px instanceof Px.e ? px : new Px.e("decode", `grayscale armour ${Zx.d[xx]}`, {
+            cause: px
           })
         }));
-        return this.decoded.set(bb, Qb), Qb
+        return this.decoded.set(xx, gx), gx
       }
     }
   },
-  44931: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Sb,
-      f: () => kb,
-      i: () => Ab,
-      j: () => Fb,
-      l: () => Tb
+  44875: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => bx,
+      e: () => Ix,
+      i: () => kx,
+      l: () => sx,
+      n: () => lx
     });
-    var Yb = Qb(39543),
-      Vb = Qb(44935),
-      Hb = Qb(44938);
-    const Sb = 396,
-      rb = 1,
-      fb = 2,
-      mb = 3,
-      Ab = {
+    var Zx = gx(39609),
+      Px = gx(44884),
+      Ux = gx(44886);
+    const bx = 396,
+      Fx = 1,
+      fx = 2,
+      zx = 3,
+      kx = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -118,39 +118,39 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      Fb = {
+      sx = {
         File: 0,
         Item: 1
       },
-      wb = 0,
-      Xb = 1,
-      Gb = 2;
+      ax = 0,
+      wx = 1,
+      Nx = 2;
 
-    function Tb(bb) {
-      const Lb = (0, Yb.k)();
-      Lb.catch((() => {}));
-      let Vb = null;
+    function lx(xx) {
+      const px = (0, Zx.q)();
+      px.catch((() => {}));
+      let Px = null;
       return {
-        glbUrl: bb,
-        lifeformAtlasUrl: async bb => (await Lb).lifeformAtlasUrl(bb),
-        armourAtlasUrl: async () => (await Qb.e(262).then((() => Qb(37066)))).armourAtlasUrl,
-        capeUrl: async bb => (await Lb).capeUrl(bb),
-        attachmentImageUrl: async bb => (await Lb).attachmentImageUrl(bb),
-        blockImageUrl: async bb => (await Lb).blockImageUrl(bb),
-        groupAtlasUrl: async bb => (await Lb).groupAtlasUrl(bb),
-        particleTextureUrl: async bb => (await Lb).particleTextureUrl(bb),
-        particleItemUrl: async bb => (Vb ??= Qb.e(49).then((() => Qb(58273))).catch((bb => {
-          throw Vb = null, bb
-        })), (await Vb).particleItemUrl(bb))
+        glbUrl: xx,
+        lifeformAtlasUrl: async xx => (await px).lifeformAtlasUrl(xx),
+        armourAtlasUrl: async () => (await gx.e(262).then((() => gx(37166)))).armourAtlasUrl,
+        capeUrl: async xx => (await px).capeUrl(xx),
+        attachmentImageUrl: async xx => (await px).attachmentImageUrl(xx),
+        blockImageUrl: async xx => (await px).blockImageUrl(xx),
+        groupAtlasUrl: async xx => (await px).groupAtlasUrl(xx),
+        particleTextureUrl: async xx => (await px).particleTextureUrl(xx),
+        particleItemUrl: async xx => (Px ??= gx.e(49).then((() => gx(58086))).catch((xx => {
+          throw Px = null, xx
+        })), (await Px).particleItemUrl(xx))
       }
     }
-    class kb {
-      constructor(bb, Lb) {
-        var Qb, Sb, rb, fb;
-        let mb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = bb, this.onFailure = Lb, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.lG = !1, this.load = null !== (Qb = mb.load) && void 0 !== Qb ? Qb : (bb, Lb, Qb) => (0, Hb.i)(this, bb, mb.fetchImage, Lb, Qb), this.release = null !== (Sb = mb.release) && void 0 !== Sb ? Sb : bb => {
-          (0, Hb.n)(this, bb)
-        }, this.fetchFile = null !== (rb = mb.fetchFile) && void 0 !== rb ? rb : bb => (0, Yb.f)(bb), this.greyscaleArmour = null !== (fb = mb.greyscaleArmour) && void 0 !== fb ? fb : Vb.e
+    class Ix {
+      constructor(xx, px) {
+        var gx, bx, Fx, fx;
+        let zx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = xx, this.onFailure = px, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.DN = !1, this.load = null !== (gx = zx.load) && void 0 !== gx ? gx : (xx, px, gx) => (0, Ux.n)(this, xx, zx.fetchImage, px, gx), this.release = null !== (bx = zx.release) && void 0 !== bx ? bx : xx => {
+          (0, Ux.v)(this, xx)
+        }, this.fetchFile = null !== (Fx = zx.fetchFile) && void 0 !== Fx ? Fx : xx => (0, Zx.i)(xx), this.greyscaleArmour = null !== (fx = zx.greyscaleArmour) && void 0 !== fx ? fx : Px.d
       }
       get waiting() {
         return this.ready.length
@@ -158,735 +158,735 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(bb, Lb) {
-        this.glbWrittenImages.set(bb, zb(Lb))
+      glbWritten(xx, px) {
+        this.glbWrittenImages.set(xx, nx(px))
       }
-      glbTaken(bb, Lb) {
-        const Qb = this.glbWrittenImages.get(bb);
-        this.glbWrittenImages.delete(bb), Lb && this.setGlbImages(bb, void 0 !== Qb && Qb.length > 0 ? Qb : void 0)
+      glbTaken(xx, px) {
+        const gx = this.glbWrittenImages.get(xx);
+        this.glbWrittenImages.delete(xx), px && this.setGlbImages(xx, void 0 !== gx && gx.length > 0 ? gx : void 0)
       }
-      setGlbImages(bb, Lb) {
-        var Qb;
-        this.glbTakenCount.set(bb, (null !== (Qb = this.glbTakenCount.get(bb)) && void 0 !== Qb ? Qb : 0) + 1), void 0 === Lb ? this.glbImages.delete(bb) : this.glbImages.set(bb, Lb);
-        const Yb = [];
+      setGlbImages(xx, px) {
+        var gx;
+        this.glbTakenCount.set(xx, (null !== (gx = this.glbTakenCount.get(xx)) && void 0 !== gx ? gx : 0) + 1), void 0 === px ? this.glbImages.delete(xx) : this.glbImages.set(xx, px);
+        const Zx = [];
         for (const {
-            key: Vb
+            key: Px
           }
-          of this.loading.values()) Vb.kind === Ab.Glb && Vb.word === bb && Yb.push(Vb);
-        for (let Vb = this.ready.length - 1; Vb >= 0; Vb--) {
+          of this.loading.values()) Px.kind === kx.Glb && Px.word === xx && Zx.push(Px);
+        for (let Px = this.ready.length - 1; Px >= 0; Px--) {
           const {
-            key: Lb,
-            id: Qb
-          } = this.ready[Vb];
-          Lb.kind === Ab.Glb && Lb.word === bb && (this.ready.splice(Vb, 1), null !== Qb && (this.answered.delete(Qb), this.release(Qb)), Yb.push(Lb))
+            key: px,
+            id: gx
+          } = this.ready[Px];
+          px.kind === kx.Glb && px.word === xx && (this.ready.splice(Px, 1), null !== gx && (this.answered.delete(gx), this.release(gx)), Zx.push(px))
         }
-        this.loadAgain(Yb)
+        this.loadAgain(Zx)
       }
-      onEvent(bb) {
-        if (this.lG) return;
-        const Lb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
-        for (let Qb = 0; Qb + 8 <= bb.byteLength; Qb += 8) {
-          const bb = Lb.getUint8(Qb),
-            Yb = Lb.getUint32(Qb + 4, !0);
-          if (bb === mb) {
-            this.answered.delete(Yb), this.release(Yb);
+      onEvent(xx) {
+        if (this.DN) return;
+        const px = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
+        for (let gx = 0; gx + 8 <= xx.byteLength; gx += 8) {
+          const xx = px.getUint8(gx),
+            Zx = px.getUint32(gx + 4, !0);
+          if (xx === zx) {
+            this.answered.delete(Zx), this.release(Zx);
             continue
           }
-          const Vb = {
-            kind: Lb.getUint8(Qb + 1),
-            index: Lb.getUint8(Qb + 2),
-            word: Yb
+          const Px = {
+            kind: px.getUint8(gx + 1),
+            index: px.getUint8(gx + 2),
+            word: Zx
           };
-          bb === rb ? this.want(Vb) : bb === fb && this.loading.delete(ib(Vb))
+          xx === Fx ? this.want(Px) : xx === fx && this.loading.delete(cx(Px))
         }
       }
-      reload(bb, Lb) {
-        const Qb = Qb => bb.includes(Qb.kind) && (void 0 === Lb || Lb(Qb)),
-          Yb = new Map;
-        for (const Vb of this.answered.values()) Qb(Vb) && Yb.set(ib(Vb), Vb);
-        for (const [Vb, {
-            key: Hb
-          }] of this.loading) Qb(Hb) && Yb.set(Vb, Hb);
-        this.loadAgain(Yb.values())
+      reload(xx, px) {
+        const gx = gx => xx.includes(gx.kind) && (void 0 === px || px(gx)),
+          Zx = new Map;
+        for (const Px of this.answered.values()) gx(Px) && Zx.set(cx(Px), Px);
+        for (const [Px, {
+            key: Ux
+          }] of this.loading) gx(Ux) && Zx.set(Px, Ux);
+        this.loadAgain(Zx.values())
       }
-      loadAgain(bb) {
-        for (const Lb of bb) this.loading.delete(ib(Lb)), this.want(Lb)
+      loadAgain(xx) {
+        for (const px of xx) this.loading.delete(cx(px)), this.want(px)
       }
-      drain(bb) {
-        if (null !== bb)
+      drain(xx) {
+        if (null !== xx)
           for (; this.ready.length > 0;) {
-            if (!bb(Sb, 0, this.ready[0].record)) return;
+            if (!xx(bx, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.lG = !0, this.loading.clear(), this.ready.length = 0;
-        for (const bb of this.answered.keys()) this.release(bb);
+        this.DN = !0, this.loading.clear(), this.ready.length = 0;
+        for (const xx of this.answered.keys()) this.release(xx);
         this.answered.clear()
       }
-      want(bb) {
-        const Lb = ib(bb);
-        if (this.loading.has(Lb)) return;
-        const Qb = {
-          key: bb
+      want(xx) {
+        const px = cx(xx);
+        if (this.loading.has(px)) return;
+        const gx = {
+          key: xx
         };
-        this.loading.set(Lb, Qb), this.loadKey(bb).then((Yb => {
-          this.lG || this.loading.get(Lb) !== Qb ? this.release(Yb.id) : (this.loading.delete(Lb), this.answered.set(Yb.id, bb), this.ready.push({
-            record: lb(bb, wb, Yb),
-            key: bb,
-            id: Yb.id
+        this.loading.set(px, gx), this.loadKey(xx).then((Zx => {
+          this.DN || this.loading.get(px) !== gx ? this.release(Zx.id) : (this.loading.delete(px), this.answered.set(Zx.id, xx), this.ready.push({
+            record: dx(xx, ax, Zx),
+            key: xx,
+            id: Zx.id
           }))
-        }), (Yb => {
-          if (this.lG || this.loading.get(Lb) !== Qb) return;
-          this.loading.delete(Lb), this.onFailure({
-            key: bb,
-            error: Yb
+        }), (Zx => {
+          if (this.DN || this.loading.get(px) !== gx) return;
+          this.loading.delete(px), this.onFailure({
+            key: xx,
+            error: Zx
           });
-          const Vb = Yb instanceof Hb.d && "decode" === Yb.stage ? Xb : Gb;
+          const Px = Zx instanceof Ux.e && "decode" === Zx.stage ? wx : Nx;
           this.ready.push({
-            record: lb(bb, Vb, null),
-            key: bb,
+            record: dx(xx, Px, null),
+            key: xx,
             id: null
           })
         }))
       }
-      async loadKey(bb) {
-        switch (bb.kind) {
-          case Ab.Glb:
-            return this.load(await this.glbImage(bb), "none");
-          case Ab.LifeformAtlas:
-            return this.load(ab(await this.sources.lifeformAtlasUrl(bb.word), bb), "none", !0);
-          case Ab.ArmourAtlas:
-            return this.load(ab(await this.sources.armourAtlasUrl(), bb), "none");
-          case Ab.Cape:
-            return this.load(ab(await this.sources.capeUrl(bb.word), bb), "none");
-          case Ab.AttachmentImage:
-            return this.load(ab(await this.sources.attachmentImageUrl(bb.word), bb), "none");
-          case Ab.GroupAtlas:
-            return this.load(ab(await this.sources.groupAtlasUrl(bb.word), bb), "none");
-          case Ab.BlockImage:
-            return this.load(ab(await this.sources.blockImageUrl(bb.word), bb), "none");
-          case Ab.Particle: {
-            const Lb = await (bb.index === Fb.Item ? this.sources.particleItemUrl(bb.word) : this.sources.particleTextureUrl(bb.word));
-            return this.load(ab(Lb, bb), "flipY")
+      async loadKey(xx) {
+        switch (xx.kind) {
+          case kx.Glb:
+            return this.load(await this.glbImage(xx), "none");
+          case kx.LifeformAtlas:
+            return this.load(vx(await this.sources.lifeformAtlasUrl(xx.word), xx), "none", !0);
+          case kx.ArmourAtlas:
+            return this.load(vx(await this.sources.armourAtlasUrl(), xx), "none");
+          case kx.Cape:
+            return this.load(vx(await this.sources.capeUrl(xx.word), xx), "none");
+          case kx.AttachmentImage:
+            return this.load(vx(await this.sources.attachmentImageUrl(xx.word), xx), "none");
+          case kx.GroupAtlas:
+            return this.load(vx(await this.sources.groupAtlasUrl(xx.word), xx), "none");
+          case kx.BlockImage:
+            return this.load(vx(await this.sources.blockImageUrl(xx.word), xx), "none");
+          case kx.Particle: {
+            const px = await (xx.index === sx.Item ? this.sources.particleItemUrl(xx.word) : this.sources.particleTextureUrl(xx.word));
+            return this.load(vx(px, xx), "flipY")
           }
-          case Ab.GreyscaleArmour:
-            return this.greyscaleArmour.load(bb.index, bb.word);
+          case kx.GreyscaleArmour:
+            return this.greyscaleArmour.load(xx.index, xx.word);
           default:
-            throw new Hb.d("fetch", `image kind ${bb.kind}`, {
+            throw new Ux.e("fetch", `image kind ${xx.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(bb) {
-        var Lb;
-        let Qb = this.glbImages.get(bb.word);
-        if (void 0 === Qb) {
-          const Lb = this.glbTakenCount.get(bb.word),
-            Yb = ab(await this.sources.glbUrl(bb.word), bb);
+      async glbImage(xx) {
+        var px;
+        let gx = this.glbImages.get(xx.word);
+        if (void 0 === gx) {
+          const px = this.glbTakenCount.get(xx.word),
+            Zx = vx(await this.sources.glbUrl(xx.word), xx);
           try {
-            Qb = zb(await this.fetchFile(Yb))
-          } catch (Vb) {
-            throw new Hb.d("fetch", Yb, {
-              cause: Vb
+            gx = nx(await this.fetchFile(Zx))
+          } catch (Px) {
+            throw new Ux.e("fetch", Zx, {
+              cause: Px
             })
           }
-          this.glbTakenCount.get(bb.word) === Lb && this.glbImages.set(bb.word, Qb)
+          this.glbTakenCount.get(xx.word) === px && this.glbImages.set(xx.word, gx)
         }
-        const Yb = null === (Lb = Qb) || void 0 === Lb ? void 0 : Lb[bb.index];
-        if (!Yb) throw new Hb.d("decode", `image ${bb.index} of file ${2147483647&bb.word}`, {
+        const Zx = null === (px = gx) || void 0 === px ? void 0 : px[xx.index];
+        if (!Zx) throw new Ux.e("decode", `image ${xx.index} of file ${2147483647&xx.word}`, {
           cause: null
         });
-        return Yb
+        return Zx
       }
     }
 
-    function ib(bb) {
+    function cx(xx) {
       let {
-        kind: Lb,
-        index: Qb,
-        word: Yb
-      } = bb;
-      return `${Lb}:${Qb}:${Yb}`
+        kind: px,
+        index: gx,
+        word: Zx
+      } = xx;
+      return `${px}:${gx}:${Zx}`
     }
 
-    function ab(bb, Lb) {
-      if (null === bb) throw new Hb.d("fetch", `no URL for image ${ib(Lb)}`, {
+    function vx(xx, px) {
+      if (null === xx) throw new Ux.e("fetch", `no URL for image ${cx(px)}`, {
         cause: null
       });
-      return bb
+      return xx
     }
 
-    function lb(bb, Lb, Qb) {
-      var Yb, Vb, Hb;
-      const Sb = new Uint8Array(16),
-        rb = new DataView(Sb.buffer);
-      return rb.setUint8(0, bb.kind), rb.setUint8(1, bb.index), rb.setUint8(2, Lb), rb.setUint32(4, bb.word, !0), rb.setUint32(8, null !== (Yb = null === Qb || void 0 === Qb ? void 0 : Qb.id) && void 0 !== Yb ? Yb : 0, !0), rb.setUint16(12, Math.min(null !== (Vb = null === Qb || void 0 === Qb ? void 0 : Qb.width) && void 0 !== Vb ? Vb : 0, 65535), !0), rb.setUint16(14, Math.min(null !== (Hb = null === Qb || void 0 === Qb ? void 0 : Qb.height) && void 0 !== Hb ? Hb : 0, 65535), !0), Sb
+    function dx(xx, px, gx) {
+      var Zx, Px, Ux;
+      const bx = new Uint8Array(16),
+        Fx = new DataView(bx.buffer);
+      return Fx.setUint8(0, xx.kind), Fx.setUint8(1, xx.index), Fx.setUint8(2, px), Fx.setUint32(4, xx.word, !0), Fx.setUint32(8, null !== (Zx = null === gx || void 0 === gx ? void 0 : gx.id) && void 0 !== Zx ? Zx : 0, !0), Fx.setUint16(12, Math.min(null !== (Px = null === gx || void 0 === gx ? void 0 : gx.width) && void 0 !== Px ? Px : 0, 65535), !0), Fx.setUint16(14, Math.min(null !== (Ux = null === gx || void 0 === gx ? void 0 : gx.height) && void 0 !== Ux ? Ux : 0, 65535), !0), bx
     }
-    const Nb = 1179937895,
-      sb = 1313821514,
-      xb = 5130562;
+    const Yx = 1179937895,
+      qx = 1313821514,
+      hx = 5130562;
 
-    function zb(bb) {
-      var Lb;
-      const Qb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
-      if (bb.byteLength < 20 || Qb.getUint32(0, !0) !== Nb || Qb.getUint32(16, !0) !== sb) return [];
-      let Yb, Vb = 20 + Qb.getUint32(12, !0);
+    function nx(xx) {
+      var px;
+      const gx = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
+      if (xx.byteLength < 20 || gx.getUint32(0, !0) !== Yx || gx.getUint32(16, !0) !== qx) return [];
+      let Zx, Px = 20 + gx.getUint32(12, !0);
       try {
-        Yb = JSON.parse((new TextDecoder).decode(bb.subarray(20, Vb)))
+        Zx = JSON.parse((new TextDecoder).decode(xx.subarray(20, Px)))
       } catch {
         return []
       }
-      for (; Vb + 8 <= bb.byteLength && Qb.getUint32(Vb + 4, !0) !== xb;) Vb += 8 + Qb.getUint32(Vb, !0);
-      const Hb = null !== (Lb = Yb.images) && void 0 !== Lb ? Lb : [];
-      if (0 === Hb.length || Vb + 8 > bb.byteLength) return Hb.map((() => null));
-      const Sb = bb.subarray(Vb + 8, Math.min(bb.byteLength, Vb + 8 + Qb.getUint32(Vb, !0)));
-      return Hb.map((bb => {
-        var Lb, Qb, Vb;
-        const Hb = void 0 === bb.bufferView || null === (Lb = Yb.bufferViews) || void 0 === Lb ? void 0 : Lb[bb.bufferView];
-        if (!Hb || 0 !== (null !== (Qb = Hb.buffer) && void 0 !== Qb ? Qb : 0) || void 0 === Hb.byteLength) return null;
-        const rb = null !== (Vb = Hb.byteOffset) && void 0 !== Vb ? Vb : 0,
-          fb = rb + Hb.byteLength;
-        return fb <= Sb.byteLength ? Sb.slice(rb, fb) : null
+      for (; Px + 8 <= xx.byteLength && gx.getUint32(Px + 4, !0) !== hx;) Px += 8 + gx.getUint32(Px, !0);
+      const Ux = null !== (px = Zx.images) && void 0 !== px ? px : [];
+      if (0 === Ux.length || Px + 8 > xx.byteLength) return Ux.map((() => null));
+      const bx = xx.subarray(Px + 8, Math.min(xx.byteLength, Px + 8 + gx.getUint32(Px, !0)));
+      return Ux.map((xx => {
+        var px, gx, Px;
+        const Ux = void 0 === xx.bufferView || null === (px = Zx.bufferViews) || void 0 === px ? void 0 : px[xx.bufferView];
+        if (!Ux || 0 !== (null !== (gx = Ux.buffer) && void 0 !== gx ? gx : 0) || void 0 === Ux.byteLength) return null;
+        const Fx = null !== (Px = Ux.byteOffset) && void 0 !== Px ? Px : 0,
+          fx = Fx + Ux.byteLength;
+        return fx <= bx.byteLength ? bx.slice(Fx, fx) : null
       }))
     }
   },
-  44943: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Ab,
-      f: () => Hb,
-      i: () => Fb,
-      m: () => Sb
+  44891: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => kx,
+      h: () => Ux,
+      i: () => sx,
+      k: () => bx
     });
-    var Yb = Qb(44931),
-      Vb = Qb(39543);
-    const Hb = new class {
+    var Zx = gx(44875),
+      Px = gx(39609);
+    const Ux = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(bb) {
+      setPageFiles(xx) {
         this.change((() => {
-          this.page = bb
+          this.page = xx
         }))
       }
-      setSessionFiles(bb) {
-        const Lb = void 0 !== this.session && void 0 === bb;
+      setSessionFiles(xx) {
+        const px = void 0 !== this.session && void 0 === xx;
         if (this.change((() => {
-            this.session = bb
-          })), Lb)
-          for (const Qb of [...this.pageListeners]) Qb()
+            this.session = xx
+          })), px)
+          for (const gx of [...this.pageListeners]) gx()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(bb) {
-        return this.pageListeners.add(bb), () => {
-          this.pageListeners.delete(bb)
+      onPageShown(xx) {
+        return this.pageListeners.add(xx), () => {
+          this.pageListeners.delete(xx)
         }
       }
-      setFollower(bb) {
-        this.follower = bb, this.startFollower()
+      setFollower(xx) {
+        this.follower = xx, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const bb of [...this.wantedListeners]) bb();
+        for (const xx of [...this.wantedListeners]) xx();
         this.startFollower()
       }
-      onWanted(bb) {
-        return this.wantedListeners.add(bb), () => {
-          this.wantedListeners.delete(bb)
+      onWanted(xx) {
+        return this.wantedListeners.add(xx), () => {
+          this.wantedListeners.delete(xx)
         }
       }
-      onChange(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      onChange(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
       startFollower() {
-        const bb = this.follower;
-        this.isWanted && null !== bb && (this.follower = null, bb((() => {
-          this.follower = bb
+        const xx = this.follower;
+        this.isWanted && null !== xx && (this.follower = null, xx((() => {
+          this.follower = xx
         })))
       }
-      change(bb) {
-        const Lb = this.current;
-        if (bb(), this.current !== Lb)
-          for (const Qb of this.listeners) Qb()
+      change(xx) {
+        const px = this.current;
+        if (xx(), this.current !== px)
+          for (const gx of this.listeners) gx()
       }
     };
 
-    function Sb(bb, Lb) {
+    function bx(xx, px) {
       return {
-        ...bb,
+        ...xx,
         armourAtlasUrl: () => {
-          var Qb, Yb;
-          return null !== (Qb = null === (Yb = Lb()) || void 0 === Yb ? void 0 : Yb.armourAtlasUrl()) && void 0 !== Qb ? Qb : bb.armourAtlasUrl()
+          var gx, Zx;
+          return null !== (gx = null === (Zx = px()) || void 0 === Zx ? void 0 : Zx.armourAtlasUrl()) && void 0 !== gx ? gx : xx.armourAtlasUrl()
         },
-        lifeformAtlasUrl: Qb => fb(Lb(), (bb => bb.LIFEFORM_ATLAS_PATHS[Qb]), (() => bb.lifeformAtlasUrl(Qb))),
-        groupAtlasUrl: Qb => fb(Lb(), (bb => bb.GROUP_ATLAS_PATHS[Qb]), (() => bb.groupAtlasUrl(Qb))),
-        particleItemUrl: Yb => mb(Lb(), (async () => {
-          const bb = await Qb.e(49).then((() => Qb(58273))).catch((() => null));
-          return (null === bb || void 0 === bb ? void 0 : bb.particleItemSprite(Yb)) || null
-        }), (() => bb.particleItemUrl(Yb))),
-        blockImageUrl: Qb => mb(Lb(), (async () => {
-          var bb, Lb;
-          return null !== (bb = null === (Lb = await rb()) || void 0 === Lb ? void 0 : Lb.blockImageName(Qb)) && void 0 !== bb ? bb : null
-        }), (() => bb.blockImageUrl(Qb)))
+        lifeformAtlasUrl: gx => fx(px(), (xx => xx.LIFEFORM_ATLAS_PATHS[gx]), (() => xx.lifeformAtlasUrl(gx))),
+        groupAtlasUrl: gx => fx(px(), (xx => xx.GROUP_ATLAS_PATHS[gx]), (() => xx.groupAtlasUrl(gx))),
+        particleItemUrl: Zx => zx(px(), (async () => {
+          const xx = await gx.e(49).then((() => gx(58086))).catch((() => null));
+          return (null === xx || void 0 === xx ? void 0 : xx.particleItemSprite(Zx)) || null
+        }), (() => xx.particleItemUrl(Zx))),
+        blockImageUrl: gx => zx(px(), (async () => {
+          var xx, px;
+          return null !== (xx = null === (px = await Fx()) || void 0 === px ? void 0 : px.blockImageName(gx)) && void 0 !== xx ? xx : null
+        }), (() => xx.blockImageUrl(gx)))
       }
     }
 
-    function rb() {
-      return (0, Vb.k)().catch((() => null))
+    function Fx() {
+      return (0, Px.q)().catch((() => null))
     }
 
-    function fb(bb, Lb, Qb) {
-      return mb(bb, (async () => {
-        var bb;
-        const Qb = await rb(),
-          Yb = null === Qb ? null : Lb(Qb),
-          Vb = null !== (bb = null === Yb || void 0 === Yb ? void 0 : Yb.slice(Yb.lastIndexOf("/") + 1)) && void 0 !== bb ? bb : null;
-        return "Player_Atlas" === Vb ? null : Vb
-      }), Qb)
+    function fx(xx, px, gx) {
+      return zx(xx, (async () => {
+        var xx;
+        const gx = await Fx(),
+          Zx = null === gx ? null : px(gx),
+          Px = null !== (xx = null === Zx || void 0 === Zx ? void 0 : Zx.slice(Zx.lastIndexOf("/") + 1)) && void 0 !== xx ? xx : null;
+        return "Player_Atlas" === Px ? null : Px
+      }), gx)
     }
-    async function mb(bb, Lb, Qb) {
-      if (null !== bb) {
-        const Qb = await Lb(),
-          Yb = null === Qb ? null : bb.textureUrl(Qb);
-        if (null !== Yb) return Yb
+    async function zx(xx, px, gx) {
+      if (null !== xx) {
+        const gx = await px(),
+          Zx = null === gx ? null : xx.textureUrl(gx);
+        if (null !== Zx) return Zx
       }
-      return Qb()
+      return gx()
     }
-    const Ab = 0;
+    const kx = 0;
 
-    function Fb(bb) {
-      const Lb = [Yb.i.ArmourAtlas, Yb.i.LifeformAtlas, Yb.i.GroupAtlas, Yb.i.BlockImage, Yb.i.Particle];
-      bb.reload(Lb, (bb => {
-        switch (bb.kind) {
-          case Yb.i.Particle:
-            return bb.index === Yb.j.Item;
-          case Yb.i.LifeformAtlas:
-            return bb.word !== Ab;
+    function sx(xx) {
+      const px = [Zx.i.ArmourAtlas, Zx.i.LifeformAtlas, Zx.i.GroupAtlas, Zx.i.BlockImage, Zx.i.Particle];
+      xx.reload(px, (xx => {
+        switch (xx.kind) {
+          case Zx.i.Particle:
+            return xx.index === Zx.l.Item;
+          case Zx.i.LifeformAtlas:
+            return xx.word !== kx;
           default:
             return !0
         }
       }))
     }
   },
-  44882: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Yb,
-      e: () => rb,
-      h: () => Vb,
-      i: () => Hb
+  44797: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Zx,
+      d: () => Fx,
+      h: () => Px,
+      j: () => Ux
     });
-    const Yb = 1e3;
+    const Zx = 1e3;
 
-    function Vb() {
-      fb((() => {
+    function Px() {
+      fx((() => {
         window.location.reload()
       }))
     }
 
-    function Hb() {
+    function Ux() {
       return new Promise((() => {}))
     }
 
-    function Sb(bb) {
-      fb((() => {
-        window.location.replace(bb(window.location.href))
+    function bx(xx) {
+      fx((() => {
+        window.location.replace(xx(window.location.href))
       }))
     }
 
-    function rb(bb) {
-      Promise.resolve().then((() => Qb(116))).then((Lb => {
+    function Fx(xx) {
+      Promise.resolve().then((() => gx(127))).then((px => {
         let {
-          currentUrl: Qb
-        } = Lb;
-        Sb((() => Qb.mergeSearchParamsInto(bb)))
+          currentUrl: gx
+        } = px;
+        bx((() => gx.mergeSearchParamsInto(xx)))
       }), (() => {
-        Sb((() => bb))
+        bx((() => xx))
       }))
     }
 
-    function fb(bb) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => Qb(2169))).then((Lb => {
+    function fx(xx) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => gx(2157))).then((px => {
         let {
-          prepareForUnloadWithoutConfirmation: Qb
-        } = Lb;
+          prepareForUnloadWithoutConfirmation: gx
+        } = px;
         try {
-          Qb()
-        } catch (Yb) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", Yb), window.onbeforeunload = null
+          gx()
+        } catch (Zx) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", Zx), window.onbeforeunload = null
         }
-        bb()
+        xx()
       }), (() => {
-        window.onbeforeunload = null, bb()
-      })) : bb()
+        window.onbeforeunload = null, xx()
+      })) : xx()
     }
   },
-  44862: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => fb,
-      g: () => mb
+  44771: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => fx,
+      e: () => zx
     });
-    var Yb = Qb(39127),
-      Vb = Qb(44851),
-      Hb = Qb(5934),
-      Sb = Qb(1005),
-      rb = Qb(39379);
-    async function fb(bb, Lb) {
-      return await Promise.all([(0, Hb.g)(void 0, !0), (0, Sb.l)()]), (0, Yb.s)(bb, Vb.g, {
-        ...Lb,
-        memoryMaximumBytes: (0, rb.p)()
+    var Zx = gx(39226),
+      Px = gx(44749),
+      Ux = gx(5940),
+      bx = gx(1012),
+      Fx = gx(39475);
+    async function fx(xx, px) {
+      return await Promise.all([(0, Ux.f)(void 0, !0), (0, bx.q)()]), (0, Zx.p)(xx, Px.g, {
+        ...px,
+        memoryMaximumBytes: (0, Fx.q)()
       })
     }
-    async function mb() {
-      return await (0, Hb.g)(void 0, !0), (0, Yb.v)((0, rb.p)())
+    async function zx() {
+      return await (0, Ux.f)(void 0, !0), (0, Zx.s)((0, Fx.q)())
     }
   },
-  44892: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => xb,
-      e: () => wb,
-      f: () => lb,
-      j: () => sb,
-      m: () => Nb,
-      p: () => zb
+  44811: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => hx,
+      g: () => ax,
+      i: () => dx,
+      j: () => qx,
+      m: () => Yx,
+      o: () => nx
     });
-    var Yb = Qb(872),
-      Vb = Qb(23),
-      Hb = Qb(30),
-      Sb = Qb(4991),
-      rb = Qb(1589),
-      fb = Qb(36714),
-      mb = Qb(983),
-      Ab = Qb(111),
-      Fb = Qb(863);
+    var Zx = gx(884),
+      Px = gx(24),
+      Ux = gx(32),
+      bx = gx(5004),
+      Fx = gx(1547),
+      fx = gx(36846),
+      zx = gx(988),
+      kx = gx(110),
+      sx = gx(876);
 
-    function wb() {
-      var bb;
-      const Lb = (0, Sb.J)(),
-        Qb = function(bb, Lb) {
+    function ax() {
+      var xx;
+      const px = (0, bx.C)(),
+        gx = function(xx, px) {
           return {
-            sampleCount: bb.antiAliasing ? 4 : 1,
-            n: (0, Sb.w)(bb.pixelScale, Lb),
-            pixelated: (0, Sb.u)(bb.pixelSmoothing)
+            sampleCount: xx.antiAliasing ? 4 : 1,
+            n: (0, bx.t)(xx.pixelScale, px),
+            pixelated: (0, bx.q)(xx.pixelSmoothing)
           }
-        }(Vb.c.get("clientEscMenuOptions"), Lb);
-      return Qb.sampleCount > 1 && (0, fb.b)() && (Qb.sampleCount = 1), Qb.n = null !== (bb = (0, fb.o)()) && void 0 !== bb ? bb : Qb.n, Yb.f.includes((0, Ab.getSoftwareRenderer)()) && (Qb.sampleCount = 1, Qb.n = Math.max(Qb.n, (0, Sb.w)(Fb.t.pixelScale, Lb))), Qb
+        }(Px.e.get("clientEscMenuOptions"), px);
+      return gx.sampleCount > 1 && (0, fx.b)() && (gx.sampleCount = 1), gx.n = null !== (xx = (0, fx.o)()) && void 0 !== xx ? xx : gx.n, Zx.k.includes((0, kx.getSoftwareRenderer)()) && (gx.sampleCount = 1, gx.n = Math.max(gx.n, (0, bx.t)(sx.m.pixelScale, px))), gx
     }
-    let Xb = null,
-      Gb = null;
-    const Tb = new Set;
-    let kb = null;
+    let wx = null,
+      Nx = null;
+    const lx = new Set;
+    let Ix = null;
 
-    function ib() {
-      for (const bb of Tb) bb()
+    function cx() {
+      for (const xx of lx) xx()
     }
 
-    function ab() {
-      if (null === Xb) {
-        const bb = document.createElement("div");
-        bb.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", bb.setAttribute("aria-hidden", "true"), document.body.append(bb), Gb = bb, Xb = new Sb.b(bb, ib)
+    function vx() {
+      if (null === wx) {
+        const xx = document.createElement("div");
+        xx.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", xx.setAttribute("aria-hidden", "true"), document.body.append(xx), Nx = xx, wx = new bx.b(xx, cx)
       }
-      return Xb
+      return wx
     }
 
-    function lb(bb) {
-      const Lb = (0, Sb.l)(),
-        [Qb, Yb] = ab().size(Lb);
-      return (0, Sb.h)(Qb, Yb, Lb, bb.n)
+    function dx(xx) {
+      const px = (0, bx.j)(),
+        [gx, Zx] = vx().size(px);
+      return (0, bx.g)(gx, Zx, px, xx.n)
     }
 
-    function Nb(bb) {
-      var Lb, Qb, Yb, Vb;
-      const Hb = (0, Sb.l)(),
-        [fb, mb] = ab().size(Hb);
-      if (fb <= 0 || mb <= 0) return null;
-      const Ab = (0, Sb.h)(fb, mb, Hb, wb().n);
-      return (0, Sb.f)(bb, Ab), bb.style.left = `${null!==(Lb=null===(Qb=kb)||void 0===Qb?void 0:Qb.rect.left)&&void 0!==Lb?Lb:0}px`, bb.style.top = `${null!==(Yb=null===(Vb=kb)||void 0===Vb?void 0:Vb.rect.top)&&void 0!==Yb?Yb:0}px`, (0, rb.rb)(bb.style, kb), Ab
+    function Yx(xx) {
+      var px, gx, Zx, Px;
+      const Ux = (0, bx.j)(),
+        [fx, zx] = vx().size(Ux);
+      if (fx <= 0 || zx <= 0) return null;
+      const kx = (0, bx.g)(fx, zx, Ux, ax().n);
+      return (0, bx.c)(xx, kx), xx.style.left = `${null!==(px=null===(gx=Ix)||void 0===gx?void 0:gx.rect.left)&&void 0!==px?px:0}px`, xx.style.top = `${null!==(Zx=null===(Px=Ix)||void 0===Px?void 0:Px.rect.top)&&void 0!==Zx?Zx:0}px`, (0, Fx.Z)(xx.style, Ix), kx
     }
 
-    function sb(bb) {
-      kb = bb, ab(), (0, rb.jb)(Gb.style, bb, ""), ib()
+    function qx(xx) {
+      Ix = xx, vx(), (0, Fx.R)(Nx.style, xx, ""), cx()
     }
 
-    function xb(bb, Lb) {
-      bb.style.imageRendering = (0, Sb.N)(Lb.pixelated)
+    function hx(xx, px) {
+      xx.style.imageRendering = (0, bx.G)(px.pixelated)
     }
 
-    function zb(bb, Lb) {
-      const Qb = (0, Hb.j)("appManagerUpdated|clientEscMenuOptions", (() => {
-          xb(bb, wb()), Lb()
+    function nx(xx, px) {
+      const gx = (0, Ux.n)("appManagerUpdated|clientEscMenuOptions", (() => {
+          hx(xx, ax()), px()
         })),
-        Yb = (0, fb.x)(Lb),
-        Vb = (0, mb.n)(Lb);
-      return ab(), Tb.add(Lb), () => {
-        Qb(), Yb(), Vb(), Tb.delete(Lb)
+        Zx = (0, fx.v)(px),
+        Px = (0, zx.m)(px);
+      return vx(), lx.add(px), () => {
+        gx(), Zx(), Px(), lx.delete(px)
       }
     }
   },
-  44952: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb
+  44893: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Ux
     });
-    var Yb = Qb(44956),
-      Vb = Qb(44943);
-    const Hb = new class {
-      constructor(bb) {
-        this.pack = bb, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, bb.onWanted((() => {
+    var Zx = gx(44902),
+      Px = gx(44891);
+    const Ux = new class {
+      constructor(xx) {
+        this.pack = xx, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, xx.onWanted((() => {
           this.release()
         }))
       }
-      setGame(bb) {
-        if (void 0 === bb && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(xx) {
+        if (void 0 === xx && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const Lb = this.inGame();
-        if (this.game = bb, this.update(), this.inGame() !== Lb)
-          for (const Qb of this.gameListeners) Qb()
+        const px = this.inGame();
+        if (this.game = xx, this.update(), this.inGame() !== px)
+          for (const gx of this.gameListeners) gx()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(bb) {
-        return this.gameListeners.add(bb), () => {
-          this.gameListeners.delete(bb)
+      onGameChange(xx) {
+        return this.gameListeners.add(xx), () => {
+          this.gameListeners.delete(xx)
         }
       }
-      unwantedLeave(bb) {
-        bb && void 0 !== this.game ? this.hold = {
+      unwantedLeave(xx) {
+        xx && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(bb) {
-        null !== bb && bb === this.hold && this.release()
+      releaseHold(xx) {
+        null !== xx && xx === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const bb = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, bb && this.setGame(void 0)
+        const xx = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, xx && this.setGame(void 0)
       }
-      setSettled(bb) {
-        this.settle = bb, this.update()
+      setSettled(xx) {
+        this.settle = xx, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, Yb.e)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, Zx.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(Vb.f)
+    }(Px.h)
   },
-  44938: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => rb,
-      f: () => ab,
-      h: () => fb,
-      i: () => zb,
-      k: () => xb,
-      n: () => gb,
-      r: () => Jb
+  44886: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Fx,
+      i: () => vx,
+      m: () => fx,
+      n: () => nx,
+      r: () => hx,
+      v: () => Lx,
+      w: () => Tx
     });
-    var Yb = Qb(2979);
-    const Vb = 8388608,
-      Hb = 1e3,
-      Sb = 3e4;
-    class rb extends Error {
-      constructor(bb, Lb, Qb) {
-        super(`${"fetch"===bb?"fetching":"decoding"} ${Lb} failed`, Qb), this.stage = bb, this.source = Lb, this.name = "ShellImageError"
+    var Zx = gx(3032);
+    const Px = 8388608,
+      Ux = 1e3,
+      bx = 3e4;
+    class Fx extends Error {
+      constructor(xx, px, gx) {
+        super(`${"fetch"===xx?"fetching":"decoding"} ${px} failed`, gx), this.stage = xx, this.source = px, this.name = "ShellImageError"
       }
     }
-    async function fb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yb.G,
-        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return Ab(await mb(bb, Lb), "string" === typeof bb ? bb : null, Qb)
+    async function fx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zx.M,
+        gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return kx(await zx(xx, px), "string" === typeof xx ? xx : null, gx)
     }
-    async function mb(bb, Lb) {
-      if ("string" !== typeof bb) return bb;
+    async function zx(xx, px) {
+      if ("string" !== typeof xx) return xx;
       try {
-        return await Lb(bb)
-      } catch (Qb) {
-        throw new rb("fetch", bb, {
-          cause: Qb
+        return await px(xx)
+      } catch (gx) {
+        throw new Fx("fetch", xx, {
+          cause: gx
         })
       }
     }
-    async function Ab(bb, Lb, Qb) {
+    async function kx(xx, px, gx) {
       try {
-        const Lb = new Blob([bb.slice()], {
+        const px = new Blob([xx.slice()], {
           type: "image/png"
         });
-        return await createImageBitmap(Lb, {
+        return await createImageBitmap(px, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: Qb
+          imageOrientation: gx
         })
-      } catch (Yb) {
-        throw new rb("decode", null !== Lb && void 0 !== Lb ? Lb : `${bb.byteLength} bytes`, {
-          cause: Yb
+      } catch (Zx) {
+        throw new Fx("decode", null !== px && void 0 !== px ? px : `${xx.byteLength} bytes`, {
+          cause: Zx
         })
       }
     }
-    let Fb = null;
-    const wb = new Map;
-    let Xb = 1;
-    const Gb = new Map,
-      Tb = new Map,
-      kb = new Map;
-    let ib = null;
+    let sx = null;
+    const ax = new Map;
+    let wx = 1;
+    const Nx = new Map,
+      lx = new Map,
+      Ix = new Map;
+    let cx = null;
 
-    function ab(bb) {
-      var Lb;
-      if (Fb = bb, null !== bb) {
-        null === (Lb = bb.qrb) || void 0 === Lb || Lb.call(bb, sb);
-        for (const [Lb, Qb] of wb) lb(bb, Lb, Qb);
-        wb.clear()
+    function vx(xx) {
+      var px;
+      if (sx = xx, null !== xx) {
+        null === (px = xx.nbx) || void 0 === px || px.call(xx, qx);
+        for (const [px, gx] of ax) dx(xx, px, gx);
+        ax.clear()
       }
     }
 
-    function lb(bb, Lb, Qb) {
-      Gb.has(Lb) && void 0 !== bb.yrb ? bb.yrb(Lb, Qb) : bb.urb(Lb, Qb)
+    function dx(xx, px, gx) {
+      Nx.has(px) && void 0 !== xx.Tbx ? xx.Tbx(px, gx) : xx.obx(px, gx)
     }
 
-    function Nb(bb, Lb) {
-      Fb ? lb(Fb, bb, Lb) : wb.set(bb, Lb)
+    function Yx(xx, px) {
+      sx ? dx(sx, xx, px) : ax.set(xx, px)
     }
 
-    function sb(bb) {
-      const Lb = Gb.get(bb);
-      void 0 === Lb || Lb.decoding || (Lb.decoding = !0, Ab(Lb.bytes, Lb.url, Lb.orientation).then((Qb => {
-        Lb.decoding = !1, Gb.get(bb) === Lb ? (Lb.failures = 0, Nb(bb, Qb)) : Qb.close()
-      }), (Qb => {
-        Lb.decoding = !1, Lb.failures++, 1 === Lb.failures && console.warn(`shellImages: decoding image ${bb} again failed; trying again until it decodes`, Qb), setTimeout((() => {
-          sb(bb)
-        }), Math.min(Hb * 2 ** (Lb.failures - 1), Sb))
+    function qx(xx) {
+      const px = Nx.get(xx);
+      void 0 === px || px.decoding || (px.decoding = !0, kx(px.bytes, px.url, px.orientation).then((gx => {
+        px.decoding = !1, Nx.get(xx) === px ? (px.failures = 0, Yx(xx, gx)) : gx.close()
+      }), (gx => {
+        px.decoding = !1, px.failures++, 1 === px.failures && console.warn(`shellImages: decoding image ${xx} again failed; trying again until it decodes`, gx), setTimeout((() => {
+          qx(xx)
+        }), Math.min(Ux * 2 ** (px.failures - 1), bx))
       })))
     }
 
-    function xb(bb) {
-      const Lb = Xb++;
-      return Nb(Lb, bb), Lb
+    function hx(xx) {
+      const px = wx++;
+      return Yx(px, xx), px
     }
-    async function zb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Yb.G,
-        Vb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        Hb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (Hb && "string" === typeof Lb && function() {
-          if (null === ib) {
+    async function nx(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zx.M,
+        Px = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        Ux = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (Ux && "string" === typeof px && function() {
+          if (null === cx) {
             if ("undefined" === typeof window) return !1;
-            let bb = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === bb) try {
-              bb = window.localStorage.getItem("labAtlasReuse")
+            let xx = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === xx) try {
+              xx = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            ib = "off" !== bb
+            cx = "off" !== xx
           }
-          return ib
+          return cx
         }()) {
-        const Yb = function(bb, Lb, Qb, Yb) {
-          const Vb = `${Qb} ${bb}`,
-            Hb = Tb.get(Vb);
-          if (void 0 === Hb) {
-            const Hb = {
-              key: Vb,
-              holders: new Set([Yb]),
-              loaded: Pb(bb, Lb, Qb, !0)
+        const Zx = function(xx, px, gx, Zx) {
+          const Px = `${gx} ${xx}`,
+            Ux = lx.get(Px);
+          if (void 0 === Ux) {
+            const Ux = {
+              key: Px,
+              holders: new Set([Zx]),
+              loaded: ox(xx, px, gx, !0)
             };
-            return Tb.set(Vb, Hb), Hb.loaded.then((bb => {
-              kb.set(bb.id, Hb)
+            return lx.set(Px, Ux), Ux.loaded.then((xx => {
+              Ix.set(xx.id, Ux)
             }), (() => {
-              Tb.get(Vb) === Hb && Tb.delete(Vb)
-            })), Hb.loaded
+              lx.get(Px) === Ux && lx.delete(Px)
+            })), Ux.loaded
           }
-          if (Hb.holders.has(Yb)) return null;
-          return Hb.holders.add(Yb), Hb.loaded.catch((() => Pb(bb, Lb, Qb, !0)))
-        }(Lb, Qb, Vb, bb);
-        if (null !== Yb) return Yb
+          if (Ux.holders.has(Zx)) return null;
+          return Ux.holders.add(Zx), Ux.loaded.catch((() => ox(xx, px, gx, !0)))
+        }(px, gx, Px, xx);
+        if (null !== Zx) return Zx
       }
-      return Pb(Lb, Qb, Vb, Hb)
+      return ox(px, gx, Px, Ux)
     }
-    async function Pb(bb, Lb, Qb, Yb) {
-      const Hb = "string" === typeof bb ? bb : null,
-        Sb = await mb(bb, Lb),
-        rb = await Ab(Sb, Hb, Qb),
+    async function ox(xx, px, gx, Zx) {
+      const Ux = "string" === typeof xx ? xx : null,
+        bx = await zx(xx, px),
+        Fx = await kx(bx, Ux, gx),
         {
-          width: fb,
-          height: Fb
-        } = rb,
-        wb = Xb++;
-      return Yb && fb * Fb * 4 >= Vb && Gb.set(wb, {
-        bytes: Sb.slice(),
-        url: Hb,
-        orientation: Qb,
+          width: fx,
+          height: sx
+        } = Fx,
+        ax = wx++;
+      return Zx && fx * sx * 4 >= Px && Nx.set(ax, {
+        bytes: bx.slice(),
+        url: Ux,
+        orientation: gx,
         decoding: !1,
         failures: 0
-      }), Nb(wb, rb), {
-        id: wb,
-        width: fb,
-        height: Fb
+      }), Yx(ax, Fx), {
+        id: ax,
+        width: fx,
+        height: sx
       }
     }
 
-    function gb(bb, Lb) {
-      const Qb = kb.get(Lb);
-      void 0 !== Qb && (!Qb.holders.delete(bb) || Qb.holders.size > 0) || eb(Lb)
+    function Lx(xx, px) {
+      const gx = Ix.get(px);
+      void 0 !== gx && (!gx.holders.delete(xx) || gx.holders.size > 0) || Cx(px)
     }
 
-    function Jb(bb) {
-      const Lb = kb.get(bb);
-      void 0 !== Lb && Lb.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${bb} is shared: releaseHeldImage releases it once its last holder does`) : eb(bb)
+    function Tx(xx) {
+      const px = Ix.get(xx);
+      void 0 !== px && px.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${xx} is shared: releaseHeldImage releases it once its last holder does`) : Cx(xx)
     }
 
-    function eb(bb) {
-      var Lb;
-      const Qb = kb.get(bb);
-      void 0 !== Qb && (kb.delete(bb), Tb.get(Qb.key) === Qb && Tb.delete(Qb.key)), Gb.delete(bb);
-      const Yb = wb.get(bb);
-      if (Yb) return Yb.close(), void wb.delete(bb);
-      null === (Lb = Fb) || void 0 === Lb || Lb.Wrb(bb)
+    function Cx(xx) {
+      var px;
+      const gx = Ix.get(xx);
+      void 0 !== gx && (Ix.delete(xx), lx.get(gx.key) === gx && lx.delete(gx.key)), Nx.delete(xx);
+      const Zx = ax.get(xx);
+      if (Zx) return Zx.close(), void ax.delete(xx);
+      null === (px = sx) || void 0 === px || px.Cbx(xx)
     }
   },
-  44860: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/bloxd_wasm_models_bg.cfd43b2223bae0119a43.wasm"
+  44762: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/bloxd_wasm_models_bg.8a4767aec6c64ed36210.wasm"
   },
-  44856: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/bloxd_wasm_workers_bg.db90bcf491add5da29dd.wasm"
+  44758: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/bloxd_wasm_workers_bg.bd68f91389f7c0e37bf4.wasm"
   },
-  41568: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  41606: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  41560: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  41598: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  41576: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  41613: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  41555: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  41589: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  41563: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  41600: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  44851: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Vb,
-      g: () => Yb
+  44749: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Px,
+      g: () => Zx
     });
-    const Yb = {
+    const Zx = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new Qb.U(Qb(44856))
+        return new gx.U(gx(44758))
       }
     };
-    const Vb = {
+    const Px = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new Qb.U(Qb(44860))
+        return new gx.U(gx(44762))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

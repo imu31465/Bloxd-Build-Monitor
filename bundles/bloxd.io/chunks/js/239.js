@@ -1,260 +1,260 @@
 export const id = 239;
 export const ids = [238, 239];
 export const modules = {
-  36587: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      CAPPED_COUNTS_VISIT_CAP: () => Hb,
-      reportCappedWasmFailure: () => fb,
-      reportUncappedWasmFailure: () => rb,
-      reportWasmCrash: () => Vb,
-      reportWasmFailure: () => Sb
+  36737: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      CAPPED_COUNTS_VISIT_CAP: () => Ux,
+      reportCappedWasmFailure: () => fx,
+      reportUncappedWasmFailure: () => Fx,
+      reportWasmCrash: () => Px,
+      reportWasmFailure: () => bx
     });
-    var Yb = Qb(2219);
+    var Zx = gx(2215);
 
-    function Vb(bb) {
-      (0, Yb.reportClientError)("wasm_load", bb.message, bb.code)
+    function Px(xx) {
+      (0, Zx.reportClientError)("wasm_load", xx.message, xx.code)
     }
-    const Hb = Yb.MAX_ERRORS_PER_VISIT - 4;
+    const Ux = Zx.MAX_ERRORS_PER_VISIT - 4;
 
-    function Sb(bb, Lb, Qb, Vb) {
-      (0, Yb.reportClientError)(bb, Lb, Qb, !1, Yb.MAX_ERRORS_PER_VISIT, {
-        context: Vb
+    function bx(xx, px, gx, Px) {
+      (0, Zx.reportClientError)(xx, px, gx, !1, Zx.MAX_ERRORS_PER_VISIT, {
+        context: Px
       })
     }
 
-    function rb(bb, Lb, Qb, Vb) {
-      (0, Yb.reportClientError)(bb, Lb, Qb, !1, 1 / 0, {
-        context: Vb
+    function Fx(xx, px, gx, Px) {
+      (0, Zx.reportClientError)(xx, px, gx, !1, 1 / 0, {
+        context: Px
       })
     }
 
-    function fb(bb, Lb, Qb, Vb) {
-      (0, Yb.reportClientError)(bb, Lb, Qb, !1, Hb, {
-        context: Vb
+    function fx(xx, px, gx, Px) {
+      (0, Zx.reportClientError)(xx, px, gx, !1, Ux, {
+        context: Px
       })
     }
   },
-  39095: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => zb,
-      f: () => Jb,
-      i: () => eb,
-      m: () => Pb
+  39169: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => nx,
+      f: () => Tx,
+      j: () => Cx,
+      m: () => ox
     });
-    var Yb = Qb(39112),
-      Vb = Qb(2975),
-      Hb = Qb(39122),
-      Sb = Qb(2979),
-      rb = Qb(36587),
-      fb = Qb(2242),
-      mb = Qb(5026),
-      Ab = Qb(5305),
-      Fb = Qb(5298),
-      wb = Qb(39099),
-      Xb = Qb(2219),
-      Gb = Qb(39103),
-      Tb = Qb(39109),
-      kb = Qb(2972);
-    let ib = !1;
-    const ab = 40;
-    var lb = Qb(1005),
-      Nb = Qb(5622);
-    const sb = "bloxdWasmFailureReported";
+    var Zx = gx(39193),
+      Px = gx(3027),
+      Ux = gx(39212),
+      bx = gx(3032),
+      Fx = gx(36737),
+      fx = gx(2239),
+      zx = gx(5025),
+      kx = gx(5277),
+      sx = gx(5271),
+      ax = gx(39174),
+      wx = gx(2215),
+      Nx = gx(39179),
+      lx = gx(39188),
+      Ix = gx(3019);
+    let cx = !1;
+    const vx = 40;
+    var dx = gx(1012),
+      Yx = gx(5621);
+    const qx = "bloxdWasmFailureReported";
 
-    function xb() {
+    function hx() {
       return "undefined" === typeof WebAssembly
     }
 
-    function zb() {
-      return (0, Yb.e)()
+    function nx() {
+      return (0, Zx.g)()
     }
 
-    function Pb() {
-      if (xb()) return "this browser has no WebAssembly";
-      const bb = (0, Vb.p)();
-      return "compile" === bb || "instantiate" === bb ? `the core wasm didn't load here (${(0,Vb.h)()})` : null
+    function ox() {
+      if (hx()) return "this browser has no WebAssembly";
+      const xx = (0, Px.m)();
+      return "compile" === xx || "instantiate" === xx ? `the core wasm didn't load here (${(0,Px.f)()})` : null
     }
-    async function gb(bb) {
-      return await (0, lb.l)(), await (0, Hb.e)(Hb.c, void 0, bb)
+    async function Lx(xx) {
+      return await (0, dx.q)(), await (0, Ux.h)(Ux.e, void 0, xx)
     }
 
-    function Jb() {
-      xb() || (0, Nb.g)((() => {
-        gb()
+    function Tx() {
+      hx() || (0, Yx.d)((() => {
+        Lx()
       }))
     }
 
-    function eb() {
-      if (xb()) return async () => ((0, mb.i)("unsupported", 0), Kb("unsupported", "This browser has no WebAssembly"), !1);
-      const bb = {
+    function Cx() {
+      if (hx()) return async () => ((0, zx.l)("unsupported", 0), Hx("unsupported", "This browser has no WebAssembly"), !1);
+      const xx = {
         reloadFailedDownload: !0
       };
-      return gb(bb), async () => {
-        var Lb;
-        const Qb = performance.now();
-        await gb(bb);
-        const Yb = (performance.now() - Qb) / 1e3;
-        if ((0, Vb.R)()) return (0, mb.i)("ready", Yb), ib || (ib = !0, (0, Vb.Y)((() => {
-          if ("call" !== (0, Vb.p)()) return;
-          const bb = (0, Vb.n)(),
-            Lb = (0, wb.j)(bb, Vb.E, Vb.gb),
-            Qb = (0, Vb.w)().buffer.byteLength,
-            Yb = (0, wb.d)(Lb.kind, Lb.refusedBytes),
-            Hb = Yb ? "alloc_failed" : Lb.kind,
-            Sb = (0, Gb.l)(Qb),
-            rb = Yb ? `_r${Math.floor(Math.log2(Lb.refusedBytes))}` : "",
-            fb = (0, kb.b)();
-          null === fb && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
-          const mb = new Error((0, Tb.d)(bb, Qb, Lb));
-          if (bb instanceof Error && void 0 !== bb.stack) {
-            const Lb = bb.stack.split("\n"),
-              Qb = Lb.length > ab ? [...Lb.slice(0, ab / 2), ...Lb.slice(-ab / 2)] : Lb;
-            mb.stack = Qb.join("\n")
-          }(0, Xb.reportClientError)("wasm_load", mb, `wasm_call_${Hb}_${null!==fb&&void 0!==fb?fb:"unnamed"}_m${Sb}${rb}`)
-        }))), (0, Sb.Q)(Hb.c.url()) && (0, fb.c)((() => {
-          (0, rb.reportCappedWasmFailure)("wasm_load", Ab.e.message, Ab.e.code)
+      return Lx(xx), async () => {
+        var px;
+        const gx = performance.now();
+        await Lx(xx);
+        const Zx = (performance.now() - gx) / 1e3;
+        if ((0, Px.S)()) return (0, zx.l)("ready", Zx), cx || (cx = !0, (0, Px.W)((() => {
+          if ("call" !== (0, Px.m)()) return;
+          const xx = (0, Px.k)(),
+            px = (0, ax.i)(xx, Px.C, Px.fb),
+            gx = (0, Px.r)().buffer.byteLength,
+            Zx = (0, ax.d)(px.kind, px.refusedBytes),
+            Ux = Zx ? "alloc_failed" : px.kind,
+            bx = (0, Nx.h)(gx),
+            Fx = Zx ? `_r${Math.floor(Math.log2(px.refusedBytes))}` : "",
+            fx = (0, Ix.e)();
+          null === fx && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
+          const zx = new Error((0, lx.d)(xx, gx, px));
+          if (xx instanceof Error && void 0 !== xx.stack) {
+            const px = xx.stack.split("\n"),
+              gx = px.length > vx ? [...px.slice(0, vx / 2), ...px.slice(-vx / 2)] : px;
+            zx.stack = gx.join("\n")
+          }(0, wx.reportClientError)("wasm_load", zx, `wasm_call_${Ux}_${null!==fx&&void 0!==fx?fx:"unnamed"}_m${bx}${Fx}`)
+        }))), (0, bx.V)(Ux.e.url()) && (0, fx.d)((() => {
+          (0, Fx.reportCappedWasmFailure)("wasm_load", kx.d.message, kx.d.code)
         })), !0;
-        const lb = Fb.b[null !== (Lb = (0, Vb.p)()) && void 0 !== Lb ? Lb : "call"];
-        return (0, mb.i)(lb, Yb), Kb(lb, (0, Vb.h)()), !1
+        const dx = sx.e[null !== (px = (0, Px.m)()) && void 0 !== px ? px : "call"];
+        return (0, zx.l)(dx, Zx), Hx(dx, (0, Px.f)()), !1
       }
     }
 
-    function Kb(bb, Lb) {
-      (0, Fb.h)(sb, `Bloxd wasm ${bb}, so the game can't start: ${Lb}`, Lb, bb)
+    function Hx(xx, px) {
+      (0, sx.j)(qx, `Bloxd wasm ${xx}, so the game can't start: ${px}`, px, xx)
     }
   },
-  39109: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => rb,
-      e: () => mb,
-      g: () => Sb,
-      i: () => Fb
+  39188: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      g: () => zx,
+      i: () => bx,
+      m: () => sx
     });
-    var Yb = Qb(39099),
-      Vb = Qb(7);
-    const Hb = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var Zx = gx(39174),
+      Px = gx(12);
+    const Ux = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function Sb(bb) {
-      if (bb instanceof WebAssembly.RuntimeError) return !0;
-      const Lb = bb instanceof Error ? bb.stack : void 0;
-      return "string" === typeof Lb && Hb.test(Lb)
+    function bx(xx) {
+      if (xx instanceof WebAssembly.RuntimeError) return !0;
+      const px = xx instanceof Error ? xx.stack : void 0;
+      return "string" === typeof px && Ux.test(px)
     }
 
-    function rb(bb, Lb, Qb) {
-      var Vb;
-      const Sb = bb instanceof Error ? bb.name : "thrown",
-        rb = (bb instanceof Error && null !== (Vb = bb.stack) && void 0 !== Vb ? Vb : "").split("\n").filter((bb => Hb.test(bb))).slice(0, 8).map((bb => bb.trim())),
-        fb = null === Lb ? "wasm memory unknown" : `wasm memory ${Math.round(Lb/2**20)} MB`,
-        mb = null === Qb.panic ? "" : `, panic: ${(0,Yb.f)(Qb.panic)}`,
-        Ab = `${Sb}: ${bb instanceof Error?bb.message:String(bb)}`;
-      return `${(0,Yb.l)(Qb.kind,Qb.refusedBytes)} ${Ab} (${fb})${mb}${rb.length>0?` | ${rb.join(" < ")}`:""}`
+    function Fx(xx, px, gx) {
+      var Px;
+      const bx = xx instanceof Error ? xx.name : "thrown",
+        Fx = (xx instanceof Error && null !== (Px = xx.stack) && void 0 !== Px ? Px : "").split("\n").filter((xx => Ux.test(xx))).slice(0, 8).map((xx => xx.trim())),
+        fx = null === px ? "wasm memory unknown" : `wasm memory ${Math.round(px/2**20)} MB`,
+        zx = null === gx.panic ? "" : `, panic: ${(0,Zx.h)(gx.panic)}`,
+        kx = `${bx}: ${xx instanceof Error?xx.message:String(xx)}`;
+      return `${(0,Zx.k)(gx.kind,gx.refusedBytes)} ${kx} (${fx})${zx}${Fx.length>0?` | ${Fx.join(" < ")}`:""}`
     }
-    const fb = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const fx = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function mb(bb) {
-      var Lb;
-      let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(bb instanceof Error) || !fb.test(bb.message)) return {};
-      if (!("detached" in Qb)) return {
+    function zx(xx) {
+      var px;
+      let gx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(xx instanceof Error) || !fx.test(xx.message)) return {};
+      if (!("detached" in gx)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, Vb.V)(null === (Lb = (0, Vb.O)(Qb, "detached")) || void 0 === Lb ? void 0 : Lb.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, Px.R)(null === (px = (0, Px.L)(gx, "detached")) || void 0 === px ? void 0 : px.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const Ab = 500;
+    const kx = 500;
 
-    function Fb(bb) {
-      let Lb = "[object Object]";
+    function sx(xx) {
+      let px = "[object Object]";
       try {
-        Lb = String(bb)
+        px = String(xx)
       } catch {}
-      if ("[object Object]" !== Lb) return Lb;
+      if ("[object Object]" !== px) return px;
       try {
-        var Qb, Yb;
-        return null !== (Qb = null === (Yb = JSON.stringify(bb)) || void 0 === Yb ? void 0 : Yb.slice(0, Ab)) && void 0 !== Qb ? Qb : Lb
+        var gx, Zx;
+        return null !== (gx = null === (Zx = JSON.stringify(xx)) || void 0 === Zx ? void 0 : Zx.slice(0, kx)) && void 0 !== gx ? gx : px
       } catch {
-        return Lb
+        return px
       }
     }
   },
-  39137: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/bloxd_wasm_bg.f79e172d7f70f1472379.wasm"
+  39239: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/bloxd_wasm_bg.88e525fdec45ed00e8e7.wasm"
   },
-  39116: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/bloxd_wasm_textures_bg.3a1d080c53eb1007c983.wasm"
+  39208: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/bloxd_wasm_textures_bg.0ef48f2da37245ebd552.wasm"
   },
-  39124: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      SL: () => Yb,
-      EnvelopeKind: () => Vb,
-      HQ: () => Hb,
-      PhysicsEngine: () => Sb,
-      XQ: () => rb,
-      PQ: () => fb,
-      UV: () => mb,
-      LH: () => Ab,
-      MH: () => Fb,
-      AS: () => wb,
-      PS: () => Xb,
-      IS: () => Gb,
-      ES: () => Tb,
-      US: () => kb,
-      default: () => zL,
-      initSync: () => xL,
-      Or: () => ib,
-      xf: () => ab,
-      fA: () => lb,
-      EF: () => Nb,
-      OF: () => sb,
-      BF: () => xb,
-      hF: () => zb,
-      tF: () => Pb,
-      CF: () => gb,
-      qF: () => Jb,
-      uF: () => eb,
-      cF: () => Kb,
-      yF: () => pb,
-      WF: () => Mb,
-      DF: () => ob
+  39219: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      sx: () => Zx,
+      EnvelopeKind: () => Px,
+      tx: () => Ux,
+      PhysicsEngine: () => bx,
+      ip: () => Fx,
+      wg: () => fx,
+      eg: () => zx,
+      VP: () => kx,
+      OF: () => sx,
+      xf: () => ax,
+      fs: () => wx,
+      ns: () => Nx,
+      Ds: () => lx,
+      Qs: () => Ix,
+      default: () => np,
+      initSync: () => hp,
+      Ks: () => cx,
+      Ws: () => vx,
+      Os: () => dx,
+      Vs: () => Yx,
+      Ms: () => qx,
+      Gs: () => hx,
+      Ss: () => nx,
+      Es: () => ox,
+      Rs: () => Lx,
+      xa: () => Tx,
+      ga: () => Cx,
+      Za: () => Hx,
+      Pa: () => Bx,
+      Ua: () => ex,
+      ba: () => Xx
     });
-    class Yb {
+    class Zx {
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Ib.unregister(this), bb
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Dx.unregister(this), xx
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        lL.tbzr(bb, 0)
+        const xx = this.__destroy_into_raw();
+        dp.ViFz(xx, 0)
       }
-      UF() {
-        const bb = lL.bpHt(this.__wbg_ptr);
-        if (bb[2]) throw wL(bb[1]);
-        return bb[0] >>> 0
+      Fa() {
+        const xx = dp.LzZo(this.__wbg_ptr);
+        if (xx[2]) throw ap(xx[1]);
+        return xx[0] >>> 0
       }
       capacity() {
-        return lL.aSA1(this.__wbg_ptr) >>> 0
+        return dp.fXj2(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const bb = lL.NEU8();
-        return this.__wbg_ptr = bb, Ib.register(this, this.__wbg_ptr, this), this
+        const xx = dp.LFV0();
+        return this.__wbg_ptr = xx, Dx.register(this, this.__wbg_ptr, this), this
       }
-      ZF() {
-        return lL.huMF(this.__wbg_ptr) >>> 0
+      fa() {
+        return dp.Nsmx(this.__wbg_ptr) >>> 0
       }
-      nF(bb) {
-        const Lb = lL.GlA2(this.__wbg_ptr, bb);
-        if (Lb[2]) throw wL(Lb[1]);
-        return Lb[0] >>> 0
+      za(xx) {
+        const px = dp.HAv5(this.__wbg_ptr, xx);
+        if (px[2]) throw ap(px[1]);
+        return px[0] >>> 0
       }
-      vF(bb) {
-        const Lb = lL.rFr0(this.__wbg_ptr, bb);
-        if (Lb[2]) throw wL(Lb[1]);
-        return Lb[0] >>> 0
+      ka(xx) {
+        const px = dp.OB2T(this.__wbg_ptr, xx);
+        if (px[2]) throw ap(px[1]);
+        return px[0] >>> 0
       }
     }
-    Symbol.dispose && (Yb.prototype[Symbol.dispose] = Yb.prototype.free);
-    const Vb = Object.freeze({
+    Symbol.dispose && (Zx.prototype[Symbol.dispose] = Zx.prototype.free);
+    const Px = Object.freeze({
       Js: 0,
       0: "Js",
       Error: 1,
@@ -276,1077 +276,1077 @@ export const modules = {
       StringType: 16,
       16: "StringType"
     });
-    class Hb {
+    class Ux {
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Eb.unregister(this), bb
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Jx.unregister(this), xx
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        lL.MDdx(bb, 0)
+        const xx = this.__destroy_into_raw();
+        dp.bn7R(xx, 0)
       }
-      bw(bb, Lb) {
-        const Qb = lL.QtxB(this.__wbg_ptr, bb, Lb);
-        if (Qb[2]) throw wL(Qb[1]);
-        return Qb[0] >>> 0
+      Na(xx, px) {
+        const gx = dp.n2Um(this.__wbg_ptr, xx, px);
+        if (gx[2]) throw ap(gx[1]);
+        return gx[0] >>> 0
       }
-      Lw(bb) {
-        const Lb = lL.qsLO(this.__wbg_ptr, bb);
-        if (Lb[2]) throw wL(Lb[1]);
-        return Lb[0] >>> 0
+      la(xx) {
+        const px = dp.wVEh(this.__wbg_ptr, xx);
+        if (px[2]) throw ap(px[1]);
+        return px[0] >>> 0
       }
-      Qw() {
-        lL.PVSn(this.__wbg_ptr)
+      Ia() {
+        dp.MW82(this.__wbg_ptr)
       }
-      static Yw() {
-        return lL.dsqB() >>> 0
+      static ca() {
+        return dp.mYuS() >>> 0
       }
-      Vw() {
-        return lL.WOLw(this.__wbg_ptr) >>> 0
+      va() {
+        return dp.TGts(this.__wbg_ptr) >>> 0
       }
-      Hw() {
-        const bb = lL.ofZT(this.__wbg_ptr);
-        return 0 === bb[0] ? void 0 : bb[1]
+      da() {
+        const xx = dp.HU8E(this.__wbg_ptr);
+        return 0 === xx[0] ? void 0 : xx[1]
       }
-      Sw() {
-        return lL.Kfpq(this.__wbg_ptr) >>> 0
+      Ya() {
+        return dp.Vam2(this.__wbg_ptr) >>> 0
       }
-      rw() {
-        return lL.iTrt(this.__wbg_ptr) >>> 0
+      qa() {
+        return dp.Rv3x(this.__wbg_ptr) >>> 0
       }
-      static dF() {
-        return lL.xfnM() >>> 0
+      static aa() {
+        return dp.vljp() >>> 0
       }
       constructor() {
-        const bb = lL.lc6a();
-        return this.__wbg_ptr = bb, Eb.register(this, this.__wbg_ptr, this), this
+        const xx = dp.JZAQ();
+        return this.__wbg_ptr = xx, Jx.register(this, this.__wbg_ptr, this), this
       }
-      fw() {
-        return lL.FW14(this.__wbg_ptr) >>> 0
+      ha() {
+        return dp.sNwg(this.__wbg_ptr) >>> 0
       }
-      mw() {
-        return lL.P3CK(this.__wbg_ptr) >>> 0
+      na() {
+        return dp.JK0t(this.__wbg_ptr) >>> 0
       }
-      Aw() {
-        return lL.PpMY(this.__wbg_ptr) >>> 0
+      oa() {
+        return dp.EGvh(this.__wbg_ptr) >>> 0
       }
-      RF(bb) {
-        return lL.LNip(this.__wbg_ptr, bb) >>> 0
+      sa(xx) {
+        return dp.W5E4(this.__wbg_ptr, xx) >>> 0
       }
-      reserve(bb, Lb) {
-        const Qb = lL.o4Fz(this.__wbg_ptr, bb, Lb);
-        if (Qb[1]) throw wL(Qb[0])
+      reserve(xx, px) {
+        const gx = dp.Ikv8(this.__wbg_ptr, xx, px);
+        if (gx[1]) throw ap(gx[0])
       }
-      Xw(bb, Lb) {
-        const Qb = fL(bb, lL.LVf4),
-          Yb = NL;
-        lL.Ap6o(this.__wbg_ptr, Qb, Yb, Lb)
+      Ca(xx, px) {
+        const gx = fp(xx, dp.hKbz),
+          Zx = Yp;
+        dp.yKmp(this.__wbg_ptr, gx, Zx, px)
       }
       text() {
-        let bb, Lb;
+        let xx, px;
         try {
-          const Qb = lL.M8lS(this.__wbg_ptr);
-          return bb = Qb[0], Lb = Qb[1], vb(Qb[0], Qb[1])
+          const gx = dp.Tpuz(this.__wbg_ptr);
+          return xx = gx[0], px = gx[1], jx(gx[0], gx[1])
         } finally {
-          lL.yAuU(bb, Lb, 1)
+          dp.wCuy(xx, px, 1)
         }
       }
     }
-    Symbol.dispose && (Hb.prototype[Symbol.dispose] = Hb.prototype.free);
-    class Sb {
+    Symbol.dispose && (Ux.prototype[Symbol.dispose] = Ux.prototype.free);
+    class bx {
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Ob.unregister(this), bb
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Qx.unregister(this), xx
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        lL.fsxg(bb, 0)
+        const xx = this.__destroy_into_raw();
+        dp.LmVi(xx, 0)
       }
-      Tw(bb, Lb) {
-        cb(Lb, Yb);
-        const Qb = lL.G1U9(this.__wbg_ptr, bb, Lb.__wbg_ptr);
-        if (Qb[2]) throw wL(Qb[1]);
-        return Qb[0] >>> 0
+      Ba(xx, px) {
+        Gx(px, Zx);
+        const gx = dp.KxfU(this.__wbg_ptr, xx, px.__wbg_ptr);
+        if (gx[2]) throw ap(gx[1]);
+        return gx[0] >>> 0
       }
-      kw() {
-        const bb = lL.uAWQ(this.__wbg_ptr);
-        if (bb[1]) throw wL(bb[0])
+      ea() {
+        const xx = dp.dCCx(this.__wbg_ptr);
+        if (xx[1]) throw ap(xx[0])
       }
-      Nw(bb, Lb, Qb, Yb, Vb, Hb, Sb, fb, mb, Ab, Fb) {
-        cb(bb, rb);
-        const wb = lL.Fwbe(this.__wbg_ptr, bb.__wbg_ptr, Lb, Qb, Yb, Vb, Hb, Sb, fb, mb, Ab, Fb);
-        if (wb[2]) throw wL(wb[1]);
-        return wb[0]
+      Ja(xx, px, gx, Zx, Px, Ux, bx, fx, zx, kx, sx) {
+        Gx(xx, Fx);
+        const ax = dp.Eoo1(this.__wbg_ptr, xx.__wbg_ptr, px, gx, Zx, Px, Ux, bx, fx, zx, kx, sx);
+        if (ax[2]) throw ap(ax[1]);
+        return ax[0]
       }
-      sw() {
-        const bb = lL.c4Nt(this.__wbg_ptr);
-        var Lb = yb(bb[0], bb[1]).slice();
-        return lL.yAuU(bb[0], 8 * bb[1], 8), Lb
+      Qa() {
+        const xx = dp.hNuI(this.__wbg_ptr);
+        var px = Sx(xx[0], xx[1]).slice();
+        return dp.wCuy(xx[0], 8 * xx[1], 8), px
       }
-      xw() {
-        return lL.UEAJ(this.__wbg_ptr) >>> 0
+      Ka() {
+        return dp.MPcH(this.__wbg_ptr) >>> 0
       }
-      zw() {
-        return lL.aJOl(this.__wbg_ptr) >>> 0
+      Wa() {
+        return dp.Az4a(this.__wbg_ptr) >>> 0
       }
-      Pw() {
-        return lL.HTJt(this.__wbg_ptr) >>> 0
+      Oa() {
+        return dp.KmPu(this.__wbg_ptr) >>> 0
       }
-      constructor(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb) {
-        const fb = lL.CPfO(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb);
-        if (fb[2]) throw wL(fb[1]);
-        return this.__wbg_ptr = fb[0], Ob.register(this, this.__wbg_ptr, this), this
+      constructor(xx, px, gx, Zx, Px, Ux, bx, Fx) {
+        const fx = dp.vvyS(xx, px, gx, Zx, Px, Ux, bx, Fx);
+        if (fx[2]) throw ap(fx[1]);
+        return this.__wbg_ptr = fx[0], Qx.register(this, this.__wbg_ptr, this), this
       }
-      ew(bb) {
-        cb(bb, Yb);
-        const Lb = lL.p2Tn(this.__wbg_ptr, bb.__wbg_ptr);
-        if (Lb[2]) throw wL(Lb[1]);
-        return Lb[0] >>> 0
+      Ga(xx) {
+        Gx(xx, Zx);
+        const px = dp.nPFt(this.__wbg_ptr, xx.__wbg_ptr);
+        if (px[2]) throw ap(px[1]);
+        return px[0] >>> 0
       }
-      Kw(bb) {
-        const Lb = lL.wHx3(this.__wbg_ptr, bb);
-        if (Lb[1]) throw wL(Lb[0])
+      Sa(xx) {
+        const px = dp.xCaD(this.__wbg_ptr, xx);
+        if (px[1]) throw ap(px[0])
       }
-      pw() {
-        return lL.tMgp(this.__wbg_ptr) >>> 0
+      ua() {
+        return dp.u8ly(this.__wbg_ptr) >>> 0
       }
-      resume(bb, Lb) {
-        cb(bb, rb), cb(Lb, Yb);
-        const Qb = lL.jPgO(this.__wbg_ptr, bb.__wbg_ptr, Lb.__wbg_ptr);
-        if (Qb[2]) throw wL(Qb[1]);
-        return Qb[0] >>> 0
+      resume(xx, px) {
+        Gx(xx, Fx), Gx(px, Zx);
+        const gx = dp.DWzT(this.__wbg_ptr, xx.__wbg_ptr, px.__wbg_ptr);
+        if (gx[2]) throw ap(gx[1]);
+        return gx[0] >>> 0
       }
-      Ew(bb) {
-        const Lb = lL.S6J7(this.__wbg_ptr, bb);
-        if (Lb[1]) throw wL(Lb[0])
+      ja(xx) {
+        const px = dp.Rspl(this.__wbg_ptr, xx);
+        if (px[1]) throw ap(px[0])
       }
-      hw(bb, Lb) {
-        cb(Lb, Yb);
-        const Qb = lL.jYfL(this.__wbg_ptr, bb, Lb.__wbg_ptr);
-        if (Qb[1]) throw wL(Qb[0])
+      xw(xx, px) {
+        Gx(px, Zx);
+        const gx = dp.QW7q(this.__wbg_ptr, xx, px.__wbg_ptr);
+        if (gx[1]) throw ap(gx[0])
       }
-      qw(bb) {
-        const Lb = AL(bb, lL.LVf4),
-          Qb = NL,
-          Yb = lL.RgkG(this.__wbg_ptr, Lb, Qb);
-        if (Yb[1]) throw wL(Yb[0])
+      Zw(xx) {
+        const px = kp(xx, dp.hKbz),
+          gx = Yp,
+          Zx = dp.nhqj(this.__wbg_ptr, px, gx);
+        if (Zx[1]) throw ap(Zx[0])
       }
-      aw(bb, Lb, Qb, Yb, Vb, Hb) {
-        const Sb = lL.iDVy(this.__wbg_ptr, bb, Lb, Qb, Yb, Vb, Hb);
-        if (Sb[1]) throw wL(Sb[0])
+      ya(xx, px, gx, Zx, Px, Ux) {
+        const bx = dp.vT9u(this.__wbg_ptr, xx, px, gx, Zx, Px, Ux);
+        if (bx[1]) throw ap(bx[0])
       }
-      lw(bb, Lb, Qb, Yb) {
-        const Vb = fL(bb, lL.LVf4),
-          Hb = NL,
-          Sb = AL(Lb, lL.LVf4),
-          rb = NL,
-          fb = AL(Qb, lL.LVf4),
-          mb = NL,
-          Ab = AL(Yb, lL.LVf4),
-          Fb = NL,
-          wb = lL.DXMz(this.__wbg_ptr, Vb, Hb, Sb, rb, fb, mb, Ab, Fb);
-        if (wb[1]) throw wL(wb[0])
+      Da(xx, px, gx, Zx) {
+        const Px = fp(xx, dp.hKbz),
+          Ux = Yp,
+          bx = kp(px, dp.hKbz),
+          Fx = Yp,
+          fx = kp(gx, dp.hKbz),
+          zx = Yp,
+          kx = kp(Zx, dp.hKbz),
+          sx = Yp,
+          ax = dp.WDgR(this.__wbg_ptr, Px, Ux, bx, Fx, fx, zx, kx, sx);
+        if (ax[1]) throw ap(ax[0])
       }
-      yw(bb, Lb) {
-        cb(Lb, Yb);
-        const Qb = lL.uHV6(this.__wbg_ptr, bb, Lb.__wbg_ptr);
-        if (Qb[1]) throw wL(Qb[0])
+      Uw(xx, px) {
+        Gx(px, Zx);
+        const gx = dp.jQlM(this.__wbg_ptr, xx, px.__wbg_ptr);
+        if (gx[1]) throw ap(gx[0])
       }
-      Jw(bb, Lb, Qb) {
-        const Yb = lL.WEtl(this.__wbg_ptr, bb, Lb, Qb);
-        if (Yb[1]) throw wL(Yb[0])
+      Ma(xx, px, gx) {
+        const Zx = dp.rUkt(this.__wbg_ptr, xx, px, gx);
+        if (Zx[1]) throw ap(Zx[0])
       }
-      Dw(bb, Lb, Qb, Yb, Vb, Hb, Sb, fb, mb, Ab) {
-        cb(bb, rb);
-        return lL.cCBP(this.__wbg_ptr, bb.__wbg_ptr, Lb, Qb, Yb, Vb, Hb, Sb, fb, mb, Ab)
+      Fw(xx, px, gx, Zx, Px, Ux, bx, fx, zx, kx) {
+        Gx(xx, Fx);
+        return dp.kodS(this.__wbg_ptr, xx.__wbg_ptr, px, gx, Zx, Px, Ux, bx, fx, zx, kx)
       }
     }
-    Symbol.dispose && (Sb.prototype[Symbol.dispose] = Sb.prototype.free);
-    class rb {
-      static __wrap(bb) {
-        const Lb = Object.create(rb.prototype);
-        return Lb.__wbg_ptr = bb, Bb.register(Lb, Lb.__wbg_ptr, Lb), Lb
+    Symbol.dispose && (bx.prototype[Symbol.dispose] = bx.prototype.free);
+    class Fx {
+      static __wrap(xx) {
+        const px = Object.create(Fx.prototype);
+        return px.__wbg_ptr = xx, Kx.register(px, px.__wbg_ptr, px), px
       }
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Bb.unregister(this), bb
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Kx.unregister(this), xx
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        lL.Hnvn(bb, 0)
+        const xx = this.__destroy_into_raw();
+        dp.BypT(xx, 0)
       }
-      Zw(bb) {
-        const Lb = lL.NYSU(this.__wbg_ptr, bb);
-        if (Lb[2]) throw wL(Lb[1]);
-        return Lb[0] >>> 0
+      zw(xx) {
+        const px = dp.hFyJ(this.__wbg_ptr, xx);
+        if (px[2]) throw ap(px[1]);
+        return px[0] >>> 0
       }
-      nw(bb, Lb, Qb) {
-        return lL.eDAK(this.__wbg_ptr, bb, Lb, Qb)
+      kw(xx, px, gx) {
+        return dp.Xuqr(this.__wbg_ptr, xx, px, gx)
       }
-      Rw(bb, Lb, Qb) {
-        return lL.MRpw(this.__wbg_ptr, bb, Lb, Qb) >>> 0
+      sw(xx, px, gx) {
+        return dp.iifV(this.__wbg_ptr, xx, px, gx) >>> 0
       }
-      dw(bb, Lb, Qb, Yb) {
-        return 0 !== lL.y92Z(this.__wbg_ptr, bb, Lb, Qb, Yb)
+      aw(xx, px, gx, Zx) {
+        return 0 !== dp.ai4E(this.__wbg_ptr, xx, px, gx, Zx)
       }
-      bX() {
-        lL.NQ3n(this.__wbg_ptr)
+      ww() {
+        dp.ULb2(this.__wbg_ptr)
       }
-      LX(bb) {
-        const Lb = lL.Gbcw(this.__wbg_ptr, bb);
-        if (Lb[3]) throw wL(Lb[2]);
-        var Qb = Db(Lb[0], Lb[1]).slice();
-        return lL.yAuU(Lb[0], 1 * Lb[1], 1), Qb
+      Nw(xx) {
+        const px = dp.MXlO(this.__wbg_ptr, xx);
+        if (px[3]) throw ap(px[2]);
+        var gx = ix(px[0], px[1]).slice();
+        return dp.wCuy(px[0], 1 * px[1], 1), gx
       }
-      evict(bb, Lb) {
-        return lL.qlKh(this.__wbg_ptr, bb, Lb) >>> 0
+      evict(xx, px) {
+        return dp.eESv(this.__wbg_ptr, xx, px) >>> 0
       }
-      QX() {
-        lL.zoHC(this.__wbg_ptr)
+      lw() {
+        dp.QBaW(this.__wbg_ptr)
       }
-      YX(bb, Lb, Qb) {
-        lL.NJfZ(this.__wbg_ptr, bb, Lb, Qb)
+      Iw(xx, px, gx) {
+        dp.uhdJ(this.__wbg_ptr, xx, px, gx)
       }
-      VX(bb) {
-        const Lb = lL.gaAd(this.__wbg_ptr, bb);
-        if (Lb[1]) throw wL(Lb[0])
+      dw(xx) {
+        const px = dp.GzNP(this.__wbg_ptr, xx);
+        if (px[1]) throw ap(px[0])
       }
-      HX() {
-        return lL.iJBo(this.__wbg_ptr) >>> 0
+      Yw() {
+        return dp.oOi7(this.__wbg_ptr) >>> 0
       }
-      SX() {
-        return lL.Dbyg(this.__wbg_ptr) >>> 0
+      qw() {
+        return dp.pTQZ(this.__wbg_ptr) >>> 0
       }
-      rX(bb, Lb, Qb) {
-        lL.nOPr(this.__wbg_ptr, bb, Lb, Qb)
+      hw(xx, px, gx) {
+        dp.Td2n(this.__wbg_ptr, xx, px, gx)
       }
-      fX(bb, Lb, Qb) {
-        lL.owKj(this.__wbg_ptr, bb, Lb, Qb)
-      }
-      mX() {
-        return lL.gaNn(this.__wbg_ptr) >>> 0
-      }
-      AX() {
-        return lL.BmSR(this.__wbg_ptr) >>> 0
-      }
-      constructor() {
-        const bb = lL.M2TV();
-        return this.__wbg_ptr = bb, Bb.register(this, this.__wbg_ptr, this), this
-      }
-      static FX() {
-        const bb = lL.DDHV();
-        return rb.__wrap(bb)
-      }
-      wX() {
-        return lL.p9Wu(this.__wbg_ptr) >>> 0
-      }
-      XX() {
-        return lL.RDOI(this.__wbg_ptr) >>> 0
-      }
-      GX(bb, Lb, Qb, Yb) {
-        const Vb = lL.ju7E(this.__wbg_ptr, bb, Lb, Qb, Yb);
-        if (Vb[1]) throw wL(Vb[0])
-      }
-      TX() {
-        return lL.JBq2(this.__wbg_ptr) >>> 0
-      }
-      kX() {
-        return lL.RXzF(this.__wbg_ptr) >>> 0
-      }
-      iX(bb, Lb, Qb, Yb) {
-        lL.hbhr(this.__wbg_ptr, bb, Lb, Qb, Yb)
-      }
-      aX(bb) {
-        lL.vyLw(this.__wbg_ptr, bb)
-      }
-      NX(bb) {
-        const Lb = mL(bb, lL.LVf4),
-          Qb = NL;
-        lL.OjmB(this.__wbg_ptr, Lb, Qb)
-      }
-      xX(bb, Lb, Qb, Yb, Vb) {
-        const Hb = mL(Lb, lL.LVf4),
-          Sb = NL,
-          rb = fL(Qb, lL.LVf4),
-          fb = NL,
-          mb = AL(Yb, lL.LVf4),
-          Ab = NL,
-          Fb = lL.gqI2(this.__wbg_ptr, bb, Hb, Sb, rb, fb, mb, Ab, Vb);
-        if (Fb[1]) throw wL(Fb[0])
-      }
-      sX(bb, Lb, Qb, Yb) {
-        const Vb = mL(bb, lL.LVf4),
-          Hb = NL,
-          Sb = fL(Lb, lL.LVf4),
-          rb = NL,
-          fb = AL(Qb, lL.LVf4),
-          mb = NL,
-          Ab = mL(Yb, lL.LVf4),
-          Fb = NL,
-          wb = lL.jgWX(this.__wbg_ptr, Vb, Hb, Sb, rb, fb, mb, Ab, Fb);
-        if (wb[1]) throw wL(wb[0])
-      }
-      JX(bb) {
-        const Lb = mL(bb, lL.LVf4),
-          Qb = NL,
-          Yb = lL.L2Ve(this.__wbg_ptr, Lb, Qb);
-        if (Yb[1]) throw wL(Yb[0])
-      }
-      eX() {
-        return lL.joQs(this.__wbg_ptr) >>> 0
-      }
-      KX(bb) {
-        const Lb = lL.dcAy(this.__wbg_ptr, bb);
-        if (Lb[2]) throw wL(Lb[1]);
-        return Lb[0] >>> 0
-      }
-      steer() {
-        return lL.sEjQ(this.__wbg_ptr) >>> 0
-      }
-      pX() {
-        const bb = lL.MTog(this.__wbg_ptr);
-        var Lb = yb(bb[0], bb[1]).slice();
-        return lL.yAuU(bb[0], 8 * bb[1], 8), Lb
-      }
-      MX() {
-        return lL.KvLP(this.__wbg_ptr) >>> 0
+      nw(xx, px, gx) {
+        dp.fcCG(this.__wbg_ptr, xx, px, gx)
       }
       ow() {
-        const bb = lL.YgLy(this.__wbg_ptr);
-        var Lb, Qb, Yb = (Lb = bb[0], Qb = bb[1], Lb >>>= 0, (null !== nb && 0 !== nb.byteLength || (nb = new Int32Array(lL.memory.buffer)), nb).subarray(Lb / 4, Lb / 4 + Qb)).slice();
-        return lL.yAuU(bb[0], 4 * bb[1], 4), Yb
+        return dp.cI6g(this.__wbg_ptr) >>> 0
       }
-    }
-    Symbol.dispose && (rb.prototype[Symbol.dispose] = rb.prototype.free);
-    class fb {
-      __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, hb.unregister(this), bb
-      }
-      free() {
-        const bb = this.__destroy_into_raw();
-        lL.oMQ4(bb, 0)
-      }
-      NF(bb) {
-        const Lb = fL(bb, lL.LVf4),
-          Qb = NL,
-          Yb = lL.jGzG(this.__wbg_ptr, Lb, Qb);
-        if (Yb[1]) throw wL(Yb[0])
-      }
-      oX() {
-        return lL.m7nd(this.__wbg_ptr) >>> 0
-      }
-      jX() {
-        return lL.MdFC(this.__wbg_ptr) >>> 0
+      Lw() {
+        return dp.ABAq(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const bb = lL.zdNV();
-        return this.__wbg_ptr = bb, hb.register(this, this.__wbg_ptr, this), this
+        const xx = dp.wsxw();
+        return this.__wbg_ptr = xx, Kx.register(this, this.__wbg_ptr, this), this
       }
-      run(bb, Lb) {
-        cb(bb, rb);
-        const Qb = lL.IlNZ(this.__wbg_ptr, bb.__wbg_ptr, Lb);
-        if (Qb[2]) throw wL(Qb[1]);
-        return Qb[0] >>> 0
+      static Tw() {
+        const xx = dp.LAL5();
+        return Fx.__wrap(xx)
       }
-      IX(bb) {
-        const Lb = fL(bb, lL.LVf4),
-          Qb = NL;
-        lL.BOTG(this.__wbg_ptr, Lb, Qb)
+      Cw() {
+        return dp.xW2P(this.__wbg_ptr) >>> 0
       }
-      EX(bb) {
-        const Lb = fL(bb, lL.LVf4),
-          Qb = NL;
-        lL.tF8o(this.__wbg_ptr, Lb, Qb)
+      Hw() {
+        return dp.JSlQ(this.__wbg_ptr) >>> 0
+      }
+      Bw(xx, px, gx, Zx) {
+        const Px = dp.yucw(this.__wbg_ptr, xx, px, gx, Zx);
+        if (Px[1]) throw ap(Px[0])
+      }
+      ew() {
+        return dp.zCw8(this.__wbg_ptr) >>> 0
+      }
+      Xw() {
+        return dp.taUq(this.__wbg_ptr) >>> 0
+      }
+      yw(xx, px, gx, Zx) {
+        dp.u1EF(this.__wbg_ptr, xx, px, gx, Zx)
+      }
+      Dw(xx) {
+        dp.E2fZ(this.__wbg_ptr, xx)
+      }
+      Qw(xx) {
+        const px = zp(xx, dp.hKbz),
+          gx = Yp;
+        dp.c7OW(this.__wbg_ptr, px, gx)
+      }
+      Ww(xx, px, gx, Zx, Px) {
+        const Ux = zp(px, dp.hKbz),
+          bx = Yp,
+          Fx = fp(gx, dp.hKbz),
+          fx = Yp,
+          zx = kp(Zx, dp.hKbz),
+          kx = Yp,
+          sx = dp.V2Kk(this.__wbg_ptr, xx, Ux, bx, Fx, fx, zx, kx, Px);
+        if (sx[1]) throw ap(sx[0])
+      }
+      Kw(xx, px, gx, Zx) {
+        const Px = zp(xx, dp.hKbz),
+          Ux = Yp,
+          bx = fp(px, dp.hKbz),
+          Fx = Yp,
+          fx = kp(gx, dp.hKbz),
+          zx = Yp,
+          kx = zp(Zx, dp.hKbz),
+          sx = Yp,
+          ax = dp.LpUm(this.__wbg_ptr, Px, Ux, bx, Fx, fx, zx, kx, sx);
+        if (ax[1]) throw ap(ax[0])
+      }
+      Mw(xx) {
+        const px = zp(xx, dp.hKbz),
+          gx = Yp,
+          Zx = dp.jZn2(this.__wbg_ptr, px, gx);
+        if (Zx[1]) throw ap(Zx[0])
+      }
+      Gw() {
+        return dp.khao(this.__wbg_ptr) >>> 0
+      }
+      Sw(xx) {
+        const px = dp.CGjv(this.__wbg_ptr, xx);
+        if (px[2]) throw ap(px[1]);
+        return px[0] >>> 0
+      }
+      steer() {
+        return dp.M5VT(this.__wbg_ptr) >>> 0
+      }
+      uw() {
+        const xx = dp.vSBk(this.__wbg_ptr);
+        var px = Sx(xx[0], xx[1]).slice();
+        return dp.wCuy(xx[0], 8 * xx[1], 8), px
+      }
+      iw() {
+        return dp.ENdX(this.__wbg_ptr) >>> 0
+      }
+      ra() {
+        const xx = dp.oBYA(this.__wbg_ptr);
+        var px, gx, Zx = (px = xx[0], gx = xx[1], px >>>= 0, (null !== Ex && 0 !== Ex.byteLength || (Ex = new Int32Array(dp.memory.buffer)), Ex).subarray(px / 4, px / 4 + gx)).slice();
+        return dp.wCuy(xx[0], 4 * xx[1], 4), Zx
       }
     }
-    Symbol.dispose && (fb.prototype[Symbol.dispose] = fb.prototype.free);
-    class mb {
+    Symbol.dispose && (Fx.prototype[Symbol.dispose] = Fx.prototype.free);
+    class fx {
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, tb.unregister(this), bb
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Wx.unregister(this), xx
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        lL.oHNU(bb, 0)
+        const xx = this.__destroy_into_raw();
+        dp.utY2(xx, 0)
       }
-      BX(bb, Lb) {
-        const Qb = mL(bb, lL.LVf4),
-          Yb = NL;
-        return lL.M8ts(this.__wbg_ptr, Qb, Yb, Lb) >>> 0
+      vs(xx) {
+        const px = fp(xx, dp.hKbz),
+          gx = Yp,
+          Zx = dp.OsV6(this.__wbg_ptr, px, gx);
+        if (Zx[1]) throw ap(Zx[0])
       }
-      hX(bb, Lb, Qb) {
-        cb(bb, rb);
-        const Yb = mL(Qb, lL.LVf4),
-          Vb = NL,
-          Hb = lL.H1KJ(this.__wbg_ptr, bb.__wbg_ptr, Lb, Yb, Vb);
-        if (Hb[2]) throw wL(Hb[1]);
-        return Hb[0] >>> 0
+      rw() {
+        return dp.NfVJ(this.__wbg_ptr) >>> 0
       }
-      OX(bb) {
-        return lL.slic(this.__wbg_ptr, bb) >>> 0
+      mw() {
+        return dp.EjL2(this.__wbg_ptr) >>> 0
       }
       constructor() {
-        const bb = lL.bWlQ();
-        return this.__wbg_ptr = bb, tb.register(this, this.__wbg_ptr, this), this
+        const xx = dp.B8tm();
+        return this.__wbg_ptr = xx, Wx.register(this, this.__wbg_ptr, this), this
       }
-      scan(bb, Lb) {
-        cb(bb, rb);
-        const Qb = lL.mT4V(this.__wbg_ptr, bb.__wbg_ptr, Lb);
-        if (Qb[2]) throw wL(Qb[1]);
-        return Qb[0] >>> 0
+      run(xx, px) {
+        Gx(xx, Fx);
+        const gx = dp.LQx8(this.__wbg_ptr, xx.__wbg_ptr, px);
+        if (gx[2]) throw ap(gx[1]);
+        return gx[0] >>> 0
       }
-      qX(bb) {
-        const Lb = mL(bb, lL.LVf4),
-          Qb = NL;
-        lL.CfKP(this.__wbg_ptr, Lb, Qb)
+      Ew(xx) {
+        const px = fp(xx, dp.hKbz),
+          gx = Yp;
+        dp.vlWw(this.__wbg_ptr, px, gx)
       }
-      CX() {
-        return lL.NkrW(this.__wbg_ptr) >>> 0
-      }
-      tX() {
-        return lL.zLaG(this.__wbg_ptr) >>> 0
+      jw(xx) {
+        const px = fp(xx, dp.hKbz),
+          gx = Yp;
+        dp.b2U2(this.__wbg_ptr, px, gx)
       }
     }
-    Symbol.dispose && (mb.prototype[Symbol.dispose] = mb.prototype.free);
-    class Ab {
+    Symbol.dispose && (fx.prototype[Symbol.dispose] = fx.prototype.free);
+    class zx {
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Cb.unregister(this), bb
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, tx.unregister(this), xx
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        lL.UK8M(bb, 0)
+        const xx = this.__destroy_into_raw();
+        dp.LJdT(xx, 0)
       }
-      cX(bb) {
-        const Lb = lL.wRDy(this.__wbg_ptr, bb);
-        if (Lb[2]) throw wL(Lb[1]);
-        return Lb[0] >>> 0
+      Aw(xx, px) {
+        const gx = zp(xx, dp.hKbz),
+          Zx = Yp;
+        return dp.ezpp(this.__wbg_ptr, gx, Zx, px) >>> 0
       }
-      compute(bb, Lb, Qb, Yb) {
-        var Vb = SL(Yb) ? 0 : FL(Yb, lL.LVf4, lL.cjrB),
-          Hb = NL;
-        const Sb = lL.Ecf0(this.__wbg_ptr, bb, SL(Lb) ? Number.MAX_SAFE_INTEGER : Lb | 0, Qb, Vb, Hb);
-        if (Sb[2]) throw wL(Sb[1]);
-        return Sb[0] >>> 0
+      xN(xx, px, gx) {
+        Gx(xx, Fx);
+        const Zx = zp(gx, dp.hKbz),
+          Px = Yp,
+          Ux = dp.GyD0(this.__wbg_ptr, xx.__wbg_ptr, px, Zx, Px);
+        if (Ux[2]) throw ap(Ux[1]);
+        return Ux[0] >>> 0
       }
-      WX(bb) {
-        const Lb = FL(bb, lL.LVf4, lL.cjrB),
-          Qb = NL;
-        lL.MGJu(this.__wbg_ptr, Lb, Qb)
+      Rw(xx) {
+        return dp.Iy90(this.__wbg_ptr, xx) >>> 0
       }
-      DX() {
-        return lL.CCCZ(this.__wbg_ptr)
+      constructor() {
+        const xx = dp.tZxI();
+        return this.__wbg_ptr = xx, tx.register(this, this.__wbg_ptr, this), this
       }
-      UX(bb) {
-        return lL.ZYS4(this.__wbg_ptr, bb) >>> 0
+      scan(xx, px) {
+        Gx(xx, Fx);
+        const gx = dp.zDuS(this.__wbg_ptr, xx.__wbg_ptr, px);
+        if (gx[2]) throw ap(gx[1]);
+        return gx[0] >>> 0
       }
-      ZX() {
-        return lL.lIjj(this.__wbg_ptr) >>> 0
+      ZN(xx) {
+        const px = zp(xx, dp.hKbz),
+          gx = Yp;
+        dp.KbCe(this.__wbg_ptr, px, gx)
       }
-      vX() {
-        return lL.eHiZ(this.__wbg_ptr) >>> 0
+      gN() {
+        return dp.s1iI(this.__wbg_ptr) >>> 0
       }
-      RX(bb, Lb) {
-        const Qb = lL.HkCf(this.__wbg_ptr, bb, Lb);
-        if (Qb[1]) throw wL(Qb[0])
-      }
-      dX() {
-        return lL.QrX5(this.__wbg_ptr) >>> 0
-      }
-      bG() {
-        return lL.pIUc(this.__wbg_ptr) >>> 0
-      }
-      LG() {
-        return lL.g41u(this.__wbg_ptr) >>> 0
-      }
-      yX(bb, Lb, Qb) {
-        const Yb = fL(bb, lL.LVf4),
-          Vb = NL,
-          Hb = fL(Lb, lL.LVf4),
-          Sb = NL,
-          rb = lL.fKmX(this.__wbg_ptr, Yb, Vb, Hb, Sb, Qb);
-        if (rb[1]) throw wL(rb[0])
-      }
-      YG() {
-        return lL.gVuL(this.__wbg_ptr) >>> 0
-      }
-      mesh(bb, Lb, Qb, Yb, Vb) {
-        const Hb = lL.VnKx(this.__wbg_ptr, bb, Lb, Qb, Yb, Vb);
-        if (Hb[2]) throw wL(Hb[1]);
-        return Hb[0] >>> 0
-      }
-      constructor(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab, Fb, wb, Xb, Gb, Tb, kb, ib, ab, lb, Nb) {
-        const sb = rL(bb, lL.LVf4),
-          xb = NL,
-          zb = AL(Lb, lL.LVf4),
-          Pb = NL,
-          gb = fL(Qb, lL.LVf4),
-          Jb = NL,
-          eb = mL(Yb, lL.LVf4),
-          Kb = NL,
-          pb = mL(Vb, lL.LVf4),
-          Mb = NL,
-          ob = fL(Hb, lL.LVf4),
-          jb = NL,
-          Ib = fL(Sb, lL.LVf4),
-          Eb = NL,
-          Ob = AL(rb, lL.LVf4),
-          Bb = NL,
-          hb = AL(fb, lL.LVf4),
-          tb = NL,
-          qb = mL(mb, lL.LVf4),
-          ub = NL;
-        var cb = SL(Ab) ? 0 : rL(Ab, lL.LVf4),
-          yb = NL;
-        const Wb = fL(Fb, lL.LVf4),
-          Db = NL,
-          Ub = mL(wb, lL.LVf4),
-          Zb = NL;
-        var nb = SL(Xb) ? 0 : mL(Xb, lL.LVf4),
-          vb = NL,
-          Rb = SL(Gb) ? 0 : mL(Gb, lL.LVf4),
-          db = NL;
-        const bL = AL(Tb, lL.LVf4),
-          LL = NL,
-          QL = lL.LSZw(sb, xb, zb, Pb, gb, Jb, eb, Kb, pb, Mb, ob, jb, Ib, Eb, Ob, Bb, hb, tb, qb, ub, cb, yb, Wb, Db, Ub, Zb, nb, vb, Rb, db, bL, LL, kb, ib, ab, lb, Nb);
-        if (QL[2]) throw wL(QL[1]);
-        return this.__wbg_ptr = QL[0], Cb.register(this, this.__wbg_ptr, this), this
-      }
-      QG(bb, Lb) {
-        const Qb = fL(bb, lL.LVf4),
-          Yb = NL,
-          Vb = lL.askY(this.__wbg_ptr, Qb, Yb, Lb);
-        if (Vb[3]) throw wL(Vb[2]);
-        var Hb = Db(Vb[0], Vb[1]).slice();
-        return lL.yAuU(Vb[0], 1 * Vb[1], 1), Hb
-      }
-      VG(bb) {
-        lL.xwBE(this.__wbg_ptr, SL(bb) ? 16777215 : bb)
-      }
-      HG(bb) {
-        return lL.OOqt(this.__wbg_ptr, bb) >>> 0
-      }
-      rG() {
-        return lL.Ym0i(this.__wbg_ptr) >>> 0
-      }
-      SG() {
-        const bb = lL.Y0hr(this.__wbg_ptr);
-        if (bb[2]) throw wL(bb[1]);
-        return 0 !== bb[0]
-      }
-      fG() {
-        return lL.k4z0(this.__wbg_ptr) >>> 0
-      }
-      mG() {
-        return lL.Ohrg(this.__wbg_ptr) >>> 0
+      pN() {
+        return dp.JOkg(this.__wbg_ptr) >>> 0
       }
     }
-    Symbol.dispose && (Ab.prototype[Symbol.dispose] = Ab.prototype.free);
-    class Fb {
+    Symbol.dispose && (zx.prototype[Symbol.dispose] = zx.prototype.free);
+    class kx {
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, qb.unregister(this), bb
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Ox.unregister(this), xx
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        lL.zrZX(bb, 0)
+        const xx = this.__destroy_into_raw();
+        dp.BHg5(xx, 0)
       }
-      compute(bb, Lb, Qb, Yb) {
-        var Vb = SL(Yb) ? 0 : FL(Yb, lL.LVf4, lL.cjrB),
-          Hb = NL;
-        const Sb = lL.raVl(this.__wbg_ptr, bb, SL(Lb) ? Number.MAX_SAFE_INTEGER : Lb | 0, Qb, Vb, Hb);
-        if (Sb[2]) throw wL(Sb[1]);
-        return Sb[0] >>> 0
+      UN(xx) {
+        const px = dp.uhfc(this.__wbg_ptr, xx);
+        if (px[2]) throw ap(px[1]);
+        return px[0] >>> 0
       }
-      WX(bb) {
-        const Lb = FL(bb, lL.LVf4, lL.cjrB),
-          Qb = NL;
-        lL.Ijl6(this.__wbg_ptr, Lb, Qb)
+      compute(xx, px, gx, Zx) {
+        var Px = bp(Zx) ? 0 : sp(Zx, dp.hKbz, dp.Bew3),
+          Ux = Yp;
+        const bx = dp.pOVW(this.__wbg_ptr, xx, bp(px) ? Number.MAX_SAFE_INTEGER : px | 0, gx, Px, Ux);
+        if (bx[2]) throw ap(bx[1]);
+        return bx[0] >>> 0
       }
-      bG() {
-        return lL.I8f8(this.__wbg_ptr) >>> 0
+      FN(xx) {
+        const px = sp(xx, dp.hKbz, dp.Bew3),
+          gx = Yp;
+        dp.kyvZ(this.__wbg_ptr, px, gx)
       }
-      LG() {
-        return lL.MqIg(this.__wbg_ptr) >>> 0
+      fN() {
+        return dp.bTQu(this.__wbg_ptr)
       }
-      AG(bb) {
-        const Lb = lL.zCub(this.__wbg_ptr, bb);
-        if (Lb[2]) throw wL(Lb[1]);
-        return Lb[0] >>> 0
+      zN(xx) {
+        return dp.Rovy(this.__wbg_ptr, xx) >>> 0
       }
-      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
-        const Sb = rL(bb, lL.LVf4),
-          rb = NL,
-          fb = AL(Lb, lL.LVf4),
-          mb = NL,
-          Ab = fL(Qb, lL.LVf4),
-          Fb = NL,
-          wb = mL(Yb, lL.LVf4),
-          Xb = NL,
-          Gb = lL.sE6O(Sb, rb, fb, mb, Ab, Fb, wb, Xb, Vb, Hb);
-        if (Gb[2]) throw wL(Gb[1]);
-        return this.__wbg_ptr = Gb[0], qb.register(this, this.__wbg_ptr, this), this
+      kN() {
+        return dp.AYut(this.__wbg_ptr) >>> 0
       }
-      rG() {
-        return lL.IrEO(this.__wbg_ptr) >>> 0
+      sN() {
+        return dp.qxfp(this.__wbg_ptr) >>> 0
       }
-      SG() {
-        const bb = lL.Gf1m(this.__wbg_ptr);
-        if (bb[2]) throw wL(bb[1]);
-        return 0 !== bb[0]
+      aN(xx, px) {
+        const gx = dp.Yqd9(this.__wbg_ptr, xx, px);
+        if (gx[1]) throw ap(gx[0])
       }
-      fG() {
-        return lL.kFFx(this.__wbg_ptr) >>> 0
+      wN() {
+        return dp.FOkC(this.__wbg_ptr) >>> 0
+      }
+      NN() {
+        return dp.K4xh(this.__wbg_ptr) >>> 0
+      }
+      lN() {
+        return dp.nkY3(this.__wbg_ptr) >>> 0
+      }
+      bN(xx, px, gx) {
+        const Zx = fp(xx, dp.hKbz),
+          Px = Yp,
+          Ux = fp(px, dp.hKbz),
+          bx = Yp,
+          Fx = dp.tUl8(this.__wbg_ptr, Zx, Px, Ux, bx, gx);
+        if (Fx[1]) throw ap(Fx[0])
+      }
+      cN() {
+        return dp.x28r(this.__wbg_ptr) >>> 0
+      }
+      mesh(xx, px, gx, Zx, Px) {
+        const Ux = dp.qxUA(this.__wbg_ptr, xx, px, gx, Zx, Px);
+        if (Ux[2]) throw ap(Ux[1]);
+        return Ux[0] >>> 0
+      }
+      constructor(xx, px, gx, Zx, Px, Ux, bx, Fx, fx, zx, kx, sx, ax, wx, Nx, lx, Ix, cx, vx, dx, Yx) {
+        const qx = Fp(xx, dp.hKbz),
+          hx = Yp,
+          nx = kp(px, dp.hKbz),
+          ox = Yp,
+          Lx = fp(gx, dp.hKbz),
+          Tx = Yp,
+          Cx = zp(Zx, dp.hKbz),
+          Hx = Yp,
+          Bx = zp(Px, dp.hKbz),
+          ex = Yp,
+          Xx = fp(Ux, dp.hKbz),
+          yx = Yp,
+          Dx = fp(bx, dp.hKbz),
+          Jx = Yp,
+          Qx = kp(Fx, dp.hKbz),
+          Kx = Yp,
+          Wx = kp(fx, dp.hKbz),
+          tx = Yp,
+          Vx = zp(zx, dp.hKbz),
+          Mx = Yp;
+        var Gx = bp(kx) ? 0 : Fp(kx, dp.hKbz),
+          Sx = Yp;
+        const ux = fp(sx, dp.hKbz),
+          ix = Yp,
+          rx = zp(ax, dp.hKbz),
+          mx = Yp;
+        var Ex = bp(wx) ? 0 : zp(wx, dp.hKbz),
+          jx = Yp,
+          Rx = bp(Nx) ? 0 : zp(Nx, dp.hKbz),
+          Ax = Yp;
+        const xp = kp(lx, dp.hKbz),
+          pp = Yp,
+          gp = dp.SO70(qx, hx, nx, ox, Lx, Tx, Cx, Hx, Bx, ex, Xx, yx, Dx, Jx, Qx, Kx, Wx, tx, Vx, Mx, Gx, Sx, ux, ix, rx, mx, Ex, jx, Rx, Ax, xp, pp, Ix, cx, vx, dx, Yx);
+        if (gp[2]) throw ap(gp[1]);
+        return this.__wbg_ptr = gp[0], Ox.register(this, this.__wbg_ptr, this), this
+      }
+      IN(xx, px) {
+        const gx = fp(xx, dp.hKbz),
+          Zx = Yp,
+          Px = dp.CsCq(this.__wbg_ptr, gx, Zx, px);
+        if (Px[3]) throw ap(Px[2]);
+        var Ux = ix(Px[0], Px[1]).slice();
+        return dp.wCuy(Px[0], 1 * Px[1], 1), Ux
+      }
+      vN(xx) {
+        dp.h5wS(this.__wbg_ptr, bp(xx) ? 16777215 : xx)
+      }
+      dN(xx) {
+        return dp.yjhI(this.__wbg_ptr, xx) >>> 0
+      }
+      qN() {
+        return dp.gRCC(this.__wbg_ptr) >>> 0
+      }
+      YN() {
+        const xx = dp.QG6N(this.__wbg_ptr);
+        if (xx[2]) throw ap(xx[1]);
+        return 0 !== xx[0]
+      }
+      hN() {
+        return dp.sf9m(this.__wbg_ptr) >>> 0
+      }
+      nN() {
+        return dp.iGl7(this.__wbg_ptr) >>> 0
+      }
+    }
+    Symbol.dispose && (kx.prototype[Symbol.dispose] = kx.prototype.free);
+    class sx {
+      __destroy_into_raw() {
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Vx.unregister(this), xx
+      }
+      free() {
+        const xx = this.__destroy_into_raw();
+        dp.M8vT(xx, 0)
+      }
+      compute(xx, px, gx, Zx) {
+        var Px = bp(Zx) ? 0 : sp(Zx, dp.hKbz, dp.Bew3),
+          Ux = Yp;
+        const bx = dp.Rq1c(this.__wbg_ptr, xx, bp(px) ? Number.MAX_SAFE_INTEGER : px | 0, gx, Px, Ux);
+        if (bx[2]) throw ap(bx[1]);
+        return bx[0] >>> 0
+      }
+      FN(xx) {
+        const px = sp(xx, dp.hKbz, dp.Bew3),
+          gx = Yp;
+        dp.ze5K(this.__wbg_ptr, px, gx)
+      }
+      NN() {
+        return dp.FQDs(this.__wbg_ptr) >>> 0
+      }
+      lN() {
+        return dp.opHc(this.__wbg_ptr) >>> 0
+      }
+      oN(xx) {
+        const px = dp.uYrD(this.__wbg_ptr, xx);
+        if (px[2]) throw ap(px[1]);
+        return px[0] >>> 0
+      }
+      constructor(xx, px, gx, Zx, Px, Ux) {
+        const bx = Fp(xx, dp.hKbz),
+          Fx = Yp,
+          fx = kp(px, dp.hKbz),
+          zx = Yp,
+          kx = fp(gx, dp.hKbz),
+          sx = Yp,
+          ax = zp(Zx, dp.hKbz),
+          wx = Yp,
+          Nx = dp.oHSn(bx, Fx, fx, zx, kx, sx, ax, wx, Px, Ux);
+        if (Nx[2]) throw ap(Nx[1]);
+        return this.__wbg_ptr = Nx[0], Vx.register(this, this.__wbg_ptr, this), this
+      }
+      qN() {
+        return dp.ePyg(this.__wbg_ptr) >>> 0
+      }
+      YN() {
+        const xx = dp.MqKD(this.__wbg_ptr);
+        if (xx[2]) throw ap(xx[1]);
+        return 0 !== xx[0]
+      }
+      hN() {
+        return dp.UsgR(this.__wbg_ptr) >>> 0
       }
     }
 
-    function wb() {
-      const bb = lL.Ynn7();
-      var Lb = Wb(bb[0], bb[1]).slice();
-      return lL.yAuU(bb[0], 4 * bb[1], 4), Lb
+    function ax() {
+      const xx = dp.oBUV();
+      var px = ux(xx[0], xx[1]).slice();
+      return dp.wCuy(xx[0], 4 * xx[1], 4), px
     }
 
-    function Xb(bb, Lb) {
-      let Qb, Yb;
+    function wx(xx, px) {
+      let gx, Zx;
       try {
-        const Vb = rL(bb, lL.LVf4),
-          Hb = NL,
-          Sb = FL(Lb, lL.LVf4, lL.cjrB),
-          rb = NL,
-          fb = lL.Sr8n(Vb, Hb, Sb, rb);
-        return Qb = fb[0], Yb = fb[1], vb(fb[0], fb[1])
+        const Px = Fp(xx, dp.hKbz),
+          Ux = Yp,
+          bx = sp(px, dp.hKbz, dp.Bew3),
+          Fx = Yp,
+          fx = dp.KgSf(Px, Ux, bx, Fx);
+        return gx = fx[0], Zx = fx[1], jx(fx[0], fx[1])
       } finally {
-        lL.yAuU(Qb, Yb, 1)
+        dp.wCuy(gx, Zx, 1)
       }
     }
 
-    function Gb() {
-      const bb = lL.oWl2();
-      var Lb = Wb(bb[0], bb[1]).slice();
-      return lL.yAuU(bb[0], 4 * bb[1], 4), Lb
+    function Nx() {
+      const xx = dp.cyZa();
+      var px = ux(xx[0], xx[1]).slice();
+      return dp.wCuy(xx[0], 4 * xx[1], 4), px
     }
 
-    function Tb(bb) {
-      return 0 !== lL.iRtn(bb)
+    function lx(xx) {
+      return 0 !== dp.jzTe(xx)
     }
 
-    function kb(bb, Lb) {
-      const Qb = FL(bb, lL.LVf4, lL.cjrB),
-        Yb = NL,
-        Vb = lL.ca0t(Qb, Yb, Lb);
-      if (Vb[1]) throw wL(Vb[0])
+    function Ix(xx, px) {
+      const gx = sp(xx, dp.hKbz, dp.Bew3),
+        Zx = Yp,
+        Px = dp.mrZq(gx, Zx, px);
+      if (Px[1]) throw ap(Px[0])
     }
 
-    function ib() {
-      lL.FDrr()
+    function cx() {
+      dp.W0IP()
     }
 
-    function ab() {
-      return lL.am28() >>> 0
+    function vx() {
+      return dp.LXpa() >>> 0
     }
 
-    function lb(bb) {
-      return 0 !== lL.CNQK(bb)
+    function dx(xx) {
+      return 0 !== dp.Lh8o(xx)
     }
 
-    function Nb(bb) {
-      return 0 !== lL.WtKT(bb)
+    function Yx(xx) {
+      return 0 !== dp.tSwh(xx)
     }
 
-    function sb(bb) {
-      lL.wTaU(bb)
+    function qx(xx) {
+      dp.roFj(xx)
     }
 
-    function xb() {
-      return lL.wkcv() >>> 0
+    function hx() {
+      return dp.KL3f() >>> 0
     }
 
-    function zb() {
-      return lL.HACA() >>> 0
+    function nx() {
+      return dp.SXRE() >>> 0
     }
 
-    function Pb() {
-      return 0 !== lL.TZTd()
+    function ox() {
+      return 0 !== dp.sKfo()
     }
 
-    function gb() {
-      const bb = lL.UNS4();
-      var Lb = Wb(bb[0], bb[1]).slice();
-      return lL.yAuU(bb[0], 4 * bb[1], 4), Lb
+    function Lx() {
+      const xx = dp.L99f();
+      var px = ux(xx[0], xx[1]).slice();
+      return dp.wCuy(xx[0], 4 * xx[1], 4), px
     }
 
-    function Jb() {
-      const bb = lL.LK6G();
-      var Lb = Wb(bb[0], bb[1]).slice();
-      return lL.yAuU(bb[0], 4 * bb[1], 4), Lb
+    function Tx() {
+      const xx = dp.xz79();
+      var px = ux(xx[0], xx[1]).slice();
+      return dp.wCuy(xx[0], 4 * xx[1], 4), px
     }
 
-    function eb() {
-      const bb = lL.SYLH();
-      var Lb = Wb(bb[0], bb[1]).slice();
-      return lL.yAuU(bb[0], 4 * bb[1], 4), Lb
+    function Cx() {
+      const xx = dp.MrbJ();
+      var px = ux(xx[0], xx[1]).slice();
+      return dp.wCuy(xx[0], 4 * xx[1], 4), px
     }
 
-    function Kb() {
-      return lL.Ah12() >>> 0
+    function Hx() {
+      return dp.f17L() >>> 0
     }
 
-    function pb() {
-      lL.lSlN()
+    function Bx() {
+      dp.fw9U()
     }
 
-    function Mb() {
-      let bb, Lb;
+    function ex() {
+      let xx, px;
       try {
-        const Qb = lL.LYUu();
-        return bb = Qb[0], Lb = Qb[1], vb(Qb[0], Qb[1])
+        const gx = dp.YUqb();
+        return xx = gx[0], px = gx[1], jx(gx[0], gx[1])
       } finally {
-        lL.yAuU(bb, Lb, 1)
+        dp.wCuy(xx, px, 1)
       }
     }
 
-    function ob(bb) {
-      lL.eKat(ub(bb))
+    function Xx(xx) {
+      dp.V1xf(Mx(xx))
     }
 
-    function jb() {
+    function yx() {
       return {
         __proto__: null,
-        nolJ: {
+        fJuE: {
           __proto__: null,
-          pRBG: function(bb, Lb) {
-            return ub(Error(vb(bb, Lb)))
+          auU9: function(xx, px) {
+            return Mx(Error(jx(xx, px)))
           },
-          IiFZ: function(bb, Lb) {
-            throw new Error(vb(bb, Lb))
+          NfGe: function(xx, px) {
+            throw new Error(jx(xx, px))
           },
-          ifkH: function(bb) {
-            YL(bb).call()
+          gD7M: function(xx) {
+            Zp(xx).call()
           },
-          cyDt: function(bb, Lb) {
-            console.error(vb(bb, Lb))
+          AEHV: function(xx, px) {
+            console.error(jx(xx, px))
           },
-          S8wa: function() {
+          Jjri: function() {
             return performance.now()
           },
-          UqZE: function(bb) {
-            wL(bb)
+          uWwE: function(xx) {
+            ap(xx)
           }
         }
       }
     }
-    Symbol.dispose && (Fb.prototype[Symbol.dispose] = Fb.prototype.free);
-    const Ib = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (sx.prototype[Symbol.dispose] = sx.prototype.free);
+    const Dx = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((bb => lL.tbzr(bb, 1))),
-      Eb = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((xx => dp.ViFz(xx, 1))),
+      Jx = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((bb => lL.MDdx(bb, 1))),
-      Ob = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((xx => dp.bn7R(xx, 1))),
+      Qx = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((bb => lL.fsxg(bb, 1))),
-      Bb = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((xx => dp.LmVi(xx, 1))),
+      Kx = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((bb => lL.Hnvn(bb, 1))),
-      hb = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((xx => dp.BypT(xx, 1))),
+      Wx = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((bb => lL.oMQ4(bb, 1))),
-      tb = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((xx => dp.utY2(xx, 1))),
+      tx = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((bb => lL.oHNU(bb, 1))),
-      Cb = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((xx => dp.LJdT(xx, 1))),
+      Ox = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((bb => lL.UK8M(bb, 1))),
-      qb = "undefined" === typeof FinalizationRegistry ? {
+      } : new FinalizationRegistry((xx => dp.BHg5(xx, 1))),
+      Vx = "undefined" === typeof FinalizationRegistry ? {
         register: () => {},
         unregister: () => {}
-      } : new FinalizationRegistry((bb => lL.zrZX(bb, 1)));
+      } : new FinalizationRegistry((xx => dp.M8vT(xx, 1)));
 
-    function ub(bb) {
-      HL === VL.length && VL.push(VL.length + 1);
-      const Lb = HL;
-      return HL = VL[Lb], VL[Lb] = bb, Lb
+    function Mx(xx) {
+      Up === Pp.length && Pp.push(Pp.length + 1);
+      const px = Up;
+      return Up = Pp[px], Pp[px] = xx, px
     }
 
-    function cb(bb, Lb) {
-      if (!(bb instanceof Lb)) throw new Error(`expected instance of ${Lb.name}`)
+    function Gx(xx, px) {
+      if (!(xx instanceof px)) throw new Error(`expected instance of ${px.name}`)
     }
 
-    function yb(bb, Lb) {
-      return bb >>>= 0, Zb().subarray(bb / 8, bb / 8 + Lb)
+    function Sx(xx, px) {
+      return xx >>>= 0, mx().subarray(xx / 8, xx / 8 + px)
     }
 
-    function Wb(bb, Lb) {
-      return bb >>>= 0, bL().subarray(bb / 4, bb / 4 + Lb)
+    function ux(xx, px) {
+      return xx >>>= 0, xp().subarray(xx / 4, xx / 4 + px)
     }
 
-    function Db(bb, Lb) {
-      return bb >>>= 0, QL().subarray(bb / 1, bb / 1 + Lb)
+    function ix(xx, px) {
+      return xx >>>= 0, gp().subarray(xx / 1, xx / 1 + px)
     }
-    let Ub = null;
+    let rx = null;
 
-    function Zb() {
-      return null !== Ub && 0 !== Ub.byteLength || (Ub = new Float64Array(lL.memory.buffer)), Ub
+    function mx() {
+      return null !== rx && 0 !== rx.byteLength || (rx = new Float64Array(dp.memory.buffer)), rx
     }
-    let nb = null;
+    let Ex = null;
 
-    function vb(bb, Lb) {
-      return function(bb, Lb) {
-        TL += Lb, TL >= GL && (XL = new TextDecoder("utf-8", {
+    function jx(xx, px) {
+      return function(xx, px) {
+        lp += px, lp >= Np && (wp = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), XL.decode(), TL = Lb);
-        return XL.decode(QL().subarray(bb, bb + Lb))
-      }(bb >>> 0, Lb)
+        }), wp.decode(), lp = px);
+        return wp.decode(gp().subarray(xx, xx + px))
+      }(xx >>> 0, px)
     }
-    let Rb = null;
-    let db = null;
+    let Rx = null;
+    let Ax = null;
 
-    function bL() {
-      return null !== db && 0 !== db.byteLength || (db = new Uint32Array(lL.memory.buffer)), db
+    function xp() {
+      return null !== Ax && 0 !== Ax.byteLength || (Ax = new Uint32Array(dp.memory.buffer)), Ax
     }
-    let LL = null;
+    let pp = null;
 
-    function QL() {
-      return null !== LL && 0 !== LL.byteLength || (LL = new Uint8Array(lL.memory.buffer)), LL
-    }
-
-    function YL(bb) {
-      return VL[bb]
-    }
-    let VL = new Array(1024).fill(void 0);
-    VL.push(void 0, null, !0, !1);
-    let HL = VL.length;
-
-    function SL(bb) {
-      return void 0 === bb || null === bb
+    function gp() {
+      return null !== pp && 0 !== pp.byteLength || (pp = new Uint8Array(dp.memory.buffer)), pp
     }
 
-    function rL(bb, Lb) {
-      const Qb = Lb(2 * bb.length, 2) >>> 0;
-      return (null !== Rb && 0 !== Rb.byteLength || (Rb = new Uint16Array(lL.memory.buffer)), Rb).set(bb, Qb / 2), NL = bb.length, Qb
+    function Zp(xx) {
+      return Pp[xx]
+    }
+    let Pp = new Array(1024).fill(void 0);
+    Pp.push(void 0, null, !0, !1);
+    let Up = Pp.length;
+
+    function bp(xx) {
+      return void 0 === xx || null === xx
     }
 
-    function fL(bb, Lb) {
-      const Qb = Lb(4 * bb.length, 4) >>> 0;
-      return bL().set(bb, Qb / 4), NL = bb.length, Qb
+    function Fp(xx, px) {
+      const gx = px(2 * xx.length, 2) >>> 0;
+      return (null !== Rx && 0 !== Rx.byteLength || (Rx = new Uint16Array(dp.memory.buffer)), Rx).set(xx, gx / 2), Yp = xx.length, gx
     }
 
-    function mL(bb, Lb) {
-      const Qb = Lb(1 * bb.length, 1) >>> 0;
-      return QL().set(bb, Qb / 1), NL = bb.length, Qb
+    function fp(xx, px) {
+      const gx = px(4 * xx.length, 4) >>> 0;
+      return xp().set(xx, gx / 4), Yp = xx.length, gx
     }
 
-    function AL(bb, Lb) {
-      const Qb = Lb(8 * bb.length, 8) >>> 0;
-      return Zb().set(bb, Qb / 8), NL = bb.length, Qb
+    function zp(xx, px) {
+      const gx = px(1 * xx.length, 1) >>> 0;
+      return gp().set(xx, gx / 1), Yp = xx.length, gx
     }
 
-    function FL(bb, Lb, Qb) {
-      if (void 0 === Qb) {
-        const Qb = kL.encode(bb),
-          Yb = Lb(Qb.length, 1) >>> 0;
-        return QL().subarray(Yb, Yb + Qb.length).set(Qb), NL = Qb.length, Yb
+    function kp(xx, px) {
+      const gx = px(8 * xx.length, 8) >>> 0;
+      return mx().set(xx, gx / 8), Yp = xx.length, gx
+    }
+
+    function sp(xx, px, gx) {
+      if (void 0 === gx) {
+        const gx = Ip.encode(xx),
+          Zx = px(gx.length, 1) >>> 0;
+        return gp().subarray(Zx, Zx + gx.length).set(gx), Yp = gx.length, Zx
       }
-      let Yb = bb.length,
-        Vb = Lb(Yb, 1) >>> 0;
-      const Hb = QL();
-      let Sb = 0;
-      for (; Sb < Yb; Sb++) {
-        const Lb = bb.charCodeAt(Sb);
-        if (Lb > 127) break;
-        Hb[Vb + Sb] = Lb
+      let Zx = xx.length,
+        Px = px(Zx, 1) >>> 0;
+      const Ux = gp();
+      let bx = 0;
+      for (; bx < Zx; bx++) {
+        const px = xx.charCodeAt(bx);
+        if (px > 127) break;
+        Ux[Px + bx] = px
       }
-      if (Sb !== Yb) {
-        0 !== Sb && (bb = bb.slice(Sb)), Vb = Qb(Vb, Yb, Yb = Sb + 3 * bb.length, 1) >>> 0;
-        const Lb = QL().subarray(Vb + Sb, Vb + Yb);
-        Sb += kL.encodeInto(bb, Lb).written, Vb = Qb(Vb, Yb, Sb, 1) >>> 0
+      if (bx !== Zx) {
+        0 !== bx && (xx = xx.slice(bx)), Px = gx(Px, Zx, Zx = bx + 3 * xx.length, 1) >>> 0;
+        const px = gp().subarray(Px + bx, Px + Zx);
+        bx += Ip.encodeInto(xx, px).written, Px = gx(Px, Zx, bx, 1) >>> 0
       }
-      return NL = Sb, Vb
+      return Yp = bx, Px
     }
 
-    function wL(bb) {
-      const Lb = YL(bb);
-      return function(bb) {
-        bb < 1028 || (VL[bb] = HL, HL = bb)
-      }(bb), Lb
+    function ap(xx) {
+      const px = Zp(xx);
+      return function(xx) {
+        xx < 1028 || (Pp[xx] = Up, Up = xx)
+      }(xx), px
     }
-    let XL = new TextDecoder("utf-8", {
+    let wp = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    XL.decode();
-    const GL = 2146435072;
-    let TL = 0;
-    const kL = new TextEncoder;
-    "encodeInto" in kL || (kL.encodeInto = function(bb, Lb) {
-      const Qb = kL.encode(bb);
-      return Lb.set(Qb), {
-        read: bb.length,
-        written: Qb.length
+    wp.decode();
+    const Np = 2146435072;
+    let lp = 0;
+    const Ip = new TextEncoder;
+    "encodeInto" in Ip || (Ip.encodeInto = function(xx, px) {
+      const gx = Ip.encode(xx);
+      return px.set(gx), {
+        read: xx.length,
+        written: gx.length
       }
     });
-    let iL, aL, lL, NL = 0;
+    let cp, vp, dp, Yp = 0;
 
-    function sL(bb, Lb) {
-      return aL = bb, lL = bb.exports, iL = Lb, Ub = null, nb = null, Rb = null, db = null, LL = null, lL.DVkd(), lL
+    function qp(xx, px) {
+      return vp = xx, dp = xx.exports, cp = px, rx = null, Ex = null, Rx = null, Ax = null, pp = null, dp.qxEr(), dp
     }
 
-    function xL(bb) {
-      if (void 0 !== lL) return lL;
-      void 0 !== bb && (Object.getPrototypeOf(bb) === Object.prototype ? ({
-        module: bb
-      } = bb) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const Lb = jb();
-      bb instanceof WebAssembly.Module || (bb = new WebAssembly.Module(bb));
-      return sL(new WebAssembly.Instance(bb, Lb), bb)
+    function hp(xx) {
+      if (void 0 !== dp) return dp;
+      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
+        module: xx
+      } = xx) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const px = yx();
+      xx instanceof WebAssembly.Module || (xx = new WebAssembly.Module(xx));
+      return qp(new WebAssembly.Instance(xx, px), xx)
     }
-    async function zL(bb) {
-      if (void 0 !== lL) return lL;
-      void 0 !== bb && (Object.getPrototypeOf(bb) === Object.prototype ? ({
-        module_or_path: bb
-      } = bb) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const Lb = jb();
-      ("string" === typeof bb || "function" === typeof Request && bb instanceof Request || "function" === typeof URL && bb instanceof URL) && (bb = fetch(bb));
+    async function np(xx) {
+      if (void 0 !== dp) return dp;
+      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
+        module_or_path: xx
+      } = xx) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const px = yx();
+      ("string" === typeof xx || "function" === typeof Request && xx instanceof Request || "function" === typeof URL && xx instanceof URL) && (xx = fetch(xx));
       const {
-        instance: Qb,
-        module: Yb
-      } = await async function(bb, Lb) {
-        if ("function" === typeof Response && bb instanceof Response) {
-          if (!bb.ok) throw new Error(`failed to fetch Wasm: ${bb.status} ${bb.statusText} fetching '${bb.url}'`);
+        instance: gx,
+        module: Zx
+      } = await async function(xx, px) {
+        if ("function" === typeof Response && xx instanceof Response) {
+          if (!xx.ok) throw new Error(`failed to fetch Wasm: ${xx.status} ${xx.statusText} fetching '${xx.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(bb, Lb)
-          } catch (Qb) {
-            if (! function(bb) {
-                switch (bb) {
+            return await WebAssembly.instantiateStreaming(xx, px)
+          } catch (gx) {
+            if (! function(xx) {
+                switch (xx) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(bb.type) || "application/wasm" === bb.headers.get("Content-Type")) throw Qb;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Qb)
+              }(xx.type) || "application/wasm" === xx.headers.get("Content-Type")) throw gx;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", gx)
           }
-          const Yb = await bb.arrayBuffer();
-          return await WebAssembly.instantiate(Yb, Lb)
+          const Zx = await xx.arrayBuffer();
+          return await WebAssembly.instantiate(Zx, px)
         } {
-          const Qb = await WebAssembly.instantiate(bb, Lb);
-          return Qb instanceof WebAssembly.Instance ? {
-            instance: Qb,
-            module: bb
-          } : Qb
+          const gx = await WebAssembly.instantiate(xx, px);
+          return gx instanceof WebAssembly.Instance ? {
+            instance: gx,
+            module: xx
+          } : gx
         }
-      }(await bb, Lb);
-      return sL(Qb, Yb)
+      }(await xx, px);
+      return qp(gx, Zx)
     }
   },
-  39122: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      e: () => rb,
-      h: () => fb
+  39212: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => bx,
+      h: () => Fx,
+      l: () => fx
     });
-    var Yb = Qb(39124),
-      Vb = Qb(2975),
-      Hb = Qb(39127);
-    const Sb = {
-      name: Vb.c,
-      url: () => new Qb.U(Qb(39137)),
-      init: Yb.default,
-      bindings: Yb
+    var Zx = gx(39219),
+      Px = gx(3027),
+      Ux = gx(39226);
+    const bx = {
+      name: Px.b,
+      url: () => new gx.U(gx(39239)),
+      init: Zx.default,
+      bindings: Zx
     };
 
-    function rb() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb,
-        Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Sb,
-        Qb = arguments.length > 2 ? arguments[2] : void 0;
-      return (0, Hb.s)(bb, Lb, Qb)
+    function Fx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bx,
+        px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bx,
+        gx = arguments.length > 2 ? arguments[2] : void 0;
+      return (0, Ux.p)(xx, px, gx)
     }
 
-    function fb(bb) {
-      return (0, Vb.L)((() => bb), Yb, Sb)
+    function fx(xx) {
+      return (0, Px.I)((() => xx), Zx, bx)
     }
   },
-  39114: (bb, Lb, Qb) => {
-    function Yb(bb, Lb) {
-      return new Error(`${bb}: ${Lb instanceof Error?`${Lb.name}: ${Lb.message}`:String(Lb)}`, {
-        cause: Lb
+  39199: (xx, px, gx) => {
+    function Zx(xx, px) {
+      return new Error(`${xx}: ${px instanceof Error?`${px.name}: ${px.message}`:String(px)}`, {
+        cause: px
       })
     }
-    Qb.d(Lb, {
-      d: () => Yb
+    gx.d(px, {
+      c: () => Zx
     })
   },
-  39112: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Sb,
-      e: () => fb
+  39193: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx,
+      g: () => fx
     });
-    var Yb = Qb(2979),
-      Vb = Qb(8640),
-      Hb = Qb(39114);
+    var Zx = gx(3032),
+      Px = gx(8700),
+      Ux = gx(39199);
 
-    function Sb() {
-      return new URL(new Qb.U(Qb(39116)).href, globalThis.location?.href).href
+    function bx() {
+      return new URL(new gx.U(gx(39208)).href, globalThis.location?.href).href
     }
-    let rb = null;
+    let Fx = null;
 
-    function fb() {
-      return rb ??= (async () => (0, Yb.F)(new URL(Sb()), (0, Vb.c)("bloxd_wasm_textures", "optional")))().catch((bb => {
-        throw (0, Hb.d)((0, Yb.J)(bb), bb)
-      })), rb
+    function fx() {
+      return Fx ??= (async () => (0, Zx.L)(new URL(bx()), (0, Px.b)("bloxd_wasm_textures", "optional")))().catch((xx => {
+        throw (0, Ux.c)((0, Zx.Q)(xx), xx)
+      })), Fx
     }
   },
-  39099: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Yb,
-      d: () => Hb,
-      f: () => fb,
-      j: () => Sb,
-      l: () => Vb
+  39174: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Zx,
+      d: () => Ux,
+      h: () => fx,
+      i: () => bx,
+      k: () => Px
     });
-    const Yb = /^alloc_failed (\d+) bytes$/;
+    const Zx = /^alloc_failed (\d+) bytes$/;
 
-    function Vb(bb, Lb) {
-      return Hb(bb, Lb) ? `trap=alloc_failed ${Lb} bytes` : `trap=${bb}`
+    function Px(xx, px) {
+      return Ux(xx, px) ? `trap=alloc_failed ${px} bytes` : `trap=${xx}`
     }
 
-    function Hb(bb, Lb) {
-      return "unreachable" === bb && Lb > 0
+    function Ux(xx, px) {
+      return "unreachable" === xx && px > 0
     }
 
-    function Sb(bb, Lb, Qb) {
-      const Yb = function(bb) {
-        return bb instanceof WebAssembly.RuntimeError ? /unreachable/i.test(bb.message) ? "unreachable" : /out of bounds/i.test(bb.message) ? "out_of_bounds" : "runtime_error" : (bb instanceof RangeError || bb instanceof Error && "InternalError" === bb.name) && /call stack|recursion/i.test(bb.message) ? "stack_overflow" : "js_error"
-      }(bb);
-      if ("unreachable" !== Yb) return {
-        kind: Yb,
+    function bx(xx, px, gx) {
+      const Zx = function(xx) {
+        return xx instanceof WebAssembly.RuntimeError ? /unreachable/i.test(xx.message) ? "unreachable" : /out of bounds/i.test(xx.message) ? "out_of_bounds" : "runtime_error" : (xx instanceof RangeError || xx instanceof Error && "InternalError" === xx.name) && /call stack|recursion/i.test(xx.message) ? "stack_overflow" : "js_error"
+      }(xx);
+      if ("unreachable" !== Zx) return {
+        kind: Zx,
         panic: null,
         refusedBytes: 0
       };
-      const Vb = Lb(),
-        Hb = Qb();
+      const Px = px(),
+        Ux = gx();
       return {
-        kind: Yb,
-        panic: Hb > 0 ? null : Vb,
-        refusedBytes: Hb
+        kind: Zx,
+        panic: Ux > 0 ? null : Px,
+        refusedBytes: Ux
       }
     }
-    const rb = 300;
+    const Fx = 300;
 
-    function fb(bb) {
-      return bb.replace(/\s*\n\s*/g, " / ").slice(0, rb)
+    function fx(xx) {
+      return xx.replace(/\s*\n\s*/g, " / ").slice(0, Fx)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

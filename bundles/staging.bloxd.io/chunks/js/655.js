@@ -1,181 +1,181 @@
 export const id = 655;
 export const ids = [655];
 export const modules = {
-  56777: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => aL,
-      d: () => ob,
-      ChangeSet: () => jb,
-      h: () => pL,
-      l: () => qb,
-      o: () => IL,
-      r: () => yb,
-      s: () => Mb,
-      t: () => VL,
-      y: () => qL,
-      u: () => uL,
-      C: () => OL,
-      G: () => sL,
-      K: () => Rb,
-      N: () => Tb,
-      O: () => xL,
-      S: () => Jb,
-      W: () => Kb,
-      _: () => EL,
-      cb: () => bQ,
-      fb: () => gb,
-      hb: () => LQ,
-      kb: () => eb
+  56585: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => vp,
+      f: () => Xx,
+      ChangeSet: () => yx,
+      i: () => Bp,
+      l: () => Vx,
+      n: () => Dp,
+      p: () => Sx,
+      r: () => ex,
+      v: () => Pp,
+      y: () => Vp,
+      w: () => Mp,
+      A: () => Qp,
+      D: () => qp,
+      F: () => Rx,
+      I: () => lx,
+      L: () => hp,
+      O: () => Tx,
+      Q: () => Hx,
+      U: () => Jp,
+      X: () => pg,
+      Y: () => Lx,
+      _: () => gg,
+      $: () => Cx
     });
-    let Yb = [],
-      Vb = [];
+    let Zx = [],
+      Px = [];
 
-    function Hb(bb) {
-      if (bb < 768) return !1;
-      for (let Lb = 0, Qb = Yb.length;;) {
-        let Hb = Lb + Qb >> 1;
-        if (bb < Yb[Hb]) Qb = Hb;
+    function Ux(xx) {
+      if (xx < 768) return !1;
+      for (let px = 0, gx = Zx.length;;) {
+        let Ux = px + gx >> 1;
+        if (xx < Zx[Ux]) gx = Ux;
         else {
-          if (!(bb >= Vb[Hb])) return !0;
-          Lb = Hb + 1
+          if (!(xx >= Px[Ux])) return !0;
+          px = Ux + 1
         }
-        if (Lb == Qb) return !1
+        if (px == gx) return !1
       }
     }
 
-    function Sb(bb) {
-      return bb >= 127462 && bb <= 127487
+    function bx(xx) {
+      return xx >= 127462 && xx <= 127487
     }(() => {
-      let bb = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((bb => bb ? parseInt(bb, 36) : 1));
-      for (let Lb = 0, Qb = 0; Lb < bb.length; Lb++)(Lb % 2 ? Vb : Yb).push(Qb += bb[Lb])
+      let xx = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((xx => xx ? parseInt(xx, 36) : 1));
+      for (let px = 0, gx = 0; px < xx.length; px++)(px % 2 ? Px : Zx).push(gx += xx[px])
     })();
-    const rb = 8205;
+    const Fx = 8205;
 
-    function fb(bb, Lb) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? mb : Ab)(bb, Lb, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function fx(xx, px) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? zx : kx)(xx, px, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function mb(bb, Lb, Qb) {
-      if (Lb == bb.length) return Lb;
-      Lb && wb(bb.charCodeAt(Lb)) && Xb(bb.charCodeAt(Lb - 1)) && Lb--;
-      let Yb = Fb(bb, Lb);
-      for (Lb += Gb(Yb); Lb < bb.length;) {
-        let Vb = Fb(bb, Lb);
-        if (Yb == rb || Vb == rb || Qb && Hb(Vb)) Lb += Gb(Vb), Yb = Vb;
+    function zx(xx, px, gx) {
+      if (px == xx.length) return px;
+      px && ax(xx.charCodeAt(px)) && wx(xx.charCodeAt(px - 1)) && px--;
+      let Zx = sx(xx, px);
+      for (px += Nx(Zx); px < xx.length;) {
+        let Px = sx(xx, px);
+        if (Zx == Fx || Px == Fx || gx && Ux(Px)) px += Nx(Px), Zx = Px;
         else {
-          if (!Sb(Vb)) break;
+          if (!bx(Px)) break;
           {
-            let Qb = 0,
-              Yb = Lb - 2;
-            for (; Yb >= 0 && Sb(Fb(bb, Yb));) Qb++, Yb -= 2;
-            if (Qb % 2 == 0) break;
-            Lb += 2
+            let gx = 0,
+              Zx = px - 2;
+            for (; Zx >= 0 && bx(sx(xx, Zx));) gx++, Zx -= 2;
+            if (gx % 2 == 0) break;
+            px += 2
           }
         }
       }
-      return Lb
+      return px
     }
 
-    function Ab(bb, Lb, Qb) {
-      for (; Lb > 0;) {
-        let Yb = mb(bb, Lb - 2, Qb);
-        if (Yb < Lb) return Yb;
-        Lb--
+    function kx(xx, px, gx) {
+      for (; px > 0;) {
+        let Zx = zx(xx, px - 2, gx);
+        if (Zx < px) return Zx;
+        px--
       }
       return 0
     }
 
-    function Fb(bb, Lb) {
-      let Qb = bb.charCodeAt(Lb);
-      if (!Xb(Qb) || Lb + 1 == bb.length) return Qb;
-      let Yb = bb.charCodeAt(Lb + 1);
-      return wb(Yb) ? Yb - 56320 + (Qb - 55296 << 10) + 65536 : Qb
+    function sx(xx, px) {
+      let gx = xx.charCodeAt(px);
+      if (!wx(gx) || px + 1 == xx.length) return gx;
+      let Zx = xx.charCodeAt(px + 1);
+      return ax(Zx) ? Zx - 56320 + (gx - 55296 << 10) + 65536 : gx
     }
 
-    function wb(bb) {
-      return bb >= 56320 && bb < 57344
+    function ax(xx) {
+      return xx >= 56320 && xx < 57344
     }
 
-    function Xb(bb) {
-      return bb >= 55296 && bb < 56320
+    function wx(xx) {
+      return xx >= 55296 && xx < 56320
     }
 
-    function Gb(bb) {
-      return bb < 65536 ? 1 : 2
+    function Nx(xx) {
+      return xx < 65536 ? 1 : 2
     }
-    class Tb {
-      lineAt(bb) {
-        if (bb < 0 || bb > this.length) throw new RangeError(`Invalid position ${bb} in document of length ${this.length}`);
-        return this.lineInner(bb, !1, 1, 0)
+    class lx {
+      lineAt(xx) {
+        if (xx < 0 || xx > this.length) throw new RangeError(`Invalid position ${xx} in document of length ${this.length}`);
+        return this.lineInner(xx, !1, 1, 0)
       }
-      line(bb) {
-        if (bb < 1 || bb > this.lines) throw new RangeError(`Invalid line number ${bb} in ${this.lines}-line document`);
-        return this.lineInner(bb, !0, 1, 0)
+      line(xx) {
+        if (xx < 1 || xx > this.lines) throw new RangeError(`Invalid line number ${xx} in ${this.lines}-line document`);
+        return this.lineInner(xx, !0, 1, 0)
       }
-      replace(bb, Lb, Qb) {
-        [bb, Lb] = Pb(this, bb, Lb);
-        let Yb = [];
-        return this.decompose(0, bb, Yb, 2), Qb.length && Qb.decompose(0, Qb.length, Yb, 3), this.decompose(Lb, this.length, Yb, 1), ib.from(Yb, this.length - (Lb - bb) + Qb.length)
+      replace(xx, px, gx) {
+        [xx, px] = ox(this, xx, px);
+        let Zx = [];
+        return this.decompose(0, xx, Zx, 2), gx.length && gx.decompose(0, gx.length, Zx, 3), this.decompose(px, this.length, Zx, 1), cx.from(Zx, this.length - (px - xx) + gx.length)
       }
-      append(bb) {
-        return this.replace(this.length, this.length, bb)
+      append(xx) {
+        return this.replace(this.length, this.length, xx)
       }
-      slice(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [bb, Lb] = Pb(this, bb, Lb);
-        let Qb = [];
-        return this.decompose(bb, Lb, Qb, 0), ib.from(Qb, Lb - bb)
+      slice(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [xx, px] = ox(this, xx, px);
+        let gx = [];
+        return this.decompose(xx, px, gx, 0), cx.from(gx, px - xx)
       }
-      eq(bb) {
-        if (bb == this) return !0;
-        if (bb.length != this.length || bb.lines != this.lines) return !1;
-        let Lb = this.scanIdentical(bb, 1),
-          Qb = this.length - this.scanIdentical(bb, -1),
-          Yb = new Nb(this),
-          Vb = new Nb(bb);
-        for (let Hb = Lb, Sb = Lb;;) {
-          if (Yb.next(Hb), Vb.next(Hb), Hb = 0, Yb.lineBreak != Vb.lineBreak || Yb.done != Vb.done || Yb.value != Vb.value) return !1;
-          if (Sb += Yb.value.length, Yb.done || Sb >= Qb) return !0
+      eq(xx) {
+        if (xx == this) return !0;
+        if (xx.length != this.length || xx.lines != this.lines) return !1;
+        let px = this.scanIdentical(xx, 1),
+          gx = this.length - this.scanIdentical(xx, -1),
+          Zx = new Yx(this),
+          Px = new Yx(xx);
+        for (let Ux = px, bx = px;;) {
+          if (Zx.next(Ux), Px.next(Ux), Ux = 0, Zx.lineBreak != Px.lineBreak || Zx.done != Px.done || Zx.value != Px.value) return !1;
+          if (bx += Zx.value.length, Zx.done || bx >= gx) return !0
         }
       }
       iter() {
-        return new Nb(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new Yx(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new sb(this, bb, Lb)
+      iterRange(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new qx(this, xx, px)
       }
-      iterLines(bb, Lb) {
-        let Qb;
-        if (null == bb) Qb = this.iter();
+      iterLines(xx, px) {
+        let gx;
+        if (null == xx) gx = this.iter();
         else {
-          null == Lb && (Lb = this.lines + 1);
-          let Yb = this.line(bb).from;
-          Qb = this.iterRange(Yb, Math.max(Yb, Lb == this.lines + 1 ? this.length : Lb <= 1 ? 0 : this.line(Lb - 1).to))
+          null == px && (px = this.lines + 1);
+          let Zx = this.line(xx).from;
+          gx = this.iterRange(Zx, Math.max(Zx, px == this.lines + 1 ? this.length : px <= 1 ? 0 : this.line(px - 1).to))
         }
-        return new xb(Qb)
+        return new hx(gx)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let bb = [];
-        return this.flatten(bb), bb
+        let xx = [];
+        return this.flatten(xx), xx
       }
       constructor() {}
-      static of (bb) {
-        if (0 == bb.length) throw new RangeError("A document must have at least one line");
-        return 1 != bb.length || bb[0] ? bb.length <= 32 ? new kb(bb) : ib.from(kb.split(bb, [])) : Tb.empty
+      static of (xx) {
+        if (0 == xx.length) throw new RangeError("A document must have at least one line");
+        return 1 != xx.length || xx[0] ? xx.length <= 32 ? new Ix(xx) : cx.from(Ix.split(xx, [])) : lx.empty
       }
     }
-    class kb extends Tb {
-      constructor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(bb) {
-          let Lb = -1;
-          for (let Qb of bb) Lb += Qb.length + 1;
-          return Lb
-        }(bb);
-        super(), this.text = bb, this.length = Lb
+    class Ix extends lx {
+      constructor(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(xx) {
+          let px = -1;
+          for (let gx of xx) px += gx.length + 1;
+          return px
+        }(xx);
+        super(), this.text = xx, this.length = px
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(bb, Lb, Qb, Yb) {
-        for (let Vb = 0;; Vb++) {
-          let Hb = this.text[Vb],
-            Sb = Yb + Hb.length;
-          if ((Lb ? Qb : Sb) >= bb) return new zb(Yb, Sb, Qb, Hb);
-          Yb = Sb + 1, Qb++
+      lineInner(xx, px, gx, Zx) {
+        for (let Px = 0;; Px++) {
+          let Ux = this.text[Px],
+            bx = Zx + Ux.length;
+          if ((px ? gx : bx) >= xx) return new nx(Zx, bx, gx, Ux);
+          Zx = bx + 1, gx++
         }
       }
-      decompose(bb, Lb, Qb, Yb) {
-        let Vb = bb <= 0 && Lb >= this.length ? this : new kb(lb(this.text, bb, Lb), Math.min(Lb, this.length) - Math.max(0, bb));
-        if (1 & Yb) {
-          let bb = Qb.pop(),
-            Lb = ab(Vb.text, bb.text.slice(), 0, Vb.length);
-          if (Lb.length <= 32) Qb.push(new kb(Lb, bb.length + Vb.length));
+      decompose(xx, px, gx, Zx) {
+        let Px = xx <= 0 && px >= this.length ? this : new Ix(dx(this.text, xx, px), Math.min(px, this.length) - Math.max(0, xx));
+        if (1 & Zx) {
+          let xx = gx.pop(),
+            px = vx(Px.text, xx.text.slice(), 0, Px.length);
+          if (px.length <= 32) gx.push(new Ix(px, xx.length + Px.length));
           else {
-            let bb = Lb.length >> 1;
-            Qb.push(new kb(Lb.slice(0, bb)), new kb(Lb.slice(bb)))
+            let xx = px.length >> 1;
+            gx.push(new Ix(px.slice(0, xx)), new Ix(px.slice(xx)))
           }
-        } else Qb.push(Vb)
+        } else gx.push(Px)
       }
-      replace(bb, Lb, Qb) {
-        if (!(Qb instanceof kb)) return super.replace(bb, Lb, Qb);
-        [bb, Lb] = Pb(this, bb, Lb);
-        let Yb = ab(this.text, ab(Qb.text, lb(this.text, 0, bb)), Lb),
-          Vb = this.length + Qb.length - (Lb - bb);
-        return Yb.length <= 32 ? new kb(Yb, Vb) : ib.from(kb.split(Yb, []), Vb)
+      replace(xx, px, gx) {
+        if (!(gx instanceof Ix)) return super.replace(xx, px, gx);
+        [xx, px] = ox(this, xx, px);
+        let Zx = vx(this.text, vx(gx.text, dx(this.text, 0, xx)), px),
+          Px = this.length + gx.length - (px - xx);
+        return Zx.length <= 32 ? new Ix(Zx, Px) : cx.from(Ix.split(Zx, []), Px)
       }
-      sliceString(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [bb, Lb] = Pb(this, bb, Lb);
-        let Yb = "";
-        for (let Vb = 0, Hb = 0; Vb <= Lb && Hb < this.text.length; Hb++) {
-          let Sb = this.text[Hb],
-            rb = Vb + Sb.length;
-          Vb > bb && Hb && (Yb += Qb), bb < rb && Lb > Vb && (Yb += Sb.slice(Math.max(0, bb - Vb), Lb - Vb)), Vb = rb + 1
+      sliceString(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [xx, px] = ox(this, xx, px);
+        let Zx = "";
+        for (let Px = 0, Ux = 0; Px <= px && Ux < this.text.length; Ux++) {
+          let bx = this.text[Ux],
+            Fx = Px + bx.length;
+          Px > xx && Ux && (Zx += gx), xx < Fx && px > Px && (Zx += bx.slice(Math.max(0, xx - Px), px - Px)), Px = Fx + 1
         }
-        return Yb
+        return Zx
       }
-      flatten(bb) {
-        for (let Lb of this.text) bb.push(Lb)
+      flatten(xx) {
+        for (let px of this.text) xx.push(px)
       }
       scanIdentical() {
         return 0
       }
-      static split(bb, Lb) {
-        let Qb = [],
-          Yb = -1;
-        for (let Vb of bb) Qb.push(Vb), Yb += Vb.length + 1, 32 == Qb.length && (Lb.push(new kb(Qb, Yb)), Qb = [], Yb = -1);
-        return Yb > -1 && Lb.push(new kb(Qb, Yb)), Lb
+      static split(xx, px) {
+        let gx = [],
+          Zx = -1;
+        for (let Px of xx) gx.push(Px), Zx += Px.length + 1, 32 == gx.length && (px.push(new Ix(gx, Zx)), gx = [], Zx = -1);
+        return Zx > -1 && px.push(new Ix(gx, Zx)), px
       }
     }
-    class ib extends Tb {
-      constructor(bb, Lb) {
-        super(), this.children = bb, this.length = Lb, this.lines = 0;
-        for (let Qb of bb) this.lines += Qb.lines
+    class cx extends lx {
+      constructor(xx, px) {
+        super(), this.children = xx, this.length = px, this.lines = 0;
+        for (let gx of xx) this.lines += gx.lines
       }
-      lineInner(bb, Lb, Qb, Yb) {
-        for (let Vb = 0;; Vb++) {
-          let Hb = this.children[Vb],
-            Sb = Yb + Hb.length,
-            rb = Qb + Hb.lines - 1;
-          if ((Lb ? rb : Sb) >= bb) return Hb.lineInner(bb, Lb, Qb, Yb);
-          Yb = Sb + 1, Qb = rb + 1
+      lineInner(xx, px, gx, Zx) {
+        for (let Px = 0;; Px++) {
+          let Ux = this.children[Px],
+            bx = Zx + Ux.length,
+            Fx = gx + Ux.lines - 1;
+          if ((px ? Fx : bx) >= xx) return Ux.lineInner(xx, px, gx, Zx);
+          Zx = bx + 1, gx = Fx + 1
         }
       }
-      decompose(bb, Lb, Qb, Yb) {
-        for (let Vb = 0, Hb = 0; Hb <= Lb && Vb < this.children.length; Vb++) {
-          let Sb = this.children[Vb],
-            rb = Hb + Sb.length;
-          if (bb <= rb && Lb >= Hb) {
-            let Vb = Yb & ((Hb <= bb ? 1 : 0) | (rb >= Lb ? 2 : 0));
-            Hb >= bb && rb <= Lb && !Vb ? Qb.push(Sb) : Sb.decompose(bb - Hb, Lb - Hb, Qb, Vb)
+      decompose(xx, px, gx, Zx) {
+        for (let Px = 0, Ux = 0; Ux <= px && Px < this.children.length; Px++) {
+          let bx = this.children[Px],
+            Fx = Ux + bx.length;
+          if (xx <= Fx && px >= Ux) {
+            let Px = Zx & ((Ux <= xx ? 1 : 0) | (Fx >= px ? 2 : 0));
+            Ux >= xx && Fx <= px && !Px ? gx.push(bx) : bx.decompose(xx - Ux, px - Ux, gx, Px)
           }
-          Hb = rb + 1
+          Ux = Fx + 1
         }
       }
-      replace(bb, Lb, Qb) {
-        if ([bb, Lb] = Pb(this, bb, Lb), Qb.lines < this.lines)
-          for (let Yb = 0, Vb = 0; Yb < this.children.length; Yb++) {
-            let Hb = this.children[Yb],
-              Sb = Vb + Hb.length;
-            if (bb >= Vb && Lb <= Sb) {
-              let rb = Hb.replace(bb - Vb, Lb - Vb, Qb),
-                fb = this.lines - Hb.lines + rb.lines;
-              if (rb.lines < fb >> 4 && rb.lines > fb >> 6) {
-                let Vb = this.children.slice();
-                return Vb[Yb] = rb, new ib(Vb, this.length - (Lb - bb) + Qb.length)
+      replace(xx, px, gx) {
+        if ([xx, px] = ox(this, xx, px), gx.lines < this.lines)
+          for (let Zx = 0, Px = 0; Zx < this.children.length; Zx++) {
+            let Ux = this.children[Zx],
+              bx = Px + Ux.length;
+            if (xx >= Px && px <= bx) {
+              let Fx = Ux.replace(xx - Px, px - Px, gx),
+                fx = this.lines - Ux.lines + Fx.lines;
+              if (Fx.lines < fx >> 4 && Fx.lines > fx >> 6) {
+                let Px = this.children.slice();
+                return Px[Zx] = Fx, new cx(Px, this.length - (px - xx) + gx.length)
               }
-              return super.replace(Vb, Sb, rb)
+              return super.replace(Px, bx, Fx)
             }
-            Vb = Sb + 1
+            Px = bx + 1
           }
-        return super.replace(bb, Lb, Qb)
+        return super.replace(xx, px, gx)
       }
-      sliceString(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [bb, Lb] = Pb(this, bb, Lb);
-        let Yb = "";
-        for (let Vb = 0, Hb = 0; Vb < this.children.length && Hb <= Lb; Vb++) {
-          let Sb = this.children[Vb],
-            rb = Hb + Sb.length;
-          Hb > bb && Vb && (Yb += Qb), bb < rb && Lb > Hb && (Yb += Sb.sliceString(bb - Hb, Lb - Hb, Qb)), Hb = rb + 1
+      sliceString(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [xx, px] = ox(this, xx, px);
+        let Zx = "";
+        for (let Px = 0, Ux = 0; Px < this.children.length && Ux <= px; Px++) {
+          let bx = this.children[Px],
+            Fx = Ux + bx.length;
+          Ux > xx && Px && (Zx += gx), xx < Fx && px > Ux && (Zx += bx.sliceString(xx - Ux, px - Ux, gx)), Ux = Fx + 1
         }
-        return Yb
+        return Zx
       }
-      flatten(bb) {
-        for (let Lb of this.children) Lb.flatten(bb)
+      flatten(xx) {
+        for (let px of this.children) px.flatten(xx)
       }
-      scanIdentical(bb, Lb) {
-        if (!(bb instanceof ib)) return 0;
-        let Qb = 0,
-          [Yb, Vb, Hb, Sb] = Lb > 0 ? [0, 0, this.children.length, bb.children.length] : [this.children.length - 1, bb.children.length - 1, -1, -1];
-        for (;; Yb += Lb, Vb += Lb) {
-          if (Yb == Hb || Vb == Sb) return Qb;
-          let rb = this.children[Yb],
-            fb = bb.children[Vb];
-          if (rb != fb) return Qb + rb.scanIdentical(fb, Lb);
-          Qb += rb.length + 1
+      scanIdentical(xx, px) {
+        if (!(xx instanceof cx)) return 0;
+        let gx = 0,
+          [Zx, Px, Ux, bx] = px > 0 ? [0, 0, this.children.length, xx.children.length] : [this.children.length - 1, xx.children.length - 1, -1, -1];
+        for (;; Zx += px, Px += px) {
+          if (Zx == Ux || Px == bx) return gx;
+          let Fx = this.children[Zx],
+            fx = xx.children[Px];
+          if (Fx != fx) return gx + Fx.scanIdentical(fx, px);
+          gx += Fx.length + 1
         }
       }
-      static from(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb.reduce(((bb, Lb) => bb + Lb.length + 1), -1),
-          Qb = 0;
-        for (let wb of bb) Qb += wb.lines;
-        if (Qb < 32) {
-          let Qb = [];
-          for (let Lb of bb) Lb.flatten(Qb);
-          return new kb(Qb, Lb)
+      static from(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx.reduce(((xx, px) => xx + px.length + 1), -1),
+          gx = 0;
+        for (let ax of xx) gx += ax.lines;
+        if (gx < 32) {
+          let gx = [];
+          for (let px of xx) px.flatten(gx);
+          return new Ix(gx, px)
         }
-        let Yb = Math.max(32, Qb >> 5),
-          Vb = Yb << 1,
-          Hb = Yb >> 1,
-          Sb = [],
-          rb = 0,
-          fb = -1,
-          mb = [];
+        let Zx = Math.max(32, gx >> 5),
+          Px = Zx << 1,
+          Ux = Zx >> 1,
+          bx = [],
+          Fx = 0,
+          fx = -1,
+          zx = [];
 
-        function Ab(bb) {
-          let Lb;
-          if (bb.lines > Vb && bb instanceof ib)
-            for (let Qb of bb.children) Ab(Qb);
-          else bb.lines > Hb && (rb > Hb || !rb) ? (Fb(), Sb.push(bb)) : bb instanceof kb && rb && (Lb = mb[mb.length - 1]) instanceof kb && bb.lines + Lb.lines <= 32 ? (rb += bb.lines, fb += bb.length + 1, mb[mb.length - 1] = new kb(Lb.text.concat(bb.text), Lb.length + 1 + bb.length)) : (rb + bb.lines > Yb && Fb(), rb += bb.lines, fb += bb.length + 1, mb.push(bb))
+        function kx(xx) {
+          let px;
+          if (xx.lines > Px && xx instanceof cx)
+            for (let gx of xx.children) kx(gx);
+          else xx.lines > Ux && (Fx > Ux || !Fx) ? (sx(), bx.push(xx)) : xx instanceof Ix && Fx && (px = zx[zx.length - 1]) instanceof Ix && xx.lines + px.lines <= 32 ? (Fx += xx.lines, fx += xx.length + 1, zx[zx.length - 1] = new Ix(px.text.concat(xx.text), px.length + 1 + xx.length)) : (Fx + xx.lines > Zx && sx(), Fx += xx.lines, fx += xx.length + 1, zx.push(xx))
         }
 
-        function Fb() {
-          0 != rb && (Sb.push(1 == mb.length ? mb[0] : ib.from(mb, fb)), fb = -1, rb = mb.length = 0)
+        function sx() {
+          0 != Fx && (bx.push(1 == zx.length ? zx[0] : cx.from(zx, fx)), fx = -1, Fx = zx.length = 0)
         }
-        for (let wb of bb) Ab(wb);
-        return Fb(), 1 == Sb.length ? Sb[0] : new ib(Sb, Lb)
+        for (let ax of xx) kx(ax);
+        return sx(), 1 == bx.length ? bx[0] : new cx(bx, px)
       }
     }
 
-    function ab(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let Vb = 0, Hb = 0, Sb = !0; Hb < bb.length && Vb <= Yb; Hb++) {
-        let rb = bb[Hb],
-          fb = Vb + rb.length;
-        fb >= Qb && (fb > Yb && (rb = rb.slice(0, Yb - Vb)), Vb < Qb && (rb = rb.slice(Qb - Vb)), Sb ? (Lb[Lb.length - 1] += rb, Sb = !1) : Lb.push(rb)), Vb = fb + 1
+    function vx(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let Px = 0, Ux = 0, bx = !0; Ux < xx.length && Px <= Zx; Ux++) {
+        let Fx = xx[Ux],
+          fx = Px + Fx.length;
+        fx >= gx && (fx > Zx && (Fx = Fx.slice(0, Zx - Px)), Px < gx && (Fx = Fx.slice(gx - Px)), bx ? (px[px.length - 1] += Fx, bx = !1) : px.push(Fx)), Px = fx + 1
       }
-      return Lb
+      return px
     }
 
-    function lb(bb, Lb, Qb) {
-      return ab(bb, [""], Lb, Qb)
+    function dx(xx, px, gx) {
+      return vx(xx, [""], px, gx)
     }
-    Tb.empty = new kb([""], 0);
-    class Nb {
-      constructor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = Lb, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [bb], this.offsets = [Lb > 0 ? 1 : (bb instanceof kb ? bb.text.length : bb.children.length) << 1]
+    lx.empty = new Ix([""], 0);
+    class Yx {
+      constructor(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = px, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [xx], this.offsets = [px > 0 ? 1 : (xx instanceof Ix ? xx.text.length : xx.children.length) << 1]
       }
-      nextInner(bb, Lb) {
+      nextInner(xx, px) {
         for (this.done = this.lineBreak = !1;;) {
-          let Qb = this.nodes.length - 1,
-            Yb = this.nodes[Qb],
-            Vb = this.offsets[Qb],
-            Hb = Vb >> 1,
-            Sb = Yb instanceof kb ? Yb.text.length : Yb.children.length;
-          if (Hb == (Lb > 0 ? Sb : 0)) {
-            if (0 == Qb) return this.done = !0, this.value = "", this;
-            Lb > 0 && this.offsets[Qb - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & Vb) == (Lb > 0 ? 0 : 1)) {
-            if (this.offsets[Qb] += Lb, 0 == bb) return this.lineBreak = !0, this.value = "\n", this;
-            bb--
-          } else if (Yb instanceof kb) {
-            let Vb = Yb.text[Hb + (Lb < 0 ? -1 : 0)];
-            if (this.offsets[Qb] += Lb, Vb.length > Math.max(0, bb)) return this.value = 0 == bb ? Vb : Lb > 0 ? Vb.slice(bb) : Vb.slice(0, Vb.length - bb), this;
-            bb -= Vb.length
+          let gx = this.nodes.length - 1,
+            Zx = this.nodes[gx],
+            Px = this.offsets[gx],
+            Ux = Px >> 1,
+            bx = Zx instanceof Ix ? Zx.text.length : Zx.children.length;
+          if (Ux == (px > 0 ? bx : 0)) {
+            if (0 == gx) return this.done = !0, this.value = "", this;
+            px > 0 && this.offsets[gx - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & Px) == (px > 0 ? 0 : 1)) {
+            if (this.offsets[gx] += px, 0 == xx) return this.lineBreak = !0, this.value = "\n", this;
+            xx--
+          } else if (Zx instanceof Ix) {
+            let Px = Zx.text[Ux + (px < 0 ? -1 : 0)];
+            if (this.offsets[gx] += px, Px.length > Math.max(0, xx)) return this.value = 0 == xx ? Px : px > 0 ? Px.slice(xx) : Px.slice(0, Px.length - xx), this;
+            xx -= Px.length
           } else {
-            let Vb = Yb.children[Hb + (Lb < 0 ? -1 : 0)];
-            bb > Vb.length ? (bb -= Vb.length, this.offsets[Qb] += Lb) : (Lb < 0 && this.offsets[Qb]--, this.nodes.push(Vb), this.offsets.push(Lb > 0 ? 1 : (Vb instanceof kb ? Vb.text.length : Vb.children.length) << 1))
+            let Px = Zx.children[Ux + (px < 0 ? -1 : 0)];
+            xx > Px.length ? (xx -= Px.length, this.offsets[gx] += px) : (px < 0 && this.offsets[gx]--, this.nodes.push(Px), this.offsets.push(px > 0 ? 1 : (Px instanceof Ix ? Px.text.length : Px.children.length) << 1))
           }
         }
       }
       next() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return bb < 0 && (this.nextInner(-bb, -this.dir), bb = this.value.length), this.nextInner(bb, this.dir)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return xx < 0 && (this.nextInner(-xx, -this.dir), xx = this.value.length), this.nextInner(xx, this.dir)
       }
     }
-    class sb {
-      constructor(bb, Lb, Qb) {
-        this.value = "", this.done = !1, this.cursor = new Nb(bb, Lb > Qb ? -1 : 1), this.pos = Lb > Qb ? bb.length : 0, this.from = Math.min(Lb, Qb), this.to = Math.max(Lb, Qb)
+    class qx {
+      constructor(xx, px, gx) {
+        this.value = "", this.done = !1, this.cursor = new Yx(xx, px > gx ? -1 : 1), this.pos = px > gx ? xx.length : 0, this.from = Math.min(px, gx), this.to = Math.max(px, gx)
       }
-      nextInner(bb, Lb) {
-        if (Lb < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        bb += Math.max(0, Lb < 0 ? this.pos - this.to : this.from - this.pos);
-        let Qb = Lb < 0 ? this.pos - this.from : this.to - this.pos;
-        bb > Qb && (bb = Qb), Qb -= bb;
+      nextInner(xx, px) {
+        if (px < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        xx += Math.max(0, px < 0 ? this.pos - this.to : this.from - this.pos);
+        let gx = px < 0 ? this.pos - this.from : this.to - this.pos;
+        xx > gx && (xx = gx), gx -= xx;
         let {
-          value: Yb
-        } = this.cursor.next(bb);
-        return this.pos += (Yb.length + bb) * Lb, this.value = Yb.length <= Qb ? Yb : Lb < 0 ? Yb.slice(Yb.length - Qb) : Yb.slice(0, Qb), this.done = !this.value, this
+          value: Zx
+        } = this.cursor.next(xx);
+        return this.pos += (Zx.length + xx) * px, this.value = Zx.length <= gx ? Zx : px < 0 ? Zx.slice(Zx.length - gx) : Zx.slice(0, gx), this.done = !this.value, this
       }
       next() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return bb < 0 ? bb = Math.max(bb, this.from - this.pos) : bb > 0 && (bb = Math.min(bb, this.to - this.pos)), this.nextInner(bb, this.cursor.dir)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return xx < 0 ? xx = Math.max(xx, this.from - this.pos) : xx > 0 && (xx = Math.min(xx, this.to - this.pos)), this.nextInner(xx, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class xb {
-      constructor(bb) {
-        this.inner = bb, this.afterBreak = !0, this.value = "", this.done = !1
+    class hx {
+      constructor(xx) {
+        this.inner = xx, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: Lb,
-            lineBreak: Qb,
-            value: Yb
-          } = this.inner.next(bb);
-        return Lb && this.afterBreak ? (this.value = "", this.afterBreak = !1) : Lb ? (this.done = !0, this.value = "") : Qb ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = Yb, this.afterBreak = !1), this
+            done: px,
+            lineBreak: gx,
+            value: Zx
+          } = this.inner.next(xx);
+        return px && this.afterBreak ? (this.value = "", this.afterBreak = !1) : px ? (this.done = !0, this.value = "") : gx ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = Zx, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (Tb.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (lx.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, Nb.prototype[Symbol.iterator] = sb.prototype[Symbol.iterator] = xb.prototype[Symbol.iterator] = function() {
+    }, Yx.prototype[Symbol.iterator] = qx.prototype[Symbol.iterator] = hx.prototype[Symbol.iterator] = function() {
       return this
     });
-    class zb {
-      constructor(bb, Lb, Qb, Yb) {
-        this.from = bb, this.to = Lb, this.number = Qb, this.text = Yb
+    class nx {
+      constructor(xx, px, gx, Zx) {
+        this.from = xx, this.to = px, this.number = gx, this.text = Zx
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function Pb(bb, Lb, Qb) {
-      return [Lb = Math.max(0, Math.min(bb.length, Lb)), Math.max(Lb, Math.min(bb.length, Qb))]
+    function ox(xx, px, gx) {
+      return [px = Math.max(0, Math.min(xx.length, px)), Math.max(px, Math.min(xx.length, gx))]
     }
 
-    function gb(bb, Lb) {
-      return fb(bb, Lb, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function Lx(xx, px) {
+      return fx(xx, px, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function Jb(bb, Lb) {
-      let Qb = bb.charCodeAt(Lb);
-      if (!((Yb = Qb) >= 55296 && Yb < 56320) || Lb + 1 == bb.length) return Qb;
-      var Yb;
-      let Vb = bb.charCodeAt(Lb + 1);
-      return function(bb) {
-        return bb >= 56320 && bb < 57344
-      }(Vb) ? Vb - 56320 + (Qb - 55296 << 10) + 65536 : Qb
+    function Tx(xx, px) {
+      let gx = xx.charCodeAt(px);
+      if (!((Zx = gx) >= 55296 && Zx < 56320) || px + 1 == xx.length) return gx;
+      var Zx;
+      let Px = xx.charCodeAt(px + 1);
+      return function(xx) {
+        return xx >= 56320 && xx < 57344
+      }(Px) ? Px - 56320 + (gx - 55296 << 10) + 65536 : gx
     }
 
-    function eb(bb) {
-      return bb <= 65535 ? String.fromCharCode(bb) : (bb -= 65536, String.fromCharCode(55296 + (bb >> 10), 56320 + (1023 & bb)))
+    function Cx(xx) {
+      return xx <= 65535 ? String.fromCharCode(xx) : (xx -= 65536, String.fromCharCode(55296 + (xx >> 10), 56320 + (1023 & xx)))
     }
 
-    function Kb(bb) {
-      return bb < 65536 ? 1 : 2
+    function Hx(xx) {
+      return xx < 65536 ? 1 : 2
     }
-    const pb = /\r\n?|\n/;
-    var Mb = function(bb) {
-      return bb[bb.Simple = 0] = "Simple", bb[bb.TrackDel = 1] = "TrackDel", bb[bb.TrackBefore = 2] = "TrackBefore", bb[bb.TrackAfter = 3] = "TrackAfter", bb
-    }(Mb || (Mb = {}));
-    class ob {
-      constructor(bb) {
-        this.sections = bb
+    const Bx = /\r\n?|\n/;
+    var ex = function(xx) {
+      return xx[xx.Simple = 0] = "Simple", xx[xx.TrackDel = 1] = "TrackDel", xx[xx.TrackBefore = 2] = "TrackBefore", xx[xx.TrackAfter = 3] = "TrackAfter", xx
+    }(ex || (ex = {}));
+    class Xx {
+      constructor(xx) {
+        this.sections = xx
       }
       get length() {
-        let bb = 0;
-        for (let Lb = 0; Lb < this.sections.length; Lb += 2) bb += this.sections[Lb];
-        return bb
+        let xx = 0;
+        for (let px = 0; px < this.sections.length; px += 2) xx += this.sections[px];
+        return xx
       }
       get newLength() {
-        let bb = 0;
-        for (let Lb = 0; Lb < this.sections.length; Lb += 2) {
-          let Qb = this.sections[Lb + 1];
-          bb += Qb < 0 ? this.sections[Lb] : Qb
+        let xx = 0;
+        for (let px = 0; px < this.sections.length; px += 2) {
+          let gx = this.sections[px + 1];
+          xx += gx < 0 ? this.sections[px] : gx
         }
-        return bb
+        return xx
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(bb) {
-        for (let Lb = 0, Qb = 0, Yb = 0; Lb < this.sections.length;) {
-          let Vb = this.sections[Lb++],
-            Hb = this.sections[Lb++];
-          Hb < 0 ? (bb(Qb, Yb, Vb), Yb += Vb) : Yb += Hb, Qb += Vb
+      iterGaps(xx) {
+        for (let px = 0, gx = 0, Zx = 0; px < this.sections.length;) {
+          let Px = this.sections[px++],
+            Ux = this.sections[px++];
+          Ux < 0 ? (xx(gx, Zx, Px), Zx += Px) : Zx += Ux, gx += Px
         }
       }
-      iterChangedRanges(bb) {
-        Ob(this, bb, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(xx) {
+        Qx(this, xx, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let bb = [];
-        for (let Lb = 0; Lb < this.sections.length;) {
-          let Qb = this.sections[Lb++],
-            Yb = this.sections[Lb++];
-          Yb < 0 ? bb.push(Qb, Yb) : bb.push(Yb, Qb)
+        let xx = [];
+        for (let px = 0; px < this.sections.length;) {
+          let gx = this.sections[px++],
+            Zx = this.sections[px++];
+          Zx < 0 ? xx.push(gx, Zx) : xx.push(Zx, gx)
         }
-        return new ob(bb)
+        return new Xx(xx)
       }
-      composeDesc(bb) {
-        return this.empty ? bb : bb.empty ? this : hb(this, bb)
+      composeDesc(xx) {
+        return this.empty ? xx : xx.empty ? this : Wx(this, xx)
       }
-      mapDesc(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return bb.empty ? this : Bb(this, bb, Lb)
+      mapDesc(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return xx.empty ? this : Kx(this, xx, px)
       }
-      mapPos(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Mb.Simple,
-          Yb = 0,
-          Vb = 0;
-        for (let Hb = 0; Hb < this.sections.length;) {
-          let Sb = this.sections[Hb++],
-            rb = this.sections[Hb++],
-            fb = Yb + Sb;
-          if (rb < 0) {
-            if (fb > bb) return Vb + (bb - Yb);
-            Vb += Sb
+      mapPos(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ex.Simple,
+          Zx = 0,
+          Px = 0;
+        for (let Ux = 0; Ux < this.sections.length;) {
+          let bx = this.sections[Ux++],
+            Fx = this.sections[Ux++],
+            fx = Zx + bx;
+          if (Fx < 0) {
+            if (fx > xx) return Px + (xx - Zx);
+            Px += bx
           } else {
-            if (Qb != Mb.Simple && fb >= bb && (Qb == Mb.TrackDel && Yb < bb && fb > bb || Qb == Mb.TrackBefore && Yb < bb || Qb == Mb.TrackAfter && fb > bb)) return null;
-            if (fb > bb || fb == bb && Lb < 0 && !Sb) return bb == Yb || Lb < 0 ? Vb : Vb + rb;
-            Vb += rb
+            if (gx != ex.Simple && fx >= xx && (gx == ex.TrackDel && Zx < xx && fx > xx || gx == ex.TrackBefore && Zx < xx || gx == ex.TrackAfter && fx > xx)) return null;
+            if (fx > xx || fx == xx && px < 0 && !bx) return xx == Zx || px < 0 ? Px : Px + Fx;
+            Px += Fx
           }
-          Yb = fb
+          Zx = fx
         }
-        if (bb > Yb) throw new RangeError(`Position ${bb} is out of range for changeset of length ${Yb}`);
-        return Vb
+        if (xx > Zx) throw new RangeError(`Position ${xx} is out of range for changeset of length ${Zx}`);
+        return Px
       }
-      touchesRange(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb;
-        for (let Qb = 0, Yb = 0; Qb < this.sections.length && Yb <= Lb;) {
-          let Vb = Yb + this.sections[Qb++];
-          if (this.sections[Qb++] >= 0 && Yb <= Lb && Vb >= bb) return !(Yb < bb && Vb > Lb) || "cover";
-          Yb = Vb
+      touchesRange(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx;
+        for (let gx = 0, Zx = 0; gx < this.sections.length && Zx <= px;) {
+          let Px = Zx + this.sections[gx++];
+          if (this.sections[gx++] >= 0 && Zx <= px && Px >= xx) return !(Zx < xx && Px > px) || "cover";
+          Zx = Px
         }
         return !1
       }
       toString() {
-        let bb = "";
-        for (let Lb = 0; Lb < this.sections.length;) {
-          let Qb = this.sections[Lb++],
-            Yb = this.sections[Lb++];
-          bb += (bb ? " " : "") + Qb + (Yb >= 0 ? ":" + Yb : "")
+        let xx = "";
+        for (let px = 0; px < this.sections.length;) {
+          let gx = this.sections[px++],
+            Zx = this.sections[px++];
+          xx += (xx ? " " : "") + gx + (Zx >= 0 ? ":" + Zx : "")
         }
-        return bb
+        return xx
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(bb) {
-        if (!Array.isArray(bb) || bb.length % 2 || bb.some((bb => "number" != typeof bb))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new ob(bb)
+      static fromJSON(xx) {
+        if (!Array.isArray(xx) || xx.length % 2 || xx.some((xx => "number" != typeof xx))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new Xx(xx)
       }
-      static create(bb) {
-        return new ob(bb)
+      static create(xx) {
+        return new Xx(xx)
       }
     }
-    class jb extends ob {
-      constructor(bb, Lb) {
-        super(bb), this.inserted = Lb
+    class yx extends Xx {
+      constructor(xx, px) {
+        super(xx), this.inserted = px
       }
-      apply(bb) {
-        if (this.length != bb.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return Ob(this, ((Lb, Qb, Yb, Vb, Hb) => bb = bb.replace(Yb, Yb + (Qb - Lb), Hb)), !1), bb
+      apply(xx) {
+        if (this.length != xx.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return Qx(this, ((px, gx, Zx, Px, Ux) => xx = xx.replace(Zx, Zx + (gx - px), Ux)), !1), xx
       }
-      mapDesc(bb) {
-        return Bb(this, bb, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(xx) {
+        return Kx(this, xx, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(bb) {
-        let Lb = this.sections.slice(),
-          Qb = [];
-        for (let Yb = 0, Vb = 0; Yb < Lb.length; Yb += 2) {
-          let Hb = Lb[Yb],
-            Sb = Lb[Yb + 1];
-          if (Sb >= 0) {
-            Lb[Yb] = Sb, Lb[Yb + 1] = Hb;
-            let rb = Yb >> 1;
-            for (; Qb.length < rb;) Qb.push(Tb.empty);
-            Qb.push(Hb ? bb.slice(Vb, Vb + Hb) : Tb.empty)
+      invert(xx) {
+        let px = this.sections.slice(),
+          gx = [];
+        for (let Zx = 0, Px = 0; Zx < px.length; Zx += 2) {
+          let Ux = px[Zx],
+            bx = px[Zx + 1];
+          if (bx >= 0) {
+            px[Zx] = bx, px[Zx + 1] = Ux;
+            let Fx = Zx >> 1;
+            for (; gx.length < Fx;) gx.push(lx.empty);
+            gx.push(Ux ? xx.slice(Px, Px + Ux) : lx.empty)
           }
-          Vb += Hb
+          Px += Ux
         }
-        return new jb(Lb, Qb)
+        return new yx(px, gx)
       }
-      compose(bb) {
-        return this.empty ? bb : bb.empty ? this : hb(this, bb, !0)
+      compose(xx) {
+        return this.empty ? xx : xx.empty ? this : Wx(this, xx, !0)
       }
-      map(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return bb.empty ? this : Bb(this, bb, Lb, !0)
+      map(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return xx.empty ? this : Kx(this, xx, px, !0)
       }
-      iterChanges(bb) {
-        Ob(this, bb, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(xx) {
+        Qx(this, xx, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return ob.create(this.sections)
+        return Xx.create(this.sections)
       }
-      filter(bb) {
-        let Lb = [],
-          Qb = [],
-          Yb = [],
-          Vb = new tb(this);
-        bb: for (let Hb = 0, Sb = 0;;) {
-          let rb = Hb == bb.length ? 1e9 : bb[Hb++];
-          for (; Sb < rb || Sb == rb && 0 == Vb.len;) {
-            if (Vb.done) break bb;
-            let bb = Math.min(Vb.len, rb - Sb);
-            Ib(Yb, bb, -1);
-            let Hb = -1 == Vb.ins ? -1 : 0 == Vb.off ? Vb.ins : 0;
-            Ib(Lb, bb, Hb), Hb > 0 && Eb(Qb, Lb, Vb.text), Vb.forward(bb), Sb += bb
+      filter(xx) {
+        let px = [],
+          gx = [],
+          Zx = [],
+          Px = new tx(this);
+        xx: for (let Ux = 0, bx = 0;;) {
+          let Fx = Ux == xx.length ? 1e9 : xx[Ux++];
+          for (; bx < Fx || bx == Fx && 0 == Px.len;) {
+            if (Px.done) break xx;
+            let xx = Math.min(Px.len, Fx - bx);
+            Dx(Zx, xx, -1);
+            let Ux = -1 == Px.ins ? -1 : 0 == Px.off ? Px.ins : 0;
+            Dx(px, xx, Ux), Ux > 0 && Jx(gx, px, Px.text), Px.forward(xx), bx += xx
           }
-          let fb = bb[Hb++];
-          for (; Sb < fb;) {
-            if (Vb.done) break bb;
-            let bb = Math.min(Vb.len, fb - Sb);
-            Ib(Lb, bb, -1), Ib(Yb, bb, -1 == Vb.ins ? -1 : 0 == Vb.off ? Vb.ins : 0), Vb.forward(bb), Sb += bb
+          let fx = xx[Ux++];
+          for (; bx < fx;) {
+            if (Px.done) break xx;
+            let xx = Math.min(Px.len, fx - bx);
+            Dx(px, xx, -1), Dx(Zx, xx, -1 == Px.ins ? -1 : 0 == Px.off ? Px.ins : 0), Px.forward(xx), bx += xx
           }
         }
         return {
-          changes: new jb(Lb, Qb),
-          filtered: ob.create(Yb)
+          changes: new yx(px, gx),
+          filtered: Xx.create(Zx)
         }
       }
       toJSON() {
-        let bb = [];
-        for (let Lb = 0; Lb < this.sections.length; Lb += 2) {
-          let Qb = this.sections[Lb],
-            Yb = this.sections[Lb + 1];
-          Yb < 0 ? bb.push(Qb) : 0 == Yb ? bb.push([Qb]) : bb.push([Qb].concat(this.inserted[Lb >> 1].toJSON()))
+        let xx = [];
+        for (let px = 0; px < this.sections.length; px += 2) {
+          let gx = this.sections[px],
+            Zx = this.sections[px + 1];
+          Zx < 0 ? xx.push(gx) : 0 == Zx ? xx.push([gx]) : xx.push([gx].concat(this.inserted[px >> 1].toJSON()))
         }
-        return bb
+        return xx
       }
-      static of (bb, Lb, Qb) {
-        let Yb = [],
-          Vb = [],
-          Hb = 0,
-          Sb = null;
+      static of (xx, px, gx) {
+        let Zx = [],
+          Px = [],
+          Ux = 0,
+          bx = null;
 
-        function rb() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !Yb.length) return;
-          Hb < Lb && Ib(Yb, Lb - Hb, -1);
-          let bb = new jb(Yb, Vb);
-          Sb = Sb ? Sb.compose(bb.map(Sb)) : bb, Yb = [], Vb = [], Hb = 0
+        function Fx() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !Zx.length) return;
+          Ux < px && Dx(Zx, px - Ux, -1);
+          let xx = new yx(Zx, Px);
+          bx = bx ? bx.compose(xx.map(bx)) : xx, Zx = [], Px = [], Ux = 0
         }
-        return function bb(fb) {
-          if (Array.isArray(fb))
-            for (let Lb of fb) bb(Lb);
-          else if (fb instanceof jb) {
-            if (fb.length != Lb) throw new RangeError(`Mismatched change set length (got ${fb.length}, expected ${Lb})`);
-            rb(), Sb = Sb ? Sb.compose(fb.map(Sb)) : fb
+        return function xx(fx) {
+          if (Array.isArray(fx))
+            for (let px of fx) xx(px);
+          else if (fx instanceof yx) {
+            if (fx.length != px) throw new RangeError(`Mismatched change set length (got ${fx.length}, expected ${px})`);
+            Fx(), bx = bx ? bx.compose(fx.map(bx)) : fx
           } else {
             let {
-              from: bb,
-              to: Sb = bb,
-              insert: mb
-            } = fb;
-            if (bb > Sb || bb < 0 || Sb > Lb) throw new RangeError(`Invalid change range ${bb} to ${Sb} (in doc of length ${Lb})`);
-            let Ab = mb ? "string" == typeof mb ? Tb.of(mb.split(Qb || pb)) : mb : Tb.empty,
-              Fb = Ab.length;
-            if (bb == Sb && 0 == Fb) return;
-            bb < Hb && rb(), bb > Hb && Ib(Yb, bb - Hb, -1), Ib(Yb, Sb - bb, Fb), Eb(Vb, Yb, Ab), Hb = Sb
+              from: xx,
+              to: bx = xx,
+              insert: zx
+            } = fx;
+            if (xx > bx || xx < 0 || bx > px) throw new RangeError(`Invalid change range ${xx} to ${bx} (in doc of length ${px})`);
+            let kx = zx ? "string" == typeof zx ? lx.of(zx.split(gx || Bx)) : zx : lx.empty,
+              sx = kx.length;
+            if (xx == bx && 0 == sx) return;
+            xx < Ux && Fx(), xx > Ux && Dx(Zx, xx - Ux, -1), Dx(Zx, bx - xx, sx), Jx(Px, Zx, kx), Ux = bx
           }
-        }(bb), rb(!Sb), Sb
+        }(xx), Fx(!bx), bx
       }
-      static empty(bb) {
-        return new jb(bb ? [bb, -1] : [], [])
+      static empty(xx) {
+        return new yx(xx ? [xx, -1] : [], [])
       }
-      static fromJSON(bb) {
-        if (!Array.isArray(bb)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let Lb = [],
-          Qb = [];
-        for (let Yb = 0; Yb < bb.length; Yb++) {
-          let Vb = bb[Yb];
-          if ("number" == typeof Vb) Lb.push(Vb, -1);
+      static fromJSON(xx) {
+        if (!Array.isArray(xx)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let px = [],
+          gx = [];
+        for (let Zx = 0; Zx < xx.length; Zx++) {
+          let Px = xx[Zx];
+          if ("number" == typeof Px) px.push(Px, -1);
           else {
-            if (!Array.isArray(Vb) || "number" != typeof Vb[0] || Vb.some(((bb, Lb) => Lb && "string" != typeof bb))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == Vb.length) Lb.push(Vb[0], 0);
+            if (!Array.isArray(Px) || "number" != typeof Px[0] || Px.some(((xx, px) => px && "string" != typeof xx))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == Px.length) px.push(Px[0], 0);
             else {
-              for (; Qb.length < Yb;) Qb.push(Tb.empty);
-              Qb[Yb] = Tb.of(Vb.slice(1)), Lb.push(Vb[0], Qb[Yb].length)
+              for (; gx.length < Zx;) gx.push(lx.empty);
+              gx[Zx] = lx.of(Px.slice(1)), px.push(Px[0], gx[Zx].length)
             }
           }
         }
-        return new jb(Lb, Qb)
+        return new yx(px, gx)
       }
-      static createSet(bb, Lb) {
-        return new jb(bb, Lb)
+      static createSet(xx, px) {
+        return new yx(xx, px)
       }
     }
 
-    function Ib(bb, Lb, Qb) {
-      let Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == Lb && Qb <= 0) return;
-      let Vb = bb.length - 2;
-      Vb >= 0 && Qb <= 0 && Qb == bb[Vb + 1] ? bb[Vb] += Lb : Vb >= 0 && 0 == Lb && 0 == bb[Vb] ? bb[Vb + 1] += Qb : Yb ? (bb[Vb] += Lb, bb[Vb + 1] += Qb) : bb.push(Lb, Qb)
+    function Dx(xx, px, gx) {
+      let Zx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == px && gx <= 0) return;
+      let Px = xx.length - 2;
+      Px >= 0 && gx <= 0 && gx == xx[Px + 1] ? xx[Px] += px : Px >= 0 && 0 == px && 0 == xx[Px] ? xx[Px + 1] += gx : Zx ? (xx[Px] += px, xx[Px + 1] += gx) : xx.push(px, gx)
     }
 
-    function Eb(bb, Lb, Qb) {
-      if (0 == Qb.length) return;
-      let Yb = Lb.length - 2 >> 1;
-      if (Yb < bb.length) bb[bb.length - 1] = bb[bb.length - 1].append(Qb);
+    function Jx(xx, px, gx) {
+      if (0 == gx.length) return;
+      let Zx = px.length - 2 >> 1;
+      if (Zx < xx.length) xx[xx.length - 1] = xx[xx.length - 1].append(gx);
       else {
-        for (; bb.length < Yb;) bb.push(Tb.empty);
-        bb.push(Qb)
+        for (; xx.length < Zx;) xx.push(lx.empty);
+        xx.push(gx)
       }
     }
 
-    function Ob(bb, Lb, Qb) {
-      let Yb = bb.inserted;
-      for (let Vb = 0, Hb = 0, Sb = 0; Sb < bb.sections.length;) {
-        let rb = bb.sections[Sb++],
-          fb = bb.sections[Sb++];
-        if (fb < 0) Vb += rb, Hb += rb;
+    function Qx(xx, px, gx) {
+      let Zx = xx.inserted;
+      for (let Px = 0, Ux = 0, bx = 0; bx < xx.sections.length;) {
+        let Fx = xx.sections[bx++],
+          fx = xx.sections[bx++];
+        if (fx < 0) Px += Fx, Ux += Fx;
         else {
-          let mb = Vb,
-            Ab = Hb,
-            Fb = Tb.empty;
-          for (; mb += rb, Ab += fb, fb && Yb && (Fb = Fb.append(Yb[Sb - 2 >> 1])), !(Qb || Sb == bb.sections.length || bb.sections[Sb + 1] < 0);) rb = bb.sections[Sb++], fb = bb.sections[Sb++];
-          Lb(Vb, mb, Hb, Ab, Fb), Vb = mb, Hb = Ab
+          let zx = Px,
+            kx = Ux,
+            sx = lx.empty;
+          for (; zx += Fx, kx += fx, fx && Zx && (sx = sx.append(Zx[bx - 2 >> 1])), !(gx || bx == xx.sections.length || xx.sections[bx + 1] < 0);) Fx = xx.sections[bx++], fx = xx.sections[bx++];
+          px(Px, zx, Ux, kx, sx), Px = zx, Ux = kx
         }
       }
     }
 
-    function Bb(bb, Lb, Qb) {
-      let Yb = [],
-        Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        Hb = new tb(bb),
-        Sb = new tb(Lb),
-        rb = 0;
-      for (let fb = -1;;) {
-        if (++rb > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (Hb.done && Sb.len || Sb.done && Hb.len) throw new Error("Mismatched change set lengths");
-        if (-1 == Hb.ins && -1 == Sb.ins) {
-          let bb = Math.min(Hb.len, Sb.len);
-          Ib(Yb, bb, -1), Hb.forward(bb), Sb.forward(bb)
-        } else if (Sb.ins >= 0 && (Hb.ins < 0 || fb == Hb.i || 0 == Hb.off && (Sb.len < Hb.len || Sb.len == Hb.len && !Qb))) {
-          let bb = Sb.len;
-          for (Ib(Yb, Sb.ins, -1); bb;) {
-            if (++rb > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let Lb = Math.min(Hb.len, bb);
-            Hb.ins >= 0 && fb < Hb.i && Hb.len <= Lb && (Ib(Yb, 0, Hb.ins), Vb && Eb(Vb, Yb, Hb.text), fb = Hb.i), Hb.forward(Lb), bb -= Lb
+    function Kx(xx, px, gx) {
+      let Zx = [],
+        Px = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        Ux = new tx(xx),
+        bx = new tx(px),
+        Fx = 0;
+      for (let fx = -1;;) {
+        if (++Fx > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (Ux.done && bx.len || bx.done && Ux.len) throw new Error("Mismatched change set lengths");
+        if (-1 == Ux.ins && -1 == bx.ins) {
+          let xx = Math.min(Ux.len, bx.len);
+          Dx(Zx, xx, -1), Ux.forward(xx), bx.forward(xx)
+        } else if (bx.ins >= 0 && (Ux.ins < 0 || fx == Ux.i || 0 == Ux.off && (bx.len < Ux.len || bx.len == Ux.len && !gx))) {
+          let xx = bx.len;
+          for (Dx(Zx, bx.ins, -1); xx;) {
+            if (++Fx > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let px = Math.min(Ux.len, xx);
+            Ux.ins >= 0 && fx < Ux.i && Ux.len <= px && (Dx(Zx, 0, Ux.ins), Px && Jx(Px, Zx, Ux.text), fx = Ux.i), Ux.forward(px), xx -= px
           }
-          Sb.next()
+          bx.next()
         } else {
-          if (!(Hb.ins >= 0)) {
-            if (Hb.done && Sb.done) return Vb ? jb.createSet(Yb, Vb) : ob.create(Yb);
+          if (!(Ux.ins >= 0)) {
+            if (Ux.done && bx.done) return Px ? yx.createSet(Zx, Px) : Xx.create(Zx);
             throw new Error("Mismatched change set lengths")
           } {
-            let bb = 0,
-              Lb = Hb.len;
-            for (; Lb;) {
-              if (++rb > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == Sb.ins) {
-                let Qb = Math.min(Lb, Sb.len);
-                bb += Qb, Lb -= Qb, Sb.forward(Qb)
+            let xx = 0,
+              px = Ux.len;
+            for (; px;) {
+              if (++Fx > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == bx.ins) {
+                let gx = Math.min(px, bx.len);
+                xx += gx, px -= gx, bx.forward(gx)
               } else {
-                if (!(0 == Sb.ins && Sb.len < Lb)) break;
-                Lb -= Sb.len, Sb.next()
+                if (!(0 == bx.ins && bx.len < px)) break;
+                px -= bx.len, bx.next()
               }
             }
-            Ib(Yb, bb, fb < Hb.i ? Hb.ins : 0), Vb && fb < Hb.i && Eb(Vb, Yb, Hb.text), fb = Hb.i, Hb.forward(Hb.len - Lb)
+            Dx(Zx, xx, fx < Ux.i ? Ux.ins : 0), Px && fx < Ux.i && Jx(Px, Zx, Ux.text), fx = Ux.i, Ux.forward(Ux.len - px)
           }
         }
       }
     }
 
-    function hb(bb, Lb) {
-      let Qb = [],
-        Yb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        Vb = new tb(bb),
-        Hb = new tb(Lb),
-        Sb = 0;
-      for (let rb = !1;;) {
-        if (++Sb > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (Vb.done && Hb.done) return Yb ? jb.createSet(Qb, Yb) : ob.create(Qb);
-        if (0 == Vb.ins) Ib(Qb, Vb.len, 0, rb), Vb.next();
-        else if (0 != Hb.len || Hb.done) {
-          if (Vb.done || Hb.done) throw new Error("Mismatched change set lengths");
+    function Wx(xx, px) {
+      let gx = [],
+        Zx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        Px = new tx(xx),
+        Ux = new tx(px),
+        bx = 0;
+      for (let Fx = !1;;) {
+        if (++bx > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (Px.done && Ux.done) return Zx ? yx.createSet(gx, Zx) : Xx.create(gx);
+        if (0 == Px.ins) Dx(gx, Px.len, 0, Fx), Px.next();
+        else if (0 != Ux.len || Ux.done) {
+          if (Px.done || Ux.done) throw new Error("Mismatched change set lengths");
           {
-            let bb = Math.min(Vb.len2, Hb.len),
-              Lb = Qb.length;
-            if (-1 == Vb.ins) {
-              let Lb = -1 == Hb.ins ? -1 : Hb.off ? 0 : Hb.ins;
-              Ib(Qb, bb, Lb, rb), Yb && Lb && Eb(Yb, Qb, Hb.text)
-            } else - 1 == Hb.ins ? (Ib(Qb, Vb.off ? 0 : Vb.len, bb, rb), Yb && Eb(Yb, Qb, Vb.textBit(bb))) : (Ib(Qb, Vb.off ? 0 : Vb.len, Hb.off ? 0 : Hb.ins, rb), Yb && !Hb.off && Eb(Yb, Qb, Hb.text));
-            rb = (Vb.ins > bb || Hb.ins >= 0 && Hb.len > bb) && (rb || Qb.length > Lb), Vb.forward2(bb), Hb.forward(bb)
+            let xx = Math.min(Px.len2, Ux.len),
+              px = gx.length;
+            if (-1 == Px.ins) {
+              let px = -1 == Ux.ins ? -1 : Ux.off ? 0 : Ux.ins;
+              Dx(gx, xx, px, Fx), Zx && px && Jx(Zx, gx, Ux.text)
+            } else - 1 == Ux.ins ? (Dx(gx, Px.off ? 0 : Px.len, xx, Fx), Zx && Jx(Zx, gx, Px.textBit(xx))) : (Dx(gx, Px.off ? 0 : Px.len, Ux.off ? 0 : Ux.ins, Fx), Zx && !Ux.off && Jx(Zx, gx, Ux.text));
+            Fx = (Px.ins > xx || Ux.ins >= 0 && Ux.len > xx) && (Fx || gx.length > px), Px.forward2(xx), Ux.forward(xx)
           }
-        } else Ib(Qb, 0, Hb.ins, rb), Yb && Eb(Yb, Qb, Hb.text), Hb.next()
+        } else Dx(gx, 0, Ux.ins, Fx), Zx && Jx(Zx, gx, Ux.text), Ux.next()
       }
     }
-    class tb {
-      constructor(bb) {
-        this.set = bb, this.i = 0, this.next()
+    class tx {
+      constructor(xx) {
+        this.set = xx, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: bb
+          sections: xx
         } = this.set;
-        this.i < bb.length ? (this.len = bb[this.i++], this.ins = bb[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < xx.length ? (this.len = xx[this.i++], this.ins = xx[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: bb
-        } = this.set, Lb = this.i - 2 >> 1;
-        return Lb >= bb.length ? Tb.empty : bb[Lb]
+          inserted: xx
+        } = this.set, px = this.i - 2 >> 1;
+        return px >= xx.length ? lx.empty : xx[px]
       }
-      textBit(bb) {
+      textBit(xx) {
         let {
-          inserted: Lb
-        } = this.set, Qb = this.i - 2 >> 1;
-        return Qb >= Lb.length && !bb ? Tb.empty : Lb[Qb].slice(this.off, null == bb ? void 0 : this.off + bb)
+          inserted: px
+        } = this.set, gx = this.i - 2 >> 1;
+        return gx >= px.length && !xx ? lx.empty : px[gx].slice(this.off, null == xx ? void 0 : this.off + xx)
       }
-      forward(bb) {
-        bb == this.len ? this.next() : (this.len -= bb, this.off += bb)
+      forward(xx) {
+        xx == this.len ? this.next() : (this.len -= xx, this.off += xx)
       }
-      forward2(bb) {
-        -1 == this.ins ? this.forward(bb) : bb == this.ins ? this.next() : (this.ins -= bb, this.off += bb)
+      forward2(xx) {
+        -1 == this.ins ? this.forward(xx) : xx == this.ins ? this.next() : (this.ins -= xx, this.off += xx)
       }
     }
-    class Cb {
-      constructor(bb, Lb, Qb) {
-        this.from = bb, this.to = Lb, this.flags = Qb
+    class Ox {
+      constructor(xx, px, gx) {
+        this.from = xx, this.to = px, this.flags = gx
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let bb = 7 & this.flags;
-        return 7 == bb ? null : bb
+        let xx = 7 & this.flags;
+        return 7 == xx ? null : xx
       }
       get goalColumn() {
-        let bb = this.flags >> 6;
-        return 16777215 == bb ? void 0 : bb
+        let xx = this.flags >> 6;
+        return 16777215 == xx ? void 0 : xx
       }
-      map(bb) {
-        let Lb, Qb, Yb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? Lb = Qb = bb.mapPos(this.from, Yb) : (Lb = bb.mapPos(this.from, 1), Qb = bb.mapPos(this.to, -1)), Lb == this.from && Qb == this.to ? this : new Cb(Lb, Qb, this.flags)
+      map(xx) {
+        let px, gx, Zx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? px = gx = xx.mapPos(this.from, Zx) : (px = xx.mapPos(this.from, 1), gx = xx.mapPos(this.to, -1)), px == this.from && gx == this.to ? this : new Ox(px, gx, this.flags)
       }
-      extend(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
-          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (bb <= this.anchor && Lb >= this.anchor) return qb.range(bb, Lb, void 0, void 0, Qb);
-        let Yb = Math.abs(bb - this.anchor) > Math.abs(Lb - this.anchor) ? bb : Lb;
-        return qb.range(this.anchor, Yb, void 0, void 0, Qb)
+      extend(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx,
+          gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (xx <= this.anchor && px >= this.anchor) return Vx.range(xx, px, void 0, void 0, gx);
+        let Zx = Math.abs(xx - this.anchor) > Math.abs(px - this.anchor) ? xx : px;
+        return Vx.range(this.anchor, Zx, void 0, void 0, gx)
       }
-      eq(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == bb.anchor && this.head == bb.head && this.goalColumn == bb.goalColumn && (!Lb || !this.empty || this.assoc == bb.assoc)
+      eq(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == xx.anchor && this.head == xx.head && this.goalColumn == xx.goalColumn && (!px || !this.empty || this.assoc == xx.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(bb) {
-        if (!bb || "number" != typeof bb.anchor || "number" != typeof bb.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return qb.range(bb.anchor, bb.head)
+      static fromJSON(xx) {
+        if (!xx || "number" != typeof xx.anchor || "number" != typeof xx.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return Vx.range(xx.anchor, xx.head)
       }
-      static create(bb, Lb, Qb) {
-        return new Cb(bb, Lb, Qb)
+      static create(xx, px, gx) {
+        return new Ox(xx, px, gx)
       }
     }
-    class qb {
-      constructor(bb, Lb) {
-        this.mk = bb, this.mainIndex = Lb
+    class Vx {
+      constructor(xx, px) {
+        this.hI = xx, this.mainIndex = px
       }
-      map(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return bb.empty ? this : qb.create(this.mk.map((Qb => Qb.map(bb, Lb))), this.mainIndex)
+      map(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return xx.empty ? this : Vx.create(this.hI.map((gx => gx.map(xx, px))), this.mainIndex)
       }
-      eq(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.mk.length != bb.mk.length || this.mainIndex != bb.mainIndex) return !1;
-        for (let Qb = 0; Qb < this.mk.length; Qb++)
-          if (!this.mk[Qb].eq(bb.mk[Qb], Lb)) return !1;
+      eq(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.hI.length != xx.hI.length || this.mainIndex != xx.mainIndex) return !1;
+        for (let gx = 0; gx < this.hI.length; gx++)
+          if (!this.hI[gx].eq(xx.hI[gx], px)) return !1;
         return !0
       }
       get main() {
-        return this.mk[this.mainIndex]
+        return this.hI[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.mk.length ? this : new qb([this.main], 0)
+        return 1 == this.hI.length ? this : new Vx([this.main], 0)
       }
-      addRange(bb) {
-        let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return qb.create([bb].concat(this.mk), Lb ? 0 : this.mainIndex + 1)
+      addRange(xx) {
+        let px = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return Vx.create([xx].concat(this.hI), px ? 0 : this.mainIndex + 1)
       }
-      replaceRange(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          Qb = this.mk.slice();
-        return Qb[Lb] = bb, qb.create(Qb, this.mainIndex)
+      replaceRange(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          gx = this.hI.slice();
+        return gx[px] = xx, Vx.create(gx, this.mainIndex)
       }
       toJSON() {
         return {
-          mk: this.mk.map((bb => bb.toJSON())),
+          hI: this.hI.map((xx => xx.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(bb) {
-        if (!bb || !Array.isArray(bb.mk) || "number" != typeof bb.main || bb.main >= bb.mk.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new qb(bb.mk.map((bb => Cb.fromJSON(bb))), bb.main)
+      static fromJSON(xx) {
+        if (!xx || !Array.isArray(xx.hI) || "number" != typeof xx.main || xx.main >= xx.hI.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new Vx(xx.hI.map((xx => Ox.fromJSON(xx))), xx.main)
       }
-      static single(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb;
-        return new qb([qb.range(bb, Lb)], 0)
+      static single(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx;
+        return new Vx([Vx.range(xx, px)], 0)
       }
-      static create(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == bb.length) throw new RangeError("A selection needs at least one range");
-        for (let Qb = 0, Yb = 0; Yb < bb.length; Yb++) {
-          let Vb = bb[Yb];
-          if (Vb.empty ? Vb.from <= Qb : Vb.from < Qb) return qb.normalized(bb.slice(), Lb);
-          Qb = Vb.to
+      static create(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == xx.length) throw new RangeError("A selection needs at least one range");
+        for (let gx = 0, Zx = 0; Zx < xx.length; Zx++) {
+          let Px = xx[Zx];
+          if (Px.empty ? Px.from <= gx : Px.from < gx) return Vx.normalized(xx.slice(), px);
+          gx = Px.to
         }
-        return new qb(bb, Lb)
+        return new Vx(xx, px)
       }
-      static cursor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Qb = arguments.length > 2 ? arguments[2] : void 0,
-          Yb = arguments.length > 3 ? arguments[3] : void 0;
-        return Cb.create(bb, bb, (0 == Lb ? 0 : Lb < 0 ? 8 : 16) | (null == Qb ? 7 : Math.min(6, Qb)) | (null !== Yb && void 0 !== Yb ? Yb : 16777215) << 6)
+      static cursor(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          gx = arguments.length > 2 ? arguments[2] : void 0,
+          Zx = arguments.length > 3 ? arguments[3] : void 0;
+        return Ox.create(xx, xx, (0 == px ? 0 : px < 0 ? 8 : 16) | (null == gx ? 7 : Math.min(6, gx)) | (null !== Zx && void 0 !== Zx ? Zx : 16777215) << 6)
       }
-      static range(bb, Lb, Qb, Yb, Vb) {
-        let Hb = (null !== Qb && void 0 !== Qb ? Qb : 16777215) << 6 | (null == Yb ? 7 : Math.min(6, Yb));
-        return Vb || bb == Lb || (Vb = Lb < bb ? 1 : -1), Lb < bb ? Cb.create(Lb, bb, 48 | Hb) : Cb.create(bb, Lb, (Vb ? Vb < 0 ? 8 : 16 : 0) | Hb)
+      static range(xx, px, gx, Zx, Px) {
+        let Ux = (null !== gx && void 0 !== gx ? gx : 16777215) << 6 | (null == Zx ? 7 : Math.min(6, Zx));
+        return Px || xx == px || (Px = px < xx ? 1 : -1), px < xx ? Ox.create(px, xx, 48 | Ux) : Ox.create(xx, px, (Px ? Px < 0 ? 8 : 16 : 0) | Ux)
       }
-      static normalized(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Qb = bb[Lb];
-        bb.sort(((bb, Lb) => bb.from - Lb.from)), Lb = bb.indexOf(Qb);
-        for (let Yb = 1; Yb < bb.length; Yb++) {
-          let Qb = bb[Yb],
-            Vb = bb[Yb - 1];
-          if (Qb.empty ? Qb.from <= Vb.to : Qb.from < Vb.to) {
-            let Hb = Vb.from,
-              Sb = Math.max(Qb.to, Vb.to);
-            Yb <= Lb && Lb--, bb.splice(--Yb, 2, Qb.anchor > Qb.head ? qb.range(Sb, Hb) : qb.range(Hb, Sb))
+      static normalized(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          gx = xx[px];
+        xx.sort(((xx, px) => xx.from - px.from)), px = xx.indexOf(gx);
+        for (let Zx = 1; Zx < xx.length; Zx++) {
+          let gx = xx[Zx],
+            Px = xx[Zx - 1];
+          if (gx.empty ? gx.from <= Px.to : gx.from < Px.to) {
+            let Ux = Px.from,
+              bx = Math.max(gx.to, Px.to);
+            Zx <= px && px--, xx.splice(--Zx, 2, gx.anchor > gx.head ? Vx.range(bx, Ux) : Vx.range(Ux, bx))
           }
         }
-        return new qb(bb, Lb)
+        return new Vx(xx, px)
       }
     }
 
-    function ub(bb, Lb) {
-      for (let Qb of bb.mk)
-        if (Qb.to > Lb) throw new RangeError("Selection points outside of document")
+    function Mx(xx, px) {
+      for (let gx of xx.hI)
+        if (gx.to > px) throw new RangeError("Selection points outside of document")
     }
-    let cb = 0;
-    class yb {
-      constructor(bb, Lb, Qb, Yb, Vb) {
-        this.combine = bb, this.compareInput = Lb, this.compare = Qb, this.isStatic = Yb, this.id = cb++, this.default = bb([]), this.extensions = "function" == typeof Vb ? Vb(this) : Vb
+    let Gx = 0;
+    class Sx {
+      constructor(xx, px, gx, Zx, Px) {
+        this.combine = xx, this.compareInput = px, this.compare = gx, this.isStatic = Zx, this.id = Gx++, this.default = xx([]), this.extensions = "function" == typeof Px ? Px(this) : Px
       }
       get reader() {
         return this
       }
       static define() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new yb(bb.combine || (bb => bb), bb.compareInput || ((bb, Lb) => bb === Lb), bb.compare || (bb.combine ? (bb, Lb) => bb === Lb : Wb), !!bb.static, bb.enables)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new Sx(xx.combine || (xx => xx), xx.compareInput || ((xx, px) => xx === px), xx.compare || (xx.combine ? (xx, px) => xx === px : ux), !!xx.static, xx.enables)
       }
-      of(bb) {
-        return new Db([], this, 0, bb)
+      of(xx) {
+        return new ix([], this, 0, xx)
       }
-      compute(bb, Lb) {
+      compute(xx, px) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new Db(bb, this, 1, Lb)
+        return new ix(xx, this, 1, px)
       }
-      computeN(bb, Lb) {
+      computeN(xx, px) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new Db(bb, this, 2, Lb)
+        return new ix(xx, this, 2, px)
       }
-      from(bb, Lb) {
-        return Lb || (Lb = bb => bb), this.compute([bb], (Qb => Lb(Qb.field(bb))))
+      from(xx, px) {
+        return px || (px = xx => xx), this.compute([xx], (gx => px(gx.field(xx))))
       }
     }
 
-    function Wb(bb, Lb) {
-      return bb == Lb || bb.length == Lb.length && bb.every(((bb, Qb) => bb === Lb[Qb]))
+    function ux(xx, px) {
+      return xx == px || xx.length == px.length && xx.every(((xx, gx) => xx === px[gx]))
     }
-    class Db {
-      constructor(bb, Lb, Qb, Yb) {
-        this.dependencies = bb, this.facet = Lb, this.type = Qb, this.value = Yb, this.id = cb++
+    class ix {
+      constructor(xx, px, gx, Zx) {
+        this.dependencies = xx, this.facet = px, this.type = gx, this.value = Zx, this.id = Gx++
       }
-      dynamicSlot(bb) {
-        var Lb;
-        let Qb = this.value,
-          Yb = this.facet.compareInput,
-          Vb = this.id,
-          Hb = bb[Vb] >> 1,
-          Sb = 2 == this.type,
-          rb = !1,
-          fb = !1,
-          mb = [];
-        for (let Ab of this.dependencies) "doc" == Ab ? rb = !0 : "selection" == Ab ? fb = !0 : 0 == (1 & (null !== (Lb = bb[Ab.id]) && void 0 !== Lb ? Lb : 1)) && mb.push(bb[Ab.id]);
+      dynamicSlot(xx) {
+        var px;
+        let gx = this.value,
+          Zx = this.facet.compareInput,
+          Px = this.id,
+          Ux = xx[Px] >> 1,
+          bx = 2 == this.type,
+          Fx = !1,
+          fx = !1,
+          zx = [];
+        for (let kx of this.dependencies) "doc" == kx ? Fx = !0 : "selection" == kx ? fx = !0 : 0 == (1 & (null !== (px = xx[kx.id]) && void 0 !== px ? px : 1)) && zx.push(xx[kx.id]);
         return {
-          create: bb => (bb.values[Hb] = Qb(bb), 1),
-          update(bb, Lb) {
-            if (rb && Lb.docChanged || fb && (Lb.docChanged || Lb.selection) || Zb(bb, mb)) {
-              let Lb = Qb(bb);
-              if (Sb ? !Ub(Lb, bb.values[Hb], Yb) : !Yb(Lb, bb.values[Hb])) return bb.values[Hb] = Lb, 1
+          create: xx => (xx.values[Ux] = gx(xx), 1),
+          update(xx, px) {
+            if (Fx && px.docChanged || fx && (px.docChanged || px.selection) || mx(xx, zx)) {
+              let px = gx(xx);
+              if (bx ? !rx(px, xx.values[Ux], Zx) : !Zx(px, xx.values[Ux])) return xx.values[Ux] = px, 1
             }
             return 0
           },
-          reconfigure: (bb, Lb) => {
-            let rb, fb = Lb.config.address[Vb];
-            if (null != fb) {
-              let Vb = AL(Lb, fb);
-              if (this.dependencies.every((Qb => Qb instanceof yb ? Lb.facet(Qb) === bb.facet(Qb) : !(Qb instanceof Rb) || Lb.field(Qb, !1) == bb.field(Qb, !1))) || (Sb ? Ub(rb = Qb(bb), Vb, Yb) : Yb(rb = Qb(bb), Vb))) return bb.values[Hb] = Vb, 0
-            } else rb = Qb(bb);
-            return bb.values[Hb] = rb, 1
+          reconfigure: (xx, px) => {
+            let Fx, fx = px.config.address[Px];
+            if (null != fx) {
+              let Px = kp(px, fx);
+              if (this.dependencies.every((gx => gx instanceof Sx ? px.facet(gx) === xx.facet(gx) : !(gx instanceof Rx) || px.field(gx, !1) == xx.field(gx, !1))) || (bx ? rx(Fx = gx(xx), Px, Zx) : Zx(Fx = gx(xx), Px))) return xx.values[Ux] = Px, 0
+            } else Fx = gx(xx);
+            return xx.values[Ux] = Fx, 1
           }
         }
       }
     }
 
-    function Ub(bb, Lb, Qb) {
-      if (bb.length != Lb.length) return !1;
-      for (let Yb = 0; Yb < bb.length; Yb++)
-        if (!Qb(bb[Yb], Lb[Yb])) return !1;
+    function rx(xx, px, gx) {
+      if (xx.length != px.length) return !1;
+      for (let Zx = 0; Zx < xx.length; Zx++)
+        if (!gx(xx[Zx], px[Zx])) return !1;
       return !0
     }
 
-    function Zb(bb, Lb) {
-      let Qb = !1;
-      for (let Yb of Lb) 1 & mL(bb, Yb) && (Qb = !0);
-      return Qb
+    function mx(xx, px) {
+      let gx = !1;
+      for (let Zx of px) 1 & zp(xx, Zx) && (gx = !0);
+      return gx
     }
 
-    function nb(bb, Lb, Qb) {
-      let Yb = Qb.map((Lb => bb[Lb.id])),
-        Vb = Qb.map((bb => bb.type)),
-        Hb = Yb.filter((bb => !(1 & bb))),
-        Sb = bb[Lb.id] >> 1;
+    function Ex(xx, px, gx) {
+      let Zx = gx.map((px => xx[px.id])),
+        Px = gx.map((xx => xx.type)),
+        Ux = Zx.filter((xx => !(1 & xx))),
+        bx = xx[px.id] >> 1;
 
-      function rb(bb) {
-        let Qb = [];
-        for (let Lb = 0; Lb < Yb.length; Lb++) {
-          let Hb = AL(bb, Yb[Lb]);
-          if (2 == Vb[Lb])
-            for (let bb of Hb) Qb.push(bb);
-          else Qb.push(Hb)
+      function Fx(xx) {
+        let gx = [];
+        for (let px = 0; px < Zx.length; px++) {
+          let Ux = kp(xx, Zx[px]);
+          if (2 == Px[px])
+            for (let xx of Ux) gx.push(xx);
+          else gx.push(Ux)
         }
-        return Lb.combine(Qb)
+        return px.combine(gx)
       }
       return {
-        create(bb) {
-          for (let Lb of Yb) mL(bb, Lb);
-          return bb.values[Sb] = rb(bb), 1
+        create(xx) {
+          for (let px of Zx) zp(xx, px);
+          return xx.values[bx] = Fx(xx), 1
         },
-        update(bb, Qb) {
-          if (!Zb(bb, Hb)) return 0;
-          let Yb = rb(bb);
-          return Lb.compare(Yb, bb.values[Sb]) ? 0 : (bb.values[Sb] = Yb, 1)
+        update(xx, gx) {
+          if (!mx(xx, Ux)) return 0;
+          let Zx = Fx(xx);
+          return px.compare(Zx, xx.values[bx]) ? 0 : (xx.values[bx] = Zx, 1)
         },
-        reconfigure(bb, Vb) {
-          let Hb = Zb(bb, Yb),
-            fb = Vb.config.facets[Lb.id],
-            mb = Vb.facet(Lb);
-          if (fb && !Hb && Wb(Qb, fb)) return bb.values[Sb] = mb, 0;
-          let Ab = rb(bb);
-          return Lb.compare(Ab, mb) ? (bb.values[Sb] = mb, 0) : (bb.values[Sb] = Ab, 1)
+        reconfigure(xx, Px) {
+          let Ux = mx(xx, Zx),
+            fx = Px.config.facets[px.id],
+            zx = Px.facet(px);
+          if (fx && !Ux && ux(gx, fx)) return xx.values[bx] = zx, 0;
+          let kx = Fx(xx);
+          return px.compare(kx, zx) ? (xx.values[bx] = zx, 0) : (xx.values[bx] = kx, 1)
         }
       }
     }
-    const vb = yb.define({
+    const jx = Sx.define({
       static: !0
     });
-    class Rb {
-      constructor(bb, Lb, Qb, Yb, Vb) {
-        this.id = bb, this.createF = Lb, this.updateF = Qb, this.compareF = Yb, this.spec = Vb, this.provides = void 0
+    class Rx {
+      constructor(xx, px, gx, Zx, Px) {
+        this.id = xx, this.createF = px, this.updateF = gx, this.compareF = Zx, this.spec = Px, this.provides = void 0
       }
-      static define(bb) {
-        let Lb = new Rb(cb++, bb.create, bb.update, bb.compare || ((bb, Lb) => bb === Lb), bb);
-        return bb.provide && (Lb.provides = bb.provide(Lb)), Lb
+      static define(xx) {
+        let px = new Rx(Gx++, xx.create, xx.update, xx.compare || ((xx, px) => xx === px), xx);
+        return xx.provide && (px.provides = xx.provide(px)), px
       }
-      create(bb) {
-        let Lb = bb.facet(vb).find((bb => bb.field == this));
-        return ((null === Lb || void 0 === Lb ? void 0 : Lb.create) || this.createF)(bb)
+      create(xx) {
+        let px = xx.facet(jx).find((xx => xx.field == this));
+        return ((null === px || void 0 === px ? void 0 : px.create) || this.createF)(xx)
       }
-      slot(bb) {
-        let Lb = bb[this.id] >> 1;
+      slot(xx) {
+        let px = xx[this.id] >> 1;
         return {
-          create: bb => (bb.values[Lb] = this.create(bb), 1),
-          update: (bb, Qb) => {
-            let Yb = bb.values[Lb],
-              Vb = this.updateF(Yb, Qb);
-            return this.compareF(Yb, Vb) ? 0 : (bb.values[Lb] = Vb, 1)
+          create: xx => (xx.values[px] = this.create(xx), 1),
+          update: (xx, gx) => {
+            let Zx = xx.values[px],
+              Px = this.updateF(Zx, gx);
+            return this.compareF(Zx, Px) ? 0 : (xx.values[px] = Px, 1)
           },
-          reconfigure: (bb, Qb) => {
-            let Yb, Vb = bb.facet(vb),
-              Hb = Qb.facet(vb);
-            return (Yb = Vb.find((bb => bb.field == this))) && Yb != Hb.find((bb => bb.field == this)) ? (bb.values[Lb] = Yb.create(bb), 1) : null != Qb.config.address[this.id] ? (bb.values[Lb] = Qb.field(this), 0) : (bb.values[Lb] = this.create(bb), 1)
+          reconfigure: (xx, gx) => {
+            let Zx, Px = xx.facet(jx),
+              Ux = gx.facet(jx);
+            return (Zx = Px.find((xx => xx.field == this))) && Zx != Ux.find((xx => xx.field == this)) ? (xx.values[px] = Zx.create(xx), 1) : null != gx.config.address[this.id] ? (xx.values[px] = gx.field(this), 0) : (xx.values[px] = this.create(xx), 1)
           }
         }
       }
-      init(bb) {
-        return [this, vb.of({
+      init(xx) {
+        return [this, jx.of({
           field: this,
-          create: bb
+          create: xx
         })]
       }
       get extension() {
         return this
       }
     }
-    const db = 4,
-      bL = 3,
-      LL = 2,
-      QL = 1;
+    const Ax = 4,
+      xp = 3,
+      pp = 2,
+      gp = 1;
 
-    function YL(bb) {
-      return Lb => new HL(Lb, bb)
+    function Zp(xx) {
+      return px => new Up(px, xx)
     }
-    const VL = {
-      highest: YL(0),
-      high: YL(QL),
-      default: YL(LL),
-      low: YL(bL),
-      lowest: YL(db)
+    const Pp = {
+      highest: Zp(0),
+      high: Zp(gp),
+      default: Zp(pp),
+      low: Zp(xp),
+      lowest: Zp(Ax)
     };
-    class HL {
-      constructor(bb, Lb) {
-        this.inner = bb, this.prec = Lb
+    class Up {
+      constructor(xx, px) {
+        this.inner = xx, this.prec = px
       }
     }
-    class SL {
-      of(bb) {
-        return new rL(this, bb)
+    class bp {
+      of(xx) {
+        return new Fp(this, xx)
       }
-      reconfigure(bb) {
-        return SL.reconfigure.of({
+      reconfigure(xx) {
+        return bp.reconfigure.of({
           compartment: this,
-          extension: bb
+          extension: xx
         })
       }
-      get(bb) {
-        return bb.config.compartments.get(this)
+      get(xx) {
+        return xx.config.compartments.get(this)
       }
     }
-    class rL {
-      constructor(bb, Lb) {
-        this.compartment = bb, this.inner = Lb
+    class Fp {
+      constructor(xx, px) {
+        this.compartment = xx, this.inner = px
       }
     }
-    class fL {
-      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
-        for (this.base = bb, this.compartments = Lb, this.dynamicSlots = Qb, this.address = Yb, this.staticValues = Vb, this.facets = Hb, this.statusTemplate = []; this.statusTemplate.length < Qb.length;) this.statusTemplate.push(0)
+    class fp {
+      constructor(xx, px, gx, Zx, Px, Ux) {
+        for (this.base = xx, this.compartments = px, this.dynamicSlots = gx, this.address = Zx, this.staticValues = Px, this.facets = Ux, this.statusTemplate = []; this.statusTemplate.length < gx.length;) this.statusTemplate.push(0)
       }
-      staticFacet(bb) {
-        let Lb = this.address[bb.id];
-        return null == Lb ? bb.default : this.staticValues[Lb >> 1]
+      staticFacet(xx) {
+        let px = this.address[xx.id];
+        return null == px ? xx.default : this.staticValues[px >> 1]
       }
-      static resolve(bb, Lb, Qb) {
-        let Yb = [],
-          Vb = Object.create(null),
-          Hb = new Map;
-        for (let Fb of function(bb, Lb, Qb) {
-            let Yb = [
+      static resolve(xx, px, gx) {
+        let Zx = [],
+          Px = Object.create(null),
+          Ux = new Map;
+        for (let sx of function(xx, px, gx) {
+            let Zx = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              Vb = new Map;
+              Px = new Map;
 
-            function Hb(bb, Sb) {
-              let rb = Vb.get(bb);
-              if (null != rb) {
-                if (rb <= Sb) return;
-                let Lb = Yb[rb].indexOf(bb);
-                Lb > -1 && Yb[rb].splice(Lb, 1), bb instanceof rL && Qb.delete(bb.compartment)
+            function Ux(xx, bx) {
+              let Fx = Px.get(xx);
+              if (null != Fx) {
+                if (Fx <= bx) return;
+                let px = Zx[Fx].indexOf(xx);
+                px > -1 && Zx[Fx].splice(px, 1), xx instanceof Fp && gx.delete(xx.compartment)
               }
-              if (Vb.set(bb, Sb), Array.isArray(bb))
-                for (let Lb of bb) Hb(Lb, Sb);
-              else if (bb instanceof rL) {
-                if (Qb.has(bb.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let Yb = Lb.get(bb.compartment) || bb.inner;
-                Qb.set(bb.compartment, Yb), Hb(Yb, Sb)
-              } else if (bb instanceof HL) Hb(bb.inner, bb.prec);
-              else if (bb instanceof Rb) Yb[Sb].push(bb), bb.provides && Hb(bb.provides, Sb);
-              else if (bb instanceof Db) Yb[Sb].push(bb), bb.facet.extensions && Hb(bb.facet.extensions, LL);
+              if (Px.set(xx, bx), Array.isArray(xx))
+                for (let px of xx) Ux(px, bx);
+              else if (xx instanceof Fp) {
+                if (gx.has(xx.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let Zx = px.get(xx.compartment) || xx.inner;
+                gx.set(xx.compartment, Zx), Ux(Zx, bx)
+              } else if (xx instanceof Up) Ux(xx.inner, xx.prec);
+              else if (xx instanceof Rx) Zx[bx].push(xx), xx.provides && Ux(xx.provides, bx);
+              else if (xx instanceof ix) Zx[bx].push(xx), xx.facet.extensions && Ux(xx.facet.extensions, pp);
               else {
-                let Lb = bb.extension;
-                if (!Lb) throw new Error(`Unrecognized extension value in extension set (${bb}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                Hb(Lb, Sb)
+                let px = xx.extension;
+                if (!px) throw new Error(`Unrecognized extension value in extension set (${xx}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                Ux(px, bx)
               }
             }
-            return Hb(bb, LL), Yb.reduce(((bb, Lb) => bb.concat(Lb)))
-          }(bb, Lb, Hb)) Fb instanceof Rb ? Yb.push(Fb) : (Vb[Fb.facet.id] || (Vb[Fb.facet.id] = [])).push(Fb);
-        let Sb = Object.create(null),
-          rb = [],
-          fb = [];
-        for (let Fb of Yb) Sb[Fb.id] = fb.length << 1, fb.push((bb => Fb.slot(bb)));
-        let mb = null === Qb || void 0 === Qb ? void 0 : Qb.config.facets;
-        for (let Fb in Vb) {
-          let bb = Vb[Fb],
-            Lb = bb[0].facet,
-            Yb = mb && mb[Fb] || [];
-          if (bb.every((bb => 0 == bb.type)))
-            if (Sb[Lb.id] = rb.length << 1 | 1, Wb(Yb, bb)) rb.push(Qb.facet(Lb));
+            return Ux(xx, pp), Zx.reduce(((xx, px) => xx.concat(px)))
+          }(xx, px, Ux)) sx instanceof Rx ? Zx.push(sx) : (Px[sx.facet.id] || (Px[sx.facet.id] = [])).push(sx);
+        let bx = Object.create(null),
+          Fx = [],
+          fx = [];
+        for (let sx of Zx) bx[sx.id] = fx.length << 1, fx.push((xx => sx.slot(xx)));
+        let zx = null === gx || void 0 === gx ? void 0 : gx.config.facets;
+        for (let sx in Px) {
+          let xx = Px[sx],
+            px = xx[0].facet,
+            Zx = zx && zx[sx] || [];
+          if (xx.every((xx => 0 == xx.type)))
+            if (bx[px.id] = Fx.length << 1 | 1, ux(Zx, xx)) Fx.push(gx.facet(px));
             else {
-              let Yb = Lb.combine(bb.map((bb => bb.value)));
-              rb.push(Qb && Lb.compare(Yb, Qb.facet(Lb)) ? Qb.facet(Lb) : Yb)
+              let Zx = px.combine(xx.map((xx => xx.value)));
+              Fx.push(gx && px.compare(Zx, gx.facet(px)) ? gx.facet(px) : Zx)
             }
           else {
-            for (let Lb of bb) 0 == Lb.type ? (Sb[Lb.id] = rb.length << 1 | 1, rb.push(Lb.value)) : (Sb[Lb.id] = fb.length << 1, fb.push((bb => Lb.dynamicSlot(bb))));
-            Sb[Lb.id] = fb.length << 1, fb.push((Qb => nb(Qb, Lb, bb)))
+            for (let px of xx) 0 == px.type ? (bx[px.id] = Fx.length << 1 | 1, Fx.push(px.value)) : (bx[px.id] = fx.length << 1, fx.push((xx => px.dynamicSlot(xx))));
+            bx[px.id] = fx.length << 1, fx.push((gx => Ex(gx, px, xx)))
           }
         }
-        let Ab = fb.map((bb => bb(Sb)));
-        return new fL(bb, Hb, Ab, Sb, rb, Vb)
+        let kx = fx.map((xx => xx(bx)));
+        return new fp(xx, Ux, kx, bx, Fx, Px)
       }
     }
 
-    function mL(bb, Lb) {
-      if (1 & Lb) return 2;
-      let Qb = Lb >> 1,
-        Yb = bb.status[Qb];
-      if (4 == Yb) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & Yb) return Yb;
-      bb.status[Qb] = 4;
-      let Vb = bb.computeSlot(bb, bb.config.dynamicSlots[Qb]);
-      return bb.status[Qb] = 2 | Vb
+    function zp(xx, px) {
+      if (1 & px) return 2;
+      let gx = px >> 1,
+        Zx = xx.status[gx];
+      if (4 == Zx) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & Zx) return Zx;
+      xx.status[gx] = 4;
+      let Px = xx.computeSlot(xx, xx.config.dynamicSlots[gx]);
+      return xx.status[gx] = 2 | Px
     }
 
-    function AL(bb, Lb) {
-      return 1 & Lb ? bb.config.staticValues[Lb >> 1] : bb.values[Lb >> 1]
+    function kp(xx, px) {
+      return 1 & px ? xx.config.staticValues[px >> 1] : xx.values[px >> 1]
     }
-    const FL = yb.define(),
-      wL = yb.define({
-        combine: bb => bb.some((bb => bb)),
+    const sp = Sx.define(),
+      ap = Sx.define({
+        combine: xx => xx.some((xx => xx)),
         static: !0
       }),
-      XL = yb.define({
-        combine: bb => bb.length ? bb[0] : void 0,
+      wp = Sx.define({
+        combine: xx => xx.length ? xx[0] : void 0,
         static: !0
       }),
-      GL = yb.define(),
-      TL = yb.define(),
-      kL = yb.define(),
-      iL = yb.define({
-        combine: bb => !!bb.length && bb[0]
+      Np = Sx.define(),
+      lp = Sx.define(),
+      Ip = Sx.define(),
+      cp = Sx.define({
+        combine: xx => !!xx.length && xx[0]
       });
-    class aL {
-      constructor(bb, Lb) {
-        this.type = bb, this.value = Lb
+    class vp {
+      constructor(xx, px) {
+        this.type = xx, this.value = px
       }
       static define() {
-        return new lL
+        return new dp
       }
     }
-    class lL {
-      of(bb) {
-        return new aL(this, bb)
+    class dp {
+      of(xx) {
+        return new vp(this, xx)
       }
     }
-    class NL {
-      constructor(bb) {
-        this.map = bb
+    class Yp {
+      constructor(xx) {
+        this.map = xx
       }
-      of(bb) {
-        return new sL(this, bb)
+      of(xx) {
+        return new qp(this, xx)
       }
     }
-    class sL {
-      constructor(bb, Lb) {
-        this.type = bb, this.value = Lb
+    class qp {
+      constructor(xx, px) {
+        this.type = xx, this.value = px
       }
-      map(bb) {
-        let Lb = this.type.map(this.value, bb);
-        return void 0 === Lb ? void 0 : Lb == this.value ? this : new sL(this.type, Lb)
+      map(xx) {
+        let px = this.type.map(this.value, xx);
+        return void 0 === px ? void 0 : px == this.value ? this : new qp(this.type, px)
       }
-      is(bb) {
-        return this.type == bb
+      is(xx) {
+        return this.type == xx
       }
       static define() {
-        return new NL((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (bb => bb))
+        return new Yp((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (xx => xx))
       }
-      static mapEffects(bb, Lb) {
-        if (!bb.length) return bb;
-        let Qb = [];
-        for (let Yb of bb) {
-          let bb = Yb.map(Lb);
-          bb && Qb.push(bb)
+      static mapEffects(xx, px) {
+        if (!xx.length) return xx;
+        let gx = [];
+        for (let Zx of xx) {
+          let xx = Zx.map(px);
+          xx && gx.push(xx)
         }
-        return Qb
+        return gx
       }
     }
-    sL.reconfigure = sL.define(), sL.appendConfig = sL.define();
-    class xL {
-      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
-        this.startState = bb, this.changes = Lb, this.selection = Qb, this.effects = Yb, this.annotations = Vb, this.scrollIntoView = Hb, this._doc = null, this._state = null, Qb && ub(Qb, Lb.newLength), Vb.some((bb => bb.type == xL.time)) || (this.annotations = Vb.concat(xL.time.of(Date.now())))
+    qp.reconfigure = qp.define(), qp.appendConfig = qp.define();
+    class hp {
+      constructor(xx, px, gx, Zx, Px, Ux) {
+        this.startState = xx, this.changes = px, this.selection = gx, this.effects = Zx, this.annotations = Px, this.scrollIntoView = Ux, this._doc = null, this._state = null, gx && Mx(gx, px.newLength), Px.some((xx => xx.type == hp.time)) || (this.annotations = Px.concat(hp.time.of(Date.now())))
       }
-      static create(bb, Lb, Qb, Yb, Vb, Hb) {
-        return new xL(bb, Lb, Qb, Yb, Vb, Hb)
+      static create(xx, px, gx, Zx, Px, Ux) {
+        return new hp(xx, px, gx, Zx, Px, Ux)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(bb) {
-        for (let Lb of this.annotations)
-          if (Lb.type == bb) return Lb.value
+      annotation(xx) {
+        for (let px of this.annotations)
+          if (px.type == xx) return px.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(bb) {
-        let Lb = this.annotation(xL.userEvent);
-        return !(!Lb || !(Lb == bb || Lb.length > bb.length && Lb.slice(0, bb.length) == bb && "." == Lb[bb.length]))
+      isUserEvent(xx) {
+        let px = this.annotation(hp.userEvent);
+        return !(!px || !(px == xx || px.length > xx.length && px.slice(0, xx.length) == xx && "." == px[xx.length]))
       }
     }
 
-    function zL(bb, Lb) {
-      let Qb = [];
-      for (let Yb = 0, Vb = 0;;) {
-        let Hb, Sb;
-        if (Yb < bb.length && (Vb == Lb.length || Lb[Vb] >= bb[Yb])) Hb = bb[Yb++], Sb = bb[Yb++];
+    function np(xx, px) {
+      let gx = [];
+      for (let Zx = 0, Px = 0;;) {
+        let Ux, bx;
+        if (Zx < xx.length && (Px == px.length || px[Px] >= xx[Zx])) Ux = xx[Zx++], bx = xx[Zx++];
         else {
-          if (!(Vb < Lb.length)) return Qb;
-          Hb = Lb[Vb++], Sb = Lb[Vb++]
-        }!Qb.length || Qb[Qb.length - 1] < Hb ? Qb.push(Hb, Sb) : Qb[Qb.length - 1] < Sb && (Qb[Qb.length - 1] = Sb)
+          if (!(Px < px.length)) return gx;
+          Ux = px[Px++], bx = px[Px++]
+        }!gx.length || gx[gx.length - 1] < Ux ? gx.push(Ux, bx) : gx[gx.length - 1] < bx && (gx[gx.length - 1] = bx)
       }
     }
 
-    function PL(bb, Lb, Qb) {
-      var Yb;
-      let Vb, Hb, Sb;
-      return Qb ? (Vb = Lb.changes, Hb = jb.empty(Lb.changes.length), Sb = bb.changes.compose(Lb.changes)) : (Vb = Lb.changes.map(bb.changes), Hb = bb.changes.mapDesc(Lb.changes, !0), Sb = bb.changes.compose(Vb)), {
-        changes: Sb,
-        selection: Lb.selection ? Lb.selection.map(Hb) : null === (Yb = bb.selection) || void 0 === Yb ? void 0 : Yb.map(Vb),
-        effects: sL.mapEffects(bb.effects, Vb).concat(sL.mapEffects(Lb.effects, Hb)),
-        annotations: bb.annotations.length ? bb.annotations.concat(Lb.annotations) : Lb.annotations,
-        scrollIntoView: bb.scrollIntoView || Lb.scrollIntoView
+    function op(xx, px, gx) {
+      var Zx;
+      let Px, Ux, bx;
+      return gx ? (Px = px.changes, Ux = yx.empty(px.changes.length), bx = xx.changes.compose(px.changes)) : (Px = px.changes.map(xx.changes), Ux = xx.changes.mapDesc(px.changes, !0), bx = xx.changes.compose(Px)), {
+        changes: bx,
+        selection: px.selection ? px.selection.map(Ux) : null === (Zx = xx.selection) || void 0 === Zx ? void 0 : Zx.map(Px),
+        effects: qp.mapEffects(xx.effects, Px).concat(qp.mapEffects(px.effects, Ux)),
+        annotations: xx.annotations.length ? xx.annotations.concat(px.annotations) : px.annotations,
+        scrollIntoView: xx.scrollIntoView || px.scrollIntoView
       }
     }
 
-    function gL(bb, Lb, Qb) {
-      let Yb = Lb.selection,
-        Vb = KL(Lb.annotations);
-      return Lb.userEvent && (Vb = Vb.concat(xL.userEvent.of(Lb.userEvent))), {
-        changes: Lb.changes instanceof jb ? Lb.changes : jb.of(Lb.changes || [], Qb, bb.facet(XL)),
-        selection: Yb && (Yb instanceof qb ? Yb : qb.single(Yb.anchor, Yb.head)),
-        effects: KL(Lb.effects),
-        annotations: Vb,
-        scrollIntoView: !!Lb.scrollIntoView
+    function Lp(xx, px, gx) {
+      let Zx = px.selection,
+        Px = Hp(px.annotations);
+      return px.userEvent && (Px = Px.concat(hp.userEvent.of(px.userEvent))), {
+        changes: px.changes instanceof yx ? px.changes : yx.of(px.changes || [], gx, xx.facet(wp)),
+        selection: Zx && (Zx instanceof Vx ? Zx : Vx.single(Zx.anchor, Zx.head)),
+        effects: Hp(px.effects),
+        annotations: Px,
+        scrollIntoView: !!px.scrollIntoView
       }
     }
 
-    function JL(bb, Lb, Qb) {
-      let Yb = gL(bb, Lb.length ? Lb[0] : {}, bb.doc.length);
-      Lb.length && !1 === Lb[0].filter && (Qb = !1);
-      for (let Hb = 1; Hb < Lb.length; Hb++) {
-        !1 === Lb[Hb].filter && (Qb = !1);
-        let Vb = !!Lb[Hb].sequential;
-        Yb = PL(Yb, gL(bb, Lb[Hb], Vb ? Yb.changes.newLength : bb.doc.length), Vb)
+    function Tp(xx, px, gx) {
+      let Zx = Lp(xx, px.length ? px[0] : {}, xx.doc.length);
+      px.length && !1 === px[0].filter && (gx = !1);
+      for (let Ux = 1; Ux < px.length; Ux++) {
+        !1 === px[Ux].filter && (gx = !1);
+        let Px = !!px[Ux].sequential;
+        Zx = op(Zx, Lp(xx, px[Ux], Px ? Zx.changes.newLength : xx.doc.length), Px)
       }
-      let Vb = xL.create(bb, Yb.changes, Yb.selection, Yb.effects, Yb.annotations, Yb.scrollIntoView);
-      return function(bb) {
-        let Lb = bb.startState,
-          Qb = Lb.facet(kL),
-          Yb = bb;
-        for (let Vb = Qb.length - 1; Vb >= 0; Vb--) {
-          let Hb = Qb[Vb](bb);
-          Hb && Object.keys(Hb).length && (Yb = PL(Yb, gL(Lb, Hb, bb.changes.newLength), !0))
+      let Px = hp.create(xx, Zx.changes, Zx.selection, Zx.effects, Zx.annotations, Zx.scrollIntoView);
+      return function(xx) {
+        let px = xx.startState,
+          gx = px.facet(Ip),
+          Zx = xx;
+        for (let Px = gx.length - 1; Px >= 0; Px--) {
+          let Ux = gx[Px](xx);
+          Ux && Object.keys(Ux).length && (Zx = op(Zx, Lp(px, Ux, xx.changes.newLength), !0))
         }
-        return Yb == bb ? bb : xL.create(Lb, bb.changes, bb.selection, Yb.effects, Yb.annotations, Yb.scrollIntoView)
-      }(Qb ? function(bb) {
-        let Lb = bb.startState,
-          Qb = !0;
-        for (let Vb of Lb.facet(GL)) {
-          let Lb = Vb(bb);
-          if (!1 === Lb) {
-            Qb = !1;
+        return Zx == xx ? xx : hp.create(px, xx.changes, xx.selection, Zx.effects, Zx.annotations, Zx.scrollIntoView)
+      }(gx ? function(xx) {
+        let px = xx.startState,
+          gx = !0;
+        for (let Px of px.facet(Np)) {
+          let px = Px(xx);
+          if (!1 === px) {
+            gx = !1;
             break
           }
-          Array.isArray(Lb) && (Qb = !0 === Qb ? Lb : zL(Qb, Lb))
+          Array.isArray(px) && (gx = !0 === gx ? px : np(gx, px))
         }
-        if (!0 !== Qb) {
-          let Yb, Vb;
-          if (!1 === Qb) Vb = bb.changes.invertedDesc, Yb = jb.empty(Lb.doc.length);
+        if (!0 !== gx) {
+          let Zx, Px;
+          if (!1 === gx) Px = xx.changes.invertedDesc, Zx = yx.empty(px.doc.length);
           else {
-            let Lb = bb.changes.filter(Qb);
-            Yb = Lb.changes, Vb = Lb.filtered.mapDesc(Lb.changes).invertedDesc
+            let px = xx.changes.filter(gx);
+            Zx = px.changes, Px = px.filtered.mapDesc(px.changes).invertedDesc
           }
-          bb = xL.create(Lb, Yb, bb.selection && bb.selection.map(Vb), sL.mapEffects(bb.effects, Vb), bb.annotations, bb.scrollIntoView)
+          xx = hp.create(px, Zx, xx.selection && xx.selection.map(Px), qp.mapEffects(xx.effects, Px), xx.annotations, xx.scrollIntoView)
         }
-        let Yb = Lb.facet(TL);
-        for (let Vb = Yb.length - 1; Vb >= 0; Vb--) {
-          let Qb = Yb[Vb](bb);
-          bb = Qb instanceof xL ? Qb : Array.isArray(Qb) && 1 == Qb.length && Qb[0] instanceof xL ? Qb[0] : JL(Lb, KL(Qb), !1)
+        let Zx = px.facet(lp);
+        for (let Px = Zx.length - 1; Px >= 0; Px--) {
+          let gx = Zx[Px](xx);
+          xx = gx instanceof hp ? gx : Array.isArray(gx) && 1 == gx.length && gx[0] instanceof hp ? gx[0] : Tp(px, Hp(gx), !1)
         }
-        return bb
-      }(Vb) : Vb)
+        return xx
+      }(Px) : Px)
     }
-    xL.time = aL.define(), xL.userEvent = aL.define(), xL.addToHistory = aL.define(), xL.remote = aL.define();
-    const eL = [];
+    hp.time = vp.define(), hp.userEvent = vp.define(), hp.addToHistory = vp.define(), hp.remote = vp.define();
+    const Cp = [];
 
-    function KL(bb) {
-      return null == bb ? eL : Array.isArray(bb) ? bb : [bb]
+    function Hp(xx) {
+      return null == xx ? Cp : Array.isArray(xx) ? xx : [xx]
     }
-    var pL = function(bb) {
-      return bb[bb.Word = 0] = "Word", bb[bb.Space = 1] = "Space", bb[bb.Other = 2] = "Other", bb
-    }(pL || (pL = {}));
-    const ML = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let oL;
+    var Bp = function(xx) {
+      return xx[xx.Word = 0] = "Word", xx[xx.Space = 1] = "Space", xx[xx.Other = 2] = "Other", xx
+    }(Bp || (Bp = {}));
+    const ep = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let Xp;
     try {
-      oL = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (QQ) {}
+      Xp = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (Zg) {}
 
-    function jL(bb) {
-      return Lb => {
-        if (!/\S/.test(Lb)) return pL.Space;
-        if (function(bb) {
-            if (oL) return oL.test(bb);
-            for (let Lb = 0; Lb < bb.length; Lb++) {
-              let Qb = bb[Lb];
-              if (/\w/.test(Qb) || Qb > "\x80" && (Qb.toUpperCase() != Qb.toLowerCase() || ML.test(Qb))) return !0
+    function yp(xx) {
+      return px => {
+        if (!/\S/.test(px)) return Bp.Space;
+        if (function(xx) {
+            if (Xp) return Xp.test(xx);
+            for (let px = 0; px < xx.length; px++) {
+              let gx = xx[px];
+              if (/\w/.test(gx) || gx > "\x80" && (gx.toUpperCase() != gx.toLowerCase() || ep.test(gx))) return !0
             }
             return !1
-          }(Lb)) return pL.Word;
-        for (let Qb = 0; Qb < bb.length; Qb++)
-          if (Lb.indexOf(bb[Qb]) > -1) return pL.Word;
-        return pL.Other
+          }(px)) return Bp.Word;
+        for (let gx = 0; gx < xx.length; gx++)
+          if (px.indexOf(xx[gx]) > -1) return Bp.Word;
+        return Bp.Other
       }
     }
-    class IL {
-      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
-        this.config = bb, this.doc = Lb, this.selection = Qb, this.values = Yb, this.status = bb.statusTemplate.slice(), this.computeSlot = Vb, Hb && (Hb._state = this);
-        for (let Sb = 0; Sb < this.config.dynamicSlots.length; Sb++) mL(this, Sb << 1);
+    class Dp {
+      constructor(xx, px, gx, Zx, Px, Ux) {
+        this.config = xx, this.doc = px, this.selection = gx, this.values = Zx, this.status = xx.statusTemplate.slice(), this.computeSlot = Px, Ux && (Ux._state = this);
+        for (let bx = 0; bx < this.config.dynamicSlots.length; bx++) zp(this, bx << 1);
         this.computeSlot = null
       }
-      field(bb) {
-        let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          Qb = this.config.address[bb.id];
-        if (null != Qb) return mL(this, Qb), AL(this, Qb);
-        if (Lb) throw new RangeError("Field is not present in this state")
+      field(xx) {
+        let px = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          gx = this.config.address[xx.id];
+        if (null != gx) return zp(this, gx), kp(this, gx);
+        if (px) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var bb = arguments.length, Lb = new Array(bb), Qb = 0; Qb < bb; Qb++) Lb[Qb] = arguments[Qb];
-        return JL(this, Lb, !0)
+        for (var xx = arguments.length, px = new Array(xx), gx = 0; gx < xx; gx++) px[gx] = arguments[gx];
+        return Tp(this, px, !0)
       }
-      applyTransaction(bb) {
-        let Lb, Qb = this.config,
+      applyTransaction(xx) {
+        let px, gx = this.config,
           {
-            base: Yb,
-            compartments: Vb
-          } = Qb;
-        for (let Sb of bb.effects) Sb.is(SL.reconfigure) ? (Qb && (Vb = new Map, Qb.compartments.forEach(((bb, Lb) => Vb.set(Lb, bb))), Qb = null), Vb.set(Sb.value.compartment, Sb.value.extension)) : Sb.is(sL.reconfigure) ? (Qb = null, Yb = Sb.value) : Sb.is(sL.appendConfig) && (Qb = null, Yb = KL(Yb).concat(Sb.value));
-        if (Qb) Lb = bb.startState.values.slice();
+            base: Zx,
+            compartments: Px
+          } = gx;
+        for (let bx of xx.effects) bx.is(bp.reconfigure) ? (gx && (Px = new Map, gx.compartments.forEach(((xx, px) => Px.set(px, xx))), gx = null), Px.set(bx.value.compartment, bx.value.extension)) : bx.is(qp.reconfigure) ? (gx = null, Zx = bx.value) : bx.is(qp.appendConfig) && (gx = null, Zx = Hp(Zx).concat(bx.value));
+        if (gx) px = xx.startState.values.slice();
         else {
-          Qb = fL.resolve(Yb, Vb, this), Lb = new IL(Qb, this.doc, this.selection, Qb.dynamicSlots.map((() => null)), ((bb, Lb) => Lb.reconfigure(bb, this)), null).values
+          gx = fp.resolve(Zx, Px, this), px = new Dp(gx, this.doc, this.selection, gx.dynamicSlots.map((() => null)), ((xx, px) => px.reconfigure(xx, this)), null).values
         }
-        let Hb = bb.startState.facet(wL) ? bb.newSelection : bb.newSelection.asSingle();
-        new IL(Qb, bb.newDoc, Hb, Lb, ((Lb, Qb) => Qb.update(Lb, bb)), bb)
+        let Ux = xx.startState.facet(ap) ? xx.newSelection : xx.newSelection.asSingle();
+        new Dp(gx, xx.newDoc, Ux, px, ((px, gx) => gx.update(px, xx)), xx)
       }
-      replaceSelection(bb) {
-        return "string" == typeof bb && (bb = this.toText(bb)), this.changeByRange((Lb => ({
+      replaceSelection(xx) {
+        return "string" == typeof xx && (xx = this.toText(xx)), this.changeByRange((px => ({
           changes: {
-            from: Lb.from,
-            to: Lb.to,
-            insert: bb
+            from: px.from,
+            to: px.to,
+            insert: xx
           },
-          range: qb.cursor(Lb.from + bb.length)
+          range: Vx.cursor(px.from + xx.length)
         })))
       }
-      changeByRange(bb) {
-        let Lb = this.selection,
-          Qb = bb(Lb.mk[0]),
-          Yb = this.changes(Qb.changes),
-          Vb = [Qb.range],
-          Hb = KL(Qb.effects);
-        for (let Sb = 1; Sb < Lb.mk.length; Sb++) {
-          let Qb = bb(Lb.mk[Sb]),
-            rb = this.changes(Qb.changes),
-            fb = rb.map(Yb);
-          for (let bb = 0; bb < Sb; bb++) Vb[bb] = Vb[bb].map(fb);
-          let mb = Yb.mapDesc(rb, !0);
-          Vb.push(Qb.range.map(mb)), Yb = Yb.compose(fb), Hb = sL.mapEffects(Hb, fb).concat(sL.mapEffects(KL(Qb.effects), mb))
+      changeByRange(xx) {
+        let px = this.selection,
+          gx = xx(px.hI[0]),
+          Zx = this.changes(gx.changes),
+          Px = [gx.range],
+          Ux = Hp(gx.effects);
+        for (let bx = 1; bx < px.hI.length; bx++) {
+          let gx = xx(px.hI[bx]),
+            Fx = this.changes(gx.changes),
+            fx = Fx.map(Zx);
+          for (let xx = 0; xx < bx; xx++) Px[xx] = Px[xx].map(fx);
+          let zx = Zx.mapDesc(Fx, !0);
+          Px.push(gx.range.map(zx)), Zx = Zx.compose(fx), Ux = qp.mapEffects(Ux, fx).concat(qp.mapEffects(Hp(gx.effects), zx))
         }
         return {
-          changes: Yb,
-          selection: qb.create(Vb, Lb.mainIndex),
-          effects: Hb
+          changes: Zx,
+          selection: Vx.create(Px, px.mainIndex),
+          effects: Ux
         }
       }
       changes() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return bb instanceof jb ? bb : jb.of(bb, this.doc.length, this.facet(IL.lineSeparator))
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return xx instanceof yx ? xx : yx.of(xx, this.doc.length, this.facet(Dp.lineSeparator))
       }
-      toText(bb) {
-        return Tb.of(bb.split(this.facet(IL.lineSeparator) || pb))
+      toText(xx) {
+        return lx.of(xx.split(this.facet(Dp.lineSeparator) || Bx))
       }
       sliceDoc() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(bb, Lb, this.lineBreak)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(xx, px, this.lineBreak)
       }
-      facet(bb) {
-        let Lb = this.config.address[bb.id];
-        return null == Lb ? bb.default : (mL(this, Lb), AL(this, Lb))
+      facet(xx) {
+        let px = this.config.address[xx.id];
+        return null == px ? xx.default : (zp(this, px), kp(this, px))
       }
-      toJSON(bb) {
-        let Lb = {
+      toJSON(xx) {
+        let px = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (bb)
-          for (let Qb in bb) {
-            let Yb = bb[Qb];
-            Yb instanceof Rb && null != this.config.address[Yb.id] && (Lb[Qb] = Yb.spec.toJSON(this.field(bb[Qb]), this))
+        if (xx)
+          for (let gx in xx) {
+            let Zx = xx[gx];
+            Zx instanceof Rx && null != this.config.address[Zx.id] && (px[gx] = Zx.spec.toJSON(this.field(xx[gx]), this))
           }
-        return Lb
+        return px
       }
-      static fromJSON(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Qb = arguments.length > 2 ? arguments[2] : void 0;
-        if (!bb || "string" != typeof bb.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let Yb = [];
-        if (Qb)
-          for (let Vb in Qb)
-            if (Object.prototype.hasOwnProperty.call(bb, Vb)) {
-              let Lb = Qb[Vb],
-                Hb = bb[Vb];
-              Yb.push(Lb.init((bb => Lb.spec.fromJSON(Hb, bb))))
-            } return IL.create({
-          doc: bb.doc,
-          selection: qb.fromJSON(bb.selection),
-          extensions: Lb.extensions ? Yb.concat([Lb.extensions]) : Yb
+      static fromJSON(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          gx = arguments.length > 2 ? arguments[2] : void 0;
+        if (!xx || "string" != typeof xx.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let Zx = [];
+        if (gx)
+          for (let Px in gx)
+            if (Object.prototype.hasOwnProperty.call(xx, Px)) {
+              let px = gx[Px],
+                Ux = xx[Px];
+              Zx.push(px.init((xx => px.spec.fromJSON(Ux, xx))))
+            } return Dp.create({
+          doc: xx.doc,
+          selection: Vx.fromJSON(xx.selection),
+          extensions: px.extensions ? Zx.concat([px.extensions]) : Zx
         })
       }
       static create() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Lb = fL.resolve(bb.extensions || [], new Map),
-          Qb = bb.doc instanceof Tb ? bb.doc : Tb.of((bb.doc || "").split(Lb.staticFacet(IL.lineSeparator) || pb)),
-          Yb = bb.selection ? bb.selection instanceof qb ? bb.selection : qb.single(bb.selection.anchor, bb.selection.head) : qb.single(0);
-        return ub(Yb, Qb.length), Lb.staticFacet(wL) || (Yb = Yb.asSingle()), new IL(Lb, Qb, Yb, Lb.dynamicSlots.map((() => null)), ((bb, Lb) => Lb.create(bb)), null)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          px = fp.resolve(xx.extensions || [], new Map),
+          gx = xx.doc instanceof lx ? xx.doc : lx.of((xx.doc || "").split(px.staticFacet(Dp.lineSeparator) || Bx)),
+          Zx = xx.selection ? xx.selection instanceof Vx ? xx.selection : Vx.single(xx.selection.anchor, xx.selection.head) : Vx.single(0);
+        return Mx(Zx, gx.length), px.staticFacet(ap) || (Zx = Zx.asSingle()), new Dp(px, gx, Zx, px.dynamicSlots.map((() => null)), ((xx, px) => px.create(xx)), null)
       }
       get tabSize() {
-        return this.facet(IL.tabSize)
+        return this.facet(Dp.tabSize)
       }
       get lineBreak() {
-        return this.facet(IL.lineSeparator) || "\n"
+        return this.facet(Dp.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(iL)
+        return this.facet(cp)
       }
-      phrase(bb) {
-        for (var Lb = arguments.length, Qb = new Array(Lb > 1 ? Lb - 1 : 0), Yb = 1; Yb < Lb; Yb++) Qb[Yb - 1] = arguments[Yb];
-        for (let Vb of this.facet(IL.phrases))
-          if (Object.prototype.hasOwnProperty.call(Vb, bb)) {
-            bb = Vb[bb];
+      phrase(xx) {
+        for (var px = arguments.length, gx = new Array(px > 1 ? px - 1 : 0), Zx = 1; Zx < px; Zx++) gx[Zx - 1] = arguments[Zx];
+        for (let Px of this.facet(Dp.phrases))
+          if (Object.prototype.hasOwnProperty.call(Px, xx)) {
+            xx = Px[xx];
             break
-          } return Qb.length && (bb = bb.replace(/\$(\$|\d*)/g, ((bb, Lb) => {
-          if ("$" == Lb) return "$";
-          let Yb = +(Lb || 1);
-          return !Yb || Yb > Qb.length ? bb : Qb[Yb - 1]
-        }))), bb
+          } return gx.length && (xx = xx.replace(/\$(\$|\d*)/g, ((xx, px) => {
+          if ("$" == px) return "$";
+          let Zx = +(px || 1);
+          return !Zx || Zx > gx.length ? xx : gx[Zx - 1]
+        }))), xx
       }
-      languageDataAt(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Yb = [];
-        for (let Vb of this.facet(FL))
-          for (let Hb of Vb(this, Lb, Qb)) Object.prototype.hasOwnProperty.call(Hb, bb) && Yb.push(Hb[bb]);
-        return Yb
+      languageDataAt(xx, px) {
+        let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          Zx = [];
+        for (let Px of this.facet(sp))
+          for (let Ux of Px(this, px, gx)) Object.prototype.hasOwnProperty.call(Ux, xx) && Zx.push(Ux[xx]);
+        return Zx
       }
-      charCategorizer(bb) {
-        let Lb = this.languageDataAt("wordChars", bb);
-        return jL(Lb.length ? Lb[0] : "")
+      charCategorizer(xx) {
+        let px = this.languageDataAt("wordChars", xx);
+        return yp(px.length ? px[0] : "")
       }
-      wordAt(bb) {
+      wordAt(xx) {
         let {
-          text: Lb,
-          from: Qb,
-          length: Yb
-        } = this.doc.lineAt(bb), Vb = this.charCategorizer(bb), Hb = bb - Qb, Sb = bb - Qb;
-        for (; Hb > 0;) {
-          let bb = gb(Lb, Hb, !1);
-          if (Vb(Lb.slice(bb, Hb)) != pL.Word) break;
-          Hb = bb
+          text: px,
+          from: gx,
+          length: Zx
+        } = this.doc.lineAt(xx), Px = this.charCategorizer(xx), Ux = xx - gx, bx = xx - gx;
+        for (; Ux > 0;) {
+          let xx = Lx(px, Ux, !1);
+          if (Px(px.slice(xx, Ux)) != Bp.Word) break;
+          Ux = xx
         }
-        for (; Sb < Yb;) {
-          let bb = gb(Lb, Sb);
-          if (Vb(Lb.slice(Sb, bb)) != pL.Word) break;
-          Sb = bb
+        for (; bx < Zx;) {
+          let xx = Lx(px, bx);
+          if (Px(px.slice(bx, xx)) != Bp.Word) break;
+          bx = xx
         }
-        return Hb == Sb ? null : qb.range(Hb + Qb, Sb + Qb)
+        return Ux == bx ? null : Vx.range(Ux + gx, bx + gx)
       }
     }
 
-    function EL(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        Yb = {};
-      for (let Vb of bb)
-        for (let bb of Object.keys(Vb)) {
-          let Lb = Vb[bb],
-            Hb = Yb[bb];
-          if (void 0 === Hb) Yb[bb] = Lb;
-          else if (Hb === Lb || void 0 === Lb);
+    function Jp(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        Zx = {};
+      for (let Px of xx)
+        for (let xx of Object.keys(Px)) {
+          let px = Px[xx],
+            Ux = Zx[xx];
+          if (void 0 === Ux) Zx[xx] = px;
+          else if (Ux === px || void 0 === px);
           else {
-            if (!Object.hasOwnProperty.call(Qb, bb)) throw new Error("Config merge conflict for field " + bb);
-            Yb[bb] = Qb[bb](Hb, Lb)
+            if (!Object.hasOwnProperty.call(gx, xx)) throw new Error("Config merge conflict for field " + xx);
+            Zx[xx] = gx[xx](Ux, px)
           }
         }
-      for (let Vb in Lb) void 0 === Yb[Vb] && (Yb[Vb] = Lb[Vb]);
-      return Yb
+      for (let Px in px) void 0 === Zx[Px] && (Zx[Px] = px[Px]);
+      return Zx
     }
-    IL.allowMultipleSelections = wL, IL.tabSize = yb.define({
-      combine: bb => bb.length ? bb[0] : 4
-    }), IL.lineSeparator = XL, IL.readOnly = iL, IL.phrases = yb.define({
-      compare(bb, Lb) {
-        let Qb = Object.keys(bb),
-          Yb = Object.keys(Lb);
-        return Qb.length == Yb.length && Qb.every((Qb => bb[Qb] == Lb[Qb]))
+    Dp.allowMultipleSelections = ap, Dp.tabSize = Sx.define({
+      combine: xx => xx.length ? xx[0] : 4
+    }), Dp.lineSeparator = wp, Dp.readOnly = cp, Dp.phrases = Sx.define({
+      compare(xx, px) {
+        let gx = Object.keys(xx),
+          Zx = Object.keys(px);
+        return gx.length == Zx.length && gx.every((gx => xx[gx] == px[gx]))
       }
-    }), IL.languageData = FL, IL.changeFilter = GL, IL.transactionFilter = TL, IL.transactionExtender = kL, SL.reconfigure = sL.define();
-    class OL {
-      eq(bb) {
-        return this == bb
+    }), Dp.languageData = sp, Dp.changeFilter = Np, Dp.transactionFilter = lp, Dp.transactionExtender = Ip, bp.reconfigure = qp.define();
+    class Qp {
+      eq(xx) {
+        return this == xx
       }
-      range(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb;
-        return hL.create(bb, Lb, this)
-      }
-    }
-
-    function BL(bb, Lb) {
-      return bb == Lb || bb.constructor == Lb.constructor && bb.eq(Lb)
-    }
-    OL.prototype.startSide = OL.prototype.endSide = 0, OL.prototype.point = !1, OL.prototype.mapMode = Mb.TrackDel;
-    class hL {
-      constructor(bb, Lb, Qb) {
-        this.from = bb, this.to = Lb, this.value = Qb
-      }
-      static create(bb, Lb, Qb) {
-        return new hL(bb, Lb, Qb)
+      range(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx;
+        return Wp.create(xx, px, this)
       }
     }
 
-    function tL(bb, Lb) {
-      return bb.from - Lb.from || bb.value.startSide - Lb.value.startSide
+    function Kp(xx, px) {
+      return xx == px || xx.constructor == px.constructor && xx.eq(px)
     }
-    class CL {
-      constructor(bb, Lb, Qb, Yb) {
-        this.from = bb, this.to = Lb, this.value = Qb, this.sAb = Yb
+    Qp.prototype.startSide = Qp.prototype.endSide = 0, Qp.prototype.point = !1, Qp.prototype.mapMode = ex.TrackDel;
+    class Wp {
+      constructor(xx, px, gx) {
+        this.from = xx, this.to = px, this.value = gx
+      }
+      static create(xx, px, gx) {
+        return new Wp(xx, px, gx)
+      }
+    }
+
+    function tp(xx, px) {
+      return xx.from - px.from || xx.value.startSide - px.value.startSide
+    }
+    class Op {
+      constructor(xx, px, gx, Zx) {
+        this.from = xx, this.to = px, this.value = gx, this.xzx = Zx
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(bb, Lb, Qb) {
-        let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Vb = Qb ? this.to : this.from;
-        for (let Hb = Yb, Sb = Vb.length;;) {
-          if (Hb == Sb) return Hb;
-          let Yb = Hb + Sb >> 1,
-            rb = Vb[Yb] - bb || (Qb ? this.value[Yb].endSide : this.value[Yb].startSide) - Lb;
-          if (Yb == Hb) return rb >= 0 ? Hb : Sb;
-          rb >= 0 ? Sb = Yb : Hb = Yb + 1
+      findIndex(xx, px, gx) {
+        let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          Px = gx ? this.to : this.from;
+        for (let Ux = Zx, bx = Px.length;;) {
+          if (Ux == bx) return Ux;
+          let Zx = Ux + bx >> 1,
+            Fx = Px[Zx] - xx || (gx ? this.value[Zx].endSide : this.value[Zx].startSide) - px;
+          if (Zx == Ux) return Fx >= 0 ? Ux : bx;
+          Fx >= 0 ? bx = Zx : Ux = Zx + 1
         }
       }
-      between(bb, Lb, Qb, Yb) {
-        for (let Vb = this.findIndex(Lb, -1e9, !0), Hb = this.findIndex(Qb, 1e9, !1, Vb); Vb < Hb; Vb++)
-          if (!1 === Yb(this.from[Vb] + bb, this.to[Vb] + bb, this.value[Vb])) return !1
+      between(xx, px, gx, Zx) {
+        for (let Px = this.findIndex(px, -1e9, !0), Ux = this.findIndex(gx, 1e9, !1, Px); Px < Ux; Px++)
+          if (!1 === Zx(this.from[Px] + xx, this.to[Px] + xx, this.value[Px])) return !1
       }
-      map(bb, Lb) {
-        let Qb = [],
-          Yb = [],
-          Vb = [],
-          Hb = -1,
-          Sb = -1;
-        for (let rb = 0; rb < this.value.length; rb++) {
-          let fb, mb, Ab = this.value[rb],
-            Fb = this.from[rb] + bb,
-            wb = this.to[rb] + bb;
-          if (Fb == wb) {
-            let bb = Lb.mapPos(Fb, Ab.startSide, Ab.mapMode);
-            if (null == bb) continue;
-            if (fb = mb = bb, Ab.startSide != Ab.endSide && (mb = Lb.mapPos(Fb, Ab.endSide), mb < fb)) continue
-          } else if (fb = Lb.mapPos(Fb, Ab.startSide), mb = Lb.mapPos(wb, Ab.endSide), fb > mb || fb == mb && Ab.startSide > 0 && Ab.endSide <= 0) continue;
-          (mb - fb || Ab.endSide - Ab.startSide) < 0 || (Hb < 0 && (Hb = fb), Ab.point && (Sb = Math.max(Sb, mb - fb)), Qb.push(Ab), Yb.push(fb - Hb), Vb.push(mb - Hb))
+      map(xx, px) {
+        let gx = [],
+          Zx = [],
+          Px = [],
+          Ux = -1,
+          bx = -1;
+        for (let Fx = 0; Fx < this.value.length; Fx++) {
+          let fx, zx, kx = this.value[Fx],
+            sx = this.from[Fx] + xx,
+            ax = this.to[Fx] + xx;
+          if (sx == ax) {
+            let xx = px.mapPos(sx, kx.startSide, kx.mapMode);
+            if (null == xx) continue;
+            if (fx = zx = xx, kx.startSide != kx.endSide && (zx = px.mapPos(sx, kx.endSide), zx < fx)) continue
+          } else if (fx = px.mapPos(sx, kx.startSide), zx = px.mapPos(ax, kx.endSide), fx > zx || fx == zx && kx.startSide > 0 && kx.endSide <= 0) continue;
+          (zx - fx || kx.endSide - kx.startSide) < 0 || (Ux < 0 && (Ux = fx), kx.point && (bx = Math.max(bx, zx - fx)), gx.push(kx), Zx.push(fx - Ux), Px.push(zx - Ux))
         }
         return {
-          mapped: Qb.length ? new CL(Yb, Vb, Qb, Sb) : null,
-          pos: Hb
+          mapped: gx.length ? new Op(Zx, Px, gx, bx) : null,
+          pos: Ux
         }
       }
     }
-    class qL {
-      constructor(bb, Lb, Qb, Yb) {
-        this.chunkPos = bb, this.chunk = Lb, this.nextLayer = Qb, this.sAb = Yb
+    class Vp {
+      constructor(xx, px, gx, Zx) {
+        this.chunkPos = xx, this.chunk = px, this.nextLayer = gx, this.xzx = Zx
       }
-      static create(bb, Lb, Qb, Yb) {
-        return new qL(bb, Lb, Qb, Yb)
+      static create(xx, px, gx, Zx) {
+        return new Vp(xx, px, gx, Zx)
       }
       get length() {
-        let bb = this.chunk.length - 1;
-        return bb < 0 ? 0 : Math.max(this.chunkEnd(bb), this.nextLayer.length)
+        let xx = this.chunk.length - 1;
+        return xx < 0 ? 0 : Math.max(this.chunkEnd(xx), this.nextLayer.length)
       }
       get size() {
-        if (this.sF) return 0;
-        let bb = this.nextLayer.size;
-        for (let Lb of this.chunk) bb += Lb.value.length;
-        return bb
+        if (this.ds) return 0;
+        let xx = this.nextLayer.size;
+        for (let px of this.chunk) xx += px.value.length;
+        return xx
       }
-      chunkEnd(bb) {
-        return this.chunkPos[bb] + this.chunk[bb].length
+      chunkEnd(xx) {
+        return this.chunkPos[xx] + this.chunk[xx].length
       }
-      update(bb) {
+      update(xx) {
         let {
-          add: Lb = [],
-          sort: Qb = !1,
-          filterFrom: Yb = 0,
-          filterTo: Vb = this.length
-        } = bb, Hb = bb.filter;
-        if (0 == Lb.length && !Hb) return this;
-        if (Qb && (Lb = Lb.slice().sort(tL)), this.sF) return Lb.length ? qL.of(Lb) : this;
-        let Sb = new yL(this, null, -1).goto(0),
-          rb = 0,
-          fb = [],
-          mb = new uL;
-        for (; Sb.value || rb < Lb.length;)
-          if (rb < Lb.length && (Sb.from - Lb[rb].from || Sb.startSide - Lb[rb].value.startSide) >= 0) {
-            let bb = Lb[rb++];
-            mb.addInner(bb.from, bb.to, bb.value) || fb.push(bb)
-          } else 1 == Sb.rangeIndex && Sb.chunkIndex < this.chunk.length && (rb == Lb.length || this.chunkEnd(Sb.chunkIndex) < Lb[rb].from) && (!Hb || Yb > this.chunkEnd(Sb.chunkIndex) || Vb < this.chunkPos[Sb.chunkIndex]) && mb.addChunk(this.chunkPos[Sb.chunkIndex], this.chunk[Sb.chunkIndex]) ? Sb.nextChunk() : ((!Hb || Yb > Sb.to || Vb < Sb.from || Hb(Sb.from, Sb.to, Sb.value)) && (mb.addInner(Sb.from, Sb.to, Sb.value) || fb.push(hL.create(Sb.from, Sb.to, Sb.value))), Sb.next());
-        return mb.finishInner(this.nextLayer.sF && !fb.length ? qL.empty : this.nextLayer.update({
-          add: fb,
-          filter: Hb,
-          filterFrom: Yb,
-          filterTo: Vb
+          add: px = [],
+          sort: gx = !1,
+          filterFrom: Zx = 0,
+          filterTo: Px = this.length
+        } = xx, Ux = xx.filter;
+        if (0 == px.length && !Ux) return this;
+        if (gx && (px = px.slice().sort(tp)), this.ds) return px.length ? Vp.of(px) : this;
+        let bx = new Sp(this, null, -1).goto(0),
+          Fx = 0,
+          fx = [],
+          zx = new Mp;
+        for (; bx.value || Fx < px.length;)
+          if (Fx < px.length && (bx.from - px[Fx].from || bx.startSide - px[Fx].value.startSide) >= 0) {
+            let xx = px[Fx++];
+            zx.addInner(xx.from, xx.to, xx.value) || fx.push(xx)
+          } else 1 == bx.rangeIndex && bx.chunkIndex < this.chunk.length && (Fx == px.length || this.chunkEnd(bx.chunkIndex) < px[Fx].from) && (!Ux || Zx > this.chunkEnd(bx.chunkIndex) || Px < this.chunkPos[bx.chunkIndex]) && zx.addChunk(this.chunkPos[bx.chunkIndex], this.chunk[bx.chunkIndex]) ? bx.nextChunk() : ((!Ux || Zx > bx.to || Px < bx.from || Ux(bx.from, bx.to, bx.value)) && (zx.addInner(bx.from, bx.to, bx.value) || fx.push(Wp.create(bx.from, bx.to, bx.value))), bx.next());
+        return zx.finishInner(this.nextLayer.ds && !fx.length ? Vp.empty : this.nextLayer.update({
+          add: fx,
+          filter: Ux,
+          filterFrom: Zx,
+          filterTo: Px
         }))
       }
-      map(bb) {
-        if (bb.empty || this.sF) return this;
-        let Lb = [],
-          Qb = [],
-          Yb = -1;
-        for (let Hb = 0; Hb < this.chunk.length; Hb++) {
-          let Vb = this.chunkPos[Hb],
-            Sb = this.chunk[Hb],
-            rb = bb.touchesRange(Vb, Vb + Sb.length);
-          if (!1 === rb) Yb = Math.max(Yb, Sb.sAb), Lb.push(Sb), Qb.push(bb.mapPos(Vb));
-          else if (!0 === rb) {
+      map(xx) {
+        if (xx.empty || this.ds) return this;
+        let px = [],
+          gx = [],
+          Zx = -1;
+        for (let Ux = 0; Ux < this.chunk.length; Ux++) {
+          let Px = this.chunkPos[Ux],
+            bx = this.chunk[Ux],
+            Fx = xx.touchesRange(Px, Px + bx.length);
+          if (!1 === Fx) Zx = Math.max(Zx, bx.xzx), px.push(bx), gx.push(xx.mapPos(Px));
+          else if (!0 === Fx) {
             let {
-              mapped: Hb,
-              pos: rb
-            } = Sb.map(Vb, bb);
-            Hb && (Yb = Math.max(Yb, Hb.sAb), Lb.push(Hb), Qb.push(rb))
+              mapped: Ux,
+              pos: Fx
+            } = bx.map(Px, xx);
+            Ux && (Zx = Math.max(Zx, Ux.xzx), px.push(Ux), gx.push(Fx))
           }
         }
-        let Vb = this.nextLayer.map(bb);
-        return 0 == Lb.length ? Vb : new qL(Qb, Lb, Vb || qL.empty, Yb)
+        let Px = this.nextLayer.map(xx);
+        return 0 == px.length ? Px : new Vp(gx, px, Px || Vp.empty, Zx)
       }
-      between(bb, Lb, Qb) {
-        if (!this.sF) {
-          for (let Yb = 0; Yb < this.chunk.length; Yb++) {
-            let Vb = this.chunkPos[Yb],
-              Hb = this.chunk[Yb];
-            if (Lb >= Vb && bb <= Vb + Hb.length && !1 === Hb.between(Vb, bb - Vb, Lb - Vb, Qb)) return
+      between(xx, px, gx) {
+        if (!this.ds) {
+          for (let Zx = 0; Zx < this.chunk.length; Zx++) {
+            let Px = this.chunkPos[Zx],
+              Ux = this.chunk[Zx];
+            if (px >= Px && xx <= Px + Ux.length && !1 === Ux.between(Px, xx - Px, px - Px, gx)) return
           }
-          this.nextLayer.between(bb, Lb, Qb)
+          this.nextLayer.between(xx, px, gx)
         }
       }
       iter() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return WL.from([this]).goto(bb)
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ip.from([this]).goto(xx)
       }
-      get sF() {
+      get ds() {
         return this.nextLayer == this
       }
-      static iter(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return WL.from(bb).goto(Lb)
+      static iter(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ip.from(xx).goto(px)
       }
-      static compare(bb, Lb, Qb, Yb) {
-        let Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          Hb = bb.filter((bb => bb.sAb > 0 || !bb.sF && bb.sAb >= Vb)),
-          Sb = Lb.filter((bb => bb.sAb > 0 || !bb.sF && bb.sAb >= Vb)),
-          rb = cL(Hb, Sb, Qb),
-          fb = new UL(Hb, rb, Vb),
-          mb = new UL(Sb, rb, Vb);
-        Qb.iterGaps(((bb, Lb, Qb) => ZL(fb, bb, mb, Lb, Qb, Yb))), Qb.empty && 0 == Qb.length && ZL(fb, 0, mb, 0, 0, Yb)
+      static compare(xx, px, gx, Zx) {
+        let Px = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          Ux = xx.filter((xx => xx.xzx > 0 || !xx.ds && xx.xzx >= Px)),
+          bx = px.filter((xx => xx.xzx > 0 || !xx.ds && xx.xzx >= Px)),
+          Fx = Gp(Ux, bx, gx),
+          fx = new mp(Ux, Fx, Px),
+          zx = new mp(bx, Fx, Px);
+        gx.iterGaps(((xx, px, gx) => Ep(fx, xx, zx, px, gx, Zx))), gx.empty && 0 == gx.length && Ep(fx, 0, zx, 0, 0, Zx)
       }
-      static eq(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Yb = arguments.length > 3 ? arguments[3] : void 0;
-        null == Yb && (Yb = 999999999);
-        let Vb = bb.filter((bb => !bb.sF && Lb.indexOf(bb) < 0)),
-          Hb = Lb.filter((Lb => !Lb.sF && bb.indexOf(Lb) < 0));
-        if (Vb.length != Hb.length) return !1;
-        if (!Vb.length) return !0;
-        let Sb = cL(Vb, Hb),
-          rb = new UL(Vb, Sb, 0).goto(Qb),
-          fb = new UL(Hb, Sb, 0).goto(Qb);
+      static eq(xx, px) {
+        let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Zx = arguments.length > 3 ? arguments[3] : void 0;
+        null == Zx && (Zx = 999999999);
+        let Px = xx.filter((xx => !xx.ds && px.indexOf(xx) < 0)),
+          Ux = px.filter((px => !px.ds && xx.indexOf(px) < 0));
+        if (Px.length != Ux.length) return !1;
+        if (!Px.length) return !0;
+        let bx = Gp(Px, Ux),
+          Fx = new mp(Px, bx, 0).goto(gx),
+          fx = new mp(Ux, bx, 0).goto(gx);
         for (;;) {
-          if (rb.to != fb.to || !nL(rb.active, fb.active) || rb.point && (!fb.point || !BL(rb.point, fb.point))) return !1;
-          if (rb.to > Yb) return !0;
-          rb.next(), fb.next()
+          if (Fx.to != fx.to || !jp(Fx.active, fx.active) || Fx.point && (!fx.point || !Kp(Fx.point, fx.point))) return !1;
+          if (Fx.to > Zx) return !0;
+          Fx.next(), fx.next()
         }
       }
-      static spans(bb, Lb, Qb, Yb) {
-        let Vb = new UL(bb, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(Lb),
-          Hb = Lb,
-          Sb = Vb.openStart;
+      static spans(xx, px, gx, Zx) {
+        let Px = new mp(xx, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(px),
+          Ux = px,
+          bx = Px.openStart;
         for (;;) {
-          let bb = Math.min(Vb.to, Qb);
-          if (Vb.point) {
-            let Qb = Vb.activeForPoint(Vb.to),
-              rb = Vb.pointFrom < Lb ? Qb.length + 1 : Vb.point.startSide < 0 ? Qb.length : Math.min(Qb.length, Sb);
-            Yb.point(Hb, bb, Vb.point, Qb, rb, Vb.pointRank), Sb = Math.min(Vb.openEnd(bb), Qb.length)
-          } else bb > Hb && (Yb.span(Hb, bb, Vb.active, Sb), Sb = Vb.openEnd(bb));
-          if (Vb.to > Qb) return Sb + (Vb.point && Vb.to > Qb ? 1 : 0);
-          Hb = Vb.to, Vb.next()
+          let xx = Math.min(Px.to, gx);
+          if (Px.point) {
+            let gx = Px.activeForPoint(Px.to),
+              Fx = Px.pointFrom < px ? gx.length + 1 : Px.point.startSide < 0 ? gx.length : Math.min(gx.length, bx);
+            Zx.point(Ux, xx, Px.point, gx, Fx, Px.pointRank), bx = Math.min(Px.openEnd(xx), gx.length)
+          } else xx > Ux && (Zx.span(Ux, xx, Px.active, bx), bx = Px.openEnd(xx));
+          if (Px.to > gx) return bx + (Px.point && Px.to > gx ? 1 : 0);
+          Ux = Px.to, Px.next()
         }
       }
-      static of (bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Qb = new uL;
-        for (let Yb of bb instanceof hL ? [bb] : Lb ? function(bb) {
-            if (bb.length > 1)
-              for (let Lb = bb[0], Qb = 1; Qb < bb.length; Qb++) {
-                let Yb = bb[Qb];
-                if (tL(Lb, Yb) > 0) return bb.slice().sort(tL);
-                Lb = Yb
+      static of (xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          gx = new Mp;
+        for (let Zx of xx instanceof Wp ? [xx] : px ? function(xx) {
+            if (xx.length > 1)
+              for (let px = xx[0], gx = 1; gx < xx.length; gx++) {
+                let Zx = xx[gx];
+                if (tp(px, Zx) > 0) return xx.slice().sort(tp);
+                px = Zx
               }
-            return bb
-          }(bb) : bb) Qb.add(Yb.from, Yb.to, Yb.value);
-        return Qb.finish()
+            return xx
+          }(xx) : xx) gx.add(Zx.from, Zx.to, Zx.value);
+        return gx.finish()
       }
-      static join(bb) {
-        if (!bb.length) return qL.empty;
-        let Lb = bb[bb.length - 1];
-        for (let Qb = bb.length - 2; Qb >= 0; Qb--)
-          for (let Yb = bb[Qb]; Yb != qL.empty; Yb = Yb.nextLayer) Lb = new qL(Yb.chunkPos, Yb.chunk, Lb, Math.max(Yb.sAb, Lb.sAb));
-        return Lb
+      static join(xx) {
+        if (!xx.length) return Vp.empty;
+        let px = xx[xx.length - 1];
+        for (let gx = xx.length - 2; gx >= 0; gx--)
+          for (let Zx = xx[gx]; Zx != Vp.empty; Zx = Zx.nextLayer) px = new Vp(Zx.chunkPos, Zx.chunk, px, Math.max(Zx.xzx, px.xzx));
+        return px
       }
     }
-    qL.empty = new qL([], [], null, -1), qL.empty.nextLayer = qL.empty;
-    class uL {
-      finishChunk(bb) {
-        this.chunks.push(new CL(this.from, this.to, this.value, this.sAb)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.sAb), this.sAb = -1, bb && (this.from = [], this.to = [], this.value = [])
+    Vp.empty = new Vp([], [], null, -1), Vp.empty.nextLayer = Vp.empty;
+    class Mp {
+      finishChunk(xx) {
+        this.chunks.push(new Op(this.from, this.to, this.value, this.xzx)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.xzx), this.xzx = -1, xx && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.sAb = -1, this.setMaxPoint = -1, this.nextLayer = null
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.xzx = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(bb, Lb, Qb) {
-        this.addInner(bb, Lb, Qb) || (this.nextLayer || (this.nextLayer = new uL)).add(bb, Lb, Qb)
+      add(xx, px, gx) {
+        this.addInner(xx, px, gx) || (this.nextLayer || (this.nextLayer = new Mp)).add(xx, px, gx)
       }
-      addInner(bb, Lb, Qb) {
-        let Yb = bb - this.lastTo || Qb.startSide - this.last.endSide;
-        if (Yb <= 0 && (bb - this.lastFrom || Qb.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(Yb < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = bb), this.from.push(bb - this.chunkStart), this.to.push(Lb - this.chunkStart), this.last = Qb, this.lastFrom = bb, this.lastTo = Lb, this.value.push(Qb), Qb.point && (this.sAb = Math.max(this.sAb, Lb - bb)), !0)
+      addInner(xx, px, gx) {
+        let Zx = xx - this.lastTo || gx.startSide - this.last.endSide;
+        if (Zx <= 0 && (xx - this.lastFrom || gx.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(Zx < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = xx), this.from.push(xx - this.chunkStart), this.to.push(px - this.chunkStart), this.last = gx, this.lastFrom = xx, this.lastTo = px, this.value.push(gx), gx.point && (this.xzx = Math.max(this.xzx, px - xx)), !0)
       }
-      addChunk(bb, Lb) {
-        if ((bb - this.lastTo || Lb.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, Lb.sAb), this.chunks.push(Lb), this.chunkPos.push(bb);
-        let Qb = Lb.value.length - 1;
-        return this.last = Lb.value[Qb], this.lastFrom = Lb.from[Qb] + bb, this.lastTo = Lb.to[Qb] + bb, !0
+      addChunk(xx, px) {
+        if ((xx - this.lastTo || px.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, px.xzx), this.chunks.push(px), this.chunkPos.push(xx);
+        let gx = px.value.length - 1;
+        return this.last = px.value[gx], this.lastFrom = px.from[gx] + xx, this.lastTo = px.to[gx] + xx, !0
       }
       finish() {
-        return this.finishInner(qL.empty)
+        return this.finishInner(Vp.empty)
       }
-      finishInner(bb) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return bb;
-        let Lb = qL.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(bb) : bb, this.setMaxPoint);
-        return this.from = null, Lb
+      finishInner(xx) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return xx;
+        let px = Vp.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(xx) : xx, this.setMaxPoint);
+        return this.from = null, px
       }
     }
 
-    function cL(bb, Lb, Qb) {
-      let Yb = new Map;
-      for (let Hb of bb)
-        for (let bb = 0; bb < Hb.chunk.length; bb++) Hb.chunk[bb].sAb <= 0 && Yb.set(Hb.chunk[bb], Hb.chunkPos[bb]);
-      let Vb = new Set;
-      for (let Hb of Lb)
-        for (let bb = 0; bb < Hb.chunk.length; bb++) {
-          let Lb = Yb.get(Hb.chunk[bb]);
-          null == Lb || (Qb ? Qb.mapPos(Lb) : Lb) != Hb.chunkPos[bb] || (null === Qb || void 0 === Qb ? void 0 : Qb.touchesRange(Lb, Lb + Hb.chunk[bb].length)) || Vb.add(Hb.chunk[bb])
+    function Gp(xx, px, gx) {
+      let Zx = new Map;
+      for (let Ux of xx)
+        for (let xx = 0; xx < Ux.chunk.length; xx++) Ux.chunk[xx].xzx <= 0 && Zx.set(Ux.chunk[xx], Ux.chunkPos[xx]);
+      let Px = new Set;
+      for (let Ux of px)
+        for (let xx = 0; xx < Ux.chunk.length; xx++) {
+          let px = Zx.get(Ux.chunk[xx]);
+          null == px || (gx ? gx.mapPos(px) : px) != Ux.chunkPos[xx] || (null === gx || void 0 === gx ? void 0 : gx.touchesRange(px, px + Ux.chunk[xx].length)) || Px.add(Ux.chunk[xx])
         }
-      return Vb
+      return Px
     }
-    class yL {
-      constructor(bb, Lb, Qb) {
-        let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = bb, this.skip = Lb, this.xAb = Qb, this.rank = Yb
+    class Sp {
+      constructor(xx, px, gx) {
+        let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = xx, this.skip = px, this.pzx = gx, this.rank = Zx
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(bb, Lb, !1), this
+      goto(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(xx, px, !1), this
       }
-      gotoInner(bb, Lb, Qb) {
+      gotoInner(xx, px, gx) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let Lb = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(Lb) || this.layer.chunkEnd(this.chunkIndex) < bb || Lb.sAb < this.xAb)) break;
-          this.chunkIndex++, Qb = !1
+          let px = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(px) || this.layer.chunkEnd(this.chunkIndex) < xx || px.xzx < this.pzx)) break;
+          this.chunkIndex++, gx = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let Yb = this.layer.chunk[this.chunkIndex].findIndex(bb - this.layer.chunkPos[this.chunkIndex], Lb, !0);
-          (!Qb || this.rangeIndex < Yb) && this.setRangeIndex(Yb)
+          let Zx = this.layer.chunk[this.chunkIndex].findIndex(xx - this.layer.chunkPos[this.chunkIndex], px, !0);
+          (!gx || this.rangeIndex < Zx) && this.setRangeIndex(Zx)
         }
         this.next()
       }
-      forward(bb, Lb) {
-        (this.to - bb || this.endSide - Lb) < 0 && this.gotoInner(bb, Lb, !0)
+      forward(xx, px) {
+        (this.to - xx || this.endSide - px) < 0 && this.gotoInner(xx, px, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let bb = this.layer.chunkPos[this.chunkIndex],
-              Lb = this.layer.chunk[this.chunkIndex],
-              Qb = bb + Lb.from[this.rangeIndex];
-            if (this.from = Qb, this.to = bb + Lb.to[this.rangeIndex], this.value = Lb.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.xAb < 0 || this.value.point && this.to - this.from >= this.xAb) break
+            let xx = this.layer.chunkPos[this.chunkIndex],
+              px = this.layer.chunk[this.chunkIndex],
+              gx = xx + px.from[this.rangeIndex];
+            if (this.from = gx, this.to = xx + px.to[this.rangeIndex], this.value = px.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.pzx < 0 || this.value.point && this.to - this.from >= this.pzx) break
           }
         }
       }
-      setRangeIndex(bb) {
-        if (bb == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(xx) {
+        if (xx == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = bb
+        } else this.rangeIndex = xx
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(bb) {
-        return this.from - bb.from || this.startSide - bb.startSide || this.rank - bb.rank || this.to - bb.to || this.endSide - bb.endSide
+      compare(xx) {
+        return this.from - xx.from || this.startSide - xx.startSide || this.rank - xx.rank || this.to - xx.to || this.endSide - xx.endSide
       }
     }
-    class WL {
-      constructor(bb) {
-        this.heap = bb
+    class ip {
+      constructor(xx) {
+        this.heap = xx
       }
-      static from(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Yb = [];
-        for (let Vb = 0; Vb < bb.length; Vb++)
-          for (let Hb = bb[Vb]; !Hb.sF; Hb = Hb.nextLayer) Hb.sAb >= Qb && Yb.push(new yL(Hb, Lb, Qb, Vb));
-        return 1 == Yb.length ? Yb[0] : new WL(Yb)
+      static from(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          Zx = [];
+        for (let Px = 0; Px < xx.length; Px++)
+          for (let Ux = xx[Px]; !Ux.ds; Ux = Ux.nextLayer) Ux.xzx >= gx && Zx.push(new Sp(Ux, px, gx, Px));
+        return 1 == Zx.length ? Zx[0] : new ip(Zx)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let Qb of this.heap) Qb.goto(bb, Lb);
-        for (let Qb = this.heap.length >> 1; Qb >= 0; Qb--) DL(this.heap, Qb);
+      goto(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let gx of this.heap) gx.goto(xx, px);
+        for (let gx = this.heap.length >> 1; gx >= 0; gx--) rp(this.heap, gx);
         return this.next(), this
       }
-      forward(bb, Lb) {
-        for (let Qb of this.heap) Qb.forward(bb, Lb);
-        for (let Qb = this.heap.length >> 1; Qb >= 0; Qb--) DL(this.heap, Qb);
-        (this.to - bb || this.value.endSide - Lb) < 0 && this.next()
+      forward(xx, px) {
+        for (let gx of this.heap) gx.forward(xx, px);
+        for (let gx = this.heap.length >> 1; gx >= 0; gx--) rp(this.heap, gx);
+        (this.to - xx || this.value.endSide - px) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let bb = this.heap[0];
-          this.from = bb.from, this.to = bb.to, this.value = bb.value, this.rank = bb.rank, bb.value && bb.next(), DL(this.heap, 0)
+          let xx = this.heap[0];
+          this.from = xx.from, this.to = xx.to, this.value = xx.value, this.rank = xx.rank, xx.value && xx.next(), rp(this.heap, 0)
         }
       }
     }
 
-    function DL(bb, Lb) {
-      for (let Qb = bb[Lb];;) {
-        let Yb = 1 + (Lb << 1);
-        if (Yb >= bb.length) break;
-        let Vb = bb[Yb];
-        if (Yb + 1 < bb.length && Vb.compare(bb[Yb + 1]) >= 0 && (Vb = bb[Yb + 1], Yb++), Qb.compare(Vb) < 0) break;
-        bb[Yb] = Qb, bb[Lb] = Vb, Lb = Yb
+    function rp(xx, px) {
+      for (let gx = xx[px];;) {
+        let Zx = 1 + (px << 1);
+        if (Zx >= xx.length) break;
+        let Px = xx[Zx];
+        if (Zx + 1 < xx.length && Px.compare(xx[Zx + 1]) >= 0 && (Px = xx[Zx + 1], Zx++), gx.compare(Px) < 0) break;
+        xx[Zx] = gx, xx[px] = Px, px = Zx
       }
     }
-    class UL {
-      constructor(bb, Lb, Qb) {
-        this.xAb = Qb, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = WL.from(bb, Lb, Qb)
+    class mp {
+      constructor(xx, px, gx) {
+        this.pzx = gx, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = ip.from(xx, px, gx)
       }
-      goto(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(bb, Lb), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = bb, this.endSide = Lb, this.openStart = -1, this.next(), this
+      goto(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(xx, px), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = xx, this.endSide = px, this.openStart = -1, this.next(), this
       }
-      forward(bb, Lb) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - bb || this.active[this.minActive].endSide - Lb) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(bb, Lb)
+      forward(xx, px) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - xx || this.active[this.minActive].endSide - px) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(xx, px)
       }
-      removeActive(bb) {
-        vL(this.active, bb), vL(this.activeTo, bb), vL(this.activeRank, bb), this.minActive = dL(this.active, this.activeTo)
+      removeActive(xx) {
+        Rp(this.active, xx), Rp(this.activeTo, xx), Rp(this.activeRank, xx), this.minActive = xg(this.active, this.activeTo)
       }
-      addActive(bb) {
-        let Lb = 0,
+      addActive(xx) {
+        let px = 0,
           {
-            value: Qb,
-            to: Yb,
-            rank: Vb
+            value: gx,
+            to: Zx,
+            rank: Px
           } = this.cursor;
-        for (; Lb < this.activeRank.length && (Vb - this.activeRank[Lb] || Yb - this.activeTo[Lb]) > 0;) Lb++;
-        RL(this.active, Lb, Qb), RL(this.activeTo, Lb, Yb), RL(this.activeRank, Lb, Vb), bb && RL(bb, Lb, this.cursor.from), this.minActive = dL(this.active, this.activeTo)
+        for (; px < this.activeRank.length && (Px - this.activeRank[px] || Zx - this.activeTo[px]) > 0;) px++;
+        Ap(this.active, px, gx), Ap(this.activeTo, px, Zx), Ap(this.activeRank, px, Px), xx && Ap(xx, px, this.cursor.from), this.minActive = xg(this.active, this.activeTo)
       }
       next() {
-        let bb = this.to,
-          Lb = this.point;
+        let xx = this.to,
+          px = this.point;
         this.point = null;
-        let Qb = this.openStart < 0 ? [] : null;
+        let gx = this.openStart < 0 ? [] : null;
         for (;;) {
-          let Yb = this.minActive;
-          if (Yb > -1 && (this.activeTo[Yb] - this.cursor.from || this.active[Yb].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[Yb] > bb) {
-              this.to = this.activeTo[Yb], this.endSide = this.active[Yb].endSide;
+          let Zx = this.minActive;
+          if (Zx > -1 && (this.activeTo[Zx] - this.cursor.from || this.active[Zx].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[Zx] > xx) {
+              this.to = this.activeTo[Zx], this.endSide = this.active[Zx].endSide;
               break
             }
-            this.removeActive(Yb), Qb && vL(Qb, Yb)
+            this.removeActive(Zx), gx && Rp(gx, Zx)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > bb) {
+            if (this.cursor.from > xx) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let bb = this.cursor.value;
-              if (bb.point) {
-                if (!(Lb && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = bb, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = bb.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let xx = this.cursor.value;
+              if (xx.point) {
+                if (!(px && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = xx, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = xx.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(Qb), this.cursor.next()
+              } else this.addActive(gx), this.cursor.next()
             }
           }
         }
-        if (Qb) {
+        if (gx) {
           this.openStart = 0;
-          for (let Lb = Qb.length - 1; Lb >= 0 && Qb[Lb] < bb; Lb--) this.openStart++
+          for (let px = gx.length - 1; px >= 0 && gx[px] < xx; px--) this.openStart++
         }
       }
-      activeForPoint(bb) {
+      activeForPoint(xx) {
         if (!this.active.length) return this.active;
-        let Lb = [];
-        for (let Qb = this.active.length - 1; Qb >= 0 && !(this.activeRank[Qb] < this.pointRank); Qb--)(this.activeTo[Qb] > bb || this.activeTo[Qb] == bb && this.active[Qb].endSide >= this.point.endSide) && Lb.push(this.active[Qb]);
-        return Lb.reverse()
+        let px = [];
+        for (let gx = this.active.length - 1; gx >= 0 && !(this.activeRank[gx] < this.pointRank); gx--)(this.activeTo[gx] > xx || this.activeTo[gx] == xx && this.active[gx].endSide >= this.point.endSide) && px.push(this.active[gx]);
+        return px.reverse()
       }
-      openEnd(bb) {
-        let Lb = 0;
-        for (let Qb = this.activeTo.length - 1; Qb >= 0 && this.activeTo[Qb] > bb; Qb--) Lb++;
-        return Lb
-      }
-    }
-
-    function ZL(bb, Lb, Qb, Yb, Vb, Hb) {
-      bb.goto(Lb), Qb.goto(Yb);
-      let Sb = Yb + Vb,
-        rb = Yb,
-        fb = Yb - Lb,
-        mb = !!Hb.boundChange;
-      for (let Ab = !1;;) {
-        let Lb = bb.to + fb - Qb.to,
-          Yb = Lb || bb.endSide - Qb.endSide,
-          Vb = Yb < 0 ? bb.to + fb : Qb.to,
-          Fb = Math.min(Vb, Sb);
-        if (bb.point || Qb.point ? (bb.point && Qb.point && BL(bb.point, Qb.point) && nL(bb.activeForPoint(bb.to), Qb.activeForPoint(Qb.to)) || Hb.comparePoint(rb, Fb, bb.point, Qb.point), Ab = !1) : (Ab && Hb.boundChange(rb), Fb > rb && !nL(bb.active, Qb.active) && Hb.compareRange(rb, Fb, bb.active, Qb.active), mb && Fb < Sb && (Lb || bb.openEnd(Vb) != Qb.openEnd(Vb)) && (Ab = !0)), Vb > Sb) break;
-        rb = Vb, Yb <= 0 && bb.next(), Yb >= 0 && Qb.next()
+      openEnd(xx) {
+        let px = 0;
+        for (let gx = this.activeTo.length - 1; gx >= 0 && this.activeTo[gx] > xx; gx--) px++;
+        return px
       }
     }
 
-    function nL(bb, Lb) {
-      if (bb.length != Lb.length) return !1;
-      for (let Qb = 0; Qb < bb.length; Qb++)
-        if (bb[Qb] != Lb[Qb] && !BL(bb[Qb], Lb[Qb])) return !1;
+    function Ep(xx, px, gx, Zx, Px, Ux) {
+      xx.goto(px), gx.goto(Zx);
+      let bx = Zx + Px,
+        Fx = Zx,
+        fx = Zx - px,
+        zx = !!Ux.boundChange;
+      for (let kx = !1;;) {
+        let px = xx.to + fx - gx.to,
+          Zx = px || xx.endSide - gx.endSide,
+          Px = Zx < 0 ? xx.to + fx : gx.to,
+          sx = Math.min(Px, bx);
+        if (xx.point || gx.point ? (xx.point && gx.point && Kp(xx.point, gx.point) && jp(xx.activeForPoint(xx.to), gx.activeForPoint(gx.to)) || Ux.comparePoint(Fx, sx, xx.point, gx.point), kx = !1) : (kx && Ux.boundChange(Fx), sx > Fx && !jp(xx.active, gx.active) && Ux.compareRange(Fx, sx, xx.active, gx.active), zx && sx < bx && (px || xx.openEnd(Px) != gx.openEnd(Px)) && (kx = !0)), Px > bx) break;
+        Fx = Px, Zx <= 0 && xx.next(), Zx >= 0 && gx.next()
+      }
+    }
+
+    function jp(xx, px) {
+      if (xx.length != px.length) return !1;
+      for (let gx = 0; gx < xx.length; gx++)
+        if (xx[gx] != px[gx] && !Kp(xx[gx], px[gx])) return !1;
       return !0
     }
 
-    function vL(bb, Lb) {
-      for (let Qb = Lb, Yb = bb.length - 1; Qb < Yb; Qb++) bb[Qb] = bb[Qb + 1];
-      bb.pop()
+    function Rp(xx, px) {
+      for (let gx = px, Zx = xx.length - 1; gx < Zx; gx++) xx[gx] = xx[gx + 1];
+      xx.pop()
     }
 
-    function RL(bb, Lb, Qb) {
-      for (let Yb = bb.length - 1; Yb >= Lb; Yb--) bb[Yb + 1] = bb[Yb];
-      bb[Lb] = Qb
+    function Ap(xx, px, gx) {
+      for (let Zx = xx.length - 1; Zx >= px; Zx--) xx[Zx + 1] = xx[Zx];
+      xx[px] = gx
     }
 
-    function dL(bb, Lb) {
-      let Qb = -1,
-        Yb = 1e9;
-      for (let Vb = 0; Vb < Lb.length; Vb++)(Lb[Vb] - Yb || bb[Vb].endSide - bb[Qb].endSide) < 0 && (Qb = Vb, Yb = Lb[Vb]);
-      return Qb
+    function xg(xx, px) {
+      let gx = -1,
+        Zx = 1e9;
+      for (let Px = 0; Px < px.length; Px++)(px[Px] - Zx || xx[Px].endSide - xx[gx].endSide) < 0 && (gx = Px, Zx = px[Px]);
+      return gx
     }
 
-    function bQ(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bb.length,
-        Yb = 0;
-      for (let Vb = 0; Vb < Qb && Vb < bb.length;) 9 == bb.charCodeAt(Vb) ? (Yb += Lb - Yb % Lb, Vb++) : (Yb++, Vb = gb(bb, Vb));
-      return Yb
+    function pg(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xx.length,
+        Zx = 0;
+      for (let Px = 0; Px < gx && Px < xx.length;) 9 == xx.charCodeAt(Px) ? (Zx += px - Zx % px, Px++) : (Zx++, Px = Lx(xx, Px));
+      return Zx
     }
 
-    function LQ(bb, Lb, Qb, Yb) {
-      for (let Vb = 0, Hb = 0;;) {
-        if (Hb >= Lb) return Vb;
-        if (Vb == bb.length) break;
-        Hb += 9 == bb.charCodeAt(Vb) ? Qb - Hb % Qb : 1, Vb = gb(bb, Vb)
+    function gg(xx, px, gx, Zx) {
+      for (let Px = 0, Ux = 0;;) {
+        if (Ux >= px) return Px;
+        if (Px == xx.length) break;
+        Ux += 9 == xx.charCodeAt(Px) ? gx - Ux % gx : 1, Px = Lx(xx, Px)
       }
-      return !0 === Yb ? -1 : bb.length
+      return !0 === Zx ? -1 : xx.length
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

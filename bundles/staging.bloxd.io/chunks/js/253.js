@@ -1,12 +1,12 @@
 export const id = 253;
 export const ids = [253];
 export const modules = {
-  36931: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb
+  37048: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Zx
     });
-    const Yb = 10
+    const Zx = 10
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,14 +1,14 @@
 export const id = 301;
 export const ids = [301];
 export const modules = {
-  40741: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      Color3: () => Yb.c,
-      c: () => Yb.e
+  40777: (xx, px, gx) => {
+    gx.d(px, {
+      Color3: () => Zx.b,
+      b: () => Zx.c
     });
-    var Yb = Qb(40749);
-    (0, Yb.h)()
+    var Zx = gx(40779);
+    (0, Zx.d)()
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

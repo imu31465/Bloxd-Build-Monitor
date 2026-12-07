@@ -1,608 +1,608 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  45164: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      noaDevTools: () => Fb
+  45126: (xx, px, gx) => {
+    gx.d(px, {
+      noaDevTools: () => sx
     });
-    var Yb = Qb(41008),
-      Vb = Qb(40994),
-      Hb = Qb(2962),
-      Sb = Qb(2169),
-      rb = Qb(44961);
+    var Zx = gx(41069),
+      Px = gx(41047),
+      Ux = gx(3009),
+      bx = gx(2157),
+      Fx = gx(44910);
 
-    function fb(bb) {
+    function fx(xx) {
       const {
-        eF: Lb
-      } = bb, Qb = Lb.engine, Yb = {
-        width: Qb.getRenderWidth(),
-        height: Qb.getRenderHeight()
+        Ts: px
+      } = xx, gx = px.engine, Zx = {
+        width: gx.getRenderWidth(),
+        height: gx.getRenderHeight()
       };
       return {
-        canvas: Qb.getRenderingCanvas(),
-        maxTextureSize: Qb.getCaps().maxTextureSize,
-        zF: () => !bb.KF,
-        resize: (bb, Lb) => {
-          Qb.setSize(bb, Lb)
+        canvas: gx.getRenderingCanvas(),
+        maxTextureSize: gx.getCaps().maxTextureSize,
+        qs: () => !xx.Cs,
+        resize: (xx, px) => {
+          gx.setSize(xx, px)
         },
         restoreSize: () => {
-          Qb.setSize(Yb.width, Yb.height), Lb.resize()
+          gx.setSize(Zx.width, Zx.height), px.resize()
         },
-        onFrameDrawn: Qb => {
-          const Yb = () => {
-            Lb.lB && Qb()
+        onFrameDrawn: gx => {
+          const Zx = () => {
+            px.WH && gx()
           };
-          return bb.on("afterRender", Yb), () => {
-            bb.off("afterRender", Yb)
+          return xx.on("afterRender", Zx), () => {
+            xx.off("afterRender", Zx)
           }
         }
       }
     }
-    var mb = Qb(36647);
+    var zx = gx(36796);
 
-    function Ab(bb, Lb) {
+    function kx(xx, px) {
       let {
-        width: mb,
-        height: Ab,
-        colouring: Fb
-      } = Lb;
-      const wb = "normals" === Fb,
-        Xb = "depth" === Fb;
-      return new Promise((Lb => {
+        width: zx,
+        height: kx,
+        colouring: sx
+      } = px;
+      const ax = "normals" === sx,
+        wx = "depth" === sx;
+      return new Promise((px => {
         try {
-          const Gb = (0, Hb.i)();
-          if (Gb.eF.dG) return "screenshot" !== bb || null !== Fb ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void Lb()) : void(0, rb.e)(fb(Gb), mb, Ab).finally(Lb);
-          const Tb = Gb.eF.engine,
-            kb = Gb.eF.N_(),
-            ib = mb,
-            ab = Ab;
-          Promise.all([Promise.all([Qb.e(322), Qb.e(323), Qb.e(299)]).then((() => Qb(68019))), Promise.all([Qb.e(298), Qb.e(297), Qb.e(322), Qb.e(323), Qb.e(320), Qb.e(324), Qb.e(327), Qb.e(671), Qb.e(304)]).then((() => Qb(68027))), Promise.all([Qb.e(298), Qb.e(297), Qb.e(322), Qb.e(323), Qb.e(320), Qb.e(330), Qb.e(324), Qb.e(332), Qb.e(306)]).then((() => Qb(68029))), Qb.e(712).then((() => Qb(68033))), Promise.all([Qb.e(297), Qb.e(293)]).then((() => Qb(40620))), Qb.e(321).then((() => Qb(68036))), Qb.e(302).then((() => Qb(68042)))]).then((Hb => {
+          const Nx = (0, Ux.g)();
+          if (Nx.Ts.al) return "screenshot" !== xx || null !== sx ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void px()) : void(0, Fx.h)(fx(Nx), zx, kx).finally(px);
+          const lx = Nx.Ts.engine,
+            Ix = Nx.Ts.pG(),
+            cx = zx,
+            vx = kx;
+          Promise.all([Promise.all([gx.e(322), gx.e(323), gx.e(299)]).then((() => gx(67602))), Promise.all([gx.e(298), gx.e(297), gx.e(322), gx.e(323), gx.e(320), gx.e(324), gx.e(327), gx.e(671), gx.e(304)]).then((() => gx(67610))), Promise.all([gx.e(298), gx.e(297), gx.e(322), gx.e(323), gx.e(320), gx.e(330), gx.e(324), gx.e(332), gx.e(306)]).then((() => gx(67616))), gx.e(712).then((() => gx(67618))), Promise.all([gx.e(297), gx.e(293)]).then((() => gx(40660))), gx.e(321).then((() => gx(67621))), gx.e(302).then((() => gx(67623)))]).then((Ux => {
             const {
-              CreateScreenshotUsingRenderTarget: rb
-            } = Hb[1], {
-              ShaderMaterial: fb
-            } = Hb[2], {
-              ShaderLanguage: mb
-            } = Hb[3], {
-              jG: Ab
-            } = Hb[4], {
-              registerDevtoolsShader: Fb
-            } = Hb[6], Gb = mb.GLSL, lb = new Map, Nb = kb.meshes.filter((bb => bb.material));
-            let sb = !1,
-              xb = null;
+              CreateScreenshotUsingRenderTarget: Fx
+            } = Ux[1], {
+              ShaderMaterial: fx
+            } = Ux[2], {
+              ShaderLanguage: zx
+            } = Ux[3], {
+              rN: kx
+            } = Ux[4], {
+              registerDevtoolsShader: sx
+            } = Ux[6], Nx = zx.GLSL, dx = new Map, Yx = Ix.meshes.filter((xx => xx.material));
+            let qx = !1,
+              hx = null;
 
-            function zb() {
-              var bb;
-              sb && (sb = !1, (0, Yb.f)(kb.meshes, !1)), null === (bb = xb) || void 0 === bb || bb(), xb = null, Nb.forEach((bb => {
-                const Lb = lb.get(bb);
-                Lb && (bb.material = Lb)
+            function nx() {
+              var xx;
+              qx && (qx = !1, (0, Zx.c)(Ix.meshes, !1)), null === (xx = hx) || void 0 === xx || xx(), hx = null, Yx.forEach((xx => {
+                const px = dx.get(xx);
+                px && (xx.material = px)
               }))
             }
-            if (wb) {
-              const bb = [],
-                Lb = [];
-              Nb.forEach((Qb => {
-                const Yb = Qb.name.toLowerCase(),
-                  Vb = Qb.W9().boundingBox.center,
-                  Hb = kb.activeCamera.position.subtract(Vb).length();
-                Yb.includes("sky") || Yb.includes("background") || Yb.includes("environment") || Hb > 1e3 ? Lb.push(Qb) : bb.push(Qb)
-              })), Fb("devtoolsNormal", Gb);
-              const Qb = new fb("normalMaterial", kb, "devtoolsNormal", {
+            if (ax) {
+              const xx = [],
+                px = [];
+              Yx.forEach((gx => {
+                const Zx = gx.name.toLowerCase(),
+                  Px = gx.Wm().boundingBox.center,
+                  Ux = Ix.activeCamera.position.subtract(Px).length();
+                Zx.includes("sky") || Zx.includes("background") || Zx.includes("environment") || Ux > 1e3 ? px.push(gx) : xx.push(gx)
+              })), sx("devtoolsNormal", Nx);
+              const gx = new fx("normalMaterial", Ix, "devtoolsNormal", {
                 attributes: ["position", "normal"],
                 uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: Gb
+                shaderLanguage: Nx
               });
-              Fb("devtoolsWhite", Gb);
-              const Yb = new fb("whiteMaterial", kb, "devtoolsWhite", {
+              sx("devtoolsWhite", Nx);
+              const Zx = new fx("whiteMaterial", Ix, "devtoolsWhite", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection"],
-                shaderLanguage: Gb
+                shaderLanguage: Nx
               });
-              bb.forEach((bb => {
-                lb.set(bb, bb.material), bb.material = Qb
-              })), Lb.forEach((bb => {
-                lb.set(bb, bb.material), bb.material = Yb
+              xx.forEach((xx => {
+                dx.set(xx, xx.material), xx.material = gx
+              })), px.forEach((xx => {
+                dx.set(xx, xx.material), xx.material = Zx
               }))
-            } else if (Xb) {
-              Fb("devtoolsDepth", Gb);
-              const bb = kb.activeCamera.position;
-              let Lb = 0,
-                Qb = 1 / 0;
-              Nb.forEach((Yb => {
-                const Vb = Yb.name.toLowerCase();
-                if (Vb.includes("sky") || Vb.includes("background") || Vb.includes("environment")) return;
-                const Hb = Yb.W9().boundingBox.center,
-                  Sb = Ab.TransformCoordinates(Hb, Yb.getWorldMatrix()),
-                  rb = bb.subtract(Sb).length();
-                rb > 1e3 || (Lb = Math.max(Lb, rb), Qb = Math.min(Qb, rb))
+            } else if (wx) {
+              sx("devtoolsDepth", Nx);
+              const xx = Ix.activeCamera.position;
+              let px = 0,
+                gx = 1 / 0;
+              Yx.forEach((Zx => {
+                const Px = Zx.name.toLowerCase();
+                if (Px.includes("sky") || Px.includes("background") || Px.includes("environment")) return;
+                const Ux = Zx.Wm().boundingBox.center,
+                  bx = kx.TransformCoordinates(Ux, Zx.getWorldMatrix()),
+                  Fx = xx.subtract(bx).length();
+                Fx > 1e3 || (px = Math.max(px, Fx), gx = Math.min(gx, Fx))
               }));
-              const Yb = Lb - Qb;
-              Lb += .1 * Yb, Qb = Math.max(0, Qb - .1 * Yb), console.log(`Depth range: min=${Qb.toFixed(2)}, max=${Lb.toFixed(2)}, range=${Yb.toFixed(2)}`), Yb < 1 && (Lb = Qb + 10);
-              const Vb = new fb("depthMaterial", kb, "devtoolsDepth", {
+              const Zx = px - gx;
+              px += .1 * Zx, gx = Math.max(0, gx - .1 * Zx), console.log(`Depth range: min=${gx.toFixed(2)}, max=${px.toFixed(2)}, range=${Zx.toFixed(2)}`), Zx < 1 && (px = gx + 10);
+              const Px = new fx("depthMaterial", Ix, "devtoolsDepth", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: Gb
+                shaderLanguage: Nx
               });
-              Vb.setVector3("cameraPosition", bb), Vb.setFloat("maxDepth", Lb), Vb.setFloat("minDepth", Qb), Nb.forEach((bb => {
-                lb.set(bb, bb.material), bb.material = Vb
+              Px.setVector3("cameraPosition", xx), Px.setFloat("maxDepth", px), Px.setFloat("minDepth", gx), Yx.forEach((xx => {
+                dx.set(xx, xx.material), xx.material = Px
               }))
             }
-            if ((0, Yb.f)(kb.meshes, !0), sb = !0, "glb" === bb && (xb = (0, Vb.e)(kb.meshes)), "screenshot" === bb) {
-              let bb = `bloxd-screenshot-${ib}x${ab}-${Date.now()}.png`;
-              wb ? bb = `bloxd-screenshot-normals-${ib}x${ab}-${Date.now()}.png` : Xb && (bb = `bloxd-screenshot-depth-${ib}x${ab}-${Date.now()}.png`), rb(Tb, kb.activeCamera, {
-                width: ib,
-                height: ab
-              }, (function(Qb) {
-                zb(), fetch(Qb).then((function(bb) {
-                  return bb.blob()
-                })).then((function(Qb) {
-                  (0, Sb.downloadBlob)(Qb, bb), Lb()
-                })).catch((function(bb) {
-                  console.error("Error processing screenshot:", bb), Lb()
+            if ((0, Zx.c)(Ix.meshes, !0), qx = !0, "glb" === xx && (hx = (0, Px.d)(Ix.meshes)), "screenshot" === xx) {
+              let xx = `bloxd-screenshot-${cx}x${vx}-${Date.now()}.png`;
+              ax ? xx = `bloxd-screenshot-normals-${cx}x${vx}-${Date.now()}.png` : wx && (xx = `bloxd-screenshot-depth-${cx}x${vx}-${Date.now()}.png`), Fx(lx, Ix.activeCamera, {
+                width: cx,
+                height: vx
+              }, (function(gx) {
+                nx(), fetch(gx).then((function(xx) {
+                  return xx.blob()
+                })).then((function(gx) {
+                  (0, bx.downloadBlob)(gx, xx), px()
+                })).catch((function(xx) {
+                  console.error("Error processing screenshot:", xx), px()
                 }))
               }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), zb(), Lb()
+                console.error("Screenshot timed out"), nx(), px()
               }))
             } else {
-              let bb = "hT";
-              wb ? bb = "scene-normals" : Xb && (bb = "scene-depth"), wb || Xb ? setTimeout((() => {
+              let xx = "Rl";
+              ax ? xx = "scene-normals" : wx && (xx = "scene-depth"), ax || wx ? setTimeout((() => {
                 (async function() {
                   const {
-                    StandardMaterial: bb
-                  } = await Promise.all([Qb.e(298), Qb.e(297), Qb.e(322), Qb.e(323), Qb.e(320), Qb.e(330), Qb.e(329), Qb.e(305)]).then((() => Qb(44453))), {
-                    Color3: Lb
-                  } = await Promise.all([Qb.e(298), Qb.e(301)]).then((() => Qb(40741))), Yb = [], Vb = [];
-                  if (Nb.forEach((bb => {
-                      const Lb = bb.name.toLowerCase(),
-                        Qb = bb.W9().boundingBox.center,
-                        Hb = kb.activeCamera.position.subtract(Qb).length();
-                      Lb.includes("sky") || Lb.includes("background") || Lb.includes("environment") || Hb > 1e3 ? Vb.push(bb) : Yb.push(bb)
-                    })), wb) Yb.forEach(((Qb, Yb) => {
-                    const Vb = Qb.getVerticesData("normal");
-                    if (Vb) {
-                      const Hb = [];
-                      for (let bb = 0; bb < Vb.length; bb += 3) {
-                        const Lb = Math.abs(Vb[bb]),
-                          Qb = Math.abs(Vb[bb + 1]),
-                          Yb = Math.abs(Vb[bb + 2]);
-                        Hb.push(Lb, Qb, Yb, 1)
+                    StandardMaterial: xx
+                  } = await Promise.all([gx.e(298), gx.e(297), gx.e(322), gx.e(323), gx.e(320), gx.e(330), gx.e(329), gx.e(305)]).then((() => gx(44367))), {
+                    Color3: px
+                  } = await Promise.all([gx.e(298), gx.e(301)]).then((() => gx(40777))), Zx = [], Px = [];
+                  if (Yx.forEach((xx => {
+                      const px = xx.name.toLowerCase(),
+                        gx = xx.Wm().boundingBox.center,
+                        Ux = Ix.activeCamera.position.subtract(gx).length();
+                      px.includes("sky") || px.includes("background") || px.includes("environment") || Ux > 1e3 ? Px.push(xx) : Zx.push(xx)
+                    })), ax) Zx.forEach(((gx, Zx) => {
+                    const Px = gx.getVerticesData("normal");
+                    if (Px) {
+                      const Ux = [];
+                      for (let xx = 0; xx < Px.length; xx += 3) {
+                        const px = Math.abs(Px[xx]),
+                          gx = Math.abs(Px[xx + 1]),
+                          Zx = Math.abs(Px[xx + 2]);
+                        Ux.push(px, gx, Zx, 1)
                       }
-                      Qb.setVerticesData("color", Hb);
-                      const Sb = new bb(`vertexColorMat_${Yb}`, kb);
-                      Sb.disableLighting = !0, Sb.emissiveColor = new Lb(1, 1, 1), Sb.specularColor = new Lb(0, 0, 0), Qb.material = Sb
+                      gx.setVerticesData("color", Ux);
+                      const bx = new xx(`vertexColorMat_${Zx}`, Ix);
+                      bx.disableLighting = !0, bx.emissiveColor = new px(1, 1, 1), bx.specularColor = new px(0, 0, 0), gx.material = bx
                     }
-                  })), Vb.forEach(((Qb, Yb) => {
-                    const Vb = Qb.getVerticesData("position");
-                    if (Vb) {
-                      const Hb = [],
-                        Sb = Vb.length / 3;
-                      for (let bb = 0; bb < Sb; bb++) Hb.push(1, 1, 1, 1);
-                      Qb.setVerticesData("color", Hb);
-                      const rb = new bb(`whiteMat_${Yb}`, kb);
-                      rb.disableLighting = !0, rb.emissiveColor = new Lb(1, 1, 1), rb.specularColor = new Lb(0, 0, 0), Qb.material = rb
+                  })), Px.forEach(((gx, Zx) => {
+                    const Px = gx.getVerticesData("position");
+                    if (Px) {
+                      const Ux = [],
+                        bx = Px.length / 3;
+                      for (let xx = 0; xx < bx; xx++) Ux.push(1, 1, 1, 1);
+                      gx.setVerticesData("color", Ux);
+                      const Fx = new xx(`whiteMat_${Zx}`, Ix);
+                      Fx.disableLighting = !0, Fx.emissiveColor = new px(1, 1, 1), Fx.specularColor = new px(0, 0, 0), gx.material = Fx
                     }
                   }));
-                  else if (Xb) {
-                    const Qb = kb.activeCamera.position;
-                    let Vb = 0,
-                      Hb = 1 / 0;
-                    Yb.forEach((bb => {
-                      const Lb = bb.W9().boundingBox.center,
-                        Yb = Ab.TransformCoordinates(Lb, bb.getWorldMatrix()),
-                        Sb = Qb.subtract(Yb).length();
-                      Vb = Math.max(Vb, Sb), Hb = Math.min(Hb, Sb)
+                  else if (wx) {
+                    const gx = Ix.activeCamera.position;
+                    let Px = 0,
+                      Ux = 1 / 0;
+                    Zx.forEach((xx => {
+                      const px = xx.Wm().boundingBox.center,
+                        Zx = kx.TransformCoordinates(px, xx.getWorldMatrix()),
+                        bx = gx.subtract(Zx).length();
+                      Px = Math.max(Px, bx), Ux = Math.min(Ux, bx)
                     }));
-                    const Sb = Vb - Hb;
-                    Vb += .1 * Sb, Hb = Math.max(0, Hb - .1 * Sb), Sb < 1 && (Vb = Hb + 10), Nb.forEach(((Yb, Sb) => {
-                      const rb = Yb.name.toLowerCase(),
-                        fb = Yb.W9().boundingBox.center,
-                        mb = Ab.TransformCoordinates(fb, Yb.getWorldMatrix()),
-                        Fb = Qb.subtract(mb).length();
-                      if (!(rb.includes("sky") || rb.includes("background") || rb.includes("environment") || Fb > 1e3)) {
-                        const Qb = 1 - Math.min(Math.max((Fb - Hb) / (Vb - Hb), 0), 1),
-                          rb = new bb(`depthMat_${Sb}`, kb);
-                        rb.diffuseColor = new Lb(Qb, Qb, Qb), rb.specularColor = new Lb(0, 0, 0), Yb.material = rb
+                    const bx = Px - Ux;
+                    Px += .1 * bx, Ux = Math.max(0, Ux - .1 * bx), bx < 1 && (Px = Ux + 10), Yx.forEach(((Zx, bx) => {
+                      const Fx = Zx.name.toLowerCase(),
+                        fx = Zx.Wm().boundingBox.center,
+                        zx = kx.TransformCoordinates(fx, Zx.getWorldMatrix()),
+                        sx = gx.subtract(zx).length();
+                      if (!(Fx.includes("sky") || Fx.includes("background") || Fx.includes("environment") || sx > 1e3)) {
+                        const gx = 1 - Math.min(Math.max((sx - Ux) / (Px - Ux), 0), 1),
+                          Fx = new xx(`depthMat_${bx}`, Ix);
+                        Fx.diffuseColor = new px(gx, gx, gx), Fx.specularColor = new px(0, 0, 0), Zx.material = Fx
                       }
                     }))
                   }
-                })().then((() => Promise.all([Qb.e(298), Qb.e(297), Qb.e(322), Qb.e(323), Qb.e(320), Qb.e(330), Qb.e(324), Qb.e(329), Qb.e(327), Qb.e(319), Qb.e(332), Qb.e(348), Qb.e(671), Qb.e(311), Qb.e(331), Qb.e(296)]).then((() => Qb(68045))))).then((Lb => Lb.GLTF2Export.GLBAsync(kb, bb))).then((bb => {
-                  zb(), bb.downloadFiles(), Lb()
-                })).catch((bb => {
-                  console.error("Error exporting GLB:", bb), zb(), Lb()
+                })().then((() => Promise.all([gx.e(298), gx.e(297), gx.e(322), gx.e(323), gx.e(320), gx.e(330), gx.e(324), gx.e(329), gx.e(327), gx.e(319), gx.e(332), gx.e(348), gx.e(671), gx.e(311), gx.e(331), gx.e(296)]).then((() => gx(67630))))).then((px => px.GLTF2Export.GLBAsync(Ix, xx))).then((xx => {
+                  nx(), xx.downloadFiles(), px()
+                })).catch((xx => {
+                  console.error("Error exporting GLB:", xx), nx(), px()
                 }))
-              }), 100) : Promise.all([Qb.e(298), Qb.e(297), Qb.e(322), Qb.e(323), Qb.e(320), Qb.e(330), Qb.e(324), Qb.e(329), Qb.e(327), Qb.e(319), Qb.e(332), Qb.e(348), Qb.e(671), Qb.e(311), Qb.e(331), Qb.e(296)]).then((() => Qb(68045))).then((Qb => {
-                Qb.GLTF2Export.GLBAsync(kb, bb).then((bb => {
-                  zb(), bb.downloadFiles(), Lb()
-                })).catch((bb => {
-                  console.error("Error exporting GLB:", bb), zb(), Lb()
+              }), 100) : Promise.all([gx.e(298), gx.e(297), gx.e(322), gx.e(323), gx.e(320), gx.e(330), gx.e(324), gx.e(329), gx.e(327), gx.e(319), gx.e(332), gx.e(348), gx.e(671), gx.e(311), gx.e(331), gx.e(296)]).then((() => gx(67630))).then((gx => {
+                gx.GLTF2Export.GLBAsync(Ix, xx).then((xx => {
+                  nx(), xx.downloadFiles(), px()
+                })).catch((xx => {
+                  console.error("Error exporting GLB:", xx), nx(), px()
                 }))
-              })).catch((bb => {
-                console.error("Error importing serializers:", bb), zb(), Lb()
+              })).catch((xx => {
+                console.error("Error importing serializers:", xx), nx(), px()
               }))
             }
-          })).catch((bb => {
-            console.error("Error downloading the scene:", bb), Lb()
+          })).catch((xx => {
+            console.error("Error downloading the scene:", xx), px()
           }))
-        } catch (Gb) {
-          console.error("Error taking screenshot:", Gb), Lb()
+        } catch (Nx) {
+          console.error("Error taking screenshot:", Nx), px()
         }
       }))
     }
-    const Fb = new class {
+    const sx = new class {
       constructor() {
-        this.tools = mb.ALL_DEV_TOOLS
+        this.tools = zx.ALL_DEV_TOOLS
       }
-      downloadScene(bb, Lb) {
-        return Ab(bb, Lb)
+      downloadScene(xx, px) {
+        return kx(xx, px)
       }
-      async setAmbientLightIntensity(bb) {
+      async setAmbientLightIntensity(xx) {
         const {
-          Color3: Lb
-        } = await Promise.all([Qb.e(298), Qb.e(301)]).then((() => Qb(40741)));
-        (0, Hb.i)().eF.N_().ambientColor = Lb.FromArray([bb, bb, bb])
+          Color3: px
+        } = await Promise.all([gx.e(298), gx.e(301)]).then((() => gx(40777)));
+        (0, Ux.g)().Ts.pG().ambientColor = px.FromArray([xx, xx, xx])
       }
-      capturePhoto(bb, Lb, Qb) {
-        return function(bb, Lb, Qb, Yb) {
-          return (0, rb.d)(fb(bb), Lb, Qb, Yb)
-        }((0, Hb.i)(), bb, Lb, Qb)
+      capturePhoto(xx, px, gx) {
+        return function(xx, px, gx, Zx) {
+          return (0, Fx.d)(fx(xx), px, gx, Zx)
+        }((0, Ux.g)(), xx, px, gx)
       }
       snapshotNextFrame() {
-        return (0, rb.i)(fb((0, Hb.i)()))
+        return (0, Fx.l)(fx((0, Ux.g)()))
       }
     }
   },
-  44961: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => rb,
-      e: () => mb,
-      i: () => fb
+  44910: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      h: () => zx,
+      l: () => fx
     });
-    var Yb = Qb(2184);
-    const Vb = 33177600,
-      Hb = 3e4;
-    let Sb = !1;
+    var Zx = gx(2176);
+    const Px = 33177600,
+      Ux = 3e4;
+    let bx = !1;
 
-    function rb(bb, Lb, Qb) {
-      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function Fx(xx, px, gx) {
+      let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: rb = 1,
-        type: fb = "image/png",
-        quality: mb
-      } = Yb;
-      return bb.zF() ? Sb ? Promise.reject(new Error("A screenshot is already being taken")) : (Sb = !0, new Promise(((Yb, Ab) => {
-        let Fb, wb = 2,
-          Xb = null;
-        const Gb = () => {
-          var Lb;
-          Sb = !1, null === (Lb = Xb) || void 0 === Lb || Lb(), clearTimeout(Fb);
+        scale: Fx = 1,
+        type: fx = "image/png",
+        quality: zx
+      } = Zx;
+      return xx.qs() ? bx ? Promise.reject(new Error("A screenshot is already being taken")) : (bx = !0, new Promise(((Zx, kx) => {
+        let sx, ax = 2,
+          wx = null;
+        const Nx = () => {
+          var px;
+          bx = !1, null === (px = wx) || void 0 === px || px(), clearTimeout(sx);
           try {
-            bb.restoreSize()
-          } catch (Qb) {
-            console.error("A screenshot couldn't size the canvas back", Qb)
+            xx.restoreSize()
+          } catch (gx) {
+            console.error("A screenshot couldn't size the canvas back", gx)
           }
         };
-        Fb = setTimeout((() => {
-          Gb(), Ab(new Error("No frame was drawn to capture"))
-        }), Hb);
+        sx = setTimeout((() => {
+          Nx(), kx(new Error("No frame was drawn to capture"))
+        }), Ux);
         try {
-          const Yb = function(bb, Lb, Qb) {
-            const Yb = Math.max(1, bb),
-              Hb = Math.max(1, Lb),
-              Sb = Math.min(1, Qb / Math.max(Yb, Hb), Math.sqrt(Vb / (Yb * Hb)));
+          const Zx = function(xx, px, gx) {
+            const Zx = Math.max(1, xx),
+              Ux = Math.max(1, px),
+              bx = Math.min(1, gx / Math.max(Zx, Ux), Math.sqrt(Px / (Zx * Ux)));
             return {
-              width: Math.max(1, Math.floor(Yb * Sb)),
-              height: Math.max(1, Math.floor(Hb * Sb))
+              width: Math.max(1, Math.floor(Zx * bx)),
+              height: Math.max(1, Math.floor(Ux * bx))
             }
-          }(Lb, Qb, bb.maxTextureSize);
-          bb.resize(Yb.width, Yb.height, rb * Yb.width / Math.max(1, Lb))
-        } catch (Tb) {
-          return Gb(), void Ab(Tb)
+          }(px, gx, xx.maxTextureSize);
+          xx.resize(Zx.width, Zx.height, Fx * Zx.width / Math.max(1, px))
+        } catch (lx) {
+          return Nx(), void kx(lx)
         }
-        Xb = bb.onFrameDrawn((() => {
-          if (wb--, wb > 0) return;
+        wx = xx.onFrameDrawn((() => {
+          if (ax--, ax > 0) return;
           const {
-            canvas: Lb
-          } = bb, Qb = {
-            width: Lb.width,
-            height: Lb.height
+            canvas: px
+          } = xx, gx = {
+            width: px.width,
+            height: px.height
           };
           try {
-            "toBlob" in Lb ? Lb.toBlob((bb => {
-              bb ? Yb({
-                blob: bb,
-                ...Qb
-              }) : Ab(new Error("The canvas gave no image"))
-            }), fb, mb) : Lb.convertToBlob({
-              type: fb,
-              quality: mb
-            }).then((bb => {
-              Yb({
-                blob: bb,
-                ...Qb
+            "toBlob" in px ? px.toBlob((xx => {
+              xx ? Zx({
+                blob: xx,
+                ...gx
+              }) : kx(new Error("The canvas gave no image"))
+            }), fx, zx) : px.convertToBlob({
+              type: fx,
+              quality: zx
+            }).then((xx => {
+              Zx({
+                blob: xx,
+                ...gx
               })
-            }), Ab)
-          } catch (Tb) {
-            Ab(Tb)
+            }), kx)
+          } catch (lx) {
+            kx(lx)
           } finally {
-            Gb()
+            Nx()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
 
-    function fb(bb) {
-      return bb.zF() ? new Promise(((Lb, Qb) => {
-        let Yb;
-        const Vb = bb.onFrameDrawn((() => {
-          Vb(), clearTimeout(Yb), createImageBitmap(bb.canvas).then(Lb, Qb)
+    function fx(xx) {
+      return xx.qs() ? new Promise(((px, gx) => {
+        let Zx;
+        const Px = xx.onFrameDrawn((() => {
+          Px(), clearTimeout(Zx), createImageBitmap(xx.canvas).then(px, gx)
         }));
-        Yb = setTimeout((() => {
-          Vb(), Qb(new Error("No frame was drawn to take"))
-        }), Hb)
+        Zx = setTimeout((() => {
+          Px(), gx(new Error("No frame was drawn to take"))
+        }), Ux)
       })) : Promise.reject(new Error("No game is drawing"))
     }
-    async function mb(bb, Lb, Qb) {
+    async function zx(xx, px, gx) {
       try {
-        const Vb = await rb(bb, Lb, Qb);
-        (0, Yb.b)(Vb.blob, `bloxd-screenshot-${Vb.width}x${Vb.height}-${Date.now()}.png`)
-      } catch (Vb) {
-        console.error("Error taking screenshot:", Vb)
+        const Px = await Fx(xx, px, gx);
+        (0, Zx.d)(Px.blob, `bloxd-screenshot-${Px.width}x${Px.height}-${Date.now()}.png`)
+      } catch (Px) {
+        console.error("Error taking screenshot:", Px)
       }
     }
   },
-  41008: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => mb,
-      f: () => rb,
-      j: () => Sb
+  41069: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => zx,
+      c: () => Fx,
+      d: () => bx
     });
-    var Yb = Qb(40999),
-      Vb = Qb(41013);
-    let Hb = 0;
+    var Zx = gx(41060),
+      Px = gx(41076);
+    let Ux = 0;
 
-    function Sb(bb, Lb) {
-      const Qb = bb;
-      Qb._noaFaceGroups = null !== Lb && void 0 !== Lb ? Lb : null, Qb._noaFaceEpoch = -1, Qb._noaFaceMask = -1, Qb._noaFaceCount = -1, Qb._noaFaceMaterial = null;
-      const Yb = bb.bC;
-      Yb && 1 === Yb.length && (Yb[0].indexStart = 0, Yb[0].indexCount = bb.getTotalIndices())
+    function bx(xx, px) {
+      const gx = xx;
+      gx._noaFaceGroups = null !== px && void 0 !== px ? px : null, gx._noaFaceEpoch = -1, gx._noaFaceMask = -1, gx._noaFaceCount = -1, gx._noaFaceMaterial = null;
+      const Zx = xx.iH;
+      Zx && 1 === Zx.length && (Zx[0].indexStart = 0, Zx[0].indexCount = xx.getTotalIndices())
     }
 
-    function rb(bb, Lb) {
-      if (Lb) {
-        Hb++;
-        for (const Lb of bb) {
-          const bb = Lb._noaFaceGroups;
-          bb && Sb(Lb, bb)
+    function Fx(xx, px) {
+      if (px) {
+        Ux++;
+        for (const px of xx) {
+          const xx = px._noaFaceGroups;
+          xx && bx(px, xx)
         }
-      } else Hb = Math.max(0, Hb - 1)
+      } else Ux = Math.max(0, Ux - 1)
     }
 
-    function fb(bb, Lb, Qb) {
-      let Vb = -1,
-        Hb = 0;
-      for (let Sb = 0; Sb < Yb.g; Sb++) {
-        const Qb = bb[Sb],
-          rb = bb[Sb + 1];
-        rb > Qb && Lb & 1 << Yb.c[Sb] && (Vb < 0 && (Vb = Qb), Hb = rb)
+    function fx(xx, px, gx) {
+      let Px = -1,
+        Ux = 0;
+      for (let bx = 0; bx < Zx.f; bx++) {
+        const gx = xx[bx],
+          Fx = xx[bx + 1];
+        Fx > gx && px & 1 << Zx.d[bx] && (Px < 0 && (Px = gx), Ux = Fx)
       }
-      return Vb < 0 ? (Qb[0] = 0, Qb[1] = 0, 0) : (Qb[0] = Vb, Qb[1] = Hb - Vb, Hb - Vb)
+      return Px < 0 ? (gx[0] = 0, gx[1] = 0, 0) : (gx[0] = Px, gx[1] = Ux - Px, Ux - Px)
     }
-    class mb {
-      constructor(bb, Lb) {
-        this.aF = bb, this.engine = Lb, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class zx {
+      constructor(xx, px) {
+        this.Is = xx, this.engine = px, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(bb, Lb) {
-        if (!Lb) return;
-        const Qb = Lb.getProjectionMatrix().m,
-          Sb = 0 === Hb && 0 === Qb[15],
-          rb = Lb.globalPosition,
+      apply(xx, px) {
+        if (!px) return;
+        const gx = px.getProjectionMatrix().m,
+          bx = 0 === Ux && 0 === gx[15],
+          Fx = px.globalPosition,
           {
-            engine: mb
+            engine: zx
           } = this,
-          Ab = Sb ? (0, Vb.e)(Qb, mb.getRenderWidth(), mb.getRenderHeight()) : 0;
-        rb.x === this.eyeX && rb.y === this.eyeY && rb.z === this.eyeZ && Ab === this.focalPx && Sb === this.culling || (this.epoch++, this.eyeX = rb.x, this.eyeY = rb.y, this.eyeZ = rb.z, this.focalPx = Ab, this.culling = Sb);
+          kx = bx ? (0, Px.b)(gx, zx.getRenderWidth(), zx.getRenderHeight()) : 0;
+        Fx.x === this.eyeX && Fx.y === this.eyeY && Fx.z === this.eyeZ && kx === this.focalPx && bx === this.culling || (this.epoch++, this.eyeX = Fx.x, this.eyeY = Fx.y, this.eyeZ = Fx.z, this.focalPx = kx, this.culling = bx);
         const {
-          epoch: Fb,
-          range: wb
-        } = this, Xb = this.aF / 2, Gb = Xb * Math.sqrt(3), Tb = bb.data, kb = bb.length;
-        let ib = 0;
-        for (let Hb = 0; Hb < kb; Hb++) {
-          const bb = Tb[Hb],
-            Lb = bb._noaFaceGroups;
-          if (Lb && (bb._noaFaceEpoch !== Fb || bb._noaFaceMaterial !== bb.material)) {
-            bb._noaFaceEpoch = Fb, bb._noaFaceMaterial = bb.material;
-            const Qb = bb.bC,
-              Hb = Qb && 1 === Qb.length ? Qb[0] : null;
-            let mb = -1;
-            if (Sb && Hb && (0, Yb.x)(bb.material)) {
-              const Qb = bb.position,
-                Yb = rb.x - Qb.x,
-                Hb = rb.y - Qb.y,
-                Sb = rb.z - Qb.z,
-                fb = Yb - Xb,
-                Fb = Hb - Xb,
-                wb = Sb - Xb,
-                Tb = Math.sqrt(fb * fb + Fb * Fb + wb * wb) + Gb;
-              mb = (0, Vb.j)(Lb, Yb, Hb, Sb, (0, Vb.g)(Tb, Ab))
+          epoch: sx,
+          range: ax
+        } = this, wx = this.Is / 2, Nx = wx * Math.sqrt(3), lx = xx.data, Ix = xx.length;
+        let cx = 0;
+        for (let Ux = 0; Ux < Ix; Ux++) {
+          const xx = lx[Ux],
+            px = xx._noaFaceGroups;
+          if (px && (xx._noaFaceEpoch !== sx || xx._noaFaceMaterial !== xx.material)) {
+            xx._noaFaceEpoch = sx, xx._noaFaceMaterial = xx.material;
+            const gx = xx.iH,
+              Ux = gx && 1 === gx.length ? gx[0] : null;
+            let zx = -1;
+            if (bx && Ux && (0, Zx.s)(xx.material)) {
+              const gx = xx.position,
+                Zx = Fx.x - gx.x,
+                Ux = Fx.y - gx.y,
+                bx = Fx.z - gx.z,
+                fx = Zx - wx,
+                sx = Ux - wx,
+                ax = bx - wx,
+                lx = Math.sqrt(fx * fx + sx * sx + ax * ax) + Nx;
+              zx = (0, Px.m)(px, Zx, Ux, bx, (0, Px.f)(lx, kx))
             }
-            if (Hb && mb !== bb._noaFaceMask) {
-              bb._noaFaceMask = mb;
-              let Qb = 0,
-                Vb = Lb[Yb.g]; - 1 !== mb && (Vb = fb(Lb, mb, wb), Qb = wb[0]), bb._noaFaceCount = Vb, Hb.indexStart = 6 * Qb, Hb.indexCount = 6 * Vb, Hb.setBoundingInfo(bb.W9())
+            if (Ux && zx !== xx._noaFaceMask) {
+              xx._noaFaceMask = zx;
+              let gx = 0,
+                Px = px[Zx.f]; - 1 !== zx && (Px = fx(px, zx, ax), gx = ax[0]), xx._noaFaceCount = Px, Ux.indexStart = 6 * gx, Ux.indexCount = 6 * Px, Ux.setBoundingInfo(xx.Wm())
             }
           }
-          Lb && 0 === bb._noaFaceCount || (Tb[ib++] = bb)
+          px && 0 === xx._noaFaceCount || (lx[cx++] = xx)
         }
-        bb.length = ib
+        xx.length = cx
       }
     }
   },
-  40994: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => fb,
-      i: () => rb
+  41047: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => fx,
+      h: () => Fx
     });
-    const Yb = new WeakSet;
-    let Vb = 0;
-    const Hb = new Set;
+    const Zx = new WeakSet;
+    let Px = 0;
+    const Ux = new Set;
 
-    function Sb(bb, Lb) {
-      bb._data = Lb
+    function bx(xx, px) {
+      xx._data = px
     }
 
-    function rb(bb) {
-      var Lb, Qb;
-      (null !== (Lb = null === (Qb = bb.getBuffer()) || void 0 === Qb ? void 0 : Qb.capacity) && void 0 !== Lb ? Lb : 0) > 0 && (Yb.add(bb), 0 === Vb ? Sb(bb, null) : Hb.add(bb))
+    function Fx(xx) {
+      var px, gx;
+      (null !== (px = null === (gx = xx.getBuffer()) || void 0 === gx ? void 0 : gx.capacity) && void 0 !== px ? px : 0) > 0 && (Zx.add(xx), 0 === Px ? bx(xx, null) : Ux.add(xx))
     }
 
-    function fb(bb) {
-      Vb++;
-      for (const Qb of function(bb) {
-          const Lb = new Set;
-          for (const Vb of bb) {
-            const bb = Vb.geometry;
-            for (const Vb of Object.values(null !== (Qb = null === bb || void 0 === bb ? void 0 : bb.getVertexBuffers()) && void 0 !== Qb ? Qb : {})) {
-              var Qb;
-              const bb = Vb.getWrapperBuffer();
-              Yb.has(bb) && Lb.add(bb)
+    function fx(xx) {
+      Px++;
+      for (const gx of function(xx) {
+          const px = new Set;
+          for (const Px of xx) {
+            const xx = Px.geometry;
+            for (const Px of Object.values(null !== (gx = null === xx || void 0 === xx ? void 0 : xx.getVertexBuffers()) && void 0 !== gx ? gx : {})) {
+              var gx;
+              const xx = Px.getWrapperBuffer();
+              Zx.has(xx) && px.add(xx)
             }
           }
-          return Lb
-        }(bb)) Qb.getData() || mb(Qb), Hb.add(Qb);
-      let Lb = !0;
+          return px
+        }(xx)) gx.getData() || zx(gx), Ux.add(gx);
+      let px = !0;
       return () => {
-        if (Lb && (Lb = !1, Vb--, 0 === Vb)) {
-          for (const bb of Hb) Sb(bb, null);
-          Hb.clear()
+        if (px && (px = !1, Px--, 0 === Px)) {
+          for (const xx of Ux) bx(xx, null);
+          Ux.clear()
         }
       }
     }
 
-    function mb(bb) {
-      const Lb = bb.getBuffer();
-      if (!Lb || !(Lb.capacity > 0)) return;
-      const Qb = bb._engine,
-        Yb = new Uint8Array(Lb.capacity);
-      Qb.bindArrayBuffer(Lb), Qb._gl.getBufferSubData(Qb._gl.ARRAY_BUFFER, 0, Yb), Qb._resetVertexBufferBinding(), Sb(bb, Yb)
+    function zx(xx) {
+      const px = xx.getBuffer();
+      if (!px || !(px.capacity > 0)) return;
+      const gx = xx._engine,
+        Zx = new Uint8Array(px.capacity);
+      gx.bindArrayBuffer(px), gx._gl.getBufferSubData(gx._gl.ARRAY_BUFFER, 0, Zx), gx._resetVertexBufferBinding(), bx(xx, Zx)
     }
   },
-  40999: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      g: () => Hb,
-      j: () => fb,
-      m: () => Yb,
-      q: () => rb,
-      u: () => Vb,
-      x: () => mb
+  41060: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => bx,
+      f: () => Ux,
+      h: () => fx,
+      l: () => Zx,
+      n: () => Fx,
+      o: () => Px,
+      s: () => zx
     });
-    const Yb = 6,
-      Vb = [0, 2, 4, 1, 3, 5, 0, 2],
-      Hb = 6,
-      Sb = [1, 0, 3, 2, 5, 4];
-    for (let Ab = Hb; Ab < Vb.length; Ab++)
-      if (Vb[Ab] !== Vb[Ab - Hb]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const rb = Vb.length + 1,
-      fb = (() => {
-        const bb = [];
-        for (let Lb = 0; Lb < Hb; Lb++) bb[Vb[Lb]] = Lb;
-        return bb
+    const Zx = 6,
+      Px = [0, 2, 4, 1, 3, 5, 0, 2],
+      Ux = 6,
+      bx = [1, 0, 3, 2, 5, 4];
+    for (let kx = Ux; kx < Px.length; kx++)
+      if (Px[kx] !== Px[kx - Ux]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const Fx = Px.length + 1,
+      fx = (() => {
+        const xx = [];
+        for (let px = 0; px < Ux; px++) xx[Px[px]] = px;
+        return xx
       })();
 
-    function mb(bb) {
-      return !!bb && bb.backFaceCulling && (0 === bb.transparencyMode || 1 === bb.transparencyMode)
+    function zx(xx) {
+      return !!xx && xx.backFaceCulling && (0 === xx.transparencyMode || 1 === xx.transparencyMode)
     }
   },
-  41013: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => rb,
-      g: () => fb,
-      i: () => Ab,
-      j: () => mb,
-      m: () => Gb
+  41076: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Fx,
+      f: () => fx,
+      i: () => kx,
+      m: () => zx,
+      p: () => Nx
     });
-    var Yb = Qb(40999);
-    const Vb = 1 / 16,
-      Hb = 1 / 64,
-      Sb = 2048;
-    Yb.m;
+    var Zx = gx(41060);
+    const Px = 1 / 16,
+      Ux = 1 / 64,
+      bx = 2048;
+    Zx.l;
 
-    function rb(bb, Lb, Qb) {
-      return Math.min(Math.abs(bb[0] * Lb), Math.abs(bb[5] * Qb)) / 2
+    function Fx(xx, px, gx) {
+      return Math.min(Math.abs(xx[0] * px), Math.abs(xx[5] * gx)) / 2
     }
 
-    function fb(bb, Lb) {
-      return Vb + Hb * bb * bb / Lb
+    function fx(xx, px) {
+      return Px + Ux * xx * xx / px
     }
 
-    function mb(bb, Lb, Qb, Vb, Hb) {
-      const Sb = Yb.q;
-      return Ab(bb[Sb], bb[Sb + 1], bb[Sb + 2], bb[Sb + 3], bb[Sb + 4], bb[Sb + 5], Lb, Qb, Vb, Hb)
+    function zx(xx, px, gx, Px, Ux) {
+      const bx = Zx.n;
+      return kx(xx[bx], xx[bx + 1], xx[bx + 2], xx[bx + 3], xx[bx + 4], xx[bx + 5], px, gx, Px, Ux)
     }
 
-    function Ab(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb) {
-      return (Sb <= bb - mb ? 0 : 1) | (Sb >= Lb + mb ? 0 : 2) | (rb <= Qb - mb ? 0 : 4) | (rb >= Yb + mb ? 0 : 8) | (fb <= Vb - mb ? 0 : 16) | (fb >= Hb + mb ? 0 : 32)
+    function kx(xx, px, gx, Zx, Px, Ux, bx, Fx, fx, zx) {
+      return (bx <= xx - zx ? 0 : 1) | (bx >= px + zx ? 0 : 2) | (Fx <= gx - zx ? 0 : 4) | (Fx >= Zx + zx ? 0 : 8) | (fx <= Px - zx ? 0 : 16) | (fx >= Ux + zx ? 0 : 32)
     }
-    const Fb = (() => {
-        const bb = [];
-        for (let Lb = 0; Lb < Yb.u.length; Lb++) {
-          let Qb = 0;
-          for (let Vb = Lb + 1; Vb <= Yb.u.length; Vb++) {
-            const Hb = 1 << Yb.u[Vb - 1];
-            if (Qb & Hb) break;
-            Qb |= Hb, bb.push({
-              start: Lb,
-              end: Vb,
-              IQ: Qb
+    const sx = (() => {
+        const xx = [];
+        for (let px = 0; px < Zx.o.length; px++) {
+          let gx = 0;
+          for (let Px = px + 1; Px <= Zx.o.length; Px++) {
+            const Ux = 1 << Zx.o[Px - 1];
+            if (gx & Ux) break;
+            gx |= Ux, xx.push({
+              start: px,
+              end: Px,
+              Gg: gx
             })
           }
         }
-        return bb
+        return xx
       })(),
-      wb = [];
+      ax = [];
 
-    function Xb(bb, Lb) {
-      const Qb = Yb.j[Lb];
-      return bb[Qb + 1] - bb[Qb]
+    function wx(xx, px) {
+      const gx = Zx.h[px];
+      return xx[gx + 1] - xx[gx]
     }
 
-    function Gb(bb, Lb, Qb) {
-      let Vb = 0;
-      for (let Sb = 0; Sb < Yb.m; Sb++) Xb(bb, Sb) > 0 && (Vb |= 1 << Sb);
-      if (0 === (Lb &= Vb)) return 0;
-      if (Lb === Vb) return Qb[0] = 0, Qb[1] = bb[Yb.g], 1;
-      let Hb = null,
-        rb = 1 / 0;
-      for (const mb of function(bb) {
-          let Lb = wb[bb];
-          if (Lb) return Lb;
-          const Qb = new Map,
-            Yb = (bb, Lb) => {
-              const Yb = 4 * bb + Lb.length / 2;
-              Qb.has(Yb) || Qb.set(Yb, {
-                IQ: bb,
-                windows: Lb
+    function Nx(xx, px, gx) {
+      let Px = 0;
+      for (let bx = 0; bx < Zx.l; bx++) wx(xx, bx) > 0 && (Px |= 1 << bx);
+      if (0 === (px &= Px)) return 0;
+      if (px === Px) return gx[0] = 0, gx[1] = xx[Zx.f], 1;
+      let Ux = null,
+        Fx = 1 / 0;
+      for (const zx of function(xx) {
+          let px = ax[xx];
+          if (px) return px;
+          const gx = new Map,
+            Zx = (xx, px) => {
+              const Zx = 4 * xx + px.length / 2;
+              gx.has(Zx) || gx.set(Zx, {
+                Gg: xx,
+                windows: px
               })
             };
-          for (const Hb of Fb)
-            if ((Hb.IQ & bb) === bb && Yb(Hb.IQ, [Hb.start, Hb.end]), 0 !== (Hb.IQ & bb))
-              for (const Lb of Fb) Lb.start < Hb.end || 0 !== (Hb.IQ & Lb.IQ) || 0 === (Lb.IQ & bb) || ((Hb.IQ | Lb.IQ) & bb) !== bb || Yb(Hb.IQ | Lb.IQ, [Hb.start, Hb.end, Lb.start, Lb.end]);
-          const Vb = [...Qb.values()];
-          return Lb = Vb.filter((bb => !Vb.some((Lb => Lb !== bb && (Lb.IQ & bb.IQ) === Lb.IQ && Lb.windows.length <= bb.windows.length)))), wb[bb] = Lb, Lb
-        }(Lb)) {
-        let Qb = (mb.windows.length / 2 - 1) * Sb;
-        const fb = mb.IQ & ~Lb & Vb;
-        for (let Lb = 0; Lb < Yb.m; Lb++) fb & 1 << Lb && (Qb += Xb(bb, Lb));
-        Qb < rb && (Hb = mb, rb = Qb)
+          for (const Ux of sx)
+            if ((Ux.Gg & xx) === xx && Zx(Ux.Gg, [Ux.start, Ux.end]), 0 !== (Ux.Gg & xx))
+              for (const px of sx) px.start < Ux.end || 0 !== (Ux.Gg & px.Gg) || 0 === (px.Gg & xx) || ((Ux.Gg | px.Gg) & xx) !== xx || Zx(Ux.Gg | px.Gg, [Ux.start, Ux.end, px.start, px.end]);
+          const Px = [...gx.values()];
+          return px = Px.filter((xx => !Px.some((px => px !== xx && (px.Gg & xx.Gg) === px.Gg && px.windows.length <= xx.windows.length)))), ax[xx] = px, px
+        }(px)) {
+        let gx = (zx.windows.length / 2 - 1) * bx;
+        const fx = zx.Gg & ~px & Px;
+        for (let px = 0; px < Zx.l; px++) fx & 1 << px && (gx += wx(xx, px));
+        gx < Fx && (Ux = zx, Fx = gx)
       }
-      const fb = Hb.windows;
-      for (let Yb = 0; Yb < fb.length; Yb += 2) {
-        const Lb = bb[fb[Yb]];
-        Qb[Yb] = Lb, Qb[Yb + 1] = bb[fb[Yb + 1]] - Lb
+      const fx = Ux.windows;
+      for (let Zx = 0; Zx < fx.length; Zx += 2) {
+        const px = xx[fx[Zx]];
+        gx[Zx] = px, gx[Zx + 1] = xx[fx[Zx + 1]] - px
       }
-      return fb.length / 2
+      return fx.length / 2
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

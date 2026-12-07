@@ -1,51 +1,51 @@
 export const id = 284;
 export const ids = [284];
 export const modules = {
-  39736: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      showInterestPopup: () => fb
+  39768: (xx, px, gx) => {
+    gx.d(px, {
+      showInterestPopup: () => fx
     });
-    Qb(6226);
-    var Yb = Qb(73),
-      Vb = Qb(1694),
-      Hb = Qb(6232),
-      Sb = Qb(5805),
-      rb = Qb(1569);
+    gx(6218);
+    var Zx = gx(74),
+      Px = gx(1648),
+      Ux = gx(6223),
+      bx = gx(5817),
+      Fx = gx(1526);
 
-    function fb() {
-      const bb = {
+    function fx() {
+      const xx = {
         saved: !1
       };
-      return Vb.NotificationProvider.showCustomPopup({
-        body: Lb => (0, rb.jsx)(mb, {
-          onSave: Qb => {
-            bb.saved = !0, (0, Sb.n)(Qb), Lb()
+      return Px.NotificationProvider.showCustomPopup({
+        body: px => (0, Fx.jsx)(zx, {
+          onSave: gx => {
+            xx.saved = !0, (0, bx.p)(gx), px()
           },
-          onSkip: Lb
+          onSkip: px
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          bb.saved || (0, Sb.q)("popup")
+          xx.saved || (0, bx.r)("popup")
         }
       })
     }
 
-    function mb(bb) {
+    function zx(xx) {
       let {
-        onSave: Lb,
-        onSkip: Qb
-      } = bb;
-      return (0, Yb.useEffect)((() => {
-        (0, Sb.j)()
-      }), []), (0, rb.jsx)(Hb.d, {
-        onSave: Lb,
-        onSkip: Qb,
+        onSave: px,
+        onSkip: gx
+      } = xx;
+      return (0, Zx.useEffect)((() => {
+        (0, bx.l)()
+      }), []), (0, Fx.jsx)(Ux.d, {
+        onSave: px,
+        onSkip: gx,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

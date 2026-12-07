@@ -1,286 +1,244 @@
 export const id = 246;
 export const ids = [246];
 export const modules = {
-  43098: (bb, Lb, Qb) => {
-    var Yb = {
-      "./breach-zero-uncaught.webp": 43103,
-      "./breach-zero.webp": 43106,
-      "./brood-father-uncaught.webp": 43115,
-      "./brood-father.webp": 43122,
-      "./carousel-uncaught.webp": 43125,
-      "./carousel.webp": 43128,
-      "./deadlock-uncaught.webp": 43133,
-      "./deadlock.webp": 43138,
-      "./doom-warlord-uncaught.webp": 43146,
-      "./doom-warlord.webp": 43153,
-      "./frost-revenant-uncaught.webp": 43160,
-      "./frost-revenant.webp": 43162,
-      "./hollow-choir-uncaught.webp": 43169,
-      "./hollow-choir.webp": 43176,
-      "./magma-warden-uncaught.webp": 43185,
-      "./magma-warden.webp": 43188,
-      "./patient-zero-uncaught.webp": 43194,
-      "./patient-zero.webp": 43196,
-      "./siege-engine-uncaught.webp": 43202,
-      "./siege-engine.webp": 43205,
-      "./warp-stalker-uncaught.webp": 43212,
-      "./warp-stalker.webp": 43219
-    };
-
-    function Vb(bb) {
-      var Lb = Hb(bb);
-      return Qb(Lb)
-    }
-
-    function Hb(bb) {
-      if (!Qb.o(Yb, bb)) {
-        var Lb = new Error("Cannot find module '" + bb + "'");
-        throw Lb.code = "MODULE_NOT_FOUND", Lb
-      }
-      return Yb[bb]
-    }
-    Vb.keys = function() {
-      return Object.keys(Yb)
-    }, Vb.resolve = Hb, bb.exports = Vb, Vb.id = 43098
-  },
-  36852: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Sb
+  36970: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => bx
     });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(1569);
+    var Zx = gx(1352),
+      Px = gx.n(Zx),
+      Ux = gx(1526);
 
-    function Sb(bb) {
+    function bx(xx) {
       let {
-        owned: Lb,
-        total: Qb
-      } = bb;
-      return Qb <= 1 ? null : (0, Hb.jsx)("span", {
+        owned: px,
+        total: gx
+      } = xx;
+      return gx <= 1 ? null : (0, Ux.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: Qb
-        }, ((bb, Qb) => (0, Hb.jsx)("span", {
-          className: Vb()("TierPip", {
-            Filled: Qb < Lb
+          length: gx
+        }, ((xx, gx) => (0, Ux.jsx)("span", {
+          className: Px()("TierPip", {
+            Filled: gx < px
           })
-        }, Qb)))
+        }, gx)))
       })
     }
   },
-  43096: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => AQ
+  43152: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      default: () => sg
     });
-    var Yb = Qb(73);
-    var Vb = Qb(23),
-      Hb = Qb(2551),
-      Sb = Qb(30),
-      rb = Qb(3852),
-      fb = Qb(1385),
-      mb = Qb.n(fb),
-      Ab = Qb(1804),
-      Fb = Qb(1477),
-      wb = Qb(6106),
-      Xb = Qb(1830),
-      Gb = Qb(1811),
-      Tb = Qb(2556),
-      kb = Qb(1710),
-      ib = Qb(2367),
-      ab = Qb(2476),
-      lb = Qb(134);
-    const Nb = Qb(43098),
-      sb = Object.fromEntries(Nb.keys().map((bb => [bb.replace(/^\.\/(.*)\.webp$/, "$1"), Nb(bb)]))),
-      xb = new Set;
+    var Zx = gx(74);
+    var Px = gx(24),
+      Ux = gx(2547),
+      bx = gx(32),
+      Fx = gx(3903),
+      fx = gx(1352),
+      zx = gx.n(fx),
+      kx = gx(1764),
+      sx = gx(1429),
+      ax = gx(6090),
+      wx = gx(1785),
+      Nx = gx(1770),
+      lx = gx(2556),
+      Ix = gx(1662),
+      cx = gx(2357),
+      vx = gx(2473),
+      dx = gx(142);
+    const Yx = gx(43161),
+      qx = Object.fromEntries(Yx.keys().map((xx => [xx.replace(/^\.\/(.*)\.webp$/, "$1"), Yx(xx)]))),
+      hx = new Set;
 
-    function zb(bb, Lb) {
-      const Qb = Lb ? bb : `${bb}-uncaught`,
-        Yb = (0, lb.b)(sb, Qb);
-      return void 0 !== Yb || xb.has(Qb) || (xb.add(Qb), console.warn(`Containment Breach has no mugshot ${Qb}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), Yb
+    function nx(xx, px) {
+      const gx = px ? xx : `${xx}-uncaught`,
+        Zx = (0, dx.d)(qx, gx);
+      return void 0 !== Zx || hx.has(gx) || (hx.add(gx), console.warn(`Containment Breach has no mugshot ${gx}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), Zx
     }
-    var Pb = Qb(1569);
-    const gb = "containmentBreach",
-      Jb = "Gold Coin";
+    var ox = gx(1526);
+    const Lx = "containmentBreach",
+      Tx = "Gold Coin";
 
-    function eb(bb) {
+    function Cx(xx) {
       let {
-        open: Lb,
-        onDismiss: Qb,
-        title: Yb,
-        className: Vb,
-        decor: Hb,
-        headerExtra: Sb,
-        status: rb,
-        statusRefused: fb = !1,
-        children: Ab
-      } = bb;
-      const Fb = `${Vb}Title`;
-      return (0, Pb.jsx)(wb.d, {
-        show: Lb,
-        close: Qb,
+        open: px,
+        onDismiss: gx,
+        title: Zx,
+        className: Px,
+        decor: Ux,
+        headerExtra: bx,
+        status: Fx,
+        statusRefused: fx = !1,
+        children: kx
+      } = xx;
+      const sx = `${Px}Title`;
+      return (0, ox.jsx)(ax.b, {
+        show: px,
+        close: gx,
         togglePointerLock: !1,
         className: "ContainmentBoardOverlay",
-        children: (0, Pb.jsxs)("section", {
-          className: mb()("ContainmentBoardPanel", Vb),
+        children: (0, ox.jsxs)("section", {
+          className: zx()("ContainmentBoardPanel", Px),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": Fb,
-          children: [Hb && (0, Pb.jsx)("div", {
+          "aria-labelledby": sx,
+          children: [Ux && (0, ox.jsx)("div", {
             className: "BoardDecor",
             "aria-hidden": "true",
-            children: Hb
-          }), (0, Pb.jsxs)("header", {
+            children: Ux
+          }), (0, ox.jsxs)("header", {
             className: "BoardHeader",
-            children: [(0, Pb.jsx)("h2", {
-              id: Fb,
+            children: [(0, ox.jsx)("h2", {
+              id: sx,
               className: "VisuallyHidden",
-              children: Yb
-            }), Sb, (0, Pb.jsx)(Gb.j, {
-              onClick: Qb
+              children: Zx
+            }), bx, (0, ox.jsx)(Nx.m, {
+              onClick: gx
             })]
-          }), (0, Pb.jsx)("div", {
+          }), (0, ox.jsx)("div", {
             className: "BoardBody",
-            children: Ab
-          }), void 0 !== rb && (0, Pb.jsx)("footer", {
-            className: mb()("BoardStatus", {
-              Refused: fb
+            children: kx
+          }), void 0 !== Fx && (0, ox.jsx)("footer", {
+            className: zx()("BoardStatus", {
+              Refused: fx
             }),
-            children: rb
+            children: Fx
           })]
         })
       })
     }
 
-    function Kb(bb) {
+    function Hx(xx) {
       let {
-        itemName: Lb
-      } = bb;
-      return (0, Pb.jsx)(Tb.c, {
-        itemName: Lb,
+        itemName: px
+      } = xx;
+      return (0, ox.jsx)(lx.d, {
+        itemName: px,
         amount: 0
       })
     }
 
-    function pb(bb) {
+    function Bx(xx) {
       let {
-        anomalyId: Lb,
-        caught: Qb
-      } = bb;
-      const Vb = (0, Yb.useRef)(null);
-      return (0, Xb.e)(Vb, !Qb), (0, Pb.jsx)("span", {
-        ref: Vb,
-        className: mb()("BoardMugshot", {
-          Uncaught: !Qb
+        anomalyId: px,
+        caught: gx
+      } = xx;
+      const Px = (0, Zx.useRef)(null);
+      return (0, wx.d)(Px, !gx), (0, ox.jsx)("span", {
+        ref: Px,
+        className: zx()("BoardMugshot", {
+          Uncaught: !gx
         }),
-        children: (0, Pb.jsx)("img", {
-          src: zb(Lb, Qb),
+        children: (0, ox.jsx)("img", {
+          src: nx(px, gx),
           alt: "",
           draggable: !1
         })
       })
     }
 
-    function Mb(bb) {
+    function ex(xx) {
       let {
-        itemName: Lb,
-        amount: Qb,
-        zA: Yb,
-        inTile: Vb = !1
-      } = bb;
-      return (0, Pb.jsx)(kb.d, {
+        itemName: px,
+        amount: gx,
+        vk: Zx,
+        inTile: Px = !1
+      } = xx;
+      return (0, ox.jsx)(Ix.h, {
         delayShow: 200,
-        hoverOnly: Vb,
+        hoverOnly: Px,
         placement: "top",
         tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, Pb.jsx)(jb, {
-          itemName: Lb,
-          amount: Qb,
-          zA: Yb
+        tooltipInner: (0, ox.jsx)(yx, {
+          itemName: px,
+          amount: gx,
+          vk: Zx
         }),
-        children: (0, Pb.jsxs)("span", {
-          className: mb()("BoardChip", {
-            Short: void 0 !== Yb && Yb < Qb
+        children: (0, ox.jsxs)("span", {
+          className: zx()("BoardChip", {
+            Short: void 0 !== Zx && Zx < gx
           }),
-          children: [(0, Pb.jsx)("span", {
+          children: [(0, ox.jsx)("span", {
             className: "BoardChipIcon",
-            children: (0, Pb.jsx)(Kb, {
-              itemName: Lb
+            children: (0, ox.jsx)(Hx, {
+              itemName: px
             })
-          }), Qb.toLocaleString()]
+          }), gx.toLocaleString()]
         })
       })
     }
-    const ob = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+    const Xx = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
 
-    function jb(bb) {
-      var Lb;
+    function yx(xx) {
+      var px;
       let {
-        itemName: Qb,
-        amount: Yb,
-        zA: Vb
-      } = bb;
+        itemName: gx,
+        amount: Zx,
+        vk: Px
+      } = xx;
       const {
-        t: Hb
-      } = (0, Fb.F)(), Sb = (0, ab.f)("itemInfo", (bb => bb[Qb])), {
-        lore: rb,
-        droppedBy: fb
-      } = function(bb) {
-        if ("string" !== typeof bb) return {
-          lore: bb,
+        t: Ux
+      } = (0, sx.D)(), bx = (0, vx.f)("itemInfo", (xx => xx[gx])), {
+        lore: Fx,
+        droppedBy: fx
+      } = function(xx) {
+        if ("string" !== typeof xx) return {
+          lore: xx,
           droppedBy: null
         };
-        const Lb = ob.exec(bb);
-        return null === Lb ? {
-          lore: bb,
+        const px = Xx.exec(xx);
+        return null === px ? {
+          lore: xx,
           droppedBy: null
         } : {
-          lore: "" === Lb[1] ? void 0 : Lb[1],
-          droppedBy: Lb[2]
+          lore: "" === px[1] ? void 0 : px[1],
+          droppedBy: px[2]
         }
-      }(null === Sb || void 0 === Sb ? void 0 : Sb.description);
-      return (0, Pb.jsxs)("div", {
+      }(null === bx || void 0 === bx ? void 0 : bx.description);
+      return (0, ox.jsxs)("div", {
         className: "BoardChipTooltip",
-        children: [(0, Pb.jsxs)("div", {
+        children: [(0, ox.jsxs)("div", {
           className: "BoardChipTooltipHeader",
-          children: [(0, Pb.jsx)("span", {
+          children: [(0, ox.jsx)("span", {
             className: "BoardChipTooltipIcon",
-            children: (0, Pb.jsx)(Kb, {
-              itemName: Qb
+            children: (0, ox.jsx)(Hx, {
+              itemName: gx
             })
-          }), (0, Pb.jsx)(ib.d, {
-            text: null !== (Lb = null === Sb || void 0 === Sb ? void 0 : Sb.displayName) && void 0 !== Lb ? Lb : Qb,
+          }), (0, ox.jsx)(cx.e, {
+            text: null !== (px = null === bx || void 0 === bx ? void 0 : bx.displayName) && void 0 !== px ? px : gx,
             className: "BoardChipTooltipName"
           })]
-        }), (void 0 !== rb || null !== fb) && (0, Pb.jsxs)("div", {
+        }), (void 0 !== Fx || null !== fx) && (0, ox.jsxs)("div", {
           className: "BoardChipTooltipBody",
-          children: [void 0 !== rb && (0, Pb.jsx)(ib.d, {
-            text: rb,
+          children: [void 0 !== Fx && (0, ox.jsx)(cx.e, {
+            text: Fx,
             className: "BoardChipTooltipDescription"
-          }), null !== fb && (0, Pb.jsxs)("span", {
+          }), null !== fx && (0, ox.jsxs)("span", {
             className: "BoardChipTooltipSource",
-            children: [(0, Pb.jsx)("span", {
+            children: [(0, ox.jsx)("span", {
               className: "BoardChipTooltipLabel",
-              children: Hb(`${gb}:chipDroppedBy`)
-            }), fb]
+              children: Ux(`${Lx}:chipDroppedBy`)
+            }), fx]
           })]
-        }), void 0 !== Vb && (0, Pb.jsxs)("div", {
-          className: mb()("BoardChipTooltipHeld", {
-            Short: Vb < Yb
+        }), void 0 !== Px && (0, ox.jsxs)("div", {
+          className: zx()("BoardChipTooltipHeld", {
+            Short: Px < Zx
           }),
-          children: [(0, Pb.jsx)("span", {
+          children: [(0, ox.jsx)("span", {
             className: "BoardChipTooltipLabel",
-            children: Hb(`${gb}:chipYouHave`)
-          }), (0, Pb.jsxs)("span", {
+            children: Ux(`${Lx}:chipYouHave`)
+          }), (0, ox.jsxs)("span", {
             className: "BoardChipTooltipCount",
-            children: [(0, Pb.jsx)("span", {
+            children: [(0, ox.jsx)("span", {
               className: "BoardChipTooltipHeldAmount",
-              children: Vb.toLocaleString()
-            }), ` / ${Yb.toLocaleString()}`]
-          }), (0, Pb.jsx)("span", {
+              children: Px.toLocaleString()
+            }), ` / ${Zx.toLocaleString()}`]
+          }), (0, ox.jsx)("span", {
             className: "BoardChipTooltipMeter",
-            children: (0, Pb.jsx)("span", {
+            children: (0, ox.jsx)("span", {
               style: {
-                width: (Yb > 0 ? 100 * Math.min(1, Vb / Yb) : 100) + "%"
+                width: (Zx > 0 ? 100 * Math.min(1, Px / Zx) : 100) + "%"
               }
             })
           })]
@@ -288,81 +246,81 @@ export const modules = {
       })
     }
 
-    function Ib(bb) {
+    function Dx(xx) {
       let {
-        icon: Lb,
-        name: Qb,
-        selected: Yb,
-        locked: Vb,
-        className: Hb,
-        buttonRef: Sb,
-        onSelect: rb,
-        children: fb
-      } = bb;
-      return (0, Pb.jsxs)("button", {
-        ref: Sb,
+        icon: px,
+        name: gx,
+        selected: Zx,
+        locked: Px,
+        className: Ux,
+        buttonRef: bx,
+        onSelect: Fx,
+        children: fx
+      } = xx;
+      return (0, ox.jsxs)("button", {
+        ref: bx,
         type: "button",
-        className: mb()("BoardTile", Hb, {
-          Selected: Yb,
-          Locked: Vb
+        className: zx()("BoardTile", Ux, {
+          Selected: Zx,
+          Locked: Px
         }),
-        onClick: rb,
-        children: [(0, Pb.jsx)("span", {
+        onClick: Fx,
+        children: [(0, ox.jsx)("span", {
           className: "BoardTileIcon",
-          children: Lb
-        }), (0, Pb.jsx)("span", {
+          children: px
+        }), (0, ox.jsx)("span", {
           className: "BoardTileName",
-          children: Qb
-        }), fb]
+          children: gx
+        }), fx]
       })
     }
 
-    function Eb(bb) {
+    function Jx(xx) {
       let {
-        icon: Lb,
-        name: Qb,
-        children: Yb
-      } = bb;
-      return (0, Pb.jsxs)("header", {
+        icon: px,
+        name: gx,
+        children: Zx
+      } = xx;
+      return (0, ox.jsxs)("header", {
         className: "BoardDetailHeader",
-        children: [(0, Pb.jsx)("span", {
+        children: [(0, ox.jsx)("span", {
           className: "BoardDetailIcon",
-          children: Lb
-        }), (0, Pb.jsxs)("div", {
+          children: px
+        }), (0, ox.jsxs)("div", {
           className: "BoardDetailHeading",
-          children: [(0, Pb.jsx)("h3", {
-            children: Qb
-          }), (0, Pb.jsx)("span", {
+          children: [(0, ox.jsx)("h3", {
+            children: gx
+          }), (0, ox.jsx)("span", {
             className: "BoardDetailStatus",
-            children: Yb
+            children: Zx
           })]
         })]
       })
     }
 
-    function Ob(bb) {
+    function Qx(xx) {
       let {
-        coins: Lb,
-        children: Qb
-      } = bb;
-      return (0, Pb.jsxs)("div", {
+        coins: px,
+        children: gx
+      } = xx;
+      return (0, ox.jsxs)("div", {
         className: "BoardWallet",
-        children: [(0, Pb.jsx)(Mb, {
-          itemName: Jb,
-          amount: Lb
-        }), Qb]
+        children: [(0, ox.jsx)(ex, {
+          itemName: Tx,
+          amount: px
+        }), gx]
       })
     }
-    var Bb = Qb(42166);
-    const hb = "containmentCodexView";
-    class tb extends Bb.c {
+    var Kx = gx(42201);
+    const Wx = "containmentCodexView";
+    class tx extends Kx.d {
       constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = bb => {
-          this.selectedId = bb, this.emit()
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = xx => {
+          this.selectedId = xx, this.emit()
         }
       }
-      JF(bb) {
-        this.entries = bb.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
+      Ls(xx) {
+        this.entries = xx.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
       buildSnapshot() {
         return {
@@ -372,55 +330,55 @@ export const modules = {
         }
       }
     }
-    const Cb = {
-        codexAnyDifficulty: `${gb}:codexNeedsAny`,
-        codexNormalOnly: `${gb}:codexNeedsNormal`,
-        codexHardOnly: `${gb}:codexNeedsHard`
+    const Ox = {
+        codexAnyDifficulty: `${Lx}:codexNeedsAny`,
+        codexNormalOnly: `${Lx}:codexNeedsNormal`,
+        codexHardOnly: `${Lx}:codexNeedsHard`
       },
-      qb = {
+      Vx = {
         codexContained: "Contained",
         codexEncountered: "Sighted",
         codexUnidentified: "Unknown"
       },
-      ub = {
-        codexContained: `${gb}:codexContainedBadge`,
-        codexEncountered: `${gb}:codexEncounteredBadge`,
-        codexUnidentified: `${gb}:codexUnidentifiedBadge`
+      Mx = {
+        codexContained: `${Lx}:codexContainedBadge`,
+        codexEncountered: `${Lx}:codexEncounteredBadge`,
+        codexUnidentified: `${Lx}:codexUnidentifiedBadge`
       },
-      cb = ["94%", "81%", "88%", "46%", "72%"];
+      Gx = ["94%", "81%", "88%", "46%", "72%"];
 
-    function yb(bb) {
+    function Sx(xx) {
       let {
-        entry: Lb
-      } = bb;
+        entry: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Fb.F)();
-      return (0, Pb.jsx)("span", {
-        className: mb()("BoardBadge", qb[Lb.codexEntryState]),
-        children: Qb(ub[Lb.codexEntryState])
+        t: gx
+      } = (0, sx.D)();
+      return (0, ox.jsx)("span", {
+        className: zx()("BoardBadge", Vx[px.codexEntryState]),
+        children: gx(Mx[px.codexEntryState])
       })
     }
 
-    function Wb(bb) {
+    function ux(xx) {
       const {
-        t: Lb
-      } = (0, Fb.F)();
-      return "codexUnidentified" === bb.codexEntryState ? Lb(`${gb}:codexUnidentifiedName`) : bb.codexEntryName
+        t: px
+      } = (0, sx.D)();
+      return "codexUnidentified" === xx.codexEntryState ? px(`${Lx}:codexUnidentifiedName`) : xx.codexEntryName
     }
 
-    function Db(bb) {
+    function ix(xx) {
       let {
-        entry: Lb
-      } = bb;
-      return "codexUnidentified" === Lb.codexEntryState ? (0, Pb.jsx)(Kb, {
+        entry: px
+      } = xx;
+      return "codexUnidentified" === px.codexEntryState ? (0, ox.jsx)(Hx, {
         itemName: "Book"
-      }) : (0, Pb.jsxs)("span", {
+      }) : (0, ox.jsxs)("span", {
         className: "CodexPhoto",
-        children: [(0, Pb.jsx)(pb, {
-          anomalyId: Lb.codexEntryId,
-          caught: "codexContained" === Lb.codexEntryState
-        }), (0, Pb.jsx)("img", {
+        children: [(0, ox.jsx)(Bx, {
+          anomalyId: px.codexEntryId,
+          caught: "codexContained" === px.codexEntryState
+        }), (0, ox.jsx)("img", {
           className: "CodexPaperclip",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
           alt: "",
@@ -429,27 +387,27 @@ export const modules = {
       })
     }
 
-    function Ub(bb) {
+    function rx(xx) {
       let {
-        entry: Lb,
-        selected: Qb,
-        onSelect: Yb
-      } = bb;
-      const Vb = "codexUnidentified" === Lb.codexEntryState;
-      return (0, Pb.jsxs)(Ib, {
-        icon: (0, Pb.jsx)(Db, {
-          entry: Lb
+        entry: px,
+        selected: gx,
+        onSelect: Zx
+      } = xx;
+      const Px = "codexUnidentified" === px.codexEntryState;
+      return (0, ox.jsxs)(Dx, {
+        icon: (0, ox.jsx)(ix, {
+          entry: px
         }),
-        name: Wb(Lb),
-        selected: Qb,
-        locked: Vb,
-        className: mb()("CodexFolder", qb[Lb.codexEntryState]),
+        name: ux(px),
+        selected: gx,
+        locked: Px,
+        className: zx()("CodexFolder", Vx[px.codexEntryState]),
         onSelect: () => {
-          Yb(Lb.codexEntryId)
+          Zx(px.codexEntryId)
         },
-        children: [!Vb && (0, Pb.jsx)(yb, {
-          entry: Lb
-        }), Vb && (0, Pb.jsx)("img", {
+        children: [!Px && (0, ox.jsx)(Sx, {
+          entry: px
+        }), Px && (0, ox.jsx)("img", {
           className: "CodexSeal",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
           alt: "",
@@ -458,179 +416,179 @@ export const modules = {
       })
     }
 
-    function Zb(bb) {
+    function mx(xx) {
       let {
-        count: Lb
-      } = bb;
-      const Qb = [];
-      for (let Yb = Math.min(Lb, 25); Yb > 0; Yb -= 5) Qb.push(Math.min(Yb, 5));
-      return (0, Pb.jsx)("span", {
+        count: px
+      } = xx;
+      const gx = [];
+      for (let Zx = Math.min(px, 25); Zx > 0; Zx -= 5) gx.push(Math.min(Zx, 5));
+      return (0, ox.jsx)("span", {
         className: "CodexTallyMarks",
         "aria-hidden": "true",
-        children: Qb.map(((bb, Lb) => (0, Pb.jsx)("span", {
-          className: mb()("CodexTallyGroup", {
-            Gate: 5 === bb
+        children: gx.map(((xx, px) => (0, ox.jsx)("span", {
+          className: zx()("CodexTallyGroup", {
+            Gate: 5 === xx
           }),
           children: Array.from({
-            length: Math.min(bb, 4)
-          }, ((bb, Lb) => (0, Pb.jsx)("span", {
+            length: Math.min(xx, 4)
+          }, ((xx, px) => (0, ox.jsx)("span", {
             className: "CodexTallyMark"
-          }, Lb)))
-        }, Lb)))
+          }, px)))
+        }, px)))
       })
     }
 
-    function nb(bb) {
+    function Ex(xx) {
       let {
-        contained: Lb,
-        total: Qb
-      } = bb;
+        contained: px,
+        total: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)();
-      return (0, Pb.jsxs)("div", {
+        t: Zx
+      } = (0, sx.D)();
+      return (0, ox.jsxs)("div", {
         className: "CodexProgress",
-        children: [Yb(`${gb}:codexProgress`, {
-          contained: String(Lb),
-          total: String(Qb)
-        }), (0, Pb.jsx)("span", {
+        children: [Zx(`${Lx}:codexProgress`, {
+          contained: String(px),
+          total: String(gx)
+        }), (0, ox.jsx)("span", {
           className: "CodexProgressMeter",
-          children: (0, Pb.jsx)("span", {
+          children: (0, ox.jsx)("span", {
             style: {
-              width: Lb / Qb * 100 + "%"
+              width: px / gx * 100 + "%"
             }
           })
         })]
       })
     }
 
-    function vb(bb) {
+    function jx(xx) {
       let {
-        entry: Lb,
-        fileNumber: Qb
-      } = bb;
+        entry: px,
+        fileNumber: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = "codexContained" === Lb.codexEntryState;
-      return (0, Pb.jsx)("section", {
+        t: Zx
+      } = (0, sx.D)(), Px = "codexContained" === px.codexEntryState;
+      return (0, ox.jsx)("section", {
         className: "BoardDetail",
-        children: (0, Pb.jsxs)("article", {
-          className: mb()("CodexDossier", qb[Lb.codexEntryState]),
-          children: [(0, Pb.jsx)("span", {
+        children: (0, ox.jsxs)("article", {
+          className: zx()("CodexDossier", Vx[px.codexEntryState]),
+          children: [(0, ox.jsx)("span", {
             className: "CodexFileNumber",
-            children: Yb(`${gb}:codexFileNumber`, {
-              number: String(Qb).padStart(3, "0")
+            children: Zx(`${Lx}:codexFileNumber`, {
+              number: String(gx).padStart(3, "0")
             })
-          }), (0, Pb.jsx)(Eb, {
-            icon: (0, Pb.jsx)(Db, {
-              entry: Lb
+          }), (0, ox.jsx)(Jx, {
+            icon: (0, ox.jsx)(ix, {
+              entry: px
             }),
-            name: Wb(Lb),
-            children: (0, Pb.jsx)(yb, {
-              entry: Lb
+            name: ux(px),
+            children: (0, ox.jsx)(Sx, {
+              entry: px
             })
-          }), Vb && (0, Pb.jsxs)(Pb.Fragment, {
-            children: [(0, Pb.jsx)("p", {
+          }), Px && (0, ox.jsxs)(ox.Fragment, {
+            children: [(0, ox.jsx)("p", {
               className: "BoardDescription",
-              children: Lb.codexEntryLore
-            }), (0, Pb.jsxs)("p", {
+              children: px.codexEntryLore
+            }), (0, ox.jsxs)("p", {
               className: "CodexTally",
-              children: [Yb(`${gb}:codexContainments`, {
-                count: String(Lb.codexEntryContainedCount)
-              }), (0, Pb.jsx)(Zb, {
-                count: Lb.codexEntryContainedCount
+              children: [Zx(`${Lx}:codexContainments`, {
+                count: String(px.codexEntryContainedCount)
+              }), (0, ox.jsx)(mx, {
+                count: px.codexEntryContainedCount
               })]
-            }), (0, Pb.jsx)("span", {
+            }), (0, ox.jsx)("span", {
               className: "CodexClosedStamp",
               "aria-hidden": "true",
-              children: Yb(`${gb}:codexContainedBadge`)
+              children: Zx(`${Lx}:codexContainedBadge`)
             })]
-          }), !Vb && (0, Pb.jsxs)(Pb.Fragment, {
-            children: [(0, Pb.jsxs)("div", {
+          }), !Px && (0, ox.jsxs)(ox.Fragment, {
+            children: [(0, ox.jsxs)("div", {
               className: "CodexRedaction",
-              children: [cb.map((bb => (0, Pb.jsx)("span", {
+              children: [Gx.map((xx => (0, ox.jsx)("span", {
                 className: "CodexRedactedLine",
                 style: {
-                  width: bb
+                  width: xx
                 }
-              }, bb))), (0, Pb.jsx)("p", {
+              }, xx))), (0, ox.jsx)("p", {
                 className: "CodexRedacted",
-                children: Yb(`${gb}:codexRedacted`)
+                children: Zx(`${Lx}:codexRedacted`)
               })]
-            }), "" !== Lb.codexEntryHint && (0, Pb.jsxs)("aside", {
+            }), "" !== px.codexEntryHint && (0, ox.jsxs)("aside", {
               className: "CodexNote",
-              children: [(0, Pb.jsx)("h4", {
-                children: Yb(`${gb}:codexHintLabel`)
-              }), (0, Pb.jsx)("p", {
-                children: Lb.codexEntryHint
+              children: [(0, ox.jsx)("h4", {
+                children: Zx(`${Lx}:codexHintLabel`)
+              }), (0, ox.jsx)("p", {
+                children: px.codexEntryHint
               })]
-            }), (0, Pb.jsx)("p", {
+            }), (0, ox.jsx)("p", {
               className: "CodexClearance",
-              children: Yb(Cb[Lb.codexEntryDifficulty])
+              children: Zx(Ox[px.codexEntryDifficulty])
             })]
           })]
         })
       })
     }
 
-    function Rb(bb) {
+    function Rx(xx) {
       let {
-        controller: Lb
-      } = bb;
-      const Qb = (0, Ab.h)(hb, Lb.getSnapshot()),
+        controller: px
+      } = xx;
+      const gx = (0, kx.h)(Wx, px.getSnapshot()),
         {
-          t: Yb
-        } = (0, Fb.F)();
-      if (0 === Qb.entries.length) return null;
-      const Vb = Qb.entries.find((bb => bb.codexEntryId === Qb.selectedId)),
-        Hb = Qb.entries.filter((bb => "codexContained" === bb.codexEntryState)).length,
-        Sb = Qb.entries.map((bb => bb.codexEntryId)).sort().indexOf(Vb.codexEntryId) + 1;
-      return (0, Pb.jsxs)(eb, {
-        open: Qb.open,
-        onDismiss: Lb.dismiss,
-        title: Yb(`${gb}:codexTitle`),
+          t: Zx
+        } = (0, sx.D)();
+      if (0 === gx.entries.length) return null;
+      const Px = gx.entries.find((xx => xx.codexEntryId === gx.selectedId)),
+        Ux = gx.entries.filter((xx => "codexContained" === xx.codexEntryState)).length,
+        bx = gx.entries.map((xx => xx.codexEntryId)).sort().indexOf(Px.codexEntryId) + 1;
+      return (0, ox.jsxs)(Cx, {
+        open: gx.open,
+        onDismiss: px.dismiss,
+        title: Zx(`${Lx}:codexTitle`),
         className: "ContainmentCodexPanel",
-        headerExtra: (0, Pb.jsx)(nb, {
-          contained: Hb,
-          total: Qb.entries.length
+        headerExtra: (0, ox.jsx)(Ex, {
+          contained: Ux,
+          total: gx.entries.length
         }),
-        children: [(0, Pb.jsx)("div", {
+        children: [(0, ox.jsx)("div", {
           className: "BoardTiles",
-          children: Qb.entries.map((bb => (0, Pb.jsx)(Ub, {
-            entry: bb,
-            selected: bb === Vb,
-            onSelect: Lb.select
-          }, bb.codexEntryId)))
-        }), (0, Pb.jsx)(vb, {
-          entry: Vb,
-          fileNumber: Sb
+          children: gx.entries.map((xx => (0, ox.jsx)(rx, {
+            entry: xx,
+            selected: xx === Px,
+            onSelect: px.select
+          }, xx.codexEntryId)))
+        }), (0, ox.jsx)(jx, {
+          entry: Px,
+          fileNumber: bx
         })]
       })
     }
-    var db = Qb(445),
-      bL = Qb(36852);
-    class LL extends Bb.c {
-      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
-        super(bb, Lb, Qb), this.requests = Yb, this.toRequest = Vb, this.predict = Hb, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = bb => {
-          this.selectedId = bb, this.emit()
-        }, this.act = (bb, Lb) => {
-          if (!this.open || null === this.board || !this.requests.send(this.toRequest(bb, Lb), this.rollBack)) return;
-          const Qb = this.predict(this.board, bb, Lb);
-          null !== Qb && (this.board = Qb.board, this.notice = Qb.notice, this.emit())
+    var Ax = gx(488),
+      xp = gx(36970);
+    class pp extends Kx.d {
+      constructor(xx, px, gx, Zx, Px, Ux) {
+        super(xx, px, gx), this.requests = Zx, this.toRequest = Px, this.predict = Ux, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = xx => {
+          this.selectedId = xx, this.emit()
+        }, this.act = (xx, px) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(xx, px), this.rollBack)) return;
+          const gx = this.predict(this.board, xx, px);
+          null !== gx && (this.board = gx.board, this.notice = gx.notice, this.emit())
         }, this.rollBack = () => {
           this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribeRequests = Yb.subscribe((() => {
+        }, this.unsubscribeRequests = Zx.subscribe((() => {
           this.emit()
         }))
       }
-      JF(bb) {
-        const Lb = this.messageOpens(bb);
-        if (Lb && this.open) return this.board === this.confirmed && (this.board = bb), this.confirmed = bb, void this.emit();
-        this.board = bb, this.confirmed = bb;
-        const Qb = this.requests.settle();
-        if (Lb) return this.notice = null, this.selectedId = this.openingSelection(bb), void this.show();
-        const Yb = this.messageNotice(bb);
-        (null !== Yb || Qb) && (this.notice = Yb), this.emit()
+      Ls(xx) {
+        const px = this.messageOpens(xx);
+        if (px && this.open) return this.board === this.confirmed && (this.board = xx), this.confirmed = xx, void this.emit();
+        this.board = xx, this.confirmed = xx;
+        const gx = this.requests.settle();
+        if (px) return this.notice = null, this.selectedId = this.openingSelection(xx), void this.show();
+        const Zx = this.messageNotice(xx);
+        (null !== Zx || gx) && (this.notice = Zx), this.emit()
       }
       dispose() {
         this.unsubscribeRequests(), super.dispose()
@@ -640,159 +598,159 @@ export const modules = {
       }
     }
 
-    function QL(bb, Lb) {
-      return bb.loadoutCoins >= Lb.loadoutCostCoins && Lb.loadoutCostParts.every((Lb => function(bb, Lb) {
-        return YL(bb, Lb).loadoutHeldPartAmount
-      }(bb, Lb.loadoutPartCurrency) >= Lb.loadoutPartAmount))
+    function gp(xx, px) {
+      return xx.loadoutCoins >= px.loadoutCostCoins && px.loadoutCostParts.every((px => function(xx, px) {
+        return Zp(xx, px).loadoutHeldPartAmount
+      }(xx, px.loadoutPartCurrency) >= px.loadoutPartAmount))
     }
 
-    function YL(bb, Lb) {
-      return bb.loadoutHeldParts.find((bb => bb.loadoutHeldPartCurrency === Lb))
+    function Zp(xx, px) {
+      return xx.loadoutHeldParts.find((xx => xx.loadoutHeldPartCurrency === px))
     }
 
-    function VL(bb, Lb) {
-      return bb.loadoutSlots.find((bb => bb.loadoutSlotKind === Lb))
+    function Pp(xx, px) {
+      return xx.loadoutSlots.find((xx => xx.loadoutSlotKind === px))
     }
 
-    function HL(bb) {
-      return bb.loadoutPerks.filter((bb => bb.loadoutPerkEquipped)).length >= bb.loadoutMaxPerks
+    function Up(xx) {
+      return xx.loadoutPerks.filter((xx => xx.loadoutPerkEquipped)).length >= xx.loadoutMaxPerks
     }
 
-    function SL(bb, Lb, Qb) {
-      for (const Vb of bb.loadoutSlots) {
-        const Yb = Vb.loadoutSlotOptions.find((bb => bb.loadoutOptionId === Qb));
-        if (Yb) return "loadoutArmour" === Vb.loadoutSlotKind ? fL(bb, Vb, Yb, Lb) : rL(bb, Vb, Yb, Lb)
+    function bp(xx, px, gx) {
+      for (const Px of xx.loadoutSlots) {
+        const Zx = Px.loadoutSlotOptions.find((xx => xx.loadoutOptionId === gx));
+        if (Zx) return "loadoutArmour" === Px.loadoutSlotKind ? fp(xx, Px, Zx, px) : Fp(xx, Px, Zx, px)
       }
-      const Yb = bb.loadoutPerks.find((bb => bb.loadoutPerkId === Qb));
-      return Yb ? function(bb, Lb, Qb) {
-        const Yb = Lb.loadoutPerkOwned,
-          Vb = Lb.loadoutPerkEquipped,
-          Hb = Lb.loadoutPerkName,
-          Sb = HL(bb);
-        if ("loadoutUnlock" === Qb) {
-          if (Yb || !QL(bb, Lb.loadoutPerkCost)) return null;
-          const Qb = {
-            ...Lb,
+      const Zx = xx.loadoutPerks.find((xx => xx.loadoutPerkId === gx));
+      return Zx ? function(xx, px, gx) {
+        const Zx = px.loadoutPerkOwned,
+          Px = px.loadoutPerkEquipped,
+          Ux = px.loadoutPerkName,
+          bx = Up(xx);
+        if ("loadoutUnlock" === gx) {
+          if (Zx || !gp(xx, px.loadoutPerkCost)) return null;
+          const gx = {
+            ...px,
             loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !Sb
+            loadoutPerkEquipped: !bx
           };
           return {
-            board: AL(FL(bb, Lb.loadoutPerkCost), Qb),
-            notice: wL(Sb ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", Hb)
+            board: kp(sp(xx, px.loadoutPerkCost), gx),
+            notice: ap(bx ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", Ux)
           }
         }
-        if ("loadoutUpgrade" === Qb || !Yb || "loadoutEquip" === Qb === Vb || !Vb && Sb) return null;
+        if ("loadoutUpgrade" === gx || !Zx || "loadoutEquip" === gx === Px || !Px && bx) return null;
         return {
-          board: AL(bb, {
-            ...Lb,
-            loadoutPerkEquipped: !Vb
+          board: kp(xx, {
+            ...px,
+            loadoutPerkEquipped: !Px
           }),
-          notice: wL(Vb ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", Hb)
+          notice: ap(Px ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", Ux)
         }
-      }(bb, Yb, Lb) : null
+      }(xx, Zx, px) : null
     }
 
-    function rL(bb, Lb, Qb, Yb) {
-      const Vb = Qb.loadoutOptionOwnedTier,
-        Hb = Qb.loadoutOptionName;
-      if ("loadoutEquip" === Yb) return 0 === Vb ? null : {
-        board: mL(bb, Lb, Qb.loadoutOptionId, null),
-        notice: wL("loadoutNoticeEquipped", Hb)
+    function Fp(xx, px, gx, Zx) {
+      const Px = gx.loadoutOptionOwnedTier,
+        Ux = gx.loadoutOptionName;
+      if ("loadoutEquip" === Zx) return 0 === Px ? null : {
+        board: zp(xx, px, gx.loadoutOptionId, null),
+        notice: ap("loadoutNoticeEquipped", Ux)
       };
-      const Sb = "loadoutUnlock" === Yb;
-      if (Sb && 0 !== Vb || "loadoutUpgrade" === Yb && (0 === Vb || Vb >= Qb.loadoutOptionTiers.length) || "loadoutUnequip" === Yb) return null;
-      const rb = Qb.loadoutOptionTiers[Vb].loadoutTierCost;
-      if (!QL(bb, rb)) return null;
-      const fb = {
-          ...Qb,
-          loadoutOptionOwnedTier: Vb + 1
+      const bx = "loadoutUnlock" === Zx;
+      if (bx && 0 !== Px || "loadoutUpgrade" === Zx && (0 === Px || Px >= gx.loadoutOptionTiers.length) || "loadoutUnequip" === Zx) return null;
+      const Fx = gx.loadoutOptionTiers[Px].loadoutTierCost;
+      if (!gp(xx, Fx)) return null;
+      const fx = {
+          ...gx,
+          loadoutOptionOwnedTier: Px + 1
         },
-        mb = Sb ? Qb.loadoutOptionId : Lb.loadoutSlotEquippedId;
+        zx = bx ? gx.loadoutOptionId : px.loadoutSlotEquippedId;
       return {
-        board: mL(FL(bb, rb), Lb, mb, fb),
-        notice: Sb ? wL("loadoutNoticeUnlocked", Hb) : wL("loadoutNoticeUpgraded", Hb, Vb + 1)
+        board: zp(sp(xx, Fx), px, zx, fx),
+        notice: bx ? ap("loadoutNoticeUnlocked", Ux) : ap("loadoutNoticeUpgraded", Ux, Px + 1)
       }
     }
 
-    function fL(bb, Lb, Qb, Yb) {
-      const Vb = Qb.loadoutOptionOwnedTier > 0,
-        Hb = Qb.loadoutOptionName;
-      if ("loadoutEquip" === Yb && Vb) return {
-        board: mL(bb, Lb, Qb.loadoutOptionId, null),
-        notice: wL("loadoutNoticeEquipped", Hb)
+    function fp(xx, px, gx, Zx) {
+      const Px = gx.loadoutOptionOwnedTier > 0,
+        Ux = gx.loadoutOptionName;
+      if ("loadoutEquip" === Zx && Px) return {
+        board: zp(xx, px, gx.loadoutOptionId, null),
+        notice: ap("loadoutNoticeEquipped", Ux)
       };
-      const Sb = Qb.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== Yb || Vb || !QL(bb, Sb) ? null : {
-        board: mL(FL(bb, Sb), Lb, Qb.loadoutOptionId, {
-          ...Qb,
+      const bx = gx.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== Zx || Px || !gp(xx, bx) ? null : {
+        board: zp(sp(xx, bx), px, gx.loadoutOptionId, {
+          ...gx,
           loadoutOptionOwnedTier: 1
         }),
-        notice: wL("loadoutNoticeUnlocked", Hb)
+        notice: ap("loadoutNoticeUnlocked", Ux)
       }
     }
 
-    function mL(bb, Lb, Qb, Yb) {
-      const Vb = {
-        ...Lb,
-        loadoutSlotEquippedId: Qb,
-        loadoutSlotOptions: Lb.loadoutSlotOptions.map((bb => null !== Yb && bb.loadoutOptionId === Yb.loadoutOptionId ? Yb : bb))
+    function zp(xx, px, gx, Zx) {
+      const Px = {
+        ...px,
+        loadoutSlotEquippedId: gx,
+        loadoutSlotOptions: px.loadoutSlotOptions.map((xx => null !== Zx && xx.loadoutOptionId === Zx.loadoutOptionId ? Zx : xx))
       };
       return {
-        ...bb,
-        loadoutSlots: bb.loadoutSlots.map((bb => bb === Lb ? Vb : bb))
+        ...xx,
+        loadoutSlots: xx.loadoutSlots.map((xx => xx === px ? Px : xx))
       }
     }
 
-    function AL(bb, Lb) {
+    function kp(xx, px) {
       return {
-        ...bb,
-        loadoutPerks: bb.loadoutPerks.map((bb => bb.loadoutPerkId === Lb.loadoutPerkId ? Lb : bb))
+        ...xx,
+        loadoutPerks: xx.loadoutPerks.map((xx => xx.loadoutPerkId === px.loadoutPerkId ? px : xx))
       }
     }
 
-    function FL(bb, Lb) {
+    function sp(xx, px) {
       return {
-        ...bb,
-        loadoutCoins: bb.loadoutCoins - Lb.loadoutCostCoins,
-        loadoutHeldParts: bb.loadoutHeldParts.map((bb => {
-          const Qb = Lb.loadoutCostParts.find((Lb => Lb.loadoutPartCurrency === bb.loadoutHeldPartCurrency));
-          return Qb ? {
-            ...bb,
-            loadoutHeldPartAmount: bb.loadoutHeldPartAmount - Qb.loadoutPartAmount
-          } : bb
+        ...xx,
+        loadoutCoins: xx.loadoutCoins - px.loadoutCostCoins,
+        loadoutHeldParts: xx.loadoutHeldParts.map((xx => {
+          const gx = px.loadoutCostParts.find((px => px.loadoutPartCurrency === xx.loadoutHeldPartCurrency));
+          return gx ? {
+            ...xx,
+            loadoutHeldPartAmount: xx.loadoutHeldPartAmount - gx.loadoutPartAmount
+          } : xx
         }))
       }
     }
 
-    function wL(bb, Lb) {
+    function ap(xx, px) {
       return {
-        loadoutNoticeKey: bb,
+        loadoutNoticeKey: xx,
         loadoutNoticeRefused: !1,
-        loadoutNoticeName: Lb,
+        loadoutNoticeName: px,
         loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
       }
     }
-    const XL = "containmentLoadoutView";
-    class GL extends LL {
-      constructor(bb, Lb, Qb, Yb) {
-        super(bb, Lb, Qb, Yb, ((bb, Lb) => ({
+    const wp = "containmentLoadoutView";
+    class Np extends pp {
+      constructor(xx, px, gx, Zx) {
+        super(xx, px, gx, Zx, ((xx, px) => ({
           messageType: "containmentLoadoutAction",
           data: {
-            loadoutAction: bb,
-            loadoutOptionId: Lb
+            loadoutAction: xx,
+            loadoutOptionId: px
           }
-        })), SL), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = bb => {
-          this.slot = bb, this.selectedId = TL(this.board, bb), this.emit()
+        })), bp), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = xx => {
+          this.slot = xx, this.selectedId = lp(this.board, xx), this.emit()
         }
       }
-      messageOpens(bb) {
-        return bb.loadoutMessageOpens
+      messageOpens(xx) {
+        return xx.loadoutMessageOpens
       }
-      messageNotice(bb) {
-        return bb.loadoutNotice
+      messageNotice(xx) {
+        return xx.loadoutNotice
       }
-      openingSelection(bb) {
-        return TL(bb, this.slot)
+      openingSelection(xx) {
+        return lp(xx, this.slot)
       }
       buildSnapshot() {
         return {
@@ -806,754 +764,754 @@ export const modules = {
       }
     }
 
-    function TL(bb, Lb) {
-      if ("loadoutPerks" === Lb) {
-        var Qb;
-        const Lb = bb.loadoutPerks;
-        return (null !== (Qb = Lb.find((bb => bb.loadoutPerkEquipped))) && void 0 !== Qb ? Qb : Lb[0]).loadoutPerkId
+    function lp(xx, px) {
+      if ("loadoutPerks" === px) {
+        var gx;
+        const px = xx.loadoutPerks;
+        return (null !== (gx = px.find((xx => xx.loadoutPerkEquipped))) && void 0 !== gx ? gx : px[0]).loadoutPerkId
       }
-      return VL(bb, Lb).loadoutSlotEquippedId
+      return Pp(xx, px).loadoutSlotEquippedId
     }
-    const kL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var iL = Qb(40411),
-      aL = Qb(1551);
-    const lL = {
-        loadoutPrimary: `${gb}:loadoutSlotPrimary`,
-        loadoutSecondary: `${gb}:loadoutSlotSecondary`,
-        loadoutOffensive: `${gb}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${gb}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${gb}:loadoutSlotArmour`,
-        loadoutPerks: `${gb}:loadoutSlotPerks`
+    const Ip = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var cp = gx(40446),
+      vp = gx(1511);
+    const dp = {
+        loadoutPrimary: `${Lx}:loadoutSlotPrimary`,
+        loadoutSecondary: `${Lx}:loadoutSlotSecondary`,
+        loadoutOffensive: `${Lx}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${Lx}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${Lx}:loadoutSlotArmour`,
+        loadoutPerks: `${Lx}:loadoutSlotPerks`
       },
-      NL = {
+      Yp = {
         section: "right",
-        wX: "bottom",
+        Cw: "bottom",
         act: "top"
       },
-      sL = (0, Yb.createContext)({
+      qp = (0, Zx.createContext)({
         step: null,
         targetRef: () => {}
       });
 
-    function xL() {
+    function hp() {
       const {
-        step: bb,
-        targetRef: Lb
-      } = (0, Yb.useContext)(sL);
-      return (Qb, Yb) => (null === bb || void 0 === bb ? void 0 : bb.kind) === Qb && bb.id === Yb ? Lb : void 0
+        step: xx,
+        targetRef: px
+      } = (0, Zx.useContext)(qp);
+      return (gx, Zx) => (null === xx || void 0 === xx ? void 0 : xx.kind) === gx && xx.id === Zx ? px : void 0
     }
 
-    function zL(bb, Lb) {
-      const Qb = Lb.loadoutTargetId;
-      if ("loadoutPerks" === Lb.loadoutTargetSection) {
-        const Lb = bb.loadoutPerks.find((bb => bb.loadoutPerkId === Qb));
+    function np(xx, px) {
+      const gx = px.loadoutTargetId;
+      if ("loadoutPerks" === px.loadoutTargetSection) {
+        const px = xx.loadoutPerks.find((xx => xx.loadoutPerkId === gx));
         return {
-          name: Lb.loadoutPerkName,
-          owned: Lb.loadoutPerkOwned,
-          equipped: Lb.loadoutPerkEquipped
+          name: px.loadoutPerkName,
+          owned: px.loadoutPerkOwned,
+          equipped: px.loadoutPerkEquipped
         }
       }
-      const Yb = VL(bb, Lb.loadoutTargetSection),
-        Vb = Yb.loadoutSlotOptions.find((bb => bb.loadoutOptionId === Qb));
+      const Zx = Pp(xx, px.loadoutTargetSection),
+        Px = Zx.loadoutSlotOptions.find((xx => xx.loadoutOptionId === gx));
       return {
-        name: Vb.loadoutOptionName,
-        owned: Vb.loadoutOptionOwnedTier > 0,
-        equipped: Yb.loadoutSlotEquippedId === Qb
+        name: Px.loadoutOptionName,
+        owned: Px.loadoutOptionOwnedTier > 0,
+        equipped: Zx.loadoutSlotEquippedId === gx
       }
     }
 
-    function PL(bb, Lb, Qb, Yb) {
-      const [Vb, Hb] = bb(`${gb}:${Lb}`, {
-        [Qb]: "\x01"
+    function op(xx, px, gx, Zx) {
+      const [Px, Ux] = xx(`${Lx}:${px}`, {
+        [gx]: "\x01"
       }).split("\x01");
-      return (0, Pb.jsxs)(Pb.Fragment, {
-        children: [Vb, (0, Pb.jsx)("span", {
+      return (0, ox.jsxs)(ox.Fragment, {
+        children: [Px, (0, ox.jsx)("span", {
           className: "LoadoutWalkthroughName",
-          children: Yb
-        }), Hb]
+          children: Zx
+        }), Ux]
       })
     }
 
-    function gL(bb) {
+    function Lp(xx) {
       let {
-        view: Lb,
-        onDismiss: Qb,
-        children: Vb
-      } = bb;
+        view: px,
+        onDismiss: gx,
+        children: Px
+      } = xx;
       const {
-        t: Hb
-      } = (0, Fb.F)(), Sb = Lb.loadout, rb = Lb.open ? Sb.loadoutWalkthrough.map((bb => ({
-        target: bb,
-        info: zL(Sb, bb)
-      }))).find((bb => {
+        t: Ux
+      } = (0, sx.D)(), bx = px.loadout, Fx = px.open ? bx.loadoutWalkthrough.map((xx => ({
+        target: xx,
+        info: np(bx, xx)
+      }))).find((xx => {
         let {
-          info: Lb
-        } = bb;
-        return !Lb.equipped
+          info: px
+        } = xx;
+        return !px.equipped
       })) : void 0;
-      let fb = null,
-        mb = null;
-      if (void 0 !== rb) {
+      let fx = null,
+        zx = null;
+      if (void 0 !== Fx) {
         const {
-          target: bb,
-          info: Qb
-        } = rb;
-        Lb.slot !== bb.loadoutTargetSection ? (fb = {
+          target: xx,
+          info: gx
+        } = Fx;
+        px.slot !== xx.loadoutTargetSection ? (fx = {
           kind: "section",
-          id: bb.loadoutTargetSection
-        }, mb = PL(Hb, "loadoutWalkthroughSection", "section", Hb(lL[bb.loadoutTargetSection]))) : Lb.selectedId !== bb.loadoutTargetId ? (fb = {
-          kind: "wX",
-          id: bb.loadoutTargetId
-        }, mb = PL(Hb, "loadoutWalkthroughPick", "name", Qb.name)) : (fb = {
+          id: xx.loadoutTargetSection
+        }, zx = op(Ux, "loadoutWalkthroughSection", "section", Ux(dp[xx.loadoutTargetSection]))) : px.selectedId !== xx.loadoutTargetId ? (fx = {
+          kind: "Cw",
+          id: xx.loadoutTargetId
+        }, zx = op(Ux, "loadoutWalkthroughPick", "name", gx.name)) : (fx = {
           kind: "act",
-          id: bb.loadoutTargetId
-        }, mb = PL(Hb, Qb.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", Qb.name))
+          id: xx.loadoutTargetId
+        }, zx = op(Ux, gx.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", gx.name))
       }
-      const Ab = null === fb ? null : function(bb) {
-          return `${bb.kind}:${bb.id}`
-        }(fb),
-        [wb, Xb] = (0, Yb.useState)(null),
-        Gb = (0, Yb.useCallback)((bb => {
-          Xb((Lb => null !== bb ? {
-            key: Ab,
-            node: bb
-          } : (null === Lb || void 0 === Lb ? void 0 : Lb.key) === Ab ? null : Lb))
-        }), [Ab]),
-        Tb = null !== Ab && (null === wb || void 0 === wb ? void 0 : wb.key) === Ab ? wb.node : null;
-      return (0, Pb.jsxs)(sL.Provider, {
+      const kx = null === fx ? null : function(xx) {
+          return `${xx.kind}:${xx.id}`
+        }(fx),
+        [ax, wx] = (0, Zx.useState)(null),
+        Nx = (0, Zx.useCallback)((xx => {
+          wx((px => null !== xx ? {
+            key: kx,
+            node: xx
+          } : (null === px || void 0 === px ? void 0 : px.key) === kx ? null : px))
+        }), [kx]),
+        lx = null !== kx && (null === ax || void 0 === ax ? void 0 : ax.key) === kx ? ax.node : null;
+      return (0, ox.jsxs)(qp.Provider, {
         value: {
-          step: fb,
-          targetRef: Gb
+          step: fx,
+          targetRef: Nx
         },
-        children: [Vb, null !== fb && null !== Tb && (0, Pb.jsx)(JL, {
-          target: Tb,
-          placement: NL[fb.kind],
-          onDismiss: Qb,
-          children: mb
-        }, Ab)]
+        children: [Px, null !== fx && null !== lx && (0, ox.jsx)(Tp, {
+          target: lx,
+          placement: Yp[fx.kind],
+          onDismiss: gx,
+          children: zx
+        }, kx)]
       })
     }
 
-    function JL(bb) {
+    function Tp(xx) {
       let {
-        target: Lb,
-        placement: Qb,
-        onDismiss: Vb,
-        children: Hb
-      } = bb;
+        target: px,
+        placement: gx,
+        onDismiss: Px,
+        children: Ux
+      } = xx;
       const {
-        t: Sb
-      } = (0, Fb.F)(), rb = (0, Yb.useRef)(Lb);
-      return rb.current = Lb, (0, aL.o)("popup", rb, Vb), (0, Pb.jsxs)(iL.e, {
-        target: Lb,
-        placement: Qb,
+        t: bx
+      } = (0, sx.D)(), Fx = (0, Zx.useRef)(px);
+      return Fx.current = px, (0, vp.s)("popup", Fx, Px), (0, ox.jsxs)(cp.f, {
+        target: px,
+        placement: gx,
         className: "LoadoutWalkthroughStep",
         spotlightMargin: 10,
-        children: [(0, Pb.jsxs)("div", {
+        children: [(0, ox.jsxs)("div", {
           className: "LoadoutWalkthroughHeader",
-          children: [(0, Pb.jsx)("img", {
+          children: [(0, ox.jsx)("img", {
             className: "LoadoutWalkthroughPortrait",
-            src: kL,
+            src: Ip,
             alt: "",
             draggable: !1
-          }), (0, Pb.jsx)("span", {
+          }), (0, ox.jsx)("span", {
             className: "LoadoutWalkthroughSpeaker",
-            children: Sb(`${gb}:operatorName`)
-          }), (0, Pb.jsx)(Gb.j, {
-            onClick: Vb,
-            ariaLabel: Sb(`${gb}:loadoutWalkthroughClose`),
+            children: bx(`${Lx}:operatorName`)
+          }), (0, ox.jsx)(Nx.m, {
+            onClick: Px,
+            ariaLabel: bx(`${Lx}:loadoutWalkthroughClose`),
             padIgnore: !0
           })]
-        }), (0, Pb.jsx)("p", {
+        }), (0, ox.jsx)("p", {
           className: "LoadoutWalkthroughText",
-          children: Hb
+          children: Ux
         })]
       })
     }
-    const eL = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+    const Cp = new Set(["loadoutStatReload", "loadoutStatResupply"]);
 
-    function KL(bb) {
+    function Hp(xx) {
       let {
-        cost: Lb,
-        loadout: Qb
-      } = bb;
+        cost: px,
+        loadout: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)();
-      return Lb.loadoutCostCoins <= 0 && 0 === Lb.loadoutCostParts.length ? (0, Pb.jsx)("span", {
+        t: Zx
+      } = (0, sx.D)();
+      return px.loadoutCostCoins <= 0 && 0 === px.loadoutCostParts.length ? (0, ox.jsx)("span", {
         className: "LoadoutCost",
-        children: Yb(`${gb}:loadoutFree`)
-      }) : (0, Pb.jsxs)("span", {
+        children: Zx(`${Lx}:loadoutFree`)
+      }) : (0, ox.jsxs)("span", {
         className: "LoadoutCost",
-        children: [Lb.loadoutCostCoins > 0 && (0, Pb.jsx)(Mb, {
-          itemName: Jb,
-          amount: Lb.loadoutCostCoins,
-          zA: Qb.loadoutCoins
-        }), Lb.loadoutCostParts.map((bb => {
-          const Lb = YL(Qb, bb.loadoutPartCurrency);
-          return (0, Pb.jsx)(Mb, {
-            itemName: Lb.loadoutHeldPartItem,
-            amount: bb.loadoutPartAmount,
-            zA: Lb.loadoutHeldPartAmount
-          }, bb.loadoutPartCurrency)
+        children: [px.loadoutCostCoins > 0 && (0, ox.jsx)(ex, {
+          itemName: Tx,
+          amount: px.loadoutCostCoins,
+          vk: gx.loadoutCoins
+        }), px.loadoutCostParts.map((xx => {
+          const px = Zp(gx, xx.loadoutPartCurrency);
+          return (0, ox.jsx)(ex, {
+            itemName: px.loadoutHeldPartItem,
+            amount: xx.loadoutPartAmount,
+            vk: px.loadoutHeldPartAmount
+          }, xx.loadoutPartCurrency)
         }))]
       })
     }
-    const pL = {
-      loadoutStatFireRate: `${gb}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${gb}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${gb}:loadoutUnitSeconds`
+    const Bp = {
+      loadoutStatFireRate: `${Lx}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${Lx}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${Lx}:loadoutUnitSeconds`
     };
 
-    function ML(bb) {
-      return "loadoutStatPotency" === bb.loadoutStatKind ? (0, db.R)(bb.loadoutStatValue) : String(bb.loadoutStatValue)
+    function ep(xx) {
+      return "loadoutStatPotency" === xx.loadoutStatKind ? (0, Ax.O)(xx.loadoutStatValue) : String(xx.loadoutStatValue)
     }
 
-    function oL(bb) {
-      var Lb;
+    function Xp(xx) {
+      var px;
       let {
-        option: Qb
-      } = bb;
+        option: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = Qb.loadoutOptionTiers, Hb = null === (Lb = Vb[0]) || void 0 === Lb ? void 0 : Lb.loadoutTierStats.map((bb => bb.loadoutStatKind));
-      if (!Hb || 0 === Hb.length) return null;
-      const Sb = Qb.loadoutOptionOwnedTier,
-        rb = (bb, Lb) => {
-          var Qb;
-          return null === (Qb = Vb[bb]) || void 0 === Qb ? void 0 : Qb.loadoutTierStats.find((bb => bb.loadoutStatKind === Lb))
+        t: Zx
+      } = (0, sx.D)(), Px = gx.loadoutOptionTiers, Ux = null === (px = Px[0]) || void 0 === px ? void 0 : px.loadoutTierStats.map((xx => xx.loadoutStatKind));
+      if (!Ux || 0 === Ux.length) return null;
+      const bx = gx.loadoutOptionOwnedTier,
+        Fx = (xx, px) => {
+          var gx;
+          return null === (gx = Px[xx]) || void 0 === gx ? void 0 : gx.loadoutTierStats.find((xx => xx.loadoutStatKind === px))
         };
-      return (0, Pb.jsxs)("table", {
+      return (0, ox.jsxs)("table", {
         className: "LoadoutTierTable",
-        children: [(0, Pb.jsx)("thead", {
-          children: (0, Pb.jsxs)("tr", {
-            children: [(0, Pb.jsx)("th", {}), Vb.map(((bb, Lb) => (0, Pb.jsx)("th", {
-              className: mb()({
-                Current: Lb + 1 === Sb,
-                Next: Lb === Sb
+        children: [(0, ox.jsx)("thead", {
+          children: (0, ox.jsxs)("tr", {
+            children: [(0, ox.jsx)("th", {}), Px.map(((xx, px) => (0, ox.jsx)("th", {
+              className: zx()({
+                Current: px + 1 === bx,
+                Next: px === bx
               }),
-              children: Yb(`${gb}:loadoutTier`, {
-                tier: (0, db.R)(Lb + 1)
+              children: Zx(`${Lx}:loadoutTier`, {
+                tier: (0, Ax.O)(px + 1)
               })
-            }, Lb)))]
+            }, px)))]
           })
-        }), (0, Pb.jsx)("tbody", {
-          children: Hb.map((bb => {
-            const Lb = pL[bb];
-            return (0, Pb.jsxs)("tr", {
-              children: [(0, Pb.jsxs)("th", {
+        }), (0, ox.jsx)("tbody", {
+          children: Ux.map((xx => {
+            const px = Bp[xx];
+            return (0, ox.jsxs)("tr", {
+              children: [(0, ox.jsxs)("th", {
                 scope: "row",
-                children: [Yb(`${gb}:${bb}`), Lb && (0, Pb.jsx)("span", {
+                children: [Zx(`${Lx}:${xx}`), px && (0, ox.jsx)("span", {
                   className: "LoadoutStatUnit",
-                  children: Yb(Lb)
+                  children: Zx(px)
                 })]
-              }), Vb.map(((Lb, Qb) => {
-                const Yb = rb(Qb, bb),
-                  Vb = Qb > 0 ? rb(Qb - 1, bb) : void 0,
-                  Hb = Yb && Vb ? Yb.loadoutStatValue - Vb.loadoutStatValue : 0,
-                  fb = eL.has(bb) ? Hb < 0 : Hb > 0,
-                  Ab = Qb === Sb;
-                return (0, Pb.jsxs)("td", {
-                  className: mb()({
-                    Current: Qb + 1 === Sb,
-                    Next: Ab,
-                    Gain: fb,
-                    Owned: Qb < Sb
+              }), Px.map(((px, gx) => {
+                const Zx = Fx(gx, xx),
+                  Px = gx > 0 ? Fx(gx - 1, xx) : void 0,
+                  Ux = Zx && Px ? Zx.loadoutStatValue - Px.loadoutStatValue : 0,
+                  fx = Cp.has(xx) ? Ux < 0 : Ux > 0,
+                  kx = gx === bx;
+                return (0, ox.jsxs)("td", {
+                  className: zx()({
+                    Current: gx + 1 === bx,
+                    Next: kx,
+                    Gain: fx,
+                    Owned: gx < bx
                   }),
-                  children: [Ab && fb && (0, Pb.jsx)("span", {
+                  children: [kx && fx && (0, ox.jsx)("span", {
                     className: "LoadoutGainArrow",
                     "aria-hidden": "true",
-                    children: Hb < 0 ? "\u25bc" : "\u25b2"
-                  }), Yb ? ML(Yb) : "-"]
-                }, Qb)
+                    children: Ux < 0 ? "\u25bc" : "\u25b2"
+                  }), Zx ? ep(Zx) : "-"]
+                }, gx)
               }))]
-            }, bb)
+            }, xx)
           }))
         })]
       })
     }
 
-    function jL(bb) {
+    function yp(xx) {
       let {
-        view: Lb,
-        controller: Qb,
-        slot: Yb,
-        option: Vb
-      } = bb;
+        view: px,
+        controller: gx,
+        slot: Zx,
+        option: Px
+      } = xx;
       const {
-        t: Hb
-      } = (0, Fb.F)(), Sb = Lb.loadout, rb = Vb.loadoutOptionOwnedTier, fb = Vb.loadoutOptionTiers.length, mb = Yb.loadoutSlotEquippedId === Vb.loadoutOptionId, Ab = rb < fb ? Vb.loadoutOptionTiers[rb].loadoutTierCost : null, wb = null !== Ab && QL(Sb, Ab), Xb = Vb.loadoutOptionId, Tb = xL();
-      return (0, Pb.jsxs)(Pb.Fragment, {
-        children: [(0, Pb.jsx)(EL, {
-          icon: Vb.loadoutOptionIcon,
-          name: Vb.loadoutOptionName,
-          status: 0 === rb ? Hb(`${gb}:loadoutLocked`) : fb > 1 ? Hb(`${gb}:loadoutTier`, {
-            tier: (0, db.R)(rb)
+        t: Ux
+      } = (0, sx.D)(), bx = px.loadout, Fx = Px.loadoutOptionOwnedTier, fx = Px.loadoutOptionTiers.length, zx = Zx.loadoutSlotEquippedId === Px.loadoutOptionId, kx = Fx < fx ? Px.loadoutOptionTiers[Fx].loadoutTierCost : null, ax = null !== kx && gp(bx, kx), wx = Px.loadoutOptionId, lx = hp();
+      return (0, ox.jsxs)(ox.Fragment, {
+        children: [(0, ox.jsx)(Jp, {
+          icon: Px.loadoutOptionIcon,
+          name: Px.loadoutOptionName,
+          status: 0 === Fx ? Ux(`${Lx}:loadoutLocked`) : fx > 1 ? Ux(`${Lx}:loadoutTier`, {
+            tier: (0, Ax.O)(Fx)
           }) : null,
-          locked: 0 === rb,
-          equipped: mb
-        }), (0, Pb.jsx)("p", {
+          locked: 0 === Fx,
+          equipped: zx
+        }), (0, ox.jsx)("p", {
           className: "BoardDescription",
-          children: Vb.loadoutOptionDescription
-        }), (0, Pb.jsx)(oL, {
-          option: Vb
-        }), (0, Pb.jsxs)("div", {
-          ref: Tb("act", Xb),
+          children: Px.loadoutOptionDescription
+        }), (0, ox.jsx)(Xp, {
+          option: Px
+        }), (0, ox.jsxs)("div", {
+          ref: lx("act", wx),
           className: "BoardActions",
-          children: [null !== Ab && (0, Pb.jsxs)("div", {
+          children: [null !== kx && (0, ox.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, Pb.jsx)(KL, {
-              cost: Ab,
-              loadout: Sb
-            }), (0, Pb.jsx)(Gb.m, {
-              disabled: !wb || Lb.pending,
+            children: [(0, ox.jsx)(Hp, {
+              cost: kx,
+              loadout: bx
+            }), (0, ox.jsx)(Nx.p, {
+              disabled: !ax || px.pending,
               onClick: () => {
-                Qb.act(0 === rb ? "loadoutUnlock" : "loadoutUpgrade", Xb)
+                gx.act(0 === Fx ? "loadoutUnlock" : "loadoutUpgrade", wx)
               },
-              children: 0 === rb ? Hb(`${gb}:loadoutUnlock`) : Hb(`${gb}:loadoutUpgrade`, {
-                tier: (0, db.R)(rb + 1)
+              children: 0 === Fx ? Ux(`${Lx}:loadoutUnlock`) : Ux(`${Lx}:loadoutUpgrade`, {
+                tier: (0, Ax.O)(Fx + 1)
               })
             })]
-          }), null === Ab && fb > 1 && (0, Pb.jsx)("span", {
+          }), null === kx && fx > 1 && (0, ox.jsx)("span", {
             className: "BoardHint",
-            children: Hb(`${gb}:loadoutMaxed`)
-          }), rb > 0 && !mb && (0, Pb.jsx)(Gb.e, {
-            disabled: Lb.pending,
+            children: Ux(`${Lx}:loadoutMaxed`)
+          }), Fx > 0 && !zx && (0, ox.jsx)(Nx.g, {
+            disabled: px.pending,
             onClick: () => {
-              Qb.act("loadoutEquip", Xb)
+              gx.act("loadoutEquip", wx)
             },
-            children: Hb(`${gb}:loadoutEquip`)
+            children: Ux(`${Lx}:loadoutEquip`)
           })]
         })]
       })
     }
 
-    function IL(bb) {
+    function Dp(xx) {
       let {
-        view: Lb,
-        controller: Qb,
-        perk: Yb
-      } = bb;
+        view: px,
+        controller: gx,
+        perk: Zx
+      } = xx;
       const {
-        t: Vb
-      } = (0, Fb.F)(), Hb = Lb.loadout, Sb = HL(Hb), rb = Yb.loadoutPerkId, fb = xL();
-      return (0, Pb.jsxs)(Pb.Fragment, {
-        children: [(0, Pb.jsx)(EL, {
-          icon: Yb.loadoutPerkIcon,
-          name: Yb.loadoutPerkName,
-          status: Yb.loadoutPerkOwned ? null : Vb(`${gb}:loadoutLocked`),
-          locked: !Yb.loadoutPerkOwned,
-          equipped: Yb.loadoutPerkEquipped
-        }), (0, Pb.jsx)("p", {
+        t: Px
+      } = (0, sx.D)(), Ux = px.loadout, bx = Up(Ux), Fx = Zx.loadoutPerkId, fx = hp();
+      return (0, ox.jsxs)(ox.Fragment, {
+        children: [(0, ox.jsx)(Jp, {
+          icon: Zx.loadoutPerkIcon,
+          name: Zx.loadoutPerkName,
+          status: Zx.loadoutPerkOwned ? null : Px(`${Lx}:loadoutLocked`),
+          locked: !Zx.loadoutPerkOwned,
+          equipped: Zx.loadoutPerkEquipped
+        }), (0, ox.jsx)("p", {
           className: "BoardDescription",
-          children: Yb.loadoutPerkDescription
-        }), (0, Pb.jsxs)("div", {
-          ref: fb("act", rb),
+          children: Zx.loadoutPerkDescription
+        }), (0, ox.jsxs)("div", {
+          ref: fx("act", Fx),
           className: "BoardActions",
-          children: [!Yb.loadoutPerkOwned && (0, Pb.jsxs)("div", {
+          children: [!Zx.loadoutPerkOwned && (0, ox.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, Pb.jsx)(KL, {
-              cost: Yb.loadoutPerkCost,
-              loadout: Hb
-            }), (0, Pb.jsx)(Gb.m, {
-              disabled: !QL(Hb, Yb.loadoutPerkCost) || Lb.pending,
+            children: [(0, ox.jsx)(Hp, {
+              cost: Zx.loadoutPerkCost,
+              loadout: Ux
+            }), (0, ox.jsx)(Nx.p, {
+              disabled: !gp(Ux, Zx.loadoutPerkCost) || px.pending,
               onClick: () => {
-                Qb.act("loadoutUnlock", rb)
+                gx.act("loadoutUnlock", Fx)
               },
-              children: Vb(`${gb}:loadoutUnlock`)
+              children: Px(`${Lx}:loadoutUnlock`)
             })]
-          }), Yb.loadoutPerkOwned && !Yb.loadoutPerkEquipped && (0, Pb.jsx)(Gb.e, {
-            disabled: Sb || Lb.pending,
+          }), Zx.loadoutPerkOwned && !Zx.loadoutPerkEquipped && (0, ox.jsx)(Nx.g, {
+            disabled: bx || px.pending,
             onClick: () => {
-              Qb.act("loadoutEquip", rb)
+              gx.act("loadoutEquip", Fx)
             },
-            children: Vb(`${gb}:loadoutEquip`)
-          }), Yb.loadoutPerkOwned && !Yb.loadoutPerkEquipped && Sb && (0, Pb.jsx)("span", {
+            children: Px(`${Lx}:loadoutEquip`)
+          }), Zx.loadoutPerkOwned && !Zx.loadoutPerkEquipped && bx && (0, ox.jsx)("span", {
             className: "BoardHint",
-            children: Vb(`${gb}:loadoutSocketsFullHint`)
-          }), Yb.loadoutPerkEquipped && (0, Pb.jsx)(Gb.ab, {
-            disabled: Lb.pending,
+            children: Px(`${Lx}:loadoutSocketsFullHint`)
+          }), Zx.loadoutPerkEquipped && (0, ox.jsx)(Nx.S, {
+            disabled: px.pending,
             onClick: () => {
-              Qb.act("loadoutUnequip", rb)
+              gx.act("loadoutUnequip", Fx)
             },
-            children: Vb(`${gb}:loadoutUnequip`)
+            children: Px(`${Lx}:loadoutUnequip`)
           })]
         })]
       })
     }
 
-    function EL(bb) {
+    function Jp(xx) {
       let {
-        icon: Lb,
-        name: Qb,
-        status: Yb,
-        locked: Vb,
-        equipped: Hb
-      } = bb;
+        icon: px,
+        name: gx,
+        status: Zx,
+        locked: Px,
+        equipped: Ux
+      } = xx;
       const {
-        t: Sb
-      } = (0, Fb.F)();
-      return (0, Pb.jsxs)(Eb, {
-        icon: (0, Pb.jsx)(Kb, {
-          itemName: Lb
+        t: bx
+      } = (0, sx.D)();
+      return (0, ox.jsxs)(Jx, {
+        icon: (0, ox.jsx)(Hx, {
+          itemName: px
         }),
-        name: Qb,
-        children: [null !== Yb && (0, Pb.jsx)("span", {
-          className: mb()("LoadoutStatusText", {
-            Locked: Vb
+        name: gx,
+        children: [null !== Zx && (0, ox.jsx)("span", {
+          className: zx()("LoadoutStatusText", {
+            Locked: Px
           }),
-          children: Yb
-        }), Hb && (0, Pb.jsx)("span", {
+          children: Zx
+        }), Ux && (0, ox.jsx)("span", {
           className: "BoardBadge",
-          children: Sb(`${gb}:loadoutEquippedBadge`)
+          children: bx(`${Lx}:loadoutEquippedBadge`)
         })]
       })
     }
 
-    function OL(bb) {
+    function Qp(xx) {
       let {
-        view: Lb,
-        controller: Qb
-      } = bb;
-      const Yb = Lb.loadout;
-      if ("loadoutPerks" === Lb.slot) {
-        const bb = Yb.loadoutPerks.find((bb => bb.loadoutPerkId === Lb.selectedId));
-        return (0, Pb.jsx)("section", {
+        view: px,
+        controller: gx
+      } = xx;
+      const Zx = px.loadout;
+      if ("loadoutPerks" === px.slot) {
+        const xx = Zx.loadoutPerks.find((xx => xx.loadoutPerkId === px.selectedId));
+        return (0, ox.jsx)("section", {
           className: "BoardDetail",
-          children: bb && (0, Pb.jsx)(IL, {
-            view: Lb,
-            controller: Qb,
-            perk: bb
+          children: xx && (0, ox.jsx)(Dp, {
+            view: px,
+            controller: gx,
+            perk: xx
           })
         })
       }
-      const Vb = VL(Yb, Lb.slot),
-        Hb = Vb.loadoutSlotOptions.find((bb => bb.loadoutOptionId === Lb.selectedId));
-      return (0, Pb.jsx)("section", {
+      const Px = Pp(Zx, px.slot),
+        Ux = Px.loadoutSlotOptions.find((xx => xx.loadoutOptionId === px.selectedId));
+      return (0, ox.jsx)("section", {
         className: "BoardDetail",
-        children: Hb && (0, Pb.jsx)(jL, {
-          view: Lb,
-          controller: Qb,
-          slot: Vb,
-          option: Hb
+        children: Ux && (0, ox.jsx)(yp, {
+          view: px,
+          controller: gx,
+          slot: Px,
+          option: Ux
         })
       })
     }
 
-    function BL(bb) {
+    function Kp(xx) {
       let {
-        view: Lb,
-        controller: Qb
-      } = bb;
+        view: px,
+        controller: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = Lb.loadout, Hb = xL();
-      return (0, Pb.jsxs)("nav", {
+        t: Zx
+      } = (0, sx.D)(), Px = px.loadout, Ux = hp();
+      return (0, ox.jsxs)("nav", {
         className: "LoadoutKit",
-        "aria-label": Yb(`${gb}:loadoutKit`),
-        children: [Vb.loadoutSlots.map((bb => {
-          const Vb = bb.loadoutSlotOptions.find((Lb => Lb.loadoutOptionId === bb.loadoutSlotEquippedId));
-          return (0, Pb.jsxs)("button", {
-            ref: Hb("section", bb.loadoutSlotKind),
+        "aria-label": Zx(`${Lx}:loadoutKit`),
+        children: [Px.loadoutSlots.map((xx => {
+          const Px = xx.loadoutSlotOptions.find((px => px.loadoutOptionId === xx.loadoutSlotEquippedId));
+          return (0, ox.jsxs)("button", {
+            ref: Ux("section", xx.loadoutSlotKind),
             type: "button",
-            className: mb()("LoadoutKitSlot", {
-              Selected: Lb.slot === bb.loadoutSlotKind
+            className: zx()("LoadoutKitSlot", {
+              Selected: px.slot === xx.loadoutSlotKind
             }),
             onClick: () => {
-              Qb.selectSlot(bb.loadoutSlotKind)
+              gx.selectSlot(xx.loadoutSlotKind)
             },
-            children: [(0, Pb.jsx)("span", {
+            children: [(0, ox.jsx)("span", {
               className: "LoadoutKitIcon",
-              children: Vb && (0, Pb.jsx)(Kb, {
-                itemName: Vb.loadoutOptionIcon
+              children: Px && (0, ox.jsx)(Hx, {
+                itemName: Px.loadoutOptionIcon
               })
-            }), (0, Pb.jsxs)("span", {
+            }), (0, ox.jsxs)("span", {
               className: "LoadoutKitText",
-              children: [(0, Pb.jsxs)("span", {
+              children: [(0, ox.jsxs)("span", {
                 className: "LoadoutKitTop",
-                children: [(0, Pb.jsx)("span", {
+                children: [(0, ox.jsx)("span", {
                   className: "LoadoutKitLabel",
-                  children: Yb(lL[bb.loadoutSlotKind])
-                }), Vb && (0, Pb.jsx)(bL.b, {
-                  owned: Vb.loadoutOptionOwnedTier,
-                  total: Vb.loadoutOptionTiers.length
+                  children: Zx(dp[xx.loadoutSlotKind])
+                }), Px && (0, ox.jsx)(xp.c, {
+                  owned: Px.loadoutOptionOwnedTier,
+                  total: Px.loadoutOptionTiers.length
                 })]
-              }), (0, Pb.jsx)("span", {
+              }), (0, ox.jsx)("span", {
                 className: "LoadoutKitName",
-                children: null === Vb || void 0 === Vb ? void 0 : Vb.loadoutOptionName
+                children: null === Px || void 0 === Px ? void 0 : Px.loadoutOptionName
               })]
             })]
-          }, bb.loadoutSlotKind)
-        })), (0, Pb.jsx)(hL, {
-          view: Lb,
-          controller: Qb
+          }, xx.loadoutSlotKind)
+        })), (0, ox.jsx)(Wp, {
+          view: px,
+          controller: gx
         })]
       })
     }
 
-    function hL(bb) {
+    function Wp(xx) {
       let {
-        view: Lb,
-        controller: Qb
-      } = bb;
+        view: px,
+        controller: gx
+      } = xx;
       const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = Lb.loadout, Hb = Vb.loadoutPerks.filter((bb => bb.loadoutPerkEquipped)), Sb = xL();
-      return (0, Pb.jsxs)("button", {
-        ref: Sb("section", "loadoutPerks"),
+        t: Zx
+      } = (0, sx.D)(), Px = px.loadout, Ux = Px.loadoutPerks.filter((xx => xx.loadoutPerkEquipped)), bx = hp();
+      return (0, ox.jsxs)("button", {
+        ref: bx("section", "loadoutPerks"),
         type: "button",
-        className: mb()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === Lb.slot
+        className: zx()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === px.slot
         }),
         onClick: () => {
-          Qb.selectSlot("loadoutPerks")
+          gx.selectSlot("loadoutPerks")
         },
-        children: [(0, Pb.jsxs)("span", {
+        children: [(0, ox.jsxs)("span", {
           className: "LoadoutKitTop",
-          children: [(0, Pb.jsx)("span", {
+          children: [(0, ox.jsx)("span", {
             className: "LoadoutKitLabel",
-            children: Yb(lL.loadoutPerks)
-          }), (0, Pb.jsx)("span", {
+            children: Zx(dp.loadoutPerks)
+          }), (0, ox.jsx)("span", {
             className: "LoadoutPerkCount",
-            children: Yb(`${gb}:loadoutPerkCount`, {
-              equipped: String(Hb.length),
-              max: String(Vb.loadoutMaxPerks)
+            children: Zx(`${Lx}:loadoutPerkCount`, {
+              equipped: String(Ux.length),
+              max: String(Px.loadoutMaxPerks)
             })
           })]
-        }), (0, Pb.jsx)("span", {
+        }), (0, ox.jsx)("span", {
           className: "LoadoutSockets",
           children: Array.from({
-            length: Vb.loadoutMaxPerks
-          }, ((bb, Lb) => {
-            const Qb = Hb[Lb];
-            return (0, Pb.jsxs)("span", {
-              className: mb()("LoadoutSocket", {
-                Filled: Qb,
-                Empty: !Qb
+            length: Px.loadoutMaxPerks
+          }, ((xx, px) => {
+            const gx = Ux[px];
+            return (0, ox.jsxs)("span", {
+              className: zx()("LoadoutSocket", {
+                Filled: gx,
+                Empty: !gx
               }),
-              children: [(0, Pb.jsx)("span", {
+              children: [(0, ox.jsx)("span", {
                 className: "LoadoutSocketWell",
-                children: Qb && (0, Pb.jsx)(Kb, {
-                  itemName: Qb.loadoutPerkIcon
+                children: gx && (0, ox.jsx)(Hx, {
+                  itemName: gx.loadoutPerkIcon
                 })
-              }), (0, Pb.jsx)("span", {
+              }), (0, ox.jsx)("span", {
                 className: "LoadoutSocketName",
-                children: Qb ? Qb.loadoutPerkName : Yb(`${gb}:loadoutPerkSocketEmpty`)
+                children: gx ? gx.loadoutPerkName : Zx(`${Lx}:loadoutPerkSocketEmpty`)
               })]
-            }, Lb)
+            }, px)
           }))
         })]
       })
     }
 
-    function tL(bb) {
+    function tp(xx) {
       let {
-        icon: Lb,
-        name: Qb,
-        selected: Yb,
-        equipped: Vb,
-        locked: Hb,
-        ownedTier: Sb,
-        tiers: rb,
-        buttonRef: fb,
-        onSelect: mb
-      } = bb;
+        icon: px,
+        name: gx,
+        selected: Zx,
+        equipped: Px,
+        locked: Ux,
+        ownedTier: bx,
+        tiers: Fx,
+        buttonRef: fx,
+        onSelect: zx
+      } = xx;
       const {
-        t: Ab
-      } = (0, Fb.F)();
-      return (0, Pb.jsxs)(Ib, {
-        icon: (0, Pb.jsx)(Kb, {
-          itemName: Lb
+        t: kx
+      } = (0, sx.D)();
+      return (0, ox.jsxs)(Dx, {
+        icon: (0, ox.jsx)(Hx, {
+          itemName: px
         }),
-        name: Qb,
-        selected: Yb,
-        locked: Hb,
-        buttonRef: fb,
-        onSelect: mb,
-        children: [Vb && (0, Pb.jsx)("span", {
+        name: gx,
+        selected: Zx,
+        locked: Ux,
+        buttonRef: fx,
+        onSelect: zx,
+        children: [Px && (0, ox.jsx)("span", {
           className: "BoardBadge",
-          children: Ab(`${gb}:loadoutEquippedBadge`)
-        }), Hb && (0, Pb.jsx)("span", {
+          children: kx(`${Lx}:loadoutEquippedBadge`)
+        }), Ux && (0, ox.jsx)("span", {
           className: "BoardBadge Muted",
-          children: Ab(`${gb}:loadoutLocked`)
-        }), !Hb && (0, Pb.jsx)(bL.b, {
-          owned: Sb,
-          total: rb
+          children: kx(`${Lx}:loadoutLocked`)
+        }), !Ux && (0, ox.jsx)(xp.c, {
+          owned: bx,
+          total: Fx
         })]
       })
     }
 
-    function CL(bb) {
+    function Op(xx) {
       let {
-        view: Lb,
-        controller: Qb
-      } = bb;
-      const Yb = Lb.loadout,
-        Vb = xL();
-      if ("loadoutPerks" === Lb.slot) return (0, Pb.jsx)("div", {
+        view: px,
+        controller: gx
+      } = xx;
+      const Zx = px.loadout,
+        Px = hp();
+      if ("loadoutPerks" === px.slot) return (0, ox.jsx)("div", {
         className: "BoardTiles",
-        children: Yb.loadoutPerks.map((bb => (0, Pb.jsx)(tL, {
-          icon: bb.loadoutPerkIcon,
-          name: bb.loadoutPerkName,
-          selected: Lb.selectedId === bb.loadoutPerkId,
-          equipped: bb.loadoutPerkEquipped,
-          locked: !bb.loadoutPerkOwned,
+        children: Zx.loadoutPerks.map((xx => (0, ox.jsx)(tp, {
+          icon: xx.loadoutPerkIcon,
+          name: xx.loadoutPerkName,
+          selected: px.selectedId === xx.loadoutPerkId,
+          equipped: xx.loadoutPerkEquipped,
+          locked: !xx.loadoutPerkOwned,
           ownedTier: 0,
           tiers: 0,
-          buttonRef: Vb("wX", bb.loadoutPerkId),
+          buttonRef: Px("Cw", xx.loadoutPerkId),
           onSelect: () => {
-            Qb.select(bb.loadoutPerkId)
+            gx.select(xx.loadoutPerkId)
           }
-        }, bb.loadoutPerkId)))
+        }, xx.loadoutPerkId)))
       });
-      const Hb = VL(Yb, Lb.slot);
-      return (0, Pb.jsx)("div", {
+      const Ux = Pp(Zx, px.slot);
+      return (0, ox.jsx)("div", {
         className: "BoardTiles",
-        children: Hb.loadoutSlotOptions.map((bb => (0, Pb.jsx)(tL, {
-          icon: bb.loadoutOptionIcon,
-          name: bb.loadoutOptionName,
-          selected: Lb.selectedId === bb.loadoutOptionId,
-          equipped: Hb.loadoutSlotEquippedId === bb.loadoutOptionId,
-          locked: 0 === bb.loadoutOptionOwnedTier,
-          ownedTier: bb.loadoutOptionOwnedTier,
-          tiers: bb.loadoutOptionTiers.length,
-          buttonRef: Vb("wX", bb.loadoutOptionId),
+        children: Ux.loadoutSlotOptions.map((xx => (0, ox.jsx)(tp, {
+          icon: xx.loadoutOptionIcon,
+          name: xx.loadoutOptionName,
+          selected: px.selectedId === xx.loadoutOptionId,
+          equipped: Ux.loadoutSlotEquippedId === xx.loadoutOptionId,
+          locked: 0 === xx.loadoutOptionOwnedTier,
+          ownedTier: xx.loadoutOptionOwnedTier,
+          tiers: xx.loadoutOptionTiers.length,
+          buttonRef: Px("Cw", xx.loadoutOptionId),
           onSelect: () => {
-            Qb.select(bb.loadoutOptionId)
+            gx.select(xx.loadoutOptionId)
           }
-        }, bb.loadoutOptionId)))
+        }, xx.loadoutOptionId)))
       })
     }
 
-    function qL(bb) {
+    function Vp(xx) {
       let {
-        loadout: Lb
-      } = bb;
-      return (0, Pb.jsx)(Ob, {
-        coins: Lb.loadoutCoins,
-        children: Lb.loadoutHeldParts.filter((bb => bb.loadoutHeldPartAmount > 0)).map((bb => (0, Pb.jsx)(Mb, {
-          itemName: bb.loadoutHeldPartItem,
-          amount: bb.loadoutHeldPartAmount
-        }, bb.loadoutHeldPartCurrency)))
+        loadout: px
+      } = xx;
+      return (0, ox.jsx)(Qx, {
+        coins: px.loadoutCoins,
+        children: px.loadoutHeldParts.filter((xx => xx.loadoutHeldPartAmount > 0)).map((xx => (0, ox.jsx)(ex, {
+          itemName: xx.loadoutHeldPartItem,
+          amount: xx.loadoutHeldPartAmount
+        }, xx.loadoutHeldPartCurrency)))
       })
     }
 
-    function uL(bb) {
+    function Mp(xx) {
       let {
-        controller: Lb
-      } = bb;
-      const Qb = (0, Ab.h)(XL, Lb.getSnapshot()),
+        controller: px
+      } = xx;
+      const gx = (0, kx.h)(wp, px.getSnapshot()),
         {
-          t: Yb
-        } = (0, Fb.F)();
-      if (null === Qb.loadout) return null;
-      const Vb = Qb.notice;
-      return (0, Pb.jsx)(gL, {
-        view: Qb,
-        onDismiss: Lb.dismiss,
-        children: (0, Pb.jsxs)(eb, {
-          open: Qb.open,
-          onDismiss: Lb.dismiss,
-          title: Yb(`${gb}:loadoutTitle`),
+          t: Zx
+        } = (0, sx.D)();
+      if (null === gx.loadout) return null;
+      const Px = gx.notice;
+      return (0, ox.jsx)(Lp, {
+        view: gx,
+        onDismiss: px.dismiss,
+        children: (0, ox.jsxs)(Cx, {
+          open: gx.open,
+          onDismiss: px.dismiss,
+          title: Zx(`${Lx}:loadoutTitle`),
           className: "ContainmentLoadoutPanel",
-          headerExtra: (0, Pb.jsx)(qL, {
-            loadout: Qb.loadout
+          headerExtra: (0, ox.jsx)(Vp, {
+            loadout: gx.loadout
           }),
-          statusRefused: null === Vb || void 0 === Vb ? void 0 : Vb.loadoutNoticeRefused,
-          status: (0, Pb.jsxs)(Pb.Fragment, {
-            children: [(0, Pb.jsx)("span", {
+          statusRefused: null === Px || void 0 === Px ? void 0 : Px.loadoutNoticeRefused,
+          status: (0, ox.jsxs)(ox.Fragment, {
+            children: [(0, ox.jsx)("span", {
               className: "LoadoutRadioBadge",
-              children: Yb(`${gb}:loadoutRadioBadge`)
-            }), null !== Vb && Yb(`${gb}:${Vb.loadoutNoticeKey}`, {
-              name: Vb.loadoutNoticeName,
-              tier: (0, db.R)(Vb.loadoutNoticeTier),
-              max: String(Qb.loadout.loadoutMaxPerks)
+              children: Zx(`${Lx}:loadoutRadioBadge`)
+            }), null !== Px && Zx(`${Lx}:${Px.loadoutNoticeKey}`, {
+              name: Px.loadoutNoticeName,
+              tier: (0, Ax.O)(Px.loadoutNoticeTier),
+              max: String(gx.loadout.loadoutMaxPerks)
             })]
           }),
-          children: [(0, Pb.jsx)(BL, {
-            view: Qb,
-            controller: Lb
-          }), (0, Pb.jsx)(CL, {
-            view: Qb,
-            controller: Lb
-          }), (0, Pb.jsx)(OL, {
-            view: Qb,
-            controller: Lb
+          children: [(0, ox.jsx)(Kp, {
+            view: gx,
+            controller: px
+          }), (0, ox.jsx)(Op, {
+            view: gx,
+            controller: px
+          }), (0, ox.jsx)(Qp, {
+            view: gx,
+            controller: px
           })]
         })
       })
     }
 
-    function cL(bb, Lb, Qb) {
-      const Yb = bb.locatorEntries.find((bb => bb.locatorEntryId === Qb));
-      if (!Yb) return null;
-      const Vb = Yb.locatorEntryName;
-      if ("locatorDisarm" === Lb) return Yb.locatorEntryArmed ? {
-        board: yL(bb, null),
-        notice: WL("locatorNoticeDisarmed", Vb)
+    function Gp(xx, px, gx) {
+      const Zx = xx.locatorEntries.find((xx => xx.locatorEntryId === gx));
+      if (!Zx) return null;
+      const Px = Zx.locatorEntryName;
+      if ("locatorDisarm" === px) return Zx.locatorEntryArmed ? {
+        board: Sp(xx, null),
+        notice: ip("locatorNoticeDisarmed", Px)
       } : null;
-      if ("locatorArm" === Lb) return Yb.locatorEntryOwned && !Yb.locatorEntryArmed ? {
-        board: yL(bb, Qb),
-        notice: WL("locatorNoticeArmed", Vb)
+      if ("locatorArm" === px) return Zx.locatorEntryOwned && !Zx.locatorEntryArmed ? {
+        board: Sp(xx, gx),
+        notice: ip("locatorNoticeArmed", Px)
       } : null;
-      if (Yb.locatorEntryOwned || bb.locatorCoins < Yb.locatorEntryPrice) return null;
-      const Hb = yL({
-        ...bb,
-        locatorCoins: bb.locatorCoins - Yb.locatorEntryPrice
-      }, Qb);
+      if (Zx.locatorEntryOwned || xx.locatorCoins < Zx.locatorEntryPrice) return null;
+      const Ux = Sp({
+        ...xx,
+        locatorCoins: xx.locatorCoins - Zx.locatorEntryPrice
+      }, gx);
       return {
         board: {
-          ...Hb,
-          locatorEntries: Hb.locatorEntries.map((bb => bb.locatorEntryId === Qb ? {
-            ...bb,
+          ...Ux,
+          locatorEntries: Ux.locatorEntries.map((xx => xx.locatorEntryId === gx ? {
+            ...xx,
             locatorEntryOwned: !0
-          } : bb))
+          } : xx))
         },
-        notice: WL("locatorNoticeBought", Vb)
+        notice: ip("locatorNoticeBought", Px)
       }
     }
 
-    function yL(bb, Lb) {
+    function Sp(xx, px) {
       return {
-        ...bb,
-        locatorEntries: bb.locatorEntries.map((bb => {
-          const Qb = bb.locatorEntryId === Lb;
-          return bb.locatorEntryArmed === Qb ? bb : {
-            ...bb,
-            locatorEntryArmed: Qb
+        ...xx,
+        locatorEntries: xx.locatorEntries.map((xx => {
+          const gx = xx.locatorEntryId === px;
+          return xx.locatorEntryArmed === gx ? xx : {
+            ...xx,
+            locatorEntryArmed: gx
           }
         }))
       }
     }
 
-    function WL(bb, Lb) {
+    function ip(xx, px) {
       return {
-        locatorNoticeKey: bb,
+        locatorNoticeKey: xx,
         locatorNoticeRefused: !1,
-        locatorNoticeName: Lb
+        locatorNoticeName: px
       }
     }
-    const DL = "containmentLocatorView";
-    class UL extends LL {
-      constructor(bb, Lb, Qb, Yb) {
-        super(bb, Lb, Qb, Yb, ((bb, Lb) => ({
+    const rp = "containmentLocatorView";
+    class mp extends pp {
+      constructor(xx, px, gx, Zx) {
+        super(xx, px, gx, Zx, ((xx, px) => ({
           messageType: "containmentLocatorAction",
           data: {
-            locatorAction: bb,
-            locatorAnomalyId: Lb
+            locatorAction: xx,
+            locatorAnomalyId: px
           }
-        })), cL), this.snapshot = this.buildSnapshot()
+        })), Gp), this.snapshot = this.buildSnapshot()
       }
-      messageOpens(bb) {
-        return bb.locatorMessageOpens
+      messageOpens(xx) {
+        return xx.locatorMessageOpens
       }
-      messageNotice(bb) {
-        return bb.locatorNotice
+      messageNotice(xx) {
+        return xx.locatorNotice
       }
-      openingSelection(bb) {
-        var Lb;
-        const Qb = bb.locatorEntries;
-        return (null !== (Lb = Qb.find((bb => bb.locatorEntryArmed))) && void 0 !== Lb ? Lb : Qb[0]).locatorEntryId
+      openingSelection(xx) {
+        var px;
+        const gx = xx.locatorEntries;
+        return (null !== (px = gx.find((xx => xx.locatorEntryArmed))) && void 0 !== px ? px : gx[0]).locatorEntryId
       }
       buildSnapshot() {
         return {
@@ -1565,397 +1523,439 @@ export const modules = {
         }
       }
     }
-    const ZL = {
-        locatorContained: `${gb}:locatorFlavourContained`,
-        locatorEncountered: `${gb}:locatorFlavourEncountered`,
-        locatorUnseen: `${gb}:locatorFlavourUnseen`
+    const Ep = {
+        locatorContained: `${Lx}:locatorFlavourContained`,
+        locatorEncountered: `${Lx}:locatorFlavourEncountered`,
+        locatorUnseen: `${Lx}:locatorFlavourUnseen`
       },
-      nL = {
+      jp = {
         codexAnyDifficulty: null,
-        codexNormalOnly: `${gb}:locatorAttunedNormal`,
-        codexHardOnly: `${gb}:locatorAttunedHard`
+        codexNormalOnly: `${Lx}:locatorAttunedNormal`,
+        codexHardOnly: `${Lx}:locatorAttunedHard`
       };
 
-    function vL() {
-      return (0, Pb.jsx)(Pb.Fragment, {
+    function Rp() {
+      return (0, ox.jsx)(ox.Fragment, {
         children: Array.from({
           length: 5
-        }, ((bb, Lb) => (0, Pb.jsx)("span", {
+        }, ((xx, px) => (0, ox.jsx)("span", {
           className: "LocatorFly",
-          children: (0, Pb.jsx)("img", {
+          children: (0, ox.jsx)("img", {
             src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
             alt: "",
             draggable: !1
           })
-        }, Lb)))
+        }, px)))
       })
     }
 
-    function RL(bb) {
+    function Ap(xx) {
       let {
-        entry: Lb
-      } = bb;
+        entry: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Fb.F)();
-      return Lb.locatorEntryArmed ? (0, Pb.jsx)("span", {
+        t: gx
+      } = (0, sx.D)();
+      return px.locatorEntryArmed ? (0, ox.jsx)("span", {
         className: "BoardBadge Armed",
-        children: Qb(`${gb}:locatorArmedBadge`)
-      }) : Lb.locatorEntryOwned ? (0, Pb.jsx)("span", {
+        children: gx(`${Lx}:locatorArmedBadge`)
+      }) : px.locatorEntryOwned ? (0, ox.jsx)("span", {
         className: "BoardBadge",
-        children: Qb(`${gb}:locatorOwnedBadge`)
+        children: gx(`${Lx}:locatorOwnedBadge`)
       }) : null
     }
 
-    function dL(bb) {
+    function xg(xx) {
       let {
-        entry: Lb,
-        coins: Qb,
-        inTile: Yb = !1
-      } = bb;
-      return (0, Pb.jsx)(Mb, {
-        itemName: Jb,
-        amount: Lb.locatorEntryPrice,
-        zA: Qb,
-        inTile: Yb
+        entry: px,
+        coins: gx,
+        inTile: Zx = !1
+      } = xx;
+      return (0, ox.jsx)(ex, {
+        itemName: Tx,
+        amount: px.locatorEntryPrice,
+        vk: gx,
+        inTile: Zx
       })
     }
 
-    function bQ(bb) {
+    function pg(xx) {
       let {
-        view: Lb,
-        controller: Qb,
-        entry: Yb
-      } = bb;
+        view: px,
+        controller: gx,
+        entry: Zx
+      } = xx;
       const {
-        t: Vb
-      } = (0, Fb.F)(), Hb = Yb.locatorEntryId, Sb = Lb.locators.locatorEntries.find((bb => bb.locatorEntryArmed && bb !== Yb));
-      return (0, Pb.jsxs)("div", {
+        t: Px
+      } = (0, sx.D)(), Ux = Zx.locatorEntryId, bx = px.locators.locatorEntries.find((xx => xx.locatorEntryArmed && xx !== Zx));
+      return (0, ox.jsxs)("div", {
         className: "BoardActions",
-        children: [Yb.locatorEntryArmed && (0, Pb.jsx)(Gb.ab, {
-          disabled: Lb.pending,
+        children: [Zx.locatorEntryArmed && (0, ox.jsx)(Nx.S, {
+          disabled: px.pending,
           onClick: () => {
-            Qb.act("locatorDisarm", Hb)
+            gx.act("locatorDisarm", Ux)
           },
-          children: Vb(`${gb}:locatorDisarm`)
-        }), Yb.locatorEntryOwned && !Yb.locatorEntryArmed && (0, Pb.jsx)(Gb.e, {
-          disabled: Lb.pending,
+          children: Px(`${Lx}:locatorDisarm`)
+        }), Zx.locatorEntryOwned && !Zx.locatorEntryArmed && (0, ox.jsx)(Nx.g, {
+          disabled: px.pending,
           onClick: () => {
-            Qb.act("locatorArm", Hb)
+            gx.act("locatorArm", Ux)
           },
-          children: Vb(`${gb}:locatorArm`)
-        }), !Yb.locatorEntryOwned && (0, Pb.jsxs)("div", {
+          children: Px(`${Lx}:locatorArm`)
+        }), !Zx.locatorEntryOwned && (0, ox.jsxs)("div", {
           className: "LocatorBuy",
-          children: [(0, Pb.jsx)(dL, {
-            entry: Yb,
-            coins: Lb.locators.locatorCoins
-          }), (0, Pb.jsx)(Gb.m, {
-            disabled: Lb.locators.locatorCoins < Yb.locatorEntryPrice || Lb.pending,
+          children: [(0, ox.jsx)(xg, {
+            entry: Zx,
+            coins: px.locators.locatorCoins
+          }), (0, ox.jsx)(Nx.p, {
+            disabled: px.locators.locatorCoins < Zx.locatorEntryPrice || px.pending,
             onClick: () => {
-              Qb.act("locatorBuy", Hb)
+              gx.act("locatorBuy", Ux)
             },
-            children: Vb(`${gb}:locatorBuy`)
+            children: Px(`${Lx}:locatorBuy`)
           })]
-        }), Sb && !Yb.locatorEntryArmed && (0, Pb.jsx)("span", {
+        }), bx && !Zx.locatorEntryArmed && (0, ox.jsx)("span", {
           className: "BoardHint",
-          children: Vb(`${gb}:locatorReplacesHint`, {
-            name: Sb.locatorEntryName
+          children: Px(`${Lx}:locatorReplacesHint`, {
+            name: bx.locatorEntryName
           })
         })]
       })
     }
 
-    function LQ(bb) {
+    function gg(xx) {
       let {
-        entry: Lb
-      } = bb;
-      return "locatorUnseen" === Lb.locatorEntryStanding ? (0, Pb.jsx)(Kb, {
+        entry: px
+      } = xx;
+      return "locatorUnseen" === px.locatorEntryStanding ? (0, ox.jsx)(Hx, {
         itemName: "Compass"
-      }) : (0, Pb.jsx)(pb, {
-        anomalyId: Lb.locatorEntryId,
-        caught: "locatorContained" === Lb.locatorEntryStanding
+      }) : (0, ox.jsx)(Bx, {
+        anomalyId: px.locatorEntryId,
+        caught: "locatorContained" === px.locatorEntryStanding
       })
     }
 
-    function QQ(bb) {
+    function Zg(xx) {
       let {
-        view: Lb,
-        controller: Qb,
-        entry: Yb
-      } = bb;
+        view: px,
+        controller: gx,
+        entry: Zx
+      } = xx;
       const {
-        t: Vb
-      } = (0, Fb.F)(), Hb = nL[Yb.locatorEntryDifficulty];
-      return (0, Pb.jsxs)("section", {
+        t: Px
+      } = (0, sx.D)(), Ux = jp[Zx.locatorEntryDifficulty];
+      return (0, ox.jsxs)("section", {
         className: "BoardDetail",
-        children: [(0, Pb.jsxs)("div", {
-          className: mb()("LocatorLabel", {
-            Armed: Yb.locatorEntryArmed
+        children: [(0, ox.jsxs)("div", {
+          className: zx()("LocatorLabel", {
+            Armed: Zx.locatorEntryArmed
           }),
-          children: [(0, Pb.jsx)(Eb, {
-            icon: (0, Pb.jsx)(LQ, {
-              entry: Yb
+          children: [(0, ox.jsx)(Jx, {
+            icon: (0, ox.jsx)(gg, {
+              entry: Zx
             }),
-            name: Vb(`${gb}:locatorName`, {
-              name: Yb.locatorEntryName
+            name: Px(`${Lx}:locatorName`, {
+              name: Zx.locatorEntryName
             }),
-            children: (0, Pb.jsx)(RL, {
-              entry: Yb
+            children: (0, ox.jsx)(Ap, {
+              entry: Zx
             })
-          }), (0, Pb.jsx)("p", {
+          }), (0, ox.jsx)("p", {
             className: "BoardDescription",
-            children: Vb(Yb.locatorEntryArmed ? `${gb}:locatorFlavourArmed` : ZL[Yb.locatorEntryStanding])
-          }), null !== Hb && (0, Pb.jsx)("p", {
+            children: Px(Zx.locatorEntryArmed ? `${Lx}:locatorFlavourArmed` : Ep[Zx.locatorEntryStanding])
+          }), null !== Ux && (0, ox.jsx)("p", {
             className: "LocatorAttuned",
-            children: Vb(Hb)
-          }), (0, Pb.jsx)("p", {
+            children: Px(Ux)
+          }), (0, ox.jsx)("p", {
             className: "BoardDescription LocatorUsage",
-            children: Vb(`${gb}:locatorUsage`)
+            children: Px(`${Lx}:locatorUsage`)
           })]
-        }), (0, Pb.jsx)(bQ, {
-          view: Lb,
-          controller: Qb,
-          entry: Yb
+        }), (0, ox.jsx)(pg, {
+          view: px,
+          controller: gx,
+          entry: Zx
         })]
       })
     }
 
-    function YQ(bb) {
+    function Pg(xx) {
       let {
-        controller: Lb
-      } = bb;
-      const Qb = (0, Ab.h)(DL, Lb.getSnapshot()),
+        controller: px
+      } = xx;
+      const gx = (0, kx.h)(rp, px.getSnapshot()),
         {
-          t: Yb
-        } = (0, Fb.F)(),
-        Vb = Qb.locators;
-      if (null === Vb) return null;
-      const Hb = Vb.locatorEntries.find((bb => bb.locatorEntryId === Qb.selectedId)),
-        Sb = Qb.notice;
-      return (0, Pb.jsxs)(eb, {
-        open: Qb.open,
-        onDismiss: Lb.dismiss,
-        title: Yb(`${gb}:locatorTitle`),
+          t: Zx
+        } = (0, sx.D)(),
+        Px = gx.locators;
+      if (null === Px) return null;
+      const Ux = Px.locatorEntries.find((xx => xx.locatorEntryId === gx.selectedId)),
+        bx = gx.notice;
+      return (0, ox.jsxs)(Cx, {
+        open: gx.open,
+        onDismiss: px.dismiss,
+        title: Zx(`${Lx}:locatorTitle`),
         className: "ContainmentLocatorPanel",
-        decor: (0, Pb.jsx)(vL, {}),
-        headerExtra: (0, Pb.jsx)(Ob, {
-          coins: Vb.locatorCoins
+        decor: (0, ox.jsx)(Rp, {}),
+        headerExtra: (0, ox.jsx)(Qx, {
+          coins: Px.locatorCoins
         }),
-        statusRefused: null === Sb || void 0 === Sb ? void 0 : Sb.locatorNoticeRefused,
-        status: (0, Pb.jsxs)(Pb.Fragment, {
-          children: [(0, Pb.jsx)("span", {
+        statusRefused: null === bx || void 0 === bx ? void 0 : bx.locatorNoticeRefused,
+        status: (0, ox.jsxs)(ox.Fragment, {
+          children: [(0, ox.jsx)("span", {
             className: "LocatorKeeperBadge",
-            children: Yb(`${gb}:locatorKeeperName`)
-          }), null !== Sb && Yb(`${gb}:${Sb.locatorNoticeKey}`, {
-            name: Sb.locatorNoticeName
+            children: Zx(`${Lx}:locatorKeeperName`)
+          }), null !== bx && Zx(`${Lx}:${bx.locatorNoticeKey}`, {
+            name: bx.locatorNoticeName
           })]
         }),
-        children: [(0, Pb.jsx)("div", {
+        children: [(0, ox.jsx)("div", {
           className: "BoardTiles",
-          children: Vb.locatorEntries.map((bb => (0, Pb.jsxs)(Ib, {
-            icon: (0, Pb.jsx)(LQ, {
-              entry: bb
+          children: Px.locatorEntries.map((xx => (0, ox.jsxs)(Dx, {
+            icon: (0, ox.jsx)(gg, {
+              entry: xx
             }),
-            name: bb.locatorEntryName,
-            selected: bb === Hb,
+            name: xx.locatorEntryName,
+            selected: xx === Ux,
             locked: !1,
-            className: mb()("LocatorTag", {
-              Armed: bb.locatorEntryArmed
+            className: zx()("LocatorTag", {
+              Armed: xx.locatorEntryArmed
             }),
             onSelect: () => {
-              Lb.select(bb.locatorEntryId)
+              px.select(xx.locatorEntryId)
             },
-            children: [(0, Pb.jsx)(RL, {
-              entry: bb
-            }), !bb.locatorEntryOwned && (0, Pb.jsx)(dL, {
-              entry: bb,
-              coins: Vb.locatorCoins,
+            children: [(0, ox.jsx)(Ap, {
+              entry: xx
+            }), !xx.locatorEntryOwned && (0, ox.jsx)(xg, {
+              entry: xx,
+              coins: Px.locatorCoins,
               inTile: !0
             })]
-          }, bb.locatorEntryId)))
-        }), (0, Pb.jsx)(QQ, {
-          view: Qb,
-          controller: Lb,
-          entry: Hb
+          }, xx.locatorEntryId)))
+        }), (0, ox.jsx)(Zg, {
+          view: gx,
+          controller: px,
+          entry: Ux
         })]
       })
     }
 
-    function VQ(bb) {
+    function Ug(xx) {
       let {
-        loadout: Lb,
-        codex: Qb,
-        locator: Yb
-      } = bb;
-      return (0, Pb.jsxs)(Pb.Fragment, {
-        children: [(0, Pb.jsx)(uL, {
-          controller: Lb
-        }), (0, Pb.jsx)(Rb, {
-          controller: Qb
-        }), (0, Pb.jsx)(YQ, {
-          controller: Yb
+        loadout: px,
+        codex: gx,
+        locator: Zx
+      } = xx;
+      return (0, ox.jsxs)(ox.Fragment, {
+        children: [(0, ox.jsx)(Mp, {
+          controller: px
+        }), (0, ox.jsx)(Rx, {
+          controller: gx
+        }), (0, ox.jsx)(Pg, {
+          controller: Zx
         })]
       })
     }
-    var HQ = Qb(42085);
-    class SQ {
-      constructor(bb) {
-        this.sendMessageToServer = bb, this.replyTimer = null, this.listeners = new Set
+    var bg = gx(42135);
+    class Fg {
+      constructor(xx) {
+        this.sendMessageToServer = xx, this.replyTimer = null, this.listeners = new Set
       }
       isPending() {
         return null !== this.replyTimer
       }
-      send(bb, Lb) {
+      send(xx, px) {
         return !this.isPending() && (this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, Lb(), this.notify()
-        }), HQ.d), this.sendMessageToServer(bb), this.notify(), !0)
+          this.replyTimer = null, px(), this.notify()
+        }), bg.b), this.sendMessageToServer(xx), this.notify(), !0)
       }
       settle() {
         return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
       dispose() {
         this.settle(), this.listeners.clear()
       }
       notify() {
-        for (const bb of this.listeners) bb()
+        for (const xx of this.listeners) xx()
       }
     }
-    var rQ = Qb(42201);
-    const fQ = new Map([
-      ["npc_general", kL],
-      ["npc_tentacle_guy", rQ]
+    var fg = gx(42237);
+    const zg = new Map([
+      ["npc_general", Ip],
+      ["npc_tentacle_guy", fg]
     ]);
 
-    function mQ(bb) {
-      const Lb = fQ.get(bb);
-      if (void 0 === Lb) return null;
-      const Qb = document.createElement("img");
-      return Qb.src = Lb, Qb.alt = "", Qb.draggable = !1, Qb.style.imageRendering = "pixelated", Qb
+    function kg(xx) {
+      const px = zg.get(xx);
+      if (void 0 === px) return null;
+      const gx = document.createElement("img");
+      return gx.src = px, gx.alt = "", gx.draggable = !1, gx.style.imageRendering = "pixelated", gx
     }
-    const AQ = function() {
-      let bb, Lb = !1,
-        Qb = null,
-        fb = null;
-      const mb = [],
-        Ab = bb => {
-          for (const Lb of mb) Lb !== bb && Lb.close();
-          (0, rb.B)()
+    const sg = function() {
+      let xx, px = !1,
+        gx = null,
+        fx = null;
+      const zx = [],
+        kx = xx => {
+          for (const px of zx) px !== xx && px.close();
+          (0, Fx.G)()
         },
-        Fb = bb => {
-          bb && (0, rb.o)()
+        sx = xx => {
+          xx && (0, Fx.t)()
         },
-        wb = new SQ((Lb => {
-          bb.sendMessageToServer(Lb.messageType, Lb.data)
+        ax = new Fg((px => {
+          xx.sendMessageToServer(px.messageType, px.data)
         })),
-        Xb = new GL((bb => {
-          Sb.i.YF(XL, bb, !0)
-        }), Ab, Fb, wb),
-        Gb = new tb((bb => {
-          Sb.i.YF(hb, bb, !0)
-        }), Ab, Fb),
-        Tb = new UL((bb => {
-          Sb.i.YF(DL, bb, !0)
-        }), Ab, Fb, wb);
-      mb.push(Xb, Gb, Tb);
+        wx = new Np((xx => {
+          bx.m.Ak(wp, xx, !0)
+        }), kx, sx, ax),
+        Nx = new tx((xx => {
+          bx.m.Ak(Wx, xx, !0)
+        }), kx, sx),
+        lx = new mp((xx => {
+          bx.m.Ak(rp, xx, !0)
+        }), kx, sx, ax);
+      zx.push(wx, Nx, lx);
       return {
-        onCreate: Lb => {
-          bb = Lb, Qb = (0, rb.J)(null, {
-            content: (0, Yb.createElement)(VQ, {
-              loadout: Xb,
-              codex: Gb,
-              locator: Tb
+        onCreate: px => {
+          xx = px, gx = (0, Fx.W)(null, {
+            content: (0, Zx.createElement)(Ug, {
+              loadout: wx,
+              codex: Nx,
+              locator: lx
             }),
             onClose: () => {
-              for (const bb of mb) bb.close()
+              for (const xx of zx) xx.close()
             }
-          }), fb = (0, Hb.d)(mQ)
+          }), fx = (0, Ux.c)(kg)
         },
-        onReceivedMessageFromServer: (bb, Lb) => {
-          "containmentLoadout" === bb ? Xb.JF(Lb) : "containmentLoadoutClose" === bb ? Xb.isOpen() && (Xb.close(), (0, rb.m)()) : "containmentCodex" === bb ? Gb.JF(Lb) : "containmentLocator" === bb && Tb.JF(Lb)
+        onReceivedMessageFromServer: (xx, px) => {
+          "containmentLoadout" === xx ? wx.Ls(px) : "containmentLoadoutClose" === xx ? wx.isOpen() && (wx.close(), (0, Fx.p)()) : "containmentCodex" === xx ? Nx.Ls(px) : "containmentLocator" === xx && lx.Ls(px)
         },
-        pF: () => {
-          Lb || Vb.c.get("loadingOverlayVisible") || (Lb = !0, bb.sendMessageToServer("containmentEntered", null))
+        Hs: () => {
+          px || Px.e.get("loadingOverlayVisible") || (px = !0, xx.sendMessageToServer("containmentEntered", null))
         },
         onClose: () => {
-          var bb, Lb;
-          null === (bb = Qb) || void 0 === bb || bb(), Qb = null, null === (Lb = fb) || void 0 === Lb || Lb(), fb = null;
-          for (const Qb of mb) Qb.dispose();
-          wb.dispose()
+          var xx, px;
+          null === (xx = gx) || void 0 === xx || xx(), gx = null, null === (px = fx) || void 0 === px || px(), fx = null;
+          for (const gx of zx) gx.dispose();
+          ax.dispose()
         }
       }
     }
   },
-  43103: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  43161: (xx, px, gx) => {
+    var Zx = {
+      "./breach-zero-uncaught.webp": 43163,
+      "./breach-zero.webp": 43166,
+      "./brood-father-uncaught.webp": 43175,
+      "./brood-father.webp": 43182,
+      "./carousel-uncaught.webp": 43184,
+      "./carousel.webp": 43188,
+      "./deadlock-uncaught.webp": 43197,
+      "./deadlock.webp": 43199,
+      "./doom-warlord-uncaught.webp": 43202,
+      "./doom-warlord.webp": 43204,
+      "./frost-revenant-uncaught.webp": 43207,
+      "./frost-revenant.webp": 43209,
+      "./hollow-choir-uncaught.webp": 43213,
+      "./hollow-choir.webp": 43215,
+      "./magma-warden-uncaught.webp": 43220,
+      "./magma-warden.webp": 43223,
+      "./patient-zero-uncaught.webp": 43227,
+      "./patient-zero.webp": 43234,
+      "./siege-engine-uncaught.webp": 43242,
+      "./siege-engine.webp": 43248,
+      "./warp-stalker-uncaught.webp": 43254,
+      "./warp-stalker.webp": 43258
+    };
+
+    function Px(xx) {
+      var px = Ux(xx);
+      return gx(px)
+    }
+
+    function Ux(xx) {
+      if (!gx.o(Zx, xx)) {
+        var px = new Error("Cannot find module '" + xx + "'");
+        throw px.code = "MODULE_NOT_FOUND", px
+      }
+      return Zx[xx]
+    }
+    Px.keys = function() {
+      return Object.keys(Zx)
+    }, Px.resolve = Ux, xx.exports = Px, Px.id = 43161
   },
-  43106: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  43163: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
   },
-  43115: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  43166: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
   },
-  43122: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  43175: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
   },
-  43125: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  43182: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/brood-father.e48391955a574c1155fa.webp"
   },
-  43128: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  43184: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
   },
-  43133: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  43188: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
   },
-  43138: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  43197: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
   },
-  43146: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  43199: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
   },
-  43153: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  43202: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
   },
-  43160: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  43204: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
   },
-  43162: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  43207: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
   },
-  43169: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  43209: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
   },
-  43176: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  43213: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
   },
-  43185: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  43215: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
   },
-  43188: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  43220: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
   },
-  43194: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  43223: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
   },
-  43196: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  43227: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
   },
-  43202: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  43234: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
   },
-  43205: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  43242: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
   },
-  43212: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  43248: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
   },
-  43219: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
+  43254: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  },
+  43258: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

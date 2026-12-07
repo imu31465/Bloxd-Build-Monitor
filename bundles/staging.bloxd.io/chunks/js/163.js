@@ -1,796 +1,796 @@
 export const id = 163;
 export const ids = [163];
 export const modules = {
-  8637: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      loadPageShaderPackCompiler: () => GL
+  8695: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      loadPageShaderPackCompiler: () => Np
     });
-    var Yb = {};
-    Qb.r(Yb), Qb.d(Yb, {
-      arb: () => Vb,
-      f4: () => Hb,
-      default: () => Wb,
-      lrb: () => Sb,
-      Nrb: () => rb,
-      initSync: () => yb,
-      Or: () => fb,
-      srb: () => mb,
-      xrb: () => Ab,
-      zrb: () => Fb,
-      rC: () => wb,
-      Prb: () => Xb,
-      o4: () => Gb,
-      grb: () => Tb
+    var Zx = {};
+    gx.r(Zx), gx.d(Zx, {
+      Ubx: () => Px,
+      oV: () => Ux,
+      default: () => ux,
+      bbx: () => bx,
+      Fbx: () => Fx,
+      initSync: () => Sx,
+      Ks: () => fx,
+      fbx: () => zx,
+      zbx: () => kx,
+      kbx: () => sx,
+      pB: () => ax,
+      sbx: () => wx,
+      JV: () => Nx,
+      abx: () => lx
     });
-    class Vb {
-      static __wrap(bb) {
-        const Lb = Object.create(Vb.prototype);
-        return Lb.__wbg_ptr = bb, ib.register(Lb, Lb.__wbg_ptr, Lb), Lb
+    class Px {
+      static __wrap(xx) {
+        const px = Object.create(Px.prototype);
+        return px.__wbg_ptr = xx, cx.register(px, px.__wbg_ptr, px), px
       }
       __destroy_into_raw() {
-        const bb = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, ib.unregister(this), bb
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, cx.unregister(this), xx
       }
       free() {
-        const bb = this.__destroy_into_raw();
-        qb.RlcG(bb, 0)
+        const xx = this.__destroy_into_raw();
+        Vx.YUI8(xx, 0)
       }
-      get Jrb() {
-        let bb, Lb;
+      get wbx() {
+        let xx, px;
         try {
-          const Qb = qb.wDc8(this.__wbg_ptr);
-          return bb = Qb[0], Lb = Qb[1], zb(Qb[0], Qb[1])
+          const gx = Vx.YOpt(this.__wbg_ptr);
+          return xx = gx[0], px = gx[1], nx(gx[0], gx[1])
         } finally {
-          qb.QQJ7(bb, Lb, 1)
+          Vx.V1Dj(xx, px, 1)
         }
       }
       get features() {
-        const bb = qb.TtnJ(this.__wbg_ptr);
-        var Lb = lb(bb[0], bb[1]);
-        return qb.QQJ7(bb[0], 4 * bb[1], 4), Lb
+        const xx = Vx.UJtt(this.__wbg_ptr);
+        var px = dx(xx[0], xx[1]);
+        return Vx.V1Dj(xx[0], 4 * xx[1], 4), px
       }
       get hooks() {
-        const bb = qb.FwLL(this.__wbg_ptr);
-        var Lb = Nb(bb[0], bb[1]).slice();
-        return qb.QQJ7(bb[0], 1 * bb[1], 1), Lb
+        const xx = Vx.Stsj(this.__wbg_ptr);
+        var px = Yx(xx[0], xx[1]).slice();
+        return Vx.V1Dj(xx[0], 1 * xx[1], 1), px
       }
-      mapValidationMessage(bb, Lb, Qb, Yb, Vb) {
-        let Hb, Sb;
+      mapValidationMessage(xx, px, gx, Zx, Px) {
+        let Ux, bx;
         try {
-          const mb = qb.jDPb(this.__wbg_ptr, bb, Lb, Qb, ab(Yb), ab(Vb));
-          var rb = mb[0],
-            fb = mb[1];
-          if (mb[3]) throw rb = 0, fb = 0, Ib(mb[2]);
-          return Hb = rb, Sb = fb, zb(rb, fb)
+          const zx = Vx.tXa8(this.__wbg_ptr, xx, px, gx, vx(Zx), vx(Px));
+          var Fx = zx[0],
+            fx = zx[1];
+          if (zx[3]) throw Fx = 0, fx = 0, Dx(zx[2]);
+          return Ux = Fx, bx = fx, nx(Fx, fx)
         } finally {
-          qb.QQJ7(Hb, Sb, 1)
+          Vx.V1Dj(Ux, bx, 1)
         }
       }
       get moduleCodes() {
-        const bb = qb.S4vK(this.__wbg_ptr);
-        var Lb = lb(bb[0], bb[1]);
-        return qb.QQJ7(bb[0], 4 * bb[1], 4), Lb
+        const xx = Vx.sLYU(this.__wbg_ptr);
+        var px = dx(xx[0], xx[1]);
+        return Vx.V1Dj(xx[0], 4 * xx[1], 4), px
       }
-      get erb() {
-        let bb, Lb;
+      get Nbx() {
+        let xx, px;
         try {
-          const Qb = qb.o1UV(this.__wbg_ptr);
-          return bb = Qb[0], Lb = Qb[1], zb(Qb[0], Qb[1])
+          const gx = Vx.pk43(this.__wbg_ptr);
+          return xx = gx[0], px = gx[1], nx(gx[0], gx[1])
         } finally {
-          qb.QQJ7(bb, Lb, 1)
+          Vx.V1Dj(xx, px, 1)
         }
       }
       get reads() {
-        const bb = qb.Vszv(this.__wbg_ptr);
-        var Lb = lb(bb[0], bb[1]);
-        return qb.QQJ7(bb[0], 4 * bb[1], 4), Lb
+        const xx = Vx.M90c(this.__wbg_ptr);
+        var px = dx(xx[0], xx[1]);
+        return Vx.V1Dj(xx[0], 4 * xx[1], 4), px
       }
       get validationModuleCodes() {
-        const bb = qb.TWIE(this.__wbg_ptr);
-        var Lb = lb(bb[0], bb[1]);
-        return qb.QQJ7(bb[0], 4 * bb[1], 4), Lb
+        const xx = Vx.k8pW(this.__wbg_ptr);
+        var px = dx(xx[0], xx[1]);
+        return Vx.V1Dj(xx[0], 4 * xx[1], 4), px
       }
       get validationModuleKeys() {
-        const bb = qb.uJSA(this.__wbg_ptr);
-        var Lb = Nb(bb[0], bb[1]).slice();
-        return qb.QQJ7(bb[0], 1 * bb[1], 1), Lb
+        const xx = Vx.cDty(this.__wbg_ptr);
+        var px = Yx(xx[0], xx[1]).slice();
+        return Vx.V1Dj(xx[0], 1 * xx[1], 1), px
       }
       get variantFlags() {
-        const bb = qb.TWkd(this.__wbg_ptr);
-        var Lb, Qb, Yb = (Lb = bb[0], Qb = bb[1], Lb >>>= 0, (null !== Pb && 0 !== Pb.byteLength || (Pb = new Uint16Array(qb.memory.buffer)), Pb).subarray(Lb / 2, Lb / 2 + Qb)).slice();
-        return qb.QQJ7(bb[0], 2 * bb[1], 2), Yb
+        const xx = Vx.vTmE(this.__wbg_ptr);
+        var px, gx, Zx = (px = xx[0], gx = xx[1], px >>>= 0, (null !== ox && 0 !== ox.byteLength || (ox = new Uint16Array(Vx.memory.buffer)), ox).subarray(px / 2, px / 2 + gx)).slice();
+        return Vx.V1Dj(xx[0], 2 * xx[1], 2), Zx
       }
-      get Krb() {
-        let bb, Lb;
+      get lbx() {
+        let xx, px;
         try {
-          const Qb = qb.FXSw(this.__wbg_ptr);
-          return bb = Qb[0], Lb = Qb[1], zb(Qb[0], Qb[1])
+          const gx = Vx.K1NT(this.__wbg_ptr);
+          return xx = gx[0], px = gx[1], nx(gx[0], gx[1])
         } finally {
-          qb.QQJ7(bb, Lb, 1)
+          Vx.V1Dj(xx, px, 1)
         }
       }
     }
 
-    function Hb(bb, Lb, Qb, Yb, Hb, Sb, rb) {
-      const fb = jb(bb, qb.GKKL),
-        mb = ub,
-        Ab = jb(Lb, qb.GKKL),
-        Fb = ub,
-        wb = jb(Qb, qb.GKKL),
-        Xb = ub,
-        Gb = ob(Yb, qb.GKKL),
-        Tb = ub,
-        kb = jb(Hb, qb.GKKL),
-        ib = ub,
-        ab = jb(Sb, qb.GKKL),
-        lb = ub,
-        Nb = jb(rb, qb.GKKL),
-        sb = ub,
-        xb = qb.duV8(fb, mb, Ab, Fb, wb, Xb, Gb, Tb, kb, ib, ab, lb, Nb, sb);
-      if (xb[2]) throw Ib(xb[1]);
-      return Vb.__wrap(xb[0])
+    function Ux(xx, px, gx, Zx, Ux, bx, Fx) {
+      const fx = yx(xx, Vx.HwJw),
+        zx = Mx,
+        kx = yx(px, Vx.HwJw),
+        sx = Mx,
+        ax = yx(gx, Vx.HwJw),
+        wx = Mx,
+        Nx = Xx(Zx, Vx.HwJw),
+        lx = Mx,
+        Ix = yx(Ux, Vx.HwJw),
+        cx = Mx,
+        vx = yx(bx, Vx.HwJw),
+        dx = Mx,
+        Yx = yx(Fx, Vx.HwJw),
+        qx = Mx,
+        hx = Vx.PNQq(fx, zx, kx, sx, ax, wx, Nx, lx, Ix, cx, vx, dx, Yx, qx);
+      if (hx[2]) throw Dx(hx[1]);
+      return Px.__wrap(hx[0])
     }
 
-    function Sb() {
-      const bb = qb.MM2D();
-      var Lb = lb(bb[0], bb[1]);
-      return qb.QQJ7(bb[0], 4 * bb[1], 4), Lb
+    function bx() {
+      const xx = Vx.nOIO();
+      var px = dx(xx[0], xx[1]);
+      return Vx.V1Dj(xx[0], 4 * xx[1], 4), px
     }
 
-    function rb() {
-      const bb = qb.dQBX();
-      var Lb = lb(bb[0], bb[1]);
-      return qb.QQJ7(bb[0], 4 * bb[1], 4), Lb
+    function Fx() {
+      const xx = Vx.Un21();
+      var px = dx(xx[0], xx[1]);
+      return Vx.V1Dj(xx[0], 4 * xx[1], 4), px
     }
 
-    function fb() {
-      qb.OnJN()
+    function fx() {
+      Vx.AmKa()
     }
 
-    function mb(bb, Lb, Qb, Yb, Vb) {
-      let Hb, Sb;
+    function zx(xx, px, gx, Zx, Px) {
+      let Ux, bx;
       try {
-        const mb = jb(bb, qb.GKKL),
-          Ab = ub,
-          Fb = ob(Lb, qb.GKKL),
-          wb = ub,
-          Xb = jb(Qb, qb.GKKL),
-          Gb = ub,
-          Tb = ob(Yb, qb.GKKL),
-          kb = ub,
-          ib = function(bb, Lb) {
-            const Qb = Lb(1 * bb.length, 1) >>> 0;
-            return eb().set(bb, Qb / 1), ub = bb.length, Qb
-          }(Vb, qb.GKKL),
-          ab = ub,
-          lb = qb.Esxh(mb, Ab, Fb, wb, Xb, Gb, Tb, kb, ib, ab);
-        var rb = lb[0],
-          fb = lb[1];
-        if (lb[3]) throw rb = 0, fb = 0, Ib(lb[2]);
-        return Hb = rb, Sb = fb, zb(rb, fb)
+        const zx = yx(xx, Vx.HwJw),
+          kx = Mx,
+          sx = Xx(px, Vx.HwJw),
+          ax = Mx,
+          wx = yx(gx, Vx.HwJw),
+          Nx = Mx,
+          lx = Xx(Zx, Vx.HwJw),
+          Ix = Mx,
+          cx = function(xx, px) {
+            const gx = px(1 * xx.length, 1) >>> 0;
+            return Cx().set(xx, gx / 1), Mx = xx.length, gx
+          }(Px, Vx.HwJw),
+          vx = Mx,
+          dx = Vx.pP05(zx, kx, sx, ax, wx, Nx, lx, Ix, cx, vx);
+        var Fx = dx[0],
+          fx = dx[1];
+        if (dx[3]) throw Fx = 0, fx = 0, Dx(dx[2]);
+        return Ux = Fx, bx = fx, nx(Fx, fx)
       } finally {
-        qb.QQJ7(Hb, Sb, 1)
+        Vx.V1Dj(Ux, bx, 1)
       }
     }
 
-    function Ab() {
-      let bb, Lb;
+    function kx() {
+      let xx, px;
       try {
-        const Qb = qb.vXvR();
-        return bb = Qb[0], Lb = Qb[1], zb(Qb[0], Qb[1])
+        const gx = Vx.aAbr();
+        return xx = gx[0], px = gx[1], nx(gx[0], gx[1])
       } finally {
-        qb.QQJ7(bb, Lb, 1)
+        Vx.V1Dj(xx, px, 1)
       }
     }
 
-    function Fb(bb) {
-      let Lb, Qb;
+    function sx(xx) {
+      let px, gx;
       try {
-        const Hb = qb.nakx(bb);
-        var Yb = Hb[0],
-          Vb = Hb[1];
-        if (Hb[3]) throw Yb = 0, Vb = 0, Ib(Hb[2]);
-        return Lb = Yb, Qb = Vb, zb(Yb, Vb)
+        const Ux = Vx.VsVl(xx);
+        var Zx = Ux[0],
+          Px = Ux[1];
+        if (Ux[3]) throw Zx = 0, Px = 0, Dx(Ux[2]);
+        return px = Zx, gx = Px, nx(Zx, Px)
       } finally {
-        qb.QQJ7(Lb, Qb, 1)
+        Vx.V1Dj(px, gx, 1)
       }
     }
 
-    function wb() {
-      return qb.yURe() >>> 0
+    function ax() {
+      return Vx.sHEF() >>> 0
     }
 
-    function Xb() {
-      let bb, Lb;
+    function wx() {
+      let xx, px;
       try {
-        const Qb = qb.UIQ6();
-        return bb = Qb[0], Lb = Qb[1], zb(Qb[0], Qb[1])
+        const gx = Vx.HG4N();
+        return xx = gx[0], px = gx[1], nx(gx[0], gx[1])
       } finally {
-        qb.QQJ7(bb, Lb, 1)
+        Vx.V1Dj(xx, px, 1)
       }
     }
 
-    function Gb(bb, Lb) {
-      let Qb, Yb;
+    function Nx(xx, px) {
+      let gx, Zx;
       try {
-        const Sb = jb(bb, qb.GKKL),
-          rb = ub,
-          fb = ob(Lb, qb.GKKL),
-          mb = ub,
-          Ab = qb.O3A4(Sb, rb, fb, mb);
-        var Vb = Ab[0],
-          Hb = Ab[1];
-        if (Ab[3]) throw Vb = 0, Hb = 0, Ib(Ab[2]);
-        return Qb = Vb, Yb = Hb, zb(Vb, Hb)
+        const bx = yx(xx, Vx.HwJw),
+          Fx = Mx,
+          fx = Xx(px, Vx.HwJw),
+          zx = Mx,
+          kx = Vx.Iads(bx, Fx, fx, zx);
+        var Px = kx[0],
+          Ux = kx[1];
+        if (kx[3]) throw Px = 0, Ux = 0, Dx(kx[2]);
+        return gx = Px, Zx = Ux, nx(Px, Ux)
       } finally {
-        qb.QQJ7(Qb, Yb, 1)
+        Vx.V1Dj(gx, Zx, 1)
       }
     }
 
-    function Tb(bb) {
-      let Lb, Qb;
+    function lx(xx) {
+      let px, gx;
       try {
-        const Hb = qb.z6Dw(ab(bb));
-        var Yb = Hb[0],
-          Vb = Hb[1];
-        if (Hb[3]) throw Yb = 0, Vb = 0, Ib(Hb[2]);
-        return Lb = Yb, Qb = Vb, zb(Yb, Vb)
+        const Ux = Vx.s9Bq(vx(xx));
+        var Zx = Ux[0],
+          Px = Ux[1];
+        if (Ux[3]) throw Zx = 0, Px = 0, Dx(Ux[2]);
+        return px = Zx, gx = Px, nx(Zx, Px)
       } finally {
-        qb.QQJ7(Lb, Qb, 1)
+        Vx.V1Dj(px, gx, 1)
       }
     }
 
-    function kb() {
+    function Ix() {
       return {
         __proto__: null,
-        ooG2: {
+        DPXd: {
           __proto__: null,
-          VKFS: function(bb, Lb) {
-            return ab(Error(zb(bb, Lb)))
+          qCLg: function(xx, px) {
+            return vx(Error(nx(xx, px)))
           },
-          X6zf: function(bb) {
-            return null === Kb(bb)
+          kEC5: function(xx) {
+            return null === Hx(xx)
           },
-          aruB: function(bb) {
-            return "string" === typeof Kb(bb)
+          iJI1: function(xx) {
+            return "string" === typeof Hx(xx)
           },
-          d9wN: function(bb, Lb) {
-            const Qb = Kb(Lb),
-              Yb = "string" === typeof Qb ? Qb : void 0;
-            var Vb, Hb = void 0 === (Vb = Yb) || null === Vb ? 0 : function(bb, Lb, Qb) {
-                if (void 0 === Qb) {
-                  const Qb = hb.encode(bb),
-                    Yb = Lb(Qb.length, 1) >>> 0;
-                  return eb().subarray(Yb, Yb + Qb.length).set(Qb), ub = Qb.length, Yb
+          G1hY: function(xx, px) {
+            const gx = Hx(px),
+              Zx = "string" === typeof gx ? gx : void 0;
+            var Px, Ux = void 0 === (Px = Zx) || null === Px ? 0 : function(xx, px, gx) {
+                if (void 0 === gx) {
+                  const gx = Wx.encode(xx),
+                    Zx = px(gx.length, 1) >>> 0;
+                  return Cx().subarray(Zx, Zx + gx.length).set(gx), Mx = gx.length, Zx
                 }
-                let Yb = bb.length,
-                  Vb = Lb(Yb, 1) >>> 0;
-                const Hb = eb();
-                let Sb = 0;
-                for (; Sb < Yb; Sb++) {
-                  const Lb = bb.charCodeAt(Sb);
-                  if (Lb > 127) break;
-                  Hb[Vb + Sb] = Lb
+                let Zx = xx.length,
+                  Px = px(Zx, 1) >>> 0;
+                const Ux = Cx();
+                let bx = 0;
+                for (; bx < Zx; bx++) {
+                  const px = xx.charCodeAt(bx);
+                  if (px > 127) break;
+                  Ux[Px + bx] = px
                 }
-                if (Sb !== Yb) {
-                  0 !== Sb && (bb = bb.slice(Sb)), Vb = Qb(Vb, Yb, Yb = Sb + 3 * bb.length, 1) >>> 0;
-                  const Lb = eb().subarray(Vb + Sb, Vb + Yb);
-                  Sb += hb.encodeInto(bb, Lb).written, Vb = Qb(Vb, Yb, Sb, 1) >>> 0
+                if (bx !== Zx) {
+                  0 !== bx && (xx = xx.slice(bx)), Px = gx(Px, Zx, Zx = bx + 3 * xx.length, 1) >>> 0;
+                  const px = Cx().subarray(Px + bx, Px + Zx);
+                  bx += Wx.encodeInto(xx, px).written, Px = gx(Px, Zx, bx, 1) >>> 0
                 }
-                return ub = Sb, Vb
-              }(Yb, qb.GKKL, qb.OsvU),
-              Sb = ub;
-            xb().setInt32(bb + 4, Sb, !0), xb().setInt32(bb + 0, Hb, !0)
+                return Mx = bx, Px
+              }(Zx, Vx.HwJw, Vx.JWjx),
+              bx = Mx;
+            hx().setInt32(xx + 4, bx, !0), hx().setInt32(xx + 0, Ux, !0)
           },
-          aHcQ: function(bb, Lb) {
-            throw new Error(zb(bb, Lb))
+          VF1X: function(xx, px) {
+            throw new Error(nx(xx, px))
           },
-          alTz: function(bb, Lb) {
-            return Kb(bb).charCodeAt(Lb >>> 0)
+          bY3q: function(xx, px) {
+            return Hx(xx).charCodeAt(px >>> 0)
           },
-          MLJT: function(bb, Lb) {
-            console.error(zb(bb, Lb))
+          DPVi: function(xx, px) {
+            console.error(nx(xx, px))
           },
-          S8cy: function(bb) {
-            return Kb(bb).length
+          WLNb: function(xx) {
+            return Hx(xx).length
           },
-          qWSh: function(bb, Lb) {
-            return ab(zb(bb, Lb))
+          h7kS: function(xx, px) {
+            return vx(nx(xx, px))
           },
-          l4wC: function(bb) {
-            Ib(bb)
+          JFYe: function(xx) {
+            Dx(xx)
           }
         }
       }
     }
-    Symbol.dispose && (Vb.prototype[Symbol.dispose] = Vb.prototype.free);
-    const ib = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (Px.prototype[Symbol.dispose] = Px.prototype.free);
+    const cx = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((bb => qb.RlcG(bb, 1)));
+    } : new FinalizationRegistry((xx => Vx.YUI8(xx, 1)));
 
-    function ab(bb) {
-      Mb === pb.length && pb.push(pb.length + 1);
-      const Lb = Mb;
-      return Mb = pb[Lb], pb[Lb] = bb, Lb
+    function vx(xx) {
+      ex === Bx.length && Bx.push(Bx.length + 1);
+      const px = ex;
+      return ex = Bx[px], Bx[px] = xx, px
     }
 
-    function lb(bb, Lb) {
-      bb >>>= 0;
-      const Qb = xb(),
-        Yb = [];
-      for (let Vb = bb; Vb < bb + 4 * Lb; Vb += 4) Yb.push(Ib(Qb.getUint32(Vb, !0)));
-      return Yb
+    function dx(xx, px) {
+      xx >>>= 0;
+      const gx = hx(),
+        Zx = [];
+      for (let Px = xx; Px < xx + 4 * px; Px += 4) Zx.push(Dx(gx.getUint32(Px, !0)));
+      return Zx
     }
 
-    function Nb(bb, Lb) {
-      return bb >>>= 0, eb().subarray(bb / 1, bb / 1 + Lb)
+    function Yx(xx, px) {
+      return xx >>>= 0, Cx().subarray(xx / 1, xx / 1 + px)
     }
-    let sb = null;
+    let qx = null;
 
-    function xb() {
-      return null !== sb && sb.buffer === qb.memory.buffer || (sb = new DataView(qb.memory.buffer)), sb
+    function hx() {
+      return null !== qx && qx.buffer === Vx.memory.buffer || (qx = new DataView(Vx.memory.buffer)), qx
     }
 
-    function zb(bb, Lb) {
-      return function(bb, Lb) {
-        Bb += Lb, Bb >= Ob && (Eb = new TextDecoder("utf-8", {
+    function nx(xx, px) {
+      return function(xx, px) {
+        Kx += px, Kx >= Qx && (Jx = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), Eb.decode(), Bb = Lb);
-        return Eb.decode(eb().subarray(bb, bb + Lb))
-      }(bb >>> 0, Lb)
+        }), Jx.decode(), Kx = px);
+        return Jx.decode(Cx().subarray(xx, xx + px))
+      }(xx >>> 0, px)
     }
-    let Pb = null;
-    let gb = null;
-    let Jb = null;
+    let ox = null;
+    let Lx = null;
+    let Tx = null;
 
-    function eb() {
-      return null !== Jb && 0 !== Jb.byteLength || (Jb = new Uint8Array(qb.memory.buffer)), Jb
-    }
-
-    function Kb(bb) {
-      return pb[bb]
-    }
-    let pb = new Array(1024).fill(void 0);
-    pb.push(void 0, null, !0, !1);
-    let Mb = pb.length;
-
-    function ob(bb, Lb) {
-      const Qb = Lb(4 * bb.length, 4) >>> 0;
-      return (null !== gb && 0 !== gb.byteLength || (gb = new Uint32Array(qb.memory.buffer)), gb).set(bb, Qb / 4), ub = bb.length, Qb
+    function Cx() {
+      return null !== Tx && 0 !== Tx.byteLength || (Tx = new Uint8Array(Vx.memory.buffer)), Tx
     }
 
-    function jb(bb, Lb) {
-      const Qb = Lb(4 * bb.length, 4) >>> 0,
-        Yb = xb();
-      for (let Vb = 0; Vb < bb.length; Vb++) Yb.setUint32(Qb + 4 * Vb, ab(bb[Vb]), !0);
-      return ub = bb.length, Qb
+    function Hx(xx) {
+      return Bx[xx]
+    }
+    let Bx = new Array(1024).fill(void 0);
+    Bx.push(void 0, null, !0, !1);
+    let ex = Bx.length;
+
+    function Xx(xx, px) {
+      const gx = px(4 * xx.length, 4) >>> 0;
+      return (null !== Lx && 0 !== Lx.byteLength || (Lx = new Uint32Array(Vx.memory.buffer)), Lx).set(xx, gx / 4), Mx = xx.length, gx
     }
 
-    function Ib(bb) {
-      const Lb = Kb(bb);
-      return function(bb) {
-        bb < 1028 || (pb[bb] = Mb, Mb = bb)
-      }(bb), Lb
+    function yx(xx, px) {
+      const gx = px(4 * xx.length, 4) >>> 0,
+        Zx = hx();
+      for (let Px = 0; Px < xx.length; Px++) Zx.setUint32(gx + 4 * Px, vx(xx[Px]), !0);
+      return Mx = xx.length, gx
     }
-    let Eb = new TextDecoder("utf-8", {
+
+    function Dx(xx) {
+      const px = Hx(xx);
+      return function(xx) {
+        xx < 1028 || (Bx[xx] = ex, ex = xx)
+      }(xx), px
+    }
+    let Jx = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    Eb.decode();
-    const Ob = 2146435072;
-    let Bb = 0;
-    const hb = new TextEncoder;
-    "encodeInto" in hb || (hb.encodeInto = function(bb, Lb) {
-      const Qb = hb.encode(bb);
-      return Lb.set(Qb), {
-        read: bb.length,
-        written: Qb.length
+    Jx.decode();
+    const Qx = 2146435072;
+    let Kx = 0;
+    const Wx = new TextEncoder;
+    "encodeInto" in Wx || (Wx.encodeInto = function(xx, px) {
+      const gx = Wx.encode(xx);
+      return px.set(gx), {
+        read: xx.length,
+        written: gx.length
       }
     });
-    let tb, Cb, qb, ub = 0;
+    let tx, Ox, Vx, Mx = 0;
 
-    function cb(bb, Lb) {
-      return Cb = bb, qb = bb.exports, tb = Lb, sb = null, Pb = null, gb = null, Jb = null, qb.T0aG(), qb
+    function Gx(xx, px) {
+      return Ox = xx, Vx = xx.exports, tx = px, qx = null, ox = null, Lx = null, Tx = null, Vx.ZF62(), Vx
     }
 
-    function yb(bb) {
-      if (void 0 !== qb) return qb;
-      void 0 !== bb && (Object.getPrototypeOf(bb) === Object.prototype ? ({
-        module: bb
-      } = bb) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const Lb = kb();
-      bb instanceof WebAssembly.Module || (bb = new WebAssembly.Module(bb));
-      return cb(new WebAssembly.Instance(bb, Lb), bb)
+    function Sx(xx) {
+      if (void 0 !== Vx) return Vx;
+      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
+        module: xx
+      } = xx) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const px = Ix();
+      xx instanceof WebAssembly.Module || (xx = new WebAssembly.Module(xx));
+      return Gx(new WebAssembly.Instance(xx, px), xx)
     }
-    async function Wb(bb) {
-      if (void 0 !== qb) return qb;
-      void 0 !== bb && (Object.getPrototypeOf(bb) === Object.prototype ? ({
-        module_or_path: bb
-      } = bb) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const Lb = kb();
-      ("string" === typeof bb || "function" === typeof Request && bb instanceof Request || "function" === typeof URL && bb instanceof URL) && (bb = fetch(bb));
+    async function ux(xx) {
+      if (void 0 !== Vx) return Vx;
+      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
+        module_or_path: xx
+      } = xx) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const px = Ix();
+      ("string" === typeof xx || "function" === typeof Request && xx instanceof Request || "function" === typeof URL && xx instanceof URL) && (xx = fetch(xx));
       const {
-        instance: Qb,
-        module: Yb
-      } = await async function(bb, Lb) {
-        if ("function" === typeof Response && bb instanceof Response) {
-          if (!bb.ok) throw new Error(`failed to fetch Wasm: ${bb.status} ${bb.statusText} fetching '${bb.url}'`);
+        instance: gx,
+        module: Zx
+      } = await async function(xx, px) {
+        if ("function" === typeof Response && xx instanceof Response) {
+          if (!xx.ok) throw new Error(`failed to fetch Wasm: ${xx.status} ${xx.statusText} fetching '${xx.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(bb, Lb)
-          } catch (Qb) {
-            if (! function(bb) {
-                switch (bb) {
+            return await WebAssembly.instantiateStreaming(xx, px)
+          } catch (gx) {
+            if (! function(xx) {
+                switch (xx) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(bb.type) || "application/wasm" === bb.headers.get("Content-Type")) throw Qb;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Qb)
+              }(xx.type) || "application/wasm" === xx.headers.get("Content-Type")) throw gx;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", gx)
           }
-          const Yb = await bb.arrayBuffer();
-          return await WebAssembly.instantiate(Yb, Lb)
+          const Zx = await xx.arrayBuffer();
+          return await WebAssembly.instantiate(Zx, px)
         } {
-          const Qb = await WebAssembly.instantiate(bb, Lb);
-          return Qb instanceof WebAssembly.Instance ? {
-            instance: Qb,
-            module: bb
-          } : Qb
+          const gx = await WebAssembly.instantiate(xx, px);
+          return gx instanceof WebAssembly.Instance ? {
+            instance: gx,
+            module: xx
+          } : gx
         }
-      }(await bb, Lb);
-      return cb(Qb, Yb)
+      }(await xx, px);
+      return Gx(gx, Zx)
     }
-    var Db = Qb(2979),
-      Ub = Qb(8640);
-    class Zb extends Error {
+    var ix = gx(3032),
+      rx = gx(8700);
+    class mx extends Error {
       stage;
-      constructor(bb, Lb) {
-        super((0, Db.C)(bb, Lb), {
-          cause: Lb
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = bb
+      constructor(xx, px) {
+        super((0, ix.J)(xx, px), {
+          cause: px
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = xx
       }
     }
-    let nb = null,
-      vb = null;
+    let Ex = null,
+      jx = null;
 
-    function Rb() {
-      return nb ? Promise.resolve(nb) : (vb || (vb = async function() {
-        let bb;
+    function Rx() {
+      return Ex ? Promise.resolve(Ex) : (jx || (jx = async function() {
+        let xx;
         try {
-          bb = await (0, Db.F)(new Qb.U(Qb(8646)), (0, Ub.c)("bloxd_wasm_shader_pack", "optional"))
-        } catch (Lb) {
-          throw new Zb((0, Db.J)(Lb), Lb)
+          xx = await (0, ix.L)(new gx.U(gx(8704)), (0, rx.b)("bloxd_wasm_shader_pack", "optional"))
+        } catch (px) {
+          throw new mx((0, ix.Q)(px), px)
         }
         try {
-          await Wb({
-            module_or_path: bb
+          await ux({
+            module_or_path: xx
           })
-        } catch (Lb) {
-          throw new Zb("instantiate", Lb)
+        } catch (px) {
+          throw new mx("instantiate", px)
         }
-        return nb = Yb, nb
-      }(), vb.then(void 0, (() => {
-        vb = null
-      }))), vb)
+        return Ex = Zx, Ex
+      }(), jx.then(void 0, (() => {
+        jx = null
+      }))), jx)
     }
-    var db = Qb(8654);
+    var Ax = gx(8708);
 
-    function bL(bb) {
-      let [Lb, Qb, Yb, Vb] = bb;
-      const Hb = {
-        file: Lb,
-        line: Qb,
-        message: Yb
+    function xp(xx) {
+      let [px, gx, Zx, Px] = xx;
+      const Ux = {
+        file: px,
+        line: gx,
+        message: Zx
       };
-      return Vb && (Hb.variants = Vb.map(db.k)), Hb
+      return Px && (Ux.variants = Px.map(Ax.k)), Ux
     }
 
-    function LL(bb) {
-      return JSON.parse(bb).map(bL)
+    function pp(xx) {
+      return JSON.parse(xx).map(xp)
     }
 
-    function QL(bb, Lb) {
-      if (!Number.isInteger(bb) || bb < 0 || bb > 4294967295) throw new Error(`${Lb} ${bb} is not a whole number from 0 to 4294967295`);
-      return bb
+    function gp(xx, px) {
+      if (!Number.isInteger(xx) || xx < 0 || xx > 4294967295) throw new Error(`${px} ${xx} is not a whole number from 0 to 4294967295`);
+      return xx
     }
 
-    function YL(bb) {
-      return [bb.named.map((bb => bb.name)), Uint32Array.from(bb.named, (bb => QL(bb.id, "Texture ID")))]
+    function Zp(xx) {
+      return [xx.named.map((xx => xx.name)), Uint32Array.from(xx.named, (xx => gp(xx.id, "Texture ID")))]
     }
-    const VL = new WeakMap;
-    const HL = new WeakMap,
-      SL = new WeakSet;
+    const Pp = new WeakMap;
+    const Up = new WeakMap,
+      bp = new WeakSet;
 
-    function rL(bb, Lb) {
-      if (SL.has(bb)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function Fp(xx, px) {
+      if (bp.has(xx)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return Lb()
-      } catch (Qb) {
-        throw Qb instanceof WebAssembly.RuntimeError && SL.add(bb), Qb
+        return px()
+      } catch (gx) {
+        throw gx instanceof WebAssembly.RuntimeError && bp.add(xx), gx
       }
     }
 
-    function fL(bb) {
-      let Lb = HL.get(bb);
-      if (!Lb) {
-        let Qb, Yb;
-        Lb = {
-          f4: (Lb, Qb) => rL(bb, (() => function(bb, Lb, Qb) {
-            const Yb = bb.f4(Lb.map((bb => bb.path)), Lb.map((bb => bb.source)), ...YL(Qb), Qb.aliases.map((bb => bb.name)), Qb.aliases.map((bb => bb.texture)), Qb.aliases.map((bb => bb.kind)));
-            let Vb = !1;
+    function fp(xx) {
+      let px = Up.get(xx);
+      if (!px) {
+        let gx, Zx;
+        px = {
+          oV: (px, gx) => Fp(xx, (() => function(xx, px, gx) {
+            const Zx = xx.oV(px.map((xx => xx.path)), px.map((xx => xx.source)), ...Zp(gx), gx.aliases.map((xx => xx.name)), gx.aliases.map((xx => xx.texture)), gx.aliases.map((xx => xx.kind)));
+            let Px = !1;
             try {
-              const bb = Yb.validationModuleCodes,
-                Lb = Array.from(Yb.validationModuleKeys, ((Lb, Qb) => ({
-                  key: (0, db.k)(Lb),
-                  code: bb[Qb]
+              const xx = Zx.validationModuleCodes,
+                px = Array.from(Zx.validationModuleKeys, ((px, gx) => ({
+                  key: (0, Ax.k)(px),
+                  code: xx[gx]
                 }))),
-                Qb = {
-                  errors: LL(Yb.Jrb),
-                  offInStrict: LL(Yb.erb),
-                  warnings: LL(Yb.Krb),
-                  variants: (0, db.f)(Yb),
-                  validationModules: Lb,
-                  features: Yb.features
+                gx = {
+                  errors: pp(Zx.wbx),
+                  offInStrict: pp(Zx.Nbx),
+                  warnings: pp(Zx.lbx),
+                  variants: (0, Ax.f)(Zx),
+                  validationModules: px,
+                  features: Zx.features
                 };
-              return Lb.forEach(((bb, Lb) => {
-                VL.set(bb, {
-                  pack: Yb,
-                  index: Lb
+              return px.forEach(((xx, px) => {
+                Pp.set(xx, {
+                  pack: Zx,
+                  index: px
                 })
-              })), Vb = Lb.length > 0, Qb
+              })), Px = px.length > 0, gx
             } finally {
-              Vb || Yb.free()
+              Px || Zx.free()
             }
-          }(bb, Lb, Qb))),
-          mapValidationMessage: (Lb, Qb) => {
-            const Yb = VL.get(Lb);
-            if (!Yb) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return bL(JSON.parse(rL(bb, (() => Yb.pack.mapValidationMessage(Yb.index, Qb.lineNum, Qb.linePos, Qb.message, Qb.type)))))
+          }(xx, px, gx))),
+          mapValidationMessage: (px, gx) => {
+            const Zx = Pp.get(px);
+            if (!Zx) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return xp(JSON.parse(Fp(xx, (() => Zx.pack.mapValidationMessage(Zx.index, gx.lineNum, gx.linePos, gx.message, gx.type)))))
           },
-          srb: Lb => rL(bb, (() => function(bb, Lb) {
-            const Qb = new Int32Array(Lb.length),
-              Yb = [];
-            return Lb.forEach(((bb, Lb) => {
-              Qb[Lb] = bb.variants ? bb.variants.length : -1;
-              for (const Qb of bb.variants ?? []) Yb.push((0, db.i)(Qb))
-            })), LL(bb.srb(Lb.map((bb => bb.file)), Uint32Array.from(Lb, (bb => QL(bb.line, "Diagnostic line"))), Lb.map((bb => bb.message)), Qb, Uint8Array.from(Yb)))
-          }(bb, Lb))),
-          o4: Lb => rL(bb, (() => bb.o4(...YL(Lb)))),
+          fbx: px => Fp(xx, (() => function(xx, px) {
+            const gx = new Int32Array(px.length),
+              Zx = [];
+            return px.forEach(((xx, px) => {
+              gx[px] = xx.variants ? xx.variants.length : -1;
+              for (const gx of xx.variants ?? []) Zx.push((0, Ax.h)(gx))
+            })), pp(xx.fbx(px.map((xx => xx.file)), Uint32Array.from(px, (xx => gp(xx.line, "Diagnostic line"))), px.map((xx => xx.message)), gx, Uint8Array.from(Zx)))
+          }(xx, px))),
+          JV: px => Fp(xx, (() => xx.JV(...Zp(px)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return Qb ??= rL(bb, (() => bb.Prb())), Qb
+            return gx ??= Fp(xx, (() => xx.sbx())), gx
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return Yb ??= rL(bb, (() => {
-              const Lb = bb.Nrb();
-              return bb.lrb().map(((bb, Qb) => ({
-                path: bb,
-                source: Lb[Qb]
+            return Zx ??= Fp(xx, (() => {
+              const px = xx.Fbx();
+              return xx.bbx().map(((xx, gx) => ({
+                path: xx,
+                source: px[gx]
               })))
-            })), Yb
+            })), Zx
           },
-          grb: Lb => rL(bb, (() => bb.grb(Lb))),
-          resolveHeader: Lb => rL(bb, (() => bb.zrb((0, db.i)(Lb)))),
-          xrb: () => rL(bb, (() => bb.xrb()))
-        }, HL.set(bb, Lb)
+          abx: px => Fp(xx, (() => xx.abx(px))),
+          resolveHeader: px => Fp(xx, (() => xx.kbx((0, Ax.h)(px)))),
+          zbx: () => Fp(xx, (() => xx.zbx()))
+        }, Up.set(xx, px)
       }
-      return Lb
+      return px
     }
-    var mL = Qb(5298),
-      AL = Qb(1005),
-      FL = Qb(4895);
-    const wL = "bloxdShaderPackWasmFailureReported";
-    let XL = null;
+    var zp = gx(5271),
+      kp = gx(1012),
+      sp = gx(4916);
+    const ap = "bloxdShaderPackWasmFailureReported";
+    let wp = null;
 
-    function GL() {
-      return XL ??= async function() {
-        if ("undefined" === typeof WebAssembly) return TL("unsupported", "This browser has no WebAssembly"), null;
-        const bb = (0, FL.loadShaderPackTextures)().then((() => !0), (bb => (console.error("Could not load the shader pack textures, so shader packs can't run", bb), !1)));
+    function Np() {
+      return wp ??= async function() {
+        if ("undefined" === typeof WebAssembly) return lp("unsupported", "This browser has no WebAssembly"), null;
+        const xx = (0, sp.loadShaderPackTextures)().then((() => !0), (xx => (console.error("Could not load the shader pack textures, so shader packs can't run", xx), !1)));
         try {
-          await (0, AL.l)();
-          const Lb = await async function() {
-            let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Rb;
-            return fL(await bb())
+          await (0, kp.q)();
+          const px = await async function() {
+            let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Rx;
+            return fp(await xx())
           }();
-          return await bb ? Lb : null
-        } catch (Lb) {
-          const bb = Lb instanceof Error ? Lb.message : String(Lb);
-          return TL(mL.b[Lb instanceof Zb ? Lb.stage : "instantiate"], bb), null
+          return await xx ? px : null
+        } catch (px) {
+          const xx = px instanceof Error ? px.message : String(px);
+          return lp(zp.e[px instanceof mx ? px.stage : "instantiate"], xx), null
         }
-      }(), XL
+      }(), wp
     }
 
-    function TL(bb, Lb) {
-      (0, mL.h)(wL, `Shader pack wasm ${bb}, so shader packs can't run: ${Lb}`, Lb, `shader_pack_${bb}`)
+    function lp(xx, px) {
+      (0, zp.j)(ap, `Shader pack wasm ${xx}, so shader packs can't run: ${px}`, px, `shader_pack_${xx}`)
     }
   },
-  8646: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/bloxd_wasm_shader_pack_bg.50e5ce98c44e6c3a9fad.wasm"
+  8704: (xx, px, gx) => {
+    xx.exports = gx.p + "static/media/bloxd_wasm_shader_pack_bg.0d3ce7a8d542c0e5f2d5.wasm"
   },
-  8640: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb
+  8700: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => bx
     });
-    var Yb = Qb(2979),
-      Vb = Qb(6668),
-      Hb = Qb(6655);
+    var Zx = gx(3032),
+      Px = gx(6668),
+      Ux = gx(6661);
 
-    function Sb(bb, Lb) {
-      const Qb = Object.prototype.hasOwnProperty.call(Vb.c, bb) ? Vb.c[bb]() : void 0;
-      if (void 0 !== Qb) return {
-        sha256: Qb,
+    function bx(xx, px) {
+      const gx = Object.prototype.hasOwnProperty.call(Px.d, xx) ? Px.d[xx]() : void 0;
+      if (void 0 !== gx) return {
+        sha256: gx,
         onMismatch: () => {
-          (0, Hb.z)(bb, Lb)
+          (0, Ux.C)(xx, px)
         },
         onReloaded: () => {
-          (0, Hb.z)(bb, "reload")
+          (0, Ux.C)(xx, "reload")
         }
       };
-      throw new Yb.i(`${bb} has no release digest, so this build refuses it`)
+      throw new Zx.j(`${xx} has no release digest, so this build refuses it`)
     }
   },
-  8654: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => eb,
-      f: () => Kb,
-      i: () => Pb,
-      k: () => zb
+  8708: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Cx,
+      f: () => Hx,
+      h: () => ox,
+      k: () => nx
     });
-    var Yb = Qb(8663);
-    const Vb = 8,
-      Hb = 3,
-      Sb = 1,
-      rb = 2,
-      fb = 4,
-      mb = 8,
-      Ab = 16,
-      Fb = 32,
-      wb = 64,
-      Xb = 128,
-      Gb = 256,
-      Tb = 512,
-      kb = 1024,
-      ib = 2048,
-      ab = 16384,
-      lb = 32768,
-      Nb = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Yb.l, Yb.h];
+    var Zx = gx(8713);
+    const Px = 8,
+      Ux = 3,
+      bx = 1,
+      Fx = 2,
+      fx = 4,
+      zx = 8,
+      kx = 16,
+      sx = 32,
+      ax = 64,
+      wx = 128,
+      Nx = 256,
+      lx = 512,
+      Ix = 1024,
+      cx = 2048,
+      vx = 16384,
+      dx = 32768,
+      Yx = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Zx.l, Zx.h];
 
-    function sb(bb) {
-      if (!bb) return 0;
-      const Lb = Nb.indexOf(bb);
-      if (Lb <= 0) throw new Error(`"${bb}" is not a shader pack hook function`);
-      return Lb
+    function qx(xx) {
+      if (!xx) return 0;
+      const px = Yx.indexOf(xx);
+      if (px <= 0) throw new Error(`"${xx}" is not a shader pack hook function`);
+      return px
     }
 
-    function xb(bb) {
-      if (0 === bb) return null;
-      const Lb = Nb[bb];
-      if (void 0 === Lb) throw new Error(`${bb} is not a shader pack hook function id`);
-      return Lb
+    function hx(xx) {
+      if (0 === xx) return null;
+      const px = Yx[xx];
+      if (void 0 === px) throw new Error(`${xx} is not a shader pack hook function id`);
+      return px
     }
 
-    function zb(bb) {
-      const Lb = Yb.c.length;
+    function nx(xx) {
+      const px = Zx.e.length;
       return {
-        strict: bb >= Lb,
-        program: Yb.c[bb % Lb]
+        strict: xx >= px,
+        program: Zx.e[xx % px]
       }
     }
 
-    function Pb(bb) {
-      return Number(bb.strict) * Yb.c.length + Yb.c.indexOf(bb.program)
+    function ox(xx) {
+      return Number(xx.strict) * Zx.e.length + Zx.e.indexOf(xx.program)
     }
 
-    function gb(bb) {
-      return "" === bb ? [] : bb.split(" ")
+    function Lx(xx) {
+      return "" === xx ? [] : xx.split(" ")
     }
 
-    function Jb(bb) {
-      if (null === bb) return 0;
-      if (bb === Yb.l) return Gb;
-      if (bb === Yb.h) return Tb;
-      throw new Error(`"${bb}" is not what bloxdSky calls`)
+    function Tx(xx) {
+      if (null === xx) return 0;
+      if (xx === Zx.l) return Nx;
+      if (xx === Zx.h) return lx;
+      throw new Error(`"${xx}" is not what bloxdSky calls`)
     }
 
-    function eb(bb) {
-      const Lb = {
-        variantFlags: new Uint16Array(Vb),
-        hooks: new Uint8Array(Vb * Hb),
-        moduleCodes: Array(Vb).fill(""),
-        reads: Array(2 * Vb).fill("")
+    function Cx(xx) {
+      const px = {
+        variantFlags: new Uint16Array(Px),
+        hooks: new Uint8Array(Px * Ux),
+        moduleCodes: Array(Px).fill(""),
+        reads: Array(2 * Px).fill("")
       };
-      for (const Qb of bb) {
-        const bb = Pb(Qb.key),
-          Yb = (bb, Lb) => null === Qb.hooks.surface || Qb.reads.fragment.includes(bb) ? 0 : Lb;
-        Lb.variantFlags[bb] = (Qb.sceneDepth ? Sb : 0) | (Qb.movesVertices ? rb : 0) | (Qb.sunShadow ? fb : 0) | (Qb.airShadow ? mb : 0) | (Qb.discards ? Ab : 0) | Yb("localPosition", Fb) | Yb("enchantSpeed", wb) | Yb("enchantTier", Xb) | Jb(Qb.sky) | (Qb.noise ? kb : 0) | (Qb.stars ? ib : 0) | (Qb.texel ? ab : 0) | (Qb.skyCells ? lb : 0), Lb.hooks[bb * Hb] = sb(Qb.hooks.vertex), Lb.hooks[bb * Hb + 1] = sb(Qb.hooks.surface), Lb.hooks[bb * Hb + 2] = sb(Qb.hooks.light), Lb.moduleCodes[bb] = Qb.moduleCode, Lb.reads[2 * bb] = Qb.reads.vertex.join(" "), Lb.reads[2 * bb + 1] = Qb.reads.fragment.join(" ")
+      for (const gx of xx) {
+        const xx = ox(gx.key),
+          Zx = (xx, px) => null === gx.hooks.surface || gx.reads.fragment.includes(xx) ? 0 : px;
+        px.variantFlags[xx] = (gx.sceneDepth ? bx : 0) | (gx.movesVertices ? Fx : 0) | (gx.sunShadow ? fx : 0) | (gx.airShadow ? zx : 0) | (gx.discards ? kx : 0) | Zx("localPosition", sx) | Zx("enchantSpeed", ax) | Zx("enchantTier", wx) | Tx(gx.sky) | (gx.noise ? Ix : 0) | (gx.stars ? cx : 0) | (gx.texel ? vx : 0) | (gx.skyCells ? dx : 0), px.hooks[xx * Ux] = qx(gx.hooks.vertex), px.hooks[xx * Ux + 1] = qx(gx.hooks.surface), px.hooks[xx * Ux + 2] = qx(gx.hooks.light), px.moduleCodes[xx] = gx.moduleCode, px.reads[2 * xx] = gx.reads.vertex.join(" "), px.reads[2 * xx + 1] = gx.reads.fragment.join(" ")
       }
-      if (bb.some((bb => void 0 !== bb.retryModuleCode))) {
-        const Qb = Array(Vb).fill("");
-        for (const Lb of bb) Qb[Pb(Lb.key)] = Lb.retryModuleCode ?? "";
-        Lb.moduleCodes.push(...Qb)
+      if (xx.some((xx => void 0 !== xx.retryModuleCode))) {
+        const gx = Array(Px).fill("");
+        for (const px of xx) gx[ox(px.key)] = px.retryModuleCode ?? "";
+        px.moduleCodes.push(...gx)
       }
-      return Lb
+      return px
     }
 
-    function Kb(bb) {
+    function Hx(xx) {
       const {
-        hooks: Lb,
-        moduleCodes: Qb,
-        reads: Fb
-      } = bb;
-      return Array.from(bb.variantFlags, ((bb, wb) => {
-        const Xb = wb * Hb,
-          Nb = Qb[Vb + wb];
+        hooks: px,
+        moduleCodes: gx,
+        reads: sx
+      } = xx;
+      return Array.from(xx.variantFlags, ((xx, ax) => {
+        const wx = ax * Ux,
+          Yx = gx[Px + ax];
         return {
-          key: zb(wb),
+          key: nx(ax),
           hooks: {
-            vertex: xb(Lb[Xb]),
-            surface: xb(Lb[Xb + 1]),
-            light: xb(Lb[Xb + 2])
+            vertex: hx(px[wx]),
+            surface: hx(px[wx + 1]),
+            light: hx(px[wx + 2])
           },
-          moduleCode: Qb[wb],
-          sceneDepth: 0 !== (bb & Sb),
-          sunShadow: 0 !== (bb & fb),
-          airShadow: 0 !== (bb & mb),
-          movesVertices: 0 !== (bb & rb),
-          discards: 0 !== (bb & Ab),
-          sky: 0 !== (bb & Gb) ? Yb.l : 0 !== (bb & Tb) ? Yb.h : null,
-          noise: 0 !== (bb & kb),
-          stars: 0 !== (bb & ib),
-          texel: 0 !== (bb & ab),
-          skyCells: 0 !== (bb & lb),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Qb[wb]),
+          moduleCode: gx[ax],
+          sceneDepth: 0 !== (xx & bx),
+          sunShadow: 0 !== (xx & fx),
+          airShadow: 0 !== (xx & zx),
+          movesVertices: 0 !== (xx & Fx),
+          discards: 0 !== (xx & kx),
+          sky: 0 !== (xx & Nx) ? Zx.l : 0 !== (xx & lx) ? Zx.h : null,
+          noise: 0 !== (xx & Ix),
+          stars: 0 !== (xx & cx),
+          texel: 0 !== (xx & vx),
+          skyCells: 0 !== (xx & dx),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(gx[ax]),
           reads: {
-            vertex: gb(Fb[2 * wb]),
-            fragment: gb(Fb[2 * wb + 1])
+            vertex: Lx(sx[2 * ax]),
+            fragment: Lx(sx[2 * ax + 1])
           },
-          ...Nb ? {
-            retryModuleCode: Nb
+          ...Yx ? {
+            retryModuleCode: Yx
           } : {}
         }
       }))
     }
   },
-  8663: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb,
-      g: () => Hb,
-      h: () => Sb,
-      l: () => Vb,
-      n: () => mb,
-      o: () => Ab,
-      p: () => rb,
-      t: () => fb
+  8713: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Zx,
+      g: () => Ux,
+      h: () => bx,
+      l: () => Px,
+      o: () => zx,
+      r: () => kx,
+      s: () => Fx,
+      t: () => fx
     });
-    const Yb = ["terrain", "liquid", "model", "sky"],
-      Vb = "bloxdSkyLight",
-      Hb = "bloxdSky",
-      Sb = "bloxdDefaultSkyLight";
+    const Zx = ["terrain", "liquid", "model", "sky"],
+      Px = "bloxdSkyLight",
+      Ux = "bloxdSky",
+      bx = "bloxdDefaultSkyLight";
 
-    function rb() {
-      const bb = [];
-      for (const Lb of [!1, !0])
-        for (const Qb of Yb) bb.push({
-          strict: Lb,
-          program: Qb
+    function Fx() {
+      const xx = [];
+      for (const px of [!1, !0])
+        for (const gx of Zx) xx.push({
+          strict: px,
+          program: gx
         });
-      return bb
+      return xx
     }
 
-    function fb(bb) {
-      return `${bb.strict?"strict":"allow"}.${bb.program}`
+    function fx(xx) {
+      return `${xx.strict?"strict":"allow"}.${xx.program}`
     }
 
-    function mb(bb) {
-      return !bb.hooks.vertex && !bb.hooks.surface && !bb.hooks.light
+    function zx(xx) {
+      return !xx.hooks.vertex && !xx.hooks.surface && !xx.hooks.light
     }
 
-    function Ab(bb, Lb) {
-      return "off" !== Lb && (null === bb || bb.some((bb => bb.key.strict === ("strict" === Lb) && !mb(bb))))
+    function kx(xx, px) {
+      return "off" !== px && (null === xx || xx.some((xx => xx.key.strict === ("strict" === px) && !zx(xx))))
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,115 +1,115 @@
 export const id = 58;
 export const ids = [58, 260];
 export const modules = {
-  37058: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Tb,
-      h: () => Gb,
-      l: () => ib,
-      m: () => Sb,
-      n: () => rb,
-      p: () => Hb,
-      q: () => kb,
-      u: () => wb,
-      y: () => Xb,
-      C: () => fb,
-      G: () => Fb
+  37161: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => lx,
+      e: () => Nx,
+      f: () => cx,
+      g: () => bx,
+      j: () => Fx,
+      m: () => Ux,
+      n: () => Ix,
+      p: () => ax,
+      s: () => wx,
+      t: () => fx,
+      w: () => sx
     });
-    const Yb = 1179937895,
-      Vb = 1313821514;
-    class Hb extends Error {
-      constructor(bb) {
-        super(`GLB refused: it ${bb}`), this.reason = bb, this.name = "GlbRefused"
+    const Zx = 1179937895,
+      Px = 1313821514;
+    class Ux extends Error {
+      constructor(xx) {
+        super(`GLB refused: it ${xx}`), this.reason = xx, this.name = "GlbRefused"
       }
     }
-    class Sb extends Error {
-      constructor(bb) {
-        super(bb), this.name = "GlbError"
+    class bx extends Error {
+      constructor(xx) {
+        super(xx), this.name = "GlbError"
       }
     }
-    class rb extends Sb {
-      constructor(bb, Lb, Qb) {
-        super(`fetching ${bb} failed: ${0===Lb?Qb:`${Lb} ${Qb}`}`), this.status = Lb
+    class Fx extends bx {
+      constructor(xx, px, gx) {
+        super(`fetching ${xx} failed: ${0===px?gx:`${px} ${gx}`}`), this.status = px
       }
     }
 
-    function fb(bb) {
-      return Reflect.get(bb, "scene")
+    function fx(xx) {
+      return Reflect.get(xx, "scene")
     }
-    const mb = 5130562,
-      Ab = "is not a binary glTF 2.0 file";
+    const zx = 5130562,
+      kx = "is not a binary glTF 2.0 file";
 
-    function Fb(bb) {
-      var Lb;
-      const Qb = bb instanceof Uint8Array ? bb : new Uint8Array(bb),
-        Sb = function(bb) {
-          const Lb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
-          if (bb.byteLength < 20 || Lb.getUint32(0, !0) !== Yb || 2 !== Lb.getUint32(4, !0)) return null;
-          const Qb = Math.min(Lb.getUint32(8, !0), bb.byteLength),
-            Hb = Lb.getUint32(12, !0);
-          if (Lb.getUint32(16, !0) !== Vb || 20 + Hb > Qb) return null;
-          let Sb;
+    function sx(xx) {
+      var px;
+      const gx = xx instanceof Uint8Array ? xx : new Uint8Array(xx),
+        bx = function(xx) {
+          const px = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
+          if (xx.byteLength < 20 || px.getUint32(0, !0) !== Zx || 2 !== px.getUint32(4, !0)) return null;
+          const gx = Math.min(px.getUint32(8, !0), xx.byteLength),
+            Ux = px.getUint32(12, !0);
+          if (px.getUint32(16, !0) !== Px || 20 + Ux > gx) return null;
+          let bx;
           try {
-            Sb = JSON.parse((new TextDecoder).decode(bb.subarray(20, 20 + Hb)))
+            bx = JSON.parse((new TextDecoder).decode(xx.subarray(20, 20 + Ux)))
           } catch {
             return null
           }
-          return "object" === typeof Sb && null !== Sb ? {
-            json: Sb,
-            jsonEnd: 20 + Hb,
-            length: Qb
+          return "object" === typeof bx && null !== bx ? {
+            json: bx,
+            jsonEnd: 20 + Ux,
+            length: gx
           } : null
-        }(Qb);
-      if (null === Sb) throw new Hb(Ab);
-      const rb = Sb.json,
+        }(gx);
+      if (null === bx) throw new Ux(kx);
+      const Fx = bx.json,
         {
-          jsonEnd: fb,
-          length: Fb
-        } = Sb,
-        wb = new DataView(Qb.buffer, Qb.byteOffset, Qb.byteLength);
-      let Xb = -1,
-        Gb = 0;
-      for (let Yb = fb; Yb < Fb;) {
-        if (Yb + 8 > Fb) throw new Hb(Ab);
-        const bb = wb.getUint32(Yb, !0),
-          Lb = wb.getUint32(Yb + 4, !0);
-        if (Yb + 8 + bb > Fb || Lb === Vb || Lb === mb && -1 !== Xb) throw new Hb(Ab);
-        Lb === mb && (Xb = Yb + 8, Gb = bb), Yb += 8 + bb
+          jsonEnd: fx,
+          length: sx
+        } = bx,
+        ax = new DataView(gx.buffer, gx.byteOffset, gx.byteLength);
+      let wx = -1,
+        Nx = 0;
+      for (let Zx = fx; Zx < sx;) {
+        if (Zx + 8 > sx) throw new Ux(kx);
+        const xx = ax.getUint32(Zx, !0),
+          px = ax.getUint32(Zx + 4, !0);
+        if (Zx + 8 + xx > sx || px === Px || px === zx && -1 !== wx) throw new Ux(kx);
+        px === zx && (wx = Zx + 8, Nx = xx), Zx += 8 + xx
       }
-      let Tb = null;
-      const kb = null === (Lb = rb.buffers) || void 0 === Lb ? void 0 : Lb[0];
-      if (-1 !== Xb && kb && void 0 === kb.uri) {
-        if (!(kb.byteLength >= 0) || kb.byteLength > Gb) throw new Hb(Ab);
-        Tb = new Uint8Array(Qb.buffer, Qb.byteOffset + Xb, kb.byteLength)
+      let lx = null;
+      const Ix = null === (px = Fx.buffers) || void 0 === px ? void 0 : px[0];
+      if (-1 !== wx && Ix && void 0 === Ix.uri) {
+        if (!(Ix.byteLength >= 0) || Ix.byteLength > Nx) throw new Ux(kx);
+        lx = new Uint8Array(gx.buffer, gx.byteOffset + wx, Ix.byteLength)
       }
       return {
-        json: rb,
-        bin: Tb,
-        fileBytes: Qb.byteLength
+        json: Fx,
+        bin: lx,
+        fileBytes: gx.byteLength
       }
     }
 
-    function wb(bb) {
-      const Lb = bb.slice(bb.indexOf(",") + 1),
-        Qb = Uint8Array.fromBase64;
-      if (Qb) return Qb(Lb).buffer;
-      const Yb = atob(Lb),
-        Vb = new Uint8Array(Yb.length);
-      for (let Hb = 0; Hb < Yb.length; Hb++) Vb[Hb] = Yb.charCodeAt(Hb);
-      return Vb.buffer
+    function ax(xx) {
+      const px = xx.slice(xx.indexOf(",") + 1),
+        gx = Uint8Array.fromBase64;
+      if (gx) return gx(px).buffer;
+      const Zx = atob(px),
+        Px = new Uint8Array(Zx.length);
+      for (let Ux = 0; Ux < Zx.length; Ux++) Px[Ux] = Zx.charCodeAt(Ux);
+      return Px.buffer
     }
-    async function Xb(bb) {
-      if (bb.startsWith("data:")) return wb(bb);
-      const Lb = await fetch(bb);
-      if (!Lb.ok) throw new rb(bb, Lb.status, Lb.statusText);
+    async function wx(xx) {
+      if (xx.startsWith("data:")) return ax(xx);
+      const px = await fetch(xx);
+      if (!px.ok) throw new Fx(xx, px.status, px.statusText);
       try {
-        return await Lb.arrayBuffer()
-      } catch (Qb) {
-        if (Qb instanceof TypeError) throw new rb(bb, 0, `its download was cut off: ${Qb.message}`);
-        throw Qb
+        return await px.arrayBuffer()
+      } catch (gx) {
+        if (gx instanceof TypeError) throw new Fx(xx, 0, `its download was cut off: ${gx.message}`);
+        throw gx
       }
     }
-    const Gb = {
+    const Nx = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      Tb = {
+      lx = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      kb = {
+      Ix = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      ib = [
+      cx = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,291 +147,291 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37042: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      packDisplayName: () => Tb,
-      packModelMessage: () => kb,
-      packModelSummary: () => ab,
-      refusedPackModels: () => ib
+  37145: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      packDisplayName: () => lx,
+      packModelMessage: () => Ix,
+      packModelSummary: () => vx,
+      refusedPackModels: () => cx
     });
-    var Yb = Qb(37050),
-      Vb = Qb(37058);
-    const Hb = "DRACO",
-      Sb = 0,
-      rb = 1,
-      fb = 0,
-      mb = 1,
-      Ab = 32768;
+    var Zx = gx(37152),
+      Px = gx(37161);
+    const Ux = "DRACO",
+      bx = 0,
+      Fx = 1,
+      fx = 0,
+      zx = 1,
+      kx = 32768;
 
-    function Fb(bb) {
-      const Lb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
-      let Qb = 0;
-      const Yb = () => {
-          if (Qb >= bb.byteLength) throw new RangeError("past the stream");
-          return bb[Qb++]
+    function sx(xx) {
+      const px = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
+      let gx = 0;
+      const Zx = () => {
+          if (gx >= xx.byteLength) throw new RangeError("past the stream");
+          return xx[gx++]
         },
-        Vb = () => {
-          if (Qb + 4 > bb.byteLength) throw new RangeError("past the stream");
-          const Yb = Lb.getUint32(Qb, !0);
-          return Qb += 4, Yb
+        Px = () => {
+          if (gx + 4 > xx.byteLength) throw new RangeError("past the stream");
+          const Zx = px.getUint32(gx, !0);
+          return gx += 4, Zx
         },
-        Fb = () => {
-          let bb = 0;
-          for (let Lb = 0; Lb < 35; Lb += 7) {
-            const Qb = Yb();
-            if (bb += (127 & Qb) * 2 ** Lb, 0 === (128 & Qb)) return bb
+        sx = () => {
+          let xx = 0;
+          for (let px = 0; px < 35; px += 7) {
+            const gx = Zx();
+            if (xx += (127 & gx) * 2 ** px, 0 === (128 & gx)) return xx
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let bb = 0; bb < Hb.length; bb++)
-          if (Yb() !== Hb.charCodeAt(bb)) return null;
-        const Lb = Yb(),
-          wb = Yb(),
-          Xb = Yb(),
-          Gb = Yb(),
-          Tb = Yb() | Yb() << 8;
-        if (2 !== Lb) return null;
-        0 !== (Tb & Ab) && function(bb, Lb, Qb) {
-          const Yb = () => {
-              Lb(Qb())
+        for (let xx = 0; xx < Ux.length; xx++)
+          if (Zx() !== Ux.charCodeAt(xx)) return null;
+        const px = Zx(),
+          ax = Zx(),
+          wx = Zx(),
+          Nx = Zx(),
+          lx = Zx() | Zx() << 8;
+        if (2 !== px) return null;
+        0 !== (lx & kx) && function(xx, px, gx) {
+          const Zx = () => {
+              px(gx())
             },
-            Vb = () => {
-              let Qb = 1,
-                Vb = !0;
-              for (; Qb > 0;) {
-                Qb--, Vb || Yb(), Vb = !1;
-                const Hb = bb();
-                for (let Qb = 0; Qb < Hb; Qb++) Yb(), Lb(bb());
-                Qb += bb()
+            Px = () => {
+              let gx = 1,
+                Px = !0;
+              for (; gx > 0;) {
+                gx--, Px || Zx(), Px = !1;
+                const Ux = xx();
+                for (let gx = 0; gx < Ux; gx++) Zx(), px(xx());
+                gx += xx()
               }
             },
-            Hb = bb();
-          for (let Sb = 0; Sb < Hb; Sb++) bb(), Vb();
-          Vb()
-        }(Fb, (Lb => {
-          if (Qb + Lb > bb.byteLength) throw new RangeError("past the stream");
-          Qb += Lb
-        }), Yb);
-        const kb = wb < 2 ? Vb : Fb;
-        if (Xb === Sb) return {
+            Ux = xx();
+          for (let bx = 0; bx < Ux; bx++) xx(), Px();
+          Px()
+        }(sx, (px => {
+          if (gx + px > xx.byteLength) throw new RangeError("past the stream");
+          gx += px
+        }), Zx);
+        const Ix = ax < 2 ? Px : sx;
+        if (wx === bx) return {
           faces: 0,
-          vertices: Vb(),
-          minor: wb
+          vertices: Px(),
+          minor: ax
         };
-        if (Xb !== rb) return null;
-        if (Gb === fb) {
+        if (wx !== Fx) return null;
+        if (Nx === fx) {
           return {
-            faces: kb(),
-            vertices: kb(),
-            minor: wb
+            faces: Ix(),
+            vertices: Ix(),
+            minor: ax
           }
         }
-        if (Gb !== mb) return null;
-        Yb(), wb < 2 && Fb();
-        const ib = Fb();
+        if (Nx !== zx) return null;
+        Zx(), ax < 2 && sx();
+        const cx = sx();
         return {
-          faces: Fb(),
-          vertices: ib,
-          minor: wb
+          faces: sx(),
+          vertices: cx,
+          minor: ax
         }
       } catch {
         return null
       }
     }
 
-    function wb(bb, Lb, Qb) {
-      var Yb, Vb;
-      if (null === (Yb = null === (Vb = bb.extensionsUsed) || void 0 === Vb ? void 0 : Vb.includes("KHR_draco_mesh_compression")) || void 0 === Yb || !Yb) return null;
-      for (const Tb of null !== (Hb = bb.meshes) && void 0 !== Hb ? Hb : []) {
-        var Hb;
-        for (const Yb of Tb.primitives) {
-          var Sb, rb, fb, mb, Ab, wb;
-          const Vb = null === (Sb = Yb.extensions) || void 0 === Sb ? void 0 : Sb.KHR_draco_mesh_compression;
-          if ("object" !== typeof Vb || null === Vb) continue;
-          const Hb = null === (rb = bb.bufferViews) || void 0 === rb ? void 0 : rb[Vb.bufferView];
-          if (null === Lb || void 0 === Hb) return Xb;
-          const Tb = null !== (fb = Hb.byteOffset) && void 0 !== fb ? fb : 0,
-            kb = Fb(Lb.subarray(Tb, Tb + Hb.byteLength));
-          if (null === kb && !Qb) continue;
-          const ib = null !== (mb = bb.accessors) && void 0 !== mb ? mb : [],
-            ab = null === (Ab = ib[Yb.attributes.POSITION]) || void 0 === Ab ? void 0 : Ab.count,
-            lb = void 0 === Yb.indices ? 0 : null === (wb = ib[Yb.indices]) || void 0 === wb ? void 0 : wb.count;
-          if (null === kb || void 0 === ab || void 0 === lb || 3 * kb.faces !== lb || kb.vertices > ab) return Xb;
-          if (Qb && kb.minor < 2) return Gb
+    function ax(xx, px, gx) {
+      var Zx, Px;
+      if (null === (Zx = null === (Px = xx.extensionsUsed) || void 0 === Px ? void 0 : Px.includes("KHR_draco_mesh_compression")) || void 0 === Zx || !Zx) return null;
+      for (const lx of null !== (Ux = xx.meshes) && void 0 !== Ux ? Ux : []) {
+        var Ux;
+        for (const Zx of lx.primitives) {
+          var bx, Fx, fx, zx, kx, ax;
+          const Px = null === (bx = Zx.extensions) || void 0 === bx ? void 0 : bx.KHR_draco_mesh_compression;
+          if ("object" !== typeof Px || null === Px) continue;
+          const Ux = null === (Fx = xx.bufferViews) || void 0 === Fx ? void 0 : Fx[Px.bufferView];
+          if (null === px || void 0 === Ux) return wx;
+          const lx = null !== (fx = Ux.byteOffset) && void 0 !== fx ? fx : 0,
+            Ix = sx(px.subarray(lx, lx + Ux.byteLength));
+          if (null === Ix && !gx) continue;
+          const cx = null !== (zx = xx.accessors) && void 0 !== zx ? zx : [],
+            vx = null === (kx = cx[Zx.attributes.POSITION]) || void 0 === kx ? void 0 : kx.count,
+            dx = void 0 === Zx.indices ? 0 : null === (ax = cx[Zx.indices]) || void 0 === ax ? void 0 : ax.count;
+          if (null === Ix || void 0 === vx || void 0 === dx || 3 * Ix.faces !== dx || Ix.vertices > vx) return wx;
+          if (gx && Ix.minor < 2) return Nx
         }
       }
       return null
     }
-    const Xb = "has a Draco stream whose counts don't match its accessors",
-      Gb = "has a Draco stream too old to decode: export it again";
+    const wx = "has a Draco stream whose counts don't match its accessors",
+      Nx = "has a Draco stream too old to decode: export it again";
 
-    function Tb(bb) {
-      var Lb;
-      return null !== (Lb = bb.name) && void 0 !== Lb ? Lb : bb.fromFolderName || bb.id
+    function lx(xx) {
+      var px;
+      return null !== (px = xx.name) && void 0 !== px ? px : xx.fromFolderName || xx.id
     }
 
-    function kb(bb, Lb, Qb) {
-      return `Texture pack "${bb}": model "${Lb}" was not loaded because it ${Qb}. The default model is used instead.`
+    function Ix(xx, px, gx) {
+      return `Texture pack "${xx}": model "${px}" was not loaded because it ${gx}. The default model is used instead.`
     }
 
-    function ib(bb, Lb, Qb) {
+    function cx(xx, px, gx) {
       let {
-        strictDraco: Hb = !1
+        strictDraco: Ux = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Sb = {};
-      for (const [rb, fb] of Object.entries(Lb)) {
-        let Lb;
-        if (fb.startsWith("data:")) try {
-          const bb = new Uint8Array((0, Vb.u)(fb));
-          if (Lb = (0, Yb.d)(bb), null === Lb) {
+      const bx = {};
+      for (const [Fx, fx] of Object.entries(px)) {
+        let px;
+        if (fx.startsWith("data:")) try {
+          const xx = new Uint8Array((0, Px.p)(fx));
+          if (px = (0, Zx.b)(xx), null === px) {
             const {
-              json: Qb,
-              bin: Yb
-            } = (0, Vb.G)(bb);
-            Lb = wb(Qb, Yb, Hb)
+              json: gx,
+              bin: Zx
+            } = (0, Px.w)(xx);
+            px = ax(gx, Zx, Ux)
           }
         } catch {
-          Lb = "is not a binary glTF 2.0 file"
-        } else Lb = "loads data from outside the file";
-        Lb && (Sb[rb] = Lb, Qb && console.warn(kb(bb, rb, Lb)))
+          px = "is not a binary glTF 2.0 file"
+        } else px = "loads data from outside the file";
+        px && (bx[Fx] = px, gx && console.warn(Ix(xx, Fx, px)))
       }
-      return Sb
+      return bx
     }
 
-    function ab(bb, Lb) {
-      const Qb = Object.keys(Lb);
-      if (0 === Qb.length) return null;
-      if (1 === Qb.length) return kb(bb, Qb[0], Lb[Qb[0]]);
-      const Yb = Qb.map((bb => `"${bb}" ${Lb[bb]}`)).join("; ");
-      return `Texture pack "${bb}": ${Qb.length} models were not loaded (${Yb}). The default models are used instead.`
+    function vx(xx, px) {
+      const gx = Object.keys(px);
+      if (0 === gx.length) return null;
+      if (1 === gx.length) return Ix(xx, gx[0], px[gx[0]]);
+      const Zx = gx.map((xx => `"${xx}" ${px[xx]}`)).join("; ");
+      return `Texture pack "${xx}": ${gx.length} models were not loaded (${Zx}). The default models are used instead.`
     }
   },
-  68257: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      packAssets: () => ib
+  67835: (xx, px, gx) => {
+    gx.d(px, {
+      packAssets: () => cx
     });
-    var Yb = Qb(2737),
-      Vb = Qb(2725),
-      Hb = Qb(37042),
-      Sb = Qb(5289),
-      rb = Qb(5320);
+    var Zx = gx(2751),
+      Px = gx(2738),
+      Ux = gx(37145),
+      bx = gx(5258),
+      Fx = gx(5285);
 
-    function fb(bb, Lb, Qb, Yb) {
-      const Vb = `${(0,Sb.c)(bb,Lb)}|sheets${Qb}`;
-      return Yb === rb.e ? Vb : `${Vb}|layers${Yb}`
+    function fx(xx, px, gx, Zx) {
+      const Px = `${(0,bx.d)(xx,px)}|sheets${gx}`;
+      return Zx === Fx.b ? Px : `${Px}|layers${Zx}`
     }
-    var mb = Qb(5325),
-      Ab = Qb(5259),
-      Fb = Qb(5247),
-      wb = Qb(5295);
-    var Xb = Qb(58219);
-    const Gb = 256;
-    let Tb = null,
-      kb = null;
+    var zx = gx(5289),
+      kx = gx(5232),
+      sx = gx(5221),
+      ax = gx(5263);
+    var wx = gx(58033);
+    const Nx = 256;
+    let lx = null,
+      Ix = null;
 
-    function ib(bb) {
-      var Lb;
-      let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rb.e;
-      if ((null === (Lb = Tb) || void 0 === Lb ? void 0 : Lb.pack) === bb.pack && Tb.maxLayerWidth === Qb) return Tb.assets;
-      const ib = (0, Xb.h)(bb.pack, (0, Xb.l)(bb));
-      if (null === ib || !(0, Vb.f)(ib)) return Promise.resolve(null);
-      const lb = async function(bb, Lb, Qb) {
-        var Xb;
-        const Tb = null !== (Xb = bb.textureOverrides) && void 0 !== Xb ? Xb : {},
+    function cx(xx) {
+      var px;
+      let gx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fx.b;
+      if ((null === (px = lx) || void 0 === px ? void 0 : px.pack) === xx.pack && lx.maxLayerWidth === gx) return lx.assets;
+      const cx = (0, wx.d)(xx.pack, (0, wx.i)(xx));
+      if (null === cx || !(0, Px.f)(cx)) return Promise.resolve(null);
+      const dx = async function(xx, px, gx) {
+        var wx;
+        const lx = null !== (wx = xx.textureOverrides) && void 0 !== wx ? wx : {},
           {
-            id: ib,
-            version: lb
-          } = bb.metaData,
-          Nb = Lb && ib !== Yb.p.CUSTOM,
-          sb = {};
-        Nb && (kb = sb);
-        let xb, zb, Pb = Nb ? await async function(bb, Lb, Qb, Yb) {
-          const Vb = fb(bb, Lb, Qb, rb.e),
-            Hb = fb(bb, Lb, Qb, Yb),
-            mb = await (0, Sb.i)((bb => bb === Vb || bb === Hb));
-          return null !== mb && (Yb === rb.e || mb.blockAtlasWidth <= Yb) ? mb : null
-        }(ib, lb, Gb, Qb): null;
-        if (null === Pb) {
+            id: cx,
+            version: dx
+          } = xx.metaData,
+          Yx = px && cx !== Zx.o.CUSTOM,
+          qx = {};
+        Yx && (Ix = qx);
+        let hx, nx, ox = Yx ? await async function(xx, px, gx, Zx) {
+          const Px = fx(xx, px, gx, Fx.b),
+            Ux = fx(xx, px, gx, Zx),
+            zx = await (0, bx.i)((xx => xx === Px || xx === Ux));
+          return null !== zx && (Zx === Fx.b || zx.blockAtlasWidth <= Zx) ? zx : null
+        }(cx, dx, Nx, gx): null;
+        if (null === ox) {
           const {
-            blockMetadata: bb,
-            getDefaultTexture: Lb,
-            textureNameToIndex: Hb
-          } = await (0, Vb.n)(), rb = (0, Ab.e)(bb, ((bb, Qb) => ({
-            url: ab(Tb, Lb, bb, "block" === Qb ? Fb.f.BLOCK : Fb.f.ITEM)
-          }))), mb = await
-          function(bb, Lb, Qb, Yb, Vb, Hb) {
-            return (0, wb.d)((Sb => Sb.WasmTextureWorker.generateRequired(bb, Lb, Qb, Yb, Vb, Hb)))
-          }(bb, Hb, rb, ib === Yb.c, Qb, Gb), Xb = mb.assets;
-          Pb = {
-            ...Xb,
+            blockMetadata: xx,
+            getDefaultTexture: px,
+            textureNameToIndex: Ux
+          } = await (0, Px.l)(), Fx = (0, kx.c)(xx, ((xx, gx) => ({
+            url: vx(lx, px, xx, "block" === gx ? sx.e.BLOCK : sx.e.ITEM)
+          }))), zx = await
+          function(xx, px, gx, Zx, Px, Ux) {
+            return (0, ax.e)((bx => bx.WasmTextureWorker.generateRequired(xx, px, gx, Zx, Px, Ux)))
+          }(xx, Ux, Fx, cx === Zx.e, gx, Nx), wx = zx.assets;
+          ox = {
+            ...wx,
             averageColors: {}
-          }, xb = mb.averageColors(), Nb && (zb = xb.then((async bb => {
-            null !== bb && kb === sb && await
-            function(bb, Lb, Qb, Yb, Vb) {
-              return (0, Sb.o)(fb(bb, Lb, Yb, Vb), Qb)
-            }(ib, lb, {
-              ...Xb,
-              averageColors: bb
-            }, Gb, mb.layerCap)
+          }, hx = zx.averageColors(), Yx && (nx = hx.then((async xx => {
+            null !== xx && Ix === qx && await
+            function(xx, px, gx, Zx, Px) {
+              return (0, bx.m)(fx(xx, px, Zx, Px), gx)
+            }(cx, dx, {
+              ...wx,
+              averageColors: xx
+            }, Nx, zx.layerCap)
           })))
         }
-        return function(bb, Lb) {
-          var Qb, Yb;
-          let Vb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((rb = bb.averageColors, 0 === Object.keys(null !== rb && void 0 !== rb ? rb : {}).length ? null : bb.averageColors)),
-            Sb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var rb;
-          const fb = null !== (Qb = Lb.textureOverrides) && void 0 !== Qb ? Qb : {},
-            Ab = null !== (Yb = Lb.modelOverrides) && void 0 !== Yb ? Yb : {},
-            Fb = 0 === Object.keys(Ab).length ? {} : (0, Hb.refusedPackModels)((0, Hb.packDisplayName)(Lb.metaData), Ab, !0, {
+        return function(xx, px) {
+          var gx, Zx;
+          let Px = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Fx = xx.averageColors, 0 === Object.keys(null !== Fx && void 0 !== Fx ? Fx : {}).length ? null : xx.averageColors)),
+            bx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Fx;
+          const fx = null !== (gx = px.textureOverrides) && void 0 !== gx ? gx : {},
+            kx = null !== (Zx = px.modelOverrides) && void 0 !== Zx ? Zx : {},
+            sx = 0 === Object.keys(kx).length ? {} : (0, Ux.refusedPackModels)((0, Ux.packDisplayName)(px.metaData), kx, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: wb,
-              rotatedBlockTextures: Xb
-            } = bb,
-            Gb = bb => {
-              var Lb, Qb;
-              return null !== (Lb = null !== (Qb = wb[bb]) && void 0 !== Qb ? Qb : Xb[bb]) && void 0 !== Lb ? Lb : null
+              animatedBlockTextures: ax,
+              rotatedBlockTextures: wx
+            } = xx,
+            Nx = xx => {
+              var px, gx;
+              return null !== (px = null !== (gx = ax[xx]) && void 0 !== gx ? gx : wx[xx]) && void 0 !== px ? px : null
             };
           return {
             terrain: {
-              atlasSheets: bb.blockAtlasArr,
-              texture: Gb
+              atlasSheets: xx.blockAtlasArr,
+              texture: Nx
             },
-            sheetPixels: [...bb.blockAtlasPixels],
-            heldUntil: Sb,
-            sheetLayout: bb.imagesPerAtlas,
-            sheetWidth: bb.blockAtlasWidth,
-            armourAtlasUrl: bb.armourAtlas,
-            texture: bb => {
-              var Lb, Qb;
-              return null !== (Lb = null !== (Qb = Gb(bb)) && void 0 !== Qb ? Qb : (0, mb.e)(fb, bb)) && void 0 !== Lb ? Lb : null
+            sheetPixels: [...xx.blockAtlasPixels],
+            heldUntil: bx,
+            sheetLayout: xx.imagesPerAtlas,
+            sheetWidth: xx.blockAtlasWidth,
+            armourAtlasUrl: xx.armourAtlas,
+            texture: xx => {
+              var px, gx;
+              return null !== (px = null !== (gx = Nx(xx)) && void 0 !== gx ? gx : (0, zx.c)(fx, xx)) && void 0 !== px ? px : null
             },
-            model: bb => void 0 === Fb[bb] && Ab[bb] || null,
-            averageColours: Vb
+            model: xx => void 0 === sx[xx] && kx[xx] || null,
+            averageColours: Px
           }
-        }(Pb, bb, xb, zb)
-      }(ib, null === bb.gameSource, Qb), Nb = {
-        pack: bb.pack,
-        maxLayerWidth: Qb,
-        assets: lb
+        }(ox, xx, hx, nx)
+      }(cx, null === xx.gameSource, gx), Yx = {
+        pack: xx.pack,
+        maxLayerWidth: gx,
+        assets: dx
       };
-      return Tb = Nb, lb.catch((() => {
-        Tb === Nb && (Tb = null)
-      })), lb
+      return lx = Yx, dx.catch((() => {
+        lx === Yx && (lx = null)
+      })), dx
     }
 
-    function ab(bb, Lb, Yb, Vb) {
-      const Hb = (0, mb.e)(bb, Yb);
-      if (Hb) return Hb;
+    function vx(xx, px, Zx, Px) {
+      const Ux = (0, zx.c)(xx, Zx);
+      if (Ux) return Ux;
       try {
-        return Lb(Yb, Vb).url
+        return px(Zx, Px).url
       } catch {
-        return Qb(5378)
+        return gx(5357)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

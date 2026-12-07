@@ -1,201 +1,201 @@
 export const id = 343;
 export const ids = [343];
 export const modules = {
-  45024: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      AchievementsMenuBody: () => gb,
-      AchievementsTabLabel: () => lb,
-      AchievementsTabShown: () => zb,
-      default: () => sb
+  44984: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      AchievementsMenuBody: () => Lx,
+      AchievementsTabLabel: () => dx,
+      AchievementsTabShown: () => nx,
+      default: () => qx
     });
-    Qb(39640);
-    var Yb = Qb(73),
-      Vb = Qb(430),
-      Hb = Qb(23),
-      Sb = Qb(1477),
-      rb = Qb(1852),
-      fb = Qb(45032),
-      mb = Qb(45064),
-      Ab = Qb(45068),
-      Fb = Qb(45085),
-      wb = Qb(45132),
-      Xb = Qb(45094),
-      Gb = Qb(45140),
-      Tb = Qb(39688),
-      kb = Qb(45156),
-      ib = Qb(1569);
-    const ab = 9;
+    gx(39682);
+    var Zx = gx(74),
+      Px = gx(475),
+      Ux = gx(24),
+      bx = gx(1429),
+      Fx = gx(1812),
+      fx = gx(44991),
+      zx = gx(45019),
+      kx = gx(45022),
+      sx = gx(45043),
+      ax = gx(45094),
+      wx = gx(45052),
+      Nx = gx(45097),
+      lx = gx(39735),
+      Ix = gx(45111),
+      cx = gx(1526);
+    const vx = 9;
 
-    function lb() {
-      var bb, Lb;
+    function dx() {
+      var xx, px;
       const {
-        t: Qb,
-        selectedLanguage: Yb
-      } = (0, Sb.F)(), {
-        claimable: Vb
-      } = (0, mb.d)(), rb = (0, mb.e)(), {
-        openEverythingMenuName: fb
-      } = (0, Hb.m)(["openEverythingMenuName"]), Ab = (0, Tb.h)(rb || null === fb ? null : Gb.f), Fb = (0, Gb.h)("loaded" === Ab.status ? Ab.response : null, null), wb = rb ? Vb.length : null !== (bb = null === (Lb = Fb.snapshot) || void 0 === Lb ? void 0 : Lb.claimable.length) && void 0 !== bb ? bb : 0, Xb = Yb.code;
-      return (0, ib.jsxs)(ib.Fragment, {
-        children: [Qb("achievements:tab"), wb > 0 && (0, ib.jsx)("span", {
+        t: gx,
+        selectedLanguage: Zx
+      } = (0, bx.D)(), {
+        claimable: Px
+      } = (0, zx.g)(), Fx = (0, zx.i)(), {
+        openEverythingMenuName: fx
+      } = (0, Ux.p)(["openEverythingMenuName"]), kx = (0, lx.h)(Fx || null === fx ? null : Nx.g), sx = (0, Nx.i)("loaded" === kx.status ? kx.response : null, null), ax = Fx ? Px.length : null !== (xx = null === (px = sx.snapshot) || void 0 === px ? void 0 : px.claimable.length) && void 0 !== xx ? xx : 0, wx = Zx.code;
+      return (0, cx.jsxs)(cx.Fragment, {
+        children: [gx("achievements:tab"), ax > 0 && (0, cx.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": Qb("achievements:toClaim", {
-            count: wb.toLocaleString(Xb)
+          "aria-label": gx("achievements:toClaim", {
+            count: ax.toLocaleString(wx)
           }),
-          children: wb > ab ? `${ab.toLocaleString(Xb)}+` : wb.toLocaleString(Xb)
+          children: ax > vx ? `${vx.toLocaleString(wx)}+` : ax.toLocaleString(wx)
         })]
       })
     }
-    const Nb = {
-      claim: async bb => {
-        if (!fb.achievementClientState.claim(bb)) throw new Error("The claim request wasn't sent");
-        (0, Tb.f)()
+    const Yx = {
+      claim: async xx => {
+        if (!fx.achievementClientState.claim(xx)) throw new Error("The claim request wasn't sent");
+        (0, lx.g)()
       },
       claimAll: async () => {
-        if (!fb.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, Tb.f)()
+        if (!fx.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, lx.g)()
       }
     };
 
-    function sb() {
-      const bb = (0, mb.d)(),
-        Lb = (0, mb.e)(),
-        Qb = (0, Xb.f)(),
-        [Vb] = (0, Yb.useState)(kb.d);
-      (0, Yb.useEffect)((() => {
-        (0, rb.reportAnalyticsClick)({
+    function qx() {
+      const xx = (0, zx.g)(),
+        px = (0, zx.i)(),
+        gx = (0, wx.h)(),
+        [Px] = (0, Zx.useState)(Ix.g);
+      (0, Zx.useEffect)((() => {
+        (0, Fx.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, kb.b)()
+        }), (0, Ix.d)()
       }), []);
-      const Hb = (0, Tb.h)(Lb ? null : Gb.f),
-        Sb = (0, Gb.h)("loaded" === Hb.status ? Hb.response : null, Gb.c);
-      return Lb || null !== Sb.snapshot ? (0, ib.jsx)(gb, {
-        snapshot: Lb ? bb : Sb.snapshot,
-        canChange: Lb,
-        saveShowcase: Lb ? Pb : Sb.saveShowcase,
-        claims: Lb ? Nb : Sb.claims,
-        friends: Qb,
-        openOnKey: Vb
-      }) : (0, ib.jsx)(xb, {
-        failed: "loading" !== Hb.status
+      const Ux = (0, lx.h)(px ? null : Nx.g),
+        bx = (0, Nx.i)("loaded" === Ux.status ? Ux.response : null, Nx.c);
+      return px || null !== bx.snapshot ? (0, cx.jsx)(Lx, {
+        snapshot: px ? xx : bx.snapshot,
+        canChange: px,
+        saveShowcase: px ? ox : bx.saveShowcase,
+        claims: px ? Yx : bx.claims,
+        friends: gx,
+        openOnKey: Px
+      }) : (0, cx.jsx)(hx, {
+        failed: "loading" !== Ux.status
       })
     }
 
-    function xb(bb) {
+    function hx(xx) {
       let {
-        failed: Lb
-      } = bb;
+        failed: px
+      } = xx;
       const {
-        t: Qb
-      } = (0, Sb.F)();
-      return (0, ib.jsx)("div", {
+        t: gx
+      } = (0, bx.D)();
+      return (0, cx.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, ib.jsx)("div", {
+        children: (0, cx.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, ib.jsx)("div", {
+          children: (0, cx.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: Lb && (0, ib.jsx)("span", {
+            children: px && (0, cx.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Qb("achievements:loadFailed")
+              children: gx("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function zb(bb) {
+    function nx(xx) {
       let {
-        children: Lb
-      } = bb;
+        children: px
+      } = xx;
       const {
-        hidden: Qb
-      } = (0, mb.d)(), {
-        openEverythingMenuName: Sb
-      } = (0, Hb.m)(["openEverythingMenuName"]), rb = !0 === Qb && Sb === Vb.x;
-      return (0, Yb.useEffect)((() => {
-        rb && Hb.c.set({
-          openEverythingMenuName: Vb.p.SETTINGS
+        hidden: gx
+      } = (0, zx.g)(), {
+        openEverythingMenuName: bx
+      } = (0, Ux.p)(["openEverythingMenuName"]), Fx = !0 === gx && bx === Px.q;
+      return (0, Zx.useEffect)((() => {
+        Fx && Ux.e.set({
+          openEverythingMenuName: Px.k.SETTINGS
         })
-      }), [rb]), !0 === Qb ? null : (0, ib.jsx)(ib.Fragment, {
-        children: Lb
+      }), [Fx]), !0 === gx ? null : (0, cx.jsx)(cx.Fragment, {
+        children: px
       })
     }
-    async function Pb(bb) {
-      if (!fb.achievementClientState.setShowcase(bb)) throw new Error("The showcase request wasn't sent")
+    async function ox(xx) {
+      if (!fx.achievementClientState.setShowcase(xx)) throw new Error("The showcase request wasn't sent")
     }
 
-    function gb(bb) {
+    function Lx(xx) {
       let {
-        snapshot: Lb,
-        canChange: Qb,
-        saveShowcase: Yb = (Qb ? Pb : null),
-        claims: Vb = (Qb ? Nb : null),
-        friends: Hb,
-        openOnKey: rb = null
-      } = bb;
+        snapshot: px,
+        canChange: gx,
+        saveShowcase: Zx = (gx ? ox : null),
+        claims: Px = (gx ? Yx : null),
+        friends: Ux,
+        openOnKey: Fx = null
+      } = xx;
       const {
-        t: fb
-      } = (0, Sb.F)(), Xb = {
-        claims: Vb,
-        saveShowcase: Yb,
-        rarities: (0, mb.b)(),
-        friends: Hb
+        t: fx
+      } = (0, bx.D)(), wx = {
+        claims: Px,
+        saveShowcase: Zx,
+        rarities: (0, zx.c)(),
+        friends: Ux
       };
-      return (0, ib.jsx)("div", {
+      return (0, cx.jsx)("div", {
         className: "AchievementsMenu",
-        children: (0, ib.jsxs)("div", {
+        children: (0, cx.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, ib.jsxs)("div", {
+          children: [(0, cx.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, ib.jsx)(wb.c, {
-              level: Lb.level,
+            children: [(0, cx.jsx)(ax.b, {
+              level: px.level,
               wide: !0
-            }), Vb && (0, ib.jsx)(Fb.b, {
-              snapshot: Lb,
-              claims: Vb,
+            }), Px && (0, cx.jsx)(sx.d, {
+              snapshot: px,
+              claims: Px,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !Lb.hasRecord && (0, ib.jsx)("span", {
+            }), !px.hasRecord && (0, cx.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: fb("achievements:noRecordYet")
-            }), !Qb && 0 === Lb.claimable.length && Lb.unclaimed.length > 0 && (0, ib.jsx)("span", {
+              children: fx("achievements:noRecordYet")
+            }), !gx && 0 === px.claimable.length && px.unclaimed.length > 0 && (0, cx.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: fb("achievements:readOnly")
+              children: fx("achievements:readOnly")
             })]
-          }), (0, ib.jsx)(Ab.d, {
-            snapshot: Lb,
-            context: Xb,
-            openOnKey: rb
+          }), (0, cx.jsx)(kx.c, {
+            snapshot: px,
+            context: wx,
+            openOnKey: Fx
           })]
         })
       })
     }
   },
-  45156: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => rb,
-      d: () => Sb,
-      e: () => Hb
+  45111: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      g: () => bx,
+      j: () => Ux
     });
-    const Yb = 5e3;
-    let Vb = null;
+    const Zx = 5e3;
+    let Px = null;
 
-    function Hb(bb) {
-      Vb = {
-        key: bb,
+    function Ux(xx) {
+      Px = {
+        key: xx,
         atMs: performance.now()
       }
     }
 
-    function Sb() {
-      return Vb && performance.now() - Vb.atMs < Yb ? Vb.key : null
+    function bx() {
+      return Px && performance.now() - Px.atMs < Zx ? Px.key : null
     }
 
-    function rb() {
-      Vb = null
+    function Fx() {
+      Px = null
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

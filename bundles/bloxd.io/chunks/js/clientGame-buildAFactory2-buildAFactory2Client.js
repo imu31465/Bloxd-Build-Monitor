@@ -1,183 +1,183 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  40172: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => kb,
-      e: () => ab,
-      g: () => Xb,
-      k: () => Nb,
-      n: () => wb,
-      r: () => lb,
-      u: () => ib
+  40193: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Ix,
+      g: () => vx,
+      i: () => wx,
+      l: () => Yx,
+      p: () => ax,
+      r: () => dx,
+      s: () => cx
     });
-    var Yb = Qb(36801),
-      Vb = Qb(3852),
-      Hb = Qb(3861),
-      Sb = Qb(10909),
-      rb = Qb(1804),
-      fb = Qb(39712),
-      mb = Qb(73),
-      Ab = Qb(90),
-      Fb = Qb(1569);
+    var Zx = gx(36926),
+      Px = gx(3903),
+      Ux = gx(3911),
+      bx = gx(11056),
+      Fx = gx(1764),
+      fx = gx(39751),
+      zx = gx(74),
+      kx = gx(92),
+      sx = gx(1526);
 
-    function wb() {
-      var bb;
-      return (0, rb.h)(Vb.h, (0, Vb.x)()), (0, Fb.jsx)(Fb.Fragment, {
-        children: null === (bb = (0, Vb.x)()) || void 0 === bb ? void 0 : bb.content
+    function ax() {
+      var xx;
+      return (0, Fx.h)(Px.i, (0, Px.E)()), (0, sx.jsx)(sx.Fragment, {
+        children: null === (xx = (0, Px.E)()) || void 0 === xx ? void 0 : xx.content
       })
     }
 
-    function Xb(bb) {
-      var Lb;
+    function wx(xx) {
+      var px;
       let {
-        show: Qb
-      } = bb;
-      (0, rb.h)(Vb.h, (0, Vb.x)());
-      const fb = null === (Lb = (0, Vb.x)()) || void 0 === Lb ? void 0 : Lb.menu;
-      return (0, mb.useEffect)((() => {
-        var bb;
-        Qb || (null === fb || void 0 === fb || null === (bb = fb.onClose) || void 0 === bb || bb.call(fb), (0, Hb.p)())
-      }), [Qb, fb]), (0, mb.useEffect)((() => Qb ? (0, Sb.g)(Hb.y, Hb.h) : void 0), [Qb]), (0, Fb.jsx)(Yb.d, {
-        showing: Qb,
+        show: gx
+      } = xx;
+      (0, Fx.h)(Px.i, (0, Px.E)());
+      const fx = null === (px = (0, Px.E)()) || void 0 === px ? void 0 : px.menu;
+      return (0, zx.useEffect)((() => {
+        var xx;
+        gx || (null === fx || void 0 === fx || null === (xx = fx.onClose) || void 0 === xx || xx.call(fx), (0, Ux.o)())
+      }), [gx, fx]), (0, zx.useEffect)((() => gx ? (0, bx.f)(Ux.r, Ux.c) : void 0), [gx]), (0, sx.jsx)(Zx.b, {
+        showing: gx,
         globallyUniqueKey: "clientGameMenu",
-        children: null === fb || void 0 === fb ? void 0 : fb.content
+        children: null === fx || void 0 === fx ? void 0 : fx.content
       })
     }
-    const Gb = new Map;
+    const Nx = new Map;
 
-    function Tb(bb) {
-      let Lb = Gb.get(bb);
-      return Lb || (Lb = new fb.d, Gb.set(bb, Lb)), Lb
+    function lx(xx) {
+      let px = Nx.get(xx);
+      return px || (px = new fx.d, Nx.set(xx, px)), px
     }
 
-    function kb(bb) {
+    function Ix(xx) {
       let {
-        placement: Lb = "bottom"
-      } = bb;
-      const Qb = (0, mb.useRef)(null);
-      return (0, mb.useLayoutEffect)((() => Tb(Lb).claim(Qb.current)), [Lb]), (0, Fb.jsx)("div", {
-        ref: Qb,
-        id: `clientGameHud-${Lb}`,
+        placement: px = "bottom"
+      } = xx;
+      const gx = (0, zx.useRef)(null);
+      return (0, zx.useLayoutEffect)((() => lx(px).claim(gx.current)), [px]), (0, sx.jsx)("div", {
+        ref: gx,
+        id: `clientGameHud-${px}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function ib(bb) {
-      return (0, fb.f)(Tb(bb))
+    function cx(xx) {
+      return (0, fx.g)(lx(xx))
     }
 
-    function ab(bb) {
+    function vx(xx) {
       let {
-        children: Lb,
-        placement: Qb = "bottom"
-      } = bb;
-      const Yb = ib(Qb);
-      return Yb ? (0, Ab.createPortal)(Lb, Yb) : null
+        children: px,
+        placement: gx = "bottom"
+      } = xx;
+      const Zx = cx(gx);
+      return Zx ? (0, kx.createPortal)(px, Zx) : null
     }
-    const lb = new fb.d;
+    const dx = new fx.d;
 
-    function Nb() {
-      const bb = (0, fb.f)(lb);
-      return (0, Fb.jsx)("div", {
+    function Yx() {
+      const xx = (0, fx.g)(dx);
+      return (0, sx.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === bb ? void 0 : {
-          "--top-hud-floor": `${bb}px`
+        style: null === xx ? void 0 : {
+          "--top-hud-floor": `${xx}px`
         },
-        children: (0, Fb.jsx)(kb, {
+        children: (0, sx.jsx)(Ix, {
           placement: "topCentre"
         })
       })
     }
   },
-  36801: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Hb
+  36926: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Ux
     });
-    var Yb = Qb(6108),
-      Vb = Qb(6116);
+    var Zx = gx(6098),
+      Px = gx(6105);
 
-    function Hb(bb) {
+    function Ux(xx) {
       let {
-        children: Lb,
-        showing: Qb,
-        globallyUniqueKey: Hb,
-        alwaysMountChildren: Sb = !1,
-        doGameplayStartStopOnShow: rb = !0,
-        keepsMovement: fb = !1
-      } = bb;
-      return (0, Vb.c)(!0, Qb, Hb, fb), (0, Yb.b)(rb, Qb), Qb || Sb ? Lb : null
+        children: px,
+        showing: gx,
+        globallyUniqueKey: Ux,
+        alwaysMountChildren: bx = !1,
+        doGameplayStartStopOnShow: Fx = !0,
+        keepsMovement: fx = !1
+      } = xx;
+      return (0, Px.b)(!0, gx, Ux, fx), (0, Zx.c)(Fx, gx), gx || bx ? px : null
     }
   },
-  10909: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb,
-      g: () => Vb
+  11056: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Ux,
+      f: () => Px
     });
-    let Yb = null;
-    const Vb = function(bb) {
-        const Lb = {
-          cycle: bb,
+    let Zx = null;
+    const Px = function(xx) {
+        const px = {
+          cycle: xx,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Yb = Lb, () => {
-          Yb === Lb && (Yb = null)
+        return Zx = px, () => {
+          Zx === px && (Zx = null)
         }
       },
-      Hb = () => {
-        var bb;
-        return null !== (bb = Yb) && void 0 !== bb && bb.canCycle() ? Yb.cycle : null
+      Ux = () => {
+        var xx;
+        return null !== (xx = Zx) && void 0 !== xx && xx.canCycle() ? Zx.cycle : null
       }
   },
-  40327: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      f: () => Hb
+  40344: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Px,
+      g: () => Ux
     });
-    const Yb = new Map;
+    const Zx = new Map;
 
-    function Vb(bb) {
-      var Lb;
-      return null === bb ? null : null !== (Lb = Yb.get(bb)) && void 0 !== Lb ? Lb : null
+    function Px(xx) {
+      var px;
+      return null === xx ? null : null !== (px = Zx.get(xx)) && void 0 !== px ? px : null
     }
 
-    function Hb(bb, Lb) {
-      return Yb.set(bb, Lb), () => {
-        Yb.get(bb) === Lb && Yb.delete(bb)
+    function Ux(xx, px) {
+      return Zx.set(xx, px), () => {
+        Zx.get(xx) === px && Zx.delete(xx)
       }
     }
   },
-  42114: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Sb
+  42160: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => bx
     });
-    var Yb = Qb(42123);
-    const Vb = [0, 0, 0];
-    class Hb {
-      constructor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vb;
-        this.pool = bb, this.origin = Lb, this.count = 0, this.free = []
+    var Zx = gx(42167);
+    const Px = [0, 0, 0];
+    class Ux {
+      constructor(xx) {
+        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Px;
+        this.pool = xx, this.origin = px, this.count = 0, this.free = []
       }
       take() {
-        var bb;
-        const Lb = null !== (bb = this.free.pop()) && void 0 !== bb ? bb : this.count++;
-        return Lb >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, Lb + 1)), this.hide(Lb), Lb
+        var xx;
+        const px = null !== (xx = this.free.pop()) && void 0 !== xx ? xx : this.count++;
+        return px >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, px + 1)), this.hide(px), px
       }
-      release(bb) {
-        this.hide(bb), this.free.push(bb)
+      release(xx) {
+        this.hide(xx), this.free.push(xx)
       }
-      write(bb, Lb, Qb, Vb) {
+      write(xx, px, gx, Px) {
         const {
-          records: Hb
+          records: Ux
         } = this.pool, {
-          origin: Sb
-        } = this, rb = bb * Yb.e;
-        Hb[rb] = Lb - Sb[0], Hb[rb + 1] = Qb - Sb[1], Hb[rb + 2] = Vb - Sb[2], Hb[rb + Yb.i] = 0, this.pool.markDirty(bb)
+          origin: bx
+        } = this, Fx = xx * Zx.b;
+        Ux[Fx] = px - bx[0], Ux[Fx + 1] = gx - bx[1], Ux[Fx + 2] = Px - bx[2], Ux[Fx + Zx.c] = 0, this.pool.markDirty(xx)
       }
-      hide(bb) {
-        this.pool.records[bb * Yb.e + Yb.i] = 1, this.pool.markDirty(bb)
+      hide(xx) {
+        this.pool.records[xx * Zx.b + Zx.c] = 1, this.pool.markDirty(xx)
       }
       commit() {
         this.pool.commit(this.count)
@@ -186,86 +186,86 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class Sb {
-      constructor(bb, Lb, Qb) {
-        this.api = bb, this.model = Lb, this.initialCapacity = Qb, this.kinds = new Map, this.origin = [0, 0, 0]
+    class bx {
+      constructor(xx, px, gx) {
+        this.api = xx, this.model = px, this.initialCapacity = gx, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(bb) {
-        let Lb = this.kinds.get(bb);
-        if (void 0 === Lb) {
-          const Qb = this.api.createInstancePool({
+      kindOf(xx) {
+        let px = this.kinds.get(xx);
+        if (void 0 === px) {
+          const gx = this.api.createInstancePool({
             ...this.model,
-            item: bb
+            item: xx
           }, this.initialCapacity);
-          null === Qb || void 0 === Qb || Qb.setOrigin(this.origin[0], this.origin[1], this.origin[2]), Lb = Qb && new Hb(Qb, this.origin), this.kinds.set(bb, Lb)
+          null === gx || void 0 === gx || gx.setOrigin(this.origin[0], this.origin[1], this.origin[2]), px = gx && new Ux(gx, this.origin), this.kinds.set(xx, px)
         }
-        return Lb
+        return px
       }
-      follow(bb) {
+      follow(xx) {
         const {
-          origin: Lb
+          origin: px
         } = this;
-        if (Math.abs(bb[0] - Lb[0]) <= 512 && Math.abs(bb[1] - Lb[1]) <= 512 && Math.abs(bb[2] - Lb[2]) <= 512) return !1;
-        Lb[0] = Math.floor(bb[0]), Lb[1] = Math.floor(bb[1]), Lb[2] = Math.floor(bb[2]);
-        for (const Qb of this.kinds.values()) null === Qb || void 0 === Qb || Qb.pool.setOrigin(Lb[0], Lb[1], Lb[2]);
+        if (Math.abs(xx[0] - px[0]) <= 512 && Math.abs(xx[1] - px[1]) <= 512 && Math.abs(xx[2] - px[2]) <= 512) return !1;
+        px[0] = Math.floor(xx[0]), px[1] = Math.floor(xx[1]), px[2] = Math.floor(xx[2]);
+        for (const gx of this.kinds.values()) null === gx || void 0 === gx || gx.pool.setOrigin(px[0], px[1], px[2]);
         return !0
       }
       commit() {
-        for (const bb of this.kinds.values()) null === bb || void 0 === bb || bb.commit()
+        for (const xx of this.kinds.values()) null === xx || void 0 === xx || xx.commit()
       }
       dispose() {
-        for (const bb of this.kinds.values()) null === bb || void 0 === bb || bb.dispose();
+        for (const xx of this.kinds.values()) null === xx || void 0 === xx || xx.dispose();
         this.kinds.clear()
       }
     }
   },
-  39712: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      f: () => Hb
+  39751: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Px,
+      g: () => Ux
     });
-    var Yb = Qb(73);
-    class Vb {
+    var Zx = gx(74);
+    class Px {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(bb) {
-        if (bb !== this.value) {
-          this.value = bb;
-          for (const bb of this.listeners) bb()
+      set(xx) {
+        if (xx !== this.value) {
+          this.value = xx;
+          for (const xx of this.listeners) xx()
         }
       }
-      claim(bb) {
-        return this.set(bb), () => {
-          this.value === bb && this.set(null)
+      claim(xx) {
+        return this.set(xx), () => {
+          this.value === xx && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
     }
 
-    function Hb(bb) {
-      const [Lb, Qb] = (0, Yb.useState)((() => bb.get()));
-      return (0, Yb.useEffect)((() => (Qb(bb.get()), bb.subscribe((() => {
-        Qb(bb.get())
-      })))), [bb]), Lb
+    function Ux(xx) {
+      const [px, gx] = (0, Zx.useState)((() => xx.get()));
+      return (0, Zx.useEffect)((() => (gx(xx.get()), xx.subscribe((() => {
+        gx(xx.get())
+      })))), [xx]), px
     }
   },
-  42060: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Hb,
-      e: () => Gb
+  42111: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Ux,
+      g: () => Nx
     });
-    var Yb = Qb(901),
-      Vb = Qb(41237);
-    const Hb = 1.2,
-      Sb = {
+    var Zx = gx(909),
+      Px = gx(41266);
+    const Ux = 1.2,
+      bx = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -277,10 +277,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        MS: .5,
-        eHb: !1
+        Qb: .5,
+        oPx: !1
       },
-      rb = {
+      Fx = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -291,24 +291,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        MS: .5,
-        eHb: !1
+        Qb: .5,
+        oPx: !1
       },
-      fb = {
+      fx = {
         physicsBodyDimensions: {
-          width: Yb.f.wi,
-          height: Yb.f.Xi
+          width: Zx.f.qc,
+          height: Zx.f.hc
         },
         hitBoxDimensions: {
-          width: Yb.f.wi + .4,
-          height: Yb.f.Xi + .6
+          width: Zx.f.qc + .4,
+          height: Zx.f.hc + .6
         },
-        eyeHeight: Yb.f.Xi * Yb.f.playerEyeToHeightRatio,
-        rideHeight: Yb.f.Xi - .3,
-        MS: .5,
-        eHb: !1
+        eyeHeight: Zx.f.hc * Zx.f.playerEyeToHeightRatio,
+        rideHeight: Zx.f.hc - .3,
+        Qb: .5,
+        oPx: !1
       },
-      mb = {
+      zx = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -319,10 +319,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        MS: .5,
-        eHb: !1
+        Qb: .5,
+        oPx: !1
       },
-      Ab = {
+      kx = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -333,10 +333,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        MS: .5,
-        eHb: !1
+        Qb: .5,
+        oPx: !1
       },
-      Fb = {
+      sx = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -347,10 +347,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        MS: .5,
-        eHb: !1
+        Qb: .5,
+        oPx: !1
       },
-      wb = {
+      ax = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -361,24 +361,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        MS: .5,
-        eHb: !1
+        Qb: .5,
+        oPx: !1
       },
-      Xb = {
+      wx = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: Yb.f.wi,
-            height: Yb.f.Xi
+            width: Zx.f.qc,
+            height: Zx.f.hc
           },
           hitBoxDimensions: {
-            width: Yb.f.wi + .4,
-            height: Yb.f.Xi + .6
+            width: Zx.f.qc + .4,
+            height: Zx.f.hc + .6
           },
-          eyeHeight: Yb.f.Xi * Yb.f.playerEyeToHeightRatio,
-          rideHeight: Yb.f.Xi - .1,
-          MS: Vb.c.MS,
-          eHb: !0
+          eyeHeight: Zx.f.hc * Zx.f.playerEyeToHeightRatio,
+          rideHeight: Zx.f.hc - .1,
+          Qb: Px.f.Qb,
+          oPx: !0
         },
         Pig: {
           poseNameRise: {
@@ -394,8 +394,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -408,8 +408,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -422,8 +422,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -436,23 +436,23 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         Camel: {
-          modelScale: Hb,
+          modelScale: Ux,
           physicsBodyDimensions: {
-            width: .5 * Hb,
-            height: 2.1 * Hb
+            width: .5 * Ux,
+            height: 2.1 * Ux
           },
           hitBoxDimensions: {
-            width: 1.6 * Hb,
-            height: 2.3 * Hb
+            width: 1.6 * Ux,
+            height: 2.3 * Ux
           },
-          eyeHeight: 2.1 * Hb,
-          rideHeight: 1.5 * Hb,
-          MS: .5,
-          eHb: !1
+          eyeHeight: 2.1 * Ux,
+          rideHeight: 1.5 * Ux,
+          Qb: .5,
+          oPx: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -465,37 +465,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
-        "Cave Golem": Sb,
+        "Cave Golem": bx,
         "Draugr Zombie": {
-          ...fb,
+          ...fx,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": fb,
-        "Frost Golem": Sb,
+        "Draugr Skeleton": fx,
+        "Frost Golem": bx,
         "Frost Zombie": {
-          ...fb,
+          ...fx,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": fb,
+        "Frost Skeleton": fx,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: Yb.f.wi,
-            height: Yb.f.Xi
+            width: Zx.f.qc,
+            height: Zx.f.hc
           },
           hitBoxDimensions: {
-            width: Yb.f.wi + .4,
+            width: Zx.f.qc + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
-        Wolf: mb,
-        Bear: Ab,
+        Wolf: zx,
+        Bear: kx,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -507,10 +507,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
-        Stag: Fb,
+        Stag: sx,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -522,10 +522,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
-        Gorilla: wb,
+        Gorilla: ax,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -537,16 +537,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
-        "Draugr Huntress": fb,
-        "Magma Golem": Sb,
-        "Spirit Golem": Sb,
-        "Spirit Wolf": mb,
-        "Spirit Bear": Ab,
-        "Spirit Stag": Fb,
-        "Spirit Gorilla": wb,
+        "Draugr Huntress": fx,
+        "Magma Golem": bx,
+        "Spirit Golem": bx,
+        "Spirit Wolf": zx,
+        "Spirit Bear": kx,
+        "Spirit Stag": sx,
+        "Spirit Gorilla": ax,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -558,8 +558,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -573,8 +573,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -587,22 +587,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: Yb.f.wi,
-            height: Yb.f.Xi
+            width: Zx.f.qc,
+            height: Zx.f.hc
           },
           hitBoxDimensions: {
-            width: Yb.f.wi + .4,
-            height: Yb.f.Xi + .6
+            width: Zx.f.qc + .4,
+            height: Zx.f.hc + .6
           },
-          eyeHeight: Yb.f.Xi * Yb.f.playerEyeToHeightRatio,
-          rideHeight: Yb.f.Xi - .1,
-          MS: .5,
-          eHb: !1
+          eyeHeight: Zx.f.hc * Zx.f.playerEyeToHeightRatio,
+          rideHeight: Zx.f.hc - .1,
+          Qb: .5,
+          oPx: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -615,22 +615,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: Yb.f.wi,
-            height: Yb.f.Xi
+            width: Zx.f.qc,
+            height: Zx.f.hc
           },
           hitBoxDimensions: {
-            width: Yb.f.wi + .4,
-            height: Yb.f.Xi + .6
+            width: Zx.f.qc + .4,
+            height: Zx.f.hc + .6
           },
-          eyeHeight: Yb.f.Xi * Yb.f.playerEyeToHeightRatio,
-          rideHeight: Yb.f.Xi - .1,
-          MS: .5,
-          eHb: !1
+          eyeHeight: Zx.f.hc * Zx.f.playerEyeToHeightRatio,
+          rideHeight: Zx.f.hc - .1,
+          Qb: .5,
+          oPx: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -643,8 +643,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -657,8 +657,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -671,8 +671,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -685,8 +685,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -699,8 +699,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -713,8 +713,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -727,8 +727,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -741,16 +741,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         Zombie: {
-          ...fb,
+          ...fx,
           defaultPose: "zombie"
         },
-        Skeleton: fb,
+        Skeleton: fx,
         Mummy: {
-          ...fb,
+          ...fx,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -764,8 +764,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -778,8 +778,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -792,8 +792,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -806,8 +806,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -820,8 +820,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -835,17 +835,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         },
-        "Iron Guardian": rb,
-        "Gold Guardian": rb,
-        "Diamond Guardian": rb,
-        "Moonstone Guardian": rb,
-        "Iron Goofy Golem": rb,
-        "Gold Goofy Golem": rb,
-        "Diamond Goofy Golem": rb,
-        "Moonstone Goofy Golem": rb,
+        "Iron Guardian": Fx,
+        "Gold Guardian": Fx,
+        "Diamond Guardian": Fx,
+        "Moonstone Guardian": Fx,
+        "Iron Goofy Golem": Fx,
+        "Gold Goofy Golem": Fx,
+        "Diamond Goofy Golem": Fx,
+        "Moonstone Goofy Golem": Fx,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -858,52 +858,52 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          MS: .5,
-          eHb: !1
+          Qb: .5,
+          oPx: !1
         }
       };
 
-    function Gb(bb) {
-      return Xb[bb]
+    function Nx(xx) {
+      return wx[xx]
     }
   },
-  42004: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      B: () => xb,
-      C: () => zb,
-      F: () => sb,
-      H: () => Nb,
-      L: () => wb,
-      M: () => Tb,
-      O: () => ib,
-      Q: () => Vb,
-      c: () => Ab,
-      g: () => fb,
-      h: () => lb,
-      l: () => mb,
-      p: () => rb,
-      s: () => Sb,
-      t: () => Hb,
-      x: () => Xb
+  42065: (xx, px, gx) => {
+    gx.d(px, {
+      A: () => nx,
+      B: () => qx,
+      C: () => Yx,
+      F: () => ax,
+      G: () => lx,
+      K: () => cx,
+      L: () => Px,
+      c: () => kx,
+      g: () => fx,
+      h: () => dx,
+      j: () => zx,
+      n: () => Fx,
+      q: () => bx,
+      u: () => Ux,
+      v: () => wx,
+      x: () => hx
     });
-    var Yb = Qb(11571);
+    var Zx = gx(11738);
 
-    function Vb(bb) {
-      return Math.floor(bb).toLocaleString("en-US")
+    function Px(xx) {
+      return Math.floor(xx).toLocaleString("en-US")
     }
-    const Hb = 2e3,
-      Sb = .005,
-      rb = .001,
-      fb = 2,
-      mb = "Fluid Tank",
-      Ab = "Coolant Mixer",
-      Fb = 144;
+    const Ux = 2e3,
+      bx = .005,
+      Fx = .001,
+      fx = 2,
+      zx = "Fluid Tank",
+      kx = "Coolant Mixer",
+      sx = 144;
 
-    function wb(bb) {
-      const Lb = bb.split("|")[0];
-      return (0, Yb.k)(Lb) ? Lb === Yb.e ? "cryo" : "water" : null
+    function ax(xx) {
+      const px = xx.split("|")[0];
+      return (0, Zx.k)(px) ? px === Zx.d ? "cryo" : "water" : null
     }
-    const Xb = [
+    const wx = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -911,43 +911,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Gb = 63;
+      Nx = 63;
 
-    function Tb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Qb = Lb ? function(bb, Lb, Qb) {
-        const Yb = Xb.findIndex((Yb => {
-          let [Vb, Hb, Sb] = Yb;
-          return Vb === bb && Hb === Lb && Sb === Qb
+    function lx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const gx = px ? function(xx, px, gx) {
+        const Zx = wx.findIndex((Zx => {
+          let [Px, Ux, bx] = Zx;
+          return Px === xx && Ux === px && bx === gx
         }));
-        return Yb < 0 ? 0 : 1 << Yb
-      }(Lb[0], Lb[1], Lb[2]) : 0;
-      return "maker" === bb ? {
-        kind: bb,
-        faces: Qb
-      } : "user" === bb ? {
-        kind: bb,
-        faces: Gb & ~Qb
+        return Zx < 0 ? 0 : 1 << Zx
+      }(px[0], px[1], px[2]) : 0;
+      return "maker" === xx ? {
+        kind: xx,
+        faces: gx
+      } : "user" === xx ? {
+        kind: xx,
+        faces: Nx & ~gx
       } : {
-        kind: bb,
-        faces: Gb
+        kind: xx,
+        faces: Nx
       }
     }
 
-    function kb(bb) {
-      return "pipe" === bb || "tank" === bb || "maker" === bb
+    function Ix(xx) {
+      return "pipe" === xx || "tank" === xx || "maker" === xx
     }
 
-    function ib(bb, Lb, Qb) {
-      return 0 !== (bb.faces & 1 << Qb) && 0 !== (Lb.faces & 1 << (1 ^ Qb)) && (kb(bb.kind) || kb(Lb.kind))
+    function cx(xx, px, gx) {
+      return 0 !== (xx.faces & 1 << gx) && 0 !== (px.faces & 1 << (1 ^ gx)) && (Ix(xx.kind) || Ix(px.kind))
     }
-    const ab = (bb, Lb, Qb, Yb) => ({
-        input: bb,
-        inputAmount: Yb,
-        output: Lb,
-        outputAmount: Qb
+    const vx = (xx, px, gx, Zx) => ({
+        input: xx,
+        inputAmount: Zx,
+        output: px,
+        outputAmount: gx
       }),
-      lb = {
+      dx = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -966,7 +966,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [ab("Uranium Grit", "Uranium Pellet", 1, 12), ab("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [vx("Uranium Grit", "Uranium Pellet", 1, 12), vx("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -987,32 +987,32 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [ab("Biomass", "", 0, 1)],
+          recipes: [vx("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: Fb,
+          cryoMade: sx,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Nb(bb, Lb) {
-      return 1e3 * (null !== Lb && void 0 !== Lb ? Lb : 0) / bb.opMs
+    function Yx(xx, px) {
+      return 1e3 * (null !== px && void 0 !== px ? px : 0) / xx.opMs
     }
 
-    function sb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const Qb = Nb(lb["Coolant Mixer"], Fb) * Lb;
-      return bb <= 0 ? 0 : Math.ceil(bb / Qb - 1e-9)
+    function qx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const gx = Yx(dx["Coolant Mixer"], sx) * px;
+      return xx <= 0 ? 0 : Math.ceil(xx / gx - 1e-9)
     }
-    const xb = "baf2Water",
-      zb = "baf2WaterRequest"
+    const hx = "baf2Water",
+      nx = "baf2WaterRequest"
   },
-  40584: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb
+  40633: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Zx
     });
-    const Yb = {
+    const Zx = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1172,35 +1172,35 @@ export const modules = {
       }
     }
   },
-  41995: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => gb,
-      h: () => Nb,
-      k: () => lb
+  42062: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Lx,
+      f: () => Yx,
+      j: () => dx
     });
-    var Yb = Qb(11506),
-      Vb = Qb(11521),
-      Hb = Qb(11571),
-      Sb = Qb(42004),
-      rb = Qb(11568);
-    const fb = (0, Sb.M)("pipe"),
-      mb = (0, Sb.M)("tank"),
-      Ab = (0, Sb.M)("port"),
-      Fb = "Reactor Port";
+    var Zx = gx(11659),
+      Px = gx(11684),
+      Ux = gx(11738),
+      bx = gx(42065),
+      Fx = gx(11734);
+    const fx = (0, bx.G)("pipe"),
+      zx = (0, bx.G)("tank"),
+      kx = (0, bx.G)("port"),
+      sx = "Reactor Port";
 
-    function wb(bb, Lb, Qb) {
-      const Yb = new Set([Hb.h, Hb.e, Fb, ...Lb, ...Qb, ...bb ? [Sb.l] : []]);
+    function ax(xx, px, gx) {
+      const Zx = new Set([Ux.e, Ux.d, sx, ...px, ...gx, ...xx ? [bx.j] : []]);
       return {
-        makers: new Set(Lb),
-        roots: Yb
+        makers: new Set(px),
+        roots: Zx
       }
     }
-    const Xb = {
-        water: wb(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Sb.c]),
-        cryo: wb(!1, [Sb.c], [])
+    const wx = {
+        water: ax(!0, ["Condenser"], ["Centrifuge", "Synthesizer", bx.c]),
+        cryo: ax(!1, [bx.c], [])
       },
-      Gb = new Set([...Xb.water.roots, ...Xb.cryo.roots]),
-      Tb = {
+      Nx = new Set([...wx.water.roots, ...wx.cryo.roots]),
+      lx = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -1208,120 +1208,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      kb = Vb.f.map((bb => Tb[bb])),
-      ib = kb.map((bb => {
-        let [Lb, Qb, Yb] = bb;
-        return Sb.x.findIndex((bb => {
-          let [Vb, Hb, Sb] = bb;
-          return Vb === Lb && Hb === Qb && Sb === Yb
+      Ix = Px.h.map((xx => lx[xx])),
+      cx = Ix.map((xx => {
+        let [px, gx, Zx] = xx;
+        return bx.v.findIndex((xx => {
+          let [Px, Ux, bx] = xx;
+          return Px === px && Ux === gx && bx === Zx
         }))
       }));
 
-    function ab(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const Qb = Yb.f[bb],
-        Vb = null === Qb || void 0 === Qb ? void 0 : Qb.meta.rootName,
-        wb = Xb[Lb];
-      if (!Vb || !wb.roots.has(Vb)) return null;
-      if ((0, Hb.k)(Vb)) return (0, Sb.L)(Qb.name) === Lb ? fb : null;
-      if (Vb === Sb.l) return mb;
-      if (Vb === Fb) return Qb.name.endsWith("|Water") ? Ab : null;
-      const [Gb, Tb] = rb.f[(Qb.meta.rot || 1) - 1];
-      return (0, Sb.M)(wb.makers.has(Vb) ? "maker" : "user", [-Gb, 0, -Tb])
+    function vx(xx) {
+      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const gx = Zx.i[xx],
+        Px = null === gx || void 0 === gx ? void 0 : gx.meta.rootName,
+        ax = wx[px];
+      if (!Px || !ax.roots.has(Px)) return null;
+      if ((0, Ux.k)(Px)) return (0, bx.F)(gx.name) === px ? fx : null;
+      if (Px === bx.j) return zx;
+      if (Px === sx) return gx.name.endsWith("|Water") ? kx : null;
+      const [Nx, lx] = Fx.h[(gx.meta.rot || 1) - 1];
+      return (0, bx.G)(ax.makers.has(Px) ? "maker" : "user", [-Nx, 0, -lx])
     }
 
-    function lb(bb, Lb, Qb, Vb) {
-      let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function dx(xx, px, gx, Px) {
+      let Ux = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: rb
-      } = Xb[Hb];
-      return kb.some(((mb, Ab) => {
-        var Fb, wb;
-        let [Xb, Gb, Tb] = mb;
-        const kb = bb(Lb + Xb, Qb + Gb, Vb + Tb),
-          lb = ab(kb, Hb);
-        return null !== lb && rb.has(null !== (Fb = null === (wb = Yb.f[kb]) || void 0 === wb ? void 0 : wb.meta.rootName) && void 0 !== Fb ? Fb : "") && !(0, Sb.O)(fb, lb, ib[Ab])
+        makers: Fx
+      } = wx[Ux];
+      return Ix.some(((zx, kx) => {
+        var sx, ax;
+        let [wx, Nx, lx] = zx;
+        const Ix = xx(px + wx, gx + Nx, Px + lx),
+          dx = vx(Ix, Ux);
+        return null !== dx && Fx.has(null !== (sx = null === (ax = Zx.i[Ix]) || void 0 === ax ? void 0 : ax.meta.rootName) && void 0 !== sx ? sx : "") && !(0, bx.K)(fx, dx, cx[kx])
       }))
     }
 
-    function Nb(bb) {
-      const Lb = Yb.f[bb];
-      return Lb ? (0, Sb.L)(Lb.name) : null
+    function Yx(xx) {
+      const px = Zx.i[xx];
+      return px ? (0, bx.F)(px.name) : null
     }
-    let sb = null;
+    let qx = null;
 
-    function xb(bb) {
-      if (!sb) {
-        sb = new Map;
-        for (const bb of ["water", "cryo"])
-          for (let Lb = 0; Lb < 64; Lb++)
-            for (const Qb of [!1, !0]) sb.set((0, Hb.n)(bb, Lb, Qb), {
-              lX: bb,
-              mask: Lb,
-              full: Qb
+    function hx(xx) {
+      if (!qx) {
+        qx = new Map;
+        for (const xx of ["water", "cryo"])
+          for (let px = 0; px < 64; px++)
+            for (const gx of [!1, !0]) qx.set((0, Ux.o)(xx, px, gx), {
+              Jw: xx,
+              mask: px,
+              full: gx
             })
       }
-      return sb.get(bb)
+      return qx.get(xx)
     }
-    const zb = new Map(Array.from({
-      length: Hb.i + 1
-    }, ((bb, Lb) => [(0, Hb.p)(Lb), Lb])));
+    const nx = new Map(Array.from({
+      length: Ux.i + 1
+    }, ((xx, px) => [(0, Ux.s)(px), px])));
 
-    function Pb(bb, Lb, Qb, Vb, Hb, Sb) {
-      return kb.some(((rb, fb) => {
-        var mb, Ab, Fb;
-        let [wb, Xb, Gb] = rb;
-        if (0 === (Sb >> fb & 1)) return !1;
-        const Tb = null !== (mb = null === (Ab = Yb.f[bb(Lb + wb, Qb + Xb, Vb + Gb)]) || void 0 === Ab ? void 0 : Ab.name) && void 0 !== mb ? mb : "",
-          kb = xb(Tb);
-        return kb ? kb.lX === Hb && kb.full : (null !== (Fb = function(bb) {
-          var Lb;
-          return null !== (Lb = zb.get(bb)) && void 0 !== Lb ? Lb : null
-        }(Tb)) && void 0 !== Fb ? Fb : 0) > 0
+    function ox(xx, px, gx, Px, Ux, bx) {
+      return Ix.some(((Fx, fx) => {
+        var zx, kx, sx;
+        let [ax, wx, Nx] = Fx;
+        if (0 === (bx >> fx & 1)) return !1;
+        const lx = null !== (zx = null === (kx = Zx.i[xx(px + ax, gx + wx, Px + Nx)]) || void 0 === kx ? void 0 : kx.name) && void 0 !== zx ? zx : "",
+          Ix = hx(lx);
+        return Ix ? Ix.Jw === Ux && Ix.full : (null !== (sx = function(xx) {
+          var px;
+          return null !== (px = nx.get(xx)) && void 0 !== px ? px : null
+        }(lx)) && void 0 !== sx ? sx : 0) > 0
       }))
     }
-    class gb {
+    class Lx {
       constructor() {
-        this.reshapeOffsets = kb
+        this.reshapeOffsets = Ix
       }
-      handles(bb) {
-        return null !== Nb(bb)
+      handles(xx) {
+        return null !== Yx(xx)
       }
-      affects(bb) {
-        var Lb, Qb;
-        return Gb.has(null !== (Lb = null === (Qb = Yb.f[bb]) || void 0 === Qb ? void 0 : Qb.meta.rootName) && void 0 !== Lb ? Lb : "")
+      affects(xx) {
+        var px, gx;
+        return Nx.has(null !== (px = null === (gx = Zx.i[xx]) || void 0 === gx ? void 0 : gx.meta.rootName) && void 0 !== px ? px : "")
       }
-      placedBy(bb) {
-        var Lb;
-        return (null === (Lb = Yb.f[bb]) || void 0 === Lb ? void 0 : Lb.meta.rootName) === Hb.e ? Hb.h : null
+      placedBy(xx) {
+        var px;
+        return (null === (px = Zx.i[xx]) || void 0 === px ? void 0 : px.meta.rootName) === Ux.d ? Ux.e : null
       }
-      shape(bb, Lb, Qb, Vb, rb, mb) {
-        var Ab, Fb, wb;
-        const Xb = null !== (Ab = null === (Fb = Yb.f[rb]) || void 0 === Fb ? void 0 : Fb.name) && void 0 !== Ab ? Ab : "",
-          Gb = mb || Xb !== Hb.h ? null !== (wb = (0, Sb.L)(Xb)) && void 0 !== wb ? wb : "water" : function(bb, Lb, Qb, Yb) {
-            return kb.some(((Vb, Hb) => {
-              let [rb, mb, Ab] = Vb;
-              const Fb = ab(bb(Lb + rb, Qb + mb, Yb + Ab), "cryo");
-              return null !== Fb && "port" !== Fb.kind && (0, Sb.O)(fb, Fb, ib[Hb])
+      shape(xx, px, gx, Px, Fx, zx) {
+        var kx, sx, ax;
+        const wx = null !== (kx = null === (sx = Zx.i[Fx]) || void 0 === sx ? void 0 : sx.name) && void 0 !== kx ? kx : "",
+          Nx = zx || wx !== Ux.e ? null !== (ax = (0, bx.F)(wx)) && void 0 !== ax ? ax : "water" : function(xx, px, gx, Zx) {
+            return Ix.some(((Px, Ux) => {
+              let [Fx, zx, kx] = Px;
+              const sx = vx(xx(px + Fx, gx + zx, Zx + kx), "cryo");
+              return null !== sx && "port" !== sx.kind && (0, bx.K)(fx, sx, cx[Ux])
             })) ? "cryo" : "water"
-          }(bb, Lb, Qb, Vb),
-          Tb = function(bb, Lb, Qb, Yb) {
-            let Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Hb = 0;
-            return kb.forEach(((rb, mb) => {
-              let [Ab, Fb, wb] = rb;
-              const Xb = ab(bb(Lb + Ab, Qb + Fb, Yb + wb), Vb);
-              Xb && (0, Sb.O)(fb, Xb, ib[mb]) && (Hb |= 1 << mb)
-            })), Hb
-          }(bb, Lb, Qb, Vb, Gb),
-          lb = mb ? function(bb) {
-            var Lb;
-            return !0 === (null === (Lb = xb(bb)) || void 0 === Lb ? void 0 : Lb.full)
-          }(Xb) : Pb(bb, Lb, Qb, Vb, Gb, Tb);
-        return (0, Yb.j)((0, Hb.n)(Gb, Tb, lb))
+          }(xx, px, gx, Px),
+          lx = function(xx, px, gx, Zx) {
+            let Px = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              Ux = 0;
+            return Ix.forEach(((Fx, zx) => {
+              let [kx, sx, ax] = Fx;
+              const wx = vx(xx(px + kx, gx + sx, Zx + ax), Px);
+              wx && (0, bx.K)(fx, wx, cx[zx]) && (Ux |= 1 << zx)
+            })), Ux
+          }(xx, px, gx, Px, Nx),
+          dx = zx ? function(xx) {
+            var px;
+            return !0 === (null === (px = hx(xx)) || void 0 === px ? void 0 : px.full)
+          }(wx) : ox(xx, px, gx, Px, Nx, lx);
+        return (0, Zx.j)((0, Ux.o)(Nx, lx, dx))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

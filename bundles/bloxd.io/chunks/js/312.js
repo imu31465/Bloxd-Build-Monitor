@@ -1,76 +1,44 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  42485: (bb, Lb, Qb) => {
-    var Yb = {
-      "./cape_cow_cream.png": 30143,
-      "./cape_cow_normal.png": 30148,
-      "./cape_creator_level1.png": 30154,
-      "./cape_creator_level2.png": 30156,
-      "./cape_creator_level3.png": 30162,
-      "./cape_gift.png": 30169,
-      "./cape_none.png": 30171,
-      "./cape_pig.png": 30180,
-      "./cape_sheep.png": 30185,
-      "./cape_super.png": 30190,
-      "./cape_super_inverted.png": 30199,
-      "./cape_youtuber.png": 30202
-    };
-
-    function Vb(bb) {
-      var Lb = Hb(bb);
-      return Qb(Lb)
+  42889: (xx, px, gx) => {
+    function Zx(xx) {
+      return void 0 === xx ? void 0 : [xx[0], xx[1], xx[2]]
     }
 
-    function Hb(bb) {
-      if (!Qb.o(Yb, bb)) {
-        var Lb = new Error("Cannot find module '" + bb + "'");
-        throw Lb.code = "MODULE_NOT_FOUND", Lb
-      }
-      return Yb[bb]
-    }
-    Vb.keys = function() {
-      return Object.keys(Yb)
-    }, Vb.resolve = Hb, bb.exports = Vb, Vb.id = 42485
-  },
-  42849: (bb, Lb, Qb) => {
-    function Yb(bb) {
-      return void 0 === bb ? void 0 : [bb[0], bb[1], bb[2]]
-    }
-
-    function Vb(bb) {
-      const Lb = bb.particles;
+    function Px(xx) {
+      const px = xx.particles;
       return {
         opts: {
-          texture: Lb.texture,
-          capacity: Lb.capacity,
-          minLifeTime: Lb.minLifeTime,
-          maxLifeTime: Lb.maxLifeTime,
-          minSize: Lb.minSize,
-          maxSize: Lb.maxSize,
-          minEmitPower: Lb.minEmitPower,
-          maxEmitPower: Lb.maxEmitPower,
-          emitRate: Lb.emitRate,
-          gravity: Yb(Lb.gravity),
-          dir1: Yb(Lb.dir1),
-          dir2: Yb(Lb.dir2),
-          colorGradients: Lb.colorGradients,
-          blendMode: Lb.blendMode
+          texture: px.texture,
+          capacity: px.capacity,
+          minLifeTime: px.minLifeTime,
+          maxLifeTime: px.maxLifeTime,
+          minSize: px.minSize,
+          maxSize: px.maxSize,
+          minEmitPower: px.minEmitPower,
+          maxEmitPower: px.maxEmitPower,
+          emitRate: px.emitRate,
+          gravity: Zx(px.gravity),
+          dir1: Zx(px.dir1),
+          dir2: Zx(px.dir2),
+          colorGradients: px.colorGradients,
+          blendMode: px.blendMode
         },
-        half: [Lb.width / 2, Lb.height / 2, Lb.depth / 2]
+        half: [px.width / 2, px.height / 2, px.depth / 2]
       }
     }
-    Qb.d(Lb, {
-      e: () => Vb
+    gx.d(px, {
+      e: () => Px
     })
   },
-  42845: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      g: () => Yb
+  42881: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Px,
+      f: () => Zx
     });
-    const Yb = 130,
-      Vb = {
+    const Zx = 130,
+      Px = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -225,609 +193,609 @@ export const modules = {
         }
       }
   },
-  42837: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => rb,
-      e: () => mb,
-      h: () => fb,
-      l: () => Fb
+  42876: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Fx,
+      g: () => zx,
+      k: () => fx,
+      o: () => sx
     });
-    var Yb = Qb(134),
-      Vb = Qb(2891),
-      Hb = Qb(42845);
-    const Sb = ["hat", "head"];
-    class rb {
+    var Zx = gx(142),
+      Px = gx(2935),
+      Ux = gx(42881);
+    const bx = ["hat", "head"];
+    class Fx {
       constructor() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = bb, this.pose = {
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = xx, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.Xk = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.TI = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(bb) {
-        var Lb;
+      step(xx) {
+        var px;
         const {
-          feet: Qb,
-          heading: Yb,
-          tuning: Vb
-        } = bb, Hb = Math.min(Math.max(bb.dt, 0), .1), {
-          pose: Sb,
-          Xk: rb,
-          target: mb
+          feet: gx,
+          heading: Zx,
+          tuning: Px
+        } = xx, Ux = Math.min(Math.max(xx.dt, 0), .1), {
+          pose: bx,
+          TI: Fx,
+          target: zx
         } = this;
-        if (this.started && Hb > 0) {
-          const bb = Math.hypot(Qb[0] - this.lastFeet[0], Qb[1] - this.lastFeet[1], Qb[2] - this.lastFeet[2]);
-          this.speed += (bb / Hb - this.speed) * Math.min(Hb / .15, 1)
+        if (this.started && Ux > 0) {
+          const xx = Math.hypot(gx[0] - this.lastFeet[0], gx[1] - this.lastFeet[1], gx[2] - this.lastFeet[2]);
+          this.speed += (xx / Ux - this.speed) * Math.min(Ux / .15, 1)
         }
-        this.lastFeet[0] = Qb[0], this.lastFeet[1] = Qb[1], this.lastFeet[2] = Qb[2];
-        const Ab = this.speed > .3;
-        this.stillS = Ab ? 0 : this.stillS + Hb;
-        const wb = this.stillS >= .6 && !this.tricking(Vb) ? "perched" : "flying";
-        "flying" === wb && "perched" === Sb.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Hb, this.stepTrick(Vb, "flying" === wb && Ab && this.sinceTakeOffS >= .4, Hb), Sb.mode = wb, Sb.moving = Ab;
-        const Xb = Math.sin(Yb),
-          Gb = Math.cos(Yb);
-        "perched" === wb ? (Fb(mb, Qb, Vb.perchOffset, Xb, Gb), mb[1] += bb.headTopY - Qb[1]) : (Fb(mb, Qb, Vb.followOffset, Xb, Gb), mb[1] += fb(Vb, bb.timeS));
+        this.lastFeet[0] = gx[0], this.lastFeet[1] = gx[1], this.lastFeet[2] = gx[2];
+        const kx = this.speed > .3;
+        this.stillS = kx ? 0 : this.stillS + Ux;
+        const ax = this.stillS >= .6 && !this.tricking(Px) ? "perched" : "flying";
+        "flying" === ax && "perched" === bx.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Ux, this.stepTrick(Px, "flying" === ax && kx && this.sinceTakeOffS >= .4, Ux), bx.mode = ax, bx.moving = kx;
+        const wx = Math.sin(Zx),
+          Nx = Math.cos(Zx);
+        "perched" === ax ? (sx(zx, gx, Px.perchOffset, wx, Nx), zx[1] += xx.headTopY - gx[1]) : (sx(zx, gx, Px.followOffset, wx, Nx), zx[1] += fx(Px, xx.timeS));
         const {
-          pos: Tb
-        } = Sb, kb = Math.hypot(mb[0] - Tb[0], mb[1] - Tb[1], mb[2] - Tb[2]);
-        if (!this.started || kb > 8 || "perched" === wb && (this.perchLocked || kb < .05)) this.perchLocked = this.started && "perched" === wb, Tb[0] = mb[0], Tb[1] = mb[1], Tb[2] = mb[2], rb[0] = rb[1] = rb[2] = 0;
+          pos: lx
+        } = bx, Ix = Math.hypot(zx[0] - lx[0], zx[1] - lx[1], zx[2] - lx[2]);
+        if (!this.started || Ix > 8 || "perched" === ax && (this.perchLocked || Ix < .05)) this.perchLocked = this.started && "perched" === ax, lx[0] = zx[0], lx[1] = zx[1], lx[2] = zx[2], Fx[0] = Fx[1] = Fx[2] = 0;
         else {
-          const bb = Vb.followStiffness;
-          for (let Lb = 0; Lb < 3; Lb++) rb[Lb] += (bb * bb * (mb[Lb] - Tb[Lb]) - 2 * bb * rb[Lb]) * Hb, Tb[Lb] += rb[Lb] * Hb
+          const xx = Px.followStiffness;
+          for (let px = 0; px < 3; px++) Fx[px] += (xx * xx * (zx[px] - lx[px]) - 2 * xx * Fx[px]) * Ux, lx[px] += Fx[px] * Ux
         }
-        const ib = Yb + Vb.yawOffset;
-        var ab;
-        return this.started ? Sb.yaw += ((ab = ib - Sb.yaw) - 2 * Math.PI * Math.round(ab / (2 * Math.PI))) * Math.min(8 * Hb, 1) : Sb.yaw = ib, this.started = !0, Sb.seated = "perched" === wb && this.perchLocked, Sb.clip = null === (Lb = Vb.clips) || void 0 === Lb ? void 0 : Lb[this.QV(wb, Vb)], Sb
+        const cx = Zx + Px.yawOffset;
+        var vx;
+        return this.started ? bx.yaw += ((vx = cx - bx.yaw) - 2 * Math.PI * Math.round(vx / (2 * Math.PI))) * Math.min(8 * Ux, 1) : bx.yaw = cx, this.started = !0, bx.seated = "perched" === ax && this.perchLocked, bx.clip = null === (px = Px.clips) || void 0 === px ? void 0 : px[this.sP(ax, Px)], bx
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(bb) {
-        return void 0 !== bb.trick && this.trickS < bb.trick.lengthS
+      tricking(xx) {
+        return void 0 !== xx.trick && this.trickS < xx.trick.lengthS
       }
-      stepTrick(bb, Lb, Qb) {
-        var Yb;
-        this.trickS += Qb;
+      stepTrick(xx, px, gx) {
+        var Zx;
+        this.trickS += gx;
         const {
-          trick: Vb
-        } = bb;
-        Vb && void 0 !== (null === (Yb = bb.clips) || void 0 === Yb ? void 0 : Yb.trick) && Lb && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Vb)), this.untilTrickS -= Qb, this.untilTrickS <= 0 && !this.tricking(bb) && (this.trickS = 0, this.untilTrickS = this.trickGap(Vb)))
+          trick: Px
+        } = xx;
+        Px && void 0 !== (null === (Zx = xx.clips) || void 0 === Zx ? void 0 : Zx.trick) && px && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Px)), this.untilTrickS -= gx, this.untilTrickS <= 0 && !this.tricking(xx) && (this.trickS = 0, this.untilTrickS = this.trickGap(Px)))
       }
-      trickGap(bb) {
+      trickGap(xx) {
         let {
-          minGapS: Lb,
-          maxGapS: Qb
-        } = bb;
-        return Lb + (Qb - Lb) * this.random()
+          minGapS: px,
+          maxGapS: gx
+        } = xx;
+        return px + (gx - px) * this.random()
       }
-      QV(bb, Lb) {
-        return "perched" === bb ? this.perchLocked ? "perch" : "land" : this.tricking(Lb) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      sP(xx, px) {
+        return "perched" === xx ? this.perchLocked ? "perch" : "land" : this.tricking(px) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function fb(bb, Lb) {
-      return bb.bobAmplitude * Math.sin(2 * Math.PI * bb.bobHz * Lb)
+    function fx(xx, px) {
+      return xx.bobAmplitude * Math.sin(2 * Math.PI * xx.bobHz * px)
     }
 
-    function mb(bb, Lb) {
-      let Qb = Hb.g;
-      for (const rb of Sb) {
-        const Sb = bb[rb];
-        if (void 0 === Sb) continue;
-        const fb = (0, Yb.b)(Hb.d[rb], Sb);
-        void 0 !== fb && fb > Qb && !Ab((0, Yb.b)(Vb.e[rb], Sb), Lb) && (Qb = fb)
+    function zx(xx, px) {
+      let gx = Ux.f;
+      for (const Fx of bx) {
+        const bx = xx[Fx];
+        if (void 0 === bx) continue;
+        const fx = (0, Zx.d)(Ux.e[Fx], bx);
+        void 0 !== fx && fx > gx && !kx((0, Zx.d)(Px.i[Fx], bx), px) && (gx = fx)
       }
-      return (Qb - Hb.g) / 64
+      return (gx - Ux.f) / 64
     }
 
-    function Ab(bb, Lb) {
-      var Qb;
-      const Yb = null !== (Qb = null === bb || void 0 === bb ? void 0 : bb.attachments) && void 0 !== Qb ? Qb : [];
-      return Yb.length > 0 && Yb.every((bb => {
-        var Qb, Yb;
-        return null !== (Qb = null === (Yb = bb.hideOnArmourPartsEquip) || void 0 === Yb ? void 0 : Yb.some(Lb)) && void 0 !== Qb && Qb
+    function kx(xx, px) {
+      var gx;
+      const Zx = null !== (gx = null === xx || void 0 === xx ? void 0 : xx.attachments) && void 0 !== gx ? gx : [];
+      return Zx.length > 0 && Zx.every((xx => {
+        var gx, Zx;
+        return null !== (gx = null === (Zx = xx.hideOnArmourPartsEquip) || void 0 === Zx ? void 0 : Zx.some(px)) && void 0 !== gx && gx
       }))
     }
 
-    function Fb(bb, Lb, Qb, Yb, Vb) {
-      const [Hb, Sb, rb] = Qb;
-      bb[0] = Lb[0] + Hb * Vb + rb * Yb, bb[1] = Lb[1] + Sb, bb[2] = Lb[2] - Hb * Yb + rb * Vb
+    function sx(xx, px, gx, Zx, Px) {
+      const [Ux, bx, Fx] = gx;
+      xx[0] = px[0] + Ux * Px + Fx * Zx, xx[1] = px[1] + bx, xx[2] = px[2] - Ux * Zx + Fx * Px
     }
   },
-  42545: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb
+  42593: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => bx
     });
-    var Yb = Qb(453),
-      Vb = Qb.n(Yb);
-    const Hb = [0, 0, 0];
+    var Zx = gx(505),
+      Px = gx.n(Zx);
+    const Ux = [0, 0, 0];
 
-    function Sb(bb, Lb, Qb, Yb, Sb, rb) {
-      const fb = Yb ? bb.cameraRotationOffset : Vb().ZERO;
-      Vb().set(Hb, Sb[0], Sb[1], 0), Vb().Qk(Hb, Hb, Vb().ZERO, bb.TF + bb.rk[2] + fb[2]), Vb().bk(Hb, Hb, Vb().ZERO, Qb + bb.rk[0] + fb[0]), Vb().Lk(Hb, Hb, Vb().ZERO, Lb + bb.rk[1] + fb[1]), Vb().add(rb, rb, Hb)
+    function bx(xx, px, gx, Zx, bx, Fx) {
+      const fx = Zx ? xx.cameraRotationOffset : Px().ZERO;
+      Px().set(Ux, bx[0], bx[1], 0), Px().wI(Ux, Ux, Px().ZERO, xx.ws + xx.YI[2] + fx[2]), Px().sI(Ux, Ux, Px().ZERO, gx + xx.YI[0] + fx[0]), Px().aI(Ux, Ux, Px().ZERO, px + xx.YI[1] + fx[1]), Px().add(Fx, Fx, Ux)
     }
   },
-  42829: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb
+  42864: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Ux
     });
-    var Yb = Qb(40620),
-      Vb = Qb(41460);
+    var Zx = gx(40660),
+      Px = gx(41486);
 
-    function Hb(bb, Lb) {
-      var Qb;
-      bb.blendMode = Lb.blendMode, bb.minLifeTime = Lb.minLifeTime, bb.maxLifeTime = Lb.maxLifeTime, bb.minSize = Lb.minSize, bb.maxSize = Lb.maxSize, bb.minEmitPower = Lb.minEmitPower, bb.maxEmitPower = Lb.maxEmitPower;
-      const Hb = null !== (Qb = Lb.gravity) && void 0 !== Qb ? Qb : [0, 0, 0];
-      bb.gravity = new Yb.jG(Hb[0], Hb[1], Hb[2]);
-      for (const Yb of Lb.colorGradients) bb.addColorGradient(Yb.timeFraction, (0, Vb.j)(Yb.minColor), Yb.maxColor ? (0, Vb.j)(Yb.maxColor) : void 0)
+    function Ux(xx, px) {
+      var gx;
+      xx.blendMode = px.blendMode, xx.minLifeTime = px.minLifeTime, xx.maxLifeTime = px.maxLifeTime, xx.minSize = px.minSize, xx.maxSize = px.maxSize, xx.minEmitPower = px.minEmitPower, xx.maxEmitPower = px.maxEmitPower;
+      const Ux = null !== (gx = px.gravity) && void 0 !== gx ? gx : [0, 0, 0];
+      xx.gravity = new Zx.rN(Ux[0], Ux[1], Ux[2]);
+      for (const Zx of px.colorGradients) xx.addColorGradient(Zx.timeFraction, (0, Px.i)(Zx.minColor), Zx.maxColor ? (0, Px.i)(Zx.maxColor) : void 0)
     }
   },
-  42404: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Nb,
-      f: () => zb,
-      j: () => xb,
-      k: () => gb,
-      n: () => Jb,
-      o: () => lb
+  42469: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => Yx,
+      f: () => nx,
+      i: () => hx,
+      k: () => Lx,
+      o: () => Tx,
+      q: () => dx
     });
-    var Yb = Qb(430),
-      Vb = Qb(42424),
-      Hb = Qb(4832),
-      Sb = Qb(4839),
-      rb = Qb(42411),
-      fb = Qb(42419),
-      mb = Qb(23),
-      Ab = Qb(116),
-      Fb = Qb(4991),
-      wb = Qb(111),
-      Xb = Qb(802),
-      Gb = Qb(40),
-      Tb = Qb(1005),
-      kb = Qb(5622),
-      ib = Qb(789);
-    const ab = {
+    var Zx = gx(475),
+      Px = gx(42478),
+      Ux = gx(4856),
+      bx = gx(4862),
+      Fx = gx(42472),
+      fx = gx(42475),
+      zx = gx(24),
+      kx = gx(127),
+      sx = gx(5004),
+      ax = gx(110),
+      wx = gx(819),
+      Nx = gx(47),
+      lx = gx(1012),
+      Ix = gx(5621),
+      cx = gx(808);
+    const vx = {
       no_adapter: "start_no_adapter",
       device: "device_failed"
     };
 
-    function lb(bb) {
-      var Lb;
-      const Qb = null !== (Lb = Ab.currentUrl.getSearchParam(bb)) && void 0 !== Lb ? Lb : Gb.j.getItem(bb);
-      return null === Qb || void 0 === Qb || "" === Qb ? null : "0" !== Qb && "false" !== Qb && !1 !== Qb && 0 !== Qb
+    function dx(xx) {
+      var px;
+      const gx = null !== (px = kx.currentUrl.getSearchParam(xx)) && void 0 !== px ? px : Nx.e.getItem(xx);
+      return null === gx || void 0 === gx || "" === gx ? null : "0" !== gx && "false" !== gx && !1 !== gx && 0 !== gx
     }
-    async function Nb(bb, Lb) {
-      (0, Hb.D)(null);
-      const Qb = (0, Sb.k)((0, Sb.g)(Lb.useWebGpu, !0));
-      (0, wb.setWebGpuRequested)("lite" === Qb.requested && (0, wb.getWebGpuSupported)());
-      const rb = (0, Sb.d)(Qb.source);
-      null !== rb && console.info(`Renderer: ${Qb.requested} from ${rb}`), null !== Qb.fallbackReason && console.warn(`Renderer: ${Qb.fallbackReason}`);
-      let Ab = Qb.fallbackReason;
-      if ("webgl2" !== Qb.choice) {
-        const rb = await async function(bb, Lb, Qb, Sb) {
-          const rb = await (0, wb.probeWebGpuAdapter)();
-          if ("usable" !== rb) return (0, wb.setWebGpuFallbackReason)(rb), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
-          if (Qb && !0 !== Gb.j.getItem(Yb.qc)) {
-            if (!0 === Gb.j.getItem(ib.S)) return (0, wb.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), ib.h;
-            if (!Lb.packForcesWebGpu && !0 === Gb.j.getItem(ib.H)) return (0, wb.setWebGpuFallbackReason)(ib.c), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), ib.d;
-            if (await (0, Tb.l)(), (0, Tb.f)()) return (0, wb.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), Tb.c
+    async function Yx(xx, px) {
+      (0, Ux.B)(null);
+      const gx = (0, bx.o)((0, bx.n)(px.useWebGpu, !0));
+      (0, ax.setWebGpuRequested)("lite" === gx.requested && (0, ax.getWebGpuSupported)());
+      const Fx = (0, bx.g)(gx.source);
+      null !== Fx && console.info(`Renderer: ${gx.requested} from ${Fx}`), null !== gx.fallbackReason && console.warn(`Renderer: ${gx.fallbackReason}`);
+      let kx = gx.fallbackReason;
+      if ("webgl2" !== gx.choice) {
+        const Fx = await async function(xx, px, gx, bx) {
+          const Fx = await (0, ax.probeWebGpuAdapter)();
+          if ("usable" !== Fx) return (0, ax.setWebGpuFallbackReason)(Fx), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
+          if (gx && !0 !== Nx.e.getItem(Zx.ic)) {
+            if (!0 === Nx.e.getItem(cx.Q)) return (0, ax.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), cx.i;
+            if (!px.packForcesWebGpu && !0 === Nx.e.getItem(cx.J)) return (0, ax.setWebGpuFallbackReason)(cx.d), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), cx.f;
+            if (await (0, lx.q)(), (0, lx.e)()) return (0, ax.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), lx.d
           }
-          let Ab = "load_failed";
+          let kx = "load_failed";
           try {
             const {
-              create: Qb
-            } = await (0, Hb.q)(Sb).load();
-            Ab = "start_failed";
-            const Yb = mb.c.antiAliasingOnWebGpuAdapter((0, Xb.j)()),
-              Vb = (0, fb.d)(bb),
-              rb = (0, fb.b)(Vb, {
-                size: bb => (0, Fb.i)(Vb, bb)
+              create: gx
+            } = await (0, Ux.p)(bx).load();
+            kx = "start_failed";
+            const Zx = zx.e.antiAliasingOnWebGpuAdapter((0, wx.m)()),
+              Px = (0, fx.h)(xx),
+              Fx = (0, fx.d)(Px, {
+                size: xx => (0, sx.i)(Px, xx)
               });
-            return await Qb(bb, {
-              K4: Yb,
-              sceneDepth: Lb.sceneDepth,
-              sunShadow: Lb.sunShadow,
-              bufferSize: rb
+            return await gx(xx, {
+              yV: Zx,
+              sceneDepth: px.sceneDepth,
+              sunShadow: px.sunShadow,
+              bufferSize: Fx
             })
-          } catch (kb) {
-            const bb = (0, Vb.c)(kb);
-            (0, wb.setWebGpuFallbackReason)(bb ? ab[bb] : Ab);
-            const Lb = null === kb || void 0 === kb ? void 0 : kb.fallbackReason;
-            return "string" === typeof Lb ? (console.warn(`Lite could not start, falling back to WebGL: ${String(kb)}`), Lb) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", kb), "it failed to start (see the console)")
+          } catch (Ix) {
+            const xx = (0, Px.e)(Ix);
+            (0, ax.setWebGpuFallbackReason)(xx ? vx[xx] : kx);
+            const px = null === Ix || void 0 === Ix ? void 0 : Ix.fallbackReason;
+            return "string" === typeof px ? (console.warn(`Lite could not start, falling back to WebGL: ${String(Ix)}`), px) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", Ix), "it failed to start (see the console)")
           }
-        }(bb, Lb, "setting" === Qb.source, Qb.choice);
-        if ("lite" === Qb.choice && Gb.j.setItem(ib.x, "string" === typeof rb), "string" !== typeof rb) return mb.c.followGameGpu((0, Xb.j)(), rb.sampleCount > 1), (0, wb.setWebGpuFallbackReason)("none"), (0, Sb.n)(Qb), (0, Hb.D)(rb), {
-          lite: rb
+        }(xx, px, "setting" === gx.source, gx.choice);
+        if ("lite" === gx.choice && Nx.e.setItem(cx.B, "string" === typeof Fx), "string" !== typeof Fx) return zx.e.followGameGpu((0, wx.m)(), Fx.sampleCount > 1), (0, ax.setWebGpuFallbackReason)("none"), (0, bx.r)(gx), (0, Ux.B)(Fx), {
+          lite: Fx
         };
-        Ab = (0, Sb.b)(Qb.choice, [rb]), bb.replaceWith(bb.cloneNode(!1))
-      } else "lite" === Qb.requested ? (0, wb.setWebGpuFallbackReason)("load_failed") : "default" === Qb.source && Lb.webGpuDefaultOffReason ? (0, wb.setWebGpuFallbackReason)(Lb.webGpuDefaultOffReason) : (0, wb.setWebGpuFallbackReason)("not_requested");
-      return (0, Sb.n)({
-        ...Qb,
+        kx = (0, bx.c)(gx.choice, [Fx]), xx.replaceWith(xx.cloneNode(!1))
+      } else "lite" === gx.requested ? (0, ax.setWebGpuFallbackReason)("load_failed") : "default" === gx.source && px.webGpuDefaultOffReason ? (0, ax.setWebGpuFallbackReason)(px.webGpuDefaultOffReason) : (0, ax.setWebGpuFallbackReason)("not_requested");
+      return (0, bx.r)({
+        ...gx,
         choice: "webgl2",
-        fallbackReason: Ab
-      }), mb.c.followGameGpu(null), {
+        fallbackReason: kx
+      }), zx.e.followGameGpu(null), {
         lite: null
       }
     }
 
-    function sb() {
-      return Promise.all([Qb.e(322), Qb.e(323), Qb.e(320), Qb.e(330), Qb.e(324), Qb.e(329), Qb.e(327), Qb.e(319), Qb.e(332), Qb.e(348), Qb.e(331), Qb.e(325), Qb.e(326), Qb.e(310), Qb.e(0)]).then((() => Qb(57184)))
+    function qx() {
+      return Promise.all([gx.e(322), gx.e(323), gx.e(320), gx.e(330), gx.e(324), gx.e(329), gx.e(327), gx.e(319), gx.e(332), gx.e(348), gx.e(331), gx.e(325), gx.e(326), gx.e(310), gx.e(0)]).then((() => gx(56978)))
     }
-    async function xb() {
-      return (await sb()).createSceneParticleSystem
+    async function hx() {
+      return (await qx()).createSceneParticleSystem
     }
-    async function zb() {
-      Promise.all([Qb.e(322), Qb.e(664)]).then((() => Qb(57264))).then((bb => {
-        bb.installImageBitmapTextureLoader()
+    async function nx() {
+      Promise.all([gx.e(322), gx.e(664)]).then((() => gx(57065))).then((xx => {
+        xx.installImageBitmapTextureLoader()
       })).catch((() => {}));
-      const [bb, Lb] = await Promise.all([sb(), Promise.all([Qb.e(322), Qb.e(323), Qb.e(320), Qb.e(330), Qb.e(324), Qb.e(329), Qb.e(327), Qb.e(319), Qb.e(332), Qb.e(348), Qb.e(331), Qb.e(325), Qb.e(326), Qb.e(310), Qb.e(0)]).then((() => Qb(57271))), Promise.all([Qb.e(322), Qb.e(323), Qb.e(320), Qb.e(330), Qb.e(324), Qb.e(329), Qb.e(327), Qb.e(319), Qb.e(332), Qb.e(348), Qb.e(331), Qb.e(325), Qb.e(326), Qb.e(310), Qb.e(0)]).then((() => Qb(45227)))]);
-      return (0, rb.d)(Lb.SkyMaterial), bb.default
+      const [xx, px] = await Promise.all([qx(), Promise.all([gx.e(322), gx.e(323), gx.e(320), gx.e(330), gx.e(324), gx.e(329), gx.e(327), gx.e(319), gx.e(332), gx.e(348), gx.e(331), gx.e(325), gx.e(326), gx.e(310), gx.e(0)]).then((() => gx(57073))), Promise.all([gx.e(322), gx.e(323), gx.e(320), gx.e(330), gx.e(324), gx.e(329), gx.e(327), gx.e(319), gx.e(332), gx.e(348), gx.e(331), gx.e(325), gx.e(326), gx.e(310), gx.e(0)]).then((() => gx(45194)))]);
+      return (0, Fx.d)(px.SkyMaterial), xx.default
     }
 
-    function Pb(bb) {
-      return "lite" === (0, Sb.k)((0, Sb.g)(bb, !1)).choice && (0, wb.getWebGpuSupported)() && !Gb.j.getItem(ib.x)
+    function ox(xx) {
+      return "lite" === (0, bx.o)((0, bx.n)(xx, !1)).choice && (0, ax.getWebGpuSupported)() && !Nx.e.getItem(cx.B)
     }
 
-    function gb(bb) {
-      Pb(bb) || zb().catch((bb => {
-        console.warn("Failed to prefetch noa's Babylon backend.", bb)
+    function Lx(xx) {
+      ox(xx) || nx().catch((xx => {
+        console.warn("Failed to prefetch noa's Babylon backend.", xx)
       }))
     }
 
-    function Jb(bb) {
-      (0, kb.g)((() => {
-        Pb(bb) ? (0, Hb.n)().load().catch((bb => {
-          console.warn("Failed to prefetch the Lite renderer.", bb)
-        })) : gb(bb)
+    function Tx(xx) {
+      (0, Ix.d)((() => {
+        ox(xx) ? (0, Ux.l)().load().catch((xx => {
+          console.warn("Failed to prefetch the Lite renderer.", xx)
+        })) : Lx(xx)
       }))
     }
   },
-  42419: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => rb,
-      d: () => Sb
+  42475: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Fx,
+      h: () => bx
     });
-    var Yb = Qb(23),
-      Vb = Qb(36726),
-      Hb = Qb(4991);
+    var Zx = gx(24),
+      Px = gx(36855),
+      Ux = gx(5004);
 
-    function Sb(bb) {
-      var Lb;
-      return null !== (Lb = bb.parentElement) && void 0 !== Lb ? Lb : bb
+    function bx(xx) {
+      var px;
+      return null !== (px = xx.parentElement) && void 0 !== px ? px : xx
     }
 
-    function rb(bb, Lb) {
-      if (bb.clientWidth <= 0 || bb.clientHeight <= 0 || Vb.b.isHeld()) return null;
-      const Qb = (0, Hb.l)(),
-        [Sb, rb] = Lb.size(Qb);
-      return (0, Hb.o)(Sb, rb, Qb, Yb.c.get("clientEscMenuOptions").pixelScale)
+    function Fx(xx, px) {
+      if (xx.clientWidth <= 0 || xx.clientHeight <= 0 || Px.d.isHeld()) return null;
+      const gx = (0, Ux.j)(),
+        [bx, Fx] = px.size(gx);
+      return (0, Ux.n)(bx, Fx, gx, Zx.e.get("clientEscMenuOptions").pixelScale)
     }
   },
-  42558: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb,
-      g: () => Vb
+  42601: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Zx,
+      e: () => Px
     });
-    const Yb = 2.2;
+    const Zx = 2.2;
 
-    function Vb(bb) {
-      let Lb = 0;
-      return bb > 5 && (Lb = .12 * Math.min(bb - 5, 15), bb > 20 && (Lb += .01 * (bb - 20))), 1.4 + Lb
+    function Px(xx) {
+      let px = 0;
+      return xx > 5 && (px = .12 * Math.min(xx - 5, 15), xx > 20 && (px += .01 * (xx - 20))), 1.4 + px
     }
   },
-  42538: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => rb,
-      d: () => fb,
-      f: () => Sb,
-      h: () => kb,
-      i: () => Gb,
-      k: () => mb,
-      l: () => Fb,
-      o: () => Ab,
-      q: () => Tb
+  42584: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Fx,
+      d: () => fx,
+      g: () => bx,
+      k: () => Ix,
+      m: () => Nx,
+      o: () => zx,
+      p: () => sx,
+      r: () => kx,
+      t: () => lx
     });
-    var Yb = Qb(40620),
-      Vb = Qb(40893),
-      Hb = Qb(42545);
-    const Sb = 0,
-      rb = 1,
-      fb = 18;
+    var Zx = gx(40660),
+      Px = gx(40954),
+      Ux = gx(42593);
+    const bx = 0,
+      Fx = 1,
+      fx = 18;
 
-    function mb(bb) {
-      return !1 !== bb && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
+    function zx(xx) {
+      return !1 !== xx && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
     }
 
-    function Ab(bb, Lb) {
-      return null !== bb && void 0 !== bb ? bb : Lb
+    function kx(xx, px) {
+      return null !== xx && void 0 !== xx ? xx : px
     }
 
-    function Fb(bb, Lb, Qb) {
-      return Lb && !Qb ? Math.max(1, bb / fb) : 1
+    function sx(xx, px, gx) {
+      return px && !gx ? Math.max(1, xx / fx) : 1
     }
-    const wb = new WeakMap,
-      Xb = [0, 0, 0];
+    const ax = new WeakMap,
+      wx = [0, 0, 0];
 
-    function Gb(bb) {
-      const Lb = bb.camera,
-        Qb = Math.min(Lb.oLb, Lb.qLb),
-        Yb = 0 !== Qb ? Lb.ULb() : bb.OE.pLb(Lb.eLb).ZLb,
-        Vb = Qb * bb.bloxd.vLb(bb.i_),
-        Sb = Lb.HQb();
-      for (let Hb = 0; Hb < 3; Hb++) Xb[Hb] = Yb[Hb] - Sb[Hb] * Vb;
-      return (0, Hb.c)(Lb, Lb.heading, Lb.pitch, 0 !== Qb, bb.eF.XQb().GQb, Xb), Xb
+    function Nx(xx) {
+      const px = xx.camera,
+        gx = Math.min(px.oxx, px.Dxx),
+        Zx = 0 !== gx ? px.Oxx() : xx.ZH.hxx(px.Yxx).Vxx,
+        Px = gx * xx.bloxd.Gxx(xx.rM),
+        bx = px.Rxx();
+      for (let Ux = 0; Ux < 3; Ux++) wx[Ux] = Zx[Ux] - bx[Ux] * Px;
+      return (0, Ux.b)(px, px.heading, px.pitch, 0 !== gx, xx.Ts.Fpx().fpx, wx), wx
     }
 
-    function Tb(bb, Lb, Qb, Vb) {
-      const Hb = bb.OE.iHb(Qb),
-        Sb = Hb.offset;
-      Sb[0] = Sb[1] = Sb[2] = 0;
-      const rb = bb.OE.iHb(Lb);
-      if (Vb || !rb || !Hb.mesh.isEnabled() || !Hb.mesh.isVisible) return 1;
-      const fb = bb.OE.pLb(Qb).ZLb,
-        mb = Gb(bb),
-        Ab = bb.camera.HQb(),
-        Fb = mb[0] - fb[0],
-        Xb = mb[1] - fb[1],
-        Tb = mb[2] - fb[2];
-      if (-(Ab[0] * Fb + Ab[1] * Xb + Ab[2] * Tb) <= 0 || Math.hypot(Fb, Xb, Tb) < .1) return 1;
-      const kb = bb.eF.N_().getFrameId();
-      let ib = wb.get(rb);
-      if (ib || (ib = {
+    function lx(xx, px, gx, Px) {
+      const Ux = xx.ZH.NPx(gx),
+        bx = Ux.offset;
+      bx[0] = bx[1] = bx[2] = 0;
+      const Fx = xx.ZH.NPx(px);
+      if (Px || !Fx || !Ux.mesh.isEnabled() || !Ux.mesh.isVisible) return 1;
+      const fx = xx.ZH.hxx(gx).Vxx,
+        zx = Nx(xx),
+        kx = xx.camera.Rxx(),
+        sx = zx[0] - fx[0],
+        wx = zx[1] - fx[1],
+        lx = zx[2] - fx[2];
+      if (-(kx[0] * sx + kx[1] * wx + kx[2] * lx) <= 0 || Math.hypot(sx, wx, lx) < .1) return 1;
+      const Ix = xx.Ts.pG().getFrameId();
+      let cx = ax.get(Fx);
+      if (cx || (cx = {
           frame: -1,
-          minimum: new Yb.jG,
-          maximum: new Yb.jG,
+          minimum: new Zx.rN,
+          maximum: new Zx.rN,
           valid: !1
-        }, wb.set(rb, ib)), ib.frame !== kb)
-        if (ib.frame = kb, rb.ESb) ib.valid = bb.eF.e_.getObjectBounds(rb.p_, ib.minimum, ib.maximum);
+        }, ax.set(Fx, cx)), cx.frame !== Ix)
+        if (cx.frame = Ix, Fx.CUx) cx.valid = xx.Ts.lG.getObjectBounds(Fx.vG, cx.minimum, cx.maximum);
         else {
-          ib.minimum.sYb(1 / 0), ib.maximum.sYb(-1 / 0), ib.valid = !1;
-          const bb = [rb.mesh, ...rb.mesh.getChildMeshes(!1)];
-          for (const Lb of bb) {
-            if (!("getTotalVertices" in Lb) || !Lb.isEnabled() || !Lb.isVisible || !Lb.getTotalVertices()) continue;
-            Lb.computeWorldMatrix();
-            const bb = Lb.W9().boundingBox;
-            ib.minimum.minimizeInPlace(bb.minimumWorld), ib.maximum.maximizeInPlace(bb.maximumWorld), ib.valid = !0
+          cx.minimum.dgx(1 / 0), cx.maximum.dgx(-1 / 0), cx.valid = !1;
+          const xx = [Fx.mesh, ...Fx.mesh.getChildMeshes(!1)];
+          for (const px of xx) {
+            if (!("getTotalVertices" in px) || !px.isEnabled() || !px.isVisible || !px.getTotalVertices()) continue;
+            px.computeWorldMatrix();
+            const xx = px.Wm().boundingBox;
+            cx.minimum.minimizeInPlace(xx.minimumWorld), cx.maximum.maximizeInPlace(xx.maximumWorld), cx.valid = !0
           }
-        } if (!ib.valid) return 1;
-      const ab = function(bb, Lb, Qb, Yb, Vb) {
-        const Hb = Lb[0] - bb[0],
-          Sb = Lb[1] - bb[1],
-          rb = Lb[2] - bb[2],
-          fb = Math.hypot(Hb, Sb, rb),
-          mb = -(Vb[0] * Hb + Vb[1] * Sb + Vb[2] * rb);
-        if (fb < .1 || mb <= 0) return 0;
-        const Ab = (Math.abs(Vb[0]) * (Yb.x - Qb.x) + Math.abs(Vb[1]) * (Yb.y - Qb.y) + Math.abs(Vb[2]) * (Yb.z - Qb.z)) / 2,
-          Fb = -(Vb[0] * ((Qb.x + Yb.x) / 2 - bb[0]) + Vb[1] * ((Qb.y + Yb.y) / 2 - bb[1]) + Vb[2] * ((Qb.z + Yb.z) / 2 - bb[2]));
-        return Math.max(0, Math.min((Fb + Ab + .01) / mb, 2 * Ab / mb, 1 - .1 / mb))
-      }(fb, mb, ib.minimum, ib.maximum, bb.camera.HQb());
-      for (let Yb = 0; Yb < 3; Yb++) Sb[Yb] = (mb[Yb] - fb[Yb]) * ab;
-      return 1 - ab
+        } if (!cx.valid) return 1;
+      const vx = function(xx, px, gx, Zx, Px) {
+        const Ux = px[0] - xx[0],
+          bx = px[1] - xx[1],
+          Fx = px[2] - xx[2],
+          fx = Math.hypot(Ux, bx, Fx),
+          zx = -(Px[0] * Ux + Px[1] * bx + Px[2] * Fx);
+        if (fx < .1 || zx <= 0) return 0;
+        const kx = (Math.abs(Px[0]) * (Zx.x - gx.x) + Math.abs(Px[1]) * (Zx.y - gx.y) + Math.abs(Px[2]) * (Zx.z - gx.z)) / 2,
+          sx = -(Px[0] * ((gx.x + Zx.x) / 2 - xx[0]) + Px[1] * ((gx.y + Zx.y) / 2 - xx[1]) + Px[2] * ((gx.z + Zx.z) / 2 - xx[2]));
+        return Math.max(0, Math.min((sx + kx + .01) / zx, 2 * kx / zx, 1 - .1 / zx))
+      }(fx, zx, cx.minimum, cx.maximum, xx.camera.Rxx());
+      for (let Zx = 0; Zx < 3; Zx++) bx[Zx] = (zx[Zx] - fx[Zx]) * vx;
+      return 1 - vx
     }
 
-    function kb(bb, Lb) {
+    function Ix(xx, px) {
       const {
-        mesh: Qb,
-        offset: Yb
-      } = bb.OE.iHb(Lb), Hb = bb.OE.pLb(Lb).ZLb, Sb = Hb[0] + Yb[0], rb = Hb[1] + Yb[1], fb = Hb[2] + Yb[2];
-      (0, Vb.q)(Qb, Sb, rb, fb)
+        mesh: gx,
+        offset: Zx
+      } = xx.ZH.NPx(px), Ux = xx.ZH.hxx(px).Vxx, bx = Ux[0] + Zx[0], Fx = Ux[1] + Zx[1], fx = Ux[2] + Zx[2];
+      (0, Px.t)(gx, bx, Fx, fx)
     }
   },
-  42478: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => wb
+  42529: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => ax
     });
-    var Yb = Qb(40758),
-      Vb = Qb(40863),
-      Hb = Qb(40848),
-      Sb = Qb(40775),
-      rb = Qb(40765);
+    var Zx = gx(40787),
+      Px = gx(40908),
+      Ux = gx(40887),
+      bx = gx(40803),
+      Fx = gx(40791);
 
-    function fb(bb) {
-      return `\n\t\t\t\t${(0,rb.y)(bb,"mat2","rotate",[{name:"ang",type:"float"}],`\
+    function fx(xx) {
+      return `\n\t\t\t\t${(0,Fx.v)(xx,"mat2","rotate",[{name:"ang",type:"float"}],`\
       n\ t\ t\ t\ t\ t$ {
-        (0, rb.A)(bb, "float", "s", "sin(ang)")
+        (0, Fx.A)(xx, "float", "s", "sin(ang)")
       }\
       n\ t\ t\ t\ t\ t$ {
-        (0, rb.A)(bb, "float", "c", "cos(ang)")
+        (0, Fx.A)(xx, "float", "c", "cos(ang)")
       }\
       n\ t\ t\ t\ t\ treturn $ {
-        (0, rb.p)(bb, "mat2", "c", "s", "-s", "c")
+        (0, Fx.n)(xx, "mat2", "c", "s", "-s", "c")
       };\
       n\ t\ t\ t\ t`)}\n\t\t\t`
     }
 
-    function mb(bb, Lb) {
-      let Qb = (0, rb.ub)(bb, "skele" + (Lb - 1));
-      for (let Vb = Lb - 2; Vb >= 0; Vb--) Qb = (0, rb.nb)(bb, `boneIdx == ${Vb}`, (0, rb.ub)(bb, `skele${Vb}`), Qb);
-      const Yb = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,rb.A)(bb,"int","boneIdx",(0,rb.qb)(bb,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,rb.A)(bb,"vec3","bone",Qb)}\n\t\t\t\t${(0,rb.A)(bb,"vec2","pivot",(0,rb.p)(bb,"vec2","0.0",`${(0,rb.Ab)(bb,"position")}.z`))}\n\t\t\t\t${(0,rb.V)(bb)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${Yb}));`:`positionUpdated.yz += ${Yb};`}\n\t\t`
+    function zx(xx, px) {
+      let gx = (0, Fx.Cb)(xx, "skele" + (px - 1));
+      for (let Px = px - 2; Px >= 0; Px--) gx = (0, Fx.tb)(xx, `boneIdx == ${Px}`, (0, Fx.Cb)(xx, `skele${Px}`), gx);
+      const Zx = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,Fx.A)(xx,"int","boneIdx",(0,Fx.xb)(xx,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,Fx.A)(xx,"vec3","bone",gx)}\n\t\t\t\t${(0,Fx.A)(xx,"vec2","pivot",(0,Fx.n)(xx,"vec2","0.0",`${(0,Fx.Kb)(xx,"position")}.z`))}\n\t\t\t\t${(0,Fx.bb)(xx)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${Zx}));`:`positionUpdated.yz += ${Zx};`}\n\t\t`
     }
 
-    function Ab(bb) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,rb.p)(bb,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    function kx(xx) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,Fx.n)(xx,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
     }
-    const Fb = {
+    const sx = {
         x: 0,
         y: 0,
         z: 0,
-        HF(bb, Lb) {
-          return this.x = bb[Lb], this.y = bb[Lb + 1], this.z = bb[Lb + 2], this
+        ps(xx, px) {
+          return this.x = xx[px], this.y = xx[px + 1], this.z = xx[px + 2], this
         }
       },
-      wb = {
+      ax = {
         name: "Cape",
         className: "CapeMaterialPlugin",
         priority: 200,
-        defines: (bb, Lb) => ({
-          ...(0, Yb.d)("CAPE"),
-          BLOXD_CAPE_BONES: `${bb}`,
-          BLOXD_CAPE_MAX_Y: (0, Vb.zb)(Lb)
+        defines: (xx, px) => ({
+          ...(0, Zx.b)("CAPE"),
+          BLOXD_CAPE_BONES: `${xx}`,
+          BLOXD_CAPE_MAX_Y: (0, Px.Cb)(px)
         }),
-        getUniforms(bb) {
-          return (0, Hb.b)(function(bb) {
-            const Lb = [];
-            for (let Qb = 0; Qb < bb; Qb++) Lb.push({
-              name: `skele${Qb}`,
+        getUniforms(xx) {
+          return (0, Ux.c)(function(xx) {
+            const px = [];
+            for (let gx = 0; gx < xx; gx++) px.push({
+              name: `skele${gx}`,
               type: "highp vec3"
             });
-            return Lb
-          }(this.skeleLen), "vertex", bb)
+            return px
+          }(this.skeleLen), "vertex", xx)
         },
-        bind(bb) {
-          for (let Lb = 0; Lb < this.skeleLen; Lb++) bb.updateVector3(`skele${Lb}`, Fb.HF(this.skele, 3 * Lb))
+        bind(xx) {
+          for (let px = 0; px < this.skeleLen; px++) xx.updateVector3(`skele${px}`, sx.ps(this.skele, 3 * px))
         },
         uniformsVersion() {
           return this.bonesVersion
         },
-        getCustomCode(bb, Lb) {
-          return "vertex" !== bb ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: fb(Lb),
-            CUSTOM_VERTEX_UPDATE_POSITION: mb(Lb, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: Ab(Lb)
+        getCustomCode(xx, px) {
+          return "vertex" !== xx ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: fx(px),
+            CUSTOM_VERTEX_UPDATE_POSITION: zx(px, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: kx(px)
           }
         }
       };
-    (0, Sb.n)(wb)
+    (0, bx.k)(ax)
   },
-  42371: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Ab,
-      f: () => Fb
+  42416: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => kx,
+      d: () => sx
     });
-    var Yb = Qb(40758),
-      Vb = Qb(40848),
-      Hb = Qb(40765),
-      Sb = Qb(40775);
-    const rb = "bloxdTextLodBias",
-      fb = [{
-        name: rb,
+    var Zx = gx(40787),
+      Px = gx(40887),
+      Ux = gx(40791),
+      bx = gx(40803);
+    const Fx = "bloxdTextLodBias",
+      fx = [{
+        name: Fx,
         type: "float"
       }],
-      mb = "bloxdTextSample",
-      Ab = {
+      zx = "bloxdTextSample",
+      kx = {
         planes: -.5,
         boards: -.5
       },
-      Fb = {
+      sx = {
         name: "TextSampler",
         className: "TextSamplerMaterialPlugin",
         priority: 60,
-        defines: () => (0, Yb.d)("TEXT_SAMPLER"),
-        getUniforms: bb => (0, Vb.b)(fb, "fragment", bb),
-        bind(bb) {
-          bb.updateFloat(rb, this.lodBias)
+        defines: () => (0, Zx.b)("TEXT_SAMPLER"),
+        getUniforms: xx => (0, Px.c)(fx, "fragment", xx),
+        bind(xx) {
+          xx.updateFloat(Fx, this.lodBias)
         },
         uniformsVersion: () => 0,
-        getCustomCode(bb, Lb) {
-          if ("fragment" !== bb) return null;
-          const Qb = (0, Hb.E)(Lb, `vec4 ${mb}(sampler2D s, vec2 uv, float bias)`, `fn ${mb}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            Yb = (0, Hb.E)(Lb, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            Vb = `${(0,Hb.L)(Lb,"vDiffuseUV")} + uvOffset`,
-            Sb = (0, Hb.E)(Lb, `${mb}(diffuseSampler, ${Vb}, ${(0,Hb.ub)(Lb,rb)})`, `${mb}(diffuseSampler, diffuseSamplerSampler, ${Vb}, ${(0,Hb.ub)(Lb,rb)})`);
+        getCustomCode(xx, px) {
+          if ("fragment" !== xx) return null;
+          const gx = (0, Ux.K)(px, `vec4 ${zx}(sampler2D s, vec2 uv, float bias)`, `fn ${zx}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            Zx = (0, Ux.K)(px, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            Px = `${(0,Ux.W)(px,"vDiffuseUV")} + uvOffset`,
+            bx = (0, Ux.K)(px, `${zx}(diffuseSampler, ${Px}, ${(0,Ux.Cb)(px,Fx)})`, `${zx}(diffuseSampler, diffuseSamplerSampler, ${Px}, ${(0,Ux.Cb)(px,Fx)})`);
           return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${Qb} {\n\t\t\t\t\t${(0,Hb.A)(Lb,"vec4","texel",Yb)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,Hb.p)(Lb,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,Hb.p)(Lb,"vec3","0.0")}, ${(0,Hb.p)(Lb,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, Hb.B)(Lb)]: `baseColor = ${Sb};`
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${gx} {\n\t\t\t\t\t${(0,Ux.A)(px,"vec4","texel",Zx)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,Ux.n)(px,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,Ux.n)(px,"vec3","0.0")}, ${(0,Ux.n)(px,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, Ux.E)(px)]: `baseColor = ${bx};`
           }
         }
       };
-    (0, Sb.n)(Fb)
+    (0, bx.k)(sx)
   },
-  42411: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => mb,
-      d: () => rb,
-      h: () => fb
+  42472: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => zx,
+      d: () => Fx,
+      f: () => fx
     });
-    var Yb = Qb(40886),
-      Vb = Qb(40792);
-    const Hb = new Set;
-    let Sb = null;
+    var Zx = gx(40945),
+      Px = gx(40822);
+    const Ux = new Set;
+    let bx = null;
 
-    function rb(bb) {
-      Sb = bb
+    function Fx(xx) {
+      bx = xx
     }
 
-    function fb(bb) {
-      if (!Sb) throw new Error("No SkyMaterial: WebGL2's backend installs it");
-      return new Sb("sky", bb)
+    function fx(xx) {
+      if (!bx) throw new Error("No SkyMaterial: WebGL2's backend installs it");
+      return new bx("sky", xx)
     }
 
-    function mb(bb, Lb, Qb) {
-      if (!(0, Yb.c)(bb)) return void bb.material.forceCompilation(bb, Lb);
-      const Sb = () => {
-        if (bb.nC()) return void Hb.delete(bb);
-        const Yb = (0, Vb.cb)(bb.material);
-        if (![null === Yb || void 0 === Yb ? void 0 : Yb.diffuseTexture, null === Yb || void 0 === Yb ? void 0 : Yb.opacityTexture, null === Yb || void 0 === Yb ? void 0 : Yb.emissiveTexture, null === Yb || void 0 === Yb ? void 0 : Yb.reflectionTexture].every((bb => !bb || Qb.prepareTexture(bb)))) return Hb.add(bb), void setTimeout(Sb, 16);
-        Hb.delete(bb), Lb()
+    function zx(xx, px, gx) {
+      if (!(0, Zx.g)(xx)) return void xx.material.forceCompilation(xx, px);
+      const bx = () => {
+        if (xx.Iy()) return void Ux.delete(xx);
+        const Zx = (0, Px.db)(xx.material);
+        if (![null === Zx || void 0 === Zx ? void 0 : Zx.diffuseTexture, null === Zx || void 0 === Zx ? void 0 : Zx.opacityTexture, null === Zx || void 0 === Zx ? void 0 : Zx.emissiveTexture, null === Zx || void 0 === Zx ? void 0 : Zx.reflectionTexture].every((xx => !xx || gx.prepareTexture(xx)))) return Ux.add(xx), void setTimeout(bx, 16);
+        Ux.delete(xx), px()
       };
-      Sb()
+      bx()
     }
   },
-  42533: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => qb,
-      e: () => bL,
-      i: () => Wb,
-      k: () => wL,
-      m: () => fL,
-      p: () => rL,
-      t: () => yb,
-      v: () => Rb,
-      z: () => Db,
-      A: () => HL,
-      E: () => XL
+  42582: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Vx,
+      d: () => xp,
+      g: () => ux,
+      h: () => ap,
+      i: () => fp,
+      j: () => Fp,
+      m: () => Sx,
+      p: () => Rx,
+      t: () => ix,
+      x: () => Up,
+      y: () => wp
     });
-    var Yb = Qb(1477),
-      Vb = Qb(1518),
-      Hb = Qb(430),
-      Sb = Qb(717),
-      rb = Qb(2574),
-      fb = Qb(1737),
-      mb = Qb(6040),
-      Ab = Qb(6059),
-      Fb = Qb(2962),
-      wb = Qb(40822),
-      Xb = Qb(40811),
-      Gb = Qb(41502),
-      Tb = Qb(41078),
-      kb = Qb(40936),
-      ib = Qb(40736),
-      ab = Qb(42538),
-      lb = Qb(41526),
-      Nb = Qb(42369),
-      sb = Qb(40780),
-      xb = Qb(40868),
-      zb = Qb(745),
-      Pb = Qb(1529),
-      gb = Qb(2421),
-      Jb = Qb(5234),
-      eb = Qb(5228),
-      Kb = Qb(2383),
-      pb = Qb(23),
-      Mb = Qb(11011),
-      ob = Qb(6012),
-      jb = Qb(6046),
-      Ib = Qb(6055);
+    var Zx = gx(1429),
+      Px = gx(1480),
+      Ux = gx(475),
+      bx = gx(734),
+      Fx = gx(2578),
+      fx = gx(1707),
+      zx = gx(6042),
+      kx = gx(6060),
+      sx = gx(3009),
+      ax = gx(40844),
+      wx = gx(40835),
+      Nx = gx(41532),
+      lx = gx(41129),
+      Ix = gx(41002),
+      cx = gx(40775),
+      vx = gx(42584),
+      dx = gx(41561),
+      Yx = gx(42410),
+      qx = gx(40810),
+      hx = gx(40919),
+      nx = gx(757),
+      ox = gx(1495),
+      Lx = gx(2411),
+      Tx = gx(5212),
+      Cx = gx(5206),
+      Hx = gx(2378),
+      Bx = gx(24),
+      ex = gx(11177),
+      Xx = gx(6016),
+      yx = gx(6044),
+      Dx = gx(6046);
 
-    function Eb(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb) {
-      for (const fb of [-1, 1])
-        for (const Hb of [-1, 1]) Ob(bb, Lb, Qb + rb * fb, Yb + rb * Hb, Vb, Sb);
-      Ob(bb, Lb, Qb, Yb, Vb, Hb)
+    function Jx(xx, px, gx, Zx, Px, Ux, bx, Fx) {
+      for (const fx of [-1, 1])
+        for (const Ux of [-1, 1]) Qx(xx, px, gx + Fx * fx, Zx + Fx * Ux, Px, bx);
+      Qx(xx, px, gx, Zx, Px, Ux)
     }
 
-    function Ob(bb, Lb, Qb, Yb, Vb, Hb) {
-      bb.save(), bb.translate(Qb, Yb), bb.scale(Vb, Vb), bb.fillStyle = Hb, bb.fill(Lb), bb.restore()
+    function Qx(xx, px, gx, Zx, Px, Ux) {
+      xx.save(), xx.translate(gx, Zx), xx.scale(Px, Px), xx.fillStyle = Ux, xx.fill(px), xx.restore()
     }
-    var Bb = Qb(39211),
-      hb = Qb(39218);
-    const tb = Object.create(null),
-      Cb = Object.create(null),
-      qb = {
+    var Kx = gx(39316),
+      Wx = gx(39327);
+    const tx = Object.create(null),
+      Ox = Object.create(null),
+      Vx = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -839,368 +807,368 @@ export const modules = {
         ANIMATE_IN_DELAY: 40,
         EFFECT_ICON_SIZE: 70
       },
-      ub = {
-        text: bb => `bolder ${bb}px 'Jetbrains Mono'`
+      Mx = {
+        text: xx => `bolder ${xx}px 'Jetbrains Mono'`
       },
-      cb = 41;
+      Gx = 41;
 
-    function yb(bb, Lb) {
-      return bb.flatMap((bb => {
-        var Qb;
-        if ("object" === typeof bb && "chatTag" in bb) return [bb];
-        if (Ub(bb)) return [bb];
-        if ((0, Hb.zb)(bb)) return [{
+    function Sx(xx, px) {
+      return xx.flatMap((xx => {
+        var gx;
+        if ("object" === typeof xx && "chatTag" in xx) return [xx];
+        if (rx(xx)) return [xx];
+        if ((0, Ux.tb)(xx)) return [{
           str: ""
         }];
-        if ((0, Hb.yb)(bb)) {
-          const Qb = (0, Mb.e)(bb.action);
-          if (Qb) {
-            var Sb;
-            const Yb = bb.style;
+        if ((0, Ux.rb)(xx)) {
+          const gx = (0, ex.e)(xx.action);
+          if (gx) {
+            var bx;
+            const Zx = xx.style;
             return [{
-              icon: (0, Mb.f)(Qb),
+              icon: (0, ex.g)(gx),
               style: {
-                fontSize: null !== (Sb = null === Yb || void 0 === Yb ? void 0 : Yb.fontSize) && void 0 !== Sb ? Sb : `${Lb}px`,
-                opacity: null === Yb || void 0 === Yb ? void 0 : Yb.opacity
+                fontSize: null !== (bx = null === Zx || void 0 === Zx ? void 0 : Zx.fontSize) && void 0 !== bx ? bx : `${px}px`,
+                opacity: null === Zx || void 0 === Zx ? void 0 : Zx.opacity
               }
             }]
           }
-          const Yb = (0, Kb.m)(bb.action, pb.c.get("isTouchScreen")),
-            Vb = (0, Kb.l)(bb.action);
-          null === Yb && null === Vb && console.warn(`No key binding found for action: ${bb.action}`), bb = {
-            str: null !== Yb && void 0 !== Yb ? Yb : (0, Kb.j)(Vb),
-            style: bb.style
+          const Zx = (0, Hx.p)(xx.action, Bx.e.get("isTouchScreen")),
+            Px = (0, Hx.n)(xx.action);
+          null === Zx && null === Px && console.warn(`No key binding found for action: ${xx.action}`), xx = {
+            str: null !== Zx && void 0 !== Zx ? Zx : (0, Hx.m)(Px),
+            style: xx.style
           }
         }
-        let rb;
-        return rb = "string" !== typeof bb && "str" in bb ? bb : {
-            str: bb
-          }, null !== (Qb = rb.style) && void 0 !== Qb && Qb.fontSize ? rb.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : rb.style ? rb.style.fontSize = `${Lb}px` : rb.style = {
-            fontSize: `${Lb}px`
+        let Fx;
+        return Fx = "string" !== typeof xx && "str" in xx ? xx : {
+            str: xx
+          }, null !== (gx = Fx.style) && void 0 !== gx && gx.fontSize ? Fx.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : Fx.style ? Fx.style.fontSize = `${px}px` : Fx.style = {
+            fontSize: `${px}px`
           },
-          function(bb) {
-            if ("object" !== typeof bb.str || !("translationKey" in bb.str)) return [bb];
-            const Lb = Vb.f.get().getCurrentLanguageCode(),
-              Qb = (0, Yb.t)(bb.str.params, gb.c.shown),
-              Hb = (0, Yb.z)(Lb, bb.str.translationKey, Qb);
-            if (Hb.every((bb => "string" === typeof bb))) return [bb];
-            return Hb.map((Lb => "string" === typeof Lb ? {
-              str: Lb,
-              style: bb.style
+          function(xx) {
+            if ("object" !== typeof xx.str || !("translationKey" in xx.str)) return [xx];
+            const px = Px.g.get().getCurrentLanguageCode(),
+              gx = (0, Zx.s)(xx.str.params, Lx.b.shown),
+              Ux = (0, Zx.x)(px, xx.str.translationKey, gx);
+            if (Ux.every((xx => "string" === typeof xx))) return [xx];
+            return Ux.map((px => "string" === typeof px ? {
+              str: px,
+              style: xx.style
             } : {
-              icon: Lb.icon,
+              icon: px.icon,
               style: {
-                fontSize: bb.style.fontSize,
-                opacity: bb.style.opacity
+                fontSize: xx.style.fontSize,
+                opacity: xx.style.opacity
               }
             }))
-          }(rb)
+          }(Fx)
       }))
     }
 
-    function Wb(bb) {
-      const Lb = Object.keys(bb).length;
+    function ux(xx) {
+      const px = Object.keys(xx).length;
       return {
-        width: qb.EFFECT_ICON_SIZE * Lb,
-        height: Lb > 0 ? qb.EFFECT_ICON_SIZE : 0
+        width: Vx.EFFECT_ICON_SIZE * px,
+        height: px > 0 ? Vx.EFFECT_ICON_SIZE : 0
       }
     }
 
-    function Db(bb) {
-      return bb && void 0 !== bb.str
+    function ix(xx) {
+      return xx && void 0 !== xx.str
     }
 
-    function Ub(bb) {
-      return bb && "object" === typeof bb && "icon" in bb && !("mainRGB" in bb)
+    function rx(xx) {
+      return xx && "object" === typeof xx && "icon" in xx && !("mainRGB" in xx)
     }
 
-    function Zb(bb) {
-      return bb && "object" === typeof bb && "mainRGB" in bb
+    function mx(xx) {
+      return xx && "object" === typeof xx && "mainRGB" in xx
     }
 
-    function nb(bb) {
-      var Lb, Qb;
-      const Yb = null !== (Lb = Db(bb) ? null === (Qb = bb.style) || void 0 === Qb ? void 0 : Qb.fontSize : void 0) && void 0 !== Lb ? Lb : `${qb.DEFAULT_FONT_SIZE}px`;
-      return ub.text(Number(Yb.replace("px", "")))
+    function Ex(xx) {
+      var px, gx;
+      const Zx = null !== (px = ix(xx) ? null === (gx = xx.style) || void 0 === gx ? void 0 : gx.fontSize : void 0) && void 0 !== px ? px : `${Vx.DEFAULT_FONT_SIZE}px`;
+      return Mx.text(Number(Zx.replace("px", "")))
     }
 
-    function vb(bb) {
-      var Lb;
-      const Qb = null !== (Lb = Object.hasOwn(hb.b, bb) ? hb.b[bb] : null) && void 0 !== Lb ? Lb : (0, fb.b)(bb, (0, fb.f)(bb));
-      return Qb || console.warn(`Unknown rank icon "${bb}" \u2014 not in the bundled Font Awesome subset.`), Qb
+    function jx(xx) {
+      var px;
+      const gx = null !== (px = Object.hasOwn(Wx.d, xx) ? Wx.d[xx] : null) && void 0 !== px ? px : (0, fx.e)(xx, (0, fx.k)(xx));
+      return gx || console.warn(`Unknown rank icon "${xx}" \u2014 not in the bundled Font Awesome subset.`), gx
     }
 
-    function Rb(bb) {
-      return Zb(bb) ? "" : db(bb)
+    function Rx(xx) {
+      return mx(xx) ? "" : Ax(xx)
     }
 
-    function db(bb) {
-      if (!Db(bb)) return "";
-      if ("string" === typeof bb.str) return bb.str;
-      if ("translationKey" in bb.str) {
-        const Lb = Vb.f.get().getCurrentLanguageCode(),
-          Qb = (0, Yb.t)(bb.str.params, gb.c.shown);
-        return (0, Yb.A)(Lb, bb.str.translationKey, Qb)
+    function Ax(xx) {
+      if (!ix(xx)) return "";
+      if ("string" === typeof xx.str) return xx.str;
+      if ("translationKey" in xx.str) {
+        const px = Px.g.get().getCurrentLanguageCode(),
+          gx = (0, Zx.s)(xx.str.params, Lx.b.shown);
+        return (0, Zx.z)(px, xx.str.translationKey, gx)
       }
-      return "entityName" in bb.str ? (0, Pb.g)(bb.str.entityName, gb.c.shown) : ""
+      return "entityName" in xx.str ? (0, ox.e)(xx.str.entityName, Lx.b.shown) : ""
     }
 
-    function bL(bb, Lb) {
-      if ((0, zb.I)(bb) || 0 === bb.length) return {
+    function xp(xx, px) {
+      if ((0, nx.P)(xx) || 0 === xx.length) return {
         width: 0,
         height: 0,
         sizeCache: []
       };
-      let Qb = 0;
-      for (const Sb of bb) {
-        const bb = FL(Sb);
-        Qb = Math.max(Qb, bb)
+      let gx = 0;
+      for (const bx of xx) {
+        const xx = sp(bx);
+        gx = Math.max(gx, xx)
       }
-      const Yb = Qb + qb.VERTICAL_PADDING,
-        Vb = [];
-      let Hb = 0;
-      Hb += YL(void 0, bb[0]);
-      for (let Sb = 0; Sb < bb.length; Sb++) {
-        const Qb = bb[Sb],
-          Yb = {
-            x: Hb,
+      const Zx = gx + Vx.VERTICAL_PADDING,
+        Px = [];
+      let Ux = 0;
+      Ux += Zp(void 0, xx[0]);
+      for (let bx = 0; bx < xx.length; bx++) {
+        const gx = xx[bx],
+          Zx = {
+            x: Ux,
             width: 0
           };
-        Hb += LL(Qb, Lb), Hb += YL(Qb, bb[Sb + 1]), Yb.width = Hb - Yb.x, Vb.push(Yb)
+        Ux += pp(gx, px), Ux += Zp(gx, xx[bx + 1]), Zx.width = Ux - Zx.x, Px.push(Zx)
       }
       return {
-        width: Hb,
-        height: Yb,
-        sizeCache: Vb
+        width: Ux,
+        height: Zx,
+        sizeCache: Px
       }
     }
 
-    function LL(bb, Lb) {
-      if (Ub(bb)) return FL(bb);
-      if (Zb(bb)) return bb.icon === Sb.m ? rb.d + qb.HORIZONTAL_PADDING : function(bb) {
-        const Lb = vb(bb);
-        if (!Lb) return cb;
-        const [Qb, Yb] = Lb.icon;
-        return cb * (Qb / Yb)
-      }(bb.icon) + qb.HORIZONTAL_PADDING;
-      const Qb = nb(bb);
-      return function(bb, Lb, Qb) {
-        return Qb.font = Lb, Qb.measureText(bb).width
-      }(db(bb), Qb, Lb)
+    function pp(xx, px) {
+      if (rx(xx)) return sp(xx);
+      if (mx(xx)) return xx.icon === bx.q ? Fx.e + Vx.HORIZONTAL_PADDING : function(xx) {
+        const px = jx(xx);
+        if (!px) return Gx;
+        const [gx, Zx] = px.icon;
+        return Gx * (gx / Zx)
+      }(xx.icon) + Vx.HORIZONTAL_PADDING;
+      const gx = Ex(xx);
+      return function(xx, px, gx) {
+        return gx.font = px, gx.measureText(xx).width
+      }(Ax(xx), gx, px)
     }
 
-    function QL(bb) {
-      return Db(bb) || Ub(bb)
+    function gp(xx) {
+      return ix(xx) || rx(xx)
     }
 
-    function YL(bb, Lb) {
-      const Qb = QL(bb),
-        Yb = QL(Lb);
-      return void 0 === bb && !Yb || !Qb && void 0 === Lb ? 0 : Qb !== Yb ? .5 * qb.HORIZONTAL_PADDING : 0
+    function Zp(xx, px) {
+      const gx = gp(xx),
+        Zx = gp(px);
+      return void 0 === xx && !Zx || !gx && void 0 === px ? 0 : gx !== Zx ? .5 * Vx.HORIZONTAL_PADDING : 0
     }
-    let VL;
+    let Pp;
 
-    function HL() {
-      return VL ??= document.createElement("canvas").getContext("2d"), VL
+    function Up() {
+      return Pp ??= document.createElement("canvas").getContext("2d"), Pp
     }
-    const SL = () => 0;
+    const bp = () => 0;
 
-    function rL(bb, Lb, Qb, Yb, Vb) {
-      let Hb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : SL;
-      Lb += YL(void 0, bb[0]);
-      for (let Sb = 0; Sb < bb.length; Sb++) {
-        const rb = bb[Sb],
-          fb = fL(rb, Lb, Qb, Yb, Vb, void 0, Hb);
-        Lb += 0 === fb ? 0 : fb + YL(rb, bb[Sb + 1])
+    function Fp(xx, px, gx, Zx, Px) {
+      let Ux = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : bp;
+      px += Zp(void 0, xx[0]);
+      for (let bx = 0; bx < xx.length; bx++) {
+        const Fx = xx[bx],
+          fx = fp(Fx, px, gx, Zx, Px, void 0, Ux);
+        px += 0 === fx ? 0 : fx + Zp(Fx, xx[bx + 1])
       }
     }
 
-    function fL(bb, Lb, Qb, Yb, Vb, fb) {
-      var Xb;
-      let Gb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : SL;
-      if (Ub(bb)) {
-        const Yb = FL(bb);
-        return function(bb, Lb, Qb, Yb, Vb) {
-          var Sb;
-          let rb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : SL;
-          const fb = (0, wb.h)(Vb);
-          Qb += qb.VERTICAL_PADDING / 2;
-          const Xb = rb(),
-            Gb = (0, Mb.k)(bb.icon),
-            Tb = (0, Bb.e)(bb.icon);
-          if (Tb) {
-            var kb;
-            const Vb = null !== (kb = (0, Hb.fc)(bb.style)) && void 0 !== kb ? kb : "white";
+    function fp(xx, px, gx, Zx, Px, fx) {
+      var wx;
+      let Nx = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : bp;
+      if (rx(xx)) {
+        const Zx = sp(xx);
+        return function(xx, px, gx, Zx, Px) {
+          var bx;
+          let Fx = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : bp;
+          const fx = (0, ax.l)(Px);
+          gx += Vx.VERTICAL_PADDING / 2;
+          const wx = Fx(),
+            Nx = (0, ex.i)(xx.icon),
+            lx = (0, Kx.d)(xx.icon);
+          if (lx) {
+            var Ix;
+            const Px = null !== (Ix = (0, Ux.Ub)(xx.style)) && void 0 !== Ix ? Ix : "white";
             return void
-            function(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
+            function(xx, px, gx, Zx, Px, Ux, bx) {
               let {
-                width: rb,
-                height: fb,
-                path: mb
-              } = Lb;
-              const Ab = Vb / Math.max(rb, fb);
-              Eb(bb, new Path2D(mb), Qb + (Vb - rb * Ab) / 2, Yb + (Vb - fb * Ab) / 2, Ab, Hb, "black", Sb)
-            }(fb, Tb, Lb, Qb, Yb, Vb, qb.TEXT_SHADOW_WIDTH)
+                width: Fx,
+                height: fx,
+                path: zx
+              } = px;
+              const kx = Px / Math.max(Fx, fx);
+              Jx(xx, new Path2D(zx), gx + (Px - Fx * kx) / 2, Zx + (Px - fx * kx) / 2, kx, Ux, "black", bx)
+            }(fx, lx, px, gx, Zx, Px, Vx.TEXT_SHADOW_WIDTH)
           }
-          const ib = bb => {
-            if (Xb === rb())
-              if (fb.imageSmoothingEnabled = Gb, Gb && bb.width > bb.height) {
-                const Vb = Yb * bb.height / bb.width;
-                fb.drawImage(bb, Lb, Qb + (Yb - Vb) / 2, Yb, Vb)
-              } else fb.drawImage(bb, Lb, Qb, Yb, Yb)
+          const cx = xx => {
+            if (wx === Fx())
+              if (fx.imageSmoothingEnabled = Nx, Nx && xx.width > xx.height) {
+                const Px = Zx * xx.height / xx.width;
+                fx.drawImage(xx, px, gx + (Zx - Px) / 2, Zx, Px)
+              } else fx.drawImage(xx, px, gx, Zx, Zx)
           };
-          if (Cb[bb.icon]) return void ib(Cb[bb.icon]);
-          if (tb[bb.icon]) {
-            const Lb = tb[bb.icon];
-            if (Lb.complete) return void ib(Lb)
+          if (Ox[xx.icon]) return void cx(Ox[xx.icon]);
+          if (tx[xx.icon]) {
+            const px = tx[xx.icon];
+            if (px.complete) return void cx(px)
           }
-          const ab = (0, ob.i)(bb.icon, Yb);
-          if (ab) return void ib(ab);
-          const lb = function(bb) {
-              const Lb = (0, Mb.h)(bb);
-              if (null !== Lb) return {
-                url: Lb,
+          const vx = (0, Xx.h)(xx.icon, Zx);
+          if (vx) return void cx(vx);
+          const dx = function(xx) {
+              const px = (0, ex.h)(xx);
+              if (null !== px) return {
+                url: px,
                 type: "padGlyph"
               };
-              if (mb.b.includes(bb)) return {
-                url: eb.b.getTexture(bb, Jb.h.ICON).url,
+              if (zx.d.includes(xx)) return {
+                url: Cx.c.getTexture(xx, Tx.i.ICON).url,
                 type: "ingameIcon"
               };
               {
-                var Qb;
-                const Lb = null === (Qb = Fb.j.itemsClient[bb]) || void 0 === Qb ? void 0 : Qb.type;
-                return AL.includes(Lb) ? (console.error(new Error(`Invalid icon type ${Lb} is not supported in nametags`).stack), {
+                var gx;
+                const px = null === (gx = sx.h.itemsClient[xx]) || void 0 === gx ? void 0 : gx.type;
+                return kp.includes(px) ? (console.error(new Error(`Invalid icon type ${px} is not supported in nametags`).stack), {
                   url: "",
                   type: ""
-                }) : (0, jb.d)(Lb) ? {
+                }) : (0, yx.b)(px) ? {
                   url: "",
-                  type: Lb
-                } : "GrayscaleArmour" === Lb || Ab.e[bb] ? {
-                  url: (0, Ib.f)(bb),
-                  type: Lb,
-                  tint: (0, Ab.f)(bb)
+                  type: px
+                } : "GrayscaleArmour" === px || kx.e[xx] ? {
+                  url: (0, Dx.h)(xx),
+                  type: px,
+                  tint: (0, kx.g)(xx)
                 } : {
-                  url: (0, Ib.f)(bb),
-                  type: Lb
+                  url: (0, Dx.h)(xx),
+                  type: px
                 }
               }
-            }(bb.icon),
-            sb = lb.tint;
-          let xb = lb.url;
-          if ((0, jb.d)(null === (Sb = Fb.j.itemsClient[bb.icon]) || void 0 === Sb ? void 0 : Sb.type)) {
-            const Lb = bb.icon;
-            if (!Fb.j.itemsClient[Lb].itemTexture) return void(0, ob.h)(Lb, Yb).then((bb => {
-              ib(bb), (0, Nb.i)(Vb)
+            }(xx.icon),
+            qx = dx.tint;
+          let hx = dx.url;
+          if ((0, yx.b)(null === (bx = sx.h.itemsClient[xx.icon]) || void 0 === bx ? void 0 : bx.type)) {
+            const px = xx.icon;
+            if (!sx.h.itemsClient[px].itemTexture) return void(0, Xx.e)(px, Zx).then((xx => {
+              cx(xx), (0, Yx.l)(Px)
             }), (() => {}));
-            xb = (0, Ib.f)(Lb)
+            hx = (0, Dx.h)(px)
           }
-          if (!xb) return;
-          const zb = new Image;
-          Gb && (zb.crossOrigin = "anonymous");
-          if (zb.src = xb, sb) return void(zb.onload = () => {
-            const Lb = function(bb, Lb) {
-              let [Qb, Yb, Vb] = Lb;
-              const Hb = document.createElement("canvas");
-              Hb.width = bb.naturalWidth, Hb.height = bb.naturalHeight;
-              const Sb = Hb.getContext("2d", {
+          if (!hx) return;
+          const nx = new Image;
+          Nx && (nx.crossOrigin = "anonymous");
+          if (nx.src = hx, qx) return void(nx.onload = () => {
+            const px = function(xx, px) {
+              let [gx, Zx, Px] = px;
+              const Ux = document.createElement("canvas");
+              Ux.width = xx.naturalWidth, Ux.height = xx.naturalHeight;
+              const bx = Ux.getContext("2d", {
                 willReadFrequently: !0
               });
-              return Sb.drawImage(bb, 0, 0), Sb.globalCompositeOperation = "multiply", Sb.fillStyle = `rgb(${Qb}, ${Yb}, ${Vb})`, Sb.fillRect(0, 0, Hb.width, Hb.height), Sb.globalCompositeOperation = "destination-in", Sb.drawImage(bb, 0, 0), Hb
-            }(zb, sb);
-            Cb[bb.icon] = Lb, ib(Lb), (0, Nb.i)(Vb)
+              return bx.drawImage(xx, 0, 0), bx.globalCompositeOperation = "multiply", bx.fillStyle = `rgb(${gx}, ${Zx}, ${Px})`, bx.fillRect(0, 0, Ux.width, Ux.height), bx.globalCompositeOperation = "destination-in", bx.drawImage(xx, 0, 0), Ux
+            }(nx, qx);
+            Ox[xx.icon] = px, cx(px), (0, Yx.l)(Px)
           });
-          tb[bb.icon] = zb, zb.onload = () => {
-            ib(zb), (0, Nb.i)(Vb)
+          tx[xx.icon] = nx, nx.onload = () => {
+            cx(nx), (0, Yx.l)(Px)
           }
-        }(bb, Lb, Qb, Yb, Vb, Gb), Yb
+        }(xx, px, gx, Zx, Px, Nx), Zx
       }
-      const Tb = (0, wb.h)(Vb);
-      if (Zb(bb)) {
-        const Vb = null !== fb && void 0 !== fb ? fb : LL(bb, Tb);
-        return function(bb, Lb, Qb, Yb, Vb, Hb) {
-          var fb, mb;
-          if (bb.icon === Sb.m) {
-            const bb = Hb;
-            return void(0, rb.f)(bb, Lb, Qb, Yb, Vb, ((Lb, Qb, Yb, Vb, Hb, Sb) => {
-              Eb(bb, Lb, Qb, Yb, Vb, Hb, Sb, qb.TEXT_SHADOW_WIDTH)
+      const lx = (0, ax.l)(Px);
+      if (mx(xx)) {
+        const Px = null !== fx && void 0 !== fx ? fx : pp(xx, lx);
+        return function(xx, px, gx, Zx, Px, Ux) {
+          var fx, zx;
+          if (xx.icon === bx.q) {
+            const xx = Ux;
+            return void(0, Fx.i)(xx, px, gx, Zx, Px, ((px, gx, Zx, Px, Ux, bx) => {
+              Jx(xx, px, gx, Zx, Px, Ux, bx, Vx.TEXT_SHADOW_WIDTH)
             }))
           }
-          Hb.fillStyle = bb.mainRGB, Hb.fillRect(Lb, Qb, Yb, Vb);
-          const Ab = vb(bb.icon);
-          if (!Ab) return;
-          const Fb = (null === (fb = bb.nameTag) || void 0 === fb ? void 0 : fb.iconRGB) || "white",
-            wb = (null === (mb = bb.nameTag) || void 0 === mb ? void 0 : mb.iconShadowRGB) || "black",
-            [Xb, Gb, , , Tb] = Ab.icon,
-            kb = "string" === typeof Tb ? Tb : Tb.join(" "),
-            ib = cb / Gb,
-            ab = Lb + (Yb - Xb * ib) / 2,
-            lb = Qb + (Vb - cb) / 2,
-            Nb = Hb;
-          Eb(Nb, new Path2D(kb), ab, lb, ib, Fb, wb, qb.TEXT_SHADOW_WIDTH)
-        }(bb, Lb, Qb, Vb, Yb, Tb), Vb
+          Ux.fillStyle = xx.mainRGB, Ux.fillRect(px, gx, Zx, Px);
+          const kx = jx(xx.icon);
+          if (!kx) return;
+          const sx = (null === (fx = xx.nameTag) || void 0 === fx ? void 0 : fx.iconRGB) || "white",
+            ax = (null === (zx = xx.nameTag) || void 0 === zx ? void 0 : zx.iconShadowRGB) || "black",
+            [wx, Nx, , , lx] = kx.icon,
+            Ix = "string" === typeof lx ? lx : lx.join(" "),
+            cx = Gx / Nx,
+            vx = px + (Zx - wx * cx) / 2,
+            dx = gx + (Px - Gx) / 2,
+            Yx = Ux;
+          Jx(Yx, new Path2D(Ix), vx, dx, cx, sx, ax, Vx.TEXT_SHADOW_WIDTH)
+        }(xx, px, gx, Px, Zx, lx), Px
       }
-      const kb = db(bb);
-      if (0 === kb.length) return 0;
-      const ib = nb(bb);
-      Tb.font = ib;
-      const ab = null !== fb && void 0 !== fb ? fb : LL(bb, Tb),
-        lb = Db(bb) && null !== (Xb = (0, Hb.fc)(bb.style)) && void 0 !== Xb ? Xb : "white";
-      let sb = Qb + Yb;
-      return sb -= qb.VERTICAL_PADDING, sb += Db(bb) ? 5 : 0,
-        function(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
-          let rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : qb.TEXT_SHADOW_WIDTH;
-          for (const fb of [-1, 1])
-            for (const Vb of [-1, 1]) mL(Sb, bb, Lb + rb * fb, Qb + rb * Vb, Yb, Hb);
-          mL(Sb, bb, Lb, Qb, Yb, Vb)
-        }(kb, Lb, sb, ib, lb, "black", Tb), ab
+      const Ix = Ax(xx);
+      if (0 === Ix.length) return 0;
+      const cx = Ex(xx);
+      lx.font = cx;
+      const vx = null !== fx && void 0 !== fx ? fx : pp(xx, lx),
+        dx = ix(xx) && null !== (wx = (0, Ux.Ub)(xx.style)) && void 0 !== wx ? wx : "white";
+      let qx = gx + Zx;
+      return qx -= Vx.VERTICAL_PADDING, qx += ix(xx) ? 5 : 0,
+        function(xx, px, gx, Zx, Px, Ux, bx) {
+          let Fx = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Vx.TEXT_SHADOW_WIDTH;
+          for (const fx of [-1, 1])
+            for (const Px of [-1, 1]) zp(bx, xx, px + Fx * fx, gx + Fx * Px, Zx, Ux);
+          zp(bx, xx, px, gx, Zx, Px)
+        }(Ix, px, qx, cx, dx, "black", lx), vx
     }
 
-    function mL(bb, Lb, Qb, Yb, Vb, Hb) {
-      bb.font = Vb, bb.fillStyle = Hb, bb.fillText(Lb, Qb, Yb)
+    function zp(xx, px, gx, Zx, Px, Ux) {
+      xx.font = Px, xx.fillStyle = Ux, xx.fillText(px, gx, Zx)
     }
-    const AL = ["Gun"];
+    const kp = ["Gun"];
 
-    function FL(bb) {
-      if (Db(bb) || Ub(bb)) {
-        var Lb, Qb;
-        const Yb = null !== (Lb = null === (Qb = bb.style) || void 0 === Qb ? void 0 : Qb.fontSize) && void 0 !== Lb ? Lb : `${qb.DEFAULT_FONT_SIZE}px`;
-        return Number(Yb.replace("px", "")) || qb.DEFAULT_FONT_SIZE
+    function sp(xx) {
+      if (ix(xx) || rx(xx)) {
+        var px, gx;
+        const Zx = null !== (px = null === (gx = xx.style) || void 0 === gx ? void 0 : gx.fontSize) && void 0 !== px ? px : `${Vx.DEFAULT_FONT_SIZE}px`;
+        return Number(Zx.replace("px", "")) || Vx.DEFAULT_FONT_SIZE
       }
-      return qb.DEFAULT_FONT_SIZE
+      return Vx.DEFAULT_FONT_SIZE
     }
 
-    function wL(bb, Lb, Qb) {
-      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-        Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        Hb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const Sb = bb.eF.N_(),
-        rb = (0, Nb.f)(bb, `${Qb}Tex`, Yb, Vb, {
-          mipped: Xb.k.nearestLinearMipLinear,
-          unmipped: Xb.k.nearestLinearMipNearest
+    function ap(xx, px, gx) {
+      let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+        Px = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        Ux = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const bx = xx.Ts.pG(),
+        Fx = (0, Yx.h)(xx, `${gx}Tex`, Zx, Px, {
+          mipped: wx.h.nearestLinearMipLinear,
+          unmipped: wx.h.nearestLinearMipNearest
         }),
-        fb = (0, Gb.r)(bb.eF, Qb, (0, Tb.j)({
+        fx = (0, Nx.q)(xx.Ts, gx, (0, lx.k)({
           width: 1,
           height: 1
         }));
-      fb.metadata = new bb.eF.qT, fb.metadata[kb.y] = !0, fb.billboardMode = ib.b.BILLBOARDMODE_ALL, fb.renderingGroupId = ab.c;
-      const mb = bb.OE.add([0, 0, 0], 1, 1, fb, [0, 0, 0]);
-      let Ab;
-      bb.OE.R_(mb, bb.OE.names.lE, {
-        XG: Lb
+      fx.metadata = new xx.Ts.pI, fx.metadata[Ix.z] = !0, fx.billboardMode = cx.b.BILLBOARDMODE_ALL, fx.renderingGroupId = vx.b;
+      const zx = xx.ZH.add([0, 0, 0], 1, 1, fx, [0, 0, 0]);
+      let kx;
+      xx.ZH.iG(zx, xx.ZH.names.uC, {
+        CN: px
       });
       const {
-        mirror: Fb
-      } = (0, sb.e)({
-        name: `${Qb}Mat`,
-        hT: Sb,
+        mirror: sx
+      } = (0, qx.e)({
+        name: `${gx}Mat`,
+        Rl: bx,
         sets: {
           specularColor: [0, 0, 0],
           ambientColor: [1.3, 1.3, 1.3],
           emissiveColor: [1, 1, 1],
-          ...(0, Nb.h)(rb)
+          ...(0, Yx.k)(Fx)
         },
-        features: Lb => {
-          (0, Nb.d)(Lb, "planes"), Ab = (0, xb.d)(Lb, bb.eF, Hb ? {
+        features: px => {
+          (0, Yx.e)(px, "planes"), kx = (0, hx.b)(px, xx.Ts, Ux ? {
             x: 1,
             y: 1,
             z: 1,
@@ -1210,84 +1178,116 @@ export const modules = {
         unrendered: !0,
         freeze: !0
       });
-      return fb.material = Fb, Hb ? bb.OE.iHb(mb).KFb = !1 : (0, lb.g)(fb), fb.x_.add((() => {
-        Fb.dispose(!1, !0)
+      return fx.material = sx, Ux ? xx.ZH.NPx(zx).skx = !1 : (0, dx.g)(fx), fx.sG.add((() => {
+        sx.dispose(!1, !0)
       })), {
-        planeEId: mb,
-        plane: fb,
-        texture: rb,
-        lightState: Ab
+        planeEId: zx,
+        plane: fx,
+        texture: Fx,
+        lightState: kx
       }
     }
 
-    function XL(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Vb = (0, ab.k)(Lb, Qb, Yb);
-      return bb.renderingGroupId = Vb ? ab.c : ab.f, Vb
+    function wp(xx, px) {
+      let gx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Zx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Px = (0, vx.o)(px, gx, Zx);
+      return xx.renderingGroupId = Px ? vx.b : vx.g, Px
     }
   },
-  42369: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => mb,
-      f: () => Sb,
-      h: () => fb,
-      i: () => rb
+  42410: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => zx,
+      h: () => bx,
+      k: () => fx,
+      l: () => Fx
     });
-    var Yb = Qb(40822),
-      Vb = Qb(40792),
-      Hb = Qb(42371);
+    var Zx = gx(40844),
+      Px = gx(40822),
+      Ux = gx(42416);
 
-    function Sb(bb, Lb, Qb, Vb, Hb) {
-      const Sb = function(bb) {
-          return !bb.eF.engine.needPOTTextures
-        }(bb),
-        rb = Sb ? Hb.mipped : Hb.unmipped;
-      return (0, Yb.k)(bb.eF.N_(), Lb, {
-        width: Qb,
-        height: Vb,
-        mipmaps: Sb,
-        samplingMode: rb,
+    function bx(xx, px, gx, Px, Ux) {
+      const bx = function(xx) {
+          return !xx.Ts.engine.needPOTTextures
+        }(xx),
+        Fx = bx ? Ux.mipped : Ux.unmipped;
+      return (0, Zx.n)(xx.Ts.pG(), px, {
+        width: gx,
+        height: Px,
+        mipmaps: bx,
+        samplingMode: Fx,
         hasAlpha: !0
       })
     }
 
-    function rb(bb) {
-      (0, Yb.N)(bb, !0, !bb.sampler.noMipmap)
+    function Fx(xx) {
+      (0, Zx.O)(xx, !0, !xx.sampler.noMipmap)
     }
 
-    function fb(bb) {
+    function fx(xx) {
       return {
-        diffuseTexture: bb,
+        diffuseTexture: xx,
         useAlphaFromDiffuseTexture: !0,
-        transparencyMode: Vb.t.alphaTestAndBlend,
+        transparencyMode: Px.r.alphaTestAndBlend,
         alphaCutOff: .05,
-        alphaMode: Vb.e.premultiplied,
+        alphaMode: Px.b.premultiplied,
         forceDepthWrite: !0
       }
     }
 
-    function mb(bb, Lb) {
-      bb.diffuseTexture.sampler.noMipmap || (0, Vb.v)(bb, Hb.f, {
-        lodBias: Hb.e[Lb]
+    function zx(xx, px) {
+      xx.diffuseTexture.sampler.noMipmap || (0, Px.v)(xx, Ux.d, {
+        lodBias: Ux.b[px]
       })
     }
   },
-  42424: (bb, Lb, Qb) => {
-    function Yb(bb, Lb) {
-      return "object" === typeof bb && null !== bb ? Object.assign(bb, {
-        startStep: Lb
-      }) : bb
+  42478: (xx, px, gx) => {
+    function Zx(xx, px) {
+      return "object" === typeof xx && null !== xx ? Object.assign(xx, {
+        startStep: px
+      }) : xx
     }
 
-    function Vb(bb) {
-      return "object" === typeof bb && null !== bb && "startStep" in bb ? bb.startStep : null
+    function Px(xx) {
+      return "object" === typeof xx && null !== xx && "startStep" in xx ? xx.startStep : null
     }
-    Qb.d(Lb, {
-      c: () => Vb,
-      d: () => Yb
+    gx.d(px, {
+      e: () => Px,
+      f: () => Zx
     })
+  },
+  42533: (xx, px, gx) => {
+    var Zx = {
+      "./cape_cow_cream.png": 30176,
+      "./cape_cow_normal.png": 30182,
+      "./cape_creator_level1.png": 30185,
+      "./cape_creator_level2.png": 30190,
+      "./cape_creator_level3.png": 30196,
+      "./cape_gift.png": 30202,
+      "./cape_none.png": 30209,
+      "./cape_pig.png": 30215,
+      "./cape_sheep.png": 30220,
+      "./cape_super.png": 30225,
+      "./cape_super_inverted.png": 30232,
+      "./cape_youtuber.png": 30241
+    };
+
+    function Px(xx) {
+      var px = Ux(xx);
+      return gx(px)
+    }
+
+    function Ux(xx) {
+      if (!gx.o(Zx, xx)) {
+        var px = new Error("Cannot find module '" + xx + "'");
+        throw px.code = "MODULE_NOT_FOUND", px
+      }
+      return Zx[xx]
+    }
+    Px.keys = function() {
+      return Object.keys(Zx)
+    }, Px.resolve = Ux, xx.exports = Px, Px.id = 42533
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

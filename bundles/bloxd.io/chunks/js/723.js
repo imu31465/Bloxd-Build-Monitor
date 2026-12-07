@@ -1,76 +1,76 @@
 export const id = 723;
 export const ids = [723];
 export const modules = {
-  68167: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      A: () => mb,
-      B: () => Fb,
-      C: () => Ab,
-      X: () => wb
+  67730: (xx, px, gx) => {
+    gx.r(px), gx.d(px, {
+      A: () => zx,
+      B: () => sx,
+      C: () => kx,
+      X: () => ax
     });
-    var Yb = Qb(57347),
-      Vb = (bb, Lb) => bb.order - Lb.order;
+    var Zx = gx(57146),
+      Px = (xx, px) => xx.order - px.order;
 
-    function Hb(bb, Lb, Qb) {
-      bb.pendingDisposers.set(Lb, Qb)
+    function Ux(xx, px, gx) {
+      xx.pendingDisposers.set(px, gx)
     }
 
-    function Sb(bb, Lb, Qb) {
-      Qb && bb.pendingDisposers.get(Lb) === Qb && bb.pendingDisposers.delete(Lb)
+    function bx(xx, px, gx) {
+      gx && xx.pendingDisposers.get(px) === gx && xx.pendingDisposers.delete(px)
     }
-    var rb = null,
-      fb = null;
+    var Fx = null,
+      fx = null;
 
-    function mb(bb, Lb, Qb, Yb) {
-      if (!Lb || Qb.material !== Lb) return Yb ?? Promise.resolve();
-      const Vb = Fb(bb, Lb._buildGroup, Qb);
-      return Yb ? Promise.all([Yb, Vb]).then((() => {})) : Vb
+    function zx(xx, px, gx, Zx) {
+      if (!px || gx.material !== px) return Zx ?? Promise.resolve();
+      const Px = sx(xx, px._buildGroup, gx);
+      return Zx ? Promise.all([Zx, Px]).then((() => {})) : Px
     }
 
-    function Ab(bb, Lb, Qb) {
-      let Yb = Qb;
-      for (const Vb of Lb) {
-        const Lb = Array.isArray(Vb),
-          Qb = Lb ? Vb[0] : Vb;
-        Yb = mb(bb, Lb ? Vb[1] : Qb.material, Qb, Yb)
+    function kx(xx, px, gx) {
+      let Zx = gx;
+      for (const Px of px) {
+        const px = Array.isArray(Px),
+          gx = px ? Px[0] : Px;
+        Zx = zx(xx, px ? Px[1] : gx.material, gx, Zx)
       }
-      return (Yb ?? Promise.resolve()).catch((Lb => {
-        bb._runtimeBuilds?._x(Lb)
+      return (Zx ?? Promise.resolve()).catch((px => {
+        xx._runtimeBuilds?._x(px)
       }))
     }
 
-    function Fb(bb, Lb, Yb) {
-      if (bb._z || !bb.meshes.includes(Yb)) return bb._runtimeBuilds?.all().catch((() => {})) ?? Promise.resolve();
-      if (function(bb, Lb, Qb) {
-          for (const [Vb, Hb] of bb._groups)
-            if (Vb !== Lb) {
-              const bb = Hb.indexOf(Qb);
-              bb >= 0 && Hb.splice(bb, 1)
-            } let Yb = bb._groups.get(Lb);
-          Yb || (Yb = [], bb._groups.set(Lb, Yb));
-          Yb.includes(Qb) || Yb.push(Qb)
-        }(bb, Lb, Yb), "pbr" === Lb._materialFamily && (bb._built || bb._groups.get(Lb)?.r)) {
-        const Lb = bb._runtimeBuilds ?? Xb(bb),
-          Yb = Qb.e(753).then((() => Qb(68685))).then((Lb => {
+    function sx(xx, px, Zx) {
+      if (xx._z || !xx.meshes.includes(Zx)) return xx._runtimeBuilds?.all().catch((() => {})) ?? Promise.resolve();
+      if (function(xx, px, gx) {
+          for (const [Px, Ux] of xx._groups)
+            if (Px !== px) {
+              const xx = Ux.indexOf(gx);
+              xx >= 0 && Ux.splice(xx, 1)
+            } let Zx = xx._groups.get(px);
+          Zx || (Zx = [], xx._groups.set(px, Zx));
+          Zx.includes(gx) || Zx.push(gx)
+        }(xx, px, Zx), "pbr" === px._materialFamily && (xx._built || xx._groups.get(px)?.r)) {
+        const px = xx._runtimeBuilds ?? wx(xx),
+          Zx = gx.e(753).then((() => gx(68253))).then((px => {
             let {
-              rebuildScenePbrPipelines: Qb
-            } = Lb;
-            return bb._z ? void 0 : Qb(bb, !0)
-          })).catch((Lb => {
-            bb._runtimeBuilds?._x(Lb)
+              rebuildScenePbrPipelines: gx
+            } = px;
+            return xx._z ? void 0 : gx(xx, !0)
+          })).catch((px => {
+            xx._runtimeBuilds?._x(px)
           }));
-        return Lb.track(Yb)
+        return px.track(Zx)
       }
-      return (bb._runtimeBuilds ?? Xb(bb)).queue(Lb, Yb).catch((() => {}))
+      return (xx._runtimeBuilds ?? wx(xx)).queue(px, Zx).catch((() => {}))
     }
 
-    function wb(bb, Lb, Qb) {
-      return bb._z ? Promise.resolve(void 0) : (bb._runtimeBuilds ?? Xb(bb)).exclusive(Lb, Qb)
+    function ax(xx, px, gx) {
+      return xx._z ? Promise.resolve(void 0) : (xx._runtimeBuilds ?? wx(xx)).exclusive(px, gx)
     }
 
-    function Xb(bb) {
-      const Lb = {
-          lG: !1,
+    function wx(xx) {
+      const px = {
+          DN: !1,
           error: null,
           active: new Set,
           chains: new WeakMap,
@@ -80,214 +80,214 @@ export const modules = {
           pendingDisposers: new WeakMap,
           tail: null
         },
-        Qb = bb,
-        mb = {
-          queue: (Qb, Ab) => {
-            const Fb = (Lb.generations.get(Ab) ?? 0) + 1,
-              wb = Ab.material;
-            Lb.generations.set(Ab, Fb);
-            const Xb = Lb.chains.get(Ab),
-              Gb = [Lb.tail, rb?.get(Qb)].filter((bb => !!bb));
-            let Tb = () => {};
-            const lb = new Promise((bb => {
-              Tb = bb
+        gx = xx,
+        zx = {
+          queue: (gx, kx) => {
+            const sx = (px.generations.get(kx) ?? 0) + 1,
+              ax = kx.material;
+            px.generations.set(kx, sx);
+            const wx = px.chains.get(kx),
+              Nx = [px.tail, Fx?.get(gx)].filter((xx => !!xx));
+            let lx = () => {};
+            const dx = new Promise((xx => {
+              lx = xx
             }));
-            Lb.tail = lb, (rb ??= new WeakMap).set(Qb, lb);
-            const Nb = (Xb ? Xb.catch((() => {})) : Promise.resolve()).then((() => Promise.all(Gb))).then((() => async function(bb, Lb, Qb, rb, mb, Ab) {
-              if (!kb(bb, Lb, Qb, rb, mb, Ab)) return;
-              const Fb = bb._meshDisposables.get(rb);
-              Fb && (bb._meshDisposables.delete(rb), Hb(Lb, rb, Fb));
-              const wb = Qb._rebuildSingle,
-                Xb = fb?.get(Qb)?.sZ.get(bb) ?? bb._groups.get(Qb)?.r,
-                Gb = !!bb._groups.get(Qb)?.r,
-                Tb = bb._disposables.length,
-                lb = bb,
-                Nb = lb._pbrGeomContext;
-              let sb, xb;
+            px.tail = dx, (Fx ??= new WeakMap).set(gx, dx);
+            const Yx = (wx ? wx.catch((() => {})) : Promise.resolve()).then((() => Promise.all(Nx))).then((() => async function(xx, px, gx, Fx, zx, kx) {
+              if (!Ix(xx, px, gx, Fx, zx, kx)) return;
+              const sx = xx._meshDisposables.get(Fx);
+              sx && (xx._meshDisposables.delete(Fx), Ux(px, Fx, sx));
+              const ax = gx._rebuildSingle,
+                wx = fx?.get(gx)?.UW.get(xx) ?? xx._groups.get(gx)?.r,
+                Nx = !!xx._groups.get(gx)?.r,
+                lx = xx._disposables.length,
+                dx = xx,
+                Yx = dx._pbrGeomContext;
+              let qx, hx;
               try {
-                xb = await Qb(bb, [rb]), sb = lb._pbrGeomContext
-              } catch (gb) {
-                if (ib(bb, Lb, rb, Fb), ab(bb, Lb), !kb(bb, Lb, Qb, rb, mb, Ab)) return;
-                throw gb
+                hx = await gx(xx, [Fx]), qx = dx._pbrGeomContext
+              } catch (Lx) {
+                if (cx(xx, px, Fx, sx), vx(xx, px), !Ix(xx, px, gx, Fx, zx, kx)) return;
+                throw Lx
               } finally {
-                Qb._rebuildSingle = wb, "pbr" === Qb._materialFamily && Gb && (lb._pbrGeomContext = Nb)
+                gx._rebuildSingle = ax, "pbr" === gx._materialFamily && Nx && (dx._pbrGeomContext = Yx)
               }
-              if (!kb(bb, Lb, Qb, rb, mb, Ab)) return ib(bb, Lb, rb, Fb), void ab(bb, Lb);
-              for (let Yb = bb._renderables.length - 1; Yb >= 0; Yb--) bb._renderables[Yb].mesh === rb && bb._renderables.splice(Yb, 1);
-              if (Fb) {
-                for (const Lb of Fb) {
-                  const Qb = bb._disposables.indexOf(Lb);
-                  Qb >= 0 && bb._disposables.splice(Qb, 1);
-                  const Yb = Lb.p;
-                  if (Yb) {
-                    Yb._disposed = !0;
-                    const bb = Yb._owner;
-                    if (bb) {
-                      const Lb = bb.indexOf(Yb);
-                      Lb >= 0 && bb.splice(Lb, 1), Yb._owner = void 0, 0 === bb.length && Yb._onOwnerEmpty?.()
-                    } else Yb._onOwnerEmpty?.();
-                    Yb._onOwnerEmpty && (Yb._onOwnerEmpty = void 0)
+              if (!Ix(xx, px, gx, Fx, zx, kx)) return cx(xx, px, Fx, sx), void vx(xx, px);
+              for (let Zx = xx._renderables.length - 1; Zx >= 0; Zx--) xx._renderables[Zx].mesh === Fx && xx._renderables.splice(Zx, 1);
+              if (sx) {
+                for (const px of sx) {
+                  const gx = xx._disposables.indexOf(px);
+                  gx >= 0 && xx._disposables.splice(gx, 1);
+                  const Zx = px.p;
+                  if (Zx) {
+                    Zx._disposed = !0;
+                    const xx = Zx._owner;
+                    if (xx) {
+                      const px = xx.indexOf(Zx);
+                      px >= 0 && xx.splice(px, 1), Zx._owner = void 0, 0 === xx.length && Zx._onOwnerEmpty?.()
+                    } else Zx._onOwnerEmpty?.();
+                    Zx._onOwnerEmpty && (Zx._onOwnerEmpty = void 0)
                   }
-                }(0, Yb.f)(bb.surface.engine, (() => {
-                  for (const bb of Fb) bb()
+                }(0, Zx.f)(xx.surface.engine, (() => {
+                  for (const xx of sx) xx()
                 }))
               }
-              Sb(Lb, rb, Fb), bb._renderables.push(...xb.renderables);
-              const zb = bb._groups.get(Qb);
-              zb && (zb.o = [...(zb.o ?? []).filter((bb => bb.mesh !== rb)), ...xb.renderables]);
-              xb.updater && bb._uniformUpdaters.push(xb.updater);
-              Gb && function(bb, Lb) {
-                const Qb = new Set(bb._disposables.slice(0, Lb));
-                for (let Yb = bb._disposables.length - 1; Yb >= Lb; Yb--) Qb.has(bb._disposables[Yb]) && bb._disposables.splice(Yb, 1)
-              }(bb, Tb);
-              "pbr" === Qb._materialFamily && Gb && sb && (lb._pbrMeshGeomContexts ??= new WeakMap).set(rb, sb);
-              (function(bb, Lb, Qb, Yb, Vb, Hb) {
-                let Sb = fb?.get(Qb);
-                if (!Sb) {
-                  const bb = new WeakMap,
-                    Lb = new WeakMap,
-                    Yb = (Yb, Vb, Hb, Sb) => {
-                      const rb = bb.get(Yb)?.get(Vb);
-                      if (rb) return rb(Yb, Vb, Hb, Sb);
-                      const fb = Lb.get(Yb) ?? Yb._groups.get(Qb)?.r;
-                      if (fb) return fb(Yb, Vb, Hb, Sb);
+              bx(px, Fx, sx), xx._renderables.push(...hx.renderables);
+              const nx = xx._groups.get(gx);
+              nx && (nx.o = [...(nx.o ?? []).filter((xx => xx.mesh !== Fx)), ...hx.renderables]);
+              hx.updater && xx._uniformUpdaters.push(hx.updater);
+              Nx && function(xx, px) {
+                const gx = new Set(xx._disposables.slice(0, px));
+                for (let Zx = xx._disposables.length - 1; Zx >= px; Zx--) gx.has(xx._disposables[Zx]) && xx._disposables.splice(Zx, 1)
+              }(xx, lx);
+              "pbr" === gx._materialFamily && Nx && qx && (dx._pbrMeshGeomContexts ??= new WeakMap).set(Fx, qx);
+              (function(xx, px, gx, Zx, Px, Ux) {
+                let bx = fx?.get(gx);
+                if (!bx) {
+                  const xx = new WeakMap,
+                    px = new WeakMap,
+                    Zx = (Zx, Px, Ux, bx) => {
+                      const Fx = xx.get(Zx)?.get(Px);
+                      if (Fx) return Fx(Zx, Px, Ux, bx);
+                      const fx = px.get(Zx) ?? Zx._groups.get(gx)?.r;
+                      if (fx) return fx(Zx, Px, Ux, bx);
                       throw new Error("Material group has not completed its initial build")
                     };
-                  Sb = {
-                    sZ: Lb,
-                    dispatch: Yb,
-                    scenes: bb
-                  }, (fb ??= new WeakMap).set(Qb, Sb)
+                  bx = {
+                    UW: px,
+                    dispatch: Zx,
+                    scenes: xx
+                  }, (fx ??= new WeakMap).set(gx, bx)
                 }
-                let rb = Sb.scenes.get(bb);
-                rb || (rb = new WeakMap, Sb.scenes.set(bb, rb));
-                rb.set(Yb, Vb), Sb.sZ.has(bb) || Sb.sZ.set(bb, Hb ?? Vb);
-                const mb = bb._groups.get(Qb);
-                mb && (mb.r = Sb.dispatch);
-                let Ab = Lb.installed.get(Yb);
-                Ab || (Ab = new Set, Lb.installed.set(Yb, Ab));
-                Ab.add(Qb), Lb.installedMeshes.add(Yb)
-              })(bb, Lb, Qb, rb, xb.rebuildSingle, Gb ? Xb : xb.rebuildSingle), rb.material._csmGen = (rb.material._csmGen ?? 0) + 1;
-              const Pb = bb._groups.get(Qb);
-              Pb && !Gb && (Pb.r = xb.rebuildSingle);
-              bb._renderables.sort(Vb), bb._renderableVersion++, bb._materialEpoch++
-            }(bb, Lb, Qb, Ab, wb, Fb))).catch((Yb => {
-              throw kb(bb, Lb, Qb, Ab, wb, Fb) && (Lb.error = Yb instanceof Error ? Yb : new Error("Runtime mesh build failed", {
-                cause: Yb
-              })), Yb
+                let Fx = bx.scenes.get(xx);
+                Fx || (Fx = new WeakMap, bx.scenes.set(xx, Fx));
+                Fx.set(Zx, Px), bx.UW.has(xx) || bx.UW.set(xx, Ux ?? Px);
+                const zx = xx._groups.get(gx);
+                zx && (zx.r = bx.dispatch);
+                let kx = px.installed.get(Zx);
+                kx || (kx = new Set, px.installed.set(Zx, kx));
+                kx.add(gx), px.installedMeshes.add(Zx)
+              })(xx, px, gx, Fx, hx.rebuildSingle, Nx ? wx : hx.rebuildSingle), Fx.material._csmGen = (Fx.material._csmGen ?? 0) + 1;
+              const ox = xx._groups.get(gx);
+              ox && !Nx && (ox.r = hx.rebuildSingle);
+              xx._renderables.sort(Px), xx._renderableVersion++, xx._materialEpoch++
+            }(xx, px, gx, kx, ax, sx))).catch((Zx => {
+              throw Ix(xx, px, gx, kx, ax, sx) && (px.error = Zx instanceof Error ? Zx : new Error("Runtime mesh build failed", {
+                cause: Zx
+              })), Zx
             })).finally((() => {
-              Tb(), Lb.tail === lb && (Lb.tail = null), rb?.get(Qb) === lb && rb.delete(Qb)
+              lx(), px.tail === dx && (px.tail = null), Fx?.get(gx) === dx && Fx.delete(gx)
             })).finally((() => {
-              Lb.chains.get(Ab) === Nb && Lb.chains.delete(Ab)
+              px.chains.get(kx) === Yx && px.chains.delete(kx)
             }));
-            return Lb.chains.set(Ab, Nb), mb.track(Nb)
+            return px.chains.set(kx, Yx), zx.track(Yx)
           },
-          all: () => Promise.all(Lb.active).then((() => {})),
-          track: bb => {
-            const Qb = bb.finally((() => Lb.active.delete(Qb)));
-            return Lb.active.add(Qb), Promise.all(Lb.active).then((() => {}))
+          all: () => Promise.all(px.active).then((() => {})),
+          track: xx => {
+            const gx = xx.finally((() => px.active.delete(gx)));
+            return px.active.add(gx), Promise.all(px.active).then((() => {}))
           },
-          base: (Lb, Qb) => {
-            const Yb = fb?.get(Lb);
-            return Yb && Yb.sZ.set(bb, Qb), Yb?.dispatch ?? Qb
+          base: (px, gx) => {
+            const Zx = fx?.get(px);
+            return Zx && Zx.UW.set(xx, gx), Zx?.dispatch ?? gx
           },
           get w() {
-            return !!Lb.tail
+            return !!px.tail
           },
-          pendingDisposers: bb => Lb.pendingDisposers.get(bb),
-          holdPendingDisposers: (bb, Qb) => Hb(Lb, bb, Qb),
-          releasePendingDisposers: (bb, Qb) => Sb(Lb, bb, Qb),
-          reset: Yb => {
-            Tb(bb, Lb, Yb), Qb._pbrMeshGeomContexts?.delete(Yb)
+          pendingDisposers: xx => px.pendingDisposers.get(xx),
+          holdPendingDisposers: (xx, gx) => Ux(px, xx, gx),
+          releasePendingDisposers: (xx, gx) => bx(px, xx, gx),
+          reset: Zx => {
+            lx(xx, px, Zx), gx._pbrMeshGeomContexts?.delete(Zx)
           },
-          remove: Yb => {
-            Lb.generations.set(Yb, (Lb.generations.get(Yb) ?? 0) + 1), Lb.chains.delete(Yb), Gb(bb, Lb, Yb), Qb._pbrMeshGeomContexts?.delete(Yb)
+          remove: Zx => {
+            px.generations.set(Zx, (px.generations.get(Zx) ?? 0) + 1), px.chains.delete(Zx), Nx(xx, px, Zx), gx._pbrMeshGeomContexts?.delete(Zx)
           },
-          dropBase: Lb => {
-            const Qb = fb?.get(Lb);
-            Qb && (Qb.sZ.delete(bb), Qb.scenes.delete(bb))
+          dropBase: px => {
+            const gx = fx?.get(px);
+            gx && (gx.UW.delete(xx), gx.scenes.delete(xx))
           },
-          wait: async bb => {
-            const Qb = new Set;
-            for (const Yb of bb) {
-              const bb = Lb.chains.get(Yb);
-              bb && Qb.add(bb)
+          wait: async xx => {
+            const gx = new Set;
+            for (const Zx of xx) {
+              const xx = px.chains.get(Zx);
+              xx && gx.add(xx)
             }
-            await Promise.all(Qb)
+            await Promise.all(gx)
           },
           _e: function() {
-            let bb = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-            if (Lb.error) {
-              const Qb = Lb.error;
-              throw bb && (Lb.error = null), Qb
+            let xx = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+            if (px.error) {
+              const gx = px.error;
+              throw xx && (px.error = null), gx
             }
           },
-          _x: bb => {
-            Lb.error = bb instanceof Error ? bb : new Error("Runtime mesh build failed", {
-              cause: bb
+          _x: xx => {
+            px.error = xx instanceof Error ? xx : new Error("Runtime mesh build failed", {
+              cause: xx
             })
           },
-          _d: () => Lb.lG,
-          exclusive: (bb, Qb) => {
-            const Yb = [];
-            Lb.tail && Yb.push(Lb.tail);
-            const Vb = rb?.get(bb);
-            Vb && Yb.push(Vb);
-            const Hb = Promise.all(Yb).then(Qb),
-              Sb = Hb.then((() => {}), (() => {}));
-            return Lb.tail = Sb, (rb ??= new WeakMap).set(bb, Sb), Sb.then((() => {
-              Lb.tail === Sb && (Lb.tail = null), rb?.get(bb) === Sb && rb.delete(bb)
-            })), Hb
+          _d: () => px.DN,
+          exclusive: (xx, gx) => {
+            const Zx = [];
+            px.tail && Zx.push(px.tail);
+            const Px = Fx?.get(xx);
+            Px && Zx.push(Px);
+            const Ux = Promise.all(Zx).then(gx),
+              bx = Ux.then((() => {}), (() => {}));
+            return px.tail = bx, (Fx ??= new WeakMap).set(xx, bx), bx.then((() => {
+              px.tail === bx && (px.tail = null), Fx?.get(xx) === bx && Fx.delete(xx)
+            })), Ux
           }
         };
-      return bb._runtimeBuilds = mb, (bb._beforeRender ??= []).push((() => {
-        mb._e()
-      })), bb._disposables.push((() => {
-        Lb.lG = !0, Lb.active.clear();
-        for (const Qb of Lb.installedMeshes) Tb(bb, Lb, Qb);
-        for (const Lb of bb._groups.keys()) fb?.get(Lb)?.sZ.delete(bb);
-        bb._runtimeBuilds = void 0, Qb._pbrMeshGeomContexts = void 0
-      })), mb
+      return xx._runtimeBuilds = zx, (xx._beforeRender ??= []).push((() => {
+        zx._e()
+      })), xx._disposables.push((() => {
+        px.DN = !0, px.active.clear();
+        for (const gx of px.installedMeshes) lx(xx, px, gx);
+        for (const px of xx._groups.keys()) fx?.get(px)?.UW.delete(xx);
+        xx._runtimeBuilds = void 0, gx._pbrMeshGeomContexts = void 0
+      })), zx
     }
 
-    function Gb(bb, Lb, Qb) {
-      const Yb = Lb.installed.get(Qb);
-      if (Yb) {
-        for (const Lb of Yb) fb?.get(Lb)?.scenes.get(bb)?.delete(Qb);
-        Lb.installed.delete(Qb), Lb.installedMeshes.delete(Qb)
+    function Nx(xx, px, gx) {
+      const Zx = px.installed.get(gx);
+      if (Zx) {
+        for (const px of Zx) fx?.get(px)?.scenes.get(xx)?.delete(gx);
+        px.installed.delete(gx), px.installedMeshes.delete(gx)
       }
     }
 
-    function Tb(bb, Lb, Qb) {
-      Gb(bb, Lb, Qb)
+    function lx(xx, px, gx) {
+      Nx(xx, px, gx)
     }
 
-    function kb(bb, Lb, Qb, Yb, Vb, Hb) {
-      return !Lb.lG && Lb.generations.get(Yb) === Hb && bb.meshes.includes(Yb) && Yb.material === Vb && Vb._buildGroup === Qb
+    function Ix(xx, px, gx, Zx, Px, Ux) {
+      return !px.DN && px.generations.get(Zx) === Ux && xx.meshes.includes(Zx) && Zx.material === Px && Px._buildGroup === gx
     }
 
-    function ib(bb, Lb, Qb, Vb) {
-      const Hb = bb._meshDisposables.get(Qb);
-      if (Hb && Hb !== Vb) {
-        bb._meshDisposables.delete(Qb);
-        for (const bb of Hb) bb()
+    function cx(xx, px, gx, Px) {
+      const Ux = xx._meshDisposables.get(gx);
+      if (Ux && Ux !== Px) {
+        xx._meshDisposables.delete(gx);
+        for (const xx of Ux) xx()
       }
-      if (Vb)
-        if (bb.meshes.includes(Qb)) bb._meshDisposables.set(Qb, Vb);
-        else if (Lb.lG)
-        for (const Yb of Vb) Yb();
-      else(0, Yb.f)(bb.surface.engine, (() => {
-        for (const bb of Vb) bb()
+      if (Px)
+        if (xx.meshes.includes(gx)) xx._meshDisposables.set(gx, Px);
+        else if (px.DN)
+        for (const Zx of Px) Zx();
+      else(0, Zx.f)(xx.surface.engine, (() => {
+        for (const xx of Px) xx()
       }));
-      Sb(Lb, Qb, Vb)
+      bx(px, gx, Px)
     }
 
-    function ab(bb, Lb) {
-      if (!Lb.lG) return;
-      const Qb = bb._disposables.splice(0);
-      for (const Yb of Qb) Yb()
+    function vx(xx, px) {
+      if (!px.DN) return;
+      const gx = xx._disposables.splice(0);
+      for (const Zx of gx) Zx()
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);

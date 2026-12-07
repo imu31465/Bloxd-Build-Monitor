@@ -1,377 +1,377 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  40172: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => kb,
-      e: () => ab,
-      g: () => Xb,
-      k: () => Nb,
-      n: () => wb,
-      r: () => lb,
-      u: () => ib
+  40193: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Ix,
+      g: () => vx,
+      i: () => wx,
+      l: () => Yx,
+      p: () => ax,
+      r: () => dx,
+      s: () => cx
     });
-    var Yb = Qb(36801),
-      Vb = Qb(3852),
-      Hb = Qb(3861),
-      Sb = Qb(10909),
-      rb = Qb(1804),
-      fb = Qb(39712),
-      mb = Qb(73),
-      Ab = Qb(90),
-      Fb = Qb(1569);
+    var Zx = gx(36926),
+      Px = gx(3903),
+      Ux = gx(3911),
+      bx = gx(11056),
+      Fx = gx(1764),
+      fx = gx(39751),
+      zx = gx(74),
+      kx = gx(92),
+      sx = gx(1526);
 
-    function wb() {
-      var bb;
-      return (0, rb.h)(Vb.h, (0, Vb.x)()), (0, Fb.jsx)(Fb.Fragment, {
-        children: null === (bb = (0, Vb.x)()) || void 0 === bb ? void 0 : bb.content
+    function ax() {
+      var xx;
+      return (0, Fx.h)(Px.i, (0, Px.E)()), (0, sx.jsx)(sx.Fragment, {
+        children: null === (xx = (0, Px.E)()) || void 0 === xx ? void 0 : xx.content
       })
     }
 
-    function Xb(bb) {
-      var Lb;
+    function wx(xx) {
+      var px;
       let {
-        show: Qb
-      } = bb;
-      (0, rb.h)(Vb.h, (0, Vb.x)());
-      const fb = null === (Lb = (0, Vb.x)()) || void 0 === Lb ? void 0 : Lb.menu;
-      return (0, mb.useEffect)((() => {
-        var bb;
-        Qb || (null === fb || void 0 === fb || null === (bb = fb.onClose) || void 0 === bb || bb.call(fb), (0, Hb.p)())
-      }), [Qb, fb]), (0, mb.useEffect)((() => Qb ? (0, Sb.g)(Hb.y, Hb.h) : void 0), [Qb]), (0, Fb.jsx)(Yb.d, {
-        showing: Qb,
+        show: gx
+      } = xx;
+      (0, Fx.h)(Px.i, (0, Px.E)());
+      const fx = null === (px = (0, Px.E)()) || void 0 === px ? void 0 : px.menu;
+      return (0, zx.useEffect)((() => {
+        var xx;
+        gx || (null === fx || void 0 === fx || null === (xx = fx.onClose) || void 0 === xx || xx.call(fx), (0, Ux.o)())
+      }), [gx, fx]), (0, zx.useEffect)((() => gx ? (0, bx.f)(Ux.r, Ux.c) : void 0), [gx]), (0, sx.jsx)(Zx.b, {
+        showing: gx,
         globallyUniqueKey: "clientGameMenu",
-        children: null === fb || void 0 === fb ? void 0 : fb.content
+        children: null === fx || void 0 === fx ? void 0 : fx.content
       })
     }
-    const Gb = new Map;
+    const Nx = new Map;
 
-    function Tb(bb) {
-      let Lb = Gb.get(bb);
-      return Lb || (Lb = new fb.d, Gb.set(bb, Lb)), Lb
+    function lx(xx) {
+      let px = Nx.get(xx);
+      return px || (px = new fx.d, Nx.set(xx, px)), px
     }
 
-    function kb(bb) {
+    function Ix(xx) {
       let {
-        placement: Lb = "bottom"
-      } = bb;
-      const Qb = (0, mb.useRef)(null);
-      return (0, mb.useLayoutEffect)((() => Tb(Lb).claim(Qb.current)), [Lb]), (0, Fb.jsx)("div", {
-        ref: Qb,
-        id: `clientGameHud-${Lb}`,
+        placement: px = "bottom"
+      } = xx;
+      const gx = (0, zx.useRef)(null);
+      return (0, zx.useLayoutEffect)((() => lx(px).claim(gx.current)), [px]), (0, sx.jsx)("div", {
+        ref: gx,
+        id: `clientGameHud-${px}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function ib(bb) {
-      return (0, fb.f)(Tb(bb))
+    function cx(xx) {
+      return (0, fx.g)(lx(xx))
     }
 
-    function ab(bb) {
+    function vx(xx) {
       let {
-        children: Lb,
-        placement: Qb = "bottom"
-      } = bb;
-      const Yb = ib(Qb);
-      return Yb ? (0, Ab.createPortal)(Lb, Yb) : null
+        children: px,
+        placement: gx = "bottom"
+      } = xx;
+      const Zx = cx(gx);
+      return Zx ? (0, kx.createPortal)(px, Zx) : null
     }
-    const lb = new fb.d;
+    const dx = new fx.d;
 
-    function Nb() {
-      const bb = (0, fb.f)(lb);
-      return (0, Fb.jsx)("div", {
+    function Yx() {
+      const xx = (0, fx.g)(dx);
+      return (0, sx.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === bb ? void 0 : {
-          "--top-hud-floor": `${bb}px`
+        style: null === xx ? void 0 : {
+          "--top-hud-floor": `${xx}px`
         },
-        children: (0, Fb.jsx)(kb, {
+        children: (0, sx.jsx)(Ix, {
           placement: "topCentre"
         })
       })
     }
   },
-  6921: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => wb
+  6936: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => ax
     });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(1729),
-      Sb = Qb(1821),
-      rb = Qb(4551),
-      fb = Qb(810),
-      mb = Qb(4515),
-      Ab = Qb(5607),
-      Fb = Qb(1569);
+    var Zx = gx(1352),
+      Px = gx.n(Zx),
+      Ux = gx(1693),
+      bx = gx(1780),
+      Fx = gx(4595),
+      fx = gx(825),
+      zx = gx(4559),
+      kx = gx(5610),
+      sx = gx(1526);
 
-    function wb(bb) {
+    function ax(xx) {
       let {
-        game: Lb
-      } = bb;
-      const Qb = (0, fb.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Yb = (0, mb.g)(Lb, Qb),
-        wb = (0, rb.c)(Yb),
-        Xb = void 0 !== wb.blurhash;
-      return (0, Fb.jsxs)("div", {
+        game: px
+      } = xx;
+      const gx = (0, fx.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Zx = (0, zx.e)(px, gx),
+        ax = (0, Fx.g)(Zx),
+        wx = void 0 !== ax.blurhash;
+      return (0, sx.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [wb.isLoading && !Xb && (0, Fb.jsx)(Sb.c, {
+        children: [ax.isLoading && !wx && (0, sx.jsx)(bx.e, {
           loaderType: "Secondary"
-        }), !wb.failed && (null !== wb.src || Xb) && (0, Fb.jsx)("div", {
-          className: Vb()("SchematicImage", Ab.e, {
-            SchematicImageFadeIn: wb.fadeIn && !Xb
+        }), !ax.failed && (null !== ax.src || wx) && (0, sx.jsx)("div", {
+          className: Px()("SchematicImage", kx.j, {
+            SchematicImageFadeIn: ax.fadeIn && !wx
           }),
-          style: (0, Ab.d)(wb),
-          children: (0, Fb.jsx)(Ab.b, {
-            image: wb
+          style: (0, kx.f)(ax),
+          children: (0, sx.jsx)(kx.e, {
+            image: ax
           })
-        }), wb.failed && (0, Fb.jsx)("div", {
+        }), ax.failed && (0, sx.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Fb.jsx)(Hb.b, {
+          children: (0, sx.jsx)(Ux.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6928: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => rb
+  6938: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => Fx
     });
-    var Yb = Qb(73),
-      Vb = Qb(1385),
-      Hb = Qb.n(Vb),
-      Sb = Qb(1569);
+    var Zx = gx(74),
+      Px = gx(1352),
+      Ux = gx.n(Px),
+      bx = gx(1526);
 
-    function rb(bb) {
+    function Fx(xx) {
       let {
-        columns: Lb,
-        rows: Qb,
-        getRowKey: Vb,
-        renderRow: rb,
-        className: fb
-      } = bb;
-      return (0, Sb.jsxs)("table", {
-        className: Hb()("Table", fb),
-        children: [(0, Sb.jsx)("thead", {
-          children: (0, Sb.jsx)("tr", {
-            children: Lb.map((bb => (0, Sb.jsx)("th", {
-              children: bb.header
-            }, bb.key)))
+        columns: px,
+        rows: gx,
+        getRowKey: Px,
+        renderRow: Fx,
+        className: fx
+      } = xx;
+      return (0, bx.jsxs)("table", {
+        className: Ux()("Table", fx),
+        children: [(0, bx.jsx)("thead", {
+          children: (0, bx.jsx)("tr", {
+            children: px.map((xx => (0, bx.jsx)("th", {
+              children: xx.header
+            }, xx.key)))
           })
-        }), (0, Sb.jsx)("tbody", {
-          children: Qb.map(((bb, Lb) => (0, Sb.jsx)(Yb.Fragment, {
-            children: rb(bb, Lb)
-          }, Vb(bb))))
+        }), (0, bx.jsx)("tbody", {
+          children: gx.map(((xx, px) => (0, bx.jsx)(Zx.Fragment, {
+            children: Fx(xx, px)
+          }, Px(xx))))
         })]
       })
     }
   },
-  40241: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Sb
+  40257: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => bx
     });
-    var Yb = Qb(10920),
-      Vb = Qb(2476),
-      Hb = Qb(1804);
+    var Zx = gx(11072),
+      Px = gx(2473),
+      Ux = gx(1764);
 
-    function Sb(bb) {
-      (0, Vb.c)("shotDamageToShow", bb);
-      const Lb = (0, Yb.h)(bb);
-      (0, Hb.d)("yourAttackHit", Lb), (0, Hb.d)("localGunHitmarker", bb), (0, Hb.d)("damagedByOtherPlayer", Lb)
+    function bx(xx) {
+      (0, Px.e)("shotDamageToShow", xx);
+      const px = (0, Zx.h)(xx);
+      (0, Ux.g)("yourAttackHit", px), (0, Ux.g)("localGunHitmarker", xx), (0, Ux.g)("damagedByOtherPlayer", px)
     }
   },
-  40198: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      g: () => Vb,
-      h: () => Hb
+  40219: (xx, px, gx) => {
+    gx.d(px, {
+      c: () => bx,
+      d: () => Px,
+      e: () => Ux
     });
-    var Yb = Qb(73);
+    var Zx = gx(74);
 
-    function Vb(bb) {
-      return rb(bb, fb)
+    function Px(xx) {
+      return Fx(xx, fx)
     }
 
-    function Hb(bb) {
-      return rb(bb, mb)
+    function Ux(xx) {
+      return Fx(xx, zx)
     }
 
-    function Sb(bb) {
-      return `${Math.floor(bb/60)}:${String(bb%60).padStart(2,"0")}`
+    function bx(xx) {
+      return `${Math.floor(xx/60)}:${String(xx%60).padStart(2,"0")}`
     }
 
-    function rb(bb, Lb) {
-      const [, Qb] = (0, Yb.useState)(null);
-      return (0, Yb.useEffect)((() => {
-        if (0 === bb) return;
-        const Yb = window.setInterval((() => {
-          const Yb = Lb(bb);
-          Qb((Lb => (null === Lb || void 0 === Lb ? void 0 : Lb.endsAt) === bb && Lb.value === Yb ? Lb : {
-            endsAt: bb,
-            value: Yb
+    function Fx(xx, px) {
+      const [, gx] = (0, Zx.useState)(null);
+      return (0, Zx.useEffect)((() => {
+        if (0 === xx) return;
+        const Zx = window.setInterval((() => {
+          const Zx = px(xx);
+          gx((px => (null === px || void 0 === px ? void 0 : px.endsAt) === xx && px.value === Zx ? px : {
+            endsAt: xx,
+            value: Zx
           }))
         }), 250);
         return () => {
-          window.clearInterval(Yb)
+          window.clearInterval(Zx)
         }
-      }), [bb, Lb]), Lb(bb)
+      }), [xx, px]), px(xx)
     }
 
-    function fb(bb) {
-      return (bb - performance.now()) / 1e3
+    function fx(xx) {
+      return (xx - performance.now()) / 1e3
     }
 
-    function mb(bb) {
-      return Math.max(0, Math.ceil(fb(bb)))
+    function zx(xx) {
+      return Math.max(0, Math.ceil(fx(xx)))
     }
   },
-  40174: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => fb
+  40201: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => fx
     });
-    var Yb = Qb(125),
-      Vb = Qb(23),
-      Hb = Qb(2476),
-      Sb = Qb(1664),
-      rb = Qb(1889);
+    var Zx = gx(133),
+      Px = gx(24),
+      Ux = gx(2473),
+      bx = gx(1620),
+      Fx = gx(1844);
 
-    function fb() {
-      const bb = (0, rb.useNavigatePreserveSearch)(),
+    function fx() {
+      const xx = (0, Fx.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: Lb,
-          review: Qb
-        } = (0, Hb.g)("connectedGame");
+          gameNameWithVariation: px,
+          review: gx
+        } = (0, Ux.g)("connectedGame");
       return () => {
-        Qb ? (0, rb.navigateToHomePage)() : (0, Sb.db)((() => {
-          (0, Vb.i)("inGameReplay"), bb((0, Yb.b)(Lb))
+        gx ? (0, Fx.navigateToHomePage)() : (0, bx.T)((() => {
+          (0, Px.l)("inGameReplay"), xx((0, Zx.b)(px))
         }), "video_start")
       }
     }
   },
-  10909: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb,
-      g: () => Vb
+  11056: (xx, px, gx) => {
+    gx.d(px, {
+      b: () => Ux,
+      f: () => Px
     });
-    let Yb = null;
-    const Vb = function(bb) {
-        const Lb = {
-          cycle: bb,
+    let Zx = null;
+    const Px = function(xx) {
+        const px = {
+          cycle: xx,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Yb = Lb, () => {
-          Yb === Lb && (Yb = null)
+        return Zx = px, () => {
+          Zx === px && (Zx = null)
         }
       },
-      Hb = () => {
-        var bb;
-        return null !== (bb = Yb) && void 0 !== bb && bb.canCycle() ? Yb.cycle : null
+      Ux = () => {
+        var xx;
+        return null !== (xx = Zx) && void 0 !== xx && xx.canCycle() ? Zx.cycle : null
       }
   },
-  39984: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Ab,
-      f: () => Hb,
-      h: () => wb,
-      i: () => rb,
-      k: () => fb,
-      o: () => Xb,
-      p: () => mb
+  4e4: (xx, px, gx) => {
+    gx.d(px, {
+      e: () => kx,
+      h: () => Ux,
+      j: () => ax,
+      k: () => Fx,
+      m: () => fx,
+      n: () => wx,
+      o: () => zx
     });
-    var Yb = Qb(30),
-      Vb = Qb(1676);
-    const Hb = "clientGameKillfeedChanged";
-    let Sb = null;
+    var Zx = gx(32),
+      Px = gx(1626);
+    const Ux = "clientGameKillfeedChanged";
+    let bx = null;
 
-    function rb() {
-      return (0, Vb.f)() ? null : Sb
+    function Fx() {
+      return (0, Px.d)() ? null : bx
     }
 
-    function fb() {
-      Yb.i.YF(Hb)
+    function fx() {
+      Zx.m.Ak(Ux)
     }
 
-    function mb(bb) {
-      return Sb = bb, fb(), () => {
-        Sb === bb && (Sb = null, fb())
+    function zx(xx) {
+      return bx = xx, fx(), () => {
+        bx === xx && (bx = null, fx())
       }
     }
-    const Ab = "clientGameHeldItemLabelChanged";
-    let Fb = null;
+    const kx = "clientGameHeldItemLabelChanged";
+    let sx = null;
 
-    function wb() {
-      return (0, Vb.f)() ? null : Fb
+    function ax() {
+      return (0, Px.d)() ? null : sx
     }
 
-    function Xb(bb) {
-      return Fb = bb, Yb.i.YF(Ab), () => {
-        Fb === bb && (Fb = null, Yb.i.YF(Ab))
+    function wx(xx) {
+      return sx = xx, Zx.m.Ak(kx), () => {
+        sx === xx && (sx = null, Zx.m.Ak(kx))
       }
     }
   },
-  39712: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      f: () => Hb
+  39751: (xx, px, gx) => {
+    gx.d(px, {
+      d: () => Px,
+      g: () => Ux
     });
-    var Yb = Qb(73);
-    class Vb {
+    var Zx = gx(74);
+    class Px {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(bb) {
-        if (bb !== this.value) {
-          this.value = bb;
-          for (const bb of this.listeners) bb()
+      set(xx) {
+        if (xx !== this.value) {
+          this.value = xx;
+          for (const xx of this.listeners) xx()
         }
       }
-      claim(bb) {
-        return this.set(bb), () => {
-          this.value === bb && this.set(null)
+      claim(xx) {
+        return this.set(xx), () => {
+          this.value === xx && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
     }
 
-    function Hb(bb) {
-      const [Lb, Qb] = (0, Yb.useState)((() => bb.get()));
-      return (0, Yb.useEffect)((() => (Qb(bb.get()), bb.subscribe((() => {
-        Qb(bb.get())
-      })))), [bb]), Lb
+    function Ux(xx) {
+      const [px, gx] = (0, Zx.useState)((() => xx.get()));
+      return (0, Zx.useEffect)((() => (gx(xx.get()), xx.subscribe((() => {
+        gx(xx.get())
+      })))), [xx]), px
     }
   },
-  40465: (bb, Lb, Qb) => {
-    function Yb(bb) {
-      return bb.includes("Leaf Bed")
+  40496: (xx, px, gx) => {
+    function Zx(xx) {
+      return xx.includes("Leaf Bed")
     }
 
-    function Vb(bb) {
-      return / Bed(?: Head)?(?:\||$)/.test(bb) && !Yb(bb)
+    function Px(xx) {
+      return / Bed(?: Head)?(?:\||$)/.test(xx) && !Zx(xx)
     }
 
-    function Hb(bb) {
-      return bb.includes(" Strongbed")
+    function Ux(xx) {
+      return xx.includes(" Strongbed")
     }
 
-    function Sb(bb) {
-      return Yb(bb) || Vb(bb) || Hb(bb)
+    function bx(xx) {
+      return Zx(xx) || Px(xx) || Ux(xx)
     }
-    Qb.d(Lb, {
-      c: () => Sb,
-      e: () => Yb,
-      i: () => Hb,
-      l: () => Vb
+    gx.d(px, {
+      c: () => bx,
+      g: () => Zx,
+      j: () => Ux,
+      m: () => Px
     })
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const xx in modules) Object.freeze(modules[xx]);
