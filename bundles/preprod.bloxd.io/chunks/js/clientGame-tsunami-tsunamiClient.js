@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  42773: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => iF
+  43448: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      default: () => rb
     });
-    var KF = IF(36521);
-    const sF = 1e3 / 3;
+    var Yb = Qb(36869);
+    const Vb = 1e3 / 3;
 
-    function AF(FF, cF, IF) {
-      if ("parenthetical-seconds" === cF) return ` (${FF}s)`;
-      const KF = `${Math.floor(FF/60)}:${(FF%60).toString().padStart(2,"0")}`;
-      return IF ? `${IF}${KF}` : KF
+    function Hb(bb, Lb, Qb) {
+      if ("parenthetical-seconds" === Lb) return ` (${bb}s)`;
+      const Yb = `${Math.floor(bb/60)}:${(bb%60).toString().padStart(2,"0")}`;
+      return Qb ? `${Qb}${Yb}` : Yb
     }
 
-    function uF(FF, cF, IF, sF, AF) {
-      var uF;
-      const iF = {
-        ...sF.baseNametag
+    function Sb(bb, Lb, Qb, Vb, Hb) {
+      var Sb;
+      const rb = {
+        ...Vb.baseNametag
       };
-      iF.content = [...null !== (uF = sF.baseNametag.content) && void 0 !== uF ? uF : [], {
+      rb.content = [...null !== (Sb = Vb.baseNametag.content) && void 0 !== Sb ? Sb : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,KF.d)(AF)}`
-      }], FF.setOtherEntitySetting(cF, IF, "nameTagInfo", iF)
+        str: `: ${(0,Yb.e)(Hb)}`
+      }], bb.setOtherEntitySetting(Lb, Qb, "nameTagInfo", rb)
     }
-    const iF = function(FF, cF, IF, KF) {
-      let iF, {
-        localPlayerId: bF
-      } = KF;
-      const oF = new Map,
-        rF = new Map;
-      let GF = 0,
-        kF = 0;
+    const rb = function(bb, Lb, Qb, Yb) {
+      let rb, {
+        localPlayerId: fb
+      } = Yb;
+      const mb = new Map,
+        Ab = new Map;
+      let Fb = 0,
+        wb = 0;
       return {
-        onCreate: FF => {
-          iF = FF
+        onCreate: bb => {
+          rb = bb
         },
-        mG: FF => {
-          const cF = Date.now();
-          for (const [KF, sF] of oF) {
-            const FF = Math.floor((cF - sF.startTime) / 1e3),
-              uF = Math.max(0, sF.remainingSeconds - FF);
-            if (uF === sF.lastRenderedSecond) continue;
-            sF.lastRenderedSecond = uF;
-            const rF = {
-                str: AF(uF, sF.format, sF.prefix),
-                style: sF.style
+        pF: bb => {
+          const Lb = Date.now();
+          for (const [Yb, Vb] of mb) {
+            const bb = Math.floor((Lb - Vb.startTime) / 1e3),
+              Sb = Math.max(0, Vb.remainingSeconds - bb);
+            if (Sb === Vb.lastRenderedSecond) continue;
+            Vb.lastRenderedSecond = Sb;
+            const Ab = {
+                str: Hb(Sb, Vb.format, Vb.prefix),
+                style: Vb.style
               },
-              GF = {
-                ...sF.baseNametag
+              Fb = {
+                ...Vb.baseNametag
               };
-            var IF;
-            if ("content" === sF.location) GF.content = [...null !== (IF = sF.baseNametag.content) && void 0 !== IF ? IF : [], rF];
-            else GF.subtitle = [rF];
-            iF.setOtherEntitySetting(bF, KF, "nameTagInfo", GF), uF <= 0 && oF.delete(KF)
+            var Qb;
+            if ("content" === Vb.location) Fb.content = [...null !== (Qb = Vb.baseNametag.content) && void 0 !== Qb ? Qb : [], Ab];
+            else Fb.subtitle = [Ab];
+            rb.setOtherEntitySetting(fb, Yb, "nameTagInfo", Fb), Sb <= 0 && mb.delete(Yb)
           }
-          if (rF.size > 0 && cF - GF >= sF) {
-            GF = cF, kF = (kF + 1) % 3;
-            let FF = 0;
-            for (const [IF, KF] of rF) {
-              if (FF++ % 3 !== kF) continue;
-              const sF = Math.floor((cF - KF.startTime) / 1e3);
-              if (sF === KF.lastRenderedSecond) continue;
-              KF.lastRenderedSecond = sF;
-              const AF = KF.accumulatedIncome + KF.incomePerSecond * BigInt(sF);
-              uF(iF, bF, IF, KF, AF)
+          if (Ab.size > 0 && Lb - Fb >= Vb) {
+            Fb = Lb, wb = (wb + 1) % 3;
+            let bb = 0;
+            for (const [Qb, Yb] of Ab) {
+              if (bb++ % 3 !== wb) continue;
+              const Vb = Math.floor((Lb - Yb.startTime) / 1e3);
+              if (Vb === Yb.lastRenderedSecond) continue;
+              Yb.lastRenderedSecond = Vb;
+              const Hb = Yb.accumulatedIncome + Yb.incomePerSecond * BigInt(Vb);
+              Sb(rb, fb, Qb, Yb, Hb)
             }
           }
         },
-        onReceivedMessageFromServer: (FF, cF) => {
-          if ("startCountdown" === FF) oF.set(cF.eId, {
-            baseNametag: cF.baseNametag,
-            remainingSeconds: cF.remainingSeconds,
+        onReceivedMessageFromServer: (bb, Lb) => {
+          if ("startCountdown" === bb) mb.set(Lb.eId, {
+            baseNametag: Lb.baseNametag,
+            remainingSeconds: Lb.remainingSeconds,
             startTime: Date.now(),
-            format: cF.format,
-            location: cF.location,
-            prefix: cF.prefix,
-            style: cF.style,
+            format: Lb.format,
+            location: Lb.location,
+            prefix: Lb.prefix,
+            style: Lb.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === FF) oF.delete(cF.eId);
-          else if ("startIncomeTicking" === FF) {
-            const FF = {
-              baseNametag: cF.baseNametag,
-              accumulatedIncome: BigInt(cF.accumulatedIncome),
-              incomePerSecond: BigInt(cF.incomePerSecond),
+          else if ("stopCountdown" === bb) mb.delete(Lb.eId);
+          else if ("startIncomeTicking" === bb) {
+            const bb = {
+              baseNametag: Lb.baseNametag,
+              accumulatedIncome: BigInt(Lb.accumulatedIncome),
+              incomePerSecond: BigInt(Lb.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            rF.set(cF.eId, FF), uF(iF, bF, cF.eId, FF, FF.accumulatedIncome)
-          } else "stopIncomeTicking" === FF && rF.delete(cF.eId) && iF.setOtherEntitySetting(bF, cF.eId, "nameTagInfo", {
+            Ab.set(Lb.eId, bb), Sb(rb, fb, Lb.eId, bb, bb.accumulatedIncome)
+          } else "stopIncomeTicking" === bb && Ab.delete(Lb.eId) && rb.setOtherEntitySetting(fb, Lb.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (FF, cF, IF, KF, sF, AF) => {
-          if (AF && "Mesh" === iF.getEntityType(AF)) {
-            const cF = iF.getEntityName(AF);
-            "Upgrades" === cF ? iF.openShop(FF, !1, "Upgrades") : "Items" === cF ? iF.openShop(FF, !1, "Items") : "Prestige" === cF ? iF.openShop(FF, !1, "Prestige") : "Collections" === cF ? iF.openShop(FF, !1, "Collections") : "Base Skins" === cF ? iF.openShop(FF, !1, "Base Skins") : "Gauntlet" === cF ? iF.openShop(FF, !1, "Gauntlet") : "Diamond Shop" === cF && iF.openShop(FF, !1, "Diamond Shop")
+        onPlayerAltAction: (bb, Lb, Qb, Yb, Vb, Hb) => {
+          if (Hb && "Mesh" === rb.getEntityType(Hb)) {
+            const Lb = rb.getEntityName(Hb);
+            "Upgrades" === Lb ? rb.openShop(bb, !1, "Upgrades") : "Items" === Lb ? rb.openShop(bb, !1, "Items") : "Prestige" === Lb ? rb.openShop(bb, !1, "Prestige") : "Collections" === Lb ? rb.openShop(bb, !1, "Collections") : "Base Skins" === Lb ? rb.openShop(bb, !1, "Base Skins") : "Gauntlet" === Lb ? rb.openShop(bb, !1, "Gauntlet") : "Diamond Shop" === Lb && rb.openShop(bb, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  36521: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => sF,
-      e: () => uF
+  36869: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb,
+      i: () => Sb
     });
-    const KF = [{
+    const Yb = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function sF(FF) {
-      let cF, IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof FF) {
-        if (!Number.isFinite(FF)) return "0";
-        if (Math.abs(FF) < 100) {
-          const cF = FF < 0 ? "-" : "",
-            IF = Math.abs(FF);
-          return IF >= 10 ? `${cF}${IF.toFixed(1).replace(/\.0$/,"")}` : `${cF}${IF.toFixed(2).replace(/\.?0+$/,"")}`
+    function Vb(bb) {
+      let Lb, Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof bb) {
+        if (!Number.isFinite(bb)) return "0";
+        if (Math.abs(bb) < 100) {
+          const Lb = bb < 0 ? "-" : "",
+            Qb = Math.abs(bb);
+          return Qb >= 10 ? `${Lb}${Qb.toFixed(1).replace(/\.0$/,"")}` : `${Lb}${Qb.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        cF = BigInt(Math.floor(FF))
-      } else cF = FF;
-      const sF = cF < 0n ? -cF : cF,
-        AF = cF < 0n ? "-" : "",
-        uF = sF.toString();
-      if (uF.length <= IF) return `${AF}${uF}`;
-      const iF = 3 * Math.floor((uF.length - 1) / 3);
-      if (iF < 3) return `${AF}${uF}`;
-      if (iF > 3 * KF.length) {
-        const FF = uF[0],
-          cF = uF.slice(1, 3).replace(/0+$/, "");
-        return `${AF}${cF?`${FF}.${cF}`:FF}e${uF.length-1}`
+        Lb = BigInt(Math.floor(bb))
+      } else Lb = bb;
+      const Vb = Lb < 0n ? -Lb : Lb,
+        Hb = Lb < 0n ? "-" : "",
+        Sb = Vb.toString();
+      if (Sb.length <= Qb) return `${Hb}${Sb}`;
+      const rb = 3 * Math.floor((Sb.length - 1) / 3);
+      if (rb < 3) return `${Hb}${Sb}`;
+      if (rb > 3 * Yb.length) {
+        const bb = Sb[0],
+          Lb = Sb.slice(1, 3).replace(/0+$/, "");
+        return `${Hb}${Lb?`${bb}.${Lb}`:bb}e${Sb.length-1}`
       }
       const {
-        threshold: bF,
-        suffix: oF
-      } = KF[KF.length - iF / 3], rF = sF / bF, GF = Number(1000n * (sF % bF) / bF), kF = Number(rF) + GF / 1e3;
-      let QF;
-      return QF = kF >= 100 ? Math.floor(kF).toString() : kF >= 10 ? kF.toFixed(1).replace(/\.0$/, "") : kF.toFixed(2).replace(/\.?0+$/, ""), `${AF}${QF}${oF}`
+        threshold: fb,
+        suffix: mb
+      } = Yb[Yb.length - rb / 3], Ab = Vb / fb, Fb = Number(1000n * (Vb % fb) / fb), wb = Number(Ab) + Fb / 1e3;
+      let Xb;
+      return Xb = wb >= 100 ? Math.floor(wb).toString() : wb >= 10 ? wb.toFixed(1).replace(/\.0$/, "") : wb.toFixed(2).replace(/\.?0+$/, ""), `${Hb}${Xb}${mb}`
     }
-    const AF = KF.map((FF => {
+    const Hb = Yb.map((bb => {
       let {
-        threshold: cF,
-        suffix: IF
-      } = FF;
+        threshold: Lb,
+        suffix: Qb
+      } = bb;
       return {
-        threshold: Number(cF),
-        suffix: IF
+        threshold: Number(Lb),
+        suffix: Qb
       }
-    })).filter((FF => {
+    })).filter((bb => {
       let {
-        threshold: cF
-      } = FF;
-      return Number.isFinite(cF)
+        threshold: Lb
+      } = bb;
+      return Number.isFinite(Lb)
     }));
 
-    function uF(FF) {
-      const cF = Math.abs(FF),
-        IF = FF < 0 ? "-" : "";
+    function Sb(bb) {
+      const Lb = Math.abs(bb),
+        Qb = bb < 0 ? "-" : "";
       for (const {
-          threshold: KF,
-          suffix: sF
+          threshold: Yb,
+          suffix: Vb
         }
-        of AF)
-        if (cF >= KF) {
-          const FF = cF / KF;
-          if (FF >= 1e3) return `${IF}${cF.toExponential(2).replace("e+","e")}`;
-          let AF;
-          return AF = FF >= 100 ? Math.floor(FF).toString() : FF >= 10 ? FF.toFixed(1).replace(/\.0$/, "") : FF.toFixed(2).replace(/\.?0+$/, ""), `${IF}${AF}${sF}`
-        } return `${IF}${cF}`
+        of Hb)
+        if (Lb >= Yb) {
+          const bb = Lb / Yb;
+          if (bb >= 1e3) return `${Qb}${Lb.toExponential(2).replace("e+","e")}`;
+          let Hb;
+          return Hb = bb >= 100 ? Math.floor(bb).toString() : bb >= 10 ? bb.toFixed(1).replace(/\.0$/, "") : bb.toFixed(2).replace(/\.?0+$/, ""), `${Qb}${Hb}${Vb}`
+        } return `${Qb}${Lb}`
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,522 +1,273 @@
 export const id = 306;
-export const ids = [306];
+export const ids = [305, 306];
 export const modules = {
-  44282: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => AF,
-      c: () => uF
+  68029: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      RegisterShaderMaterial: () => Yb.e,
+      ShaderMaterial: () => Yb.n,
+      ShaderMaterialCreateFromSnippetAsync: () => Yb.f,
+      ShaderMaterialParse: () => Yb.k,
+      ShaderMaterialParseFromFileAsync: () => Yb.h,
+      ShaderMaterialParseFromSnippetAsync: () => Yb.j
     });
-    var KF = IF(2313);
-    let sF = !1;
-
-    function AF() {
-      sF = !0
-    }
-
-    function uF() {
-      sF && (sF = !1, (0, KF.b)())
-    }
+    var Yb = Qb(44663);
+    (0, Yb.e)()
   },
-  44278: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      h: () => AF,
-      l: () => iF
+  41345: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Vb
     });
-    var KF = IF(44027),
-      sF = IF(39086);
-
-    function AF(FF) {
-      if (FF.queries.drawCensus() < KF.Eb.BYTES) return null;
-      const cF = FF.memoryData(FF.scratch(), KF.Eb.BYTES, 4, "the draw census");
-      return null === cF ? null : {
-        terrainOpaque: KF.Eb.terrainOpaque(cF, 0),
-        terrainTransparent: KF.Eb.terrainTransparent(cF, 0),
-        terrainPack: KF.Eb.terrainPack(cF, 0),
-        earthSky: KF.Eb.earthSky(cF, 0),
-        skyMeshes: KF.Eb.skyMeshes(cF, 0),
-        regular: KF.Eb.regular(cF, 0),
-        thin: KF.Eb.thin(cF, 0),
-        line: KF.Eb.line(cF, 0),
-        text: KF.Eb.text(cF, 0),
-        particles: KF.Eb.particles(cF, 0),
-        terrainParts: KF.Eb.terrainParts(cF, 0),
-        terrainCompiling: KF.Eb.terrainCompiling(cF, 0),
-        ringCopiesMax: KF.Eb.ringCopiesMax(cF, 0),
-        ringBusyWrites: KF.Eb.ringBusyWrites(cF, 0),
-        glCalls: KF.Eb.glCalls(cF, 0),
-        glDraws: KF.Eb.glDraws(cF, 0),
-        glBufferBinds: KF.Eb.glBufferBinds(cF, 0),
-        glRangeBinds: KF.Eb.glRangeBinds(cF, 0),
-        glAttributes: KF.Eb.glAttributes(cF, 0),
-        glUniforms: KF.Eb.glUniforms(cF, 0),
-        glBufferWrites: KF.Eb.glBufferWrites(cF, 0),
-        glBufferBytes: KF.Eb.glBufferBytes(cF, 0),
-        glTextureUploads: KF.Eb.glTextureUploads(cF, 0),
-        glTextureBytes: KF.Eb.glTextureBytes(cF, 0),
-        glPrograms: KF.Eb.glPrograms(cF, 0),
-        glTextureBinds: KF.Eb.glTextureBinds(cF, 0)
+    var Yb = Qb(41349);
+    class Vb {
+      static GetPlanes(bb) {
+        const Lb = [];
+        for (let Qb = 0; Qb < 6; Qb++) Lb.push(new Yb.e(0, 0, 0, 0));
+        return Vb.GetPlanesToRef(bb, Lb), Lb
+      }
+      static GetNearPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] + Qb[2], Lb.normal.y = Qb[7] + Qb[6], Lb.normal.z = Qb[11] + Qb[10], Lb.d = Qb[15] + Qb[14], Lb.normalize()
+      }
+      static GetFarPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] - Qb[2], Lb.normal.y = Qb[7] - Qb[6], Lb.normal.z = Qb[11] - Qb[10], Lb.d = Qb[15] - Qb[14], Lb.normalize()
+      }
+      static GetLeftPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] + Qb[0], Lb.normal.y = Qb[7] + Qb[4], Lb.normal.z = Qb[11] + Qb[8], Lb.d = Qb[15] + Qb[12], Lb.normalize()
+      }
+      static GetRightPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] - Qb[0], Lb.normal.y = Qb[7] - Qb[4], Lb.normal.z = Qb[11] - Qb[8], Lb.d = Qb[15] - Qb[12], Lb.normalize()
+      }
+      static GetTopPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] - Qb[1], Lb.normal.y = Qb[7] - Qb[5], Lb.normal.z = Qb[11] - Qb[9], Lb.d = Qb[15] - Qb[13], Lb.normalize()
+      }
+      static GetBottomPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] + Qb[1], Lb.normal.y = Qb[7] + Qb[5], Lb.normal.z = Qb[11] + Qb[9], Lb.d = Qb[15] + Qb[13], Lb.normalize()
+      }
+      static GetPlanesToRef(bb, Lb) {
+        Vb.GetNearPlaneToRef(bb, Lb[0]), Vb.GetFarPlaneToRef(bb, Lb[1]), Vb.GetLeftPlaneToRef(bb, Lb[2]), Vb.GetRightPlaneToRef(bb, Lb[3]), Vb.GetTopPlaneToRef(bb, Lb[4]), Vb.GetBottomPlaneToRef(bb, Lb[5])
+      }
+      static IsPointInFrustum(bb, Lb) {
+        for (let Qb = 0; Qb < 6; Qb++)
+          if (Lb[Qb].dotCoordinate(bb) < 0) return !1;
+        return !0
       }
     }
-
-    function uF(FF) {
-      const {
-        terrainOpaque: cF,
-        terrainTransparent: IF,
-        earthSky: KF,
-        skyMeshes: sF,
-        regular: AF,
-        thin: uF,
-        line: iF,
-        text: bF,
-        particles: oF
-      } = FF;
-      return cF + IF + KF + sF + AF + uF + iF + bF + oF
+  },
+  41349: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb
+    });
+    var Yb = Qb(40628);
+    class Vb {
+      constructor(bb, Lb, Qb, Vb) {
+        this.normal = new Yb.l(bb, Lb, Qb), this.d = Vb
+      }
+      hrb() {
+        return [this.normal.x, this.normal.y, this.normal.z, this.d]
+      }
+      clone() {
+        return new Vb(this.normal.x, this.normal.y, this.normal.z, this.d)
+      }
+      getClassName() {
+        return "Plane"
+      }
+      getHashCode() {
+        let bb = this.normal.getHashCode();
+        return bb = 397 * bb ^ this.d, bb
+      }
+      normalize() {
+        const bb = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let Lb = 0;
+        return 0 !== bb && (Lb = 1 / bb), this.normal.x *= Lb, this.normal.y *= Lb, this.normal.z *= Lb, this.d *= Lb, this
+      }
+      transform(bb) {
+        const Lb = Vb._TmpMatrix;
+        bb.invertToRef(Lb);
+        const Qb = Lb.m,
+          Yb = this.normal.x,
+          Hb = this.normal.y,
+          Sb = this.normal.z,
+          rb = this.d,
+          fb = Yb * Qb[0] + Hb * Qb[1] + Sb * Qb[2] + rb * Qb[3],
+          mb = Yb * Qb[4] + Hb * Qb[5] + Sb * Qb[6] + rb * Qb[7],
+          Ab = Yb * Qb[8] + Hb * Qb[9] + Sb * Qb[10] + rb * Qb[11],
+          Fb = Yb * Qb[12] + Hb * Qb[13] + Sb * Qb[14] + rb * Qb[15];
+        return new Vb(fb, mb, Ab, Fb)
+      }
+      dotCoordinate(bb) {
+        return this.normal.x * bb.x + this.normal.y * bb.y + this.normal.z * bb.z + this.d
+      }
+      copyFromPoints(bb, Lb, Qb) {
+        const Yb = Lb.x - bb.x,
+          Vb = Lb.y - bb.y,
+          Hb = Lb.z - bb.z,
+          Sb = Qb.x - bb.x,
+          rb = Qb.y - bb.y,
+          fb = Qb.z - bb.z,
+          mb = Vb * fb - Hb * rb,
+          Ab = Hb * Sb - Yb * fb,
+          Fb = Yb * rb - Vb * Sb,
+          wb = Math.sqrt(mb * mb + Ab * Ab + Fb * Fb);
+        let Xb;
+        return Xb = 0 !== wb ? 1 / wb : 0, this.normal.x = mb * Xb, this.normal.y = Ab * Xb, this.normal.z = Fb * Xb, this.d = -(this.normal.x * bb.x + this.normal.y * bb.y + this.normal.z * bb.z), this
+      }
+      isFrontFacingTo(bb, Lb) {
+        return Yb.l.Dot(this.normal, bb) <= Lb
+      }
+      signedDistanceTo(bb) {
+        return Yb.l.Dot(bb, this.normal) + this.d
+      }
+      static FromArray(bb) {
+        return new Vb(bb[0], bb[1], bb[2], bb[3])
+      }
+      static FromPoints(bb, Lb, Qb) {
+        const Yb = new Vb(0, 0, 0, 0);
+        return Yb.copyFromPoints(bb, Lb, Qb), Yb
+      }
+      static FromPositionAndNormal(bb, Lb) {
+        const Qb = new Vb(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(bb, Lb, Qb)
+      }
+      static FromPositionAndNormalToRef(bb, Lb, Qb) {
+        return Qb.normal.qD(Lb), Qb.normal.normalize(), Qb.d = -bb.dot(Qb.normal), Qb
+      }
+      static SignedDistanceToPlaneFromPositionAndNormal(bb, Lb, Qb) {
+        const Vb = -(Lb.x * bb.x + Lb.y * bb.y + Lb.z * bb.z);
+        return Yb.l.Dot(Qb, Lb) + Vb
+      }
     }
-
-    function iF() {
-      const FF = (0, sF.k)();
-      return !0 === (null === FF || void 0 === FF ? void 0 : FF.isCoreRunning) ? function(FF) {
-        const cF = AF(FF);
-        if (null === cF) return [];
-        const {
-          terrainOpaque: IF,
-          terrainTransparent: KF,
-          terrainPack: sF,
-          earthSky: iF,
-          skyMeshes: bF,
-          regular: oF,
-          thin: rF,
-          line: GF,
-          text: kF,
-          particles: QF
-        } = cF;
-        return [{
-          label: "Drawn",
-          value: `${uF(cF)}`
-        }, {
-          label: "Terrain",
-          value: `${IF} opaque / ${KF} transparent (${sF} shader pack)`
-        }, {
-          label: "Meshes / Thin bases",
-          value: `${oF} / ${rF}`
-        }, {
-          label: "Text / Lines",
-          value: `${kF} / ${GF}`
-        }, {
-          label: "Sky / Particles",
-          value: `${iF+bF} / ${QF}`
-        }]
-      }(FF.api) : []
+    Vb._TmpMatrix = Yb.c.Identity()
+  },
+  42357: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb
+    });
+    var Yb = Qb(42366);
+    const Vb = (bb, Lb, Qb) => bb ? bb.getClassName && "Mesh" === bb.getClassName() ? null : !bb.getClassName || "SubMesh" !== bb.getClassName() && "PhysicsBody" !== bb.getClassName() ? bb.clone ? bb.clone() : Array.isArray(bb) ? bb.slice() : Qb && "object" === typeof bb ? {
+      ...bb
+    } : null : bb.clone(Lb) : null;
+    class Hb {
+      static DeepCopy(bb, Lb, Qb, Hb) {
+        let Sb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const rb = function(bb) {
+          const Lb = [];
+          do {
+            const Qb = Object.getOwnPropertyNames(bb);
+            for (const bb of Qb) - 1 === Lb.indexOf(bb) && Lb.push(bb)
+          } while (bb = Object.getPrototypeOf(bb));
+          return Lb
+        }(bb);
+        for (const mb of rb) {
+          if ("_" === mb[0] && (!Hb || -1 === Hb.indexOf(mb))) continue;
+          if (mb.endsWith("Observable")) continue;
+          if (Qb && -1 !== Qb.indexOf(mb)) continue;
+          const rb = bb[mb],
+            Ab = typeof rb;
+          if ("function" !== Ab) try {
+            if ("object" === Ab)
+              if (rb instanceof Uint8Array) Lb[mb] = Uint8Array.from(rb);
+              else if (rb instanceof Array) {
+              if (Lb[mb] = [], rb.length > 0)
+                if ("object" == typeof rb[0])
+                  for (let bb = 0; bb < rb.length; bb++) {
+                    const Qb = Vb(rb[bb], Lb, Sb); - 1 === Lb[mb].indexOf(Qb) && Lb[mb].push(Qb)
+                  } else Lb[mb] = rb.slice(0)
+            } else Lb[mb] = Vb(rb, Lb, Sb);
+            else Lb[mb] = rb
+          } catch (fb) {
+            Yb.d.Warn(fb.message)
+          }
+        }
+      }
     }
   },
-  44264: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => YF,
-      i: () => kF,
-      l: () => QF
-    });
-    var KF = IF(2320),
-      sF = IF(1502),
-      AF = IF(39086),
-      uF = IF(44055),
-      iF = IF(44058),
-      bF = IF(44073);
-    const oF = new sF.b;
-    let rF = !1;
-
-    function GF(FF) {
-      const cF = (0, AF.k)();
-      return null !== cF && +FF === cF.api.localId
-    }
-
-    function kF() {
-      rF || (rF = !0, (0, bF.l)(uF.m, (FF => {
-        var cF, IF;
-        const KF = (0, iF.f)(uF.m, FF);
-        if (!(0, iF.d)(KF)) return;
-        const sF = KF;
-        GF(sF.LF) && QF(sF.CF, {
-          icon: sF.eA,
-          level: sF.LA,
-          displayName: null !== (cF = sF.xF) && void 0 !== cF ? cF : null,
-          durationMs: null !== (IF = sF.DA) && void 0 !== IF ? IF : null
-        })
-      })), (0, bF.l)(uF.P, (FF => {
-        const cF = (0, iF.f)(uF.P, FF);
-        if (!(0, iF.d)(cF)) return;
-        const IF = cF;
-        GF(IF.LF) && KF.c.remove(IF.CF)
-      })), (0, bF.g)((() => {
-        KF.c.clear()
-      })))
-    }
-
-    function QF(FF, cF) {
-      KF.c.update(FF, cF), oF.forEach((cF => {
-        cF(FF)
+  41507: (bb, Lb, Qb) => {
+    function Yb() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (bb => {
+        const Lb = 16 * Math.random() | 0;
+        return ("x" === bb ? Lb : 3 & Lb | 8).toString(16)
       }))
     }
-    const YF = {
-      localEffectUpdated: {
-        watch: FF => oF.add(FF)
+    Qb.d(Lb, {
+      b: () => Yb
+    })
+  },
+  42366: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Yb
+    });
+    class Yb {
+      static _CheckLimit(bb, Lb) {
+        let Qb = Yb._LogLimitOutputs[bb];
+        return Qb ? Qb.current++ : (Qb = {
+          limit: Lb,
+          current: 1
+        }, Yb._LogLimitOutputs[bb] = Qb), Qb.current <= Qb.limit
       }
-    }
-  },
-  44269: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => rF
-    });
-    var KF = IF(6512),
-      sF = IF(6506),
-      AF = IF(44060),
-      uF = IF(44073);
-    const iF = new Set(KF.S),
-      bF = KF.S.map((FF => (new TextEncoder).encode(FF))),
-      oF = new Map;
-
-    function rF(FF, cF) {
-      var IF;
-      return null === (IF = oF.get(FF)) || void 0 === IF ? void 0 : IF[cF]
-    }(0, uF.l)(KF.sc.NewOtherEntitySettings, (FF => {
-      FF.payloadKind === sF.bc.Msgpack && bF.some((cF => function(FF, cF) {
-        const IF = cF[0];
-        for (let KF = FF.indexOf(IF); - 1 !== KF && KF + cF.length <= FF.length; KF = FF.indexOf(IF, KF + 1)) {
-          let IF = 1;
-          for (; IF < cF.length && FF[KF + IF] === cF[IF];) IF++;
-          if (IF === cF.length) return !0
-        }
-        return !1
-      }(FF.payload, cF))) && function(FF) {
-        if (null === FF || "object" !== typeof FF || null === FF.settings || "object" !== typeof FF.settings) return;
-        const cF = String(FF.eId),
-          IF = FF.settings;
-        let KF = oF.get(cF);
-        for (const sF in IF) {
-          if (!iF.has(sF)) continue;
-          const FF = IF[sF];
-          null === FF || void 0 === FF ? KF && delete KF[sF] : (KF ??= {}, KF[sF] = FF)
-        }
-        KF && oF.set(cF, KF)
-      }((0, AF.e)(FF.payload))
-    })), (0, uF.g)((() => {
-      oF.clear()
-    }))
-  },
-  44257: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => QF,
-      f: () => oF,
-      g: () => GF
-    });
-    var KF = IF(42025),
-      sF = IF(2306),
-      AF = IF(1502),
-      uF = IF(44055),
-      iF = IF(44058),
-      bF = IF(44073);
-    const oF = new KF.b;
-    let rF = {};
-
-    function GF(FF) {
-      return rF[FF]
-    }
-    const kF = new AF.b;
-
-    function QF(FF) {
-      return kF.add(FF)
-    }
-
-    function YF(FF) {
-      kF.callEach(FF, "a roster listener")
-    }(0, bF.l)(uF.U, (FF => {
-      const cF = (0, iF.f)(uF.U, FF);
-      if (void 0 === cF) return;
-      const IF = cF.Jc.some((FF => {
-          let {
-            Sc: cF,
-            Vc: IF
-          } = FF;
-          return null !== IF && oF.has(cF) && oF.getName(cF) !== IF
-        })),
-        {
-          added: KF,
-          removed: AF,
-          settingChanges: bF
-        } = oF.apply(cF),
-        rF = new Set;
-      for (const sF of bF)
-        for (const FF in sF.settings) rF.add(FF);
-      const GF = IF || KF.length > 0 || AF.length > 0;
-      (GF || rF.has("hideNameSeed")) && function() {
-        const FF = new Map;
-        for (const cF of oF.ids()) {
-          const IF = oF.getName(cF),
-            KF = oF.getSetting(cF, "hideNameSeed");
-          void 0 !== IF && void 0 !== KF && null !== KF && FF.set(IF, KF)
-        }
-        sF.c.replaceAll(FF)
-      }(), YF({
-        kind: "roster",
-        members: GF,
-        settings: rF
-      })
-    })), (0, bF.l)(uF.O, (FF => {
-      const cF = (0, iF.f)(uF.O, FF);
-      if (void 0 !== cF) {
-        for (const {
-            lI: FF,
-            HI: IF,
-            OI: KF
+      static _GenerateLimitMessage(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Qb = Yb._LogLimitOutputs[bb];
+        if (!Qb || !Yb.MessageLimitReached) return;
+        const Vb = this._Levels[Lb];
+        Qb.current === Qb.limit && Yb[Vb.name](Yb.MessageLimitReached.replace(/%LIMIT%/g, "" + Qb.limit).replace(/%TYPE%/g, Vb.name ?? ""))
+      }
+      static _AddLogEntry(bb) {
+        Yb._LogCache = bb + Yb._LogCache, Yb.OnNewCacheEntry && Yb.OnNewCacheEntry(bb)
+      }
+      static _FormatMessage(bb) {
+        const Lb = bb => bb < 10 ? "0" + bb : "" + bb,
+          Qb = new Date;
+        return "[" + Lb(Qb.getHours()) + ":" + Lb(Qb.getMinutes()) + ":" + Lb(Qb.getSeconds()) + "]: " + bb
+      }
+      static _LogDisabled(bb, Lb) {}
+      static _LogEnabled() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Lb = arguments.length > 1 ? arguments[1] : void 0,
+          Qb = arguments.length > 2 ? arguments[2] : void 0;
+        const Vb = Array.isArray(Lb) ? Lb[0] : Lb;
+        if (void 0 !== Qb && !Yb._CheckLimit(Vb, Qb)) return;
+        const Hb = Yb._FormatMessage(Vb),
+          Sb = this._Levels[bb],
+          rb = Array.isArray(Lb) ? Lb.slice(1) : [];
+        Sb.logFunc && Sb.logFunc("BJS - " + Hb, ...rb);
+        const fb = `<div style='color:${Sb.color}'>${Hb}</div><br>`;
+        Yb._AddLogEntry(fb), Yb._GenerateLimitMessage(Vb, bb)
+      }
+      static get LogCache() {
+        return Yb._LogCache
+      }
+      static ClearLogCache() {
+        Yb._LogCache = "", Yb._LogLimitOutputs = {}, Yb.errorsCount = 0
+      }
+      static set LogLevels(bb) {
+        Yb.Log = Yb._LogDisabled, Yb.Warn = Yb._LogDisabled, Yb.Error = Yb._LogDisabled;
+        const Lb = [Yb.MessageLogLevel, Yb.WarningLogLevel, Yb.ErrorLogLevel];
+        for (const Qb of Lb)
+          if ((bb & Qb) === Qb) {
+            const bb = this._Levels[Qb];
+            Yb[bb.name] = Yb._LogEnabled.bind(Yb, Qb)
           }
-          of cF) rF[FF] = {
-          ...rF[FF],
-          [IF]: KF
-        };
-        YF({
-          kind: "cosmetics",
-          updates: cF
-        })
-      }
-    })), (0, bF.g)((() => {
-      oF.clear(), rF = {}, sF.c.clear(), YF({
-        kind: "reset",
-        resume: !1
-      })
-    })), (0, bF.h)((() => {
-      oF.clear(), YF({
-        kind: "reset",
-        resume: !0
-      })
-    }))
-  },
-  44271: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => LF,
-      i: () => BF,
-      j: () => qF,
-      n: () => PF
-    });
-    var KF = IF(1467),
-      sF = IF(730),
-      AF = IF(120),
-      uF = IF(6512),
-      iF = IF(44027),
-      bF = IF(44050),
-      oF = IF(39086),
-      rF = IF(44269),
-      GF = IF(44257),
-      kF = IF(44058),
-      QF = IF(44073);
-
-    function YF(FF) {
-      let {
-        deadEId: cF,
-        killerEId: IF,
-        killerLifeformType: KF,
-        withItem: sF,
-        killstreak: AF
-      } = FF;
-      return {
-        killer: tF({
-          eId: IF,
-          lifeformType: KF
-        }),
-        victim: tF({
-          eId: cF
-        }),
-        withItem: sF,
-        killstreak: AF
       }
     }
-
-    function zF(FF) {
-      let {
-        killer: cF,
-        victim: IF,
-        withItem: KF
-      } = FF;
-      return {
-        killer: tF(cF),
-        victim: tF(IF),
-        withItem: KF,
-        killstreak: 0
-      }
-    }
-
-    function BF(FF) {
-      MF && DF((() => "killed" === FF.kind ? YF(FF.body) : zF(FF.body)))
-    }
-    const JF = "#2727f1",
-      SF = "#912c2c";
-
-    function VF(FF, cF) {
-      var IF;
-      return GF.f.has(FF) ? null === (IF = GF.f.getSettings(FF)) || void 0 === IF ? void 0 : IF[cF] : (0, rF.b)(FF, cF)
-    }
-
-    function tF(FF) {
-      var cF, IF, uF, iF, rF;
-      let {
-        eId: kF,
-        name: QF,
-        colour: YF,
-        lifeformType: zF
-      } = FF;
-      if (void 0 === kF || null === kF || "" === kF) {
-        const FF = QF || null;
-        return {
-          id: null,
-          shownName: FF,
-          lifeformType: null === FF && null !== zF && void 0 !== zF ? zF : null,
-          colour: YF || null,
-          local: !1,
-          realName: null
-        }
-      }
-      const BF = String(kF),
-        tF = null === (cF = (0, oF.k)()) || void 0 === cF ? void 0 : cF.api,
-        RF = void 0 !== tF && String(tF.localId) === BF,
-        pF = null !== (IF = GF.f.getName(BF)) && void 0 !== IF ? IF : null,
-        fF = null !== (uF = VF(BF, "hideNameSeed")) && void 0 !== uF ? uF : null;
-      let MF = null === pF ? null : (0, KF.d)(pF, !AF.featureFlags.canSeeRealPlayerNames, fF) || null,
-        eF = null;
-      if (null === MF && void 0 !== tF) {
-        const FF = tF.getEntityType(BF);
-        "Player" !== FF && (MF = (0, bF.h)(tF, +BF) || null), eF = sF.l.includes(FF) ? FF : null
-      }
-      return {
-        id: BF,
-        shownName: MF,
-        lifeformType: null === MF && null !== (iF = null !== (rF = eF) && void 0 !== rF ? rF : zF) && void 0 !== iF ? iF : null,
-        colour: YF || VF(BF, "killfeedColour") || (RF ? JF : SF),
-        local: RF,
-        realName: pF
-      }
-    }
-    const RF = 32;
-    let pF = [],
-      fF = null,
-      MF = !1,
-      eF = !1;
-
-    function DF(FF) {
-      null === fF ? (pF.length === RF && pF.shift(), pF.push(FF)) : fF(FF())
-    }
-
-    function LF() {
-      eF || (eF = !0, (0, QF.l)(uF.sc.PlayerKilled, (FF => {
-        const cF = (0, kF.i)(FF);
-        (0, kF.d)(cF) && DF((() => YF(cF)))
-      })), (0, QF.l)(uF.sc.CustomKillfeed, (FF => {
-        const cF = (0, kF.i)(FF);
-        (0, kF.d)(cF) && (0, kF.d)(cF.killer) && (0, kF.d)(cF.victim) && DF((() => zF(cF)))
-      })), (0, QF.g)((() => {
-        pF = []
-      })))
-    }
-    const CF = Object.freeze([0, 0, 0]),
-      xF = [0, 0, 0],
-      aF = [0, 0, 0],
-      qF = {
-        kill: {
-          watch(FF) {
-            if (MF = !0, 0 === pF.length) return fF = FF, () => {
-              MF = !1, fF = null
-            };
-            const cF = setTimeout((() => {
-              const cF = pF;
-              pF = [], fF = FF;
-              for (const KF of cF) try {
-                FF(KF())
-              } catch (IF) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", IF)
-              }
-            }), 0);
-            return () => {
-              clearTimeout(cF), MF = !1, fF = null
-            }
-          }
-        }
-      },
-      PF = {
-        localPos() {
-          const FF = (0, oF.k)();
-          if (null === FF) return CF;
-          const cF = FF.api.apiView;
-          for (let IF = 0; IF < 3; IF++) xF[IF] = iF.C.localPos(cF, 0, IF);
-          return xF
-        },
-        targetedBlockPos() {
-          const FF = (0, oF.k)();
-          if (null === FF || iF.C.targetBlockId(FF.api.apiView, 0) === iF.gd) return null;
-          for (let cF = 0; cF < 3; cF++) aF[cF] = iF.C.targetBlock(FF.api.apiView, 0, cF);
-          return aF
-        }
-      }
-  },
-  42025: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF
-    });
-    class KF {
-      constructor() {
-        this.members = new Map
-      }
-      apply(FF) {
-        const cF = {
-          added: [],
-          removed: [],
-          settingChanges: []
-        };
-        for (const KF of FF.Jc) {
-          let FF = this.members.get(KF.Sc);
-          if (FF || (FF = {
-              name: null,
-              settings: {}
-            }, this.members.set(KF.Sc, FF), cF.added.push(KF.Sc)), null !== KF.Vc && (FF.name = KF.Vc), null !== KF.tc || KF.Rc.length > 0) {
-            const IF = null === KF.tc ? {} : JSON.parse(KF.tc);
-            Object.assign(FF.settings, IF);
-            for (const cF of KF.Rc) delete FF.settings[cF], IF[cF] = void 0;
-            cF.settingChanges.push({
-              playerId: KF.Sc,
-              settings: IF
-            })
-          }
-        }
-        for (const KF of FF.fc) {
-          const FF = this.members.get(KF);
-          var IF;
-          if (FF) this.members.delete(KF), cF.removed.push({
-            playerId: KF,
-            name: null !== (IF = FF.name) && void 0 !== IF ? IF : void 0
-          })
-        }
-        return cF
-      }
-      has(FF) {
-        return this.members.has(FF)
-      }
-      ids() {
-        return [...this.members.keys()]
-      }
-      getName(FF) {
-        var cF, IF;
-        return null !== (cF = null === (IF = this.members.get(FF)) || void 0 === IF ? void 0 : IF.name) && void 0 !== cF ? cF : void 0
-      }
-      getSettings(FF) {
-        var cF;
-        return null === (cF = this.members.get(FF)) || void 0 === cF ? void 0 : cF.settings
-      }
-      getSetting(FF, cF) {
-        var IF;
-        return null === (IF = this.members.get(FF)) || void 0 === IF ? void 0 : IF.settings[cF]
-      }
-      clear() {
-        this.members.clear()
-      }
-    }
+    Yb.NoneLogLevel = 0, Yb.MessageLogLevel = 1, Yb.WarningLogLevel = 2, Yb.ErrorLogLevel = 4, Yb.AllLogLevel = 7, Yb.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Yb._LogCache = "", Yb._LogLimitOutputs = {}, Yb._Levels = [{}, {
+      color: "white",
+      logFunc: console.log,
+      name: "Log"
+    }, {
+      color: "orange",
+      logFunc: console.warn,
+      name: "Warn"
+    }, {}, {
+      color: "red",
+      logFunc: console.error,
+      name: "Error"
+    }], Yb.errorsCount = 0, Yb.Log = Yb._LogEnabled.bind(Yb, Yb.MessageLogLevel), Yb.Warn = Yb._LogEnabled.bind(Yb, Yb.WarningLogLevel), Yb.Error = Yb._LogEnabled.bind(Yb, Yb.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

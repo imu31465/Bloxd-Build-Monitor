@@ -1,378 +1,556 @@
 export const id = 115;
 export const ids = [115];
 export const modules = {
-  44e3: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      startWasmPadGameplay: () => HF
+  6799: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Nb,
+      e: () => ib
     });
-    IF(44002);
-    var KF = IF(44006),
-      sF = IF(44022),
-      AF = IF(2331),
-      uF = IF(44027),
-      iF = IF(6512),
-      bF = IF(6495),
-      oF = IF(44031),
-      rF = IF(39086),
-      GF = IF(6523),
-      kF = IF(44096),
-      QF = IF(3740),
-      YF = IF(10844),
-      zF = IF(44010),
-      BF = IF(10826),
-      JF = IF(42118);
-    const SF = FF => {
-        const cF = GF.e.indexOf(FF);
-        if (cF < 0) throw new Error(`No core action "${FF}"`);
-        return cF
-      },
-      VF = SF("primary-fire"),
-      tF = SF("alt-fire"),
-      RF = SF("mid-fire"),
-      pF = SF("jump"),
-      fF = SF("ReloadGun"),
-      MF = SF("SwapCameraZoom"),
-      eF = SF("Zoom"),
-      DF = SF("TouchAction1"),
-      LF = {
-        SpecialAction1: SF("SpecialAction1"),
-        SpecialAction2: SF("SpecialAction2")
-      },
-      CF = (FF, cF) => {
-        (0, QF.x)(iF.P.PadAction, FF, 0, 0, (0, QF.v)(cF, performance.now()))
-      },
-      xF = FF => {
-        CF(FF, uF.yd.Down)
-      },
-      aF = FF => {
-        CF(FF, 0)
-      },
-      qF = FF => {
-        xF(FF), aF(FF)
-      },
-      PF = () => {
-        const FF = (0, rF.k)();
-        return null !== FF && void 0 !== FF && FF.isCoreRunning ? FF : null
-      },
-      TF = FF => uF.C.playerFlags(FF.api.apiView, 0),
-      dF = FF => null !== FF && uF.C.targetBlockId(FF.api.apiView, 0) !== uF.gd,
-      XF = () => {
-        const FF = (0, YF.b)(),
-          cF = new zF.e;
-        let IF = !1;
-        const KF = (FF, cF) => {
-            (0, QF.x)(iF.P.PadLook, uF.Cd.Rate, FF, cF, 0)
-          },
-          sF = () => {
-            IF = !1, cF.reset(), KF(0, 0)
-          };
-        return {
-          update: (sF, AF, bF) => {
-            IF || (FF.discardPending(), IF = !0);
-            const oF = (0, zF.o)(cF, sF, AF, bF, performance.now());
-            KF(oF.yawRadPerSec, oF.pitchRadPerSec);
-            const rF = FF.drainLookDelta();
-            0 === rF.Jm && 0 === rF.Rm || (0, QF.x)(iF.P.PadLook, uF.Cd.Gyro, rF.Jm, rF.Rm, 0)
-          },
-          release: sF,
-          uninstall: sF
+    var Yb = Qb(1660),
+      Vb = Qb(30);
+    var Hb = Qb(445);
+    var Sb = Qb(745);
+    var rb = Qb(3789),
+      fb = Qb(6805),
+      mb = Qb(6824),
+      Ab = Qb(6832);
+    class Fb {
+      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
+        this.id = bb, this.type = Lb, this.parameters = Qb, this.tearDownNotification = Yb, this.onDonePromise = Vb, this.resolveRequest = Hb
+      }
+    }
+    const wb = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class Xb {
+      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
+        this.id = bb, this.type = Lb, this.parameters = Qb, this.resolveRequest = Yb, this.onDonePromise = Vb, this.tearDownNotification = Hb, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const Sb = ib[Lb];
+        if (!Sb) throw console.error(`No QTE implementation registered for type: ${Lb}`), new Error(`No QTE implementation registered for type: ${Lb}`);
+        this.implementation = new Sb(Qb, (bb => {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }), this.tearDownNotification), this.setupInputHandlers()
+      }
+      setupInputHandlers() {
+        this.mouseSub = Vb.i.subscribe("QTEMouseState", (bb => {
+          let {
+            isDown: Lb
+          } = bb;
+          this.isCompleted || this.implementation.handleMouseInput(Lb)
+        })), this.stopInputActions = (0, mb.k)((bb => {
+          this.isCompleted || !wb.has(bb.action) && !(0, mb.i)(bb) || this.implementation.handleMouseInput(bb.down)
+        })), this.tickSub = Vb.i.subscribe("noaTick", (bb => {
+          if (this.isCompleted) return;
+          const Lb = bb / 1e3;
+          this.implementation.handleTick(Lb)
+        })), this.stopShellTicks = (0, fb.w)((() => {
+          this.isCompleted || this.implementation.handleTick(rb.p / 1e3)
+        }))
+      }
+      cleanup() {
+        var bb, Lb;
+        this.mouseSub && (Vb.i.unsubscribe(this.mouseSub), this.mouseSub = null), null === (bb = this.stopInputActions) || void 0 === bb || bb.call(this), this.stopInputActions = null, null === (Lb = this.stopShellTicks) || void 0 === Lb || Lb.call(this), this.stopShellTicks = null, this.tickSub && (Vb.i.unsubscribe(this.tickSub), this.tickSub = null)
+      }
+      async waitUntilDone() {
+        await this.onDonePromise
+      }
+      getState() {
+        return this.implementation.getState()
+      }
+      tearDown() {
+        this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
+      }
+    }
+    const Gb = new Yb.c,
+      Tb = new Map;
+    let kb = null;
+    const ib = {
+      progressBar: class {
+        constructor(bb, Lb, Qb) {
+          var Yb, Vb, Hb, Sb;
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.progress = 0, this.VQ = void 0, this.SQ = void 0, this.rQ = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const rb = bb;
+          this.VQ = null !== (Yb = rb.VQ) && void 0 !== Yb ? Yb : .075, this.SQ = null !== (Vb = rb.SQ) && void 0 !== Vb ? Vb : 1, this.progress = null !== (Hb = rb.YQ) && void 0 !== Hb ? Hb : 30, this.rQ = null !== (Sb = rb.rQ) && void 0 !== Sb && Sb, this.parameters = rb
         }
-      },
-      yF = () => {
-        const FF = PF();
-        return null !== FF && 0 !== (TF(FF) & uF.Jd.PadSneakToggled)
-      },
-      lF = () => {
-        const FF = (FF => {
-          const cF = FF => function() {
-            return (0, kF.c)(), FF(...arguments)
-          };
+        handleMouseInput(bb) {
+          bb && !this.isCompleted && (this.clickCount++, this.progress += this.SQ, this.progress >= 100 && this.complete(!0))
+        }
+        handleTick() {
+          if (!this.isCompleted)
+            if (this.progress -= this.VQ, this.rQ && this.progress <= 0) this.complete(!1);
+            else if (this.progress <= 0) this.progress = 0;
+          else if (this.progress >= 100) return void this.complete(!0)
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
           return {
-            primaryFireDown: cF((FF => (CF(VF, uF.yd.Down | (FF ? uF.yd.Repeat : 0)), 0))),
-            primaryFireUp: cF((() => {
-              aF(VF)
-            })),
-            altFireDown: cF((() => (xF(tF), 0))),
-            altFireUp: cF((() => {
-              aF(tF)
-            })),
-            jumpDown: cF((() => {
-              qF(pF)
-            })),
-            specialActionDown: cF((FF => {
-              xF(LF[FF])
-            })),
-            specialActionUp: cF((FF => {
-              aF(LF[FF])
-            })),
-            reloadGun: cF((() => {
-              qF(fF)
-            })),
-            dropItem: cF((FF => {
-              CF(uF.Ad.Drop, uF.yd.Down | (FF ? uF.yd.Stack : 0))
-            })),
-            swapCameraZoom: cF((() => {
-              qF(MF)
-            })),
-            zoom: cF((FF => {
-              FF ? xF(eF) : aF(eF)
-            })),
-            pickBlock: cF((() => (qF(RF), dF(FF()))))
-          }
-        })(PF);
-        let cF = !1,
-          IF = null;
-        const KF = () => {
-          var FF;
-          null === (FF = IF) || void 0 === FF || FF(), IF = null
-        };
-        return {
-          bodies: () => FF,
-          look: XF(),
-          move: (FF, IF) => {
-            var sF;
-            KF();
-            const {
-              bits: AF,
-              flips: iF
-            } = (FF => {
-              if (null === FF) return {
-                bits: uF.Bd.Peek,
-                flips: 0
-              };
-              const cF = FF.sneakHeld ? uF.Bd.SneakHeld : 0;
-              return "hold" === FF.mode ? {
-                bits: cF | uF.Bd.SneakHoldMode,
-                flips: FF.sneakTogglePressed ? 1 : 0
-              } : {
-                bits: cF,
-                flips: FF.sneakPressed || FF.sneakTogglePressed ? 1 : 0
-              }
-            })(IF);
-            null !== (sF = PF()) && void 0 !== sF && sF.padMove(FF.x, FF.y, FF.magnitude, FF.headingOffset, (FF => uF.Bd.Active | (FF.jumpHeld ? uF.Bd.JumpHeld : 0) | (FF.jumpPressed ? uF.Bd.JumpPressed : 0) | (FF.running ? uF.Bd.Running : 0) | (FF.sprintHeld ? uF.Bd.SprintHeld : 0))(FF) | AF, iF) && (cF = !0), (0, BF.f)(yF())
-          },
-          stopMoving: () => {
-            var FF;
-            cF && (cF = !(null !== (FF = PF()) && void 0 !== FF && FF.padMove(0, 0, 0, 0, 0, 0)), KF(), IF = (0, bF.x)((() => {
-              KF(), (0, BF.f)(yF())
-            })))
-          },
-          uninstall: KF,
-          deviceChanged: FF => {
-            var IF;
-            "touch" === FF ? ((0, BF.f)(!1), null !== (IF = PF()) && void 0 !== IF && IF.padMove(0, 0, 0, 0, uF.Bd.EndToggle, 0) && (cF = !1)) : "gamepad" === FF && (0, BF.f)(yF())
-          },
-          hasPlayer: () => null !== PF(),
-          isPlayerDead: () => {
-            var FF;
-            return !1 === (null === (FF = PF()) || void 0 === FF ? void 0 : FF.localPlayerAlive())
-          },
-          isReplayMode: () => {
-            const FF = PF();
-            return null !== FF && 0 !== (TF(FF) & uF.Jd.Replay)
-          },
-          isFreeCameraOn: () => {
-            const FF = PF();
-            return null !== FF && 0 !== (TF(FF) & uF.Jd.FreeCam)
-          },
-          targetsBlock: () => dF(PF()),
-          selectedSlotEmpty: () => {
-            var FF;
-            return !(null !== (FF = PF()) && void 0 !== FF && FF.items.nu())
-          },
-          pickBlockAllowed: () => !!AF.b.get("creative") && !!AF.b.get("canPickBlocks"),
-          zoomAllowed: () => !!AF.b.get("canUseZoomKey"),
-          scrollHotbar: FF => {
-            CF(uF.Ad.Hotbar, uF.yd.Down | (FF > 0 ? uF.yd.Next : 0))
-          },
-          hasFullInventory: oF.k,
-          hasLobbyTab: () => (0, JF.b)({
-            lobbyLeaderboardInfo: AF.b.get("lobbyLeaderboardInfo"),
-            lobbyManage: AF.b.get("lobbyManage")
-          }),
-          contextActionInputs: () => {
-            var FF, cF, IF, KF;
-            const sF = PF();
-            return {
-              holdingGun: !1 !== (null === sF || void 0 === sF ? void 0 : sF.localPlayerAlive()) && "Gun" === (null === sF || void 0 === sF || null === (FF = sF.items.nu()) || void 0 === FF || null === (cF = FF.typeObj) || void 0 === cF ? void 0 : cF.type),
-              customButtons: null !== (IF = AF.b.get("customButtons")) && void 0 !== IF ? IF : null,
-              touchscreenActionButton: null !== (KF = AF.b.get("touchscreenActionButton")) && void 0 !== KF ? KF : null
-            }
-          },
-          pressTouchButton: FF => {
-            FF ? xF(DF) : aF(DF)
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              progress: this.progress,
+              clickCount: this.clickCount
+            },
+            isActive: !0
           }
         }
+        tearDown() {
+          this.tearDownNotification()
+        }
       },
-      HF = () => {
-        const FF = (0, sF.e)(lF()),
-          cF = (0, KF.c)(),
-          IF = null;
-        return () => {
-          FF(), cF(), null === IF || void 0 === IF || IF()
+      timedClick: class {
+        constructor(bb, Lb, Qb) {
+          var Yb;
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = bb, this.timeWindowMs = null !== (Yb = this.parameters.AQ) && void 0 !== Yb ? Yb : 3e3, this.startTime = Date.now()
+        }
+        handleMouseInput(bb) {
+          if (!bb || this.isCompleted) return;
+          Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
+          const bb = Date.now() - this.startTime,
+            Lb = Math.max(0, this.timeWindowMs - bb);
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              timeRemaining: Lb,
+              AQ: this.timeWindowMs
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      gravityBar: class {
+        constructor(bb, Lb, Qb) {
+          var Yb;
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const Vb = bb;
+          this.parameters = {
+            ...Vb,
+            TQ: Hb.b.clamp(Vb.TQ, .05, 1)
+          }, this.progress = null !== (Yb = Vb.YQ) && void 0 !== Yb ? Yb : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        handleMouseInput(bb) {
+          this.isMouseDown = bb
+        }
+        handleTick(bb) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(bb))
+        }
+        updateMover() {
+          this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
+          const bb = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += bb * this.parameters.kQ * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+        }
+        pickNewMoverTarget() {
+          this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        randomNumTicksUntilDirectionChange() {
+          const bb = Hb.b.clamp(1 - .7 * this.parameters.iQ, 0, 1.4);
+          return Math.floor(60 * bb + 40 * Math.random())
+        }
+        updateCatchZone() {
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.aQ : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = Hb.b.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const bb = this.parameters.TQ / 2,
+            Lb = bb,
+            Qb = 1 - bb;
+          this.catchZonePosition <= Lb ? (this.catchZonePosition = Lb, this.catchZoneVelocity = 0) : this.catchZonePosition >= Qb && (this.catchZonePosition = Qb, this.catchZoneVelocity = 0)
+        }
+        isMoverInCatchZone() {
+          const bb = this.parameters.TQ / 2;
+          return this.moverPosition >= this.catchZonePosition - bb && this.moverPosition <= this.catchZonePosition + bb
+        }
+        updateProgress(bb) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.lQ * bb : this.progress -= this.parameters.NQ * bb, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.rQ && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              catchZonePosition: this.catchZonePosition,
+              TQ: this.parameters.TQ,
+              moverPosition: this.moverPosition,
+              progress: this.progress,
+              isCatching: this.isMoverInCatchZone()
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      precisionBar: class {
+        constructor(bb, Lb, Qb) {
+          var Yb, Vb, Sb, rb, fb;
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.startTime = void 0, this.speed = void 0, this.xQ = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const mb = bb;
+          this.parameters = {
+            ...mb,
+            speed: null !== (Yb = mb.speed) && void 0 !== Yb ? Yb : .5,
+            xQ: Hb.b.clamp(mb.xQ, .05, 1),
+            label: null !== (Vb = mb.label) && void 0 !== Vb ? Vb : [{
+              str: "Click when the marker is within the green zone."
+            }],
+            icon: null !== (Sb = mb.icon) && void 0 !== Sb ? Sb : null,
+            scale: null !== (rb = mb.scale) && void 0 !== rb ? rb : 1,
+            rotation: null !== (fb = mb.rotation) && void 0 !== fb ? fb : 0
+          }, this.speed = this.parameters.speed, this.xQ = this.parameters.xQ, this.startTime = Date.now()
+        }
+        handleMouseInput(bb) {
+          if (bb) {
+            this.updateMarkerPosition();
+            const bb = Math.abs(this.markerPosition - .5) <= this.xQ / 2;
+            this.complete(bb)
+          }
+        }
+        handleTick() {
+          this.isCompleted || this.updateMarkerPosition()
+        }
+        updateMarkerPosition() {
+          const bb = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = bb <= .5 ? 2 * bb : 2 - 2 * bb
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
+          return this.updateMarkerPosition(), {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              markerPosition: this.markerPosition
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      rhythmClick: class {
+        constructor(bb, Lb, Qb) {
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = bb, this.shrinkStartTime = Date.now()
+        }
+        handleMouseInput(bb) {
+          if (!bb || this.isCompleted) return;
+          const Lb = this.getOuterCircleProgress();
+          if (Lb <= this.parameters.eQ && Lb >= -this.parameters.eQ) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.gQ) return void this.complete(!0)
+          } else this.handleMiss();
+          this.shrinkStartTime = Date.now()
+        }
+        handleMiss() {
+          this.misses++, this.lastClickResult = !1, !(0, Sb.I)(this.parameters.KQ) && this.misses > this.parameters.KQ ? this.complete(!1) : this.shrinkStartTime = Date.now()
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          this.getOuterCircleProgress() < -this.parameters.eQ && this.handleMiss()
+        }
+        getOuterCircleProgress() {
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.JQ
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              outerCircleProgress: this.getOuterCircleProgress(),
+              successes: this.successes,
+              gQ: this.parameters.gQ,
+              misses: this.misses,
+              lastClickResult: this.lastClickResult
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
         }
       }
+    };
+
+    function ab() {
+      (0, Ab.i)(rb.t.Qte, kb ? rb.t.Qte : 0), kb ? Vb.i.YF("qteStateUpdated", kb.getState()) : Vb.i.YF("qteStateUpdated", {
+        type: null,
+        typeSpecificParameters: null,
+        isActive: !1
+      })
+    }
+    class lb {
+      constructor(bb, Lb) {
+        this.resultPromise = bb, this.tearDownQTE = Lb
+      }
+      static create(bb, Lb, Qb) {
+        const Yb = Promise.race([bb, Lb]);
+        return new lb(Yb, Qb)
+      }
+      async getResult() {
+        return await this.resultPromise
+      }
+    }
+    class Nb {
+      static queueQTE(bb, Lb, Qb) {
+        let Yb, Vb;
+        const Hb = new Promise((bb => {
+            Yb = bb
+          })),
+          Sb = new Promise((bb => {
+            Vb = () => {
+              bb("qteTornDown")
+            }
+          })),
+          rb = Promise.race([Hb, Sb]).then((() => {})),
+          fb = new Fb(bb, Lb, Qb, Vb, rb, Yb);
+        return Tb.set(bb, fb), Gb.enqueue(fb), kb || this.processNextQTE(), lb.create(Hb, Sb, Vb)
+      }
+      static async processNextQTE() {
+        if (kb || Gb.sF()) return void(Gb.sF() && kb && (kb = null, ab()));
+        const bb = await Gb.dequeue();
+        if (!Tb.has(bb.id)) return void await this.processNextQTE();
+        Tb.delete(bb.id);
+        const Lb = new Xb(bb.id, bb.type, bb.parameters, bb.resolveRequest, bb.onDonePromise, bb.tearDownNotification);
+        kb = Lb, ab();
+        try {
+          await Lb.waitUntilDone()
+        } catch (Qb) {
+          console.error("Error while waiting for QTE to resolve:", Qb.stack)
+        }
+        kb === Lb && (kb.cleanup(), kb = null, ab()), await this.processNextQTE()
+      }
+      static cancelQTE(bb) {
+        if (kb && kb.id === bb) return kb.tearDown(), kb = null, ab(), void this.processNextQTE();
+        const Lb = Tb.get(bb);
+        Lb && (Tb.delete(bb), Lb.tearDownNotification())
+      }
+      static getCurrentState() {
+        return kb ? kb.getState() : {
+          type: null,
+          parameters: null,
+          state: null,
+          isActive: !1
+        }
+      }
+      static reset() {
+        kb && (kb.tearDown(), kb = null), Tb.forEach(((bb, Lb) => {
+          this.cancelQTE(Lb)
+        })), Gb.emptyQueue(), Tb.clear(), ab()
+      }
+    }
   },
-  6495: (FF, cF, IF) => {
-    IF.d(cF, {
-      B: () => LF,
-      C: () => CF,
-      F: () => SF,
-      H: () => uF,
-      L: () => iF,
-      P: () => eF,
-      b: () => MF,
-      d: () => tF,
-      h: () => aF,
-      i: () => xF,
-      m: () => JF,
-      o: () => pF,
-      r: () => VF,
-      t: () => RF,
-      x: () => DF
+  6805: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      A: () => eb,
+      B: () => Kb,
+      E: () => ab,
+      G: () => Sb,
+      K: () => rb,
+      N: () => gb,
+      c: () => Pb,
+      f: () => Nb,
+      g: () => Mb,
+      j: () => pb,
+      k: () => ib,
+      n: () => xb,
+      o: () => lb,
+      s: () => sb,
+      w: () => Jb
     });
-    var KF = IF(6499);
-    const sF = {
+    var Yb = Qb(6811);
+    const Vb = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let AF = sF;
+    let Hb = Vb;
 
-    function uF(FF) {
-      AF = null !== FF && void 0 !== FF ? FF : sF
+    function Sb(bb) {
+      Hb = null !== bb && void 0 !== bb ? bb : Vb
     }
 
-    function iF() {
-      return AF
+    function rb() {
+      return Hb
     }
-    const bF = new Set,
-      oF = new Set;
-    let rF = -1;
-    const GF = new Set,
-      kF = new Set;
-    let QF = 0,
-      YF = 0;
-    const zF = new Set,
-      BF = new Set;
+    const fb = new Set,
+      mb = new Set;
+    let Ab = -1;
+    const Fb = new Set,
+      wb = new Set;
+    let Xb = 0,
+      Gb = 0;
+    const Tb = new Set,
+      kb = new Set;
 
-    function JF(FF) {
-      return bF.add(FF), () => {
-        bF.delete(FF)
+    function ib(bb) {
+      return fb.add(bb), () => {
+        fb.delete(bb)
       }
     }
 
-    function SF(FF, cF) {
-      for (const KF of bF) try {
-        KF(FF)
-      } catch (IF) {
-        cF(IF)
+    function ab(bb, Lb) {
+      for (const Yb of fb) try {
+        Yb(bb)
+      } catch (Qb) {
+        Lb(Qb)
       }
     }
 
-    function VF(FF) {
-      return oF.add(FF), () => {
-        oF.delete(FF)
+    function lb(bb) {
+      return mb.add(bb), () => {
+        mb.delete(bb)
       }
     }
 
-    function tF(FF, cF) {
-      const IF = rF < 0 ? 0 : FF - rF;
-      rF = FF;
-      for (const sF of oF) try {
-        sF(IF)
-      } catch (KF) {
-        cF(KF)
+    function Nb(bb, Lb) {
+      const Qb = Ab < 0 ? 0 : bb - Ab;
+      Ab = bb;
+      for (const Vb of mb) try {
+        Vb(Qb)
+      } catch (Yb) {
+        Lb(Yb)
       }
     }
 
-    function RF(FF) {
-      return GF.add(FF), () => {
-        GF.delete(FF)
+    function sb(bb) {
+      return Fb.add(bb), () => {
+        Fb.delete(bb)
       }
     }
 
-    function pF(FF) {
-      return kF.add(FF), () => {
-        kF.delete(FF)
+    function xb(bb) {
+      return wb.add(bb), () => {
+        wb.delete(bb)
       }
     }
-    let fF = 0;
+    let zb = 0;
 
-    function MF(FF) {
-      fF += FF
+    function Pb(bb) {
+      zb += bb
     }
 
-    function eF() {
-      const FF = fF;
-      return fF = 0, FF
+    function gb() {
+      const bb = zb;
+      return zb = 0, bb
     }
 
-    function DF(FF) {
-      return zF.add(FF), () => {
-        zF.delete(FF)
-      }
-    }
-
-    function LF(FF) {
-      return BF.add(FF), () => {
-        BF.delete(FF)
+    function Jb(bb) {
+      return Tb.add(bb), () => {
+        Tb.delete(bb)
       }
     }
 
-    function CF() {
-      QF = 0, YF = 0, rF = -1
+    function eb(bb) {
+      return kb.add(bb), () => {
+        kb.delete(bb)
+      }
     }
 
-    function xF(FF, cF) {
-      if ("paced" === FF) return YF += cF, null;
-      if ("drawn" !== FF && "skipped" !== FF) return null;
-      const IF = cF + YF;
-      return YF = 0, IF
+    function Kb() {
+      Xb = 0, Gb = 0, Ab = -1
     }
 
-    function aF(FF, cF, IF, sF) {
-      const AF = (0, KF.g)(cF),
-        uF = FF > 0 ? performance.now() : 0;
-      for (let KF = 0; KF < FF; KF++)
-        for (const FF of zF) try {
-          FF()
-        } catch (iF) {
-          sF(iF)
+    function pb(bb, Lb) {
+      if ("paced" === bb) return Gb += Lb, null;
+      if ("drawn" !== bb && "skipped" !== bb) return null;
+      const Qb = Lb + Gb;
+      return Gb = 0, Qb
+    }
+
+    function Mb(bb, Lb, Qb, Vb) {
+      const Hb = (0, Yb.j)(Lb),
+        Sb = bb > 0 ? performance.now() : 0;
+      for (let Yb = 0; Yb < bb; Yb++)
+        for (const bb of Tb) try {
+          bb()
+        } catch (rb) {
+          Vb(rb)
         }
-      if (FF > 0 && MF(performance.now() - uF), null !== IF) {
-        for (const FF of GF) try {
-          FF(IF)
-        } catch (iF) {
-          sF(iF)
+      if (bb > 0 && Pb(performance.now() - Sb), null !== Qb) {
+        for (const bb of Fb) try {
+          bb(Qb)
+        } catch (rb) {
+          Vb(rb)
         }
-        QF += IF
+        Xb += Qb
       }
-      if ("drawn" === cF) {
-        const FF = QF;
-        QF = 0;
-        for (const cF of kF) try {
-          cF(FF)
-        } catch (iF) {
-          sF(iF)
+      if ("drawn" === Lb) {
+        const bb = Xb;
+        Xb = 0;
+        for (const Lb of wb) try {
+          Lb(bb)
+        } catch (rb) {
+          Vb(rb)
         }
       }
-      for (const KF of BF) try {
-        KF(FF, AF)
-      } catch (iF) {
-        sF(iF)
+      for (const Yb of kb) try {
+        Yb(bb, Hb)
+      } catch (rb) {
+        Vb(rb)
       }
     }
   },
-  6523: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF,
-      g: () => AF,
-      h: () => uF,
-      j: () => KF,
-      k: () => iF
+  6824: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => fb,
+      i: () => Hb,
+      k: () => rb
     });
-    const KF = {
+    var Yb = Qb(3789),
+      Vb = Qb(6830);
+
+    function Hb(bb) {
+      let {
+        action: Lb,
+        flags: Qb
+      } = bb;
+      return "mid-fire" === Lb && 0 !== (Qb & Yb.b.AltLeftClick)
+    }
+    const Sb = new Set;
+
+    function rb(bb) {
+      return Sb.add(bb), () => {
+        Sb.delete(bb)
+      }
+    }
+
+    function fb(bb) {
+      const Lb = Vb.d[255 & bb];
+      if (void 0 === Lb) return;
+      const Qb = bb >>> 8 & 255,
+        Hb = {
+          action: Lb,
+          down: 0 !== (Qb & Yb.b.Down),
+          flags: Qb,
+          press: bb >>> 16
+        };
+      for (const Yb of Sb) Yb(Hb)
+    }
+  },
+  6830: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      h: () => Hb,
+      i: () => Sb,
+      k: () => Yb,
+      n: () => rb
+    });
+    const Yb = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +748,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      sF = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      AF = {
+      Vb = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      Hb = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +812,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      uF = {
+      Sb = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +820,56 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      iF = [16]
+      rb = [16]
   },
-  44096: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF,
-      f: () => AF,
-      j: () => sF
+  6832: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb,
+      e: () => Sb,
+      i: () => mb
     });
-    let KF = null;
+    var Yb = Qb(3789),
+      Vb = Qb(3796);
+    const Hb = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function sF(FF) {
-      KF = FF
+    function Sb(bb) {
+      return bb instanceof HTMLElement && (!!(bb.isContentEditable || bb instanceof HTMLTextAreaElement || bb instanceof HTMLSelectElement) || bb instanceof HTMLInputElement && !Hb.has(bb.type))
     }
 
-    function AF(FF) {
-      KF === FF && (KF = null)
-    }
-
-    function uF() {
-      var FF;
-      null === (FF = KF) || void 0 === FF || FF()
-    }
-  },
-  6526: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      e: () => uF,
-      i: () => oF
-    });
-    var KF = IF(3736),
-      sF = IF(3740);
-    const AF = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
-
-    function uF(FF) {
-      return FF instanceof HTMLElement && (!!(FF.isContentEditable || FF instanceof HTMLTextAreaElement || FF instanceof HTMLSelectElement) || FF instanceof HTMLInputElement && !AF.has(FF.type))
-    }
-
-    function iF(FF) {
-      let cF = null;
-      const IF = IF => {
-          const sF = uF(IF);
-          sF !== cF && (cF = sF, FF(KF.h.UiCapture, KF.x.Keyboard, 0, 0, sF ? KF.x.Keyboard : 0))
+    function rb(bb) {
+      let Lb = null;
+      const Qb = Qb => {
+          const Vb = Sb(Qb);
+          Vb !== Lb && (Lb = Vb, bb(Yb.f.UiCapture, Yb.t.Keyboard, 0, 0, Vb ? Yb.t.Keyboard : 0))
         },
-        sF = FF => {
-          IF(FF.target)
+        Vb = bb => {
+          Qb(bb.target)
         },
-        AF = FF => {
-          IF(FF.relatedTarget)
+        Hb = bb => {
+          Qb(bb.relatedTarget)
         },
-        iF = () => {
-          IF(document.activeElement)
+        rb = () => {
+          Qb(document.activeElement)
         },
-        bF = {
+        fb = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", sF, bF), document.addEventListener("focusout", AF, bF), document.addEventListener("keydown", iF, bF), IF(document.activeElement), () => {
-        document.removeEventListener("focusin", sF, bF), document.removeEventListener("focusout", AF, bF), document.removeEventListener("keydown", iF, bF)
+      return document.addEventListener("focusin", Vb, fb), document.addEventListener("focusout", Hb, fb), document.addEventListener("keydown", rb, fb), Qb(document.activeElement), () => {
+        document.removeEventListener("focusin", Vb, fb), document.removeEventListener("focusout", Hb, fb), document.removeEventListener("keydown", rb, fb)
       }
     }
-    const bF = new Map;
+    const fb = new Map;
 
-    function oF(FF, cF) {
-      var IF;
-      let KF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      bF.set(KF, (null !== (IF = bF.get(KF)) && void 0 !== IF ? IF : 0) & ~FF | cF & FF);
-      let AF = 0;
-      for (const sF of bF.values()) AF |= sF;
-      return (0, sF.I)(FF, AF & FF)
+    function mb(bb, Lb) {
+      var Qb;
+      let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      fb.set(Yb, (null !== (Qb = fb.get(Yb)) && void 0 !== Qb ? Qb : 0) & ~bb | Lb & bb);
+      let Hb = 0;
+      for (const Vb of fb.values()) Hb |= Vb;
+      return (0, Vb.x)(bb, Hb & bb)
     }
-  },
-  39930: (FF, cF, IF) => {
-    function KF(FF) {
-      return FF.includes("Leaf Bed")
-    }
-
-    function sF(FF) {
-      return / Bed(?: Head)?(?:\||$)/.test(FF) && !KF(FF)
-    }
-
-    function AF(FF) {
-      return FF.includes(" Strongbed")
-    }
-
-    function uF(FF) {
-      return KF(FF) || sF(FF) || AF(FF)
-    }
-    IF.d(cF, {
-      b: () => uF,
-      c: () => KF,
-      e: () => AF,
-      f: () => sF
-    })
-  },
-  39926: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => oF
-    });
-    var KF = IF(39930),
-      sF = IF(11284);
-    const AF = [],
-      uF = [],
-      iF = [],
-      bF = [];
-    for (const rF of Object.keys(sF.n))(0, KF.c)(rF) ? AF.push(rF) : (0, KF.f)(rF) && uF.push(rF), (0, KF.e)(rF) && iF.push(rF), (rF.includes(" Bed Head") || rF.includes(" Strongbed Head")) && bF.push(rF);
-    const oF = {
-      leafBeds: AF,
-      woolBeds: uF,
-      strongBeds: iF,
-      beds: [...AF, ...uF, ...iF],
-      bedHeads: bF,
-      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
-    }
-  },
-  8275: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      g: () => sF,
-      k: () => bF,
-      l: () => AF,
-      m: () => oF,
-      n: () => KF,
-      p: () => iF
-    });
-    let KF = function(FF) {
-        return FF[FF.DEFAULT = 0] = "DEFAULT", FF[FF.BOAT = 1] = "BOAT", FF[FF.GLIDER = 2] = "GLIDER", FF[FF.BALLOON = 3] = "BALLOON", FF[FF.SLEEPING = 4] = "SLEEPING", FF[FF.RIDING_MOB = 5] = "RIDING_MOB", FF[FF.CAR = 6] = "CAR", FF[FF.HOVERCRAFT = 7] = "HOVERCRAFT", FF
-      }({}),
-      sF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.OBSIDIAN = 1] = "OBSIDIAN", FF[FF.SPEED = 2] = "SPEED", FF
-      }({}),
-      AF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.IRON = 1] = "IRON", FF[FF.GOLD = 2] = "GOLD", FF[FF.DIAMOND = 3] = "DIAMOND", FF
-      }({}),
-      uF = function(FF) {
-        return FF[FF.YELLOW = 0] = "YELLOW", FF[FF.WHITE = 1] = "WHITE", FF[FF.RED = 2] = "RED", FF[FF.PURPLE = 3] = "PURPLE", FF[FF.PINK = 4] = "PINK", FF[FF.ORANGE = 5] = "ORANGE", FF[FF.MAGENTA = 6] = "MAGENTA", FF[FF.LIME = 7] = "LIME", FF[FF.LIGHT_GRAY = 8] = "LIGHT_GRAY", FF[FF.LIGHT_BLUE = 9] = "LIGHT_BLUE", FF[FF.GREEN = 10] = "GREEN", FF[FF.GRAY = 11] = "GRAY", FF[FF.CYAN = 12] = "CYAN", FF[FF.BROWN = 13] = "BROWN", FF[FF.BLUE = 14] = "BLUE", FF[FF.BLACK = 15] = "BLACK", FF
-      }({}),
-      iF = function(FF) {
-        return FF[FF.ROTATION_1 = 0] = "ROTATION_1", FF[FF.ROTATION_2 = 1] = "ROTATION_2", FF[FF.ROTATION_3 = 2] = "ROTATION_3", FF[FF.ROTATION_4 = 3] = "ROTATION_4", FF
-      }({}),
-      bF = function(FF) {
-        return FF[FF.KART = 0] = "KART", FF[FF.OFF_ROADER = 1] = "OFF_ROADER", FF[FF.CAR = 2] = "CAR", FF[FF.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", FF[FF.ARMORED_CAR = 4] = "ARMORED_CAR", FF[FF.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", FF[FF.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", FF[FF.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", FF
-      }({});
-    KF.DEFAULT, KF.BOAT, sF.SPEED, KF.GLIDER, AF.DIAMOND, KF.BALLOON, uF.BLACK, KF.SLEEPING, iF.ROTATION_4, KF.RIDING_MOB, KF.CAR, bF.MOONSTONE_MINING_DRILL, KF.HOVERCRAFT;
-    let oF = function(FF) {
-      return FF[FF.NORMAL = 0] = "NORMAL", FF[FF.GLIDING = 1] = "GLIDING", FF[FF.FLOATING = 2] = "FLOATING", FF
-    }({})
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

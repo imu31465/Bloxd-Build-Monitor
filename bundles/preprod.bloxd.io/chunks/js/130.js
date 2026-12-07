@@ -1,1119 +1,810 @@
 export const id = 130;
 export const ids = [130];
 export const modules = {
-  6695: (FF, cF) => {
-    cF.c = function(FF, cF) {
-      if (FF && cF) {
-        var IF = Array.isArray(cF) ? cF : cF.split(","),
-          KF = FF.name || "",
-          sF = (FF.type || "").toLowerCase(),
-          AF = sF.replace(/\/.*$/, "");
-        return IF.some((function(FF) {
-          var cF = FF.trim().toLowerCase();
-          return "." === cF.charAt(0) ? KF.toLowerCase().endsWith(cF) : cF.endsWith("/*") ? AF === cF.replace(/\/.*$/, "") : sF === cF
-        }))
-      }
-      return !0
+  6921: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => wb
+    });
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(1729),
+      Sb = Qb(1821),
+      rb = Qb(4551),
+      fb = Qb(810),
+      mb = Qb(4515),
+      Ab = Qb(5607),
+      Fb = Qb(1569);
+
+    function wb(bb) {
+      let {
+        game: Lb
+      } = bb;
+      const Qb = (0, fb.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Yb = (0, mb.g)(Lb, Qb),
+        wb = (0, rb.c)(Yb),
+        Xb = void 0 !== wb.blurhash;
+      return (0, Fb.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [wb.isLoading && !Xb && (0, Fb.jsx)(Sb.c, {
+          loaderType: "Secondary"
+        }), !wb.failed && (null !== wb.src || Xb) && (0, Fb.jsx)("div", {
+          className: Vb()("SchematicImage", Ab.e, {
+            SchematicImageFadeIn: wb.fadeIn && !Xb
+          }),
+          style: (0, Ab.d)(wb),
+          children: (0, Fb.jsx)(Ab.b, {
+            image: wb
+          })
+        }), wb.failed && (0, Fb.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, Fb.jsx)(Hb.b, {
+            name: "face-dizzy"
+          })
+        })]
+      })
     }
   },
-  6672: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => Qc
+  7064: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => kb
     });
-    var KF = IF(83),
-      sF = IF(6678),
-      AF = IF.n(sF);
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(6988),
+      rb = Qb(1821),
+      fb = Qb(1477),
+      mb = Qb(5234),
+      Ab = Qb(5368),
+      Fb = Qb(1729),
+      wb = Qb(5238),
+      Xb = Qb(7066),
+      Gb = Qb(7070),
+      Tb = Qb(1569);
 
-    function uF(FF, cF, IF, KF) {
-      return new(IF || (IF = Promise))((function(sF, AF) {
-        function uF(FF) {
-          try {
-            bF(KF.next(FF))
-          } catch (cF) {
-            AF(cF)
-          }
-        }
-
-        function iF(FF) {
-          try {
-            bF(KF.throw(FF))
-          } catch (cF) {
-            AF(cF)
-          }
-        }
-
-        function bF(FF) {
-          var cF;
-          FF.done ? sF(FF.value) : (cF = FF.value, cF instanceof IF ? cF : new IF((function(FF) {
-            FF(cF)
-          }))).then(uF, iF)
-        }
-        bF((KF = KF.apply(FF, cF || [])).next())
-      }))
-    }
-
-    function iF(FF, cF) {
-      var IF, KF, sF, AF, uF = {
-        label: 0,
-        sent: function() {
-          if (1 & sF[0]) throw sF[1];
-          return sF[1]
-        },
-        trys: [],
-        ops: []
-      };
-      return AF = {
-        next: iF(0),
-        throw: iF(1),
-        return: iF(2)
-      }, "function" === typeof Symbol && (AF[Symbol.iterator] = function() {
-        return this
-      }), AF;
-
-      function iF(iF) {
-        return function(bF) {
-          return function(iF) {
-            if (IF) throw new TypeError("Generator is already executing.");
-            for (; AF && (AF = 0, iF[0] && (uF = 0)), uF;) try {
-              if (IF = 1, KF && (sF = 2 & iF[0] ? KF.return : iF[0] ? KF.throw || ((sF = KF.return) && sF.call(KF), 0) : KF.next) && !(sF = sF.call(KF, iF[1])).done) return sF;
-              switch (KF = 0, sF && (iF = [2 & iF[0], sF.value]), iF[0]) {
-                case 0:
-                case 1:
-                  sF = iF;
-                  break;
-                case 4:
-                  return uF.label++, {
-                    value: iF[1],
-                    done: !1
-                  };
-                case 5:
-                  uF.label++, KF = iF[1], iF = [0];
-                  continue;
-                case 7:
-                  iF = uF.ops.pop(), uF.trys.pop();
-                  continue;
-                default:
-                  if (!(sF = (sF = uF.trys).length > 0 && sF[sF.length - 1]) && (6 === iF[0] || 2 === iF[0])) {
-                    uF = 0;
-                    continue
-                  }
-                  if (3 === iF[0] && (!sF || iF[1] > sF[0] && iF[1] < sF[3])) {
-                    uF.label = iF[1];
-                    break
-                  }
-                  if (6 === iF[0] && uF.label < sF[1]) {
-                    uF.label = sF[1], sF = iF;
-                    break
-                  }
-                  if (sF && uF.label < sF[2]) {
-                    uF.label = sF[2], uF.ops.push(iF);
-                    break
-                  }
-                  sF[2] && uF.ops.pop(), uF.trys.pop();
-                  continue
-              }
-              iF = cF.call(FF, uF)
-            } catch (bF) {
-              iF = [6, bF], KF = 0
-            } finally {
-              IF = sF = 0
-            }
-            if (5 & iF[0]) throw iF[1];
-            return {
-              value: iF[0] ? iF[1] : void 0,
-              done: !0
-            }
-          }([iF, bF])
-        }
-      }
-    }
-    Object.create;
-
-    function bF(FF, cF) {
-      var IF = "function" === typeof Symbol && FF[Symbol.iterator];
-      if (!IF) return FF;
-      var KF, sF, AF = IF.call(FF),
-        uF = [];
-      try {
-        for (;
-          (void 0 === cF || cF-- > 0) && !(KF = AF.next()).done;) uF.push(KF.value)
-      } catch (iF) {
-        sF = {
-          error: iF
-        }
-      } finally {
+    function kb(bb) {
+      let {
+        folderName: Lb,
+        onTexturePackUpdated: Vb,
+        disabled: kb = !1,
+        maxFileSizeMb: ib,
+        packOwner: ab
+      } = bb;
+      const {
+        t: lb
+      } = (0, fb.F)(), [Nb, sb] = (0, Yb.useState)(!1), [xb, zb] = (0, Yb.useState)(null), [Pb, gb] = (0, Yb.useState)(null), Jb = (0, Yb.useRef)(null);
+      async function eb(bb) {
+        sb(!0);
         try {
-          KF && !KF.done && (IF = AF.return) && IF.call(AF)
-        } finally {
-          if (sF) throw sF.error
-        }
-      }
-      return uF
-    }
-
-    function oF(FF, cF, IF) {
-      if (IF || 2 === arguments.length)
-        for (var KF, sF = 0, AF = cF.length; sF < AF; sF++) !KF && sF in cF || (KF || (KF = Array.prototype.slice.call(cF, 0, sF)), KF[sF] = cF[sF]);
-      return FF.concat(KF || Array.prototype.slice.call(cF))
-    }
-    Object.create;
-    "function" === typeof SuppressedError && SuppressedError;
-    var rF = new Map([
-      ["aac", "audio/aac"],
-      ["abw", "application/x-abiword"],
-      ["arc", "application/x-freearc"],
-      ["avif", "image/avif"],
-      ["avi", "video/x-msvideo"],
-      ["azw", "application/vnd.amazon.ebook"],
-      ["bin", "application/octet-stream"],
-      ["bmp", "image/bmp"],
-      ["bz", "application/x-bzip"],
-      ["bz2", "application/x-bzip2"],
-      ["cda", "application/x-cdf"],
-      ["csh", "application/x-csh"],
-      ["css", "text/css"],
-      ["csv", "text/csv"],
-      ["doc", "application/msword"],
-      ["docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
-      ["eot", "application/vnd.ms-fontobject"],
-      ["epub", "application/epub+zip"],
-      ["gz", "application/gzip"],
-      ["gif", "image/gif"],
-      ["heic", "image/heic"],
-      ["heif", "image/heif"],
-      ["htm", "text/html"],
-      ["html", "text/html"],
-      ["ico", "image/vnd.microsoft.icon"],
-      ["ics", "text/calendar"],
-      ["jar", "application/java-archive"],
-      ["jpeg", "image/jpeg"],
-      ["jpg", "image/jpeg"],
-      ["js", "text/javascript"],
-      ["json", "application/json"],
-      ["jsonld", "application/ld+json"],
-      ["mid", "audio/midi"],
-      ["midi", "audio/midi"],
-      ["mjs", "text/javascript"],
-      ["mp3", "audio/mpeg"],
-      ["mp4", "video/mp4"],
-      ["mpeg", "video/mpeg"],
-      ["mpkg", "application/vnd.apple.installer+xml"],
-      ["odp", "application/vnd.oasis.opendocument.presentation"],
-      ["ods", "application/vnd.oasis.opendocument.spreadsheet"],
-      ["odt", "application/vnd.oasis.opendocument.text"],
-      ["oga", "audio/ogg"],
-      ["ogv", "video/ogg"],
-      ["ogx", "application/ogg"],
-      ["opus", "audio/opus"],
-      ["otf", "font/otf"],
-      ["png", "image/png"],
-      ["pdf", "application/pdf"],
-      ["php", "application/x-httpd-php"],
-      ["ppt", "application/vnd.ms-powerpoint"],
-      ["pptx", "application/vnd.openxmlformats-officedocument.presentationml.presentation"],
-      ["rar", "application/vnd.rar"],
-      ["rtf", "application/rtf"],
-      ["sh", "application/x-sh"],
-      ["svg", "image/svg+xml"],
-      ["swf", "application/x-shockwave-flash"],
-      ["tar", "application/x-tar"],
-      ["tif", "image/tiff"],
-      ["tiff", "image/tiff"],
-      ["ts", "video/mp2t"],
-      ["ttf", "font/ttf"],
-      ["txt", "text/plain"],
-      ["vsd", "application/vnd.visio"],
-      ["wav", "audio/wav"],
-      ["weba", "audio/webm"],
-      ["webm", "video/webm"],
-      ["webp", "image/webp"],
-      ["woff", "font/woff"],
-      ["woff2", "font/woff2"],
-      ["xhtml", "application/xhtml+xml"],
-      ["xls", "application/vnd.ms-excel"],
-      ["xlsx", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"],
-      ["xml", "application/xml"],
-      ["xul", "application/vnd.mozilla.xul+xml"],
-      ["zip", "application/zip"],
-      ["7z", "application/x-7z-compressed"],
-      ["mkv", "video/x-matroska"],
-      ["mov", "video/quicktime"],
-      ["FG", "application/vnd.ms-outlook"]
-    ]);
-
-    function GF(FF, cF) {
-      var IF = function(FF) {
-        var cF = FF.name;
-        if (cF && -1 !== cF.lastIndexOf(".") && !FF.type) {
-          var IF = cF.split(".").pop().toLowerCase(),
-            KF = rF.get(IF);
-          KF && Object.defineProperty(FF, "type", {
-            value: KF,
-            writable: !1,
-            configurable: !1,
-            enumerable: !0
-          })
-        }
-        return FF
-      }(FF);
-      if ("string" !== typeof IF.path) {
-        var KF = FF.webkitRelativePath;
-        Object.defineProperty(IF, "path", {
-          value: "string" === typeof cF ? cF : "string" === typeof KF && KF.length > 0 ? KF : FF.name,
-          writable: !1,
-          configurable: !1,
-          enumerable: !0
-        })
-      }
-      return IF
-    }
-    var kF = [".DS_Store", "Thumbs.db"];
-
-    function QF(FF) {
-      return "object" === typeof FF && null !== FF
-    }
-
-    function YF(FF) {
-      return SF(FF.target.files).map((function(FF) {
-        return GF(FF)
-      }))
-    }
-
-    function zF(FF) {
-      return uF(this, void 0, void 0, (function() {
-        return iF(this, (function(cF) {
-          switch (cF.label) {
-            case 0:
-              return [4, Promise.all(FF.map((function(FF) {
-                return FF.getFile()
-              })))];
-            case 1:
-              return [2, cF.sent().map((function(FF) {
-                return GF(FF)
-              }))]
+          const Lb = await (0, mb.p)(bb);
+          if ("customGame" === ab && (0, Ab.k)(Lb)) return void zb(lb(Ab.c));
+          if (void 0 !== ib) {
+            const bb = JSON.stringify(Lb).length / 1048576;
+            if (bb > ib) return void zb(lb("customTexturePack:packTooBig", {
+              size: bb.toFixed(1),
+              max: ib
+            }))
           }
-        }))
-      }))
-    }
-
-    function BF(FF, cF) {
-      return uF(this, void 0, void 0, (function() {
-        var IF;
-        return iF(this, (function(KF) {
-          switch (KF.label) {
-            case 0:
-              return FF.items ? (IF = SF(FF.items).filter((function(FF) {
-                return "file" === FF.kind
-              })), "drop" !== cF ? [2, IF] : [4, Promise.all(IF.map(VF))]) : [3, 2];
-            case 1:
-              return [2, JF(tF(KF.sent()))];
-            case 2:
-              return [2, JF(SF(FF.files).map((function(FF) {
-                return GF(FF)
-              })))]
-          }
-        }))
-      }))
-    }
-
-    function JF(FF) {
-      return FF.filter((function(FF) {
-        return -1 === kF.indexOf(FF.name)
-      }))
-    }
-
-    function SF(FF) {
-      if (null === FF) return [];
-      for (var cF = [], IF = 0; IF < FF.length; IF++) {
-        var KF = FF[IF];
-        cF.push(KF)
-      }
-      return cF
-    }
-
-    function VF(FF) {
-      if ("function" !== typeof FF.webkitGetAsEntry) return RF(FF);
-      var cF = FF.webkitGetAsEntry();
-      return cF && cF.isDirectory ? fF(cF) : RF(FF)
-    }
-
-    function tF(FF) {
-      return FF.reduce((function(FF, cF) {
-        return oF(oF([], bF(FF), !1), bF(Array.isArray(cF) ? tF(cF) : [cF]), !1)
-      }), [])
-    }
-
-    function RF(FF) {
-      var cF = FF.getAsFile();
-      if (!cF) return Promise.reject("".concat(FF, " is not a File"));
-      var IF = GF(cF);
-      return Promise.resolve(IF)
-    }
-
-    function pF(FF) {
-      return uF(this, void 0, void 0, (function() {
-        return iF(this, (function(cF) {
-          return [2, FF.isDirectory ? fF(FF) : MF(FF)]
-        }))
-      }))
-    }
-
-    function fF(FF) {
-      var cF = FF.createReader();
-      return new Promise((function(FF, IF) {
-        var KF = [];
-        ! function sF() {
-          var AF = this;
-          cF.readEntries((function(cF) {
-            return uF(AF, void 0, void 0, (function() {
-              var AF, uF, bF;
-              return iF(this, (function(iF) {
-                switch (iF.label) {
-                  case 0:
-                    if (cF.length) return [3, 5];
-                    iF.label = 1;
-                  case 1:
-                    return iF.trys.push([1, 3, , 4]), [4, Promise.all(KF)];
-                  case 2:
-                    return AF = iF.sent(), FF(AF), [3, 4];
-                  case 3:
-                    return uF = iF.sent(), IF(uF), [3, 4];
-                  case 4:
-                    return [3, 6];
-                  case 5:
-                    bF = Promise.all(cF.map(pF)), KF.push(bF), sF(), iF.label = 6;
-                  case 6:
-                    return [2]
-                }
+          zb(null), gb(null), Vb(Lb), Jb.current = Lb,
+            function(bb, Lb) {
+              const Yb = bb.modelOverrides;
+              Yb && Promise.all([Qb.e(261), Qb.e(260)]).then((() => Qb(37042))).then((Qb => {
+                let {
+                  packDisplayName: Vb,
+                  refusedPackModels: Hb,
+                  packModelSummary: Sb
+                } = Qb;
+                const rb = Vb(bb.metaData);
+                Lb(Sb(rb, Hb(rb, Yb, !1)))
+              })).catch((bb => {
+                console.error("Checking the texture pack's models failed:", bb)
               }))
+            }(Lb, (bb => {
+              Jb.current === Lb && gb(bb)
             }))
-          }), (function(FF) {
-            IF(FF)
-          }))
-        }()
-      }))
-    }
-
-    function MF(FF) {
-      return uF(this, void 0, void 0, (function() {
-        return iF(this, (function(cF) {
-          return [2, new Promise((function(cF, IF) {
-            FF.file((function(IF) {
-              var KF = GF(IF, FF.fullPath);
-              cF(KF)
-            }), (function(FF) {
-              IF(FF)
-            }))
-          }))]
-        }))
-      }))
-    }
-    var eF = IF(6695);
-
-    function DF(FF) {
-      return function(FF) {
-        if (Array.isArray(FF)) return PF(FF)
-      }(FF) || function(FF) {
-        if ("undefined" !== typeof Symbol && null != FF[Symbol.iterator] || null != FF["@@iterator"]) return Array.from(FF)
-      }(FF) || qF(FF) || function() {
-        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }()
-    }
-
-    function LF(FF, cF) {
-      var IF = Object.keys(FF);
-      if (Object.getOwnPropertySymbols) {
-        var KF = Object.getOwnPropertySymbols(FF);
-        cF && (KF = KF.filter((function(cF) {
-          return Object.getOwnPropertyDescriptor(FF, cF).enumerable
-        }))), IF.push.apply(IF, KF)
-      }
-      return IF
-    }
-
-    function CF(FF) {
-      for (var cF = 1; cF < arguments.length; cF++) {
-        var IF = null != arguments[cF] ? arguments[cF] : {};
-        cF % 2 ? LF(Object(IF), !0).forEach((function(cF) {
-          xF(FF, cF, IF[cF])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(FF, Object.getOwnPropertyDescriptors(IF)) : LF(Object(IF)).forEach((function(cF) {
-          Object.defineProperty(FF, cF, Object.getOwnPropertyDescriptor(IF, cF))
-        }))
-      }
-      return FF
-    }
-
-    function xF(FF, cF, IF) {
-      return cF in FF ? Object.defineProperty(FF, cF, {
-        value: IF,
-        enumerable: !0,
-        configurable: !0,
-        writable: !0
-      }) : FF[cF] = IF, FF
-    }
-
-    function aF(FF, cF) {
-      return function(FF) {
-        if (Array.isArray(FF)) return FF
-      }(FF) || function(FF, cF) {
-        var IF = null == FF ? null : "undefined" !== typeof Symbol && FF[Symbol.iterator] || FF["@@iterator"];
-        if (null == IF) return;
-        var KF, sF, AF = [],
-          uF = !0,
-          iF = !1;
-        try {
-          for (IF = IF.call(FF); !(uF = (KF = IF.next()).done) && (AF.push(KF.value), !cF || AF.length !== cF); uF = !0);
-        } catch (bF) {
-          iF = !0, sF = bF
+        } catch (Lb) {
+          if (Lb instanceof wb.e) {
+            const bb = "customTexturePack:invalidPack" !== Lb.translationKey || (0, Gb.c)() ? Lb.translationKey : "customTexturePack:invalidPackZip";
+            zb((0, Xb.i)(lb, bb, Lb.params))
+          } else console.error("Couldn't read the texture pack", Lb), zb(lb("customTexturePack:errorTitle"))
         } finally {
-          try {
-            uF || null == IF.return || IF.return()
-          } finally {
-            if (iF) throw sF
-          }
+          sb(!1)
         }
-        return AF
-      }(FF, cF) || qF(FF, cF) || function() {
-        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }()
-    }
-
-    function qF(FF, cF) {
-      if (FF) {
-        if ("string" === typeof FF) return PF(FF, cF);
-        var IF = Object.prototype.toString.call(FF).slice(8, -1);
-        return "Object" === IF && FF.constructor && (IF = FF.constructor.name), "Map" === IF || "Set" === IF ? Array.from(FF) : "Arguments" === IF || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(IF) ? PF(FF, cF) : void 0
       }
-    }
-
-    function PF(FF, cF) {
-      (null == cF || cF > FF.length) && (cF = FF.length);
-      for (var IF = 0, KF = new Array(cF); IF < cF; IF++) KF[IF] = FF[IF];
-      return KF
-    }
-    var TF = "file-invalid-type",
-      dF = "file-too-large",
-      XF = "file-too-small",
-      yF = "too-many-files",
-      lF = function(FF) {
-        FF = Array.isArray(FF) && 1 === FF.length ? FF[0] : FF;
-        var cF = Array.isArray(FF) ? "one of ".concat(FF.join(", ")) : FF;
-        return {
-          code: TF,
-          message: "File type must be ".concat(cF)
-        }
-      },
-      HF = function(FF) {
-        return {
-          code: dF,
-          message: "File is larger than ".concat(FF, " ").concat(1 === FF ? "byte" : "bytes")
-        }
-      },
-      OF = function(FF) {
-        return {
-          code: XF,
-          message: "File is smaller than ".concat(FF, " ").concat(1 === FF ? "byte" : "bytes")
-        }
-      },
-      UF = {
-        code: yF,
-        message: "Too many files"
-      };
-
-    function hF(FF, cF) {
-      var IF = "application/x-moz-file" === FF.type || (0, eF.c)(FF, cF);
-      return [IF, IF ? null : lF(cF)]
-    }
-
-    function mF(FF, cF, IF) {
-      if (nF(FF.size))
-        if (nF(cF) && nF(IF)) {
-          if (FF.size > IF) return [!1, HF(IF)];
-          if (FF.size < cF) return [!1, OF(cF)]
-        } else {
-          if (nF(cF) && FF.size < cF) return [!1, OF(cF)];
-          if (nF(IF) && FF.size > IF) return [!1, HF(IF)]
-        } return [!0, null]
-    }
-
-    function nF(FF) {
-      return void 0 !== FF && null !== FF
-    }
-
-    function ZF(FF) {
-      return "function" === typeof FF.isPropagationStopped ? FF.isPropagationStopped() : "undefined" !== typeof FF.cancelBubble && FF.cancelBubble
-    }
-
-    function jF(FF) {
-      return FF.dataTransfer ? Array.prototype.some.call(FF.dataTransfer.types, (function(FF) {
-        return "Files" === FF || "application/x-moz-file" === FF
-      })) : !!FF.target && !!FF.target.files
-    }
-
-    function NF(FF) {
-      FF.preventDefault()
-    }
-
-    function wF() {
-      for (var FF = arguments.length, cF = new Array(FF), IF = 0; IF < FF; IF++) cF[IF] = arguments[IF];
-      return function(FF) {
-        for (var IF = arguments.length, KF = new Array(IF > 1 ? IF - 1 : 0), sF = 1; sF < IF; sF++) KF[sF - 1] = arguments[sF];
-        return cF.some((function(cF) {
-          return !ZF(FF) && cF && cF.apply(void 0, [FF].concat(KF)), ZF(FF)
-        }))
-      }
-    }
-
-    function EF(FF) {
-      return "audio/*" === FF || "video/*" === FF || "image/*" === FF || "text/*" === FF || /\w+\/[-+.\w]+/g.test(FF)
-    }
-
-    function gF(FF) {
-      return /^.*\.[\w]+$/.test(FF)
-    }
-    var WF = ["children"],
-      vF = ["open"],
-      Fc = ["refKey", "role", "onKeyDown", "onFocus", "onBlur", "onClick", "onDragEnter", "onDragOver", "onDragLeave", "onDrop"],
-      cc = ["refKey", "onChange", "onClick"];
-
-    function Ic(FF) {
-      return function(FF) {
-        if (Array.isArray(FF)) return Ac(FF)
-      }(FF) || function(FF) {
-        if ("undefined" !== typeof Symbol && null != FF[Symbol.iterator] || null != FF["@@iterator"]) return Array.from(FF)
-      }(FF) || sc(FF) || function() {
-        throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }()
-    }
-
-    function Kc(FF, cF) {
-      return function(FF) {
-        if (Array.isArray(FF)) return FF
-      }(FF) || function(FF, cF) {
-        var IF = null == FF ? null : "undefined" !== typeof Symbol && FF[Symbol.iterator] || FF["@@iterator"];
-        if (null == IF) return;
-        var KF, sF, AF = [],
-          uF = !0,
-          iF = !1;
-        try {
-          for (IF = IF.call(FF); !(uF = (KF = IF.next()).done) && (AF.push(KF.value), !cF || AF.length !== cF); uF = !0);
-        } catch (bF) {
-          iF = !0, sF = bF
-        } finally {
-          try {
-            uF || null == IF.return || IF.return()
-          } finally {
-            if (iF) throw sF
-          }
-        }
-        return AF
-      }(FF, cF) || sc(FF, cF) || function() {
-        throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }()
-    }
-
-    function sc(FF, cF) {
-      if (FF) {
-        if ("string" === typeof FF) return Ac(FF, cF);
-        var IF = Object.prototype.toString.call(FF).slice(8, -1);
-        return "Object" === IF && FF.constructor && (IF = FF.constructor.name), "Map" === IF || "Set" === IF ? Array.from(FF) : "Arguments" === IF || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(IF) ? Ac(FF, cF) : void 0
-      }
-    }
-
-    function Ac(FF, cF) {
-      (null == cF || cF > FF.length) && (cF = FF.length);
-      for (var IF = 0, KF = new Array(cF); IF < cF; IF++) KF[IF] = FF[IF];
-      return KF
-    }
-
-    function uc(FF, cF) {
-      var IF = Object.keys(FF);
-      if (Object.getOwnPropertySymbols) {
-        var KF = Object.getOwnPropertySymbols(FF);
-        cF && (KF = KF.filter((function(cF) {
-          return Object.getOwnPropertyDescriptor(FF, cF).enumerable
-        }))), IF.push.apply(IF, KF)
-      }
-      return IF
-    }
-
-    function ic(FF) {
-      for (var cF = 1; cF < arguments.length; cF++) {
-        var IF = null != arguments[cF] ? arguments[cF] : {};
-        cF % 2 ? uc(Object(IF), !0).forEach((function(cF) {
-          bc(FF, cF, IF[cF])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(FF, Object.getOwnPropertyDescriptors(IF)) : uc(Object(IF)).forEach((function(cF) {
-          Object.defineProperty(FF, cF, Object.getOwnPropertyDescriptor(IF, cF))
-        }))
-      }
-      return FF
-    }
-
-    function bc(FF, cF, IF) {
-      return cF in FF ? Object.defineProperty(FF, cF, {
-        value: IF,
-        enumerable: !0,
-        configurable: !0,
-        writable: !0
-      }) : FF[cF] = IF, FF
-    }
-
-    function oc(FF, cF) {
-      if (null == FF) return {};
-      var IF, KF, sF = function(FF, cF) {
-        if (null == FF) return {};
-        var IF, KF, sF = {},
-          AF = Object.keys(FF);
-        for (KF = 0; KF < AF.length; KF++) IF = AF[KF], cF.indexOf(IF) >= 0 || (sF[IF] = FF[IF]);
-        return sF
-      }(FF, cF);
-      if (Object.getOwnPropertySymbols) {
-        var AF = Object.getOwnPropertySymbols(FF);
-        for (KF = 0; KF < AF.length; KF++) IF = AF[KF], cF.indexOf(IF) >= 0 || Object.prototype.propertyIsEnumerable.call(FF, IF) && (sF[IF] = FF[IF])
-      }
-      return sF
-    }
-    var rc = (0, KF.forwardRef)((function(FF, cF) {
-      var IF = FF.children,
-        sF = Qc(oc(FF, WF)),
-        AF = sF.open,
-        uF = oc(sF, vF);
-      return (0, KF.useImperativeHandle)(cF, (function() {
-        return {
-          open: AF
-        }
-      }), [AF]), KF.createElement(KF.Fragment, null, IF(ic(ic({}, uF), {}, {
-        open: AF
-      })))
-    }));
-    rc.displayName = "Dropzone";
-    var Gc = {
-      disabled: !1,
-      getFilesFromEvent: function(FF) {
-        return uF(this, void 0, void 0, (function() {
-          return iF(this, (function(cF) {
-            return QF(FF) && QF(FF.dataTransfer) ? [2, BF(FF.dataTransfer, FF.type)] : function(FF) {
-              return QF(FF) && QF(FF.target)
-            }(FF) ? [2, YF(FF)] : Array.isArray(FF) && FF.every((function(FF) {
-              return "getFile" in FF && "function" === typeof FF.getFile
-            })) ? [2, zF(FF)] : [2, []]
-          }))
-        }))
-      },
-      maxSize: 1 / 0,
-      minSize: 0,
-      multiple: !0,
-      maxFiles: 0,
-      preventDropOnDocument: !0,
-      noClick: !1,
-      noKeyboard: !1,
-      noDrag: !1,
-      noDragEventsBubbling: !1,
-      validator: null,
-      useFsAccessApi: !0,
-      autoFocus: !1
-    };
-    rc.defaultProps = Gc, rc.propTypes = {
-      children: AF().func,
-      accept: AF().objectOf(AF().arrayOf(AF().string)),
-      multiple: AF().bool,
-      preventDropOnDocument: AF().bool,
-      noClick: AF().bool,
-      noKeyboard: AF().bool,
-      noDrag: AF().bool,
-      noDragEventsBubbling: AF().bool,
-      minSize: AF().number,
-      maxSize: AF().number,
-      maxFiles: AF().number,
-      disabled: AF().bool,
-      getFilesFromEvent: AF().func,
-      onFileDialogCancel: AF().func,
-      onFileDialogOpen: AF().func,
-      useFsAccessApi: AF().bool,
-      autoFocus: AF().bool,
-      onDragEnter: AF().func,
-      onDragLeave: AF().func,
-      onDragOver: AF().func,
-      onDrop: AF().func,
-      onDropAccepted: AF().func,
-      onDropRejected: AF().func,
-      onError: AF().func,
-      validator: AF().func
-    };
-    var kc = {
-      Qm: !1,
-      isFileDialogActive: !1,
-      isDragActive: !1,
-      isDragAccept: !1,
-      isDragReject: !1,
-      acceptedFiles: [],
-      fileRejections: []
-    };
-
-    function Qc() {
-      var FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-        cF = ic(ic({}, Gc), FF),
-        IF = cF.accept,
-        sF = cF.disabled,
-        AF = cF.getFilesFromEvent,
-        uF = cF.maxSize,
-        iF = cF.minSize,
-        bF = cF.multiple,
-        oF = cF.maxFiles,
-        rF = cF.onDragEnter,
-        GF = cF.onDragLeave,
-        kF = cF.onDragOver,
-        QF = cF.onDrop,
-        YF = cF.onDropAccepted,
-        zF = cF.onDropRejected,
-        BF = cF.onFileDialogCancel,
-        JF = cF.onFileDialogOpen,
-        SF = cF.useFsAccessApi,
-        VF = cF.autoFocus,
-        tF = cF.preventDropOnDocument,
-        RF = cF.noClick,
-        pF = cF.noKeyboard,
-        fF = cF.noDrag,
-        MF = cF.noDragEventsBubbling,
-        eF = cF.onError,
-        LF = cF.validator,
-        qF = (0, KF.useMemo)((function() {
-          return function(FF) {
-            if (nF(FF)) return Object.entries(FF).reduce((function(FF, cF) {
-              var IF = aF(cF, 2),
-                KF = IF[0],
-                sF = IF[1];
-              return [].concat(DF(FF), [KF], DF(sF))
-            }), []).filter((function(FF) {
-              return EF(FF) || gF(FF)
-            })).join(",")
-          }(IF)
-        }), [IF]),
-        PF = (0, KF.useMemo)((function() {
-          return function(FF) {
-            return nF(FF) ? [{
-              description: "Files",
-              accept: Object.entries(FF).filter((function(FF) {
-                var cF = aF(FF, 2),
-                  IF = cF[0],
-                  KF = cF[1],
-                  sF = !0;
-                return EF(IF) || (console.warn('Skipped "'.concat(IF, '" because it is not a valid MIME type. Check https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types for a list of valid MIME types.')), sF = !1), Array.isArray(KF) && KF.every(gF) || (console.warn('Skipped "'.concat(IF, '" because an invalid file extension was provided.')), sF = !1), sF
-              })).reduce((function(FF, cF) {
-                var IF = aF(cF, 2),
-                  KF = IF[0],
-                  sF = IF[1];
-                return CF(CF({}, FF), {}, xF({}, KF, sF))
-              }), {})
-            }] : FF
-          }(IF)
-        }), [IF]),
-        TF = (0, KF.useMemo)((function() {
-          return "function" === typeof JF ? JF : zc
-        }), [JF]),
-        dF = (0, KF.useMemo)((function() {
-          return "function" === typeof BF ? BF : zc
-        }), [BF]),
-        XF = (0, KF.useRef)(null),
-        yF = (0, KF.useRef)(null),
-        lF = Kc((0, KF.useReducer)(Yc, kc), 2),
-        HF = lF[0],
-        OF = lF[1],
-        WF = HF.Qm,
-        vF = HF.isFileDialogActive,
-        sc = (0, KF.useRef)("undefined" !== typeof window && window.isSecureContext && SF && "showOpenFilePicker" in window),
-        Ac = function() {
-          !sc.current && vF && setTimeout((function() {
-            yF.current && (yF.current.files.length || (OF({
-              type: "closeDialog"
-            }), dF()))
-          }), 300)
-        };
-      (0, KF.useEffect)((function() {
-        return window.addEventListener("focus", Ac, !1),
-          function() {
-            window.removeEventListener("focus", Ac, !1)
-          }
-      }), [yF, vF, dF, sc]);
-      var uc = (0, KF.useRef)([]),
-        rc = function(FF) {
-          XF.current && XF.current.contains(FF.target) || (FF.preventDefault(), uc.current = [])
-        };
-      (0, KF.useEffect)((function() {
-        return tF && (document.addEventListener("dragover", NF, !1), document.addEventListener("drop", rc, !1)),
-          function() {
-            tF && (document.removeEventListener("dragover", NF), document.removeEventListener("drop", rc))
-          }
-      }), [XF, tF]), (0, KF.useEffect)((function() {
-        return !sF && VF && XF.current && XF.current.focus(),
-          function() {}
-      }), [XF, VF, sF]);
-      var Qc = (0, KF.useCallback)((function(FF) {
-          eF ? eF(FF) : console.error(FF)
-        }), [eF]),
-        Bc = (0, KF.useCallback)((function(FF) {
-          FF.preventDefault(), FF.persist(), xc(FF), uc.current = [].concat(Ic(uc.current), [FF.target]), jF(FF) && Promise.resolve(AF(FF)).then((function(cF) {
-            if (!ZF(FF) || MF) {
-              var IF = cF.length,
-                KF = IF > 0 && function(FF) {
-                  var cF = FF.files,
-                    IF = FF.accept,
-                    KF = FF.minSize,
-                    sF = FF.maxSize,
-                    AF = FF.multiple,
-                    uF = FF.maxFiles,
-                    iF = FF.validator;
-                  return !(!AF && cF.length > 1 || AF && uF >= 1 && cF.length > uF) && cF.every((function(FF) {
-                    var cF = aF(hF(FF, IF), 1)[0],
-                      AF = aF(mF(FF, KF, sF), 1)[0],
-                      uF = iF ? iF(FF) : null;
-                    return cF && AF && !uF
-                  }))
-                }({
-                  files: cF,
-                  accept: qF,
-                  minSize: iF,
-                  maxSize: uF,
-                  multiple: bF,
-                  maxFiles: oF,
-                  validator: LF
-                });
-              OF({
-                isDragAccept: KF,
-                isDragReject: IF > 0 && !KF,
-                isDragActive: !0,
-                type: "setDraggedFiles"
-              }), rF && rF(FF)
-            }
-          })).catch((function(FF) {
-            return Qc(FF)
-          }))
-        }), [AF, rF, Qc, MF, qF, iF, uF, bF, oF, LF]),
-        Jc = (0, KF.useCallback)((function(FF) {
-          FF.preventDefault(), FF.persist(), xc(FF);
-          var cF = jF(FF);
-          if (cF && FF.dataTransfer) try {
-            FF.dataTransfer.dropEffect = "copy"
-          } catch (IF) {}
-          return cF && kF && kF(FF), !1
-        }), [kF, MF]),
-        Sc = (0, KF.useCallback)((function(FF) {
-          FF.preventDefault(), FF.persist(), xc(FF);
-          var cF = uc.current.filter((function(FF) {
-              return XF.current && XF.current.contains(FF)
-            })),
-            IF = cF.indexOf(FF.target); - 1 !== IF && cF.splice(IF, 1), uc.current = cF, cF.length > 0 || (OF({
-            type: "setDraggedFiles",
-            isDragActive: !1,
-            isDragAccept: !1,
-            isDragReject: !1
-          }), jF(FF) && GF && GF(FF))
-        }), [XF, GF, MF]),
-        Vc = (0, KF.useCallback)((function(FF, cF) {
-          var IF = [],
-            KF = [];
-          FF.forEach((function(FF) {
-            var cF = Kc(hF(FF, qF), 2),
-              sF = cF[0],
-              AF = cF[1],
-              bF = Kc(mF(FF, iF, uF), 2),
-              oF = bF[0],
-              rF = bF[1],
-              GF = LF ? LF(FF) : null;
-            if (sF && oF && !GF) IF.push(FF);
-            else {
-              var kF = [AF, rF];
-              GF && (kF = kF.concat(GF)), KF.push({
-                file: FF,
-                errors: kF.filter((function(FF) {
-                  return FF
-                }))
-              })
-            }
-          })), (!bF && IF.length > 1 || bF && oF >= 1 && IF.length > oF) && (IF.forEach((function(FF) {
-            KF.push({
-              file: FF,
-              errors: [UF]
+      const {
+        getRootProps: Kb,
+        getInputProps: pb,
+        isDragActive: Mb,
+        open: ob
+      } = (0, Sb.c)({
+        onDrop: eb,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: kb
+      });
+      return (0, Tb.jsxs)("div", {
+        className: "CustomTexturePackContainer",
+        children: [(0, Tb.jsxs)("div", {
+          className: "CustomTextureWarning",
+          children: [lb("settingsMenu:customTextureWarning"), ".", (0, Tb.jsx)("br", {}), lb("settingsMenu:viewDocumentation"), ":", " ", (0, Tb.jsx)("a", {
+            href: "https://github.com/Bloxdy/texturePacks",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "github.com/Bloxdy/texturePacks"
+          })]
+        }), xb && (0, Tb.jsxs)("div", {
+          className: "CustomTextureError",
+          children: [lb("general:error"), ": ", xb]
+        }), Pb && (0, Tb.jsx)("div", {
+          className: "CustomTextureError",
+          children: Pb
+        }), (0, Tb.jsxs)("div", {
+          ...Kb({
+            className: Hb()("CustomTextureFolderUpload", {
+              ActiveDrag: Mb,
+              Disabled: kb
             })
-          })), IF.splice(0)), OF({
-            acceptedFiles: IF,
-            fileRejections: KF,
-            type: "setFiles"
-          }), QF && QF(IF, KF, cF), KF.length > 0 && zF && zF(KF, cF), IF.length > 0 && YF && YF(IF, cF)
-        }), [OF, bF, qF, iF, uF, oF, QF, YF, zF, LF]),
-        tc = (0, KF.useCallback)((function(FF) {
-          FF.preventDefault(), FF.persist(), xc(FF), uc.current = [], jF(FF) && Promise.resolve(AF(FF)).then((function(cF) {
-            ZF(FF) && !MF || Vc(cF, FF)
-          })).catch((function(FF) {
-            return Qc(FF)
-          })), OF({
-            type: "reset"
-          })
-        }), [AF, Vc, Qc, MF]),
-        Rc = (0, KF.useCallback)((function() {
-          if (sc.current) {
-            OF({
-              type: "openDialog"
-            }), TF();
-            var FF = {
-              multiple: bF,
-              types: PF
-            };
-            window.showOpenFilePicker(FF).then((function(FF) {
-              return AF(FF)
-            })).then((function(FF) {
-              Vc(FF, null), OF({
-                type: "closeDialog"
+          }),
+          children: [(0, Tb.jsx)("input", {
+            ...pb({
+              webkitdirectory: "true"
+            })
+          }), Nb && (0, Tb.jsx)("div", {
+            className: "CustomTextureFolderUploadLoading",
+            children: (0, Tb.jsx)(rb.c, {})
+          }), !Nb && !Mb && Lb && (0, Tb.jsxs)(Tb.Fragment, {
+            children: [(0, Tb.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon Active",
+              children: (0, Tb.jsx)(Fb.b, {
+                name: "folder-image"
               })
-            })).catch((function(FF) {
-              var cF;
-              (cF = FF) instanceof DOMException && ("AbortError" === cF.name || cF.code === cF.ABORT_ERR) ? (dF(FF), OF({
-                type: "closeDialog"
-              })) : ! function(FF) {
-                return FF instanceof DOMException && ("SecurityError" === FF.name || FF.code === FF.SECURITY_ERR)
-              }(FF) ? Qc(FF) : (sc.current = !1, yF.current ? (yF.current.value = null, yF.current.click()) : Qc(new Error("Cannot open the file picker because the https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API is not supported and no <input> was provided.")))
-            }))
-          } else yF.current && (OF({
-            type: "openDialog"
-          }), TF(), yF.current.value = null, yF.current.click())
-        }), [OF, TF, dF, SF, Vc, Qc, PF, bF]),
-        pc = (0, KF.useCallback)((function(FF) {
-          XF.current && XF.current.isEqualNode(FF.target) && (" " !== FF.key && "Enter" !== FF.key && 32 !== FF.keyCode && 13 !== FF.keyCode || (FF.preventDefault(), Rc()))
-        }), [XF, Rc]),
-        fc = (0, KF.useCallback)((function() {
-          OF({
-            type: "focus"
-          })
-        }), []),
-        Mc = (0, KF.useCallback)((function() {
-          OF({
-            type: "blur"
-          })
-        }), []),
-        ec = (0, KF.useCallback)((function() {
-          RF || (! function() {
-            var FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.navigator.userAgent;
-            return function(FF) {
-              return -1 !== FF.indexOf("MSIE") || -1 !== FF.indexOf("Trident/")
-            }(FF) || function(FF) {
-              return -1 !== FF.indexOf("Edge/")
-            }(FF)
-          }() ? Rc() : setTimeout(Rc, 0))
-        }), [RF, Rc]),
-        Dc = function(FF) {
-          return sF ? null : FF
-        },
-        Lc = function(FF) {
-          return pF ? null : Dc(FF)
-        },
-        Cc = function(FF) {
-          return fF ? null : Dc(FF)
-        },
-        xc = function(FF) {
-          MF && FF.stopPropagation()
-        },
-        ac = (0, KF.useMemo)((function() {
-          return function() {
-            var FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-              cF = FF.refKey,
-              IF = void 0 === cF ? "ref" : cF,
-              KF = FF.role,
-              AF = FF.onKeyDown,
-              uF = FF.onFocus,
-              iF = FF.onBlur,
-              bF = FF.onClick,
-              oF = FF.onDragEnter,
-              rF = FF.onDragOver,
-              GF = FF.onDragLeave,
-              kF = FF.onDrop,
-              QF = oc(FF, Fc);
-            return ic(ic(bc({
-              onKeyDown: Lc(wF(AF, pc)),
-              onFocus: Lc(wF(uF, fc)),
-              onBlur: Lc(wF(iF, Mc)),
-              onClick: Dc(wF(bF, ec)),
-              onDragEnter: Cc(wF(oF, Bc)),
-              onDragOver: Cc(wF(rF, Jc)),
-              onDragLeave: Cc(wF(GF, Sc)),
-              onDrop: Cc(wF(kF, tc)),
-              role: "string" === typeof KF && "" !== KF ? KF : "presentation"
-            }, IF, XF), sF || pF ? {} : {
-              tabIndex: 0
-            }), QF)
+            }), (0, Tb.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions Active",
+              children: Lb
+            })]
+          }), !Nb && (Mb || !Lb) && (0, Tb.jsxs)(Tb.Fragment, {
+            children: [(0, Tb.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon",
+              children: (0, Tb.jsx)(Fb.b, {
+                name: "up-from-bracket"
+              })
+            }), (0, Tb.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions",
+              children: lb((0, Gb.c)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+            })]
+          }), !Nb && (0, Tb.jsx)(Gb.b, {
+            disabled: kb,
+            openFolderPicker: ob,
+            onFiles: bb => {
+              eb(bb)
+            }
+          })]
+        })]
+      })
+    }
+  },
+  7070: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Ab,
+      c: () => mb
+    });
+    var Yb = Qb(73),
+      Vb = Qb(1811),
+      Hb = Qb(1477),
+      Sb = Qb(111),
+      rb = Qb(5178),
+      fb = Qb(1569);
+
+    function mb() {
+      return !(0, Sb.isMobile)()
+    }
+
+    function Ab(bb) {
+      let {
+        disabled: Lb,
+        openFolderPicker: Qb,
+        onFiles: Sb
+      } = bb;
+      const {
+        t: Ab
+      } = (0, Hb.F)(), Fb = (0, Yb.useRef)(null);
+      return (0, fb.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, fb.jsx)("input", {
+          ref: Fb,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(bb) {
+            const Lb = Array.from(bb.target.files);
+            bb.target.value = "", Sb(Lb)
           }
-        }), [XF, pc, fc, Mc, ec, Bc, Jc, Sc, tc, pF, fF, sF]),
-        qc = (0, KF.useCallback)((function(FF) {
-          FF.stopPropagation()
-        }), []),
-        Pc = (0, KF.useMemo)((function() {
-          return function() {
-            var FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-              cF = FF.refKey,
-              IF = void 0 === cF ? "ref" : cF,
-              KF = FF.onChange,
-              sF = FF.onClick,
-              AF = oc(FF, cc);
-            return ic(ic({}, bc({
-              accept: qF,
-              multiple: bF,
-              type: "file",
-              style: {
-                display: "none"
-              },
-              onChange: Dc(wF(KF, tc)),
-              onClick: Dc(wF(sF, qc)),
-              tabIndex: -1
-            }, IF, yF)), AF)
-          }
-        }), [yF, IF, bF, tc, sF]);
-      return ic(ic({}, HF), {}, {
-        Qm: WF && !sF,
-        getRootProps: ac,
-        getInputProps: Pc,
-        rootRef: XF,
-        inputRef: yF,
-        open: Dc(Rc)
+        }), mb() && (0, fb.jsx)(Vb.e, {
+          disabled: Lb,
+          onClick: Qb,
+          children: Ab("general:chooseFolder")
+        }), (0, fb.jsx)(Vb.e, {
+          disabled: Lb,
+          onClick: () => {
+            (0, rb.g)(Fb.current)
+          },
+          children: Ab("general:chooseZip")
+        })]
+      })
+    }
+  },
+  7026: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Gb,
+      g: () => Nb,
+      j: () => Tb,
+      k: () => lb
+    });
+    var Yb = Qb(73),
+      Vb = Qb(7034),
+      Hb = Qb(5878),
+      Sb = Qb(1710),
+      rb = Qb(4449),
+      fb = Qb(1385),
+      mb = Qb.n(fb),
+      Ab = Qb(1694),
+      Fb = Qb(2169),
+      wb = Qb(7060),
+      Xb = Qb(1569);
+
+    function Gb(bb) {
+      let {
+        label: Lb,
+        onClick: Qb,
+        checked: Yb,
+        circleInfoText: Vb,
+        className: rb,
+        disabled: fb,
+        note: Ab
+      } = bb;
+      return (0, Xb.jsxs)("div", {
+        "aria-disabled": fb || void 0,
+        "data-pad-focusable": !0,
+        className: mb()("SettingBox CheckboxContainer", {
+          [rb]: rb,
+          SettingBoxDisabled: fb
+        }),
+        onClick: () => {
+          fb || Qb(!Yb)
+        },
+        children: [(0, Xb.jsxs)("div", {
+          className: "CheckboxInputAndText",
+          children: [(0, Xb.jsx)("label", {
+            className: "CheckboxClickableLabel",
+            children: (0, Xb.jsx)(Hb.c, {
+              className: "SettingsCheckbox",
+              checked: Yb,
+              disabled: fb,
+              onChange: () => {}
+            })
+          }), (0, Xb.jsxs)("div", {
+            className: "CheckboxText",
+            children: [Lb, Vb && (0, Xb.jsx)("span", {
+              onClick: bb => bb.stopPropagation(),
+              children: (0, Xb.jsx)(Sb.c, {
+                className: "SettingsTextInputCircleInfo",
+                hoverInfo: Vb
+              })
+            })]
+          })]
+        }), Ab && (0, Xb.jsx)("div", {
+          className: "SettingNote",
+          children: Ab
+        })]
       })
     }
 
-    function Yc(FF, cF) {
-      switch (cF.type) {
-        case "focus":
-          return ic(ic({}, FF), {}, {
-            Qm: !0
-          });
-        case "blur":
-          return ic(ic({}, FF), {}, {
-            Qm: !1
-          });
-        case "openDialog":
-          return ic(ic({}, kc), {}, {
-            isFileDialogActive: !0
-          });
-        case "closeDialog":
-          return ic(ic({}, FF), {}, {
-            isFileDialogActive: !1
-          });
-        case "setDraggedFiles":
-          return ic(ic({}, FF), {}, {
-            isDragActive: cF.isDragActive,
-            isDragAccept: cF.isDragAccept,
-            isDragReject: cF.isDragReject
-          });
-        case "setFiles":
-          return ic(ic({}, FF), {}, {
-            acceptedFiles: cF.acceptedFiles,
-            fileRejections: cF.fileRejections
-          });
-        case "reset":
-          return ic({}, kc);
-        default:
-          return FF
+    function Tb(bb) {
+      let {
+        name: Lb,
+        onChange: Qb,
+        min: Vb,
+        max: Hb,
+        step: rb,
+        initValue: fb,
+        circleInfoText: Ab,
+        format: Fb,
+        formatLabel: wb = Fb,
+        className: Gb,
+        padStep: Tb,
+        disabled: kb = !1,
+        selectableMax: ib,
+        cappedNote: lb,
+        cappedNoteOnPush: Nb = !1,
+        note: sb,
+        onChangeComplete: xb,
+        labelAction: zb
+      } = bb;
+      const [Pb, gb] = (0, Yb.useState)(fb), Jb = (0, Yb.useRef)(fb), [eb, Kb] = (0, Yb.useState)(!1);
+      (0, Yb.useEffect)((() => {
+        fb !== Jb.current && Kb(!1), Jb.current = fb, gb(fb)
+      }), [fb]), (0, Yb.useEffect)((() => {
+        Kb(!1)
+      }), [ib]);
+      const pb = void 0 !== ib && ib < Hb,
+        Mb = pb ? {
+          "--slider-selectable": (ib - Vb) / (Hb - Vb)
+        } : void 0,
+        ob = pb && lb && (!Nb || eb) ? lb : sb,
+        jb = (0, Xb.jsxs)("div", {
+          className: "SliderText",
+          children: [`${Lb}: ${wb?wb(Pb):Pb}`, Ab && (0, Xb.jsx)(Sb.c, {
+            className: "SettingsTextInputCircleInfo",
+            hoverInfo: Ab
+          })]
+        });
+      return (0, Xb.jsxs)("div", {
+        className: mb()("SettingBox SettingsSliderDiv", {
+          [Gb]: Gb,
+          SettingBoxDisabled: kb,
+          SliderCapped: pb
+        }),
+        style: Mb,
+        children: [void 0 === zb && jb, void 0 !== zb && (0, Xb.jsxs)("div", {
+          className: "SliderHeader",
+          children: [jb, zb]
+        }), (0, Xb.jsx)("div", {
+          className: "SliderDiv",
+          children: (0, Xb.jsx)(ab, {
+            value: Pb,
+            min: Vb,
+            max: Hb,
+            step: rb,
+            onChange: bb => {
+              if (pb && bb > ib && Kb(!0), pb && bb >= ib && Pb === ib) return;
+              const Lb = pb ? Math.min(bb, ib) : bb;
+              pb && Lb < ib && Kb(!1), Jb.current = Lb, gb(Lb), Qb(Lb)
+            },
+            onChangeComplete: xb && (() => {
+              xb(Jb.current)
+            }),
+            format: Fb,
+            padStep: Tb,
+            disabled: kb
+          })
+        }), ob && (0, Xb.jsx)("div", {
+          className: "SettingNote",
+          children: ob
+        })]
+      })
+    }
+    const kb = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+
+    function ib(bb) {
+      var Lb;
+      return (null !== (Lb = String(bb).split(".")[1]) && void 0 !== Lb ? Lb : "").length
+    }
+
+    function ab(bb) {
+      let {
+        value: Lb,
+        min: Qb,
+        max: Hb,
+        step: Sb,
+        onChange: rb,
+        orientation: fb,
+        reverse: mb,
+        setIsChanging: Ab,
+        tooltip: Fb,
+        labels: Gb,
+        handleLabel: Tb,
+        format: ab,
+        onChangeStart: lb,
+        onChangeComplete: Nb,
+        padStep: sb,
+        disabled: xb = !1
+      } = bb;
+      const zb = (0, Yb.useRef)(null),
+        Pb = (0, Yb.useRef)(null);
+      (0, Yb.useLayoutEffect)((() => {
+        var bb, Lb, Qb;
+        const Yb = null !== (bb = null === (Lb = zb.current) || void 0 === Lb ? void 0 : Lb.querySelector(".rangeslider")) && void 0 !== bb ? bb : null;
+        null === Yb || void 0 === Yb || Yb.setAttribute("data-pad-slider", ""), null === Yb || void 0 === Yb || Yb.setAttribute("data-pad-focusable", ""), null === Yb || void 0 === Yb || null === (Qb = Yb.querySelector(".rangeslider__handle")) || void 0 === Qb || Qb.setAttribute("data-pad-slider-handle", ""), Pb.current = Yb
+      }), []), (0, Yb.useLayoutEffect)((() => {
+        var bb, Lb;
+        xb ? null === (bb = Pb.current) || void 0 === bb || bb.setAttribute("aria-disabled", "true") : null === (Lb = Pb.current) || void 0 === Lb || Lb.removeAttribute("aria-disabled")
+      }), [xb]);
+      const gb = Math.max(ib(Sb), ib(Qb)),
+        Jb = bb => {
+          if (bb >= Hb) return Hb;
+          if (bb <= Qb) return Qb;
+          const Lb = Number((Math.round((bb - Qb) / Sb) * Sb + Qb).toFixed(gb));
+          return Math.min(Hb, Math.max(Qb, Lb))
+        },
+        eb = (0, Yb.useRef)(Nb);
+      eb.current = Nb, (0, Yb.useEffect)((() => {
+        const bb = zb.current;
+        if (!bb) return;
+        const Lb = bb => {
+          var Lb;
+          kb.has(bb.key) && (null === (Lb = eb.current) || void 0 === Lb || Lb.call(eb))
+        };
+        return bb.addEventListener("keyup", Lb), () => {
+          bb.removeEventListener("keyup", Lb)
+        }
+      }), []);
+      const Kb = (0, Yb.useRef)(null),
+        pb = (0, Yb.useRef)((() => {}));
+      pb.current = () => {
+        null === Ab || void 0 === Ab || Ab(!1), null === Nb || void 0 === Nb || Nb()
+      }, (0, Yb.useLayoutEffect)((() => {
+        const bb = Kb.current,
+          Lb = zb.current;
+        let Qb = !1;
+        const Yb = () => {
+            bb.state.active && bb.handleEnd()
+          },
+          Vb = bb => {
+            Qb = Array.from(bb.touches).some((bb => bb.target instanceof Node && Lb.contains(bb.target))), "touchcancel" !== bb.type || Qb || Yb()
+          },
+          Hb = () => {
+            Qb || document.hasFocus() || Yb()
+          },
+          Sb = bb => {
+            Qb || bb.buttons !== 1 << [0, 2, 1][bb.button] || Yb()
+          };
+        return Lb.addEventListener("touchstart", Vb, !0), Lb.addEventListener("touchend", Vb, !0), Lb.addEventListener("touchcancel", Vb, !0), window.addEventListener("blur", Hb), document.addEventListener("mousedown", Sb, !0), () => {
+          Lb.removeEventListener("touchstart", Vb, !0), Lb.removeEventListener("touchend", Vb, !0), Lb.removeEventListener("touchcancel", Vb, !0), window.removeEventListener("blur", Hb), document.removeEventListener("mousedown", Sb, !0), document.removeEventListener("mousemove", bb.handleDrag), document.removeEventListener("mouseup", bb.handleEnd), bb.state.active && pb.current()
+        }
+      }), []);
+      const Mb = (0, Yb.useRef)(!1);
+      return (0, wb.g)(Pb, {
+        adjust: bb => {
+          if (xb) return;
+          const Yb = null !== sb && void 0 !== sb ? sb : Math.max(Sb, Math.round((Hb - Qb) / 20 / Sb) * Sb),
+            Vb = Jb(Lb + bb * Yb * (mb ? -1 : 1));
+          Vb !== Lb && (null === lb || void 0 === lb || lb(), rb(Vb), null === Nb || void 0 === Nb || Nb())
+        },
+        setFraction: bb => {
+          if (xb) return;
+          const Yb = Jb(Qb + (mb ? 1 - bb : bb) * (Hb - Qb));
+          Yb !== Lb && (Mb.current || (Mb.current = !0, null === lb || void 0 === lb || lb()), rb(Yb))
+        },
+        endDrag: () => {
+          Mb.current && (Mb.current = !1, null === Nb || void 0 === Nb || Nb())
+        }
+      }), (0, Xb.jsx)("div", {
+        ref: zb,
+        style: {
+          display: "contents"
+        },
+        children: (0, Xb.jsx)(Vb.b, {
+          ref: Kb,
+          value: Lb,
+          min: Qb,
+          max: Hb,
+          step: Sb,
+          onChange: (bb, Lb) => {
+            if ("keydown" !== Lb.type) {
+              if ("mousemove" === Lb.type && 0 === Lb.buttons) return void Kb.current.handleEnd();
+              if (Kb.current.state.limit <= 0) return
+            }
+            rb(Jb(bb))
+          },
+          orientation: fb,
+          reverse: mb,
+          tooltip: Fb,
+          labels: Gb,
+          handleLabel: Tb,
+          format: ab,
+          onChangeStart: () => {
+            null === lb || void 0 === lb || lb(), null === Ab || void 0 === Ab || Ab(!0)
+          },
+          onChangeComplete: () => {
+            pb.current()
+          }
+        })
+      })
+    }
+    async function lb() {
+      const bb = Ab.NotificationProvider.showPromptPopup({
+        title: "settingsMenu:reloadPagePopupTitle",
+        subtitle: "settingsMenu:reloadPagePopupSubtitle",
+        confirmText: "settingsMenu:reloadPagePopupConfirm",
+        confirmTooltip: "",
+        cancelText: "general:cancel",
+        cancelTooltip: ""
+      });
+      !0 === await bb.getResult() && (0, Fb.reloadBloxd)()
+    }
+
+    function Nb(bb) {
+      let {
+        label: Lb,
+        options: Qb,
+        value: Yb,
+        onChange: Vb,
+        circleInfoText: Hb
+      } = bb;
+      return (0, Xb.jsxs)("div", {
+        className: "SettingBox SegmentedSettingRow",
+        children: [(0, Xb.jsxs)("div", {
+          className: "SliderText",
+          children: [Lb, Hb && (0, Xb.jsx)(Sb.c, {
+            className: "SettingsTextInputCircleInfo",
+            hoverInfo: Hb
+          })]
+        }), (0, Xb.jsx)(rb.d, {
+          ariaLabel: Lb,
+          options: Qb,
+          value: Yb,
+          onChange: Vb
+        })]
+      })
+    }
+  },
+  7023: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => kb,
+      f: () => ib
+    });
+    var Yb = Qb(5234),
+      Vb = Qb(2737),
+      Hb = Qb(73),
+      Sb = Qb(1385),
+      rb = Qb.n(Sb),
+      fb = Qb(1821),
+      mb = Qb(5228),
+      Ab = Qb(1694),
+      Fb = Qb(7026),
+      wb = Qb(7064),
+      Xb = Qb(1050),
+      Gb = Qb(7074),
+      Tb = Qb(1569);
+
+    function kb(bb) {
+      var Lb;
+      let {
+        setApplySettingsCallback: Qb
+      } = bb;
+      const [, Sb] = (0, Hb.useReducer)((bb => bb + 1), 0), rb = (0, Hb.useRef)(!1), fb = (0, Hb.useRef)(null);
+
+      function kb(bb, Lb) {
+        mb.b.setFromJson(bb, "player");
+        const Yb = mb.b.saveTexturePack();
+        if (Xb.I) {
+          const bb = mb.b.toJson();
+          Yb.then((Lb => {
+            Lb && (0, Gb.e)(bb)
+          }))
+        } else rb.current ||= Lb, fb.current !== mb.b.getId() || mb.b.getId() === Vb.p.CUSTOM && rb.current ? Qb((() => Fb.k)) : Qb(null);
+        Sb()
+      }
+      async function ab(bb) {
+        if (mb.b.getId() !== bb.metaData.id) {
+          if (mb.b.getId() === Vb.p.CUSTOM && mb.b.getFromFolderName()) {
+            const bb = Ab.NotificationProvider.showPromptPopup({
+              title: "settingsMenu:loseChangesTitle",
+              subtitle: "settingsMenu:loseChangesSubtitle",
+              confirmText: "general:continue",
+              destructive: !0,
+              confirmTooltip: "",
+              cancelText: "general:cancel",
+              cancelTooltip: ""
+            });
+            if (!0 !== await bb.getResult()) return
+          }
+          kb(bb, !1)
+        }
+      }(0, Hb.useEffect)((() => {
+        fb.current = mb.b.getId()
+      }), []);
+      const lb = Yb.e,
+        Nb = [lb, ...Object.values(Vb.p).filter((bb => bb !== lb))];
+      return (0, Tb.jsx)(Tb.Fragment, {
+        children: (0, Tb.jsxs)("div", {
+          className: "TexturePackCategory SettingsMenuRightInner",
+          children: [(0, Tb.jsx)("div", {
+            className: "TexturePackList",
+            children: Nb.map((bb => (0, Tb.jsx)(ib, {
+              id: bb,
+              isSelected: bb === mb.b.getId(),
+              setSelected: ab
+            }, bb)))
+          }), mb.b.getId() === Vb.p.CUSTOM && (0, Tb.jsx)(wb.b, {
+            folderName: null !== (Lb = mb.b.getFromFolderName()) && void 0 !== Lb ? Lb : null,
+            onTexturePackUpdated: function(bb) {
+              kb(bb, !0)
+            },
+            packOwner: "player"
+          })]
+        })
+      })
+    }
+
+    function ib(bb) {
+      let {
+        id: Lb,
+        isSelected: Qb,
+        setSelected: Sb,
+        disabled: mb = !1
+      } = bb;
+      const [Ab, Fb] = (0, Hb.useState)(!0), [wb, Xb] = (0, Hb.useState)(""), [Gb, kb] = (0, Hb.useState)(""), [ib, ab] = (0, Hb.useState)(""), lb = (0, Hb.useRef)({});
+      return (0, Hb.useEffect)((() => {
+        (0, Yb.l)(Lb).then((bb => {
+          var Lb;
+          bb && (lb.current = bb, Fb(!1), Xb(lb.current.metaData.name), kb(lb.current.metaData.author), ab(null !== (Lb = lb.current.metaData.previewImage) && void 0 !== Lb ? Lb : ""))
+        })).catch((bb => {
+          console.warn(`Failed to fetch texture pack ${Lb}`, bb)
+        }))
+      }), [Lb]), (0, Tb.jsxs)("div", {
+        "data-pad-focusable": !0,
+        "aria-disabled": mb || void 0,
+        className: rb()("TexturePack", {
+          Selected: Qb,
+          Custom: Lb === Vb.p.CUSTOM,
+          Disabled: mb
+        }),
+        onClick: () => {
+          Ab || mb || Sb(lb.current)
+        },
+        children: [(0, Tb.jsx)("div", {
+          className: "TexturePackBg",
+          style: {
+            backgroundImage: ib ? `url(${ib})` : void 0
+          }
+        }), Ab && (0, Tb.jsx)("div", {
+          className: "TexturePackName",
+          children: (0, Tb.jsx)(fb.c, {})
+        }), !Ab && wb && (0, Tb.jsx)("div", {
+          className: "TexturePackName",
+          children: wb
+        }), !Ab && Gb && (0, Tb.jsx)("div", {
+          className: "TexturePackAuthor",
+          children: Gb
+        })]
+      })
+    }
+  },
+  7066: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb,
+      e: () => Sb,
+      i: () => Hb
+    });
+    var Yb = Qb(4869);
+    const Vb = [bb => bb.strict ? "strict" : "nonStrict", bb => bb.program];
+
+    function Hb(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Yb = {};
+      for (const Vb in Qb) Yb[Vb] = `\0${Vb}\0`;
+      return bb(Lb, Yb).replace(/\0(\w+)\0/g, ((bb, Lb) => Qb[Lb]))
+    }
+
+    function Sb(bb) {
+      return null === bb.file ? null : bb.line > 0 ? `${bb.file}:${bb.line}` : bb.file
+    }
+
+    function rb(bb) {
+      const Lb = new Map(bb.map((bb => [fb(bb).join("."), bb])));
+      if (0 === Lb.size) return [];
+      const Qb = Ab([...Lb.values()]);
+      return 0 === Qb[0].length ? [] : Qb
+    }
+
+    function fb(bb) {
+      return Vb.map((Lb => Lb(bb)))
+    }
+    const mb = Vb.map((bb => new Set(Yb.e.map(bb)).size));
+
+    function Ab(bb) {
+      const Lb = Vb.map((Lb => new Set(bb.map(Lb)))),
+        Qb = Lb.reduce(((bb, Lb) => bb * Lb.size), 1),
+        Yb = Lb.every(((bb, Lb) => 1 === bb.size || bb.size === mb[Lb]));
+      if (Qb === bb.length && Yb) return [Vb.filter(((bb, Qb) => 1 === Lb[Qb].size)).map((Lb => Lb(bb[0])))];
+      let Hb = null;
+      for (let Sb = 0; Sb < Vb.length; Sb++) {
+        if (1 === Lb[Sb].size) continue;
+        const Qb = Fb(bb, Vb[Sb]).flatMap(Ab);
+        (null === Hb || Qb.length < Hb.length) && (Hb = Qb)
+      }
+      return Hb
+    }
+
+    function Fb(bb, Lb) {
+      const Qb = new Map;
+      for (const Vb of bb) {
+        var Yb;
+        const bb = Lb(Vb);
+        Qb.set(bb, [...null !== (Yb = Qb.get(bb)) && void 0 !== Yb ? Yb : [], Vb])
+      }
+      return [...Qb.values()]
+    }
+  },
+  7060: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Hb,
+      g: () => Sb
+    });
+    var Yb = Qb(73);
+    const Vb = new WeakMap,
+      Hb = bb => {
+        var Lb;
+        const Qb = bb.closest("[data-pad-slider]");
+        return Qb && null !== (Lb = Vb.get(Qb)) && void 0 !== Lb ? Lb : null
+      },
+      Sb = (bb, Lb) => {
+        const Qb = (0, Yb.useRef)(Lb);
+        Qb.current = Lb, (0, Yb.useEffect)((() => {
+          if (bb.current) return ((bb, Lb) => (Vb.set(bb, Lb), () => {
+            Vb.get(bb) === Lb && Vb.delete(bb)
+          }))(bb.current, {
+            adjust: bb => {
+              Qb.current.adjust(bb)
+            },
+            setFraction: bb => {
+              Qb.current.setFraction(bb)
+            },
+            endDrag: () => {
+              Qb.current.endDrag()
+            }
+          })
+        }), [bb])
+      }
+  },
+  7081: (bb, Lb, Qb) => {
+    function Yb(bb, Lb) {
+      return Sb(bb, Lb)
+    }
+
+    function Vb(bb, Lb) {
+      return Sb(Hb(bb), Hb(Lb))
+    }
+
+    function Hb(bb) {
+      var Lb, Qb, Yb, Vb, Hb;
+      return {
+        textureOverrides: null !== (Lb = bb.textureOverrides) && void 0 !== Lb ? Lb : {},
+        modelOverrides: null !== (Qb = bb.modelOverrides) && void 0 !== Qb ? Qb : {},
+        skyBoxes: null !== (Yb = bb.skyBoxes) && void 0 !== Yb ? Yb : {},
+        customCss: null !== (Vb = bb.customCss) && void 0 !== Vb ? Vb : {
+          fontFaces: [],
+          classStyles: {}
+        },
+        animations: null !== (Hb = bb.animations) && void 0 !== Hb ? Hb : {}
       }
     }
 
-    function zc() {}
+    function Sb(bb, Lb) {
+      if (bb === Lb) return !0;
+      if ("object" !== typeof bb || "object" !== typeof Lb || null === bb || null === Lb || Array.isArray(bb) !== Array.isArray(Lb)) return !1;
+      const Qb = bb,
+        Yb = Lb,
+        Vb = Object.keys(Qb);
+      return Vb.length === Object.keys(Yb).length && Vb.every((bb => Object.prototype.hasOwnProperty.call(Yb, bb) && Sb(Qb[bb], Yb[bb])))
+    }
+    Qb.d(Lb, {
+      d: () => Vb,
+      f: () => Yb
+    })
+  },
+  7074: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Sb,
+      h: () => rb
+    });
+    var Yb = Qb(2737),
+      Vb = Qb(7081);
+    let Hb = null;
+
+    function Sb(bb) {
+      Hb = {
+        pack: bb.metaData.id === Yb.c ? null : bb
+      }
+    }
+
+    function rb(bb) {
+      return !(null === Hb || !(0, Vb.f)(Hb.pack, bb)) && (Hb = null, !0)
+    }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

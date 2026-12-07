@@ -1,74 +1,74 @@
-export const id = 88;
-export const ids = [88];
+export const id = 89;
+export const ids = [89];
 export const modules = {
-  39442: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      noteJsEngine: () => OF,
-      noteJsJoin: () => mF,
-      noteWasmJoin: () => nF,
-      noteWasmPick: () => UF,
-      noteWebGpuLoss: () => ZF,
-      startWebGpuLossDebug: () => HF
+  39867: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      noteJsEngine: () => Cb,
+      noteJsJoin: () => cb,
+      noteWasmJoin: () => yb,
+      noteWasmPick: () => qb,
+      noteWebGpuLoss: () => Wb,
+      startWebGpuLossDebug: () => tb
     });
-    var KF = IF(440),
-      sF = IF(26),
-      AF = IF(4414),
-      uF = IF(4453),
-      iF = IF(1032),
-      bF = IF(120),
-      oF = IF(128),
-      rF = IF(4422),
-      GF = IF(49),
-      kF = IF(789),
-      QF = IF(980),
-      YF = IF(988),
-      zF = IF(1016),
-      BF = IF(4290),
-      JF = IF(450),
-      SF = IF(1001),
-      VF = IF(36347);
-    const tF = 40,
-      RF = 160;
+    var Yb = Qb(430),
+      Vb = Qb(23),
+      Hb = Qb(4839),
+      Sb = Qb(4884),
+      rb = Qb(1050),
+      fb = Qb(111),
+      mb = Qb(116),
+      Ab = Qb(4844),
+      Fb = Qb(40),
+      wb = Qb(789),
+      Xb = Qb(1005),
+      Gb = Qb(1014),
+      Tb = Qb(1037),
+      kb = Qb(4419),
+      ib = Qb(445),
+      ab = Qb(1024),
+      lb = Qb(36706);
+    const Nb = 40,
+      sb = 160;
 
-    function pF(FF, cF) {
-      return `"${(FF.length>cF?`${FF.slice(0,cF)}...`:FF).replace(/[^ -~]|["\\]/g,"?")}"`
+    function xb(bb, Lb) {
+      return `"${(bb.length>Lb?`${bb.slice(0,Lb)}...`:bb).replace(/[^ -~]|["\\]/g,"?")}"`
     }
 
-    function fF(FF) {
-      return FF ? "yes" : "no"
+    function zb(bb) {
+      return bb ? "yes" : "no"
     }
 
-    function MF(FF) {
-      var cF;
-      const IF = FF.storedRenderer;
-      return [`loss holds ${fF(FF.lossHolds)}`, `stops packs ${fF(FF.lossStopsPack)}`, `any loss ${fF(FF.anyLoss)}`, `old intel ${fF(FF.oldIntelDriver)}`, `few wasm memories ${fF(FF.fewWasmMemories)}`, `default off for packs ${fF(FF.defaultOffForPacks)}`, `default off reason ${null!==(cF=FF.defaultOffReason)&&void 0!==cF?cF:"none"}`, `setting ${FF.setting?"on":"off"} (stored ${null===FF.settingStored?"unset":FF.settingStored?"on":"off"})`, `renderer url ${null===FF.urlRenderer?"none":pF(FF.urlRenderer,12)}, stored ${null===IF||void 0===IF?"none":pF(String(IF),12)}`].join(", ")
+    function Pb(bb) {
+      var Lb;
+      const Qb = bb.storedRenderer;
+      return [`loss holds ${zb(bb.lossHolds)}`, `stops packs ${zb(bb.lossStopsPack)}`, `any loss ${zb(bb.anyLoss)}`, `old intel ${zb(bb.oldIntelDriver)}`, `few wasm memories ${zb(bb.fewWasmMemories)}`, `default off for packs ${zb(bb.defaultOffForPacks)}`, `default off reason ${null!==(Lb=bb.defaultOffReason)&&void 0!==Lb?Lb:"none"}`, `setting ${bb.setting?"on":"off"} (stored ${null===bb.settingStored?"unset":bb.settingStored?"on":"off"})`, `renderer url ${null===bb.urlRenderer?"none":xb(bb.urlRenderer,12)}, stored ${null===Qb||void 0===Qb?"none":xb(String(Qb),12)}`].join(", ")
     }
 
-    function eF(FF) {
-      if (null === FF) return "no renderer settled";
+    function gb(bb) {
+      if (null === bb) return "no renderer settled";
       const {
-        requested: cF,
-        choice: IF,
-        source: KF,
-        fallbackReason: sF
-      } = FF;
-      return `renderer requested ${cF}, runs ${IF}, from ${KF}${null===sF?"":`, fell back: ${pF(sF,80)}`}`
+        requested: Lb,
+        choice: Qb,
+        source: Yb,
+        fallbackReason: Vb
+      } = bb;
+      return `renderer requested ${Lb}, runs ${Qb}, from ${Yb}${null===Vb?"":`, fell back: ${xb(Vb,80)}`}`
     }
 
-    function DF(FF, cF) {
-      return FF ? `stopping packs: iOS, ${null!==cF&&void 0!==cF?cF:1} losses in a row within a day` : "stopping packs"
+    function Jb(bb, Lb) {
+      return bb ? `stopping packs: iOS, ${null!==Lb&&void 0!==Lb?Lb:1} losses in a row within a day` : "stopping packs"
     }
 
-    function LF(FF) {
-      var cF, IF, KF;
-      return `pick (wasm): backend ${null!==(cF=FF.backend)&&void 0!==cF?cF:"none"}, webgpu fallback ${null!==(IF=FF.reason)&&void 0!==IF?IF:"none"}, from ${null!==(KF=FF.source)&&void 0!==KF?KF:"none"}, storage pull breaks ${fF(FF.storagePullBreaks)}; packs run ${fF("webgpu"===FF.backend)}, else ${FF.noWebGpu}`
+    function eb(bb) {
+      var Lb, Qb, Yb;
+      return `pick (wasm): backend ${null!==(Lb=bb.backend)&&void 0!==Lb?Lb:"none"}, webgpu fallback ${null!==(Qb=bb.reason)&&void 0!==Qb?Qb:"none"}, from ${null!==(Yb=bb.source)&&void 0!==Yb?Yb:"none"}, storage pull breaks ${zb(bb.storagePullBreaks)}; packs run ${zb("webgpu"===bb.backend)}, else ${bb.noWebGpu}`
     }
 
-    function CF(FF, cF, IF) {
-      return `pack ${null===FF?"(name not read)":pF(FF,tF)} ${cF}${null===IF?"":`, ${IF} variants`}`
+    function Kb(bb, Lb, Qb) {
+      return `pack ${null===bb?"(name not read)":xb(bb,Nb)} ${Lb}${null===Qb?"":`, ${Qb} variants`}`
     }
-    const xF = "shaderPack:failedWebGpuOff",
-      aF = new class {
+    const pb = "shaderPack:failedWebGpuOff",
+      Mb = new class {
         constructor() {
           this.joins = 0, this.losses = 0, this.noPackSaid = !1
         }
@@ -76,175 +76,175 @@ export const modules = {
           return this.joins++, this.joins <= 5 ? "detail" : this.joins <= 30 ? "outcome" : 31 === this.joins ? "cap" : "none"
         }
         noPack() {
-          const FF = !this.noPackSaid;
-          return this.noPackSaid = !0, FF
+          const bb = !this.noPackSaid;
+          return this.noPackSaid = !0, bb
         }
         loss() {
           return this.losses++, this.losses <= 10 ? "line" : 11 === this.losses ? "cap" : "none"
         }
       };
-    let qF = null,
-      PF = null,
-      TF = 0;
+    let ob = null,
+      jb = null,
+      Ib = 0;
 
-    function dF(FF) {
-      (0, BF.i)("webgpuloss", FF)
+    function Eb(bb) {
+      (0, kb.j)("webgpuloss", bb)
     }
 
-    function XF() {
+    function Ob() {
       return {
-        lossHolds: (0, YF.H)(),
-        lossStopsPack: (0, YF.Q)(),
-        anyLoss: (0, YF.j)(),
-        oldIntelDriver: !0 === GF.g.getItem(kF.R),
-        fewWasmMemories: (0, QF.h)(),
-        defaultOffForPacks: sF.c.isWebGpuDefaultOff(),
-        defaultOffReason: sF.c.webGpuDefaultOffReason(),
-        settingStored: GF.g.getItem(KF.tc),
-        setting: sF.c.get("clientEscMenuOptions").useWebGpu,
-        urlRenderer: oF.currentUrl.getSearchParam(rF.d),
-        storedRenderer: GF.g.getItem(rF.f)
+        lossHolds: (0, Gb.H)(),
+        lossStopsPack: (0, Gb.O)(),
+        anyLoss: (0, Gb.m)(),
+        oldIntelDriver: !0 === Fb.j.getItem(wb.S),
+        fewWasmMemories: (0, Xb.f)(),
+        defaultOffForPacks: Vb.c.isWebGpuDefaultOff(),
+        defaultOffReason: Vb.c.webGpuDefaultOffReason(),
+        settingStored: Fb.j.getItem(Yb.qc),
+        setting: Vb.c.get("clientEscMenuOptions").useWebGpu,
+        urlRenderer: mb.currentUrl.getSearchParam(Ab.e),
+        storedRenderer: Fb.j.getItem(Ab.f)
       }
     }
 
-    function yF(FF) {
-      return function(FF, cF, IF) {
-        let KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === FF || void 0 === FF) return "none";
-        if ("object" !== typeof FF) return `unreadable (${typeof FF})`;
-        const sF = FF,
-          AF = "number" === typeof sF.at ? sF.at : null,
-          uF = ["browser " + (cF ? "this one" : "another"), null === AF ? "no time" : `set ${((IF-AF)/JF.j).toFixed(1)} h ago`, `losses ${"number"===typeof sF.losses?sF.losses:"unset (1)"}${null!==AF&&IF-AF<JF.f?", the last within a day":""}`, `first page ${"hidden"===sF.firstPage||"visible"===sF.firstPage?sF.firstPage:"unset (visible)"}`, `hold step ${"number"===typeof sF.holdStep?sF.holdStep:"unset (1)"}${KF?" (not read on iOS: a kept loss holds its whole life)":""}`];
-        if (void 0 !== sF.reason || void 0 !== sF.message) {
-          const FF = "string" === typeof sF.reason ? pF(sF.reason, SF.c) : "no reason";
-          uF.push(`cause ${FF} ${!0===sF.causeSent?"reported":"unreported"}`)
+    function Bb(bb) {
+      return function(bb, Lb, Qb) {
+        let Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === bb || void 0 === bb) return "none";
+        if ("object" !== typeof bb) return `unreadable (${typeof bb})`;
+        const Vb = bb,
+          Hb = "number" === typeof Vb.at ? Vb.at : null,
+          Sb = ["browser " + (Lb ? "this one" : "another"), null === Hb ? "no time" : `set ${((Qb-Hb)/ib.j).toFixed(1)} h ago`, `losses ${"number"===typeof Vb.losses?Vb.losses:"unset (1)"}${null!==Hb&&Qb-Hb<ib.f?", the last within a day":""}`, `first page ${"hidden"===Vb.firstPage||"visible"===Vb.firstPage?Vb.firstPage:"unset (visible)"}`, `hold step ${"number"===typeof Vb.holdStep?Vb.holdStep:"unset (1)"}${Yb?" (not read on iOS: a kept loss holds its whole life)":""}`];
+        if (void 0 !== Vb.reason || void 0 !== Vb.message) {
+          const bb = "string" === typeof Vb.reason ? xb(Vb.reason, ab.e) : "no reason";
+          Sb.push(`cause ${bb} ${!0===Vb.causeSent?"reported":"unreported"}`)
         }
-        return uF.join(", ")
-      }(FF, function(FF) {
+        return Sb.join(", ")
+      }(bb, function(bb) {
         try {
-          return "object" === typeof FF && null !== FF && FF.browser === (0, YF.h)()
+          return "object" === typeof bb && null !== bb && bb.browser === (0, Gb.k)()
         } catch {
           return !1
         }
-      }(FF), Date.now(), "ios" === (0, bF.getOperatingSystem)())
+      }(bb), Date.now(), "ios" === (0, fb.getOperatingSystem)())
     }
 
-    function lF() {
-      const FF = (0, YF.s)().now;
-      return "number" === typeof(null === FF || void 0 === FF ? void 0 : FF.losses) ? FF.losses : null
+    function hb() {
+      const bb = (0, Gb.t)().now;
+      return "number" === typeof(null === bb || void 0 === bb ? void 0 : bb.losses) ? bb.losses : null
     }
 
-    function HF() {
+    function tb() {
       const {
-        atLoad: FF,
-        now: cF,
-        unreported: IF
-      } = (0, YF.s)(), KF = JSON.stringify(FF) === JSON.stringify(cF) ? "SG" : `now ${yF(cF)}`;
-      dF(`load (${iF.D?"wasm":"js"}, os ${(0,bF.getOperatingSystem)()}): stored loss ${yF(FF)}; ${KF}; cause kept apart ${function(FF,cF){if(null===FF||void 0===FF)return"none";const{reason:IF,at:KF}="object"===typeof FF?FF:{},sF="number"===typeof KF?`
+        atLoad: bb,
+        now: Lb,
+        unreported: Qb
+      } = (0, Gb.t)(), Yb = JSON.stringify(bb) === JSON.stringify(Lb) ? "SF" : `now ${Bb(Lb)}`;
+      Eb(`load (${rb.I?"wasm":"js"}, os ${(0,fb.getOperatingSystem)()}): stored loss ${Bb(bb)}; ${Yb}; cause kept apart ${function(bb,Lb){if(null===bb||void 0===bb)return"none";const{reason:Qb,at:Yb}="object"===typeof bb?bb:{},Vb="number"===typeof Yb?`
         set $ {
-          ((cF - KF) / JF.j).toFixed(1)
+          ((Lb - Yb) / ib.j).toFixed(1)
         }
         h ago`:"no time";return`
         $ {
-          "string" === typeof IF ? pF(IF, SF.c) : "no reason"
+          "string" === typeof Qb ? xb(Qb, ab.e) : "no reason"
         }, $ {
-          sF
+          Vb
         }
-        `}((0,zF.j)(),Date.now())}; unreported ${function(FF,cF){if(null===FF||void 0===FF||"object"!==typeof FF)return"none";const IF=FF;return cF.map((FF=>`${FF} ${"number"===typeof IF[FF]?IF[FF]:0}`)).join(", ")}(IF,YF.f)}; webgpu_loss_page ${YF.L}`), dF(`load: ${MF(XF())}; pack expected ${(0,uF.g)(bF.featureFlags.settings.canUseShaderPacks)?"yes":"no"}; WebGPU API ${"gpu"in navigator?"yes":"no"}`)
+        `}((0,Tb.g)(),Date.now())}; unreported ${function(bb,Lb){if(null===bb||void 0===bb||"object"!==typeof bb)return"none";const Qb=bb;return Lb.map((bb=>`${bb} ${"number"===typeof Qb[bb]?Qb[bb]:0}`)).join(", ")}(Qb,Gb.h)}; webgpu_loss_page ${Gb.K}`), Eb(`load: ${Pb(Ob())}; pack expected ${(0,Sb.g)(fb.featureFlags.settings.canUseShaderPacks)?"yes":"no"}; WebGPU API ${"gpu"in navigator?"yes":"no"}`)
     }
 
-    function OF(FF) {
-      qF = FF, dF(function(FF, cF, IF) {
-        const KF = FF.setting ? "the setting is on" : (0, VF.e)(FF.packActive, FF.defaultOffForPacks) ? "the pack forces it" : FF.packActive ? "the pack can't force it: default off for packs" : "no active pack, setting off";
-        return `engine (js): useWebGpu ${fF(FF.useWebGpu)} (${KF}); ${eF(cF)}; webgpu fallback ${null!==IF&&void 0!==IF?IF:"unset"}`
-      }(FF, (0, AF.g)(), (0, bF.getWebGpuFallbackReason)()))
+    function Cb(bb) {
+      ob = bb, Eb(function(bb, Lb, Qb) {
+        const Yb = bb.setting ? "the setting is on" : (0, lb.b)(bb.packActive, bb.defaultOffForPacks) ? "the pack forces it" : bb.packActive ? "the pack can't force it: default off for packs" : "no active pack, setting off";
+        return `engine (js): useWebGpu ${zb(bb.useWebGpu)} (${Yb}); ${gb(Lb)}; webgpu fallback ${null!==Qb&&void 0!==Qb?Qb:"unset"}`
+      }(bb, (0, Hb.f)(), (0, fb.getWebGpuFallbackReason)()))
     }
 
-    function UF(FF) {
-      PF = FF, dF(LF(FF))
+    function qb(bb) {
+      jb = bb, Eb(eb(bb))
     }
-    async function hF(FF, cF, KF, sF) {
-      const AF = ++TF,
-        uF = await async function(FF) {
-          var cF, KF;
+    async function ub(bb, Lb, Yb, Vb) {
+      const Hb = ++Ib,
+        Sb = await async function(bb) {
+          var Lb, Yb;
           const [{
-            shaderPackPage: sF,
-            harnessShaderPackMode: AF
+            shaderPackPage: Vb,
+            harnessShaderPackMode: Hb
           }, {
-            getShaderPackPolicy: uF
+            getShaderPackPolicy: Sb
           }, {
-            packRunsIn: iF
-          }] = await Promise.all([Promise.resolve().then((() => IF(4430))), IF.e(118).then((() => IF(53847))), IF.e(161).then((() => IF(55869)))]), bF = await sF.load();
-          if ("none" === bF.status) return null;
-          const oF = null !== (cF = AF()) && void 0 !== cF ? cF : uF(FF),
-            rF = "active" === bF.status ? bF.pack.variants : bF.variants,
-            GF = iF(rF, oF);
+            packRunsIn: rb
+          }] = await Promise.all([Promise.resolve().then((() => Qb(4848))), Qb.e(121).then((() => Qb(54649))), Qb.e(166).then((() => Qb(56716)))]), fb = await Vb.load();
+          if ("none" === fb.status) return null;
+          const mb = null !== (Lb = Hb()) && void 0 !== Lb ? Lb : Sb(bb),
+            Ab = "active" === fb.status ? fb.pack.variants : fb.variants,
+            Fb = rb(Ab, mb);
           return {
-            text: `${"active"===bF.status?CF(bF.pack.name,"active",rF.length):CF(null,`blocked (${bF.messageKey})`,null!==(KF=null===rF||void 0===rF?void 0:rF.length)&&void 0!==KF?KF:null)}; game policy ${oF}, runs in it ${GF?"yes":"no"}`,
-            runs: GF
+            text: `${"active"===fb.status?Kb(fb.pack.name,"active",Ab.length):Kb(null,`blocked (${fb.messageKey})`,null!==(Yb=null===Ab||void 0===Ab?void 0:Ab.length)&&void 0!==Yb?Yb:null)}; game policy ${mb}, runs in it ${Fb?"yes":"no"}`,
+            runs: Fb
           }
-        }(FF);
-      if (null === uF) return void(aF.noPack() && dF(`join ${AF}: no shader pack on this page (further joins without one not logged)`));
-      const iF = aF.join();
-      if ("none" === iF) return;
-      if ("cap" === iF) return void dF(`join ${AF}: further joins not logged`);
-      const bF = function(FF) {
-          switch (FF.status) {
+        }(bb);
+      if (null === Sb) return void(Mb.noPack() && Eb(`join ${Hb}: no shader pack on this page (further joins without one not logged)`));
+      const rb = Mb.join();
+      if ("none" === rb) return;
+      if ("cap" === rb) return void Eb(`join ${Hb}: further joins not logged`);
+      const fb = function(bb) {
+          switch (bb.status) {
             case "ok":
-              return void 0 === FF.couldntRun ? "joined" : `joined without the pack: ${FF.couldntRun}`;
-            case "NF":
-              return "NF";
+              return void 0 === bb.couldntRun ? "joined" : `joined without the pack: ${bb.couldntRun}`;
+            case "Hb":
+              return "Hb";
             case "failed":
-              return `failed: ${FF.messageKey}`
+              return `failed: ${bb.messageKey}`
           }
-        }(cF),
-        oF = ("ok" === cF.status ? cF.couldntRun : "failed" === cF.status ? cF.messageKey : void 0) === xF ? `; cause: ${sF()}` : "";
-      "outcome" !== iF ? (dF(`join ${AF}: ${uF.text}`), uF.runs && (dF(`join ${AF}: needs WebGPU; ${KF()}`), dF(`join ${AF}: ${MF(XF())}`)), dF(`join ${AF}: ${bF}${oF}`)) : dF(`join ${AF}: ${bF}${oF}`)
+        }(Lb),
+        mb = ("ok" === Lb.status ? Lb.couldntRun : "failed" === Lb.status ? Lb.messageKey : void 0) === pb ? `; cause: ${Vb()}` : "";
+      "outcome" !== rb ? (Eb(`join ${Hb}: ${Sb.text}`), Sb.runs && (Eb(`join ${Hb}: needs WebGPU; ${Yb()}`), Eb(`join ${Hb}: ${Pb(Ob())}`)), Eb(`join ${Hb}: ${fb}${mb}`)) : Eb(`join ${Hb}: ${fb}${mb}`)
     }
 
-    function mF(FF, cF, IF) {
-      var KF;
-      const sF = null !== (KF = null === cF || void 0 === cF ? void 0 : cF.isRunning()) && void 0 !== KF && KF;
-      return hF(FF, IF, (() => `Lite runtime ${null===cF?"no":"yes, running "+(sF?"yes":"no")}; ${eF((0,AF.g)())}`), (() => function(FF, cF, IF, KF) {
-        if (null === FF) return "engine choice not seen";
-        if (!FF.packActive) return "no active pack when the engine was built, so nothing forced WebGPU; worded off as a loss is stored" + (cF.lossStopsPack ? "" : " (one that doesn't stop packs)");
-        if ((0, VF.e)(FF.packActive, FF.defaultOffForPacks)) return "the pack forced WebGPU, yet nothing asked for a renderer: unexpected";
-        if (!cF.lossStopsPack) return (cF.oldIntelDriver ? "old Intel driver verdict" : "few wasm memories or old Intel driver verdict, since cleared") + ", worded off as a loss is stored";
-        return `a loss ${DF(IF,KF)}`
-      }(qF, XF(), "ios" === (0, bF.getOperatingSystem)(), lF())))
+    function cb(bb, Lb, Qb) {
+      var Yb;
+      const Vb = null !== (Yb = null === Lb || void 0 === Lb ? void 0 : Lb.isRunning()) && void 0 !== Yb && Yb;
+      return ub(bb, Qb, (() => `Lite runtime ${null===Lb?"no":"yes, running "+(Vb?"yes":"no")}; ${gb((0,Hb.f)())}`), (() => function(bb, Lb, Qb, Yb) {
+        if (null === bb) return "engine choice not seen";
+        if (!bb.packActive) return "no active pack when the engine was built, so nothing forced WebGPU; worded off as a loss is stored" + (Lb.lossStopsPack ? "" : " (one that doesn't stop packs)");
+        if ((0, lb.b)(bb.packActive, bb.defaultOffForPacks)) return "the pack forced WebGPU, yet nothing asked for a renderer: unexpected";
+        if (!Lb.lossStopsPack) return (Lb.oldIntelDriver ? "old Intel driver verdict" : "few wasm memories or old Intel driver verdict, since cleared") + ", worded off as a loss is stored";
+        return `a loss ${Jb(Qb,Yb)}`
+      }(ob, Ob(), "ios" === (0, fb.getOperatingSystem)(), hb())))
     }
 
-    function nF(FF, cF, IF) {
-      return hF(FF, null !== cF ? {
+    function yb(bb, Lb, Qb) {
+      return ub(bb, null !== Lb ? {
         status: "failed",
-        messageKey: cF
+        messageKey: Lb
       } : {
         status: "ok",
-        couldntRun: null !== IF && void 0 !== IF ? IF : void 0
-      }, (() => null === PF ? "pick not seen" : LF(PF)), (() => function(FF, cF, IF, KF) {
-        var sF, AF, uF, iF;
-        return null === FF ? "pick not seen" : "off_after_loss" === FF.reason ? `off after a loss, ${"pack"===FF.source?DF(IF,KF):`from ${null!==(iF=FF.source)&&void 0!==iF?iF:"none"}`}` : "not_requested" === FF.reason ? `not requested, from ${null!==(uF=FF.source)&&void 0!==uF?uF:"none"} (setting ${cF.setting?"on":"off"})` : `${null!==(sF=FF.reason)&&void 0!==sF?sF:"none"}, from ${null!==(AF=FF.source)&&void 0!==AF?AF:"none"}`
-      }(PF, XF(), "ios" === (0, bF.getOperatingSystem)(), lF())))
+        couldntRun: null !== Qb && void 0 !== Qb ? Qb : void 0
+      }, (() => null === jb ? "pick not seen" : eb(jb)), (() => function(bb, Lb, Qb, Yb) {
+        var Vb, Hb, Sb, rb;
+        return null === bb ? "pick not seen" : "off_after_loss" === bb.reason ? `off after a loss, ${"pack"===bb.source?Jb(Qb,Yb):`from ${null!==(rb=bb.source)&&void 0!==rb?rb:"none"}`}` : "not_requested" === bb.reason ? `not requested, from ${null!==(Sb=bb.source)&&void 0!==Sb?Sb:"none"} (setting ${Lb.setting?"on":"off"})` : `${null!==(Vb=bb.reason)&&void 0!==Vb?Vb:"none"}, from ${null!==(Hb=bb.source)&&void 0!==Hb?Hb:"none"}`
+      }(jb, Ob(), "ios" === (0, fb.getOperatingSystem)(), hb())))
     }
 
-    function ZF(FF, cF, IF) {
-      const KF = aF.loss();
-      if ("none" === KF) return;
-      if ("cap" === KF) return void dF("further losses not logged");
-      const sF = XF();
-      dF(function(FF, cF, IF, KF) {
-        return `loss (${FF}): ${cF}${null===IF?"":` ${pF(IF,RF)}`}; ${KF}`
-      }(FF, cF, IF, `stored ${yF((0,YF.s)().now)}; holds ${sF.lossHolds?"yes":"no"}, stops packs ${sF.lossStopsPack?"yes":"no"}`))
+    function Wb(bb, Lb, Qb) {
+      const Yb = Mb.loss();
+      if ("none" === Yb) return;
+      if ("cap" === Yb) return void Eb("further losses not logged");
+      const Vb = Ob();
+      Eb(function(bb, Lb, Qb, Yb) {
+        return `loss (${bb}): ${Lb}${null===Qb?"":` ${xb(Qb,sb)}`}; ${Yb}`
+      }(bb, Lb, Qb, `stored ${Bb((0,Gb.t)().now)}; holds ${Vb.lossHolds?"yes":"no"}, stops packs ${Vb.lossStopsPack?"yes":"no"}`))
     }
   },
-  36347: (FF, cF, IF) => {
-    function KF(FF, cF) {
-      return FF && !cF
+  36706: (bb, Lb, Qb) => {
+    function Yb(bb, Lb) {
+      return bb && !Lb
     }
-    IF.d(cF, {
-      e: () => KF
+    Qb.d(Lb, {
+      b: () => Yb
     })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

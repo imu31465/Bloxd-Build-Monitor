@@ -1,322 +1,348 @@
 export const id = 27;
 export const ids = [27];
 export const modules = {
-  36654: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      h: () => bF,
-      l: () => oF,
-      n: () => rF,
-      r: () => zF
+  37009: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => fb,
+      h: () => mb,
+      i: () => Ab,
+      k: () => Fb,
+      l: () => wb,
+      m: () => lb
     });
-    var KF = IF(83),
-      sF = IF(4905),
-      AF = IF(3874),
-      uF = IF(34);
-    const iF = 8,
-      bF = "InGameHeaderContainer",
-      oF = "TopRightElements";
+    var Yb = Qb(73),
+      Vb = Qb(4409),
+      Hb = Qb(3961),
+      Sb = Qb(30),
+      rb = Qb(5724);
+    const fb = 8,
+      mb = "InGameHeaderContainer",
+      Ab = "TopRightElements",
+      Fb = "TopRightAlerts";
 
-    function rF(FF) {
-      const [cF] = (0, sF.e)(), [IF, AF] = (0, KF.useState)(!1);
-      return (0, KF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const cF = document.querySelector(`.${bF}`),
-          IF = document.querySelector(`.${oF}`),
-          KF = () => {
-            const KF = FF.getBoundingClientRect(),
-              sF = cF ? cF.getBoundingClientRect().right : 0,
-              uF = IF ? IF.getBoundingClientRect().left : window.innerWidth,
-              bF = KF.left < sF + iF,
-              oF = KF.right > uF - iF;
-            AF(bF || oF)
+    function wb(bb) {
+      const [Lb] = (0, Vb.e)(), [Qb, Hb] = (0, Yb.useState)(!1);
+      return (0, Yb.useLayoutEffect)((() => {
+        if (!bb) return;
+        const Lb = document.querySelector(`.${mb}`),
+          Qb = document.querySelector(`.${Ab}`),
+          Yb = () => {
+            const Yb = bb.getBoundingClientRect(),
+              Vb = Lb ? Lb.getBoundingClientRect().right : 0,
+              Sb = Qb ? Qb.getBoundingClientRect().left : window.innerWidth,
+              rb = Yb.left < Vb + fb,
+              mb = Yb.right > Sb - fb;
+            Hb(rb || mb)
           };
-        KF();
-        const sF = new ResizeObserver(KF);
-        return sF.observe(FF), cF && sF.observe(cF), IF && sF.observe(IF), () => {
-          sF.disconnect()
+        Yb();
+        const Vb = new ResizeObserver(Yb);
+        return Vb.observe(bb), Lb && Vb.observe(Lb), Qb && Vb.observe(Qb), () => {
+          Vb.disconnect()
         }
-      }), [FF, cF]), IF
+      }), [bb, Lb]), Qb
     }
-    const GF = `.InGameUi .${bF}`,
-      kF = [GF, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      QF = 1e3,
-      YF = {
+    const Xb = `.InGameUi .${mb}`,
+      Gb = [Xb, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      Tb = `.InGameUi .${Ab}`,
+      kb = `${Tb} .${rb.e}`,
+      ib = 1e3,
+      ab = {
         top: null,
-        bottom: null
+        bottom: null,
+        belowToasts: null
       };
 
-    function zF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF,
-        IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [sF, bF] = (0, KF.useState)(YF), oF = (0, KF.useRef)(null);
-      return (0, KF.useLayoutEffect)((() => {
-        if (!FF) return;
-        const KF = new ResizeObserver((() => {
-          YF()
+    function lb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
+        Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [rb, mb] = (0, Yb.useState)(ab), Ab = (0, Yb.useRef)(null);
+      return (0, Yb.useLayoutEffect)((() => {
+        if (!bb) return;
+        const Yb = new ResizeObserver((() => {
+          Nb()
         }));
-        KF.observe(FF), cF && cF !== FF && KF.observe(cF);
-        let sF = [];
+        Yb.observe(bb), Lb && Lb !== bb && Yb.observe(Lb);
+        let rb = [],
+          wb = null;
 
-        function rF(FF, cF) {
-          bF((IF => IF.top === FF && IF.bottom === cF ? IF : {
-            top: FF,
-            bottom: cF
+        function ab(bb, Lb, Qb) {
+          mb((Yb => Yb.top === bb && Yb.bottom === Lb && Yb.belowToasts === Qb ? Yb : {
+            top: bb,
+            bottom: Lb,
+            belowToasts: Qb
           }))
         }
 
-        function YF() {
-          var AF, uF, bF;
-          const oF = FF.getBoundingClientRect(),
-            QF = Math.ceil(oF.bottom),
-            YF = function() {
-              const FF = kF.map((FF => document.querySelector(FF))).filter((FF => null !== FF));
-              for (const cF of FF) sF.includes(cF) || KF.observe(cF);
-              for (const cF of sF) FF.includes(cF) || KF.unobserve(cF);
-              return sF = FF, FF
+        function lb(bb) {
+          var Qb, Yb;
+          const Vb = null !== (Qb = null === Lb || void 0 === Lb || null === (Yb = Lb.offsetParent) || void 0 === Yb ? void 0 : Yb.getBoundingClientRect().top) && void 0 !== Qb ? Qb : 0;
+          return Math.ceil(bb + fb / 2) - Math.round(Vb)
+        }
+
+        function Nb() {
+          var Lb;
+          const Hb = bb.getBoundingClientRect(),
+            Sb = Math.ceil(Hb.bottom),
+            mb = function() {
+              var bb, Lb;
+              const Qb = Gb.map((bb => document.querySelector(bb))).filter((bb => null !== bb));
+              wb = Vb ? document.querySelector(kb) : null;
+              const Hb = null === (bb = wb) || void 0 === bb ? void 0 : bb.closest(Tb),
+                Sb = null === (Lb = wb) || void 0 === Lb ? void 0 : Lb.closest(`.${Fb}`),
+                fb = wb && Hb && Sb ? [...Qb, wb, Hb, Sb] : Qb;
+              for (const Vb of fb) rb.includes(Vb) || Yb.observe(Vb);
+              for (const Vb of rb) fb.includes(Vb) || Yb.unobserve(Vb);
+              return rb = fb, Qb
             }(),
-            zF = YF.filter((FF => {
-              const cF = FF.getBoundingClientRect();
-              return cF.width > 0 && cF.height > 0 && oF.left < cF.right + iF && oF.right > cF.left - iF
+            Ab = function(bb) {
+              if (!wb) return null;
+              const Lb = wb.getBoundingClientRect();
+              return Lb.height <= 0 ? null : Array.from(wb.querySelectorAll(".NotificationToast")).some((Lb => {
+                const Qb = Lb.getBoundingClientRect();
+                return Qb.width > 0 && bb.left < Qb.right + fb && bb.right > Qb.left - fb
+              })) ? lb(Lb.bottom) : null
+            }(Hb),
+            ib = mb.filter((bb => {
+              const Lb = bb.getBoundingClientRect();
+              return Lb.width > 0 && Lb.height > 0 && Hb.left < Lb.right + fb && Hb.right > Lb.left - fb
             }));
-          if (0 === zF.length && !IF) return void rF(null, QF);
-          const BF = YF.find((FF => FF.matches(GF))),
-            JF = Math.max(null !== (AF = null === BF || void 0 === BF ? void 0 : BF.getBoundingClientRect().bottom) && void 0 !== AF ? AF : 0, ...zF.map((FF => FF.getBoundingClientRect().bottom))),
-            SF = null !== (uF = null === cF || void 0 === cF || null === (bF = cF.offsetParent) || void 0 === bF ? void 0 : bF.getBoundingClientRect().top) && void 0 !== uF ? uF : 0;
-          rF(Math.ceil(JF + iF / 2) - Math.round(SF), QF)
+          if (0 === ib.length && !Qb) return void ab(null, Sb, Ab);
+          const Nb = mb.find((bb => bb.matches(Xb)));
+          ab(lb(Math.max(null !== (Lb = null === Nb || void 0 === Nb ? void 0 : Nb.getBoundingClientRect().bottom) && void 0 !== Lb ? Lb : 0, ...ib.map((bb => bb.getBoundingClientRect().bottom)))), Sb, Ab)
         }
-        oF.current = YF;
-        const zF = setInterval(YF, QF);
-        YF(), window.addEventListener("resize", YF);
-        const BF = (0, uF.o)(AF.e, YF);
+        Ab.current = Nb;
+        const sb = setInterval(Nb, ib);
+        Nb(), window.addEventListener("resize", Nb);
+        const xb = (0, Sb.j)(Hb.f, Nb);
         return () => {
-          oF.current = null, KF.disconnect(), clearInterval(zF), window.removeEventListener("resize", YF), BF()
+          Ab.current = null, Yb.disconnect(), clearInterval(sb), window.removeEventListener("resize", Nb), xb()
         }
-      }), [FF, cF, IF]), (0, KF.useLayoutEffect)((() => {
-        var FF;
-        null === (FF = oF.current) || void 0 === FF || FF.call(oF)
-      }), [sF.top]), sF
+      }), [bb, Lb, Qb, Vb]), (0, Yb.useLayoutEffect)((() => {
+        var bb;
+        null === (bb = Ab.current) || void 0 === bb || bb.call(Ab)
+      }), [rb.top, rb.belowToasts]), rb
     }
   },
-  41536: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => bF,
-      d: () => uF,
-      g: () => iF,
-      j: () => oF,
-      k: () => GF,
-      m: () => kF,
-      n: () => rF
+  42140: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => fb,
+      f: () => Sb,
+      h: () => rb,
+      j: () => mb,
+      n: () => Fb,
+      p: () => wb,
+      r: () => Ab
     });
-    const KF = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      sF = [0, 1, 2, 0, 2, 3],
-      AF = [4, 5];
+    const Yb = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Vb = [0, 1, 2, 0, 2, 3],
+      Hb = [4, 5];
 
-    function uF(FF, cF, IF, KF, sF) {
-      for (let uF = 0; uF < 6; uF++) AF.includes(uF) === sF && QF(FF, cF, IF, KF, uF)
+    function Sb(bb, Lb, Qb, Yb, Vb) {
+      for (let Sb = 0; Sb < 6; Sb++) Hb.includes(Sb) === Vb && Xb(bb, Lb, Qb, Yb, Sb)
     }
 
-    function iF(FF, cF, IF, KF) {
-      for (let sF = 0; sF < 6; sF++) QF(FF, cF, IF, KF, sF)
+    function rb(bb, Lb, Qb, Yb) {
+      for (let Vb = 0; Vb < 6; Vb++) Xb(bb, Lb, Qb, Yb, Vb)
     }
 
-    function bF(FF, cF, IF, KF, sF) {
-      for (let AF = 0; AF < 3; AF++) {
-        const [uF, bF] = [(AF + 1) % 3, (AF + 2) % 3];
-        for (const oF of [-1, 1])
-          for (const rF of [-1, 1]) {
-            const GF = [IF[0], IF[1], IF[2]];
-            GF[uF] += oF * KF[uF] / 2, GF[bF] += rF * KF[bF] / 2;
-            const kF = [sF, sF, sF];
-            kF[AF] = KF[AF] + sF, iF(FF, cF, GF, kF)
+    function fb(bb, Lb, Qb, Yb, Vb) {
+      for (let Hb = 0; Hb < 3; Hb++) {
+        const [Sb, fb] = [(Hb + 1) % 3, (Hb + 2) % 3];
+        for (const mb of [-1, 1])
+          for (const Ab of [-1, 1]) {
+            const Fb = [Qb[0], Qb[1], Qb[2]];
+            Fb[Sb] += mb * Yb[Sb] / 2, Fb[fb] += Ab * Yb[fb] / 2;
+            const wb = [Vb, Vb, Vb];
+            wb[Hb] = Yb[Hb] + Vb, rb(bb, Lb, Fb, wb)
           }
       }
     }
 
-    function oF(FF, cF, IF, AF, uF) {
-      for (let iF = 0; iF < 6; iF++)
-        for (const bF of [0, 1]) {
-          const [oF, rF, GF] = [bF + 2, bF + 1, (bF + 3) % 4], kF = FF.length / 3;
-          for (const [cF, sF] of [
-              [bF, rF],
-              [oF, rF],
-              [oF, GF],
-              [bF, GF]
+    function mb(bb, Lb, Qb, Hb, Sb) {
+      for (let rb = 0; rb < 6; rb++)
+        for (const fb of [0, 1]) {
+          const [mb, Ab, Fb] = [fb + 2, fb + 1, (fb + 3) % 4], wb = bb.length / 3;
+          for (const [Lb, Vb] of [
+              [fb, Ab],
+              [mb, Ab],
+              [mb, Fb],
+              [fb, Fb]
             ])
-            for (let bF = 0; bF < 3; bF++) {
-              const oF = KF[3 * (4 * iF + cF) + bF],
-                rF = KF[3 * (4 * iF + sF) + bF];
-              FF.push((oF + (rF - oF) * uF) * AF / 2 + IF[bF])
+            for (let fb = 0; fb < 3; fb++) {
+              const mb = Yb[3 * (4 * rb + Lb) + fb],
+                Ab = Yb[3 * (4 * rb + Vb) + fb];
+              bb.push((mb + (Ab - mb) * Sb) * Hb / 2 + Qb[fb])
             }
-          for (const FF of sF) cF.push(kF + FF)
+          for (const bb of Vb) Lb.push(wb + bb)
         }
     }
 
-    function rF(FF, cF, IF) {
-      const KF = [cF[0] - FF[0], cF[1] - FF[1], cF[2] - FF[2]],
-        sF = [(FF[0] + cF[0]) / 2, (FF[1] + cF[1]) / 2, (FF[2] + cF[2]) / 2],
-        AF = [];
-      for (let uF = 0; uF < 3; uF++) {
-        const iF = (uF + 1) % 3,
-          bF = (uF + 2) % 3;
-        for (const oF of [FF[iF], cF[iF]])
-          for (const rF of [FF[bF], cF[bF]]) {
-            const FF = [0, 0, 0],
-              cF = [IF, IF, IF];
-            FF[uF] = sF[uF], cF[uF] = KF[uF] + IF, FF[iF] = oF, FF[bF] = rF, AF.push([FF, cF])
+    function Ab(bb, Lb, Qb) {
+      const Yb = [Lb[0] - bb[0], Lb[1] - bb[1], Lb[2] - bb[2]],
+        Vb = [(bb[0] + Lb[0]) / 2, (bb[1] + Lb[1]) / 2, (bb[2] + Lb[2]) / 2],
+        Hb = [];
+      for (let Sb = 0; Sb < 3; Sb++) {
+        const rb = (Sb + 1) % 3,
+          fb = (Sb + 2) % 3;
+        for (const mb of [bb[rb], Lb[rb]])
+          for (const Ab of [bb[fb], Lb[fb]]) {
+            const bb = [0, 0, 0],
+              Lb = [Qb, Qb, Qb];
+            bb[Sb] = Vb[Sb], Lb[Sb] = Yb[Sb] + Qb, bb[rb] = mb, bb[fb] = Ab, Hb.push([bb, Lb])
           }
       }
-      return AF
+      return Hb
     }
 
-    function GF(FF, cF, IF) {
-      const KF = cF[0][0],
-        sF = [],
-        AF = [];
-      for (const [uF, bF] of cF) iF(sF, AF, [uF[0] - KF[0], uF[1] - KF[1], uF[2] - KF[2]], bF);
-      return FF.createGameMesh({
-        positions: sF,
-        indices: AF
-      }, IF, KF)
+    function Fb(bb, Lb, Qb) {
+      const Yb = Lb[0][0],
+        Vb = [],
+        Hb = [];
+      for (const [Sb, fb] of Lb) rb(Vb, Hb, [Sb[0] - Yb[0], Sb[1] - Yb[1], Sb[2] - Yb[2]], fb);
+      return bb.createGameMesh({
+        positions: Vb,
+        indices: Hb
+      }, Qb, Yb)
     }
 
-    function kF(FF, cF, IF, KF) {
-      const sF = [],
-        AF = [];
-      for (const [uF, bF, oF, rF, GF, kF] of cF) iF(sF, AF, [rF + .5, GF + .5, kF + .5], [uF, bF, oF]);
-      return FF.createGameMesh({
-        positions: sF,
-        indices: AF
-      }, IF, KF)
+    function wb(bb, Lb, Qb, Yb) {
+      const Vb = [],
+        Hb = [];
+      for (const [Sb, fb, mb, Ab, Fb, wb] of Lb) rb(Vb, Hb, [Ab + .5, Fb + .5, wb + .5], [Sb, fb, mb]);
+      return bb.createGameMesh({
+        positions: Vb,
+        indices: Hb
+      }, Qb, Yb)
     }
 
-    function QF(FF, cF, IF, AF, uF) {
-      let [iF, bF, oF] = IF, [rF, GF, kF] = AF;
-      const QF = FF.length / 3;
-      for (let sF = 4 * uF; sF < 4 * uF + 4; sF++) FF.push(KF[3 * sF] * rF / 2 + iF, KF[3 * sF + 1] * GF / 2 + bF, KF[3 * sF + 2] * kF / 2 + oF);
-      for (const KF of sF) cF.push(QF + KF)
+    function Xb(bb, Lb, Qb, Hb, Sb) {
+      let [rb, fb, mb] = Qb, [Ab, Fb, wb] = Hb;
+      const Xb = bb.length / 3;
+      for (let Vb = 4 * Sb; Vb < 4 * Sb + 4; Vb++) bb.push(Yb[3 * Vb] * Ab / 2 + rb, Yb[3 * Vb + 1] * Fb / 2 + fb, Yb[3 * Vb + 2] * wb / 2 + mb);
+      for (const Yb of Vb) Lb.push(Xb + Yb)
     }
   },
-  42653: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => dF
+  43332: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      default: () => Eb
     });
-    var KF = IF(83),
-      sF = IF(3793),
-      AF = IF(42658);
-    const uF = [1, .62, .05],
-      iF = [.35, .45, .55, .65, .55, .45].map((FF => ({
+    var Yb = Qb(73),
+      Vb = Qb(3852),
+      Hb = Qb(43341);
+    const Sb = [1, .62, .05],
+      rb = [.35, .45, .55, .65, .55, .45].map((bb => ({
         size: .85,
-        alpha: FF,
+        alpha: bb,
         crossed: !1
       })));
-    class bF {
-      constructor(FF) {
-        this.api = FF, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new AF.s(FF)
+    class fb {
+      constructor(bb) {
+        this.api = bb, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new Hb.o(bb)
       }
-      OG(FF) {
-        this.cells = FF, this.shown = "", 0 === FF.length && this.meshes.dispose()
+      JF(bb) {
+        this.cells = bb, this.shown = "", 0 === bb.length && this.meshes.dispose()
       }
-      afterRender(FF) {
+      afterRender(bb) {
         if (0 === this.cells.length) return;
-        this.pulseMs += FF;
-        const cF = iF[Math.floor(this.pulseMs / 160) % iF.length],
-          IF = new AF.o,
-          KF = [];
-        for (let AF = 0; AF < this.cells.length; AF += 3) {
-          const [FF, sF, iF] = [this.cells[AF], this.cells[AF + 1], this.cells[AF + 2]];
-          this.api.isBlockInLoadedChunk(FF, sF, iF) && 0 === this.api.getBlockId(FF, sF, iF) && (IF.add(FF, sF, iF, uF, cF), KF.push(FF, sF, iF))
+        this.pulseMs += bb;
+        const Lb = rb[Math.floor(this.pulseMs / 160) % rb.length],
+          Qb = new Hb.m,
+          Yb = [];
+        for (let Hb = 0; Hb < this.cells.length; Hb += 3) {
+          const [bb, Vb, rb] = [this.cells[Hb], this.cells[Hb + 1], this.cells[Hb + 2]];
+          this.api.isBlockInLoadedChunk(bb, Vb, rb) && 0 === this.api.getBlockId(bb, Vb, rb) && (Qb.add(bb, Vb, rb, Sb, Lb), Yb.push(bb, Vb, rb))
         }
-        const sF = `${iF.indexOf(cF)}|${KF.join(",")}`;
-        sF !== this.shown && (this.shown = sF, this.meshes.show(IF.toArray()))
+        const Vb = `${rb.indexOf(Lb)}|${Yb.join(",")}`;
+        Vb !== this.shown && (this.shown = Vb, this.meshes.show(Qb.toArray()))
       }
       dispose() {
         this.meshes.dispose(), this.cells = []
       }
     }
-    var oF = IF(34),
-      rF = IF(41517);
-    const GF = "obQuestCardChanged",
-      kF = "obBlockPop",
-      QF = "obPhaseParty";
-    class YF {
-      constructor(FF) {
-        this.getOneBlockPos = FF, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
+    var mb = Qb(30),
+      Ab = Qb(42103);
+    const Fb = "obQuestCardChanged",
+      wb = "obBlockPop",
+      Xb = "obPhaseParty";
+    class Gb {
+      constructor(bb) {
+        this.getOneBlockPos = bb, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
       }
       getCard() {
         return this.card
       }
-      receiveCard(FF) {
-        null === this.holdTimeout ? (this.card = FF, oF.k.YG(GF, FF, !0), "task" === FF[0] && FF[4] && (this.holdTimeout = setTimeout((() => {
+      receiveCard(bb) {
+        null === this.holdTimeout ? (this.card = bb, mb.i.YF(Fb, bb, !0), "task" === bb[0] && bb[4] && (this.holdTimeout = setTimeout((() => {
           this.holdTimeout = null;
-          const FF = this.pending;
-          this.pending = null, null !== FF && this.receiveCard(FF)
-        }), 1e3))) : this.pending = FF
+          const bb = this.pending;
+          this.pending = null, null !== bb && this.receiveCard(bb)
+        }), 1e3))) : this.pending = bb
       }
       dispose() {
         null !== this.holdTimeout && (clearTimeout(this.holdTimeout), this.holdTimeout = null), this.pending = null
       }
-      receivePop(FF) {
-        oF.k.YG(kF, FF, !0)
+      receivePop(bb) {
+        mb.i.YF(wb, bb, !0)
       }
-      receiveParty(FF) {
-        oF.k.YG(QF, FF, !0)
+      receiveParty(bb) {
+        mb.i.YF(Xb, bb, !0)
       }
-      setPointer(FF) {
-        this.pointer = FF
+      setPointer(bb) {
+        this.pointer = bb
       }
-      afterRender(FF) {
-        const cF = this.pointer;
-        if (null === cF) return;
-        const IF = this.getOneBlockPos(),
-          KF = null === IF ? null : FF.projectWorldPosToViewport([IF[0] + .5, IF[1] + 1.9, IF[2] + .5]),
-          sF = null !== KF && KF.x >= 0 && KF.x <= 100 && KF.y >= 0 && KF.y <= 100;
-        (0, rF.e)(cF, !sF), sF && (0, rF.d)(cF, Math.round(100 * KF.x) / 100, Math.round(100 * KF.y) / 100)
+      afterRender(bb) {
+        const Lb = this.pointer;
+        if (null === Lb) return;
+        const Qb = this.getOneBlockPos(),
+          Yb = null === Qb ? null : bb.projectWorldPosToViewport([Qb[0] + .5, Qb[1] + 1.9, Qb[2] + .5]),
+          Vb = null !== Yb && Yb.x >= 0 && Yb.x <= 100 && Yb.y >= 0 && Yb.y <= 100;
+        (0, Ab.h)(Lb, !Vb), Vb && (0, Ab.d)(Lb, Math.round(100 * Yb.x) / 100, Math.round(100 * Yb.y) / 100)
       }
     }
-    var zF = IF(2441),
-      BF = IF(1710),
-      JF = IF(1393),
-      SF = IF(1490);
-    let VF = 1;
+    var Tb = Qb(2556),
+      kb = Qb(1804),
+      ib = Qb(1477),
+      ab = Qb(1569);
+    let lb = 1;
 
-    function tF() {
-      const [FF, cF] = (0, KF.useState)([]), [IF, sF] = (0, KF.useState)(null);
-      return (0, BF.e)(kF, (() => {
-        const FF = {
-          id: VF++,
+    function Nb() {
+      const [bb, Lb] = (0, Yb.useState)([]), [Qb, Vb] = (0, Yb.useState)(null);
+      return (0, kb.d)(wb, (() => {
+        const bb = {
+          id: lb++,
           driftRem: 6 * (Math.random() - .5)
         };
-        cF((cF => [...cF.slice(-4), FF])), setTimeout((() => {
-          cF((cF => cF.filter((cF => cF.id !== FF.id))))
+        Lb((Lb => [...Lb.slice(-4), bb])), setTimeout((() => {
+          Lb((Lb => Lb.filter((Lb => Lb.id !== bb.id))))
         }), 900)
-      })), (0, BF.e)(QF, (FF => {
-        sF({
-          id: VF++,
-          wire: FF
+      })), (0, kb.d)(Xb, (bb => {
+        Vb({
+          id: lb++,
+          wire: bb
         })
-      })), (0, SF.jsxs)(SF.Fragment, {
-        children: [(0, SF.jsx)("div", {
+      })), (0, ab.jsxs)(ab.Fragment, {
+        children: [(0, ab.jsx)("div", {
           className: "OBBlockPops",
-          children: FF.map((FF => (0, SF.jsx)("div", {
+          children: bb.map((bb => (0, ab.jsx)("div", {
             className: "OBBlockPop",
             style: {
-              "--ob-pop-drift": `${FF.driftRem}rem`
+              "--ob-pop-drift": `${bb.driftRem}rem`
             },
-            children: (0, SF.jsx)("span", {
+            children: (0, ab.jsx)("span", {
               className: "OBBlockPopPlus",
               children: "+1"
             })
-          }, FF.id)))
-        }), null !== IF && (0, SF.jsx)(pF, {
-          wire: IF.wire,
+          }, bb.id)))
+        }), null !== Qb && (0, ab.jsx)(xb, {
+          wire: Qb.wire,
           onDone: () => {
-            sF((FF => (null === FF || void 0 === FF ? void 0 : FF.id) === IF.id ? null : FF))
+            Vb((bb => (null === bb || void 0 === bb ? void 0 : bb.id) === Qb.id ? null : bb))
           }
-        }, IF.id)]
+        }, Qb.id)]
       })
     }
-    const RF = {
+    const sb = {
       Forest: "oneblockGame:phaseForest",
       Plains: "oneblockGame:phasePlains",
       Hills: "oneblockGame:phaseHills",
@@ -338,74 +364,74 @@ export const modules = {
       Abyss: "oneblockGame:phaseAbyss"
     };
 
-    function pF(FF) {
+    function xb(bb) {
       let {
-        wire: cF,
-        onDone: IF
-      } = FF;
+        wire: Lb,
+        onDone: Qb
+      } = bb;
       const {
-        t: sF
-      } = (0, JF.F)(), [AF, uF, iF, bF] = cF, oF = Object.hasOwn(RF, AF) ? sF(RF[AF]) : AF, rF = (0, KF.useRef)(IF);
-      return rF.current = IF, (0, KF.useEffect)((() => {
-        const FF = setTimeout((() => {
-          rF.current()
+        t: Vb
+      } = (0, ib.F)(), [Hb, Sb, rb, fb] = Lb, mb = Object.hasOwn(sb, Hb) ? Vb(sb[Hb]) : Hb, Ab = (0, Yb.useRef)(Qb);
+      return Ab.current = Qb, (0, Yb.useEffect)((() => {
+        const bb = setTimeout((() => {
+          Ab.current()
         }), 5200);
         return () => {
-          clearTimeout(FF)
+          clearTimeout(bb)
         }
-      }), []), (0, SF.jsxs)("div", {
+      }), []), (0, ab.jsxs)("div", {
         className: "OBPhaseParty",
         role: "status",
-        children: [(0, SF.jsx)("div", {
+        children: [(0, ab.jsx)("div", {
           className: "OBPhasePartyConfetti",
           children: Array.from({
             length: 26
-          }, ((FF, cF) => (0, SF.jsx)("span", {
+          }, ((bb, Lb) => (0, ab.jsx)("span", {
             style: {
-              "--ob-confetti-x": 37 * cF % 100 + "%",
-              "--ob-confetti-delay": cF % 7 * 90 + "ms",
-              "--ob-confetti-spin": "" + (cF % 2 === 0 ? 1 : -1)
+              "--ob-confetti-x": 37 * Lb % 100 + "%",
+              "--ob-confetti-delay": Lb % 7 * 90 + "ms",
+              "--ob-confetti-spin": "" + (Lb % 2 === 0 ? 1 : -1)
             }
-          }, cF)))
-        }), (0, SF.jsxs)("div", {
+          }, Lb)))
+        }), (0, ab.jsxs)("div", {
           className: "OBPhasePartyPanel",
           style: {
-            "--ob-phase-colour": uF
+            "--ob-phase-colour": Sb
           },
-          children: [(0, SF.jsx)("div", {
+          children: [(0, ab.jsx)("div", {
             className: "OBPhasePartyTitle",
-            children: sF("oneblockGame:obPartyUnlocked", {
-              phase: oF
+            children: Vb("oneblockGame:obPartyUnlocked", {
+              phase: mb
             })
-          }), iF.length > 0 && (0, SF.jsxs)("div", {
+          }), rb.length > 0 && (0, ab.jsxs)("div", {
             className: "OBPhasePartyNew",
-            children: [(0, SF.jsx)("span", {
+            children: [(0, ab.jsx)("span", {
               className: "OBPhasePartyNewLabel",
-              children: sF("oneblockGame:obPartyNewBlocks")
-            }), iF.map((FF => (0, SF.jsx)("span", {
+              children: Vb("oneblockGame:obPartyNewBlocks")
+            }), rb.map((bb => (0, ab.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, SF.jsx)(zF.c, {
-                itemName: FF,
+              children: (0, ab.jsx)(Tb.c, {
+                itemName: bb,
                 amount: 1
               })
-            }, FF)))]
-          }), bF && (0, SF.jsxs)("div", {
+            }, bb)))]
+          }), fb && (0, ab.jsxs)("div", {
             className: "OBPhasePartyGift",
-            children: [(0, SF.jsx)("span", {
+            children: [(0, ab.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, SF.jsx)(zF.c, {
+              children: (0, ab.jsx)(Tb.c, {
                 itemName: "Chest",
                 amount: 1
               })
-            }), sF("oneblockGame:obPartyGift")]
+            }), Vb("oneblockGame:obPartyGift")]
           })]
         })]
       })
     }
-    var fF = IF(1294),
-      MF = IF.n(fF),
-      eF = IF(36654);
-    const DF = {
+    var zb = Qb(1385),
+      Pb = Qb.n(zb),
+      gb = Qb(37009);
+    const Jb = {
       mine_1: {
         icon: "Wood Pickaxe",
         key: "oneblockGame:obCardMineFirst",
@@ -443,145 +469,145 @@ export const modules = {
       }
     };
 
-    function LF(FF) {
+    function eb(bb) {
       let {
-        hud: cF
-      } = FF;
-      const IF = (0, BF.g)(GF, cF.getCard());
-      if ("none" === IF[0] || void 0 === DF[IF[1]]) return null;
-      const [, KF, sF, AF, uF, iF, bF, oF, rF, kF] = IF;
-      return (0, SF.jsxs)(SF.Fragment, {
-        children: [(0, SF.jsx)(CF, {
-          task: DF[KF],
-          progress: sF,
-          goal: AF,
-          completed: uF,
-          mineFirst: iF,
-          pickBlockKey: kF,
-          plains: "reach_plains" === KF ? null : {
-            blocksMined: bF,
-            plainsAt: oF
+        hud: Lb
+      } = bb;
+      const Qb = (0, kb.h)(Fb, Lb.getCard());
+      if ("none" === Qb[0] || void 0 === Jb[Qb[1]]) return null;
+      const [, Yb, Vb, Hb, Sb, rb, fb, mb, Ab, wb] = Qb;
+      return (0, ab.jsxs)(ab.Fragment, {
+        children: [(0, ab.jsx)(Kb, {
+          task: Jb[Yb],
+          progress: Vb,
+          goal: Hb,
+          completed: Sb,
+          mineFirst: rb,
+          pickBlockKey: wb,
+          plains: "reach_plains" === Yb ? null : {
+            blocksMined: fb,
+            plainsAt: mb
           },
-          touch: rF
-        }, KF), "mine_1" === KF && 0 === sF && !uF && (0, SF.jsx)(aF, {
-          hud: cF
+          touch: Ab
+        }, Yb), "mine_1" === Yb && 0 === Vb && !Sb && (0, ab.jsx)(Mb, {
+          hud: Lb
         })]
       })
     }
 
-    function CF(FF) {
+    function Kb(bb) {
       let {
-        task: cF,
-        progress: IF,
-        goal: sF,
-        completed: AF,
-        mineFirst: uF,
-        pickBlockKey: iF,
-        plains: bF,
-        touch: oF
-      } = FF;
+        task: Lb,
+        progress: Qb,
+        goal: Vb,
+        completed: Hb,
+        mineFirst: Sb,
+        pickBlockKey: rb,
+        plains: fb,
+        touch: mb
+      } = bb;
       const {
-        t: rF
-      } = (0, JF.F)(), [GF, kF] = (0, KF.useState)(null), QF = (0, eF.n)(GF);
-      let YF = rF(oF && cF.touchKey ? cF.touchKey : cF.key);
-      return null !== iF ? YF = rF("oneblockGame:obPickABlock", {
-        key: iF
-      }) : uF > 0 && (YF = rF("oneblockGame:obMineFirst", {
-        count: uF
-      })), (0, SF.jsx)("div", {
-        className: MF()("OBQuestCardContainer", {
-          Below: QF
+        t: Ab
+      } = (0, ib.F)(), [Fb, wb] = (0, Yb.useState)(null), Xb = (0, gb.l)(Fb);
+      let Gb = Ab(mb && Lb.touchKey ? Lb.touchKey : Lb.key);
+      return null !== rb ? Gb = Ab("oneblockGame:obPickABlock", {
+        key: rb
+      }) : Sb > 0 && (Gb = Ab("oneblockGame:obMineFirst", {
+        count: Sb
+      })), (0, ab.jsx)("div", {
+        className: Pb()("OBQuestCardContainer", {
+          Below: Xb
         }),
-        children: (0, SF.jsxs)("div", {
-          ref: kF,
-          className: MF()("OBQuestCard", {
-            Completed: AF,
-            Short: uF > 0 || null !== iF
+        children: (0, ab.jsxs)("div", {
+          ref: wb,
+          className: Pb()("OBQuestCard", {
+            Completed: Hb,
+            Short: Sb > 0 || null !== rb
           }),
           role: "status",
-          children: [(0, SF.jsxs)("span", {
+          children: [(0, ab.jsxs)("span", {
             className: "OBQuestCardIcon",
-            children: [(0, SF.jsx)(zF.c, {
-              itemName: cF.icon,
+            children: [(0, ab.jsx)(Tb.c, {
+              itemName: Lb.icon,
               amount: 1
-            }), AF && (0, SF.jsx)("span", {
+            }), Hb && (0, ab.jsx)("span", {
               className: "OBQuestCardTick"
             })]
-          }), (0, SF.jsxs)("div", {
+          }), (0, ab.jsxs)("div", {
             className: "OBQuestCardBody",
-            children: [(0, SF.jsx)("div", {
+            children: [(0, ab.jsx)("div", {
               className: "OBQuestCardLine SmallTextBold",
-              children: YF
-            }), sF > 1 && (0, SF.jsx)(xF, {
+              children: Gb
+            }), Vb > 1 && (0, ab.jsx)(pb, {
               className: "OBQuestCardTaskBar",
-              progress: IF,
-              goal: sF
-            }), null !== bF && bF.blocksMined < bF.plainsAt && (0, SF.jsxs)("div", {
+              progress: Qb,
+              goal: Vb
+            }), null !== fb && fb.blocksMined < fb.plainsAt && (0, ab.jsxs)("div", {
               className: "OBQuestCardPlains",
-              children: [(0, SF.jsx)("span", {
+              children: [(0, ab.jsx)("span", {
                 className: "OBQuestCardPlainsLabel",
-                children: rF("oneblockGame:obCardPlainsIn", {
-                  count: bF.plainsAt - bF.blocksMined
+                children: Ab("oneblockGame:obCardPlainsIn", {
+                  count: fb.plainsAt - fb.blocksMined
                 })
-              }), (0, SF.jsx)(xF, {
+              }), (0, ab.jsx)(pb, {
                 className: "OBQuestCardPlainsBar",
-                progress: bF.blocksMined,
-                goal: bF.plainsAt,
+                progress: fb.blocksMined,
+                goal: fb.plainsAt,
                 hideCount: !0
               })]
             })]
-          }), AF && (0, SF.jsx)("span", {
+          }), Hb && (0, ab.jsx)("span", {
             className: "OBQuestCardBurst"
           })]
         })
       })
     }
 
-    function xF(FF) {
+    function pb(bb) {
       let {
-        className: cF,
-        progress: IF,
-        goal: KF,
-        hideCount: sF = !1
-      } = FF;
-      const AF = Math.min(IF, KF);
-      return (0, SF.jsxs)("div", {
-        className: MF()("OBQuestCardBar", cF),
-        children: [(0, SF.jsx)("div", {
+        className: Lb,
+        progress: Qb,
+        goal: Yb,
+        hideCount: Vb = !1
+      } = bb;
+      const Hb = Math.min(Qb, Yb);
+      return (0, ab.jsxs)("div", {
+        className: Pb()("OBQuestCardBar", Lb),
+        children: [(0, ab.jsx)("div", {
           className: "OBQuestCardBarTrack",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": KF,
-          "aria-valuenow": AF,
-          children: (0, SF.jsx)("div", {
+          "aria-valuemax": Yb,
+          "aria-valuenow": Hb,
+          children: (0, ab.jsx)("div", {
             className: "OBQuestCardBarFill",
             style: {
-              transform: `scaleX(${KF>0?AF/KF:0})`
+              transform: `scaleX(${Yb>0?Hb/Yb:0})`
             }
           })
-        }), !sF && (0, SF.jsxs)("span", {
+        }), !Vb && (0, ab.jsxs)("span", {
           className: "OBQuestCardBarCount",
-          children: [AF, "/", KF]
+          children: [Hb, "/", Yb]
         })]
       })
     }
 
-    function aF(FF) {
+    function Mb(bb) {
       let {
-        hud: cF
-      } = FF;
-      return (0, SF.jsx)("div", {
-        ref: FF => {
-          cF.setPointer(FF)
+        hud: Lb
+      } = bb;
+      return (0, ab.jsx)("div", {
+        ref: bb => {
+          Lb.setPointer(bb)
         },
         className: "OBBlockPointer",
         hidden: !0,
-        children: (0, SF.jsx)("span", {
+        children: (0, ab.jsx)("span", {
           className: "OBBlockPointerArrow"
         })
       })
     }
-    const qF = {
+    const ob = {
       Maverick: "Portal Config",
       "Bling Bling": "Bank",
       Fred: "Farmer",
@@ -590,243 +616,243 @@ export const modules = {
       Gill: "Farmer's Guild",
       Wren: "Travelling Trader"
     };
-    const PF = 6400;
+    const jb = 6400;
 
-    function TF(FF, cF) {
-      const IF = Math.ceil((FF - 3200) / PF);
-      if (IF !== Math.ceil((cF - 3200) / PF) || IF <= 0) return null;
-      const KF = IF * PF + 6;
-      return [KF, 10, KF]
+    function Ib(bb, Lb) {
+      const Qb = Math.ceil((bb - 3200) / jb);
+      if (Qb !== Math.ceil((Lb - 3200) / jb) || Qb <= 0) return null;
+      const Yb = Qb * jb + 6;
+      return [Yb, 10, Yb]
     }
-    const dF = function(FF, cF, IF, AF) {
-      let uF, {
-          localPlayerId: iF
-        } = AF,
-        oF = [],
-        rF = null,
-        GF = null;
-      const kF = new YF((() => {
-        const FF = uF.getPositionView(iF);
-        return null === FF ? null : TF(FF[0], FF[2])
+    const Eb = function(bb, Lb, Qb, Hb) {
+      let Sb, {
+          localPlayerId: rb
+        } = Hb,
+        mb = [],
+        Ab = null,
+        Fb = null;
+      const wb = new Gb((() => {
+        const bb = Sb.getPositionView(rb);
+        return null === bb ? null : Ib(bb[0], bb[2])
       }));
       return {
-        onCreate: FF => {
-          uF = FF, rF = new bF(uF), GF = (0, sF.Y)((0, KF.createElement)(KF.Fragment, null, (0, KF.createElement)(LF, {
-            hud: kF
-          }), (0, KF.createElement)(tF)))
+        onCreate: bb => {
+          Sb = bb, Ab = new fb(Sb), Fb = (0, Vb.J)((0, Yb.createElement)(Yb.Fragment, null, (0, Yb.createElement)(eb, {
+            hud: wb
+          }), (0, Yb.createElement)(Nb)))
         },
         onClose: () => {
-          var FF, cF;
-          null === (FF = GF) || void 0 === FF || FF(), kF.dispose(), null === (cF = rF) || void 0 === cF || cF.dispose(), rF = null
+          var bb, Lb;
+          null === (bb = Fb) || void 0 === bb || bb(), wb.dispose(), null === (Lb = Ab) || void 0 === Lb || Lb.dispose(), Ab = null
         },
-        onReceivedMessageFromServer: (FF, cF) => {
-          if ("oneBlockNextBlocks" === FF) oF = cF.blocks.map((FF => uF.blockNameToBlockId(FF)));
-          else if ("obQuestCard" === FF) kF.receiveCard(cF);
-          else if ("obGhostLedge" === FF) {
-            var IF;
-            null === (IF = rF) || void 0 === IF || IF.OG(cF)
-          } else "obBlockPop" === FF ? kF.receivePop(cF) : "obPhaseParty" === FF && kF.receiveParty(cF)
+        onReceivedMessageFromServer: (bb, Lb) => {
+          if ("oneBlockNextBlocks" === bb) mb = Lb.blocks.map((bb => Sb.blockNameToBlockId(bb)));
+          else if ("obQuestCard" === bb) wb.receiveCard(Lb);
+          else if ("obGhostLedge" === bb) {
+            var Qb;
+            null === (Qb = Ab) || void 0 === Qb || Qb.JF(Lb)
+          } else "obBlockPop" === bb ? wb.receivePop(Lb) : "obPhaseParty" === bb && wb.receiveParty(Lb)
         },
-        onAfterRender: (FF, cF) => {
-          var IF;
-          null === (IF = rF) || void 0 === IF || IF.afterRender(FF), kF.afterRender(cF)
+        onAfterRender: (bb, Lb) => {
+          var Qb;
+          null === (Qb = Ab) || void 0 === Qb || Qb.afterRender(bb), wb.afterRender(Lb)
         },
-        mG: () => {
-          if (0 === oF.length) return;
-          const FF = uF.getPositionView(iF),
-            cF = TF(FF[0], FF[2]);
-          if (!cF) return;
-          const [IF, KF, sF] = cF;
-          if (uF.isBlockInLoadedChunk(IF, KF, sF) && 0 === uF.getBlockId(IF, KF, sF)) {
-            const FF = oF.shift();
-            uF.setBlockId(IF, KF, sF, FF)
+        pF: () => {
+          if (0 === mb.length) return;
+          const bb = Sb.getPositionView(rb),
+            Lb = Ib(bb[0], bb[2]);
+          if (!Lb) return;
+          const [Qb, Yb, Vb] = Lb;
+          if (Sb.isBlockInLoadedChunk(Qb, Yb, Vb) && 0 === Sb.getBlockId(Qb, Yb, Vb)) {
+            const bb = mb.shift();
+            Sb.setBlockId(Qb, Yb, Vb, bb)
           }
         },
-        onPlayerAltAction: (FF, cF, IF, KF, sF, AF) => {
-          ! function(FF, cF, IF, KF) {
-            if (!IF || "Mesh" !== FF.getEntityType(IF)) return !1;
-            const sF = qF[FF.getEntityName(IF)];
-            !!sF && FF.openShop(cF, KF, sF)
-          }(uF, FF, AF, !1)
+        onPlayerAltAction: (bb, Lb, Qb, Yb, Vb, Hb) => {
+          ! function(bb, Lb, Qb, Yb) {
+            if (!Qb || "Mesh" !== bb.getEntityType(Qb)) return !1;
+            const Vb = ob[bb.getEntityName(Qb)];
+            !!Vb && bb.openShop(Lb, Yb, Vb)
+          }(Sb, bb, Hb, !1)
         }
       }
     }
   },
-  42658: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      i: () => bF,
-      l: () => uF,
-      o: () => oF,
-      s: () => rF
+  43341: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => rb,
+      h: () => fb,
+      j: () => Sb,
+      m: () => mb,
+      o: () => Ab
     });
-    var KF = IF(42666),
-      sF = IF(41536);
-    const AF = .35,
-      uF = {
+    var Yb = Qb(43349),
+      Vb = Qb(42140);
+    const Hb = .35,
+      Sb = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      iF = {
+      rb = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      bF = [.95, .2, .15];
-    class oF {
+      fb = [.95, .2, .15];
+    class mb {
       constructor() {
         this.groups = []
       }
-      add(FF, cF, IF, sF, AF) {
-        let uF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : KF.e;
-        for (const KF of this.groups)
-          if (kF(KF, sF, AF)) return KF.cells.push(FF, cF, IF), void KF.boxes.push(uF);
+      add(bb, Lb, Qb, Vb, Hb) {
+        let Sb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Yb.e;
+        for (const Yb of this.groups)
+          if (wb(Yb, Vb, Hb)) return Yb.cells.push(bb, Lb, Qb), void Yb.boxes.push(Sb);
         this.groups.push({
-          rgb: sF,
-          look: AF,
-          cells: [FF, cF, IF],
-          boxes: [uF]
+          rgb: Vb,
+          look: Hb,
+          cells: [bb, Lb, Qb],
+          boxes: [Sb]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class rF {
-      constructor(FF) {
-        this.api = FF, this.shown = []
+    class Ab {
+      constructor(bb) {
+        this.api = bb, this.shown = []
       }
-      show(FF) {
-        const cF = [];
-        for (const IF of FF) {
-          const FF = this.shown.findIndex((FF => {
+      show(bb) {
+        const Lb = [];
+        for (const Qb of bb) {
+          const bb = this.shown.findIndex((bb => {
             let {
-              group: cF
-            } = FF;
-            return kF(cF, IF.rgb, IF.look) && QF(cF, IF)
-          })); - 1 === FF ? cF.push(this.build(IF)) : (cF.push(this.shown[FF]), this.shown.splice(FF, 1))
+              group: Lb
+            } = bb;
+            return wb(Lb, Qb.rgb, Qb.look) && Xb(Lb, Qb)
+          })); - 1 === bb ? Lb.push(this.build(Qb)) : (Lb.push(this.shown[bb]), this.shown.splice(bb, 1))
         }
-        this.dispose(), this.shown = cF
+        this.dispose(), this.shown = Lb
       }
       dispose() {
         for (const {
-            meshes: FF
+            meshes: bb
           }
           of this.shown)
-          for (const cF of FF) this.api.disposeGameMesh(cF);
+          for (const Lb of bb) this.api.disposeGameMesh(Lb);
         this.shown = []
       }
-      build(FF) {
+      build(bb) {
         const {
-          rgb: cF,
-          look: IF,
-          boxes: KF
-        } = FF, uF = [cF[0] + (1 - cF[0]) * AF, cF[1] + (1 - cF[1]) * AF, cF[2] + (1 - cF[2]) * AF], iF = [this.buildMesh(FF.cells, cF, IF.alpha, ((FF, cF, sF, AF) => {
-          GF(FF, cF, sF, KF[AF], IF.size, !1)
-        })), this.buildMesh(FF.cells, uF, IF.alpha, ((FF, cF, sF, AF) => {
-          GF(FF, cF, sF, KF[AF], IF.size, !0)
+          rgb: Lb,
+          look: Qb,
+          boxes: Yb
+        } = bb, Sb = [Lb[0] + (1 - Lb[0]) * Hb, Lb[1] + (1 - Lb[1]) * Hb, Lb[2] + (1 - Lb[2]) * Hb], rb = [this.buildMesh(bb.cells, Lb, Qb.alpha, ((bb, Lb, Vb, Hb) => {
+          Fb(bb, Lb, Vb, Yb[Hb], Qb.size, !1)
+        })), this.buildMesh(bb.cells, Sb, Qb.alpha, ((bb, Lb, Vb, Hb) => {
+          Fb(bb, Lb, Vb, Yb[Hb], Qb.size, !0)
         }))];
-        return IF.crossed && iF.push(this.buildMesh(FF.cells, cF, .9, ((FF, cF, KF) => {
-          (0, sF.j)(FF, cF, KF, IF.size + .01, .12)
+        return Qb.crossed && rb.push(this.buildMesh(bb.cells, Lb, .9, ((bb, Lb, Yb) => {
+          (0, Vb.j)(bb, Lb, Yb, Qb.size + .01, .12)
         }))), {
-          group: FF,
-          meshes: iF
+          group: bb,
+          meshes: rb
         }
       }
-      buildMesh(FF, cF, IF, KF) {
-        const sF = [FF[0], FF[1], FF[2]],
-          AF = [],
-          uF = [];
-        for (let iF = 0; iF < FF.length; iF += 3) KF(AF, uF, [FF[iF] - sF[0] + .5, FF[iF + 1] - sF[1] + .5, FF[iF + 2] - sF[2] + .5], iF / 3);
+      buildMesh(bb, Lb, Qb, Yb) {
+        const Vb = [bb[0], bb[1], bb[2]],
+          Hb = [],
+          Sb = [];
+        for (let rb = 0; rb < bb.length; rb += 3) Yb(Hb, Sb, [bb[rb] - Vb[0] + .5, bb[rb + 1] - Vb[1] + .5, bb[rb + 2] - Vb[2] + .5], rb / 3);
         return this.api.createGameMesh({
-          positions: AF,
-          indices: uF
+          positions: Hb,
+          indices: Sb
         }, {
-          rgb: [cF[0], cF[1], cF[2]],
-          alpha: IF
-        }, sF)
+          rgb: [Lb[0], Lb[1], Lb[2]],
+          alpha: Qb
+        }, Vb)
       }
     }
 
-    function GF(FF, cF, IF, KF, AF, uF) {
-      for (let iF = 0; iF < KF.length; iF += 6) {
-        const bF = [0, 0, 0],
-          oF = [0, 0, 0];
-        for (let FF = 0; FF < 3; FF++) bF[FF] = IF[FF] + ((KF[iF + FF] + KF[iF + FF + 3]) / 2 - .5) * AF, oF[FF] = (KF[iF + FF + 3] - KF[iF + FF]) * AF;
-        (0, sF.d)(FF, cF, bF, oF, uF)
+    function Fb(bb, Lb, Qb, Yb, Hb, Sb) {
+      for (let rb = 0; rb < Yb.length; rb += 6) {
+        const fb = [0, 0, 0],
+          mb = [0, 0, 0];
+        for (let bb = 0; bb < 3; bb++) fb[bb] = Qb[bb] + ((Yb[rb + bb] + Yb[rb + bb + 3]) / 2 - .5) * Hb, mb[bb] = (Yb[rb + bb + 3] - Yb[rb + bb]) * Hb;
+        (0, Vb.f)(bb, Lb, fb, mb, Sb)
       }
     }
 
-    function kF(FF, cF, IF) {
-      return FF.rgb[0] === cF[0] && FF.rgb[1] === cF[1] && FF.rgb[2] === cF[2] && FF.look === IF
+    function wb(bb, Lb, Qb) {
+      return bb.rgb[0] === Lb[0] && bb.rgb[1] === Lb[1] && bb.rgb[2] === Lb[2] && bb.look === Qb
     }
 
-    function QF(FF, cF) {
-      if (FF.cells.length !== cF.cells.length) return !1;
-      for (let IF = 0; IF < FF.cells.length; IF++)
-        if (FF.cells[IF] !== cF.cells[IF]) return !1;
-      return FF.boxes.every(((FF, IF) => FF === cF.boxes[IF]))
+    function Xb(bb, Lb) {
+      if (bb.cells.length !== Lb.cells.length) return !1;
+      for (let Qb = 0; Qb < bb.cells.length; Qb++)
+        if (bb.cells[Qb] !== Lb.cells[Qb]) return !1;
+      return bb.boxes.every(((bb, Qb) => bb === Lb.boxes[Qb]))
     }
   },
-  41517: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      e: () => AF
+  42103: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb,
+      h: () => Hb
     });
-    const KF = new WeakMap;
+    const Yb = new WeakMap;
 
-    function sF(FF) {
-      let cF = KF.get(FF);
-      return cF || (cF = {
-        hidden: FF.hidden,
+    function Vb(bb) {
+      let Lb = Yb.get(bb);
+      return Lb || (Lb = {
+        hidden: bb.hidden,
         x: NaN,
         y: NaN
-      }, KF.set(FF, cF)), cF
+      }, Yb.set(bb, Lb)), Lb
     }
 
-    function AF(FF, cF) {
-      const IF = sF(FF);
-      IF.hidden !== cF && (IF.hidden = cF, FF.hidden = cF)
+    function Hb(bb, Lb) {
+      const Qb = Vb(bb);
+      Qb.hidden !== Lb && (Qb.hidden = Lb, bb.hidden = Lb)
     }
 
-    function uF(FF, cF, IF) {
-      const KF = sF(FF);
-      KF.x === cF && KF.y === IF || (KF.x = cF, KF.y = IF, FF.style.translate = `${cF}vw ${IF}vh`)
+    function Sb(bb, Lb, Qb) {
+      const Yb = Vb(bb);
+      Yb.x === Lb && Yb.y === Qb || (Yb.x = Lb, Yb.y = Qb, bb.style.translate = `${Lb}vw ${Qb}vh`)
     }
   },
-  42666: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF,
-      f: () => GF
+  43349: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Sb,
+      i: () => Fb
     });
-    var KF = IF(11284),
-      sF = IF(11315),
-      AF = IF(11338);
-    const uF = [0, 0, 0, 1, 1, 1],
-      iF = (0, sF.e)([
+    var Yb = Qb(11506),
+      Vb = Qb(11523),
+      Hb = Qb(11533);
+    const Sb = [0, 0, 0, 1, 1, 1],
+      rb = (0, Vb.e)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      bF = (0, sF.e)([
+      fb = (0, Vb.e)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      oF = (0, sF.e)([
+      mb = (0, Vb.e)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      rF = [0, 1, 2, 3].map((FF => (0, sF.e)((0, sF.q)([
+      Ab = [0, 1, 2, 3].map((bb => (0, Vb.e)((0, Vb.n)([
         [3, 2, 0, 5, 7, 3]
-      ], FF))));
+      ], bb))));
 
-    function GF(FF) {
+    function Fb(bb) {
       const {
-        aB: cF,
-        model: IF,
-        blockModel: sF,
-        meta: GF
-      } = KF.g[FF];
-      return void 0 !== cF ? cF : "CentreCross" === IF ? iF : null !== sF && void 0 !== sF && sF.startsWith("torch") ? GF.halfblockPlacement === AF.c.side ? rF[GF.rot - 1] : GF.halfblockPlacement === AF.c.top ? oF : bF : uF
+        Ak: Lb,
+        model: Qb,
+        blockModel: Vb,
+        meta: Fb
+      } = Yb.f[bb];
+      return void 0 !== Lb ? Lb : "CentreCross" === Qb ? rb : null !== Vb && void 0 !== Vb && Vb.startsWith("torch") ? Fb.halfblockPlacement === Hb.c.side ? Ab[Fb.rot - 1] : Fb.halfblockPlacement === Hb.c.top ? mb : fb : Sb
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

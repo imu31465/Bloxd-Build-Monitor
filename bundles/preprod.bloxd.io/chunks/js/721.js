@@ -1,19 +1,29 @@
 export const id = 721;
 export const ids = [721];
 export const modules = {
-  67240: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      lodCubePixelShaderWGSL: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "lodCubePixelShader",
-      AF = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_cube<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let uv=fragmentInputs.vUV*2.0-1.0;\n#ifdef POSITIVEX\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(1.001,uv.y,uv.x),uniforms.lod);\n#endif\n#ifdef NEGATIVEX\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(-1.001,uv.y,uv.x),uniforms.lod);\n#endif\n#ifdef POSITIVEY\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv.y,1.001,uv.x),uniforms.lod);\n#endif\n#ifdef NEGATIVEY\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv.y,-1.001,uv.x),uniforms.lod);\n#endif\n#ifdef POSITIVEZ\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv,1.001),uniforms.lod);\n#endif\n#ifdef NEGATIVEZ\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv,-1.001),uniforms.lod);\n#endif\nif (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    KF.e.ShadersStoreWGSL[sF] || (KF.e.ShadersStoreWGSL[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
+  68157: (bb, Lb, Qb) => {
+    function Yb(bb, Lb) {
+      for (const Qb of bb._frameGraph._tasks)
+        if (Qb?._config && Qb._colorAttachment && (Qb._config.rt === Lb.scRT || Qb._config.rst === Lb.scRT)) return Qb
     }
+
+    function Vb(bb, Lb) {
+      const Qb = bb._renderingContexts[bb._renderingContexts.length - 1];
+      if (!Qb?._frameGraph) return;
+      const Vb = Yb(Lb, bb);
+      if (!Vb) return;
+      if (1 === bb.msaaSamples) return void(Vb._config.clr = !1);
+      const Hb = Vb.enabled;
+      Vb._config.clr = !0, Vb.enabled = !1, Lb._beforeRender.unshift((() => {
+        const Lb = Yb(Qb, bb),
+          Sb = Lb?._config.rst === bb.scRT && Lb._config.rt._colorView;
+        Vb.enabled = !!Sb && Hb, Vb._config.clr = !Sb, Sb && (Vb._colorAttachment.view = Sb)
+      }))
+    }
+    Qb.r(Lb), Qb.d(Lb, {
+      configureSwapchainOverlayScene: () => Vb
+    })
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

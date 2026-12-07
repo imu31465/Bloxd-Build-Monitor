@@ -1,1292 +1,1130 @@
 export const id = 304;
-export const ids = [304];
+export const ids = [304, 305];
 export const modules = {
-  41843: (FF, cF, IF) => {
-    var KF = {
-      "./cape_cow_cream.png": 29825,
-      "./cape_cow_normal.png": 29832,
-      "./cape_creator_level1.png": 29836,
-      "./cape_creator_level2.png": 29845,
-      "./cape_creator_level3.png": 29852,
-      "./cape_gift.png": 29857,
-      "./cape_none.png": 29860,
-      "./cape_pig.png": 29865,
-      "./cape_sheep.png": 29868,
-      "./cape_super.png": 29875,
-      "./cape_super_inverted.png": 29880,
-      "./cape_youtuber.png": 29885
-    };
-
-    function sF(FF) {
-      var cF = AF(FF);
-      return IF(cF)
-    }
-
-    function AF(FF) {
-      if (!IF.o(KF, FF)) {
-        var cF = new Error("Cannot find module '" + FF + "'");
-        throw cF.code = "MODULE_NOT_FOUND", cF
-      }
-      return KF[FF]
-    }
-    sF.keys = function() {
-      return Object.keys(KF)
-    }, sF.resolve = AF, FF.exports = sF, sF.id = 41843
-  },
-  42191: (FF, cF, IF) => {
-    function KF(FF) {
-      return void 0 === FF ? void 0 : [FF[0], FF[1], FF[2]]
-    }
-
-    function sF(FF) {
-      const cF = FF.particles;
-      return {
-        opts: {
-          texture: cF.texture,
-          capacity: cF.capacity,
-          minLifeTime: cF.minLifeTime,
-          maxLifeTime: cF.maxLifeTime,
-          minSize: cF.minSize,
-          maxSize: cF.maxSize,
-          minEmitPower: cF.minEmitPower,
-          maxEmitPower: cF.maxEmitPower,
-          emitRate: cF.emitRate,
-          gravity: KF(cF.gravity),
-          dir1: KF(cF.dir1),
-          dir2: KF(cF.dir2),
-          colorGradients: cF.colorGradients,
-          blendMode: cF.blendMode
-        },
-        half: [cF.width / 2, cF.height / 2, cF.depth / 2]
-      }
-    }
-    IF.d(cF, {
-      d: () => sF
-    })
-  },
-  42186: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF,
-      f: () => KF
+  44444: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Ab,
+      e: () => wb
     });
-    const KF = 130,
-      sF = {
-        hat: {
-          hat_0_0: 141,
-          hat_0_1: 141,
-          hat_0_2: 141,
-          hat_0_3: 141,
-          hat_0_4: 141,
-          hat_0_5: 141,
-          hat_0_6: 141,
-          hat_13_0: 148,
-          hat_13_1: 148,
-          hat_13_2: 148,
-          hat_13_3: 148,
-          hat_13_4: 148,
-          hat_13_5: 148,
-          hat_13_6: 148,
-          hat_14_0: 170,
-          hat_14_1: 170,
-          hat_14_2: 170,
-          hat_14_3: 170,
-          hat_14_4: 170,
-          hat_14_5: 170,
-          hat_14_6: 170,
-          hat_15_0: 137,
-          hat_15_1: 137,
-          hat_15_2: 137,
-          hat_15_3: 137,
-          hat_15_4: 137,
-          hat_15_5: 137,
-          hat_15_6: 137,
-          hat_16_0: 138,
-          hat_16_1: 138,
-          hat_16_2: 138,
-          hat_16_3: 138,
-          hat_16_4: 138,
-          hat_16_5: 138,
-          hat_17_0: 164,
-          hat_17_1: 164,
-          hat_17_2: 164,
-          hat_17_3: 164,
-          hat_17_4: 164,
-          hat_18_0: 131,
-          hat_18_1: 131,
-          hat_18_2: 131,
-          hat_18_3: 131,
-          hat_18_4: 131,
-          hat_18_5: 131,
-          hat_19_0: 150,
-          hat_19_1: 150,
-          hat_19_2: 150,
-          hat_19_3: 150,
-          hat_19_4: 150,
-          hat_1_0: 133,
-          hat_1_1: 133,
-          hat_1_2: 133,
-          hat_1_3: 133,
-          hat_1_4: 133,
-          hat_1_5: 133,
-          hat_1_6: 133,
-          hat_20_0: 132,
-          hat_20_1: 132,
-          hat_20_2: 132,
-          hat_20_3: 132,
-          hat_20_4: 132,
-          hat_20_5: 132,
-          hat_22_0: 139,
-          hat_22_1: 139,
-          hat_22_2: 139,
-          hat_22_3: 139,
-          hat_22_4: 139,
-          hat_22_5: 139,
-          hat_22_6: 139,
-          hat_22_7: 139,
-          hat_23_0: 160,
-          hat_24_0: 136,
-          hat_24_1: 136,
-          hat_24_2: 136,
-          hat_25_0: 136,
-          hat_25_1: 136,
-          hat_25_2: 136,
-          hat_26_0: 147,
-          hat_27_0: 199,
-          hat_27_1: 199,
-          hat_27_2: 199,
-          hat_27_3: 199,
-          hat_27_4: 199,
-          hat_28_0: 161,
-          hat_28_1: 161,
-          hat_28_2: 161,
-          hat_29_0: 161,
-          hat_29_1: 161,
-          hat_29_2: 161,
-          hat_29_3: 161,
-          hat_2_0: 134,
-          hat_2_1: 134,
-          hat_2_2: 134,
-          hat_2_3: 134,
-          hat_2_4: 134,
-          hat_2_5: 134,
-          hat_2_6: 134,
-          hat_30_0: 172,
-          hat_30_1: 172,
-          hat_30_2: 172,
-          hat_31: 142,
-          hat_32: 154,
-          hat_33: 154,
-          hat_34: 153,
-          hat_35: 151,
-          hat_36: 170,
-          hat_37: 151,
-          hat_38: 168,
-          hat_39: 172,
-          hat_40: 141,
-          hat_41: 144
-        },
-        head: {
-          head_10_0: 139,
-          head_10_1: 139,
-          head_10_2: 139,
-          head_10_3: 139,
-          head_10_4: 139,
-          head_10_5: 139,
-          head_10_6: 139,
-          head_11_0: 156,
-          head_11_1: 156,
-          head_11_2: 156,
-          head_11_3: 156,
-          head_11_4: 156,
-          head_11_5: 156,
-          head_11_6: 156,
-          head_14_0: 141,
-          head_14_1: 141,
-          head_14_2: 141,
-          head_14_3: 141,
-          head_14_4: 141,
-          head_14_5: 141,
-          head_15_0: 137,
-          head_15_1: 137,
-          head_15_2: 137,
-          head_15_3: 137,
-          head_15_4: 137,
-          head_15_5: 137,
-          head_21_0: 131,
-          head_21_1: 131,
-          head_21_2: 131,
-          head_21_3: 131,
-          head_21_4: 131,
-          head_26: 137
-        },
-        back: {
-          back_11: 135
-        }
-      }
+    var Yb = Qb(44185),
+      Vb = Qb(44189),
+      Hb = Qb(40628),
+      Sb = Qb(40749),
+      rb = Qb(44450),
+      fb = Qb(44415),
+      mb = Qb(40674);
+    let Ab = (() => {
+        var bb;
+        let Lb, Qb, fb = rb.e,
+          mb = [],
+          Ab = [],
+          Fb = [],
+          wb = [];
+        return bb = class extends fb {
+          constructor(bb, Lb, Qb, Vb) {
+            super(bb, Qb, Vb), this.groundColor = (0, Yb.l)(this, mb, new Sb.c(0, 0, 0)), this.direction = ((0, Yb.l)(this, Ab), (0, Yb.l)(this, Fb, void 0)), (0, Yb.l)(this, wb), this.direction = Lb || Hb.l.Up()
+          }
+          _buildUniformLayout() {
+            this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
+          }
+          getClassName() {
+            return "HemisphericLight"
+          }
+          setDirectionToTarget(bb) {
+            return this.direction = Hb.l.Normalize(bb.subtract(Hb.l.Zero())), this.direction
+          }
+          getShadowGenerator() {
+            return null
+          }
+          transferToEffect(bb, Lb) {
+            const Qb = Hb.l.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", Qb.x, Qb.y, Qb.z, 0, Lb), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), Lb), this
+          }
+          transferToNodeMaterialEffect(bb, Lb) {
+            const Qb = Hb.l.Normalize(this.direction);
+            return bb.setFloat3(Lb, Qb.x, Qb.y, Qb.z), this
+          }
+          computeWorldMatrix() {
+            return this._worldMatrix || (this._worldMatrix = Hb.c.Identity()), this._worldMatrix
+          }
+          getTypeID() {
+            return rb.e.LIGHTTYPEID_HEMISPHERICLIGHT
+          }
+          prepareLightSpecificDefines(bb, Lb) {
+            bb["HEMILIGHT" + Lb] = !0
+          }
+        }, (() => {
+          const Hb = "function" === typeof Symbol && Symbol.metadata ? Object.create(fb[Symbol.metadata] ?? null) : void 0;
+          Lb = [(0, Vb.k)()], Qb = [(0, Vb.A)()], (0, Yb.i)(null, null, Lb, {
+            kind: "field",
+            name: "groundColor",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "groundColor" in bb,
+              get: bb => bb.groundColor,
+              set: (bb, Lb) => {
+                bb.groundColor = Lb
+              }
+            },
+            metadata: Hb
+          }, mb, Ab), (0, Yb.i)(null, null, Qb, {
+            kind: "field",
+            name: "direction",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "direction" in bb,
+              get: bb => bb.direction,
+              set: (bb, Lb) => {
+                bb.direction = Lb
+              }
+            },
+            metadata: Hb
+          }, Fb, wb), Hb && Object.defineProperty(bb, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: Hb
+          })
+        })(), bb
+      })(),
+      Fb = !1;
+
+    function wb() {
+      Fb || (Fb = !0, fb.d.AddNodeConstructor("Light_Type_3", ((bb, Lb) => () => new Ab(bb, Hb.l.Zero(), Lb))), (0, mb.e)("BABYLON.HemisphericLight", Ab))
+    }
   },
-  42180: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      i: () => oF,
-      l: () => bF,
-      m: () => GF
+  41345: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Vb
     });
-    var KF = IF(147),
-      sF = IF(3444),
-      AF = IF(42186);
-    const uF = ["hat", "head"];
-    class iF {
-      constructor() {
-        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = FF, this.pose = {
-          pos: [0, 0, 0],
-          yaw: 0,
-          mode: "flying",
-          seated: !1,
-          moving: !1,
-          clip: void 0
-        }, this.TB = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+    var Yb = Qb(41349);
+    class Vb {
+      static GetPlanes(bb) {
+        const Lb = [];
+        for (let Qb = 0; Qb < 6; Qb++) Lb.push(new Yb.e(0, 0, 0, 0));
+        return Vb.GetPlanesToRef(bb, Lb), Lb
       }
-      step(FF) {
-        var cF;
-        const {
-          feet: IF,
-          heading: KF,
-          tuning: sF
-        } = FF, AF = Math.min(Math.max(FF.dt, 0), .1), {
-          pose: uF,
-          TB: iF,
-          target: oF
-        } = this;
-        if (this.started && AF > 0) {
-          const FF = Math.hypot(IF[0] - this.lastFeet[0], IF[1] - this.lastFeet[1], IF[2] - this.lastFeet[2]);
-          this.speed += (FF / AF - this.speed) * Math.min(AF / .15, 1)
+      static GetNearPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] + Qb[2], Lb.normal.y = Qb[7] + Qb[6], Lb.normal.z = Qb[11] + Qb[10], Lb.d = Qb[15] + Qb[14], Lb.normalize()
+      }
+      static GetFarPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] - Qb[2], Lb.normal.y = Qb[7] - Qb[6], Lb.normal.z = Qb[11] - Qb[10], Lb.d = Qb[15] - Qb[14], Lb.normalize()
+      }
+      static GetLeftPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] + Qb[0], Lb.normal.y = Qb[7] + Qb[4], Lb.normal.z = Qb[11] + Qb[8], Lb.d = Qb[15] + Qb[12], Lb.normalize()
+      }
+      static GetRightPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] - Qb[0], Lb.normal.y = Qb[7] - Qb[4], Lb.normal.z = Qb[11] - Qb[8], Lb.d = Qb[15] - Qb[12], Lb.normalize()
+      }
+      static GetTopPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] - Qb[1], Lb.normal.y = Qb[7] - Qb[5], Lb.normal.z = Qb[11] - Qb[9], Lb.d = Qb[15] - Qb[13], Lb.normalize()
+      }
+      static GetBottomPlaneToRef(bb, Lb) {
+        const Qb = bb.m;
+        Lb.normal.x = Qb[3] + Qb[1], Lb.normal.y = Qb[7] + Qb[5], Lb.normal.z = Qb[11] + Qb[9], Lb.d = Qb[15] + Qb[13], Lb.normalize()
+      }
+      static GetPlanesToRef(bb, Lb) {
+        Vb.GetNearPlaneToRef(bb, Lb[0]), Vb.GetFarPlaneToRef(bb, Lb[1]), Vb.GetLeftPlaneToRef(bb, Lb[2]), Vb.GetRightPlaneToRef(bb, Lb[3]), Vb.GetTopPlaneToRef(bb, Lb[4]), Vb.GetBottomPlaneToRef(bb, Lb[5])
+      }
+      static IsPointInFrustum(bb, Lb) {
+        for (let Qb = 0; Qb < 6; Qb++)
+          if (Lb[Qb].dotCoordinate(bb) < 0) return !1;
+        return !0
+      }
+    }
+  },
+  41349: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb
+    });
+    var Yb = Qb(40628);
+    class Vb {
+      constructor(bb, Lb, Qb, Vb) {
+        this.normal = new Yb.l(bb, Lb, Qb), this.d = Vb
+      }
+      hrb() {
+        return [this.normal.x, this.normal.y, this.normal.z, this.d]
+      }
+      clone() {
+        return new Vb(this.normal.x, this.normal.y, this.normal.z, this.d)
+      }
+      getClassName() {
+        return "Plane"
+      }
+      getHashCode() {
+        let bb = this.normal.getHashCode();
+        return bb = 397 * bb ^ this.d, bb
+      }
+      normalize() {
+        const bb = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let Lb = 0;
+        return 0 !== bb && (Lb = 1 / bb), this.normal.x *= Lb, this.normal.y *= Lb, this.normal.z *= Lb, this.d *= Lb, this
+      }
+      transform(bb) {
+        const Lb = Vb._TmpMatrix;
+        bb.invertToRef(Lb);
+        const Qb = Lb.m,
+          Yb = this.normal.x,
+          Hb = this.normal.y,
+          Sb = this.normal.z,
+          rb = this.d,
+          fb = Yb * Qb[0] + Hb * Qb[1] + Sb * Qb[2] + rb * Qb[3],
+          mb = Yb * Qb[4] + Hb * Qb[5] + Sb * Qb[6] + rb * Qb[7],
+          Ab = Yb * Qb[8] + Hb * Qb[9] + Sb * Qb[10] + rb * Qb[11],
+          Fb = Yb * Qb[12] + Hb * Qb[13] + Sb * Qb[14] + rb * Qb[15];
+        return new Vb(fb, mb, Ab, Fb)
+      }
+      dotCoordinate(bb) {
+        return this.normal.x * bb.x + this.normal.y * bb.y + this.normal.z * bb.z + this.d
+      }
+      copyFromPoints(bb, Lb, Qb) {
+        const Yb = Lb.x - bb.x,
+          Vb = Lb.y - bb.y,
+          Hb = Lb.z - bb.z,
+          Sb = Qb.x - bb.x,
+          rb = Qb.y - bb.y,
+          fb = Qb.z - bb.z,
+          mb = Vb * fb - Hb * rb,
+          Ab = Hb * Sb - Yb * fb,
+          Fb = Yb * rb - Vb * Sb,
+          wb = Math.sqrt(mb * mb + Ab * Ab + Fb * Fb);
+        let Xb;
+        return Xb = 0 !== wb ? 1 / wb : 0, this.normal.x = mb * Xb, this.normal.y = Ab * Xb, this.normal.z = Fb * Xb, this.d = -(this.normal.x * bb.x + this.normal.y * bb.y + this.normal.z * bb.z), this
+      }
+      isFrontFacingTo(bb, Lb) {
+        return Yb.l.Dot(this.normal, bb) <= Lb
+      }
+      signedDistanceTo(bb) {
+        return Yb.l.Dot(bb, this.normal) + this.d
+      }
+      static FromArray(bb) {
+        return new Vb(bb[0], bb[1], bb[2], bb[3])
+      }
+      static FromPoints(bb, Lb, Qb) {
+        const Yb = new Vb(0, 0, 0, 0);
+        return Yb.copyFromPoints(bb, Lb, Qb), Yb
+      }
+      static FromPositionAndNormal(bb, Lb) {
+        const Qb = new Vb(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(bb, Lb, Qb)
+      }
+      static FromPositionAndNormalToRef(bb, Lb, Qb) {
+        return Qb.normal.qD(Lb), Qb.normal.normalize(), Qb.d = -bb.dot(Qb.normal), Qb
+      }
+      static SignedDistanceToPlaneFromPositionAndNormal(bb, Lb, Qb) {
+        const Vb = -(Lb.x * bb.x + Lb.y * bb.y + Lb.z * bb.z);
+        return Yb.l.Dot(Qb, Lb) + Vb
+      }
+    }
+    Vb._TmpMatrix = Yb.c.Identity()
+  },
+  41678: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Yb
+    });
+    class Yb {
+      constructor(bb, Lb, Qb, Yb) {
+        this.x = bb, this.y = Lb, this.width = Qb, this.height = Yb
+      }
+      toGlobal(bb, Lb) {
+        return new Yb(this.x * bb, this.y * Lb, this.width * bb, this.height * Lb)
+      }
+      toGlobalToRef(bb, Lb, Qb) {
+        return Qb.x = this.x * bb, Qb.y = this.y * Lb, Qb.width = this.width * bb, Qb.height = this.height * Lb, this
+      }
+      clone() {
+        return new Yb(this.x, this.y, this.width, this.height)
+      }
+    }
+  },
+  42357: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb
+    });
+    var Yb = Qb(42366);
+    const Vb = (bb, Lb, Qb) => bb ? bb.getClassName && "Mesh" === bb.getClassName() ? null : !bb.getClassName || "SubMesh" !== bb.getClassName() && "PhysicsBody" !== bb.getClassName() ? bb.clone ? bb.clone() : Array.isArray(bb) ? bb.slice() : Qb && "object" === typeof bb ? {
+      ...bb
+    } : null : bb.clone(Lb) : null;
+    class Hb {
+      static DeepCopy(bb, Lb, Qb, Hb) {
+        let Sb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const rb = function(bb) {
+          const Lb = [];
+          do {
+            const Qb = Object.getOwnPropertyNames(bb);
+            for (const bb of Qb) - 1 === Lb.indexOf(bb) && Lb.push(bb)
+          } while (bb = Object.getPrototypeOf(bb));
+          return Lb
+        }(bb);
+        for (const mb of rb) {
+          if ("_" === mb[0] && (!Hb || -1 === Hb.indexOf(mb))) continue;
+          if (mb.endsWith("Observable")) continue;
+          if (Qb && -1 !== Qb.indexOf(mb)) continue;
+          const rb = bb[mb],
+            Ab = typeof rb;
+          if ("function" !== Ab) try {
+            if ("object" === Ab)
+              if (rb instanceof Uint8Array) Lb[mb] = Uint8Array.from(rb);
+              else if (rb instanceof Array) {
+              if (Lb[mb] = [], rb.length > 0)
+                if ("object" == typeof rb[0])
+                  for (let bb = 0; bb < rb.length; bb++) {
+                    const Qb = Vb(rb[bb], Lb, Sb); - 1 === Lb[mb].indexOf(Qb) && Lb[mb].push(Qb)
+                  } else Lb[mb] = rb.slice(0)
+            } else Lb[mb] = Vb(rb, Lb, Sb);
+            else Lb[mb] = rb
+          } catch (fb) {
+            Yb.d.Warn(fb.message)
+          }
         }
-        this.lastFeet[0] = IF[0], this.lastFeet[1] = IF[1], this.lastFeet[2] = IF[2];
-        const rF = this.speed > .3;
-        this.stillS = rF ? 0 : this.stillS + AF;
-        const kF = this.stillS >= .6 && !this.tricking(sF) ? "perched" : "flying";
-        "flying" === kF && "perched" === uF.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += AF, this.stepTrick(sF, "flying" === kF && rF && this.sinceTakeOffS >= .4, AF), uF.mode = kF, uF.moving = rF;
-        const QF = Math.sin(KF),
-          YF = Math.cos(KF);
-        "perched" === kF ? (GF(oF, IF, sF.perchOffset, QF, YF), oF[1] += FF.headTopY - IF[1]) : (GF(oF, IF, sF.followOffset, QF, YF), oF[1] += bF(sF, FF.timeS));
-        const {
-          pos: zF
-        } = uF, BF = Math.hypot(oF[0] - zF[0], oF[1] - zF[1], oF[2] - zF[2]);
-        if (!this.started || BF > 8 || "perched" === kF && (this.perchLocked || BF < .05)) this.perchLocked = this.started && "perched" === kF, zF[0] = oF[0], zF[1] = oF[1], zF[2] = oF[2], iF[0] = iF[1] = iF[2] = 0;
-        else {
-          const FF = sF.followStiffness;
-          for (let cF = 0; cF < 3; cF++) iF[cF] += (FF * FF * (oF[cF] - zF[cF]) - 2 * FF * iF[cF]) * AF, zF[cF] += iF[cF] * AF
-        }
-        const JF = KF + sF.yawOffset;
-        var SF;
-        return this.started ? uF.yaw += ((SF = JF - uF.yaw) - 2 * Math.PI * Math.round(SF / (2 * Math.PI))) * Math.min(8 * AF, 1) : uF.yaw = JF, this.started = !0, uF.seated = "perched" === kF && this.perchLocked, uF.clip = null === (cF = sF.clips) || void 0 === cF ? void 0 : cF[this.sF(kF, sF)], uF
-      }
-      reset() {
-        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
-      }
-      tricking(FF) {
-        return void 0 !== FF.trick && this.trickS < FF.trick.lengthS
-      }
-      stepTrick(FF, cF, IF) {
-        var KF;
-        this.trickS += IF;
-        const {
-          trick: sF
-        } = FF;
-        sF && void 0 !== (null === (KF = FF.clips) || void 0 === KF ? void 0 : KF.trick) && cF && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(sF)), this.untilTrickS -= IF, this.untilTrickS <= 0 && !this.tricking(FF) && (this.trickS = 0, this.untilTrickS = this.trickGap(sF)))
-      }
-      trickGap(FF) {
-        let {
-          minGapS: cF,
-          maxGapS: IF
-        } = FF;
-        return cF + (IF - cF) * this.random()
-      }
-      sF(FF, cF) {
-        return "perched" === FF ? this.perchLocked ? "perch" : "land" : this.tricking(cF) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
-
-    function bF(FF, cF) {
-      return FF.bobAmplitude * Math.sin(2 * Math.PI * FF.bobHz * cF)
-    }
-
-    function oF(FF, cF) {
-      let IF = AF.f;
-      for (const iF of uF) {
-        const uF = FF[iF];
-        if (void 0 === uF) continue;
-        const bF = (0, KF.d)(AF.b[iF], uF);
-        void 0 !== bF && bF > IF && !rF((0, KF.d)(sF.d[iF], uF), cF) && (IF = bF)
-      }
-      return (IF - AF.f) / 64
-    }
-
-    function rF(FF, cF) {
-      var IF;
-      const KF = null !== (IF = null === FF || void 0 === FF ? void 0 : FF.attachments) && void 0 !== IF ? IF : [];
-      return KF.length > 0 && KF.every((FF => {
-        var IF, KF;
-        return null !== (IF = null === (KF = FF.hideOnArmourPartsEquip) || void 0 === KF ? void 0 : KF.some(cF)) && void 0 !== IF && IF
+  },
+  41507: (bb, Lb, Qb) => {
+    function Yb() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (bb => {
+        const Lb = 16 * Math.random() | 0;
+        return ("x" === bb ? Lb : 3 & Lb | 8).toString(16)
       }))
     }
-
-    function GF(FF, cF, IF, KF, sF) {
-      const [AF, uF, iF] = IF;
-      FF[0] = cF[0] + AF * sF + iF * KF, FF[1] = cF[1] + uF, FF[2] = cF[2] - AF * KF + iF * sF
-    }
+    Qb.d(Lb, {
+      b: () => Yb
+    })
   },
-  41905: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF
+  42366: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Yb
     });
-    var KF = IF(462),
-      sF = IF.n(KF);
-    const AF = [0, 0, 0];
-
-    function uF(FF, cF, IF, KF, uF, iF) {
-      const bF = KF ? FF.cameraRotationOffset : sF().ZERO;
-      sF().set(AF, uF[0], uF[1], 0), sF().RB(AF, AF, sF().ZERO, FF.CG + FF.LB[2] + bF[2]), sF().VB(AF, AF, sF().ZERO, IF + FF.LB[0] + bF[0]), sF().tB(AF, AF, sF().ZERO, cF + FF.LB[1] + bF[1]), sF().add(iF, iF, AF)
-    }
-  },
-  42152: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => AF
-    });
-    var KF = IF(40068),
-      sF = IF(40846);
-
-    function AF(FF, cF) {
-      var IF;
-      FF.blendMode = cF.blendMode, FF.minLifeTime = cF.minLifeTime, FF.maxLifeTime = cF.maxLifeTime, FF.minSize = cF.minSize, FF.maxSize = cF.maxSize, FF.minEmitPower = cF.minEmitPower, FF.maxEmitPower = cF.maxEmitPower;
-      const AF = null !== (IF = cF.gravity) && void 0 !== IF ? IF : [0, 0, 0];
-      FF.gravity = new KF.vY(AF[0], AF[1], AF[2]);
-      for (const KF of cF.colorGradients) FF.addColorGradient(KF.timeFraction, (0, sF.h)(KF.minColor), KF.maxColor ? (0, sF.h)(KF.maxColor) : void 0)
-    }
-  },
-  41776: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => tF,
-      g: () => fF,
-      i: () => pF,
-      k: () => eF,
-      l: () => DF,
-      p: () => VF
-    });
-    var KF = IF(440),
-      sF = IF(41787),
-      AF = IF(4412),
-      uF = IF(4414),
-      iF = IF(41783),
-      bF = IF(41785),
-      oF = IF(26),
-      rF = IF(128),
-      GF = IF(4569),
-      kF = IF(120),
-      QF = IF(804),
-      YF = IF(49),
-      zF = IF(980),
-      BF = IF(5349),
-      JF = IF(789);
-    const SF = {
-      no_adapter: "start_no_adapter",
-      device: "device_failed"
-    };
-
-    function VF(FF) {
-      var cF;
-      const IF = null !== (cF = rF.currentUrl.getSearchParam(FF)) && void 0 !== cF ? cF : YF.g.getItem(FF);
-      return null === IF || void 0 === IF || "" === IF ? null : "0" !== IF && "false" !== IF && !1 !== IF && 0 !== IF
-    }
-    async function tF(FF, cF) {
-      (0, AF.x)(null);
-      const IF = (0, uF.l)((0, uF.h)(cF.useWebGpu, !0));
-      (0, kF.setWebGpuRequested)("lite" === IF.requested && (0, kF.getWebGpuSupported)());
-      const iF = (0, uF.f)(IF.source);
-      null !== iF && console.info(`Renderer: ${IF.requested} from ${iF}`), null !== IF.fallbackReason && console.warn(`Renderer: ${IF.fallbackReason}`);
-      let rF = IF.fallbackReason;
-      if ("webgl2" !== IF.choice) {
-        const iF = await async function(FF, cF, IF, uF) {
-          const iF = await (0, kF.probeWebGpuAdapter)();
-          if ("usable" !== iF) return (0, kF.setWebGpuFallbackReason)(iF), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
-          if (IF && !0 !== YF.g.getItem(KF.tc)) {
-            if (!0 === YF.g.getItem(JF.R)) return (0, kF.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), JF.i;
-            if (!cF.packForcesWebGpu && !0 === YF.g.getItem(JF.J)) return (0, kF.setWebGpuFallbackReason)(JF.e), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), JF.f;
-            if (await (0, zF.n)(), (0, zF.h)()) return (0, kF.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), zF.d
+    class Yb {
+      static _CheckLimit(bb, Lb) {
+        let Qb = Yb._LogLimitOutputs[bb];
+        return Qb ? Qb.current++ : (Qb = {
+          limit: Lb,
+          current: 1
+        }, Yb._LogLimitOutputs[bb] = Qb), Qb.current <= Qb.limit
+      }
+      static _GenerateLimitMessage(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Qb = Yb._LogLimitOutputs[bb];
+        if (!Qb || !Yb.MessageLimitReached) return;
+        const Vb = this._Levels[Lb];
+        Qb.current === Qb.limit && Yb[Vb.name](Yb.MessageLimitReached.replace(/%LIMIT%/g, "" + Qb.limit).replace(/%TYPE%/g, Vb.name ?? ""))
+      }
+      static _AddLogEntry(bb) {
+        Yb._LogCache = bb + Yb._LogCache, Yb.OnNewCacheEntry && Yb.OnNewCacheEntry(bb)
+      }
+      static _FormatMessage(bb) {
+        const Lb = bb => bb < 10 ? "0" + bb : "" + bb,
+          Qb = new Date;
+        return "[" + Lb(Qb.getHours()) + ":" + Lb(Qb.getMinutes()) + ":" + Lb(Qb.getSeconds()) + "]: " + bb
+      }
+      static _LogDisabled(bb, Lb) {}
+      static _LogEnabled() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Lb = arguments.length > 1 ? arguments[1] : void 0,
+          Qb = arguments.length > 2 ? arguments[2] : void 0;
+        const Vb = Array.isArray(Lb) ? Lb[0] : Lb;
+        if (void 0 !== Qb && !Yb._CheckLimit(Vb, Qb)) return;
+        const Hb = Yb._FormatMessage(Vb),
+          Sb = this._Levels[bb],
+          rb = Array.isArray(Lb) ? Lb.slice(1) : [];
+        Sb.logFunc && Sb.logFunc("BJS - " + Hb, ...rb);
+        const fb = `<div style='color:${Sb.color}'>${Hb}</div><br>`;
+        Yb._AddLogEntry(fb), Yb._GenerateLimitMessage(Vb, bb)
+      }
+      static get LogCache() {
+        return Yb._LogCache
+      }
+      static ClearLogCache() {
+        Yb._LogCache = "", Yb._LogLimitOutputs = {}, Yb.errorsCount = 0
+      }
+      static set LogLevels(bb) {
+        Yb.Log = Yb._LogDisabled, Yb.Warn = Yb._LogDisabled, Yb.Error = Yb._LogDisabled;
+        const Lb = [Yb.MessageLogLevel, Yb.WarningLogLevel, Yb.ErrorLogLevel];
+        for (const Qb of Lb)
+          if ((bb & Qb) === Qb) {
+            const bb = this._Levels[Qb];
+            Yb[bb.name] = Yb._LogEnabled.bind(Yb, Qb)
           }
-          let rF = "load_failed";
-          try {
-            const {
-              create: IF
-            } = await (0, AF.m)(uF).load();
-            rF = "start_failed";
-            const KF = oF.c.antiAliasingOnWebGpuAdapter((0, QF.j)()),
-              sF = (0, bF.g)(FF),
-              iF = (0, bF.e)(sF, {
-                size: FF => (0, GF.n)(sF, FF)
-              });
-            return await IF(FF, {
-              eZ: KF,
-              sceneDepth: cF.sceneDepth,
-              sunShadow: cF.sunShadow,
-              bufferSize: iF
-            })
-          } catch (BF) {
-            const FF = (0, sF.b)(BF);
-            (0, kF.setWebGpuFallbackReason)(FF ? SF[FF] : rF);
-            const cF = null === BF || void 0 === BF ? void 0 : BF.fallbackReason;
-            return "string" === typeof cF ? (console.warn(`Lite could not start, falling back to WebGL: ${String(BF)}`), cF) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", BF), "it failed to start (see the console)")
-          }
-        }(FF, cF, "setting" === IF.source, IF.choice);
-        if ("lite" === IF.choice && YF.g.setItem(JF.C, "string" === typeof iF), "string" !== typeof iF) return oF.c.followGameGpu((0, QF.j)(), iF.sampleCount > 1), (0, kF.setWebGpuFallbackReason)("none"), (0, uF.o)(IF), (0, AF.x)(iF), {
-          lite: iF
+      }
+    }
+    Yb.NoneLogLevel = 0, Yb.MessageLogLevel = 1, Yb.WarningLogLevel = 2, Yb.ErrorLogLevel = 4, Yb.AllLogLevel = 7, Yb.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Yb._LogCache = "", Yb._LogLimitOutputs = {}, Yb._Levels = [{}, {
+      color: "white",
+      logFunc: console.log,
+      name: "Log"
+    }, {
+      color: "orange",
+      logFunc: console.warn,
+      name: "Warn"
+    }, {}, {
+      color: "red",
+      logFunc: console.error,
+      name: "Error"
+    }], Yb.errorsCount = 0, Yb.Log = Yb._LogEnabled.bind(Yb, Yb.MessageLogLevel), Yb.Warn = Yb._LogEnabled.bind(Yb, Yb.WarningLogLevel), Yb.Error = Yb._LogEnabled.bind(Yb, Yb.ErrorLogLevel)
+  },
+  68027: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      CreateScreenshot: () => Ob,
+      CreateScreenshotAsync: () => Bb,
+      CreateScreenshotForFrameGraphAsync: () => qb,
+      CreateScreenshotUsingRenderTarget: () => tb,
+      CreateScreenshotUsingRenderTargetAsync: () => Cb,
+      CreateScreenshotWithResizeAsync: () => hb,
+      RegisterScreenshotTools: () => Wb,
+      ScreenshotTools: () => cb
+    });
+    var Yb = Qb(44671),
+      Vb = Qb(57432),
+      Hb = Qb(57417),
+      Sb = Qb(44202),
+      rb = Qb(57420),
+      fb = Qb(40647),
+      mb = Qb(40628);
+    class Ab extends rb.f {
+      static _GetDefines(bb) {
+        if (!bb) return null;
+        return bb.extractDriverInfo().toLowerCase().indexOf("mali") > -1 ? "#define MALI 1\n" : null
+      }
+      _gatherImports(bb, Lb) {
+        bb ? (this._webGPUReady = !0, Lb.push(Promise.all([Qb.e(735).then((() => Qb(68267))), Qb.e(736).then((() => Qb(68272)))]))) : Lb.push(Promise.all([Qb.e(737).then((() => Qb(68275))), Qb.e(738).then((() => Qb(68282)))]))
+      }
+      constructor(bb) {
+        const Lb = {
+          ...arguments.length > 2 ? arguments[2] : void 0,
+          name: bb,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || fb.e.LastCreatedEngine,
+          useShaderStore: !0,
+          useAsPostProcess: !0,
+          vertexShader: Ab.VertexUrl,
+          fragmentShader: Ab.FragmentUrl,
+          uniforms: Ab.Uniforms
         };
-        rF = (0, uF.c)(IF.choice, [iF]), FF.replaceWith(FF.cloneNode(!1))
-      } else "lite" === IF.requested ? (0, kF.setWebGpuFallbackReason)("load_failed") : "default" === IF.source && cF.webGpuDefaultOffReason ? (0, kF.setWebGpuFallbackReason)(cF.webGpuDefaultOffReason) : (0, kF.setWebGpuFallbackReason)("not_requested");
-      return (0, uF.o)({
-        ...IF,
-        choice: "webgl2",
-        fallbackReason: rF
-      }), oF.c.followGameGpu(null), {
-        lite: null
+        super({
+          ...Lb,
+          defines: Ab._GetDefines(Lb.engine)
+        }), this.texelSize = new mb.i(0, 0)
+      }
+      bind() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        super.bind(bb), this._drawWrapper.effect.setFloat2("texelSize", this.texelSize.x, this.texelSize.y)
       }
     }
-
-    function RF() {
-      return Promise.all([IF.e(315), IF.e(316), IF.e(313), IF.e(323), IF.e(317), IF.e(322), IF.e(320), IF.e(312), IF.e(325), IF.e(340), IF.e(324), IF.e(318), IF.e(319), IF.e(302), IF.e(0)]).then((() => IF(56379)))
+    Ab.VertexUrl = "fxaa", Ab.FragmentUrl = "fxaa", Ab.Uniforms = ["texelSize"];
+    class Fb extends Hb.d {
+      getClassName() {
+        return "FxaaPostProcess"
+      }
+      constructor(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          Vb = arguments.length > 3 ? arguments[3] : void 0,
+          Hb = arguments.length > 4 ? arguments[4] : void 0,
+          Sb = arguments.length > 5 ? arguments[5] : void 0,
+          rb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+        const fb = {
+          uniforms: Ab.Uniforms,
+          size: "number" === typeof Lb ? Lb : void 0,
+          camera: Qb,
+          samplingMode: Vb || Yb.f.BILINEAR_SAMPLINGMODE,
+          engine: Hb,
+          reusable: Sb,
+          textureType: rb,
+          ...Lb
+        };
+        super(bb, Ab.FragmentUrl, {
+          effectWrapper: "number" !== typeof Lb && Lb.effectWrapper ? void 0 : new Ab(bb, Hb, fb),
+          ...fb
+        }), this.onApplyObservable.add((bb => {
+          this._effectWrapper.texelSize = this.texelSize
+        }))
+      }
+      static _Parse(bb, Lb, Qb, Yb) {
+        return Sb.b.Parse((() => new Fb(bb.name, bb.options, Lb, bb.renderTargetSamplingMode, Qb.MG(), bb.reusable)), bb, Qb, Yb)
+      }
     }
-    async function pF() {
-      return (await RF()).createSceneParticleSystem
+    var wb = Qb(42366),
+      Xb = Qb(44290),
+      Gb = Qb(57446),
+      Tb = Qb(57427),
+      kb = Qb(44076);
+    const ib = 0;
+    class ab {
+      constructor(bb, Lb, Qb) {
+        this.name = bb, this._parentTask = Lb, this._context = Qb, this.disabled = !1
+      }
+      setInitializeFunc(bb) {
+        this._initFunc = bb
+      }
+      setExecuteFunc(bb) {
+        this._executeFunc = bb
+      }
+      _execute() {
+        this.disabled || this._executeFunc(this._context)
+      }
+      _initialize() {
+        this._initFunc?.(this._context)
+      }
+      _isValid() {
+        return void 0 !== this._executeFunc ? null : "Execute function is not set (call setExecuteFunc to set it)"
+      }
+      _dispose() {}
     }
-    async function fF() {
-      Promise.all([IF.e(315), IF.e(656)]).then((() => IF(56460))).then((FF => {
-        FF.installImageBitmapTextureLoader()
-      })).catch((() => {}));
-      const [FF, cF] = await Promise.all([RF(), Promise.all([IF.e(315), IF.e(316), IF.e(313), IF.e(323), IF.e(317), IF.e(322), IF.e(320), IF.e(312), IF.e(325), IF.e(340), IF.e(324), IF.e(318), IF.e(319), IF.e(302), IF.e(0)]).then((() => IF(56466))), Promise.all([IF.e(315), IF.e(316), IF.e(313), IF.e(323), IF.e(317), IF.e(322), IF.e(320), IF.e(312), IF.e(325), IF.e(340), IF.e(324), IF.e(318), IF.e(319), IF.e(302), IF.e(0)]).then((() => IF(44491)))]);
-      return (0, iF.g)(cF.SkyMaterial), FF.default
+    class lb extends ab {
+      static IsObjectListPass(bb) {
+        return void 0 !== bb.setObjectList
+      }
+      get objectList() {
+        return this._objectList
+      }
+      setObjectList(bb) {
+        this._objectList = bb
+      }
+      constructor(bb, Lb, Qb, Yb) {
+        super(bb, Lb, Qb), this._engine = Yb
+      }
+      _isValid() {
+        const bb = super._isValid();
+        return bb || (void 0 !== this._objectList ? null : "Object list is not set (call setObjectList to set it)")
+      }
     }
-
-    function MF(FF) {
-      return "lite" === (0, uF.l)((0, uF.h)(FF, !1)).choice && (0, kF.getWebGpuSupported)() && !YF.g.getItem(JF.C)
+    class Nb extends ab {
+      static IsRenderPass(bb) {
+        return void 0 !== bb.setRenderTarget
+      }
+      get renderTarget() {
+        return this._renderTarget
+      }
+      get renderTargetDepth() {
+        return this._renderTargetDepth
+      }
+      get frameGraphRenderTarget() {
+        return this._frameGraphRenderTarget
+      }
+      constructor(bb, Lb, Qb, Yb) {
+        super(bb, Lb, Qb), this._dependencies = new Set, this.depthReadOnly = !1, this.stencilReadOnly = !1, this._engine = Yb
+      }
+      setRenderTarget(bb) {
+        this._renderTarget = bb
+      }
+      setRenderTargetDepth(bb) {
+        this._renderTargetDepth = bb
+      }
+      addDependencies(bb) {
+        if (void 0 !== bb)
+          if (Array.isArray(bb))
+            for (const Lb of bb) this._dependencies.add(Lb);
+          else this._dependencies.add(bb)
+      }
+      collectDependencies(bb) {
+        const Lb = this._dependencies.keys();
+        for (let Qb = Lb.next(); !0 !== Qb.done; Qb = Lb.next()) bb.add(Qb.value);
+        if (void 0 !== this._renderTarget)
+          if (Array.isArray(this._renderTarget))
+            for (const Qb of this._renderTarget) void 0 !== Qb && bb.add(Qb);
+          else bb.add(this._renderTarget);
+        void 0 !== this._renderTargetDepth && bb.add(this._renderTargetDepth)
+      }
+      setOutputLayerAndFaceIndices(bb) {
+        const Lb = this.frameGraphRenderTarget.renderTargetWrapper;
+        if (Lb)
+          for (const Qb of bb) Lb.setLayerAndFaceIndex(Qb.targetIndex, Qb.layerIndex, Qb.faceIndex)
+      }
+      _initialize() {
+        this._frameGraphRenderTarget = this._context.createRenderTarget(this.name, this._renderTarget, this._renderTargetDepth, this.depthReadOnly, this.stencilReadOnly), super._initialize()
+      }
+      _execute() {
+        this._context.bindRenderTarget(this._frameGraphRenderTarget), super._execute(), this._context.restoreDefaultFramebuffer()
+      }
+      _isValid() {
+        const bb = super._isValid();
+        return bb || (void 0 !== this._renderTarget || void 0 !== this.renderTargetDepth ? null : "Render target and render target depth cannot both be undefined.")
+      }
+      _dispose() {
+        this._frameGraphRenderTarget?.dispose()
+      }
     }
-
-    function eF(FF) {
-      MF(FF) || fF().catch((FF => {
-        console.warn("Failed to prefetch noa's Babylon backend.", FF)
-      }))
-    }
-
-    function DF(FF) {
-      (0, BF.e)((() => {
-        MF(FF) ? (0, AF.l)().load().catch((FF => {
-          console.warn("Failed to prefetch the Lite renderer.", FF)
-        })) : eF(FF)
-      }))
-    }
-  },
-  41785: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => iF,
-      g: () => uF
-    });
-    var KF = IF(26),
-      sF = IF(36367),
-      AF = IF(4569);
-
-    function uF(FF) {
-      var cF;
-      return null !== (cF = FF.parentElement) && void 0 !== cF ? cF : FF
-    }
-
-    function iF(FF, cF) {
-      if (FF.clientWidth <= 0 || FF.clientHeight <= 0 || sF.d.isHeld()) return null;
-      const IF = (0, AF.o)(),
-        [uF, iF] = cF.size(IF);
-      return (0, AF.v)(uF, iF, IF, KF.c.get("clientEscMenuOptions").pixelScale)
-    }
-  },
-  41909: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF,
-      e: () => sF
-    });
-    const KF = 2.2;
-
-    function sF(FF) {
-      let cF = 0;
-      return FF > 5 && (cF = .12 * Math.min(FF - 5, 15), FF > 20 && (cF += .01 * (FF - 20))), 1.4 + cF
-    }
-  },
-  41903: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      g: () => bF,
-      i: () => uF,
-      j: () => BF,
-      m: () => YF,
-      o: () => oF,
-      q: () => GF,
-      s: () => rF,
-      v: () => zF
-    });
-    var KF = IF(40068),
-      sF = IF(40360),
-      AF = IF(41905);
-    const uF = 0,
-      iF = 1,
-      bF = 18;
-
-    function oF(FF) {
-      return !1 !== FF && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
-    }
-
-    function rF(FF, cF) {
-      return null !== FF && void 0 !== FF ? FF : cF
-    }
-
-    function GF(FF, cF, IF) {
-      return cF && !IF ? Math.max(1, FF / bF) : 1
-    }
-    const kF = new WeakMap,
-      QF = [0, 0, 0];
-
-    function YF(FF) {
-      const cF = FF.camera,
-        IF = Math.min(cF.eFF, cF.yFF),
-        KF = 0 !== IF ? cF.nFF() : FF.dD.fFF(cF.RFF).ZFF,
-        sF = IF * FF.bloxd.NFF(FF.lN),
-        uF = cF.IcF();
-      for (let AF = 0; AF < 3; AF++) QF[AF] = KF[AF] - uF[AF] * sF;
-      return (0, AF.d)(cF, cF.heading, cF.pitch, 0 !== IF, FF.UG.rcF().GcF, QF), QF
-    }
-
-    function zF(FF, cF, IF, sF) {
-      const AF = FF.dD.YsF(IF),
-        uF = AF.offset;
-      uF[0] = uF[1] = uF[2] = 0;
-      const iF = FF.dD.YsF(cF);
-      if (sF || !iF || !AF.mesh.isEnabled() || !AF.mesh.isVisible) return 1;
-      const bF = FF.dD.fFF(IF).ZFF,
-        oF = YF(FF),
-        rF = FF.camera.IcF(),
-        GF = oF[0] - bF[0],
-        QF = oF[1] - bF[1],
-        zF = oF[2] - bF[2];
-      if (-(rF[0] * GF + rF[1] * QF + rF[2] * zF) <= 0 || Math.hypot(GF, QF, zF) < .1) return 1;
-      const BF = FF.UG.vN().getFrameId();
-      let JF = kF.get(iF);
-      if (JF || (JF = {
-          frame: -1,
-          minimum: new KF.vY,
-          maximum: new KF.vY,
-          valid: !1
-        }, kF.set(iF, JF)), JF.frame !== BF)
-        if (JF.frame = BF, iF.PAF) JF.valid = FF.UG.Jw.getObjectBounds(iF.Xw, JF.minimum, JF.maximum);
-        else {
-          JF.minimum.RIF(1 / 0), JF.maximum.RIF(-1 / 0), JF.valid = !1;
-          const FF = [iF.mesh, ...iF.mesh.getChildMeshes(!1)];
-          for (const cF of FF) {
-            if (!("getTotalVertices" in cF) || !cF.isEnabled() || !cF.isVisible || !cF.getTotalVertices()) continue;
-            cF.computeWorldMatrix();
-            const FF = cF.iW().boundingBox;
-            JF.minimum.minimizeInPlace(FF.minimumWorld), JF.maximum.maximizeInPlace(FF.maximumWorld), JF.valid = !0
-          }
-        } if (!JF.valid) return 1;
-      const SF = function(FF, cF, IF, KF, sF) {
-        const AF = cF[0] - FF[0],
-          uF = cF[1] - FF[1],
-          iF = cF[2] - FF[2],
-          bF = Math.hypot(AF, uF, iF),
-          oF = -(sF[0] * AF + sF[1] * uF + sF[2] * iF);
-        if (bF < .1 || oF <= 0) return 0;
-        const rF = (Math.abs(sF[0]) * (KF.x - IF.x) + Math.abs(sF[1]) * (KF.y - IF.y) + Math.abs(sF[2]) * (KF.z - IF.z)) / 2,
-          GF = -(sF[0] * ((IF.x + KF.x) / 2 - FF[0]) + sF[1] * ((IF.y + KF.y) / 2 - FF[1]) + sF[2] * ((IF.z + KF.z) / 2 - FF[2]));
-        return Math.max(0, Math.min((GF + rF + .01) / oF, 2 * rF / oF, 1 - .1 / oF))
-      }(bF, oF, JF.minimum, JF.maximum, FF.camera.IcF());
-      for (let KF = 0; KF < 3; KF++) uF[KF] = (oF[KF] - bF[KF]) * SF;
-      return 1 - SF
-    }
-
-    function BF(FF, cF) {
-      const {
-        mesh: IF,
-        offset: KF
-      } = FF.dD.YsF(cF), AF = FF.dD.fFF(cF).ZFF, uF = AF[0] + KF[0], iF = AF[1] + KF[1], bF = AF[2] + KF[2];
-      (0, sF.r)(IF, uF, iF, bF)
-    }
-  },
-  41839: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => kF
-    });
-    var KF = IF(40196),
-      sF = IF(40324),
-      AF = IF(40310),
-      uF = IF(40220),
-      iF = IF(40205);
-
-    function bF(FF) {
-      return `\n\t\t\t\t${(0,iF.B)(FF,"mat2","rotate",[{name:"ang",type:"float"}],`\
-      n\ t\ t\ t\ t\ t$ {
-        (0, iF.G)(FF, "float", "s", "sin(ang)")
-      }\
-      n\ t\ t\ t\ t\ t$ {
-        (0, iF.G)(FF, "float", "c", "cos(ang)")
-      }\
-      n\ t\ t\ t\ t\ treturn $ {
-        (0, iF.r)(FF, "mat2", "c", "s", "-s", "c")
-      };\
-      n\ t\ t\ t\ t`)}\n\t\t\t`
-    }
-
-    function oF(FF, cF) {
-      let IF = (0, iF.Db)(FF, "skele" + (cF - 1));
-      for (let sF = cF - 2; sF >= 0; sF--) IF = (0, iF.sb)(FF, `boneIdx == ${sF}`, (0, iF.Db)(FF, `skele${sF}`), IF);
-      const KF = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,iF.G)(FF,"int","boneIdx",(0,iF.xb)(FF,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,iF.G)(FF,"vec3","bone",IF)}\n\t\t\t\t${(0,iF.G)(FF,"vec2","pivot",(0,iF.r)(FF,"vec2","0.0",`${(0,iF.Ib)(FF,"position")}.z`))}\n\t\t\t\t${(0,iF.Z)(FF)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${KF}));`:`positionUpdated.yz += ${KF};`}\n\t\t`
-    }
-
-    function rF(FF) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,iF.r)(FF,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
-    }
-    const GF = {
-        x: 0,
-        y: 0,
-        z: 0,
-        JG(FF, cF) {
-          return this.x = FF[cF], this.y = FF[cF + 1], this.z = FF[cF + 2], this
+    var sb = Qb(40655);
+    class xb {
+      get name() {
+        return this._name
+      }
+      set name(bb) {
+        this._name = bb
+      }
+      get disabled() {
+        return this._disabled
+      }
+      set disabled(bb) {
+        this._disabled = bb
+      }
+      get passes() {
+        return this._passes
+      }
+      get passesDisabled() {
+        return this._passesDisabled
+      }
+      getClassName() {
+        return "FrameGraphTask"
+      }
+      initAsync() {
+        return Promise.resolve()
+      }
+      isReady() {
+        return !0
+      }
+      dispose() {
+        this._reset(), this.onTexturesAllocatedObservable.clear(), this.onBeforeTaskExecute.clear(), this.onAfterTaskExecute.clear()
+      }
+      constructor(bb, Lb) {
+        this._passes = [], this._passesDisabled = [], this._disabled = !1, this.onTexturesAllocatedObservable = new sb.c, this.onBeforeTaskExecute = new sb.c, this.onAfterTaskExecute = new sb.c, this.name = bb, this._frameGraph = Lb, this._reset()
+      }
+      _reset() {
+        for (const bb of this._passes) bb._dispose();
+        for (const bb of this._passesDisabled) bb._dispose();
+        this._passes.length = 0, this._passesDisabled.length = 0
+      }
+      _addPass(bb, Lb) {
+        Lb ? this._passesDisabled.push(bb) : this._passes.push(bb)
+      }
+      _checkTask() {
+        let bb, Lb = null,
+          Qb = null;
+        for (const rb of this._passes) {
+          const Yb = rb._isValid();
+          if (Yb) throw new Error(`Pass "${rb.name}" is not valid. ${Yb}`);
+          if (Nb.IsRenderPass(rb)) {
+            const bb = Array.isArray(rb.renderTarget) ? rb.renderTarget : [rb.renderTarget];
+            Lb = [];
+            for (const Qb of bb) void 0 !== Qb && Lb.push(this._frameGraph.textureManager.getTextureFromHandle(Qb));
+            Qb = void 0 !== rb.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(rb.renderTargetDepth) : null
+          } else lb.IsObjectListPass(rb) && (bb = rb.objectList)
         }
-      },
-      kF = {
-        name: "Cape",
-        className: "CapeMaterialPlugin",
-        priority: 200,
-        defines: (FF, cF) => ({
-          ...(0, KF.b)("CAPE"),
-          BLOXD_CAPE_BONES: `${FF}`,
-          BLOXD_CAPE_MAX_Y: (0, sF.sb)(cF)
-        }),
-        getUniforms(FF) {
-          return (0, AF.e)(function(FF) {
-            const cF = [];
-            for (let IF = 0; IF < FF; IF++) cF.push({
-              name: `skele${IF}`,
-              type: "highp vec3"
-            });
-            return cF
-          }(this.skeleLen), "vertex", FF)
-        },
-        bind(FF) {
-          for (let cF = 0; cF < this.skeleLen; cF++) FF.updateVector3(`skele${cF}`, GF.JG(this.skele, 3 * cF))
-        },
-        uniformsVersion() {
-          return this.bonesVersion
-        },
-        getCustomCode(FF, cF) {
-          return "vertex" !== FF ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: bF(cF),
-            CUSTOM_VERTEX_UPDATE_POSITION: oF(cF, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: rF(cF)
-          }
+        let Yb, Vb = null,
+          Hb = [],
+          Sb = null;
+        for (const rb of this._passesDisabled) {
+          const bb = rb._isValid();
+          if (bb) throw new Error(`Pass "${rb.name}" is not valid. ${bb}`);
+          if (Nb.IsRenderPass(rb)) {
+            const bb = Array.isArray(rb.renderTarget) ? rb.renderTarget : [rb.renderTarget];
+            Vb = [];
+            for (const Lb of bb) void 0 !== Lb && Vb.push(this._frameGraph.textureManager.getTextureFromHandle(Lb));
+            Hb = bb, Sb = void 0 !== rb.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(rb.renderTargetDepth) : null
+          } else lb.IsObjectListPass(rb) && (Yb = rb.objectList)
         }
-      };
-    (0, uF.n)(kF)
-  },
-  41728: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => rF,
-      f: () => GF
-    });
-    var KF = IF(40196),
-      sF = IF(40310),
-      AF = IF(40205),
-      uF = IF(40220);
-    const iF = "bloxdTextLodBias",
-      bF = [{
-        name: iF,
-        type: "float"
-      }],
-      oF = "bloxdTextSample",
-      rF = {
-        planes: -.5,
-        boards: -.5
-      },
-      GF = {
-        name: "TextSampler",
-        className: "TextSamplerMaterialPlugin",
-        priority: 60,
-        defines: () => (0, KF.b)("TEXT_SAMPLER"),
-        getUniforms: FF => (0, sF.e)(bF, "fragment", FF),
-        bind(FF) {
-          FF.updateFloat(iF, this.lodBias)
-        },
-        uniformsVersion: () => 0,
-        getCustomCode(FF, cF) {
-          if ("fragment" !== FF) return null;
-          const IF = (0, AF.O)(cF, `vec4 ${oF}(sampler2D s, vec2 uv, float bias)`, `fn ${oF}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            KF = (0, AF.O)(cF, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            sF = `${(0,AF.S)(cF,"vDiffuseUV")} + uvOffset`,
-            uF = (0, AF.O)(cF, `${oF}(diffuseSampler, ${sF}, ${(0,AF.Db)(cF,iF)})`, `${oF}(diffuseSampler, diffuseSamplerSampler, ${sF}, ${(0,AF.Db)(cF,iF)})`);
-          return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${IF} {\n\t\t\t\t\t${(0,AF.G)(cF,"vec4","texel",KF)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,AF.r)(cF,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,AF.r)(cF,"vec3","0.0")}, ${(0,AF.r)(cF,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, AF.K)(cF)]: `baseColor = ${uF};`
+        if (this._passesDisabled.length > 0) {
+          if (!this._checkSameRenderTarget(Lb, Vb)) {
+            let bb = !0;
+            for (const Lb of Hb)
+              if (void 0 !== Lb && !this._frameGraph.textureManager.isHistoryTexture(Lb)) {
+                bb = !1;
+                break
+              } if (!bb) throw new Error(`The output texture of the task "${this.name}" is different when it is enabled or disabled.`)
           }
+          if (Qb !== Sb && null !== Sb) throw new Error(`The output depth texture of the task "${this.name}" is different when it is enabled or disabled.`);
+          if (bb !== Yb && null !== Yb) throw new Error(`The output object list of the task "${this.name}" is different when it is enabled or disabled.`)
         }
-      };
-    (0, uF.n)(GF)
-  },
-  41783: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => oF,
-      g: () => iF,
-      i: () => bF
-    });
-    var KF = IF(40358),
-      sF = IF(40239);
-    const AF = new Set;
-    let uF = null;
-
-    function iF(FF) {
-      uF = FF
+      }
+      _execute() {
+        const bb = this._disabled && this._passesDisabled.length > 0 ? this._passesDisabled : this._passes;
+        this.onBeforeTaskExecute.notifyObservers(this), this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
+        try {
+          for (const Lb of bb) Lb._execute()
+        } finally {
+          this._frameGraph.engine._debugPopGroup?.()
+        }
+        this.onAfterTaskExecute.notifyObservers(this)
+      }
+      _initializePasses() {
+        this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
+        try {
+          for (const bb of this._passes) bb._initialize();
+          for (const bb of this._passesDisabled) bb._initialize()
+        } finally {
+          this._frameGraph.engine._debugPopGroup?.()
+        }
+      }
+      _checkSameRenderTarget(bb, Lb) {
+        if (null === bb || null === Lb) return bb === Lb;
+        if (bb.length !== Lb.length) return !1;
+        for (let Qb = 0; Qb < bb.length; Qb++)
+          if (bb[Qb] !== Lb[Qb]) return !1;
+        return !0
+      }
     }
-
-    function bF(FF) {
-      if (!uF) throw new Error("No SkyMaterial: WebGL2's backend installs it");
-      return new uF("sky", FF)
+    class zb extends xb {
+      get alphaMode() {
+        return this.postProcess.alphaMode
+      }
+      set alphaMode(bb) {
+        this.postProcess.alphaMode = bb
+      }
+      get drawWrapper() {
+        return this._postProcessDrawWrapper
+      }
+      constructor(bb, Lb, Qb) {
+        super(bb, Lb), this.sourceSamplingMode = 2, this.depthReadOnly = !1, this.stencilReadOnly = !1, this.disableColorWrite = !1, this.drawBackFace = !1, this.depthTest = !0, this.postProcess = Qb, this._postProcessDrawWrapper = this.postProcess.drawWrapper, this.outputTexture = this._frameGraph.textureManager.createDanglingHandle(), this.outputDepthAttachmentTexture = this._frameGraph.textureManager.createDanglingHandle()
+      }
+      isReady() {
+        return this.postProcess.isReady()
+      }
+      getClassName() {
+        return "FrameGraphPostProcessTask"
+      }
+      record() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          Lb = arguments.length > 1 ? arguments[1] : void 0,
+          Qb = arguments.length > 2 ? arguments[2] : void 0;
+        if (void 0 === this.sourceTexture && void 0 === this.targetTexture) throw new Error(`FrameGraphPostProcessTask "${this.name}": sourceTexture or targetTexture is required`);
+        const Yb = void 0 !== this.sourceTexture ? this._frameGraph.textureManager.getTextureCreationOptions(this.sourceTexture) : void 0;
+        if (Yb && (Yb.options.samples = 1), this._frameGraph.textureManager.resolveDanglingHandle(this.outputTexture, this.targetTexture, this.name, Yb), void 0 !== this.depthAttachmentTexture && this._frameGraph.textureManager.resolveDanglingHandle(this.outputDepthAttachmentTexture, this.depthAttachmentTexture), Yb) {
+          const bb = this._frameGraph.textureManager.getTextureAbsoluteDimensions(Yb);
+          this._sourceWidth = bb.width, this._sourceHeight = bb.height
+        }
+        const Vb = this._frameGraph.textureManager.getTextureDescription(this.outputTexture);
+        this._outputWidth = Vb.size.width, this._outputHeight = Vb.size.height;
+        const Hb = this._frameGraph.addRenderPass(this.name);
+        if (Hb.depthReadOnly = this.depthReadOnly, Hb.stencilReadOnly = this.stencilReadOnly, Hb.addDependencies(this.sourceTexture), Hb.setRenderTarget(this.outputTexture), Hb.setRenderTargetDepth(this.depthAttachmentTexture), Hb.setExecuteFunc((bb => {
+            bb.pushDebugGroup(`Apply post-process (${this.name})`), void 0 !== this.sourceTexture && bb.setTextureSamplingMode(this.sourceTexture, this.sourceSamplingMode), Lb?.(bb), this.viewport && bb.setViewport(this.viewport), bb.applyFullScreenEffect(this._postProcessDrawWrapper, (() => {
+              void 0 !== this.sourceTexture && bb.bindTextureHandle(this._postProcessDrawWrapper.effect, "textureSampler", this.sourceTexture), Qb?.(bb), this.postProcess.bind()
+            }), this.stencilState, this.disableColorWrite, this.drawBackFace, this.depthTest, void 0 !== this.viewport), bb.restoreDefaultFramebuffer(), bb.popDebugGroup()
+          })), !bb) {
+          const bb = this._frameGraph.addRenderPass(this.name + "_disabled", !0);
+          bb.depthReadOnly = this.depthReadOnly, bb.stencilReadOnly = this.stencilReadOnly, bb.addDependencies(this.sourceTexture), bb.setRenderTarget(this.outputTexture), bb.setRenderTargetDepth(this.depthAttachmentTexture), bb.setExecuteFunc((bb => {
+            void 0 !== this.sourceTexture && 0 === this.alphaMode && (this.viewport && bb.setViewport(this.viewport), bb.copyTexture(this.sourceTexture, void 0, void 0 !== this.viewport))
+          }))
+        }
+        return Hb
+      }
+      dispose() {
+        this.postProcess.dispose(), super.dispose()
+      }
     }
-
-    function oF(FF, cF, IF) {
-      if (!(0, KF.d)(FF)) return void FF.material.forceCompilation(FF, cF);
-      const uF = () => {
-        if (FF.Ix()) return void AF.delete(FF);
-        const KF = (0, sF.gb)(FF.material);
-        if (![null === KF || void 0 === KF ? void 0 : KF.diffuseTexture, null === KF || void 0 === KF ? void 0 : KF.opacityTexture, null === KF || void 0 === KF ? void 0 : KF.emissiveTexture, null === KF || void 0 === KF ? void 0 : KF.reflectionTexture].every((FF => !FF || IF.prepareTexture(FF)))) return AF.add(FF), void setTimeout(uF, 16);
-        AF.delete(FF), cF()
-      };
-      uF()
+    class Pb extends zb {
+      constructor(bb, Lb, Qb) {
+        super(bb, Lb, Qb || new Ab(bb, Lb.engine))
+      }
+      getClassName() {
+        return "FrameGraphFXAATask"
+      }
+      record() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          Lb = arguments.length > 1 ? arguments[1] : void 0,
+          Qb = arguments.length > 2 ? arguments[2] : void 0;
+        const Yb = super.record(bb, Lb, Qb);
+        return this.postProcess.texelSize.x = 1 / this._sourceWidth, this.postProcess.texelSize.y = 1 / this._sourceHeight, Yb
+      }
     }
-  },
-  41900: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => UF,
-      c: () => Fc,
-      e: () => ZF,
-      i: () => kc,
-      m: () => bc,
-      o: () => ic,
-      q: () => nF,
-      s: () => WF,
-      t: () => jF,
-      v: () => Ac,
-      y: () => Qc
-    });
-    var KF = IF(1393),
-      sF = IF(1442),
-      AF = IF(440),
-      uF = IF(718),
-      iF = IF(2464),
-      bF = IF(1637),
-      oF = IF(5798),
-      rF = IF(5818),
-      GF = IF(2707),
-      kF = IF(40261),
-      QF = IF(40253),
-      YF = IF(40889),
-      zF = IF(40522),
-      BF = IF(40395),
-      JF = IF(40173),
-      SF = IF(41903),
-      VF = IF(40911),
-      tF = IF(41724),
-      RF = IF(40225),
-      pF = IF(40337),
-      fF = IF(741),
-      MF = IF(1460),
-      eF = IF(2306),
-      DF = IF(4973),
-      LF = IF(4970),
-      CF = IF(2266),
-      xF = IF(26),
-      aF = IF(10819),
-      qF = IF(5782),
-      PF = IF(5801),
-      TF = IF(5806);
-
-    function dF(FF, cF, IF, KF, sF, AF, uF, iF) {
-      for (const bF of [-1, 1])
-        for (const AF of [-1, 1]) XF(FF, cF, IF + iF * bF, KF + iF * AF, sF, uF);
-      XF(FF, cF, IF, KF, sF, AF)
+    var gb = Qb(57440);
+    class Jb extends zb {
+      constructor(bb, Lb, Qb) {
+        super(bb, Lb, Qb || new gb.f(bb, Lb.engine))
+      }
+      getClassName() {
+        return "FrameGraphPassTask"
+      }
     }
-
-    function XF(FF, cF, IF, KF, sF, AF) {
-      FF.save(), FF.translate(IF, KF), FF.scale(sF, sF), FF.fillStyle = AF, FF.fill(cF), FF.restore()
-    }
-    var yF = IF(38825),
-      lF = IF(38837);
-    const HF = Object.create(null),
-      OF = Object.create(null),
-      UF = {
-        DEFAULT_FONT_SIZE: 47,
-        DEFAULT_SUBTITLE_FONT_SIZE: 30,
-        HORIZONTAL_PADDING: 30,
-        VERTICAL_PADDING: 22,
-        TEXT_SHADOW_WIDTH: 2,
-        TEXT_PLANE_RATIO: .2 / 64,
-        LINE_SPACING: 8,
-        ICON_PADDING: 6,
-        ANIMATE_IN_DELAY: 40,
-        EFFECT_ICON_SIZE: 70
-      },
-      hF = {
-        text: FF => `bolder ${FF}px 'Jetbrains Mono'`
-      },
-      mF = 41;
-
-    function nF(FF, cF) {
-      return FF.flatMap((FF => {
-        var IF;
-        if ("object" === typeof FF && "chatTag" in FF) return [FF];
-        if (NF(FF)) return [FF];
-        if ((0, AF.Hb)(FF)) return [{
-          str: ""
-        }];
-        if ((0, AF.Db)(FF)) {
-          const IF = (0, aF.d)(FF.action);
-          if (IF) {
-            var uF;
-            const KF = FF.style;
-            return [{
-              icon: (0, aF.f)(IF),
-              style: {
-                fontSize: null !== (uF = null === KF || void 0 === KF ? void 0 : KF.fontSize) && void 0 !== uF ? uF : `${cF}px`,
-                opacity: null === KF || void 0 === KF ? void 0 : KF.opacity
+    var eb = Qb(44283),
+      Kb = Qb(44382),
+      pb = Qb(44333),
+      Mb = Qb(44444),
+      ob = Qb(40749);
+    class jb {
+      getRenderCamera(bb) {
+        if (this._renderCamera) return this._renderCamera;
+        {
+          let Lb;
+          return Lb = this.originalScene.activeCameras && this.originalScene.activeCameras.length > 1 ? this.originalScene.activeCameras[this.originalScene.activeCameras.length - 1] : this.originalScene.activeCamera, bb && Lb && Lb.isRigCamera ? Lb.rigParent : Lb
+        }
+      }
+      setRenderCamera(bb) {
+        this._renderCamera = bb
+      }
+      _getSharedGizmoLight() {
+        return this._sharedGizmoLight || (this._sharedGizmoLight = new Mb.b("shared gizmo light", new mb.l(0, 1, 0), this.utilityLayerScene), this._sharedGizmoLight.intensity = 2, this._sharedGizmoLight.groundColor = ob.c.Gray()), this._sharedGizmoLight
+      }
+      static get DefaultUtilityLayer() {
+        return null == jb._DefaultUtilityLayer ? jb._CreateDefaultUtilityLayerFromScene(fb.e.LastCreatedScene) : jb._DefaultUtilityLayer
+      }
+      static _CreateDefaultUtilityLayerFromScene(bb) {
+        return jb._DefaultUtilityLayer = new jb(bb), jb._DefaultUtilityLayer.originalScene.x_.addOnce((() => {
+          jb._DefaultUtilityLayer = null
+        })), jb._DefaultUtilityLayer
+      }
+      static get DefaultKeepDepthUtilityLayer() {
+        return null == jb._DefaultKeepDepthUtilityLayer ? jb._CreateDefaultKeepUtilityLayerFromScene(fb.e.LastCreatedScene) : jb._DefaultKeepDepthUtilityLayer
+      }
+      static _CreateDefaultKeepUtilityLayerFromScene(bb) {
+        return jb._DefaultKeepDepthUtilityLayer = new jb(bb), jb._DefaultKeepDepthUtilityLayer.utilityLayerScene.autoClearDepthAndStencil = !1, jb._DefaultKeepDepthUtilityLayer.originalScene.x_.addOnce((() => {
+          jb._DefaultKeepDepthUtilityLayer = null
+        })), jb._DefaultKeepDepthUtilityLayer
+      }
+      constructor(bb) {
+        let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.originalScene = bb, this.handleEvents = Lb, this._pointerCaptures = {}, this._lastPointerEvents = {}, this._sharedGizmoLight = null, this._renderCamera = null, this.pickUtilitySceneFirst = !0, this.shouldRender = !0, this.onlyCheckPointerDownEvents = !0, this.processAllEvents = !1, this.pickingEnabled = !0, this.onPointerOutObservable = new sb.c, this.utilityLayerScene = new eb.g(bb.MG(), {
+          virtual: !0,
+          useFloatingOrigin: bb.floatingOriginMode
+        }), this.utilityLayerScene.useRightHandedSystem = bb.useRightHandedSystem, this.utilityLayerScene._allowPostProcessClearColor = !1, this.utilityLayerScene.postProcessesEnabled = !1, this.utilityLayerScene.detachControl(), Lb && (this._originalPointerObserver = bb.onPrePointerObservable.add((Lb => {
+          if (!this.utilityLayerScene.activeCamera) return;
+          if (!this.pickingEnabled) return;
+          if (!this.processAllEvents && Lb.type !== Kb.c.POINTERMOVE && Lb.type !== Kb.c.POINTERUP && Lb.type !== Kb.c.POINTERDOWN && Lb.type !== Kb.c.POINTERDOUBLETAP) return;
+          this.utilityLayerScene.pointerX = bb.pointerX, this.utilityLayerScene.pointerY = bb.pointerY;
+          const Qb = Lb.event;
+          if (bb.isPointerCaptured(Qb.pointerId)) return void(this._pointerCaptures[Qb.pointerId] = !1);
+          const Yb = Qb => {
+              let Yb;
+              if (Lb.nearInteractionPickingInfo) Yb = Lb.nearInteractionPickingInfo.pickedMesh.N_() == Qb ? Lb.nearInteractionPickingInfo : new pb.d;
+              else if (Qb !== this.utilityLayerScene && Lb.originalPickingInfo) Yb = Lb.originalPickingInfo;
+              else {
+                let Vb = null;
+                this._renderCamera && (Vb = Qb._activeCamera, Qb._activeCamera = this._renderCamera, Lb.ray = null), Yb = Lb.ray ? Qb.pickWithRay(Lb.ray) : Qb.wX(bb.pointerX, bb.pointerY), Vb && (Qb._activeCamera = Vb)
               }
-            }]
+              return Yb
+            },
+            Vb = Yb(this.utilityLayerScene);
+          if (!Lb.ray && Vb && (Lb.ray = Vb.ray), Lb.originalPickingInfo?.aimTransform && Vb && (Vb.aimTransform = Lb.originalPickingInfo.aimTransform, Vb.gripTransform = Lb.originalPickingInfo.gripTransform), this.utilityLayerScene.onPrePointerObservable.notifyObservers(Lb), this.onlyCheckPointerDownEvents && Lb.type != Kb.c.POINTERDOWN) return Lb.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new Kb.f(Lb.type, Lb.event, Vb), Lb.type), void(Lb.type === Kb.c.POINTERUP && this._pointerCaptures[Qb.pointerId] && (this._pointerCaptures[Qb.pointerId] = !1));
+          if (this.utilityLayerScene.autoClearDepthAndStencil || this.pickUtilitySceneFirst) Vb && Vb.hit && (Lb.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new Kb.f(Lb.type, Lb.event, Vb), Lb.type), Lb.skipOnPointerObservable = !0);
+          else {
+            const Qb = Yb(bb),
+              Hb = Lb.event;
+            Qb && Vb && (0 === Vb.distance && Qb.pickedMesh ? this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(Qb.pickedMesh) ? (this._notifyObservers(Lb, Qb, Hb), Lb.skipOnPointerObservable = !0) : Lb.type === Kb.c.POINTERDOWN ? (this._pointerCaptures[Hb.pointerId] = !0, this._notifyObservers(Lb, Qb, Hb)) : Lb.type !== Kb.c.POINTERMOVE && Lb.type !== Kb.c.POINTERUP || (this._lastPointerEvents[Hb.pointerId] && (this.onPointerOutObservable.notifyObservers(Hb.pointerId), delete this._lastPointerEvents[Hb.pointerId]), this._notifyObservers(Lb, Qb, Hb)) : !this._pointerCaptures[Hb.pointerId] && (Vb.distance < Qb.distance || 0 === Qb.distance) ? (this._notifyObservers(Lb, Vb, Hb), Lb.skipOnPointerObservable || (Lb.skipOnPointerObservable = Vb.distance > 0)) : !this._pointerCaptures[Hb.pointerId] && Vb.distance >= Qb.distance && (this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(Qb.pickedMesh) ? (this._notifyObservers(Lb, Qb, Hb), Lb.skipOnPointerObservable = !0) : (Lb.type !== Kb.c.POINTERMOVE && Lb.type !== Kb.c.POINTERUP || this._lastPointerEvents[Hb.pointerId] && (this.onPointerOutObservable.notifyObservers(Hb.pointerId), delete this._lastPointerEvents[Hb.pointerId]), this._notifyObservers(Lb, Vb, Hb))), Lb.type === Kb.c.POINTERUP && this._pointerCaptures[Hb.pointerId] && (this._pointerCaptures[Hb.pointerId] = !1))
           }
-          const KF = (0, CF.r)(FF.action, xF.c.get("isTouchScreen")),
-            sF = (0, CF.p)(FF.action);
-          null === KF && null === sF && console.warn(`No key binding found for action: ${FF.action}`), FF = {
-            str: null !== KF && void 0 !== KF ? KF : (0, CF.l)(sF),
-            style: FF.style
-          }
+        })), this._originalPointerObserver && bb.onPrePointerObservable.makeObserverTopPriority(this._originalPointerObserver)), this.utilityLayerScene.autoClear = !1, Qb || (this._afterRenderObserver = this.originalScene.onAfterRenderCameraObservable.add((bb => {
+          this.shouldRender && bb == this.getRenderCamera() && this.render()
+        }))), this._sceneDisposeObserver = this.originalScene.x_.add((() => {
+          this.dispose()
+        })), this._updateCamera()
+      }
+      _notifyObservers(bb, Lb, Qb) {
+        bb.skipOnPointerObservable || (this.utilityLayerScene.onPointerObservable.notifyObservers(new Kb.f(bb.type, bb.event, Lb), bb.type), this._lastPointerEvents[Qb.pointerId] = !0)
+      }
+      render() {
+        if (this._updateCamera(), this.utilityLayerScene.activeCamera) {
+          const bb = this.utilityLayerScene.activeCamera.N_(),
+            Lb = this.utilityLayerScene.activeCamera;
+          Lb._scene = this.utilityLayerScene, Lb.leftCamera && (Lb.leftCamera._scene = this.utilityLayerScene), Lb.rightCamera && (Lb.rightCamera._scene = this.utilityLayerScene), this.utilityLayerScene.render(!1), Lb._scene = bb, Lb.leftCamera && (Lb.leftCamera._scene = bb), Lb.rightCamera && (Lb.rightCamera._scene = bb)
         }
-        let iF;
-        return iF = "string" !== typeof FF && "str" in FF ? FF : {
-            str: FF
-          }, null !== (IF = iF.style) && void 0 !== IF && IF.fontSize ? iF.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : iF.style ? iF.style.fontSize = `${cF}px` : iF.style = {
-            fontSize: `${cF}px`
-          },
-          function(FF) {
-            if ("object" !== typeof FF.str || !("translationKey" in FF.str)) return [FF];
-            const cF = sF.h.get().getCurrentLanguageCode(),
-              IF = (0, KF.q)(FF.str.params, eF.c.shown),
-              AF = (0, KF.w)(cF, FF.str.translationKey, IF);
-            if (AF.every((FF => "string" === typeof FF))) return [FF];
-            return AF.map((cF => "string" === typeof cF ? {
-              str: cF,
-              style: FF.style
-            } : {
-              icon: cF.icon,
-              style: {
-                fontSize: FF.style.fontSize,
-                opacity: FF.style.opacity
-              }
-            }))
-          }(iF)
-      }))
-    }
-
-    function ZF(FF) {
-      const cF = Object.keys(FF).length;
-      return {
-        width: UF.EFFECT_ICON_SIZE * cF,
-        height: cF > 0 ? UF.EFFECT_ICON_SIZE : 0
+      }
+      dispose() {
+        this.onPointerOutObservable.clear(), this._afterRenderObserver && this.originalScene.onAfterRenderCameraObservable.remove(this._afterRenderObserver), this._sceneDisposeObserver && this.originalScene.x_.remove(this._sceneDisposeObserver), this._originalPointerObserver && this.originalScene.onPrePointerObservable.remove(this._originalPointerObserver), this.utilityLayerScene.dispose()
+      }
+      _updateCamera() {
+        this.utilityLayerScene.cameraToUseForPointers = this.getRenderCamera(), this.utilityLayerScene.activeCamera = this.getRenderCamera()
       }
     }
-
-    function jF(FF) {
-      return FF && void 0 !== FF.str
-    }
-
-    function NF(FF) {
-      return FF && "object" === typeof FF && "icon" in FF && !("mainRGB" in FF)
-    }
-
-    function wF(FF) {
-      return FF && "object" === typeof FF && "mainRGB" in FF
-    }
-
-    function EF(FF) {
-      var cF, IF;
-      const KF = null !== (cF = jF(FF) ? null === (IF = FF.style) || void 0 === IF ? void 0 : IF.fontSize : void 0) && void 0 !== cF ? cF : `${UF.DEFAULT_FONT_SIZE}px`;
-      return hF.text(Number(KF.replace("px", "")))
-    }
-
-    function gF(FF) {
-      var cF;
-      const IF = null !== (cF = Object.hasOwn(lF.c, FF) ? lF.c[FF] : null) && void 0 !== cF ? cF : (0, bF.e)(FF, (0, bF.j)(FF));
-      return IF || console.warn(`Unknown rank icon "${FF}" \u2014 not in the bundled Font Awesome subset.`), IF
-    }
-
-    function WF(FF) {
-      return wF(FF) ? "" : vF(FF)
-    }
-
-    function vF(FF) {
-      if (!jF(FF)) return "";
-      if ("string" === typeof FF.str) return FF.str;
-      if ("translationKey" in FF.str) {
-        const cF = sF.h.get().getCurrentLanguageCode(),
-          IF = (0, KF.q)(FF.str.params, eF.c.shown);
-        return (0, KF.x)(cF, FF.str.translationKey, IF)
-      }
-      return "entityName" in FF.str ? (0, MF.g)(FF.str.entityName, eF.c.shown) : ""
-    }
-
-    function Fc(FF, cF) {
-      if ((0, fF.y)(FF) || 0 === FF.length) return {
-        width: 0,
-        height: 0,
-        sizeCache: []
-      };
-      let IF = 0;
-      for (const uF of FF) {
-        const FF = Gc(uF);
-        IF = Math.max(IF, FF)
-      }
-      const KF = IF + UF.VERTICAL_PADDING,
-        sF = [];
-      let AF = 0;
-      AF += Kc(void 0, FF[0]);
-      for (let uF = 0; uF < FF.length; uF++) {
-        const IF = FF[uF],
-          KF = {
-            x: AF,
-            width: 0
-          };
-        AF += cc(IF, cF), AF += Kc(IF, FF[uF + 1]), KF.width = AF - KF.x, sF.push(KF)
-      }
-      return {
-        width: AF,
-        height: KF,
-        sizeCache: sF
-      }
-    }
-
-    function cc(FF, cF) {
-      if (NF(FF)) return Gc(FF);
-      if (wF(FF)) return FF.icon === uF.r ? iF.e + UF.HORIZONTAL_PADDING : function(FF) {
-        const cF = gF(FF);
-        if (!cF) return mF;
-        const [IF, KF] = cF.icon;
-        return mF * (IF / KF)
-      }(FF.icon) + UF.HORIZONTAL_PADDING;
-      const IF = EF(FF);
-      return function(FF, cF, IF) {
-        return IF.font = cF, IF.measureText(FF).width
-      }(vF(FF), IF, cF)
-    }
-
-    function Ic(FF) {
-      return jF(FF) || NF(FF)
-    }
-
-    function Kc(FF, cF) {
-      const IF = Ic(FF),
-        KF = Ic(cF);
-      return void 0 === FF && !KF || !IF && void 0 === cF ? 0 : IF !== KF ? .5 * UF.HORIZONTAL_PADDING : 0
-    }
-    let sc;
-
-    function Ac() {
-      return sc ??= document.createElement("canvas").getContext("2d"), sc
-    }
-    const uc = () => 0;
-
-    function ic(FF, cF, IF, KF, sF) {
-      let AF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : uc;
-      cF += Kc(void 0, FF[0]);
-      for (let uF = 0; uF < FF.length; uF++) {
-        const iF = FF[uF],
-          bF = bc(iF, cF, IF, KF, sF, void 0, AF);
-        cF += 0 === bF ? 0 : bF + Kc(iF, FF[uF + 1])
-      }
-    }
-
-    function bc(FF, cF, IF, KF, sF, bF) {
-      var QF;
-      let YF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : uc;
-      if (NF(FF)) {
-        const KF = Gc(FF);
-        return function(FF, cF, IF, KF, sF) {
-          var uF;
-          let iF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : uc;
-          const bF = (0, kF.l)(sF);
-          IF += UF.VERTICAL_PADDING / 2;
-          const QF = iF(),
-            YF = (0, aF.k)(FF.icon),
-            zF = (0, yF.g)(FF.icon);
-          if (zF) {
-            var BF;
-            const sF = null !== (BF = (0, AF.kc)(FF.style)) && void 0 !== BF ? BF : "white";
-            return void
-            function(FF, cF, IF, KF, sF, AF, uF) {
-              let {
-                width: iF,
-                height: bF,
-                path: oF
-              } = cF;
-              const rF = sF / Math.max(iF, bF);
-              dF(FF, new Path2D(oF), IF + (sF - iF * rF) / 2, KF + (sF - bF * rF) / 2, rF, AF, "black", uF)
-            }(bF, zF, cF, IF, KF, sF, UF.TEXT_SHADOW_WIDTH)
-          }
-          const JF = FF => {
-            if (QF === iF())
-              if (bF.imageSmoothingEnabled = YF, YF && FF.width > FF.height) {
-                const sF = KF * FF.height / FF.width;
-                bF.drawImage(FF, cF, IF + (KF - sF) / 2, KF, sF)
-              } else bF.drawImage(FF, cF, IF, KF, KF)
-          };
-          if (OF[FF.icon]) return void JF(OF[FF.icon]);
-          if (HF[FF.icon]) {
-            const cF = HF[FF.icon];
-            if (cF.complete) return void JF(cF)
-          }
-          const SF = (0, qF.j)(FF.icon, KF);
-          if (SF) return void JF(SF);
-          const VF = function(FF) {
-              const cF = (0, aF.h)(FF);
-              if (null !== cF) return {
-                url: cF,
-                type: "padGlyph"
-              };
-              if (oF.d.includes(FF)) return {
-                url: LF.b.getTexture(FF, DF.f.ICON).url,
-                type: "ingameIcon"
-              };
-              {
-                var IF;
-                const cF = null === (IF = GF.l.itemsClient[FF]) || void 0 === IF ? void 0 : IF.type;
-                return rc.includes(cF) ? (console.error(new Error(`Invalid icon type ${cF} is not supported in nametags`).stack), {
-                  url: "",
-                  type: ""
-                }) : (0, PF.c)(cF) ? {
-                  url: "",
-                  type: cF
-                } : "GrayscaleArmour" === cF || rF.e[FF] ? {
-                  url: (0, TF.d)(FF),
-                  type: cF,
-                  tint: (0, rF.g)(FF)
-                } : {
-                  url: (0, TF.d)(FF),
-                  type: cF
-                }
-              }
-            }(FF.icon),
-            RF = VF.tint;
-          let pF = VF.url;
-          if ((0, PF.c)(null === (uF = GF.l.itemsClient[FF.icon]) || void 0 === uF ? void 0 : uF.type)) {
-            const cF = FF.icon;
-            if (!GF.l.itemsClient[cF].itemTexture) return void(0, qF.g)(cF, KF).then((FF => {
-              JF(FF), (0, tF.l)(sF)
-            }), (() => {}));
-            pF = (0, TF.d)(cF)
-          }
-          if (!pF) return;
-          const fF = new Image;
-          YF && (fF.crossOrigin = "anonymous");
-          if (fF.src = pF, RF) return void(fF.onload = () => {
-            const cF = function(FF, cF) {
-              let [IF, KF, sF] = cF;
-              const AF = document.createElement("canvas");
-              AF.width = FF.naturalWidth, AF.height = FF.naturalHeight;
-              const uF = AF.getContext("2d", {
-                willReadFrequently: !0
-              });
-              return uF.drawImage(FF, 0, 0), uF.globalCompositeOperation = "multiply", uF.fillStyle = `rgb(${IF}, ${KF}, ${sF})`, uF.fillRect(0, 0, AF.width, AF.height), uF.globalCompositeOperation = "destination-in", uF.drawImage(FF, 0, 0), AF
-            }(fF, RF);
-            OF[FF.icon] = cF, JF(cF), (0, tF.l)(sF)
-          });
-          HF[FF.icon] = fF, fF.onload = () => {
-            JF(fF), (0, tF.l)(sF)
-          }
-        }(FF, cF, IF, KF, sF, YF), KF
-      }
-      const zF = (0, kF.l)(sF);
-      if (wF(FF)) {
-        const sF = null !== bF && void 0 !== bF ? bF : cc(FF, zF);
-        return function(FF, cF, IF, KF, sF, AF) {
-          var bF, oF;
-          if (FF.icon === uF.r) {
-            const FF = AF;
-            return void(0, iF.i)(FF, cF, IF, KF, sF, ((cF, IF, KF, sF, AF, uF) => {
-              dF(FF, cF, IF, KF, sF, AF, uF, UF.TEXT_SHADOW_WIDTH)
-            }))
-          }
-          AF.fillStyle = FF.mainRGB, AF.fillRect(cF, IF, KF, sF);
-          const rF = gF(FF.icon);
-          if (!rF) return;
-          const GF = (null === (bF = FF.nameTag) || void 0 === bF ? void 0 : bF.iconRGB) || "white",
-            kF = (null === (oF = FF.nameTag) || void 0 === oF ? void 0 : oF.iconShadowRGB) || "black",
-            [QF, YF, , , zF] = rF.icon,
-            BF = "string" === typeof zF ? zF : zF.join(" "),
-            JF = mF / YF,
-            SF = cF + (KF - QF * JF) / 2,
-            VF = IF + (sF - mF) / 2,
-            tF = AF;
-          dF(tF, new Path2D(BF), SF, VF, JF, GF, kF, UF.TEXT_SHADOW_WIDTH)
-        }(FF, cF, IF, sF, KF, zF), sF
-      }
-      const BF = vF(FF);
-      if (0 === BF.length) return 0;
-      const JF = EF(FF);
-      zF.font = JF;
-      const SF = null !== bF && void 0 !== bF ? bF : cc(FF, zF),
-        VF = jF(FF) && null !== (QF = (0, AF.kc)(FF.style)) && void 0 !== QF ? QF : "white";
-      let RF = IF + KF;
-      return RF -= UF.VERTICAL_PADDING, RF += jF(FF) ? 5 : 0,
-        function(FF, cF, IF, KF, sF, AF, uF) {
-          let iF = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : UF.TEXT_SHADOW_WIDTH;
-          for (const bF of [-1, 1])
-            for (const sF of [-1, 1]) oc(uF, FF, cF + iF * bF, IF + iF * sF, KF, AF);
-          oc(uF, FF, cF, IF, KF, sF)
-        }(BF, cF, RF, JF, VF, "black", zF), SF
-    }
-
-    function oc(FF, cF, IF, KF, sF, AF) {
-      FF.font = sF, FF.fillStyle = AF, FF.fillText(cF, IF, KF)
-    }
-    const rc = ["Gun"];
-
-    function Gc(FF) {
-      if (jF(FF) || NF(FF)) {
-        var cF, IF;
-        const KF = null !== (cF = null === (IF = FF.style) || void 0 === IF ? void 0 : IF.fontSize) && void 0 !== cF ? cF : `${UF.DEFAULT_FONT_SIZE}px`;
-        return Number(KF.replace("px", "")) || UF.DEFAULT_FONT_SIZE
-      }
-      return UF.DEFAULT_FONT_SIZE
-    }
-
-    function kc(FF, cF, IF) {
-      let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-        sF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        AF = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const uF = FF.UG.vN(),
-        iF = (0, tF.g)(FF, `${IF}Tex`, KF, sF, {
-          mipped: QF.j.nearestLinearMipLinear,
-          unmipped: QF.j.nearestLinearMipNearest
-        }),
-        bF = (0, YF.r)(FF.UG, IF, (0, zF.h)({
-          width: 1,
-          height: 1
+    jb._DefaultUtilityLayer = null, jb._DefaultKeepDepthUtilityLayer = null;
+    const Ib = {
+      FindMainCamera: function(bb) {
+        return bb.findMainCamera()
+      },
+      FindMainObjectRenderer: function(bb) {
+        return bb.findMainObjectRenderer()
+      },
+      CreateUtilityLayerRenderer: function(bb) {
+        let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const Qb = bb.hT,
+          Yb = new jb(Qb, Lb, !0);
+        Yb.utilityLayerScene.activeCamera = Qb.activeCamera;
+        let Vb = Ib.FindMainCamera(Qb.frameGraph);
+        !Vb && Qb.cameras.length > 0 && (Vb = Qb.cameras[0]), Vb && (Yb.setRenderCamera(Vb), Yb.utilityLayerScene.activeCamera = Vb);
+        const Hb = Qb.onAfterRenderObservable.add((() => {
+          Yb.render()
         }));
-      bF.metadata = new FF.UG.GB, bF.metadata[BF.D] = !0, bF.billboardMode = JF.e.BILLBOARDMODE_ALL, bF.renderingGroupId = SF.d;
-      const oF = FF.dD.add([0, 0, 0], 1, 1, bF, [0, 0, 0]);
-      let rF;
-      FF.dD.XE(oF, FF.dD.names.qD, {
-        qY: cF
-      });
+        return Yb.utilityLayerScene.x_.addOnce((() => {
+          Qb.onAfterRenderObservable.remove(Hb)
+        })), Yb
+      }
+    };
+    let Eb = null;
+
+    function Ob(bb, Lb, Qb, Yb) {
+      let Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        Hb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Sb = arguments.length > 6 ? arguments[6] : void 0,
+        rb = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        fb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
       const {
-        mirror: GF
-      } = (0, RF.e)({
-        name: `${IF}Mat`,
-        bB: uF,
-        sets: {
-          specularColor: [0, 0, 0],
-          ambientColor: [1.3, 1.3, 1.3],
-          emissiveColor: [1, 1, 1],
-          ...(0, tF.k)(iF)
+        height: mb,
+        width: Ab
+      } = ub(bb, Lb, Qb);
+      if (!mb || !Ab) return void wb.d.Error("Invalid 'size' parameter !");
+      const Fb = Lb.N_();
+      let Gb = Fb.activeCamera !== Lb;
+      if (Fb.frameGraph) {
+        const bb = Ib.FindMainObjectRenderer(Fb.frameGraph);
+        bb && (Gb = bb.camera !== Lb)
+      }
+      Gb ? tb(bb, Lb, Qb, (bb => {
+        if (Hb) {
+          const Lb = new Blob([bb]);
+          Xb.g.DownloadBlob(Lb), Yb && Yb("")
+        } else Yb && Yb(bb)
+      }), Vb, 1, bb.getCreationOptions().antialias, void 0, void 0, void 0, void 0, Sb) : bb.onEndFrameObservable.addOnce((() => {
+        Eb || (Eb = document.createElement("canvas")), Eb.width = Ab, Eb.height = mb;
+        const Lb = Eb.getContext("2d"),
+          Qb = bb.getRenderingCanvas();
+        if (!Lb || !Qb) return void wb.d.Error("Failed to create screenshot. Rendering context or rendering canvas is not available.");
+        const Gb = Qb.width,
+          Tb = Qb.height,
+          kb = Eb.width,
+          ib = Eb.height,
+          ab = kb / Gb,
+          lb = ib / Tb,
+          Nb = rb ? Math.max(ab, lb) : Math.min(ab, lb),
+          sb = Gb * Nb,
+          xb = Tb * Nb,
+          zb = (kb - sb) / 2,
+          Pb = (ib - xb) / 2;
+        Lb.save(), Lb.fillStyle = fb ? Fb.clearColor.toHexString() : "rgba(0, 0, 0, 0)", Lb.fillRect(0, 0, Ab, mb), Lb.restore(), Lb.drawImage(Qb, 0, 0, Gb, Tb, zb, Pb, sb, xb), Hb ? (Xb.g.EncodeScreenshotCanvasData(Eb, void 0, Vb, void 0, Sb), Yb && Yb("")) : Xb.g.EncodeScreenshotCanvasData(Eb, Yb, Vb, void 0, Sb)
+      }))
+    }
+    async function Bb(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        Vb = arguments.length > 4 ? arguments[4] : void 0,
+        Hb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Sb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        rb = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      return await new Promise(((fb, mb) => {
+        Ob(bb, Lb, Qb, (bb => {
+          "undefined" !== typeof bb ? fb(bb) : mb(new Error("Data is undefined"))
+        }), Yb, rb, Vb, Hb, Sb)
+      }))
+    }
+    async function hb(bb, Lb, Qb, Yb) {
+      let Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        Hb = arguments.length > 5 ? arguments[5] : void 0,
+        Sb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return await new Promise((rb => {
+        Ob(bb, Lb, {
+          width: Qb,
+          height: Yb
+        }, (() => {
+          rb()
+        }), Vb, !0, Hb, Sb)
+      }))
+    }
+
+    function tb(bb, Lb, Hb, Sb) {
+      let rb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        fb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+        mb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        Ab = arguments.length > 7 ? arguments[7] : void 0,
+        Xb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        ib = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+        ab = !(arguments.length > 10 && void 0 !== arguments[10]) || arguments[10],
+        lb = arguments.length > 11 ? arguments[11] : void 0,
+        Nb = arguments.length > 12 ? arguments[12] : void 0,
+        sb = arguments.length > 13 ? arguments[13] : void 0,
+        xb = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 3e4,
+        zb = arguments.length > 15 ? arguments[15] : void 0;
+      const Pb = Lb.N_();
+      if (Pb.frameGraph) return void qb(Pb.frameGraph, Lb, Hb, rb, fb, mb, Ab, lb, sb, !Sb).then((bb => {
+        Sb && Sb(bb)
+      }));
+      const {
+        height: gb,
+        width: Jb,
+        finalWidth: eb,
+        finalHeight: Kb
+      } = ub(bb, Lb, Hb), pb = {
+        width: Jb,
+        height: gb
+      };
+      if (!gb || !Jb) return void wb.d.Error("Invalid 'size' parameter !");
+      bb.skipFrameRender = !0;
+      const Mb = bb.getRenderWidth,
+        ob = bb.getRenderHeight;
+      bb.getRenderWidth = function() {
+        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && bb._currentRenderTarget ? bb._currentRenderTarget.width : Jb
+      }, bb.getRenderHeight = function() {
+        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && bb._currentRenderTarget ? bb._currentRenderTarget.height : gb
+      }, bb.onResizeObservable.hasObservers() && bb.onResizeObservable.notifyObservers(bb);
+      const jb = new Vb.b("screenShot", pb, Pb, !1, !1, 0, !1, Yb.f.BILINEAR_SAMPLINGMODE, void 0, ib, void 0, void 0, void 0, fb);
+      jb.renderList = Pb.meshes.slice(), jb.samples = fb, jb.renderSprites = Xb, jb.activeCamera = Lb, jb.forceLayerMaskCheck = ab, Nb?.(jb);
+      const Ib = sb || Gb.DumpData,
+        Eb = () => {
+          Pb.incrementRenderId(), Pb.resetCachedMaterial(), (0, kb.f)((() => jb.isReadyForRendering() && Lb.isReady(!0)), (() => {
+            bb.onEndFrameObservable.addOnce((() => {
+              eb === Jb && Kb === gb ? jb.readPixels(void 0, void 0, void 0, !1).then((bb => {
+                Ib(Jb, gb, bb, Sb, rb, Ab, !0, void 0, lb), jb.dispose()
+              })) : (bb.isWebGPU ? Qb.e(731).then((() => Qb(68235))) : Qb.e(732).then((() => Qb(68241)))).then((async () => await (0, Tb.d)("pass", jb.getInternalTexture(), Pb, void 0, void 0, void 0, eb, Kb).then((Lb => {
+                bb._readTexturePixels(Lb, eb, Kb, -1, 0, null, !0, !1, 0, 0).then((bb => {
+                  Ib(eb, Kb, bb, Sb, rb, Ab, !0, void 0, lb), Lb.dispose()
+                }))
+              }))))
+            })), Pb.incrementRenderId(), Pb.resetCachedMaterial();
+            const Yb = Pb.activeCamera,
+              Vb = Pb.activeCameras,
+              Hb = Lb.outputRenderTarget,
+              fb = Pb.spritesEnabled;
+            Pb.activeCamera = Lb, Pb.activeCameras = null, Lb.outputRenderTarget = jb, Pb.spritesEnabled = Xb;
+            const mb = Pb.meshes;
+            Pb.meshes = jb.renderList || Pb.meshes;
+            try {
+              Pb.render()
+            } finally {
+              Pb.activeCamera = Yb, Pb.activeCameras = Vb, Lb.outputRenderTarget = Hb, Pb.spritesEnabled = fb, Pb.meshes = mb, bb.getRenderWidth = Mb, bb.getRenderHeight = ob, bb.onResizeObservable.hasObservers() && bb.onResizeObservable.notifyObservers(bb), Lb.getProjectionMatrix(!0), bb.skipFrameRender = !1
+            }
+          }), (() => {
+            bb.skipFrameRender = !1, bb.getRenderWidth = Mb, bb.getRenderHeight = ob, zb?.()
+          }), void 0, xb)
+        };
+      if (mb) {
+        const bb = new Fb("antialiasing", 1, Pb.activeCamera);
+        jb.addPostProcess(bb), bb.autoClear = !0, bb.onEffectCreatedObservable.addOnce((bb => {
+          bb.isReady() ? Eb() : bb.onCompiled = () => {
+            Eb()
+          }
+        }))
+      } else Eb()
+    }
+    async function Cb(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        Hb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Sb = arguments.length > 6 ? arguments[6] : void 0,
+        rb = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+        fb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+        mb = !(arguments.length > 9 && void 0 !== arguments[9]) || arguments[9],
+        Ab = arguments.length > 10 ? arguments[10] : void 0,
+        Fb = arguments.length > 11 ? arguments[11] : void 0,
+        wb = arguments.length > 12 ? arguments[12] : void 0;
+      return await new Promise(((Xb, Gb) => {
+        tb(bb, Lb, Qb, (bb => {
+          "undefined" !== typeof bb ? Xb(bb) : Gb(new Error("Data is undefined"))
+        }), Yb, Vb, Hb, Sb, rb, fb, mb, Ab, Fb, wb)
+      }))
+    }
+    async function qb(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        Hb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Sb = arguments.length > 6 ? arguments[6] : void 0,
+        rb = arguments.length > 7 ? arguments[7] : void 0,
+        fb = arguments.length > 8 ? arguments[8] : void 0,
+        mb = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+        Ab = arguments.length > 10 ? arguments[10] : void 0;
+      const Fb = bb.engine,
+        wb = bb.textureManager,
+        {
+          height: Xb,
+          width: Tb,
+          finalWidth: kb,
+          finalHeight: ab
+        } = ub(Fb, Lb, Qb),
+        lb = {
+          width: Tb,
+          height: Xb
         },
-        features: cF => {
-          (0, tF.c)(cF, "planes"), rF = (0, pF.c)(cF, FF.UG, AF ? {
-            x: 1,
-            y: 1,
-            z: 1,
-            w: 1
-          } : void 0)
+        Nb = fb || Gb.DumpData,
+        sb = bb.tasks,
+        xb = sb.length,
+        zb = bb.pausedExecution,
+        gb = Fb.getCaps().parallelShaderCompile;
+      wb.setBackBufferTextures(0, 0, {
+        size: lb,
+        options: {
+          createMipMaps: !1,
+          samples: Vb,
+          types: [0],
+          formats: [5],
+          useSRGBBuffers: [!1],
+          creationFlags: [0],
+          labels: ["screenshot color"]
         },
-        unrendered: !0,
-        freeze: !0
+        sizeIsPercentage: !1
+      }, {
+        size: lb,
+        options: {
+          createMipMaps: !1,
+          samples: Vb,
+          types: [0],
+          formats: [Fb.isStencilEnable ? 13 : 14],
+          useSRGBBuffers: [!1],
+          creationFlags: [0],
+          labels: ["screenshot depth"]
+        },
+        sizeIsPercentage: !1
       });
-      return bF.material = GF, AF ? FF.dD.YsF(oF).QrF = !1 : (0, VF.f)(bF), bF.Iw.add((() => {
-        GF.dispose(!1, !0)
-      })), {
-        planeEId: oF,
-        plane: bF,
-        texture: iF,
-        lightState: rF
+      let eb = ib;
+      if (Hb) {
+        const Lb = new Pb("fxaa", bb);
+        Lb.sourceTexture = eb, eb = Lb.outputTexture, bb.addTask(Lb)
+      }
+      if (kb !== Tb || ab !== Xb) {
+        const Lb = new Jb("pass", bb);
+        Lb.sourceTexture = eb, Lb.targetTexture = bb.textureManager.createRenderTargetTexture("pass_output", {
+          size: {
+            width: kb,
+            height: ab
+          },
+          options: {
+            createMipMaps: !1,
+            types: [0],
+            formats: [5],
+            samples: 1,
+            labels: ["screenshot_final_texture"],
+            useSRGBBuffers: [!1]
+          },
+          sizeIsPercentage: !1
+        }), eb = Lb.outputTexture, bb.addTask(Lb)
+      }
+      const Kb = Ib.FindMainObjectRenderer(bb);
+      let pb = null;
+      Kb && (pb = Kb.camera, Kb.camera = Lb), Fb.getCaps().parallelShaderCompile = void 0, await bb.buildAsync();
+      const Mb = Ab ?? (wb.hasHistoryTextures ? 32 : 1);
+      for (let Gb = 0; Gb < Mb; ++Gb) bb.execute();
+      bb.pausedExecution = !0, Fb.getCaps().parallelShaderCompile = gb;
+      for (let Gb = xb; Gb < sb.length; ++Gb) bb.tasks[Gb].dispose();
+      bb.tasks.length = xb, Kb && pb && (Kb.camera = pb);
+      const ob = bb.textureManager.getTextureFromHandle(eb);
+      return ob.incrementReferences(), wb.resetBackBufferTextures(), await bb.buildAsync(), bb.pausedExecution = zb, new Promise((bb => {
+        Fb._readTexturePixels(ob, kb, ab, -1, 0, null, !0, !1, 0, 0).then((async Lb => {
+          ob.dispose(), Nb(kb, ab, Lb, mb ? void 0 : Lb => bb(Lb), Yb, Sb, !0, void 0, rb), mb && bb(null)
+        }))
+      }))
+    }
+
+    function ub(bb, Lb, Qb) {
+      let Yb = 0,
+        Vb = 0,
+        Hb = 0,
+        Sb = 0;
+      if ("object" === typeof Qb) {
+        const rb = Qb.precision ? Math.abs(Qb.precision) : 1;
+        Qb.width && Qb.height ? (Yb = Qb.height * rb, Vb = Qb.width * rb) : Qb.width && !Qb.height ? (Vb = Qb.width * rb, Yb = Math.round(Vb / bb.getAspectRatio(Lb))) : Qb.height && !Qb.width ? (Yb = Qb.height * rb, Vb = Math.round(Yb * bb.getAspectRatio(Lb))) : (Vb = Math.round(bb.getRenderWidth() * rb), Yb = Math.round(Vb / bb.getAspectRatio(Lb))), Qb.finalWidth && Qb.finalHeight ? (Sb = Qb.finalHeight, Hb = Qb.finalWidth) : Qb.finalWidth && !Qb.finalHeight ? (Hb = Qb.finalWidth, Sb = Math.round(Hb / bb.getAspectRatio(Lb))) : Qb.finalHeight && !Qb.finalWidth ? (Sb = Qb.finalHeight, Hb = Math.round(Sb * bb.getAspectRatio(Lb))) : (Hb = Vb, Sb = Yb)
+      } else isNaN(Qb) || (Yb = Qb, Vb = Qb, Hb = Qb, Sb = Qb);
+      return Vb && (Vb = Math.floor(Vb)), Yb && (Yb = Math.floor(Yb)), Hb && (Hb = Math.floor(Hb)), Sb && (Sb = Math.floor(Sb)), {
+        height: 0 | Yb,
+        width: 0 | Vb,
+        finalWidth: 0 | Hb,
+        finalHeight: 0 | Sb
       }
     }
+    const cb = {
+      CreateScreenshot: Ob,
+      CreateScreenshotAsync: Bb,
+      CreateScreenshotWithResizeAsync: hb,
+      CreateScreenshotUsingRenderTarget: tb,
+      CreateScreenshotUsingRenderTargetAsync: Cb,
+      CreateScreenshotForFrameGraphAsync: qb
+    };
+    let yb = !1;
 
-    function Qc(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        KF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const sF = (0, SF.o)(cF, IF, KF);
-      return FF.renderingGroupId = sF ? SF.d : SF.i, sF
+    function Wb() {
+      if (yb) return;
+      yb = !0;
+      Xb.g.CreateScreenshot = Ob, Xb.g.CreateScreenshotAsync = Bb, Xb.g.CreateScreenshotUsingRenderTarget = tb, Xb.g.CreateScreenshotUsingRenderTargetAsync = Cb
     }
-  },
-  41724: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => oF,
-      g: () => uF,
-      k: () => bF,
-      l: () => iF
-    });
-    var KF = IF(40261),
-      sF = IF(40239),
-      AF = IF(41728);
-
-    function uF(FF, cF, IF, sF, AF) {
-      const uF = function(FF) {
-          return !FF.UG.engine.needPOTTextures
-        }(FF),
-        iF = uF ? AF.mipped : AF.unmipped;
-      return (0, KF.p)(FF.UG.vN(), cF, {
-        width: IF,
-        height: sF,
-        mipmaps: uF,
-        samplingMode: iF,
-        hasAlpha: !0
-      })
-    }
-
-    function iF(FF) {
-      (0, KF.V)(FF, !0, !FF.sampler.noMipmap)
-    }
-
-    function bF(FF) {
-      return {
-        diffuseTexture: FF,
-        useAlphaFromDiffuseTexture: !0,
-        transparencyMode: sF.r.alphaTestAndBlend,
-        alphaCutOff: .05,
-        alphaMode: sF.e.premultiplied,
-        forceDepthWrite: !0
-      }
-    }
-
-    function oF(FF, cF) {
-      FF.diffuseTexture.sampler.noMipmap || (0, sF.v)(FF, AF.f, {
-        lodBias: AF.c[cF]
-      })
-    }
-  },
-  41787: (FF, cF, IF) => {
-    function KF(FF, cF) {
-      return "object" === typeof FF && null !== FF ? Object.assign(FF, {
-        startStep: cF
-      }) : FF
-    }
-
-    function sF(FF) {
-      return "object" === typeof FF && null !== FF && "startStep" in FF ? FF.startStep : null
-    }
-    IF.d(cF, {
-      b: () => sF,
-      c: () => KF
-    })
+    Wb()
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

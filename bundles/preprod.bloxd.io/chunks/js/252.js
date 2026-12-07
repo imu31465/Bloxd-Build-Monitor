@@ -1,595 +1,662 @@
 export const id = 252;
-export const ids = [250, 252];
+export const ids = [252];
 export const modules = {
-  44388: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => QF,
-      g: () => GF
+  39743: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      default: () => QL
     });
-    IF(44392);
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(1393),
-      uF = IF(39237),
-      iF = IF(44372),
-      bF = IF(39262),
-      oF = IF(44394),
-      rF = IF(1490);
+    var Yb = Qb(73);
+    const Vb = "newPlayerDeal",
+      Hb = 36e5,
+      Sb = [4, 12, 20, 20, 30];
+    const rb = 12 * Hb;
 
-    function GF() {
-      const {
-        t: FF
-      } = (0, AF.F)();
-      return (0, rF.jsx)("span", {
-        className: "AchievementUnverifiedBadge",
-        title: FF("achievements:unverifiedHint"),
-        children: FF("achievements:unverified")
-      })
+    function fb(bb) {
+      return bb - rb
     }
 
-    function kF(FF) {
+    function mb(bb, Lb, Qb) {
+      const Yb = fb(Qb);
+      return Lb >= Yb && Lb < Qb && (null === bb.lastShownAt || bb.lastShownAt < Yb)
+    }
+
+    function Ab(bb, Lb) {
+      const {
+        arrival: Qb,
+        now: Yb,
+        endsAt: Vb,
+        playedOnDevice: rb
+      } = Lb;
+      return !(Yb >= Vb || !rb) && (!(!mb(bb, Yb, Vb) && 0 !== bb.shownCount && null !== bb.lastShownAt) || "open" === Qb && Yb - bb.lastShownAt >= (fb = bb.shownCount, Sb[Math.min(Math.max(fb, 1), Sb.length) - 1] * Hb));
+      var fb
+    }
+    var Fb = Qb(430),
+      wb = Qb(1852),
+      Xb = Qb(23),
+      Gb = Qb(2508),
+      Tb = Qb(4229),
+      kb = Qb(4237),
+      ib = Qb(2445),
+      ab = Qb(1484),
+      lb = Qb(1403);
+    var Nb = Qb(1694),
+      sb = Qb(40),
+      xb = Qb(1066),
+      zb = Qb(4033),
+      Pb = Qb(1702),
+      gb = Qb(4037),
+      Jb = Qb(2823),
+      eb = Qb(1400),
+      Kb = Qb(5833),
+      pb = Qb(4107),
+      Mb = Qb(4111),
+      ob = Qb(1477),
+      jb = Qb(1811),
+      Ib = Qb(4437),
+      Eb = Qb(36911),
+      Ob = Qb(4117),
+      Bb = Qb(36929),
+      hb = Qb(1569);
+
+    function tb(bb) {
       let {
-        snapshot: cF
-      } = FF;
+        shownView: Lb,
+        close: Qb,
+        shownAt: Vb
+      } = bb;
       const {
-        t: IF,
-        selectedLanguage: KF
-      } = (0, AF.F)(), uF = KF.code, iF = (0, oF.h)(cF);
-      return (0, rF.jsxs)("div", {
-        className: "AchievementCreatorGames",
-        children: [(0, rF.jsx)("p", {
-          className: "AchievementCreatorGamesNotice",
-          children: 0 === iF.length ? IF("achievements:creatorGamesEmpty") : IF("achievements:creatorGamesNotice")
-        }), iF.map((FF => (0, rF.jsxs)("section", {
-          className: sF()("AchievementCreatorGame", {
-            Current: FF.current
-          }),
-          children: [(0, rF.jsxs)("div", {
-            className: "AchievementCreatorGameHeading",
-            children: [(0, rF.jsx)("span", {
-              className: "AchievementCreatorGameName",
-              children: FF.name
-            }), (0, rF.jsx)(GF, {}), (0, rF.jsx)("span", {
-              className: "AchievementCreatorGameCount",
-              children: null === FF.total ? IF("achievements:creatorUnlockedCount", {
-                count: FF.unlocked.toLocaleString(uF)
-              }) : IF("achievements:unlockedCount", {
-                unlocked: FF.unlocked.toLocaleString(uF),
-                total: FF.total.toLocaleString(uF)
-              })
-            })]
-          }), FF.achievements.map((FF => (0, rF.jsx)(YF, {
-            view: FF
-          }, FF.key)))]
-        }, FF.scope)))]
-      })
-    }
-
-    function QF(FF) {
-      let {
-        snapshot: cF
-      } = FF;
-      const {
-        t: IF
-      } = (0, AF.F)();
-      return 0 === (0, oF.h)(cF).length ? null : (0, rF.jsxs)("section", {
-        className: "AchievementCreatorGamesSection",
-        children: [(0, rF.jsx)("h3", {
-          className: "AchievementCreatorGamesSectionTitle",
-          children: IF("achievements:creatorGames")
-        }), (0, rF.jsx)(kF, {
-          snapshot: cF
-        })]
-      })
-    }
-
-    function YF(FF) {
-      let {
-        view: cF
-      } = FF;
-      const {
-        t: IF,
-        selectedLanguage: KF
-      } = (0, AF.F)(), oF = null === cF.unlockedAt;
-      return (0, rF.jsxs)("div", {
-        className: sF()("AchievementRow", {
-          Locked: oF
-        }),
-        children: [(0, rF.jsx)(uF.d, {
-          className: "AchievementRowIcon",
-          scope: cF.scope,
-          id: cF.id,
-          locked: oF
-        }), (0, rF.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, rF.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: cF.title
-          }), (0, rF.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: cF.description
-          }), (0, rF.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [cF.progress && (0, rF.jsx)(iF.b, {
-              value: cF.progress.value,
-              target: cF.progress.target
-            }), null !== cF.unlockedAt && (0, rF.jsx)("span", {
-              children: IF("achievements:unlockedOn", {
-                date: (0, bF.c)(KF.code, cF.unlockedAt)
-              })
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  55912: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => yF
-    });
-    var KF = IF(83),
-      sF = IF(440),
-      AF = IF(26),
-      uF = IF(44299),
-      iF = IF(2196),
-      bF = IF(44303);
-
-    function oF(FF) {
-      switch (FF.kind) {
-        case "unlock":
-          return [FF.event.key];
-        case "moreUnlocks":
-          return FF.events.map((FF => FF.key));
-        case "backfill":
-          return FF.backfill.keys;
-        case "claimed":
-          return FF.claimed.keys
-      }
-    }
-
-    function rF(FF, cF) {
-      return "moreUnlocks" === FF.kind && "moreUnlocks" === cF.kind ? {
-        kind: "moreUnlocks",
-        events: [...FF.events, ...cF.events]
-      } : "claimed" === FF.kind && "claimed" === cF.kind ? {
-        kind: "claimed",
-        claimed: (0, bF.d)(FF.claimed, cF.claimed)
-      } : null
-    }
-    var GF = IF(2204),
-      kF = (IF(39227), IF(1294)),
-      QF = IF.n(kF),
-      YF = IF(147),
-      zF = IF(39251),
-      BF = IF(39247),
-      JF = IF(39241),
-      SF = IF(1393),
-      VF = IF(2654),
-      tF = IF(5468),
-      RF = IF(44323),
-      pF = IF(44412),
-      fF = IF(44388),
-      MF = IF(39237),
-      eF = IF(44353),
-      DF = IF(39262),
-      LF = IF(44394),
-      CF = IF(1490);
-
-    function xF(FF, cF) {
-      var IF;
-      const KF = null !== (IF = (0, YF.d)(cF.companions, FF)) && void 0 !== IF ? IF : null,
-        sF = (0, LF.d)(cF, FF);
-      if (sF) {
-        const {
-          scope: cF,
-          id: IF,
-          title: AF,
-          description: uF,
-          gameName: iF
-        } = sF;
-        return {
-          key: FF,
-          scope: cF,
-          id: IF,
-          title: AF,
-          description: uF,
-          difficulty: "easy",
-          claimXp: 0,
-          reward: null,
-          creatorGameName: iF,
-          companion: KF
-        }
-      }
-      const AF = (0, zF.l)(FF),
-        uF = BF.e.getDefinition(FF);
-      return AF && uF ? {
-        key: FF,
-        scope: AF.scope,
-        id: AF.name,
-        title: uF.title,
-        description: uF.description,
-        difficulty: (0, JF.K)(uF),
-        claimXp: (0, JF.Z)(uF),
-        reward: BF.e.getReward(FF),
-        creatorGameName: null,
-        companion: KF
-      } : (console.warn(`No achievement ${FF} to announce`), null)
-    }
-
-    function aF(FF) {
-      return FF.reduce(((FF, cF) => JF.e.indexOf(cF.difficulty) > JF.e.indexOf(FF.difficulty) ? cF : FF))
-    }
-
-    function qF(FF) {
-      return FF.filter((FF => null !== FF && "" !== FF)).join(" \xb7 ")
-    }
-
-    function PF(FF, cF, IF, KF, sF, AF) {
-      const uF = KF.length.toLocaleString(cF);
-      if ("claimed" === IF.kind) {
-        const sF = qF((0, DF.F)(FF, cF, IF.claimed.xp, IF.claimed.rewards)),
-          AF = "" === sF ? null : sF;
-        return 1 === KF.length ? {
-          name: KF[0].title,
-          happened: FF("achievements:toastClaimedOne"),
-          gains: AF,
-          description: null
-        } : {
-          name: FF("achievements:toastClaimedMany", {
-            count: uF
-          }),
-          happened: null,
-          gains: AF,
-          description: null
-        }
-      }
-      const iF = function(FF, cF, IF, KF) {
-          const sF = IF.filter((FF => KF.unclaimed.includes(FF.key)));
-          let AF = 0;
-          for (const bF of sF) AF += bF.claimXp;
-          const uF = FF => KF.rewardScopes.includes(FF.scope),
-            [iF] = sF;
-          if (1 === sF.length && iF.reward && !uF(iF)) return (0, DF.G)(FF, cF, AF, [iF.reward], iF.scope);
-          const oF = (0, bF.g)(sF.map((FF => uF(FF) ? FF.reward : null)));
-          return (0, DF.G)(FF, cF, AF, oF, null)
-        }(FF, cF, KF, sF),
-        oF = AF && null !== iF ? FF("achievements:toastToClaim", {
-          what: iF
-        }) : iF;
-      if ("backfill" === IF.kind) return {
-        name: (0, DF.D)(FF, cF, IF.backfill.scope, IF.backfill.keys),
-        happened: null,
-        gains: oF,
-        description: null
+        t: Hb
+      } = (0, ob.F)(), Sb = (0, pb.O)(), {
+        purchaseUnderWay: rb,
+        notice: fb,
+        needsLogin: mb,
+        buyPack: Ab
+      } = (0, Bb.g)("popup", (() => {
+        Qb(!1)
+      })), Fb = null === Sb;
+      (0, Yb.useEffect)((() => {
+        Fb && Qb(!1)
+      }), [Fb, Qb]);
+      const wb = null !== Sb && void 0 !== Sb ? Sb : Lb;
+      (0, Yb.useLayoutEffect)((() => {
+        Vb.current = performance.now()
+      }), [Vb]);
+      const Xb = bb => {
+        (0, Ob.h)(Vb.current, performance.now()) || bb()
       };
-      if ("unlock" === IF.kind || 1 === KF.length) {
-        const [cF] = KF;
-        if (null !== cF.creatorGameName) return {
-          name: cF.title,
-          happened: (0, CF.jsxs)(CF.Fragment, {
-            children: [(0, CF.jsx)(fF.g, {}), qF([FF("achievements:toastCreator"), cF.creatorGameName])]
-          }),
-          gains: null,
-          description: cF.description
-        };
-        const IF = null === cF.companion ? FF("achievements:toastUnlocked") : FF("achievements:toastUnlockedWith", {
-          name: cF.companion
-        });
-        return {
-          name: cF.title,
-          happened: (0, CF.jsxs)(CF.Fragment, {
-            children: [(0, CF.jsx)(eF.d, {
-              difficulty: cF.difficulty,
-              labelShown: !1
-            }), IF]
-          }),
-          gains: oF,
-          description: `${(0,DF.t)(FF,cF.scope)} \xb7 ${cF.description}`
-        }
-      }
-      return {
-        name: FF("achievements:toastMoreUnlocked", {
-          count: uF
-        }),
-        happened: null,
-        gains: oF,
-        description: null
-      }
-    }
-
-    function TF(FF, cF) {
-      return "claimed" !== FF.kind && oF(FF).some((FF => cF.claimable.includes(FF)))
-    }
-
-    function dF(FF) {
-      const cF = function(FF, cF) {
-        const IF = oF(FF).flatMap((FF => {
-          var IF;
-          return cF.claimable.includes(FF) && null !== (IF = xF(FF, cF)) && void 0 !== IF ? IF : []
-        }));
-        return IF.length > 0 ? aF(IF).key : null
-      }(FF, uF.achievementClientState.getSnapshot());
-      null !== cF && (0, pF.i)(cF), AF.c.set({
-        openEverythingMenuName: sF.B
+      return (0, hb.jsxs)("div", {
+        className: "NewPlayerDealPopup",
+        children: [(0, hb.jsx)("div", {
+          className: "NewPlayerDealPopupTitle",
+          children: Hb("newPlayerDeal:title")
+        }), (0, hb.jsx)("div", {
+          className: "NewPlayerDealPopupSub",
+          children: Hb("newPlayerDeal:samePrice")
+        }), (0, hb.jsx)(Eb.d, {
+          className: "NewPlayerDealClockBig",
+          endsAt: wb.endsAt,
+          children: (0, hb.jsx)("span", {
+            className: "NewPlayerDealClockLimit",
+            children: Hb("newPlayerDeal:limit")
+          })
+        }), (0, hb.jsx)(Eb.f, {
+          view: wb,
+          needsLogin: mb,
+          busy: rb,
+          highlight: null,
+          lit: !0,
+          limitBelow: !1,
+          onBuy: bb => {
+            Xb((() => {
+              Ab(wb, bb)
+            }))
+          }
+        }), (0, hb.jsx)(Ib.e, {
+          notice: fb,
+          className: "SmallTextBold NewPlayerDealNotice"
+        }), (0, hb.jsx)(jb.f, {
+          className: "NewPlayerDealNoThanks",
+          padDestructive: !0,
+          onClick: () => {
+            Xb((() => {
+              Qb(!0)
+            }))
+          },
+          children: Hb("newPlayerDeal:noThanks")
+        })]
       })
-    }(0, GF.f)({
-      View: function(FF) {
-        let {
-          toastKey: cF,
-          card: IF,
-          showKeys: sF,
-          hide: AF
-        } = FF;
-        const {
-          t: uF,
-          selectedLanguage: bF
-        } = (0, SF.F)(), rF = (0, RF.g)(), GF = TF(IF, rF);
-        (0, KF.useEffect)((() => {
-          sF && GF && iF.j.noteActionShown(cF, tF.A)
-        }), [cF, IF, sF, GF]);
-        const kF = oF(IF).flatMap((FF => {
-          var cF;
-          return null !== (cF = xF(FF, rF)) && void 0 !== cF ? cF : []
-        }));
-        if (0 === kF.length) return null;
-        const YF = aF(kF),
-          {
-            name: zF,
-            happened: BF,
-            gains: JF,
-            description: pF
-          } = PF(uF, bF.code, IF, kF, rF, GF);
-        return (0, CF.jsxs)("div", {
-          className: QF()("NotificationToast NotificationToastNamed AchievementNotificationToast", (0, eF.g)(YF.difficulty)),
-          children: [(0, CF.jsx)("div", {
-            className: "NotificationToastIcon",
-            children: (0, CF.jsx)(MF.d, {
-              className: "AchievementNotificationToastIcon",
-              scope: YF.scope,
-              id: YF.id,
-              locked: !1
-            })
-          }), (0, CF.jsxs)("div", {
-            className: "NotificationToastText",
-            title: null !== pF && void 0 !== pF ? pF : void 0,
-            children: [(0, CF.jsx)("div", {
-              className: "NotificationToastName",
-              children: zF
-            }), [BF, JF].map(((FF, cF) => FF && (0, CF.jsx)("div", {
-              className: "NotificationToastStatus",
-              children: (0, CF.jsx)("span", {
-                children: FF
-              })
-            }, cF)))]
-          }), (0, CF.jsx)(VF.d, {
-            action: GF ? {
-              label: uF("achievements:toastShow"),
-              answersToY: !0,
-              analyticsClick: {
-                id: "achievements.toast_show",
-                value: "click"
-              },
-              onClick: () => {
-                dF(IF), AF()
-              }
-            } : null,
-            showKeys: sF,
-            hide: AF
-          })]
-        })
-      },
-      isClaimable: FF => TF(FF, uF.achievementClientState.getSnapshot()),
-      show: dF
-    });
-    const XF = new class {
-      constructor(FF) {
-        this.options = FF, this.pending = [], this.flushTimeout = null, this.waiting = [], this.isHeld = !1, this.isFeedScheduled = !1
-      }
-      attach(FF) {
-        const cF = [FF.onUnlock((FF => {
-          this.push(FF)
-        })), FF.onBackfill((FF => {
-          this.pushBackfill(FF)
-        })), FF.onClaimed((FF => {
-          this.pushClaimed(FF)
-        })), FF.subscribe((() => {
-          !0 === FF.getSnapshot().hidden && this.clear()
-        })), iF.j.addListener((() => {
-          this.scheduleFeed()
-        }))];
-        return () => {
-          for (const FF of cF) FF();
-          this.clear()
-        }
-      }
-      setHeld(FF) {
-        this.isHeld = FF, this.feed()
-      }
-      achievementsMenuOpened() {
-        this.pending = [], this.waiting = this.waiting.filter((FF => "claimed" === FF.kind)), iF.j.hideAchievements((FF => "claimed" !== FF.kind))
-      }
-      push(FF) {
-        this.pending.push(FF), this.flushTimeout ??= setTimeout((() => {
-          this.flushTimeout = null, this.flush()
-        }), 250)
-      }
-      pushBackfill(FF) {
-        !this.options.isAchievementsMenuOpen() && FF.keys.some(this.options.isAnnounceable) && this.enqueue({
-          kind: "backfill",
-          backfill: FF
-        })
-      }
-      pushClaimed(FF) {
-        FF.keys.some(this.options.isAnnounceable) && this.enqueue({
-          kind: "claimed",
-          claimed: FF
-        })
-      }
-      clear() {
-        null !== this.flushTimeout && (clearTimeout(this.flushTimeout), this.flushTimeout = null), this.pending = [], this.waiting = [], iF.j.hideAchievements((() => !0))
-      }
-      flush() {
-        const FF = this.pending.filter((FF => this.options.isAnnounceable(FF.key)));
-        if (this.pending = [], !this.options.isAchievementsMenuOpen())
-          for (const cF of FF) {
-            const FF = this.getCards(),
-              IF = FF.filter((FF => "unlock" === FF.kind)).length < 3 && !FF.some((FF => "moreUnlocks" === FF.kind));
-            this.enqueue(IF ? {
-              kind: "unlock",
-              event: cF
-            } : {
-              kind: "moreUnlocks",
-              events: [cF]
-            })
-          }
-      }
-      getCards() {
-        return [...this.getShownCards(), ...this.waiting]
-      }
-      getShownCards() {
-        return iF.j.getToasts().flatMap((FF => "achievement" === FF.kind ? [FF.card] : []))
-      }
-      enqueue(FF) {
-        for (const [cF, IF] of this.waiting.entries()) {
-          const KF = rF(IF, FF);
-          if (KF) return void(this.waiting[cF] = KF)
-        }
-        this.waiting.push(FF), this.feed()
-      }
-      scheduleFeed() {
-        this.isFeedScheduled || (this.isFeedScheduled = !0, queueMicrotask((() => {
-          this.isFeedScheduled = !1, this.feed()
-        })))
-      }
-      feed() {
-        if (!this.isHeld && (this.waiting = this.waiting.filter((FF => !iF.j.joinAchievement((cF => rF(cF, FF))))), !this.options.isAchievementsMenuOpen()))
-          for (; this.waiting.length > 0 && iF.j.hasRoomForAchievement() && this.getShownCards().length < this.options.getShownLimit();) {
-            const [FF, ...cF] = this.waiting;
-            this.waiting = cF, iF.j.showAchievement("moreUnlocks" === FF.kind && 1 === FF.events.length ? {
-              kind: "unlock",
-              event: FF.events[0]
-            } : FF)
-          }
-      }
-    }({
-      isAchievementsMenuOpen: () => AF.c.get("openEverythingMenuName") === sF.B,
-      isAnnounceable: FF => null !== xF(FF, uF.achievementClientState.getSnapshot()),
-      getShownLimit: () => AF.c.get("isTouchScreen") ? 2 : 3
-    });
-
-    function yF() {
-      const {
-        openEverythingMenuName: FF,
-        loadingOverlayVisible: cF
-      } = (0, AF.n)(["openEverythingMenuName", "loadingOverlayVisible"]), IF = FF === sF.B;
-      return (0, KF.useEffect)((() => {
-        XF.setHeld(cF || IF)
-      }), [cF, IF]), (0, KF.useEffect)((() => XF.attach(uF.achievementClientState)), []), (0, KF.useEffect)((() => {
-        IF && XF.achievementsMenuOpened()
-      }), [IF]), null
-    }
-  },
-  44412: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => iF,
-      e: () => uF,
-      i: () => AF
-    });
-    const KF = 5e3;
-    let sF = null;
-
-    function AF(FF) {
-      sF = {
-        key: FF,
-        atMs: performance.now()
-      }
     }
 
-    function uF() {
-      return sF && performance.now() - sF.atMs < KF ? sF.key : null
+    function Cb(bb) {
+      let {
+        arm: Lb,
+        children: Qb
+      } = bb;
+      return (0, Yb.useEffect)((() => {
+        (0, pb.F)(!0)
+      }), []), (0, pb.R)(Lb, "popup"), Qb
     }
 
-    function iF() {
-      sF = null
+    function qb(bb) {
+      let Lb = null;
+      const Qb = {
+        current: 1 / 0
+      };
+      let Yb = () => {};
+      Nb.NotificationProvider.showCustomPopup({
+        body: Vb => (Yb = Vb, (0, hb.jsx)(Cb, {
+          arm: bb.arm,
+          children: (0, hb.jsx)(tb, {
+            shownView: bb,
+            close: bb => {
+              Lb ??= bb, Vb()
+            },
+            shownAt: Qb
+          })
+        })),
+        middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
+        middleScreenPopupClassName: "NewPlayerDealPopupPanel",
+        dismiss: () => {
+          (0, Ob.h)(Qb.current, performance.now()) || Yb()
+        },
+        unlockPointerKey: "NewPlayerDealPopup"
+      }).getResult().then((Qb => {
+        (0, pb.F)(!1), !1 !== Lb && "notificationTornDown" !== Qb && (0, pb.A)("new_player_deal.close", (0, Ob.d)(bb.arm, "popup"))
+      }))
     }
-  },
-  44394: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      h: () => AF
-    });
-    var KF = IF(39251);
+    const ub = 2500,
+      cb = 6e4;
+    const yb = 500,
+      Wb = 6e4;
 
-    function sF(FF, cF) {
-      let IF = 0;
-      for (const AF in FF.unlocks) {
-        var sF;
-        (null === (sF = (0, KF.l)(AF)) || void 0 === sF ? void 0 : sF.scope) === cF && IF++
-      }
-      return IF
+    function Db(bb) {
+      const Lb = Date.now() + Wb;
+      return new Promise((Qb => {
+        const Yb = () => {
+          bb() ? (0, gb.g)() || Nb.NotificationProvider.hasPopup() || (0, Pb.k)() || (0, pb.t)() || null !== Xb.c.get("openEverythingMenuName") ? Date.now() > Lb ? Qb(!1) : setTimeout(Yb, yb) : Qb(!0) : Qb(!1)
+        };
+        Yb()
+      }))
+    }
+    const Ub = "newPlayerDealPointerDeferred_";
+    let Zb = !1,
+      nb = null;
+
+    function vb(bb, Lb) {
+      var Qb;
+      return (null === (Qb = nb) || void 0 === Qb ? void 0 : Qb.accountId) === Lb && nb.shownCount === bb.shownCount
     }
 
-    function AF(FF) {
-      const {
-        creatorSet: cF
-      } = FF, IF = [];
-      if (cF) {
-        const {
-          scope: AF,
-          name: uF
-        } = cF.game, iF = cF.achievements.map((cF => {
-          const IF = (0, KF.d)(AF, cF.id),
-            sF = Object.hasOwn(FF.unlocks, IF) ? FF.unlocks[IF] : null,
-            uF = Object.hasOwn(FF.counters, IF) ? FF.counters[IF] : 0;
+    function Rb(bb, Lb, Qb) {
+      return !!vb(Lb, Qb) && (nb = null, (0, pb.y)(Qb), qb(bb), !0)
+    }
+    async function db(bb, Lb, Qb, Yb) {
+      if (Zb) return !1;
+      let Vb;
+      Zb = !0;
+      try {
+        Vb = await async function(bb) {
+          const {
+            newPlayerDeal: Lb,
+            counted: Qb
+          } = await (0, lb.postJsonWithMetricsCookiesAndJsonResponse)(`${ab.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: bb
+          }, {
+            retries: 1
+          });
           return {
-            key: IF,
-            scope: AF,
-            id: cF.id,
-            title: cF.title,
-            description: cF.description,
-            unlockedAt: sF,
-            progress: null === sF && void 0 !== cF.target ? {
-              value: Math.min(uF, cF.target),
-              target: cF.target
-            } : null
+            newPlayerDeal: Lb,
+            counted: !0 === Qb
           }
-        }));
-        IF.push({
-          scope: AF,
-          name: uF,
-          current: !0,
-          unlocked: sF(FF, AF),
-          total: iF.length,
-          achievements: [...iF.filter((FF => null !== FF.unlockedAt)), ...iF.filter((FF => null === FF.unlockedAt))]
-        })
+        }(Lb.shownCount)
+      } catch (Hb) {
+        return console.error("New player deal: counting a showing of its popup failed", Hb), !1
+      } finally {
+        Zb = !1
       }
-      for (const KF of FF.creatorGames) KF.scope !== (null === cF || void 0 === cF ? void 0 : cF.game.scope) && IF.push({
-        scope: KF.scope,
-        name: KF.name,
-        current: !1,
-        unlocked: sF(FF, KF.scope),
-        total: null,
-        achievements: []
-      });
-      return IF
+      return (0, pb.H)(Qb, Vb.newPlayerDeal), Vb.counted && null !== Vb.newPlayerDeal && (nb = {
+        accountId: Yb,
+        shownCount: Vb.newPlayerDeal.shownCount
+      }, "landingPage" === Xb.c.get("gameState") && Rb(bb, Vb.newPlayerDeal, Yb)), !0
+    }
+    let bL = null;
+
+    function LL(bb, Lb, Qb, Vb, Hb) {
+      var Sb;
+      const {
+        gameState: rb
+      } = (0, Xb.m)(["gameState"]), wb = "landingPage" === rb, {
+        pointing: Gb
+      } = (0, zb.h)(), Tb = (0, Yb.useRef)(Gb);
+      Tb.current = Gb;
+      const kb = (0, Yb.useRef)(bb);
+      kb.current = bb;
+      const ab = (0, Yb.useRef)(Lb);
+      ab.current = Lb;
+      const lb = (0, Yb.useRef)(Qb);
+      lb.current = Qb;
+      const [Nb, Pb] = (0, Yb.useState)(null), gb = (0, Yb.useRef)(0), Jb = (0, Yb.useRef)(0), eb = (0, Yb.useRef)(!1), Kb = (0, Yb.useCallback)((bb => {
+        "open" === function(bb) {
+          const Lb = bb ? (0, xb.getVisitSessionId)() : (0, xb.peekVisitSessionId)(),
+            Qb = null !== Lb && Lb === bL ? "return" : "open";
+          return bL = Lb, Qb
+        }(bb) && (eb.current = !0), gb.current++, Pb({
+          seq: gb.current,
+          kind: eb.current ? "open" : "return"
+        })
+      }), []);
+      (0, Yb.useEffect)((() => {
+        if (!wb) return void Pb(null);
+        Kb(!0);
+        const bb = () => {
+          "visible" === document.visibilityState && Kb(!0)
+        };
+        return document.addEventListener("visibilitychange", bb), () => {
+          document.removeEventListener("visibilitychange", bb)
+        }
+      }), [wb, Kb]);
+      const pb = null !== (Sb = null === bb || void 0 === bb ? void 0 : bb.endsAt) && void 0 !== Sb ? Sb : null;
+      (0, Yb.useEffect)((() => {
+        if (!wb || null === pb) return;
+        const bb = fb(pb) - Date.now();
+        if (bb <= 0 || bb > ib.d) return;
+        const Lb = setTimeout((() => {
+          Kb(!1)
+        }), bb);
+        return () => {
+          clearTimeout(Lb)
+        }
+      }), [wb, pb, Kb]);
+      const Mb = null !== bb && null !== Vb && null === Hb;
+      (0, Yb.useEffect)((() => {
+        if (null === Nb || !Mb || Jb.current >= Nb.seq) return;
+        const bb = () => gb.current === Nb.seq && "landingPage" === Xb.c.get("gameState"),
+          Lb = setTimeout((() => {
+            const Lb = kb.current,
+              Qb = ab.current;
+            if (null === Lb || null === Qb || !bb()) return;
+            Jb.current = Nb.seq;
+            const Yb = Date.now(),
+              Hb = vb(Qb, Vb);
+            if (!(Hb || Ab(Qb, {
+                arrival: Nb.kind,
+                now: Yb,
+                endsAt: Lb.endsAt,
+                playedOnDevice: sb.j.getItem(Fb.Ob) > 0
+              }))) return void(eb.current = !1);
+            const Sb = mb(Qb, Yb, Lb.endsAt);
+            Db(bb).then((async bb => {
+              const Lb = kb.current;
+              bb && null !== Lb && ab.current === Qb && (!Tb.current || Sb || function(bb, Lb) {
+                return sb.j.getItem(Ub + bb) === Lb
+              }(Vb, Qb.shownCount) ? Hb ? Rb(Lb, Qb, Vb) && (eb.current = !1) : await db(Lb, Qb, lb.current, Vb) && (eb.current = !1) : function(bb, Lb) {
+                sb.j.setItem(Ub + bb, Lb)
+              }(Vb, Qb.shownCount))
+            }))
+          }), ub);
+        return () => {
+          clearTimeout(Lb)
+        }
+      }), [Nb, Mb, Vb])
     }
 
-    function uF(FF, cF) {
-      const IF = (0, KF.l)(cF);
-      if (!IF || !(0, KF.h)(IF.scope)) return null;
-      const [sF] = AF(FF), uF = null !== sF && void 0 !== sF && sF.current && sF.scope === IF.scope ? sF.achievements.find((FF => FF.key === cF)) : void 0;
-      return uF ? {
-        ...uF,
-        gameName: sF.name
-      } : null
+    function QL() {
+      const {
+        userContext: bb
+      } = (0, eb.e)(), Lb = (0, Gb.usePurchasesAllowed)(), [Qb, Hb] = (0, Yb.useState)(Mb.k);
+      (0, Yb.useEffect)((() => (Hb((0, Mb.k)()), (0, Mb.l)(Hb))), []);
+      const Sb = (0, pb.d)(bb);
+      ! function(bb, Lb, Qb) {
+        const [Hb, Sb] = (0, Yb.useState)(0);
+        (0, Yb.useEffect)((() => {
+          if (!Lb || null === bb) return;
+          if (null !== Qb) return void(0, pb.B)(bb, (0, Mb.f)());
+          if (null !== (0, pb.j)(bb)) return;
+          let Yb, Hb = !1;
+          return (0, kb.getBillingClient)().getOfferings(Vb).then((Lb => {
+            let {
+              offering: Qb
+            } = Lb;
+            (0, pb.B)(bb, null === Qb ? [] : Qb.packages.filter(Tb.isPricedPackage))
+          }), (bb => {
+            console.error("New player deal: loading its prices failed", bb), Hb || (Yb = setTimeout((() => {
+              Sb((bb => bb + 1))
+            }), cb))
+          })), () => {
+            Hb = !0, clearTimeout(Yb)
+          }
+        }), [bb, Lb, Qb, Hb])
+      }(Sb, null !== (0, pb.m)(bb) && (Lb || null !== Qb), Qb);
+      const rb = (0, pb.O)();
+      return LL(rb, (0, pb.m)(bb), bb, Sb, Qb),
+        function() {
+          const {
+            userContext: bb
+          } = (0, eb.e)(), {
+            gameState: Lb
+          } = (0, Xb.m)(["gameState"]);
+          (0, Yb.useEffect)((() => {
+            if ("landingPage" !== Lb || !bb.isLoggedIn()) return;
+            const Qb = (0, pb.g)(bb),
+              Yb = (0, Jb.D)((bb => Qb.includes(bb.item)));
+            null !== Yb && ((0, wb.reportAnalyticsClick)({
+              id: "store.login_resume",
+              value: Yb.item
+            }), (0, Jb.n)({
+              mode: "self",
+              source: "loginResume",
+              highlight: Yb.item
+            }))
+          }), [bb, Lb])
+        }(),
+        function(bb, Lb, Qb) {
+          const Vb = (0, Yb.useRef)(null);
+          (0, Yb.useEffect)((() => {
+            if (null === Qb || null === bb || null === Lb || Vb.current === Qb) return;
+            Vb.current = Qb;
+            const Yb = bb.packs[0].pack;
+            switch (Qb.show) {
+              case "popup":
+                (0, pb.y)(Lb), qb(bb);
+                break;
+              case "store":
+                (0, Jb.n)({
+                  mode: "self",
+                  source: "newPlayerDeal"
+                });
+                break;
+              case "resume":
+                (0, Jb.n)({
+                  mode: "self",
+                  source: "loginResume",
+                  highlight: Yb.packageId
+                });
+                break;
+              case "bought":
+                (0, Jb.n)({
+                  mode: "self",
+                  source: "newPlayerDeal"
+                }), (0, pb.w)(Lb), (0, Bb.c)(Yb.gems);
+                break;
+              case "gift":
+                (0, Jb.n)({
+                  mode: "gift",
+                  source: "newPlayerDeal",
+                  giftRecipientName: "Friend"
+                });
+                break;
+              case "notNew":
+                (0, Kb.h)()
+            }
+          }), [Qb, bb, Lb])
+        }(rb, Sb, Qb), null
     }
   },
-  36578: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => KF
+  36911: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Gb,
+      f: () => kb
     });
-    const KF = 10
-  }
+    Qb(36920);
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(1477),
+      rb = Qb(1811),
+      fb = Qb(4123),
+      mb = Qb(1729),
+      Ab = Qb(3785),
+      Fb = Qb(4427),
+      wb = Qb(2828),
+      Xb = Qb(1569);
+
+    function Gb(bb) {
+      let {
+        endsAt: Lb,
+        className: Qb,
+        children: Yb
+      } = bb;
+      return (0, Xb.jsxs)("span", {
+        className: Hb()("NewPlayerDealClock", Qb),
+        children: [(0, Xb.jsx)(mb.b, {
+          name: "hourglass"
+        }), (0, Xb.jsx)(fb.e, {
+          toTime: Lb
+        }), Yb]
+      })
+    }
+
+    function Tb(bb) {
+      let {
+        offered: Lb,
+        needsLogin: Qb,
+        busy: Yb,
+        highlight: Vb,
+        lit: fb,
+        onBuy: mb
+      } = bb;
+      const {
+        t: Gb
+      } = (0, Sb.F)(), {
+        pack: Tb
+      } = Lb, kb = (0, Fb.f)(Lb.package);
+      return (0, Xb.jsxs)("div", {
+        className: Hb()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: Vb
+        }),
+        children: [(0, Xb.jsxs)("div", {
+          className: "NewPlayerDealPackArt",
+          children: [fb && (0, Xb.jsxs)("span", {
+            className: "NewPlayerDealPackLight",
+            "aria-hidden": !0,
+            children: [(0, Xb.jsx)("span", {
+              className: "NewPlayerDealPackRays"
+            }), (0, Xb.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            }), (0, Xb.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            }), (0, Xb.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            })]
+          }), (0, Xb.jsx)("img", {
+            src: wb.e[Lb.tier],
+            alt: "",
+            draggable: !1
+          }), (0, Xb.jsx)("span", {
+            className: "NewPlayerDealTag",
+            children: Gb("newPlayerDeal:tag")
+          })]
+        }), (0, Xb.jsxs)("div", {
+          className: "NewPlayerDealPackText",
+          children: [(0, Xb.jsx)(Ab.d, {
+            className: "NewPlayerDealPackAmount",
+            amount: Tb.gems
+          }), (0, Xb.jsx)("span", {
+            className: "NewPlayerDealSplit",
+            children: Gb("newPlayerDeal:split", {
+              usual: Tb.usualGems.toLocaleString(),
+              bonus: (Tb.gems - Tb.usualGems).toLocaleString()
+            })
+          })]
+        }), (0, Xb.jsx)(rb.m, {
+          className: "NewPlayerDealBuy",
+          loading: Yb,
+          onClick: mb,
+          ariaLabel: Gb("newPlayerDeal:buyLabel", {
+            amount: Tb.gems.toLocaleString(),
+            price: kb
+          }),
+          children: Gb(Qb ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: kb
+          })
+        })]
+      })
+    }
+
+    function kb(bb) {
+      let {
+        view: Lb,
+        needsLogin: Qb,
+        busy: Vb,
+        highlight: rb,
+        lit: fb = !1,
+        limitBelow: mb = !0,
+        onBuy: Ab
+      } = bb;
+      const {
+        t: Fb
+      } = (0, Sb.F)();
+      return (0, Xb.jsxs)("div", {
+        className: Hb()("NewPlayerDealPacks", Lb.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [Lb.packs.map(((bb, Lb) => (0, Xb.jsxs)(Yb.Fragment, {
+          children: [Lb > 0 && (0, Xb.jsx)("div", {
+            className: "NewPlayerDealDivider",
+            "aria-hidden": !0,
+            children: (0, Xb.jsx)("i", {})
+          }), (0, Xb.jsx)(Tb, {
+            offered: bb,
+            needsLogin: Qb,
+            busy: Vb,
+            highlight: rb === bb.pack.packageId,
+            lit: fb,
+            onBuy: () => {
+              Ab(bb)
+            }
+          })]
+        }, bb.pack.packageId))), mb && (0, Xb.jsx)("div", {
+          className: "NewPlayerDealUnder",
+          children: (0, Xb.jsx)("span", {
+            className: "NewPlayerDealLimit",
+            children: Fb("newPlayerDeal:limit")
+          })
+        })]
+      })
+    }
+  },
+  36929: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => xb,
+      g: () => Pb
+    });
+    Qb(36920);
+    var Yb = Qb(4216),
+      Vb = Qb(1852),
+      Hb = Qb(4208),
+      Sb = Qb(4255),
+      rb = Qb(4280),
+      fb = Qb(4237),
+      mb = Qb(1477),
+      Ab = Qb(1694),
+      Fb = Qb(1400),
+      wb = Qb(1811),
+      Xb = Qb(1729),
+      Gb = Qb(3785),
+      Tb = Qb(4155),
+      kb = Qb(4107),
+      ib = Qb(4111),
+      ab = Qb(4117),
+      lb = Qb(1569);
+    const Nb = new rb.e(fb.getBillingClient, fb.addPurchaseRecordListener);
+
+    function sb(bb, Lb) {
+      null !== bb && (0, kb.p)(bb) || ((0, Vb.reportAnalyticsClick)({
+        id: "store.purchase_done",
+        value: `self:${Lb.pack.packageId}`
+      }), null !== bb && (0, kb.w)(bb), xb(Lb.pack.gems))
+    }
+
+    function xb(bb) {
+      Ab.NotificationProvider.showCustomPopup({
+        body: Lb => (0, lb.jsx)(zb, {
+          gems: bb,
+          close: Lb
+        }),
+        middleScreenPopupClassName: "NewPlayerDealAddedPopup",
+        disableExitButton: !0
+      })
+    }
+
+    function zb(bb) {
+      let {
+        gems: Lb,
+        close: Qb
+      } = bb;
+      const {
+        t: Yb
+      } = (0, mb.F)();
+      return (0, lb.jsxs)("div", {
+        className: "NewPlayerDealAdded",
+        children: [(0, lb.jsxs)("div", {
+          className: "NewPlayerDealAddedHead",
+          children: [(0, lb.jsx)(Xb.b, {
+            name: "circle-check"
+          }), (0, lb.jsx)(Gb.d, {
+            amount: Lb
+          }), (0, lb.jsx)("span", {
+            children: Yb("newPlayerDeal:added")
+          })]
+        }), (0, lb.jsx)(wb.m, {
+          className: "NewPlayerDealAddedOk",
+          onClick: Qb,
+          children: Yb("general:ok")
+        })]
+      })
+    }
+
+    function Pb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+      const {
+        userContext: Qb
+      } = (0, Fb.e)(), Vb = (bb, Qb) => {
+        Lb(), (0, Hb.b)(bb, Qb, {
+          newPlayerDeal: !0
+        })
+      }, {
+        purchaseUnderWay: rb,
+        notice: mb,
+        buy: Ab
+      } = (0, Sb.b)(Vb), wb = (0, fb.usePageBillingEligible)(Qb), Xb = (0, ib.k)(), Gb = null === Xb ? !wb : Xb.guest && !Qb.isLoggedIn();
+      return {
+        purchaseUnderWay: rb,
+        notice: mb,
+        needsLogin: Gb,
+        buyPack: function(Lb, Hb) {
+          (0, kb.A)("new_player_deal.buy", (0, ab.d)(Lb.arm, bb, Hb.pack.packageId)), null === Xb ? Ab(function(bb) {
+            return {
+              sku: bb.pack.packageId,
+              tier: bb.tier,
+              amount: bb.pack.gems,
+              bonusPercent: 0,
+              package: bb.package
+            }
+          }(Hb), null, "newPlayerDeal", {
+            followPending: !1
+          }).then((bb => {
+            ! function(bb, Lb, Qb) {
+              const Vb = (0, kb.d)(Lb);
+              switch (bb.kind) {
+                case "completed":
+                  sb(Vb, Qb);
+                  break;
+                case "pending":
+                case "blocked":
+                  Nb.followForPage(bb.intentId, (() => {
+                    Tb.premiumCurrencyWalletStore.refresh(), sb(Vb, Qb)
+                  }));
+                  break;
+                case "unknownPackage":
+                  (0, kb.H)(Lb, null);
+                  break;
+                case "failed":
+                  bb.errorKey === Yb.e.newPlayerDealUnavailable && (0, kb.H)(Lb, null)
+              }
+            }(bb, Qb, Hb)
+          })) : Gb ? Vb(Hb.pack.packageId, null) : sb((0, kb.d)(Qb), Hb)
+        }
+      }
+    }
+  },
+  36920: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

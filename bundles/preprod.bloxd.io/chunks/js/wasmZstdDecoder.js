@@ -1,479 +1,479 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var FF = __webpack_require__.u,
-        cF = __webpack_require__.e,
-        IF = {},
-        KF = {};
-      __webpack_require__.u = function(cF) {
-        return FF(cF) + (IF.hasOwnProperty(cF) ? "?" + IF[cF] : "")
-      }, __webpack_require__.e = function(sF) {
-        return cF(sF).catch((function(cF) {
-          var AF = KF.hasOwnProperty(sF) ? KF[sF] : 4;
-          if (AF < 1) {
-            var uF = FF(sF);
-            if (cF.message = "Loading chunk " + sF + " failed after 4 retries.\n(" + uF + ")", cF.request = uF, IF[sF] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete KF[sF]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === cF.code) {
-              var iF = __webpack_require__.miniCssF(sF);
-              cF.message = cF.message.replace("Loading chunk", "Loading CSS chunk").replace(uF, iF), cF.request = iF, "function" === typeof reportError ? reportError(cF) : console.error(cF);
-              var bF = [];
-              return __webpack_require__.f.j(sF, bF), Promise.all(bF)
+      var bb = __webpack_require__.u,
+        Lb = __webpack_require__.e,
+        Qb = {},
+        Yb = {};
+      __webpack_require__.u = function(Lb) {
+        return bb(Lb) + (Qb.hasOwnProperty(Lb) ? "?" + Qb[Lb] : "")
+      }, __webpack_require__.e = function(Vb) {
+        return Lb(Vb).catch((function(Lb) {
+          var Hb = Yb.hasOwnProperty(Vb) ? Yb[Vb] : 4;
+          if (Hb < 1) {
+            var Sb = bb(Vb);
+            if (Lb.message = "Loading chunk " + Vb + " failed after 4 retries.\n(" + Sb + ")", Lb.request = Sb, Qb[Vb] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Yb[Vb]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Lb.code) {
+              var rb = __webpack_require__.miniCssF(Vb);
+              Lb.message = Lb.message.replace("Loading chunk", "Loading CSS chunk").replace(Sb, rb), Lb.request = rb, "function" === typeof reportError ? reportError(Lb) : console.error(Lb);
+              var fb = [];
+              return __webpack_require__.f.j(Vb, fb), Promise.all(fb)
             }
-            throw cF
+            throw Lb
           }
-          return new Promise((function(FF) {
-            var cF = 4 - AF + 1;
+          return new Promise((function(bb) {
+            var Lb = 4 - Hb + 1;
             setTimeout((function() {
-              var cF = "cache-bust=" + Date.now();
-              IF[sF] = cF, KF[sF] = AF - 1, FF(__webpack_require__.e(sF))
-            }), function(FF) {
-              return 500 * Math.pow(2, FF)
-            }(cF))
+              var Lb = "cache-bust=" + Date.now();
+              Qb[Vb] = Lb, Yb[Vb] = Hb - 1, bb(__webpack_require__.e(Vb))
+            }), function(bb) {
+              return 500 * Math.pow(2, bb)
+            }(Lb))
           }))
         }))
       }
     }
   })();
 
-  function FF(FF) {
-    return FF instanceof Error ? FF.message : String(FF)
+  function bb(bb) {
+    return bb instanceof Error ? bb.message : String(bb)
   }
-  const cF = ArrayBuffer,
-    IF = Uint8Array,
-    KF = Uint16Array,
-    sF = Int16Array,
-    AF = Int32Array,
-    uF = (FF, cF, KF) => {
-      if (IF.prototype.slice) return IF.prototype.slice.call(FF, cF, KF);
-      (null == cF || cF < 0) && (cF = 0), (null == KF || KF > FF.length) && (KF = FF.length);
-      const sF = new IF(KF - cF);
-      return sF.set(FF.subarray(cF, KF)), sF
+  const Lb = ArrayBuffer,
+    Qb = Uint8Array,
+    Yb = Uint16Array,
+    Vb = Int16Array,
+    Hb = Int32Array,
+    Sb = (bb, Lb, Yb) => {
+      if (Qb.prototype.slice) return Qb.prototype.slice.call(bb, Lb, Yb);
+      (null == Lb || Lb < 0) && (Lb = 0), (null == Yb || Yb > bb.length) && (Yb = bb.length);
+      const Vb = new Qb(Yb - Lb);
+      return Vb.set(bb.subarray(Lb, Yb)), Vb
     },
-    iF = (FF, cF, KF, sF) => {
-      if (IF.prototype.fill) return IF.prototype.fill.call(FF, cF, KF, sF);
-      for ((null == KF || KF < 0) && (KF = 0), (null == sF || sF > FF.length) && (sF = FF.length); KF < sF; ++KF) FF[KF] = cF;
-      return FF
+    rb = (bb, Lb, Yb, Vb) => {
+      if (Qb.prototype.fill) return Qb.prototype.fill.call(bb, Lb, Yb, Vb);
+      for ((null == Yb || Yb < 0) && (Yb = 0), (null == Vb || Vb > bb.length) && (Vb = bb.length); Yb < Vb; ++Yb) bb[Yb] = Lb;
+      return bb
     },
-    bF = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    oF = (FF, cF, IF) => {
-      const KF = new Error(cF || bF[FF]);
-      if (KF.code = FF, Error.captureStackTrace && Error.captureStackTrace(KF, oF), !IF) throw KF;
-      return KF
+    fb = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    mb = (bb, Lb, Qb) => {
+      const Yb = new Error(Lb || fb[bb]);
+      if (Yb.code = bb, Error.captureStackTrace && Error.captureStackTrace(Yb, mb), !Qb) throw Yb;
+      return Yb
     },
-    rF = (FF, cF, IF) => {
-      let KF = 0,
-        sF = 0;
-      for (; KF < IF; ++KF) sF |= FF[cF++] << (KF << 3);
-      return sF
+    Ab = (bb, Lb, Qb) => {
+      let Yb = 0,
+        Vb = 0;
+      for (; Yb < Qb; ++Yb) Vb |= bb[Lb++] << (Yb << 3);
+      return Vb
     },
-    GF = (FF, cF) => {
-      const KF = FF[0] | FF[1] << 8 | FF[2] << 16;
-      if (3126568 == KF && 253 == FF[3]) {
-        const KF = FF[4],
-          sF = KF >> 5 & 1,
-          uF = KF >> 2 & 1,
-          iF = 3 & KF,
-          bF = KF >> 6;
-        8 & KF && oF(0);
-        let GF = 6 - sF;
-        const kF = 3 == iF ? 4 : iF,
-          QF = rF(FF, GF, kF);
-        GF += kF;
-        const YF = bF ? 1 << bF : sF,
-          zF = rF(FF, GF, YF) + (1 == bF && 256);
-        let BF = zF;
-        if (!sF) {
-          const cF = 1 << 10 + (FF[5] >> 3);
-          BF = cF + (cF >> 3) * (7 & FF[5])
+    Fb = (bb, Lb) => {
+      const Yb = bb[0] | bb[1] << 8 | bb[2] << 16;
+      if (3126568 == Yb && 253 == bb[3]) {
+        const Yb = bb[4],
+          Vb = Yb >> 5 & 1,
+          Sb = Yb >> 2 & 1,
+          rb = 3 & Yb,
+          fb = Yb >> 6;
+        8 & Yb && mb(0);
+        let Fb = 6 - Vb;
+        const wb = 3 == rb ? 4 : rb,
+          Xb = Ab(bb, Fb, wb);
+        Fb += wb;
+        const Gb = fb ? 1 << fb : Vb,
+          Tb = Ab(bb, Fb, Gb) + (1 == fb && 256);
+        let kb = Tb;
+        if (!Vb) {
+          const Lb = 1 << 10 + (bb[5] >> 3);
+          kb = Lb + (Lb >> 3) * (7 & bb[5])
         }
-        BF > 2145386496 && oF(1);
-        const JF = new IF((1 == cF ? zF || BF : cF ? 0 : BF) + 12);
-        return JF[0] = 1, JF[4] = 4, JF[8] = 8, {
-          b: GF + YF,
+        kb > 2145386496 && mb(1);
+        const ib = new Qb((1 == Lb ? Tb || kb : Lb ? 0 : kb) + 12);
+        return ib[0] = 1, ib[4] = 4, ib[8] = 8, {
+          b: Fb + Gb,
           y: 0,
           l: 0,
-          d: QF,
-          w: cF && 1 != cF ? cF : JF.subarray(12),
-          e: BF,
-          o: new AF(JF.buffer, 0, 3),
-          u: zF,
-          c: uF,
-          m: Math.min(131072, BF)
+          d: Xb,
+          w: Lb && 1 != Lb ? Lb : ib.subarray(12),
+          e: kb,
+          o: new Hb(ib.buffer, 0, 3),
+          u: Tb,
+          c: Sb,
+          m: Math.min(131072, kb)
         }
       }
-      if (25481893 == (KF >> 4 | FF[3] << 20)) return 8 + (((sF = FF)[uF = 4] | sF[uF + 1] << 8 | sF[uF + 2] << 16 | sF[uF + 3] << 24) >>> 0);
-      var sF, uF;
-      oF(0)
+      if (25481893 == (Yb >> 4 | bb[3] << 20)) return 8 + (((Vb = bb)[Sb = 4] | Vb[Sb + 1] << 8 | Vb[Sb + 2] << 16 | Vb[Sb + 3] << 24) >>> 0);
+      var Vb, Sb;
+      mb(0)
     },
-    kF = FF => {
-      let cF = 0;
-      for (; 1 << cF <= FF; ++cF);
-      return cF - 1
+    wb = bb => {
+      let Lb = 0;
+      for (; 1 << Lb <= bb; ++Lb);
+      return Lb - 1
     },
-    QF = (FF, AF, uF) => {
-      let iF = 4 + (AF << 3);
-      const bF = 5 + (15 & FF[AF]);
-      bF > uF && oF(3);
-      const rF = 1 << bF;
-      let GF = rF,
-        QF = -1,
-        YF = -1,
-        zF = -1,
-        BF = rF;
-      const JF = new cF(512 + (rF << 2)),
-        SF = new sF(JF, 0, 256),
-        VF = new KF(JF, 0, 256),
-        tF = new KF(JF, 512, rF),
-        RF = 512 + (rF << 1),
-        pF = new IF(JF, RF, rF),
-        fF = new IF(JF, RF + rF);
-      for (; QF < 255 && GF > 0;) {
-        const cF = kF(GF + 1),
-          IF = iF >> 3,
-          KF = (1 << cF + 1) - 1;
-        let sF = (FF[IF] | FF[IF + 1] << 8 | FF[IF + 2] << 16) >> (7 & iF) & KF;
-        const AF = (1 << cF) - 1,
-          uF = KF - GF - 1,
-          bF = sF & AF;
-        if (bF < uF ? (iF += cF, sF = bF) : (iF += cF + 1, sF > AF && (sF -= uF)), SF[++QF] = --sF, -1 == sF ? (GF += sF, pF[--BF] = QF) : GF -= sF, !sF)
+    Xb = (bb, Hb, Sb) => {
+      let rb = 4 + (Hb << 3);
+      const fb = 5 + (15 & bb[Hb]);
+      fb > Sb && mb(3);
+      const Ab = 1 << fb;
+      let Fb = Ab,
+        Xb = -1,
+        Gb = -1,
+        Tb = -1,
+        kb = Ab;
+      const ib = new Lb(512 + (Ab << 2)),
+        ab = new Vb(ib, 0, 256),
+        lb = new Yb(ib, 0, 256),
+        Nb = new Yb(ib, 512, Ab),
+        sb = 512 + (Ab << 1),
+        xb = new Qb(ib, sb, Ab),
+        zb = new Qb(ib, sb + Ab);
+      for (; Xb < 255 && Fb > 0;) {
+        const Lb = wb(Fb + 1),
+          Qb = rb >> 3,
+          Yb = (1 << Lb + 1) - 1;
+        let Vb = (bb[Qb] | bb[Qb + 1] << 8 | bb[Qb + 2] << 16) >> (7 & rb) & Yb;
+        const Hb = (1 << Lb) - 1,
+          Sb = Yb - Fb - 1,
+          fb = Vb & Hb;
+        if (fb < Sb ? (rb += Lb, Vb = fb) : (rb += Lb + 1, Vb > Hb && (Vb -= Sb)), ab[++Xb] = --Vb, -1 == Vb ? (Fb += Vb, xb[--kb] = Xb) : Fb -= Vb, !Vb)
           do {
-            const cF = iF >> 3;
-            YF = (FF[cF] | FF[cF + 1] << 8) >> (7 & iF) & 3, iF += 2, QF += YF
-          } while (3 == YF)
-      }(QF > 255 || GF) && oF(0);
-      let MF = 0;
-      const eF = (rF >> 1) + (rF >> 3) + 3,
-        DF = rF - 1;
-      for (let cF = 0; cF <= QF; ++cF) {
-        const FF = SF[cF];
-        if (FF < 1) VF[cF] = -FF;
+            const Lb = rb >> 3;
+            Gb = (bb[Lb] | bb[Lb + 1] << 8) >> (7 & rb) & 3, rb += 2, Xb += Gb
+          } while (3 == Gb)
+      }(Xb > 255 || Fb) && mb(0);
+      let Pb = 0;
+      const gb = (Ab >> 1) + (Ab >> 3) + 3,
+        Jb = Ab - 1;
+      for (let Lb = 0; Lb <= Xb; ++Lb) {
+        const bb = ab[Lb];
+        if (bb < 1) lb[Lb] = -bb;
         else
-          for (zF = 0; zF < FF; ++zF) {
-            pF[MF] = cF;
+          for (Tb = 0; Tb < bb; ++Tb) {
+            xb[Pb] = Lb;
             do {
-              MF = MF + eF & DF
-            } while (MF >= BF)
+              Pb = Pb + gb & Jb
+            } while (Pb >= kb)
           }
       }
-      for (MF && oF(0), zF = 0; zF < rF; ++zF) {
-        const FF = VF[pF[zF]]++,
-          cF = fF[zF] = bF - kF(FF);
-        tF[zF] = (FF << cF) - rF
+      for (Pb && mb(0), Tb = 0; Tb < Ab; ++Tb) {
+        const bb = lb[xb[Tb]]++,
+          Lb = zb[Tb] = fb - wb(bb);
+        Nb[Tb] = (bb << Lb) - Ab
       }
-      return [iF + 7 >> 3, {
-        b: bF,
-        s: pF,
-        n: fF,
-        t: tF
+      return [rb + 7 >> 3, {
+        b: fb,
+        s: xb,
+        n: zb,
+        t: Nb
       }]
     },
-    YF = QF(new IF([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    zF = QF(new IF([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    BF = QF(new IF([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    JF = (FF, cF) => {
-      const IF = FF.length,
-        KF = new AF(IF);
-      for (let sF = 0; sF < IF; ++sF) KF[sF] = cF, cF += 1 << FF[sF];
-      return KF
+    Gb = Xb(new Qb([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    Tb = Xb(new Qb([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    kb = Xb(new Qb([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    ib = (bb, Lb) => {
+      const Qb = bb.length,
+        Yb = new Hb(Qb);
+      for (let Vb = 0; Vb < Qb; ++Vb) Yb[Vb] = Lb, Lb += 1 << bb[Vb];
+      return Yb
     },
-    SF = new IF(new AF([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    VF = JF(SF, 0),
-    tF = new IF(new AF([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    RF = JF(tF, 3),
-    pF = (FF, cF, IF) => {
-      const KF = FF.length,
-        sF = cF.length,
-        AF = FF[KF - 1],
-        uF = (1 << IF.b) - 1,
-        iF = -IF.b;
-      AF || oF(0);
-      let bF = 0,
-        rF = IF.b,
-        GF = (KF << 3) - 8 + kF(AF) - rF,
-        QF = -1;
-      for (; GF > iF && QF < sF;) {
-        const KF = GF >> 3;
-        bF = (bF << rF | (FF[KF] | FF[KF + 1] << 8 | FF[KF + 2] << 16) >> (7 & GF)) & uF, cF[++QF] = IF.s[bF], GF -= rF = IF.n[bF]
+    ab = new Qb(new Hb([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    lb = ib(ab, 0),
+    Nb = new Qb(new Hb([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    sb = ib(Nb, 3),
+    xb = (bb, Lb, Qb) => {
+      const Yb = bb.length,
+        Vb = Lb.length,
+        Hb = bb[Yb - 1],
+        Sb = (1 << Qb.b) - 1,
+        rb = -Qb.b;
+      Hb || mb(0);
+      let fb = 0,
+        Ab = Qb.b,
+        Fb = (Yb << 3) - 8 + wb(Hb) - Ab,
+        Xb = -1;
+      for (; Fb > rb && Xb < Vb;) {
+        const Yb = Fb >> 3;
+        fb = (fb << Ab | (bb[Yb] | bb[Yb + 1] << 8 | bb[Yb + 2] << 16) >> (7 & Fb)) & Sb, Lb[++Xb] = Qb.s[fb], Fb -= Ab = Qb.n[fb]
       }
-      GF == iF && QF + 1 == sF || oF(0)
+      Fb == rb && Xb + 1 == Vb || mb(0)
     },
-    fF = (FF, cF, IF) => {
-      let KF = 6;
-      const sF = cF.length + 3 >> 2,
-        AF = sF << 1,
-        uF = sF + AF;
-      pF(FF.subarray(KF, KF += FF[0] | FF[1] << 8), cF.subarray(0, sF), IF), pF(FF.subarray(KF, KF += FF[2] | FF[3] << 8), cF.subarray(sF, AF), IF), pF(FF.subarray(KF, KF += FF[4] | FF[5] << 8), cF.subarray(AF, uF), IF), pF(FF.subarray(KF), cF.subarray(uF), IF)
+    zb = (bb, Lb, Qb) => {
+      let Yb = 6;
+      const Vb = Lb.length + 3 >> 2,
+        Hb = Vb << 1,
+        Sb = Vb + Hb;
+      xb(bb.subarray(Yb, Yb += bb[0] | bb[1] << 8), Lb.subarray(0, Vb), Qb), xb(bb.subarray(Yb, Yb += bb[2] | bb[3] << 8), Lb.subarray(Vb, Hb), Qb), xb(bb.subarray(Yb, Yb += bb[4] | bb[5] << 8), Lb.subarray(Hb, Sb), Qb), xb(bb.subarray(Yb), Lb.subarray(Sb), Qb)
     },
-    MF = (FF, cF, sF) => {
-      let AF = cF.b;
-      const bF = FF[AF],
-        rF = bF >> 1 & 3;
-      cF.l = 1 & bF;
-      const GF = bF >> 3 | FF[AF + 1] << 5 | FF[AF + 2] << 13,
-        JF = (AF += 3) + GF;
-      if (1 == rF) {
-        if (AF >= FF.length) return;
-        return cF.b = AF + 1, sF ? (iF(sF, FF[AF], cF.y, cF.y += GF), sF) : iF(new IF(GF), FF[AF])
+    Pb = (bb, Lb, Vb) => {
+      let Hb = Lb.b;
+      const fb = bb[Hb],
+        Ab = fb >> 1 & 3;
+      Lb.l = 1 & fb;
+      const Fb = fb >> 3 | bb[Hb + 1] << 5 | bb[Hb + 2] << 13,
+        ib = (Hb += 3) + Fb;
+      if (1 == Ab) {
+        if (Hb >= bb.length) return;
+        return Lb.b = Hb + 1, Vb ? (rb(Vb, bb[Hb], Lb.y, Lb.y += Fb), Vb) : rb(new Qb(Fb), bb[Hb])
       }
-      if (!(JF > FF.length)) {
-        if (0 == rF) return cF.b = JF, sF ? (sF.set(FF.subarray(AF, JF), cF.y), cF.y += GF, sF) : uF(FF, AF, JF);
-        if (2 == rF) {
-          const bF = FF[AF],
-            rF = 3 & bF,
-            GF = bF >> 2 & 3;
-          let MF = bF >> 4,
-            eF = 0,
-            DF = 0;
-          rF < 2 ? 1 & GF ? MF |= FF[++AF] << 4 | (2 & GF && FF[++AF] << 12) : MF = bF >> 3 : (DF = GF, GF < 2 ? (MF |= (63 & FF[++AF]) << 4, eF = FF[AF] >> 6 | FF[++AF] << 2) : 2 == GF ? (MF |= FF[++AF] << 4 | (3 & FF[++AF]) << 12, eF = FF[AF] >> 2 | FF[++AF] << 6) : (MF |= FF[++AF] << 4 | (63 & FF[++AF]) << 12, eF = FF[AF] >> 6 | FF[++AF] << 2 | FF[++AF] << 10)), ++AF;
-          let LF = sF ? sF.subarray(cF.y, cF.y + cF.m) : new IF(cF.m),
-            CF = LF.length - MF;
-          if (CF < 0 && oF(0), 0 == rF) LF.set(FF.subarray(AF, AF += MF), CF);
-          else if (1 == rF) iF(LF, FF[AF++], CF);
+      if (!(ib > bb.length)) {
+        if (0 == Ab) return Lb.b = ib, Vb ? (Vb.set(bb.subarray(Hb, ib), Lb.y), Lb.y += Fb, Vb) : Sb(bb, Hb, ib);
+        if (2 == Ab) {
+          const fb = bb[Hb],
+            Ab = 3 & fb,
+            Fb = fb >> 2 & 3;
+          let Pb = fb >> 4,
+            gb = 0,
+            Jb = 0;
+          Ab < 2 ? 1 & Fb ? Pb |= bb[++Hb] << 4 | (2 & Fb && bb[++Hb] << 12) : Pb = fb >> 3 : (Jb = Fb, Fb < 2 ? (Pb |= (63 & bb[++Hb]) << 4, gb = bb[Hb] >> 6 | bb[++Hb] << 2) : 2 == Fb ? (Pb |= bb[++Hb] << 4 | (3 & bb[++Hb]) << 12, gb = bb[Hb] >> 2 | bb[++Hb] << 6) : (Pb |= bb[++Hb] << 4 | (63 & bb[++Hb]) << 12, gb = bb[Hb] >> 6 | bb[++Hb] << 2 | bb[++Hb] << 10)), ++Hb;
+          let eb = Vb ? Vb.subarray(Lb.y, Lb.y + Lb.m) : new Qb(Lb.m),
+            Kb = eb.length - Pb;
+          if (Kb < 0 && mb(0), 0 == Ab) eb.set(bb.subarray(Hb, Hb += Pb), Kb);
+          else if (1 == Ab) rb(eb, bb[Hb++], Kb);
           else {
-            let sF = cF.h;
-            if (2 == rF) {
-              const uF = ((FF, cF) => {
-                let sF = 0,
-                  AF = -1;
-                const uF = new IF(292),
-                  bF = FF[cF],
-                  rF = uF.subarray(0, 256),
-                  GF = uF.subarray(256, 268),
-                  YF = new KF(uF.buffer, 268);
-                if (bF < 128) {
-                  const [IF, KF] = QF(FF, cF + 1, 6), sF = IF << 3, uF = FF[cF += bF];
-                  uF || oF(0);
-                  let iF = 0,
-                    GF = 0,
-                    YF = KF.b,
-                    zF = YF,
-                    BF = (++cF << 3) - 8 + kF(uF);
-                  for (; AF > 254 && oF(0), BF -= YF, !(BF < sF);) {
-                    let cF = BF >> 3;
-                    if (iF += (FF[cF] | FF[cF + 1] << 8) >> (7 & BF) & (1 << YF) - 1, rF[++AF] = KF.s[iF], BF -= zF, BF < sF) break;
-                    cF = BF >> 3, GF += (FF[cF] | FF[cF + 1] << 8) >> (7 & BF) & (1 << zF) - 1, rF[++AF] = KF.s[GF], YF = KF.n[iF], iF = KF.t[iF], zF = KF.n[GF], GF = KF.t[GF]
-                  }++AF > 255 && oF(0)
+            let Vb = Lb.h;
+            if (2 == Ab) {
+              const Sb = ((bb, Lb) => {
+                let Vb = 0,
+                  Hb = -1;
+                const Sb = new Qb(292),
+                  fb = bb[Lb],
+                  Ab = Sb.subarray(0, 256),
+                  Fb = Sb.subarray(256, 268),
+                  Gb = new Yb(Sb.buffer, 268);
+                if (fb < 128) {
+                  const [Qb, Yb] = Xb(bb, Lb + 1, 6), Vb = Qb << 3, Sb = bb[Lb += fb];
+                  Sb || mb(0);
+                  let rb = 0,
+                    Fb = 0,
+                    Gb = Yb.b,
+                    Tb = Gb,
+                    kb = (++Lb << 3) - 8 + wb(Sb);
+                  for (; Hb > 254 && mb(0), kb -= Gb, !(kb < Vb);) {
+                    let Lb = kb >> 3;
+                    if (rb += (bb[Lb] | bb[Lb + 1] << 8) >> (7 & kb) & (1 << Gb) - 1, Ab[++Hb] = Yb.s[rb], kb -= Tb, kb < Vb) break;
+                    Lb = kb >> 3, Fb += (bb[Lb] | bb[Lb + 1] << 8) >> (7 & kb) & (1 << Tb) - 1, Ab[++Hb] = Yb.s[Fb], Gb = Yb.n[rb], rb = Yb.t[rb], Tb = Yb.n[Fb], Fb = Yb.t[Fb]
+                  }++Hb > 255 && mb(0)
                 } else {
-                  for (AF = bF - 127; sF < AF; sF += 2) {
-                    const IF = FF[++cF];
-                    rF[sF] = IF >> 4, rF[sF + 1] = 15 & IF
-                  }++cF
+                  for (Hb = fb - 127; Vb < Hb; Vb += 2) {
+                    const Qb = bb[++Lb];
+                    Ab[Vb] = Qb >> 4, Ab[Vb + 1] = 15 & Qb
+                  }++Lb
                 }
-                let zF = 0;
-                for (sF = 0; sF < AF; ++sF) {
-                  const FF = rF[sF];
-                  FF > 11 && oF(0), zF += FF && 1 << FF - 1
+                let Tb = 0;
+                for (Vb = 0; Vb < Hb; ++Vb) {
+                  const bb = Ab[Vb];
+                  bb > 11 && mb(0), Tb += bb && 1 << bb - 1
                 }
-                const BF = kF(zF) + 1,
-                  JF = 1 << BF,
-                  SF = JF - zF;
-                for (SF & SF - 1 && oF(0), rF[AF++] = kF(SF) + 1, sF = 0; sF < AF; ++sF) {
-                  const FF = rF[sF];
-                  ++GF[rF[sF] = FF && BF + 1 - FF]
+                const kb = wb(Tb) + 1,
+                  ib = 1 << kb,
+                  ab = ib - Tb;
+                for (ab & ab - 1 && mb(0), Ab[Hb++] = wb(ab) + 1, Vb = 0; Vb < Hb; ++Vb) {
+                  const bb = Ab[Vb];
+                  ++Fb[Ab[Vb] = bb && kb + 1 - bb]
                 }
-                const VF = new IF(JF << 1),
-                  tF = VF.subarray(0, JF),
-                  RF = VF.subarray(JF);
-                for (YF[BF] = 0, sF = BF; sF > 0; --sF) {
-                  const FF = YF[sF];
-                  iF(RF, sF, FF, YF[sF - 1] = FF + GF[sF] * (1 << BF - sF))
+                const lb = new Qb(ib << 1),
+                  Nb = lb.subarray(0, ib),
+                  sb = lb.subarray(ib);
+                for (Gb[kb] = 0, Vb = kb; Vb > 0; --Vb) {
+                  const bb = Gb[Vb];
+                  rb(sb, Vb, bb, Gb[Vb - 1] = bb + Fb[Vb] * (1 << kb - Vb))
                 }
-                for (YF[0] != JF && oF(0), sF = 0; sF < AF; ++sF) {
-                  const FF = rF[sF];
-                  if (FF) {
-                    const cF = YF[FF];
-                    iF(tF, sF, cF, YF[FF] = cF + (1 << BF - FF))
+                for (Gb[0] != ib && mb(0), Vb = 0; Vb < Hb; ++Vb) {
+                  const bb = Ab[Vb];
+                  if (bb) {
+                    const Lb = Gb[bb];
+                    rb(Nb, Vb, Lb, Gb[bb] = Lb + (1 << kb - bb))
                   }
                 }
-                return [cF, {
-                  n: RF,
-                  b: BF,
-                  s: tF
+                return [Lb, {
+                  n: sb,
+                  b: kb,
+                  s: Nb
                 }]
-              })(FF, AF);
-              eF += AF - (AF = uF[0]), cF.h = sF = uF[1]
-            } else sF || oF(0);
-            (DF ? fF : pF)(FF.subarray(AF, AF += eF), LF.subarray(CF), sF)
+              })(bb, Hb);
+              gb += Hb - (Hb = Sb[0]), Lb.h = Vb = Sb[1]
+            } else Vb || mb(0);
+            (Jb ? zb : xb)(bb.subarray(Hb, Hb += gb), eb.subarray(Kb), Vb)
           }
-          let xF = FF[AF++];
-          if (xF) {
-            255 == xF ? xF = 32512 + (FF[AF++] | FF[AF++] << 8) : xF > 127 && (xF = xF - 128 << 8 | FF[AF++]);
-            const iF = FF[AF++];
-            3 & iF && oF(0);
-            const bF = [zF, BF, YF];
-            for (let sF = 2; sF > -1; --sF) {
-              const uF = iF >> 2 + (sF << 1) & 3;
-              if (1 == uF) {
-                const cF = new IF([0, 0, FF[AF++]]);
-                bF[sF] = {
-                  s: cF.subarray(2, 3),
-                  n: cF.subarray(0, 1),
-                  t: new KF(cF.buffer, 0, 1),
+          let pb = bb[Hb++];
+          if (pb) {
+            255 == pb ? pb = 32512 + (bb[Hb++] | bb[Hb++] << 8) : pb > 127 && (pb = pb - 128 << 8 | bb[Hb++]);
+            const rb = bb[Hb++];
+            3 & rb && mb(0);
+            const fb = [Tb, kb, Gb];
+            for (let Vb = 2; Vb > -1; --Vb) {
+              const Sb = rb >> 2 + (Vb << 1) & 3;
+              if (1 == Sb) {
+                const Lb = new Qb([0, 0, bb[Hb++]]);
+                fb[Vb] = {
+                  s: Lb.subarray(2, 3),
+                  n: Lb.subarray(0, 1),
+                  t: new Yb(Lb.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == uF ? [AF, bF[sF]] = QF(FF, AF, 9 - (1 & sF)) : 3 == uF && (cF.t || oF(0), bF[sF] = cF.t[sF])
+              } else 2 == Sb ? [Hb, fb[Vb]] = Xb(bb, Hb, 9 - (1 & Vb)) : 3 == Sb && (Lb.t || mb(0), fb[Vb] = Lb.t[Vb])
             }
-            const [rF, GF, pF] = cF.t = bF, fF = FF[JF - 1];
-            fF || oF(0);
-            let MF = (JF << 3) - 8 + kF(fF) - pF.b,
-              eF = MF >> 3,
-              DF = 0,
-              aF = (FF[eF] | FF[eF + 1] << 8) >> (7 & MF) & (1 << pF.b) - 1;
-            eF = (MF -= GF.b) >> 3;
-            let qF = (FF[eF] | FF[eF + 1] << 8) >> (7 & MF) & (1 << GF.b) - 1;
-            eF = (MF -= rF.b) >> 3;
-            let PF = (FF[eF] | FF[eF + 1] << 8) >> (7 & MF) & (1 << rF.b) - 1;
-            for (++xF; --xF;) {
-              const IF = pF.s[aF],
-                KF = pF.n[aF],
-                sF = rF.s[PF],
-                AF = rF.n[PF],
-                uF = GF.s[qF],
-                iF = GF.n[qF];
-              eF = (MF -= uF) >> 3;
-              const bF = 1 << uF;
-              let kF = bF + ((FF[eF] | FF[eF + 1] << 8 | FF[eF + 2] << 16 | FF[eF + 3] << 24) >>> (7 & MF) & bF - 1);
-              eF = (MF -= tF[sF]) >> 3;
-              let QF = RF[sF] + ((FF[eF] | FF[eF + 1] << 8 | FF[eF + 2] << 16) >> (7 & MF) & (1 << tF[sF]) - 1);
-              eF = (MF -= SF[IF]) >> 3;
-              const YF = VF[IF] + ((FF[eF] | FF[eF + 1] << 8 | FF[eF + 2] << 16) >> (7 & MF) & (1 << SF[IF]) - 1);
-              if ((MF < 0 || CF + YF > LF.length || DF + YF + QF > LF.length) && oF(0), eF = (MF -= KF) >> 3, aF = pF.t[aF] + ((FF[eF] | FF[eF + 1] << 8) >> (7 & MF) & (1 << KF) - 1), eF = (MF -= AF) >> 3, PF = rF.t[PF] + ((FF[eF] | FF[eF + 1] << 8) >> (7 & MF) & (1 << AF) - 1), eF = (MF -= iF) >> 3, qF = GF.t[qF] + ((FF[eF] | FF[eF + 1] << 8) >> (7 & MF) & (1 << iF) - 1), kF > 3) cF.o[2] = cF.o[1], cF.o[1] = cF.o[0], cF.o[0] = kF -= 3;
+            const [Ab, Fb, xb] = Lb.t = fb, zb = bb[ib - 1];
+            zb || mb(0);
+            let Pb = (ib << 3) - 8 + wb(zb) - xb.b,
+              gb = Pb >> 3,
+              Jb = 0,
+              Mb = (bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << xb.b) - 1;
+            gb = (Pb -= Fb.b) >> 3;
+            let ob = (bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << Fb.b) - 1;
+            gb = (Pb -= Ab.b) >> 3;
+            let jb = (bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << Ab.b) - 1;
+            for (++pb; --pb;) {
+              const Qb = xb.s[Mb],
+                Yb = xb.n[Mb],
+                Vb = Ab.s[jb],
+                Hb = Ab.n[jb],
+                Sb = Fb.s[ob],
+                rb = Fb.n[ob];
+              gb = (Pb -= Sb) >> 3;
+              const fb = 1 << Sb;
+              let wb = fb + ((bb[gb] | bb[gb + 1] << 8 | bb[gb + 2] << 16 | bb[gb + 3] << 24) >>> (7 & Pb) & fb - 1);
+              gb = (Pb -= Nb[Vb]) >> 3;
+              let Xb = sb[Vb] + ((bb[gb] | bb[gb + 1] << 8 | bb[gb + 2] << 16) >> (7 & Pb) & (1 << Nb[Vb]) - 1);
+              gb = (Pb -= ab[Qb]) >> 3;
+              const Gb = lb[Qb] + ((bb[gb] | bb[gb + 1] << 8 | bb[gb + 2] << 16) >> (7 & Pb) & (1 << ab[Qb]) - 1);
+              if ((Pb < 0 || Kb + Gb > eb.length || Jb + Gb + Xb > eb.length) && mb(0), gb = (Pb -= Yb) >> 3, Mb = xb.t[Mb] + ((bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << Yb) - 1), gb = (Pb -= Hb) >> 3, jb = Ab.t[jb] + ((bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << Hb) - 1), gb = (Pb -= rb) >> 3, ob = Fb.t[ob] + ((bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << rb) - 1), wb > 3) Lb.o[2] = Lb.o[1], Lb.o[1] = Lb.o[0], Lb.o[0] = wb -= 3;
               else {
-                const FF = kF - (0 != YF);
-                FF ? (kF = 3 == FF ? cF.o[0] - 1 : cF.o[FF], FF > 1 && (cF.o[2] = cF.o[1]), cF.o[1] = cF.o[0], cF.o[0] = kF) : kF = cF.o[0]
+                const bb = wb - (0 != Gb);
+                bb ? (wb = 3 == bb ? Lb.o[0] - 1 : Lb.o[bb], bb > 1 && (Lb.o[2] = Lb.o[1]), Lb.o[1] = Lb.o[0], Lb.o[0] = wb) : wb = Lb.o[0]
               }
-              for (let FF = 0; FF < YF; ++FF) LF[DF + FF] = LF[CF + FF];
-              DF += YF, CF += YF;
-              let zF = DF - kF;
-              if (zF < 0) {
-                let FF = -zF;
-                const IF = cF.e + zF;
-                IF < 0 && oF(4), FF > QF && (FF = QF);
-                for (let KF = 0; KF < FF; ++KF) LF[DF + KF] = cF.w[IF + KF];
-                DF += FF, QF -= FF, zF = 0
+              for (let bb = 0; bb < Gb; ++bb) eb[Jb + bb] = eb[Kb + bb];
+              Jb += Gb, Kb += Gb;
+              let Tb = Jb - wb;
+              if (Tb < 0) {
+                let bb = -Tb;
+                const Qb = Lb.e + Tb;
+                Qb < 0 && mb(4), bb > Xb && (bb = Xb);
+                for (let Yb = 0; Yb < bb; ++Yb) eb[Jb + Yb] = Lb.w[Qb + Yb];
+                Jb += bb, Xb -= bb, Tb = 0
               }
-              for (let FF = 0; FF < QF; ++FF) LF[DF + FF] = LF[zF + FF];
-              DF += QF
+              for (let bb = 0; bb < Xb; ++bb) eb[Jb + bb] = eb[Tb + bb];
+              Jb += Xb
             }
-            if (DF != CF)
-              for (; CF < LF.length;) LF[DF++] = LF[CF++];
-            else DF = LF.length;
-            sF ? cF.y += DF : LF = uF(LF, 0, DF)
-          } else if (sF) {
-            if (cF.y += MF, CF)
-              for (let FF = 0; FF < MF; ++FF) LF[FF] = LF[CF + FF]
-          } else CF && (LF = uF(LF, CF));
-          return cF.b = JF, LF
+            if (Jb != Kb)
+              for (; Kb < eb.length;) eb[Jb++] = eb[Kb++];
+            else Jb = eb.length;
+            Vb ? Lb.y += Jb : eb = Sb(eb, 0, Jb)
+          } else if (Vb) {
+            if (Lb.y += Pb, Kb)
+              for (let bb = 0; bb < Pb; ++bb) eb[bb] = eb[Kb + bb]
+          } else Kb && (eb = Sb(eb, Kb));
+          return Lb.b = ib, eb
         }
-        oF(2)
+        mb(2)
       }
     };
-  class eF {
+  class gb {
     output = null;
     decoded = 0;
     done = !1;
     st = null;
     parts = [];
-    nu = 0;
+    zA = 0;
     needed = 18;
     size;
-    constructor(FF) {
-      this.size = FF
+    constructor(bb) {
+      this.size = bb
     }
-    push(FF) {
+    push(bb) {
       if (this.done) return;
-      if (this.parts.push(FF), this.nu += FF.length, this.nu < this.needed) return;
-      const cF = ((FF, cF) => {
-        if (1 == FF.length) return FF[0];
-        const KF = new IF(cF);
-        for (let IF = 0, sF = 0; IF < FF.length; ++IF) {
-          const cF = FF[IF];
-          KF.set(cF, sF), sF += cF.length
+      if (this.parts.push(bb), this.zA += bb.length, this.zA < this.needed) return;
+      const Lb = ((bb, Lb) => {
+        if (1 == bb.length) return bb[0];
+        const Yb = new Qb(Lb);
+        for (let Qb = 0, Vb = 0; Qb < bb.length; ++Qb) {
+          const Lb = bb[Qb];
+          Yb.set(Lb, Vb), Vb += Lb.length
         }
-        return KF
-      })(this.parts, this.nu);
-      let KF = this.st;
-      if (!KF) {
-        const FF = GF(cF, new IF(0));
-        "number" != typeof FF && FF.u === this.size || oF(0, `not a zstd frame of ${this.size} bytes`), KF = this.st = GF(cF, 1), KF.e = 0, this.output = KF.w
+        return Yb
+      })(this.parts, this.zA);
+      let Yb = this.st;
+      if (!Yb) {
+        const bb = Fb(Lb, new Qb(0));
+        "number" != typeof bb && bb.u === this.size || mb(0, `not a zstd frame of ${this.size} bytes`), Yb = this.st = Fb(Lb, 1), Yb.e = 0, this.output = Yb.w
       }
       for (;;) {
-        const FF = cF.length - KF.b;
-        if (FF < 3) {
+        const bb = Lb.length - Yb.b;
+        if (bb < 3) {
           this.needed = 3;
           break
         }
-        const IF = cF[KF.b],
-          sF = IF >> 1 & 3;
-        3 == sF && oF(2);
-        const AF = IF >> 3 | cF[KF.b + 1] << 5 | cF[KF.b + 2] << 13;
-        AF > KF.m && oF(0), 0 == sF && KF.y + AF > KF.u && oF(0);
-        const uF = 1 == sF ? 4 : 3 + AF;
-        if (FF < uF) {
-          this.needed = uF;
+        const Qb = Lb[Yb.b],
+          Vb = Qb >> 1 & 3;
+        3 == Vb && mb(2);
+        const Hb = Qb >> 3 | Lb[Yb.b + 1] << 5 | Lb[Yb.b + 2] << 13;
+        Hb > Yb.m && mb(0), 0 == Vb && Yb.y + Hb > Yb.u && mb(0);
+        const Sb = 1 == Vb ? 4 : 3 + Hb;
+        if (bb < Sb) {
+          this.needed = Sb;
           break
         }
-        if (MF(cF, KF, KF.w) || oF(5), KF.e = KF.y, (KF.y > KF.u || KF.l && KF.y != KF.u) && oF(0), KF.l) {
+        if (Pb(Lb, Yb, Yb.w) || mb(5), Yb.e = Yb.y, (Yb.y > Yb.u || Yb.l && Yb.y != Yb.u) && mb(0), Yb.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = KF.y;
-      const sF = cF.subarray(KF.b);
-      this.parts = sF.length ? [sF] : [], this.nu = sF.length, KF.b = 0
+      this.decoded = Yb.y;
+      const Vb = Lb.subarray(Yb.b);
+      this.parts = Vb.length ? [Vb] : [], this.zA = Vb.length, Yb.b = 0
     }
   }
-  class DF {
+  class Jb {
     post;
     href = "";
-    eG = null;
+    wF = null;
     given = 0;
     stopped = !1;
-    constructor(FF) {
-      this.post = FF
+    constructor(bb) {
+      this.post = bb
     }
-    take(cF) {
+    take(Lb) {
       if (!this.stopped) try {
-        this.answer(cF)
-      } catch (IF) {
-        this.stop(IF instanceof RangeError ? `out of memory decoding ${this.href}: ${FF(IF)}` : `${this.href} did not decode: ${FF(IF)}`)
+        this.answer(Lb)
+      } catch (Qb) {
+        this.stop(Qb instanceof RangeError ? `out of memory decoding ${this.href}: ${bb(Qb)}` : `${this.href} did not decode: ${bb(Qb)}`)
       }
     }
-    answer(FF) {
-      if (null === this.eG) {
-        const [cF, IF] = FF;
-        return this.href = cF, void(this.eG = new eF(IF))
+    answer(bb) {
+      if (null === this.wF) {
+        const [Lb, Qb] = bb;
+        return this.href = Lb, void(this.wF = new gb(Qb))
       }
-      if (null === FF) return void this.stop(`${this.href} ended before its module did`);
-      const cF = this.eG;
-      cF.push(FF);
+      if (null === bb) return void this.stop(`${this.href} ended before its module did`);
+      const Lb = this.wF;
+      Lb.push(bb);
       const {
-        output: IF,
-        decoded: KF
-      } = cF;
-      if (null !== IF && KF > this.given) {
-        const FF = IF.slice(this.given, KF).buffer;
-        this.given = KF, this.post(FF, [FF])
+        output: Qb,
+        decoded: Yb
+      } = Lb;
+      if (null !== Qb && Yb > this.given) {
+        const bb = Qb.slice(this.given, Yb).buffer;
+        this.given = Yb, this.post(bb, [bb])
       }
-      cF.done && this.stop(!0)
+      Lb.done && this.stop(!0)
     }
-    stop(FF) {
-      this.stopped = !0, this.post(FF)
+    stop(bb) {
+      this.stopped = !0, this.post(bb)
     }
   }
-  const LF = globalThis.WorkerGlobalScope;
-  if (void 0 !== LF && globalThis instanceof LF) {
-    const FF = globalThis,
-      cF = new DF((function(cF) {
-        let IF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        FF.postMessage(cF, IF)
+  const eb = globalThis.WorkerGlobalScope;
+  if (void 0 !== eb && globalThis instanceof eb) {
+    const bb = globalThis,
+      Lb = new Jb((function(Lb) {
+        let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        bb.postMessage(Lb, Qb)
       }));
-    FF.addEventListener("message", (FF => {
+    bb.addEventListener("message", (bb => {
       let {
-        data: IF
-      } = FF;
-      cF.take(IF)
+        data: Qb
+      } = bb;
+      Lb.take(Qb)
     }))
   }
 })();

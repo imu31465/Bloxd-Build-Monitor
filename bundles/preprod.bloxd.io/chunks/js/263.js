@@ -1,1091 +1,330 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  56350: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      loadGlbAsset: () => Dc,
-      loadGlbTree: () => ec
+  39084: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      WasmTextureWorker: () => ab
     });
-    var KF = IF(40896),
-      sF = IF(810),
-      AF = IF(1407);
+    var Yb = Qb(734),
+      Vb = Qb(5270),
+      Hb = Qb(39088),
+      Sb = Qb.n(Hb);
 
-    function uF(FF) {
-      return (0, sF.isDiscordClient)() ? `https://${AF.c.discordDomain}/${FF.href}` : FF.href
+    function rb() {
+      return Sb()('(()=>{var bb={d:(Lb,Qb)=>{for(var Yb in Qb)bb.o(Qb,Yb)&&!bb.o(Lb,Yb)&&Object.defineProperty(Lb,Yb,{enumerable:!0,get:Qb[Yb]})},o:(bb,Lb)=>Object.prototype.hasOwnProperty.call(bb,Lb),r:bb=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(bb,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(bb,"__esModule",{value:!0})}},Lb={};bb.r(Lb),bb.d(Lb,{TS:()=>Qb,US:()=>Yb,default:()=>Mb,initSync:()=>pb,Or:()=>Vb});class Qb{__destroy_into_raw(){const bb=this.__wbg_ptr;return this.__wbg_ptr=0,Sb.unregister(this),bb}free(){const bb=this.__destroy_into_raw();Jb.x82o(bb,0)}If(bb){const Lb=function(bb,Lb){const Qb=Lb(1*bb.length,1)>>>0;return Gb().set(bb,Qb/1),eb=bb.length,Qb}(bb,Jb.kMmm),Qb=eb;return Jb.RfR8(this.__wbg_ptr,Lb,Qb)>>>0}Tk(){const bb=Jb.hu4j(this.__wbg_ptr);var Lb=rb(bb[0],bb[1]).slice();return Jb.CXBa(bb[0],4*bb[1],4),Lb}kk(){let bb,Lb;try{const Qb=Jb.Ini7(this.__wbg_ptr);return bb=Qb[0],Lb=Qb[1],Ab(Qb[0],Qb[1])}finally{Jb.CXBa(bb,Lb,1)}}ik(){return Jb.CfSH(this.__wbg_ptr)>>>0}ak(){return Jb.FbN6(this.__wbg_ptr)>>>0}lk(){let bb,Lb;try{const Qb=Jb.kh4x(this.__wbg_ptr);return bb=Qb[0],Lb=Qb[1],Ab(Qb[0],Qb[1])}finally{Jb.CXBa(bb,Lb,1)}}Nk(){const bb=Jb.YolU(this.__wbg_ptr);var Lb=rb(bb[0],bb[1]).slice();return Jb.CXBa(bb[0],4*bb[1],4),Lb}sk(){const bb=Jb.JyX4(this.__wbg_ptr);var Lb,Qb,Yb=(Lb=bb[0],Qb=bb[1],Lb>>>=0,mb().subarray(Lb/8,Lb/8+Qb)).slice();return Jb.CXBa(bb[0],8*bb[1],8),Yb}xk(){return Jb.nQ0W(this.__wbg_ptr)>>>0}Jk(bb){const Lb=Jb.kXLb(this.__wbg_ptr,bb);if(Lb[1])throw lb(Lb[0])}ek(){Jb.LBPX(this.__wbg_ptr)}pk(){Jb.TlUH(this.__wbg_ptr)}gk(){const bb=Jb.bYJ1(this.__wbg_ptr);if(bb[1])throw lb(bb[0])}jk(){return Jb.ayq1(this.__wbg_ptr)>>>0}Kk(){const bb=Jb.SDep(this.__wbg_ptr);if(bb[1])throw lb(bb[0])}Ik(bb,Lb){const Qb=Jb.SCuJ(this.__wbg_ptr,bb,Lb);if(Qb[1])throw lb(Qb[0])}Ek(bb){let Lb,Qb;try{const Hb=Jb.jNZr(this.__wbg_ptr,bb);var Yb=Hb[0],Vb=Hb[1];if(Hb[3])throw Yb=0,Vb=0,lb(Hb[2]);return Lb=Yb,Qb=Vb,Ab(Yb,Vb)}finally{Jb.CXBa(Lb,Qb,1)}}Ok(bb){return Jb.QM3i(this.__wbg_ptr,bb)>>>0}Bk(bb){return Jb.NeK0(this.__wbg_ptr,bb)>>>0}zk(){const bb=Jb.cLQ6(this.__wbg_ptr);var Lb=rb(bb[0],bb[1]).slice();return Jb.CXBa(bb[0],4*bb[1],4),Lb}hk(){return 0!==Jb.pOhn(this.__wbg_ptr)}constructor(bb,Lb,Qb,Yb,Vb,Hb){const rb=ab(bb,Jb.kMmm,Jb.LjjK),fb=eb,Ab=ib(Lb,Jb.kMmm),Fb=eb,wb=function(bb,Lb){const Qb=Lb(8*bb.length,8)>>>0;return mb().set(bb,Qb/8),eb=bb.length,Qb}(Qb,Jb.kMmm),Xb=eb,Gb=ib(Yb,Jb.kMmm),Tb=eb,kb=ib(Vb,Jb.kMmm),Nb=eb,sb=Jb.kj8b(rb,fb,Ab,Fb,wb,Xb,Gb,Tb,kb,Nb,Hb);if(sb[2])throw lb(sb[1]);return this.__wbg_ptr=sb[0],Sb.register(this,this.__wbg_ptr,this),this}tk(){let bb,Lb;try{const Qb=Jb.Ceya(this.__wbg_ptr);return bb=Qb[0],Lb=Qb[1],Ab(Qb[0],Qb[1])}finally{Jb.CXBa(bb,Lb,1)}}Ck(bb,Lb){const Qb=ab(bb,Jb.kMmm,Jb.LjjK),Yb=eb,Vb=ib(Lb,Jb.kMmm),Hb=eb,Sb=Jb.eJFy(this.__wbg_ptr,Qb,Yb,Vb,Hb);if(Sb[1])throw lb(Sb[0])}qk(){return Jb.JEO4(this.__wbg_ptr)>>>0}uk(){return Jb.lS1Q(this.__wbg_ptr)>>>0}Mk(){return Jb.qadL(this.__wbg_ptr)>>>0}Pk(){return Jb.Cx4d(this.__wbg_ptr)>>>0}warnings(){let bb,Lb;try{const Qb=Jb.cDWk(this.__wbg_ptr);return bb=Qb[0],Lb=Qb[1],Ab(Qb[0],Qb[1])}finally{Jb.CXBa(bb,Lb,1)}}}function Yb(bb,Lb){const Qb=ab(bb,Jb.kMmm,Jb.LjjK),Yb=eb,Vb=Jb.qyLW(Qb,Yb,Lb);if(Vb[1])throw lb(Vb[0])}function Vb(){Jb.HCTO()}function Hb(){return{__proto__:null,zlBS:{__proto__:null,uj6W:function(bb,Lb){return function(bb){kb===Tb.length&&Tb.push(Tb.length+1);const Lb=kb;return kb=Tb[Lb],Tb[Lb]=bb,Lb}(Error(Ab(bb,Lb)))},l0nm:function(bb,Lb){throw new Error(Ab(bb,Lb))},F3ys:function(bb,Lb){console.error(Ab(bb,Lb))}}}}Symbol.dispose&&(Qb.prototype[Symbol.dispose]=Qb.prototype.free);const Sb="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((bb=>Jb.x82o(bb,1)));function rb(bb,Lb){return bb>>>=0,wb().subarray(bb/4,bb/4+Lb)}let fb=null;function mb(){return null!==fb&&0!==fb.byteLength||(fb=new Float64Array(Jb.memory.buffer)),fb}function Ab(bb,Lb){return function(bb,Lb){xb+=Lb,xb>=sb&&(Nb=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),Nb.decode(),xb=Lb);return Nb.decode(Gb().subarray(bb,bb+Lb))}(bb>>>0,Lb)}let Fb=null;function wb(){return null!==Fb&&0!==Fb.byteLength||(Fb=new Uint32Array(Jb.memory.buffer)),Fb}let Xb=null;function Gb(){return null!==Xb&&0!==Xb.byteLength||(Xb=new Uint8Array(Jb.memory.buffer)),Xb}let Tb=new Array(1024).fill(void 0);Tb.push(void 0,null,!0,!1);let kb=Tb.length;function ib(bb,Lb){const Qb=Lb(4*bb.length,4)>>>0;return wb().set(bb,Qb/4),eb=bb.length,Qb}function ab(bb,Lb,Qb){if(void 0===Qb){const Qb=zb.encode(bb),Yb=Lb(Qb.length,1)>>>0;return Gb().subarray(Yb,Yb+Qb.length).set(Qb),eb=Qb.length,Yb}let Yb=bb.length,Vb=Lb(Yb,1)>>>0;const Hb=Gb();let Sb=0;for(;Sb<Yb;Sb++){const Lb=bb.charCodeAt(Sb);if(Lb>127)break;Hb[Vb+Sb]=Lb}if(Sb!==Yb){0!==Sb&&(bb=bb.slice(Sb)),Vb=Qb(Vb,Yb,Yb=Sb+3*bb.length,1)>>>0;const Lb=Gb().subarray(Vb+Sb,Vb+Yb);Sb+=zb.encodeInto(bb,Lb).written,Vb=Qb(Vb,Yb,Sb,1)>>>0}return eb=Sb,Vb}function lb(bb){const Lb=function(bb){return Tb[bb]}(bb);return function(bb){bb<1028||(Tb[bb]=kb,kb=bb)}(bb),Lb}let Nb=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});Nb.decode();const sb=2146435072;let xb=0;const zb=new TextEncoder;"encodeInto"in zb||(zb.encodeInto=function(bb,Lb){const Qb=zb.encode(bb);return Lb.set(Qb),{read:bb.length,written:Qb.length}});let Pb,gb,Jb,eb=0;function Kb(bb,Lb){return gb=bb,Jb=bb.exports,Pb=Lb,fb=null,Fb=null,Xb=null,Jb.iTNF(),Jb}function pb(bb){if(void 0!==Jb)return Jb;void 0!==bb&&(Object.getPrototypeOf(bb)===Object.prototype?({module:bb}=bb):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const Lb=Hb();bb instanceof WebAssembly.Module||(bb=new WebAssembly.Module(bb));return Kb(new WebAssembly.Instance(bb,Lb),bb)}async function Mb(bb){if(void 0!==Jb)return Jb;void 0!==bb&&(Object.getPrototypeOf(bb)===Object.prototype?({module_or_path:bb}=bb):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const Lb=Hb();("string"===typeof bb||"function"===typeof Request&&bb instanceof Request||"function"===typeof URL&&bb instanceof URL)&&(bb=fetch(bb));const{instance:Qb,module:Yb}=await async function(bb,Lb){if("function"===typeof Response&&bb instanceof Response){if(!bb.ok)throw new Error(`failed to fetch Wasm: ${bb.status} ${bb.statusText} fetching \'${bb.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(bb,Lb)}catch(Qb){if(!function(bb){switch(bb){case"basic":case"cors":case"default":return!0}return!1}(bb.type)||"application/wasm"===bb.headers.get("Content-Type"))throw Qb;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",Qb)}const Yb=await bb.arrayBuffer();return await WebAssembly.instantiate(Yb,Lb)}{const Qb=await WebAssembly.instantiate(bb,Lb);return Qb instanceof WebAssembly.Instance?{instance:Qb,module:bb}:Qb}}(await bb,Lb);return Kb(Qb,Yb)}let ob=null,jb=null;function Ib(bb){if(null!==jb)throw jb;if(null===ob)try{const{memory:Qb}=pb({module:bb});ob={wasm:Lb,memory:Qb}}catch(Qb){throw jb=function(bb,Lb){return new Error(`${bb}: ${Lb instanceof Error?`${Lb.name}: ${Lb.message}`:String(Lb)}`,{cause:Lb})}("instantiate",Qb),jb}return ob}function Eb(bb){return bb instanceof Error?bb.message:String(bb)}const Ob=0,Bb=1,hb=2,tb=3,Cb=4;Error;function qb(bb){return`the texture module didn\'t load (${Eb(bb)})`}function ub(bb){return""===bb?[]:bb.split("\\0")}const cb=self;let yb=null,Wb=null,Db=Ob,Ub=0;function Zb(bb){const Lb=performance.now();var Qb,Yb;(bb!==Db||Lb-Ub>=1e3)&&(Db=bb,Ub=Lb,cb.postMessage({type:"progress",stage:bb,wasmBytes:null!==(Qb=null===(Yb=Wb)||void 0===Yb?void 0:Yb.buffer.byteLength)&&void 0!==Qb?Qb:0}))}const{FileReaderSync:nb}=self;function vb(bb){return(new nb).readAsDataURL(new Blob([bb],{type:"image/png"}))}function Rb(bb,Lb){cb.postMessage({type:"sheet",sheet:bb,pixels:Lb},[Lb.buffer])}function db(bb){let Lb;Zb(Bb);try{Lb=Ib(bb.module)}catch(Sb){return void cb.postMessage({type:"failed",reason:qb(Sb),moduleLoad:!0})}Wb=Lb.memory,Zb(hb);const{assets:Qb,layerCap:Yb,warnings:Vb,generator:Hb}=function(bb,Lb,Qb,Yb,Vb,Hb,Sb){var rb;const{wasm:fb,memory:mb}=bb,{strings:Ab,blocks:Fb,numbers:wb,index:Xb,armour:Gb}=Lb,Tb=new fb.TS(Ab,Fb,wb,Xb,Gb,Qb),kb=Yb.sources.map((bb=>(null===Hb||void 0===Hb||Hb(hb),Tb.If(bb)))),ib=new Uint32Array(2*Yb.sourceOfName.length);for(const[eb,Kb]of Yb.sourceOfName.entries())ib[2*eb]=eb,ib[2*eb+1]=kb[Kb];Tb.Ck(Yb.names,ib),null===Hb||void 0===Hb||Hb(tb),Tb.Ik(Vb,null!==(rb=null===Sb||void 0===Sb?void 0:Sb.layers)&&void 0!==rb?rb:0),null===Hb||void 0===Hb||Hb(Cb);const ab={};for(const[eb,Kb]of ub(Tb.tk()).entries())null===Hb||void 0===Hb||Hb(Cb),ab[Kb]=Tb.Ek(eb);const lb={},Nb=Tb.Tk(),sb=new Map;for(const[eb,Kb]of ub(Tb.kk()).entries()){const bb=Nb[eb];sb.has(bb)||(null===Hb||void 0===Hb||Hb(Cb),sb.set(bb,Tb.Ek(bb))),lb[Kb]=sb.get(bb)}Tb.ek();const xb=Array.from(Tb.zk()),zb=[],Pb=[],gb=(bb,Lb)=>new Uint8ClampedArray(mb.buffer,bb,Lb).slice();if(Sb){for(let bb=0;bb<xb.length;bb++)null===Hb||void 0===Hb||Hb(Cb),Tb.Jk(bb),Tb.gk(),zb.push(Sb.dataUrl(new Uint8Array(mb.buffer,Tb.Mk(),Tb.uk()))),Sb.onSheet(bb,gb(Tb.Pk(),Tb.qk()));Tb.pk()}const Jb=Tb.jk();for(let eb=Jb;eb<Jb+Tb.ak();eb++)null===Hb||void 0===Hb||Hb(Cb),zb.push(Tb.Ek(eb)),Pb.push(gb(Tb.Bk(eb),Tb.Ok(eb)));return{assets:{rotatedBlockTextures:ab,animatedBlockTextures:lb,blockAtlasArr:zb,blockAtlasPixels:Pb,armourAtlas:Tb.Ek(Tb.ik()),imagesPerAtlas:xb,blockAtlasWidth:Tb.xk()},layerCap:Tb.hk()?Vb:0,warnings:Tb.warnings(),generator:Tb}}(Lb,bb.inputs,bb.isDefaultPack,{sources:bb.sources,names:bb.names,sourceOfName:bb.sourceOfName},bb.maxLayerWidth,Zb,bb.sheetLayers>0?{layers:bb.sheetLayers,onSheet:Rb,dataUrl:vb}:void 0);yb=Hb,cb.postMessage({type:"required",assets:Qb,layerCap:Yb,warnings:Vb},Qb.blockAtlasPixels.map((bb=>bb.buffer)))}self.onmessageerror=()=>{cb.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=bb=>{let{data:Lb}=bb;try{"required"===Lb.type?db(Lb):function(){if(!yb)throw new Error("No required assets to follow");const{colours:bb,warnings:Lb}=function(bb){return bb.Kk(),{colours:{blocks:bb.lk(),counts:bb.Nk(),values:bb.sk()},warnings:bb.warnings()}}(yb);cb.postMessage({type:"optional",...bb,warnings:Lb},[bb.counts.buffer,bb.values.buffer])}()}catch(Qb){const bb=Eb(Qb),Lb=Qb instanceof WebAssembly.RuntimeError?`wasm trapped (${bb})`:bb;cb.postMessage({type:"failed",reason:Lb,stack:Qb instanceof Error?Qb.stack:void 0})}}})();', "Worker", void 0, Qb.p + "generation.worker.cf6d1a83.worker.js")
     }
-    const iF = {
-      scriptUrl: uF(new IF.U(IF(56358))),
-      wasmBinaryUrl: uF(new IF.U(IF(56363)))
-    };
-    var bF = IF(2729),
-      oF = IF(38730),
-      rF = IF.n(oF);
+    var fb = Qb(39095),
+      mb = Qb(5298),
+      Ab = Qb(5320),
+      Fb = Qb(5313),
+      wb = Qb(5274);
 
-    function GF() {
-      return rF()('(()=>{class FF extends Error{}function cF(cF,IF){const KF=cF._malloc(IF);if(0===KF)throw new FF(`Draco: the decoder\'s heap refused ${IF} bytes`);return KF}function IF(IF,KF,sF,AF){let uF=null,iF=null,bF=null;try{uF=new IF.Decoder,iF=new IF.DecoderBuffer,iF.Init(KF,KF.byteLength);let oF=0;const rF=uF.GetEncodedGeometryType(iF);if(rF===IF.TRIANGULAR_MESH){const cF=new IF.Mesh;bF=cF;const KF=uF.DecodeBufferToMesh(iF,cF);if(!KF.ok()||0===cF.ptr)throw new FF(KF.error_msg());oF=3*cF.num_faces()}else{if(rF!==IF.POINT_CLOUD)throw new FF(`Draco: Cannot decode invalid geometry type ${rF}`);{const cF=new IF.PointCloud;bF=cF;const KF=uF.DecodeBufferToPointCloud(iF,cF);if(!KF.ok()||!cF.ptr)throw new FF(KF.error_msg())}}const GF=bF.num_points();if(GF!==AF.vertices||oF!==AF.indices)throw new FF(`Draco: decoded ${GF} vertices and ${oF} indices, the accessors declare ${AF.vertices} and ${AF.indices}`);const kF=function(FF){return{[FF.DT_FLOAT32]:Float32Array,[FF.DT_INT8]:Int8Array,[FF.DT_INT16]:Int16Array,[FF.DT_INT32]:Int32Array,[FF.DT_UINT8]:Uint8Array,[FF.DT_UINT16]:Uint16Array,[FF.DT_UINT32]:Uint32Array}}(IF),QF=[];for(const cF of Object.keys(sF)){const IF=sF[cF],KF=AF.components[cF],iF=uF.GetAttributeByUniqueId(bF,IF);if(!iF||0===iF.ptr)throw new FF(`Draco: no attribute with id ${IF} (${cF})`);const oF=iF.data_type();if(!kF[oF])throw new FF(`Draco: Cannot decode invalid data type ${oF}`);if(iF.num_components()!==KF)throw new FF(`Draco: ${cF} decodes to ${iF.num_components()} components, its accessor declares ${KF}`);QF.push([cF,iF,kF[oF]])}let YF=null;if(rF===IF.TRIANGULAR_MESH){const FF=4*oF,KF=cF(IF,FF);try{uF.GetTrianglesUInt32Array(bF,FF,KF),YF=new Uint32Array(oF),YF.set(new Uint32Array(IF.HEAPF32.buffer,KF,oF))}finally{IF._free(KF)}}const zF=[];for(const[FF,KF,sF]of QF){const AF=KF.num_components(),iF=GF*AF,oF=iF*sF.BYTES_PER_ELEMENT,rF=cF(IF,oF);try{uF.GetAttributeDataArrayForAllPoints(bF,KF,KF.data_type(),oF,rF),zF.push({kind:FF,data:new sF(IF.HEAPF32.buffer,rF,iF).slice(),size:AF,byteOffset:KF.byte_offset(),byteStride:KF.byte_stride(),normalized:KF.normalized()})}finally{IF._free(rF)}}return{indices:YF,attributes:zF,totalVertices:GF}}finally{bF&&IF.destroy(bF),iF&&IF.destroy(iF),uF&&IF.destroy(uF)}}const KF=self;let sF=null;self.onmessage=FF=>{let{data:cF}=FF;if("init"===cF.id){try{importScripts(cF.url),sF=DracoDecoderModule({wasmBinary:cF.wasmBinary}),KF.postMessage({id:"initDone"})}catch(oF){KF.postMessage({id:"initError",message:oF instanceof Error?oF.message:String(oF)})}return}const{seq:AF,data:uF,attributeIds:iF,expected:bF}=cF;sF?sF.then((FF=>{try{const cF=IF(FF,uF,iF,bF),sF=cF.attributes.map((FF=>FF.data.buffer));cF.indices&&sF.push(cF.indices.buffer),KF.postMessage({id:"decoded",seq:AF,...cF},sF)}catch(oF){KF.postMessage({id:"decodeError",seq:AF,message:oF instanceof Error?oF.message:String(oF)})}}),(FF=>{KF.postMessage({id:"decodeError",seq:AF,message:FF instanceof Error?FF.message:String(FF)})})):KF.postMessage({id:"decodeError",seq:AF,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, IF.p + "dracoDecode.worker.596a38c6.worker.js")
+    function Xb(bb) {
+      return "" === bb ? [] : bb.split("\0")
     }
-    var kF = IF(120),
-      QF = IF(5685),
-      YF = IF(980);
-    const zF = 2;
-    const BF = 1e3;
-    let JF = null,
-      SF = null;
-    const VF = [],
-      tF = [];
-    let RF = 0;
-    const pF = {
-      decodes: 0,
-      workersStarted: 0,
-      mostWorkers: 0
-    };
-    let fF = null;
 
-    function MF() {
-      if (!JF) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
-      const {
-        scriptUrl: FF,
-        wasmBinaryUrl: cF
-      } = JF;
-      return SF ??= (0, bF.G)(cF), SF.catch((() => {
-        SF = null
-      })), pF.workersStarted++, Promise.all([SF, (0, YF.n)()]).then((cF => {
-        let [IF] = cF;
-        return new Promise(((cF, KF) => {
-          const sF = new GF;
-          sF.onerror = FF => {
-            sF.onmessage = null, sF.onerror = null, sF.terminate(), KF(new Error("Draco: the decode worker failed to start" + (FF.message ? `: ${FF.message}` : " (its script did not load)")))
-          }, sF.onmessage = FF => {
-            let {
-              data: IF
-            } = FF;
-            sF.onmessage = null, sF.onerror = null, "initDone" === IF.id ? cF(sF) : (sF.terminate(), KF(new Error(`Draco: ${"initError"===IF.id?IF.message:"the worker did not start"}`)))
-          };
-          const AF = IF.slice().buffer,
-            uF = {
-              id: "init",
-              url: FF,
-              wasmBinary: AF
+    function Gb(bb) {
+      if ("" !== bb)
+        for (const Lb of bb.split("\n")) console.error(Lb)
+    }
+
+    function Tb(bb, Lb) {
+      return async function(bb, Lb) {
+        const Qb = Object.keys(bb),
+          Yb = [],
+          Vb = new Map,
+          Hb = new Uint32Array(Qb.length);
+        for (const [Sb, rb] of Qb.entries()) {
+          const {
+            url: Lb
+          } = bb[rb];
+          Vb.has(Lb) || (Vb.set(Lb, Yb.length), Yb.push(Lb)), Hb[Sb] = Vb.get(Lb)
+        }
+        return {
+          sources: await Lb(Yb),
+          names: Qb.join("\0"),
+          sourceOfName: Hb
+        }
+      }(bb, (async bb => {
+        const Qb = await async function(bb, Lb) {
+          const Qb = new AbortController,
+            Yb = () => {
+              Qb.abort()
             };
-          sF.postMessage(uF, [AF])
-        }))
-      }))
-    }
-
-    function eF(FF) {
-      const cF = VF.indexOf(FF); - 1 !== cF && VF.splice(cF, 1);
-      const IF = tF.shift();
-      IF && LF(IF)
-    }
-
-    function DF(FF, cF) {
-      FF.busy = !0, FF.releaseTimer && (clearTimeout(FF.releaseTimer), FF.releaseTimer = null);
-      FF.worker.then((IF => {
-        const KF = RF++;
-        IF.onmessage = sF => {
-          let {
-            data: AF
-          } = sF;
-          if (("decoded" === AF.id || "decodeError" === AF.id) && AF.seq === KF) {
-            if (IF.onmessage = null, IF.onerror = null, "decoded" === AF.id) return pF.decodes++, cF.resolve({
-              indices: AF.indices,
-              attributes: AF.attributes,
-              totalVertices: AF.totalVertices
-            }), void(() => {
-              const cF = tF.shift();
-              cF ? DF(FF, cF) : (FF.busy = !1, FF.releaseTimer = setTimeout((() => {
-                const cF = VF.indexOf(FF); - 1 !== cF && VF.splice(cF, 1), FF.worker.then((FF => {
-                  FF.terminate()
-                }))
-              }), BF))
-            })();
-            IF.terminate(), cF.reject(new Error(AF.message)), eF(FF)
-          }
-        }, IF.onerror = KF => {
-          IF.onmessage = null, IF.onerror = null, IF.terminate(), cF.reject(new Error(`Draco: the decode worker failed: ${KF.message}`)), eF(FF)
-        };
-        const sF = {
-          id: "decode",
-          seq: KF,
-          data: cF.data,
-          attributeIds: cF.attributeIds,
-          expected: cF.expected
-        };
-        IF.postMessage(sF, [cF.data.buffer])
-      }), (IF => {
-        cF.reject(IF instanceof Error ? IF : new Error(String(IF))), eF(FF)
-      }))
-    }
-
-    function LF(FF) {
-      const cF = VF.find((FF => !FF.busy));
-      if (cF) DF(cF, FF);
-      else {
-        if (fF ??= (0, QF.c)() ? 1 : function(FF, cF) {
-            const IF = FF ? Math.max(1, Math.min(Math.floor(.5 * FF), 4)) : 1;
-            return cF ? Math.min(IF, zF) : IF
-          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, kF.isMobile)()), VF.length < fF) {
-          const cF = {
-            worker: MF(),
-            busy: !0,
-            releaseTimer: null
-          };
-          return VF.push(cF), pF.mostWorkers = Math.max(pF.mostWorkers, VF.length), void DF(cF, FF)
-        }
-        tF.push(FF)
-      }
-    }
-
-    function CF(FF, cF, IF) {
-      return new Promise(((KF, sF) => {
-        LF({
-          data: new Int8Array(FF.buffer, FF.byteOffset, FF.byteLength).slice(),
-          attributeIds: cF,
-          expected: IF,
-          resolve: KF,
-          reject: sF
-        })
-      }))
-    }
-    var xF = IF(40376),
-      aF = IF(40381),
-      qF = IF(36687),
-      PF = IF(36680);
-    const TF = {
-      index: -1,
-      magFilter: void 0,
-      minFilter: void 0,
-      wrapS: void 0,
-      wrapT: void 0
-    };
-
-    function dF(FF) {
-      const cF = (0, PF.k)(FF.byteLength);
-      if (cF) throw new qF.l(cF);
-      const {
-        json: IF,
-        bin: KF
-      } = (0, qF.v)(FF), sF = (0, PF.h)(IF, KF);
-      if (sF) throw new qF.l(sF);
-      try {
-        return function(FF, cF) {
-          var IF, KF, sF, AF, uF, iF, bF, oF, rF, GF, kF, QF, YF, zF, BF;
-          const JF = new Map,
-            SF = IF => {
-              let KF = JF.get(IF);
-              if (!KF) {
-                var sF;
-                const AF = FF.bufferViews[IF],
-                  uF = null !== (sF = AF.byteOffset) && void 0 !== sF ? sF : 0;
-                KF = {
-                  index: IF,
-                  bytes: cF.subarray(uF, uF + AF.byteLength),
-                  byteStride: AF.byteStride
-                }, JF.set(IF, KF)
-              }
-              return KF
-            },
-            VF = new Map,
-            tF = cF => {
-              let IF = VF.get(cF);
-              if (!IF) {
-                var KF;
-                const sF = FF.accessors[cF];
-                IF = {
-                  index: cF,
-                  count: sF.count,
-                  type: sF.type,
-                  numComponents: qF.n[sF.type],
-                  componentType: sF.componentType,
-                  normalized: null !== (KF = sF.normalized) && void 0 !== KF && KF,
-                  byteOffset: sF.byteOffset,
-                  bufferView: void 0 === sF.bufferView ? null : SF(sF.bufferView),
-                  min: sF.min,
-                  max: sF.max
-                }, VF.set(cF, IF)
-              }
-              return IF
-            },
-            RF = null !== (IF = null === (KF = FF.extensionsUsed) || void 0 === KF ? void 0 : KF.includes("KHR_draco_mesh_compression")) && void 0 !== IF && IF,
-            pF = (null !== (sF = FF.meshes) && void 0 !== sF ? sF : []).map(((cF, IF) => {
-              const KF = cF.primitives.map(((cF, IF) => {
-                var KF, sF, AF;
-                const uF = RF ? null === (KF = cF.extensions) || void 0 === KF ? void 0 : KF.KHR_draco_mesh_compression : void 0;
-                let iF = null;
-                const bF = [];
-                if (uF) {
-                  const IF = {
-                    vertices: FF.accessors[cF.attributes.POSITION].count,
-                    indices: void 0 === cF.indices ? 0 : FF.accessors[cF.indices].count,
-                    components: {}
-                  };
-                  iF = {
-                    bufferView: SF(uF.bufferView),
-                    attributeIds: {},
-                    normalized: {},
-                    expected: IF
-                  };
-                  for (const [KF, sF] of qF.h) {
-                    const AF = uF.attributes[KF];
-                    if (void 0 === AF) continue;
-                    iF.attributeIds[sF] = AF;
-                    const bF = cF.attributes[KF];
-                    var oF;
-                    if (void 0 !== bF) iF.normalized[sF] = null !== (oF = FF.accessors[bF].normalized) && void 0 !== oF && oF, IF.components[sF] = qF.n[FF.accessors[bF].type]
-                  }
-                } else
-                  for (const [FF, rF] of qF.h) {
-                    const IF = cF.attributes[FF];
-                    void 0 !== IF && bF.push({
-                      semantic: FF,
-                      kind: rF,
-                      accessor: tF(IF)
-                    })
-                  }
-                return {
-                  index: IF,
-                  mode: null !== (sF = cF.mode) && void 0 !== sF ? sF : 4,
-                  attributes: bF,
-                  indices: uF || void 0 === cF.indices ? null : tF(cF.indices),
-                  position: void 0 === cF.attributes.POSITION ? null : tF(cF.attributes.POSITION),
-                  material: null !== (AF = cF.material) && void 0 !== AF ? AF : null,
-                  draco: iF
-                }
-              }));
-              return {
-                index: IF,
-                name: cF.name,
-                primitives: KF,
-                extras: cF.extras
-              }
-            })),
-            fF = (null !== (AF = FF.nodes) && void 0 !== AF ? AF : []).map(((FF, cF) => {
-              var IF, KF;
-              return {
-                index: cF,
-                name: FF.name,
-                children: null !== (IF = FF.children) && void 0 !== IF ? IF : [],
-                mesh: null !== (KF = FF.mesh) && void 0 !== KF ? KF : null,
-                translation: FF.translation,
-                rotation: FF.rotation,
-                scale: FF.scale,
-                hasCamera: void 0 !== FF.camera,
-                extras: FF.extras
-              }
-            })),
-            MF = null !== (uF = null === (iF = FF.extensionsUsed) || void 0 === iF ? void 0 : iF.includes("KHR_materials_unlit")) && void 0 !== uF && uF,
-            eF = null !== (bF = null === (oF = FF.extensionsUsed) || void 0 === oF ? void 0 : oF.includes("KHR_texture_transform")) && void 0 !== bF && bF,
-            DF = (null !== (rF = FF.materials) && void 0 !== rF ? rF : []).map(((FF, cF) => {
-              var IF, KF, sF, AF;
-              const uF = FF.pbrMetallicRoughness,
-                iF = null === uF || void 0 === uF ? void 0 : uF.baseColorTexture;
-              return {
-                index: cF,
-                name: FF.name,
-                extras: FF.extras,
-                unlit: MF && void 0 !== (null === (IF = FF.extensions) || void 0 === IF ? void 0 : IF.KHR_materials_unlit),
-                pbr: uF ? {
-                  baseColorFactor: uF.baseColorFactor,
-                  metallicFactor: uF.metallicFactor,
-                  roughnessFactor: uF.roughnessFactor
-                } : null,
-                baseColorTexture: iF ? {
-                  texture: iF.index,
-                  transform: eF && (null === (KF = iF.extensions) || void 0 === KF ? void 0 : KF.KHR_texture_transform) || null
-                } : null,
-                emissiveFactor: FF.emissiveFactor,
-                alphaMode: null !== (sF = FF.alphaMode) && void 0 !== sF ? sF : "OPAQUE",
-                alphaCutoff: FF.alphaCutoff,
-                doubleSided: null !== (AF = FF.doubleSided) && void 0 !== AF && AF
-              }
-            })),
-            LF = (null !== (GF = FF.textures) && void 0 !== GF ? GF : []).map(((cF, IF) => {
-              var KF, sF;
-              const AF = void 0 === cF.sampler ? TF : {
-                index: cF.sampler,
-                ...null === (KF = FF.samplers) || void 0 === KF ? void 0 : KF[cF.sampler]
-              };
-              return {
-                index: IF,
-                sampler: {
-                  index: AF.index,
-                  magFilter: AF.magFilter,
-                  minFilter: AF.minFilter,
-                  wrapS: AF.wrapS,
-                  wrapT: AF.wrapT
-                },
-                image: null !== (sF = cF.source) && void 0 !== sF ? sF : -1
-              }
-            })),
-            CF = (null !== (kF = FF.images) && void 0 !== kF ? kF : []).map(((FF, cF) => ({
-              index: cF,
-              name: FF.name,
-              mimeType: FF.mimeType,
-              bufferView: SF(FF.bufferView)
-            }))),
-            xF = null !== (QF = (0, qF.u)(FF)) && void 0 !== QF ? QF : 0;
-          return {
-            json: FF,
-            rootNodes: null !== (YF = null === (zF = FF.scenes) || void 0 === zF || null === (BF = zF[xF]) || void 0 === BF ? void 0 : BF.nodes) && void 0 !== YF ? YF : [],
-            nodes: fF,
-            meshes: pF,
-            materials: DF,
-            textures: LF,
-            images: CF
-          }
-        }(IF, KF)
-      } catch (AF) {
-        throw AF instanceof qF.j ? AF : new qF.j(`reading the GLB failed: ${AF instanceof Error?AF.message:String(AF)}`)
-      }
-    }
-    async function XF(FF, cF) {
-      var IF, KF;
-      const sF = FF.draco;
-      if (!sF) throw new qF.j("not a Draco primitive");
-      let AF;
-      try {
-        AF = await cF(sF.bufferView.bytes, sF.attributeIds, sF.expected)
-      } catch (oF) {
-        throw new qF.j(`Draco decoding failed: ${oF instanceof Error?oF.message:String(oF)}`)
-      }
-      const {
-        vertices: uF,
-        indices: iF,
-        components: bF
-      } = sF.expected;
-      if (AF.totalVertices !== uF || (null !== (IF = null === (KF = AF.indices) || void 0 === KF ? void 0 : KF.length) && void 0 !== IF ? IF : 0) !== iF || AF.attributes.some((FF => FF.size !== bF[FF.kind] || FF.data.length !== uF * FF.size))) throw new qF.j("Draco decoding gave other counts than the accessors declare");
-      for (const rF of AF.attributes) {
-        const FF = sF.normalized[rF.kind];
-        void 0 !== FF && (rF.normalized = FF)
-      }
-      return AF
-    }
-    const yF = new WeakMap;
-
-    function lF(FF, cF) {
-      var IF;
-      const KF = null !== (IF = yF.get(FF)) && void 0 !== IF ? IF : cF(FF);
-      return yF.set(FF, KF), KF
-    }
-
-    function HF(FF) {
-      const cF = FF.bufferView,
-        IF = 5125 === FF.componentType ? Uint32Array : Uint16Array,
-        KF = cF.bytes.buffer,
-        sF = cF.bytes.byteOffset + (FF.byteOffset || 0);
-      return sF % IF.BYTES_PER_ELEMENT !== 0 ? new IF(KF.slice(sF, sF + FF.count * IF.BYTES_PER_ELEMENT), 0) : new IF(KF, sF, FF.count)
-    }
-
-    function OF(FF, cF) {
-      if (FF.min && FF.max) return [new Float64Array(FF.min), new Float64Array(FF.max)];
-      const IF = cF.find((FF => {
-          let {
-            kind: cF
-          } = FF;
-          return "position" === cF
-        })),
-        KF = IF ? (0, aF.f)(IF, FF.count) : new Float32Array(0);
-      return (0, aF.o)(KF.length / 3, ((FF, cF) => KF[3 * FF + cF]))
-    }
-
-    function UF(FF) {
-      const cF = FF.attributes.map((FF => {
-          var cF, IF;
-          let {
-            kind: KF,
-            accessor: sF
-          } = FF;
-          const {
-            bufferView: AF,
-            numComponents: uF
-          } = sF;
-          if (!AF) {
-            return {
-              kind: KF,
-              data: lF(sF, (() => new Float32Array(uF * sF.count))),
-              offset: 0,
-              stride: 4 * uF,
-              components: uF,
-              glType: 5126,
-              isNormalized: !1
-            }
-          }
-          const iF = null !== (cF = AF.byteStride) && void 0 !== cF ? cF : uF * qF.d[sF.componentType];
-          return {
-            kind: KF,
-            data: AF.bytes,
-            offset: null !== (IF = sF.byteOffset) && void 0 !== IF ? IF : 0,
-            stride: iF,
-            components: uF,
-            glType: sF.componentType,
-            isNormalized: sF.normalized
-          }
-        })),
-        IF = FF.indices,
-        KF = IF && lF(IF, HF),
-        sF = FF.position;
-      return new aF.d(cF, KF, sF.count, ...OF(sF, cF))
-    }
-    const hF = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
-
-    function mF(FF, cF) {
-      const IF = cF.attributes.map((FF => {
-        let {
-          kind: cF,
-          data: IF,
-          size: KF,
-          byteOffset: sF,
-          byteStride: AF,
-          normalized: uF
-        } = FF;
-        return {
-          kind: cF,
-          data: IF,
-          offset: sF,
-          stride: AF,
-          components: KF,
-          glType: 5120 + hF.indexOf(IF.constructor),
-          isNormalized: uF
-        }
-      }));
-      return new aF.d(IF, cF.indices, cF.totalVertices, ...OF(FF.position, IF))
-    }
-
-    function nF(FF) {
-      const cF = FF.lastIndexOf("/");
-      return cF < 0 ? FF : FF.substring(cF + 1)
-    }
-
-    function ZF(FF) {
-      const cF = FF.lastIndexOf("/");
-      return cF < 0 ? "" : FF.substring(0, cF + 1)
-    }
-
-    function jF(FF) {
-      return FF.name || `node${FF.index}`
-    }
-    const NF = {
-        rotation: [0, 1, 0, 0],
-        scale: [1, 1, -1]
-      },
-      wF = {
-        9728: 12,
-        9729: 2,
-        9984: 9,
-        9985: 11,
-        9986: 10
-      },
-      EF = {
-        9728: 1,
-        9729: 7,
-        9984: 4,
-        9985: 5,
-        9986: 8,
-        9987: 6
-      };
-
-    function gF(FF) {
-      var cF, IF, KF, sF;
-      const AF = null !== (cF = FF.minFilter) && void 0 !== cF ? cF : 9987;
-      return 9729 === (null !== (IF = FF.magFilter) && void 0 !== IF ? IF : 9729) ? null !== (KF = wF[AF]) && void 0 !== KF ? KF : 3 : null !== (sF = EF[AF]) && void 0 !== sF ? sF : 4
-    }
-    const WF = {
-      33071: 0,
-      33648: 2
-    };
-
-    function vF(FF) {
-      var cF;
-      return null !== (cF = WF[null !== FF && void 0 !== FF ? FF : 10497]) && void 0 !== cF ? cF : 1
-    }
-
-    function Fc(FF) {
-      return 9728 === FF.minFilter || 9729 === FF.minFilter
-    }
-
-    function cc(FF) {
-      var cF, IF, KF;
-      const sF = Float64Array.from(null !== (cF = FF.scale) && void 0 !== cF ? cF : [1, 1, 1]);
-      return FF.hasCamera && (sF[0] = -1), {
-        translation: Float64Array.from(null !== (IF = FF.translation) && void 0 !== IF ? IF : [0, 0, 0]),
-        rotation: Float64Array.from(null !== (KF = FF.rotation) && void 0 !== KF ? KF : [0, 0, 0, 1]),
-        scale: sF
-      }
-    }
-
-    function Ic(FF, cF) {
-      let {
-        translation: IF,
-        rotation: KF,
-        scale: sF
-      } = FF;
-      const AF = new Float32Array(16);
-      return (0, xF.b)(sF, 0, KF, 0, IF, 0, AF), cF && (0, xF.n)(AF, cF, 0, AF), AF
-    }
-    class Kc {
-      constructor(FF, cF, IF, KF) {
-        this.model = FF, this.decode = cF, this.fileInfo = IF, this.uniqueRootUrl = KF, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
-        const sF = new Set,
-          AF = (cF, IF) => {
-            const KF = FF.nodes[cF];
-            if (this.parents.has(KF)) throw new qF.j(`/nodes/${cF}: Invalid recursive node hierarchy`);
-            this.parents.set(KF, IF);
-            const uF = null === KF.mesh ? [] : FF.meshes[KF.mesh].primitives,
-              iF = uF.map((FF => {
-                const cF = uF.length > 1;
-                return {
-                  name: cF ? `${jF(KF)}_primitive${FF.index}` : jF(KF),
-                  node: KF,
-                  primitive: FF,
-                  part: cF,
-                  geometry: null
-                }
-              }));
-            this.uses.set(KF, iF);
-            const bF = null !== KF.mesh && sF.has(KF.mesh);
-            sF.add(KF.mesh), this.own.set(KF, bF ? [] : iF);
-            for (const FF of KF.children) AF(FF, KF)
-          };
-        for (const uF of FF.rootNodes) AF(uF, null);
-        this.primitives = FF.nodes.flatMap((FF => {
-          var cF;
-          return null !== (cF = this.own.get(FF)) && void 0 !== cF ? cF : []
-        }))
-      }
-      decodeGeometries() {
-        const FF = new Map;
-        return Promise.all(this.primitives.map((async cF => {
-          const {
-            primitive: IF
-          } = cF, KF = IF.draco;
-          let sF = KF ? FF.get(KF.bufferView.index) : Promise.resolve(UF(IF));
-          sF || (sF = XF(IF, this.decode).then((FF => mF(IF, FF))), FF.set(KF.bufferView.index, sF)), cF.geometry = await sF
-        })))
-      }
-      parentOf(FF) {
-        var cF;
-        return null !== (cF = this.parents.get(FF)) && void 0 !== cF ? cF : null
-      }
-      meshesUnder(FF) {
-        const cF = this.model.nodes.filter((FF => this.uses.has(FF)));
-        for (const KF of cF) {
-          const cF = this.uses.get(KF),
-            IF = cF.find((cF => cF.name === FF));
-          if (IF) return 1 === cF.length ? this.subtree(KF) : this.own.get(KF).includes(IF) ? [IF] : []
-        }
-        const IF = cF.find((cF => 1 !== this.uses.get(cF).length && jF(cF) === FF));
-        return IF ? this.subtree(IF) : null
-      }
-      subtree(FF) {
-        return [...this.own.get(FF), ...FF.children.flatMap((FF => this.subtree(this.model.nodes[FF])))]
-      }
-      worldMatrix(FF, cF, IF) {
-        let KF = Ic(cc(cF ? NF : {}), null);
-        const sF = [];
-        for (let uF = FF.part ? FF.node : this.parentOf(FF.node); uF; uF = this.parentOf(uF)) sF.unshift(uF);
-        for (const uF of sF) KF = Ic(cc(uF), KF);
-        const AF = cc(FF.part ? {} : FF.node);
-        return void 0 !== IF && AF.scale.fill(IF), Ic(AF, KF)
-      }
-      floats(FF) {
-        const {
-          vertexAttributes: cF,
-          vertexCount: IF
-        } = FF.geometry;
-        return new Map(cF.map((FF => [FF.kind, (0, aF.f)(FF, IF)])))
-      }
-      imageUrl(FF) {
-        return function(FF, cF, IF) {
-          let {
-            name: KF
-          } = cF;
-          return `data:${FF}${KF}#image${IF}`
-        }(this.uniqueRootUrl, this.fileInfo, FF)
-      }
-      textureDesc(FF, cF) {
-        var IF;
-        let {
-          texture: KF,
-          transform: sF
-        } = FF;
-        const {
-          sampler: AF,
-          image: uF
-        } = this.model.textures[KF], {
-          bufferView: iF,
-          mimeType: bF,
-          name: oF
-        } = this.model.images[uF], rF = sF && {
-          ...sF.offset ? {
-            uOffset: sF.offset[0],
-            vOffset: sF.offset[1]
-          } : {},
-          uRotationCenter: 0,
-          vRotationCenter: 0,
-          ...sF.rotation ? {
-            wAng: -sF.rotation
-          } : {},
-          ...sF.scale ? {
-            uScale: sF.scale[0],
-            vScale: sF.scale[1]
-          } : {}
-        };
-        return {
-          url: this.imageUrl(uF),
-          noMipmap: Fc(AF),
-          invertY: !1,
-          samplingMode: gF(AF),
-          data: {
-            bytes: iF.bytes,
-            mimeType: bF,
-            label: oF,
-            context: `/textures/${KF}`
-          },
-          sets: {
-            wrapU: vF(AF.wrapS),
-            wrapV: vF(AF.wrapT),
-            ...rF,
-            coordinatesIndex: null !== (IF = null === sF || void 0 === sF ? void 0 : sF.texCoord) && void 0 !== IF ? IF : 0,
-            hasAlpha: cF
-          }
-        }
-      }
-    }
-    async function sc(FF, cF, IF, KF, sF, AF) {
-      let uF = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      const iF = function(FF, cF, IF) {
-          return "string" !== typeof cF ? {
-            url: "",
-            rootUrl: FF,
-            name: IF()
-          } : cF ? cF.startsWith("data:") ? {
-            url: cF,
-            rootUrl: FF,
-            name: ""
-          } : FF ? {
-            url: FF + cF,
-            rootUrl: FF,
-            name: cF
-          } : {
-            url: cF,
-            rootUrl: ZF(cF),
-            name: nF(cF)
-          } : {
-            url: FF,
-            rootUrl: ZF(FF),
-            name: nF(FF)
-          }
-        }(IF, FF, sF),
-        bF = {};
-      cF.addPendingData(bF);
-      try {
-        const IF = dF(await async function(FF, cF) {
-            return "string" !== typeof cF ? cF : FF.url.startsWith("data:") ? (0, qF.p)(FF.url) : await (0, qF.t)(FF.url)
-          }(iF, FF)),
-          bF = new Kc(IF, KF, iF, function(FF, cF) {
-            let {
-              rootUrl: IF,
-              name: KF
-            } = FF;
-            return !IF.startsWith("file:") && KF ? IF : `${IF}${cF()}/`
-          }(iF, sF));
-        return await AF(bF), cF.importedMeshesFiles && (cF.loadingPluginName = "sZ", uF && cF.importedMeshesFiles.push(iF.url)), bF
-      } finally {
-        cF.removePendingData(bF)
-      }
-    }
-    var Ac = IF(40491),
-      uc = IF(40358),
-      ic = IF(40876);
-
-    function bc(FF) {
-      if (null === FF || void 0 === FF || !FF.min || !FF.max) return null;
-      const [cF, IF, KF] = FF.min, [sF, AF, uF] = FF.max, {
-        BoundingInfo: iF,
-        vY: bF
-      } = (0, Ac.b)();
-      return new iF(new bF(cF, IF, KF), new bF(sF, AF, uF))
-    }
-
-    function oc(FF) {
-      (0, uc.d)(FF) || (FF.geometry && FF.geometry.useBoundingInfoFromGeometry ? FF._updateBoundingInfo() : FF.refreshBoundingInfo(!0, !0))
-    }
-    class rc {
-      constructor(FF, cF) {
-        this.bB = FF, this.decode = cF, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
-      }
-      viewBytes(FF) {
-        let cF = this.viewData.get(FF.index);
-        return cF || (cF = this.bufferData.then((() => FF.bytes)), this.viewData.set(FF.index, cF)), cF
-      }
-      viewBuffer(FF) {
-        let cF = this.viewBuffers.get(FF.index);
-        return cF || (cF = this.viewBytes(FF).then((FF => new((0, Ac.b)().zG)(this.bB.gY(), FF, !1))), this.viewBuffers.set(FF.index, cF)), cF
-      }
-      vertexBuffer(FF, cF) {
-        const {
-          kind: IF,
-          data: KF
-        } = cF, sF = `${FF.index}:${IF}`;
-        let AF = this.vertexBuffers.get(sF);
-        if (!AF) {
-          const uF = FF.bufferView;
-          AF = uF ? this.viewBuffer(uF).then((FF => this.layoutVertexBuffer(FF, cF))) : Promise.resolve(KF).then((FF => new((0, Ac.b)().VertexBuffer)(this.bB.gY(), FF, IF, !1))), this.vertexBuffers.set(sF, AF)
-        }
-        return AF
-      }
-      layoutVertexBuffer(FF, cF) {
-        let {
-          kind: IF,
-          offset: KF,
-          stride: sF,
-          components: AF,
-          glType: uF,
-          isNormalized: iF
-        } = cF;
-        const bF = this.bB.gY();
-        return new((0, Ac.b)().VertexBuffer)(bF, FF, IF, !1, void 0, sF, void 0, KF, AF, uF, iF, !0, void 0, !0)
-      }
-      load(FF, cF, IF) {
-        const KF = (0, uc.d)(IF),
-          sF = FF => {
-            KF || (IF._delayInfo = IF._delayInfo || [], -1 === IF._delayInfo.indexOf(FF) && IF._delayInfo.push(FF))
-          },
-          AF = cF.draco;
-        if (AF) {
-          for (const FF in AF.attributeIds) sF(FF);
-          let uF = this.dracoGeometry.get(AF.bufferView.index);
-          return uF || (uF = this.viewBytes(AF.bufferView).then((async () => {
-            let sF;
-            try {
-              sF = await XF(cF, this.decode)
-            } catch (bF) {
-              throw new qF.j(`${FF}: ${bF instanceof Error?bF.message:String(bF)}`)
-            }
-            const AF = mF(cF, sF);
-            if (KF) return AF;
-            const uF = bc(cF.position),
-              iF = new((0, Ac.b)().MirroredGeometry)(IF.name, this.bB);
-            uF && (iF._boundingInfo = uF, iF.useBoundingInfoFromGeometry = !0), AF.indexData && iF.setIndices(AF.indexData);
-            for (const FF of AF.vertexAttributes) iF.setVerticesBuffer(this.layoutVertexBuffer(FF.data, FF), AF.vertexCount);
-            return iF.link(AF), iF
-          })), this.dracoGeometry.set(AF.bufferView.index, uF)), uF
-        }
-        const uF = [],
-          iF = UF(cF);
-        if (KF) return IF.isUnIndexed = !iF.indexData, IF.hasVertexAlpha = (0, ic.g)(cF), Promise.resolve(iF);
-        const bF = new((0, Ac.b)().MirroredGeometry)(IF.name, this.bB),
-          {
-            indexData: oF
-          } = iF;
-        oF ? uF.push(this.viewBytes(cF.indices.bufferView).then((() => {
-          bF.setIndices(oF)
-        }))) : IF.isUnIndexed = !0;
-        for (const [rF, {
-            kind: GF,
-            accessor: kF
-          }] of cF.attributes.entries()) sF(GF), uF.push(this.vertexBuffer(kF, iF.vertexAttributes[rF]).then((FF => {
-          if ("position" === FF.getKind()) {
-            const FF = bc(kF);
-            FF && (bF._boundingInfo = FF, bF.useBoundingInfoFromGeometry = !0)
-          }
-          bF.setVerticesBuffer(FF, iF.vertexCount)
-        })));
-        return (0, ic.g)(cF) && (IF.hasVertexAlpha = !0), Promise.all(uF).then((() => (bF.link(iF), bF)))
-      }
-    }
-    var Gc, kc = IF(40294),
-      Qc = IF(40068),
-      Yc = IF(40889),
-      zc = IF(40173),
-      Bc = IF(40261),
-      Jc = IF(2707),
-      Sc = IF(40225);
-
-    function Vc(FF, cF) {
-      FF.metadata = FF.metadata || {};
-      const IF = FF._internalMetadata = FF._internalMetadata || {},
-        KF = IF.sZ = IF.sZ || {};
-      (KF.pointers = KF.pointers || []).push(cF)
-    }
-
-    function tc(FF, cF) {
-      if (cF && Object.keys(cF).length > 0) {
-        const IF = FF.metadata = FF.metadata || {};
-        (IF.sZ = IF.sZ || {}).extras = cF
-      }
-    }
-
-    function Rc(FF, cF) {
-      cF.position = FF.translation ? Qc.vY.FromArray(FF.translation) : Qc.vY.Zero(), cF.rotationQuaternion = FF.rotation ? Qc.Quaternion.FromArray(FF.rotation) : Qc.Quaternion.Identity(), cF.HG = FF.scale ? Qc.vY.FromArray(FF.scale) : Qc.vY.One()
-    }
-    class pc {
-      constructor(FF, cF) {
-        if (this.bB = FF, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, cF) {
-          const cF = FF.gY(),
-            IF = FF.Iw.add((() => {
-              this.dispose()
-            })),
-            KF = cF.EY.add((() => {
-              for (const FF of [...this.geometries, ...this.meshes, ...this.textures]) FF._rebuild()
-            }));
-          this.release = () => {
-            FF.Iw.remove(IF), cF.EY.remove(KF)
-          }
-        }
-      }
-      getNodes() {
-        return [...this.meshes, ...this.transformNodes]
-      }
-      addAllToScene() {
-        if (this.release) {
-          this.release(), this.release = null;
-          for (const FF of this.meshes) this.bB.tuF(FF);
-          for (const FF of this.materials) this.bB.addMaterial(FF);
-          for (const FF of this.geometries) this.bB.addGeometry(FF);
-          for (const FF of this.transformNodes) this.bB.addTransformNode(FF);
-          for (const FF of this.textures) this.bB.addTexture(FF)
-        }
-      }
-      dispose() {
-        var FF;
-        for (const cF of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
-          for (const FF of cF.slice()) FF.dispose();
-          cF.length = 0
-        }
-        null === (FF = this.release) || void 0 === FF || FF.call(this), this.release = null
-      }
-    }
-    class fc {
-      constructor(FF, cF, IF, KF, sF, AF, uF) {
-        this.asset = FF, this.bB = cF, this.tree = IF, this.geometryData = sF, this.materials = AF, this.lite = uF, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = KF ? IF : null
-      }
-      create(FF) {
-        if (this.lite) return FF();
-        const cF = this.bB;
-        cF._blockEntityCollection = !!this.container;
-        try {
-          const cF = FF();
-          return this.container && (cF._parentContainer = this.container), cF
-        } finally {
-          cF._blockEntityCollection = !1
-        }
-      }
-      node(FF, cF) {
-        return this.create((() => this.lite ? cF ? (0, Yc.f)(this.lite, FF) : (0, Yc.s)(this.lite, FF) : cF ? new((0, Ac.b)().Mesh)(FF, this.bB) : new((0, Ac.b)().TransformNode)(FF, this.bB)))
-      }
-      async load() {
-        var FF;
-        this.asset.model.json.nodes && this.createRoot();
-        const cF = this.lite ? null : this.bB,
-          IF = null !== (FF = null === cF || void 0 === cF ? void 0 : cF.blockMaterialDirtyMechanism) && void 0 !== FF && FF;
-        let KF;
-        cF && (cF.blockMaterialDirtyMechanism = !0);
-        try {
-          KF = this.loadScene()
-        } finally {
-          null === cF || void 0 === cF || cF._forceBlockMaterialDirtyMechanism(IF)
-        }
-        await KF;
-        const {
-          root: sF,
-          tree: AF
-        } = this;
-        sF && (sF.pR(!0), AF.meshes.push(sF), AF.rootNodes.push(sF));
-        for (const iF of this.asset.model.nodes) {
-          const FF = this.nodeObjects.get(iF.index);
-          FF && ["TransformNode", "LiteNode"].includes(FF.getClassName()) && AF.transformNodes.push(FF);
-          for (const cF of null !== (uF = this.nodePrimitives.get(iF.index)) && void 0 !== uF ? uF : []) {
-            var uF;
-            AF.meshes.push(cF);
-            const FF = cF.geometry;
-            FF && !AF.geometries.includes(FF) && AF.geometries.push(FF)
-          }
-        }
-      }
-      createRoot() {
-        const FF = this.node("__root__", !0);
-        this.root = FF, FF.pR(!1), this.bB.useRightHandedSystem || Rc(NF, FF)
-      }
-      loadScene() {
-        const FF = [];
-        for (const cF of this.asset.model.rootNodes) FF.push(this.loadNode(this.asset.model.nodes[cF], (FF => {
-          FF.parent = this.root
-        })));
-        return FF.push(Promise.resolve()), Promise.all(FF).then((() => {}))
-      }
-      loadNode(FF, cF) {
-        const IF = `/nodes/${FF.index}`,
-          KF = [],
-          sF = sF => {
-            if (Vc(sF, IF), Rc(FF, sF), FF.hasCamera && !this.bB.useRightHandedSystem) {
-              const {
-                HG: FF
-              } = sF;
-              FF.set(-1, FF.y, FF.z)
-            }
-            for (const cF of FF.children) KF.push(this.loadNode(this.asset.model.nodes[cF], (FF => {
-              FF.parent = sF
-            })));
-            (IF => {
-              tc(IF, FF.extras), cF(IF)
-            })(sF)
-          };
-        if (null === FF.mesh) {
-          const cF = this.node(jF(FF), !1);
-          this.nodeObjects.set(FF.index, cF), sF(cF)
-        } else {
-          const cF = this.asset.model.meshes[FF.mesh];
-          KF.push(this.loadMesh(`/meshes/${cF.index}`, FF, cF, sF))
-        }
-        return Promise.all(KF).then((() => {
-          for (const IF of null !== (cF = this.nodePrimitives.get(FF.index)) && void 0 !== cF ? cF : []) {
-            var cF;
-            oc(IF)
-          }
-          return this.nodeObjects.get(FF.index)
-        }))
-      }
-      loadMesh(FF, cF, IF, KF) {
-        const sF = [],
-          AF = jF(cF);
-        if (1 === IF.primitives.length) {
-          const KF = IF.primitives[0];
-          sF.push(this.loadPrimitive(`${FF}/primitives/${KF.index}`, AF, KF, (FF => {
-            this.nodeObjects.set(cF.index, FF), this.nodePrimitives.set(cF.index, [FF])
-          })))
-        } else {
-          const KF = this.node(AF, !1);
-          this.nodeObjects.set(cF.index, KF);
-          const uF = [];
-          this.nodePrimitives.set(cF.index, uF);
-          for (const cF of IF.primitives) sF.push(this.loadPrimitive(`${FF}/primitives/${cF.index}`, `${AF}_primitive${cF.index}`, cF, (FF => {
-            FF.parent = KF, uF.push(FF)
-          })))
-        }
-        const uF = this.nodeObjects.get(cF.index);
-        return KF(uF), Promise.all(sF).then((() => uF))
-      }
-      loadPrimitive(FF, cF, IF, KF) {
-        const sF = [],
-          AF = this.node(cF, !0);
-        if (AF.sideOrientation = this.bB.useRightHandedSystem ? zc.e.CounterClockWiseSideOrientation : zc.e.ClockWiseSideOrientation, sF.push(this.geometryData.load(FF, IF, AF).then((FF => {
-            if ((0, uc.d)(AF)) {
-              var cF, IF;
-              const KF = FF;
-              AF.replaceModel(KF, Int32Array.of(0, null !== (cF = null === (IF = KF.indexData) || void 0 === IF ? void 0 : IF.length) && void 0 !== cF ? cF : KF.vertexCount, 0, KF.vertexCount))
-            } else this.create((() => (FF.applyToMesh(AF), FF)))
-          }))), this.materials) {
-          const FF = 0 === IF.mode ? zc.e.PointListDrawMode : zc.e.TriangleFillMode,
-            cF = null === IF.material ? null : this.asset.model.materials[IF.material];
-          sF.push(this.loadMaterial(cF, FF, (FF => {
-            AF.material = FF
-          })))
-        }
-        return Vc(AF, FF), KF(AF), Promise.all(sF).then((() => AF))
-      }
-      loadMaterial(FF, cF, IF) {
-        var KF;
-        const sF = `${null!==(KF=null===FF||void 0===FF?void 0:FF.index)&&void 0!==KF?KF:"default"}:${cF}`;
-        let AF = this.materialData.get(sF);
-        return AF || (AF = this.createMaterial(FF, cF), this.materialData.set(sF, AF)), IF(AF.material), AF.promise
-      }
-      createMaterial(FF, cF) {
-        const IF = FF ? FF.name || `material${FF.index}` : "__GLTFLoader._default",
-          {
-            style: KF,
-            unlit: sF
-          } = this.materials;
-        let AF;
-        const uF = this.create((() => {
-          const uF = (0, Sc.e)({
-            name: IF,
-            bB: this.bB,
-            sets: {
-              ...(0, ic.d)(this.asset, FF, KF, sF),
-              fillMode: cF
-            },
-            unrendered: !0
-          });
-          return AF = uF.model, uF.mirror
-        }));
-        let iF = Promise.resolve();
-        if (FF) {
-          const cF = `/materials/${FF.index}`,
-            KF = AF.diffuseTexture;
-          if (KF && !KF.mirror) iF = new Promise((FF => setTimeout(FF)));
-          else if (KF) {
-            const sF = KF.mirror;
-            sF._parentContainer = this.container, sF.name = `${IF} (Base Color)`, Vc(sF, `${cF}${FF.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(sF), iF = (0, Bc.C)(KF)
-          }
-          tc(uF, FF.extras), Vc(uF, cF)
-        }
-        return this.tree.materials.push(uF), {
-          material: uF,
-          promise: iF
-        }
-      }
-    }
-
-    function Mc() {
-      kc.f.dracoDecodes = pF.decodes, kc.f.dracoWorkersStarted = pF.workersStarted, kc.f.dracoMostWorkers = pF.mostWorkers
-    }
-    async function ec(FF, cF, IF, sF, AF) {
-      try {
-        return await async function(FF, cF, IF, sF, AF, uF) {
-          var iF;
-          let bF;
-          const oF = null === (iF = (0, Jc.h)()) || void 0 === iF ? void 0 : iF.UG,
-            rF = null !== oF && void 0 !== oF && oF.tz && cF === oF.vN() ? oF : null,
-            GF = AF && !rF;
-          return await sc(FF, cF, IF, sF, KF.c, (FF => (bF = new pc(cF, GF), new fc(FF, cF, bF, GF, new rc(cF, sF), uF, rF).load())), !AF), bF
-        }(FF, cF, IF, CF, sF, AF)
-      } finally {
-        Mc()
-      }
-    }
-    async function Dc(FF, cF, IF, sF) {
-      try {
-        return await sc(FF, cF, IF, CF, KF.c, (FF => sF(FF, new rc(cF, CF))))
-      } finally {
-        Mc()
-      }
-    }
-    Gc = iF, JF || (JF = {
-      scriptUrl: new URL(Gc.scriptUrl, location.href).href,
-      wasmBinaryUrl: new URL(Gc.wasmBinaryUrl, location.href).href
-    })
-  },
-  38730: FF => {
-    FF.exports = function(FF, cF, IF, KF) {
-      var sF = self || window;
-      try {
-        try {
-          var AF;
+          Lb.addEventListener("abort", Yb);
           try {
-            AF = new sF.Blob([FF])
-          } catch (oF) {
-            (AF = new(sF.BlobBuilder || sF.WebKitBlobBuilder || sF.MozBlobBuilder || sF.MSBlobBuilder)).append(FF), AF = AF.getBlob()
+            const Lb = await Promise.all(bb.map((async bb => {
+              try {
+                const Lb = await fetch(bb, {
+                  signal: Qb.signal
+                });
+                if (!Lb.ok) throw new Error(`HTTP ${Lb.status}`);
+                return [bb, await Lb.blob()]
+              } catch (Lb) {
+                throw Qb.abort(), new Ab.m(Ab.l.Fetch, `fetching ${bb} failed: ${(0,Fb.h)(Lb)}`)
+              }
+            })));
+            return new Map(Lb)
+          } finally {
+            Lb.removeEventListener("abort", Yb)
           }
-          var uF = sF.URL || sF.webkitURL,
-            iF = uF.createObjectURL(AF),
-            bF = new sF[cF](iF, IF);
-          return uF.revokeObjectURL(iF), bF
-        } catch (oF) {
-          return new sF[cF]("data:application/javascript,".concat(encodeURIComponent(FF)), IF)
+        }(bb.filter((bb => !bb.startsWith("data:"))), Lb);
+        return Promise.all(bb.map((bb => {
+          var Lb;
+          return (0, wb.c)(null !== (Lb = Qb.get(bb)) && void 0 !== Lb ? Lb : bb)
+        })))
+      }))
+    }
+
+    function kb(bb, Lb) {
+      const Qb = Ab.m.from(bb, Lb ? Ab.l.Optional : Ab.l.Error);
+      return Qb.code !== Ab.l.Fetch && Qb.code !== Ab.l.Error && (0, mb.d)(Qb.message), Qb
+    }
+
+    function ib(bb) {
+      return bb.message ? new Error(`the texture worker failed: ${bb.message}`) : new Ab.m(Ab.l.Load, "the texture worker failed to start")
+    }
+    class ab {
+      constructor(bb) {
+        this.worker = bb, this.failure = void 0, this.abandonStep = null, bb.addEventListener("error", (bb => {
+          bb.preventDefault(), this.failure ??= ib(bb)
+        }))
+      }
+      static async generateRequired(bb, Lb, Qb, Hb) {
+        let Sb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ab.e,
+          mb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const wb = (0, fb.m)();
+        if (null !== wb) throw kb(new Ab.m(Ab.l.Load, wb), !1);
+        let Xb;
+        const ib = new AbortController;
+        try {
+          Xb = new ab(function() {
+            try {
+              return new rb
+            } catch (bb) {
+              throw new Ab.m(Ab.l.Load, `the texture worker failed to start: ${(0,Fb.h)(bb)}`)
+            }
+          }());
+          const wb = (0, fb.b)().catch((bb => {
+              throw new Ab.m(Ab.l.Load, function(bb) {
+                return `the texture module didn't load (${(0,Fb.h)(bb)})`
+              }(bb))
+            })),
+            kb = (async () => {
+              const Hb = function(bb, Lb, Qb) {
+                const Yb = [],
+                  Vb = new Map,
+                  Hb = bb => {
+                    let Lb = Vb.get(bb);
+                    return void 0 === Lb && (Lb = Yb.length, Yb.push(bb), Vb.set(bb, Lb)), Lb
+                  },
+                  Sb = [],
+                  rb = [],
+                  fb = new Map,
+                  mb = (bb, Lb) => {
+                    const Qb = "object" === typeof bb && null !== bb && "animTextures" in bb ? bb.animTextures : void 0;
+                    if (!Array.isArray(Qb) || !Qb.every((bb => "string" === typeof bb))) throw new Error(`Block ${Lb} has textureInfo the encoding doesn't cover`);
+                    Sb.push(Qb.length, ...Qb.map(Hb))
+                  };
+                let Ab = 0;
+                for (const Xb in bb) {
+                  const Lb = bb[Xb];
+                  Sb.push(Hb(Xb));
+                  const Qb = (Lb.transTex ? 1 : 0) | (Lb.lX ? 2 : 0) | (Lb.particlesIgnoreBlack ? 4 : 0),
+                    Yb = "string" === typeof Lb.itemTexture ? Hb(Lb.itemTexture) : 4294967295,
+                    Vb = `${Qb},${Yb}`,
+                    Fb = Lb.textureInfo,
+                    wb = fb.get(Fb);
+                  if ((null === wb || void 0 === wb ? void 0 : wb.fields) !== Vb)
+                    if (fb.set(Fb, {
+                        entry: Ab++,
+                        fields: Vb
+                      }), Sb.push(1, Qb, Yb), "string" === typeof Fb) Sb.push(1, Hb(Fb));
+                    else if (Array.isArray(Fb)) {
+                    Sb.push(3, Fb.length);
+                    for (const bb of Fb) "string" === typeof bb ? Sb.push(0, Hb(bb)) : "number" === typeof bb ? (Sb.push(2, rb.length), rb.push(bb)) : (Sb.push(1), mb(bb, Xb))
+                  } else Fb ? (Sb.push(2), mb(Fb, Xb)) : Sb.push(0);
+                  else Sb.push(0, wb.entry), Ab++
+                }
+                const Fb = [];
+                for (const Xb in Lb) Fb.push(Hb(Xb), Lb[Xb]);
+                const wb = new Uint32Array(Qb.map(Hb));
+                return {
+                  strings: Yb.join("\0"),
+                  blocks: new Uint32Array(Sb),
+                  numbers: new Float64Array(rb),
+                  index: new Uint32Array(Fb),
+                  armour: wb
+                }
+              }(bb, Lb, Yb.f.map(Vb.i));
+              return {
+                inputs: Hb,
+                sources: await Tb(Qb, ib.signal)
+              }
+            })(),
+            [lb, {
+              inputs: Nb,
+              sources: sb
+            }] = await Promise.all([wb, kb]),
+            xb = [Nb.blocks.buffer, Nb.numbers.buffer, Nb.index.buffer, Nb.armour.buffer, sb.sourceOfName.buffer];
+          for (const bb of sb.sources) xb.push(bb.buffer);
+          const zb = [],
+            {
+              assets: Pb,
+              layerCap: gb,
+              warnings: Jb
+            } = await Xb.request({
+              type: "required",
+              module: lb,
+              inputs: Nb,
+              isDefaultPack: Hb,
+              maxLayerWidth: Sb,
+              sheetLayers: mb,
+              ...sb
+            }, xb, ((bb, Lb) => {
+              zb[bb] = Lb
+            }));
+          return mb > 0 && (Pb.blockAtlasPixels = function(bb, Lb) {
+            const Qb = [];
+            for (let Yb = 0; Yb < Lb; Yb++) {
+              const Vb = bb[Yb];
+              if (void 0 === Vb) throw new Error(`the texture worker's sheet ${Yb} of ${Lb} didn't arrive`);
+              Qb.push(Vb)
+            }
+            return Qb
+          }(zb, Pb.imagesPerAtlas.length)), Gb(Jb), {
+            assets: Pb,
+            layerCap: gb,
+            worker: Xb
+          }
+        } catch (Nb) {
+          var lb;
+          throw ib.abort(), null === (lb = Xb) || void 0 === lb || lb.terminate(), kb(Nb, !1)
         }
-      } catch (oF) {
-        if (!KF) throw Error("Inline worker is not supported");
-        return new sF[cF](KF, IF)
+      }
+      async generateOptional() {
+        let bb;
+        try {
+          bb = await this.request({
+            type: "optional"
+          }, [])
+        } catch (Lb) {
+          throw kb(Lb, !0)
+        } finally {
+          this.terminate()
+        }
+        return Gb(bb.warnings),
+          function(bb) {
+            let {
+              blocks: Lb,
+              counts: Qb,
+              values: Yb
+            } = bb;
+            const Vb = {};
+            let Hb = 0;
+            for (const [Sb, rb] of Xb(Lb).entries()) {
+              const bb = [];
+              for (let Lb = 0; Lb < Qb[Sb]; Lb++, Hb += 3) bb.push([Yb[Hb], Yb[Hb + 1], Yb[Hb + 2]]);
+              Vb[rb] = bb
+            }
+            return Vb
+          }(bb)
+      }
+      terminate() {
+        var bb;
+        this.worker.terminate(), null === (bb = this.abandonStep) || void 0 === bb || bb.call(this)
+      }
+      request(bb, Lb, Qb) {
+        return new Promise(((Yb, Vb) => {
+          if (void 0 !== this.failure) return void Vb(this.failure);
+          let Hb = Ab.o.None,
+            Sb = 0,
+            rb = null;
+          const fb = () => {
+            var bb;
+            null === (bb = rb) || void 0 === bb || bb.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+          };
+          this.abandonStep = () => {
+            fb(), Vb(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = Lb => {
+            let {
+              data: mb
+            } = Lb;
+            var Fb;
+            if ("progress" === mb.type) return Hb = mb.stage, Sb = mb.wasmBytes, void(null === (Fb = rb) || void 0 === Fb || Fb.restart(Hb === Ab.o.Generating ? Ab.g : Ab.i));
+            "sheet" === mb.type && Qb ? Qb(mb.sheet, mb.pixels) : (fb(), "failed" === mb.type ? Vb(mb.moduleLoad ? new Ab.m(Ab.l.Load, mb.reason) : function(bb, Lb) {
+              let {
+                reason: Qb,
+                stack: Yb
+              } = bb;
+              const Vb = new Error(lb(Qb, Lb));
+              void 0 !== Yb && (Vb.stack = Yb);
+              return Vb
+            }(mb, Sb)) : mb.type !== bb.type ? Vb(new Error(`the texture worker answered ${mb.type} to ${bb.type}`)) : Yb(mb))
+          }, this.worker.onerror = bb => {
+            fb(), Vb(ib(bb))
+          }, this.worker.onmessageerror = () => {
+            fb(), Vb(new Error("the texture worker's answer couldn't be read"))
+          };
+          try {
+            this.worker.postMessage(bb, Lb), rb = (0, Ab.p)((() => {
+              fb();
+              const Lb = new Ab.m("required" === bb.type ? `${Ab.l.Stalled}${Hb}` : Ab.l.Optional, lb("the texture worker stopped responding", Sb));
+              Vb(Lb)
+            }))
+          } catch (mb) {
+            fb(), Vb(mb)
+          }
+        }))
       }
     }
+
+    function lb(bb, Lb) {
+      return Lb > 0 ? `${bb}, its module's memory ${Math.round(Lb/2**20)} MiB` : bb
+    }
   },
-  56363: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  39103: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Yb,
+      i: () => Vb,
+      l: () => Hb,
+      p: () => Sb
+    });
+    const Yb = 1024,
+      Vb = 1024 * Yb;
+
+    function Hb(bb) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, bb / Vb)))
+    }
+
+    function Sb(bb) {
+      return (bb / Vb).toFixed(1)
+    }
   },
-  56358: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
+  39088: bb => {
+    bb.exports = function(bb, Lb, Qb, Yb) {
+      var Vb = self || window;
+      try {
+        try {
+          var Hb;
+          try {
+            Hb = new Vb.Blob([bb])
+          } catch (mb) {
+            (Hb = new(Vb.BlobBuilder || Vb.WebKitBlobBuilder || Vb.MozBlobBuilder || Vb.MSBlobBuilder)).append(bb), Hb = Hb.getBlob()
+          }
+          var Sb = Vb.URL || Vb.webkitURL,
+            rb = Sb.createObjectURL(Hb),
+            fb = new Vb[Lb](rb, Qb);
+          return Sb.revokeObjectURL(rb), fb
+        } catch (mb) {
+          return new Vb[Lb]("data:application/javascript,".concat(encodeURIComponent(bb)), Qb)
+        }
+      } catch (mb) {
+        if (!Yb) throw Error("Inline worker is not supported");
+        return new Vb[Lb](Yb, Qb)
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

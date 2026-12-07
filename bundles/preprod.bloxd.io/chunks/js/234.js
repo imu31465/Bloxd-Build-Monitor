@@ -1,31 +1,66 @@
 export const id = 234;
 export const ids = [234];
 export const modules = {
-  36207: (FF, cF, IF) => {
-    IF.d(cF, {
-      parseShaderPack: () => KF
+  36551: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      compilePagePack: () => Ab,
+      prefetchCompiler: () => fb,
+      reconcileHint: () => mb
     });
+    var Yb = Qb(8637),
+      Vb = Qb(8682),
+      Hb = Qb(4895),
+      Sb = Qb(8671),
+      rb = Qb(8678);
 
-    function KF(FF) {
-      var cF, IF;
-      const KF = FF.get("shaderPackUrl"),
-        sF = null !== (cF = FF.get("shaderPackMode")) && void 0 !== cF ? cF : "strict";
-      if (null === KF) {
-        if (FF.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
-        return null
-      }
-      if ("lite" !== FF.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(FF) {
-          return "strict" === FF || "allow" === FF
-        }(sF)) throw new Error(`Unknown shaderPackMode "${sF}" - use strict or allow`);
-      const AF = (null !== (IF = FF.get("variants")) && void 0 !== IF ? IF : "").split(",").find((FF => FF.trim().startsWith("liteShaderPack")));
-      if (void 0 !== AF) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${AF.trim()}`);
+    function fb() {
+      (0, Yb.loadPageShaderPackCompiler)()
+    }
+    async function mb() {
+      const bb = await (0, Yb.loadPageShaderPackCompiler)();
+      await (bb ? (0, Vb.reconcileStoredShaderPackHint)(bb) : (0, Vb.forgetShaderPackActiveHint)())
+    }
+    async function Ab(bb) {
+      var Lb;
+      const Qb = await (0, Yb.loadPageShaderPackCompiler)();
+      if (!Qb) return {
+        status: "none"
+      };
+      const fb = await (0, rb.withCurrentPreset)(bb, Qb);
+      let mb = null;
+      const Ab = () => mb ??= Qb.f4((0, Vb.storedShaderPackFiles)(fb), (0, Hb.shaderPackTextures)()),
+        Fb = await (0, Sb.e)(fb, Qb, Ab),
+        wb = (0, Vb.storedPackOutcome)(Fb, Qb);
+      if ("none" === wb.kind || void 0 !== (null === (Lb = bb.validation) || void 0 === Lb ? void 0 : Lb.failedInGame)) return {
+        status: "none"
+      };
+      const Xb = Ab();
+      if ("blocked" === wb.kind) return {
+        status: "blocked",
+        messageKey: wb.messageKey,
+        variants: 0 === Xb.errors.length ? Xb.variants : null
+      };
+      if (Xb.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Xb.errors), {
+        status: "none"
+      };
+      const {
+        name: Gb,
+        keepCircleShadows: Tb
+      } = Fb.manifest, kb = (0, rb.isShaderPackPreset)(Fb.preset) ? Fb.preset : void 0;
       return {
-        url: KF,
-        mode: sF
+        status: "active",
+        pack: {
+          name: Gb,
+          variants: Xb.variants,
+          keepCircleShadows: !0 === Tb,
+          ...kb && {
+            preset: kb,
+            presetCopy: Fb
+          }
+        }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

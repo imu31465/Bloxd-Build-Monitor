@@ -1,400 +1,406 @@
-export const id = 79;
-export const ids = [79];
+export const id = 80;
+export const ids = [80];
 export const modules = {
-  42191: (FF, cF, IF) => {
-    function KF(FF) {
-      return void 0 === FF ? void 0 : [FF[0], FF[1], FF[2]]
+  42849: (bb, Lb, Qb) => {
+    function Yb(bb) {
+      return void 0 === bb ? void 0 : [bb[0], bb[1], bb[2]]
     }
 
-    function sF(FF) {
-      const cF = FF.particles;
+    function Vb(bb) {
+      const Lb = bb.particles;
       return {
         opts: {
-          texture: cF.texture,
-          capacity: cF.capacity,
-          minLifeTime: cF.minLifeTime,
-          maxLifeTime: cF.maxLifeTime,
-          minSize: cF.minSize,
-          maxSize: cF.maxSize,
-          minEmitPower: cF.minEmitPower,
-          maxEmitPower: cF.maxEmitPower,
-          emitRate: cF.emitRate,
-          gravity: KF(cF.gravity),
-          dir1: KF(cF.dir1),
-          dir2: KF(cF.dir2),
-          colorGradients: cF.colorGradients,
-          blendMode: cF.blendMode
+          texture: Lb.texture,
+          capacity: Lb.capacity,
+          minLifeTime: Lb.minLifeTime,
+          maxLifeTime: Lb.maxLifeTime,
+          minSize: Lb.minSize,
+          maxSize: Lb.maxSize,
+          minEmitPower: Lb.minEmitPower,
+          maxEmitPower: Lb.maxEmitPower,
+          emitRate: Lb.emitRate,
+          gravity: Yb(Lb.gravity),
+          dir1: Yb(Lb.dir1),
+          dir2: Yb(Lb.dir2),
+          colorGradients: Lb.colorGradients,
+          blendMode: Lb.blendMode
         },
-        half: [cF.width / 2, cF.height / 2, cF.depth / 2]
+        half: [Lb.width / 2, Lb.height / 2, Lb.depth / 2]
       }
     }
-    IF.d(cF, {
-      d: () => sF
+    Qb.d(Lb, {
+      e: () => Vb
     })
   },
-  40278: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => AF,
-      d: () => oF,
-      e: () => bF,
-      g: () => uF
+  40830: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Hb,
+      e: () => mb,
+      h: () => fb,
+      k: () => Sb
     });
-    var KF = IF(147);
-    const sF = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0.06},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      AF = "PetRoot";
-    let uF = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      iF = sF;
+    var Yb = Qb(134);
+    const Vb = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      Hb = "PetRoot";
+    let Sb = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      rb = Vb;
     new Map, new Map, new Map;
 
-    function bF(FF) {
-      var cF;
-      return null !== (cF = (0, KF.d)(uF, FF)) && void 0 !== cF ? cF : null
+    function fb(bb) {
+      var Lb;
+      return null !== (Lb = (0, Yb.b)(Sb, bb)) && void 0 !== Lb ? Lb : null
     }
 
-    function oF(FF) {
-      var cF;
-      return null !== (cF = (0, KF.d)(iF, FF)) && void 0 !== cF ? cF : null
+    function mb(bb) {
+      var Lb;
+      return null !== (Lb = (0, Yb.b)(rb, bb)) && void 0 !== Lb ? Lb : null
     }
   },
-  41680: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => sF,
-      f: () => AF
+  42316: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      e: () => Hb
     });
-    const KF = new WeakMap;
+    const Yb = new WeakMap;
 
-    function sF(FF, cF) {
-      return KF.set(FF, cF), FF
+    function Vb(bb, Lb) {
+      return Yb.set(bb, Lb), bb
     }
 
-    function AF(FF) {
-      var cF;
-      return null !== (cF = KF.get(FF)) && void 0 !== cF ? cF : null
+    function Hb(bb) {
+      var Lb;
+      return null !== (Lb = Yb.get(bb)) && void 0 !== Lb ? Lb : null
     }
   },
-  44566: (FF, cF, IF) => {
-    function KF(FF, cF, IF) {
-      return new Promise((KF => {
-        const sF = setTimeout((() => {
-            AF(), KF(null)
-          }), IF),
-          AF = cF((() => {
-            clearTimeout(sF);
-            const cF = FF();
-            KF(null === cF ? null : function(FF) {
-              if (0 === FF.width || 0 === FF.height) return null;
-              const cF = document.createElement("canvas");
-              cF.width = FF.width, cF.height = FF.height;
-              const IF = cF.getContext("2d");
-              return IF ? (IF.drawImage(FF, 0, 0), cF) : null
-            }(cF))
+  45290: (bb, Lb, Qb) => {
+    function Yb(bb, Lb, Qb) {
+      return new Promise((Yb => {
+        const Vb = setTimeout((() => {
+            Hb(), Yb(null)
+          }), Qb),
+          Hb = Lb((() => {
+            clearTimeout(Vb);
+            const Lb = bb();
+            Yb(null === Lb ? null : function(bb) {
+              if (0 === bb.width || 0 === bb.height) return null;
+              const Lb = document.createElement("canvas");
+              Lb.width = bb.width, Lb.height = bb.height;
+              const Qb = Lb.getContext("2d");
+              return Qb ? (Qb.drawImage(bb, 0, 0), Lb) : null
+            }(Lb))
           }))
       }))
     }
-    IF.d(cF, {
-      e: () => KF
+    Qb.d(Lb, {
+      b: () => Yb
     })
   },
-  38800: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => KF,
-      g: () => AF
+  39152: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Yb,
+      h: () => Hb
     });
-    const KF = 4e5,
-      sF = 2;
+    const Yb = 4e5,
+      Vb = 2;
 
-    function AF(FF, cF, IF) {
-      let [AF, uF] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [FF, cF], iF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : KF, bF = Math.min(Number.isFinite(IF) && IF > 0 ? IF : 1, sF);
-      const oF = Math.max(0, AF, FF) * Math.max(0, uF, cF) * bF * bF;
-      return oF > iF && (bF *= Math.sqrt(iF / oF)), [Math.max(1, Math.floor(Math.max(0, FF) * bF)), Math.max(1, Math.floor(Math.max(0, cF) * bF))]
+    function Hb(bb, Lb, Qb) {
+      let [Hb, Sb] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [bb, Lb], rb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Yb, fb = Math.min(Number.isFinite(Qb) && Qb > 0 ? Qb : 1, Vb);
+      const mb = Math.max(0, Hb, bb) * Math.max(0, Sb, Lb) * fb * fb;
+      return mb > rb && (fb *= Math.sqrt(rb / mb)), [Math.max(1, Math.floor(Math.max(0, bb) * fb)), Math.max(1, Math.floor(Math.max(0, Lb) * fb))]
     }
   },
-  55894: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      WasmPreviewHost: () => Hc,
-      pageBuiltInAnimationPack: () => kF,
-      pagePreviews: () => bc,
-      previewModule: () => Fc
+  56735: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      WasmPreviewHost: () => qL,
+      pageBuiltInAnimationPack: () => wb,
+      pagePreviews: () => AL,
+      previewModule: () => LL
     });
-    var KF = IF(2729),
-      sF = IF(750);
-    const AF = "[bloxd-wasm-client]";
+    var Yb = Qb(2979),
+      Vb = Qb(753);
+    const Hb = "[bloxd-wasm-client]";
 
-    function uF(FF) {
-      const cF = {
+    function Sb(bb) {
+      const Lb = {
         wasm: "unknown",
-        client: String(sF.e)
+        client: String(Vb.e)
       };
       try {
-        var IF;
-        cF.wasm = null !== (IF = null === FF || void 0 === FF ? void 0 : FF.rk()) && void 0 !== IF ? IF : cF.wasm
+        var Qb;
+        Lb.wasm = null !== (Qb = null === bb || void 0 === bb ? void 0 : bb.WF()) && void 0 !== Qb ? Qb : Lb.wasm
       } catch {}
-      return cF
+      return Lb
     }
-    async function iF(FF) {
-      if (FF.length < 2 || 31 !== FF[0] || 139 !== FF[1]) return FF;
+    async function rb(bb) {
+      if (bb.length < 2 || 31 !== bb[0] || 139 !== bb[1]) return bb;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: cF
-        } = await Promise.resolve().then((() => IF(4507)));
-        return cF(FF)
+          ungzip: Lb
+        } = await Promise.resolve().then((() => Qb(4926)));
+        return Lb(bb)
       }
-      const cF = new Blob([FF]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(cF).arrayBuffer())
+      const Lb = new Blob([bb]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(Lb).arrayBuffer())
     }
 
-    function bF(FF, cF, KF, sF) {
-      Promise.resolve().then((() => IF(39033))).then((IF => {
+    function fb(bb, Lb, Yb, Vb) {
+      Promise.resolve().then((() => Qb(39413))).then((Qb => {
         let {
-          reportDataLoadFailure: AF
-        } = IF;
-        AF(FF, cF, KF, sF)
-      }), (cF => {
-        console.warn(`${AF} ${FF} didn't load, and the report couldn't be sent`, KF.error, cF)
+          reportDataLoadFailure: Hb
+        } = Qb;
+        Hb(bb, Lb, Yb, Vb)
+      }), (Lb => {
+        console.warn(`${Hb} ${bb} didn't load, and the report couldn't be sent`, Yb.error, Lb)
       }))
     }
-    const oF = [3e4, 12e4, 3e5];
-    class rF {
-      constructor(FF) {
-        this.deps = FF, this.loading = null, this.reported = !1, this.retries = 0, this.resolveSet = () => {}, this.set = new Promise((FF => {
-          this.resolveSet = FF
+    const mb = [3e4, 12e4, 3e5];
+    class Ab {
+      constructor(bb) {
+        this.deps = bb, this.loading = null, this.reported = !1, this.retries = 0, this.resolveSet = () => {}, this.set = new Promise((bb => {
+          this.resolveSet = bb
         }))
       }
-      provide(FF) {
-        return this.loading ??= this.load(FF), this.loading
+      provide(bb) {
+        return this.loading ??= this.load(bb), this.loading
       }
       whenSet() {
         return this.set
       }
-      async load(FF) {
-        const cF = uF(FF),
-          IF = await async function(FF, cF) {
-            let IF;
+      async load(bb) {
+        const Lb = Sb(bb),
+          Qb = await async function(bb, Lb) {
+            let Qb;
             try {
-              IF = await FF()
-            } catch (KF) {
+              Qb = await bb()
+            } catch (Yb) {
               return {
                 stage: "fetch",
-                error: KF
+                error: Yb
               }
             }
             try {
-              return cF(IF) ? null : {
+              return Lb(Qb) ? null : {
                 stage: "decode",
                 error: null
               }
-            } catch (KF) {
+            } catch (Yb) {
               return {
                 stage: "decode",
-                error: KF
+                error: Yb
               }
             }
-          }((() => this.deps.fetch()), (cF => {
-            const IF = FF.PuF(cF);
-            return IF && this.resolveSet(cF), IF
+          }((() => this.deps.fetch()), (Lb => {
+            const Qb = bb.Urb(Lb);
+            return Qb && this.resolveSet(Lb), Qb
           }));
-        if (null !== IF) {
-          if ("fetch" === IF.stage) {
+        if (null !== Qb) {
+          if ("fetch" === Qb.stage) {
             this.loading = null;
-            const cF = oF[this.retries++];
-            void 0 !== cF && this.deps.later((() => {
-              this.provide(FF)
-            }), cF)
+            const Lb = mb[this.retries++];
+            void 0 !== Lb && this.deps.later((() => {
+              this.provide(bb)
+            }), Lb)
           }
-          this.reported || (this.reported = !0, this.deps.onFailed(IF, cF))
+          this.reported || (this.reported = !0, this.deps.onFailed(Qb, Lb))
         }
       }
     }
-    let GF = null;
+    let Fb = null;
 
-    function kF() {
-      return GF ??= new rF({
-        fetch: async () => iF(await (0, KF.G)(QF(), {
+    function wb() {
+      return Fb ??= new Ab({
+        fetch: async () => rb(await (0, Yb.G)(Xb(), {
           priority: "low"
         })),
-        onFailed: (FF, cF) => {
-          bF("builtInAnimations", QF(), FF, cF)
+        onFailed: (bb, Lb) => {
+          fb("builtInAnimations", Xb(), bb, Lb)
         },
-        later: (FF, cF) => {
-          setTimeout(FF, cF)
+        later: (bb, Lb) => {
+          setTimeout(bb, Lb)
         }
-      }), GF
+      }), Fb
     }
 
-    function QF() {
-      return IF(55900)
+    function Xb() {
+      return Qb(56737)
     }
-    var YF = IF(2727),
-      zF = IF(1400),
-      BF = IF(996),
-      JF = IF(988),
-      SF = IF(1032),
-      VF = IF(6506),
-      tF = IF(38960),
-      RF = IF(38991),
-      pF = IF(44206),
-      fF = (IF(39059), IF(38795)),
-      MF = IF(39135),
-      eF = IF(39142),
-      DF = IF(39149),
-      LF = IF(38977),
-      CF = IF(44217),
-      xF = IF(44219),
-      aF = IF(38953),
-      qF = IF(44129),
-      PF = IF(44155),
-      TF = IF(39171),
-      dF = IF(44161),
-      XF = IF(44213),
-      yF = IF(38807),
-      lF = IF(38748),
-      HF = IF(2721),
-      OF = IF(38800);
-    const UF = "[bloxd-previews]",
-      hF = "their module trapped elsewhere",
-      mF = 0,
-      nF = 1,
-      ZF = 2,
-      jF = 3,
-      NF = 1,
-      wF = 2,
-      EF = 3,
-      gF = 0,
-      WF = 1,
-      vF = 2;
+    var Gb = Qb(2975),
+      Tb = Qb(1484),
+      kb = Qb(1016),
+      ib = Qb(1014),
+      ab = Qb(1050),
+      lb = Qb(6814),
+      Nb = Qb(39343),
+      sb = Qb(39374),
+      xb = Qb(44931),
+      zb = (Qb(39452), Qb(39147)),
+      Pb = Qb(39540),
+      gb = Qb(39543),
+      Jb = Qb(39551),
+      eb = Qb(39353),
+      Kb = Qb(44943),
+      pb = Qb(44952),
+      Mb = Qb(39335),
+      ob = Qb(44862),
+      jb = Qb(44882),
+      Ib = Qb(39573),
+      Eb = Qb(44892),
+      Ob = Qb(44938),
+      Bb = Qb(39195),
+      hb = Qb(39109),
+      tb = Qb(2972),
+      Cb = Qb(39152);
+    const qb = "[bloxd-previews]",
+      ub = "their module trapped elsewhere",
+      cb = "it has no renderer build",
+      yb = 0,
+      Wb = 1,
+      Db = 2,
+      Ub = 3,
+      Zb = 1,
+      nb = 2,
+      vb = 3,
+      Rb = 0,
+      db = 1,
+      bL = 2;
 
-    function Fc(FF) {
-      const cF = FF,
-        IF = (0, tF.P)(FF),
-        KF = (0, tF.m)(FF);
-      return null !== IF && null !== KF && "function" === typeof cF.euF && "function" === typeof cF.CuF && "function" === typeof cF.quF && "function" === typeof cF.wZ ? cF : null
+    function LL(bb) {
+      const Lb = bb,
+        Qb = (0, Nb.Y)(bb),
+        Yb = (0, Nb.j)(bb);
+      return null !== Qb && null !== Yb && "function" === typeof Lb.Crb && "function" === typeof Lb.crb && "function" === typeof Lb.Drb && "function" === typeof Lb.Frb ? Lb : null
     }
 
-    function cc() {
-      return IF(55905)
+    function QL() {
+      return Qb(56744)
     }
-    async function Ic(FF, cF, KF) {
-      var sF;
-      let AF = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      "lost" === FF && (0, aF.u)();
-      const iF = await (0, aF.P)();
-      if (null === iF || (0, tF.q)(iF) || (0, aF.e)()) return;
-      const bF = "webgpu" === iF.backend;
-      if (!bF && "lost" !== FF) return;
-      const oF = bF && (0, JF.o)(iF.adapter, null !== KF && void 0 !== KF ? KF : null, "lost" === FF, AF),
-        rF = null !== (sF = "lost" === FF ? (0, RF.m)((0, YF.R)() ? (0, tF.P)((0, YF.B)()) : null) : void 0) && void 0 !== sF ? sF : cF,
-        GF = bF ? (0, tF._)(FF, void 0, (0, RF.e)(rF)) : (0, SF.p)() ? null : SF.g;
-      if (null === GF) {
-        (0, aF.n)();
+    async function YL(bb, Lb, Yb) {
+      var Vb;
+      let Hb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      "lost" === bb && (0, Mb.x)();
+      const rb = await (0, Mb.L)();
+      if (null === rb || (0, Nb.k)(rb) || (0, Mb.e)()) return;
+      const fb = "webgpu" === rb.backend;
+      if (!fb && "lost" !== bb) return;
+      const mb = fb && (0, ib.s)(rb.adapter, null !== Yb && void 0 !== Yb ? Yb : null, "lost" === bb, Hb),
+        Ab = null !== (Vb = "lost" === bb ? (0, sb.k)((0, Gb.R)() ? (0, Nb.Y)((0, Gb.D)()) : null) : void 0) && void 0 !== Vb ? Vb : Lb,
+        Fb = fb ? (0, Nb.jb)(bb, void 0, (0, sb.d)(Ab)) : (0, ab.q)() ? null : ab.e;
+      if (null === Fb) {
+        (0, Mb.p)();
         try {
-          await async function(FF, cF, KF, sF, AF) {
+          await async function(bb, Lb, Yb, Vb, Hb) {
             let {
-              restoreLost: iF,
-              adapterRemembered: bF
-            } = AF;
-            const oF = (0, YF.R)(),
+              restoreLost: rb,
+              adapterRemembered: fb
+            } = Hb;
+            const mb = (0, Gb.R)(),
               {
-                flushCrashReports: rF,
-                reportRenderReload: GF
-              } = await Promise.resolve().then((() => IF(39033)));
-            GF(FF.backend, sF, uF(oF ? (0, YF.B)() : null), {
+                flushCrashReports: Ab,
+                reportRenderReload: Fb
+              } = await Promise.resolve().then((() => Qb(39413)));
+            Fb(bb.backend, Vb, Sb(mb ? (0, Gb.D)() : null), {
               from: "home",
-              cause: cF,
-              restoreLost: iF,
-              adapterRemembered: bF,
-              ...Kc(FF, cF, KF)
-            }), await rF(PF.e)
-          }(iF, FF, rF, null !== KF && void 0 !== KF ? KF : "start_failed" === FF ? 0 : 1, {
-            restoreLost: AF,
-            adapterRemembered: oF
+              cause: Lb,
+              restoreLost: rb,
+              adapterRemembered: fb,
+              ...VL(bb, Lb, Yb)
+            }), await Ab(jb.b)
+          }(rb, bb, Ab, null !== Yb && void 0 !== Yb ? Yb : "start_failed" === bb ? 0 : 1, {
+            restoreLost: Hb,
+            adapterRemembered: mb
           })
-        } catch (QF) {
-          console.warn(`${UF} ${iF.backend} failed at home (${FF}), and its report couldn't be sent`, QF)
-        }(0, PF.l)()
+        } catch (Xb) {
+          console.warn(`${qb} ${rb.backend} failed at home (${bb}), and its report couldn't be sent`, Xb)
+        }(0, jb.h)()
       } else {
-        var kF;
-        const cF = Kc(iF, FF, rF),
-          KF = `${bF?"WebGPU":"WebGL"} failed at home (${FF}${void 0===cF.error?"":`: ${cF.error instanceof Error?cF.error.message:(0,lF.n)(cF.error)}`}) and ${GF}`;
-        console.warn(`${UF} ${KF}: the previews stop`, null !== (kF = cF.error) && void 0 !== kF ? kF : ""), (0, aF.r)({
-          why: KF,
-          webgpu: bF
+        var wb;
+        const Lb = VL(rb, bb, Ab),
+          Yb = `${fb?"WebGPU":"WebGL"} failed at home (${bb}${void 0===Lb.error?"":`: ${Lb.error instanceof Error?Lb.error.message:(0,hb.i)(Lb.error)}`}) and ${Fb}`;
+        console.warn(`${qb} ${Yb}: the previews stop`, null !== (wb = Lb.error) && void 0 !== wb ? wb : ""), (0, Mb.s)({
+          why: Yb,
+          webgpu: fb
         });
         try {
           const {
-            countRenderLost: KF
-          } = await Promise.resolve().then((() => IF(39033)));
-          KF(FF, cF.error, cF.context)
-        } catch (zF) {
-          console.warn(`${UF} ${iF.backend} failed at home (${FF}), and its count couldn't be sent`, zF)
+            countRenderLost: Yb
+          } = await Promise.resolve().then((() => Qb(39413)));
+          Yb(bb, Lb.error, Lb.context)
+        } catch (Tb) {
+          console.warn(`${qb} ${rb.backend} failed at home (${bb}), and its count couldn't be sent`, Tb)
         }
       }
     }
 
-    function Kc(FF, cF, IF) {
+    function VL(bb, Lb, Qb) {
       let {
-        adapter: KF
-      } = FF;
+        adapter: Yb
+      } = bb;
       return {
-        error: IF,
+        error: Qb,
         context: {
-          adapter: KF,
-          boundAtMs: "start_failed" === cF ? null : (0, aF.J)(),
-          indirectHangs: (0, aF.w)(),
-          restoresSkipped: (0, aF.L)()
+          adapter: Yb,
+          boundAtMs: "start_failed" === Lb ? null : (0, Mb.I)(),
+          indirectHangs: (0, Mb.B)(),
+          restoresSkipped: (0, Mb.K)()
         }
       }
     }
-    async function sc(FF) {
-      if (!(0, YF.R)()) {
-        await (null === FF || void 0 === FF ? void 0 : FF("renderer pick", {
+    let HL = cb;
+    async function SL(bb) {
+      if (!(0, Gb.R)()) {
+        await (null === bb || void 0 === bb ? void 0 : bb("renderer pick", {
           longStep: !0
         }));
-        const cF = await (0, aF.P)();
-        if (null === cF || (0, tF.q)(cF)) return null;
-        const IF = await cF.load();
-        if (await (null === FF || void 0 === FF ? void 0 : FF("renderer instantiation", {
+        const Lb = await (0, Mb.L)();
+        if (null === Lb) return HL = cb, null;
+        if ((0, Nb.k)(Lb)) return HL = function(bb) {
+          return (0, Nb.m)(bb) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${bb.missing.join(", ")}`
+        }(Lb), null;
+        const Qb = await Lb.load();
+        if (await (null === bb || void 0 === bb ? void 0 : bb("renderer instantiation", {
             longStep: !0
-          })), await (0, qF.c)(IF), !(0, YF.R)()) return null
+          })), await (0, ob.c)(Qb), !(0, Gb.R)()) return HL = `its ${Lb.backend} renderer build didn't load`, null
       }
-      return Fc((0, YF.B)())
+      const Lb = LL((0, Gb.D)());
+      return null === Lb && (HL = "its module has no previews"), Lb
     }
-    class Ac {
-      constructor(FF, cF, IF, KF, sF, AF) {
-        this.page = FF, this.host = cF, this.id = IF, this.canvas = KF, this.size = sF, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.settled = [];
-        const uF = {
-            ...AF.images,
-            glbUrl: FF => {
-              var cF;
-              return null !== (cF = this.models.drawnUrl(FF)) && void 0 !== cF ? cF : AF.images.glbUrl(FF)
+    class rL {
+      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
+        this.page = bb, this.host = Lb, this.id = Qb, this.canvas = Yb, this.size = Vb, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.drawnSinceBusy = !1, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [];
+        const Sb = {
+            ...Hb.images,
+            glbUrl: bb => {
+              var Lb;
+              return null !== (Lb = this.models.drawnUrl(bb)) && void 0 !== Lb ? Lb : Hb.images.glbUrl(bb)
             }
           },
-          iF = cF => FF.modelFile(cF);
-        this.images = new pF.f(uF, (FF => {
-          console.warn(`${UF} image ${FF.key.kind}:${FF.key.index}:${FF.key.word} failed`, FF.error)
+          rb = Lb => bb.modelFile(Lb);
+        this.images = new xb.f(Sb, (bb => {
+          console.warn(`${qb} image ${bb.key.kind}:${bb.key.index}:${bb.key.word} failed`, bb.error)
         }), {
-          fetchFile: iF,
-          fetchImage: cF => FF.imageFile(cF)
-        }), FF.startModels(), this.models = new MF.i(AF.files, ((cF, IF) => FF.buildModel(cF, IF)), (FF => {
-          console.warn(`${UF} model file ${FF.file} (${FF.url}) failed`, FF.error)
+          fetchFile: rb,
+          fetchImage: Lb => bb.imageFile(Lb)
+        }), bb.startModels(), this.models = new Pb.h(Hb.files, ((Lb, Qb) => bb.buildModel(Lb, Qb)), (bb => {
+          console.warn(`${qb} model file ${bb.file} (${bb.url}) failed`, bb.error)
         }), {
-          fetchFile: iF,
-          onWritten: (FF, cF) => {
-            this.images.glbWritten(FF, cF)
+          fetchFile: rb,
+          onWritten: (bb, Lb) => {
+            this.images.glbWritten(bb, Lb)
           },
-          onTaken: (FF, cF) => {
-            this.images.glbTaken(FF, cF)
+          onTaken: (bb, Lb) => {
+            this.images.glbTaken(bb, Lb)
           }
-        }), this.write = (FF, cF, IF) => {
+        }), this.write = (bb, Lb, Qb) => {
           if (this.closed) return !0;
-          if (FF === MF.d) {
-            const FF = new DataView(IF.buffer, IF.byteOffset, DF.b),
-              KF = FF.getUint32(0, !0),
-              sF = FF.getUint32(DF.d, !0),
-              AF = this.page.hostCall(vF, (() => this.host.QbF(this.id, KF, cF, IF.subarray(DF.b))));
-            return this.outcomes.push([sF, AF]), !0
+          if (bb === Pb.b) {
+            const bb = new DataView(Qb.buffer, Qb.byteOffset, Jb.b),
+              Yb = bb.getUint32(0, !0),
+              Vb = bb.getUint32(Jb.f, !0),
+              Hb = this.page.hostCall(bL, (() => this.host.pmb(this.id, Yb, Lb, Qb.subarray(Jb.b))));
+            return this.outcomes.push([Vb, Hb]), !0
           }
-          return FF === pF.b && (this.page.hostCall(void 0, (() => {
-            this.host.zbF(this.id, IF)
+          return bb === xb.b && (this.page.hostCall(void 0, (() => {
+            this.host.omb(this.id, Qb)
           })), !0)
         }
       }
@@ -407,546 +413,599 @@ export const modules = {
       get whyStopped() {
         return this.page.whyStopped
       }
-      resize(FF, cF, IF, KF) {
+      resize(bb, Lb, Qb, Yb) {
         if (this.closed) return;
-        const [sF, AF] = (0, OF.g)(FF, cF, this.page.dpr(), IF, KF);
-        sF === this.size[0] && AF === this.size[1] || (this.size = [sF, AF], this.page.hostCall(void 0, (() => {
-          this.host.resize(this.id, sF, AF)
+        const [Vb, Hb] = (0, Cb.h)(bb, Lb, this.page.dpr(), Qb, Yb);
+        Vb === this.size[0] && Hb === this.size[1] || (this.size = [Vb, Hb], this.page.hostCall(void 0, (() => {
+          this.host.resize(this.id, Vb, Hb)
+        })), this.changed())
+      }
+      setMob(bb, Lb, Qb, Yb) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.hmb(this.id, bb, Lb, Qb, Yb))))
+      }
+      setPet(bb, Lb, Qb, Yb) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.qmb(this.id, bb, Lb, Qb, Yb))))
+      }
+      setPlayer(bb, Lb, Qb) {
+        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Emb(this.id, bb, Lb, Qb))))
+      }
+      setCompanions(bb) {
+        var Lb;
+        let {
+          pet: Qb,
+          aura: Yb
+        } = bb;
+        if (this.closed) return;
+        const Vb = null !== (Lb = null === Qb || void 0 === Qb ? void 0 : Qb.model) && void 0 !== Lb ? Lb : -1,
+          Hb = new Float64Array(Qb ? [Qb.scale, ...Qb.offset, Qb.yawOffset, Qb.bobAmplitude, Qb.bobHz] : []),
+          Sb = new Float64Array(Yb ? [...Yb.offset, ...Yb.half] : []);
+        this.changed(), this.page.hostCall(void 0, (() => {
+          var bb, Lb;
+          this.host.Imb(this.id, Vb, Hb, null !== (bb = null === Qb || void 0 === Qb ? void 0 : Qb.flyClip) && void 0 !== bb ? bb : "", null !== (Lb = null === Yb || void 0 === Yb ? void 0 : Yb.opts) && void 0 !== Lb ? Lb : "", Sb)
+        }))
+      }
+      setNametag(bb, Lb, Qb) {
+        this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
+          this.host.tmb(this.id, bb, Lb, Qb)
         })))
       }
-      setMob(FF, cF, IF, KF) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.RbF(this.id, FF, cF, IF, KF))))
-      }
-      setPet(FF, cF, IF, KF) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.MbF(this.id, FF, cF, IF, KF))))
-      }
-      setPlayer(FF, cF, IF) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.SbF(this.id, FF, cF, IF))))
-      }
-      setCompanions(FF) {
-        var cF;
-        let {
-          pet: IF,
-          aura: KF
-        } = FF;
-        if (this.closed) return;
-        const sF = null !== (cF = null === IF || void 0 === IF ? void 0 : IF.model) && void 0 !== cF ? cF : -1,
-          AF = new Float64Array(IF ? [IF.scale, ...IF.offset, IF.yawOffset, IF.bobAmplitude, IF.bobHz] : []),
-          uF = new Float64Array(KF ? [...KF.offset, ...KF.half] : []);
-        this.page.hostCall(void 0, (() => {
-          var FF, cF;
-          this.host.JbF(this.id, sF, AF, null !== (FF = null === IF || void 0 === IF ? void 0 : IF.flyClip) && void 0 !== FF ? FF : "", null !== (cF = null === KF || void 0 === KF ? void 0 : KF.opts) && void 0 !== cF ? cF : "", uF)
-        }))
-      }
-      setNametag(FF, cF, IF) {
-        this.closed || this.page.hostCall(void 0, (() => {
-          this.host.pbF(this.id, FF, cF, IF)
-        }))
-      }
-      setFigure(FF, cF, IF, KF) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.VbF(this.id, FF, cF, IF, KF))))
+      setFigure(bb, Lb, Qb, Yb) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Omb(this.id, bb, Lb, Qb, Yb))))
       }
       replay() {
         return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.replay(this.id))))
       }
       get orbit() {
         if (this.closed) return null;
-        const FF = this.page.hostCall(null, (() => this.host.orbit(this.id)));
-        return null === FF || FF.length < 3 ? null : {
-          alpha: FF[0],
-          beta: FF[1],
-          radius: FF[2]
+        const bb = this.page.hostCall(null, (() => this.host.orbit(this.id)));
+        return null === bb || bb.length < 3 ? null : {
+          alpha: bb[0],
+          beta: bb[1],
+          radius: bb[2]
         }
       }
-      setOrbit(FF) {
+      setOrbit(bb) {
         let {
-          alpha: cF,
-          beta: IF,
-          radius: KF
-        } = FF;
-        this.closed || this.page.hostCall(void 0, (() => {
-          this.host.fbF(this.id, cF, IF, KF)
-        }))
+          alpha: Lb,
+          beta: Qb,
+          radius: Yb
+        } = bb;
+        this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
+          this.host.Cmb(this.id, Lb, Qb, Yb)
+        })))
+      }
+      get skipsFrames() {
+        return this.parked && !this.restaging || this.still && !this.parked && this.holdsPicture
+      }
+      get isSettled() {
+        return this.quiet >= 3 && !this.changedSinceFrame
+      }
+      get holdsPicture() {
+        return this.isSettled && this.drawnSinceBusy
+      }
+      get idleParked() {
+        return this.skipsFrames && !this.loading
+      }
+      get loading() {
+        return (this.page.modelsUnavailable ? 0 : this.models.asking + this.models.unanswered) > 0 || this.images.waiting > 0 || this.images.inFlight > 0
+      }
+      setParked(bb) {
+        this.closed || bb === this.parked || (this.parked = bb, bb ? this.isSettled || this.startRestage() : (this.endRestage(), this.stirIfStill(), this.page.wake()))
+      }
+      setStill(bb) {
+        this.closed || bb === this.still || (this.still = bb, bb || this.page.wake())
+      }
+      stirIfStill() {
+        this.still && !this.closed && (this.quiet = 0, this.drawnSinceBusy = !1, this.page.wake())
       }
       untilSettled() {
-        return this.closed || this.page.isStopped ? Promise.resolve() : (this.quiet = 0, new Promise((FF => {
-          this.settled.push(FF)
+        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((bb => {
+          this.settled.push(bb)
         })))
       }
       packChanged() {
-        this.quiet = 0, this.models.refresh(), (0, CF.g)(this.images)
+        this.changed(), this.quiet = 0, this.models.refresh(), (0, Kb.i)(this.images)
+      }
+      changed() {
+        this.restageIfParked(), this.stirIfStill()
+      }
+      restageIfParked() {
+        this.parked && !this.closed && (this.quiet = 0, this.startRestage())
+      }
+      startRestage() {
+        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, zb.j)(), this.page.wake()
+      }
+      endRestage() {
+        var bb;
+        this.restaging = !1, null === (bb = this.restageHold) || void 0 === bb || bb.call(this), this.restageHold = null
       }
       feed() {
         this.models.drain(this.write);
-        for (const [FF, cF] of this.outcomes) {
-          const IF = cF === gF ? [] : [cF === WF ? FF : (FF | MF.g) >>> 0];
-          this.models.taken(FF, IF)
+        for (const [bb, Lb] of this.outcomes) {
+          const Qb = Lb === Rb ? [] : [Lb === db ? bb : (bb | Pb.f) >>> 0];
+          this.models.taken(bb, Qb)
         }
         this.outcomes.length = 0, this.images.drain(this.write)
       }
-      collect(FF) {
-        let cF = !1;
-        if (FF) {
-          const FF = this.host.LbF(this.id);
-          for (const cF of FF) this.models.request(cF);
-          const IF = this.host.DbF(this.id);
-          IF.length > 0 && this.images.onEvent(IF), cF = FF.length > 0 || IF.length > 0
+      collect(bb) {
+        let Lb = !1;
+        if (bb) {
+          const bb = this.host.ymb(this.id);
+          for (const Lb of bb) this.models.request(Lb);
+          const Qb = this.host.cmb(this.id);
+          Qb.length > 0 && this.images.onEvent(Qb), Lb = bb.length > 0 || Qb.length > 0
         }
-        const IF = this.page.modelsUnavailable ? 0 : this.models.asking + this.models.unanswered,
-          KF = cF || IF > 0 || this.images.waiting > 0 || this.images.inFlight > 0;
-        this.quiet = KF ? 0 : this.quiet + 1, this.quiet >= 3 && this.resolveSettled()
+        this.changedSinceFrame = !1;
+        const Qb = Lb || this.loading;
+        this.quiet = Qb ? 0 : this.quiet + 1, Qb ? this.drawnSinceBusy = !1 : this.page.lastFrameDrew && (this.drawnSinceBusy = !0), this.quiet >= 3 ? (this.endRestage(), this.resolveSettled()) : this.restaging && performance.now() - this.restageStart > 1e4 && this.endRestage()
       }
       close() {
-        this.closed || (this.closed = !0, this.page.closePreview(this), this.resolveSettled())
+        this.closed || (this.closed = !0, this.endRestage(), this.page.closePreview(this), this.resolveSettled())
       }
       abandon() {
-        this.resolveSettled()
+        this.endRestage(), this.resolveSettled()
       }
-      dispose(FF) {
+      dispose(bb) {
         this.page.hostCall(void 0, (() => {
-          const cF = this.host.close(this.id);
-          cF.length > 0 && this.images.onEvent(cF), this.page.isTrapped || FF.quF(this.id)
+          const Lb = this.host.close(this.id);
+          Lb.length > 0 && this.images.onEvent(Lb), this.page.isTrapped || bb.Drb(this.id)
         })), this.images.dispose(), this.canvas.remove()
       }
       resolveSettled() {
-        const FF = this.settled;
+        const bb = this.settled;
         this.settled = [];
-        for (const cF of FF) cF()
+        for (const Lb of bb) Lb()
       }
     }
-    class uc {
-      constructor(FF) {
-        this.deps = FF, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.nextId = 1, this.frameId = null, this.stopped = !1, this.stopCause = null, this.loggedErrors = new Set, this.modelsListener = {
-          onUnavailable: FF => {
-            this.modelsFailed(FF)
+    class fL {
+      constructor(bb) {
+        this.deps = bb, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.nextId = 1, this.frameId = null, this.stopped = !1, this.stopCause = null, this.noHostWhy = cb, this.loggedErrors = new Set, this.modelsListener = {
+          onUnavailable: bb => {
+            this.modelsFailed(bb)
           },
-          onWorkerLost: FF => {
-            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${UF} a model worker was lost: ${FF}`))
+          onWorkerLost: bb => {
+            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${qb} a model worker was lost: ${bb}`))
           },
           onModuleRetry: () => {}
-        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackArgs = null, this.xY = {
-          setShaderPack: (FF, cF, IF, KF, sF) => (this.shaderPackArgs = [FF, cF, IF, KF, sF], this.handOverShaderPack(), !0)
-        }, this.frame = FF => {
+        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackArgs = null, this.FG = {
+          setShaderPack: (bb, Lb, Qb, Yb, Vb) => (this.shaderPackArgs = [bb, Lb, Qb, Yb, Vb], this.handOverShaderPack(), !0)
+        }, this.frame = bb => {
           this.frameId = null;
-          const cF = this.host;
-          if (null !== cF && 0 !== this.previews.size && !this.settleIfTrapped() && !this.stopped)
-            if (this.deps.frameDue(FF)) try {
-              this.drawFrame(cF, FF)
-            } catch (IF) {
-              if (!this.stopIfTrapped(IF) && (this.stop(`their frame threw: ${(0,lF.n)(IF)}`), (0, tF.r)(IF))) return void this.deps.onRenderFailed("frames_refused", IF);
-              console.warn(`${UF} the previews stopped: their frame threw`, IF)
+          const Lb = this.host;
+          if (!(null === Lb || 0 === this.previews.size || this.settleIfTrapped() || this.stopped || this.allSkipFrames))
+            if (this.deps.frameDue(bb)) try {
+              this.drawFrame(Lb, bb)
+            } catch (Qb) {
+              if (!this.stopIfTrapped(Qb) && (this.stop(`their frame threw: ${(0,hb.i)(Qb)}`), (0, Nb.n)(Qb))) return void this.deps.onRenderFailed("frames_refused", Qb);
+              console.warn(`${qb} the previews stopped: their frame threw`, Qb)
             } else this.startFrames()
-        }, FF.pack.onChange((() => {
+        }, bb.pack.onChange((() => {
           this.packChanged()
-        })), FF.game.onGameChange((() => {
-          this.tellInGame()
+        })), bb.game.onGameChange((() => {
+          this.tellInGame(), this.stirStill()
+        })), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
+          "visible" === document.visibilityState && this.stirStill()
         }))
+      }
+      stirStill() {
+        for (const bb of this.previews.values()) bb.stirIfStill()
       }
       packChanged() {
         if (!this.stopped)
-          for (const FF of this.previews.values()) FF.packChanged()
+          for (const bb of this.previews.values()) bb.packChanged()
       }
       dpr() {
         return this.deps.dpr()
       }
       get sessionBound() {
-        var FF, cF;
-        return null !== (FF = null === (cF = this.host) || void 0 === cF ? void 0 : cF.attached()) && void 0 !== FF && FF
+        var bb, Lb;
+        return null !== (bb = null === (Lb = this.host) || void 0 === Lb ? void 0 : Lb.attached()) && void 0 !== bb && bb
       }
       get open() {
         return this.previews.size
       }
       get frameCostMs() {
-        return 0 === this.costs.length ? 0 : this.costs.reduce(((FF, cF) => FF + cF), 0) / this.costs.length
+        return 0 === this.costs.length ? 0 : this.costs.reduce(((bb, Lb) => bb + Lb), 0) / this.costs.length
       }
-      async bindSession(FF, cF, IF) {
-        const KF = this.binding,
-          sF = this.sessionEnds;
+      async bindSession(bb, Lb, Qb) {
+        const Yb = this.binding,
+          Vb = this.sessionEnds;
         try {
-          const AF = this.hostOf(FF);
-          if (!AF.YbF()) {
-            const cF = (0, dF.c)().sampleCount,
-              uF = await IF(cF);
-            if (this.sessionEnds !== sF) return this.keepRendererOfEndedSession(FF, AF, uF, cF, KF), cF;
-            if (!AF.giF(uF)) throw new Error("the page has a renderer already");
-            (0, aF.t)(performance.now()), this.samples = cF, (0, XF.h)((0, tF.m)(FF))
+          const Hb = this.hostOf(bb);
+          if (!Hb.Mmb()) {
+            const Lb = (0, Eb.e)().sampleCount,
+              Sb = await Qb(Lb);
+            if (this.sessionEnds !== Vb) return this.keepRendererOfEndedSession(bb, Hb, Sb, Lb, Yb), Lb;
+            if (!Hb.Fmb(Sb)) throw new Error("the page has a renderer already");
+            (0, Mb.w)(performance.now()), this.samples = Lb, (0, Ob.f)((0, Nb.j)(bb))
           }
-          if (!AF.attach(cF)) throw new Error("the page's renderer is lent to another session");
+          if (!Hb.attach(Lb)) throw new Error("the page's renderer is lent to another session");
           return this.samples
         } finally {
-          this.binding === KF && this.endBinding()
+          this.binding === Yb && this.endBinding()
         }
       }
-      keepRendererOfEndedSession(FF, cF, IF, KF, sF) {
-        if (!this.lastEndReturned || null !== this.binding && this.binding !== sF) try {
-          IF.free()
-        } catch (AF) {
-          console.warn(`${UF} an ended session's renderer didn't free`, AF)
-        } else cF.giF(IF) && ((0, aF.t)(performance.now()), this.samples = KF, (0, XF.h)(this.registryOf(FF)))
+      keepRendererOfEndedSession(bb, Lb, Qb, Yb, Vb) {
+        if (!this.lastEndReturned || null !== this.binding && this.binding !== Vb) try {
+          Qb.free()
+        } catch (Hb) {
+          console.warn(`${qb} an ended session's renderer didn't free`, Hb)
+        } else Lb.Fmb(Qb) && ((0, Mb.w)(performance.now()), this.samples = Yb, (0, Ob.f)(this.registryOf(bb)))
       }
       async beginSession() {
-        var FF;
-        let cF = () => {};
-        const IF = new Promise((FF => {
-          cF = FF
+        var bb;
+        let Lb = () => {};
+        const Qb = new Promise((bb => {
+          Lb = bb
         }));
         this.binding = {
-          done: IF,
-          release: cF
-        }, await (null === (FF = this.opening) || void 0 === FF ? void 0 : FF.catch((() => null)));
-        const KF = this.pageCanvas;
-        return this.pageCanvas = null, KF
+          done: Qb,
+          release: Lb
+        }, await (null === (bb = this.opening) || void 0 === bb ? void 0 : bb.catch((() => null)));
+        const Yb = this.pageCanvas;
+        return this.pageCanvas = null, Yb
       }
-      endSession(FF) {
-        var cF, IF;
-        if (this.sessionEnds++, this.lastEndReturned = FF, this.endBinding(), FF) {
+      endSession(bb) {
+        var Lb, Qb;
+        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = bb, this.endBinding(), bb) {
           try {
-            var KF;
-            null === (KF = this.host) || void 0 === KF || KF.detach()
-          } catch (sF) {
-            return void console.warn(`${UF} the session's core kept the page's renderer`, sF)
-          }!0 === (null === (cF = this.host) || void 0 === cF ? void 0 : cF.attached()) && console.warn(`${UF} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (IF = this.host) || void 0 === IF ? void 0 : IF.YbF()) && (0, XF.h)(this.registryOf(this.module))
+            var Yb;
+            null === (Yb = this.host) || void 0 === Yb || Yb.detach()
+          } catch (Vb) {
+            return void console.warn(`${qb} the session's core kept the page's renderer`, Vb)
+          }!0 === (null === (Lb = this.host) || void 0 === Lb ? void 0 : Lb.attached()) && console.warn(`${qb} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (Qb = this.host) || void 0 === Qb ? void 0 : Qb.Mmb()) && (0, Ob.f)(this.registryOf(this.module))
         }
       }
       endBinding() {
-        var FF;
-        null === (FF = this.binding) || void 0 === FF || FF.release(), this.binding = null
+        var bb;
+        null === (bb = this.binding) || void 0 === bb || bb.release(), this.binding = null
       }
-      async openPreview(FF, cF, IF, KF) {
-        const sF = await this.renderingHost(),
-          AF = this.module;
-        if (null === sF || null === AF) throw new Error("this page can't draw previews: it has no renderer build");
-        if (this.animations ??= this.loadAnimations(sF), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
+      async openPreview(bb, Lb, Qb, Yb) {
+        const Vb = await this.renderingHost(),
+          Hb = this.module;
+        if (null === Vb || null === Hb) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
+        if (this.animations ??= this.loadAnimations(Vb), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
         this.guarded((() => {
-          this.deps.provideBuiltInAnimationPack(AF)
+          this.deps.provideBuiltInAnimationPack(Hb)
         }));
-        const uF = this.nextId++,
-          iF = this.deps.createCanvas(),
-          [bF, oF] = (0, OF.g)(cF, IF, this.deps.dpr(), KF);
-        iF.width = bF, iF.height = oF;
-        if (!this.guarded((() => (AF.CuF(uF, iF), sF.open(uF, bF, oF, FF))))) throw this.hostCall(void 0, (() => {
-          AF.quF(uF)
+        const Sb = this.nextId++,
+          rb = this.deps.createCanvas(),
+          [fb, mb] = (0, Cb.h)(Lb, Qb, this.deps.dpr(), Yb);
+        rb.width = fb, rb.height = mb;
+        if (!this.guarded((() => (Hb.crb(Sb, rb), Vb.open(Sb, fb, mb, bb))))) throw this.hostCall(void 0, (() => {
+          Hb.Drb(Sb)
         })), new Error("the page's renderer is lent to a session that is running");
         this.restartModelsIfFailed();
-        const rF = new Ac(this, sF, uF, iF, [bF, oF], this.deps);
-        return this.previews.set(uF, rF), this.startFrames(), rF
+        const Ab = new rL(this, Vb, Sb, rb, [fb, mb], this.deps);
+        return this.previews.set(Sb, Ab), this.startFrames(), Ab
       }
-      prefetch(FF) {
+      prefetch(bb) {
         if (this.prefetched || !this.mayPrefetch) return;
         this.prefetched = !0;
-        (null === this.module ? this.loadModule(FF) : Promise.resolve(this.module)).then((async cF => {
-          null !== cF && (await (null === FF || void 0 === FF ? void 0 : FF("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
+        (null === this.module ? this.loadModule(bb) : Promise.resolve(this.module)).then((async Lb => {
+          null !== Lb && (await (null === bb || void 0 === bb ? void 0 : bb("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
         }), (() => {}))
       }
-      modelFile(FF) {
-        return this.prefetchedOr(FF, this.deps.fetchModel)
+      modelFile(bb) {
+        return this.prefetchedOr(bb, this.deps.fetchModel)
       }
-      imageFile(FF) {
-        return this.prefetchedOr(FF, KF.G)
+      imageFile(bb) {
+        return this.prefetchedOr(bb, Yb.G)
       }
-      prefetchedOr(FF, cF) {
-        const IF = this.prefetchedFiles.get(FF);
-        return void 0 === IF ? cF(FF) : IF.catch((() => cF(FF)))
+      prefetchedOr(bb, Lb) {
+        const Qb = this.prefetchedFiles.get(bb);
+        return void 0 === Qb ? Lb(bb) : Qb.catch((() => Lb(bb)))
       }
       async prefetchPlayerFiles() {
-        const FF = this.deps.playerFile().then((FF => this.deps.files.url(FF))),
-          cF = await Promise.all([FF, this.deps.images.lifeformAtlasUrl(CF.c)]).catch((() => null));
-        if (null === cF) return;
-        const [IF, KF] = cF, sF = (FF, cF) => {
-          if (null === FF) return;
-          const IF = cF(FF);
-          this.prefetchedFiles.set(FF, IF), IF.catch((() => {
-            this.prefetchedFiles.delete(FF)
+        const bb = this.deps.playerFile().then((bb => this.deps.files.url(bb))),
+          Lb = await Promise.all([bb, this.deps.images.lifeformAtlasUrl(Kb.e)]).catch((() => null));
+        if (null === Lb) return;
+        const [Qb, Yb] = Lb, Vb = (bb, Lb) => {
+          if (null === bb) return;
+          const Qb = Lb(bb);
+          this.prefetchedFiles.set(bb, Qb), Qb.catch((() => {
+            this.prefetchedFiles.delete(bb)
           }))
         };
-        sF(IF, (FF => this.modelFile(FF))), sF(KF, (FF => this.imageFile(FF)))
+        Vb(Qb, (bb => this.modelFile(bb))), Vb(Yb, (bb => this.imageFile(bb)))
       }
-      loadModule(FF) {
-        return this.moduleLoad ??= this.deps.loadModule(FF).then((FF => (null === FF && (this.moduleLoad = null), FF)), (FF => {
-          throw this.moduleLoad = null, FF
+      loadModule(bb) {
+        return this.moduleLoad ??= this.deps.loadModule(bb).then((bb => (null === bb && (this.moduleLoad = null), bb)), (bb => {
+          throw this.moduleLoad = null, bb
         })), this.moduleLoad
       }
       fetchAnimationTable() {
-        return this.animationTable ??= this.deps.fetchAnimations().catch((FF => {
-          throw this.animationTable = null, FF
+        return this.animationTable ??= this.deps.fetchAnimations().catch((bb => {
+          throw this.animationTable = null, bb
         })), this.animationTable
       }
       get modelsUnavailable() {
         return this.unavailable
       }
       startModels() {
-        this.models ??= this.deps.startModels(this.modelsListener).catch((FF => (this.modelsFailed(FF), () => new Promise((() => {})))))
+        this.models ??= this.deps.startModels(this.modelsListener).catch((bb => (this.modelsFailed(bb), () => new Promise((() => {})))))
       }
-      buildModel(FF, cF) {
-        return this.startModels(), this.models.then((IF => IF(FF, cF))).then((FF => this.unavailable ? new Promise((() => {})) : FF))
+      buildModel(bb, Lb) {
+        return this.startModels(), this.models.then((Qb => Qb(bb, Lb))).then((bb => this.unavailable ? new Promise((() => {})) : bb))
       }
       restartModelsIfFailed() {
-        this.unavailable && !this.modelsRestarted && 0 === this.previews.size && (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
+        const bb = [...this.previews.values()].some((bb => !bb.idleParked));
+        !this.unavailable || this.modelsRestarted || bb || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
       }
-      modelsFailed(FF) {
-        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${UF} the model workers didn't start: models won't draw in the previews`, FF))
+      modelsFailed(bb) {
+        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${qb} the model workers didn't start: models won't draw in the previews`, bb))
       }
-      called(FF) {
-        return 0 !== FF && this.logError(FF, 0), FF
+      called(bb) {
+        return 0 !== bb && this.logError(bb, 0), bb
       }
-      closePreview(FF) {
-        this.previews.delete(FF.id), null !== this.module && FF.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null)
+      closePreview(bb) {
+        this.previews.delete(bb.id), null !== this.module && bb.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null)
       }
-      hostOf(FF) {
-        if (null !== this.module && this.module !== FF) throw new Error("a second renderer module on one page");
-        return this.module = FF, null === this.host && (this.host = this.guarded((() => new FF.euF)), this.tellInGame(), this.handOverShaderPack()), this.host
+      hostOf(bb) {
+        if (null !== this.module && this.module !== bb) throw new Error("a second renderer module on one page");
+        return this.module = bb, null === this.host && (this.host = this.guarded((() => new bb.Crb)), this.tellInGame(), this.handOverShaderPack()), this.host
       }
       tellInGame() {
         const {
-          host: FF
+          host: bb
         } = this;
-        null !== FF && this.outsideCall("the game's start or end", (() => {
-          FF.tbF(this.deps.game.inGame())
+        null !== bb && this.outsideCall("the game's start or end", (() => {
+          bb.Bmb(this.deps.game.inGame())
         }))
       }
       handOverShaderPack() {
         const {
-          host: FF,
-          shaderPackArgs: cF
+          host: bb,
+          shaderPackArgs: Lb
         } = this;
-        null !== FF && null !== cF && this.outsideCall("the shader pack's hand-over", (() => {
-          FF.WiF(...cF) || console.warn(`${UF} the host refused the shader pack: previews draw without it at home`)
-        }))
+        null !== bb && null !== Lb && (this.outsideCall("the shader pack's hand-over", (() => {
+          bb.wmb(...Lb) || console.warn(`${qb} the host refused the shader pack: previews draw without it at home`)
+        })), this.stirStill())
       }
-      outsideCall(FF, cF) {
+      outsideCall(bb, Lb) {
         try {
-          this.hostCall(void 0, cF)
-        } catch (IF) {
-          this.stop(`${FF} threw: ${(0,lF.n)(IF)}`), console.warn(`${UF} the previews stopped: ${FF} threw`, IF)
+          this.hostCall(void 0, Lb)
+        } catch (Qb) {
+          this.stop(`${bb} threw: ${(0,hb.i)(Qb)}`), console.warn(`${qb} the previews stopped: ${bb} threw`, Qb)
         }
       }
-      async loadAnimations(FF) {
-        const cF = uF(null),
-          IF = this.module;
+      async loadAnimations(bb) {
+        const Lb = Sb(null),
+          Qb = this.module;
         try {
-          cF.wasm = null === IF ? cF.wasm : this.hostCall(cF.wasm, (() => IF.rk()))
+          Lb.wasm = null === Qb ? Lb.wasm : this.hostCall(Lb.wasm, (() => Qb.WF()))
         } catch {}
-        let KF, sF;
+        let Yb, Vb;
         try {
-          KF = await this.fetchAnimationTable()
-        } catch (AF) {
+          Yb = await this.fetchAnimationTable()
+        } catch (Hb) {
           return void this.deps.onAnimationsFailed({
             stage: "fetch",
-            error: AF
-          }, cF)
+            error: Hb
+          }, Lb)
         }
         if (!this.settleIfTrapped()) {
           try {
-            sF = FF.BbF(KF)
-          } catch (AF) {
-            if (this.stopIfTrapped(AF)) return;
+            Vb = bb.jmb(Yb)
+          } catch (Hb) {
+            if (this.stopIfTrapped(Hb)) return;
             return void this.deps.onAnimationsFailed({
               stage: "decode",
-              error: AF
-            }, cF)
+              error: Hb
+            }, Lb)
           }
-          sF || this.deps.onAnimationsFailed({
+          Vb || this.deps.onAnimationsFailed({
             stage: "decode",
             error: null
-          }, cF)
+          }, Lb)
         }
       }
       async renderingHost() {
-        if (null !== this.binding && await this.binding.done, this.settleIfTrapped()) return null;
-        const FF = this.host;
-        return null !== FF && this.guarded((() => FF.YbF())) ? FF : (this.opening ??= this.openAtHome().finally((() => {
+        if (null !== this.binding && await this.binding.done, this.settleIfTrapped()) return this.noHostWhy = ub, null;
+        const bb = this.host;
+        return null !== bb && this.guarded((() => bb.Mmb())) ? bb : (this.opening ??= this.openAtHome().finally((() => {
           this.opening = null
         })), this.opening)
       }
       async openAtHome() {
-        var FF;
-        const cF = null !== (FF = this.module) && void 0 !== FF ? FF : await this.loadModule();
-        if (null === cF) return null;
-        const IF = this.hostOf(cF),
-          KF = () => this.guarded((() => IF.YbF()));
-        if (KF()) return IF;
-        if (null !== (0, aF.G)() || (0, aF.e)()) return null;
-        const sF = this.deps.createCanvas();
-        sF.width = 1, sF.height = 1;
-        const AF = await this.deps.openExtras();
-        if (this.settleIfTrapped()) return null;
-        const uF = (0, dF.c)().sampleCount;
-        let iF;
+        var bb;
+        const Lb = null !== (bb = this.module) && void 0 !== bb ? bb : await this.loadModule();
+        if (null === Lb) return this.noHostWhy = HL, null;
+        const Qb = this.hostOf(Lb),
+          Yb = () => this.guarded((() => Qb.Mmb()));
+        if (Yb()) return Qb;
+        const Vb = (0, Mb.F)();
+        if (null !== Vb || (0, Mb.e)()) return this.noHostWhy = null !== Vb ? `its renderer was lost at home: ${Vb.why}` : "it is reloading", null;
+        const Hb = this.deps.createCanvas();
+        Hb.width = 1, Hb.height = 1;
+        const Sb = await this.deps.openExtras();
+        if (this.settleIfTrapped()) return this.noHostWhy = ub, null;
+        const rb = (0, Eb.e)().sampleCount;
+        let fb;
         try {
-          iF = await (0, tF.v)(cF, "previewRenderer", sF, uF, yF.b, AF)
-        } catch (bF) {
-          throw bF instanceof LF.e ? this.stopForTrap(bF) : (0, tF.s)(bF) && await this.deps.onRenderFailed("start_failed", bF), bF
+          fb = await (0, Nb.s)(Lb, "previewRenderer", Hb, rb, Bb.e, Sb)
+        } catch (mb) {
+          throw mb instanceof eb.b ? this.stopForTrap(mb) : (0, Nb.o)(mb) && await this.deps.onRenderFailed("start_failed", mb), mb
         }
-        return this.guarded((() => IF.giF(iF))) ? ((0, aF.t)(performance.now()), this.samples = uF, this.pageCanvas = sF, (0, XF.h)(this.registryOf(cF)), IF) : KF() ? IF : null
+        return this.guarded((() => Qb.Fmb(fb))) ? ((0, Mb.w)(performance.now()), this.samples = rb, this.pageCanvas = Hb, (0, Ob.f)(this.registryOf(Lb)), Qb) : Yb() ? Qb : (this.noHostWhy = "its host refused the renderer it opened", null)
+      }
+      wake() {
+        this.startFrames()
+      }
+      get allSkipFrames() {
+        for (const bb of this.previews.values())
+          if (!bb.skipsFrames) return !1;
+        return !0
       }
       startFrames() {
         null !== this.frameId || this.isStopped || (this.frameId = this.deps.requestFrame(this.frame))
       }
-      drawFrame(FF, cF) {
-        for (const uF of this.previews.values()) uF.feed();
+      drawFrame(bb, Lb) {
+        for (const Sb of this.previews.values()) Sb.feed();
         if (this.stopped) return;
-        this.module.wZ(this.deps.heldLow());
-        const IF = this.deps.now(),
-          KF = FF.frame(cF);
-        this.costs.push(this.deps.now() - IF), this.costs.length > 120 && this.costs.shift();
-        const sF = 0 !== (256 & KF),
-          AF = 255 & KF;
-        for (const uF of this.previews.values()) {
+        this.module.Frb(this.deps.heldLow());
+        const Qb = this.deps.now(),
+          Yb = bb.frame(Lb);
+        this.costs.push(this.deps.now() - Qb), this.costs.length > 120 && this.costs.shift();
+        const Vb = 0 !== (256 & Yb),
+          Hb = 255 & Yb;
+        this.lastFrameDrew = 0 !== (512 & Yb);
+        for (const Sb of this.previews.values()) {
           if (this.stopped) return;
-          uF.collect(sF)
+          Sb.collect(Vb)
         }
         if (!this.stopped) {
-          if (0 !== (512 & KF) && this.deps.onDrew(), sF) {
-            const cF = FF.ebF();
-            for (let FF = 0; FF + 1 < cF.length; FF += 2) cF[FF] === VF.L.RenderDeviceLost && this.deps.onDeviceLost(), this.logError(cF[FF], cF[FF + 1])
+          if (0 !== (512 & Yb) && this.deps.onDrew(), Vb) {
+            const Lb = bb.umb();
+            for (let bb = 0; bb + 1 < Lb.length; bb += 2) Lb[bb] === lb.D.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(Lb[bb], Lb[bb + 1])
           }
-          if (AF === NF) {
-            const cF = FF.kbF(),
-              IF = cF[2] === VF.Ic.PIPELINE_FAILED ? "pipeline_failed" : "lost";
-            return this.stop(`the renderer asked for a reload (${IF})`), void this.deps.onRenderFailed(IF, void 0, cF[1], cF[2] === VF.Ic.RESTORE_LOST)
+          if (Hb === Zb) {
+            const Lb = bb.Kmb(),
+              Qb = Lb[2] === lb.ed.PIPELINE_FAILED ? "pipeline_failed" : "lost";
+            return this.stop(`the renderer asked for a reload (${Qb})`), void this.deps.onRenderFailed(Qb, void 0, Lb[1], Lb[2] === lb.ed.RESTORE_LOST)
           }
-          if (AF === wF) return this.stop(`renderer error ${FF.rbF()} (detail ${FF.GbF()})`), void this.deps.onFatal(FF.rbF(), FF.GbF());
-          if (AF === EF) return this.stop("the page's renderer went with its session"), void console.warn(`${UF} the previews stopped: the page's renderer went with its session`);
-          (0, BF.b)(cF), this.startFrames()
+          if (Hb === nb) return this.stop(`renderer error ${bb.Jmb()} (detail ${bb.emb()})`), void this.deps.onFatal(bb.Jmb(), bb.emb());
+          if (Hb === vb) return this.stop("the page's renderer went with its session"), void console.warn(`${qb} the previews stopped: the page's renderer went with its session`);
+          (0, kb.c)(Lb), this.startFrames()
         }
       }
       get isStopped() {
         return this.stopped || this.isTrapped
       }
       get whyStopped() {
-        return null !== this.stopCause ? this.stopCause : this.isTrapped ? hF : null
+        return null !== this.stopCause ? this.stopCause : this.isTrapped ? ub : null
       }
       get mayPrefetch() {
-        return !this.isStopped && !(0, aF.e)() && null === (0, aF.G)()
+        return !this.isStopped && !(0, Mb.e)() && null === (0, Mb.F)()
       }
       get isTrapped() {
-        return null !== this.module && ((0, LF.j)(this.module) || "failed" === (0, YF.A)())
+        return null !== this.module && ((0, eb.f)(this.module) || "failed" === (0, Gb.C)())
       }
-      hostCall(FF, cF) {
-        if (this.settleIfTrapped()) return FF;
+      hostCall(bb, Lb) {
+        if (this.settleIfTrapped()) return bb;
         try {
-          return cF()
-        } catch (IF) {
-          if (this.stopIfTrapped(IF)) return FF;
-          throw IF
+          return Lb()
+        } catch (Qb) {
+          if (this.stopIfTrapped(Qb)) return bb;
+          throw Qb
         }
       }
-      guarded(FF) {
+      guarded(bb) {
         if (this.settleIfTrapped()) throw new Error("the previews stopped: their module trapped");
         try {
-          return FF()
-        } catch (cF) {
-          throw this.stopIfTrapped(cF), cF
+          return bb()
+        } catch (Lb) {
+          throw this.stopIfTrapped(Lb), Lb
         }
       }
-      registryOf(FF) {
+      registryOf(bb) {
         return {
-          LuF: (cF, IF) => {
+          urb: (Lb, Qb) => {
             this.hostCall(void 0, (() => {
-              FF.LuF(cF, IF)
+              bb.urb(Lb, Qb)
             }))
           },
-          auF: cF => {
+          Wrb: Lb => {
             this.hostCall(void 0, (() => {
-              FF.auF(cF)
+              bb.Wrb(Lb)
             }))
           },
-          ...void 0 === FF.xuF ? {} : {
-            xuF: (cF, IF) => {
+          ...void 0 === bb.yrb ? {} : {
+            yrb: (Lb, Qb) => {
               this.hostCall(void 0, (() => {
-                var KF;
-                null === (KF = FF.xuF) || void 0 === KF || KF.call(FF, cF, IF)
+                var Yb;
+                null === (Yb = bb.yrb) || void 0 === Yb || Yb.call(bb, Lb, Qb)
               }))
             }
           },
-          ...void 0 === FF.DuF ? {} : {
-            DuF: cF => {
+          ...void 0 === bb.qrb ? {} : {
+            qrb: Lb => {
               this.hostCall(void 0, (() => {
-                var IF;
-                null === (IF = FF.DuF) || void 0 === IF || IF.call(FF, cF)
+                var Qb;
+                null === (Qb = bb.qrb) || void 0 === Qb || Qb.call(bb, Lb)
               }))
             }
           }
         }
       }
       settleIfTrapped() {
-        return !!this.isTrapped && (this.stopped || (this.stop(hF), (0, XF.h)(null)), !0)
+        return !!this.isTrapped && (this.stopped || (this.stop(ub), (0, Ob.f)(null)), !0)
       }
-      stopIfTrapped(FF) {
-        return !(null === this.module || !(0, LF.m)(this.module, FF)) && (this.stopForTrap(FF), !0)
+      stopIfTrapped(bb) {
+        return !(null === this.module || !(0, eb.i)(this.module, bb)) && (this.stopForTrap(bb), !0)
       }
-      stopForTrap(FF) {
-        this.stop(`their module trapped: ${(0,lF.n)(FF)}`), (0, XF.h)(null), (0, HF.c)("previews", FF)
+      stopForTrap(bb) {
+        this.stop(`their module trapped: ${(0,hb.i)(bb)}`), (0, Ob.f)(null), (0, tb.f)("previews", bb)
       }
-      stop(FF) {
-        this.stopped = !0, this.stopCause ??= FF;
-        for (const cF of this.previews.values()) cF.abandon()
+      stop(bb) {
+        this.stopped = !0, this.stopCause ??= bb;
+        for (const Lb of this.previews.values()) Lb.abandon()
       }
-      logError(FF, cF) {
-        const IF = `${FF}:${cF}`;
-        this.loggedErrors.has(IF) || (this.loggedErrors.add(IF), console.warn(`${UF} error ${FF} (detail ${cF})`))
+      logError(bb, Lb) {
+        const Qb = `${bb}:${Lb}`;
+        this.loggedErrors.has(Qb) || (this.loggedErrors.add(Qb), console.warn(`${qb} error ${bb} (detail ${Lb})`))
       }
     }
-    let ic = null;
+    let mL = null;
 
-    function bc() {
-      return ic ??= new uc(function() {
-        const FF = (0, eF.p)(zF.clientSideServerUrls.staticUrl, {
-          packUrl: FF => {
-            var cF, IF;
-            return null !== (cF = null === (IF = CF.e.current) || void 0 === IF ? void 0 : IF.modelUrl(FF)) && void 0 !== cF ? cF : null
+    function AL() {
+      return mL ??= new fL(function() {
+        const bb = (0, gb.n)(Tb.clientSideServerUrls.staticUrl, {
+          packUrl: bb => {
+            var Lb, Qb;
+            return null !== (Lb = null === (Qb = Kb.f.current) || void 0 === Qb ? void 0 : Qb.modelUrl(bb)) && void 0 !== Lb ? Lb : null
           }
         });
         return {
-          loadModule: sc,
-          startModels: async FF => {
+          loadModule: SL,
+          startModels: async bb => {
             const {
-              pageModelPool: cF
-            } = await IF.e(56).then((() => IF(57481))), {
-              pool: KF
-            } = cF(FF);
-            return (FF, cF) => KF.build(FF, cF)
+              pageModelPool: Lb
+            } = await Qb.e(56).then((() => Qb(58258))), {
+              pool: Yb
+            } = Lb(bb);
+            return (bb, Lb) => Yb.build(bb, Lb)
           },
-          fetchAnimations: async () => iF(await (0, KF.G)(cc())),
-          playerFile: async () => (await (0, eF.o)()).PLAYER_FILE,
-          onAnimationsFailed: (FF, cF) => {
-            bF("previewAnimations", cc(), FF, cF)
+          fetchAnimations: async () => rb(await (0, Yb.G)(QL())),
+          playerFile: async () => (await (0, gb.k)()).PLAYER_FILE,
+          onAnimationsFailed: (bb, Lb) => {
+            fb("previewAnimations", QL(), bb, Lb)
           },
-          provideBuiltInAnimationPack: FF => {
-            kF().provide(FF)
+          provideBuiltInAnimationPack: bb => {
+            wb().provide(bb)
           },
-          openExtras: aF.A,
-          files: FF,
-          images: (0, CF.j)((0, pF.n)(FF.url), (() => CF.e.current)),
-          pack: CF.e,
-          game: xF.d,
-          fetchModel: FF => (0, eF.l)(FF),
+          openExtras: Mb.C,
+          files: bb,
+          images: (0, Kb.m)((0, xb.l)(bb.url), (() => Kb.f.current)),
+          pack: Kb.f,
+          game: pb.c,
+          fetchModel: bb => (0, gb.f)(bb),
           createCanvas: () => document.createElement("canvas"),
           dpr: () => window.devicePixelRatio,
           now: () => performance.now(),
-          requestFrame: FF => requestAnimationFrame(FF),
-          cancelFrame: FF => {
-            cancelAnimationFrame(FF)
+          requestFrame: bb => requestAnimationFrame(bb),
+          cancelFrame: bb => {
+            cancelAnimationFrame(bb)
           },
-          onRenderFailed: Ic,
-          onFatal: (FF, cF) => {
-            console.error(`${UF} the previews stopped: renderer error ${FF} (detail ${cF})`)
+          onRenderFailed: YL,
+          onFatal: (bb, Lb) => {
+            console.error(`${qb} the previews stopped: renderer error ${bb} (detail ${Lb})`)
           },
           onDeviceLost: () => {
-            (0, aF.E)() === TF.d.webgpu && ((0, RF.f)((0, YF.R)() ? (0, tF.P)((0, YF.B)()) : null), JF.P.lost())
+            (0, Mb.E)() === Ib.d.webgpu && ((0, sb.e)((0, Gb.R)() ? (0, Nb.Y)((0, Gb.D)()) : null), ib.N.lost())
           },
           onDrew: () => {
-            JF.P.drew(), (0, fF.r)()
+            ib.N.drew(), (0, zb.n)()
           },
-          frameDue: fF.y,
-          heldLow: fF.v
+          frameDue: zb.q,
+          heldLow: zb.p
         }
-      }()), ic
+      }()), mL
     }
-    var oc = IF(730),
-      rc = IF(41680),
-      Gc = IF(5076);
-    const kc = {
+    var FL = Qb(734),
+      wL = Qb(42316),
+      XL = Qb(5354);
+    const GL = {
       wave: 0,
       clap: 1,
       point: 2,
@@ -966,340 +1025,349 @@ export const modules = {
       gunReady: 16,
       gunAimed: 17
     };
-    var Qc = IF(42191),
-      Yc = IF(40278),
-      zc = IF(45244);
-    class Bc {
+    var TL = Qb(42849),
+      kL = Qb(40830),
+      iL = Qb(46023);
+    class aL {
       constructor() {
         this.pet = null, this.aura = null, this.companions = {
           pet: null,
           aura: null
         }
       }
-      of(FF, cF) {
-        const IF = void 0 === FF ? null : (0, Yc.e)(FF),
-          KF = void 0 === cF ? null : (0, Yc.d)(cF);
-        return IF === this.pet && KF === this.aura || (this.pet = IF, this.aura = KF, this.companions = {
-          pet: IF && Jc(IF),
-          aura: KF && Sc(KF)
+      of(bb, Lb) {
+        const Qb = void 0 === bb ? null : (0, kL.h)(bb),
+          Yb = void 0 === Lb ? null : (0, kL.e)(Lb);
+        return Qb === this.pet && Yb === this.aura || (this.pet = Qb, this.aura = Yb, this.companions = {
+          pet: Qb && lL(Qb),
+          aura: Yb && NL(Yb)
         }), this.companions
       }
     }
 
-    function Jc(FF) {
-      var cF;
-      const IF = zc.COSMETIC_MODEL_KEYS.get(FF.model);
-      if (void 0 === IF) return console.warn(`[bloxd-previews] pet model ${FF.model} isn't a Player attachment model`), null;
+    function lL(bb) {
+      var Lb;
+      const Qb = iL.COSMETIC_MODEL_KEYS.get(bb.model);
+      if (void 0 === Qb) return console.warn(`[bloxd-previews] pet model ${bb.model} isn't a Player attachment model`), null;
       const {
-        scale: KF,
-        followOffset: sF,
-        yawOffset: AF,
-        bobAmplitude: uF,
-        bobHz: iF,
-        clips: bF
-      } = FF;
+        scale: Yb,
+        followOffset: Vb,
+        yawOffset: Hb,
+        bobAmplitude: Sb,
+        bobHz: rb,
+        clips: fb
+      } = bb;
       return {
-        model: IF,
-        scale: KF,
-        offset: sF,
-        yawOffset: AF,
-        bobAmplitude: uF,
-        bobHz: iF,
-        flyClip: null !== (cF = null === bF || void 0 === bF ? void 0 : bF.fly) && void 0 !== cF ? cF : null
+        model: Qb,
+        scale: Yb,
+        offset: Vb,
+        yawOffset: Hb,
+        bobAmplitude: Sb,
+        bobHz: rb,
+        flyClip: null !== (Lb = null === fb || void 0 === fb ? void 0 : fb.fly) && void 0 !== Lb ? Lb : null
       }
     }
 
-    function Sc(FF) {
+    function NL(bb) {
       const {
-        opts: cF,
-        half: IF
-      } = (0, Qc.d)(FF);
+        opts: Lb,
+        half: Qb
+      } = (0, TL.e)(bb);
       return {
-        opts: JSON.stringify(cF),
-        offset: FF.offset,
-        half: IF
+        opts: JSON.stringify(Lb),
+        offset: bb.offset,
+        half: Qb
       }
     }
-    var Vc = IF(4295),
-      tc = IF(38910),
-      Rc = IF(44566);
-    const pc = "[bloxd-previews]",
-      fc = new Uint32Array(5);
+    var sL = Qb(4768),
+      xL = Qb(39291),
+      zL = Qb(45290);
+    const PL = "[bloxd-previews]",
+      gL = new Uint32Array(5);
 
-    function Mc(FF) {
-      return oc.l.indexOf(FF)
+    function JL(bb) {
+      return FL.l.indexOf(bb)
     }
-    const ec = new WeakSet;
+    const eL = new WeakSet;
 
-    function Dc(FF) {
-      const cF = (0, rc.f)(FF),
-        IF = null === cF ? -1 : Lc(cF);
-      return -1 !== IF ? IF : (ec.has(FF) || (ec.add(FF), console.warn(`${pc} an animation the previews' table lacks: the mob idles instead`)), -1)
-    }
-
-    function Lc(FF) {
-      var cF;
-      return null !== (cF = kc[FF]) && void 0 !== cF ? cF : -1
+    function KL(bb) {
+      const Lb = (0, wL.e)(bb),
+        Qb = null === Lb ? -1 : pL(Lb);
+      return -1 !== Qb ? Qb : (eL.has(bb) || (eL.add(bb), console.warn(`${PL} an animation the previews' table lacks: the mob idles instead`)), -1)
     }
 
-    function Cc(FF, cF) {
+    function pL(bb) {
+      var Lb;
+      return null !== (Lb = GL[bb]) && void 0 !== Lb ? Lb : -1
+    }
+
+    function ML(bb, Lb) {
       const {
-        canvas: IF
-      } = cF;
-      IF.style.width = "100%", IF.style.height = "100%", IF.style.display = "block", FF.appendChild(IF)
+        canvas: Qb
+      } = Lb;
+      Qb.style.width = "100%", Qb.style.height = "100%", Qb.style.display = "block", bb.appendChild(Qb)
     }
 
-    function xc(FF) {
-      const cF = FF.getBoundingClientRect();
-      return [cF.width, cF.height]
+    function oL(bb) {
+      const Lb = bb.getBoundingClientRect();
+      return [Lb.width, Lb.height]
     }
-    class ac {
-      constructor(FF, cF) {
-        this.preview = FF, this.showView = cF
+    class jL {
+      constructor(bb, Lb) {
+        this.preview = bb, this.showView = Lb
       }
-      show(FF) {
-        this.showView(this.preview, FF)
+      show(bb) {
+        this.showView(this.preview, bb)
       }
-      resize(FF, cF) {
-        this.preview.resize(FF, cF)
+      resize(bb, Lb) {
+        this.preview.resize(bb, Lb)
       }
       close() {
         this.preview.close()
       }
     }
-    class qc {
-      constructor(FF) {
-        this.preview = FF, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.tunings = new Bc, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.detachControls = (0, Vc.f)(FF), this.dev = {
-          canvas: () => FF.canvas,
-          captureFrame: cF => (0, Rc.e)((() => FF.isClosed ? null : FF.canvas), fF.c, cF),
+    class IL {
+      constructor(bb) {
+        this.preview = bb, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = gL, this.tunings = new aL, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.detachControls = (0, sL.g)(bb), this.dev = {
+          canvas: () => bb.canvas,
+          captureFrame: Lb => (0, zL.b)((() => bb.isClosed ? null : bb.canvas), zb.b, Lb),
           isolateHead: () => {
-            console.warn(`${pc} isolateHead: noa's character preview only`)
+            console.warn(`${PL} isolateHead: noa's character preview only`)
           },
           isolatePet: () => {
-            console.warn(`${pc} isolatePet: noa's character preview only`)
+            console.warn(`${PL} isolatePet: noa's character preview only`)
           },
           fitOutfit: () => {
-            console.warn(`${pc} fitOutfit: noa's character preview only`)
+            console.warn(`${PL} fitOutfit: noa's character preview only`)
           }
-        }, this.apply(), this.ready = FF.untilSettled().then((() => {
-          if (FF.isStopped) throw new Error(`${pc} the previews stopped before the character drew: ${FF.whyStopped}`);
+        }, this.apply(), this.ready = bb.untilSettled().then((() => {
+          if (bb.isStopped) throw new Error(`${PL} the previews stopped before the character drew: ${bb.whyStopped}`);
           this.built = !0
         }))
       }
       isReady() {
         return this.built && !this.preview.isClosed
       }
-      setCosmetic(FF, cF) {
-        this.cosmetics[FF] = cF, this.apply()
+      setCosmetic(bb, Lb) {
+        this.cosmetics[bb] = Lb, this.apply()
       }
-      setNametag(FF) {
-        var cF;
-        if (this.nametag = FF, null === (cF = this.stopRasteringNametag) || void 0 === cF || cF.call(this), this.stopRasteringNametag = null, null === FF || void 0 === FF || !FF.name) return void this.preview.setNametag("", "null", "null");
-        const IF = () => {
-          this.preview.setNametag(FF.name, JSON.stringify(FF.nameColour), JSON.stringify(FF.ranks))
+      setArmour(bb) {
+        bb.length === this.armour.length && bb.every(((bb, Lb) => bb === this.armour[Lb])) || (this.armour = bb, this.apply())
+      }
+      setParked(bb) {
+        this.preview.setParked(bb)
+      }
+      setStill(bb) {
+        this.preview.setStill(bb)
+      }
+      setNametag(bb) {
+        var Lb;
+        if (this.nametag = bb, null === (Lb = this.stopRasteringNametag) || void 0 === Lb || Lb.call(this), this.stopRasteringNametag = null, null === bb || void 0 === bb || !bb.name) return void this.preview.setNametag("", "null", "null");
+        const Qb = () => {
+          this.preview.setNametag(bb.name, JSON.stringify(bb.nameColour), JSON.stringify(bb.ranks))
         };
-        tc.f.untilLoadedFor(FF.name).then((() => {
-          this.nametag !== FF || this.preview.isClosed || (IF(), this.stopRasteringNametag = (0, tc.d)(IF))
+        xL.n.untilLoadedFor(bb.name).then((() => {
+          this.nametag !== bb || this.preview.isClosed || (Qb(), this.stopRasteringNametag = (0, xL.j)(Qb))
         }))
       }
-      playEmote(FF) {
-        null === FF || FF !== this.emote ? (this.emote = FF, this.apply()) : this.preview.replay()
+      playEmote(bb) {
+        null === bb || bb !== this.emote ? (this.emote = bb, this.apply()) : this.preview.replay()
       }
-      untilDrawn(FF) {
+      untilDrawn(bb) {
         return this.preview.untilSettled()
       }
-      setOrbit(FF) {
+      setOrbit(bb) {
         let {
-          yaw: cF,
-          pitch: IF,
-          radius: KF
-        } = FF;
-        const sF = this.preview.orbit;
-        null !== sF && this.preview.setOrbit({
-          alpha: cF,
-          beta: IF,
-          radius: null !== KF && void 0 !== KF ? KF : sF.radius
+          yaw: Lb,
+          pitch: Qb,
+          radius: Yb
+        } = bb;
+        const Vb = this.preview.orbit;
+        null !== Vb && this.preview.setOrbit({
+          alpha: Lb,
+          beta: Qb,
+          radius: null !== Yb && void 0 !== Yb ? Yb : Vb.radius
         })
       }
       resetCamera() {}
-      resize(FF, cF, IF) {
-        this.preview.resize(FF, cF, void 0, IF)
+      resize(bb, Lb, Qb) {
+        this.preview.resize(bb, Lb, void 0, Qb)
       }
       close() {
-        var FF;
-        null === (FF = this.stopRasteringNametag) || void 0 === FF || FF.call(this), this.detachControls(), this.preview.close()
+        var bb;
+        null === (bb = this.stopRasteringNametag) || void 0 === bb || bb.call(this), this.detachControls(), this.preview.close()
       }
       apply() {
-        var FF;
-        this.preview.setPlayer(JSON.stringify(this.cosmetics), fc, null === (FF = this.emote) ? -1 : Lc(FF));
-        const cF = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
-        cF !== this.companions && (this.companions = cF, this.preview.setCompanions(cF))
+        var bb;
+        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, null === (bb = this.emote) ? -1 : pL(bb));
+        const Lb = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
+        Lb !== this.companions && (this.companions = Lb, this.preview.setCompanions(Lb))
       }
     }
 
-    function Pc(FF, cF) {
+    function EL(bb, Lb) {
       let {
-        mobType: IF,
-        variation: KF,
-        animation: sF
-      } = cF;
-      FF.setMob(Mc(IF), null !== KF && void 0 !== KF ? KF : "", 1, Dc(sF))
+        mobType: Qb,
+        variation: Yb,
+        animation: Vb
+      } = Lb;
+      bb.setMob(JL(Qb), null !== Yb && void 0 !== Yb ? Yb : "", 1, KL(Vb))
     }
 
-    function Tc(FF, cF) {
+    function OL(bb, Lb) {
       let {
-        mobType: IF,
-        variation: KF,
-        metaInfo: sF,
-        tamed: AF
-      } = cF;
-      FF.setPet(Mc(IF), KF, sF, AF)
+        mobType: Qb,
+        variation: Yb,
+        metaInfo: Vb,
+        tamed: Hb
+      } = Lb;
+      bb.setPet(JL(Qb), Yb, Vb, Hb)
     }
-    const dc = {
+    const BL = {
       aimed: .533 / 1.15 * 1.1,
       ready: .16 / .85 * 1.1
     };
-    class Xc {
-      constructor(FF, cF, IF, KF) {
+    class hL {
+      constructor(bb, Lb, Qb, Yb) {
         this.preview = null, this.closed = !1, this.figure = null, this.shown = !1, this.order = "", this.span = {
           left: 0,
           width: 0
-        }, this.lineup = [0, 0], this.given = null, this.loaded = !1, FF(IF.width, KF[1], KF).then((FF => {
-          if (this.closed) return void FF.close();
+        }, this.lineup = [0, 0], this.given = null, this.loaded = !1, bb(Qb.width, Yb[1], Yb).then((bb => {
+          if (this.closed) return void bb.close();
           const {
-            style: IF
-          } = FF.canvas;
-          IF.position = "absolute", IF.top = "0", IF.visibility = "hidden", Cc(cF, FF), this.preview = FF, this.apply()
-        })).catch((FF => {
-          console.error(`${pc} couldn't open a lineup figure`, FF)
+            style: Qb
+          } = bb.canvas;
+          Qb.position = "absolute", Qb.top = "0", Qb.visibility = "hidden", ML(Lb, bb), this.preview = bb, this.apply()
+        })).catch((bb => {
+          console.error(`${PL} couldn't open a lineup figure`, bb)
         }))
       }
-      update(FF, cF, IF, KF, sF) {
-        this.figure = FF, this.shown = cF, this.order = IF, this.span = KF, this.lineup = sF, this.apply()
+      update(bb, Lb, Qb, Yb, Vb) {
+        this.figure = bb, this.shown = Lb, this.order = Qb, this.span = Yb, this.lineup = Vb, this.apply()
       }
       close() {
-        var FF;
-        this.closed = !0, null === (FF = this.preview) || void 0 === FF || FF.close(), this.preview = null
+        var bb;
+        this.closed = !0, null === (bb = this.preview) || void 0 === bb || bb.close(), this.preview = null
       }
       apply() {
-        var FF;
+        var bb;
         const {
-          preview: cF,
-          figure: IF,
-          lineup: KF
+          preview: Lb,
+          figure: Qb,
+          lineup: Yb
         } = this;
-        if (null === cF || null === IF) return;
-        if (this.given !== IF) {
-          var sF;
-          this.given = IF, this.loaded = !1;
-          const FF = null === IF.pD ? 0 : null !== (sF = (0, Gc.e)(IF.pD)) && void 0 !== sF ? sF : 0;
-          cF.setFigure(function(FF) {
-            return JSON.stringify(Object.fromEntries(FF.cosmetics))
-          }(IF), FF, Dc(IF.animation), IF.size), cF.untilSettled().then((() => {
-            this.given === IF && (this.loaded = !0, this.apply())
+        if (null === Lb || null === Qb) return;
+        if (this.given !== Qb) {
+          var Vb;
+          this.given = Qb, this.loaded = !1;
+          const bb = null === Qb.TE ? 0 : null !== (Vb = (0, XL.c)(Qb.TE)) && void 0 !== Vb ? Vb : 0;
+          Lb.setFigure(function(bb) {
+            return JSON.stringify(Object.fromEntries(bb.cosmetics))
+          }(Qb), bb, KL(Qb.animation), Qb.size), Lb.untilSettled().then((() => {
+            this.given === Qb && (this.loaded = !0, this.apply())
           }))
         }
         const {
-          left: AF,
-          width: uF
+          left: Hb,
+          width: Sb
         } = this.span;
-        cF.resize(uF, KF[1], KF);
+        Lb.resize(Sb, Yb[1], Yb);
         const {
-          style: iF
-        } = cF.canvas;
-        iF.top = -(null !== (FF = IF.lift) && void 0 !== FF ? FF : 0) * KF[1] + "px", iF.left = `${AF}px`, iF.width = `${uF}px`, iF.zIndex = this.order, iF.visibility = this.shown && this.loaded ? "visible" : "hidden"
+          style: rb
+        } = Lb.canvas;
+        rb.top = -(null !== (bb = Qb.lift) && void 0 !== bb ? bb : 0) * Yb[1] + "px", rb.left = `${Hb}px`, rb.width = `${Sb}px`, rb.zIndex = this.order, rb.visibility = this.shown && this.loaded ? "visible" : "hidden"
       }
     }
-    class yc {
-      constructor(FF, cF) {
-        this.open = cF, this.layer = void 0, this.figures = [], this.view = {
+    class tL {
+      constructor(bb, Lb) {
+        this.open = Lb, this.layer = void 0, this.figures = [], this.view = {
           figures: [],
           shown: []
-        }, this.size = void 0, this.size = xc(FF), this.layer = document.createElement("div");
+        }, this.size = void 0, this.size = oL(bb), this.layer = document.createElement("div");
         const {
-          style: IF
+          style: Qb
         } = this.layer;
-        IF.position = "relative", IF.isolation = "isolate", IF.overflow = "hidden", IF.width = "100%", IF.height = "100%", IF.pointerEvents = "none", FF.appendChild(this.layer)
+        Qb.position = "relative", Qb.isolation = "isolate", Qb.overflow = "hidden", Qb.width = "100%", Qb.height = "100%", Qb.pointerEvents = "none", bb.appendChild(this.layer)
       }
-      show(FF) {
-        this.view = FF, this.place()
+      show(bb) {
+        this.view = bb, this.place()
       }
-      resize(FF, cF) {
-        this.size = [FF, cF], this.place()
+      resize(bb, Lb) {
+        this.size = [bb, Lb], this.place()
       }
       close() {
-        for (const FF of this.figures) FF.close();
+        for (const bb of this.figures) bb.close();
         this.figures = [], this.layer.remove()
       }
       place() {
         const {
-          figures: FF,
-          shown: cF
+          figures: bb,
+          shown: Lb
         } = this.view;
-        for (const KF of this.figures.splice(FF.length)) KF.close();
+        for (const Yb of this.figures.splice(bb.length)) Yb.close();
         const {
-          size: IF
+          size: Qb
         } = this;
-        FF.forEach(((KF, sF) => {
-          var AF;
-          const uF = function(FF, cF, IF, KF) {
-            let [sF, AF] = KF;
-            const uF = (FF + .5) * sF / cF,
-              iF = Math.min(Math.max(sF / cF, 2 * IF * AF), 2 * Math.max(uF, sF - uF));
+        bb.forEach(((Yb, Vb) => {
+          var Hb;
+          const Sb = function(bb, Lb, Qb, Yb) {
+            let [Vb, Hb] = Yb;
+            const Sb = (bb + .5) * Vb / Lb,
+              rb = Math.min(Math.max(Vb / Lb, 2 * Qb * Hb), 2 * Math.max(Sb, Vb - Sb));
             return {
-              left: uF - iF / 2,
-              width: iF
+              left: Sb - rb / 2,
+              width: rb
             }
-          }(sF, FF.length, function(FF) {
+          }(Vb, bb.length, function(bb) {
             let {
-              animation: cF,
-              size: IF
-            } = FF;
+              animation: Lb,
+              size: Qb
+            } = bb;
             const {
-              aimed: KF,
-              ready: sF
-            } = dc;
-            return (Dc(cF) === kc.gunAimed ? KF : sF) * IF
-          }(KF), IF);
-          this.figures[sF] ??= new Xc(this.open, this.layer, uF, IF), this.figures[sF].update(KF, null !== (AF = cF[sF]) && void 0 !== AF && AF, function(FF, cF) {
-            return String(Math.round(1e3 * FF) + cF)
-          }(KF.size, sF), uF, IF)
+              aimed: Yb,
+              ready: Vb
+            } = BL;
+            return (KL(Lb) === GL.gunAimed ? Yb : Vb) * Qb
+          }(Yb), Qb);
+          this.figures[Vb] ??= new hL(this.open, this.layer, Sb, Qb), this.figures[Vb].update(Yb, null !== (Hb = Lb[Vb]) && void 0 !== Hb && Hb, function(bb, Lb) {
+            return String(Math.round(1e3 * bb) + Lb)
+          }(Yb.size, Vb), Sb, Qb)
         }))
       }
     }
-    const lc = {
-      player: nF,
-      store: ZF,
-      showcase: jF
+    const CL = {
+      player: Wb,
+      store: Db,
+      showcase: Ub
     };
-    class Hc {
-      constructor(FF) {
-        this.page = FF, this.client = "wasm"
+    class qL {
+      constructor(bb) {
+        this.page = bb, this.client = "wasm"
       }
-      async openMob(FF) {
-        return new ac(await this.open(FF, mF), Pc)
+      async openMob(bb) {
+        return new jL(await this.open(bb, yb), EL)
       }
-      async openPet(FF) {
-        return new ac(await this.open(FF, mF), Tc)
+      async openPet(bb) {
+        return new jL(await this.open(bb, yb), OL)
       }
-      openMobLineup(FF) {
-        return new yc(FF, ((FF, cF, IF) => this.page.openPreview(mF, FF, cF, IF)))
+      openMobLineup(bb) {
+        return new tL(bb, ((bb, Lb, Qb) => this.page.openPreview(yb, bb, Lb, Qb)))
       }
-      async openCharacter(FF, cF) {
-        return new qc(await this.open(FF, lc[cF]))
+      async openCharacter(bb, Lb) {
+        return new IL(await this.open(bb, CL[Lb]))
       }
-      async open(FF, cF) {
-        const [IF, KF] = xc(FF), sF = await this.page.openPreview(cF, IF, KF);
-        return Cc(FF, sF), sF
+      async open(bb, Lb) {
+        const [Qb, Yb] = oL(bb), Vb = await this.page.openPreview(Lb, Qb, Yb);
+        return ML(bb, Vb), Vb
       }
     }
   },
-  55900: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/builtInAnimations.anim.c5a389a4ef4882e37d4e.gz"
+  56737: (bb, Lb, Qb) => {
+    bb.exports = Qb.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
   },
-  55905: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/previewAnimations.dat.58e635794ca8c841f28b.gz"
+  56744: (bb, Lb, Qb) => {
+    bb.exports = Qb.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,116 +1,7385 @@
 export const id = 106;
-export const ids = [106];
+export const ids = [106, 122];
 export const modules = {
-  6453: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => zF
-    });
-    const KF = '# Callbacks\n\nPlayers can use World Code in custom worlds get functions they\'ve written to run when game events happen. These special functions are called callbacks. The world code can be viewed by pressing F8 by default. Initially the world code will have this comment, which can be removed:\n\n```text\ntick onClose onPlayerJoin onPlayerLeave onPlayerJump onRespawnRequest\nplayerCommand onPlayerChat onPlayerAttemptChangeBlock onPlayerChangeBlock\nonPlayerDropItem onPlayerPickedUpItem onPlayerSelectInventorySlot\nonBlockStand onBlockStandStart onBlockStandStop onPlayerAttemptCraft\nonPlayerCraft onPlayerAttemptOpenChest onPlayerOpenedChest\nonPlayerMoveItemOutOfInventory onPlayerMoveInvenItem onPlayerMoveItemIntoIdxs\nonPlayerSwapInvenSlots onPlayerMoveInvenItemWithAmt onPlayerAttemptAltAction\nonPlayerAltAction onPlayerClick onPlayerClickUp onClientOptionUpdated\nonMobSettingUpdated onInventoryUpdated onChestUpdated\nonWorldAttemptChangeBlock onWorldChangeBlock onCreateBloxdMeshEntity\nonEntityCollision onPlayerAttemptSpawnMob onWorldAttemptSpawnMob\nonPlayerSpawnMob onWorldSpawnMob onWorldAttemptDespawnMob onMobDespawned\nonPlayerAttemptSpawnVehicle onWorldAttemptSpawnVehicle onPlayerSpawnVehicle\nonWorldSpawnVehicle onVehicleDespawned onEntityDeleted onPlayerAttack\nonPlayerDamagingOtherPlayer onPlayerDamagingMob onMobDamagingPlayer\nonMobDamagingOtherMob onAttemptKillPlayer onPlayerKilledOtherPlayer\nonMobKilledPlayer onPlayerKilledMob onMobKilledOtherMob onPlayerPotionEffect\nonPlayerReceivingKnockback onPlayerDamagingMeshEntity onPlayerBreakMeshEntity\nonPlayerUsedThrowable onPlayerThrowableHitTerrain onTouchscreenActionButton\nonTaskClaimed onChunkLoaded onPlayerRequestChunk onItemDropCreated\nonPlayerStartChargingItem onPlayerFinishChargingItem onPlayerAttemptFish\nonPlayerSucceededFishCatch onPlayerFailedFishCatch onPlayerFinishQTE\nonPlayerToggledShopMenu onPlayerPlayedEmote onPlayerEnteredVehicle\nonPlayerExitedVehicle onPlayerBoughtShopItem onPlayerPressedButton\nonPlayerReleasedButton onUiRequestResponded doPeriodicSave\n\nTo use a callback, just assign a function to it in the world code!\ntick = () => {}\t\t\t or\t\t\t function tick() {}\n```\n\nYou can use `api.setCallbackValueFallback("callbackName", defaultValue)` to set a default value to be returned by your callback code if it throws an error.\n\n## doPeriodicSave\nCalled every so often.\n\nYou should save custom db values/s3 objects here.\n\nPersisted items ARE saved on graceful shutdown (e.g. uncaught error, update, etc),\n\nbut this helps prevent large data-loss on non-graceful shutdowns.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n\n\n\n\n\n\n\n\n\n## onAttemptKillPlayer\nCalled when a player is about to be killed\n\nReturn "preventDeath" to prevent the player from being killed\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| killedPlayer | `PlayerId` | The id of the player being killed |\n| attackingLifeform | `LifeformId` | The optional id of the lifeform attacking the player |\n\n\n### Returns:\n`void \\| "preventDeath"`\n\n\n\n\n\n\n\n\n\n\n\n## onBlockStand\nCalled when a player stands on a block\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that stood on the block |\n| x | `number` | The x coordinate of the block that was stood on |\n| y | `number` | The y coordinate of the block that was stood on |\n| z | `number` | The z coordinate of the block that was stood on |\n| blockName | `BlockName` | The name of the block that was stood on |\n\n\n\n\n\n\n\n\n## onBlockStandStart\nCalled when a player enters a block. Only called once per block until the player leaves the block.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that entered the block |\n| x | `number` | The x coordinate of the block that was entered |\n| y | `number` | The y coordinate of the block that was entered |\n| z | `number` | The z coordinate of the block that was entered |\n| blockName | `BlockName` | The name of the block that was entered |\n\n\n\n\n\n\n\n\n## onBlockStandStop\nCalled when a player leaves a block. Stepping from one block onto another calls onBlockStandStart for the new block first and onBlockStandStop for the old one after it, so check blockName (or x, y, z) before undoing what onBlockStandStart did, or stepping onto the block you care about cancels it at once.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that left the block |\n| x | `number` | The x coordinate of the block that was left |\n| y | `number` | The y coordinate of the block that was left |\n| z | `number` | The z coordinate of the block that was left |\n| blockName | `BlockName` | The name of the block that was left |\n\n\n\n\n\n\n\n\n## onChestUpdated\nCalled when a chest is updated by a player\n\nx, y, z, will be null if isMoonstoneChest is true\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| initiatorEId | `PlayerId` | The id of the player who updated the chest |\n| isMoonstoneChest | `boolean` | Whether the chest is a moonstone chest |\n| x | `number \\| null` | The x coordinate of the chest |\n| y | `number \\| null` | The y coordinate of the chest |\n| z | `number \\| null` | The z coordinate of the chest |\n\n\n\n\n\n\n\n\n## onChunkLoaded\nCalled when a chunk is first loaded\n\nAPI Methods that modify the chunk like setBlock cannot be used here to make\n\npersisted changes, and will introduce client-server desync most cases,\n\nbut might have some creative uses if you know what you\'re doing.\n\nFor most use cases, consider using another callback e.g. tick.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chunkId | `string` | The id of the chunk being loaded |\n| chunk | `LoadedChunk` | The chunk being loaded, which can be modified by this callback  * For world code callbacks this value will always be null. |\n| wasPersistedChunk | `boolean` | Whether the chunk was persisted |\n\n\n\n\n\n\n\n\n## onClientOptionUpdated\nCalled when a client option is updated\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player whose option was updated |\n| option | `ClientOption` | The option that was updated |\n| value | `any` | The new value of the option, always null for custom code |\n\n\n\n\n\n\n\n\n## onClose\nCalled when the lobby is shutting down\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| serverIsShuttingDown | `boolean` | Whether the server is shutting down |\n\n\n\n\n\n\n\n\n## onCreateBloxdMeshEntity\nCalled when a mesh entity is created\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` | The id of the mesh entity |\n| type | `string` | The type of mesh entity |\n| initiatorId | `EntityId \\| null` | The id of the entity that created the mesh entity, if any |\n\n\n\n\n\n\n\n\n## onEntityCollision\nCalled when a entity collides with another entity\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` | The id of the entity |\n| otherEId | `EntityId` | The id of the other entity |\n\n\n\n\n\n\n\n\n## onEntityDeleted\nCalled when any non-player entity is deleted, after any type specific callback such as "onMobDespawned".\n\nNot called when an item drop is picked up or expires, or when a throwable expires or hits something.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` | The id of the entity deleted |\n| entityType | `EntityType` | What the entity was: for a mob, its mob type (e.g. "Draugr Zombie"), never "mob"; "Item" for an item drop |\n\n\n\n\n\n\n\n\n## onInventoryUpdated\nCalled when a player\'s inventory is updated\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player whose inventory was updated |\n\n\n\n\n\n\n\n\n## onItemDropCreated\nCalled when an item drop is created\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| itemEId | `EntityId` | The id of the item drop |\n| itemName | `string` | The name of the item dropped |\n| itemAmount | `number` | The amount dropped |\n| x | `number` | The x coordinate of the item drop |\n| y | `number` | The y coordinate of the item drop |\n| z | `number` | The z coordinate of the item drop |\n\n\n\n\n\n\n\n\n## onMobDamagingOtherMob\nCalled when a mob is damaging another mob\n\nReturn "preventDamage" to prevent damage\n\nReturn number to change damage dealt to that amount\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| attackingMob | `MobId` | the id of the mob attacking |\n| damagedMob | `MobId` | the id of the mob being damaged |\n| damageDealt | `number` | the amount of damage dealt |\n| withItem | `string` | the item used to attack |\n| damageInfo | `DamageInfo` | what dealt the hit: a melee swing, an explosion, a projectile, etc. |\n\n\n### Returns:\n`number \\| void \\| "preventDamage"`\n\n\n\n\n\n\n\n\n\n\n\n## onMobDamagingPlayer\nCalled when a mob is damaging a player\n\nReturn "preventDamage" to prevent damage\n\nReturn number to change damage dealt to that amount\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| attackingMob | `MobId` | the id of the mob damaging the player |\n| damagedPlayer | `PlayerId` | the id of the player being damaged |\n| damageDealt | `number` | the amount of damage dealt |\n| withItem | `string` | the item used to attack |\n| damageInfo | `DamageInfo` | what dealt the hit: a melee swing, an explosion, a projectile, etc. |\n\n\n### Returns:\n`number \\| void \\| "preventDamage"`\n\n\n\n\n\n\n\n\n\n\n\n## onMobDespawned\nCalled when a mob is gone for any reason: killed, despawned by the world, or removed by code. Use it to know when mobs you spawned are dead.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` | The id of the mob despawned |\n\n\n\n\n\n\n\n\n## onMobKilledOtherMob\nCalled when a mob kills another mob\n\nReturn "preventDrop" to prevent the mob from dropping items\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| attackingMob | `MobId` | The id of the mob attacking |\n| killedMob | `MobId` | The id of the mob killed |\n| damageDealt | `number` | The amount of damage dealt |\n| withItem | `string` | The item used to attack |\n\n\n### Returns:\n`void \\| "preventDrop"`\n\n\n\n\n\n\n\n\n\n\n\n## onMobKilledPlayer\nCalled when a mob kills a player\n\nReturn "keepInventory" to not drop the player\'s inventory\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| attackingMob | `any` | The id of the mob attacking |\n| killedPlayer | `any` | The id of the player killed |\n| damageDealt | `any` | The amount of damage dealt |\n| withItem | `any` | The item used to attack |\n\n\n### Returns:\n`void \\| "keepInventory"`\n\n\n\n\n\n\n\n\n\n\n\n## onMobSettingUpdated\nCalled when a mob setting is updated\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` | The id of the mob whose setting was updated |\n| setting | `MobSetting` | The setting that was updated |\n| value | `any` | The new value of the setting |\n\n\n\n\n\n\n\n\n## onPlayerAltAction\nCalled when player completes an alt action. Right click, the interact bind (E by default) and a mobile tap all arrive here; a left click does not, so this is the callback to use for anything a player should have to choose to do rather than trigger by swinging.\n\nKeeps firing while the input is held, roughly every 50-150ms. That is harmless for anything idempotent, but an interaction that grants an item, charges a currency or advances a conversation has to swallow the repeats itself - open shops with toggle off, and debounce the rest per player.\n\nThe co-ordinates will be undefined if there is no targeted block (and block will be "Air")\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player completing the alt action |\n| x | `number` | The x coordinate of the targeted block |\n| y | `number` | The y coordinate of the targeted block |\n| z | `number` | The z coordinate of the targeted block |\n| block | `BlockName` | The name of the targeted block |\n| targetEId | `EntityId \\| null` | The id of the targeted entity |\n\n\n\n\n\n\n\n\n## onPlayerAttack\nCalled when a player attacks another player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The id of the player attacking |\n\n\n\n\n\n\n\n\n## onPlayerAttemptAltAction\nCalled when player alt actions (right click on pc).\n\nThe co-ordinates will be undefined if there is no targeted block (and block will be "Air")\n\nSome actions can be prevented by returning "preventAction",\n\nbut this may not work as well for certain actions which the game client predicts to succeed -\n\ntest it to see if it works for your use case, feel free to report any broken ones.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player attempting the alt action |\n| x | `number` | The x coordinate of the targeted block |\n| y | `number` | The y coordinate of the targeted block |\n| z | `number` | The z coordinate of the targeted block |\n| block | `BlockName` | The name of the targeted block |\n| targetEId | `EntityId \\| null` | The id of the targeted entity |\n\n\n### Returns:\n`void \\| "preventAction"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerAttemptChangeBlock\nCalled before a player changes a block.\n\nReturn "preventChange" to stop it. Then onPlayerChangeBlock will not run.\n\nGrowing EZ placements validate at request time and again at completion; keep validation free of rewards or charges.\n\nWhen placing, fromBlock is Air, or the slab a matching slab completes. When breaking, toBlock is Air.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player trying to change the block |\n| x | `number` | The block\'s x coordinate |\n| y | `number` | The block\'s y coordinate |\n| z | `number` | The block\'s z coordinate |\n| fromBlock | `BlockName` | The current block |\n| toBlock | `BlockName` | The proposed block |\n| droppedItem | `BlockName \\| null` | The item that would drop |\n| fromBlockInfo | `MultiBlockInfo` | The current multiblock info |\n| toBlockInfo | `MultiBlockInfo` | The proposed multiblock info |\n\n\n### Returns:\n`void \\| "preventChange"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerAttemptCraft\nCalled when a player attempts to craft an item\n\nReturn "preventCraft" to prevent a craft from happening\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that is attempting to craft the item |\n| itemName | `string` | The name of the item that is being crafted |\n| craftingIdx | `number` | The index of the used recipe in the item\'s recipe list |\n| craftTimes | `number` | The number of times the craft recipe is used at once (e.g. shift held while crafting) |\n\n\n### Returns:\n`void \\| "preventCraft"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerAttemptFish\nCalled once when a fishing hook first enters water. Coordinates are the bob\'s position at water entry.\n\nReturn "preventFish" to cancel, or { caughtItemName?, biteDelayMs?, qte? } to select the fish and override the rod\'s bite delay\n\nand nine-second timed-click QTE. Default delays are Rusty 7\u20139 seconds, Sturdy 5\u20137, and Carbon/other rods 2\u20134.\n\nThe selected fish is fixed for the attempt; omitting caughtItemName uses the engine\'s default fish selection.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| rodName | `string` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n### Returns:\n`void \\| FishingAttemptOptions \\| "preventFish"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerAttemptOpenChest\nCalled when a player attempts to open a chest\n\nReturn "preventOpen" to prevent the player from opening the chest\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that is attempting to open the chest |\n| x | `number` | The x coordinate of the chest that the player is attempting to open |\n| y | `number` | The y coordinate of the chest that the player is attempting to open |\n| z | `number` | The z coordinate of the chest that the player is attempting to open |\n| isMoonstoneChest | `boolean` | Whether the chest is a moonstone chest |\n| isIronChest | `boolean` | Whether the chest is an iron chest |\n\n\n### Returns:\n`void \\| "preventOpen"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerAttemptSpawnMob\nCalled when a player attempts to spawn a mob, e.g. using a spawn orb.\n\nReturn "preventSpawn" to prevent the mob from spawning.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player |\n| mobType | `MobType` | The type of mob |\n| x | `number` | The potential x coordinate of the mob |\n| y | `number` | The potential y coordinate of the mob |\n| z | `number` | The potential z coordinate of the mob |\n\n\n### Returns:\n`void \\| "preventSpawn"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerAttemptSpawnVehicle\nCalled when a vehicle is spawned on a player\'s behalf.\n\nReturn "preventSpawn" to prevent the vehicle from spawning.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player |\n| vehicleType | `MeshEntityVehicleType` | The type of vehicle |\n| x | `number` | The potential x coordinate of the vehicle |\n| y | `number` | The potential y coordinate of the vehicle |\n| z | `number` | The potential z coordinate of the vehicle |\n\n\n### Returns:\n`void \\| "preventSpawn"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerBoughtShopItem\nCalled after a player successfully buys a shop item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that bought the item |\n| categoryKey | `ShopCategoryKey` | The shop category key |\n| itemKey | `ShopItemKey` | The shop item key |\n| item | `BoughtShopItem` | The resolved shop item (with per-player overrides applied, internal properties stripped) |\n| userInput | `string` | The user input provided, if the item has a userInput config |\n\n\n\n\n\n\n\n\n## onPlayerBreakMeshEntity\nCalled when a player breaks a mesh entity, only one the player\'s canAttack setting allows\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player breaking the mesh entity |\n| entityId | `EntityId` | The id of the mesh entity being broken |\n\n\n\n\n\n\n\n\n## onPlayerChangeBlock\nIn World Code, called once after all attempt callbacks allow a player block change, before the block is set.\n\nThe current block and its data are still available. Return "preventChange" to cancel the request.\n\nReturn "preventDrop" to stop the engine item drop, or [x, y, z] to set its position.\n\nDrop returns do not skip built-in validation or change notifications; any "preventDrop" takes precedence over a position.\n\nA block written here with api.setBlock is preserved, with normal drops/inventory charges unless the request is cancelled.\n\nCancellation does not undo your own script effects. Built-in change effects run after this callback.\n\nFor growing EZ placements this runs at request time only; completion validates again without repeating this callback.\n\nWriting the target yourself completes that EZ request immediately, without delayed growth or a growth refund.\n\nNative games/plugins receive uninterrupted before-commit notifications and must veto in onPlayerAttemptChangeBlock.\n\nWhen placing, fromBlock is Air, or the slab a matching slab completes. When breaking, toBlock is Air.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that changed the block |\n| x | `number` | The x coordinate of the block that was changed |\n| y | `number` | The y coordinate of the block that was changed |\n| z | `number` | The z coordinate of the block that was changed |\n| fromBlock | `BlockName` | The old block that was replaced |\n| toBlock | `BlockName` | The new block that was placed |\n| droppedItem | `BlockName \\| null` | The item that was dropped |\n| fromBlockInfo | `MultiBlockInfo` | The info of the old block that was replaced |\n| toBlockInfo | `MultiBlockInfo` | The info of the new block that was placed |\n| dropsPrevented | `boolean` | Whether earlier notifications prevented drops; false during World Code validation |\n\n\n### Returns:\n`void \\| "preventChange" \\| "preventDrop" \\| [number, number, number]`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerChat\nCalled when a player sends a chat message\n\nReturn false or null to prevent the broadcast of the message.\n\nReturn a string or CustomTextStyling to add a prefix to message.\n\nReturn for most flexibility: an object where keys are playerIds -\n\nthe value for a playerId being false means that player won\'t receive the message. Every player needs a key: one left out doesn\'t receive it either, so give the players who should see it {} (or a prefixContent).\n\nOtherwise playerId values should be an object with (optional) keys\n\nprefixContent and chatContent to modify the prefix and the chat.\n\nCustomTextStyling[] prefixContent is expected, e.g. [["prefix"]] or [[{ str: "prefix" }]]. A colour goes inside style: [[{ str: "[Red]", style: { color: "red" } }]]; any other key makes the whole return value invalid, and the message goes to everyone.\n\nWorld code is not permitted to specify chatContent, it will be ignored.\n\nA message world code sends while handling the chat that shows the player\'s name and their message, e.g. "Bob: hi" or "hi there - Bob", counts as their chat: players who ignore them don\'t get it, and others can report it as their chat or as the game\'s message. Text of two or more words and 8+ characters can sit anywhere in it; shorter text must end it, straight after the name.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that sent the message |\n| chatMessage | `string` | The message that the player sent |\n| channelName | `string` | The name of the channel that the message was sent in |\n\n\n### Returns:\n`boolean \\| void \\| ChatTags \\| OnPlayerChatObjectResponse`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerClick\nCalled when a player clicks\n\nDon\'t have important functionality depending on wasAltClick,\n\nas it\'ll always be false for touchscreen players.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player clicking |\n| wasAltClick | `boolean` | Whether the click was an alt click (e.g. right click |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| block | `BlockName` |  |\n| targetEId | `EntityId \\| null` |  |\n\n\n\n\n\n\n\n\n## onPlayerClickUp\nCalled when a player releases a click (mouse-up on desktop, touch-end on mobile).\n\nFires for both primary and secondary click releases.\n\nKeep in mind wasAltClick will always be false for touchscreen players.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player releasing click |\n| wasAltClick | `boolean` | Whether the released click was an alt click (e.g. right click |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| block | `BlockName` |  |\n| targetEId | `EntityId \\| null` |  |\n\n\n\n\n\n\n\n\n## onPlayerCraft\nCalled when a player crafts an item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that crafted the item |\n| itemName | `string` | The name of the item that was crafted |\n| craftingIdx | `number` | The index of the used recipe in the item\'s recipe list |\n| recipe | `RecipesForItem[number]` | The recipe that was used to craft the item |\n| craftTimes | `number` | The number of times the craft recipe is used at once (e.g. shift held while crafting) |\n\n\n\n\n\n\n\n\n## onPlayerDamagingMeshEntity\nCalled when a player is damaging a mesh entity. A melee hit only counts on one the player\'s canAttack setting allows\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player damaging the mesh entity |\n| damagedId | `EntityId` | The id of the mesh entity being damaged |\n| damageDealt | `number` | The amount of damage dealt |\n| withItem | `string` | The item used to attack |\n\n\n\n\n\n\n\n\n## onPlayerDamagingMob\nCalled when a player is damaging a mob\n\nReturn "preventDamage" to prevent damage\n\nReturn number to change damage dealt to that amount\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player damaging the mob |\n| mobId | `MobId` | The id of the mob being damaged |\n| damageDealt | `number` | The amount of damage dealt |\n| withItem | `string` | The item used to attack |\n| damagerDbId | `PlayerDbId` | The database id of the player attacking |\n| damageInfo | `DamageInfo` | What dealt the hit: a melee swing, an explosion, a projectile, etc. |\n\n\n### Returns:\n`number \\| void \\| "preventDamage"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerDamagingOtherPlayer\nCalled when a player is damaging another player\n\nReturn "preventDamage" to prevent damage\n\nReturn number to change damage dealt to that amount\n\nSometimes the damager will have left the game (e.g. spikes placer);\n\nin this case, attackingPlayer will be the damagedPlayer,\n\nbut we pass damagerDbId for use cases where it\'s important.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| attackingPlayer | `PlayerId` | The id of the player attacking |\n| damagedPlayer | `PlayerId` | The id of the player being damaged |\n| damageDealt | `number` | The amount of damage dealt |\n| withItem | `string` | The item used to attack |\n| bodyPartHit | `LifeformBodyPart` | The body part hit |\n| damagerDbId | `PlayerDbId` | The database id of the player attacking |\n| damageInfo | `DamageInfo` | What dealt the hit: a melee swing, an explosion, a projectile, etc. |\n\n\n### Returns:\n`number \\| void \\| "preventDamage"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerDropItem\nCalled when a player drops an item\n\nReturn "preventDrop" to prevent the player from dropping the item at all.\n\nReturn "allowButNoDroppedItemCreated" to allow discarding items without dropping them.\n\nIf api.setItemSlot, here or in onItemDropCreated for this drop, leaves the dropping player\'s slot at fromIdx holding something other than it held when the drop began, the slot stays as you set it and the dropped item is not removed from it.\n\nIf that slot ends up holding what it held when the drop began, or you only set another slot or another player\'s slot, the dropped item is still removed from it.\n\nWith "allowButNoDroppedItemCreated", any api.setItemSlot on that slot leaves it as you set it.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that dropped the item |\n| x | `number` | The x coordinate of the item that was dropped |\n| y | `number` | The y coordinate of the item that was dropped |\n| z | `number` | The z coordinate of the item that was dropped |\n| itemName | `ItemName` | The name of the item that was dropped |\n| itemAmount | `number` | The amount of the item that was dropped |\n| fromIdx | `number` | The index of the item that was dropped from the player\'s inventory |\n\n\n### Returns:\n`void \\| "preventDrop" \\| "allowButNoDroppedItemCreated"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerEnteredVehicle\nCalled when a player enters a vehicle\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that entered the vehicle |\n| vehicleType | `MeshEntityVehicleType` | The type of the vehicle |\n| vehicleEId | `EntityId` | The id of the vehicle |\n\n\n\n\n\n\n\n\n## onPlayerExitedVehicle\nCalled when a player exits a vehicle\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that exited the vehicle |\n| vehicleType | `MeshEntityVehicleType` | The type of the vehicle |\n| vehicleEId | `EntityId` | The id of the vehicle |\n\n\n\n\n\n\n\n\n## onPlayerFailedFishCatch\nCalled after the fishing QTE fails or its time window expires, after removing the bob/session.\n\nCoordinates are the fishing position captured at water entry. Retracting, switching rods, dying, and leaving cancel silently.\n\ncaughtItemName is the item selected for the failed attempt; no reward is given.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| rodName | `string` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| caughtItemName | `ItemName` |  |\n\n\n\n\n\n\n\n\n## onPlayerFinishChargingItem\nCalled when a player finishes charging an item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player charging the item |\n| used | `boolean` | Whether the item was used |\n| itemName | `string` | The name of the charged item |\n| duration | `number` | The duration of the charge |\n\n\n\n\n\n\n\n\n## onPlayerFinishQTE\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| qteId | `QTERequestId` |  |\n| result | `boolean` |  |\n\n\n\n\n\n\n\n\n## onPlayerJoin\nCalled when a player joins the lobby. A player shown an ad as they join holds their place in the lobby during it, but only joins, and is only in getPlayerIds, once it ends, unless the game turns that off (api.setJoinsWaitForAds)\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The id of the player that joined |\n| fromGameReset | `boolean` | Whether this call is from a game reset (used by SessionBasedGame) |\n\n\n\n\n\n\n\n\n## onPlayerJump\nCalled when a player jumps\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The id of the player that jumped |\n\n\n\n\n\n\n\n\n## onPlayerKilledMob\nCalled when a player kills a mob\n\nReturn "preventDrop" to prevent the mob from dropping items\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player killed |\n| mobId | `MobId` | The id of the mob that killed the player |\n| damageDealt | `number` | The amount of damage dealt |\n| withItem | `string` | The item used to attack |\n\n\n### Returns:\n`void \\| "preventDrop"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerKilledOtherPlayer\nCalled when a player kills another player\n\nReturn "keepInventory" to not drop the player\'s inventory\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| attackingPlayer | `string` | The id of the player attacking |\n| killedPlayer | `string` | The id of the player killed |\n| damageDealt | `number` | The amount of damage dealt |\n| withItem | `string` | The item used to attack |\n\n\n### Returns:\n`void \\| "keepInventory"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerLeave\nCalled when a player leaves the lobby\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The id of the player that left |\n| serverIsShuttingDown | `boolean` | Whether the server is shutting down |\n\n\n\n\n\n\n\n\n## onPlayerMoveInvenItem\nCalled for all types of inventory item movement.\n\nCertain methods of moving item can result in splitting a stack\n\ninto multiple slots. (e.g. shift-click).\n\ntoStartIdx and toEndIdx provide the min and max idxs moved into.\n\nReturn "preventChange" to prevent item movement.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player moving the item |\n| fromIdx | `number` | The index that the item is being moved from |\n| toStartIdx | `number` | The start index that the item is being moved into |\n| toEndIdx | `number` | The end index that the item is being moved into |\n| amt | `number` | The amount of the item being moved |\n\n\n### Returns:\n`void \\| "preventChange"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerMoveInvenItemWithAmt\nReturn "preventChange" to prevent the movement\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player moving the item |\n| i | `number` | The index of the first slot |\n| j | `number` | The index of the second slot |\n| amt | `number` | The amount of the item being moved |\n\n\n### Returns:\n`void \\| "preventChange"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerMoveItemIntoIdxs\nCalled when a player moves an item into an index within a range of inventory slots\n\nReturn "preventChange" to prevent the movement\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player moving the item |\n| start | `number` | The start index of the range |\n| end | `number` | The end index of the range |\n| moveIdx | `number` | The index of the item being moved |\n| itemAmount | `number` | The amount of the item being moved |\n\n\n### Returns:\n`void \\| "preventChange"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerMoveItemOutOfInventory\nCalled when a player moves an item out of their inventory\n\nReturn "preventChange" to prevent the movement\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player moving the item |\n| itemName | `string` | The name of the item being moved |\n| itemAmount | `number` | The amount of the item being moved |\n| fromIdx | `number` | The index which the item is being moved from |\n| movementType | `string` | The type of movement that occurred |\n\n\n### Returns:\n`void \\| "preventChange"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerOpenedChest\nCalled when a player opens a chest\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that opened the chest |\n| x | `number` | The x coordinate of the chest that was opened |\n| y | `number` | The y coordinate of the chest that was opened |\n| z | `number` | The z coordinate of the chest that was opened |\n| isMoonstoneChest | `boolean` | Whether the chest is a moonstone chest |\n| isIronChest | `boolean` | Whether the chest is an iron chest |\n\n\n\n\n\n\n\n\n## onPlayerPickedUpItem\nCalled when a player picks up an item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that picked up the item |\n| itemName | `string` | The name of the item that was picked up |\n| itemAmount | `number` | The amount of the item that was picked up |\n| itemEntityId | `EntityId` | The entityId of the item that was picked up |\n\n\n\n\n\n\n\n\n## onPlayerPlayedEmote\n/** Called after a player plays an emote from the emote wheel. */\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| emoteId | `string` |  |\n\n\n\n\n\n\n\n\n## onPlayerPotionEffect\nCalled when a player is affected by a new potion effect\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| initiatorId | `string` | The id of the player who initiated the potion effect |\n| targetId | `string` | The id of the player who has started being affected |\n| effectName | `"Damage" \\| "Speed" \\| "Damage Reduction" \\| "Invisible" \\| "Jump Boost" \\| "Knockback" \\| "Poisoned" \\| "Slowness" \\| "Weakness" \\| "Cleansed" \\| "Instant Damage" \\| "Health Regen" \\| "Healing Pulse" \\| "Instant Health" \\| "Haste" \\| "Shield" \\| "Double Jump" \\| "Heat Resistance" \\| "Thief" \\| "X-Ray Vision" \\| "Mining Yield" \\| "Brain Rot" \\| "Aura" \\| "Wall Climbing" \\| "Air Walk" \\| "Pickpocketer" \\| "Lifesteal" \\| "Bounciness" \\| "Blindness" \\| "Poopy" \\| "Glowing" \\| "Night Vision"` | The name of the potion effect |\n\n\n### Returns:\n`void \\| "preventEffect"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerPressedButton\nCalled when a player presses a custom button\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player pressing the button |\n| buttonId | `string` | The id of the button pressed |\n\n\n\n\n\n\n\n\n## onPlayerReceivingKnockback\nCalled before a player takes knockback from a lifeform\'s hit (withItem: the held item or throwable) or from an Arrow of Knockback\'s effect\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| attackingId | `string` |  |\n| knockedPlayer | `string` |  |\n| withItem | `string` |  |\n\n\n### Returns:\n`number \\| void`\n\n\n\nA multiplier for that knockback; anything but a finite number of 0 or more leaves it unchanged\n\n\n\n\n\n\n\n## onPlayerReleasedButton\nCalled when a player releases a custom button\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player releasing the button |\n| buttonId | `string` | The id of the button released |\n\n\n\n\n\n\n\n\n## onPlayerRequestChunk\nCalled when a player requests a chunk\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player requesting the chunk |\n| chunkX | `number` | The x coordinate of the chunk being requested |\n| chunkY | `number` | The y coordinate of the chunk being requested |\n| chunkZ | `number` | The z coordinate of the chunk being requested |\n| chunkId | `string` | The id of the chunk being requested |\n\n\n\n\n\n\n\n\n## onPlayerSelectInventorySlot\nCalled when a player selects a different inventory slot.\n\nThis will be called eventually when you have already set the slot using\n\napi.setSelectedInventorySlotI so be careful not to cause an infinite loop doing this.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that selected the inventory slot |\n| slotIndex | `number` | The index of the inventory slot that was selected |\n\n\n\n\n\n\n\n\n## onPlayerSpawnMob\nCalled when a mob is spawned by a player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player who spawned the mob |\n| mobId | `MobId` | The id of the mob |\n| mobType | `MobType` | The type of mob |\n| x | `number` | The x coordinate of the mob |\n| y | `number` | The y coordinate of the mob |\n| z | `number` | The z coordinate of the mob |\n| mobHerdId | `MobHerdId` | The herd id of the mob |\n| playSoundOnSpawn | `boolean` | Whether to play a sound on spawn |\n\n\n\n\n\n\n\n\n## onPlayerSpawnVehicle\nCalled when a vehicle is spawned by a player, e.g. by placing a boat\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player who spawned the vehicle |\n| vehicleEId | `EntityId` | The id of the vehicle |\n| vehicleType | `MeshEntityVehicleType` | The type of vehicle |\n| x | `number` | The x coordinate of the vehicle |\n| y | `number` | The y coordinate of the vehicle |\n| z | `number` | The z coordinate of the vehicle |\n\n\n\n\n\n\n\n\n## onPlayerStartChargingItem\nCalled when a player starts charging an item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player charging the item |\n| itemName | `string` | The name of the item being charged |\n\n\n### Returns:\n`void \\| "preventCharge"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerSucceededFishCatch\nCalled after the fishing QTE succeeds and the bob/session have been removed.\n\nCoordinates are the fishing position captured at water entry. caughtItemName is the item selected for the attempt.\n\nReturning nothing gives one of that item, or drops it if the inventory is full.\n\nReturn "preventDrop" to suppress the default reward and award custom catches here instead.\n\nReturn "preventItemGrant" to deliver the item yourself while keeping the default catch effects.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| rodName | `string` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| caughtItemName | `ItemName` |  |\n\n\n### Returns:\n`void \\| "preventDrop" \\| "preventItemGrant"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerSwapInvenSlots\nReturn "preventChange" to prevent the swap\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player swapping the inventory slots |\n| i | `number` | The index of the first slot |\n| j | `number` | The index of the second slot |\n\n\n### Returns:\n`void \\| "preventChange"`\n\n\n\n\n\n\n\n\n\n\n\n## onPlayerThrowableHitTerrain\nCalled when a player\'s thrown projectile hits the terrain\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player that threw the throwable item |\n| throwableName | `ThrowableItem` | The name of the throwable item |\n| thrownEntityId | `EntityId` | The id of the entity which hit the terrain |\n\n\n\n\n\n\n\n\n## onPlayerToggledShopMenu\nCalled when a player opens or closes the shop menu\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player whose shop menu changed |\n| isOpen | `boolean` | Whether the shop menu is now open |\n\n\n\n\n\n\n\n\n## onPlayerUsedThrowable\nCalled when a player uses a throwable item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player using the throwable item |\n| throwableName | `ThrowableItem` | The name of the throwable item |\n| thrownEntityId | `EntityId` | The id of the projectile created by the player |\n\n\n\n\n\n\n\n\n## onRespawnRequest\nCalled when a player requests to respawn.\n\nOptionally return the respawn location. Defaults to [0, 0, 0].\n\nReturn true to handle yourself (good for async,\n\nbut be careful that the player isn\'t at the place they died,\n\nas they could pick up their old items or hit the player they were fighting).\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The id of the player that requested to respawn |\n\n\n### Returns:\n`true \\| void \\| number[]`\n\n\n\n\n\n\n\n\n\n\n\n## onTaskClaimed\nCalled when a player claims a task\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The id of the player claiming the task |\n| taskId | `any` | The id of the task being claimed |\n| isPromoTask | `any` | Whether the task is a promo task |\n| claimedRewards | `any` | The rewards claimed by the player |\n\n\n### Returns:\n`any`\n\n\n\n\n\n\n\n\n\n\n\n## onTouchscreenActionButton\nSet client option `touchscreenActionButton` to take effect\n\nCalled when a player presses the touchscreen action button\n\nCalled for both touchDown and touchUp\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player pressing the touchscreen action button |\n| touchDown | `boolean` | Whether the touchscreen action button was pressed or released |\n\n\n\n\n\n\n\n\n## onUiRequestResponded\nCalled when a player responds to a UI request.\n\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The id of the player responding to the UI request. |\n| id | `UiRequestId` | The id of the UI request. |\n| response | `boolean` | The response to the UI request. |\n\n\n\n\n\n\n\n\n## onVehicleDespawned\nCalled when a vehicle is despawned\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| vehicleEId | `EntityId` | The id of the vehicle despawned |\n| vehicleType | `MeshEntityVehicleType` | The type of vehicle despawned |\n\n\n\n\n\n\n\n\n## onWorldAttemptChangeBlock\nCalled before the world changes a block.\n\nReturn "preventChange" to stop it. Then onWorldChangeBlock will not run.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number` | The block\'s x coordinate |\n| y | `number` | The block\'s y coordinate |\n| z | `number` | The block\'s z coordinate |\n| fromBlock | `BlockName` | The current block |\n| toBlock | `BlockName` | The proposed block |\n| initiatorDbId | `string \\| null` | The player who caused the change, or null for game code |\n| extraInfo | `WorldBlockChangedInfo` | More information about the change |\n\n\n### Returns:\n`void \\| "preventChange"`\n\n\n\n\n\n\n\n\n\n\n\n## onWorldAttemptDespawnMob\nCalled when the world tries to despawn a mob, e.g. one far from every player. Not called when a mob is killed: use onMobDespawned for that.\n\nReturn "preventDespawn" to prevent the mob from despawning.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` | The id of the mob despawned |\n\n\n### Returns:\n`void \\| "preventDespawn"`\n\n\n\n\n\n\n\n\n\n\n\n## onWorldAttemptSpawnMob\nCalled when the world attempts to spawn a mob.\n\nReturn "preventSpawn" to prevent the mob from spawning.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobType | `MobType` | The type of mob |\n| x | `number` | The potential x coordinate of the mob |\n| y | `number` | The potential y coordinate of the mob |\n| z | `number` | The potential z coordinate of the mob |\n\n\n### Returns:\n`void \\| "preventSpawn"`\n\n\n\n\n\n\n\n\n\n\n\n## onWorldAttemptSpawnVehicle\nCalled when the world attempts to spawn a vehicle.\n\nReturn "preventSpawn" to prevent the vehicle from spawning.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| vehicleType | `MeshEntityVehicleType` | The type of vehicle |\n| x | `number` | The potential x coordinate of the vehicle |\n| y | `number` | The potential y coordinate of the vehicle |\n| z | `number` | The potential z coordinate of the vehicle |\n\n\n### Returns:\n`void \\| "preventSpawn"`\n\n\n\n\n\n\n\n\n\n\n\n## onWorldChangeBlock\nIn World Code, called after all attempt callbacks allow a world block change, before the block is set.\n\nRead the old block/data here; return "preventChange" to cancel the request, or "preventDrop" to stop its engine item drop.\n\nDrop prevention does not skip built-in validation or change notifications.\n\nBlocks/data written here are preserved. Cancelling the original request does not undo your script effects.\n\nNative games/plugins receive uninterrupted before-commit notifications and must veto in onWorldAttemptChangeBlock.\n\ninitiatorDbId is null for game code, such as a growing sapling.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number` | The x coordinate of the block |\n| y | `number` | The y coordinate of the block |\n| z | `number` | The z coordinate of the block |\n| fromBlock | `BlockName` | The old block that was replaced |\n| toBlock | `BlockName` | The new block that was placed |\n| initiatorDbId | `string \\| null` | The id of the player who updated the block |\n| extraInfo | `WorldBlockChangedInfo` | Extra info about the block change |\n| dropsPrevented | `boolean` | Whether earlier notifications prevented drops; false during World Code validation |\n\n\n### Returns:\n`void \\| "preventChange" \\| "preventDrop"`\n\n\n\n\n\n\n\n\n\n\n\n## onWorldSpawnMob\nCalled when a mob is spawned by the world\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` | The id of the mob |\n| mobType | `MobType` | The type of mob |\n| x | `number` | The x coordinate of the mob |\n| y | `number` | The y coordinate of the mob |\n| z | `number` | The z coordinate of the mob |\n| mobHerdId | `MobHerdId` | The herd id of the mob |\n| playSoundOnSpawn | `boolean` | Whether to play a sound on spawn |\n\n\n\n\n\n\n\n\n## onWorldSpawnVehicle\nCalled when a vehicle is spawned by the world\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| vehicleEId | `EntityId` | The id of the vehicle |\n| vehicleType | `MeshEntityVehicleType` | The type of vehicle |\n| x | `number` | The x coordinate of the vehicle |\n| y | `number` | The y coordinate of the vehicle |\n| z | `number` | The z coordinate of the vehicle |\n\n\n\n\n\n\n\n\n## playerCommand\nCalled when a player sends a command, except staff in admin mode, whose commands world code never sees\n\nReturn true when the command was handled. Return nothing for any other: any value, false too, stops the game\'s own commands (e.g. /spawn) running.\n\nA message world code sends while handling the command that ends with the player\'s name and then the command, its arguments or what follows its first argument, e.g. "[Whisper] Bob: hi" for "msg Alice hi", counts as their chat, as for onPlayerChat. So does one holding their name and, anywhere, what follows the first argument when that is two or more words and 8+ characters, e.g. "hi there - Bob".\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The id of the player that sent the command |\n| command | `string` | The command that the player sent |\n\n\n### Returns:\n`boolean`\n\n\n\n\n\n\n\n\n\n\n\n## tick\nCalled every tick, 20 times per second\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| ms | `number` | The fixed timestep, can be used as "milliseconds since last tick" |\n\n\n\n\n\n\n',
-      sF = '# Client Options\n\nA player\'s "Client Options" impact what they are capable of doing in the world. For example you can give them a double jump by setting the player\'s `airJumpCount` to `1`. Alternatively their health bar can be increased by setting their `maxHealth` to `200`. These API methods allow you to modify the client options:\n\n```js\n/**\n * Modify a client option at runtime and send to the client if it changed\n *\n * @param {PlayerId} playerId\n * @param {PassedOption} option - The name of the option\n * @param {ClientOptions[PassedOption]} value - The new value of the option\n * @returns {void}\n */\nsetClientOption(playerId, option, value)\n\n/**\n * Returns the current value of a client option\n *\n * @param {PlayerId} playerId\n * @param {PassedOption} option\n * @returns {ClientOptions[PassedOption]}\n */\ngetClientOption(playerId, option)\n\n/**\n * Modify client options at runtime\n *\n * @param {PlayerId} playerId\n * @param {Partial<ClientOptions>} optionsObj - An object which contains key value pairs of new settings. E.g {canChange: true, speedMultiplier: false}\n * @returns {void}\n */\nsetClientOptions(playerId, optionsObj)\n\n/**\n * Sets a client option to its default value. This will be the value stored in your game\'s defaultClientOptions, otherwise Bloxd\'s default.\n *\n * @param {PlayerId} playerId\n * @param {ClientOption} option\n * @returns {void}\n */\nsetClientOptionToDefault(playerId, option)\n```\n\nHere is the full list of available client options:\n\n\n## airAccScale\n\n**Type:** `number`\n\n**Default:** `1`\n\nAmount of acceleration to apply to airborne players.\n\n Only change if absolutely necessary i.e. Rocket Obby uses 0.25.\n\n Players are used to the default bloxd movement behaviour and speed,\n\n and may be put off from your game if different muscle memory is required.\n\n We suggest applying speed or slowness effects instead, using api.applyEffect.\n\n \n\n\n\n## airFrictionScale\n\n**Type:** `number`\n\n**Default:** `1`\n\nAmount of friction to apply to airborne players.\n\n Only change if absolutely necessary i.e. Rocket Obby uses 0.\n\n Players are used to the default bloxd movement behaviour and speed,\n\n and may be put off from your game if different muscle memory is required.\n\n We suggest applying speed or slowness effects instead, using api.applyEffect.\n\n \n\n\n\n## airJumpCount\n\n**Type:** `number`\n\n**Default:** `0`\n\nAmount of air jumps the player has\n\n \n\n\n\n## airMomentumConservation\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether to allow the player to strafe and conserve momentum while airborne.\n\n Only change if absolutely necessary i.e. only Rocket Obby uses true.\n\n Players are used to the default bloxd movement behaviour and speed,\n\n and may be put off from your game if different muscle memory is required.\n\n We suggest applying speed or slowness effects instead, using api.applyEffect.\n\n \n\n\n\n## ambientLightColourOverride\n\n**Type:** `string`\n\n**Default:** `null`\n\nAmbient (absence of sky light) colour override - hex string e.g. #ffffff.\n\n \n\n\n\n## arrowPotionEffectDuration\n\n**Type:** `number`\n\n**Default:** `6000`\n\nDuration of arrow potion effects\n\n \n\n\n\n## auraPerLevel\n\n**Type:** `number`\n\n**Default:** `100`\n\nHow much Aura XP is required per level.\n\n \n\n\n\n## autoRespawn\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nIf true, player will respawn automatically after secsToRespawn seconds\n\n \n\n\n\n## blockReach\n\n**Type:** `number`\n\n**Default:** `6`\n\nHow far, in blocks from the eye, the player can break, place and use blocks. 0 to 20.\n\n \n\n\n\n## bounciness\n\n**Type:** `number`\n\n**Default:** `0`\n\nHow much the player bounces off of solid blocks.\n\n A value of 1 is equivalent to every block acting as a mushroom.\n\n \n\n\n\n## bunnyhopMaxMultiplier\n\n**Type:** `number`\n\n**Default:** `1.3`\n\nMaximum multiplier for jump height when bunnyhopping\n\n \n\n\n\n## cameraPositionOffset\n\n**Type:** `[number, number, number]`\n\n**Default:** `[0, 0, 0]`\n\nOffsets the third-person camera from it\'s origin by [x, y, z] world units\n\n \n\n\n\n## cameraRoll\n\n**Type:** `number`\n\n**Default:** `0`\n\nRoll angle of the camera in radians. Useful for disorientation effects, death effects, etc.\n\n \n\n\n\n## cameraRollTransitionMs\n\n**Type:** `number`\n\n**Default:** `0`\n\nDuration in ms to animate/transition to the camera roll angle (when you change cameraRoll). 0 = instant.\n\n Useful for smooth camera roll transitions.\n\n \n\n\n\n## cameraRotationOffset\n\n**Type:** `[number, number, number]`\n\n**Default:** `[0, 0, 0]`\n\nRotates the third-person camera around it\'s origin by [x, y, z] radians\n\n \n\n\n\n## cameraTint\n\n**Type:** `[number, number, number, number]`\n\n**Default:** `null`\n\nRGBA array [r, g, b, a] for camera screen tint effect. Values fall between 0 and 1.\n\n \n\n\n\n## canAltAction\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can use the alt action key (right click on PC)\n\n \n\n\n\n## canChange\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can change blocks\n\n \n\n\n\n## canClimbWalls\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether the player can climb walls\n\n \n\n\n\n## canCraft\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether to allow the player to craft items\n\n useFullInventory must be true for this to work\n\n \n\n\n\n## canCrouch\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can crouch\n\n \n\n\n\n## canCustomiseChar\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can customise their character\n\n \n\n\n\n## canFish\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether to allow players to fish with the default\n\n fishing gameplay in Bloxd. Disable this if you want\n\n to write custom (non-QTE) fishing mechanics\n\n \n\n\n\n## canPickBlocks\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can pick blocks (middle mouse click on PC), ignored if creative is false\n\n \n\n\n\n## canPickUpItems\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether to allow the player to pick up items\n\n \n\n\n\n## canRecordReplays\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhen false, players can\'t record replays or save clips. Turning it off mid-game discards any recording in progress. Set it for the whole game, not per area: chunks load before players reach them, and turning it back on lets new clips include every loaded chunk.\n\n \n\n\n\n## canSeeNametagsThroughWalls\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can see name tags through walls\n\n \n\n\n\n## cantBreakError\n\n**Type:** `string | CustomTextStyling`\n\n**Default:** `null`\n\nError message for when the player fails to break a block\n\n \n\n\n\n## cantBuildError\n\n**Type:** `string | CustomTextStyling`\n\n**Default:** `null`\n\nError message for when the player fails to place a block\n\n \n\n\n\n## cantChangeError\n\n**Type:** `string | CustomTextStyling`\n\n**Default:** `"You cannot modify this block"`\n\nError message for when the player fails to change a block\n\n \n\n\n\n## canUseZoomKey\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can use the zoom key\n\n \n\n\n\n## chatChannels\n\n**Type:** ` { channelName: string; elementContent: string | CustomTextStyling; elementBgColor: string; }[] `\n\n**Default:** `null`\n\nAllows player to select a channel that is passed as argument to onPlayerChat. See engineGameplayTypes.ts for expected format\n\n \n\n\n\n## compassTarget\n\n**Type:** `string | number | number[]`\n\n**Default:** `[0, 0, 0]`\n\nThe target the compass will point towards\n\n \n\n\n\n## creative\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether the player is in creative mode\n\n \n\n\n\n## crosshairText\n\n**Type:** `string | CustomTextStyling`\n\n**Default:** `""`\n\nText to display by the crosshair\n\n \n\n\n\n## crouchingSpeed\n\n**Type:** `number`\n\n**Default:** `2`\n\nSpeed multiplier for the player when crouching.\n\n Players are used to the default bloxd movement behaviour and speed,\n\n and may be put off from your game if different muscle memory is required.\n\n We suggest applying speed or slowness effects instead, using api.applyEffect.\n\n \n\n\n\n## crouchMobDetectionRadiusMultiplier\n\n**Type:** `number`\n\n**Default:** `2`\n\nMult for the radius within which mobs can detect the player when crouching.\n\n If a player\'s mult is 2, then mobs will think they are twice as far away.\n\n \n\n\n\n## customButtons\n\n**Type:** `CustomButtonsType`\n\n**Default:** `null`\n\nCustom buttons to show in game\n\n \n\n\n\n## customVariationTitle\n\n**Type:** `string`\n\n**Default:** `""`\n\nOverridden subtitle after the game name in the top-left header.\n\n \n\n\n\n## dealingDamageDefaultMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nMult for when the player hits neither a leg or a head. Only applies to guns\n\n \n\n\n\n## dealingDamageHeadMultiplier\n\n**Type:** `number`\n\n**Default:** `1.75`\n\nDamage multiplier for when the player hits a head. Only applies to guns\n\n \n\n\n\n## dealingDamageLegMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nDamage multiplier for when the player hits a leg. Only applies to guns\n\n \n\n\n\n## dealingDamageMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nDamage multiplier for all types of damage\n\n \n\n\n\n## defaultBlock\n\n**Type:** `string`\n\n**Default:** `"Block of Gold"`\n\nThe default block the player can change blocks to, used if canChange is true but useInventory is false\n\n \n\n\n\n## dialogue\n\n**Type:** ` { line: DialogueText; speakerName?: string | CustomTextStyling; voice?: SpeechVoice; animateIn?: boolean; } `\n\n**Default:** `null`\n\nA line of dialogue in the panel below the crosshair, revealed word by word with a blip in its voice per syllable.\n\n Each new value is a new line, which replays its reveal; null hides the panel.\n\n A line stays up until it is replaced or hidden, so World Code can use `sayDialogue` from `@plugins/dialogue` to hide it after a while.\n\n The voice presets are "soft", "regular", "dark", "high-pitched", "gruff", "lively", "posh" and "mechanical".\n\n ```ts\n {\n     line: string | TranslatedText                 // `[[Item Name]]` shows the item\'s icon inline\n     speakerName?: string | CustomTextStyling      // Shown above the line, such as a portrait icon and a name\n     voice?: SpeechVoicePreset | SpeechSynth       // A preset such as "regular" or "soft", or every synth parameter. Omit for a silent line\n     animateIn?: boolean                           // False shows the line whole, without its reveal or voice\n }\n ```\n\n \n\n\n\n## droppedItemScale\n\n**Type:** `number`\n\n**Default:** `1`\n\nScale factor to use for dropped item meshes\n\n \n\n\n\n## effectDamageDuration\n\n**Type:** `number`\n\n**Default:** `8000`\n\nDuration of the +damage effect from plum\n\n \n\n\n\n## effectDamageReductionDuration\n\n**Type:** `number`\n\n**Default:** `13000`\n\nDuration of +damage reduction effect from pear\n\n \n\n\n\n## effectHealthRegenDuration\n\n**Type:** `number`\n\n**Default:** `5000`\n\nDuration of +health regen effect from cherry\n\n \n\n\n\n## effectSpeedDuration\n\n**Type:** `number`\n\n**Default:** `8000`\n\nDuration of +speed effect from cracked coconut\n\n \n\n\n\n## ezBridging\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nAssisted bridging. When on, the player can place a block off the edge of the block they are\n\n standing on without aiming back at it, but that block grows in place and only becomes solid\n\n when finished - nothing can be placed off it until then.\n\n \n\n A block takes 900ms to finish, making assisted bridging 1.11 blocks/s: slower than crouch\n\n bridging and far slower than speed bridging, so the skill ceiling is preserved. A growing\n\n cell is never valid support, and the assist stops at one rather than looking past it, so\n\n bridging out along a single aim is paced one block at a time. In creative the block is\n\n placed instantly, as there is nothing to pace. `ezBridgingGrowMs` changes the growth time.\n\n \n\n\n\n## ezBridgingGrowMs\n\n**Type:** `number`\n\n**Default:** `null`\n\nHow long, in whole milliseconds (0 to 60000), an ez bridging block takes to grow before it becomes\n\n solid. 0 places it instantly. Applies in creative too when set. Null uses the default: 900ms, or\n\n instant in creative.\n\n \n\n\n\n## ezTowering\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nAssisted towering: a player with no movement input can place a block on the one beneath them - into\n\n their own feet. Depending on the player\'s version of the feature, it either grows there for\n\n `ezToweringGrowMs` and then lifts them onto it, or they jump and it is placed beneath them as their\n\n feet clear it. Only blocks ez bridging can place can be towered with.\n\n \n\n\n\n## ezToweringGrowMs\n\n**Type:** `number`\n\n**Default:** `null`\n\nHow long, in whole milliseconds (0 to 60000), an ez towering block takes to grow before it becomes\n\n solid, for players whose ez towering grows the block. 0 places it instantly. Applies in creative too\n\n when set. Null uses the default: 900ms, or instant in creative.\n\n \n\n\n\n## fallDamage\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether to deal damage to the player when they fall\n\n \n\n\n\n## fillBrokenBlocksWithWater\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether a block the player breaks becomes Water when water touches it from the side or above, rather than Air.\n\n \n\n\n\n## flySpeedMultiplier\n\n**Type:** `number`\n\n**Default:** `1.5`\n\nMultiplier for the flying speed in creative mode\n\n \n\n\n\n## fogBlockDistanceOverride\n\n**Type:** `number`\n\n**Default:** `null`\n\nBlocks from the eye at which fog turns solid, thickening all the way out from the eye. Overrides\n\n fogChunkDistanceOverride and graphic settings when set.\n\n \n\n\n\n## fogChunkDistanceOverride\n\n**Type:** `number`\n\n**Default:** `null`\n\nFog distance which overrides graphic settings. Uses graphic settings if null.\n\n \n\n\n\n## fogColourOverride\n\n**Type:** `string`\n\n**Default:** `null`\n\nRGB string for fog colour override. e.g. #ffffff\n\n \n\n\n\n## fogOnSkybox\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nApplies fog to the skybox, which is otherwise unaffected by fog.\n\n \n\n\n\n## forcedCameraDirection\n\n**Type:** `[number, number, number]`\n\n**Default:** `null`\n\nForce the camera to look in a specific direction [x, y, z]. Set to null to allow free camera movement.\n\n \n\n\n\n## forcedCameraDirectionTransitionMs\n\n**Type:** `number`\n\n**Default:** `0`\n\nDuration in ms to animate/transition to the forced camera direction (when you change forcedCameraDirection). 0 = instant.\n\n Useful for smooth camera movements.\n\n \n\n\n\n## gameCamera\n\n**Type:** `CameraSettings`\n\n**Default:** `{ mode: "default" }`\n\nTakes over the player\'s camera. `mode` picks the kind of camera:\n\n - `"default"`: the player\'s own first or third person camera.\n\n - `"fixed"`: stands at `position`, looking at `lookAt` (a position or entity id, the player if left out) or along `lookDirection`.\n\n - `"follow"`: moves with `target` (the player if left out), `offset` blocks away (0 if left out); `offsetSpace: "target"` turns the offset with the target, +z ahead of it. Good for top-down, side-on and chase cameras. Set `avoidTerrain: true` to move in rather than go through terrain between the camera and the target. `anchor: "eye"` puts the offset from the target\'s eye rather than their feet, and looks where they look unless `lookAt` or `lookDirection` is set: watch another player through their eyes, their body hidden while the camera is inside it.\n\n - `"path"`: flies through `keyframes`, each with a `timeMs` and a `position`, and optionally `lookAt`, `lookDirection`, `fov` and `easing`. It stays on the last keyframe at the end, or set `loop: true` to go round again.\n\n - `"frame"`: keeps every one of `targets` (up to 64 positions or entity ids) in view, looking down `viewElevation` degrees (45 if left out) towards `viewHeading` (0, along +z), with `padding` blocks around them, between `closestDistance` and `furthestDistance` blocks away. Good for board game overviews, arenas and boss fights.\n\n `blendInMs` glides from the current view to the new camera over that many ms, or cuts straight to it at 0.\n\n Every mode, `"default"` included, also takes:\n\n - `transition: { colour, outMs, holdMs, inMs }`: fades through a colour instead of blending. The screen fades out to `colour` (`"#rrggbb"`, black if left out) over `outMs`. The view cuts to the new camera once the colour covers the screen, and a path\'s clock starts there. The colour holds for `holdMs` (0 if left out), then fades back in over `inMs`. Each fade takes 200 to 5000 ms, and the hold up to 5000 ms. To spare players flashing, a fade turns between going out and coming in at most once every 333 ms; until then it goes on as it was. A fade already showing keeps its colour until the screen clears. The colour covers the world and the HUD, including chat history and the chat button on touch screens. It doesn\'t cover menus, the chat being typed in, dialogue, the respawn and sleeping screens, QTEs, UI requests, touch controls or the settings button on touch screens. The HUD under the colour can still be clicked unless `hideHud` hides it. Until the cut, the camera on screen stays. Setting that camera again cancels the transition, even with a different `transition`, `letterbox` or `hideHud`. A change to the camera on its way in must repeat `transition`, or it cuts in at once.\n\n - `letterbox: true`: black bars across the top and bottom of the screen, for cutscenes. They slide in and out as it changes, or switch under the colour of a transition. A `"frame"` camera fits its targets between them. Presses on the bars do nothing in the world, and dragging on them doesn\'t turn the camera.\n\n - `hideHud: true`: hides the HUD while the camera is set, from the cut of a transition. What the player still needs stays: nametags, dialogue, the chat while they type, the respawn and sleeping screens, QTEs, UI requests, touch controls, menus, and the settings button on touch screens.\n\n The other modes also take `fov` in degrees, and `playerLook: { maxYaw, maxPitch }` to let the mouse look that many degrees either side of where the camera aims. Leave one out to lock that axis, as in `{ maxYaw: 180 }`.\n\n `playerFacing: "movement"` (the default) turns the player to face where they walk, `"camera"` to face where the camera looks, and `"cursor"` to face what is under the mouse cursor (or the last tap), which they mine, build, hit and shoot at, for top-down and isometric games. Walking is always relative to the camera.\n\n Setting the camera the player already has does nothing, so to replay a path from the start, set another camera first (in the same tick is fine).\n\n The player only sees the world and other entities near them, so keep cameras and their targets within their view distance.\n\n ```js\n // Top-down camera following the player, who aims with the mouse cursor\n api.setClientOption(playerId, "gameCamera", { mode: "follow", offset: [0, 20, 5], playerFacing: "cursor" })\n // Fly over the map for 8 seconds, looking at its centre\n api.setClientOption(playerId, "gameCamera", {\n     mode: "path",\n     keyframes: [\n         { timeMs: 0, position: [0, 80, 0], lookAt: [50, 60, 50] },\n         { timeMs: 8000, position: [100, 80, 0], lookAt: [50, 60, 50] },\n     ],\n })\n // Spectate another player from behind\n api.setClientOption(playerId, "gameCamera", { mode: "follow", target: otherPlayerId, offset: [0, 3, -6], offsetSpace: "target", avoidTerrain: true })\n // ...or through their eyes\n api.setClientOption(playerId, "gameCamera", { mode: "follow", target: otherPlayerId, anchor: "eye" })\n // Keep every player in view from above, easing out as they spread apart (up to 64 targets)\n api.setClientOption(playerId, "gameCamera", { mode: "frame", targets: api.getPlayerIds().slice(0, 64), viewElevation: 60 })\n // Back to the player\'s own camera, gliding there over half a second\n api.setClientOption(playerId, "gameCamera", { mode: "default", blendInMs: 500 })\n // A cutscene: fade through black into a path, with letterbox bars and no HUD\n const transition = { outMs: 500, holdMs: 250, inMs: 600 }\n api.setClientOption(playerId, "gameCamera", { mode: "path", keyframes, transition, letterbox: true, hideHud: true })\n // ...and when it ends, fade back to the player\'s own camera\n api.setClientOption(playerId, "gameCamera", { mode: "default", transition })\n ```\n\n \n\n\n\n## gravityMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nMultiplier applied to gravity during normal movement.\n\n Set to 1 for default gravity.\n\n \n\n\n\n## groundArrowPath\n\n**Type:** ` { target: [number, number, number]; colour?: string; } `\n\n**Default:** `null`\n\nRenders a terrain-following strip of animated chevron arrows on the ground from this player to the target position.\n\n The arrow path is not visible to other players.\n\n Configure a target position with `target: [x, y, z]` to show, or null to hide.\n\n Optional `colour` is any CSS colour string (e.g. "red", "#ffaa00", "rgb(255,0,0)"), or null for default white.\n\n \n\n\n\n## groundFrictionScale\n\n**Type:** `number`\n\n**Default:** `1`\n\nAmount of friction to apply to grounded players.\n\n Only change if absolutely necessary i.e. Rocket Obby uses 3.\n\n Players are used to the default bloxd movement behaviour and speed,\n\n and may be put off from your game if different muscle memory is required.\n\n We suggest applying speed or slowness effects instead, using api.applyEffect.\n\n \n\n\n\n## gunshotOrigin\n\n**Type:** `GunshotOrigin`\n\n**Default:** `"default"`\n\nWhere gunshots originate from.\n\n -"default" preserves classic bloxd behavior (casts originate from the camera in third person).\n\n -"head" always spawns raycasts from the player\'s head. Useful for certain camera perspectives.\n\n \n\n\n\n## headerChips\n\n**Type:** `HeaderChip[]`\n\n**Default:** `[]`\n\nA row of compact chips shown in the top-left HUD strip, concatenated immediately after the FPS counter,\n\n coordinates and room name. Each chip is bare text or a TextWithDisplayOptions wrapper to toggle its\n\n background panel.\n\n \n\n\n\n## healthRegenAmount\n\n**Type:** `number`\n\n**Default:** `0.05`\n\nFraction of max health that regens each regen tick\n\n \n\n\n\n## healthRegenInterval\n\n**Type:** `number`\n\n**Default:** `4000`\n\nHow often health regen is ticked\n\n \n\n\n\n## healthRegenStartAfter\n\n**Type:** `number`\n\n**Default:** `5000`\n\nHow long after a player receives damage to start regen again\n\n \n\n\n\n## heldLightColourOverride\n\n**Type:** `string`\n\n**Default:** `null`\n\nHeld item light colour override - hex colour string e.g. #ffffff. Applied regardless of any held item.\n\n \n\n\n\n## heldLightConeAngleOverride\n\n**Type:** `number`\n\n**Default:** `null`\n\nHeld item light cone angle override. Angle is measured in degrees. Larger number = wider beam.\n\n \n\n\n\n## heldLightRangeOverride\n\n**Type:** `number`\n\n**Default:** `null`\n\nHeld item light range override. Distance is measured in blocks.\n\n \n\n\n\n## hideCoordinates\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhen true, hides world and chunk coordinates regardless of the player\'s setting.\n\n \n\n\n\n## highlightedHotbarSlots\n\n**Type:** `number[]`\n\n**Default:** `[]`\n\nHotbar slots (0-based) that pulse to draw the player\'s eye, e.g. to the item a tutorial wants them to use.\n\n [] for none.\n\n \n\n\n\n## horizontalKnockbackMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nMultiplier for horizontal knockback when dealing damage\n\n \n\n\n\n## initialHealth\n\n**Type:** `number`\n\n**Default:** `100`\n\nHealth upon joining or respawning. Can be null for the player to not have health\n\n \n\n\n\n## initialShield\n\n**Type:** `number`\n\n**Default:** `0`\n\nShield upon joining or respawning\n\n \n\n\n\n## inventoryColourOverride\n\n**Type:** `string`\n\n**Default:** `null`\n\nBackground colour of the hotbar, inventory and crafting panels, as a hex string e.g. "#682323".\n\n Slot colours are derived from it. Chests and crafting stations keep their own colours.\n\n null uses the default colours.\n\n \n\n\n\n## inventoryItemsMoveable\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can move items in their inventory, only applicable if useInventory is true\n\n \n\n\n\n## invincible\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether the player is invincible\n\n \n\n\n\n## isReceivingDamageCooldownGlobal\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhen the player is attacked, a short cooldown prevents further damage from the same attack type. If true, all attackers share that cooldown. If false, each attacker has their own.\n\n \n\n\n\n## jumpAmount\n\n**Type:** `number`\n\n**Default:** `8`\n\nAmount of jump power the player has\n\n \n\n\n\n## jumpHoldThrust\n\n**Type:** ` { maxUpSpeed: number; force: number; } `\n\n**Default:** `null`\n\nJetpack-style lift while the player holds jump in the air: `{ maxUpSpeed, force }`, or null for off.\n\n Pushes up with `force` (blocks/s per second, 0 to 45; gravity is 20 times `gravityMultiplier`) until the player\'s vertical speed nears `maxUpSpeed` (blocks/s, -20 to 20).\n\n With `force` above gravity the player climbs at about `maxUpSpeed - gravity / force`, e.g. `{ maxUpSpeed: 8, force: 36 }` climbs at about 7.4 blocks/s.\n\n A negative `maxUpSpeed` slows a fall instead, e.g. `{ maxUpSpeed: -3, force: 36 }` glides down at about 3.6 blocks/s.\n\n With `force` at or below gravity it only weakens gravity by `force`: the player never reaches `maxUpSpeed` and a fall keeps speeding up.\n\n No effect on the ground, in water, on ladders or climbable walls, in cobwebs, while flying, in vehicles, or with a glider or other held vehicle selected.\n\n Separate from the jump itself: a `jumpAmount` or jump multiplier of 0 doesn\'t turn it off.\n\n It still pushes while the player is knocked back, so a held jump can soften or extend a hit.\n\n \n\n\n\n## killstreakDuration\n\n**Type:** `number`\n\n**Default:** `200000000`\n\nDuration before a killstreak expires. (defaults to never expiring)\n\n \n\n\n\n## lightingOverride\n\n**Type:** `boolean`\n\n**Default:** `null`\n\nWhen null, just use the player\'s graphics setting. When set, forces lighting on (true) or off (false).\n\n \n\n\n\n## lobbyLeaderboardInfo\n\n**Type:** `LobbyLeaderboardInfo`\n\n**Default:** \n```ts\n{\nname: {\n\tdisplayName: "Name",\n\tsortPriority: 0,\n},\n\t}\n```\n\nColumns of the lobby leaderboard\n\n \n\n\n\n## maxAuraLevel\n\n**Type:** `number`\n\n**Default:** `0`\n\nThe maximum Aura Level attainable - Set to 0 to disable Aura XP\n\n \n\n\n\n## maxHealth\n\n**Type:** `number`\n\n**Default:** `100`\n\nMaximum health the player can have\n\n \n\n\n\n## maxPlayerZoom\n\n**Type:** `number`\n\n**Default:** `15`\n\nMaximum camera zoom level for the player\n\n \n\n\n\n## maxShield\n\n**Type:** `number`\n\n**Default:** `100`\n\nMaximum shield the player can have\n\n \n\n\n\n## middleTextLower\n\n**Type:** `string | CustomTextStyling | TextWithDisplayOptions`\n\n**Default:** `""`\n\nSmall text to display in the middle of the screen\n\n \n\n\n\n## middleTextTop\n\n**Type:** `string | CustomTextStyling | TextWithDisplayOptions`\n\n**Default:** `""`\n\nText to display centred at the very top of the screen, in line with the FPS counter, coordinates and room name.\n\n Drops to immediately below that strip when a centred placement would not fit without overlapping it.\n\n \n\n\n\n## middleTextUpper\n\n**Type:** `string | CustomTextStyling | TextWithDisplayOptions`\n\n**Default:** `""`\n\nLarge text to display in the middle of the screen\n\n \n\n\n\n## minChunkAddDist\n\n**Type:** `[number, number]`\n\n**Default:** `[2, 2]`\n\nMinimum size of region around player where chunks are loaded.\n\n Format [horizontalMinChunkRadius, verticalMinChunkRadius].\n\n Each value should be between 2 and 4.\n\n \n\n We recommend leaving this at the default of [2, 2] unless you have a specific reason to change it.\n\n (e.g. you need players to see the bottom of a dropper)\n\n This is because higher values can be laggier on low-end devices.\n\n \n\n\n\n## movementBasedFovScale\n\n**Type:** `number`\n\n**Default:** `1`\n\nAmount that player camera is affected by movement based fov\n\n \n\n\n\n## music\n\n**Type:** `Song`\n\n**Default:** `null`\n\nThe music track to play in the background\n\n \n\n\n\n## musicVolumeLevel\n\n**Type:** `number`\n\n**Default:** `0.6`\n\nVolume level for the music\n\n \n\n\n\n## numClosestPlayersVisible\n\n**Type:** `number`\n\n**Default:** `null`\n\nIf set, clients will only be able to see the closest x players (good for client perf in games with many players)\n\n \n\n\n\n## playerZoom\n\n**Type:** `number`\n\n**Default:** `0`\n\nDefault camera zoom level for the player\n\n \n\n\n\n## potionEffectDuration\n\n**Type:** `number`\n\n**Default:** `12000`\n\nDuration of potion effects\n\n \n\n\n\n## predictDroppedItems\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether an item the player drops, and the item a block they break drops, shows at once on their screen, moving as the\n\n server will move it, rather than a round trip later. Only for games whose onPlayerDropItem and onPlayerChangeBlock\n\n leave drops alone: a drop the game prevents or replaces shows for a moment.\n\n \n\n\n\n## preserveProtectedFluidSources\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether empty buckets can collect protected water/lava without removing the source block.\n\n \n\n\n\n## proximityFadeDistance\n\n**Type:** `number`\n\n**Default:** `0.625`\n\nDistance in blocks over which we reduce the opacity of entities as they approach the camera.\n\n \n\n\n\n## proximityFadeMinOpacity\n\n**Type:** `number`\n\n**Default:** `0.5`\n\nMinimum opacity multiplier reachable when fading entities based on camera proximity.\n\n The player\'s own model is always able to fade to 0, and entities being ridden stay fully opaque (as if this value was 1).\n\n \n\n\n\n## receivingDamageMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nDamage multiplier for all types of incoming damage\n\n \n\n\n\n## respawnButtonText\n\n**Type:** `string`\n\n**Default:** `"general:respawn"`\n\nText to show on respawn button. (E.g. "Spectate")\n\n \n\n\n\n## RightInfoText\n\n**Type:** `string | CustomTextStyling | TextWithDisplayOptions`\n\n**Default:** `""`\n\nText to display in the right info box\n\n \n\n\n\n## runningSpeed\n\n**Type:** `number`\n\n**Default:** `7`\n\nRunning speed for the player.\n\n STRONGLY recommend using `speedMultiplier` unless you have a specific use case for this, runningSpeed doesn\'t make UX sense on mobile.\n\n (Walking speed is ignored for mobile players, mobile player speed is determined by joystick input and the max of runningSpeed & walkingSpeed).\n\n \n\n Players are used to the default bloxd movement behaviour and speed,\n\n and may be put off from your game if different muscle memory is required.\n\n We suggest applying speed or slowness effects instead, using api.applyEffect.\n\n \n\n The only use case for walkingSpeed/runningSpeed over speedMultiplier or speed effects is to disable running or to inverse walking/running (so you run by default and e.g. hold shift to go slower).\n\n \n\n\n\n## secsToRespawn\n\n**Type:** `number`\n\n**Default:** `5`\n\nAfter dying the player can respawn after this many seconds\n\n \n\n\n\n## showBasicMovementControls\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether to show basic movement controls\n\n \n\n\n\n## showChatBubbles\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether the viewer renders speech bubbles above other players when they send chat messages. Off by default.\n\n \n\n\n\n## showKillfeed\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether to show the killfeed\n\n \n\n\n\n## showPlayersInUnloadedChunks\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether to show the player in unloaded chunks\n\n \n\n\n\n## showProgressBar\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether to show the progress bar\n\n \n\n\n\n## skyBox\n\n**Type:** `string | EarthSkyBox`\n\n**Default:** `"default"`\n\nNot recommended to use anything other than "default" as client FPS can drop while loading the skybox\n\n \n\n\n\n## skyLightColourOverride\n\n**Type:** `string`\n\n**Default:** `null`\n\nSky light colour override - hex string e.g. #ffffff.\n\n \n\n\n\n## speedMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nSpeed multiplier for the player.\n\n Players are used to the default bloxd movement behaviour and speed,\n\n and may be put off from your game if different muscle memory is required.\n\n We suggest applying speed or slowness effects instead, using api.applyEffect.\n\n \n\n\n\n## splashPotionEffectDuration\n\n**Type:** `number`\n\n**Default:** `8000`\n\nDuration of splash potion effects\n\n \n\n\n\n## stompDamageMultiplier\n\n**Type:** `number`\n\n**Default:** `0`\n\nMult for the damage done by "stomping" on a lifeform, i.e.: falling on them wearing Spiked Boots.\n\n \n\n\n\n## stompDamageRadius\n\n**Type:** `number`\n\n**Default:** `0`\n\nRadius around the player that will be affected by the stomp damage.\n\n \n\n\n\n## strictFluidBuckets\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether a player can place fluid when canChange is false\n\n \n\n\n\n## touchscreenActionButton\n\n**Type:** `string | CustomTextStyling`\n\n**Default:** `null`\n\nThe contents of the action button. Supports custom text styling. onTouchscreenActionButton will be called when button pressed.\n\n \n\n\n\n## ttbMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nMultiplier for the time to break any block\n\n \n\n\n\n## useFullInventory\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nFor now just enables the UI of the full inventory\n\n \n\n\n\n## useInventory\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether to allow the player to use the inventory\n\n Disabling this will also disable the hotbar\n\n \n\n\n\n## usePlayAgainButton\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhen player is dead, also show a play again button to matchmake player into a new lobby. Mostly useful for sessionBased games\n\n \n\n\n\n## useRespawnButton\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the player can use the respawn button. Otherwise forces either play again or exit\n\n \n\n\n\n## verticalKnockbackMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nMultiplier for vertical knockback when dealing damage\n\n \n\n\n\n## visionMinLightColour\n\n**Type:** `string`\n\n**Default:** `null`\n\nThe dimmest light the player can see by - hex string e.g. #ffffff. Anywhere darker is lifted\n\n to it, e.g. caves and night, after the sky/ambient colour overrides. Used by Night Vision.\n\n \n\n\n\n## walkingSpeed\n\n**Type:** `number`\n\n**Default:** `4`\n\nWalking speed for the player.\n\n STRONGLY recommend using `speedMultiplier` unless you have a specific use case for this, walkingSpeed doesn\'t make UX sense on mobile.\n\n (Walking speed ignored for mobile players, mobile player speed is determined by joystick input and the max of runningSpeed & walkingSpeed).\n\n \n\n Players are used to the default bloxd movement behaviour and speed,\n\n and may be put off from your game if different muscle memory is required.\n\n We suggest applying speed or slowness effects instead, using api.applyEffect.\n\n \n\n The only use case for walkingSpeed/runningSpeed over speedMultiplier or speed effects is to disable running or to inverse walking/running (so you run by default and e.g. hold shift to go slower).\n\n \n\n\n\n## zoomOutDistance\n\n**Type:** `number`\n\n**Default:** `3`\n\nDistance to zoom the camera out to\n\n \n\n\n\n',
-      AF = '# Entity Settings\n\nAn "Entity Setting" impacts how a player sees or interacts with another player or entity.\nE.g. Player 1 could have an otherEntitySetting for entity 2 as opacity set to 0.5. This means player 1 sees entity 2 as partly see-through. Player1 is the relevant player, player2 is the targeted player.\nThese API methods allow you to modify entity settings:\n\n```js\n/**\n * Set every player\'s other-entity setting to a specific value for a particular entity.\n * includeNewJoiners=true means that new players joining the game will also have this other player setting applied.\n *\n * @param {EntityId} targetedPlayerId\n * @param {Setting} settingName\n * @param {OtherEntitySettings[Setting]} settingValue\n * @param {boolean} [includeNewJoiners]\n * @returns {void}\n */\nsetTargetedPlayerSettingForEveryone(targetedPlayerId, settingName, settingValue, includeNewJoiners)\n\n/**\n * Set a player\'s other-entity setting for every player, mob and Person mesh in the game.\n * includeNewJoiners=true means that the player will have the setting applied to new joiners.\n *\n * @param {PlayerId} playerId\n * @param {Setting} settingName\n * @param {OtherEntitySettings[Setting]} settingValue\n * @param {boolean} [includeNewJoiners]\n * @returns {void}\n */\nsetEveryoneSettingForPlayer(playerId, settingName, settingValue, includeNewJoiners)\n\n/**\n * Set a player\'s other-entity setting for a specific entity.\n *\n * @param {PlayerId} relevantPlayerId\n * @param {EntityId} targetedEntityId\n * @param {Setting} settingName\n * @param {OtherEntitySettings[Setting]} settingValue\n * @returns {void}\n */\nsetOtherEntitySetting(relevantPlayerId, targetedEntityId, settingName, settingValue)\n\n/**\n * Set many of a player\'s other-entity settings for a specific entity.\n *\n * @param {PlayerId} relevantPlayerId\n * @param {EntityId} targetedEntityId\n * @param {Partial<OtherEntitySettings>} settingsObject\n * @returns {void}\n */\nsetOtherEntitySettings(relevantPlayerId, targetedEntityId, settingsObject)\n\n/**\n * Get the value of a player\'s other-entity setting for a specific entity.\n *\n * @param {PlayerId} relevantPlayerId\n * @param {EntityId} targetedEntityId\n * @param {Setting} settingName\n * @returns {OtherEntitySettings[Setting]}\n */\ngetOtherEntitySetting(relevantPlayerId, targetedEntityId, settingName)\n\n/**\n * Reset a player\'s other-entity setting for a specific entity to the game\'s default value.\n *\n * @param {PlayerId} relevantPlayerId\n * @param {EntityId} targetedEntityId\n * @param {Setting} settingName\n * @returns {void}\n */\nsetOtherEntitySettingToDefault(relevantPlayerId, targetedEntityId, settingName)\n```\n\nHere is the full list of available entity settings:\n\n\n## alwaysInInterest\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nKeep sending this entity to the player at any distance, for markers or objectives they follow from afar, once players are sent only the entities near them\n\n \n\n\n\n## canAttack\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether the relevant player can attack this entity, ignored if the entity is invincible. Also makes the entity pickable, so the player\'s aim lands on it - as does interactable, which is the setting to use for an entity that should be aimed at without being a valid target.\n\n \n\n\n\n## canSee\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the entity can be seen by the relevant player\n\n \n\n\n\n## colorInLobbyLeaderboard\n\n**Type:** `string`\n\n**Default:** `""`\n\nThe colour of the player in the lobby leaderboard.\n\n \n\n\n\n## hasPriorityNametag\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether the player has a priority name tag\n\n \n\n\n\n## interactable\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether alt actioning this entity (right click / the interact bind / a mobile tap) counts as interacting with it. When true the alt action is consumed, so a held block isn\'t placed through the entity and a held throwable isn\'t used, and onPlayerAltAction fires with it as the target. Leave false on decorative entities, or they will swallow player input.\n\n Also makes the entity pickable, so an entity can be interactable without canAttack: the player\'s aim lands on it, but swinging or shooting at it does nothing.\n\n Works on mobs too, taking priority over held items and native harvesting, riding and pet actions. Native action packets are also rejected by the server for interactable entities.\n\n \n\n\n\n## interactionPrompt\n\n**Type:** `string | CustomTextStyling`\n\n**Default:** `null`\n\nReplaces the label in the interaction prompt shown by the crosshair while the relevant player is looking at this entity, e.g. "Open Shop". Left null, the prompt reads "Interact". The engine draws the player\'s interact key next to it, so write what interacting does rather than which button to press. Only used on entities that have interactable set. On touchscreens it labels the touch controls\' interact button instead, which a tap presses.\n\n \n\n\n\n## killfeedColour\n\n**Type:** `string`\n\n**Default:** `""`\n\nThe colour of kills in the killfeed. Defaults to blue for themselves and red for everyone else.\n\n \n\n\n\n## lobbyLeaderboardTags\n\n**Type:** `ChatTags`\n\n**Default:** `null`\n\nThe tags to the left of a player\'s name in the lobby leaderboard.\n\n \n\n\n\n## lobbyLeaderboardValues\n\n**Type:** `LobbyLeaderboardValues`\n\n**Default:** `{}`\n\nThe values of the leaderboard.\n\n \n\n\n\n## lockHeadToBody\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether the entity turns as one piece, so api.setEntityRotation sets where its whole body faces. Otherwise a mob or player-shaped entity turns its head first, and its body only follows once the head is turned past a limit.\n\n Turning stays smooth. Works on mobs, players and Person mesh entities.\n\n \n\n\n\n## meshScaling\n\n**Type:** `EntityMeshScalingMap`\n\n**Default:** `{}`\n\nScaling of mesh nodes, see api.scalePlayerMeshNodes\n\n \n\n\n\n## multilineTextBox\n\n**Type:** `MultilineTextBox`\n\n**Default:** `null`\n\nMultiline text info for displaying text next to entities:\n\n ```ts\n {\n     content: (CustomTextStyling[number] | RankInfo)[]    // Array of text content\n     backgroundColor?: string                             // Background color\n     animateIn?: boolean                                  // Whether text should animate in character-by-character\n     visibleThroughWalls?: boolean                        // Overrides canSeeNametagsThroughWalls for this text: true draws it over blocks and entities, false lets them hide it\n }\n ```\n\n \n\n Hidden whenever the entity\'s own mesh is, so a mesh entity\'s hideDist applies to its text too.\n\n \n\n\n\n## nameColour\n\n**Type:** `"default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"`\n\n**Default:** `"default"`\n\nThe colour of the entity\'s name.\n\n \n\n\n\n## nameTagInfo\n\n**Type:** `NameTagInfo`\n\n**Default:** `null`\n\nThe name tag info of the player:\n\n ```ts\n {\n     backgroundColor?: string\n     content?: StyledText[]\n     subtitle?: StyledText[]\n     subtitleBackgroundColor?: string\n     minLighting?: number\n     healthbar?: { display?: "always" | "never" | "onDamage"; height?: FontSize; backgroundColour?: string; foregroundColour?: string | { healthFraction: number; colour: string }[] }\n     border?: { colour: string; style?: "solid" | "glow" | "double"; width?: FontSize; applyTo?: "both" | "nametag" | "healthbar" }\n }\n ```\n\n \n\n\n\n## opacity\n\n**Type:** `number`\n\n**Default:** `1`\n\nOpacity of the entity\n\n Fractional values will use dithering\n\n 0 opacity will hide the entity but not its name tag\n\n \n\n\n\n## overlayColour\n\n**Type:** `string`\n\n**Default:** `null`\n\nApplies a colour tint to the entity when set, like the red tint when an entity gets hurt.\n\n \n\n\n\n## showDamageAmounts\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether you can see damage amounts when shooting the entity\n\n \n\n\n\n## zIndex\n\n**Type:** `0 | 1`\n\n**Default:** `0`\n\nRendering order of the entity, higher zIndex renders on top of lower ones.\n\n \n\n\n\n',
-      uF = '# Mob Settings\n\nThese impact the behaviour of mobs, what they look like, and how they sound. These can either be set on a per-mob basis or the default can be set for all mobs of a particular type.\nThese API methods allow you to modify mob settings:\n\n```js\n/**\n * Returns the current default value for a mob setting.\n *\n * @param {TMobType} mobType\n * @param {TMobSetting} setting\n * @returns {MobSettings<TMobType>[TMobSetting]}\n */\ngetDefaultMobSetting(mobType, setting)\n\n/**\n * Set the default value for a mob setting.\n *\n * @param {TMobType} mobType\n * @param {TMobSetting} setting\n * @param {MobSettings<TMobType>[TMobSetting]} value\n * @returns {void}\n */\nsetDefaultMobSetting(mobType, setting, value)\n\n/**\n * Get the current value of a mob setting for a specific mob.\n *\n * @param {MobId} mobId\n * @param {TMobSetting} setting\n * @param {boolean} [returnDefaultIfNotOverridden] - If true, return the default setting if not overridden.\n * @returns {MobSettings<MobType>[TMobSetting]}\n */\ngetMobSetting(mobId, setting, returnDefaultIfNotOverridden)\n\n/**\n * Set the current value of a mob setting for a specific mob.\n *\n * @param {MobId} mobId\n * @param {TMobSetting} setting\n * @param {MobSettings<MobType>[TMobSetting]} value\n * @returns {void}\n */\nsetMobSetting(mobId, setting, value)\n```\n\nHere is the full list of available mob settings:\n\n\n## armour\n\n**Type:** `Partial<Record<ArmourPart, {itemName: string, enchantmentTier?: "Tier 1" | "Tier 2" | "Tier 3" | "Tier 4" | "Tier 5" }>>`\n\n**Example:**\n```ts\n{\n\t"Helmet": {\n\t\titemName: "Diamond Helmet",\n\t\tenchantmentTier: "Tier 5",\n\t},\n\t"Boots": {\n\t\titemName: "Iron Boots",\n\t},\n}\n```\n\n\n\n## attackDamage\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## attackEffectDuration\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## attackEffectName\n\n**Type:** `string`\n\n**Example:** `null`\n\n\n\n## attackImpulse\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## attackInterval\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## attackItemName\n\n**Type:** `string`\n\n**Example:** `null`\n\n\n\n## attackRadius\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## attackSound\n\n**Type:** `string`\n\n**Example:** `null`\n\n\n\n## baseJumpImpulseXZ\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## baseJumpImpulseY\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## baseRunningSpeed\n\n**Type:** `number`\n\n**Example:** `4.55 * 0.85`\n\n\n\n## baseWalkingSpeed\n\n**Type:** `number`\n\n**Example:** `3.5`\n\n\n\n## bridgeInfo\n\n**Type:** `MobBridgeInfo`\n\n**Example:**\n```ts\n{\n\tblockToPlace: "Grass",\n\tmustBeGrounded: false,\n\tyOffset: -1,\n}\n```\n\nMakes the mob lay blocks into the world as it moves. If msToDecay is set to a number, and a |Decaying variant exists for `blockToPlace`, the trail/bridge will turn into air after `msToDecay` milliseconds.\n\n\n\n## burstAttackInfo\n\n**Type:** ` { burstAttackIntervals: number[]; } `\n\n**Example:** `null`\n\n\n\n## chargeSpecialAttackInfo\n\n**Type:** `MobChargeSpecialAttackInfo`\n\n**Example:** `{ chargeSpeedMult: 1.5 }`\n\n\n\n## chaseRadius\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## combatTetherInfo\n\n**Type:** `MobCombatTetherCombatInfo`\n\n**Example:** \n```ts\n{\n\trange: 11,\n\tparticleOpts: {\n\t\ttexture: "soul_0",\n\t\tcolorGradients: [\n\t\t\t{\n\t\t\t\ttimeFraction: 0,\n\t\t\t\tminColor: [245, 35, 25, 1],\n\t\t\t\tmaxColor: [255, 45, 35, 1],\n\t\t\t},\n\t\t],\n\t},\n}\n```\n\n\n\n## evadeInfo\n\n**Type:** `MobEvadeInfo`\n\n**Example:** \n```ts\n{\n\tprobability: 0.6,\n\tminAngle: Math.PI * 0.35,\n\tmaxAngle: Math.PI * 0.6,\n\timpulse: 8,\n}\n```\n\n\n\n## healthRegen\n\n**Type:** ` { amount: number; interval: number; startAfter: number; } `\n\n**Example:** `null`\n\n\n\n## heldItemEnchantmentTier\n\n**Type:** `"Tier 1" | "Tier 2" | "Tier 3" | "Tier 4" | "Tier 5"`\n\n**Example:** `null`\n\n\n\n## heldItemName\n\n**Type:** `string`\n\n**Example:** `null`\n\n\n\n## hostilityRadius\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## hurtSound\n\n**Type:** `string`\n\n**Example:** `"pigHurt"`\n\n\n\n## idleSound\n\n**Type:** `string`\n\n**Example:** `"pigOink"`\n\n\n\n## initialHealth\n\n**Type:** `number`\n\n**Example:** `75`\n\n\n\n## isReceivingDamageCooldownGlobal\n\n**Type:** `boolean`\n\n**Example:** `true`\n\n\n\n## isRideable\n\n**Type:** `boolean`\n\n**Example:** `false`\n\n\n\n## jumpCount\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## jumpMultiplier\n\n**Type:** `number`\n\n**Example:** `1`\n\n\n\n## knockbackReceivedMultiplier\n\n**Type:** `number`\n\n**Example:** `1`\n\n\n\n## maxFollowingRadius\n\n**Type:** `number`\n\n**Example:** `12`\n\n\n\n## maxHealth\n\n**Type:** `number`\n\n**Example:** `75`\n\n\n\n## metaInfo\n\n**Type:** `string`\n\n**Example:** `""`\n\n\n\n## minFollowingRadius\n\n**Type:** `number`\n\n**Example:** `5`\n\n\n\n## name\n\n**Type:** `string`\n\n**Example:** `""`\n\n\n\n## onDeathAura\n\n**Type:** `number`\n\n**Example:** `20`\n\n\n\n## onDeathItemDrops\n\n**Type:** ` { itemName: string; probabilityOfDrop?: number; dropMinAmount?: number; dropMaxAmount?: number; applyBurstImpulseToDrop?: boolean; }[] `\n\n**Example:** \n```ts\n[\n\t{\n\t\titemName: "Raw Porkchop",\n\t\tprobabilityOfDrop: 1,\n\t\tdropMinAmount: 1,\n\t\tdropMaxAmount: 3,\n\t},\n]\n```\n\n\n\n## onDeathParticleTexture\n\n**Type:** `string`\n\n**Example:** `"critical_hit"`\n\n\n\n## onTamedHealthMultiplier\n\n**Type:** `number`\n\n**Example:** `4.0`\n\n\n\n## ownerDbId\n\n**Type:** `string`\n\n**Example:** `null`\n\n\n\n## petInfo\n\n**Type:** `MobPetInfo`\n\n**Example:** \n```ts\n{\nfriendshipPoints: 0,\nlastFedAt: null,\nhighestFriendshipLevelReached: 0,\nsuperlikedFood: null,\nsuperlikedFoodKnown: false,\nbonusesGained: [],\n\t}\n```\n\n\n\n## rangedAttackInaccuracy\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## ridingSpeedMult\n\n**Type:** `number`\n\n**Example:** `1`\n\n\n\n## runAwayRadius\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## runningJumpInfo\n\n**Type:** `MobJumpLocomotionInfo`\n\n**Example:** \n```ts\n{\n\t// Combat / following: hop toward the target on a rested cadence (no slides, base speed 0).\n\tintervalBounds: { min: 600, max: 1_000 },\n}\n```\n\n\n\n## runningRandomFacingInfo\n\n**Type:** `MobRandomFacingInfo`\n\n**Example:**\n```ts\n{\n\t// Cosmetic only (via baseRenderHeading): jitter +-30 degrees, each equally likely, so it\'s harder to tell which way it\'s heading.\n\toffsets: [\n\t\t{ offset: Math.PI / 6, weight: 0.5 },\n\t\t{ offset: -Math.PI / 6, weight: 0.5 },\n\t],\n\tintervalBounds: { min: 1_000, max: 2_500 },\n}\n```\n\n\n\n## runningSlideInfo\n\n**Type:** `MobSlideLocomotionInfo`\n\n**Example:**\n```ts\n{\n\t// A combat dash to close on a target: initial speed = impulse / mass.\n\timpulse: 8,\n\tfriction: 0.1,\n\tdurationBounds: { min: 500, max: 900 },\n\tintervalBounds: { min: 1_000, max: 2_000 },\n}\n```\n\n\n\n## runningSpeedMultiplier\n\n**Type:** `number`\n\n**Example:** `1`\n\n\n\n## secondaryAttackDamage\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## secondaryAttackImpulse\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## secondaryAttackItemName\n\n**Type:** `string`\n\n**Example:** `null`\n\n\n\n## secondaryAttackRadius\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## secondaryAttackSound\n\n**Type:** `string`\n\n**Example:** `null`\n\n\n\n## secondaryBurstAttackInfo\n\n**Type:** ` { burstAttackIntervals: number[]; } `\n\n**Example:** `null`\n\n\n\n## stoppingRadius\n\n**Type:** `number`\n\n**Example:** `0.5`\n\n\n\n## swingArmOnAttack\n\n**Type:** `boolean`\n\n**Example:** `true`\n\n\n\n## swingArmOnSecondaryAttack\n\n**Type:** `boolean`\n\n**Example:** `true`\n\n\n\n## tameInfo\n\n**Type:** `MobTameInfo | null`\n\n**Example:**\n```ts\n{\n  "tameItemName": [\n    "Apple"\n  ],\n  "probabilityOfTame": 1,\n  "isSaddleable": false,\n  "supportsFriendship": true,\n  "likedFoods": [\n    "Plum",\n    "Cracked Coconut",\n    "Pumpkin Pie",\n    "Bowl of Rice",\n    "Melon Slice",\n    "Gold Melon Slice",\n    "Corn",\n    "Bowl of Cranberries",\n    "Mushroom Soup",\n    "Chili Pepper",\n    "Carrot",\n    "Beetroot",\n    "Raw Potato",\n    "Baked Potato"\n  ],\n  "neutralFoods": [\n    "Watermelon Slice",\n    "Gold Watermelon Slice",\n    "Apple",\n    "Wheat",\n    "Pear",\n    "Cherry",\n    "Bread"\n  ],\n  "dislikedFoods": [\n    "Raw Porkchop",\n    "Raw Beef",\n    "Raw Mutton",\n    "Raw Venison",\n    "Cooked Porkchop",\n    "Steak",\n    "Cooked Mutton",\n    "Cooked Venison",\n    "Rotten Flesh",\n    "Banana",\n    "Rotten Brain"\n  ],\n  "guaranteedDrop": "Truffle",\n  "commonDrops": [\n    "Poop",\n    "Wheat Seeds"\n  ],\n  "levelUpBonuses": {\n    "1": "Renaming",\n    "2": "Special Drops",\n    "3": "Double Poop",\n    "4": "Painting",\n    "5": "Feed Aura"\n  }\n}\n```\n\nTaming configuration for this mob type. Includes tame items, probability, saddle support, food preferences, drops, and level-up bonuses. See `mobTameInfoDefaults` for per-mob defaults. `null` for non-tameable mobs.\n\n\n\n## territoryRadius\n\n**Type:** `number`\n\n**Example:** `0`\n\n\n\n## variation\n\n**Type:** `"default"`\n\n**Example:** `"default"`\n\n\n\n## walkingJumpInfo\n\n**Type:** `MobJumpLocomotionInfo`\n\n**Example:** \n```ts\n{\n\t// Wander hops; paired with walkingSlideInfo below for a lively mix of hops and slower slides.\n\tintervalBounds: { min: 600, max: 1_500 },\n}\n```\n\n\n\n## walkingRandomFacingInfo\n\n**Type:** `MobRandomFacingInfo`\n\n**Example:** \n```ts\n{\n\t// Cosmetic only (via baseRenderHeading): face mostly backwards, sometimes sideways, occasionally forwards.\n\toffsets: [\n\t\t{ offset: Math.PI, weight: 0.5 },\n\t\t{ offset: Math.PI / 2, weight: 0.15 },\n\t\t{ offset: (3 * Math.PI) / 2, weight: 0.15 },\n\t\t{ offset: 0, weight: 0.2 },\n\t],\n\tintervalBounds: { min: 2_000, max: 5_000 },\n}\n```\n\n\n\n## walkingSlideInfo\n\n**Type:** `MobSlideLocomotionInfo`\n\n**Example:** \n```ts\n{\n\t// Initial slide speed = impulse / mass; friction (far below the default mob 1.5) governs the coast.\n\timpulse: 6,\n\tfriction: 0.1,\n\tdurationBounds: { min: 850, max: 1_500 },\n\t// Longer interval bounds for sliding than hopping makes hopping the dominant behaviour.\n\tintervalBounds: { min: 1_500, max: 3_000 },\n}\n```\n\n\n\n## walkingSpeedMultiplier\n\n**Type:** `number`\n\n**Example:** `1`\n\n\n\n## warpTargetSpecialAttackInfo\n\n**Type:** `MobWarpTargetSpecialAttackInfo`\n\n**Example:** \n```ts\n{\n\tcooldown: 20_000,\n\trange: 32,\n\tsound: "warperPhase",\n\tdelay: 1_000,\n\tminDestinationRadius: 5,\n\tmaxDestinationRadius: 7,\n\tswingArm: false,\n\tparticleOpts: {\n\t\tduration: 2_000,\n\t\ttexture: "soul_0",\n\t\tcolorGradients: [\n\t\t\t{\n\t\t\t\ttimeFraction: 0,\n\t\t\t\tminColor: [70, 215, 230, 1],\n\t\t\t\tmaxColor: [75, 225, 240, 1],\n\t\t\t},\n\t\t],\n\t},\n}\n```\n\n\n\n\n## Mob Variations\n\nSome mob types support variations other than just `"default"`:\n\n```js\n67: "default"\nPig: "default"\nCow: "default", "cream"\nSheep: "default", "black", "red", "orange", "pink", "purple", "yellow", "blue", "brown", "cyan", "gray", "green", "lightBlue", "lightGray", "lime", "magenta"\nHorse: "default", "black", "brown", "cream"\nCamel: "default", "brown"\nSlime: "default"\nCave Golem: "default", "iron", "corrupted"\nDraugr Zombie: "default", "longHairChestplate", "longHairClothed", "shortHairClothed", "flower", "flower2", "mushroom", "vine", "vine2", "corrupted", "corrupted2"\nDraugr Skeleton: "default"\nFrost Golem: "default"\nFrost Zombie: "default", "longHairChestplate", "shortHairClothed"\nFrost Skeleton: "default"\nDraugr Knight: "default"\nWolf: "default", "white", "brown", "grey", "spectral"\nBear: "default"\nDeer: "default"\nStag: "default"\nGold Watermelon Stag: "default"\nGorilla: "default"\nWildcat: "default", "tabby", "grey", "black", "calico", "siamese", "leopard"\nMagma Golem: "default"\nDraugr Huntress: "default", "chainmail"\nSpirit Golem: "default"\nSpirit Wolf: "default"\nSpirit Bear: "default"\nSpirit Stag: "default"\nSpirit Gorilla: "default"\nDraugr Warper: "default"\nFrost Wraith: "default", "tattered", "frostKing", "accursed"\nDraugr Reaver: "default"\nStalker: "default", "crimson", "frost", "void"\nCrone: "default"\nIron Guardian: "default"\nGold Guardian: "default"\nDiamond Guardian: "default"\nMoonstone Guardian: "default"\nIron Goofy Golem: "default", "flaking", "patchy", "shedding", "bare", "stone"\nGold Goofy Golem: "default", "flaking", "patchy", "shedding", "bare", "stone"\nDiamond Goofy Golem: "default", "flaking", "patchy", "shedding", "bare", "stone"\nMoonstone Goofy Golem: "default", "flaking", "patchy", "shedding", "bare", "stone"\nTiki Terror: "default", "titan", "tormentor", "tyrant"\nNPC: "default", "emma", "leo", "isabel", "sanjay", "imara", "enoch", "sara", "carmen", "chef"\nBobino Musculino: "default"\nCapitano Explovissimo: "default"\nDesert Fennec: "default"\nArmour Collector: "default"\nFurnace Knight: "default"\nLil Knight: "default"\nGlass Gremlin: "default"\nGlass Bro: "default"\nLord Vulcan: "default"\nZombie: "default"\nSkeleton: "default"\nMummy: "default"\nScorpion: "default"\nVulcanite: "default"\nEvil Tome: "default"\nMagma Toad: "default"\n```\n\n## Mob AI\n\nA mob\'s AI state determines its behaviour, e.g.: whether it is stood still, walking in a straight line, chasing someone, running towards a coordinate, etc. These API methods allow you to modify a mob\'s AI state:\n\n```js\n/**\n * Gets the current AI state for the given mob.\n *\n * @param {MobId} mobId\n * @returns { { state: MobAiState; params: MobAiStateParams<MobAiState> } }\n */\ngetMobAiState(mobId)\n\n/**\n * Sets the current AI state for the given mob.\n * Some AI states will require context such as the ID of the lifeform being chased.\n * The mob\'s AI normally moves on by itself after a few seconds, or when a player comes near.\n * Pass `{ hold: true }` to keep it in this state until you set another one.\n *\n * @param {MobId} mobId\n * @param {TState} state\n * @param {MobAiStateParams<TState>} params\n * @param {MobAiStateOptions} [opts] - hold: never time out, ignore nearby players and don\'t fight back when hit. The mob still leaves the state if its target leaves the game or turns invisible, or if it is tamed.\n * @returns {void}\n */\nsetMobAiState(mobId, state, params, opts)\n```\n\nHere is the full list of available mob AI states and their parameters:\n\n| State | Description | Parameters |\n|-------|-------------|------------|\n| `idle` | The mob is stood still, but it still has awareness of its environment.<br>For example: if the mob is hostile, it will still chase and attack nearby players. | `null` |\n| `disabled` | The mob is stood still, and it has no awareness of its environment.<br>It will not even react if provoked. | `null` |\n| `idleBeforeTurning` | The mob is stood still (idle) and is about to turn. | `null` |\n| `turning` | The mob has chosen a new direction at random and is turning to face it. | `null` |\n| `idleBeforeWalking` | The mob is stood still (idle) and is about to walk. | `null` |\n| `walking` | The mob is walking in the direction it is facing. | `null` |\n| `runningAway` | The mob is running away from the target lifeform. | `{ targetId: LifeformId }` |\n| `chasing` | The mob is chasing the target lifeform. | `{ targetId: LifeformId }` |\n| `turningBeforeCharging` | A charge-attack mob is stood still, rotating at its `turnRate` until it faces the target,<br>at which point it captures the target\'s current position and transitions to `charging`. | `{ targetId: LifeformId }` |\n| `charging` | A charge-attack mob is dashing straight at the position of the target captured when it<br>entered the state, ignoring the target\'s live position mid-dash (so the charge is dodgeable). | `{ targetId: LifeformId }` |\n| `following` | The mob is following the target lifeform.<br>It will stop if it is within the `minFollowingDistance` (mob setting) of the target,<br>and teleport to the target if it is outside the `maxFollowingDistance` (mob setting) of the target. | `{ targetId: LifeformId }` |\n| `watching` | The mob is stood still looking at the target. | `{ targetId: LifeformId }` |\n| `walkingToPosition` | The mob is walking towards the position.<br>It will stop if it is within the `stoppingRadius` (mob setting) of the position. | `{ pos: Pos }` |\n| `runningToPosition` | The mob is running towards the position.<br>It will stop if it is within the `stoppingRadius` (mob setting) of the position. | `{ pos: Pos }` |\n\n',
-      iF = '# Vehicle Settings\n\nA vehicle is something you get into and ride, like a boat or a kart. A physics type is a list of settings describing how something moves - its weight, speed, steering, and so on. The two are separate: riding a vehicle normally changes your physics type, but a player can be given one without riding anything.\n\nEach setting\'s value is resolved in three steps:\n\n1. The defaults, which are the same for everything.\n2. The physics type (e.g. `CAR`) changes some of them.\n3. The tier (e.g. `OFF_ROADER`) changes a few more.\n\nOne vehicle can also be given its own value for a setting, which beats all three - but only for whoever rides it.\n\nA few settings (`canAutoStep`, `speedMultiplier`) can be given a value for one block at a time as well, by naming the block first - `"IceCanAutoStep"`. That applies whenever the rider is stood on that block.\n\nThese API methods spawn vehicles and change how a player moves:\n\n```js\n/**\n * Set physics state of player (vehicle type and tier).\n *\n * For types that have tiers (e.g. BOAT, GLIDER, CAR), a `tier` of `null` defaults to the first\n * tier (0). Types without tiers (e.g. DEFAULT) must be given a `null` tier.\n *\n * @param {PlayerId} playerId\n * @param {PlayerPhysicsState<PhysicsType>} physicsState\n * @param {[number, number, number]} [positionOffset] - Optional offset to adjust the player\'s collision box, which is at most 25 blocks wide and 90 tall\n * @returns {void}\n */\nsetPlayerPhysicsState(playerId, physicsState, positionOffset)\n\n/**\n * Get physics state for player\n *\n * @param {PlayerId} playerId\n * @returns {PlayerPhysicsState<PhysicsType>}\n */\ngetPlayerPhysicsState(playerId)\n\n/**\n * Seat a player in a vehicle. Seat 0 drives; other seats follow the vehicle without movement control.\n * The player leaves their current vehicle and replaces anyone occupying the requested seat.\n *\n * @param {PlayerId} playerId\n * @param {EntityId} vehicleEId - A spawned vehicle or a rideable mob.\n * @param {number} [seatIndex] - Seat index (default 0).\n * @returns {void}\n */\nsetPlayerVehicle(playerId, vehicleEId, seatIndex)\n\n/**\n * Take a player off whatever they are riding, dropping them where it is. Does nothing if they are\n * not riding anything.\n *\n * @param {PlayerId} playerId\n * @returns {void}\n */\nexitPlayerVehicle(playerId)\n\n/**\n * The seat layout for a vehicle entity - at minimum one driver seat (index 0), optionally more\n * passenger seats after it. Resolved from the spawned vehicle\'s def (`VehicleMeshEntityDef.seats`,\n * falling back to a single driver seat at the physics type/tier\'s own `riderOffset` default) or a\n * rideable mob\'s override (`getMobVehicleSeats`, falling back to its `rideHeight`). Throws if\n * `vehicleEId` is not a vehicle.\n *\n * @param {EntityId} vehicleEId\n * @returns {VehicleSeat[]}\n */\ngetVehicleSeats(vehicleEId)\n\n/**\n * The current value of a physics setting for a specific vehicle entity: the value set via\n * `setVehicleSetting` if overridden, otherwise (when `returnDefaultIfNotOverridden`) the type/tier\n * default from the vehicle\'s physics state. Mirrors `getMobSetting`.\n *\n * The one default not read from the type/tier is a mob\'s `riderOffset`, which comes from its ride height.\n *\n * A vehicle whose definition gives it settings over its type/tier (e.g. the Monster Truck\'s driving icon, the\n * Amphibious Buggy\'s handling on water) is spawned with them as overrides, so they read as overridden here.\n *\n * A per-block setting (e.g. `"IceCanAutoStep"`) is `undefined` when that block is unlisted, which means\n * the block does not change the setting rather than that the setting is off.\n *\n * @param {EntityId} vehicleEId\n * @param {TSetting} setting\n * @param {boolean} [returnDefaultIfNotOverridden]\n * @returns {SettableVehicleSettingValue<TSetting>}\n */\ngetVehicleSetting(vehicleEId, setting, returnDefaultIfNotOverridden)\n\n/**\n * Override a physics setting for a specific vehicle entity, replacing the type/tier default for that\n * vehicle\'s rider. The override is stored on the shared Bloxd and, when the vehicle currently has a\n * rider, replicated to that rider\'s client. Mirrors `setMobSetting`.\n *\n * A setting can also be overridden for one block by naming the block first, e.g.\n * `setVehicleSetting(boatId, "IceCanAutoStep", true)`. That is stored as an entry of the matching\n * `<setting>ByBlock` record, which the physics tick reads as a precomputed block lookup.\n *\n * An object setting such as `steering` is replaced whole, including one the vehicle\'s definition gave it: to change\n * one field, spread the current value, e.g. `{ ...getVehicleSetting(eId, "steering"), turnRate: 3 }`.\n *\n * The rider\'s body is at most 25 blocks wide and 90 tall: a larger `width` or `height` acts as that.\n *\n * @param {EntityId} vehicleEId\n * @param {TSetting} setting\n * @param {SettableVehicleSettingValue<TSetting>} value\n * @returns {void}\n */\nsetVehicleSetting(vehicleEId, setting, value)\n\n/**\n * Try to spawn a rideable vehicle, which players can mount with an alt action.\n * A player breaking it removes it without giving them an item: only a vehicle placed from an item gives that item back.\n * There is a limit to the number of mesh entities with physics that can be created.\n * WARNING: Either the "onPlayerAttemptSpawnVehicle" or the "onWorldAttemptSpawnVehicle" game callback will be called\n * depending on whether "spawnerId" is provided. Calling this function inside those callbacks risks infinite recursion.\n *\n * @param {MeshEntityVehicleType} vehicleType\n * @param {number} x\n * @param {number} y\n * @param {number} z\n * @param {VehicleSpawnOpts} [opts] - Includes:\n * - spawnerId The ID of the player who spawned the vehicle (a player\'s id only, not a mob\'s). The vehicle faces away from them.\n * @returns {EntityId | null} - null if the vehicle could not be spawned, otherwise the entity ID of the vehicle.\n */\nattemptSpawnVehicle(vehicleType, x, y, z, opts)\n\n/**\n * Dispose of a vehicle\'s state and remove them from the world.\n * Always succeeds.\n *\n * @param {EntityId} vehicleId\n * @returns {void}\n */\ndespawnVehicle(vehicleId)\n```\n\n## Vehicle Catalogue\n\n### Mesh-Entity Vehicles\n\nObjects placed in the world, which a player walks up to and climbs into. Use `attemptSpawnVehicle` to make one.\n\n| Vehicles | Physics | Placeable on | Mesh size | Place sound |\n|----------|---------|--------------|-----------|-------------|\n| `Boat` | `BOAT` / `WOOD` | `Water`, `Lava` | 1.2 | `splash1` |\n| `Obsidian Boat` | `BOAT` / `OBSIDIAN` | `Water`, `Lava` | 1.2 | `splash1` |\n| `Speedboat` | `BOAT` / `SPEED` | `Water` | 1.2 | `splash1` |\n| `Hovercraft` | `HOVERCRAFT` | `solidBlocksOrFluid` | 4 | depends on the block it is put on |\n| `Yellow Kart`, `White Kart`, `Red Kart`, `Purple Kart`, `Pink Kart`, `Orange Kart`, `Magenta Kart`, `Lime Kart`, `Light Gray Kart`, `Light Blue Kart`, `Green Kart`, `Gray Kart`, `Cyan Kart`, `Brown Kart`, `Blue Kart`, `Black Kart`, `F1 Racer`, `Motorcycle` | `CAR` / `KART` | `solidBlocks` | 4 | depends on the block it is put on |\n| `Off Roader`, `Monster Truck` | `CAR` / `OFF_ROADER` | `solidBlocks` | 4 | depends on the block it is put on |\n| `Gold Mining Drill` | `CAR` / `GOLD_MINING_DRILL` | `solidBlocks` | 4 | depends on the block it is put on |\n| `Iron Mining Drill` | `CAR` / `IRON_MINING_DRILL` | `solidBlocks` | 4 | depends on the block it is put on |\n| `Diamond Mining Drill` | `CAR` / `DIAMOND_MINING_DRILL` | `solidBlocks` | 4 | depends on the block it is put on |\n| `Moonstone Mining Drill` | `CAR` / `MOONSTONE_MINING_DRILL` | `solidBlocks` | 4 | depends on the block it is put on |\n| `Armored Car`, `Truck` | `CAR` / `ARMORED_CAR` | `solidBlocks` | 4 | depends on the block it is put on |\n| `Light Blue Car`, `City Mini`, `Muscle Car`, `Police Car` | `CAR` / `CAR` | `solidBlocks` | 4 | depends on the block it is put on |\n| `Amphibious Buggy` | `CAR` / `OFF_ROADER` | `solidBlocksOrFluid` | 4 | depends on the block it is put on |\n\n### Consumable Vehicles\n\nNothing is placed in the world: the player\'s own movement changes and the vehicle appears attached to their body. Using the item consumes one, and the ride ends once the player stops floating.\n\n| Vehicles | Physics | Mesh attachment |\n|----------|---------|-----------------|\n| `Yellow Balloon` | `BALLOON` / `YELLOW` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `White Balloon` | `BALLOON` / `WHITE` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Red Balloon` | `BALLOON` / `RED` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Purple Balloon` | `BALLOON` / `PURPLE` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Pink Balloon` | `BALLOON` / `PINK` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Orange Balloon` | `BALLOON` / `ORANGE` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Magenta Balloon` | `BALLOON` / `MAGENTA` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Lime Balloon` | `BALLOON` / `LIME` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Light Gray Balloon` | `BALLOON` / `LIGHT_GRAY` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Light Blue Balloon` | `BALLOON` / `LIGHT_BLUE` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Green Balloon` | `BALLOON` / `GREEN` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Gray Balloon` | `BALLOON` / `GRAY` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Cyan Balloon` | `BALLOON` / `CYAN` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Brown Balloon` | `BALLOON` / `BROWN` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Blue Balloon` | `BALLOON` / `BLUE` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n| `Black Balloon` | `BALLOON` / `BLACK` | `{ size: 0.12, offset: [0, 1.8, -0.24], rotation: [0, 0, 0] }` |\n\n### Held Vehicles\n\nAlso attached to the player rather than placed in the world. Active for as long as the matching item is held, from waking if taken out in bed - swap to something else and the ride ends.\n\n| Vehicles | Physics | Mesh attachment |\n|----------|---------|-----------------|\n| `Wood Hang Glider` | `GLIDER` / `WOOD` | `{ size: 3, offset: [0, 0.72, 0.3], rotation: [-1.5708, 3.14159, 3.14159] }` |\n| `Iron Hang Glider` | `GLIDER` / `IRON` | `{ size: 3, offset: [0, 0.72, 0.3], rotation: [-1.5708, 3.14159, 3.14159] }` |\n| `Gold Hang Glider` | `GLIDER` / `GOLD` | `{ size: 3, offset: [0, 0.72, 0.3], rotation: [-1.5708, 3.14159, 3.14159] }` |\n| `Diamond Hang Glider` | `GLIDER` / `DIAMOND` | `{ size: 3, offset: [0, 0.72, 0.3], rotation: [-1.5708, 3.14159, 3.14159] }` |\n\nEvery vehicle setting and the default it starts from. Valid `pose` values are listed in `SKINS_AND_POSES.md`, and valid `effect.icon` values in `ICONS.md`.\n\nEach example changes the setting on one vehicle, where the id came from `attemptSpawnVehicle`.\n\n## airborneFallSpeedLimit\n\n**Type:** `FallSpeedLimitOpts | null`\n\n**Default:** `null`\n\nCaps how fast it falls while flying. Only used when `airborneMovement` is `"heading"`.\n`null` = it falls at full speed. See `FallSpeedLimitOpts`.\n\n```js\n// A flying hovercraft that drifts down at 4 blocks a second instead of dropping\napi.setVehicleSetting(hovercraftId, "airborneMovement", { model: "heading" })\napi.setVehicleSetting(hovercraftId, "airborneFallSpeedLimit", { maxFallSpeed: 4, slowDownSeconds: 0.15, compensateGravity: true })\n```\n\n## airborneMode\n\n**Type:** `AirborneModeOpts | null`\n\n**Default:** `null`\n\nLets it fly once mid-air and descending. Supported movement types: `GLIDING` and `FLOATING`.\n`null` = it cannot fly. See `AirborneModeOpts`.\n\n```js\n// Give a hovercraft a glider mode, so driving off a cliff becomes a flight\napi.setVehicleSetting(hovercraftId, "airborneMode", { activeMovementType: MovementType.GLIDING, durationMs: null, exitsVehicleOnEnd: false })\n```\n\n## airborneMovement\n\n**Type:** `AirborneMovementOpts | null`\n\n**Default:** `null`\n\nHow it moves while flying. `null` = it steers the same way it does on the ground. See `AirborneMovementOpts`.\n\n```js\n// Make a flying hovercraft follow the camera, like a glider\napi.setVehicleSetting(hovercraftId, "airborneMovement", {\n    model: "cameraDirection",\n    maxSpeed: 13,\n    minSpeed: 0.5,\n    pitchAcceleration: 0.0125,\n    friction: 0,\n    impulseDecayTicks: 100,\n    biasMagnitude: 1.5,\n    excessVelocityBleedPerTick: 0.5,\n})\n```\n\n## airSpeedMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nAn extra speed multiplier used while in the air.\n\n```js\n// A kart that barely steers while mid-jump\napi.setVehicleSetting(kartId, "airSpeedMultiplier", 0.2)\n```\n\n## canAutoStep\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nCan also be set for a single block - see `{BlockName}CanAutoStep`.\n\nWhether it climbs one-block steps by itself, rather than the rider jumping them.\n\n```js\n// Make riders jump every kerb instead of rolling over it\napi.setVehicleSetting(carId, "canAutoStep", false)\n```\n\n## {BlockName}CanAutoStep\n\n**Type:** `boolean`\n\n**Default:** unset - only the blocks a physics type lists in its `canAutoStepByBlock` below start with a value of their own.\n\nNamed as the block followed by the setting: `"IceCanAutoStep"`, `"Red ConcreteCanAutoStep"`.\n\nOverrides `canAutoStep` for particular blocks, by block name. Unlisted blocks use `canAutoStep`.\n\n```js\n// A boat that rides up onto ice, but nothing else\napi.setVehicleSetting(boatId, "canAutoStep", false)\napi.setVehicleSetting(boatId, "IceCanAutoStep", true)\n```\n\n## canRun\n\n**Type:** `boolean`\n\n**Default:** `true`\n\nWhether the rider is allowed to sprint.\n\n```js\n// Let riders sprint a kart, on top of its own speed\napi.setVehicleSetting(kartId, "canRun", true)\n```\n\n## disableBaseMovement\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nTurns off the usual steering-driven movement, as for a sleeping player.\n\n```js\n// A ghost train: riders cannot steer at all\napi.setVehicleSetting(kartId, "disableBaseMovement", true)\n```\n\n## disableFootstepSounds\n\n**Type:** `boolean`\n\n**Default:** `false`\n\nWhether footstep sounds are silenced.\n\n```js\n// Turn footsteps back on for a kart\napi.setVehicleSetting(kartId, "disableFootstepSounds", false)\n```\n\n## effect\n\n**Type:** ` { name: string; icon: string; duration?: number } | null `\n\n**Default:** `null`\n\nA badge shown to the rider for as long as they ride. `null` = none. `icon` is an ingame icon or an\nitem name. `name` must be one that a physics type already uses, such as `"Driving"` or `"Boating"`,\nbecause only those are cleared again when the rider gets off.\n\n```js\n// Badge a kart with the off-roader icon instead of the usual kart one\napi.setVehicleSetting(kartId, "effect", { name: "Driving", icon: "Off Roader" })\n```\n\n## fixedHeading\n\n**Type:** `number | null`\n\n**Default:** `null`\n\nLocks the direction it faces, in radians, ignoring the camera. `null` = it faces wherever the camera or steering points.\n\n```js\n// Pin a boat to one direction, whichever way the rider looks\napi.setVehicleSetting(boatId, "fixedHeading", Math.PI / 2)\n```\n\n## fluidDrag\n\n**Type:** `number`\n\n**Default:** `-1`\n\nHow much water and lava slow it down. `-1` uses the world\'s normal drag.\n\n```js\n// A boat that wallows through water\napi.setVehicleSetting(boatId, "fluidDrag", 8)\n```\n\n## fluidDragHorizontal\n\n**Type:** `number`\n\n**Default:** `-1`\n\n`fluidDrag` for sideways movement only. `-1` falls back to `fluidDrag`.\n\n```js\n// Let a car skate across water instead of bogging down in it\napi.setVehicleSetting(carId, "fluidDragHorizontal", 0)\n```\n\n## fluidDragVertical\n\n**Type:** `number`\n\n**Default:** `-1`\n\n`fluidDrag` for up-and-down movement only. `-1` falls back to `fluidDrag`.\n\n```js\n// A boat that sinks and surfaces slowly instead of bobbing\napi.setVehicleSetting(boatId, "fluidDragVertical", 6)\n```\n\n## fluidSkip\n\n**Type:** `FluidSkipOpts | null`\n\n**Default:** `null`\n\nMakes it skip across water like a stone once it is fast enough. `null` = it floats normally. See `FluidSkipOpts`.\n\n```js\n// Let any boat skim across water like a stone\napi.setVehicleSetting(boatId, "fluidSkip", { minSpeed: 11, launchSpeedFraction: 0.4, launchApproachRate: 25 })\n```\n\n## fluidSpeedMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nAn extra speed multiplier used while in water or lava.\n\n```js\n// An amphibious kart, as quick in water as on the road\napi.setVehicleSetting(kartId, "fluidSpeedMultiplier", 1)\n```\n\n## gravityMultiplier\n\n**Type:** `number`\n\n**Default:** `2`\n\nHow hard gravity pulls it down, compared to a normal player. `0` = it never falls.\n\n```js\n// A moon-buggy kart that hangs in the air after every jump\napi.setVehicleSetting(kartId, "gravityMultiplier", 0.5)\n```\n\n## height\n\n**Type:** `number`\n\n**Default:** `1.8`\n\nHow tall it is, in blocks.\n\n```js\n// A low-slung go-kart that fits under two-block tunnels\napi.setVehicleSetting(kartId, "height", 0.9)\n```\n\n## horizontalBounciness\n\n**Type:** `number`\n\n**Default:** `0`\n\nHow bouncy walls are: `0` stops dead, `1` keeps all its speed. Stacks with the `bounciness` client\noption. Rebounds have a floor speed, so slow bumps come back faster than they arrived.\n\n```js\n// A bumper car that pings off walls instead of stopping dead\napi.setVehicleSetting(kartId, "horizontalBounciness", 0.8)\n```\n\n## horizontalImpactCameraShake\n\n**Type:** `ImpactCameraShakeOpts | null`\n\n**Default:** `null`\n\nShakes the camera when it hits a wall hard enough; it need not bounce. `null` = no shake. See `ImpactCameraShakeOpts`.\n\n```js\n// Rattle the screen when a car wraps itself round a wall\napi.setVehicleSetting(carId, "horizontalImpactCameraShake", { minSpeed: 6, intensityPerSpeed: 0.03, maxIntensity: 0.6, durationMs: 300 })\n```\n\n## jumpMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nHow hard the rider pushes off the ground when jumping, compared to a normal jump. `0` = cannot jump.\nMultiplies the `jumpAmount` client option rather than replacing it, and heavier types need a bigger\nvalue to reach the same height.\n\n```js\n// A stunt kart with a much springier jump\napi.setVehicleSetting(kartId, "jumpMultiplier", 5)\n```\n\n## landSpeedMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nAn extra speed multiplier used while on solid ground.\n\n```js\n// A boat that drags itself along dry land at a tenth speed\napi.setVehicleSetting(boatId, "landSpeedMultiplier", 0.1)\n```\n\n## mass\n\n**Type:** `number`\n\n**Default:** `1`\n\nHow heavy it is. Heavier things resist being pushed around, and sink rather than float.\n\n```js\n// A featherweight kart that every explosion sends flying\napi.setVehicleSetting(kartId, "mass", 0.3)\n```\n\n## maxPushDistance\n\n**Type:** `number`\n\n**Default:** `0`\n\nCaps how hard it is pushed while far below the speed it is aiming for, so it takes longer to get going. `0` = no cap.\n\n```js\n// A heavy lorry takes its time getting up to speed; a nippy racecar has no cap at all\napi.setVehicleSetting(lorryId, "maxPushDistance", 2)\napi.setVehicleSetting(raceCarId, "maxPushDistance", 0)\n```\n\n## minHorizontalSpeedToBounce\n\n**Type:** `number`\n\n**Default:** `0`\n\nHow fast it must hit a wall, in blocks per second, before `horizontalBounciness` applies. `0` = any contact.\n\n```js\n// Only bounce off walls hit at speed, not gentle scrapes\napi.setVehicleSetting(kartId, "minHorizontalSpeedToBounce", 8)\n```\n\n## minVerticalSpeedToBounce\n\n**Type:** `number`\n\n**Default:** `0`\n\nHow fast it must be falling, in blocks per second, before `verticalBounciness` applies. `0` bounces\noff any contact, leaving a bouncy vehicle jiggling in place.\n\n```js\n// Bounce off big drops only, so a parked kart sits still\napi.setVehicleSetting(kartId, "minVerticalSpeedToBounce", 5)\n```\n\n## movementForceMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nHow hard steering pushes it. Bigger = it speeds up and changes direction more sharply.\n\n```js\n// A twitchy kart that reaches top speed almost instantly\napi.setVehicleSetting(kartId, "movementForceMultiplier", 2)\n```\n\n## pose\n\n**Type:** `PlayerPose`\n\n**Default:** `"standing"`\n\nHow the rider\'s body is posed while riding.\n\n```js\n// Riders lie back in this boat instead of sitting up\napi.setVehicleSetting(boatId, "pose", "sleeping")\n```\n\n## riderOffset\n\n**Type:** `[number, number, number]`\n\n**Default:** `[0, 0, 0]`\n\nWhere the rider sits, as `[x, y, z]` blocks from the middle of the vehicle. A rideable mob defaults\nto its own ride height rather than to this type\'s value.\n\n```js\n// Sit the rider further back, as if in the boot\napi.setVehicleSetting(carId, "riderOffset", [0, 0.25, -0.8])\n```\n\n## speedMultiplier\n\n**Type:** `number`\n\n**Default:** `1`\n\nCan also be set for a single block - see `{BlockName}SpeedMultiplier`.\n\nIts top speed, as a multiplier on normal walking speed. `0` = it cannot move.\n\n```js\n// Double a kart\'s top speed for a boost pickup\napi.setVehicleSetting(kartId, "speedMultiplier", 24)\n```\n\n## {BlockName}SpeedMultiplier\n\n**Type:** `number`\n\n**Default:** unset - only the blocks a physics type lists in its `speedMultiplierByBlock` below start with a value of their own.\n\nNamed as the block followed by the setting: `"IceSpeedMultiplier"`, `"Red ConcreteSpeedMultiplier"`.\n\nExtra speed multipliers for the block underfoot, by block name. Solid ground only, and stacks with\n`speedMultiplier` and the land/fluid/air multiplier. When several listed blocks are underfoot, the\nvalue furthest from `1` wins.\n\n```js\n// A car that crawls through snow and flies down stone roads\napi.setVehicleSetting(carId, "SnowSpeedMultiplier", 0.4)\napi.setVehicleSetting(carId, "StoneSpeedMultiplier", 1.5)\n```\n\n## standingFriction\n\n**Type:** `number`\n\n**Default:** `5`\n\nHow quickly it slows to a stop once the rider stops steering. Bigger = stops sooner.\n\n```js\n// An icy kart that slides on after the rider stops steering\napi.setVehicleSetting(kartId, "standingFriction", 0.2)\n```\n\n## steering\n\n**Type:** `SteeringOpts | null`\n\n**Default:** `null`\n\nMakes it steer like a car: left and right turn it rather than sliding it sideways. `null` moves\nfreely in any direction, like a walking player. See `SteeringOpts`.\n\n```js\n// A drift kart: quick to turn, but the back end steps out on every corner\napi.setVehicleSetting(kartId, "steering", { turnRate: 3.5, corneringSpeedDamping: 0.1, gripStrength: 2, gripInFluid: false })\n```\n\n## upwardImpulseOnUse\n\n**Type:** `number`\n\n**Default:** `0`\n\nCannot be changed for a single vehicle - it is always read from the physics type\'s own values.\n\nAn upward shove the moment the rider uses the vehicle, like a balloon lifting off. `0` = none.\n\n```js\n// In physics/settings/*.ts: a balloon that launches its rider higher\nupwardImpulseOnUse: 30\n```\n\n## verticalBounciness\n\n**Type:** `number`\n\n**Default:** `0`\n\nHow bouncy the floor is: `0` lands flat, `1` bounces back as fast as it fell. Stacks with the\n`bounciness` client option, and has the same rebound floor as `horizontalBounciness`.\n\n```js\n// A space hopper kart that bounces every time it lands\napi.setVehicleSetting(kartId, "verticalBounciness", 0.7)\n```\n\n## verticalImpactCameraShake\n\n**Type:** `ImpactCameraShakeOpts | null`\n\n**Default:** `null`\n\nShakes the camera when it hits a floor or ceiling hard enough; it need not bounce. `null` = no shake. See `ImpactCameraShakeOpts`.\n\n```js\n// A bone-shaking thump when an off-roader lands a big jump\napi.setVehicleSetting(offRoaderId, "verticalImpactCameraShake", { minSpeed: 3, intensityPerSpeed: 0.05, maxIntensity: 1, durationMs: 400 })\n```\n\n## width\n\n**Type:** `number`\n\n**Default:** `0.5`\n\nHow wide it is, in blocks.\n\n```js\n// A monster truck too wide for one-block alleys\napi.setVehicleSetting(offRoaderId, "width", 1.2)\n```\n\n## Physics Type Defaults\n\nOnly the changes are shown - anything not listed keeps the value from the step before.\n\n### DEFAULT\n\nA player walking around on foot. Every other type starts from these values.\n\nUses the default values, with nothing changed.\n\n### BOAT\n\nFloats on water and slides over ice. The fast tier can steer, and skips along the surface like a stone.\n\n```ts\nmass: 0.25\nfluidDrag: 2\nfluidDragHorizontal: 0\nfluidDragVertical: 2\nheight: 1.2\ncanRun: false\njumpMultiplier: 0\ncanAutoStep: false\ncanAutoStepByBlock: {\n    Ice: true,\n    "Ice Bricks": true,\n    "Ice Bricks Slab": true,\n    "Melting Ice": true,\n    "Melting Ice|Breaking": true,\n}\npose: "sitting"\neffect: { name: "Boating", icon: "Boating" }\nstandingFriction: 0.4\nspeedMultiplier: 0.25\nfluidSpeedMultiplier: 40\nairSpeedMultiplier: 32\nspeedMultiplierByBlock: { Ice: 40, "Ice Bricks": 40, "Ice Bricks Slab": 40, "Melting Ice": 40, "Melting Ice|Breaking": 40 }\nmaxPushDistance: 7.3\nmovementForceMultiplier: 0.03\ndisableFootstepSounds: true\n```\n\n#### Tier `WOOD`\n\nThe same as `BOAT` above, with nothing changed.\n\n#### Tier `OBSIDIAN`\n\n```ts\neffect: { name: "Boating", icon: "Obsidian Boating" }\n```\n\n#### Tier `SPEED`\n\n```ts\nfluidDragVertical: 1\nfluidSpeedMultiplier: 60\nairSpeedMultiplier: 56\nmovementForceMultiplier: 0.07\nhorizontalBounciness: 0.2\nsteering: { turnRate: 1.6, corneringSpeedDamping: 0.2, gripStrength: 4.5, gripInFluid: true }\nfluidSkip: { minSpeed: 11, launchSpeedFraction: 0.4, launchApproachRate: 25 }\n```\n\n### GLIDER\n\nGlides where you look while mid-air and falling, for as long as the glider is held.\n\n```ts\ngravityMultiplier: 0\nheight: 1.4\npose: "gliding"\neffect: { name: "Gliding", icon: "Gliding" }\nairborneMode: { activeMovementType: MovementType.GLIDING, durationMs: null, exitsVehicleOnEnd: false }\nairborneMovement: {\n    model: "cameraDirection",\n    maxSpeed: 13,\n    minSpeed: 0.5,\n    pitchAcceleration: 0.0125,\n    friction: 0,\n    impulseDecayTicks: 100,\n    biasMagnitude: 1.5,\n    excessVelocityBleedPerTick: 0.5,\n}\n```\n\n#### Tier `WOOD`\n\nThe same as `GLIDER` above, with nothing changed.\n\n#### Tier `IRON`\n\n```ts\nairborneMovement: {\n    model: "cameraDirection",\n    maxSpeed: 17,\n    minSpeed: 0.5,\n    pitchAcceleration: 0.0125,\n    friction: 0,\n    impulseDecayTicks: 100,\n    biasMagnitude: 1.5,\n    excessVelocityBleedPerTick: 0.5,\n}\n```\n\n#### Tier `GOLD`\n\n```ts\nairborneMovement: {\n    model: "cameraDirection",\n    maxSpeed: 21,\n    minSpeed: 0.5,\n    pitchAcceleration: 0.0125,\n    friction: 0,\n    impulseDecayTicks: 100,\n    biasMagnitude: 1.5,\n    excessVelocityBleedPerTick: 0.5,\n}\n```\n\n#### Tier `DIAMOND`\n\n```ts\nairborneMovement: {\n    model: "cameraDirection",\n    maxSpeed: 25,\n    minSpeed: 0.5,\n    pitchAcceleration: 0.0125,\n    friction: 0,\n    impulseDecayTicks: 100,\n    biasMagnitude: 1.5,\n    excessVelocityBleedPerTick: 0.5,\n}\n```\n\n### BALLOON\n\nShoves you upwards on use, then drifts back down until the time runs out.\n\n```ts\ngravityMultiplier: 0\nupwardImpulseOnUse: 20\neffect: { name: "Floating", icon: "Red Balloon", duration: 16000 }\nairborneMode: { activeMovementType: MovementType.FLOATING, durationMs: 16000, exitsVehicleOnEnd: true }\nairborneMovement: { model: "heading" }\nairborneFallSpeedLimit: { maxFallSpeed: 3, slowDownSeconds: 0.15, compensateGravity: true }\n```\n\n#### Tier `YELLOW`\n\n```ts\neffect: { name: "Floating", icon: "Yellow Balloon", duration: 16000 }\n```\n\n#### Tier `WHITE`\n\n```ts\neffect: { name: "Floating", icon: "White Balloon", duration: 16000 }\n```\n\n#### Tier `RED`\n\nThe same as `BALLOON` above, with nothing changed.\n\n#### Tier `PURPLE`\n\n```ts\neffect: { name: "Floating", icon: "Purple Balloon", duration: 16000 }\n```\n\n#### Tier `PINK`\n\n```ts\neffect: { name: "Floating", icon: "Pink Balloon", duration: 16000 }\n```\n\n#### Tier `ORANGE`\n\n```ts\neffect: { name: "Floating", icon: "Orange Balloon", duration: 16000 }\n```\n\n#### Tier `MAGENTA`\n\n```ts\neffect: { name: "Floating", icon: "Magenta Balloon", duration: 16000 }\n```\n\n#### Tier `LIME`\n\n```ts\neffect: { name: "Floating", icon: "Lime Balloon", duration: 16000 }\n```\n\n#### Tier `LIGHT_GRAY`\n\n```ts\neffect: { name: "Floating", icon: "Light Gray Balloon", duration: 16000 }\n```\n\n#### Tier `LIGHT_BLUE`\n\n```ts\neffect: { name: "Floating", icon: "Light Blue Balloon", duration: 16000 }\n```\n\n#### Tier `GREEN`\n\n```ts\neffect: { name: "Floating", icon: "Green Balloon", duration: 16000 }\n```\n\n#### Tier `GRAY`\n\n```ts\neffect: { name: "Floating", icon: "Gray Balloon", duration: 16000 }\n```\n\n#### Tier `CYAN`\n\n```ts\neffect: { name: "Floating", icon: "Cyan Balloon", duration: 16000 }\n```\n\n#### Tier `BROWN`\n\n```ts\neffect: { name: "Floating", icon: "Brown Balloon", duration: 16000 }\n```\n\n#### Tier `BLUE`\n\n```ts\neffect: { name: "Floating", icon: "Blue Balloon", duration: 16000 }\n```\n\n#### Tier `BLACK`\n\n```ts\neffect: { name: "Floating", icon: "Black Balloon", duration: 16000 }\n```\n\n### SLEEPING\n\nA player lying in a bed. They face whichever way the bed points, so there is one tier per bed direction.\n\n```ts\ncanRun: false\njumpMultiplier: 0\npose: "sleeping"\neffect: { name: "Sleeping", icon: "Red Bed" }\nspeedMultiplier: 0\nmovementForceMultiplier: 0\ndisableBaseMovement: true\n```\n\n#### Tier `ROTATION_1`\n\n```ts\nfixedHeading: 0\n```\n\n#### Tier `ROTATION_2`\n\n```ts\nfixedHeading: 1.5708\n```\n\n#### Tier `ROTATION_3`\n\n```ts\nfixedHeading: 3.14159\n```\n\n#### Tier `ROTATION_4`\n\n```ts\nfixedHeading: -1.5708\n```\n\n### RIDING_MOB\n\nA player riding an animal. The animal does the moving, so the player\'s own movement is switched off.\n\n```ts\nfluidDrag: 4\ngravityMultiplier: 6\nheight: 1.5\npose: "riding"\neffect: { name: "Riding", icon: "Riding" }\nspeedMultiplier: 2.25\nmovementForceMultiplier: 0.9\n```\n\n### CAR\n\nQuick on solid ground and hopeless in water. It steers like a car instead of sliding sideways.\n\n```ts\nmass: 2.5\nfluidDrag: 1\nfluidDragHorizontal: 1\nfluidDragVertical: 0\ngravityMultiplier: 3\nwidth: 0.25\nheight: 1.1\ncanRun: false\njumpMultiplier: 2.25\nriderOffset: [0, 0.25, -0.5]\npose: "driving"\neffect: { name: "Driving", icon: "Red Kart" }\nstandingFriction: 2\nspeedMultiplier: 12\nfluidSpeedMultiplier: 0.0333333\nmaxPushDistance: 10\nmovementForceMultiplier: 0.5\ndisableFootstepSounds: true\nhorizontalBounciness: 0.6\nsteering: { turnRate: 3, corneringSpeedDamping: 0.25, gripStrength: 10, gripInFluid: false }\n```\n\n#### Tier `KART`\n\nThe same as `CAR` above, with nothing changed.\n\n#### Tier `OFF_ROADER`\n\n```ts\nmass: 3\ngravityMultiplier: 4\njumpMultiplier: 3\nriderOffset: [0, 0.25, -0.2]\neffect: { name: "Driving", icon: "Off Roader" }\nspeedMultiplier: 10\nfluidSpeedMultiplier: 0.04\nhorizontalBounciness: 0.3\nverticalBounciness: 0.4\nminVerticalSpeedToBounce: 2\nverticalImpactCameraShake: { minSpeed: 4, intensityPerSpeed: 0.025, maxIntensity: 0.5, durationMs: 250 }\nsteering: { turnRate: 2.2, corneringSpeedDamping: 0.25, gripStrength: 5, gripInFluid: false }\n```\n\n#### Tier `CAR`\n\n```ts\nmass: 2.75\ngravityMultiplier: 3.5\njumpMultiplier: 2.625\nriderOffset: [0, 0, -0.25]\neffect: { name: "Driving", icon: "Light Blue Car" }\nspeedMultiplier: 11\nfluidSpeedMultiplier: 0.0367\nspeedMultiplierByBlock: {\n    Dirt: 0.6,\n    "Messy Dirt": 0.6,\n    "Rocky Dirt": 0.6,\n    "Grass Block": 0.6,\n    "Pine Grass Block": 0.6,\n    "Jungle Grass Block": 0.6,\n    "Overgrown Grass Block": 0.6,\n    "Overgrown Pine Grass Block": 0.6,\n    "Overgrown Jungle Grass Block": 0.6,\n    "Dry Grass Block": 0.6,\n    "Overgrown Dry Grass Block": 0.6,\n    Sand: 0.6,\n    "Red Sand": 0.6,\n    Gravel: 0.6,\n    Clay: 0.6,\n    Snow: 0.6,\n    "Packed Snow": 0.6,\n}\nhorizontalBounciness: 0.45\nminVerticalSpeedToBounce: 2\nverticalImpactCameraShake: { minSpeed: 4, intensityPerSpeed: 0.0125, maxIntensity: 0.25, durationMs: 250 }\nsteering: { turnRate: 2.6, corneringSpeedDamping: 0.25, gripStrength: 7.5, gripInFluid: false }\n```\n\n#### Tier `GOLD_MINING_DRILL`\n\n```ts\nmass: 3\ngravityMultiplier: 4\njumpMultiplier: 3\nriderOffset: [0, 0.25, -0.2]\neffect: { name: "Driving", icon: "Gold Mining Drill" }\nspeedMultiplier: 5\nfluidSpeedMultiplier: 0.02\nhorizontalBounciness: 0\nverticalBounciness: 0.4\nminVerticalSpeedToBounce: 2\nverticalImpactCameraShake: { minSpeed: 4, intensityPerSpeed: 0.025, maxIntensity: 0.5, durationMs: 250 }\nsteering: { turnRate: 1.65, corneringSpeedDamping: 0.25, gripStrength: 5, gripInFluid: false }\n```\n\n#### Tier `ARMORED_CAR`\n\n```ts\nmass: 4.5\ngravityMultiplier: 4\njumpMultiplier: 2.5\nriderOffset: [0, 0.25, -0.2]\neffect: { name: "Driving", icon: "Armored Car" }\nstandingFriction: 1.6\nspeedMultiplier: 9\nfluidSpeedMultiplier: 0.0444444\nhorizontalBounciness: 0.15\nverticalBounciness: 0.15\nminVerticalSpeedToBounce: 2\nverticalImpactCameraShake: { minSpeed: 4, intensityPerSpeed: 0.03, maxIntensity: 0.5, durationMs: 300 }\nsteering: { turnRate: 1.6, corneringSpeedDamping: 0.35, gripStrength: 6, gripInFluid: false }\n```\n\n#### Tier `IRON_MINING_DRILL`\n\n```ts\nmass: 3\ngravityMultiplier: 4\njumpMultiplier: 3\nriderOffset: [0, 0.25, -0.2]\neffect: { name: "Driving", icon: "Iron Mining Drill" }\nspeedMultiplier: 4\nfluidSpeedMultiplier: 0.02\nhorizontalBounciness: 0\nverticalBounciness: 0.4\nminVerticalSpeedToBounce: 2\nverticalImpactCameraShake: { minSpeed: 4, intensityPerSpeed: 0.025, maxIntensity: 0.5, durationMs: 250 }\nsteering: { turnRate: 1.65, corneringSpeedDamping: 0.25, gripStrength: 5, gripInFluid: false }\n```\n\n#### Tier `DIAMOND_MINING_DRILL`\n\n```ts\nmass: 3\ngravityMultiplier: 4\njumpMultiplier: 3\nriderOffset: [0, 0.25, -0.2]\neffect: { name: "Driving", icon: "Diamond Mining Drill" }\nspeedMultiplier: 6\nfluidSpeedMultiplier: 0.02\nhorizontalBounciness: 0\nverticalBounciness: 0.4\nminVerticalSpeedToBounce: 2\nverticalImpactCameraShake: { minSpeed: 4, intensityPerSpeed: 0.025, maxIntensity: 0.5, durationMs: 250 }\nsteering: { turnRate: 1.65, corneringSpeedDamping: 0.25, gripStrength: 5, gripInFluid: false }\n```\n\n#### Tier `MOONSTONE_MINING_DRILL`\n\n```ts\nmass: 3\ngravityMultiplier: 4\njumpMultiplier: 3\nriderOffset: [0, 0.25, -0.2]\neffect: { name: "Driving", icon: "Moonstone Mining Drill" }\nspeedMultiplier: 7\nfluidSpeedMultiplier: 0.02\nhorizontalBounciness: 0\nverticalBounciness: 0.4\nminVerticalSpeedToBounce: 2\nverticalImpactCameraShake: { minSpeed: 4, intensityPerSpeed: 0.025, maxIntensity: 0.5, durationMs: 250 }\nsteering: { turnRate: 1.65, corneringSpeedDamping: 0.25, gripStrength: 5, gripInFluid: false }\n```\n\n### HOVERCRAFT\n\nSkims over both land and water, and slides sideways easily because it has no grip.\n\n```ts\nmass: 0.5\nfluidDrag: 2\nfluidDragHorizontal: 0\nfluidDragVertical: 2\ngravityMultiplier: 3\nheight: 1.2\ncanRun: false\njumpMultiplier: 0.7\nriderOffset: [0, 0.25, -0.25]\npose: "driving"\neffect: { name: "Hovering", icon: "Hovercraft" }\nstandingFriction: 0.4\nspeedMultiplier: 9\nmaxPushDistance: 6\nmovementForceMultiplier: 0.11\ndisableFootstepSounds: true\n```\n\n## Types Glossary\n\nThe object shapes taken by some of the settings above.\n\n### `SteeringOpts`\n\n```ts\ntype SteeringOpts = {\n    /** How fast it turns, in radians per second. Bigger = snappier steering and tighter corners. */\n    turnRate: number\n    /** How much speed a hard corner costs, from `0` (none) to `1` (all of it). */\n    corneringSpeedDamping: number\n    /**\n     * How much it grips the ground. `0` slides sideways like a hovercraft on ice; bigger values make it\n     * follow its nose round corners. Solid ground only, unless `gripInFluid` is on.\n     */\n    gripStrength: number\n    /** Whether it also grips while floating in water, so a boat can corner like a kart. */\n    gripInFluid: boolean\n}\n```\n\n### `FluidSkipOpts`\n\n```ts\ntype FluidSkipOpts = {\n    /** How fast it must be going, in blocks per second, to start skipping. */\n    minSpeed: number\n    /** How much of its speed above `minSpeed` becomes upward launch speed. Bigger = higher skips. */\n    launchSpeedFraction: number\n    /** How snappily it leaves the water. Bigger = a sharp pop; smaller = a slow heave. */\n    launchApproachRate: number\n}\n```\n\n### `ImpactCameraShakeOpts`\n\n```ts\ntype ImpactCameraShakeOpts = {\n    /** The crash speed, in blocks per second, needed to shake at all, so small bumps are ignored. */\n    minSpeed: number\n    /** How much shake each extra block per second adds. Shake runs from `0` (still) to `1` (violent). */\n    intensityPerSpeed: number\n    /** The most shake one crash can cause. */\n    maxIntensity: number\n    /** How long the shake lasts, in milliseconds. */\n    durationMs: number\n}\n```\n\n### `AirborneModeOpts`\n\n```ts\ntype AirborneModeOpts = {\n    /** Which movement type to switch to: `GLIDING` for gliders, `FLOATING` for balloons. */\n    activeMovementType: MovementType\n    /** How long the flying lasts, in milliseconds, before it drops the rider. `null` = no limit. */\n    durationMs: number | null\n    /** Whether the flying ending also throws the rider off, as a popping balloon does. */\n    exitsVehicleOnEnd: boolean\n}\n```\n\n### `AirborneMovementOpts`\n\n```ts\ntype AirborneMovementOpts = HeadingAirborneMovement | CameraDirectionAirborneMovement\n```\n\n### `HeadingAirborneMovement`\n\n```ts\ntype HeadingAirborneMovement = { model: "heading" }\n```\n\n### `CameraDirectionAirborneMovement`\n\n```ts\ntype CameraDirectionAirborneMovement = {\n    model: "cameraDirection"\n    /** The fastest it can fly. Better gliders get a bigger value, and dive and climb more sharply. */\n    maxSpeed: number\n    /** The slowest it can fly. It never stalls below this, however steeply it climbs. */\n    minSpeed: number\n    /** How much looking up or down changes its speed. Bigger = dives gain speed quickly. */\n    pitchAcceleration: number\n    /** How much drag slows it each tick. `0` = none. */\n    friction: number\n    /** How many ticks an outside shove - a fuel boost, or knockback - keeps its momentum before flight takes over again. */\n    impulseDecayTicks: number\n    /** How strongly it is nudged forwards, then gently downwards, so a level glider sinks slowly. */\n    biasMagnitude: number\n    /** How much leftover speed from a shove is shed each tick. */\n    excessVelocityBleedPerTick: number\n}\n```\n\n### `FallSpeedLimitOpts`\n\n```ts\ntype FallSpeedLimitOpts = {\n    /** The fastest it may fall, in blocks per second. */\n    maxFallSpeed: number\n    /** Roughly how long, in seconds, it takes to slow back to the limit. Smaller = a firmer catch. */\n    slowDownSeconds: number\n    /** Whether to also cancel gravity while holding it back, so the limit is not slowly overpowered. */\n    compensateGravity: boolean\n}\n```\n\n',
-      bF = "# API Reference\n\n## addCustomKillfeedMessage\nAdd a custom killfeed message to the killfeed\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| killer | ` { eId: EntityId } \\| { name: string; colour: string } ` | The entity ID or a custom name and colour for the killer |\n| victim | ` { eId: EntityId } \\| { name: string; colour: string } ` | The entity ID or a custom name and colour for the victim |\n| withItem | `string` | The item used |\n\n\n\n\n\n \n\n## addFollowingEntityToPlayer\nAdd following entity to an entity\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `EntityId` |  |\n| eId | `EntityId` |  |\n| offset | `number[]` |  |\n| followsPlayerRotation | `boolean` |  |\n\n\n\n\n\n \n\n## addQTE\nCreate and register the UI for the requested quicktime event (QTE) to the screen.\n\nHandle the result via the onPlayerFinishQTE engine callback.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| qteParameters | `QTEClientParameters<T>` | includes type and parameters |\n\n\n\n### Returns:\n`QTERequestId`\n\n \n\nan id that can be passed to deleteQTE\n\n \n\n## addUiRequest\nAdd a request for the player to answer in the top right corner. E.g. accepting or denying a tprequest.\n\n\n\nUse onUiRequestResponded to handle the response.\n\n\n\nExample Usage:\n\n```js\nconst myRequestId = api.addUiRequest(playerId, {\n  type: \"standard\",\n  title: \"Do you want to join the game?\",\n}, 5000)\n\nonUiRequestResponded = (playerId, uiRequestId, response) => {\n  if (uiRequestId === myRequestId) {\n    api.log(response)\n  }\n}\n```\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The ID of the player to add the request to. |\n| parameters | `UiRequestClientParameters` | The parameters of the request. |\n| timeoutAfterMs | `number` | The timeout after which the request will be automatically deleted. A response will not be given and onUiRequestResponded will not be called. |\n\n\n\n### Returns:\n`UiRequestId`\n\n \n\nThe ID of the request. Pass into deleteUiRequest or cross-reference with onUiRequestResponded.\n\n \n\n## addUiRequestPopup\nAdd a request for the player to answer in the form of a popup. This blocks the player from doing anything else until they respond.\n\n\n\nUse onUiRequestResponded to handle the response.\n\n\n\nExample Usage:\n\n```js\nconst myRequestId = api.addUiRequestPopup(playerId, \"Do you want to join the game?\")\n\nonUiRequestResponded = (playerId, uiRequestId, response) => {\n  if (uiRequestId === myRequestId) {\n    api.log(response)\n  }\n}\n```\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The ID of the player to add the request to. |\n| requestText | `string` | The text of the request. |\n\n\n\n### Returns:\n`UiRequestId | null`\n\n \n\nThe ID of the request, or null if the request was rate limited. Pass into deleteUiRequest or cross-reference with onUiRequestResponded.\n\n \n\n## animateEntity\nAnimates the given entity. Pass `null` for `animation` to stop the entity's current animation (the\n\n`initialTimeFraction` and `animationSpeed` arguments are ignored in that case). Keyframes can rotate, move and\n\nscale each part; a scale multiplies the part's own, so `[2, 2, 2]` doubles a head `api.scalePlayerMeshNodes` enlarged.\n\nScale keyframe values are clamped to between -16 and 16.\n\n\n\nPass a clip name instead (such as `\"animation.quadruped.head_wave\"`, or just `\"head_wave\"`) to play a clip of the texture pack's or\n\nBloxd's built-in animation on a mob or vehicle that has animation. It adds onto the entity's automatic animation,\n\nas a head nod plays over a walk, or replaces the parts it moves if the clip sets `override_previous_animation`. It\n\nblends back out when a one-shot clip ends or the animation is stopped; a looping or held clip plays until\n\nstopped or replaced. An entity without animation, or a name no clip has (or several share: give the full name),\n\nplays nothing. A name must be 1 to 128 characters long, or the call throws.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n| animation | `AnimationSchema \\| BlockbenchAnimationSchema \\| string \\| null` |  |\n| initialTimeFraction | `number` |  |\n| animationSpeed | `number` |  |\n\n\n\n\n\n \n\n## applyAuraChange\nAdd (or remove if negative) aura to a player. Will not go over max level or under 0\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| auraDiff | `number` |  |\n\n\n\n### Returns:\n`number`\n\n \n\nThe actual change in aura\n\n \n\n## applyEffect\nApply an effect to a lifeform.\n\nCan be an inbuilt effect E.g. \"Speed\" (speed boost), \"Damage\" (damage boost).\n\nFor inbuilt just pass the name of the effect and the functionality is handled in-engine.\n\nFor custom effect, you pass customEffectInfo. The icon can be an InGameIconName or a bloxd item name.\n\nThe custom effect onEndCb is an optional helper within which you can undo the effect you applied.\n\nNote that onEndCb will not work for press to code boards, code blocks or world code.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n| effectName | `string` |  |\n| duration | `number \\| null` |  |\n| customEffectInfo | ` { icon?: IngameIconName \\| ItemName; onEndCb?: () => void; displayName?: string \\| TranslatedText } & Partial<InbuiltEffectInfo> ` |  |\n\n\n\n\n\n \n\n## applyHealthChange\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n| changeAmount | `number` | Must be an integer. A positive amount will increase the entity's health. A negative amount will decrease the entity's shield first, then their health. |\n| whoDidDamage | ` LifeformId \\| { lifeformId: LifeformId; withItem: string } ` | Optional - If damage done by another player |\n| broadcastLifeformHurt | `boolean` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## applyImpulse\nApply an impulse to an entity\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n| xImpulse | `number` |  |\n| yImpulse | `number` |  |\n| zImpulse | `number` |  |\n\n\n\n\n\n \n\n## applyMeleeHit\nMake it as if hittingEId hit hitEId\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| hittingEId | `LifeformId` |  |\n| hitEId | `LifeformId` |  |\n| dirFacing | `number[]` |  |\n| bodyPartHit | `LifeformBodyPart \\| null` |  |\n| overrides | ` { damage?: number \\| null heldItemName?: string \\| null horizontalKbMultiplier?: number verticalKbMultiplier?: number } ` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\nwhether the attack damaged the lifeform\n\n \n\n## attemptApplyDamage\nApply damage to a lifeform.\n\neId is the player initiating the damage, hitEId is the lifeform being hit.\n\n\n\nIt is recommended to self-inflict damage when the game code wants to apply damage to a lifeform.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| { eId, hitEId, attemptedDmgAmt, withItem, bodyPartHit = undefined, attackDir = undefined, showCritParticles = false, reduceVerticalKbVelocity = true, horizontalKbMultiplier = 1, verticalKbMultiplier = 1, broadcastEntityHurt = true, attackCooldownSettings = null, hittingSoundOverride = null, ignoreOtherEntitySettingCanAttack = false, isTrueDamage = false, damagerDbId = null, damageCause = null, } | `PlayerAttemptDamageOtherPlayerOpts` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\nwhether the attack damaged the lifeform\n\n \n\n## attemptCreateAudioEntity\nCreate an invisible audio entity at a world position that loops a sound to\n\nnearby players (e.g. a waterfall or fireplace).\n\n\n\nAudio entities count against the same budget as physics-less mesh entities; returns null\n\nif that budget is exhausted.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| soundName | `string` | The sound to loop. |\n| volume | `number` |  |\n| options | ` { refDistance?: number maxHearDist?: number rate?: number } ` | : number, maxHearDist: number, rate: number} refDistance: higher means the sound decreases less in volume with distance. Defaults to 3. Hitting is 4. Guns are 10 maxHearDist: sound is not played if player is further than this. Defaults to 30 rate: The speed of playback. Also affects pitch. 0.5-4. Lower playback = lower pitch. Good for varying the sound. E.g. item pickup sound has a random rate between 1 and 1.5. |\n\n\n\n### Returns:\n`EntityId | null`\n\n \n\nthe audio entity ID, or null if the entity budget is exhausted\n\n \n\n## attemptCreateMeshEntity\nTry to create a mesh entity. This creates an entity whose mesh position is synced with clients.\n\nSet entity position using setPosition\n\nThere is a limit to the number of mesh entities that can be created: 400 without physics (audio entities count too), 100 with physics (throwables count too).\n\nSeparately, each player sees only the nearest 100 mesh entities of one kind (the mesh type, or the block name for a BloxdBlock); farther ones are hidden.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| type | `MeshType` |  |\n| opts | `MeshEntityOpts[MeshType]` |  |\n| name | `string` | The default name for the nametag |\n| physicsOptions | `MeshEntityPhysicsOpts` | Physics Options. With doPhysics, the physics body is at most 25 blocks across, however big the mesh; the entity collision box is the body grown by widthExpandAmt and heightExpandAmt. |\n| initiatorId | `EntityId` | The entity that initiated the creation of the mesh entity. |\n\n\n\n### Returns:\n`EntityId | null`\n\n \n\nnull if the entity creation failed, otherwise the entity ID.\n\n \n\n## attemptCreateThrowable\nTry to create a throwable entity.\n\nSimilar to creating a mesh entity and uses the same rate limiting.\n\nHowever, this uses the predefined throwables system and physics used by throwable items with the game\n\nEach throwable item has its own behaviour already, including default velocity, damage and gravity multipliers.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| throwerEId | `EntityId` |  |\n| itemName | `ThrowableItem` | Must be an Item that is usually throwable in-engine |\n| position | `[number, number, number]` | Starting position |\n| direction | `[number, number, number]` |  |\n| velocityMult | `number` | Multiplier for the default velocity of the throwable item |\n| damageMult | `number` | Multiplier for the default damage of the throwable item |\n| gravityMult | `number` | Multiplier for the default gravity of the throwable item |\n| attributes | `ItemAttributes` | item attributes (currently used only for the \"Boomerag\" item) |\n\n\n\n### Returns:\n`string`\n\n \n\nnull if throwable creation failed, otherwise the entity ID.\n\n \n\n## attemptSpawnMob\nTry to spawn a mob into the world at a given position. Returns null on failure.\n\nWARNING: Either the \"onPlayerAttemptSpawnMob\" or the \"onWorldAttemptSpawnMob\" game callback will be called\n\ndepending on whether \"spawnerId\" is provided. Calling this function inside those callbacks risks infinite recursion.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobType | `TMobType` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| opts | `MobSpawnOpts<TMobType>` | Includes: - mobHerdId The ID of this mob's herd. (A mob herd represents a collection of mobs that move together.) - spawnerId The ID of the player who tried to spawn this mob. - mobDbId A persistent ID for the mob. This can be useful when loading mob data from the database. If the DB ID is already taken, null will be returned. - name If set, gives the mob a name that will be displayed as a nametag above their head. - playSoundOnSpawn - variation - physicsOpts { width: number; height: number; collidesEntities: boolean }. The body is at most 25 blocks wide and 90 tall. |\n\n\n\n### Returns:\n`MobId | null`\n\n \n\nnull if the mob could not be spawned.\nThis can happen when there are too many mobs in the world for the current number\nof players in the lobby, or if the area is protected e.g. by spawn area protection.\n\n \n\n## attemptSpawnVehicle\nTry to spawn a rideable vehicle, which players can mount with an alt action.\n\nA player breaking it removes it without giving them an item: only a vehicle placed from an item gives that item back.\n\nThere is a limit to the number of mesh entities with physics that can be created.\n\nWARNING: Either the \"onPlayerAttemptSpawnVehicle\" or the \"onWorldAttemptSpawnVehicle\" game callback will be called\n\ndepending on whether \"spawnerId\" is provided. Calling this function inside those callbacks risks infinite recursion.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| vehicleType | `MeshEntityVehicleType` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| opts | `VehicleSpawnOpts` | Includes: - spawnerId The ID of the player who spawned the vehicle (a player's id only, not a mob's). The vehicle faces away from them. |\n\n\n\n### Returns:\n`EntityId | null`\n\n \n\nnull if the vehicle could not be spawned, otherwise the entity ID of the vehicle.\n\n \n\n## attemptWorldChangeBlock\nInitiate a block change \"by the world\".\n\nCalls onWorldAttemptChangeBlock, then onWorldChangeBlock if allowed.\n\ninitiatorDbId is null if the change was initiated by the game code.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| initiatorDbId | `PlayerDbId \\| null` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| blockName | `BlockName` |  |\n| extraInfo | `WorldBlockChangedInfo \\| null` |  |\n\n\n\n### Returns:\n`\"preventChange\" | \"preventDrop\" | void`\n\n \n\n\"preventChange\" if the change was prevented, \"preventDrop\" if the change was allowed but without dropping any items, and undefined if the change was allowed with an item drop\n\n \n\n## blockCoordToChunkId\nGet the unique id of the chunk containing pos in the current map\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| pos | `number[]` |  |\n\n\n\n### Returns:\n`string`\n\n \n\n\n\n \n\n## blockIdToBlockName\nGoes from block id to block name. The reverse of blockNameToBlockId\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| blockId | `BlockId` |  |\n\n\n\n### Returns:\n`BlockName`\n\n \n\n\n\n \n\n## blockNameToBlockId\nGet the numeric id of a block used in the ndarrays returned from getChunk\n\nI.e. chunk.blockData.set(x, y, z, api.blockNameToBlockId(\"Dirt\"))\n\nor chunk.blockData.get(x, y, z) === api.blockNameToBlockId(\"Dirt\")\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| blockName | `BlockName` |  |\n| allowInvalidBlock | `boolean` | Don't throw an error if the block name is invalid. Defaults false. If true and name is invalid, returns null. |\n\n\n\n### Returns:\n`number | null`\n\n \n\n\n\n \n\n## broadcastMessage\nSend a message to everyone\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| message | `string \\| CustomTextStyling` | The text contained within the message. Can use `Custom Text Styling`. |\n| style | ` { fontWeight?: number \\| string; color?: string; colour?: string } ` | An optional style argument. Can contain values for fontWeight and color of the message. style is ignored if message uses custom text styling (i.e. is not a string). |\n\n\n\n\n\n \n\n## broadcastSound\nSee documentation for api.playSound\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| soundName | `string` |  |\n| volume | `number` |  |\n| rate | `number` |  |\n| posSettings | ` { playerIdOrPos: EntityId \\| number[] maxHearDist?: number refDistance?: number } ` |  |\n| exceptPlayerId | `PlayerId \\| null` |  |\n\n\n\n\n\n \n\n## calcExplosionForce\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n| explosionType | `ExplosionType` |  |\n| knockbackFactor | `number` |  |\n| explosionRadius | `number` |  |\n| explosionPos | `number[]` |  |\n| ignoreProjectiles | `boolean` |  |\n\n\n\n### Returns:\n` { force: [number, number, number]; forceFrac: number; } `\n\n \n\n\n\n \n\n## canOpenStandardChest\nChecks if a player is able to open a chest at a given location,\n\nas per the rules laid out by the \"onPlayerAttemptOpenChest\" game callback.\n\nReturns true if the player can open the chest, false if they cannot, and void if the chest does not exist.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| chestX | `number` |  |\n| chestY | `number` |  |\n| chestZ | `number` |  |\n\n\n\n### Returns:\n`boolean | null`\n\n \n\n\n\n \n\n## changePlayerIntoSkin\nChange a part of a player's skin.\n\nUGC code is restricted to cosmetics from packs with ugcSelectable; internal code can use any cosmetics.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | Player to change |\n| cosmeticType | `CosmeticType` | Type of cosmetic |\n| cosmeticName | `CosmeticName` | Chosen cosmetic, will be made lowercase automatically |\n\n\n\n\n\n \n\n## checkValid\nCheck your game (and, optionally, a entity) is still valid and executing.\n\nUseful if you're using async functions and await within your game.\n\nIf you use await/async or promises and do not check this, your game could have closed and then the rest of your\n\nasync code executes.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId \\| null` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## chunkIdToBotLeftCoord\nGet the co-ordinates of the block in the chunk with the lowest x, y, and z co-ordinates\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chunkId | `string` |  |\n\n\n\n### Returns:\n`[number, number, number]`\n\n \n\n\n\n \n\n## clearDirectionArrow\nClear a directional arrow from the player's screen.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player to clear the arrow for |\n| id | `string \\| null` | The arrow identifier to clear. If null, clears all arrows for this player. |\n\n\n\n\n\n \n\n## clearInventory\nClear the players inventory\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## clearKillstreak\nClears the player's current killstreak\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## closeChestForPlayer\nClose a chest for a player.\n\nIf the player does not have a chest open, do nothing.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## configureShopCategory\nSet properties of a shop category.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| categoryKey | `ShopCategoryKey` | The key of the category to configure |\n| config | `ShopCategoryConfig` | Category configuration properties |\n\n\n\n\n\n \n\n## configureShopCategoryForPlayer\nConfigure a shop category for a specific player.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player to configure the category for |\n| categoryKey | `ShopCategoryKey` | The key of the category to configure |\n| config | `ShopCategoryConfig` | Category configuration properties |\n\n\n\n\n\n \n\n## copyChunk\nCopies chunk from one position to another.\n\nA good use case for this is storing 'template' chunks that can be continuously copied to a new position.\n\nIn order to reset an area to the template, e.g. resetting a session-based game.\n\n\n\nNOTE: Does nothing if the source chunk is not loaded.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| fromPos | `number[]` | A block coordinate within the chunk to copy from. |\n| toPos | `number[]` | A block coordinate within the chunk to copy to. |\n\n\n\n\n\n \n\n## createEnchantmentAttributesForItem\nCreate enchantment attributes for an item at a given enchantment level. Same behaviour as if that level of enchant was selected for the item in an enchanting table.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| itemName | `ItemName` |  |\n| enchantmentLevel | `number` |  |\n\n\n\n### Returns:\n`EnchantmentAttributes`\n\n \n\n\n\n \n\n## createItemDrop\nCreate a dropped item.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| itemName | `ItemName` | Name of the item. Any item name, including blocks and 'Air' |\n| amount | `number \\| null` | The amount of the item in the drop. Defaults to 1 when omitted. Use 0 for a collect-only trigger that does not add to inventory (fires onPlayerPickedUpItem with itemAmount 0). |\n| mergeItems | `boolean` | Whether to merge the item into a nearby item of same type, if one exists. Defaults to false. |\n| attributes | `ItemAttributes` | Attributes of the item being dropped |\n| timeTillDespawn | `number` | Time till the item automatically despawns in milliseconds. Defaults to 5 mins, max of 1 hour. |\n| dropperId | `LifeformId \\| null` | Who dropped the item. |\n| options | `ItemDropOptions` | Additional options, such as doPhysics and size. With doPhysics, the physics body is at most 25 blocks across. |\n\n\n\n### Returns:\n`EntityId | null`\n\n \n\nthe id you can pass to setCantPickUpItem, or null if the item drop limit was reached\n\n \n\n## createMobHerd\nCreate a mob herd. A mob herd represents a collection of mobs that move together.\n\n### Returns:\n`MobHerdId`\n\n \n\n\n\n \n\n## createShopItem\nCreate a new shop item under the given category.\n\nWill create a new category if it does not exist.\n\nIf the shop item already exists then it will be replaced.\n\nIf any per-player overrides exist under the same categoryKey and itemKey then they will be deleted.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| categoryKey | `ShopCategoryKey` | The key of the category to create the item in |\n| itemKey | `ShopItemKey` | The unique key for the item |\n| item | `ShopItem` | The shop item to create (will be mutated) |\n\n\n\n\n\n \n\n## createShopItemForPlayer\nCreate a new shop item for a specific player.\n\nWill create a new category if it does not exist.\n\nWill replace any overrides this player already has for the same item.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player to create the item for |\n| categoryKey | `ShopCategoryKey` | The key of the category to create the item in |\n| itemKey | `ShopItemKey` | The unique key for the item |\n| item | `ShopItem` | The shop item to create (will be mutated) |\n\n\n\n\n\n \n\n## deleteAllItems\nDeletes all items dropped in the world\n\n\n\n \n\n## deleteAllLobbyDbValues\nDeletes all database values that are saved per lobby.\n\n\n\n \n\n## deleteAllPlayerDbValues\nDeletes all database values that are saved per player, including persisted currencies.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## deleteAudioEntity\nDelete an audio entity by its entity ID (returned by attemptCreateAudioEntity).\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n\n\n\n\n\n \n\n## deleteCurrency\nDelete a currency from a player. This will make the currency unknown to the player.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| currencyId | `string` |  |\n\n\n\n\n\n \n\n## deleteEntity\nDelete any non-player entity (mesh entity, mob, audio entity, item drop, throwable, etc.) and dispose of their state.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\nwhether the entity's replicated state existed and was deleted\n\n \n\n## deleteItemDrop\nDelete an item drop by item drop entity ID\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| itemId | `EntityId` |  |\n\n\n\n\n\n \n\n## deleteLobbyDbValue\nDeletes a database value that is saved per lobby.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| key | `string` |  |\n\n\n\n\n\n \n\n## deleteMeshEntity\nDelete a mesh entity\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\nwhether the api successfully deleted the meshEntity\n\n \n\n## deletePlayerDbValue\nDeletes a database value that is saved per player.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| key | `string` |  |\n\n\n\n\n\n \n\n## deleteQTE\nDelete a quicktime event from the screen\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| id | `QTERequestId` | Returned from the addQTE request you want to cancel |\n\n\n\n\n\n \n\n## deleteShopItem\nDelete an existing shop item.\n\nThrows an error if the item does not exist.\n\nWill also delete all per-player overrides for the shop item.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| categoryKey | `ShopCategoryKey` | The key of the category containing the item |\n| itemKey | `ShopItemKey` | The unique key for the item |\n\n\n\n\n\n \n\n## deleteThrowable\nDelete a throwable entity before it automatically removes itself.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\ntrue if the entity was deleted, false if it was not a throwable entity\n\n \n\n## deleteUiRequest\nDelete a request for a player.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| id | `UiRequestId` | Returned from the addUiRequest call you want to cancel |\n\n\n\n\n\n \n\n## despawnMob\nDispose of a mob's state and remove them from the world without triggering \"on death\" flows.\n\nAlways succeeds.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` |  |\n\n\n\n\n\n \n\n## despawnVehicle\nDispose of a vehicle's state and remove them from the world.\n\nAlways succeeds.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| vehicleId | `EntityId` |  |\n\n\n\n\n\n \n\n## editItemCraftingRecipes\nEdit the crafting recipes for a player.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `ItemName` |  |\n| recipesForItem | `RecipesForItem` |  |\n\n\n\n\n\n \n\n## exitPlayerVehicle\nTake a player off whatever they are riding, dropping them where it is. Does nothing if they are\n\nnot riding anything.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## findItem\nFinds the index of a particular item in a player's inventory.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `ItemName` |  |\n\n\n\n### Returns:\n`number | null`\n\n \n\n\n\n \n\n## findStandardChestItem\nFind the index of a particular item in a standard chest\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chestPos | `number[]` |  |\n| itemName | `ItemName` |  |\n\n\n\n### Returns:\n`number | null`\n\n \n\n\n\n \n\n## forceRespawn\nForce respawn a player, stopping their motion\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| respawnPos | `number[]` |  |\n\n\n\n\n\n \n\n## getAuraInfo\nGet the aura info for a player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n` { level: number; totalAura: number; auraPerLevel: number } `\n\n \n\n\n\n \n\n## getBlock\nGet the name of a block.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number \\| number[]` | could be an array [x, y, z]. If so, the other params shouldn't be passed. |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n### Returns:\n`BlockName`\n\n \n\n\n\n \n\n## getBlockCoordinatesPlayerStandingOn\nGet the co-ordinates of the blocks the entity is standing on as a list. For example, if the centre of the entity is at 0,0,0\n\nthis function will return [[0, -1, 0], [-1, -1, 0], [0, -1, -1], [-1, -1, -1]]\n\nIf the entity is just standing on one block, the function would return e.g. [[0, 0, 0]]\n\nIf the entity is midair or has no physics body, returns an empty list [].\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `EntityId` |  |\n\n\n\n### Returns:\n`number[][]`\n\n \n\n\n\n \n\n## getBlockData\nGet stored data about a block in a performant manner. Data is cleared when block changes.\n\nE.g. chest\n\nWorks well with blocks marked tickable (e.g. wheat)\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n### Returns:\n`any`\n\n \n\n\n\n \n\n## getBlockId\nUsed to get the block id at a specific position.\n\nIntended only for use in hot code paths - default to getBlock for most use cases\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n### Returns:\n`BlockId`\n\n \n\n\n\n \n\n## getBlockSolidity\nReturns whether a block is solid or not.\n\nE.g. Grass block is solid, while water, ladder and water are not.\n\nWill be true if the block is unloaded.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number \\| number[]` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## getBlockTypesPlayerStandingOn\nGet the types of block the entity is standing on\n\nFor example, if an entity is standing on 4 dirt blocks, this will return [\"Dirt\", \"Dirt\", \"Dirt\", \"Dirt\"]\n\nReturns an empty list if the entity is midair or has no physics body.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `EntityId` |  |\n\n\n\n### Returns:\n`any[]`\n\n \n\n\n\n \n\n## getClientOption\nReturns the current value of a client option\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| option | `PassedOption` |  |\n\n\n\n### Returns:\n`ClientOptions[PassedOption]`\n\n \n\n\n\n \n\n## getCraftingRecipesForPlayer\nRead a player's current crafting recipe set, keyed by output item name. Includes any\n\nper-player overrides set via `editItemCraftingRecipes` / `removeItemCraftingRecipes`.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`Record<string, RecipesForItem>`\n\n \n\n\n\n \n\n## getCurrencyAmount\nGet the amount of a given currency a player has.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| currencyId | `string` |  |\n\n\n\n### Returns:\n`number | null`\n\n \n\nThe amount of the currency, or null if the currency is not defined.\n\n \n\n## getCurrentKillstreak\nGets the player's current killstreak\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getDefaultMobSetting\nReturns the current default value for a mob setting.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobType | `TMobType` |  |\n| setting | `TMobSetting` |  |\n\n\n\n### Returns:\n`MobSettings<TMobType>[TMobSetting]`\n\n \n\n\n\n \n\n## getEffectLevel\nGet the level of an effect on a lifeform, or 0 if they don't have it.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n| name | `string` |  |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getEffects\nGet all the effects currently applied to a lifeform.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n\n\n\n### Returns:\n`string[]`\n\n \n\n\n\n \n\n## getEmptyChunk\nUse this to get a chunk ndarray you can edit and set in resetChunk.\n\n\n\nOnly use chunk helpers if you REALLY need the performance (i.e. you are iterating over tens of thousands of blocks)\n\nReturnedObject.blockData is a 32x32x32 ndarray of air.\n\n(see https://www.npmjs.com/package/ndarray)\n\nEach block id is a 16-bit number\n\n### Returns:\n`GameChunk`\n\n \n\n\n\n \n\n## getEntitiesInRect\nGet the entities in the rect between [minX, minY, minZ] and [maxX, maxY, maxZ]\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| minCoords | `number[]` |  |\n| maxCoords | `number[]` |  |\n\n\n\n### Returns:\n`EntityId[]`\n\n \n\n\n\n \n\n## getEntityHeading\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getEntityName\nGet the in game name of an entity: a player's name, or \"\" for a mob nobody named. Use getEntityType for what kind of mob it is.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n\n\n\n### Returns:\n`string`\n\n \n\n\n\n \n\n## getEntityRotation\nGet the rotation for a server-auth entity.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n\n\n\n### Returns:\n`[number, number, number]`\n\n \n\n\n\n \n\n## getEntityType\nWhat kind of entity it is: \"Player\", or a mob's type like \"Draugr Zombie\" or \"Pig\"\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n\n\n\n### Returns:\n`EntityType`\n\n \n\n\n\n \n\n## getHealth\nGet the current health of an entity.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `PlayerId` |  |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getHeldItem\nGet the currently held item of a player\n\nReturns null if no item is being held, or for a mob, which has no inventory (a mob's held item is its \"heldItemName\" mob setting)\n\nIf an item is held, return an object of the format {name: itemName, amount: amountOfItem}\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`InvenItem | null`\n\n \n\n\n\n \n\n## getInitialItemMetadata\nGet the metadata about a block or item before stats have been modified by any client options\n\n(i.e. its entry in the initial metadata object)\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| itemName | `string` |  |\n\n\n\n### Returns:\n`Partial<BlockMetadataItem & NonBlockMetadataItem>`\n\n \n\n\n\n \n\n## getInventoryFreeSlotCount\nGet the amount of free slots in a player's inventory.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`number`\n\n \n\nnumber\n\n \n\n## getInventoryItemAmount\nThe amount of an itemName a player has.\n\nReturns 0 if the player has none, and a negative number if infinite.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `ItemName` |  |\n\n\n\n### Returns:\n`number`\n\n \n\nnumber\n\n \n\n## getItemAmount\nGet the amount of an item in an item entity\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| itemId | `EntityId` |  |\n\n\n\n### Returns:\n`number`\n\n \n\nnumber\n\n \n\n## getItemDropName\nGets the item name of a dropped item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| itemEId | `EntityId` | The ID of the dropped item from createItemDrop |\n\n\n\n### Returns:\n`ItemName | null`\n\n \n\n\n\n \n\n## getItemIDsOverlappingWithPlayer\nReturns all items overlapping with the given player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`EntityId[]`\n\n \n\nthe overlapping item entity IDs\n\n \n\n## getItemSlot\nGet the item at a specific index\n\nReturns null if there is no item at that index\n\nIf there is an item, return an object of the format { name: string; amount: number | null; attributes: ItemAttributes; }\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemSlotIndex | `number` |  |\n\n\n\n### Returns:\n`InvenItem | null`\n\n \n\n\n\n \n\n## getItemStat\nGet stat info about a block or item\n\nEither based on a client option for a player: (e.g. `DirtTtb`)\n\nor its entry in the initial metadata object if no client option is set.\n\n\n\nIf null is passed for lifeformId, this is simply its entry in blockMetadata etc.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId \\| null` |  |\n| itemName | `ItemName` |  |\n| stat | `K` |  |\n\n\n\n### Returns:\n`AnyMetadataItem[K]`\n\n \n\n\n\n \n\n## getLifeformScale\nGet the scale of a lifeform.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getLobbyDbValue\nGets a database value that is saved per lobby.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| key | `string` |  |\n\n\n\n### Returns:\n`string | number | null`\n\n \n\n\n\n \n\n## getLobbyName\nGet the name of the lobby this game is running in.\n\n### Returns:\n`string`\n\n \n\n\n\n \n\n## getLobbyType\nReturns if the current lobby the game is running in is special - e.g. a discord guild or dm, or simply a standard lobby\n\n### Returns:\n`LobbyType`\n\n \n\n\n\n \n\n## getMetaInfo\nSplits the block name by '|'. If no meta info, metaInfo is ''\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| blockName | `BlockName \\| null \\| undefined` |  |\n\n\n\n### Returns:\n`ItemMetaInfo`\n\n \n\n\n\n \n\n## getMobAiState\nGets the current AI state for the given mob.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` |  |\n\n\n\n### Returns:\n` { state: MobAiState; params: MobAiStateParams<MobAiState> } `\n\n \n\n\n\n \n\n## getMobDbId\nGets the persistent database ID for the given mob.\n\nThis can be useful for reasoning about mobs that have been loaded from the database, such as owned mobs.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` | The ID of the mob from spawnMob |\n\n\n\n### Returns:\n`MobDbId | null`\n\n \n\nThe persistent database ID for the mob, or null if the mob is not persistent\n\n \n\n## getMobIds\nGet the mob IDs of all mobs in the world.\n\n### Returns:\n`MobId[]`\n\n \n\n\n\n \n\n## getMobSetting\nGet the current value of a mob setting for a specific mob.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` |  |\n| setting | `TMobSetting` |  |\n| returnDefaultIfNotOverridden | `boolean` | If true, return the default setting if not overridden. |\n\n\n\n### Returns:\n`MobSettings<MobType>[TMobSetting]`\n\n \n\n\n\n \n\n## getMoonstoneChestItems\nGet all the items from a moonstone chest in order. Use this instead of repetitive calls to getMoonstoneChestItemSlot\n\n\n\nMoonstone chests are a type of chest where a player accesses the same contents no matter the location of the moonstone chest\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`(InvenItem | null)[]`\n\n \n\n\n\n \n\n## getMoonstoneChestItemSlot\nGet the item in a player's moonstone chest slot. Null if empty\n\n\n\nMoonstone chests are a type of chest where a player accesses the same contents no matter the location of the moonstone chest\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| idx | `number` |  |\n\n\n\n### Returns:\n`InvenItem | null`\n\n \n\n\n\n \n\n## getNumMobs\nGet the number of mobs in the world.\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getNumPlayers\nGet the number of players in the room\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getOtherEntitySetting\nGet the value of a player's other-entity setting for a specific entity.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| relevantPlayerId | `PlayerId` |  |\n| targetedEntityId | `EntityId` |  |\n| settingName | `Setting` |  |\n\n\n\n### Returns:\n`OtherEntitySettings[Setting]`\n\n \n\n\n\n \n\n## getPlayerCosmetic\nGet a single equipped cosmetic for a player.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| cosmeticType | `CosmeticType` | Type of cosmetic |\n\n\n\n### Returns:\n`CosmeticName`\n\n \n\n\n\n \n\n## getPlayerDbId\nGiven a player, get their permanent identifier that doesn't change when leaving and re-entering\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`PlayerDbId`\n\n \n\n\n\n \n\n## getPlayerDbValue\nGets a database value that is saved per player.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| key | `string` |  |\n\n\n\n### Returns:\n`string | number | null`\n\n \n\n\n\n \n\n## getPlayerFacingInfo\nGet the position of a player's camera and the direction (both in Euclidean and spherical coordinates) they are attempting to use an item.\n\nThe camPos has the same limitations described in getPlayerTargetInfo\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n` { camPos: [number, number, number]; dir: [number, number, number]; angleDir: AngleDir; moveHeading: number } `\n\n \n\n\n\n \n\n## getPlayerGamemode\nGet the gamemode of a player.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The ID of the player to get the gamemode of. |\n\n\n\n### Returns:\n`WorldGamemode`\n\n \n\nThe gamemode of the player.\n\n \n\n## getPlayerId\nGiven the name of a player, get their id\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerName | `string` |  |\n\n\n\n### Returns:\n`PlayerId | null`\n\n \n\n\n\n \n\n## getPlayerIdFromDbId\nReturns null if player not in lobby\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| dbId | `PlayerDbId` |  |\n\n\n\n### Returns:\n`PlayerId | null`\n\n \n\n\n\n \n\n## getPlayerIds\nGet all the player ids.\n\n### Returns:\n`PlayerId[]`\n\n \n\n\n\n \n\n## getPlayerPartyWhenJoined\nReturns the party that the player was in when they joined the game. The returned object contains the playerDbIds, as well\n\nas the playerIds if available, of the party leader and members.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n` { partyCode: string; playerDbIds: PlayerDbId[] } | null `\n\n \n\n\n\n \n\n## getPlayerPhysicsState\nGet physics state for player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`PlayerPhysicsState<PhysicsType>`\n\n \n\n\n\n \n\n## getPlayerTargetInfo\nGet the position of a player's target block and the block adjacent to it (e.g. where a block would be placed)\n\n\n\n\n\nNote: This position is a tick ahead of the client's block target info (noa.targetedBlock),\n\nsince the client updates the blocktarget before the entities tick (and since it uses the renderposition of the camera)\n\n\n\nThis normally doesn't matter but if you are client predicting something based on noa.targetedBlock\n\n(currently only applicable to in-engine code), you should not verify using this\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n` { position: [number, number, number]; normal: [number, number, number]; adjacent: [number, number, number] } `\n\n \n\n\n\n \n\n## getPosition\nGet position of a player / entity.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n\n\n\n### Returns:\n`[number, number, number]`\n\n \n\n\n\n \n\n## getQueuedStatus\nGet the status of a queued command.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| id | `QueuedCommandId` | The ID of the queued command to get the status of. |\n\n\n\n### Returns:\n`QueuedStatusString`\n\n \n\nNOT_IN_QUEUE, WAITING_TO_RUN, or CURRENTLY_RUNNING.\n\n \n\n## getSchematicDimensions\nGet a project schematic's stored dimensions as [x, y, z], including selection padding.\n\nUses the active project snapshot. Missing schematic paths throw an error.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| schematicPath | `string` | Project-relative path, including .bloxdschem. |\n\n\n\n### Returns:\n`[number, number, number]`\n\n \n\n\n\n \n\n## getSelectedInventorySlotI\nGet a player's currently selected inventory slot\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getShieldAmount\nGet the current shield of an entity.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## getStandardChestFreeSlotCount\nGet the amount of free slots in a standard chest\n\nReturns null for non-chests\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chestPos | `number[]` |  |\n\n\n\n### Returns:\n`number | null`\n\n \n\nnumber\n\n \n\n## getStandardChestItemAmount\nThe amount of an itemName a standard chest has.\n\nReturns 0 if the standard chest has none, and a negative number if infinite.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chestPos | `number[]` |  |\n| itemName | `ItemName` |  |\n\n\n\n### Returns:\n`number`\n\n \n\nnumber\n\n \n\n## getStandardChestItems\nGet all the items from a standard chest in order. Use this instead of repetitive calls to getStandardChestItemSlot\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chestPos | `number[]` |  |\n\n\n\n### Returns:\n`(InvenItem | null)[]`\n\n \n\n\n\n \n\n## getStandardChestItemSlot\nGet the item at a chest slot. Null if empty otherwise format {name: itemName, amount: amountOfItem}\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chestPos | `number[]` |  |\n| idx | `number` |  |\n\n\n\n### Returns:\n`InvenItem | null`\n\n \n\n\n\n \n\n## getUnitCoordinatesLifeformWithin\nGet the up to 12 unit co-ordinates the entity is located within\n\n(Samples the four horizontal corners at up to three vertical levels)\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `EntityId` |  |\n\n\n\n### Returns:\n`number[][]`\n\n \n\nList of x, y, z positions e.g. [[-1, 0, 0], [-1, 1, 0], [-1, 2, 0]]\n\n \n\n## getVariation\nGet the current sub-variation name.\n\nReturns `\"default\"` when there is no named sub-variation.\n\n### Returns:\n`string`\n\n \n\n\n\n \n\n## getVehicleSeats\nThe seat layout for a vehicle entity - at minimum one driver seat (index 0), optionally more\n\npassenger seats after it. Resolved from the spawned vehicle's def (`VehicleMeshEntityDef.seats`,\n\nfalling back to a single driver seat at the physics type/tier's own `riderOffset` default) or a\n\nrideable mob's override (`getMobVehicleSeats`, falling back to its `rideHeight`). Throws if\n\n`vehicleEId` is not a vehicle.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| vehicleEId | `EntityId` |  |\n\n\n\n### Returns:\n`VehicleSeat[]`\n\n \n\n\n\n \n\n## getVehicleSetting\nThe current value of a physics setting for a specific vehicle entity: the value set via\n\n`setVehicleSetting` if overridden, otherwise (when `returnDefaultIfNotOverridden`) the type/tier\n\ndefault from the vehicle's physics state. Mirrors `getMobSetting`.\n\n\n\nThe one default not read from the type/tier is a mob's `riderOffset`, which comes from its ride height.\n\n\n\nA vehicle whose definition gives it settings over its type/tier (e.g. the Monster Truck's driving icon, the\n\nAmphibious Buggy's handling on water) is spawned with them as overrides, so they read as overridden here.\n\n\n\nA per-block setting (e.g. `\"IceCanAutoStep\"`) is `undefined` when that block is unlisted, which means\n\nthe block does not change the setting rather than that the setting is off.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| vehicleEId | `EntityId` |  |\n| setting | `TSetting` |  |\n| returnDefaultIfNotOverridden | `boolean` |  |\n\n\n\n### Returns:\n`SettableVehicleSettingValue<TSetting>`\n\n \n\n\n\n \n\n## getVelocity\nGet the velocity of an entity\n\nWill return [0, 0, 0] if the entity doesn't have a physics body\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n\n\n\n### Returns:\n`[number, number, number]`\n\n \n\n\n\n \n\n## giveCurrencyAmount\nGive a player an amount of currency. Can be negative to remove money.\n\nThe currency must exist for the player first, or this throws: make it with setCurrency (with an icon), e.g. in onPlayerJoin.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| currencyId | `string` |  |\n| amount | `number` |  |\n\n\n\n\n\n \n\n## giveItem\nInventory stuff\n\nGive a player an item and a certain amount of that item.\n\nReturns the amount of item added to the users inventory.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `ItemName` |  |\n| itemAmount | `number \\| null` |  |\n| attributes | `ItemAttributes` | An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has. |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## giveStandardChestItem\nGive a standard chest an item and a certain amount of that item.\n\nReturns the amount of item added to the chest.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chestPos | `number[]` |  |\n| itemName | `ItemName` |  |\n| itemAmount | `number` |  |\n| playerId | `PlayerId` | The player who is interacting with the chest. |\n| attributes | `ItemAttributes` | An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has. |\n\n\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## hasActiveQTE\nCheck whether the player has any qteRequests\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## hasEffect\nCheck if a lifeform has an effect.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n| name | `string` |  |\n| atOrAboveLevel | `number` | Checks whether the effect is at or above the given level |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## hasItem\nWhether a player has an item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `ItemName` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\nbool\n\n \n\n## initiateMiddleScreenBar\nThis will initiate the MiddleScreenBar, starting at empty and filling up to full over the given duration.\n\nGood to represent cooldowns (eg gun reload) or charged items (eg crossbow)\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| duration | `number` | ms over which the MiddleScreenBar fills up |\n| chargeExpiresAutomatically | `boolean` | Defaults to true. If true, the bar will disappear upon reaching full. If false, the bar will remain at full until hidden with removeMiddleScreenBar |\n| horizontalBarRemOffset | `number` | Offset the bar left or right (in css unit - rem) |\n\n\n\n\n\n \n\n## inventoryIsFull\nWhether the player has space in their inventory to get new blocks\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## isAlive\nWhether a lifeform is alive or dead (or on the respawn screen, in a player's case).\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## isBlockInLoadedChunk\nCheck if the block at a specific position is in a loaded chunk.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## isInsideRect\nCheck if a position is within a cubic rectangle\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| coordsToCheck | `number[]` |  |\n| pos1 | `number[]` | position of one corner |\n| pos2 | `number[]` | position of opposite corner |\n| addOneToMax | `boolean` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## isMobile\nWhether the player is on a mobile device or a computer.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## isNearInterrupt\nReturns true if your code is about to be interrupted for exceeding its time budget.\n\nUse this to break up long-running code into smaller chunks.\n\n\n\n\n\n### Example:\n\n```js\n// Resume from where we stopped last time (or 0 on the first run)\nlet savedLoopCounter = 0\n\n// ...\n\nfor (let i = savedLoopCounter; i < 1000; i++) {\n\tif (api.isNearInterrupt()) {\n\t\t// Out of time - remember our progress and stop before getting killed\n\t\tsavedLoopCounter = i\n\t\tbreak\n\t}\n\n\tsomeExpensiveFunction()\n}\n```\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## isPlayerCrouching\nCheck whether a player is crouching\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## isPublicLobby\nInteger lobby names are public\n\n### Returns:\n`boolean`\n\n \n\nboolean\n\n \n\n## isUsingCustomGameTexturePack\nWhether the player joined with this custom game's texture pack applied. False if they skipped applying it\n\n(kicking them shows the prompt again when they rejoin).\n\nOnly published custom games prompt for their pack, so anywhere else this says so and returns true.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## kickPlayer\nKick a player from the lobby, showing them the reason.\n\n\n\nNOTE: In a world's own lobby, World Code can't kick the world's owner or co-owners: they stay and see why.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| reason | `string` | Shown to the kicked player |\n\n\n\n\n\n \n\n## killLifeform\nKill a lifeform, e.g. api.killLifeform(playerId).\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n| whoKilled | ` LifeformId \\| { lifeformId: LifeformId; withItem: string } ` | Optional: who killed them, as a lifeform id or { lifeformId, withItem }. Leave it out (not null) when nothing killed them |\n\n\n\n\n\n \n\n## matchmakePlayer\nTell a player to disconnect from the current lobby and join a new one.\n\n\n\nTo connect to a specific variation, format is `gamename_variation`.\n\nFor Custom Games, this will be `classic_playerSchematic|XXXXXXXXXX` or\n\n`classic_playerSchematic|XXXXXXXXXX|<varname>` for a named sub-variation.\n\n\n\nNOTE: Players won't disconnect immediately (they may play an ad before being redirected).\n\nIn a world's own lobby, the world's owner and co-owners are asked first and can choose to stay.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| game | `string` | Defaults to the current game. |\n| lobbyName | `string` | Defaults to \"Quick Play\" |\n\n\n\n\n\n \n\n## matchmakeToVariation\nMatchmake a player into a sub-variation of the current custom game.\n\nPass `\"default\"` for the default variation.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player to matchmake |\n| varname | `string` | Sub-variation name (`[A-Za-z0-9_-]`, 1-32 chars), or `\"default\"` |\n\n\n\n\n\n \n\n## now\nObtain Date.now() value saved at start of current game tick\n\n### Returns:\n`number`\n\n \n\n\n\n \n\n## openChestForPlayer\nOpen a chest for a player.\n\nIf there is no chest, or the player cannot open it, do nothing.\n\nWARNING: This may call \"onPlayerAttemptOpenChest\" to determine if the player has permission to open it. Using this function inside that callback risks infinite recursion.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n\n\n \n\n## openShop\nOpen the shop UI for a player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| toggle | `boolean` | Whether to close the shop if it's already open. Leave this off when opening from an interaction: holding the interact button re-fires the alt action every ~50-150ms, so a toggle would flicker the shop open and closed until release. |\n| forceCategoryKey | `ShopCategoryKey \\| null` | If set, will change the shop to this category |\n| onlyIfNonEmpty | `boolean` | If true, will only open the shop if the category (or shop, if no category is provided) is non-empty |\n\n\n\n\n\n \n\n## passifyHostility\nClears any aggro the mob has towards the given lifeform.\n\nIf the mob is currently chasing or running away from it, this also transitions the mob back to idle.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` |  |\n| targetLifeformId | `LifeformId` |  |\n\n\n\n\n\n \n\n## playClientPredictedSound\nSee documentation for api.playSound\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| soundName | `string` |  |\n| volume | `number` |  |\n| rate | `number` |  |\n| posSettings | ` { playerIdOrPos: EntityId \\| number[] maxHearDist?: number refDistance?: number } ` |  |\n| predictedBy | `EntityId` |  |\n\n\n\n\n\n \n\n## playerIsInGame\nWhether a player is currently in the game\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## playerIsLoggedIn\nWhether a player is signed in to a Bloxd account: false for guests, who are still in the game.\n\nTo check that a player is still in the game, use playerIsInGame.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## playParticleEffect\nPlay particle effect on all clients, or only on some clients if clientPredictedBy is specified\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| opts | `TempParticleSystemOpts \\| ParticlePresetOpts` |  |\n| clientPredictedBy | `EntityId \\| null` | Play only on clients where the entity clientPredictedBy is visible and not the viewing player |\n\n\n\n\n\n \n\n## playSound\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | hears the sound |\n| soundName | `string` | Can also be a prefix. If so, a random sound with that prefix will be played |\n| volume | `number` | 0-1. If it's too quiet and volume is 1, normalise your sound in audacity |\n| rate | `number` | The speed of playback. Also affects pitch. 0.5-4. Lower playback = lower pitch Good for varying the sound. E.g. item pickup sound has a random rate between 1 and 1.5. |\n| posSettings | ` { playerIdOrPos: EntityId \\| number[] maxHearDist?: number refDistance?: number } ` | : EntityId \\| number[], maxHearDist: number, refDistance: number} playerIdOrPos: The entity the sound originates from, or the position of the sound maxHearDist: sound is not played if player is further than this. Default 15 refDistance: higher means the sound decreases less in volume with distance. Default 3. Hitting is 4. Guns are 10 |\n\n\n\n\n\n \n\n## preventFallDamageNextGrounding\nPrevents the player from taking fall damage next time they land on the ground\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## progressBarUpdate\nUpdate the progress bar in the bottom right corner.\n\nCan be queued.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| toFraction | `number` | The fraction of the progress bar you want to be filled up. |\n| toDuration | `number` | The time it takes for the bar to reach the given toFraction in ms. If this is too low and you queue multiple updates, this toFraction could be skipped. Treat 200ms as a minimum. |\n\n\n\n\n\n \n\n## queueCrosshairText\nSchedule text to be displayed in the crosshair.\n\nThis text will be removed after the duration.\n\nStacking queued texts will schedule them to be displayed one after the other.\n\nNOTE: Overriding the crosshairText client option may cause queued texts to be displayed incorrectly.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The ID of the player to display the text to. |\n| text | `string \\| CustomTextStyling` | The text to display. |\n| duration | `number` | The duration of the text in milliseconds. |\n\n\n\n### Returns:\n`QueuedCommandId`\n\n \n\nThe ID of the queued command.\n\n \n\n## queueMiddleTextLower\nSchedule small text to be displayed in the middle of the screen (middleTextLower).\n\nThis text will be removed after the duration.\n\nStacking queued texts will schedule them to be displayed one after the other.\n\nNOTE: Overriding the middleTextLower client option may cause queued texts to be displayed incorrectly.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The ID of the player to display the text to. |\n| text | `string \\| CustomTextStyling` | The text to display. |\n| duration | `number` | The duration of the text in milliseconds. |\n\n\n\n### Returns:\n`QueuedCommandId`\n\n \n\nThe ID of the queued command.\n\n \n\n## queueMiddleTextUpper\nSchedule large text to be displayed in the middle of the screen (middleTextUpper).\n\nThis text will be removed after the duration.\n\nStacking queued texts will schedule them to be displayed one after the other.\n\nNOTE: Overriding the middleTextUpper client option may cause queued texts to be displayed incorrectly.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The ID of the player to display the text to. |\n| text | `string \\| CustomTextStyling` | The text to display. |\n| duration | `number` | The duration of the text in milliseconds. |\n\n\n\n### Returns:\n`QueuedCommandId`\n\n \n\nThe ID of the queued command.\n\n \n\n## raycastForBlock\nRaycast for a block in the world.\n\nGiven a position and a direction, find the first block that the \"ray\" hits.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| fromPos | `number[]` |  |\n| dirVec | `number[]` |  |\n\n\n\n### Returns:\n`BlockRaycastResult`\n\n \n\n\n\n \n\n## registerAnalyticsEvent\nRegister an event for analytics. Custom games only: anywhere else, World Code gets an error.\n\nSpecial value is eventType \"match\" and eventValue \"match_started\" to mark the start of a match when calculating average quantities\n\nEach player can send 20 events a minute. Each day a game can have 20 game categories, 20 event types in each and\n\n50 event values for each type; once it goes past one, events at that level are dropped until midnight UTC\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The player associated with the event |\n| eventType | `string` | The type of event e.g. \"shop\" or \"death\", at most 64 characters |\n| eventValue | `string \\| null` | The detail of the event e.g. the item bought or cause of death, at most 128 characters |\n| gameCategoryId | `string \\| null` | The game category id e.g. the map you're playing on or the variant of the game to filter by or compare, at most 128 characters |\n| gameStartTimeMs | `number` | The time the game or match started in milliseconds since 1970, within the last 30 days - use to get event times relative to the start of the game. Each event also records the player's lifetime playtime |\n| position | `[number, number, number] \\| null` | Where the event happened, e.g. where the player died or the block they broke, shown on Studio's heatmap. In the same frame of reference as the game's registerAnalyticsPlayerPosition positions for this category. Without one, no position is recorded |\n| numericValue | `number \\| null` | A number the event measures, e.g. the coins earned, the round's score or the seconds it took. |\n\n\n\n\n\n \n\n## registerAnalyticsPlayerPosition\nRecord where a player is for the analytics heatmap. Call it at a regular interval (e.g. once a second).\n\nCustom games only: anywhere else, World Code gets an error.\n\nEach player can send 120 positions a minute. Each day a game can send 100,000 different blocks (event positions\n\nincluded); once it goes past that, positions are dropped until midnight UTC\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `string` | The player whose position to record |\n| gameCategoryId | `string \\| null` | The game category id e.g. the map you're playing on or the variant of the game to filter by, at most 128 characters |\n| gameStartTimeMs | `number` | The time the game or match started in milliseconds since 1970, within the last 30 days - used to get a playback of positions |\n| position | `[number, number, number] \\| null` | The position of the player to record. Defaults to the player's global position. |\n\n\n\n\n\n \n\n## removeAppliedSkin\nRemove gamemode-applied skin from a player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## removeEffect\nRemove an effect from a lifeform.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n| name | `string` |  |\n\n\n\n\n\n \n\n## removeFollowingEntityFromPlayer\nRemove following entity from an entity. Does nothing for an entity that follows nothing, such as a dropped item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `EntityId` |  |\n| entityEId | `EntityId` |  |\n\n\n\n\n\n \n\n## removeFromQueue\nRemove a queued command from the queue.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| id | `QueuedCommandId` | The ID of the queued command to remove. |\n\n\n\n\n\n \n\n## removeItemCraftingRecipes\nRemoves crafting recipes\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `string \\| null` | Removes all crafting recipes for the given player if null, otherwise removes the crafting recipes for the given item. |\n\n\n\n\n\n \n\n## removeItemName\nRemove an amount of item from a player's inventory\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `ItemName` |  |\n| amount | `number` |  |\n\n\n\n\n\n \n\n## removeItemNameFromStandardChest\nRemove an amount of item from a standardChest inventory\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chestPos | `number[]` |  |\n| itemName | `ItemName` |  |\n| amount | `number` |  |\n| playerId | `PlayerId` | The player who is interacting with the chest. |\n\n\n\n\n\n \n\n## removeMiddleScreenBar\nIf there is any current middle screen bar running, this will hide it\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## resetCanChangeBlock\nRemove any previous can/cant change block settings for a player at a specific co-ordinate\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n\n\n \n\n## resetCanChangeBlockRect\nRemove any previous can/cant change block rect settings for a player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| pos1 | `number[]` |  |\n| pos2 | `number[]` |  |\n\n\n\n\n\n \n\n## resetCanChangeBlockType\nRemove any previous can/cant change block type settings for a player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| blockName | `BlockName` |  |\n\n\n\n\n\n \n\n## resetCanPickUpItem\nReset a player's ability to pick up an item. itemId returned by createItemDrop.\n\nLifts one bar set by setCantPickUpItem: the player can pick the item up again only once every bar has been reset.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemId | `EntityId` |  |\n\n\n\n\n\n \n\n## resetItemCraftingRecipes\nReset the crafting recipes for a given back to its original bloxd state\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `string \\| null` | Resets all crafting recipes for the given player if null, otherwise resets the crafting recipes for the given item. |\n\n\n\n\n\n \n\n## resetShopItemForPlayer\nDelete a specific player's overrides for a shop item.\n\nLike other methods, it doesn't matter whether the overrides were created\n\nusing createShopItemForPlayer or by using updateShopItemForPlayer instead.\n\nThis method does nothing if the overrides don't exist or are defined internally by the engine.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player to reset the item for |\n| categoryKey | `ShopCategoryKey` | The key of the category containing the item |\n| itemKey | `ShopItemKey` | The unique key for the item |\n\n\n\n\n\n \n\n## scalePlayerMeshNodes\nSet an entity's meshScaling setting by 3d vector. Model node scaling is applied to lifeforms;\n\nfor mesh entities, this setting affects nametag placement and interaction reach, not the model's nodes.\n\nState from prior calls to this api is lost so if you want to have multiple nodes scaled, pass in all the scales at once.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `EntityId` |  |\n| nodeScales | `EntityMeshScalingMap` |  |\n\n\n\n\n\n \n\n## sendFlyingMiddleMessage\nSend a flying middle message to a specific player. \"+N XP\" messages that arrive faster than they show are added up into one (\"+3 XP\" twice shows \"+6 XP\"), and at most 6 of them fly at once.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | Id of the player |\n| message | `string \\| CustomTextStyling` | The text contained within the message. Can be either a string or use `Custom Text Styling`. |\n| distanceFromAction | `number` | The distance from the action that has caused this message to be displayed, this value will be used to determine how the message flies across the screen. |\n| lifetimeMs | `number` | How long the message will be visible in milliseconds. Defaults to 1000ms. |\n\n\n\n\n\n \n\n## sendHitmarker\nShow a hitmarker on the player's screen (the X-shaped crosshair flash indicating a successful hit).\n\nUseful for custom weapons or things that need visual hit feedback.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player to show the hitmarker to |\n| isCrit | `boolean` | If true, shows an enhanced critical-hit hitmarker with a longer, more dramatic animation |\n| directionVector | `number[] \\| null` | Optional [x, y, z] direction vector. When provided, the hitmarker appears at the projected screen position of that direction rather than at the centre of the screen. Same flow as mobile melee attacks where the tap point differs from screen centre. |\n\n\n\n\n\n \n\n## sendMessage\nSend a message to a specific player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | Id of the player |\n| message | `string \\| CustomTextStyling` | The text contained within the message. Can use `Custom Text Styling`. |\n| style | ` { fontWeight?: number \\| string; color?: string } ` | An optional style argument. Can contain values for fontWeight and color of the message. style is ignored if message uses custom text styling (i.e. is not a string). |\n\n\n\n\n\n \n\n## sendOverShopInfo\nShow a message over the shop in the same place that a shop item's onBoughtMessage is shown.\n\nDisplays for a couple seconds before disappearing\n\nUse case is to show a dynamic message when player buys an item\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| info | `string \\| CustomTextStyling` |  |\n\n\n\n\n\n \n\n## sendTopRightHelper\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| icon | `string` | Can be any icon from font-awesome. |\n| text | `string` | The text to send. |\n| opts | ` { duration?: number width?: number height?: number color?: string iconSizeMult?: number textAndIconColor?: string fontSize?: string } ` | Can include keys duration, width, height, color, iconSizeMult.  Default opts: { duration: 8, // seconds width: 400px, height: 100px, color: 'rgb(102, 102, 102)', // must be rgb in this format (hex not supported), iconSizeMult: 5, textAndIconColor: \"white\", // can be any colour supported by css (e.g. hex, rgb), fontSize: '17px', } |\n\n\n\n\n\n \n\n## setAuraLevel\nSet the aura level for a player - shortcut for setTotalAura(level * auraPerLevel)\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| level | `number` |  |\n\n\n\n\n\n \n\n## setBlock\nSet a block. Valid names are any block name, including 'Air'\n\n\n\nThis function is optimised for setting broad swathes of blocks. For example, if you have a 50x50x50 area you need to turn to air, it will run performantly if you call this in double nested loops.\n\n\n\nIF you're only changing a few blocks, you want this to be super snappy for players, AND you're calling this outside of your _tick function, you can use api.setOptimisations(false).\n\n\n\nIf you want the optimisations for large quantities of blocks later on, then call api.setOptimisations(true) when you're done.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number \\| number[]` | Can be an array |\n| y | `number \\| BlockName` | Should be blockname if first param is array |\n| z | `number` |  |\n| blockName | `BlockName` |  |\n\n\n\n\n\n \n\n## setBlockData\nStore data about a block in a performant manner. Data is cleared when block changes.\n\nE.g. chest: `persisted.chestStr` is a JSON array of nulls and items, each with a string `name`; anything else in it is stored as a load reads it\n\nWorks well with blocks marked tickable (e.g. wheat)\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n| data | `object` |  |\n\n\n\n\n\n \n\n## setBlockRect\nHelper function that sets all blocks in a rectangle to a specific block.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| pos1 | `number[]` | array [x, y, z] |\n| pos2 | `number[]` | array [x, y, z] |\n| blockName | `BlockName` |  |\n\n\n\n\n\n \n\n## setBlockWalls\nCreate walls by providing two opposite corners of the cuboid\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| pos1 | `number[]` | array [x, y, z] |\n| pos2 | `number[]` | array [x, y, z] |\n| blockName | `BlockName` |  |\n| hasFloor | `boolean` |  |\n| hasCeiling | `boolean` |  |\n\n\n\n\n\n \n\n## setCallbackValueFallback\nSet a default value to be returned by your callback code if it throws an error.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| cbName | `UserCallbacks` | The name of the callback to set the default value for. |\n| value | `any` | The default value to return. |\n\n\n\n\n\n \n\n## setCameraDirection\nSet the direction the player is looking.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| direction | `number[]` | a vector of the direction to look, format [x, y, z] |\n\n\n\n\n\n \n\n## setCameraZoom\nSet camera zoom for a player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| zoom | `number` |  |\n\n\n\n\n\n \n\n## setCanChangeBlock\nLet a player change a block at a specific co-ordinate. Useful when client option canChange is false.\n\nOverrides blockRect and blockType settings, so also useful when you have disallowed changing of a block type with setCantChangeBlockType.\n\nUsing this on 1000s of blocks will cause lag - if that is needed, find a way to use setCanChangeBlockType.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n\n\n \n\n## setCanChangeBlockRect\nMake it so a player can Change blocks within two points. Coordinates are inclusive. E.g. if [0, 0, 0] is pos1\n\nand [1, 1, 1] is pos2 then the 8 blocks contained within low and high will be able to be broken.\n\nOverrides setCantChangeBlockType\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| pos1 | `number[]` | Arg as [x, y, z] |\n| pos2 | `number[]` | Arg as [x, y, z] |\n\n\n\n\n\n \n\n## setCanChangeBlockType\nLets a player Change a block type. Valid names are any block name, including 'Air'\n\nLess priority than cant change block pos/can change block rect\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| blockName | `BlockName` |  |\n\n\n\n\n\n \n\n## setCantChangeBlock\nPrevents a player from changing a block at a specific co-ordinate. Useful when client option canChange is true.\n\nOverrides blockRect and blockType settings, so also useful when you have allowed changing of a block type with setCantChangeBlockType.\n\nUsing this on 1000s of blocks will cause lag - if that is needed, find a way to use setCantChangeBlockType.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n\n\n \n\n## setCantChangeBlockRect\nMake it so a player cant Change blocks within two points. Coordinates are inclusive. E.g. if [0, 0, 0] is pos1\n\nand [1, 1, 1] is pos2 then the 8 blocks contained within pos1 and pos2 won't be able to be broken.\n\nOverrides setCanChangeBlockType\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| pos1 | `number[]` | Arg as [x, y, z] |\n| pos2 | `number[]` | Arg as [x, y, z] |\n\n\n\n\n\n \n\n## setCantChangeBlockType\nStops a player from changing a block type. Valid names are any block name, including 'Air'\n\nLess priority than can change block pos/can change block rect\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| blockName | `BlockName` |  |\n\n\n\n\n\n \n\n## setCantPickUpItem\nPrevent a player from picking up an item. itemId returned by createItemDrop.\n\nEach call adds one bar: the player can pick the item up again only once every bar has been reset with resetCanPickUpItem.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemId | `EntityId` |  |\n\n\n\n\n\n \n\n## setChunkAsSchematic\nReplace a world chunk with a chunk from a project schematic, including air and block data.\n\nBoth positions are block coordinates selecting their containing 32-block chunk.\n\nAdd schematics in the Code Editor. Missing paths or source chunks throw an error.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| schematicPath | `string` | Project-relative path, including .bloxdschem. |\n| srcCoords | `[number, number, number]` | Block coordinates in the schematic's chunk grid (including selection padding). |\n| destCoords | `[number, number, number]` | Block coordinates in the world. Existing blocks are replaced without break drops. |\n\n\n\n\n\n \n\n## setClientOption\nModify a client option at runtime and send to the client if it changed\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| option | `PassedOption` | The name of the option |\n| value | `ClientOptions[PassedOption]` | The new value of the option |\n\n\n\n\n\n \n\n## setClientOptions\nModify client options at runtime\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| optionsObj | `Partial<ClientOptions>` | An object which contains key value pairs of new settings. E.g {canChange: true, speedMultiplier: false} |\n\n\n\n\n\n \n\n## setClientOptionToDefault\nSets a client option to its default value. This will be the value stored in your game's defaultClientOptions, otherwise Bloxd's default.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| option | `ClientOption` |  |\n\n\n\n\n\n \n\n## setCurrency\nDynamically define a currency for a player and show it on the HUD.\n\nAmounts will persist between sessions if `persistent` is set to true.\n\nPersistent currencies count towards db length limits.\n\n\n\nExample usage:\n\n```js\napi.setCurrency(myId, \"myCurrency\", { amount: 100, icon: \"coins\", iconColour: \"blue\", persistent: true })\n```\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| currencyId | `string` |  |\n| info | `UgcCurrencyInfo` | { amount, icon } are required (icon is an icon name such as \"coins\"); iconColour, persistent, hidden and subtext are optional |\n\n\n\n\n\n \n\n## setCurrencyAmount\nSet the amount of a currency a player has. For persistent currencies, amount/subtext count towards db length limits.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| currencyId | `string` |  |\n| amount | `number` |  |\n| subtext | `string \\| CustomTextStyling` |  |\n\n\n\n\n\n \n\n## setDefaultMobSetting\nSet the default value for a mob setting.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobType | `TMobType` |  |\n| setting | `TMobSetting` |  |\n| value | `MobSettings<TMobType>[TMobSetting]` |  |\n\n\n\n\n\n \n\n## setDirectionArrow\nShow a directional arrow indicator on the player's screen pointing toward a world position.\n\nWhen the position is off-screen the indicator is a rotating chevron at the screen edge.\n\nWhen the position is on-screen it becomes a small marker dot.\n\n\n\nThe arrow persists until explicitly cleared via `clearDirectionArrow`.\n\nCalling again with the same `id` updates the existing arrow in-place.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player to show the arrow to |\n| id | `string` | Unique identifier for this arrow (allows multiple concurrent arrows) |\n| position | `number[]` | [x, y, z] world position the arrow should point toward |\n| text | `string \\| CustomTextStyling \\| null` | Optional label rendered below the indicator. Supports CustomTextStyling for rich text with icons/colours. |\n| showDistance | `boolean` | If true, displays the distance (in blocks) from the player to the arrow position. |\n| style | `TextStyle \\| null` | Optional style object (same format as CustomTextStyling's StyledText `style`). Controls chevron/marker colour, label typography, and opacity. |\n\n\n\n\n\n \n\n## setEntityHeading\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n| newHeading | `number` |  |\n\n\n\n\n\n \n\n## setEntityRotation\nSet the rotation for a server-auth entity.\n\nA mob or player-shaped entity turns its head first; set the lockHeadToBody entity setting to turn its whole body.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n| xRotation | `number` |  |\n| yRotation | `number` |  |\n| zRotation | `number` |  |\n\n\n\n\n\n \n\n## setEveryoneSettingForPlayer\nSet a player's other-entity setting for every player, mob and Person mesh in the game.\n\nincludeNewJoiners=true means that the player will have the setting applied to new joiners.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| settingName | `Setting` |  |\n| settingValue | `OtherEntitySettings[Setting]` |  |\n| includeNewJoiners | `boolean` |  |\n\n\n\n\n\n \n\n## setHealth\nSet the current health of an entity.\n\nIf you want to set their health to more than their current max health, the optional increaseMaxHealthIfNeeded must be true.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n| newHealth | `number \\| null` | Can be null to make the player not have health |\n| whoDidDamage | ` LifeformId \\| { lifeformId: LifeformId; withItem: string } ` | Optional |\n| increaseMaxHealthIfNeeded | `boolean` | Optional |\n\n\n\n### Returns:\n`boolean`\n\n \n\n\n\n \n\n## setItemAmount\nSet the amount of an item in an item entity\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| itemId | `EntityId` |  |\n| newAmount | `number` |  |\n\n\n\n\n\n \n\n## setItemSlot\nPut an item in a specific index. Default hotbar is indexes 0-9\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemSlotIndex | `number` | 0-indexed |\n| itemName | `ItemName` | Can be 'Air', in which case itemAmount will be ignored and the slot will be cleared. |\n| itemAmount | `number \\| null` | -1 for infinity. Should not be set, or null, for items that are not stackable. |\n| attributes | `ItemAttributes` | An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has. `customAttributes.bar = { fraction, colour? }` (0 to 1, hex colour) draws a charge bar on the item's slot. A stack shares one bar, so make barred items unstackable. |\n| tellClient | `boolean` | whether to tell client about it - results in desync between client and server if client doesnt locally perform the same action |\n\n\n\n\n\n \n\n## setItemStat\nSet a stat attribute for a block or item\n\n\n\nNOTE: Only a subset of stats are customisable this way.\n\nafterEatenItem requires an unstackable food.\n\nminChargeStateToUse must be within the item's chargeStages and set on the base item, applying to all its charging variants.\n\nfishingRodInfo adjusts existing rods; drops names the replacement mining drop.\n\nExample: setItemStat(playerId, \"Iron Dagger\", \"comboInfo\", { comboWindowMs: 1000, comboMultipliers: [1, 1.5, 2] })\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| itemName | `ItemName` |  |\n| stat | `K` |  |\n| value | `AnyMetadataItem[K]` |  |\n\n\n\n\n\n \n\n## setJoinsWaitForAds\nSet whether a player who joins while an ad plays enters the world only once the ad ends, so nothing can hurt them\n\nwhile they can't play. On by default. Turn it off in a round-based game, so a party's players are all in the lobby\n\nwhen a round starts. Games using the `@plugins/sessionBasedGame` plugin have it off already.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| joinsWait | `boolean` |  |\n\n\n\n\n\n \n\n## setLifeformScale\nSet the visual + physical scale of a lifeform. A scale of 1 is the default size.\n\nBodies stop growing at 25 blocks wide and 90 tall (a player's at scale 50); past that only the model grows.\n\ngetLifeformScale returns the scale rounded to 32-bit precision (0.7 reads back as 0.699999988079071).\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n| scale | `number` | Must be a positive number, from about 1.4e-45 to 3.4e38. |\n\n\n\n\n\n \n\n## setLobbyDbValue\nSets a database value that is saved per lobby. This persists between sessions.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| key | `string` |  |\n| value | `string \\| number` |  |\n\n\n\n\n\n \n\n## setMaxPlayers\nUpdate the max players and soft max players matchmaking will use\n\n\n\nsoftMaxPlayers is the number of players that matchmaking will route to using \"Quick Play\".\n\nOnce the softMaxPlayers limit is reached, this lobby can only be joined by requesting the lobby name or joining a friend.\n\n\n\nmaxPlayers is the absolute maximum: a lobby will not have more players than this.\n\nTip: softMaxPlayers should be around 90% of maxPlayers\n\n\n\nWARNING: This change is not immediate, as it takes a while for matchmaking to find out.\n\nAlso, this will not kick players out of the lobby if set to a lower value than the current player count.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| softMaxPlayers | `number` |  |\n| maxPlayers | `number` |  |\n\n\n\n\n\n \n\n## setMobAiState\nSets the current AI state for the given mob.\n\nSome AI states will require context such as the ID of the lifeform being chased.\n\nThe mob's AI normally moves on by itself after a few seconds, or when a player comes near.\n\nPass `{ hold: true }` to keep it in this state until you set another one.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` |  |\n| state | `TState` |  |\n| params | `MobAiStateParams<TState>` |  |\n| opts | `MobAiStateOptions` | hold: never time out, ignore nearby players and don't fight back when hit. The mob still leaves the state if its target leaves the game or turns invisible, or if it is tamed. |\n\n\n\n\n\n \n\n## setMobSetting\nSet the current value of a mob setting for a specific mob.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| mobId | `MobId` |  |\n| setting | `TMobSetting` |  |\n| value | `MobSettings<MobType>[TMobSetting]` |  |\n\n\n\n\n\n \n\n## setMoonstoneChestItemSlot\nMoonstone chests are a type of chest where a player accesses the same contents no matter the location of the moonstone chest\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| idx | `number` | 0-indexed |\n| itemName | `ItemName` | Can be 'Air', in which case itemAmount will be ignored and the slot will be cleared. |\n| itemAmount | `number \\| null` | -1 for infinity. Should not be set, or null, for items that are not stackable. |\n| metadata | `ItemAttributes` | An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has. |\n\n\n\n\n\n \n\n## setOtherEntitySetting\nSet a player's other-entity setting for a specific entity.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| relevantPlayerId | `PlayerId` |  |\n| targetedEntityId | `EntityId` |  |\n| settingName | `Setting` |  |\n| settingValue | `OtherEntitySettings[Setting]` |  |\n\n\n\n\n\n \n\n## setOtherEntitySettings\nSet many of a player's other-entity settings for a specific entity.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| relevantPlayerId | `PlayerId` |  |\n| targetedEntityId | `EntityId` |  |\n| settingsObject | `Partial<OtherEntitySettings>` |  |\n\n\n\n\n\n \n\n## setOtherEntitySettingToDefault\nReset a player's other-entity setting for a specific entity to the game's default value.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| relevantPlayerId | `PlayerId` |  |\n| targetedEntityId | `EntityId` |  |\n| settingName | `Setting` |  |\n\n\n\n\n\n \n\n## setPlayerDbValue\nSets a database value that is saved per player. For custom games this persists between sessions and\n\nbetween lobbies, and is shared across all of the game's variations (e.g. a hub and its sub-modes).\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| key | `string` |  |\n| value | `string \\| number` |  |\n\n\n\n\n\n \n\n## setPlayerGamemode\nSet the gamemode of a player. This is persistent across lobbies for custom games.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The ID of the player to set the gamemode of. |\n| gamemode | `WorldGamemode` | The gamemode to set the player to. |\n\n\n\n\n\n \n\n## setPlayerOpacity\nSet an entity's opacity\n\nA simple helper that calls setTargetedPlayerSettingForEveryone\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `EntityId` |  |\n| opacity | `number` |  |\n\n\n\n\n\n \n\n## setPlayerOpacityForOnePlayer\nSet the opacity of an entity for one player\n\nA simple helper that calls setOtherEntitySetting\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerIdWhoViewsOpacityPlayer | `PlayerId` | The player who sees that with opacity |\n| playerIdOfOpacityPlayer | `EntityId` | The entity whose opacity is changed |\n| opacity | `number` |  |\n\n\n\n\n\n \n\n## setPlayerPhysicsState\nSet physics state of player (vehicle type and tier).\n\n\n\nFor types that have tiers (e.g. BOAT, GLIDER, CAR), a `tier` of `null` defaults to the first\n\ntier (0). Types without tiers (e.g. DEFAULT) must be given a `null` tier.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| physicsState | `PlayerPhysicsState<PhysicsType>` |  |\n| positionOffset | `[number, number, number]` | Optional offset to adjust the player's collision box, which is at most 25 blocks wide and 90 tall |\n\n\n\n\n\n \n\n## setPlayerPose\nSet the pose of the player\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| pose | `PlayerPose` |  |\n| poseOffset | `[number, number, number]` |  |\n\n\n\n\n\n \n\n## setPlayerVehicle\nSeat a player in a vehicle. Seat 0 drives; other seats follow the vehicle without movement control.\n\nThe player leaves their current vehicle and replaces anyone occupying the requested seat.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| vehicleEId | `EntityId` | A spawned vehicle or a rideable mob. |\n| seatIndex | `number` | Seat index (default 0). |\n\n\n\n\n\n \n\n## setPosition\nSet position of a player / entity.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| entityId | `EntityId` |  |\n| x | `number \\| number[]` | Can also be an array, in which case y and z shouldn't be passed |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n\n\n \n\n## setSelectedInventorySlotI\nForce the player to have the ith inventory slot selected. E.g. newI 0 makes the player have the 0th inventory slot selected\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| newI | `number` | integer from 0-9 |\n\n\n\n\n\n \n\n## setShieldAmount\nSet the current shield of a lifeform.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| lifeformId | `LifeformId` |  |\n| newShieldAmount | `number` |  |\n\n\n\n\n\n \n\n## setStandardChestItemSlot\n\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| chestPos | `number[]` |  |\n| idx | `number` | 0-indexed |\n| itemName | `ItemName` | Can be 'Air', in which case itemAmount will be ignored and the slot will be cleared. |\n| itemAmount | `number \\| null` | -1 for infinity. Should not be set, or null, for items that are not stackable. |\n| playerId | `PlayerId` | The player who is interacting with the chest. |\n| attributes | `ItemAttributes` | An optional object for certain types of item. For guns this can contain the shotsLeft field which is the amount of ammo the gun currently has. |\n\n\n\n\n\n \n\n## setTargetedPlayerSettingForEveryone\nSet every player's other-entity setting to a specific value for a particular entity.\n\nincludeNewJoiners=true means that new players joining the game will also have this other player setting applied.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| targetedPlayerId | `EntityId` |  |\n| settingName | `Setting` |  |\n| settingValue | `OtherEntitySettings[Setting]` |  |\n| includeNewJoiners | `boolean` |  |\n\n\n\n\n\n \n\n## setTotalAura\nSets the total aura for a player. Will not go over max level or under 0\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| totalAura | `number` |  |\n\n\n\n\n\n \n\n## setVehicleSetting\nOverride a physics setting for a specific vehicle entity, replacing the type/tier default for that\n\nvehicle's rider. The override is stored on the shared Bloxd and, when the vehicle currently has a\n\nrider, replicated to that rider's client. Mirrors `setMobSetting`.\n\n\n\nA setting can also be overridden for one block by naming the block first, e.g.\n\n`setVehicleSetting(boatId, \"IceCanAutoStep\", true)`. That is stored as an entry of the matching\n\n`<setting>ByBlock` record, which the physics tick reads as a precomputed block lookup.\n\n\n\nAn object setting such as `steering` is replaced whole, including one the vehicle's definition gave it: to change\n\none field, spread the current value, e.g. `{ ...getVehicleSetting(eId, \"steering\"), turnRate: 3 }`.\n\n\n\nThe rider's body is at most 25 blocks wide and 90 tall: a larger `width` or `height` acts as that.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| vehicleEId | `EntityId` |  |\n| setting | `TSetting` |  |\n| value | `SettableVehicleSettingValue<TSetting>` |  |\n\n\n\n\n\n \n\n## setVelocity\nSet the velocity of an entity\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n| x | `number` |  |\n| y | `number` |  |\n| z | `number` |  |\n\n\n\n\n\n \n\n## setWalkThroughRect\nAllow a player to walk through (or not walk through) voxels that are located within a given rectangle.\n\nFor blocks that are normally solid and not seethrough, the player will experience slight visual glitches while inside the block.\n\n\n\nYou could set both pos1 and pos2 to [0, 0, 0] to make only 0, 0, 0 walkthrough, for example.\n\n\n\nA player standing inside a voxel that turns solid for them is lifted onto it if there is room above, including onto a CANT_WALK_THROUGH rect.\n\nTo let them stay where they are, remove the block before removing its exemption.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| pos1 | `number[]` | The one corner of the cuboid. Format [x, y, z] |\n| pos2 | `number[]` | The top right corner of the cuboid. Format [x, y, z] |\n| updateType | `WalkThroughType` | The type of update. Whether to make a rect solid, or able to be walked through. Pass DEFAULT_WALK_THROUGH with a previously passed rect to disable any walkthrough setting for that rect. |\n\n\n\n\n\n \n\n## setWalkThroughType\nAllow a player to walk through a type of block. For blocks that are normally solid and not seethrough, the player will experience slight visual glitches while inside the block.\n\n\n\nA player standing inside a block that turns solid for them is lifted onto it if there is room above. To let them stay where they are, remove the block before making its type solid again.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| blockName | `BlockName` |  |\n| disable | `boolean` | If you've enabled a player to walk through a block and want to make the block solid for them again, pass this with true. Otherwise you only need to pass playerId and blockName |\n\n\n\n\n\n \n\n## shakePlayerCamera\nShake a player's camera.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n| intensity | `number` | Shake \"power\" (0..1); the client clamps the accumulated power to 1. |\n| durationMs | `number` | How long the shake lasts, in milliseconds. |\n\n\n\n\n\n \n\n## showShopTutorial\nShow the shop tutorial for a player. Will not be shown if they have ever seen the shop tutorial in your game before.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` |  |\n\n\n\n\n\n \n\n## updateAudioEntity\nUpdate an audio entity's config (sound, volume, falloff, rate). Only the provided fields\n\nchange.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n| opts | `Partial<AudioEntityOpts>` | Any subset of soundName, volume, refDistance, maxHearDist, rate. |\n\n\n\n\n\n \n\n## updateEntityNodeMeshAttachment\nAttach/detach mesh instances to/from an entity\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n| node | `EntityNamedNode` | node to attach to |\n| type | `MeshType \\| null` | if null, detaches mesh from this node |\n| opts | `MeshEntityOpts[MeshType]` |  |\n| offset | `[number, number, number]` |  |\n| rotation | `[number, number, number]` |  |\n\n\n\n\n\n \n\n## updateMeshEntity\nUpdate a mesh entity. If used on a non-mesh entity, will do nothing.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| eId | `EntityId` |  |\n| type | `MeshType` |  |\n| opts | `MeshEntityOpts[MeshType]` |  |\n\n\n\n\n\n \n\n## updateMeshParticleSystems\nUpdates the particle systems of multiple mesh entities at specified nodes\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| updates | `MeshParticleSystemUpdates` |  |\n\n\n\n\n\n \n\n## updateShopItem\nUpdate selected properties of an existing shop item.\n\nFor example, { canBuy: true } to allow players to purchase the item.\n\nThrows an error if the item does not exist.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| categoryKey | `ShopCategoryKey` | The key of the category containing the item |\n| itemKey | `ShopItemKey` | The unique key for the item |\n| changes | `Partial<ShopItem>` | Partial shop item properties to update |\n\n\n\n\n\n \n\n## updateShopItemForPlayer\nUpdate selected properties of an existing shop item for a specific player.\n\nFor example, { canBuy: true } to allow this player to purchase the item.\n\nThrows an error if the item does not exist.\n\n### Parameters:\n| Parameter | Type | Description |\n|-----------|------|-------------|\n| playerId | `PlayerId` | The player to update the item for |\n| categoryKey | `ShopCategoryKey` | The key of the category containing the item |\n| itemKey | `ShopItemKey` | The unique key for the item |\n| changes | `Partial<ShopItem>` | Partial shop item properties to update |\n\n\n\n\n";
-    var oF = IF(6457),
-      rF = IF(6462);
-    const GF = '# How-Tos\n\nThis contains a quick list of tutorials for some features that may be harder to understand on first glance.\n\n## Variations\n\nCustom games now support *variations*, which allow you to create your own alterations of gameplay.\n\n### Custom Games\n\nIn custom games, you can use [`api.getVariation()`](#apiReference-getVariation) to get the current variation. For the base game, this will be `default`.\n\nYou can use [`api.matchmakeToVariation(playerId, variation)`](#apiReference-matchmakeToVariation) to connect a player to a different variation of your custom game. Use `default` to matchmake back to the original\n\nVariation names must be between 1 and 32 characters. They can only contain letters, numbers, hyphens and underscores.\n\nYou can set the variation title using `api.setClientOption(playerId, "customVariationTitle", "My Variation")`. View the docs for the [`api.setClientOption`](#apiReference-setClientOption) or the [`customVariationTitle`](#clientOptions-customVariationTitle) for more information.\n\nPlayer database values (set with [`api.setPlayerDbValue`](#apiReference-setPlayerDbValue), including persistent currencies) are **shared across all variations** of your custom game, so progress a player earns in the hub carries into `1v1`, `2v2`, etc. If you want a value to differ per variation, include the variation name in the key (e.g. `` `wins_${api.getVariation()}` ``).\n\n### Example\n\nHere\'s an example inspired by the lobby arenas of games such as Clutch and Containment Breach. It creates a hub variation (`default`) and then variations for two different modes: Solos (`1v1`) and Duos (`2v2`)\n\n```js\n\nlet initialised = false\nconst variation = api.getVariation()\n\ntick = () => {\n    if (initialised) {\n        return\n    }\n\n    if (api.getBlock(0, 0, 0) === "Unloaded") {\n        // Wait for chunk to load\n        return\n    }\n\n\n    if (variation === "default") {\n        // Create platforms to matchmake players\n        api.setBlockRect([0, 0, 0], [2, 0, 2], "Red Concrete") // 1v1\n        api.setBlockRect([4, 0, 0], [6, 0, 2], "Blue Concrete") // 2v2\n    }\n    initialised = true\n}\n\nonPlayerJoin = (playerId) => {\n    if (variation === "default") {\n        api.setPosition(playerId, 3, 5, -3)\n        api.setCameraDirection(playerId, [0, 0, 1])\n    }\n    else if (variation === "1v1") {\n        api.setClientOption(playerId, "customVariationTitle", "Solos")\n    } else if (variation === "2v2") {\n        api.setClientOption(playerId, "customVariationTitle", "Duos")\n    }\n}\n\n// Don\'t matchmake people if they\'ve already been matchmade\n/** @type {Record<PlayerId, boolean>} */\nconst playerHasMatchmade = {}\n\nonBlockStandStart = (playerId, _x, _y, _z, blockName) => {\n    if (variation !== "default") {\n        return\n    }\n    if (playerHasMatchmade[playerId]) {\n        return\n    }\n\n    if (blockName === "Red Concrete") {\n        api.matchmakeToVariation(playerId, "1v1")\n        playerHasMatchmade[playerId] = true\n    } else if (blockName === "Blue Concrete") {\n        api.matchmakeToVariation(playerId, "2v2")\n        playerHasMatchmade[playerId] = true\n    }\n}\n```\n\n### Worlds\n\nDue to worlds being their own lobby, there is no possibility for variations. However, to test out custom games, you can reload lobby code as a specific variation. There are two main ways of doing this, however both require you to have at least Coder permissions or higher.\n\n- In the Code Editor, click the three dots on the right to open the `More Options` menu. Here, you can type in a variation and reload the lobby code to test as that variation\n- If your code runs `api.matchmakeToVariation`, it will ask you if you want to reload to that variation.\n\n## Plugins\n\nFirst-party plugins provide reusable World Code features. Import a plugin from `@plugins/<name>` in your entry file or another project file:\n\n```ts\nimport { setTimeout, getRandomItem } from "@plugins/helpers"\nimport { debugLog } from "@plugins/debug"\n```\n\nImporting a plugin also loads its callbacks. Plugin callbacks run before callbacks with the same name in your own code, so both of these `tick` callbacks run:\n\n```ts\nimport { setTimeout } from "@plugins/helpers"\n\ntick = () => {\n    /* Your tick code */\n}\n```\n\nIf callbacks return a value, your callback\'s return value takes precedence over the plugin\'s. Avoid replacing a useful plugin return by accident, particularly in callbacks such as `onPlayerChat` and `onRespawnRequest`.\n\nPlugins may import other plugins. Their dependencies are loaded automatically, so importing `@plugins/sessionBasedGame` also loads the helpers it needs.\n\n### Available plugins\n\n- `@plugins/helpers` exports `setTimeout`, `setInterval`, `clearTimeout`, `clearInterval`, `forceLoadChunk`, `randomInt`, `shuffleArray`, and `getRandomItem`.\n- `@plugins/dialogue` exports `sayDialogue`, which shows a player a line of dialogue for a while, and `clearDialogue`. See [Dialogue](#howTo-Dialogue).\n- `@plugins/debug` exports `debugLog`.\n- `@plugins/sessionBasedGame` provides a lobby-to-game lifecycle, teams, spectators, map loading, optional map voting, optional team choosing, and automatic game resets.\n\nThe editor\'s autocomplete and the read-only plugin source files are the reference for the latest exports and option types.\n\n## Building a SessionBasedGame\n\nUse `@plugins/sessionBasedGame` for a team game that follows this loop:\n\n* Load a lobby and wait for players.\n* Optionally let players choose teams and vote for a map.\n* Copy the selected map into the play area and assign teams.\n* Run the game until one team remains or your code chooses a winner.\n* Show the result, reset the lobby, and start the next countdown.\n\n### World layout\n\nBuild the lobby and each map in unused parts of the world. The plugin treats these areas as templates and copies one of them into `playAreaRect`.\n\n- `playAreaRect` is the destination where the current lobby or map is placed.\n- `lobby.source.rect` and each `map.source.rect` are absolute world coordinates for template builds.\n- Lobby spawns, map team spawns, and team-pad rectangles are offsets from the lowest corner of `playAreaRect`, not absolute world coordinates.\n- Source rectangles are rounded outwards to chunk boundaries. Keep template builds aligned to 32-block chunk boundaries so the copied area is predictable.\n- Every lobby and map source must fit inside `playAreaRect`.\n- At least two teams and one map are required.\n\n### Minimal setup\n\nCreate the game once, at the top level of your entry file:\n\n```js\nimport { createGame } from "@plugins/sessionBasedGame"\n\nconst teams = [\n    { name: "Red", maxPlayers: 4, colour: "#ff5555" },\n    { name: "Blue", maxPlayers: 4, colour: "#5555ff" },\n]\n\nconst game = createGame({\n    teams,\n    maps: [\n        {\n            name: "Castle",\n            icon: "Stone Bricks",\n            source: {\n                rect: [\n                    [320, 0, 0],\n                    [351, 31, 31],\n                ],\n            },\n            teams: {\n                Red: {\n                    spawn: [6, 2, 16],\n                    spawnFacing: [1, 0, 0],\n                },\n                Blue: {\n                    spawn: [26, 2, 16],\n                    spawnFacing: [-1, 0, 0],\n                },\n            },\n        },\n    ],\n    lobby: {\n        source: {\n            rect: [\n                [256, 0, 0],\n                [287, 31, 31],\n            ],\n        },\n        spawn: [16, 2, 16],\n        spawnFacing: [0, 0, 1],\n    },\n    playAreaRect: [\n        [0, 0, 0],\n        [31, 31, 31],\n    ],\n    emptyLobbyStartInSecs: 60,\n    fullLobbyStartInSecs: 10,\n    gameResetInSecs: 10,\n    onStart: () => {\n        game.giveColouredArmourToEveryone()\n    },\n})\n```\n\nThe plugin supplies default values for the optional settings. With the setup above, players are assigned to the smallest available team when the game starts.\n\n### Eliminating players and ending the game\n\nBy default, players remain on their team after dying. For an elimination game, turn the victim into a spectator:\n\n```ts\nonPlayerKilledOtherPlayer = (_killerId, victimId) => {\n    game.getPlayer(victimId).startSpectating()\n}\n\nonMobKilledPlayer = (_mobId, playerId) => {\n    game.getPlayer(playerId).startSpectating()\n}\n```\n\n`startSpectating()` checks whether only one team remains and finishes the game automatically. For games with another win condition, call `game.makeTeamWin(team)` when that condition is met.\n\n### Team choosing\n\nAdd `teamPads` to the lobby to let players request a team before the game starts:\n\n```ts\nlobby: {\n    source: {\n        rect: [\n            [256, 0, 0],\n            [287, 31, 31],\n        ],\n    },\n    spawn: [16, 2, 16],\n    spawnFacing: [0, 0, 1],\n    teamPads: {\n        Red: {\n            rect: [\n                [4, 1, 14],\n                [6, 1, 16],\n            ],\n            emptyBlock: "Red Concrete",\n            fullBlock: "Red Ceramic",\n        },\n        Blue: {\n            rect: [\n                [25, 1, 14],\n                [27, 1, 16],\n            ],\n            emptyBlock: "Blue Concrete",\n            fullBlock: "Blue Ceramic",\n        },\n    },\n}\n```\n\nEach key must exactly match a team name. The plugin changes a pad from `emptyBlock` to `fullBlock` when that team has enough requests.\n\n### Map voting\n\nSet `mapVotingEnabled: true` and provide multiple maps. Before each game, the plugin opens a shop containing up to four randomly selected maps. The `icon` on each map is used as its shop image.\n\n### Custom player state and behaviour\n\nExtend `SessionBasedPlayer` when each player needs additional state or customised lifecycle behaviour, then pass the class as `playerConstructor`. This example assumes `teams`, `maps`, `lobby`, and `playAreaRect` are top-level constants:\n\n```ts\nimport { createGame, SessionBasedPlayer } from "@plugins/sessionBasedGame"\n\nclass GamePlayer extends SessionBasedPlayer<(typeof teams)[number], (typeof maps)[number]> {\n    kills = 0\n\n    startPlaying() {\n        super.startPlaying()\n        this.kills = 0\n    }\n}\n\nconst game = createGame({\n    teams,\n    maps,\n    lobby,\n    playAreaRect,\n    playerConstructor: GamePlayer,\n})\n```\n\nCall `super.startPlaying()` or `super.startSpectating()` when overriding those methods so the plugin still updates inventory, health, visibility, building permissions, and win detection.\n\n### Main session-based exports\n\n- `createGame(options)` creates and returns the single game instance.\n- `SessionBasedGame` exposes the current `gamePhase`, selected `map`, `getPlayer`, `getPlayers`, `getStartingInText`, `giveColouredArmourToEveryone`, `checkWin`, and `makeTeamWin`.\n- `SessionBasedPlayer` exposes `playerId`, `game`, `team`, `requestedTeam`, `isSpectating`, `startPlaying`, `startSpectating`, `onMessage`, `onRespawnRequest`, and `getPositionInPlayArea`.\n- `BaseTeamInfo`, `BaseMapInfo`, and `SessionBasedGameSetupOptions` are exported TypeScript types.\n\n\n### Complete example: team deathmatch\n\nThis combines team choosing, two-map voting, a custom player class, respawning equipment, personal kill counts, team scores, a round timer, sudden death, and automatic resets. Each enemy kill earns one team point. The first team to 10 points wins; after three minutes, the leading team wins. A tied round continues until a team takes the lead. Players who join mid-round spectate until the next round.\n\n#### Build the templates first\n\nUse these absolute world coordinates, or change the corresponding rectangles in the code:\n\n| Area | Lowest block | Highest block |\n| --- | --- | --- |\n| Play area (overwritten each round) | `[0, 0, 0]` | `[31, 31, 31]` |\n| Lobby template | `[256, 0, 0]` | `[287, 31, 31]` |\n| Castle template | `[320, 0, 0]` | `[351, 31, 31]` |\n| Courtyard template | `[384, 0, 0]` | `[415, 31, 31]` |\n\nBuild a floor at `y = 1` in each template, with walls to keep players inside and clear space above each spawn. In the lobby, leave room for the spawn at `[272, 2, 16]` and the team pads at `[260, 1, 14]`\u2013`[262, 1, 16]` and `[281, 1, 14]`\u2013`[283, 1, 16]`. The plugin colours the pads in the copied lobby. Castle\'s spawns are `[326, 2, 16]` and `[346, 2, 16]`; Courtyard\'s are `[400, 2, 6]` and `[400, 2, 26]`. Add cover between the opposing spawns.\n\nEnable PvP and health, disable spawn protection, and save the builds in your world. The code copies your templates; it does not build them. All spawn and pad coordinates **inside the code** are offsets within the copied area, which is why Castle\'s Red spawn is `[6, 2, 16]`, not `[326, 2, 16]`.\n\n#### Paste the whole entry file\n\nUse `index.js` in the Code Editor. Replace the earlier examples with this entire block: it includes every constant and creates the game exactly once. Test with at least two players on opposing teams; team-pad requests are honoured, so choose different pads when testing.\n\n```js\nimport { createGame, SessionBasedPlayer } from "@plugins/sessionBasedGame"\n\n/* Settings */\nconst SCORE_TO_WIN = 10\nconst ROUND_SECONDS = 180\nconst PLAYERS_PER_TEAM = 4\n\n/* World layout */\n/* This example\'s scoring and HUD are written for exactly two teams: Red and Blue. */\nconst teams = [\n    { name: "Red", maxPlayers: PLAYERS_PER_TEAM, colour: "#ff5555" },\n    { name: "Blue", maxPlayers: PLAYERS_PER_TEAM, colour: "#5555ff" },\n]\n\nconst maps = [\n    {\n        name: "Castle",\n        icon: "Stone Bricks",\n        source: { rect: [[320, 0, 0], [351, 31, 31]] },\n        teams: {\n            Red: { spawn: [6, 2, 16], spawnFacing: [1, 0, 0] },\n            Blue: { spawn: [26, 2, 16], spawnFacing: [-1, 0, 0] },\n        },\n    },\n    {\n        name: "Courtyard",\n        icon: "Grass Block",\n        source: { rect: [[384, 0, 0], [415, 31, 31]] },\n        teams: {\n            Red: { spawn: [16, 2, 6], spawnFacing: [0, 0, 1] },\n            Blue: { spawn: [16, 2, 26], spawnFacing: [0, 0, -1] },\n        },\n    },\n]\n\n/* Round state */\nconst scores = { Red: 0, Blue: 0 }\nlet roundEndsAt = 0\nlet resultText = ""\n\nclass ArenaPlayer extends SessionBasedPlayer {\n    kills = 0\n\n    startPlaying() {\n        super.startPlaying()\n        this.kills = 0\n        api.setClientOptions(this.playerId, {\n            secsToRespawn: 3,\n            respawnButtonText: "Respawn",\n            usePlayAgainButton: false,\n        })\n    }\n\n    onRespawnRequest() {\n        const position = super.onRespawnRequest()\n        if (this.team !== null) {\n            /* Also runs at round start. Set slots so respawns cannot duplicate equipment. */\n            api.setItemSlot(this.playerId, 0, "Iron Sword")\n            api.setItemSlot(this.playerId, 46, `${this.team.name} Wood Helmet`)\n            api.setItemSlot(this.playerId, 47, `${this.team.name} Wood Chestplate`)\n            api.setItemSlot(this.playerId, 48, `${this.team.name} Wood Gauntlets`)\n            api.setItemSlot(this.playerId, 49, `${this.team.name} Wood Leggings`)\n            api.setItemSlot(this.playerId, 50, `${this.team.name} Wood Boots`)\n        }\n        return position\n    }\n}\n\nconst game = createGame({\n    teams,\n    maps,\n    playerConstructor: ArenaPlayer,\n    playAreaRect: [[0, 0, 0], [31, 31, 31]],\n    lobby: {\n        source: { rect: [[256, 0, 0], [287, 31, 31]] },\n        spawn: [16, 2, 16],\n        spawnFacing: [0, 0, 1],\n        teamPads: {\n            Red: {\n                rect: [[4, 1, 14], [6, 1, 16]],\n                emptyBlock: "Red Concrete",\n                fullBlock: "Red Ceramic",\n            },\n            Blue: {\n                rect: [[25, 1, 14], [27, 1, 16]],\n                emptyBlock: "Blue Concrete",\n                fullBlock: "Blue Ceramic",\n            },\n        },\n    },\n    mapVotingEnabled: true,\n    maxSpectators: 4,\n    emptyLobbyStartInSecs: 30,\n    fullLobbyStartInSecs: 5,\n    gameResetInSecs: 10,\n    onStart: () => {\n        scores.Red = 0\n        scores.Blue = 0\n        resultText = ""\n        roundEndsAt = api.now() + ROUND_SECONDS * 1000\n        api.broadcastMessage(`First team to ${SCORE_TO_WIN} kills wins!`)\n        game.checkWin()\n    },\n    onFinish: (winningTeam) => {\n        resultText = `${winningTeam.name} wins! Red ${scores.Red} - Blue ${scores.Blue}`\n        api.broadcastMessage(resultText)\n        /* Disable combat and clear equipment during the result screen. */\n        for (const player of game.getPlayers()) {\n            player.startSpectating()\n        }\n    },\n    getRightInfoText: (player) => {\n        if (game.gamePhase === "beforeGame") {\n            return [\n                "TEAM DEATHMATCH\\nChoose a team on the coloured pads.\\nVote for a map in the shop.\\n",\n                ...game.getStartingInText(),\n            ]\n        }\n        if (game.gamePhase === "gameFinished") {\n            return `${resultText}\\nNext round soon!`\n        }\n        const secondsLeft = Math.max(0, Math.ceil((roundEndsAt - api.now()) / 1000))\n        const clock = secondsLeft > 0 ? `${secondsLeft}s left` : "Sudden death: next team lead wins!"\n        const role = player.team === null ? "Spectating until next round" : `${player.team.name} team`\n        return `TEAM DEATHMATCH\\n${role}\\nRed ${scores.Red} - Blue ${scores.Blue}\\nTarget: ${SCORE_TO_WIN}\\n${clock}\\nYour kills: ${player.kills}`\n    },\n})\n\nfunction checkScoreWin() {\n    if (game.gamePhase !== "inGame") {\n        return\n    }\n    for (const team of teams) {\n        const otherName = team.name === "Red" ? "Blue" : "Red"\n        const reachedTarget = scores[team.name] >= SCORE_TO_WIN\n        const leadsAfterTime = api.now() >= roundEndsAt && scores[team.name] > scores[otherName]\n        if (reachedTarget || leadsAfterTime) {\n            game.makeTeamWin(team)\n            return\n        }\n    }\n}\n\ntick = () => {\n    checkScoreWin()\n}\n\nonPlayerKilledOtherPlayer = (killerId, victimId) => {\n    if (game.gamePhase === "inGame") {\n        const killer = game.getPlayer(killerId)\n        const victim = game.getPlayer(victimId)\n        if (killer.team !== null && victim.team !== null && killer.team !== victim.team) {\n            killer.kills++\n            scores[killer.team.name]++\n            checkScoreWin()\n        }\n    }\n    return "keepInventory"\n}\n\nonMobKilledPlayer = () => {\n    return "keepInventory"\n}\n\nonPlayerDropItem = () => {\n    return "preventDrop"\n}\n```\n\n#### How the pieces connect\n\n- Importing the plugin registers its join, leave, tick, team-pad, shop-voting, chat, and respawn callbacks. Do not call those plugin callbacks manually: your `tick` and kill callbacks run after theirs automatically.\n- `startPlaying()` runs once per round for each participant. It resets personal kills and calls the base implementation to restore health, team visibility, friendly-fire rules, and the spawn position. `onStart` resets shared scores and the deadline after players have started.\n- Deaths leave players on their teams, so the plugin respawns them at their map spawn. The player method `onRespawnRequest()` restores equipment and returns the base spawn position. Returning that position is essential; a separate global respawn callback could accidentally override it. Mob and environmental deaths do not award points.\n- `getRightInfoText(player)` builds the scoreboard for that player, including their personal `kills` count. The plugin refreshes this HUD once a second.\n- `makeTeamWin` changes the phase before calling `onFinish`, so converting everyone to spectators there cannot trigger another win. Scores remain visible during the result screen; the plugin reloads the lobby after ten seconds, then `onStart` clears them for the next match. The plugin also ends a round when only one team remains after disconnects.\n\nTo check the full loop, choose opposite pads, vote, score a kill, and confirm the victim respawns with a sword while the killer\'s team gains a point. Temporarily set `SCORE_TO_WIN` to `2` and `ROUND_SECONDS` to `15` to check a score victory, a timed victory, a tied round continuing into sudden death, and the next round starting with cleared scores. Join mid-round to check spectating.\n\n## Interactable NPCs\n\nAn `interactable` entity is one the player aims at and interacts with rather than attacks. Interacting fires `onPlayerAltAction` with the entity as the target, and the crosshair tells the player which key to press.\n\n* `interactable` makes the entity pickable on its own, so leave `canAttack` off unless being hit is meant to do something. Aim still lands on the entity; swinging or shooting at it does nothing.\n* The alt action is consumed, so a held block is not placed through the NPC and a held throwable is not spent.\n* `interactionPrompt` replaces the label beside the key. Leave it unset for the default `Interact`. Describe what interacting does rather than which button to press, since the engine draws the key itself.\n* It takes plain text or `CustomTextStyling`, so use a `translationKey` if your world is translated.\n* Works on mobs as well as mesh entities.\n* Nothing is drawn on touchscreens, where a tap needs no prompt. The interaction itself still works there.\n\n### A shopkeeper\n\n```js\nlet shopkeeperId = null\n\ntick = () => {\n    if (shopkeeperId !== null) {\n        return\n    }\n\n    if (api.getBlock(8, 4, 8) === "Unloaded") {\n        // Wait for the chunk to load before placing the NPC\n        return\n    }\n\n    shopkeeperId = api.attemptCreateMeshEntity("Person", {\n        size: 1,\n        pose: "standing",\n        textures: { head: "trader_black" },\n    }, "Blacksmith")\n\n    if (shopkeeperId === null) {\n        // The mesh entity limit was reached\n        return\n    }\n\n    api.setPosition(shopkeeperId, 8, 5, 8)\n\n    // interactable is what keeps the NPC pickable, so canAttack can stay off\n    api.setTargetedPlayerSettingForEveryone(shopkeeperId, "canAttack", false)\n    api.setTargetedPlayerSettingForEveryone(shopkeeperId, "interactable", true)\n    api.setTargetedPlayerSettingForEveryone(shopkeeperId, "interactionPrompt", "Buy Gear")\n}\n\nonPlayerAltAction = (playerId, x, y, z, block, targetEId) => {\n    if (targetEId === shopkeeperId) {\n        // Toggle off, or holding the key would flicker the shop open and closed\n        api.openShop(playerId, false)\n    }\n}\n```\n\nPlayers now see the interact key and `Buy Gear` at the crosshair whenever they look at the Blacksmith, and pressing it opens the shop. Hitting the NPC does nothing at all.\n\n### Guarding a held key\n\n`onPlayerAltAction` keeps firing while the interact key is held down, roughly every 50-150ms. Reopening an already open shop does nothing, so the example above needs no guard. An interaction that grants an item, charges a currency or advances a conversation is not idempotent, and has to swallow the repeats itself:\n\n```js\nconst INTERACT_COOLDOWN_MS = 800\nconst lastInteractAt = {}\n\nonPlayerAltAction = (playerId, x, y, z, block, targetEId) => {\n    if (targetEId === questGiverId) {\n        const now = api.now()\n        if (now - (lastInteractAt[playerId] ?? 0) >= INTERACT_COOLDOWN_MS) {\n            lastInteractAt[playerId] = now\n            sayNextLine(playerId)\n        }\n    }\n}\n\nonPlayerLeave = (playerId) => {\n    delete lastInteractAt[playerId]\n}\n```\n\n800ms is long enough to swallow a held key and short enough that two deliberate presses still count twice. [A quest giver](#howTo-A quest giver) fills in `sayNextLine`.\n\n## Dialogue\n\n`@plugins/dialogue` shows a player a line of dialogue in the panel below the crosshair. The line is revealed word by word, and each syllable blips in the speaker\'s voice as its word appears.\n\n```js\nimport { sayDialogue, clearDialogue } from "@plugins/dialogue"\n\nonPlayerJoin = (playerId) => {\n    sayDialogue(playerId, "Welcome to the forge. Mind the sparks!", {\n        speakerName: "Blacksmith",\n        voice: "gruff",\n    })\n}\n```\n\n* `sayDialogue(playerId, text, opts)` shows the line and hides it after `opts.durationMs`, 6 seconds by default, counted from when the line starts to appear. A new line replaces the one already up, and saying the same line again replays it.\n* `clearDialogue(playerId)` hides the line early.\n* `text` is plain text or a `TranslatedText`. `[[Item Name]]` in it shows that item\'s icon inline, e.g. `"Bring me 3 [[Iron Bar]]"`.\n* `speakerName` is shown above the line, as plain text or `CustomTextStyling`, so it can carry a portrait icon.\n* `voice` is one of the presets `"soft"`, `"regular"`, `"dark"`, `"high-pitched"`, `"gruff"`, `"lively"`, `"posh"` and `"mechanical"`, or a `SpeechSynth` that sets every parameter, such as its waveform, pitch and speaking rate. Leave it out for a silent line. Hear the presets and make a voice of your own in [Dialogue Voices](#dialogueVoices).\n\nThe plugin is built on the [`dialogue`](#clientOptions-dialogue) client option, which you can also set yourself with `api.setClientOption`, e.g. from a code block. A line set that way stays up until you set the option to `null`, and setting the same line again does not replay it. Set `animateIn: false` on it to show the line whole, without its reveal or voice.\n\n### A quest giver\n\nCreate the quest giver as in [A shopkeeper](#howTo-A shopkeeper), keeping its ID in `questGiverId`, with `interactionPrompt` set to `"Talk"` and no shop. Each interaction says the next line, guarded as in [Guarding a held key](#howTo-Guarding a held key):\n\n```js\nimport { sayDialogue } from "@plugins/dialogue"\n\nconst QUEST_LINES = [\n    "Ah, a new face! The mine has been quiet for days.",\n    "Bring me 3 [[Iron Bar]] and I\'ll make it worth your while.",\n    "Off you go, then!",\n]\nconst INTERACT_COOLDOWN_MS = 800\nconst lastInteractAt = {}\nconst nextLineIndex = {}\n\nfunction sayNextLine(playerId) {\n    const index = nextLineIndex[playerId] ?? 0\n    sayDialogue(playerId, QUEST_LINES[index], { speakerName: "Miner", voice: "lively" })\n    nextLineIndex[playerId] = (index + 1) % QUEST_LINES.length\n}\n\nonPlayerAltAction = (playerId, x, y, z, block, targetEId) => {\n    if (targetEId === questGiverId) {\n        const now = api.now()\n        if (now - (lastInteractAt[playerId] ?? 0) >= INTERACT_COOLDOWN_MS) {\n            lastInteractAt[playerId] = now\n            sayNextLine(playerId)\n        }\n    }\n}\n\nonPlayerLeave = (playerId) => {\n    delete lastInteractAt[playerId]\n    delete nextLineIndex[playerId]\n}\n```\n\nThe plugin has its own `onPlayerLeave`, which runs before yours, so both forget the player.\n\n## Project schematics\n\nIn the Code Editor, click the `+` beside Schematics, enter a project path, then upload a `.bloxdschem` file or choose a snapshot from your profile. A project can contain up to five schematics. Open an existing schematic to rename or delete it. To replace it, delete it and add it again at the same path. Profile edits do not change an existing snapshot.\n\nCall `api.setChunkAsSchematic(schematicPath, srcCoords, destCoords)` to replace one complete destination chunk, including air and block data. Both positions are block coordinates selecting their containing chunk, like `copyChunk`. Source coordinates use the stored chunk grid, including padding around the original selection; the Code Editor shows its dimensions.\n\n```js\n// Place two neighbouring chunks, spreading the work over ticks.\nlet nextChunk = 0\ntick = () => {\n    if (nextChunk < 2) {\n        api.setChunkAsSchematic("maps/arena.bloxdschem", [nextChunk * 32, 0, 0], [nextChunk * 32, 64, 0])\n        nextChunk++\n    }\n}\n```\n\nThe example requires an arena containing source chunks `[0, 0, 0]` and `[32, 0, 0]`. Placement uses the normal chunk-load and block-data budgets, so spread larger builds over time. Missing assets or source chunks throw an error. Placement replaces chunks without block-break drops or callbacks.\n\nUse `api.getSchematicDimensions("maps/arena.bloxdschem")` to get its stored `[x, y, z]` dimensions, including selection padding. Like placement, this reads the active project snapshot.\n\nThe `@plugins/sessionBasedGame` plugin accepts `source: { schematic: "maps/arena.bloxdschem" }` for maps and the lobby, alongside `source: { rect: [pos1, pos2] }`. Dimensions are read automatically and rounded outwards to chunks when checking the play area. Spawn positions and team pads use offsets from the stored chunk grid\'s lowest corner. Schematics are pasted directly through the plugin\'s normal map-loading flow and must fit within the available placement and block-data budgets; large metadata-heavy maps need a custom loader that spreads work over ticks.\n\n### Loading an entire schematic\n\n```js\nfunction loadSchematic(schematicPath, destination) {\n    const [width, height, depth] = api.getSchematicDimensions(schematicPath)\n    const [destX, destY, destZ] = destination\n\n    for (let x = 0; x < width; x += 32) {\n        for (let y = 0; y < height; y += 32) {\n            for (let z = 0; z < depth; z += 32) {\n                api.setChunkAsSchematic(\n                    schematicPath,\n                    [x, y, z],\n                    [destX + x, destY + y, destZ + z],\n                )\n            }\n        }\n    }\n}\n\nloadSchematic("maps/arena.bloxdschem", [0, 64, 0])\n```\n\n## More coming soon!\n\nIf you think there are any guides we should add to this page, let us know in Discord!',
-      kF = '# Snippets\n\nShort pieces of code to copy into a code block and change to suit your world. In a code block or board, `myId` is the player who ran it. In World Code, use the player ID a callback is given instead.\n\n## Make the player jump\n\nSets the player\'s velocity straight up, whatever they were doing.\n\n```js\napi.setVelocity(myId, 0, 9, 0)\n```\n\n## Push the player\n\nAdds to the player\'s velocity, so the push carries on from how they were already moving.\n\n```js\napi.applyImpulse(myId, 9, 0, 9)\n```\n\n## Teleport the player onto this block\n\n`thisPos` is the position of the code block or board that is running.\n\n```js\napi.setPosition(myId, thisPos[0] + 0.5, thisPos[1] + 1, thisPos[2] + 0.5)\n```\n\n## Send yourself a coloured message\n\n```js\napi.sendMessage(myId, "Welcome to my world!", { color: "orange" })\n```\n\n## Send a message to everyone\n\n```js\napi.broadcastMessage("The game starts in 10 seconds!", { color: "red" })\n```\n\n## Show flying text\n\nText that flies across the middle of the player\'s screen. The last number is how far away whatever caused it is, which sets how the text flies.\n\n```js\napi.sendFlyingMiddleMessage(myId, ["You found the secret room!"], 100)\n```\n\n## Say a line of dialogue\n\nShows a line below the crosshair, revealed word by word in a voice, with the speaker\'s name above it. It stays up until you hide it with `api.setClientOption(myId, "dialogue", null)`. In World Code, `sayDialogue` from `@plugins/dialogue` hides it for you after a while.\n\n```js\napi.setClientOption(myId, "dialogue", { line: "Welcome to my world!", speakerName: "Guide", voice: "regular" })\n```\n\n## Set the player\'s health\n\nLogs the health they had before.\n\n```js\nconst oldHealth = api.getHealth(myId)\napi.setHealth(myId, 50)\napi.log("Old health:", oldHealth)\n```\n\n## Give the player an item\n\n```js\napi.giveItem(myId, "Diamond Sword", 1)\n```\n\n## Place a block above this block\n\n```js\napi.setBlock(thisPos[0], thisPos[1] + 1, thisPos[2], "Block of Gold")\n```\n\n## Give the player a speed boost\n\nAn inbuilt effect, for 10 seconds.\n\n```js\napi.applyEffect(myId, "Speed", 10000, { inbuiltLevel: 1 })\n```\n\n## Make the player faster\n\nClient options change how the game behaves for one player.\n\n```js\napi.setClientOption(myId, "speedMultiplier", 2)\n```\n\n## Play a sound\n\n```js\napi.playSound(myId, "equip_leather1", 1, 1)\n```\n\n## Find every other player\n\nA function assigned without `const` or `let` stays defined for later code blocks, until World Code is next saved or the world restarts.\n\n```js\ngetOtherIds = () => {\n\tconst otherIds = []\n\tfor (const id of api.getPlayerIds()) {\n\t\tif (id !== myId) {\n\t\t\totherIds.push(id)\n\t\t}\n\t}\n\treturn otherIds\n}\n```\n\n## Turn the other players into zombies\n\nUses `getOtherIds` from the snippet above.\n\n```js\nfor (const otherId of getOtherIds()) {\n\tapi.setPlayerPose(otherId, "zombie")\n\tapi.changePlayerIntoSkin(otherId, "head", "zombie")\n}\n```\n\n## Make everyone a floating wizard\n\n```js\nfor (const playerId of api.getPlayerIds()) {\n\tapi.setPlayerPose(playerId, "driving")\n\tapi.changePlayerIntoSkin(playerId, "head", "wizard")\n}\n```\n\n## Welcome players as they join\n\nWorld Code: `onPlayerJoin` runs each time a player joins, with their ID.\n\n```js\nonPlayerJoin = (playerId) => {\n\tapi.sendMessage(playerId, "Welcome! Type in chat if you need help.", { color: "green" })\n}\n```\n\n## Run code every second\n\nWorld Code: `tick` runs many times a second, and is given the time since the last one, in milliseconds.\n\n```js\nlet sinceLastSecond = 0\ntick = (ms) => {\n\tsinceLastSecond += ms\n\tif (sinceLastSecond >= 1000) {\n\t\tsinceLastSecond -= 1000\n\t\tapi.broadcastMessage("Another second has passed")\n\t}\n}\n```';
+    6861: (bb, Lb, Qb) => {
+      Qb.d(Lb, {
+        c: () => kb,
+        d: () => ib
+      });
+      var Yb = Qb(1385),
+        Vb = Qb.n(Yb),
+        Hb = Qb(73),
+        Sb = Qb(1477),
+        rb = Qb(6864),
+        fb = Qb(2367),
+        mb = Qb(3813),
+        Ab = Qb(6870),
+        Fb = Qb(1569);
+      const wb = new WeakMap;
+      let Xb = 0;
 
-    function QF(FF) {
-      return FF.split("\n").filter((FF => FF.startsWith("## "))).map((FF => FF.replace(/^## (.+)$/gm, "$1").trim()))
-    }
+      function Gb(bb) {
+        let Lb = wb.get(bb);
+        return void 0 === Lb && (Lb = Xb++, wb.set(bb, Lb)), Lb
+      }
 
-    function YF(FF) {
-      return FF.split("\n").map(((FF, cF) => 0 === cF ? FF.trim() : FF.trim().replace(/^# ?/gm, " "))).join("\n\n")
-    }
-    const zF = [{
-      id: "readme",
-      title: "Getting started",
-      content: '# Getting started\n\nThere are three places to write JavaScript in Bloxd: code blocks, code boards and World Code. Code in any of them controls the game through `api`, in custom games and worlds. Only players who can edit code (the `canEditCode` client option) can write it, but anyone can run a code block or board.\n\nPlease use [our Discord](https://discord.gg/playbloxd) to report problems or suggest features.\n\n## Code Blocks\n\n- Find the Code Block by searching in the creative menu.\n- Clicking a code block runs its code, unless you are crouching. Players who can edit code open its code by right clicking it.\n- Running a code block or board also runs the code blocks and boards touching it, so clicking a `press to code` board next to a code block runs it without opening the code editor.\n- A code block doesn\'t need a `press to code` line, and removes one if you add it.\n\n## Boards\n\n- A board whose text starts with `press to code` on its own line runs the code below that line when someone clicks it.\n- Boards only hold a little text: use a code block for anything longer, or split the code across several boards.\n\n## World Code\n\nWorld Code runs for the whole world instead of when someone clicks. Open it with F8. It defines [Callbacks](#callbacks), such as `tick` and `onPlayerJoin`, which the game calls when things happen. The [How-Tos](#howTo) build whole games with it.\n\n## Globals\n\n| Name | Value |\n|------|-------|\n| `api` | The game API: every method in the [API Reference](#apiReference) |\n| `myId` | The ID of the player running the code, or `null` when nobody is, as in most World Code |\n| `playerId` | The same as `myId` |\n| `thisPos` | The position of the code block or board running the code, as `[x, y, z]` |\n| `api.ownerDbId` | The database ID of the world\'s owner, or `null` if it has none |\n\n## Logs and results\n\n- `api.log` and `console.log` do the same thing: each shows its values in chat as a `Log:` message.\n- When the last line of a code block or board has a value, the player who ran it sees that value as a `Result:` message.\n\n## Next steps\n\n[Snippets](#snippets) has short pieces of code to copy into a code block and change.\n\n## Glossary of Referenced Types\n\nThese \'types\' can\'t be referenced by your code, but they help explain some of the parameters in the API.\n\n```ts\ntype CustomTextStyling = (string | EntityName | TranslatedText | StyledIcon | StyledText | ProgressBar | StyledKeyBinding)[]\n\ntype EntityMeshScalingMap = {\n    [key in "TorsoNode" | "HeadMesh" | "ArmRightMesh" | "ArmLeftMesh" | "LegLeftMesh" | "LegRightMesh"]?: number[]\n}\n\ntype EntityName = {\n    entityName: string\n    style?: {\n        color?: string\n        colour?: string\n    }\n}\n\ntype IngameIconName = "Damage" | "Damage Reduction" | "Speed" | "VoidJump" | "Fist" | "Frozen" | "Hydrated" | "Invisible" | "Jump Boost" | "Poisoned" | "Slowness" | "Weakness" | "Health Regen" | "Healing Pulse" | "Haste" | "Double Jump" | "Heat Resistance" | "Gliding" | "Boating" | "Obsidian Boating" | "Riding" | "Bunny Hop" | "FallDamage" | "Feather Falling" | "Thief" | "X-Ray Vision" | "Mining Yield" | "Brain Rot" | "Rested Damage" | "Rested Haste" | "Rested Speed" | "Rested Farming Yield" | "Rested Aura" | "Blindness" | "Pickpocketer" | "Lifesteal" | "Bounciness" | "Air Walk" | "Wall Climbing" | "Thorns" | "Poopy" | "Glowing" | "Night Vision" | "Irradiated" | "Draugr Knight Head" | "Draugr Warper Head" | "Magma Golem Head" | "Mystery Fish" | "Damage Enchantment" | "Critical Damage Enchantment" | "Attack Speed Enchantment" | "Protection Enchantment" | "Health Enchantment" | "Health Regen Enchantment" | "Stomp Damage Enchantment" | "Knockback Resist Enchantment" | "Arrow Speed Enchantment" | "Arrow Damage Enchantment" | "Quick Charge Enchantment" | "Break Speed Enchantment" | "Momentum Enchantment" | "Mining Yield Enchantment" | "Farming Yield Enchantment" | "Mining Aura Enchantment" | "Digging Aura Enchantment" | "Lumber Aura Enchantment" | "Farming Aura Enchantment" | "Vertical Knockback Enchantment" | "Horizontal Knockback Enchantment" | "Firecracker Cooldown Enchantment" | "Firecracker Boost Enchantment" | "Gliding Speed Enchantment" | "Self Yield" | "Friends" | "Riding Speed" | "Feed Aura" | "Double Poop" | "Mob Slayer" | "Rainbow Wool" | "Pack Leader" | "Max Health" | "Poison Claws" | "Mob Yield" | "Antlers Bonus" | "Health" | "HealthShield" | "Cross" | "Friendship" | "Dotted Friendship" | "Hunger" | "Empty Hunger" | "Pixelated Heart" | "Question Mark" | "Trader Black" | "Trader Blue" | "Trader Piggy"\n\nenum ParticleSystemBlendMode {\n    // Source color is added to the destination color without alpha affecting the result\n    OneOne = 0,\n    // Blend current color and particle color using particle\'s alpha\n    Standard = 1,\n    // Add current color and particle color multiplied by particle\'s alpha\n    Add,\n    // Multiply current color with particle color\n    Multiply,\n    // Multiply current color with particle color then add current color and particle color multiplied by particle\'s alpha\n    MultiplyAdd,\n}\n\ntype RecipesForItem =\n    {\n        requires: { items: ItemName[]; amt: number }[]\n        produces: number\n        station?: string | string[]\n        onCraftedAura?: number\n        isStarterRecipe?: boolean\n        attributes?: ItemAttributes\n    }[]\n\ntype StyledIcon = {\n    icon: string\n    style?: {\n        color?: string\n        colour?: string\n        fontSize?: string\n        opacity?: number\n    }\n}\n\ntype StyledText = {\n    str: string | EntityName | TranslatedText\n    style?: TextStyle\n}\n\ntype TempParticleSystemOpts = {\n    texture: string\n    minLifeTime: number\n    maxLifeTime: number\n    minEmitPower: number\n    maxEmitPower: number\n    minSize: number\n    maxSize: number\n    gravity: number[]\n    velocityGradients: {\n        timeFraction: number\n        factor: number\n        factor2: number\n    }[]\n    colorGradients: {\n        timeFraction: number\n        minColor: [number, number, number, number]\n        maxColor?: [number, number, number, number]\n    }[] | {\n        color: [number, number, number]\n    }[]\n    blendMode: ParticleSystemBlendMode\n    dir1: number[]\n    dir2: number[]\n    pos1: number[]\n    pos2: number[]\n    manualEmitCount: number\n    hideDist: number\n}\n\ntype TranslatedText = {\n    translationKey: string\n    params?: Record<string, string | number | boolean | EntityName>\n}\n\ntype ItemAttributes = {\n    customDisplayName?: string\n    customDescription?: string\n    /** Free-form data kept with the item. `bar: { fraction, colour? }` (0 to 1, hex colour) draws a bar under the item\'s slot. */\n    customAttributes?: Record<string, any>\n}\n\nenum WalkThroughType {\n    CANT_WALK_THROUGH = 0,\n    CAN_WALK_THROUGH = 1,\n    DEFAULT_WALK_THROUGH = 2,\n}\n\ntype WorldBlockChangedInfo = {\n    cause: "Paintball" | "FloorCreator" | "Sapling" | "StemFruit" | "MeltingIce" | "Explosion" | "AutoShape" | "FluidFlow" | null\n    /** Cause FluidFlow: the cell the fluid flows in from, so a claim can let its own water flow within it */\n    flowFrom?: [number, number, number]\n}\n\ntype DamageInfo = {\n    cause: "Melee" | "Projectile" | "Gun" | "Explosion" | "Spikes" | "Fall" | "Stomp" | "Thorns" | "Effect" | null\n}\n\ntype EarthSkyBox = {\n    type: "earth"\n    inclination?: number\n    turbidity?: number\n    infiniteDistance?: boolean\n    luminance?: number\n    // Sky appearance (light intensity); higher = more saturated sky.\n    rayleigh?: number\n    // Mie scattering coefficient in [0, 0.1]; affects mieDirectionalG impact.\n    mieCoefficient?: number\n    // Amount of haze particles per Mie scattering theory.\n    mieDirectionalG?: number\n    // Distance of the sun from the active scene camera.\n    distance?: number\n    // When `useSunPosition` is true, this overrides `inclination` + `azimuth`.\n    sunPosition?: Vec3\n    useSunPosition?: boolean\n    xCameraOffset?: number\n    yCameraOffset?: number\n    zCameraOffset?: number\n    // Direction the sky considers "up"; defaults to [0, 1, 0].\n    up?: Vec3\n    // Dither the sky to reduce visible banding.\n    dithering?: boolean\n    azimuth?: number\n    // Not part of sky model by default; heavily tint to a vertex color\n    vertexTint?: Vec3\n}\n\ntype ShopItem = {\n    image: string\n    cost?: number\n    currency?: string\n    amount?: number // Display amount shown on the shop tile image (0 and 1 are not displayed)\n    imageColour?: string\n    canBuy?: boolean\n    isSelected?: boolean\n    buyButtonText?: string | CustomTextStyling\n    customTitle?: string | CustomTextStyling\n    description?: string | CustomTextStyling\n    onBoughtMessage?: string | CustomTextStyling\n    redDot?: boolean\n    forceRemoveRedDot?: boolean\n    badge?: { text: string | CustomTextStyling; type: ShopItemBadgeType }\n    userInput?: ShopItemUserInput\n    enchant?: {\n        tier: EnchantmentTier\n        enchantments: Partial<Record<EnchantmentPerk, number>>\n        enchantmentData?: Record<string, { icon?: string; description?: string }>\n    }\n    sell?: boolean // Optional, defaults to false. If true, the sign of "cost" is flipped. So a "cost" of -25 would give the player 25 currency AND be displayed as "25" (instead of -25)\n    sortPriority?: number // Descending, bigger number means closer to the top\n    hidden?: boolean\n    smp?: SmpShopItemMeta // Set by the SMP marketplace plugin only, for its own shop screens\n    loadout?: LoadoutShopItemMeta // Set by Cube Warfare only, for its loadout screen\n    bedwars?: BedwarsShopItemMeta // Set by classic Bedwars only, for its shop skin\n    // Set by Bloxd games only, on an item whose button offers HyperRank: what the item shows instead where the player\'s page\n    // can\'t sell it (CrazyGames, an app without store billing), such as greyed with no offer, or `hidden` for an item that\n    // is only the offer (not drawn; its category\'s tab and the shop button still count it, so never put one alone in a category)\n    ifHyperRankUnsold?: Pick<ShopItem, "canBuy" | "buyButtonText" | "customTitle" | "description" | "hidden">\n}\n\ntype ShopItemUserInput =\n    | { type: "text"; placeholderText?: string; wordCharsOnly?: boolean; initialValue?: string } // wordCharsOnly defaults to false. If true, only allows \\w character (alphanumeric and _). initialValue always takes precedence as the text input value when set.\n    | { type: "number"; placeholderText?: string; initialValue?: string }\n    | {\n            type: "dropdown"\n            dropdownOptions: (string | { option: string; cost: number })[]\n            shouldResetSelectionOnOptionsChange?: boolean // Defaults to false. If true, the selection will reset to the first option when dropdownOptions changes.\n            initialValue?: string\n            autoSubmit?: boolean // Defaults to false. If true, the dropdown will automatically submit when the user selects an option.\n      }\n    | { type: "player"; excludedPlayers?: PlayerId[] } // Defaults to excluding the current player\n    | { type: "color"; initialValue?: string }\n\ntype ShopCategoryConfig = Partial<{\n    autoSelectCategory: boolean\n    customTitle: string // Supports translation keys and ordinary text\n    redDot: boolean\n    forceRemoveRedDot: boolean\n    sortPriority: number\n    description: string | CustomTextStyling\n    smp: SmpShopCategoryKind // Set by the SMP marketplace plugin with its dedicatedUi option only: clients draw this category\'s body with the marketplace\'s own screens\n    loadout: LoadoutShopCategory // Set by Cube Warfare only: clients draw its loadout categories as one loadout screen\n    bedwars: BedwarsShopCategory // Set by classic Bedwars only: clients draw a shop holding any as its icon tabs and tiles, others as tabs after them\n}>\n\ntype MobSpawnOpts<TMobType extends MobType> = Partial<{\n    mobHerdId: MobHerdId\n    spawnerId: PlayerId\n    mobDbId: MobDbId\n    name: string\n    playSoundOnSpawn: boolean\n    variation: MobVariation<TMobType>\n    physicsOpts: Partial<{\n        width: number\n        height: number\n        collidesEntities: boolean\n    }>\n}>\n\ntype MeshEntityOpts = {\n    Box: CommonMeshEntityOpts & {\n        width: number\n        height: number\n        depth: number\n        diffuseColor?: number[]\n        emissiveColor?: number[]\n        backFaceCulling?: boolean // Default true\n        texture?: string // Can be a blockname. Wraps every one block\n        faceUV?: number[][]\n        animateTexture?: boolean // If true, `texture` must be an animated block name (e.g. "Lava", "Red Portal") and the Box cycles through its frames.\n    }\n    BloxdBlock: CommonMeshEntityOpts & {\n        blockName: BlockNameOrId\n        size: number | [number, number, number]\n        /** Enchantment sheen, drawn only when attached to an entity node, as a worn glider is. */\n        enchantmentTier?: EnchantmentTier\n    }\n    Person: CommonMeshEntityOpts & {\n        size?: number\n        textures?: Partial<Cosmetics>\n        pose?: PlayerPose\n    }\n    Leaderboard: LeaderboardMeshOpts\n    ParticleEmitter: MeshParticleSystemOpts\n}\n\ntype CommonMeshEntityOpts = {\n    hideDist?: number\n    meshOffset?: number[]\n    autoRotate?: boolean\n    lineToEId?: EntityId // EntityId to connect to using a line\n}\n\ntype MeshEntityPhysicsOpts = {\n    doPhysics: boolean\n    onCollideTerrain?: () => void // Unsupported for custom code\n    collidesEntities?: boolean\n    collideBits?: number // bitmask category of this entity\n    collideMask?: number // bitmask category of entities this entity collides with\n    heightExpandAmt?: number // expand hitbox height by this amount\n    widthExpandAmt?: number // expand hitbox width by this amount\n}\n\n/**\n * ANIMATION SCHEMA TYPES\n *\n * An animation schema describes how an entity should be positioned as time passes.\n * For each node in the entity\'s skeleton, we define an animation timeline.\n * A timeline is sequence of "key frames".\n * A keyframe represents an important position; if this is a jumping animation,\n * then an example of a keyframe would be the peak of the jump.\n *\n * When deciding how an entity should be positioned during an animation,\n * we will usually find ourselves between two keyframes.\n * For example, if our keyframes are at time fractions 0.0, 0.5 and 1.0,\n * and the current time fraction is 0.3, then we will need to find a middle ground\n * between the first and second keyframe.\n * This process is known as interpolating, or "lerping".\n * The default way of doing this is linear lerping; drawing a straight line between two points.\n * An alternative is splining; drawing a curve.\n */\nexport type AnimationSchema = {\n    animationDurationMs: number\n    loop?: LoopModeSchema\n    nodeAnimations?: NodeSkeletonAnimationSchema\n}\n\ntype LoopModeSchema = boolean | "hold-on-last-frame"\n\ntype NodeSkeletonAnimationSchema = Record<NodeName, NodeAnimationSchema>\n\ntype NodeAnimationSchema = {\n    timeline: AnimationTimelineSchema\n}\n\ntype AnimationTimelineSchema = KeyframeSchema[]\n\ntype KeyframeSchema = {\n    timeFraction: number\n    rotation?: LerpPointSchema // Rotations are assumed to be in radians.\n    position?: LerpPointSchema // Position offsets in mesh-local units; (0, 0, 0) means the node\'s rest pose.\n    scale?: LerpPointSchema // Multipliers of the node\'s own scale, clamped to -16..16; (1, 1, 1) leaves it as it is.\n}\n\n/**\n * "pre" and "post" points exist to allow for discontinuities.\n */\nexport type LerpPointSchema =\n    | Point\n    | {\n            lerpMode?: LerpModeSchema\n            point: Point\n      }\n    | {\n            lerpMode?: LerpModeSchema\n            pre: Point // When lerping towards a point, we lerp towards its pre.\n            post: Point // When lerping away from a point, we lerp away from its post.\n      }\n\n/**\n * "catmull-rom-spline" is a form of splining; drawing a curve between two points.\n */\nexport type LerpModeSchema = "linear" | "catmull-rom-spline"\n\n/**\n * BLOCKBENCH ANIMATION SCHEMA TYPES\n *\n * We support native Blockbench animations. It should just be a case of copying and pasting\n * the specific animation from the exported JSON file.\n *\n * Notable differences:\n * - Blockbench animations do not use time fractions. Instead, they use absolute time.\n * - The unit of time is seconds, not milliseconds.\n * - The angular unit is degrees, not radians.\n * - The x-axis is mirrored.\n */\nexport type BlockbenchAnimationSchema = {\n    animation_length: number // The duration of the animation in seconds.\n    loop?: BlockbenchLoopModeSchema\n    bones?: BlockbenchBonesAnimationSchema\n}\n\ntype BlockbenchLoopModeSchema = boolean | "hold_on_last_frame"\n\ntype BlockbenchBonesAnimationSchema = Record<NodeName, BlockbenchBoneAnimationSchema>\n\ntype BlockbenchBoneAnimationSchema = {\n    rotation?: BlockbenchAnimationTimelineSchema // Blockbench rotations are in degrees.\n    position?: BlockbenchAnimationTimelineSchema // Blockbench position offsets in mesh-local units; rest pose is (0, 0, 0).\n    // Multipliers of the node\'s own scale, clamped to -16..16; (1, 1, 1) leaves it as it is. A number scales every axis\n    // alike, as Blockbench writes a uniform scale.\n    scale?: BlockbenchAnimationTimelineSchema<Point | number>\n}\n\ntype BlockbenchAnimationTimelineSchema<P = Point> = P | Record<TimestampString, BlockbenchAnimationFrameSchema<P>>\n\n/**\n * "pre" and "post" points exist to allow for discontinuities.\n */\nexport type BlockbenchAnimationFrameSchema<P = Point> =\n    | P\n    | {\n            lerp_mode?: BlockbenchLerpModeSchema\n            pre?: P // When lerping towards a point, we lerp towards its pre.\n            post: P // When lerping away from a point, we lerp away from its post.\n      }\n\n/**\n * "catmullrom" is a form of splining; drawing a curve between two points.\n */\nexport type BlockbenchLerpModeSchema = "linear" | "catmullrom"\n\n/**\n * The timestamp of the keyframe in seconds.\n */\ntype TimestampString = string\n\ntype Point = Vec3\n\ntype CustomButtonType = {\n    id: string // Identifier for the button. Used in the callbacks onPlayerPressedButton and onPlayerReleasedButton.\n    icon: string // Icon to display for the button. Can be a font awesome icon such as "house" or a bloxd icon such as "Dirt".\n    keycode: string // Key to trigger the button. Use a keycode like "KeyR" for the letter R. Allowed keys are letters ("KeyA" to "KeyZ"), the number row ("Digit0" to "Digit9"), arrow keys ("ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight") and "Space", shown as "_" next to the button. A key keeps its usual action too, so Space also jumps for players who have not changed their jump key.\n    description?: string // Optional description for the button explaining what it does.\n}\n\ntype CustomButtonsType = CustomButtonType[]\n```\n'
-    }, {
-      id: "snippets",
-      title: "Snippets",
-      content: kF,
-      subsections: QF(kF)
-    }, {
-      id: "changelog",
-      title: "Changelog",
-      content: '# Changelog\n\nHere you can discover the latest changes to the API.\n\n### 24th November 2026\n- A `"follow"` [`gameCamera`](#clientOptions-gameCamera) takes `anchor: "eye"`, to watch another player through their eyes: it sits at their eye and looks where they look, their body hidden, e.g. `{ mode: "follow", target: otherPlayerId, anchor: "eye" }`. Its `offset` is now optional, 0 if left out.\n\n### 17th November 2026\n- Added the [`highlightedHotbarSlots`](#clientOptions-highlightedHotbarSlots) client option, to make hotbar slots pulse and show a player which item to use, e.g. `api.setClientOption(playerId, "highlightedHotbarSlots", [0])`. Set it to `[]` to stop.\n- A player who joins while an ad plays now enters the world only once the ad ends, so nothing can hurt them while they can\'t play. Turn this off in a round-based game with [`api.setJoinsWaitForAds(false)`](#apiReference-setJoinsWaitForAds), so a party\'s players are all in the lobby when a round starts. Games using the `@plugins/sessionBasedGame` plugin do this already.\n\n### 15th November 2026\n- Physics bodies now stop growing at 25 blocks wide and 90 tall, so a huge one can no longer freeze a world. [`api.setLifeformScale`](#apiReference-setLifeformScale) still grows the model by any scale, but past that size only the model grows: a player\'s body stops at scale 50. The same limit applies to a vehicle\'s `width` and `height` in [`api.setVehicleSetting`](#apiReference-setVehicleSetting), a collision box offset in [`api.setPlayerPhysicsState`](#apiReference-setPlayerPhysicsState), `physicsOpts` in [`api.attemptSpawnMob`](#apiReference-attemptSpawnMob), and the body of a mesh entity or item drop with physics. A mesh entity\'s collision box follows its body, so use `widthExpandAmt` and `heightExpandAmt` to make it bigger. Your code\'s log shows a warning the first time a value is capped.\n\n### 7th November 2026\n- A gun\'s `fireRate` is now the rate it fires at, and a `fireRate` gun stat override fires the gun at that rate. `api.getItemStat(null, gunName, "fireRate")` now gives TAR-21 128, Double Barrel 150, Striker-12 185, VSR 450 and FMR 450.\n- New `cadenceMs` gun stat: how fast spread recovers and shot sounds and the equip delay are paced, in ms; most guns use their fire interval, e.g. `{ fireRate: 300, cadenceMs: 150 }`.\n\n### 5th November 2026\n- Added the [`gameCamera`](#clientOptions-gameCamera) client option, to take over a player\'s camera for top-down games, map flyovers, security cameras, spectating and cutscenes. Set its `mode`:\n  - `"fixed"` stands still at a `position`, e.g. `{ mode: "fixed", position: [0, 30, 0], lookAt: playerId }`.\n  - `"follow"` moves with the player or another entity at an `offset`, e.g. a top-down view with `{ mode: "follow", offset: [0, 20, 5] }`, or `{ mode: "follow", target: otherPlayerId, offset: [0, 3, -6], offsetSpace: "target", avoidTerrain: true }` to spectate from behind.\n  - `"path"` flies through `keyframes` of `{ timeMs, position, lookAt }`.\n  - `"frame"` keeps several players or positions in view, e.g. `{ mode: "frame", targets: api.getPlayerIds().slice(0, 64) }`.\n  - `"default"` goes back to the player\'s own camera.\n- Every camera takes `blendInMs` to glide there from the current view, and the others take `fov` in degrees, `playerLook` to let the mouse look around, and `playerFacing` to choose which way the player turns while walking. To replay the same path, set another camera first.\n- For cutscenes, every camera also takes `transition` to fade through a colour instead of blending, `letterbox: true` for black bars at the top and bottom of the screen, and `hideHud: true` to hide the HUD, e.g. `{ mode: "path", keyframes, transition: { outMs: 500, holdMs: 250, inMs: 600 }, letterbox: true, hideHud: true }`, then `{ mode: "default", transition: { outMs: 500, holdMs: 250, inMs: 600 } }` to fade back to the player\'s own camera.\n- [`customButtons`](#clientOptions-customButtons) can now use `"Space"` as a button\'s `keycode`, shown as `_` next to the button, e.g. `{ id: "dash", icon: "bolt", keycode: "Space" }`. Space also jumps for players who have not changed their jump key.\n\n### 2nd November 2026\n- Colours in `CustomTextStyling` and text styles (`color` / `colour`, and a `ProgressBar`\'s `colours` and `backgroundColour`) must now be plain CSS colours: a name, hex or `rgb()`/`hsl()`-style colour, e.g. `"red"`, `"#ff0000"` or `"rgba(255, 0, 0, 0.5)"`, optionally followed by stop positions in a `ProgressBar`\'s `colours`, e.g. `"red 30%"`. Values with other CSS functions, such as `url()`, are refused with an error.\n\n### 26th October 2026\n- Added the [`lockHeadToBody`](#entitySettings-lockHeadToBody) entity setting. Set it on a mob, player or Person mesh entity to make it turn as one piece, so [`api.setEntityRotation`](#apiReference-setEntityRotation) sets where its whole body faces rather than turning its head first, e.g. `api.setTargetedPlayerSettingForEveryone(eId, "lockHeadToBody", true)`.\n- [`api.setMobAiState`](#apiReference-setMobAiState) takes an optional `{ hold: true }` to keep a mob in the state you set until you set another one: it won\'t time out, react to nearby players or fight back when hit. It still leaves the state if its target leaves the game or turns invisible, or if it is tamed. For example, `api.setMobAiState(mobId, "watching", { targetId: playerId }, { hold: true })` keeps a mob watching a player.\n\n### 23rd October 2026\n- Added the `@plugins/dialogue` plugin, whose `sayDialogue` shows a player a line for a while, 6 seconds by default, and `clearDialogue` hides it early. See the [dialogue how-to](#howTo-Dialogue) for examples.\n- The new [Dialogue Voices](#dialogueVoices) page lists every voice preset and explains how to build a custom `SpeechSynth`. Its dialogue editor lets you start from a preset, tune the voice, type a line to hear it read out, and copy the code.\n- Each docs page can now be copied as Markdown, or opened in ChatGPT or Claude to ask about it, from the buttons in its header. AI tools can also read every page as Markdown at `/docs/<page>.md`, with an index of them all at [bloxd.io/llms.txt](https://bloxd.io/llms.txt).\n\n### 22nd October 2026\n- The docs have a new home at [bloxd.io/docs](https://bloxd.io/docs), with a page for every reference, setting list, How-To and asset list, in light and dark themes and laid out for phones too.\n- New pages: [Getting started](#readme) explains code blocks, boards and World Code, [Snippets](#snippets) collects short examples to copy, and [Types](https://bloxd.io/docs/types), on the site, explains every type the reference mentions.\n- Press Ctrl K, or \u2318 K on a Mac, to search every method, callback, setting, guide and asset name, landing right on it.\n- Methods, callbacks and settings are cards you can filter and copy from. Hover a type in a signature to see what it is, and each card links to the guides that use it and the changelog entries that mention it. Deprecated methods are marked.\n- Asset pages show what each name looks like or sounds like: particle effects play live, sounds and songs play in a player with a scrubber and volume, NPC skins and poses are shown as the game draws them, and blocks and items show their textures.\n- The [Icons](#icons) page has a `CustomTextStyling` editor: add parts from a list, edit their styles and icons, and copy the code.\n- Every QTE can be played on the [QTEs](#qte) page, with its sensible defaults.\n- Added the [`dialogue`](#clientOptions-dialogue) client option! Set it to show a player a line of dialogue below the crosshair, revealed word by word in a voice, with the speaker\'s name above it, e.g. `api.setClientOption(playerId, "dialogue", { line: "Welcome!", speakerName: "Guide", voice: "regular" })`. Set it to `null` to hide the line.\n  - `voice` takes a preset, `"soft"`, `"regular"`, `"dark"`, `"high-pitched"`, `"gruff"`, `"lively"`, `"posh"` or `"mechanical"`, or a `SpeechSynth` that sets every parameter. Leave it out for a silent line.\n  - `[[Item Name]]` in a line shows that item\'s icon inline.\n\n### 16th October 2026\n- The damage callbacks ([`onPlayerDamagingOtherPlayer`](#callbacks-onPlayerDamagingOtherPlayer), [`onPlayerDamagingMob`](#callbacks-onPlayerDamagingMob), [`onMobDamagingPlayer`](#callbacks-onMobDamagingPlayer), [`onMobDamagingOtherMob`](#callbacks-onMobDamagingOtherMob)) now receive a last `damageInfo` argument whose `cause` says what dealt the hit: `"Melee"`, `"Projectile"`, `"Gun"`, `"Explosion"`, `"Spikes"`, `"Fall"`, `"Stomp"`, `"Thorns"` or `"Effect"`, or `null` when unknown. Use it to tell a swing of a held item from that item going off, e.g. a punch with a Mining Grenade in hand from a Mining Grenade\'s blast.\n- [`api.attemptApplyDamage`](#apiReference-attemptApplyDamage) takes an optional `damageCause`, passed on to those callbacks.\n\n### 30th September 2026\n- `interactable` now gives mobs the same interaction priority as mesh entities: `onPlayerAltAction` runs before held-item actions. Native harvesting, mounting and pet actions are disabled while the setting is true; leave it false for ordinary mob behaviour.\n\n### 29th September 2026\n- Added project schematics to World Code! Use the `+` beside "Schematics" in the Code Editor to upload a `.bloxdschem` file or choose a snapshot from your profile. Projects support up to five schematics.\n- Added [`api.setChunkAsSchematic`](#apiReference-setChunkAsSchematic) to replace one complete chunk, including air and block data. Positions are block coordinates selecting their containing chunks, like `copyChunk`.\n- Added [`api.getSchematicDimensions()`](#apiReference-getSchematicDimensions) to read a schematic\'s stored `[x, y, z]` dimensions, including selection padding.\n- `@plugins/sessionBasedGame` maps and lobbies now accept `source: { schematic: "maps/arena.bloxdschem" }` as an alternative to a world rectangle. Maps are pasted directly and must fit the available placement and block-data budgets.\n- Schematic saved from profiles are **snapshots** - you must update the schematic in the world/custom game if you edit the linked schematic otherwise.\n- See the [project schematics how-to](#howTo-Project schematics) for examples and details.\n\n### 10th September 2026\n- Added the `interactable` entity setting. Set it on a mesh entity or a mob (e.g. `api.setTargetedPlayerSettingForEveryone(eId, "interactable", true)`) to make alt actioning it count as an interaction: the alt action is consumed, so a held block isn\'t placed through the entity and a held throwable isn\'t used, and `onPlayerAltAction` fires with the entity as the target. Leave it off for decorative entities, or they will swallow player input. It also makes the entity pickable, so an entity can be `interactable` with `canAttack` off: the player\'s aim lands on it and interacting works, but swinging or shooting at it does nothing. On a mob it applies alongside the usual mounting and taming behaviour rather than replacing it, though there a held throwable or consumable is still used in preference to interacting.\n- Entities marked `interactable` now show an interaction prompt by the crosshair while a player is looking at them, showing the key bound to the interact action (`E` by default) so players can tell which input to use. Set the new `interactionPrompt` entity setting to replace the label beside that key, e.g. `api.setTargetedPlayerSettingForEveryone(eId, "interactionPrompt", "Open Shop")`, and leave it off for the default "Interact". It takes plain text or `CustomTextStyling`, and describes what interacting does rather than which button to press, since the engine draws the key itself. Not shown on touchscreens, where a tap needs no prompt.\n\n### 8th September 2026\n- Added first-party plugins!\n  - You can import helper scripts to help you from `@plugins`\n    - E.g. `import { setTimeout } from "@plugins/helpers"`\n  - See the [plugins how-to](#howTo-Plugins) for more information.\n\n  - The biggest example of this is **Session-Based Game**, a helper to help you create a game with mini-matches, like Bedwars/Skywars etc.\n    - `import { createGame } from "@plugins/sessionBasedGame"` to check it out\n    - See the [SessionBasedGame how-to](#howTo-Building a SessionBasedGame) for more information.\n\n### 28th August 2026\n- Added vehicle spawn callbacks:\n    - [`onPlayerAttemptSpawnVehicle`](#callbacks-onPlayerAttemptSpawnVehicle)\n    - [`onWorldAttemptSpawnVehicle`](#callbacks-onWorldAttemptSpawnVehicle)\n    - [`onPlayerSpawnVehicle`](#callbacks-onPlayerSpawnVehicle)\n    - [`onWorldSpawnVehicle`](#callbacks-onWorldSpawnVehicle)\n    - [`onVehicleDespawned`](#callbacks-onVehicleDespawned)\n- Added [`onEntityDeleted`](#callbacks-onEntityDeleted), called whenever any non-player entity is deleted.\n\n### 27th August 2026\n- Added [`api.attemptSpawnVehicle`](#apiReference-attemptSpawnVehicle) to spawn rideable vehicles (boats, karts, cars) which players can mount with an alt action.\n\n### 18th August 2026\n- Added TypeScript support to World Code!\n  - Rename your file from `index.js` to `index.ts` to use TypeScript files!\n  - Import some of our types from `@bloxd`\n    - E.g. `import type { PlayerId } from "@bloxd"`\n  - Use your own types!\n  - Type Checking is supported and errors will show if you use incorrect types.\n\n- Multiple files are supported! Split your code across multiple files for better readability!\n  - Create `.js` and `.ts` files\n  - Use `import` / `export` syntax to be able to import files across between versions\n  - `index.js` or `index.ts` MUST be where your callbacks are stored and cannot be imported anywhere else.\n  - `require()` syntax technically works although isn\'t type-safe.\n\n- Increased total code size from 64k characters to 512k characters.\n\n- Added variations to custom games!\n    - Each custom game can now have multiple variations, with `default` being the default variation.\n    - [`api.getVariation`](#apiReference-getVariation)\n    - [`api.matchmakeToVariation`](#apiReference-matchmakeToVariation)\n    - See the [variations doc](#howTo-Variations) for more information.\n\n### 11th August 2026\n- Added currency API:\n    - [`api.setCurrency`](#apiReference-setCurrency)\n    - [`api.getCurrency`](#apiReference-getCurrency)\n    - [`api.deleteCurrency`](#apiReference-deleteCurrency)\n    - [`api.getCurrencyAmount`](#apiReference-getCurrencyAmount)\n    - [`api.setCurrencyAmount`](#apiReference-setCurrencyAmount)\n    - [`api.giveCurrencyAmount`](#apiReference-giveCurrencyAmount)\n    - These currencies can be used in the `currency` field in the Shop to automatically deduct currency on purchase.\n    - These can also be persisted across sessions.\n\n### 10th August 2026\n- Added to the UI Request System:\n    - [`api.addUiRequestPopup`](#apiReference-addUiRequestPopup)\n\n### 7th August 2026\n- Added UI Request System:\n    - [`api.addUiRequest`](#apiReference-addUiRequest)\n    - [`api.deleteUiRequest`](#apiReference-deleteUiRequest)\n    - [`onUiRequestResponded`](#callbacks-onUiRequestResponded)\n\n### 20th July 2026\n- New mob settings:\n    - [`runningJumpInfo`](#mobSettings-runningJumpInfo)\n    - [`runningRandomFacingInfo`](#mobSettings-runningRandomFacingInfo)\n    - [`runningSlideInfo`](#mobSettings-runningSlideInfo)\n    - [`walkingJumpInfo`](#mobSettings-walkingJumpInfo)\n    - [`walkingRandomFacingInfo`](#mobSettings-walkingRandomFacingInfo)\n    - [`walkingSlideInfo`](#mobSettings-walkingSlideInfo)\n\n### 13th July 2026\n- Added new [`bridgeInfo`](#mobSettings-bridgeInfo) mob setting to make mobs build bridges or leave trails, e.g.:\n```js\nbridgeInfo: {\n    blockToPlace: "Bricks",\n    mustBeGrounded: false,\n    yOffset: -1,\n},\n```\n\n### 26th June 2026\n- Added new client options for custom game UI:\n    - [`middleTextTop`](#clientOptions-middleTextTop)\n    - [`headerChips`](#clientOptions-headerChips)\n- Added ProgressBar support to options that accept a CustomTextStyling\n    - e.g. `["Loading", { type: "ProgressBar", progress: 0.5 }]`\n\n### 15th June 2026\n- Added new client options for adjusting the third person camera:\n    - [`cameraRotationOffset`](#clientOptions-cameraRotationOffset)\n    - [`cameraPositionOffset`](#clientOptions-cameraPositionOffset)\n\n### 11th June 2026\n- Added the ability to get and set scale for lifeforms (players, mobs)\n    - [`api.getLifeformScale`](#apiReference-getLifeformScale)\n    - [`api.setLifeformScale`](#apiReference-setLifeformScale)\n\n- Added new block standing callbacks:\n    - This is to prevent having to use `onBlockStand`, which eats into your runtime limit significantly due to its high frequency of being called\n    - [`onBlockStandStart`](#callbacks-onBlockStandStart)\n    - [`onBlockStandStop`](#callbacks-onBlockStandStop)\n\n- Added `isReceiveDamageCooldownGlobal` [client option](#clientOptions-isReceiveDamageCooldownGlobal) and [mob setting](#mobSettings-isReceiveDamageCooldownGlobal)\n\n### 10th June 2026\n- Added [`showChatBubbles`](#clientOptions-showChatBubbles) client option\n- Added [`useRespawnButton`](#clientOptions-useRespawnButton) client option\n- Added [`multilineTextBox`](#entitySettings-multilineTextBox) entity setting\n- Added [`lobbyLeaderboardTags`](#entitySettings-lobbyLeaderboardTags) entity setting\n\n### 18th May 2026\n- Added the ability to change the gamemode of a player\n    - [`api.setPlayerGamemode`](#apiReference-setPlayerGamemode)\n    - [`api.getPlayerGamemode`](#apiReference-getPlayerGamemode)\n- Added the ability to queue text to be displayed in different places on the screen\n    - [`api.queueMiddleTextLower`](#apiReference-queueMiddleTextLower)\n    - [`api.queueMiddleTextUpper`](#apiReference-queueMiddleTextUpper)\n    - [`api.queueCrosshairText`](#apiReference-queueCrosshairText)\n    - [`api.getQueuedStatus`](#apiReference-getQueuedStatus)\n    - [`api.removeFromQueue`](#apiReference-removeFromQueue)\n\n### 15th May 2026\n- Significantly increased runtime limit - interrupts should be less frequent\n- Added [`api.isNearInterrupt`](#apiReference-isNearInterrupt)\n\n### 12th May 2026\n- Added new client option [`groundArrowPath`](#clientOptions-groundArrowPath)\n\n### 11th May 2026\n- Added Changelog\n- Added a bunch of new API Methods:\n    - [`api.addCustomKillfeedMessage`](#apiReference-addCustomKillfeedMessage)\n    - [`api.deleteAllItems`](#apiReference-deleteAllItems)\n    - [`api.findItem`](#apiReference-findItem)\n    - [`api.findStandardChestItem`](#apiReference-findStandardChestItem)\n    - [`api.getEffectLevel`](#apiReference-getEffectLevel)\n    - [`api.getItemDropName`](#apiReference-getItemDropName)\n    - [`api.getItemIDsOverlappingWithPlayer`](#apiReference-getItemIDsOverlappingWithPlayer)\n    - [`api.getMobDbId`](#apiReference-getMobDbId)\n    - [`api.hasEffect`](#apiReference-hasEffect)\n    - [`api.preventFallDamageNextGrounding`](#apiReference-preventFallDamageNextGrounding)\n    - [`api.removeItemNameFromStandardChest`](#apiReference-removeItemNameFromStandardChest)\n    - [`api.resetCanChangeBlock`](#apiReference-resetCanChangeBlock)\n    - [`api.resetCanPickUpItem`](#apiReference-resetCanPickUpItem)\n    - [`api.setOtherEntitySettingToDefault`](#apiReference-setOtherEntitySettingToDefault)\n    - [`api.updateMeshParticleSystems`](#apiReference-updateMeshParticleSystems)\n\n### 7th May 2026\n- Added [`api.copyChunk`](#apiReference-copyChunk)\n- Added [`onPlayerToggledShopMenu`](#callbacks-onPlayerToggledShopMenu)\n\n### 28th April 2026\n- Doubled code block size (16000 -> 32000)\n- \'Hide World Code\' option renamed to \'Hide Code\' and also hides code of Code Blocks\n- New [docs page!](https://bloxd.io/docs)\n\n### 23rd April 2026\n- Added [`api.matchmakePlayer`](#apiReference-matchmakePlayer)\n- Added per-item gun stats in `customAttributes.gunStats`\n\n### 21st April 2026\n- Added database methods to write persisted data to be saved between sessions.\n- There are two sections of database values:\n    - Lobby\n        - [`api.getLobbyDBValue`](#apiReference-getLobbyDBValue)\n        - [`api.setLobbyDBValue`](#apiReference-setLobbyDBValue)\n        - [`api.deleteLobbyDBValue`](#apiReference-deleteLobbyDBValue)\n        - [`api.deleteAllLobbyDBValues`](#apiReference-deleteAllLobbyDBValues)\n        - Writes data that is persisted to the *lobby*, whether it\'s a worlds lobby or a lobby within a custom game\n    - Player\n        - [`api.getDBValue`](#apiReference-getDBValue)\n        - [`api.setDBValue`](#apiReference-setDBValue)\n        - [`api.deletePlayerDBValue`](#apiReference-deletePlayerDBValue)\n        - [`api.deleteAllPlayerDBValues`](#apiReference-deleteAllPlayerDBValues)\n        - Writes data that is persisted to the player. For custom games, this data persists *between* lobbies\n\n### 16th April 2026\n- Added [`api.setItemStat`](#apiReference-setItemStat)\n\n### 11th April 2026\n- The Code Editor now supports **collaborative editing**\n    - You can now simultaneously code with your other fellow coders at the same time! Hop into a code block or World Code together to simultaneously create the best World or the best Custom Game ever!!\n\n### 7th April 2026\n- New Code Editor UI! Syntax Highlighting, Autocomplete, Error Checking, and more!\n\n### 25th March 2026\n- Increased world code size from 16000 to 64000 characters\n\n### 24th March 2026\n- Added mesh entities!\n    - [`api.attemptCreateMeshEntity`](#apiReference-attemptCreateMeshEntity)\n    - [`api.updateMeshEntity`](#apiReference-updateMeshEntity)\n    - [`api.deleteMeshEntity`](#apiReference-deleteMeshEntity)\n- Added throwables!\n    - [`api.attemptCreateThrowable`](#apiReference-attemptCreateThrowable)\n    - [`api.deleteThrowable`](#apiReference-deleteThrowable)\n\n### 23rd March 2026\n- Added the ability to open and close chests for players, going beyond reach distance to open chests from far away\n    - [`api.openChestForPlayer`](#apiReference-openChestForPlayer)\n    - [`api.closeChestForPlayer`](#apiReference-closeChestForPlayer)\n\n### Previous Changes\n- For previous changes, see the [code-api](https://github.com/Bloxdy/code-api) repository or #dev-log in the Bloxd Discord server'
-    }, {
-      id: "howTo",
-      title: "How-Tos",
-      content: GF,
-      subsections: QF(GF)
-    }, {
-      id: "apiReference",
-      title: "API Reference",
-      content: bF,
-      subsections: QF(bF)
-    }, {
-      id: "callbacks",
-      title: "Callbacks",
-      content: KF,
-      subsections: QF(KF)
-    }, {
-      id: "clientOptions",
-      title: "Client Options",
-      content: sF,
-      subsections: QF(sF)
-    }, {
-      id: "entitySettings",
-      title: "Entity Settings",
-      content: AF,
-      subsections: QF(AF)
-    }, {
-      id: "mobSettings",
-      title: "Mob Settings",
-      content: uF,
-      subsections: QF(uF)
-    }, {
-      id: "vehicleSettings",
-      title: "Vehicle Settings",
-      content: iF,
-      subsections: QF(iF)
-    }, {
-      id: "meshEntities",
-      title: "Mesh Entities",
-      content: '# Mesh Entities, Throwables & Node Mesh Attachment\n\nMesh entities are server-created 3D objects whose position is synced with all clients. Throwables are a specialised subset that use the engine\'s built-in projectile physics. Node mesh attachment lets you attach additional meshes to specific bones/nodes of an existing entity (e.g. a weapon on a player\'s hand).\n\n## Limits\n\n- `attemptCreateMeshEntity` returns `null` instead of throwing once the lobby reaches the limit for the entity it would create: 400 without physics (audio entities count too), 100 with physics (throwables count too).\n- Separately, each player sees only the nearest 100 mesh entities of one kind (the mesh type, or the block name for a `BloxdBlock`); farther ones are hidden.\n\n---\n\n## Mesh Entities\n\n### Mesh Types\n\nThe following mesh types are available, each with different options:\n\n- **`Box`**\n- **`BloxdBlock`**\n- **`Person`**\n- **`Leaderboard`**\n- **`ParticleEmitter`**\n\n#### `Box`\n\n```ts\ntype BoxOpts = {\n    hideDist?: number\n    meshOffset?: number[]\n    autoRotate?: boolean\n    lineToEId?: EntityId // EntityId to connect to using a line\n    width: number\n    height: number\n    depth: number\n    diffuseColor?: number[]\n    emissiveColor?: number[]\n    backFaceCulling?: boolean // Default true\n    texture?: string // Can be a blockname. Wraps every one block\n    faceUV?: number[][]\n    animateTexture?: boolean // If true, `texture` must be an animated block name (e.g. "Lava", "Red Portal") and the Box cycles through its frames.\n}\n```\n\n#### `BloxdBlock`\n\n```ts\ntype BloxdBlockOpts = {\n    hideDist?: number\n    meshOffset?: number[]\n    autoRotate?: boolean\n    lineToEId?: EntityId // EntityId to connect to using a line\n    blockName: BlockNameOrId\n    size: number | [number, number, number]\n    enchantmentTier?: EnchantmentTier // Enchantment sheen, drawn only when attached to an entity node, as a worn glider is.\n}\n```\n\n#### `Person`\n\n```ts\ntype PersonOpts = {\n    hideDist?: number\n    meshOffset?: number[]\n    autoRotate?: boolean\n    lineToEId?: EntityId // EntityId to connect to using a line\n    size?: number\n    textures?: Partial<Cosmetics>\n    pose?: PlayerPose\n}\n```\n\n#### `Leaderboard`\n\n```ts\ntype LeaderboardOpts = {\n    hideDist?: number\n    meshOffset?: number[]\n    autoRotate?: boolean\n    lineToEId?: EntityId // EntityId to connect to using a line\n    leaderboard: string\n    window?: LeaderboardWindow // Which board it ranks. Defaults to allTime.\n    title?: string\n    scoreLabel?: string\n    size?: number // Uniform scale of the 2.5 by 3.75 block board. Defaults to 1.\n    width?: number // Absolute width in blocks, overriding the width derived from size.\n    height?: number // Absolute height in blocks, overriding the height derived from size.\n}\n```\n\n#### `ParticleEmitter`\n\n```ts\ntype ParticleEmitterOpts = {\n    texture: string\n    minLifeTime: number\n    maxLifeTime: number\n    minEmitPower: number\n    maxEmitPower: number\n    minSize: number\n    maxSize: number\n    gravity: number[]\n    velocityGradients: VelocityGradient[]\n    colorGradients: TimeColorGradient[] | RandomColorGradient[]\n    blendMode: ParticleSystemBlendMode\n    hideDist?: number\n    meshOffset?: number[]\n    autoRotate?: boolean\n    lineToEId?: EntityId // EntityId to connect to using a line\n    height: number\n    width: number\n    depth: number\n    emitRate: number\n    followTargetMeshOffset?: boolean // Include the followed lifeform\'s visual offset, including its vehicle seat.\n    emitterShape?: "box" | "ring" // Ring emits radially from the perimeter; width/depth set its diameters, height its thickness.\n    dir1?: number[]\n    dir2?: number[]\n}\n```\n\n### Creating a Mesh Entity\n\n```ts\n/**\n * Try to create a mesh entity. This creates an entity whose mesh position is synced with clients.\n * Set entity position using setPosition\n * There is a limit to the number of mesh entities that can be created: 400 without physics (audio entities count too), 100 with physics (throwables count too).\n * Separately, each player sees only the nearest 100 mesh entities of one kind (the mesh type, or the block name for a BloxdBlock); farther ones are hidden.\n *\n * @param {MeshType} type\n * @param {MeshEntityOpts[MeshType]} opts\n * @param {string} [name] - The default name for the nametag\n * @param {MeshEntityPhysicsOpts} [physicsOptions] - Physics Options. With doPhysics, the physics body is at most 25 blocks across, however big the mesh; the entity collision box is the body grown by widthExpandAmt and heightExpandAmt.\n * @param {EntityId} [initiatorId] - The entity that initiated the creation of the mesh entity.\n * @returns {EntityId | null} - null if the entity creation failed, otherwise the entity ID.\n */\nattemptCreateMeshEntity(type, opts, name, physicsOptions, initiatorId)\n```\n\nUse `api.setPosition()` to move the entity after creation.\n\n#### Examples\n\nCreate a red box:\n\n```ts\nconst boxId = api.attemptCreateMeshEntity("Box", {\n    width: 1,\n    height: 1,\n    depth: 1,\n    diffuseColor: [255, 0, 0],\n})\nif (boxId) {\n    api.setPosition(boxId, 10, 50, 10)\n}\n```\n\nCreate a Bloxd block mesh:\n\n```ts\nconst blockId = api.attemptCreateMeshEntity("BloxdBlock", {\n    blockName: "Block of Diamond",\n    size: 1,\n})\n```\n\nCreate a person mesh:\n\n```ts\nconst personId = api.attemptCreateMeshEntity("Person", {\n    size: 1,\n    pose: "standing",\n    textures: { head: "trader_black" },\n}, "Bedwars Merchant")\n```\n\nCreate a mesh entity with physics:\n\n```ts\nconst physicsBoxId = api.attemptCreateMeshEntity(\n    "Box",\n    { width: 0.5, height: 0.5, depth: 0.5, diffuseColor: [0, 255, 0] },\n    "",\n    {\n        doPhysics: true,\n        collidesEntities: true,\n        collideBits: 1,\n        collideMask: 1,\n    },\n)\n```\n\n### Updating a Mesh Entity\n\n```ts\n/**\n * Update a mesh entity. If used on a non-mesh entity, will do nothing.\n *\n * @param {EntityId} eId\n * @param {MeshType} type\n * @param {MeshEntityOpts[MeshType]} opts\n * @returns {void}\n */\nupdateMeshEntity(eId, type, opts)\n```\n\n```ts\napi.updateMeshEntity(boxId, "Box", {\n    width: 2,\n    height: 2,\n    depth: 2,\n    diffuseColor: [0, 0, 255],\n})\n```\n\n### Deleting a Mesh Entity\n\n```ts\n/**\n * Delete a mesh entity\n *\n * @param {EntityId} eId\n * @returns {boolean} - whether the api successfully deleted the meshEntity\n */\ndeleteMeshEntity(eId)\n```\n\n```ts\napi.deleteMeshEntity(boxId)\n```\n\n---\n\n## Throwables\n\nThrowables use the engine\'s built-in projectile system. Each throwable item has predefined velocity, damage, and gravity. You can multiply these defaults with the `velocityMult`, `damageMult`, and `gravityMult` parameters.\n\n### Creating a Throwable\n\n```ts\n/**\n * Try to create a throwable entity.\n * Similar to creating a mesh entity and uses the same rate limiting.\n * However, this uses the predefined throwables system and physics used by throwable items with the game\n * Each throwable item has its own behaviour already, including default velocity, damage and gravity multipliers.\n *\n * @param {EntityId} throwerEId\n * @param {ThrowableItem} itemName - Must be an Item that is usually throwable in-engine\n * @param {[number, number, number]} position - Starting position\n * @param {[number, number, number]} direction\n * @param {number} [velocityMult] - Multiplier for the default velocity of the throwable item\n * @param {number} [damageMult] - Multiplier for the default damage of the throwable item\n * @param {number} [gravityMult] - Multiplier for the default gravity of the throwable item\n * @param {ItemAttributes} [attributes] - item attributes (currently used only for the "Boomerag" item)\n * @returns {string} - null if throwable creation failed, otherwise the entity ID.\n */\nattemptCreateThrowable(throwerEId, itemName, position, direction, velocityMult, damageMult, gravityMult, attributes)\n```\n\n#### Example\n\n```ts\nconst pos = api.getPosition(playerId)\nconst { dir } = api.getPlayerFacingInfo(playerId)\nconst throwableId = api.attemptCreateThrowable(\n    playerId,\n    "Fireball",\n    [pos[0], pos[1] + 1.5, pos[2]],\n    dir,\n    2,    // double velocity\n    1.5,  // 1.5x damage\n)\n```\n\n### Deleting a Throwable\nSome throwables are deleted automatically when they hit a block or entity, or despawn after a certain time. You can delete them manually with this method.\n\n```ts\n/**\n * Delete a throwable entity before it automatically removes itself.\n *\n * @param {EntityId} eId\n * @returns {boolean} - true if the entity was deleted, false if it was not a throwable entity\n */\ndeleteThrowable(eId)\n```\n\n```ts\napi.deleteThrowable(throwableId)\n```\n\n---\n\n## Node Mesh Attachment\n\nAttach or detach a mesh to a specific node ("bone") of an entity. This is useful for attaching items, effects, or decorations to player body parts or other entity nodes.\n\n```ts\n/**\n * Attach/detach mesh instances to/from an entity\n *\n * @param {EntityId} eId\n * @param {EntityNamedNode} node - node to attach to\n * @param {MeshType | null} type - if null, detaches mesh from this node\n * @param {MeshEntityOpts[MeshType]} [opts]\n * @param {[number, number, number]} [offset]\n * @param {[number, number, number]} [rotation]\n * @returns {void}\n */\nupdateEntityNodeMeshAttachment(eId, node, type, opts, offset, rotation)\n```\n\n### Available Nodes\n\n`EntityNamedNode` is one of:\n\n- `"TorsoNode"`\n- `"HeadMesh"`\n- `"ArmRightMesh"`\n- `"ArmLeftMesh"`\n- `"LegLeftMesh"`\n- `"LegRightMesh"`\n\n### Examples\n\nAttach a block to a player\'s right arm:\n\n```ts\napi.updateEntityNodeMeshAttachment(\n    playerId,\n    "ArmRightMesh",\n    "BloxdBlock",\n    { blockName: "Block of Diamond", size: 0.3 },\n    [0, -0.5, 0],  // offset\n    [0, 0, 0],     // rotation\n)\n```\n\nAttach a glowing box to a player\'s head:\n\n```ts\napi.updateEntityNodeMeshAttachment(\n    playerId,\n    "HeadMesh",\n    "Box",\n    { width: 0.3, height: 0.3, depth: 0.3, emissiveColor: [255, 215, 0] },\n    [0, 0.5, 0],\n)\n```\n\nDetach a mesh from a node:\n\n```ts\napi.updateEntityNodeMeshAttachment(playerId, "ArmRightMesh", null)\n```\n\n---\n\n## Types Glossary\n\nReference types that you may find useful.\n\n### `MeshEntityOpts`\n\n```ts\ntype MeshEntityOpts = {\n    Box: CommonMeshEntityOpts & {\n        width: number\n        height: number\n        depth: number\n        diffuseColor?: number[]\n        emissiveColor?: number[]\n        backFaceCulling?: boolean // Default true\n        texture?: string // Can be a blockname. Wraps every one block\n        faceUV?: number[][]\n        animateTexture?: boolean // If true, `texture` must be an animated block name (e.g. "Lava", "Red Portal") and the Box cycles through its frames.\n    }\n    BloxdBlock: CommonMeshEntityOpts & {\n        blockName: BlockNameOrId\n        size: number | [number, number, number]\n        /** Enchantment sheen, drawn only when attached to an entity node, as a worn glider is. */\n        enchantmentTier?: EnchantmentTier\n    }\n    Person: CommonMeshEntityOpts & {\n        size?: number\n        textures?: Partial<Cosmetics>\n        pose?: PlayerPose\n    }\n    Leaderboard: LeaderboardMeshOpts\n    ParticleEmitter: MeshParticleSystemOpts\n}\n```\n\n### `CommonMeshEntityOpts`\n\n```ts\ntype CommonMeshEntityOpts = {\n    hideDist?: number\n    meshOffset?: number[]\n    autoRotate?: boolean\n    lineToEId?: EntityId // EntityId to connect to using a line\n}\n```\n\n### `MeshEntityPhysicsOpts`\n\n```ts\ntype MeshEntityPhysicsOpts = {\n    doPhysics: boolean\n    onCollideTerrain?: () => void // Unsupported for custom code\n    collidesEntities?: boolean\n    collideBits?: number // bitmask category of this entity\n    collideMask?: number // bitmask category of entities this entity collides with\n    heightExpandAmt?: number // expand hitbox height by this amount\n    widthExpandAmt?: number // expand hitbox width by this amount\n}\n```\n\n### `MeshParticleSystemOpts`\n\n```ts\ntype MeshParticleSystemOpts = ParticleSystemOpts &\n    CommonMeshEntityOpts & {\n        height: number\n        width: number\n        depth: number\n        emitRate: number\n        /** Include the followed lifeform\'s visual offset, including its vehicle seat. */\n        followTargetMeshOffset?: boolean\n        /** Ring emits radially from the perimeter; width/depth set its diameters, height its thickness. */\n        emitterShape?: "box" | "ring"\n        dir1?: number[]\n        dir2?: number[]\n    }\n```\n\n### `ParticleSystemOpts`\n\n```ts\ntype ParticleSystemOpts = {\n    texture: string\n    minLifeTime: number\n    maxLifeTime: number\n    minEmitPower: number\n    maxEmitPower: number\n    minSize: number\n    maxSize: number\n    gravity: number[]\n    velocityGradients: VelocityGradient[]\n    colorGradients: TimeColorGradient[] | RandomColorGradient[]\n    blendMode: ParticleSystemBlendMode\n}\n```\n\n### `TimeColorGradient`\n\nColours are [r, g, b, a]: RGB 0-255, alpha 0-1.\n\n```ts\ntype TimeColorGradient = {\n    timeFraction: number\n    minColor: [number, number, number, number]\n    maxColor?: [number, number, number, number]\n}\n```\n\n### `RandomColorGradient`\n\nColour is [r, g, b]: RGB 0-255.\n\n```ts\ntype RandomColorGradient = {\n    color: [number, number, number]\n}\n```\n\n### `VelocityGradient`\n\n```ts\ntype VelocityGradient = {\n    timeFraction: number\n    factor: number\n    factor2: number\n}\n```\n\n### `ParticleSystemBlendMode`\n\n```ts\nenum ParticleSystemBlendMode {\n    // Source color is added to the destination color without alpha affecting the result\n    OneOne = 0,\n    // Blend current color and particle color using particle\'s alpha\n    Standard = 1,\n    // Add current color and particle color multiplied by particle\'s alpha\n    Add,\n    // Multiply current color with particle color\n    Multiply,\n    // Multiply current color with particle color then add current color and particle color multiplied by particle\'s alpha\n    MultiplyAdd,\n}\n```\n\n### `EntityNamedNode`\n\nNodes on a player/entity skeleton that meshes can be attached to.\n\n```ts\ntype EntityNamedNode = "TorsoNode" | "HeadMesh" | "ArmRightMesh" | "ArmLeftMesh" | "LegLeftMesh" | "LegRightMesh"\n```\n'
-    }, {
-      id: "qte",
-      title: "QTEs",
-      content: '# Quick Time Events (QTEs)\n\nQTEs are interactive prompts shown to a player that require a response (clicking, holding, etc). They are triggered from server-side game code via `api.addQTE()` and the result is received via the `onPlayerFinishQTE` callback.\n\n## Overview\n\n- **`progressBar`**: Click rapidly to fill a progress bar before it drains to zero.\n- **`timedClick`**: Click within a time window to succeed.\n- **`gravityBar`**: Hold click to keep a catch zone aligned with a moving target.\n- **`precisionBar`**: Click when the marker is within the success zone to succeed.\n- **`rhythmClick`**: Click when a shrinking outer circle aligns with a fixed inner circle.\n\n## `progressBar`\n\nThe player clicks repeatedly to increase a progress bar. The bar drains continuously over time. Reaching 100% completes the QTE successfully. If `canFail` is true and progress reaches 0, the QTE fails; otherwise progress is clamped at 0 and the player can keep trying.\n\n### Parameters\n\n```ts\ntype ProgressBarQteParams = {\n    progressStartValue?: number // Starting progress value (0-100). default: 30\n    progressDecreasePerTick: number // How much progress drains each tick while the player isn\'t clicking. default: 0.075\n    progressPerClick: number // How much progress is gained per click. default: 5\n    canFail: boolean // If true, the QTE fails when progress reaches 0; otherwise progress clamps at 0. default: false\n    description: CustomTextStyling // Rich text shown as the QTE prompt. default: [{ str: "Click repeatedly to complete!" }]\n    clickIcon: string // Icon displayed on the click target. default: "fa-solid fa-computer-mouse"\n    scale?: number // Scale multiplier for the click icon (must be > 0). default: 1\n    rotation?: number // Rotation in degrees for the click icon (must be \u2265 0). default: 15\n}\n```\n\n### Sensible Defaults\n\n```ts\napi.addQTE(playerId, {\n    type: "progressBar",\n    parameters: {\n        progressStartValue: 30,\n        progressDecreasePerTick: 0.075,\n        progressPerClick: 5,\n        canFail: false,\n        description: [{ str: "Click repeatedly to complete!" }],\n        clickIcon: "fa-solid fa-computer-mouse",\n        scale: 3,\n        rotation: 15,\n    },\n})\n```\n\n## `timedClick`\n\nA prompt appears and the player must click before the timer runs out. Clicking within the time window succeeds; letting it expire fails the QTE.\n\n### Parameters\n\n```ts\ntype TimedClickQteParams = {\n    timeWindow: number // Duration in milliseconds the player has to click. default: 3000\n    icon: string // Icon displayed on the click target. default: "fa-solid fa-computer-mouse"\n    label: CustomTextStyling // Rich text shown as the QTE prompt. default: [{ str: "Click to complete the QTE!" }]\n    showTimer: boolean // Whether to display a countdown timer. default: true\n    scale?: number // Scale multiplier for the icon (must be > 0). default: 1\n    rotation?: number // Rotation in degrees for the icon (must be \u2265 0). default: 15\n    breatheCenter?: boolean // If true, the icon pulses with a breathing animation anchored to the centre. default: false\n}\n```\n\n### Sensible Defaults\n\n```ts\napi.addQTE(playerId, {\n    type: "timedClick",\n    parameters: {\n        timeWindow: 3000,\n        icon: "fa-solid fa-computer-mouse",\n        label: [{ str: "Click to complete the QTE!" }],\n        showTimer: true,\n        scale: 3,\n        rotation: 15,\n        breatheCenter: false,\n    },\n})\n```\n\n## `gravityBar`\n\nA mover travels along a bar, periodically changing direction. The player holds click to push their catch zone upward and releases to let gravity pull it down. Progress fills while the mover overlaps the catch zone and drains when it doesn\'t. Reaching 100% succeeds. If `canFail` is true, hitting 0% fails the QTE.\n\n### Parameters\n\n```ts\ntype GravityBarQteParams = {\n    progressStartValue?: number // Starting progress value (0-100). default: 30\n    catchZoneSize: number // Size of the player\'s catch zone as a fraction of the bar (must be > 0, 0-1). default: 0.25\n    moverSpeed: number // Speed at which the mover travels along the bar (must be > 0). default: 3\n    moverErraticness: number // How erratically the mover changes direction (higher = more unpredictable). default: 0.8\n    gravity: number // Downward pull on the catch zone when the player isn\'t holding click. default: 1\n    riseSpeed: number // Upward force on the catch zone while the player holds click. default: 1.5\n    progressGainPerSecond: number // Progress gained per second while the mover is inside the catch zone. default: 8\n    progressDrainPerSecond: number // Progress lost per second while the mover is outside the catch zone. default: 4\n    canFail: boolean // If true, the QTE fails when progress reaches 0; otherwise progress clamps at 0. default: false\n    description: CustomTextStyling // Rich text shown as the QTE prompt. default: [{ str: "Hold to catch!" }]\n    icon?: string // Icon displayed on the mover. default: "Moonfish"\n}\n```\n\n### Sensible Defaults\n\n```ts\napi.addQTE(playerId, {\n    type: "gravityBar",\n    parameters: {\n        progressStartValue: 30,\n        catchZoneSize: 0.25,\n        moverSpeed: 3,\n        moverErraticness: 0.8,\n        gravity: 1,\n        riseSpeed: 1.5,\n        progressGainPerSecond: 8,\n        progressDrainPerSecond: 4,\n        canFail: false,\n        description: [{ str: "Hold to catch!" }],\n        icon: "Moonfish",\n    },\n})\n```\n\n## `precisionBar`\n\nA marker oscillates back and forth along a bar. A highlighted success zone sits in the centre. The player has one click \u2014 if the marker is inside the success zone, the QTE succeeds; otherwise it fails. The marker keeps bouncing indefinitely until the player clicks.\n\n### Parameters\n\n```ts\ntype PrecisionBarQteParams = {\n    speed: number // Speed of the marker in full bar-widths per second (must be > 0, e.g. 1.0 = one full sweep per second). default: 0.5\n    successZoneSize: number // Fraction of the bar that counts as the success zone, centred in the middle (must be > 0, 0-1, e.g. 0.15 = 15%). default: 0.15\n    label: CustomTextStyling // Rich text shown as the QTE prompt. default: [{ str: "Click when the marker is within the green zone." }]\n    icon?: string // Icon displayed on the marker. default: ""\n    scale?: number // Scale multiplier for the icon (must be > 0). default: 1\n    rotation?: number // Rotation in degrees for the icon (must be \u2265 0). default: 0\n}\n```\n\n### Sensible Defaults\n\n```ts\napi.addQTE(playerId, {\n    type: "precisionBar",\n    parameters: {\n        speed: 0.5,\n        successZoneSize: 0.15,\n        label: [{ str: "Click when the marker is within the green zone." }],\n        icon: "",\n        scale: 1,\n        rotation: 0,\n    },\n})\n```\n\n## `rhythmClick`\n\nAn outer circle shrinks toward a fixed inner circle. The player must click when the two overlap. Each successful click counts toward `requiredSuccesses`. Missing the window (clicking too early/late or letting the circle pass without clicking) counts as a miss. If `maxMisses` is set and exceeded, the QTE fails; otherwise missed attempts simply reset the circle for another try.\n\n### Parameters\n\n```ts\ntype RhythmClickQteParams = {\n    requiredSuccesses: number // Number of successful clicks needed to complete the QTE (must be a positive integer). default: 5\n    shrinkDurationMs: number // Duration in milliseconds for the outer circle to shrink from max size to centre (must be > 0). default: 1200\n    toleranceFraction: number // Fraction of the inner circle radius that counts as a successful overlap (must be > 0, 0-1, e.g. 0.15 = \xb115%). default: 0.15\n    maxMisses?: number // Max misses allowed before failing. If omitted, unlimited misses are permitted (must be a non-negative integer). default: 3\n    label: CustomTextStyling // Rich text shown as the QTE prompt. default: [{ str: "Click when the circles align!" }]\n    icon?: string // Icon displayed in the centre of the circles. default: ""\n}\n```\n\n### Sensible Defaults\n\n```ts\napi.addQTE(playerId, {\n    type: "rhythmClick",\n    parameters: {\n        requiredSuccesses: 5,\n        shrinkDurationMs: 1200,\n        toleranceFraction: 0.15,\n        maxMisses: 3,\n        label: [{ str: "Click when the circles align!" }],\n        icon: "",\n    },\n})\n```\n\n## Usage\n\n### Starting a QTE\n\n```ts\nconst qteId = api.addQTE(playerId, {\n    type: "progressBar",\n    parameters: {\n        progressDecreasePerTick: 0.075,\n        progressPerClick: 7,\n        canFail: false,\n        description: [{ str: "Click repeatedly to complete!" }],\n        clickIcon: "fa-solid fa-computer-mouse",\n    },\n})\n```\n\n### Handling the Result\n\n```ts\nonPlayerFinishQTE(playerId, qteId, result) {\n    if (result) {\n        // Player succeeded\n    } else {\n        // Player failed\n    }\n}\n```\n\n### Cancelling a QTE\n\n```ts\napi.deleteQTE(playerId, qteId)\n```\n\n### Checking Active QTEs\n\n```ts\nconst hasQTE = api.hasActiveQTE(playerId)\n```\n'
-    }, {
-      id: "dialogueVoices",
-      title: "Dialogue Voices",
-      content: '# Dialogue Voices\n\nEach line of [dialogue](#clientOptions-dialogue) blips once for each syllable in its speaker\'s voice, as its words appear. Give `voice` a preset\'s name, or every parameter of the synth for a voice of your own. The [Dialogue](#howTo-Dialogue) how-to shows how to say lines with `@plugins/dialogue`.\n\n```ts\napi.setClientOption(playerId, "dialogue", { line: "Welcome to my shop!", speakerName: "Shopkeeper", voice: "regular" })\n```\n\nLeave out `voice` for a silent line.\n\n## Voice presets\n\nGive `voice` a preset\'s name for a voice that suits a kind of character:\n\n- `soft`: Gentle and unhurried: the elderly, the kindly, calm animals.\n- `regular`: An everyday adult.\n- `dark`: Low, slow and falling: the sinister and the imperious.\n- `high-pitched`: Small and quick: children and little creatures.\n- `gruff`: Deep and rough: dwarves, sailors and anyone built like a wall.\n- `lively`: Bright, bouncy and fast: the eager, the cheeky and the hurried.\n- `posh`: A rising drawl with grand swoops: nobility and showmen.\n- `mechanical`: Flat and even: constructs and guardians.\n\n## Custom voices\n\nGive `voice` every parameter of the synth instead, to make a voice of your own. Characters that share a preset sound apart with a different `pitchHz` or `syllableMs`. The voice playground on the docs site\'s Dialogue Voices page starts from any preset and writes the code for what you hear.\n\n```ts\ntype SpeechSynth = {\n    waveform: "sine" | "triangle" | "square" | "sawtooth" // The tone of each blip, from the purest (sine) to the buzziest (sawtooth).\n    pitchHz: number // The voice\'s pitch, which intonation moves each word away from.\n    glideSemitones: number // How far the pitch slides over each blip; negative falls.\n    durationMs: number // How long each blip sounds.\n    attackMs: number // The fade in at the start of the blip.\n    releaseMs: number // The fade at the end of the blip, within `durationMs`.\n    lowpassHz: number | null // Darkens a bright waveform; null leaves it unfiltered.\n    volume: number // 1 is the engine\'s speech level.\n    intonation: SpeechIntonation\n    syllableMs: number // The speaking rate: each syllable takes this long, and sets when the next word appears.\n}\n\ntype SpeechIntonation = {\n    variationSemitones: number // How far each word sits from the voice\'s pitch, either way.\n    declineSemitones: number // How far the pitch falls from the first word of a sentence to its last.\n    questionRiseSemitones: number // How far the last word of a question rises.\n    exclaimLiftSemitones: number // How far a whole exclamation is lifted.\n}\n```\n\nThe game keeps each number within what it can play: a blip\'s attack and release fit within its length, for instance.\n\n### Example\n\nA gruff voice, pitched down and slowed for a giant:\n\n```ts\nconst giantVoice = {\n    waveform: "sawtooth",\n    pitchHz: 80,\n    glideSemitones: -0.8,\n    durationMs: 75,\n    attackMs: 4,\n    releaseMs: 14,\n    lowpassHz: 900,\n    volume: 0.85,\n    intonation: {\n        variationSemitones: 1.2,\n        declineSemitones: 3,\n        questionRiseSemitones: 3,\n        exclaimLiftSemitones: 2,\n    },\n    syllableMs: 70,\n}\n\napi.setClientOption(playerId, "dialogue", { line: "Who goes there?", speakerName: "Giant", voice: giantVoice })\n```\n'
-    }, {
-      id: "particles",
-      title: "Particles",
-      content: '# Particles\n\nThese are the strings you can give to functions that take a particle effect `texture` as input:\n\n`arrow`\n`bubble`\n`critical_hit`\n`drift`\n`effect_5`\n`fishingFishSilhouette`\n`generic_2`\n`glint`\n`heart`\n`scary_face`\n`snowflake`\n`soul_0`\n`square_particle`\n`z-particle`\n\nHere\'s the code for an example particle effect:\n\n```ts\nlet [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n    dir1: [-1, -1, -1],\n    dir2: [1, 1, 1],\n    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],\n    texture: "bubble",\n    minLifeTime: 0.2,\n    maxLifeTime: 0.6,\n    minEmitPower: 2,\n    maxEmitPower: 2,\n    minSize: 0.25,\n    maxSize: 0.35,\n    manualEmitCount: 20,\n    gravity: [0, -10, 0],\n    colorGradients: [\n        {\n            timeFraction: 0,\n            minColor: [60, 60, 150, 1],\n            maxColor: [200, 200, 255, 1],\n        },\n    ],\n    velocityGradients: [\n        {\n            timeFraction: 0,\n            factor: 1,\n            factor2: 1,\n        },\n    ],\n    blendMode: 1,\n})\n```\n\nYou can also use a `presetId` instead to use a pre-defined particle effect, to replicate effects we use in-engine.\nHere is the code for an example of using a presetId:\n\n```ts\nlet [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n    presetId: "aura",\n    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],\n})\n```\n\nHere is a list of the presetIds you can use:\n\n`brainRot`\n`stomp`\n`fertiliser`\n`bonemeal`\n`mobTameSuccess`\n`mobTameFailure`\n`mobCatch`\n`spawnCaughtMob`\n`mobFeedDefault`\n`mobFeedSuperliked`\n`mobFeedLike`\n`mobFeedNeutral`\n`mobFeedDisliked`\n`mobDeath`\n`mobDeathSoul`\n`boardShopSuccess`\n`mobSpawnerBlockFail`\n`mobSpawnerBlockPassive`\n`mobSpawnerBlockNeutral`\n`mobSpawnerBlockHostile`\n`mobSpawnOrb`\n`aura`\n`yellowFirecrackerSmall`\n`yellowFirecrackerLarge`\n`whiteFirecrackerSmall`\n`whiteFirecrackerLarge`\n`redFirecrackerSmall`\n`redFirecrackerLarge`\n`purpleFirecrackerSmall`\n`purpleFirecrackerLarge`\n`pinkFirecrackerSmall`\n`pinkFirecrackerLarge`\n`orangeFirecrackerSmall`\n`orangeFirecrackerLarge`\n`magentaFirecrackerSmall`\n`magentaFirecrackerLarge`\n`limeFirecrackerSmall`\n`limeFirecrackerLarge`\n`lightGrayFirecrackerSmall`\n`lightGrayFirecrackerLarge`\n`lightBlueFirecrackerSmall`\n`lightBlueFirecrackerLarge`\n`greenFirecrackerSmall`\n`greenFirecrackerLarge`\n`grayFirecrackerSmall`\n`grayFirecrackerLarge`\n`cyanFirecrackerSmall`\n`cyanFirecrackerLarge`\n`brownFirecrackerSmall`\n`brownFirecrackerLarge`\n`blueFirecrackerSmall`\n`blueFirecrackerLarge`\n`blackFirecrackerSmall`\n`blackFirecrackerLarge`\n`defaultFirecrackerSmall`\n`defaultFirecrackerLarge`\n`mango`\n`speedInner`\n`speedOuter`\n`damageReductionInner`\n`damageReductionOuter`\n`damageInner`\n`damageOuter`\n`invisibleInner`\n`invisibleOuter`\n`jumpBoostInner`\n`jumpBoostOuter`\n`knockbackInner`\n`knockbackOuter`\n`poisonedInner`\n`poisonedOuter`\n`slownessInner`\n`slownessOuter`\n`weaknessInner`\n`weaknessOuter`\n`cleansedInner`\n`cleansedOuter`\n`instantDamageInner`\n`instantDamageOuter`\n`healthRegenInner`\n`healthRegenOuter`\n`healingPulseInner`\n`healingPulseOuter`\n`instantHealthInner`\n`instantHealthOuter`\n`hasteInner`\n`hasteOuter`\n`shieldInner`\n`shieldOuter`\n`doubleJumpInner`\n`doubleJumpOuter`\n`heatResistanceInner`\n`heatResistanceOuter`\n`thiefInner`\n`thiefOuter`\n`xRayVisionInner`\n`xRayVisionOuter`\n`miningYieldInner`\n`miningYieldOuter`\n`brainRotInner`\n`brainRotOuter`\n`auraInner`\n`auraOuter`\n`wallClimbingInner`\n`wallClimbingOuter`\n`airWalkInner`\n`airWalkOuter`\n`pickpocketerInner`\n`pickpocketerOuter`\n`lifestealInner`\n`lifestealOuter`\n`bouncinessInner`\n`bouncinessOuter`\n`blindnessInner`\n`blindnessOuter`\n`poopyInner`\n`poopyOuter`\n`glowingInner`\n`glowingOuter`\n`nightVisionInner`\n`nightVisionOuter`'
-    }, {
-      id: "sounds",
-      title: "Sounds & Music",
-      content: '# Sounds and Songs\n\nThis document lists all available sound effects and songs that can be used in game modes.\n\n---\n\n## Sound Effects\n\nSound effects are short audio clips (e.g., footsteps, hits, ambient sounds). Use the `playSound`, or `broadcastSound` API methods.\n\n### API Usage\n\n```ts\n// Play a sound for a specific player\napi.playSound(playerId, soundName, volume, rate, posSettings?)\n\n// Broadcast a sound to all players (or all except one)\napi.broadcastSound(soundName, volume, rate, posSettings?, exceptPlayerId?)\n```\n\n**Parameters:**\n- `soundName`: One of the sound names listed below\n- `volume`: 0.0 to 1.0\n- `rate`: Playback rate (1.0 = normal speed, 0.5 = half speed, 2.0 = double speed)\n- `posSettings` (optional): `{ playerIdOrPos: EntityId | number[], maxHearDist?: number, refDistance?: number }`\n\n**Tip:** If you want a random similar sound, remove the number suffix from the sound name (e.g., use `"grass"` instead of `"grass1"`).\n\n### Available Sounds (457 total)\n\n#### ambient\n`lavaFlow`\n\n\n \n\n#### cars\n`carCrash`\n\n`carDoorClose`\n\n`carDoorOpen`\n\n`carDriveLoop`\n\n`carEngineStart`\n\n`carHorn`\n\n`carIdleLoop`\n\n`carLockChirp`\n\n`indicatorTick`\n\n`reverseBeep`\n\n`seatbeltClick`\n\n`tyreScreech`\n\n`vanIdleLoop`\n\n\n \n\n#### crowd\n`crowdAmbience`\n\n`crowdCheer`\n\n`refereeWhistle`\n\n\n \n\n#### customGame_horror\n`cryptWhoosh`\n\n`doorKnock`\n\n`futureStrangePulse`\n\n`hauntedHorrorImpact`\n\n`horrorAccent1`\n\n`horrorFright`\n\n`horrorMaleDrone`\n\n`intensiveRainLoop`\n\n`metalDoorKnock`\n\n`ominousBellHit`\n\n`pulseFromTheDark`\n\n`suspenseRiser`\n\n`zapAccent1`\n\n`zapAccent2`\n\n\n \n\n#### dig\n`cloth1`\n\n`cloth2`\n\n`cloth3`\n\n`cloth4`\n\n`glass1`\n\n`glass2`\n\n`glass3`\n\n`grass1`\n\n`grass2`\n\n`grass3`\n\n`grass4`\n\n`gravel1`\n\n`gravel2`\n\n`gravel3`\n\n`gravel4`\n\n`pickUp`\n\n`sand1`\n\n`sand2`\n\n`sand3`\n\n`sand4`\n\n`snow1`\n\n`snow2`\n\n`snow3`\n\n`snow4`\n\n`stone1`\n\n`stone2`\n\n`stone3`\n\n`stone4`\n\n`wood1`\n\n`wood2`\n\n`wood3`\n\n`wood4`\n\n\n \n\n#### fire\n`extinguisherSpray`\n\n`fireAlarmBell`\n\n`fireCrackle`\n\n`fireTruckHorn`\n\n\n \n\n#### fishing\n`caughtFish`\n\n`reel`\n\n\n \n\n#### gameStart\n`game_start_countdown_01`\n\n`game_start_countdown_02`\n\n`game_start_countdown_03`\n\n`game_start_countdown_final`\n\n\n \n\n#### gunMisc\n`bullet_shell_bounce_general_07`\n\n`bullet_shell_bounce_general_08`\n\n`headshot_04`\n\n`headshot_06`\n\n`headshot_08`\n\n`headshot_11`\n\n\n \n\n#### gunPistol\n`pistol_cock_01`\n\n`pistol_cock_02`\n\n`pistol_cock_03`\n\n`pistol_cock_06`\n\n`pistol_magazine_load_01`\n\n`pistol_magazine_load_02`\n\n`pistol_magazine_load_03`\n\n`pistol_magazine_unload_01`\n\n`pistol_magazine_unload_02`\n\n`pistol_magazine_unload_03`\n\n`pistol_shot_01`\n\n`pistol_shot_02`\n\n`pistol_shot_03`\n\n`pistol_shot_04`\n\n`pistol_shot_05`\n\n\n \n\n#### gunRifle\n`rifle_cock_01`\n\n`rifle_cock_02`\n\n`rifle_magazine_load_01`\n\n`rifle_magazine_load_02`\n\n`rifle_magazine_load_03`\n\n`rifle_magazine_unload_01`\n\n`rifle_magazine_unload_02`\n\n`rifle_magazine_unload_04`\n\n`rifle_shot_01`\n\n`rifle_shot_02`\n\n`rifle_shot_03`\n\n`rifle_shot_04`\n\n\n \n\n#### gunSemiAutomatic\n`semiAuto_cock_01`\n\n`semiAuto_cock_02`\n\n`semiAuto_cock_03`\n\n`semiAuto_cock_04`\n\n`semiAuto_cock_05`\n\n`semiAuto_first_shot_01`\n\n`semiAuto_magazine_load_01`\n\n`semiAuto_magazine_load_02`\n\n`semiAuto_magazine_load_03`\n\n`semiAuto_magazine_load_04`\n\n`semiAuto_magazine_load_05`\n\n`semiAuto_magazine_unload_01`\n\n`semiAuto_magazine_unload_02`\n\n`semiAuto_magazine_unload_03`\n\n`semiAuto_magazine_unload_04`\n\n`semiAuto_shot_01`\n\n`semiAuto_shot_02`\n\n`semiAuto_shot_03`\n\n`semiAuto_shot_04`\n\n`semiAuto_shot_05`\n\n`semiAuto_shot_06`\n\n`semiAuto_shot_07`\n\n`semiAuto_shot_08`\n\n`semiAuto_tail_only_shot_01`\n\n\n \n\n#### gunShotgun\n`shotgun_cock_01`\n\n`shotgun_cock_02`\n\n`shotgun_cock_03`\n\n`shotgun_cock_04`\n\n`shotgun_cock_05`\n\n`shotgun_load_bullet_01`\n\n`shotgun_load_bullet_02`\n\n`shotgun_load_bullet_03`\n\n`shotgun_load_bullet_04`\n\n`shotgun_load_bullet_05`\n\n`shotgun_load_bullet_06`\n\n`shotgun_load_bullet_07`\n\n`shotgun_load_bullet_08`\n\n`shotgun_shot_01`\n\n`shotgun_shot_02`\n\n`shotgun_shot_03`\n\n`shotgun_shot_04`\n\n\n \n\n#### gunSubmachineGun\n`submachine_cock_01`\n\n`submachine_cock_02`\n\n`submachine_cock_03`\n\n`submachine_cock_04`\n\n`submachine_first_shot_01`\n\n`submachine_magazine_load_01`\n\n`submachine_magazine_load_02`\n\n`submachine_magazine_load_03`\n\n`submachine_magazine_load_04`\n\n`submachine_magazine_unload_01`\n\n`submachine_magazine_unload_02`\n\n`submachine_magazine_unload_03`\n\n`submachine_shot_01`\n\n`submachine_shot_02`\n\n`submachine_shot_03`\n\n`submachine_shot_04`\n\n`submachine_shot_05`\n\n`submachine_shot_06`\n\n`submachine_shot_07`\n\n`submachine_shot_08`\n\n`submachine_shot_09`\n\n`submachine_tail_only_shot_01`\n\n\n \n\n#### liquid\n`waterBubble1`\n\n`waterBubble2`\n\n`waterBubble3`\n\n`waterDive`\n\n`waterEnter1`\n\n`waterEnter2`\n\n`waterMove`\n\n`waterSwim1`\n\n`waterSwim2`\n\n`waterSwim3`\n\n`waterSwim4`\n\n`waterUnder`\n\n\n \n\n#### mobBear\n`bearRoar1`\n\n`bearRoar2`\n\n`bearRoar3`\n\n`bearRoar4`\n\n`bearRoar5`\n\n\n \n\n#### mobCat\n`catHiss1`\n\n`catHiss2`\n\n`catHiss3`\n\n`catHiss4`\n\n`catHurt1`\n\n`catHurt2`\n\n`catHurt3`\n\n`catMeow1`\n\n`catMeow2`\n\n`catMeow3`\n\n`catMeow4`\n\n`catMeow5`\n\n\n \n\n#### mobCow\n`cowHurt1`\n\n`cowMoo1`\n\n`cowMoo2`\n\n`cowMoo3`\n\n\n \n\n#### mobCrone\n`croneAttack1`\n\n`croneHurt1`\n\n`croneIdle1`\n\n\n \n\n#### mobDeer\n`deerGrunt1`\n\n`deerHurt1`\n\n\n \n\n#### mobDog\n`dogBark1`\n\n`dogBark2`\n\n`dogBark3`\n\n`dogGrowl1`\n\n`dogGrowl2`\n\n`dogGrowl3`\n\n`dogHurt1`\n\n`dogHurt2`\n\n\n \n\n#### mobFennec\n`fennecYip1`\n\n`fennecYip2`\n\n`fennecYip3`\n\n\n \n\n#### mobGolem\n`golemGrunt1`\n\n`golemGrunt2`\n\n\n \n\n#### mobGorilla\n`gorillaIdle1`\n\n`gorillaIdle2`\n\n`gorillaIdle3`\n\n`gorillaIdle4`\n\n`gorillaRoar1`\n\n\n \n\n#### mobHorse\n`horseHurt1`\n\n`horseHurt2`\n\n`horseIdle1`\n\n`horseIdle2`\n\n`horseIdle3`\n\n\n \n\n#### mobKnight\n`knightGrunt1`\n\n`knightGrunt2`\n\n`knightGrunt3`\n\n\n \n\n#### mobPig\n`pigHurt1`\n\n`pigHurt2`\n\n`pigHurt3`\n\n`pigOink1`\n\n`pigOink2`\n\n`pigOink3`\n\n`pigOink4`\n\n`pigOink5`\n\n\n \n\n#### mobReaver\n`reaverAttack1`\n\n`reaverAttack2`\n\n`reaverAttack3`\n\n`reaverGrunt1`\n\n`reaverGrunt2`\n\n`reaverGrunt3`\n\n\n \n\n#### mobSheep\n`sheepBaa1`\n\n`sheepBaa2`\n\n`sheepBaa3`\n\n`sheepBaa4`\n\n`sheepHurt1`\n\n\n \n\n#### mobSkeleton\n`skeletonRattle1`\n\n`skeletonRattle2`\n\n`skeletonRattle3`\n\n`skeletonRattle4`\n\n\n \n\n#### mobStag\n`stagGrunt1`\n\n`stagHurt1`\n\n\n \n\n#### mobStalker\n`stalkerAttack1`\n\n`stalkerIdle1`\n\n\n \n\n#### mobWarper\n`warperGrunt1`\n\n`warperGrunt2`\n\n`warperGrunt3`\n\n`warperGrunt4`\n\n`warperGrunt5`\n\n`warperPhase1`\n\n`warperPhase2`\n\n\n \n\n#### mobWraith\n`wraithGrunt1`\n\n`wraithGrunt2`\n\n`wraithHurt`\n\n\n \n\n#### mobZombie\n`ZombieGrunt1`\n\n`ZombieGrunt2`\n\n`ZombieGrunt3`\n\n`ZombieHurt1`\n\n`ZombieHurt2`\n\n`ZombieHurt3`\n\n`ZombieHurt4`\n\n\n \n\n#### note\n`bass`\n\n`bassattack`\n\n`bd`\n\n`bigDrumSwish1`\n\n`bigDrumSwish2`\n\n`bigDrumSwish3`\n\n`drumSwish1`\n\n`drumSwish2`\n\n`harp_pling`\n\n`hat`\n\n`levelup`\n\n`lowDrum1`\n\n`lowDrum2`\n\n`lowDrum3`\n\n`snare`\n\n`sonarBeep`\n\n`trumpetFlare`\n\n`trumpetNote1`\n\n`trumpetNote2`\n\n`trumpetNote3`\n\n\n \n\n#### phoneAndMoney\n`cameraShutter`\n\n`coinsDrop`\n\n`jobComplete`\n\n`messageReceive`\n\n`phoneNotify`\n\n`phoneTap`\n\n`phoneVibrate`\n\n`tillPurchase`\n\n\n \n\n#### police\n`handcuffsLock`\n\n`radioBeep`\n\n`radioChatter`\n\n`runningSteps`\n\n`sirenChirp`\n\n`sirenWail`\n\n`sirenYelp`\n\n`stunZap`\n\n`whistle`\n\n\n \n\n#### randomBeep\n`beep`\n\n\n \n\n#### randomCannon\n`cannonFire1`\n\n`cannonFire2`\n\n`cannonFire3`\n\n\n \n\n#### randomCash\n`cashRegister`\n\n\n \n\n#### randomExp\n`exp_collect`\n\n`exp_levelup`\n\n\n \n\n#### randomFallsmall\n`fallsmall`\n\n\n \n\n#### randomFire\n`fireBurn`\n\n\n \n\n#### randomFirecracker\n`firecracker1`\n\n`firecracker2`\n\n`firecracker3`\n\n`firecracker4`\n\n\n \n\n#### randomItems\n`bow`\n\n`bucketEmpty1`\n\n`bucketEmpty2`\n\n`bucketEmpty3`\n\n`bucketFill1`\n\n`bucketFill2`\n\n`bucketFill3`\n\n`burp`\n\n`chestClose`\n\n`chestOpen`\n\n`doorClose`\n\n`doorClose2`\n\n`doorOpen-bloxd1`\n\n`doorOpen-bloxd2`\n\n`drink`\n\n`eat1`\n\n`equip_leather1`\n\n`hoeTill1`\n\n`hoeTill2`\n\n`hoeTill3`\n\n`hoeTill4`\n\n`successfulBowHit`\n\n`trapdoorOpen`\n\n\n \n\n#### randomLaugh\n`laugh1`\n\n`laugh2`\n\n`laugh3`\n\n\n \n\n#### randomMagic\n`magicAccent1`\n\n`magicAccent2`\n\n`magicAccent3`\n\n`magicAccent4`\n\n\n \n\n#### randomSplash\n`splash1`\n\n\n \n\n#### rpg\n`rpgBeltCloth1`\n\n`rpgBeltCloth2`\n\n`rpgBeltHandle1`\n\n`rpgBeltHandle2`\n\n`rpgBookClose`\n\n`rpgBookFlip1`\n\n`rpgBookFlip2`\n\n`rpgBookFlip3`\n\n`rpgBookOpen`\n\n`rpgBookPlace1`\n\n`rpgBookPlace2`\n\n`rpgBookPlace3`\n\n`rpgChop`\n\n`rpgCloth1`\n\n`rpgCloth2`\n\n`rpgCloth3`\n\n`rpgCloth4`\n\n`rpgCreak1`\n\n`rpgCreak2`\n\n`rpgCreak3`\n\n`rpgDoorClose1`\n\n`rpgDoorClose2`\n\n`rpgDoorClose3`\n\n`rpgDoorClose4`\n\n`rpgDoorOpen1`\n\n`rpgDoorOpen2`\n\n`rpgDrawKnife1`\n\n`rpgDrawKnife2`\n\n`rpgDrawKnife3`\n\n`rpgDropLeather`\n\n`rpgFootstep00`\n\n`rpgFootstep01`\n\n`rpgFootstep02`\n\n`rpgFootstep03`\n\n`rpgFootstep04`\n\n`rpgFootstep05`\n\n`rpgFootstep06`\n\n`rpgFootstep07`\n\n`rpgFootstep08`\n\n`rpgFootstep09`\n\n`rpgHandleCoins1`\n\n`rpgHandleCoins2`\n\n`rpgHandleSmallLeather1`\n\n`rpgHandleSmallLeather2`\n\n`rpgKnifeSlice1`\n\n`rpgKnifeSlice2`\n\n`rpgMetalClick`\n\n`rpgMetalLatch`\n\n`rpgMetalPot1`\n\n`rpgMetalPot2`\n\n`rpgMetalPot3`\n\n\n \n\n#### step\n`hit1`\n\n`hit2`\n\n`hit3`\n\n`step_cloth1`\n\n`step_cloth2`\n\n`step_cloth3`\n\n`step_cloth4`\n\n`step_grass1`\n\n`step_grass2`\n\n`step_grass3`\n\n`step_grass4`\n\n`step_grass5`\n\n`step_gravel1`\n\n`step_gravel2`\n\n`step_gravel3`\n\n`step_gravel4`\n\n`step_sand2`\n\n`step_sand3`\n\n`step_sand4`\n\n`step_sand5`\n\n`step_snow1`\n\n`step_snow2`\n\n`step_snow3`\n\n`step_snow4`\n\n`step_stone1`\n\n`step_stone2`\n\n`step_stone3`\n\n`step_stone4`\n\n`step_stone5`\n\n`step_stone6`\n\n`step_wood1`\n\n`step_wood2`\n\n`step_wood3`\n\n`step_wood4`\n\n`step_wood5`\n\n`step_wood6`\n\n`sweep6`\n\n\n \n\n#### survivalFactory\n`rocketEngineLoop`\n\n\n \n\n#### town\n`crowdMurmur`\n\n`doorbell`\n\n`gateCreak`\n\n`keysJingle`\n\n`kidsPlaying`\n\n`parkBirds`\n\n`shopDoorbell`\n\n\n \n\n#### weather\n`rainLoop`\n\n`rainOnRoofLoop`\n\n`thunderRain`\n\n\n---\n\n## Music\n\nMusic tracks are longer audio for background ambiance. Use the `setClientOption` API method with the `"music"` option.\n\n### API Usage\n\n```ts\n// Play a song for a specific player\napi.setClientOption(playerId, "music", "Adigold - Dreamless Sleep")\n\n// Stop the current song\napi.setClientOption(playerId, "music", null)\n```\n\n**Note:** Unlike sound effects, songs are played via client options, not the `playSound` API. Only one song plays at a time per player; setting a new song replaces the current one.\n\n### Available Songs (49 total)\n\n| Song Name | Duration |\n|-----------|----------|\n| `Adigold - A Place To Be Free` | 2:11 |\n| `Adigold - Butterfly Effect` | 1:24 |\n| `Adigold - Dreamless Sleep` | 1:58 |\n| `Adigold - Frozen Pulse` | 1:39 |\n| `Adigold - Frozen Skies` | 2:45 |\n| `Adigold - Healing Thoughts` | 1:59 |\n| `Adigold - Here Forever` | 2:43 |\n| `Adigold - Just a Little Hope` | 1:48 |\n| `Adigold - Just Like Heaven` | 1:22 |\n| `Adigold - Memories Remain` | 2:06 |\n| `Adigold - Place To Be` | 2:36 |\n| `Adigold - The Riverside` | 2:28 |\n| `Adigold - The Wonder` | 2:09 |\n| `Adigold - Vetrar (Cut B)` | 1:30 |\n| `Awkward Comedy Quirky` | 0:29 |\n| `battle-ship-111902` | 1:26 |\n| `cdk-Silence-Await` | 3:18 |\n| `corsairs-studiokolomna-main-version-23542-02-33` | 2:34 |\n| `ghost-Reverie-small-theme` | 0:41 |\n| `happy` | 3:01 |\n| `Heroic-Demise-New` | 5:02 |\n| `I-am-the-Sea-The-Room-4` | 3:21 |\n| `Juhani Junkala [Retro Game Music Pack] Ending` | 0:44 |\n| `Juhani Junkala [Retro Game Music Pack] Level 1` | 1:14 |\n| `Juhani Junkala [Retro Game Music Pack] Level 2` | 1:12 |\n| `Juhani Junkala [Retro Game Music Pack] Level 3` | 1:21 |\n| `Juhani Junkala [Retro Game Music Pack] Title Screen` | 0:11 |\n| `LonePeakMusic-Highway-1` | 2:27 |\n| `Mojo Productions - Pirates` | 1:54 |\n| `Mojo Productions - Sneaky Jazz` | 1:43 |\n| `Mojo Productions - The Sneaky` | 1:50 |\n| `Mojo Productions - The Sneaky Jazz` | 2:20 |\n| `progress` | 2:34 |\n| `raise-the-sails-152124` | 1:44 |\n| `ramblinglibrarian-I-Have-Often-T` | 3:42 |\n| `Slow-Motion-Bensound` | 3:27 |\n| `snowflake-Ethereal-Space` | 1:16 |\n| `the-epic-adventure-131399` | 2:01 |\n| `TownTheme` | 1:37 |\n| `The Suspense Ambient` | 1:59 |\n| `Epic1` | 2:16 |\n| `Epic2` | 2:23 |\n| `Emotional Epic` | 1:52 |\n| `Enemy Marked` | 1:29 |\n| `spooky` | 2:07 |\n| `Shuffling Crypt` | 3:44 |\n| `Tower of Doom` | 2:33 |\n| `Wild Infernos` | 5:09 |\n| `Molten Rift` | 3:06 |\n'
-    }, {
-      id: "icons",
-      title: "Icons",
-      content: '# Icons\n\nIcons can be used in `CustomTextStyling` arrays with the `StyledIcon` type:\n\n```js\napi.sendMessage(playerId, [{ icon: "fa-solid fa-heart" }, " You gained a life!"])\napi.sendMessage(playerId, [{ icon: "fa-solid fa-star", style: { color: "gold" } }, " Achievement!"])\n```\n\n> **Prefer Bloxd-native icons:** For the best visual consistency with Bloxd\'s theme, use **item names** (see ITEM_NAMES.txt), **block names** (see BLOCK_NAMES.txt), or **ingame icons** (below) wherever possible. These are designed specifically for Bloxd and will look more cohesive. Only fall back to Font Awesome icons when no Bloxd-native option fits your use case.\n\n## Ingame Icons (96 icons)\n\nThese are the values of the `IngameIconName` type.\n\n```\nDamage\nDamage Reduction\nSpeed\nVoidJump\nFist\nFrozen\nHydrated\nInvisible\nJump Boost\nPoisoned\nSlowness\nWeakness\nHealth Regen\nHealing Pulse\nHaste\nDouble Jump\nHeat Resistance\nGliding\nBoating\nObsidian Boating\nRiding\nBunny Hop\nFallDamage\nFeather Falling\nThief\nX-Ray Vision\nMining Yield\nBrain Rot\nRested Damage\nRested Haste\nRested Speed\nRested Farming Yield\nRested Aura\nBlindness\nPickpocketer\nLifesteal\nBounciness\nAir Walk\nWall Climbing\nThorns\nPoopy\nGlowing\nNight Vision\nIrradiated\nDraugr Knight Head\nDraugr Warper Head\nMagma Golem Head\nMystery Fish\nDamage Enchantment\nCritical Damage Enchantment\nAttack Speed Enchantment\nProtection Enchantment\nHealth Enchantment\nHealth Regen Enchantment\nStomp Damage Enchantment\nKnockback Resist Enchantment\nArrow Speed Enchantment\nArrow Damage Enchantment\nQuick Charge Enchantment\nBreak Speed Enchantment\nMomentum Enchantment\nMining Yield Enchantment\nFarming Yield Enchantment\nMining Aura Enchantment\nDigging Aura Enchantment\nLumber Aura Enchantment\nFarming Aura Enchantment\nVertical Knockback Enchantment\nHorizontal Knockback Enchantment\nFirecracker Cooldown Enchantment\nFirecracker Boost Enchantment\nGliding Speed Enchantment\nSelf Yield\nFriends\nRiding Speed\nFeed Aura\nDouble Poop\nMob Slayer\nRainbow Wool\nPack Leader\nMax Health\nPoison Claws\nMob Yield\nAntlers Bonus\nHealth\nHealthShield\nCross\nFriendship\nDotted Friendship\nHunger\nEmpty Hunger\nPixelated Heart\nQuestion Mark\nTrader Black\nTrader Blue\nTrader Piggy\n```\n\n---\n\n## Font Awesome Icons (276 icons)\n\nUse with `fa-solid`, `fa-regular`, or `fa-duotone` prefix. Only use these when no Bloxd-native icon fits.\n\n```\nfa-solid fa-add\nfa-solid fa-alarm-clock\nfa-solid fa-angle-double-up\nfa-solid fa-angle-down\nfa-solid fa-angle-up\nfa-solid fa-angles-up\nfa-solid fa-archway\nfa-solid fa-arrow-down-to-line\nfa-solid fa-arrow-left\nfa-solid fa-arrow-right\nfa-solid fa-arrow-up\nfa-solid fa-arrow-up-from-line\nfa-solid fa-arrow-up-right-from-square\nfa-solid fa-arrows\nfa-solid fa-arrows-h\nfa-solid fa-arrows-left-right\nfa-solid fa-arrows-rotate\nfa-solid fa-arrows-up-down-left-right\nfa-solid fa-award\nfa-solid fa-backpack\nfa-solid fa-ban\nfa-solid fa-bars\nfa-solid fa-bed\nfa-solid fa-bee\nfa-solid fa-bell\nfa-solid fa-bells\nfa-solid fa-block-brick\nfa-solid fa-block-question\nfa-solid fa-bolt\nfa-solid fa-boot\nfa-solid fa-bug\nfa-solid fa-calendar\nfa-solid fa-camera-alt\nfa-solid fa-candy-cane\nfa-solid fa-caret-down\nfa-solid fa-caret-left\nfa-solid fa-caret-right\nfa-solid fa-caret-up\nfa-solid fa-cart-shopping\nfa-solid fa-check\nfa-solid fa-chess-knight\nfa-solid fa-chess-rook\nfa-solid fa-child-reaching\nfa-solid fa-circle\nfa-solid fa-circle-check\nfa-solid fa-circle-info\nfa-solid fa-circle-plus\nfa-solid fa-circle-question\nfa-solid fa-circle-xmark\nfa-solid fa-clock-rotate-left\nfa-solid fa-cloud-bolt\nfa-solid fa-cloud-fog\nfa-solid fa-cloud-rain\nfa-solid fa-cloud-snow\nfa-solid fa-clover\nfa-solid fa-code\nfa-solid fa-cog\nfa-solid fa-coins\nfa-solid fa-comment-dots\nfa-solid fa-comment-smile\nfa-solid fa-commenting\nfa-solid fa-compress\nfa-solid fa-computer-mouse\nfa-solid fa-cookie\nfa-solid fa-copy\nfa-solid fa-crosshairs\nfa-solid fa-crown\nfa-solid fa-cube\nfa-solid fa-cubes\nfa-solid fa-cut\nfa-solid fa-deer\nfa-solid fa-dice\nfa-solid fa-dizzy\nfa-solid fa-door-closed\nfa-solid fa-door-open\nfa-solid fa-download\nfa-solid fa-edit\nfa-solid fa-ellipsis\nfa-solid fa-ellipsis-h\nfa-solid fa-exclamation\nfa-solid fa-exclamation-triangle\nfa-solid fa-expand\nfa-solid fa-external-link\nfa-solid fa-eye\nfa-solid fa-eye-slash\nfa-solid fa-eyes\nfa-solid fa-face-diagonal-mouth\nfa-solid fa-face-dizzy\nfa-solid fa-face-raised-eyebrow\nfa-solid fa-face-smile\nfa-solid fa-face-worried\nfa-solid fa-feather-alt\nfa-solid fa-feather-pointed\nfa-solid fa-file-alt\nfa-solid fa-file-clipboard\nfa-solid fa-file-lines\nfa-solid fa-file-text\nfa-solid fa-film\nfa-solid fa-fire\nfa-solid fa-fist-raised\nfa-solid fa-flag\nfa-solid fa-folder\nfa-solid fa-folder-image\nfa-solid fa-folder-open\nfa-solid fa-gamepad\nfa-solid fa-gamepad-modern\nfa-solid fa-gauge-high\nfa-solid fa-gavel\nfa-solid fa-gear\nfa-solid fa-gem\nfa-solid fa-gift\nfa-solid fa-gingerbread-man\nfa-solid fa-globe\nfa-solid fa-grid-2\nfa-solid fa-grip-dots-vertical\nfa-solid fa-hammer\nfa-solid fa-hand-back-point-up\nfa-solid fa-hand-fist\nfa-solid fa-hand-holding-box\nfa-solid fa-hand-holding-medical\nfa-solid fa-hand-point-left\nfa-solid fa-hand-wave\nfa-solid fa-hands-clapping\nfa-solid fa-hat-santa\nfa-solid fa-hat-winter\nfa-solid fa-hat-witch\nfa-solid fa-hat-wizard\nfa-solid fa-heart\nfa-solid fa-heart-crack\nfa-solid fa-heart-music-camera-bolt\nfa-solid fa-history\nfa-solid fa-horse-saddle\nfa-solid fa-hourglass\nfa-solid fa-hourglass-clock\nfa-solid fa-hourglass-empty\nfa-solid fa-house\nfa-solid fa-ice-skate\nfa-solid fa-icicles\nfa-solid fa-icons\nfa-solid fa-image\nfa-solid fa-image-slash\nfa-solid fa-info-circle\nfa-solid fa-joystick\nfa-solid fa-lamp-street\nfa-solid fa-layer-group\nfa-solid fa-left-from-bracket\nfa-solid fa-lightbulb\nfa-solid fa-link\nfa-solid fa-list\nfa-solid fa-list-squares\nfa-solid fa-location-check\nfa-solid fa-location-xmark\nfa-solid fa-lock\nfa-solid fa-lock-open\nfa-solid fa-magnifying-glass\nfa-solid fa-magnifying-glass-plus\nfa-solid fa-male\nfa-solid fa-map-marker-check\nfa-solid fa-map-marker-times\nfa-solid fa-map-marker-xmark\nfa-solid fa-masks-theater\nfa-solid fa-minus\nfa-solid fa-minus-square\nfa-solid fa-mitten\nfa-solid fa-moon\nfa-solid fa-mouse\nfa-solid fa-mug-hot\nfa-solid fa-music\nfa-solid fa-music-slash\nfa-solid fa-navicon\nfa-solid fa-palette\nfa-solid fa-pants\nfa-solid fa-party-horn\nfa-solid fa-paste\nfa-solid fa-pause\nfa-solid fa-paw\nfa-solid fa-pen\nfa-solid fa-pen-field\nfa-solid fa-pen-to-square\nfa-solid fa-person\nfa-solid fa-person-arrow-down-to-line\nfa-solid fa-person-arrow-up-from-line\nfa-solid fa-person-falling-burst\nfa-solid fa-person-military-pointing\nfa-solid fa-person-running\nfa-solid fa-person-skiing\nfa-solid fa-person-walking\nfa-solid fa-planet-ringed\nfa-solid fa-play\nfa-solid fa-plus\nfa-solid fa-plus-circle\nfa-solid fa-power-off\nfa-solid fa-rainbow\nfa-solid fa-ranking-star\nfa-solid fa-recycle\nfa-solid fa-redo-alt\nfa-solid fa-refresh\nfa-solid fa-right-from-bracket\nfa-solid fa-rocket-launch\nfa-solid fa-rotate-forward\nfa-solid fa-rotate-left\nfa-solid fa-rotate-right\nfa-solid fa-scarf\nfa-solid fa-scissors\nfa-solid fa-search\nfa-solid fa-shield\nfa-solid fa-shield-alt\nfa-solid fa-shield-blank\nfa-solid fa-shield-halved\nfa-solid fa-shirt\nfa-solid fa-shoe\nfa-solid fa-shopping-cart\nfa-solid fa-sign-out-alt\nfa-solid fa-skull\nfa-solid fa-smile\nfa-solid fa-snooze\nfa-solid fa-snowflake\nfa-solid fa-snowman\nfa-solid fa-sparkle\nfa-solid fa-square-dashed\nfa-solid fa-square-minus\nfa-solid fa-star\nfa-solid fa-star-christmas\nfa-solid fa-stopwatch\nfa-solid fa-store\nfa-solid fa-subtract\nfa-solid fa-sun-bright\nfa-solid fa-sword\nfa-solid fa-swords\nfa-solid fa-sync\nfa-solid fa-t-shirt\nfa-solid fa-tachometer-alt\nfa-solid fa-tachometer-alt-fast\nfa-solid fa-teddy-bear\nfa-solid fa-terminal\nfa-solid fa-thumbs-up\nfa-solid fa-ticket-perforated\nfa-solid fa-trash-alt\nfa-solid fa-trash-can\nfa-solid fa-tree-christmas\nfa-solid fa-triangle-exclamation\nfa-solid fa-trophy\nfa-solid fa-truck\nfa-solid fa-tshirt\nfa-solid fa-up-from-bracket\nfa-solid fa-upload\nfa-solid fa-user\nfa-solid fa-user-astronaut\nfa-solid fa-user-check\nfa-solid fa-user-clock\nfa-solid fa-user-friends\nfa-solid fa-user-group\nfa-solid fa-user-group-crown\nfa-solid fa-user-magnifying-glass\nfa-solid fa-user-minus\nfa-solid fa-user-plus\nfa-solid fa-user-secret\nfa-solid fa-user-slash\nfa-solid fa-user-unlock\nfa-solid fa-users-crown\nfa-solid fa-users-gear\nfa-solid fa-video\nfa-solid fa-video-camera\nfa-solid fa-volume\nfa-solid fa-volume-down\nfa-solid fa-volume-low\nfa-solid fa-volume-medium\nfa-solid fa-volume-slash\nfa-solid fa-warning\nfa-solid fa-wifi\nfa-solid fa-wifi-3\nfa-solid fa-wifi-strong\nfa-solid fa-wrench\nfa-solid fa-x\nfa-solid fa-xmark\nfa-solid fa-zap\n```\n\n## Brand Icons (11 icons)\n\n```\nfa-solid fa-brands fa-apple\nfa-solid fa-brands fa-chrome\nfa-solid fa-brands fa-discord\nfa-solid fa-brands fa-google-play\nfa-solid fa-brands fa-instagram\nfa-solid fa-brands fa-reddit-alien\nfa-solid fa-brands fa-tiktok\nfa-solid fa-brands fa-twitch\nfa-solid fa-brands fa-windows\nfa-solid fa-brands fa-x-twitter\nfa-solid fa-brands fa-youtube\n```\n'
-    }, {
-      id: "skins",
-      title: "Skins & Poses",
-      content: '# Skins and Poses\n\nThis document lists all API-selectable skins and poses that can be used with the game API.\n\n## Usage\n\n### Changing Player Skin\n\nUse `api.changePlayerIntoSkin(playerId, part, skinName)` to change a player\'s skin:\n\n```js\napi.changePlayerIntoSkin(playerId, "body", "body_0_0")\napi.changePlayerIntoSkin(playerId, "head", "wizard") // NPC skin\n```\n\n### Setting Player Pose\n\nUse `api.setPlayerPose(playerId, pose)` to change a player\'s pose:\n\n```js\napi.setPlayerPose(playerId, "standing")\napi.setPlayerPose(playerId, "sitting")\n```\n\n---\n\n## Poses (7 poses)\n\n```\nstanding\nsitting\nzombie\ngliding\ndriving\nsleeping\nriding\n```\n\n---\n\n## Skin Parts\n\nThe following skin parts can be customised: `skin`, `hat`, `head`, `eyebrows`, `eyes`, `back`, `body`, `legs`, `shoes`, `hands`\n\n---\n\n## NPC Skins (15 skins)\n\nThese are special full-body skins typically used for NPCs. Apply them via the `head` part:\n\n```js\napi.changePlayerIntoSkin(playerId, "head", "wizard")\n```\n\n```\nchef\nfarmer\nfarmer_gill\ngeneral\nmonster_hunter_lorenzo\npainter_spencer\npiggy_banker\nportal_mage\ntentacle_girl\ntentacle_guy\ntrader\ntrader_black\ntrader_blue\nwizard\nzombie\n```\n\n---\n\n## Skin (24 skins)\n\n`skin_0_0, skin_0_1, skin_0_2, skin_0_3, skin_0_4, skin_0_5, skin_0_6, skin_0_7, skin_0_8, skin_0_9, skin_0_10, skin_0_11, skin_0_12, skin_0_13, skin_0_14, skin_0_15, skin_0_16, skin_0_17, skin_0_18, skin_0_19, skin_0_20, skin_0_21, skin_0_22, skin_0_23`\n\n## Hat (1 skins)\n\n`hat_none`\n\n## Head (46 skins)\n\n`head_0, head_1_0, head_1_1, head_1_2, head_1_3, head_1_4, head_2_0, head_2_1, head_2_2, head_2_3, head_2_4, head_3_0, head_3_1, head_3_2, head_3_3, head_3_4, head_4_0, head_4_1, head_4_2, head_4_3, head_4_4, head_5_0, head_5_1, head_5_2, head_5_3, head_5_4, head_6_0, head_6_1, head_6_2, head_6_3, head_6_4, head_7_0, head_7_1, head_7_2, head_7_3, head_7_4, head_8_0, head_8_1, head_8_2, head_8_3, head_8_4, head_9_0, head_9_1, head_9_2, head_9_3, head_9_4`\n\n## Eyebrows (16 skins)\n\n`eyebrows_0, eyebrows_1_0, eyebrows_1_1, eyebrows_1_2, eyebrows_1_3, eyebrows_1_4, eyebrows_2_0, eyebrows_2_1, eyebrows_2_2, eyebrows_2_3, eyebrows_2_4, eyebrows_3_0, eyebrows_3_1, eyebrows_3_2, eyebrows_3_3, eyebrows_3_4`\n\n## Eyes (50 skins)\n\n`eyes_0_0, eyes_0_1, eyes_0_2, eyes_0_3, eyes_0_4, eyes_1_0, eyes_1_1, eyes_1_2, eyes_1_3, eyes_1_4, eyes_2_0, eyes_2_1, eyes_2_2, eyes_2_3, eyes_2_4, eyes_3_0, eyes_3_1, eyes_3_2, eyes_3_3, eyes_3_4, eyes_4_0, eyes_4_1, eyes_4_2, eyes_4_3, eyes_4_4, eyes_5_0, eyes_5_1, eyes_5_2, eyes_5_3, eyes_5_4, eyes_6_0, eyes_6_1, eyes_6_2, eyes_6_3, eyes_6_4, eyes_7_0, eyes_7_1, eyes_7_2, eyes_7_3, eyes_7_4, eyes_8_0, eyes_8_1, eyes_8_2, eyes_8_3, eyes_8_4, eyes_9_0, eyes_9_1, eyes_9_2, eyes_9_3, eyes_9_4`\n\n## Back (1 skins)\n\n`back_none`\n\n## Body (56 skins)\n\n`body_0_0, body_0_1, body_0_2, body_0_3, body_0_4, body_0_5, body_0_6, body_0_7, body_1_0, body_1_1, body_1_2, body_1_3, body_1_4, body_1_5, body_1_6, body_1_7, body_2_0, body_2_1, body_2_2, body_2_3, body_2_4, body_2_5, body_2_6, body_2_7, body_3_0, body_3_1, body_3_2, body_3_3, body_3_4, body_3_5, body_3_6, body_3_7, body_4_0, body_4_1, body_4_2, body_4_3, body_4_4, body_4_5, body_4_6, body_4_7, body_5_0, body_5_1, body_5_2, body_5_3, body_5_4, body_5_5, body_5_6, body_5_7, body_6_0, body_6_1, body_6_2, body_6_3, body_6_4, body_6_5, body_6_6, body_6_7`\n\n## Legs (15 skins)\n\n`legs_0_0, legs_0_1, legs_0_2, legs_0_3, legs_0_4, legs_1_0, legs_1_1, legs_1_2, legs_1_3, legs_1_4, legs_2_0, legs_2_1, legs_2_2, legs_2_3, legs_2_4`\n\n## Shoes (10 skins)\n\n`shoes_none, shoes_0_0, shoes_0_1, shoes_0_2, shoes_1_0, shoes_1_1, shoes_1_2, shoes_2_0, shoes_2_1, shoes_2_2`\n\n## Hands (1 skins)\n\n`hands_none`\n\n---\n\n## Notes\n\n- Skin names ending with `_none` are internal variants and cannot be used via the API.\n- Skin variants follow the pattern `{part}_{style}_{colour}` (e.g., `body_0_0`, `head_1_2`).\n- NPC skins apply a complete character appearance through the head part. Person mesh entities also apply the skin\'s configured default layers; explicit `textures` slots override those defaults.\n'
-    }, {
-      id: "blockNames",
-      title: "Block Names",
-      content: YF(oF),
-      raw: oF
-    }, {
-      id: "itemNames",
-      title: "Item Names",
-      content: YF(rF),
-      raw: rF
-    }]
-  }
-};
-Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+      function Tb(bb) {
+        let {
+          piece: Lb
+        } = bb;
+        return "space" === Lb.kind ? (0, Fb.jsx)(Fb.Fragment, {
+          children: Lb.text
+        }) : (0, Fb.jsx)("span", {
+          className: "DialogueWord",
+          style: {
+            "--word-delay": `${Lb.delayMs}ms`
+          },
+          children: (0, Fb.jsx)(rb.e, {
+            text: "icon" === Lb.kind ? `[[${Lb.icon}]]` : Lb.text
+          })
+        })
+      }
+
+      function kb(bb) {
+        let {
+          display: Lb
+        } = bb;
+        const {
+          selectedLanguage: Qb
+        } = (0, Sb.F)(), Yb = (0, Hb.useMemo)((() => (0, Ab.e)((0, Ab.h)(Lb).plan.pieces)), [Lb, Qb.code]);
+        return (0, Fb.jsxs)("div", {
+          className: Vb()("Dialogue", {
+            DialogueAnimateIn: !1 !== Lb.animateIn
+          }),
+          children: [Lb.speakerName && (0, Fb.jsx)(fb.d, {
+            text: Lb.speakerName,
+            className: "DialogueSpeaker"
+          }), (0, Fb.jsx)("p", {
+            className: "DialogueLine",
+            children: Yb.map(((bb, Lb) => 1 === bb.length && "space" === bb[0].kind ? bb[0].text : (0, Fb.jsx)("span", {
+              className: "DialogueGlue",
+              children: bb.map(((bb, Lb) => (0, Fb.jsx)(Tb, {
+                piece: bb
+              }, Lb)))
+            }, Lb)))
+          })]
+        })
+      }
+      const ib = (0, Hb.memo)((function() {
+        const bb = (0, mb.j)("dialogue");
+        return (0, Fb.jsx)("div", {
+          className: "DialogueAnchor",
+          "data-camera-keeper": "",
+          role: "status",
+          "aria-live": "polite",
+          "aria-atomic": "true",
+          children: bb && (0, Fb.jsx)(kb, {
+            display: bb
+          }, Gb(bb))
+        })
+      }))
+    },
+    6736: (bb, Lb, Qb) => {
+        Qb.r(Lb), Qb.d(Lb, {
+          default: () => RH
+        });
+        var Yb = Qb(73),
+          Vb = Qb(1385),
+          Hb = Qb.n(Vb),
+          Sb = Qb(1896),
+          rb = Qb(1905),
+          fb = Qb(23),
+          mb = Qb(90),
+          Ab = Qb(6742),
+          Fb = Qb(6751),
+          wb = Qb(6756),
+          Xb = Qb(5872),
+          Gb = Qb(1569);
+        const Tb = "/textures/docs/icons";
+
+        function kb(bb) {
+          let {
+            name: Lb,
+            isTinted: Qb,
+            className: Yb,
+            style: Vb
+          } = bb;
+          const Sb = `${Tb}/${Lb}.png`;
+          return Qb ? (0, Gb.jsxs)("span", {
+            className: Hb()("DocsPixelIcon", "Tinted", Yb),
+            "aria-hidden": "true",
+            style: Vb,
+            children: [(0, Gb.jsx)("span", {
+              className: "DocsPixelIconTint",
+              style: {
+                maskImage: `url("${Sb}")`,
+                WebkitMaskImage: `url("${Sb}")`
+              }
+            }), (0, Gb.jsx)("img", {
+              src: Sb,
+              alt: ""
+            })]
+          }) : (0, Gb.jsx)("img", {
+            className: Hb()("DocsPixelIcon", Yb),
+            src: Sb,
+            alt: "",
+            "aria-hidden": "true",
+            style: Vb
+          })
+        }
+        const ib = 1500;
+
+        function ab() {
+          const [bb, Lb] = (0, Yb.useState)(null);
+          (0, Yb.useEffect)((() => {
+            if (null === bb) return;
+            const Qb = setTimeout((() => {
+              Lb(null)
+            }), ib);
+            return () => {
+              clearTimeout(Qb)
+            }
+          }), [bb]);
+          return [bb, bb => {
+            (0, Xb.c)(bb).then((() => {
+              Lb({
+                text: bb,
+                failed: !1
+              })
+            }), (Qb => {
+              console.error("Could not copy to the clipboard", Qb), Lb({
+                text: bb,
+                failed: !0
+              })
+            }))
+          }]
+        }
+
+        function lb(bb) {
+          let {
+            text: Lb,
+            label: Qb,
+            className: Yb
+          } = bb;
+          const [Vb, Sb] = ab(), rb = !1 === (null === Vb || void 0 === Vb ? void 0 : Vb.failed);
+          return (0, Gb.jsxs)("button", {
+            type: "button",
+            className: Hb()("DocsCopyButton", Yb, {
+              Copied: rb
+            }),
+            title: "Copy to clipboard",
+            "aria-label": Qb ? void 0 : `Copy ${Lb}`,
+            onClick: bb => {
+              bb.stopPropagation(), Sb(Lb)
+            },
+            children: [(0, Gb.jsx)(kb, {
+              name: rb ? "check" : "copy"
+            }), Qb && (0, Gb.jsx)("span", {
+              children: rb ? "Copied" : null !== Vb && void 0 !== Vb && Vb.failed ? "Copy failed" : Qb
+            })]
+          })
+        }
+        Ab.e.registerLanguage("javascript", Fb.c), Ab.e.registerLanguage("typescript", wb.b);
+        const Nb = {
+            js: "javascript",
+            ts: "typescript",
+            javascript: "javascript",
+            typescript: "typescript"
+          },
+          sb = {
+            javascript: "JavaScript",
+            typescript: "TypeScript"
+          },
+          xb = 24;
+
+        function zb(bb) {
+          let {
+            code: Lb,
+            lang: Qb,
+            compact: Vb = !1
+          } = bb;
+          const Sb = (0, Yb.useMemo)((() => function(bb, Lb) {
+              const Qb = Nb[Lb];
+              return Qb ? Ab.e.highlight(bb, {
+                language: Qb
+              }).value : bb.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            }(Lb, Qb)), [Lb, Qb]),
+            rb = Lb.split("\n").length,
+            fb = !Vb && rb > xb + 6,
+            [mb, Fb] = (0, Yb.useState)(!1),
+            wb = Nb[Qb];
+          return (0, Gb.jsxs)("div", {
+            className: Hb()("DocsCodeBlock", {
+              Compact: Vb,
+              Collapsed: fb && !mb
+            }),
+            children: [!Vb && (0, Gb.jsxs)("div", {
+              className: "DocsCodeBlockHeader",
+              children: [(0, Gb.jsx)("span", {
+                className: "DocsCodeBlockLanguage",
+                children: wb ? sb[wb] : "Text"
+              }), (0, Gb.jsx)(lb, {
+                text: Lb,
+                label: "Copy"
+              })]
+            }), (0, Gb.jsx)("pre", {
+              children: (0, Gb.jsx)("code", {
+                className: "hljs",
+                dangerouslySetInnerHTML: {
+                  __html: Sb
+                }
+              })
+            }), fb && (0, Gb.jsxs)("button", {
+              type: "button",
+              className: "DocsCodeBlockExpand",
+              "aria-expanded": mb,
+              onClick: () => {
+                Fb(!mb)
+              },
+              children: [(0, Gb.jsx)(kb, {
+                name: mb ? "chevron-up" : "chevron-down"
+              }), mb ? "Show less" : `Show all ${rb} lines`]
+            })]
+          })
+        }
+        var Pb = Qb(6780);
+        var gb = Qb(6758);
+        const Jb = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
+
+        function eb(bb) {
+          const Lb = new Map;
+          let Qb, Yb = [],
+            Vb = !1;
+          const Hb = () => {
+            Qb && Lb.set(Qb.name, Qb.lines.join("\n").trimEnd())
+          };
+          for (const Sb of bb.split("\n")) {
+            const bb = Sb.match(Jb);
+            Vb || Sb.startsWith("/*") ? (Vb || (Hb(), Qb = void 0), Yb.push(Sb), Vb = !Sb.includes("*/")) : bb ? (Hb(), Qb = {
+              name: bb[1],
+              lines: [...Yb, Sb]
+            }, Yb = []) : Qb && (Sb.startsWith(" ") || Sb.startsWith("\t") || /^[}\])|]/.test(Sb)) ? Qb.lines.push(Sb) : Qb && "" !== Sb.trim() && (Hb(), Qb = void 0)
+          }
+          return Hb(), Lb
+        }
+
+        function Kb(bb) {
+          return "methods" === bb || "callbacks" === bb || "settings" === bb
+        }
+        const pb = {
+            readme: {
+              icon: "code-block",
+              summary: "Code blocks, boards and World Code, and the globals your code can use.",
+              layout: "article"
+            },
+            snippets: {
+              icon: "scroll",
+              summary: "Ready-made code for common jobs, from moving players to running code every second.",
+              layout: "snippets"
+            },
+            howTo: {
+              icon: "book",
+              summary: "Step-by-step guides for variations, plugins and full games.",
+              layout: "article",
+              navTitle: "All how-tos"
+            },
+            changelog: {
+              icon: "calendar",
+              summary: "What changed in the Code API, newest first.",
+              layout: "changelog"
+            },
+            apiReference: {
+              icon: "prompt",
+              summary: "Every method on the api object, with parameters and return types.",
+              layout: "methods"
+            },
+            callbacks: {
+              icon: "bolt",
+              summary: "Functions your world code defines to react to game events.",
+              layout: "callbacks"
+            },
+            clientOptions: {
+              icon: "player",
+              summary: "Per-player options such as speed, health and camera.",
+              layout: "settings",
+              setterSnippet: (bb, Lb) => `api.setClientOption(playerId, "${bb}", ${Lb})`
+            },
+            entitySettings: {
+              icon: "eye",
+              summary: "How one player sees and interacts with another entity.",
+              layout: "settings",
+              setterSnippet: (bb, Lb) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${bb}", ${Lb})`
+            },
+            mobSettings: {
+              icon: "mob",
+              summary: "Health, movement, combat and AI settings for mobs.",
+              layout: "settings",
+              setterSnippet: (bb, Lb) => `api.setMobSetting(mobId, "${bb}", ${Lb})`
+            },
+            vehicleSettings: {
+              icon: "car",
+              summary: "Movement, physics and camera settings for vehicles.",
+              layout: "settings",
+              setterSnippet: (bb, Lb) => `api.setVehicleSetting(vehicleId, "${bb}", ${Lb})`
+            },
+            meshEntities: {
+              icon: "mesh",
+              summary: "Spawn mesh entities and throwables, and attach meshes to nodes.",
+              layout: "article"
+            },
+            qte: {
+              icon: "stopwatch",
+              summary: "Quick time events: progress bars, timed clicks and rhythm games.",
+              layout: "article"
+            },
+            dialogueVoices: {
+              icon: "speech-bubble",
+              summary: "The voices dialogue is read out in, with a playground for making voices of your own.",
+              layout: "article",
+              hasVoicePlayground: !0
+            },
+            particles: {
+              icon: "sparkle",
+              summary: "Particle textures and presets, with a live effect playground.",
+              layout: "article",
+              gallery: "particles",
+              hasParticlePlayground: !0
+            },
+            sounds: {
+              icon: "music",
+              summary: "Every sound effect and song you can play.",
+              layout: "article",
+              gallery: "sounds"
+            },
+            icons: {
+              icon: "heart",
+              summary: "Icons for styled text, from Bloxd icons to Font Awesome.",
+              layout: "article",
+              gallery: "icons",
+              hasTextPlayground: !0
+            },
+            skins: {
+              icon: "shirt",
+              summary: "Skin parts, NPC skins and poses for players.",
+              layout: "article",
+              gallery: "skins"
+            },
+            blockNames: {
+              icon: "grass-block",
+              summary: "Every block name, with its texture and variants.",
+              layout: "article",
+              gallery: "blocks"
+            },
+            itemNames: {
+              icon: "pickaxe",
+              summary: "Every item name, with its texture.",
+              layout: "article",
+              gallery: "items"
+            }
+          },
+          Mb = {
+            Variations: {
+              icon: "layers",
+              summary: "Alternate versions of a custom game, and matchmaking players between them."
+            },
+            Plugins: {
+              icon: "puzzle",
+              summary: "Reusable first-party World Code features, imported from @plugins."
+            },
+            "Building a SessionBasedGame": {
+              icon: "trophy",
+              summary: "A full team game: lobby, teams, map voting, rounds and a winner."
+            },
+            "Interactable NPCs": {
+              icon: "speech-bubble",
+              summary: "Entities players talk to or use, such as shopkeepers and guards."
+            },
+            Dialogue: {
+              icon: "volume",
+              summary: "Lines of dialogue below the crosshair, read out a syllable at a time in a voice."
+            },
+            "Project schematics": {
+              icon: "blueprint",
+              summary: "Build whole chunks from schematics stored with your project."
+            }
+          };
+
+        function ob(bb) {
+          return bb.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+        }
+
+        function jb(bb) {
+          let Lb = !1;
+          return bb.split("\n").map((bb => (bb.startsWith("```") && (Lb = !Lb), !Lb && /^#{3,} /.test(bb) ? bb.slice(1) : bb))).join("\n")
+        }
+
+        function Ib(bb) {
+          return "readme" === bb ? "getting-started" : ob(bb)
+        }
+        const Eb = "## Glossary of Referenced Types";
+        const Ob = [{
+            id: "welcome",
+            slug: "",
+            title: "Welcome",
+            icon: "house",
+            summary: "Run JavaScript in Bloxd, from a single block to a whole custom game.",
+            layout: "article",
+            markdown: "# Welcome to the Bloxd Code API\n\nWrite JavaScript that runs inside Bloxd: make a block launch players into the sky, give your world its own shop, or build a whole custom game with rounds, teams and a winner.\n\n## New to coding in Bloxd?\n\nStart with [Getting started](#readme), which explains code blocks, boards and World Code, and where each one runs. Then copy something from [Snippets](#snippets) into a code block and change it to see what happens.\n\n## Building a game\n\n[Callbacks](#callbacks) let your World Code react to players joining, chatting, breaking blocks and more. The [How-Tos](#howTo) walk through bigger features step by step, from plugins to a complete team game.\n\n## Looking something up\n\nThe [API Reference](#apiReference) lists every method on `api`. Settings for players, entities, mobs and vehicles each have their own page, and the Assets pages list every block, item, sound, particle, icon and skin name you can use. Press Ctrl K, or \u2318 K on a Mac, to search all of it.\n\n## What's new\n\nThe [Changelog](#changelog) lists what has changed in the Code API, newest first.\n\n## Get help\n\nAsk questions, report problems and suggest features on [our Discord](https://discord.gg/playbloxd)."
+          }, ...gb.d.flatMap((bb => {
+            const Lb = {
+              id: bb.id,
+              slug: Ib(bb.id),
+              title: bb.title,
+              markdown: bb.content,
+              ...pb[bb.id]
+            };
+            if ("readme" === bb.id) return function(bb) {
+              const Lb = bb.markdown.indexOf(Eb),
+                Qb = bb.markdown.indexOf("\n```", Lb),
+                Yb = bb.markdown.indexOf("\n```", Qb + 1);
+              if (-1 === Lb || -1 === Qb || -1 === Yb) throw new Error(`Getting started has no "${Eb}" section with a code block`);
+              const Vb = bb.markdown.slice(Lb + 31, Qb).trim(),
+                Hb = [...eb(bb.markdown.slice(bb.markdown.indexOf("\n", Qb + 1) + 1, Yb))].map((bb => {
+                  let [Lb, Qb] = bb;
+                  return `## ${Lb}\n\n\`\`\`ts\n${Qb}\n\`\`\`\n`
+                })),
+                Sb = bb.markdown.slice(bb.markdown.indexOf("\n", Yb + 1) + 1);
+              return [{
+                ...bb,
+                markdown: `${bb.markdown.slice(0,Lb)}${Sb}`
+              }, {
+                id: "types",
+                slug: "types",
+                title: "Types",
+                icon: "tag",
+                summary: "The types the API Reference's parameters and return values refer to.",
+                layout: "article",
+                markdown: `# Types\n\n${Vb}\n\n${Hb.join("\n")}`
+              }]
+            }(Lb);
+            if ("howTo" === bb.id) {
+              const {
+                parent: bb,
+                guides: Qb
+              } = function(bb) {
+                const [Lb, ...Qb] = bb.markdown.split(/^(?=## )/m), Yb = [Lb], Vb = [];
+                for (const Sb of Qb) {
+                  var Hb;
+                  const Lb = Sb.indexOf("\n"),
+                    Qb = Sb.slice(3, Lb).trim(),
+                    rb = Sb.slice(Lb + 1);
+                  if (!rb.includes("```")) {
+                    Yb.push(Sb);
+                    continue
+                  }
+                  const fb = null !== (Hb = Mb[Qb]) && void 0 !== Hb ? Hb : {
+                    icon: "lightbulb",
+                    summary: `How to use ${Qb.toLowerCase()} in World Code.`
+                  };
+                  Vb.push({
+                    id: `${bb.id}${Qb.split(/[^A-Za-z0-9]+/).map((bb=>bb.charAt(0).toUpperCase()+bb.slice(1))).join("")}`,
+                    slug: `${bb.slug}-${ob(Qb)}`,
+                    title: Qb,
+                    layout: "article",
+                    sourceAnchor: (0, Pb.v)(Qb),
+                    markdown: `# ${Qb}\n\n${jb(rb)}`,
+                    ...fb
+                  })
+                }
+                return {
+                  parent: {
+                    ...bb,
+                    markdown: Yb.join(""),
+                    childPageIds: Vb.map((bb => bb.id))
+                  },
+                  guides: Vb
+                }
+              }(Lb);
+              return [bb, ...Qb]
+            }
+            return [Lb]
+          }))],
+          Bb = [{
+            title: "Get started",
+            pageIds: ["welcome", "readme", "snippets", "changelog"]
+          }, {
+            title: "How-Tos",
+            pageIds: ["howTo", ...Ob.filter((bb => void 0 !== bb.sourceAnchor)).map((bb => bb.id))]
+          }, {
+            title: "Reference",
+            pageIds: ["apiReference", "callbacks", "clientOptions", "types"]
+          }, {
+            title: "Settings",
+            pageIds: ["entitySettings", "mobSettings", "vehicleSettings"]
+          }, {
+            title: "Systems",
+            pageIds: ["meshEntities", "qte", "dialogueVoices"]
+          }, {
+            title: "Assets",
+            pageIds: ["particles", "sounds", "icons", "skins", "blockNames", "itemNames"]
+          }];
+
+        function hb(bb) {
+          return Ob.find((Lb => Lb.id === bb))
+        }
+        const tb = new Map;
+
+        function Cb(bb) {
+          let Lb = tb.get(bb.id);
+          return Lb || (Lb = (0, Pb.z)(bb.markdown, "changelog" === bb.layout ? 3 : 2), tb.set(bb.id, Lb)), Lb
+        }
+
+        function qb(bb, Lb) {
+          return Cb(bb).sections.some((bb => bb.heading.anchor === Lb || bb.blocks.some((bb => "heading" === bb.kind && bb.anchor === Lb))))
+        }
+
+        function ub(bb) {
+          const [Lb, ...Qb] = bb.replace(/^#/, "").split("-"), Yb = Ob.find((bb => bb.id === Lb));
+          if (!Yb) return null;
+          const Vb = Qb.length > 0 ? (0, Pb.v)(Qb.join("-")) : "";
+          for (const Sb of null !== (Hb = Yb.childPageIds) && void 0 !== Hb ? Hb : []) {
+            var Hb;
+            const bb = hb(Sb);
+            if (bb.sourceAnchor === Vb) return {
+              page: bb,
+              anchor: ""
+            };
+            if (qb(bb, Vb)) return {
+              page: bb,
+              anchor: Vb
+            }
+          }
+          return {
+            page: Yb,
+            anchor: Vb
+          }
+        }
+        const cb = {
+          Examples: {
+            pageId: "snippets",
+            anchor: ""
+          },
+          Notes: {
+            pageId: "readme",
+            anchor: "Globals"
+          },
+          "Glossary-of-Referenced-Types": {
+            pageId: "types",
+            anchor: ""
+          }
+        };
+
+        function yb(bb, Lb) {
+          let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const Yb = Lb.slug ? `${bb}/${Lb.slug}` : bb;
+          return Qb ? `${Yb}#${Qb}` : Yb
+        }
+        var Wb = Qb(6786);
+        const Db = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
+          Ub = new Set(["GameApi", "Console", "_TypeOf"]),
+          Zb = 4;
+
+        function nb(bb) {
+          let Lb = bb.length;
+          for (; Lb > 0 && "" === bb[Lb - 1].trim();) Lb--;
+          return bb.slice(0, Lb)
+        }
+
+        function vb(bb) {
+          var Lb;
+          const Qb = nb(bb);
+          if (null === (Lb = Qb.at(-1)) || void 0 === Lb || !Lb.trimEnd().endsWith("*/")) return {
+            lines: Qb,
+            doc: ""
+          };
+          const Yb = Qb.findLastIndex((bb => bb.startsWith("/**")));
+          return -1 === Yb ? {
+            lines: Qb,
+            doc: ""
+          } : {
+            lines: nb(Qb.slice(0, Yb)),
+            doc: Qb.slice(Yb).join("\n")
+          }
+        }
+
+        function Rb(bb) {
+          var Lb;
+          const Qb = bb.split("\n"),
+            Yb = Qb.flatMap(((bb, Lb) => Db.test(bb) ? [Lb] : []));
+          let Vb = vb(Qb.slice(0, null !== (Lb = Yb[0]) && void 0 !== Lb ? Lb : Qb.length)).doc;
+          return Yb.map(((bb, Lb) => {
+            var Hb;
+            const Sb = vb(Qb.slice(bb, null !== (Hb = Yb[Lb + 1]) && void 0 !== Hb ? Hb : Qb.length)),
+              rb = {
+                name: Qb[bb].match(Db)[1],
+                doc: Vb,
+                lines: Sb.lines
+              };
+            return Vb = Sb.doc, rb
+          }))
+        }
+
+        function db(bb) {
+          var Lb;
+          const Qb = bb.match(/^readonly \[([\s\S]*)\]$/);
+          return Qb ? null !== (Lb = Qb[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== Lb ? Lb : [] : null
+        }
+
+        function bL(bb) {
+          if (!bb.startsWith("{") || !bb.endsWith("}")) return null;
+          const Lb = {
+              keys: [],
+              values: []
+            },
+            Qb = bb => {
+              const Qb = bb.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
+              Qb && (Lb.keys.push(Qb[1].startsWith('"') ? Qb[1] : `"${Qb[1]}"`), Lb.values.push(Qb[2].trim()))
+            };
+          let Yb = 0,
+            Vb = "";
+          for (const Hb of bb.slice(1, -1)) "{[(".includes(Hb) ? Yb++ : "}])".includes(Hb) && Yb--, ";" === Hb && 0 === Yb ? (Qb(Vb), Vb = "") : Vb += Hb;
+          return Qb(Vb), Lb
+        }
+
+        function LL(bb) {
+          return bb.length > Zb ? `\n\t| ${bb.join("\n\t| ")}` : bb.join(" | ")
+        }
+
+        function QL(bb, Lb) {
+          const Qb = function(bb, Lb) {
+            return bb.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((bb, Qb) => {
+              var Yb;
+              const Vb = null === (Yb = Lb.get(Qb)) || void 0 === Yb ? void 0 : Yb.object;
+              return Vb ? LL(Vb.values) : bb
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((bb, Qb) => {
+              var Yb, Vb;
+              const Hb = null === (Yb = Lb.get(Qb)) || void 0 === Yb || null === (Vb = Yb.object) || void 0 === Vb ? void 0 : Vb.values.map(db);
+              return null !== Hb && void 0 !== Hb && Hb.every((bb => null !== bb)) ? LL([...new Set(Hb.flat())]) : bb
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((bb, Qb) => {
+              var Yb;
+              const Vb = null === (Yb = Lb.get(Qb)) || void 0 === Yb ? void 0 : Yb.members;
+              return Vb ? LL(Vb) : bb
+            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((bb, Qb) => {
+              var Yb;
+              const Vb = null === (Yb = Lb.get(Qb)) || void 0 === Yb ? void 0 : Yb.object;
+              return Vb ? LL(Vb.keys) : bb
+            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((bb, Qb) => {
+              var Yb, Vb;
+              return null !== (Yb = null === (Vb = Lb.get(Qb)) || void 0 === Vb ? void 0 : Vb.text) && void 0 !== Yb ? Yb : bb
+            }))
+          }(bb.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), Lb);
+          return [bb.doc, Qb].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
+        }
+
+        function YL(bb) {
+          const Lb = Rb(bb),
+            Qb = function(bb) {
+              const Lb = new Map,
+                Qb = bb.find((bb => "_TypeOf" === bb.name));
+              let Yb = null;
+              const Vb = () => {
+                if (Yb) {
+                  const bb = Yb.lines.join("\n");
+                  Lb.set(Yb.name, {
+                    text: bb,
+                    members: db(bb),
+                    object: bL(bb)
+                  })
+                }
+              };
+              for (const Hb of Qb.lines.slice(1, -1)) {
+                const bb = Hb.match(/^\t([\w$]+): (.+)$/);
+                bb ? (Vb(), Yb = {
+                  name: bb[1],
+                  lines: [bb[2]]
+                }) : Yb && Yb.lines.push(Hb.replace(/^\t/, ""))
+              }
+              return Vb(), Lb
+            }(Lb),
+            Yb = new Map;
+          for (const Vb of Lb) Ub.has(Vb.name) || Yb.has(Vb.name) || Yb.set(Vb.name, QL(Vb, Qb));
+          return Yb
+        }
+        let VL, HL, SL;
+
+        function rL() {
+          return HL ??= function(bb) {
+            const Lb = Rb(bb).find((bb => "GameApi" === bb.name)),
+              Qb = new Map,
+              Yb = Lb.lines;
+            for (let Hb = 0; Hb < Yb.length; Hb++) {
+              var Vb;
+              if (!Yb[Hb].trimStart().startsWith("/**")) continue;
+              const bb = Hb;
+              for (; Hb < Yb.length && !Yb[Hb].includes("*/");) Hb++;
+              const Lb = null === (Vb = Yb[Hb + 1]) || void 0 === Vb ? void 0 : Vb.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
+              if (!Lb) continue;
+              let Sb = null;
+              const rb = [];
+              let fb = "description",
+                mb = !1;
+              for (const Qb of Yb.slice(bb, Hb + 1).join("\n").split("\n").map((bb => bb.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
+                const bb = Qb.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
+                bb ? (Sb = bb[1].trim(), fb = "deprecation") : Qb.startsWith("@") ? (fb = "otherTag", mb = !0) : "" === Qb.trim() ? mb || (fb = "description", rb.push(Qb)) : "deprecation" !== fb || /^[A-Z]/.test(Qb.trim()) ? "otherTag" !== fb && (fb = "description", rb.push(Qb)) : Sb = `${Sb} ${Qb.trim()}`.trim()
+              }
+              Qb.set(Lb[1], {
+                deprecation: Sb,
+                description: rb.join("\n").trim()
+              })
+            }
+            return Qb
+          }(Wb.default), HL
+        }
+
+        function fL() {
+          if (!SL) {
+            SL = new Map;
+            for (const bb of Ob) {
+              const Lb = (0, Pb.x)(Cb(bb)).flatMap((bb => bb.blocks));
+              for (const bb of (0, Pb.l)(Lb))
+                if ("ts" === bb.lang || "typescript" === bb.lang)
+                  for (const [Lb, Qb] of eb(bb.code)) SL.set(Lb, Qb)
+            }
+            for (const [bb, Lb] of(VL ??= YL(Wb.default), VL)) SL.has(bb) || SL.set(bb, Lb)
+          }
+          return SL
+        }
+        const mL = {
+          BlockName: "blockNames",
+          BlockNameOrId: "blockNames",
+          ItemName: "itemNames",
+          Song: "sounds",
+          ParticlePresetId: "particles",
+          PlayerPose: "skins",
+          IngameIconName: "icons",
+          ClientOptions: "clientOptions",
+          ClientOption: "clientOptions",
+          OtherEntitySettings: "entitySettings",
+          OtherEntitySetting: "entitySettings",
+          MobSettings: "mobSettings",
+          MobSetting: "mobSettings",
+          VehicleSetting: "vehicleSettings",
+          SettableVehicleSetting: "vehicleSettings"
+        };
+        let AL;
+
+        function FL() {
+          if (!AL) {
+            AL = new Map;
+            for (const bb of Ob)
+              if (Kb(bb.layout))
+                for (const Lb of Cb(bb).sections) AL.has(Lb.heading.text) || AL.set(Lb.heading.text, {
+                  pageId: bb.id,
+                  anchor: Lb.heading.anchor
+                })
+          }
+          return AL
+        }
+
+        function wL(bb) {
+          const Lb = bb.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
+          return Lb ? FL().get(Lb[1]) : void 0
+        }
+        var XL = Qb(1560);
+        const GL = (0, Yb.createContext)("/docs"),
+          TL = (0, Yb.createContext)(null),
+          kL = (0, Yb.createContext)(!1),
+          iL = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
+
+        function aL(bb) {
+          const Lb = bb.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
+          return Lb ? Lb[1] : null
+        }
+
+        function lL(bb) {
+          let {
+            colour: Lb
+          } = bb;
+          return (0, Gb.jsx)("span", {
+            className: "DocsColourSwatch",
+            style: {
+              background: Lb
+            },
+            "aria-hidden": "true"
+          })
+        }
+
+        function NL(bb) {
+          const Lb = [];
+          let Qb = 0;
+          for (const Yb of bb.matchAll(iL)) Lb.push(bb.slice(Qb, Yb.index), (0, Gb.jsx)(lL, {
+            colour: Yb[0]
+          }), Yb[0]), Qb = Yb.index + Yb[0].length;
+          return Lb.push(bb.slice(Qb)), Lb
+        }
+
+        function sL(bb) {
+          let {
+            href: Lb,
+            children: Qb
+          } = bb;
+          const Vb = (0, Yb.useContext)(GL);
+          if (Lb.startsWith("#")) {
+            const bb = ub(Lb);
+            if (bb) return (0, Gb.jsx)(Sb.c, {
+              to: yb(Vb, bb.page, bb.anchor),
+              children: (0, Gb.jsx)(kL.Provider, {
+                value: !0,
+                children: Qb
+              })
+            })
+          }
+          return (0, Gb.jsx)("a", {
+            href: Lb,
+            target: "_blank",
+            rel: "noopener noreferrer",
+            children: (0, Gb.jsx)(kL.Provider, {
+              value: !0,
+              children: Qb
+            })
+          })
+        }
+
+        function xL(bb) {
+          let {
+            code: Lb
+          } = bb;
+          const Qb = (0, Yb.useContext)(GL);
+          if ((0, Yb.useContext)(kL)) return (0, Gb.jsx)("code", {
+            className: "DocsInlineCode",
+            children: Lb
+          });
+          if (fL().has(Lb)) return (0, Gb.jsx)(JL, {
+            type: Lb
+          });
+          const Vb = wL(Lb);
+          if (Vb) return (0, Gb.jsx)(Sb.c, {
+            className: "DocsInlineCode DocsSymbolLink",
+            to: yb(Qb, hb(Vb.pageId), Vb.anchor),
+            children: Lb
+          });
+          const Hb = aL(Lb);
+          return (0, Gb.jsxs)("code", {
+            className: "DocsInlineCode",
+            children: [Hb && (0, Gb.jsx)(lL, {
+              colour: Hb
+            }), Lb]
+          })
+        }
+
+        function zL(bb) {
+          let {
+            text: Lb
+          } = bb;
+          const Qb = [];
+          let Vb = 0;
+          for (const Yb of Lb.matchAll(Pb.g)) {
+            Yb.index > Vb && Qb.push(...NL(Lb.slice(Vb, Yb.index)));
+            const [, bb, Hb, Sb, rb, fb] = Yb;
+            bb ? Qb.push((0, Gb.jsx)(xL, {
+              code: (0, Pb.o)(bb, Hb)
+            })) : Sb ? Qb.push((0, Gb.jsx)("strong", {
+              children: (0, Gb.jsx)(zL, {
+                text: Sb
+              })
+            })) : Qb.push((0, Gb.jsx)(sL, {
+              href: fb,
+              children: (0, Gb.jsx)(zL, {
+                text: rb
+              })
+            })), Vb = Yb.index + Yb[0].length
+          }
+          return Vb < Lb.length && Qb.push(...NL(Lb.slice(Vb))), (0, Gb.jsx)(Gb.Fragment, {
+            children: Qb.map(((bb, Lb) => (0, Gb.jsx)(Yb.Fragment, {
+              children: bb
+            }, Lb)))
+          })
+        }
+        const PL = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
+          gL = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
+
+        function JL(bb) {
+          let {
+            type: Lb
+          } = bb;
+          const Qb = fL(),
+            Vb = [];
+          for (const Yb of Lb.trim().matchAll(PL)) {
+            const [bb, Lb, Hb, Sb, rb] = Yb;
+            Lb ? Vb.push((0, Gb.jsx)("span", {
+              className: "DocsTypeString",
+              children: bb
+            })) : Hb && Qb.has(Hb) ? Vb.push((0, Gb.jsx)(ML, {
+              name: Hb,
+              definition: Qb.get(Hb)
+            })) : Hb ? Vb.push((0, Gb.jsx)("span", {
+              className: gL.has(Hb) ? "DocsTypeKeyword" : "DocsTypeName",
+              children: bb
+            })) : Sb ? Vb.push((0, Gb.jsx)("span", {
+              className: "DocsTypeNumber",
+              children: bb
+            })) : rb ? Vb.push(" ") : Vb.push((0, Gb.jsx)("span", {
+              className: "DocsTypePunctuation",
+              children: bb
+            }))
+          }
+          return (0, Gb.jsx)("code", {
+            className: "DocsInlineCode DocsTypeText",
+            children: Vb.map(((bb, Lb) => (0, Gb.jsx)(Yb.Fragment, {
+              children: bb
+            }, Lb)))
+          })
+        }
+        const eL = 480,
+          KL = 6;
+        let pL = 0;
+
+        function ML(bb) {
+          let {
+            name: Lb,
+            definition: Qb
+          } = bb;
+          const Vb = (0, Yb.useContext)(GL),
+            Hb = mL[Lb],
+            rb = (0, Yb.useRef)(null),
+            fb = (0, Yb.useRef)(null),
+            Ab = (0, Yb.useRef)(null),
+            [Fb, wb] = (0, Yb.useState)(!1),
+            [Xb, Tb] = (0, Yb.useState)(null),
+            ib = (0, Yb.useRef)(),
+            ab = (0, Yb.useContext)(TL),
+            [lb] = (0, Yb.useState)((() => "DocsTypePopover-" + pL++)),
+            Nb = () => {
+              clearTimeout(ib.current), wb(!0)
+            },
+            sb = () => {
+              clearTimeout(ib.current), ib.current = setTimeout((() => {
+                wb(!1)
+              }), 120)
+            };
+          return (0, Yb.useEffect)((() => {
+            if (!Fb) return;
+            const bb = bb => {
+              if ("Escape" === bb.key) {
+                var Lb, Qb;
+                if (null !== (Lb = fb.current) && void 0 !== Lb && Lb.contains(document.activeElement)) null === (Qb = rb.current) || void 0 === Qb || Qb.focus();
+                wb(!1)
+              }
+            };
+            return document.addEventListener("keydown", bb), () => {
+              document.removeEventListener("keydown", bb)
+            }
+          }), [Fb]), (0, Yb.useEffect)((() => () => {
+            clearTimeout(ib.current)
+          }), []), (0, Yb.useLayoutEffect)((() => {
+            if (!Fb || !rb.current || !fb.current) return void Tb(null);
+            const bb = rb.current.getBoundingClientRect(),
+              Lb = fb.current.offsetHeight,
+              Qb = Math.min(eL, window.innerWidth - 32),
+              Yb = Math.min(Math.max(16, bb.left), window.innerWidth - Qb - 16),
+              Vb = bb.bottom + KL + Lb < window.innerHeight;
+            Tb({
+              left: Yb,
+              top: Vb ? bb.bottom + KL : Math.max(16, bb.top - KL - Lb)
+            })
+          }), [Fb]), (0, Gb.jsxs)(Gb.Fragment, {
+            children: [(0, Gb.jsx)("button", {
+              type: "button",
+              ref: rb,
+              className: "DocsTypeLink",
+              "aria-expanded": Fb,
+              "aria-describedby": Fb ? lb : void 0,
+              onMouseEnter: Nb,
+              onMouseLeave: sb,
+              onFocus: Nb,
+              onBlur: sb,
+              onKeyDown: bb => {
+                "Tab" === bb.key && !bb.shiftKey && Ab.current && (bb.preventDefault(), Ab.current.focus())
+              },
+              onClick: Nb,
+              children: Lb
+            }), Fb && (0, mb.createPortal)((0, Gb.jsxs)("span", {
+              ref: fb,
+              id: lb,
+              className: "DocsTypePopover",
+              role: "tooltip",
+              style: Xb ? {
+                left: Xb.left,
+                top: Xb.top,
+                maxWidth: eL
+              } : {
+                visibility: "hidden"
+              },
+              onMouseEnter: Nb,
+              onMouseLeave: sb,
+              onFocus: Nb,
+              onBlur: sb,
+              children: [(0, Gb.jsxs)("span", {
+                className: "DocsTypePopoverHeader",
+                children: [(0, Gb.jsx)("span", {
+                  className: "DocsTypePopoverTitle",
+                  children: Lb
+                }), Hb && (0, Gb.jsxs)(Sb.c, {
+                  ref: Ab,
+                  className: "DocsTypePopoverLink",
+                  to: yb(Vb, hb(Hb)),
+                  onClick: () => {
+                    wb(!1)
+                  },
+                  onKeyDown: bb => {
+                    if ("Tab" === bb.key) {
+                      var Lb;
+                      if (bb.preventDefault(), bb.shiftKey || !rb.current || ! function(bb, Lb) {
+                          const Qb = [...document.querySelectorAll(XL.c)],
+                            Yb = Qb.slice(Qb.indexOf(bb) + 1).find((bb => bb.getClientRects().length > 0 && !(null !== Lb && void 0 !== Lb && Lb.contains(bb))));
+                          return null === Yb || void 0 === Yb || Yb.focus(), void 0 !== Yb
+                        }(rb.current, fb.current)) null === (Lb = rb.current) || void 0 === Lb || Lb.focus();
+                      bb.shiftKey || wb(!1)
+                    }
+                  },
+                  children: [hb(Hb).title, (0, Gb.jsx)(kb, {
+                    name: "arrow-right"
+                  })]
+                })]
+              }), (0, Gb.jsx)(zb, {
+                lang: "ts",
+                code: Qb,
+                compact: !0
+              })]
+            }), null !== ab && void 0 !== ab ? ab : document.body)]
+          })
+        }
+        var oL = Qb(901),
+          jL = Qb(6793),
+          IL = Qb(6796),
+          EL = Qb(6799);
+        const OL = {
+          progressBar: {
+            YQ: 30,
+            VQ: .075,
+            SQ: 5,
+            rQ: !1,
+            description: [{
+              str: "Click repeatedly to complete!"
+            }],
+            fQ: "fa-solid fa-computer-mouse",
+            scale: 3,
+            rotation: 15
+          },
+          timedClick: {
+            AQ: 3e3,
+            icon: "fa-solid fa-computer-mouse",
+            label: [{
+              str: "Click to complete the QTE!"
+            }],
+            FQ: !0,
+            scale: 3,
+            rotation: 15,
+            wQ: !1
+          },
+          gravityBar: {
+            YQ: 30,
+            TQ: .25,
+            kQ: 3,
+            iQ: .8,
+            gravity: 1,
+            aQ: 1.5,
+            lQ: 8,
+            NQ: 4,
+            rQ: !1,
+            description: [{
+              str: "Hold to catch!"
+            }],
+            icon: "Moonfish"
+          },
+          precisionBar: {
+            speed: .5,
+            xQ: .15,
+            label: [{
+              str: "Click when the marker is within the green zone."
+            }],
+            icon: "",
+            scale: 1,
+            rotation: 0
+          },
+          rhythmClick: {
+            gQ: 5,
+            JQ: 1200,
+            eQ: .15,
+            KQ: 3,
+            label: [{
+              str: "Click when the circles align!"
+            }],
+            icon: ""
+          }
+        };
+        var BL = Qb(430),
+          hL = Qb(2395);
+
+        function tL(bb) {
+          return bb.startsWith("fa-")
+        }
+        const CL = {
+            text: "Text",
+            icon: "Icon",
+            progressBar: "Progress bar",
+            keyBinding: "Key binding",
+            other: "Other"
+          },
+          qL = {
+            text: "Text",
+            icon: {
+              icon: "Pixelated Heart"
+            },
+            progressBar: {
+              type: "ProgressBar",
+              progress: .5
+            },
+            keyBinding: {
+              type: "StyledKeyBinding",
+              action: "jump"
+            }
+          };
+
+        function uL(bb) {
+          return "string" === typeof bb ? "text" : "entityName" in bb || "translationKey" in bb ? "other" : (0, BL.zb)(bb) ? "progressBar" : (0, BL.yb)(bb) ? "keyBinding" : "icon" in bb ? "icon" : "str" in bb && "string" === typeof bb.str ? "text" : "other"
+        }
+        const cL = [{
+            path: ["style", "color"],
+            label: "Colour",
+            field: {
+              kind: "colour"
+            },
+            defaultText: "The surrounding text's"
+          }, {
+            path: ["style", "fontSize"],
+            label: "Font size",
+            field: {
+              kind: "size"
+            },
+            defaultText: "1em"
+          }, {
+            path: ["style", "fontWeight"],
+            label: "Font weight",
+            field: {
+              kind: "choice",
+              options: ["normal", "bold", "100", "200", "300", "400", "500", "600", "700", "800", "900"]
+            },
+            defaultText: "normal"
+          }, {
+            path: ["style", "fontStyle"],
+            label: "Font style",
+            field: {
+              kind: "choice",
+              options: ["normal", "italic"]
+            },
+            defaultText: "normal"
+          }, {
+            path: ["style", "opacity"],
+            label: "Opacity",
+            field: {
+              kind: "fraction"
+            },
+            defaultText: "1"
+          }],
+          yL = {
+            text: [{
+              path: ["str"],
+              label: "Text",
+              field: {
+                kind: "text",
+                multiline: !0
+              },
+              isRequired: !0
+            }, ...cL],
+            icon: [{
+              path: ["icon"],
+              label: "Icon",
+              field: {
+                kind: "icon"
+              },
+              isRequired: !0
+            }, {
+              path: ["style", "color"],
+              label: "Colour",
+              field: {
+                kind: "colour"
+              },
+              defaultText: "None, or the text's for Font Awesome"
+            }, {
+              path: ["style", "fontSize"],
+              label: "Size",
+              field: {
+                kind: "size"
+              },
+              defaultText: "1.8em"
+            }, {
+              path: ["style", "opacity"],
+              label: "Opacity",
+              field: {
+                kind: "fraction"
+              },
+              defaultText: "1"
+            }],
+            progressBar: [{
+              path: ["progress"],
+              label: "Progress",
+              field: {
+                kind: "fraction"
+              },
+              isRequired: !0
+            }, {
+              path: ["width"],
+              label: "Width",
+              field: {
+                kind: "size"
+              },
+              defaultText: "4em"
+            }, {
+              path: ["height"],
+              label: "Height",
+              field: {
+                kind: "size"
+              },
+              defaultText: "0.7em"
+            }, {
+              path: ["colours"],
+              label: "Fill colours",
+              field: {
+                kind: "colours"
+              },
+              defaultText: "#ffffff"
+            }, {
+              path: ["backgroundColour"],
+              label: "Track colour",
+              field: {
+                kind: "colour"
+              },
+              defaultText: "rgba(0, 0, 0, 0.45)"
+            }],
+            keyBinding: [{
+              path: ["action"],
+              label: "Action",
+              field: {
+                kind: "choice",
+                options: hL.k
+              },
+              isRequired: !0
+            }, ...cL],
+            other: []
+          };
+
+        function WL(bb) {
+          return "string" === typeof bb ? {
+            str: bb
+          } : bb
+        }
+
+        function DL(bb, Lb) {
+          let Qb = WL(bb);
+          for (const Yb of Lb) Qb = Qb && "object" === typeof Qb ? Qb[Yb] : void 0;
+          return Qb
+        }
+
+        function UL(bb, Lb, Qb) {
+          const Yb = (bb, Vb) => {
+            var Hb;
+            const Sb = Lb[Vb],
+              rb = {
+                ...bb
+              };
+            if (Vb === Lb.length - 1) return void 0 === Qb ? delete rb[Sb] : rb[Sb] = Qb, rb;
+            const fb = Yb(null !== (Hb = bb[Sb]) && void 0 !== Hb ? Hb : {}, Vb + 1);
+            return 0 === Object.keys(fb).length ? delete rb[Sb] : rb[Sb] = fb, rb
+          };
+          return function(bb) {
+            const Lb = Object.keys(bb);
+            return "string" === typeof bb.str && 1 === Lb.length ? bb.str : bb
+          }(Yb(WL(bb), 0))
+        }
+
+        function ZL(bb, Lb) {
+          const Qb = uL(bb),
+            Yb = yL[Qb].find((bb => bb.path.join(".") === Lb.join("."))),
+            Vb = null !== Yb && void 0 !== Yb && Yb.isRequired && "other" !== Qb ? DL(qL[Qb], Lb) : void 0;
+          return UL(bb, Lb, Vb)
+        }
+
+        function nL(bb) {
+          switch (uL(bb)) {
+            case "text":
+              return String(DL(bb, ["str"]));
+            case "icon":
+              return String(DL(bb, ["icon"]));
+            case "progressBar":
+              return `${Math.round(100*Number(DL(bb,["progress"])))}%`;
+            case "keyBinding":
+              return String(DL(bb, ["action"]));
+            case "other":
+              return JSON.stringify(bb)
+          }
+        }
+        const vL = /^[A-Za-z_$][\w$]*$/;
+
+        function RL(bb) {
+          if (Array.isArray(bb)) return `[${bb.map(RL).join(", ")}]`;
+          if (bb && "object" === typeof bb) {
+            const Lb = Object.entries(bb).map((bb => {
+              let [Lb, Qb] = bb;
+              return `${vL.test(Lb)?Lb:JSON.stringify(Lb)}: ${RL(Qb)}`
+            }));
+            return 0 === Lb.length ? "{}" : `{ ${Lb.join(", ")} }`
+          }
+          return JSON.stringify(bb)
+        }
+
+        function dL(bb) {
+          const Lb = bb.map(RL),
+            Qb = `[${Lb.join(", ")}]`;
+          return Qb.length <= 60 ? Qb : `[\n${Lb.map((bb=>`    ${bb},`)).join("\n")}\n]`
+        }
+        const bQ = {
+          "\n": "\\n",
+          "\r": "\\r",
+          "\t": "\\t"
+        };
+
+        function LQ(bb) {
+          let Lb = "";
+          for (let Vb = 0; Vb < bb.length; Vb++) {
+            const Hb = bb[Vb];
+            if ("\\" === Hb) {
+              var Qb;
+              const Yb = null !== (Qb = bb[Vb + 1]) && void 0 !== Qb ? Qb : "";
+              Lb += "'" === Yb ? "'" : Hb + Yb, Vb++
+            } else if ('"' === Hb) Lb += '\\"';
+            else {
+              var Yb;
+              Lb += null !== (Yb = bQ[Hb]) && void 0 !== Yb ? Yb : Hb
+            }
+          }
+          return `"${Lb}"`
+        }
+
+        function QQ(bb) {
+          if ("string" === typeof bb) return !0;
+          if (!bb || "object" !== typeof bb || Array.isArray(bb)) return !1;
+          const Lb = bb;
+          return "ProgressBar" === Lb.type ? "number" === typeof Lb.progress : "StyledKeyBinding" === Lb.type ? hL.k.includes(Lb.action) : "string" === typeof Lb.icon || "string" === typeof Lb.str || "string" === typeof Lb.entityName || "string" === typeof Lb.translationKey
+        }
+
+        function YQ(bb) {
+          let Lb;
+          try {
+            Lb = function(bb) {
+              let Lb = "",
+                Qb = "",
+                Yb = 0;
+              const Vb = () => {
+                Lb += Qb.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), Qb = ""
+              };
+              for (; Yb < bb.length;) {
+                const Hb = bb.slice(Yb).search(/["'`]|\/\//);
+                if (-1 === Hb) {
+                  Qb += bb.slice(Yb);
+                  break
+                }
+                Qb += bb.slice(Yb, Yb + Hb);
+                const Sb = Yb + Hb,
+                  rb = bb[Sb];
+                if ("/" === rb) {
+                  const Lb = bb.indexOf("\n", Sb);
+                  Yb = -1 === Lb ? bb.length : Lb;
+                  continue
+                }
+                if (Vb(), "`" === rb) throw new Error("Use quotes rather than template strings.");
+                let fb = Sb + 1;
+                for (; fb < bb.length && bb[fb] !== rb;) fb += "\\" === bb[fb] ? 2 : 1;
+                if (fb >= bb.length) throw new Error("A string is missing its closing quote.");
+                const mb = bb.slice(Sb + 1, fb);
+                Lb += LQ(mb), Yb = fb + 1
+              }
+              return Vb(), JSON.parse(Lb)
+            }(bb.trim())
+          } catch (Yb) {
+            return {
+              parts: null,
+              error: Yb instanceof SyntaxError ? "This isn't a valid array yet." : Yb.message
+            }
+          }
+          if (!Array.isArray(Lb)) return {
+            parts: null,
+            error: 'Styled text is an array, e.g. ["Hello ", { str: "world" }]'
+          };
+          const Qb = Lb.findIndex((bb => !QQ(bb)));
+          return -1 !== Qb ? {
+            parts: null,
+            error: `Part ${Qb+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
+          } : {
+            parts: Lb,
+            error: null
+          }
+        }
+        const VQ = 1 / oL.f.clientTicksPerSecond,
+          HQ = 700,
+          SQ = {
+            type: null,
+            parameters: null,
+            state: null,
+            isActive: !1
+          },
+          rQ = {
+            progressBar: OL.progressBar.fQ,
+            timedClick: OL.timedClick.icon,
+            gravityBar: OL.gravityBar.icon,
+            precisionBar: OL.precisionBar.icon,
+            rhythmClick: OL.rhythmClick.icon
+          };
+
+        function fQ(bb) {
+          let {
+            type: Lb
+          } = bb;
+          const [Qb, Vb] = (0, Yb.useState)("ready"), [Sb, rb] = (0, Yb.useState)(1), [fb, mb] = (0, Yb.useState)(!0), Ab = (0, Yb.useRef)(null), Fb = (0, Yb.useRef)(null), wb = (0, Yb.useRef)(null), Xb = (0, Yb.useRef)(new Set), Tb = (0, Yb.useRef)(!1), ib = rQ[Lb], ab = (0, Yb.useMemo)((() => ({
+            getState: () => {
+              var bb, Lb;
+              return null !== (bb = null === (Lb = wb.current) || void 0 === Lb ? void 0 : Lb.getState()) && void 0 !== bb ? bb : SQ
+            },
+            onFrame: bb => (Xb.current.add(bb), () => {
+              Xb.current.delete(bb)
+            })
+          })), []);
+          (0, Yb.useEffect)((() => {
+            const bb = Ab.current,
+              Lb = Fb.current;
+            if (!bb || !Lb) return;
+            const Qb = new ResizeObserver((() => {
+              rb(bb.clientWidth / Math.max(1, Lb.offsetWidth))
+            }));
+            return Qb.observe(bb), () => {
+              Qb.disconnect()
+            }
+          }), []), (0, Yb.useEffect)((() => {
+            var bb;
+            if ("playing" !== Qb) return;
+            let Yb = !1;
+            const Hb = new EL.e[Lb](OL[Lb], (bb => {
+              Yb = !0, mb(!1), Vb(bb ? "succeeded" : "failed")
+            }), (() => {}));
+            wb.current = Hb;
+            let Sb = 0,
+              rb = performance.now(),
+              fb = requestAnimationFrame((function bb(Lb) {
+                for (Sb += Math.min(.25, (Lb - rb) / 1e3), rb = Lb; Sb >= VQ && !Yb;) Sb -= VQ, Hb.handleTick(VQ);
+                for (const Qb of Xb.current) Qb();
+                Yb || (fb = requestAnimationFrame(bb))
+              }));
+            return null === (bb = Ab.current) || void 0 === bb || bb.focus({
+              preventScroll: !0
+            }), () => {
+              cancelAnimationFrame(fb), Hb.tearDown(), wb.current = null, Tb.current = !1
+            }
+          }), [Qb, Lb]), (0, Yb.useEffect)((() => {
+            if (fb) return;
+            const bb = setTimeout((() => {
+              mb(!0)
+            }), HQ);
+            return () => {
+              clearTimeout(bb)
+            }
+          }), [fb]);
+          const lb = bb => {
+            var Lb;
+            "playing" === Qb && Tb.current !== bb && (Tb.current = bb, null === (Lb = wb.current) || void 0 === Lb || Lb.handleMouseInput(bb))
+          };
+          return (0, Gb.jsxs)("div", {
+            className: "DocsQteDemo",
+            children: [(0, Gb.jsxs)("div", {
+              ref: Ab,
+              className: Hb()("DocsQteStage", {
+                Playing: "playing" === Qb
+              }),
+              tabIndex: "playing" === Qb ? 0 : -1,
+              role: "playing" === Qb ? "button" : void 0,
+              "aria-label": "playing" === Qb ? `${Lb} quick time event: click or press Space` : void 0,
+              onPointerDown: bb => {
+                0 === bb.button && lb(!0)
+              },
+              onPointerUp: () => {
+                lb(!1)
+              },
+              onPointerLeave: () => {
+                lb(!1)
+              },
+              onPointerCancel: () => {
+                lb(!1)
+              },
+              onKeyDown: bb => {
+                "playing" !== Qb || " " !== bb.key && "Enter" !== bb.key || (bb.preventDefault(), lb(!0))
+              },
+              onKeyUp: bb => {
+                "playing" !== Qb || " " !== bb.key && "Enter" !== bb.key || lb(!1)
+              },
+              children: [(0, Gb.jsx)("div", {
+                ref: Fb,
+                className: "DocsQteScreen",
+                style: {
+                  transform: `scale(${Sb})`
+                },
+                children: "playing" === Qb && (0, Gb.jsx)(IL.c.Provider, {
+                  value: ab,
+                  children: (0, Gb.jsx)(jL.b, {
+                    qte: {
+                      type: Lb,
+                      parameters: OL[Lb]
+                    }
+                  })
+                })
+              }), "playing" !== Qb && (0, Gb.jsxs)("div", {
+                className: "DocsQteOverlay",
+                children: ["ready" !== Qb && (0, Gb.jsxs)("div", {
+                  className: Hb()("DocsQteResult", "succeeded" === Qb ? "Succeeded" : "Failed"),
+                  children: [(0, Gb.jsx)(kb, {
+                    name: "succeeded" === Qb ? "check" : "cross",
+                    isTinted: !0
+                  }), (0, Gb.jsx)("span", {
+                    children: "succeeded" === Qb ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
+                  })]
+                }), (0, Gb.jsxs)("button", {
+                  type: "button",
+                  className: "DocsQtePlay",
+                  disabled: !fb,
+                  onClick: () => {
+                    Vb("playing")
+                  },
+                  children: [(0, Gb.jsx)(kb, {
+                    name: "ready" === Qb ? "play" : "replay"
+                  }), (0, Gb.jsx)("span", {
+                    children: "ready" === Qb ? `Try ${Lb}` : "Play again"
+                  })]
+                })]
+              })]
+            }), ib && !tL(ib) && (0, Gb.jsxs)("p", {
+              className: "DocsQteCaption",
+              children: ["The ", (0, Gb.jsx)("code", {
+                children: ib
+              }), " icon is a Bloxd item, so it shows in game only."]
+            })]
+          })
+        }
+
+        function mQ(bb) {
+          let {
+            level: Lb,
+            text: Qb,
+            anchor: Yb,
+            className: Vb
+          } = bb;
+          const Sb = `h${Math.min(Lb,6)}`;
+          return (0, Gb.jsxs)(Sb, {
+                id: Yb,
+                className: Hb()("DocsHeading", Vb),
+                children: [(0, Gb.jsx)(zL, {
+                      text: Qb
+                    }), (0, Gb.jsx)("a", {
+                        className: "DocsHeadingAnchor",
+                        href: `#${Yb}`,
+                        "aria-label": `Link to ${Qb.replace(/`/g,"")}`,children:"#"})]})}function AQ(bb){let{items:Lb,ordered:Qb}=bb;const Yb=Qb?"ol":"ul";return(0,Gb.jsx)(Yb,{className:"DocsList",children:Lb.map(((bb,Lb)=>(0,Gb.jsxs)("li",{children:[(0,Gb.jsx)(zL,{text:bb.text}),bb.children.length>0&&(0,Gb.jsx)(AQ,{items:bb.children,ordered:Qb})]},Lb)))})}function FQ(bb){const Lb=bb[0],Qb="paragraph"===(null===Lb||void 0===Lb?void 0:Lb.kind)?Lb.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(Qb)?"warning":/^\*\*(tip|prefer)/.test(Qb)?"tip":"note"}function wQ(bb){let{block:Lb}=bb;switch(Lb.kind){case"heading":return(0,Gb.jsx)(mQ,{level:Lb.level,text:Lb.text,anchor:Lb.anchor});case"paragraph":return(0,Gb.jsx)("p",{children:(0,Gb.jsx)(zL,{text:Lb.text})});case"code":{const bb="ts"===Lb.lang?function(bb){const Lb=bb.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return Lb&&Object.hasOwn(OL,Lb[1])?Lb[1]:null}(Lb.code):null;return(0,Gb.jsxs)(Gb.Fragment,{children:[(0,Gb.jsx)(zb,{code:Lb.code,lang:Lb.lang}),bb&&(0,Gb.jsx)(fQ,{type:bb})]})}case"table":return(0,Gb.jsx)("div",{className:"DocsTableScroll",children:(0,Gb.jsxs)("table",{className:"DocsTable",children:[(0,Gb.jsx)("thead",{children:(0,Gb.jsx)("tr",{children:Lb.header.map(((bb,Lb)=>(0,Gb.jsx)("th",{children:(0,Gb.jsx)(zL,{text:bb})},Lb)))})}),(0,Gb.jsx)("tbody",{children:Lb.rows.map(((bb,Lb)=>(0,Gb.jsx)("tr",{children:bb.map(((bb,Lb)=>(0,Gb.jsx)("td",{children:(0,Gb.jsx)(zL,{text:bb})},Lb)))},Lb)))})]})});case"list":return(0,Gb.jsx)(AQ,{items:Lb.items,ordered:Lb.ordered});case"quote":return(0,Gb.jsx)("aside",{className:Hb()("DocsCallout",FQ(Lb.blocks)),children:(0,Gb.jsx)(XQ,{blocks:Lb.blocks})});case"rule":return(0,Gb.jsx)("hr",{className:"DocsRule"})}}function XQ(bb){let{blocks:Lb}=bb;return(0,Gb.jsx)(Gb.Fragment,{children:Lb.map(((bb,Lb)=>(0,Gb.jsx)(wQ,{block:bb},Lb)))})}var GQ=Qb(6767),TQ=Qb(6771);function kQ(bb){return"blocks"===bb||"items"===bb}const iQ=new Map;function aQ(bb){let Lb=iQ.get(bb);return Lb||(Lb=function(bb){const Lb={entries:[],legend:[],notes:[],examples:[]};let Qb=!1;for(const Hb of bb.split(/\r?\n/).slice(1)){if(Hb.startsWith("#")){const bb=Hb.replace(/^# ?/,""),Yb=bb.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);Yb?Lb.legend.push({code:Yb[1],meaning:Yb[2],usage:Yb[3].trim()}):/^Examples:/.test(bb.trim())?Qb=!0:Qb&&bb.trim()?Lb.examples.push(bb.trim()):bb.trim()&&!/^\s/.test(bb)&&Lb.notes.push(bb.trim());continue}const bb=Hb.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var Yb,Vb;bb&&Lb.entries.push({name:bb[1],variants:null!==(Yb=null===(Vb=bb[2])||void 0===Vb?void 0:Vb.split(","))&&void 0!==Yb?Yb:[]})}return Lb}("blocks"===bb?GQ:TQ),iQ.set(bb,Lb)),Lb}function lQ(bb){let{className:Lb,value:Qb,placeholder:Yb,label:Vb,onChange:Hb,count:Sb,children:rb}=bb;return(0,Gb.jsxs)("div",{className:Lb,children:[(0,Gb.jsx)(kb,{name:"magnifying-glass"}),(0,Gb.jsx)("input",{type:"search",value:Qb,placeholder:Yb,"aria-label":Vb,onChange:bb=>{Hb(bb.target.value)}}),rb,Sb&&(0,Gb.jsxs)("span",{className:"DocsFilterCount",children:[Sb.visible," of ",Sb.total]})]})}var NQ=Qb(1729);function sQ(bb){const Lb=bb.trim().match(/^(` {
+                          1,
+                          2
+                        })\ s * ([ ^ `]+?)\s*\1$/);return Lb?Lb[2]:null}function xQ(bb){return"paragraph"===bb.kind&&""===bb.text.trim()}function zQ(bb){const Lb={name:bb.heading.text,description:[],params:[],returns:null};let Qb="description";for(const Vb of bb.blocks)if(!xQ(Vb))if("heading"===Vb.kind&&/^Parameters:?$/.test(Vb.text))Qb="params";else if("heading"===Vb.kind&&/^Returns:?$/.test(Vb.text))Qb="returns",Lb.returns={type:"",description:[]};else if("params"!==Qb||"table"!==Vb.kind){if("returns"===Qb&&"paragraph"===Vb.kind&&""===Lb.returns.type){const bb=sQ(Vb.text);if(null!==bb){Lb.returns.type=bb.replaceAll("\\|","|");continue}}"returns"===Qb?Lb.returns.description.push(Vb):Lb.description.push(Vb)}else for(const[bb,Qb,Hb]of Vb.rows){var Yb;Lb.params.push({name:bb,type:null!==(Yb=sQ(Qb))&&void 0!==Yb?Yb:Qb,description:null!==Hb&&void 0!==Hb?Hb:""})}return Lb}const PQ=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function gQ(bb){return bb.filter((bb=>!xQ(bb)))}const JQ=/^[\w][\w .'&!:()-]*$/,eQ=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function KQ(bb){var Lb;if("code"===bb.kind&&"text"===bb.lang){const Lb=bb.code.split("\n").map((bb=>bb.trim())).filter(Boolean);return Lb.length>0&&Lb.every((bb=>JQ.test(bb)))?Lb.map((bb=>({name:bb}))):null}return"paragraph"===bb.kind&&eQ.test(bb.text.trim())?[...bb.text.matchAll(/`([ ^ `]+)` / g)].flatMap((bb => bb[1].split(/,\s*/).map((bb => ({
+                              name: bb.trim()
+                            }))))): "table" === bb.kind && null !== (Lb = bb.header[0]) && void 0 !== Lb && Lb.startsWith("Song") ? bb.rows.map((bb => {
+                              let [Lb, Qb] = bb;
+                              return {
+                                name: Lb.replace(/`/g, ""),
+                                caption: Qb
+                              }
+                            })) : null
+                          }
+
+                          function pQ(bb) {
+                            const Lb = [];
+                            for (const Qb of bb) {
+                              const bb = KQ(Qb),
+                                Yb = Lb.at(-1),
+                                Vb = "table" === Qb.kind;
+                              bb ? "names" === (null === Yb || void 0 === Yb ? void 0 : Yb.kind) && Yb.isSongs === Vb ? Yb.names.push(...bb) : Lb.push({
+                                kind: "names",
+                                names: bb,
+                                isSongs: Vb
+                              }) : Lb.push({
+                                kind: "block",
+                                block: Qb
+                              })
+                            }
+                            return Lb
+                          }
+                          const MQ = {
+                            icons: "icon",
+                            particles: "particle",
+                            sounds: "sound",
+                            skins: "skin",
+                            blocks: "block",
+                            items: "item"
+                          };
+
+                          function oQ(bb, Lb) {
+                            return `${MQ[bb]}-${(0,Pb.v)(Lb)}`
+                          }
+                          const jQ = new WeakMap;
+
+                          function IQ(bb, Lb, Qb) {
+                            let Yb = jQ.get(Lb);
+                            if (!Yb) {
+                              Yb = new Map;
+                              const Qb = new Set;
+                              for (const Vb of (0, Pb.x)(Lb)) {
+                                const Lb = pQ(gQ(Vb.blocks)).map((Lb => {
+                                  if ("block" === Lb.kind) return Lb;
+                                  return {
+                                    kind: "names",
+                                    names: Lb.names.map((Lb => {
+                                      var Yb, Hb;
+                                      const Sb = oQ(bb, Lb.name);
+                                      let rb = Sb;
+                                      for (let bb = 2; Qb.has(rb); bb++) rb = `${Sb}-${bb}`;
+                                      return Qb.add(rb), {
+                                        ...Lb,
+                                        anchor: rb,
+                                        heading: null !== (Yb = null === (Hb = Vb.heading) || void 0 === Hb ? void 0 : Hb.text) && void 0 !== Yb ? Yb : ""
+                                      }
+                                    })),
+                                    isSongs: Lb.isSongs
+                                  }
+                                }));
+                                Yb.set(Vb.blocks, Lb)
+                              }
+                              jQ.set(Lb, Yb)
+                            }
+                            const Vb = Yb.get(Qb);
+                            if (!Vb) throw new Error("Gallery blocks must be the page's intro or one of its sections");
+                            return Vb
+                          }
+                          const EQ = "/textures/docs/skinPreviews",
+                            OQ = [{
+                              heading: "NPC Skins",
+                              prefix: "npc"
+                            }, {
+                              heading: "Poses",
+                              prefix: "pose"
+                            }];
+                          var BQ = Qb(3509),
+                            hQ = Qb(3524);
+
+                          function tQ(bb) {
+                            return Object.hasOwn(BQ.g, bb) ? BQ.g[bb] : null
+                          }
+                          const CQ = {
+                            dir1: [-1, -1, -1],
+                            dir2: [1, 1, 1],
+                            texture: "bubble",
+                            minLifeTime: .2,
+                            maxLifeTime: .6,
+                            minEmitPower: 2,
+                            maxEmitPower: 2,
+                            minSize: .25,
+                            maxSize: .35,
+                            manualEmitCount: 20,
+                            gravity: [0, -10, 0],
+                            colorGradients: [{
+                              timeFraction: 0,
+                              minColor: [60, 60, 150, 1],
+                              maxColor: [200, 200, 255, 1]
+                            }],
+                            velocityGradients: [{
+                              timeFraction: 0,
+                              factor: 1,
+                              factor2: 1
+                            }],
+                            blendMode: hQ.g.Standard
+                          };
+
+                          function qQ(bb, Lb, Qb) {
+                            return Lb + (Qb - Lb) * bb()
+                          }
+
+                          function uQ(bb, Lb, Qb) {
+                            return bb + (Lb - bb) * Qb
+                          }
+
+                          function cQ(bb) {
+                            return bb.length > 0 && "timeFraction" in bb[0]
+                          }
+
+                          function yQ(bb, Lb) {
+                            if (0 === bb.colorGradients.length) return [{
+                              at: 0,
+                              colour: [1, 1, 1, 1]
+                            }];
+                            if (!cQ(bb.colorGradients)) {
+                              const Qb = bb.colorGradients,
+                                {
+                                  color: Yb
+                                } = Qb[Math.floor(Lb() * Qb.length) % Qb.length];
+                              return [{
+                                at: 0,
+                                colour: [Yb[0] / 255, Yb[1] / 255, Yb[2] / 255, 1]
+                              }]
+                            }
+                            return [...bb.colorGradients].sort(((bb, Lb) => bb.timeFraction - Lb.timeFraction)).map((bb => {
+                              var Qb, Yb, Vb;
+                              const Hb = bb.minColor,
+                                Sb = null !== (Qb = bb.maxColor) && void 0 !== Qb ? Qb : Hb,
+                                rb = Lb(),
+                                fb = [uQ(Hb[0], Sb[0], rb) / 255, uQ(Hb[1], Sb[1], rb) / 255, uQ(Hb[2], Sb[2], rb) / 255, uQ(null !== (Yb = Hb[3]) && void 0 !== Yb ? Yb : 1, null !== (Vb = Sb[3]) && void 0 !== Vb ? Vb : 1, rb)];
+                              return {
+                                at: bb.timeFraction,
+                                colour: fb
+                              }
+                            }))
+                          }
+
+                          function WQ(bb, Lb, Qb, Yb) {
+                            const Vb = qQ(Yb, bb.minEmitPower, bb.maxEmitPower),
+                              Hb = Lb => qQ(Yb, Math.min(bb.dir1[Lb], bb.dir2[Lb]), Math.max(bb.dir1[Lb], bb.dir2[Lb])) * Vb,
+                              Sb = [...bb.velocityGradients].sort(((bb, Lb) => bb.timeFraction - Lb.timeFraction)).map((bb => ({
+                                at: bb.timeFraction,
+                                factor: qQ(Yb, bb.factor, bb.factor2)
+                              })));
+                            return {
+                              pos: [qQ(Yb, Lb[0], Qb[0]), qQ(Yb, Lb[1], Qb[1]), qQ(Yb, Lb[2], Qb[2])],
+                              dir: [Hb(0), Hb(1), Hb(2)],
+                              age: 0,
+                              life: qQ(Yb, bb.minLifeTime, bb.maxLifeTime),
+                              size: qQ(Yb, bb.minSize, bb.maxSize),
+                              colours: yQ(bb, Yb),
+                              velocityFactors: Sb
+                            }
+                          }
+
+                          function DQ(bb, Lb, Qb, Yb) {
+                            if (Lb < bb[0].at) return Qb(Math.min(1, bb.length - 1));
+                            for (let Vb = 0; Vb < bb.length - 1; Vb++)
+                              if (Lb <= bb[Vb + 1].at) {
+                                const Hb = bb[Vb + 1].at - bb[Vb].at;
+                                return Yb(Qb(Vb), Qb(Vb + 1), Hb > 0 ? (Lb - bb[Vb].at) / Hb : 1)
+                              } return Qb(bb.length - 1)
+                          }
+
+                          function UQ(bb) {
+                            return DQ(bb.colours, bb.age / bb.life, (Lb => bb.colours[Lb].colour), ((bb, Lb, Qb) => [uQ(bb[0], Lb[0], Qb), uQ(bb[1], Lb[1], Qb), uQ(bb[2], Lb[2], Qb), uQ(bb[3], Lb[3], Qb)]))
+                          }
+
+                          function ZQ(bb, Lb, Qb) {
+                            if (bb.age += Qb, bb.age >= bb.life) return !1;
+                            const Yb = function(bb) {
+                              return 0 === bb.velocityFactors.length ? 1 : DQ(bb.velocityFactors, bb.age / bb.life, (Lb => bb.velocityFactors[Lb].factor), uQ)
+                            }(bb) * Qb;
+                            for (let Hb = 0; Hb < 3; Hb++) {
+                              var Vb;
+                              bb.pos[Hb] += bb.dir[Hb] * Yb, bb.dir[Hb] += (null !== (Vb = Lb[Hb]) && void 0 !== Vb ? Vb : 0) * Qb
+                            }
+                            return !0
+                          }
+
+                          function nQ(bb) {
+                            return String(Math.round(1e6 * bb) / 1e6)
+                          }
+
+                          function vQ(bb) {
+                            return `[${bb.map(nQ).join(", ")}]`
+                          }
+
+                          function RQ(bb, Lb) {
+                            const Qb = `${Lb}    `;
+                            return `[\n${(cQ(bb)?bb.map((bb=>{const Lb=[`${Qb}    timeFraction: ${nQ(bb.timeFraction)},`,`${Qb}    minColor: ${vQ(bb.minColor)},`];return bb.maxColor&&Lb.push(`${Qb}    maxColor: ${vQ(bb.maxColor)},`),`${Qb}{\n${Lb.join("\n")}\n${Qb}},`})):bb.map((bb=>`
+                            $ {
+                              Qb
+                            } {
+                              color: $ {
+                                vQ(bb.color)
+                              }
+                            }, `))).join("\n")}\n${Lb}]`
+                          }
+                          const dQ = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
+                            bY = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
+                          const LY = .6;
+
+                          function QY(bb, Lb) {
+                            return `${Lb?"song":"sound"}:${bb}`
+                          }
+                          let YY = {
+                              track: null,
+                              volume: LY
+                            },
+                            VY = null,
+                            HY = 0,
+                            SY = 0;
+                          const rY = new Set;
+
+                          function fY(bb) {
+                            YY = {
+                              ...YY,
+                              ...bb
+                            }, rY.forEach((bb => {
+                              bb()
+                            }))
+                          }
+
+                          function mY(bb) {
+                            YY.track && fY({
+                              track: {
+                                ...YY.track,
+                                ...bb
+                              }
+                            })
+                          }
+
+                          function AY(bb) {
+                            const [Lb, Qb] = (0, Yb.useState)((() => bb(YY))), Vb = (0, Yb.useRef)(bb);
+                            return Vb.current = bb, (0, Yb.useEffect)((() => {
+                              const bb = () => {
+                                Qb((() => Vb.current(YY)))
+                              };
+                              return rY.add(bb), bb(), () => {
+                                rY.delete(bb)
+                              }
+                            }), []), Lb
+                          }
+
+                          function FY() {
+                            HY++;
+                            const bb = VY;
+                            VY = null, null === bb || void 0 === bb || bb.stop()
+                          }
+
+                          function wY(bb, Lb) {
+                            let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+                            FY();
+                            const Vb = HY,
+                              {
+                                track: Hb
+                              } = YY,
+                              Sb = Hb && Hb.name === bb && Hb.isSong === Lb ? Hb.duration : 0;
+                            SY = Yb, fY({
+                              track: {
+                                name: bb,
+                                isSong: Lb,
+                                status: "loading",
+                                duration: Sb
+                              }
+                            }), Promise.all([Qb.e(285), Qb.e(318)]).then((() => Qb(43969))).then((Qb => {
+                              let {
+                                playDocsSound: Hb
+                              } = Qb;
+                              Vb === HY && (VY = Hb(bb, Lb, YY.volume, Yb, {
+                                onPlay: bb => {
+                                  Vb === HY && mY({
+                                    status: "playing",
+                                    duration: bb
+                                  })
+                                },
+                                onEnd: bb => {
+                                  var Lb, Qb;
+                                  Vb === HY && (VY = null, bb ? fY({
+                                    track: null
+                                  }) : (SY = null !== (Lb = null === (Qb = YY.track) || void 0 === Qb ? void 0 : Qb.duration) && void 0 !== Lb ? Lb : 0, mY({
+                                    status: "paused"
+                                  })))
+                                }
+                              }))
+                            })).catch((Lb => {
+                              console.error(`Could not play docs sound ${bb}`, Lb), Vb === HY && fY({
+                                track: null
+                              })
+                            }))
+                          }
+
+                          function XY() {
+                            const {
+                              track: bb
+                            } = YY;
+                            if (!bb) return;
+                            if ("playing" === bb.status && VY) return SY = VY.KJ(), VY.pause(), void mY({
+                              status: "paused"
+                            });
+                            if ("loading" === bb.status) return FY(), void mY({
+                              status: "paused"
+                            });
+                            if (VY) return void VY.resume();
+                            const Lb = bb.duration > 0 && SY >= bb.duration - .05;
+                            wY(bb.name, bb.isSong, Lb ? 0 : SY)
+                          }
+
+                          function GY() {
+                            var bb;
+                            return VY && "playing" === (null === (bb = YY.track) || void 0 === bb ? void 0 : bb.status) ? VY.KJ() : SY
+                          }
+
+                          function TY(bb) {
+                            var Lb;
+                            null === (Lb = VY) || void 0 === Lb || Lb.setVolume(bb), fY({
+                              volume: bb
+                            })
+                          }
+
+                          function kY() {
+                            FY(), SY = 0, fY({
+                              track: null
+                            })
+                          }
+                          const iY = (0, Yb.createContext)(null);
+                          let aY = null;
+
+                          function lY() {
+                            const [bb, Lb] = (0, Yb.useState)(null);
+                            return (0, Yb.useEffect)((() => {
+                              let bb = !1;
+                              return aY ??= Promise.all([Qb.e(93), Qb.e(97), Qb.e(94), Qb.e(98), Qb.e(95), Qb.e(96), Qb.e(227), Qb.e(39), Qb.e(292)]).then((() => Qb(43966))), aY.then((Qb => {
+                                bb || Lb(Qb)
+                              }), (bb => {
+                                console.error("Could not load the docs gallery's textures", bb), aY = null
+                              })), () => {
+                                bb = !0
+                              }
+                            }), []), bb
+                          }
+                          const NY = 24,
+                            sY = /^[a-z]+_(\d+(_\d+)?|none)$/;
+
+                          function xY(bb, Lb) {
+                            const Qb = "skins" === bb ? function(bb, Lb) {
+                              const Qb = OQ.find((Lb => bb.startsWith(Lb.heading)));
+                              return Qb ? function(bb, Lb) {
+                                return `${bb}-${Lb}`
+                              }(Qb.prefix, Lb) : null
+                            }(Lb.heading, Lb.name) : null;
+                            return null === Qb ? null : `${EQ}/${Qb}.webp`
+                          }
+
+                          function zY(bb) {
+                            let {
+                              kind: Lb,
+                              entry: Qb,
+                              assets: Vb,
+                              renderedUrl: Sb
+                            } = bb;
+                            const {
+                              name: rb
+                            } = Qb, [fb, mb] = (0, Yb.useState)(!1);
+                            if ("icons" === Lb && tL(rb)) return (0, Gb.jsx)(NQ.b, {
+                              className: "DocsTileIcon",
+                              name: rb
+                            });
+                            let Ab = null;
+                            var Fb;
+                            if ("icons" === Lb) Ab = null !== (Fb = null === Vb || void 0 === Vb ? void 0 : Vb.getIngameIconUrl(rb)) && void 0 !== Fb ? Fb : null;
+                            else if ("particles" === Lb) {
+                              var wb, Xb, Tb;
+                              Ab = null !== (wb = null === Vb || void 0 === Vb ? void 0 : Vb.getParticleTextureUrl(null !== (Xb = null === (Tb = tQ(rb)) || void 0 === Tb ? void 0 : Tb.texture) && void 0 !== Xb ? Xb : rb)) && void 0 !== wb ? wb : null
+                            } else "skins" === Lb && (Ab = null !== Sb && void 0 !== Sb ? Sb : sY.test(rb) ? `/textures/charSkins/previews/${rb}_preview.png` : null);
+                            return !Ab || fb ? (0, Gb.jsx)(kb, {
+                              className: "DocsTileIcon Placeholder",
+                              name: "skins" === Lb ? "person" : "image"
+                            }) : (0, Gb.jsx)("img", {
+                              className: Hb()("DocsTileImage", {
+                                Pixelated: "skins" !== Lb
+                              }),
+                              src: Ab,
+                              srcSet: Ab === Sb ? `${Ab} 2x` : void 0,
+                              alt: "",
+                              loading: "lazy",
+                              onError: () => {
+                                console.warn(`Docs gallery: could not load ${Ab}`), mb(!0)
+                              }
+                            })
+                          }
+
+                          function PY(bb) {
+                            let {
+                              entry: Lb,
+                              isSong: Qb
+                            } = bb;
+                            const Yb = AY((bb => {
+                                let {
+                                  track: Yb
+                                } = bb;
+                                return (null === Yb || void 0 === Yb ? void 0 : Yb.name) === Lb.name && Yb.isSong === Qb ? Yb.status : null
+                              })),
+                              Vb = null !== Yb && "paused" !== Yb;
+                            return (0, Gb.jsxs)("button", {
+                              type: "button",
+                              id: Lb.anchor,
+                              className: Hb()("DocsSoundTile", {
+                                Playing: Vb
+                              }),
+                              "data-docs-track": QY(Lb.name, Qb),
+                              "aria-label": Vb ? `Pause ${Lb.name}` : `Play ${Lb.name}`,
+                              onClick: () => {
+                                null !== Yb ? XY() : wY(Lb.name, Qb)
+                              },
+                              children: [(0, Gb.jsx)("span", {
+                                className: "DocsSoundPlay",
+                                children: (0, Gb.jsx)(kb, {
+                                  name: Vb ? "pause" : "play"
+                                })
+                              }), (0, Gb.jsx)("code", {
+                                className: "DocsSoundName",
+                                children: Lb.name
+                              }), Lb.caption && (0, Gb.jsx)("span", {
+                                className: "DocsSoundCaption",
+                                children: Lb.caption
+                              })]
+                            })
+                          }
+
+                          function gY(bb) {
+                            let {
+                              kind: Lb,
+                              names: Qb,
+                              isSongs: Vb
+                            } = bb;
+                            const Sb = lY(),
+                              [rb, fb] = ab(),
+                              mb = !1 === (null === rb || void 0 === rb ? void 0 : rb.failed) ? rb.text : null,
+                              Ab = (0, Yb.useContext)(iY),
+                              [Fb, wb] = (0, Yb.useState)(""),
+                              Xb = Fb.trim().toLowerCase(),
+                              Tb = Xb ? Qb.filter((bb => bb.name.toLowerCase().includes(Xb))) : Qb;
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsGallery",
+                              children: [Qb.length > NY && (0, Gb.jsx)(lQ, {
+                                className: "DocsGalleryFilter",
+                                value: Fb,
+                                placeholder: `Filter ${Qb.length} names\u2026`,
+                                label: "Filter names",
+                                onChange: wb,
+                                count: Xb ? {
+                                  visible: Tb.length,
+                                  total: Qb.length
+                                } : null
+                              }), (0, Gb.jsx)("div", {
+                                className: Hb()("DocsGalleryGrid", `Kind-${Lb}`, {
+                                  Songs: Vb
+                                }),
+                                children: Tb.map((bb => {
+                                  if ("sounds" === Lb) return (0, Gb.jsx)(PY, {
+                                    entry: bb,
+                                    isSong: Vb
+                                  }, bb.anchor);
+                                  if (Ab && "particles" === Lb && tQ(bb.name)) return (0, Gb.jsxs)("button", {
+                                    type: "button",
+                                    id: bb.anchor,
+                                    className: Hb()("DocsTile Previewable", {
+                                      Copied: mb === bb.name
+                                    }),
+                                    title: `Play "${bb.name}" in the playground and copy its name`,
+                                    onClick: () => {
+                                      Ab(bb.name), fb(bb.name)
+                                    },
+                                    children: [(0, Gb.jsxs)("span", {
+                                      className: "DocsTilePreview",
+                                      children: [(0, Gb.jsx)(zY, {
+                                        kind: Lb,
+                                        entry: bb,
+                                        assets: Sb,
+                                        renderedUrl: null
+                                      }), (0, Gb.jsx)("span", {
+                                        className: "DocsTilePlayBadge",
+                                        children: (0, Gb.jsx)(kb, {
+                                          name: "play"
+                                        })
+                                      })]
+                                    }), (0, Gb.jsx)("span", {
+                                      className: "DocsTileName",
+                                      children: mb === bb.name ? "Copied!" : bb.name
+                                    })]
+                                  }, bb.anchor);
+                                  const Qb = xY(Lb, bb);
+                                  return (0, Gb.jsxs)("button", {
+                                    type: "button",
+                                    id: bb.anchor,
+                                    className: Hb()("DocsTile", {
+                                      Copied: mb === bb.name
+                                    }),
+                                    title: `Copy "${bb.name}"`,
+                                    onClick: () => {
+                                      fb(bb.name)
+                                    },
+                                    children: [(0, Gb.jsx)("span", {
+                                      className: Hb()("DocsTilePreview", {
+                                        Rendered: null !== Qb
+                                      }),
+                                      children: (0, Gb.jsx)(zY, {
+                                        kind: Lb,
+                                        entry: bb,
+                                        assets: Sb,
+                                        renderedUrl: Qb
+                                      })
+                                    }), (0, Gb.jsx)("span", {
+                                      className: "DocsTileName",
+                                      children: mb === bb.name ? "Copied!" : bb.name
+                                    })]
+                                  }, bb.anchor)
+                                }))
+                              })]
+                            })
+                          }
+
+                          function JY(bb) {
+                            let {
+                              kind: Lb,
+                              content: Qb,
+                              blocks: Yb
+                            } = bb;
+                            return (0, Gb.jsx)(Gb.Fragment, {
+                              children: IQ(Lb, Qb, Yb).map(((bb, Qb) => "block" === bb.kind ? (0, Gb.jsx)(wQ, {
+                                block: bb.block
+                              }, Qb) : (0, Gb.jsx)(gY, {
+                                kind: Lb,
+                                names: bb.names,
+                                isSongs: bb.isSongs
+                              }, Qb)))
+                            })
+                          }
+                          const eY = [{
+                            pageId: "readme"
+                          }, {
+                            pageId: "snippets",
+                            countNoun: "snippets"
+                          }, {
+                            pageId: "apiReference",
+                            countNoun: "methods"
+                          }, {
+                            pageId: "callbacks",
+                            countNoun: "callbacks"
+                          }, {
+                            pageId: "howTo"
+                          }, {
+                            pageId: "clientOptions",
+                            countNoun: "options"
+                          }];
+
+                          function KY(bb) {
+                            let {
+                              cards: Lb = eY,
+                              label: Qb = "Start here"
+                            } = bb;
+                            const Vb = (0, Yb.useContext)(GL);
+                            return (0, Gb.jsx)("nav", {
+                              className: "DocsLandingCards",
+                              "aria-label": Qb,
+                              children: Lb.map((bb => {
+                                let {
+                                  pageId: Lb,
+                                  countNoun: Qb
+                                } = bb;
+                                const Yb = hb(Lb);
+                                return (0, Gb.jsxs)(Sb.c, {
+                                  to: yb(Vb, Yb),
+                                  className: "DocsLandingCard",
+                                  children: [(0, Gb.jsx)("span", {
+                                    className: "DocsLandingCardIcon",
+                                    children: (0, Gb.jsx)(kb, {
+                                      name: Yb.icon
+                                    })
+                                  }), (0, Gb.jsx)("span", {
+                                    className: "DocsLandingCardTitle",
+                                    children: Yb.title
+                                  }), (0, Gb.jsx)("span", {
+                                    className: "DocsLandingCardSummary",
+                                    children: Yb.summary
+                                  }), Qb && (0, Gb.jsxs)("span", {
+                                    className: "DocsLandingCardCount",
+                                    children: [Cb(Yb).sections.length, " ", Qb]
+                                  })]
+                                }, Lb)
+                              }))
+                            })
+                          }
+                          const pY = 240;
+
+                          function MY(bb) {
+                            let {
+                              faces: Lb
+                            } = bb;
+                            return (0, Gb.jsxs)("span", {
+                              className: "DocsCube",
+                              "aria-hidden": "true",
+                              children: [(0, Gb.jsx)("span", {
+                                className: "DocsCubeFace Top",
+                                style: {
+                                  backgroundImage: `url("${Lb.top}")`
+                                }
+                              }), (0, Gb.jsx)("span", {
+                                className: "DocsCubeFace Left",
+                                style: {
+                                  backgroundImage: `url("${Lb.left}")`
+                                }
+                              }), (0, Gb.jsx)("span", {
+                                className: "DocsCubeFace Right",
+                                style: {
+                                  backgroundImage: `url("${Lb.right}")`
+                                }
+                              })]
+                            })
+                          }
+
+                          function oY(bb) {
+                            let {
+                              src: Lb
+                            } = bb;
+                            const [Qb, Vb] = (0, Yb.useState)(!1);
+                            return Qb ? null : (0, Gb.jsx)("img", {
+                              src: Lb,
+                              alt: "",
+                              loading: "lazy",
+                              onError: () => {
+                                console.warn(`Docs catalogue: could not load ${Lb}`), Vb(!0)
+                              }
+                            })
+                          }
+
+                          function jY(bb) {
+                            let {
+                              kind: Lb
+                            } = bb;
+                            const Qb = aQ(Lb),
+                              Vb = lY(),
+                              Sb = (0, rb.v)(),
+                              [fb, mb] = (0, Yb.useState)(""),
+                              [Ab, Fb] = (0, Yb.useState)(null),
+                              [wb, Xb] = (0, Yb.useState)(pY),
+                              [Tb, ib] = (0, Yb.useState)(null),
+                              ab = (0, Yb.useRef)(null),
+                              Nb = fb.trim().toLowerCase();
+                            (0, Yb.useEffect)((() => {
+                              const bb = (0, Pb.s)(Sb.hash),
+                                Yb = Qb.entries.find((Qb => oQ(Lb, Qb.name) === bb));
+                              if (Yb) ab.current = Yb.name, mb(Yb.name), Fb(null), ib(Yb.name);
+                              else if (null !== ab.current) {
+                                const bb = ab.current;
+                                ab.current = null, mb((Lb => Lb === bb ? "" : Lb)), ib(null)
+                              }
+                            }), [Qb, Lb, Sb.hash, Sb.key]), (0, Yb.useEffect)((() => {
+                              var bb;
+                              null !== Tb && (null === (bb = document.getElementById(oQ(Lb, Tb))) || void 0 === bb || bb.scrollIntoView({
+                                block: "center"
+                              }))
+                            }), [Lb, Tb]);
+                            const sb = Qb.entries.filter((bb => (!Nb || bb.name.toLowerCase().includes(Nb)) && (!Ab || bb.variants.includes(Ab))));
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsCatalogue",
+                              children: [Qb.notes.length > 0 && (0, Gb.jsx)("div", {
+                                className: "DocsProse",
+                                children: Qb.notes.map((bb => (0, Gb.jsx)("p", {
+                                  children: bb
+                                }, bb)))
+                              }), Qb.legend.length > 0 && (0, Gb.jsx)("div", {
+                                className: "DocsTableScroll",
+                                children: (0, Gb.jsxs)("table", {
+                                  className: "DocsTable DocsVariantLegend",
+                                  children: [(0, Gb.jsx)("thead", {
+                                    children: (0, Gb.jsxs)("tr", {
+                                      children: [(0, Gb.jsx)("th", {
+                                        children: "Code"
+                                      }), (0, Gb.jsx)("th", {
+                                        children: "Variant"
+                                      }), (0, Gb.jsx)("th", {
+                                        children: "Name to use"
+                                      })]
+                                    })
+                                  }), (0, Gb.jsx)("tbody", {
+                                    children: Qb.legend.map((bb => (0, Gb.jsxs)("tr", {
+                                      children: [(0, Gb.jsx)("td", {
+                                        children: (0, Gb.jsx)("button", {
+                                          type: "button",
+                                          className: Hb()("DocsVariantChip", {
+                                            Active: Ab === bb.code
+                                          }),
+                                          "aria-pressed": Ab === bb.code,
+                                          title: `Show only ${Lb} with ${bb.meaning} variants`,
+                                          onClick: () => {
+                                            Fb(Ab === bb.code ? null : bb.code)
+                                          },
+                                          children: bb.code
+                                        })
+                                      }), (0, Gb.jsx)("td", {
+                                        children: bb.meaning
+                                      }), (0, Gb.jsx)("td", {
+                                        children: (0, Gb.jsx)("code", {
+                                          className: "DocsInlineCode",
+                                          children: bb.usage
+                                        })
+                                      })]
+                                    }, bb.code)))
+                                  })]
+                                })
+                              }), Qb.examples.length > 0 && (0, Gb.jsx)(zb, {
+                                lang: "text",
+                                code: Qb.examples.join("\n")
+                              }), (0, Gb.jsx)(lQ, {
+                                className: "DocsFilterBar",
+                                value: fb,
+                                placeholder: `Search ${Qb.entries.length} ${Lb}\u2026`,
+                                label: `Search ${Lb}`,
+                                onChange: bb => {
+                                  mb(bb), Xb(pY)
+                                },
+                                count: Nb || Ab ? {
+                                  visible: sb.length,
+                                  total: Qb.entries.length
+                                } : null,
+                                children: Ab && (0, Gb.jsxs)("button", {
+                                  type: "button",
+                                  className: "DocsVariantChip Active",
+                                  onClick: () => {
+                                    Fb(null)
+                                  },
+                                  children: [Ab, " ", (0, Gb.jsx)(kb, {
+                                    name: "cross"
+                                  })]
+                                })
+                              }), (0, Gb.jsx)("div", {
+                                className: "DocsCatalogueGrid",
+                                children: sb.slice(0, wb).map((bb => {
+                                  const Qb = "blocks" === Lb ? null === Vb || void 0 === Vb ? void 0 : Vb.getBlockFaces(bb.name) : null,
+                                    Yb = Vb && !Qb ? Vb.getItemTextureUrl(bb.name) : null;
+                                  return (0, Gb.jsxs)("div", {
+                                    id: oQ(Lb, bb.name),
+                                    className: Hb()("DocsCatalogueTile", {
+                                      Linked: bb.name === Tb
+                                    }),
+                                    children: [(0, Gb.jsxs)("span", {
+                                      className: "DocsCatalogueTexture",
+                                      children: [Qb && (0, Gb.jsx)(MY, {
+                                        faces: Qb
+                                      }), Yb && (0, Gb.jsx)(oY, {
+                                        src: Yb
+                                      })]
+                                    }), (0, Gb.jsx)("span", {
+                                      className: "DocsCatalogueName",
+                                      children: bb.name
+                                    }), bb.variants.length > 0 && (0, Gb.jsx)("span", {
+                                      className: "DocsCatalogueVariants",
+                                      children: bb.variants.map((bb => (0, Gb.jsx)("span", {
+                                        children: bb
+                                      }, bb)))
+                                    }), (0, Gb.jsx)(lb, {
+                                      text: bb.name,
+                                      className: "DocsCatalogueCopy"
+                                    })]
+                                  }, bb.name)
+                                }))
+                              }), sb.length > wb && (0, Gb.jsxs)("button", {
+                                type: "button",
+                                className: "DocsShowMore",
+                                onClick: () => {
+                                  Xb(sb.length)
+                                },
+                                children: ["Show all ", sb.length]
+                              }), 0 === sb.length && (0, Gb.jsxs)("p", {
+                                className: "DocsEmpty",
+                                children: ["No ", Lb, " match."]
+                              })]
+                            })
+                          }
+                          var IY = Qb(6841),
+                            EY = Qb(782);
+                          const OY = .95 * IY.e;
+
+                          function BY(bb) {
+                            return /^\s*```/.test(bb)
+                          }
+
+                          function hY(bb, Lb) {
+                            const Qb = [
+                              []
+                            ];
+                            let Yb = !1;
+                            for (const Vb of bb.split("\n")) !Yb && Lb(Vb) && Qb.at(-1).length > 0 && Qb.push([]), BY(Vb) && (Yb = !Yb), Qb.at(-1).push(Vb);
+                            return Qb.map((bb => bb.join("\n").trim())).filter(Boolean)
+                          }
+
+                          function tY(bb, Lb) {
+                            const Qb = `${"#".repeat(Lb)} `,
+                              Yb = [];
+                            let Vb = !1;
+                            for (const Hb of bb.split("\n")) BY(Hb) ? Vb = !Vb : !Vb && Hb.startsWith(Qb) && Yb.push(Hb.slice(Qb.length).trim());
+                            return Yb
+                          }
+
+                          function CY(bb) {
+                            return bb.markdown.replace(/^\s*# .*\n/, "").trim()
+                          }
+                          class qY {
+                            constructor(bb, Lb) {
+                              this.origin = Lb, this.pages = void 0, this.partPaths = new Map;
+                              const Qb = bb.map((bb => {
+                                const Lb = Lb => this.resolveLinks(bb, Lb).length,
+                                  Qb = function(bb, Lb) {
+                                    const Qb = bb.map((bb => Lb(bb.markdown) + 2)),
+                                      Yb = Qb.reduce(((bb, Lb) => bb + Lb), 0),
+                                      Vb = Yb / Math.ceil(Yb / OY),
+                                      Hb = [];
+                                    let Sb = 0;
+                                    return bb.forEach(((bb, Lb) => {
+                                      const Yb = Qb[Lb];
+                                      (0 === Hb.length || Sb + Yb > OY || Sb + Yb / 2 > Vb) && (Hb.push([]), Sb = 0), Hb.at(-1).push(bb), Sb += Yb
+                                    })), Hb
+                                  }(function(bb, Lb) {
+                                    return hY(bb, (bb => bb.startsWith("## "))).flatMap((bb => {
+                                      var Qb;
+                                      const Yb = null !== (Qb = tY(bb, 2)[0]) && void 0 !== Qb ? Qb : "";
+                                      if (Lb(bb) <= OY) return [{
+                                        markdown: bb,
+                                        section: Yb
+                                      }];
+                                      let Vb = !1,
+                                        Hb = "";
+                                      return hY(bb, (bb => {
+                                        const Lb = Vb && "" !== bb.trim();
+                                        return Vb = "" === bb.trim(), Lb
+                                      })).map((bb => {
+                                        var Lb;
+                                        const Qb = tY(bb, 3),
+                                          Vb = bb.startsWith("### ") ? Qb[0] : Hb;
+                                        return Hb = null !== (Lb = Qb.at(-1)) && void 0 !== Lb ? Lb : Hb, {
+                                          markdown: bb,
+                                          section: Yb || Vb
+                                        }
+                                      }))
+                                    }))
+                                  }(CY(bb), Lb), Lb);
+                                return {
+                                  page: bb,
+                                  groups: Qb.length > 1 ? Qb : []
+                                }
+                              }));
+                              for (const {
+                                  page: Yb,
+                                  groups: Vb
+                                }
+                                of Qb) Vb.forEach(((bb, Lb) => {
+                                const Qb = (0, IY.s)(Yb.slug, Lb);
+                                for (const Vb of bb.flatMap((bb => [...tY(bb.markdown, 2), ...tY(bb.markdown, 3)]))) {
+                                  const bb = `${Yb.id}#${(0,Pb.v)(Vb)}`;
+                                  this.partPaths.has(bb) || this.partPaths.set(bb, Qb)
+                                }
+                              }));
+                              this.pages = Qb.map((bb => {
+                                let {
+                                  page: Lb,
+                                  groups: Qb
+                                } = bb;
+                                return {
+                                  page: Lb,
+                                  path: (0, IY.q)(Lb.slug),
+                                  markdown: `# ${Lb.title}\n\n${this.resolveLinks(Lb,CY(Lb))}\n`,
+                                  parts: Qb.map(((bb, Yb) => this.renderPart(Lb, bb, Yb, Qb.length)))
+                                }
+                              }))
+                            }
+                            url(bb) {
+                              return `${this.origin}${bb}`
+                            }
+                            getPage(bb) {
+                              return this.pages.find((Lb => Lb.page.id === bb))
+                            }
+                            oversizedFiles() {
+                              return this.pages.flatMap((bb => (bb.parts.length > 0 ? bb.parts : [{
+                                path: bb.path,
+                                label: "",
+                                markdown: bb.markdown
+                              }]).filter((bb => bb.markdown.length > IY.e))))
+                            }
+                            markdownUrl(bb, Lb) {
+                              const Qb = Lb && this.partPaths.get(`${bb.id}#${Lb}`) || (0, IY.q)(bb.slug);
+                              return this.url(Lb ? `${Qb}#${Lb}` : Qb)
+                            }
+                            resolveLinks(bb, Lb) {
+                              return Lb.replace(/\]\((#[^)]+)\)/g, ((Lb, Qb) => {
+                                var Yb;
+                                const Vb = null !== (Yb = ub(Qb)) && void 0 !== Yb ? Yb : this.samePageTarget(bb, Qb);
+                                return Vb ? `](${this.markdownUrl(Vb.page,Vb.anchor)})` : Lb
+                              }))
+                            }
+                            samePageTarget(bb, Lb) {
+                              const Qb = (0, Pb.v)(Lb.slice(1));
+                              return qb(bb, Qb) ? {
+                                page: bb,
+                                anchor: Qb
+                              } : null
+                            }
+                            renderPart(bb, Lb, Qb, Yb) {
+                              const Vb = function(bb) {
+                                  const Lb = bb.map((bb => bb.section)).filter(Boolean);
+                                  if (0 === Lb.length) return "";
+                                  const Qb = Lb[0],
+                                    Yb = Lb.at(-1);
+                                  return Qb === Yb ? Qb : `${Qb} to ${Yb}`
+                                }(Lb),
+                                Hb = Lb.map((bb => bb.markdown)).join("\n\n"),
+                                Sb = Vb ? `It covers ${Vb}. ` : "",
+                                rb = `Part ${Qb+1} of ${Yb} of [${bb.title}](${this.url((0,IY.q)(bb.slug))}). ${Sb}[llms.txt](${this.url(IY.h)}) lists every part.`;
+                              return {
+                                path: (0, IY.s)(bb.slug, Qb),
+                                label: Vb,
+                                markdown: `# ${bb.title}, part ${Qb+1} of ${Yb}\n\n${rb}\n\n${this.resolveLinks(bb,Hb)}\n`
+                              }
+                            }
+                            llmsTxt(bb) {
+                              const Lb = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${uY(IY.e)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
+                              for (const Qb of Bb) {
+                                Lb.push("", `## ${Qb.title}`, "");
+                                for (const bb of Qb.pageIds) {
+                                  const Qb = this.getPage(bb),
+                                    {
+                                      page: Yb,
+                                      parts: Vb
+                                    } = Qb,
+                                    Hb = `About ${uY(Qb.markdown.length)} tokens${Vb.length>0?`, in ${Vb.length} parts:`:"."}`;
+                                  Lb.push(`- [${Yb.title}](${this.url(Qb.path)}): ${Yb.summary} ${Hb}`), Vb.forEach(((bb, Qb) => {
+                                    Lb.push(`  - [Part ${Qb+1}${bb.label?`: ${bb.label}`:""}](${this.url(bb.path)})`)
+                                  }))
+                                }
+                              }
+                              return Lb.push("", "## Optional", "", `- [Every page in one file](${this.url(IY.g)}): About ${uY(bb.length)} tokens, for a model with a large context window.`, ""), Lb.join("\n")
+                            }
+                            llmsFullTxt() {
+                              return Bb.flatMap((bb => bb.pageIds.map((bb => this.getPage(bb).markdown)))).join("\n---\n\n")
+                            }
+                            files() {
+                              const bb = this.llmsFullTxt(),
+                                Lb = this.llmsTxt(bb),
+                                Qb = new Map([
+                                  [IY.l, Lb],
+                                  [IY.h, Lb],
+                                  [IY.g, bb]
+                                ]);
+                              for (const Yb of this.pages) {
+                                Qb.set(Yb.path, Yb.markdown);
+                                for (const bb of Yb.parts) Qb.set(bb.path, bb.markdown)
+                              }
+                              return Qb
+                            }
+                          }
+
+                          function uY(bb) {
+                            return `${Math.max(1,Math.round(bb/4e3))}K`
+                          }
+                          let cY = null;
+
+                          function yY() {
+                            return cY ??= new qY(Ob, EY.e), cY
+                          }
+                          var WY = Qb(6850);
+                          const DY = [WY.g, WY.p];
+
+                          function UY(bb) {
+                            return yY().getPage(bb.id).parts.length > 0 ? `Read ${IY.k}, then the parts of the Bloxd Code API's ${bb.title} page it lists, so I can ask questions about it.` : `Read ${EY.e}${(0,IY.q)(bb.slug)} so I can ask questions about it. ${WY.m}`
+                          }
+
+                          function ZY(bb) {
+                            let {
+                              page: Lb
+                            } = bb;
+                            const [Qb, Yb] = ab();
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsPageAgentActions",
+                              children: [(0, Gb.jsxs)("button", {
+                                type: "button",
+                                className: "DocsPageAgentAction",
+                                onClick: () => {
+                                  Yb(yY().getPage(Lb.id).markdown)
+                                },
+                                children: [(0, Gb.jsx)(kb, {
+                                  name: !1 === (null === Qb || void 0 === Qb ? void 0 : Qb.failed) ? "check" : "copy"
+                                }), (0, Gb.jsx)("span", {
+                                  children: Qb ? Qb.failed ? "Copy failed" : "Copied" : "Copy page"
+                                })]
+                              }), DY.map((bb => (0, Gb.jsxs)("a", {
+                                className: "DocsPageAgentAction",
+                                href: (0, WY.d)(bb, UY(Lb)),
+                                target: "_blank",
+                                rel: "noreferrer",
+                                children: [(0, Gb.jsx)(kb, {
+                                  name: "external-link"
+                                }), (0, Gb.jsxs)("span", {
+                                  children: ["Open in ", bb.name]
+                                })]
+                              }, bb.name)))]
+                            })
+                          }
+                          var nY = Qb(6853);
+
+                          function vY(bb) {
+                            let {
+                              label: Lb,
+                              min: Qb,
+                              max: Yb,
+                              step: Vb,
+                              low: Hb,
+                              high: Sb,
+                              onChange: rb
+                            } = bb;
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsControl",
+                              children: [(0, Gb.jsxs)("div", {
+                                className: "DocsControlLabel",
+                                children: [(0, Gb.jsx)("span", {
+                                  children: Lb
+                                }), (0, Gb.jsx)("span", {
+                                  className: "DocsControlValue",
+                                  children: Hb === Sb ? Hb : `${Hb}\u2013${Sb}`
+                                })]
+                              }), (0, Gb.jsxs)("div", {
+                                className: "DocsParticleRange",
+                                children: [(0, Gb.jsx)("input", {
+                                  type: "range",
+                                  min: Qb,
+                                  max: Yb,
+                                  step: Vb,
+                                  value: Math.min(Yb, Hb),
+                                  "aria-label": `Minimum ${Lb.toLowerCase()}`,
+                                  onChange: bb => {
+                                    const Lb = Number(bb.target.value);
+                                    rb(Lb, Math.max(Lb, Sb))
+                                  }
+                                }), (0, Gb.jsx)("input", {
+                                  type: "range",
+                                  min: Qb,
+                                  max: Yb,
+                                  step: Vb,
+                                  value: Math.min(Yb, Sb),
+                                  "aria-label": `Maximum ${Lb.toLowerCase()}`,
+                                  onChange: bb => {
+                                    const Lb = Number(bb.target.value);
+                                    rb(Math.min(Lb, Hb), Lb)
+                                  }
+                                })]
+                              })]
+                            })
+                          }
+
+                          function RY(bb) {
+                            let {
+                              label: Lb,
+                              min: Qb,
+                              max: Yb,
+                              step: Vb,
+                              value: Hb,
+                              onChange: Sb,
+                              format: rb = String
+                            } = bb;
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsControl",
+                              children: [(0, Gb.jsxs)("div", {
+                                className: "DocsControlLabel",
+                                children: [(0, Gb.jsx)("span", {
+                                  children: Lb
+                                }), (0, Gb.jsx)("span", {
+                                  className: "DocsControlValue",
+                                  children: rb(Hb)
+                                })]
+                              }), (0, Gb.jsx)("input", {
+                                type: "range",
+                                min: Qb,
+                                max: Yb,
+                                step: Vb,
+                                value: Math.min(Yb, Math.max(Qb, Hb)),
+                                "aria-label": Lb,
+                                onChange: bb => {
+                                  Sb(Number(bb.target.value))
+                                }
+                              })]
+                            })
+                          }
+
+                          function dY(bb) {
+                            let {
+                              opts: Lb,
+                              onChange: Qb
+                            } = bb;
+                            const Yb = Lb.colorGradients;
+                            if (!cQ(Yb)) return (0, Gb.jsxs)("div", {
+                              className: "DocsControl",
+                              children: [(0, Gb.jsx)("div", {
+                                className: "DocsControlLabel",
+                                children: (0, Gb.jsx)("span", {
+                                  children: "Colours, one per particle"
+                                })
+                              }), (0, Gb.jsx)("div", {
+                                className: "DocsParticleSwatches",
+                                children: Yb.map(((bb, Lb) => (0, Gb.jsx)("input", {
+                                  type: "color",
+                                  value: (0, nY.c)(bb.color),
+                                  "aria-label": `Colour ${Lb+1}`,
+                                  onChange: bb => {
+                                    const Vb = [...Yb];
+                                    Vb[Lb] = {
+                                      color: (0, nY.b)(bb.target.value)
+                                    }, Qb(Vb)
+                                  }
+                                }, Lb)))
+                              })]
+                            });
+                            const Vb = (bb, Lb) => {
+                              const Vb = [...Yb];
+                              Vb[bb] = Lb, Qb(Vb)
+                            };
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsControl",
+                              children: [(0, Gb.jsxs)("div", {
+                                className: "DocsControlLabel",
+                                children: [(0, Gb.jsx)("span", {
+                                  children: "Colour over lifetime"
+                                }), (0, Gb.jsx)("span", {
+                                  className: "DocsControlValue",
+                                  children: "min \xb7 max"
+                                })]
+                              }), Yb.map(((bb, Lb) => {
+                                var Qb;
+                                const Yb = null !== (Qb = bb.maxColor) && void 0 !== Qb ? Qb : bb.minColor;
+                                return (0, Gb.jsxs)("div", {
+                                  className: "DocsParticleStop",
+                                  children: [(0, Gb.jsxs)("span", {
+                                    className: "DocsParticleStopTime",
+                                    children: [Math.round(100 * bb.timeFraction), "%"]
+                                  }), (0, Gb.jsx)("span", {
+                                    className: "DocsParticleStopBar",
+                                    style: {
+                                      background: `linear-gradient(90deg, ${(0,nY.c)(bb.minColor)}, ${(0,nY.c)(Yb)})`
+                                    }
+                                  }), (0, Gb.jsx)("input", {
+                                    type: "color",
+                                    value: (0, nY.c)(bb.minColor),
+                                    "aria-label": `Minimum colour at ${Math.round(100*bb.timeFraction)}%`,
+                                    onChange: Qb => {
+                                      Vb(Lb, {
+                                        ...bb,
+                                        minColor: [...(0, nY.b)(Qb.target.value), bb.minColor[3]]
+                                      })
+                                    }
+                                  }), (0, Gb.jsx)("input", {
+                                    type: "color",
+                                    value: (0, nY.c)(Yb),
+                                    "aria-label": `Maximum colour at ${Math.round(100*bb.timeFraction)}%`,
+                                    onChange: Qb => {
+                                      Vb(Lb, {
+                                        ...bb,
+                                        maxColor: [...(0, nY.b)(Qb.target.value), Yb[3]]
+                                      })
+                                    }
+                                  })]
+                                }, Lb)
+                              }))]
+                            })
+                          }
+                          const bV = [-.5, -.5, -.5],
+                            LV = [.5, .5, .5],
+                            QV = [0, 1, 2, 3, 4, 5, 6, 7].map((bb => [1 & bb ? LV[0] : bV[0], 2 & bb ? LV[1] : bV[1], 4 & bb ? LV[2] : bV[2]]));class YV {
+                            constructor() {
+                              this.tints = new WeakMap
+                            }
+                            get(bb, Lb, Qb, Yb) {
+                              const Vb = Math.round(31 * Lb),
+                                Hb = Math.round(31 * Qb),
+                                Sb = Math.round(31 * Yb),
+                                rb = `${Vb}|${Hb}|${Sb}`;
+                              let fb = this.tints.get(bb);
+                              (!fb || fb.size > 2e3) && (fb = new Map, this.tints.set(bb, fb));
+                              let mb = fb.get(rb);
+                              if (mb) return mb;
+                              mb = document.createElement("canvas"), mb.width = bb.naturalWidth || 16, mb.height = bb.naturalHeight || 16;
+                              const Ab = mb.getContext("2d");
+                              return Ab ? (Ab.imageSmoothingEnabled = !1, Ab.drawImage(bb, 0, 0, mb.width, mb.height), Ab.globalCompositeOperation = "multiply", Ab.fillStyle = `rgb(${Vb/31*255}, ${Hb/31*255}, ${Sb/31*255})`, Ab.fillRect(0, 0, mb.width, mb.height), Ab.globalCompositeOperation = "destination-in", Ab.drawImage(bb, 0, 0, mb.width, mb.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), fb.set(rb, mb), mb
+                            }
+                          }
+
+                          function VV(bb) {
+                            let {
+                              opts: Lb,
+                              textureUrl: Qb,
+                              burst: Vb,
+                              paused: Hb
+                            } = bb;
+                            const Sb = (0, Yb.useRef)(null),
+                              rb = (0, Yb.useRef)(Lb);
+                            rb.current = Lb;
+                            const fb = (0, Yb.useRef)(Hb);
+                            fb.current = Hb;
+                            const mb = (0, Yb.useRef)(null),
+                              Ab = (0, Yb.useRef)(null),
+                              Fb = (0, Yb.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(bb) {
+                                let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
+                                const Qb = [-.5, -.5, -.5],
+                                  Yb = [.5, .5, .5];
+                                let Vb = .5;
+                                for (let Hb = 0; Hb < 40; Hb++) {
+                                  const Hb = WQ(bb, Qb, Yb, Lb),
+                                    Sb = Math.max(Hb.life / 30, .001);
+                                  for (; ZQ(Hb, bb.gravity, Sb);) Vb = Math.max(Vb, Math.hypot(Hb.pos[0], Hb.pos[1], Hb.pos[2]) + Hb.size / 2)
+                                }
+                                return Vb
+                              }(Lb)))), [Lb]),
+                              wb = (0, Yb.useRef)(Fb);
+                            return wb.current = Fb, (0, Yb.useEffect)((() => {
+                              if (mb.current = null, !Qb) return;
+                              const bb = new Image;
+                              let Lb = !1;
+                              return bb.onload = () => {
+                                Lb || (mb.current = bb)
+                              }, bb.onerror = () => {
+                                console.warn(`Particle preview: could not load the texture ${Qb}`)
+                              }, bb.src = Qb, () => {
+                                Lb = !0
+                              }
+                            }), [Qb]), (0, Yb.useEffect)((() => {
+                              var bb;
+                              null === (bb = Ab.current) || void 0 === bb || bb.call(Ab)
+                            }), [Lb, Vb]), (0, Yb.useEffect)((() => {
+                              const bb = Sb.current,
+                                Lb = null === bb || void 0 === bb ? void 0 : bb.getContext("2d");
+                              if (!bb || !Lb) return void console.warn("Particle preview: no 2D canvas context to draw on");
+                              const Qb = new YV;
+                              let Yb = [],
+                                Vb = 0,
+                                Hb = -.7,
+                                Fb = wb.current,
+                                Xb = performance.now(),
+                                Gb = 0,
+                                Tb = !0,
+                                kb = null;
+                              const ib = () => {
+                                const bb = rb.current,
+                                  Lb = Math.min(400, Math.max(0, Math.ceil(bb.manualEmitCount)));
+                                Yb = [];
+                                for (let Qb = 0; Qb < Lb; Qb++) Yb.push(WQ(bb, bV, LV, Math.random));
+                                Vb = 0
+                              };
+                              Ab.current = ib, ib();
+                              const ab = Sb => {
+                                Gb = requestAnimationFrame(ab);
+                                const Ab = Math.min(.05, (Sb - Xb) / 1e3);
+                                if (Xb = Sb, !Tb) return;
+                                const lb = window.devicePixelRatio || 1,
+                                  Nb = Math.round(bb.clientWidth * lb),
+                                  sb = Math.round(bb.clientHeight * lb);
+                                if (0 === Nb || 0 === sb) return;
+                                bb.width === Nb && bb.height === sb || (bb.width = Nb, bb.height = sb);
+                                const xb = rb.current;
+                                null === kb && (Hb += .18 * Ab), Fb += (wb.current - Fb) * Math.min(1, 4 * Ab);
+                                const zb = .6 * Ab;
+                                Yb = Yb.filter((bb => ZQ(bb, xb.gravity, zb))), 0 !== Yb.length || fb.current || (Vb += Ab, Vb > .6 && ib());
+                                const Pb = function(bb, Lb, Qb, Yb) {
+                                  const Vb = 3.2 * Yb,
+                                    Hb = .44 * Math.min(bb, Lb) * Vb / Yb,
+                                    Sb = Math.cos(Qb),
+                                    rb = Math.sin(Qb),
+                                    fb = Math.cos(.42),
+                                    mb = Math.sin(.42);
+                                  return (Qb, Yb, Ab) => {
+                                    const Fb = Qb * rb + Ab * Sb,
+                                      wb = Vb - (Yb * mb + Fb * fb);
+                                    if (wb < .05) return null;
+                                    const Xb = Hb / wb;
+                                    return {
+                                      x: bb / 2 + (Qb * Sb - Ab * rb) * Xb,
+                                      y: Lb / 2 - (Yb * fb - Fb * mb) * Xb,
+                                      scale: Xb,
+                                      depth: wb
+                                    }
+                                  }
+                                }(Nb, sb, Hb, Fb);
+                                ! function(bb, Lb, Qb, Yb, Vb) {
+                                  const Hb = bb.createLinearGradient(0, 0, 0, Qb);
+                                  Hb.addColorStop(0, "#23262d"), Hb.addColorStop(1, "#16181c"), bb.globalCompositeOperation = "source-over", bb.globalAlpha = 1, bb.fillStyle = Hb, bb.fillRect(0, 0, Lb, Qb);
+                                  const Sb = (Lb, Qb) => {
+                                      const Vb = Yb(Lb[0], Lb[1], Lb[2]),
+                                        Hb = Yb(Qb[0], Qb[1], Qb[2]);
+                                      Vb && Hb && (bb.beginPath(), bb.moveTo(Vb.x, Vb.y), bb.lineTo(Hb.x, Hb.y), bb.stroke())
+                                    },
+                                    rb = Math.ceil(Vb) + 1,
+                                    fb = bV[1];
+                                  bb.lineWidth = 1, bb.strokeStyle = "rgba(255, 255, 255, 0.07)";
+                                  for (let mb = -rb; mb <= rb; mb++) Sb([mb + .5, fb, .5 - rb], [mb + .5, fb, rb + .5]), Sb([.5 - rb, fb, mb + .5], [rb + .5, fb, mb + .5]);
+                                  bb.strokeStyle = "rgba(255, 255, 255, 0.28)", bb.setLineDash([4, 4]);
+                                  for (const mb of QV)
+                                    for (const bb of QV) {
+                                      const Lb = [0, 1, 2].filter((Lb => mb[Lb] !== bb[Lb]));
+                                      1 === Lb.length && mb[Lb[0]] < bb[Lb[0]] && Sb(mb, bb)
+                                    }
+                                  bb.setLineDash([])
+                                }(Lb, Nb, sb, Pb, Fb);
+                                const gb = mb.current,
+                                  Jb = Yb.map((bb => ({
+                                    particle: bb,
+                                    at: Pb(bb.pos[0], bb.pos[1], bb.pos[2])
+                                  }))).filter((bb => null !== bb.at)).sort(((bb, Lb) => Lb.at.depth - bb.at.depth));
+                                Lb.imageSmoothingEnabled = !1;
+                                for (const bb of function(bb) {
+                                    switch (bb) {
+                                      case hQ.g.OneOne:
+                                        return [{
+                                          operation: "lighter",
+                                          usesAlpha: !1
+                                        }];
+                                      case hQ.g.Add:
+                                        return [{
+                                          operation: "lighter",
+                                          usesAlpha: !0
+                                        }];
+                                      case hQ.g.Multiply:
+                                        return [{
+                                          operation: "multiply",
+                                          usesAlpha: !0
+                                        }];
+                                      case hQ.g.MultiplyAdd:
+                                        return [{
+                                          operation: "multiply",
+                                          usesAlpha: !0
+                                        }, {
+                                          operation: "lighter",
+                                          usesAlpha: !0
+                                        }];
+                                      default:
+                                        return [{
+                                          operation: "source-over",
+                                          usesAlpha: !0
+                                        }]
+                                    }
+                                  }(xb.blendMode)) {
+                                  Lb.globalCompositeOperation = bb.operation;
+                                  for (const {
+                                      particle: Yb,
+                                      at: Vb
+                                    }
+                                    of Jb) {
+                                    const [Hb, Sb, rb, fb] = UQ(Yb), mb = Math.max(1, Yb.size * Vb.scale);
+                                    Lb.globalAlpha = bb.usesAlpha ? Math.min(1, Math.max(0, fb)) : 1, gb ? Lb.drawImage(Qb.get(gb, Hb, Sb, rb), Vb.x - mb / 2, Vb.y - mb / 2, mb, mb) : (Lb.fillStyle = `rgb(${255*Hb}, ${255*Sb}, ${255*rb})`, Lb.fillRect(Vb.x - mb / 2, Vb.y - mb / 2, mb, mb))
+                                  }
+                                }
+                                Lb.globalCompositeOperation = "source-over", Lb.globalAlpha = 1
+                              };
+                              Gb = requestAnimationFrame(ab);
+                              const lb = new IntersectionObserver((bb => {
+                                let [Lb] = bb;
+                                Tb = Lb.isIntersecting
+                              }));
+                              lb.observe(bb);
+                              const Nb = Lb => {
+                                  kb = Lb.clientX, bb.setPointerCapture(Lb.pointerId)
+                                },
+                                sb = bb => {
+                                  null !== kb && (Hb += .01 * (bb.clientX - kb), kb = bb.clientX)
+                                },
+                                xb = () => {
+                                  kb = null
+                                };
+                              return bb.addEventListener("pointerdown", Nb), bb.addEventListener("pointermove", sb), bb.addEventListener("pointerup", xb), bb.addEventListener("pointercancel", xb), () => {
+                                cancelAnimationFrame(Gb), lb.disconnect(), Ab.current = null, bb.removeEventListener("pointerdown", Nb), bb.removeEventListener("pointermove", sb), bb.removeEventListener("pointerup", xb), bb.removeEventListener("pointercancel", xb)
+                              }
+                            }), []), (0, Gb.jsx)("canvas", {
+                              ref: Sb,
+                              className: "DocsParticleCanvas",
+                              role: "img",
+                              "aria-label": `Preview of a ${Lb.texture} particle effect. Drag to turn the view.`
+                            })
+                          }
+                          const HV = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
+                            SV = [{
+                              mode: hQ.g.OneOne,
+                              label: "0 \xb7 OneOne (glow)"
+                            }, {
+                              mode: hQ.g.Standard,
+                              label: "1 \xb7 Standard"
+                            }, {
+                              mode: hQ.g.Add,
+                              label: "2 \xb7 Add"
+                            }, {
+                              mode: hQ.g.Multiply,
+                              label: "3 \xb7 Multiply"
+                            }, {
+                              mode: hQ.g.MultiplyAdd,
+                              label: "4 \xb7 MultiplyAdd"
+                            }],
+                            rV = (0, Yb.forwardRef)((function(bb, Lb) {
+                              var Qb, Vb;
+                              let {
+                                textures: Sb
+                              } = bb;
+                              const rb = lY(),
+                                fb = (0, Yb.useRef)(null),
+                                [mb, Ab] = (0, Yb.useState)(CQ),
+                                [Fb, wb] = (0, Yb.useState)("example"),
+                                [Xb, Tb] = (0, Yb.useState)(0),
+                                [ib, ab] = (0, Yb.useState)(!1),
+                                Nb = bb => {
+                                  const Lb = "example" === bb ? CQ : tQ(bb);
+                                  Lb && (Ab(Lb), wb(bb))
+                                };
+                              (0, Yb.useImperativeHandle)(Lb, (() => ({
+                                preview: bb => {
+                                  var Lb;
+                                  Nb(bb), null === (Lb = fb.current) || void 0 === Lb || Lb.scrollIntoView({
+                                    behavior: "smooth",
+                                    block: "start"
+                                  })
+                                }
+                              })));
+                              const sb = bb => {
+                                  Ab({
+                                    ...mb,
+                                    ...bb
+                                  }), wb(null)
+                                },
+                                xb = function(bb, Lb) {
+                                  if (null !== Lb) return `${dQ}    presetId: "${Lb}",\n${bY}\n})`;
+                                  const Qb = bb.velocityGradients.map((bb => `        {\n            timeFraction: ${nQ(bb.timeFraction)},\n            factor: ${nQ(bb.factor)},\n            factor2: ${nQ(bb.factor2)},\n        },`)),
+                                    Yb = [`    dir1: ${vQ(bb.dir1)},`, `    dir2: ${vQ(bb.dir2)},`, bY, `    texture: "${bb.texture}",`, `    minLifeTime: ${nQ(bb.minLifeTime)},`, `    maxLifeTime: ${nQ(bb.maxLifeTime)},`, `    minEmitPower: ${nQ(bb.minEmitPower)},`, `    maxEmitPower: ${nQ(bb.maxEmitPower)},`, `    minSize: ${nQ(bb.minSize)},`, `    maxSize: ${nQ(bb.maxSize)},`, `    manualEmitCount: ${nQ(bb.manualEmitCount)},`, `    gravity: ${vQ(bb.gravity)},`, `    colorGradients: ${RQ(bb.colorGradients,"    ")},`, `    velocityGradients: ${Qb.length>0?`[\n${Qb.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${nQ(bb.blendMode)},`];
+                                  return void 0 !== bb.hideDist && Yb.push(`    hideDist: ${nQ(bb.hideDist)},`), `${dQ}${Yb.join("\n")}\n})`
+                                }(mb, null === Fb || "example" === Fb ? null : Fb),
+                                Pb = Sb.includes(mb.texture) ? Sb : [...Sb, mb.texture];
+                              return (0, Gb.jsxs)("section", {
+                                ref: fb,
+                                className: "DocsPlayground DocsParticlePlayground",
+                                "aria-label": "Particle effect playground",
+                                children: [(0, Gb.jsxs)("header", {
+                                  className: "DocsPlaygroundHeader",
+                                  children: [(0, Gb.jsxs)("div", {
+                                    children: [(0, Gb.jsx)("div", {
+                                      className: "DocsPlaygroundTitle",
+                                      children: "Try it: particle effects"
+                                    }), (0, Gb.jsx)("div", {
+                                      className: "DocsPlaygroundHint",
+                                      children: "Pick a preset or change the settings, and the burst replays. Drag the preview to turn it."
+                                    })]
+                                  }), (0, Gb.jsx)(lb, {
+                                    text: xb,
+                                    label: "Copy code"
+                                  })]
+                                }), (0, Gb.jsxs)("div", {
+                                  className: "DocsPlaygroundPresets",
+                                  children: [(0, Gb.jsx)("button", {
+                                    type: "button",
+                                    className: Hb()("DocsVariantChip", {
+                                      Active: "example" === Fb
+                                    }),
+                                    onClick: () => {
+                                      Nb("example")
+                                    },
+                                    children: "Example"
+                                  }), HV.filter((bb => null !== tQ(bb))).map((bb => (0, Gb.jsx)("button", {
+                                    type: "button",
+                                    className: Hb()("DocsVariantChip", {
+                                      Active: Fb === bb
+                                    }),
+                                    onClick: () => {
+                                      Nb(bb)
+                                    },
+                                    children: bb
+                                  }, bb))), (0, Gb.jsxs)("select", {
+                                    className: "DocsParticleSelect",
+                                    value: null !== Fb && void 0 !== Fb ? Fb : "custom",
+                                    "aria-label": "Preset",
+                                    onChange: bb => {
+                                      Nb(bb.target.value)
+                                    },
+                                    children: [(0, Gb.jsx)("option", {
+                                      value: "example",
+                                      children: "Example effect"
+                                    }), null === Fb && (0, Gb.jsx)("option", {
+                                      value: "custom",
+                                      children: "Custom"
+                                    }), BQ.d.map((bb => (0, Gb.jsx)("option", {
+                                      value: bb,
+                                      children: bb
+                                    }, bb)))]
+                                  })]
+                                }), (0, Gb.jsxs)("div", {
+                                  className: "DocsParticleBody",
+                                  children: [(0, Gb.jsxs)("div", {
+                                    className: "DocsParticleStageWrap",
+                                    children: [(0, Gb.jsx)(VV, {
+                                      opts: mb,
+                                      textureUrl: null !== (Qb = null === rb || void 0 === rb ? void 0 : rb.getParticleTextureUrl(mb.texture)) && void 0 !== Qb ? Qb : null,
+                                      burst: Xb,
+                                      paused: ib
+                                    }), (0, Gb.jsxs)("div", {
+                                      className: "DocsParticleStageButtons",
+                                      children: [(0, Gb.jsxs)("button", {
+                                        type: "button",
+                                        className: "DocsParticleStageButton",
+                                        onClick: () => {
+                                          Tb(Xb + 1)
+                                        },
+                                        children: [(0, Gb.jsx)(kb, {
+                                          name: "replay"
+                                        }), (0, Gb.jsx)("span", {
+                                          children: "Replay"
+                                        })]
+                                      }), (0, Gb.jsxs)("button", {
+                                        type: "button",
+                                        className: "DocsParticleStageButton",
+                                        "aria-pressed": ib,
+                                        onClick: () => {
+                                          ab(!ib)
+                                        },
+                                        children: [(0, Gb.jsx)(kb, {
+                                          name: ib ? "play" : "pause"
+                                        }), (0, Gb.jsx)("span", {
+                                          children: ib ? "Loop" : "Stop looping"
+                                        })]
+                                      })]
+                                    })]
+                                  }), (0, Gb.jsxs)("div", {
+                                    className: "DocsParticleControls",
+                                    children: [(0, Gb.jsxs)("div", {
+                                      className: "DocsControl",
+                                      children: [(0, Gb.jsxs)("div", {
+                                        className: "DocsControlLabel",
+                                        children: [(0, Gb.jsx)("span", {
+                                          children: "Texture"
+                                        }), (0, Gb.jsx)("code", {
+                                          className: "DocsControlValue",
+                                          children: mb.texture
+                                        })]
+                                      }), (0, Gb.jsx)("div", {
+                                        className: "DocsParticleTextures",
+                                        children: Pb.map((bb => {
+                                          var Lb;
+                                          const Qb = null !== (Lb = null === rb || void 0 === rb ? void 0 : rb.getParticleTextureUrl(bb)) && void 0 !== Lb ? Lb : null;
+                                          return (0, Gb.jsx)("button", {
+                                            type: "button",
+                                            className: Hb()("DocsParticleTexture", {
+                                              Active: mb.texture === bb
+                                            }),
+                                            title: bb,
+                                            "aria-label": bb,
+                                            "aria-pressed": mb.texture === bb,
+                                            onClick: () => {
+                                              sb({
+                                                texture: bb
+                                              })
+                                            },
+                                            children: Qb ? (0, Gb.jsx)("img", {
+                                              src: Qb,
+                                              alt: ""
+                                            }) : (0, Gb.jsx)(kb, {
+                                              name: "image"
+                                            })
+                                          }, bb)
+                                        }))
+                                      })]
+                                    }), (0, Gb.jsx)(RY, {
+                                      label: "Particles",
+                                      min: 1,
+                                      max: 400,
+                                      step: 1,
+                                      value: mb.manualEmitCount,
+                                      onChange: bb => {
+                                        sb({
+                                          manualEmitCount: bb
+                                        })
+                                      }
+                                    }), (0, Gb.jsx)(vY, {
+                                      label: "Lifetime",
+                                      min: .05,
+                                      max: 3,
+                                      step: .05,
+                                      low: mb.minLifeTime,
+                                      high: mb.maxLifeTime,
+                                      onChange: (bb, Lb) => {
+                                        sb({
+                                          minLifeTime: bb,
+                                          maxLifeTime: Lb
+                                        })
+                                      }
+                                    }), (0, Gb.jsx)(vY, {
+                                      label: "Emit power",
+                                      min: 0,
+                                      max: 40,
+                                      step: .5,
+                                      low: mb.minEmitPower,
+                                      high: mb.maxEmitPower,
+                                      onChange: (bb, Lb) => {
+                                        sb({
+                                          minEmitPower: bb,
+                                          maxEmitPower: Lb
+                                        })
+                                      }
+                                    }), (0, Gb.jsx)(vY, {
+                                      label: "Size",
+                                      min: .05,
+                                      max: 2,
+                                      step: .05,
+                                      low: mb.minSize,
+                                      high: mb.maxSize,
+                                      onChange: (bb, Lb) => {
+                                        sb({
+                                          minSize: bb,
+                                          maxSize: Lb
+                                        })
+                                      }
+                                    }), (0, Gb.jsx)(RY, {
+                                      label: "Gravity (up)",
+                                      min: -40,
+                                      max: 40,
+                                      step: 1,
+                                      value: null !== (Vb = mb.gravity[1]) && void 0 !== Vb ? Vb : 0,
+                                      onChange: bb => {
+                                        var Lb, Qb;
+                                        sb({
+                                          gravity: [null !== (Lb = mb.gravity[0]) && void 0 !== Lb ? Lb : 0, bb, null !== (Qb = mb.gravity[2]) && void 0 !== Qb ? Qb : 0]
+                                        })
+                                      }
+                                    }), (0, Gb.jsxs)("div", {
+                                      className: "DocsControl",
+                                      children: [(0, Gb.jsx)("div", {
+                                        className: "DocsControlLabel",
+                                        children: (0, Gb.jsx)("span", {
+                                          children: "Blend mode"
+                                        })
+                                      }), (0, Gb.jsx)("select", {
+                                        className: "DocsParticleSelect",
+                                        value: mb.blendMode,
+                                        "aria-label": "Blend mode",
+                                        onChange: bb => {
+                                          sb({
+                                            blendMode: Number(bb.target.value)
+                                          })
+                                        },
+                                        children: SV.map((bb => {
+                                          let {
+                                            mode: Lb,
+                                            label: Qb
+                                          } = bb;
+                                          return (0, Gb.jsx)("option", {
+                                            value: Lb,
+                                            children: Qb
+                                          }, Lb)
+                                        }))
+                                      })]
+                                    }), (0, Gb.jsx)(dY, {
+                                      opts: mb,
+                                      onChange: bb => {
+                                        sb({
+                                          colorGradients: bb
+                                        })
+                                      }
+                                    })]
+                                  })]
+                                }), (0, Gb.jsx)(zb, {
+                                  code: xb,
+                                  lang: "ts"
+                                })]
+                              })
+                            }));
+                          var fV = Qb(6040),
+                            mV = Qb(2367);
+
+                          function AV(bb, Lb) {
+                            return bb ? fV.b.includes(Lb) ? bb.getIngameIconUrl(Lb) : bb.getItemIconUrl(Lb) : null
+                          }
+
+                          function FV(bb) {
+                            var Lb, Qb, Yb;
+                            let {
+                              part: Vb,
+                              assets: Sb
+                            } = bb;
+                            const rb = AV(Sb, Vb.icon),
+                              fb = null !== (Lb = null === (Qb = Vb.style) || void 0 === Qb ? void 0 : Qb.fontSize) && void 0 !== Lb ? Lb : "1.8em",
+                              mb = (0, BL.fc)(Vb.style);
+                            return (0, Gb.jsxs)("span", {
+                              className: Hb()("DocsBloxdTextIcon", {
+                                Missing: !rb
+                              }),
+                              style: {
+                                width: fb,
+                                height: fb,
+                                opacity: null === (Yb = Vb.style) || void 0 === Yb ? void 0 : Yb.opacity
+                              },
+                              title: rb ? void 0 : "No Bloxd icon, item or block has this name",
+                              children: [rb && mb && (0, Gb.jsx)("span", {
+                                className: "DocsBloxdTextIconTint",
+                                style: {
+                                  background: mb,
+                                  maskImage: `url("${rb}")`,
+                                  WebkitMaskImage: `url("${rb}")`
+                                }
+                              }), rb ? (0, Gb.jsx)("img", {
+                                src: rb,
+                                alt: "",
+                                className: Hb()({
+                                  Tinted: mb
+                                })
+                              }) : (0, Gb.jsx)(kb, {
+                                name: "image"
+                              })]
+                            })
+                          }
+
+                          function wV(bb) {
+                            let {
+                              parts: Lb,
+                              className: Qb
+                            } = bb;
+                            const Yb = lY(),
+                              Vb = [];
+                            let Sb = [];
+                            const rb = bb => {
+                              Sb.length > 0 && (Vb.push((0, Gb.jsx)(mV.d, {
+                                text: Sb
+                              }, `run-${bb}`)), Sb = [])
+                            };
+                            return Lb.forEach(((bb, Lb) => {
+                              "icon" !== uL(bb) || tL(bb.icon) ? Sb.push(bb) : (rb(Lb), Vb.push((0, Gb.jsx)(FV, {
+                                part: bb,
+                                assets: Yb
+                              }, `icon-${Lb}`)))
+                            })), rb(Lb.length), (0, Gb.jsx)("div", {
+                              className: Hb()("DocsStyledTextPreview", Qb),
+                              children: Vb
+                            })
+                          }
+                          const XV = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
+                          let GV = null;
+
+                          function TV(bb) {
+                            if (GV ??= document.createElement("canvas").getContext("2d"), !GV) return "#000000";
+                            GV.fillStyle = "#000000", GV.fillStyle = bb;
+                            const Lb = GV.fillStyle;
+                            return Lb.startsWith("#") ? Lb : "#000000"
+                          }
+
+                          function kV(bb) {
+                            let {
+                              value: Lb,
+                              label: Qb,
+                              onChange: Yb
+                            } = bb;
+                            return (0, Gb.jsxs)("span", {
+                              className: "DocsColourInput",
+                              children: [(0, Gb.jsx)("input", {
+                                type: "color",
+                                value: TV(Lb),
+                                "aria-label": `${Qb} picker`,
+                                onChange: bb => {
+                                  Yb(bb.target.value)
+                                }
+                              }), (0, Gb.jsx)("input", {
+                                type: "text",
+                                value: Lb,
+                                placeholder: "#ffb914 or gold",
+                                "aria-label": Qb,
+                                spellCheck: !1,
+                                onChange: bb => {
+                                  Yb(bb.target.value)
+                                }
+                              })]
+                            })
+                          }
+
+                          function iV(bb) {
+                            let {
+                              value: Lb,
+                              fontAwesomeIcons: Qb,
+                              onChange: Vb
+                            } = bb;
+                            const Sb = lY(),
+                              [rb, fb] = (0, Yb.useState)(tL(Lb) ? "fontAwesome" : "bloxd"),
+                              [mb, Ab] = (0, Yb.useState)(""),
+                              Fb = mb.trim().toLowerCase(),
+                              wb = "bloxd" === rb ? fV.b : Qb,
+                              Xb = Fb ? wb.filter((bb => bb.toLowerCase().includes(Fb))) : wb;
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsIconPicker",
+                              children: [(0, Gb.jsx)("input", {
+                                type: "text",
+                                value: Lb,
+                                "aria-label": "Icon name",
+                                spellCheck: !1,
+                                onChange: bb => {
+                                  Vb(bb.target.value)
+                                }
+                              }), (0, Gb.jsx)("p", {
+                                className: "DocsTextFieldHint",
+                                children: "Pick one below, or type any item or block name."
+                              }), (0, Gb.jsxs)("div", {
+                                className: "DocsIconPickerTabs",
+                                role: "tablist",
+                                children: [
+                                  ["bloxd", "fontAwesome"].map((bb => (0, Gb.jsx)("button", {
+                                    type: "button",
+                                    role: "tab",
+                                    "aria-selected": rb === bb,
+                                    className: Hb()("DocsVariantChip", {
+                                      Active: rb === bb
+                                    }),
+                                    onClick: () => {
+                                      fb(bb)
+                                    },
+                                    children: "bloxd" === bb ? `Bloxd icons (${fV.b.length})` : `Font Awesome (${Qb.length})`
+                                  }, bb))), (0, Gb.jsx)("input", {
+                                    type: "search",
+                                    value: mb,
+                                    placeholder: "Filter\u2026",
+                                    "aria-label": "Filter icons",
+                                    onChange: bb => {
+                                      Ab(bb.target.value)
+                                    }
+                                  })
+                                ]
+                              }), (0, Gb.jsxs)("div", {
+                                className: "DocsIconPickerGrid",
+                                role: "tabpanel",
+                                children: [Xb.map((bb => {
+                                  const Qb = "bloxd" === rb ? AV(Sb, bb) : null;
+                                  return (0, Gb.jsx)("button", {
+                                    type: "button",
+                                    title: bb,
+                                    "aria-label": bb,
+                                    "aria-pressed": bb === Lb,
+                                    className: Hb()("DocsIconPickerOption", {
+                                      Active: bb === Lb
+                                    }),
+                                    onClick: () => {
+                                      Vb(bb)
+                                    },
+                                    children: "fontAwesome" === rb ? (0, Gb.jsx)(NQ.b, {
+                                      name: bb
+                                    }) : Qb ? (0, Gb.jsx)("img", {
+                                      src: Qb,
+                                      alt: ""
+                                    }) : (0, Gb.jsx)(kb, {
+                                      name: "image"
+                                    })
+                                  }, bb)
+                                })), 0 === Xb.length && (0, Gb.jsxs)("p", {
+                                  className: "DocsTextFieldHint",
+                                  children: ["No icons match \u201c", mb, "\u201d."]
+                                })]
+                              })]
+                            })
+                          }
+
+                          function aV(bb) {
+                            let {
+                              property: Lb,
+                              value: Qb,
+                              fontAwesomeIcons: Yb,
+                              onChange: Vb
+                            } = bb;
+                            const {
+                              field: Hb,
+                              label: Sb
+                            } = Lb, rb = bb => "" !== bb || Lb.isRequired ? bb : void 0;
+                            switch (Hb.kind) {
+                              case "text":
+                                return Hb.multiline ? (0, Gb.jsx)("textarea", {
+                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
+                                  rows: 2,
+                                  "aria-label": Sb,
+                                  onChange: bb => {
+                                    Vb(bb.target.value)
+                                  }
+                                }) : (0, Gb.jsx)("input", {
+                                  type: "text",
+                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
+                                  "aria-label": Sb,
+                                  onChange: bb => {
+                                    Vb(rb(bb.target.value))
+                                  }
+                                });
+                              case "size":
+                                return (0, Gb.jsx)("input", {
+                                  type: "text",
+                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
+                                  placeholder: Lb.defaultText,
+                                  list: "DocsTextSizeSuggestions",
+                                  "aria-label": Sb,
+                                  spellCheck: !1,
+                                  onChange: bb => {
+                                    Vb(rb(bb.target.value.trim()))
+                                  }
+                                });
+                              case "colour":
+                                return (0, Gb.jsx)(kV, {
+                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
+                                  label: Sb,
+                                  onChange: bb => {
+                                    Vb(rb(bb))
+                                  }
+                                });
+                              case "colours": {
+                                const bb = Array.isArray(Qb) ? Qb : [],
+                                  Lb = bb => {
+                                    Vb(bb.length > 0 ? bb : void 0)
+                                  };
+                                return (0, Gb.jsxs)("div", {
+                                  className: "DocsColourList",
+                                  children: [bb.map(((Qb, Yb) => (0, Gb.jsxs)("span", {
+                                    className: "DocsColourListRow",
+                                    children: [(0, Gb.jsx)(kV, {
+                                      value: Qb,
+                                      label: `${Sb} ${Yb+1}`,
+                                      onChange: Qb => {
+                                        Lb(bb.map(((bb, Lb) => Lb === Yb ? Qb : bb)))
+                                      }
+                                    }), (0, Gb.jsx)("button", {
+                                      type: "button",
+                                      className: "DocsTextIconButton",
+                                      "aria-label": `Remove colour ${Yb+1}`,
+                                      onClick: () => {
+                                        Lb(bb.filter(((bb, Lb) => Lb !== Yb)))
+                                      },
+                                      children: (0, Gb.jsx)(kb, {
+                                        name: "cross"
+                                      })
+                                    })]
+                                  }, Yb))), (0, Gb.jsxs)("button", {
+                                    type: "button",
+                                    className: "DocsTextAddButton",
+                                    onClick: () => {
+                                      var Qb;
+                                      Lb([...bb, null !== (Qb = bb.at(-1)) && void 0 !== Qb ? Qb : "#ffffff"])
+                                    },
+                                    children: [(0, Gb.jsx)(kb, {
+                                      name: "plus"
+                                    }), 0 === bb.length ? "Add a colour" : "Add a colour to the gradient"]
+                                  })]
+                                })
+                              }
+                              case "fraction": {
+                                var fb;
+                                const bb = "number" === typeof Qb ? Qb : Number(null !== (fb = Lb.defaultText) && void 0 !== fb ? fb : 0);
+                                return (0, Gb.jsxs)("span", {
+                                  className: "DocsFractionInput",
+                                  children: [(0, Gb.jsx)("input", {
+                                    type: "range",
+                                    min: 0,
+                                    max: 1,
+                                    step: .01,
+                                    value: bb,
+                                    "aria-label": Sb,
+                                    onChange: bb => {
+                                      Vb(Number(bb.target.value))
+                                    }
+                                  }), (0, Gb.jsx)("output", {
+                                    children: bb.toFixed(2)
+                                  })]
+                                })
+                              }
+                              case "choice":
+                                return (0, Gb.jsxs)("select", {
+                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
+                                  "aria-label": Sb,
+                                  onChange: bb => {
+                                    Vb(rb(bb.target.value))
+                                  },
+                                  children: [!Lb.isRequired && (0, Gb.jsxs)("option", {
+                                    value: "",
+                                    children: ["Default (", Lb.defaultText, ")"]
+                                  }), Hb.options.map((bb => (0, Gb.jsx)("option", {
+                                    value: bb,
+                                    children: bb
+                                  }, bb)))]
+                                });
+                              case "icon":
+                                return (0, Gb.jsx)(iV, {
+                                  value: String(null !== Qb && void 0 !== Qb ? Qb : ""),
+                                  fontAwesomeIcons: Yb,
+                                  onChange: Vb
+                                })
+                            }
+                          }
+
+                          function lV(bb) {
+                            let Lb;
+                            try {
+                              Lb = JSON.parse(bb)
+                            } catch (Qb) {
+                              return {
+                                part: null,
+                                error: `Not valid JSON yet: ${Qb.message}`
+                              }
+                            }
+                            return QQ(Lb) ? {
+                              part: Lb,
+                              error: null
+                            } : {
+                              part: null,
+                              error: "Not a part Bloxd draws: use a string or an object such as { entityName } or { translationKey }."
+                            }
+                          }
+
+                          function NV(bb) {
+                            let {
+                              parts: Lb,
+                              index: Qb,
+                              fontAwesomeIcons: Vb,
+                              onChange: Hb,
+                              uZ: Sb,
+                              onClose: rb
+                            } = bb;
+                            const fb = (0, Yb.useContext)(TL),
+                              Ab = (0, Yb.useRef)(null),
+                              Fb = Lb[Qb],
+                              wb = uL(Fb),
+                              [Xb, Tb] = (0, Yb.useState)((() => JSON.stringify(Fb, null, 2))),
+                              ib = (0, Yb.useMemo)((() => "other" === wb ? lV(Xb).error : null), [wb, Xb]);
+                            (0, Yb.useEffect)((() => {
+                              var bb;
+                              null === (bb = Ab.current) || void 0 === bb || bb.focus()
+                            }), []);
+                            const ab = (0, Gb.jsx)("div", {
+                              className: "DocsTextDialogOverlay",
+                              onMouseDown: bb => {
+                                bb.target === bb.currentTarget && rb()
+                              },
+                              children: (0, Gb.jsxs)("div", {
+                                ref: Ab,
+                                className: "DocsTextDialog",
+                                role: "dialog",
+                                "aria-modal": "true",
+                                "aria-label": `Edit part ${Qb+1}: ${CL[wb]}`,
+                                tabIndex: -1,
+                                onKeyDown: bb => {
+                                  "Escape" === bb.key ? (bb.stopPropagation(), rb()) : "Tab" === bb.key && Ab.current && function(bb, Lb) {
+                                    const Qb = Array.from(bb.querySelectorAll(XL.c)),
+                                      Yb = Qb[0],
+                                      Vb = Qb.at(-1);
+                                    if (!Yb || !Vb) return;
+                                    const Hb = document.activeElement;
+                                    !Lb.shiftKey || Hb !== Yb && Hb !== bb ? Lb.shiftKey || Hb !== Vb || (Lb.preventDefault(), Yb.focus()) : (Lb.preventDefault(), Vb.focus())
+                                  }(Ab.current, bb)
+                                },
+                                children: [(0, Gb.jsxs)("header", {
+                                  className: "DocsTextDialogHeader",
+                                  children: [(0, Gb.jsxs)("div", {
+                                    children: [(0, Gb.jsxs)("div", {
+                                      className: "DocsTextDialogKind",
+                                      children: ["Part ", Qb + 1]
+                                    }), (0, Gb.jsx)("div", {
+                                      className: "DocsTextDialogTitle",
+                                      children: CL[wb]
+                                    })]
+                                  }), (0, Gb.jsx)("button", {
+                                    type: "button",
+                                    className: "DocsTextIconButton",
+                                    "aria-label": "Close",
+                                    onClick: rb,
+                                    children: (0, Gb.jsx)(kb, {
+                                      name: "cross"
+                                    })
+                                  })]
+                                }), (0, Gb.jsx)(wV, {
+                                  parts: Lb,
+                                  className: "DocsTextDialogPreview"
+                                }), (0, Gb.jsx)("div", {
+                                  className: "DocsTextDialogFields",
+                                  children: "other" === wb ? (0, Gb.jsxs)("label", {
+                                    className: "DocsTextField",
+                                    children: [(0, Gb.jsx)("span", {
+                                      className: "DocsTextFieldLabel",
+                                      children: "JSON"
+                                    }), (0, Gb.jsx)("textarea", {
+                                      className: "DocsTextJson",
+                                      value: Xb,
+                                      rows: 6,
+                                      spellCheck: !1,
+                                      onChange: bb => {
+                                        Tb(bb.target.value);
+                                        const Lb = lV(bb.target.value);
+                                        null !== Lb.part && Hb(Lb.part)
+                                      }
+                                    }), ib && (0, Gb.jsx)("span", {
+                                      className: "DocsTextFieldError",
+                                      children: ib
+                                    })]
+                                  }) : yL[wb].map((bb => {
+                                    const Lb = DL(Fb, bb.path),
+                                      Qb = bb.isRequired ? JSON.stringify(ZL(Fb, bb.path)) === JSON.stringify(Fb) : void 0 === Lb;
+                                    return (0, Gb.jsxs)("div", {
+                                      className: "DocsTextField",
+                                      children: [(0, Gb.jsxs)("div", {
+                                        className: "DocsTextFieldLabel",
+                                        children: [(0, Gb.jsx)("span", {
+                                          children: bb.label
+                                        }), (0, Gb.jsxs)("button", {
+                                          type: "button",
+                                          className: "DocsTextResetButton",
+                                          disabled: Qb,
+                                          "aria-label": `Reset ${bb.label.toLowerCase()} to default`,
+                                          onClick: () => {
+                                            Hb(ZL(Fb, bb.path))
+                                          },
+                                          children: [(0, Gb.jsx)(kb, {
+                                            name: "replay"
+                                          }), "Reset"]
+                                        })]
+                                      }), (0, Gb.jsx)(aV, {
+                                        property: bb,
+                                        value: Lb,
+                                        fontAwesomeIcons: Vb,
+                                        onChange: Lb => {
+                                          Hb(UL(Fb, bb.path, Lb))
+                                        }
+                                      }), !bb.isRequired && (0, Gb.jsxs)("span", {
+                                        className: "DocsTextFieldHint",
+                                        children: ["Default: ", bb.defaultText]
+                                      })]
+                                    }, bb.path.join("."))
+                                  }))
+                                }), (0, Gb.jsxs)("footer", {
+                                  className: "DocsTextDialogFooter",
+                                  children: [(0, Gb.jsxs)("button", {
+                                    type: "button",
+                                    className: "DocsTextRemoveButton",
+                                    onClick: Sb,
+                                    children: [(0, Gb.jsx)(kb, {
+                                      name: "trash"
+                                    }), "Remove part"]
+                                  }), (0, Gb.jsx)("button", {
+                                    type: "button",
+                                    className: "DocsTextDoneButton",
+                                    onClick: rb,
+                                    children: "Done"
+                                  })]
+                                }), (0, Gb.jsx)("datalist", {
+                                  id: "DocsTextSizeSuggestions",
+                                  children: XV.map((bb => (0, Gb.jsx)("option", {
+                                    value: bb
+                                  }, bb)))
+                                })]
+                              })
+                            });
+                            return fb ? (0, mb.createPortal)(ab, fb) : ab
+                          }
+                          const sV = [{
+                              label: "Icon and text",
+                              parts: [{
+                                icon: "Pixelated Heart"
+                              }, " You gained a life!"]
+                            }, {
+                              label: "Coloured words",
+                              parts: ["Welcome to ", {
+                                str: "Sky Castle",
+                                style: {
+                                  color: "#ffb914",
+                                  fontWeight: "bold"
+                                }
+                              }, ", adventurer!"]
+                            }, {
+                              label: "Achievement",
+                              parts: [{
+                                icon: "fa-solid fa-trophy",
+                                style: {
+                                  color: "gold"
+                                }
+                              }, {
+                                str: " Achievement unlocked: ",
+                                style: {
+                                  opacity: .8
+                                }
+                              }, {
+                                str: "Master Builder",
+                                style: {
+                                  color: "#4f94f1",
+                                  fontStyle: "italic"
+                                }
+                              }]
+                            }, {
+                              label: "Loading bar",
+                              parts: ["Charging ", {
+                                type: "ProgressBar",
+                                progress: .65,
+                                colours: ["#4f94f1", "#9be15d"]
+                              }, " Press ", {
+                                type: "StyledKeyBinding",
+                                action: "jump"
+                              }]
+                            }],
+                            xV = Object.keys(qL);
+
+                          function zV(bb) {
+                            let {
+                              fontAwesomeIcons: Lb
+                            } = bb;
+                            const [Qb, Vb] = (0, Yb.useState)(sV[0].parts), [Sb, rb] = (0, Yb.useState)((() => dL(sV[0].parts))), [fb, mb] = (0, Yb.useState)(null), [Ab, Fb] = (0, Yb.useState)(!1), [wb, Xb] = (0, Yb.useState)(null), [Tb, ib] = (0, Yb.useState)(!1), [ab, lb] = (0, Yb.useState)(null), Nb = (0, Yb.useRef)(null), sb = dL(Qb);
+                            (0, Yb.useLayoutEffect)((() => {
+                              var bb;
+                              if (!ab) return;
+                              const Lb = bb => {
+                                  var Lb;
+                                  return null === (Lb = Nb.current) || void 0 === Lb ? void 0 : Lb.querySelector(`[data-focus-key="${bb}"]`)
+                                },
+                                Qb = Lb(ab.key);
+                              null === (bb = Qb && !Qb.disabled ? Qb : Lb(ab.fallback)) || void 0 === bb || bb.focus(), lb(null)
+                            }), [ab]);
+                            const xb = bb => {
+                                Vb(bb), rb(dL(bb)), mb(null)
+                              },
+                              Pb = bb => {
+                                xb(Qb.filter(((Lb, Qb) => Qb !== bb))), lb({
+                                  key: `edit-${Math.min(bb,Qb.length-2)}`,
+                                  fallback: "add"
+                                })
+                              },
+                              gb = (bb, Lb) => {
+                                const Yb = [...Qb],
+                                  [Vb] = Yb.splice(bb, 1);
+                                Yb.splice(bb + Lb, 0, Vb), xb(Yb);
+                                lb({
+                                  key: `${Lb<0?"up":"down"}-${bb+Lb}`,
+                                  fallback: `edit-${bb+Lb}`
+                                })
+                              };
+                            return (0, Gb.jsxs)("section", {
+                              ref: Nb,
+                              className: "DocsPlayground DocsTextEditor",
+                              "aria-label": "Styled text editor",
+                              children: [(0, Gb.jsx)("header", {
+                                className: "DocsPlaygroundHeader",
+                                children: (0, Gb.jsxs)("div", {
+                                  children: [(0, Gb.jsx)("div", {
+                                    className: "DocsPlaygroundTitle",
+                                    children: "Styled text editor"
+                                  }), (0, Gb.jsx)("div", {
+                                    className: "DocsPlaygroundHint",
+                                    children: "Add parts, click one to style it, and copy the code. The preview draws it as the game does."
+                                  })]
+                                })
+                              }), (0, Gb.jsx)("div", {
+                                className: "DocsPlaygroundPresets",
+                                children: sV.map((bb => (0, Gb.jsx)("button", {
+                                  type: "button",
+                                  className: Hb()("DocsVariantChip", {
+                                    Active: sb === dL(bb.parts)
+                                  }),
+                                  onClick: () => {
+                                    xb(bb.parts)
+                                  },
+                                  children: bb.label
+                                }, bb.label)))
+                              }), (0, Gb.jsx)(wV, {
+                                parts: Qb,
+                                className: "DocsTextEditorPreview"
+                              }), (0, Gb.jsxs)("div", {
+                                className: "DocsTextEditorBody",
+                                children: [(0, Gb.jsxs)("div", {
+                                  className: "DocsTextEditorPanel",
+                                  children: [(0, Gb.jsx)("div", {
+                                    className: "DocsTextEditorPanelTitle",
+                                    children: "Parts"
+                                  }), (0, Gb.jsxs)("ol", {
+                                    className: "DocsTextParts",
+                                    children: [Qb.map(((bb, Lb) => {
+                                      const Yb = uL(bb);
+                                      return (0, Gb.jsxs)("li", {
+                                        className: "DocsTextPart",
+                                        children: [(0, Gb.jsxs)("button", {
+                                          type: "button",
+                                          className: "DocsTextPartMain",
+                                          "data-focus-key": `edit-${Lb}`,
+                                          "aria-label": `Edit part ${Lb+1}, ${CL[Yb]}`,
+                                          onClick: () => {
+                                            Xb(Lb)
+                                          },
+                                          children: [(0, Gb.jsx)("span", {
+                                            className: "DocsTextPartKind",
+                                            children: CL[Yb]
+                                          }), (0, Gb.jsx)(wV, {
+                                            parts: [bb],
+                                            className: "DocsTextPartPreview"
+                                          }), "text" !== Yb && (0, Gb.jsx)("code", {
+                                            className: "DocsTextPartName",
+                                            children: nL(bb)
+                                          })]
+                                        }), (0, Gb.jsxs)("span", {
+                                          className: "DocsTextPartActions",
+                                          children: [(0, Gb.jsx)("button", {
+                                            type: "button",
+                                            className: "DocsTextIconButton",
+                                            "aria-label": `Move part ${Lb+1} up`,
+                                            "data-focus-key": `up-${Lb}`,
+                                            disabled: 0 === Lb,
+                                            onClick: () => {
+                                              gb(Lb, -1)
+                                            },
+                                            children: (0, Gb.jsx)(kb, {
+                                              name: "chevron-up"
+                                            })
+                                          }), (0, Gb.jsx)("button", {
+                                            type: "button",
+                                            className: "DocsTextIconButton",
+                                            "aria-label": `Move part ${Lb+1} down`,
+                                            "data-focus-key": `down-${Lb}`,
+                                            disabled: Lb === Qb.length - 1,
+                                            onClick: () => {
+                                              gb(Lb, 1)
+                                            },
+                                            children: (0, Gb.jsx)(kb, {
+                                              name: "chevron-down"
+                                            })
+                                          }), (0, Gb.jsx)("button", {
+                                            type: "button",
+                                            className: "DocsTextIconButton",
+                                            "aria-label": `Remove part ${Lb+1}`,
+                                            onClick: () => {
+                                              Pb(Lb)
+                                            },
+                                            children: (0, Gb.jsx)(kb, {
+                                              name: "cross"
+                                            })
+                                          })]
+                                        })]
+                                      }, Lb)
+                                    })), 0 === Qb.length && (0, Gb.jsx)("li", {
+                                      className: "DocsTextPartsEmpty",
+                                      children: "No parts yet. Add one below."
+                                    })]
+                                  }), (0, Gb.jsxs)("div", {
+                                    className: "DocsTextAddPart",
+                                    onKeyDown: bb => {
+                                      "Escape" === bb.key && Tb && (bb.stopPropagation(), ib(!1), lb({
+                                        key: "add",
+                                        fallback: "add"
+                                      }))
+                                    },
+                                    children: [(0, Gb.jsxs)("button", {
+                                      type: "button",
+                                      className: "DocsTextAddPartButton",
+                                      "data-focus-key": "add",
+                                      "aria-expanded": Tb,
+                                      "aria-controls": "DocsTextAddPartMenu",
+                                      onClick: () => {
+                                        ib(!Tb)
+                                      },
+                                      children: [(0, Gb.jsx)(kb, {
+                                        name: "plus"
+                                      }), "Add a part", (0, Gb.jsx)(kb, {
+                                        name: Tb ? "chevron-up" : "chevron-down"
+                                      })]
+                                    }), Tb && (0, Gb.jsx)("ul", {
+                                      id: "DocsTextAddPartMenu",
+                                      className: "DocsTextAddPartMenu",
+                                      children: xV.map((bb => (0, Gb.jsx)("li", {
+                                        children: (0, Gb.jsx)("button", {
+                                          type: "button",
+                                          onClick: () => {
+                                            (bb => {
+                                              xb([...Qb, qL[bb]]), ib(!1), Xb(Qb.length)
+                                            })(bb)
+                                          },
+                                          children: CL[bb]
+                                        })
+                                      }, bb)))
+                                    })]
+                                  })]
+                                }), (0, Gb.jsxs)("div", {
+                                  className: "DocsTextEditorPanel",
+                                  children: [(0, Gb.jsxs)("div", {
+                                    className: "DocsTextEditorPanelTitle",
+                                    children: ["Code", (0, Gb.jsxs)("button", {
+                                      type: "button",
+                                      className: "DocsTextEditCodeButton",
+                                      "aria-pressed": Ab,
+                                      onClick: () => {
+                                        Fb(!Ab)
+                                      },
+                                      children: [(0, Gb.jsx)(kb, {
+                                        name: Ab ? "check" : "pencil"
+                                      }), Ab ? "Done" : "Edit"]
+                                    })]
+                                  }), Ab ? (0, Gb.jsxs)(Gb.Fragment, {
+                                    children: [(0, Gb.jsx)("textarea", {
+                                      className: "DocsPlaygroundInput",
+                                      value: Sb,
+                                      spellCheck: !1,
+                                      "aria-label": "Styled text as code",
+                                      onChange: bb => {
+                                        rb(bb.target.value);
+                                        const Lb = YQ(bb.target.value);
+                                        mb(Lb.error), Lb.parts && Vb(Lb.parts)
+                                      }
+                                    }), fb && (0, Gb.jsx)("p", {
+                                      className: "DocsPlaygroundError",
+                                      children: fb
+                                    })]
+                                  }) : (0, Gb.jsx)(zb, {
+                                    lang: "js",
+                                    code: `api.sendMessage(playerId, ${sb})`
+                                  })]
+                                })]
+                              }), null !== wb && wb < Qb.length && (0, Gb.jsx)(NV, {
+                                parts: Qb,
+                                index: wb,
+                                fontAwesomeIcons: Lb,
+                                onChange: bb => {
+                                  ((bb, Lb) => {
+                                    xb(Qb.map(((Qb, Yb) => Yb === bb ? Lb : Qb)))
+                                  })(wb, bb)
+                                },
+                                uZ: () => {
+                                  Pb(wb), Xb(null)
+                                },
+                                onClose: () => {
+                                  Xb(null), lb({
+                                    key: `edit-${wb}`,
+                                    fallback: "add"
+                                  })
+                                }
+                              })]
+                            })
+                          }
+                          var PV = Qb(6878),
+                            gV = Qb(6861),
+                            JV = Qb(6870),
+                            eV = Qb(6885);
+                          const KV = 40,
+                            pV = 800,
+                            MV = 150,
+                            oV = 8e3,
+                            jV = 2e3;
+
+                          function IV(bb, Lb) {
+                            return 12 * Math.log2(Lb / bb)
+                          }
+
+                          function EV(bb, Lb) {
+                            return Math.round(bb * 2 ** (Lb / 12) * 10) / 10
+                          }
+
+                          function OV(bb) {
+                            return `${bb} ms`
+                          }
+
+                          function BV(bb) {
+                            return `${bb} st`
+                          }
+                          const hV = [{
+                            key: "variationSemitones",
+                            label: "Word variation",
+                            max: 6
+                          }, {
+                            key: "declineSemitones",
+                            label: "Fall over a sentence",
+                            max: 12
+                          }, {
+                            key: "questionRiseSemitones",
+                            label: "Question rise",
+                            max: 12
+                          }, {
+                            key: "exclaimLiftSemitones",
+                            label: "Exclamation lift",
+                            max: 12
+                          }];
+
+                          function tV(bb) {
+                            let {
+                              synth: Lb,
+                              onChange: Qb
+                            } = bb;
+                            const Yb = (0, PV.l)(Lb);
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsVoiceControls",
+                              children: [(0, Gb.jsxs)("div", {
+                                className: "DocsVoiceGroup",
+                                children: [(0, Gb.jsx)("div", {
+                                  className: "DocsVoiceGroupTitle",
+                                  children: "Voice"
+                                }), (0, Gb.jsxs)("div", {
+                                  className: "DocsControl",
+                                  children: [(0, Gb.jsx)("div", {
+                                    className: "DocsControlLabel",
+                                    children: (0, Gb.jsx)("span", {
+                                      children: "Tone"
+                                    })
+                                  }), (0, Gb.jsx)("div", {
+                                    className: "DocsVoiceWaveforms",
+                                    children: PV.g.map((bb => (0, Gb.jsx)("button", {
+                                      type: "button",
+                                      className: Hb()("DocsVariantChip", {
+                                        Active: Lb.waveform === bb
+                                      }),
+                                      "aria-pressed": Lb.waveform === bb,
+                                      onClick: () => {
+                                        Qb({
+                                          waveform: bb
+                                        })
+                                      },
+                                      children: bb
+                                    }, bb)))
+                                  })]
+                                }), (0, Gb.jsx)(RY, {
+                                  label: "Pitch",
+                                  min: 0,
+                                  max: IV(KV, pV),
+                                  step: .1,
+                                  value: IV(KV, Lb.pitchHz),
+                                  format: () => `${Lb.pitchHz} Hz`,
+                                  onChange: bb => {
+                                    Qb({
+                                      pitchHz: EV(KV, bb)
+                                    })
+                                  }
+                                }), (0, Gb.jsx)(RY, {
+                                  label: "Time per syllable",
+                                  min: 25,
+                                  max: 200,
+                                  step: 1,
+                                  value: Lb.syllableMs,
+                                  format: OV,
+                                  onChange: bb => {
+                                    Qb({
+                                      syllableMs: bb
+                                    })
+                                  }
+                                }), (0, Gb.jsx)(RY, {
+                                  label: "Volume",
+                                  min: 0,
+                                  max: 2,
+                                  step: .05,
+                                  value: Lb.volume,
+                                  onChange: bb => {
+                                    Qb({
+                                      volume: bb
+                                    })
+                                  }
+                                })]
+                              }), (0, Gb.jsxs)("div", {
+                                className: "DocsVoiceGroup",
+                                children: [(0, Gb.jsx)("div", {
+                                  className: "DocsVoiceGroupTitle",
+                                  children: "Each blip"
+                                }), (0, Gb.jsx)(RY, {
+                                  label: "Length",
+                                  min: 10,
+                                  max: 300,
+                                  step: 1,
+                                  value: Lb.durationMs,
+                                  format: OV,
+                                  onChange: bb => {
+                                    Qb({
+                                      durationMs: bb
+                                    })
+                                  }
+                                }), (0, Gb.jsx)(RY, {
+                                  label: "Fade in",
+                                  min: 0,
+                                  max: Yb.durationMs,
+                                  step: 1,
+                                  value: Yb.attackMs,
+                                  format: OV,
+                                  onChange: bb => {
+                                    Qb({
+                                      attackMs: bb
+                                    })
+                                  }
+                                }), (0, Gb.jsx)(RY, {
+                                  label: "Fade out",
+                                  min: 0,
+                                  max: Yb.durationMs - Yb.attackMs,
+                                  step: 1,
+                                  value: Yb.releaseMs,
+                                  format: OV,
+                                  onChange: bb => {
+                                    Qb({
+                                      releaseMs: bb
+                                    })
+                                  }
+                                }), (0, Gb.jsx)(RY, {
+                                  label: "Glide",
+                                  min: -12,
+                                  max: 12,
+                                  step: .1,
+                                  value: Lb.glideSemitones,
+                                  format: BV,
+                                  onChange: bb => {
+                                    Qb({
+                                      glideSemitones: bb
+                                    })
+                                  }
+                                }), (0, Gb.jsxs)("label", {
+                                  className: "DocsVoiceToggle",
+                                  children: [(0, Gb.jsx)("input", {
+                                    type: "checkbox",
+                                    checked: null !== Lb.lowpassHz,
+                                    onChange: bb => {
+                                      Qb({
+                                        lowpassHz: bb.target.checked ? jV : null
+                                      })
+                                    }
+                                  }), (0, Gb.jsx)("span", {
+                                    children: "Muffle with a filter"
+                                  })]
+                                }), null !== Lb.lowpassHz && (0, Gb.jsx)(RY, {
+                                  label: "Filter",
+                                  min: 0,
+                                  max: IV(MV, oV),
+                                  step: .1,
+                                  value: IV(MV, Lb.lowpassHz),
+                                  format: () => `${Lb.lowpassHz} Hz`,
+                                  onChange: bb => {
+                                    Qb({
+                                      lowpassHz: EV(MV, bb)
+                                    })
+                                  }
+                                })]
+                              }), (0, Gb.jsxs)("div", {
+                                className: "DocsVoiceGroup",
+                                children: [(0, Gb.jsx)("div", {
+                                  className: "DocsVoiceGroupTitle",
+                                  children: "Intonation"
+                                }), hV.map((bb => {
+                                  let {
+                                    key: Yb,
+                                    label: Vb,
+                                    max: Hb
+                                  } = bb;
+                                  return (0, Gb.jsx)(RY, {
+                                    label: Vb,
+                                    min: 0,
+                                    max: Hb,
+                                    step: .1,
+                                    value: Lb.intonation[Yb],
+                                    format: BV,
+                                    onChange: bb => {
+                                      Qb({
+                                        intonation: {
+                                          ...Lb.intonation,
+                                          [Yb]: bb
+                                        }
+                                      })
+                                    }
+                                  }, Yb)
+                                }))]
+                              })]
+                            })
+                          }
+                          const CV = Object.keys(PV.k),
+                            qV = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
+
+                          function uV(bb) {
+                            var Lb;
+                            const Qb = JSON.stringify((0, PV.l)(bb));
+                            return null !== (Lb = CV.find((bb => JSON.stringify((0, PV.l)(PV.k[bb])) === Qb))) && void 0 !== Lb ? Lb : null
+                          }
+
+                          function cV(bb) {
+                            let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+                            if ("object" !== typeof bb || null === bb) return JSON.stringify(bb);
+                            return `{\n${Object.entries(bb).map((bb=>{let[Qb,Yb]=bb;return`${Lb}    ${Qb}: ${cV(Yb,`${Lb}    `)},`})).join("\n")}\n${Lb}}`
+                          }
+
+                          function yV(bb, Lb, Qb) {
+                            const Yb = uV(bb),
+                              Vb = [`    line: ${JSON.stringify(Lb)},`];
+                            return Qb && Vb.push(`    speakerName: ${JSON.stringify(Qb)},`), Vb.push("    voice,"), `const voice = ${Yb?JSON.stringify(Yb):cV((0,PV.l)(bb))}\n\napi.setClientOption(playerId, "dialogue", {\n${Vb.join("\n")}\n})`
+                          }
+                          const WV = 400,
+                            DV = 90;
+                          let UV = null;
+
+                          function ZV(bb, Lb, Qb) {
+                            return UV ??= new AudioContext, UV.resume(), (0, eV.b)(UV, UV.destination, bb, Lb, Qb, (() => {}))
+                          }
+
+                          function nV() {
+                            const [bb, Lb] = (0, Yb.useState)(PV.k.regular), [Qb, Vb] = (0, Yb.useState)(qV[0]), [Sb, rb] = (0, Yb.useState)("Innkeeper"), [fb, mb] = (0, Yb.useState)(0), Ab = AY((bb => bb.volume)), Fb = (0, Yb.useRef)(null), wb = (0, Yb.useRef)(0), Xb = (0, Yb.useRef)(0), Tb = () => {
+                              var bb;
+                              null === (bb = Fb.current) || void 0 === bb || bb.call(Fb), Fb.current = null
+                            };
+                            (0, Yb.useEffect)((() => () => {
+                              var bb;
+                              null === (bb = Fb.current) || void 0 === bb || bb.call(Fb), window.clearTimeout(wb.current)
+                            }), []);
+                            const ib = (0, Yb.useMemo)((() => ({
+                                line: Qb,
+                                speakerName: Sb || void 0,
+                                voice: bb
+                              })), [Qb, Sb, bb]),
+                              ab = (0, Yb.useRef)(ib);
+                            ab.current = ib;
+                            const Nb = uV(bb),
+                              sb = bb => {
+                                window.clearTimeout(wb.current), Tb();
+                                const {
+                                  plan: Lb,
+                                  synth: Qb
+                                } = (0, JV.h)(bb);
+                                Qb && (Fb.current = ZV(Qb, Lb.blips, Ab)), mb((bb => bb + 1))
+                              },
+                              xb = yV(bb, Qb, Sb);
+                            return (0, Gb.jsxs)("section", {
+                              className: "DocsPlayground DocsVoicePlayground",
+                              "aria-label": "Voice playground",
+                              children: [(0, Gb.jsxs)("header", {
+                                className: "DocsPlaygroundHeader",
+                                children: [(0, Gb.jsxs)("div", {
+                                  children: [(0, Gb.jsx)("div", {
+                                    className: "DocsPlaygroundTitle",
+                                    children: "Try it: voices"
+                                  }), (0, Gb.jsx)("div", {
+                                    className: "DocsPlaygroundHint",
+                                    children: "Start from a preset and change it to suit your character. The line replays as you go."
+                                  })]
+                                }), (0, Gb.jsx)(lb, {
+                                  text: xb,
+                                  label: "Copy code"
+                                })]
+                              }), (0, Gb.jsxs)("div", {
+                                className: "DocsPlaygroundPresets",
+                                children: [CV.map((bb => (0, Gb.jsx)("button", {
+                                  type: "button",
+                                  className: Hb()("DocsVariantChip", {
+                                    Active: Nb === bb
+                                  }),
+                                  "aria-pressed": Nb === bb,
+                                  onClick: () => {
+                                    (bb => {
+                                      const Qb = PV.k[bb];
+                                      Lb(Qb), sb({
+                                        ...ib,
+                                        voice: Qb
+                                      })
+                                    })(bb)
+                                  },
+                                  children: bb
+                                }, bb))), !Nb && (0, Gb.jsx)("span", {
+                                  className: "DocsVariantChip Active DocsVoiceCustomChip",
+                                  children: "custom"
+                                })]
+                              }), (0, Gb.jsxs)("div", {
+                                className: "DocsVoiceBody",
+                                children: [(0, Gb.jsxs)("div", {
+                                  className: "DocsVoiceScene",
+                                  children: [(0, Gb.jsx)("div", {
+                                    className: "DocsVoiceStage",
+                                    children: (0, Gb.jsx)(gV.c, {
+                                      display: ib
+                                    }, fb)
+                                  }), (0, Gb.jsxs)("form", {
+                                    className: "DocsVoiceLineRow",
+                                    onSubmit: bb => {
+                                      bb.preventDefault(), sb(ib)
+                                    },
+                                    children: [(0, Gb.jsx)("input", {
+                                      value: Qb,
+                                      "aria-label": "Line",
+                                      placeholder: "Type a line to hear it",
+                                      onChange: bb => {
+                                        Vb(bb.target.value)
+                                      }
+                                    }), (0, Gb.jsxs)("button", {
+                                      type: "submit",
+                                      className: "DocsVoiceSpeakButton",
+                                      children: [(0, Gb.jsx)(kb, {
+                                        name: "play"
+                                      }), (0, Gb.jsx)("span", {
+                                        children: "Speak"
+                                      })]
+                                    })]
+                                  }), (0, Gb.jsx)("div", {
+                                    className: "DocsVoiceSamples",
+                                    children: qV.map((bb => (0, Gb.jsx)("button", {
+                                      type: "button",
+                                      className: Hb()("DocsVariantChip", {
+                                        Active: Qb === bb
+                                      }),
+                                      onClick: () => {
+                                        var Lb;
+                                        Vb(Lb = bb), sb({
+                                          ...ib,
+                                          line: Lb
+                                        })
+                                      },
+                                      children: bb
+                                    }, bb)))
+                                  }), (0, Gb.jsxs)("label", {
+                                    className: "DocsVoiceSpeaker",
+                                    children: [(0, Gb.jsx)("span", {
+                                      children: "Speaker"
+                                    }), (0, Gb.jsx)("input", {
+                                      value: Sb,
+                                      placeholder: "No name",
+                                      onChange: bb => {
+                                        rb(bb.target.value)
+                                      }
+                                    })]
+                                  })]
+                                }), (0, Gb.jsx)(tV, {
+                                  synth: bb,
+                                  onChange: Qb => {
+                                    const Yb = {
+                                      ...bb,
+                                      ...Qb
+                                    };
+                                    Lb(Yb);
+                                    const Vb = {
+                                        ...ib,
+                                        voice: Yb
+                                      },
+                                      Hb = performance.now();
+                                    if (Hb - Xb.current >= DV) {
+                                      Xb.current = Hb, Tb();
+                                      const bb = (0, JV.h)(Vb).plan.blips[0];
+                                      bb && (Fb.current = ZV((0, PV.l)(Yb), [{
+                                        ...bb,
+                                        atMs: 0
+                                      }], Ab))
+                                    }
+                                    window.clearTimeout(wb.current), wb.current = window.setTimeout((() => {
+                                      sb(ab.current)
+                                    }), WV)
+                                  }
+                                })]
+                              }), (0, Gb.jsx)(zb, {
+                                code: xb,
+                                lang: "ts"
+                              })]
+                            })
+                          }
+                          var vV = Qb(6900);
+                          const RV = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
+                            dV = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
+                            bH = [
+                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${dV}`, "g"), vV.p],
+                              [/\bfunction\s+([A-Za-z_$][\w$]*)\s*\(/g],
+                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, vV.p]
+                            ];
+
+                          function LH(bb) {
+                            return `${bb.pageId}#${bb.anchor}`
+                          }
+                          let QH, YH, VH;
+
+                          function HH(bb) {
+                            const Lb = (0, Pb.j)(bb),
+                              Qb = new Set;
+                            for (const [, , Yb] of Lb.matchAll(Pb.c)) {
+                              const bb = Yb.startsWith("#") ? ub(Yb) : null,
+                                Lb = bb ? LH({
+                                  pageId: bb.page.id,
+                                  anchor: bb.anchor
+                                }) : null;
+                              null !== Lb && (QH || (QH = new Set(Ob.flatMap((bb => Kb(bb.layout) ? Cb(bb).sections.map((Lb => LH({
+                                pageId: bb.id,
+                                anchor: Lb.heading.anchor
+                              }))) : [])))), QH).has(Lb) && Qb.add(Lb)
+                            }
+                            for (const [, , Yb] of Lb.matchAll(RV)) {
+                              const bb = wL(Yb);
+                              bb && Qb.add(LH(bb))
+                            }
+                            return Qb
+                          }
+
+                          function SH(bb, Lb) {
+                            const Qb = new Set,
+                              Yb = function(bb) {
+                                return bb.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
+                              }(bb);
+                            for (const [, Vb] of Yb.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) Qb.add(Vb);
+                            for (const [Vb, Hb] of bH)
+                              for (const [, bb] of(0, vV.i)(Yb, Vb, Hb)) Lb.has(bb) && Qb.add(bb);
+                            return Qb
+                          }
+
+                          function rH(bb, Lb, Qb, Yb) {
+                            const Vb = bb.get(Lb);
+                            Vb ? !Yb && Vb.some((bb => bb.pageId === Qb.pageId)) || Vb.push(Qb) : bb.set(Lb, [Qb])
+                          }
+                          const fH = /^[A-Za-z_$][\w$]*$/;
+
+                          function mH(bb) {
+                            return fH.test(bb.name) ? bb.name : "options"
+                          }
+
+                          function AH(bb, Lb) {
+                            const Qb = bb.params.map(mH).join(", ");
+                            return Lb ? `${bb.name} = (${Qb}) => {\n\t\n}` : `api.${bb.name}(${Qb})`
+                          }
+
+                          function FH(bb) {
+                            let {
+                              method: Lb,
+                              isCallback: Qb
+                            } = bb;
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsSignature",
+                              children: [(0, Gb.jsxs)("span", {
+                                className: "DocsSignatureCode",
+                                children: [Qb ? (0, Gb.jsxs)(Gb.Fragment, {
+                                  children: [(0, Gb.jsx)("span", {
+                                    className: "DocsSignatureName",
+                                    children: Lb.name
+                                  }), (0, Gb.jsx)("span", {
+                                    className: "DocsTypePunctuation",
+                                    children: " = ("
+                                  })]
+                                }) : (0, Gb.jsxs)(Gb.Fragment, {
+                                  children: [(0, Gb.jsx)("span", {
+                                    className: "DocsSignatureObject",
+                                    children: "api."
+                                  }), (0, Gb.jsx)("span", {
+                                    className: "DocsSignatureName",
+                                    children: Lb.name
+                                  }), (0, Gb.jsx)("span", {
+                                    className: "DocsTypePunctuation",
+                                    children: "("
+                                  })]
+                                }), Lb.params.map(((bb, Qb) => (0, Gb.jsxs)(Yb.Fragment, {
+                                  children: [Qb > 0 && (0, Gb.jsx)("span", {
+                                    className: "DocsTypePunctuation",
+                                    children: ", "
+                                  }), (0, Gb.jsx)("a", {
+                                    className: "DocsSignatureParam",
+                                    href: `#${Lb.name}-${mH(bb)}`,
+                                    children: bb.name
+                                  })]
+                                }, bb.name))), (0, Gb.jsx)("span", {
+                                  className: "DocsTypePunctuation",
+                                  children: Qb ? ") => " : ")"
+                                }), Qb && !Lb.returns && (0, Gb.jsx)("span", {
+                                  className: "DocsTypeKeyword",
+                                  children: "void"
+                                })]
+                              }), Lb.returns && Lb.returns.type && (0, Gb.jsxs)("span", {
+                                className: "DocsSignatureReturns",
+                                children: [!Qb && (0, Gb.jsx)("span", {
+                                  className: "DocsSignatureArrow",
+                                  children: "\u2192"
+                                }), (0, Gb.jsx)(JL, {
+                                  type: Lb.returns.type
+                                })]
+                              })]
+                            })
+                          }
+
+                          function wH(bb) {
+                            let {
+                              title: Lb,
+                              references: Qb
+                            } = bb;
+                            const Vb = (0, Yb.useContext)(GL);
+                            return (0, Gb.jsxs)("div", {
+                              className: "DocsCardReferences",
+                              children: [(0, Gb.jsx)("span", {
+                                className: "DocsCardReferencesTitle",
+                                children: Lb
+                              }), Qb.map((bb => (0, Gb.jsx)(Sb.c, {
+                                to: yb(Vb, hb(bb.pageId), bb.anchor),
+                                children: bb.label
+                              }, `${bb.pageId}#${bb.anchor}`)))]
+                            })
+                          }
+
+                          function XH(bb) {
+                            var Lb, Qb;
+                            let {
+                              pageId: Yb,
+                              anchor: Vb
+                            } = bb;
+                            const Hb = LH({
+                                pageId: Yb,
+                                anchor: Vb
+                              }),
+                              Sb = null !== (Lb = function() {
+                                if (!VH) {
+                                  VH = new Map;
+                                  const Yb = new Set(Ob.filter((bb => "callbacks" === bb.layout)).flatMap((bb => Cb(bb).sections.map((bb => bb.heading.text)))));
+                                  for (const Vb of Ob)
+                                    if ("article" === Vb.layout || "snippets" === Vb.layout)
+                                      for (const Hb of (0, Pb.x)(Cb(Vb)))
+                                        for (const {
+                                            code: Sb
+                                          }
+                                          of(0, Pb.l)(Hb.blocks))
+                                          for (const rb of SH(Sb, Yb)) {
+                                            const Yb = FL().get(rb);
+                                            if (Yb) {
+                                              var bb, Lb, Qb;
+                                              const Sb = {
+                                                pageId: Vb.id,
+                                                anchor: null !== (bb = null === (Lb = Hb.heading) || void 0 === Lb ? void 0 : Lb.anchor) && void 0 !== bb ? bb : "",
+                                                label: null !== (Qb = Vb.navTitle) && void 0 !== Qb ? Qb : Vb.title
+                                              };
+                                              rH(VH, LH(Yb), Sb, !1)
+                                            }
+                                          }
+                                }
+                                return VH
+                              }().get(Hb)) && void 0 !== Lb ? Lb : [],
+                              rb = null !== (Qb = function() {
+                                if (!YH) {
+                                  YH = new Map;
+                                  const bb = hb("changelog");
+                                  for (const Lb of Cb(bb).sections) {
+                                    const Qb = new Set(Lb.blocks.flatMap((bb => [...HH(bb)])));
+                                    for (const Yb of Qb) {
+                                      const Qb = {
+                                        pageId: bb.id,
+                                        anchor: Lb.heading.anchor,
+                                        label: Lb.heading.text
+                                      };
+                                      rH(YH, Yb, Qb, !0)
+                                    }
+                                  }
+                                }
+                                return YH
+                              }().get(Hb)) && void 0 !== Qb ? Qb : [];
+                            return 0 === Sb.length && 0 === rb.length ? null : (0, Gb.jsxs)("footer", {
+                              className: "DocsCardFooter",
+                              children: [Sb.length > 0 && (0, Gb.jsx)(wH, {
+                                title: "Used in",
+                                references: Sb
+                              }), rb.length > 0 && (0, Gb.jsx)(wH, {
+                                title: "Changelog",
+                                references: rb
+                              })]
+                            })
+                          }
+
+                          function GH(bb) {
+                            let {
+                              method: Lb,
+                              pageId: Qb,
+                              anchor: Yb,
+                              isCallback: Vb
+                            } = bb;
+                            const Hb = Vb ? void 0 : rL().get(Lb.name),
+                              Sb = Lb.description.length > 0 || null === Hb || void 0 === Hb || !Hb.description ? Lb.description : (0, Pb.C)(Hb.description);
+                            return (0, Gb.jsxs)("article", {
+                              className: "DocsCard DocsMethodCard",
+                              children: [(0, Gb.jsxs)("header", {
+                                className: "DocsCardHeader",
+                                children: [(0, Gb.jsx)(mQ, {
+                                  level: 2,
+                                  text: Lb.name,
+                                  anchor: Yb,
+                                  className: "DocsCardTitle"
+                                }), (0, Gb.jsx)(lb, {
+                                  text: AH(Lb, Vb),
+                                  label: Vb ? "Copy handler" : "Copy call",
+                                  className: "DocsCardCopy"
+                                })]
+                              }), (0, Gb.jsx)(FH, {
+                                method: Lb,
+                                isCallback: Vb
+                              }), Hb && null !== Hb.deprecation && (0, Gb.jsxs)("aside", {
+                                className: "DocsCallout warning DocsDeprecation",
+                                children: [(0, Gb.jsx)("strong", {
+                                  children: "Deprecated"
+                                }), Hb.deprecation && (0, Gb.jsxs)(Gb.Fragment, {
+                                  children: [": ", (0, Gb.jsx)(zL, {
+                                    text: (rb = Hb.deprecation, (0, vV.y)(rb, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, vV.m)("`\\w"), (bb => {
+                                      let [Lb] = bb;
+                                      return FL().has(Lb) ? `\`${Lb}\`` : Lb
+                                    })))
+                                  })]
+                                })]
+                              }), Sb.length > 0 && (0, Gb.jsx)("div", {
+                                className: "DocsProse DocsCardBody",
+                                children: (0, Gb.jsx)(XQ, {
+                                  blocks: Sb
+                                })
+                              }), Lb.params.length > 0 && (0, Gb.jsxs)("section", {
+                                className: "DocsCardPart",
+                                children: [(0, Gb.jsx)("h3", {
+                                  className: "DocsCardPartTitle",
+                                  children: "Parameters"
+                                }), (0, Gb.jsx)("dl", {
+                                  className: "DocsParamList",
+                                  children: Lb.params.map((bb => (0, Gb.jsxs)("div", {
+                                    id: `${Lb.name}-${mH(bb)}`,
+                                    className: "DocsParam",
+                                    children: [(0, Gb.jsxs)("dt", {
+                                      children: [(0, Gb.jsx)("code", {
+                                        className: "DocsParamName",
+                                        children: bb.name
+                                      }), (0, Gb.jsx)(JL, {
+                                        type: bb.type
+                                      })]
+                                    }), bb.description && (0, Gb.jsx)("dd", {
+                                      children: (0, Gb.jsx)(zL, {
+                                        text: bb.description
+                                      })
+                                    })]
+                                  }, bb.name)))
+                                })]
+                              }), Lb.returns && (Lb.returns.type || Lb.returns.description.length > 0) && (0, Gb.jsxs)("section", {
+                                className: "DocsCardPart",
+                                children: [(0, Gb.jsx)("h3", {
+                                  className: "DocsCardPartTitle",
+                                  children: "Returns"
+                                }), (0, Gb.jsxs)("div", {
+                                  className: "DocsReturns",
+                                  children: [Lb.returns.type && (0, Gb.jsx)(JL, {
+                                    type: Lb.returns.type
+                                  }), Lb.returns.description.length > 0 && (0, Gb.jsx)("div", {
+                                    className: "DocsProse",
+                                    children: (0, Gb.jsx)(XQ, {
+                                      blocks: Lb.returns.description
+                                    })
+                                  })]
+                                })]
+                              }), (0, Gb.jsx)(XH, {
+                                pageId: Qb,
+                                anchor: Yb
+                              })]
+                            });
+                            var rb
+                          }
+
+                          function TH(bb) {
+                            var Lb;
+                            return null !== bb.defaultValue && "undefined" !== bb.defaultValue ? bb.defaultValue : null !== (Lb = bb.example) && void 0 !== Lb ? Lb : "value"
+                          }
+
+                          function kH(bb) {
+                            let {
+                              setting: Lb,
+                              pageId: Qb,
+                              anchor: Yb,
+                              setterSnippet: Vb
+                            } = bb;
+                            const Hb = null === Lb.defaultValue ? null : aL(Lb.defaultValue);
+                            return (0, Gb.jsxs)("article", {
+                              className: "DocsCard DocsSettingCard",
+                              children: [(0, Gb.jsxs)("header", {
+                                className: "DocsCardHeader",
+                                children: [(0, Gb.jsx)(mQ, {
+                                  level: 2,
+                                  text: Lb.name,
+                                  anchor: Yb,
+                                  className: "DocsCardTitle"
+                                }), (0, Gb.jsx)(lb, {
+                                  text: Vb(Lb.name, TH(Lb)),
+                                  label: "Copy setter",
+                                  className: "DocsCardCopy"
+                                })]
+                              }), (0, Gb.jsxs)("dl", {
+                                className: "DocsSettingFacts",
+                                children: [(0, Gb.jsxs)("div", {
+                                  children: [(0, Gb.jsx)("dt", {
+                                    children: "Type"
+                                  }), (0, Gb.jsx)("dd", {
+                                    children: (0, Gb.jsx)(JL, {
+                                      type: Lb.type
+                                    })
+                                  })]
+                                }), null !== Lb.defaultValue && (0, Gb.jsxs)("div", {
+                                  children: [(0, Gb.jsx)("dt", {
+                                    children: "Default"
+                                  }), (0, Gb.jsx)("dd", {
+                                    children: (0, Gb.jsxs)("code", {
+                                      className: "DocsInlineCode DocsDefaultValue",
+                                      children: [Hb && (0, Gb.jsx)(lL, {
+                                        colour: Hb
+                                      }), Lb.defaultValue]
+                                    })
+                                  })]
+                                }), null !== Lb.example && (0, Gb.jsxs)("div", {
+                                  children: [(0, Gb.jsx)("dt", {
+                                    children: "Example"
+                                  }), (0, Gb.jsx)("dd", {
+                                    children: (0, Gb.jsx)("code", {
+                                      className: "DocsInlineCode",
+                                      children: Lb.example
+                                    })
+                                  })]
+                                })]
+                              }), Lb.description.length > 0 && (0, Gb.jsx)("div", {
+                                className: "DocsProse DocsCardBody",
+                                children: (0, Gb.jsx)(XQ, {
+                                  blocks: Lb.description
+                                })
+                              }), (0, Gb.jsx)(XH, {
+                                pageId: Qb,
+                                anchor: Yb
+                              })]
+                            })
+                          }
+
+                          function iH(bb) {
+                            let {
+                              section: Lb
+                            } = bb;
+                            return (0, Gb.jsxs)("article", {
+                              className: "DocsCard DocsSnippetCard",
+                              children: [(0, Gb.jsx)(mQ, {
+                                level: 2,
+                                text: Lb.heading.text,
+                                anchor: Lb.heading.anchor,
+                                className: "DocsCardTitle"
+                              }), (0, Gb.jsx)("div", {
+                                className: "DocsProse",
+                                children: (0, Gb.jsx)(XQ, {
+                                  blocks: Lb.blocks
+                                })
+                              })]
+                            })
+                          }
+
+                          function aH(bb) {
+                            let {
+                              section: Lb
+                            } = bb;
+                            return (0, Gb.jsxs)("section", {
+                              className: "DocsProse DocsArticleSection",
+                              children: [(0, Gb.jsx)(mQ, {
+                                level: Lb.heading.level,
+                                text: Lb.heading.text,
+                                anchor: Lb.heading.anchor
+                              }), (0, Gb.jsx)(XQ, {
+                                blocks: Lb.blocks
+                              })]
+                            })
+                          }
+                          const lH = {
+                            methods: "methods",
+                            callbacks: "callbacks",
+                            settings: "settings",
+                            changelog: "updates",
+                            snippets: "snippets",
+                            article: "sections"
+                          };
+
+                          function NH(bb) {
+                            let {
+                              page: Lb,
+                              section: Qb
+                            } = bb;
+                            if ("methods" === Lb.layout || "callbacks" === Lb.layout) return (0, Gb.jsx)(GH, {
+                              method: zQ(Qb),
+                              pageId: Lb.id,
+                              anchor: Qb.heading.anchor,
+                              isCallback: "callbacks" === Lb.layout
+                            });
+                            if ("settings" === Lb.layout) {
+                              const bb = function(bb) {
+                                const Lb = {
+                                  name: bb.heading.text,
+                                  type: "",
+                                  defaultValue: null,
+                                  example: null,
+                                  description: []
+                                };
+                                for (const Yb of bb.blocks) {
+                                  var Qb;
+                                  if (xQ(Yb)) continue;
+                                  const bb = "paragraph" === Yb.kind ? Yb.text.match(PQ) : null;
+                                  if (!bb) {
+                                    Lb.description.push(Yb);
+                                    continue
+                                  }
+                                  const Vb = null !== (Qb = sQ(bb[2])) && void 0 !== Qb ? Qb : bb[2];
+                                  "Type" === bb[1] ? Lb.type = Vb : "Default" === bb[1] ? Lb.defaultValue = Vb : "" !== Vb && (Lb.example = Vb)
+                                }
+                                return Lb.type ? Lb : null
+                              }(Qb);
+                              if (bb) return (0, Gb.jsx)(kH, {
+                                setting: bb,
+                                pageId: Lb.id,
+                                anchor: Qb.heading.anchor,
+                                setterSnippet: Lb.setterSnippet
+                              })
+                            }
+                            return "snippets" === Lb.layout ? (0, Gb.jsx)(iH, {
+                              section: Qb
+                            }) : "changelog" === Lb.layout ? (0, Gb.jsxs)("section", {
+                              className: "DocsChangelogEntry",
+                              children: [(0, Gb.jsx)("div", {
+                                className: "DocsChangelogDate",
+                                children: (0, Gb.jsx)(mQ, {
+                                  level: 2,
+                                  text: Qb.heading.text,
+                                  anchor: Qb.heading.anchor
+                                })
+                              }), (0, Gb.jsx)("div", {
+                                className: "DocsProse DocsChangelogBody",
+                                children: (0, Gb.jsx)(XQ, {
+                                  blocks: gQ(Qb.blocks)
+                                })
+                              })]
+                            }) : Lb.gallery ? (0, Gb.jsxs)("section", {
+                              className: "DocsProse DocsArticleSection",
+                              children: [(0, Gb.jsx)(mQ, {
+                                level: Qb.heading.level,
+                                text: Qb.heading.text,
+                                anchor: Qb.heading.anchor
+                              }), (0, Gb.jsx)(JY, {
+                                kind: Lb.gallery,
+                                content: Cb(Lb),
+                                blocks: Qb.blocks
+                              })]
+                            }) : (0, Gb.jsx)(aH, {
+                              section: Qb
+                            })
+                          }
+
+                          function sH(bb) {
+                            let {
+                              page: Lb,
+                              onTocChange: Qb
+                            } = bb;
+                            const Vb = Cb(Lb),
+                              [Hb, Sb] = (0, Yb.useState)(""),
+                              rb = "article" !== Lb.layout,
+                              fb = kQ(Lb.gallery) ? Lb.gallery : null,
+                              mb = null !== fb,
+                              Ab = Hb.trim().toLowerCase(),
+                              Fb = (0, Yb.useRef)(null),
+                              wb = (0, Yb.useCallback)((bb => {
+                                var Lb;
+                                null === (Lb = Fb.current) || void 0 === Lb || Lb.preview(bb)
+                              }), []),
+                              Xb = (0, Yb.useMemo)((() => {
+                                if (!Lb.hasParticlePlayground) return [];
+                                const bb = pQ(Vb.intro).find((bb => "names" === bb.kind && !bb.names.some((bb => null !== tQ(bb.name)))));
+                                return "names" === (null === bb || void 0 === bb ? void 0 : bb.kind) ? bb.names.map((bb => bb.name)) : []
+                              }), [Lb, Vb]),
+                              Tb = (0, Yb.useMemo)((() => {
+                                if (!Lb.hasTextPlayground) return [];
+                                const bb = Vb.sections.flatMap((bb => bb.blocks.flatMap((bb => {
+                                  var Lb;
+                                  return (null !== (Lb = KQ(bb)) && void 0 !== Lb ? Lb : []).flatMap((bb => tL(bb.name) ? [bb.name] : []))
+                                }))));
+                                return [...new Set(bb)]
+                              }), [Lb, Vb]),
+                              kb = (0, Yb.useMemo)((() => Ab ? Vb.sections.filter((bb => function(bb, Lb) {
+                                return !!bb.heading.text.toLowerCase().includes(Lb) || bb.blocks.some((bb => (0, Pb.j)(bb).toLowerCase().includes(Lb)))
+                              }(bb, Ab))) : Vb.sections), [Vb, Ab]),
+                              ib = (0, Yb.useMemo)((() => function(bb, Lb) {
+                                return "article" !== bb.layout ? Lb.map((bb => ({
+                                  anchor: bb.heading.anchor,
+                                  text: bb.heading.text,
+                                  level: 2
+                                }))) : Lb.flatMap((bb => {
+                                  const Lb = bb.blocks.flatMap((bb => "heading" === bb.kind && 3 === bb.level ? [{
+                                    anchor: bb.anchor,
+                                    text: bb.text,
+                                    level: 3
+                                  }] : []));
+                                  return [{
+                                    anchor: bb.heading.anchor,
+                                    text: bb.heading.text,
+                                    level: 2
+                                  }, ...Lb]
+                                }))
+                              }(Lb, kb)), [Lb, kb]);
+                            return (0, Yb.useEffect)((() => {
+                              Qb(ib)
+                            }), [ib, Qb]), (0, Gb.jsxs)("article", {
+                              className: "DocsPage",
+                              children: [(0, Gb.jsxs)("header", {
+                                className: "DocsPageHeader",
+                                children: [(0, Gb.jsx)("h1", {
+                                  className: "DocsPageTitle",
+                                  children: Vb.title || Lb.title
+                                }), (0, Gb.jsx)("p", {
+                                  className: "DocsPageSummary",
+                                  children: Lb.summary
+                                }), (0, Gb.jsx)(ZY, {
+                                  page: Lb
+                                }), rb && (0, Gb.jsx)("div", {
+                                  className: "DocsPageStats",
+                                  children: (0, Gb.jsxs)("span", {
+                                    children: [(0, Gb.jsx)("strong", {
+                                      children: Vb.sections.length
+                                    }), " ", lH[Lb.layout]]
+                                  })
+                                })]
+                              }), "" === Lb.slug && (0, Gb.jsx)(KY, {}), fb && (0, Gb.jsx)(jY, {
+                                kind: fb
+                              }, fb), Lb.hasParticlePlayground && (0, Gb.jsx)(rV, {
+                                ref: Fb,
+                                textures: Xb
+                              }), !mb && Vb.intro.length > 0 && (0, Gb.jsx)("div", {
+                                className: "DocsProse DocsPageIntro",
+                                children: Lb.gallery ? (0, Gb.jsx)(iY.Provider, {
+                                  value: Lb.hasParticlePlayground ? wb : null,
+                                  children: (0, Gb.jsx)(JY, {
+                                    kind: Lb.gallery,
+                                    content: Vb,
+                                    blocks: Vb.intro
+                                  })
+                                }) : (0, Gb.jsx)(XQ, {
+                                  blocks: gQ(Vb.intro)
+                                })
+                              }), Lb.hasTextPlayground && (0, Gb.jsx)(zV, {
+                                fontAwesomeIcons: Tb
+                              }), Lb.hasVoicePlayground && (0, Gb.jsx)(nV, {}), Lb.childPageIds && (0, Gb.jsx)(KY, {
+                                cards: Lb.childPageIds.map((bb => ({
+                                  pageId: bb
+                                }))),
+                                label: Lb.title
+                              }), rb && (0, Gb.jsx)(lQ, {
+                                className: "DocsFilterBar",
+                                value: Hb,
+                                placeholder: `Filter ${Vb.sections.length} ${lH[Lb.layout]}\u2026`,
+                                label: `Filter ${lH[Lb.layout]}`,
+                                onChange: Sb,
+                                count: Ab ? {
+                                  visible: kb.length,
+                                  total: Vb.sections.length
+                                } : null
+                              }), !mb && (0, Gb.jsxs)("div", {
+                                className: `DocsSections Layout-${Lb.layout}`,
+                                children: [kb.map((bb => (0, Gb.jsx)(NH, {
+                                  page: Lb,
+                                  section: bb
+                                }, bb.heading.anchor))), 0 === kb.length && (0, Gb.jsxs)("p", {
+                                  className: "DocsEmpty",
+                                  children: ["No ", lH[Lb.layout], " match \u201c", Hb, "\u201d."]
+                                })]
+                              })]
+                            })
+                          }
+                          const xH = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
+
+                          function zH(bb) {
+                            let {
+                              entry: Lb,
+                              isActive: Qb,
+                              onNavigate: Yb,
+                              label: Vb,
+                              children: Sb
+                            } = bb;
+                            return (0, Gb.jsx)("a", {
+                              href: `#${Lb.anchor}`,
+                              "aria-label": Vb,
+                              className: Hb()(`Level${Lb.level}`, {
+                                Active: Qb
+                              }),
+                              "aria-current": Qb ? "location" : void 0,
+                              onClick: bb => {
+                                bb.preventDefault(), Yb(Lb.anchor)
+                              },
+                              children: Sb
+                            })
+                          }
+
+                          function PH(bb) {
+                            let {
+                              toc: Lb,
+                              activeAnchor: Qb,
+                              onNavigate: Vb
+                            } = bb;
+                            const Sb = Math.max(0, Lb.findIndex((bb => bb.anchor === Qb))),
+                              rb = (0, Yb.useRef)(null),
+                              fb = (0, Yb.useRef)(!1);
+                            (0, Yb.useEffect)((() => {
+                              var bb, Qb;
+                              const Yb = null === (bb = rb.current) || void 0 === bb ? void 0 : bb.closest(".DocsToc"),
+                                Vb = null === (Qb = rb.current) || void 0 === Qb ? void 0 : Qb.querySelector(".DocsTimelineNotch.Active");
+                              if (!Yb || !Vb) return;
+                              let Hb = 0;
+                              if (Sb === Lb.length - 1) Hb = Yb.scrollHeight;
+                              else if (Sb > 0) {
+                                const bb = Yb.getBoundingClientRect(),
+                                  Lb = Vb.getBoundingClientRect();
+                                Hb = Yb.scrollTop + Lb.top + Lb.height / 2 - (bb.top + Yb.clientHeight / 2)
+                              }
+                              Yb.scrollTo({
+                                top: Hb,
+                                behavior: fb.current ? "smooth" : "auto"
+                              }), fb.current = !0
+                            }), [Sb, Lb.length]);
+                            const mb = [];
+                            return Lb.forEach(((bb, Lb) => {
+                              var Qb, Yb, Vb;
+                              const Hb = function(bb) {
+                                  const Lb = bb.trim().match(xH);
+                                  return Lb ? {
+                                    day: Lb[1],
+                                    month: `${Lb[2]} ${Lb[3]}`
+                                  } : null
+                                }(bb.text),
+                                Sb = null !== (Qb = null === Hb || void 0 === Hb ? void 0 : Hb.month) && void 0 !== Qb ? Qb : null;
+                              null !== Sb && (null === (Yb = mb.at(-1)) || void 0 === Yb ? void 0 : Yb.month) === Sb || mb.push({
+                                month: Sb,
+                                entries: []
+                              }), mb.at(-1).entries.push({
+                                entry: bb,
+                                day: null !== (Vb = null === Hb || void 0 === Hb ? void 0 : Hb.day) && void 0 !== Vb ? Vb : null,
+                                index: Lb
+                              })
+                            })), (0, Gb.jsx)("ol", {
+                              ref: rb,
+                              className: "DocsTimeline",
+                              children: mb.map((bb => {
+                                let {
+                                  month: Lb,
+                                  entries: Qb
+                                } = bb;
+                                return (0, Gb.jsxs)("li", {
+                                  className: "DocsTimelineMonth",
+                                  children: [Lb && (0, Gb.jsx)("span", {
+                                    className: "DocsTimelineMonthName",
+                                    children: Lb
+                                  }), (0, Gb.jsx)("ol", {
+                                    children: Qb.map((bb => {
+                                      let {
+                                        entry: Lb,
+                                        day: Qb,
+                                        index: Yb
+                                      } = bb;
+                                      return (0, Gb.jsx)("li", {
+                                        className: Hb()("DocsTimelineNotch", {
+                                          Passed: Yb < Sb,
+                                          Active: Yb === Sb
+                                        }),
+                                        children: (0, Gb.jsx)(zH, {
+                                          entry: Lb,
+                                          isActive: Yb === Sb,
+                                          onNavigate: Vb,
+                                          label: Lb.text,
+                                          children: (0, Gb.jsx)("span", {
+                                            className: "DocsTimelineDay",
+                                            children: null !== Qb && void 0 !== Qb ? Qb : Lb.text
+                                          })
+                                        })
+                                      }, Lb.anchor)
+                                    }))
+                                  })]
+                                }, Qb[0].entry.anchor)
+                              }))
+                            })
+                          }
+
+                          function gH(bb) {
+                            let {
+                              isChangelog: Lb,
+                              toc: Qb,
+                              activeAnchor: Yb,
+                              onNavigate: Vb
+                            } = bb;
+                            return 0 === Qb.length ? null : (0, Gb.jsxs)(Gb.Fragment, {
+                              children: [(0, Gb.jsx)("div", {
+                                className: "DocsTocTitle",
+                                children: Lb ? "Updates" : "On this page"
+                              }), Lb ? (0, Gb.jsx)(PH, {
+                                toc: Qb,
+                                activeAnchor: Yb,
+                                onNavigate: Vb
+                              }) : (0, Gb.jsx)("ul", {
+                                children: Qb.map((bb => (0, Gb.jsx)("li", {
+                                  children: (0, Gb.jsx)(zH, {
+                                    entry: bb,
+                                    isActive: bb.anchor === Yb,
+                                    onNavigate: Vb,
+                                    children: bb.text.replace(/`/g, "")
+                                  })
+                                }, bb.anchor)))
+                              })]
+                            })
+                          }
+                          const JH = {
+                              methods: "Method",
+                              callbacks: "Callback",
+                              settings: "Setting",
+                              changelog: "Update",
+                              snippets: "Snippet",
+                              article: "Section"
+                            },
+                            eH = {
+                              icons: "Icon",
+                              particles: "Particle",
+                              sounds: "Sound",
+                              skins: "Skin",
+                              blocks: "Block",
+                              items: "Item"
+                            },
+                            KH = 20,
+                            pH = 10,
+                            MH = 40,
+                            oH = 120;
+                          let jH;
+
+                          function IH(bb) {
+                            const Lb = bb.gallery;
+                            if (!Lb) return [];
+                            if (kQ(Lb)) return function(bb) {
+                              return aQ(bb).entries.map((bb => bb.name))
+                            }(Lb).map((Qb => ({
+                              page: bb,
+                              anchor: oQ(Lb, Qb),
+                              title: Qb,
+                              kind: eH[Lb],
+                              text: "",
+                              listedUnder: bb.title
+                            })));
+                            const Qb = Cb(bb);
+                            return (0, Pb.x)(Qb).flatMap((Yb => {
+                              const Vb = Yb.heading ? `${bb.title} \u203a ${Yb.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : bb.title;
+                              return IQ(Lb, Qb, Yb.blocks).flatMap((Qb => "names" !== Qb.kind ? [] : Qb.names.map((Yb => {
+                                const Hb = Qb.isSongs ? "Song" : eH[Lb];
+                                return {
+                                  page: bb,
+                                  anchor: Yb.anchor,
+                                  title: Yb.name,
+                                  kind: Hb,
+                                  text: "",
+                                  listedUnder: Vb
+                                }
+                              }))))
+                            }))
+                          }
+
+                          function EH(bb, Lb, Qb) {
+                            const Yb = bb.title.toLowerCase();
+                            let Vb = 0;
+                            if (Yb === Lb) Vb = 100;
+                            else if (Yb.startsWith(Lb)) Vb = 80;
+                            else if (Yb.includes(Lb)) Vb = 60;
+                            else if (Qb.every((bb => Yb.includes(bb)))) Vb = 45;
+                            else {
+                              if (!bb.text.toLowerCase().includes(Lb)) return 0;
+                              Vb = 20
+                            }
+                            return Vb - Math.min(Yb.length / 10, 9) + ("Page" === bb.kind ? 8 : "Method" === bb.kind ? 3 : 0) - (bb.listedUnder ? KH : 0)
+                          }
+
+                          function OH(bb, Lb) {
+                            const Qb = bb.toLowerCase().indexOf(Lb),
+                              Yb = Math.max(0, Qb - oH / 3);
+                            return `${Yb>0?"\u2026":""}${bb.slice(Yb,Yb+oH)}${Yb+oH<bb.length?"\u2026":""}`
+                          }
+
+                          function BH(bb) {
+                            let {
+                              text: Lb,
+                              query: Qb
+                            } = bb;
+                            const Yb = Qb ? Lb.toLowerCase().indexOf(Qb) : -1;
+                            return -1 === Yb ? (0, Gb.jsx)(Gb.Fragment, {
+                              children: Lb
+                            }) : (0, Gb.jsxs)(Gb.Fragment, {
+                              children: [Lb.slice(0, Yb), (0, Gb.jsx)("mark", {
+                                children: Lb.slice(Yb, Yb + Qb.length)
+                              }), Lb.slice(Yb + Qb.length)]
+                            })
+                          }
+
+                          function hH(bb) {
+                            let {
+                              basePath: Lb,
+                              onClose: Qb
+                            } = bb;
+                            const Vb = (0, rb.y)(),
+                              [Sb, fb] = (0, Yb.useState)(""),
+                              [mb, Ab] = (0, Yb.useState)(0),
+                              Fb = (0, Yb.useRef)(null),
+                              wb = (0, Yb.useRef)(null),
+                              Xb = Sb.trim().toLowerCase(),
+                              Tb = (0, Yb.useMemo)((() => {
+                                const bb = (jH || (jH = Ob.flatMap((bb => {
+                                  const Lb = Cb(bb);
+                                  return [{
+                                    page: bb,
+                                    anchor: "",
+                                    title: bb.title,
+                                    kind: "Page",
+                                    text: bb.summary
+                                  }, ...Lb.sections.flatMap((Lb => {
+                                    const Qb = Lb.blocks.filter((bb => "paragraph" === bb.kind)).map(Pb.j).join(" ").replace(/[`*]/g, ""),
+                                      Yb = {
+                                        page: bb,
+                                        anchor: Lb.heading.anchor,
+                                        title: Lb.heading.text.replace(/`/g, ""),
+                                        kind: JH[bb.layout],
+                                        text: Qb
+                                      },
+                                      Vb = Lb.blocks.flatMap((Lb => "article" === bb.layout && "heading" === Lb.kind && 3 === Lb.level ? [{
+                                        page: bb,
+                                        anchor: Lb.anchor,
+                                        title: Lb.text.replace(/`/g, ""),
+                                        kind: "Section",
+                                        text: Yb.title
+                                      }] : []));
+                                    return [Yb, ...Vb]
+                                  })), ...IH(bb)]
+                                }))), jH);
+                                if (!Xb) return bb.filter((bb => "Page" === bb.kind));
+                                const Lb = Xb.split(/\s+/);
+                                let Qb = 0;
+                                return bb.map((bb => ({
+                                  entry: bb,
+                                  score: EH(bb, Xb, Lb)
+                                }))).filter((bb => bb.score > 0)).sort(((bb, Lb) => Lb.score - bb.score)).filter((bb => !bb.entry.listedUnder || (Qb++, Qb <= pH))).slice(0, MH).map((bb => bb.entry))
+                              }), [Xb]);
+                            (0, Yb.useEffect)((() => {
+                              Ab(0)
+                            }), [Xb]), (0, Yb.useEffect)((() => {
+                              const bb = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                              return () => {
+                                null === bb || void 0 === bb || bb.focus()
+                              }
+                            }), []), (0, Yb.useEffect)((() => {
+                              var bb, Lb;
+                              null === (bb = Fb.current) || void 0 === bb || null === (Lb = bb.querySelector(".Active")) || void 0 === Lb || Lb.scrollIntoView({
+                                block: "nearest"
+                              })
+                            }), [mb]);
+                            const ib = bb => {
+                              Vb(yb(Lb, bb.page, bb.anchor)), Qb()
+                            };
+                            return (0, Gb.jsx)("div", {
+                              className: "DocsSearchOverlay",
+                              onMouseDown: bb => {
+                                bb.target === bb.currentTarget && Qb()
+                              },
+                              children: (0, Gb.jsxs)("div", {
+                                className: "DocsSearchDialog",
+                                role: "dialog",
+                                "aria-modal": "true",
+                                "aria-label": "Search the docs",
+                                onMouseDown: bb => {
+                                  bb.target !== wb.current && bb.preventDefault()
+                                },
+                                onKeyDown: bb => {
+                                  if ("Escape" === bb.key) Qb();
+                                  else if ("Tab" === bb.key) {
+                                    var Lb;
+                                    bb.preventDefault(), null === (Lb = wb.current) || void 0 === Lb || Lb.focus()
+                                  }
+                                },
+                                children: [(0, Gb.jsxs)("div", {
+                                  className: "DocsSearchInputRow",
+                                  children: [(0, Gb.jsx)(kb, {
+                                    name: "magnifying-glass"
+                                  }), (0, Gb.jsx)("input", {
+                                    ref: wb,
+                                    autoFocus: !0,
+                                    value: Sb,
+                                    placeholder: "Search methods, callbacks, settings and guides\u2026",
+                                    "aria-label": "Search the docs",
+                                    "aria-controls": "DocsSearchResults",
+                                    "aria-activedescendant": Tb.length > 0 ? `DocsSearchResult-${mb}` : void 0,
+                                    onChange: bb => {
+                                      fb(bb.target.value)
+                                    },
+                                    onKeyDown: bb => {
+                                      if ("ArrowDown" === bb.key || "ArrowUp" === bb.key) {
+                                        bb.preventDefault();
+                                        const Lb = "ArrowDown" === bb.key ? 1 : -1;
+                                        Ab((mb + Lb + Tb.length) % Math.max(Tb.length, 1))
+                                      } else "Enter" === bb.key && Tb[mb] && ib(Tb[mb])
+                                    }
+                                  }), (0, Gb.jsx)("kbd", {
+                                    children: "Esc"
+                                  })]
+                                }), (0, Gb.jsxs)("ul", {
+                                  id: "DocsSearchResults",
+                                  ref: Fb,
+                                  className: "DocsSearchResults",
+                                  role: "listbox",
+                                  children: [!Xb && (0, Gb.jsx)("li", {
+                                    className: "DocsSearchHint",
+                                    children: "Jump to a page"
+                                  }), Tb.map(((bb, Lb) => {
+                                    var Qb;
+                                    return (0, Gb.jsxs)("li", {
+                                      id: `DocsSearchResult-${Lb}`,
+                                      role: "option",
+                                      "aria-selected": Lb === mb,
+                                      className: Hb()("DocsSearchResult", {
+                                        Active: Lb === mb
+                                      }),
+                                      onMouseMove: () => {
+                                        Ab(Lb)
+                                      },
+                                      onClick: () => {
+                                        ib(bb)
+                                      },
+                                      children: [(0, Gb.jsx)(kb, {
+                                        name: bb.page.icon
+                                      }), (0, Gb.jsxs)("div", {
+                                        className: "DocsSearchResultText",
+                                        children: [(0, Gb.jsx)("div", {
+                                          className: "DocsSearchResultTitle",
+                                          children: (0, Gb.jsx)(BH, {
+                                            text: bb.title,
+                                            query: Xb
+                                          })
+                                        }), bb.text && (0, Gb.jsx)("div", {
+                                          className: "DocsSearchResultSnippet",
+                                          children: (0, Gb.jsx)(BH, {
+                                            text: OH(bb.text, Xb),
+                                            query: Xb
+                                          })
+                                        })]
+                                      }), (0, Gb.jsx)("span", {
+                                        className: "DocsSearchResultMeta",
+                                        children: "Page" === bb.kind ? "Page" : null !== (Qb = bb.listedUnder) && void 0 !== Qb ? Qb : `${bb.kind} \xb7 ${bb.page.title}`
+                                      })]
+                                    }, `${bb.page.id}#${bb.anchor}`)
+                                  })), Xb && 0 === Tb.length && (0, Gb.jsxs)("li", {
+                                    className: "DocsSearchHint",
+                                    children: ["Nothing matches \u201c", Sb, "\u201d."]
+                                  })]
+                                })]
+                              })
+                            })
+                          }
+
+                          function tH(bb, Lb) {
+                            if (Lb < 10) return `${bb.toFixed(1)}s`;
+                            const Qb = Math.floor(bb);
+                            return `${Math.floor(Qb/60)}:${String(Qb%60).padStart(2,"0")}`
+                          }
+
+                          function CH() {
+                            const bb = AY((bb => bb.track)),
+                              Lb = AY((bb => bb.volume)),
+                              [Qb, Vb] = (0, Yb.useState)(0),
+                              Sb = (0, Yb.useRef)(LY);
+                            if ((0, Yb.useEffect)((() => {
+                                if (!bb) return;
+                                if (Vb(GY()), "playing" !== bb.status) return;
+                                let Lb = 0;
+                                const Qb = () => {
+                                  Vb(GY()), Lb = requestAnimationFrame(Qb)
+                                };
+                                return Lb = requestAnimationFrame(Qb), () => {
+                                  cancelAnimationFrame(Lb)
+                                }
+                              }), [bb]), !bb) return null;
+                            const rb = "paused" !== bb.status,
+                              fb = Math.min(Qb, bb.duration);
+                            return (0, Gb.jsx)("div", {
+                              className: "DocsSoundPlayerDock",
+                              children: (0, Gb.jsxs)("section", {
+                                className: "DocsSoundPlayer",
+                                "aria-label": "Sound player",
+                                children: [(0, Gb.jsx)("button", {
+                                  type: "button",
+                                  className: "DocsSoundPlayerToggle",
+                                  "aria-label": rb ? `Pause ${bb.name}` : `Play ${bb.name}`,
+                                  onClick: XY,
+                                  children: (0, Gb.jsx)(kb, {
+                                    name: rb ? "pause" : "play"
+                                  })
+                                }), (0, Gb.jsxs)("div", {
+                                  className: "DocsSoundPlayerTrack",
+                                  children: [(0, Gb.jsxs)("div", {
+                                    className: "DocsSoundPlayerTitle",
+                                    children: [(0, Gb.jsx)("code", {
+                                      children: bb.name
+                                    }), (0, Gb.jsx)("span", {
+                                      children: bb.isSong ? "Song" : "Sound"
+                                    })]
+                                  }), (0, Gb.jsxs)("div", {
+                                    className: "DocsSoundPlayerScrubber",
+                                    children: [(0, Gb.jsx)("span", {
+                                      children: tH(fb, bb.duration)
+                                    }), (0, Gb.jsx)("input", {
+                                      type: "range",
+                                      min: 0,
+                                      max: bb.duration || 1,
+                                      step: .01,
+                                      value: fb,
+                                      disabled: 0 === bb.duration,
+                                      "aria-label": "Position",
+                                      "aria-valuetext": `${tH(fb,bb.duration)} of ${tH(bb.duration,bb.duration)}`,
+                                      onChange: bb => {
+                                        const Lb = Number(bb.target.value);
+                                        ! function(bb) {
+                                          var Lb;
+                                          SY = bb, null === (Lb = VY) || void 0 === Lb || Lb.seek(bb)
+                                        }(Lb), Vb(Lb)
+                                      }
+                                    }), (0, Gb.jsx)("span", {
+                                      children: bb.duration > 0 ? tH(bb.duration, bb.duration) : "\u2013"
+                                    })]
+                                  })]
+                                }), (0, Gb.jsxs)("div", {
+                                  className: "DocsSoundPlayerVolume",
+                                  children: [(0, Gb.jsx)("button", {
+                                    type: "button",
+                                    "aria-label": 0 === Lb ? "Unmute" : "Mute",
+                                    onClick: () => {
+                                      0 === Lb ? TY(Sb.current) : (Sb.current = Lb, TY(0))
+                                    },
+                                    children: (0, Gb.jsx)(kb, {
+                                      name: "volume",
+                                      className: Hb()({
+                                        Muted: 0 === Lb
+                                      })
+                                    })
+                                  }), (0, Gb.jsx)("input", {
+                                    type: "range",
+                                    min: 0,
+                                    max: 1,
+                                    step: .01,
+                                    value: Lb,
+                                    "aria-label": "Volume",
+                                    onChange: bb => {
+                                      TY(Number(bb.target.value))
+                                    }
+                                  })]
+                                }), (0, Gb.jsx)("button", {
+                                  type: "button",
+                                  className: "DocsSoundPlayerClose",
+                                  "aria-label": "Close the player",
+                                  onClick: () => {
+                                    var Lb;
+                                    null === (Lb = document.querySelector(`[data-docs-track="${CSS.escape(QY(bb.name,bb.isSong))}"]`)) || void 0 === Lb || Lb.focus(), kY()
+                                  },
+                                  children: (0, Gb.jsx)(kb, {
+                                    name: "cross"
+                                  })
+                                })]
+                              })
+                            })
+                          }
+                          var qH = Qb(40);
+                          const uH = "docsTheme",
+                            cH = window.matchMedia("(prefers-color-scheme: light)");
+
+                          function yH(bb) {
+                            let {
+                              theme: Lb,
+                              onChange: Qb
+                            } = bb;
+                            const Yb = "dark" === Lb ? "light" : "dark";
+                            return (0, Gb.jsx)("button", {
+                              type: "button",
+                              className: "DocsIconButton DocsThemeToggle",
+                              "aria-label": `Switch to ${Yb} theme`,
+                              title: `Switch to ${Yb} theme`,
+                              onClick: () => {
+                                Qb(Yb)
+                              },
+                              children: (0, Gb.jsx)(kb, {
+                                name: "dark" === Lb ? "moon" : "sun"
+                              })
+                            })
+                          }
+                          const WH = "https://github.com/Bloxdy/code-api",
+                            DH = "https://discord.gg/playbloxd",
+                            UH = 180,
+                            ZH = /Mac|iPhone|iPad/.test(navigator.userAgent);
+
+                          function nH(bb) {
+                            let {
+                              basePath: Lb,
+                              activePageId: Qb,
+                              onNavigate: Yb
+                            } = bb;
+                            return (0, Gb.jsx)("nav", {
+                              className: "DocsNav",
+                              "aria-label": "Documentation",
+                              children: Bb.map((bb => (0, Gb.jsxs)("div", {
+                                className: "DocsNavGroup",
+                                children: [(0, Gb.jsx)("div", {
+                                  className: "DocsNavGroupTitle",
+                                  children: bb.title
+                                }), bb.pageIds.map((bb => {
+                                  var Vb;
+                                  const rb = hb(bb);
+                                  return (0, Gb.jsxs)(Sb.c, {
+                                    to: yb(Lb, rb),
+                                    className: Hb()("DocsNavLink", {
+                                      Active: rb.id === Qb
+                                    }),
+                                    "aria-current": rb.id === Qb ? "page" : void 0,
+                                    onClick: Yb,
+                                    children: [(0, Gb.jsx)(kb, {
+                                      name: rb.icon
+                                    }), (0, Gb.jsx)("span", {
+                                      children: null !== (Vb = rb.navTitle) && void 0 !== Vb ? Vb : rb.title
+                                    })]
+                                  }, rb.id)
+                                }))]
+                              }, bb.title)))
+                            })
+                          }
+
+                          function vH(bb) {
+                            let {
+                              basePath: Lb,
+                              pageId: Qb
+                            } = bb;
+                            const Yb = Bb.flatMap((bb => bb.pageIds)),
+                              Vb = Yb.indexOf(Qb),
+                              Hb = Vb > 0 ? hb(Yb[Vb - 1]) : null,
+                              rb = Vb < Yb.length - 1 ? hb(Yb[Vb + 1]) : null;
+                            return (0, Gb.jsxs)("nav", {
+                              className: "DocsPager",
+                              "aria-label": "Pages",
+                              children: [Hb ? (0, Gb.jsxs)(Sb.c, {
+                                className: "DocsPagerLink Previous",
+                                to: yb(Lb, Hb),
+                                children: [(0, Gb.jsx)("span", {
+                                  className: "DocsPagerLabel",
+                                  children: "Previous"
+                                }), (0, Gb.jsx)("span", {
+                                  className: "DocsPagerTitle",
+                                  children: Hb.title
+                                })]
+                              }) : (0, Gb.jsx)("span", {}), rb && (0, Gb.jsxs)(Sb.c, {
+                                className: "DocsPagerLink Next",
+                                to: yb(Lb, rb),
+                                children: [(0, Gb.jsx)("span", {
+                                  className: "DocsPagerLabel",
+                                  children: "Next"
+                                }), (0, Gb.jsx)("span", {
+                                  className: "DocsPagerTitle",
+                                  children: rb.title
+                                })]
+                              })]
+                            })
+                          }
+
+                          function RH(bb) {
+                            let {
+                              basePath: Lb,
+                              embedded: Qb = !1
+                            } = bb;
+                            const {
+                              pageSlug: Vb = ""
+                            } = (0, rb.B)(), mb = (0, rb.v)(), Ab = (0, rb.y)(), Fb = (wb = Vb, Ob.find((bb => bb.slug === wb)));
+                            var wb;
+                            const [Xb, Tb] = function() {
+                              const [bb, Lb] = (0, Yb.useState)((() => {
+                                const bb = qH.j.getItem(uH);
+                                return "dark" === bb || "light" === bb ? bb : null
+                              })), [Qb, Vb] = (0, Yb.useState)(cH.matches ? "light" : "dark");
+                              return (0, Yb.useEffect)((() => {
+                                const bb = () => {
+                                  Vb(cH.matches ? "light" : "dark")
+                                };
+                                return cH.addEventListener("change", bb), () => {
+                                  cH.removeEventListener("change", bb)
+                                }
+                              }), []), [null !== bb && void 0 !== bb ? bb : Qb, bb => {
+                                qH.j.setItem(uH, bb), Lb(bb)
+                              }]
+                            }(), [ib, ab] = (0, Yb.useState)(null), [lb, Nb] = (0, Yb.useState)(!1), [sb, xb] = (0, Yb.useState)(!1), [zb, gb] = (0, Yb.useState)([]), Jb = function(bb, Lb) {
+                              const [Qb, Vb] = (0, Yb.useState)("");
+                              return (0, Yb.useEffect)((() => {
+                                if (!Lb) return;
+                                let Qb = 0;
+                                const Yb = () => {
+                                    var Yb, Hb;
+                                    Qb = 0;
+                                    const Sb = Lb.getBoundingClientRect().top + UH;
+                                    let rb = null !== (Yb = null === (Hb = bb[0]) || void 0 === Hb ? void 0 : Hb.anchor) && void 0 !== Yb ? Yb : "";
+                                    for (const Lb of bb) {
+                                      const bb = document.getElementById(Lb.anchor);
+                                      bb && bb.getBoundingClientRect().top <= Sb && (rb = Lb.anchor)
+                                    }
+                                    Lb.scrollTop + Lb.clientHeight >= Lb.scrollHeight - 2 && Lb.scrollTop > 0 && bb.length > 0 && (rb = bb[bb.length - 1].anchor), Vb(rb)
+                                  },
+                                  Hb = () => {
+                                    Qb || (Qb = requestAnimationFrame(Yb))
+                                  };
+                                return Yb(), Lb.addEventListener("scroll", Hb, {
+                                  passive: !0
+                                }), () => {
+                                  cancelAnimationFrame(Qb), Lb.removeEventListener("scroll", Hb)
+                                }
+                              }), [bb, Lb]), Qb
+                            }(zb, ib), eb = "" === Vb && mb.hash ? function(bb) {
+                              const Lb = (0, Pb.s)(bb);
+                              if (qb(hb("welcome"), Lb)) return null;
+                              const Qb = Object.hasOwn(cb, Lb) ? cb[Lb] : null;
+                              if (Qb) return {
+                                page: hb(Qb.pageId),
+                                anchor: Qb.anchor
+                              };
+                              const Yb = hb("readme");
+                              return qb(Yb, Lb) ? {
+                                page: Yb,
+                                anchor: Lb
+                              } : ub(`#${Lb}`)
+                            }(mb.hash) : null;
+                            (0, Yb.useEffect)((() => (fb.c.set({
+                              musicOnFromPage: !1
+                            }), () => {
+                              fb.c.set({
+                                musicOnFromPage: !0
+                              }), kY()
+                            })), []), (0, Yb.useEffect)((() => {
+                              const bb = bb => {
+                                const Lb = bb.target;
+                                if (Lb.closest(".DocsTextDialog")) return;
+                                const Qb = Lb.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(Lb.tagName);
+                                "k" === bb.key && (bb.metaKey || bb.ctrlKey) || "/" === bb.key && !Qb ? (bb.preventDefault(), xb(!0)) : "Escape" === bb.key && Nb(!1)
+                              };
+                              return window.addEventListener("keydown", bb), () => {
+                                window.removeEventListener("keydown", bb)
+                              }
+                            }), []);
+                            const Kb = (0, Yb.useRef)(null);
+                            (0, Yb.useLayoutEffect)((() => {
+                              var bb, Lb;
+                              if (!ib) return;
+                              const Qb = Kb.current === mb.pathname;
+                              Kb.current = mb.pathname;
+                              const Yb = (0, Pb.s)(mb.hash),
+                                Vb = Yb ? document.getElementById(Yb) : null;
+                              if (null === (bb = ib.querySelector(".DocsTargeted")) || void 0 === bb || bb.classList.remove("DocsTargeted"), null === Vb || void 0 === Vb || null === (Lb = Vb.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === Lb || Lb.classList.add("DocsTargeted"), Vb) {
+                                var Hb;
+                                const bb = Vb.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
+                                (null !== (Hb = Vb.closest(".DocsChangelogEntry")) && void 0 !== Hb ? Hb : Vb).scrollIntoView({
+                                  block: bb ? "center" : "start",
+                                  behavior: Qb ? "smooth" : "auto"
+                                })
+                              } else Qb || ib.scrollTo({
+                                top: 0
+                              })
+                            }), [ib, mb.pathname, mb.hash, mb.key]);
+                            const pb = (0, Yb.useCallback)((() => {
+                                Nb(!1)
+                              }), []),
+                              Mb = (0, Yb.useCallback)((bb => {
+                                Ab({
+                                  hash: bb
+                                })
+                              }), [Ab]);
+                            if (eb) return (0, Gb.jsx)(rb.d, {
+                              replace: !0,
+                              to: yb(Lb, eb.page, eb.anchor)
+                            });
+                            if (!Fb) return (0, Gb.jsx)(rb.d, {
+                              replace: !0,
+                              to: Lb
+                            });
+                            const ob = Qb ? "div" : "main";
+                            return (0, Gb.jsx)(GL.Provider, {
+                              value: Lb,
+                              children: (0, Gb.jsx)(TL.Provider, {
+                                value: ib,
+                                children: (0, Gb.jsxs)("div", {
+                                  ref: ab,
+                                  className: Hb()("DocsSite", {
+                                    Embedded: Qb,
+                                    NavOpen: lb
+                                  }),
+                                  "data-theme": Xb,
+                                  children: [(0, Gb.jsxs)("header", {
+                                    className: "DocsTopBar",
+                                    children: [(0, Gb.jsx)("button", {
+                                      type: "button",
+                                      className: "DocsIconButton DocsMenuButton",
+                                      "aria-label": lb ? "Close menu" : "Open menu",
+                                      "aria-expanded": lb,
+                                      onClick: () => {
+                                        Nb(!lb)
+                                      },
+                                      children: (0, Gb.jsx)(kb, {
+                                        name: lb ? "cross" : "menu"
+                                      })
+                                    }), (0, Gb.jsxs)(Sb.c, {
+                                      to: Lb,
+                                      className: "DocsBrand",
+                                      children: [(0, Gb.jsx)("img", {
+                                        src: "/favicon.svg",
+                                        alt: "",
+                                        width: 28,
+                                        height: 28
+                                      }), (0, Gb.jsx)("span", {
+                                        className: "DocsBrandName",
+                                        children: "Bloxd"
+                                      }), (0, Gb.jsx)("span", {
+                                        className: "DocsBrandTag",
+                                        children: "Code API"
+                                      })]
+                                    }), (0, Gb.jsxs)("button", {
+                                      type: "button",
+                                      className: "DocsSearchTrigger",
+                                      onClick: () => {
+                                        xb(!0)
+                                      },
+                                      children: [(0, Gb.jsx)(kb, {
+                                        name: "magnifying-glass"
+                                      }), (0, Gb.jsx)("span", {
+                                        className: "DocsSearchTriggerLabel",
+                                        children: "Search docs"
+                                      }), (0, Gb.jsxs)("kbd", {
+                                        children: [ZH ? "\u2318" : "Ctrl", " K"]
+                                      })]
+                                    }), (0, Gb.jsxs)("div", {
+                                      className: "DocsTopBarLinks",
+                                      children: [(0, Gb.jsxs)("a", {
+                                        href: DH,
+                                        target: "_blank",
+                                        rel: "noopener noreferrer",
+                                        className: "DocsTopBarLink",
+                                        children: [(0, Gb.jsx)(kb, {
+                                          name: "discord"
+                                        }), (0, Gb.jsx)("span", {
+                                          children: "Discord"
+                                        })]
+                                      }), (0, Gb.jsxs)("a", {
+                                        href: WH,
+                                        target: "_blank",
+                                        rel: "noopener noreferrer",
+                                        className: "DocsTopBarLink",
+                                        children: [(0, Gb.jsx)(kb, {
+                                          name: "external-link"
+                                        }), (0, Gb.jsx)("span", {
+                                          children: "GitHub"
+                                        })]
+                                      }), !Qb && (0, Gb.jsxs)(Sb.c, {
+                                        to: "/",
+                                        className: "DocsTopBarLink DocsPlayLink",
+                                        children: [(0, Gb.jsx)(kb, {
+                                          name: "play"
+                                        }), (0, Gb.jsx)("span", {
+                                          children: "Play Bloxd"
+                                        })]
+                                      }), (0, Gb.jsx)(yH, {
+                                        theme: Xb,
+                                        onChange: Tb
+                                      })]
+                                    })]
+                                  }), (0, Gb.jsxs)("div", {
+                                    className: "DocsSiteBody",
+                                    children: [(0, Gb.jsx)("aside", {
+                                      className: "DocsSidebar",
+                                      children: (0, Gb.jsx)(nH, {
+                                        basePath: Lb,
+                                        activePageId: Fb.id,
+                                        onNavigate: pb
+                                      })
+                                    }), (0, Gb.jsx)("div", {
+                                      className: "DocsNavScrim",
+                                      onClick: pb
+                                    }), (0, Gb.jsxs)(ob, {
+                                      className: "DocsMain",
+                                      children: [(0, Gb.jsx)(sH, {
+                                        page: Fb,
+                                        onTocChange: gb
+                                      }, Fb.id), (0, Gb.jsx)(vH, {
+                                        basePath: Lb,
+                                        pageId: Fb.id
+                                      })]
+                                    }), (0, Gb.jsx)("aside", {
+                                      className: Hb()("DocsToc", {
+                                        Timeline: "changelog" === Fb.layout
+                                      }),
+                                      "aria-label": "On this page",
+                                      children: (0, Gb.jsx)(gH, {
+                                        isChangelog: "changelog" === Fb.layout,
+                                        toc: zb,
+                                        activeAnchor: Jb,
+                                        onNavigate: Mb
+                                      })
+                                    })]
+                                  }), (0, Gb.jsx)(CH, {}), sb && (0, Gb.jsx)(hH, {
+                                    basePath: Lb,
+                                    onClose: () => {
+                                      xb(!1)
+                                    }
+                                  })]
+                                })
+                              })
+                            })
+                          }
+                        }, 6864: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            e: () => rb
+                          });
+                          var Yb = Qb(73),
+                            Vb = Qb(430),
+                            Hb = Qb(2556),
+                            Sb = Qb(1569);
+
+                          function rb(bb) {
+                            let {
+                              text: Lb
+                            } = bb;
+                            const Qb = [];
+                            let rb = "";
+                            return (0, Vb.lc)(Lb).forEach(((bb, Lb) => {
+                              if ("string" === typeof bb || !(0, Hb.g)(bb.icon)) return void(rb += "string" === typeof bb ? bb : bb.icon);
+                              const Vb = Math.max(0, rb.trimEnd().search(/\S{1,12}$/));
+                              Qb.push((0, Sb.jsxs)(Yb.Fragment, {
+                                children: [rb.slice(0, Vb), (0, Sb.jsxs)("span", {
+                                  className: "InlineIconTextGlue",
+                                  children: [rb.slice(Vb), (0, Sb.jsx)("span", {
+                                    className: "InlineIconTextIcon",
+                                    role: "img",
+                                    "aria-label": bb.icon,
+                                    children: (0, Sb.jsx)(Hb.c, {
+                                      itemName: bb.icon,
+                                      amount: 0
+                                    })
+                                  })]
+                                })]
+                              }, Lb)), rb = ""
+                            })), Qb.push(rb), (0, Sb.jsx)(Sb.Fragment, {
+                              children: Qb
+                            })
+                          }
+                        }, 6793: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            f: () => ab,
+                            b: () => ib
+                          });
+                          var Yb = Qb(73),
+                            Vb = Qb(1804),
+                            Hb = Qb(2367),
+                            Sb = Qb(6796),
+                            rb = Qb(1569);
+                          const fb = (0, Yb.memo)((function(bb) {
+                            let {
+                              initialParameters: Lb
+                            } = bb;
+                            const Qb = (0, Yb.useRef)(null),
+                              Vb = (0, Yb.useRef)(null),
+                              fb = (0, Yb.useRef)(0),
+                              mb = (0, Yb.useRef)(null),
+                              Ab = Lb.description,
+                              Fb = Lb.fQ,
+                              {
+                                scale: wb,
+                                rotation: Xb
+                              } = null !== Lb && void 0 !== Lb ? Lb : {},
+                              Gb = (0, Sb.e)();
+                            return (0, Yb.useEffect)((() => {
+                              const bb = Gb.onFrame((() => {
+                                const bb = Gb.getState();
+                                if (!bb.isActive || !Qb.current || !Vb.current) return;
+                                const Lb = bb.state;
+                                if (Qb.current.value = Lb.progress, Lb.clickCount > fb.current) {
+                                  fb.current = Lb.clickCount;
+                                  const bb = Vb.current;
+                                  bb.classList.add("pulse"), mb.current = setTimeout((() => {
+                                    bb.classList.remove("pulse")
+                                  }), 100)
+                                }
+                              }));
+                              return () => {
+                                clearTimeout(mb.current), bb()
+                              }
+                            }), [Gb]), (0, rb.jsx)(rb.Fragment, {
+                              children: (0, rb.jsxs)("div", {
+                                className: "QTEProgressBarWrapper",
+                                style: {
+                                  ...null !== wb && {
+                                    "--scale": wb
+                                  },
+                                  ...null !== Xb && {
+                                    "--rotation": `${Xb}deg`
+                                  }
+                                },
+                                children: [(0, rb.jsx)("progress", {
+                                  id: "catch",
+                                  max: 100,
+                                  className: "QTEProgressBar",
+                                  ref: Qb
+                                }), (0, rb.jsx)("span", {
+                                  className: "QTEProgressBarInteractionIndicator",
+                                  ref: Vb,
+                                  children: (0, rb.jsx)(Hb.d, {
+                                    text: [{
+                                      icon: Fb
+                                    }]
+                                  })
+                                }), (0, rb.jsx)("div", {
+                                  className: "QTEProgressBarDescription",
+                                  children: (0, rb.jsx)(Hb.d, {
+                                    text: Ab
+                                  })
+                                })]
+                              })
+                            })
+                          }));
+                          var mb = Qb(1385),
+                            Ab = Qb.n(mb);
+                          const Fb = 2 * Math.PI * 90,
+                            wb = (0, Yb.memo)((function(bb) {
+                              let {
+                                initialParameters: Lb
+                              } = bb;
+                              const Qb = (0, Yb.useRef)(null),
+                                Vb = (0, Yb.useRef)(null),
+                                fb = (0, Yb.useRef)(null),
+                                mb = Lb.label,
+                                wb = Lb.icon,
+                                Xb = Lb.FQ,
+                                {
+                                  scale: Gb,
+                                  rotation: Tb,
+                                  wQ: kb
+                                } = null !== Lb && void 0 !== Lb ? Lb : {},
+                                ib = (0, Sb.e)();
+                              return (0, Yb.useEffect)((() => {
+                                const bb = ib.onFrame((() => {
+                                  var bb, Lb;
+                                  const Yb = ib.getState();
+                                  if (!Yb.isActive || !Vb.current) return;
+                                  const Hb = Yb.state,
+                                    Sb = null !== (bb = Hb.timeRemaining) && void 0 !== bb ? bb : 0,
+                                    rb = null !== (Lb = Hb.AQ) && void 0 !== Lb ? Lb : 1,
+                                    mb = Fb * (1 - Sb / rb);
+                                  Vb.current.style.strokeDashoffset = `${mb}`, Qb.current && (Qb.current.style.opacity = Sb > 0 ? "1" : "0"), fb.current && Xb && (fb.current.textContent = `${(Sb/1e3).toFixed(1)}s`)
+                                }));
+                                return () => {
+                                  bb()
+                                }
+                              }), [ib, Xb]), (0, rb.jsxs)("div", {
+                                className: "QTETimedClick",
+                                ref: Qb,
+                                style: {
+                                  ...null !== Gb && {
+                                    "--scale": Gb
+                                  },
+                                  ...null !== Tb && {
+                                    "--rotation": `${Tb}deg`
+                                  }
+                                },
+                                children: [(0, rb.jsxs)("div", {
+                                  className: "QTETimedClickCircleContainer",
+                                  children: [(0, rb.jsxs)("svg", {
+                                    className: "QTETimedClickCircularProgress",
+                                    viewBox: "0 0 200 200",
+                                    children: [(0, rb.jsx)("circle", {
+                                      className: "QTETimedClickProgressTrack",
+                                      cx: "100",
+                                      cy: "100",
+                                      r: 90,
+                                      fill: "none",
+                                      strokeWidth: "12"
+                                    }), (0, rb.jsx)("circle", {
+                                      className: "QTETimedClickProgressArc",
+                                      cx: "100",
+                                      cy: "100",
+                                      r: 90,
+                                      fill: "none",
+                                      strokeWidth: "12",
+                                      strokeLinecap: "square",
+                                      strokeDasharray: Fb,
+                                      ref: Vb
+                                    })]
+                                  }), (0, rb.jsx)("div", {
+                                    className: "QTETimedClickCenterContent",
+                                    children: (0, rb.jsx)(Hb.d, {
+                                      text: [{
+                                        icon: wb
+                                      }],
+                                      className: Ab()("QTETimedClickInnerText", {
+                                        QTETimedClickBreathe: kb
+                                      })
+                                    })
+                                  })]
+                                }), (0, rb.jsxs)("div", {
+                                  className: "QTETimedClickRightTextContainer",
+                                  children: [(0, rb.jsx)(Hb.d, {
+                                    text: mb,
+                                    className: "QTETimedClickLabelText"
+                                  }), Xb && (0, rb.jsx)("span", {
+                                    className: "QTETimedClickTimeText",
+                                    ref: fb
+                                  })]
+                                })]
+                              })
+                            })),
+                            Xb = (0, Yb.memo)((function(bb) {
+                              let {
+                                initialParameters: Lb
+                              } = bb;
+                              const Qb = (0, Yb.useRef)(null),
+                                Vb = (0, Yb.useRef)(null),
+                                fb = (0, Yb.useRef)(null),
+                                mb = (0, Yb.useRef)(!1),
+                                Ab = Lb.description,
+                                Fb = null === Lb || void 0 === Lb ? void 0 : Lb.icon,
+                                wb = (0, Sb.e)();
+                              return (0, Yb.useEffect)((() => {
+                                const bb = wb.onFrame((() => {
+                                  const bb = wb.getState();
+                                  if (!bb.isActive) return;
+                                  const Lb = bb.state;
+                                  if (Qb.current) {
+                                    const bb = 100 * (Lb.catchZonePosition - Lb.TQ / 2);
+                                    Qb.current.style.left = `${bb}%`, Qb.current.style.width = 100 * Lb.TQ + "%", Lb.isCatching !== mb.current && (mb.current = Lb.isCatching, Lb.isCatching ? Qb.current.classList.add("catching") : Qb.current.classList.remove("catching"))
+                                  }
+                                  Vb.current && (Vb.current.style.left = 100 * Lb.moverPosition + "%"), fb.current && (fb.current.value = Lb.progress)
+                                }));
+                                return () => {
+                                  bb()
+                                }
+                              }), [wb]), (0, rb.jsxs)("div", {
+                                className: "QTEGravityBar",
+                                children: [(0, rb.jsx)("div", {
+                                  className: "QTEGravityBarDescription",
+                                  children: (0, rb.jsx)(Hb.d, {
+                                    text: Ab
+                                  })
+                                }), (0, rb.jsx)("progress", {
+                                  max: 100,
+                                  className: "QTEGravityBarProgress",
+                                  ref: fb
+                                }), (0, rb.jsxs)("div", {
+                                  className: "QTEGravityBarTrack",
+                                  children: [(0, rb.jsx)("div", {
+                                    className: "QTEGravityBarCatchZone",
+                                    ref: Qb
+                                  }), (0, rb.jsx)("div", {
+                                    className: "QTEGravityBarMover",
+                                    ref: Vb,
+                                    children: (0, rb.jsx)("span", {
+                                      children: Fb && (0, rb.jsx)(Hb.d, {
+                                        text: [{
+                                          icon: Fb,
+                                          style: {
+                                            fontSize: "4rem"
+                                          }
+                                        }]
+                                      })
+                                    })
+                                  })]
+                                })]
+                              })
+                            }));
+                          var Gb = Qb(745);
+                          const Tb = (0, Yb.memo)((function(bb) {
+                              let {
+                                initialParameters: Lb
+                              } = bb;
+                              const Qb = (0, Yb.useRef)(null),
+                                Vb = Lb.label,
+                                fb = Lb.xQ,
+                                {
+                                  icon: mb,
+                                  scale: Ab,
+                                  rotation: Fb
+                                } = null !== Lb && void 0 !== Lb ? Lb : {},
+                                wb = 100 * (.5 - fb / 2),
+                                Xb = 100 * fb,
+                                Tb = (0, Sb.e)();
+                              return (0, Yb.useEffect)((() => {
+                                const bb = Tb.onFrame((() => {
+                                  const bb = Tb.getState();
+                                  if (!bb.isActive || !Qb.current) return;
+                                  const Lb = bb.state;
+                                  Qb.current.style.left = 100 * Lb.markerPosition + "%"
+                                }));
+                                return () => {
+                                  bb()
+                                }
+                              }), [Tb]), (0, rb.jsxs)("div", {
+                                className: "QTEPrecisionBarWrapper",
+                                style: {
+                                  ...!(0, Gb.I)(Ab) && {
+                                    "--scale": Ab
+                                  },
+                                  ...!(0, Gb.I)(Fb) && {
+                                    "--rotation": `${Fb}deg`
+                                  }
+                                },
+                                children: [mb && (0, rb.jsx)(Hb.d, {
+                                  text: [{
+                                    icon: mb
+                                  }],
+                                  className: "QTEPrecisionBarIcon"
+                                }), (0, rb.jsxs)("div", {
+                                  className: "QTEPrecisionBarTrack",
+                                  children: [(0, rb.jsx)("div", {
+                                    className: "QTEPrecisionBarSuccessZone",
+                                    style: {
+                                      left: `${wb}%`,
+                                      width: `${Xb}%`
+                                    }
+                                  }), (0, rb.jsx)("div", {
+                                    className: "QTEPrecisionBarMarker",
+                                    ref: Qb
+                                  })]
+                                }), (0, rb.jsx)("div", {
+                                  className: "QTEPrecisionBarLabel",
+                                  children: (0, rb.jsx)(Hb.d, {
+                                    text: Vb
+                                  })
+                                })]
+                              })
+                            })),
+                            kb = (0, Yb.memo)((function(bb) {
+                              let {
+                                initialParameters: Lb
+                              } = bb;
+                              const Qb = (0, Yb.useRef)(null),
+                                [Vb, fb] = (0, Yb.useState)((() => new Array(Lb.gQ).fill("pending"))),
+                                [mb, Ab] = (0, Yb.useState)((() => {
+                                  const bb = Lb.KQ;
+                                  return (0, Gb.I)(bb) || bb <= 0 ? [] : new Array(bb).fill("pending")
+                                })),
+                                Fb = Lb.label,
+                                {
+                                  icon: wb
+                                } = Lb,
+                                Xb = (0, Yb.useRef)(0),
+                                Tb = (0, Yb.useRef)(0),
+                                kb = (0, Yb.useRef)([]),
+                                ib = (0, Sb.e)();
+                              return (0, Yb.useEffect)((() => {
+                                const bb = ib.onFrame((() => {
+                                  const bb = ib.getState();
+                                  if (!bb.isActive || !Qb.current) return;
+                                  const Lb = bb.state,
+                                    Yb = 30 + 60 * Lb.outerCircleProgress;
+                                  if (Qb.current.setAttribute("r", String(Yb)), !0 === Lb.lastClickResult && Lb.successes > Xb.current) {
+                                    Qb.current.classList.remove("QTERhythmClickOuterCircle--miss"), Qb.current.classList.add("QTERhythmClickOuterCircle--hit");
+                                    const bb = setTimeout((() => {
+                                      var bb;
+                                      null === (bb = Qb.current) || void 0 === bb || bb.classList.remove("QTERhythmClickOuterCircle--hit")
+                                    }), 200);
+                                    kb.current.push(bb)
+                                  } else if (!1 === Lb.lastClickResult && Lb.misses > Tb.current) {
+                                    Qb.current.classList.remove("QTERhythmClickOuterCircle--hit"), Qb.current.classList.add("QTERhythmClickOuterCircle--miss");
+                                    const bb = setTimeout((() => {
+                                      var bb;
+                                      null === (bb = Qb.current) || void 0 === bb || bb.classList.remove("QTERhythmClickOuterCircle--miss")
+                                    }), 200);
+                                    kb.current.push(bb)
+                                  }
+                                  Lb.successes === Xb.current && Lb.misses === Tb.current || (Xb.current = Lb.successes, Tb.current = Lb.misses, fb((bb => {
+                                    const Qb = [...bb];
+                                    for (let Yb = 0; Yb < Lb.gQ; Yb++) Qb[Yb] = Yb < Lb.successes ? "success" : "pending";
+                                    return Qb
+                                  })), Ab((bb => {
+                                    if (0 === bb.length) return bb;
+                                    const Qb = [...bb];
+                                    for (let Yb = 0; Yb < Qb.length; Yb++) Qb[Yb] = Yb < Lb.misses ? "miss" : "pending";
+                                    return Qb
+                                  })))
+                                }));
+                                return () => {
+                                  bb();
+                                  for (const bb of kb.current) clearTimeout(bb);
+                                  kb.current = []
+                                }
+                              }), [ib]), (0, rb.jsxs)("div", {
+                                className: "QTERhythmClickWrapper",
+                                children: [(0, rb.jsx)("div", {
+                                  className: "QTERhythmClickProgress",
+                                  children: Vb.map(((bb, Lb) => (0, rb.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("success" === bb ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+                                  }, Lb)))
+                                }), (0, rb.jsxs)("div", {
+                                  className: "QTERhythmClickCircleContainer",
+                                  children: [(0, rb.jsxs)("svg", {
+                                    className: "QTERhythmClickSvg",
+                                    viewBox: "0 0 200 200",
+                                    children: [(0, rb.jsx)("circle", {
+                                      className: "QTERhythmClickInnerCircle",
+                                      cx: "100",
+                                      cy: "100",
+                                      r: 30
+                                    }), (0, rb.jsx)("circle", {
+                                      className: "QTERhythmClickOuterCircle",
+                                      cx: "100",
+                                      cy: "100",
+                                      r: 90,
+                                      ref: Qb
+                                    })]
+                                  }), wb && (0, rb.jsx)("div", {
+                                    className: "QTERhythmClickCenterContent",
+                                    children: (0, rb.jsx)(Hb.d, {
+                                      text: [{
+                                        icon: wb
+                                      }],
+                                      className: "QTERhythmClickIcon"
+                                    })
+                                  })]
+                                }), mb.length > 0 && (0, rb.jsx)("div", {
+                                  className: "QTERhythmClickProgress",
+                                  children: mb.map(((bb, Lb) => (0, rb.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("miss" === bb ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+                                  }, Lb)))
+                                }), (0, rb.jsx)("div", {
+                                  className: "QTERhythmClickLabel",
+                                  children: (0, rb.jsx)(Hb.d, {
+                                    text: Fb
+                                  })
+                                })]
+                              })
+                            }));
+
+                          function ib(bb) {
+                            let {
+                              qte: Lb
+                            } = bb;
+                            switch (Lb.type) {
+                              case "progressBar":
+                                return (0, rb.jsx)(fb, {
+                                  initialParameters: Lb.parameters
+                                });
+                              case "timedClick":
+                                return (0, rb.jsx)(wb, {
+                                  initialParameters: Lb.parameters
+                                });
+                              case "gravityBar":
+                                return (0, rb.jsx)(Xb, {
+                                  initialParameters: Lb.parameters
+                                });
+                              case "precisionBar":
+                                return (0, rb.jsx)(Tb, {
+                                  initialParameters: Lb.parameters
+                                });
+                              case "rhythmClick":
+                                return (0, rb.jsx)(kb, {
+                                  initialParameters: Lb.parameters
+                                });
+                              default:
+                                return console.warn("Unknown QTE type"), null
+                            }
+                          }
+                          const ab = (0, Yb.memo)((function() {
+                            const [bb, Lb] = (0, Yb.useState)({
+                              type: null,
+                              parameters: null,
+                              state: null,
+                              isActive: !1
+                            });
+                            return (0, Vb.d)("qteStateUpdated", (bb => {
+                              Lb(bb)
+                            })), bb.isActive && bb.type ? (0, rb.jsx)("div", {
+                              className: "QTE",
+                              "data-camera-keeper": "",
+                              children: (0, rb.jsx)(ib, {
+                                qte: bb
+                              })
+                            }) : null
+                          }))
+                        }, 6796: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            c: () => rb,
+                            e: () => fb
+                          });
+                          var Yb = Qb(73),
+                            Vb = Qb(1589),
+                            Hb = Qb(6799);
+                          const Sb = {
+                              getState: () => Hb.b.getCurrentState(),
+                              onFrame: Vb.X
+                            },
+                            rb = (0, Yb.createContext)(Sb);
+
+                          function fb() {
+                            return (0, Yb.useContext)(rb)
+                          }
+                        }, 6870: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            e: () => Ib,
+                            h: () => jb
+                          });
+                          var Yb = Qb(6878),
+                            Vb = Qb(430);
+                          const Hb = 120,
+                            Sb = 260,
+                            rb = 1.15,
+                            fb = 1.2,
+                            mb = 2,
+                            Ab = 1.08,
+                            Fb = .8,
+                            wb = .95,
+                            Xb = 8,
+                            Gb = "[\"')\\]\u300d\u300f\uff09]*",
+                            Tb = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Gb}$`),
+                            kb = new RegExp(`[?\uff1f]${Gb}$`),
+                            ib = new RegExp(`[!\uff01]${Gb}$`),
+                            ab = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+                            lb = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+                            Nb = new RegExp(`[${lb}]`),
+                            sb = new RegExp(`[${lb}]|[^${lb}]+`, "g"),
+                            xb = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+
+                          function zb(bb) {
+                            let Lb = 2166136261;
+                            for (let Qb = 0; Qb < bb.length; Qb++) Lb ^= bb.charCodeAt(Qb), Lb = Math.imul(Lb, 16777619);
+                            return (Lb >>> 0) / 4294967295 * 2 - 1
+                          }
+
+                          function Pb(bb) {
+                            var Lb;
+                            if (Nb.test(bb)) return 1;
+                            const Qb = bb.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+                              Yb = Qb.replace(/[^0-9]/g, "");
+                            if (Yb.length > 0 && !/\p{L}/u.test(Qb)) return Math.min(Yb.length, 4);
+                            const Vb = null !== (Lb = Qb.match(xb)) && void 0 !== Lb ? Lb : [];
+                            if (0 === Vb.length) {
+                              var Hb, Sb;
+                              const bb = null !== (Hb = null === (Sb = Qb.match(/\p{L}/gu)) || void 0 === Sb ? void 0 : Sb.length) && void 0 !== Hb ? Hb : 0;
+                              return 0 === bb ? 0 : Math.min(Math.max(1, Math.round(bb / 2.5)), Xb)
+                            }
+                            const rb = Qb.replace(/[^\p{L}]/gu, ""),
+                              fb = Vb.length > 1 && "e" === Vb.at(-1) && rb.endsWith("e") && !rb.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(bb.replace(/[^\p{L}]/gu, ""));
+                            return Math.min(Vb.length - (fb ? 1 : 0), Xb)
+                          }
+
+                          function gb(bb) {
+                            return bb.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+                          }
+
+                          function Jb(bb) {
+                            const Lb = bb.replace(/[^\p{L}]/gu, "");
+                            return Lb.length >= 2 && Lb === Lb.toUpperCase() && Lb !== Lb.toLowerCase()
+                          }
+
+                          function eb(bb, Lb) {
+                            var Qb;
+                            const Xb = Lb && (0, Yb.l)(Lb),
+                              Gb = null !== (Qb = null === Xb || void 0 === Xb ? void 0 : Xb.syllableMs) && void 0 !== Qb ? Qb : Yb.e,
+                              lb = function(bb) {
+                                const Lb = [];
+                                for (const Yb of (0, Vb.lc)(bb))
+                                  if ("string" === typeof Yb)
+                                    for (const bb of Yb.split(/(\s+)/)) {
+                                      if ("" === bb) continue;
+                                      if (/^\s+$/.test(bb)) {
+                                        Lb.push({
+                                          kind: "space",
+                                          text: bb
+                                        });
+                                        continue
+                                      }
+                                      if (!Nb.test(bb)) {
+                                        Lb.push({
+                                          kind: "word",
+                                          text: bb,
+                                          delayMs: 0
+                                        });
+                                        continue
+                                      }
+                                      let Yb = !0;
+                                      for (const Vb of null !== (Qb = bb.match(sb)) && void 0 !== Qb ? Qb : []) {
+                                        var Qb;
+                                        const bb = Lb.at(-1);
+                                        Yb || "word" !== (null === bb || void 0 === bb ? void 0 : bb.kind) || Nb.test(Vb) || /[\p{L}\p{N}]/u.test(Vb) ? (Yb || Lb.push({
+                                          kind: "space",
+                                          text: "\u200b"
+                                        }), Lb.push({
+                                          kind: "word",
+                                          text: Vb,
+                                          delayMs: 0
+                                        }), Yb = !1) : bb.text += Vb
+                                      }
+                                    } else Lb.push({
+                                      kind: "icon",
+                                      text: Yb.icon,
+                                      delayMs: 0
+                                    });
+                                return Lb
+                              }(bb),
+                              xb = [];
+                            let eb = [];
+                            for (const Yb of lb) "space" !== Yb.kind && (eb.push(Yb), Tb.test(Yb.text) && (xb.push(eb), eb = []));
+                            xb.push(eb);
+                            const Kb = [];
+                            let pb = 0;
+                            for (const Yb of xb) {
+                              var Mb, ob;
+                              const bb = null !== (Mb = null === (ob = Yb.at(-1)) || void 0 === ob ? void 0 : ob.text) && void 0 !== Mb ? Mb : "",
+                                Lb = kb.test(bb),
+                                Qb = ib.test(bb),
+                                Vb = Yb.map((bb => "word" === bb.kind ? Pb(bb.text) : 1)),
+                                lb = Vb.findLastIndex((bb => bb > 0));
+                              for (const [kb, ib] of Yb.entries()) {
+                                const bb = "word" === ib.kind,
+                                  Yb = Vb[kb];
+                                ib.delayMs = pb;
+                                for (let Vb = 0; Xb && Vb < Yb; Vb++) {
+                                  const {
+                                    intonation: Hb
+                                  } = Xb;
+                                  let Sb = lb > 0 ? -Hb.declineSemitones * (kb / lb) : 0;
+                                  Sb += zb(`${gb(ib.text)}|${Vb}`) * Hb.variationSemitones;
+                                  const Tb = Math.min(1, Hb.variationSemitones);
+                                  let ab = Xb.glideSemitones,
+                                    Nb = 1;
+                                  Qb && (Sb += Hb.exclaimLiftSemitones, Nb *= rb), Lb && kb === lb && (Sb += Hb.questionRiseSemitones * (Yb > 1 ? .5 + .5 * Vb / (Yb - 1) : 1), Vb === Yb - 1 && (ab = Math.abs(ab) + Hb.questionRiseSemitones / 2)), bb && Jb(ib.text) && (Sb += mb * Tb, Nb *= fb), Yb > 1 && 0 === Vb && (Sb += Fb * Tb, Nb *= Ab), Kb.push({
+                                    atMs: pb + Vb * Gb,
+                                    semitones: Sb,
+                                    glideSemitones: ab,
+                                    durationMs: Vb < Yb - 1 ? Math.min(Xb.durationMs, Gb * wb) : Xb.durationMs,
+                                    level: Nb
+                                  })
+                                }
+                                pb += Yb * Gb + (Tb.test(ib.text) ? Sb : ab.test(ib.text) ? Hb : 0)
+                              }
+                            }
+                            return {
+                              pieces: lb.map((bb => "space" === bb.kind ? bb : "icon" === bb.kind ? {
+                                kind: "icon",
+                                icon: bb.text,
+                                delayMs: bb.delayMs
+                              } : {
+                                kind: "word",
+                                text: bb.text,
+                                delayMs: bb.delayMs
+                              })),
+                              blips: Kb
+                            }
+                          }
+                          var Kb = Qb(1477),
+                            pb = Qb(1518),
+                            Mb = Qb(2421);
+
+                          function ob(bb) {
+                            if ("string" === typeof bb) return bb;
+                            const Lb = pb.f.get().getCurrentLanguageCode();
+                            return (0, Kb.w)(Lb, bb.translationKey, (0, Kb.t)(bb.params, Mb.c.shown))
+                          }
+
+                          function jb(bb) {
+                            const Lb = void 0 === bb.voice ? null : (0, Yb.o)(bb.voice),
+                              Qb = Lb && (0, Yb.l)(Lb);
+                            return {
+                              plan: eb(ob(bb.line), Qb),
+                              synth: Qb
+                            }
+                          }
+
+                          function Ib(bb) {
+                            const Lb = [];
+                            let Qb = [];
+                            for (const [Vb, Hb] of bb.entries()) {
+                              var Yb;
+                              "space" === Hb.kind && (" " !== Hb.text || "icon" !== (null === (Yb = bb[Vb + 1]) || void 0 === Yb ? void 0 : Yb.kind)) ? (Qb.length > 0 && Lb.push(Qb), Lb.push([Hb]), Qb = []) : Qb.push(Hb)
+                            }
+                            return Qb.length > 0 && Lb.push(Qb), Lb
+                          }
+                        }, 6885: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            b: () => Ab,
+                            c: () => Fb
+                          });
+                          var Yb = Qb(6887),
+                            Vb = Qb(23);
+                          const Hb = .25,
+                            Sb = .85,
+                            rb = .02,
+                            fb = .01;
+
+                          function mb(bb, Lb, Qb, Yb, Vb, Hb, rb) {
+                            const {
+                              waveform: fb,
+                              pitchHz: mb,
+                              attackMs: Ab,
+                              releaseMs: Fb,
+                              lowpassHz: wb
+                            } = Qb, Xb = Vb + Yb.durationMs / 1e3, Gb = mb * 2 ** (Yb.semitones / 12), Tb = bb.createOscillator();
+                            Tb.type = fb, Tb.frequency.setValueAtTime(Gb, Vb), Tb.frequency.exponentialRampToValueAtTime(Gb * 2 ** (Yb.glideSemitones / 12), Xb);
+                            const kb = Vb + Math.min(Ab, Yb.durationMs) / 1e3,
+                              ib = bb.createGain();
+                            ib.gain.setValueAtTime(0, Vb), ib.gain.linearRampToValueAtTime(Hb, kb), ib.gain.linearRampToValueAtTime(Hb * Sb, Math.max(kb, Xb - Fb / 1e3)), ib.gain.linearRampToValueAtTime(0, Xb);
+                            const ab = [Tb];
+                            if (null !== wb) {
+                              const Lb = bb.createBiquadFilter();
+                              Lb.type = "lowpass", Lb.frequency.value = wb, ab.push(Lb)
+                            }
+                            ab.push(ib, Lb);
+                            for (let Sb = 1; Sb < ab.length; Sb++) ab[Sb - 1].connect(ab[Sb]);
+                            return Tb.onended = () => {
+                              for (const bb of ab.slice(0, -1)) bb.disconnect();
+                              rb()
+                            }, Tb.start(Vb), Tb.stop(Xb), Tb
+                          }
+
+                          function Ab(bb, Lb, Qb, Yb, Vb, Sb) {
+                            if (0 === Yb.length) return Sb(), () => {};
+                            const Ab = Hb * Qb.volume * Vb,
+                              Fb = bb.createGain();
+                            Fb.connect(Lb);
+                            const wb = bb.currentTime + rb,
+                              Xb = new Set;
+                            for (const Hb of Yb) {
+                              const Lb = mb(bb, Fb, Qb, Hb, wb + Hb.atMs / 1e3, Ab * Hb.level, (() => {
+                                Xb.delete(Lb), 0 === Xb.size && (Fb.disconnect(), Sb())
+                              }));
+                              Xb.add(Lb)
+                            }
+                            return () => {
+                              const Lb = bb.currentTime;
+                              Fb.gain.setTargetAtTime(0, Lb, fb);
+                              for (const bb of Xb) try {
+                                bb.stop(Lb + 5 * fb)
+                              } catch {}
+                            }
+                          }
+
+                          function Fb(bb, Lb) {
+                            var Qb;
+                            const Hb = Yb.Howler.ctx,
+                              Sb = Yb.Howler.masterGain;
+                            if (!Hb || !Sb || !Vb.c.get("soundOnFromAd")) return () => {};
+                            const rb = Yb.Howler;
+                            return null === (Qb = rb._autoResume) || void 0 === Qb || Qb.call(rb), Ab(Hb, Sb, bb, Lb, Vb.c.get("soundVolume"), (() => {
+                              var bb;
+                              null === (bb = rb._autoSuspend) || void 0 === bb || bb.call(rb)
+                            }))
+                          }
+                        }, 6850: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            d: () => rb,
+                            g: () => Vb,
+                            j: () => fb,
+                            m: () => Sb,
+                            p: () => Hb
+                          });
+                          var Yb = Qb(6841);
+                          const Vb = {
+                              name: "ChatGPT",
+                              url: "https://chatgpt.com/?hints=search&q="
+                            },
+                            Hb = {
+                              name: "Claude",
+                              url: "https://claude.ai/new?q="
+                            },
+                            Sb = `${Yb.k} lists every page of the Bloxd Code API docs.`;
+
+                          function rb(bb, Lb) {
+                            return `${bb.url}${encodeURIComponent(Lb.toWellFormed())}`
+                          }
+
+                          function fb(bb) {
+                            const Lb = rb(Vb, bb);
+                            return Lb.length <= 3e4 ? {
+                              url: Lb,
+                              sendsPrompt: !0
+                            } : {
+                              url: new URL(Vb.url).origin,
+                              sendsPrompt: !1
+                            }
+                          }
+                        }, 6853: (bb, Lb, Qb) => {
+                          function Yb(bb) {
+                            return `#${[0,1,2].map((Lb=>Math.round(Math.min(255,Math.max(0,bb[Lb]))).toString(16).padStart(2,"0"))).join("")}`
+                          }
+
+                          function Vb(bb) {
+                            return [parseInt(bb.slice(1, 3), 16), parseInt(bb.slice(3, 5), 16), parseInt(bb.slice(5, 7), 16)]
+                          }
+                          Qb.d(Lb, {
+                            b: () => Vb,
+                            c: () => Yb
+                          })
+                        }, 6887: (bb, Lb, Qb) => {
+                          Qb.r(Lb), Qb.d(Lb, {
+                            Howl: () => Vb.Howl,
+                            Howler: () => Vb.Howler,
+                            howlerOutput: () => fb,
+                            howlerResumed: () => zb,
+                            musicOutput: () => Nb,
+                            readyAudioContext: () => gb,
+                            resumeHowler: () => xb,
+                            whenAudioOutput: () => kb
+                          });
+                          var Yb, Vb = Qb(6896),
+                            Hb = Qb(5503),
+                            Sb = Qb(6276);
+                          const rb = Vb.Howler,
+                            fb = rb;
+
+                          function mb() {
+                            var bb, Lb;
+                            if (rb.ctx || !rb.usingWebAudio || "undefined" === typeof AudioContext || !(0, Sb.g)()) return;
+                            const Qb = navigator.audioSession;
+                            let Yb;
+                            "auto" === (null === Qb || void 0 === Qb ? void 0 : Qb.type) && (Qb.type = "ambient");
+                            try {
+                              Yb = new AudioContext({
+                                sampleRate: 44100
+                              })
+                            } catch {
+                              return
+                            }
+                            const Vb = Yb.createGain();
+                            Vb.gain.setValueAtTime(rb._muted ? 0 : null !== (bb = rb._volume) && void 0 !== bb ? bb : 1, Yb.currentTime), Vb.connect(Yb.destination), rb.ctx = Yb, rb.masterGain = Vb, null === (Lb = rb._setup) || void 0 === Lb || Lb.call(rb)
+                          }
+                          rb._mobileUnloaded = !0;
+                          const Ab = rb.volume.bind(Vb.Howler);
+                          rb.volume = function() {
+                            return mb(), Ab(...arguments)
+                          };
+                          const Fb = rb.mute.bind(Vb.Howler);
+                          rb.mute = bb => (mb(), Fb(bb));
+                          const wb = Vb.Howl.prototype,
+                            Xb = wb.init;
+                          wb.init = function(bb) {
+                            return mb(), Xb.call(this, bb)
+                          };
+                          let Gb = [];
+                          const Tb = rb._setup;
+
+                          function kb(bb) {
+                            rb.ctx && rb.masterGain ? bb() : Gb.push(bb)
+                          }
+
+                          function ib() {
+                            for (; rb._html5AudioPool.length < rb.html5PoolSize;) {
+                              const bb = new Audio;
+                              bb._unlocked = !0, rb._releaseHtml5Audio(bb)
+                            }
+                            for (const Lb of rb._howls)
+                              if (!Lb._webAudio)
+                                for (const Qb of Lb._getSoundIds()) {
+                                  var bb;
+                                  const Yb = null === (bb = Lb._soundById(Qb)) || void 0 === bb ? void 0 : bb._node;
+                                  Yb && !Yb._unlocked && (Yb._unlocked = !0, Yb.load())
+                                }
+                          }
+                          rb._setup = function() {
+                            if (null === Tb || void 0 === Tb || Tb.call(this), rb.ctx && rb.masterGain && Gb.length > 0) {
+                              const Lb = Gb;
+                              Gb = [];
+                              for (const Qb of Lb) try {
+                                Qb()
+                              } catch (bb) {
+                                console.error("Audio output waiter failed", bb)
+                              }
+                            }
+                          }, (0, Sb.g)() && (rb._unlockAudio = () => {
+                            const bb = rb.ctx;
+                            if (rb._audioUnlocked || !bb) return;
+                            rb.autoUnlock = !1;
+                            const Lb = bb.createBuffer(1, 1, 22050);
+                            rb._scratchBuffer = Lb;
+                            const Qb = new AbortController;
+                            let Yb = "afterPaint";
+                            const Vb = () => {
+                                var Yb;
+                                if (rb._audioUnlocked) return;
+                                null === (Yb = rb._autoResume) || void 0 === Yb || Yb.call(rb);
+                                const Vb = bb.createBufferSource();
+                                Vb.buffer = Lb, Vb.connect(bb.destination), Vb.start(0), bb.resume().catch((() => {})), Vb.onended = () => {
+                                  Vb.disconnect(0), rb._audioUnlocked = !0, Qb.abort();
+                                  for (const bb of rb._howls) bb._emit("unlock")
+                                }
+                              },
+                              fb = () => {
+                                ib(), Vb()
+                              },
+                              mb = Lb => {
+                                if (ib(), "inTap" === Yb) {
+                                  if ("running" === bb.state) return;
+                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Vb()
+                                } else "afterPaint" === Yb && (Yb = "queued", (0, Hb.e)(Lb.timeStamp, (() => {
+                                  Yb = "inTap", Vb()
+                                })))
+                              };
+                            for (const Hb of ["touchstart", "touchend"]) document.addEventListener(Hb, fb, {
+                              capture: !0,
+                              signal: Qb.signal
+                            });
+                            for (const Hb of Sb.b) document.addEventListener(Hb, mb, {
+                              capture: !0,
+                              signal: Qb.signal
+                            })
+                          });
+                          let ab = 0;
+                          const lb = null === (Yb = rb._autoSuspend) || void 0 === Yb ? void 0 : Yb.bind(Vb.Howler);
+
+                          function Nb() {
+                            gb();
+                            const {
+                              ctx: bb,
+                              masterGain: Lb
+                            } = rb;
+                            return bb && Lb ? {
+                              ctx: bb,
+                              destination: Lb,
+                              holdAwake: bb => {
+                                var Lb, Qb;
+                                (ab += bb ? 1 : -1, bb) ? null === (Lb = rb._autoResume) || void 0 === Lb || Lb.call(rb): null === (Qb = rb._autoSuspend) || void 0 === Qb || Qb.call(rb)
+                              },
+                              sleep: () => {
+                                var Lb;
+                                if (ab > 0 || "suspending" === rb.state || "running" !== bb.state) return;
+                                sb(), null === (Lb = rb._autoSuspend) || void 0 === Lb || Lb.call(rb);
+                                const Qb = rb._suspendTimer;
+                                if (null === Qb || void 0 === Qb) return;
+                                clearTimeout(Qb), rb._suspendTimer = null, rb.state = "suspending";
+                                const Yb = () => {
+                                  var bb, Lb;
+                                  (rb.state = "suspended", rb._resumeAfterSuspend) && (delete rb._resumeAfterSuspend, null === (bb = rb._autoResume) || void 0 === bb || bb.call(rb), null === (Lb = rb._autoSuspend) || void 0 === Lb || Lb.call(rb))
+                                };
+                                bb.suspend().then(Yb, Yb)
+                              },
+                              wake: xb
+                            } : null
+                          }
+
+                          function sb() {
+                            rb._suspendTimer && (clearTimeout(rb._suspendTimer), rb._suspendTimer = null)
+                          }
+
+                          function xb() {
+                            const bb = rb.ctx;
+                            if (bb && "running" !== bb.state) {
+                              if ("suspending" === rb.state) return rb._resumeAfterSuspend = !0, void bb.resume().catch((() => {}));
+                              sb(), bb.resume().then(Pb, (() => {}))
+                            }
+                          }
+
+                          function zb() {
+                            "suspending" !== rb.state ? Pb() : rb._resumeAfterSuspend = !0
+                          }
+
+                          function Pb() {
+                            var bb;
+                            rb.state = "running";
+                            for (const Lb of rb._howls) Lb._emit("resume");
+                            null === (bb = rb._autoSuspend) || void 0 === bb || bb.call(rb)
+                          }
+
+                          function gb() {
+                            var bb;
+                            (rb.volume(), rb.ctx && rb.autoUnlock) && (null === (bb = rb._unlockAudio) || void 0 === bb || bb.call(rb))
+                          }
+                          lb && (rb._autoSuspend = () => ab > 0 ? Vb.Howler : lb())
+                        }, 6780: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            C: () => wb,
+                            c: () => Yb,
+                            g: () => Sb,
+                            j: () => kb,
+                            l: () => Tb,
+                            o: () => rb,
+                            s: () => Vb,
+                            v: () => Hb,
+                            x: () => Gb,
+                            z: () => Xb
+                          });
+                          const Yb = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+
+                          function Vb(bb) {
+                            try {
+                              return decodeURIComponent(bb.slice(1))
+                            } catch {
+                              return bb.slice(1)
+                            }
+                          }
+
+                          function Hb(bb) {
+                            return bb.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+                          }
+                          const Sb = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${Yb.source}`, "g");
+
+                          function rb(bb, Lb) {
+                            return 2 === bb.length ? Lb.replace(/^ (.*) $/, "$1") : Lb
+                          }
+
+                          function fb(bb) {
+                            return "" === bb.trim()
+                          }
+
+                          function mb(bb) {
+                            const Lb = [];
+                            for (const Qb of bb.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Lb.length > 0 && Lb[Lb.length - 1].endsWith("\\") ? Lb[Lb.length - 1] += `|${Qb}` : Lb.push(Qb);
+                            return Lb.map((bb => bb.trim().replaceAll("\\|", "|")))
+                          }
+                          const Ab = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+                          function Fb(bb) {
+                            const Lb = [],
+                              Qb = [{
+                                indent: -1,
+                                items: Lb
+                              }];
+                            let Yb = null;
+                            for (const Vb of bb) {
+                              const bb = Vb.match(Ab);
+                              if (!bb) {
+                                Yb && (Yb.text += ` ${Vb.trim()}`);
+                                continue
+                              }
+                              const Lb = bb[1].replace(/\t/g, "  ").length;
+                              for (; Lb <= Qb[Qb.length - 1].indent;) Qb.pop();
+                              Yb = {
+                                text: bb[3].trim(),
+                                children: []
+                              }, Qb[Qb.length - 1].items.push(Yb), Qb.push({
+                                indent: Lb,
+                                items: Yb.children
+                              })
+                            }
+                            return Lb
+                          }
+
+                          function wb(bb) {
+                            const Lb = bb.replace(/\r\n/g, "\n").split("\n"),
+                              Qb = [];
+                            let Yb = 0;
+                            for (; Yb < Lb.length;) {
+                              const bb = Lb[Yb];
+                              if (fb(bb)) {
+                                Yb++;
+                                continue
+                              }
+                              const Vb = bb.match(/^\s*```\s*(\w*)\s*$/);
+                              if (Vb) {
+                                const bb = [];
+                                for (Yb++; Yb < Lb.length && !/^\s*```\s*$/.test(Lb[Yb]);) bb.push(Lb[Yb]), Yb++;
+                                Yb++, Qb.push({
+                                  kind: "code",
+                                  lang: Vb[1] || "text",
+                                  code: bb.join("\n").replace(/\s+$/, "")
+                                });
+                                continue
+                              }
+                              const Sb = bb.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+                              if (Sb) {
+                                const bb = Sb[2].trim();
+                                Qb.push({
+                                  kind: "heading",
+                                  level: Sb[1].length,
+                                  text: bb,
+                                  anchor: Hb(bb)
+                                }), Yb++;
+                                continue
+                              }
+                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(bb)) {
+                                Qb.push({
+                                  kind: "rule"
+                                }), Yb++;
+                                continue
+                              }
+                              if (bb.trim().startsWith("|") && Yb + 1 < Lb.length && /^\s*\|[\s:|-]+\|\s*$/.test(Lb[Yb + 1])) {
+                                const Vb = mb(bb),
+                                  Hb = [];
+                                for (Yb += 2; Yb < Lb.length && Lb[Yb].trim().startsWith("|");) Hb.push(mb(Lb[Yb])), Yb++;
+                                Qb.push({
+                                  kind: "table",
+                                  header: Vb,
+                                  rows: Hb
+                                });
+                                continue
+                              }
+                              if (bb.startsWith(">")) {
+                                const bb = [];
+                                for (; Yb < Lb.length && Lb[Yb].startsWith(">");) bb.push(Lb[Yb].replace(/^>\s?/, "")), Yb++;
+                                Qb.push({
+                                  kind: "quote",
+                                  blocks: wb(bb.join("\n"))
+                                });
+                                continue
+                              }
+                              if (Ab.test(bb)) {
+                                const Vb = [],
+                                  Hb = /^\s*\d+\./.test(bb);
+                                for (; Yb < Lb.length && !fb(Lb[Yb]) && (Ab.test(Lb[Yb]) || /^\s+\S/.test(Lb[Yb]));) Vb.push(Lb[Yb]), Yb++;
+                                Qb.push({
+                                  kind: "list",
+                                  ordered: Hb,
+                                  items: Fb(Vb)
+                                });
+                                continue
+                              }
+                              const rb = [];
+                              for (; Yb < Lb.length && !fb(Lb[Yb]) && !/^\s*```/.test(Lb[Yb]) && !/^#{1,6}\s/.test(Lb[Yb]) && !Lb[Yb].startsWith(">") && !Ab.test(Lb[Yb]) && (!Lb[Yb].trim().startsWith("|") || 0 !== rb.length);) rb.push(Lb[Yb].trim()), Yb++;
+                              0 === rb.length && (rb.push(Lb[Yb].trim()), Yb++), Qb.push({
+                                kind: "paragraph",
+                                text: rb.join(" ")
+                              })
+                            }
+                            return Qb
+                          }
+
+                          function Xb(bb) {
+                            let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+                            const Qb = wb(bb);
+                            let Yb = "";
+                            const Vb = [],
+                              Hb = [],
+                              Sb = new Map;
+                            for (const mb of Qb) {
+                              if ("heading" === mb.kind) {
+                                var rb;
+                                const bb = (null !== (rb = Sb.get(mb.anchor)) && void 0 !== rb ? rb : 0) + 1;
+                                Sb.set(mb.anchor, bb), bb > 1 && (mb.anchor = `${mb.anchor}-${bb}`)
+                              }
+                              if ("heading" === mb.kind && 1 === mb.level && !Yb) {
+                                Yb = mb.text;
+                                continue
+                              }
+                              if ("heading" === mb.kind && mb.level <= Lb) {
+                                Hb.push({
+                                  heading: mb,
+                                  blocks: []
+                                });
+                                continue
+                              }
+                              const bb = Hb.at(-1);
+                              bb ? bb.blocks.push(mb) : Vb.push(mb)
+                            }
+                            const fb = bb => {
+                              for (;
+                                "rule" === (null === (Lb = bb.at(-1)) || void 0 === Lb ? void 0 : Lb.kind);) {
+                                var Lb;
+                                bb.pop()
+                              }
+                            };
+                            fb(Vb);
+                            for (const mb of Hb) fb(mb.blocks);
+                            return {
+                              title: Yb,
+                              intro: Vb,
+                              sections: Hb
+                            }
+                          }
+
+                          function Gb(bb) {
+                            return [{
+                              heading: null,
+                              blocks: bb.intro
+                            }, ...bb.sections.map((bb => ({
+                              heading: bb.heading,
+                              blocks: bb.blocks
+                            })))]
+                          }
+
+                          function Tb(bb) {
+                            return bb.flatMap((bb => "code" === bb.kind ? [bb] : "quote" === bb.kind ? Tb(bb.blocks) : []))
+                          }
+
+                          function kb(bb) {
+                            switch (bb.kind) {
+                              case "heading":
+                              case "paragraph":
+                                return bb.text;
+                              case "code":
+                                return bb.code;
+                              case "table":
+                                return [bb.header, ...bb.rows].map((bb => bb.join(" "))).join(" ");
+                              case "list": {
+                                const Lb = bb => bb.map((bb => `${bb.text} ${Lb(bb.children)}`)).join(" ");
+                                return Lb(bb.items)
+                              }
+                              case "quote":
+                                return bb.blocks.map(kb).join(" ");
+                              case "rule":
+                                return ""
+                            }
+                          }
+                        }, 6841: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            e: () => Vb,
+                            g: () => fb,
+                            h: () => Hb,
+                            k: () => Sb,
+                            l: () => rb,
+                            o: () => kb,
+                            q: () => Ab,
+                            s: () => Fb,
+                            w: () => Tb,
+                            z: () => Xb
+                          });
+                          var Yb = Qb(782);
+                          const Vb = 24e3,
+                            Hb = "/docs/llms.txt",
+                            Sb = `${Yb.e}${Hb}`,
+                            rb = "/llms.txt",
+                            fb = "/docs/llms-full.txt";
+
+                          function mb(bb) {
+                            return bb || "index"
+                          }
+
+                          function Ab(bb) {
+                            return `/docs/${mb(bb)}.md`
+                          }
+
+                          function Fb(bb, Lb) {
+                            return `/docs/${mb(bb)}/${Lb+1}.md`
+                          }
+                          const wb = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+
+                          function Xb(bb) {
+                            const Lb = wb.exec(bb);
+                            return null === Lb ? null : {
+                              name: Lb[1],
+                              part: void 0 === Lb[2] ? null : Number(Lb[2])
+                            }
+                          }
+                          const Gb = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+
+                          function Tb(bb) {
+                            const Lb = Gb.exec(bb);
+                            if (null === Lb) return null;
+                            const [, Qb = "", Yb] = Lb;
+                            return void 0 === Yb ? Ab(Qb) : Fb(Qb, Number(Yb) - 1)
+                          }
+
+                          function kb(bb) {
+                            return `/docsHtml/${mb(bb)}.html`
+                          }
+                        }, 6900: (bb, Lb, Qb) => {
+                          function Yb(bb) {
+                            return {
+                              notAfter: bb
+                            }
+                          }
+                          Qb.d(Lb, {
+                            e: () => fb,
+                            i: () => mb,
+                            k: () => rb,
+                            m: () => Yb,
+                            p: () => Vb,
+                            s: () => Hb,
+                            w: () => Sb,
+                            y: () => Ab,
+                            z: () => Fb
+                          });
+                          const Vb = Yb("\\w$."),
+                            Hb = Yb("\\w.,");
+
+                          function Sb(bb) {
+                            return Lb => fb(Lb, bb)
+                          }
+
+                          function rb(bb) {
+                            return Lb => !bb.test(Lb.input.slice(0, Lb.index))
+                          }
+
+                          function fb(bb, Lb) {
+                            return bb.index > 0 && new RegExp(`[${Lb}]`).test(bb.input[bb.index - 1])
+                          }
+
+                          function mb(bb, Lb, Qb) {
+                            return function(bb) {
+                              return void 0 !== bb && "function" !== typeof bb
+                            }(Qb) ? function(bb, Lb, Qb) {
+                              const Yb = Lb.flags.replace(/[gy]/g, ""),
+                                Vb = new RegExp(`[^${Qb}](?:${Lb.source})`, `${Yb}g`),
+                                Hb = [],
+                                Sb = Qb => {
+                                  const Yb = Qb.index + Qb[0].length;
+                                  return ("" === Qb[0] ? wb(bb, Lb, Yb) : Yb) - 1
+                                },
+                                rb = new RegExp(`(?:${Lb.source})`, `${Yb}y`).exec(bb);
+                              if (rb) {
+                                if (Hb.push(rb), !Lb.global) return Hb;
+                                Vb.lastIndex = Sb(rb)
+                              }
+                              for (let fb = Vb.exec(bb); fb; fb = Vb.exec(bb)) {
+                                const Qb = wb(bb, Lb, fb.index) - fb.index;
+                                if (fb[0] = fb[0].slice(Qb), fb.index += Qb, Hb.push(fb), !Lb.global) break;
+                                Vb.lastIndex = Sb(fb)
+                              }
+                              return Hb
+                            }(bb, Lb, Qb.notAfter) : function(bb, Lb, Qb) {
+                              const Yb = new RegExp(Lb.source, `${Lb.flags.replace(/[gy]/g,"")}g`),
+                                Vb = [];
+                              for (let Hb = Yb.exec(bb); Hb; Hb = Yb.exec(bb))
+                                if (!Qb || Qb(Hb)) {
+                                  if (Vb.push(Hb), !Lb.global) break;
+                                  "" === Hb[0] && (Yb.lastIndex = wb(bb, Lb, Yb.lastIndex))
+                                } else Yb.lastIndex = wb(bb, Lb, Hb.index);
+                              return Vb
+                            }(bb, Lb, Qb)
+                          }
+
+                          function Ab(bb, Lb, Qb, Yb) {
+                            let Vb = "",
+                              Hb = 0;
+                            for (const Sb of mb(bb, Lb, Qb)) Vb += bb.slice(Hb, Sb.index) + Yb(Sb), Hb = Sb.index + Sb[0].length;
+                            return Vb + bb.slice(Hb)
+                          }
+
+                          function Fb(bb, Lb, Qb) {
+                            const Yb = [];
+                            let Vb = 0;
+                            for (const Hb of mb(bb, Lb, Qb)) Yb.push(bb.slice(Vb, Hb.index)), Vb = Hb.index + Hb[0].length;
+                            return [...Yb, bb.slice(Vb)]
+                          }
+
+                          function wb(bb, Lb, Qb) {
+                            var Yb;
+                            return Qb + (Lb.unicode && (null !== (Yb = bb.codePointAt(Qb)) && void 0 !== Yb ? Yb : 0) > 65535 ? 2 : 1)
+                          }
+                        }, 6878: (bb, Lb, Qb) => {
+                          Qb.d(Lb, {
+                            e: () => Vb,
+                            g: () => Yb,
+                            k: () => Hb,
+                            l: () => fb,
+                            o: () => Sb
+                          });
+                          const Yb = ["sine", "triangle", "square", "sawtooth"],
+                            Vb = 55,
+                            Hb = {
+                              soft: {
+                                waveform: "sine",
+                                pitchHz: 300,
+                                glideSemitones: -.5,
+                                durationMs: 80,
+                                attackMs: 6,
+                                releaseMs: 18,
+                                lowpassHz: null,
+                                volume: .6,
+                                intonation: {
+                                  variationSemitones: 1.2,
+                                  declineSemitones: 1.5,
+                                  questionRiseSemitones: 3.5,
+                                  exclaimLiftSemitones: 1.5
+                                },
+                                syllableMs: 60
+                              },
+                              regular: {
+                                waveform: "triangle",
+                                pitchHz: 195,
+                                glideSemitones: -.6,
+                                durationMs: 70,
+                                attackMs: 2,
+                                releaseMs: 12,
+                                lowpassHz: null,
+                                volume: 1,
+                                intonation: {
+                                  variationSemitones: 1.5,
+                                  declineSemitones: 2,
+                                  questionRiseSemitones: 4,
+                                  exclaimLiftSemitones: 2
+                                },
+                                syllableMs: 52
+                              },
+                              dark: {
+                                waveform: "sawtooth",
+                                pitchHz: 80,
+                                glideSemitones: -.6,
+                                durationMs: 85,
+                                attackMs: 6,
+                                releaseMs: 16,
+                                lowpassHz: 420,
+                                volume: 1.05,
+                                intonation: {
+                                  variationSemitones: 1,
+                                  declineSemitones: 3.5,
+                                  questionRiseSemitones: 2.5,
+                                  exclaimLiftSemitones: 1
+                                },
+                                syllableMs: 64
+                              },
+                              "high-pitched": {
+                                waveform: "triangle",
+                                pitchHz: 300,
+                                glideSemitones: -.8,
+                                durationMs: 55,
+                                attackMs: 2,
+                                releaseMs: 10,
+                                lowpassHz: null,
+                                volume: .8,
+                                intonation: {
+                                  variationSemitones: 2.2,
+                                  declineSemitones: 2,
+                                  questionRiseSemitones: 5,
+                                  exclaimLiftSemitones: 3
+                                },
+                                syllableMs: 44
+                              },
+                              gruff: {
+                                waveform: "sawtooth",
+                                pitchHz: 105,
+                                glideSemitones: -.8,
+                                durationMs: 75,
+                                attackMs: 4,
+                                releaseMs: 14,
+                                lowpassHz: 900,
+                                volume: .85,
+                                intonation: {
+                                  variationSemitones: 1.2,
+                                  declineSemitones: 3,
+                                  questionRiseSemitones: 3,
+                                  exclaimLiftSemitones: 2
+                                },
+                                syllableMs: 58
+                              },
+                              lively: {
+                                waveform: "square",
+                                pitchHz: 230,
+                                glideSemitones: .6,
+                                durationMs: 55,
+                                attackMs: 2,
+                                releaseMs: 10,
+                                lowpassHz: 2400,
+                                volume: .5,
+                                intonation: {
+                                  variationSemitones: 2.6,
+                                  declineSemitones: 1.5,
+                                  questionRiseSemitones: 5,
+                                  exclaimLiftSemitones: 3.5
+                                },
+                                syllableMs: 44
+                              },
+                              posh: {
+                                waveform: "triangle",
+                                pitchHz: 175,
+                                glideSemitones: 1.2,
+                                durationMs: 90,
+                                attackMs: 6,
+                                releaseMs: 20,
+                                lowpassHz: 2e3,
+                                volume: 1,
+                                intonation: {
+                                  variationSemitones: 2,
+                                  declineSemitones: 4,
+                                  questionRiseSemitones: 5,
+                                  exclaimLiftSemitones: 2.5
+                                },
+                                syllableMs: 60
+                              },
+                              mechanical: {
+                                waveform: "square",
+                                pitchHz: 140,
+                                glideSemitones: 0,
+                                durationMs: 60,
+                                attackMs: 0,
+                                releaseMs: 4,
+                                lowpassHz: 1400,
+                                volume: .55,
+                                intonation: {
+                                  variationSemitones: 0,
+                                  declineSemitones: 0,
+                                  questionRiseSemitones: 0,
+                                  exclaimLiftSemitones: 0
+                                },
+                                syllableMs: 62
+                              }
+                            };
+
+                          function Sb(bb) {
+                            return "string" !== typeof bb ? bb : Object.hasOwn(Hb, bb) ? Hb[bb] : null
+                          }
+
+                          function rb(bb, Lb, Qb) {
+                            return Math.min(Qb, Math.max(Lb, bb))
+                          }
+
+                          function fb(bb) {
+                            const Lb = rb(bb.durationMs, 10, 500),
+                              Qb = rb(bb.attackMs, 0, Lb),
+                              {
+                                intonation: Vb
+                              } = bb;
+                            return {
+                              waveform: Yb.includes(bb.waveform) ? bb.waveform : "sine",
+                              pitchHz: rb(bb.pitchHz, 20, 4e3),
+                              glideSemitones: rb(bb.glideSemitones, -24, 24),
+                              durationMs: Lb,
+                              attackMs: Qb,
+                              releaseMs: rb(bb.releaseMs, 0, Lb - Qb),
+                              lowpassHz: null === bb.lowpassHz ? null : rb(bb.lowpassHz, 20, 2e4),
+                              volume: rb(bb.volume, 0, 2),
+                              intonation: {
+                                variationSemitones: rb(Vb.variationSemitones, 0, 6),
+                                declineSemitones: rb(Vb.declineSemitones, 0, 12),
+                                questionRiseSemitones: rb(Vb.questionRiseSemitones, 0, 12),
+                                exclaimLiftSemitones: rb(Vb.exclaimLiftSemitones, 0, 12)
+                              },
+                              syllableMs: rb(bb.syllableMs, 25, 200)
+                            }
+                          }
+                        }
+                      }; Object.freeze(modules);
+                      for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,560 +1,703 @@
 export const id = 71;
 export const ids = [71];
 export const modules = {
-  43006: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      recoverReplayTails: () => dF
+  43713: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      recoverReplayTails: () => Ob
     });
-    var KF = IF(42919),
-      sF = IF(49),
-      AF = IF(42903),
-      uF = IF(42880),
-      iF = IF(42915),
-      bF = IF(1413);
-    const oF = 35e3;
-    async function rF(FF, cF, IF) {
-      const KF = {
-          token: FF.token,
-          sequence: cF
+    var Yb = Qb(43597),
+      Vb = Qb(40),
+      Hb = Qb(43584),
+      Sb = Qb(43557),
+      rb = Qb(43593),
+      fb = Qb(1497);
+    const mb = 35e3;
+    async function Ab(bb, Lb, Qb) {
+      const Yb = {
+          token: bb.token,
+          sequence: Lb
         },
-        sF = (0, bF.A)(oF),
-        AF = void 0 === IF ? sF : (0, bF.r)([IF, sF]);
-      let uF = !1;
+        Vb = (0, fb.w)(mb),
+        Hb = void 0 === Qb ? Vb : (0, fb.n)([Qb, Vb]);
+      let Sb = !1;
       try {
-        const cF = await fetch(FF.releaseUrl, {
+        const Lb = await fetch(bb.releaseUrl, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: JSON.stringify(KF),
-          signal: AF
+          body: JSON.stringify(Yb),
+          signal: Hb
         });
-        if (503 === cF.status) {
+        if (503 === Lb.status) {
           const {
-            reason: FF
-          } = await cF.json();
-          uF = "release_retrying" === FF || "shutting_down" === FF
+            reason: bb
+          } = await Lb.json();
+          Sb = "release_retrying" === bb || "shutting_down" === bb
         }
-        if (!cF.ok) throw new Error(`HTTP ${cF.status}`);
-        const IF = await cF.json();
-        return "stored" === IF.outcome ? IF.stored : null
-      } catch (iF) {
-        if (AF.aborted || uF) throw iF;
-        return console.warn(`Session replay couldn't ask the part joiner about video segment ${cF}; uploading it from the journal.`, iF), null
+        if (!Lb.ok) throw new Error(`HTTP ${Lb.status}`);
+        const Qb = await Lb.json();
+        return "stored" === Qb.outcome ? Qb.stored : null
+      } catch (rb) {
+        if (Hb.aborted || Sb) throw rb;
+        return console.warn(`Session replay couldn't ask the part joiner about video segment ${Lb}; uploading it from the journal.`, rb), null
       }
     }
-    var GF = IF(42932),
-      kF = IF(42973),
-      QF = IF(6069),
-      YF = IF(42935);
-    async function zF(FF, cF, IF) {
-      if (!FF.mayStartUpload()) return "retryLater";
+    var Fb = Qb(43617),
+      wb = Qb(43670),
+      Xb = Qb(6334),
+      Gb = Qb(43706);
+    var Tb = Qb(43626);
+    async function kb(bb, Lb, Qb) {
+      if (!bb.mayStartUpload()) return "retryLater";
       const {
-        kind: KF,
-        sequence: sF,
-        contentType: AF
-      } = IF;
-      let uF;
+        kind: Yb,
+        sequence: Vb,
+        contentType: Hb
+      } = Qb;
+      let Sb;
       try {
-        uF = await IF.bytes()
-      } catch (iF) {
-        return console.warn(`Session replay couldn't mux late ${KF} segment ${sF}; skipping it.`, iF), "refused"
+        Sb = await Qb.bytes()
+      } catch (rb) {
+        return console.warn(`Session replay couldn't mux late ${Yb} segment ${Vb}; skipping it.`, rb), "refused"
       }
       try {
-        const IF = FF.transportFor(cF),
-          iF = await IF.requestPutUrl({
-            uploadToken: cF.uploadToken,
-            kind: KF,
-            sequence: sF,
-            contentType: AF,
-            byteLength: uF.byteLength,
+        const Qb = bb.transportFor(Lb),
+          rb = await Qb.requestPutUrl({
+            uploadToken: Lb.uploadToken,
+            kind: Yb,
+            sequence: Vb,
+            contentType: Hb,
+            byteLength: Sb.byteLength,
             late: !0
           });
-        return "rejected" in iF ? (console.warn(`Session replay late ${KF} segment ${sF} refused: ${iF.reason}`), iF.retryable ? "retryLater" : "refused") : (await IF.put(iF.uploadUrl, uF, AF, iF.ifNoneMatch), "uploaded")
-      } catch (iF) {
-        return console.warn(`Session replay late ${KF} segment ${sF} upload failed; trying again later.`, iF), "retryLater"
+        return "rejected" in rb ? (console.warn(`Session replay late ${Yb} segment ${Vb} refused: ${rb.reason}`), rb.retryable ? "retryLater" : "refused") : (await Qb.put(rb.uploadUrl, Sb, Hb, rb.ifNoneMatch), "uploaded")
+      } catch (rb) {
+        return console.warn(`Session replay late ${Yb} segment ${Vb} upload failed; trying again later.`, rb), "retryLater"
       }
     }
-    async function BF(FF, cF, IF) {
-      var KF;
-      const sF = FF.nowMs(),
-        AF = (null !== (KF = IF.domSegments) && void 0 !== KF ? KF : []).filter((FF => FF.endMs <= sF));
-      for (const uF of [...IF.videoSegments, ...IF.telemetrySegments, ...AF]) IF.endedAtMs = Math.max(IF.endedAtMs, uF.endMs);
-      for (const uF of (0, YF.f)({
-          uploadToken: cF.uploadToken,
-          manifest: IF,
+    async function ib(bb, Lb, Qb) {
+      var Yb;
+      const Vb = bb.nowMs(),
+        Hb = (null !== (Yb = Qb.domSegments) && void 0 !== Yb ? Yb : []).filter((bb => bb.endMs <= Vb));
+      for (const Sb of [...Qb.videoSegments, ...Qb.telemetrySegments, ...Hb]) Qb.endedAtMs = Math.max(Qb.endedAtMs, Sb.endMs);
+      for (const Sb of (0, Tb.h)({
+          uploadToken: Lb.uploadToken,
+          manifest: Qb,
           creatorGrants: [],
           late: !0
         })) {
-        const IF = await FF.postManifest(cF, uF);
-        if ("uploaded" !== IF) return IF
+        const Qb = await bb.postManifest(Lb, Sb);
+        if ("uploaded" !== Qb) return Qb
       }
       return "uploaded"
     }
-    var JF = IF(43014),
-      SF = IF(43028),
-      VF = IF(43087),
-      tF = IF(43122),
-      RF = IF(43102);
-    class pF {
-      constructor(FF, cF, IF, KF, sF) {
-        this.frameDurationS = IF, this.onFragment = sF, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = cF, this.lastTimestampUs = cF;
-        const AF = FF => {
-          this.boxes.push(FF)
+    var ab = Qb(43717),
+      lb = Qb(43730),
+      Nb = Qb(43771),
+      sb = Qb(43802),
+      xb = Qb(43782);
+    class zb {
+      constructor(bb, Lb, Qb, Yb, Vb) {
+        this.frameDurationS = Qb, this.onFragment = Vb, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = Lb, this.lastTimestampUs = Lb;
+        const Hb = bb => {
+          this.boxes.push(bb)
         };
-        this.output = new JF.d({
-          format: new SF.h({
+        this.output = new ab.c({
+          format: new lb.f({
             fastStart: "fragmented",
-            minimumFragmentDuration: KF,
-            onFtyp: AF,
-            onMoov: AF,
-            onMoof: AF,
-            onMdat: FF => {
-              AF(FF), this.fragmentDone()
+            minimumFragmentDuration: Yb,
+            onFtyp: Hb,
+            onMoov: Hb,
+            onMoof: Hb,
+            onMdat: bb => {
+              Hb(bb), this.fragmentDone()
             }
           }),
-          target: new VF.d
-        }), this.source = new tF.h(FF), this.output.addVideoTrack(this.source), this.pending = this.output.start()
+          target: new Nb.h
+        }), this.source = new sb.j(bb), this.output.addVideoTrack(this.source), this.pending = this.output.start()
       }
       get durationUs() {
         return this.lastTimestampUs - this.firstTimestampUs
       }
-      add(FF, cF) {
-        const IF = new Uint8Array(FF.byteLength);
-        FF.copyTo(IF), this.addData(IF, FF.type, FF.timestamp, cF)
+      add(bb, Lb) {
+        const Qb = new Uint8Array(bb.byteLength);
+        bb.copyTo(Qb), this.addData(Qb, bb.type, bb.timestamp, Lb)
       }
-      addData(FF, cF, IF, KF) {
-        const sF = new RF.b(FF, cF, (IF - this.firstTimestampUs) / 1e6, this.frameDurationS),
-          AF = 0 === this.chunkCount++;
-        this.lastTimestampUs = Math.max(this.lastTimestampUs, IF), this.pending = this.pending.then((() => (this.addingTimestampUs = IF, this.source.add(sF, AF ? {
-          decoderConfig: KF
+      addData(bb, Lb, Qb, Yb) {
+        const Vb = new xb.b(bb, Lb, (Qb - this.firstTimestampUs) / 1e6, this.frameDurationS),
+          Hb = 0 === this.chunkCount++;
+        this.lastTimestampUs = Math.max(this.lastTimestampUs, Qb), this.pending = this.pending.then((() => (this.addingTimestampUs = Qb, this.source.add(Vb, Hb ? {
+          decoderConfig: Yb
         } : void 0))))
       }
       async finish() {
         await this.pending, this.addingTimestampUs = null, await this.output.finalize()
       }
       fragmentDone() {
-        var FF;
-        const cF = fF(this.boxes);
+        var bb;
+        const Lb = Pb(this.boxes);
         this.boxes = [], this.onFragment({
-          bytes: cF,
-          endUs: null !== (FF = this.addingTimestampUs) && void 0 !== FF ? FF : this.lastTimestampUs + 1e6 * this.frameDurationS
+          bytes: Lb,
+          endUs: null !== (bb = this.addingTimestampUs) && void 0 !== bb ? bb : this.lastTimestampUs + 1e6 * this.frameDurationS
         })
       }
     }
 
-    function fF(FF) {
-      const cF = new Uint8Array(FF.reduce(((FF, cF) => FF + cF.byteLength), 0));
-      let IF = 0;
-      for (const KF of FF) cF.set(KF, IF), IF += KF.byteLength;
-      return cF
+    function Pb(bb) {
+      const Lb = new Uint8Array(bb.reduce(((bb, Lb) => bb + Lb.byteLength), 0));
+      let Qb = 0;
+      for (const Yb of bb) Lb.set(Yb, Qb), Qb += Yb.byteLength;
+      return Lb
     }
-    IF(42909);
+    Qb(43589);
 
-    function MF(FF, cF, IF, KF) {
-      const sF = FF / 1e3 + IF;
+    function gb(bb, Lb, Qb, Yb) {
+      const Vb = bb / 1e3 + Qb;
       return {
-        startMs: sF,
-        endMs: sF + cF / 1e3 + 1e3 / KF
+        startMs: Vb,
+        endMs: Vb + Lb / 1e3 + 1e3 / Yb
       }
     }
-    const eF = 2,
-      DF = 18e5;
+    const Jb = 2,
+      eb = 18e5;
 
-    function LF(FF, cF) {
-      const IF = cF[cF.length - 1].timestampUs - FF.firstTimestampUs,
+    function Kb(bb, Lb) {
+      const Qb = Lb[Lb.length - 1].timestampUs - bb.firstTimestampUs,
         {
-          startMs: KF,
-          endMs: sF
-        } = MF(FF.firstTimestampUs, IF, FF.epochOffsetMs, FF.fps);
+          startMs: Yb,
+          endMs: Vb
+        } = gb(bb.firstTimestampUs, Qb, bb.epochOffsetMs, bb.fps);
       return {
-        startMs: Math.round(KF),
-        endMs: Math.round(sF),
-        width: FF.width,
-        height: FF.height,
-        codec: FF.codec
+        startMs: Math.round(Yb),
+        endMs: Math.round(Vb),
+        width: bb.width,
+        height: bb.height,
+        codec: bb.codec
       }
     }
-    async function CF(FF, cF) {
-      const IF = [],
-        KF = new pF(FF.containerCodec, FF.firstTimestampUs, 1 / FF.fps, eF, (FF => {
+    async function pb(bb, Lb) {
+      const Qb = [],
+        Yb = new zb(bb.containerCodec, bb.firstTimestampUs, 1 / bb.fps, Jb, (bb => {
           let {
-            bytes: cF
-          } = FF;
-          IF.push(cF)
+            bytes: Lb
+          } = bb;
+          Qb.push(Lb)
         }));
-      for (const sF of cF) KF.addData(sF.data, sF.key ? "key" : "delta", sF.timestampUs, FF.decoderConfig);
-      return await KF.finish(), fF(IF).buffer
+      for (const Vb of Lb) Yb.addData(Vb.data, Vb.key ? "key" : "delta", Vb.timestampUs, bb.decoderConfig);
+      return await Yb.finish(), Pb(Qb).buffer
     }
 
-    function xF(FF, cF, IF) {
-      var KF;
-      const sF = null === (KF = FF.videoProgress) || void 0 === KF ? void 0 : KF.find((FF => FF.segmentId === cF));
-      return void 0 !== sF && (null === IF || sF.partsLanded > IF.partsLanded) ? sF : IF
+    function Mb(bb, Lb, Qb) {
+      var Yb;
+      const Vb = null === (Yb = bb.videoProgress) || void 0 === Yb ? void 0 : Yb.find((bb => bb.segmentId === Lb));
+      return void 0 !== Vb && (null === Qb || Vb.partsLanded > Qb.partsLanded) ? Vb : Qb
     }
-    const aF = 6e5;
-    async function qF(FF, cF) {
-      const IF = {
-        recordingId: cF.recordingId,
+    const ob = 6e5;
+    async function jb(bb, Lb) {
+      const Qb = {
+        recordingId: Lb.recordingId,
         outcome: "nothing",
         videoSegments: 0,
         telemetrySegments: 0,
-        domSegments: 0
+        domSegments: 0,
+        timelineEvents: 0
       };
-      if (FF.nowMs() > FF.lateUploadUntilMs(cF) - aF) return {
-        ...IF,
+      if (bb.nowMs() > bb.lateUploadUntilMs(Lb) - ob) return {
+        ...Qb,
         outcome: "expired"
       };
-      const KF = new Set;
-      let sF;
+      const Yb = new Set;
+      let Vb;
       try {
-        sF = await async function(FF, cF, IF, KF) {
+        Vb = await async function(bb, Lb, Qb, Yb) {
           const {
-            partJoiner: sF
-          } = cF;
-          if (void 0 === sF) return IF;
-          const AF = FF.nowMs() > cF.manifest.endedAtMs + DF,
-            uF = new Map;
+            partJoiner: Vb
+          } = Lb;
+          if (void 0 === Vb) return Qb;
+          const Hb = bb.nowMs() > Lb.manifest.endedAtMs + eb,
+            Sb = new Map;
           for (const {
-              header: bF,
-              sequence: oF,
-              progress: rF
+              header: fb,
+              sequence: mb,
+              progress: Ab
             }
-            of IF.video)
-            if (null !== oF && null === xF(cF, bF.segmentId, rF)) {
-              let cF;
+            of Qb.video)
+            if (null !== mb && null === Mb(Lb, fb.segmentId, Ab)) {
+              let Lb;
               try {
-                cF = await FF.releaseJoined(sF, oF)
-              } catch (iF) {
-                if (!AF) {
-                  KF.add(bF.segmentId);
+                Lb = await bb.releaseJoined(Vb, mb)
+              } catch (rb) {
+                if (!Hb) {
+                  Yb.add(fb.segmentId);
                   continue
                 }
-                console.warn(`Session replay's part joiner didn't answer about video segment ${oF} in time; uploading it from the journal.`, iF), cF = null
+                console.warn(`Session replay's part joiner didn't answer about video segment ${mb} in time; uploading it from the journal.`, rb), Lb = null
               }
-              null !== cF && uF.set(bF.segmentId, cF)
+              null !== Lb && Sb.set(fb.segmentId, Lb)
             } return {
-            ...IF,
-            joined: uF
+            ...Qb,
+            joined: Sb
           }
-        }(FF, cF, await FF.store.read(cF), KF)
-      } catch (JF) {
-        return console.warn(`Session replay couldn't read what an earlier page load left of ${cF.recordingId}; trying again later.`, JF), {
-          ...IF,
+        }(bb, Lb, await bb.store.read(Lb), Yb)
+      } catch (sb) {
+        return console.warn(`Session replay couldn't read what an earlier page load left of ${Lb.recordingId}; trying again later.`, sb), {
+          ...Qb,
           outcome: "retryLater"
         }
       }
-      const AF = [],
-        uF = {
-          ...cF.manifest,
+      const Hb = [],
+        Sb = {
+          ...Lb.manifest,
           videoSegments: [],
           telemetrySegments: [],
-          ...sF.dom.length + sF.domTails.length > 0 ? {
-            domSegments: AF
+          ...Vb.dom.length + Vb.domTails.length > 0 ? {
+            domSegments: Hb
           } : {}
         },
-        iF = () => uF.videoSegments.length + uF.telemetrySegments.length + AF.length > 0,
-        bF = function(FF, cF) {
-          let IF = FF.video.reduce(((FF, cF) => {
+        rb = () => Sb.videoSegments.length + Sb.telemetrySegments.length + Hb.length > 0,
+        fb = function(bb, Lb) {
+          let Qb = bb.video.reduce(((bb, Lb) => {
             let {
-              sequence: IF
-            } = cF;
-            return null === IF ? FF : Math.max(FF, IF + 1)
-          }), cF.nextVideoSequence);
+              sequence: Qb
+            } = Lb;
+            return null === Qb ? bb : Math.max(bb, Qb + 1)
+          }), Lb.nextVideoSequence);
           return {
-            segments: [...FF.video].sort(((FF, cF) => FF.header.segmentId - cF.header.segmentId)).map((KF => {
-              var sF, AF, uF;
+            segments: [...bb.video].sort(((bb, Lb) => bb.header.segmentId - Lb.header.segmentId)).map((Yb => {
+              var Vb, Hb, Sb;
               let {
-                header: iF,
-                sequence: bF,
-                progress: oF,
-                chunks: rF
-              } = KF;
-              const GF = xF(cF, iF.segmentId, oF),
-                kF = null === (sF = FF.joined) || void 0 === sF ? void 0 : sF.get(iF.segmentId),
-                QF = null !== bF && void 0 !== kF ? {
-                  sequence: bF,
-                  ...kF.meta
-                } : null !== bF && null !== GF ? {
-                  sequence: bF,
-                  ...GF.meta,
-                  startMs: Math.round(GF.meta.startMs),
-                  endMs: Math.round(GF.meta.endMs),
-                  parts: GF.partsLanded
+                header: rb,
+                sequence: fb,
+                progress: mb,
+                chunks: Ab
+              } = Yb;
+              const Fb = Mb(Lb, rb.segmentId, mb),
+                wb = null === (Vb = bb.joined) || void 0 === Vb ? void 0 : Vb.get(rb.segmentId),
+                Xb = null !== fb && void 0 !== wb ? {
+                  sequence: fb,
+                  ...wb.meta
+                } : null !== fb && null !== Fb ? {
+                  sequence: fb,
+                  ...Fb.meta,
+                  startMs: Math.round(Fb.meta.startMs),
+                  endMs: Math.round(Fb.meta.endMs),
+                  parts: Fb.partsLanded
                 } : null,
-                YF = null !== (AF = null !== (uF = null === kF || void 0 === kF ? void 0 : kF.completeUntilUs) && void 0 !== uF ? uF : null === GF || void 0 === GF ? void 0 : GF.completeUntilUs) && void 0 !== AF ? AF : null,
-                zF = function(FF) {
-                  const cF = [...FF].sort(((FF, cF) => FF.index - cF.index)),
-                    IF = [];
-                  for (const KF of cF) {
-                    if (0 === IF.length ? !KF.key : KF.index !== IF[0].index + IF.length) break;
-                    IF.push(KF)
+                Gb = null !== (Hb = null !== (Sb = null === wb || void 0 === wb ? void 0 : wb.completeUntilUs) && void 0 !== Sb ? Sb : null === Fb || void 0 === Fb ? void 0 : Fb.completeUntilUs) && void 0 !== Hb ? Hb : null,
+                Tb = function(bb) {
+                  const Lb = [...bb].sort(((bb, Lb) => bb.index - Lb.index)),
+                    Qb = [];
+                  for (const Yb of Lb) {
+                    if (0 === Qb.length ? !Yb.key : Yb.index !== Qb[0].index + Qb.length) break;
+                    Qb.push(Yb)
                   }
-                  return IF
-                }(null === YF ? rF : rF.filter((FF => FF.timestampUs >= YF))),
-                BF = 0 === zF.length ? null : {
-                  sequence: IF++,
+                  return Qb
+                }(null === Gb ? Ab : Ab.filter((bb => bb.timestampUs >= Gb))),
+                kb = 0 === Tb.length ? null : {
+                  sequence: Qb++,
                   header: {
-                    ...iF,
-                    firstTimestampUs: zF[0].timestampUs
+                    ...rb,
+                    firstTimestampUs: Tb[0].timestampUs
                   },
-                  chunks: zF
+                  chunks: Tb
                 };
               return {
-                segmentId: iF.segmentId,
-                landed: QF,
-                tail: BF
+                segmentId: rb.segmentId,
+                landed: Xb,
+                tail: kb
               }
             })),
-            nextSequence: IF
+            nextSequence: Qb
           }
-        }(sF, cF),
-        oF = function(FF, cF) {
-          var IF;
-          let KF = FF.dom.reduce(((FF, cF) => {
+        }(Vb, Lb),
+        mb = function(bb, Lb) {
+          var Qb;
+          let Yb = bb.dom.reduce(((bb, Lb) => {
             let {
-              sequence: IF
-            } = cF;
-            return Math.max(FF, IF + 1)
-          }), null !== (IF = cF.nextDomSequence) && void 0 !== IF ? IF : 0);
-          const sF = [...FF.domTails].sort(((FF, cF) => FF.chunkIndex - cF.chunkIndex || FF.fromChar - cF.fromChar)),
-            AF = [];
-          for (const uF of sF) {
-            const FF = AF[AF.length - 1],
-              cF = (null === FF || void 0 === FF ? void 0 : FF.chunkIndex) === uF.chunkIndex;
-            uF.fromChar === (cF ? FF.text.length : 0) && (cF ? (FF.text += uF.text, FF.last = uF) : AF.push({
-              chunkIndex: uF.chunkIndex,
-              sequence: KF++,
-              text: uF.text,
-              last: uF
+              sequence: Qb
+            } = Lb;
+            return Math.max(bb, Qb + 1)
+          }), null !== (Qb = Lb.nextDomSequence) && void 0 !== Qb ? Qb : 0);
+          const Vb = [...bb.domTails].sort(((bb, Lb) => bb.chunkIndex - Lb.chunkIndex || bb.fromChar - Lb.fromChar)),
+            Hb = [];
+          for (const Sb of Vb) {
+            const bb = Hb[Hb.length - 1],
+              Lb = (null === bb || void 0 === bb ? void 0 : bb.chunkIndex) === Sb.chunkIndex;
+            Sb.fromChar === (Lb ? bb.text.length : 0) && (Lb ? (bb.text += Sb.text, bb.last = Sb) : Hb.push({
+              chunkIndex: Sb.chunkIndex,
+              sequence: Yb++,
+              text: Sb.text,
+              last: Sb
             }))
           }
           return {
-            tails: AF,
-            nextSequence: KF
+            tails: Hb,
+            nextSequence: Yb
           }
-        }(sF, cF),
-        rF = {
+        }(Vb, Lb),
+        Ab = {
           videoSegmentIds: [],
           telemetrySequences: [],
           domSequences: [],
-          domTailChunks: []
+          domTailChunks: [],
+          timelineUuids: []
         };
-      let GF = !1;
-      const kF = async sF => {
-        if (iF()) {
-          const iF = await BF(FF, cF, uF);
-          if ("retryLater" === sF && "uploaded" === iF) try {
-            var AF;
-            const IF = oF.tails.find((FF => {
-                let {
-                  chunkIndex: cF
-                } = FF;
-                return !rF.domTailChunks.includes(cF)
-              })),
-              KF = null !== (AF = null === IF || void 0 === IF ? void 0 : IF.sequence) && void 0 !== AF ? AF : oF.nextSequence;
-            await FF.store.forgetSent({
-              ...cF,
-              nextVideoSequence: bF.nextSequence,
-              nextDomSequence: KF
-            }, rF)
-          } catch (JF) {
-            console.warn(`Session replay couldn't drop what it sent of ${cF.recordingId} from its journal.`, JF)
+      let Fb = !1;
+      const wb = async () => {
+        if (0 !== Ab.timelineUuids.length) try {
+          await bb.store.forgetSent(Lb, {
+            videoSegmentIds: [],
+            telemetrySequences: [],
+            domSequences: [],
+            domTailChunks: [],
+            timelineUuids: [],
+            timelineUuids: Ab.timelineUuids
+          })
+        } catch (sb) {
+          console.warn(`Session replay couldn't drop the timeline events it sent of ${Lb.recordingId} from its journal.`, sb)
+        }
+      }, Xb = async Vb => {
+        let Hb = !1;
+        if (rb()) {
+          const rb = await ib(bb, Lb, Sb);
+          if ("retryLater" === Vb && "uploaded" === rb) {
+            Hb = !0;
+            try {
+              var Fb;
+              const Qb = mb.tails.find((bb => {
+                  let {
+                    chunkIndex: Lb
+                  } = bb;
+                  return !Ab.domTailChunks.includes(Lb)
+                })),
+                Yb = null !== (Fb = null === Qb || void 0 === Qb ? void 0 : Qb.sequence) && void 0 !== Fb ? Fb : mb.nextSequence;
+              await bb.store.forgetSent({
+                ...Lb,
+                nextVideoSequence: fb.nextSequence,
+                nextDomSequence: Yb
+              }, Ab)
+            } catch (sb) {
+              console.warn(`Session replay couldn't drop what it sent of ${Lb.recordingId} from its journal.`, sb)
+            }
           }
-          if ("refused" === iF && KF.size > 0) return {
-            ...IF,
+          if ("refused" === rb && Yb.size > 0) return {
+            ...Qb,
             outcome: "refused"
           }
         }
-        return {
-          ...IF,
-          outcome: sF
+        return "retryLater" !== Vb || Hb || await wb(), {
+          ...Qb,
+          outcome: Vb
         }
       };
       for (const {
-          segmentId: BF,
-          landed: SF,
-          tail: VF
+          segmentId: Gb,
+          landed: ib,
+          tail: xb
         }
-        of bF.segments)
-        if (!KF.has(BF)) {
-          if (null !== SF && uF.videoSegments.push(SF), null !== VF) {
-            const KF = await zF(FF, cF, {
+        of fb.segments)
+        if (!Yb.has(Gb)) {
+          if (null !== ib && Sb.videoSegments.push(ib), null !== xb) {
+            const Yb = await kb(bb, Lb, {
               kind: "video",
-              sequence: VF.sequence,
+              sequence: xb.sequence,
               contentType: "video/mp4",
-              bytes: () => FF.mux(VF.header, VF.chunks)
+              bytes: () => bb.mux(xb.header, xb.chunks)
             });
-            if ("retryLater" === KF) return await kF(KF);
-            "refused" === KF ? GF = !0 : (uF.videoSegments.push({
-              sequence: VF.sequence,
-              ...LF(VF.header, VF.chunks)
-            }), IF.videoSegments++)
+            if ("retryLater" === Yb) return await Xb(Yb);
+            "refused" === Yb ? Fb = !0 : (Sb.videoSegments.push({
+              sequence: xb.sequence,
+              ...Kb(xb.header, xb.chunks)
+            }), Qb.videoSegments++)
           }
-          rF.videoSegmentIds.push(BF)
-        } const QF = [...sF.telemetry].sort(((FF, cF) => FF.sequence - cF.sequence));
-      for (const BF of QF) {
-        const KF = BF.landed ? "uploaded" : await zF(FF, cF, {
+          Ab.videoSegmentIds.push(Gb)
+        } const Tb = [...Vb.telemetry].sort(((bb, Lb) => bb.sequence - Lb.sequence));
+      for (const Gb of Tb) {
+        const Yb = Gb.landed ? "uploaded" : await kb(bb, Lb, {
           kind: "telemetry",
-          sequence: BF.sequence,
+          sequence: Gb.sequence,
           contentType: "application/octet-stream",
-          bytes: async () => BF.bytes
+          bytes: async () => Gb.bytes
         });
-        if ("retryLater" === KF) return await kF(KF);
-        rF.telemetrySequences.push(BF.sequence), "refused" !== KF ? (uF.telemetrySegments.push({
-          sequence: BF.sequence,
-          startMs: Math.round(BF.startMs),
-          endMs: Math.round(BF.endMs)
-        }), IF.telemetrySegments++) : GF = !0
+        if ("retryLater" === Yb) return await Xb(Yb);
+        Ab.telemetrySequences.push(Gb.sequence), "refused" !== Yb ? (Sb.telemetrySegments.push({
+          sequence: Gb.sequence,
+          startMs: Math.round(Gb.startMs),
+          endMs: Math.round(Gb.endMs)
+        }), Qb.telemetrySegments++) : Fb = !0
       }
-      const YF = [...sF.dom].sort(((FF, cF) => FF.sequence - cF.sequence));
+      const ab = [...Vb.dom].sort(((bb, Lb) => bb.sequence - Lb.sequence));
       for (const {
-          sequence: BF,
-          chunk: SF,
-          bytes: VF
+          sequence: Gb,
+          chunk: ib,
+          bytes: xb
         }
-        of YF) {
-        const KF = null === VF ? "uploaded" : await zF(FF, cF, {
+        of ab) {
+        const Yb = null === xb ? "uploaded" : await kb(bb, Lb, {
           kind: "dom",
-          sequence: BF,
+          sequence: Gb,
           contentType: "application/octet-stream",
-          bytes: async () => VF
+          bytes: async () => xb
         });
-        if ("retryLater" === KF) return await kF(KF);
-        rF.domSequences.push(BF), AF.push({
-          sequence: BF,
-          ...SF
-        }), "uploaded" === KF && IF.domSegments++
+        if ("retryLater" === Yb) return await Xb(Yb);
+        Ab.domSequences.push(Gb), Hb.push({
+          sequence: Gb,
+          ...ib
+        }), "uploaded" === Yb && Qb.domSegments++
       }
       for (const {
-          chunkIndex: BF,
-          sequence: SF,
-          text: VF,
-          last: tF
+          chunkIndex: Gb,
+          sequence: ib,
+          text: xb,
+          last: zb
         }
-        of oF.tails) {
-        let KF;
-        const sF = await zF(FF, cF, {
+        of mb.tails) {
+        let Yb;
+        const Vb = await kb(bb, Lb, {
           kind: "dom",
-          sequence: SF,
+          sequence: ib,
           contentType: "application/octet-stream",
-          bytes: async () => (KF = await FF.packDom(VF), KF.bytes.buffer)
+          bytes: async () => (Yb = await bb.packDom(xb), Yb.bytes.buffer)
         });
-        if ("retryLater" === sF) return await kF(sF);
-        if (rF.domTailChunks.push(BF), "refused" === sF) {
-          GF = !0;
+        if ("retryLater" === Vb) return await Xb(Vb);
+        if (Ab.domTailChunks.push(Gb), "refused" === Vb) {
+          Fb = !0;
           continue
         }
         const {
-          bytes: uF,
-          inflatedBytes: iF
-        } = KF, {
-          startMs: bF,
-          endMs: oF,
-          summary: QF
-        } = tF;
-        AF.push({
-          sequence: SF,
-          startMs: bF,
-          endMs: oF,
-          byteLength: uF.byteLength,
+          bytes: Sb,
+          inflatedBytes: rb
+        } = Yb, {
+          startMs: fb,
+          endMs: mb,
+          summary: wb
+        } = zb;
+        Hb.push({
+          sequence: ib,
+          startMs: fb,
+          endMs: mb,
+          byteLength: Sb.byteLength,
           summary: {
-            ...QF,
-            size: iF
+            ...wb,
+            size: rb
           }
-        }), IF.domSegments++
+        }), Qb.domSegments++
       }
-      return KF.size > 0 ? await kF("retryLater") : iF() ? {
-        ...IF,
-        outcome: await BF(FF, cF, uF)
-      } : GF ? {
-        ...IF,
+      const lb = await async function(bb, Lb, Qb, Yb) {
+        var Vb;
+        const Hb = null === (Vb = Lb.endpoints) || void 0 === Vb ? void 0 : Vb.timeline;
+        let Sb = 0;
+        if (void 0 === Hb || 0 === Qb.timeline.length) return {
+          outcome: "done",
+          sentEvents: Sb
+        };
+        const rb = [...Qb.timeline].sort(((bb, Lb) => bb.event.timestampMs - Lb.event.timestampMs)).map((bb => {
+            let {
+              event: Lb
+            } = bb;
+            return Lb
+          })),
+          fb = (0, Gb.j)(Lb.uploadToken, rb, Hb, bb.nowMs());
+        for (const [mb, Ab] of fb.entries()) {
+          if (!bb.mayStartUpload()) return {
+            outcome: "retryLater",
+            sentEvents: Sb
+          };
+          const Lb = await bb.postTimeline(Hb.url, {
+            ...Ab,
+            sentAtMs: bb.nowMs()
+          });
+          if ("retryLater" === Lb) return {
+            outcome: Lb,
+            sentEvents: Sb
+          };
+          if ("refused" === Lb) {
+            for (const {
+                uuid: bb
+              }
+              of fb.slice(mb).flatMap((bb => bb.events))) Yb.timelineUuids.push(bb);
+            return {
+              outcome: "done",
+              sentEvents: Sb
+            }
+          }
+          for (const {
+              uuid: bb
+            }
+            of Ab.events) Yb.timelineUuids.push(bb);
+          "uploaded" === Lb && (Sb += Ab.events.length)
+        }
+        return {
+          outcome: "done",
+          sentEvents: Sb
+        }
+      }(bb, Lb, Vb, Ab);
+      if (Qb.timelineEvents = lb.sentEvents, Yb.size > 0 || "retryLater" === lb.outcome) return await Xb("retryLater");
+      if (!rb()) return Fb ? {
+        ...Qb,
         outcome: "refused"
-      } : IF
+      } : lb.sentEvents > 0 ? {
+        ...Qb,
+        outcome: "uploaded"
+      } : Qb;
+      const Nb = await ib(bb, Lb, Sb);
+      return "retryLater" === Nb && await wb(), {
+        ...Qb,
+        outcome: Nb
+      }
     }
-    var PF = IF(42943),
-      TF = IF(42952);
-    async function dF() {
-      const FF = "undefined" === typeof navigator ? void 0 : navigator.locks;
-      if (!kF.e.supported || void 0 === FF) return;
-      const cF = new kF.e,
-        IF = new PF.b,
-        bF = new AF.d,
-        oF = await async function(FF) {
-          const cF = [];
-          for (const KF of await FF.store.listRecordings()) {
-            let sF = {
-              recordingId: KF.recordingId,
+    var Ib = Qb(43633),
+      Eb = Qb(43647);
+    async function Ob() {
+      const bb = "undefined" === typeof navigator ? void 0 : navigator.locks;
+      if (!wb.e.supported || void 0 === bb) return;
+      const Lb = new wb.e,
+        Qb = new Ib.d,
+        fb = new Hb.c,
+        mb = await async function(bb) {
+          const Lb = [];
+          for (const Yb of await bb.store.listRecordings()) {
+            let Vb = {
+              recordingId: Yb.recordingId,
               outcome: "live",
               videoSegments: 0,
               telemetrySegments: 0,
-              domSegments: 0
+              domSegments: 0,
+              timelineEvents: 0
             };
             try {
-              await FF.withLock(KF.recordingId, (async () => {
-                const cF = (await FF.store.listRecordings()).find((FF => {
+              await bb.withLock(Yb.recordingId, (async () => {
+                const Lb = (await bb.store.listRecordings()).find((bb => {
                   let {
-                    recordingId: cF
-                  } = FF;
-                  return cF === KF.recordingId
+                    recordingId: Lb
+                  } = bb;
+                  return Lb === Yb.recordingId
                 }));
-                if (void 0 !== cF) {
+                if (void 0 !== Lb) {
                   try {
-                    sF = await qF(FF, cF)
-                  } catch (IF) {
-                    console.warn(`Session replay couldn't recover what an earlier page load left of ${KF.recordingId}; forgetting it.`, IF), sF = {
-                      ...sF,
+                    Vb = await jb(bb, Lb)
+                  } catch (Qb) {
+                    console.warn(`Session replay couldn't recover what an earlier page load left of ${Yb.recordingId}; forgetting it.`, Qb), Vb = {
+                      ...Vb,
                       outcome: "failed"
                     }
                   }
-                  "retryLater" !== sF.outcome && await FF.store.deleteRecording(KF.recordingId)
-                } else sF = {
-                  ...sF,
+                  "retryLater" !== Vb.outcome && await bb.store.deleteRecording(Yb.recordingId)
+                } else Vb = {
+                  ...Vb,
                   outcome: "nothing"
                 }
               }))
-            } catch (IF) {
-              console.warn(`Session replay couldn't forget ${KF.recordingId}'s journal.`, IF)
+            } catch (Qb) {
+              console.warn(`Session replay couldn't forget ${Yb.recordingId}'s journal.`, Qb)
             }
-            cF.push(sF)
+            Lb.push(Vb)
           }
-          return cF
+          return Lb
         }({
-          store: cF,
-          transportFor: FF => {
-            var cF;
-            return new TF.f((null !== (cF = FF.endpoints) && void 0 !== cF ? cF : (0, iF.b)()).segmentUploadUrl, {
-              relay: IF.for(FF)
+          store: Lb,
+          transportFor: bb => {
+            var Lb;
+            return new Eb.e((null !== (Lb = bb.endpoints) && void 0 !== Lb ? Lb : (0, rb.d)()).segmentUploadUrl, {
+              relay: Qb.for(bb)
             })
           },
-          postManifest: (FF, cF) => {
-            var IF;
-            return (0, GF.d)((null !== (IF = FF.endpoints) && void 0 !== IF ? IF : (0, iF.b)()).manifestUrl, cF)
+          postManifest: (bb, Lb) => {
+            var Qb;
+            return (0, Fb.e)((null !== (Qb = bb.endpoints) && void 0 !== Qb ? Qb : (0, rb.d)()).manifestUrl, Lb)
           },
-          withLock: async (cF, IF) => {
-            await FF.request((0, QF.x)(cF), {
+          withLock: async (Lb, Qb) => {
+            await bb.request((0, Xb.v)(Lb), {
               ifAvailable: !0
-            }, (async FF => {
-              null !== FF && await IF()
+            }, (async bb => {
+              null !== bb && await Qb()
             }))
           },
-          mux: CF,
-          packDom: FF => bF.pack(FF).catch((() => (0, uF.d)(FF))),
-          releaseJoined: rF,
+          postTimeline: Gb.c,
+          mux: pb,
+          packDom: bb => fb.pack(bb).catch((() => (0, Sb.d)(bb))),
+          releaseJoined: Ab,
           nowMs: Date.now,
-          lateUploadUntilMs: FF => {
-            var cF;
-            return null !== (cF = FF.lateUploadUntilMs) && void 0 !== cF ? cF : FF.expiresAtMs + KF.i
+          lateUploadUntilMs: bb => {
+            var Lb;
+            return null !== (Lb = bb.lateUploadUntilMs) && void 0 !== Lb ? Lb : bb.expiresAtMs + Yb.g
           },
           mayStartUpload: () => !0
         }).finally((() => {
-          bF.close()
+          fb.close()
         }));
-      for (const KF of oF) "live" !== KF.outcome && console.info(`Session replay: ${KF.outcome} what an earlier page load left of ${KF.recordingId} (${KF.videoSegments} video, ${KF.telemetrySegments} telemetry, ${KF.domSegments} page recording).`);
-      0 === (await cF.listRecordings()).length && sF.g.removeItem(QF.q)
+      for (const Yb of mb) "live" !== Yb.outcome && console.info(`Session replay: ${Yb.outcome} what an earlier page load left of ${Yb.recordingId} (${Yb.videoSegments} video, ${Yb.telemetrySegments} telemetry, ${Yb.domSegments} page recording, ${Yb.timelineEvents} timeline events).`);
+      0 === (await Lb.listRecordings()).length && Vb.j.removeItem(Xb.l)
     }
   },
-  43095: () => {}
+  43706: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => fb,
+      f: () => rb,
+      j: () => Sb
+    });
+    var Yb = Qb(43608),
+      Vb = Qb(1497);
+    const Hb = 3e4;
+
+    function Sb(bb, Lb, Qb, Vb) {
+      const Hb = (0, Yb.k)(JSON.stringify({
+          uploadToken: bb,
+          sentAtMs: Vb,
+          events: []
+        })),
+        Sb = [];
+      let rb = [],
+        fb = Hb;
+      for (const mb of Lb) {
+        const Lb = (0, Yb.k)(JSON.stringify(mb)) + 1;
+        rb.length > 0 && (rb.length >= Qb.maxEvents || fb + Lb > Qb.maxBodyBytes) && (Sb.push({
+          uploadToken: bb,
+          sentAtMs: Vb,
+          events: rb
+        }), rb = [], fb = Hb), rb.push(mb), fb += Lb
+      }
+      return rb.length > 0 && Sb.push({
+        uploadToken: bb,
+        sentAtMs: Vb,
+        events: rb
+      }), Sb
+    }
+    async function rb(bb) {
+      if (!bb.ok) return {
+        outcome: 408 === bb.status || 429 === bb.status || bb.status >= 500 ? "retryLater" : "dropped"
+      };
+      const Lb = await bb.json();
+      return "rejected" in Lb ? {
+        outcome: Lb.retryable ? "retryLater" : "refused",
+        reason: Lb.reason
+      } : {
+        outcome: "sent"
+      }
+    }
+    async function fb(bb, Lb, Qb) {
+      const Yb = (0, Vb.w)(Hb);
+      try {
+        const Hb = await fetch(bb, {
+            method: "POST",
+            headers: {
+              "Content-Type": "text/plain"
+            },
+            body: JSON.stringify(Lb),
+            signal: void 0 === Qb ? Yb : (0, Vb.n)([Yb, Qb])
+          }),
+          {
+            outcome: Sb,
+            reason: fb
+          } = await rb(Hb);
+        return "refused" === Sb || "dropped" === Sb ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==fb&&void 0!==fb?fb:Hb.status}`), Sb) : "sent" === Sb ? "uploaded" : "retryLater"
+      } catch (Sb) {
+        return console.warn("Session replay: sending an earlier page load's timeline events failed.", Sb), "retryLater"
+      }
+    }
+  },
+  43775: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

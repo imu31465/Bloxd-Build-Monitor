@@ -1,17 +1,17 @@
 export const id = 15;
 export const ids = [15];
 export const modules = {
-  42397: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => AF,
-      d: () => uF,
-      g: () => iF
+  43073: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Hb,
+      f: () => Sb,
+      h: () => rb
     });
-    var KF = IF(42405),
-      sF = IF(34);
-    const AF = "smp2OnboardingView",
-      uF = 5e3;
-    class iF {
+    var Yb = Qb(43082),
+      Vb = Qb(30);
+    const Hb = "smp2OnboardingView",
+      Sb = 5e3;
+    class rb {
       constructor() {
         this.view = {
           path: null,
@@ -21,121 +21,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(FF) {
-        let [cF, IF, sF] = FF;
-        const AF = KF.d[cF];
-        if (void 0 === AF) return;
+      receivePath(bb) {
+        let [Lb, Qb, Vb] = bb;
+        const Hb = Yb.e[Lb];
+        if (void 0 === Hb) return;
         const {
-          title: uF,
-          steps: iF
-        } = KF.b[AF];
-        this.YG({
+          title: Sb,
+          steps: rb
+        } = Yb.d[Hb];
+        this.YF({
           ...this.view,
-          path: IF < iF.length ? {
-            title: uF,
-            steps: iF,
-            step: IF,
-            progress: sF
+          path: Qb < rb.length ? {
+            title: Sb,
+            steps: rb,
+            step: Qb,
+            progress: Vb
           } : null
         })
       }
-      receiveReward(FF) {
-        let [cF, IF] = FF;
-        const sF = KF.e[cF];
-        if (void 0 !== sF && !this.seenRewardIds.has(IF)) {
-          var AF;
-          if (this.seenRewardIds.add(IF), this.queued.push({
-              ...sF,
-              id: IF
-            }), null === this.view.reward) this.YG({
+      receiveReward(bb) {
+        let [Lb, Qb] = bb;
+        const Vb = Yb.f[Lb];
+        if (void 0 !== Vb && !this.seenRewardIds.has(Qb)) {
+          var Hb;
+          if (this.seenRewardIds.add(Qb), this.queued.push({
+              ...Vb,
+              id: Qb
+            }), null === this.view.reward) this.YF({
             ...this.view,
-            reward: null !== (AF = this.queued.shift()) && void 0 !== AF ? AF : null
+            reward: null !== (Hb = this.queued.shift()) && void 0 !== Hb ? Hb : null
           });
           this.runTimers()
         }
       }
-      setShowing(FF) {
-        this.showing = FF, this.runTimers()
+      setShowing(bb) {
+        this.showing = bb, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var FF;
-          this.rewardTimer = null, this.YG({
+          var bb;
+          this.rewardTimer = null, this.YF({
             ...this.view,
-            reward: null !== (FF = this.queued.shift()) && void 0 !== FF ? FF : null
+            reward: null !== (bb = this.queued.shift()) && void 0 !== bb ? bb : null
           }), this.runTimers()
-        }), uF)) : this.clearTimers()
+        }), Sb)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      YG(FF) {
-        this.view = FF, sF.k.YG(AF, FF)
+      YF(bb) {
+        this.view = bb, Vb.i.YF(Hb, bb)
       }
     }
   },
-  42395: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      makeSmp2ClientGame: () => GF
+  43070: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      makeSmp2ClientGame: () => Fb
     });
-    var KF = IF(83);
-    const sF = "smp2FirstSpawn",
-      AF = "smp2Path",
-      uF = "smp2Reward";
-    var iF = IF(1942),
-      bF = IF(4094),
-      oF = IF(3793),
-      rF = IF(42397);
+    var Yb = Qb(73);
+    const Vb = "smp2FirstSpawn",
+      Hb = "smp2Path",
+      Sb = "smp2Reward";
+    var rb = Qb(2081),
+      fb = Qb(4332),
+      mb = Qb(3852),
+      Ab = Qb(43073);
 
-    function GF() {
-      let FF = !1,
-        cF = !1,
-        GF = "loading",
-        kF = !1;
-      const QF = () => {
-          !FF || cF || kF || "loading" === GF || (cF = !0, (0, iF.c)({
+    function Fb() {
+      let bb = !1,
+        Lb = !1,
+        Fb = "loading",
+        wb = !1;
+      const Xb = () => {
+          !bb || Lb || wb || "loading" === Fb || (Lb = !0, (0, rb.e)({
             id: "smp2.first_spawn",
-            value: GF
+            value: Fb
           }))
         },
-        YF = new rF.g;
-      let zF = null;
+        Gb = new Ab.h;
+      let Tb = null;
       return {
         onCreate: () => {
-          IF.e(182).then((() => IF(56573))).then((FF => {
+          Qb.e(186).then((() => Qb(57377))).then((bb => {
             let {
-              Smp2OnboardingUi: cF
-            } = FF;
-            kF || (zF = (0, oF.Y)((0, KF.createElement)(cF, {
-              store: YF
-            })), GF = "cards")
-          })).catch((FF => {
-            kF || (GF = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, bF.h)(FF) ? " (chunk load failed)" : ""), FF))
-          })).finally(QF)
+              Smp2OnboardingUi: Lb
+            } = bb;
+            wb || (Tb = (0, mb.J)((0, Yb.createElement)(Lb, {
+              store: Gb
+            })), Fb = "cards")
+          })).catch((bb => {
+            wb || (Fb = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, fb.e)(bb) ? " (chunk load failed)" : ""), bb))
+          })).finally(Xb)
         },
         onClose: () => {
-          var FF;
-          "loading" === GF && (GF = "no_cards"), QF(), kF = !0, null === (FF = zF) || void 0 === FF || FF(), YF.dispose()
+          var bb;
+          "loading" === Fb && (Fb = "no_cards"), Xb(), wb = !0, null === (bb = Tb) || void 0 === bb || bb(), Gb.dispose()
         },
-        onReceivedMessageFromServer: (cF, IF) => {
-          cF === sF ? (FF = !0, QF()) : cF === AF ? YF.receivePath(IF) : cF === uF && YF.receiveReward(IF)
+        onReceivedMessageFromServer: (Lb, Qb) => {
+          Lb === Vb ? (bb = !0, Xb()) : Lb === Hb ? Gb.receivePath(Qb) : Lb === Sb && Gb.receiveReward(Qb)
         }
       }
     }
   },
-  42405: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => AF,
-      d: () => KF,
-      e: () => iF,
-      h: () => uF
+  43082: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb,
+      e: () => Yb,
+      f: () => rb,
+      g: () => Sb
     });
-    const KF = ["starter_path", "portal_first"],
-      sF = "Iron Pickaxe",
-      AF = {
+    const Yb = ["starter_path", "portal_first"],
+      Vb = "Iron Pickaxe",
+      Hb = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function uF(FF) {
-      return "logs" === FF.goal ? FF.amount : 1
+    function Sb(bb) {
+      return "logs" === bb.goal ? bb.amount : 1
     }
-    const iF = [{
+    const rb = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,19 +198,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${sF} is waiting for you`,
-      icon: sF
+      text: `A free ${Vb} is waiting for you`,
+      icon: Vb
     }, {
       title: "Welcome back!",
-      text: `Here's your ${sF}`,
-      icon: sF
+      text: `Here's your ${Vb}`,
+      icon: Vb
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    KF.flatMap((FF => [...AF[FF].steps.map((cF => `${FF}:${cF.key}`)), `${FF}:done`]))
+    Yb.flatMap((bb => [...Hb[bb].steps.map((Lb => `${bb}:${Lb.key}`)), `${bb}:done`]))
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,617 +1,825 @@
 export const id = 316;
 export const ids = [316];
 export const modules = {
-  43566: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => AF
+  43670: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => mb
     });
-    var KF = IF(41720),
-      sF = IF(40111);
-    class AF {
-      static Instantiate(FF) {
-        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[FF]) return this.RegisteredExternalClasses[FF];
-        const cF = (0, sF.e)(FF);
-        if (cF) return cF;
-        KF.e.Warn(FF + " not found, you may have missed an import.");
-        const IF = FF.split(".");
-        let AF = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
-        for (let KF = 0, sF = IF.length; KF < sF; KF++) AF = AF[IF[KF]];
-        return "function" !== typeof AF ? null : AF
-      }
-    }
-    AF.RegisteredExternalClasses = {}
-  },
-  43371: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => sF
-    });
-    var KF = IF(43328);
-    class sF {
-      static get Now() {
-        return (0, KF.k)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
-      }
-    }
-  },
-  43402: (FF, cF, IF) => {
-    function KF(FF) {
-      let cF = 1;
-      do {
-        cF *= 2
-      } while (cF < FF);
-      return cF === FF
+    var Yb = Qb(6334);
+    const Vb = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+
+    function Hb(bb) {
+      return new Promise(((Lb, Qb) => {
+        bb.onsuccess = () => {
+          Lb(bb.result)
+        }, bb.onerror = () => {
+          Qb(bb.error)
+        }
+      }))
     }
 
-    function sF(FF, cF, IF) {
-      return FF * (1 - IF) + cF * IF
+    function Sb(bb) {
+      return new Promise(((Lb, Qb) => {
+        bb.oncomplete = () => {
+          Lb()
+        }, bb.onerror = () => {
+          Qb(bb.error)
+        }, bb.onabort = () => {
+          var Lb;
+          Qb(null !== (Lb = bb.error) && void 0 !== Lb ? Lb : new Error("IndexedDB transaction aborted"))
+        }
+      }))
     }
 
-    function AF(FF) {
-      const cF = uF(FF),
-        IF = iF(FF);
-      return cF - FF > FF - IF ? IF : cF
+    function rb(bb) {
+      return IDBKeyRange.bound([bb], [bb, []])
     }
 
-    function uF(FF) {
-      return FF--, FF |= FF >> 1, FF |= FF >> 2, FF |= FF >> 4, FF |= FF >> 8, FF |= FF >> 16, ++FF
+    function fb(bb, Lb) {
+      return IDBKeyRange.bound([bb, Lb], [bb, Lb, []])
     }
-
-    function iF(FF) {
-      return FF |= FF >> 1, FF |= FF >> 2, FF |= FF >> 4, FF |= FF >> 8, (FF |= FF >> 16) - (FF >> 1)
-    }
-
-    function bF(FF, cF) {
-      let IF;
-      switch (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2) {
-        case 1:
-          IF = iF(FF);
-          break;
-        case 2:
-          IF = AF(FF);
-          break;
-        default:
-          IF = uF(FF)
+    class mb {
+      constructor() {
+        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
       }
-      return Math.min(IF, cF)
-    }
-    IF.d(cF, {
-      b: () => iF,
-      d: () => bF,
-      h: () => KF,
-      l: () => sF,
-      n: () => AF
-    })
-  },
-  43558: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => VF,
-      i: () => RF,
-      l: () => JF,
-      n: () => SF
-    });
-    var KF, sF = IF(40097),
-      AF = IF(43328),
-      uF = IF(41720),
-      iF = IF(41713),
-      bF = IF(43371),
-      oF = IF(43351),
-      rF = IF(43511),
-      GF = IF(40093),
-      kF = IF(43507),
-      QF = IF(43358),
-      YF = IF(43566),
-      zF = IF(40896),
-      BF = IF(43402);
-    class JF {
-      static get BaseUrl() {
-        return kF.e.BaseUrl
+      get working() {
+        return !this.failed
       }
-      static set BaseUrl(FF) {
-        kF.e.BaseUrl = FF
+      static get supported() {
+        try {
+          return "undefined" !== typeof indexedDB
+        } catch {
+          return !1
+        }
       }
-      static get CleanUrl() {
-        return kF.e.CleanUrl
+      putRecording(bb) {
+        this.write(["recordings"], (Lb => {
+          Lb.objectStore("recordings").put(bb)
+        }))
       }
-      static set CleanUrl(FF) {
-        kF.e.CleanUrl = FF
+      putVideoSequence(bb, Lb, Qb) {
+        this.write(["recordings", "videoSequences"], (Yb => {
+          Yb.objectStore("recordings").put(bb), Yb.objectStore("videoSequences").put({
+            recordingId: bb.recordingId,
+            segmentId: Lb,
+            sequence: Qb
+          })
+        }))
       }
-      static IsAbsoluteUrl(FF) {
-        return 0 === FF.indexOf("//") || -1 !== FF.indexOf("://") && (-1 !== FF.indexOf(".") && (-1 !== FF.indexOf("/") && (!(FF.indexOf(":") > FF.indexOf("/")) && (FF.indexOf("://") < FF.indexOf(".") || (0 === FF.indexOf("data:") || 0 === FF.indexOf("blob:"))))))
+      appendVideo(bb, Lb) {
+        this.write(["videoHeaders", "videoChunks"], (Qb => {
+          Qb.objectStore("videoHeaders").put(bb);
+          const Yb = Qb.objectStore("videoChunks");
+          for (const bb of Lb) Yb.put(bb)
+        }))
       }
-      static set ScriptBaseUrl(FF) {
-        kF.e.ScriptBaseUrl = FF
+      putVideoProgress(bb, Lb) {
+        this.write(["videoProgress", "videoChunks"], (Qb => {
+          if (Qb.objectStore("videoProgress").put(bb), Lb > 0) {
+            const {
+              recordingId: Yb,
+              segmentId: Vb
+            } = bb;
+            Qb.objectStore("videoChunks").delete(IDBKeyRange.bound([Yb, Vb, 0], [Yb, Vb, Lb], !1, !0))
+          }
+        }))
       }
-      static get ScriptBaseUrl() {
-        return kF.e.ScriptBaseUrl
+      removeVideoChunks(bb, Lb) {
+        this.write(["videoChunks"], (Qb => {
+          Qb.objectStore("videoChunks").delete(fb(bb, Lb))
+        }))
       }
-      static set CDNBaseUrl(FF) {
-        KF.ScriptBaseUrl = FF, KF.AssetBaseUrl = FF
+      removeVideo(bb, Lb) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (Qb => {
+          Qb.objectStore("videoHeaders").delete([bb, Lb]), Qb.objectStore("videoChunks").delete(fb(bb, Lb)), Qb.objectStore("videoSequences").delete([bb, Lb]), Qb.objectStore("videoProgress").delete([bb, Lb])
+        }))
       }
-      static set ScriptPreprocessUrl(FF) {
-        kF.e.ScriptPreprocessUrl = FF
+      putTelemetry(bb) {
+        this.write(["telemetry"], (Lb => {
+          Lb.objectStore("telemetry").put(bb)
+        }))
       }
-      static get ScriptPreprocessUrl() {
-        return kF.e.ScriptPreprocessUrl
+      removeTelemetry(bb, Lb) {
+        this.write(["telemetry"], (Qb => {
+          Qb.objectStore("telemetry").delete([bb, Lb])
+        }))
       }
-      static get DefaultRetryStrategy() {
-        return kF.e.DefaultRetryStrategy
+      putDom(bb) {
+        this.write(["dom"], (Lb => {
+          Lb.objectStore("dom").put(bb)
+        }))
       }
-      static set DefaultRetryStrategy(FF) {
-        kF.e.DefaultRetryStrategy = FF
-      }
-      static get CorsBehavior() {
-        return kF.e.CorsBehavior
-      }
-      static set CorsBehavior(FF) {
-        kF.e.CorsBehavior = FF
-      }
-      static get UseFallbackTexture() {
-        return GF.e.UseFallbackTexture
-      }
-      static set UseFallbackTexture(FF) {
-        GF.e.UseFallbackTexture = FF
-      }
-      static get RegisteredExternalClasses() {
-        return YF.b.RegisteredExternalClasses
-      }
-      static set RegisteredExternalClasses(FF) {
-        YF.b.RegisteredExternalClasses = FF
-      }
-      static get fallbackTexture() {
-        return GF.e.FallbackTexture
-      }
-      static set fallbackTexture(FF) {
-        GF.e.FallbackTexture = FF
-      }
-      static FetchToRef(FF, cF, IF, KF, sF, AF) {
-        const uF = 4 * ((Math.abs(FF) * IF % IF | 0) + (Math.abs(cF) * KF % KF | 0) * IF);
-        AF.r = sF[uF] / 255, AF.g = sF[uF + 1] / 255, AF.b = sF[uF + 2] / 255, AF.a = sF[uF + 3] / 255
-      }
-      static Mix(FF, cF, IF) {
-        return 0
-      }
-      static Instantiate(FF) {
-        return YF.b.Instantiate(FF)
-      }
-      static SetImmediate(FF) {
-        QF.b.SetImmediate(FF)
-      }
-      static IsExponentOfTwo(FF) {
-        return !0
-      }
-      static FloatRound(FF) {
-        return Math.fround(FF)
-      }
-      static GetFilename(FF) {
-        const cF = FF.lastIndexOf("/");
-        return cF < 0 ? FF : FF.substring(cF + 1)
-      }
-      static GetFolderPath(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const IF = FF.lastIndexOf("/");
-        return IF < 0 ? cF ? FF : "" : FF.substring(0, IF + 1)
-      }
-      static ToDegrees(FF) {
-        return 180 * FF / Math.PI
-      }
-      static ToRadians(FF) {
-        return FF * Math.PI / 180
-      }
-      static SmoothAngleChange(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
-        const KF = this.ToRadians(FF),
-          sF = this.ToRadians(cF);
-        return this.ToDegrees(Math.atan2((1 - IF) * Math.sin(sF) + IF * Math.sin(KF), (1 - IF) * Math.cos(sF) + IF * Math.cos(KF)))
-      }
-      static MakeArray(FF, cF) {
-        return !0 === cF || void 0 !== FF && null != FF ? Array.isArray(FF) ? FF : [FF] : null
-      }
-      static GetPointerPrefix(FF) {
-        return (0, AF.k)() && !window.PointerEvent ? "mouse" : "pointer"
-      }
-      static SetCorsBehavior(FF, cF) {
-        (0, kF.C)(FF, cF)
-      }
-      static SetReferrerPolicyBehavior(FF, cF) {
-        cF.referrerPolicy = FF
-      }
-      static get PreprocessUrl() {
-        return kF.e.PreprocessUrl
-      }
-      static set PreprocessUrl(FF) {
-        kF.e.PreprocessUrl = FF
-      }
-      static LoadImage(FF, cF, IF, KF, sF, AF) {
-        return (0, kF.o)(FF, cF, IF, KF, sF, AF)
-      }
-      static LoadFile(FF, cF, IF, KF, sF, AF) {
-        return (0, kF.m)(FF, cF, IF, KF, sF, AF)
-      }
-      static async LoadFileAsync(FF) {
-        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return await new Promise(((IF, KF) => {
-          (0, kF.m)(FF, (FF => {
-            IF(FF)
-          }), void 0, void 0, cF, ((FF, cF) => {
-            KF(cF)
+      queueDom(bb, Lb, Qb) {
+        this.write(["recordings", "dom", "domTail"], (Yb => {
+          Yb.objectStore("recordings").put(bb), Yb.objectStore("dom").put(Lb), Yb.objectStore("domTail").delete(fb(Lb.recordingId, Qb))
+        }), (Yb => {
+          console.warn(`Session replay couldn't journal page recording chunk ${Lb.sequence}; a closing tab may lose it.`, Yb), this.write(["recordings", "domTail"], (Yb => {
+            Yb.objectStore("recordings").put(bb), Yb.objectStore("domTail").delete(fb(Lb.recordingId, Qb))
           }))
         }))
       }
-      static GetAssetUrl(FF) {
-        if (!FF) return "";
-        if (KF.AssetBaseUrl && FF.startsWith(KF._DefaultAssetsUrl)) {
-          const cF = KF.AssetBaseUrl.endsWith("/") ? KF.AssetBaseUrl.slice(0, -1) : KF.AssetBaseUrl;
-          return FF.replace(KF._DefaultAssetsUrl, cF)
-        }
-        return FF
+      putDomTail(bb) {
+        this.tailRecordings.add(bb.recordingId), this.write(["domTail"], (Lb => {
+          Lb.objectStore("domTail").put(bb)
+        }))
       }
-      static GetBabylonScriptURL(FF, cF) {
-        if (!FF) return "";
-        if (FF.startsWith(KF._DefaultCdnUrl))
-          if (KF.ScriptBaseUrl) {
-            const cF = KF.ScriptBaseUrl.endsWith("/") ? KF.ScriptBaseUrl.slice(0, -1) : KF.ScriptBaseUrl;
-            FF = FF.replace(KF._DefaultCdnUrl, cF)
-          } else if (KF._CdnVersion) {
-          const cF = `${KF._DefaultCdnUrl}/v${KF._CdnVersion}`;
-          FF.startsWith(cF) || (FF = FF.replace(KF._DefaultCdnUrl, cF))
-        }
-        return FF = KF.ScriptPreprocessUrl(FF), cF && !KF.IsAbsoluteUrl(FF) && (FF = KF.GetAbsoluteUrl(FF)), FF
+      removeDomTail(bb, Lb) {
+        this.write(["domTail"], (Qb => {
+          Qb.objectStore("domTail").delete(fb(bb, Lb))
+        }))
       }
-      static LoadBabylonScript(FF, cF, IF, sF) {
-        FF = KF.GetBabylonScriptURL(FF), KF.LoadScript(FF, cF, IF)
+      removeDom(bb, Lb) {
+        this.write(["dom"], (Qb => {
+          Qb.objectStore("dom").delete([bb, Lb])
+        }))
       }
-      static async LoadBabylonScriptAsync(FF) {
-        return FF = KF.GetBabylonScriptURL(FF), await KF.LoadScriptAsync(FF)
+      putTimeline(bb) {
+        this.write(["timeline"], (Lb => {
+          Lb.objectStore("timeline").put(bb)
+        }))
       }
-      static _LoadScriptNative(FF, cF, IF, sF) {
-        if (_native) {
-          if (arguments.length > 4 && void 0 !== arguments[4] && arguments[4]) {
-            const FF = "Loading a script as an ES module is not supported in Babylon Native";
-            return void IF?.(FF, new Error(FF))
-          }
-          KF.LoadFile(FF, (FF => {
-            try {
-              Function(FF).apply(null), cF && cF()
-            } catch (KF) {
-              IF && IF("LoadScript Error", KF)
+      removeTimeline(bb, Lb) {
+        0 !== Lb.length && this.write(["timeline"], (Qb => {
+          const Yb = Qb.objectStore("timeline");
+          for (const Vb of Lb) Yb.delete([bb, Vb])
+        }))
+      }
+      async listRecordings() {
+        const bb = await this.open();
+        return await Hb(bb.transaction("recordings", "readonly").objectStore("recordings").getAll())
+      }
+      async read(bb) {
+        const Lb = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          Qb = rb(bb.recordingId),
+          Yb = bb => Hb(Lb.objectStore(bb).getAll(Qb)),
+          [Vb, Sb, fb, mb, Ab, Fb, wb, Xb] = await Promise.all([Yb("videoHeaders"), Yb("videoChunks"), Yb("videoSequences"), Yb("videoProgress"), Yb("telemetry"), Yb("dom"), Yb("domTail"), Yb("timeline")]);
+        return {
+          recording: bb,
+          telemetry: Ab,
+          dom: Fb,
+          domTails: wb,
+          timeline: Xb,
+          video: Vb.map((bb => {
+            var Lb, Qb, Yb;
+            return {
+              header: bb,
+              sequence: null !== (Lb = null === (Qb = fb.find((Lb => Lb.segmentId === bb.segmentId))) || void 0 === Qb ? void 0 : Qb.sequence) && void 0 !== Lb ? Lb : null,
+              progress: null !== (Yb = mb.find((Lb => Lb.segmentId === bb.segmentId))) && void 0 !== Yb ? Yb : null,
+              chunks: Sb.filter((Lb => Lb.segmentId === bb.segmentId))
             }
-          }), void 0, void 0, !1, ((FF, cF) => {
-            IF && IF("LoadScript Error", cF)
           }))
         }
       }
-      static _LoadScriptWeb(FF, cF, IF, KF) {
-        let sF = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if ("function" === typeof importScripts) {
+      async deleteRecording(bb) {
+        const Lb = (await this.open()).transaction([...Vb], "readwrite");
+        Lb.objectStore("recordings").delete(bb);
+        for (const Qb of Vb.slice(1)) Lb.objectStore(Qb).delete(rb(bb));
+        await Sb(Lb)
+      }
+      async forgetSent(bb, Lb) {
+        const Qb = (await this.open()).transaction([...Vb], "readwrite"),
+          {
+            recordingId: Yb
+          } = bb;
+        Qb.objectStore("recordings").put(bb);
+        for (const Vb of Lb.videoSegmentIds) Qb.objectStore("videoHeaders").delete([Yb, Vb]), Qb.objectStore("videoChunks").delete(fb(Yb, Vb)), Qb.objectStore("videoSequences").delete([Yb, Vb]), Qb.objectStore("videoProgress").delete([Yb, Vb]);
+        for (const Vb of Lb.telemetrySequences) Qb.objectStore("telemetry").delete([Yb, Vb]);
+        for (const Vb of Lb.domSequences) Qb.objectStore("dom").delete([Yb, Vb]);
+        for (const Vb of Lb.domTailChunks) Qb.objectStore("domTail").delete(fb(Yb, Vb));
+        for (const Vb of Lb.timelineUuids) Qb.objectStore("timeline").delete([Yb, Vb]);
+        await Sb(Qb)
+      }
+      write(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bb => {
+          this.fail(bb)
+        };
+        if (this.failed) return;
+        const Yb = Yb => {
           try {
-            importScripts(FF), cF && cF()
-          } catch (bF) {
-            IF?.(`Unable to load script '${FF}' in worker`, bF)
+            var Vb;
+            const Hb = Yb.transaction(bb, "readwrite");
+            Lb(Hb), null === (Vb = Hb.commit) || void 0 === Vb || Vb.call(Hb), Sb(Hb).catch(Qb)
+          } catch (Hb) {
+            Qb(Hb)
           }
-          return
+        };
+        null === this.db ? this.open().then(Yb, (bb => {
+          this.fail(bb)
+        })) : Yb(this.db)
+      }
+      fail(bb) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", bb), this.dropTails())
+      }
+      dropTails() {
+        if (null === this.db || 0 === this.tailRecordings.size) return;
+        const bb = bb => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", bb)
+        };
+        try {
+          const Lb = this.db.transaction(["domTail"], "readwrite");
+          for (const bb of this.tailRecordings) Lb.objectStore("domTail").delete(rb(bb));
+          Sb(Lb).catch(bb)
+        } catch (Lb) {
+          bb(Lb)
         }
-        if (!(0, AF.k)()) return void IF?.(`Cannot load script '${FF}' outside of a window or a worker`);
-        const uF = document.getElementsByTagName("head")[0],
-          iF = document.createElement("script");
-        sF ? (iF.setAttribute("type", "module"), iF.innerText = FF) : (iF.setAttribute("type", "text/javascript"), iF.setAttribute("src", FF)), KF && (iF.id = KF), iF.onload = () => {
-          cF && cF()
-        }, iF.onerror = cF => {
-          IF && IF(`Unable to load script '${FF}'`, cF)
-        }, uF.appendChild(iF)
       }
-      static async LoadScriptAsync(FF, cF) {
-        return await new Promise(((IF, KF) => {
-          this.LoadScript(FF, (() => {
-            IF()
-          }), ((FF, cF) => {
-            KF(cF || new Error(FF))
-          }), cF)
-        }))
-      }
-      static ReadFileAsDataURL(FF, cF, IF) {
-        const KF = new FileReader,
-          AF = {
-            onCompleteObservable: new sF.c,
-            abort: () => KF.abort()
+      open() {
+        return this.opening ??= new Promise(((bb, Lb) => {
+          const Qb = indexedDB.open(Yb.i, 5);
+          Qb.onupgradeneeded = bb => {
+            const Lb = Qb.result;
+            bb.oldVersion < 1 && (Lb.createObjectStore("recordings", {
+              keyPath: "recordingId"
+            }), Lb.createObjectStore("videoHeaders", {
+              keyPath: ["recordingId", "segmentId"]
+            }), Lb.createObjectStore("videoChunks", {
+              keyPath: ["recordingId", "segmentId", "index"]
+            }), Lb.createObjectStore("videoSequences", {
+              keyPath: ["recordingId", "segmentId"]
+            }), Lb.createObjectStore("telemetry", {
+              keyPath: ["recordingId", "sequence"]
+            })), bb.oldVersion < 2 && Lb.createObjectStore("videoProgress", {
+              keyPath: ["recordingId", "segmentId"]
+            }), bb.oldVersion < 3 && Lb.createObjectStore("dom", {
+              keyPath: ["recordingId", "sequence"]
+            }), bb.oldVersion < 4 && Lb.createObjectStore("domTail", {
+              keyPath: ["recordingId", "chunkIndex", "fromChar"]
+            }), Lb.createObjectStore("timeline", {
+              keyPath: ["recordingId", "uuid"]
+            })
           };
-        return KF.onloadend = () => {
-          AF.onCompleteObservable.notifyObservers(AF)
-        }, KF.onload = FF => {
-          cF(FF.target.result)
-        }, KF.onprogress = IF, KF.readAsDataURL(FF), AF
-      }
-      static ReadFile(FF, cF, IF, KF, sF) {
-        return (0, kF.s)(FF, cF, IF, KF, sF)
-      }
-      static FileAsURL(FF) {
-        const cF = new Blob([FF]);
-        return window.URL.createObjectURL(cF)
-      }
-      static Format(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        return FF.toFixed(cF)
-      }
-      static DeepCopy(FF, cF, IF, KF) {
-        iF.d.DeepCopy(FF, cF, IF, KF)
-      }
-      static IsEmpty(FF) {
-        for (const cF in FF)
-          if (Object.prototype.hasOwnProperty.call(FF, cF)) return !1;
-        return !0
-      }
-      static RegisterTopRootEvents(FF, cF) {
-        for (let KF = 0; KF < cF.length; KF++) {
-          const sF = cF[KF];
-          FF.addEventListener(sF.name, sF.handler, !1);
-          try {
-            window.parent && window.parent.addEventListener(sF.name, sF.handler, !1)
-          } catch (IF) {}
-        }
-      }
-      static UnregisterTopRootEvents(FF, cF) {
-        for (let KF = 0; KF < cF.length; KF++) {
-          const sF = cF[KF];
-          FF.removeEventListener(sF.name, sF.handler);
-          try {
-            FF.parent && FF.parent.removeEventListener(sF.name, sF.handler)
-          } catch (IF) {}
-        }
-      }
-      static async DumpFramebuffer(FF, cF, IF, KF) {
-        throw (0, oF.j)("DumpTools")
-      }
-      static DumpData(FF, cF, IF, KF) {
-        throw (0, oF.j)("DumpTools")
-      }
-      static async DumpDataAsync(FF, cF, IF) {
-        throw (0, oF.j)("DumpTools")
-      }
-      static _IsOffScreenCanvas(FF) {
-        return void 0 !== FF.convertToBlob
-      }
-      static ToBlob(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          sF = arguments.length > 3 ? arguments[3] : void 0;
-        KF._IsOffScreenCanvas(FF) || FF.toBlob || (FF.toBlob = function(FF, cF, IF) {
-          setTimeout((() => {
-            const KF = atob(this.toDataURL(cF, IF).split(",")[1]),
-              sF = KF.length,
-              AF = new Uint8Array(sF);
-            for (let FF = 0; FF < sF; FF++) AF[FF] = KF.charCodeAt(FF);
-            FF(new Blob([AF]))
-          }))
-        }), KF._IsOffScreenCanvas(FF) ? FF.convertToBlob({
-          type: IF,
-          quality: sF
-        }).then((FF => cF(FF))) : FF.toBlob((function(FF) {
-          cF(FF)
-        }), IF, sF)
-      }
-      static DownloadBlob(FF, cF) {
-        if ("download" in document.createElement("a")) {
-          if (!cF) {
-            const FF = new Date;
-            cF = "screenshot_" + ((FF.getFullYear() + "-" + (FF.getMonth() + 1)).slice(2) + "-" + FF.getDate() + "_" + FF.getHours() + "-" + ("0" + FF.getMinutes()).slice(-2)) + ".png"
+          let Vb = !1;
+          Qb.onblocked = () => {
+            Vb = !0, Lb(new Error("An older tab holds the upload journal at an earlier version"))
+          }, Qb.onsuccess = () => {
+            Vb ? Qb.result.close() : (this.db = Qb.result, this.db.onversionchange = () => {
+              var bb;
+              this.dropTails(), null === (bb = this.db) || void 0 === bb || bb.close(), this.db = null, this.opening = null
+            }, bb(Qb.result))
+          }, Qb.onerror = () => {
+            Lb(Qb.error)
           }
-          KF.Download(FF, cF)
-        } else if (FF && "undefined" !== typeof URL) {
-          const cF = URL.createObjectURL(FF),
-            IF = window.open("");
-          if (!IF) return;
-          const KF = IF.document.createElement("img");
-          KF.onload = function() {
-            URL.revokeObjectURL(cF)
-          }, KF.src = cF, IF.document.body.appendChild(KF)
+        })), this.opening
+      }
+    }
+  },
+  43633: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => fb,
+      g: () => Hb,
+      k: () => rb
+    });
+    var Yb = Qb(43608);
+    const Vb = new TextEncoder;
+
+    function Hb(bb, Lb) {
+      return new Blob([Vb.encode(`${JSON.stringify(bb)}\n`), Lb], {
+        type: "text/plain"
+      })
+    }
+    class Sb {
+      constructor(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = bb, this.relay = Lb, this.nowMs = Qb, this.refused = !1, this.skipUntilMs = 0
+      }
+      async send(bb, Lb, Qb, Vb, Sb) {
+        if (this.goesDirect(Lb, Qb)) return null;
+        const rb = Hb({
+            token: this.token,
+            contentType: Qb,
+            target: bb
+          }, Lb),
+          fb = {
+            method: "POST",
+            headers: {
+              "Content-Type": "text/plain"
+            },
+            body: rb,
+            signal: Vb
+          };
+        let mb;
+        try {
+          const bb = Lb.byteLength <= Yb.e ? await Yb.i.fetch(this.relay.url, fb, rb.size, Qb) : await fetch(this.relay.url, fb);
+          if (!bb.ok) throw new Error(`HTTP ${bb.status}`);
+          if (mb = await bb.json(), "refused" !== mb.outcome && ("forwarded" !== mb.outcome || !Number.isInteger(mb.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(mb)}`)
+        } catch (Ab) {
+          if (!0 === (null === Sb || void 0 === Sb ? void 0 : Sb.aborted)) throw Ab;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Ab), this.skipUntilMs = this.nowMs() + 12e4, null
+        }
+        return "refused" === mb.outcome ? (console.info(`Session replay's part joiner refused to relay (${mb.reason}); uploading straight to storage.`), this.refused = !0, null) : mb.status
+      }
+      beacon(bb, Lb, Qb, Yb) {
+        if (this.goesDirect(Lb, Qb)) return null;
+        const Vb = Hb({
+          token: this.token,
+          contentType: Qb,
+          target: bb
+        }, Lb);
+        return Yb.sendUploadBeacon(this.relay.url, Vb, Vb.size)
+      }
+      goesDirect(bb, Lb) {
+        return this.refused || this.nowMs() < this.skipUntilMs || bb.byteLength > this.relay.maxBytes || "video/mp4" === Lb
+      }
+    }
+
+    function rb(bb) {
+      return void 0 === (null === bb || void 0 === bb ? void 0 : bb.relay) ? null : new Sb(bb.token, bb.relay)
+    }
+    class fb {
+      constructor() {
+        this.relays = new Map
+      }
+      for (bb) {
+        let Lb = this.relays.get(bb.recordingId);
+        return void 0 === Lb && (Lb = rb(bb.partJoiner), this.relays.set(bb.recordingId, Lb)), Lb
+      }
+    }
+  },
+  43647: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Gb,
+      e: () => Xb,
+      f: () => fb
+    });
+    var Yb = Qb(43608),
+      Vb = Qb(1497),
+      Hb = Qb(43642);
+    const Sb = 1024;
+
+    function rb(bb) {
+      return 6e4 + Math.ceil(bb / 16384 * 1e3)
+    }
+
+    function fb(bb, Lb, Qb) {
+      const Vb = new FormData;
+      let Hb = Lb.byteLength + Sb;
+      for (const [Sb, rb] of Object.entries(bb.fields)) Vb.append(Sb, rb), Hb += (0, Yb.k)(Sb) + (0, Yb.k)(rb);
+      return Vb.append("file", new Blob([Lb], {
+        type: Qb
+      })), {
+        form: Vb,
+        byteLength: Hb
+      }
+    }
+
+    function mb(bb, Lb, Qb) {
+      return new Hb.d(`Segment ${bb} failed with ${Lb}${null===Qb?"":` (${Qb})`}`, Lb, Qb)
+    }
+
+    function Ab(bb) {
+      if (bb < 200 || bb > 299) throw mb("POST", bb, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    }
+
+    function Fb(bb, Lb) {
+      if ((bb < 200 || bb > 299) && (!Lb || 412 !== bb)) throw mb("PUT", bb, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    }
+    async function wb(bb) {
+      var Lb, Qb;
+      if (bb.ok) return null;
+      let Yb;
+      try {
+        Yb = await bb.text()
+      } catch (Vb) {
+        return console.warn("Session replay couldn't read storage's error answer", Vb), null
+      }
+      return null !== (Lb = null === (Qb = /<Code>([^<]+)<\/Code>/.exec(Yb)) || void 0 === Qb ? void 0 : Qb[1]) && void 0 !== Lb ? Lb : null
+    }
+    class Xb {
+      constructor(bb) {
+        var Lb;
+        let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = bb, this.deadline = void 0, this.relay = void 0, this.deadline = Qb.deadline, this.relay = null !== (Lb = Qb.relay) && void 0 !== Lb ? Lb : null
+      }
+      requestPutUrl(bb) {
+        return this.presign(bb)
+      }
+      requestPostTargets(bb) {
+        return this.presign(bb)
+      }
+      async presign(bb) {
+        const Lb = await fetch(this.segmentUploadUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(bb),
+          signal: this.signal(6e4)
+        });
+        if (!Lb.ok) throw new Hb.d(`Segment presign failed with ${Lb.status}`, Lb.status);
+        return await Lb.json()
+      }
+      async put(bb, Lb, Qb, Vb) {
+        const Hb = await this.sendThroughRelay({
+          method: "PUT",
+          url: bb,
+          ifNoneMatch: Vb
+        }, Lb, Qb);
+        if (null !== Hb) return void Fb(Hb, Vb);
+        const Sb = {
+            method: "PUT",
+            headers: {
+              "Content-Type": Qb,
+              ...Vb ? {
+                "If-None-Match": "*"
+              } : {}
+            },
+            body: Lb,
+            signal: this.signal(rb(Lb.byteLength))
+          },
+          fb = Lb.byteLength <= Yb.e ? await Yb.i.fetch(bb, Sb, Lb.byteLength, Qb) : await fetch(bb, Sb);
+        Fb(fb.status, Vb, await wb(fb))
+      }
+      async post(bb, Lb, Qb) {
+        const Vb = await this.sendThroughRelay({
+          method: "POST",
+          url: bb.url,
+          fields: bb.fields
+        }, Lb, Qb);
+        if (null !== Vb) return void Ab(Vb);
+        const {
+          form: Hb,
+          byteLength: Sb
+        } = fb(bb, Lb, Qb), mb = {
+          method: "POST",
+          body: Hb,
+          signal: this.signal(rb(Sb))
+        }, Fb = Sb <= Yb.e ? await Yb.i.fetch(bb.url, mb, Sb, Qb) : await fetch(bb.url, mb);
+        Ab(Fb.status, await wb(Fb))
+      }
+      async sendThroughRelay(bb, Lb, Qb) {
+        return null === this.relay ? null : await this.relay.send(bb, Lb, Qb, this.signal(rb(Lb.byteLength)), this.deadline)
+      }
+      signal(bb) {
+        const Lb = (0, Vb.w)(bb);
+        return void 0 === this.deadline ? Lb : (0, Vb.n)([this.deadline, Lb])
+      }
+    }
+    class Gb {
+      async requestPutUrl(bb) {
+        return {
+          uploadUrl: "",
+          ifNoneMatch: !1
         }
       }
-      static EncodeScreenshotCanvasData(FF, cF) {
-        let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          sF = arguments.length > 3 ? arguments[3] : void 0,
-          AF = arguments.length > 4 ? arguments[4] : void 0;
-        if ("string" !== typeof sF && cF) {
-          if (cF) {
-            if (KF._IsOffScreenCanvas(FF)) return void FF.convertToBlob({
-              type: IF,
-              quality: AF
-            }).then((FF => {
-              const IF = new FileReader;
-              IF.readAsDataURL(FF), IF.onloadend = () => {
-                const FF = IF.result;
-                cF(FF)
-              }
-            }));
-            const sF = FF.toDataURL(IF, AF);
-            cF(sF)
-          }
-        } else this.ToBlob(FF, (function(FF) {
-          FF && KF.DownloadBlob(FF, sF), cF && cF("")
-        }), IF, AF)
-      }
-      static Download(FF, cF) {
-        if ("undefined" === typeof URL) return;
-        const IF = window.URL.createObjectURL(FF),
-          KF = document.createElement("a");
-        document.body.appendChild(KF), KF.style.display = "none", KF.href = IF, KF.download = cF, KF.addEventListener("click", (() => {
-          KF.parentElement && KF.parentElement.removeChild(KF)
-        })), KF.click(), window.URL.revokeObjectURL(IF)
-      }
-      static BackCompatCameraNoPreventDefault(FF) {
-        return "boolean" === typeof FF[0] ? FF[0] : "boolean" === typeof FF[1] && FF[1]
-      }
-      static CreateScreenshot(FF, cF, IF, KF) {
-        throw (0, oF.j)("ScreenshotTools")
-      }
-      static async CreateScreenshotAsync(FF, cF, IF) {
-        throw (0, oF.j)("ScreenshotTools")
-      }
-      static CreateScreenshotUsingRenderTarget(FF, cF, IF, KF) {
-        throw (0, oF.j)("ScreenshotTools")
-      }
-      static async CreateScreenshotUsingRenderTargetAsync(FF, cF, IF) {
-        throw (0, oF.j)("ScreenshotTools")
-      }
-      static RandomId() {
-        return (0, zF.c)()
-      }
-      static IsBase64(FF) {
-        return (0, kF.k)(FF)
-      }
-      static DecodeBase64(FF) {
-        return (0, kF.b)(FF)
-      }
-      static get errorsCount() {
-        return uF.e.errorsCount
-      }
-      static Log(FF) {
-        uF.e.Log(FF)
-      }
-      static Warn(FF) {
-        uF.e.Warn(FF)
-      }
-      static Error(FF) {
-        uF.e.Error(FF)
-      }
-      static get LogCache() {
-        return uF.e.LogCache
-      }
-      static ClearLogCache() {
-        uF.e.ClearLogCache()
-      }
-      static set LogLevels(FF) {
-        uF.e.LogLevels = FF
-      }
-      static set PerformanceLogLevel(FF) {
-        (FF & KF.PerformanceUserMarkLogLevel) !== KF.PerformanceUserMarkLogLevel ? (FF & KF.PerformanceConsoleLogLevel) !== KF.PerformanceConsoleLogLevel ? (KF.StartPerformanceCounter = KF._StartPerformanceCounterDisabled, KF.EndPerformanceCounter = KF._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), KF.StartPerformanceCounter = KF._StartMarkNative, KF.EndPerformanceCounter = KF._EndMarkNative) : (KF.StartPerformanceCounter = KF._StartPerformanceConsole, KF.EndPerformanceCounter = KF._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), KF.StartPerformanceCounter = KF._StartMarkNative, KF.EndPerformanceCounter = KF._EndMarkNative) : (KF.StartPerformanceCounter = KF._StartUserMark, KF.EndPerformanceCounter = KF._EndUserMark)
-      }
-      static _StartPerformanceCounterDisabled(FF, cF) {}
-      static _EndPerformanceCounterDisabled(FF, cF) {}
-      static _StartUserMark(FF) {
-        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!KF._Performance) {
-          if (!(0, AF.k)()) return;
-          KF._Performance = window.performance
-        }
-        cF && KF._Performance.mark && KF._Performance.mark(FF + "-Begin")
-      }
-      static _EndUserMark(FF) {
-        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && KF._Performance.mark && (KF._Performance.mark(FF + "-End"), KF._Performance.measure(FF, FF + "-Begin", FF + "-End"))
-      }
-      static _StartPerformanceConsole(FF) {
-        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        cF && (KF._StartUserMark(FF, cF), console.time && console.time(FF))
-      }
-      static _EndPerformanceConsole(FF) {
-        let cF = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        cF && (KF._EndUserMark(FF, cF), console.timeEnd(FF))
-      }
-      static _StartMarkNative(FF) {
-        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.startPerformanceCounter)
-          if (KF._NativePerformanceCounterHandles.has(FF)) KF.Warn(`Performance counter with name ${FF} is already started.`);
-          else {
-            const cF = _native.startPerformanceCounter(FF);
-            KF._NativePerformanceCounterHandles.set(FF, cF)
-          }
-      }
-      static _EndMarkNative(FF) {
-        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.endPerformanceCounter) {
-          const cF = KF._NativePerformanceCounterHandles.get(FF);
-          cF ? (_native.endPerformanceCounter(cF), KF._NativePerformanceCounterHandles.delete(FF)) : KF.Warn(`Performance counter with name ${FF} was not started.`)
+      async requestPostTargets(bb) {
+        return {
+          targets: Array.from({
+            length: bb.parts.count
+          }, (() => ({
+            url: "",
+            fields: {}
+          }))),
+          expiresInSecs: 900
         }
       }
-      static get Now() {
-        return bF.e.Now
+      put() {
+        return Promise.resolve()
       }
-      static GetClassName(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          IF = null;
-        if (!cF && FF.getClassName) IF = FF.getClassName();
-        else {
-          if (FF instanceof Object) {
-            IF = (cF ? FF : Object.getPrototypeOf(FF)).constructor.__bjsclassName__
-          }
-          IF || (IF = typeof FF)
-        }
-        return IF
+      post() {
+        return Promise.resolve()
       }
-      static First(FF, cF) {
-        for (const IF of FF)
-          if (cF(IF)) return IF;
-        return null
+    }
+  },
+  43584: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb
+    });
+    var Yb = Qb(39088),
+      Vb = Qb.n(Yb);
+
+    function Hb() {
+      return Vb()('(()=>{var bb={16:(bb,Lb,Qb)=>{function Yb(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function Vb(bb){return bb instanceof Uint8Array&&(!Yb()||!Buffer.isBuffer(bb))}function Hb(bb){return bb instanceof ArrayBuffer}function Sb(bb){return!!Yb()&&Buffer.isBuffer(bb)}var rb=Qb(18).b,fb=Qb(22).b,mb="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";Lb.b=function(bb){if(!Vb(bb)&&!Hb(bb)&&!Sb(bb))throw new TypeError(mb);var Lb=!1,Qb=!1;Vb(bb)?Lb=!0:Hb(bb)&&(Qb=!0,bb=new Uint8Array(bb));var Yb,rb,Ab,Fb=new fb(bb),wb=Fb.maxCompressedLength();if(Lb?(Yb=new Uint8Array(wb),Ab=Fb.compressToBuffer(Yb)):Qb?(Yb=new ArrayBuffer(wb),rb=new Uint8Array(Yb),Ab=Fb.compressToBuffer(rb)):(Yb=Buffer.alloc(wb),Ab=Fb.compressToBuffer(Yb)),!Yb.slice){var Xb=new Uint8Array(Array.prototype.slice.call(Yb,0,Ab));if(Lb)return Xb;if(Qb)return Xb.buffer;throw new Error("Not implemented")}return Yb.slice(0,Ab)}},22:(bb,Lb)=>{var Qb=new Array(15);function Yb(bb,Lb){return 506832829*bb>>>Lb}function Vb(bb,Lb){return bb[Lb]+(bb[Lb+1]<<8)+(bb[Lb+2]<<16)+(bb[Lb+3]<<24)}function Hb(bb,Lb,Qb){return bb[Lb]===bb[Qb]&&bb[Lb+1]===bb[Qb+1]&&bb[Lb+2]===bb[Qb+2]&&bb[Lb+3]===bb[Qb+3]}function Sb(bb,Lb,Qb,Yb,Vb){return Qb<=60?(Yb[Vb]=Qb-1<<2,Vb+=1):Qb<256?(Yb[Vb]=240,Yb[Vb+1]=Qb-1,Vb+=2):(Yb[Vb]=244,Yb[Vb+1]=Qb-1&255,Yb[Vb+2]=Qb-1>>>8,Vb+=3),function(bb,Lb,Qb,Yb,Vb){var Hb;for(Hb=0;Hb<Vb;Hb++)Qb[Yb+Hb]=bb[Lb+Hb]}(bb,Lb,Yb,Vb,Qb),Vb+Qb}function rb(bb,Lb,Qb,Yb){return Yb<12&&Qb<2048?(bb[Lb]=1+(Yb-4<<2)+(Qb>>>8<<5),bb[Lb+1]=255&Qb,Lb+2):(bb[Lb]=2+(Yb-1<<2),bb[Lb+1]=255&Qb,bb[Lb+2]=Qb>>>8,Lb+3)}function fb(bb,Lb,Qb,Yb){for(;Yb>=68;)Lb=rb(bb,Lb,Qb,64),Yb-=64;return Yb>64&&(Lb=rb(bb,Lb,Qb,60),Yb-=60),rb(bb,Lb,Qb,Yb)}function mb(bb,Lb,rb,mb,Ab){for(var Fb=1;1<<Fb<=rb&&Fb<=14;)Fb+=1;var wb=32-(Fb-=1);"undefined"===typeof Qb[Fb]&&(Qb[Fb]=new Uint16Array(1<<Fb));var Xb,Gb=Qb[Fb];for(Xb=0;Xb<Gb.length;Xb++)Gb[Xb]=0;var Tb,kb,ib,ab,lb,Nb,sb,xb,zb,Pb,gb=Lb+rb,Jb=Lb,eb=Lb,Kb=!0;if(rb>=15)for(Tb=gb-15,ib=Yb(Vb(bb,Lb+=1),wb);Kb;){Nb=32,ab=Lb;do{if(kb=ib,sb=Nb>>>5,Nb+=1,ab=(Lb=ab)+sb,Lb>Tb){Kb=!1;break}ib=Yb(Vb(bb,ab),wb),lb=Jb+Gb[kb],Gb[kb]=Lb-Jb}while(!Hb(bb,Lb,lb));if(!Kb)break;Ab=Sb(bb,eb,Lb-eb,mb,Ab);do{for(xb=Lb,zb=4;Lb+zb<gb&&bb[Lb+zb]===bb[lb+zb];)zb+=1;if(Lb+=zb,Ab=fb(mb,Ab,xb-lb,zb),eb=Lb,Lb>=Tb){Kb=!1;break}Gb[Yb(Vb(bb,Lb-1),wb)]=Lb-1-Jb,lb=Jb+Gb[Pb=Yb(Vb(bb,Lb),wb)],Gb[Pb]=Lb-Jb}while(Hb(bb,Lb,lb));if(!Kb)break;ib=Yb(Vb(bb,Lb+=1),wb)}return eb<gb&&(Ab=Sb(bb,eb,gb-eb,mb,Ab)),Ab}function Ab(bb){this.array=bb}Ab.prototype.maxCompressedLength=function(){var bb=this.array.length;return 32+bb+Math.floor(bb/6)},Ab.prototype.compressToBuffer=function(bb){var Lb,Qb=this.array,Yb=Qb.length,Vb=0,Hb=0;for(Hb=function(bb,Lb,Qb){do{Lb[Qb]=127&bb,(bb>>>=7)>0&&(Lb[Qb]+=128),Qb+=1}while(bb>0);return Qb}(Yb,bb,Hb);Vb<Yb;)Hb=mb(Qb,Vb,Lb=Math.min(Yb-Vb,65536),bb,Hb),Vb+=Lb;return Hb},Lb.b=Ab},18:(bb,Lb)=>{var Qb=[0,255,65535,16777215,4294967295];function Yb(bb,Lb,Qb,Yb,Vb){var Hb;for(Hb=0;Hb<Vb;Hb++)Qb[Yb+Hb]=bb[Lb+Hb]}function Vb(bb,Lb,Qb,Yb){var Vb;for(Vb=0;Vb<Yb;Vb++)bb[Lb+Vb]=bb[Lb-Qb+Vb]}function Hb(bb){this.array=bb,this.pos=0}Hb.prototype.readUncompressedLength=function(){for(var bb,Lb,Qb=0,Yb=0;Yb<32&&this.pos<this.array.length;){if(bb=this.array[this.pos],this.pos+=1,(Lb=127&bb)<<Yb>>>Yb!==Lb)return-1;if(Qb|=Lb<<Yb,bb<128)return Qb;Yb+=7}return-1},Hb.prototype.uncompressToBuffer=function(bb){for(var Lb,Hb,Sb,rb,fb=this.array,mb=fb.length,Ab=this.pos,Fb=0;Ab<fb.length;)if(Lb=fb[Ab],Ab+=1,0===(3&Lb)){if((Hb=1+(Lb>>>2))>60){if(Ab+3>=mb)return!1;Sb=Hb-60,Hb=1+((Hb=fb[Ab]+(fb[Ab+1]<<8)+(fb[Ab+2]<<16)+(fb[Ab+3]<<24))&Qb[Sb]),Ab+=Sb}if(Ab+Hb>mb)return!1;Yb(fb,Ab,bb,Fb,Hb),Ab+=Hb,Fb+=Hb}else{switch(3&Lb){case 1:Hb=4+(Lb>>>2&7),rb=fb[Ab]+(Lb>>>5<<8),Ab+=1;break;case 2:if(Ab+1>=mb)return!1;Hb=1+(Lb>>>2),rb=fb[Ab]+(fb[Ab+1]<<8),Ab+=2;break;case 3:if(Ab+3>=mb)return!1;Hb=1+(Lb>>>2),rb=fb[Ab]+(fb[Ab+1]<<8)+(fb[Ab+2]<<16)+(fb[Ab+3]<<24),Ab+=4}if(0===rb||rb>Fb)return!1;Vb(bb,Fb,rb,Hb),Fb+=Hb}return!0},Lb.b=Hb}},Lb={};var Qb=function Qb(Yb){var Vb=Lb[Yb];if(void 0!==Vb)return Vb.exports;var Hb=Lb[Yb]={exports:{}};return bb[Yb](Hb,Hb.exports,Qb),Hb.exports}(16);function Yb(bb){const Lb=(new TextEncoder).encode(bb);return{bytes:(0,Qb.b)(Lb),inflatedBytes:Lb.byteLength}}const Vb=self;self.onmessage=bb=>{const{id:Lb,text:Qb}=bb.data,Hb={id:Lb,...Yb(Qb)};Vb.postMessage(Hb,[Hb.bytes.buffer])}})();', "Worker", void 0, Qb.p + "replayDomChunk.worker.b45c83c2.worker.js")
+    }
+    class Sb {
+      constructor() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = bb, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
       }
-      static getFullClassName(FF) {
-        let cF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          IF = null,
-          KF = null;
-        if (!cF && FF.getClassName) IF = FF.getClassName();
-        else {
-          if (FF instanceof Object) {
-            const sF = cF ? FF : Object.getPrototypeOf(FF);
-            IF = sF.constructor.__bjsclassName__, KF = sF.constructor.__bjsmoduleName__
-          }
-          IF || (IF = typeof FF)
-        }
-        return IF ? (null != KF ? KF + "." : "") + IF : null
-      }
-      static async DelayAsync(FF) {
-        await new Promise((cF => {
-          setTimeout((() => {
-            cF()
-          }), FF)
+      pack(bb) {
+        return new Promise(((Lb, Qb) => {
+          var Yb;
+          const Vb = null !== (Yb = this.worker) && void 0 !== Yb ? Yb : this.start();
+          if (null === Vb) return void Qb(this.failure);
+          const Hb = this.nextId++;
+          this.waiting.set(Hb, {
+            resolve: Lb,
+            reject: Qb
+          });
+          const Sb = {
+            id: Hb,
+            text: bb
+          };
+          Vb.postMessage(Sb), this.watchdog ??= this.startWatchdog()
         }))
       }
-      static IsSafari() {
-        return !!(0, AF.g)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
+      forgetWaiting() {
+        this.waiting.clear(), this.stopWatchdog()
       }
+      close() {
+        this.fail(new Error("page recording packer closed"))
+      }
+      start() {
+        if (null !== this.failure) return null;
+        try {
+          this.worker = new Hb
+        } catch (bb) {
+          return this.broke(`didn't start: ${String(bb)}`), null
+        }
+        return this.worker.onmessage = bb => {
+          const {
+            id: Lb,
+            bytes: Qb,
+            inflatedBytes: Yb
+          } = bb.data, Vb = this.waiting.get(Lb);
+          this.waiting.delete(Lb), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === Vb || void 0 === Vb || Vb.resolve({
+            bytes: Qb,
+            inflatedBytes: Yb
+          })
+        }, this.worker.onerror = bb => {
+          this.broke(bb.message || "it didn't load")
+        }, this.worker.onmessageerror = () => {
+          this.broke("a reply couldn't be read")
+        }, this.worker
+      }
+      startWatchdog() {
+        const bb = performance.now();
+        return setTimeout((() => {
+          if (!this.rearmed && performance.now() - bb > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
+        }), this.quietMs)
+      }
+      stopWatchdog() {
+        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
+      }
+      broke(bb) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${bb}`), this.fail(new Error(`page recording worker failed: ${bb}`))
+      }
+      fail(bb) {
+        var Lb;
+        this.failure ??= bb, this.stopWatchdog(), null === (Lb = this.worker) || void 0 === Lb || Lb.terminate(), this.worker = null;
+        for (const {
+            reject: Qb
+          }
+          of this.waiting.values()) Qb(bb);
+        this.waiting.clear()
+      }
+    }
+  },
+  43557: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb
+    });
+    var Yb = Qb(43566);
+
+    function Vb(bb) {
+      const Lb = (new TextEncoder).encode(bb);
+      return {
+        bytes: (0, Yb.b)(Lb),
+        inflatedBytes: Lb.byteLength
+      }
+    }
+  },
+  43589: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Hb
+    });
+    const Yb = 20;
+    let Vb = Date.now() - performance.now();
+
+    function Hb() {
+      const bb = performance.now(),
+        Lb = Date.now();
+      return Math.abs(Lb - (bb + Vb)) > Yb && (Vb = Lb - bb), bb + Vb
+    }
+  },
+  43593: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb
+    });
+    var Yb = Qb(43597),
+      Vb = Qb(43606),
+      Hb = Qb(1484);
+
+    function Sb() {
+      return {
+        segmentUploadUrl: `${Hb.clientSideServerUrls.indexUrl}${Yb.o}`,
+        manifestUrl: `${Hb.clientSideServerUrls.indexUrl}${Yb.i}`,
+        timeline: {
+          url: `${Hb.clientSideServerUrls.indexUrl}${Vb.n}`,
+          maxEvents: Vb.h,
+          maxBodyBytes: Vb.d
+        }
+      }
+    }
+  },
+  43608: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb,
+      i: () => Sb,
+      k: () => Hb
+    });
+    var Yb = Qb(2067);
+    const Vb = 32768;
+
+    function Hb(bb) {
+      return (new TextEncoder).encode(bb).byteLength
+    }
+    const Sb = new class {
+      constructor() {
+        this.inFlightBytes = 0, this.inFlightLabels = new Map
+      }
+      async fetch(bb, Lb, Qb, Vb, Hb) {
+        if (this.inFlightBytes + Qb > 49152) return await fetch(bb, Lb);
+        this.inFlightBytes += Qb, this.countLabel(Vb, 1), null === Hb || void 0 === Hb || Hb(!0);
+        const Sb = () => {
+          this.inFlightBytes -= Qb, this.countLabel(Vb, -1)
+        };
+        let rb;
+        try {
+          rb = await fetch(bb, {
+            ...Lb,
+            keepalive: !0
+          })
+        } catch (mb) {
+          var fb;
+          if (Sb(), null !== (fb = Lb.signal) && void 0 !== fb && fb.aborted || (0, Yb.d)()) throw mb;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", mb), null === Hb || void 0 === Hb || Hb(!1), await fetch(bb, Lb)
+        }
+        return Sb(), rb
+      }
+      isInFlight(bb) {
+        var Lb;
+        return (null !== (Lb = this.inFlightLabels.get(bb)) && void 0 !== Lb ? Lb : 0) > 0
+      }
+      sendBeacon(bb, Lb) {
+        const Qb = Hb(Lb);
+        return !(this.inFlightBytes + Qb > 57344) && this.beaconSent(navigator.sendBeacon(bb, new Blob([Lb], {
+          type: "text/plain"
+        })), Qb)
+      }
+      sendUploadBeacon(bb, Lb, Qb) {
+        return !(this.inFlightBytes + Qb > 40960) && this.beaconSent(navigator.sendBeacon(bb, Lb), Qb)
+      }
+      countLabel(bb, Lb) {
+        var Qb;
+        void 0 !== bb && this.inFlightLabels.set(bb, (null !== (Qb = this.inFlightLabels.get(bb)) && void 0 !== Qb ? Qb : 0) + Lb)
+      }
+      beaconSent(bb, Lb) {
+        return bb && (this.inFlightBytes += Lb, setTimeout((() => {
+          this.inFlightBytes -= Lb
+        }), 1e4)), bb
+      }
+    }
+  },
+  43617: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Sb
+    });
+    var Yb = Qb(43608),
+      Vb = Qb(1497);
+    const Hb = 6e4;
+    async function Sb(bb, Lb) {
+      const Qb = JSON.stringify(Lb);
+      try {
+        const Lb = await Yb.i.fetch(bb, {
+          method: "POST",
+          headers: {
+            "Content-Type": "text/plain"
+          },
+          body: Qb,
+          signal: (0, Vb.w)(Hb)
+        }, (0, Yb.k)(Qb));
+        return await async function(bb) {
+          if (!bb.ok) return 413 === bb.status ? "refused" : "retryLater";
+          const Lb = await bb.json();
+          return "rejected" in Lb ? (console.warn(`Session replay manifest refused: ${Lb.reason}`), Lb.retryable ? "retryLater" : "refused") : "uploaded"
+        }(Lb)
+      } catch (Sb) {
+        return console.warn("Session replay manifest upload failed.", Sb), "retryLater"
+      }
+    }
+  },
+  43626: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => rb,
+      h: () => fb
+    });
+    var Yb = Qb(43608);
+    const Vb = 16384,
+      Hb = 100,
+      Sb = (0, Yb.k)(',"domSegments":[]');
+
+    function rb(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Vb;
+      const {
+        domSegments: rb,
+        ...fb
+      } = bb.manifest, mb = () => ({
+        ...bb,
+        manifest: {
+          ...fb,
+          videoSegments: [],
+          telemetrySegments: [],
+          games: []
+        },
+        creatorGrants: []
+      }), Ab = (0, Yb.k)(JSON.stringify(mb())), Fb = [];
+      let wb = {
+          request: mb(),
+          items: []
+        },
+        Xb = Ab;
+      const Gb = (bb, Lb) => {
+          var Qb;
+          return "domSegments" === Lb ? null !== (Qb = bb.manifest.domSegments) && void 0 !== Qb ? Qb : [] : "creatorGrants" === Lb ? bb.creatorGrants : bb.manifest[Lb]
+        },
+        Tb = (bb, Lb, Qb) => Qb + (bb.length > 0 ? 1 : "domSegments" === Lb.list ? Sb : 0);
+      for (const Vb of Lb) {
+        const bb = (0, Yb.k)(JSON.stringify(Vb.value));
+        let Lb = Gb(wb.request, Vb.list);
+        wb.items.length > 0 && (Xb + Tb(Lb, Vb, bb) > Qb || Lb.length >= Hb) && (Fb.push(wb), wb = {
+          request: mb(),
+          items: []
+        }, Xb = Ab, Lb = Gb(wb.request, Vb.list)), Xb += Tb(Lb, Vb, bb), "domSegments" === Vb.list && (wb.request.manifest.domSegments = Lb), Lb.push(Vb.value), wb.items.push(Vb)
+      }
+      return Fb.push(wb), Fb
     }
 
-    function SF(FF, cF) {
-      return IF => {
-        IF.__bjsclassName__ = FF, IF.__bjsmoduleName__ = null != cF ? cF : null
+    function fb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vb;
+      return rb(bb, function(bb) {
+        var Lb;
+        return [...bb.creatorGrants.map((bb => ({
+          list: "creatorGrants",
+          value: bb
+        }))), ...bb.manifest.games.map((bb => ({
+          list: "games",
+          value: bb
+        }))), ...bb.manifest.videoSegments.map((bb => ({
+          list: "videoSegments",
+          value: bb
+        }))), ...bb.manifest.telemetrySegments.map((bb => ({
+          list: "telemetrySegments",
+          value: bb
+        }))), ...(null !== (Lb = bb.manifest.domSegments) && void 0 !== Lb ? Lb : []).map((bb => ({
+          list: "domSegments",
+          value: bb
+        })))]
+      }(bb), Lb).map((bb => {
+        let {
+          request: Lb
+        } = bb;
+        return Lb
+      }))
+    }
+  },
+  43642: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Yb
+    });
+    class Yb extends Error {
+      constructor(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(bb), this.status = Lb, this.storageCode = Qb
       }
     }
-    KF = JF, JF.AssetBaseUrl = "", JF.UseCustomRequestHeaders = !1, JF.CustomRequestHeaders = rF.d.CustomRequestHeaders, JF.GetDOMTextContent = AF.b, JF._DefaultCdnUrl = "https://cdn.babylonjs.com", JF._CdnVersion = "9.28.0", JF._DefaultAssetsUrl = "https://assets.babylonjs.com/core", JF.LoadScript = "undefined" === typeof _native ? KF._LoadScriptWeb : KF._LoadScriptNative, JF.GetAbsoluteUrl = "object" === typeof document ? FF => {
-      const cF = document.createElement("a");
-      return cF.href = FF, cF.href
-    } : "function" === typeof URL && "object" === typeof location ? FF => new URL(FF, location.origin).href : () => {
-      throw new Error("Unable to get absolute URL. Override BABYLON.Tools.GetAbsoluteUrl to a custom implementation for the current context.")
-    }, JF.NoneLogLevel = uF.e.NoneLogLevel, JF.MessageLogLevel = uF.e.MessageLogLevel, JF.WarningLogLevel = uF.e.WarningLogLevel, JF.ErrorLogLevel = uF.e.ErrorLogLevel, JF.AllLogLevel = uF.e.AllLogLevel, JF.IsWindowObjectExist = AF.k, JF.PerformanceNoneLogLevel = 0, JF.PerformanceUserMarkLogLevel = 1, JF.PerformanceConsoleLogLevel = 2, JF._NativePerformanceCounterHandles = new Map, JF.StartPerformanceCounter = KF._StartPerformanceCounterDisabled, JF.EndPerformanceCounter = KF._EndPerformanceCounterDisabled;
-    class VF {
-      constructor(FF, cF, IF) {
-        let KF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.iterations = FF, this.index = KF - 1, this._done = !1, this._fn = cF, this._successCallback = IF
-      }
-      executeNext() {
-        this._done || (this.index + 1 < this.iterations ? (++this.index, this._fn(this)) : this.breakLoop())
-      }
-      breakLoop() {
-        this._done = !0, this._successCallback()
-      }
-      static Run(FF, cF, IF) {
-        const KF = new VF(FF, cF, IF, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return KF.executeNext(), KF
-      }
-      static SyncAsyncForLoop(FF, cF, IF, KF, sF) {
-        let AF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        return VF.Run(Math.ceil(FF / cF), (KF => {
-          sF && sF() ? KF.breakLoop() : setTimeout((() => {
-            for (let AF = 0; AF < cF; ++AF) {
-              const uF = KF.index * cF + AF;
-              if (uF >= FF) break;
-              if (IF(uF), sF && sF()) {
-                KF.breakLoop();
-                break
-              }
-            }
-            KF.executeNext()
-          }), AF)
-        }), KF)
-      }
-    }
-    let tF = !1;
+  },
+  43606: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      h: () => Hb,
+      j: () => Sb,
+      k: () => rb,
+      n: () => Yb
+    });
+    const Yb = "/index/replay/timeline",
+      Vb = 102400,
+      Hb = 100,
+      Sb = 64,
+      rb = 32768
+  },
+  43597: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => rb,
+      g: () => fb,
+      i: () => Vb,
+      k: () => Hb,
+      o: () => Yb,
+      p: () => Sb
+    });
+    const Yb = "/index/replay/segment-upload-url",
+      Vb = "/index/replay/manifest";
+    const Hb = 65536;
 
-    function RF() {
-      tF || (tF = !0, JF.Mix = BF.l, JF.IsExponentOfTwo = BF.h, GF.e.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
+    function Sb(bb) {
+      return {
+        count: Math.ceil(bb.segmentDurationMs / bb.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * bb.bitrate / 8 * (bb.partDurationMs / 1e3)) + 32768
+      }
     }
+    const rb = 24576,
+      fb = (Math.ceil(rb / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

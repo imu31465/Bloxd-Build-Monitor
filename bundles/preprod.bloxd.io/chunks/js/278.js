@@ -1,660 +1,719 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  44383: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => bF
+  39587: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      CreateCustomLobby: () => pb
     });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(1393),
-      uF = IF(39262),
-      iF = IF(1490);
+    Qb(39596);
+    var Yb = Qb(6206),
+      Vb = Qb(73),
+      Hb = Qb(2100),
+      Sb = Qb(1385),
+      rb = Qb.n(Sb),
+      fb = Qb(5169),
+      mb = Qb(1403),
+      Ab = Qb(1484),
+      Fb = Qb(6168),
+      wb = Qb(1811),
+      Xb = Qb(39605),
+      Gb = Qb(1477),
+      Tb = Qb(125),
+      kb = Qb(1889),
+      ib = Qb(23),
+      ab = Qb(1816),
+      lb = Qb(745),
+      Nb = Qb(6948),
+      sb = Qb(127),
+      xb = Qb(773),
+      zb = Qb(424),
+      Pb = Qb(6959),
+      gb = Qb(1729),
+      Jb = Qb(39607),
+      eb = Qb(39615),
+      Kb = Qb(1569);
 
-    function bF(FF) {
+    function pb(bb) {
+      var Lb, Qb, Sb, pb;
       let {
-        view: cF,
-        className: IF
-      } = FF;
+        gameNameWithVariation: Mb,
+        close: ob,
+        initialDefaultGamemode: jb
+      } = bb;
       const {
-        t: KF
-      } = (0, AF.F)(), bF = (0, uF.o)(KF, cF);
-      return null !== bF && (0, iF.jsx)("span", {
-        className: sF()("AchievementProgressNote", IF),
-        title: KF("achievements:progressLimitDetail"),
-        children: bF
-      })
-    }
-  },
-  44378: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => oF
-    });
-    var KF = IF(1294),
-      sF = IF.n(KF),
-      AF = IF(1393),
-      uF = IF(1625),
-      iF = IF(39262),
-      bF = IF(1490);
+        t: Ib
+      } = (0, Gb.F)(), Eb = (0, kb.useNavigatePreserveSearch)(), [Ob, Bb] = (0, Vb.useState)("Enter"), [hb, tb] = (0, Vb.useState)(""), Cb = Vb.useRef(null), qb = null === (Lb = sb.d[Mb]) || void 0 === Lb ? void 0 : Lb.showWorldsInsteadOfCustomLobbies, ub = qb ? 1 : null === (Qb = sb.d[Mb]) || void 0 === Qb ? void 0 : Qb.customLobbyCustomSchematicLimit, [cb, yb] = (0, Vb.useState)(!qb);
+      jb || (jb = "classic_creative" === Mb || "classic_creativeFlat" === Mb ? "creative" : "classic" === Mb ? "peaceful" : "survival");
+      const Wb = {
+        baseOptions: {
+          gameNameWithVariation: qb ? "classic" : Mb,
+          name: "",
+          visibility: "unlisted"
+        },
+        listedOptions: {
+          description: "",
+          color: "",
+          emojis: ""
+        },
+        mapOptions: {
+          mapType: "classic_creativeFlat" === Mb ? "flat" : "default",
+          schematicIdList: []
+        },
+        worldOptions: null
+      };
+      qb && (Wb.worldOptions = {
+        defaultGamemode: jb,
+        disableProtectors: !1,
+        spawnProtection: !0,
+        disableTpRequests: !1,
+        disableTribeCreation: !1,
+        disableLobbySpawn: !1,
+        voidDeathHeight: -1e4,
+        worldBorder: null,
+        disableFallDamage: !0,
+        disableMobs: !1,
+        disableReplays: !1,
+        worldGenSeed: "",
+        enableSmpMarketplace: !1,
+        enableSurvivalGuns: !1,
+        enableSpawnReset: !1,
+        enableDayNight: !0
+      });
+      const [Db, Ub] = (0, Vb.useState)(Wb), [Zb, nb] = (0, Vb.useState)(null);
 
-    function oF(FF) {
-      let {
-        rarity: cF,
-        className: IF
-      } = FF;
-      const {
-        t: KF,
-        selectedLanguage: oF
-      } = (0, AF.F)();
-      return (0, bF.jsxs)("span", {
-        className: sF()("AchievementRarityLabel", `AchievementRarity-${cF.tier}`, IF),
-        children: [(0, bF.jsx)(uF.b, {
-          name: "gem"
-        }), (0, iF.s)(KF, oF.code, cF)]
-      })
-    }
-  },
-  44334: (FF, cF, IF) => {
-    IF.d(cF, {
-      C: () => YF,
-      D: () => rF,
-      d: () => QF,
-      f: () => GF,
-      j: () => BF,
-      n: () => iF,
-      q: () => kF,
-      s: () => JF,
-      w: () => SF,
-      y: () => zF,
-      z: () => oF
-    });
-    var KF = IF(39241),
-      sF = IF(44303),
-      AF = IF(44340);
-
-    function uF(FF) {
-      var cF, IF;
-      const KF = FF.filter((FF => null !== FF.unlockedAt)),
-        sF = null !== (cF = KF.at(-1)) && void 0 !== cF ? cF : FF[0],
-        AF = null !== (IF = FF.slice(null === sF.unlockedAt ? 0 : FF.indexOf(sF) + 1).find((FF => null === FF.unlockedAt))) && void 0 !== IF ? IF : null,
-        uF = KF.filter((FF => FF.toClaim));
-      return {
-        key: FF[0].key,
-        tiers: FF,
-        face: sF,
-        next: AF,
-        toClaim: uF
-      }
-    }
-
-    function iF(FF) {
-      if (0 === FF.toClaim.length) return null;
-      const cF = FF.toClaim.filter((FF => FF.claimableHere)),
-        IF = cF.length > 0 ? cF : FF.toClaim;
-      let KF = 0;
-      for (const sF of IF) KF += sF.xp;
-      return {
-        keys: cF.map((FF => FF.key)),
-        xp: KF,
-        rewards: (0, sF.g)(IF.map((FF => FF.reward))),
-        here: cF.length > 0
-      }
-    }
-
-    function bF(FF) {
-      let cF = null;
-      for (const IF of FF.toClaim) IF.claimableHere && (null === cF || IF.unlockedAt > cF) && (cF = IF.unlockedAt);
-      return cF
-    }
-
-    function oF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return GF((0, AF.n)(FF, cF, IF).filter((FF => !(0, KF.cb)(FF.definition, IF))), (0, KF.V)(cF))
-    }
-
-    function rF(FF, cF) {
-      return (0, KF._)(FF, cF).length > 0
-    }
-
-    function GF(FF, cF) {
-      const IF = new Map(FF.map((FF => [FF.id, FF]))),
-        KF = new Map;
-      for (const AF of cF) {
-        const FF = AF.ids.flatMap((FF => {
-          var cF;
-          return null !== (cF = IF.get(FF)) && void 0 !== cF ? cF : []
-        }));
-        for (const cF of AF.ids) KF.set(cF, FF)
-      }
-      const sF = [];
-      for (const AF of FF) {
-        const FF = KF.get(AF.id);
-        FF ? FF[0] === AF && sF.push(uF(FF)) : sF.push(uF([AF]))
-      }
-      return sF
-    }
-
-    function kF(FF) {
-      let cF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const IF = FF.scopes.filter((FF => FF !== KF.ab)),
-        sF = FF => {
-          if (FF.scope === KF.ab) return IF.length;
-          const cF = IF.indexOf(FF.scope);
-          return -1 === cF ? IF.length + 1 : cF
-        };
-      return FF.shown.sets.filter((FF => rF(FF, cF))).sort(((FF, cF) => sF(FF) - sF(cF)))
-    }
-
-    function QF(FF, cF) {
-      return FF.tiers.some((FF => FF.key === cF))
-    }
-
-    function YF(FF, cF) {
-      var IF;
-      return null !== (IF = FF.tiers.find((FF => FF.key === cF))) && void 0 !== IF ? IF : FF.face
-    }
-
-    function zF(FF, cF) {
-      return FF.tiers.filter((FF => FF !== cF))
-    }
-
-    function BF(FF, cF) {
-      var IF;
-      return null !== (IF = FF.find((FF => QF(FF, cF)))) && void 0 !== IF ? IF : null
-    }
-
-    function JF(FF) {
-      var cF, IF;
-      let KF = null;
-      for (const uF of FF) {
-        var sF;
-        const {
-          next: FF
-        } = uF;
-        if (!FF || !(0, AF.q)(FF)) continue;
-        const cF = null === (sF = KF) || void 0 === sF ? void 0 : sF.next;
-        (!cF || (0, AF.e)(FF, cF) < 0) && (KF = uF)
-      }
-      return null !== (cF = null === (IF = KF) || void 0 === IF ? void 0 : IF.key) && void 0 !== cF ? cF : null
-    }
-
-    function SF(FF, cF) {
-      var IF, KF, sF, uF, iF;
-      let oF = null;
-      for (const AF of cF) {
-        const FF = bF(AF);
-        null !== FF && (null === oF || FF > oF.at) && (oF = {
-          key: AF.key,
-          at: FF
+      function vb(bb, Lb) {
+        Ub({
+          ...Db,
+          baseOptions: {
+            ...Db.baseOptions,
+            [bb]: Lb
+          }
         })
       }
-      if (oF) return oF.key;
-      const rF = null === (IF = cF[0]) || void 0 === IF ? void 0 : IF.face.scope,
-        GF = void 0 !== rF && FF.scopes.includes(rF) ? JF(cF) : null;
-      if (null !== GF) return GF;
-      const kF = null !== (KF = null !== (sF = null !== (uF = cF.find((FF => {
-        let {
-          next: cF
-        } = FF;
-        return null !== cF && (0, AF.q)(cF)
-      }))) && void 0 !== uF ? uF : cF.find((FF => {
-        let {
-          next: cF
-        } = FF;
-        return null !== cF && !cF.hidden
-      }))) && void 0 !== sF ? sF : cF.find((FF => {
-        let {
-          next: cF
-        } = FF;
-        return null !== cF
-      }))) && void 0 !== KF ? KF : cF[0];
-      return null !== (iF = null === kF || void 0 === kF ? void 0 : kF.key) && void 0 !== iF ? iF : null
+
+      function Rb(bb, Lb) {
+        Ub({
+          ...Db,
+          listedOptions: {
+            ...Db.listedOptions,
+            [bb]: Lb
+          }
+        })
+      }
+
+      function db(bb, Lb) {
+        Ub({
+          ...Db,
+          worldOptions: {
+            ...Db.worldOptions,
+            [bb]: Lb
+          }
+        })
+      }
+
+      function bL(bb) {
+        Ub({
+          ...Db,
+          mapOptions: {
+            ...Db.mapOptions,
+            ...bb
+          }
+        })
+      }(0, Vb.useEffect)((() => {
+        Fb.d.getNewStarterName().then((bb => {
+          Ub((Lb => "" !== Lb.baseOptions.name ? Lb : {
+            ...Lb,
+            baseOptions: {
+              ...Lb.baseOptions,
+              name: bb
+            }
+          }))
+        })).catch((bb => {
+          console.error("Error getting new starter name:", bb)
+        }))
+      }), []), (0, Vb.useEffect)((() => {
+        "customSchematic" === Db.mapOptions.mapType && null === Zb && (0, mb.postJsonWithMetricsCookiesAndJsonResponse)(`${Ab.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+          retries: 0,
+          minTimeout: 3e3
+        }).then((bb => {
+          nb(bb)
+        }))
+      }), [Db.mapOptions.mapType, Zb]);
+      const LL = {
+          tpRequests: {
+            isEnabled: () => !Db.worldOptions.disableTpRequests,
+            NK: bb => {
+              db("disableTpRequests", !bb)
+            }
+          },
+          spawnProtection: {
+            isEnabled: () => Db.worldOptions.spawnProtection,
+            NK: bb => {
+              db("spawnProtection", bb)
+            }
+          },
+          spawnReset: {
+            isEnabled: () => Db.worldOptions.enableSpawnReset,
+            NK: bb => {
+              db("enableSpawnReset", bb)
+            }
+          },
+          smpMarketplace: {
+            isEnabled: () => Db.worldOptions.enableSmpMarketplace,
+            NK: bb => {
+              db("enableSmpMarketplace", bb)
+            }
+          },
+          survivalGuns: {
+            isEnabled: () => Db.worldOptions.enableSurvivalGuns,
+            NK: bb => {
+              db("enableSurvivalGuns", bb)
+            }
+          },
+          fallDamage: {
+            isEnabled: () => !Db.worldOptions.disableFallDamage,
+            NK: bb => {
+              db("disableFallDamage", !bb)
+            }
+          },
+          dayNight: {
+            isEnabled: () => Db.worldOptions.enableDayNight,
+            NK: bb => {
+              db("enableDayNight", bb)
+            }
+          }
+        },
+        QL = "Enter" !== Ob,
+        YL = (0, Kb.jsx)(Nb.d, {
+          className: "NameInput",
+          label: "general:name",
+          disabled: "Enter" !== Ob,
+          children: (0, Kb.jsx)(Hb.d, {
+            domRef: Cb,
+            onValueChange: (bb, Lb) => {
+              const Qb = (0, zb.nb)(bb);
+              vb("name", Qb), Cb.current.value = Qb
+            },
+            maxLength: zb.J,
+            defaultValue: Db.baseOptions.name
+          })
+        });
+      return (0, Kb.jsxs)("div", {
+        className: rb()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === Ob,
+          AdvancedMode: cb
+        }),
+        children: ["Success" === Ob && (0, Kb.jsxs)("div", {
+          className: "CreateCustomLobbySuccessOverlay",
+          children: [(0, Kb.jsxs)("div", {
+            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
+            children: [(0, Kb.jsx)(gb.b, {
+              name: "check"
+            }), (0, Kb.jsx)(ab.b, {})]
+          }), (0, Kb.jsx)("div", {
+            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
+            children: (0, Kb.jsx)(wb.m, {
+              padDefaultFocus: !0,
+              onClick: () => {
+                (0, ib.i)("worldCreation"), Eb((0, Tb.b)(Mb, Db.baseOptions.name))
+              },
+              children: Ib("homePage:joinLobbyName", {
+                lobbyName: Db.baseOptions.name
+              })
+            })
+          })]
+        }), (0, Kb.jsx)("div", {
+          className: "CreateCustomLobbyTitleContainer",
+          children: (0, Kb.jsx)("div", {
+            className: "CreateCustomLobbyTitle",
+            children: Ib(qb ? "homePage:createWorld" : "homePage:createCustomLobby")
+          })
+        }), (0, Kb.jsx)(eb.c, {
+          locked: QL,
+          children: (0, Kb.jsxs)("div", {
+            className: "CreateCustomLobbyFields",
+            children: [!cb && YL, cb && (0, Kb.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, Kb.jsx)("div", {
+                className: "SectionTitle",
+                children: Ib("customLobby:generalOptions")
+              }), (0, Kb.jsxs)("div", {
+                className: "SectionBody",
+                children: [YL, (0, Kb.jsx)(Nb.d, {
+                  label: "customLobby:visibility",
+                  circleInfoText: Ib("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(fb.e, {
+                    options: Yb.p.map((bb => ({
+                      value: bb,
+                      label: Yb.d[bb]
+                    }))),
+                    value: Db.baseOptions.visibility,
+                    onChange: bb => {
+                      vb("visibility", bb.value)
+                    }
+                  })
+                })]
+              })]
+            }), qb && (0, Kb.jsx)(Jb.e, {
+              value: Db.worldOptions.defaultGamemode,
+              onChange: bb => {
+                db("defaultGamemode", bb)
+              },
+              showAll: cb,
+              disabled: QL
+            }), (qb || !(0, lb.I)(ub) && ub > 0) && (0, Kb.jsx)(Jb.f, {
+              mapTypes: qb ? Yb.B : Yb.l,
+              value: Db.mapOptions.mapType,
+              onChange: bb => {
+                const Lb = {
+                  mapType: bb
+                };
+                "customSchematic" !== bb && (Lb.schematicIdList = []), bL(Lb)
+              },
+              showAll: cb,
+              disabled: QL,
+              children: "customSchematic" === Db.mapOptions.mapType && (0, Kb.jsxs)(Kb.Fragment, {
+                children: [(0, Kb.jsxs)("div", {
+                  className: "SchematicListTitle AnimFadeIn",
+                  children: [qb && Ib("customLobby:selectWorldSchematic"), !qb && Ib("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: ub
+                  })]
+                }), (0, Kb.jsx)("div", {
+                  className: rb()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== Ob
+                  }),
+                  children: (0, Kb.jsx)(Xb.c, {
+                    loading: null === Zb,
+                    schematics: null !== Zb && void 0 !== Zb ? Zb : [],
+                    onSchematicPicked: function(bb) {
+                      const Lb = Db.mapOptions.schematicIdList;
+                      if (Lb.includes(bb.schematicId)) bL({
+                        schematicIdList: Lb.filter((Lb => Lb !== bb.schematicId))
+                      });
+                      else {
+                        if (ub && Db.mapOptions.schematicIdList.length >= ub) return;
+                        bL({
+                          schematicIdList: [...Db.mapOptions.schematicIdList, bb.schematicId]
+                        })
+                      }
+                    },
+                    selectedSchematicIdList: Db.mapOptions.schematicIdList,
+                    disableAutoExport: !0
+                  })
+                })]
+              })
+            }), cb && (0, Kb.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, Kb.jsx)("div", {
+                className: "SectionTitle",
+                children: Ib("customLobby:listedOptions")
+              }), (0, Kb.jsxs)("div", {
+                className: "SectionBody",
+                children: [(0, Kb.jsx)(Nb.d, {
+                  label: "general:description",
+                  className: "CustomLobbyDescription",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(Hb.d, {
+                    onValueChange: (bb, Lb) => {
+                      Rb("description", bb)
+                    },
+                    maxLength: 100,
+                    defaultValue: Db.listedOptions.description
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "general:color",
+                  circleInfoText: "customLobby:lobbyColorDescription",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)("div", {
+                    className: "OtherInput",
+                    children: (0, Kb.jsx)("input", {
+                      type: "color",
+                      value: Db.listedOptions.color,
+                      onChange: bb => {
+                        Rb("color", bb.target.value)
+                      }
+                    })
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "general:emojis",
+                  circleInfoText: "customLobby:lobbyEmojisDescription",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(Hb.d, {
+                    onValueChange: (bb, Lb) => {
+                      Rb("emojis", bb)
+                    },
+                    maxLength: 6,
+                    defaultValue: Db.listedOptions.emojis
+                  })
+                })]
+              })]
+            }), cb && qb && (0, Kb.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, Kb.jsx)("div", {
+                className: "SectionTitle",
+                children: Ib("customLobby:advancedOptions")
+              }), (0, Kb.jsxs)("div", {
+                className: "SectionBody",
+                children: [(0, Kb.jsx)(Nb.d, {
+                  label: "classic:worldGenSeed",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(Hb.d, {
+                    onValueChange: (bb, Lb) => {
+                      db("worldGenSeed", bb)
+                    },
+                    maxLength: zb.J
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "classic:disableProtectors",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(Nb.b, {
+                    checked: Db.worldOptions.disableProtectors,
+                    setChecked: bb => {
+                      db("disableProtectors", bb)
+                    }
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "classic:disableTribeCreation",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(Nb.b, {
+                    checked: Db.worldOptions.disableTribeCreation,
+                    setChecked: bb => {
+                      db("disableTribeCreation", bb)
+                    }
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "classic:voidDeathHeight",
+                  circleInfoText: "classic:voidDeathHeightDescription",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)("input", {
+                    type: "number",
+                    max: xb.J,
+                    value: null !== (Sb = Db.worldOptions.voidDeathHeight) && void 0 !== Sb ? Sb : "",
+                    onChange: bb => {
+                      const Lb = parseInt(bb.target.value);
+                      db("voidDeathHeight", isNaN(Lb) ? null : Lb)
+                    }
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "classic:disableLobbySpawn",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(Nb.b, {
+                    checked: Db.worldOptions.disableLobbySpawn,
+                    setChecked: bb => {
+                      db("disableLobbySpawn", bb)
+                    }
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "classic:worldBorder",
+                  circleInfoText: "classic:worldBorderDescription",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)("input", {
+                    type: "number",
+                    min: xb.N,
+                    max: xb.K,
+                    value: null !== (pb = Db.worldOptions.worldBorder) && void 0 !== pb ? pb : "",
+                    onChange: bb => {
+                      const Lb = parseInt(bb.target.value);
+                      db("worldBorder", isNaN(Lb) ? null : Lb)
+                    }
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "classic:disableMobs",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(Nb.b, {
+                    checked: Db.worldOptions.disableMobs,
+                    setChecked: bb => {
+                      db("disableMobs", bb)
+                    }
+                  })
+                }), (0, Kb.jsx)(Nb.d, {
+                  label: "classic:disableReplays",
+                  circleInfoText: "classic:disableReplaysDescription",
+                  disabled: "Enter" !== Ob,
+                  children: (0, Kb.jsx)(Nb.b, {
+                    checked: !0 === Db.worldOptions.disableReplays,
+                    setChecked: bb => {
+                      db("disableReplays", bb)
+                    }
+                  })
+                })]
+              })]
+            }), qb && (0, Kb.jsx)(Pb.c, {
+              callbacks: LL,
+              disabled: "Enter" !== Ob,
+              advancedMode: cb
+            })]
+          })
+        }), (0, Kb.jsxs)("div", {
+          className: "CreateCustomLobbyFooter",
+          children: [(0, Kb.jsx)(wb.m, {
+            className: "CreateCustomLobbyButton",
+            padDefaultFocus: !0,
+            loading: "Enter" !== Ob,
+            onClick: () => {
+              !async function() {
+                if ("Enter" === Ob) {
+                  Bb("Loading"), tb("");
+                  try {
+                    await Fb.d.createCustomLobby(Db), Bb("Success")
+                  } catch (bb) {
+                    tb(bb.message), console.error(bb.message), Bb("Enter")
+                  }
+                }
+              }()
+            },
+            children: Ib("general:create")
+          }), qb && (0, Kb.jsx)("div", {
+            className: "CreateCustomLobbyAdvancedToggle",
+            "data-pad-ignore": QL || void 0,
+            children: (0, Kb.jsx)(Nb.d, {
+              label: "customLobby:showAdvancedOptions",
+              disabled: QL,
+              onLabelClick: () => {
+                yb(!cb)
+              },
+              children: (0, Kb.jsx)(Nb.b, {
+                checked: cb,
+                setChecked: yb
+              })
+            })
+          }), hb && (0, Kb.jsx)("div", {
+            className: "CreateCustomLobbyError AnimFadeInScaleUp",
+            children: hb
+          })]
+        })]
+      })
     }
   },
-  44362: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => GF,
-      g: () => QF,
-      i: () => SF,
-      k: () => BF,
-      n: () => zF,
-      q: () => YF,
-      s: () => VF
+  39615: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => fb
     });
-    var KF = IF(83),
-      sF = IF(39241),
-      AF = IF(44334),
-      uF = IF(39262),
-      iF = IF(44340);
-    const bF = 6e4,
-      oF = 60 * bF,
-      rF = 24 * oF;
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(73),
+      Sb = Qb(6157),
+      rb = Qb(1569);
 
-    function GF(FF, cF) {
-      const IF = FF - cF;
-      return IF <= 0 ? null : IF >= rF ? {
-        unit: "days",
-        count: Math.floor(IF / rF)
-      } : IF >= oF ? {
-        unit: "hours",
-        count: Math.floor(IF / oF)
-      } : {
-        unit: "minutes",
-        count: Math.max(1, Math.floor(IF / bF))
-      }
-    }
-
-    function kF(FF, cF) {
-      return void 0 === FF.retiresAt || (0, sF.cb)(FF, cF) ? null : Date.parse(FF.retiresAt)
-    }
-
-    function QF(FF, cF) {
-      let IF = null;
-      for (const KF of FF.tiers) {
-        const FF = null === KF.unlockedAt ? kF(KF.definition, cF) : null;
-        null !== FF && (null === IF || FF < IF) && (IF = FF)
-      }
-      return IF
-    }
-
-    function YF(FF) {
-      const cF = Object.values(FF.achievements).map((FF => {
-        let {
-          retiresAt: cF
-        } = FF;
-        return void 0 === cF ? Number.NaN : Date.parse(cF)
-      }));
-      return cF.length > 0 && !Number.isNaN(cF[0]) && cF.every((FF => FF === cF[0])) ? cF[0] : null
-    }
-
-    function zF(FF) {
-      if (void 0 === FF.retiresAt) return null;
-      const cF = void 0 === FF.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(FF.addedAt);
-      return Math.max(cF, Date.parse(FF.retiresAt) - rF)
-    }
-
-    function BF(FF, cF, IF, KF) {
+    function fb(bb) {
       let {
-        definition: AF,
-        unlockedAt: iF
-      } = IF;
-      const bF = null === iF ? kF(AF, KF) : null,
-        oF = null === bF ? null : GF(bF, KF);
-      if (null !== oF) return (0, uF.l)(FF, cF, oF);
-      if (!(0, sF.cb)(AF, KF)) return null;
-      const rF = zF(AF);
-      return null === rF ? FF("achievements:limitedTime") : FF("achievements:limitedTimeOn", {
-        date: (0, uF.d)(cF, rF)
+        locked: Lb,
+        children: Qb
+      } = bb;
+      const Yb = (0, Hb.useRef)(null),
+        fb = (0, Sb.i)(Yb, "y");
+      return (0, rb.jsx)("div", {
+        ref: Yb,
+        className: Vb()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: fb.before,
+          CreateCustomLobbyBodyMoreBelow: fb.after
+        }),
+        "data-pad-ignore": Lb || void 0,
+        children: Qb
+      })
+    }
+  },
+  39605: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Ab,
+      f: () => wb
+    });
+    var Yb = Qb(73),
+      Vb = Qb(1694),
+      Hb = Qb(1477),
+      Sb = Qb(1821),
+      rb = Qb(5576),
+      fb = Qb(6944),
+      mb = Qb(1569);
+
+    function Ab(bb) {
+      let {
+        loading: Lb,
+        schematics: Qb,
+        onSchematicPicked: Yb,
+        selectedSchematicIdList: Vb = [],
+        disableAutoExport: fb
+      } = bb;
+      const {
+        t: Ab
+      } = (0, Hb.F)();
+      return (0, mb.jsxs)("div", {
+        className: "SchematicList",
+        children: [Lb && (0, mb.jsx)(Sb.c, {}), !Lb && 0 === Qb.length && (0, mb.jsx)("div", {
+          className: "NoSchematicsText",
+          children: Ab("worldBuilder:noSavedSchematic")
+        }), !Lb && Qb.map((bb => (0, mb.jsx)(rb.f, {
+          source: {
+            type: "schematic",
+            schematic: bb
+          },
+          gameWidth: "25%",
+          useLongRatio: !0,
+          onClick: () => {
+            Yb(bb)
+          },
+          isSelected: Vb.includes(bb.schematicId),
+          hideCcu: !0,
+          hideFavourites: !0,
+          showPublishedChip: !0,
+          hideUnpublishedChip: !0,
+          disabled: bb.isAutoExported && fb,
+          disabledReason: "worldBuilder:autoExportDisabled"
+        }, bb.schematicId)))]
       })
     }
 
-    function JF(FF, cF, IF) {
-      const KF = Object.keys(cF.achievements).filter((FF => (0, sF.cb)(cF.achievements[FF], IF))).map((IF => (0, iF.g)(FF, cF, IF))).filter((FF => null !== FF.unlockedAt)),
-        uF = Object.keys(cF.counters).map((FF => ({
-          counter: FF,
-          ids: (0, sF.M)(cF, FF)
-        })));
-      return (0, AF.f)(KF, uF)
-    }
-
-    function SF(FF, cF) {
-      const IF = [],
-        KF = [];
-      for (const sF of FF.shown.sets) {
-        const uF = JF(FF, sF, cF);
-        0 !== uF.length && ((0, AF.D)(sF, cF) ? IF.push(...uF) : KF.push({
-          set: sF,
-          badges: uF
-        }))
-      }
-      return IF.length > 0 ? [{
-        set: null,
-        badges: IF
-      }, ...KF] : KF
-    }
-
-    function VF(FF) {
-      const [cF, IF] = (0, KF.useState)(Date.now);
-      let sF = Number.POSITIVE_INFINITY;
-      for (const KF of FF)
-        for (const FF of Object.values(KF.achievements)) {
-          var AF;
-          sF = Math.min(sF, null !== (AF = kF(FF, cF)) && void 0 !== AF ? AF : Number.POSITIVE_INFINITY)
-        }
-      return (0, KF.useEffect)((() => {
-        if (sF === Number.POSITIVE_INFINITY) return;
-        const FF = setTimeout((() => {
-          IF(Date.now())
-        }), Math.min(bF, sF - cF));
-        return () => {
-          clearTimeout(FF)
-        }
-      }), [cF, sF]), cF
-    }
-  },
-  44340: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => QF,
-      e: () => RF,
-      f: () => BF,
-      g: () => kF,
-      j: () => zF,
-      n: () => JF,
-      p: () => YF,
-      q: () => tF,
-      r: () => SF,
-      u: () => fF
-    });
-    var KF = IF(147),
-      sF = IF(39241),
-      AF = IF(39251),
-      uF = IF(39247),
-      iF = IF(44314),
-      bF = IF(39293);
-    const oF = new Map;
-
-    function rF(FF) {
-      let cF = oF.get(FF);
-      if (!cF) {
-        cF = new Map;
-        for (const IF of (0, sF.V)(FF)) IF.ids.forEach(((FF, KF) => {
-          cF.set(FF, {
-            index: KF + 1,
-            count: IF.ids.length
-          })
-        }));
-        oF.set(FF, cF)
-      }
-      return cF
-    }
-
-    function GF(FF, cF) {
-      var IF;
-      const KF = null === (IF = cF.progress) || void 0 === IF ? void 0 : IF.counter;
-      return FF.scope === sF.ab && void 0 !== KF && sF.C.includes(KF)
-    }
-
-    function kF(FF, cF, IF) {
-      var iF, bF, oF, kF;
-      const QF = cF.achievements[IF],
-        YF = (0, AF.d)(cF.scope, IF),
-        zF = Object.hasOwn(FF.unlocks, YF) ? FF.unlocks[YF] : null,
-        BF = null !== zF && !Object.hasOwn(FF.claims, YF),
-        JF = null !== (iF = null === (bF = QF.progress) || void 0 === bF ? void 0 : bF.target) && void 0 !== iF ? iF : 0,
-        SF = QF.progress && (0, AF.d)(cF.scope, QF.progress.counter),
-        VF = SF && Object.hasOwn(FF.counters, SF) ? FF.counters[SF] : 0,
-        tF = void 0 !== FF.otherPlayer,
-        RF = !tF && null === zF && void 0 !== QF.progress && JF > 1;
-      return {
-        key: YF,
-        scope: cF.scope,
-        id: IF,
-        definition: QF,
-        difficulty: (0, sF.K)(QF),
-        xp: (0, sF.Z)(QF),
-        unlockedAt: zF,
-        undated: tF && null !== zF,
-        toClaim: BF,
-        claimableHere: BF && uF.e.isClaimableIn(YF, FF.rewardScopes),
-        reward: uF.e.getReward(YF),
-        progress: RF ? {
-          value: Math.min(VF, JF),
-          target: JF
-        } : null,
-        tier: null !== (oF = rF(cF).get(IF)) && void 0 !== oF ? oF : null,
-        hidden: null === zF && !0 === QF.secret,
-        meta: GF(cF, QF),
-        progressLimit: (0, sF.N)(cF, QF),
-        companion: null === zF ? null : null !== (kF = (0, KF.d)(FF.companions, YF)) && void 0 !== kF ? kF : null
-      }
-    }
-
-    function QF(FF, cF, IF) {
-      var sF, AF;
-      const oF = (0, KF.i)();
-      for (const KF of cF.achUnlocked) oF[KF] = 0;
-      return {
-        hasRecord: !0,
-        releasedScopes: IF,
-        shown: (0, iF.d)(uF.e, IF).shown,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: oF,
-        claims: oF,
-        counters: (0, KF.i)(),
-        xp: null !== (sF = FF.achXp) && void 0 !== sF ? sF : 0,
-        level: (0, bF.l)(null !== (AF = FF.achXp) && void 0 !== AF ? AF : 0),
-        unclaimed: [],
-        claimable: [],
-        showcase: FF.achShowcase,
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, KF.i)(),
-        otherPlayer: {
-          secrets: cF.achSecrets
-        }
-      }
-    }
-
-    function YF(FF, cF) {
-      var IF, sF, AF;
-      return null !== (IF = (0, KF.d)(null !== (sF = null === (AF = FF.otherPlayer) || void 0 === AF ? void 0 : AF.secrets) && void 0 !== sF ? sF : {}, cF)) && void 0 !== IF ? IF : 0
-    }
-
-    function zF(FF) {
-      const cF = new Map;
-      for (const {
-          definition: KF
-        }
-        of FF) {
-        var IF;
-        if (KF.hint) cF.set(KF.hint, (null !== (IF = cF.get(KF.hint)) && void 0 !== IF ? IF : 0) + 1)
-      }
-      return [...cF]
-    }
-
-    function BF(FF, cF) {
-      const IF = (0, AF.l)(cF),
-        KF = IF && FF.shown.getAchievementSet(IF.scope);
-      return KF && Object.hasOwn(KF.achievements, IF.name) ? kF(FF, KF, IF.name) : null
-    }
-
-    function JF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(cF.achievements).map((IF => kF(FF, cF, IF))).filter((FF => !(0, sF.cb)(FF.definition, IF) || null !== FF.unlockedAt))
-    }
-
-    function SF(FF, cF) {
-      let IF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        KF = 0,
-        uF = 0,
-        iF = 0;
-      const bF = (0, sF._)(cF, IF);
-      for (const oF of bF) {
-        const IF = (0, sF.Z)(cF.achievements[oF]);
-        iF += IF;
-        const bF = (0, AF.d)(cF.scope, oF);
-        Object.hasOwn(FF.unlocks, bF) && (KF++, uF += Object.hasOwn(FF.claims, bF) ? IF : 0)
-      }
-      return KF = Math.min(bF.length, KF + YF(FF, cF.scope)), {
-        scope: cF.scope,
-        unlocked: KF,
-        total: bF.length,
-        toClaim: FF.unclaimed.filter((FF => {
-          const IF = (0, AF.l)(FF);
-          return (null === IF || void 0 === IF ? void 0 : IF.scope) === cF.scope && bF.includes(IF.name)
-        })).length,
-        earnedXp: uF,
-        totalXp: iF,
-        fraction: 0 === bF.length ? 0 : KF / bF.length,
-        mastered: bF.length > 0 && KF === bF.length
-      }
-    }
-
-    function VF(FF) {
-      return null === FF.progress ? 0 : FF.progress.value / FF.progress.target
-    }
-
-    function tF(FF) {
-      return null === FF.unlockedAt && !FF.hidden && !(0, sF.cb)(FF.definition) && null !== FF.progress && FF.progress.value > 0
-    }
-
-    function RF(FF, cF) {
-      return VF(cF) - VF(FF) || FF.xp - cF.xp
-    }
-    const pF = [
-      [10, "X"],
-      [9, "IX"],
-      [5, "V"],
-      [4, "IV"],
-      [1, "I"]
-    ];
-
-    function fF(FF) {
-      let cF = FF,
-        IF = "";
-      for (const [KF, sF] of pF)
-        for (; cF >= KF;) IF += sF, cF -= KF;
-      return IF
-    }
-  },
-  39278: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => JF,
-      g: () => QF,
-      k: () => SF
-    });
-    var KF = IF(83),
-      sF = IF(1914),
-      AF = IF.n(sF),
-      uF = IF(727),
-      iF = IF(2065),
-      bF = IF(1756),
-      oF = IF(1923),
-      rF = IF(1316);
-    const GF = new(AF())({
-        ttl: 6e4,
-        max: 100
-      }),
-      kF = new Set;
-
-    function QF() {
-      GF.clear();
-      for (const FF of kF) FF()
-    }
-
-    function YF(FF) {
-      var cF, IF, KF;
-      return `${null!==(cF=FF.playerUrlId)&&void 0!==cF?cF:""}|${null!==(IF=FF.playerLowerCaseName)&&void 0!==IF?IF:""}|${null!==(KF=FF.achScope)&&void 0!==KF?KF:""}|${!0===FF.achAll}`
-    }
-    const zF = new Set([420, 435]);
-
-    function BF(FF, cF) {
-      const IF = YF(cF),
-        KF = GF.get(IF);
-      if ((null === KF || void 0 === KF ? void 0 : KF.userContext) === FF) return KF.response;
-      const sF = bF.d.makeSocialApiRequest("/social/get-player-achievements", FF, cF).then((FF => function(FF) {
-        var cF, IF;
-        return null === FF.achView ? FF : {
-          ...FF,
-          achReleasedScopes: null !== (cF = FF.achReleasedScopes) && void 0 !== cF ? cF : [],
-          achOwnAll: null !== (IF = FF.achOwnAll) && void 0 !== IF ? IF : null
-        }
-      }(FF)));
-      return GF.set(IF, {
-        userContext: FF,
-        response: sF
-      }), sF.catch((FF => {
-        var cF;
-        ! function(FF) {
-          FF instanceof uF.d && zF.has(FF.httpCode) || (0, iF.reportClientError)("uncaught", FF, `achievements_${(0,oF.h)(FF)}`)
-        }(FF), (null === (cF = GF.get(IF)) || void 0 === cF ? void 0 : cF.response) === sF && GF.delete(IF)
-      })), sF
-    }
-
-    function JF(FF) {
-      return FF.urlId ? {
-        playerUrlId: FF.urlId
-      } : {
-        playerLowerCaseName: FF.name.toLowerCase()
-      }
-    }
-
-    function SF(FF) {
+    function Fb(bb) {
+      let {
+        ownedSchematics: Lb,
+        currentWorldSchematicId: Qb,
+        onClose: Vb
+      } = bb;
       const {
-        userContext: cF,
-        isUserContextUpdating: IF
-      } = (0, rF.e)(), sF = null === FF || void 0 === FF ? void 0 : FF.playerUrlId, AF = null === FF || void 0 === FF ? void 0 : FF.playerLowerCaseName, uF = null === FF || void 0 === FF ? void 0 : FF.achScope, iF = null === FF || void 0 === FF ? void 0 : FF.achAll, bF = FF && YF(FF), [oF, GF] = (0, KF.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
-        }
-      }), [QF, zF] = (0, KF.useState)(0);
-      return (0, KF.useEffect)((() => {
-        const FF = () => {
-          zF((FF => FF + 1))
-        };
-        return kF.add(FF), () => {
-          kF.delete(FF)
-        }
-      }), []), (0, KF.useEffect)((() => {
-        if (null === bF || IF) return;
-        let FF = !0;
-        return GF((FF => FF.key === bF && FF.userContext === cF && "loaded" === FF.state.status ? FF : {
-          key: bF,
-          userContext: cF,
-          state: {
-            status: "loading"
+        t: Sb
+      } = (0, Hb.F)(), [rb, Fb] = (0, Yb.useState)(null);
+      return (0, mb.jsxs)("div", {
+        className: "SchematicListWindow",
+        children: [null === rb && (0, mb.jsxs)(mb.Fragment, {
+          children: [(0, mb.jsx)("h1", {
+            className: "SchematicPopupTitle",
+            children: Sb("worldBuilder:schematicList")
+          }), (0, mb.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: Sb("worldBuilder:clickSchematicForOptions")
+          }), (0, mb.jsx)("div", {
+            className: "SchematicPopupSchematicListContainer",
+            children: (0, mb.jsx)(Ab, {
+              loading: !1,
+              schematics: Lb,
+              onSchematicPicked: bb => {
+                Fb(bb)
+              },
+              disableAutoExport: !1
+            })
+          })]
+        }), null !== rb && (0, mb.jsx)(fb.g, {
+          schematic: rb,
+          inSourceWorld: rb.schematicId === Qb,
+          onSchematicUpdate: bb => {
+            Fb(bb)
+          },
+          onClose: () => {
+            Fb(null), Vb()
           }
-        })), BF(cF, {
-          playerUrlId: sF,
-          playerLowerCaseName: AF,
-          achScope: uF,
-          achAll: iF
-        }).then((IF => {
-          FF && GF({
-            key: bF,
-            userContext: cF,
-            state: {
-              status: "loaded",
-              response: IF
-            }
-          })
-        })).catch((IF => {
-          console.error("Failed to load player achievements", IF), FF && GF({
-            key: bF,
-            userContext: cF,
-            state: {
-              status: "failed"
-            }
-          })
-        })), () => {
-          FF = !1
-        }
-      }), [bF, IF, cF, QF]), oF.key === bF ? oF.state : {
-        status: "loading"
-      }
+        })]
+      })
+    }
+
+    function wb(bb) {
+      let {
+        ownedSchematics: Lb,
+        currentWorldSchematicId: Qb,
+        onClose: Yb
+      } = bb;
+      Vb.NotificationProvider.showCustomPopup({
+        body: bb => (0, mb.jsx)(Fb, {
+          ownedSchematics: Lb,
+          currentWorldSchematicId: Qb,
+          onClose: bb
+        }),
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: Yb,
+        unlockPointerKey: "schematicListPopup"
+      })
     }
   },
-  39840: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => sF,
-      c: () => KF,
-      f: () => iF
+  39607: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => mb,
+      f: () => Ab
     });
-    const KF = "Plugin|Achievements",
-      sF = 8,
-      AF = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    Qb(73);
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(6206),
+      Sb = Qb(430),
+      rb = Qb(1477),
+      fb = Qb(1569);
 
-    function uF(FF) {
-      return "object" === typeof FF && null !== FF && !Array.isArray(FF)
+    function mb(bb) {
+      let {
+        value: Lb,
+        onChange: Qb,
+        showAll: Yb,
+        disabled: mb = !1
+      } = bb;
+      const {
+        t: Ab
+      } = (0, rb.F)();
+      return (0, fb.jsxs)("div", {
+        className: Vb()("BloxdForm GamemodeForm", {
+          BasicOptions: !Yb
+        }),
+        children: [(0, fb.jsx)("div", {
+          className: "SectionTitle",
+          children: Ab("classic:defaultGamemode")
+        }), (0, fb.jsx)("div", {
+          className: "SectionBody",
+          children: Hb.z.map((bb => Yb || (0, Hb.u)(bb) ? (0, fb.jsx)("button", {
+            type: "button",
+            className: Vb()("WorldGamemode", {
+              Selected: Lb === bb
+            }),
+            disabled: mb,
+            onClick: () => {
+              Qb(bb)
+            },
+            style: {
+              "--background-image": `url(${Sb.w[bb]})`
+            },
+            children: Sb.t[bb]
+          }, bb) : null))
+        })]
+      })
     }
 
-    function iF(FF) {
-      return uF(FF) && AF.includes(FF.achKind) ? FF : (console.warn("Ignored a malformed achievements message"), null)
+    function Ab(bb) {
+      let {
+        mapTypes: Lb,
+        value: Qb,
+        onChange: Yb,
+        showAll: mb,
+        disabled: Ab = !1,
+        children: Fb
+      } = bb;
+      const {
+        t: wb
+      } = (0, rb.F)();
+      return (0, fb.jsxs)("div", {
+        className: Vb()("BloxdForm MapTypeForm", {
+          BasicOptions: !mb
+        }),
+        children: [(0, fb.jsx)("div", {
+          className: "SectionTitle",
+          children: wb("customLobby:mapType")
+        }), (0, fb.jsx)("div", {
+          className: "SectionBody",
+          children: Lb.map((bb => mb || (0, Hb.w)(bb) ? (0, fb.jsx)("button", {
+            type: "button",
+            className: Vb()("MapType", {
+              Selected: Qb === bb
+            }),
+            disabled: Ab,
+            onClick: () => {
+              Yb(bb)
+            },
+            style: {
+              "--background-image": `url(${Sb.m[bb]})`
+            },
+            children: Sb.k[bb]
+          }, bb) : null))
+        }), Fb]
+      })
     }
-  }
+  },
+  39596: () => {}
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

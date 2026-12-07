@@ -1,384 +1,376 @@
-export const id = 85;
-export const ids = [85];
+export const id = 86;
+export const ids = [86];
 export const modules = {
-  67071: (FF, cF, IF) => {
-    FF.exports = IF.p + "static/media/bloxd_wasm_replay_bg.3724261c46bbb77a5a90.wasm"
+  68068: (bb, Lb, Qb) => {
+    bb.exports = Qb.p + "static/media/bloxd_wasm_replay_bg.c2c3f27cda9206170dd3.wasm"
   },
-  8427: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF
+  8640: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb
     });
-    var KF = IF(2729);
-    const sF = {
-      bloxd_wasm: () => "65b6462f4f21bc3a04e33243a2f3d17a20e97a7f5ef35962437ebdb345aea137",
-      bloxd_wasm_client: () => "103f9f9909fcb7e3f109b25deeb0c3e04c92dc779b61b2132aac1fd1d275e828",
-      bloxd_wasm_workers: () => "a05f7c5da708570c01406b15071b0e3a7a8b4510302e59d053bbd326079edc0a",
-      bloxd_wasm_models: () => "ada32179b2873b037d6e7d34bc6d4cdd4dce73b7f837d408d1a1a7532bd07bca",
-      bloxd_wasm_webgpu: () => "d90356f95d63016bcb6036ce46d4d3e20589e5593bcb507771f460c2fae4b49d",
-      bloxd_wasm_webgl: () => "7d0a81ac3c6904bb8ebf520e9441b7932d104fd2614d3c5a5bbda7fdb70b77cb",
-      bloxd_wasm_webgl1: () => "9aafc3b5e8ee90edd5a128c00739da723a4fab0bc16977b435ae4a27b1772124",
-      bloxd_wasm_replay: () => "1cd2024318a57856bd96cf0d151086bfd7fb1662f0d28d023b3bd0e724d49461",
-      bloxd_wasm_recorder: () => "3df11430bc8105dc00c7ae5d770724e31e2a010419ea0b66dd9e411987f69b5e",
-      bloxd_wasm_anim: () => "a39e1d11f8b8c295335ebdc705ae4adab0ec7edb8d3e01321a439075a8307c71",
-      bloxd_wasm_textures: () => "69c8552f80d0db4527ceeaee223d61c715c05bea1799cd54a2ab0e52799838c1",
-      bloxd_wasm_shader_pack: () => "46f5d05b409af74fb15dd35a52a471d937fca7e042e7abaa505e97fdb9b708af"
-    };
-    var AF = IF(6362);
+    var Yb = Qb(2979),
+      Vb = Qb(6668),
+      Hb = Qb(6655);
 
-    function uF(FF) {
-      const cF = Object.prototype.hasOwnProperty.call(sF, FF) ? sF[FF]() : void 0;
-      if (void 0 !== cF) return {
-        sha256: cF,
-        onMismatch: AF.x
+    function Sb(bb, Lb) {
+      const Qb = Object.prototype.hasOwnProperty.call(Vb.c, bb) ? Vb.c[bb]() : void 0;
+      if (void 0 !== Qb) return {
+        sha256: Qb,
+        onMismatch: () => {
+          (0, Hb.z)(bb, Lb)
+        },
+        onReloaded: () => {
+          (0, Hb.z)(bb, "reload")
+        }
       };
-      throw new KF.j(`${FF} has no release digest, so this build refuses it`)
+      throw new Yb.i(`${bb} has no release digest, so this build refuses it`)
     }
   },
-  67062: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      BloxdReplayWasmError: () => TF,
-      loadReplayModule: () => UF,
-      markReplayTrapped: () => nF,
-      replayMemoryBytes: () => mF,
-      unloadReplayModule: () => hF
+  68059: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      BloxdReplayWasmError: () => Ib,
+      loadReplayModule: () => qb,
+      markReplayTrapped: () => yb,
+      replayMemoryBytes: () => cb,
+      unloadReplayModule: () => ub
     });
-    var KF = {};
-    IF.r(KF), IF.d(KF, {
-      mbF: () => sF,
-      WoF: () => aF,
-      BG: () => AF,
-      default: () => xF,
-      initSync: () => CF,
-      wG: () => uF,
-      qiF: () => iF,
-      nbF: () => bF
+    var Yb = {};
+    Qb.r(Yb), Qb.d(Yb, {
+      VAb: () => Vb,
+      XFb: () => Mb,
+      US: () => Hb,
+      default: () => pb,
+      initSync: () => Kb,
+      Or: () => Sb,
+      Dfb: () => rb,
+      HAb: () => fb
     });
-    class sF {
+    class Vb {
       __destroy_into_raw() {
-        const FF = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, rF.unregister(this), FF
+        const bb = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Ab.unregister(this), bb
       }
       free() {
-        const FF = this.__destroy_into_raw();
-        eF.s9Ec(FF, 0)
+        const bb = this.__destroy_into_raw();
+        gb.W4E1(bb, 0)
       }
-      jbF(FF, cF, IF, KF, sF, AF) {
-        eF.DoJc(this.__wbg_ptr, FF, cF, IF, KF, sF, AF)
+      rAb(bb, Lb, Qb, Yb, Vb, Hb) {
+        gb.nbJc(this.__wbg_ptr, bb, Lb, Qb, Yb, Vb, Hb)
       }
       close() {
-        eF.CJtd(this.__wbg_ptr)
+        gb.GHA9(this.__wbg_ptr)
       }
-      crop(FF, cF) {
-        eF.snoy(this.__wbg_ptr, FF, cF)
+      crop(bb, Lb) {
+        gb.OPxc(this.__wbg_ptr, bb, Lb)
       }
-      EbF(FF, cF) {
-        eF.Y9zW(this.__wbg_ptr, FF, cF)
+      AAb(bb, Lb) {
+        gb.ttSS(this.__wbg_ptr, bb, Lb)
       }
-      WbF() {
-        return eF.dgDZ(this.__wbg_ptr) >>> 0
+      XAb() {
+        return gb.Vt5p(this.__wbg_ptr) >>> 0
       }
-      gbF() {
-        return eF.PAbi(this.__wbg_ptr) >>> 0
+      FAb() {
+        return gb.wO87(this.__wbg_ptr) >>> 0
       }
-      vbF() {
-        return eF.jxvX(this.__wbg_ptr) >>> 0
+      GAb() {
+        return gb.hHUe(this.__wbg_ptr) >>> 0
       }
-      FoF() {
-        return eF.AS94(this.__wbg_ptr) >>> 0
+      TAb() {
+        return gb.Rioq(this.__wbg_ptr) >>> 0
       }
-      wbF(FF, cF) {
-        eF.BNfs(this.__wbg_ptr, FF, cF)
+      mAb(bb, Lb) {
+        gb.gDMS(this.__wbg_ptr, bb, Lb)
       }
       constructor() {
-        const FF = eF.O8Z6();
-        return this.__wbg_ptr = FF, rF.register(this, this.__wbg_ptr, this), this
+        const bb = gb.vg3e();
+        return this.__wbg_ptr = bb, Ab.register(this, this.__wbg_ptr, this), this
       }
       open() {
-        eF.InCv(this.__wbg_ptr)
+        gb.yAin(this.__wbg_ptr)
       }
-      lbF() {
-        return eF.K0T0(this.__wbg_ptr) >>> 0
+      bAb() {
+        return gb.dzmB(this.__wbg_ptr) >>> 0
       }
       pause() {
-        eF.uV9W(this.__wbg_ptr)
+        gb.GQyq(this.__wbg_ptr)
       }
       play() {
-        eF.Oqo7(this.__wbg_ptr)
+        gb.xmDS(this.__wbg_ptr)
       }
       save() {
-        return eF.BfVu(this.__wbg_ptr) >>> 0
+        return gb.uIjA(this.__wbg_ptr) >>> 0
       }
-      coF() {
-        eF.Prhk(this.__wbg_ptr)
+      kAb() {
+        gb.vUrq(this.__wbg_ptr)
       }
-      seek(FF, cF) {
-        eF.RYKX(this.__wbg_ptr, FF, cF)
+      seek(bb, Lb) {
+        gb.grBZ(this.__wbg_ptr, bb, Lb)
       }
-      KoF(FF) {
-        eF.Fh4U(this.__wbg_ptr, FF)
+      aAb(bb) {
+        gb.Iqng(this.__wbg_ptr, bb)
       }
-      NbF(FF, cF) {
-        const IF = function(FF, cF) {
-            const IF = cF(8 * FF.length, 8) >>> 0;
+      fAb(bb, Lb) {
+        const Qb = function(bb, Lb) {
+            const Qb = Lb(8 * bb.length, 8) >>> 0;
             return function() {
-              null !== kF && 0 !== kF.byteLength || (kF = new Float64Array(eF.memory.buffer));
-              return kF
-            }().set(FF, IF / 8), DF = FF.length, IF
-          }(cF, eF.ryca),
-          KF = DF;
-        eF.aUI8(this.__wbg_ptr, FF, IF, KF)
+              null !== wb && 0 !== wb.byteLength || (wb = new Float64Array(gb.memory.buffer));
+              return wb
+            }().set(bb, Qb / 8), Jb = bb.length, Qb
+          }(Lb, gb.HVsa),
+          Yb = Jb;
+        gb.WY8U(this.__wbg_ptr, bb, Qb, Yb)
       }
-      ZbF(FF, cF) {
-        eF.TLkZ(this.__wbg_ptr, FF, cF)
+      SAb(bb, Lb) {
+        gb.zFDF(this.__wbg_ptr, bb, Lb)
       }
-      IoF(FF) {
-        eF.irUD(this.__wbg_ptr, FF)
+      iAb(bb) {
+        gb.UAC0(this.__wbg_ptr, bb)
       }
-      stage(FF) {
-        return eF.surb(this.__wbg_ptr, FF) >>> 0
+      stage(bb) {
+        return gb.nkrw(this.__wbg_ptr, bb) >>> 0
       }
-      step(FF, cF) {
-        return eF.hXBF(this.__wbg_ptr, FF, cF) >>> 0
+      step(bb, Lb) {
+        return gb.qneB(this.__wbg_ptr, bb, Lb) >>> 0
       }
     }
 
-    function AF(FF, cF) {
-      const IF = function(FF, cF, IF) {
-          if (void 0 === IF) {
-            const IF = pF.encode(FF),
-              KF = cF(IF.length, 1) >>> 0;
-            return zF().subarray(KF, KF + IF.length).set(IF), DF = IF.length, KF
+    function Hb(bb, Lb) {
+      const Qb = function(bb, Lb, Qb) {
+          if (void 0 === Qb) {
+            const Qb = xb.encode(bb),
+              Yb = Lb(Qb.length, 1) >>> 0;
+            return Tb().subarray(Yb, Yb + Qb.length).set(Qb), Jb = Qb.length, Yb
           }
-          let KF = FF.length,
-            sF = cF(KF, 1) >>> 0;
-          const AF = zF();
-          let uF = 0;
-          for (; uF < KF; uF++) {
-            const cF = FF.charCodeAt(uF);
-            if (cF > 127) break;
-            AF[sF + uF] = cF
+          let Yb = bb.length,
+            Vb = Lb(Yb, 1) >>> 0;
+          const Hb = Tb();
+          let Sb = 0;
+          for (; Sb < Yb; Sb++) {
+            const Lb = bb.charCodeAt(Sb);
+            if (Lb > 127) break;
+            Hb[Vb + Sb] = Lb
           }
-          if (uF !== KF) {
-            0 !== uF && (FF = FF.slice(uF)), sF = IF(sF, KF, KF = uF + 3 * FF.length, 1) >>> 0;
-            const cF = zF().subarray(sF + uF, sF + KF);
-            uF += pF.encodeInto(FF, cF).written, sF = IF(sF, KF, uF, 1) >>> 0
+          if (Sb !== Yb) {
+            0 !== Sb && (bb = bb.slice(Sb)), Vb = Qb(Vb, Yb, Yb = Sb + 3 * bb.length, 1) >>> 0;
+            const Lb = Tb().subarray(Vb + Sb, Vb + Yb);
+            Sb += xb.encodeInto(bb, Lb).written, Vb = Qb(Vb, Yb, Sb, 1) >>> 0
           }
-          return DF = uF, sF
-        }(FF, eF.ryca, eF.vizW),
-        KF = DF,
-        sF = eF.c1Lp(IF, KF, cF);
-      if (sF[1]) throw SF(sF[0])
+          return Jb = Sb, Vb
+        }(bb, gb.HVsa, gb.swdj),
+        Yb = Jb,
+        Vb = gb.q486(Qb, Yb, Lb);
+      if (Vb[1]) throw ab(Vb[0])
     }
 
-    function uF() {
-      eF.YZcf()
+    function Sb() {
+      gb.cA0s()
     }
 
-    function iF() {
-      return eF.cozs() >>> 0
+    function rb() {
+      return gb.Dt8p() >>> 0
     }
 
-    function bF() {
-      return SF(eF.SFNE())
+    function fb() {
+      return ab(gb.ozJ9())
     }
 
-    function oF() {
+    function mb() {
       return {
         __proto__: null,
-        scx7: {
+        q5KO: {
           __proto__: null,
-          jmPf: function(FF, cF) {
-            return GF(Error(QF(FF, cF)))
+          nXBw: function(bb, Lb) {
+            return Fb(Error(Xb(bb, Lb)))
           },
-          Hk90: function() {
-            return GF(eF.memory)
+          Hpc9: function() {
+            return Fb(gb.memory)
           },
-          XDyo: function(FF, cF) {
-            throw new Error(QF(FF, cF))
+          EvMZ: function(bb, Lb) {
+            throw new Error(Xb(bb, Lb))
           },
-          XrWq: function(FF, cF) {
-            console.error(QF(FF, cF))
+          SUXZ: function(bb, Lb) {
+            console.error(Xb(bb, Lb))
           },
-          Razw: function() {
+          g74l: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (sF.prototype[Symbol.dispose] = sF.prototype.free);
-    const rF = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (Vb.prototype[Symbol.dispose] = Vb.prototype.free);
+    const Ab = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((FF => eF?.__wbg_replaymodule_free(FF, 1)));
+    } : new FinalizationRegistry((bb => gb?.__wbg_replaymodule_free(bb, 1)));
 
-    function GF(FF) {
-      JF === BF.length && BF.push(BF.length + 1);
-      const cF = JF;
-      return JF = BF[cF], BF[cF] = FF, cF
+    function Fb(bb) {
+      ib === kb.length && kb.push(kb.length + 1);
+      const Lb = ib;
+      return ib = kb[Lb], kb[Lb] = bb, Lb
     }
-    let kF = null;
+    let wb = null;
 
-    function QF(FF, cF) {
-      return function(FF, cF) {
-        RF += cF, RF >= tF && (VF = new TextDecoder("utf-8", {
+    function Xb(bb, Lb) {
+      return function(bb, Lb) {
+        sb += Lb, sb >= Nb && (lb = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), VF.decode(), RF = cF);
-        return VF.decode(zF().subarray(FF, FF + cF))
-      }(FF >>> 0, cF)
+        }), lb.decode(), sb = Lb);
+        return lb.decode(Tb().subarray(bb, bb + Lb))
+      }(bb >>> 0, Lb)
     }
-    let YF = null;
+    let Gb = null;
 
-    function zF() {
-      return null !== YF && 0 !== YF.byteLength || (YF = new Uint8Array(eF.memory.buffer)), YF
+    function Tb() {
+      return null !== Gb && 0 !== Gb.byteLength || (Gb = new Uint8Array(gb.memory.buffer)), Gb
     }
-    let BF = new Array(1024).fill(void 0);
-    BF.push(void 0, null, !0, !1);
-    let JF = BF.length;
+    let kb = new Array(1024).fill(void 0);
+    kb.push(void 0, null, !0, !1);
+    let ib = kb.length;
 
-    function SF(FF) {
-      const cF = function(FF) {
-        return BF[FF]
-      }(FF);
-      return function(FF) {
-        FF < 1028 || (BF[FF] = JF, JF = FF)
-      }(FF), cF
+    function ab(bb) {
+      const Lb = function(bb) {
+        return kb[bb]
+      }(bb);
+      return function(bb) {
+        bb < 1028 || (kb[bb] = ib, ib = bb)
+      }(bb), Lb
     }
-    let VF = new TextDecoder("utf-8", {
+    let lb = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    VF.decode();
-    const tF = 2146435072;
-    let RF = 0;
-    const pF = new TextEncoder;
-    "encodeInto" in pF || (pF.encodeInto = function(FF, cF) {
-      const IF = pF.encode(FF);
-      return cF.set(IF), {
-        read: FF.length,
-        written: IF.length
+    lb.decode();
+    const Nb = 2146435072;
+    let sb = 0;
+    const xb = new TextEncoder;
+    "encodeInto" in xb || (xb.encodeInto = function(bb, Lb) {
+      const Qb = xb.encode(bb);
+      return Lb.set(Qb), {
+        read: bb.length,
+        written: Qb.length
       }
     });
-    let fF, MF, eF, DF = 0;
+    let zb, Pb, gb, Jb = 0;
 
-    function LF(FF, cF) {
-      return MF = FF, eF = FF.exports, fF = cF, kF = null, YF = null, eF.nA4f(), eF
+    function eb(bb, Lb) {
+      return Pb = bb, gb = bb.exports, zb = Lb, wb = null, Gb = null, gb.dM02(), gb
     }
 
-    function CF(FF) {
-      if (void 0 !== eF) return eF;
-      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
-        module: FF
-      } = FF) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const cF = oF();
-      FF instanceof WebAssembly.Module || (FF = new WebAssembly.Module(FF));
-      return LF(new WebAssembly.Instance(FF, cF), FF)
+    function Kb(bb) {
+      if (void 0 !== gb) return gb;
+      void 0 !== bb && (Object.getPrototypeOf(bb) === Object.prototype ? ({
+        module: bb
+      } = bb) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const Lb = mb();
+      bb instanceof WebAssembly.Module || (bb = new WebAssembly.Module(bb));
+      return eb(new WebAssembly.Instance(bb, Lb), bb)
     }
-    async function xF(FF) {
-      if (void 0 !== eF) return eF;
-      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
-        module_or_path: FF
-      } = FF) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const cF = oF();
-      ("string" === typeof FF || "function" === typeof Request && FF instanceof Request || "function" === typeof URL && FF instanceof URL) && (FF = fetch(FF));
+    async function pb(bb) {
+      if (void 0 !== gb) return gb;
+      void 0 !== bb && (Object.getPrototypeOf(bb) === Object.prototype ? ({
+        module_or_path: bb
+      } = bb) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const Lb = mb();
+      ("string" === typeof bb || "function" === typeof Request && bb instanceof Request || "function" === typeof URL && bb instanceof URL) && (bb = fetch(bb));
       const {
-        instance: IF,
-        module: KF
-      } = await async function(FF, cF) {
-        if ("function" === typeof Response && FF instanceof Response) {
-          if (!FF.ok) throw new Error(`failed to fetch Wasm: ${FF.status} ${FF.statusText} fetching '${FF.url}'`);
+        instance: Qb,
+        module: Yb
+      } = await async function(bb, Lb) {
+        if ("function" === typeof Response && bb instanceof Response) {
+          if (!bb.ok) throw new Error(`failed to fetch Wasm: ${bb.status} ${bb.statusText} fetching '${bb.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(FF, cF)
-          } catch (IF) {
-            if (! function(FF) {
-                switch (FF) {
+            return await WebAssembly.instantiateStreaming(bb, Lb)
+          } catch (Qb) {
+            if (! function(bb) {
+                switch (bb) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(FF.type) || "application/wasm" === FF.headers.get("Content-Type")) throw IF;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", IF)
+              }(bb.type) || "application/wasm" === bb.headers.get("Content-Type")) throw Qb;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Qb)
           }
-          const KF = await FF.arrayBuffer();
-          return await WebAssembly.instantiate(KF, cF)
+          const Yb = await bb.arrayBuffer();
+          return await WebAssembly.instantiate(Yb, Lb)
         } {
-          const IF = await WebAssembly.instantiate(FF, cF);
-          return IF instanceof WebAssembly.Instance ? {
-            instance: IF,
-            module: FF
-          } : IF
+          const Qb = await WebAssembly.instantiate(bb, Lb);
+          return Qb instanceof WebAssembly.Instance ? {
+            instance: Qb,
+            module: bb
+          } : Qb
         }
-      }(await FF, cF);
-      return LF(IF, KF)
+      }(await bb, Lb);
+      return eb(Qb, Yb)
     }
 
-    function aF() {
-      eF = void 0, MF = void 0, kF = null, YF = null, BF = new Array(1024).fill(void 0), BF.push(void 0, null, !0, !1), JF = BF.length
+    function Mb() {
+      gb = void 0, Pb = void 0, wb = null, Gb = null, kb = new Array(1024).fill(void 0), kb.push(void 0, null, !0, !1), ib = kb.length
     }
-    var qF = IF(2729),
-      PF = IF(8427);
-    class TF extends Error {
+    var ob = Qb(2979),
+      jb = Qb(8640);
+    class Ib extends Error {
       stage;
-      constructor(FF, cF) {
-        super((0, qF.B)(FF, cF), {
-          cause: cF
-        }), this.name = "BloxdReplayWasmError", this.stage = FF
+      constructor(bb, Lb) {
+        super((0, ob.C)(bb, Lb), {
+          cause: Lb
+        }), this.name = "BloxdReplayWasmError", this.stage = bb
       }
     }
-    let dF = null,
-      XF = null,
-      yF = Promise.resolve(),
-      lF = 0,
-      HF = null,
-      OF = null;
+    let Eb = null,
+      Ob = null,
+      Bb = Promise.resolve(),
+      hb = 0,
+      tb = null,
+      Cb = null;
 
-    function UF() {
-      if (OF) return Promise.reject(OF);
-      if (XF) return XF;
-      const FF = lF,
-        cF = yF,
-        sF = (async () => {
-          let sF;
-          await cF, dF ??= (0, qF.E)(new IF.U(IF(67071)), (0, PF.d)("bloxd_wasm_replay"));
+    function qb() {
+      if (Cb) return Promise.reject(Cb);
+      if (Ob) return Ob;
+      const bb = hb,
+        Lb = Bb,
+        Vb = (async () => {
+          let Vb;
+          await Lb, Eb ??= (0, ob.F)(new Qb.U(Qb(68068)), (0, jb.c)("bloxd_wasm_replay", "optional"));
           try {
-            sF = await dF
-          } catch (AF) {
-            throw dF = null, new TF((0, qF.H)(AF), AF)
+            Vb = await Eb
+          } catch (Hb) {
+            throw Eb = null, new Ib((0, ob.J)(Hb), Hb)
           }
-          if (FF !== lF) throw new TF("instantiate", new Error("unloaded while loading"));
+          if (bb !== hb) throw new Ib("instantiate", new Error("unloaded while loading"));
           try {
-            await xF({
-              module_or_path: sF
+            await pb({
+              module_or_path: Vb
             })
-          } catch (AF) {
-            throw aF(), new TF("instantiate", AF)
+          } catch (Hb) {
+            throw Mb(), new Ib("instantiate", Hb)
           }
-          if (FF !== lF) throw aF(), new TF("instantiate", new Error("unloaded while loading"));
-          return HF = bF(), KF
+          if (bb !== hb) throw Mb(), new Ib("instantiate", new Error("unloaded while loading"));
+          return tb = fb(), Yb
         })();
-      return XF = sF, yF = sF.catch((() => {})), sF.catch((() => {
-        XF === sF && (XF = null)
-      })), sF
+      return Ob = Vb, Bb = Vb.catch((() => {})), Vb.catch((() => {
+        Ob === Vb && (Ob = null)
+      })), Vb
     }
 
-    function hF() {
-      OF || ZF()
+    function ub() {
+      Cb || Wb()
     }
 
-    function mF() {
-      return HF?.buffer.byteLength ?? 0
+    function cb() {
+      return tb?.buffer.byteLength ?? 0
     }
 
-    function nF(FF) {
-      return OF || (OF = new TF("call", FF), ZF()), OF
+    function yb(bb) {
+      return Cb || (Cb = new Ib("call", bb), Wb()), Cb
     }
 
-    function ZF() {
-      lF++, aF(), XF = null, HF = null
+    function Wb() {
+      hb++, Mb(), Ob = null, tb = null
     }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

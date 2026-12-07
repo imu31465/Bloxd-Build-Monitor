@@ -1,156 +1,1043 @@
+/*! For license information please see c6caxy.338.73c749bf.chunk.js.LICENSE.txt */
 export const id = 338;
 export const ids = [338];
 export const modules = {
-  44419: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      BloxdInformation: () => QF
+  44720: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      getAnalytics: () => DL,
+      getGoogleAnalyticsClientId: () => vL,
+      initializeAnalytics: () => UL,
+      isSupported: () => ZL,
+      logEvent: () => QQ,
+      setAnalyticsCollectionEnabled: () => bQ,
+      setConsent: () => YQ,
+      setCurrentScreen: () => nL,
+      setDefaultEventParameters: () => LQ,
+      setUserId: () => RL,
+      setUserProperties: () => dL,
+      settings: () => yL
     });
-    var KF = IF(1393),
-      sF = IF(83),
-      AF = IF(120),
-      uF = IF(1714),
-      iF = IF(810),
-      bF = IF(1625),
-      oF = IF(1490);
-    const rF = (0, sF.lazy)((() => Promise.all([IF.e(145), IF.e(746)]).then((() => IF(8348))))),
-      GF = (0, sF.lazy)((() => IF.e(148).then((() => IF(8359)))));
+    var Yb = Qb(44695),
+      Vb = Qb(44713),
+      Hb = Qb(44707),
+      Sb = Qb(44702);
+    let rb, fb;
+    const mb = new WeakMap,
+      Ab = new WeakMap,
+      Fb = new WeakMap,
+      wb = new WeakMap,
+      Xb = new WeakMap;
+    let Gb = {
+      get(bb, Lb, Qb) {
+        if (bb instanceof IDBTransaction) {
+          if ("done" === Lb) return Ab.get(bb);
+          if ("objectStoreNames" === Lb) return bb.objectStoreNames || Fb.get(bb);
+          if ("store" === Lb) return Qb.objectStoreNames[1] ? void 0 : Qb.objectStore(Qb.objectStoreNames[0])
+        }
+        return ib(bb[Lb])
+      },
+      set: (bb, Lb, Qb) => (bb[Lb] = Qb, !0),
+      has: (bb, Lb) => bb instanceof IDBTransaction && ("done" === Lb || "store" === Lb) || Lb in bb
+    };
 
-    function kF() {
-      return (0, oF.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, oF.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: "Security Exploit Bounty Program"
-        }), (0, oF.jsx)("p", {
-          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
-        }), (0, oF.jsx)("h3", {
-          children: "1. How to Report"
-        }), (0, oF.jsxs)("p", {
-          children: ["Please follow the instructions on", " ", (0, oF.jsx)("a", {
-            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "this form"
-          }), " ", "to report the exploit."]
-        }), (0, oF.jsx)("h3", {
-          children: "2. Frequently Asked Questions"
-        }), (0, oF.jsx)("p", {
-          children: (0, oF.jsx)("b", {
-            children: "Q: When can I expect a response?"
-          })
-        }), (0, oF.jsx)("p", {
-          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
-        }), (0, oF.jsx)("p", {
-          children: (0, oF.jsx)("b", {
-            children: "Q: Can I remain anonymous?"
-          })
-        }), (0, oF.jsx)("p", {
-          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
-        }), (0, oF.jsx)("p", {
-          children: (0, oF.jsx)("b", {
-            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
-          })
-        }), (0, oF.jsx)("p", {
-          children: "A: Typically, only the first reporter will receive the reward."
-        }), (0, oF.jsx)("p", {
-          children: (0, oF.jsx)("b", {
-            children: "Q: What is out of scope?"
-          })
-        }), (0, oF.jsxs)("p", {
-          children: ["A:", (0, oF.jsxs)("ul", {
-            children: [(0, oF.jsx)("li", {
-              children: "Social engineering / phishing"
-            }), (0, oF.jsx)("li", {
-              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
-            }), (0, oF.jsx)("li", {
-              children: "Use of stolen credentials"
-            }), (0, oF.jsx)("li", {
-              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
-            }), (0, oF.jsx)("li", {
-              children: "Non-security related bugs - please report in #report-a-bug in our discord"
-            })]
-          })]
-        }), (0, oF.jsx)("p", {
-          children: (0, oF.jsx)("b", {
-            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
-          })
-        }), (0, oF.jsx)("p", {
-          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
-        })]
+    function Tb(bb) {
+      return bb !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (fb || (fb = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(bb) ? function() {
+        for (var Lb = arguments.length, Qb = new Array(Lb), Yb = 0; Yb < Lb; Yb++) Qb[Yb] = arguments[Yb];
+        return bb.apply(ab(this), Qb), ib(mb.get(this))
+      } : function() {
+        for (var Lb = arguments.length, Qb = new Array(Lb), Yb = 0; Yb < Lb; Yb++) Qb[Yb] = arguments[Yb];
+        return ib(bb.apply(ab(this), Qb))
+      } : function(Lb) {
+        for (var Qb = arguments.length, Yb = new Array(Qb > 1 ? Qb - 1 : 0), Vb = 1; Vb < Qb; Vb++) Yb[Vb - 1] = arguments[Vb];
+        const Hb = bb.call(ab(this), Lb, ...Yb);
+        return Fb.set(Hb, Lb.sort ? Lb.sort() : [Lb]), ib(Hb)
+      }
+    }
+
+    function kb(bb) {
+      return "function" === typeof bb ? Tb(bb) : (bb instanceof IDBTransaction && function(bb) {
+        if (Ab.has(bb)) return;
+        const Lb = new Promise(((Lb, Qb) => {
+          const Yb = () => {
+              bb.removeEventListener("complete", Vb), bb.removeEventListener("error", Hb), bb.removeEventListener("abort", Hb)
+            },
+            Vb = () => {
+              Lb(), Yb()
+            },
+            Hb = () => {
+              Qb(bb.error || new DOMException("AbortError", "AbortError")), Yb()
+            };
+          bb.addEventListener("complete", Vb), bb.addEventListener("error", Hb), bb.addEventListener("abort", Hb)
+        }));
+        Ab.set(bb, Lb)
+      }(bb), Lb = bb, (rb || (rb = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((bb => Lb instanceof bb)) ? new Proxy(bb, Gb) : bb);
+      var Lb
+    }
+
+    function ib(bb) {
+      if (bb instanceof IDBRequest) return function(bb) {
+        const Lb = new Promise(((Lb, Qb) => {
+          const Yb = () => {
+              bb.removeEventListener("success", Vb), bb.removeEventListener("error", Hb)
+            },
+            Vb = () => {
+              Lb(ib(bb.result)), Yb()
+            },
+            Hb = () => {
+              Qb(bb.error), Yb()
+            };
+          bb.addEventListener("success", Vb), bb.addEventListener("error", Hb)
+        }));
+        return Lb.then((Lb => {
+          Lb instanceof IDBCursor && mb.set(Lb, bb)
+        })).catch((() => {})), Xb.set(Lb, bb), Lb
+      }(bb);
+      if (wb.has(bb)) return wb.get(bb);
+      const Lb = kb(bb);
+      return Lb !== bb && (wb.set(bb, Lb), Xb.set(Lb, bb)), Lb
+    }
+    const ab = bb => Xb.get(bb);
+    const lb = ["get", "getKey", "getAll", "getAllKeys", "count"],
+      Nb = ["put", "add", "delete", "clear"],
+      sb = new Map;
+
+    function xb(bb, Lb) {
+      if (!(bb instanceof IDBDatabase) || Lb in bb || "string" !== typeof Lb) return;
+      if (sb.get(Lb)) return sb.get(Lb);
+      const Qb = Lb.replace(/FromIndex$/, ""),
+        Yb = Lb !== Qb,
+        Vb = Nb.includes(Qb);
+      if (!(Qb in (Yb ? IDBIndex : IDBObjectStore).prototype) || !Vb && !lb.includes(Qb)) return;
+      const Hb = async function(bb) {
+        const Lb = this.transaction(bb, Vb ? "readwrite" : "readonly");
+        let Hb = Lb.store;
+        for (var Sb = arguments.length, rb = new Array(Sb > 1 ? Sb - 1 : 0), fb = 1; fb < Sb; fb++) rb[fb - 1] = arguments[fb];
+        return Yb && (Hb = Hb.index(rb.shift())), (await Promise.all([Hb[Qb](...rb), Vb && Lb.done]))[0]
+      };
+      return sb.set(Lb, Hb), Hb
+    }
+    Gb = (bb => ({
+      ...bb,
+      get: (Lb, Qb, Yb) => xb(Lb, Qb) || bb.get(Lb, Qb, Yb),
+      has: (Lb, Qb) => !!xb(Lb, Qb) || bb.has(Lb, Qb)
+    }))(Gb);
+    const zb = "@firebase/installations",
+      Pb = "0.6.4",
+      gb = 1e4,
+      Jb = `w:${Pb}`,
+      eb = "FIS_v2",
+      Kb = 36e5,
+      pb = {
+        "missing-app-config-values": 'Missing App configuration value: "{$valueName}"',
+        "not-registered": "Firebase Installation is not registered.",
+        "installation-not-found": "Firebase Installation not found.",
+        "request-failed": '{$requestName} request failed with error "{$serverCode} {$serverStatus}: {$serverMessage}"',
+        "app-offline": "Could not process request. Application offline.",
+        "delete-pending-registration": "Can't delete installation while there is a pending registration request."
+      },
+      Mb = new Hb.h("installations", "Installations", pb);
+
+    function ob(bb) {
+      return bb instanceof Hb.i && bb.code.includes("request-failed")
+    }
+
+    function jb(bb) {
+      let {
+        projectId: Lb
+      } = bb;
+      return `https://firebaseinstallations.googleapis.com/v1/projects/${Lb}/installations`
+    }
+
+    function Ib(bb) {
+      return {
+        token: bb.token,
+        requestStatus: 2,
+        expiresIn: (Lb = bb.expiresIn, Number(Lb.replace("s", "000"))),
+        creationTime: Date.now()
+      };
+      var Lb
+    }
+    async function Eb(bb, Lb) {
+      const Qb = (await Lb.json()).error;
+      return Mb.create("request-failed", {
+        requestName: bb,
+        serverCode: Qb.code,
+        serverMessage: Qb.message,
+        serverStatus: Qb.status
       })
     }
 
-    function QF() {
-      const {
-        t: FF
-      } = (0, KF.F)(), [cF, IF] = (0, sF.useState)("partnersAndCredits"), QF = {
-        partnersAndCredits: {
-          title: AF.featureFlags.usePartnerLinks ? FF("homePage:partnersAndCredits") : FF("homePage:credits"),
-          content: (0, oF.jsxs)(oF.Fragment, {
-            children: [(0, oF.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: AF.featureFlags.usePartnerLinks ? FF("homePage:partnersAndCredits") : FF("homePage:credits")
-            }), AF.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
-          })
+    function Ob(bb) {
+      let {
+        apiKey: Lb
+      } = bb;
+      return new Headers({
+        "Content-Type": "application/json",
+        Accept: "application/json",
+        "x-goog-api-key": Lb
+      })
+    }
+
+    function Bb(bb, Lb) {
+      let {
+        refreshToken: Qb
+      } = Lb;
+      const Yb = Ob(bb);
+      return Yb.append("Authorization", function(bb) {
+        return `${eb} ${bb}`
+      }(Qb)), Yb
+    }
+    async function hb(bb) {
+      const Lb = await bb();
+      return Lb.status >= 500 && Lb.status < 600 ? bb() : Lb
+    }
+
+    function tb(bb) {
+      return new Promise((Lb => {
+        setTimeout(Lb, bb)
+      }))
+    }
+    const Cb = /^[cdef][\w-]{21}$/;
+
+    function qb() {
+      try {
+        const bb = new Uint8Array(17);
+        (self.crypto || self.msCrypto).getRandomValues(bb), bb[0] = 112 + bb[0] % 16;
+        const Lb = function(bb) {
+          const Lb = (Qb = bb, btoa(String.fromCharCode(...Qb)).replace(/\+/g, "-").replace(/\//g, "_"));
+          var Qb;
+          return Lb.substr(0, 22)
+        }(bb);
+        return Cb.test(Lb) ? Lb : ""
+      } catch (bb) {
+        return ""
+      }
+    }
+
+    function ub(bb) {
+      return `${bb.appName}!${bb.appId}`
+    }
+    const cb = new Map;
+
+    function yb(bb, Lb) {
+      const Qb = ub(bb);
+      Wb(Qb, Lb),
+        function(bb, Lb) {
+          const Qb = Ub();
+          Qb && Qb.postMessage({
+            key: bb,
+            fid: Lb
+          });
+          Zb()
+        }(Qb, Lb)
+    }
+
+    function Wb(bb, Lb) {
+      const Qb = cb.get(bb);
+      if (Qb)
+        for (const Yb of Qb) Yb(Lb)
+    }
+    let Db = null;
+
+    function Ub() {
+      return !Db && "BroadcastChannel" in self && (Db = new BroadcastChannel("[Firebase] FID Change"), Db.onmessage = bb => {
+        Wb(bb.data.key, bb.data.fid)
+      }), Db
+    }
+
+    function Zb() {
+      0 === cb.size && Db && (Db.close(), Db = null)
+    }
+    const nb = "firebase-installations-store";
+    let vb = null;
+
+    function Rb() {
+      return vb || (vb = function(bb, Lb) {
+        let {
+          blocked: Qb,
+          upgrade: Yb,
+          blocking: Vb,
+          terminated: Hb
+        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const Sb = indexedDB.open(bb, Lb),
+          rb = ib(Sb);
+        return Yb && Sb.addEventListener("upgradeneeded", (bb => {
+          Yb(ib(Sb.result), bb.oldVersion, bb.newVersion, ib(Sb.transaction))
+        })), Qb && Sb.addEventListener("blocked", (() => Qb())), rb.then((bb => {
+          Hb && bb.addEventListener("close", (() => Hb())), Vb && bb.addEventListener("versionchange", (() => Vb()))
+        })).catch((() => {})), rb
+      }("firebase-installations-database", 1, {
+        upgrade: (bb, Lb) => {
+          if (0 === Lb) bb.createObjectStore(nb)
+        }
+      })), vb
+    }
+    async function db(bb, Lb) {
+      const Qb = ub(bb),
+        Yb = (await Rb()).transaction(nb, "readwrite"),
+        Vb = Yb.objectStore(nb),
+        Hb = await Vb.get(Qb);
+      return await Vb.put(Lb, Qb), await Yb.done, Hb && Hb.fid === Lb.fid || yb(bb, Lb.fid), Lb
+    }
+    async function bL(bb) {
+      const Lb = ub(bb),
+        Qb = (await Rb()).transaction(nb, "readwrite");
+      await Qb.objectStore(nb).delete(Lb), await Qb.done
+    }
+    async function LL(bb, Lb) {
+      const Qb = ub(bb),
+        Yb = (await Rb()).transaction(nb, "readwrite"),
+        Vb = Yb.objectStore(nb),
+        Hb = await Vb.get(Qb),
+        Sb = Lb(Hb);
+      return void 0 === Sb ? await Vb.delete(Qb) : await Vb.put(Sb, Qb), await Yb.done, !Sb || Hb && Hb.fid === Sb.fid || yb(bb, Sb.fid), Sb
+    }
+    async function QL(bb) {
+      let Lb;
+      const Qb = await LL(bb.appConfig, (Qb => {
+        const Yb = function(bb) {
+            const Lb = bb || {
+              fid: qb(),
+              registrationStatus: 0
+            };
+            return HL(Lb)
+          }(Qb),
+          Vb = function(bb, Lb) {
+            if (0 === Lb.registrationStatus) {
+              if (!navigator.onLine) {
+                return {
+                  installationEntry: Lb,
+                  registrationPromise: Promise.reject(Mb.create("app-offline"))
+                }
+              }
+              const Qb = {
+                  fid: Lb.fid,
+                  registrationStatus: 1,
+                  registrationTime: Date.now()
+                },
+                Yb = async function(bb, Lb) {
+                  try {
+                    const Qb = await async function(bb, Lb) {
+                      let {
+                        appConfig: Qb,
+                        heartbeatServiceProvider: Yb
+                      } = bb, {
+                        fid: Vb
+                      } = Lb;
+                      const Hb = jb(Qb),
+                        Sb = Ob(Qb),
+                        rb = Yb.getImmediate({
+                          optional: !0
+                        });
+                      if (rb) {
+                        const bb = await rb.getHeartbeatsHeader();
+                        bb && Sb.append("x-firebase-client", bb)
+                      }
+                      const fb = {
+                          fid: Vb,
+                          authVersion: eb,
+                          appId: Qb.appId,
+                          sdkVersion: Jb
+                        },
+                        mb = {
+                          method: "POST",
+                          headers: Sb,
+                          body: JSON.stringify(fb)
+                        },
+                        Ab = await hb((() => fetch(Hb, mb)));
+                      if (Ab.ok) {
+                        const bb = await Ab.json();
+                        return {
+                          fid: bb.fid || Vb,
+                          registrationStatus: 2,
+                          refreshToken: bb.refreshToken,
+                          authToken: Ib(bb.authToken)
+                        }
+                      }
+                      throw await Eb("Create Installation", Ab)
+                    }(bb, Lb);
+                    return db(bb.appConfig, Qb)
+                  } catch (Qb) {
+                    throw ob(Qb) && 409 === Qb.customData.serverCode ? await bL(bb.appConfig) : await db(bb.appConfig, {
+                      fid: Lb.fid,
+                      registrationStatus: 0
+                    }), Qb
+                  }
+                }(bb, Qb);
+              return {
+                installationEntry: Qb,
+                registrationPromise: Yb
+              }
+            }
+            return 1 === Lb.registrationStatus ? {
+              installationEntry: Lb,
+              registrationPromise: YL(bb)
+            } : {
+              installationEntry: Lb
+            }
+          }(bb, Yb);
+        return Lb = Vb.registrationPromise, Vb.installationEntry
+      }));
+      return "" === Qb.fid ? {
+        installationEntry: await Lb
+      } : {
+        installationEntry: Qb,
+        registrationPromise: Lb
+      }
+    }
+    async function YL(bb) {
+      let Lb = await VL(bb.appConfig);
+      for (; 1 === Lb.registrationStatus;) await tb(100), Lb = await VL(bb.appConfig);
+      if (0 === Lb.registrationStatus) {
+        const {
+          installationEntry: Lb,
+          registrationPromise: Qb
+        } = await QL(bb);
+        return Qb || Lb
+      }
+      return Lb
+    }
+
+    function VL(bb) {
+      return LL(bb, (bb => {
+        if (!bb) throw Mb.create("installation-not-found");
+        return HL(bb)
+      }))
+    }
+
+    function HL(bb) {
+      return 1 === (Lb = bb).registrationStatus && Lb.registrationTime + gb < Date.now() ? {
+        fid: bb.fid,
+        registrationStatus: 0
+      } : bb;
+      var Lb
+    }
+    async function SL(bb, Lb) {
+      let {
+        appConfig: Qb,
+        heartbeatServiceProvider: Yb
+      } = bb;
+      const Vb = function(bb, Lb) {
+          let {
+            fid: Qb
+          } = Lb;
+          return `${jb(bb)}/${Qb}/authTokens:generate`
+        }(Qb, Lb),
+        Hb = Bb(Qb, Lb),
+        Sb = Yb.getImmediate({
+          optional: !0
+        });
+      if (Sb) {
+        const bb = await Sb.getHeartbeatsHeader();
+        bb && Hb.append("x-firebase-client", bb)
+      }
+      const rb = {
+          installation: {
+            sdkVersion: Jb,
+            appId: Qb.appId
+          }
         },
-        bloxdIngameRules: {
-          title: FF("homePage:bloxdIngameRules"),
-          content: (0, oF.jsxs)(oF.Fragment, {
-            children: [(0, oF.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: FF("homePage:bloxdIngameRules")
-            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. superrank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
-          })
+        fb = {
+          method: "POST",
+          headers: Hb,
+          body: JSON.stringify(rb)
         },
-        privacyPolicy: {
-          title: FF("homePage:privacyPolicy"),
-          content: (0, oF.jsx)(sF.Suspense, {
-            fallback: null,
-            children: (0, oF.jsx)(rF, {})
-          })
-        },
-        termsOfService: {
-          title: FF("homePage:termsOfService"),
-          content: (0, oF.jsx)(sF.Suspense, {
-            fallback: null,
-            children: (0, oF.jsx)(GF, {})
-          })
-        },
-        securityExploitBounties: {
-          title: FF("homePage:securityExploitBounties"),
-          content: (0, oF.jsx)(kF, {})
+        mb = await hb((() => fetch(Vb, fb)));
+      if (mb.ok) {
+        return Ib(await mb.json())
+      }
+      throw await Eb("Generate Auth Token", mb)
+    }
+    async function rL(bb) {
+      let Lb, Qb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Yb = await LL(bb.appConfig, (Yb => {
+        if (!mL(Yb)) throw Mb.create("not-registered");
+        const Vb = Yb.authToken;
+        if (!Qb && function(bb) {
+            return 2 === bb.requestStatus && ! function(bb) {
+              const Lb = Date.now();
+              return Lb < bb.creationTime || bb.creationTime + bb.expiresIn < Lb + Kb
+            }(bb)
+          }(Vb)) return Yb;
+        if (1 === Vb.requestStatus) return Lb = async function(bb, Lb) {
+          let Qb = await fL(bb.appConfig);
+          for (; 1 === Qb.authToken.requestStatus;) await tb(100), Qb = await fL(bb.appConfig);
+          const Yb = Qb.authToken;
+          return 0 === Yb.requestStatus ? rL(bb, Lb) : Yb
+        }(bb, Qb), Yb;
+        {
+          if (!navigator.onLine) throw Mb.create("app-offline");
+          const Qb = function(bb) {
+            const Lb = {
+              requestStatus: 1,
+              requestTime: Date.now()
+            };
+            return Object.assign(Object.assign({}, bb), {
+              authToken: Lb
+            })
+          }(Yb);
+          return Lb = async function(bb, Lb) {
+            try {
+              const Qb = await SL(bb, Lb),
+                Yb = Object.assign(Object.assign({}, Lb), {
+                  authToken: Qb
+                });
+              return await db(bb.appConfig, Yb), Qb
+            } catch (Qb) {
+              if (!ob(Qb) || 401 !== Qb.customData.serverCode && 404 !== Qb.customData.serverCode) {
+                const Qb = Object.assign(Object.assign({}, Lb), {
+                  authToken: {
+                    requestStatus: 0
+                  }
+                });
+                await db(bb.appConfig, Qb)
+              } else await bL(bb.appConfig);
+              throw Qb
+            }
+          }(bb, Qb), Qb
+        }
+      }));
+      return Lb ? await Lb : Yb.authToken
+    }
+
+    function fL(bb) {
+      return LL(bb, (bb => {
+        if (!mL(bb)) throw Mb.create("not-registered");
+        const Lb = bb.authToken;
+        return 1 === (Qb = Lb).requestStatus && Qb.requestTime + gb < Date.now() ? Object.assign(Object.assign({}, bb), {
+          authToken: {
+            requestStatus: 0
+          }
+        }) : bb;
+        var Qb
+      }))
+    }
+
+    function mL(bb) {
+      return void 0 !== bb && 2 === bb.registrationStatus
+    }
+    async function AL(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Qb = bb;
+      await async function(bb) {
+        const {
+          registrationPromise: Lb
+        } = await QL(bb);
+        Lb && await Lb
+      }(Qb);
+      return (await rL(Qb, Lb)).token
+    }
+
+    function FL(bb) {
+      return Mb.create("missing-app-config-values", {
+        valueName: bb
+      })
+    }
+    const wL = "installations",
+      XL = bb => {
+        const Lb = bb.getProvider("app").getImmediate(),
+          Qb = function(bb) {
+            if (!bb || !bb.options) throw FL("App Configuration");
+            if (!bb.name) throw FL("App Name");
+            const Lb = ["projectId", "apiKey", "appId"];
+            for (const Qb of Lb)
+              if (!bb.options[Qb]) throw FL(Qb);
+            return {
+              appName: bb.name,
+              projectId: bb.options.projectId,
+              apiKey: bb.options.apiKey,
+              appId: bb.options.appId
+            }
+          }(Lb);
+        return {
+          app: Lb,
+          appConfig: Qb,
+          heartbeatServiceProvider: (0, Yb.w)(Lb, "heartbeat"),
+          _delete: () => Promise.resolve()
+        }
+      },
+      GL = bb => {
+        const Lb = bb.getProvider("app").getImmediate(),
+          Qb = (0, Yb.w)(Lb, wL).getImmediate();
+        return {
+          getId: () => async function(bb) {
+            const Lb = bb,
+              {
+                installationEntry: Qb,
+                registrationPromise: Yb
+              } = await QL(Lb);
+            return Yb ? Yb.catch(console.error) : rL(Lb).catch(console.error), Qb.fid
+          }(Qb),
+          getToken: bb => AL(Qb, bb)
         }
       };
-      return (0, oF.jsxs)("div", {
-        className: "BloxdInformation",
-        children: [(0, oF.jsxs)("div", {
-          className: "BloxdInformationSectionList",
-          children: [Object.keys(QF).map((KF => (0, oF.jsx)(uF.T, {
-            active: cF === KF,
-            onClick: () => {
-              IF(KF)
-            },
-            children: FF(QF[KF].title)
-          }, KF))), AF.featureFlags.usePartnerLinks && (0, oF.jsx)(oF.Fragment, {
-            children: (0, oF.jsxs)(uF.T, {
-              onClick: () => {
-                window.open("https://www.crazygames.com/c/io")
-              },
-              children: [(0, oF.jsx)(bF.b, {
-                name: "arrow-up-right-from-square"
-              }), " Crazy Games"]
-            })
-          })]
-        }), (0, oF.jsx)("div", {
-          className: "BloxdInformationContentWrapper",
-          children: QF[cF].content
-        }), (0, oF.jsxs)("div", {
-          className: "BloxdInformationText",
-          children: ["SiteUsed: ", iF.siteUsed, " | SubSiteUsed: ", iF.subsiteUsed]
-        })]
+    (0, Yb.A)(new Sb.f(wL, XL, "PUBLIC")), (0, Yb.A)(new Sb.f("installations-internal", GL, "PRIVATE")), (0, Yb.U)(zb, Pb), (0, Yb.U)(zb, Pb, "esm2017");
+    const TL = "analytics",
+      kL = "https://www.googletagmanager.com/gtag/js",
+      iL = new Vb.f("@firebase/analytics"),
+      aL = {
+        "already-exists": "A Firebase Analytics instance with the appId {$id}  already exists. Only one Firebase Analytics instance can be created for each appId.",
+        "already-initialized": "initializeAnalytics() cannot be called again with different options than those it was initially called with. It can be called again with the same options to return the existing instance, or getAnalytics() can be used to get a reference to the already-intialized instance.",
+        "already-initialized-settings": "Firebase Analytics has already been initialized.settings() must be called before initializing any Analytics instanceor it will have no effect.",
+        "interop-component-reg-failed": "Firebase Analytics Interop Component failed to instantiate: {$reason}",
+        "invalid-analytics-context": "Firebase Analytics is not supported in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
+        "indexeddb-unavailable": "IndexedDB unavailable or restricted in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
+        "fetch-throttle": "The config fetch request timed out while in an exponential backoff state. Unix timestamp in milliseconds when fetch request throttling ends: {$throttleEndTimeMillis}.",
+        "config-fetch-failed": "Dynamic config fetch failed: [{$httpStatus}] {$responseMessage}",
+        "no-api-key": 'The "apiKey" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid API key.',
+        "no-app-id": 'The "appId" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid app ID.',
+        "no-client-id": 'The "client_id" field is empty.',
+        "invalid-gtag-resource": "Trusted Types detected an invalid gtag resource: {$gtagURL}."
+      },
+      lL = new Hb.h("analytics", "Analytics", aL);
+
+    function NL(bb) {
+      if (!bb.startsWith(kL)) {
+        const Lb = lL.create("invalid-gtag-resource", {
+          gtagURL: bb
+        });
+        return iL.warn(Lb.message), ""
+      }
+      return bb
+    }
+
+    function sL(bb) {
+      return Promise.all(bb.map((bb => bb.catch((bb => bb)))))
+    }
+
+    function xL(bb, Lb) {
+      const Qb = function(bb, Lb) {
+          let Qb;
+          return window.trustedTypes && (Qb = window.trustedTypes.createPolicy(bb, Lb)), Qb
+        }("firebase-js-sdk-policy", {
+          createScriptURL: NL
+        }),
+        Yb = document.createElement("script"),
+        Vb = `${kL}?l=${bb}&id=${Lb}`;
+      Yb.src = Qb ? null === Qb || void 0 === Qb ? void 0 : Qb.createScriptURL(Vb) : Vb, Yb.async = !0, document.head.appendChild(Yb)
+    }
+
+    function zL(bb, Lb, Qb, Yb) {
+      return async function(Vb) {
+        try {
+          for (var Hb = arguments.length, Sb = new Array(Hb > 1 ? Hb - 1 : 0), rb = 1; rb < Hb; rb++) Sb[rb - 1] = arguments[rb];
+          if ("event" === Vb) {
+            const [Yb, Vb] = Sb;
+            await async function(bb, Lb, Qb, Yb, Vb) {
+              try {
+                let Hb = [];
+                if (Vb && Vb.send_to) {
+                  let bb = Vb.send_to;
+                  Array.isArray(bb) || (bb = [bb]);
+                  const Yb = await sL(Qb);
+                  for (const Qb of bb) {
+                    const bb = Yb.find((bb => bb.measurementId === Qb)),
+                      Vb = bb && Lb[bb.appId];
+                    if (!Vb) {
+                      Hb = [];
+                      break
+                    }
+                    Hb.push(Vb)
+                  }
+                }
+                0 === Hb.length && (Hb = Object.values(Lb)), await Promise.all(Hb), bb("event", Yb, Vb || {})
+              } catch (Hb) {
+                iL.error(Hb)
+              }
+            }(bb, Lb, Qb, Yb, Vb)
+          } else if ("config" === Vb) {
+            const [Vb, Hb] = Sb;
+            await async function(bb, Lb, Qb, Yb, Vb, Hb) {
+              const Sb = Yb[Vb];
+              try {
+                if (Sb) await Lb[Sb];
+                else {
+                  const bb = (await sL(Qb)).find((bb => bb.measurementId === Vb));
+                  bb && await Lb[bb.appId]
+                }
+              } catch (rb) {
+                iL.error(rb)
+              }
+              bb("config", Vb, Hb)
+            }(bb, Lb, Qb, Yb, Vb, Hb)
+          } else if ("consent" === Vb) {
+            const [Lb] = Sb;
+            bb("consent", "update", Lb)
+          } else if ("get" === Vb) {
+            const [Lb, Qb, Yb] = Sb;
+            bb("get", Lb, Qb, Yb)
+          } else if ("set" === Vb) {
+            const [Lb] = Sb;
+            bb("set", Lb)
+          } else bb(Vb, ...Sb)
+        } catch (fb) {
+          iL.error(fb)
+        }
+      }
+    }
+    const PL = new class {
+      constructor() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
+        this.throttleMetadata = bb, this.intervalMillis = Lb
+      }
+      getThrottleMetadata(bb) {
+        return this.throttleMetadata[bb]
+      }
+      setThrottleMetadata(bb, Lb) {
+        this.throttleMetadata[bb] = Lb
+      }
+      deleteThrottleMetadata(bb) {
+        delete this.throttleMetadata[bb]
+      }
+    };
+
+    function gL(bb) {
+      return new Headers({
+        Accept: "application/json",
+        "x-goog-api-key": bb
       })
     }
+    async function JL(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PL,
+        Qb = arguments.length > 2 ? arguments[2] : void 0;
+      const {
+        appId: Yb,
+        apiKey: Vb,
+        measurementId: Hb
+      } = bb.options;
+      if (!Yb) throw lL.create("no-app-id");
+      if (!Vb) {
+        if (Hb) return {
+          measurementId: Hb,
+          appId: Yb
+        };
+        throw lL.create("no-api-key")
+      }
+      const Sb = Lb.getThrottleMetadata(Yb) || {
+          backoffCount: 0,
+          throttleEndTimeMillis: Date.now()
+        },
+        rb = new KL;
+      return setTimeout((async () => {
+        rb.abort()
+      }), void 0 !== Qb ? Qb : 6e4), eL({
+        appId: Yb,
+        apiKey: Vb,
+        measurementId: Hb
+      }, Sb, rb, Lb)
+    }
+    async function eL(bb, Lb, Qb) {
+      let {
+        throttleEndTimeMillis: Yb,
+        backoffCount: Vb
+      } = Lb, Sb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : PL;
+      var rb;
+      const {
+        appId: fb,
+        measurementId: mb
+      } = bb;
+      try {
+        await
+        function(bb, Lb) {
+          return new Promise(((Qb, Yb) => {
+            const Vb = Math.max(Lb - Date.now(), 0),
+              Hb = setTimeout(Qb, Vb);
+            bb.addEventListener((() => {
+              clearTimeout(Hb), Yb(lL.create("fetch-throttle", {
+                throttleEndTimeMillis: Lb
+              }))
+            }))
+          }))
+        }(Qb, Yb)
+      } catch (Ab) {
+        if (mb) return iL.warn(`Timed out fetching this Firebase app's measurement ID from the server. Falling back to the measurement ID ${mb} provided in the "measurementId" field in the local Firebase config. [${null===Ab||void 0===Ab?void 0:Ab.message}]`), {
+          appId: fb,
+          measurementId: mb
+        };
+        throw Ab
+      }
+      try {
+        const Lb = await async function(bb) {
+          var Lb;
+          const {
+            appId: Qb,
+            apiKey: Yb
+          } = bb, Vb = {
+            method: "GET",
+            headers: gL(Yb)
+          }, Hb = "https://firebase.googleapis.com/v1alpha/projects/-/apps/{app-id}/webConfig".replace("{app-id}", Qb), Sb = await fetch(Hb, Vb);
+          if (200 !== Sb.status && 304 !== Sb.status) {
+            let bb = "";
+            try {
+              const Qb = await Sb.json();
+              (null === (Lb = Qb.error) || void 0 === Lb ? void 0 : Lb.message) && (bb = Qb.error.message)
+            } catch (rb) {}
+            throw lL.create("config-fetch-failed", {
+              httpStatus: Sb.status,
+              responseMessage: bb
+            })
+          }
+          return Sb.json()
+        }(bb);
+        return Sb.deleteThrottleMetadata(fb), Lb
+      } catch (Ab) {
+        const Lb = Ab;
+        if (! function(bb) {
+            if (!(bb instanceof Hb.i) || !bb.customData) return !1;
+            const Lb = Number(bb.customData.httpStatus);
+            return 429 === Lb || 500 === Lb || 503 === Lb || 504 === Lb
+          }(Lb)) {
+          if (Sb.deleteThrottleMetadata(fb), mb) return iL.warn(`Failed to fetch this Firebase app's measurement ID from the server. Falling back to the measurement ID ${mb} provided in the "measurementId" field in the local Firebase config. [${null===Lb||void 0===Lb?void 0:Lb.message}]`), {
+            appId: fb,
+            measurementId: mb
+          };
+          throw Ab
+        }
+        const Yb = 503 === Number(null === (rb = null === Lb || void 0 === Lb ? void 0 : Lb.customData) || void 0 === rb ? void 0 : rb.httpStatus) ? (0, Hb.v)(Vb, Sb.intervalMillis, 30) : (0, Hb.v)(Vb, Sb.intervalMillis),
+          Fb = {
+            throttleEndTimeMillis: Date.now() + Yb,
+            backoffCount: Vb + 1
+          };
+        return Sb.setThrottleMetadata(fb, Fb), iL.debug(`Calling attemptFetch again in ${Yb} millis`), eL(bb, Fb, Qb, Sb)
+      }
+    }
+    class KL {
+      constructor() {
+        this.listeners = []
+      }
+      addEventListener(bb) {
+        this.listeners.push(bb)
+      }
+      abort() {
+        this.listeners.forEach((bb => bb()))
+      }
+    }
+    let pL, ML;
+
+    function oL(bb) {
+      ML = bb
+    }
+
+    function jL(bb) {
+      pL = bb
+    }
+    async function IL(bb, Lb, Qb, Yb, Vb, Sb, rb) {
+      var fb;
+      const mb = JL(bb);
+      mb.then((Lb => {
+        Qb[Lb.measurementId] = Lb.appId, bb.options.measurementId && Lb.measurementId !== bb.options.measurementId && iL.warn(`The measurement ID in the local Firebase config (${bb.options.measurementId}) does not match the measurement ID fetched from the server (${Lb.measurementId}). To ensure analytics events are always sent to the correct Analytics property, update the measurement ID field in the local config or remove it from the local config.`)
+      })).catch((bb => iL.error(bb))), Lb.push(mb);
+      const Ab = async function() {
+        if (!(0, Hb.Y)()) return iL.warn(lL.create("indexeddb-unavailable", {
+          errorInfo: "IndexedDB is not available in this environment."
+        }).message), !1;
+        try {
+          await (0, Hb.db)()
+        } catch (bb) {
+          return iL.warn(lL.create("indexeddb-unavailable", {
+            errorInfo: null === bb || void 0 === bb ? void 0 : bb.toString()
+          }).message), !1
+        }
+        return !0
+      }().then((bb => bb ? Yb.getId() : void 0)), [Fb, wb] = await Promise.all([mb, Ab]);
+      (function(bb) {
+        const Lb = window.document.getElementsByTagName("script");
+        for (const Qb of Object.values(Lb))
+          if (Qb.src && Qb.src.includes(kL) && Qb.src.includes(bb)) return Qb;
+        return null
+      })(Sb) || xL(Sb, Fb.measurementId), ML && (Vb("consent", "default", ML), oL(void 0)), Vb("js", new Date);
+      const Xb = null !== (fb = null === rb || void 0 === rb ? void 0 : rb.config) && void 0 !== fb ? fb : {};
+      return Xb.origin = "firebase", Xb.update = !0, null != wb && (Xb.firebase_id = wb), Vb("config", Fb.measurementId, Xb), pL && (Vb("set", pL), jL(void 0)), Fb.measurementId
+    }
+    class EL {
+      constructor(bb) {
+        this.app = bb
+      }
+      _delete() {
+        return delete OL[this.app.options.appId], Promise.resolve()
+      }
+    }
+    let OL = {},
+      BL = [];
+    const hL = {};
+    let tL, CL, qL = "dataLayer",
+      uL = "gtag",
+      cL = !1;
+
+    function yL(bb) {
+      if (cL) throw lL.create("already-initialized");
+      bb.dataLayerName && (qL = bb.dataLayerName), bb.gtagName && (uL = bb.gtagName)
+    }
+
+    function WL(bb, Lb, Qb) {
+      ! function() {
+        const bb = [];
+        if ((0, Hb.P)() && bb.push("This is a browser extension environment."), (0, Hb.l)() || bb.push("Cookies are not available."), bb.length > 0) {
+          const Lb = bb.map(((bb, Lb) => `(${Lb+1}) ${bb}`)).join(" "),
+            Qb = lL.create("invalid-analytics-context", {
+              errorInfo: Lb
+            });
+          iL.warn(Qb.message)
+        }
+      }();
+      const Yb = bb.options.appId;
+      if (!Yb) throw lL.create("no-app-id");
+      if (!bb.options.apiKey) {
+        if (!bb.options.measurementId) throw lL.create("no-api-key");
+        iL.warn(`The "apiKey" field is empty in the local Firebase config. This is needed to fetch the latest measurement ID for this Firebase app. Falling back to the measurement ID ${bb.options.measurementId} provided in the "measurementId" field in the local Firebase config.`)
+      }
+      if (null != OL[Yb]) throw lL.create("already-exists", {
+        id: Yb
+      });
+      if (!cL) {
+        ! function(bb) {
+          let Lb = [];
+          Array.isArray(window[bb]) ? Lb = window[bb] : window[bb] = Lb
+        }(qL);
+        const {
+          wrappedGtag: bb,
+          gtagCore: Lb
+        } = function(bb, Lb, Qb, Yb, Vb) {
+          let Hb = function() {
+            for (var bb = arguments.length, Lb = new Array(bb), Qb = 0; Qb < bb; Qb++) Lb[Qb] = arguments[Qb];
+            window[Yb].push(arguments)
+          };
+          return window[Vb] && "function" === typeof window[Vb] && (Hb = window[Vb]), window[Vb] = zL(Hb, bb, Lb, Qb), {
+            gtagCore: Hb,
+            wrappedGtag: window[Vb]
+          }
+        }(OL, BL, hL, qL, uL);
+        CL = bb, tL = Lb, cL = !0
+      }
+      OL[Yb] = IL(bb, BL, hL, Lb, tL, qL, Qb);
+      return new EL(bb)
+    }
+
+    function DL() {
+      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, Yb.J)();
+      bb = (0, Hb.H)(bb);
+      const Lb = (0, Yb.w)(bb, TL);
+      return Lb.isInitialized() ? Lb.getImmediate() : UL(bb)
+    }
+
+    function UL(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const Qb = (0, Yb.w)(bb, TL);
+      if (Qb.isInitialized()) {
+        const bb = Qb.getImmediate();
+        if ((0, Hb.x)(Lb, Qb.getOptions())) return bb;
+        throw lL.create("already-initialized")
+      }
+      return Qb.initialize({
+        options: Lb
+      })
+    }
+    async function ZL() {
+      if ((0, Hb.P)()) return !1;
+      if (!(0, Hb.l)()) return !1;
+      if (!(0, Hb.Y)()) return !1;
+      try {
+        return await (0, Hb.db)()
+      } catch (bb) {
+        return !1
+      }
+    }
+
+    function nL(bb, Lb, Qb) {
+      bb = (0, Hb.H)(bb), async function(bb, Lb, Qb, Yb) {
+        if (Yb && Yb.global) return bb("set", {
+          screen_name: Qb
+        }), Promise.resolve();
+        bb("config", await Lb, {
+          update: !0,
+          screen_name: Qb
+        })
+      }(CL, OL[bb.app.options.appId], Lb, Qb).catch((bb => iL.error(bb)))
+    }
+    async function vL(bb) {
+      return bb = (0, Hb.H)(bb), async function(bb, Lb) {
+        const Qb = await Lb;
+        return new Promise(((Lb, Yb) => {
+          bb("get", Qb, "client_id", (bb => {
+            bb || Yb(lL.create("no-client-id")), Lb(bb)
+          }))
+        }))
+      }(CL, OL[bb.app.options.appId])
+    }
+
+    function RL(bb, Lb, Qb) {
+      bb = (0, Hb.H)(bb), async function(bb, Lb, Qb, Yb) {
+        if (Yb && Yb.global) return bb("set", {
+          user_id: Qb
+        }), Promise.resolve();
+        bb("config", await Lb, {
+          update: !0,
+          user_id: Qb
+        })
+      }(CL, OL[bb.app.options.appId], Lb, Qb).catch((bb => iL.error(bb)))
+    }
+
+    function dL(bb, Lb, Qb) {
+      bb = (0, Hb.H)(bb), async function(bb, Lb, Qb, Yb) {
+        if (Yb && Yb.global) {
+          const Lb = {};
+          for (const bb of Object.keys(Qb)) Lb[`user_properties.${bb}`] = Qb[bb];
+          return bb("set", Lb), Promise.resolve()
+        }
+        bb("config", await Lb, {
+          update: !0,
+          user_properties: Qb
+        })
+      }(CL, OL[bb.app.options.appId], Lb, Qb).catch((bb => iL.error(bb)))
+    }
+
+    function bQ(bb, Lb) {
+      bb = (0, Hb.H)(bb), async function(bb, Lb) {
+        const Qb = await bb;
+        window[`ga-disable-${Qb}`] = !Lb
+      }(OL[bb.app.options.appId], Lb).catch((bb => iL.error(bb)))
+    }
+
+    function LQ(bb) {
+      CL ? CL("set", bb) : jL(bb)
+    }
+
+    function QQ(bb, Lb, Qb, Yb) {
+      bb = (0, Hb.H)(bb), async function(bb, Lb, Qb, Yb, Vb) {
+        if (Vb && Vb.global) bb("event", Qb, Yb);
+        else {
+          const Vb = await Lb;
+          bb("event", Qb, Object.assign(Object.assign({}, Yb), {
+            send_to: Vb
+          }))
+        }
+      }(CL, OL[bb.app.options.appId], Lb, Qb, Yb).catch((bb => iL.error(bb)))
+    }
+
+    function YQ(bb) {
+      CL ? CL("consent", "update", bb) : oL(bb)
+    }
+    const VQ = "@firebase/analytics",
+      HQ = "0.10.0";
+    (0, Yb.A)(new Sb.f(TL, ((bb, Lb) => {
+      let {
+        options: Qb
+      } = Lb;
+      return WL(bb.getProvider("app").getImmediate(), bb.getProvider("installations-internal").getImmediate(), Qb)
+    }), "PUBLIC")), (0, Yb.A)(new Sb.f("analytics-internal", (function(bb) {
+      try {
+        const Lb = bb.getProvider(TL).getImmediate();
+        return {
+          logEvent: (bb, Qb, Yb) => QQ(Lb, bb, Qb, Yb)
+        }
+      } catch (Lb) {
+        throw lL.create("interop-component-reg-failed", {
+          reason: Lb
+        })
+      }
+    }), "PRIVATE")), (0, Yb.U)(VQ, HQ), (0, Yb.U)(VQ, HQ, "esm2017")
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

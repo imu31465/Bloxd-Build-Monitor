@@ -1,295 +1,2024 @@
 export const id = 671;
 export const ids = [671];
 export const modules = {
-  57036: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
+  57432: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => ib
     });
-    var KF = IF(43316);
-    const sF = "bumpFragment",
-      AF = "vec2 uvOffset=vec2(0.0,0.0);\n#if defined(BUMP) || defined(PARALLAX) || defined(DETAIL)\n#ifdef NORMALXYSCALE\nfloat normalScale=1.0;\n#elif defined(BUMP)\nfloat normalScale=vBumpInfos.y;\n#else\nfloat normalScale=1.0;\n#endif\n#if defined(TANGENT) && defined(NORMAL)\nmat3 TBN=vTBN;\n#elif defined(BUMP)\nvec2 TBNUV=gl_FrontFacing ? vBumpUV : -vBumpUV;mat3 TBN=cotangent_frame(normalW*normalScale,vPositionW,TBNUV,vTangentSpaceParams);\n#else\nvec2 TBNUV=gl_FrontFacing ? vDetailUV : -vDetailUV;mat3 TBN=cotangent_frame(normalW*normalScale,vPositionW,TBNUV,vec2(1.,1.));\n#endif\n#elif defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nmat3 TBN=vTBN;\n#else\nvec2 TBNUV=gl_FrontFacing ? vMainUV1 : -vMainUV1;mat3 TBN=cotangent_frame(normalW,vPositionW,TBNUV,vec2(1.,1.));\n#endif\n#endif\n#ifdef PARALLAX\nmat3 invTBN=transposeMat3(TBN);\n#ifdef PARALLAXOCCLUSION\nuvOffset=parallaxOcclusion(invTBN*-viewDirectionW,invTBN*normalW,vBumpUV,vBumpInfos.z);\n#else\nuvOffset=parallaxOffset(invTBN*viewDirectionW,vBumpInfos.z);\n#endif\n#endif\n#ifdef DETAIL\nvec4 detailColor=texture2D(detailSampler,vDetailUV+uvOffset);vec2 detailNormalRG=detailColor.wy*2.0-1.0;float detailNormalB=sqrt(1.-saturate(dot(detailNormalRG,detailNormalRG)));vec3 detailNormal=vec3(detailNormalRG,detailNormalB);\n#endif\n#ifdef BUMP\n#ifdef OBJECTSPACE_NORMALMAP\n#define CUSTOM_FRAGMENT_BUMP_FRAGMENT\nnormalW=normalize(TEXRD(bumpSampler,vBumpUV).xyz *2.0-1.0);normalW=normalize(mat3(normalMatrix)*normalW);\n#elif !defined(DETAIL)\nnormalW=perturbNormal(TBN,TEXRD(bumpSampler,vBumpUV+uvOffset).xyz,vBumpInfos.y);\n#else\nvec3 bumpNormal=TEXRD(bumpSampler,vBumpUV+uvOffset).xyz*2.0-1.0;\n#if DETAIL_NORMALBLENDMETHOD==0 \ndetailNormal.xy*=vDetailInfos.z;vec3 blendedNormal=normalize(vec3(bumpNormal.xy+detailNormal.xy,bumpNormal.z*detailNormal.z));\n#elif DETAIL_NORMALBLENDMETHOD==1 \ndetailNormal.xy*=vDetailInfos.z;bumpNormal+=vec3(0.0,0.0,1.0);detailNormal*=vec3(-1.0,-1.0,1.0);vec3 blendedNormal=bumpNormal*dot(bumpNormal,detailNormal)/bumpNormal.z-detailNormal;\n#endif\nnormalW=perturbNormalBase(TBN,blendedNormal,vBumpInfos.y);\n#endif\n#elif defined(DETAIL)\ndetailNormal.xy*=vDetailInfos.z;normalW=perturbNormalBase(TBN,detailNormal,vDetailInfos.z);\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
+    var Yb = Qb(40655),
+      Vb = Qb(40628),
+      Hb = Qb(44671),
+      Sb = Qb(44345),
+      rb = Qb(44115),
+      fb = Qb(42366),
+      mb = Qb(44326),
+      Ab = Qb(44362),
+      Fb = Qb(40638),
+      wb = Qb(44076),
+      Xb = Qb(44306),
+      Gb = Qb(44395);
+    class Tb {
+      get renderList() {
+        return this._renderList
+      }
+      set renderList(bb) {
+        this._renderList !== bb && (this._unObserveRenderList && (this._unObserveRenderList(), this._unObserveRenderList = null), bb && (this._unObserveRenderList = (0, Fb.e)(bb, this._renderListHasChanged)), this._renderList = bb)
+      }
+      get disableImageProcessing() {
+        return this._disableImageProcessing
+      }
+      set disableImageProcessing(bb) {
+        bb !== this._disableImageProcessing && (this._disableImageProcessing = bb, this._scene.markAllMaterialsAsDirty(64))
+      }
+      get disableDepthPrePass() {
+        return this._disableDepthPrePass
+      }
+      set disableDepthPrePass(bb) {
+        this._disableDepthPrePass = bb, this._renderingManager.disableDepthPrePass = bb
+      }
+      get name() {
+        return this._name
+      }
+      set name(bb) {
+        if (this._name !== bb) {
+          if (this._name = bb, this._sceneUBOs)
+            for (let bb = 0; bb < this._sceneUBOs.length; ++bb) this._sceneUBOs[bb].name = `Scene ubo #${bb} for ${this.name}`;
+          if (this._scene)
+            for (let bb = 0; bb < this._renderPassIds.length; ++bb) {
+              const Lb = this._renderPassIds[bb];
+              this._engine._renderPassNames[Lb] = `${this._name}#${bb}`
+            }
+        }
+      }
+      get renderPassIds() {
+        return this._renderPassIds
+      }
+      get currentRefreshId() {
+        return this._currentRefreshId
+      }
+      getActiveMeshes() {
+        return this._activeMeshes
+      }
+      setMaterialForRendering(bb, Lb) {
+        let Qb;
+        Qb = Array.isArray(bb) ? bb : [bb];
+        for (let Yb = 0; Yb < Qb.length; ++Yb)
+          for (let bb = 0; bb < this.options.numPasses; ++bb) {
+            let Vb = Qb[Yb];
+            Qb[Yb].P_ && (Vb = Qb[Yb].rFb), Vb.setMaterialForRenderPass(this._renderPassIds[bb], void 0 !== Lb ? Array.isArray(Lb) ? Lb[bb] : Lb : void 0)
+          }
+      }
+      _freezeActiveMeshes(bb) {
+        this._freezeActiveMeshesCancel = (0, wb.f)((() => this._checkReadiness()), (() => {
+          if (this._freezeActiveMeshesCancel = null, bb)
+            for (let bb = 0; bb < this._activeMeshes.length; bb++) this._activeMeshes.data[bb]._freeze();
+          this._prepareRenderingManager(0, !0), this._isFrozen = !0
+        }), ((bb, Lb) => {
+          this._freezeActiveMeshesCancel = null, Lb ? (fb.d.Error("ObjectRenderer: Timeout while waiting for the renderer to be ready."), bb && fb.d.Error(bb)) : (fb.d.Error("ObjectRenderer: An unexpected error occurred while waiting for the renderer to be ready."), bb && (fb.d.Error(bb), bb.stack && fb.d.Error(bb.stack)))
+        }))
+      }
+      _unfreezeActiveMeshes() {
+        this._freezeActiveMeshesCancel?.(), this._freezeActiveMeshesCancel = null;
+        for (let bb = 0; bb < this._activeMeshes.length; bb++) this._activeMeshes.data[bb]._unFreeze();
+        this._isFrozen = !1
+      }
+      constructor(bb, Lb, Qb) {
+        this._unObserveRenderList = null, this._renderListHasChanged = (bb, Lb) => {
+          const Qb = this._renderList ? this._renderList.length : 0;
+          if (0 === Lb && Qb > 0 || 0 === Qb)
+            for (const Yb of this._scene.meshes) Yb._markSubMeshesAsLightDirty()
+        }, this.particleSystemList = null, this.spriteManagerList = null, this.getCustomRenderList = null, this.renderMeshes = !0, this.renderDepthOnlyMeshes = !0, this.renderOpaqueMeshes = !0, this.renderAlphaTestMeshes = !0, this.renderTransparentMeshes = !0, this.renderParticles = !0, this.renderSprites = !1, this.forceLayerMaskCheck = !1, this.enableBoundingBoxRendering = !1, this.enableOutlineRendering = !0, this._disableImageProcessing = !1, this.dontSetTransformationMatrix = !1, this._disableDepthPrePass = !1, this.onBeforeRenderObservable = new Yb.c, this.onAfterRenderObservable = new Yb.c, this.onBeforeRenderingManagerRenderObservable = new Yb.c, this.onAfterRenderingManagerRenderObservable = new Yb.c, this.onInitRenderingObservable = new Yb.c, this.onFinishRenderingObservable = new Yb.c, this.onFastPathRenderObservable = new Yb.c, this._currentRefreshId = -1, this._refreshRate = 1, this._currentApplyByPostProcessSetting = !1, this._activeMeshes = new Xb.f(256), this._activeBoundingBoxes = new Xb.f(32), this._currentFrameId = -1, this._currentSceneUBOIndex = 0, this._isFrozen = !1, this._freezeActiveMeshesCancel = null, this._currentSceneCamera = null, this.name = bb, this._scene = Lb, this._engine = this._scene.MG(), this._useUBO = this._engine.supportsUniformBuffers, this.renderList = [], this._renderPassIds = [], this.options = {
+          numPasses: 1,
+          doNotChangeAspectRatio: !0,
+          enableClusteredLights: !1,
+          ...Qb
+        }, this._createRenderPassId(), this.renderPassId = this._renderPassIds[0], this._renderingManager = new Ab.d(Lb), this._renderingManager._useSceneAutoClearSetup = !0, this.options.enableClusteredLights && this.onInitRenderingObservable.add((() => {
+          for (const bb of this._scene.lights) bb.getTypeID() === Gb.c.LIGHTTYPEID_CLUSTERED_CONTAINER && bb.isSupported && bb._updateBatches(this.activeCamera).render()
+        })), this._scene.addObjectRenderer(this)
+      }
+      _releaseRenderPassId() {
+        for (let bb = 0; bb < this.options.numPasses; ++bb) this._engine.releaseRenderPassId(this._renderPassIds[bb]);
+        this._renderPassIds.length = 0
+      }
+      _createRenderPassId() {
+        this._releaseRenderPassId();
+        for (let bb = 0; bb < this.options.numPasses; ++bb) this._renderPassIds[bb] = this._engine.createRenderPassId(`${this.name}#${bb}`)
+      }
+      _createSceneUBO(bb, Lb) {
+        const Qb = this._scene.MG(),
+          Yb = new mb.b(Qb, void 0, Lb, bb, void 0, !1);
+        return Yb.addUniform("viewProjection", 16), Lb && Yb.addUniform("viewProjectionR", 16), Yb.addUniform("view", 16), Yb.addUniform("projection", 16), Yb.addUniform("vEyePosition", 4), Yb.addUniform("inverseProjection", 16), Yb
+      }
+      _getSceneUBO() {
+        this._currentFrameId !== this._engine.frameId && (this._currentSceneUBOIndex = 0, this._currentFrameId = this._engine.frameId), this._sceneUBOs || (this._sceneUBOs = [], this._sceneUBOIsMultiview = []);
+        const bb = this._engine._currentRenderTarget,
+          Lb = !(!bb || !bb.texture?.isMultiview) || !!this._scene._multiviewSceneUboIsActive;
+        if (this._currentSceneUBOIndex >= this._sceneUBOs.length) {
+          const bb = this._sceneUBOs.length;
+          this._sceneUBOs.push(this._createSceneUBO(`Scene ubo #${bb} for ${this.name}`, Lb)), this._sceneUBOIsMultiview.push(Lb)
+        } else this._sceneUBOIsMultiview[this._currentSceneUBOIndex] !== Lb && (this._sceneUBOs[this._currentSceneUBOIndex].dispose(), this._sceneUBOs[this._currentSceneUBOIndex] = this._createSceneUBO(`Scene ubo #${this._currentSceneUBOIndex} for ${this.name}`, Lb), this._sceneUBOIsMultiview[this._currentSceneUBOIndex] = Lb);
+        const Qb = this._sceneUBOs[this._currentSceneUBOIndex++];
+        return Qb.unbindEffect(), Qb
+      }
+      resetRefreshCounter() {
+        this._currentRefreshId = -1
+      }
+      get refreshRate() {
+        return this._refreshRate
+      }
+      set refreshRate(bb) {
+        this._refreshRate = bb, this.resetRefreshCounter()
+      }
+      shouldRender() {
+        return !!this._engine.snapshotRendering || (-1 === this._currentRefreshId || this.refreshRate === this._currentRefreshId ? (this._currentRefreshId = 1, !0) : (this._currentRefreshId++, !1))
+      }
+      isReadyForRendering(bb, Lb) {
+        this.prepareRenderList(), this.initRender(bb, Lb);
+        const Qb = this._checkReadiness();
+        return this.finishRender(), Qb
+      }
+      prepareRenderList() {
+        const bb = this._scene;
+        if (this._waitingRenderList) {
+          if (!this.renderListPredicate) {
+            this.renderList = [];
+            for (let Lb = 0; Lb < this._waitingRenderList.length; Lb++) {
+              const Qb = this._waitingRenderList[Lb],
+                Yb = bb.getMeshById(Qb);
+              Yb && this.renderList.push(Yb)
+            }
+          }
+          this._waitingRenderList = void 0
+        }
+        if (this.renderListPredicate) {
+          this.renderList ? this.renderList.length = 0 : this.renderList = [];
+          const bb = this._scene.meshes;
+          for (let Lb = 0; Lb < bb.length; Lb++) {
+            const Qb = bb[Lb];
+            this.renderListPredicate(Qb) && this.renderList.push(Qb)
+          }
+        }
+        this._currentApplyByPostProcessSetting = this._scene.imageProcessingConfiguration.applyByPostProcess, this._disableImageProcessing && (this._scene.imageProcessingConfiguration._applyByPostProcess = this._disableImageProcessing)
+      }
+      initRender(bb, Lb) {
+        const Qb = this.activeCamera ?? this._scene.activeCamera;
+        this._currentSceneCamera = this._scene.activeCamera, this._useUBO && (this._currentSceneUBO = this._scene.getSceneUniformBuffer(), this._currentSceneUBO.unbindEffect(), this._scene.setSceneUniformBuffer(this._getSceneUBO())), this.onInitRenderingObservable.notifyObservers(this), Qb && (this.dontSetTransformationMatrix || this._scene.setTransformMatrix(Qb.getViewMatrix(), Qb.getProjectionMatrix(!0)), this._scene._activeCamera = Qb, this._engine.setViewport(Qb.rigParent ? Qb.rigParent.viewport : Qb.viewport, bb, Lb)), this._useUBO && this._scene.finalizeSceneUbo(), this._defaultRenderListPrepared = !1
+      }
+      finishRender() {
+        const bb = this._scene;
+        this._useUBO && this._scene.setSceneUniformBuffer(this._currentSceneUBO), this._disableImageProcessing && (bb.imageProcessingConfiguration._applyByPostProcess = this._currentApplyByPostProcessSetting), bb._activeCamera = this._currentSceneCamera, this._currentSceneCamera && (this.activeCamera && this.activeCamera !== bb.activeCamera && bb.setTransformMatrix(this._currentSceneCamera.getViewMatrix(), this._currentSceneCamera.getProjectionMatrix(!0)), this._engine.setViewport(this._currentSceneCamera.viewport)), bb.resetCachedMaterial(), this.onFinishRenderingObservable.notifyObservers(this)
+      }
+      render() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Qb = this._engine.currentRenderPassId;
+        this._engine.currentRenderPassId = this._renderPassIds[bb], this.onBeforeRenderObservable.notifyObservers(bb);
+        if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) this.onFastPathRenderObservable.notifyObservers(bb);
+        else {
+          const Lb = this._prepareRenderingManager(bb),
+            Qb = this._scene.getOutlineRenderer?.(),
+            Yb = Qb?.enabled;
+          Qb && (Qb.enabled = this.enableOutlineRendering), this.onBeforeRenderingManagerRenderObservable.notifyObservers(bb), this._renderingManager.render(this.customRenderFunction, Lb, this.renderParticles, this.renderSprites, this.renderDepthOnlyMeshes, this.renderOpaqueMeshes, this.renderAlphaTestMeshes, this.renderTransparentMeshes, this.customRenderTransparentSubMeshes, this.spriteManagerList), this.onAfterRenderingManagerRenderObservable.notifyObservers(bb), Qb && (Qb.enabled = Yb)
+        }
+        Lb || this.onAfterRenderObservable.notifyObservers(bb), this._engine.currentRenderPassId = Qb
+      }
+      _checkReadiness() {
+        const bb = this._scene,
+          Lb = this._engine.currentRenderPassId;
+        let Qb = !0;
+        bb.getViewMatrix() || bb.updateTransformMatrix();
+        const Yb = this.options.numPasses;
+        for (let Vb = 0; Vb < Yb && Qb; Vb++) {
+          const Lb = this.renderList ? this.renderList : bb.frameGraph ? bb.meshes : bb.getActiveMeshes().data,
+            Hb = this.renderList || bb.frameGraph ? Lb.length : bb.getActiveMeshes().length;
+          this._engine.currentRenderPassId = this._renderPassIds[Vb], this.onBeforeRenderObservable.notifyObservers(Vb);
+          let Sb = null,
+            rb = Hb;
+          this.getCustomRenderList && (Sb = this.getCustomRenderList(Vb, Lb, Hb), Sb && (rb = Sb.length)), Sb || (Sb = Lb), this.options.doNotChangeAspectRatio || bb.updateTransformMatrix(!0);
+          for (let bb = 0; bb < rb && Qb; ++bb) {
+            const Lb = Sb[bb];
+            if (!Lb.isEnabled() || Lb.isBlocked || !Lb.isVisible || !Lb.bC) continue;
+            if (this.customIsReadyFunction) {
+              if (!this.customIsReadyFunction(Lb, this.refreshRate, !0)) {
+                Qb = !1;
+                continue
+              }
+            } else if (!Lb.isReady(!0)) {
+              Qb = !1;
+              continue
+            }
+            let Yb = Lb._edgesRenderer,
+              Vb = Lb.hasThinInstances;
+            if (Lb.P_) {
+              const bb = Lb.rFb;
+              bb.edgesShareWithInstances && bb._edgesRenderer?.isEnabled && (Yb = bb._edgesRenderer, Vb = !0)
+            } else Lb.SFb && Lb.edgesShareWithInstances && (Vb = !0);
+            !this.customRenderFunction && this.renderOpaqueMeshes && Yb?.isEnabled && (Yb.isReady(Vb) || (Qb = !1))
+          }
+          if (this.renderParticles && bb.particlesEnabled) {
+            const Lb = this.particleSystemList || bb.YC;
+            for (const bb of Lb) bb.isReady() || (Qb = !1)
+          }
+          if (this.renderSprites && bb.spritesEnabled) {
+            const Lb = this.spriteManagerList || bb.spriteManagers;
+            if (Lb)
+              for (const Yb of Lb) bb.activeCamera && 0 === (Yb.layerMask & bb.activeCamera.layerMask) || Yb.isReady && !Yb.isReady() && (Qb = !1)
+          }
+          this.onAfterRenderObservable.notifyObservers(Vb), Yb > 1 && (bb.incrementRenderId(), bb.resetCachedMaterial())
+        }
+        return this._engine.currentRenderPassId = Lb, Qb
+      }
+      _prepareRenderingManager() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Qb = this._scene;
+        let Yb, Vb, Hb = null;
+        const Sb = this.renderList ? this.renderList : Qb.frameGraph ? Qb.meshes : Qb.getActiveMeshes().data,
+          rb = this.renderList || Qb.frameGraph ? Sb.length : Qb.getActiveMeshes().length;
+        if (this.getCustomRenderList && (Hb = this.getCustomRenderList(bb, Sb, rb)), Hb) Yb = Hb.length, Vb = this.forceLayerMaskCheck;
+        else {
+          if (this._defaultRenderListPrepared && !Lb && !this._engine.isWebGPU) return Sb;
+          this._defaultRenderListPrepared = !0, Hb = Sb, Yb = rb, Vb = !this.renderList || this.forceLayerMaskCheck
+        }
+        const fb = Qb.activeCamera,
+          mb = this.cameraForLOD ?? fb,
+          Ab = Qb.getBoundingBoxRenderer?.();
+        if (Qb._activeMeshesFrozen && this._isFrozen) {
+          if (this._renderingManager.resetSprites(), this.enableBoundingBoxRendering && Ab) {
+            Ab.reset();
+            for (let bb = 0; bb < this._activeBoundingBoxes.length; bb++) {
+              const Lb = this._activeBoundingBoxes.data[bb];
+              Ab.renderList.push(Lb)
+            }
+          }
+          return Hb
+        }
+        if (this._renderingManager.reset(), this._activeMeshes.reset(), this._activeBoundingBoxes.reset(), Ab && Ab.reset(), this.renderMeshes) {
+          const bb = Qb.getRenderId(),
+            Lb = Qb.getFrameId();
+          for (let Sb = 0; Sb < Yb; Sb++) {
+            const Yb = Hb[Sb];
+            if (Yb && !Yb.isBlocked) {
+              if (this.customIsReadyFunction) {
+                if (!this.customIsReadyFunction(Yb, this.refreshRate, !1)) {
+                  this.resetRefreshCounter();
+                  continue
+                }
+              } else if (!Yb.isReady(0 === this.refreshRate)) {
+                this.resetRefreshCounter();
+                continue
+              }
+              let Hb, Sb;
+              if (mb) {
+                const bb = Yb._internalAbstractMeshDataInfo._currentLOD.get(mb);
+                bb && bb[1] === Lb ? Hb = bb[0] : (Hb = Qb.customLODSelector ? Qb.customLODSelector(Yb, mb) : Yb.getLOD(mb), bb ? (bb[0] = Hb, bb[1] = Lb) : Yb._internalAbstractMeshDataInfo._currentLOD.set(mb, [Hb, Lb]))
+              } else Hb = Yb;
+              if (!Hb) continue;
+              if (Hb !== Yb && 0 !== Hb.billboardMode && Hb.computeWorldMatrix(), Hb._preActivateForIntermediateRendering(bb), Sb = !(!Vb || !fb) && 0 === (Yb.layerMask & fb.layerMask), Yb.isEnabled() && Yb.isVisible && Yb.bC && !Sb) {
+                if (this._activeMeshes.push(Yb), Hb._internalAbstractMeshDataInfo._wasActiveLastFrame = !0, Hb !== Yb && Hb._activate(bb, !0), this.enableBoundingBoxRendering && Ab && Ab._preActiveMesh(Yb), Yb._activate(bb, !0) && Yb.bC.length) {
+                  Yb.P_ ? Yb._internalAbstractMeshDataInfo._actAsRegularMesh && (Hb = Yb) : Hb._internalAbstractMeshDataInfo._onlyForInstancesIntermediate = !1, Hb._internalAbstractMeshDataInfo._isActiveIntermediate = !0, Qb._prepareSkeleton(Hb);
+                  for (let bb = 0; bb < Hb.bC.length; bb++) {
+                    const Lb = Hb.bC[bb];
+                    this.enableBoundingBoxRendering && Ab && Ab._evaluateSubMesh(Yb, Lb), this._renderingManager.dispatch(Lb, Hb)
+                  }
+                }
+                Yb._postActivate()
+              }
+            }
+          }
+        }
+        if (this.enableBoundingBoxRendering && Ab && Lb)
+          for (let Fb = 0; Fb < Ab.renderList.length; Fb++) {
+            const bb = Ab.renderList.data[Fb];
+            this._activeBoundingBoxes.push(bb)
+          }
+        if (this._scene.particlesEnabled && this.renderParticles) {
+          this._scene.onBeforeParticlesRenderingObservable.notifyObservers(this._scene);
+          const bb = this.particleSystemList || Qb.YC;
+          for (let Lb = 0; Lb < bb.length; Lb++) {
+            const Qb = bb[Lb],
+              Yb = Qb.emitter;
+            Qb.isStarted() && Yb && (!Yb.position || Yb.isEnabled()) && this._renderingManager.dispatchParticles(Qb)
+          }
+          this._scene.onAfterParticlesRenderingObservable.notifyObservers(this._scene)
+        }
+        return Hb
+      }
+      get renderingManager() {
+        return this._renderingManager
+      }
+      setRenderingOrder(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this._renderingManager.setRenderingOrder(bb, Lb, Qb, Yb)
+      }
+      setRenderingAutoClearDepthStencil(bb, Lb) {
+        let Qb = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+          Yb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._renderingManager.setRenderingAutoClearDepthStencil(bb, Lb, Qb, Yb), this._renderingManager._useSceneAutoClearSetup = !1
+      }
+      clone() {
+        const bb = new Tb(this.name, this._scene, this.options);
+        return this.renderList && (bb.renderList = this.renderList.slice(0)), bb
+      }
+      dispose() {
+        const bb = this.renderList ? this.renderList : this._scene.getActiveMeshes().data,
+          Lb = this.renderList ? this.renderList.length : this._scene.getActiveMeshes().length;
+        for (let Qb = 0; Qb < Lb; Qb++) {
+          const Lb = bb[Qb];
+          Lb && void 0 !== Lb.getMaterialForRenderPass(this.renderPassId) && Lb.setMaterialForRenderPass(this.renderPassId, void 0)
+        }
+        if (this.onInitRenderingObservable.clear(), this.onFinishRenderingObservable.clear(), this.onBeforeRenderObservable.clear(), this.onAfterRenderObservable.clear(), this.onBeforeRenderingManagerRenderObservable.clear(), this.onAfterRenderingManagerRenderObservable.clear(), this.onFastPathRenderObservable.clear(), this._releaseRenderPassId(), this.renderList = null, this._sceneUBOs)
+          for (const Qb of this._sceneUBOs) Qb.dispose();
+        this._sceneUBOs = void 0, this._scene.removeObjectRenderer(this)
+      }
+      _rebuild() {
+        this.refreshRate === Tb.REFRESHRATE_RENDER_ONCE && (this.refreshRate = Tb.REFRESHRATE_RENDER_ONCE)
+      }
+      freeRenderingGroups() {
+        this._renderingManager && this._renderingManager.freeRenderingGroups()
+      }
     }
-  },
-  57011: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF
-    });
-    var KF = IF(43316);
-    IF(56974);
-    const sF = "bumpFragmentFunctions",
-      AF = "#if defined(BUMP)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_SAMPLERNAME_,bump)\n#endif\n#if defined(DETAIL)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_SAMPLERNAME_,detail)\n#endif\n#if defined(BUMP) && defined(PARALLAX)\nconst float minSamples=4.;const float maxSamples=15.;const int iMaxSamples=15;vec2 parallaxOcclusion(vec3 vViewDirCoT,vec3 vNormalCoT,vec2 texCoord,float parallaxScale) {float parallaxLimit=length(vViewDirCoT.xy)/vViewDirCoT.z;parallaxLimit*=parallaxScale;vec2 vOffsetDir=normalize(vViewDirCoT.xy);vec2 vMaxOffset=vOffsetDir*parallaxLimit;float numSamples=maxSamples+(dot(vViewDirCoT,vNormalCoT)*(minSamples-maxSamples));float stepSize=1.0/numSamples;float currRayHeight=1.0;vec2 vCurrOffset=vec2(0,0);vec2 vLastOffset=vec2(0,0);float lastSampledHeight=1.0;float currSampledHeight=1.0;bool keepWorking=true;for (int i=0; i<iMaxSamples; i++)\n{currSampledHeight=texture2D(bumpSampler,texCoord+vCurrOffset).w;if (!keepWorking)\n{}\nelse if (currSampledHeight>currRayHeight)\n{float delta1=currSampledHeight-currRayHeight;float delta2=(currRayHeight+stepSize)-lastSampledHeight;float ratio=delta1/(delta1+delta2);vCurrOffset=(ratio)* vLastOffset+(1.0-ratio)*vCurrOffset;keepWorking=false;}\nelse\n{currRayHeight-=stepSize;vLastOffset=vCurrOffset;\n#ifdef PARALLAX_RHS\nvCurrOffset-=stepSize*vMaxOffset;\n#else\nvCurrOffset+=stepSize*vMaxOffset;\n#endif\nlastSampledHeight=currSampledHeight;}}\nreturn vCurrOffset;}\nvec2 parallaxOffset(vec3 viewDir,float heightScale)\n{float height=texture2D(bumpSampler,vBumpUV).w;vec2 texCoordOffset=heightScale*viewDir.xy*height;\n#ifdef PARALLAX_RHS\nreturn texCoordOffset;\n#else\nreturn -texCoordOffset;\n#endif\n}\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
+    Tb.REFRESHRATE_RENDER_ONCE = 0, Tb.REFRESHRATE_RENDER_ONEVERYFRAME = 1, Tb.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = 2;
+    var kb = Qb(44066);
+    class ib extends Hb.f {
+      get renderListPredicate() {
+        return this._objectRenderer.renderListPredicate
+      }
+      set renderListPredicate(bb) {
+        this._objectRenderer.renderListPredicate = bb
+      }
+      get renderList() {
+        return this._objectRenderer.renderList
+      }
+      set renderList(bb) {
+        this._objectRenderer.renderList = bb
+      }
+      get particleSystemList() {
+        return this._objectRenderer.particleSystemList
+      }
+      set particleSystemList(bb) {
+        this._objectRenderer.particleSystemList = bb
+      }
+      get getCustomRenderList() {
+        return this._objectRenderer.getCustomRenderList
+      }
+      set getCustomRenderList(bb) {
+        this._objectRenderer.getCustomRenderList = bb
+      }
+      get renderParticles() {
+        return this._objectRenderer.renderParticles
+      }
+      set renderParticles(bb) {
+        this._objectRenderer.renderParticles = bb
+      }
+      get renderSprites() {
+        return this._objectRenderer.renderSprites
+      }
+      set renderSprites(bb) {
+        this._objectRenderer.renderSprites = bb
+      }
+      get enableBoundingBoxRendering() {
+        return this._objectRenderer.enableBoundingBoxRendering
+      }
+      set enableBoundingBoxRendering(bb) {
+        this._objectRenderer.enableBoundingBoxRendering = bb
+      }
+      get enableOutlineRendering() {
+        return this._objectRenderer.enableOutlineRendering
+      }
+      set enableOutlineRendering(bb) {
+        this._objectRenderer.enableOutlineRendering = bb
+      }
+      get forceLayerMaskCheck() {
+        return this._objectRenderer.forceLayerMaskCheck
+      }
+      set forceLayerMaskCheck(bb) {
+        this._objectRenderer.forceLayerMaskCheck = bb
+      }
+      get activeCamera() {
+        return this._objectRenderer.activeCamera
+      }
+      set activeCamera(bb) {
+        this._objectRenderer.activeCamera = bb
+      }
+      get cameraForLOD() {
+        return this._objectRenderer.cameraForLOD
+      }
+      set cameraForLOD(bb) {
+        this._objectRenderer.cameraForLOD = bb
+      }
+      get disableImageProcessing() {
+        return this._objectRenderer.disableImageProcessing
+      }
+      set disableImageProcessing(bb) {
+        this._objectRenderer.disableImageProcessing = bb
+      }
+      get customIsReadyFunction() {
+        return this._objectRenderer.customIsReadyFunction
+      }
+      set customIsReadyFunction(bb) {
+        this._objectRenderer.customIsReadyFunction = bb
+      }
+      get customRenderFunction() {
+        return this._objectRenderer.customRenderFunction
+      }
+      set customRenderFunction(bb) {
+        this._objectRenderer.customRenderFunction = bb
+      }
+      get postProcesses() {
+        return this._postProcesses
+      }
+      get _prePassEnabled() {
+        return !!this._prePassRenderTarget && this._prePassRenderTarget.enabled
+      }
+      set onAfterUnbind(bb) {
+        this._onAfterUnbindObserver && this.onAfterUnbindObservable.remove(this._onAfterUnbindObserver), this._onAfterUnbindObserver = this.onAfterUnbindObservable.add(bb)
+      }
+      get onBeforeRenderObservable() {
+        return this._objectRenderer.onBeforeRenderObservable
+      }
+      set onBeforeRender(bb) {
+        this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(bb)
+      }
+      get onAfterRenderObservable() {
+        return this._objectRenderer.onAfterRenderObservable
+      }
+      set onAfterRender(bb) {
+        this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(bb)
+      }
+      set onClear(bb) {
+        this._onClearObserver && this.onClearObservable.remove(this._onClearObserver), this._onClearObserver = this.onClearObservable.add(bb)
+      }
+      get _waitingRenderList() {
+        return this._objectRenderer._waitingRenderList
+      }
+      set _waitingRenderList(bb) {
+        this._objectRenderer._waitingRenderList = bb
+      }
+      get renderPassId() {
+        return this._objectRenderer.renderPassId
+      }
+      get renderPassIds() {
+        return this._objectRenderer.renderPassIds
+      }
+      get currentRefreshId() {
+        return this._objectRenderer.currentRefreshId
+      }
+      setMaterialForRendering(bb, Lb) {
+        this._objectRenderer.setMaterialForRendering(bb, Lb)
+      }
+      get isMulti() {
+        return this._renderTarget?.isMulti ?? !1
+      }
+      get renderTargetOptions() {
+        return this._renderTargetOptions
+      }
+      get renderTarget() {
+        return this._renderTarget
+      }
+      _onRatioRescale() {
+        this._sizeRatio && this.resize(this._initialSizeParameter)
+      }
+      set boundingBoxSize(bb) {
+        if (this._boundingBoxSize && this._boundingBoxSize.equals(bb)) return;
+        this._boundingBoxSize = bb;
+        const Lb = this.N_();
+        Lb && Lb.markAllMaterialsAsDirty(1)
+      }
+      get boundingBoxSize() {
+        return this._boundingBoxSize
+      }
+      get depthStencilTexture() {
+        return this._renderTarget?._depthStencilTexture ?? null
+      }
+      constructor(bb, Lb, Qb) {
+        let Sb, rb, mb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Ab = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          Fb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          wb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          Xb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Hb.f.TRILINEAR_SAMPLINGMODE,
+          Gb = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          kb = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+          ib = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+          ab = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 5,
+          lb = arguments.length > 12 && void 0 !== arguments[12] && arguments[12],
+          Nb = arguments.length > 13 ? arguments[13] : void 0,
+          sb = arguments.length > 14 ? arguments[14] : void 0,
+          xb = arguments.length > 15 && void 0 !== arguments[15] && arguments[15],
+          zb = arguments.length > 16 && void 0 !== arguments[16] && arguments[16],
+          Pb = !0,
+          gb = !1;
+        if ("object" === typeof mb) {
+          const bb = mb;
+          mb = !!bb.generateMipMaps, Ab = bb.doNotChangeAspectRatio ?? !0, Fb = bb.type ?? 0, wb = !!bb.isCube, Xb = bb.samplingMode ?? Hb.f.TRILINEAR_SAMPLINGMODE, Gb = bb.generateDepthBuffer ?? !0, kb = !!bb.generateStencilBuffer, ib = !!bb.isMulti, ab = bb.format ?? 5, lb = !!bb.delayAllocation, Nb = bb.samples, sb = bb.creationFlags, xb = !!bb.noColorAttachment, zb = !!bb.useSRGBBuffer, Sb = bb.colorAttachment, Pb = bb.gammaSpace ?? Pb, rb = bb.existingObjectRenderer, gb = !!bb.enableClusteredLights
+        }
+        if (super(null, Qb, !mb, void 0, Xb, void 0, void 0, void 0, void 0, ab), this.ignoreCameraViewport = !1, this.onBeforeBindObservable = new Yb.c, this.onAfterUnbindObservable = new Yb.c, this.onClearObservable = new Yb.c, this.onResizeObservable = new Yb.c, this._cleared = !1, this.skipInitialClear = !1, this._samples = 1, this._canRescale = !0, this._renderTarget = null, this._dontDisposeObjectRenderer = !1, this.boundingBoxPosition = Vb.l.Zero(), this._disableEngineStages = !1, this._dumpToolsLoading = !1, !(Qb = this.N_())) return;
+        const Jb = this.N_().MG();
+        this._gammaSpace = Pb, this._coordinatesMode = Hb.f.PROJECTION_MODE, this.name = bb, this.isRenderTarget = !0, this._initialSizeParameter = Lb, this._dontDisposeObjectRenderer = !!rb, this._processSizeParameter(Lb), this._objectRenderer = rb ?? new Tb(bb, Qb, {
+          numPasses: wb ? 6 : this.getRenderLayers() || 1,
+          doNotChangeAspectRatio: Ab,
+          enableClusteredLights: gb
+        }), this._onBeforeRenderingManagerRenderObserver = this._objectRenderer.onBeforeRenderingManagerRenderObservable.add((() => {
+          const bb = this._scene;
+          if (!this._disableEngineStages)
+            for (const Lb of bb._beforeRenderTargetClearStage) Lb.action(this, this._currentFaceIndex, this._currentLayer);
+          if (this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(Jb) : this.skipInitialClear || Jb.clear(this.clearColor ?? bb.clearColor, !0, !0, !0), this._doNotChangeAspectRatio || bb.updateTransformMatrix(!0), !this._disableEngineStages)
+            for (const Lb of bb._beforeRenderTargetDrawStage) Lb.action(this, this._currentFaceIndex, this._currentLayer);
+          Jb._debugPushGroup && Jb._debugPushGroup(`Render to ${this.name} (face #${this._currentFaceIndex} layer #${this._currentLayer})`)
+        })), this._onAfterRenderingManagerRenderObserver = this._objectRenderer.onAfterRenderingManagerRenderObservable.add((() => {
+          if (Jb._debugPopGroup && Jb._debugPopGroup(), !this._disableEngineStages)
+            for (const Lb of this._scene._afterRenderTargetDrawStage) Lb.action(this, this._currentFaceIndex, this._currentLayer);
+          const bb = this._texture?.generateMipMaps ?? !1;
+          if (this._texture && (this._texture.generateMipMaps = !1), this._postProcessManager ? this._postProcessManager._finalizeFrame(!1, this._renderTarget ?? void 0, this._currentFaceIndex, this._postProcesses, this.ignoreCameraViewport) : this._currentUseCameraPostProcess && this._scene.postProcessManager._finalizeFrame(!1, this._renderTarget ?? void 0, this._currentFaceIndex), !this._disableEngineStages)
+            for (const Lb of this._scene._afterRenderTargetPostProcessStage) Lb.action(this, this._currentFaceIndex, this._currentLayer);
+          this._texture && (this._texture.generateMipMaps = bb), this._doNotChangeAspectRatio || this._scene.updateTransformMatrix(!0), this._currentDumpForDebug && (this._dumpTools ? this._dumpTools.DumpFramebuffer(this.getRenderWidth(), this.getRenderHeight(), Jb) : fb.d.Error("dumpTools module is still being loaded. To speed up the process import dump tools directly in your project"))
+        })), this._onFastPathRenderObserver = this._objectRenderer.onFastPathRenderObservable.add((() => {
+          this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(Jb) : this.skipInitialClear || Jb.clear(this.clearColor || this._scene.clearColor, !0, !0, !0)
+        })), this._resizeObserver = Jb.onResizeObservable.add((() => {})), this._generateMipMaps = !!mb, this._doNotChangeAspectRatio = Ab, ib || (this._renderTargetOptions = {
+          generateMipMaps: mb,
+          type: Fb,
+          format: this._format ?? void 0,
+          samplingMode: this.samplingMode,
+          generateDepthBuffer: Gb,
+          generateStencilBuffer: kb,
+          samples: Nb,
+          creationFlags: sb,
+          noColorAttachment: xb,
+          useSRGBBuffer: zb,
+          colorAttachment: Sb,
+          label: this.name
+        }, this.samplingMode === Hb.f.NEAREST_SAMPLINGMODE && (this.wrapU = Hb.f.CLAMP_ADDRESSMODE, this.wrapV = Hb.f.CLAMP_ADDRESSMODE), lb || (wb ? (this._renderTarget = Qb.MG().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions), this.coordinatesMode = Hb.f.INVCUBIC_MODE, this._textureMatrix = Vb.c.Identity()) : this._renderTarget = Qb.MG().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== Nb && (this.samples = Nb)))
+      }
+      createDepthStencilTexture() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 14,
+          Hb = arguments.length > 5 ? arguments[5] : void 0;
+        this._renderTarget?.createDepthStencilTexture(bb, Lb, Qb, Yb, Vb, Hb)
+      }
+      _processSizeParameter(bb) {
+        if (bb.ratio) {
+          this._sizeRatio = bb.ratio;
+          const Lb = this._getEngine();
+          this._size = {
+            width: this._bestReflectionRenderTargetDimension(Lb.getRenderWidth(), this._sizeRatio),
+            height: this._bestReflectionRenderTargetDimension(Lb.getRenderHeight(), this._sizeRatio)
+          }
+        } else this._size = bb
+      }
+      get samples() {
+        return this._renderTarget?.samples ?? this._samples
+      }
+      set samples(bb) {
+        this._renderTarget && (this._samples = this._renderTarget.setSamples(bb))
+      }
+      addPostProcess(bb) {
+        if (!this._postProcessManager) {
+          const bb = this.N_();
+          if (!bb) return;
+          this._postProcessManager = new Sb.c(bb), this._postProcesses = new Array
+        }
+        this._postProcesses.push(bb), this._postProcesses[0].autoClear = !1
+      }
+      clearPostProcesses() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (this._postProcesses) {
+          if (bb)
+            for (const bb of this._postProcesses) bb.dispose();
+          this._postProcesses = []
+        }
+      }
+      removePostProcess(bb) {
+        if (!this._postProcesses) return;
+        const Lb = this._postProcesses.indexOf(bb); - 1 !== Lb && (this._postProcesses.splice(Lb, 1), this._postProcesses.length > 0 && (this._postProcesses[0].autoClear = !1))
+      }
+      resetRefreshCounter() {
+        this._objectRenderer.resetRefreshCounter()
+      }
+      get refreshRate() {
+        return this._objectRenderer.refreshRate
+      }
+      set refreshRate(bb) {
+        this._objectRenderer.refreshRate = bb
+      }
+      _shouldRender() {
+        return this._objectRenderer.shouldRender()
+      }
+      getRenderSize() {
+        return this.getRenderWidth()
+      }
+      getRenderWidth() {
+        return this._size.width ? this._size.width : this._size
+      }
+      getRenderHeight() {
+        return this._size.width ? this._size.height : this._size
+      }
+      getRenderLayers() {
+        const bb = this._size.layers;
+        if (bb) return bb;
+        const Lb = this._size.depth;
+        return Lb || 0
+      }
+      disableRescaling() {
+        this._canRescale = !1
+      }
+      get canRescale() {
+        return this._canRescale
+      }
+      scale(bb) {
+        const Lb = Math.max(1, this.getRenderSize() * bb);
+        this.resize(Lb)
+      }
+      getReflectionTextureMatrix() {
+        return this.isCube ? this._textureMatrix : super.getReflectionTextureMatrix()
+      }
+      resize(bb) {
+        const Lb = this.isCube;
+        this._renderTarget?.dispose(), this._renderTarget = null;
+        const Qb = this.N_();
+        Qb && (this._processSizeParameter(bb), this._renderTarget = Lb ? Qb.MG().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions) : Qb.MG().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== this._renderTargetOptions.samples && (this.samples = this._renderTargetOptions.samples), this.onResizeObservable.hasObservers() && this.onResizeObservable.notifyObservers(this))
+      }
+      render() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._render(bb, Lb)
+      }
+      isReadyForRendering() {
+        this._dumpToolsLoading || (this._dumpToolsLoading = !0, Promise.resolve().then((() => Qb(57446))).then((bb => this._dumpTools = bb))), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight());
+        const bb = this._objectRenderer._checkReadiness();
+        return this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), bb
+      }
+      _render() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const Qb = this.N_();
+        if (!Qb) return;
+        void 0 !== this.useCameraPostProcesses && (bb = this.useCameraPostProcesses);
+        const Yb = Qb.MG();
+        if (Yb._debugPushGroup && Yb._debugPushGroup(`Render to ${this.name}`), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight()), !this.is2DArray && !this.is3D || this.isMulti)
+          if (this.isCube && !this.isMulti)
+            for (let Vb = 0; Vb < 6; Vb++) this._renderToTarget(Vb, bb, Lb), Qb.incrementRenderId(), Qb.resetCachedMaterial();
+          else this._renderToTarget(0, bb, Lb);
+        else
+          for (let Vb = 0; Vb < this.getRenderLayers(); Vb++) this._renderToTarget(0, bb, Lb, Vb), Qb.incrementRenderId(), Qb.resetCachedMaterial();
+        this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), Yb._debugPopGroup && Yb._debugPopGroup()
+      }
+      _bestReflectionRenderTargetDimension(bb, Lb) {
+        const Qb = bb * Lb,
+          Yb = (0, rb.n)(Qb + 16384 / (128 + Qb));
+        return Math.min((0, rb.d)(bb), Yb)
+      }
+      _bindFrameBuffer() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Qb = this.N_();
+        if (!Qb) return;
+        const Yb = Qb.MG();
+        this._renderTarget && Yb.bindFramebuffer(this._renderTarget, this.isCube ? bb : void 0, void 0, void 0, this.ignoreCameraViewport, 0, Lb)
+      }
+      _unbindFrameBuffer(bb, Lb) {
+        this._renderTarget && bb.unBindFramebuffer(this._renderTarget, this.isCube, (() => {
+          this.onAfterRenderObservable.notifyObservers(Lb)
+        }))
+      }
+      _prepareFrame(bb, Lb, Qb, Yb) {
+        this._postProcessManager ? this._prePassEnabled || this._postProcessManager._prepareFrame(this._texture, this._postProcesses) || this._bindFrameBuffer(Lb, Qb) : Yb && bb.postProcessManager._prepareFrame(this._texture) || this._bindFrameBuffer(Lb, Qb)
+      }
+      _renderToTarget(bb, Lb, Qb) {
+        let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const Vb = this.N_();
+        if (!Vb) return;
+        const Hb = Vb.MG();
+        this._currentFaceIndex = bb, this._currentLayer = Yb, this._currentUseCameraPostProcess = Lb, this._currentDumpForDebug = Qb, this._prepareFrame(Vb, bb, Yb, Lb), this._objectRenderer.render(bb + Yb, !0), this._unbindFrameBuffer(Hb, bb), this._texture && this.isCube && 5 === bb && Hb.generateMipMapsForCubemap(this._texture, !0)
+      }
+      setRenderingOrder(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this._objectRenderer.setRenderingOrder(bb, Lb, Qb, Yb)
+      }
+      setRenderingAutoClearDepthStencil(bb, Lb) {
+        this._objectRenderer.setRenderingAutoClearDepthStencil(bb, Lb)
+      }
+      clone() {
+        const bb = this.getSize(),
+          Lb = new ib(this.name, bb, this.N_(), this._renderTargetOptions.generateMipMaps, this._doNotChangeAspectRatio, this._renderTargetOptions.type, this.isCube, this._renderTargetOptions.samplingMode, this._renderTargetOptions.generateDepthBuffer, this._renderTargetOptions.generateStencilBuffer, void 0, this._renderTargetOptions.format, void 0, this._renderTargetOptions.samples);
+        return Lb.hasAlpha = this.hasAlpha, Lb.level = this.level, Lb.coordinatesMode = this.coordinatesMode, this.renderList && (Lb.renderList = this.renderList.slice(0)), Lb
+      }
+      serialize() {
+        if (!this.name) return null;
+        const bb = super.serialize();
+        if (bb.renderTargetSize = this.getRenderSize(), bb.renderList = [], this.renderList)
+          for (let Lb = 0; Lb < this.renderList.length; Lb++) bb.renderList.push(this.renderList[Lb].id);
+        return bb
+      }
+      disposeFramebufferObjects() {
+        this._renderTarget?.dispose(!0)
+      }
+      releaseInternalTexture() {
+        this._renderTarget?.releaseTextures(), this._texture = null
+      }
+      dispose() {
+        this.onResizeObservable.clear(), this.onClearObservable.clear(), this.onAfterUnbindObservable.clear(), this.onBeforeBindObservable.clear(), this._postProcessManager && (this._postProcessManager.dispose(), this._postProcessManager = null), this._prePassRenderTarget && this._prePassRenderTarget.dispose(), this._objectRenderer.onBeforeRenderingManagerRenderObservable.remove(this._onBeforeRenderingManagerRenderObserver), this._objectRenderer.onAfterRenderingManagerRenderObservable.remove(this._onAfterRenderingManagerRenderObserver), this._objectRenderer.onFastPathRenderObservable.remove(this._onFastPathRenderObserver), this._dontDisposeObjectRenderer || this._objectRenderer.dispose(), this.clearPostProcesses(!0), this._resizeObserver && (this.N_().MG().onResizeObservable.remove(this._resizeObserver), this._resizeObserver = null);
+        const bb = this.N_();
+        if (!bb) return;
+        let Lb = bb.customRenderTargets.indexOf(this);
+        Lb >= 0 && bb.customRenderTargets.splice(Lb, 1);
+        for (const Qb of bb.cameras) Lb = Qb.customRenderTargets.indexOf(this), Lb >= 0 && Qb.customRenderTargets.splice(Lb, 1);
+        this._renderTarget?.dispose(), this._renderTarget = null, this._texture = null, super.dispose()
+      }
+      _rebuild() {
+        this._objectRenderer._rebuild(), this._postProcessManager && this._postProcessManager._rebuild()
+      }
+      freeRenderingGroups() {
+        this._objectRenderer.freeRenderingGroups()
+      }
+      getViewCount() {
+        return 1
+      }
     }
+    ib.REFRESHRATE_RENDER_ONCE = Tb.REFRESHRATE_RENDER_ONCE, ib.REFRESHRATE_RENDER_ONEVERYFRAME = Tb.REFRESHRATE_RENDER_ONEVERYFRAME, ib.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = Tb.REFRESHRATE_RENDER_ONEVERYTWOFRAMES;
+    Object.getOwnPropertyDescriptor(ib.prototype, "noPrePassRenderer") || Object.defineProperty(ib.prototype, "noPrePassRenderer", (0, kb.d)("RenderTargetTexture", "noPrePassRenderer"))
   },
-  57003: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
+  57420: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => mb,
+      f: () => Ab
     });
-    var KF = IF(43316);
-    const sF = "bumpFragmentMainFunctions",
-      AF = "#ifndef TEXRD_DEFINED\n#define TEXRD(s,uv) texture2D(s,uv)\n#define TEXRD_DEFINED\n#endif\n#if defined(BUMP) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC) || defined(DETAIL)\n#if defined(TANGENT) && defined(NORMAL) \nvarying mat3 vTBN;\n#endif\n#ifdef OBJECTSPACE_NORMALMAP\nuniform mat4 normalMatrix;\n#if defined(WEBGL2) || defined(WEBGPU)\nmat4 toNormalMatrix(mat4 wMatrix)\n{mat4 ret=inverse(wMatrix);ret=transpose(ret);ret[0][3]=0.;ret[1][3]=0.;ret[2][3]=0.;ret[3]=vec4(0.,0.,0.,1.);return ret;}\n#else\nmat4 toNormalMatrix(mat4 m)\n{float\na00=m[0][0],a01=m[0][1],a02=m[0][2],a03=m[0][3],\na10=m[1][0],a11=m[1][1],a12=m[1][2],a13=m[1][3],\na20=m[2][0],a21=m[2][1],a22=m[2][2],a23=m[2][3],\na30=m[3][0],a31=m[3][1],a32=m[3][2],a33=m[3][3],\nb00=a00*a11-a01*a10,\nb01=a00*a12-a02*a10,\nb02=a00*a13-a03*a10,\nb03=a01*a12-a02*a11,\nb04=a01*a13-a03*a11,\nb05=a02*a13-a03*a12,\nb06=a20*a31-a21*a30,\nb07=a20*a32-a22*a30,\nb08=a20*a33-a23*a30,\nb09=a21*a32-a22*a31,\nb10=a21*a33-a23*a31,\nb11=a22*a33-a23*a32,\ndet=b00*b11-b01*b10+b02*b09+b03*b08-b04*b07+b05*b06;mat4 mi=mat4(\na11*b11-a12*b10+a13*b09,\na02*b10-a01*b11-a03*b09,\na31*b05-a32*b04+a33*b03,\na22*b04-a21*b05-a23*b03,\na12*b08-a10*b11-a13*b07,\na00*b11-a02*b08+a03*b07,\na32*b02-a30*b05-a33*b01,\na20*b05-a22*b02+a23*b01,\na10*b10-a11*b08+a13*b06,\na01*b08-a00*b10-a03*b06,\na30*b04-a31*b02+a33*b00,\na21*b02-a20*b04-a23*b00,\na11*b07-a10*b09-a12*b06,\na00*b09-a01*b07+a02*b06,\na31*b01-a30*b03-a32*b00,\na20*b03-a21*b01+a22*b00)/det;return mat4(mi[0][0],mi[1][0],mi[2][0],mi[3][0],\nmi[0][1],mi[1][1],mi[2][1],mi[3][1],\nmi[0][2],mi[1][2],mi[2][2],mi[3][2],\nmi[0][3],mi[1][3],mi[2][3],mi[3][3]);}\n#endif\n#endif\nvec3 perturbNormalBase(mat3 cotangentFrame,vec3 normal,float scale)\n{\n#ifdef NORMALXYSCALE\nnormal=normalize(normal*vec3(scale,scale,1.0));\n#endif\nreturn normalize(cotangentFrame*normal);}\nvec3 perturbNormal(mat3 cotangentFrame,vec3 textureSample,float scale)\n{return perturbNormalBase(cotangentFrame,textureSample*2.0-1.0,scale);}\nmat3 cotangent_frame(vec3 normal,vec3 p,vec2 uv,vec2 tangentSpaceParams)\n{vec3 dp1=dFdx(p);vec3 dp2=dFdy(p);vec2 duv1=dFdx(uv);vec2 duv2=dFdy(uv);vec3 dp2perp=cross(dp2,normal);vec3 dp1perp=cross(normal,dp1);vec3 tangent=dp2perp*duv1.x+dp1perp*duv2.x;vec3 bitangent=dp2perp*duv1.y+dp1perp*duv2.y;tangent*=tangentSpaceParams.x;bitangent*=tangentSpaceParams.y;float det=max(dot(tangent,tangent),dot(bitangent,bitangent));float invmax=det==0.0 ? 0.0 : inversesqrt(det);return mat3(tangent*invmax,bitangent*invmax,normal);}\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  57028: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "clipPlaneFragment",
-      AF = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  57014: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "clipPlaneFragmentDeclaration",
-      AF = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  56738: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "helperFunctions",
-      AF = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  56914: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "objectIdFunctions",
-      AF = "highp vec4 encodeObjectId(highp float objectId) {\n#ifdef PREPASS_OBJECT_ID_R8\nreturn vec4(objectId/255.0,0.0,0.0,1.0);\n#else\nhighp float id=floor(objectId);highp vec3 encodedId=vec3(\nfloor(mod(id,16777216.0)/65536.0),\nfloor(mod(id,65536.0)/256.0),\nmod(id,256.0)\n)/255.0;return vec4(encodedId,step(0.5,id));\n#endif\n}\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67527: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "openpbrDielectricReflectance",
-      AF = "struct ReflectanceParams\n{float F0;float F90;vec3 coloredF0;vec3 coloredF90;};\n#define pbr_inline\nReflectanceParams dielectricReflectance(\nin float insideIOR,in float outsideIOR,in vec3 specularColor,in float specularWeight\n)\n{ReflectanceParams outParams;float dielectricF0=pow((insideIOR-outsideIOR)/(insideIOR+outsideIOR),2.0);float f90Scale=clamp(2.0*abs(insideIOR-outsideIOR),0.0,1.0);\n#if (DIELECTRIC_SPECULAR_MODEL==DIELECTRIC_SPECULAR_MODEL_OPENPBR)\nvec3 dielectricColorF90=specularColor.rgb*vec3(f90Scale);\n#else\nvec3 dielectricColorF90=vec3(f90Scale);\n#endif\n#if DIELECTRIC_SPECULAR_MODEL==DIELECTRIC_SPECULAR_MODEL_GLTF\nfloat maxF0=max(specularColor.r,max(specularColor.g,specularColor.b));outParams.F0=dielectricF0*specularWeight*maxF0;\n#else\noutParams.F0=dielectricF0*specularWeight;\n#endif\noutParams.F90=f90Scale*specularWeight;outParams.coloredF0=vec3(dielectricF0*specularWeight)*specularColor.rgb;outParams.coloredF90=dielectricColorF90*vec3(specularWeight);return outParams;}\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67535: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "openpbrGeometryInfo",
-      AF = "struct geometryInfoOutParams\n{float NdotV;float NdotVUnclamped;vec3 environmentBrdf;float horizonOcclusion;};struct geometryInfoAnisoOutParams\n{float NdotV;float NdotVUnclamped;vec3 environmentBrdf;float horizonOcclusion;float anisotropy;vec3 anisotropicTangent;vec3 anisotropicBitangent;mat3 TBN;};\n#define pbr_inline\ngeometryInfoOutParams geometryInfo(\nin vec3 normalW,in vec3 viewDirectionW,in float roughness,in vec3 geometricNormalW\n)\n{geometryInfoOutParams outParams;outParams.NdotVUnclamped=dot(normalW,viewDirectionW);outParams.NdotV=absEps(outParams.NdotVUnclamped);\n#if defined(ENVIRONMENTBRDF)\noutParams.environmentBrdf=getBRDFLookup(outParams.NdotV,roughness);\n#else\noutParams.environmentBrdf=vec3(0.0);\n#endif\noutParams.horizonOcclusion=1.0;\n#if defined(ENVIRONMENTBRDF) && !defined(REFLECTIONMAP_SKYBOX)\n#ifdef HORIZONOCCLUSION\n#if defined(GEOMETRY_NORMAL) || defined(GEOMETRY_COAT_NORMAL)\n#ifdef REFLECTIONMAP_3D\noutParams.horizonOcclusion=environmentHorizonOcclusion(-viewDirectionW,normalW,geometricNormalW);\n#endif\n#endif\n#endif\n#endif\nreturn outParams;}\n#define pbr_inline\ngeometryInfoAnisoOutParams geometryInfoAniso(\nin vec3 normalW,in vec3 viewDirectionW,in float roughness,in vec3 geometricNormalW\n,in vec3 vAnisotropy,in mat3 TBN\n)\n{geometryInfoOutParams geoInfo=geometryInfo(normalW,viewDirectionW,roughness,geometricNormalW);geometryInfoAnisoOutParams outParams;outParams.NdotV=geoInfo.NdotV;outParams.NdotVUnclamped=geoInfo.NdotVUnclamped;outParams.environmentBrdf=geoInfo.environmentBrdf;outParams.horizonOcclusion=geoInfo.horizonOcclusion;outParams.anisotropy=vAnisotropy.b;vec3 anisotropyDirection=vec3(vAnisotropy.xy,0.);mat3 anisoTBN=mat3(normalize(TBN[0]),normalize(TBN[1]),normalize(TBN[2]));outParams.anisotropicTangent=normalize(anisoTBN*anisotropyDirection);outParams.anisotropicBitangent=normalize(cross(anisoTBN[2],outParams.anisotropicTangent));outParams.TBN=TBN;return outParams;}";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67538: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "openpbrIblFunctions",
-      AF = "#ifdef REFLECTION\nvec3 sampleIrradiance(\nin vec3 surfaceNormal\n#if defined(NORMAL) && defined(USESPHERICALINVERTEX)\n,in vec3 vEnvironmentIrradianceSH\n#endif\n#if (defined(USESPHERICALFROMREFLECTIONMAP) && (!defined(NORMAL) || !defined(USESPHERICALINVERTEX))) || (defined(USEIRRADIANCEMAP) && defined(REFLECTIONMAP_3D))\n,in mat4 iblMatrix\n#endif\n#ifdef USEIRRADIANCEMAP\n#ifdef REFLECTIONMAP_3D\n,in samplerCube irradianceSampler\n#else\n,in sampler2D irradianceSampler\n#endif\n#ifdef USE_IRRADIANCE_DOMINANT_DIRECTION\n,in vec3 reflectionDominantDirection\n#endif\n#endif\n#ifdef REALTIME_FILTERING\n,in vec2 vReflectionFilteringInfo\n#ifdef IBL_CDF_FILTERING\n,in sampler2D icdfSampler\n#endif\n#endif\n,in vec2 vReflectionInfos\n,in vec3 viewDirectionW\n,in float diffuseRoughness\n,in vec3 surfaceAlbedo\n) {vec3 environmentIrradiance=vec3(0.,0.,0.);\n#if (defined(USESPHERICALFROMREFLECTIONMAP) && (!defined(NORMAL) || !defined(USESPHERICALINVERTEX))) || (defined(USEIRRADIANCEMAP) && defined(REFLECTIONMAP_3D))\nvec3 irradianceVector=(iblMatrix*vec4(surfaceNormal,0)).xyz;vec3 irradianceView=(iblMatrix*vec4(viewDirectionW,0)).xyz;\n#if !defined(USE_IRRADIANCE_DOMINANT_DIRECTION) && !defined(REALTIME_FILTERING)\n#if BASE_DIFFUSE_MODEL != BRDF_DIFFUSE_MODEL_LAMBERT && BASE_DIFFUSE_MODEL != BRDF_DIFFUSE_MODEL_LEGACY\n{float NdotV=max(dot(surfaceNormal,viewDirectionW),0.0);irradianceVector=mix(irradianceVector,irradianceView,(0.5*(1.0-NdotV))*diffuseRoughness);}\n#endif\n#endif\n#ifdef REFLECTIONMAP_OPPOSITEZ\nirradianceVector.z*=-1.0;irradianceView.z*=-1.0;\n#endif\n#ifdef INVERTCUBICMAP\nirradianceVector.y*=-1.0;irradianceView.y*=-1.0;\n#endif\n#endif\n#ifdef USESPHERICALFROMREFLECTIONMAP\n#if defined(NORMAL) && defined(USESPHERICALINVERTEX)\nenvironmentIrradiance=vEnvironmentIrradianceSH;\n#else\n#if defined(REALTIME_FILTERING)\nenvironmentIrradiance=irradiance(reflectionSampler,irradianceVector,vReflectionFilteringInfo,diffuseRoughness,surfaceAlbedo,irradianceView\n#ifdef IBL_CDF_FILTERING\n,icdfSampler\n#endif\n);\n#else\nenvironmentIrradiance=computeEnvironmentIrradiance(irradianceVector);\n#endif\n#endif\n#elif defined(USEIRRADIANCEMAP)\n#ifdef REFLECTIONMAP_3D\nvec4 environmentIrradianceFromTexture=sampleReflection(irradianceSampler,irradianceVector);\n#else\nvec4 environmentIrradianceFromTexture=sampleReflection(irradianceSampler,reflectionCoords);\n#endif\nenvironmentIrradiance=environmentIrradianceFromTexture.rgb;\n#ifdef RGBDREFLECTION\nenvironmentIrradiance.rgb=fromRGBD(environmentIrradianceFromTexture);\n#endif\n#ifdef GAMMAREFLECTION\nenvironmentIrradiance.rgb=toLinearSpace(environmentIrradiance.rgb);\n#endif\n#ifdef USE_IRRADIANCE_DOMINANT_DIRECTION\nvec3 Ls=normalize(reflectionDominantDirection);float NoL=dot(irradianceVector,Ls);float NoV=dot(irradianceVector,irradianceView);vec3 diffuseRoughnessTerm=vec3(1.0);\n#if BASE_DIFFUSE_MODEL==BRDF_DIFFUSE_MODEL_EON\nfloat LoV=dot (Ls,irradianceView);float mag=length(reflectionDominantDirection)*2.0;vec3 clampedAlbedo=clamp(surfaceAlbedo,vec3(0.1),vec3(1.0));diffuseRoughnessTerm=diffuseBRDF_EON(clampedAlbedo,diffuseRoughness,NoL,NoV,LoV)*PI;diffuseRoughnessTerm=diffuseRoughnessTerm/clampedAlbedo;diffuseRoughnessTerm=mix(vec3(1.0),diffuseRoughnessTerm,sqrt(clamp(mag*NoV,0.0,1.0)));\n#elif BASE_DIFFUSE_MODEL==BRDF_DIFFUSE_MODEL_BURLEY\nvec3 H=(irradianceView+Ls)*0.5;float VoH=dot(irradianceView,H);diffuseRoughnessTerm=vec3(diffuseBRDF_Burley(NoL,NoV,VoH,diffuseRoughness)*PI);\n#endif\nenvironmentIrradiance=environmentIrradiance.rgb*diffuseRoughnessTerm;\n#endif\n#endif\nenvironmentIrradiance*=vReflectionInfos.x;return environmentIrradiance;}\n#define pbr_inline\n#ifdef REFLECTIONMAP_3D\nvec3 createReflectionCoords(\n#else\nvec2 createReflectionCoords(\n#endif\nin vec3 vPositionW\n,in vec3 normalW\n)\n{vec3 reflectionVector=computeReflectionCoords(vec4(vPositionW,1.0),normalW);\n#ifdef REFLECTIONMAP_OPPOSITEZ\nreflectionVector.z*=-1.0;\n#endif\n#ifdef REFLECTIONMAP_3D\nvec3 reflectionCoords=reflectionVector;\n#else\nvec2 reflectionCoords=reflectionVector.xy;\n#ifdef REFLECTIONMAP_PROJECTION\nreflectionCoords/=reflectionVector.z;\n#endif\nreflectionCoords.y=1.0-reflectionCoords.y;\n#endif\nreturn reflectionCoords;}\n#define pbr_inline\n#define inline\nvec3 sampleRadiance(\nin float alphaG\n,in vec3 vReflectionMicrosurfaceInfos\n,in vec2 vReflectionInfos\n,in geometryInfoOutParams geoInfo\n#ifdef REFLECTIONMAP_3D\n,in samplerCube reflectionSampler\n,const vec3 reflectionCoords\n#else\n,in sampler2D reflectionSampler\n,const vec2 reflectionCoords\n#endif\n#ifdef REALTIME_FILTERING\n,in vec2 vReflectionFilteringInfo\n#endif\n)\n{vec4 environmentRadiance=vec4(0.,0.,0.,0.);\n#if defined(LODINREFLECTIONALPHA) && !defined(REFLECTIONMAP_SKYBOX)\nfloat reflectionLOD=getLodFromAlphaG(vReflectionMicrosurfaceInfos.x,alphaG,geoInfo.NdotVUnclamped);\n#elif defined(LINEARSPECULARREFLECTION)\nfloat reflectionLOD=getLinearLodFromRoughness(vReflectionMicrosurfaceInfos.x,roughness);\n#else\nfloat reflectionLOD=getLodFromAlphaG(vReflectionMicrosurfaceInfos.x,alphaG);\n#endif\nreflectionLOD=reflectionLOD*vReflectionMicrosurfaceInfos.y+vReflectionMicrosurfaceInfos.z;\n#ifdef REALTIME_FILTERING\nenvironmentRadiance=vec4(radiance(alphaG,reflectionSampler,reflectionCoords,vReflectionFilteringInfo),1.0);\n#else\nenvironmentRadiance=sampleReflectionLod(reflectionSampler,reflectionCoords,reflectionLOD);\n#endif\n#ifdef RGBDREFLECTION\nenvironmentRadiance.rgb=fromRGBD(environmentRadiance);\n#endif\n#ifdef GAMMAREFLECTION\nenvironmentRadiance.rgb=toLinearSpace(environmentRadiance.rgb);\n#endif\nenvironmentRadiance.rgb*=vec3(vReflectionInfos.x);return environmentRadiance.rgb;}\n#if defined(ANISOTROPIC)\n#define pbr_inline\n#define inline\nvec3 sampleRadianceAnisotropic(\nin float alphaG\n,in vec3 vReflectionMicrosurfaceInfos\n,in vec2 vReflectionInfos\n,in geometryInfoAnisoOutParams geoInfo\n,const vec3 normalW\n,const vec3 viewDirectionW\n,const vec3 positionW\n,const vec3 noise\n,bool isRefraction\n,float ior\n#ifdef REFLECTIONMAP_3D\n,in samplerCube reflectionSampler\n#else\n,in sampler2D reflectionSampler\n#endif\n#ifdef REALTIME_FILTERING\n,in vec2 vReflectionFilteringInfo\n#endif\n)\n{vec4 environmentRadiance=vec4(0.,0.,0.,0.);float alphaT=alphaG*sqrt(2.0/(1.0+(1.0-geoInfo.anisotropy)*(1.0-geoInfo.anisotropy)));float alphaB=(1.0-geoInfo.anisotropy)*alphaT;alphaG=alphaB;\n#if defined(LODINREFLECTIONALPHA) && !defined(REFLECTIONMAP_SKYBOX)\nfloat reflectionLOD=getLodFromAlphaG(vReflectionMicrosurfaceInfos.x,alphaG,geoInfo.NdotVUnclamped);\n#elif defined(LINEARSPECULARREFLECTION)\nfloat reflectionLOD=getLinearLodFromRoughness(vReflectionMicrosurfaceInfos.x,roughness);\n#else\nfloat reflectionLOD=getLodFromAlphaG(vReflectionMicrosurfaceInfos.x,alphaG);\n#endif\nreflectionLOD=reflectionLOD*vReflectionMicrosurfaceInfos.y+vReflectionMicrosurfaceInfos.z;\n#ifdef REALTIME_FILTERING\nvec3 view=(reflectionMatrix*vec4(viewDirectionW,0.0)).xyz;vec3 tangent=(reflectionMatrix*vec4(geoInfo.anisotropicTangent,0.0)).xyz;vec3 bitangent=(reflectionMatrix*vec4(geoInfo.anisotropicBitangent,0.0)).xyz;vec3 normal=(reflectionMatrix*vec4(normalW,0.0)).xyz;\n#ifdef REFLECTIONMAP_OPPOSITEZ\nview.z*=-1.0;tangent.z*=-1.0;bitangent.z*=-1.0;normal.z*=-1.0;\n#endif\nenvironmentRadiance=vec4(radianceAnisotropic(alphaT,alphaB,reflectionSampler,view,tangent,bitangent,normal,vReflectionFilteringInfo,noise.xy,isRefraction,ior),1.0);\n#else\nconst int samples=16;vec4 radianceSample=vec4(0.0);float sample_weight=0.0;float total_weight=0.0;float step=1.0/float(max(samples-1,1));for (int i=0; i<samples; ++i) {float t=mix(-1.0,1.0,float(i)*step);t+=step*2.0*noise.x;sample_weight=max(1.0-abs(t),0.001);sample_weight*=sample_weight;t*=min(4.0*alphaT*geoInfo.anisotropy,1.0);vec3 bentNormal;if (t<0.0) {float blend=t+1.0;bentNormal=normalize(mix(-geoInfo.anisotropicTangent,normalW,blend));} else if (t>0.0) {float blend=t;bentNormal=normalize(mix(normalW,geoInfo.anisotropicTangent,blend));} else {bentNormal=normalW;}\n#ifdef REFLECTIONMAP_3D\nvec3 reflectionCoords;if (isRefraction) {reflectionCoords=double_refract(-viewDirectionW,bentNormal,ior);} else {reflectionCoords=reflect(-viewDirectionW,bentNormal);}\nreflectionCoords=vec3(reflectionMatrix*vec4(reflectionCoords,0));\n#ifdef REFLECTIONMAP_OPPOSITEZ\nreflectionCoords.z*=-1.0;\n#endif\n#else\nvec3 sampleDirection;if (isRefraction) {sampleDirection=double_refract(-viewDirectionW,bentNormal,ior);} else {sampleDirection=reflect(-viewDirectionW,bentNormal);}\nvec3 originalViewDirectionW=normalize(vEyePosition.xyz-positionW);vec3 mappingNormalCandidate=originalViewDirectionW+sampleDirection;vec3 mappingNormal;if (dot(mappingNormalCandidate,mappingNormalCandidate)>Epsilon) {mappingNormal=normalize(mappingNormalCandidate);} else {vec3 perpendicularAxis=abs(originalViewDirectionW.x)<0.9 ? vec3(1.0,0.0,0.0) : vec3(0.0,1.0,0.0);mappingNormal=normalize(cross(originalViewDirectionW,perpendicularAxis));}\nvec2 reflectionCoords=createReflectionCoords(positionW,mappingNormal);\n#endif\nradianceSample=sampleReflectionLod(reflectionSampler,reflectionCoords,reflectionLOD);\n#ifdef RGBDREFLECTION\nenvironmentRadiance.rgb+=sample_weight*fromRGBD(radianceSample);\n#elif defined(GAMMAREFLECTION)\nenvironmentRadiance.rgb+=sample_weight*toLinearSpace(radianceSample.rgb);\n#else\nenvironmentRadiance.rgb+=sample_weight*radianceSample.rgb;\n#endif\ntotal_weight+=sample_weight;}\nenvironmentRadiance=vec4(environmentRadiance.xyz/float(total_weight),1.0);\n#endif\nenvironmentRadiance.rgb*=vec3(vReflectionInfos.x);return environmentRadiance.rgb;}\n#endif\n#endif\n#if defined(ENVIRONMENTBRDF)\n#define pbr_inline\nfloat computeDielectricIblFresnel(in ReflectanceParams reflectance,in vec3 environmentBrdf)\n{float dielectricIblFresnel=getReflectanceFromBRDFLookup(vec3(reflectance.F0),vec3(reflectance.F90),environmentBrdf).r;float dielectricECF=1.0+reflectance.F0*(1.0/environmentBrdf.y-1.0);return clamp(dielectricIblFresnel*dielectricECF,0.0,1.0);}\n#define pbr_inline\nvec3 computeConductorIblFresnel(in ReflectanceParams reflectance,in vec3 environmentBrdf)\n{\n#if (CONDUCTOR_SPECULAR_MODEL==CONDUCTOR_SPECULAR_MODEL_OPENPBR) && defined(ENVIRONMENTBRDF)\nvec3 openPBRBrdf=vec3(environmentBrdf.xy,environmentBrdf.z/BRDF_Z_SCALE);vec3 b =getF82B(reflectance.coloredF0,reflectance.coloredF90);vec3 E_F82=getF82DirectionalAlbedo(reflectance.coloredF0,vec3(1.0),b,openPBRBrdf);vec3 F_avg=getF82AverageFresnel(reflectance.coloredF0,b);vec3 ECF =vec3(1.0)+F_avg*(vec3(1.0)/openPBRBrdf.y-vec3(1.0));return clamp(E_F82*ECF,vec3(0.0),vec3(1.0));\n#else\nreturn getReflectanceFromBRDFLookup(reflectance.coloredF0,reflectance.coloredF90,environmentBrdf);\n#endif\n}\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67552: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "openpbrSubsurfaceLayerData",
-      AF = "float subsurface_weight=vSubsurfaceWeight;vec3 subsurface_color=vSubsurfaceColor.rgb;float subsurface_radius=vSubsurfaceRadius;vec3 subsurface_radius_scale=vSubsurfaceRadiusScale;float subsurface_scatter_anisotropy=clamp(vSubsurfaceScatterAnisotropy,-0.9999,0.9999);\n#ifdef SUBSURFACE_WEIGHT\nvec4 subsurfaceWeightFromTexture=TEXRD(subsurfaceWeightSampler,vSubsurfaceWeightUV+uvOffset);\n#endif\n#ifdef SUBSURFACE_COLOR\nvec4 subsurfaceColorFromTexture=TEXRD(subsurfaceColorSampler,vSubsurfaceColorUV+uvOffset);\n#endif\n#ifdef SUBSURFACE_RADIUS_SCALE\nvec4 subsurfaceRadiusScaleFromTexture=TEXRD(subsurfaceRadiusScaleSampler,vSubsurfaceRadiusScaleUV+uvOffset);\n#endif\n#ifdef SUBSURFACE_WEIGHT\n#ifdef SUBSURFACE_WEIGHT_FROM_TEXTURE_ALPHA\nsubsurface_weight*=subsurfaceWeightFromTexture.a;\n#else\nsubsurface_weight*=subsurfaceWeightFromTexture.r;\n#endif\n#endif\n#ifdef SUBSURFACE_COLOR\n#ifdef SUBSURFACE_COLOR_GAMMA\nsubsurface_color*=toLinearSpace(subsurfaceColorFromTexture.rgb);\n#else\nsubsurface_color*=subsurfaceColorFromTexture.rgb;\n#endif\nsubsurface_color*=vSubsurfaceColorInfos.y;\n#endif\n#ifdef SUBSURFACE_RADIUS_SCALE\nsubsurface_radius_scale*=subsurfaceRadiusScaleFromTexture.rgb;\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67544: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "openpbrTransmissionLayerData",
-      AF = "float transmission_weight=vTransmissionWeight;vec3 transmission_color=vTransmissionColor.rgb;float transmission_depth=vTransmissionDepth;vec3 transmission_scatter=vTransmissionScatter.rgb;float transmission_scatter_anisotropy=clamp(vTransmissionScatterAnisotropy,-0.9999,0.9999);float transmission_dispersion_scale=vTransmissionDispersionScale;float transmission_dispersion_abbe_number=vTransmissionDispersionAbbeNumber;\n#ifdef TRANSMISSION_WEIGHT\nvec4 transmissionWeightFromTexture=TEXRD(transmissionWeightSampler,vTransmissionWeightUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_COLOR\nvec4 transmissionColorFromTexture=TEXRD(transmissionColorSampler,vTransmissionColorUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_DEPTH\nvec4 transmissionDepthFromTexture=TEXRD(transmissionDepthSampler,vTransmissionDepthUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_SCATTER\nvec4 transmissionScatterFromTexture=TEXRD(transmissionScatterSampler,vTransmissionScatterUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_DISPERSION_SCALE\nvec4 transmissionDispersionScaleFromTexture=TEXRD(transmissionDispersionScaleSampler,vTransmissionDispersionScaleUV+uvOffset);\n#endif\n#ifdef TRANSMISSION_WEIGHT\ntransmission_weight*=transmissionWeightFromTexture.r;\n#endif\n#ifdef TRANSMISSION_COLOR\n#ifdef TRANSMISSION_COLOR_GAMMA\ntransmission_color*=toLinearSpace(transmissionColorFromTexture.rgb);\n#else\ntransmission_color*=transmissionColorFromTexture.rgb;\n#endif\ntransmission_color*=vTransmissionColorInfos.y;\n#endif\n#ifdef TRANSMISSION_DEPTH\ntransmission_depth*=transmissionDepthFromTexture.r;\n#endif\n#ifdef TRANSMISSION_SCATTER\ntransmission_scatter*=transmissionScatterFromTexture.rgb;\n#endif\n#ifdef TRANSMISSION_DISPERSION_SCALE\ntransmission_dispersion_scale*=transmissionDispersionScaleFromTexture.r;\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67311: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "pbrBRDFFunctions",
-      AF = "#define FRESNEL_MAXIMUM_ON_ROUGH 0.25\n#define BRDF_DIFFUSE_MODEL_EON 0\n#define BRDF_DIFFUSE_MODEL_BURLEY 1\n#define BRDF_DIFFUSE_MODEL_LAMBERT 2\n#define BRDF_DIFFUSE_MODEL_LEGACY 3\n#define DIELECTRIC_SPECULAR_MODEL_GLTF 0\n#define DIELECTRIC_SPECULAR_MODEL_OPENPBR 1\n#define CONDUCTOR_SPECULAR_MODEL_GLTF 0\n#define CONDUCTOR_SPECULAR_MODEL_OPENPBR 1\n#if !defined(PBR_VERTEX_SHADER) && !defined(OPENPBR_VERTEX_SHADER)\n#ifdef MS_BRDF_ENERGY_CONSERVATION\nvec3 getEnergyConservationFactor(const vec3 specularEnvironmentR0,const vec3 environmentBrdf) {return 1.0+specularEnvironmentR0*(1.0/environmentBrdf.y-1.0);}\n#endif\n#if CONDUCTOR_SPECULAR_MODEL==CONDUCTOR_SPECULAR_MODEL_OPENPBR\n#define F82_COS_THETA_MAX 0.142857143\n#define F82_ONE_MINUS_CTM_POW5 0.462664366 \n#define F82_ONE_MINUS_CTM_POW6 0.396569457 \n#define F82_B_DENOMINATOR_RECIP 17.6512785 \n#define BRDF_Z_SCALE 16.0\nvec3 getF82Specular(float NdotV,vec3 F0,vec3 edgeTint,float roughness) {vec3 white_minus_F0=vec3(1.0)-F0;vec3 b=(F0+white_minus_F0*F82_ONE_MINUS_CTM_POW5)*(vec3(1.0)-edgeTint)*F82_B_DENOMINATOR_RECIP;float cos_theta=max(roughness,NdotV);float one_minus_cos_theta=1.0-cos_theta;vec3 offset_from_F0=(white_minus_F0-b*cos_theta*one_minus_cos_theta)*pow(one_minus_cos_theta,5.0);return clamp(F0+offset_from_F0,0.0,1.0);}\nvec3 getF82B(vec3 F0,vec3 edgeTint) {return (F0+(vec3(1.0)-F0)*F82_ONE_MINUS_CTM_POW5)*(vec3(1.0)-edgeTint)*F82_B_DENOMINATOR_RECIP;}\nvec3 getF82DirectionalAlbedo(vec3 F0,vec3 F90,vec3 b,vec3 environmentBrdf) {return (F90-F0)*environmentBrdf.x+F0*environmentBrdf.y-b*environmentBrdf.z;}\nvec3 getF82AverageFresnel(vec3 F0,vec3 b) {return F0+(vec3(1.0)-F0)/21.0-b/126.0;}\n#endif\n#ifdef FUZZENVIRONMENTBRDF\nvec3 getFuzzBRDFLookup(float NdotV,float perceptualRoughness) {vec2 UV=vec2(perceptualRoughness,NdotV);vec4 brdfLookup=texture2D(environmentFuzzBrdfSampler,UV);const vec2 RiRange=vec2(0.0,0.75);const vec2 ARange =vec2(0.005,0.88);const vec2 BRange =vec2(-0.18,0.002);brdfLookup.r=mix(ARange.x, ARange.y, brdfLookup.r);brdfLookup.g=mix(BRange.x, BRange.y, brdfLookup.g);brdfLookup.b=mix(RiRange.x,RiRange.y,brdfLookup.b);return brdfLookup.rgb;}\n#endif\n#ifdef ENVIRONMENTBRDF\nvec3 getBRDFLookup(float NdotV,float perceptualRoughness) {vec2 UV=vec2(NdotV,perceptualRoughness);vec4 brdfLookup=texture2D(environmentBrdfSampler,UV);\n#ifdef ENVIRONMENTBRDF_RGBD\nbrdfLookup.rgb=fromRGBD(brdfLookup.rgba);\n#endif\nreturn brdfLookup.rgb;}\nvec3 getReflectanceFromBRDFLookup(const vec3 specularEnvironmentR0,const vec3 specularEnvironmentR90,const vec3 environmentBrdf) {\n#ifdef BRDF_V_HEIGHT_CORRELATED\nvec3 reflectance=(specularEnvironmentR90-specularEnvironmentR0)*environmentBrdf.x+specularEnvironmentR0*environmentBrdf.y;\n#else\nvec3 reflectance=specularEnvironmentR0*environmentBrdf.x+specularEnvironmentR90*environmentBrdf.y;\n#endif\nreturn reflectance;}\nvec3 getReflectanceFromBRDFLookup(const vec3 specularEnvironmentR0,const vec3 environmentBrdf) {\n#ifdef BRDF_V_HEIGHT_CORRELATED\nvec3 reflectance=mix(environmentBrdf.xxx,environmentBrdf.yyy,specularEnvironmentR0);\n#else\nvec3 reflectance=specularEnvironmentR0*environmentBrdf.x+environmentBrdf.y;\n#endif\nreturn reflectance;}\n#endif\n/* NOT USED\n#if defined(SHEEN) && defined(SHEEN_SOFTER)\nfloat getBRDFLookupCharlieSheen(float NdotV,float perceptualRoughness)\n{float c=1.0-NdotV;float c3=c*c*c;return 0.65584461*c3+1.0/(4.16526551+exp(-7.97291361*perceptualRoughness+6.33516894));}\n#endif\n*/\n#if !defined(ENVIRONMENTBRDF) || defined(REFLECTIONMAP_SKYBOX) || defined(ALPHAFRESNEL)\nvec3 getReflectanceFromAnalyticalBRDFLookup_Jones(float VdotN,vec3 reflectance0,vec3 reflectance90,float smoothness)\n{float weight=mix(FRESNEL_MAXIMUM_ON_ROUGH,1.0,smoothness);return reflectance0+weight*(reflectance90-reflectance0)*pow5(saturate(1.0-VdotN));}\n#endif\n#if defined(SHEEN) && defined(ENVIRONMENTBRDF)\n/**\n* The sheen BRDF not containing F can be easily stored in the blue channel of the BRDF texture.\n* The blue channel contains DCharlie*VAshikhmin*NdotL as a lokkup table\n*/\nvec3 getSheenReflectanceFromBRDFLookup(const vec3 reflectance0,const vec3 environmentBrdf) {vec3 sheenEnvironmentReflectance=reflectance0*environmentBrdf.b;return sheenEnvironmentReflectance;}\n#endif\nvec3 fresnelSchlickGGX(float VdotH,vec3 reflectance0,vec3 reflectance90)\n{return reflectance0+(reflectance90-reflectance0)*pow5(1.0-VdotH);}\nfloat fresnelSchlickGGX(float VdotH,float reflectance0,float reflectance90)\n{return reflectance0+(reflectance90-reflectance0)*pow5(1.0-VdotH);}\n#ifdef CLEARCOAT\nvec3 getR0RemappedForClearCoat(vec3 f0) {\n#ifdef CLEARCOAT_DEFAULTIOR\n#ifdef MOBILE\nreturn saturate(f0*(f0*0.526868+0.529324)-0.0482256);\n#else\nreturn saturate(f0*(f0*(0.941892-0.263008*f0)+0.346479)-0.0285998);\n#endif\n#else\nvec3 s=sqrt(f0);vec3 t=(vClearCoatRefractionParams.z+vClearCoatRefractionParams.w*s)/(vClearCoatRefractionParams.w+vClearCoatRefractionParams.z*s);return square(t);\n#endif\n}\n#endif\n#ifdef IRIDESCENCE\nconst mat3 XYZ_TO_REC709=mat3(\n3.2404542,-0.9692660, 0.0556434,\n-1.5371385, 1.8760108,-0.2040259,\n-0.4985314, 0.0415560, 1.0572252\n);vec3 getIORTfromAirToSurfaceR0(vec3 f0) {vec3 sqrtF0=sqrt(f0);return (1.+sqrtF0)/(1.-sqrtF0);}\nvec3 getR0fromIORs(vec3 iorT,float iorI) {return square((iorT-vec3(iorI))/(iorT+vec3(iorI)));}\nfloat getR0fromIORs(float iorT,float iorI) {return square((iorT-iorI)/(iorT+iorI));}\nvec3 evalSensitivity(float opd,vec3 shift) {float phase=2.0*PI*opd*1.0e-9;const vec3 val=vec3(5.4856e-13,4.4201e-13,5.2481e-13);const vec3 pos=vec3(1.6810e+06,1.7953e+06,2.2084e+06);const vec3 var=vec3(4.3278e+09,9.3046e+09,6.6121e+09);vec3 xyz=val*sqrt(2.0*PI*var)*cos(pos*phase+shift)*exp(-square(phase)*var);xyz.x+=9.7470e-14*sqrt(2.0*PI*4.5282e+09)*cos(2.2399e+06*phase+shift[0])*exp(-4.5282e+09*square(phase));xyz/=1.0685e-7;vec3 srgb=XYZ_TO_REC709*xyz;return srgb;}\nvec3 evalIridescence(float outsideIOR,float eta2,float cosTheta1,float thinFilmThickness,vec3 baseF0) {vec3 I=vec3(1.0);float iridescenceIOR=mix(outsideIOR,eta2,smoothstep(0.0,0.03,thinFilmThickness));float sinTheta2Sq=square(outsideIOR/iridescenceIOR)*(1.0-square(cosTheta1));float cosTheta2Sq=1.0-sinTheta2Sq;if (cosTheta2Sq<0.0) {return I;}\nfloat cosTheta2=sqrt(cosTheta2Sq);float R0=getR0fromIORs(iridescenceIOR,outsideIOR);float R12=fresnelSchlickGGX(cosTheta1,R0,1.);float R21=R12;float T121=1.0-R12;float phi12=0.0;if (iridescenceIOR<outsideIOR) phi12=PI;float phi21=PI-phi12;vec3 baseIOR=getIORTfromAirToSurfaceR0(clamp(baseF0,0.0,0.9999)); \nvec3 R1=getR0fromIORs(baseIOR,iridescenceIOR);float maxR1=max(R1.r,max(R1.g,R1.b));if (maxR1<1e-6) {return max(vec3(R12),vec3(0.0));}\nvec3 R23=fresnelSchlickGGX(cosTheta2,R1,vec3(1.));vec3 phi23=vec3(0.0);if (baseIOR[0]<iridescenceIOR) phi23[0]=PI;if (baseIOR[1]<iridescenceIOR) phi23[1]=PI;if (baseIOR[2]<iridescenceIOR) phi23[2]=PI;float opd=2.0*iridescenceIOR*thinFilmThickness*cosTheta2;vec3 phi=vec3(phi21)+phi23;vec3 R123=clamp(R12*R23,1e-5,0.9999);vec3 r123=sqrt(R123);vec3 Rs=square(T121)*R23/(vec3(1.0)-R123);vec3 C0=R12+Rs;I=C0;vec3 Cm=Rs-T121;for (int m=1; m<=2; ++m)\n{Cm*=r123;vec3 Sm=2.0*evalSensitivity(float(m)*opd,float(m)*phi);I+=Cm*Sm;}\nreturn max(I,vec3(0.0));}\n#endif\nfloat normalDistributionFunction_TrowbridgeReitzGGX(float NdotH,float alphaG)\n{float a2=square(alphaG);float d=NdotH*NdotH*(a2-1.0)+1.0;return a2/(PI*d*d);}\n#ifdef SHEEN\nfloat normalDistributionFunction_CharlieSheen(float NdotH,float alphaG)\n{float invR=1./alphaG;float cos2h=NdotH*NdotH;float sin2h=1.-cos2h;return (2.+invR)*pow(sin2h,invR*.5)/(2.*PI);}\n#endif\n#ifdef ANISOTROPIC\nfloat normalDistributionFunction_BurleyGGX_Anisotropic(float NdotH,float TdotH,float BdotH,const vec2 alphaTB) {float a2=alphaTB.x*alphaTB.y;vec3 v=vec3(alphaTB.y*TdotH,alphaTB.x *BdotH,a2*NdotH);float v2=dot(v,v);float w2=a2/v2;return a2*w2*w2*RECIPROCAL_PI;}\n#endif\n#ifdef BRDF_V_HEIGHT_CORRELATED\nfloat smithVisibility_GGXCorrelated(float NdotL,float NdotV,float alphaG) {\n#ifdef MOBILE\nfloat GGXV=NdotL*(NdotV*(1.0-alphaG)+alphaG);float GGXL=NdotV*(NdotL*(1.0-alphaG)+alphaG);return 0.5/(GGXV+GGXL);\n#else\nfloat a2=alphaG*alphaG;float GGXV=NdotL*sqrt(NdotV*(NdotV-a2*NdotV)+a2);float GGXL=NdotV*sqrt(NdotL*(NdotL-a2*NdotL)+a2);return 0.5/(GGXV+GGXL);\n#endif\n}\n#else\nfloat smithVisibilityG1_TrowbridgeReitzGGXFast(float dot,float alphaG)\n{\n#ifdef MOBILE\nreturn 1.0/(dot+alphaG+(1.0-alphaG)*dot ));\n#else\nfloat alphaSquared=alphaG*alphaG;return 1.0/(dot+sqrt(alphaSquared+(1.0-alphaSquared)*dot*dot));\n#endif\n}\nfloat smithVisibility_TrowbridgeReitzGGXFast(float NdotL,float NdotV,float alphaG)\n{float visibility=smithVisibilityG1_TrowbridgeReitzGGXFast(NdotL,alphaG)*smithVisibilityG1_TrowbridgeReitzGGXFast(NdotV,alphaG);return visibility;}\n#endif\n#ifdef ANISOTROPIC\nfloat smithVisibility_GGXCorrelated_Anisotropic(float NdotL,float NdotV,float TdotV,float BdotV,float TdotL,float BdotL,const vec2 alphaTB) {float lambdaV=NdotL*length(vec3(alphaTB.x*TdotV,alphaTB.y*BdotV,NdotV));float lambdaL=NdotV*length(vec3(alphaTB.x*TdotL,alphaTB.y*BdotL,NdotL));float v=0.5/(lambdaV+lambdaL);return v;}\n#endif\n#ifdef CLEARCOAT\nfloat visibility_Kelemen(float VdotH) {return 0.25/(VdotH*VdotH); }\n#endif\n#ifdef SHEEN\nfloat visibility_Ashikhmin(float NdotL,float NdotV)\n{return 1./(4.*(NdotL+NdotV-NdotL*NdotV));}\n/* NOT USED\n#ifdef SHEEN_SOFTER\nfloat l(float x,float alphaG)\n{float oneMinusAlphaSq=(1.0-alphaG)*(1.0-alphaG);float a=mix(21.5473,25.3245,oneMinusAlphaSq);float b=mix(3.82987,3.32435,oneMinusAlphaSq);float c=mix(0.19823,0.16801,oneMinusAlphaSq);float d=mix(-1.97760,-1.27393,oneMinusAlphaSq);float e=mix(-4.32054,-4.85967,oneMinusAlphaSq);return a/(1.0+b*pow(x,c))+d*x+e;}\nfloat lambdaSheen(float cosTheta,float alphaG)\n{return abs(cosTheta)<0.5 ? exp(l(cosTheta,alphaG)) : exp(2.0*l(0.5,alphaG)-l(1.0-cosTheta,alphaG));}\nfloat visibility_CharlieSheen(float NdotL,float NdotV,float alphaG)\n{float G=1.0/(1.0+lambdaSheen(NdotV,alphaG)+lambdaSheen(NdotL,alphaG));return G/(4.0*NdotV*NdotL);}\n#endif\n*/\n#endif\nfloat diffuseBRDF_Burley(float NdotL,float NdotV,float VdotH,float roughness) {float diffuseFresnelNV=pow5(saturateEps(1.0-NdotL));float diffuseFresnelNL=pow5(saturateEps(1.0-NdotV));float diffuseFresnel90=0.5+2.0*VdotH*VdotH*roughness;float fresnel =\n(1.0+(diffuseFresnel90-1.0)*diffuseFresnelNL) *\n(1.0+(diffuseFresnel90-1.0)*diffuseFresnelNV);return fresnel/PI;}\nconst float constant1_FON=0.5-2.0/(3.0*PI);const float constant2_FON=2.0/3.0-28.0/(15.0*PI);float E_FON_approx(float mu,float roughness)\n{float sigma=roughness; \nfloat mucomp=1.0-mu;float mucomp2=mucomp*mucomp;const mat2 Gcoeffs=mat2(0.0571085289,-0.332181442,\n0.491881867,0.0714429953);float GoverPi=dot(Gcoeffs*vec2(mucomp,mucomp2),vec2(1.0,mucomp2));return (1.0+sigma*GoverPi)/(1.0+constant1_FON*sigma);}\nvec3 diffuseBRDF_EON(vec3 albedo,float roughness,float NdotL,float NdotV,float LdotV)\n{vec3 rho=albedo;float sigma=roughness; \nfloat mu_i=NdotL; \nfloat mu_o=NdotV; \nfloat s=LdotV-mu_i*mu_o; \nfloat sovertF=s>0.0 ? s/max(mu_i,mu_o) : s; \nfloat AF=1.0/(1.0+constant1_FON*sigma); \nvec3 f_ss=(rho*RECIPROCAL_PI)*AF*(1.0+sigma*sovertF); \nfloat EFo=E_FON_approx(mu_o,sigma); \nfloat EFi=E_FON_approx(mu_i,sigma); \nfloat avgEF=AF*(1.0+constant2_FON*sigma); \nvec3 rho_ms=(rho*rho)*avgEF/(vec3(1.0)-rho*(1.0-avgEF));const float eps=1.0e-7;vec3 f_ms=(rho_ms*RECIPROCAL_PI)*max(eps,1.0-EFo) \n* max(eps,1.0-EFi)\n/ max(eps,1.0-avgEF);return (f_ss+f_ms);}\n#ifdef SS_TRANSLUCENCY\nvec3 transmittanceBRDF_Burley(const vec3 tintColor,const vec3 diffusionDistance,float thickness) {vec3 S=1./maxEps(diffusionDistance);vec3 temp=exp((-0.333333333*thickness)*S);return tintColor.rgb*0.25*(temp*temp*temp+3.0*temp);}\nfloat computeWrappedDiffuseNdotL(float NdotL,float w) {float t=1.0+w;float invt2=1.0/square(t);return saturate((NdotL+w)*invt2);}\n#endif\n#endif \n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67335: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "pbrFragmentReflectionDeclaration",
-      AF = "#ifdef REFLECTION\n#ifdef REFLECTIONMAP_3D\n#define sampleReflection(s,c) textureCube(s,c)\nuniform samplerCube reflectionSampler;\n#ifdef LODBASEDMICROSFURACE\n#define sampleReflectionLod(s,c,l) textureCubeLodEXT(s,c,l)\n#else\nuniform samplerCube reflectionSamplerLow;uniform samplerCube reflectionSamplerHigh;\n#endif\n#ifdef USEIRRADIANCEMAP\nuniform samplerCube irradianceSampler;\n#endif\n#else\n#define sampleReflection(s,c) texture2D(s,c)\nuniform sampler2D reflectionSampler;\n#ifdef LODBASEDMICROSFURACE\n#define sampleReflectionLod(s,c,l) texture2DLodEXT(s,c,l)\n#else\nuniform sampler2D reflectionSamplerLow;uniform sampler2D reflectionSamplerHigh;\n#endif\n#ifdef USEIRRADIANCEMAP\nuniform sampler2D irradianceSampler;\n#endif\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vec3 vPositionUVW;\n#else\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vec3 vDirectionW;\n#endif\n#endif\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67383: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "pbrIBLFunctions",
-      AF = "#if defined(REFLECTION) || defined(SS_REFRACTION)\nfloat getLodFromAlphaG(float cubeMapDimensionPixels,float microsurfaceAverageSlope) {float microsurfaceAverageSlopeTexels=cubeMapDimensionPixels*microsurfaceAverageSlope;float lod=log2(microsurfaceAverageSlopeTexels);return lod;}\nfloat getLinearLodFromRoughness(float cubeMapDimensionPixels,float roughness) {float lod=log2(cubeMapDimensionPixels)*roughness;return lod;}\n#endif\n#if defined(ENVIRONMENTBRDF) && defined(RADIANCEOCCLUSION)\nfloat environmentRadianceOcclusion(float ambientOcclusion,float NdotVUnclamped) {float temp=NdotVUnclamped+ambientOcclusion;return saturate(square(temp)-1.0+ambientOcclusion);}\n#endif\n#if defined(ENVIRONMENTBRDF) && defined(HORIZONOCCLUSION)\nfloat environmentHorizonOcclusion(vec3 view,vec3 normal,vec3 geometricNormal) {vec3 reflection=reflect(view,normal);float temp=saturate(1.0+1.1*dot(reflection,geometricNormal));return square(temp);}\n#endif\n#if defined(LODINREFLECTIONALPHA) || defined(SS_LODINREFRACTIONALPHA)\n#define UNPACK_LOD(x) (1.0-x)*255.0\nfloat getLodFromAlphaG(float cubeMapDimensionPixels,float alphaG,float NdotV) {float microsurfaceAverageSlope=alphaG;microsurfaceAverageSlope*=sqrt(abs(NdotV));return getLodFromAlphaG(cubeMapDimensionPixels,microsurfaceAverageSlope);}\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  56982: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "reflectionFunction",
-      AF = "vec3 computeFixedEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 direction)\n{float lon=atan(direction.z,direction.x);float lat=acos(direction.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(s,t,0); }\nvec3 computeMirroredFixedEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 direction)\n{float lon=atan(direction.z,direction.x);float lat=acos(direction.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(1.0-s,t,0); }\nvec3 computeEquirectangularCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 cameraToVertex=normalize(worldPos.xyz-eyePosition);vec3 r=normalize(reflect(cameraToVertex,worldNormal));r=vec3(reflectionMatrix*vec4(r,0));float lon=atan(r.z,r.x);float lat=acos(r.y);vec2 sphereCoords=vec2(lon,lat)*RECIPROCAL_PI2*2.0;float s=sphereCoords.x*0.5+0.5;float t=sphereCoords.y;return vec3(s,t,0);}\nvec3 computeSphericalCoords(vec4 worldPos,vec3 worldNormal,mat4 view,mat4 reflectionMatrix)\n{vec3 viewDir=normalize(vec3(view*worldPos));vec3 viewNormal=normalize(vec3(view*vec4(worldNormal,0.0)));vec3 r=reflect(viewDir,viewNormal);r=vec3(reflectionMatrix*vec4(r,0));r.z=r.z-1.0;float m=2.0*length(r);return vec3(r.x/m+0.5,1.0-r.y/m-0.5,0);}\nvec3 computePlanarCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 viewDir=worldPos.xyz-eyePosition;vec3 coords=normalize(reflect(viewDir,worldNormal));return vec3(reflectionMatrix*vec4(coords,1));}\nvec3 computeCubicCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix)\n{vec3 viewDir=normalize(worldPos.xyz-eyePosition);vec3 coords=reflect(viewDir,worldNormal);coords=vec3(reflectionMatrix*vec4(coords,0));\n#ifdef INVERTCUBICMAP\ncoords.y*=-1.0;\n#endif\nreturn coords;}\nvec3 computeCubicLocalCoords(vec4 worldPos,vec3 worldNormal,vec3 eyePosition,mat4 reflectionMatrix,vec3 reflectionSize,vec3 reflectionPosition)\n{vec3 viewDir=normalize(worldPos.xyz-eyePosition);vec3 coords=reflect(viewDir,worldNormal);coords=parallaxCorrectNormal(worldPos.xyz,coords,reflectionSize,reflectionPosition);coords=vec3(reflectionMatrix*vec4(coords,0));\n#ifdef INVERTCUBICMAP\ncoords.y*=-1.0;\n#endif\nreturn coords;}\nvec3 computeProjectionCoords(vec4 worldPos,mat4 view,mat4 reflectionMatrix)\n{return vec3(reflectionMatrix*(view*worldPos));}\nvec3 computeSkyBoxCoords(vec3 positionW,mat4 reflectionMatrix)\n{return vec3(reflectionMatrix*vec4(positionW,1.));}\n#ifdef REFLECTION\nvec3 computeReflectionCoords(vec4 worldPos,vec3 worldNormal)\n{\n#ifdef REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED\nvec3 direction=normalize(vDirectionW);return computeMirroredFixedEquirectangularCoords(worldPos,worldNormal,direction);\n#endif\n#ifdef REFLECTIONMAP_EQUIRECTANGULAR_FIXED\nvec3 direction=normalize(vDirectionW);return computeFixedEquirectangularCoords(worldPos,worldNormal,direction);\n#endif\n#ifdef REFLECTIONMAP_EQUIRECTANGULAR\nreturn computeEquirectangularCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_SPHERICAL\nreturn computeSphericalCoords(worldPos,worldNormal,view,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_PLANAR\nreturn computePlanarCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_CUBIC\n#ifdef USE_LOCAL_REFLECTIONMAP_CUBIC\nreturn computeCubicLocalCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix,vReflectionSize,vReflectionPosition);\n#else\nreturn computeCubicCoords(worldPos,worldNormal,vEyePosition.xyz,reflectionMatrix);\n#endif\n#endif\n#ifdef REFLECTIONMAP_PROJECTION\nreturn computeProjectionCoords(worldPos,view,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nreturn computeSkyBoxCoords(vPositionUVW,reflectionMatrix);\n#endif\n#ifdef REFLECTIONMAP_EXPLICIT\nreturn vec3(0,0,0);\n#endif\n}\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  56974: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "samplerFragmentDeclaration",
-      AF = "#ifdef _DEFINENAME_\n#if _DEFINENAME_DIRECTUV==1\n#define v_VARYINGNAME_UV vMainUV1\n#elif _DEFINENAME_DIRECTUV==2\n#define v_VARYINGNAME_UV vMainUV2\n#elif _DEFINENAME_DIRECTUV==3\n#define v_VARYINGNAME_UV vMainUV3\n#elif _DEFINENAME_DIRECTUV==4\n#define v_VARYINGNAME_UV vMainUV4\n#elif _DEFINENAME_DIRECTUV==5\n#define v_VARYINGNAME_UV vMainUV5\n#elif _DEFINENAME_DIRECTUV==6\n#define v_VARYINGNAME_UV vMainUV6\n#else\nvarying vec2 v_VARYINGNAME_UV;\n#endif\nuniform sampler2D _SAMPLERNAME_Sampler;\n#endif\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67520: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "sceneFragmentDeclaration",
-      AF = "uniform mat4 viewProjection;\n#ifdef MULTIVIEW\nuniform mat4 viewProjectionR;\n#endif\nuniform mat4 view;uniform mat4 projection;uniform vec4 vEyePosition;uniform mat4 inverseProjection;\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  56707: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF
-    });
-    var KF = IF(43316);
-    const sF = "sceneUboDeclaration",
-      AF = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
-    KF.e.IncludesShadersStore[sF] || (KF.e.IncludesShadersStore[sF] = AF);
-    const uF = {
-      name: sF,
-      shader: AF
-    }
-  },
-  67627: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      geometryPixelShader: () => xF
-    });
-    var KF = IF(43316),
-      sF = IF(56914),
-      AF = IF(57014);
-    const uF = "mrtFragmentDeclaration",
-      iF = "#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\n#ifdef MESH_BLEND_TAG\n#if {X}>0\n#if MESH_BLEND_TAG_INDEX==0\nlayout(location=0) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=0) out highp vec4 glFragData0;\n#endif\n#endif\n#if {X}>1\n#if MESH_BLEND_TAG_INDEX==1\nlayout(location=1) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=1) out highp vec4 glFragData1;\n#endif\n#endif\n#if {X}>2\n#if MESH_BLEND_TAG_INDEX==2\nlayout(location=2) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=2) out highp vec4 glFragData2;\n#endif\n#endif\n#if {X}>3\n#if MESH_BLEND_TAG_INDEX==3\nlayout(location=3) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=3) out highp vec4 glFragData3;\n#endif\n#endif\n#if {X}>4\n#if MESH_BLEND_TAG_INDEX==4\nlayout(location=4) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=4) out highp vec4 glFragData4;\n#endif\n#endif\n#if {X}>5\n#if MESH_BLEND_TAG_INDEX==5\nlayout(location=5) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=5) out highp vec4 glFragData5;\n#endif\n#endif\n#if {X}>6\n#if MESH_BLEND_TAG_INDEX==6\nlayout(location=6) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=6) out highp vec4 glFragData6;\n#endif\n#endif\n#if {X}>7\n#if MESH_BLEND_TAG_INDEX==7\nlayout(location=7) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=7) out highp vec4 glFragData7;\n#endif\n#endif\nvoid writeGeometryFragmentOutput(highp int index,highp vec4 value) {\n#if {X}>0 && MESH_BLEND_TAG_INDEX != 0\nif (index==0) { glFragData0=value; }\n#endif\n#if {X}>1 && MESH_BLEND_TAG_INDEX != 1\nif (index==1) { glFragData1=value; }\n#endif\n#if {X}>2 && MESH_BLEND_TAG_INDEX != 2\nif (index==2) { glFragData2=value; }\n#endif\n#if {X}>3 && MESH_BLEND_TAG_INDEX != 3\nif (index==3) { glFragData3=value; }\n#endif\n#if {X}>4 && MESH_BLEND_TAG_INDEX != 4\nif (index==4) { glFragData4=value; }\n#endif\n#if {X}>5 && MESH_BLEND_TAG_INDEX != 5\nif (index==5) { glFragData5=value; }\n#endif\n#if {X}>6 && MESH_BLEND_TAG_INDEX != 6\nif (index==6) { glFragData6=value; }\n#endif\n#if {X}>7 && MESH_BLEND_TAG_INDEX != 7\nif (index==7) { glFragData7=value; }\n#endif\n}\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) writeGeometryFragmentOutput(INDEX,VALUE)\n#else\nlayout(location=0) out vec4 glFragData[{X}];\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) gl_FragData[INDEX]=VALUE\n#endif\n#else\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) gl_FragData[INDEX]=VALUE\n#endif\n";
-    KF.e.IncludesShadersStore[uF] || (KF.e.IncludesShadersStore[uF] = iF);
-    const bF = {
-      name: uF,
-      shader: iF
+    var Yb = Qb(44337),
+      Vb = Qb(41678),
+      Hb = Qb(40655),
+      Sb = Qb(44023),
+      rb = Qb(44517);
+    const fb = {
+      positions: [1, 1, -1, 1, -1, -1, 1, -1],
+      indices: [0, 1, 2, 0, 2, 3]
     };
-    var oF = IF(57003),
-      rF = IF(56974),
-      GF = IF(57011),
-      kF = IF(56738),
-      QF = IF(67335),
-      YF = IF(67520),
-      zF = IF(56707),
-      BF = IF(67311),
-      JF = IF(67527),
-      SF = IF(67383),
-      VF = IF(56982),
-      tF = IF(67535),
-      RF = IF(67538),
-      pF = IF(57028),
-      fF = IF(57036),
-      MF = IF(67552),
-      eF = IF(67544);
-    const DF = "geometryPixelShader",
-      LF = "#extension GL_EXT_draw_buffers : require\n#if defined(BUMP) || !defined(NORMAL)\n#extension GL_OES_standard_derivatives : enable\n#endif\nprecision highp float;\n#ifdef BUMP\nvarying mat4 vWorldView;varying vec3 vNormalW;\n#else\nvarying vec3 vNormalV;\n#endif\nvarying vec4 vViewPos;\n#if defined(POSITION) || defined(BUMP) || defined(IRRADIANCE)\nvarying vec3 vPositionW;\n#endif\n#if defined(VELOCITY) || defined(VELOCITY_LINEAR)\nvarying vec4 vCurrentPosition;varying vec4 vPreviousPosition;\n#endif\n#ifdef NEED_UV\nvarying vec2 vUV;\n#endif\n#ifdef BUMP\nuniform vec3 vBumpInfos;uniform vec2 vTangentSpaceParams;\n#endif\n#if defined(REFLECTIVITY)\n#if defined(ORMTEXTURE) || defined(SPECULARGLOSSINESSTEXTURE) || defined(REFLECTIVITYTEXTURE)\nuniform sampler2D reflectivitySampler;varying vec2 vReflectivityUV;\n#else\n#ifdef METALLIC_TEXTURE\nuniform sampler2D metallicSampler;varying vec2 vMetallicUV;\n#endif\n#ifdef ROUGHNESS_TEXTURE\nuniform sampler2D roughnessSampler;varying vec2 vRoughnessUV;\n#endif\n#endif\n#ifdef ALBEDOTEXTURE\nvarying vec2 vAlbedoUV;uniform sampler2D albedoSampler;\n#endif\n#ifdef REFLECTIVITYCOLOR\nuniform vec3 reflectivityColor;\n#endif\n#ifdef ALBEDOCOLOR\nuniform vec3 albedoColor;\n#endif\n#ifdef METALLIC\nuniform float metallic;\n#endif\n#if defined(ROUGHNESS) || defined(GLOSSINESS)\nuniform float glossiness;\n#endif\n#endif\n#if defined(ALPHATEST) && defined(NEED_UV)\nuniform sampler2D diffuseSampler;uniform float alphaCutOff;\n#endif\n#ifdef OBJECT_ID\nuniform float objectId;\n#include<objectIdFunctions>\n#endif\n#ifdef MESH_BLEND_TAG\nuniform int meshBlendTag;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<mrtFragmentDeclaration>[SCENE_MRT_COUNT]\n#include<bumpFragmentMainFunctions>\n#include<bumpFragmentFunctions>\n#include<helperFunctions>\n#ifdef IRRADIANCE\n#include<pbrFragmentReflectionDeclaration>\n#ifdef REFLECTION\n#ifdef USEIRRADIANCEMAP\n#include<__decl__sceneFragment>\nuniform mat4 reflectionMatrix;uniform vec2 vReflectionInfos;uniform vec3 vReflectionDominantDirection;\n#include<pbrBRDFFunctions>\n#include<openpbrDielectricReflectance>\n#include<pbrIBLFunctions>\n#include<reflectionFunction>\n#include<openpbrGeometryInfo>\n#include<openpbrIblFunctions>\n#elif defined(USESPHERICALFROMREFLECTIONMAP)\nvarying vec3 vEnvironmentIrradiance;\n#endif\n#ifdef IBL_SHADOW_TEXTURE\nuniform sampler2D iblShadowSampler;uniform vec2 shadowTextureSize;\n#endif\n#ifdef IRRADIANCE_SCATTER_MASK\nuniform float vSubsurfaceWeight;\n#include<samplerFragmentDeclaration>(_DEFINENAME_,SUBSURFACE_WEIGHT,_VARYINGNAME_,SubsurfaceWeight,_SAMPLERNAME_,subsurfaceWeight)\nuniform float vSubsurfaceScatterAnisotropy;uniform float vTransmissionWeight;\n#include<samplerFragmentDeclaration>(_DEFINENAME_,TRANSMISSION_WEIGHT,_VARYINGNAME_,TransmissionWeight,_SAMPLERNAME_,transmissionWeight)\nuniform float vTransmissionScatterAnisotropy;\n#endif\n#endif\n#endif\nvoid main() {\n#include<clipPlaneFragment>\n#ifdef ALPHATEST\nif (texture2D(diffuseSampler,vUV).a<alphaCutOff)\ndiscard;\n#endif\nvec3 normalOutput;\n#ifdef BUMP\nvec3 normalW=normalize(vNormalW);\n#include<bumpFragment>\n#ifdef NORMAL_WORLDSPACE\nnormalOutput=normalW;\n#else\nnormalOutput=normalize(vec3(vWorldView*vec4(normalW,0.0)));\n#endif\n#elif defined(HAS_NORMAL_ATTRIBUTE)\nnormalOutput=normalize(vNormalV);\n#elif defined(POSITION)\nnormalOutput=normalize(-cross(dFdx(vPositionW),dFdy(vPositionW)));\n#endif\n#ifdef ENCODE_NORMAL\nnormalOutput=normalOutput*0.5+0.5;\n#endif\n#ifdef DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(DEPTH_INDEX,vec4(vViewPos.z/vViewPos.w,0.0,0.0,1.0));\n#endif\n#ifdef NORMAL\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(NORMAL_INDEX,vec4(normalOutput,1.0));\n#endif\n#ifdef SCREENSPACE_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(SCREENSPACE_DEPTH_INDEX,vec4(gl_FragCoord.z,0.0,0.0,1.0));\n#endif\n#ifdef POSITION\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(POSITION_INDEX,vec4(vPositionW,1.0));\n#endif\n#ifdef OBJECT_ID\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(OBJECT_ID_INDEX,encodeObjectId(objectId));\n#endif\n#ifdef MESH_BLEND_TAG\nmeshBlendTagOutput=uvec4(uint(meshBlendTag),0u,0u,0u);\n#endif\n#ifdef VELOCITY\nvec2 a=(vCurrentPosition.xy/vCurrentPosition.w)*0.5+0.5;vec2 b=(vPreviousPosition.xy/vPreviousPosition.w)*0.5+0.5;vec2 velocity=abs(a-b);velocity=vec2(pow(velocity.x,1.0/3.0),pow(velocity.y,1.0/3.0))*sign(a-b)*0.5+0.5;WRITE_GEOMETRY_FRAGMENT_OUTPUT(VELOCITY_INDEX,vec4(velocity,0.0,1.0));\n#endif\n#ifdef VELOCITY_LINEAR\nvec2 velocity=vec2(0.5)*((vPreviousPosition.xy/vPreviousPosition.w) -\n(vCurrentPosition.xy/vCurrentPosition.w));WRITE_GEOMETRY_FRAGMENT_OUTPUT(VELOCITY_LINEAR_INDEX,vec4(velocity,0.0,1.0));\n#endif\n#ifdef REFLECTIVITY\nvec4 reflectivity=vec4(0.0,0.0,0.0,1.0);\n#ifdef METALLICWORKFLOW\nfloat metal=1.0;float roughness=1.0;\n#ifdef ORMTEXTURE\nmetal*=texture2D(reflectivitySampler,vReflectivityUV).b;roughness*=texture2D(reflectivitySampler,vReflectivityUV).g;\n#else\n#ifdef METALLIC_TEXTURE\nmetal*=texture2D(metallicSampler,vMetallicUV).r;\n#endif\n#ifdef ROUGHNESS_TEXTURE\nroughness*=texture2D(roughnessSampler,vRoughnessUV).r;\n#endif\n#endif\n#ifdef METALLIC\nmetal*=metallic;\n#endif\n#ifdef ROUGHNESS\nroughness*=(1.0-glossiness); \n#endif\nreflectivity.a-=roughness;vec3 color=vec3(1.0);\n#ifdef ALBEDOTEXTURE\ncolor=texture2D(albedoSampler,vAlbedoUV).rgb;\n#ifdef GAMMAALBEDO\ncolor=toLinearSpace(color);\n#endif\n#endif\n#ifdef ALBEDOCOLOR\ncolor*=albedoColor.xyz;\n#endif\nreflectivity.rgb=mix(vec3(0.04),color,metal);\n#else\n#if defined(SPECULARGLOSSINESSTEXTURE) || defined(REFLECTIVITYTEXTURE)\nreflectivity=texture2D(reflectivitySampler,vReflectivityUV);\n#ifdef GAMMAREFLECTIVITYTEXTURE\nreflectivity.rgb=toLinearSpace(reflectivity.rgb);\n#endif\n#else \n#ifdef REFLECTIVITYCOLOR\nreflectivity.rgb=toLinearSpace(reflectivityColor.xyz);reflectivity.a=1.0;\n#endif\n#endif\n#ifdef GLOSSINESSS\nreflectivity.a*=glossiness; \n#endif\n#endif\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(REFLECTIVITY_INDEX,reflectivity);\n#endif\n#ifdef IRRADIANCE\nvec3 irradiance=vec3(0.0);float irradiance_alpha=1.0;\n#ifdef REFLECTION\n#ifdef IRRADIANCE_SCATTER_MASK\n#ifndef BUMP\nvec2 uvOffset=vec2(0.0);\n#endif\nvec3 vSubsurfaceColor=vec3(1.0);float vSubsurfaceRadius=0.0;vec3 vSubsurfaceRadiusScale=vec3(1.0);\n#include<openpbrSubsurfaceLayerData>\nfloat vTransmissionDepth=1.0;vec3 vTransmissionColor=vec3(1.0);vec3 vTransmissionScatter=vec3(0.0);float vTransmissionDispersionScale=0.0;float vTransmissionDispersionAbbeNumber=0.0;\n#include<openpbrTransmissionLayerData>\n#endif\n#ifdef IBL_SHADOW_TEXTURE\n#ifdef COLORED_IBL_SHADOWS\nvec3 iblShadowValue=texture(iblShadowSampler,gl_FragCoord.xy/shadowTextureSize).rgb;\n#else\nvec3 iblShadowValue=vec3(texture(iblShadowSampler,gl_FragCoord.xy/shadowTextureSize).r);\n#endif\n#endif\n#if defined(USEIRRADIANCEMAP)\n#ifdef IRRADIANCE_SCATTER_MASK\nfloat bendAmount=subsurface_weight*-min(subsurface_scatter_anisotropy,0.0);bendAmount=mix(bendAmount,-min(transmission_scatter_anisotropy,0.0),transmission_weight);vec3 viewVector=normalize(vEyePosition.xyz-vPositionW.xyz);vec3 bentNormal=mix(normalOutput,viewVector,bendAmount*dot(normalOutput,viewVector));\n#else\nvec3 bentNormal=normalOutput;\n#endif\nirradiance=sampleIrradiance(\nbentNormal\n#if defined(NORMAL) && defined(USESPHERICALINVERTEX)\n,vEnvironmentIrradiance\n#endif\n#if (defined(USESPHERICALFROMREFLECTIONMAP) && (!defined(NORMAL) || !defined(USESPHERICALINVERTEX))) || (defined(USEIRRADIANCEMAP) && defined(REFLECTIONMAP_3D))\n,reflectionMatrix\n#endif\n#ifdef USEIRRADIANCEMAP\n,irradianceSampler\n#ifdef USE_IRRADIANCE_DOMINANT_DIRECTION\n,vReflectionDominantDirection\n#endif\n#endif\n#ifdef REALTIME_FILTERING\n,vReflectionFilteringInfo\n#ifdef IBL_CDF_FILTERING\n,icdfSampler\n#endif\n#endif\n,vReflectionInfos\n,vViewPos.xyz\n,1.0\n,vec3(1.0)\n);\n#elif defined(USESPHERICALFROMREFLECTIONMAP)\nirradiance=vEnvironmentIrradiance;\n#endif\n#ifdef IBL_SHADOW_TEXTURE\nirradiance*=iblShadowValue;\n#endif\n#ifdef IRRADIANCE_SCATTER_MASK\nirradiance_alpha=min(subsurface_weight+transmission_weight,1.0);\n#endif\n#endif\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(IRRADIANCE_INDEX,vec4(irradiance,irradiance_alpha));\n#endif\n}\n";
-    KF.e.ShadersStore[DF] || (KF.e.ShadersStore[DF] = LF);
-    const CF = [sF.b, AF.d, bF, oF.c, rF.e, GF.e, kF.c, QF.b, YF.b, zF.d, BF.b, JF.b, SF.c, VF.c, tF.d, RF.c, pF.c, fF.c, MF.e, eF.d];
-    for (const aF of CF) KF.e.IncludesShadersStore[aF.name] || (KF.e.IncludesShadersStore[aF.name] = aF.shader);
-    const xF = {
-      name: DF,
-      shader: LF
+    class mb {
+      constructor(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fb;
+        this._fullscreenViewport = new Vb.e(0, 0, 1, 1);
+        const Qb = Lb.positions ?? fb.positions,
+          Hb = Lb.indices ?? fb.indices;
+        this.engine = bb, this._vertexBuffers = {
+          [Yb.j.PositionKind]: new Yb.j(bb, Qb, Yb.j.PositionKind, !1, !1, 2)
+        }, this._indexBuffer = bb.createIndexBuffer(Hb), this._indexBufferLength = Hb.length, this._onContextRestoredObserver = bb.pG.add((() => {
+          this._indexBuffer = bb.createIndexBuffer(Hb);
+          for (const bb in this._vertexBuffers) {
+            this._vertexBuffers[bb]._rebuild()
+          }
+        }))
+      }
+      setViewport() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this._fullscreenViewport;
+        this.engine.setViewport(bb)
+      }
+      bindBuffers(bb) {
+        this.engine.bindBuffers(this._vertexBuffers, this._indexBuffer, bb)
+      }
+      applyEffectWrapper(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.engine.setState(!0), this.engine.depthCullingState.depthTest = Lb, this.engine.stencilState.stencilTest = Qb, this.engine.enableEffect(bb.drawWrapper), this.bindBuffers(bb.effect), bb.onApplyObservable.notifyObservers({})
+      }
+      saveStates() {
+        this._savedStateDepthTest = this.engine.depthCullingState.depthTest, this._savedStateStencilTest = this.engine.stencilState.stencilTest
+      }
+      restoreStates() {
+        this.engine.depthCullingState.depthTest = this._savedStateDepthTest, this.engine.stencilState.stencilTest = this._savedStateStencilTest
+      }
+      draw() {
+        this.engine.drawElementsType(0, 0, this._indexBufferLength)
+      }
+      _isRenderTargetTexture(bb) {
+        return void 0 !== bb.renderTarget
+      }
+      render(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (!bb.effect.isReady()) return;
+        this.saveStates(), this.setViewport();
+        const Qb = null === Lb ? null : this._isRenderTargetTexture(Lb) ? Lb.renderTarget : Lb;
+        Qb && this.engine.bindFramebuffer(Qb), this.applyEffectWrapper(bb), this.draw(), Qb && this.engine.unBindFramebuffer(Qb), this.restoreStates()
+      }
+      dispose() {
+        const bb = this._vertexBuffers[Yb.j.PositionKind];
+        bb && (bb.dispose(), delete this._vertexBuffers[Yb.j.PositionKind]), this._indexBuffer && this.engine._releaseBuffer(this._indexBuffer), this._onContextRestoredObserver && (this.engine.pG.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null)
+      }
     }
+    class Ab {
+      static RegisterShaderCodeProcessing(bb, Lb) {
+        Lb ? Ab._CustomShaderCodeProcessing[bb ?? ""] = Lb : delete Ab._CustomShaderCodeProcessing[bb ?? ""]
+      }
+      static _GetShaderCodeProcessing(bb) {
+        return Ab._CustomShaderCodeProcessing[bb] ?? Ab._CustomShaderCodeProcessing[""]
+      }
+      get name() {
+        return this.options.name
+      }
+      set name(bb) {
+        this.options.name = bb
+      }
+      isReady() {
+        return this._drawWrapper.effect?.isReady() ?? !1
+      }
+      get drawWrapper() {
+        return this._drawWrapper
+      }
+      get effect() {
+        return this._drawWrapper.effect
+      }
+      set effect(bb) {
+        this._drawWrapper.effect = bb
+      }
+      constructor(bb) {
+        this.alphaMode = 0, this.onEffectCreatedObservable = new Hb.c(void 0, !0), this.onApplyObservable = new Hb.c, this._shadersLoaded = !1, this._webGPUReady = !1, this._importPromises = [], this.options = {
+          ...bb,
+          name: bb.name || "effectWrapper",
+          engine: bb.engine,
+          uniforms: bb.uniforms || bb.uniformNames || [],
+          uniformNames: void 0,
+          samplers: bb.samplers || bb.samplerNames || [],
+          samplerNames: void 0,
+          attributeNames: bb.attributeNames || ["position"],
+          uniformBuffers: bb.uniformBuffers || [],
+          defines: bb.defines || "",
+          useShaderStore: bb.useShaderStore || !1,
+          vertexUrl: bb.vertexUrl || bb.vertexShader || "postprocess",
+          vertexShader: void 0,
+          fragmentShader: bb.fragmentShader || "pass",
+          indexParameters: bb.indexParameters,
+          blockCompilation: bb.blockCompilation || !1,
+          shaderLanguage: bb.shaderLanguage || 0,
+          onCompiled: bb.onCompiled || void 0,
+          extraInitializations: bb.extraInitializations || void 0,
+          extraInitializationsAsync: bb.extraInitializationsAsync || void 0,
+          useAsPostProcess: bb.useAsPostProcess ?? !1,
+          allowEmptySourceTexture: bb.allowEmptySourceTexture ?? !1
+        }, this.options.uniformNames = this.options.uniforms, this.options.samplerNames = this.options.samplers, this.options.vertexShader = this.options.vertexUrl, this.options.useAsPostProcess && (this.options.allowEmptySourceTexture || -1 !== this.options.samplers.indexOf("textureSampler") || this.options.samplers.push("textureSampler"), -1 === this.options.uniforms.indexOf("scale") && this.options.uniforms.push("scale")), bb.vertexUrl || bb.vertexShader ? this._shaderPath = {
+          vertexSource: this.options.vertexShader
+        } : (this.options.useAsPostProcess || (this.options.uniforms.push("scale"), this.onApplyObservable.add((() => {
+          this.effect.setFloat2("scale", 1, 1)
+        }))), this._shaderPath = {
+          vertex: this.options.vertexShader
+        }), this._shaderPath.fragmentSource = this.options.fragmentShader, this._shaderPath.spectorName = this.options.name, this.options.useShaderStore && (this._shaderPath.fragment = this._shaderPath.fragmentSource, this._shaderPath.vertex || (this._shaderPath.vertex = this._shaderPath.vertexSource), delete this._shaderPath.fragmentSource, delete this._shaderPath.vertexSource), this.onApplyObservable.add((() => {
+          this.bind()
+        })), this.options.useShaderStore || (this._onContextRestoredObserver = this.options.engine.pG.add((() => {
+          this.effect._pipelineContext = null, this.effect._prepareEffect()
+        }))), this._drawWrapper = new rb.e(this.options.engine), this._webGPUReady = 1 === this.options.shaderLanguage;
+        const Lb = Array.isArray(this.options.defines) ? this.options.defines.join("\n") : this.options.defines;
+        this._postConstructor(this.options.blockCompilation, Lb, this.options.extraInitializations)
+      }
+      _gatherImports() {}
+      _postConstructor(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Yb = arguments.length > 2 ? arguments[2] : void 0,
+          Vb = arguments.length > 3 ? arguments[3] : void 0;
+        this._importPromises.length = 0, Vb && this._importPromises.push(...Vb);
+        const Hb = this.options.engine.isWebGPU && !Ab.ForceGLSL;
+        this._gatherImports(Hb, this._importPromises), this.options.useShaderStore && "postprocess" === this._shaderPath.vertex && this._importPromises.push(Hb && this._webGPUReady ? Qb.e(724).then((() => Qb(68189))) : Qb.e(713).then((() => Qb(68036)))), void 0 !== Yb && Yb(Hb, this._importPromises), Hb && this._webGPUReady && (this.options.shaderLanguage = 1), bb || this.updateEffect(Lb)
+      }
+      updateEffect() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          Yb = arguments.length > 3 ? arguments[3] : void 0,
+          Vb = arguments.length > 4 ? arguments[4] : void 0,
+          Hb = arguments.length > 5 ? arguments[5] : void 0,
+          rb = arguments.length > 6 ? arguments[6] : void 0,
+          fb = arguments.length > 7 ? arguments[7] : void 0;
+        const mb = Ab._GetShaderCodeProcessing(this.name);
+        if (mb?.defineCustomBindings) {
+          const Yb = Lb?.slice() ?? [];
+          Yb.push(...this.options.uniforms);
+          const Vb = Qb?.slice() ?? [];
+          Vb.push(...this.options.samplers), bb = mb.defineCustomBindings(this.name, bb, Yb, Vb), Lb = Yb, Qb = Vb
+        }
+        this.options.defines = bb || "";
+        const Fb = this._shadersLoaded || 0 === this._importPromises.length ? void 0 : async () => {
+          await Promise.all(this._importPromises), this._shadersLoaded = !0
+        };
+        let wb;
+        wb = this.options.extraInitializationsAsync ? async () => {
+          await (Fb?.()), await this.options.extraInitializationsAsync()
+        }: Fb, this.options.useShaderStore ? this._drawWrapper.effect = this.options.engine.createEffect({
+          vertex: rb ?? this._shaderPath.vertex,
+          fragment: fb ?? this._shaderPath.fragment
+        }, {
+          attributes: this.options.attributeNames,
+          uniformsNames: Lb || this.options.uniforms,
+          uniformBuffersNames: this.options.uniformBuffers,
+          samplers: Qb || this.options.samplers,
+          defines: null !== bb ? bb : "",
+          fallbacks: null,
+          onCompiled: Vb ?? this.options.onCompiled,
+          onError: Hb ?? null,
+          indexParameters: Yb || this.options.indexParameters,
+          processCodeAfterIncludes: mb?.processCodeAfterIncludes ? (bb, Lb) => mb.processCodeAfterIncludes(this.name, bb, Lb) : null,
+          processFinalCode: mb?.processFinalCode ? (bb, Lb) => mb.processFinalCode(this.name, bb, Lb) : null,
+          shaderLanguage: this.options.shaderLanguage,
+          extraInitializationsAsync: wb
+        }, this.options.engine) : this._drawWrapper.effect = new Sb.b(this._shaderPath, this.options.attributeNames, Lb || this.options.uniforms, Qb || this.options.samplerNames, this.options.engine, bb, void 0, Vb || this.options.onCompiled, void 0, void 0, void 0, this.options.shaderLanguage, wb), this.onEffectCreatedObservable.notifyObservers(this._drawWrapper.effect)
+      }
+      bind() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.options.useAsPostProcess && !bb && (this.options.engine.setAlphaMode(this.alphaMode), this.drawWrapper.effect.setFloat2("scale", 1, 1)), Ab._GetShaderCodeProcessing(this.name)?.bindCustomBindings?.(this.name, this._drawWrapper.effect)
+      }
+      dispose() {
+        this._onContextRestoredObserver && (this.effect.MG().pG.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null), this.onEffectCreatedObservable.clear(), this._drawWrapper.dispose(!0)
+      }
+    }
+    Ab.ForceGLSL = !1, Ab._CustomShaderCodeProcessing = {}
+  },
+  57446: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      Dispose: () => ab,
+      DumpData: () => ib,
+      DumpDataAsync: () => kb,
+      DumpFramebuffer: () => Tb,
+      DumpTools: () => lb,
+      EncodeImageAsync: () => Gb,
+      RegisterDumpTools: () => sb
+    });
+    var Yb = Qb(44185),
+      Vb = Qb(57420),
+      Hb = Qb(44290),
+      Sb = Qb(40659),
+      rb = Qb(40647),
+      fb = Qb(42366),
+      mb = Qb(44250),
+      Ab = Qb(44189);
+    let Fb = null;
+    async function wb() {
+      return Fb || (Fb = async function() {
+        const bb = rb.e.LastCreatedEngine?.createCanvas(100, 100) ?? new OffscreenCanvas(100, 100);
+        bb instanceof OffscreenCanvas && fb.d.Warn("DumpData: OffscreenCanvas will be used for dumping data. This may result in lossy alpha values.");
+        const {
+          ThinEngine: Lb
+        } = await Promise.resolve().then((() => Qb(44018)));
+        if (!Lb.IsSupported) throw new Error("DumpData: No WebGL context available. Cannot dump data.");
+        const Yb = new Lb(bb, !1, {
+          preserveDrawingBuffer: !0,
+          depth: !1,
+          stencil: !1,
+          alpha: !0,
+          premultipliedAlpha: !1,
+          antialias: !1,
+          failIfMajorPerformanceCaveat: !1
+        });
+        rb.e.Instances.pop(), rb.e.OnEnginesDisposedObservable.add((bb => {
+          Yb && bb !== Yb && !Yb.nC && 0 === rb.e.Instances.length && ab()
+        })), Yb.getCaps().parallelShaderCompile = void 0;
+        const Hb = new Vb.d(Yb),
+          {
+            passPixelShader: Sb
+          } = await Qb.e(732).then((() => Qb(68241))),
+          mb = new Vb.f({
+            engine: Yb,
+            name: Sb.name,
+            fragmentShader: Sb.shader,
+            samplerNames: ["textureSampler"]
+          });
+        return {
+          canvas: bb,
+          dumpEngine: {
+            engine: Yb,
+            renderer: Hb,
+            wrapper: mb
+          }
+        }
+      }()), await Fb
+    }
+    let Xb = (() => {
+      var bb;
+      let Lb, Qb = [];
+      return bb = class {
+        static async EncodeImageAsync(bb, Lb, Qb, Yb, Vb, Sb) {
+          const rb = await wb(),
+            fb = rb.dumpEngine;
+          fb.engine.setSize(Lb, Qb, !0);
+          const mb = fb.engine.createRawTexture(bb, Lb, Qb, 5, !1, !Vb, 1);
+          return fb.renderer.setViewport(), fb.renderer.applyEffectWrapper(fb.wrapper), fb.wrapper.effect._bindTexture("textureSampler", mb), fb.renderer.draw(), mb.dispose(), await new Promise(((bb, Lb) => {
+            Hb.g.ToBlob(rb.canvas, (Qb => {
+              Qb ? bb(Qb) : Lb(new Error("EncodeImageAsync: Failed to convert canvas to blob."))
+            }), Yb, Sb)
+          }))
+        }
+      }, (() => {
+        const Vb = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Lb = [Ab.g], (0, Yb.i)(bb, null, Lb, {
+          kind: "method",
+          name: "EncodeImageAsync",
+          static: !0,
+          private: !1,
+          access: {
+            has: bb => "EncodeImageAsync" in bb,
+            get: bb => bb.EncodeImageAsync
+          },
+          metadata: Vb
+        }, null, Qb), Vb && Object.defineProperty(bb, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: Vb
+        }), (0, Yb.l)(bb, Qb)
+      })(), bb
+    })();
+    const Gb = Xb.EncodeImageAsync;
+    async function Tb(bb, Lb, Qb, Yb) {
+      let Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        Hb = arguments.length > 5 ? arguments[5] : void 0,
+        Sb = arguments.length > 6 ? arguments[6] : void 0;
+      const rb = await Qb.readPixels(0, 0, bb, Lb);
+      ib(bb, Lb, new Uint8Array(rb.buffer), Yb, Vb, Hb, !0, void 0, Sb)
+    }
+    async function kb(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        Vb = arguments.length > 4 ? arguments[4] : void 0,
+        rb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Ab = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        Fb = arguments.length > 7 ? arguments[7] : void 0;
+      if (Qb instanceof Float32Array) {
+        const bb = new Uint8Array(Qb.length);
+        let Lb = Qb.length;
+        for (; Lb--;) {
+          const Yb = Qb[Lb];
+          bb[Lb] = Math.round(255 * (0, Sb.Clamp)(Yb))
+        }
+        Qb = bb
+      }
+      const wb = await Xb.EncodeImageAsync(Qb, bb, Lb, Yb, rb, Fb);
+      void 0 !== Vb && Hb.g.DownloadBlob(wb, Vb), wb.type !== Yb && fb.d.Warn(`DumpData: The requested mimeType '${Yb}' is not supported. The result has mimeType '${wb.type}' instead.`);
+      const Gb = await wb.arrayBuffer();
+      return Ab ? Gb : `data:${Yb};base64,${(0,mb.i)(Gb)}`
+    }
+
+    function ib(bb, Lb, Qb, Yb) {
+      let Vb = arguments.length > 5 ? arguments[5] : void 0;
+      void 0 !== Vb || Yb || (Vb = ""), kb(bb, Lb, Qb, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png", Vb, arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] && arguments[7], arguments.length > 8 ? arguments[8] : void 0).then((bb => {
+        Yb && Yb(bb)
+      }))
+    }
+
+    function ab() {
+      Fb && (Fb?.then((bb => {
+        bb.canvas instanceof HTMLCanvasElement && bb.canvas.remove(), bb.dumpEngine && (bb.dumpEngine.engine.dispose(), bb.dumpEngine.renderer.dispose(), bb.dumpEngine.wrapper.dispose())
+      })), Fb = null)
+    }
+    const lb = {
+      DumpData: ib,
+      DumpDataAsync: kb,
+      DumpFramebuffer: Tb,
+      Dispose: ab
+    };
+    let Nb = !1;
+
+    function sb() {
+      if (Nb) return;
+      Nb = !0;
+      Hb.g.DumpData = ib, Hb.g.DumpDataAsync = kb, Hb.g.DumpFramebuffer = Tb
+    }
+  },
+  57427: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Xb,
+      f: () => Gb,
+      i: () => Tb
+    });
+    var Yb = Qb(44671),
+      Vb = Qb(57432),
+      Hb = Qb(44185),
+      Sb = Qb(57417),
+      rb = Qb(44202),
+      fb = Qb(57440),
+      mb = Qb(44189);
+    class Ab extends Sb.d {
+      getClassName() {
+        return "PassPostProcess"
+      }
+      constructor(bb, Lb) {
+        let Qb = arguments.length > 4 ? arguments[4] : void 0;
+        const Yb = {
+          size: "number" === typeof Lb ? Lb : void 0,
+          camera: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          samplingMode: arguments.length > 3 ? arguments[3] : void 0,
+          engine: Qb,
+          reusable: arguments.length > 5 ? arguments[5] : void 0,
+          textureType: arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
+          blockCompilation: arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          ...Lb
+        };
+        super(bb, fb.f.FragmentUrl, {
+          effectWrapper: "number" !== typeof Lb && Lb.effectWrapper ? void 0 : new fb.f(bb, Qb, Yb),
+          ...Yb
+        })
+      }
+      static _Parse(bb, Lb, Qb, Yb) {
+        return rb.b.Parse((() => new Ab(bb.name, bb.options, Lb, bb.renderTargetSamplingMode, bb._engine, bb.reusable)), bb, Qb, Yb)
+      }
+    }(() => {
+      var bb;
+      let Lb, Qb = Sb.d,
+        Yb = [];
+      bb = class extends Qb {
+        get face() {
+          return this._effectWrapper.face
+        }
+        set face(bb) {
+          this._effectWrapper.face = bb
+        }
+        getClassName() {
+          return "PassCubePostProcess"
+        }
+        constructor(bb, Lb) {
+          let Qb = arguments.length > 4 ? arguments[4] : void 0;
+          const Vb = {
+            size: "number" === typeof Lb ? Lb : void 0,
+            camera: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            samplingMode: arguments.length > 3 ? arguments[3] : void 0,
+            engine: Qb,
+            reusable: arguments.length > 5 ? arguments[5] : void 0,
+            textureType: arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
+            blockCompilation: arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+            ...Lb
+          };
+          super(bb, fb.f.FragmentUrl, {
+            effectWrapper: "number" !== typeof Lb && Lb.effectWrapper ? void 0 : new fb.c(bb, Qb, Vb),
+            ...Vb
+          }), (0, Hb.l)(this, Yb)
+        }
+        static _Parse(Lb, Qb, Yb, Vb) {
+          return rb.b.Parse((() => new bb(Lb.name, Lb.options, Qb, Lb.renderTargetSamplingMode, Lb._engine, Lb.reusable)), Lb, Yb, Vb)
+        }
+      }, (() => {
+        const Vb = "function" === typeof Symbol && Symbol.metadata ? Object.create(Qb[Symbol.metadata] ?? null) : void 0;
+        Lb = [(0, mb.E)()], (0, Hb.i)(bb, null, Lb, {
+          kind: "getter",
+          name: "face",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "face" in bb,
+            get: bb => bb.face
+          },
+          metadata: Vb
+        }, null, Yb), Vb && Object.defineProperty(bb, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: Vb
+        })
+      })()
+    })();
+    var Fb = Qb(40659),
+      wb = Qb(44260);
+
+    function Xb(bb, Lb, Qb, Yb, Vb, Hb, rb, fb) {
+      const mb = Lb.MG();
+      return Lb.isReady = !1, Vb = Vb ?? Lb.samplingMode, Yb = Yb ?? Lb.type, Hb = Hb ?? Lb.format, rb = rb ?? Lb.width, fb = fb ?? Lb.height, -1 === Yb && (Yb = 0), new Promise((Ab => {
+        const Fb = new Sb.d("postprocess", bb, null, null, 1, null, Vb, mb, !1, void 0, Yb, void 0, null, !1, Hb);
+        Fb.externalTextureSamplerBinding = !0;
+        const wb = mb.createRenderTargetTexture({
+          width: rb,
+          height: fb
+        }, {
+          generateDepthBuffer: !1,
+          generateMipMaps: !1,
+          generateStencilBuffer: !1,
+          samplingMode: Vb,
+          type: Yb,
+          format: Hb
+        });
+        Fb.onEffectCreatedObservable.addOnce((bb => {
+          bb.executeWhenCompiled((() => {
+            Fb.onApply = bb => {
+              bb._bindTexture("textureSampler", Lb), bb.setFloat2("scale", 1, 1)
+            }, Qb.postProcessManager.directRender([Fb], wb, !0), mb.restoreDefaultFramebuffer(), mb._releaseTexture(Lb), Fb && Fb.dispose(), wb._swapAndDie(Lb), Lb.type = Yb, Lb.format = 5, Lb.isReady = !0, Ab(Lb)
+          }))
+        }))
+      }))
+    }
+    async function Gb(bb, Lb, Hb) {
+      let rb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        fb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
+        mb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        Ab = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+      await async function(bb) {
+        if (bb.isReady()) return;
+        if (bb.loadingError) throw new Error(bb.errorObject?.message || `Texture ${bb.name} errored while loading.`);
+        const Lb = bb.onLoadObservable;
+        if (Lb) return await new Promise((bb => Lb.addOnce((() => bb()))));
+        const Qb = bb._texture?.onLoadedObservable;
+        if (Qb) return await new Promise((bb => Qb.addOnce((() => bb()))));
+        throw new Error(`Cannot determine readiness of texture ${bb.name}.`)
+      }(bb);
+      const wb = bb.getInternalTexture(),
+        Xb = bb.is3D || !!wb?.is3D,
+        {
+          width: Gb,
+          height: Tb
+        } = bb.getSize(),
+        kb = Lb ?? Gb,
+        ib = Hb ?? Tb;
+      if (mb || Xb || function(bb) {
+          switch (bb) {
+            case 36492:
+            case 36493:
+            case 36495:
+            case 36494:
+            case 33779:
+            case 35919:
+            case 33778:
+            case 35918:
+            case 33777:
+            case 33776:
+            case 35917:
+            case 35916:
+            case 37808:
+            case 37809:
+            case 37810:
+            case 37811:
+            case 37812:
+            case 37813:
+            case 37814:
+            case 37815:
+            case 37816:
+            case 37817:
+            case 37818:
+            case 37819:
+            case 37820:
+            case 37821:
+            case 37840:
+            case 37841:
+            case 37842:
+            case 37843:
+            case 37844:
+            case 37845:
+            case 37846:
+            case 37847:
+            case 37848:
+            case 37849:
+            case 37850:
+            case 37851:
+            case 37852:
+            case 37853:
+            case 36196:
+            case 37492:
+            case 37493:
+            case 37494:
+            case 37495:
+            case 37496:
+            case 37497:
+              return !0;
+            default:
+              return !1
+          }
+        }(bb.textureFormat) || kb !== Gb || ib !== Tb) {
+        if (bb.is2DArray) throw new Error(`Reading pixels from 2D array textures with ${mb?"RTT":"compression"} is not supported.`);
+        return await async function(bb, Lb, Hb, rb, fb) {
+          let mb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+          const Ab = bb.N_(),
+            Fb = Ab.MG(),
+            wb = bb.getInternalTexture(),
+            Xb = bb.is3D || !!wb?.is3D;
+          let Gb;
+          if (Fb.isWebGPU ? Xb ? await Qb.e(728).then((() => Qb(68224))) : bb.isCube ? await Qb.e(729).then((() => Qb(68230))) : await Qb.e(730).then((() => Qb(68233))) : Xb ? await Qb.e(725).then((() => Qb(68208))) : bb.isCube ? await Qb.e(726).then((() => Qb(68212))) : await Qb.e(727).then((() => Qb(68220))), Xb) Gb = new Sb.d("lod3D", "lod3D", {
+            uniforms: ["lod", "gamma", "slice"],
+            samplingMode: Yb.f.NEAREST_NEAREST_MIPNEAREST,
+            engine: Fb,
+            shaderLanguage: Fb.isWebGPU ? 1 : 0
+          });
+          else if (bb.isCube) {
+            const bb = ["#define POSITIVEX", "#define NEGATIVEX", "#define POSITIVEY", "#define NEGATIVEY", "#define POSITIVEZ", "#define NEGATIVEZ"];
+            Gb = new Sb.d("lodCube", "lodCube", {
+              uniforms: ["lod", "gamma"],
+              samplingMode: Yb.f.NEAREST_NEAREST_MIPNEAREST,
+              engine: Fb,
+              defines: bb[rb],
+              shaderLanguage: Fb.isWebGPU ? 1 : 0
+            })
+          } else Gb = new Sb.d("lod", "lod", {
+            uniforms: ["lod", "gamma"],
+            samplingMode: Yb.f.NEAREST_NEAREST_MIPNEAREST,
+            engine: Fb,
+            shaderLanguage: Fb.isWebGPU ? 1 : 0
+          });
+          await new Promise((bb => {
+            Gb.onEffectCreatedObservable.addOnce((Lb => {
+              Lb.executeWhenCompiled((() => {
+                bb(0)
+              }))
+            }))
+          }));
+          const Tb = new Vb.b("temp", {
+            width: Lb,
+            height: Hb
+          }, Ab, !1);
+          Gb.onApply = function(Lb) {
+            Lb.setTexture("textureSampler", bb), Lb.setFloat("lod", fb), Lb.setInt("gamma", bb.gammaSpace ? 1 : 0), Xb && Lb.setFloat("slice", mb)
+          };
+          try {
+            if (Tb.renderTarget && wb) {
+              const Qb = wb.samplingMode;
+              0 !== fb ? bb.updateSamplingMode(Yb.f.NEAREST_NEAREST_MIPNEAREST) : bb.updateSamplingMode(Yb.f.NEAREST_NEAREST), Ab.postProcessManager.directRender([Gb], Tb.renderTarget, !0), bb.updateSamplingMode(Qb);
+              const Vb = await Fb.readPixels(0, 0, Lb, Hb),
+                Sb = new Uint8Array(Vb.buffer, Vb.byteOffset, Vb.byteLength);
+              return Fb.unBindFramebuffer(Tb.renderTarget), Sb
+            }
+            throw Error("Render to texture failed.")
+          } finally {
+            Tb.dispose(), Gb.dispose()
+          }
+        }(bb, kb, ib, rb, fb, Ab)
+      }
+      let ab = await bb.readPixels(rb, fb);
+      if (!ab) throw new Error(`Failed to read pixels from texture ${bb.name}.`);
+      if (ab instanceof Float32Array) {
+        const bb = new Uint8Array(ab.length);
+        let Lb = ab.length;
+        for (; Lb--;) {
+          const Qb = ab[Lb];
+          bb[Lb] = Math.round(255 * (0, Fb.Clamp)(Qb))
+        }
+        ab = bb
+      }
+      const lb = kb * ib,
+        Nb = 4 * lb;
+      if (ab.length !== Nb) {
+        const bb = 0 === lb ? 0 : ab.length / lb;
+        if (1 === bb || 2 === bb || 3 === bb) {
+          const Lb = new Uint8Array(Nb);
+          for (let Qb = 0, Yb = 0, Vb = 0; Qb < lb; Qb++, Vb += 4) {
+            const Qb = ab[Yb++];
+            if (1 === bb) {
+              Lb[Vb] = Qb, Lb[Vb + 1] = Qb, Lb[Vb + 2] = Qb, Lb[Vb + 3] = 255;
+              continue
+            }
+            const Hb = ab[Yb++];
+            2 !== bb ? (Lb[Vb] = Qb, Lb[Vb + 1] = Hb, Lb[Vb + 2] = ab[Yb++], Lb[Vb + 3] = 255) : (Lb[Vb] = Qb, Lb[Vb + 1] = Hb, Lb[Vb + 2] = 0, Lb[Vb + 3] = 255)
+          }
+          return Lb
+        }
+      }
+      return ab
+    }
+    const Tb = {
+      CreateResizedCopy: function(bb, Lb, Qb) {
+        let Hb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const Sb = bb.N_(),
+          rb = Sb.MG(),
+          fb = new Vb.b("resized" + bb.name, {
+            width: Lb,
+            height: Qb
+          }, Sb, !bb.noMipmap, !0, bb._texture.type, !1, bb.samplingMode, !1);
+        fb.wrapU = bb.wrapU, fb.wrapV = bb.wrapV, fb.uOffset = bb.uOffset, fb.vOffset = bb.vOffset, fb.uScale = bb.uScale, fb.vScale = bb.vScale, fb.uAng = bb.uAng, fb.vAng = bb.vAng, fb.wAng = bb.wAng, fb.coordinatesIndex = bb.coordinatesIndex, fb.level = bb.level, fb.anisotropicFilteringLevel = bb.anisotropicFilteringLevel, fb._texture.isReady = !1, bb.wrapU = Yb.f.CLAMP_ADDRESSMODE, bb.wrapV = Yb.f.CLAMP_ADDRESSMODE;
+        const mb = new Ab("pass", 1, null, Hb ? Yb.f.BILINEAR_SAMPLINGMODE : Yb.f.NEAREST_SAMPLINGMODE, rb, !1, 0);
+        return mb.externalTextureSamplerBinding = !0, mb.onEffectCreatedObservable.addOnce((Lb => {
+          Lb.executeWhenCompiled((() => {
+            mb.onApply = function(Lb) {
+              Lb.setTexture("textureSampler", bb)
+            };
+            const Lb = fb.renderTarget;
+            Lb && (Sb.postProcessManager.directRender([mb], Lb), rb.unBindFramebuffer(Lb), fb.disposeFramebufferObjects(), mb.dispose(), fb.getInternalTexture().isReady = !0)
+          }))
+        })), fb
+      },
+      ApplyPostProcess: Xb,
+      ToHalfFloat: wb.j,
+      FromHalfFloat: wb.c,
+      GetTextureDataAsync: Gb
+    }
+  },
+  57417: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Gb
+    });
+    var Yb = Qb(44185),
+      Vb = Qb(44306),
+      Hb = Qb(40655),
+      Sb = Qb(40628),
+      rb = Qb(44023),
+      fb = Qb(44189),
+      mb = Qb(44202),
+      Ab = Qb(40674),
+      Fb = Qb(44085),
+      wb = Qb(44115),
+      Xb = Qb(57420);
+    let Gb = (() => {
+        var bb;
+        let Lb, rb, Fb, Gb, Tb, ib, ab, lb, Nb, sb, xb, zb, Pb, gb, Jb, eb, Kb = [],
+          pb = [],
+          Mb = [],
+          ob = [],
+          jb = [],
+          Ib = [],
+          Eb = [],
+          Ob = [],
+          Bb = [],
+          hb = [],
+          tb = [],
+          Cb = [],
+          qb = [],
+          ub = [],
+          cb = [],
+          yb = [],
+          Wb = [],
+          Db = [],
+          Ub = [],
+          Zb = [],
+          nb = [],
+          vb = [],
+          Rb = [],
+          db = [],
+          bL = [],
+          LL = [],
+          QL = [],
+          YL = [],
+          VL = [];
+        return bb = class {
+          static get ForceGLSL() {
+            return Xb.f.ForceGLSL
+          }
+          static set ForceGLSL(bb) {
+            Xb.f.ForceGLSL = bb
+          }
+          static RegisterShaderCodeProcessing(bb, Lb) {
+            Xb.f.RegisterShaderCodeProcessing(bb, Lb)
+          }
+          get name() {
+            return this._effectWrapper.name
+          }
+          set name(bb) {
+            this._effectWrapper.name = bb
+          }
+          get alphaMode() {
+            return this._effectWrapper.alphaMode
+          }
+          set alphaMode(bb) {
+            this._effectWrapper.alphaMode = bb
+          }
+          get samples() {
+            return this._samples
+          }
+          set samples(bb) {
+            this._samples = Math.min(bb, this._engine.getCaps().maxMSAASamples), this._textures.forEach((bb => {
+              bb.setSamples(this._samples)
+            }))
+          }
+          get shaderLanguage() {
+            return this._shaderLanguage
+          }
+          getEffectName() {
+            return this._fragmentUrl
+          }
+          set onActivate(bb) {
+            this._onActivateObserver && this.onActivateObservable.remove(this._onActivateObserver), bb && (this._onActivateObserver = this.onActivateObservable.add(bb))
+          }
+          set onSizeChanged(bb) {
+            this._onSizeChangedObserver && this.onSizeChangedObservable.remove(this._onSizeChangedObserver), this._onSizeChangedObserver = this.onSizeChangedObservable.add(bb)
+          }
+          set onApply(bb) {
+            this._onApplyObserver && this.onApplyObservable.remove(this._onApplyObserver), this._onApplyObserver = this.onApplyObservable.add(bb)
+          }
+          set onBeforeRender(bb) {
+            this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(bb)
+          }
+          set onAfterRender(bb) {
+            this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(bb)
+          }
+          get inputTexture() {
+            return this._textures.data[this._currentRenderTextureInd]
+          }
+          set inputTexture(bb) {
+            this._forcedOutputTexture = bb
+          }
+          restoreDefaultInputTexture() {
+            this._forcedOutputTexture && (this._forcedOutputTexture = null, this.markTextureDirty())
+          }
+          getCamera() {
+            return this.TQb
+          }
+          get texelSize() {
+            return this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.texelSize : (this._forcedOutputTexture && this._texelSize.vYb(1 / this._forcedOutputTexture.width, 1 / this._forcedOutputTexture.height), this._texelSize)
+          }
+          constructor(Lb, Qb, rb, fb, mb, Ab) {
+            let Fb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 1,
+              wb = arguments.length > 7 ? arguments[7] : void 0,
+              Gb = arguments.length > 8 ? arguments[8] : void 0,
+              Tb = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              ib = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+              ab = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : "postprocess",
+              lb = arguments.length > 12 ? arguments[12] : void 0,
+              Nb = arguments.length > 13 && void 0 !== arguments[13] && arguments[13],
+              sb = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 5,
+              xb = arguments.length > 15 ? arguments[15] : void 0,
+              zb = arguments.length > 16 ? arguments[16] : void 0;
+            this._parentContainer = ((0, Yb.l)(this, Kb), null), this.uniqueId = (0, Yb.l)(this, pb, void 0), this.width = ((0, Yb.l)(this, Mb), (0, Yb.l)(this, ob, -1)), this.height = ((0, Yb.l)(this, jb), (0, Yb.l)(this, Ib, -1)), this.nodeMaterialSource = ((0, Yb.l)(this, Eb), null), this._outputTexture = null, this.renderTargetSamplingMode = (0, Yb.l)(this, Ob, void 0), this.clearColor = ((0, Yb.l)(this, Bb), (0, Yb.l)(this, hb, void 0)), this.autoClear = ((0, Yb.l)(this, tb), (0, Yb.l)(this, Cb, !0)), this.forceAutoClearInAlphaMode = ((0, Yb.l)(this, qb), (0, Yb.l)(this, ub, !1)), this.alphaConstants = ((0, Yb.l)(this, cb), (0, Yb.l)(this, yb, void 0)), this.animations = ((0, Yb.l)(this, Wb), []), this.enablePixelPerfectMode = (0, Yb.l)(this, Db, !1), this.forceFullscreenViewport = ((0, Yb.l)(this, Ub), (0, Yb.l)(this, Zb, !0)), this.inspectableCustomProperties = (0, Yb.l)(this, nb), this.scaleMode = (0, Yb.l)(this, vb, 1), this.alwaysForcePOT = ((0, Yb.l)(this, Rb), (0, Yb.l)(this, db, !1)), this._samples = ((0, Yb.l)(this, bL), (0, Yb.l)(this, LL, 1)), this.adaptScaleToCurrentViewport = ((0, Yb.l)(this, QL), (0, Yb.l)(this, YL, !1)), this.doNotSerialize = ((0, Yb.l)(this, VL), !1), this._webGPUReady = !1, this._reusable = !1, this._renderId = 0, this.externalTextureSamplerBinding = !1, this._textures = new Vb.f(2), this._textureCache = [], this._currentRenderTextureInd = 0, this._scaleRatio = new Sb.i(1, 1), this._texelSize = Sb.i.Zero(), this.onActivateObservable = new Hb.c, this.onSizeChangedObservable = new Hb.c, this.onApplyObservable = new Hb.c, this.onBeforeRenderObservable = new Hb.c, this.onAfterRenderObservable = new Hb.c, this.x_ = new Hb.c, kb();
+            let Pb, gb = 1,
+              Jb = null;
+            if (rb && !Array.isArray(rb)) {
+              const bb = rb;
+              rb = bb.uniforms ?? null, fb = bb.samplers ?? null, gb = bb.size ?? 1, Ab = bb.camera ?? null, Fb = bb.samplingMode ?? 1, wb = bb.engine, Gb = bb.reusable, Tb = Array.isArray(bb.defines) ? bb.defines.join("\n") : bb.defines ?? null, ib = bb.textureType ?? 0, ab = bb.vertexUrl ?? "postprocess", lb = bb.indexParameters, Nb = bb.blockCompilation ?? !1, sb = bb.textureFormat ?? 5, xb = bb.shaderLanguage ?? 0, Jb = bb.uniformBuffers ?? null, zb = bb.extraInitializations, Pb = bb.effectWrapper
+            } else mb && (gb = "number" === typeof mb ? mb : {
+              width: mb.width,
+              height: mb.height
+            });
+            if (this._useExistingThinPostProcess = !!Pb, this._effectWrapper = Pb ?? new Xb.f({
+                name: Lb,
+                useShaderStore: !0,
+                useAsPostProcess: !0,
+                fragmentShader: Qb,
+                engine: wb || Ab?.N_().MG(),
+                uniforms: rb,
+                samplers: fb,
+                uniformBuffers: Jb,
+                defines: Tb,
+                vertexUrl: ab,
+                indexParameters: lb,
+                blockCompilation: !0,
+                shaderLanguage: xb,
+                extraInitializations: void 0
+              }), this.name = Lb, this.onEffectCreatedObservable = this._effectWrapper.onEffectCreatedObservable, null != Ab ? (this.TQb = Ab, this._scene = Ab.N_(), Ab.attachPostProcess(this), this._engine = this._scene.MG(), this._scene.addPostProcess(this), this.uniqueId = this._scene.getUniqueId()) : wb && (this._engine = wb, this._engine.postProcesses.push(this)), this._options = gb, this.renderTargetSamplingMode = Fb || 1, this._reusable = Gb || !1, this._textureType = ib, this._textureFormat = sb, this._shaderLanguage = xb || 0, this._samplers = fb || [], -1 === this._samplers.indexOf("textureSampler") && this._samplers.push("textureSampler"), this._fragmentUrl = Qb, this._vertexUrl = ab, this._parameters = rb || [], -1 === this._parameters.indexOf("scale") && this._parameters.push("scale"), this._uniformBuffers = Jb || [], this._indexParameters = lb, !this._useExistingThinPostProcess) {
+              this._webGPUReady = 1 === this._shaderLanguage;
+              const Lb = [];
+              this._gatherImports(this._engine.isWebGPU && !bb.ForceGLSL, Lb), this._effectWrapper._webGPUReady = this._webGPUReady, this._effectWrapper._postConstructor(Nb, Tb, zb, Lb)
+            }
+          }
+          _gatherImports() {
+            let bb = arguments.length > 1 ? arguments[1] : void 0;
+            arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && this._webGPUReady ? bb.push(Promise.all([Qb.e(724).then((() => Qb(68189)))])) : bb.push(Promise.all([Qb.e(713).then((() => Qb(68036)))]))
+          }
+          getClassName() {
+            return "PostProcess"
+          }
+          MG() {
+            return this._engine
+          }
+          getEffect() {
+            return this._effectWrapper.drawWrapper.effect
+          }
+          shareOutputWith(bb) {
+            return this._disposeTextures(), this._shareOutputWithPostProcess = bb, this
+          }
+          useOwnOutput() {
+            0 == this._textures.length && (this._textures = new Vb.f(2)), this._shareOutputWithPostProcess = null
+          }
+          updateEffect() {
+            let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              Yb = arguments.length > 3 ? arguments[3] : void 0,
+              Vb = arguments.length > 4 ? arguments[4] : void 0,
+              Hb = arguments.length > 5 ? arguments[5] : void 0,
+              Sb = arguments.length > 6 ? arguments[6] : void 0,
+              rb = arguments.length > 7 ? arguments[7] : void 0;
+            this._effectWrapper.updateEffect(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb), this._postProcessDefines = Array.isArray(this._effectWrapper.options.defines) ? this._effectWrapper.options.defines.join("\n") : this._effectWrapper.options.defines
+          }
+          isReusable() {
+            return this._reusable
+          }
+          markTextureDirty() {
+            this.width = -1
+          }
+          _createRenderTargetTexture(bb, Lb) {
+            let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            for (let Vb = 0; Vb < this._textureCache.length; Vb++)
+              if (this._textureCache[Vb].texture.width === bb.width && this._textureCache[Vb].texture.height === bb.height && this._textureCache[Vb].postProcessChannel === Qb && this._textureCache[Vb].texture._generateDepthBuffer === Lb.generateDepthBuffer && this._textureCache[Vb].texture.samples === Lb.samples) return this._textureCache[Vb].texture;
+            const Yb = this._engine.createRenderTargetTexture(bb, Lb);
+            return this._textureCache.push({
+              texture: Yb,
+              postProcessChannel: Qb,
+              lastUsedRenderId: -1
+            }), Yb
+          }
+          _flushTextureCache() {
+            const bb = this._renderId;
+            for (let Lb = this._textureCache.length - 1; Lb >= 0; Lb--)
+              if (bb - this._textureCache[Lb].lastUsedRenderId > 100) {
+                let bb = !1;
+                for (let Qb = 0; Qb < this._textures.length; Qb++)
+                  if (this._textures.data[Qb] === this._textureCache[Lb].texture) {
+                    bb = !0;
+                    break
+                  } bb || (this._textureCache[Lb].texture.dispose(), this._textureCache.splice(Lb, 1))
+              }
+          }
+          resize(bb, Lb) {
+            let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+            this._textures.length > 0 && this._textures.reset(), this.width = bb, this.height = Lb;
+            let Hb = null;
+            if (Qb)
+              for (let fb = 0; fb < Qb._postProcesses.length; fb++)
+                if (null !== Qb._postProcesses[fb]) {
+                  Hb = Qb._postProcesses[fb];
+                  break
+                } const Sb = {
+                width: this.width,
+                height: this.height
+              },
+              rb = {
+                generateMipMaps: Yb,
+                generateDepthBuffer: Vb || Hb === this,
+                generateStencilBuffer: (Vb || Hb === this) && this._engine.isStencilEnable,
+                samplingMode: this.renderTargetSamplingMode,
+                type: this._textureType,
+                format: this._textureFormat,
+                samples: this._samples,
+                label: "PostProcessRTT-" + this.name
+              };
+            this._textures.push(this._createRenderTargetTexture(Sb, rb, 0)), this._reusable && this._textures.push(this._createRenderTargetTexture(Sb, rb, 1)), this._texelSize.vYb(1 / this.width, 1 / this.height), this.onSizeChangedObservable.notifyObservers(this)
+          }
+          _getTarget() {
+            let bb;
+            if (this._shareOutputWithPostProcess) bb = this._shareOutputWithPostProcess.inputTexture;
+            else if (this._forcedOutputTexture) bb = this._forcedOutputTexture, this.width = this._forcedOutputTexture.width, this.height = this._forcedOutputTexture.height;
+            else {
+              let Lb;
+              bb = this.inputTexture;
+              for (let Qb = 0; Qb < this._textureCache.length; Qb++)
+                if (this._textureCache[Qb].texture === bb) {
+                  Lb = this._textureCache[Qb];
+                  break
+                } Lb && (Lb.lastUsedRenderId = this._renderId)
+            }
+            return bb
+          }
+          activate(bb) {
+            let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              Qb = arguments.length > 2 ? arguments[2] : void 0;
+            const Yb = null === bb || void 0 !== bb.cameraRigMode ? bb || this.TQb : null,
+              Vb = Yb?.N_() ?? bb,
+              Hb = Vb.MG(),
+              Sb = Hb.getCaps().maxTextureSize,
+              rb = (Lb ? Lb.width : this._engine.getRenderWidth(!0)) * this._options | 0,
+              fb = (Lb ? Lb.height : this._engine.getRenderHeight(!0)) * this._options | 0;
+            let mb = this._options.width || rb,
+              Ab = this._options.height || fb;
+            const Fb = 7 !== this.renderTargetSamplingMode && 1 !== this.renderTargetSamplingMode && 2 !== this.renderTargetSamplingMode;
+            let Xb = null;
+            if (!this._shareOutputWithPostProcess && !this._forcedOutputTexture) {
+              if (this.adaptScaleToCurrentViewport) {
+                const bb = Hb.currentViewport;
+                bb && (mb *= bb.width, Ab *= bb.height)
+              }(Fb || this.alwaysForcePOT) && (this._options.width || (mb = Hb.needPOTTextures ? (0, wb.g)(mb, Sb, this.scaleMode) : mb), this._options.height || (Ab = Hb.needPOTTextures ? (0, wb.g)(Ab, Sb, this.scaleMode) : Ab)), this.width === mb && this.height === Ab && (Xb = this._getTarget()) || this.resize(mb, Ab, Yb, Fb, Qb), this._textures.forEach((bb => {
+                bb.samples !== this.samples && this._engine.updateRenderTargetTextureSampleCount(bb, this.samples)
+              })), this._flushTextureCache(), this._renderId++
+            }
+            return Xb || (Xb = this._getTarget()), this.enablePixelPerfectMode ? (this._scaleRatio.vYb(rb / mb, fb / Ab), this._engine.bindFramebuffer(Xb, 0, rb, fb, this.forceFullscreenViewport)) : (this._scaleRatio.vYb(1, 1), this._engine.bindFramebuffer(Xb, 0, void 0, void 0, this.forceFullscreenViewport)), this._engine._debugInsertMarker?.(`post process ${this.name} input`), this.onActivateObservable.notifyObservers(Yb), this.autoClear && (0 === this.alphaMode || this.forceAutoClearInAlphaMode) && this._engine.clear(this.clearColor ? this.clearColor : Vb.clearColor, Vb._allowPostProcessClearColor, !0, !0), this._reusable && (this._currentRenderTextureInd = (this._currentRenderTextureInd + 1) % 2), Xb
+          }
+          get isSupported() {
+            return this._effectWrapper.drawWrapper.effect.isSupported
+          }
+          get aspectRatio() {
+            return this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.aspectRatio : this._forcedOutputTexture ? this._forcedOutputTexture.width / this._forcedOutputTexture.height : this.width / this.height
+          }
+          isReady() {
+            return this._effectWrapper.isReady()
+          }
+          apply() {
+            if (!this._effectWrapper.isReady()) return null;
+            let bb;
+            return this._engine.enableEffect(this._effectWrapper.drawWrapper), this._engine.setState(!1), this._engine.setDepthBuffer(!1), this._engine.setDepthWrite(!1), this.alphaConstants && this.MG().setAlphaConstants(this.alphaConstants.r, this.alphaConstants.g, this.alphaConstants.b, this.alphaConstants.a), this._engine.setAlphaMode(this.alphaMode), bb = this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.inputTexture : this._forcedOutputTexture ? this._forcedOutputTexture : this.inputTexture, this.externalTextureSamplerBinding || this._effectWrapper.drawWrapper.effect._bindTexture("textureSampler", bb?.texture), this._effectWrapper.drawWrapper.effect.setVector2("scale", this._scaleRatio), this.onApplyObservable.notifyObservers(this._effectWrapper.drawWrapper.effect), this._effectWrapper.bind(!0), this._effectWrapper.drawWrapper.effect
+          }
+          _disposeTextures() {
+            this._shareOutputWithPostProcess || this._forcedOutputTexture ? this._disposeTextureCache() : (this._disposeTextureCache(), this._textures.dispose())
+          }
+          _disposeTextureCache() {
+            for (let bb = this._textureCache.length - 1; bb >= 0; bb--) this._textureCache[bb].texture.dispose();
+            this._textureCache.length = 0
+          }
+          setPrePassRenderer(bb) {
+            return !!this._prePassEffectConfiguration && (this._prePassEffectConfiguration = bb.addEffectConfiguration(this._prePassEffectConfiguration), this._prePassEffectConfiguration.enabled = !0, !0)
+          }
+          dispose(bb) {
+            let Lb;
+            if (bb = bb || this.TQb, this._useExistingThinPostProcess || this._effectWrapper.dispose(), this._disposeTextures(), this._scene && this._scene.removePostProcess(this), this._parentContainer && (Lb = this._parentContainer.postProcesses.indexOf(this), Lb > -1 && this._parentContainer.postProcesses.splice(Lb, 1), this._parentContainer = null), Lb = this._engine.postProcesses.indexOf(this), -1 !== Lb && this._engine.postProcesses.splice(Lb, 1), this.x_.notifyObservers(), bb) {
+              if (bb.detachPostProcess(this), Lb = bb._postProcesses.indexOf(this), 0 === Lb && bb._postProcesses.length > 0) {
+                const bb = this.TQb._getFirstPostProcess();
+                bb && bb.markTextureDirty()
+              }
+              this.onActivateObservable.clear(), this.onAfterRenderObservable.clear(), this.onApplyObservable.clear(), this.onBeforeRenderObservable.clear(), this.onSizeChangedObservable.clear(), this.onEffectCreatedObservable.clear()
+            }
+          }
+          serialize() {
+            const bb = mb.b.Serialize(this),
+              Lb = this.getCamera() || this._scene && this._scene.activeCamera;
+            return bb.customType = "BABYLON." + this.getClassName(), bb.cameraId = Lb ? Lb.id : null, bb.reusable = this._reusable, bb.textureType = this._textureType, bb.fragmentUrl = this._fragmentUrl, bb.parameters = this._parameters, bb.samplers = this._samplers, bb.uniformBuffers = this._uniformBuffers, bb.options = this._options, bb.defines = this._postProcessDefines, bb.textureFormat = this._textureFormat, bb.vertexUrl = this._vertexUrl, bb.indexParameters = this._indexParameters, bb
+          }
+          clone() {
+            const Lb = this.serialize();
+            Lb._engine = this._engine, Lb.cameraId = null;
+            const Qb = bb.Parse(Lb, this._scene, "");
+            return Qb ? (Qb.onActivateObservable = this.onActivateObservable.clone(), Qb.onSizeChangedObservable = this.onSizeChangedObservable.clone(), Qb.onApplyObservable = this.onApplyObservable.clone(), Qb.onBeforeRenderObservable = this.onBeforeRenderObservable.clone(), Qb.onAfterRenderObservable = this.onAfterRenderObservable.clone(), Qb._prePassEffectConfiguration = this._prePassEffectConfiguration, Qb) : null
+          }
+          static Parse(bb, Lb, Qb) {
+            const Yb = (0, Ab.c)(bb.customType);
+            if (!Yb || !Yb._Parse) return null;
+            const Vb = Lb ? Lb.getCameraById(bb.cameraId) : null;
+            return Yb._Parse(bb, Vb, Lb, Qb)
+          }
+          static _Parse(Lb, Qb, Yb, Vb) {
+            return mb.b.Parse((() => new bb(Lb.name, Lb.fragmentUrl, Lb.parameters, Lb.samplers, Lb.options, Qb, Lb.renderTargetSamplingMode, Lb._engine, Lb.reusable, Lb.defines, Lb.textureType, Lb.vertexUrl, Lb.indexParameters, !1, Lb.textureFormat)), Lb, Yb, Vb)
+          }
+        }, (() => {
+          const Qb = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          Lb = [(0, fb.E)()], rb = [(0, fb.E)()], Fb = [(0, fb.E)()], Gb = [(0, fb.E)()], Tb = [(0, fb.E)()], ib = [(0, fb.m)()], ab = [(0, fb.E)()], lb = [(0, fb.E)()], Nb = [(0, fb.E)()], sb = [(0, fb.E)()], xb = [(0, fb.E)()], zb = [(0, fb.E)()], Pb = [(0, fb.E)()], gb = [(0, fb.E)()], Jb = [(0, fb.E)("samples")], eb = [(0, fb.E)()], (0, Yb.i)(bb, null, rb, {
+            kind: "getter",
+            name: "name",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "name" in bb,
+              get: bb => bb.name
+            },
+            metadata: Qb
+          }, null, Kb), (0, Yb.i)(bb, null, Nb, {
+            kind: "getter",
+            name: "alphaMode",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "alphaMode" in bb,
+              get: bb => bb.alphaMode
+            },
+            metadata: Qb
+          }, null, Kb), (0, Yb.i)(null, null, Lb, {
+            kind: "field",
+            name: "uniqueId",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "uniqueId" in bb,
+              get: bb => bb.uniqueId,
+              set: (bb, Lb) => {
+                bb.uniqueId = Lb
+              }
+            },
+            metadata: Qb
+          }, pb, Mb), (0, Yb.i)(null, null, Fb, {
+            kind: "field",
+            name: "width",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "width" in bb,
+              get: bb => bb.width,
+              set: (bb, Lb) => {
+                bb.width = Lb
+              }
+            },
+            metadata: Qb
+          }, ob, jb), (0, Yb.i)(null, null, Gb, {
+            kind: "field",
+            name: "height",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "height" in bb,
+              get: bb => bb.height,
+              set: (bb, Lb) => {
+                bb.height = Lb
+              }
+            },
+            metadata: Qb
+          }, Ib, Eb), (0, Yb.i)(null, null, Tb, {
+            kind: "field",
+            name: "renderTargetSamplingMode",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "renderTargetSamplingMode" in bb,
+              get: bb => bb.renderTargetSamplingMode,
+              set: (bb, Lb) => {
+                bb.renderTargetSamplingMode = Lb
+              }
+            },
+            metadata: Qb
+          }, Ob, Bb), (0, Yb.i)(null, null, ib, {
+            kind: "field",
+            name: "clearColor",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "clearColor" in bb,
+              get: bb => bb.clearColor,
+              set: (bb, Lb) => {
+                bb.clearColor = Lb
+              }
+            },
+            metadata: Qb
+          }, hb, tb), (0, Yb.i)(null, null, ab, {
+            kind: "field",
+            name: "autoClear",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "autoClear" in bb,
+              get: bb => bb.autoClear,
+              set: (bb, Lb) => {
+                bb.autoClear = Lb
+              }
+            },
+            metadata: Qb
+          }, Cb, qb), (0, Yb.i)(null, null, lb, {
+            kind: "field",
+            name: "forceAutoClearInAlphaMode",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "forceAutoClearInAlphaMode" in bb,
+              get: bb => bb.forceAutoClearInAlphaMode,
+              set: (bb, Lb) => {
+                bb.forceAutoClearInAlphaMode = Lb
+              }
+            },
+            metadata: Qb
+          }, ub, cb), (0, Yb.i)(null, null, sb, {
+            kind: "field",
+            name: "alphaConstants",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "alphaConstants" in bb,
+              get: bb => bb.alphaConstants,
+              set: (bb, Lb) => {
+                bb.alphaConstants = Lb
+              }
+            },
+            metadata: Qb
+          }, yb, Wb), (0, Yb.i)(null, null, xb, {
+            kind: "field",
+            name: "enablePixelPerfectMode",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "enablePixelPerfectMode" in bb,
+              get: bb => bb.enablePixelPerfectMode,
+              set: (bb, Lb) => {
+                bb.enablePixelPerfectMode = Lb
+              }
+            },
+            metadata: Qb
+          }, Db, Ub), (0, Yb.i)(null, null, zb, {
+            kind: "field",
+            name: "forceFullscreenViewport",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "forceFullscreenViewport" in bb,
+              get: bb => bb.forceFullscreenViewport,
+              set: (bb, Lb) => {
+                bb.forceFullscreenViewport = Lb
+              }
+            },
+            metadata: Qb
+          }, Zb, nb), (0, Yb.i)(null, null, Pb, {
+            kind: "field",
+            name: "scaleMode",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "scaleMode" in bb,
+              get: bb => bb.scaleMode,
+              set: (bb, Lb) => {
+                bb.scaleMode = Lb
+              }
+            },
+            metadata: Qb
+          }, vb, Rb), (0, Yb.i)(null, null, gb, {
+            kind: "field",
+            name: "alwaysForcePOT",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "alwaysForcePOT" in bb,
+              get: bb => bb.alwaysForcePOT,
+              set: (bb, Lb) => {
+                bb.alwaysForcePOT = Lb
+              }
+            },
+            metadata: Qb
+          }, db, bL), (0, Yb.i)(null, null, Jb, {
+            kind: "field",
+            name: "_samples",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "_samples" in bb,
+              get: bb => bb._samples,
+              set: (bb, Lb) => {
+                bb._samples = Lb
+              }
+            },
+            metadata: Qb
+          }, LL, QL), (0, Yb.i)(null, null, eb, {
+            kind: "field",
+            name: "adaptScaleToCurrentViewport",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "adaptScaleToCurrentViewport" in bb,
+              get: bb => bb.adaptScaleToCurrentViewport,
+              set: (bb, Lb) => {
+                bb.adaptScaleToCurrentViewport = Lb
+              }
+            },
+            metadata: Qb
+          }, YL, VL), Qb && Object.defineProperty(bb, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: Qb
+          })
+        })(), bb
+      })(),
+      Tb = !1;
+
+    function kb() {
+      Tb || (Tb = !0, Fb.e.prototype.setTextureFromPostProcess = function(bb, Lb, Qb) {
+        let Yb = null;
+        Lb && (Lb._forcedOutputTexture ? Yb = Lb._forcedOutputTexture : Lb._textures.data[Lb._currentRenderTextureInd] && (Yb = Lb._textures.data[Lb._currentRenderTextureInd])), this._bindTexture(bb, Yb?.texture ?? null, Qb)
+      }, Fb.e.prototype.setTextureFromPostProcessOutput = function(bb, Lb, Qb) {
+        this._bindTexture(bb, Lb?._outputTexture?.texture ?? null, Qb)
+      }, rb.b.prototype.setTextureFromPostProcess = function(bb, Lb) {
+        this._engine.setTextureFromPostProcess(this._samplers[bb], Lb, bb)
+      }, rb.b.prototype.setTextureFromPostProcessOutput = function(bb, Lb) {
+        this._engine.setTextureFromPostProcessOutput(this._samplers[bb], Lb, bb)
+      }, (0, Ab.e)("BABYLON.PostProcess", Gb))
+    }
+  },
+  57440: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb,
+      f: () => Hb
+    });
+    var Yb = Qb(57420),
+      Vb = Qb(40647);
+    class Hb extends Yb.f {
+      _gatherImports(bb, Lb) {
+        bb ? (this._webGPUReady = !0, Lb.push(Promise.all([Qb.e(731).then((() => Qb(68235)))]))) : Lb.push(Promise.all([Qb.e(732).then((() => Qb(68241)))])), super._gatherImports(bb, Lb)
+      }
+      constructor(bb) {
+        let Lb = arguments.length > 2 ? arguments[2] : void 0;
+        const Qb = {
+          name: bb,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || Vb.e.LastCreatedEngine,
+          useShaderStore: !0,
+          useAsPostProcess: !0,
+          fragmentShader: Hb.FragmentUrl,
+          ...Lb
+        };
+        Qb.engine || (Qb.engine = Vb.e.LastCreatedEngine), super(Qb)
+      }
+    }
+    Hb.FragmentUrl = "pass";
+    class Sb extends Yb.f {
+      _gatherImports(bb, Lb) {
+        bb ? (this._webGPUReady = !0, Lb.push(Promise.all([Qb.e(733).then((() => Qb(68243)))]))) : Lb.push(Promise.all([Qb.e(734).then((() => Qb(68248)))])), super._gatherImports(bb, Lb)
+      }
+      constructor(bb) {
+        super({
+          ...arguments.length > 2 ? arguments[2] : void 0,
+          name: bb,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || Vb.e.LastCreatedEngine,
+          useShaderStore: !0,
+          useAsPostProcess: !0,
+          fragmentShader: Sb.FragmentUrl,
+          defines: "#define POSITIVEX"
+        }), this._face = 0
+      }
+      get face() {
+        return this._face
+      }
+      set face(bb) {
+        if (!(bb < 0 || bb > 5)) switch (this._face = bb, this._face) {
+          case 0:
+            this.updateEffect("#define POSITIVEX");
+            break;
+          case 1:
+            this.updateEffect("#define NEGATIVEX");
+            break;
+          case 2:
+            this.updateEffect("#define POSITIVEY");
+            break;
+          case 3:
+            this.updateEffect("#define NEGATIVEY");
+            break;
+          case 4:
+            this.updateEffect("#define POSITIVEZ");
+            break;
+          case 5:
+            this.updateEffect("#define NEGATIVEZ")
+        }
+      }
+    }
+    Sb.FragmentUrl = "passCube"
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

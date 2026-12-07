@@ -1,1781 +1,2600 @@
+/*! For license information please see c6caxy.143.8e5d3e58.chunk.js.LICENSE.txt */
 export const id = 143;
-export const ids = [143, 748];
+export const ids = [143];
 export const modules = {
-  39174: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      default: () => Hc
+  8436: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      Graph: () => Cb,
+      debug: () => pQ,
+      default: () => oQ,
+      graphlib: () => Hb,
+      layout: () => XQ,
+      util: () => MQ,
+      version: () => HL
     });
-    var KF = IF(440),
-      sF = IF(5310),
-      AF = IF(4338),
-      uF = IF(5339),
-      iF = IF(5337),
-      bF = IF(1393),
-      oF = IF(49),
-      rF = IF(2029),
-      GF = IF(1600),
-      kF = IF(1714),
-      QF = IF(1294),
-      YF = IF.n(QF),
-      zF = IF(1955),
-      BF = IF(83),
-      JF = IF(103),
-      SF = IF(3671),
-      VF = IF(137),
-      tF = IF(1878),
-      RF = IF(1316),
-      pF = IF(5189),
-      fF = IF(5881),
-      MF = IF(4e3),
-      eF = IF(2249),
-      DF = IF(5308),
-      LF = IF(2036),
-      CF = IF(1756),
-      xF = IF(4323),
-      aF = IF(3515),
-      qF = IF(1722),
-      PF = IF(4070),
-      TF = IF(4794),
-      dF = IF(1490);
-    const XF = 15e3,
-      yF = 2500;
-
-    function lF(FF) {
-      var cF;
-      let {
-        eventName: IF,
-        children: KF
-      } = FF;
-      const {
-        t: sF
-      } = (0, bF.F)(), AF = LF.d[IF], [uF, iF] = (0, BF.useState)((() => Date.now() >= AF.endsAt.getTime())), [oF, rF] = (0, BF.useState)("overall"), GF = function(FF, cF) {
-        const {
-          userContext: IF,
-          isUserContextUpdating: KF
-        } = (0, RF.e)(), sF = `${FF}:${cF}`, [AF, uF] = (0, BF.useState)({
-          requestKey: sF,
-          leaderboard: {
-            status: "loading"
-          }
-        });
-        return (0, BF.useEffect)((() => {
-          if (KF) return;
-          let AF, iF = !1;
-          const bF = async () => {
-            if ("visible" === document.visibilityState) try {
-              const KF = await CF.d.getGameEventLeaderboard(IF, {
-                event: FF,
-                scope: cF
-              });
-              iF || uF({
-                requestKey: sF,
-                leaderboard: {
-                  status: "loaded",
-                  leaderboard: KF
-                }
-              })
-            } catch {
-              iF || uF((FF => FF.requestKey === sF && "loaded" === FF.leaderboard.status ? FF : {
-                requestKey: sF,
-                leaderboard: {
-                  status: "unavailable"
-                }
-              }))
-            }
-            iF || (AF = setTimeout(bF, XF))
-          };
-          return bF(), () => {
-            iF = !0, clearTimeout(AF)
-          }
-        }), [FF, cF, sF, IF, KF]), AF.requestKey === sF ? AF.leaderboard : {
-          status: "loading"
-        }
-      }(IF, oF), kF = function(FF) {
-        const cF = (0, BF.useRef)(null),
-          IF = (0, BF.useRef)(0),
-          KF = (0, BF.useRef)(),
-          [sF, AF] = (0, BF.useState)({});
-        return (0, BF.useEffect)((() => {
-          const sF = null === FF || void 0 === FF ? void 0 : FF.entries;
-          if (!sF) return;
-          const uF = new Map(sF.map((FF => [FF.player.name, FF.value]))),
-            iF = cF.current;
-          if (cF.current = uF, null === iF) return;
-          const bF = {};
-          for (const [FF, cF] of uF) {
-            const KF = iF.get(FF);
-            void 0 !== KF && cF > KF && (bF[FF] = {
-              amount: cF - KF,
-              key: IF.current++
-            })
-          }
-          0 !== Object.keys(bF).length && (AF(bF), clearTimeout(KF.current), KF.current = setTimeout((() => {
-            AF({})
-          }), yF))
-        }), [FF]), (0, BF.useEffect)((() => () => {
-          clearTimeout(KF.current)
-        }), []), sF
-      }("loaded" === GF.status ? GF.leaderboard : null), QF = function(FF) {
-        const [cF, IF] = (0, BF.useState)(null), KF = "loaded" === FF.status ? FF.leaderboard.goalProgress : void 0;
-        return (0, BF.useEffect)((() => {
-          KF && IF(KF)
-        }), [KF]), cF
-      }(GF), zF = aF.e[`profileEffect_${AF.prizePack}`], JF = zF ? null : (0, xF.c)(AF.prizePack);
-      if (uF) return null;
-      const SF = "loaded" === GF.status ? GF.leaderboard : null,
-        VF = null !== (cF = null === SF || void 0 === SF ? void 0 : SF.entries) && void 0 !== cF ? cF : null,
-        tF = null !== SF && void 0 !== SF && SF.own && null !== VF && !VF.some((FF => FF.isOwn)) ? SF.own : null;
-      return (0, dF.jsx)("section", {
-        className: "GameEventPanel AnimFadeIn",
-        children: (0, dF.jsxs)("div", {
-          className: "GameEventPanelCard",
-          children: [(0, dF.jsxs)("div", {
-            className: "GameEventPanelInfo",
-            children: [(0, dF.jsxs)("div", {
-              className: "GameEventPanelStatus",
-              children: [(0, dF.jsxs)("span", {
-                className: "GameEventPanelLive",
-                children: [(0, dF.jsx)("span", {
-                  className: "GameEventPanelLiveDot"
-                }), sF("gameEvents:live")]
-              }), (0, dF.jsxs)("span", {
-                className: "GameEventPanelEndsIn",
-                children: [sF("gameEvents:endsIn"), (0, dF.jsx)(MF.b, {
-                  toTime: AF.endsAt,
-                  onReachEndOfCountdown: () => {
-                    iF(!0)
-                  }
-                })]
-              })]
-            }), (0, dF.jsx)("h2", {
-              className: "GameEventPanelTitle",
-              children: sF(AF.titleKey)
-            }), (0, dF.jsxs)("div", {
-              className: "GameEventPanelPrize",
-              children: [(0, dF.jsxs)("div", {
-                className: "GameEventPanelPrizeSummary",
-                children: [(zF || JF) && (0, dF.jsxs)("div", {
-                  className: "GameEventPanelPrizePreview",
-                  children: [zF && (0, dF.jsx)(zF, {}), JF && (0, dF.jsx)("img", {
-                    className: "GameEventPanelPrizeImage",
-                    src: JF,
-                    alt: ""
-                  })]
-                }), (0, dF.jsxs)("div", {
-                  className: "GameEventPanelPrizeText",
-                  children: [(0, dF.jsx)("div", {
-                    className: "GameEventPanelPrizeLabel",
-                    children: sF("gameEvents:prize")
-                  }), (0, dF.jsx)("div", {
-                    className: "GameEventPanelPrizeName",
-                    children: sF(AF.prizeNameKey)
-                  })]
-                })]
-              }), (0, dF.jsx)(HF, {
-                event: AF,
-                progress: QF
-              })]
-            })]
-          }), (0, dF.jsxs)("div", {
-            className: "GameEventPanelLeaderboard",
-            children: [(0, dF.jsxs)("div", {
-              className: "GameEventPanelLeaderboardHeader",
-              children: [(0, dF.jsx)("h3", {
-                className: "GameEventPanelLeaderboardTitle",
-                children: sF(AF.leaderboard.titleKey)
-              }), (0, dF.jsx)(TF.e, {
-                ariaLabel: sF("gameEvents:leaderboardScope"),
-                options: LF.c.map((FF => ({
-                  value: FF,
-                  label: sF(`gameEvents:${FF}Scope`)
-                }))),
-                value: oF,
-                onChange: rF
-              })]
-            }), "loading" === GF.status && (0, dF.jsx)("div", {
-              className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, dF.jsx)(qF.b, {})
-            }), ("unavailable" === GF.status || "loaded" === GF.status && null === VF) && (0, dF.jsx)("div", {
-              className: "GameEventPanelLeaderboardMessage",
-              children: sF("gameEvents:leaderboardUnavailable")
-            }), null !== VF && 0 === VF.length && (0, dF.jsx)("div", {
-              className: "GameEventPanelLeaderboardMessage",
-              children: sF("friends" === oF ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== VF && VF.length > 0 && (0, dF.jsx)("ol", {
-              className: "GameEventPanelRows",
-              children: VF.map((FF => {
-                const cF = kF[FF.player.name];
-                return (0, dF.jsxs)("li", {
-                  className: YF()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: FF.isOwn,
-                    GameEventPanelRowTop: FF.rank <= 3
-                  }),
-                  children: [(0, dF.jsxs)("span", {
-                    className: "GameEventPanelRank",
-                    children: ["#", FF.rank]
-                  }), (0, dF.jsx)("div", {
-                    className: "GameEventPanelPlayer",
-                    children: (0, dF.jsx)(PF.f, {
-                      playerSocialPreview: {
-                        ...FF.player,
-                        location: {
-                          status: "offline"
-                        }
-                      },
-                      showLocation: !1
-                    })
-                  }), void 0 !== cF && (0, dF.jsxs)("span", {
-                    className: "GameEventPanelGain",
-                    children: ["+", cF.amount.toLocaleString()]
-                  }, cF.key), (0, dF.jsx)("span", {
-                    className: "GameEventPanelScore",
-                    children: FF.value.toLocaleString()
-                  })]
-                }, FF.player.name)
-              }))
-            }), tF && (0, dF.jsxs)("div", {
-              className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, dF.jsxs)("span", {
-                className: "GameEventPanelRank",
-                children: ["#", tF.rank.toLocaleString()]
-              }), (0, dF.jsx)("span", {
-                className: "GameEventPanelPlayer",
-                children: sF("gameEvents:yourPlace")
-              }), (0, dF.jsx)("span", {
-                className: "GameEventPanelScore",
-                children: tF.value.toLocaleString()
-              })]
-            })]
-          }), KF]
+    var Yb = Object.defineProperty,
+      Vb = (bb, Lb, Qb) => ((bb, Lb, Qb) => Lb in bb ? Yb(bb, Lb, {
+        enumerable: !0,
+        configurable: !0,
+        writable: !0,
+        value: Qb
+      }) : bb[Lb] = Qb)(bb, "symbol" != typeof Lb ? Lb + "" : Lb, Qb),
+      Hb = {};
+    ((bb, Lb) => {
+      for (var Qb in Lb) Yb(bb, Qb, {
+        get: Lb[Qb],
+        enumerable: !0
+      })
+    })(Hb, {
+      Graph: () => Cb,
+      alg: () => ib
+    });
+    var Sb = Object.defineProperty,
+      rb = (bb, Lb) => {
+        for (var Qb in Lb) Sb(bb, Qb, {
+          get: Lb[Qb],
+          enumerable: !0
         })
-      })
-    }
-
-    function HF(FF) {
-      let {
-        event: cF,
-        progress: IF
-      } = FF;
-      const {
-        t: KF
-      } = (0, bF.F)(), sF = null !== IF && cF.prizeGoals.some(((FF, cF) => IF[cF] >= FF.target));
-      let AF = 1 === cF.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return sF && (AF = "gameEvents:prizeEarned"), (0, dF.jsxs)("div", {
-        className: "GameEventPanelGoals",
-        children: [(0, dF.jsx)("div", {
-          className: "GameEventPanelGoalsHeading",
-          children: KF(AF)
-        }), (0, dF.jsx)("div", {
-          className: "GameEventPanelGoalRow",
-          children: cF.prizeGoals.map(((FF, cF) => {
-            const sF = null === IF ? null : Math.min(IF[cF], FF.target);
-            return (0, dF.jsxs)(BF.Fragment, {
-              children: [cF > 0 && (0, dF.jsx)("div", {
-                className: "GameEventPanelGoalsOr",
-                children: KF("gameEvents:goalsOr")
-              }), (0, dF.jsxs)("div", {
-                className: YF()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: sF === FF.target
-                }),
-                children: [(0, dF.jsx)("span", {
-                  className: "GameEventPanelGoalLabel",
-                  children: KF(FF.labelKey)
-                }), (0, dF.jsxs)("div", {
-                  className: "GameEventPanelGoalBar",
-                  children: [(0, dF.jsx)("div", {
-                    className: "GameEventPanelGoalBarFill",
-                    style: {
-                      width: (null !== sF && void 0 !== sF ? sF : 0) / FF.target * 100 + "%"
-                    }
-                  }), null !== sF && (0, dF.jsxs)("span", {
-                    className: "GameEventPanelGoalCount",
-                    children: [sF.toLocaleString(), " / ", FF.target.toLocaleString()]
-                  })]
-                })]
-              })]
-            }, FF.board)
-          }))
-        })]
-      })
-    }
-    var OF = IF(1807),
-      UF = IF(1865),
-      hF = IF(1288),
-      mF = IF(1221),
-      nF = IF(5296);
-
-    function ZF(FF) {
-      let {
-        gameNameWithVariation: cF
-      } = FF;
-      const IF = (0, OF.F)(cF),
-        [KF, sF] = (0, BF.useState)(null);
-      if ((0, BF.useEffect)((() => {
-          if (!IF) return;
-          let FF = !0;
-          return (0, UF.g)(IF).then((cF => {
-            FF && sF(cF)
-          })).catch((FF => {
-            console.error(`Failed to load the page copy for ${IF.name}`, FF)
-          })), () => {
-            FF = !1
+      },
+      fb = class {
+        constructor(bb) {
+          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, bb && (this._isDirected = !("directed" in bb) || bb.directed, this._isMultigraph = "multigraph" in bb && bb.multigraph, this._isCompound = "compound" in bb && bb.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
+        }
+        isDirected() {
+          return this._isDirected
+        }
+        isMultigraph() {
+          return this._isMultigraph
+        }
+        isCompound() {
+          return this._isCompound
+        }
+        setGraph(bb) {
+          return this._label = bb, this
+        }
+        graph() {
+          return this._label
+        }
+        setDefaultNodeLabel(bb) {
+          return this._defaultNodeLabelFn = "function" != typeof bb ? () => bb : bb, this
+        }
+        nodeCount() {
+          return this._nodeCount
+        }
+        nodes() {
+          return Object.keys(this._nodes)
+        }
+        sources() {
+          return this.nodes().filter((bb => 0 === Object.keys(this._in[bb]).length))
+        }
+        sinks() {
+          return this.nodes().filter((bb => 0 === Object.keys(this._out[bb]).length))
+        }
+        setNodes(bb, Lb) {
+          return bb.forEach((bb => {
+            void 0 !== Lb ? this.setNode(bb, Lb) : this.setNode(bb)
+          })), this
+        }
+        setNode(bb, Lb) {
+          return bb in this._nodes ? (arguments.length > 1 && (this._nodes[bb] = Lb), this) : (this._nodes[bb] = arguments.length > 1 ? Lb : this._defaultNodeLabelFn(bb), this._isCompound && (this._parent[bb] = "\0", this._children[bb] = {}, this._children["\0"][bb] = !0), this._in[bb] = {}, this._preds[bb] = {}, this._out[bb] = {}, this._sucs[bb] = {}, ++this._nodeCount, this)
+        }
+        node(bb) {
+          return this._nodes[bb]
+        }
+        hasNode(bb) {
+          return bb in this._nodes
+        }
+        removeNode(bb) {
+          if (bb in this._nodes) {
+            let Lb = bb => this.removeEdge(this._edgeObjs[bb]);
+            delete this._nodes[bb], this._isCompound && (this._removeFromParentsChildList(bb), delete this._parent[bb], this.children(bb).forEach((bb => {
+              this.setParent(bb)
+            })), delete this._children[bb]), Object.keys(this._in[bb]).forEach(Lb), delete this._in[bb], delete this._preds[bb], Object.keys(this._out[bb]).forEach(Lb), delete this._out[bb], delete this._sucs[bb], --this._nodeCount
           }
-        }), [IF]), !IF || !KF || KF.name !== IF.name) return null;
-      const AF = (0, UF.f)(KF),
-        uF = new Set((0, hF.d)((0, mF.o)()).map((FF => (0, OF.z)(FF)))),
-        iF = KF.similarGames.filter((FF => uF.has((0, OF.z)(FF))));
-      return (0, dF.jsx)("div", {
-        className: "GamePageContent",
-        children: (0, dF.jsxs)("div", {
-          className: "GamePageContentColumns",
-          children: [(0, dF.jsxs)("section", {
-            className: "GamePageContentSection",
-            children: [(0, dF.jsx)("h2", {
-              children: AF.whatIs
-            }), KF.whatIs.map((FF => (0, dF.jsx)("p", {
-              children: FF
-            }, FF)))]
-          }), (0, dF.jsxs)("section", {
-            className: "GamePageContentSection",
-            children: [(0, dF.jsx)("h2", {
-              children: AF.howToPlay
-            }), KF.howToPlay.map((FF => (0, dF.jsx)("p", {
-              children: FF
-            }, FF)))]
-          }), (0, dF.jsxs)("section", {
-            className: "GamePageContentSection",
-            children: [(0, dF.jsx)("h2", {
-              children: AF.features
-            }), (0, dF.jsx)("ul", {
-              children: KF.features.map((FF => (0, dF.jsx)("li", {
-                children: FF
-              }, FF)))
-            })]
-          }), (0, dF.jsxs)("aside", {
-            className: "GamePageContentSection",
-            children: [(0, dF.jsx)("h2", {
-              children: AF.tips
-            }), (0, dF.jsx)("ul", {
-              children: KF.tips.map((FF => (0, dF.jsx)("li", {
-                children: FF
-              }, FF)))
-            })]
-          }), (0, dF.jsxs)("section", {
-            className: "GamePageContentSection GamePageContentFaq",
-            children: [(0, dF.jsx)("h2", {
-              children: AF.faq
-            }), KF.faq.map((FF => {
-              let {
-                question: cF,
-                answer: IF
-              } = FF;
-              return (0, dF.jsxs)("div", {
-                className: "GamePageContentFaqItem",
-                children: [(0, dF.jsx)("h3", {
-                  children: cF
-                }), (0, dF.jsx)("p", {
-                  children: IF
-                })]
-              }, cF)
-            }))]
-          }), iF.length > 0 && (0, dF.jsxs)("nav", {
-            className: "GamePageContentSection GamePageContentSimilarGamesSection",
-            children: [(0, dF.jsx)("h2", {
-              children: AF.similarGames
-            }), (0, dF.jsx)("ul", {
-              className: "GamePageContentSimilarGames",
-              children: iF.map((FF => (0, dF.jsx)("li", {
-                children: (0, dF.jsx)(nF.f, {
-                  source: {
-                    type: "game",
-                    gameNameWithVariation: FF
-                  },
-                  entrySource: "other",
-                  gameWidth: "100%",
-                  useLongRatio: !0
-                })
-              }, FF)))
-            })]
-          })]
-        })
-      })
-    }
-    var jF = IF(1625),
-      NF = IF(120),
-      wF = IF(1322),
-      EF = IF(36549),
-      gF = IF(1918),
-      WF = IF(1786),
-      vF = IF(1775),
-      Fc = IF(1876),
-      cc = IF(1728),
-      Ic = IF(1590),
-      Kc = IF(39181),
-      sc = IF(769),
-      Ac = IF(759),
-      uc = IF(450),
-      ic = IF(1277),
-      bc = IF(1800),
-      oc = IF(4049),
-      rc = IF(26),
-      Gc = IF(3909),
-      kc = IF(144),
-      Qc = IF(3895),
-      Yc = IF(432),
-      zc = IF(8316),
-      Bc = IF(2607);
-
-    function Jc(FF) {
-      let {
-        preview: cF,
-        isBroken: IF
-      } = FF;
-      const KF = null === cF ? null : (0, AF.i)(cF, "small"),
-        uF = (0, sF.f)(null !== KF && void 0 !== KF ? KF : AF.r);
-      return null === cF ? (0, dF.jsx)("div", {
-        className: YF()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
-          FeaturedGamesPopupSlotThumbnailBroken: IF
-        }),
-        children: (0, dF.jsx)(jF.b, {
-          name: IF ? "triangle-exclamation" : "star"
-        })
-      }) : (0, dF.jsx)("div", {
-        className: YF()("FeaturedGamesPopupSlotThumbnail", iF.j),
-        style: (0, iF.f)(uF),
-        role: "img",
-        "aria-label": cF.name,
-        children: (0, dF.jsx)(iF.b, {
-          image: uF
-        })
-      })
-    }
-
-    function Sc(FF) {
-      let {
-        schematicId: cF,
-        gameName: IF
-      } = FF;
-      const {
-        userContext: sF
-      } = (0, RF.e)(), AF = (0, Bc.c)(), [uF, iF] = (0, BF.useState)(null), [bF, oF] = (0, BF.useState)(null), [rF, GF] = (0, BF.useState)(!1), QF = (0, BF.useCallback)((() => {
-        oF(null), CF.d.getFeaturedGames(sF).then((FF => {
-          AF.current && iF(FF.slots)
-        })).catch((FF => {
-          console.error("Failed to get featured games", FF), AF.current && oF("Failed to load featured games")
-        }))
-      }), [sF, AF]);
-      (0, BF.useEffect)((() => {
-        QF()
-      }), [QF]);
-      const YF = (FF, cF) => {
-        rF || (GF(!0), CF.d.setFeaturedGame(sF, FF, cF).then((() => {
-          AF.current && QF()
-        })).catch((FF => {
-          console.error("Failed to set featured game", FF), AF.current && oF("Failed to update the featured slot")
-        })).finally((() => {
-          AF.current && GF(!1)
-        })))
-      };
-      return (0, dF.jsxs)("div", {
-        className: "FeaturedGamesPopupBody",
-        children: [(0, dF.jsx)("h1", {
-          className: "FeaturedGamesPopupTitle",
-          children: "Featured Games"
-        }), !uF && !bF && (0, dF.jsx)("div", {
-          className: "FeaturedGamesPopupLoader",
-          children: (0, dF.jsx)(qF.b, {})
-        }), bF && (0, dF.jsx)("div", {
-          className: "FeaturedGamesPopupError",
-          children: bF
-        }), uF && (0, dF.jsxs)(dF.Fragment, {
-          children: [(0, dF.jsx)("div", {
-            className: "FeaturedGamesPopupSlots",
-            children: uF.map((FF => {
-              const IF = FF.schematicId === cF,
-                sF = null === FF.schematicId,
-                {
-                  categoryGroup: AF
-                } = KF.U[FF.slotId];
-              return (0, dF.jsxs)("div", {
-                className: "FeaturedGamesPopupSlot",
-                children: [(0, dF.jsx)(Jc, {
-                  preview: FF.preview,
-                  isBroken: !sF
-                }), (0, dF.jsxs)("div", {
-                  className: "FeaturedGamesPopupSlotText",
-                  children: [(0, dF.jsxs)("div", {
-                    className: "FeaturedGamesPopupSlotLabel",
-                    children: [(0, KF.rb)(AF), " \xb7 position", " ", (0, KF.X)(FF.slotId, KF._b) + 1, " of", " ", (0, KF.Xb)(AF, KF._b)]
-                  }), sF && (0, dF.jsx)("div", {
-                    className: "FeaturedGamesPopupSlotEmpty",
-                    children: "Empty"
-                  }), !sF && null !== FF.preview && (0, dF.jsx)("div", {
-                    className: "FeaturedGamesPopupSlotGame",
-                    children: FF.preview.name
-                  }), !sF && null === FF.preview && (0, dF.jsxs)("div", {
-                    className: "FeaturedGamesPopupSlotMissing",
-                    children: [(0, dF.jsx)(jF.b, {
-                      name: "triangle-exclamation"
-                    }), " Pinned game is no longer published"]
-                  })]
-                }), (0, dF.jsxs)("div", {
-                  className: "FeaturedGamesPopupSlotActions",
-                  children: [sF && (0, dF.jsxs)(kF.p, {
-                    className: "FeaturedGamesPopupSlotButton",
-                    onClick: () => {
-                      YF(FF.slotId, cF)
-                    },
-                    disabled: rF,
-                    children: [(0, dF.jsx)(jF.b, {
-                      name: "star"
-                    }), " Feature here"]
-                  }), !sF && !IF && (0, dF.jsxs)(kF.T, {
-                    className: "FeaturedGamesPopupSlotButton",
-                    onClick: () => {
-                      YF(FF.slotId, cF)
-                    },
-                    disabled: rF,
-                    children: [(0, dF.jsx)(jF.b, {
-                      name: "star"
-                    }), " Replace"]
-                  }), !sF && (0, dF.jsxs)(kF.J, {
-                    className: "FeaturedGamesPopupSlotButton",
-                    onClick: () => {
-                      YF(FF.slotId, null)
-                    },
-                    disabled: rF,
-                    children: [(0, dF.jsx)(jF.b, {
-                      name: "xmark"
-                    }), " Clear"]
-                  })]
-                })]
-              }, FF.slotId)
-            }))
-          }), (0, dF.jsx)("p", {
-            className: "FeaturedGamesPopupHint",
-            children: "A game leaves its slot once it ranks higher on its own."
-          })]
-        })]
-      })
-    }
-    var Vc = IF(6090),
-      tc = IF(5916),
-      Rc = IF(5212);
-    const pc = 8,
-      fc = 12;
-
-    function Mc(FF) {
-      let {
-        customLobbies: cF,
-        favouriteLobbies: IF,
-        toggleLikeLobby: KF,
-        showReport: sF
-      } = FF;
-      const [AF, uF] = (0, BF.useState)(pc);
-      return (0, BF.useEffect)((() => {
-        if (AF >= cF.length) return;
-        let FF = !0;
-        return (0, Rc.g)().then((() => {
-          FF && uF(AF + fc)
-        })), () => {
-          FF = !1
+          return this
         }
-      }), [AF, cF.length]), (0, dF.jsx)(dF.Fragment, {
-        children: cF.slice(0, AF).map((FF => (0, dF.jsx)(tc.f, {
-          customLobby: FF,
-          favouriteLobbies: IF,
-          toggleLikeLobby: KF,
-          showReport: sF
-        }, FF.name)))
-      })
-    }
-    var ec = IF(5923),
-      Dc = IF(5940),
-      Lc = IF(5896),
-      Cc = IF(5381),
-      xc = IF(6034),
-      ac = IF(10951);
-    var qc = IF(401);
-    const Pc = {
-      skyblock: [IF(39207).d]
-    };
-    var Tc = IF(741);
-    const dc = {
-      listedVariations: null,
-      backgroundImage: AF.r,
-      badges: [],
-      category: null,
-      title: null,
-      variationTitle: null,
-      description: null,
-      ownerSocialPreviewWithoutLocation: null,
-      ccu: null,
-      favourites: null,
-      isFavourite: null,
-      useRejoinLastLobbyButton: null,
-      showWorldsInsteadOfCustomLobbies: null,
-      canCreateCustomLobbies: null,
-      countdownInformation: null
-    };
-
-    function Xc(FF, cF) {
-      const IF = kc.f[FF.schematicId];
-      return {
-        listedVariations: [],
-        backgroundImage: (0, AF.i)(FF, "large"),
-        badges: [],
-        category: FF.gameCategory,
-        title: void 0 !== (null === IF || void 0 === IF ? void 0 : IF.title) ? cF(IF.title) : FF.name,
-        variationTitle: null,
-        description: void 0 !== (null === IF || void 0 === IF ? void 0 : IF.description) ? cF(IF.description) : FF.description,
-        ownerSocialPreviewWithoutLocation: "owner" in FF ? FF.owner : null,
-        ccu: FF.ccu,
-        favourites: FF.favourites,
-        isFavourite: null,
-        useRejoinLastLobbyButton: "persistWorld" in FF ? FF.persistWorld : null,
-        showWorldsInsteadOfCustomLobbies: !1,
-        canCreateCustomLobbies: !0,
-        countdownInformation: null
-      }
-    }
-
-    function yc(FF) {
-      var cF, IF, KF;
-      return null !== (cF = null !== (IF = (0, qc.j)() ? function(FF) {
-        for (const [cF, IF] of Object.entries(Pc)) {
-          const KF = [cF, ...IF.map((FF => (0, uc.fc)(cF, FF)))];
-          if (KF.includes(FF)) return KF
-        }
-        return null
-      }(FF) : null) && void 0 !== IF ? IF : null === (KF = kc.d[FF]) || void 0 === KF ? void 0 : KF.listedVariations) && void 0 !== cF ? cF : null
-    }
-    const lc = (0, Qc.b)() ? (0, BF.lazy)((() => Promise.all([IF.e(277), IF.e(336), IF.e(276), IF.e(278), IF.e(253)]).then((() => IF(53854))))) : null;
-
-    function Hc() {
-      const {
-        gameNameWithVariation: FF
-      } = (0, WF.E)();
-      if ((0, BF.useEffect)(Cc.l, []), FF && (0, sc.q)(FF)) return (0, dF.jsx)(Oc, {
-        urlId: FF
-      }, FF);
-      const cF = FF && (0, Ac.l)(FF) ? FF : "firstParty";
-      return (0, dF.jsx)(hc, {}, cF)
-    }
-
-    function Oc(FF) {
-      let {
-        urlId: cF
-      } = FF;
-      const {
-        t: IF
-      } = (0, bF.F)(), {
-        userContext: KF,
-        isUserContextUpdating: sF
-      } = (0, RF.e)(), AF = (0, BF.useMemo)((() => (0, gF.h)(cF)), [cF]);
-      (0, BF.useMemo)((() => {
-        if (null === AF) return;
-        const FF = wF.userContextManager.peekCurrentUserContext();
-        (null !== FF ? CF.d.getGame(FF, AF.schematicId) : wF.userContextManager.getCurrentUserContext().then((FF => CF.d.getGame(FF, AF.schematicId)))).catch((FF => {
-          null === (0, CF.i)(FF) && console.error(`Failed to get the custom game ${AF.schematicId}`, FF), (0, gF.f)(cF)
-        }))
-      }), [AF, cF]);
-      const [uF, iF] = (0, BF.useState)(null), oF = (0, EF.d)();
-      (0, BF.useEffect)((() => {
-        if (null !== AF || sF) return;
-        let FF = !0;
-        return CF.d.getGameByUrlId(KF, cF).then((KF => {
-          FF && (KF.takenDown ? Uc(IF, KF) : iF({
-            urlId: cF,
-            game: KF
-          }))
-        })).catch((KF => {
-          const sF = null !== (0, CF.i)(KF);
-          sF || console.error(`Failed to find the custom game with urlId ${cF}`, KF), FF && (sF ? Uc(IF, null) : (0, vF.navigateToHomePage)())
-        })), () => {
-          FF = !1
-        }
-      }), [cF, AF, sF, KF, IF]);
-      const rF = null !== AF && void 0 !== AF ? AF : (null === uF || void 0 === uF ? void 0 : uF.urlId) === cF ? uF.game : null;
-      return null === rF ? (0, dF.jsx)(qF.b, {}) : oF ? (0, dF.jsx)(hc, {
-        gameNameWithVariation: (0, Ac.x)(rF.schematicId),
-        knownCustomGame: rF
-      }, rF.schematicId) : null
-    }
-
-    function Uc(FF, cF) {
-      (0, vF.navigateToHomePage)(), (0, ac.e)(FF, cF)
-    }
-
-    function hc(FF) {
-      var cF, IF, uF, QF, LF, xF, aF, qF;
-      let {
-        gameNameWithVariation: TF,
-        knownCustomGame: XF = null
-      } = FF;
-      const {
-        t: yF
-      } = (0, bF.F)();
-      (0, Gc.h)();
-      const HF = (0, Gc.k)(),
-        {
-          userContext: UF,
-          isUserContextUpdating: hF
-        } = (0, RF.e)(),
-        mF = (0, Lc.f)(),
-        nF = (0, vF.useNavigatePreserveSearch)(),
-        wF = (0, WF.E)(),
-        EF = (0, BF.useMemo)((() => TF ? {
-          gameNameWithVariation: TF
-        } : wF), [TF, wF]),
-        gF = (0, oc.m)(EF),
-        cc = (0, BF.useMemo)((() => {
-          const FF = function(FF) {
-            var cF, IF;
-            const KF = yc(FF);
-            if (!KF || 0 === KF.length || KF.includes(FF)) return FF;
-            const sF = oF.g.getItem((0, SF.k)(FF));
-            if (sF && KF.includes(sF)) return sF;
-            return null !== (cF = null === (IF = kc.d[FF]) || void 0 === IF ? void 0 : IF.defaultListedVariation) && void 0 !== cF ? cF : KF[0]
-          }(gF.gameNameWithVariation);
-          return FF === gF.gameNameWithVariation ? gF : {
-            ...gF,
-            gameNameWithVariation: FF
+        setParent(bb, Lb) {
+          if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
+          if (void 0 === Lb) Lb = "\0";
+          else {
+            for (let Qb = Lb += ""; void 0 !== Qb; Qb = this.parent(Qb))
+              if (Qb === bb) throw new Error("Setting " + Lb + " as parent of " + bb + " would create a cycle");
+            this.setNode(Lb)
           }
-        }), [gF]);
-      (0, BF.useEffect)((() => {
-        const FF = gF.gameNameWithVariation;
-        cc.gameNameWithVariation !== FF && FF !== (0, uc.hc)(FF) && nF((0, OF.D)(cc.gameNameWithVariation), {
-          replace: !0
-        })
-      }), [cc.gameNameWithVariation, gF.gameNameWithVariation, nF]);
-      const [sc, Qc] = (0, BF.useState)(""), Bc = BF.useRef(null), [Jc, Rc] = (0, BF.useState)(), pc = (0, Ac.l)(cc.gameNameWithVariation), fc = (0, BF.useMemo)((() => pc ? null : function(FF, cF, IF) {
-        var KF, sF;
-        const uF = kc.d[FF];
-        return (0, Tc.y)(uF) ? null : {
-          listedVariations: yc(FF),
-          backgroundImage: (0, AF.m)(FF, (0, AF.e)(uF)),
-          badges: (0, rF.filterBadges)(uF.badges),
-          category: uF.type,
-          title: IF(uF.title),
-          variationTitle: uF.variationTitle ? IF(uF.variationTitle) : null,
-          description: IF(uF.description),
-          ownerSocialPreviewWithoutLocation: null,
-          ccu: null !== cF ? null !== (KF = cF[FF]) && void 0 !== KF ? KF : 0 : null,
-          favourites: null,
-          isFavourite: null,
-          useRejoinLastLobbyButton: uF.useRejoinLastLobbyButton,
-          showWorldsInsteadOfCustomLobbies: uF.showWorldsInsteadOfCustomLobbies,
-          canCreateCustomLobbies: null === (sF = uF.canCreateCustomLobbies) || void 0 === sF || sF,
-          countdownInformation: (0, SF.j)(FF)
+          return this.setNode(bb), this._removeFromParentsChildList(bb), this._parent[bb] = Lb, this._children[Lb][bb] = !0, this
         }
-      }(cc.gameNameWithVariation, HF, yF)), [pc, cc.gameNameWithVariation, HF, yF]), [Cc, ac] = (0, BF.useState)(!1), [qc, Pc] = (0, BF.useState)(null), [Hc, Oc] = (0, BF.useState)((() => XF ? Xc(XF, yF) : dc)), hc = null !== fc && void 0 !== fc ? fc : Hc, [nc] = (0, BF.useState)(hc === dc), Zc = (0, sF.f)(hc.backgroundImage, {
-        keepPrevious: !0,
-        decode: !0
-      }), {
-        recentlyPlayedPublicLobbies: jc,
-        recentlyPlayedCustomLobbies: Nc
-      } = (0, BF.useMemo)((() => function(FF, cF, IF, KF) {
-        var sF;
-        const AF = FF => {
-            const IF = (0, Ac.q)(FF),
-              KF = cF.find((cF => "custom" === cF.type ? cF.schematicId === IF : cF.gameNameWithVariation === FF));
-            return KF ? [...KF.recentLobbies] : []
-          },
-          uF = (0, rF.getRecentGameNameWithVariationLobbiesKey)(FF),
-          iF = null !== (sF = oF.g.getItem(uF)) && void 0 !== sF ? sF : [],
-          bF = [...AF(FF), ...iF],
-          GF = [];
-        for (const oF of bF)(0, Yc.J)(oF) && !GF.includes(oF) && GF.push(oF);
-        let kF = bF;
-        if (IF) {
-          const FF = AF("classic_worlds"),
-            cF = bF.filter((cF => !FF.includes(cF)));
-          kF = [...FF, ...cF]
+        parent(bb) {
+          if (this._isCompound) {
+            let Lb = this._parent[bb];
+            if ("\0" !== Lb) return Lb
+          }
         }
-        const QF = [],
-          YF = !1 === KF ? [] : kF;
-        for (const oF of YF)(0, Yc.J)(oF) || QF.includes(oF) || QF.push(oF);
-        return {
-          recentlyPlayedPublicLobbies: GF,
-          recentlyPlayedCustomLobbies: QF
+        children() {
+          let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
+          if (this._isCompound) {
+            let Lb = this._children[bb];
+            if (Lb) return Object.keys(Lb)
+          } else {
+            if ("\0" === bb) return this.nodes();
+            if (this.hasNode(bb)) return []
+          }
+          return []
         }
-      }(cc.gameNameWithVariation, mF, hc.showWorldsInsteadOfCustomLobbies, hc.canCreateCustomLobbies)), [cc.gameNameWithVariation, mF, hc.showWorldsInsteadOfCustomLobbies, hc.canCreateCustomLobbies]), [wc, Ec] = (0, BF.useState)(!0), [gc, Wc] = (0, BF.useState)([]), [vc, FI] = (0, BF.useState)(null), [cI, II] = (0, BF.useState)("explore"), KI = (0, BF.useRef)(!1), sI = (0, BF.useCallback)((FF => {
-        (0, JF.unstable_batchedUpdates)((() => {
-          Rc(FF), Oc((cF => ({
-            ...Xc(FF, yF),
-            isFavourite: cF.isFavourite
-          })))
-        }))
-      }), [yF]);
-      (0, BF.useEffect)((() => {
-        null === rc.c.get("gameEntrySource") && (0, rc.j)("gameInformationPageDirect")
-      }), []);
-      const AI = (0, BF.useRef)(null);
-      (0, BF.useEffect)((() => {
-        const FF = FF => {
-            AI.current = FF.target instanceof Element ? FF.target.closest("a, button") : null
-          },
-          cF = FF => {
-            "Tab" === FF.key && (AI.current = null)
-          };
-        return document.addEventListener("pointerdown", FF, !0), document.addEventListener("keydown", cF, !0), () => {
-          document.removeEventListener("pointerdown", FF, !0), document.removeEventListener("keydown", cF, !0)
+        predecessors(bb) {
+          let Lb = this._preds[bb];
+          if (Lb) return Object.keys(Lb)
         }
-      }), []), (0, pF.d)("Enter", (FF => {
-        const cF = FF.target instanceof Element ? FF.target : null;
-        if (FF.defaultPrevented || null !== cF && void 0 !== cF && cF.closest("input, textarea, select")) return;
-        const IF = null === cF || void 0 === cF ? void 0 : cF.closest("a, button");
-        IF && IF !== AI.current || (FF.preventDefault(), BI())
-      })), (0, fF.b)(vF.navigateToHomePage);
-      const uI = jc.length > 0 || Nc.length > 0,
-        iI = jc[0],
-        bI = !hc.useRejoinLastLobbyButton || 0 === jc.length,
-        oI = pc && null === hc.ownerSocialPreviewWithoutLocation,
-        rI = UF.getPlayerName() === (null === Jc || void 0 === Jc || null === (cF = Jc.owner) || void 0 === cF ? void 0 : cF.name),
-        GI = null !== (IF = null === (uF = hc.badges.find((FF => "event" === FF.type))) || void 0 === uF ? void 0 : uF.event) && void 0 !== IF ? IF : null,
-        kI = bI ? kF.m : kF.e,
-        QI = function(FF, cF, IF, KF) {
-          const sF = void 0 === cF || IF ? null : KF("homePage:rejoinLobbyNumber", {
-            number: cF
+        successors(bb) {
+          let Lb = this._sucs[bb];
+          if (Lb) return Object.keys(Lb)
+        }
+        neighbors(bb) {
+          let Lb = this.predecessors(bb);
+          if (Lb) {
+            let Qb = new Set(Lb),
+              Yb = this.successors(bb);
+            if (Yb)
+              for (let bb of Yb) Qb.add(bb);
+            return Array.from(Qb.values())
+          }
+        }
+        isLeaf(bb) {
+          var Lb;
+          let Qb;
+          return Qb = this.isDirected() ? this.successors(bb) : this.neighbors(bb), 0 === (null != (Lb = null == Qb ? void 0 : Qb.length) ? Lb : 0)
+        }
+        filterNodes(bb) {
+          let Lb = new this.constructor({
+            directed: this._isDirected,
+            multigraph: this._isMultigraph,
+            compound: this._isCompound
           });
-          return FF.length > 0 ? {
-            target: FF,
-            label: KF("general:join"),
-            reserveLabel: sF
-          } : {
-            target: cF,
-            label: null !== sF && void 0 !== sF ? sF : KF("general:join"),
-            reserveLabel: null
-          }
-        }(sc, iI, !bI, yF),
-        YI = (0, dF.jsx)(GF.h, {
-          tooltipInner: (0, dF.jsx)("div", {
-            children: yF("homePage:quickPlayInfo")
-          }),
-          hoverOnly: !0,
-          children: (0, dF.jsx)(kI, {
-            className: "GameInformationButton",
-            padDefaultFocus: bI,
-            showPress: !0,
-            onClick: () => {
-              BI()
-            },
-            children: (0, dF.jsxs)("div", {
-              className: "GameInformationButtonInner",
-              children: [bI && (0, dF.jsxs)(dF.Fragment, {
-                children: [(0, dF.jsx)(jF.b, {
-                  name: "play"
-                }), " "]
-              }), yF("homePage:quickPlay")]
-            })
-          })
-        });
-      (0, BF.useEffect)((() => {
-        if (!pc || hF) return;
-        let FF = !0;
-        const cF = (0, Ac.q)(cc.gameNameWithVariation);
-        return CF.d.getGame(UF, cF).then((cF => {
-          FF && (cF.takenDown ? Pc({
-            ownGame: cF
-          }) : sI(cF))
-        })).catch((cF => {
-          const IF = null !== (0, CF.i)(cF);
-          IF || console.error("Failed to get Custom Game information", cF), FF && (IF ? Pc({
-            ownGame: null
-          }) : (0, vF.navigateToHomePage)())
-        })), CF.d.getFavouriteGames(UF).then((IF => {
-          FF && Oc((FF => ({
-            ...FF,
-            isFavourite: IF.includes(cF)
-          })))
-        })).catch((cF => {
-          console.error("Failed to get favourite games", cF), FF && ac(!0)
-        })), () => {
-          FF = !1
+          Lb.setGraph(this.graph()), Object.entries(this._nodes).forEach((Qb => {
+            let [Yb, Vb] = Qb;
+            bb(Yb) && Lb.setNode(Yb, Vb)
+          })), Object.values(this._edgeObjs).forEach((bb => {
+            Lb.hasNode(bb.v) && Lb.hasNode(bb.w) && Lb.setEdge(bb, this.edge(bb))
+          }));
+          let Qb = {},
+            Yb = bb => {
+              let Vb = this.parent(bb);
+              return !Vb || Lb.hasNode(Vb) ? (Qb[bb] = Vb, Vb) : Vb in Qb ? Qb[Vb] : Yb(Vb)
+            };
+          return this._isCompound && Lb.nodes().forEach((bb => Lb.setParent(bb, Yb(bb)))), Lb
         }
-      }), [pc, hF, cc.gameNameWithVariation, sI, UF]), (0, BF.useEffect)((() => {
-        null !== qc && Uc(yF, qc.ownGame)
-      }), [qc, yF]);
-      const zI = !pc && null === fc;
-
-      function BI(FF) {
-        (0, xc.d)(), nF((0, VF.d)(cc.gameNameWithVariation, FF))
-      }(0, BF.useEffect)((() => {
-        zI && (0, vF.navigateToHomePage)()
-      }), [zI]), (0, BF.useEffect)((() => {
-        if (!1 === hc.canCreateCustomLobbies) return;
-        let FF = !0;
-        return null !== hc.showWorldsInsteadOfCustomLobbies && !1 === hF && (Ec(!0), CF.d.getFavouriteLobbies(UF).then((FF => {
-          FI(FF)
-        })), CF.d.getOpenCustomLobbies(UF, {
-          gameNameWithVariation: hc.showWorldsInsteadOfCustomLobbies ? "classic" : cc.gameNameWithVariation,
-          onlyOwnedLobbies: "owned" === cI,
-          onlyFavouriteLobbies: "favourite" === cI
-        }).then((cF => {
-          FF && (0, JF.unstable_batchedUpdates)((() => {
-            Wc(cF), Ec(!1)
-          }))
-        })).catch((cF => {
-          console.error("Failed to get open custom lobbies", cF), FF && Ec(!1)
-        }))), () => {
-          FF = !1
+        setDefaultEdgeLabel(bb) {
+          return this._defaultEdgeLabelFn = "function" != typeof bb ? () => bb : bb, this
         }
-      }), [hF, cc, cI, hc.showWorldsInsteadOfCustomLobbies, hc.canCreateCustomLobbies, UF]);
-      const JI = (0, BF.useCallback)((async FF => {
-          try {
-            if (!vc) return;
-            vc.includes(FF) ? (CF.d.unfavouriteLobby(UF, FF), FI(vc.filter((cF => cF !== FF)))) : (CF.d.favouriteLobby(UF, FF).catch((FF => {
-              console.error("Failed to favourite lobby", FF)
-            })), FI([...vc, FF]))
-          } catch (cF) {
-            console.error("Failed to like lobby", cF)
+        edgeCount() {
+          return this._edgeCount
+        }
+        edges() {
+          return Object.values(this._edgeObjs)
+        }
+        setPath(bb, Lb) {
+          return bb.reduce(((bb, Qb) => (void 0 !== Lb ? this.setEdge(bb, Qb, Lb) : this.setEdge(bb, Qb), Qb))), this
+        }
+        setEdge(bb, Lb, Qb, Yb) {
+          let Vb, Hb, Sb, rb, fb = !1;
+          "object" == typeof bb && null !== bb && "v" in bb ? (Vb = bb.v, Hb = bb.w, Sb = bb.name, 2 === arguments.length && (rb = Lb, fb = !0)) : (Vb = bb, Hb = Lb, Sb = Yb, arguments.length > 2 && (rb = Qb, fb = !0)), Vb = "" + Vb, Hb = "" + Hb, void 0 !== Sb && (Sb = "" + Sb);
+          let Ab = Fb(this._isDirected, Vb, Hb, Sb);
+          if (Ab in this._edgeLabels) return fb && (this._edgeLabels[Ab] = rb), this;
+          if (void 0 !== Sb && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
+          this.setNode(Vb), this.setNode(Hb), this._edgeLabels[Ab] = fb ? rb : this._defaultEdgeLabelFn(Vb, Hb, Sb);
+          let wb = function(bb, Lb, Qb, Yb) {
+            let Vb = "" + Lb,
+              Hb = "" + Qb;
+            if (!bb && Vb > Hb) {
+              let bb = Vb;
+              Vb = Hb, Hb = bb
+            }
+            let Sb = {
+              v: Vb,
+              w: Hb
+            };
+            return Yb && (Sb.name = Yb), Sb
+          }(this._isDirected, Vb, Hb, Sb);
+          return Vb = wb.v, Hb = wb.w, Object.freeze(wb), this._edgeObjs[Ab] = wb, mb(this._preds[Hb], Vb), mb(this._sucs[Vb], Hb), this._in[Hb][Ab] = wb, this._out[Vb][Ab] = wb, this._edgeCount++, this
+        }
+        edge(bb, Lb, Qb) {
+          let Yb = 1 === arguments.length ? wb(this._isDirected, bb) : Fb(this._isDirected, bb, Lb, Qb);
+          return this._edgeLabels[Yb]
+        }
+        edgeAsObj(bb, Lb, Qb) {
+          let Yb = 1 === arguments.length ? this.edge(bb) : this.edge(bb, Lb, Qb);
+          return "object" != typeof Yb || null === Yb ? {
+            label: Yb
+          } : Yb
+        }
+        hasEdge(bb, Lb, Qb) {
+          return (1 === arguments.length ? wb(this._isDirected, bb) : Fb(this._isDirected, bb, Lb, Qb)) in this._edgeLabels
+        }
+        removeEdge(bb, Lb, Qb) {
+          let Yb = 1 === arguments.length ? wb(this._isDirected, bb) : Fb(this._isDirected, bb, Lb, Qb),
+            Vb = this._edgeObjs[Yb];
+          if (Vb) {
+            let bb = Vb.v,
+              Lb = Vb.w;
+            delete this._edgeLabels[Yb], delete this._edgeObjs[Yb], Ab(this._preds[Lb], bb), Ab(this._sucs[bb], Lb), delete this._in[Lb][Yb], delete this._out[bb][Yb], this._edgeCount--
           }
-        }), [UF, vc]),
-        SI = (null === Jc || void 0 === Jc ? void 0 : Jc.schematicId) === (0, Ac.q)(gF.gameNameWithVariation) ? Jc : null,
-        VI = SI && (0, OF.H)(gF.gameNameWithVariation, (FF => yF(FF)), SI);
-      (0, Fc.g)(SI && (0, OF.D)(gF.gameNameWithVariation, SI));
-      const tI = NF.featureFlags.canUseCustomLobbies && !0 === hc.canCreateCustomLobbies,
-        RI = (0, dF.jsx)("div", {
-          className: "GameInformationPageContentAnchor",
-          children: (0, dF.jsx)(ZF, {
-            gameNameWithVariation: cc.gameNameWithVariation
-          })
-        });
-      return (0, dF.jsx)(dF.Fragment, {
-        children: (0, dF.jsxs)("article", {
-          className: YF()("GameInformation", {
-            GameInformationFadeIn: nc,
-            GameInformationReleaseCountdown: "releaseCountdown" === (null === (QF = hc.countdownInformation) || void 0 === QF ? void 0 : QF.type)
-          }),
-          children: [VI && (0, dF.jsx)(tF.b, {
-            meta: VI
-          }), (0, dF.jsxs)("div", {
-            className: "GameInformationInner",
-            children: [(0, dF.jsxs)("div", {
-              className: "GameInformationTop",
-              children: [(0, dF.jsxs)("div", {
-                className: "GameInformationTopBackgroundContainer",
-                children: [(0, dF.jsx)("div", {
-                  className: "GameInformationTopBackgroundColor"
-                }), (0, dF.jsx)("div", {
-                  className: YF()("GameInformationTopBackgroundImage", iF.j),
-                  style: (0, iF.f)(Zc),
-                  children: (0, dF.jsx)(iF.b, {
-                    image: Zc
-                  })
-                })]
-              }), (0, dF.jsxs)("div", {
-                className: "GameInformationTopLeft",
-                children: [(0, dF.jsx)(Vc.c, {}), (0, dF.jsxs)("div", {
-                  className: "GameInformationTopLeftBody",
-                  children: [(0, dF.jsxs)("div", {
-                    className: "GameInformationHeader",
-                    children: [(0, dF.jsxs)("div", {
-                      className: YF()("GameInformationHeaderTagList", {
-                        GameInformationHeaderTagListPending: oI
-                      }),
-                      children: [hc.badges.map((FF => (0, dF.jsx)("div", {
-                        className: `GameInformationHeaderTag AnimFadeInScaleUp ${FF.type}`,
-                        children: (0, dF.jsx)(DF.d, {
-                          badge: FF
-                        })
-                      }, FF.type))), pc && (0, dF.jsx)("div", {
-                        className: "GameInformationHeaderTag playerCrafted AnimFadeInScaleUp",
-                        children: (0, dF.jsx)(eF.d, {
-                          text: (0, KF.jb)({
-                            type: "playerCrafted"
-                          })
-                        })
-                      }), hc.category && (0, dF.jsx)("div", {
-                        className: "GameInformationHeaderTag CustomGameCategory AnimFadeInScaleUp",
-                        children: (0, dF.jsx)(eF.d, {
-                          text: [{
-                            str: (0, KF.mb)(hc.category).toUpperCase()
-                          }]
-                        })
-                      }), null !== hc.ccu && (0, dF.jsxs)("div", {
-                        className: "CustomGameChip CustomGameChipCcu AnimFadeIn",
-                        children: [(0, dF.jsx)(jF.b, {
-                          name: "user"
-                        }), (0, Yc.N)(hc.ccu), " online"]
-                      }), null !== hc.ownerSocialPreviewWithoutLocation && (0, dF.jsxs)("div", {
-                        className: "CustomGameChip CustomGameChipOwner AnimFadeIn",
-                        children: [(0, dF.jsx)("span", {
-                          children: "Made by"
-                        }), (0, dF.jsx)(PF.f, {
-                          playerSocialPreview: {
-                            ...hc.ownerSocialPreviewWithoutLocation,
-                            location: {
-                              status: "offline"
-                            }
-                          },
-                          showLocation: !1,
-                          linkToProfile: !0
-                        })]
-                      }), oI && (0, dF.jsxs)("div", {
-                        className: "CustomGameChip CustomGameChipOwner",
-                        children: [(0, dF.jsx)("span", {
-                          children: "Made by"
-                        }), (0, dF.jsx)("div", {
-                          className: "CustomGameChipOwnerPlaceholder"
-                        })]
-                      }), null !== hc.favourites && (null !== hc.isFavourite || pc && !Cc) && (0, dF.jsx)(kF.v, {
-                        onClick: () => {
-                          ! function() {
-                            if (!0 !== KI.current && (KI.current = !0, null !== hc.isFavourite)) {
-                              const FF = (0, Ac.q)(cc.gameNameWithVariation);
-                              let cF;
-                              hc.isFavourite ? (cF = -1, CF.d.unfavouriteGame(UF, FF).catch((FF => {
-                                console.error("Failed to get unfavourite game", FF)
-                              })).finally((() => {
-                                KI.current = !1
-                              }))) : (cF = 1, CF.d.favouriteGame(UF, FF).catch((FF => {
-                                console.error("Failed to get favourite game", FF)
-                              })).finally((() => {
-                                KI.current = !1
-                              }))), Oc((FF => ({
-                                ...FF,
-                                isFavourite: !FF.isFavourite
-                              }))), Oc((FF => ({
-                                ...FF,
-                                favourites: FF.favourites + cF
-                              })))
-                            }
-                          }()
-                        },
-                        isLiked: null !== (LF = hc.isFavourite) && void 0 !== LF && LF,
-                        disabled: null === hc.isFavourite,
-                        className: YF()("CustomGameChip AnimFadeIn", {
-                          CustomGameChipPending: null === hc.isFavourite
-                        })
-                      }, null === hc.isFavourite ? "pending" : "known"), pc && !oI && NF.featureFlags.useSocialFeatures && !rI && (0, dF.jsx)(ec.b, {
-                        targetType: "customGame",
-                        targetId: (0, Ac.q)(cc.gameNameWithVariation),
-                        className: "CustomGameChip AnimFadeIn"
-                      }), (UF.playerHasRank("developer") || UF.playerHasRank("admin") && rI) && (0, dF.jsxs)(kF.m, {
-                        className: "CustomGameChip AnimFadeIn",
-                        onClick: () => {
-                          nF((0, bc.t)((0, ic.i)(cc.gameNameWithVariation, !0)))
-                        },
-                        children: [(0, dF.jsx)(jF.b, {
-                          name: "star-christmas"
-                        }), " ", yF("studio:viewInStudio")]
-                      }), pc && UF.playerHasRank("developer") && (0, dF.jsxs)(kF.e, {
-                        className: "CustomGameChip AnimFadeIn",
-                        onClick: () => {
-                          (0, zc.d)({
-                            schematicId: (0, Ac.q)(cc.gameNameWithVariation),
-                            canOverride: !0
-                          })
-                        },
-                        children: [(0, dF.jsx)(jF.b, {
-                          name: "circle-info"
-                        }), " Approval Info"]
-                      }), pc && UF.playerHasRank("developer") && (0, dF.jsxs)(kF.e, {
-                        className: "CustomGameChip AnimFadeIn",
-                        onClick: () => {
-                          Ic.NotificationProvider.showCustomPopup({
-                            body: () => (0, dF.jsx)(Sc, {
-                              schematicId: (0, Ac.q)(cc.gameNameWithVariation),
-                              gameName: hc.title
-                            }),
-                            middleScreenPopupClassName: "FeaturedGamesPopup",
-                            onClose: () => {},
-                            unlockPointerKey: "featuredGamesPopup"
-                          })
-                        },
-                        children: [(0, dF.jsx)(jF.b, {
-                          name: "star"
-                        }), " Featured Games"]
-                      }), "updateCountdown" === (null === (xF = hc.countdownInformation) || void 0 === xF ? void 0 : xF.type) && (0, dF.jsxs)("div", {
-                        className: "CustomGameChip GameChipUpdateCountdown AnimFadeIn",
-                        children: [(0, dF.jsxs)("div", {
-                          className: "GameChipUpdateCountdownTop",
-                          children: ["Update in ", (0, dF.jsx)(MF.b, {
-                            toTime: hc.countdownInformation.countdownToTime
-                          })]
-                        }), (0, dF.jsx)("div", {
-                          className: "GameChipUpdateCountdownBottom",
-                          children: hc.countdownInformation.previewText
-                        })]
-                      })]
-                    }, oI ? "pending" : "shown"), (0, dF.jsxs)("header", {
-                      className: "GameInformationTitle",
-                      children: [(0, dF.jsx)("div", {
-                        className: "GameInformationTitleAndChips",
-                        children: (0, dF.jsxs)("h1", {
-                          className: "GameInformationTitleText FullyFancyText",
-                          children: [hc.title, " ", hc.variationTitle && (null === (aF = kc.d[cc.gameNameWithVariation]) || void 0 === aF ? void 0 : aF.variationThumbnailUseBigRatio) && (0, dF.jsx)("span", {
-                            className: "GameInformationTitleVariation",
-                            children: hc.variationTitle
-                          })]
-                        })
-                      }), hc.listedVariations && hc.listedVariations.length > 1 && (0, dF.jsx)("div", {
-                        className: YF()("GameInformationVariationList", {
-                          GameInformationVariationListBig: null === (qF = kc.d[cc.gameNameWithVariation]) || void 0 === qF ? void 0 : qF.variationThumbnailUseBigRatio
-                        }),
-                        children: hc.listedVariations.map((FF => {
-                          var cF, IF;
-                          return (0, dF.jsxs)(mc, {
-                            variation: FF,
-                            isSelected: cc.gameNameWithVariation === FF,
-                            children: [null !== HF && (0, dF.jsx)("div", {
-                              className: "GameInformationVariationCCU AnimFadeIn",
-                              children: (0, dF.jsxs)("div", {
-                                className: "GameInformationVariationCCUInner",
-                                children: [(0, dF.jsx)(jF.b, {
-                                  name: "user"
-                                }), " ", (0, Yc.N)(null !== (cF = HF[FF]) && void 0 !== cF ? cF : 0)]
-                              })
-                            }), (0, dF.jsx)("div", {
-                              className: "GameInformationVariationTitle SmallTextBold",
-                              children: yF(null !== (IF = kc.d[FF].variationTitle) && void 0 !== IF ? IF : kc.d[FF].title)
-                            }), (0, dF.jsx)("div", {
-                              className: "ThumbnailBadgesContainer",
-                              children: (0, rF.filterBadges)(kc.d[FF].badges).map((FF => (0, dF.jsx)("div", {
-                                className: "ThumbnailBadgeContainer " + FF.type,
-                                children: (0, dF.jsx)("div", {
-                                  className: "ThumbnailBadgeMain",
-                                  children: (0, dF.jsx)(DF.d, {
-                                    badge: FF
-                                  })
-                                })
-                              }, FF.type)))
-                            })]
-                          }, FF)
-                        }))
-                      })]
-                    }), hc.description && (0, dF.jsx)("p", {
-                      className: "GameInformationDescription",
-                      children: hc.description
-                    })]
-                  }), (0, dF.jsxs)("div", {
-                    className: "GameInformationButtonRows",
-                    children: [(0, dF.jsxs)("div", {
-                      className: "GameInformationButtonRow GameInformationButtonRowPrimary",
-                      children: [!bI && (0, dF.jsx)(GF.h, {
-                        tooltipInner: (0, dF.jsx)("div", {
-                          children: yF("homePage:rejoinLobbyNumberInfo")
-                        }),
-                        hoverOnly: !0,
-                        children: (0, dF.jsx)(kF.m, {
-                          className: "GameInformationButton",
-                          padDefaultFocus: !0,
-                          showPress: !0,
-                          onClick: () => {
-                            BI(iI)
-                          },
-                          children: (0, dF.jsxs)("div", {
-                            className: "GameInformationButtonInner",
-                            children: [(0, dF.jsx)(jF.b, {
-                              name: "play"
-                            }), " ", yF("homePage:rejoinLobbyNumber", {
-                              number: iI
-                            })]
-                          })
-                        })
-                      }), bI && YI]
-                    }), (0, dF.jsxs)("div", {
-                      className: "GameInformationButtonRow GameInformationButtonRowSecondary",
-                      children: [!bI && YI, (0, dF.jsxs)("div", {
-                        className: "JoinLobbyContainer",
-                        children: [(0, dF.jsx)(jF.b, {
-                          name: "magnifying-glass",
-                          className: "JoinLobbyInputIcon"
-                        }), (0, dF.jsx)(zF.b, {
-                          className: "JoinLobbyInput",
-                          placeholderText: yF("homePage:lobbyName"),
-                          maxLength: Yc.M,
-                          domRef: Bc,
-                          onValueChange: FF => {
-                            FF = (0, Yc.qb)(FF), Qc(FF)
-                          },
-                          onEnter: () => {
-                            BI(QI.target)
-                          }
-                        }), (0, dF.jsx)(kF.e, {
-                          className: "JoinLobbyButton",
-                          showPress: !0,
-                          onClick: () => {
-                            BI(QI.target)
-                          },
-                          children: (0, dF.jsxs)("span", {
-                            className: "JoinLobbyButtonLabels",
-                            children: [(0, dF.jsx)("span", {
-                              children: QI.label
-                            }), null !== QI.reserveLabel && (0, dF.jsx)("span", {
-                              className: "JoinLobbyButtonLabelReserve",
-                              "aria-hidden": "true",
-                              children: QI.reserveLabel
-                            })]
-                          })
-                        })]
-                      })]
-                    }), (0, dF.jsxs)("section", {
-                      className: YF()("LobbyCollection RecentLobbyCollection", {
-                        LobbyCollectionHidden: !uI
-                      }),
-                      children: [(0, dF.jsx)("div", {
-                        className: "LobbyCollectionHeader RecentLobbyCollectionHeader",
-                        children: (0, dF.jsxs)("div", {
-                          className: "LobbyCollectionTitle",
-                          children: [(0, dF.jsx)(jF.b, {
-                            name: "clock-rotate-left"
-                          }), uI && (0, dF.jsx)("h2", {
-                            className: "VisuallyHidden",
-                            children: yF("homePage:recentlyPlayedLobbies")
-                          })]
-                        })
-                      }), (0, dF.jsx)(Dc.b, {
-                        lobbyGroups: [jc, Nc],
-                        onLobbyClick: FF => {
-                          BI(FF)
-                        },
-                        keyPrefix: cc.gameNameWithVariation
-                      })]
-                    })]
-                  })]
-                })]
-              }), hc.description && (0, dF.jsx)("p", {
-                className: "GameInformationDescription GameInformationDescriptionBelow",
-                children: hc.description
-              }), null !== GI && (0, dF.jsx)(lF, {
-                eventName: GI,
-                children: lc && !pc && (0, dF.jsx)(BF.Suspense, {
-                  fallback: null,
-                  children: (0, dF.jsx)(lc, {
-                    gameNameWithVariation: cc.gameNameWithVariation,
-                    inEventPanel: !0
-                  })
-                })
-              }), lc && null === GI && !pc && (0, dF.jsx)(BF.Suspense, {
-                fallback: null,
-                children: (0, dF.jsx)(lc, {
-                  gameNameWithVariation: cc.gameNameWithVariation,
-                  inEventPanel: !1
-                })
-              })]
-            }), tI && (0, dF.jsx)("div", {
-              className: "GameInformationBottom",
-              children: (0, dF.jsxs)("section", {
-                className: "LobbyCollection",
-                children: [(0, dF.jsxs)("div", {
-                  className: YF()("LobbyCollectionHeader", {
-                    SandboxWorldsLobbyCollectionHeader: !0 === hc.showWorldsInsteadOfCustomLobbies
-                  }),
-                  children: [!0 === hc.showWorldsInsteadOfCustomLobbies && (0, dF.jsxs)("h2", {
-                    className: "LobbyCollectionTitle",
-                    children: [(0, dF.jsx)(jF.b, {
-                      name: "planet-ringed",
-                      kit: "duotone"
-                    }), (0, dF.jsxs)("div", {
-                      className: "LobbyCollectionTitleText",
-                      children: [(0, dF.jsx)("div", {
-                        className: "LobbyCollectionTitleTextBackground"
-                      }), yF("game:worlds")]
-                    })]
-                  }), !1 === hc.showWorldsInsteadOfCustomLobbies && (0, dF.jsxs)("h2", {
-                    className: "LobbyCollectionTitle",
-                    children: [(0, dF.jsx)(jF.b, {
-                      name: "joystick"
-                    }), (0, dF.jsxs)("div", {
-                      className: "LobbyCollectionTitleText",
-                      children: [(0, dF.jsx)("div", {
-                        className: "LobbyCollectionTitleTextBackground"
-                      }), yF("homePage:customLobbies")]
-                    })]
-                  }), (0, dF.jsx)(kF.T, {
-                    onClick: () => {
-                      II("explore")
-                    },
-                    active: "explore" === cI,
-                    children: yF("general:explore")
-                  }), (0, dF.jsx)(kF.T, {
-                    onClick: () => {
-                      II("favourite")
-                    },
-                    active: "favourite" === cI,
-                    children: yF("homePage:favouriteLobbies")
-                  }), (0, dF.jsx)(kF.T, {
-                    onClick: () => {
-                      II("owned")
-                    },
-                    active: "owned" === cI,
-                    children: yF("homePage:ownedLobbies")
-                  })]
-                }), (0, dF.jsxs)("div", {
-                  className: "CustomLobbyList",
-                  children: [(0, dF.jsxs)("div", {
-                    className: "CustomLobbyListInner",
-                    children: [(0, dF.jsx)(tc.b, {
-                      label: "Create",
-                      onClick: () => {
-                        Ic.NotificationProvider.showCustomPopup({
-                          body: FF => (0, dF.jsx)(Kc.CreateCustomLobby, {
-                            gameNameWithVariation: cc.gameNameWithVariation,
-                            close: FF
-                          }),
-                          middleScreenPopupClassName: "CreateCustomLobbyPopup"
-                        })
-                      }
-                    }), !0 === wc && (0, dF.jsx)(tc.i, {}), !1 === wc && (0, dF.jsx)(Mc, {
-                      customLobbies: gc,
-                      favouriteLobbies: vc,
-                      toggleLikeLobby: JI,
-                      showReport: NF.featureFlags.useSocialFeatures && "owned" !== cI
-                    })]
-                  }), RI]
-                })]
-              })
-            })]
-          }), !tI && RI]
-        })
-      })
-    }
-
-    function mc(FF) {
-      let {
-        variation: cF,
-        isSelected: IF,
-        children: KF
-      } = FF;
-      const bF = kc.d[cF],
-        rF = (0, AF.m)(cF, (0, AF.p)(bF)),
-        GF = (0, sF.f)(rF),
-        kF = (0, uF.f)([(0, AF.l)(cF, (0, AF.e)(bF))]);
-      return (0, dF.jsxs)(vF.LinkPreserveSearch, {
-        to: (0, OF.D)(cF),
-        replace: !0,
-        className: YF()("GameInformationVariation", iF.j, {
-          SelectedGameInformationVariation: IF
-        }),
-        onClick: FF => {
-          if (!(0, cc.c)(FF)) return;
-          const IF = (0, SF.k)(cF);
-          oF.g.setItem(IF, cF)
-        },
-        onMouseEnter: kF.start,
-        onMouseLeave: kF.cancel,
-        onFocus: kF.start,
-        onBlur: kF.cancel,
-        style: (0, iF.f)(GF),
-        children: [(0, dF.jsx)(iF.b, {
-          image: GF
-        }), KF]
-      })
-    }
-  },
-  8316: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => SF
-    });
-    var KF = IF(83),
-      sF = IF(1714),
-      AF = IF(1756),
-      uF = IF(2607),
-      iF = IF(1316),
-      bF = IF(1722),
-      oF = IF(1600),
-      rF = IF(1625),
-      GF = IF(1294),
-      kF = IF.n(GF),
-      QF = IF(8310),
-      YF = IF(1490);
-
-    function zF(FF) {
-      let {
-        info: cF,
-        className: IF
-      } = FF;
-      const {
-        statusText: KF,
-        rowText: sF
-      } = (0, QF.d)();
-      return (0, YF.jsxs)("div", {
-        className: kF()("GameApprovalInfoDetails", IF),
-        children: [(0, YF.jsxs)("div", {
-          className: kF()("GameApprovalInfoSummary", cF.overallPassed ? "Passed" : "Failed"),
-          children: [(0, YF.jsx)(rF.b, {
-            name: cF.overallPassed ? "circle-check" : "circle-xmark"
-          }), (0, YF.jsx)("span", {
-            children: KF(cF.status)
-          })]
-        }), cF.rows.length > 0 && (0, YF.jsx)("div", {
-          className: "GameApprovalInfoRows",
-          children: cF.rows.map((FF => {
-            const {
-              label: cF,
-              value: IF
-            } = sF(FF);
-            return (0, YF.jsxs)("div", {
-              className: kF()("GameApprovalInfoRow", FF.passed ? "Passed" : "Failed"),
-              children: [(0, YF.jsx)(rF.b, {
-                name: FF.passed ? "check" : "xmark"
-              }), (0, YF.jsxs)("div", {
-                className: "GameApprovalInfoRowText",
-                children: [(0, YF.jsx)("div", {
-                  className: "GameApprovalInfoRowLabel",
-                  children: cF
-                }), null !== IF && (0, YF.jsx)("div", {
-                  className: "GameApprovalInfoRowValue",
-                  children: IF
-                })]
-              })]
-            }, FF.kind)
-          }))
-        })]
-      })
-    }
-    var BF = IF(1393),
-      JF = IF(1590);
-
-    function SF(FF) {
-      JF.NotificationProvider.showCustomPopup({
-        body: () => (0, YF.jsx)(VF, {
-          ...FF
-        }),
-        middleScreenPopupClassName: "ApprovalInfoPopup",
-        onClose: () => {},
-        unlockPointerKey: "approvalInfoPopup"
-      })
-    }
-
-    function VF(FF) {
-      let {
-        schematicId: cF,
-        canOverride: IF,
-        onApprovalChanged: GF
-      } = FF;
-      const {
-        t: kF
-      } = (0, BF.F)(), {
-        userContext: QF
-      } = (0, iF.e)(), JF = (0, uF.c)(), [SF, VF] = (0, KF.useState)(null), [tF, RF] = (0, KF.useState)(null), [pF, fF] = (0, KF.useState)(!1), MF = (0, KF.useCallback)((() => {
-        RF(null), AF.d.getGameApprovalInfo(QF, cF).then((FF => {
-          JF.current && VF(FF)
-        })).catch((FF => {
-          console.error("Failed to get game approval info", FF), JF.current && RF(kF("studio:approvalLoadFailed"))
-        }))
-      }), [QF, cF, JF, kF]);
-      (0, KF.useEffect)((() => {
-        MF()
-      }), [MF]);
-      const eF = FF => {
-        pF || (fF(!0), AF.d.setGameApproval(QF, cF, FF).then((() => {
-          null === GF || void 0 === GF || GF(), JF.current && MF()
-        })).catch((FF => {
-          console.error("Failed to set game approval", FF)
-        })).finally((() => {
-          JF.current && fF(!1)
-        })))
+          return this
+        }
+        inEdges(bb, Lb) {
+          return this.isDirected() ? this.filterEdges(this._in[bb], bb, Lb) : this.nodeEdges(bb, Lb)
+        }
+        outEdges(bb, Lb) {
+          return this.isDirected() ? this.filterEdges(this._out[bb], bb, Lb) : this.nodeEdges(bb, Lb)
+        }
+        nodeEdges(bb, Lb) {
+          if (bb in this._nodes) return this.filterEdges({
+            ...this._in[bb],
+            ...this._out[bb]
+          }, bb, Lb)
+        }
+        _removeFromParentsChildList(bb) {
+          delete this._children[this._parent[bb]][bb]
+        }
+        filterEdges(bb, Lb, Qb) {
+          if (!bb) return;
+          let Yb = Object.values(bb);
+          return Qb ? Yb.filter((bb => bb.v === Lb && bb.w === Qb || bb.v === Qb && bb.w === Lb)) : Yb
+        }
       };
-      return (0, YF.jsxs)("div", {
-        className: "ApprovalInfoPopupBody",
-        children: [(0, YF.jsx)("h1", {
-          className: "ApprovalInfoPopupTitle",
-          children: kF("studio:approvalTitle")
-        }), !SF && !tF && (0, YF.jsx)("div", {
-          className: "ApprovalInfoPopupLoader",
-          children: (0, YF.jsx)(bF.b, {})
-        }), tF && (0, YF.jsx)("div", {
-          className: "ApprovalInfoPopupError",
-          children: tF
-        }), SF && (0, YF.jsxs)(YF.Fragment, {
-          children: [(0, YF.jsx)(zF, {
-            info: SF
-          }), IF && (0, YF.jsxs)("div", {
-            className: "ApprovalInfoPopupActions",
-            children: [!0 !== SF.manualOverride && (0, YF.jsx)(oF.h, {
-              tooltipInner: (0, YF.jsx)("div", {
-                children: kF("studio:approvalApproveTooltip")
-              }),
-              children: (0, YF.jsxs)(sF.m, {
-                className: "ApprovalInfoPopupActionButton",
-                onClick: () => {
-                  eF(!0)
-                },
-                disabled: pF,
-                children: [(0, YF.jsx)(rF.b, {
-                  name: "check"
-                }), " ", kF("studio:approvalApprove")]
-              })
-            }), !1 !== SF.manualOverride && (0, YF.jsx)(oF.h, {
-              tooltipInner: (0, YF.jsx)("div", {
-                children: kF("studio:approvalDenyTooltip")
-              }),
-              children: (0, YF.jsxs)(sF.J, {
-                className: "ApprovalInfoPopupActionButton",
-                onClick: () => {
-                  eF(!1)
-                },
-                disabled: pF,
-                children: [(0, YF.jsx)(rF.b, {
-                  name: "xmark"
-                }), " ", kF("studio:approvalDeny")]
-              })
-            }), null !== SF.manualOverride && (0, YF.jsx)(oF.h, {
-              tooltipInner: (0, YF.jsx)("div", {
-                children: kF("studio:approvalClearOverrideTooltip")
-              }),
-              children: (0, YF.jsxs)(sF.e, {
-                className: "ApprovalInfoPopupActionButton",
-                onClick: () => {
-                  eF(null)
-                },
-                disabled: pF,
-                children: [(0, YF.jsx)(rF.b, {
-                  name: "arrows-rotate"
-                }), " ", kF("studio:approvalClearOverride")]
-              })
-            })]
-          })]
-        })]
+
+    function mb(bb, Lb) {
+      bb[Lb] ? bb[Lb]++ : bb[Lb] = 1
+    }
+
+    function Ab(bb, Lb) {
+      void 0 !== bb[Lb] && !--bb[Lb] && delete bb[Lb]
+    }
+
+    function Fb(bb, Lb, Qb, Yb) {
+      let Vb = "" + Lb,
+        Hb = "" + Qb;
+      if (!bb && Vb > Hb) {
+        let bb = Vb;
+        Vb = Hb, Hb = bb
+      }
+      return Vb + "\x01" + Hb + "\x01" + (void 0 === Yb ? "\0" : Yb)
+    }
+
+    function wb(bb, Lb) {
+      return Fb(bb, Lb.v, Lb.w, Lb.name)
+    }
+
+    function Xb(bb) {
+      let Lb = {
+          options: {
+            directed: bb.isDirected(),
+            multigraph: bb.isMultigraph(),
+            compound: bb.isCompound()
+          },
+          nodes: Gb(bb),
+          edges: Tb(bb)
+        },
+        Qb = bb.graph();
+      return void 0 !== Qb && (Lb.value = structuredClone(Qb)), Lb
+    }
+
+    function Gb(bb) {
+      return bb.nodes().map((Lb => {
+        let Qb = bb.node(Lb),
+          Yb = bb.parent(Lb),
+          Vb = {
+            v: Lb
+          };
+        return void 0 !== Qb && (Vb.value = Qb), void 0 !== Yb && (Vb.parent = Yb), Vb
+      }))
+    }
+
+    function Tb(bb) {
+      return bb.edges().map((Lb => {
+        let Qb = bb.edge(Lb),
+          Yb = {
+            v: Lb.v,
+            w: Lb.w
+          };
+        return void 0 !== Lb.name && (Yb.name = Lb.name), void 0 !== Qb && (Yb.value = Qb), Yb
+      }))
+    }
+
+    function kb(bb) {
+      let Lb = new fb(bb.options);
+      return void 0 !== bb.value && Lb.setGraph(bb.value), bb.nodes.forEach((bb => {
+        Lb.setNode(bb.v, bb.value), bb.parent && Lb.setParent(bb.v, bb.parent)
+      })), bb.edges.forEach((bb => {
+        Lb.setEdge({
+          v: bb.v,
+          w: bb.w,
+          name: bb.name
+        }, bb.value)
+      })), Lb
+    }
+    rb({}, {
+      read: () => kb,
+      write: () => Xb
+    });
+    var ib = {};
+    rb(ib, {
+      CycleException: () => pb,
+      bellmanFord: () => lb,
+      components: () => Nb,
+      dijkstra: () => zb,
+      dijkstraAll: () => Pb,
+      findCycles: () => Jb,
+      floydWarshall: () => Kb,
+      isAcyclic: () => ob,
+      postorder: () => Ob,
+      preorder: () => Bb,
+      prim: () => hb,
+      shortestPaths: () => tb,
+      tarjan: () => gb,
+      topsort: () => Mb
+    });
+    var ab = () => 1;
+
+    function lb(bb, Lb, Qb, Yb) {
+      return function(bb, Lb, Qb, Yb) {
+        let Vb, Hb = {},
+          Sb = 0,
+          rb = bb.nodes(),
+          fb = function(bb) {
+            let Lb = Hb[bb.v],
+              Yb = Hb[bb.w];
+            if (!Lb || !Yb) return;
+            let Sb = Qb(bb);
+            Lb.distance + Sb < Yb.distance && (Hb[bb.w] = {
+              distance: Lb.distance + Sb,
+              predecessor: bb.v
+            }, Vb = !0)
+          },
+          mb = function() {
+            rb.forEach((function(bb) {
+              Yb(bb).forEach((function(Lb) {
+                let Qb = Lb.v === bb ? Lb.v : Lb.w,
+                  Yb = Qb === Lb.v ? Lb.w : Lb.v;
+                fb({
+                  v: Qb,
+                  w: Yb
+                })
+              }))
+            }))
+          };
+        rb.forEach((function(bb) {
+          let Qb = bb === Lb ? 0 : Number.POSITIVE_INFINITY;
+          Hb[bb] = {
+            distance: Qb,
+            predecessor: ""
+          }
+        }));
+        let Ab = rb.length;
+        for (let Fb = 1; Fb < Ab && (Vb = !1, Sb++, mb(), Vb); Fb++);
+        if (Sb === Ab - 1 && (Vb = !1, mb(), Vb)) throw new Error("The graph contains a negative weight cycle");
+        return Hb
+      }(bb, String(Lb), Qb || ab, Yb || function(Lb) {
+        var Qb;
+        return null != (Qb = bb.outEdges(Lb)) ? Qb : []
       })
     }
-  },
-  8310: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => iF,
-      d: () => uF
-    });
-    var KF = IF(450),
-      sF = IF(1393);
-    const AF = {
-      manuallyApproved: "studio:approvalStatusManuallyApproved",
-      manuallyAndAutoApproved: "studio:approvalStatusManuallyAndAutoApproved",
-      manuallyDenied: "studio:approvalStatusManuallyDenied",
-      autoApproved: "studio:approvalStatusAutoApproved",
-      notApproved: "studio:approvalStatusNotApproved",
-      notIndexed: "studio:approvalStatusNotIndexed"
+
+    function Nb(bb) {
+      let Lb, Qb = {},
+        Yb = [];
+
+      function Vb(Yb) {
+        var Hb, Sb;
+        Yb in Qb || (Qb[Yb] = !0, Lb.push(Yb), null == (Hb = bb.successors(Yb)) || Hb.forEach(Vb), null == (Sb = bb.predecessors(Yb)) || Sb.forEach(Vb))
+      }
+      return bb.nodes().forEach((function(bb) {
+        Lb = [], Vb(bb), Lb.length && Yb.push(Lb)
+      })), Yb
+    }
+    var sb = class {
+        constructor() {
+          this._arr = [], this._keyIndices = {}
+        }
+        size() {
+          return this._arr.length
+        }
+        keys() {
+          return this._arr.map((bb => bb.key))
+        }
+        has(bb) {
+          return bb in this._keyIndices
+        }
+        priority(bb) {
+          let Lb = this._keyIndices[bb];
+          if (void 0 !== Lb) return this._arr[Lb].priority
+        }
+        min() {
+          if (0 === this.size()) throw new Error("Queue underflow");
+          return this._arr[0].key
+        }
+        add(bb, Lb) {
+          let Qb = this._keyIndices,
+            Yb = String(bb);
+          if (!(Yb in Qb)) {
+            let bb = this._arr,
+              Vb = bb.length;
+            return Qb[Yb] = Vb, bb.push({
+              key: Yb,
+              priority: Lb
+            }), this._decrease(Vb), !0
+          }
+          return !1
+        }
+        removeMin() {
+          if (0 === this.size()) throw new Error("Queue underflow");
+          this._swap(0, this._arr.length - 1);
+          let bb = this._arr.pop();
+          return delete this._keyIndices[bb.key], this._heapify(0), bb.key
+        }
+        decrease(bb, Lb) {
+          let Qb = this._keyIndices[bb];
+          if (void 0 === Qb) throw new Error(`Key not found: ${bb}`);
+          let Yb = this._arr[Qb].priority;
+          if (Lb > Yb) throw new Error(`New priority is greater than current priority. Key: ${bb} Old: ${Yb} New: ${Lb}`);
+          this._arr[Qb].priority = Lb, this._decrease(Qb)
+        }
+        _heapify(bb) {
+          let Lb = this._arr,
+            Qb = 2 * bb,
+            Yb = Qb + 1,
+            Vb = bb;
+          Qb < Lb.length && (Vb = Lb[Qb].priority < Lb[Vb].priority ? Qb : Vb, Yb < Lb.length && (Vb = Lb[Yb].priority < Lb[Vb].priority ? Yb : Vb), Vb !== bb && (this._swap(bb, Vb), this._heapify(Vb)))
+        }
+        _decrease(bb) {
+          let Lb, Qb = this._arr,
+            Yb = Qb[bb].priority;
+          for (; 0 !== bb && (Lb = bb >> 1, !(Qb[Lb].priority < Yb));) this._swap(bb, Lb), bb = Lb
+        }
+        _swap(bb, Lb) {
+          let Qb = this._arr,
+            Yb = this._keyIndices,
+            Vb = Qb[bb],
+            Hb = Qb[Lb];
+          Qb[bb] = Hb, Qb[Lb] = Vb, Yb[Hb.key] = bb, Yb[Vb.key] = Lb
+        }
+      },
+      xb = () => 1;
+
+    function zb(bb, Lb, Qb, Yb) {
+      return function(bb, Lb, Qb, Yb) {
+        let Vb, Hb, Sb = {},
+          rb = new sb,
+          fb = function(bb) {
+            let Lb = bb.v !== Vb ? bb.v : bb.w,
+              Yb = Sb[Lb];
+            if (!Yb) return;
+            let fb = Qb(bb),
+              mb = Hb.distance + fb;
+            if (fb < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + bb + " Weight: " + fb);
+            mb < Yb.distance && (Yb.distance = mb, Yb.predecessor = Vb, rb.decrease(Lb, mb))
+          };
+        for (bb.nodes().forEach((function(bb) {
+            let Qb = bb === Lb ? 0 : Number.POSITIVE_INFINITY;
+            Sb[bb] = {
+              distance: Qb,
+              predecessor: ""
+            }, rb.add(bb, Qb)
+          })); rb.size() > 0;) {
+          Vb = rb.removeMin();
+          let bb = Sb[Vb];
+          if (!bb || bb.distance === Number.POSITIVE_INFINITY) break;
+          Hb = bb, Yb(Vb).forEach(fb)
+        }
+        return Sb
+      }(bb, String(Lb), Qb || xb, Yb || function(Lb) {
+        var Qb;
+        return null != (Qb = bb.outEdges(Lb)) ? Qb : []
+      })
+    }
+
+    function Pb(bb, Lb, Qb) {
+      return bb.nodes().reduce((function(Yb, Vb) {
+        return Yb[Vb] = zb(bb, Vb, Lb, Qb), Yb
+      }), {})
+    }
+
+    function gb(bb) {
+      let Lb = 0,
+        Qb = [],
+        Yb = {},
+        Vb = [];
+
+      function Hb(Sb) {
+        var rb;
+        let fb = Yb[Sb] = {
+          onStack: !0,
+          lowlink: Lb,
+          index: Lb++
+        };
+        if (Qb.push(Sb), null == (rb = bb.successors(Sb)) || rb.forEach((function(bb) {
+            if (bb in Yb) {
+              let Lb = Yb[bb];
+              null != Lb && Lb.onStack && (fb.lowlink = Math.min(fb.lowlink, Lb.index))
+            } else {
+              Hb(bb);
+              let Lb = Yb[bb];
+              Lb && (fb.lowlink = Math.min(fb.lowlink, Lb.lowlink))
+            }
+          })), fb.lowlink === fb.index) {
+          let bb, Lb = [];
+          do {
+            bb = Qb.pop();
+            let Vb = Yb[bb];
+            Vb && (Vb.onStack = !1), Lb.push(bb)
+          } while (Sb !== bb);
+          Vb.push(Lb)
+        }
+      }
+      return bb.nodes().forEach((function(bb) {
+        bb in Yb || Hb(bb)
+      })), Vb
+    }
+
+    function Jb(bb) {
+      return gb(bb).filter((function(Lb) {
+        var Qb;
+        let Yb = Lb[0];
+        return !!Yb && (Lb.length > 1 || 1 === Lb.length && (null != (Qb = bb.outEdges(Yb, Yb)) ? Qb : []).length > 0)
+      }))
+    }
+    var eb = () => 1;
+
+    function Kb(bb, Lb, Qb) {
+      return function(bb, Lb, Qb) {
+        let Yb = {},
+          Vb = bb.nodes();
+        return Vb.forEach((function(bb) {
+          let Hb = {};
+          Yb[bb] = Hb, Hb[bb] = {
+            distance: 0,
+            predecessor: ""
+          }, Vb.forEach((function(Lb) {
+            bb !== Lb && (Hb[Lb] = {
+              distance: Number.POSITIVE_INFINITY,
+              predecessor: ""
+            })
+          })), Qb(bb).forEach((function(Qb) {
+            let Yb = Qb.v === bb ? Qb.w : Qb.v,
+              Vb = Lb(Qb);
+            Hb[Yb] = {
+              distance: Vb,
+              predecessor: bb
+            }
+          }))
+        })), Vb.forEach((function(bb) {
+          let Lb = Yb[bb];
+          Lb && Vb.forEach((function(Qb) {
+            let Hb = Yb[Qb];
+            Hb && Vb.forEach((function(Qb) {
+              let Yb = Hb[bb],
+                Vb = Lb[Qb],
+                Sb = Hb[Qb];
+              if (Yb && Vb && Sb) {
+                let bb = Yb.distance + Vb.distance;
+                bb < Sb.distance && (Sb.distance = bb, Sb.predecessor = Vb.predecessor)
+              }
+            }))
+          }))
+        })), Yb
+      }(bb, Lb || eb, Qb || function(Lb) {
+        var Qb;
+        return null != (Qb = bb.outEdges(Lb)) ? Qb : []
+      })
+    }
+    var pb = class extends Error {
+      constructor(bb) {
+        super(bb), this.name = "CycleException"
+      }
     };
 
-    function uF() {
-      const {
-        t: FF,
-        selectedLanguage: cF
-      } = (0, sF.F)();
-      return {
-        statusText: cF => FF(AF[cF]),
-        rowText: IF => {
-          const AF = (FF, IF) => (0, KF.pb)((0, sF.n)(cF.code, FF), 0, IF),
-            uF = (cF, IF) => null === IF ? cF : FF("studio:approvalWithMinDays", {
-              value: cF,
-              days: IF
-            });
-          switch (IF.kind) {
-            case "ownerAccountAge": {
-              const cF = IF.ownerIsLoggedIn ? "studio:approvalAccountAgeLoggedIn" : "studio:approvalAccountAgeNotLoggedIn";
-              return {
-                label: FF("studio:approvalAccountAgeLabel"),
-                value: uF(FF(cF, {
-                  age: AF(cF, IF.accountAgeMs)
-                }), IF.minAccountAgeDays)
-              }
-            }
-            case "sinceUnbannedOrUnmuted":
-              return {
-                label: FF("studio:approvalSinceUnbannedLabel"), value: uF(AF("studio:approvalSinceUnbannedLabel", IF.sinceMs), IF.minDays)
-              };
-            case "reportHold": {
-              const {
-                detail: cF
-              } = IF;
-              if (null === cF) return {
-                label: FF("studio:approvalUnderInvestigation"),
-                value: null
-              };
-              const KF = cF.weightedReporters.toFixed(1),
-                sF = cF.threshold.toFixed(1),
-                uF = FF("studio:approvalReportHoldLabel", {
-                  hours: cF.windowHours
-                });
-              if (null === cF.heldUntil) return {
-                label: uF,
-                value: FF("studio:approvalReportHoldValue", {
-                  weightedReporters: KF,
-                  threshold: sF
-                })
-              };
-              const iF = "studio:approvalReportHoldValueHeld";
-              return {
-                label: uF,
-                value: FF(iF, {
-                  weightedReporters: KF,
-                  threshold: sF,
-                  time: AF(iF, cF.heldUntil - Date.now())
-                })
-              }
-            }
-          }
-        }
-      }
+    function Mb(bb) {
+      let Lb = {},
+        Qb = {},
+        Yb = [];
+      if (bb.sinks().forEach((function Vb(Hb) {
+          var Sb;
+          if (Hb in Qb) throw new pb;
+          Hb in Lb || (Qb[Hb] = !0, Lb[Hb] = !0, null == (Sb = bb.predecessors(Hb)) || Sb.forEach(Vb), delete Qb[Hb], Yb.push(Hb))
+        })), Object.keys(Lb).length !== bb.nodeCount()) throw new pb;
+      return Yb
     }
 
-    function iF(FF) {
-      return null === FF.manualOverride && FF.rows.some((FF => "reportHold" === FF.kind && !FF.passed))
-    }
-  },
-  36549: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => AF
-    });
-    var KF = IF(83),
-      sF = IF(5212);
-
-    function AF() {
-      const [FF, cF] = (0, KF.useState)(!1);
-      return (0, KF.useLayoutEffect)((() => {
-        let FF = !0;
-        return (0, sF.g)().then((() => {
-          FF && cF(!0)
-        })), () => {
-          FF = !1
-        }
-      }), []), FF
-    }
-  },
-  10951: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => BF,
-      e: () => JF
-    });
-    var KF = IF(727),
-      sF = IF(879),
-      AF = IF(759),
-      uF = IF(1277),
-      iF = IF(432),
-      bF = IF(2300),
-      oF = IF(3671),
-      rF = IF(1756),
-      GF = IF(1590),
-      kF = IF(1322),
-      QF = IF(10942),
-      YF = IF(1775),
-      zF = IF(1800);
-
-    function BF(FF, cF) {
-      const IF = !0 === cF.debugResult.gameRefused,
-        AF = IF || cF.code === KF.j.REQUEST_TO_MATCHMAKING ? (0, QF.k)(cF.message) : null;
-      if (null !== AF) return RF(FF, FF((0, QF.r)(AF)), FF(QF.o[AF])), !0;
-      if (IF) return async function(FF) {
-        const {
-          gameNameWithVariation: cF,
-          lobbyName: IF,
-          shownLobbyName: KF
-        } = bF.gameBridge.latest("connectedGame"), sF = "classic" === cF && (0, iF.D)(IF) ? KF : await (0, oF.i)(FF, cF, IF);
-        return "" !== sF ? FF("general:cantJoinGame", {
-          game: sF
-        }) : FF("general:cantJoinThisGame")
-      }(FF).then((IF => {
-        RF(FF, IF, cF.message)
-      })), !0;
-      const {
-        joinFailure: uF
-      } = cF.debugResult, rF = "refused" === (null === uF || void 0 === uF ? void 0 : uF.at) ? uF.code : null;
-      return rF === sF.c.reviewLobbyEmpty.code ? (RF(FF, FF("general:cantJoinThisGame"), sF.c.reviewLobbyEmpty.text), !0) : rF === sF.c.schematicNotPublished.code ? (async function(FF, cF) {
-        const IF = SF(),
-          KF = await tF(IF);
-        if (null === KF || KF.gamePublished || !await async function(FF) {
-            const cF = await kF.userContextManager.getCurrentUserContext();
-            return !cF.playerHasRank("developer") || cF.getPlayerName() === FF.owner.name
-          }(KF)) return void RF(FF, FF("general:cantJoinThisGame"), cF);
-        await VF(FF, "rocket-launch", FF("studio:gameNotPublishedTitle", {
-          game: KF.name
-        }), FF("studio:publishInStudio"), IF)
-      }(FF, cF.message), !0) : (rF === sF.c.schematicBanned.code || rF === sF.c.customGameTakenDown.code) && (tF(SF()).then((cF => {
-        JF(FF, cF)
-      })), !0)
-    }
-
-    function JF(FF, cF) {
-      !0 !== (null === cF || void 0 === cF ? void 0 : cF.takenDown) ? RF(FF, FF("general:cantJoinThisGame"), sF.c.customGameTakenDown.text) : VF(FF, "lock", FF("studio:gameTakenDownTitle", {
-        game: cF.name
-      }), FF("studio:viewInStudio"), cF.schematicId)
-    }
-
-    function SF() {
-      return (0, AF.q)(bF.gameBridge.latest("connectedGame").gameNameWithVariation)
-    }
-    async function VF(FF, cF, IF, KF, sF) {
-      !0 === await GF.NotificationProvider.showPromptPopup({
-        icon: cF,
-        title: IF,
-        confirmText: KF,
-        cancelText: FF("general:cancel")
-      }).getResult() && (0, YF.navigatePreserveSearch)((0, zF.t)((0, uF.e)(sF), "manage"))
-    }
-    async function tF(FF) {
+    function ob(bb) {
       try {
-        return await rF.d.getGame(await kF.userContextManager.getCurrentUserContext(), FF, !0)
-      } catch (cF) {
-        return (0, rF.g)(cF) || console.error(`Failed to get game ${FF}`, cF), null
+        Mb(bb)
+      } catch (Lb) {
+        if (Lb instanceof pb) return !1;
+        throw Lb
       }
+      return !0
     }
 
-    function RF(FF, cF, IF) {
-      GF.NotificationProvider.showPromptPopup({
-        icon: "lock",
-        title: cF,
-        subtitle: IF,
-        confirmText: FF("general:ok"),
-        cancelText: ""
+    function jb(bb, Lb, Qb, Yb, Vb) {
+      Array.isArray(Lb) || (Lb = [Lb]);
+      let Hb = Lb => {
+          var Qb;
+          return null != (Qb = bb.isDirected() ? bb.successors(Lb) : bb.neighbors(Lb)) ? Qb : []
+        },
+        Sb = {};
+      return Lb.forEach((function(Lb) {
+        if (!bb.hasNode(Lb)) throw new Error("Graph does not have node: " + Lb);
+        Vb = Ib(bb, Lb, "post" === Qb, Sb, Hb, Yb, Vb)
+      })), Vb
+    }
+
+    function Ib(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
+      return Lb in Yb || (Yb[Lb] = !0, Qb || (Sb = Hb(Sb, Lb)), Vb(Lb).forEach((function(Lb) {
+        Sb = Ib(bb, Lb, Qb, Yb, Vb, Hb, Sb)
+      })), Qb && (Sb = Hb(Sb, Lb))), Sb
+    }
+
+    function Eb(bb, Lb, Qb) {
+      return jb(bb, Lb, Qb, (function(bb, Lb) {
+        return bb.push(Lb), bb
+      }), [])
+    }
+
+    function Ob(bb, Lb) {
+      return Eb(bb, Lb, "post")
+    }
+
+    function Bb(bb, Lb) {
+      return Eb(bb, Lb, "pre")
+    }
+
+    function hb(bb, Lb) {
+      var Qb;
+      let Yb, Vb = new fb,
+        Hb = {},
+        Sb = new sb;
+
+      function rb(bb) {
+        let Qb = bb.v === Yb ? bb.w : bb.v,
+          Vb = Sb.priority(Qb);
+        if (void 0 !== Vb) {
+          let rb = Lb(bb);
+          rb < Vb && (Hb[Qb] = Yb, Sb.decrease(Qb, rb))
+        }
+      }
+      if (0 === bb.nodeCount()) return Vb;
+      bb.nodes().forEach((function(bb) {
+        Sb.add(bb, Number.POSITIVE_INFINITY), Vb.setNode(bb)
+      }));
+      let mb = bb.nodes()[0];
+      void 0 !== mb && Sb.decrease(mb, 0);
+      let Ab = !1;
+      for (; Sb.size() > 0;) {
+        if (Yb = Sb.removeMin(), Yb in Hb) Vb.setEdge(Yb, Hb[Yb]);
+        else {
+          if (Ab) throw new Error("Input graph is not connected: " + bb);
+          Ab = !0
+        }
+        null == (Qb = bb.nodeEdges(Yb)) || Qb.forEach(rb)
+      }
+      return Vb
+    }
+
+    function tb(bb, Lb, Qb, Yb) {
+      return function(bb, Lb, Qb, Yb) {
+        if (void 0 === Qb) return zb(bb, Lb, Qb, Yb);
+        let Vb = !1,
+          Hb = bb.nodes();
+        for (let Sb = 0; Sb < Hb.length; Sb++) {
+          let rb = Hb[Sb];
+          if (void 0 === rb) continue;
+          let fb = Yb(rb);
+          for (let bb = 0; bb < fb.length; bb++) {
+            let Lb = fb[bb];
+            if (!Lb) continue;
+            let Yb = Lb.v === rb ? Lb.v : Lb.w;
+            Qb({
+              v: Yb,
+              w: Yb === Lb.v ? Lb.w : Lb.v
+            }) < 0 && (Vb = !0)
+          }
+          if (Vb) return lb(bb, Lb, Qb, Yb)
+        }
+        return zb(bb, Lb, Qb, Yb)
+      }(bb, Lb, Qb, null != Yb ? Yb : Lb => {
+        var Qb;
+        return null != (Qb = bb.outEdges(Lb)) ? Qb : []
       })
     }
-  },
-  10942: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => AF,
-      h: () => bF,
-      i: () => uF,
-      j: () => rF,
-      k: () => GF,
-      o: () => QF,
-      r: () => kF
-    });
-    var KF = IF(879),
-      sF = IF(5949);
+    var Cb = fb;
 
-    function AF(FF) {
-      return uF(FF) === KF.c.gameOrPluginOnPlayerAuthRejected.code
+    function qb(bb, Lb, Qb, Yb) {
+      let Vb = Yb;
+      for (; bb.hasNode(Vb);) Vb = db(Yb);
+      return Qb.dummy = Lb, bb.setNode(Vb, Qb), Vb
     }
 
-    function uF(FF) {
-      return "object" === typeof FF && null !== FF ? FF.code : void 0
-    }
-    const iF = new Set([KF.c.failedConnectionArgs.code, KF.c.failedConnectionArgs2.code, KF.c.failedConnectionArgs4.code, KF.c.failedConnectionArgs5.code]);
-
-    function bF(FF) {
-      return "refused" === (null === FF || void 0 === FF ? void 0 : FF.at) && iF.has(FF.code)
-    }
-    let oF = 0;
-
-    function rF() {
-      return oF++, 1 === oF ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
+    function ub(bb) {
+      let Lb = new Cb({
+        multigraph: bb.isMultigraph()
+      }).setGraph(bb.graph());
+      return bb.nodes().forEach((Qb => {
+        bb.children(Qb).length || Lb.setNode(Qb, bb.node(Qb))
+      })), bb.edges().forEach((Qb => {
+        Lb.setEdge(Qb, bb.edge(Qb))
+      })), Lb
     }
 
-    function GF(FF) {
-      var cF;
-      return null !== (cF = Object.keys(sF.c).find((cF => sF.c[cF] === FF))) && void 0 !== cF ? cF : null
+    function cb(bb, Lb) {
+      let Qb, Yb, Vb = bb.x,
+        Hb = bb.y,
+        Sb = Lb.x - Vb,
+        rb = Lb.y - Hb,
+        fb = bb.width / 2,
+        mb = bb.height / 2;
+      if (!Sb && !rb) throw new Error("Not possible to find intersection inside of the rectangle");
+      return Math.abs(rb) * fb > Math.abs(Sb) * mb ? (rb < 0 && (mb = -mb), Qb = mb * Sb / rb, Yb = mb) : (Sb < 0 && (fb = -fb), Qb = fb, Yb = fb * rb / Sb), {
+        x: Vb + Qb,
+        y: Hb + Yb
+      }
     }
 
-    function kF(FF) {
-      return "notWhitelisted" === FF ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function yb(bb) {
+      let Lb = bL(Zb(bb) + 1).map((() => []));
+      return bb.nodes().forEach((Qb => {
+        let Yb = bb.node(Qb),
+          Vb = Yb.rank;
+        void 0 !== Vb && (Lb[Vb] || (Lb[Vb] = []), Lb[Vb][Yb.order] = Qb)
+      })), Lb
     }
-    const QF = {
-      private: "customLobby:cantJoinPrivate",
-      notWhitelisted: "customLobby:cantJoinNotWhitelisted",
-      banned: "customLobby:cantJoinBanned",
-      adminLocked: "customLobby:cantJoinAdminLocked"
+
+    function Wb(bb, Lb, Qb, Yb) {
+      let Vb = {
+        width: 0,
+        height: 0
+      };
+      return arguments.length >= 4 && (Vb.rank = Qb, Vb.order = Yb), qb(bb, "border", Vb, Lb)
     }
-  },
-  39207: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => sF,
-      g: () => KF
-    });
-    const KF = "skyblockSkills",
-      sF = "skills_test_gym"
+    var Db = 65535;
+
+    function Ub(bb, Lb) {
+      if (Lb.length > Db) {
+        let Qb = function(bb) {
+          let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Db,
+            Qb = [];
+          for (let Yb = 0; Yb < bb.length; Yb += Lb) {
+            let Vb = bb.slice(Yb, Yb + Lb);
+            Qb.push(Vb)
+          }
+          return Qb
+        }(Lb);
+        return bb(...Qb.map((Lb => bb(...Lb))))
+      }
+      return bb(...Lb)
+    }
+
+    function Zb(bb) {
+      let Lb = bb.nodes().map((Lb => {
+        let Qb = bb.node(Lb).rank;
+        return void 0 === Qb ? Number.MIN_VALUE : Qb
+      }));
+      return Ub(Math.max, Lb)
+    }
+
+    function nb(bb, Lb) {
+      let Qb = Date.now();
+      try {
+        return Lb()
+      } finally {
+        console.log(bb + " time: " + (Date.now() - Qb) + "ms")
+      }
+    }
+
+    function vb(bb, Lb) {
+      return Lb()
+    }
+    var Rb = 0;
+
+    function db(bb) {
+      return bb + "" + ++Rb
+    }
+
+    function bL(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      null == Lb && (Lb = bb, bb = 0);
+      let Yb = bb => bb < Lb;
+      Qb < 0 && (Yb = bb => Lb < bb);
+      let Vb = [];
+      for (let Hb = bb; Yb(Hb); Hb += Qb) Vb.push(Hb);
+      return Vb
+    }
+
+    function LL(bb, Lb) {
+      let Qb = {};
+      for (let Yb of Lb) void 0 !== bb[Yb] && (Qb[Yb] = bb[Yb]);
+      return Qb
+    }
+
+    function QL(bb, Lb) {
+      let Qb;
+      return Qb = "string" == typeof Lb ? bb => bb[Lb] : Lb, Object.entries(bb).reduce(((bb, Lb) => {
+        let [Yb, Vb] = Lb;
+        return bb[Yb] = Qb(Vb, Yb), bb
+      }), {})
+    }
+    var YL = "\0";
+
+    function VL(bb, Lb, Qb) {
+      var Yb, Vb, Hb, Sb, rb, fb;
+      if (!(bb && Lb && Qb && "edge" === Lb.dummy && "edge" === Qb.dummy && Lb.edgeObj && Qb.edgeObj && bb[Lb.edgeObj.v] && bb[Qb.edgeObj.v] && bb[Lb.edgeObj.w] && bb[Qb.edgeObj.w])) return 0;
+      let mb = !0;
+      Lb.edgeObj.w === Qb.edgeObj.w && (mb = !1);
+      let Ab = mb ? null != (Vb = null == (Yb = bb[Lb.edgeObj.v]) ? void 0 : Yb.rank) ? Vb : NaN : null != (Sb = null == (Hb = bb[Lb.edgeObj.w]) ? void 0 : Hb.rank) ? Sb : NaN,
+        Fb = Object.entries(bb).find((bb => {
+          var Qb, Yb;
+          return (null == (Qb = bb[1].edgeObj) ? void 0 : Qb.v) === Lb.edgeObj.v && (null == (Yb = bb[1].edgeObj) ? void 0 : Yb.w) === Lb.edgeObj.w && bb[1].rank === Ab
+        })),
+        wb = Object.entries(bb).find((bb => {
+          var Lb, Yb;
+          return (null == (Lb = bb[1].edgeObj) ? void 0 : Lb.v) === Qb.edgeObj.v && (null == (Yb = bb[1].edgeObj) ? void 0 : Yb.w) === Qb.edgeObj.w && bb[1].rank === Ab
+        }));
+      if (!Fb || !wb) return 0;
+      let Xb = null != (rb = Fb[1].order) ? rb : NaN,
+        Gb = null != (fb = wb[1].order) ? fb : NaN;
+      return isNaN(Xb - Gb) ? 0 : Xb - Gb
+    }
+    var HL = "3.1.1";
+
+    function SL(bb) {
+      bb._prev._next = bb._next, bb._next._prev = bb._prev, delete bb._next, delete bb._prev
+    }
+
+    function rL(bb, Lb) {
+      if ("_next" !== bb && "_prev" !== bb) return Lb
+    }
+    var fL = class {
+        constructor() {
+          Vb(this, "_sentinel");
+          let bb = {};
+          bb._next = bb._prev = bb, this._sentinel = bb
+        }
+        dequeue() {
+          let bb = this._sentinel,
+            Lb = bb._prev;
+          if (Lb !== bb) return SL(Lb), Lb
+        }
+        enqueue(bb) {
+          let Lb = this._sentinel;
+          bb._prev && bb._next && SL(bb), bb._next = Lb._next, Lb._next._prev = bb, Lb._next = bb, bb._prev = Lb
+        }
+        toString() {
+          let bb = [],
+            Lb = this._sentinel,
+            Qb = Lb._prev;
+          for (; Qb !== Lb;) bb.push(JSON.stringify(Qb, rL)), Qb = Qb._prev;
+          return "[" + bb.join(", ") + "]"
+        }
+      },
+      mL = () => 1;
+
+    function AL(bb, Lb) {
+      if (bb.nodeCount() <= 1) return [];
+      let Qb = function(bb, Lb) {
+        let Qb = new Cb,
+          Yb = 0,
+          Vb = 0;
+        bb.nodes().forEach((bb => {
+          Qb.setNode(bb, {
+            v: bb,
+            in: 0,
+            out: 0
+          })
+        })), bb.edges().forEach((bb => {
+          let Hb = Qb.edge(bb.v, bb.w) || 0,
+            Sb = Lb(bb),
+            rb = Hb + Sb;
+          Qb.setEdge(bb.v, bb.w, rb);
+          let fb = Qb.node(bb.v),
+            mb = Qb.node(bb.w);
+          Vb = Math.max(Vb, fb.out += Sb), Yb = Math.max(Yb, mb.in += Sb)
+        }));
+        let Hb = function(bb) {
+            let Lb = [];
+            for (let Qb = 0; Qb < bb; Qb++) Lb.push(Qb);
+            return Lb
+          }(Vb + Yb + 3).map((() => new fL)),
+          Sb = Yb + 1;
+        return Qb.nodes().forEach((bb => {
+          wL(Hb, Sb, Qb.node(bb))
+        })), {
+          graph: Qb,
+          buckets: Hb,
+          zeroIdx: Sb
+        }
+      }(bb, Lb || mL);
+      return function(bb, Lb, Qb) {
+        var Yb;
+        let Vb, Hb = [],
+          Sb = Lb[Lb.length - 1],
+          rb = Lb[0];
+        for (; bb.nodeCount();) {
+          for (; Vb = rb.dequeue();) FL(bb, Lb, Qb, Vb);
+          for (; Vb = Sb.dequeue();) FL(bb, Lb, Qb, Vb);
+          if (bb.nodeCount())
+            for (let Sb = Lb.length - 2; Sb > 0; --Sb)
+              if (Vb = null == (Yb = Lb[Sb]) ? void 0 : Yb.dequeue(), Vb) {
+                Hb = Hb.concat(FL(bb, Lb, Qb, Vb, !0) || []);
+                break
+              }
+        }
+        return Hb
+      }(Qb.graph, Qb.buckets, Qb.zeroIdx).flatMap((Lb => bb.outEdges(Lb.v, Lb.w) || []))
+    }
+
+    function FL(bb, Lb, Qb, Yb, Vb) {
+      let Hb = [],
+        Sb = Vb ? Hb : void 0;
+      return (bb.inEdges(Yb.v) || []).forEach((Yb => {
+        let Sb = bb.edge(Yb),
+          rb = bb.node(Yb.v);
+        Vb && Hb.push({
+          v: Yb.v,
+          w: Yb.w
+        }), rb.out -= Sb, wL(Lb, Qb, rb)
+      })), (bb.outEdges(Yb.v) || []).forEach((Yb => {
+        let Vb = bb.edge(Yb),
+          Hb = Yb.w,
+          Sb = bb.node(Hb);
+        Sb.in -= Vb, wL(Lb, Qb, Sb)
+      })), bb.removeNode(Yb.v), Sb
+    }
+
+    function wL(bb, Lb, Qb) {
+      var Yb, Vb, Hb;
+      Qb.out ? Qb.in ? null == (Hb = bb[Qb.out - Qb.in + Lb]) || Hb.enqueue(Qb) : null == (Vb = bb[bb.length - 1]) || Vb.enqueue(Qb) : null == (Yb = bb[0]) || Yb.enqueue(Qb)
+    }
+
+    function XL(bb, Lb) {
+      var Qb;
+      ("greedy" === bb.graph().acyclicer ? AL(bb, (Qb = bb, bb => Qb.edge(bb).weight)) : function(bb, Lb) {
+        let Qb = [],
+          Yb = {},
+          Vb = {};
+
+        function Hb(Lb) {
+          Object.hasOwn(Vb, Lb) || (Vb[Lb] = !0, Yb[Lb] = !0, bb.outEdges(Lb).forEach((bb => {
+            Object.hasOwn(Yb, bb.w) ? Qb.push(bb) : Hb(bb.w)
+          })), delete Yb[Lb])
+        }
+
+        function Sb(Hb) {
+          var rb;
+          Object.hasOwn(Vb, Hb) || (Vb[Hb] = !0, Yb[Hb] = !0, null == (rb = bb.outEdges(Hb)) || rb.forEach((Vb => {
+            var rb, fb;
+            Object.hasOwn(Yb, Vb.w) || (null == (rb = Lb.node(Hb)) ? void 0 : rb.rank) > (null == (fb = Lb.node(Vb.w)) ? void 0 : fb.rank) && function(bb, Lb, Qb) {
+              let Yb = new Set;
+
+              function Vb(Lb) {
+                var Hb;
+                if (bb.sources().includes(Lb)) return !0;
+                Yb.add(Lb);
+                for (let Sb of null != (Hb = bb.inEdges(Lb)) ? Hb : [])
+                  if ((Sb.v !== Qb.v || Sb.w !== Qb.w) && !Yb.has(Sb.v) && Vb(Sb.v)) return !0;
+                return !1
+              }
+              return Vb(Lb)
+            }(bb, Vb.w, Vb) ? Qb.push(Vb) : Sb(Vb.w)
+          })), delete Yb[Hb])
+        }
+        let rb = Hb;
+        return Lb && "function" == typeof Lb.node && (rb = Sb), bb.sources().forEach(rb), bb.nodes().forEach(rb), Qb
+      }(bb, null != Lb ? Lb : null)).forEach((Lb => {
+        let Qb = bb.edge(Lb);
+        bb.removeEdge(Lb), Qb.forwardName = Lb.name, Qb.reversed = !0, bb.setEdge(Lb.w, Lb.v, Qb, db("rev"))
+      }))
+    }
+
+    function GL(bb) {
+      bb.graph().dummyChains = [], bb.edges().forEach((Lb => function(bb, Lb) {
+        let Qb, Yb, Vb, Hb = Lb.v,
+          Sb = bb.node(Hb).rank,
+          rb = Lb.w,
+          fb = bb.node(rb).rank,
+          mb = Lb.name,
+          Ab = bb.edge(Lb),
+          Fb = Ab.labelRank;
+        if (fb === Sb + 1) return;
+        for (bb.removeEdge(Lb), Vb = 0, ++Sb; Sb < fb; ++Vb, ++Sb) Ab.points = [], Yb = {
+          width: 0,
+          height: 0,
+          edgeLabel: Ab,
+          edgeObj: Lb,
+          rank: Sb
+        }, Qb = qb(bb, "edge", Yb, "_d"), Sb === Fb && (Yb.width = Ab.width, Yb.height = Ab.height, Yb.dummy = "edge-label", Yb.labelpos = Ab.labelpos), bb.setEdge(Hb, Qb, {
+          weight: Ab.weight
+        }, mb), 0 === Vb && bb.graph().dummyChains.push(Qb), Hb = Qb;
+        bb.setEdge(Hb, rb, {
+          weight: Ab.weight
+        }, mb)
+      }(bb, Lb)))
+    }
+
+    function TL(bb) {
+      let Lb = {};
+      bb.sources().forEach((function Qb(Yb) {
+        let Vb = bb.node(Yb);
+        if (Object.hasOwn(Lb, Yb)) return Vb.rank;
+        Lb[Yb] = !0;
+        let Hb = bb.outEdges(Yb),
+          Sb = Hb ? Hb.map((Lb => null == Lb ? Number.POSITIVE_INFINITY : Qb(Lb.w) - bb.edge(Lb).minlen)) : [],
+          rb = Ub(Math.min, Sb);
+        return rb === Number.POSITIVE_INFINITY && (rb = 0), Vb.rank = rb
+      }))
+    }
+
+    function kL(bb, Lb) {
+      return bb.node(Lb.w).rank - bb.node(Lb.v).rank - bb.edge(Lb).minlen
+    }
+    var iL = function(bb) {
+      let Lb = new Cb({
+          directed: !1
+        }),
+        Qb = bb.nodes();
+      if (0 === Qb.length) throw new Error("Graph must have at least one node");
+      let Yb, Vb, Hb = Qb[0],
+        Sb = bb.nodeCount();
+      for (Lb.setNode(Hb, {}); aL(Lb, bb) < Sb && (Yb = lL(Lb, bb), Yb);) Vb = Lb.hasNode(Yb.v) ? kL(bb, Yb) : -kL(bb, Yb), NL(Lb, bb, Vb);
+      return Lb
+    };
+
+    function aL(bb, Lb) {
+      return bb.nodes().forEach((function Qb(Yb) {
+        let Vb = Lb.nodeEdges(Yb);
+        Vb && Vb.forEach((Vb => {
+          let Hb = Vb.v,
+            Sb = Yb === Hb ? Vb.w : Hb;
+          !bb.hasNode(Sb) && !kL(Lb, Vb) && (bb.setNode(Sb, {}), bb.setEdge(Yb, Sb, {}), Qb(Sb))
+        }))
+      })), bb.nodeCount()
+    }
+
+    function lL(bb, Lb) {
+      return Lb.edges().reduce(((Qb, Yb) => {
+        let Vb = Number.POSITIVE_INFINITY;
+        return bb.hasNode(Yb.v) !== bb.hasNode(Yb.w) && (Vb = kL(Lb, Yb)), Vb < Qb[0] ? [Vb, Yb] : Qb
+      }), [Number.POSITIVE_INFINITY, null])[1]
+    }
+
+    function NL(bb, Lb, Qb) {
+      bb.nodes().forEach((bb => Lb.node(bb).rank += Qb))
+    }
+    var {
+      preorder: sL,
+      postorder: xL
+    } = ib, zL = PL;
+
+    function PL(bb) {
+      bb = function(bb) {
+        let Lb = (new Cb).setGraph(bb.graph());
+        return bb.nodes().forEach((Qb => Lb.setNode(Qb, bb.node(Qb)))), bb.edges().forEach((Qb => {
+          let Yb = Lb.edge(Qb.v, Qb.w) || {
+              weight: 0,
+              minlen: 1
+            },
+            Vb = bb.edge(Qb);
+          Lb.setEdge(Qb.v, Qb.w, {
+            weight: Yb.weight + Vb.weight,
+            minlen: Math.max(Yb.minlen, Vb.minlen)
+          })
+        })), Lb
+      }(bb), TL(bb);
+      let Lb, Qb, Yb = iL(bb);
+      for (eL(Yb), gL(Yb, bb); Lb = pL(Yb);) Qb = ML(Yb, bb, Lb), oL(Yb, bb, Lb, Qb)
+    }
+
+    function gL(bb, Lb) {
+      let Qb = xL(bb, bb.nodes());
+      Qb = Qb.slice(0, Qb.length - 1), Qb.forEach((Qb => function(bb, Lb, Qb) {
+        let Yb = bb.node(Qb).parent,
+          Vb = bb.edge(Qb, Yb);
+        Vb.cutvalue = JL(bb, Lb, Qb)
+      }(bb, Lb, Qb)))
+    }
+
+    function JL(bb, Lb, Qb) {
+      let Yb = bb.node(Qb).parent,
+        Vb = !0,
+        Hb = Lb.edge(Qb, Yb),
+        Sb = 0;
+      Hb || (Vb = !1, Hb = Lb.edge(Yb, Qb)), Sb = Hb.weight;
+      let rb = Lb.nodeEdges(Qb);
+      return rb && rb.forEach((Hb => {
+        let rb = Hb.v === Qb,
+          fb = rb ? Hb.w : Hb.v;
+        if (fb !== Yb) {
+          let Yb = rb === Vb,
+            mb = Lb.edge(Hb).weight;
+          if (Sb += Yb ? mb : -mb, function(bb, Lb, Qb) {
+              return bb.hasEdge(Lb, Qb)
+            }(bb, Qb, fb)) {
+            let Lb = bb.edge(Qb, fb).cutvalue;
+            Sb += Yb ? -Lb : Lb
+          }
+        }
+      })), Sb
+    }
+
+    function eL(bb, Lb) {
+      arguments.length < 2 && (Lb = bb.nodes()[0]), KL(bb, {}, 1, Lb)
+    }
+
+    function KL(bb, Lb, Qb, Yb, Vb) {
+      let Hb = Qb,
+        Sb = bb.node(Yb);
+      Lb[Yb] = !0;
+      let rb = bb.neighbors(Yb);
+      return rb && rb.forEach((Vb => {
+        Object.hasOwn(Lb, Vb) || (Qb = KL(bb, Lb, Qb, Vb, Yb))
+      })), Sb.low = Hb, Sb.lim = Qb++, Vb ? Sb.parent = Vb : delete Sb.parent, Qb
+    }
+
+    function pL(bb) {
+      return bb.edges().find((Lb => bb.edge(Lb).cutvalue < 0))
+    }
+
+    function ML(bb, Lb, Qb) {
+      let Yb = Qb.v,
+        Vb = Qb.w;
+      Lb.hasEdge(Yb, Vb) || (Yb = Qb.w, Vb = Qb.v);
+      let Hb = bb.node(Yb),
+        Sb = bb.node(Vb),
+        rb = Hb,
+        fb = !1;
+      return Hb.lim > Sb.lim && (rb = Sb, fb = !0), Lb.edges().filter((Lb => fb === jL(bb, bb.node(Lb.v), rb) && fb !== jL(bb, bb.node(Lb.w), rb))).reduce(((bb, Qb) => kL(Lb, Qb) < kL(Lb, bb) ? Qb : bb))
+    }
+
+    function oL(bb, Lb, Qb, Yb) {
+      let Vb = Qb.v,
+        Hb = Qb.w;
+      bb.removeEdge(Vb, Hb), bb.setEdge(Yb.v, Yb.w, {}), eL(bb), gL(bb, Lb),
+        function(bb, Lb) {
+          let Qb = bb.nodes().find((Lb => !bb.node(Lb).parent));
+          if (!Qb) return;
+          let Yb = sL(bb, [Qb]);
+          Yb = Yb.slice(1), Yb.forEach((Qb => {
+            let Yb = bb.node(Qb).parent,
+              Vb = Lb.edge(Qb, Yb),
+              Hb = !1;
+            Vb || (Vb = Lb.edge(Yb, Qb), Hb = !0), Lb.node(Qb).rank = Lb.node(Yb).rank + (Hb ? Vb.minlen : -Vb.minlen)
+          }))
+        }(bb, Lb)
+    }
+
+    function jL(bb, Lb, Qb) {
+      return Qb.low <= Lb.lim && Lb.lim <= Qb.lim
+    }
+    PL.initLowLimValues = eL, PL.initCutValues = gL, PL.calcCutValue = JL, PL.leaveEdge = pL, PL.enterEdge = ML, PL.exchangeEdges = oL;
+    var IL = function(bb) {
+      let Lb = bb.graph().ranker;
+      if ("function" == typeof Lb) return Lb(bb);
+      switch (Lb) {
+        case "network-simplex":
+        default:
+          OL(bb);
+          break;
+        case "tight-tree":
+          ! function(bb) {
+            TL(bb), iL(bb)
+          }(bb);
+          break;
+        case "longest-path":
+          EL(bb);
+        case "none":
+      }
+    };
+    var EL = TL;
+
+    function OL(bb) {
+      zL(bb)
+    }
+    var BL = function(bb) {
+      let Lb = function(bb) {
+          let Lb = {},
+            Qb = 0;
+
+          function Yb(Vb) {
+            let Hb = Qb;
+            bb.children(Vb).forEach(Yb), Lb[Vb] = {
+              low: Hb,
+              lim: Qb++
+            }
+          }
+          return bb.children(YL).forEach(Yb), Lb
+        }(bb),
+        Qb = bb.graph();
+      if (!Array.isArray(Qb.dummyChains)) return;
+      Qb.dummyChains.forEach((Qb => {
+        let Yb = bb.node(Qb),
+          Vb = Yb.edgeObj,
+          Hb = function(bb, Lb, Qb, Yb) {
+            let Vb, Hb = [],
+              Sb = [],
+              rb = Math.min(Lb[Qb].low, Lb[Yb].low),
+              fb = Math.max(Lb[Qb].lim, Lb[Yb].lim);
+            Vb = Qb;
+            do {
+              Vb = bb.parent(Vb), Hb.push(Vb)
+            } while (Vb && (Lb[Vb].low > rb || fb > Lb[Vb].lim));
+            let mb = Vb,
+              Ab = Yb;
+            for (;
+              (Ab = bb.parent(Ab)) !== mb;) Sb.push(Ab);
+            return {
+              path: Hb.concat(Sb.reverse()),
+              lca: mb
+            }
+          }(bb, Lb, Vb.v, Vb.w),
+          Sb = Hb.path,
+          rb = Hb.lca,
+          fb = 0,
+          mb = Sb[fb],
+          Ab = !0;
+        for (; Qb !== Vb.w;) {
+          if (Yb = bb.node(Qb), Ab) {
+            for (;
+              (mb = Sb[fb]) !== rb && bb.node(mb).maxRank < Yb.rank;) fb++;
+            mb === rb && (Ab = !1)
+          }
+          if (!Ab) {
+            for (; fb < Sb.length - 1 && bb.node(Sb[fb + 1]).minRank <= Yb.rank;) fb++;
+            mb = Sb[fb]
+          }
+          void 0 !== mb && bb.setParent(Qb, mb), Qb = bb.successors(Qb)[0]
+        }
+      }))
+    };
+
+    function hL(bb) {
+      let Lb = qb(bb, "root", {}, "_root"),
+        Qb = function(bb) {
+          let Lb = {};
+
+          function Qb(Yb, Vb) {
+            let Hb = bb.children(Yb);
+            Hb && Hb.length && Hb.forEach((bb => Qb(bb, Vb + 1))), Lb[Yb] = Vb
+          }
+          return bb.children(YL).forEach((bb => Qb(bb, 1))), Lb
+        }(bb),
+        Yb = Object.values(Qb),
+        Vb = Ub(Math.max, Yb) - 1,
+        Hb = 2 * Vb + 1;
+      bb.graph().nestingRoot = Lb, bb.edges().forEach((Lb => bb.edge(Lb).minlen *= Hb));
+      let Sb = function(bb) {
+        return bb.edges().reduce(((Lb, Qb) => Lb + bb.edge(Qb).weight), 0)
+      }(bb) + 1;
+      bb.children(YL).forEach((Yb => {
+        tL(bb, Lb, Hb, Sb, Vb, Qb, Yb)
+      })), bb.graph().nodeRankFactor = Hb
+    }
+
+    function tL(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
+      var rb;
+      let fb = bb.children(Sb);
+      if (!fb.length) return void(Sb !== Lb && bb.setEdge(Lb, Sb, {
+        weight: 0,
+        minlen: Qb
+      }));
+      let mb = Wb(bb, "_bt"),
+        Ab = Wb(bb, "_bb"),
+        Fb = bb.node(Sb);
+      bb.setParent(mb, Sb), Fb.borderTop = mb, bb.setParent(Ab, Sb), Fb.borderBottom = Ab, fb.forEach((rb => {
+        var fb;
+        tL(bb, Lb, Qb, Yb, Vb, Hb, rb);
+        let Fb = bb.node(rb),
+          wb = Fb.borderTop ? Fb.borderTop : rb,
+          Xb = Fb.borderBottom ? Fb.borderBottom : rb,
+          Gb = Fb.borderTop ? Yb : 2 * Yb,
+          Tb = wb !== Xb ? 1 : Vb - (null != (fb = Hb[Sb]) ? fb : 0) + 1;
+        bb.setEdge(mb, wb, {
+          weight: Gb,
+          minlen: Tb,
+          nestingEdge: !0
+        }), bb.setEdge(Xb, Ab, {
+          weight: Gb,
+          minlen: Tb,
+          nestingEdge: !0
+        })
+      })), bb.parent(Sb) || bb.setEdge(Lb, mb, {
+        weight: 0,
+        minlen: Vb + (null != (rb = Hb[Sb]) ? rb : 0)
+      })
+    }
+    var CL = function(bb) {
+      bb.children(YL).forEach((function Lb(Qb) {
+        let Yb = bb.children(Qb),
+          Vb = bb.node(Qb);
+        if (Yb.length && Yb.forEach(Lb), Vb && Object.hasOwn(Vb, "minRank")) {
+          Vb.borderLeft = [], Vb.borderRight = [];
+          for (let Lb = Vb.minRank, Yb = Vb.maxRank + 1; Lb < Yb; ++Lb) qL(bb, "borderLeft", "_bl", Qb, Vb, Lb), qL(bb, "borderRight", "_br", Qb, Vb, Lb)
+        }
+      }))
+    };
+
+    function qL(bb, Lb, Qb, Yb, Vb, Hb) {
+      let Sb = {
+          width: 0,
+          height: 0,
+          rank: Hb,
+          borderType: Lb
+        },
+        rb = Vb[Lb][Hb - 1],
+        fb = qb(bb, "border", Sb, Qb);
+      Vb[Lb][Hb] = fb, bb.setParent(fb, Yb), rb && bb.setEdge(rb, fb, {
+        weight: 1
+      })
+    }
+
+    function uL(bb) {
+      var Lb;
+      let Qb = null == (Lb = bb.graph().rankdir) ? void 0 : Lb.toLowerCase();
+      ("bt" === Qb || "rl" === Qb) && function(bb) {
+        bb.nodes().forEach((Lb => WL(bb.node(Lb)))), bb.edges().forEach((Lb => {
+          var Qb;
+          let Yb = bb.edge(Lb);
+          null == (Qb = Yb.points) || Qb.forEach(WL), Object.hasOwn(Yb, "y") && WL(Yb)
+        }))
+      }(bb), ("lr" === Qb || "rl" === Qb) && (function(bb) {
+        bb.nodes().forEach((Lb => DL(bb.node(Lb)))), bb.edges().forEach((Lb => {
+          var Qb;
+          let Yb = bb.edge(Lb);
+          null == (Qb = Yb.points) || Qb.forEach(DL), Object.hasOwn(Yb, "x") && DL(Yb)
+        }))
+      }(bb), cL(bb))
+    }
+
+    function cL(bb) {
+      bb.nodes().forEach((Lb => yL(bb.node(Lb)))), bb.edges().forEach((Lb => yL(bb.edge(Lb))))
+    }
+
+    function yL(bb) {
+      let Lb = bb.width;
+      bb.width = bb.height, bb.height = Lb
+    }
+
+    function WL(bb) {
+      bb.y = -bb.y
+    }
+
+    function DL(bb) {
+      let Lb = bb.x;
+      bb.x = bb.y, bb.y = Lb
+    }
+
+    function UL(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        Qb = {},
+        Yb = bb.nodes().filter((Lb => !bb.children(Lb).length)),
+        Vb = Yb.map((Lb => bb.node(Lb).rank)),
+        Hb = bL(Ub(Math.max, Vb) + 1).map((() => []));
+      return Yb.sort(((Lb, Qb) => bb.node(Lb).rank - bb.node(Qb).rank)).forEach((function Yb(Vb) {
+        if (Qb[Vb]) return;
+        Qb[Vb] = !0;
+        let Sb = bb.node(Vb);
+        Hb[Sb.rank].push(Vb);
+        let rb = bb.successors(Vb);
+        rb && [...rb].sort(((Qb, Yb) => function(Qb, Yb) {
+          let Vb = bb.node(Qb),
+            Hb = bb.node(Yb);
+          return VL(Lb, Vb, Hb)
+        }(Qb, Yb))).forEach(Yb)
+      })), Hb
+    }
+
+    function ZL(bb, Lb) {
+      let Qb = 0;
+      for (let Yb = 1; Yb < Lb.length; ++Yb) Qb += nL(bb, Lb[Yb - 1], Lb[Yb]);
+      return Qb
+    }
+
+    function nL(bb, Lb, Qb) {
+      let Yb = function(bb, Lb) {
+          return bb.reduce(((bb, Qb, Yb) => (bb[Qb] = Lb[Yb], bb)), {})
+        }(Qb, Qb.map(((bb, Lb) => Lb))),
+        Vb = Lb.flatMap((Lb => {
+          let Qb = bb.outEdges(Lb);
+          return Qb ? Qb.map((Lb => ({
+            pos: Yb[Lb.w],
+            weight: bb.edge(Lb).weight
+          }))).sort(((bb, Lb) => bb.pos - Lb.pos)) : []
+        })),
+        Hb = 1;
+      for (; Hb < Qb.length;) Hb <<= 1;
+      let Sb = 2 * Hb - 1;
+      Hb -= 1;
+      let rb = new Array(Sb).fill(0),
+        fb = 0;
+      return Vb.forEach((bb => {
+        let Lb = bb.pos + Hb;
+        rb[Lb] += bb.weight;
+        let Qb = 0;
+        for (; Lb > 0;) Lb % 2 && (Qb += rb[Lb + 1]), Lb = Lb - 1 >> 1, rb[Lb] += bb.weight;
+        fb += bb.weight * Qb
+      })), fb
+    }
+
+    function vL(bb, Lb) {
+      let Qb = {};
+      return bb.forEach(((bb, Lb) => {
+          let Yb = {
+            indegree: 0,
+            in: [],
+            out: [],
+            vs: [bb.v],
+            i: Lb
+          };
+          void 0 !== bb.barycenter && (Yb.barycenter = bb.barycenter, Yb.weight = bb.weight), Qb[bb.v] = Yb
+        })), Lb.edges().forEach((bb => {
+          let Lb = Qb[bb.v],
+            Yb = Qb[bb.w];
+          void 0 !== Lb && void 0 !== Yb && (Yb.indegree++, Lb.out.push(Yb))
+        })),
+        function(bb) {
+          let Lb = [];
+
+          function Qb(bb) {
+            return Lb => {
+              Lb.merged || (void 0 === Lb.barycenter || void 0 === bb.barycenter || Lb.barycenter >= bb.barycenter) && function(bb, Lb) {
+                let Qb = 0,
+                  Yb = 0;
+                bb.weight && (Qb += bb.barycenter * bb.weight, Yb += bb.weight), Lb.weight && (Qb += Lb.barycenter * Lb.weight, Yb += Lb.weight), bb.vs = Lb.vs.concat(bb.vs), bb.barycenter = Qb / Yb, bb.weight = Yb, bb.i = Math.min(Lb.i, bb.i), Lb.merged = !0
+              }(bb, Lb)
+            }
+          }
+
+          function Yb(Lb) {
+            return Qb => {
+              Qb.in.push(Lb), 0 === --Qb.indegree && bb.push(Qb)
+            }
+          }
+          for (; bb.length;) {
+            let Vb = bb.pop();
+            Lb.push(Vb), Vb.in.reverse().forEach(Qb(Vb)), Vb.out.forEach(Yb(Vb))
+          }
+          return Lb.filter((bb => !bb.merged)).map((bb => LL(bb, ["vs", "i", "barycenter", "weight"])))
+        }(Object.values(Qb).filter((bb => !bb.indegree)))
+    }
+
+    function RL(bb, Lb, Qb, Yb, Vb) {
+      let Hb = {},
+        Sb = null,
+        rb = null,
+        fb = Vb;
+      "boolean" == typeof Lb ? (fb = Lb, Hb = {}) : Lb && (Hb = Lb, Sb = null != Qb ? Qb : null, rb = null != Yb ? Yb : null);
+      let mb = function(bb, Lb) {
+          let Qb = {
+            lhs: [],
+            rhs: []
+          };
+          return bb.forEach((bb => {
+            Lb(bb) ? Qb.lhs.push(bb) : Qb.rhs.push(bb)
+          })), Qb
+        }(bb, (bb => Object.hasOwn(bb, "barycenter"))),
+        Ab = mb.lhs,
+        Fb = mb.rhs.sort(((bb, Lb) => Lb.i - bb.i)),
+        wb = [],
+        Xb = 0,
+        Gb = 0,
+        Tb = 0;
+      Ab.sort(function(bb, Lb, Qb) {
+        return (Yb, Vb) => {
+          if (Yb.barycenter < Vb.barycenter) return -1;
+          if (Yb.barycenter > Vb.barycenter) return 1;
+          if (bb && ("string" == typeof Yb.vs[0] || "string" == typeof Vb.vs[0])) {
+            let Qb = bb.node(Yb.vs[0]),
+              Hb = bb.node(Vb.vs[0]),
+              Sb = VL(Lb, Qb, Hb);
+            if (0 !== Sb) return Sb
+          }
+          return Qb ? Vb.i - Yb.i : Yb.i - Vb.i
+        }
+      }(rb, Sb, !!fb));
+      for (let [ib, ab] of Object.entries(Hb)) {
+        let bb = Ab.findIndex((bb => bb.vs[0] === ib));
+        Ab.splice(bb + 1, 0, ab)
+      }
+      Tb = dL(wb, Fb, Tb), Ab.forEach((bb => {
+        Tb += bb.vs.length, wb.push(bb.vs), Xb += bb.barycenter * bb.weight, Gb += bb.weight, Tb = dL(wb, Fb, Tb)
+      }));
+      let kb = {
+        vs: wb.flat(1)
+      };
+      return Gb && (kb.barycenter = Xb / Gb, kb.weight = Gb), kb
+    }
+
+    function dL(bb, Lb, Qb) {
+      let Yb;
+      for (; Lb.length && (Yb = Lb[Lb.length - 1]).i <= Qb;) Lb.pop(), bb.push(Yb.vs), Qb++;
+      return Qb
+    }
+
+    function bQ(bb, Lb, Qb, Yb, Vb) {
+      var Hb, Sb, rb, fb, mb, Ab, Fb, wb, Xb, Gb, Tb;
+      let kb = null,
+        ib = Vb;
+      "boolean" == typeof Yb ? (ib = Yb, kb = null) : void 0 !== Yb && (kb = Yb);
+      let ab = bb.children(Lb),
+        lb = bb.node(Lb),
+        Nb = lb ? lb.borderLeft : void 0,
+        sb = lb ? lb.borderRight : void 0,
+        xb = {};
+      Nb && (ab = ab.filter((bb => bb !== Nb && bb !== sb)));
+      let zb = function(bb) {
+        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((Lb => {
+          let Qb = bb.inEdges(Lb);
+          if (!Qb || !Qb.length) return {
+            v: Lb
+          };
+          {
+            let Yb = Qb.reduce(((Lb, Qb) => {
+              let Yb = bb.edge(Qb),
+                Vb = bb.node(Qb.v);
+              return {
+                sum: Lb.sum + Yb.weight * Vb.order,
+                weight: Lb.weight + Yb.weight
+              }
+            }), {
+              sum: 0,
+              weight: 0
+            });
+            return {
+              v: Lb,
+              barycenter: Yb.sum / Yb.weight,
+              weight: Yb.weight
+            }
+          }
+        }))
+      }(bb, ab);
+      zb.forEach((Lb => {
+        if (bb.children(Lb.v).length) {
+          let {
+            result: Yb
+          } = bQ(bb, Lb.v, Qb, kb, ib);
+          xb[Lb.v] = Yb, Object.hasOwn(Yb, "barycenter") && function(bb, Lb) {
+            void 0 !== bb.barycenter ? (bb.barycenter = (bb.barycenter * bb.weight + Lb.barycenter * Lb.weight) / (bb.weight + Lb.weight), bb.weight += Lb.weight) : (bb.barycenter = Lb.barycenter, bb.weight = Lb.weight)
+          }(Lb, Yb)
+        }
+      }));
+      let Pb = vL(zb, Qb);
+      ! function(bb, Lb) {
+        bb.forEach((bb => {
+          bb.vs = bb.vs.flatMap((bb => Lb[bb] ? Lb[bb].vs : bb))
+        }))
+      }(Pb, xb);
+      let gb = {},
+        Jb = !1;
+      for (let Kb = 0; Kb < Pb.length; Kb++)
+        for (let Lb = Kb + 1; Lb < Pb.length; Lb++)
+          if (Pb[Kb] && Pb[Lb] && null != (Hb = Pb[Kb]) && Hb.barycenter && null != (Sb = Pb[Lb]) && Sb.barycenter && (null == (rb = Pb[Kb]) ? void 0 : rb.barycenter) === Pb[Lb].barycenter) {
+            let Qb = null != (mb = null == (fb = Pb[Kb]) ? void 0 : fb.vs[0]) ? mb : "",
+              Yb = null != (Fb = null == (Ab = Pb[Lb]) ? void 0 : Ab.vs[0]) ? Fb : "",
+              Vb = bb.node(Qb),
+              Hb = bb.node(Yb);
+            if ("edge" === Vb.dummy && "edge" === Hb.dummy && (null == (wb = Vb.edgeObj) ? void 0 : wb.v) === (null == (Xb = Hb.edgeObj) ? void 0 : Xb.v) && (null == (Gb = Vb.edgeObj) ? void 0 : Gb.w) === (null == (Tb = Hb.edgeObj) ? void 0 : Tb.w)) {
+              if (Vb.edgeLabel.reversed) {
+                gb[Yb] = Pb[Kb], Pb.splice(Kb, 1), Kb--;
+                break
+              }
+              gb[Qb] = Pb[Lb], Pb.splice(Lb, 1), Lb--
+            } else Jb = !0
+          } let eb = RL(Pb, gb, kb, bb, ib);
+      if (Nb && sb) {
+        eb.vs = [Nb, eb.vs, sb].flat(1);
+        let Lb = bb.predecessors(Nb);
+        if (Lb && Lb.length) {
+          let Qb = bb.node(Lb[0]),
+            Yb = bb.predecessors(sb),
+            Vb = bb.node(Yb[0]);
+          Object.hasOwn(eb, "barycenter") || (eb.barycenter = 0, eb.weight = 0), eb.barycenter = (eb.barycenter * eb.weight + Qb.order + Vb.order) / (eb.weight + 2), eb.weight += 2
+        }
+      }
+      return Object.defineProperty(eb, "result", {
+        value: eb,
+        enumerable: !1,
+        configurable: !0,
+        writable: !0
+      }), Object.defineProperty(eb, "usedBias", {
+        value: Jb,
+        enumerable: !1,
+        configurable: !0,
+        writable: !0
+      }), eb
+    }
+
+    function LQ(bb, Lb, Qb, Yb) {
+      Yb || (Yb = bb.nodes());
+      let Vb = function(bb) {
+          let Lb;
+          for (; bb.hasNode(Lb = db("_root")););
+          return Lb
+        }(bb),
+        Hb = new Cb({
+          compound: !0
+        }).setGraph({
+          root: Vb
+        }).setDefaultNodeLabel((Lb => bb.node(Lb)));
+      return Yb.forEach((Yb => {
+        let Sb = bb.node(Yb),
+          rb = bb.parent(Yb);
+        if (Sb.rank === Lb || Sb.minRank <= Lb && Lb <= Sb.maxRank) {
+          Hb.setNode(Yb), Hb.setParent(Yb, rb || Vb);
+          let fb = bb[Qb](Yb);
+          fb && fb.forEach((Lb => {
+            let Qb = Lb.v === Yb ? Lb.w : Lb.v,
+              Vb = Hb.edge(Qb, Yb),
+              Sb = void 0 !== Vb ? Vb.weight : 0;
+            Hb.setEdge(Qb, Yb, {
+              weight: bb.edge(Lb).weight + Sb
+            })
+          })), Object.hasOwn(Sb, "minRank") && Hb.setNode(Yb, {
+            borderLeft: Sb.borderLeft[Lb],
+            borderRight: Sb.borderRight[Lb]
+          })
+        }
+      })), Hb
+    }
+
+    function QQ(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      if ("function" == typeof Lb.customOrder) return void Lb.customOrder(bb, QQ);
+      let Yb = Zb(bb),
+        Vb = YQ(bb, bL(1, Yb + 1), "inEdges"),
+        Hb = YQ(bb, bL(Yb - 1, -1, -1), "outEdges"),
+        Sb = UL(bb, Qb);
+      if (HQ(bb, Sb), Lb.disableOptimalOrderHeuristic) return;
+      let rb, fb = Number.POSITIVE_INFINITY,
+        mb = Lb.constraints || [];
+      for (let Ab = 0, Fb = 0; Fb < 4; ++Ab, ++Fb) {
+        VQ(Ab % 2 ? Vb : Hb, Ab % 4 >= 2, mb, Qb), Sb = yb(bb);
+        let Lb = ZL(bb, Sb);
+        Lb < fb ? (Fb = 0, rb = Object.assign({}, Sb), fb = Lb) : Lb === fb && (rb = structuredClone(Sb))
+      }
+      HQ(bb, rb)
+    }
+
+    function YQ(bb, Lb, Qb) {
+      let Yb = new Map,
+        Vb = (bb, Lb) => {
+          Yb.has(bb) || Yb.set(bb, []), Yb.get(bb).push(Lb)
+        };
+      for (let Hb of bb.nodes()) {
+        let Lb = bb.node(Hb);
+        if ("number" == typeof Lb.rank && Vb(Lb.rank, Hb), "number" == typeof Lb.minRank && "number" == typeof Lb.maxRank)
+          for (let bb = Lb.minRank; bb <= Lb.maxRank; bb++) bb !== Lb.rank && Vb(bb, Hb)
+      }
+      return Lb.map((function(Lb) {
+        return LQ(bb, Lb, Qb, Yb.get(Lb) || [])
+      }))
+    }
+
+    function VQ(bb, Lb, Qb, Yb) {
+      let Vb = !0,
+        Hb = new Cb;
+      bb.forEach((function(bb) {
+        Qb.forEach((bb => Hb.setEdge(bb.left, bb.right)));
+        let Sb = bb.graph().root,
+          {
+            result: rb,
+            usedBias: fb
+          } = bQ(bb, Sb, Hb, Yb, Vb);
+        Lb && fb && (Vb = !Vb), rb.vs.forEach(((Lb, Qb) => bb.node(Lb).order = Qb)),
+          function(bb, Lb, Qb) {
+            let Yb, Vb = {};
+            Qb.forEach((Qb => {
+              let Hb, Sb, rb = bb.parent(Qb);
+              for (; rb;) {
+                if (Hb = bb.parent(rb), Hb ? (Sb = Vb[Hb], Vb[Hb] = rb) : (Sb = Yb, Yb = rb), Sb && Sb !== rb) return void Lb.setEdge(Sb, rb);
+                rb = Hb
+              }
+            }))
+          }(bb, Hb, rb.vs)
+      }))
+    }
+
+    function HQ(bb, Lb) {
+      Object.values(Lb).forEach((Lb => Lb.forEach(((Lb, Qb) => bb.node(Lb).order = Qb))))
+    }
+
+    function SQ(bb, Lb, Qb) {
+      if (Lb > Qb) {
+        let bb = Lb;
+        Lb = Qb, Qb = bb
+      }
+      let Yb = bb[Lb];
+      Yb || (bb[Lb] = Yb = {}), Yb[Qb] = !0
+    }
+
+    function rQ(bb, Lb, Qb) {
+      if (Lb > Qb) {
+        let bb = Lb;
+        Lb = Qb, Qb = bb
+      }
+      let Yb = bb[Lb];
+      return void 0 !== Yb && Object.hasOwn(Yb, Qb)
+    }
+
+    function fQ(bb, Lb, Qb, Yb) {
+      let Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        Hb = {},
+        Sb = function(bb, Lb, Qb, Yb) {
+          let Vb = new Cb,
+            Hb = bb.graph(),
+            Sb = function(bb, Lb, Qb) {
+              return (Yb, Vb, Hb) => {
+                let Sb, rb = Yb.node(Vb),
+                  fb = Yb.node(Hb),
+                  mb = 0;
+                if (mb += rb.width / 2, Object.hasOwn(rb, "labelpos")) switch (rb.labelpos.toLowerCase()) {
+                  case "l":
+                    Sb = -rb.width / 2;
+                    break;
+                  case "r":
+                    Sb = rb.width / 2
+                }
+                if (Sb && (mb += Qb ? Sb : -Sb), Sb = void 0, mb += (rb.dummy ? Lb : bb) / 2, mb += (fb.dummy ? Lb : bb) / 2, mb += fb.width / 2, Object.hasOwn(fb, "labelpos")) switch (fb.labelpos.toLowerCase()) {
+                  case "l":
+                    Sb = fb.width / 2;
+                    break;
+                  case "r":
+                    Sb = -fb.width / 2
+                }
+                return Sb && (mb += Qb ? Sb : -Sb), mb
+              }
+            }(Hb.nodesep, Hb.edgesep, Yb);
+          return Lb.forEach((Lb => {
+            let Yb;
+            Lb.forEach((Lb => {
+              let Hb = Qb[Lb];
+              if (void 0 !== Hb) {
+                if (Vb.setNode(Hb), void 0 !== Yb) {
+                  let rb = Qb[Yb];
+                  if (void 0 !== rb) {
+                    let Qb = Vb.edge(rb, Hb);
+                    Vb.setEdge(rb, Hb, Math.max(Sb(bb, Lb, Yb), Qb || 0))
+                  }
+                }
+                Yb = Lb
+              }
+            }))
+          })), Vb
+        }(bb, Lb, Qb, Vb),
+        rb = Vb ? "borderLeft" : "borderRight";
+
+      function fb(bb, Lb) {
+        let Qb = Sb.nodes().slice(),
+          Yb = {},
+          Vb = Qb.pop();
+        for (; Vb;) {
+          if (Yb[Vb]) bb(Vb);
+          else {
+            Yb[Vb] = !0, Qb.push(Vb);
+            for (let bb of Lb(Vb)) Qb.push(bb)
+          }
+          Vb = Qb.pop()
+        }
+      }
+      return fb((function(bb) {
+        let Lb = Sb.inEdges(bb);
+        Hb[bb] = Lb ? Lb.reduce(((bb, Lb) => {
+          var Qb;
+          let Yb = null != (Qb = Hb[Lb.v]) ? Qb : 0,
+            Vb = Sb.edge(Lb);
+          return Math.max(bb, Yb + (void 0 !== Vb ? Vb : 0))
+        }), 0) : 0
+      }), (function(bb) {
+        return Sb.predecessors(bb) || []
+      })), fb((function(Lb) {
+        let Qb = Sb.outEdges(Lb),
+          Yb = Number.POSITIVE_INFINITY;
+        Qb && (Yb = Qb.reduce(((bb, Lb) => {
+          let Qb = Hb[Lb.w],
+            Yb = Sb.edge(Lb);
+          return Math.min(bb, (void 0 !== Qb ? Qb : 0) - (void 0 !== Yb ? Yb : 0))
+        }), Number.POSITIVE_INFINITY));
+        let Vb = bb.node(Lb);
+        Yb !== Number.POSITIVE_INFINITY && Vb.borderType !== rb && (Hb[Lb] = Math.max(void 0 !== Hb[Lb] ? Hb[Lb] : 0, Yb))
+      }), (function(bb) {
+        return Sb.successors(bb) || []
+      })), Object.keys(Yb).forEach((bb => {
+        var Lb;
+        let Yb = Qb[bb];
+        void 0 !== Yb && (Hb[bb] = null != (Lb = Hb[Yb]) ? Lb : 0)
+      })), Hb
+    }
+
+    function mQ(bb, Lb) {
+      let Qb, Yb = yb(bb),
+        Vb = Object.assign(function(bb, Lb) {
+          let Qb = {};
+          return Lb.length && Lb.reduce((function(Lb, Yb) {
+            let Vb = 0,
+              Hb = 0,
+              Sb = Lb.length,
+              rb = Yb[Yb.length - 1];
+            return Yb.forEach(((Lb, fb) => {
+              let mb = function(bb, Lb) {
+                  if (bb.node(Lb).dummy) {
+                    let Qb = bb.predecessors(Lb);
+                    if (Qb) return Qb.find((Lb => bb.node(Lb).dummy))
+                  }
+                }(bb, Lb),
+                Ab = mb ? bb.node(mb).order : Sb;
+              (mb || Lb === rb) && (Yb.slice(Hb, fb + 1).forEach((Lb => {
+                let Yb = bb.predecessors(Lb);
+                Yb && Yb.forEach((Yb => {
+                  let Hb = bb.node(Yb),
+                    Sb = Hb.order;
+                  (Sb < Vb || Ab < Sb) && (!Hb.dummy || !bb.node(Lb).dummy) && SQ(Qb, Yb, Lb)
+                }))
+              })), Hb = fb + 1, Vb = Ab)
+            })), Yb
+          })), Qb
+        }(bb, Yb), function(bb, Lb) {
+          let Qb = {};
+
+          function Yb(Lb, Yb, Vb, Hb, Sb) {
+            bL(Yb, Vb).forEach((Yb => {
+              let Vb = Lb[Yb];
+              if (void 0 !== Vb && bb.node(Vb).dummy) {
+                let Lb = bb.predecessors(Vb);
+                Lb && Lb.forEach((Lb => {
+                  if (void 0 === Lb) return;
+                  let Yb = bb.node(Lb);
+                  Yb.dummy && (Yb.order < Hb || Yb.order > Sb) && SQ(Qb, Lb, Vb)
+                }))
+              }
+            }))
+          }
+          return Lb.length && Lb.reduce((function(Lb, Qb) {
+            let Vb = -1,
+              Hb = -1,
+              Sb = 0;
+            return Qb.forEach(((rb, fb) => {
+              if ("border" === bb.node(rb).dummy) {
+                let Lb = bb.predecessors(rb);
+                if (Lb && Lb.length) {
+                  let rb = Lb[0];
+                  if (void 0 === rb) return;
+                  Hb = bb.node(rb).order, Yb(Qb, Sb, fb, Vb, Hb), Sb = fb, Vb = Hb
+                }
+              }
+              Yb(Qb, Sb, Qb.length, Hb, Lb.length)
+            })), Qb
+          })), Qb
+        }(bb, Yb)),
+        Hb = {};
+      ["u", "d"].forEach((Sb => {
+        Qb = "u" === Sb ? Yb : Object.values(Yb).reverse(), ["l", "r"].forEach((Yb => {
+          "r" === Yb && (Qb = Qb.map((bb => Object.values(bb).reverse())));
+          let rb = function(bb, Lb, Qb, Yb, Vb) {
+              let Hb = {},
+                Sb = {},
+                rb = {};
+              return Lb.forEach((bb => {
+                bb.forEach(((bb, Lb) => {
+                  Hb[bb] = bb, Sb[bb] = bb, rb[bb] = Lb
+                }))
+              })), Lb.forEach((Lb => {
+                let fb = -1,
+                  mb = -1,
+                  Ab = !1,
+                  Fb = Lb,
+                  wb = Lb.findIndex((Lb => (null == Vb ? void 0 : Vb.includes(Lb)) || AQ(Lb, bb, Vb)));
+                wb > 0 && (Fb = [Lb[wb], ...Lb.slice(0, wb), ...Lb.slice(wb + 1)], Ab = !0), Fb.forEach((Lb => {
+                  var Fb;
+                  let wb = Yb(Lb);
+                  if (wb && wb.length) {
+                    null != Vb && Vb.includes(Lb) && (wb = wb.filter((Lb => AQ(Lb, bb, Vb))));
+                    let Yb = wb.sort(((bb, Lb) => {
+                        let Qb = rb[bb],
+                          Yb = rb[Lb];
+                        return (void 0 !== Qb ? Qb : 0) - (void 0 !== Yb ? Yb : 0)
+                      })),
+                      Xb = (Yb.length - 1) / 2;
+                    for (let bb = Math.floor(Xb), Vb = Math.ceil(Xb); bb <= Vb; ++bb) {
+                      let Vb = Yb[bb];
+                      if (void 0 === Vb) continue;
+                      let wb = rb[Vb];
+                      if (void 0 !== wb && Sb[Lb] === Lb && fb < wb && rb[Vb] !== mb && !rQ(Qb, Lb, Vb)) {
+                        let bb = Hb[Vb];
+                        void 0 !== bb && (Sb[Vb] = Lb, Sb[Lb] = Hb[Lb] = bb, fb = wb, Ab && (fb = -1, mb = null != (Fb = rb[Vb]) ? Fb : -1, Ab = !1))
+                      }
+                    }
+                  }
+                }))
+              })), {
+                root: Hb,
+                align: Sb
+              }
+            }(bb, Qb, Vb, (Lb => ("u" === Sb ? bb.predecessors(Lb) : bb.successors(Lb)) || []), Lb),
+            fb = fQ(bb, Qb, rb.root, rb.align, "r" === Yb);
+          "r" === Yb && (fb = QL(fb, (bb => -bb))), Hb[Sb + Yb] = fb
+        }))
+      }));
+      let Sb = function(bb, Lb) {
+        return Object.values(Lb).reduce(((Lb, Qb) => {
+          let Yb = Number.NEGATIVE_INFINITY,
+            Vb = Number.POSITIVE_INFINITY;
+          Object.entries(Qb).forEach((Lb => {
+            let [Qb, Hb] = Lb, Sb = function(bb, Lb) {
+              return bb.node(Lb).width
+            }(bb, Qb) / 2;
+            Yb = Math.max(Hb + Sb, Yb), Vb = Math.min(Hb - Sb, Vb)
+          }));
+          let Hb = Yb - Vb;
+          return Hb < Lb[0] && (Lb = [Hb, Qb]), Lb
+        }), [Number.POSITIVE_INFINITY, null])[1]
+      }(bb, Hb);
+      return function(bb, Lb) {
+          let Qb = Object.values(Lb),
+            Yb = Ub(Math.min, Qb),
+            Vb = Ub(Math.max, Qb);
+          ["u", "d"].forEach((Qb => {
+            ["l", "r"].forEach((Hb => {
+              let Sb = Qb + Hb,
+                rb = bb[Sb];
+              if (!rb || rb === Lb) return;
+              let fb = Object.values(rb),
+                mb = Yb - Ub(Math.min, fb);
+              "l" !== Hb && (mb = Vb - Ub(Math.max, fb)), mb && (bb[Sb] = QL(rb, (bb => bb + mb)))
+            }))
+          }))
+        }(Hb, Sb),
+        function(bb) {
+          let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
+            Qb = bb.ul;
+          return Qb ? QL(Qb, ((Qb, Yb) => {
+            var Vb, Hb;
+            if (Lb) {
+              let Qb = Lb.toLowerCase(),
+                Vb = bb[Qb];
+              if (Vb && void 0 !== Vb[Yb]) return Vb[Yb]
+            }
+            let Sb = Object.values(bb).map((bb => {
+              let Lb = bb[Yb];
+              return void 0 !== Lb ? Lb : 0
+            })).sort(((bb, Lb) => bb - Lb));
+            return ((null != (Vb = Sb[1]) ? Vb : 0) + (null != (Hb = Sb[2]) ? Hb : 0)) / 2
+          })) : {}
+        }(Hb, bb.graph().align)
+    }
+
+    function AQ(bb, Lb, Qb) {
+      var Yb;
+      if (!Qb) return !1;
+      let Vb = null == (Yb = Lb.node(bb)) ? void 0 : Yb.edgeObj;
+      if (!Vb || Lb.node(bb).edgeLabel.reversed) return !1;
+      let Hb = Qb.indexOf(null == Vb ? void 0 : Vb.v),
+        Sb = Qb.indexOf(null == Vb ? void 0 : Vb.w);
+      return -1 !== Hb && -1 !== Sb && Hb === (Sb + 1) % Qb.length || Hb === (Sb - 1) % Qb.length
+    }
+
+    function FQ(bb, Lb) {
+      (function(bb) {
+        let Lb = yb(bb),
+          Qb = bb.graph(),
+          Yb = Qb.ranksep,
+          Vb = Qb.rankalign,
+          Hb = 0;
+        Lb.forEach((Lb => {
+          let Qb = Lb.reduce(((Lb, Qb) => {
+            var Yb;
+            let Vb = null != (Yb = bb.node(Qb).height) ? Yb : 0;
+            return Lb > Vb ? Lb : Vb
+          }), 0);
+          Lb.forEach((Lb => {
+            let Yb = bb.node(Lb);
+            Yb.y = "top" === Vb ? Hb + Yb.height / 2 : "bottom" === Vb ? Hb + Qb - Yb.height / 2 : Hb + Qb / 2
+          })), Hb += Qb + Yb
+        }))
+      })(bb = ub(bb)), Object.entries(mQ(bb, Lb)).forEach((Lb => {
+        let [Qb, Yb] = Lb;
+        return bb.node(Qb).x = Yb
+      }))
+    }
+    var wQ = new WeakMap;
+
+    function XQ(bb) {
+      return TQ(bb, vb, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), bb
+    }
+
+    function GQ(bb, Lb, Qb) {
+      let Yb = Lb;
+      for (; void 0 !== Yb;) {
+        let Lb = bb.parent(Yb);
+        if (Lb === Qb) return Yb;
+        Yb = Lb
+      }
+    }
+
+    function TQ(bb, Lb, Qb) {
+      var Yb;
+      let Vb = bb.nodes().filter((Lb => bb.children(Lb).length)),
+        Hb = {};
+      Vb.forEach((Yb => {
+        let Vb = bb.node(Yb);
+        if (Vb && Vb.rankdir) {
+          let Sb = new Cb({
+            multigraph: !0,
+            compound: !0
+          });
+          Sb.setGraph({
+            rankdir: Vb.rankdir
+          });
+          let rb = bb.children(Yb);
+          rb.forEach((Lb => {
+            let Qb = {
+              ...bb.node(Lb)
+            };
+            Sb.setNode(Lb, Qb);
+            let Vb = bb.parent(Lb);
+            Vb && Vb !== Yb && rb.includes(Vb) && Sb.setParent(Lb, Vb)
+          }));
+          let fb = new Set;
+          bb.edges().forEach((Lb => {
+            let Qb = GQ(bb, Lb.v, Yb),
+              Vb = GQ(bb, Lb.w, Yb);
+            if (Qb && Vb && Qb !== Vb) {
+              let Yb = `${Qb}\0${Vb}`;
+              fb.has(Yb) || (fb.add(Yb), Sb.setEdge(Qb, Vb, {
+                ...bb.edge(Lb)
+              }))
+            }
+          })), TQ(Sb, Lb, Qb);
+          let mb = JQ(Sb);
+          kQ(mb, Lb, Qb, null), iQ(Sb, mb);
+          let Ab = 1 / 0,
+            Fb = 1 / 0,
+            wb = -1 / 0,
+            Xb = -1 / 0;
+          Sb.nodes().forEach((bb => {
+            if (bb === Yb) return;
+            let Lb = Sb.node(bb);
+            Lb && "number" == typeof Lb.x && "number" == typeof Lb.y && "number" == typeof Lb.width && "number" == typeof Lb.height && (Ab = Math.min(Ab, Lb.x - Lb.width / 2), wb = Math.max(wb, Lb.x + Lb.width / 2), Fb = Math.min(Fb, Lb.y - Lb.height / 2), Xb = Math.max(Xb, Lb.y + Lb.height / 2))
+          })), (!isFinite(Ab) || !isFinite(Fb) || !isFinite(wb) || !isFinite(Xb)) && (Ab = Fb = 0, wb = Xb = 0);
+          let Gb = wb - Ab,
+            Tb = Xb - Fb;
+          Hb[Yb] = {
+            minX: Ab,
+            uQ: Fb,
+            maxX: wb,
+            cQ: Xb,
+            width: Gb,
+            height: Tb,
+            offsetX: Ab,
+            offsetY: Fb
+          }, Vb._dagreClusterSubgraph = Sb
+        }
+      }));
+      let Sb = [],
+        rb = new Map;
+      Vb.forEach((Lb => {
+        let Qb = bb.node(Lb);
+        Qb && Qb.rankdir && Hb[Lb] && rb.set(Lb, (bb.children(Lb) || []).filter((bb => bb !== Lb)))
+      }));
+      let fb = new Set([...rb.values()].flat()),
+        mb = new Map;
+      rb.forEach(((Lb, Qb) => {
+        fb.has(Qb) || mb.set(Qb, (Lb => {
+          let Qb = [],
+            Yb = (bb.children(Lb) || []).filter((bb => bb !== Lb));
+          for (; Yb.length > 0;) {
+            let Lb = Yb.shift();
+            Qb.push(Lb), (bb.children(Lb) || []).filter((bb => bb !== Lb)).forEach((bb => Yb.push(bb)))
+          }
+          return Qb
+        })(Qb))
+      }));
+      let Ab = new Set([...mb.values()].flat()),
+        Fb = bb => {
+          for (let [Lb, Qb] of mb)
+            if (Qb.includes(bb)) return Lb;
+          return bb
+        },
+        wb = [];
+      bb.edges().forEach((Lb => {
+        (Ab.has(Lb.v) || Ab.has(Lb.w)) && wb.push({
+          edge: Lb,
+          label: bb.edge(Lb)
+        })
+      }));
+      let Xb = new Map;
+      Ab.forEach((Lb => {
+        let Qb = bb.parent(Lb);
+        Xb.set(Lb, "string" == typeof Qb ? Qb : void 0)
+      })), mb.forEach(((Lb, Qb) => {
+        let Yb = bb.node(Qb),
+          Vb = [];
+        Lb.forEach((Lb => {
+          let Qb = bb.node(Lb);
+          Qb && (Vb.push({
+            id: Lb,
+            node: Qb,
+            parent: Xb.get(Lb)
+          }), bb.removeNode(Lb))
+        }));
+        let rb = wb.filter((bb => {
+            let {
+              edge: Qb
+            } = bb;
+            return Lb.includes(Qb.v) || Lb.includes(Qb.w)
+          })),
+          fb = Hb[Qb];
+        Yb && (Sb.push({
+          clusterId: Qb,
+          subgraph: Yb._dagreClusterSubgraph,
+          bounds: fb,
+          children: Lb,
+          removedNodes: Vb,
+          removedEdges: rb
+        }), Yb.width = fb.width, Yb.height = fb.height)
+      }));
+      let Gb = new Set;
+      wb.forEach((Lb => {
+        let {
+          edge: Qb,
+          label: Yb
+        } = Lb, Vb = Fb(Qb.v), Hb = Fb(Qb.w);
+        if (Vb !== Hb && bb.hasNode(Vb) && bb.hasNode(Hb)) {
+          let Lb = `${Vb}\0${Hb}`;
+          Gb.has(Lb) || (Gb.add(Lb), bb.setEdge(Vb, Hb, {
+            ...Yb,
+            width: 0,
+            height: 0
+          }))
+        }
+      }));
+      let Tb = JQ(bb),
+        kb = kQ(Tb, Lb, Qb, null != (Yb = wQ.get(bb)) ? Yb : null);
+      wQ.set(bb, kb), iQ(bb, Tb), Gb.forEach((Lb => {
+        let Qb = Lb.indexOf("\0"),
+          Yb = Lb.slice(0, Qb),
+          Vb = Lb.slice(Qb + 1);
+        bb.hasEdge(Yb, Vb) && bb.removeEdge(Yb, Vb)
+      })), Sb.forEach((Lb => {
+        let {
+          clusterId: Qb,
+          subgraph: Yb,
+          bounds: Vb,
+          removedNodes: Hb,
+          removedEdges: Sb
+        } = Lb;
+        var rb, fb;
+        let mb = bb.node(Qb),
+          Ab = null != (rb = null == mb ? void 0 : mb.x) ? rb : 0,
+          Fb = null != (fb = null == mb ? void 0 : mb.y) ? fb : 0,
+          wb = (Vb.minX + Vb.maxX) / 2,
+          Xb = (Vb.uQ + Vb.cQ) / 2;
+        Hb.forEach((Lb => {
+          let {
+            id: Qb,
+            node: Yb,
+            parent: Vb
+          } = Lb;
+          bb.setNode(Qb, Yb), void 0 !== Vb && bb.setParent(Qb, Vb)
+        })), Sb.forEach((Lb => {
+          let {
+            edge: Qb,
+            label: Yb
+          } = Lb;
+          bb.setEdge(Qb, Yb)
+        })), Yb.nodes().forEach((Lb => {
+          if (Lb === Qb) return;
+          let Vb = Yb.node(Lb),
+            Hb = bb.node(Lb);
+          Hb && Vb && "number" == typeof Vb.x && "number" == typeof Vb.y && (Hb.x = Ab + (Vb.x - wb), Hb.y = Fb + (Vb.y - Xb))
+        })), delete mb._dagreClusterSubgraph
+      })), Vb.forEach((Lb => {
+        var Qb, Yb;
+        let Vb = bb.node(Lb),
+          Sb = Hb[Lb];
+        if (Vb && Vb.rankdir && Vb._dagreClusterSubgraph && Sb) {
+          let Hb = Vb._dagreClusterSubgraph,
+            rb = null != (Qb = Vb.x) ? Qb : 0,
+            fb = null != (Yb = Vb.y) ? Yb : 0,
+            mb = (Sb.minX + Sb.maxX) / 2,
+            Ab = (Sb.uQ + Sb.cQ) / 2;
+          Hb.nodes().forEach((Qb => {
+            if (Qb === Lb) return;
+            let Yb = Hb.node(Qb),
+              Vb = bb.node(Qb);
+            if (Vb && Yb && "number" == typeof Yb.x && "number" == typeof Yb.y) {
+              let bb = Yb.x - mb,
+                Lb = Yb.y - Ab;
+              Vb.x = rb + bb, Vb.y = fb + Lb
+            }
+          })), delete Vb._dagreClusterSubgraph
+        }
+      }))
+    }
+
+    function kQ(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      var Vb, Hb;
+      let Sb = !1 !== (null == Qb ? void 0 : Qb.useDynamic),
+        rb = Sb && null != (Vb = null == Yb ? void 0 : Yb.graph) ? Vb : null,
+        fb = Sb && null != (Hb = null == Yb ? void 0 : Yb.rawNodes) ? Hb : null;
+      Lb("    makeSpaceForEdgeLabels", (() => function(bb) {
+        let Lb = bb.graph();
+        Lb.ranksep /= 2, bb.edges().forEach((Qb => {
+          var Yb;
+          let Vb = bb.edge(Qb);
+          Vb.minlen *= 2, "c" !== (null != (Yb = Vb.labelpos) ? Yb : "r").toLowerCase() && ("TB" === Lb.rankdir || "BT" === Lb.rankdir ? Vb.width += Vb.labeloffset : Vb.height += Vb.labeloffset)
+        }))
+      }(bb))), Lb("    removeSelfEdges", (() => function(bb) {
+        bb.edges().forEach((Lb => {
+          if (Lb.v === Lb.w) {
+            let Qb = bb.node(Lb.v);
+            Qb.selfEdges || (Qb.selfEdges = []), Qb.selfEdges.push({
+              e: Lb,
+              label: bb.edge(Lb)
+            }), bb.removeEdge(Lb)
+          }
+        }))
+      }(bb))), Lb("    acyclic", (() => XL(bb, rb))), Lb("    nestingGraph.run", (() => hL(bb))), Lb("    rank", (() => IL(ub(bb)))), Lb("    injectEdgeLabelProxies", (() => function(bb) {
+        bb.edges().forEach((Lb => {
+          let Qb = bb.edge(Lb);
+          if (Qb.width && Qb.height) {
+            let Qb = bb.node(Lb.v),
+              Yb = {
+                rank: (bb.node(Lb.w).rank - Qb.rank) / 2 + Qb.rank,
+                e: Lb
+              };
+            qb(bb, "edge-proxy", Yb, "_ep")
+          }
+        }))
+      }(bb))), Lb("    removeEmptyRanks", (() => function(bb) {
+        let Lb = bb.nodes().map((Lb => bb.node(Lb).rank)).filter((bb => void 0 !== bb)),
+          Qb = Ub(Math.min, Lb),
+          Yb = [];
+        bb.nodes().forEach((Lb => {
+          let Vb = bb.node(Lb).rank - Qb;
+          Yb[Vb] || (Yb[Vb] = []), Yb[Vb].push(Lb)
+        }));
+        let Vb = 0,
+          Hb = bb.graph().nodeRankFactor;
+        Array.from(Yb).forEach(((Lb, Qb) => {
+          void 0 === Lb && Qb % Hb !== 0 ? --Vb : void 0 !== Lb && Vb && Lb.forEach((Lb => bb.node(Lb).rank += Vb))
+        }))
+      }(bb))), Lb("    nestingGraph.cleanup", (() => function(bb) {
+        let Lb = bb.graph();
+        bb.removeNode(Lb.nestingRoot), delete Lb.nestingRoot, bb.edges().forEach((Lb => {
+          bb.edge(Lb).nestingEdge && bb.removeEdge(Lb)
+        }))
+      }(bb))), Lb("    normalizeRanks", (() => function(bb) {
+        let Lb = bb.nodes().map((Lb => {
+            let Qb = bb.node(Lb).rank;
+            return void 0 === Qb ? Number.MAX_VALUE : Qb
+          })),
+          Qb = Ub(Math.min, Lb);
+        bb.nodes().forEach((Lb => {
+          let Yb = bb.node(Lb);
+          Object.hasOwn(Yb, "rank") && (Yb.rank -= Qb)
+        }))
+      }(bb))), Lb("    assignRankMinMax", (() => function(bb) {
+        let Lb = 0;
+        bb.nodes().forEach((Qb => {
+          let Yb = bb.node(Qb);
+          Yb.borderTop && (Yb.minRank = bb.node(Yb.borderTop).rank, Yb.maxRank = bb.node(Yb.borderBottom).rank, Lb = Math.max(Lb, Yb.maxRank))
+        })), bb.graph().maxRank = Lb
+      }(bb))), Lb("    removeEdgeLabelProxies", (() => function(bb) {
+        bb.nodes().forEach((Lb => {
+          let Qb = bb.node(Lb);
+          if ("edge-proxy" === Qb.dummy) {
+            let Yb = Qb;
+            bb.edge(Yb.e).labelRank = Qb.rank, bb.removeNode(Lb)
+          }
+        }))
+      }(bb))), Lb("    normalize.run", (() => GL(bb))), Lb("    parentDummyChains", (() => BL(bb))), Lb("    addBorderSegments", (() => CL(bb))), Lb("    order", (() => QQ(bb, Qb, fb))), Lb("    insertSelfEdges", (() => function(bb) {
+        yb(bb).forEach((Lb => {
+          let Qb = 0;
+          Lb.forEach(((Lb, Yb) => {
+            let Vb = bb.node(Lb);
+            "number" != typeof Vb.rank && (Vb.rank = 0), Vb.order = Yb + Qb, (Vb.selfEdges || []).forEach((Lb => {
+              qb(bb, "selfedge", {
+                width: Lb.label.width,
+                height: Lb.label.height,
+                rank: Vb.rank,
+                order: Yb + ++Qb,
+                e: Lb.e,
+                edgeLabel: Lb.label
+              }, "_se"), (!Array.isArray(Lb.label.points) || 7 !== Lb.label.points.length) && (Lb.label.points = [{
+                x: 0,
+                y: -10
+              }, {
+                x: 0,
+                y: -10
+              }, {
+                x: 0,
+                y: 0
+              }, {
+                x: 0,
+                y: 10
+              }, {
+                x: 0,
+                y: 10
+              }, {
+                x: 0,
+                y: 0
+              }, {
+                x: 0,
+                y: 0
+              }])
+            })), delete Vb.selfEdges
+          }))
+        }))
+      }(bb))), Lb("    adjustCoordinateSystem", (() => function(bb) {
+        var Lb;
+        let Qb = null == (Lb = bb.graph().rankdir) ? void 0 : Lb.toLowerCase();
+        ("lr" === Qb || "rl" === Qb) && cL(bb)
+      }(bb))), Lb("    position", (() => FQ(bb, Qb.corePath))), Lb("    positionSelfEdges", (() => function(bb) {
+        bb.nodes().forEach((Lb => {
+          let Qb = bb.node(Lb),
+            Yb = bb => "number" == typeof bb && isFinite(bb);
+          if ("selfedge" === Qb.dummy) {
+            let Vb = Qb,
+              Hb = bb.node(Vb.e.v),
+              Sb = Yb(null == Hb ? void 0 : Hb.x) ? Hb.x : 0,
+              rb = Yb(null == Hb ? void 0 : Hb.y) ? Hb.y : 0,
+              fb = Yb(null == Hb ? void 0 : Hb.width) ? Hb.width : 0,
+              mb = Yb(null == Hb ? void 0 : Hb.height) ? Hb.height : 0,
+              Ab = Yb(Qb.x) ? Qb.x : Sb,
+              Fb = Yb(Qb.y) ? Qb.y : rb,
+              wb = fb / 2,
+              Xb = mb / 2;
+            Vb.edgeLabel.points = [{
+              x: Ab + wb,
+              y: Fb - Xb
+            }, {
+              x: Ab + wb,
+              y: Fb - Xb
+            }, {
+              x: Ab,
+              y: Fb
+            }, {
+              x: Ab - wb,
+              y: Fb + Xb
+            }, {
+              x: Ab - wb,
+              y: Fb + Xb
+            }, {
+              x: Ab,
+              y: Fb
+            }, {
+              x: Ab,
+              y: Fb
+            }], Vb.edgeLabel.x = Ab, Vb.edgeLabel.y = Fb, bb.setEdge(Vb.e, Vb.edgeLabel), bb.removeNode(Lb)
+          } else Qb && Array.isArray(Qb.selfEdges) && Qb.selfEdges.forEach((bb => {
+            if (!Array.isArray(bb.label.points) || 7 !== bb.label.points.length) {
+              let Lb = Yb(Qb.x) ? Qb.x : 0,
+                Vb = Yb(Qb.y) ? Qb.y : 0,
+                Hb = (Yb(Qb.width) ? Qb.width : 0) / 2,
+                Sb = (Yb(Qb.height) ? Qb.height : 0) / 2;
+              bb.label.points = [{
+                x: Lb + Hb,
+                y: Vb - Sb
+              }, {
+                x: Lb + Hb,
+                y: Vb - Sb
+              }, {
+                x: Lb,
+                y: Vb
+              }, {
+                x: Lb - Hb,
+                y: Vb + Sb
+              }, {
+                x: Lb - Hb,
+                y: Vb + Sb
+              }, {
+                x: Lb,
+                y: Vb
+              }, {
+                x: Lb,
+                y: Vb
+              }]
+            }
+          }))
+        }))
+      }(bb)));
+      let mb = JSON.parse(JSON.stringify(bb._nodes));
+      return Lb("    removeBorderNodes", (() => function(bb) {
+        bb.nodes().forEach((Lb => {
+          if (bb.children(Lb).length) {
+            let Qb = bb.node(Lb),
+              Yb = bb.node(Qb.borderTop),
+              Vb = bb.node(Qb.borderBottom),
+              Hb = bb.node(Qb.borderLeft[Qb.borderLeft.length - 1]),
+              Sb = bb.node(Qb.borderRight[Qb.borderRight.length - 1]);
+            Qb.width = Math.abs(Sb.x - Hb.x), Qb.height = Math.abs(Vb.y - Yb.y), Qb.x = Hb.x + Qb.width / 2, Qb.y = Yb.y + Qb.height / 2
+          }
+        })), bb.nodes().forEach((Lb => {
+          "border" === bb.node(Lb).dummy && bb.removeNode(Lb)
+        }))
+      }(bb))), Lb("    normalize.undo", (() => function(bb) {
+        bb.graph().dummyChains.forEach((Lb => {
+          let Qb, Yb = bb.node(Lb),
+            Vb = Yb.edgeLabel;
+          for (bb.setEdge(Yb.edgeObj, Vb); Yb.dummy;) Qb = bb.successors(Lb)[0], bb.removeNode(Lb), Vb.points.push({
+            x: Yb.x,
+            y: Yb.y
+          }), "edge-label" === Yb.dummy && (Vb.x = Yb.x, Vb.y = Yb.y, Vb.width = Yb.width, Vb.height = Yb.height), Lb = Qb, Yb = bb.node(Lb)
+        }))
+      }(bb))), Lb("    fixupEdgeLabelCoords", (() => function(bb) {
+        bb.edges().forEach((Lb => {
+          let Qb = bb.edge(Lb);
+          if (Object.hasOwn(Qb, "x")) switch (("l" === Qb.labelpos || "r" === Qb.labelpos) && (Qb.width -= Qb.labeloffset), Qb.labelpos) {
+            case "l":
+              Qb.x -= Qb.width / 2 + Qb.labeloffset;
+              break;
+            case "r":
+              Qb.x += Qb.width / 2 + Qb.labeloffset
+          }
+        }))
+      }(bb))), Lb("    undoCoordinateSystem", (() => uL(bb))), Lb("    translateGraph", (() => function(bb) {
+        let Lb = Number.POSITIVE_INFINITY,
+          Qb = 0,
+          Yb = Number.POSITIVE_INFINITY,
+          Vb = 0,
+          Hb = bb.graph(),
+          Sb = Hb.marginx || 0,
+          rb = Hb.marginy || 0;
+
+        function fb(bb) {
+          let Hb = bb.x,
+            Sb = bb.y,
+            rb = bb.width,
+            fb = bb.height;
+          Lb = Math.min(Lb, Hb - rb / 2), Qb = Math.max(Qb, Hb + rb / 2), Yb = Math.min(Yb, Sb - fb / 2), Vb = Math.max(Vb, Sb + fb / 2)
+        }
+        bb.nodes().forEach((Lb => fb(bb.node(Lb)))), bb.edges().forEach((Lb => {
+          let Qb = bb.edge(Lb);
+          Object.hasOwn(Qb, "x") && fb(Qb)
+        })), Lb -= Sb, Yb -= rb, bb.nodes().forEach((Qb => {
+          let Vb = bb.node(Qb);
+          Vb.x -= Lb, Vb.y -= Yb
+        })), bb.edges().forEach((Qb => {
+          let Vb = bb.edge(Qb);
+          Vb.points.forEach((bb => {
+            bb.x -= Lb, bb.y -= Yb
+          })), Object.hasOwn(Vb, "x") && (Vb.x -= Lb), Object.hasOwn(Vb, "y") && (Vb.y -= Yb)
+        })), Hb.width = Qb - Lb + Sb, Hb.height = Vb - Yb + rb
+      }(bb))), Lb("    assignNodeIntersects", (() => function(bb) {
+        bb.edges().forEach((Lb => {
+          if (Lb.v === Lb.w) return;
+          let Qb, Yb, Vb = bb.edge(Lb),
+            Hb = bb.node(Lb.v),
+            Sb = bb.node(Lb.w);
+          Vb.points ? (Qb = Vb.points[0], Yb = Vb.points[Vb.points.length - 1]) : (Vb.points = [], Qb = Sb, Yb = Hb), Vb.points.unshift(cb(Hb, Qb)), Vb.points.push(cb(Sb, Yb))
+        }))
+      }(bb))), Lb("    reversePoints", (() => function(bb) {
+        bb.edges().forEach((Lb => {
+          let Qb = bb.edge(Lb);
+          Qb.reversed && Qb.points.reverse()
+        }))
+      }(bb))), Lb("    acyclic.undo", (() => function(bb) {
+        bb.edges().forEach((Lb => {
+          let Qb = bb.edge(Lb);
+          if (Qb.reversed) {
+            bb.removeEdge(Lb);
+            let Yb = Qb.forwardName;
+            delete Qb.reversed, delete Qb.forwardName, bb.setEdge(Lb.w, Lb.v, Qb, Yb)
+          }
+        }))
+      }(bb))), {
+        graph: bb,
+        rawNodes: mb
+      }
+    }
+
+    function iQ(bb, Lb) {
+      bb.nodes().forEach((Qb => {
+        let Yb = bb.node(Qb),
+          Vb = Lb.node(Qb);
+        Yb && (Yb.x = Vb.x, Yb.y = Vb.y, Yb.order = Vb.order, Yb.rank = Vb.rank, Lb.children(Qb).length && (Yb.width = Vb.width, Yb.height = Vb.height))
+      })), bb.edges().forEach((Qb => {
+        let Yb = bb.edge(Qb),
+          Vb = Lb.edge(Qb);
+        Yb.points = Vb.points, Object.hasOwn(Vb, "x") && (Yb.x = Vb.x, Yb.y = Vb.y)
+      })), bb.graph().width = Lb.graph().width, bb.graph().height = Lb.graph().height
+    }
+    var aQ = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
+      lQ = {
+        ranksep: 50,
+        edgesep: 20,
+        nodesep: 50,
+        rankdir: "TB",
+        rankalign: "center"
+      },
+      NQ = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
+      sQ = ["width", "height", "rank"],
+      xQ = {
+        width: 0,
+        height: 0
+      },
+      zQ = ["minlen", "weight", "width", "height", "labeloffset"],
+      PQ = {
+        minlen: 1,
+        weight: 1,
+        width: 0,
+        height: 0,
+        labeloffset: 10,
+        labelpos: "r"
+      },
+      gQ = ["labelpos"];
+
+    function JQ(bb) {
+      let Lb = new Cb({
+          multigraph: !0,
+          compound: !0
+        }),
+        Qb = KQ(bb.graph());
+      return Lb.setGraph(Object.assign({}, lQ, eQ(Qb, aQ), LL(Qb, NQ))), bb.nodes().forEach((Qb => {
+        let Yb = eQ(KQ(bb.node(Qb)), sQ);
+        Object.keys(xQ).forEach((bb => {
+          void 0 === Yb[bb] && (Yb[bb] = xQ[bb])
+        })), Lb.setNode(Qb, Yb);
+        let Vb = bb.parent(Qb);
+        void 0 !== Vb && Lb.setParent(Qb, Vb)
+      })), bb.edges().forEach((Qb => {
+        let Yb = KQ(bb.edge(Qb));
+        Lb.setEdge(Qb, Object.assign({}, PQ, eQ(Yb, zQ), LL(Yb, gQ)))
+      })), Lb
+    }
+
+    function eQ(bb, Lb) {
+      return QL(LL(bb, Lb), Number)
+    }
+
+    function KQ(bb) {
+      let Lb = {};
+      return bb && Object.entries(bb).forEach((bb => {
+        let [Qb, Yb] = bb;
+        "string" == typeof Qb && (Qb = Qb.toLowerCase()), Lb[Qb] = Yb
+      })), Lb
+    }
+
+    function pQ(bb) {
+      let Lb = yb(bb),
+        Qb = new Cb({
+          compound: !0,
+          multigraph: !0
+        }).setGraph({});
+      return bb.nodes().forEach((Lb => {
+        Qb.setNode(Lb, {
+          label: Lb
+        }), Qb.setParent(Lb, "layer" + bb.node(Lb).rank)
+      })), bb.edges().forEach((bb => Qb.setEdge(bb.v, bb.w, {}, bb.name))), Lb.forEach(((bb, Lb) => {
+        let Yb = "layer" + Lb;
+        Qb.setNode(Yb, {
+          rank: "same"
+        }), bb.reduce(((bb, Lb) => (Qb.setEdge(bb, Lb, {
+          style: "invis"
+        }), Lb)))
+      })), Qb
+    }
+    var MQ = {
+        time: nb,
+        notime: vb
+      },
+      oQ = {
+        graphlib: Hb,
+        version: HL,
+        layout: XQ,
+        debug: pQ,
+        util: {
+          time: nb,
+          notime: vb
+        }
+      }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

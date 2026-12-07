@@ -1,5516 +1,1147 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  39697: (FF, cF, IF) => {
-    function KF(FF, cF, IF, KF) {
-      return !(IF && !FF.aimable) && (!cF || FF.gun && "head" !== KF)
-    }
-
-    function sF(FF) {
-      return Math.max(.1 * FF, 1)
-    }
-
-    function AF(FF, cF) {
-      return !FF && cF
-    }
-    IF.d(cF, {
-      e: () => AF,
-      f: () => sF,
-      g: () => KF
-    })
-  },
-  39704: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => iF,
-      e: () => uF
+  7026: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Gb,
+      g: () => Nb,
+      j: () => Tb,
+      k: () => lb
     });
-    let KF = null;
-    const sF = {
-        crosshairAccuracy: [],
-        turnDamageIndicators: [],
-        turnSoundCues: []
-      },
-      AF = {
-        crosshairAccuracy: FF => {
-          const cF = sF.crosshairAccuracy.at(-1);
-          cF ? cF.hook(FF) : KF = FF
-        },
-        turnDamageIndicators: FF => {
-          var cF;
-          null === (cF = sF.turnDamageIndicators.at(-1)) || void 0 === cF || cF.hook(FF)
-        },
-        turnSoundCues: FF => {
-          var cF;
-          null === (cF = sF.turnSoundCues.at(-1)) || void 0 === cF || cF.hook(FF)
-        }
-      };
+    var Yb = Qb(73),
+      Vb = Qb(7034),
+      Hb = Qb(5878),
+      Sb = Qb(1710),
+      rb = Qb(4449),
+      fb = Qb(1385),
+      mb = Qb.n(fb),
+      Ab = Qb(1694),
+      Fb = Qb(2169),
+      wb = Qb(7060),
+      Xb = Qb(1569);
 
-    function uF(FF, cF) {
-      const IF = {
-          hook: cF
-        },
-        uF = sF[FF];
-      if (uF.push(IF), "crosshairAccuracy" === FF && null !== KF) {
-        const FF = KF;
-        KF = null, AF.crosshairAccuracy(FF)
-      }
-      return () => {
-        const FF = uF.indexOf(IF); - 1 !== FF && uF.splice(FF, 1)
-      }
-    }
-
-    function iF() {
-      return AF
-    }
-  },
-  36380: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => AF,
-      e: () => sF
-    });
-    var KF = IF(26);
-
-    function sF(FF, cF) {
-      return FF && !cF
-    }
-
-    function AF() {
-      return sF(KF.c.get("isTouchScreen"), KF.c.get("clientEscMenuOptions").touchActionButtons)
-    }
-  },
-  40804: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => GF,
-      h: () => uF
-    });
-    var KF = IF(11308),
-      sF = IF(11284),
-      AF = IF(450);
-    const uF = {
-      "Maple Door": {
-        positions: [{
-          block: "Maple Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot1|open": {
-        positions: [{
-          block: "Maple Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot2|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot2|open": {
-        positions: [{
-          block: "Maple Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot3|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot3|open": {
-        positions: [{
-          block: "Maple Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot4|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot4|open": {
-        positions: [{
-          block: "Maple Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door": {
-        positions: [{
-          block: "Pine Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot1|open": {
-        positions: [{
-          block: "Pine Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot2|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot2|open": {
-        positions: [{
-          block: "Pine Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot3|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot3|open": {
-        positions: [{
-          block: "Pine Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot4|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot4|open": {
-        positions: [{
-          block: "Pine Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door": {
-        positions: [{
-          block: "Plum Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot1|open": {
-        positions: [{
-          block: "Plum Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot2|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot2|open": {
-        positions: [{
-          block: "Plum Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot3|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot3|open": {
-        positions: [{
-          block: "Plum Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot4|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot4|open": {
-        positions: [{
-          block: "Plum Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door": {
-        positions: [{
-          block: "Cedar Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot1|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot2|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot2|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot3|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot3|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot4|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot4|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door": {
-        positions: [{
-          block: "Aspen Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot1|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot2|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot2|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot3|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot3|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot4|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot4|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door": {
-        positions: [{
-          block: "Jungle Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot1|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot2|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot2|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot3|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot3|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot4|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot4|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door": {
-        positions: [{
-          block: "Palm Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot1|open": {
-        positions: [{
-          block: "Palm Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot2|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot2|open": {
-        positions: [{
-          block: "Palm Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot3|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot3|open": {
-        positions: [{
-          block: "Palm Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot4|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot4|open": {
-        positions: [{
-          block: "Palm Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door": {
-        positions: [{
-          block: "Pear Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot1|open": {
-        positions: [{
-          block: "Pear Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot2|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot2|open": {
-        positions: [{
-          block: "Pear Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot3|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot3|open": {
-        positions: [{
-          block: "Pear Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot4|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot4|open": {
-        positions: [{
-          block: "Pear Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door": {
-        positions: [{
-          block: "Cherry Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot1|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot2|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot2|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot3|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot3|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot4|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot4|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door": {
-        positions: [{
-          block: "Spectral Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot1|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot2|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot2|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot3|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot3|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot4|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot4|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door": {
-        positions: [{
-          block: "Mango Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot1|open": {
-        positions: [{
-          block: "Mango Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot2|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot2|open": {
-        positions: [{
-          block: "Mango Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot3|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot3|open": {
-        positions: [{
-          block: "Mango Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot4|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot4|open": {
-        positions: [{
-          block: "Mango Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "White Bed": {
-        positions: [{
-          block: "White Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "White Bed|meta|rot2": {
-        positions: [{
-          block: "White Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "White Bed|meta|rot3": {
-        positions: [{
-          block: "White Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "White Bed|meta|rot4": {
-        positions: [{
-          block: "White Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Bed": {
-        positions: [{
-          block: "Orange Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Orange Bed|meta|rot2": {
-        positions: [{
-          block: "Orange Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Bed|meta|rot3": {
-        positions: [{
-          block: "Orange Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Orange Bed|meta|rot4": {
-        positions: [{
-          block: "Orange Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Bed": {
-        positions: [{
-          block: "Magenta Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Magenta Bed|meta|rot2": {
-        positions: [{
-          block: "Magenta Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Bed|meta|rot3": {
-        positions: [{
-          block: "Magenta Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Magenta Bed|meta|rot4": {
-        positions: [{
-          block: "Magenta Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Bed": {
-        positions: [{
-          block: "Light Blue Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Blue Bed|meta|rot2": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Bed|meta|rot3": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Blue Bed|meta|rot4": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Bed": {
-        positions: [{
-          block: "Yellow Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Yellow Bed|meta|rot2": {
-        positions: [{
-          block: "Yellow Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Bed|meta|rot3": {
-        positions: [{
-          block: "Yellow Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Yellow Bed|meta|rot4": {
-        positions: [{
-          block: "Yellow Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Bed": {
-        positions: [{
-          block: "Lime Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Lime Bed|meta|rot2": {
-        positions: [{
-          block: "Lime Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Bed|meta|rot3": {
-        positions: [{
-          block: "Lime Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Lime Bed|meta|rot4": {
-        positions: [{
-          block: "Lime Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Bed": {
-        positions: [{
-          block: "Pink Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Pink Bed|meta|rot2": {
-        positions: [{
-          block: "Pink Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Bed|meta|rot3": {
-        positions: [{
-          block: "Pink Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Pink Bed|meta|rot4": {
-        positions: [{
-          block: "Pink Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Bed": {
-        positions: [{
-          block: "Gray Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Gray Bed|meta|rot2": {
-        positions: [{
-          block: "Gray Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Bed|meta|rot3": {
-        positions: [{
-          block: "Gray Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Gray Bed|meta|rot4": {
-        positions: [{
-          block: "Gray Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Bed": {
-        positions: [{
-          block: "Light Gray Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Gray Bed|meta|rot2": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Bed|meta|rot3": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Gray Bed|meta|rot4": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Bed": {
-        positions: [{
-          block: "Cyan Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Cyan Bed|meta|rot2": {
-        positions: [{
-          block: "Cyan Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Bed|meta|rot3": {
-        positions: [{
-          block: "Cyan Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Cyan Bed|meta|rot4": {
-        positions: [{
-          block: "Cyan Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Bed": {
-        positions: [{
-          block: "Purple Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Purple Bed|meta|rot2": {
-        positions: [{
-          block: "Purple Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Bed|meta|rot3": {
-        positions: [{
-          block: "Purple Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Purple Bed|meta|rot4": {
-        positions: [{
-          block: "Purple Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Bed": {
-        positions: [{
-          block: "Blue Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Blue Bed|meta|rot2": {
-        positions: [{
-          block: "Blue Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Bed|meta|rot3": {
-        positions: [{
-          block: "Blue Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Blue Bed|meta|rot4": {
-        positions: [{
-          block: "Blue Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Bed": {
-        positions: [{
-          block: "Brown Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Brown Bed|meta|rot2": {
-        positions: [{
-          block: "Brown Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Bed|meta|rot3": {
-        positions: [{
-          block: "Brown Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Brown Bed|meta|rot4": {
-        positions: [{
-          block: "Brown Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Bed": {
-        positions: [{
-          block: "Green Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Green Bed|meta|rot2": {
-        positions: [{
-          block: "Green Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Bed|meta|rot3": {
-        positions: [{
-          block: "Green Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Green Bed|meta|rot4": {
-        positions: [{
-          block: "Green Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Bed": {
-        positions: [{
-          block: "Red Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Red Bed|meta|rot2": {
-        positions: [{
-          block: "Red Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Bed|meta|rot3": {
-        positions: [{
-          block: "Red Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Red Bed|meta|rot4": {
-        positions: [{
-          block: "Red Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Bed": {
-        positions: [{
-          block: "Black Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Black Bed|meta|rot2": {
-        positions: [{
-          block: "Black Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Bed|meta|rot3": {
-        positions: [{
-          block: "Black Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Black Bed|meta|rot4": {
-        positions: [{
-          block: "Black Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Tall Grass": {
-        positions: [{
-          block: "Tall Grass",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "Tall Grass|Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Tall Grass": {
-        positions: [{
-          block: "Jungle Tall Grass",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "Jungle Tall Grass|Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "White Strongbed": {
-        positions: [{
-          block: "White Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "White Strongbed|meta|rot2": {
-        positions: [{
-          block: "White Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "White Strongbed|meta|rot3": {
-        positions: [{
-          block: "White Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "White Strongbed|meta|rot4": {
-        positions: [{
-          block: "White Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Strongbed": {
-        positions: [{
-          block: "Orange Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Orange Strongbed|meta|rot2": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Strongbed|meta|rot3": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Orange Strongbed|meta|rot4": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Strongbed": {
-        positions: [{
-          block: "Magenta Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Magenta Strongbed|meta|rot2": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Strongbed|meta|rot3": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Magenta Strongbed|meta|rot4": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Strongbed": {
-        positions: [{
-          block: "Light Blue Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Blue Strongbed|meta|rot2": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Strongbed|meta|rot3": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Blue Strongbed|meta|rot4": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Strongbed": {
-        positions: [{
-          block: "Yellow Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Yellow Strongbed|meta|rot2": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Strongbed|meta|rot3": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Yellow Strongbed|meta|rot4": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Strongbed": {
-        positions: [{
-          block: "Lime Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Lime Strongbed|meta|rot2": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Strongbed|meta|rot3": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Lime Strongbed|meta|rot4": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Strongbed": {
-        positions: [{
-          block: "Pink Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Pink Strongbed|meta|rot2": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Strongbed|meta|rot3": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Pink Strongbed|meta|rot4": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Strongbed": {
-        positions: [{
-          block: "Gray Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Gray Strongbed|meta|rot2": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Strongbed|meta|rot3": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Gray Strongbed|meta|rot4": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Strongbed": {
-        positions: [{
-          block: "Light Gray Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Gray Strongbed|meta|rot2": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Strongbed|meta|rot3": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Gray Strongbed|meta|rot4": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Strongbed": {
-        positions: [{
-          block: "Cyan Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Cyan Strongbed|meta|rot2": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Strongbed|meta|rot3": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Cyan Strongbed|meta|rot4": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Strongbed": {
-        positions: [{
-          block: "Purple Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Purple Strongbed|meta|rot2": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Strongbed|meta|rot3": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Purple Strongbed|meta|rot4": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Strongbed": {
-        positions: [{
-          block: "Blue Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Blue Strongbed|meta|rot2": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Strongbed|meta|rot3": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Blue Strongbed|meta|rot4": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Strongbed": {
-        positions: [{
-          block: "Brown Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Brown Strongbed|meta|rot2": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Strongbed|meta|rot3": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Brown Strongbed|meta|rot4": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Strongbed": {
-        positions: [{
-          block: "Green Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Green Strongbed|meta|rot2": {
-        positions: [{
-          block: "Green Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Strongbed|meta|rot3": {
-        positions: [{
-          block: "Green Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Green Strongbed|meta|rot4": {
-        positions: [{
-          block: "Green Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Strongbed": {
-        positions: [{
-          block: "Red Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Red Strongbed|meta|rot2": {
-        positions: [{
-          block: "Red Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Strongbed|meta|rot3": {
-        positions: [{
-          block: "Red Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Red Strongbed|meta|rot4": {
-        positions: [{
-          block: "Red Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Strongbed": {
-        positions: [{
-          block: "Black Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Black Strongbed|meta|rot2": {
-        positions: [{
-          block: "Black Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Strongbed|meta|rot3": {
-        positions: [{
-          block: "Black Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Black Strongbed|meta|rot4": {
-        positions: [{
-          block: "Black Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Leaf Bed": {
-        positions: [{
-          block: "Leaf Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Leaf Bed|meta|rot2": {
-        positions: [{
-          block: "Leaf Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Leaf Bed|meta|rot3": {
-        positions: [{
-          block: "Leaf Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Leaf Bed|meta|rot4": {
-        positions: [{
-          block: "Leaf Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Vending Machine": {
-        positions: [{
-          block: "Vending Machine",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot2": {
-        positions: [{
-          block: "Vending Machine|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot2",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot3": {
-        positions: [{
-          block: "Vending Machine|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot4": {
-        positions: [{
-          block: "Vending Machine|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot4",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      ...iF("White"),
-      ...iF("Orange"),
-      ...iF("Magenta"),
-      ...iF("Light Blue"),
-      ...iF("Yellow"),
-      ...iF("Lime"),
-      ...iF("Pink"),
-      ...iF("Gray"),
-      ...iF("Light Gray"),
-      ...iF("Cyan"),
-      ...iF("Purple"),
-      ...iF("Blue"),
-      ...iF("Brown"),
-      ...iF("Green"),
-      ...iF("Red"),
-      ...iF("Black"),
-      ...iF("Draugr"),
-      ...iF("Skull"),
-      ...iF("Rainbow"),
-      ...bF("Sheep"),
-      ...bF("Cow"),
-      ...bF("Pig"),
-      ...bF("Horse"),
-      ...bF("Camel"),
-      ...bF("Wolf"),
-      ...bF("Deer"),
-      ...bF("Wildcat"),
-      ...oF("Radar"),
-      ...oF("Inactive Radar"),
-      ...oF("Active Radar"),
-      ...rF("Magenta"),
-      ...rF("Light Gray"),
-      ...rF("Red"),
-      ...rF("White"),
-      ...rF("Orange"),
-      ...rF("Light Blue"),
-      ...rF("Yellow"),
-      ...rF("Lime"),
-      ...rF("Pink"),
-      ...rF("Gray"),
-      ...rF("Cyan"),
-      ...rF("Purple"),
-      ...rF("Blue"),
-      ...rF("Brown"),
-      ...rF("Green"),
-      ...rF("Black"),
-      "Auto Miner": {
-        positions: [{
-          block: "Auto Miner",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body",
-          x: 0,
-          y: 1,
-          z: -1
-        }, {
-          block: "_Auto Miner Drill Front",
-          x: 0,
-          y: 1,
-          z: -2
-        }, {
-          block: "_Auto Miner Drill Back",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front",
-          x: 0,
-          y: 0,
-          z: -2
-        }]
-      },
-      "Auto Miner|meta|rot2": {
-        positions: [{
-          block: "Auto Miner|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot2",
-          x: -1,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot2",
-          x: -2,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot2",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot2",
-          x: -2,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Auto Miner|meta|rot3": {
-        positions: [{
-          block: "Auto Miner|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 1
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 2
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 2
-        }]
-      },
-      "Auto Miner|meta|rot4": {
-        positions: [{
-          block: "Auto Miner|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot4",
-          x: 1,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot4",
-          x: 2,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot4",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot4",
-          x: 2,
-          y: 0,
-          z: 0
-        }]
-      },
-      ... function() {
-        const FF = "Lunite Auto Miner";
-        return {
-          [FF]: {
-            positions: [{
-              block: FF,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body",
-              x: 0,
-              y: 1,
-              z: -1
-            }, {
-              block: "_Lunite Auto Miner Drill Front",
-              x: 0,
-              y: 1,
-              z: -2
-            }, {
-              block: "_Lunite Auto Miner Drill Back",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front",
-              x: 0,
-              y: 0,
-              z: -2
-            }]
-          },
-          [`${FF}|meta|rot2`]: {
-            positions: [{
-              block: `${FF}|meta|rot2`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot2",
-              x: -1,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot2",
-              x: -2,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot2",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot2",
-              x: -2,
-              y: 0,
-              z: 0
-            }]
-          },
-          [`${FF}|meta|rot3`]: {
-            positions: [{
-              block: `${FF}|meta|rot3`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 1
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 2
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot3",
-              x: 0,
-              y: 0,
-              z: 2
-            }]
-          },
-          [`${FF}|meta|rot4`]: {
-            positions: [{
-              block: `${FF}|meta|rot4`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot4",
-              x: 1,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot4",
-              x: 2,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot4",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot4",
-              x: 2,
-              y: 0,
-              z: 0
-            }]
-          }
-        }
-      }(),
-      ... function() {
-        const FF = {
-            1: FF => ({
-              x: 0,
-              z: FF
-            }),
-            2: FF => ({
-              x: FF,
-              z: 0
-            }),
-            3: FF => ({
-              x: 0,
-              z: -FF
-            }),
-            4: FF => ({
-              x: -FF,
-              z: 0
-            })
-          },
-          cF = {};
-        for (let IF = 1; IF <= 4; IF++) {
-          const sF = 1 === IF ? "" : `|meta|rot${IF}`;
-          cF[`${KF.d[0].block}${sF}`] = {
-            positions: KF.d.map((cF => {
-              let {
-                block: KF,
-                y: AF,
-                z: uF
-              } = cF;
-              return {
-                block: `${KF}${sF}`,
-                y: AF,
-                ...FF[IF](uF)
-              }
-            }))
-          }
-        }
-        return cF
-      }(),
-      ... function() {
-        const FF = {};
-        for (let cF = 1; cF <= KF.o; cF++) {
-          const IF = (0, KF.nc)(cF),
-            sF = KF.q[cF - 1],
-            AF = [{
-              block: IF,
-              x: 0,
-              y: 0,
-              z: 0
-            }];
-          for (const FF of KF.i)
-            for (let cF = 1; cF <= sF; cF++) {
-              if ("southwest" === FF && 1 === cF) continue;
-              const {
-                x: IF,
-                z: sF
-              } = KF.k[FF];
-              AF.push({
-                block: (0, KF.jc)(FF, cF),
-                x: IF,
-                y: cF - 1,
-                z: sF
-              })
-            }
-          FF[IF] = {
-            positions: AF
-          }
-        }
-        return FF
-      }(),
-      "Solar Panel": {
-        positions: [{
-          block: "Solar Panel",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE",
-          x: 1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NW",
-          x: 0,
-          y: 0,
-          z: -1
-        }, {
-          block: "_Solar Panel NE",
-          x: 1,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Solar Panel|meta|rot2": {
-        positions: [{
-          block: "Solar Panel|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot2",
-          x: 0,
-          y: 0,
-          z: -1
-        }, {
-          block: "_Solar Panel NW|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NE|meta|rot2",
-          x: -1,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Solar Panel|meta|rot3": {
-        positions: [{
-          block: "Solar Panel|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot3",
-          x: -1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NW|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }, {
-          block: "_Solar Panel NE|meta|rot3",
-          x: -1,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Solar Panel|meta|rot4": {
-        positions: [{
-          block: "Solar Panel|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 1
-        }, {
-          block: "_Solar Panel NW|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NE|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Homestead Core": {
-        positions: [{
-          block: "Homestead Core",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Homestead Core Mid",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Homestead Core Top",
-          x: 0,
-          y: 2,
-          z: 0
-        }]
-      }
-    };
-
-    function iF(FF) {
-      return {
-        [`${FF} Banner`]: {
-          positions: [{
-            block: `${FF} Banner`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot1|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot2|bot`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot2|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot2|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot3|bot`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot3|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot3|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot4|bot`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot4|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot4|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot1|side`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot1|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot1|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot2|side`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot2|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot2|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot3|side`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot3|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot3|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot4|side`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot4|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot4|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot1|top`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot1|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot2|top`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot2|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot2|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot3|top`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot3|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot3|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${FF} Banner|meta|rot4|top`]: {
-          positions: [{
-            block: `${FF} Banner|meta|rot4|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${FF} Banner Flag|meta|rot4|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        }
-      }
-    }
-
-    function bF(FF) {
-      const cF = (0, AF.oc)(FF);
-      return {
-        [cF]: {
-          positions: [{
-            block: cF,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${cF} Top Left`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${cF} Top Right`,
-            x: -1,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${cF} Bottom Right`,
-            x: -1,
-            y: 0,
-            z: 0
-          }]
-        },
-        [`${cF}|meta|rot2`]: {
-          positions: [{
-            block: `${cF}|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${cF} Top Left|meta|rot2`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${cF} Top Right|meta|rot2`,
-            x: 0,
-            y: 1,
-            z: 1
-          }, {
-            block: `_${cF} Bottom Right|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 1
-          }]
-        },
-        [`${cF}|meta|rot3`]: {
-          positions: [{
-            block: `${cF}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${cF} Top Left|meta|rot3`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${cF} Top Right|meta|rot3`,
-            x: 1,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${cF} Bottom Right|meta|rot3`,
-            x: 1,
-            y: 0,
-            z: 0
-          }]
-        },
-        [`${cF}|meta|rot4`]: {
-          positions: [{
-            block: `${cF}|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${cF} Top Left|meta|rot4`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${cF} Top Right|meta|rot4`,
-            x: 0,
-            y: 1,
-            z: -1
-          }, {
-            block: `_${cF} Bottom Right|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: -1
-          }]
-        }
-      }
-    }
-
-    function oF(FF) {
-      const cF = `_${FF} Back`,
-        IF = `_${FF} Dish`;
-      return {
-        [FF]: {
-          positions: [{
-            block: FF,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: cF,
-            x: 0,
-            y: 0,
-            z: -1
-          }, {
-            block: IF,
-            x: 0,
-            y: 1,
-            z: -1
-          }]
-        },
-        [`${FF}|meta|rot2`]: {
-          positions: [{
-            block: `${FF}|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${cF}|meta|rot2`,
-            x: -1,
-            y: 0,
-            z: 0
-          }, {
-            block: `${IF}|meta|rot2`,
-            x: -1,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${FF}|meta|rot3`]: {
-          positions: [{
-            block: `${FF}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${cF}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 1
-          }, {
-            block: `${IF}|meta|rot3`,
-            x: 0,
-            y: 1,
-            z: 1
-          }]
-        },
-        [`${FF}|meta|rot4`]: {
-          positions: [{
-            block: `${FF}|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${cF}|meta|rot4`,
-            x: 1,
-            y: 0,
-            z: 0
-          }, {
-            block: `${IF}|meta|rot4`,
-            x: 1,
-            y: 1,
-            z: 0
-          }]
-        }
-      }
-    }
-
-    function rF(FF) {
-      const cF = `Small ${FF} Pod`;
-      return {
-        [cF]: {
-          positions: [{
-            block: cF,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_Small ${FF} Pod Mid`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_Small ${FF} Pod Top`,
-            x: 0,
-            y: 2,
-            z: 0
-          }]
-        }
-      }
-    }
-    for (const kF in uF) {
-      for (const FF of uF[kF].positions)
-        if (FF.id = sF.g[FF.block].id, kF === FF.block && (0 !== FF.x || 0 !== FF.y || 0 !== FF.z)) throw new Error(`Multiblock "${kF}" has main block "${FF.block}" at non-origin position (${FF.x}, ${FF.y}, ${FF.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      uF[sF.g[kF].id] = uF[kF]
-    }
-    const GF = {};
-    for (const kF in uF)
-      for (const {
-          block: FF,
-          x: cF,
-          y: IF,
-          z: KF
-        }
-        of uF[kF].positions) {
-        const AF = {
-          mainMultiblock: kF,
-          compX: cF,
-          compY: IF,
-          compZ: KF
-        };
-        GF[FF] = AF, GF[sF.g[FF].id] = AF
-      }
-  },
-  41219: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => bF,
-      f: () => iF
-    });
-    var KF = IF(11284),
-      sF = IF(11345),
-      AF = IF(11350);
-    const uF = sF.s.map((FF => {
+    function Gb(bb) {
       let {
-        dx: cF,
-        dz: IF
-      } = FF;
-      return [cF, 0, IF]
-    }));
+        label: Lb,
+        onClick: Qb,
+        checked: Yb,
+        circleInfoText: Vb,
+        className: rb,
+        disabled: fb,
+        note: Ab
+      } = bb;
+      return (0, Xb.jsxs)("div", {
+        "aria-disabled": fb || void 0,
+        "data-pad-focusable": !0,
+        className: mb()("SettingBox CheckboxContainer", {
+          [rb]: rb,
+          SettingBoxDisabled: fb
+        }),
+        onClick: () => {
+          fb || Qb(!Yb)
+        },
+        children: [(0, Xb.jsxs)("div", {
+          className: "CheckboxInputAndText",
+          children: [(0, Xb.jsx)("label", {
+            className: "CheckboxClickableLabel",
+            children: (0, Xb.jsx)(Hb.c, {
+              className: "SettingsCheckbox",
+              checked: Yb,
+              disabled: fb,
+              onChange: () => {}
+            })
+          }), (0, Xb.jsxs)("div", {
+            className: "CheckboxText",
+            children: [Lb, Vb && (0, Xb.jsx)("span", {
+              onClick: bb => bb.stopPropagation(),
+              children: (0, Xb.jsx)(Sb.c, {
+                className: "SettingsTextInputCircleInfo",
+                hoverInfo: Vb
+              })
+            })]
+          })]
+        }), Ab && (0, Xb.jsx)("div", {
+          className: "SettingNote",
+          children: Ab
+        })]
+      })
+    }
 
-    function iF(FF) {
-      const cF = KF.g[FF];
-      return !!cF && FF !== KF.d && !cF.model && !cF.HQ && !1 !== cF.solid && !cF.aB
+    function Tb(bb) {
+      let {
+        name: Lb,
+        onChange: Qb,
+        min: Vb,
+        max: Hb,
+        step: rb,
+        initValue: fb,
+        circleInfoText: Ab,
+        format: Fb,
+        formatLabel: wb = Fb,
+        className: Gb,
+        padStep: Tb,
+        disabled: kb = !1,
+        selectableMax: ib,
+        cappedNote: lb,
+        cappedNoteOnPush: Nb = !1,
+        note: sb,
+        onChangeComplete: xb,
+        labelAction: zb
+      } = bb;
+      const [Pb, gb] = (0, Yb.useState)(fb), Jb = (0, Yb.useRef)(fb), [eb, Kb] = (0, Yb.useState)(!1);
+      (0, Yb.useEffect)((() => {
+        fb !== Jb.current && Kb(!1), Jb.current = fb, gb(fb)
+      }), [fb]), (0, Yb.useEffect)((() => {
+        Kb(!1)
+      }), [ib]);
+      const pb = void 0 !== ib && ib < Hb,
+        Mb = pb ? {
+          "--slider-selectable": (ib - Vb) / (Hb - Vb)
+        } : void 0,
+        ob = pb && lb && (!Nb || eb) ? lb : sb,
+        jb = (0, Xb.jsxs)("div", {
+          className: "SliderText",
+          children: [`${Lb}: ${wb?wb(Pb):Pb}`, Ab && (0, Xb.jsx)(Sb.c, {
+            className: "SettingsTextInputCircleInfo",
+            hoverInfo: Ab
+          })]
+        });
+      return (0, Xb.jsxs)("div", {
+        className: mb()("SettingBox SettingsSliderDiv", {
+          [Gb]: Gb,
+          SettingBoxDisabled: kb,
+          SliderCapped: pb
+        }),
+        style: Mb,
+        children: [void 0 === zb && jb, void 0 !== zb && (0, Xb.jsxs)("div", {
+          className: "SliderHeader",
+          children: [jb, zb]
+        }), (0, Xb.jsx)("div", {
+          className: "SliderDiv",
+          children: (0, Xb.jsx)(ab, {
+            value: Pb,
+            min: Vb,
+            max: Hb,
+            step: rb,
+            onChange: bb => {
+              if (pb && bb > ib && Kb(!0), pb && bb >= ib && Pb === ib) return;
+              const Lb = pb ? Math.min(bb, ib) : bb;
+              pb && Lb < ib && Kb(!1), Jb.current = Lb, gb(Lb), Qb(Lb)
+            },
+            onChangeComplete: xb && (() => {
+              xb(Jb.current)
+            }),
+            format: Fb,
+            padStep: Tb,
+            disabled: kb
+          })
+        }), ob && (0, Xb.jsx)("div", {
+          className: "SettingNote",
+          children: ob
+        })]
+      })
     }
-    class bF {
-      constructor(FF) {
-        this.model = FF, this.reshapeOffsets = [...uF, [0, -1, 0]]
-      }
-      handles(FF) {
-        const cF = KF.g[FF];
-        return (null === cF || void 0 === cF ? void 0 : cF.model) === this.model && void 0 !== cF.attachedTop
-      }
-      affects(FF) {
-        return this.handles(FF) || iF(FF) || (0, AF.B)(KF.g[FF])
-      }
-      shape(FF, cF, IF, uF, bF) {
-        let oF = this.handles(FF(cF, IF + 1, uF)) ? sF.h : 0;
-        return sF.s.forEach(((bF, rF) => {
-          let {
-            dx: GF,
-            dz: kF
-          } = bF;
-          const QF = FF(cF + GF, IF, uF + kF);
-          (this.handles(QF) || iF(QF) || function(FF, cF) {
-            const IF = KF.g[FF];
-            return (0, AF.B)(IF) && (0, AF.t)(IF.meta.rot) === (0 !== sF.s[cF].dx)
-          }(QF, rF)) && (oF |= 1 << rF)
-        })), (0, KF.k)((0, sF.l)(KF.g[bF].meta.rootName, oF))
-      }
+    const kb = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+
+    function ib(bb) {
+      var Lb;
+      return (null !== (Lb = String(bb).split(".")[1]) && void 0 !== Lb ? Lb : "").length
+    }
+
+    function ab(bb) {
+      let {
+        value: Lb,
+        min: Qb,
+        max: Hb,
+        step: Sb,
+        onChange: rb,
+        orientation: fb,
+        reverse: mb,
+        setIsChanging: Ab,
+        tooltip: Fb,
+        labels: Gb,
+        handleLabel: Tb,
+        format: ab,
+        onChangeStart: lb,
+        onChangeComplete: Nb,
+        padStep: sb,
+        disabled: xb = !1
+      } = bb;
+      const zb = (0, Yb.useRef)(null),
+        Pb = (0, Yb.useRef)(null);
+      (0, Yb.useLayoutEffect)((() => {
+        var bb, Lb, Qb;
+        const Yb = null !== (bb = null === (Lb = zb.current) || void 0 === Lb ? void 0 : Lb.querySelector(".rangeslider")) && void 0 !== bb ? bb : null;
+        null === Yb || void 0 === Yb || Yb.setAttribute("data-pad-slider", ""), null === Yb || void 0 === Yb || Yb.setAttribute("data-pad-focusable", ""), null === Yb || void 0 === Yb || null === (Qb = Yb.querySelector(".rangeslider__handle")) || void 0 === Qb || Qb.setAttribute("data-pad-slider-handle", ""), Pb.current = Yb
+      }), []), (0, Yb.useLayoutEffect)((() => {
+        var bb, Lb;
+        xb ? null === (bb = Pb.current) || void 0 === bb || bb.setAttribute("aria-disabled", "true") : null === (Lb = Pb.current) || void 0 === Lb || Lb.removeAttribute("aria-disabled")
+      }), [xb]);
+      const gb = Math.max(ib(Sb), ib(Qb)),
+        Jb = bb => {
+          if (bb >= Hb) return Hb;
+          if (bb <= Qb) return Qb;
+          const Lb = Number((Math.round((bb - Qb) / Sb) * Sb + Qb).toFixed(gb));
+          return Math.min(Hb, Math.max(Qb, Lb))
+        },
+        eb = (0, Yb.useRef)(Nb);
+      eb.current = Nb, (0, Yb.useEffect)((() => {
+        const bb = zb.current;
+        if (!bb) return;
+        const Lb = bb => {
+          var Lb;
+          kb.has(bb.key) && (null === (Lb = eb.current) || void 0 === Lb || Lb.call(eb))
+        };
+        return bb.addEventListener("keyup", Lb), () => {
+          bb.removeEventListener("keyup", Lb)
+        }
+      }), []);
+      const Kb = (0, Yb.useRef)(null),
+        pb = (0, Yb.useRef)((() => {}));
+      pb.current = () => {
+        null === Ab || void 0 === Ab || Ab(!1), null === Nb || void 0 === Nb || Nb()
+      }, (0, Yb.useLayoutEffect)((() => {
+        const bb = Kb.current,
+          Lb = zb.current;
+        let Qb = !1;
+        const Yb = () => {
+            bb.state.active && bb.handleEnd()
+          },
+          Vb = bb => {
+            Qb = Array.from(bb.touches).some((bb => bb.target instanceof Node && Lb.contains(bb.target))), "touchcancel" !== bb.type || Qb || Yb()
+          },
+          Hb = () => {
+            Qb || document.hasFocus() || Yb()
+          },
+          Sb = bb => {
+            Qb || bb.buttons !== 1 << [0, 2, 1][bb.button] || Yb()
+          };
+        return Lb.addEventListener("touchstart", Vb, !0), Lb.addEventListener("touchend", Vb, !0), Lb.addEventListener("touchcancel", Vb, !0), window.addEventListener("blur", Hb), document.addEventListener("mousedown", Sb, !0), () => {
+          Lb.removeEventListener("touchstart", Vb, !0), Lb.removeEventListener("touchend", Vb, !0), Lb.removeEventListener("touchcancel", Vb, !0), window.removeEventListener("blur", Hb), document.removeEventListener("mousedown", Sb, !0), document.removeEventListener("mousemove", bb.handleDrag), document.removeEventListener("mouseup", bb.handleEnd), bb.state.active && pb.current()
+        }
+      }), []);
+      const Mb = (0, Yb.useRef)(!1);
+      return (0, wb.g)(Pb, {
+        adjust: bb => {
+          if (xb) return;
+          const Yb = null !== sb && void 0 !== sb ? sb : Math.max(Sb, Math.round((Hb - Qb) / 20 / Sb) * Sb),
+            Vb = Jb(Lb + bb * Yb * (mb ? -1 : 1));
+          Vb !== Lb && (null === lb || void 0 === lb || lb(), rb(Vb), null === Nb || void 0 === Nb || Nb())
+        },
+        setFraction: bb => {
+          if (xb) return;
+          const Yb = Jb(Qb + (mb ? 1 - bb : bb) * (Hb - Qb));
+          Yb !== Lb && (Mb.current || (Mb.current = !0, null === lb || void 0 === lb || lb()), rb(Yb))
+        },
+        endDrag: () => {
+          Mb.current && (Mb.current = !1, null === Nb || void 0 === Nb || Nb())
+        }
+      }), (0, Xb.jsx)("div", {
+        ref: zb,
+        style: {
+          display: "contents"
+        },
+        children: (0, Xb.jsx)(Vb.b, {
+          ref: Kb,
+          value: Lb,
+          min: Qb,
+          max: Hb,
+          step: Sb,
+          onChange: (bb, Lb) => {
+            if ("keydown" !== Lb.type) {
+              if ("mousemove" === Lb.type && 0 === Lb.buttons) return void Kb.current.handleEnd();
+              if (Kb.current.state.limit <= 0) return
+            }
+            rb(Jb(bb))
+          },
+          orientation: fb,
+          reverse: mb,
+          tooltip: Fb,
+          labels: Gb,
+          handleLabel: Tb,
+          format: ab,
+          onChangeStart: () => {
+            null === lb || void 0 === lb || lb(), null === Ab || void 0 === Ab || Ab(!0)
+          },
+          onChangeComplete: () => {
+            pb.current()
+          }
+        })
+      })
+    }
+    async function lb() {
+      const bb = Ab.NotificationProvider.showPromptPopup({
+        title: "settingsMenu:reloadPagePopupTitle",
+        subtitle: "settingsMenu:reloadPagePopupSubtitle",
+        confirmText: "settingsMenu:reloadPagePopupConfirm",
+        confirmTooltip: "",
+        cancelText: "general:cancel",
+        cancelTooltip: ""
+      });
+      !0 === await bb.getResult() && (0, Fb.reloadBloxd)()
+    }
+
+    function Nb(bb) {
+      let {
+        label: Lb,
+        options: Qb,
+        value: Yb,
+        onChange: Vb,
+        circleInfoText: Hb
+      } = bb;
+      return (0, Xb.jsxs)("div", {
+        className: "SettingBox SegmentedSettingRow",
+        children: [(0, Xb.jsxs)("div", {
+          className: "SliderText",
+          children: [Lb, Hb && (0, Xb.jsx)(Sb.c, {
+            className: "SettingsTextInputCircleInfo",
+            hoverInfo: Hb
+          })]
+        }), (0, Xb.jsx)(rb.d, {
+          ariaLabel: Lb,
+          options: Qb,
+          value: Yb,
+          onChange: Vb
+        })]
+      })
     }
   },
-  40980: (FF, cF, IF) => {
-    function KF(FF, cF) {
-      var IF;
-      cF || (cF = {});
-      const KF = null !== (IF = cF.customAttributes) && void 0 !== IF ? IF : {};
-      var sF, AF, uF;
-      "Gun" === (null === FF || void 0 === FF ? void 0 : FF.type) && (KF.shotsLeft = null !== (sF = null !== (AF = KF.shotsLeft) && void 0 !== AF ? AF : null === (uF = KF.gunStats) || void 0 === uF ? void 0 : uF.clipSize) && void 0 !== sF ? sF : FF.clipSize);
-      if (KF.enchantmentTier && (KF.enchantmentTier = KF.enchantmentTier.toString()), KF.enchantments)
-        for (const GF in KF.enchantments) {
-          const FF = KF.enchantments[GF];
-          if ("number" !== typeof FF) {
-            const cF = parseInt(FF);
-            isNaN(cF) || cF < 0 ? KF.enchantments[GF] = void 0 : KF.enchantments[GF] = cF > 1e9 ? 1e9 : cF
-          }
-        }
-      if (KF.enchantmentData)
-        for (const GF in KF.enchantmentData) {
-          const FF = KF.enchantmentData[GF];
-          if (!FF) continue;
-          if ("object" !== typeof FF) {
-            KF.enchantmentData[GF] = void 0;
-            continue
-          }
-          const cF = FF.icon,
-            IF = FF.description;
-          var iF, bF, oF, rF;
-          if ("string" !== typeof cF) KF.enchantmentData[GF].icon = null !== (iF = null === cF || void 0 === cF || null === (bF = cF.toString) || void 0 === bF ? void 0 : bF.call(cF)) && void 0 !== iF ? iF : void 0;
-          if ("string" !== typeof IF) KF.enchantmentData[GF].description = null !== (oF = null === IF || void 0 === IF || null === (rF = IF.toString) || void 0 === rF ? void 0 : rF.call(IF)) && void 0 !== oF ? oF : void 0
-        }
-      return cF.customAttributes = KF, cF
-    }
-    IF.d(cF, {
-      b: () => KF
-    })
-  },
-  41211: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => fF,
-      f: () => JF,
-      g: () => bF,
-      i: () => GF,
-      l: () => MF
+  8691: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      default: () => Rb
     });
-    var KF = IF(11284),
-      sF = IF(11322),
-      AF = IF(41219);
-    const uF = (0, KF.k)("Noticeboard"),
-      iF = (0, KF.k)("Standing Noticeboard|meta|rot4|lrud");
+    var Yb = Qb(73),
+      Vb = Qb(1905),
+      Hb = Qb(8572),
+      Sb = Qb(424),
+      rb = Qb(445),
+      fb = Qb(1919),
+      mb = Qb(1821),
+      Ab = Qb(1889),
+      Fb = Qb(1811),
+      wb = Qb(1710),
+      Xb = Qb(1999),
+      Gb = Qb(4343),
+      Tb = Qb(4719),
+      kb = Qb(6135),
+      ib = Qb(1400),
+      ab = Qb(1868),
+      lb = Qb(111),
+      Nb = Qb(1477);
+    const sb = Qb.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var xb = Qb(1385),
+      zb = Qb.n(xb),
+      Pb = Qb(1729),
+      gb = Qb(1694),
+      Jb = Qb(8567),
+      eb = Qb(1569);
+    const Kb = (0, Yb.lazy)((() => Promise.all([Qb.e(134), Qb.e(100), Qb.e(163), Qb.e(161), Qb.e(141)]).then((() => Qb(8610))).then((bb => ({
+      default: bb.ShaderPackPublishForm
+    })))));
 
-    function bF(FF) {
-      return uF <= FF && FF <= iF
-    }
-    const oF = new Uint8Array(iF - uF + 1);
-    for (let eF = uF; eF <= iF; eF++) oF[eF - uF] = (0, sF.q)(KF.g[eF].meta.metaStr);
-    const rF = 64,
-      GF = rF * rF,
-      [kF, QF, YF, zF] = [0, 1, 2, 3];
-
-    function BF(FF) {
-      var cF, IF;
-      return "string" === typeof(null === FF || void 0 === FF || null === (cF = FF.persisted) || void 0 === cF || null === (IF = cF.shared) || void 0 === IF ? void 0 : IF.text)
-    }
-
-    function JF(FF) {
-      return BF(FF) && "" !== FF.persisted.shared.text.trim()
-    }
-
-    function SF(FF, cF) {
-      let [IF, , KF] = cF;
-      const [AF, , uF] = sF.y[FF][QF];
-      return IF * AF + KF * uF
-    }
-
-    function VF(FF, cF, IF) {
-      return IF[1] - cF[1] || SF(FF, cF) - SF(FF, IF)
-    }
-
-    function tF(FF, cF, IF, AF, iF) {
-      var bF;
-      let rF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : FF(cF[0], cF[1], cF[2]);
-      if (!(oF[rF - uF] & 1 << IF)) return null;
-      const [GF, kF, QF] = sF.y[iF][IF], YF = [cF[0] + GF, cF[1] + kF, cF[2] + QF], zF = FF(YF[0], YF[1], YF[2]), BF = null === (bF = KF.g[zF]) || void 0 === bF ? void 0 : bF.meta;
-      return (null === BF || void 0 === BF ? void 0 : BF.rootId) === AF && BF.rot === iF && oF[zF - uF] & 1 << (1 ^ IF) ? YF : null
-    }
-
-    function RF(FF, cF, IF, AF) {
-      const uF = FF(cF, IF, AF);
-      if (!bF(uF)) return null;
+    function pb(bb) {
+      let {
+        details: Lb,
+        owner: Qb,
+        onChanged: Vb
+      } = bb;
       const {
-        rootId: iF,
-        rot: oF
-      } = KF.g[uF].meta, GF = (cF, IF) => {
-        let KF = cF,
-          sF = 1;
-        for (let AF = tF(FF, KF, IF, iF, oF); AF && sF < rF; AF = tF(FF, KF, IF, iF, oF)) KF = AF, sF++;
-        return {
-          end: KF,
-          cells: sF
-        }
-      }, BF = GF(GF([cF, IF, AF], kF).end, YF).end, JF = GF(BF, QF).cells, [SF, , VF] = sF.y[oF][QF];
-      let RF = 1;
-      FF: for (; RF < rF; RF++)
-        for (let cF = 0; cF < JF; cF++)
-          if (!tF(FF, [BF[0] + SF * cF, BF[1] - RF + 1, BF[2] + VF * cF], zF, iF, oF)) break FF;
-      return {
-        anchor: BF,
-        rootId: iF,
-        rot: oF,
-        width: JF,
-        height: RF
-      }
-    }
-
-    function pF(FF, cF) {
-      for (const IF of function(FF) {
-          let {
-            anchor: cF,
-            rot: IF,
-            width: KF,
-            height: AF
-          } = FF;
-          const [uF, , iF] = sF.y[IF][QF], bF = [];
-          for (let sF = 0; sF < AF; sF++)
-            for (let FF = 0; FF < KF; FF++) bF.push([cF[0] + uF * FF, cF[1] - sF, cF[2] + iF * FF]);
-          return bF
-        }(FF))
-        if (BF(cF(IF[0], IF[1], IF[2]))) return IF;
-      return null
-    }
-
-    function fF(FF, cF, IF, sF, AF) {
-      const uF = FF(IF, sF, AF);
-      if (!bF(uF)) return null;
-      const {
-        rootId: iF,
-        rot: oF
-      } = KF.g[uF].meta, rF = [
-        [IF, sF, AF]
-      ], kF = new Set([rF[0].join()]);
-      let QF = rF[0],
-        YF = null;
-      for (let KF = 0; KF < rF.length; KF++) {
-        const IF = rF[KF];
-        if (VF(oF, IF, QF) < 0 && (QF = IF), BF(cF(IF[0], IF[1], IF[2]))) {
-          const cF = RF(FF, IF[0], IF[1], IF[2]);
-          (!YF || VF(oF, cF.anchor, YF.anchor) < 0) && (YF = cF)
-        }
-        for (let cF = 0; cF < 4 && rF.length < GF; cF++) {
-          const KF = tF(FF, IF, cF, iF, oF);
-          KF && !kF.has(KF.join()) && (kF.add(KF.join()), rF.push(KF))
+        t: Sb
+      } = (0, Nb.F)(), rb = (0, Ab.useNavigatePreserveSearch)(), {
+        userContext: fb
+      } = (0, ib.e)(), [wb, Xb] = (0, Yb.useState)(!1), [Gb, Tb] = (0, Yb.useState)(null), [kb, lb] = (0, Yb.useState)(!1), {
+        packId: sb,
+        name: xb,
+        description: pb,
+        live: Mb
+      } = Lb;
+      async function ob(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vb;
+        Xb(!0), Tb(null);
+        try {
+          await bb(), Lb()
+        } catch (Qb) {
+          console.error("Failed to change a shader pack", Qb), Tb((0, Jb.A)(Qb, Sb, "shaderPackListing:ownerActionFailed"))
+        } finally {
+          Xb(!1)
         }
       }
-      return YF ??= RF(FF, QF[0], QF[1], QF[2]), {
-        cells: rF,
-        topLeft: QF,
-        rect: YF,
-        textCell: pF(YF, cF)
-      }
-    }
-
-    function MF(FF, cF, IF, uF, iF) {
-      if (null !== IF && bF(IF)) {
-        const {
-          rootName: FF,
-          rot: cF
-        } = KF.g[IF].meta;
-        if (sF.y[cF].some((FF => {
-            let [cF, IF, KF] = FF;
-            return cF === uF[0] && IF === uF[1] && KF === uF[2]
-          }))) return {
-          root: FF,
-          rot: cF
-        }
-      }
-      const [oF, rF] = sF.j[iF], GF = FF(cF[0] - oF, cF[1], cF[2] - rF);
-      return {
-        root: (0, AF.f)(GF) ? sF.C : sF.B,
-        rot: iF
-      }
-    }
-  },
-  40638: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => eF,
-      f: () => MF,
-      k: () => xF,
-      i: () => CF,
-      m: () => aF,
-      o: () => DF,
-      p: () => PF,
-      s: () => qF
-    });
-    var KF = IF(8275),
-      sF = IF(40643),
-      AF = IF(450);
-    const uF = {
-        Cu: .25,
-        fluidDrag: 2,
-        fluidDragHorizontal: 0,
-        fluidDragVertical: 2,
-        gravityMultiplier: 2,
-        width: .5,
-        height: 1.2,
-        canRun: !1,
-        jumpMultiplier: 0,
-        canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(AF.Lc.map((FF => [FF, !0]))),
-        pose: "sitting",
-        effect: {
-          name: "Boating",
-          icon: "Boating"
-        },
-        speedMultiplier: .25,
-        fluidSpeedMultiplier: 40,
-        airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(AF.Lc.map((FF => [FF, 40]))),
-        movementForceMultiplier: .03,
-        maxPushDistance: 7.3,
-        standingFriction: .4,
-        disableFootstepSounds: !0
-      },
-      iF = {
-        [KF.g.WOOD]: {},
-        [KF.g.OBSIDIAN]: {
-          effect: {
-            name: "Boating",
-            icon: "Obsidian Boating"
-          }
-        },
-        [KF.g.SPEED]: {
-          fluidSpeedMultiplier: 60,
-          airSpeedMultiplier: 56,
-          movementForceMultiplier: .07,
-          steering: {
-            turnRate: 1.6,
-            corneringSpeedDamping: .2,
-            gripStrength: 4.5,
-            gripInFluid: !0
-          },
-          horizontalBounciness: .2,
-          fluidDragVertical: 1,
-          fluidSkip: {
-            minSpeed: 11,
-            launchSpeedFraction: .4,
-            launchApproachRate: 25
-          }
-        }
-      },
-      bF = {
-        turnRate: 3,
-        corneringSpeedDamping: .25,
-        gripStrength: 10,
-        gripInFluid: !1
-      },
-      oF = {
-        Cu: 2.5,
-        fluidDrag: 1,
-        fluidDragHorizontal: 1,
-        fluidDragVertical: 0,
-        gravityMultiplier: 3,
-        width: .25,
-        height: 1.1,
-        canRun: !1,
-        jumpMultiplier: 2.25,
-        canAutoStep: !0,
-        riderOffset: [0, .25, -.5],
-        pose: "driving",
-        effect: {
-          name: "Driving",
-          icon: "Red Kart"
-        },
-        speedMultiplier: 12,
-        fluidSpeedMultiplier: .4 / 12,
-        movementForceMultiplier: .5,
-        maxPushDistance: 10,
-        standingFriction: 2,
-        disableFootstepSounds: !0,
-        horizontalBounciness: .6,
-        steering: bF
-      },
-      rF = {
-        ...bF,
-        gripStrength: 5,
-        turnRate: 2.2
-      },
-      GF = {
-        Cu: 3,
-        gravityMultiplier: 4,
-        jumpMultiplier: 3,
-        speedMultiplier: 10,
-        fluidSpeedMultiplier: .04,
-        riderOffset: [0, .25, -.2],
-        effect: {
-          name: "Driving",
-          icon: "Off Roader"
-        },
-        horizontalBounciness: .3,
-        verticalBounciness: .4,
-        steering: rF,
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .025,
-          maxIntensity: .5,
-          durationMs: 250
-        }
-      };
-
-    function kF(FF, cF) {
-      return {
-        ...GF,
-        speedMultiplier: cF,
-        fluidSpeedMultiplier: .02,
-        effect: {
-          name: "Driving",
-          icon: FF
-        },
-        horizontalBounciness: 0,
-        steering: {
-          ...rF,
-          turnRate: 1.65
-        }
-      }
-    }
-    const QF = {
-      [KF.k.KART]: {},
-      [KF.k.OFF_ROADER]: GF,
-      [KF.k.CAR]: {
-        Cu: 2.75,
-        gravityMultiplier: 3.5,
-        jumpMultiplier: 2.625,
-        speedMultiplier: 11,
-        fluidSpeedMultiplier: .0367,
-        riderOffset: [0, 0, -.25],
-        effect: {
-          name: "Driving",
-          icon: "Light Blue Car"
-        },
-        horizontalBounciness: .45,
-        steering: {
-          ...bF,
-          gripStrength: 7.5,
-          turnRate: 2.6
-        },
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .0125,
-          maxIntensity: .25,
-          durationMs: 250
-        },
-        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((FF => [FF, .6])))
-      },
-      [KF.k.GOLD_MINING_DRILL]: kF("Gold Mining Drill", 5),
-      [KF.k.IRON_MINING_DRILL]: kF("Iron Mining Drill", 4),
-      [KF.k.DIAMOND_MINING_DRILL]: kF("Diamond Mining Drill", 6),
-      [KF.k.MOONSTONE_MINING_DRILL]: kF("Moonstone Mining Drill", 7),
-      [KF.k.ARMORED_CAR]: {
-        Cu: 4.5,
-        gravityMultiplier: 4,
-        jumpMultiplier: 2.5,
-        speedMultiplier: 9,
-        fluidSpeedMultiplier: .4 / 9,
-        riderOffset: [0, .25, -.2],
-        effect: {
-          name: "Driving",
-          icon: "Armored Car"
-        },
-        standingFriction: 1.6,
-        horizontalBounciness: .15,
-        verticalBounciness: .15,
-        steering: {
-          ...bF,
-          gripStrength: 6,
-          turnRate: 1.6,
-          corneringSpeedDamping: .35
-        },
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .03,
-          maxIntensity: .5,
-          durationMs: 300
-        }
-      }
-    };
-
-    function YF(FF) {
-      return {
-        model: "cameraDirection",
-        maxSpeed: FF,
-        minSpeed: .5,
-        pitchAcceleration: .0125,
-        friction: 0,
-        impulseDecayTicks: 100,
-        biasMagnitude: 1.5,
-        excessVelocityBleedPerTick: .5
-      }
-    }
-    const zF = {
-        gravityMultiplier: 0,
-        width: .5,
-        height: 1.4,
-        canRun: !0,
-        canAutoStep: !0,
-        pose: "gliding",
-        effect: {
-          name: "Gliding",
-          icon: "Gliding"
-        },
-        airborneMode: {
-          activeMovementType: KF.m.GLIDING,
-          durationMs: null,
-          exitsVehicleOnEnd: !1
-        },
-        airborneMovement: YF(13)
-      },
-      BF = {
-        [KF.l.WOOD]: {},
-        [KF.l.IRON]: {
-          airborneMovement: YF(17)
-        },
-        [KF.l.GOLD]: {
-          airborneMovement: YF(21)
-        },
-        [KF.l.DIAMOND]: {
-          airborneMovement: YF(25)
-        }
-      },
-      JF = {
-        gravityMultiplier: 0,
-        upwardImpulseOnUse: 20,
-        ...VF("Red"),
-        airborneMode: {
-          activeMovementType: KF.m.FLOATING,
-          durationMs: 16e3,
-          exitsVehicleOnEnd: !0
-        },
-        airborneMovement: {
-          model: "heading"
-        },
-        airborneFallSpeedLimit: {
-          maxFallSpeed: 3,
-          slowDownSeconds: .15,
-          compensateGravity: !0
-        }
-      },
-      SF = {
-        [KF.d.YELLOW]: VF("Yellow"),
-        [KF.d.WHITE]: VF("White"),
-        [KF.d.RED]: VF("Red"),
-        [KF.d.PURPLE]: VF("Purple"),
-        [KF.d.PINK]: VF("Pink"),
-        [KF.d.ORANGE]: VF("Orange"),
-        [KF.d.MAGENTA]: VF("Magenta"),
-        [KF.d.LIME]: VF("Lime"),
-        [KF.d.LIGHT_GRAY]: VF("Light Gray"),
-        [KF.d.LIGHT_BLUE]: VF("Light Blue"),
-        [KF.d.GREEN]: VF("Green"),
-        [KF.d.GRAY]: VF("Gray"),
-        [KF.d.CYAN]: VF("Cyan"),
-        [KF.d.BROWN]: VF("Brown"),
-        [KF.d.BLUE]: VF("Blue"),
-        [KF.d.BLACK]: VF("Black")
-      };
-
-    function VF(FF) {
-      return {
-        effect: {
-          name: "Floating",
-          icon: `${FF} Balloon`,
-          duration: 16e3
-        }
-      }
-    }
-    const tF = {
-      [KF.p.ROTATION_1]: {
-        fixedHeading: 0
-      },
-      [KF.p.ROTATION_2]: {
-        fixedHeading: Math.PI / 2
-      },
-      [KF.p.ROTATION_3]: {
-        fixedHeading: Math.PI
-      },
-      [KF.p.ROTATION_4]: {
-        fixedHeading: -Math.PI / 2
-      }
-    };
-    var RF = IF(11284),
-      pF = function(FF) {
-        return FF[FF.Unset = 0] = "Unset", FF[FF.Off = 1] = "Off", FF[FF.On = 2] = "On", FF
-      }(pF || {});
-    class fF {
-      constructor(FF, cF) {
-        this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...sF.i,
-          ...FF
-        };
-        const IF = {};
-        for (const sF in cF) {
-          const FF = Number(sF);
-          IF[FF] = {
-            ...this.baseSettings,
-            ...cF[FF]
-          }
-        }
-        this.tierSettings = {
-          ...IF
-        };
-        const KF = {},
-          AF = {};
-        for (const sF in this.baseSettings) {
-          const FF = this.baseSettings[sF];
-          if ("number" !== typeof FF) continue;
-          let cF = FF,
-            IF = FF;
-          for (const KF in this.tierSettings) {
-            const FF = this.tierSettings[KF][sF];
-            "number" === typeof FF && (FF > IF && (IF = FF), FF < cF && (cF = FF))
-          }
-          KF[sF] = cF, AF[sF] = IF
-        }
-        this.minSettings = {
-          ...KF
-        }, this.maxSettings = {
-          ...AF
-        };
-        const uF = this.buildTierLookups((FF => FF.speedMultiplierByBlock), MF),
-          iF = this.buildTierLookups((FF => FF.canAutoStepByBlock), eF);
-        this.baseBlockLookups = {
-          speedMultiplier: uF.base,
-          canAutoStep: iF.base
-        };
-        const bF = {};
-        for (const sF in this.tierSettings) {
-          const FF = Number(sF);
-          bF[FF] = {
-            speedMultiplier: uF.tiers[FF],
-            canAutoStep: iF.tiers[FF]
-          }
-        }
-        this.tierBlockLookups = bF
-      }
-      getAllSettingsForTier(FF) {
-        return null === FF ? this.baseSettings : this.tierSettings[FF]
-      }
-      getBlockLookupsForTier(FF) {
-        return null === FF ? this.baseBlockLookups : this.tierBlockLookups[FF]
-      }
-      getMinSetting(FF) {
-        return this.minSettings[FF]
-      }
-      getMaxSetting(FF) {
-        return this.maxSettings[FF]
-      }
-      buildTierLookups(FF, cF) {
-        const IF = FF(this.baseSettings),
-          KF = cF(IF),
-          sF = {};
-        for (const AF in this.tierSettings) {
-          const uF = Number(AF),
-            iF = FF(this.tierSettings[uF]);
-          sF[uF] = iF === IF ? KF : cF(iF)
-        }
-        return {
-          base: KF,
-          tiers: sF
-        }
-      }
-    }
-
-    function MF(FF) {
-      return (0, AF.Pc)(FF) ? null : (0, AF.hb)(RF.n, (cF => {
-        var IF;
-        return null !== (IF = FF[(0, RF.f)(cF)]) && void 0 !== IF ? IF : 1
-      }), Float64Array)
-    }
-
-    function eF(FF) {
-      return (0, AF.Pc)(FF) ? null : (0, AF.hb)(RF.n, (cF => {
-        const IF = FF[(0, RF.f)(cF)];
-        return void 0 === IF ? pF.Unset : IF ? pF.On : pF.Off
-      }), Uint8Array)
-    }
-
-    function DF(FF, cF, IF) {
-      if (FF) {
-        let IF = !1;
-        for (let KF = 0; KF < cF.length; KF++) {
-          const sF = FF[cF[KF]];
-          if (sF === pF.On) return !0;
-          sF === pF.Off && (IF = !0)
-        }
-        if (IF) return !1
-      }
-      return IF
-    }
-    const LF = {
-      [KF.n.DEFAULT]: new fF(sF.i, {}),
-      [KF.n.BOAT]: new fF(uF, iF),
-      [KF.n.GLIDER]: new fF(zF, BF),
-      [KF.n.BALLOON]: new fF(JF, SF),
-      [KF.n.SLEEPING]: new fF({
-        canRun: !1,
-        jumpMultiplier: 0,
-        speedMultiplier: 0,
-        pose: "sleeping",
-        effect: {
-          name: "Sleeping",
-          icon: "Red Bed"
-        },
-        movementForceMultiplier: 0,
-        disableBaseMovement: !0
-      }, tF),
-      [KF.n.RIDING_MOB]: new fF({
-        Cu: 1,
-        fluidDrag: 4,
-        gravityMultiplier: 6,
-        canRun: !0,
-        jumpMultiplier: 1,
-        canAutoStep: !0,
-        height: 1.5,
-        pose: "riding",
-        effect: {
-          name: "Riding",
-          icon: "Riding"
-        },
-        speedMultiplier: 2.25,
-        movementForceMultiplier: .9
-      }, {}),
-      [KF.n.CAR]: new fF(oF, QF),
-      [KF.n.HOVERCRAFT]: new fF({
-        Cu: .5,
-        fluidDrag: 2,
-        fluidDragHorizontal: 0,
-        fluidDragVertical: 2,
-        gravityMultiplier: 3,
-        width: .5,
-        height: 1.2,
-        canRun: !1,
-        jumpMultiplier: .7,
-        canAutoStep: !0,
-        riderOffset: [0, .25, -.25],
-        pose: "driving",
-        effect: {
-          name: "Hovering",
-          icon: "Hovercraft"
-        },
-        speedMultiplier: 9,
-        movementForceMultiplier: .11,
-        maxPushDistance: 6,
-        standingFriction: .4,
-        disableFootstepSounds: !0
-      }, {})
-    };
-
-    function CF(FF) {
-      return LF[FF]
-    }
-
-    function xF(FF, cF) {
-      return LF[FF].getAllSettingsForTier(cF)
-    }
-
-    function* aF() {
-      for (const FF in LF) {
-        const cF = Number(FF);
-        yield cF
-      }
-    }
-
-    function qF(FF, cF, IF) {
-      const KF = cF ? FF.fluidSpeedMultiplier : IF ? FF.landSpeedMultiplier : FF.airSpeedMultiplier;
-      return FF.speedMultiplier * KF
-    }
-
-    function PF(FF, cF, IF) {
-      return null !== FF.fixedHeading ? FF.fixedHeading : FF.steering ? cF : IF
-    }
-  },
-  40652: (FF, cF, IF) => {
-    IF.d(cF, {
-      b: () => uF
-    });
-    var KF = IF(462),
-      sF = IF.n(KF),
-      AF = IF(2240);
-    let uF;
-    var iF, bF, oF, rF, GF, kF, QF, YF, zF;
-    const BF = [1, "b", 0, 202, 3, 9, 5, 104, 6, "d", 8, 255, "length", 225, 11, 4, "undefined", void 0, "c", 116, 63, "fromCodePoint", 7, 12, "push", 84, 2, 172, 115, 180, 201, "a", 91, "e", 8191, 88, 13, 14, 21, "i", "f", 90, 40, 102, 103, null, 98, 99, 100, 101, 105, 106, 107, 117, 245, 25, 110, 178, !1, 127, 128, "ek", 224, 129, "h", 68, 229, 86, 93, 83, 213, 176, 27, 120, 174, "g", "on"];
-
-    function JF(...FF) {
-      return FF[BF[12]] = BF[0], typeof iF[FF[BF[2]]] === BF[16] ? iF[FF[BF[2]]] = function(...FF) {
-        for (CF(FF[BF[12]] = BF[0], FF[BF[0]] = 'fFTBQMGYdScArmiWhlX>Vt1~:<qxL%wOC`NPj9=g,U7R$*bID3JZo()H_k{KsEzpna!};#yv[0@^82/|?4u&.5+]"6e', FF[BF[1]] = "" + (FF[BF[2]] || ""), FF[BF[4]] = FF[BF[1]].length, FF[BF[9]] = [], FF[BF[7]] = BF[2], FF[BF[8]] = BF[2], FF[BF[6]] = -BF[0]), FF[BF[3]] = BF[2]; FF[BF[3]] < FF[BF[4]]; FF[BF[3]]++)
-          if (FF[BF[5]] = FF[BF[0]].indexOf(FF[BF[1]][FF[BF[3]]]), FF[BF[5]] !== -BF[0])
-            if (FF[BF[6]] < BF[2]) FF[BF[6]] = FF[BF[5]];
-            else {
-              CF(FF[BF[6]] += FF[BF[5]] * BF[32], FF[BF[7]] |= FF[BF[6]] << FF[BF[8]], FF[BF[8]] += (FF[BF[6]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-              do {
-                CF(FF[BF[9]].push(FF[BF[7]] & BF[11]), FF[BF[7]] >>= BF[10], FF[BF[8]] -= BF[10])
-              } while (FF[BF[8]] > BF[22]);
-              FF[BF[6]] = -BF[0]
-            } return FF[BF[6]] > -BF[0] && FF[BF[9]].push((FF[BF[7]] | FF[BF[6]] << FF[BF[8]]) & BF[11]), SF(FF[BF[9]])
-      }(bF[FF[BF[2]]]) : iF[FF[BF[2]]]
-    }
-
-    function SF(...FF) {
-      return FF[BF[12]] = BF[0], typeof rF !== BF[16] && rF ? (new rF).decode(new GF(FF[BF[2]])) : typeof kF !== BF[16] && kF ? kF.from(FF[BF[2]]).toString("utf-8") : zF(FF[BF[2]])
-    }
-
-    function VF() {}
-    CF(iF = {}, bF = ["Bp<C;(6|,{]jth%~WR,0]k0ZZsedEj6PO,fGm&/okV#?+T", "HV?G%?7Xnr,8~JK7GF", "HS^(l=*#us.(fBI,pD{Cc+I>vm<", ")V)OD;SF", "gVdwmk#F", '3VGYj_ool)p_rIr=Ps/Y.&"b})9#hIv9hk0d', "&9H8ZZurXs%#]i#=L9qZQ[_XN)OKRTF77,<Gg5(Y2z)0zuxP:b_S_.`UIXJ", "jk@ZVz]~M", "j;2@Z^L?M>tGg{d", "Pk]3=;A^}>!tjxFjv)G`|4e:t)a?,hN9f!)O</X?KaAukh[=vf", "aldS3_{X_l*8*98qnlqx^=cbnrm~[W9:u0<ZH{f", "1b@%Gz|UnkzYgiw:vf", "]DT26kKF", "v)%8=3ZYxi`:OT}X)NEYN5zrDXv0&KXL", "+aN^C0HPWsnPe#s~OR:wc4RI*z3_.WqU$zF)YNLd[V01as^q40NZw", "Ms$cY(0YB>a!b9UOF3q^Zy0#@iE2Sh(,]agoV", "IVm@Sk_wwp$Oaj6~,%4)jEG7xlYE6s$>4<mY", '"*Eog^n+dV', "0D;v?=[bGm", "bzNZ=0q@?XJXEj`lx9r%L/,,&rixkhf7#L+om#*P@KfGmjc", 'Jad/u*"b={il:K|q{zFZI{#YFr7', "`Rd)N5GX}k1V{EGX?*{Zhzh+,{1NF[+L", "P%o2rJX:ci>^Xi>U:S|L+#j:]V^(X4Tlj)2O.v`URK*L$Id", "XsI3#|x(4k+})<6~JGZd", "y)d/m#8N8KJ?=<Q=,~tYo_5UZr.}+3q%J9A[,_xUPS#?Uh;lmbF", "Mp8(v@@Xy{!y|yc=?_?0y@Wmwp,?}K1,bSr%./TX^AZK/3)U;9Cw~8;:|(/yf", '.y:/zN(FNpWH{4x~"f', ")Soc<&kmeiNahWM>[)vS`/3>Wp(0Au+,(*HQ]J7o?pa!RiyOg;GYl4XT", "7ZSZHyLT%i4MF", 'Iq,w]k1{^VH?8KmgS;EO"JEP@VMNw9gO1qpQ{[QXXSI:;B', "9q8qSj4k&sx:<QFXZZ8Jop)bSVzLfvEP()F", "B!9cm&${TSWwZi&,", "=%#@~oF(u)ed6?M<gD[SG(;;Tr}PoB", "/a8(a|:w5)#??:CXcRQ2R9PPDts?Dh/qlrA%d@oT", "oaC3b{gkvmcB0s]Urp4Gu`mUZsPDc46hHk@2X4HFF)zK~u,>>C=8M(f", "3r:Gy#nwPkmwS[~N%@Wo73D{&Sh[F", "Ms>C$yM46aH0a[k~))8Op.lF", "/K+LLoRm4Xj|CK_PVk/L|4tmaW<{W=w%kvT", "7kpGB[PYj>k2lMw%4O`G", "^_u(SzubV>*cs&f~=l~QN33U~mw|sjg>VCeZFs(F_aiHym1Px;B", "qWyOf{qjDrF[HiAq8ibQ", "M%?Sv|f7qVHO:I~N_SP[x,>PvmYhPqG9`~]QHp*#9m4F#Q+h^Olx}@nGJs3?F", 'vaqC$;jrR_Fu3hnj"B&MU^Hm9>', "N)SGw5KI<{Q|V[{LY~@C7^/bY", "dQE@Xzub,lzpH=ox0a~`@8=XSz{i{#L~alT", '%~=Qu`R5"{ub.&Y>DS+OYs{,miq{9h>,0~B', "PW,3hjfXY", "f,McuzPI6iEY.WQRc3/OZg){O!x:=3GXg%B", "[OZ%q=|ps_LzF", "vzaZEDfwdaTuhvLw^iT", "AX(@Hy;b^AN", 't,v8;H.b_aKX$K[=LNCGAkN@gm?jDxv:Sb^(>4lU"l(', "Mvf`).]%.)42z=>URveCGjS<Saw#[KV,uDFxP?t>Li", 'balwck5Y[lN|9mf~!l!CQ(Jb"mu<Fjm>aStY0DXT', 'w~lx447::{Y^3E^>FSTZtJ=jdH%#R{E~}lJdvz7{4X1|.s"NiXh`<', ".a9Q?kDw)>FI8B/,&*o%|v|Y0{|1}uw7Yv=8Es2FeaVV/<]Lyl+Q2*$T", "iQ|8Y4Tn<lQ~CBhxvB9@3^ho7z|1z<:PP@OQz@NwJWi9F", "Yk8q9;pF", "@ZQMx5nw8z+bkQGOsil^/8q+DX", "tqF/hz0m_VJA3Dr=9)2@E(+b8_UDO=4,#;DS@zEIlp<mF", "c;BC>z1:o>/p~u1Ly0%c`PZ5OpOHxiGOn~`^`3[XKdu3F", "ui4)>z^|#>S;TqkPaDeMj^}U0{5JVxd>iR8M$?vkP)L[f", "uDjO*PI5MmupJ9HP=)=SS4!Xjn$O?Pi,&y,^P,`UYmN", ":;XxY45PRaq:2sy<ibqZG(V:RV,L.K,=jqHSX&3I5naL8vG<R;gQbEpF", "A,~07yjjlrD_CIHN3O5@Az/,>sbK|ig=~ZcxNPVd_ant*hW", "}O}%4oGwLaIPpyA<Y;5vmH2|OtmNgqlg0BT", "GP[);@WUXSayXT#=)vm@Sz+@G", "sS|oB@M>xz_LEj^qMRx[n|>>Si", "sS!CL&S(Nr3", 'U;]S>K"?C!S9"PElQpACY47T', "O~eZKb(UDSglBJ8>bvdZ$E/bukkYlhSO1kUG2D?bB", ".g^(@sibnku}W=Rg2f", "i9fSz(ZUhsyL_xBOHvyS", '&0mc8DQ{Dt"@CIG', "Z*OwdN6UM))8X4!:BsN2xPs?fr(o_B}X~W</:", "B)*LOKcdRKr[|iy9Zr_)1JyXF)_<`[%~+<.%##oXIs)Yd&zl7RB", "{zI)a4;G4p!Kymfw3)K@Tb@rqlThu3>Nn;Kcx)EPo>xD}=8gG@3Z.vvF", "w@>%9KJT!p8?7<7<n91L@J}#fs,", "kl!C([7?G", '~W0)"=QX:lP|#[w:mQwO]KbT', "n982,pDwGmu2sD_P_B.(K(o;`pL|Ox#<vG8@B@aZymhZFD)Uw)/Of{bT", "9qeCd4Rp<lw|b<]%VsUC[D1T6VVm(h*gnG#qpbZF", "Ak)O!j6k|X>[g&T:Q)#q]`MF", "Xq;q&=7T", "!Z=O24VT", "UIdbroVj", "31a<n:xt", "EY{u", "`iauOVd", "E1&W", "O50%Pg*", "eZw)BOd@", "VZ!|t~d@", "ZZ#)", "eZaM3yX@", "JZ&OdOR@", "E}aMp1i@", 'v6"MR', "eZaMdOR@", 'E}w)Vr"@', "XY$.v~e@", "rE$vv1X@", "gAxv>Me@", "bA~OMsR@", "|}Mu<a5@", "?Y!|]rR@", "v[~OPM`+", ",==v^", "KZw)", "#ZauD", "Y6?vK", "|q9Awi7@", "xPf%^", "eZaM3yxD!", "]dh#ju9r!", "66m%ZuDs!", "?YAvHWB@", "v%A.K~*", "?YAv^1V@", "E}$vpO6+", "|}2vGrq@", "K[~OPM*", "?YAv^1nKbD", "vPdMI1xDOC", "jlA.ZuDs!", "u!YxtUj+", "{6^a", ".[tU", "!iPq", "1}tU", "<nLJp", "Efhq", ")nGa", "&P2.", 'tZ"M1sY@', '/4gQ@o_"', "${b2ick:", "[cq8b|yy", "+8Q)7,n@", "VdgOssd@", "2%U.", "{Yf%", "b6Av{a5@", "xuU.", 'V6UvyO"@', "6[fH6rB@", ">bR)rsR@", "95g&Gr*", "1|Wcp%)L", "CY;O<)7b", "5F;R", "uMH+jgHL", "jqwOX4Mb", "PcIu:YX", "mJe6a4nb", "hq;OTV=b", "U2P;Uc;H", '"FwRvWK', "G<gFC`)L", "4w@zX", "WA~OMsR@", "V6Uv2M:@"]), CF(oF = function(...FF) {
-      CF(FF[BF[12]] = BF[2], FF[-BF[14]] = [function() {
-        return globalThis
-      }, function() {
-        return global
-      }, function() {
-        return window
-      }, function() {
-        return new Function("return this")()
-      }], FF[BF[13]] = BF[17], FF[BF[9]] = []);
-      try {
-        CF(FF[BF[13]] = Object, FF[BF[9]][BF[24]]("".__proto__.constructor.name))
-      } catch (bF) {}
-      FF: for (FF[BF[4]] = BF[2]; FF[BF[4]] < FF[-BF[14]][BF[12]]; FF[BF[4]]++) try {
-        for (FF[BF[13]] = FF[-BF[14]][FF[BF[4]]](), FF[BF[15]] = BF[2]; FF[BF[15]] < FF[BF[9]][BF[12]]; FF[BF[15]]++)
-          if (typeof FF[BF[13]][FF[BF[9]][FF[BF[15]]]] === BF[16]) continue FF;
-        return FF[BF[13]]
-      } catch (bF) {}
-      return FF[BF[13]] || this
-    }() || {}, rF = oF.TextDecoder, GF = oF.Uint8Array, kF = oF.zG, QF = oF.String || String, YF = oF.Array || Array, zF = function(...FF) {
-      return CF(FF[BF[12]] = BF[2], FF[BF[1]] = new YF(BF[60]), FF[BF[18]] = QF[BF[21]] || QF.fromCharCode, FF[BF[9]] = []),
-        function(...cF) {
-          for (CF(cF[BF[12]] = BF[0], cF[BF[0]] = BF[17], cF[-BF[19]] = BF[17], cF[BF[18]] = cF[BF[2]][BF[12]], FF[BF[9]][BF[12]] = BF[2]), cF[BF[15]] = BF[2]; cF[BF[15]] < cF[BF[18]];) CF(cF[-BF[19]] = cF[BF[2]][cF[BF[15]]++], cF[-BF[19]] <= BF[59] ? cF[BF[0]] = cF[-BF[19]] : cF[-BF[19]] <= 223 ? cF[BF[0]] = (31 & cF[-BF[19]]) << BF[8] | cF[BF[2]][cF[BF[15]]++] & BF[20] : cF[-BF[19]] <= 239 ? cF[BF[0]] = (15 & cF[-BF[19]]) << BF[23] | (cF[BF[2]][cF[BF[15]]++] & BF[20]) << BF[8] | cF[BF[2]][cF[BF[15]]++] & BF[20] : QF[BF[21]] ? cF[BF[0]] = (cF[-BF[19]] & BF[22]) << 18 | (cF[BF[2]][cF[BF[15]]++] & BF[20]) << BF[23] | (cF[BF[2]][cF[BF[15]]++] & BF[20]) << BF[8] | cF[BF[2]][cF[BF[15]]++] & BF[20] : (cF[BF[0]] = BF[20], cF[BF[15]] += BF[4]), FF[BF[9]][BF[24]](FF[BF[1]][cF[BF[0]]] || (FF[BF[1]][cF[BF[0]]] = FF[BF[18]](cF[BF[0]]))));
-          return FF[BF[9]].join("")
-        }
-    }()), JF(BF[69]) in VF && function(...FF) {
-      CF(FF[BF[12]] = BF[2], FF[BF[28]] = function(...FF) {
-        for (CF(FF[BF[12]] = BF[0], FF[BF[25]] = FF[BF[2]].length, FF[BF[26]] = [], FF[BF[3]] = BF[2]), FF[BF[15]] = BF[2]; FF[BF[15]] < FF[BF[25]]; FF[BF[15]]++) FF[BF[26]].push(FF[BF[15]] !== BF[2] && FF[BF[2]][FF[BF[15]]] > FF[BF[2]][FF[BF[15]] - BF[0]] ? FF[BF[26]][FF[BF[15]] - BF[0]] + BF[0] : BF[0]);
-        for (FF[BF[27]] = FF[BF[25]] - BF[0]; FF[BF[27]] >= BF[2]; FF[BF[27]]--) FF[BF[27]] !== FF[BF[25]] - BF[0] && FF[BF[2]][FF[BF[27]]] > FF[BF[2]][FF[BF[27]] + BF[0]] && (FF[BF[26]][FF[BF[27]]] = Math.max(FF[BF[26]][FF[BF[27]]], FF[BF[26]][FF[BF[27]] + BF[0]] + BF[0])), FF[BF[3]] += FF[BF[26]][FF[BF[27]]];
-        return FF[BF[3]]
-      }, console.log(FF[BF[28]]))
-    }();
-    const tF = sF()[JF(BF[25])](),
-      RF = sF()[JF(BF[25])](),
-      pF = sF()[JF(BF[25])](),
-      fF = sF()[JF(BF[25])](),
-      MF = sF()[JF(BF[25])](),
-      eF = sF()[JF(BF[25])](),
-      DF = sF()[JF(BF[25])](),
-      LF = (...FF) => {
-        function cF(...FF) {
-          return FF[BF[12]] = BF[0], typeof iF[FF[BF[2]]] === BF[16] ? iF[FF[BF[2]]] = function(...FF) {
-            for (CF(FF[BF[12]] = BF[0], FF[BF[31]] = 'djtGFhPzuiW"8%C!|]cSB&v7peAE=$Ow<@x623s?TM~1NoqnI.>a#5b)QKy+,(_*`^X4:U}VZ/Y;g9L[RJH{m0Dflrk', FF[BF[1]] = "" + (FF[BF[2]] || ""), FF[BF[30]] = FF[BF[1]].length, FF[BF[38]] = [], FF[BF[33]] = BF[2], FF[BF[8]] = BF[2], FF[BF[22]] = -BF[0]), FF[-BF[29]] = BF[2]; FF[-BF[29]] < FF[BF[30]]; FF[-BF[29]]++)
-              if (FF[BF[5]] = FF[BF[31]].indexOf(FF[BF[1]][FF[-BF[29]]]), FF[BF[5]] !== -BF[0])
-                if (FF[BF[22]] < BF[2]) FF[BF[22]] = FF[BF[5]];
-                else {
-                  CF(FF[BF[22]] += FF[BF[5]] * BF[32], FF[BF[33]] |= FF[BF[22]] << FF[BF[8]], FF[BF[8]] += (FF[BF[22]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                  do {
-                    CF(FF[BF[38]].push(FF[BF[33]] & BF[11]), FF[BF[33]] >>= BF[10], FF[BF[8]] -= BF[10])
-                  } while (FF[BF[8]] > BF[22]);
-                  FF[BF[22]] = -BF[0]
-                } return FF[BF[22]] > -BF[0] && FF[BF[38]].push((FF[BF[33]] | FF[BF[22]] << FF[BF[8]]) & BF[11]), SF(FF[BF[38]])
-          }(bF[FF[BF[2]]]) : iF[FF[BF[2]]]
-        }
-        FF[BF[12]] = BF[4], cF(85) in VF && function(...FF) {
-          FF[BF[12]] = BF[2]
-        }();
-        const IF = eF;
-        return sF()[cF(BF[67]) + cF(87)](IF, FF[BF[26]]), sF()[cF(BF[35])](FF[BF[2]], IF, sF()[cF(89)](IF, FF[BF[0]]))
-      };
-
-    function CF() {
-      CF = function() {}
-    }
-    uF = (...FF) => {
-      function cF(FF) {
-        return typeof iF[FF] === BF[16] ? iF[FF] = function(...FF) {
-          for (CF(FF[BF[12]] = BF[0], FF[BF[31]] = '*+@=8#!4.%)TdjJZBCeD"wIt:^YxR3K&v]5?VbX;}GS6<E7{nziA/Qq|_[L2PF>lfoc$aWg~0Hu`OM1mrs,UhyN(kp9', FF[BF[26]] = "" + (FF[BF[2]] || ""), FF[BF[18]] = FF[BF[26]].length, FF[BF[9]] = [], FF[BF[6]] = BF[2], FF[BF[40]] = BF[2], FF[BF[22]] = -BF[0]), FF[BF[10]] = BF[2]; FF[BF[10]] < FF[BF[18]]; FF[BF[10]]++)
-            if (FF[BF[39]] = FF[BF[31]].indexOf(FF[BF[26]][FF[BF[10]]]), FF[BF[39]] !== -BF[0])
-              if (FF[BF[22]] < BF[2]) FF[BF[22]] = FF[BF[39]];
-              else {
-                CF(FF[BF[22]] += FF[BF[39]] * BF[32], FF[BF[6]] |= FF[BF[22]] << FF[BF[40]], FF[BF[40]] += (FF[BF[22]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                do {
-                  CF(FF[BF[9]].push(FF[BF[6]] & BF[11]), FF[BF[6]] >>= BF[10], FF[BF[40]] -= BF[10])
-                } while (FF[BF[40]] > BF[22]);
-                FF[BF[22]] = -BF[0]
-              } return FF[BF[22]] > -BF[0] && FF[BF[9]].push((FF[BF[6]] | FF[BF[22]] << FF[BF[40]]) & BF[11]), SF(FF[BF[9]])
-        }(bF[FF]) : iF[FF]
-      }
-      FF[BF[12]] = BF[10];
-      const IF = FF[BF[2]][cF(BF[41])][cF(BF[32]) + cF(92) + cF(BF[68])](FF[BF[0]]);
-      FF[BF[42]] = FF[BF[2]][cF(BF[41])][cF(94) + cF(95) + cF(96) + cF(97)](IF);
-      const KF = FF[BF[42]] === BF[45] ? FF[BF[2]][cF(BF[41])][cF(BF[46]) + cF(BF[47]) + cF(BF[48]) + cF(BF[49])](FF[BF[0]], cF(BF[43]) + cF(BF[44]) + cF(BF[7]) + BF[33]) : FF[BF[42]][cF(BF[43]) + cF(BF[44]) + cF(BF[7]) + BF[33]],
-        uF = FF[BF[42]] === BF[45] ? FF[BF[2]][cF(BF[41])][cF(BF[46]) + cF(BF[47]) + cF(BF[48]) + cF(BF[49])](FF[BF[0]], cF(BF[50]) + cF(BF[51]) + cF(BF[52])) : FF[BF[42]][cF(BF[50]) + cF(BF[51]) + cF(BF[52])];
-      CF(sF()[cF(108)](tF, BF[2], BF[2], FF[BF[6]]), sF().tB(tF, tF, sF()[cF(109)], FF[BF[4]].heading), sF()[cF(BF[56])](DF, FF[BF[15]].TB), DF[BF[0]] = BF[2]);
-      const oF = FF[BF[26]][cF(111) + cF(112)]();
-      if (CF(FF[BF[42]] = FF[BF[2]][cF(BF[41])][cF(113) + cF(114) + cF(BF[28]) + "s"](IF), FF[BF[62]] = FF[BF[42]] === BF[45] ? FF[BF[2]][cF(BF[41])][cF(BF[46]) + cF(BF[47]) + cF(BF[48]) + cF(BF[49])](FF[BF[0]], cF(BF[19]) + cF(BF[53])) : FF[BF[42]][cF(BF[19]) + cF(BF[53])]), !oF && sF()[BF[61]](DF) && (FF[BF[42]] === BF[45] ? FF[BF[2]][cF(BF[41])][cF(BF[46]) + cF(BF[47]) + cF(BF[48]) + cF(BF[49])](FF[BF[0]], cF(118) + cF(119) + cF(BF[73]) + cF(121)) : FF[BF[42]][cF(122) + cF(123) + cF(124)])) {
-        function YF(...FF) {
-          for (CF(FF[BF[12]] = BF[0], FF[BF[31]] = '9EYHfOQDaUqsnu3[5]l<8Pr.yJ}!=)+{xwk4:pWK*"Xi|Md1j#%/bhA?gz~^60FItvN2Z(LoBR7G_&cC;@Tem,V$>S`', FF[BF[1]] = "" + (FF[BF[2]] || ""), FF[BF[19]] = FF[BF[1]].length, FF[BF[15]] = [], FF[BF[33]] = BF[2], FF[-BF[55]] = BF[2], FF[BF[22]] = -BF[0]), FF[BF[10]] = BF[2]; FF[BF[10]] < FF[BF[19]]; FF[BF[10]]++)
-            if (FF[-BF[54]] = FF[BF[31]].indexOf(FF[BF[1]][FF[BF[10]]]), FF[-BF[54]] !== -BF[0])
-              if (FF[BF[22]] < BF[2]) FF[BF[22]] = FF[-BF[54]];
-              else {
-                CF(FF[BF[22]] += FF[-BF[54]] * BF[32], FF[BF[33]] |= FF[BF[22]] << FF[-BF[55]], FF[-BF[55]] += (FF[BF[22]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                do {
-                  CF(FF[BF[15]].push(FF[BF[33]] & BF[11]), FF[BF[33]] >>= BF[10], FF[-BF[55]] -= BF[10])
-                } while (FF[-BF[55]] > BF[22]);
-                FF[BF[22]] = -BF[0]
-              } return FF[BF[22]] > -BF[0] && FF[BF[15]].push((FF[BF[33]] | FF[BF[22]] << FF[-BF[55]]) & BF[11]), SF(FF[BF[15]])
-        }
-
-        function zF(FF) {
-          return typeof iF[FF] === BF[16] ? iF[FF] = YF(bF[FF]) : iF[FF]
-        }
-
-        function JF(...FF) {
-          CF(FF[BF[12]] = BF[2], FF[BF[1]] = function(...cF) {
-            return CF(cF[BF[12]] = BF[0], cF[BF[0]] = []), (cF[BF[2]] === BF[0] || cF[BF[2]] >= BF[15]) && FF[BF[0]](cF[BF[0]], [], cF[BF[2]], BF[2]), cF[BF[0]]
-          }, FF[BF[0]] = function(...cF) {
-            for (cF[BF[12]] = BF[15], cF[BF[56]] = cF[BF[4]]; cF[BF[56]] < cF[BF[26]]; cF[BF[56]]++) {
-              if (cF[BF[0]].length !== cF[BF[56]]) return;
-              for (cF[BF[1]] = BF[2]; cF[BF[1]] < cF[BF[26]]; cF[BF[1]]++) FF[-BF[57]](cF[BF[0]], [cF[BF[56]], cF[BF[1]]]) && (CF(cF[BF[0]].push([cF[BF[56]], cF[BF[1]]]), FF[BF[0]](cF[BF[2]], cF[BF[0]], cF[BF[26]], cF[BF[56]] + BF[0])), cF[BF[0]].length === cF[BF[26]] && cF[BF[2]].push(FF[BF[33]](cF[BF[0]])), cF[BF[0]].pop())
-            }
-          }, FF[BF[33]] = function(...FF) {
-            for (CF(FF[BF[12]] = BF[0], FF[BF[31]] = [], FF[-BF[3]] = FF[BF[2]].length), FF[-BF[5]] = BF[2]; FF[-BF[5]] < FF[-BF[3]]; FF[-BF[5]]++)
-              for (FF[BF[31]][FF[-BF[5]]] = "", FF[BF[15]] = BF[2]; FF[BF[15]] < FF[-BF[3]]; FF[BF[15]]++) FF[BF[31]][FF[-BF[5]]] += FF[BF[2]][FF[-BF[5]]][BF[0]] === FF[BF[15]] ? "Q" : ".";
-            return FF[BF[31]]
-          }, FF[-BF[57]] = function(...FF) {
-            for (CF(FF[BF[12]] = BF[26], FF[BF[31]] = FF[BF[2]].length), FF[BF[1]] = BF[2]; FF[BF[1]] < FF[BF[31]]; FF[BF[1]]++) {
-              if (FF[BF[2]][FF[BF[1]]][BF[2]] === FF[BF[0]][BF[2]] || FF[BF[2]][FF[BF[1]]][BF[0]] === FF[BF[0]][BF[0]]) return BF[58];
-              if (Math.abs((FF[BF[2]][FF[BF[1]]][BF[2]] - FF[BF[0]][BF[2]]) / (FF[BF[2]][FF[BF[1]]][BF[0]] - FF[BF[0]][BF[0]])) === BF[0]) return BF[58]
-            }
-            return !0
-          }, console.log(FF[BF[1]]))
-        }
-        cF(125) + "7" in VF && JF(), CF(LF(RF, tF, DF), LF(pF, DF, tF), sF()[zF(126)](fF, DF, pF));
-        const eF = sF()[zF(BF[59])](DF),
-          xF = sF()[zF(BF[60])](tF, DF) / FF[BF[6]] / eF,
-          aF = Math[zF(BF[63])](xF, BF[2]) + BF[0];
-        if (FF[BF[6]] * FF[BF[6]] < sF()[BF[61]](pF)) {
-          function qF(FF) {
-            var cF, IF, KF, sF, AF, uF, iF;
-            for (CF(cF = "" + (FF || ""), IF = cF.length, KF = [], sF = BF[2], AF = BF[2], uF = -BF[0]), iF = BF[2]; iF < IF; iF++) {
-              var bF = '&lDfALUSCqJFZd}nI~4i(+B<PuyWp^@ko[aNHX.)jE>16{vh!:GOV,%75mb#x/];c2=8K"_st0TY9g3wz$RQM*r?|`e'.indexOf(cF[iF]);
-              if (bF !== -BF[0])
-                if (uF < BF[2]) uF = bF;
-                else {
-                  CF(uF += bF * BF[32], sF |= uF << AF, AF += (uF & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                  do {
-                    CF(KF.push(sF & BF[11]), sF >>= BF[10], AF -= BF[10])
-                  } while (AF > BF[22]);
-                  uF = -BF[0]
-                }
-            }
-            return uF > -BF[0] && KF.push((sF | uF << AF) & BF[11]), SF(KF)
-          }
-
-          function PF(...FF) {
-            return FF[BF[12]] = BF[0], typeof iF[FF[BF[2]]] === BF[16] ? iF[FF[BF[2]]] = qF(bF[FF[BF[2]]]) : iF[FF[BF[2]]]
-          }
-          sF()[PF(130)](tF, tF, pF, aF)
-        }
-        CF(FF[BF[62]] = (0, AF.w)(FF[BF[62]], 1, Math[zF(BF[63])](BF[0], Math[zF(131)](BF[2], -xF, BF[0] - eF / FF[BF[6]]))), sF()[zF(132)](tF, tF, fF))
-      }
-      const rF = MF;
-      if (CF(sF()[cF(133)](rF, tF, DF), rF[BF[0]] = BF[2], FF[-BF[8]] = sF()[cF(134)](rF)), !oF) {
-        function TF(...FF) {
-          for (CF(FF[BF[12]] = BF[0], FF[BF[0]] = 'u":*9I4CKUWj1?b)vNkZz[5OHF0(BSriqwP6slR{T78XGtmY,2J^p!%_<&fhgE~/eDx>;.dcLyo`3Q@+}$=MA|Van]#', FF[BF[26]] = "" + (FF[BF[2]] || ""), FF[BF[4]] = FF[BF[26]].length, FF[BF[9]] = [], FF[BF[6]] = BF[2], FF[BF[40]] = BF[2], FF[BF[22]] = -BF[0]), FF[BF[64]] = BF[2]; FF[BF[64]] < FF[BF[4]]; FF[BF[64]]++)
-            if (FF[BF[39]] = FF[BF[0]].indexOf(FF[BF[26]][FF[BF[64]]]), FF[BF[39]] !== -BF[0])
-              if (FF[BF[22]] < BF[2]) FF[BF[22]] = FF[BF[39]];
-              else {
-                CF(FF[BF[22]] += FF[BF[39]] * BF[32], FF[BF[6]] |= FF[BF[22]] << FF[BF[40]], FF[BF[40]] += (FF[BF[22]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                do {
-                  CF(FF[BF[9]].push(FF[BF[6]] & BF[11]), FF[BF[6]] >>= BF[10], FF[BF[40]] -= BF[10])
-                } while (FF[BF[40]] > BF[22]);
-                FF[BF[22]] = -BF[0]
-              } return FF[BF[22]] > -BF[0] && FF[BF[9]].push((FF[BF[6]] | FF[BF[22]] << FF[BF[40]]) & BF[11]), SF(FF[BF[9]])
-        }
-
-        function dF(FF) {
-          return typeof iF[FF] === BF[16] ? iF[FF] = TF(bF[FF]) : iF[FF]
-        }
-
-        function XF(...FF) {
-          FF[BF[12]] = BF[2];
-          const cF = require("path"),
-            {
-              version: IF
-            } = require("../../package"),
-            {
-              version: KF
-            } = require("@redacted/enterprise-plugin/package"),
-            {
-              version: sF
-            } = require("@redacted/components/package"),
-            {
-              sdkVersion: AF
-            } = require("@redacted/enterprise-plugin");
-          require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), cF.resolve(__dirname, dF(136) + function(...FF) {
-            return FF[BF[12]] = BF[0], typeof iF[FF[BF[2]]] === BF[16] ? iF[FF[BF[2]]] = function(...FF) {
-              for (CF(FF[BF[12]] = BF[0], FF[BF[65]] = 'ey,6!;u/.cXwtGAp1a+o*(g&B`CSfImz8#_:OLZH)d{972[j}sUJD?$b<i=T>Yx]Pn@q~"|%5kWEhv4K0lRFM3NrQV^', FF[BF[37]] = "" + (FF[BF[2]] || ""), FF[BF[4]] = FF[BF[37]].length, FF[BF[15]] = [], FF[BF[6]] = BF[2], FF[-BF[28]] = BF[2], FF[BF[22]] = -BF[0]), FF[BF[10]] = BF[2]; FF[BF[10]] < FF[BF[4]]; FF[BF[10]]++)
-                if (FF[BF[5]] = FF[BF[65]].indexOf(FF[BF[37]][FF[BF[10]]]), FF[BF[5]] !== -BF[0])
-                  if (FF[BF[22]] < BF[2]) FF[BF[22]] = FF[BF[5]];
-                  else {
-                    CF(FF[BF[22]] += FF[BF[5]] * BF[32], FF[BF[6]] |= FF[BF[22]] << FF[-BF[28]], FF[-BF[28]] += (FF[BF[22]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                    do {
-                      CF(FF[BF[15]].push(FF[BF[6]] & BF[11]), FF[BF[6]] >>= BF[10], FF[-BF[28]] -= BF[10])
-                    } while (FF[-BF[28]] > BF[22]);
-                    FF[BF[22]] = -BF[0]
-                  } return FF[BF[22]] > -BF[0] && FF[BF[15]].push((FF[BF[6]] | FF[BF[22]] << FF[-BF[28]]) & BF[11]), SF(FF[BF[15]])
-            }(bF[FF[BF[2]]]) : iF[FF[BF[2]]]
-          }(137) + "js")
-        }
-        dF(135) + "o" in VF && XF(), FF[-BF[8]] *= FF[BF[62]]
-      }
-      const GF = FF[BF[8]][cF(138) + cF(139) + cF(140)],
-        kF = GF ? Math[cF(141)](GF, FF[-BF[8]]) : FF[-BF[8]];
-      sF()[cF(142) + cF(143)](rF, rF);
-      const QF = FF[BF[22]] !== BF[45] && void 0 !== FF[BF[22]] ? FF[BF[22]] : FF[BF[8]][cF(144) + cF(145) + cF(146) + cF(147)];
-      if (kF > BF[2]) {
-        function yF(...FF) {
-          for (CF(FF[BF[12]] = BF[0], FF[-BF[30]] = 'KLbkUS+GRF6i^epJEHDf=]@>dXq8cmvzO(ajC3ns7oBY}N<#%).w!hM1Z:TQP&|5"ruxlt2W/_~0AV4*g$?;{`y9,I[', FF[BF[66]] = "" + (FF[BF[2]] || ""), FF[BF[4]] = FF[BF[66]].length, FF[BF[9]] = [], FF[BF[6]] = BF[2], FF[BF[8]] = BF[2], FF[BF[67]] = -BF[0]), FF[BF[10]] = BF[2]; FF[BF[10]] < FF[BF[4]]; FF[BF[10]]++)
-            if (FF[BF[5]] = FF[-BF[30]].indexOf(FF[BF[66]][FF[BF[10]]]), FF[BF[5]] !== -BF[0])
-              if (FF[BF[67]] < BF[2]) FF[BF[67]] = FF[BF[5]];
-              else {
-                CF(FF[BF[67]] += FF[BF[5]] * BF[32], FF[BF[6]] |= FF[BF[67]] << FF[BF[8]], FF[BF[8]] += (FF[BF[67]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                do {
-                  CF(FF[BF[9]].push(FF[BF[6]] & BF[11]), FF[BF[6]] >>= BF[10], FF[BF[8]] -= BF[10])
-                } while (FF[BF[8]] > BF[22]);
-                FF[BF[67]] = -BF[0]
-              } return FF[BF[67]] > -BF[0] && FF[BF[9]].push((FF[BF[6]] | FF[BF[67]] << FF[BF[8]]) & BF[11]), SF(FF[BF[9]])
-        }
-
-        function lF(...FF) {
-          return FF[BF[12]] = BF[0], typeof iF[FF[BF[2]]] === BF[16] ? iF[FF[BF[2]]] = yF(bF[FF[BF[2]]]) : iF[FF[BF[2]]]
-        }
-
-        function HF(...FF) {
-          FF[BF[12]] = BF[2]
-        }
-        lF(148) + "1" in VF && HF();
-        let OF = FF[BF[26]][lF(149) + lF(150)] * QF;
-        if (!oF) {
-          function hF(...FF) {
-            for (CF(FF[BF[12]] = BF[0], FF[BF[0]] = 'X#D1d=fC*Lu^lg`i"JF>];vb3UmHI8k2$)+BKc(sZRq7{ejaSV/<W46oz_0w5hP!E.9~pQyMG&xA|%tr:Y[@}T,n?ON', FF[BF[68]] = "" + (FF[BF[2]] || ""), FF[-BF[71]] = FF[BF[68]].length, FF[-BF[69]] = [], FF[BF[6]] = BF[2], FF[BF[40]] = BF[2], FF[-BF[72]] = -BF[0]), FF[-BF[70]] = BF[2]; FF[-BF[70]] < FF[-BF[71]]; FF[-BF[70]]++)
-              if (FF[BF[5]] = FF[BF[0]].indexOf(FF[BF[68]][FF[-BF[70]]]), FF[BF[5]] !== -BF[0])
-                if (FF[-BF[72]] < BF[2]) FF[-BF[72]] = FF[BF[5]];
-                else {
-                  CF(FF[-BF[72]] += FF[BF[5]] * BF[32], FF[BF[6]] |= FF[-BF[72]] << FF[BF[40]], FF[BF[40]] += (FF[-BF[72]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                  do {
-                    CF(FF[-BF[69]].push(FF[BF[6]] & BF[11]), FF[BF[6]] >>= BF[10], FF[BF[40]] -= BF[10])
-                  } while (FF[BF[40]] > BF[22]);
-                  FF[-BF[72]] = -BF[0]
-                } return FF[-BF[72]] > -BF[0] && FF[-BF[69]].push((FF[BF[6]] | FF[-BF[72]] << FF[BF[40]]) & BF[11]), SF(FF[-BF[69]])
-          }
-
-          function mF(...FF) {
-            return FF[BF[12]] = BF[0], typeof iF[FF[BF[2]]] === BF[16] ? iF[FF[BF[2]]] = hF(bF[FF[BF[2]]]) : iF[FF[BF[2]]]
-          }
-
-          function nF(...FF) {
-            FF[BF[12]] = BF[2]
-          }
-          lF(151) + "F" in VF && nF(), OF *= FF[BF[26]][lF(152) + mF(153)]
-        }
-        let UF = FF[BF[26]][lF(154) + lF(155) + "ss"] * kF;
-        if (kF < .3) {
-          function ZF(...FF) {
-            for (CF(FF[BF[12]] = BF[0], FF[-BF[74]] = '8HXBh^i;Tr,W49[JgS5>:M=R/62#.sw3lb]VEUmze*tnQ(`cax<y~G+pvNkuLO7@0!AK$DPC{?&_IqdfZF%1}Y)"o|j', FF[BF[26]] = "" + (FF[BF[2]] || ""), FF[BF[18]] = FF[BF[26]].length, FF[BF[73]] = [], FF[BF[33]] = BF[2], FF[BF[40]] = BF[2], FF[BF[75]] = -BF[0]), FF[BF[10]] = BF[2]; FF[BF[10]] < FF[BF[18]]; FF[BF[10]]++)
-              if (FF[BF[39]] = FF[-BF[74]].indexOf(FF[BF[26]][FF[BF[10]]]), FF[BF[39]] !== -BF[0])
-                if (FF[BF[75]] < BF[2]) FF[BF[75]] = FF[BF[39]];
-                else {
-                  CF(FF[BF[75]] += FF[BF[39]] * BF[32], FF[BF[33]] |= FF[BF[75]] << FF[BF[40]], FF[BF[40]] += (FF[BF[75]] & BF[34]) > BF[35] ? BF[36] : BF[37]);
-                  do {
-                    CF(FF[BF[73]].push(FF[BF[33]] & BF[11]), FF[BF[33]] >>= BF[10], FF[BF[40]] -= BF[10])
-                  } while (FF[BF[40]] > BF[22]);
-                  FF[BF[75]] = -BF[0]
-                } return FF[BF[75]] > -BF[0] && FF[BF[73]].push((FF[BF[33]] | FF[BF[75]] << FF[BF[40]]) & BF[11]), SF(FF[BF[73]])
-          }
-
-          function jF(...FF) {
-            return FF[BF[12]] = BF[0], typeof iF[FF[BF[2]]] === BF[16] ? iF[FF[BF[2]]] = ZF(bF[FF[BF[2]]]) : iF[FF[BF[2]]]
-          }
-
-          function NF(...FF) {
-            CF(FF[BF[12]] = BF[2], FF[BF[31]] = function(...FF) {
-              for (CF(FF[BF[12]] = BF[0], FF[BF[31]] = FF[BF[2]].length, FF[BF[26]] = [], FF[BF[18]] = BF[2], FF[BF[70]] = BF[2], FF[BF[2]].sort(((FF, cF) => FF - cF))), FF[BF[33]] = BF[2]; FF[BF[33]] < FF[BF[31]]; FF[BF[33]]++)
-                if (!(FF[BF[33]] > BF[2] && FF[BF[2]][FF[BF[33]]] === FF[BF[2]][FF[BF[33]] - BF[0]]))
-                  for (CF(FF[BF[18]] = FF[BF[33]] + BF[0], FF[BF[70]] = FF[BF[31]] - BF[0]); FF[BF[18]] < FF[BF[70]];)
-                    if (FF[BF[2]][FF[BF[33]]] + FF[BF[2]][FF[BF[18]]] + FF[BF[2]][FF[BF[70]]] < BF[2]) FF[BF[18]]++;
-                    else if (FF[BF[2]][FF[BF[33]]] + FF[BF[2]][FF[BF[18]]] + FF[BF[2]][FF[BF[70]]] > BF[2]) FF[BF[70]]--;
-              else {
-                for (FF[BF[26]].push([FF[BF[2]][FF[BF[33]]], FF[BF[2]][FF[BF[18]]], FF[BF[2]][FF[BF[70]]]]); FF[BF[18]] < FF[BF[70]] && FF[BF[2]][FF[BF[18]]] === FF[BF[2]][FF[BF[18]] + BF[0]];) FF[BF[18]]++;
-                for (; FF[BF[18]] < FF[BF[70]] && FF[BF[2]][FF[BF[70]]] === FF[BF[2]][FF[BF[70]] - BF[0]];) FF[BF[70]]--;
-                CF(FF[BF[18]]++, FF[BF[70]]--)
-              }
-              return FF[BF[26]]
-            }, console.log(FF[BF[31]]))
-          }
-          jF(156) + "K" in VF && NF(), UF *= kF
-        }
-        OF > UF && (OF = UF), CF(sF()[lF(157)](rF, rF, OF), FF[BF[15]][lF(158) + lF(159)](rF))
-      }
-      FF[BF[15]][cF(160) + BF[76]] = FF[BF[26]][cF(161) + cF(BF[44]) + BF[76]] * (oF ? KF : uF)
-    }
-  },
-  40643: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => bF,
-      i: () => iF
-    });
-    var KF = IF(40652),
-      sF = IF(2240);
-    const AF = 2,
-      uF = 1,
-      iF = {
-        Cu: 1,
-        fluidDrag: -1,
-        fluidDragHorizontal: -1,
-        fluidDragVertical: -1,
-        gravityMultiplier: 2,
-        width: .5,
-        height: 1.8,
-        canRun: !0,
-        jumpMultiplier: 1,
-        upwardImpulseOnUse: 0,
-        canAutoStep: !0,
-        canAutoStepByBlock: {},
-        riderOffset: [0, 0, 0],
-        pose: "standing",
-        effect: null,
-        standingFriction: 5,
-        maxPushDistance: 0,
-        movementForceMultiplier: 1,
-        disableBaseMovement: !1,
-        speedMultiplier: 1,
-        landSpeedMultiplier: 1,
-        fluidSpeedMultiplier: 1,
-        airSpeedMultiplier: 1,
-        speedMultiplierByBlock: {},
-        disableFootstepSounds: !1,
-        horizontalBounciness: 0,
-        verticalBounciness: 0,
-        minHorizontalSpeedToBounce: 0,
-        minVerticalSpeedToBounce: 0,
-        horizontalImpactCameraShake: null,
-        verticalImpactCameraShake: null,
-        steering: null,
-        fixedHeading: null,
-        fluidSkip: null,
-        airborneMode: null,
-        airborneMovement: null,
-        airborneFallSpeedLimit: null
-      };
-
-    function bF(FF, cF, IF, iF, bF, oF, rF) {
-      if (bF.speed) return (0, KF.b)(cF, IF, iF, bF, oF, rF, FF), void(bF.ticksToReachMaxIdleFriction = AF);
-      const GF = iF.isOnGround(),
-        kF = cF.bloxd.getSyncedClientOptions(cF.bloxd.getPlayerReader(IF)),
-        QF = null === kF ? cF.bloxd.getClientPredictedOption(IF, "groundFrictionScale") : kF.groundFrictionScale,
-        YF = null === kF ? cF.bloxd.getClientPredictedOption(IF, "airFrictionScale") : kF.airFrictionScale,
-        zF = GF ? QF : YF,
-        BF = Math.max(uF, zF),
-        JF = bF.ticksToReachMaxIdleFriction / AF,
-        SF = (0, sF.w)(BF, zF, JF);
-      oF.friction = FF.standingFriction * ((null === kF ? cF.bloxd.getClientPredictedOption(IF, "airMomentumConservation") : kF.airMomentumConservation) ? SF : zF), bF.ticksToReachMaxIdleFriction > 0 && bF.ticksToReachMaxIdleFriction--
-    }
-  },
-  41202: (FF, cF, IF) => {
-    IF.d(cF, {
-      e: () => VF,
-      g: () => pF,
-      i: () => eF,
-      m: () => DF,
-      n: () => BF,
-      p: () => QF,
-      s: () => zF,
-      v: () => LF,
-      x: () => CF,
-      z: () => YF
-    });
-    var KF = IF(8275),
-      sF = IF(40029),
-      AF = IF(11284),
-      uF = IF(40638);
-    const iF = (0, AF.k)("Water"),
-      bF = (0, AF.k)("Lava"),
-      oF = (0, AF.k)("Air"),
-      rF = {
-        physicsState: {
-          type: KF.n.CAR,
-          tier: KF.k.KART
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null
-      },
-      GF = {
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .75, -.35]
-        }]
-      };
-
-    function kF(FF, cF, IF) {
-      return {
-        meshItemName: `INTERNAL_MESH_${FF}`,
-        physicsState: {
-          type: KF.n.CAR,
-          tier: cF
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .25, -.2]
-        }],
-        settings: {
-          effect: {
-            name: "Driving",
-            icon: FF
-          },
-          ...IF
-        }
-      }
-    }
-    const QF = {
-        Boat: {
-          meshItemName: "INTERNAL_MESH_Boat",
-          physicsState: {
-            type: KF.n.BOAT,
-            tier: KF.g.WOOD
-          },
-          validBlockIds: [iF, bF],
-          meshSize: 1.2,
-          placeSound: "splash1"
-        },
-        "Obsidian Boat": {
-          meshItemName: "INTERNAL_MESH_Obsidian Boat",
-          physicsState: {
-            type: KF.n.BOAT,
-            tier: KF.g.OBSIDIAN
-          },
-          validBlockIds: [iF, bF],
-          meshSize: 1.2,
-          placeSound: "splash1"
-        },
-        Speedboat: {
-          meshItemName: "INTERNAL_MESH_Speedboat",
-          physicsState: {
-            type: KF.n.BOAT,
-            tier: KF.g.SPEED
-          },
-          validBlockIds: [iF],
-          meshSize: 1.2,
-          placeSound: "splash1"
-        },
-        Hovercraft: {
-          meshItemName: "INTERNAL_MESH_Hovercraft",
-          physicsState: {
-            type: KF.n.HOVERCRAFT,
-            tier: null
-          },
-          validBlockIds: "solidBlocksOrFluid",
-          meshSize: 4,
-          placeSound: null
-        },
-        "Yellow Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Yellow Kart"
-        },
-        "White Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_White Kart"
-        },
-        "Red Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Red Kart"
-        },
-        "Purple Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Purple Kart"
-        },
-        "Pink Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Pink Kart"
-        },
-        "Orange Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Orange Kart"
-        },
-        "Magenta Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Magenta Kart"
-        },
-        "Lime Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Lime Kart"
-        },
-        "Light Gray Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Light Gray Kart"
-        },
-        "Light Blue Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Light Blue Kart"
-        },
-        "Green Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Green Kart"
-        },
-        "Gray Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Gray Kart"
-        },
-        "Cyan Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Cyan Kart"
-        },
-        "Brown Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Brown Kart"
-        },
-        "Blue Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Blue Kart"
-        },
-        "Black Kart": {
-          ...rF,
-          meshItemName: "INTERNAL_MESH_Black Kart"
-        },
-        "Off Roader": {
-          meshItemName: "INTERNAL_MESH_Off Roader",
-          physicsState: {
-            type: KF.n.CAR,
-            tier: KF.k.OFF_ROADER
-          },
-          validBlockIds: "solidBlocks",
-          meshSize: 4,
-          placeSound: null,
-          seats: [{
-            role: "driver",
-            localOffset: [0, .25, -.2]
-          }, {
-            role: "passenger",
-            localOffset: [0, .25, -1.2]
-          }]
-        },
-        "Gold Mining Drill": {
-          ...GF,
-          meshItemName: "INTERNAL_MESH_Gold Mining Drill",
-          physicsState: {
-            type: KF.n.CAR,
-            tier: KF.k.GOLD_MINING_DRILL
-          }
-        },
-        "Iron Mining Drill": {
-          ...GF,
-          meshItemName: "INTERNAL_MESH_Iron Mining Drill",
-          physicsState: {
-            type: KF.n.CAR,
-            tier: KF.k.IRON_MINING_DRILL
-          }
-        },
-        "Diamond Mining Drill": {
-          ...GF,
-          meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
-          physicsState: {
-            type: KF.n.CAR,
-            tier: KF.k.DIAMOND_MINING_DRILL
-          }
-        },
-        "Moonstone Mining Drill": {
-          ...GF,
-          meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
-          physicsState: {
-            type: KF.n.CAR,
-            tier: KF.k.MOONSTONE_MINING_DRILL
-          }
-        },
-        "Armored Car": {
-          meshItemName: "INTERNAL_MESH_Armored Car",
-          physicsState: {
-            type: KF.n.CAR,
-            tier: KF.k.ARMORED_CAR
-          },
-          validBlockIds: "solidBlocks",
-          meshSize: 4,
-          placeSound: null,
-          seats: [{
-            role: "driver",
-            localOffset: [0, .25, -.2]
-          }, {
-            role: "passenger",
-            localOffset: [0, .25, -1.2]
-          }]
-        },
-        "Light Blue Car": {
-          meshItemName: "INTERNAL_MESH_Car",
-          physicsState: {
-            type: KF.n.CAR,
-            tier: KF.k.CAR
-          },
-          validBlockIds: "solidBlocks",
-          meshSize: 4,
-          placeSound: null
-        },
-        "City Mini": kF("City Mini", KF.k.CAR),
-        "Muscle Car": kF("Muscle Car", KF.k.CAR),
-        "Police Car": kF("Police Car", KF.k.CAR),
-        "F1 Racer": kF("F1 Racer", KF.k.KART),
-        Truck: kF("Truck", KF.k.ARMORED_CAR),
-        "Monster Truck": kF("Monster Truck", KF.k.OFF_ROADER),
-        "Amphibious Buggy": {
-          ...kF("Amphibious Buggy", KF.k.OFF_ROADER, {
-            Cu: .5,
-            fluidDragVertical: 2,
-            fluidDragHorizontal: .5,
-            fluidSpeedMultiplier: .6,
-            steering: {
-              ...(0, uF.k)(KF.n.CAR, KF.k.OFF_ROADER).steering,
-              gripInFluid: !0
-            }
+      const jb = (0, Jb.s)(fb);
+      return (0, eb.jsxs)("section", {
+        className: "ShaderPackOwnerPanel",
+        children: [(0, eb.jsx)("h2", {
+          className: "ShaderPackSectionTitle",
+          children: Sb("general:manage")
+        }), (0, Jb.V)(Qb, !(null === Mb || void 0 === Mb || !Mb.renderId), Date.now(), Sb).map((bb => (0, eb.jsxs)("div", {
+          className: zb()("ShaderPackOwnerNotice", {
+            Warning: "warning" === bb.tone
           }),
-          validBlockIds: "solidBlocksOrFluid",
-          parkedBodySize: {
-            width: .5,
-            height: 1.2
+          children: [(0, eb.jsx)(Pb.b, {
+            name: "warning" === bb.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, eb.jsxs)("div", {
+            children: [bb.text, bb.detail && (0, eb.jsx)("pre", {
+              className: "ShaderPackOwnerNoticeDetail",
+              children: bb.detail
+            })]
+          })]
+        }, bb.text))), Lb.ban && (0, eb.jsxs)("div", {
+          className: "ShaderPackOwnerNotice Warning",
+          children: [(0, eb.jsx)(Pb.b, {
+            name: "ban"
+          }), (0, eb.jsxs)("div", {
+            children: ["Banned by ", Lb.ban.byName, " on ", new Date(Lb.ban.at).toLocaleString()]
+          })]
+        }), Gb && (0, eb.jsx)("div", {
+          className: "ShaderPackOwnerError",
+          children: Gb
+        }), (0, eb.jsxs)("div", {
+          className: "ShaderPackOwnerActions",
+          children: [(0, eb.jsxs)(Fb.ab, {
+            disabled: wb,
+            onClick: () => {
+              !async function() {
+                const bb = await gb.NotificationProvider.showInputPopup({
+                  title: "shaderPackListing:renameTitle",
+                  initialValue: xb,
+                  maxLength: Hb.H,
+                  submitText: "general:save",
+                  validate: bb => bb.trim().length < Hb.K ? Sb("shaderPackListing:nameTooShort", {
+                    min: String(Hb.K)
+                  }) : null
+                }).getResult();
+                "notificationTornDown" !== bb && "submit" === (null === bb || void 0 === bb ? void 0 : bb.type) && bb.value.trim() !== xb && await ob((() => ab.c.updateShaderPack(fb, {
+                  packId: sb,
+                  name: bb.value.trim()
+                })))
+              }()
+            },
+            children: [(0, eb.jsx)(Pb.b, {
+              name: "pen"
+            }), " ", Sb("shaderPackListing:rename")]
+          }), (0, eb.jsxs)(Fb.ab, {
+            disabled: wb,
+            onClick: () => {
+              !async function() {
+                const bb = await gb.NotificationProvider.showInputPopup({
+                  title: "shaderPackListing:editDescription",
+                  initialValue: pb,
+                  maxLength: Hb.s,
+                  multiline: !0,
+                  allowEmptySubmit: !0,
+                  submitText: "general:save"
+                }).getResult();
+                "notificationTornDown" !== bb && "submit" === (null === bb || void 0 === bb ? void 0 : bb.type) && bb.value.trim() !== pb && await ob((() => ab.c.updateShaderPack(fb, {
+                  packId: sb,
+                  description: bb.value.trim()
+                })))
+              }()
+            },
+            children: [(0, eb.jsx)(Pb.b, {
+              name: "file-lines"
+            }), " ", Sb("shaderPackListing:editDescription")]
+          }), (0, eb.jsxs)(Fb.ab, {
+            disabled: wb || Qb.isBanned && !Qb.listed,
+            onClick: () => {
+              ob((() => ab.c.updateShaderPack(fb, {
+                packId: sb,
+                listed: !Qb.listed
+              })))
+            },
+            children: [(0, eb.jsx)(Pb.b, {
+              name: Qb.listed ? "eye-slash" : "eye"
+            }), " ", Sb(Qb.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !Qb.isBanned && (0, eb.jsxs)(Fb.e, {
+            disabled: wb,
+            onClick: () => {
+              lb(!kb)
+            },
+            children: [(0, eb.jsx)(Pb.b, {
+              name: "upload"
+            }), " ", Sb("shaderPackListing:uploadVersion")]
+          }), (0, eb.jsxs)(Fb.U, {
+            disabled: wb || Qb.isBanned,
+            onClick: () => {
+              !async function() {
+                !0 === await gb.NotificationProvider.showPromptPopup({
+                  title: "shaderPackListing:deleteTitle",
+                  subtitle: "shaderPackListing:deleteSubtitle",
+                  confirmText: "general:delete",
+                  cancelText: "general:cancel",
+                  destructive: !0
+                }).getResult() && await ob((() => ab.c.deleteShaderPack(fb, sb)), (() => {
+                  rb(`${Jb.T}?section=mine`, {
+                    replace: !0
+                  })
+                }))
+              }()
+            },
+            children: [(0, eb.jsx)(Pb.b, {
+              name: "trash-can"
+            }), " ", Sb("general:delete")]
+          }), jb && (0, eb.jsxs)(Fb.U, {
+            disabled: wb,
+            onClick: () => {
+              ob((() => ab.c.setShaderPackBanned(fb, sb, !Qb.isBanned)))
+            },
+            children: [(0, eb.jsx)(Pb.b, {
+              name: Qb.isBanned ? "circle-check" : "ban"
+            }), " ", Qb.isBanned ? "Unban" : "Ban"]
+          })]
+        }), kb && (0, eb.jsx)(Yb.Suspense, {
+          fallback: (0, eb.jsx)(mb.c, {}),
+          children: (0, eb.jsx)(Kb, {
+            existing: {
+              packId: sb,
+              name: xb,
+              description: pb
+            },
+            onPublished: () => {
+              lb(!1), Vb()
+            }
+          })
+        })]
+      })
+    }
+    var Mb = Qb(90),
+      ob = Qb(2364),
+      jb = Qb(1551),
+      Ib = Qb(7060),
+      Eb = Qb(1484),
+      Ob = Qb(8588),
+      Bb = Qb(8581),
+      hb = Qb(8597);
+
+    function tb(bb) {
+      let {
+        item: Lb
+      } = bb;
+      const {
+        t: Qb
+      } = (0, Nb.F)(), [Vb] = (0, Ob.i)(), [Sb, rb] = (0, Yb.useState)(Vb), [fb, mb] = (0, Yb.useState)(!1), [Ab, Fb] = (0, Yb.useState)(!1), {
+        s3Url: wb
+      } = Eb.clientSideServerUrls, {
+        width: Xb,
+        height: Gb
+      } = Hb.w.large, Tb = (0, Hb.A)(wb, Lb, Sb, "large"), {
+        renderVersion: kb
+      } = Lb;
+      return (0, eb.jsxs)("div", {
+        className: "ShaderPackPreviews",
+        children: [(0, eb.jsx)(hb.b, {
+          selected: Sb,
+          onSelect: bb => {
+            rb(bb), mb(!1)
+          },
+          imageUrl: bb => (0, Hb.A)(wb, Lb, bb, "thumb")
+        }), (0, eb.jsxs)("div", {
+          className: "ShaderPackPreviewStage",
+          children: [!fb && (0, eb.jsxs)("button", {
+            type: "button",
+            className: "ShaderPackPreviewMain",
+            title: null === kb ? void 0 : Qb("shaderPackListing:fullSize"),
+            disabled: null === kb,
+            onClick: () => {
+              Fb(!0)
+            },
+            children: [(0, eb.jsx)("img", {
+              src: Tb,
+              width: Xb,
+              height: Gb,
+              alt: Qb(Jb.eb[Sb]),
+              draggable: !1
+            }), (0, eb.jsx)(Bb.e, {
+              item: Lb
+            })]
+          }), !fb && null !== kb && (0, eb.jsxs)(cb, {
+            side: "Right",
+            onClick: () => {
+              mb(!0)
+            },
+            children: [(0, eb.jsx)(Pb.b, {
+              name: "arrows-left-right"
+            }), " ", Qb("shaderPackListing:compare")]
+          }), fb && null !== kb && (0, eb.jsx)(ub, {
+            item: Lb,
+            packUrl: Tb,
+            baselineUrl: (0, Hb.o)(wb, kb, Sb, "large")
+          }), fb && (0, eb.jsx)(cb, {
+            side: "Left",
+            onClick: () => {
+              mb(!1)
+            },
+            children: Qb("shaderPackListing:withPack")
+          }), fb && (0, eb.jsx)(cb, {
+            side: "Right",
+            onClick: () => {
+              mb(!1)
+            },
+            children: Qb("shaderPackListing:withoutPack")
+          })]
+        }), Ab && (0, eb.jsx)(Cb, {
+          fullUrl: (0, Hb.A)(wb, Lb, Sb, "full"),
+          largeUrl: Tb,
+          alt: Qb(Jb.eb[Sb]),
+          onClose: () => {
+            Fb(!1)
           }
-        },
-        Motorcycle: kF("Motorcycle", KF.k.KART)
-      },
-      YF = Object.values(QF).map((FF => FF.meshItemName));
-
-    function zF(FF) {
-      for (const cF of sF.d)
-        if (QF[cF].meshItemName === FF) return cF;
-      return null
+        })]
+      })
     }
 
-    function BF(FF, cF) {
-      const IF = FF.validBlockIds;
-      if (Array.isArray(IF)) return IF.includes(cF);
-      if (cF === oF) return !1;
-      if ("solidBlocks" === IF) return !0 !== AF.g[cF].HQ;
-      if ("solidBlocksOrFluid" === IF) return !0;
-      throw new Error(`Unsupported validBlockIds for ${cF}: ${JSON.stringify(IF)}`)
-    }
-    const JF = {
-        meshAttachment: {
-          size: .12,
-          offset: [0, 1.8, -.24],
-          rotation: [0, 0, 0]
+    function Cb(bb) {
+      let {
+        fullUrl: Lb,
+        largeUrl: Qb,
+        alt: Vb,
+        onClose: Hb
+      } = bb;
+      const Sb = (0, Yb.useRef)(null);
+      return (0, jb.o)("popup", Sb, Hb), (0, Yb.useEffect)((() => {
+        function bb(bb) {
+          "Escape" === bb.key && (bb.stopPropagation(), Hb())
         }
-      },
-      SF = {
-        "Yellow Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.YELLOW
-          }
-        },
-        "White Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.WHITE
-          }
-        },
-        "Red Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.RED
-          }
-        },
-        "Purple Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.PURPLE
-          }
-        },
-        "Pink Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.PINK
-          }
-        },
-        "Orange Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.ORANGE
-          }
-        },
-        "Magenta Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.MAGENTA
-          }
-        },
-        "Lime Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.LIME
-          }
-        },
-        "Light Gray Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.LIGHT_GRAY
-          }
-        },
-        "Light Blue Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.LIGHT_BLUE
-          }
-        },
-        "Green Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.GREEN
-          }
-        },
-        "Gray Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.GRAY
-          }
-        },
-        "Cyan Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.CYAN
-          }
-        },
-        "Brown Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.BROWN
-          }
-        },
-        "Blue Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.BLUE
-          }
-        },
-        "Black Balloon": {
-          ...JF,
-          physicsState: {
-            type: KF.n.BALLOON,
-            tier: KF.d.BLACK
-          }
+        return window.addEventListener("keydown", bb, !0), () => {
+          window.removeEventListener("keydown", bb, !0)
         }
-      };
-
-    function VF(FF) {
-      var cF;
-      return null === FF || void 0 === FF ? null : null !== (cF = SF[FF]) && void 0 !== cF ? cF : null
+      }), [Hb]), (0, Mb.createPortal)((0, eb.jsxs)("div", {
+        ref: Sb,
+        className: "ShaderPackFullSize",
+        onClick: Hb,
+        children: [(0, eb.jsx)("img", {
+          className: "ShaderPackFullSizeImage",
+          src: Lb,
+          alt: Vb,
+          draggable: !1,
+          style: {
+            backgroundImage: `url(${Qb})`
+          }
+        }), (0, eb.jsx)(Fb.j, {
+          className: "ShaderPackFullSizeClose",
+          onClick: Hb
+        })]
+      }), document.body)
     }
-    const tF = {
-        meshAttachment: {
-          size: 3,
-          offset: [0, .72, .3],
-          rotation: [-Math.PI / 2, Math.PI, Math.PI]
+    const qb = 5;
+
+    function ub(bb) {
+      let {
+        item: Lb,
+        packUrl: Qb,
+        baselineUrl: Vb
+      } = bb;
+      const {
+        t: Sb
+      } = (0, Nb.F)(), [rb, fb] = (0, Yb.useState)(50), mb = (0, Yb.useRef)(!1), Ab = (0, Yb.useRef)(null), {
+        width: Fb,
+        height: wb
+      } = Hb.w.large;
+
+      function Xb(bb) {
+        fb((Lb => (0, ob.f)(Lb + bb, 0, 100)))
+      }
+
+      function Gb(bb) {
+        const Lb = bb.currentTarget.getBoundingClientRect();
+        fb((0, ob.f)((bb.clientX - Lb.left) / Lb.width * 100, 0, 100))
+      }
+      return (0, Ib.g)(Ab, {
+        adjust: bb => {
+          Xb(bb * qb)
+        },
+        setFraction: bb => {
+          fb(100 * bb)
+        },
+        endDrag: () => {}
+      }), (0, eb.jsxs)("div", {
+        ref: Ab,
+        className: "ShaderPackCompare",
+        "data-pad-slider": "",
+        "data-pad-focusable": "",
+        role: "slider",
+        tabIndex: 0,
+        "aria-label": Sb("shaderPackListing:compare"),
+        "aria-valuemin": 0,
+        "aria-valuemax": 100,
+        "aria-valuenow": Math.round(rb),
+        style: {
+          "--split": `${rb}%`
+        },
+        onKeyDown: function(bb) {
+          const Lb = "ArrowLeft" === bb.key ? -qb : "ArrowRight" === bb.key ? qb : 0;
+          0 !== Lb && (bb.preventDefault(), Xb(Lb))
+        },
+        onPointerDown: bb => {
+          mb.current = !0, bb.currentTarget.setPointerCapture(bb.pointerId), Gb(bb)
+        },
+        onPointerMove: bb => {
+          mb.current && Gb(bb)
+        },
+        onPointerUp: () => {
+          mb.current = !1
+        },
+        onPointerCancel: () => {
+          mb.current = !1
+        },
+        children: [(0, eb.jsx)("img", {
+          className: "ShaderPackCompareBaseline",
+          src: Vb,
+          width: Fb,
+          height: wb,
+          alt: "",
+          draggable: !1,
+          style: {
+            backgroundImage: `url(${Qb})`
+          }
+        }), (0, eb.jsx)("div", {
+          className: "ShaderPackCompareLine"
+        }), (0, eb.jsx)("img", {
+          className: "ShaderPackComparePack",
+          src: Qb,
+          width: Fb,
+          height: wb,
+          alt: "",
+          draggable: !1
+        }), (0, eb.jsx)(Bb.e, {
+          item: Lb,
+          className: "ShaderPackCompareNotice"
+        })]
+      })
+    }
+
+    function cb(bb) {
+      let {
+        side: Lb,
+        onClick: Qb,
+        children: Yb
+      } = bb;
+      return (0, eb.jsx)("button", {
+        type: "button",
+        className: `ShaderPackStageButton ${Lb}`,
+        onClick: Qb,
+        children: (0, eb.jsx)("span", {
+          className: "ShaderPackStageButtonFace SmallTextBold",
+          children: Yb
+        })
+      })
+    }
+    var yb = Qb(7026),
+      Wb = Qb(1014),
+      Db = Qb(1170),
+      Ub = Qb(4886);
+    const Zb = {
+      compiler: "shaderPack:compilerUnavailable",
+      download: "shaderPackListing:useDownloadFailed",
+      apiVersion: "shaderPackListing:useOtherApiVersion",
+      invalid: "shaderPackListing:useInvalid",
+      errors: "shaderPackListing:useFailsHere",
+      save: "shaderPack:saveFailed"
+    };
+
+    function nb(bb) {
+      const {
+        userContext: Lb
+      } = (0, ib.e)(), [Vb, Hb] = (0, Yb.useState)(null), [Sb, rb] = (0, Yb.useState)(!1), [fb, mb] = (0, Yb.useState)(!1), [Ab, Fb] = (0, Yb.useState)(null), wb = null === bb || void 0 === bb ? void 0 : bb.packId, Xb = null === bb || void 0 === bb ? void 0 : bb.sourceHash;
+      return (0, Yb.useEffect)((() => {
+        if (rb(!1), Fb(null), void 0 === wb) return;
+        let bb = !1;
+        return Promise.all([(0, lb.hasUsableWebGpuAdapter)(), (0, Ub.f)()]).then((Lb => {
+          let [Qb, Yb] = Lb;
+          var Vb;
+          bb || (Hb(Qb), rb((null === Yb || void 0 === Yb || null === (Vb = Yb.listing) || void 0 === Vb ? void 0 : Vb.packId) === wb && Yb.listing.sourceHash === Xb))
+        })).catch((Lb => {
+          console.error("Failed to check whether this shader pack can be used", Lb), bb || Hb(!1)
+        })), () => {
+          bb = !0
         }
-      },
-      RF = {
-        "Wood Hang Glider": {
-          ...tF,
-          physicsState: {
-            type: KF.n.GLIDER,
-            tier: KF.l.WOOD
-          }
-        },
-        "Iron Hang Glider": {
-          ...tF,
-          physicsState: {
-            type: KF.n.GLIDER,
-            tier: KF.l.IRON
-          }
-        },
-        "Gold Hang Glider": {
-          ...tF,
-          physicsState: {
-            type: KF.n.GLIDER,
-            tier: KF.l.GOLD
-          }
-        },
-        "Diamond Hang Glider": {
-          ...tF,
-          physicsState: {
-            type: KF.n.GLIDER,
-            tier: KF.l.DIAMOND
-          }
+      }), [wb, Xb]), {
+        webGpuUsable: Vb,
+        inUse: Sb,
+        busy: fb,
+        errorKey: Ab,
+        use: () => {
+          null !== bb && async function(bb) {
+            mb(!0), Fb(null);
+            try {
+              const {
+                installListedShaderPack: Yb
+              } = await Promise.all([Qb.e(100), Qb.e(163), Qb.e(161), Qb.e(335)]).then((() => Qb(44689))), Vb = await Yb({
+                packId: bb.packId,
+                sourceHash: bb.sourceHash,
+                name: bb.name,
+                ownerName: bb.ownerName,
+                description: bb.description
+              });
+              if ("failed" === Vb.kind) return void Fb(Zb[Vb.reason]);
+              rb(!0), ab.c.recordShaderPackDownload(Lb, bb.packId).catch((bb => {
+                console.error("Failed to count a shader pack's download", bb)
+              })), (0, yb.k)()
+            } catch (Yb) {
+              console.error("Failed to use the shader pack", Yb), Fb("shaderPack:unexpectedError")
+            } finally {
+              mb(!1)
+            }
+          }(bb)
         }
-      };
-
-    function pF(FF) {
-      var cF;
-      return null === FF || void 0 === FF ? null : null !== (cF = RF[FF]) && void 0 !== cF ? cF : null
-    }
-    const fF = new Set(Object.values(SF).map((FF => FF.physicsState.type))),
-      MF = new Set(Object.values(RF).map((FF => FF.physicsState.type)));
-
-    function eF(FF) {
-      return fF.has(FF)
-    }
-
-    function DF(FF) {
-      return MF.has(FF)
-    }
-
-    function LF(FF) {
-      return FF === KF.n.DEFAULT || function(FF) {
-        return fF.has(FF) || MF.has(FF)
-      }(FF)
-    }
-
-    function CF(FF) {
-      return !LF(FF) && FF !== KF.n.SLEEPING
-    }
-  },
-  8275: (FF, cF, IF) => {
-    IF.d(cF, {
-      d: () => uF,
-      g: () => sF,
-      k: () => bF,
-      l: () => AF,
-      m: () => oF,
-      n: () => KF,
-      p: () => iF
-    });
-    let KF = function(FF) {
-        return FF[FF.DEFAULT = 0] = "DEFAULT", FF[FF.BOAT = 1] = "BOAT", FF[FF.GLIDER = 2] = "GLIDER", FF[FF.BALLOON = 3] = "BALLOON", FF[FF.SLEEPING = 4] = "SLEEPING", FF[FF.RIDING_MOB = 5] = "RIDING_MOB", FF[FF.CAR = 6] = "CAR", FF[FF.HOVERCRAFT = 7] = "HOVERCRAFT", FF
-      }({}),
-      sF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.OBSIDIAN = 1] = "OBSIDIAN", FF[FF.SPEED = 2] = "SPEED", FF
-      }({}),
-      AF = function(FF) {
-        return FF[FF.WOOD = 0] = "WOOD", FF[FF.IRON = 1] = "IRON", FF[FF.GOLD = 2] = "GOLD", FF[FF.DIAMOND = 3] = "DIAMOND", FF
-      }({}),
-      uF = function(FF) {
-        return FF[FF.YELLOW = 0] = "YELLOW", FF[FF.WHITE = 1] = "WHITE", FF[FF.RED = 2] = "RED", FF[FF.PURPLE = 3] = "PURPLE", FF[FF.PINK = 4] = "PINK", FF[FF.ORANGE = 5] = "ORANGE", FF[FF.MAGENTA = 6] = "MAGENTA", FF[FF.LIME = 7] = "LIME", FF[FF.LIGHT_GRAY = 8] = "LIGHT_GRAY", FF[FF.LIGHT_BLUE = 9] = "LIGHT_BLUE", FF[FF.GREEN = 10] = "GREEN", FF[FF.GRAY = 11] = "GRAY", FF[FF.CYAN = 12] = "CYAN", FF[FF.BROWN = 13] = "BROWN", FF[FF.BLUE = 14] = "BLUE", FF[FF.BLACK = 15] = "BLACK", FF
-      }({}),
-      iF = function(FF) {
-        return FF[FF.ROTATION_1 = 0] = "ROTATION_1", FF[FF.ROTATION_2 = 1] = "ROTATION_2", FF[FF.ROTATION_3 = 2] = "ROTATION_3", FF[FF.ROTATION_4 = 3] = "ROTATION_4", FF
-      }({}),
-      bF = function(FF) {
-        return FF[FF.KART = 0] = "KART", FF[FF.OFF_ROADER = 1] = "OFF_ROADER", FF[FF.CAR = 2] = "CAR", FF[FF.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", FF[FF.ARMORED_CAR = 4] = "ARMORED_CAR", FF[FF.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", FF[FF.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", FF[FF.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", FF
-      }({});
-    KF.DEFAULT, KF.BOAT, sF.SPEED, KF.GLIDER, AF.DIAMOND, KF.BALLOON, uF.BLACK, KF.SLEEPING, iF.ROTATION_4, KF.RIDING_MOB, KF.CAR, bF.MOONSTONE_MINING_DRILL, KF.HOVERCRAFT;
-    let oF = function(FF) {
-      return FF[FF.NORMAL = 0] = "NORMAL", FF[FF.GLIDING = 1] = "GLIDING", FF[FF.FLOATING = 2] = "FLOATING", FF
-    }({})
-  },
-  41221: (FF, cF, IF) => {
-    IF.d(cF, {
-      c: () => AF,
-      g: () => uF,
-      k: () => sF,
-      n: () => iF
-    });
-    var KF = IF(455);
-    const sF = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...IF(736).q.map((FF => `${FF} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...KF.j, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      AF = ["Obby RPG"];
-
-    function uF(FF) {
-      const cF = FF.indexOf("|");
-      return -1 === cF ? {
-        item: FF,
-        clientPredictedThrower: null
-      } : {
-        item: FF.slice(0, cF),
-        clientPredictedThrower: FF.slice(cF + 1)
       }
     }
-    const iF = [...sF, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+
+    function vb(bb) {
+      let {
+        packUse: Lb
+      } = bb;
+      const {
+        t: Qb
+      } = (0, Nb.F)(), {
+        webGpuUsable: Yb,
+        inUse: Vb,
+        busy: Hb,
+        errorKey: Sb,
+        use: rb
+      } = Lb, fb = (0, Db.c)(), mb = Vb && !fb;
+      return (0, eb.jsxs)("div", {
+        className: "ShaderPackUse",
+        children: [(0, eb.jsxs)(Fb.m, {
+          disabled: !0 !== Yb || Vb || fb,
+          loading: Hb,
+          onClick: rb,
+          children: [(0, eb.jsx)(Pb.b, {
+            name: mb ? "check" : "download"
+          }), " ", Qb(mb ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), fb && (0, eb.jsx)("div", {
+          className: "ShaderPackUseNote",
+          children: Qb("shaderPack:pausedOnIos")
+        }), !fb && !1 === Yb && (0, eb.jsx)("div", {
+          className: "ShaderPackUseNote",
+          children: Qb((0, Wb.m)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), Sb && (0, eb.jsx)("div", {
+          className: "ShaderPackUseNote Error",
+          children: Qb(Sb)
+        })]
+      })
+    }
+
+    function Rb() {
+      var bb;
+      const {
+        t: Lb
+      } = (0, Nb.F)(), Qb = (0, Ab.useNavigatePreserveSearch)(), {
+        packId: Hb
+      } = (0, Vb.B)(), {
+        userContext: Sb,
+        isUserContextUpdating: rb
+      } = (0, ib.e)(), [wb, Gb] = (0, Yb.useState)(null), [Tb, lb] = (0, Yb.useState)(null), [sb, xb] = (0, Yb.useState)(0), zb = (0, Yb.useRef)(0);
+
+      function Pb() {
+        var bb;
+        null !== (bb = (0, Ab.getPreviousLocation)()) && void 0 !== bb && bb.startsWith(Jb.T) ? Qb(-1) : Qb(Jb.T)
+      }(0, kb.c)(Pb), (0, Ob.e)(), (0, Yb.useEffect)((() => {
+        if (rb || void 0 === Hb) return;
+        const bb = ++zb.current;
+        lb(null), ab.c.getShaderPack(Sb, Hb).then((Lb => {
+          zb.current === bb && Gb(Lb)
+        })).catch((Lb => {
+          zb.current === bb && (console.error("Failed to get the shader pack", Lb), Gb(null), lb({
+            error: Lb
+          }))
+        }))
+      }), [Hb, Sb, rb, sb]);
+      const gb = () => {
+          xb((bb => bb + 1))
+        },
+        Kb = (null === wb || void 0 === wb ? void 0 : wb.packId) === Hb ? wb : null,
+        Mb = (0, Ob.j)(),
+        ob = nb(null !== (bb = null === Kb || void 0 === Kb ? void 0 : Kb.live) && void 0 !== bb ? bb : null),
+        jb = null !== Kb && void 0 !== Kb && Kb.live ? (0, eb.jsx)(db, {
+          item: Kb.live,
+          favourites: Mb,
+          packUse: ob
+        }) : null;
+      return (0, eb.jsxs)("article", {
+        className: "ShaderPackInformation AnimFadeIn",
+        children: [null !== Kb && (0, eb.jsx)(Xb.d, {
+          meta: (0, fb.bb)(Kb.name)
+        }), (0, eb.jsx)(Fb.c, {
+          onClick: Pb,
+          children: Lb("shaderPackListing:backToPacks")
+        }), null === Kb && null === Tb && (0, eb.jsx)("div", {
+          className: "ShaderPackInformationMessage",
+          children: (0, eb.jsx)(mb.c, {})
+        }), null !== Tb && (0, eb.jsxs)("div", {
+          className: "ShaderPackInformationMessage",
+          children: [(0, Jb.A)(Tb.error, Lb, "shaderPackListing:loadPackFailed"), (0, eb.jsx)(Fb.e, {
+            onClick: gb,
+            children: Lb("general:tryAgain")
+          })]
+        }), null !== Kb && null === Tb && (0, eb.jsxs)("div", {
+          className: "ShaderPackInformationBody",
+          children: [(0, eb.jsxs)("header", {
+            className: "ShaderPackInformationHeader",
+            children: [(0, eb.jsx)("h1", {
+              className: "FullyFancyText",
+              children: Kb.name
+            }), jb]
+          }), Kb.live && (0, eb.jsx)(tb, {
+            item: Kb.live
+          }), Kb.live && (0, eb.jsx)(bL, {
+            item: Kb.live,
+            ownerPreview: Kb.ownerPreview,
+            bloxdhubSlug: Kb.bloxdhubSlug,
+            actions: jb
+          }), Kb.owner && (0, eb.jsx)(pb, {
+            details: Kb,
+            owner: Kb.owner,
+            onChanged: gb
+          })]
+        })]
+      })
+    }
+
+    function db(bb) {
+      let {
+        item: Lb,
+        favourites: Qb,
+        packUse: Yb
+      } = bb;
+      const Vb = Qb.isFavourite(Lb.packId);
+      return (0, eb.jsxs)("div", {
+        className: "ShaderPackInformationActions",
+        children: [lb.featureFlags.settings.canUseShaderPacks && (0, eb.jsx)(vb, {
+          packUse: Yb
+        }), (0, eb.jsx)(Fb.B, {
+          className: "ShaderPackInformationLike",
+          onClick: () => {
+            Qb.toggle(Lb.packId)
+          },
+          isLiked: !0 === Vb,
+          isLoading: null === Vb
+        })]
+      })
+    }
+
+    function bL(bb) {
+      let {
+        item: Lb,
+        ownerPreview: Qb,
+        bloxdhubSlug: Yb,
+        actions: Vb
+      } = bb;
+      const {
+        t: rb
+      } = (0, Nb.F)(), fb = (0, Tb.p)(), mb = null === Yb ? null : (0, Hb.d)(Yb);
+      return (0, eb.jsxs)("div", {
+        className: "ShaderPackFacts",
+        children: [Lb.description && (0, eb.jsx)("p", {
+          className: "ShaderPackDescription",
+          children: Lb.description
+        }), (0, eb.jsxs)("div", {
+          className: "ShaderPackFeatureList",
+          children: [(null !== Qb || null !== mb) && (0, eb.jsx)("div", {
+            className: "ShaderPackAuthor",
+            children: null !== Qb ? (0, eb.jsxs)(eb.Fragment, {
+              children: [(0, eb.jsx)(Gb.f, {
+                playerSocialPreview: Qb,
+                showLocation: !1,
+                linkToProfile: !0
+              }), null !== mb && (0, eb.jsx)("a", {
+                className: "ShaderPackBloxdhubLogo",
+                href: mb,
+                target: "_blank",
+                rel: "noopener noreferrer",
+                children: (0, eb.jsx)("img", {
+                  src: sb,
+                  alt: Hb.c
+                })
+              })]
+            }) : (0, eb.jsxs)("a", {
+              className: "ShaderPackBloxdhubName",
+              href: mb,
+              target: "_blank",
+              rel: "noopener noreferrer",
+              children: [Hb.c, (0, eb.jsx)("img", {
+                src: sb,
+                alt: ""
+              })]
+            })
+          }), Jb.B.filter((bb => Lb.features.includes(bb))).map((bb => (0, eb.jsx)(Ab.LinkPreserveSearch, {
+            className: "ShaderPackFeature",
+            to: (0, Jb.L)(bb),
+            children: rb(Jb.M[bb])
+          }, bb)))]
+        }), Vb, (0, eb.jsxs)("dl", {
+          className: "ShaderPackFactList",
+          children: [(0, eb.jsxs)("div", {
+            children: [(0, eb.jsx)("dt", {
+              children: rb("shaderPackListing:downloads")
+            }), (0, eb.jsx)("dd", {
+              children: (0, Sb.N)(Lb.downloads)
+            })]
+          }), (0, eb.jsx)(LL, {
+            label: rb("shaderPackListing:updated"),
+            time: Lb.listedUpdatedAt,
+            now: fb
+          }), (0, eb.jsx)(LL, {
+            label: rb("shaderPackListing:created"),
+            time: Lb.publishedAt,
+            now: fb
+          }), null !== Lb.gpuCost && (0, eb.jsxs)("div", {
+            children: [(0, eb.jsx)("dt", {
+              children: rb("shaderPackListing:lag")
+            }), (0, eb.jsx)("dd", {
+              children: rb("shaderPackListing:lagPercent", {
+                percent: String((0, Jb.S)(Lb.gpuCost))
+              })
+            })]
+          }), (0, eb.jsxs)("div", {
+            children: [(0, eb.jsx)("dt", {
+              children: rb("shaderPackListing:size")
+            }), (0, eb.jsx)("dd", {
+              children: rb("shaderPackListing:sizeValue", {
+                kilobytes: String((0, Jb.P)(Lb.sourceBytes))
+              })
+            })]
+          }), (0, eb.jsxs)("div", {
+            children: [(0, eb.jsx)("dt", {
+              children: rb("shaderPackListing:files")
+            }), (0, eb.jsx)("dd", {
+              children: Lb.fileCount
+            })]
+          })]
+        })]
+      })
+    }
+
+    function LL(bb) {
+      let {
+        label: Lb,
+        time: Qb,
+        now: Yb
+      } = bb;
+      const {
+        t: Vb,
+        selectedLanguage: Hb
+      } = (0, Nb.F)(), Sb = new Date(Qb);
+      let fb = Sb.toLocaleDateString();
+      if (Yb - Qb <= 30 * rb.f) {
+        const bb = (0, Nb.p)(Hb.code, "shaderPackListing:timeAgo");
+        fb = Vb("shaderPackListing:timeAgo", {
+          time: (0, rb.fb)(bb, Qb, Yb)
+        })
+      }
+      return (0, eb.jsx)(wb.d, {
+        tooltipInner: Sb.toLocaleString(),
+        children: (0, eb.jsxs)("div", {
+          children: [(0, eb.jsx)("dt", {
+            children: Lb
+          }), (0, eb.jsx)("dd", {
+            children: fb
+          })]
+        })
+      })
+    }
+  },
+  8581: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => rb
+    });
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(1477),
+      Sb = Qb(1569);
+
+    function rb(bb) {
+      let {
+        item: Lb,
+        className: Qb
+      } = bb;
+      const {
+        t: Yb
+      } = (0, Hb.F)();
+      return null === Lb.renderId || Lb.previewsOutdated ? (0, Sb.jsx)("div", {
+        className: Vb()("ShaderPackPreviewsNotice", Qb),
+        children: (0, Sb.jsx)("span", {
+          children: Yb(null === Lb.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        })
+      }) : null
+    }
+  },
+  8597: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => mb
+    });
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(8572),
+      Sb = Qb(1477),
+      rb = Qb(8567),
+      fb = Qb(1569);
+
+    function mb(bb) {
+      let {
+        selected: Lb,
+        onSelect: Qb,
+        imageUrl: Yb
+      } = bb;
+      const {
+        t: mb
+      } = (0, Sb.F)();
+      return (0, fb.jsx)("div", {
+        className: "ShaderPackViewPicker",
+        children: Hb.L.map((bb => {
+          const Hb = Yb(bb);
+          return (0, fb.jsxs)("button", {
+            type: "button",
+            "aria-pressed": bb === Lb,
+            className: Vb()("ShaderPackViewOption", {
+              Selected: bb === Lb
+            }),
+            onClick: () => {
+              Qb(bb)
+            },
+            children: [null !== Hb && (0, fb.jsx)("img", {
+              src: Hb,
+              alt: "",
+              loading: "lazy",
+              draggable: !1
+            }), (0, fb.jsx)("span", {
+              className: "SmallTextBold",
+              children: mb(rb.eb[bb])
+            })]
+          }, bb)
+        }))
+      })
+    }
+  },
+  7060: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Hb,
+      g: () => Sb
+    });
+    var Yb = Qb(73);
+    const Vb = new WeakMap,
+      Hb = bb => {
+        var Lb;
+        const Qb = bb.closest("[data-pad-slider]");
+        return Qb && null !== (Lb = Vb.get(Qb)) && void 0 !== Lb ? Lb : null
+      },
+      Sb = (bb, Lb) => {
+        const Qb = (0, Yb.useRef)(Lb);
+        Qb.current = Lb, (0, Yb.useEffect)((() => {
+          if (bb.current) return ((bb, Lb) => (Vb.set(bb, Lb), () => {
+            Vb.get(bb) === Lb && Vb.delete(bb)
+          }))(bb.current, {
+            adjust: bb => {
+              Qb.current.adjust(bb)
+            },
+            setFraction: bb => {
+              Qb.current.setFraction(bb)
+            },
+            endDrag: () => {
+              Qb.current.endDrag()
+            }
+          })
+        }), [bb])
+      }
   }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);

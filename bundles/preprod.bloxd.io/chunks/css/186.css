@@ -97,134 +97,248 @@
   }
 }
 
-.Crosshair {
+.Smp2PathCard {
+  animation: Smp2CardIn .35s ease-out;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-left: .3rem solid #ffb914;
+  border-radius: 0;
+  color: #fff;
+  margin: .5rem .5rem .4rem auto;
+  padding: .55rem .7rem .6rem;
+  pointer-events: none;
+  width: 15rem
+}
+
+.Smp2PathCard .Smp2PathTitle {
+  color: #fcd373;
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase
+}
+
+.Smp2PathCard .Smp2PathSegments {
+  display: flex;
+  gap: .2rem;
+  margin: .35rem 0 .45rem
+}
+
+.Smp2PathCard .Smp2PathSegments .Smp2PathSegment {
+  background-color: hsla(0, 0%, 95%, .1);
+  flex: 1 1;
+  height: .3rem;
+  transition: background .3s
+}
+
+.Smp2PathCard .Smp2PathSegments .Smp2PathSegment.Filled {
+  background-color: #ffb914
+}
+
+.Smp2PathCard .Smp2PathSegments .Smp2PathSegment.Current {
+  animation: Smp2Pulse 1.4s ease-in-out infinite;
+  background-color: #b6830e
+}
+
+.Smp2PathCard .Smp2PathStep {
   align-items: center;
+  animation: Smp2StepIn .4s ease-out;
+  display: flex;
+  gap: .5rem
+}
+
+.Smp2PathCard .Smp2PathStep .Smp2PathStepIcon {
+  align-items: center;
+  background-color: rgba(57, 73, 128, .4);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  display: flex;
+  flex: none;
+  height: 2.2rem;
+  justify-content: center;
+  width: 2.2rem
+}
+
+.Smp2PathCard .Smp2PathStep .Smp2PathStepIcon .ItemWrapper {
+  height: 1.8rem;
+  width: 1.8rem
+}
+
+.Smp2PathCard .Smp2PathStep .Smp2PathStepText {
+  flex: 1 1;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2
+}
+
+.Smp2PathCard .Smp2PathStep .Smp2PathStepProgress {
+  color: #fcd373;
+  font-size: .95rem;
+  font-weight: 800
+}
+
+.Smp2RewardCard {
+  align-items: center;
+  animation: Smp2RewardIn .45s cubic-bezier(.2, 1.4, .4, 1), Smp2RewardOut .4s ease-in calc(var(--smp2-reward-show-ms) - .4s) forwards;
+  background-color: rgba(38, 52, 93, .85);
+  border: 1px solid #ffb914;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   display: flex;
-  font-size: 1.3rem;
-  font-weight: 900;
-  justify-content: center;
+  gap: .8rem;
   left: 50%;
-  line-height: 1;
-  margin-top: -2px;
+  max-width: 90vw;
+  min-width: 18rem;
+  padding: .7rem 1.1rem .7rem .8rem;
   pointer-events: none;
-  position: fixed;
-  text-shadow: -1.2px 0 #000, 0 1.2px #000, 1.2px 0 #000, 0 -1.2px #000;
-  top: 50%;
-  translate: -50% -50%;
-  z-index: 1
-}
-
-.Crosshair.Touch {
-  font-size: max(1.3rem, 18px)
-}
-
-.GunCrosshairWrapper {
-  transition: opacity .2s
-}
-
-.GunCrosshair {
-  background-color: #fff;
-  border: 1px solid #000;
-  position: fixed;
-  transition: transform .2s ease-out;
-  z-index: 1
-}
-
-.GunCrosshairOverlayWrapper {
-  height: 104vh;
-  height: 104dvh;
-  left: 50%;
-  pointer-events: none;
-  position: fixed;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  transition: filter .3s;
-  width: 104vw;
-  width: 104dvw;
-  z-index: 2
-}
-
-.GunCrosshairOverlayWrapper .GunCrosshairOverlay {
-  background-color: #000;
-  height: 100%;
-  left: 0;
-  -webkit-mask-image: radial-gradient(circle, transparent 40%, #000 41%);
-  mask-image: radial-gradient(circle, transparent 40%, #000 41%);
   position: absolute;
-  top: 0;
-  width: 100%
+  top: 12%;
+  transform: translateX(-50%);
+  z-index: 7
 }
 
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine1,
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine2 {
-  position: absolute
-}
-
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine1 {
-  border-top: 1px dashed #000;
-  height: 1px;
-  left: 0;
-  top: 50%;
-  translate: 0 -25%;
-  width: 100%
-}
-
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine2 {
-  border-left: 1px dashed #000;
-  height: 100%;
-  left: 50%;
-  top: 0;
-  translate: -25% 0;
-  width: 1px
-}
-
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayDot {
-  border: 1px solid rgba(204, 20, 20, .5);
-  border-radius: 50%;
-  box-sizing: border-box;
-  height: 5px;
-  left: 50%;
+.Smp2RewardCard .Smp2RewardBurst {
+  animation: Smp2Burst .9s ease-out;
+  background: radial-gradient(circle closest-side, #fcd373, transparent);
+  height: 3rem;
+  left: .8rem;
+  margin-top: -1.5rem;
   position: absolute;
   top: 50%;
-  translate: -50% -50%;
-  width: 5px
+  width: 3rem
 }
 
-.Crosshair.CrosshairInPreview {
-  position: absolute
+.Smp2RewardCard .Smp2RewardIcon {
+  height: 3rem;
+  position: relative;
+  width: 3rem
 }
 
-.CrosshairShapes {
-  inset: 0;
-  pointer-events: none;
-  position: fixed;
-  z-index: 1
+.Smp2RewardCard .Smp2RewardIcon .ItemWrapper {
+  height: 3rem;
+  width: 3rem
 }
 
-.CrosshairShapes.CrosshairInPreview {
-  position: absolute;
-  z-index: auto
+.Smp2RewardCard .Smp2RewardText {
+  display: flex;
+  flex-direction: column;
+  gap: .15rem
 }
 
-.CrosshairShapes .CrosshairPart,
-.CrosshairShapes .CrosshairRing,
-.CrosshairShapes .CrosshairShapesOrigin,
-.CrosshairShapes .CrosshairShapesPress {
-  position: absolute
+.Smp2RewardCard .Smp2RewardText strong {
+  color: #fcd373;
+  font-size: 1.25rem
 }
 
-.CrosshairShapes .CrosshairShapesPress {
-  left: 0;
-  top: 0
+.Smp2RewardCard .Smp2RewardText span {
+  font-size: .95rem
 }
 
-.CrosshairShapes.CrosshairSpreads [data-arm] {
-  transition: left .2s ease-out, top .2s ease-out
+@keyframes Smp2CardIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1rem)
+  }
 }
 
-.CrosshairShapes .CrosshairRing {
-  border-radius: 50%;
-  border-style: solid;
-  box-sizing: border-box
+@keyframes Smp2StepIn {
+  0% {
+    opacity: 0;
+    transform: translateY(.4rem)
+  }
+}
+
+@keyframes Smp2Pulse {
+  50% {
+    background-color: #ffb914
+  }
+}
+
+@keyframes Smp2RewardIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) scale(.7)
+  }
+}
+
+@keyframes Smp2RewardOut {
+  to {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-.8rem)
+  }
+}
+
+@keyframes Smp2Burst {
+  0% {
+    opacity: 1;
+    transform: scale(.3)
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(2.6)
+  }
+}
+
+@media(orientation:portrait)and (max-width:500px) {
+  .Smp2PathCard {
+    padding: .35rem .45rem;
+    width: 9.5rem
+  }
+
+  .Smp2PathCard .Smp2PathStep {
+    gap: .35rem
+  }
+
+  .Smp2PathCard .Smp2PathStep .Smp2PathStepIcon {
+    height: 1.6rem;
+    width: 1.6rem
+  }
+
+  .Smp2PathCard .Smp2PathStep .Smp2PathStepIcon .ItemWrapper {
+    height: 1.3rem;
+    width: 1.3rem
+  }
+
+  .Smp2PathCard .Smp2PathStep .Smp2PathStepText {
+    font-size: .8rem
+  }
+
+  .Smp2RewardCard {
+    min-width: 0;
+    width: 85vw
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .Smp2PathCard {
+    margin-bottom: .2rem;
+    padding: .25rem .4rem;
+    width: max(12rem, 130px)
+  }
+
+  .Smp2PathCard .Smp2PathSegments,
+  .Smp2PathCard .Smp2PathTitle {
+    display: none
+  }
+
+  .Smp2PathCard .Smp2PathStep .Smp2PathStepIcon {
+    height: 1.5rem;
+    width: 1.5rem
+  }
+
+  .Smp2PathCard .Smp2PathStep .Smp2PathStepIcon .ItemWrapper {
+    height: 1.2rem;
+    width: 1.2rem
+  }
+
+  .Smp2PathCard .Smp2PathStep .Smp2PathStepText {
+    font-size: max(.8rem, 10px)
+  }
+
+  .Smp2RewardCard {
+    min-width: 14rem;
+    top: 6%
+  }
 }

@@ -1,324 +1,105 @@
 export const id = 706;
 export const ids = [706];
 export const modules = {
-  67073: (FF, cF, IF) => {
-    IF.r(cF), IF.d(cF, {
-      WorldCodeAiOutOfUsage: () => fF
+  57975: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Sb
     });
-    var KF = IF(83),
-      sF = IF(1294),
-      AF = IF.n(sF),
-      uF = IF(1393),
-      iF = IF(1714),
-      bF = IF(2460),
-      oF = IF(1307),
-      rF = IF(1625),
-      GF = IF(56261),
-      kF = IF(56258),
-      QF = IF(1756),
-      YF = IF(1322),
-      zF = IF(4029);
-    const BF = new class {
-      constructor() {
-        this.unanswered = new Map
-      }
-      async buy(FF, cF) {
-        const IF = await YF.userContextManager.getCurrentUserContext(),
-          KF = this.unanswered.get(IF.whamm),
-          sF = (null === KF || void 0 === KF ? void 0 : KF.gems) === FF && KF.usagePointsPerGem === cF ? KF : {
-            purchaseId: crypto.randomUUID(),
-            gems: FF,
-            usagePointsPerGem: cF
-          };
-        let AF;
-        this.unanswered.set(IF.whamm, sF);
-        try {
-          AF = await QF.d.makeSocialApiRequest("/social/super-bot-xd/top-up", IF, sF, {
-            retries: 2
-          })
-        } catch (uF) {
-          console.warn("AI Helper: a Super Bot.xd top-up got no answer", uF), AF = {
-            outcome: "unreachable"
-          }
-        }
-        switch ("failed" !== AF.outcome && "unreachable" !== AF.outcome && this.unanswered.get(IF.whamm) === sF && this.unanswered.delete(IF.whamm), AF.outcome) {
-          case "toppedUp": {
-            zF.premiumCurrencyWalletStore.refresh();
-            const FF = await GF.I.refresh({
-              fresh: !0
-            });
-            return {
-              ...AF,
-              usageLeft: null === FF ? null : (0, GF.E)(FF)
-            }
-          }
-          case "notEnoughGems":
-            await zF.premiumCurrencyWalletStore.refresh();
-            break;
-          case "rateChanged":
-            await GF.I.refresh({
-              fresh: !0
-            });
-            break;
-          case "failed":
-          case "unreachable":
-            zF.premiumCurrencyWalletStore.refresh(), GF.I.refresh()
-        }
-        return AF
-      }
-    };
-    var JF = IF(56290),
-      SF = IF(1955),
-      VF = IF(3722),
-      tF = IF(1490);
-    const RF = {
-      rateChanged: "superBotXdTopUp:rateChanged",
-      failed: "superBotXdTopUp:failed",
-      unreachable: "superBotXdTopUp:unreachable"
-    };
-
-    function pF(FF) {
-      let {
-        title: cF,
-        typedGems: IF,
-        usagePointsPerGem: sF,
-        topUp: bF,
-        extraButton: oF,
-        onToppedUp: rF,
-        onNotEnoughGems: GF
-      } = FF;
-      const {
-        t: QF
-      } = (0, uF.F)(), YF = (0, zF.usePremiumCurrencyBalance)(), BF = (0, KF.useRef)(null), [JF, pF] = (0, KF.useState)(null === IF ? null : String(IF)), fF = null !== JF && void 0 !== JF ? JF : String(function(FF) {
-        return Math.max(kF.k, Math.min(100, null !== FF && void 0 !== FF ? FF : 100))
-      }(YF));
-      (0, KF.useEffect)((() => {
-        null === JF && null !== YF && null !== BF.current && (BF.current.value = fF, pF(fF))
-      }), [JF, YF, fF]);
-      const [MF, eF] = (0, KF.useState)(!1), [DF, LF] = (0, KF.useState)(null), CF = function(FF) {
-        return /^\d+$/.test(FF.trim()) ? Number(FF.trim()) : 0
-      }(fF), xF = CF < kF.k, aF = async () => {
-        if (xF || null === sF || MF) return;
-        eF(!0), LF(null), pF(fF);
-        const FF = await bF.buy(CF, sF);
-        switch (eF(!1), FF.outcome) {
-          case "toppedUp":
-            return void rF(FF.usageLeft);
-          case "notEnoughGems":
-            return void GF(CF);
-          default:
-            LF(FF.outcome)
-        }
-      };
-      return (0, tF.jsxs)("div", {
-        className: "WorldCodeAiTopUp",
-        children: [(0, tF.jsxs)("div", {
-          className: "WorldCodeAiTopUpHead",
-          children: [(0, tF.jsx)("span", {
-            className: "WorldCodeAiTopUpTitle",
-            children: cF
-          }), (0, tF.jsxs)("span", {
-            className: "WorldCodeAiTopUpBalance",
-            children: [QF("superBotXdTopUp:youHave"), " ", (0, tF.jsx)(VF.e, {
-              className: "WorldCodeAiGemAmount",
-              amount: YF
-            })]
-          })]
-        }), (0, tF.jsxs)("div", {
-          className: "WorldCodeAiTopUpEntry",
-          children: [(0, tF.jsx)(VF.h, {
-            className: "WorldCodeAiTopUpGem"
-          }), (0, tF.jsx)(SF.b, {
-            domRef: BF,
-            className: "WorldCodeAiTopUpInput",
-            inputMode: "numeric",
-            maxLength: 9,
-            defaultValue: fF,
-            ariaLabel: QF("superBotXdTopUp:gemsToSpend"),
-            onValueChange: FF => {
-              pF(FF), LF(null)
-            },
-            onEnter: () => {
-              aF()
-            }
-          }), null !== sF && (0, tF.jsx)("span", {
-            className: "WorldCodeAiTopUpPreview",
-            children: QF("superBotXdTopUp:usagePreview", {
-              usage: (qF = CF * sF, (Math.round(100 * qF) / 100).toLocaleString())
-            })
-          })]
-        }), (0, tF.jsx)("div", {
-          className: AF()("WorldCodeAiTopUpRule", xF && "WorldCodeAiTopUpRule-warning"),
-          children: QF("superBotXdTopUp:rule", {
-            min: kF.k
-          })
-        }), null === sF && (0, tF.jsx)("div", {
-          className: "WorldCodeAiTopUpProblem",
-          children: QF("superBotXdTopUp:notSold")
-        }), null !== DF && null !== sF && (0, tF.jsx)("div", {
-          className: "WorldCodeAiTopUpProblem",
-          children: QF(RF[DF])
-        }), (0, tF.jsxs)("div", {
-          className: "WorldCodeAiTopUpButtons",
-          children: [oF, (0, tF.jsx)(iF.m, {
-            className: "WorldCodeAiTopUpBuy",
-            disabled: xF || null === sF,
-            loading: MF,
-            padDefaultFocus: !0,
-            analyticsClick: {
-              id: "ai_helper.super_bot_top_up"
-            },
-            onClick: () => {
-              aF()
-            },
-            children: (0, tF.jsxs)("span", {
-              className: AF()("WorldCodeAiTopUpBuyLabel", MF && "WorldCodeAiTopUpBuyLabel-hidden"),
-              children: [QF("superBotXdTopUp:topUp"), (0, tF.jsx)("span", {
-                children: "\xb7"
-              }), (0, tF.jsx)(VF.e, {
-                amount: CF
-              })]
-            })
-          })]
-        })]
-      });
-      var qF
-    }
-    IF(67079);
-
-    function fF(FF) {
-      var cF;
-      let {
-        kind: IF,
-        typedGems: sF,
-        onGetHyperRank: kF,
-        onNotEnoughGems: QF,
-        onUseBotXd: YF,
-        onAsk: zF
-      } = FF;
-      const {
-        t: SF
-      } = (0, uF.F)(), VF = (0, GF.J)(), {
-        status: RF,
-        canBuySuperRank: fF
-      } = VF, MF = "ok" === (null === (cF = (0, JF.s)()) || void 0 === cF ? void 0 : cF.availability), eF = (0, oF.k)(), [DF, LF] = (0, KF.useState)(null);
-      if (null !== DF) return (0, tF.jsxs)("div", {
-        className: "WorldCodeAiOutOfUsage",
-        children: [(0, tF.jsxs)("div", {
-          className: "WorldCodeAiOutOfUsageDone",
-          children: [(0, tF.jsx)(rF.b, {
-            name: "check",
-            className: "WorldCodeAiOutOfUsageDoneIcon"
-          }), (0, tF.jsx)("span", {
-            children: null === DF.usageLeft ? SF("superBotXdTopUp:doneNoCount") : SF("superBotXdTopUp:done", {
-              left: DF.usageLeft
-            })
-          })]
-        }), (0, tF.jsx)(iF.m, {
-          className: "WorldCodeAiOutOfUsageButton",
-          padDefaultFocus: !0,
-          onClick: zF,
-          children: SF("superBotXdTopUp:ask")
-        })]
-      });
-      const CF = (0, GF.B)(RF, VF),
-        xF = (FF, cF) => (0, tF.jsx)(pF, {
-          title: FF,
-          typedGems: sF,
-          usagePointsPerGem: CF ? RF.usagePointsPerGem : null,
-          topUp: BF,
-          onToppedUp: FF => {
-            LF({
-              usageLeft: FF
-            })
-          },
-          onNotEnoughGems: QF,
-          extraButton: cF && aF
-        }),
-        aF = MF && (0, tF.jsx)(iF.h, {
-          analyticsClick: {
-            id: "ai_helper.super_bot_use_bot_xd"
-          },
-          onClick: YF,
-          children: SF("superBotXdTopUp:useBotXd")
-        }),
-        qF = (0, tF.jsxs)(iF.q, {
-          className: "WorldCodeAiOutOfUsageButton",
-          analyticsClick: {
-            id: "ai_helper.super_bot_get_hyper_rank"
-          },
-          onClick: kF,
-          children: [(0, tF.jsx)(bF.e, {}), " ", SF("homePage:getHyperRank")]
-        }),
-        PF = "outOfUsage" === IF && !1 === (null === RF || void 0 === RF ? void 0 : RF.isSuper) && !0 === fF,
-        TF = PF && CF,
-        dF = null !== RF && void 0 !== RF && RF.isSuper ? (0, GF.A)(RF.resetsAt, Date.now()) : null;
-      return (0, tF.jsxs)("div", {
-        className: AF()("WorldCodeAiOutOfUsage", TF && !eF && "WorldCodeAiOutOfUsage-columns"),
-        children: [PF && (0, tF.jsx)("p", {
-          className: "WorldCodeAiOutOfUsageText",
-          children: SF("noUsageLeft" === RF.availability ? "superBotXdTopUp:outOfUsage" : "superBotXdTopUp:getUsage")
-        }), PF && eF && (0, tF.jsxs)(tF.Fragment, {
-          children: [(0, tF.jsxs)("div", {
-            className: "WorldCodeAiOutOfUsageHyper",
-            children: [qF, (0, tF.jsx)("span", {
-              className: "WorldCodeAiOutOfUsageMuted",
-              children: SF("superBotXdTopUp:hyperRankPitch")
-            })]
-          }), TF && (0, tF.jsxs)(tF.Fragment, {
-            children: [(0, tF.jsx)("div", {
-              className: "WorldCodeAiOutOfUsageOr",
-              children: SF("superBotXdTopUp:or")
-            }), xF(SF("superBotXdTopUp:topUpWithGems"), !1)]
-          })]
-        }), PF && !eF && (0, tF.jsxs)("div", {
-          className: "WorldCodeAiOutOfUsageColumns",
-          children: [(0, tF.jsxs)("div", {
-            className: "WorldCodeAiOutOfUsageColumn",
-            children: [(0, tF.jsxs)("div", {
-              className: "WorldCodeAiOutOfUsageColumnTitle",
-              children: [(0, tF.jsx)(bF.e, {}), " ", SF("homePage:hyperRank")]
-            }), (0, tF.jsx)("span", {
-              className: "WorldCodeAiOutOfUsageMuted",
-              children: SF("superBotXdTopUp:hyperRankPitch")
-            }), (0, tF.jsx)("div", {
-              className: "WorldCodeAiOutOfUsageColumnFoot",
-              children: qF
-            })]
-          }), TF && (0, tF.jsxs)(tF.Fragment, {
-            children: [(0, tF.jsx)("div", {
-              className: "WorldCodeAiOutOfUsageOr WorldCodeAiOutOfUsageOr-vertical",
-              children: SF("superBotXdTopUp:or")
-            }), (0, tF.jsx)("div", {
-              className: "WorldCodeAiOutOfUsageColumn",
-              children: xF(SF("superBotXdTopUp:superGems"), !1)
-            })]
-          })]
-        }), PF && MF && (0, tF.jsx)("div", {
-          className: "WorldCodeAiOutOfUsageButton",
-          children: aF
-        }), "topUp" === IF && xF(SF("superBotXdTopUp:topUpTitle"), !1), !PF && "outOfUsage" === IF && (0, tF.jsxs)(tF.Fragment, {
-          children: [(0, tF.jsx)("div", {
-            className: "WorldCodeAiOutOfUsageTitle SmallTextBold",
-            children: SF("superBotXdTopUp:outOfUsageTitle")
-          }), (0, tF.jsxs)("div", {
-            className: "WorldCodeAiOutOfUsageCard",
-            children: [(0, tF.jsx)(rF.b, {
-              name: "hourglass"
-            }), (0, tF.jsxs)("div", {
-              className: "WorldCodeAiOutOfUsageCardText",
-              children: [(0, tF.jsx)("b", {
-                children: SF(null !== RF && void 0 !== RF && RF.isSuper ? "superBotXdTopUp:weekUsedUp" : "superBotXdTopUp:outOfUsage")
-              }), null !== dF && (0, tF.jsx)("span", {
-                children: dF
-              })]
-            })]
-          }), xF(SF("superBotXdTopUp:topUpWithGems"), !0)]
-        })]
-      })
+    var Yb = Qb(44028);
+    const Vb = "clipPlaneVertex",
+      Hb = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
+    Yb.e.IncludesShadersStoreWGSL[Vb] || (Yb.e.IncludesShadersStoreWGSL[Vb] = Hb);
+    const Sb = {
+      name: Vb,
+      shader: Hb
     }
   },
-  67079: () => {}
+  57888: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb
+    });
+    var Yb = Qb(44028);
+    const Vb = "clipPlaneVertexDeclaration",
+      Hb = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
+    Yb.e.IncludesShadersStoreWGSL[Vb] || (Yb.e.IncludesShadersStoreWGSL[Vb] = Hb);
+    const Sb = {
+      name: Vb,
+      shader: Hb
+    }
+  },
+  57982: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb
+    });
+    var Yb = Qb(44028);
+    const Vb = "fogVertex",
+      Hb = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
+    Yb.e.IncludesShadersStoreWGSL[Vb] || (Yb.e.IncludesShadersStoreWGSL[Vb] = Hb);
+    const Sb = {
+      name: Vb,
+      shader: Hb
+    }
+  },
+  57896: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Sb
+    });
+    var Yb = Qb(44028);
+    const Vb = "fogVertexDeclaration",
+      Hb = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
+    Yb.e.IncludesShadersStoreWGSL[Vb] || (Yb.e.IncludesShadersStoreWGSL[Vb] = Hb);
+    const Sb = {
+      name: Vb,
+      shader: Hb
+    }
+  },
+  57911: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb
+    });
+    var Yb = Qb(44028);
+    const Vb = "logDepthDeclaration",
+      Hb = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
+    Yb.e.IncludesShadersStoreWGSL[Vb] || (Yb.e.IncludesShadersStoreWGSL[Vb] = Hb);
+    const Sb = {
+      name: Vb,
+      shader: Hb
+    }
+  },
+  57998: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb
+    });
+    var Yb = Qb(44028);
+    const Vb = "logDepthVertex",
+      Hb = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
+    Yb.e.IncludesShadersStoreWGSL[Vb] || (Yb.e.IncludesShadersStoreWGSL[Vb] = Hb);
+    const Sb = {
+      name: Vb,
+      shader: Hb
+    }
+  },
+  68100: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      particlesVertexShaderWGSL: () => Xb
+    });
+    var Yb = Qb(44028),
+      Vb = Qb(57888),
+      Hb = Qb(57896),
+      Sb = Qb(57911),
+      rb = Qb(57975),
+      fb = Qb(57982),
+      mb = Qb(57998);
+    const Ab = "particlesVertexShader",
+      Fb = "attribute position: vec3f;attribute color: vec4f;attribute angle: f32;attribute size: vec2f;\n#ifdef ANIMATESHEET\nattribute cellIndex: f32;\n#endif\n#ifndef BILLBOARD\nattribute direction: vec3f;\n#endif\n#ifdef BILLBOARDSTRETCHED\nattribute direction: vec3f;\n#endif\n#ifdef RAMPGRADIENT\nattribute remapData: vec4f;\n#endif\nattribute offset: vec2f;uniform view: mat4x4f;uniform projection: mat4x4f;uniform translationPivot: vec2f;\n#ifdef PREPASS\nuniform cameraInfo: vec2f;\n#if defined(LOCAL) && defined(PREPASS_LOCAL_POSITION)\nuniform inverseEmitterWM: mat4x4f;uniform geometryWorldOffset: vec3f;\n#endif\n#ifdef PREPASS_POSITION\nvarying vGeometryPositionW: vec3f;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vGeometryNormalW: vec3f;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vGeometryNormalV: vec3f;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvarying vPosition: vec3f;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vViewPos: vec3f;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying vNormViewDepth: f32;\n#endif\n#endif\n#ifdef ANIMATESHEET\nuniform particlesInfos: vec3f; \n#endif\nvarying vUV: vec2f;varying vColor: vec4f;\n#ifdef POSITIONW_AS_VARYING\nvarying vPositionW: vec3f;\n#endif\n#ifdef RAMPGRADIENT\nvarying remapRanges: vec4f;\n#endif\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\nuniform invView: mat4x4f;\n#endif\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<logDepthDeclaration>\n#ifdef BILLBOARD\nuniform eyePosition: vec3f;\n#endif\nfn rotate(yaxis: vec3f,rotatedCorner: vec3f)->vec3f {var xaxis: vec3f=normalize(cross( vec3f(0.,1.0,0.),yaxis));var zaxis: vec3f=normalize(cross(yaxis,xaxis));var row0: vec3f= vec3f(xaxis.x,xaxis.y,xaxis.z);var row1: vec3f= vec3f(yaxis.x,yaxis.y,yaxis.z);var row2: vec3f= vec3f(zaxis.x,zaxis.y,zaxis.z);var rotMatrix: mat3x3f= mat3x3f(row0,row1,row2);var alignedCorner: vec3f=rotMatrix*rotatedCorner;return vertexInputs.position+alignedCorner;}\n#ifdef BILLBOARDSTRETCHED\nfn rotateAlign(toCamera: vec3f,rotatedCorner: vec3f)->vec3f {var normalizedToCamera: vec3f=normalize(toCamera);var normalizedCrossDirToCamera: vec3f=normalize(cross(normalize(vertexInputs.direction),normalizedToCamera));var row0: vec3f= vec3f(normalizedCrossDirToCamera.x,normalizedCrossDirToCamera.y,normalizedCrossDirToCamera.z);var row2: vec3f= vec3f(normalizedToCamera.x,normalizedToCamera.y,normalizedToCamera.z);\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvar row1: vec3f=normalize(vertexInputs.direction);\n#else\nvar crossProduct: vec3f=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));var row1: vec3f= vec3f(crossProduct.x,crossProduct.y,crossProduct.z);\n#endif\nvar rotMatrix: mat3x3f= mat3x3f(row0,row1,row2);var alignedCorner: vec3f=rotMatrix*rotatedCorner;return vertexInputs.position+alignedCorner;}\nfn stretchedNormal(toCamera: vec3f,stretchDirection: vec3f)->vec3f {let normalizedToCamera: vec3f=normalize(toCamera);let normalizedCrossDirToCamera: vec3f=normalize(cross(normalize(stretchDirection),normalizedToCamera));\n#ifdef BILLBOARDSTRETCHED_LOCAL\nlet row1: vec3f=normalize(stretchDirection);\n#else\nlet row1: vec3f=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));\n#endif\nreturn normalize(cross(normalizedCrossDirToCamera,row1));}\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvar cornerPos: vec2f;var vPositionW: vec3f;\n#ifdef PREPASS\nvar geometryNormalW: vec3f;\n#endif\ncornerPos=( vec2f(vertexInputs.offset.x-0.5,vertexInputs.offset.y -0.5)-uniforms.translationPivot)*vertexInputs.size;\n#ifdef BILLBOARD\nvar rotatedCorner: vec3f;\n#ifdef BILLBOARDY\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.z=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.y=0.;var yaxis: vec3f=vertexInputs.position-uniforms.eyePosition;yaxis.y=0.;vPositionW=rotate(normalize(yaxis),rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=normalize(yaxis);\n#endif\nvar viewPos: vec3f=(uniforms.view* vec4f(vPositionW,1.0)).xyz;\n#elif defined(BILLBOARDSTRETCHED)\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.y=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.z=0.;var toCamera: vec3f=vertexInputs.position-uniforms.eyePosition;vPositionW=rotateAlign(toCamera,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=stretchedNormal(toCamera,vertexInputs.direction);\n#endif\nvar viewPos: vec3f=(uniforms.view* vec4f(vPositionW,1.0)).xyz;\n#else\nrotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.y=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.z=0.;var viewPos: vec3f=(uniforms.view* vec4f(vertexInputs.position,1.0)).xyz+rotatedCorner;vPositionW=(uniforms.invView* vec4f(viewPos,1)).xyz;\n#ifdef PREPASS\ngeometryNormalW=normalize((uniforms.invView*vec4f(0.0,0.0,1.0,0.0)).xyz);\n#endif\n#endif\n#ifdef RAMPGRADIENT\nvertexOutputs.remapRanges=vertexInputs.remapData;\n#endif\nvertexOutputs.position=uniforms.projection* vec4f(viewPos,1.0);\n#else\nvar rotatedCorner: vec3f;rotatedCorner.x=cornerPos.x*cos(vertexInputs.angle)-cornerPos.y*sin(vertexInputs.angle)+uniforms.translationPivot.x;rotatedCorner.z=cornerPos.x*sin(vertexInputs.angle)+cornerPos.y*cos(vertexInputs.angle)+uniforms.translationPivot.y;rotatedCorner.y=0.;var yaxis: vec3f=normalize(vertexInputs.direction);vPositionW=rotate(yaxis,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=yaxis;\n#endif\nvertexOutputs.position=uniforms.projection*uniforms.view* vec4f(vPositionW,1.0);\n#endif\nvertexOutputs.vColor=vertexInputs.color;\n#ifdef ANIMATESHEET\nvar rowOffset: f32=floor(vertexInputs.cellIndex*uniforms.particlesInfos.z);var columnOffset: f32=vertexInputs.cellIndex-rowOffset/uniforms.particlesInfos.z;var uvScale: vec2f=uniforms.particlesInfos.xy;var uvOffset: vec2f= vec2f(vertexInputs.offset.x ,1.0-vertexInputs.offset.y);vertexOutputs.vUV=(uvOffset+ vec2f(columnOffset,rowOffset))*uvScale;\n#else\nvertexOutputs.vUV=vertexInputs.offset;\n#endif\n#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6) || defined(FOG)\nvar worldPos: vec4f= vec4f(vPositionW,1.0);\n#endif\n#ifdef POSITIONW_AS_VARYING\nvertexOutputs.vPositionW=vPositionW;\n#endif\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<logDepthVertex>\n#ifdef PREPASS\nlet geometryViewPosition: vec4f=uniforms.view*vec4f(vPositionW,1.0);\n#if defined(PREPASS_NORMAL) || defined(PREPASS_WORLD_NORMAL)\nvar geometryNormalV=normalize((uniforms.view*vec4f(geometryNormalW,0.0)).xyz);let geometryViewDirection=select(vec3f(0.0,0.0,geometryViewPosition.z),geometryViewPosition.xyz,uniforms.projection[3][3]==0.0);if (dot(geometryNormalV,geometryViewDirection)>0.0) {geometryNormalV=-geometryNormalV;geometryNormalW=-geometryNormalW;}\n#endif\n#ifdef PREPASS_POSITION\nvertexOutputs.vGeometryPositionW=vPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvertexOutputs.vGeometryNormalW=normalize(geometryNormalW);\n#endif\n#ifdef PREPASS_NORMAL\nvertexOutputs.vGeometryNormalV=geometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\n#ifdef LOCAL\nvar geometryRenderPosition=vPositionW;\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\ngeometryRenderPosition=vertexInputs.position+(uniforms.invView*vec4f(rotatedCorner,0.0)).xyz;\n#endif\nvertexOutputs.vPosition=(uniforms.inverseEmitterWM*vec4f(geometryRenderPosition-uniforms.geometryWorldOffset,1.0)).xyz;\n#else\nvertexOutputs.vPosition=vPositionW;\n#endif\n#endif\n#ifdef PREPASS_DEPTH\nvertexOutputs.vViewPos=geometryViewPosition.xyz;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvertexOutputs.vNormViewDepth=(geometryViewPosition.z-uniforms.cameraInfo.x)/(uniforms.cameraInfo.y-uniforms.cameraInfo.x);\n#endif\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    Yb.e.ShadersStoreWGSL[Ab] || (Yb.e.ShadersStoreWGSL[Ab] = Fb);
+    const wb = [Vb.c, Hb.b, Sb.d, rb.b, fb.d, mb.c];
+    for (const Gb of wb) Yb.e.IncludesShadersStoreWGSL[Gb.name] || (Yb.e.IncludesShadersStoreWGSL[Gb.name] = Gb.shader);
+    const Xb = {
+      name: Ab,
+      shader: Fb
+    }
+  }
 };
 Object.freeze(modules);
-for (const FF in modules) Object.freeze(modules[FF]);
+for (const bb in modules) Object.freeze(modules[bb]);
