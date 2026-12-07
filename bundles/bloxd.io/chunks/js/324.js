@@ -1,369 +1,1294 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  56497: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => ks
+  44625: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Yb
     });
-    class ks {}
-    ks.AUTOSAMPLERSUFFIX = "Sampler", ks.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", ks.ALPHA_DISABLE = 0, ks.ALPHA_ADD = 1, ks.ALPHA_COMBINE = 2, ks.ALPHA_SUBTRACT = 3, ks.ALPHA_MULTIPLY = 4, ks.ALPHA_MAXIMIZED = 5, ks.ALPHA_ONEONE = 6, ks.ALPHA_PREMULTIPLIED = 7, ks.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, ks.ALPHA_INTERPOLATE = 9, ks.ALPHA_SCREENMODE = 10, ks.ALPHA_ONEONE_ONEONE = 11, ks.ALPHA_ALPHATOCOLOR = 12, ks.ALPHA_REVERSEONEMINUS = 13, ks.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, ks.ALPHA_ONEONE_ONEZERO = 15, ks.ALPHA_EXCLUSION = 16, ks.ALPHA_LAYER_ACCUMULATE = 17, ks.ALPHA_MIN = 18, ks.ALPHA_MAX = 19, ks.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, ks.ALPHA_REPLACE_COLOR = 21, ks.ALPHA_EQUATION_ADD = 0, ks.ALPHA_EQUATION_SUBSTRACT = 1, ks.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, ks.ALPHA_EQUATION_MAX = 3, ks.ALPHA_EQUATION_MIN = 4, ks.ALPHA_EQUATION_DARKEN = 5, ks.DELAYLOADSTATE_NONE = 0, ks.DELAYLOADSTATE_LOADED = 1, ks.DELAYLOADSTATE_LOADING = 2, ks.DELAYLOADSTATE_NOTLOADED = 4, ks.NEVER = 512, ks.ALWAYS = 519, ks.LESS = 513, ks.EQUAL = 514, ks.LEQUAL = 515, ks.GREATER = 516, ks.GEQUAL = 518, ks.NOTEQUAL = 517, ks.KEEP = 7680, ks.ZERO = 0, ks.REPLACE = 7681, ks.INCR = 7682, ks.DECR = 7683, ks.INVERT = 5386, ks.INCR_WRAP = 34055, ks.DECR_WRAP = 34056, ks.TEXTURE_CLAMP_ADDRESSMODE = 0, ks.TEXTURE_WRAP_ADDRESSMODE = 1, ks.TEXTURE_MIRROR_ADDRESSMODE = 2, ks.TEXTURE_REPETITION_NONE = 0, ks.TEXTURE_REPETITION_NOISE_BLEND = 1, ks.TEXTURE_REPETITION_HEX_TILING = 2, ks.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, ks.TEXTURE_REPETITION_VORONOI_BOMBING = 4, ks.TEXTURE_CREATIONFLAG_STORAGE = 1, ks.TEXTUREFORMAT_ALPHA = 0, ks.TEXTUREFORMAT_LUMINANCE = 1, ks.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, ks.TEXTUREFORMAT_RGB = 4, ks.TEXTUREFORMAT_RGBA = 5, ks.TEXTUREFORMAT_RED = 6, ks.TEXTUREFORMAT_R = 6, ks.TEXTUREFORMAT_R16_UNORM = 33322, ks.TEXTUREFORMAT_RG16_UNORM = 33324, ks.TEXTUREFORMAT_RGB16_UNORM = 32852, ks.TEXTUREFORMAT_RGBA16_UNORM = 32859, ks.TEXTUREFORMAT_R16_SNORM = 36760, ks.TEXTUREFORMAT_RG16_SNORM = 36761, ks.TEXTUREFORMAT_RGB16_SNORM = 36762, ks.TEXTUREFORMAT_RGBA16_SNORM = 36763, ks.TEXTUREFORMAT_RG = 7, ks.TEXTUREFORMAT_RED_INTEGER = 8, ks.TEXTUREFORMAT_R_INTEGER = 8, ks.TEXTUREFORMAT_RG_INTEGER = 9, ks.TEXTUREFORMAT_RGB_INTEGER = 10, ks.TEXTUREFORMAT_RGBA_INTEGER = 11, ks.TEXTUREFORMAT_BGRA = 12, ks.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, ks.TEXTUREFORMAT_DEPTH32_FLOAT = 14, ks.TEXTUREFORMAT_DEPTH16 = 15, ks.TEXTUREFORMAT_DEPTH24 = 16, ks.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, ks.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, ks.TEXTUREFORMAT_STENCIL8 = 19, ks.TEXTUREFORMAT_UNDEFINED = 4294967295, ks.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, ks.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, ks.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, ks.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, ks.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, ks.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, ks.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, ks.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, ks.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, ks.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, ks.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, ks.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, ks.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, ks.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, ks.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, ks.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, ks.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, ks.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, ks.TEXTURETYPE_UNSIGNED_BYTE = 0, ks.TEXTURETYPE_UNSIGNED_INT = 0, ks.TEXTURETYPE_FLOAT = 1, ks.TEXTURETYPE_HALF_FLOAT = 2, ks.TEXTURETYPE_BYTE = 3, ks.TEXTURETYPE_SHORT = 4, ks.TEXTURETYPE_UNSIGNED_SHORT = 5, ks.TEXTURETYPE_INT = 6, ks.TEXTURETYPE_UNSIGNED_INTEGER = 7, ks.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, ks.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, ks.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, ks.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, ks.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, ks.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, ks.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, ks.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, ks.TEXTURETYPE_UNDEFINED = 16, ks.TEXTURE_2D = 3553, ks.TEXTURE_2D_ARRAY = 35866, ks.TEXTURE_CUBE_MAP = 34067, ks.TEXTURE_CUBE_MAP_ARRAY = 3735928559, ks.TEXTURE_3D = 32879, ks.TEXTURE_NEAREST_SAMPLINGMODE = 1, ks.TEXTURE_NEAREST_NEAREST = 1, ks.TEXTURE_BILINEAR_SAMPLINGMODE = 2, ks.TEXTURE_LINEAR_LINEAR = 2, ks.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, ks.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, ks.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, ks.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, ks.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, ks.TEXTURE_NEAREST_LINEAR = 7, ks.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, ks.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, ks.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, ks.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, ks.TEXTURE_LINEAR_NEAREST = 12, ks.TEXTURE_EXPLICIT_MODE = 0, ks.TEXTURE_SPHERICAL_MODE = 1, ks.TEXTURE_PLANAR_MODE = 2, ks.TEXTURE_CUBIC_MODE = 3, ks.TEXTURE_PROJECTION_MODE = 4, ks.TEXTURE_SKYBOX_MODE = 5, ks.TEXTURE_INVCUBIC_MODE = 6, ks.TEXTURE_EQUIRECTANGULAR_MODE = 7, ks.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, ks.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, ks.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, ks.TEXTURE_FILTERING_QUALITY_HIGH = 64, ks.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, ks.TEXTURE_FILTERING_QUALITY_LOW = 8, ks.SCALEMODE_FLOOR = 1, ks.SCALEMODE_NEAREST = 2, ks.SCALEMODE_CEILING = 3, ks.MATERIAL_TextureDirtyFlag = 1, ks.MATERIAL_LightDirtyFlag = 2, ks.MATERIAL_FresnelDirtyFlag = 4, ks.MATERIAL_AttributesDirtyFlag = 8, ks.MATERIAL_MiscDirtyFlag = 16, ks.MATERIAL_PrePassDirtyFlag = 32, ks.MATERIAL_ImageProcessingDirtyFlag = 64, ks.MATERIAL_AllDirtyFlag = 127, ks.MATERIAL_TriangleFillMode = 0, ks.MATERIAL_WireFrameFillMode = 1, ks.MATERIAL_PointFillMode = 2, ks.MATERIAL_PointListDrawMode = 3, ks.MATERIAL_LineListDrawMode = 4, ks.MATERIAL_LineLoopDrawMode = 5, ks.MATERIAL_LineStripDrawMode = 6, ks.MATERIAL_TriangleStripDrawMode = 7, ks.MATERIAL_TriangleFanDrawMode = 8, ks.MATERIAL_ClockWiseSideOrientation = 0, ks.MATERIAL_CounterClockWiseSideOrientation = 1, ks.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, ks.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, ks.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, ks.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, ks.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, ks.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, ks.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, ks.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, ks.ACTION_NothingTrigger = 0, ks.ACTION_OnPickTrigger = 1, ks.ACTION_OnLeftPickTrigger = 2, ks.ACTION_OnRightPickTrigger = 3, ks.ACTION_OnCenterPickTrigger = 4, ks.ACTION_OnPickDownTrigger = 5, ks.ACTION_OnDoublePickTrigger = 6, ks.ACTION_OnPickUpTrigger = 7, ks.ACTION_OnPickOutTrigger = 16, ks.ACTION_OnLongPressTrigger = 8, ks.ACTION_OnPointerOverTrigger = 9, ks.ACTION_OnPointerOutTrigger = 10, ks.ACTION_OnEveryFrameTrigger = 11, ks.ACTION_OnIntersectionEnterTrigger = 12, ks.ACTION_OnIntersectionExitTrigger = 13, ks.ACTION_OnKeyDownTrigger = 14, ks.ACTION_OnKeyUpTrigger = 15, ks.PARTICLES_BILLBOARDMODE_Y = 2, ks.PARTICLES_BILLBOARDMODE_ALL = 7, ks.PARTICLES_BILLBOARDMODE_STRETCHED = 8, ks.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, ks.MESHES_CULLINGSTRATEGY_STANDARD = 0, ks.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, ks.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, ks.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, ks.SCENELOADER_NO_LOGGING = 0, ks.SCENELOADER_MINIMAL_LOGGING = 1, ks.SCENELOADER_SUMMARY_LOGGING = 2, ks.SCENELOADER_DETAILED_LOGGING = 3, ks.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, ks.PREPASS_POSITION_TEXTURE_TYPE = 1, ks.PREPASS_VELOCITY_TEXTURE_TYPE = 2, ks.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, ks.PREPASS_COLOR_TEXTURE_TYPE = 4, ks.PREPASS_DEPTH_TEXTURE_TYPE = 5, ks.PREPASS_NORMAL_TEXTURE_TYPE = 6, ks.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, ks.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, ks.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, ks.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, ks.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, ks.PREPASS_ALBEDO_TEXTURE_TYPE = 12, ks.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, ks.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, ks.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, ks.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, ks.BUFFER_CREATIONFLAG_READ = 1, ks.BUFFER_CREATIONFLAG_WRITE = 2, ks.BUFFER_CREATIONFLAG_READWRITE = 3, ks.BUFFER_CREATIONFLAG_UNIFORM = 4, ks.BUFFER_CREATIONFLAG_VERTEX = 8, ks.BUFFER_CREATIONFLAG_INDEX = 16, ks.BUFFER_CREATIONFLAG_STORAGE = 32, ks.BUFFER_CREATIONFLAG_INDIRECT = 64, ks.RENDERPASS_MAIN = 0, ks.INPUT_ALT_KEY = 18, ks.INPUT_CTRL_KEY = 17, ks.INPUT_META_KEY1 = 91, ks.INPUT_META_KEY2 = 92, ks.INPUT_META_KEY3 = 93, ks.INPUT_SHIFT_KEY = 16, ks.SNAPSHOTRENDERING_STANDARD = 0, ks.SNAPSHOTRENDERING_FAST = 1, ks.PERSPECTIVE_CAMERA = 0, ks.ORTHOGRAPHIC_CAMERA = 1, ks.FOVMODE_VERTICAL_FIXED = 0, ks.FOVMODE_HORIZONTAL_FIXED = 1, ks.RIG_MODE_NONE = 0, ks.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, ks.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, ks.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, ks.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, ks.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, ks.RIG_MODE_VR = 20, ks.RIG_MODE_CUSTOM = 22, ks.MAX_SUPPORTED_UV_SETS = 6, ks.GL_ALPHA_EQUATION_ADD = 32774, ks.GL_ALPHA_EQUATION_MIN = 32775, ks.GL_ALPHA_EQUATION_MAX = 32776, ks.GL_ALPHA_EQUATION_SUBTRACT = 32778, ks.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, ks.GL_ALPHA_FUNCTION_SRC = 768, ks.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, ks.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, ks.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, ks.GL_ALPHA_FUNCTION_DST_ALPHA = 772, ks.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, ks.GL_ALPHA_FUNCTION_DST_COLOR = 774, ks.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, ks.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, ks.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, ks.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, ks.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, ks.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, ks.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, ks.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, ks.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, ks.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, ks.SnippetUrl = "https://snippet.babylonjs.com", ks.FOGMODE_NONE = 0, ks.FOGMODE_EXP = 1, ks.FOGMODE_EXP2 = 2, ks.FOGMODE_LINEAR = 3, ks.BYTE = 5120, ks.UNSIGNED_BYTE = 5121, ks.SHORT = 5122, ks.UNSIGNED_SHORT = 5123, ks.INT = 5124, ks.UNSIGNED_INT = 5125, ks.FLOAT = 5126, ks.HALF_FLOAT = 5131, ks.PositionKind = "position", ks.NormalKind = "normal", ks.TangentKind = "tangent", ks.UVKind = "uv", ks.UV2Kind = "uv2", ks.UV3Kind = "uv3", ks.UV4Kind = "uv4", ks.UV5Kind = "uv5", ks.UV6Kind = "uv6", ks.ColorKind = "color", ks.ColorInstanceKind = "instanceColor", ks.MatricesIndicesKind = "matricesIndices", ks.MatricesWeightsKind = "matricesWeights", ks.MatricesIndicesExtraKind = "matricesIndicesExtra", ks.MatricesWeightsExtraKind = "matricesWeightsExtra", ks.ANIMATIONTYPE_FLOAT = 0, ks.ANIMATIONTYPE_VECTOR3 = 1, ks.ANIMATIONTYPE_QUATERNION = 2, ks.ANIMATIONTYPE_MATRIX = 3, ks.ANIMATIONTYPE_COLOR3 = 4, ks.ANIMATIONTYPE_COLOR4 = 7, ks.ANIMATIONTYPE_VECTOR2 = 5, ks.ANIMATIONTYPE_SIZE = 6, ks.ShadowMinZ = 0, ks.ShadowMaxZ = 1e4, ks.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, ks.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
+    let Yb = !1
   },
-  56474: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => zs
+  44180: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Gb
     });
-    var ks = ts(43585),
-      os = ts(43588),
-      Es = ts(40170),
-      Ps = ts(43814),
-      Os = ts(43789);
-    let zs = (() => {
-      var ss;
-      let Cs, ts, zs, hs, ps = Ps.c,
-        xs = [];
-      return ss = class extends ps {
-        constructor() {
-          super(...arguments), this._position = (0, ks.k)(this, xs), this._needProjectionMatrixCompute = !0, this._viewMatrix = Es.b.Identity(), this._projectionMatrix = Es.b.Identity()
+    var Yb = Qb(44185),
+      Vb = Qb(44189),
+      Hb = Qb(40655),
+      Sb = Qb(40628),
+      rb = Qb(40647),
+      fb = Qb(41507),
+      mb = Qb(44197);
+    class Ab {
+      get wrapU() {
+        return this._wrapU
+      }
+      set wrapU(bb) {
+        this._wrapU = bb
+      }
+      get wrapV() {
+        return this._wrapV
+      }
+      set wrapV(bb) {
+        this._wrapV = bb
+      }
+      get coordinatesMode() {
+        return 0
+      }
+      get isCube() {
+        return !!this._texture && this._texture.isCube
+      }
+      set isCube(bb) {
+        this._texture && (this._texture.isCube = bb)
+      }
+      get is3D() {
+        return !!this._texture && this._texture.is3D
+      }
+      set is3D(bb) {
+        this._texture && (this._texture.is3D = bb)
+      }
+      get is2DArray() {
+        return !!this._texture && this._texture.is2DArray
+      }
+      set is2DArray(bb) {
+        this._texture && (this._texture.is2DArray = bb)
+      }
+      getClassName() {
+        return "ThinTexture"
+      }
+      static _IsRenderTargetWrapper(bb) {
+        return void 0 !== bb?.shareDepth
+      }
+      constructor(bb) {
+        this._wrapU = 1, this._wrapV = 1, this.wrapR = 1, this.anisotropicFilteringLevel = 4, this.delayLoadState = 0, this._texture = null, this._engine = null, this._cachedSize = mb.c.Zero(), this._cachedBaseSize = mb.c.Zero(), this._initialSamplingMode = 2, this._texture = Ab._IsRenderTargetWrapper(bb) ? bb.texture : bb, this._texture && (this._engine = this._texture.MG(), this.wrapU = this._texture._cachedWrapU ?? this.wrapU, this.wrapV = this._texture._cachedWrapV ?? this.wrapV, this.wrapR = this._texture._cachedWrapR ?? this.wrapR)
+      }
+      isReady() {
+        return 4 === this.delayLoadState ? (this.delayLoad(), !1) : !!this._texture && this._texture.isReady
+      }
+      delayLoad() {}
+      getInternalTexture() {
+        return this._texture
+      }
+      getSize() {
+        if (this._texture) {
+          if (this._texture.width) return this._cachedSize.width = this._texture.width, this._cachedSize.height = this._texture.height, this._cachedSize;
+          if (this._texture._size) return this._cachedSize.width = this._texture._size, this._cachedSize.height = this._texture._size, this._cachedSize
         }
-        _setPosition(ss) {
-          this._position = ss
+        return this._cachedSize
+      }
+      getBaseSize() {
+        return this.isReady() && this._texture ? this._texture._size ? (this._cachedBaseSize.width = this._texture._size, this._cachedBaseSize.height = this._texture._size, this._cachedBaseSize) : (this._cachedBaseSize.width = this._texture.baseWidth, this._cachedBaseSize.height = this._texture.baseHeight, this._cachedBaseSize) : (this._cachedBaseSize.width = 0, this._cachedBaseSize.height = 0, this._cachedBaseSize)
+      }
+      get samplingMode() {
+        return this._texture ? this._texture.samplingMode : this._initialSamplingMode
+      }
+      updateSamplingMode(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._texture && this._engine && this._engine.updateTextureSamplingMode(bb, this._texture, this._texture.generateMipMaps && Lb)
+      }
+      releaseInternalTexture() {
+        this._texture && (this._texture.dispose(), this._texture = null)
+      }
+      dispose() {
+        this._texture && (this.releaseInternalTexture(), this._engine = null)
+      }
+    }
+    var Fb, wb = Qb(44202),
+      Xb = Qb(44066);
+    let Gb = (() => {
+      var bb;
+      let Lb, Qb, mb, Fb, Xb, Gb, Tb, kb, ib, ab, lb, Nb, sb, xb, zb, Pb, gb, Jb, eb, Kb, pb, Mb, ob, jb, Ib, Eb = Ab,
+        Ob = [],
+        Bb = [],
+        hb = [],
+        tb = [],
+        Cb = [],
+        qb = [],
+        ub = [],
+        cb = [],
+        yb = [],
+        Wb = [],
+        Db = [],
+        Ub = [],
+        Zb = [],
+        nb = [],
+        vb = [],
+        Rb = [],
+        db = [],
+        bL = [],
+        LL = [],
+        QL = [],
+        YL = [],
+        VL = [],
+        HL = [],
+        SL = [],
+        rL = [],
+        fL = [],
+        mL = [],
+        AL = [],
+        FL = [],
+        wL = [],
+        XL = [];
+      return bb = class extends Eb {
+        set hasAlpha(bb) {
+          this._hasAlpha = bb
         }
-        get position() {
-          return this._position
+        get hasAlpha() {
+          return this._hasAlpha
         }
-        set position(ss) {
-          this._setPosition(ss)
+        set getAlphaFromRGB(bb) {
+          this._getAlphaFromRGB !== bb && (this._getAlphaFromRGB = bb, this._scene && this._scene.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))))
         }
-        _setDirection(ss) {
-          this._direction = ss
+        get getAlphaFromRGB() {
+          return this._getAlphaFromRGB
         }
-        get direction() {
-          return this._direction
+        set coordinatesIndex(bb) {
+          this._coordinatesIndex !== bb && (this._coordinatesIndex = bb, this._scene && this._scene.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))))
         }
-        set direction(ss) {
-          this._setDirection(ss)
+        get coordinatesIndex() {
+          return this._coordinatesIndex
         }
-        get shadowMinZ() {
-          return this._shadowMinZ
+        set coordinatesMode(bb) {
+          this._coordinatesMode !== bb && (this._coordinatesMode = bb, this._scene && this._scene.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))))
         }
-        set shadowMinZ(ss) {
-          this._shadowMinZ = ss, this.forceProjectionMatrixCompute()
+        get coordinatesMode() {
+          return this._coordinatesMode
         }
-        get shadowMaxZ() {
-          return this._shadowMaxZ
+        get wrapU() {
+          return this._wrapU
         }
-        set shadowMaxZ(ss) {
-          this._shadowMaxZ = ss, this.forceProjectionMatrixCompute()
+        set wrapU(bb) {
+          this._wrapU = bb
         }
-        computeTransformedInformation() {
-          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = Es.r.Zero()), Es.r.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = Es.r.Zero()), Es.r.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
+        get wrapV() {
+          return this._wrapV
         }
-        getDepthScale() {
-          return 50
+        set wrapV(bb) {
+          this._wrapV = bb
         }
-        getShadowDirection(ss) {
-          return this.transformedDirection ? this.transformedDirection : this.direction
+        get isCube() {
+          return this._texture ? this._texture.isCube : this._isCube
         }
-        getAbsolutePosition() {
-          return this.transformedPosition ? this.transformedPosition : this.position
+        set isCube(bb) {
+          this._texture ? this._texture.isCube = bb : this._isCube = bb
         }
-        setDirectionToTarget(ss) {
-          return this.direction = Es.r.Normalize(ss.subtract(this.position)), this.direction
+        get is3D() {
+          return !!this._texture && this._texture.is3D
         }
-        getRotation() {
-          this.direction.normalize();
-          const ss = Es.r.Cross(this.direction, Os.b.Y),
-            Cs = Es.r.Cross(ss, this.direction);
-          return Es.r.RotationFromAxis(ss, Cs, this.direction)
+        set is3D(bb) {
+          this._texture && (this._texture.is3D = bb)
         }
-        needCube() {
+        get is2DArray() {
+          return !!this._texture && this._texture.is2DArray
+        }
+        set is2DArray(bb) {
+          this._texture && (this._texture.is2DArray = bb)
+        }
+        get gammaSpace() {
+          return this._texture ? (null === this._texture._gammaSpace && (this._texture._gammaSpace = this._gammaSpace), this._texture._gammaSpace && !this._texture._useSRGBBuffer) : this._gammaSpace
+        }
+        set gammaSpace(bb) {
+          if (this._texture) {
+            if (this._texture._gammaSpace === bb) return;
+            this._texture._gammaSpace = bb
+          } else {
+            if (this._gammaSpace === bb) return;
+            this._gammaSpace = bb
+          }
+          this.N_()?.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this)))
+        }
+        get isRGBD() {
+          return null != this._texture && this._texture._isRGBD
+        }
+        set isRGBD(bb) {
+          bb !== this.isRGBD && (this._texture && (this._texture._isRGBD = bb), this.N_()?.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))))
+        }
+        get noMipmap() {
           return !1
         }
-        needProjectionMatrixCompute() {
-          return this._needProjectionMatrixCompute
+        get lodGenerationOffset() {
+          return this._texture ? this._texture._lodGenerationOffset : 0
         }
-        forceProjectionMatrixCompute() {
-          this._needProjectionMatrixCompute = !0
+        set lodGenerationOffset(bb) {
+          this._texture && (this._texture._lodGenerationOffset = bb)
         }
-        _initCache() {
-          super._initCache(), this._cache.position = Es.r.Zero()
+        get lodGenerationScale() {
+          return this._texture ? this._texture._lodGenerationScale : 0
         }
-        _isSynchronized() {
-          return !!this._cache.position.equals(this.position)
+        set lodGenerationScale(bb) {
+          this._texture && (this._texture._lodGenerationScale = bb)
         }
-        computeWorldMatrix(ss) {
-          return !ss && this.isSynchronized() ? (this._currentRenderId = this.JY().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.UW(this.position), this._worldMatrix || (this._worldMatrix = Es.b.Identity()), Es.b.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
+        get linearSpecularLOD() {
+          return !!this._texture && this._texture._linearSpecularLOD
         }
-        getDepthMinZ(ss) {
-          return void 0 !== this.shadowMinZ ? this.shadowMinZ : ss?.minZ || 0
+        set linearSpecularLOD(bb) {
+          this._texture && (this._texture._linearSpecularLOD = bb)
         }
-        getDepthMaxZ(ss) {
-          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : ss?.maxZ || 1e4
+        get irradianceTexture() {
+          return this._texture ? this._texture._irradianceTexture : null
         }
-        setShadowProjectionMatrix(ss, Cs, ts) {
-          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(Cs, ts, ss) : this._setDefaultShadowProjectionMatrix(ss, Cs, ts), this
+        set irradianceTexture(bb) {
+          this._texture && (this._texture._irradianceTexture = bb)
         }
-        _syncParentEnabledState() {
-          super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
+        get uid() {
+          return this._uid || (this._uid = (0, fb.b)()), this._uid
         }
-        getViewMatrix(ss) {
-          const Cs = Es.j.pH[0];
-          let ts = this.position;
-          this.computeTransformedInformation() && (ts = this.transformedPosition), Es.r.NormalizeToRef(this.getShadowDirection(ss), Cs), 1 === Math.abs(Es.r.Dot(Cs, Es.r.Up())) && (Cs.z = 1e-13);
-          const ks = Es.j.pH[1];
-          return ts.addToRef(Cs, ks), Es.b.LookAtLHToRef(ts, ks, Es.r.Up(), this._viewMatrix), this._viewMatrix
+        toString() {
+          return this.name
         }
-        getProjectionMatrix(ss, Cs) {
-          return this.setShadowProjectionMatrix(this._projectionMatrix, ss ?? this._viewMatrix, Cs ?? []), this._projectionMatrix
+        getClassName() {
+          return "BaseTexture"
+        }
+        set onDispose(bb) {
+          this._onDisposeObserver && this.x_.remove(this._onDisposeObserver), this._onDisposeObserver = this.x_.add(bb)
+        }
+        get isBlocking() {
+          return !0
+        }
+        get loadingError() {
+          return this._loadingError
+        }
+        get errorObject() {
+          return this._errorObject
+        }
+        constructor(Lb) {
+          let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          super(null), this.uniqueId = ((0, Yb.l)(this, Ob), (0, Yb.l)(this, Bb, void 0)), this.name = ((0, Yb.l)(this, hb), (0, Yb.l)(this, tb, void 0)), this.displayName = ((0, Yb.l)(this, Cb), (0, Yb.l)(this, qb, void 0)), this.metadata = ((0, Yb.l)(this, ub), (0, Yb.l)(this, cb, null)), this._internalMetadata = (0, Yb.l)(this, yb), this.reservedDataStore = null, this._hasAlpha = (0, Yb.l)(this, Wb, !1), this._getAlphaFromRGB = ((0, Yb.l)(this, Db), (0, Yb.l)(this, Ub, !1)), this.level = ((0, Yb.l)(this, Zb), (0, Yb.l)(this, nb, 1)), this._coordinatesIndex = ((0, Yb.l)(this, vb), (0, Yb.l)(this, Rb, 0)), this.optimizeUVAllocation = ((0, Yb.l)(this, db), (0, Yb.l)(this, bL, !0)), this._coordinatesMode = ((0, Yb.l)(this, LL), (0, Yb.l)(this, QL, 0)), this.wrapR = ((0, Yb.l)(this, YL), (0, Yb.l)(this, VL, 1)), this.anisotropicFilteringLevel = ((0, Yb.l)(this, HL), (0, Yb.l)(this, SL, bb.DEFAULT_ANISOTROPIC_FILTERING_LEVEL)), this._isCube = ((0, Yb.l)(this, rL), !1), this._gammaSpace = !0, this.invertZ = (0, Yb.l)(this, fL, !1), this.lodLevelInAlpha = ((0, Yb.l)(this, mL), (0, Yb.l)(this, AL, !1)), this._dominantDirection = ((0, Yb.l)(this, FL), null), this.isRenderTarget = (0, Yb.l)(this, wL, !1), this._prefiltered = ((0, Yb.l)(this, XL), !1), this._forceSerialize = !1, this.animations = [], this.x_ = new Hb.c, this._onDisposeObserver = null, this._scene = null, this._uid = null, this._parentContainer = null, this._loadingError = !1, Lb ? bb._IsScene(Lb) ? this._scene = Lb : this._engine = Lb : this._scene = rb.e.LastCreatedScene, this._scene && (this.uniqueId = this._scene.getUniqueId(), this._scene.addTexture(this), this._engine = this._scene.MG()), this._texture = Qb, this._uid = null
+        }
+        N_() {
+          return this._scene
+        }
+        _getEngine() {
+          return this._engine
+        }
+        getTextureMatrix() {
+          return Sb.c.IdentityReadOnly
+        }
+        getReflectionTextureMatrix() {
+          return Sb.c.IdentityReadOnly
+        }
+        getRefractionTextureMatrix() {
+          return this.getReflectionTextureMatrix()
+        }
+        isReadyOrNotBlocking() {
+          return !this.isBlocking || this.isReady() || this.loadingError
+        }
+        scale(bb) {}
+        get canRescale() {
+          return !1
+        }
+        _getFromCache(bb, Lb, Qb, Yb, Vb, Hb) {
+          const Sb = this._getEngine();
+          if (!Sb) return null;
+          const rb = Sb._getUseSRGBBuffer(!!Vb, Lb),
+            fb = Sb.getLoadedTexturesCache();
+          for (let mb = 0; mb < fb.length; mb++) {
+            const Sb = fb[mb];
+            if ((void 0 === Vb || rb === Sb._useSRGBBuffer) && (void 0 === Yb || Yb === Sb.invertY) && Sb.url === bb && Sb.generateMipMaps === !Lb && (!Qb || Qb === Sb.samplingMode) && (void 0 === Hb || Hb === Sb.isCube)) return Sb.incrementReferences(), Sb
+          }
+          return null
+        }
+        _rebuild() {}
+        clone() {
+          return null
+        }
+        get textureType() {
+          return this._texture && void 0 !== this._texture.type ? this._texture.type : 0
+        }
+        get textureFormat() {
+          return this._texture && void 0 !== this._texture.format ? this._texture.format : 5
+        }
+        _markAllSubMeshesAsTexturesDirty() {
+          const bb = this.N_();
+          bb && bb.markAllMaterialsAsDirty(1)
+        }
+        readPixels() {
+          let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+            Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            Yb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+            Hb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+            Sb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
+            rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Number.MAX_VALUE,
+            fb = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Number.MAX_VALUE;
+          if (!this._texture) return null;
+          const mb = this._getEngine();
+          if (!mb) return null;
+          const Ab = this.getSize();
+          let Fb = Ab.width,
+            wb = Ab.height;
+          0 !== Lb && (Fb /= Math.pow(2, Lb), wb /= Math.pow(2, Lb), Fb = Math.round(Fb), wb = Math.round(wb)), rb = Math.min(Fb, rb), fb = Math.min(wb, fb);
+          try {
+            return this._texture.isCube || this._texture.is2DArray ? mb._readTexturePixels(this._texture, rb, fb, bb, Lb, Qb, Yb, Vb, Hb, Sb) : mb._readTexturePixels(this._texture, rb, fb, -1, Lb, Qb, Yb, Vb, Hb, Sb)
+          } catch (Xb) {
+            return null
+          }
+        }
+        _readPixelsSync() {
+          let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+            Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            Yb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            Vb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+          if (!this._texture) return null;
+          const Hb = this.getSize();
+          let Sb = Hb.width,
+            rb = Hb.height;
+          const fb = this._getEngine();
+          if (!fb) return null;
+          0 != Lb && (Sb /= Math.pow(2, Lb), rb /= Math.pow(2, Lb), Sb = Math.round(Sb), rb = Math.round(rb));
+          try {
+            return this._texture.isCube ? fb._readTexturePixelsSync(this._texture, Sb, rb, bb, Lb, Qb, Yb, Vb) : fb._readTexturePixelsSync(this._texture, Sb, rb, -1, Lb, Qb, Yb, Vb)
+          } catch (mb) {
+            return null
+          }
+        }
+        get _lodTextureHigh() {
+          return this._texture ? this._texture._lodTextureHigh : null
+        }
+        get _lodTextureMid() {
+          return this._texture ? this._texture._lodTextureMid : null
+        }
+        get _lodTextureLow() {
+          return this._texture ? this._texture._lodTextureLow : null
+        }
+        dispose() {
+          if (this._scene) {
+            this._scene.stopAnimation && this._scene.stopAnimation(this), this._scene.removePendingData(this);
+            const bb = this._scene.textures.indexOf(this);
+            if (bb >= 0 && this._scene.textures.splice(bb, 1), this._scene.onTextureRemovedObservable.notifyObservers(this), this._scene = null, this._parentContainer) {
+              const bb = this._parentContainer.textures.indexOf(this);
+              bb > -1 && this._parentContainer.textures.splice(bb, 1), this._parentContainer = null
+            }
+          }
+          this.x_.notifyObservers(this), this.x_.clear(), this.metadata = null, super.dispose()
+        }
+        serialize() {
+          let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (!this.name && !bb) return null;
+          const Lb = wb.b.Serialize(this);
+          return wb.b.AppendSerializedAnimations(this, Lb), Lb
+        }
+        static WhenAllReady(bb, Lb) {
+          let Qb = bb.length;
+          if (0 !== Qb)
+            for (let Yb = 0; Yb < bb.length; Yb++) {
+              const Vb = bb[Yb];
+              if (Vb.isReady()) 0 === --Qb && Lb();
+              else {
+                const bb = Vb.onLoadObservable;
+                bb ? bb.addOnce((() => {
+                  0 === --Qb && Lb()
+                })) : 0 === --Qb && Lb()
+              }
+            } else Lb()
+        }
+        static _IsScene(bb) {
+          return "Scene" === bb.getClassName()
         }
       }, (() => {
-        const Es = "function" === typeof Symbol && Symbol.metadata ? Object.create(ps[Symbol.metadata] ?? null) : void 0;
-        Cs = [(0, os.A)()], ts = [(0, os.A)()], zs = [(0, os.C)()], hs = [(0, os.C)()], (0, ks.h)(ss, null, Cs, {
+        const Hb = "function" === typeof Symbol && Symbol.metadata ? Object.create(Eb[Symbol.metadata] ?? null) : void 0;
+        Lb = [(0, Vb.E)()], Qb = [(0, Vb.E)()], mb = [(0, Vb.E)()], Fb = [(0, Vb.E)()], Xb = [(0, Vb.E)("hasAlpha")], Gb = [(0, Vb.E)("getAlphaFromRGB")], Tb = [(0, Vb.E)()], kb = [(0, Vb.E)("coordinatesIndex")], ib = [(0, Vb.E)()], ab = [(0, Vb.E)("coordinatesMode")], lb = [(0, Vb.E)()], Nb = [(0, Vb.E)()], sb = [(0, Vb.E)()], xb = [(0, Vb.E)()], zb = [(0, Vb.E)()], Pb = [(0, Vb.E)()], gb = [(0, Vb.E)()], Jb = [(0, Vb.E)()], eb = [(0, Vb.E)()], Kb = [(0, Vb.E)()], pb = [(0, Vb.E)()], Mb = [(0, Vb.E)()], ob = [(0, Vb.E)()], jb = [(0, Vb.x)()], Ib = [(0, Vb.E)()], (0, Yb.i)(bb, null, lb, {
           kind: "getter",
-          name: "position",
+          name: "wrapU",
           static: !1,
           private: !1,
           access: {
-            has: ss => "position" in ss,
-            get: ss => ss.position
+            has: bb => "wrapU" in bb,
+            get: bb => bb.wrapU
           },
-          metadata: Es
-        }, null, xs), (0, ks.h)(ss, null, ts, {
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, Nb, {
           kind: "getter",
-          name: "direction",
+          name: "wrapV",
           static: !1,
           private: !1,
           access: {
-            has: ss => "direction" in ss,
-            get: ss => ss.direction
+            has: bb => "wrapV" in bb,
+            get: bb => bb.wrapV
           },
-          metadata: Es
-        }, null, xs), (0, ks.h)(ss, null, zs, {
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, zb, {
           kind: "getter",
-          name: "shadowMinZ",
+          name: "isCube",
           static: !1,
           private: !1,
           access: {
-            has: ss => "shadowMinZ" in ss,
-            get: ss => ss.shadowMinZ
+            has: bb => "isCube" in bb,
+            get: bb => bb.isCube
           },
-          metadata: Es
-        }, null, xs), (0, ks.h)(ss, null, hs, {
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, Pb, {
           kind: "getter",
-          name: "shadowMaxZ",
+          name: "is3D",
           static: !1,
           private: !1,
           access: {
-            has: ss => "shadowMaxZ" in ss,
-            get: ss => ss.shadowMaxZ
+            has: bb => "is3D" in bb,
+            get: bb => bb.is3D
           },
-          metadata: Es
-        }, null, xs), Es && Object.defineProperty(ss, Symbol.metadata, {
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, gb, {
+          kind: "getter",
+          name: "is2DArray",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "is2DArray" in bb,
+            get: bb => bb.is2DArray
+          },
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, Jb, {
+          kind: "getter",
+          name: "gammaSpace",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "gammaSpace" in bb,
+            get: bb => bb.gammaSpace
+          },
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, pb, {
+          kind: "getter",
+          name: "lodGenerationOffset",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "lodGenerationOffset" in bb,
+            get: bb => bb.lodGenerationOffset
+          },
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, Mb, {
+          kind: "getter",
+          name: "lodGenerationScale",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "lodGenerationScale" in bb,
+            get: bb => bb.lodGenerationScale
+          },
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, ob, {
+          kind: "getter",
+          name: "linearSpecularLOD",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "linearSpecularLOD" in bb,
+            get: bb => bb.linearSpecularLOD
+          },
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(bb, null, jb, {
+          kind: "getter",
+          name: "irradianceTexture",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "irradianceTexture" in bb,
+            get: bb => bb.irradianceTexture
+          },
+          metadata: Hb
+        }, null, Ob), (0, Yb.i)(null, null, Lb, {
+          kind: "field",
+          name: "uniqueId",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "uniqueId" in bb,
+            get: bb => bb.uniqueId,
+            set: (bb, Lb) => {
+              bb.uniqueId = Lb
+            }
+          },
+          metadata: Hb
+        }, Bb, hb), (0, Yb.i)(null, null, Qb, {
+          kind: "field",
+          name: "name",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "name" in bb,
+            get: bb => bb.name,
+            set: (bb, Lb) => {
+              bb.name = Lb
+            }
+          },
+          metadata: Hb
+        }, tb, Cb), (0, Yb.i)(null, null, mb, {
+          kind: "field",
+          name: "displayName",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "displayName" in bb,
+            get: bb => bb.displayName,
+            set: (bb, Lb) => {
+              bb.displayName = Lb
+            }
+          },
+          metadata: Hb
+        }, qb, ub), (0, Yb.i)(null, null, Fb, {
+          kind: "field",
+          name: "metadata",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "metadata" in bb,
+            get: bb => bb.metadata,
+            set: (bb, Lb) => {
+              bb.metadata = Lb
+            }
+          },
+          metadata: Hb
+        }, cb, yb), (0, Yb.i)(null, null, Xb, {
+          kind: "field",
+          name: "_hasAlpha",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "_hasAlpha" in bb,
+            get: bb => bb._hasAlpha,
+            set: (bb, Lb) => {
+              bb._hasAlpha = Lb
+            }
+          },
+          metadata: Hb
+        }, Wb, Db), (0, Yb.i)(null, null, Gb, {
+          kind: "field",
+          name: "_getAlphaFromRGB",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "_getAlphaFromRGB" in bb,
+            get: bb => bb._getAlphaFromRGB,
+            set: (bb, Lb) => {
+              bb._getAlphaFromRGB = Lb
+            }
+          },
+          metadata: Hb
+        }, Ub, Zb), (0, Yb.i)(null, null, Tb, {
+          kind: "field",
+          name: "level",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "level" in bb,
+            get: bb => bb.level,
+            set: (bb, Lb) => {
+              bb.level = Lb
+            }
+          },
+          metadata: Hb
+        }, nb, vb), (0, Yb.i)(null, null, kb, {
+          kind: "field",
+          name: "_coordinatesIndex",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "_coordinatesIndex" in bb,
+            get: bb => bb._coordinatesIndex,
+            set: (bb, Lb) => {
+              bb._coordinatesIndex = Lb
+            }
+          },
+          metadata: Hb
+        }, Rb, db), (0, Yb.i)(null, null, ib, {
+          kind: "field",
+          name: "optimizeUVAllocation",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "optimizeUVAllocation" in bb,
+            get: bb => bb.optimizeUVAllocation,
+            set: (bb, Lb) => {
+              bb.optimizeUVAllocation = Lb
+            }
+          },
+          metadata: Hb
+        }, bL, LL), (0, Yb.i)(null, null, ab, {
+          kind: "field",
+          name: "_coordinatesMode",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "_coordinatesMode" in bb,
+            get: bb => bb._coordinatesMode,
+            set: (bb, Lb) => {
+              bb._coordinatesMode = Lb
+            }
+          },
+          metadata: Hb
+        }, QL, YL), (0, Yb.i)(null, null, sb, {
+          kind: "field",
+          name: "wrapR",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "wrapR" in bb,
+            get: bb => bb.wrapR,
+            set: (bb, Lb) => {
+              bb.wrapR = Lb
+            }
+          },
+          metadata: Hb
+        }, VL, HL), (0, Yb.i)(null, null, xb, {
+          kind: "field",
+          name: "anisotropicFilteringLevel",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "anisotropicFilteringLevel" in bb,
+            get: bb => bb.anisotropicFilteringLevel,
+            set: (bb, Lb) => {
+              bb.anisotropicFilteringLevel = Lb
+            }
+          },
+          metadata: Hb
+        }, SL, rL), (0, Yb.i)(null, null, eb, {
+          kind: "field",
+          name: "invertZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "invertZ" in bb,
+            get: bb => bb.invertZ,
+            set: (bb, Lb) => {
+              bb.invertZ = Lb
+            }
+          },
+          metadata: Hb
+        }, fL, mL), (0, Yb.i)(null, null, Kb, {
+          kind: "field",
+          name: "lodLevelInAlpha",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "lodLevelInAlpha" in bb,
+            get: bb => bb.lodLevelInAlpha,
+            set: (bb, Lb) => {
+              bb.lodLevelInAlpha = Lb
+            }
+          },
+          metadata: Hb
+        }, AL, FL), (0, Yb.i)(null, null, Ib, {
+          kind: "field",
+          name: "isRenderTarget",
+          static: !1,
+          private: !1,
+          access: {
+            has: bb => "isRenderTarget" in bb,
+            get: bb => bb.isRenderTarget,
+            set: (bb, Lb) => {
+              bb.isRenderTarget = Lb
+            }
+          },
+          metadata: Hb
+        }, wL, XL), Hb && Object.defineProperty(bb, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Es
+          value: Hb
         })
-      })(), ss
-    })()
+      })(), bb.DEFAULT_ANISOTROPIC_FILTERING_LEVEL = 4, bb
+    })();
+    (Fb = Gb.prototype).forceSphericalPolynomialsRecompute ?? (Fb.forceSphericalPolynomialsRecompute = (0, Xb.e)("BaseTexture", "forceSphericalPolynomialsRecompute")), Object.getOwnPropertyDescriptor(Gb.prototype, "sphericalPolynomial") || Object.defineProperty(Gb.prototype, "sphericalPolynomial", (0, Xb.d)("BaseTexture", "sphericalPolynomial"))
   },
-  56491: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => os
+  44671: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => sb,
+      f: () => lb
     });
-    var ks = ts(44036);
-    class os extends ks.f {
-      constructor(ss, Cs, ts, os, Es) {
-        let Ps = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          Os = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          zs = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
-          hs = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
-          ps = arguments.length > 9 ? arguments[9] : void 0,
-          xs = arguments.length > 10 ? arguments[10] : void 0,
-          Ds = arguments.length > 11 ? arguments[11] : void 0,
-          qs = arguments.length > 12 ? arguments[12] : void 0;
-        super(null, Es, !Ps, Os, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, ps), this.format = os, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== hs || (zs = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== hs || (zs = 1), this._texture = this._engine.createRawTexture(ss, Cs, ts, os, Ps, Os, zs, null, hs, ps ?? 0, xs ?? !1, qs), this.wrapU = ks.f.CLAMP_ADDRESSMODE, this.wrapV = ks.f.CLAMP_ADDRESSMODE, this._waitingForData = !!Ds && !ss)
+    var Yb = Qb(44185),
+      Vb = Qb(44189),
+      Hb = Qb(40655),
+      Sb = Qb(40628),
+      rb = Qb(44180),
+      fb = Qb(40674),
+      mb = Qb(44066),
+      Ab = Qb(44076),
+      Fb = Qb(44297),
+      wb = Qb(41349),
+      Xb = Qb(44250);
+
+    function Gb(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const Yb = Lb.width,
+        Vb = Lb.height;
+      if (bb instanceof Float32Array) {
+        let Lb = bb.byteLength / bb.BYTES_PER_ELEMENT;
+        const Qb = new Uint8Array(Lb);
+        for (; --Lb >= 0;) {
+          let Yb = bb[Lb];
+          Yb < 0 ? Yb = 0 : Yb > 1 && (Yb = 1), Qb[Lb] = 255 * Yb
+        }
+        bb = Qb
       }
-      update(ss) {
-        this.updateMipLevel(ss, 0)
+      const Hb = document.createElement("canvas");
+      Hb.width = Yb, Hb.height = Vb;
+      const Sb = Hb.getContext("2d");
+      if (!Sb) return null;
+      const rb = Sb.createImageData(Yb, Vb);
+      if (rb.data.set(bb), Sb.putImageData(rb, 0, 0), Qb) {
+        const bb = document.createElement("canvas");
+        bb.width = Yb, bb.height = Vb;
+        const Lb = bb.getContext("2d");
+        return Lb ? (Lb.translate(0, Vb), Lb.scale(1, -1), Lb.drawImage(Hb, 0, 0), bb.toDataURL("image/png")) : null
       }
-      updateMipLevel(ss, Cs) {
-        this._getEngine().updateRawTexture(this._texture, ss, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, Cs), this._waitingForData = !1
+      return Hb.toDataURL("image/png")
+    }
+
+    function Tb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const Yb = bb.getInternalTexture();
+      if (!Yb) return null;
+      const Vb = bb._readPixelsSync(Lb, Qb);
+      return Vb ? Gb(Vb, bb.getSize(), Yb.invertY) : null
+    }
+    async function kb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const Yb = bb.getInternalTexture();
+      if (!Yb) return null;
+      const Vb = await bb.readPixels(Lb, Qb);
+      return Vb ? Gb(Vb, bb.getSize(), Yb.invertY) : null
+    }
+    var ib = Qb(44625),
+      ab = Qb(44202);
+    let lb = (() => {
+        var bb;
+        let Lb, Qb, Gb, lb, Nb, sb, xb, zb, Pb, gb, Jb, eb, Kb, pb = rb.e,
+          Mb = [],
+          ob = [],
+          jb = [],
+          Ib = [],
+          Eb = [],
+          Ob = [],
+          Bb = [],
+          hb = [],
+          tb = [],
+          Cb = [],
+          qb = [],
+          ub = [],
+          cb = [],
+          yb = [],
+          Wb = [],
+          Db = [],
+          Ub = [],
+          Zb = [],
+          nb = [],
+          vb = [],
+          Rb = [],
+          db = [],
+          bL = [],
+          LL = [],
+          QL = [];
+        return bb = class extends pb {
+          static _CreateVideoTexture(Lb, Qb, Yb) {
+            arguments.length > 5 && void 0 !== arguments[5] || bb.TRILINEAR_SAMPLINGMODE;
+            throw (0, mb.h)("VideoTexture")
+          }
+          get noMipmap() {
+            return this._noMipmap
+          }
+          get mimeType() {
+            return this._mimeType
+          }
+          set isBlocking(bb) {
+            this._isBlocking = bb
+          }
+          get isBlocking() {
+            return this._isBlocking
+          }
+          get invertY() {
+            return this._invertY
+          }
+          constructor(Lb, Qb, Vb, Sb) {
+            let rb, fb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : bb.TRILINEAR_SAMPLINGMODE,
+              mb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              Fb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              wb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              Xb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              Gb = arguments.length > 9 ? arguments[9] : void 0,
+              Tb = arguments.length > 10 ? arguments[10] : void 0,
+              kb = arguments.length > 11 ? arguments[11] : void 0,
+              ab = arguments.length > 12 ? arguments[12] : void 0,
+              lb = arguments.length > 13 ? arguments[13] : void 0;
+            super(Qb), this.url = ((0, Yb.l)(this, Mb), (0, Yb.l)(this, ob, null)), this.uOffset = ((0, Yb.l)(this, jb), (0, Yb.l)(this, Ib, 0)), this.vOffset = ((0, Yb.l)(this, Eb), (0, Yb.l)(this, Ob, 0)), this.uScale = ((0, Yb.l)(this, Bb), (0, Yb.l)(this, hb, 1)), this.vScale = ((0, Yb.l)(this, tb), (0, Yb.l)(this, Cb, 1)), this.uAng = ((0, Yb.l)(this, qb), (0, Yb.l)(this, ub, 0)), this.vAng = ((0, Yb.l)(this, cb), (0, Yb.l)(this, yb, 0)), this.wAng = ((0, Yb.l)(this, Wb), (0, Yb.l)(this, Db, 0)), this.uRotationCenter = ((0, Yb.l)(this, Ub), (0, Yb.l)(this, Zb, .5)), this.vRotationCenter = ((0, Yb.l)(this, nb), (0, Yb.l)(this, vb, .5)), this.wRotationCenter = ((0, Yb.l)(this, Rb), (0, Yb.l)(this, db, .5)), this.homogeneousRotationInUVTransform = ((0, Yb.l)(this, bL), (0, Yb.l)(this, LL, !1)), this.inspectableCustomProperties = ((0, Yb.l)(this, QL), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new Hb.c, this._isBlocking = !0, this.name = Lb || "", this.url = Lb;
+            let Nb = !1,
+              sb = null,
+              xb = !0;
+            "object" === typeof Vb && null !== Vb ? (rb = Vb.noMipmap ?? !1, Sb = Vb.invertY ?? !ib.d, fb = Vb.samplingMode ?? bb.TRILINEAR_SAMPLINGMODE, mb = Vb.onLoad ?? null, Fb = Vb.onError ?? null, wb = Vb.buffer ?? null, Xb = Vb.deleteBuffer ?? !1, Gb = Vb.format, Tb = Vb.mimeType, kb = Vb.loaderOptions, ab = Vb.creationFlags, Nb = Vb.useSRGBBuffer ?? !1, sb = Vb.internalTexture ?? null, xb = Vb.gammaSpace ?? xb, lb = Vb.forcedExtension ?? lb) : rb = !!Vb, this._gammaSpace = xb, this._noMipmap = rb, this._invertY = void 0 === Sb ? !ib.d : Sb, this._initialSamplingMode = fb, this._buffer = wb, this._deleteBuffer = Xb, this._mimeType = Tb, this._loaderOptions = kb, this._creationFlags = ab, this._useSRGBBuffer = Nb, this._forcedExtension = lb, void 0 !== Gb && (this._format = Gb);
+            const zb = this.N_(),
+              Pb = this._getEngine();
+            if (!Pb) return;
+            Pb.onBeforeTextureInitObservable.notifyObservers(this);
+            const gb = () => {
+                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), mb && mb(), !this.isBlocking && zb && zb.resetCachedMaterial()
+              },
+              Jb = (Lb, Qb) => {
+                this._loadingError = !0, this._errorObject = {
+                  message: Lb,
+                  exception: Qb
+                }, Fb && Fb(Lb, Qb), bb.OnTextureLoadErrorObservable.notifyObservers(this)
+              };
+            if (!this.url && !sb) return this._delayedOnLoad = gb, void(this._delayedOnError = Jb);
+            if (this._texture = sb ?? this._getFromCache(this.url, rb, fb, this._invertY, Nb, this.isCube), this._texture)
+              if (this._texture.isReady) Ab.d.SetImmediate((() => gb()));
+              else {
+                const bb = this._texture.onLoadedObservable.add(gb);
+                this._texture.onErrorObservable.add((Lb => {
+                  Jb(Lb.message, Lb.exception), this._texture?.onLoadedObservable.remove(bb)
+                }))
+              }
+            else if (zb && zb.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = gb, this._delayedOnError = Jb;
+            else {
+              try {
+                this._texture = Pb.createTexture(this.url, rb, this._invertY, zb, fb, gb, Jb, this._buffer, void 0, this._format, this._forcedExtension, Tb, kb, ab, Nb)
+              } catch (eb) {
+                throw Jb("error loading", eb), eb
+              }
+              Xb && (this._buffer = null)
+            }
+          }
+          updateURL(bb) {
+            let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              Qb = arguments.length > 2 ? arguments[2] : void 0,
+              Yb = arguments.length > 3 ? arguments[3] : void 0;
+            this.url && (this.releaseInternalTexture(), this.N_().markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = bb), this.url = bb, this._buffer = Lb, this._forcedExtension = Yb, this.delayLoadState = 4;
+            const Vb = this._delayedOnLoad;
+            this._delayedOnLoad = () => {
+              Vb ? Vb() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), Qb && Qb()
+            }, this.delayLoad()
+          }
+          delayLoad() {
+            if (4 !== this.delayLoadState) return;
+            const bb = this.N_();
+            if (!bb) return;
+            let Lb = this.url;
+            !Lb && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (Lb = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(Lb, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? Ab.d.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = bb.MG().createTexture(Lb, this._noMipmap, this._invertY, bb, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
+          }
+          _prepareRowForTextureGeneration(bb, Lb, Qb, Yb) {
+            bb *= this._cachedUScale, Lb *= this._cachedVScale, bb -= this.uRotationCenter * this._cachedUScale, Lb -= this.vRotationCenter * this._cachedVScale, Qb -= this.wRotationCenter, Sb.l.TransformCoordinatesFromFloatsToRef(bb, Lb, Qb, this._rowGenerationMatrix, Yb), Yb.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, Yb.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, Yb.z += this.wRotationCenter
+          }
+          getTextureMatrix() {
+            let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+            if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * bb === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
+            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * bb, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = Sb.c.Zero(), this._rowGenerationMatrix = new Sb.c, this._t0 = Sb.l.Zero(), this._t1 = Sb.l.Zero(), this._t2 = Sb.l.Zero()), Sb.c.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (Sb.c.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, Sb.h.Matrix[0]), Sb.c.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, Sb.h.Matrix[1]), Sb.c.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, Sb.h.Matrix[2]), Sb.c.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, Sb.h.Matrix[3]), Sb.h.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Sb.h.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Sb.h.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(Sb.h.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.EAb(this._t0), this._t2.EAb(this._t0), Sb.c.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
+            const Lb = this.N_();
+            if (!Lb) return this._cachedTextureMatrix;
+            const Qb = this._cachedIdentity3x2;
+            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && Qb !== this._cachedIdentity3x2 && Lb.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))), this._cachedTextureMatrix
+          }
+          getReflectionTextureMatrix() {
+            const Lb = this.N_();
+            if (!Lb) return this._cachedReflectionTextureMatrix;
+            if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
+              if (this.coordinatesMode !== bb.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
+              if (this._cachedReflectionProjectionMatrixId === Lb.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
+            }
+            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = Sb.c.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = Sb.c.Zero());
+            const Qb = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
+            switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
+              case bb.PLANAR_MODE:
+                Sb.c.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
+                break;
+              case bb.PROJECTION_MODE: {
+                Sb.c.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
+                const bb = Lb.getProjectionMatrix();
+                this._cachedReflectionProjectionMatrixId = bb.updateFlag, bb.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
+                break
+              }
+              default:
+                Sb.c.IdentityToRef(this._cachedReflectionTextureMatrix)
+            }
+            return Qb && Lb.markAllMaterialsAsDirty(1, (bb => bb.hasTexture(this))), this._cachedReflectionTextureMatrix
+          }
+          clone() {
+            const Lb = {
+              noMipmap: this._noMipmap,
+              invertY: this._invertY,
+              samplingMode: this.samplingMode,
+              onLoad: void 0,
+              onError: void 0,
+              buffer: this._texture ? this._texture._buffer : void 0,
+              deleteBuffer: this._deleteBuffer,
+              format: this.textureFormat,
+              mimeType: this.mimeType,
+              loaderOptions: this._loaderOptions,
+              creationFlags: this._creationFlags,
+              useSRGBBuffer: this._useSRGBBuffer
+            };
+            return ab.b.Clone((() => new bb(this._texture ? this._texture.url : null, this.N_(), Lb)), this)
+          }
+          serialize() {
+            const Lb = this.name;
+            bb.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
+            const Qb = super.serialize(bb._SerializeInternalTextureUniqueId);
+            if (!Qb) return null;
+            if (bb.SerializeBuffers || bb.ForceSerializeBuffers)
+              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) Qb.base64String = this._buffer, Qb.name = Qb.name.replace("data:", "");
+              else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
+              const bb = this.mimeType || "image/png";
+              Qb.base64String = `data:${bb};base64,${(0,Xb.i)(this._buffer)}`
+            } else(bb.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (Qb.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? Tb(this) : kb(this));
+            return Qb.invertY = this._invertY, Qb.samplingMode = this.samplingMode, Qb._creationFlags = this._creationFlags, Qb._useSRGBBuffer = this._useSRGBBuffer, bb._SerializeInternalTextureUniqueId && (Qb.internalTextureUniqueId = this._texture?.uniqueId), Qb.internalTextureLabel = this._texture?.label, Qb.noMipmap = this._noMipmap, this.name = Lb, Qb
+          }
+          getClassName() {
+            return "Texture"
+          }
+          dispose() {
+            super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
+          }
+          static Parse(Lb, Qb, Yb) {
+            if (Lb.customType) {
+              const bb = Fb.b.Instantiate(Lb.customType).Parse(Lb, Qb, Yb);
+              return Lb.samplingMode && bb.updateSamplingMode && bb._samplingMode && bb._samplingMode !== Lb.samplingMode && bb.updateSamplingMode(Lb.samplingMode), bb
+            }
+            if (Lb.isCube && !Lb.isRenderTarget) return bb._CubeTextureParser(Lb, Qb, Yb);
+            const Vb = void 0 !== Lb.internalTextureUniqueId;
+            if (!Lb.name && !Lb.isRenderTarget && !Vb) return null;
+            let Hb;
+            if (Vb) {
+              const bb = Qb.MG().getLoadedTexturesCache();
+              for (const Qb of bb)
+                if (Qb.uniqueId === Lb.internalTextureUniqueId) {
+                  Hb = Qb;
+                  break
+                }
+            }
+            const Sb = bb => {
+              if (bb && bb._texture && (bb._texture._cachedWrapU = null, bb._texture._cachedWrapV = null, bb._texture._cachedWrapR = null), Lb.samplingMode) {
+                const Qb = Lb.samplingMode;
+                bb && bb.samplingMode !== Qb && bb.updateSamplingMode(Qb)
+              }
+              if (bb && Lb.animations)
+                for (let Qb = 0; Qb < Lb.animations.length; Qb++) {
+                  const Yb = Lb.animations[Qb],
+                    Vb = (0, fb.c)("BABYLON.Animation");
+                  Vb && bb.animations.push(Vb.Parse(Yb))
+                }
+              bb && bb._texture && (Vb && !Hb && bb._texture._setUniqueId(Lb.internalTextureUniqueId), bb._texture.label = Lb.internalTextureLabel)
+            };
+            return ab.b.Parse((() => {
+              let Vb = !0;
+              if (Lb.noMipmap && (Vb = !1), Lb.mirrorPlane) {
+                const Yb = bb._CreateMirror(Lb.name, Lb.renderTargetSize, Qb, Vb);
+                return Yb._waitingRenderList = Lb.renderList, Yb.mirrorPlane = wb.e.FromArray(Lb.mirrorPlane), Sb(Yb), Yb
+              }
+              if (Lb.isRenderTarget && !Lb.base64String) {
+                let Yb = null;
+                if (Lb.isCube) {
+                  if (Qb.reflectionProbes)
+                    for (let bb = 0; bb < Qb.reflectionProbes.length; bb++) {
+                      const Yb = Qb.reflectionProbes[bb];
+                      if (Yb.name === Lb.name) return Yb.cubeTexture
+                    }
+                } else Yb = bb._CreateRenderTargetTexture(Lb.name, Lb.renderTargetSize, Qb, Vb, Lb._creationFlags ?? 0), Yb._waitingRenderList = Lb.renderList;
+                return Sb(Yb), Yb
+              }
+              if (Lb.isVideo) {
+                const Hb = bb._CreateVideoTexture(Yb + (Lb.url || Lb.name), Yb + (Lb.src || Lb.url), Qb, Vb, Lb.invertY, Lb.samplingMode, Lb.settings || {});
+                return Sb(Hb), Hb
+              } {
+                let rb;
+                if ("string" === typeof Lb.base64String && Lb.base64String && !Hb) {
+                  const Yb = {
+                      buffer: Lb.base64String,
+                      noMipmap: !Vb,
+                      invertY: Lb.invertY,
+                      samplingMode: Lb.samplingMode,
+                      useSRGBBuffer: Lb._useSRGBBuffer ?? !1,
+                      creationFlags: Lb._creationFlags ?? 0,
+                      onLoad: () => {
+                        Sb(rb)
+                      }
+                    },
+                    Hb = Lb.base64String,
+                    fb = Hb.startsWith("data:") ? Hb.substring(5) : Hb;
+                  rb = bb.CreateFromBase64String("", fb, Qb, Yb), rb.name = Lb.name
+                } else {
+                  let fb;
+                  fb = Lb.name && (Lb.name.indexOf("://") > 0 || Lb.name.startsWith("data:")) ? Lb.name : Yb + Lb.name, Lb.url && (Lb.url.startsWith("data:") || bb.UseSerializedUrlIfAny) && (fb = Lb.url);
+                  const mb = {
+                    noMipmap: !Vb,
+                    invertY: Lb.invertY,
+                    samplingMode: Lb.samplingMode,
+                    useSRGBBuffer: Lb._useSRGBBuffer ?? !1,
+                    creationFlags: Lb._creationFlags ?? 0,
+                    onLoad: () => {
+                      Sb(rb)
+                    },
+                    internalTexture: Hb
+                  };
+                  rb = new bb(fb, Qb, mb)
+                }
+                return rb
+              }
+            }), Lb, Qb)
+          }
+          static CreateFromBase64String(Lb, Qb, Yb, Vb, Hb) {
+            let Sb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : bb.TRILINEAR_SAMPLINGMODE;
+            return new bb("data:" + Qb, Yb, Vb, Hb, Sb, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, Lb, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
+          }
+          static LoadFromDataString(Lb, Qb, Yb) {
+            let Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              Hb = arguments.length > 4 ? arguments[4] : void 0,
+              Sb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+              rb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : bb.TRILINEAR_SAMPLINGMODE,
+              fb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              mb = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+              Ab = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
+              Fb = arguments.length > 10 ? arguments[10] : void 0,
+              wb = arguments.length > 11 ? arguments[11] : void 0;
+            return "data:" !== Lb.substring(0, 5) && (Lb = "data:" + Lb), new bb(Lb, Yb, Hb, Sb, rb, fb, mb, Qb, Vb, Ab, void 0, void 0, Fb, wb)
+          }
+        }, (() => {
+          const Hb = "function" === typeof Symbol && Symbol.metadata ? Object.create(pb[Symbol.metadata] ?? null) : void 0;
+          Lb = [(0, Vb.E)()], Qb = [(0, Vb.E)()], Gb = [(0, Vb.E)()], lb = [(0, Vb.E)()], Nb = [(0, Vb.E)()], sb = [(0, Vb.E)()], xb = [(0, Vb.E)()], zb = [(0, Vb.E)()], Pb = [(0, Vb.E)()], gb = [(0, Vb.E)()], Jb = [(0, Vb.E)()], eb = [(0, Vb.E)()], Kb = [(0, Vb.E)()], (0, Yb.i)(bb, null, Kb, {
+            kind: "getter",
+            name: "isBlocking",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "isBlocking" in bb,
+              get: bb => bb.isBlocking
+            },
+            metadata: Hb
+          }, null, Mb), (0, Yb.i)(null, null, Lb, {
+            kind: "field",
+            name: "url",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "url" in bb,
+              get: bb => bb.url,
+              set: (bb, Lb) => {
+                bb.url = Lb
+              }
+            },
+            metadata: Hb
+          }, ob, jb), (0, Yb.i)(null, null, Qb, {
+            kind: "field",
+            name: "uOffset",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "uOffset" in bb,
+              get: bb => bb.uOffset,
+              set: (bb, Lb) => {
+                bb.uOffset = Lb
+              }
+            },
+            metadata: Hb
+          }, Ib, Eb), (0, Yb.i)(null, null, Gb, {
+            kind: "field",
+            name: "vOffset",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "vOffset" in bb,
+              get: bb => bb.vOffset,
+              set: (bb, Lb) => {
+                bb.vOffset = Lb
+              }
+            },
+            metadata: Hb
+          }, Ob, Bb), (0, Yb.i)(null, null, lb, {
+            kind: "field",
+            name: "uScale",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "uScale" in bb,
+              get: bb => bb.uScale,
+              set: (bb, Lb) => {
+                bb.uScale = Lb
+              }
+            },
+            metadata: Hb
+          }, hb, tb), (0, Yb.i)(null, null, Nb, {
+            kind: "field",
+            name: "vScale",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "vScale" in bb,
+              get: bb => bb.vScale,
+              set: (bb, Lb) => {
+                bb.vScale = Lb
+              }
+            },
+            metadata: Hb
+          }, Cb, qb), (0, Yb.i)(null, null, sb, {
+            kind: "field",
+            name: "uAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "uAng" in bb,
+              get: bb => bb.uAng,
+              set: (bb, Lb) => {
+                bb.uAng = Lb
+              }
+            },
+            metadata: Hb
+          }, ub, cb), (0, Yb.i)(null, null, xb, {
+            kind: "field",
+            name: "vAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "vAng" in bb,
+              get: bb => bb.vAng,
+              set: (bb, Lb) => {
+                bb.vAng = Lb
+              }
+            },
+            metadata: Hb
+          }, yb, Wb), (0, Yb.i)(null, null, zb, {
+            kind: "field",
+            name: "wAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "wAng" in bb,
+              get: bb => bb.wAng,
+              set: (bb, Lb) => {
+                bb.wAng = Lb
+              }
+            },
+            metadata: Hb
+          }, Db, Ub), (0, Yb.i)(null, null, Pb, {
+            kind: "field",
+            name: "uRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "uRotationCenter" in bb,
+              get: bb => bb.uRotationCenter,
+              set: (bb, Lb) => {
+                bb.uRotationCenter = Lb
+              }
+            },
+            metadata: Hb
+          }, Zb, nb), (0, Yb.i)(null, null, gb, {
+            kind: "field",
+            name: "vRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "vRotationCenter" in bb,
+              get: bb => bb.vRotationCenter,
+              set: (bb, Lb) => {
+                bb.vRotationCenter = Lb
+              }
+            },
+            metadata: Hb
+          }, vb, Rb), (0, Yb.i)(null, null, Jb, {
+            kind: "field",
+            name: "wRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "wRotationCenter" in bb,
+              get: bb => bb.wRotationCenter,
+              set: (bb, Lb) => {
+                bb.wRotationCenter = Lb
+              }
+            },
+            metadata: Hb
+          }, db, bL), (0, Yb.i)(null, null, eb, {
+            kind: "field",
+            name: "homogeneousRotationInUVTransform",
+            static: !1,
+            private: !1,
+            access: {
+              has: bb => "homogeneousRotationInUVTransform" in bb,
+              get: bb => bb.homogeneousRotationInUVTransform,
+              set: (bb, Lb) => {
+                bb.homogeneousRotationInUVTransform = Lb
+              }
+            },
+            metadata: Hb
+          }, LL, QL), Hb && Object.defineProperty(bb, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: Hb
+          })
+        })(), bb.SerializeBuffers = !0, bb.ForceSerializeBuffers = !1, bb.OnTextureLoadErrorObservable = new Hb.c, bb._SerializeInternalTextureUniqueId = !1, bb._CubeTextureParser = (bb, Lb, Qb) => {
+          throw (0, mb.h)("CubeTexture")
+        }, bb._CreateMirror = (bb, Lb, Qb, Yb) => {
+          throw (0, mb.h)("MirrorTexture")
+        }, bb._CreateRenderTargetTexture = (bb, Lb, Qb, Yb, Vb) => {
+          throw (0, mb.h)("RenderTargetTexture")
+        }, bb.NEAREST_SAMPLINGMODE = 1, bb.NEAREST_NEAREST_MIPLINEAR = 8, bb.BILINEAR_SAMPLINGMODE = 2, bb.LINEAR_LINEAR_MIPNEAREST = 11, bb.TRILINEAR_SAMPLINGMODE = 3, bb.LINEAR_LINEAR_MIPLINEAR = 3, bb.NEAREST_NEAREST_MIPNEAREST = 4, bb.NEAREST_LINEAR_MIPNEAREST = 5, bb.NEAREST_LINEAR_MIPLINEAR = 6, bb.NEAREST_LINEAR = 7, bb.NEAREST_NEAREST = 1, bb.LINEAR_NEAREST_MIPNEAREST = 9, bb.LINEAR_NEAREST_MIPLINEAR = 10, bb.LINEAR_LINEAR = 2, bb.LINEAR_NEAREST = 12, bb.EXPLICIT_MODE = 0, bb.SPHERICAL_MODE = 1, bb.PLANAR_MODE = 2, bb.CUBIC_MODE = 3, bb.PROJECTION_MODE = 4, bb.SKYBOX_MODE = 5, bb.INVCUBIC_MODE = 6, bb.EQUIRECTANGULAR_MODE = 7, bb.FIXED_EQUIRECTANGULAR_MODE = 8, bb.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, bb.CLAMP_ADDRESSMODE = 0, bb.WRAP_ADDRESSMODE = 1, bb.MIRROR_ADDRESSMODE = 2, bb.UseSerializedUrlIfAny = !1, bb
+      })(),
+      Nb = !1;
+
+    function sb() {
+      Nb || (Nb = !0, (0, fb.e)("BABYLON.Texture", lb), ab.b._TextureParser = lb.Parse)
+    }
+  },
+  44197: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Yb
+    });
+    class Yb {
+      constructor(bb, Lb) {
+        this.width = bb, this.height = Lb
+      }
+      toString() {
+        return `{W: ${this.width}, H: ${this.height}}`
+      }
+      getClassName() {
+        return "Size"
+      }
+      getHashCode() {
+        let bb = 0 | this.width;
+        return bb = 397 * bb ^ this.height, bb
+      }
+      qD(bb) {
+        this.width = bb.width, this.height = bb.height
+      }
+      vYb(bb, Lb) {
+        return this.width = bb, this.height = Lb, this
+      }
+      set(bb, Lb) {
+        return this.vYb(bb, Lb)
+      }
+      multiplyByFloats(bb, Lb) {
+        return new Yb(this.width * bb, this.height * Lb)
       }
       clone() {
-        if (!this._texture) return super.clone();
-        const ss = new os(null, this.getSize().width, this.getSize().height, this.format, this.JY(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
-        return ss._texture = this._texture, this._texture.incrementReferences(), ss
+        return new Yb(this.width, this.height)
       }
-      isReady() {
-        return super.isReady() && !this._waitingForData
+      equals(bb) {
+        return !!bb && (this.width === bb.width && this.height === bb.height)
       }
-      static CreateLuminanceTexture(ss, Cs, ts, ks) {
-        return new os(ss, Cs, ts, 1, ks, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      get surface() {
+        return this.width * this.height
       }
-      static CreateLuminanceAlphaTexture(ss, Cs, ts, ks) {
-        return new os(ss, Cs, ts, 2, ks, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static Zero() {
+        return new Yb(0, 0)
       }
-      static CreateAlphaTexture(ss, Cs, ts, ks) {
-        return new os(ss, Cs, ts, 0, ks, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      add(bb) {
+        return new Yb(this.width + bb.width, this.height + bb.height)
       }
-      static CreateRGBTexture(ss, Cs, ts, ks) {
-        return new os(ss, Cs, ts, 4, ks, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
+      subtract(bb) {
+        return new Yb(this.width - bb.width, this.height - bb.height)
       }
-      static CreateRGBATexture(ss, Cs, ts, ks) {
-        return new os(ss, Cs, ts, 5, ks, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
+      scale(bb) {
+        return new Yb(this.width * bb, this.height * bb)
       }
-      static CreateRGBAStorageTexture(ss, Cs, ts, ks) {
-        return new os(ss, Cs, ts, 5, ks, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
-      }
-      static CreateRTexture(ss, Cs, ts, Es) {
-        let Ps = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Os = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          zs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : ks.f.TRILINEAR_SAMPLINGMODE;
-        return new os(ss, Cs, ts, 6, Es, Ps, Os, zs, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
-      }
-      static CreateRStorageTexture(ss, Cs, ts, Es) {
-        let Ps = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Os = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          zs = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : ks.f.TRILINEAR_SAMPLINGMODE;
-        return new os(ss, Cs, ts, 6, Es, Ps, Os, zs, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
+      static Lerp(bb, Lb, Qb) {
+        const Vb = bb.width + (Lb.width - bb.width) * Qb,
+          Hb = bb.height + (Lb.height - bb.height) * Qb;
+        return new Yb(Vb, Hb)
       }
     }
-  },
-  56526: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => ks.d
-    });
-    var ks = ts(43995);
-    (0, ks.e)()
-  },
-  56476: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => ks.c
-    });
-    var ks = ts(44016);
-    (0, ks.e)()
-  },
-  44016: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Ds,
-      e: () => Hs
-    });
-    var ks, os, Es = ts(40282),
-      Ps = ts(43716),
-      Os = ts(43954),
-      zs = ts(44024),
-      hs = ts(43845),
-      ps = ts(44028),
-      xs = ts(43468);
-    class Ds extends Os.b {
-      _isShaderMaterial(ss) {
-        return !!ss && "ShaderMaterial" === ss.getClassName()
-      }
-      constructor(ss) {
-        let Cs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          ks = arguments.length > 5 ? arguments[5] : void 0,
-          os = arguments.length > 6 ? arguments[6] : void 0,
-          Os = arguments.length > 7 ? arguments[7] : void 0;
-        super(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, Cs, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = ks, this.useVertexAlpha = os, this.color = new Es.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, Cs && (this.color = Cs.color.clone(), this.alpha = Cs.alpha, this.useVertexColor = Cs.useVertexColor, this.useVertexAlpha = Cs.useVertexAlpha), this.intersectionThreshold = .1;
-        const zs = {
-          attributes: [Ps.m.PositionKind],
-          uniforms: ["world", "viewProjection"],
-          needAlphaBlending: !0,
-          defines: [],
-          useClipPlane: null,
-          shaderLanguage: 0
-        };
-        if (this.useVertexAlpha ? zs.defines.push("#define VERTEXALPHA") : zs.needAlphaBlending = !1, this.useVertexColor ? (zs.defines.push("#define VERTEXCOLOR"), zs.attributes.push(Ps.m.ColorKind)) : (zs.uniforms.push("color"), this._color4 = new Es.f), Os) this.material = Os;
-        else {
-          this.JY().zH().isWebGPU && !Ds.ForceGLSL && (this._shaderLanguage = 1), zs.shaderLanguage = this._shaderLanguage, zs.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([ts.e(696).then((() => ts(57425))), ts.e(702).then((() => ts(57427)))]) : await Promise.all([ts.e(678).then((() => ts(57429))), ts.e(684).then((() => ts(57431)))])
-          };
-          const ss = new ps.q("colorShader", this.JY(), "color", zs, !1);
-          ss.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ss)
-        }
-      }
-      getClassName() {
-        return "LinesMesh"
-      }
-      get material() {
-        return this._internalAbstractMeshDataInfo._material
-      }
-      set material(ss) {
-        const Cs = this.material;
-        if (Cs === ss) return;
-        const ts = Cs && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(ss), ts && Cs?.dispose()
-      }
-      _setInternalMaterial(ss) {
-        this._setMaterial(ss), this.material && (this.material.fillMode = hs.e.LineListDrawMode, this.material.disableLighting = !0)
-      }
-      get checkCollisions() {
-        return !1
-      }
-      set checkCollisions(ss) {}
-      _bind(ss, Cs) {
-        if (!this._geometry) return this;
-        const ts = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(Cs, ts) : this._geometry._bind(Cs, ts, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
-          const {
-            r: ss,
-            g: Cs,
-            b: ts
-          } = this.color;
-          this._color4.set(ss, Cs, ts, this.alpha), this.material.setColor4("color", this._color4)
-        }
-        return this
-      }
-      _draw(ss, Cs, ts) {
-        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const ks = this.JY().zH();
-        return this._unIndexed ? ks.drawArraysType(hs.e.LineListDrawMode, ss.verticesStart, ss.verticesCount, ts) : ks.drawElementsType(hs.e.LineListDrawMode, ss.indexStart, ss.indexCount, ts), this
-      }
-      dispose(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || Cs) && this.material?.dispose(!1, !1, !0), super.dispose(ss)
-      }
-      clone(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          ts = arguments.length > 2 ? arguments[2] : void 0;
-        if (Cs && void 0 === Cs._addToSceneRootNodes) {
-          const ts = Cs;
-          return ts.source = this, new Ds(ss, this.JY(), ts.parent, ts.source, ts.doNotCloneChildren)
-        }
-        return new Ds(ss, this.JY(), Cs, this, ts)
-      }
-      createInstance(ss) {
-        const Cs = new qs(ss, this);
-        if (this.E_) {
-          Cs.E_ = {};
-          for (const ss in this.E_) Cs.E_[ss] = this.E_[ss]
-        }
-        return Cs
-      }
-      serialize(ss) {
-        super.serialize(ss), ss.color = this.color.xOs(), ss.alpha = this.alpha
-      }
-      static Parse(ss, Cs) {
-        const ts = new Ds(ss.name, Cs);
-        return ts.color = Es.c.FromArray(ss.color), ts.alpha = ss.alpha, ts
-      }
-    }
-    Ds.ForceGLSL = !1;
-    class qs extends zs.b {
-      constructor(ss, Cs) {
-        super(ss, Cs), this.intersectionThreshold = Cs.intersectionThreshold
-      }
-      getClassName() {
-        return "InstancedLinesMesh"
-      }
-    }
-    let fs = !1;
-
-    function Hs() {
-      fs || (fs = !0, Os.b._LinesMeshParser = (ss, Cs) => Ds.Parse(ss, Cs))
-    }(ks = Ds.prototype).enableEdgesRendering ?? (ks.enableEdgesRendering = (0, xs.i)("LinesMesh", "enableEdgesRendering")), (os = qs.prototype).enableEdgesRendering ?? (os.enableEdgesRendering = (0, xs.i)("InstancedLinesMesh", "enableEdgesRendering"))
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,307 +1,241 @@
 export const id = 292;
 export const ids = [292];
 export const modules = {
-  40194: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => os
+  43966: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      getBlockFaces: () => wb,
+      getIngameIconUrl: () => Tb,
+      getItemIconUrl: () => Gb,
+      getItemTextureUrl: () => Xb,
+      getParticleTextureUrl: () => kb
     });
-    var ks = ts(40199);
-    class os {
-      static get LastCreatedEngine() {
-        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
-      }
-      static get LastCreatedScene() {
-        return this._LastCreatedScene
-      }
-    }
-    os.Instances = [], os.OnEnginesDisposedObservable = new ks.e, os._LastCreatedScene = null, os.UseFallbackTexture = !0, os.FallbackTexture = ""
-  },
-  41868: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Es
-    });
-    var ks = ts(41872);
-    const os = (ss, Cs, ts) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : ts && "object" === typeof ss ? {
-      ...ss
-    } : null : ss.clone(Cs) : null;
-    class Es {
-      static DeepCopy(ss, Cs, ts, Es) {
-        let Ps = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Os = function(ss) {
-          const Cs = [];
-          do {
-            const ts = Object.getOwnPropertyNames(ss);
-            for (const ss of ts) - 1 === Cs.indexOf(ss) && Cs.push(ss)
-          } while (ss = Object.getPrototypeOf(ss));
-          return Cs
-        }(ss);
-        for (const hs of Os) {
-          if ("_" === hs[0] && (!Es || -1 === Es.indexOf(hs))) continue;
-          if (hs.endsWith("Observable")) continue;
-          if (ts && -1 !== ts.indexOf(hs)) continue;
-          const Os = ss[hs],
-            ps = typeof Os;
-          if ("function" !== ps) try {
-            if ("object" === ps)
-              if (Os instanceof Uint8Array) Cs[hs] = Uint8Array.from(Os);
-              else if (Os instanceof Array) {
-              if (Cs[hs] = [], Os.length > 0)
-                if ("object" == typeof Os[0])
-                  for (let ss = 0; ss < Os.length; ss++) {
-                    const ts = os(Os[ss], Cs, Ps); - 1 === Cs[hs].indexOf(ts) && Cs[hs].push(ts)
-                  } else Cs[hs] = Os.slice(0)
-            } else Cs[hs] = os(Os, Cs, Ps);
-            else Cs[hs] = Os
-          } catch (zs) {
-            ks.e.Warn(zs.message)
-          }
-        }
-      }
-    }
-  },
-  40984: (ss, Cs, ts) => {
-    function ks() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
-        const Cs = 16 * Math.random() | 0;
-        return ("x" === ss ? Cs : 3 & Cs | 8).toString(16)
-      }))
-    }
-    ts.d(Cs, {
-      d: () => ks
-    })
-  },
-  41872: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => ks
-    });
-    class ks {
-      static _CheckLimit(ss, Cs) {
-        let ts = ks._LogLimitOutputs[ss];
-        return ts ? ts.current++ : (ts = {
-          limit: Cs,
-          current: 1
-        }, ks._LogLimitOutputs[ss] = ts), ts.current <= ts.limit
-      }
-      static _GenerateLimitMessage(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const ts = ks._LogLimitOutputs[ss];
-        if (!ts || !ks.MessageLimitReached) return;
-        const os = this._Levels[Cs];
-        ts.current === ts.limit && ks[os.name](ks.MessageLimitReached.replace(/%LIMIT%/g, "" + ts.limit).replace(/%TYPE%/g, os.name ?? ""))
-      }
-      static _AddLogEntry(ss) {
-        ks._LogCache = ss + ks._LogCache, ks.OnNewCacheEntry && ks.OnNewCacheEntry(ss)
-      }
-      static _FormatMessage(ss) {
-        const Cs = ss => ss < 10 ? "0" + ss : "" + ss,
-          ts = new Date;
-        return "[" + Cs(ts.getHours()) + ":" + Cs(ts.getMinutes()) + ":" + Cs(ts.getSeconds()) + "]: " + ss
-      }
-      static _LogDisabled(ss, Cs) {}
-      static _LogEnabled() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Cs = arguments.length > 1 ? arguments[1] : void 0,
-          ts = arguments.length > 2 ? arguments[2] : void 0;
-        const os = Array.isArray(Cs) ? Cs[0] : Cs;
-        if (void 0 !== ts && !ks._CheckLimit(os, ts)) return;
-        const Es = ks._FormatMessage(os),
-          Ps = this._Levels[ss],
-          Os = Array.isArray(Cs) ? Cs.slice(1) : [];
-        Ps.logFunc && Ps.logFunc("BJS - " + Es, ...Os);
-        const zs = `<div style='color:${Ps.color}'>${Es}</div><br>`;
-        ks._AddLogEntry(zs), ks._GenerateLimitMessage(os, ss)
-      }
-      static get LogCache() {
-        return ks._LogCache
-      }
-      static ClearLogCache() {
-        ks._LogCache = "", ks._LogLimitOutputs = {}, ks.errorsCount = 0
-      }
-      static set LogLevels(ss) {
-        ks.Log = ks._LogDisabled, ks.Warn = ks._LogDisabled, ks.Error = ks._LogDisabled;
-        const Cs = [ks.MessageLogLevel, ks.WarningLogLevel, ks.ErrorLogLevel];
-        for (const ts of Cs)
-          if ((ss & ts) === ts) {
-            const ss = this._Levels[ts];
-            ks[ss.name] = ks._LogEnabled.bind(ks, ts)
-          }
-      }
-    }
-    ks.NoneLogLevel = 0, ks.MessageLogLevel = 1, ks.WarningLogLevel = 2, ks.ErrorLogLevel = 4, ks.AllLogLevel = 7, ks.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", ks._LogCache = "", ks._LogLimitOutputs = {}, ks._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], ks.errorsCount = 0, ks.Log = ks._LogEnabled.bind(ks, ks.MessageLogLevel), ks.Warn = ks._LogEnabled.bind(ks, ks.WarningLogLevel), ks.Error = ks._LogEnabled.bind(ks, ks.ErrorLogLevel)
-  },
-  40199: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps
-    });
-    const ks = "undefined" !== typeof WeakRef;
-    class os {
-      constructor(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ts = arguments.length > 2 ? arguments[2] : void 0,
-          ks = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(ss, Cs, ts, ks)
-      }
-      initialize(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ts = arguments.length > 2 ? arguments[2] : void 0,
-          ks = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = ss, this.skipNextObservers = Cs, this.target = ts, this.currentTarget = ks, this
-      }
-    }
-    class Es {
-      constructor(ss, Cs) {
-        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = ss, this.mask = Cs, this.scope = ts, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
-      }
-      remove() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(ss)
-      }
-    }
-    class Ps {
-      static FromPromise(ss, Cs) {
-        const ts = new Ps;
-        return ss.then((ss => {
-          ts.notifyObservers(ss)
-        })).catch((ss => {
-          if (!Cs) throw ss;
-          Cs.notifyObservers(ss)
-        })), ts
-      }
-      get observers() {
-        return this._observers
-      }
-      constructor(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = Cs, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new os(0), ss && (this._onObserverAdded = ss)
-      }
-      add(ss) {
-        let Cs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          ts = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!ss) return null;
-        const os = new Es(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        os.unregisterOnNextCall = ts, Cs ? this._observers.unshift(os) : this._observers.push(os), this._onObserverAdded && this._onObserverAdded(os), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(os, this._lastNotifiedValue);
-        const Ps = ks ? new WeakRef(this) : {
-          deref: () => this
-        };
-        return os._remove = function() {
-          let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const Cs = Ps.deref();
-          Cs && (ss ? Cs.remove(os) : Cs._remove(os))
-        }, os
-      }
-      addOnce(ss) {
-        return this.add(ss, void 0, void 0, void 0, !0)
-      }
-      remove(ss) {
-        if (!ss) return !1;
-        ss._remove = null;
-        return -1 !== this._observers.indexOf(ss) && (this._deferUnregister(ss), !0)
-      }
-      removeCallback(ss, Cs) {
-        for (let ts = 0; ts < this._observers.length; ts++) {
-          const ks = this._observers[ts];
-          if (!ks._willBeUnregistered && (ks.callback === ss && (!Cs || Cs === ks.scope))) return this._deferUnregister(ks), !0
-        }
-        return !1
-      }
-      _deferUnregister(ss) {
-        ss._willBeUnregistered || (this._numObserversMarkedAsDeleted++, ss.unregisterOnNextCall = !1, ss._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(ss)
-        }), 0))
-      }
-      _remove(ss) {
-        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!ss) return !1;
-        const ts = this._observers.indexOf(ss);
-        return -1 !== ts && (Cs && this._numObserversMarkedAsDeleted--, this._observers.splice(ts, 1), !0)
-      }
-      makeObserverTopPriority(ss) {
-        this._remove(ss, !1), this._observers.unshift(ss)
-      }
-      makeObserverBottomPriority(ss) {
-        this._remove(ss, !1), this._observers.push(ss)
-      }
-      notifyObservers(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          ts = arguments.length > 2 ? arguments[2] : void 0,
-          ks = arguments.length > 3 ? arguments[3] : void 0,
-          os = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ss), !this._observers.length) return !0;
-        const Es = this._eventState;
-        Es.mask = Cs, Es.target = ts, Es.currentTarget = ks, Es.skipNextObservers = !1, Es.lastReturnValue = ss, Es.userInfo = os;
-        for (const Ps of this._observers)
-          if (!Ps._willBeUnregistered && (Ps.mask & Cs && (Ps.unregisterOnNextCall && this._deferUnregister(Ps), Ps.scope ? Es.lastReturnValue = Ps.callback.apply(Ps.scope, [ss, Es]) : Es.lastReturnValue = Ps.callback(ss, Es)), Es.skipNextObservers)) return !1;
-        return !0
-      }
-      notifyObserver(ss, Cs) {
-        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Cs), ss._willBeUnregistered) return;
-        const ks = this._eventState;
-        ks.mask = ts, ks.skipNextObservers = !1, ss.unregisterOnNextCall && this._deferUnregister(ss), ss.callback(Cs, ks)
-      }
-      hasObservers() {
-        return this._observers.length - this._numObserversMarkedAsDeleted > 0
-      }
-      clear() {
-        for (; this._observers.length;) {
-          const ss = this._observers.pop();
-          ss && (ss._remove = null)
-        }
-        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
-      }
-      cleanLastNotifiedState() {
-        this._hasNotified = !1, this._lastNotifiedValue = void 0
-      }
-      clone() {
-        const ss = new Ps;
-        return ss._observers = this._observers.slice(0), ss
-      }
-      hasSpecificMask() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const Cs of this._observers)
-          if (Cs.mask & ss || Cs.mask === ss) return !0;
-        return !1
-      }
-    }
-  },
-  67141: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      AsyncLoop: () => ks.e,
-      RegisterTools: () => ks.g,
-      Tools: () => ks.h,
-      className: () => ks.i
-    });
-    var ks = ts(43686);
-    (0, ks.g)()
-  },
-  40220: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Es,
-      g: () => os
-    });
-    const ks = {};
+    var Yb = Qb(6028),
+      Vb = Qb(40555),
+      Hb = Qb(11503),
+      Sb = Qb(5234);
+    const rb = new Set,
+      fb = new Set;
+    let mb = null;
 
-    function os(ss, Cs) {
-      ks[ss] = Cs
+    function Ab(bb) {
+      rb.has(bb) || (rb.add(bb), fb.add(bb), mb ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${fb.size} names`, [...fb]), fb.clear(), mb = null
+      }), 1e3))
     }
 
-    function Es(ss) {
-      return ks[ss]
+    function Fb(bb, Lb) {
+      try {
+        return (0, Hb.getDefaultTexture)(bb, Lb).url
+      } catch {
+        return Ab(bb), null
+      }
+    }
+
+    function wb(bb) {
+      var Lb, Qb;
+      const Hb = Vb.n[bb];
+      if (!Hb || Hb.itemTexture || !Hb.textureInfo) return null;
+      const {
+        textureInfo: rb,
+        texturePerSide: fb
+      } = Hb, mb = bb => {
+        return "string" === typeof(Lb = fb && Array.isArray(rb) ? rb[fb[bb]] : rb) ? Fb(Lb, Sb.h.BLOCK) : Lb && "object" === typeof Lb && "animTextures" in Lb ? Fb((0, Yb.k)(Lb), Sb.h.BLOCK) : null;
+        var Lb
+      }, Ab = mb(2);
+      return Ab ? {
+        top: Ab,
+        left: null !== (Lb = mb(4)) && void 0 !== Lb ? Lb : Ab,
+        right: null !== (Qb = mb(0)) && void 0 !== Qb ? Qb : Ab
+      } : null
+    }
+
+    function Xb(bb) {
+      var Lb;
+      const Qb = Vb.n[bb];
+      return Fb(null !== (Lb = null === Qb || void 0 === Qb ? void 0 : Qb.itemTexture) && void 0 !== Lb ? Lb : "string" === typeof(null === Qb || void 0 === Qb ? void 0 : Qb.textureInfo) ? Qb.textureInfo : bb, Sb.h.ITEM)
+    }
+
+    function Gb(bb) {
+      var Lb, Qb;
+      return Vb.n[bb] ? null !== (Lb = null === (Qb = wb(bb)) || void 0 === Qb ? void 0 : Qb.top) && void 0 !== Lb ? Lb : Xb(bb) : null
+    }
+
+    function Tb(bb) {
+      return Fb(bb, Sb.h.ICON)
+    }
+
+    function kb(bb) {
+      try {
+        return Qb(5386)(`./${bb}.png`)
+      } catch {
+        return Ab(bb), null
+      }
+    }
+  },
+  40584: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Yb
+    });
+    const Yb = {
+      "skyblock:forged:astral-astral-astral": {
+        name: "Heart of the Cosmos",
+        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
+        damageMultiplier: 1.8,
+        cooldownMultiplier: .8,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-moonstone-sanguine": {
+        name: "Eclipse Edge",
+        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
+        damageMultiplier: 1.7,
+        cooldownMultiplier: .81,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:astral-diamond-moonstone": {
+        name: "Starcutter",
+        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-sanguine-magmasteel": {
+        name: "Triune Flame",
+        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
+        name: "Vulcan's Bane",
+        lore: "Forged in the heat of his own rift. It remembers the way down.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-astral-sanguine": {
+        name: "Comet's Wake",
+        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:magmasteel-sanguine-astral": {
+        name: "Vulcan's Ruin",
+        lore: "The Forge Mother made only one, then sat down for a long while.",
+        damageMultiplier: 1.6,
+        cooldownMultiplier: .83,
+        ability: "warcry"
+      },
+      "skyblock:forged:magmasteel-iron-stone": {
+        name: "Forgehand",
+        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .9,
+        ability: "quake"
+      },
+      "skyblock:forged:sanguine-sanguine-sanguine": {
+        name: "Crimson Covenant",
+        lore: "It drinks, and so do you.",
+        damageMultiplier: 1.53,
+        cooldownMultiplier: .83,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:sanguine-astral-moonstone": {
+        name: "Nightbloom",
+        lore: "A red flower that only opens after dark.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:sanguine-iron-wood": {
+        name: "Butcher's Oath",
+        lore: "Heavy, honest and always hungry.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .95,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:moonstone-moonstone-moonstone": {
+        name: "Lunar Requiem",
+        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .85,
+        ability: "moonDash"
+      },
+      "skyblock:forged:moonstone-astral-moonstone": {
+        name: "Silver Tide",
+        lore: "Pulled by the same moon that pulls the sea.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .84,
+        ability: "moonDash"
+      },
+      "skyblock:forged:diamond-diamond-diamond": {
+        name: "Prism Fang",
+        lore: "Every facet catches a different light, and every strike finds a different weakness.",
+        damageMultiplier: 1.29,
+        cooldownMultiplier: .88,
+        ability: "gildedEdge",
+        traits: {
+          crit: 1.8
+        }
+      },
+      "skyblock:forged:diamond-moonstone-gold": {
+        name: "Jeweller's Pride",
+        lore: "Too pretty to fight with. Fight with it anyway.",
+        damageMultiplier: 1.24,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge"
+      },
+      "skyblock:forged:gold-gold-gold": {
+        name: "King's Ransom",
+        lore: "Worth more than the treasure it guards.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2.5
+        }
+      },
+      "skyblock:forged:gold-moonstone-gold": {
+        name: "Midas Moon",
+        lore: "Mobs it fells seem to rattle with coins.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .92,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2,
+          bossBane: .6
+        }
+      },
+      "skyblock:forged:iron-iron-iron": {
+        name: "Old Faithful",
+        lore: "It has never let anyone down. It never will.",
+        damageMultiplier: 1.15,
+        cooldownMultiplier: .94,
+        ability: "warcry"
+      },
+      "skyblock:forged:iron-wood-wood": {
+        name: "Militia Blade",
+        lore: "Handed out at the outpost gate when the rift first opened.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      },
+      "skyblock:forged:stone-stone-stone": {
+        name: "Quarryman's Cleaver",
+        lore: "Chipped from one block of stone, handle and all.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "quake"
+      },
+      "skyblock:forged:wood-wood-wood": {
+        name: "Lorenzo's Lesson",
+        lore: "Courage matters more than the blade. This one is mostly courage.",
+        damageMultiplier: 1.06,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

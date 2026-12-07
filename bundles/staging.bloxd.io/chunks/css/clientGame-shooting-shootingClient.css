@@ -574,6 +574,26 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
   white-space: nowrap
 }
 
+.ShopHyperOffer.Compact {
+  border-width: 1px;
+  font-size: .85em;
+  gap: .4em;
+  min-height: 0;
+  padding: .2em .6em .2em .4em
+}
+
+.ShopHyperOffer.Compact .ShopHyperOfferLogo {
+  height: 1.3em;
+  width: 1.3em
+}
+
+.ShopHyperOffer.Compact .ShopHyperOfferTitle {
+  font-size: 1em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
 .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup {
   display: flex;
   gap: .5rem;
@@ -650,6 +670,261 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
   opacity: .4
 }
 
+.MapVoteStrip .MapVoteCards[hidden] {
+  display: none
+}
+
+.MapVoteStrip .MapAddPrice {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: inline-flex;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  gap: .25em
+}
+
+.MapVoteStrip .MapAddPrice .PremiumCurrencyIcon {
+  height: 1.1em;
+  width: 1.1em
+}
+
+.MapVoteStrip .MapVoteHeader .MapAddHeaderButton {
+  align-items: center;
+  background: none;
+  background: rgba(57, 73, 128, .4);
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font: inherit;
+  font-size: .9em;
+  font-weight: 700;
+  gap: .35em;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: .2em .55em;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  white-space: nowrap
+}
+
+@media(pointer:coarse) {
+  .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.MapVoteStrip .MapVoteHeader .MapAddHeaderButton:disabled {
+  cursor: default;
+  opacity: .7
+}
+
+@media(hover:hover) {
+  .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:hover {
+    background: #1a1f2e
+  }
+}
+
+.MapVoteStrip .MapVoteHeader .MapAddHeaderButton.pad-focused {
+  background: #1a1f2e
+}
+
+@media(hover:none) {
+  .MapVoteStrip .MapVoteHeader .MapAddHeaderButton:active {
+    background: #1a1f2e
+  }
+}
+
+@container mapVoteStrip (max-width: 33em) {
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer):has(.MapAddHeaderButton) .ShopHyperOffer {
+    grid-area: 2/1
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer):has(.MapAddHeaderButton) .MapVoteHide {
+    justify-self: end
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer):has(.MapAddHeaderButton) .MapVoteHide:before {
+    bottom: 0
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer):has(.MapAddHeaderButton) .MapAddHeaderButton {
+    grid-area: 2/2;
+    justify-self: end;
+    margin: 0 0 .4em .4em
+  }
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardAdded {
+  align-items: center;
+  background: #3fd2f2;
+  bottom: .4em;
+  color: #1a1f2e;
+  display: flex;
+  font-size: .75em;
+  font-weight: 900;
+  gap: .25em;
+  max-width: calc(100% - .8em);
+  overflow: hidden;
+  padding: .05em .4em;
+  position: absolute;
+  right: .4em;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MapVoteStrip .MapVoteCard .MapVoteCardImage .MapVoteCardAdded .MapVoteCardAddedText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerHeader {
+  background: transparent
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerMaps {
+  grid-gap: .4em;
+  display: grid;
+  gap: .4em;
+  grid-template-columns: repeat(auto-fill, minmax(8.5em, 1fr));
+  max-height: min(18em, 60cqh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 .5em .5em
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerMap {
+  background: none;
+  background: rgba(57, 73, 128, .4);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  text-align: inherit;
+  text-align: left;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerMap .MapAddPickerMapImage {
+  aspect-ratio: 2/1;
+  background: #1a1f2e;
+  display: block;
+  overflow: hidden
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerMap .MapAddPickerMapImage img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerMap .MapAddPickerMapName {
+  font-size: .9em;
+  font-weight: 800;
+  overflow: hidden;
+  padding: .25em .45em;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+@media(hover:hover) {
+  .MapVoteStrip .MapAddPicker .MapAddPickerMap:hover {
+    background: #394980;
+    border-color: #cfcfcf
+  }
+}
+
+.MapVoteStrip .MapAddPicker .MapAddPickerMap.pad-focused {
+  background: #394980;
+  border-color: #cfcfcf
+}
+
+@media(hover:none) {
+  .MapVoteStrip .MapAddPicker .MapAddPickerMap:active {
+    background: #394980;
+    border-color: #cfcfcf
+  }
+}
+
+.MapVoteStrip.Touch .MapVoteHeader .MapAddHeaderButton {
+  align-self: stretch;
+  min-height: 32px
+}
+
+.MapVoteStrip.Touch .MapVoteHeader:has(.MapAddHeaderButton) .ShopHyperOffer {
+  align-self: stretch
+}
+
+.MapVoteStrip.Touch .MapAddPicker .MapAddPickerMaps {
+  grid-template-columns: repeat(auto-fill, minmax(7em, 1fr))
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MapVoteStrip.Touch .MapAddPicker {
+    display: flex;
+    flex: 1 1;
+    flex-direction: column;
+    min-height: min-content
+  }
+
+  .MapVoteStrip.Touch .MapAddPicker .MapAddPickerMaps {
+    align-items: start;
+    flex: 1 1;
+    grid-auto-columns: 7em;
+    grid-auto-flow: column;
+    grid-template-columns: none;
+    max-height: none;
+    min-height: min-content;
+    overflow-x: auto;
+    overflow-y: hidden
+  }
+}
+
+.MapAddConfirmCard {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  text-align: center
+}
+
+.MapAddConfirmCard img {
+  aspect-ratio: 2/1;
+  object-fit: cover;
+  width: min(16rem, 70vw)
+}
+
+.MapAddConfirmCard .MapAddConfirmName {
+  font-weight: 800
+}
+
+.MapAddConfirmCard .MapAddConfirmText {
+  color: #cfcfcf;
+  font-size: .9em
+}
+
 .MapVoteOverlay {
   container-type: size;
   align-items: center;
@@ -686,6 +961,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 .MapVoteStrip {
   --vote-width: min(72vw, max(280cqh, 40rem));
+  container: mapVoteStrip/inline-size;
   background: rgba(38, 52, 93, .85);
   border: 1px solid #0f0f0f;
   border-radius: 0;
@@ -707,6 +983,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 .MapVoteStrip .MapVoteHeader .MapVoteTitle {
   font-weight: 800;
+  margin-right: auto;
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -738,7 +1015,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
   gap: .4em;
   letter-spacing: inherit;
   line-height: inherit;
-  margin: 0 0 0 auto;
+  margin: 0;
   padding: .2em .5em;
   position: relative;
   text-align: inherit;
@@ -770,6 +1047,49 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
   }
 }
 
+.MapVoteStrip .MapVoteHeader .ShopHyperOffer {
+  flex: 0 1 auto;
+  min-width: 0;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .MapVoteStrip .MapVoteHeader .ShopHyperOffer:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(.7em/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+@container mapVoteStrip (max-width: 33em) {
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) {
+    grid-row-gap: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: 0
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) .MapVoteHint {
+    display: none
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) .MapVoteTitle {
+    grid-area: 1/1;
+    margin-right: 0
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) .MapVoteHide {
+    grid-area: 1/2
+  }
+
+  .MapVoteStrip .MapVoteHeader:has(.ShopHyperOffer) .ShopHyperOffer {
+    grid-area: 2/1/3/3;
+    justify-self: start;
+    margin: 0 0 .4em;
+    max-width: 100%
+  }
+}
+
 .MapVoteStrip .MapVoteHyperLine {
   color: #3fd2f2;
   font-weight: 800;
@@ -785,10 +1105,6 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
   gap: .5em;
   grid-template-columns: repeat(var(--map-cards), minmax(0, 1fr));
   padding: .5em
-}
-
-.MapVoteStrip .MapVoteCards .ShopHyperOffer {
-  font-size: .8em
 }
 
 .MapVoteStrip.Touch {
@@ -946,27 +1262,6 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
   .MapVoteStrip.Touch .MapVoteCard .MapVoteCardImage {
     aspect-ratio: auto;
     contain: size
-  }
-
-  .MapVoteStrip.Touch .MapVoteCards .ShopHyperOffer {
-    min-height: 32px;
-    padding: 0 .6em
-  }
-
-  .MapVoteStrip.Touch .MapVoteCards .ShopHyperOffer .ShopHyperOfferLogo {
-    height: 1.75em;
-    width: 1.75em
-  }
-
-  .MapVoteStrip.Touch .MapVoteCards .ShopHyperOffer .ShopHyperOfferTitle {
-    font-size: 1.25em;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap
-  }
-
-  .MapVoteStrip.Touch .MapVoteCards .ShopHyperOffer .ShopHyperOfferButton {
-    display: none
   }
 }
 

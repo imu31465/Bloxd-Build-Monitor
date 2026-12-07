@@ -1,213 +1,316 @@
 export const id = 50;
 export const ids = [50];
 export const modules = {
-  6533: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      LEAVE_POINTER_MARGIN_PX: () => Os,
-      RECHECK_MS: () => Ps,
-      iframeHost: () => Ds,
-      isNear: () => vs,
-      leaveCoverLine: () => Ss,
-      overlaps: () => ns,
-      resetLeaveCoverDebugForTest: () => Gs,
-      startLeaveCoverDebug: () => Fs,
-      startLeaveCoverProbe: () => as,
-      whereIs: () => As
+  6683: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      LEAVE_POINTER_MARGIN_PX: () => fb,
+      RECHECK_MS: () => rb,
+      iframeHost: () => wb,
+      isNear: () => Pb,
+      leaveCoverLine: () => sb,
+      overlaps: () => zb,
+      resetLeaveCoverDebugForTest: () => eb,
+      startLeaveCoverDebug: () => pb,
+      startLeaveCoverProbe: () => Kb,
+      whereIs: () => Nb
     });
-    var ks = ts(6536),
-      os = ts(4391),
-      Es = ts(2062);
-    const Ps = 2e3,
-      Os = 32,
-      zs = 80,
-      hs = ".EverythingMenuBannerDiv",
-      ps = "preroll";
+    var Yb = Qb(6690),
+      Vb = Qb(4419),
+      Hb = Qb(2159),
+      Sb = Qb(6692);
+    const rb = 2e3,
+      fb = 32,
+      mb = 80,
+      Ab = ".EverythingMenuBannerDiv";
 
-    function xs(ss) {
-      const Cs = ss.trim().replace(/[\s=]+/g, ".").slice(0, zs);
-      return "" === Cs ? "-" : Cs
+    function Fb(bb) {
+      const Lb = bb.trim().replace(/[\s=]+/g, ".").slice(0, mb);
+      return "" === Lb ? "-" : Lb
     }
 
-    function Ds(ss, Cs) {
-      const ts = ss.getAttribute("src");
-      if (null === ts || "" === ts.trim()) return "none";
+    function wb(bb, Lb) {
+      const Qb = bb.getAttribute("src");
+      if (null === Qb || "" === Qb.trim()) return "none";
       try {
-        const ss = new URL(ts, Cs);
-        return "http:" === ss.protocol || "https:" === ss.protocol ? ss.hostname : ss.protocol.replace(":", "")
+        const bb = new URL(Qb, Lb);
+        return "http:" === bb.protocol || "https:" === bb.protocol ? bb.hostname : bb.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function qs(ss) {
-      const Cs = ss.closest(`#${ps}`);
-      return null === Cs ? "no" : Cs === ss ? "self" : "inside"
+    function Xb(bb) {
+      const Lb = bb.closest(`#${Sb.f}`);
+      return null === Lb ? "no" : Lb === bb ? "self" : "inside"
     }
 
-    function fs(ss) {
-      const Cs = Number.parseFloat(ss.opacity);
-      return Number.isNaN(Cs) ? 1 : Cs
+    function Gb(bb) {
+      const Lb = Number.parseFloat(bb.opacity);
+      return Number.isNaN(Lb) ? 1 : Lb
     }
 
-    function Hs(ss, Cs) {
-      return String(Number(ss.toFixed(Cs)))
+    function Tb(bb, Lb) {
+      return String(Number(bb.toFixed(Lb)))
     }
-    const Ts = {
+    const kb = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function Ms(ss, Cs) {
-      const ts = Cs.getComputedStyle(ss);
-      let ks = fs(ts);
-      for (let os = ss.parentElement; null !== os; os = os.parentElement) ks *= fs(Cs.getComputedStyle(os));
+    function ib(bb, Lb) {
+      const Qb = Lb.getComputedStyle(bb);
+      let Yb = Gb(Qb);
+      for (let Vb = bb.parentElement; null !== Vb; Vb = Vb.parentElement) Yb *= Gb(Lb.getComputedStyle(Vb));
       return {
-        opacity: `${xs(ts.opacity)}/${Hs(ks,2)}`,
-        visibility: xs(ts.visibility),
-        display: xs(ts.display)
+        opacity: `${Fb(Qb.opacity)}/${Tb(Yb,2)}`,
+        visibility: Fb(Qb.visibility),
+        display: Fb(Qb.display)
       }
     }
 
-    function ws(ss) {
-      const Cs = ss.getBoundingClientRect();
-      return `${Math.round(Cs.width)}x${Math.round(Cs.height)}`
+    function ab(bb) {
+      const Lb = bb.getBoundingClientRect();
+      return `${Math.round(Lb.width)}x${Math.round(Lb.height)}`
     }
 
-    function Xs() {
-      if ((0, Es.e)()) return "showing";
-      const ss = (0, Es.b)();
-      return null === ss ? "-" : Hs(Math.max(0, performance.now() - ss.endedAt) / 1e3, 1)
+    function lb() {
+      if ((0, Hb.g)()) return "showing";
+      const bb = (0, Hb.d)();
+      return null === bb ? "-" : Tb(Math.max(0, performance.now() - bb.endedAt) / 1e3, 1)
     }
 
-    function As(ss, Cs) {
-      return null !== ss.closest(hs) ? "banner" : null !== Cs && Cs.contains(ss) ? "app" : "body"
+    function Nb(bb, Lb) {
+      return null !== bb.closest(Ab) ? "banner" : null !== Lb && Lb.contains(bb) ? "app" : "body"
     }
 
-    function Ss(ss, Cs, ts, ks) {
-      var os, Es, Ps;
-      if (null === ss || ss === Cs || Cs.contains(ss)) return null;
-      const Os = ss.ownerDocument.defaultView,
-        zs = null === Os || void 0 === Os ? void 0 : Os.getComputedStyle(ss),
-        hs = null === Os ? Ts : Ms(ss, Os),
-        ps = "IFRAME" === ss.tagName ? ss : ss.contains(Cs) ? null : ss.querySelector("iframe"),
-        fs = null === ps || null === Os ? Ts : Ms(ps, Os);
-      return `leave covered ${[["trigger",ks],["where",As(ss,ts)],["tag",ss.tagName.toLowerCase()],["id",xs(ss.id)],["class",xs(null!==(os=ss.getAttribute("class"))&&void 0!==os?os:"")],["z",xs(null!==(Es=null===zs||void 0===zs?void 0:zs.zIndex)&&void 0!==Es?Es:"")],["position",xs(null!==(Ps=null===zs||void 0===zs?void 0:zs.position)&&void 0!==Ps?Ps:"")],["size",ws(ss)],["iframe",null===ps?"-":xs(Ds(ps,ss.ownerDocument.baseURI))],["preroll",qs(ss)],["opacity",hs.opacity],["visibility",hs.visibility],["display",hs.display],["frameSize",null===ps?"-":ws(ps)],["frameOpacity",fs.opacity],["frameVisibility",fs.visibility],["frameDisplay",fs.display],["adEndedAgo",Xs()]].map((ss=>{let[Cs,ts]=ss;return`${Cs}=${ts}`})).join(" ")}`
+    function sb(bb, Lb, Qb, Yb) {
+      var Vb, Hb, Sb;
+      if (null === bb || bb === Lb || Lb.contains(bb)) return null;
+      const rb = bb.ownerDocument.defaultView,
+        fb = null === rb || void 0 === rb ? void 0 : rb.getComputedStyle(bb),
+        mb = null === rb ? kb : ib(bb, rb),
+        Ab = "IFRAME" === bb.tagName ? bb : bb.contains(Lb) ? null : bb.querySelector("iframe"),
+        Gb = null === Ab || null === rb ? kb : ib(Ab, rb);
+      return `leave covered ${[["trigger",Yb],["where",Nb(bb,Qb)],["tag",bb.tagName.toLowerCase()],["id",Fb(bb.id)],["class",Fb(null!==(Vb=bb.getAttribute("class"))&&void 0!==Vb?Vb:"")],["z",Fb(null!==(Hb=null===fb||void 0===fb?void 0:fb.zIndex)&&void 0!==Hb?Hb:"")],["position",Fb(null!==(Sb=null===fb||void 0===fb?void 0:fb.position)&&void 0!==Sb?Sb:"")],["size",ab(bb)],["iframe",null===Ab?"-":Fb(wb(Ab,bb.ownerDocument.baseURI))],["preroll",Xb(bb)],["opacity",mb.opacity],["visibility",mb.visibility],["display",mb.display],["frameSize",null===Ab?"-":ab(Ab)],["frameOpacity",Gb.opacity],["frameVisibility",Gb.visibility],["frameDisplay",Gb.display],["adEndedAgo",lb()]].map((bb=>{let[Lb,Qb]=bb;return`${Lb}=${Qb}`})).join(" ")}`
     }
 
-    function us(ss) {
-      const Cs = ss.getBoundingClientRect();
-      return 0 === Cs.width || 0 === Cs.height ? null : {
-        x: Cs.left + Cs.width / 2,
-        y: Cs.top + Cs.height / 2
+    function xb(bb) {
+      const Lb = bb.getBoundingClientRect();
+      return 0 === Lb.width || 0 === Lb.height ? null : {
+        x: Lb.left + Lb.width / 2,
+        y: Lb.top + Lb.height / 2
       }
     }
 
-    function ns(ss, Cs) {
-      const ts = ss.getBoundingClientRect(),
-        ks = Cs.getBoundingClientRect();
-      return Math.max(ts.left, ks.left) < Math.min(ts.right, ks.right) && Math.max(ts.top, ks.top) < Math.min(ts.bottom, ks.bottom)
+    function zb(bb, Lb) {
+      const Qb = bb.getBoundingClientRect(),
+        Yb = Lb.getBoundingClientRect();
+      return Math.max(Qb.left, Yb.left) < Math.min(Qb.right, Yb.right) && Math.max(Qb.top, Yb.top) < Math.min(Qb.bottom, Yb.bottom)
     }
 
-    function vs(ss, Cs, ts, ks) {
-      const os = ss.getBoundingClientRect();
-      return Cs >= os.left - ks && Cs <= os.right + ks && ts >= os.top - ks && ts <= os.bottom + ks
+    function Pb(bb, Lb, Qb, Yb) {
+      const Vb = bb.getBoundingClientRect();
+      return Lb >= Vb.left - Yb && Lb <= Vb.right + Yb && Qb >= Vb.top - Yb && Qb <= Vb.bottom + Yb
     }
 
-    function ls(ss) {
-      (0, os.k)("leavecover", ss)
+    function gb(bb) {
+      (0, Vb.j)("leavecover", bb)
     }
-    const Vs = new Set;
+    const Jb = new Set;
 
-    function Gs() {
-      Vs.clear()
+    function eb() {
+      Jb.clear()
     }
 
-    function as(ss) {
-      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ls;
-      const ts = ss.ownerDocument,
-        ks = ts.defaultView;
-      if (null === ks) return () => {};
-      const os = (ss, ts) => {
-          null === ss || Vs.has(ts) || (Vs.add(ts), Cs(ss))
+    function Kb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gb;
+      const Qb = bb.ownerDocument,
+        Yb = Qb.defaultView;
+      if (null === Yb) return () => {};
+      const Vb = (bb, Qb) => {
+          null === bb || Jb.has(Qb) || (Jb.add(Qb), Lb(bb))
         },
-        Es = Cs => {
-          const ks = ss.isConnected ? us(ss) : null;
-          if (null === ks) return;
-          const Es = ts.elementFromPoint(ks.x, ks.y);
-          if (null !== Es) {
-            const ks = ts.getElementById("root");
-            os(Ss(Es, ss, ks, Cs), As(Es, ks))
+        Hb = Lb => {
+          const Yb = bb.isConnected ? xb(bb) : null;
+          if (null === Yb) return;
+          const Hb = Qb.elementFromPoint(Yb.x, Yb.y);
+          if (null !== Hb) {
+            const Yb = Qb.getElementById("root");
+            Vb(sb(Hb, bb, Yb, Lb), Nb(Hb, Yb))
           }
         };
-      let zs = null;
-      const hs = ss => {
-        zs = {
-          x: ss.clientX,
-          y: ss.clientY
+      let Sb = null;
+      const mb = bb => {
+        Sb = {
+          x: bb.clientX,
+          y: bb.clientY
         }
       };
-      let ps = null;
-      const xs = () => {
-          ps = setTimeout((() => {
-            ps = null;
-            const Cs = ts.activeElement;
-            if ("IFRAME" !== (null === Cs || void 0 === Cs ? void 0 : Cs.tagName) || !ss.isConnected) return;
-            const ks = us(ss),
-              Es = null !== ks && vs(Cs, ks.x, ks.y, 0),
-              Ps = zs,
-              hs = null !== Ps && vs(ss, Ps.x, Ps.y, Os);
-            if (ns(Cs, ss) && (Es || hs)) {
-              const ks = ts.getElementById("root");
-              os(Ss(Cs, ss, ks, "blurIframe"), As(Cs, ks))
+      let Ab = null;
+      const Fb = () => {
+          Ab = setTimeout((() => {
+            Ab = null;
+            const Lb = Qb.activeElement;
+            if ("IFRAME" !== (null === Lb || void 0 === Lb ? void 0 : Lb.tagName) || !bb.isConnected) return;
+            const Yb = xb(bb),
+              Hb = null !== Yb && Pb(Lb, Yb.x, Yb.y, 0),
+              rb = Sb,
+              mb = null !== rb && Pb(bb, rb.x, rb.y, fb);
+            if (zb(Lb, bb) && (Hb || mb)) {
+              const Yb = Qb.getElementById("root");
+              Vb(sb(Lb, bb, Yb, "blurIframe"), Nb(Lb, Yb))
             }
           }), 0)
         },
-        Ds = ks.requestAnimationFrame((() => {
-          Es("open")
+        wb = Yb.requestAnimationFrame((() => {
+          Hb("open")
         })),
-        qs = setTimeout((() => {
-          Es("recheck")
-        }), Ps);
-      return ks.addEventListener("pointermove", hs, {
+        Xb = setTimeout((() => {
+          Hb("recheck")
+        }), rb);
+      return Yb.addEventListener("pointermove", mb, {
         capture: !0,
         passive: !0
-      }), ks.addEventListener("pointerdown", hs, {
+      }), Yb.addEventListener("pointerdown", mb, {
         capture: !0,
         passive: !0
-      }), ks.addEventListener("blur", xs), () => {
-        ks.cancelAnimationFrame(Ds), clearTimeout(qs), null !== ps && clearTimeout(ps), ks.removeEventListener("pointermove", hs, {
+      }), Yb.addEventListener("blur", Fb), () => {
+        Yb.cancelAnimationFrame(wb), clearTimeout(Xb), null !== Ab && clearTimeout(Ab), Yb.removeEventListener("pointermove", mb, {
           capture: !0
-        }), ks.removeEventListener("pointerdown", hs, {
+        }), Yb.removeEventListener("pointerdown", mb, {
           capture: !0
-        }), ks.removeEventListener("blur", xs)
+        }), Yb.removeEventListener("blur", Fb)
       }
     }
 
-    function Fs() {
-      (0, ks.h)(as)
+    function pb() {
+      (0, Yb.i)(Kb)
     }
   },
-  6536: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Ps,
-      f: () => Es,
-      h: () => os
+  6690: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb,
+      h: () => Hb,
+      i: () => Vb
     });
-    let ks = null;
+    let Yb = null;
 
-    function os(ss) {
-      ks = ss
+    function Vb(bb) {
+      Yb = bb
     }
 
-    function Es() {
-      return ks
+    function Hb() {
+      return Yb
     }
 
-    function Ps(ss) {
-      return "bloxd" === ss.site && !ss.isMobileApp && !ss.isTouchScreen
+    function Sb(bb) {
+      return "bloxd" === bb.site && !bb.isMobileApp && !bb.isTouchScreen
+    }
+  },
+  6692: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => wb,
+      f: () => Yb
+    });
+    const Yb = "preroll",
+      Vb = "PrerollWaiting",
+      Hb = 1e4,
+      Sb = /click the play icon/i,
+      rb = 200;
+    let fb = 0;
+
+    function mb(bb) {
+      const Lb = [...bb.querySelectorAll("video")];
+      for (const Qb of bb.querySelectorAll("iframe")) {
+        let bb = null;
+        try {
+          bb = Qb.contentDocument
+        } catch {}
+        null !== bb && Lb.push(...mb(bb))
+      }
+      return Lb
+    }
+
+    function Ab(bb) {
+      return bb.clientWidth > 1 && bb.clientHeight > 1
+    }
+
+    function Fb(bb) {
+      return !bb.paused && bb.currentTime > 0
+    }
+
+    function wb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Hb;
+      const Qb = document.getElementById(Yb);
+      if (null === Qb) return bb(), () => {};
+      let wb = !1;
+      const Xb = Lb => {
+          wb || (wb = !0, clearInterval(zb), clearTimeout(Pb), xb.disconnect(), kb.clear(), lb.abort(), fb--, 0 === fb && Qb.classList.remove(Vb), Lb && bb())
+        },
+        Gb = new WeakSet,
+        Tb = new WeakSet,
+        kb = new Set,
+        ib = bb => {
+          xb.observe(bb, {
+            subtree: !0,
+            childList: !0,
+            characterData: !0,
+            attributeFilter: ["autoplay"],
+            attributeOldValue: !0
+          })
+        },
+        ab = new WeakSet,
+        lb = new AbortController,
+        Nb = bb => {
+          if (wb) return;
+          ab.has(bb) || (ab.add(bb), bb.addEventListener("load", (() => {
+            Nb(bb)
+          }), {
+            signal: lb.signal
+          }));
+          let Lb = null;
+          try {
+            Lb = bb.contentDocument
+          } catch {}
+          if (null !== Lb && !kb.has(Lb)) {
+            kb.add(Lb), ib(Lb);
+            for (const bb of Lb.querySelectorAll("iframe")) Nb(bb)
+          }
+        },
+        sb = bb => {
+          let Lb = !1;
+          for (const Vb of bb) {
+            var Qb;
+            "characterData" === Vb.type && Sb.test(null !== (Qb = Vb.target.textContent) && void 0 !== Qb ? Qb : "") && (Lb = !0), "attributes" === Vb.type && (null === Vb.oldValue || Vb.target.hasAttribute("autoplay") || Gb.add(Vb.target));
+            for (const bb of Vb.addedNodes) {
+              var Yb;
+              if (Sb.test(null !== (Yb = bb.textContent) && void 0 !== Yb ? Yb : "") && (Lb = !0), "IFRAME" === bb.nodeName) Nb(bb);
+              else if (bb.nodeType === Node.ELEMENT_NODE)
+                for (const Lb of bb.querySelectorAll("iframe")) Nb(Lb)
+            }
+          }
+          Lb && Xb(!0)
+        },
+        xb = new MutationObserver(sb);
+      ib(Qb);
+      for (const Yb of Qb.querySelectorAll("iframe")) Nb(Yb);
+      fb++, Qb.classList.add(Vb);
+      const zb = setInterval((() => {
+          if (sb(xb.takeRecords()), !wb) {
+            for (const bb of Qb.querySelectorAll("iframe")) Nb(bb);
+            for (const bb of mb(Qb))
+              if (bb.autoplay ? Tb.add(bb) : Tb.has(bb) && Gb.add(bb), Ab(bb) && (Fb(bb) || Gb.has(bb) && !bb.autoplay)) return void Xb(!0)
+          }
+        }), rb),
+        Pb = setTimeout((() => {
+          console.warn(`AD: no ad video played in #preroll within ${Lb/1e3}s, letting it take clicks`), Xb(!0)
+        }), Lb);
+      return () => {
+        Xb(!1)
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

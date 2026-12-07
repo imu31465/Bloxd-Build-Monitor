@@ -1,95 +1,462 @@
 export const id = 673;
 export const ids = [673];
 export const modules = {
-  56783: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps
+  57463: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      _KTXTextureLoader: () => Gb
     });
-    var ks = ts(43442);
-    ts(56770), ts(56777);
-    const os = "defaultUboDeclaration",
-      Es = "layout(std140,column_major) uniform;uniform Material\n{vec4 diffuseLeftColor;vec4 diffuseRightColor;vec4 opacityParts;vec4 reflectionLeftColor;vec4 reflectionRightColor;vec4 refractionLeftColor;vec4 refractionRightColor;vec4 emissiveLeftColor;vec4 emissiveRightColor;vec2 vDiffuseInfos;vec2 vAmbientInfos;vec2 vOpacityInfos;vec2 vEmissiveInfos;vec2 vLightmapInfos;vec2 vSpecularInfos;vec3 vBumpInfos;mat4 diffuseMatrix;mat4 ambientMatrix;mat4 opacityMatrix;mat4 emissiveMatrix;mat4 lightmapMatrix;mat4 specularMatrix;mat4 bumpMatrix;vec2 vTangentSpaceParams;float pointSize;float alphaCutOff;mat4 refractionMatrix;vec4 vRefractionInfos;vec3 vRefractionPosition;vec3 vRefractionSize;vec4 vSpecularColor;vec3 vEmissiveColor;vec4 vDiffuseColor;vec3 vAmbientColor;vec4 cameraInfo;vec4 vTextureRepetitionHexTilingParams;vec2 vReflectionInfos;mat4 reflectionMatrix;vec3 vReflectionPosition;vec3 vReflectionSize;\n#define ADDITIONAL_UBO_DECLARATION\n};\n#include<sceneUboDeclaration>\n#include<meshUboDeclaration>\n";
-    ks.e.IncludesShadersStore[os] || (ks.e.IncludesShadersStore[os] = Es);
-    const Ps = {
-      name: os,
-      shader: Es
+    var Yb = Qb(42366);
+    class Vb {
+      constructor(bb, Lb) {
+        if (this.data = bb, this.isInvalid = !1, !Vb.IsValid(bb)) return this.isInvalid = !0, void Yb.d.Error("texture missing KTX identifier");
+        const Qb = Uint32Array.BYTES_PER_ELEMENT,
+          Hb = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * Qb),
+          Sb = 67305985 === Hb.getUint32(0, !0);
+        return this.glType = Hb.getUint32(1 * Qb, Sb), this.glTypeSize = Hb.getUint32(2 * Qb, Sb), this.glFormat = Hb.getUint32(3 * Qb, Sb), this.glInternalFormat = Hb.getUint32(4 * Qb, Sb), this.glBaseInternalFormat = Hb.getUint32(5 * Qb, Sb), this.pixelWidth = Hb.getUint32(6 * Qb, Sb), this.pixelHeight = Hb.getUint32(7 * Qb, Sb), this.pixelDepth = Hb.getUint32(8 * Qb, Sb), this.numberOfArrayElements = Hb.getUint32(9 * Qb, Sb), this.numberOfFaces = Hb.getUint32(10 * Qb, Sb), this.numberOfMipmapLevels = Hb.getUint32(11 * Qb, Sb), this.bytesOfKeyValueData = Hb.getUint32(12 * Qb, Sb), 0 !== this.glType ? (Yb.d.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (Yb.d.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (Yb.d.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== Lb ? (Yb.d.Error("number of faces expected" + Lb + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = Vb.COMPRESSED_2D))
+      }
+      uploadLevels(bb, Lb) {
+        switch (this.loadType) {
+          case Vb.COMPRESSED_2D:
+            this._upload2DCompressedLevels(bb, Lb);
+          case Vb.TEX_2D:
+          case Vb.COMPRESSED_3D:
+          case Vb.TEX_3D:
+        }
+      }
+      _upload2DCompressedLevels(bb, Lb) {
+        let Qb = Vb.HEADER_LEN + this.bytesOfKeyValueData,
+          Yb = this.pixelWidth,
+          Hb = this.pixelHeight;
+        const Sb = Lb ? this.numberOfMipmapLevels : 1;
+        for (let Vb = 0; Vb < Sb; Vb++) {
+          const Lb = new Int32Array(this.data.buffer, this.data.byteOffset + Qb, 1)[0];
+          Qb += 4;
+          for (let Sb = 0; Sb < this.numberOfFaces; Sb++) {
+            const rb = new Uint8Array(this.data.buffer, this.data.byteOffset + Qb, Lb);
+            bb.MG()._uploadCompressedDataToTextureDirectly(bb, bb.format, Yb, Hb, rb, Sb, Vb), Qb += Lb, Qb += 3 - (Lb + 3) % 4
+          }
+          Yb = Math.max(1, .5 * Yb), Hb = Math.max(1, .5 * Hb)
+        }
+      }
+      static IsValid(bb) {
+        if (bb.byteLength >= 12) {
+          const Lb = new Uint8Array(bb.buffer, bb.byteOffset, 12);
+          if (171 === Lb[0] && 75 === Lb[1] && 84 === Lb[2] && 88 === Lb[3] && 32 === Lb[4] && 49 === Lb[5] && 49 === Lb[6] && 187 === Lb[7] && 13 === Lb[8] && 10 === Lb[9] && 26 === Lb[10] && 10 === Lb[11]) return !0
+        }
+        return !1
+      }
+    }
+    Vb.HEADER_LEN = 64, Vb.COMPRESSED_2D = 0, Vb.COMPRESSED_3D = 1, Vb.TEX_2D = 2, Vb.TEX_3D = 3;
+    var Hb, Sb, rb, fb = Qb(57466),
+      mb = Qb(44290);
+
+    function Ab(bb, Lb) {
+      const Qb = Lb?.jsDecoderModule || KTX2DECODER;
+      bb && (bb.wasmBaseUrl && (Qb.Transcoder.WasmBaseUrl = bb.wasmBaseUrl), bb.wasmUASTCToASTC && (Qb.LiteTranscoder_UASTC_ASTC.WasmModuleURL = bb.wasmUASTCToASTC), bb.wasmUASTCToBC7 && (Qb.LiteTranscoder_UASTC_BC7.WasmModuleURL = bb.wasmUASTCToBC7), bb.wasmUASTCToRGBA_UNORM && (Qb.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = bb.wasmUASTCToRGBA_UNORM), bb.wasmUASTCToRGBA_SRGB && (Qb.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = bb.wasmUASTCToRGBA_SRGB), bb.wasmUASTCToR8_UNORM && (Qb.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = bb.wasmUASTCToR8_UNORM), bb.wasmUASTCToRG8_UNORM && (Qb.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = bb.wasmUASTCToRG8_UNORM), bb.jsMSCTranscoder && (Qb.MSCTranscoder.JSModuleURL = bb.jsMSCTranscoder), bb.wasmMSCTranscoder && (Qb.MSCTranscoder.WasmModuleURL = bb.wasmMSCTranscoder), bb.wasmZSTDDecoder && (Qb.ZSTDDecoder.WasmModuleURL = bb.wasmZSTDDecoder)), Lb && (Lb.wasmUASTCToASTC && (Qb.LiteTranscoder_UASTC_ASTC.WasmBinary = Lb.wasmUASTCToASTC), Lb.wasmUASTCToBC7 && (Qb.LiteTranscoder_UASTC_BC7.WasmBinary = Lb.wasmUASTCToBC7), Lb.wasmUASTCToRGBA_UNORM && (Qb.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = Lb.wasmUASTCToRGBA_UNORM), Lb.wasmUASTCToRGBA_SRGB && (Qb.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = Lb.wasmUASTCToRGBA_SRGB), Lb.wasmUASTCToR8_UNORM && (Qb.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = Lb.wasmUASTCToR8_UNORM), Lb.wasmUASTCToRG8_UNORM && (Qb.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = Lb.wasmUASTCToRG8_UNORM), Lb.jsMSCTranscoder && (Qb.MSCTranscoder.JSModule = Lb.jsMSCTranscoder), Lb.wasmMSCTranscoder && (Qb.MSCTranscoder.WasmBinary = Lb.wasmMSCTranscoder), Lb.wasmZSTDDecoder && (Qb.ZSTDDecoder.WasmBinary = Lb.wasmZSTDDecoder))
+    }
+
+    function Fb(bb) {
+      let Lb;
+      "undefined" === typeof bb && "undefined" !== typeof KTX2DECODER && (bb = KTX2DECODER), onmessage = Qb => {
+        if (Qb.data) switch (Qb.data.action) {
+          case "init": {
+            const Yb = Qb.data.urls;
+            Yb && (Yb.jsDecoderModule && "undefined" === typeof bb && (importScripts(Yb.jsDecoderModule), bb = KTX2DECODER), Ab(Yb)), Qb.data.wasmBinaries && Ab(void 0, {
+              ...Qb.data.wasmBinaries,
+              jsDecoderModule: bb
+            }), Lb = new bb.KTX2Decoder, postMessage({
+              action: "init"
+            });
+            break
+          }
+          case "setDefaultDecoderOptions":
+            bb.KTX2Decoder.DefaultDecoderOptions = Qb.data.options;
+            break;
+          case "decode":
+            Lb.decode(Qb.data.data, Qb.data.caps, Qb.data.options).then((bb => {
+              const Lb = [];
+              for (let Qb = 0; Qb < bb.mipmaps.length; ++Qb) {
+                const Yb = bb.mipmaps[Qb];
+                Yb && Yb.data && Lb.push(Yb.data.buffer)
+              }
+              postMessage({
+                action: "decoded",
+                success: !0,
+                decodedData: bb
+              }, Lb)
+            })).catch((bb => {
+              postMessage({
+                action: "decoded",
+                success: !1,
+                Nm: bb
+              })
+            }))
+        }
+      }
+    }! function(bb) {
+      bb[bb.ETC1S = 0] = "ETC1S", bb[bb.UASTC4x4 = 1] = "UASTC4x4", bb[bb.RGBA32 = 2] = "RGBA32"
+    }(Hb || (Hb = {})),
+    function(bb) {
+      bb[bb.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", bb[bb.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", bb[bb.BC7_RGBA = 1] = "BC7_RGBA", bb[bb.BC3_RGBA = 2] = "BC3_RGBA", bb[bb.BC1_RGB = 3] = "BC1_RGB", bb[bb.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", bb[bb.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", bb[bb.ETC2_RGBA = 6] = "ETC2_RGBA", bb[bb.ETC1_RGB = 7] = "ETC1_RGB", bb[bb.RGBA32 = 8] = "RGBA32", bb[bb.R8 = 9] = "R8", bb[bb.RG8 = 10] = "RG8"
+    }(Sb || (Sb = {})),
+    function(bb) {
+      bb[bb.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", bb[bb.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", bb[bb.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", bb[bb.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", bb[bb.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", bb[bb.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", bb[bb.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", bb[bb.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", bb[bb.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", bb[bb.RGBA8Format = 32856] = "RGBA8Format", bb[bb.R8Format = 33321] = "R8Format", bb[bb.RG8Format = 33323] = "RG8Format"
+    }(rb || (rb = {}));
+    class wb {
+      static GetDefaultNumWorkers() {
+        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
+      }
+      static _Initialize(bb) {
+        if (wb._WorkerPoolPromise || wb._DecoderModulePromise) return;
+        const Lb = {
+          wasmBaseUrl: mb.g.ScriptBaseUrl,
+          jsDecoderModule: mb.g.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
+          wasmUASTCToASTC: mb.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
+          wasmUASTCToBC7: mb.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
+          wasmUASTCToRGBA_UNORM: mb.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
+          wasmUASTCToRGBA_SRGB: mb.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
+          wasmUASTCToR8_UNORM: mb.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
+          wasmUASTCToRG8_UNORM: mb.g.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
+          jsMSCTranscoder: mb.g.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
+          wasmMSCTranscoder: mb.g.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
+          wasmZSTDDecoder: mb.g.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
+        };
+        bb && "function" === typeof Worker && "undefined" !== typeof URL ? wb._WorkerPoolPromise = new Promise((Qb => {
+          const Yb = `${Ab}(${Fb})()`,
+            Vb = URL.createObjectURL(new Blob([Yb], {
+              type: "application/javascript"
+            }));
+          Qb(new fb.b(bb, (async () => await async function(bb, Lb, Qb) {
+            return await new Promise(((Yb, Vb) => {
+              const Hb = Lb => {
+                  bb.removeEventListener("error", Hb), bb.removeEventListener("message", Sb), Vb(Lb)
+                },
+                Sb = Lb => {
+                  "init" === Lb.data.action && (bb.removeEventListener("error", Hb), bb.removeEventListener("message", Sb), Yb(bb))
+                };
+              bb.addEventListener("error", Hb), bb.addEventListener("message", Sb), bb.postMessage({
+                action: "init",
+                urls: Qb,
+                wasmBinaries: Lb
+              })
+            }))
+          }(new Worker(Vb), void 0, Lb))))
+        })) : "undefined" === typeof wb._KTX2DecoderModule ? wb._DecoderModulePromise = mb.g.LoadBabylonScriptAsync(Lb.jsDecoderModule).then((() => (wb._KTX2DecoderModule = KTX2DECODER, wb._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, wb._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, Ab(Lb, wb._KTX2DecoderModule), new wb._KTX2DecoderModule.KTX2Decoder))) : (wb._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, wb._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, wb._DecoderModulePromise = Promise.resolve(new wb._KTX2DecoderModule.KTX2Decoder))
+      }
+      constructor(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wb.DefaultNumWorkers;
+        this._engine = bb;
+        const Qb = "object" === typeof Lb && Lb.workerPool || wb.WorkerPool;
+        if (Qb) wb._WorkerPoolPromise = Promise.resolve(Qb);
+        else {
+          "object" === typeof Lb ? wb._KTX2DecoderModule = Lb?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (wb._KTX2DecoderModule = KTX2DECODER);
+          const bb = "number" === typeof Lb ? Lb : Lb.numWorkers ?? wb.DefaultNumWorkers;
+          wb._Initialize(bb)
+        }
+      }
+      async _uploadAsync(bb, Lb, Qb) {
+        const Yb = await this._decodeAsync(bb, Qb);
+        this._createTexture(Yb, Lb, Qb)
+      }
+      async _decodeAsync(bb, Lb) {
+        const Qb = this._engine.getCaps(),
+          Yb = {
+            astc: !!Qb.astc,
+            bptc: !!Qb.bptc,
+            s3tc: !!Qb.s3tc,
+            pvrtc: !!Qb.pvrtc,
+            etc2: !!Qb.etc2,
+            etc1: !!Qb.etc1
+          };
+        if (wb._WorkerPoolPromise) {
+          const Qb = await wb._WorkerPoolPromise;
+          return await new Promise(((Vb, Hb) => {
+            Qb.push(((Qb, Sb) => {
+              const rb = bb => {
+                  Qb.removeEventListener("error", rb), Qb.removeEventListener("message", fb), Hb(bb), Sb()
+                },
+                fb = bb => {
+                  "decoded" === bb.data.action && (Qb.removeEventListener("error", rb), Qb.removeEventListener("message", fb), bb.data.success ? Vb(bb.data.decodedData) : Hb({
+                    message: bb.data.Nm
+                  }), Sb())
+                };
+              Qb.addEventListener("error", rb), Qb.addEventListener("message", fb), Qb.postMessage({
+                action: "setDefaultDecoderOptions",
+                options: wb.DefaultDecoderOptions._getKTX2DecoderOptions()
+              });
+              const mb = new Uint8Array(bb.byteLength);
+              mb.set(new Uint8Array(bb.buffer, bb.byteOffset, bb.byteLength)), Qb.postMessage({
+                action: "decode",
+                data: mb,
+                caps: Yb,
+                options: Lb
+              }, [mb.buffer])
+            }))
+          }))
+        }
+        if (wb._DecoderModulePromise) {
+          const Yb = await wb._DecoderModulePromise;
+          return wb.DefaultDecoderOptions.isDirty && (wb._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = wb.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((Vb, Hb) => {
+            Yb.decode(bb, Qb, Lb).then((bb => {
+              Vb(bb)
+            })).catch((bb => {
+              Hb({
+                message: bb
+              })
+            }))
+          }))
+        }
+        throw new Error("KTX2 decoder module is not available")
+      }
+      _createTexture(bb, Lb, Qb) {
+        if ((bb.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
+        this._engine._bindTextureDirectly(3553, Lb), Qb && (Qb.transcodedFormat = bb.transcodedFormat, Qb.isInGammaSpace = bb.isInGammaSpace, Qb.hasAlpha = bb.hasAlpha, Qb.transcoderName = bb.transcoderName);
+        let Yb = !0;
+        switch (bb.transcodedFormat) {
+          case 32856:
+            Lb.type = 0, Lb.format = 5;
+            break;
+          case 33321:
+            Lb.type = 0, Lb.format = 6;
+            break;
+          case 33323:
+            Lb.type = 0, Lb.format = 7;
+            break;
+          default:
+            Lb.format = bb.transcodedFormat, Yb = !1
+        }
+        if (Lb._gammaSpace = bb.isInGammaSpace, Lb.generateMipMaps = bb.mipmaps.length > 1, Lb.width = bb.mipmaps[0].width, Lb.height = bb.mipmaps[0].height, bb.errors) throw new Error("KTX2 container - could not transcode the data. " + bb.errors);
+        for (let Vb = 0; Vb < bb.mipmaps.length; ++Vb) {
+          const Qb = bb.mipmaps[Vb];
+          if (!Qb || !Qb.data) throw new Error("KTX2 container - could not transcode one of the image");
+          Yb ? (Lb.width = Qb.width, Lb.height = Qb.height, this._engine._uploadDataToTextureDirectly(Lb, Qb.data, 0, Vb, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(Lb, bb.transcodedFormat, Qb.width, Qb.height, Qb.data, 0, Vb)
+        }
+        Lb._extension = ".ktx2", Lb.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+      }
+      static IsValid(bb) {
+        if (bb.byteLength >= 12) {
+          const Lb = new Uint8Array(bb.buffer, bb.byteOffset, 12);
+          if (171 === Lb[0] && 75 === Lb[1] && 84 === Lb[2] && 88 === Lb[3] && 32 === Lb[4] && 50 === Lb[5] && 48 === Lb[6] && 187 === Lb[7] && 13 === Lb[8] && 10 === Lb[9] && 26 === Lb[10] && 10 === Lb[11]) return !0
+        }
+        return !1
+      }
+    }
+
+    function Xb(bb) {
+      switch (bb) {
+        case 35916:
+          return 33776;
+        case 35918:
+          return 33778;
+        case 35919:
+          return 33779;
+        case 37493:
+          return 37492;
+        case 37497:
+          return 37496;
+        case 37495:
+          return 37494;
+        case 37840:
+          return 37808;
+        case 37841:
+          return 37809;
+        case 37842:
+          return 37810;
+        case 37843:
+          return 37811;
+        case 37844:
+          return 37812;
+        case 37845:
+          return 37813;
+        case 37846:
+          return 37814;
+        case 37847:
+          return 37815;
+        case 37848:
+          return 37816;
+        case 37849:
+          return 37817;
+        case 37850:
+          return 37818;
+        case 37851:
+          return 37819;
+        case 37852:
+          return 37820;
+        case 37853:
+          return 37821;
+        case 36493:
+          return 36492
+      }
+      return null
+    }
+    wb.URLConfig = {
+      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
+      wasmUASTCToASTC: null,
+      wasmUASTCToBC7: null,
+      wasmUASTCToRGBA_UNORM: null,
+      wasmUASTCToRGBA_SRGB: null,
+      wasmUASTCToR8_UNORM: null,
+      wasmUASTCToRG8_UNORM: null,
+      jsMSCTranscoder: null,
+      wasmMSCTranscoder: null,
+      wasmZSTDDecoder: null
+    }, wb.DefaultNumWorkers = wb.GetDefaultNumWorkers(), wb.DefaultDecoderOptions = new class {
+      constructor() {
+        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
+      }
+      get isDirty() {
+        return this._isDirty
+      }
+      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
+        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
+      }
+      set useRGBAIfASTCBC7NotAvailableWhenUASTC(bb) {
+        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== bb && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = bb, this._isDirty = !0)
+      }
+      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
+        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
+      }
+      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(bb) {
+        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== bb && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = bb, this._isDirty = !0)
+      }
+      get forceRGBA() {
+        return this._forceRGBA
+      }
+      set forceRGBA(bb) {
+        this._forceRGBA !== bb && (this._forceRGBA = bb, this._isDirty = !0)
+      }
+      get forceR8() {
+        return this._forceR8
+      }
+      set forceR8(bb) {
+        this._forceR8 !== bb && (this._forceR8 = bb, this._isDirty = !0)
+      }
+      get forceRG8() {
+        return this._forceRG8
+      }
+      set forceRG8(bb) {
+        this._forceRG8 !== bb && (this._forceRG8 = bb, this._isDirty = !0)
+      }
+      get bypassTranscoders() {
+        return this._bypassTranscoders
+      }
+      set bypassTranscoders(bb) {
+        this._bypassTranscoders !== bb && (this._bypassTranscoders = bb, this._isDirty = !0)
+      }
+      _getKTX2DecoderOptions() {
+        if (!this._isDirty) return this._ktx2DecoderOptions;
+        this._isDirty = !1;
+        const bb = {};
+        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (bb.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (bb.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (bb.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (bb.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (bb.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (bb.transcodeFormatDecisionTree = {
+          UASTC: {
+            transcodeFormat: [Sb.BC1_RGB, Sb.BC3_RGBA],
+            yes: {
+              transcodeFormat: Sb.RGBA32,
+              engineFormat: 32856,
+              roundToMultiple4: !1
+            }
+          }
+        }), this._ktx2DecoderOptions = bb, bb
+      }
+    };
+    class Gb {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(bb, Lb, Qb, Yb) {
+        if (Array.isArray(bb)) return;
+        Lb._invertVScale = !Lb.invertY;
+        const Hb = Lb.MG(),
+          Sb = new Vb(bb, 6),
+          rb = Xb(Sb.glInternalFormat);
+        null !== rb ? (Lb.format = rb, Lb._useSRGBBuffer = Hb._getUseSRGBBuffer(!0, !Lb.generateMipMaps), Lb._gammaSpace = !0) : Lb.format = Sb.glInternalFormat;
+        const fb = Sb.numberOfMipmapLevels > 1 && Lb.generateMipMaps;
+        Hb._unpackFlipY(!0), Sb.uploadLevels(Lb, Lb.generateMipMaps), Lb.width = Sb.pixelWidth, Lb.height = Sb.pixelHeight, Hb._setCubeMapTextureParams(Lb, fb, Sb.numberOfMipmapLevels - 1), Lb.isReady = !0, Lb.onLoadedObservable.notifyObservers(Lb), Lb.onLoadedObservable.clear(), Yb && Yb()
+      }
+      loadData(bb, Lb, Qb, Hb) {
+        if (Vb.IsValid(bb)) {
+          Lb._invertVScale = !Lb.invertY;
+          const Yb = new Vb(bb, 1),
+            Hb = Xb(Yb.glInternalFormat);
+          null !== Hb ? (Lb.format = Hb, Lb._useSRGBBuffer = Lb.MG()._getUseSRGBBuffer(!0, !Lb.generateMipMaps), Lb._gammaSpace = !0) : Lb.format = Yb.glInternalFormat, Qb(Yb.pixelWidth, Yb.pixelHeight, Lb.generateMipMaps, !0, (() => {
+            Yb.uploadLevels(Lb, Lb.generateMipMaps)
+          }), Yb.isInvalid)
+        } else if (wb.IsValid(bb)) {
+          new wb(Lb.MG())._uploadAsync(bb, Lb, Hb).then((() => {
+            Qb(Lb.width, Lb.height, Lb.generateMipMaps, !0, (() => {}), !1)
+          }), (bb => {
+            Yb.d.Warn(`Failed to load KTX2 texture data: ${bb.message}`), Qb(0, 0, !1, !1, (() => {}), !0)
+          }))
+        } else Yb.d.Error("texture missing KTX identifier"), Qb(0, 0, !1, !1, (() => {}), !0)
+      }
     }
   },
-  56948: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      defaultPixelShader: () => CC
+  57466: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Vb
     });
-    var ks = ts(43442),
-      os = ts(56955);
-    const Es = "defaultFragmentDeclaration",
-      Ps = "uniform vec4 vEyePosition;uniform vec4 vDiffuseColor;uniform vec4 vSpecularColor;uniform vec3 vEmissiveColor;uniform vec3 vAmbientColor;uniform float visibility;\n#ifdef DIFFUSE\nuniform vec2 vDiffuseInfos;\n#endif\n#ifdef AMBIENT\nuniform vec2 vAmbientInfos;\n#endif\n#ifdef OPACITY \nuniform vec2 vOpacityInfos;\n#endif\n#ifdef EMISSIVE\nuniform vec2 vEmissiveInfos;\n#endif\n#ifdef LIGHTMAP\nuniform vec2 vLightmapInfos;\n#endif\n#ifdef BUMP\nuniform vec3 vBumpInfos;uniform vec2 vTangentSpaceParams;\n#endif\n#ifdef ALPHATEST\nuniform float alphaCutOff;\n#endif\n#if defined(REFLECTIONMAP_SPHERICAL) || defined(REFLECTIONMAP_PROJECTION) || defined(REFRACTION) || defined(PREPASS)\nuniform mat4 view;\n#endif\n#ifdef REFRACTION\nuniform vec4 vRefractionInfos;\n#ifndef REFRACTIONMAP_3D\nuniform mat4 refractionMatrix;\n#endif\n#ifdef REFRACTIONFRESNEL\nuniform vec4 refractionLeftColor;uniform vec4 refractionRightColor;\n#endif\n#if defined(USE_LOCAL_REFRACTIONMAP_CUBIC) && defined(REFRACTIONMAP_3D)\nuniform vec3 vRefractionPosition;uniform vec3 vRefractionSize; \n#endif\n#endif\n#if defined(SPECULAR) && defined(SPECULARTERM)\nuniform vec2 vSpecularInfos;\n#endif\n#ifdef DIFFUSEFRESNEL\nuniform vec4 diffuseLeftColor;uniform vec4 diffuseRightColor;\n#endif\n#ifdef OPACITYFRESNEL\nuniform vec4 opacityParts;\n#endif\n#ifdef EMISSIVEFRESNEL\nuniform vec4 emissiveLeftColor;uniform vec4 emissiveRightColor;\n#endif\n#if defined(REFLECTION) || (defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED))\nuniform vec2 vReflectionInfos;\n#if defined(REFLECTIONMAP_PLANAR) || defined(REFLECTIONMAP_CUBIC) || defined(REFLECTIONMAP_PROJECTION) || defined(REFLECTIONMAP_EQUIRECTANGULAR) || defined(REFLECTIONMAP_SPHERICAL) || defined(REFLECTIONMAP_SKYBOX)\nuniform mat4 reflectionMatrix;\n#endif\n#ifndef REFLECTIONMAP_SKYBOX\n#if defined(USE_LOCAL_REFLECTIONMAP_CUBIC) && defined(REFLECTIONMAP_CUBIC)\nuniform vec3 vReflectionPosition;uniform vec3 vReflectionSize; \n#endif\n#endif\n#ifdef REFLECTIONFRESNEL\nuniform vec4 reflectionLeftColor;uniform vec4 reflectionRightColor;\n#endif\n#endif\n#ifdef DETAIL\nuniform vec4 vDetailInfos;\n#endif\n#include<decalFragmentDeclaration>\n#if TEXTURE_REPETITION_MODE>0\nuniform vec4 vTextureRepetitionHexTilingParams;\n#endif\n#define ADDITIONAL_FRAGMENT_DECLARATION\n";
-    ks.e.IncludesShadersStore[Es] || (ks.e.IncludesShadersStore[Es] = Ps);
-    const Os = {
-      name: Es,
-      shader: Ps
-    };
-    var zs = ts(56770),
-      hs = ts(56777),
-      ps = ts(56783),
-      xs = ts(56961),
-      Ds = ts(56966),
-      qs = ts(56970),
-      fs = ts(56823),
-      Hs = ts(56787),
-      Ts = ts(56973),
-      Ms = ts(56977),
-      ws = ts(56985),
-      Xs = ts(56988);
-    const As = "lightsFragmentFunctions",
-      Ss = "struct lightingInfo\n{vec3 diffuse;\n#ifdef SPECULARTERM\nvec3 specular;\n#endif\n#ifdef NDOTL\nfloat ndl;\n#endif\n};lightingInfo computeLighting(vec3 viewDirectionW,vec3 vNormal,vec4 lightData,vec3 diffuseColor,vec3 specularColor,float range,float glossiness) {lightingInfo result;vec3 lightVectorW;float attenuation=1.0;if (lightData.w==0.)\n{vec3 direction=lightData.xyz-vPositionW;attenuation=max(0.,1.0-length(direction)/range);lightVectorW=normalize(direction);}\nelse\n{lightVectorW=normalize(-lightData.xyz);}\nfloat ndl=max(0.,dot(vNormal,lightVectorW));\n#ifdef NDOTL\nresult.ndl=ndl;\n#endif\nresult.diffuse=ndl*diffuseColor*attenuation;\n#ifdef SPECULARTERM\nvec3 angleW=normalize(viewDirectionW+lightVectorW);float specComp=max(0.,dot(vNormal,angleW));specComp=pow(specComp,max(1.,glossiness));result.specular=specComp*specularColor*attenuation;\n#endif\nreturn result;}\nfloat getAttenuation(float cosAngle,float exponent) {return max(0.,pow(cosAngle,exponent));}\nfloat getIESAttenuation(float cosAngle,sampler2D iesLightSampler) {float angle=acos(cosAngle)/PI;return texture2D(iesLightSampler,vec2(angle,0.)).r;}\nlightingInfo basicSpotLighting(vec3 viewDirectionW,vec3 lightVectorW,vec3 vNormal,float attenuation,vec3 diffuseColor,vec3 specularColor,float glossiness) {lightingInfo result; \nfloat ndl=max(0.,dot(vNormal,lightVectorW));\n#ifdef NDOTL\nresult.ndl=ndl;\n#endif\nresult.diffuse=ndl*diffuseColor*attenuation;\n#ifdef SPECULARTERM\nvec3 angleW=normalize(viewDirectionW+lightVectorW);float specComp=max(0.,dot(vNormal,angleW));specComp=pow(specComp,max(1.,glossiness));result.specular=specComp*specularColor*attenuation;\n#endif\nreturn result;}\nlightingInfo computeIESSpotLighting(vec3 viewDirectionW,vec3 vNormal,vec4 lightData,vec4 lightDirection,vec3 diffuseColor,vec3 specularColor,float range,float glossiness,sampler2D iesLightSampler) { \nvec3 direction=lightData.xyz-vPositionW;vec3 lightVectorW=normalize(direction);float attenuation=max(0.,1.0-length(direction)/range);float dotProduct=dot(lightDirection.xyz,-lightVectorW);float cosAngle=max(0.,dotProduct);if (cosAngle>=lightDirection.w)\n{ \nattenuation*=getIESAttenuation(dotProduct,iesLightSampler);return basicSpotLighting(viewDirectionW,lightVectorW,vNormal,attenuation,diffuseColor,specularColor,glossiness);}\nlightingInfo result;result.diffuse=vec3(0.);\n#ifdef SPECULARTERM\nresult.specular=vec3(0.);\n#endif\n#ifdef NDOTL\nresult.ndl=0.;\n#endif\nreturn result;}\nlightingInfo computeSpotLighting(vec3 viewDirectionW,vec3 vNormal,vec4 lightData,vec4 lightDirection,vec3 diffuseColor,vec3 specularColor,float range,float glossiness) {vec3 direction=lightData.xyz-vPositionW;vec3 lightVectorW=normalize(direction);float attenuation=max(0.,1.0-length(direction)/range);float cosAngle=max(0.,dot(lightDirection.xyz,-lightVectorW));if (cosAngle>=lightDirection.w)\n{ \nattenuation*=getAttenuation(cosAngle,lightData.w);return basicSpotLighting(viewDirectionW,lightVectorW,vNormal,attenuation,diffuseColor,specularColor,glossiness);}\nlightingInfo result;result.diffuse=vec3(0.);\n#ifdef SPECULARTERM\nresult.specular=vec3(0.);\n#endif\n#ifdef NDOTL\nresult.ndl=0.;\n#endif\nreturn result;}\nlightingInfo computeHemisphericLighting(vec3 viewDirectionW,vec3 vNormal,vec4 lightData,vec3 diffuseColor,vec3 specularColor,vec3 groundColor,float glossiness) {lightingInfo result;float ndl=dot(vNormal,lightData.xyz)*0.5+0.5;\n#ifdef NDOTL\nresult.ndl=ndl;\n#endif\nresult.diffuse=mix(groundColor,diffuseColor,ndl);\n#ifdef SPECULARTERM\nvec3 angleW=normalize(viewDirectionW+lightData.xyz);float specComp=max(0.,dot(vNormal,angleW));specComp=pow(specComp,max(1.,glossiness));result.specular=specComp*specularColor;\n#endif\nreturn result;}\n#define inline\nvec3 computeProjectionTextureDiffuseLighting(sampler2D projectionLightSampler,mat4 textureProjectionMatrix,vec3 posW){vec4 strq=textureProjectionMatrix*vec4(posW,1.0);strq/=strq.w;vec3 textureColor=texture2D(projectionLightSampler,strq.xy).rgb;return textureColor;}\n#if defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\n#include<ltcHelperFunctions>\nuniform sampler2D areaLightsLTC1Sampler;uniform sampler2D areaLightsLTC2Sampler;\n#define inline\nlightingInfo computeAreaLighting(sampler2D ltc1,sampler2D ltc2,vec3 viewDirectionW,vec3 vNormal,vec3 vPosition,vec3 lightPosition,vec3 halfWidth,vec3 halfHeight,vec3 diffuseColor,vec3 specularColor,float roughness) \n{lightingInfo result;areaLightData data=computeAreaLightSpecularDiffuseFresnel(ltc1,ltc2,viewDirectionW,vNormal,vPosition,lightPosition,halfWidth,halfHeight,roughness);\n#ifdef SPECULARTERM\nvec3 fresnel=( specularColor*data.Fresnel.x+( vec3( 1.0 )-specularColor )*data.Fresnel.y );result.specular+=specularColor*fresnel*data.Specular;\n#endif\nresult.diffuse+=diffuseColor*data.Diffuse;return result;}\nlightingInfo computeAreaLightingWithTexture(sampler2D ltc1,sampler2D ltc2,sampler2D emissionTexture,vec3 viewDirectionW,vec3 vNormal,vec3 vPosition,vec3 lightPosition,vec3 halfWidth,vec3 halfHeight,vec3 diffuseColor,vec3 specularColor,float roughness) \n{lightingInfo result;areaLightData data=computeAreaLightSpecularDiffuseFresnelWithEmission(ltc1,ltc2,emissionTexture,viewDirectionW,vNormal,vPosition,lightPosition,halfWidth,halfHeight,roughness);\n#ifdef SPECULARTERM\nvec3 fresnel=( specularColor*data.Fresnel.x+( vec3( 1.0 )-specularColor )*data.Fresnel.y );result.specular+=specularColor*fresnel*data.Specular;\n#endif\nresult.diffuse+=diffuseColor*data.Diffuse;return result;}\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n#include<clusteredLightingFunctions>\n#define inline\nlightingInfo computeClusteredLighting(\nsampler2D lightDataTexture,\nsampler2D tileMaskTexture,\nvec3 viewDirectionW,\nvec3 vNormal,\nvec4 lightData,\nivec2 sliceRange,\nfloat glossiness\n) {lightingInfo result;ivec2 tilePosition=ivec2(gl_FragCoord.xy*lightData.xy);int maskHeight=int(lightData.z);tilePosition.y=min(tilePosition.y,maskHeight-1);ivec2 batchRange=sliceRange/CLUSTLIGHT_BATCH;int batchOffset=batchRange.x*CLUSTLIGHT_BATCH;tilePosition.y+=maskHeight*batchRange.x;for (int i=batchRange.x; i<=batchRange.y; i+=1) {uint mask=uint(texelFetch(tileMaskTexture,tilePosition,0).r);tilePosition.y+=maskHeight;int maskOffset=max(sliceRange.x-batchOffset,0);int maskWidth=min(sliceRange.y-batchOffset+1,CLUSTLIGHT_BATCH);mask=extractBits(mask,maskOffset,maskWidth);while (mask != 0u) {uint bit=mask & -mask;mask ^= bit;int position=onlyBitPosition(bit);ClusteredLight light=getClusteredLight(lightDataTexture,batchOffset+maskOffset+position);lightingInfo info;if (light.vLightDirection.w<0.0) {info=computeLighting(viewDirectionW,vNormal,light.vLightData,light.vLightDiffuse.rgb,light.vLightSpecular.rgb,light.vLightDiffuse.a,glossiness);} else {info=computeSpotLighting(viewDirectionW,vNormal,light.vLightData,light.vLightDirection,light.vLightDiffuse.rgb,light.vLightSpecular.rgb,light.vLightDiffuse.a,glossiness);}\nresult.diffuse+=info.diffuse;\n#ifdef SPECULARTERM\nresult.specular+=info.specular;\n#endif\n}\nbatchOffset+=CLUSTLIGHT_BATCH;}\nreturn result;}\n#endif\n";
-    ks.e.IncludesShadersStore[As] || (ks.e.IncludesShadersStore[As] = Ss);
-    const us = {
-      name: As,
-      shader: Ss
-    };
-    var ns = ts(56992),
-      vs = ts(57e3);
-    const ls = "fresnelFunction",
-      Vs = "#ifdef FRESNEL\nfloat computeFresnelTerm(vec3 viewDirection,vec3 worldNormal,float bias,float power)\n{float fresnelTerm=pow(bias+abs(dot(viewDirection,worldNormal)),power);return clamp(fresnelTerm,0.,1.);}\n#endif\n";
-    ks.e.IncludesShadersStore[ls] || (ks.e.IncludesShadersStore[ls] = Vs);
-    const Gs = {
-      name: ls,
-      shader: Vs
-    };
-    var as = ts(57005),
-      Fs = ts(57009),
-      Bs = ts(57016),
-      bs = ts(57025),
-      cs = ts(57034),
-      Ks = ts(57037),
-      Rs = ts(57041),
-      Ls = ts(56868),
-      gs = ts(57047),
-      Us = ts(57049),
-      ys = ts(57051),
-      Ws = ts(57055);
-    const is = "defaultFragmentAlpha",
-      rs = "#ifdef OPACITY\nvec4 opacityMap=TEXRD(opacitySampler,vOpacityUV+uvOffset);\n#ifdef OPACITYRGB\nopacityMap.rgb=opacityMap.rgb*vec3(0.3,0.59,0.11);alpha*=(opacityMap.x+opacityMap.y+opacityMap.z)* vOpacityInfos.y;\n#else\nalpha*=opacityMap.a*vOpacityInfos.y;\n#endif\n#endif\n#if defined(VERTEXALPHA) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nalpha*=vColor.a;\n#endif\n#ifdef OPACITYFRESNEL\nfloat opacityFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,opacityParts.z,opacityParts.w);alpha+=opacityParts.x*(1.0-opacityFresnelTerm)+opacityFresnelTerm*opacityParts.y;\n#endif\n#ifdef ALPHATEST\n#ifdef ALPHATEST_AFTERALLALPHACOMPUTATIONS\nif (alpha<alphaCutOff)\ndiscard;\n#endif\n#ifndef ALPHABLEND\nalpha=1.0;\n#endif\n#endif\n";
-    ks.e.IncludesShadersStore[is] || (ks.e.IncludesShadersStore[is] = rs);
-    const Zs = {
-      name: is,
-      shader: rs
-    };
-    var Qs = ts(57064),
-      Is = ts(57068),
-      Ys = ts(57077),
-      ds = ts(57082),
-      es = ts(57085);
-    const Ns = "defaultPixelShader",
-      ms = "#define CUSTOM_FRAGMENT_EXTENSION\n#include<__decl__defaultFragment>\n#if defined(BUMP) || !defined(NORMAL)\n#extension GL_OES_standard_derivatives : enable\n#endif\n#include<prePassDeclaration>[SCENE_MRT_COUNT]\n#include<oitDeclaration>\n#define CUSTOM_FRAGMENT_BEGIN\n#ifdef LOGARITHMICDEPTH\n#extension GL_EXT_frag_depth : enable\n#endif\nvarying vec3 vPositionW;\n#ifdef NORMAL\nvarying vec3 vNormalW;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vec4 vColor;\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\nvarying float vViewDepth;\n#endif\n#include<mainUVVaryingDeclaration>[1..7]\n#include<helperFunctions>\n#include<__decl__lightFragment>[0..maxSimultaneousLights]\n#include<lightsFragmentFunctions>\n#include<shadowsFragmentFunctions>\n#include<samplerFragmentDeclaration>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse,_SAMPLERNAME_,diffuse)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient,_SAMPLERNAME_,ambient)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity,_SAMPLERNAME_,opacity)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive,_SAMPLERNAME_,emissive)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap,_SAMPLERNAME_,lightmap)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal,_SAMPLERNAME_,decal)\n#ifdef REFRACTION\n#ifdef REFRACTIONMAP_3D\nuniform samplerCube refractionCubeSampler;\n#else\nuniform sampler2D refraction2DSampler;\n#endif\n#endif\n#if defined(SPECULARTERM)\n#include<samplerFragmentDeclaration>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular,_SAMPLERNAME_,specular)\n#endif\n#include<fresnelFunction>\n#ifdef REFLECTION\n#ifdef REFLECTIONMAP_3D\nuniform samplerCube reflectionCubeSampler;\n#else\nuniform sampler2D reflection2DSampler;\n#endif\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vec3 vPositionUVW;\n#else\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vec3 vDirectionW;\n#endif\n#endif\n#include<reflectionFunction>\n#endif\n#include<imageProcessingDeclaration>\n#include<imageProcessingFunctions>\n#include<textureRepetitionFunctions>\n#include<bumpFragmentMainFunctions>\n#include<bumpFragmentFunctions>\n#include<clipPlaneFragmentDeclaration>\n#include<logDepthDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\nvec3 viewDirectionW=normalize(vEyePosition.xyz-vPositionW);vec4 baseColor=vec4(1.,1.,1.,1.);vec3 diffuseColor=vDiffuseColor.rgb;float alpha=vDiffuseColor.a;\n#ifdef NORMAL\nvec3 normalW=normalize(vNormalW);\n#else\nvec3 normalW=normalize(cross(dFdx(vPositionW),dFdy(vPositionW)))*vEyePosition.w;\n#endif\n#include<bumpFragment>\n#ifdef TWOSIDEDLIGHTING\nnormalW=gl_FrontFacing ? normalW : -normalW;\n#endif\n#ifdef DIFFUSE\nbaseColor=TEXRD(diffuseSampler,vDiffuseUV+uvOffset);\n#if defined(ALPHATEST) && !defined(ALPHATEST_AFTERALLALPHACOMPUTATIONS)\nif (baseColor.a<alphaCutOff)\ndiscard;\n#endif\n#ifdef ALPHAFROMDIFFUSE\nalpha*=baseColor.a;\n#endif\n#define CUSTOM_FRAGMENT_UPDATE_ALPHA\nbaseColor.rgb*=vDiffuseInfos.y;\n#endif\n#if defined(DECAL) && !defined(DECAL_AFTER_DETAIL)\nvec4 decalColor=texture2D(decalSampler,vDecalUV+uvOffset);\n#include<decalFragment>(surfaceAlbedo,baseColor,GAMMADECAL,_GAMMADECAL_NOTUSED_)\n#endif\n#ifdef DEPTHPREPASS\n#include<defaultFragmentAlpha>\n#endif\n#include<depthPrePass>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nbaseColor.rgb*=vColor.rgb;\n#endif\n#ifdef DETAIL\nbaseColor.rgb=baseColor.rgb*2.0*mix(0.5,detailColor.r,vDetailInfos.y);\n#endif\n#if defined(DECAL) && defined(DECAL_AFTER_DETAIL)\nvec4 decalColor=texture2D(decalSampler,vDecalUV+uvOffset);\n#include<decalFragment>(surfaceAlbedo,baseColor,GAMMADECAL,_GAMMADECAL_NOTUSED_)\n#endif\n#define CUSTOM_FRAGMENT_UPDATE_DIFFUSE\nvec3 baseAmbientColor=vec3(1.,1.,1.);\n#ifdef AMBIENT\nbaseAmbientColor=TEXRD(ambientSampler,vAmbientUV+uvOffset).rgb*vAmbientInfos.y;\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_LIGHTS\nfloat glossiness=vSpecularColor.a;vec3 specularColor=vSpecularColor.rgb;\n#ifdef SPECULARTERM\n#ifdef SPECULAR\nvec4 specularMapColor=TEXRD(specularSampler,vSpecularUV+uvOffset);specularColor=specularMapColor.rgb;\n#ifdef GLOSSINESS\nglossiness=glossiness*specularMapColor.a;\n#endif\n#endif\n#endif\nvec3 diffuseBase=vec3(0.,0.,0.);lightingInfo info;\n#ifdef SPECULARTERM\nvec3 specularBase=vec3(0.,0.,0.);\n#endif\nfloat shadow=1.;float aggShadow=0.;float numLights=0.;\n#ifdef LIGHTMAP\nvec4 lightmapColor=TEXRD(lightmapSampler,vLightmapUV+uvOffset);\n#ifdef RGBDLIGHTMAP\nlightmapColor.rgb=fromRGBD(lightmapColor);\n#endif\nlightmapColor.rgb*=vLightmapInfos.y;\n#endif\n#include<lightFragment>[0..maxSimultaneousLights]\naggShadow=aggShadow/numLights;vec4 refractionColor=vec4(0.,0.,0.,1.);\n#ifdef REFRACTION\nvec3 refractionVector=normalize(refract(-viewDirectionW,normalW,vRefractionInfos.y));\n#ifdef REFRACTIONMAP_3D\n#ifdef USE_LOCAL_REFRACTIONMAP_CUBIC\nrefractionVector=parallaxCorrectNormal(vPositionW,refractionVector,vRefractionSize,vRefractionPosition);\n#endif\nrefractionVector.y=refractionVector.y*vRefractionInfos.w;vec4 refractionLookup=textureCube(refractionCubeSampler,refractionVector);if (dot(refractionVector,viewDirectionW)<1.0) {refractionColor=refractionLookup;}\n#else\nvec3 vRefractionUVW=vec3(refractionMatrix*(view*vec4(vPositionW+refractionVector*vRefractionInfos.z,1.0)));vec2 refractionCoords=vRefractionUVW.xy/vRefractionUVW.z;refractionCoords.y=1.0-refractionCoords.y;refractionColor=texture2D(refraction2DSampler,refractionCoords);\n#endif\n#ifdef RGBDREFRACTION\nrefractionColor.rgb=fromRGBD(refractionColor);\n#endif\n#ifdef IS_REFRACTION_LINEAR\nrefractionColor.rgb=toGammaSpace(refractionColor.rgb);\n#endif\nrefractionColor.rgb*=vRefractionInfos.x;\n#endif\nvec4 reflectionColor=vec4(0.,0.,0.,1.);\n#ifdef REFLECTION\nvec3 vReflectionUVW=computeReflectionCoords(vec4(vPositionW,1.0),normalW);\n#ifdef REFLECTIONMAP_OPPOSITEZ\nvReflectionUVW.z*=-1.0;\n#endif\n#ifdef REFLECTIONMAP_3D\n#ifdef ROUGHNESS\nfloat bias=vReflectionInfos.y;\n#ifdef SPECULARTERM\n#ifdef SPECULAR\n#ifdef GLOSSINESS\nbias*=(1.0-specularMapColor.a);\n#endif\n#endif\n#endif\nreflectionColor=textureCube(reflectionCubeSampler,vReflectionUVW,bias);\n#else\nreflectionColor=textureCube(reflectionCubeSampler,vReflectionUVW);\n#endif\n#else\nvec2 coords=vReflectionUVW.xy;\n#ifdef REFLECTIONMAP_PROJECTION\ncoords/=vReflectionUVW.z;\n#endif\ncoords.y=1.0-coords.y;reflectionColor=texture2D(reflection2DSampler,coords);\n#endif\n#ifdef RGBDREFLECTION\nreflectionColor.rgb=fromRGBD(reflectionColor);\n#endif\n#ifdef IS_REFLECTION_LINEAR\nreflectionColor.rgb=toGammaSpace(reflectionColor.rgb);\n#endif\nreflectionColor.rgb*=vReflectionInfos.x;\n#ifdef REFLECTIONFRESNEL\nfloat reflectionFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,reflectionRightColor.a,reflectionLeftColor.a);\n#ifdef REFLECTIONFRESNELFROMSPECULAR\n#ifdef SPECULARTERM\nreflectionColor.rgb*=specularColor.rgb*(1.0-reflectionFresnelTerm)+reflectionFresnelTerm*reflectionRightColor.rgb;\n#else\nreflectionColor.rgb*=reflectionLeftColor.rgb*(1.0-reflectionFresnelTerm)+reflectionFresnelTerm*reflectionRightColor.rgb;\n#endif\n#else\nreflectionColor.rgb*=reflectionLeftColor.rgb*(1.0-reflectionFresnelTerm)+reflectionFresnelTerm*reflectionRightColor.rgb;\n#endif\n#endif\n#endif\n#ifdef REFRACTIONFRESNEL\nfloat refractionFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,refractionRightColor.a,refractionLeftColor.a);refractionColor.rgb*=refractionLeftColor.rgb*(1.0-refractionFresnelTerm)+refractionFresnelTerm*refractionRightColor.rgb;\n#endif\n#ifndef DEPTHPREPASS\n#include<defaultFragmentAlpha>\n#endif\nvec3 emissiveColor=vEmissiveColor;\n#ifdef EMISSIVE\nemissiveColor+=TEXRD(emissiveSampler,vEmissiveUV+uvOffset).rgb*vEmissiveInfos.y;\n#endif\n#ifdef EMISSIVEFRESNEL\nfloat emissiveFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,emissiveRightColor.a,emissiveLeftColor.a);emissiveColor*=emissiveLeftColor.rgb*(1.0-emissiveFresnelTerm)+emissiveFresnelTerm*emissiveRightColor.rgb;\n#endif\n#ifdef DIFFUSEFRESNEL\nfloat diffuseFresnelTerm=computeFresnelTerm(viewDirectionW,normalW,diffuseRightColor.a,diffuseLeftColor.a);diffuseBase*=diffuseLeftColor.rgb*(1.0-diffuseFresnelTerm)+diffuseFresnelTerm*diffuseRightColor.rgb;\n#endif\n#ifdef EMISSIVEASILLUMINATION\nvec3 finalDiffuse=clamp(diffuseBase*diffuseColor+vAmbientColor,0.0,1.0)*baseColor.rgb;\n#else\n#ifdef LINKEMISSIVEWITHDIFFUSE\nvec3 finalDiffuse=clamp((diffuseBase+emissiveColor)*diffuseColor+vAmbientColor,0.0,1.0)*baseColor.rgb;\n#else\nvec3 finalDiffuse=clamp(diffuseBase*diffuseColor+emissiveColor+vAmbientColor,0.0,1.0)*baseColor.rgb;\n#endif\n#endif\n#ifdef SPECULARTERM\nvec3 finalSpecular=specularBase*specularColor;\n#ifdef SPECULAROVERALPHA\nalpha=clamp(alpha+dot(finalSpecular,vec3(0.3,0.59,0.11)),0.,1.);\n#endif\n#else\nvec3 finalSpecular=vec3(0.0);\n#endif\n#ifdef REFLECTIONOVERALPHA\nalpha=clamp(alpha+dot(reflectionColor.rgb,vec3(0.3,0.59,0.11)),0.,1.);\n#endif\n#ifdef EMISSIVEASILLUMINATION\nvec4 color=vec4(clamp(finalDiffuse*baseAmbientColor+finalSpecular+reflectionColor.rgb+emissiveColor+refractionColor.rgb,0.0,1.0),alpha);\n#else\nvec4 color=vec4(finalDiffuse*baseAmbientColor+finalSpecular+reflectionColor.rgb+refractionColor.rgb,alpha);\n#endif\n#ifdef LIGHTMAP\n#ifndef LIGHTMAPEXCLUDED\n#ifdef USELIGHTMAPASSHADOWMAP\ncolor.rgb*=lightmapColor.rgb;\n#else\ncolor.rgb+=lightmapColor.rgb;\n#endif\n#endif\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_FOG\ncolor.rgb=max(color.rgb,0.);\n#include<logDepthFragment>\n#include<fogFragment>\n#ifdef IMAGEPROCESSINGPOSTPROCESS\ncolor.rgb=toLinearSpace(color.rgb);\n#else\n#ifdef IMAGEPROCESSING\ncolor.rgb=toLinearSpace(color.rgb);color=applyImageProcessing(color);\n#endif\n#endif\ncolor.a*=visibility;\n#ifdef PREMULTIPLYALPHA\ncolor.rgb*=color.a;\n#endif\n#define CUSTOM_FRAGMENT_BEFORE_FRAGCOLOR\n#ifdef PREPASS\n#if SCENE_MRT_COUNT>0\n#ifdef ALPHATEST\nfloat writeGeometryInfo=1.0;\n#else\nfloat writeGeometryInfo=color.a>0.4 ? 1.0 : 0.0;\n#endif\n#ifdef PREPASS_COLOR\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_COLOR_INDEX,color); \n#endif\n#ifdef PREPASS_POSITION\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_POSITION_INDEX,vec4(vPositionW,writeGeometryInfo));\n#endif\n#ifdef PREPASS_OBJECT_ID\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_OBJECT_ID_INDEX,encodeObjectId(objectId)*writeGeometryInfo);\n#endif\n#ifdef PREPASS_MESH_BLEND_TAG\nmeshBlendTagOutput=writeGeometryInfo>0.0 ? uvec4(uint(meshBlendTag),0u,0u,0u) : uvec4(0u);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_LOCAL_POSITION_INDEX,vec4(vPosition,writeGeometryInfo));\n#endif\n#if defined(PREPASS_VELOCITY)\nvec2 a=(vCurrentPosition.xy/vCurrentPosition.w)*0.5+0.5;vec2 b=(vPreviousPosition.xy/vPreviousPosition.w)*0.5+0.5;vec2 velocity=abs(a-b);velocity=vec2(pow(velocity.x,1.0/3.0),pow(velocity.y,1.0/3.0))*sign(a-b)*0.5+0.5;WRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_VELOCITY_INDEX,vec4(velocity,0.0,writeGeometryInfo));\n#elif defined(PREPASS_VELOCITY_LINEAR)\nvec2 velocity=vec2(0.5)*((vPreviousPosition.xy/vPreviousPosition.w)-(vCurrentPosition.xy/vCurrentPosition.w));WRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_VELOCITY_LINEAR_INDEX,vec4(velocity,0.0,writeGeometryInfo));\n#endif\n#ifdef PREPASS_IRRADIANCE\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_IRRADIANCE_INDEX,vec4(0.0,0.0,0.0,writeGeometryInfo)); \n#endif\n#ifdef PREPASS_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_DEPTH_INDEX,vec4(vViewPos.z,0.0,0.0,writeGeometryInfo)); \n#endif\n#ifdef PREPASS_SCREENSPACE_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_SCREENSPACE_DEPTH_INDEX,vec4(gl_FragCoord.z,0.0,0.0,writeGeometryInfo));\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_NORMALIZED_VIEW_DEPTH_INDEX,vec4(vNormViewDepth,0.0,0.0,writeGeometryInfo));\n#endif\n#ifdef PREPASS_NORMAL\n#ifdef PREPASS_NORMAL_WORLDSPACE\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_NORMAL_INDEX,vec4(normalW,writeGeometryInfo));\n#else\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_NORMAL_INDEX,vec4(normalize((view*vec4(normalW,0.0)).rgb),writeGeometryInfo));\n#endif\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_WORLD_NORMAL_INDEX,vec4(normalW*0.5+0.5,writeGeometryInfo));\n#endif\n#ifdef PREPASS_ALBEDO\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_ALBEDO_INDEX,vec4(baseColor.rgb,writeGeometryInfo));\n#endif\n#ifdef PREPASS_ALBEDO_SQRT\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_ALBEDO_SQRT_INDEX,vec4(sqrt(baseColor.rgb),writeGeometryInfo));\n#endif\n#ifdef PREPASS_REFLECTIVITY\n#if defined(SPECULAR)\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_REFLECTIVITY_INDEX,vec4(toLinearSpace(specularMapColor))*writeGeometryInfo); \n#else\nWRITE_GEOMETRY_FRAGMENT_OUTPUT(PREPASS_REFLECTIVITY_INDEX,vec4(toLinearSpace(specularColor),1.0)*writeGeometryInfo);\n#endif\n#endif\n#endif\n#endif\n#if !defined(PREPASS) || defined(WEBGL2)\ngl_FragColor=color;\n#endif\n#include<oitFragment>\n#if ORDER_INDEPENDENT_TRANSPARENCY\nif (fragDepth==nearestDepth) {frontColor.rgb+=color.rgb*color.a*alphaMultiplier;frontColor.a=1.0-alphaMultiplier*(1.0-color.a);} else {backColor+=color;}\n#endif\n#define CUSTOM_FRAGMENT_MAIN_END\n}\n";
-    ks.e.ShadersStore[Ns] || (ks.e.ShadersStore[Ns] = ms);
-    const sC = [os.c, Os, zs.d, hs.e, ps.e, xs.b, Ds.e, qs.e, fs.c, Hs.c, Ts.c, Ms.d, ws.b, Xs.b, us, ns.d, vs.d, Gs, as.c, Fs.b, Bs.c, bs.d, cs.d, Ks.b, Rs.e, Ls.c, gs.d, Us.d, ys.e, Ws.b, Zs, Qs.c, Is.d, Ys.d, ds.d, es.b];
-    for (const tC of sC) ks.e.IncludesShadersStore[tC.name] || (ks.e.IncludesShadersStore[tC.name] = tC.shader);
-    const CC = {
-      name: Ns,
-      shader: ms
+    class Yb {
+      constructor(bb) {
+        this._pendingActions = new Array, this._workerInfos = bb.map((bb => ({
+          workerPromise: Promise.resolve(bb),
+          idle: !0
+        })))
+      }
+      dispose() {
+        for (const bb of this._workerInfos) bb.workerPromise.then((bb => {
+          bb.terminate()
+        }));
+        this._workerInfos.length = 0, this._pendingActions.length = 0
+      }
+      push(bb) {
+        this._executeOnIdleWorker(bb) || this._pendingActions.push(bb)
+      }
+      _executeOnIdleWorker(bb) {
+        for (const Lb of this._workerInfos)
+          if (Lb.idle) return this._execute(Lb, bb), !0;
+        return !1
+      }
+      _execute(bb, Lb) {
+        bb.idle = !1, bb.workerPromise.then((Qb => {
+          Lb(Qb, (() => {
+            const Lb = this._pendingActions.shift();
+            Lb ? this._execute(bb, Lb) : bb.idle = !0
+          }))
+        }))
+      }
+    }
+    class Vb extends Yb {
+      constructor(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Vb.DefaultOptions;
+        super([]), this._maxWorkers = bb, this._createWorkerAsync = Lb, this._options = Qb
+      }
+      push(bb) {
+        if (!this._executeOnIdleWorker(bb))
+          if (this._workerInfos.length < this._maxWorkers) {
+            const Lb = {
+              workerPromise: this._createWorkerAsync(),
+              idle: !1
+            };
+            this._workerInfos.push(Lb), this._execute(Lb, bb)
+          } else this._pendingActions.push(bb)
+      }
+      _execute(bb, Lb) {
+        bb.timeoutId && (clearTimeout(bb.timeoutId), delete bb.timeoutId), super._execute(bb, ((Qb, Yb) => {
+          Lb(Qb, (() => {
+            Yb(), bb.idle && (bb.timeoutId = setTimeout((() => {
+              bb.workerPromise.then((bb => {
+                bb.terminate()
+              }));
+              const Lb = this._workerInfos.indexOf(bb); - 1 !== Lb && this._workerInfos.splice(Lb, 1)
+            }), this._options.idleTimeElapsedBeforeRelease))
+          }))
+        }))
+      }
+    }
+    Vb.DefaultOptions = {
+      idleTimeElapsedBeforeRelease: 1e3
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,1984 +1,5439 @@
 export const id = 145;
-export const ids = [145, 146];
+export const ids = [145];
 export const modules = {
-  8462: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => os
-    });
-    var ks = ts(1516);
-
-    function os(ss) {
-      let {
-        href: Cs,
-        children: ts
-      } = ss;
-      return (0, ks.jsxs)("a", {
-        className: "WorldCodeAiExternalLink",
-        href: Cs,
-        target: "_blank",
-        rel: "noreferrer noopener",
-        children: [ts, " ", (0, ks.jsx)("span", {
-          "aria-hidden": "true",
-          children: "\u2197"
-        })]
-      })
+  40210: (bb, Lb, Qb) => {
+    function Yb(bb, Lb, Qb, Yb) {
+      return !(Qb && !bb.aimable) && (!Lb || bb.gun && "head" !== Yb)
     }
+
+    function Vb(bb) {
+      return Math.max(.1 * bb, 1)
+    }
+
+    function Hb(bb, Lb) {
+      return !bb && Lb
+    }
+    Qb.d(Lb, {
+      b: () => Hb,
+      d: () => Vb,
+      g: () => Yb
+    })
   },
-  8459: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      WorldCodeAiChatGptNotice: () => qs,
-      WorldCodeAiDeepSeekNotice: () => Ds,
-      WorldCodeAiMistralNotice: () => xs,
-      d: () => Ps,
-      e: () => ps,
-      f: () => hs,
-      h: () => zs,
-      l: () => Os
+  40217: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => rb,
+      g: () => Sb
     });
-    var ks = ts(1428),
-      os = ts(8462),
-      Es = ts(1516);
-    const Ps = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      Os = "https://openai.com/policies/terms-of-use/",
-      zs = "https://openai.com/policies/privacy-policy/",
-      hs = "https://openai.com/enterprise-privacy/",
-      ps = "https://legal.mistral.ai/terms/privacy-policy";
-
-    function xs() {
-      const {
-        t: ss
-      } = (0, ks.F)();
-      return (0, Es.jsxs)(Es.Fragment, {
-        children: [ss("aiHelperSafetyCheck:notice"), " ", (0, Es.jsx)(os.c, {
-          href: hs,
-          children: ss("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, Es.jsx)(os.c, {
-          href: ps,
-          children: ss("aiHelperSafetyCheck:privacyPolicy")
-        })]
-      })
-    }
-
-    function Ds() {
-      const {
-        t: ss
-      } = (0, ks.F)();
-      return (0, Es.jsxs)(Es.Fragment, {
-        children: [ss("superBotXd:deepSeekNotice"), " ", (0, Es.jsx)(os.c, {
-          href: Ps,
-          children: ss("superBotXd:deepSeekPrivacyPolicy")
-        })]
-      })
-    }
-
-    function qs() {
-      const {
-        t: ss
-      } = (0, ks.F)();
-      return (0, Es.jsxs)(Es.Fragment, {
-        children: [ss("aiHelperChatGpt:notice"), " ", (0, Es.jsx)(os.c, {
-          href: Os,
-          children: ss("aiHelperChatGpt:terms")
-        }), " ", (0, Es.jsx)(os.c, {
-          href: zs,
-          children: ss("aiHelperChatGpt:privacyPolicy")
-        })]
-      })
-    }
-  },
-  8450: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      default: () => cs
-    });
-    const ks = 36;
-    var os = ts(49),
-      Es = ts(1428),
-      Ps = ts(763),
-      Os = ts(836),
-      zs = ts(1766),
-      hs = ts(1610),
-      ps = ts(12),
-      xs = ts(2030),
-      Ds = ts(4469),
-      qs = ts(4473),
-      fs = ts(5060),
-      Hs = ts(1516);
-
-    function Ts(ss) {
-      let {
-        allowsPersonalizedAds: Cs
-      } = ss;
-      return (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Hs.jsx)("h2", {
-          children: "4. Cookies and Tracking Technologies"
-        }), (0, Hs.jsx)("h3", {
-          children: "4.1 What Are Cookies?"
-        }), (0, Hs.jsx)("p", {
-          children: "Cookies are small data files stored on your device that help identify you when you visit a website. They allow the site to remember your preferences and provide a smoother experience."
-        }), (0, Hs.jsx)("h3", {
-          children: "4.2 Types of Cookies We Use"
-        }), (0, Hs.jsx)("p", {
-          children: "We use different types of cookies to enhance your experience and ensure that Bloxd.io\xa0functions properly. Here\u2019s what each type of cookie does:"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Type of Cookie"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Purpose"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Example"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Functional Cookies"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Ensure the website works properly by enabling basic functions like navigation and settings."
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Remembering your game settings, progress or language preferences."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Analytical Cookies"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Help us understand how players use the site by collecting anonymized data (e.g., pages visited)."
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Tracking the number of visitors or identifying popular game features."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Ad Cookies"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["Manage ad display frequency, prevent repetitive ads, and help detect fraudulent activity", Cs ? ", and with your consent, enable personalized advertising based on your interests and browsing behavior." : "."]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["Ensuring the same ad doesn\u2019t appear too frequently or detecting fraudulent ad interactions", Cs ? ", and when you consent, showing you ads that are more relevant to your interests." : "."]
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Notice Acceptance Cookies"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Record whether you have acknowledged or accepted notices, such as our cookie policy."
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Storing your acceptance of our cookie banner or other notifications."
-              })
-            })]
-          }), qs.c && (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Session Recording Storage (only until a recording is sent)"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Store, on your device, parts of a recording that haven\u2019t been sent to us yet, and a small helper that finishes sending them after you close the page. They hold no ID that links them to you or your device."
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Session recordings (section 2.5)."
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("h3", {
-          children: "4.3 Managing Cookies"
-        }), (0, Hs.jsx)("p", {
-          children: "You can control cookie settings through your browser. Below are links to guides on how to manage cookies for common browsers:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "Google Chrome: Go to Settings > Privacy and Security > Clear browsing data > Cookies and other site data."
-          }), (0, Hs.jsx)("li", {
-            children: "Mozilla Firefox: Go to Options > Privacy & Security > Cookies and Site Data > Clear Data."
-          }), (0, Hs.jsx)("li", {
-            children: "Safari: Go to Preferences > Privacy > Manage Website Data > Remove All."
-          }), (0, Hs.jsx)("li", {
-            children: "Microsoft Edge: Go to Settings > Cookies and site permissions > Manage and delete cookies and site data."
-          })]
-        })]
-      })
-    }
-
-    function Ms(ss) {
-      let {
-        allowsPersonalizedAds: Cs
-      } = ss;
-      return (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Hs.jsx)("h2", {
-          children: "2. Information We Collect, Why We Collect It, and How It Is Used"
-        }), (0, Hs.jsx)("h3", {
-          children: "2.1 Visitors"
-        }), (0, Hs.jsx)("h4", {
-          children: "2.1.1 Data Collection and Usage"
-        }), (0, Hs.jsxs)("p", {
-          children: ["When you interact with Bloxd.io, certain data is collected to ensure the website operates correctly and securely. By default, we apply the highest level of privacy protection for all visitors. This means that we collect only the minimal amount of information necessary to operate the website and ensure its functionality.", qs.c && " In some places we also record some visits and, to spot shared networks, note details of each visit's internet connection (section 2.5).", " ", "The following types of information may be collected:", " "]
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "IP address, browser type, device type, screen resolution, language selection"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To ensure the website functions correctly and displays in your preferred language."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Pages visited, time spent on pages, clicks, and interactions"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To analyze how the website is used and to improve player experience."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Cookie Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["Cookies that store settings, advert frequency, fraud prevention", Cs ? ", and with your consent, enable personalized advertising" : ""]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["To enhance your experience by remembering your preferences, save your game progress, and ensure ads are displayed an appropriate number of times and to prevent fraudulent activity.", Cs ? " With your consent, cookies may also be used to enable personalized advertising based on your interests." : ""]
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Moderation Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Anonymized IP address, Chat logs, username, reports"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To maintain a safe environment in chat rooms and enforce community guidelines."
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("p", {
-          children: "Visitors can also buy from the store without logging in; section 2.3.3 describes what is collected when they do."
-        }), (0, Hs.jsx)("p", {
-          children: "On our mobile apps, your phone keeps your guest login in its own backup (the iPhone Keychain, or Google's Block Store on Android, end-to-end encrypted where your phone supports it), so reinstalling or moving to a new phone usually keeps your account. Deleting your account in the app removes it from that phone's backup."
-        }), (0, Hs.jsxs)("p", {
-          children: ["Data Retention:\xa0Data related to visitors is retained as long as the account is active, or ", ks, " months after your last play session. If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, Hs.jsx)("h3", {
-          children: "2.2 Chat Rooms"
-        }), (0, Hs.jsx)("p", {
-          children: "Bloxd.io includes online social features, such as chat rooms, where players can interact. We implement several measures to ensure chat safety:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "Automated Moderation: Tools are used to automatically detect and filter inappropriate content."
-          }), (0, Hs.jsx)("li", {
-            children: "Manual Moderation: Human moderators review flagged content to ensure compliance with our chat safety rules."
-          }), (0, Hs.jsx)("li", {
-            children: "User Reports: players can report content they believe violates guidelines, and it will be reviewed by moderators."
-          })]
-        }), qs.c && (0, Hs.jsxs)(Hs.Fragment, {
-          children: [(0, Hs.jsx)("p", {
-            children: "We keep chat logs for moderation because it is in our legitimate interest, and our players', to keep chat safe."
-          }), (0, Hs.jsx)("p", {
-            children: "Chat you send, including private messages, may appear in other players\u2019 session recordings, watched only by Bloxd staff to fix problems in the game, and staff watching one may read the chat sent in its games from these logs (section 2.5). Chat logs are kept 30 days."
-          })]
-        }), (0, Hs.jsx)("p", {
-          children: "Before participating in chat rooms, players and their guardians are encouraged to review our Community Conduct."
-        }), (0, Hs.jsx)("h3", {
-          children: "2.3 Registered Players and Store Purchases"
-        }), (0, Hs.jsx)("h4", {
-          children: "2.3.1 Age Requirements and Parental Consent"
-        }), (0, Hs.jsxs)("p", {
-          children: ["Accounts on Bloxd.io can only be created by players aged 13 or older, or by younger players with parental consent. The same applies to store purchases, whether or not you are logged in. For those registering through Google, Google will verify the user\u2019s age and obtain parental consent if required. For more details, refer to", " ", (0, Hs.jsx)("a", {
-            href: "https://families.google.com/familylink/privacy/child-policy",
-            children: "Google\u2019s Child Privacy Policy"
-          }), "."]
-        }), (0, Hs.jsx)("h4", {
-          children: "2.3.2 Data Collection for Registered Players"
-        }), (0, Hs.jsx)("p", {
-          children: "When creating an account, the following data is collected to provide personalized services and enhance user experience:"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Account Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Username, email address"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To create and manage user accounts."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Profile Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Optional profile details (e.g., avatar)"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To personalize the user experience."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "IP address, device type, browser type"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To secure accounts and ensure the website functions correctly."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Pages visited, site interactions"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To improve the user experience and offer tailored features."
-              })
-            })]
-          })]
-        }), (0, Hs.jsxs)("p", {
-          children: ["Data Retention: Data related to registered players is retained for as long as the account is active, ", ks, " months after your last play session or If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, Hs.jsx)("h4", {
-          children: "2.3.3 Data Collection for Store Purchases"
-        }), (0, Hs.jsx)("p", {
-          children: "When making a store purchase, whether or not you are logged in, the following data is collected by us or our payment partners listed in section 3.3 to provide a compliant checkout experience and access to your purchase:"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Account Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "User ID, email address"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To attach any purchase made to your account."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Transaction ID, IP address, device type, browser type"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Combat fraud and reporting."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Pages visited, site interactions, purchase history"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: qs.c ? "To secure accounts, ensure the website functions correctly, and understand how players use the store so we can improve it (section 2.6)." : "To secure accounts and ensure the website functions correctly."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Pages visited, site interactions"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To improve the user experience and offer tailored features after purchase."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Payment Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Payment Information, Billing address "
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To complete and validate your purchase"
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("p", {
-          children: "Our payment providers securely collect payment information and handle it according to the required security & law: Xsolla, our merchant of record, and Apple and Google, which process payments for purchases made in our iOS and Android apps. Payment information is not shared with or processed by bloxd."
-        }), (0, Hs.jsx)("p", {
-          children: "When you buy without logging in, we keep a protected, one-way form of one detail, so we can help you get back into your account and its purchases if you lose access to it: on our website, the email address your receipt went to, and in our iOS app, your Apple Account's ID for our app. In our Android app we keep nothing extra, as your phone's backup of your guest login (section 2.1) can bring your account back. We delete it when you delete your account. When you ask for a sign-in code, we use the email you type only to find your account and send the code, keeping a one-way form of it briefly to limit how many codes are sent and tried."
-        }), (0, Hs.jsx)("p", {
-          children: "Data Retention: Data related to purchases can be stored for up to 5 years after fulfilling the purposes for which the data were collected to combat fraud and for reporting purposes."
-        }), (0, Hs.jsx)("h3", {
-          children: "2.4 When You Contact Us"
-        }), (0, Hs.jsx)("p", {
-          children: "When you reach out to us, we collect information to help us respond to you effectively:"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Contact Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Your email address or phone number"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To get back to you about your questions or concerns."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Message Content"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What you say in your message"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "To understand and address your issue or feedback."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Date, time, and details of how you contacted us"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "For security and to ensure we respond appropriately."
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("p", {
-          children: "Data Retention:\xa0We will retain the personal data collected from your inquiries for up to\xa0three months after your query is resolved or closed. This extended period allows us to ensure that any follow-up questions can be addressed. If the inquiry is from a child under the age of 13, any data collected will be deleted as soon as possible."
-        })]
-      })
-    }
-
-    function ws(ss) {
-      let {
-        allowsPersonalizedAds: Cs
-      } = ss;
-      return (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Hs.jsx)("h3", {
-          children: "3.3 Service Providers"
-        }), (0, Hs.jsx)("p", {
-          children: "We work with trusted third-party service providers to help operate the website and apps and deliver services effectively. These providers only receive the data necessary to perform their functions and are required to maintain the confidentiality and security of your information. The key service providers we work with are categorized as follows:"
-        }), (0, Hs.jsx)("h4", {
-          children: "Hosting and Data Storage"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "AWS Cloud"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Data storage and processing"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Hosts our servers and stores backup, data securely."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Digital Ocean"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Data storage and processing"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Hosts our servers and stores data securely."
-              })
-            })]
-          }), qs.c && (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Hetzner"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Session recordings and analytics data (sections 2.5 and 2.6)"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Runs, in Finland, the tool our staff use to watch session recordings and search our analytics data. It processes and plays back session recordings, which Amazon Web Services stores, and stores the tool\u2019s own staff accounts, saved charts and their results, notes and view log."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Google Firebase"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Email, User data, app usage data, device information"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Provides backend services including database for registered users"
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("h4", {
-          children: "Website Security and Performance"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://www.cloudflare.com/en-gb/privacypolicy/",
-                  children: "Cloudflare"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "IP addresses, browser types, device information"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Provides\xa0website security, performance optimization, and protection against malicious attacks."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google reCAPTCHA"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "IP addresses, browser types, device information"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Protection against malicious attacks."
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("h4", {
-          children: "Advertising Management"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://adinplay.com/privacy-policy",
-                  children: "Adinplay"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", Cs ? ", personalized with your consent" : ""]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Manages and delivers in-game advertisements on our website."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://aditude.com/privacy",
-                  children: "Aditude"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", Cs ? ", personalized with your consent" : ""]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Manages and delivers in-game advertisements on our website."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google Ads Manager"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", Cs ? ", personalized with your consent" : ""]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Manages and optimizes the display of advertisements on our website."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google AdMob"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["Device advertising identifier, IP address, app usage and ad interaction data", Cs ? ", personalized with your consent" : ""]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Delivers banner, interstitial, and rewarded ads within our iOS and Android mobile apps."
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("h4", {
-          children: "Analytics"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://policies.google.com/technologies/partner-sites",
-                  children: "Google Analytics"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Usage data, pages visited, interactions on the site"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://docs.bytebrew.io/BBSettings/privacypolicy",
-                  children: "ByteBrew"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Usage data, device data, interactions on the site"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("h4", {
-          children: "Content Moderation"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://www.lassomoderation.com/privacy-policy/",
-                  children: "Lasso Moderation"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Anonymized IP addresses, chat logs, usernames, reports, custom lobby metadata, custom game metadata, thumbnail uploads"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Provides automated and manual moderation services to ensure chat safety and compliance with guidelines."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://www.purgomalum.com/",
-                  children: "PurgoMalum"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Chat logs"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Provides profanity filtering for moderating chat messages."
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("h4", {
-          children: "Payment Providers"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://xsolla.com/privacypolicy",
-                  children: "Xsolla"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "User ID, Email Address, IP addresses, Purchase History, Purchase Request"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Act as our merchant of record, handling all our secure payment protection insurance and checkout experience to complete your purchase and handle payment support."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://www.apple.com/legal/privacy/",
-                  children: "Apple"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Apple Account, payment information, purchase history"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Processes payments, refunds and payment support for purchases made in our iOS app."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Google Account, payment information, purchase history"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Processes payments, refunds and payment support for purchases made in our Android app."
-              })
-            })]
-          })]
-        }), (0, Hs.jsx)("h4", {
-          children: "Platform Integrations"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Information Processed"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: "http://www.google.com/policies/privacy",
-                  children: "YouTube API Services"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Public YouTube channel identifiers submitted by creators"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Retrieves and displays publicly available YouTube content."
-              })
-            })]
-          })]
-        })]
-      })
-    }
-    const Xs = {
-        CA: {
-          name: "Canada",
-          status: "bySubdivision"
-        },
-        US: {
-          name: "the United States",
-          status: "bySubdivision"
-        },
-        AT: {
-          name: "Austria",
-          status: "off"
-        },
-        AX: {
-          name: "\xc5land",
-          status: "off"
-        },
-        BE: {
-          name: "Belgium",
-          status: "off"
-        },
-        BG: {
-          name: "Bulgaria",
-          status: "off"
-        },
-        CY: {
-          name: "Cyprus",
-          status: "off"
-        },
-        CZ: {
-          name: "Czechia",
-          status: "off"
-        },
-        DE: {
-          name: "Germany",
-          status: "off"
-        },
-        DK: {
-          name: "Denmark",
-          status: "off"
-        },
-        EE: {
-          name: "Estonia",
-          status: "off"
-        },
-        ES: {
-          name: "Spain",
-          status: "off"
-        },
-        FI: {
-          name: "Finland",
-          status: "off"
-        },
-        FR: {
-          name: "France",
-          status: "off"
-        },
-        GB: {
-          name: "the United Kingdom",
-          status: "off"
-        },
-        GF: {
-          name: "French Guiana",
-          status: "off"
-        },
-        GG: {
-          name: "Guernsey",
-          status: "off"
-        },
-        GI: {
-          name: "Gibraltar",
-          status: "off"
-        },
-        GP: {
-          name: "Guadeloupe",
-          status: "off"
-        },
-        GR: {
-          name: "Greece",
-          status: "off"
-        },
-        HR: {
-          name: "Croatia",
-          status: "off"
-        },
-        HU: {
-          name: "Hungary",
-          status: "off"
-        },
-        IE: {
-          name: "Ireland",
-          status: "off"
-        },
-        IM: {
-          name: "the Isle of Man",
-          status: "off"
-        },
-        IS: {
-          name: "Iceland",
-          status: "off"
-        },
-        IT: {
-          name: "Italy",
-          status: "off"
-        },
-        JE: {
-          name: "Jersey",
-          status: "off"
-        },
-        LI: {
-          name: "Liechtenstein",
-          status: "off"
-        },
-        LT: {
-          name: "Lithuania",
-          status: "off"
-        },
-        LU: {
-          name: "Luxembourg",
-          status: "off"
-        },
-        LV: {
-          name: "Latvia",
-          status: "off"
-        },
-        MF: {
-          name: "Saint Martin",
-          status: "off"
-        },
-        MQ: {
-          name: "Martinique",
-          status: "off"
-        },
-        MT: {
-          name: "Malta",
-          status: "off"
-        },
-        NL: {
-          name: "the Netherlands",
-          status: "off"
-        },
-        NO: {
-          name: "Norway",
-          status: "off"
-        },
-        PL: {
-          name: "Poland",
-          status: "off"
-        },
-        PT: {
-          name: "Portugal",
-          status: "off"
-        },
-        RE: {
-          name: "R\xe9union",
-          status: "off"
-        },
-        RO: {
-          name: "Romania",
-          status: "off"
-        },
-        SE: {
-          name: "Sweden",
-          status: "off"
-        },
-        SI: {
-          name: "Slovenia",
-          status: "off"
-        },
-        SK: {
-          name: "Slovakia",
-          status: "off"
-        },
-        YT: {
-          name: "Mayotte",
-          status: "off"
-        }
+    let Yb = null;
+    const Vb = {
+        crosshairAccuracy: [],
+        turnDamageIndicators: [],
+        turnSoundCues: []
       },
-      As = {
-        "CA-QC": {
-          name: "Quebec",
-          status: "linked"
+      Hb = {
+        crosshairAccuracy: bb => {
+          const Lb = Vb.crosshairAccuracy.at(-1);
+          Lb ? Lb.hook(bb) : Yb = bb
         },
-        "CA-AB": {
-          name: "Alberta",
-          status: "linked"
+        turnDamageIndicators: bb => {
+          var Lb;
+          null === (Lb = Vb.turnDamageIndicators.at(-1)) || void 0 === Lb || Lb.hook(bb)
         },
-        "CA-BC": {
-          name: "British Columbia",
-          status: "linked"
-        },
-        "CA-MB": {
-          name: "Manitoba",
-          status: "linked"
-        },
-        "CA-NB": {
-          name: "New Brunswick",
-          status: "linked"
-        },
-        "CA-NL": {
-          name: "Newfoundland and Labrador",
-          status: "linked"
-        },
-        "CA-NS": {
-          name: "Nova Scotia",
-          status: "linked"
-        },
-        "CA-NT": {
-          name: "the Northwest Territories",
-          status: "linked"
-        },
-        "CA-NU": {
-          name: "Nunavut",
-          status: "linked"
-        },
-        "CA-ON": {
-          name: "Ontario",
-          status: "linked"
-        },
-        "CA-PE": {
-          name: "Prince Edward Island",
-          status: "linked"
-        },
-        "CA-SK": {
-          name: "Saskatchewan",
-          status: "linked"
-        },
-        "CA-YT": {
-          name: "Yukon",
-          status: "linked"
-        },
-        "US-AK": {
-          name: "Alaska",
-          status: "linked"
-        },
-        "US-AL": {
-          name: "Alabama",
-          status: "linked"
-        },
-        "US-AR": {
-          name: "Arkansas",
-          status: "linked"
-        },
-        "US-AZ": {
-          name: "Arizona",
-          status: "linked"
-        },
-        "US-CA": {
-          name: "California",
-          status: "linked"
-        },
-        "US-CO": {
-          name: "Colorado",
-          status: "linked"
-        },
-        "US-CT": {
-          name: "Connecticut",
-          status: "linked"
-        },
-        "US-DC": {
-          name: "the District of Columbia (Washington, DC)",
-          status: "linked"
-        },
-        "US-DE": {
-          name: "Delaware",
-          status: "linked"
-        },
-        "US-FL": {
-          name: "Florida",
-          status: "linked"
-        },
-        "US-GA": {
-          name: "Georgia",
-          status: "linked"
-        },
-        "US-HI": {
-          name: "Hawaii",
-          status: "linked"
-        },
-        "US-IA": {
-          name: "Iowa",
-          status: "linked"
-        },
-        "US-ID": {
-          name: "Idaho",
-          status: "linked"
-        },
-        "US-IL": {
-          name: "Illinois",
-          status: "linked"
-        },
-        "US-IN": {
-          name: "Indiana",
-          status: "linked"
-        },
-        "US-KS": {
-          name: "Kansas",
-          status: "linked"
-        },
-        "US-KY": {
-          name: "Kentucky",
-          status: "linked"
-        },
-        "US-LA": {
-          name: "Louisiana",
-          status: "linked"
-        },
-        "US-MA": {
-          name: "Massachusetts",
-          status: "linked"
-        },
-        "US-MD": {
-          name: "Maryland",
-          status: "linked"
-        },
-        "US-ME": {
-          name: "Maine",
-          status: "linked"
-        },
-        "US-MI": {
-          name: "Michigan",
-          status: "linked"
-        },
-        "US-MN": {
-          name: "Minnesota",
-          status: "linked"
-        },
-        "US-MO": {
-          name: "Missouri",
-          status: "linked"
-        },
-        "US-MS": {
-          name: "Mississippi",
-          status: "linked"
-        },
-        "US-MT": {
-          name: "Montana",
-          status: "linked"
-        },
-        "US-NC": {
-          name: "North Carolina",
-          status: "linked"
-        },
-        "US-ND": {
-          name: "North Dakota",
-          status: "linked"
-        },
-        "US-NE": {
-          name: "Nebraska",
-          status: "linked"
-        },
-        "US-NH": {
-          name: "New Hampshire",
-          status: "linked"
-        },
-        "US-NJ": {
-          name: "New Jersey",
-          status: "linked"
-        },
-        "US-NM": {
-          name: "New Mexico",
-          status: "linked"
-        },
-        "US-NV": {
-          name: "Nevada",
-          status: "linked"
-        },
-        "US-NY": {
-          name: "New York",
-          status: "linked"
-        },
-        "US-OH": {
-          name: "Ohio",
-          status: "linked"
-        },
-        "US-OK": {
-          name: "Oklahoma",
-          status: "linked"
-        },
-        "US-OR": {
-          name: "Oregon",
-          status: "linked"
-        },
-        "US-PA": {
-          name: "Pennsylvania",
-          status: "linked"
-        },
-        "US-RI": {
-          name: "Rhode Island",
-          status: "linked"
-        },
-        "US-SC": {
-          name: "South Carolina",
-          status: "off"
-        },
-        "US-SD": {
-          name: "South Dakota",
-          status: "linked"
-        },
-        "US-TN": {
-          name: "Tennessee",
-          status: "linked"
-        },
-        "US-TX": {
-          name: "Texas",
-          status: "linked"
-        },
-        "US-UT": {
-          name: "Utah",
-          status: "linked"
-        },
-        "US-VA": {
-          name: "Virginia",
-          status: "linked"
-        },
-        "US-VT": {
-          name: "Vermont",
-          status: "linked"
-        },
-        "US-WA": {
-          name: "Washington",
-          status: "linked"
-        },
-        "US-WI": {
-          name: "Wisconsin",
-          status: "linked"
-        },
-        "US-WV": {
-          name: "West Virginia",
-          status: "linked"
-        },
-        "US-WY": {
-          name: "Wyoming",
-          status: "linked"
+        turnSoundCues: bb => {
+          var Lb;
+          null === (Lb = Vb.turnSoundCues.at(-1)) || void 0 === Lb || Lb.hook(bb)
         }
       };
-    new Set;
 
-    function Ss(ss, Cs) {
-      return ss.replace(/^the /, "").localeCompare(Cs.replace(/^the /, ""))
-    }
-    const us = new Intl.ListFormat("en-GB", {
-      type: "conjunction"
-    });
-
-    function ns() {
-      const {
-        countries: ss,
-        subdivisions: Cs
-      } = function(ss) {
-        const Cs = [],
-          ts = [];
-        for (const [ks, os] of Object.entries(Xs))
-          if ("bySubdivision" === os.status) {
-            const Cs = Object.entries(As).filter((Cs => {
-              let [ts, os] = Cs;
-              return ts.startsWith(`${ks}-`) && ss(os)
-            })).map((ss => {
-              let [, Cs] = ss;
-              return Cs.name
-            }));
-            Cs.length > 0 && ts.push({
-              country: os.name,
-              names: Cs.sort(Ss)
-            })
-          } else ss({
-            ...os,
-            status: os.status
-          }) && Cs.push(os.name);
-        return {
-          countries: Cs.sort(Ss),
-          subdivisions: ts.sort(((ss, Cs) => Ss(ss.country, Cs.country)))
-        }
-      }((ss => {
-        let {
-          status: Cs
-        } = ss;
-        return "off" === Cs
-      }));
-      return (0, Hs.jsxs)("ul", {
-        children: [(0, Hs.jsxs)("li", {
-          children: ["Countries and territories: ", us.format(ss), "."]
-        }), Cs.map((ss => {
-          let {
-            country: Cs,
-            names: ts
-          } = ss;
-          return (0, Hs.jsxs)("li", {
-            children: ["In ", Cs, ": ", us.format(ts), "."]
-          }, Cs)
-        }))]
-      })
-    }
-
-    function vs() {
-      return (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Hs.jsx)("h3", {
-          id: "session-recordings",
-          children: "2.5 Session Recordings"
-        }), (0, Hs.jsx)("p", {
-          children: "To fix problems in the game, we pick some players at random when they join Bloxd, players of any age and guests too, and record every visit they make for the next 90 days, once they have agreed to Bloxd\u2019s privacy popup. We record on bloxd.io in a web browser and in our Android and iOS apps, never in our desktop apps or on other websites and platforms that host Bloxd, such as Discord or CrazyGames."
-        }), (0, Hs.jsx)("p", {
-          children: "What we record: your screen in the game and on Bloxd\u2019s pages as you see them, including chat, usernames, other players\u2019 characters and builds; where you move, click, tap and scroll, and which keys and buttons you press; which pages, games and menus you open and what happens in them, such as dying, changing a setting or starting a purchase; how smoothly the game runs (frame rate, loading times, connection and error messages), the kind of device and browser you use, your country, and when the recording was made. Text typed into input fields, such as the chat box, is hidden, as is chat you are still typing on a controller\u2019s on-screen keyboard. Everything else on screen is recorded, including the Code Editor and the World Code you write in it, the AI Helper\u2019s answers, signs, name tags, party codes, lobby names, and text a page shows back as you type, such as search hints and previews. We never record sound, your camera or microphone, payment pages or adverts. Chat you send, including private messages, can appear in other players\u2019 recordings, and staff may also read the chat sent in a recorded game from the chat logs we keep for moderation (section 2.2)."
-        }), (0, Hs.jsx)("p", {
-          children: "Each recording is linked to your player ID: your account\u2019s when you are logged in, else your guest ID, so our staff can watch a picked player\u2019s recordings together. It also keeps scrambled codes made from your internet (IP) address, never the address itself."
-        }), (0, Hs.jsx)("p", {
-          children: "Why: to fix problems in the game, which is in our legitimate interest. Recording the same player for 90 days shows us bugs that only appear over time, such as lost progress, and whether our fixes work. Only Bloxd staff can watch recordings, and we never use one to make decisions about anyone, such as bans. If a recording shows a bug, our staff may look at your other recordings, and may keep recording every game you play for up to 14 days to find and fix it. We use your player ID in recordings only to keep Bloxd working: to find, fix and check bugs. We never use it to contact you, to show you adverts or for anything else."
-        }), (0, Hs.jsx)("p", {
-          children: "Where we never record: we only record when your IP address shows which country you\u2019re in and your device\u2019s time zone is in the same country, never when your IP address belongs to a VPN, proxy or hosting service, and never in these places:"
-        }), (0, Hs.jsx)(ns, {}), (0, Hs.jsx)("p", {
-          children: "Shared networks: so our staff can tell which recordings may come from a network that many people use at the same times, such as one a group or large organisation provides, we note details of the internet connection of every visit to Bloxd, on any website or app, that the IP address and time zone checks above place where we record, whether or not the visit is recorded. We keep them with the visit\u2019s other details (section 2.1): a scrambled code made from your IP address, another made from the group of nearby addresses it belongs to (never the addresses themselves), the number of the company that runs your network (your network operator), and whether that company is one we list as providing networks to groups. From these we work out, for each group of addresses, how many devices use it at once, what kinds of device and at what times of day, and tag recordings made from it with how likely it is to be a group\u2019s network. We never use this to choose who is recorded, to find out who you are or to show you adverts. Why: to understand recordings and fix problems in the game, which is in our legitimate interest. How long: we delete these details 90 days after each visit, and work out the figures for each group of addresses again every night from the last 28 days."
-        }), (0, Hs.jsx)("p", {
-          children: "Where they\u2019re kept: recordings are stored with Amazon Web Services, and their events in our analytics database at DigitalOcean, both in the United States. Our staff tool at Hetzner in Finland processes them and lets staff watch them (section 2.6). Section 6 explains how we protect data stored in other countries."
-        }), (0, Hs.jsx)("p", {
-          children: "How long: we delete each recording 90 days after it is made. If our staff keep a recording to fix a bug, for example one that may come back in next year\u2019s Halloween or Christmas event, we keep that copy until the bug is fixed, and never more than a year after it was made. Chat logs, which staff may see beside a recording, are kept 30 days."
-        }), (0, Hs.jsxs)("p", {
-          children: ["Your right to object: you can object to being recorded at any time, without giving a reason, whether you are logged in or a guest. Email", " ", (0, Hs.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), " with your username (guests have one too), and from your next visit we never record you under your player ID."]
-        }), (0, Hs.jsxs)("p", {
-          children: ["Your rights: to have recordings of your play deleted, email us at ", (0, Hs.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), " with your username. To get a copy, email us from the email address linked to your account, or we\u2019ll ask you to show the account is yours another way; parents first show they are the child\u2019s parent (section 8.2). We can\u2019t confirm who a guest is, so we can\u2019t send guests copies, but we will stop recording them and delete their recordings. We reply within 30 days (section 8)."]
-        })]
-      })
-    }
-
-    function ls() {
-      return (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Hs.jsx)("h3", {
-          children: "2.6 Our Staff Analytics Tool"
-        }), (0, Hs.jsx)("p", {
-          children: "Bloxd staff use a tool we run ourselves, PostHog, on servers at Hetzner in Finland, to watch session recordings (section 2.5), which Amazon Web Services stores in the United States, and to search our analytics data. Through it, staff can see how players use Bloxd, store purchases (what was bought, when and for how much, but never card or bank details), and AI Helper questions and answers that players chose to share with us, which we keep for 30 days."
-        }), (0, Hs.jsx)("p", {
-          children: "Only Bloxd staff can use it. We use each kind of data only for the reasons this policy gives for collecting it: for example, shared AI Helper conversations only to improve the AI Helper. Besides parts of session recordings, the tool keeps staff accounts, saved charts and their results, notes and a log of what staff viewed, for the times in section 7."
-        })]
-      })
-    }
-
-    function Vs() {
-      return (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Hs.jsx)("h2", {
-          children: "8. Your Rights"
-        }), (0, Hs.jsx)("h3", {
-          children: "8.1 Your Choices and Control"
-        }), (0, Hs.jsx)("p", {
-          children: "As a user of Bloxd.io, you have the right to:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "Access Your Data: Request a copy of the personal information we hold about you."
-          }), (0, Hs.jsx)("li", {
-            children: "Correct Your Data: Ask us to correct any inaccurate or incomplete information."
-          }), (0, Hs.jsx)("li", {
-            children: "Delete Your Data: Request the deletion of your personal information when it is no longer needed."
-          }), (0, Hs.jsx)("li", {
-            children: "Limit Data Collection: Request that we limit the collection or use of your data."
-          }), (0, Hs.jsx)("li", {
-            children: "Object to Data Processing: Object to certain types of data processing, such as for marketing purposes."
-          }), (0, Hs.jsxs)("li", {
-            children: ["Withdraw Consent: Where we rely on your consent, withdraw it at any time, as described in section 3.2, or for the AI Helper in section", qs.c ? " 2.7" : " 2.5", "."]
-          }), qs.c && (0, Hs.jsx)("li", {
-            children: "Session Recordings: you can object to being recorded, or ask to see or delete recordings of your play (section 2.5)."
-          })]
-        }), (0, Hs.jsx)("h3", {
-          children: "8.2 Parental Choices and Control "
-        }), (0, Hs.jsx)("p", {
-          children: "As a verified parent or guardian of a child using Bloxd.io, you have the right to:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "Access Your Child\u2019s Data: Request a copy of the personal information we\u2019ve collected about your child, including details like username, email address, and chat logs."
-          }), (0, Hs.jsx)("li", {
-            children: "Correct Your Child\u2019s Data: Ask us to correct any inaccurate or incomplete information about your child."
-          }), (0, Hs.jsx)("li", {
-            children: "Delete Your Child\u2019s Data: Request the deletion of your child\u2019s account and all associated data. Once verified, we will delete this data promptly, typically within 30 days. This will also remove any saved progress in the game."
-          }), (0, Hs.jsx)("li", {
-            children: "Limit Data Collection for Your Child: Request that we limit the collection or use of certain types of data, such as usage information, from your child."
-          })]
-        }), qs.c && (0, Hs.jsx)("p", {
-          children: "For session recordings, you can also object to your child being recorded, or ask to see or delete recordings of their play (section 2.5)."
-        }), (0, Hs.jsx)("h3", {
-          children: "8.3 How to Exercise Your Rights"
-        }), (0, Hs.jsx)("p", {
-          children: "To exercise any of these rights, contact us using the information provided below. We may require proof of identity before proceeding with your request. Responses will typically be provided within 30 days."
-        }), (0, Hs.jsx)("h3", {
-          children: "8.4 Your California Privacy Rights"
-        }), (0, Hs.jsx)("p", {
-          children: "If you are a California resident, the California Consumer Privacy Act, as amended by the California Privacy Rights Act (together, the \u201cCCPA\u201d), gives you the rights below. This section supplements the rest of this Privacy Policy."
-        }), (0, Hs.jsx)("p", {
-          children: "Personal Information We Collect: In the past 12 months we have collected the following categories of personal information, from you, from your device, and from the service providers listed in section 3.3, for the purposes described in sections 2 and 3:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "Identifiers, such as your username, email address, user ID, IP address and device advertising identifiers."
-          }), (0, Hs.jsx)("li", {
-            children: "Internet or other electronic network activity information, such as pages visited, interactions with our website and ad interactions."
-          }), (0, Hs.jsx)("li", {
-            children: "Commercial information, such as your purchase history."
-          })]
-        }), (0, Hs.jsx)("p", {
-          children: "Sale and Sharing of Personal Information: Our advertising partners listed in section 3.3 may collect identifiers and internet or other electronic network activity information through cookies and similar technologies on our website to deliver and measure ads. This may be considered a \u201csale\u201d or \u201csharing\u201d of personal information under the CCPA."
-        }), (0, Hs.jsx)("p", {
-          children: "Under the CCPA, you have the right to:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "Know: Request the categories and specific pieces of personal information we have collected about you, and how we use and disclose it."
-          }), (0, Hs.jsx)("li", {
-            children: "Delete: Request the deletion of personal information we have collected from you."
-          }), (0, Hs.jsx)("li", {
-            children: "Correct: Ask us to correct inaccurate personal information we hold about you."
-          }), (0, Hs.jsx)("li", {
-            children: "Opt Out of Sale or Sharing: Opt out of the sale or sharing of your personal information."
-          }), (0, Hs.jsx)("li", {
-            children: "Non-Discrimination: Exercise any of these rights without being treated differently by us."
-          })]
-        }), (0, Hs.jsxs)("p", {
-          children: ["To opt out of the sale or sharing of your personal information, use the \u201cDo Not Sell My Personal Information\u201d link shown to California visitors in the footer of our home page and at the top of this Privacy Policy, or email us at", " ", (0, Hs.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), ". To exercise your other rights, contact us as described in section 8.3. You may also ask an authorized agent to make a request on your behalf; we may ask the agent for proof of your permission and ask you to verify your identity with us."]
-        })]
-      })
-    }
-    var Gs = ts(8459);
-
-    function as(ss) {
-      let {
-        section: Cs
-      } = ss;
-      return (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Hs.jsxs)("h3", {
-          children: [Cs, " The AI Helper in the Code Editor"]
-        }), (0, Hs.jsx)("p", {
-          children: "The Code Editor\u2019s AI Helper answers questions about the code of games made in Bloxd.io. To answer, the AI is sent your question, your game\u2019s code, the recent messages in that chat, errors your game showed and the AI notes you kept. When the AI looks it up, it is also sent what is in your game: its blocks, your position, health and inventory, and the names and positions of players near you. Where this goes depends on the AI you use:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsxs)("li", {
-            children: ["Bot.xd: our game servers send them to OpenAI, a company in the United States, whose AI model answers, with a code made from your account ID that doesn\u2019t say who you are, so OpenAI can spot misuse. OpenAI doesn\u2019t train its AI on them and keeps them for up to 30 days to detect abuse, as its ", (0, Hs.jsx)("a", {
-              href: Gs.f,
-              children: "business privacy terms"
-            }), " say."]
-          }), (0, Hs.jsx)("li", {
-            children: "Super Bot.xd: our game servers send them to DeepSeek, a company in China, or to OVHcloud when Super Bot.xd runs on its models. We ask for your consent before you first use DeepSeek."
-          }), (0, Hs.jsxs)("li", {
-            children: ["ChatGPT: when Bot.xd isn\u2019t working on our website, or you turned the safety check off, you can ask ChatGPT instead. We open it in a new tab that sends OpenAI, a company in the United States, your question, the code of the file you have open, the names and line counts of your other files and the names of the functions in your main file; a question too long for that is copied for you to paste in yourself. We ask for your consent first, ChatGPT is for ages 13 and up, and OpenAI\u2019s ", (0, Hs.jsx)("a", {
-              href: Gs.l,
-              children: "terms"
-            }), " and", " ", (0, Hs.jsx)("a", {
-              href: Gs.h,
-              children: "privacy policy"
-            }), " apply. If you paste its answer back, the code it puts in your files goes with your later questions as part of your files; its words don\u2019t, except to your own keys while their safety check is off. We count how many answers are pasted."]
-          }), (0, Hs.jsx)("li", {
-            children: "Your own API key: if you add a key from another AI company, your browser sends your questions straight to that company, and its terms and privacy policy apply. Your key is kept only in your browser."
-          })]
-        }), (0, Hs.jsxs)("p", {
-          children: ["Safety check: Bot.xd\u2019s and Super Bot.xd\u2019s questions, the code sent with them and their answers are also sent to Mistral AI, a company in France, whose moderation model checks them for harmful content. So are your own keys\u2019 questions and answers, unless you turn off the safety check for your own keys. A ChatGPT answer you paste back isn\u2019t checked. We ask for your consent before the first question it would check. If you say no, or turn it off later in the Code Editor\u2019s More options, nothing is sent to Mistral AI, and Bot.xd, Super Bot.xd and your keys with their safety check on can\u2019t be used. Mistral AI checks this data for us, and may also use it to detect misuse of its service, as its ", (0, Hs.jsx)("a", {
-            href: Gs.e,
-            children: "privacy policy"
-          }), " says. Where we ask for your consent, that consent is our basis for sending this data; otherwise our basis is providing the AI Helper you asked to use."]
-        }), (0, Hs.jsx)("p", {
-          children: "If you agree when asked, we keep what the AI was sent for each question, as listed above, and its answers, linked to your account or guest account, to improve the AI Helper. You can change this in the AI Helper\u2019s AI settings. To stop sending anything to DeepSeek or ChatGPT, stop using Super Bot.xd or ChatGPT; to Mistral AI, turn off the AI Helper safety check in More options."
-        }), (0, Hs.jsx)("p", {
-          children: "Data Retention: AI Helper chats you agreed to share are deleted after 30 days."
-        }), (0, Hs.jsx)("p", {
-          children: "Studio\u2019s AI overview: to write a game\u2019s overview, our game servers send OpenAI the game\u2019s analytics data, name, description, a summary of its World Code and its custom event names, with the same code made from your account ID, under the same terms as Bot.xd."
-        })]
-      })
-    }
-
-    function Fs(ss) {
-      let {
-        section: Cs
-      } = ss;
-      return (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Hs.jsx)("h4", {
-          children: "AI Helper"
-        }), (0, Hs.jsxs)("table", {
-          children: [(0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "OVHcloud"
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", Cs, " describes"]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Runs the AI models that answer some Super Bot.xd questions."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: Gs.f,
-                  children: "OpenAI"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", Cs, " describes"]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Runs the AI model that answers Bot.xd and writes Studio\u2019s AI overviews."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: Gs.e,
-                  children: "Mistral AI"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["AI Helper questions, game code and answers, as section ", Cs, " describes"]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Runs the safety check, with your consent."
-              })
-            })]
-          }), (0, Hs.jsxs)("tr", {
-            children: [(0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: (0, Hs.jsx)("a", {
-                  href: Gs.d,
-                  children: "DeepSeek"
-                })
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", Cs, " describes"]
-              })
-            }), (0, Hs.jsx)("td", {
-              children: (0, Hs.jsx)("p", {
-                children: "Runs the AI model that answers Super Bot.xd questions."
-              })
-            })]
-          })]
-        })]
-      })
-    }
-
-    function Bs() {
-      const {
-        t: ss
-      } = (0, Es.F)(), Cs = !(0, Os.shouldUseUkPrivacyPolicy)(), ts = qs.c ? "2.7" : "2.5";
-      return (0, Hs.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, Hs.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: ss("homePage:privacyPolicy")
-        }), (0, Hs.jsx)("p", {
-          children: (0, Hs.jsxs)("em", {
-            children: ["Last updated: ", Ds.l.toLocaleDateString()]
-          })
-        }), (0, Hs.jsx)("p", {
-          children: "This Privacy Policy outlines how Bloxd LTD collects, uses, and protects your information when you visit and interact with Bloxd.io. This document is intended to provide clarity on our practices and your rights concerning your data."
-        }), (0, Hs.jsx)("h2", {
-          children: "1. Who We Are"
-        }), (0, Hs.jsx)("p", {
-          children: "At Bloxd.io, we take your privacy\u2014and the privacy of your children\u2014very seriously. This Privacy Policy explains how we collect, use, and protect the information of both you and your child when you use our website. Our goal is to make sure you understand what information we collect, why we collect it, and how we keep it safe. We also want to ensure that you know your rights and how you can exercise them."
-        }), (0, Hs.jsx)("p", {
-          children: "Whether you\u2019re a parent, guardian, or player, this document is designed to provide you with clear and straightforward information about our privacy practices. We\u2019re committed to providing a safe and enjoyable environment for our younger players while respecting the privacy and concerns of parents and guardians."
-        }), (0, Hs.jsx)(Ms, {
-          allowsPersonalizedAds: Cs
-        }), qs.c && (0, Hs.jsxs)(Hs.Fragment, {
-          children: [(0, Hs.jsx)(vs, {}), (0, Hs.jsx)(ls, {})]
-        }), (0, Hs.jsx)(as, {
-          section: ts
-        }), (0, Hs.jsx)("h2", {
-          children: "3. Third-Party Data Use"
-        }), (0, Hs.jsx)("h3", {
-          children: "3.1 Scope of This Privacy Policy"
-        }), (0, Hs.jsxs)("p", {
-          children: ["This Privacy Policy applies only to the Bloxd.io game and its related services when accessed through the official Bloxd.io website or our mobile apps (such as those on iOS and Android).", " "]
-        }), (0, Hs.jsx)("p", {
-          children: "If you use Bloxd.io through a third-party platform or website, this Privacy Policy does not cover those environments. We recommend checking the privacy policies of those sites or platforms and making sure you understand how your data is used before engaging with them."
-        }), (0, Hs.jsx)("p", {
-          children: "We may also work with third-party services for some features in our game. These third parties have their own privacy policies, which apply in addition to ours. We encourage you to review those policies as well."
-        }), (0, Hs.jsx)("h3", {
-          children: "3.2 Advertisers"
-        }), (0, Hs.jsx)("p", {
-          children: "Bloxd.io displays ads from selected partners. On our website, ads are managed and delivered by our web advertising partners; within our mobile apps (available on iOS and Android), ads are delivered through Google AdMob."
-        }), Cs && (0, Hs.jsx)("p", {
-          children: "With your consent, we may display personalized ads tailored to your interests based on information such as your browsing history, device information, your device\u2019s advertising identifier, and your interactions with our site and apps. Where you do not provide consent, you will only be shown non-personalized ads."
-        }), !Cs && (0, Hs.jsx)("p", {
-          children: "These ads are non-personalized, meaning they are not based on your personal data or browsing behavior, but rather on general context. We do not collect personal data from children under 13 for advertising purposes."
-        }), (0, Hs.jsx)("p", {
-          children: "Where the EU or UK General Data Protection Regulation (GDPR) applies, our website asks for your advertising and cookie choices through a consent prompt registered with the IAB Transparency and Consent Framework when you first visit. You can review, change or withdraw your consent at any time through the consent settings link shown in the footer of our home page and at the top of this Privacy Policy, or by contacting us. Withdrawing consent does not affect processing carried out before you withdrew it."
-        }), (0, Hs.jsx)(ws, {
-          allowsPersonalizedAds: Cs
-        }), (0, Hs.jsx)(Fs, {
-          section: ts
-        }), (0, Hs.jsx)("h3", {
-          children: "3.4 YouTube API Services"
-        }), (0, Hs.jsxs)("p", {
-          children: ["Bloxd.io uses YouTube API Services to show YouTube videos, livestreams and Shorts from Bloxd creators on our homepage, and to find the YouTube channel that a creator links to their Bloxd profile. By using these features, you agree to be bound by the", " ", (0, Hs.jsx)("a", {
-            href: "https://www.youtube.com/t/terms",
-            children: "YouTube Terms of Service"
-          }), "."]
-        }), (0, Hs.jsxs)("p", {
-          children: ["YouTube API Services are provided by Google. Google\u2019s use of information is described in the Google Privacy Policy at", " ", (0, Hs.jsx)("a", {
-            href: "http://www.google.com/policies/privacy",
-            children: "http://www.google.com/policies/privacy"
-          }), "."]
-        }), (0, Hs.jsx)("p", {
-          children: "We only retrieve publicly available YouTube data: video titles, thumbnails, publish dates, view and live viewer counts and live status, and the channel ID for a YouTube handle a creator adds to their profile. We do not ask you to sign in with YouTube or Google for these features, and we do not access your YouTube account. Creators can remove their linked YouTube handle from their profile, or contact us to remove it, at any time; this deletes the stored channel ID straight away, and deleting an account removes it too."
-        }), (0, Hs.jsx)(Ts, {
-          allowsPersonalizedAds: Cs
-        }), (0, Hs.jsx)("h2", {
-          children: "5. Security Measures"
-        }), (0, Hs.jsx)("p", {
-          children: "We take the security of your data seriously. We implement various measures to ensure your personal information is protected and manage it according to applicable data protection laws."
-        }), (0, Hs.jsx)("h3", {
-          children: "5.1 Technologies and Procedures"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "We use encryption\xa0and other security technologies to safeguard your personal information during transmission and storage."
-          }), (0, Hs.jsx)("li", {
-            children: "Our servers are hosted by trusted partners who apply high security standards to protect the data we store."
-          }), (0, Hs.jsx)("li", {
-            children: "We regularly monitor our systems for potential vulnerabilities and use firewalls and anti-virus software to prevent unauthorized access."
-          })]
-        }), (0, Hs.jsx)("h3", {
-          children: "5.2 Staff Training and Compliance"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "Our team is trained to manage your data securely and in accordance with data protection laws like GDPR\xa0and COPPA."
-          }), (0, Hs.jsx)("li", {
-            children: "Internal procedures are in place to ensure that only authorized personnel can access sensitive data."
-          })]
-        }), (0, Hs.jsx)("h3", {
-          children: "5.3 Data Breach Notification"
-        }), (0, Hs.jsx)("p", {
-          children: "In the unlikely event of a data breach that affects your personal information:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "We will promptly notify\xa0affected users, as required by law."
-          }), (0, Hs.jsx)("li", {
-            children: "The notification will include:"
-          })]
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsx)("li", {
-            children: "What data was compromised."
-          }), (0, Hs.jsx)("li", {
-            children: "The steps we are taking to resolve the issue and protect your data."
-          }), (0, Hs.jsx)("li", {
-            children: "Recommendations for what you can do to protect yourself (e.g., change passwords)."
-          })]
-        }), (0, Hs.jsx)("p", {
-          children: "We take all necessary steps to ensure that breaches are addressed swiftly to minimize any potential harm."
-        }), (0, Hs.jsx)("h2", {
-          children: "6. International Data Transfers"
-        }), (0, Hs.jsxs)("p", {
-          children: ["Your data may be transferred to servers in other countries. All international transfers comply with relevant data protection regulations, ensuring that your information is safeguarded.", qs.c && " Session recordings are stored in the United States by Amazon Web Services, and their events in our analytics database at DigitalOcean in the United States. Our staff analytics tool at Hetzner in Finland processes and plays back recordings (section 2.6), and its backups are kept there and by Amazon Web Services in the United States.", " ", "The AI Helper sends data to France, China and the United States, and ChatGPT and Studio\u2019s AI overview to the United States, as section", " ", ts, " describes. With your own API key, your questions go to the company you chose, wherever it is."]
-        }), (0, Hs.jsx)("h2", {
-          children: "7. Data Retention"
-        }), (0, Hs.jsx)("p", {
-          children: "We retain your data only for as long as necessary to fulfil the purposes outlined in this policy:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsxs)("li", {
-            children: ["Technical and Usage Data:\xa0Retained for ", ks, " months after your last visit to the site or until you request removal and the removal is verified."]
-          }), (0, Hs.jsx)("li", {
-            children: "Personal Data for Registered players and players who buy without logging in:\xa0Retained for as long as the account is active. Upon request for account deletion, data will be removed promptly, typically within 30 days after the request is processed."
-          }), (0, Hs.jsx)("li", {
-            children: "Contact Information:\xa0Retained for three months after the query is resolved or closed. If personal data from children is collected, it will be deleted as soon as possible."
-          }), (0, Hs.jsx)("li", {
-            children: "Cookies:\xa0Cookies are retained for varying periods, depending on their purpose. Functional cookies are typically retained for as long as they are needed to operate the site, while analytical cookies may be retained for a shorter period to analyze site performance."
-          }), (0, Hs.jsx)("li", {
-            children: "YouTube API Data:\xa0Public video metadata retrieved from YouTube API Services is refreshed every hour and is never kept for more than 24 hours. Creator-linked YouTube handles and channel IDs are retained while the link remains on the account and deleted as soon as it is removed."
-          }), qs.c && (0, Hs.jsxs)(Hs.Fragment, {
-            children: [(0, Hs.jsx)("li", {
-              children: "Session Recordings:\xa0Retained for 90 days after each recording, or up to one year if kept to fix a bug (section 2.5)."
-            }), (0, Hs.jsx)("li", {
-              children: "Shared Network Details:\xa0Retained for 90 days after each visit (section 2.5)."
-            }), (0, Hs.jsx)("li", {
-              children: "Staff Analytics Tool:\xa0staff notes on a recording are deleted with it; the log of what staff viewed is kept for one year; saved charts are reviewed every year and deleted once unused for a year, and their results are refreshed or deleted within 7 days; staff accounts are deleted within 30 days of a staff member leaving (section 2.6). The tool\u2019s backups, which hold copies of all of these, are kept for 30 days."
-            })]
-          }), (0, Hs.jsxs)("li", {
-            children: ["AI Helper Chats:\xa0Kept only if you agree to share them, and deleted after 30 days", qs.c && " (section 2.7)", "."]
-          })]
-        }), (0, Hs.jsx)("p", {
-          children: "If we collect personal data beyond what is outlined above, we will remove it as soon as possible once it is no longer needed."
-        }), (0, Hs.jsx)(Vs, {}), (0, Hs.jsx)("h2", {
-          children: "9. Contact Us"
-        }), (0, Hs.jsx)("p", {
-          children: "Got questions or concerns? We\u2019re here to help. Reach out to us at:"
-        }), (0, Hs.jsxs)("ul", {
-          children: [(0, Hs.jsxs)("li", {
-            children: ["Email: ", (0, Hs.jsx)("a", {
-              href: "mailto:privacy@bloxd.io",
-              children: "privacy@bloxd.io"
-            })]
-          }), (0, Hs.jsx)("li", {
-            children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
-          })]
-        }), (0, Hs.jsx)("h2", {
-          children: "10. Updates to This Policy"
-        }), (0, Hs.jsx)("p", {
-          children: "We may update this policy occasionally to reflect changes in our practices or the law. When we do, we\u2019ll update the \u201cLast updated\u201d date at the top. Please check back occasionally to stay informed."
-        })]
-      })
-    }
-
-    function bs() {
-      const {
-        adMobPrivacyOptionsRequired: ss
-      } = (0, ps.j)(["adMobPrivacyOptionsRequired"]);
-      if (!ss) return null;
-      return (0, Hs.jsx)(zs.c, {
-        className: "PrivacyChoicesButton",
-        onClick: () => {
-          (async () => {
-            try {
-              await xs.appBridge.request("ads.showPrivacyOptions", {})
-            } catch (ss) {
-              console.error("Failed to open AdMob privacy options:", ss)
-            }
-          })()
+    function Sb(bb, Lb) {
+      const Qb = {
+          hook: Lb
         },
-        children: "Manage Privacy Choices"
-      })
+        Sb = Vb[bb];
+      if (Sb.push(Qb), "crosshairAccuracy" === bb && null !== Yb) {
+        const bb = Yb;
+        Yb = null, Hb.crosshairAccuracy(bb)
+      }
+      return () => {
+        const bb = Sb.indexOf(Qb); - 1 !== bb && Sb.splice(bb, 1)
+      }
     }
 
-    function cs() {
-      return (0, os.useEffect)((() => {
-        const ss = window.location.hash.slice(1);
-        var Cs;
-        "" !== ss && (null === (Cs = document.getElementById(ss)) || void 0 === Cs || Cs.scrollIntoView())
-      }), []), (0, Hs.jsxs)(Hs.Fragment, {
-        children: [(0, Ps.isDiscordClient)() && (0, Hs.jsx)(Hs.Fragment, {
-          children: (0, Hs.jsx)(zs.c, {
-            className: "PrivacyChoicesButton",
-            onClick: () => {
-              (0, hs.p)()
-            },
-            children: "Adjust Discord Privacy Choices"
-          })
-        }), (0, Hs.jsx)(bs, {}), (0, Hs.jsx)(fs.c, {
-          className: "PrivacyPolicyLinks"
-        }), (0, Hs.jsx)(Bs, {})]
-      })
+    function rb() {
+      return Hb
     }
+  },
+  36742: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Hb,
+      c: () => Vb
+    });
+    var Yb = Qb(23);
+
+    function Vb(bb, Lb) {
+      return bb && !Lb
+    }
+
+    function Hb() {
+      return Vb(Yb.c.get("isTouchScreen"), Yb.c.get("clientEscMenuOptions").touchActionButtons)
+    }
+  },
+  41402: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Fb,
+      g: () => Sb
+    });
+    var Yb = Qb(11521),
+      Vb = Qb(11506),
+      Hb = Qb(445);
+    const Sb = {
+      "Maple Door": {
+        positions: [{
+          block: "Maple Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Maple Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Maple Door|meta|rot1|open": {
+        positions: [{
+          block: "Maple Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Maple Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Maple Door|meta|rot2|closed": {
+        positions: [{
+          block: "Maple Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Maple Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Maple Door|meta|rot2|open": {
+        positions: [{
+          block: "Maple Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Maple Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Maple Door|meta|rot3|closed": {
+        positions: [{
+          block: "Maple Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Maple Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Maple Door|meta|rot3|open": {
+        positions: [{
+          block: "Maple Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Maple Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Maple Door|meta|rot4|closed": {
+        positions: [{
+          block: "Maple Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Maple Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Maple Door|meta|rot4|open": {
+        positions: [{
+          block: "Maple Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Maple Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pine Door": {
+        positions: [{
+          block: "Pine Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pine Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pine Door|meta|rot1|open": {
+        positions: [{
+          block: "Pine Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pine Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pine Door|meta|rot2|closed": {
+        positions: [{
+          block: "Pine Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pine Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pine Door|meta|rot2|open": {
+        positions: [{
+          block: "Pine Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pine Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pine Door|meta|rot3|closed": {
+        positions: [{
+          block: "Pine Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pine Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pine Door|meta|rot3|open": {
+        positions: [{
+          block: "Pine Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pine Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pine Door|meta|rot4|closed": {
+        positions: [{
+          block: "Pine Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pine Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pine Door|meta|rot4|open": {
+        positions: [{
+          block: "Pine Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pine Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Plum Door": {
+        positions: [{
+          block: "Plum Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Plum Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Plum Door|meta|rot1|open": {
+        positions: [{
+          block: "Plum Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Plum Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Plum Door|meta|rot2|closed": {
+        positions: [{
+          block: "Plum Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Plum Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Plum Door|meta|rot2|open": {
+        positions: [{
+          block: "Plum Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Plum Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Plum Door|meta|rot3|closed": {
+        positions: [{
+          block: "Plum Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Plum Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Plum Door|meta|rot3|open": {
+        positions: [{
+          block: "Plum Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Plum Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Plum Door|meta|rot4|closed": {
+        positions: [{
+          block: "Plum Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Plum Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Plum Door|meta|rot4|open": {
+        positions: [{
+          block: "Plum Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Plum Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cedar Door": {
+        positions: [{
+          block: "Cedar Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cedar Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cedar Door|meta|rot1|open": {
+        positions: [{
+          block: "Cedar Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cedar Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cedar Door|meta|rot2|closed": {
+        positions: [{
+          block: "Cedar Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cedar Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cedar Door|meta|rot2|open": {
+        positions: [{
+          block: "Cedar Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cedar Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cedar Door|meta|rot3|closed": {
+        positions: [{
+          block: "Cedar Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cedar Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cedar Door|meta|rot3|open": {
+        positions: [{
+          block: "Cedar Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cedar Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cedar Door|meta|rot4|closed": {
+        positions: [{
+          block: "Cedar Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cedar Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cedar Door|meta|rot4|open": {
+        positions: [{
+          block: "Cedar Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cedar Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Aspen Door": {
+        positions: [{
+          block: "Aspen Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Aspen Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Aspen Door|meta|rot1|open": {
+        positions: [{
+          block: "Aspen Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Aspen Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Aspen Door|meta|rot2|closed": {
+        positions: [{
+          block: "Aspen Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Aspen Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Aspen Door|meta|rot2|open": {
+        positions: [{
+          block: "Aspen Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Aspen Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Aspen Door|meta|rot3|closed": {
+        positions: [{
+          block: "Aspen Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Aspen Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Aspen Door|meta|rot3|open": {
+        positions: [{
+          block: "Aspen Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Aspen Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Aspen Door|meta|rot4|closed": {
+        positions: [{
+          block: "Aspen Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Aspen Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Aspen Door|meta|rot4|open": {
+        positions: [{
+          block: "Aspen Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Aspen Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Door": {
+        positions: [{
+          block: "Jungle Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Jungle Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Door|meta|rot1|open": {
+        positions: [{
+          block: "Jungle Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Jungle Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Door|meta|rot2|closed": {
+        positions: [{
+          block: "Jungle Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Jungle Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Door|meta|rot2|open": {
+        positions: [{
+          block: "Jungle Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Jungle Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Door|meta|rot3|closed": {
+        positions: [{
+          block: "Jungle Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Jungle Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Door|meta|rot3|open": {
+        positions: [{
+          block: "Jungle Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Jungle Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Door|meta|rot4|closed": {
+        positions: [{
+          block: "Jungle Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Jungle Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Door|meta|rot4|open": {
+        positions: [{
+          block: "Jungle Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Jungle Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Palm Door": {
+        positions: [{
+          block: "Palm Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Palm Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Palm Door|meta|rot1|open": {
+        positions: [{
+          block: "Palm Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Palm Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Palm Door|meta|rot2|closed": {
+        positions: [{
+          block: "Palm Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Palm Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Palm Door|meta|rot2|open": {
+        positions: [{
+          block: "Palm Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Palm Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Palm Door|meta|rot3|closed": {
+        positions: [{
+          block: "Palm Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Palm Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Palm Door|meta|rot3|open": {
+        positions: [{
+          block: "Palm Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Palm Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Palm Door|meta|rot4|closed": {
+        positions: [{
+          block: "Palm Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Palm Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Palm Door|meta|rot4|open": {
+        positions: [{
+          block: "Palm Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Palm Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pear Door": {
+        positions: [{
+          block: "Pear Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pear Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pear Door|meta|rot1|open": {
+        positions: [{
+          block: "Pear Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pear Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pear Door|meta|rot2|closed": {
+        positions: [{
+          block: "Pear Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pear Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pear Door|meta|rot2|open": {
+        positions: [{
+          block: "Pear Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pear Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pear Door|meta|rot3|closed": {
+        positions: [{
+          block: "Pear Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pear Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pear Door|meta|rot3|open": {
+        positions: [{
+          block: "Pear Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pear Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pear Door|meta|rot4|closed": {
+        positions: [{
+          block: "Pear Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pear Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Pear Door|meta|rot4|open": {
+        positions: [{
+          block: "Pear Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pear Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cherry Door": {
+        positions: [{
+          block: "Cherry Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cherry Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cherry Door|meta|rot1|open": {
+        positions: [{
+          block: "Cherry Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cherry Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cherry Door|meta|rot2|closed": {
+        positions: [{
+          block: "Cherry Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cherry Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cherry Door|meta|rot2|open": {
+        positions: [{
+          block: "Cherry Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cherry Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cherry Door|meta|rot3|closed": {
+        positions: [{
+          block: "Cherry Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cherry Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cherry Door|meta|rot3|open": {
+        positions: [{
+          block: "Cherry Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cherry Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cherry Door|meta|rot4|closed": {
+        positions: [{
+          block: "Cherry Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cherry Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Cherry Door|meta|rot4|open": {
+        positions: [{
+          block: "Cherry Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cherry Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Spectral Door": {
+        positions: [{
+          block: "Spectral Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Spectral Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Spectral Door|meta|rot1|open": {
+        positions: [{
+          block: "Spectral Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Spectral Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Spectral Door|meta|rot2|closed": {
+        positions: [{
+          block: "Spectral Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Spectral Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Spectral Door|meta|rot2|open": {
+        positions: [{
+          block: "Spectral Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Spectral Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Spectral Door|meta|rot3|closed": {
+        positions: [{
+          block: "Spectral Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Spectral Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Spectral Door|meta|rot3|open": {
+        positions: [{
+          block: "Spectral Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Spectral Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Spectral Door|meta|rot4|closed": {
+        positions: [{
+          block: "Spectral Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Spectral Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Spectral Door|meta|rot4|open": {
+        positions: [{
+          block: "Spectral Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Spectral Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Mango Door": {
+        positions: [{
+          block: "Mango Door",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Mango Door Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Mango Door|meta|rot1|open": {
+        positions: [{
+          block: "Mango Door|meta|rot1|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Mango Door Top|meta|rot1|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Mango Door|meta|rot2|closed": {
+        positions: [{
+          block: "Mango Door|meta|rot2|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Mango Door Top|meta|rot2|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Mango Door|meta|rot2|open": {
+        positions: [{
+          block: "Mango Door|meta|rot2|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Mango Door Top|meta|rot2|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Mango Door|meta|rot3|closed": {
+        positions: [{
+          block: "Mango Door|meta|rot3|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Mango Door Top|meta|rot3|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Mango Door|meta|rot3|open": {
+        positions: [{
+          block: "Mango Door|meta|rot3|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Mango Door Top|meta|rot3|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Mango Door|meta|rot4|closed": {
+        positions: [{
+          block: "Mango Door|meta|rot4|closed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Mango Door Top|meta|rot4|closed",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Mango Door|meta|rot4|open": {
+        positions: [{
+          block: "Mango Door|meta|rot4|open",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Mango Door Top|meta|rot4|open",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "White Bed": {
+        positions: [{
+          block: "White Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_White Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "White Bed|meta|rot2": {
+        positions: [{
+          block: "White Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_White Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "White Bed|meta|rot3": {
+        positions: [{
+          block: "White Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_White Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "White Bed|meta|rot4": {
+        positions: [{
+          block: "White Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_White Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Orange Bed": {
+        positions: [{
+          block: "Orange Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Orange Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Orange Bed|meta|rot2": {
+        positions: [{
+          block: "Orange Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Orange Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Orange Bed|meta|rot3": {
+        positions: [{
+          block: "Orange Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Orange Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Orange Bed|meta|rot4": {
+        positions: [{
+          block: "Orange Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Orange Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Magenta Bed": {
+        positions: [{
+          block: "Magenta Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Magenta Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Magenta Bed|meta|rot2": {
+        positions: [{
+          block: "Magenta Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Magenta Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Magenta Bed|meta|rot3": {
+        positions: [{
+          block: "Magenta Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Magenta Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Magenta Bed|meta|rot4": {
+        positions: [{
+          block: "Magenta Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Magenta Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Light Blue Bed": {
+        positions: [{
+          block: "Light Blue Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Blue Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Light Blue Bed|meta|rot2": {
+        positions: [{
+          block: "Light Blue Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Blue Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Light Blue Bed|meta|rot3": {
+        positions: [{
+          block: "Light Blue Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Blue Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Light Blue Bed|meta|rot4": {
+        positions: [{
+          block: "Light Blue Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Blue Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Yellow Bed": {
+        positions: [{
+          block: "Yellow Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Yellow Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Yellow Bed|meta|rot2": {
+        positions: [{
+          block: "Yellow Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Yellow Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Yellow Bed|meta|rot3": {
+        positions: [{
+          block: "Yellow Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Yellow Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Yellow Bed|meta|rot4": {
+        positions: [{
+          block: "Yellow Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Yellow Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Lime Bed": {
+        positions: [{
+          block: "Lime Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Lime Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Lime Bed|meta|rot2": {
+        positions: [{
+          block: "Lime Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Lime Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Lime Bed|meta|rot3": {
+        positions: [{
+          block: "Lime Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Lime Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Lime Bed|meta|rot4": {
+        positions: [{
+          block: "Lime Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Lime Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Pink Bed": {
+        positions: [{
+          block: "Pink Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pink Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Pink Bed|meta|rot2": {
+        positions: [{
+          block: "Pink Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pink Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Pink Bed|meta|rot3": {
+        positions: [{
+          block: "Pink Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pink Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Pink Bed|meta|rot4": {
+        positions: [{
+          block: "Pink Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pink Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Gray Bed": {
+        positions: [{
+          block: "Gray Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Gray Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Gray Bed|meta|rot2": {
+        positions: [{
+          block: "Gray Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Gray Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Gray Bed|meta|rot3": {
+        positions: [{
+          block: "Gray Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Gray Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Gray Bed|meta|rot4": {
+        positions: [{
+          block: "Gray Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Gray Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Light Gray Bed": {
+        positions: [{
+          block: "Light Gray Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Gray Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Light Gray Bed|meta|rot2": {
+        positions: [{
+          block: "Light Gray Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Gray Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Light Gray Bed|meta|rot3": {
+        positions: [{
+          block: "Light Gray Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Gray Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Light Gray Bed|meta|rot4": {
+        positions: [{
+          block: "Light Gray Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Gray Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Cyan Bed": {
+        positions: [{
+          block: "Cyan Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cyan Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Cyan Bed|meta|rot2": {
+        positions: [{
+          block: "Cyan Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cyan Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Cyan Bed|meta|rot3": {
+        positions: [{
+          block: "Cyan Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cyan Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Cyan Bed|meta|rot4": {
+        positions: [{
+          block: "Cyan Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cyan Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Purple Bed": {
+        positions: [{
+          block: "Purple Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Purple Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Purple Bed|meta|rot2": {
+        positions: [{
+          block: "Purple Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Purple Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Purple Bed|meta|rot3": {
+        positions: [{
+          block: "Purple Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Purple Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Purple Bed|meta|rot4": {
+        positions: [{
+          block: "Purple Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Purple Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Blue Bed": {
+        positions: [{
+          block: "Blue Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Blue Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Blue Bed|meta|rot2": {
+        positions: [{
+          block: "Blue Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Blue Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Blue Bed|meta|rot3": {
+        positions: [{
+          block: "Blue Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Blue Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Blue Bed|meta|rot4": {
+        positions: [{
+          block: "Blue Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Blue Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Brown Bed": {
+        positions: [{
+          block: "Brown Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Brown Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Brown Bed|meta|rot2": {
+        positions: [{
+          block: "Brown Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Brown Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Brown Bed|meta|rot3": {
+        positions: [{
+          block: "Brown Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Brown Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Brown Bed|meta|rot4": {
+        positions: [{
+          block: "Brown Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Brown Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Green Bed": {
+        positions: [{
+          block: "Green Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Green Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Green Bed|meta|rot2": {
+        positions: [{
+          block: "Green Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Green Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Green Bed|meta|rot3": {
+        positions: [{
+          block: "Green Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Green Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Green Bed|meta|rot4": {
+        positions: [{
+          block: "Green Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Green Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Red Bed": {
+        positions: [{
+          block: "Red Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Red Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Red Bed|meta|rot2": {
+        positions: [{
+          block: "Red Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Red Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Red Bed|meta|rot3": {
+        positions: [{
+          block: "Red Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Red Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Red Bed|meta|rot4": {
+        positions: [{
+          block: "Red Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Red Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Black Bed": {
+        positions: [{
+          block: "Black Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Black Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Black Bed|meta|rot2": {
+        positions: [{
+          block: "Black Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Black Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Black Bed|meta|rot3": {
+        positions: [{
+          block: "Black Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Black Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Black Bed|meta|rot4": {
+        positions: [{
+          block: "Black Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Black Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Tall Grass": {
+        positions: [{
+          block: "Tall Grass",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "Tall Grass|Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Jungle Tall Grass": {
+        positions: [{
+          block: "Jungle Tall Grass",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "Jungle Tall Grass|Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "White Strongbed": {
+        positions: [{
+          block: "White Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_White Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "White Strongbed|meta|rot2": {
+        positions: [{
+          block: "White Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_White Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "White Strongbed|meta|rot3": {
+        positions: [{
+          block: "White Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_White Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "White Strongbed|meta|rot4": {
+        positions: [{
+          block: "White Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_White Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Orange Strongbed": {
+        positions: [{
+          block: "Orange Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Orange Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Orange Strongbed|meta|rot2": {
+        positions: [{
+          block: "Orange Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Orange Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Orange Strongbed|meta|rot3": {
+        positions: [{
+          block: "Orange Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Orange Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Orange Strongbed|meta|rot4": {
+        positions: [{
+          block: "Orange Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Orange Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Magenta Strongbed": {
+        positions: [{
+          block: "Magenta Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Magenta Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Magenta Strongbed|meta|rot2": {
+        positions: [{
+          block: "Magenta Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Magenta Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Magenta Strongbed|meta|rot3": {
+        positions: [{
+          block: "Magenta Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Magenta Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Magenta Strongbed|meta|rot4": {
+        positions: [{
+          block: "Magenta Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Magenta Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Light Blue Strongbed": {
+        positions: [{
+          block: "Light Blue Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Blue Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Light Blue Strongbed|meta|rot2": {
+        positions: [{
+          block: "Light Blue Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Blue Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Light Blue Strongbed|meta|rot3": {
+        positions: [{
+          block: "Light Blue Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Blue Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Light Blue Strongbed|meta|rot4": {
+        positions: [{
+          block: "Light Blue Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Blue Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Yellow Strongbed": {
+        positions: [{
+          block: "Yellow Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Yellow Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Yellow Strongbed|meta|rot2": {
+        positions: [{
+          block: "Yellow Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Yellow Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Yellow Strongbed|meta|rot3": {
+        positions: [{
+          block: "Yellow Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Yellow Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Yellow Strongbed|meta|rot4": {
+        positions: [{
+          block: "Yellow Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Yellow Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Lime Strongbed": {
+        positions: [{
+          block: "Lime Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Lime Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Lime Strongbed|meta|rot2": {
+        positions: [{
+          block: "Lime Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Lime Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Lime Strongbed|meta|rot3": {
+        positions: [{
+          block: "Lime Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Lime Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Lime Strongbed|meta|rot4": {
+        positions: [{
+          block: "Lime Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Lime Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Pink Strongbed": {
+        positions: [{
+          block: "Pink Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pink Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Pink Strongbed|meta|rot2": {
+        positions: [{
+          block: "Pink Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pink Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Pink Strongbed|meta|rot3": {
+        positions: [{
+          block: "Pink Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pink Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Pink Strongbed|meta|rot4": {
+        positions: [{
+          block: "Pink Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Pink Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Gray Strongbed": {
+        positions: [{
+          block: "Gray Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Gray Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Gray Strongbed|meta|rot2": {
+        positions: [{
+          block: "Gray Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Gray Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Gray Strongbed|meta|rot3": {
+        positions: [{
+          block: "Gray Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Gray Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Gray Strongbed|meta|rot4": {
+        positions: [{
+          block: "Gray Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Gray Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Light Gray Strongbed": {
+        positions: [{
+          block: "Light Gray Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Gray Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Light Gray Strongbed|meta|rot2": {
+        positions: [{
+          block: "Light Gray Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Gray Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Light Gray Strongbed|meta|rot3": {
+        positions: [{
+          block: "Light Gray Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Gray Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Light Gray Strongbed|meta|rot4": {
+        positions: [{
+          block: "Light Gray Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Light Gray Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Cyan Strongbed": {
+        positions: [{
+          block: "Cyan Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cyan Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Cyan Strongbed|meta|rot2": {
+        positions: [{
+          block: "Cyan Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cyan Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Cyan Strongbed|meta|rot3": {
+        positions: [{
+          block: "Cyan Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cyan Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Cyan Strongbed|meta|rot4": {
+        positions: [{
+          block: "Cyan Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Cyan Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Purple Strongbed": {
+        positions: [{
+          block: "Purple Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Purple Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Purple Strongbed|meta|rot2": {
+        positions: [{
+          block: "Purple Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Purple Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Purple Strongbed|meta|rot3": {
+        positions: [{
+          block: "Purple Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Purple Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Purple Strongbed|meta|rot4": {
+        positions: [{
+          block: "Purple Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Purple Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Blue Strongbed": {
+        positions: [{
+          block: "Blue Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Blue Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Blue Strongbed|meta|rot2": {
+        positions: [{
+          block: "Blue Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Blue Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Blue Strongbed|meta|rot3": {
+        positions: [{
+          block: "Blue Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Blue Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Blue Strongbed|meta|rot4": {
+        positions: [{
+          block: "Blue Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Blue Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Brown Strongbed": {
+        positions: [{
+          block: "Brown Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Brown Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Brown Strongbed|meta|rot2": {
+        positions: [{
+          block: "Brown Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Brown Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Brown Strongbed|meta|rot3": {
+        positions: [{
+          block: "Brown Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Brown Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Brown Strongbed|meta|rot4": {
+        positions: [{
+          block: "Brown Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Brown Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Green Strongbed": {
+        positions: [{
+          block: "Green Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Green Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Green Strongbed|meta|rot2": {
+        positions: [{
+          block: "Green Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Green Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Green Strongbed|meta|rot3": {
+        positions: [{
+          block: "Green Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Green Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Green Strongbed|meta|rot4": {
+        positions: [{
+          block: "Green Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Green Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Red Strongbed": {
+        positions: [{
+          block: "Red Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Red Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Red Strongbed|meta|rot2": {
+        positions: [{
+          block: "Red Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Red Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Red Strongbed|meta|rot3": {
+        positions: [{
+          block: "Red Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Red Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Red Strongbed|meta|rot4": {
+        positions: [{
+          block: "Red Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Red Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Black Strongbed": {
+        positions: [{
+          block: "Black Strongbed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Black Strongbed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Black Strongbed|meta|rot2": {
+        positions: [{
+          block: "Black Strongbed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Black Strongbed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Black Strongbed|meta|rot3": {
+        positions: [{
+          block: "Black Strongbed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Black Strongbed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Black Strongbed|meta|rot4": {
+        positions: [{
+          block: "Black Strongbed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Black Strongbed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Leaf Bed": {
+        positions: [{
+          block: "Leaf Bed",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Leaf Bed Head",
+          x: 0,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Leaf Bed|meta|rot2": {
+        positions: [{
+          block: "Leaf Bed|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Leaf Bed Head|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Leaf Bed|meta|rot3": {
+        positions: [{
+          block: "Leaf Bed|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Leaf Bed Head|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Leaf Bed|meta|rot4": {
+        positions: [{
+          block: "Leaf Bed|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Leaf Bed Head|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Vending Machine": {
+        positions: [{
+          block: "Vending Machine",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Vending Machine Top",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Vending Machine|meta|rot2": {
+        positions: [{
+          block: "Vending Machine|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Vending Machine Top|meta|rot2",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Vending Machine|meta|rot3": {
+        positions: [{
+          block: "Vending Machine|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Vending Machine Top|meta|rot3",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      "Vending Machine|meta|rot4": {
+        positions: [{
+          block: "Vending Machine|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Vending Machine Top|meta|rot4",
+          x: 0,
+          y: 1,
+          z: 0
+        }]
+      },
+      ...rb("White"),
+      ...rb("Orange"),
+      ...rb("Magenta"),
+      ...rb("Light Blue"),
+      ...rb("Yellow"),
+      ...rb("Lime"),
+      ...rb("Pink"),
+      ...rb("Gray"),
+      ...rb("Light Gray"),
+      ...rb("Cyan"),
+      ...rb("Purple"),
+      ...rb("Blue"),
+      ...rb("Brown"),
+      ...rb("Green"),
+      ...rb("Red"),
+      ...rb("Black"),
+      ...rb("Draugr"),
+      ...rb("Skull"),
+      ...rb("Rainbow"),
+      ...fb("Sheep"),
+      ...fb("Cow"),
+      ...fb("Pig"),
+      ...fb("Horse"),
+      ...fb("Camel"),
+      ...fb("Wolf"),
+      ...fb("Deer"),
+      ...fb("Wildcat"),
+      ...mb("Radar"),
+      ...mb("Inactive Radar"),
+      ...mb("Active Radar"),
+      ...Ab("Magenta"),
+      ...Ab("Light Gray"),
+      ...Ab("Red"),
+      ...Ab("White"),
+      ...Ab("Orange"),
+      ...Ab("Light Blue"),
+      ...Ab("Yellow"),
+      ...Ab("Lime"),
+      ...Ab("Pink"),
+      ...Ab("Gray"),
+      ...Ab("Cyan"),
+      ...Ab("Purple"),
+      ...Ab("Blue"),
+      ...Ab("Brown"),
+      ...Ab("Green"),
+      ...Ab("Black"),
+      "Auto Miner": {
+        positions: [{
+          block: "Auto Miner",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Auto Miner Body",
+          x: 0,
+          y: 1,
+          z: -1
+        }, {
+          block: "_Auto Miner Drill Front",
+          x: 0,
+          y: 1,
+          z: -2
+        }, {
+          block: "_Auto Miner Drill Back",
+          x: 0,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Auto Miner Foot Front",
+          x: 0,
+          y: 0,
+          z: -2
+        }]
+      },
+      "Auto Miner|meta|rot2": {
+        positions: [{
+          block: "Auto Miner|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Auto Miner Body|meta|rot2",
+          x: -1,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Auto Miner Drill Front|meta|rot2",
+          x: -2,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Auto Miner Drill Back|meta|rot2",
+          x: 0,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Auto Miner Foot Front|meta|rot2",
+          x: -2,
+          y: 0,
+          z: 0
+        }]
+      },
+      "Auto Miner|meta|rot3": {
+        positions: [{
+          block: "Auto Miner|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Auto Miner Body|meta|rot3",
+          x: 0,
+          y: 1,
+          z: 1
+        }, {
+          block: "_Auto Miner Drill Front|meta|rot3",
+          x: 0,
+          y: 1,
+          z: 2
+        }, {
+          block: "_Auto Miner Drill Back|meta|rot3",
+          x: 0,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Auto Miner Foot Front|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 2
+        }]
+      },
+      "Auto Miner|meta|rot4": {
+        positions: [{
+          block: "Auto Miner|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Auto Miner Body|meta|rot4",
+          x: 1,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Auto Miner Drill Front|meta|rot4",
+          x: 2,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Auto Miner Drill Back|meta|rot4",
+          x: 0,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Auto Miner Foot Front|meta|rot4",
+          x: 2,
+          y: 0,
+          z: 0
+        }]
+      },
+      ... function() {
+        const bb = "Lunite Auto Miner";
+        return {
+          [bb]: {
+            positions: [{
+              block: bb,
+              x: 0,
+              y: 0,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Body",
+              x: 0,
+              y: 1,
+              z: -1
+            }, {
+              block: "_Lunite Auto Miner Drill Front",
+              x: 0,
+              y: 1,
+              z: -2
+            }, {
+              block: "_Lunite Auto Miner Drill Back",
+              x: 0,
+              y: 1,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Foot Front",
+              x: 0,
+              y: 0,
+              z: -2
+            }]
+          },
+          [`${bb}|meta|rot2`]: {
+            positions: [{
+              block: `${bb}|meta|rot2`,
+              x: 0,
+              y: 0,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Body|meta|rot2",
+              x: -1,
+              y: 1,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Drill Front|meta|rot2",
+              x: -2,
+              y: 1,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Drill Back|meta|rot2",
+              x: 0,
+              y: 1,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Foot Front|meta|rot2",
+              x: -2,
+              y: 0,
+              z: 0
+            }]
+          },
+          [`${bb}|meta|rot3`]: {
+            positions: [{
+              block: `${bb}|meta|rot3`,
+              x: 0,
+              y: 0,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Body|meta|rot3",
+              x: 0,
+              y: 1,
+              z: 1
+            }, {
+              block: "_Lunite Auto Miner Drill Front|meta|rot3",
+              x: 0,
+              y: 1,
+              z: 2
+            }, {
+              block: "_Lunite Auto Miner Drill Back|meta|rot3",
+              x: 0,
+              y: 1,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Foot Front|meta|rot3",
+              x: 0,
+              y: 0,
+              z: 2
+            }]
+          },
+          [`${bb}|meta|rot4`]: {
+            positions: [{
+              block: `${bb}|meta|rot4`,
+              x: 0,
+              y: 0,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Body|meta|rot4",
+              x: 1,
+              y: 1,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Drill Front|meta|rot4",
+              x: 2,
+              y: 1,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Drill Back|meta|rot4",
+              x: 0,
+              y: 1,
+              z: 0
+            }, {
+              block: "_Lunite Auto Miner Foot Front|meta|rot4",
+              x: 2,
+              y: 0,
+              z: 0
+            }]
+          }
+        }
+      }(),
+      ... function() {
+        const bb = {
+            1: bb => ({
+              x: 0,
+              z: bb
+            }),
+            2: bb => ({
+              x: bb,
+              z: 0
+            }),
+            3: bb => ({
+              x: 0,
+              z: -bb
+            }),
+            4: bb => ({
+              x: -bb,
+              z: 0
+            })
+          },
+          Lb = {};
+        for (let Qb = 1; Qb <= 4; Qb++) {
+          const Vb = 1 === Qb ? "" : `|meta|rot${Qb}`;
+          Lb[`${Yb.e[0].block}${Vb}`] = {
+            positions: Yb.e.map((Lb => {
+              let {
+                block: Yb,
+                y: Hb,
+                z: Sb
+              } = Lb;
+              return {
+                block: `${Yb}${Vb}`,
+                y: Hb,
+                ...bb[Qb](Sb)
+              }
+            }))
+          }
+        }
+        return Lb
+      }(),
+      ... function() {
+        const bb = {};
+        for (let Lb = 1; Lb <= Yb.o; Lb++) {
+          const Qb = (0, Yb.hc)(Lb),
+            Vb = Yb.s[Lb - 1],
+            Hb = [{
+              block: Qb,
+              x: 0,
+              y: 0,
+              z: 0
+            }];
+          for (const bb of Yb.j)
+            for (let Lb = 1; Lb <= Vb; Lb++) {
+              if ("southwest" === bb && 1 === Lb) continue;
+              const {
+                x: Qb,
+                z: Vb
+              } = Yb.m[bb];
+              Hb.push({
+                block: (0, Yb.dc)(bb, Lb),
+                x: Qb,
+                y: Lb - 1,
+                z: Vb
+              })
+            }
+          bb[Qb] = {
+            positions: Hb
+          }
+        }
+        return bb
+      }(),
+      "Solar Panel": {
+        positions: [{
+          block: "Solar Panel",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Solar Panel SE",
+          x: 1,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Solar Panel NW",
+          x: 0,
+          y: 0,
+          z: -1
+        }, {
+          block: "_Solar Panel NE",
+          x: 1,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Solar Panel|meta|rot2": {
+        positions: [{
+          block: "Solar Panel|meta|rot2",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Solar Panel SE|meta|rot2",
+          x: 0,
+          y: 0,
+          z: -1
+        }, {
+          block: "_Solar Panel NW|meta|rot2",
+          x: -1,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Solar Panel NE|meta|rot2",
+          x: -1,
+          y: 0,
+          z: -1
+        }]
+      },
+      "Solar Panel|meta|rot3": {
+        positions: [{
+          block: "Solar Panel|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Solar Panel SE|meta|rot3",
+          x: -1,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Solar Panel NW|meta|rot3",
+          x: 0,
+          y: 0,
+          z: 1
+        }, {
+          block: "_Solar Panel NE|meta|rot3",
+          x: -1,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Solar Panel|meta|rot4": {
+        positions: [{
+          block: "Solar Panel|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Solar Panel SE|meta|rot4",
+          x: 0,
+          y: 0,
+          z: 1
+        }, {
+          block: "_Solar Panel NW|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Solar Panel NE|meta|rot4",
+          x: 1,
+          y: 0,
+          z: 1
+        }]
+      },
+      "Homestead Core": {
+        positions: [{
+          block: "Homestead Core",
+          x: 0,
+          y: 0,
+          z: 0
+        }, {
+          block: "_Homestead Core Mid",
+          x: 0,
+          y: 1,
+          z: 0
+        }, {
+          block: "_Homestead Core Top",
+          x: 0,
+          y: 2,
+          z: 0
+        }]
+      }
+    };
+
+    function rb(bb) {
+      return {
+        [`${bb} Banner`]: {
+          positions: [{
+            block: `${bb} Banner`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot1|bot`,
+            x: 0,
+            y: 1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot2|bot`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot2|bot`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot2|bot`,
+            x: 0,
+            y: 1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot3|bot`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot3|bot`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot3|bot`,
+            x: 0,
+            y: 1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot4|bot`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot4|bot`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot4|bot`,
+            x: 0,
+            y: 1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot1|side`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot1|side`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot1|side`,
+            x: 0,
+            y: -1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot2|side`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot2|side`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot2|side`,
+            x: 0,
+            y: -1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot3|side`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot3|side`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot3|side`,
+            x: 0,
+            y: -1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot4|side`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot4|side`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot4|side`,
+            x: 0,
+            y: -1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot1|top`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot1|top`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag`,
+            x: 0,
+            y: -1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot2|top`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot2|top`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot2|top`,
+            x: 0,
+            y: -1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot3|top`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot3|top`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot3|top`,
+            x: 0,
+            y: -1,
+            z: 0
+          }]
+        },
+        [`${bb} Banner|meta|rot4|top`]: {
+          positions: [{
+            block: `${bb} Banner|meta|rot4|top`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${bb} Banner Flag|meta|rot4|top`,
+            x: 0,
+            y: -1,
+            z: 0
+          }]
+        }
+      }
+    }
+
+    function fb(bb) {
+      const Lb = (0, Hb.ic)(bb);
+      return {
+        [Lb]: {
+          positions: [{
+            block: Lb,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${Lb} Top Left`,
+            x: 0,
+            y: 1,
+            z: 0
+          }, {
+            block: `_${Lb} Top Right`,
+            x: -1,
+            y: 1,
+            z: 0
+          }, {
+            block: `_${Lb} Bottom Right`,
+            x: -1,
+            y: 0,
+            z: 0
+          }]
+        },
+        [`${Lb}|meta|rot2`]: {
+          positions: [{
+            block: `${Lb}|meta|rot2`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${Lb} Top Left|meta|rot2`,
+            x: 0,
+            y: 1,
+            z: 0
+          }, {
+            block: `_${Lb} Top Right|meta|rot2`,
+            x: 0,
+            y: 1,
+            z: 1
+          }, {
+            block: `_${Lb} Bottom Right|meta|rot2`,
+            x: 0,
+            y: 0,
+            z: 1
+          }]
+        },
+        [`${Lb}|meta|rot3`]: {
+          positions: [{
+            block: `${Lb}|meta|rot3`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${Lb} Top Left|meta|rot3`,
+            x: 0,
+            y: 1,
+            z: 0
+          }, {
+            block: `_${Lb} Top Right|meta|rot3`,
+            x: 1,
+            y: 1,
+            z: 0
+          }, {
+            block: `_${Lb} Bottom Right|meta|rot3`,
+            x: 1,
+            y: 0,
+            z: 0
+          }]
+        },
+        [`${Lb}|meta|rot4`]: {
+          positions: [{
+            block: `${Lb}|meta|rot4`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_${Lb} Top Left|meta|rot4`,
+            x: 0,
+            y: 1,
+            z: 0
+          }, {
+            block: `_${Lb} Top Right|meta|rot4`,
+            x: 0,
+            y: 1,
+            z: -1
+          }, {
+            block: `_${Lb} Bottom Right|meta|rot4`,
+            x: 0,
+            y: 0,
+            z: -1
+          }]
+        }
+      }
+    }
+
+    function mb(bb) {
+      const Lb = `_${bb} Back`,
+        Qb = `_${bb} Dish`;
+      return {
+        [bb]: {
+          positions: [{
+            block: bb,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: Lb,
+            x: 0,
+            y: 0,
+            z: -1
+          }, {
+            block: Qb,
+            x: 0,
+            y: 1,
+            z: -1
+          }]
+        },
+        [`${bb}|meta|rot2`]: {
+          positions: [{
+            block: `${bb}|meta|rot2`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `${Lb}|meta|rot2`,
+            x: -1,
+            y: 0,
+            z: 0
+          }, {
+            block: `${Qb}|meta|rot2`,
+            x: -1,
+            y: 1,
+            z: 0
+          }]
+        },
+        [`${bb}|meta|rot3`]: {
+          positions: [{
+            block: `${bb}|meta|rot3`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `${Lb}|meta|rot3`,
+            x: 0,
+            y: 0,
+            z: 1
+          }, {
+            block: `${Qb}|meta|rot3`,
+            x: 0,
+            y: 1,
+            z: 1
+          }]
+        },
+        [`${bb}|meta|rot4`]: {
+          positions: [{
+            block: `${bb}|meta|rot4`,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `${Lb}|meta|rot4`,
+            x: 1,
+            y: 0,
+            z: 0
+          }, {
+            block: `${Qb}|meta|rot4`,
+            x: 1,
+            y: 1,
+            z: 0
+          }]
+        }
+      }
+    }
+
+    function Ab(bb) {
+      const Lb = `Small ${bb} Pod`;
+      return {
+        [Lb]: {
+          positions: [{
+            block: Lb,
+            x: 0,
+            y: 0,
+            z: 0
+          }, {
+            block: `_Small ${bb} Pod Mid`,
+            x: 0,
+            y: 1,
+            z: 0
+          }, {
+            block: `_Small ${bb} Pod Top`,
+            x: 0,
+            y: 2,
+            z: 0
+          }]
+        }
+      }
+    }
+    for (const wb in Sb) {
+      for (const bb of Sb[wb].positions)
+        if (bb.id = Vb.f[bb.block].id, wb === bb.block && (0 !== bb.x || 0 !== bb.y || 0 !== bb.z)) throw new Error(`Multiblock "${wb}" has main block "${bb.block}" at non-origin position (${bb.x}, ${bb.y}, ${bb.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      Sb[Vb.f[wb].id] = Sb[wb]
+    }
+    const Fb = {};
+    for (const wb in Sb)
+      for (const {
+          block: bb,
+          x: Lb,
+          y: Qb,
+          z: Yb
+        }
+        of Sb[wb].positions) {
+        const Hb = {
+          mainMultiblock: wb,
+          compX: Lb,
+          compY: Qb,
+          compZ: Yb
+        };
+        Fb[bb] = Hb, Fb[Vb.f[bb].id] = Hb
+      }
+  },
+  41814: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => fb,
+      f: () => rb
+    });
+    var Yb = Qb(11506),
+      Vb = Qb(11542),
+      Hb = Qb(11551);
+    const Sb = Vb.q.map((bb => {
+      let {
+        dx: Lb,
+        dz: Qb
+      } = bb;
+      return [Lb, 0, Qb]
+    }));
+
+    function rb(bb) {
+      const Lb = Yb.f[bb];
+      return !!Lb && bb !== Yb.b && !Lb.model && !Lb.lX && !1 !== Lb.solid && !Lb.Ak
+    }
+    class fb {
+      constructor(bb) {
+        this.model = bb, this.reshapeOffsets = [...Sb, [0, -1, 0]]
+      }
+      handles(bb) {
+        const Lb = Yb.f[bb];
+        return (null === Lb || void 0 === Lb ? void 0 : Lb.model) === this.model && void 0 !== Lb.attachedTop
+      }
+      affects(bb) {
+        return this.handles(bb) || rb(bb) || (0, Hb.v)(Yb.f[bb])
+      }
+      shape(bb, Lb, Qb, Sb, fb) {
+        let mb = this.handles(bb(Lb, Qb + 1, Sb)) ? Vb.g : 0;
+        return Vb.q.forEach(((fb, Ab) => {
+          let {
+            dx: Fb,
+            dz: wb
+          } = fb;
+          const Xb = bb(Lb + Fb, Qb, Sb + wb);
+          (this.handles(Xb) || rb(Xb) || function(bb, Lb) {
+            const Qb = Yb.f[bb];
+            return (0, Hb.v)(Qb) && (0, Hb.p)(Qb.meta.rot) === (0 !== Vb.q[Lb].dx)
+          }(Xb, Ab)) && (mb |= 1 << Ab)
+        })), (0, Yb.j)((0, Vb.h)(Yb.f[fb].meta.rootName, mb))
+      }
+    }
+  },
+  41595: (bb, Lb, Qb) => {
+    function Yb(bb, Lb) {
+      var Qb;
+      Lb || (Lb = {});
+      const Yb = null !== (Qb = Lb.customAttributes) && void 0 !== Qb ? Qb : {};
+      var Vb, Hb, Sb;
+      "Gun" === (null === bb || void 0 === bb ? void 0 : bb.type) && (Yb.shotsLeft = null !== (Vb = null !== (Hb = Yb.shotsLeft) && void 0 !== Hb ? Hb : null === (Sb = Yb.gunStats) || void 0 === Sb ? void 0 : Sb.clipSize) && void 0 !== Vb ? Vb : bb.clipSize);
+      if (Yb.enchantmentTier && (Yb.enchantmentTier = Yb.enchantmentTier.toString()), Yb.enchantments)
+        for (const Fb in Yb.enchantments) {
+          const bb = Yb.enchantments[Fb];
+          if ("number" !== typeof bb) {
+            const Lb = parseInt(bb);
+            isNaN(Lb) || Lb < 0 ? Yb.enchantments[Fb] = void 0 : Yb.enchantments[Fb] = Lb > 1e9 ? 1e9 : Lb
+          }
+        }
+      if (Yb.enchantmentData)
+        for (const Fb in Yb.enchantmentData) {
+          const bb = Yb.enchantmentData[Fb];
+          if (!bb) continue;
+          if ("object" !== typeof bb) {
+            Yb.enchantmentData[Fb] = void 0;
+            continue
+          }
+          const Lb = bb.icon,
+            Qb = bb.description;
+          var rb, fb, mb, Ab;
+          if ("string" !== typeof Lb) Yb.enchantmentData[Fb].icon = null !== (rb = null === Lb || void 0 === Lb || null === (fb = Lb.toString) || void 0 === fb ? void 0 : fb.call(Lb)) && void 0 !== rb ? rb : void 0;
+          if ("string" !== typeof Qb) Yb.enchantmentData[Fb].description = null !== (mb = null === Qb || void 0 === Qb || null === (Ab = Qb.toString) || void 0 === Ab ? void 0 : Ab.call(Qb)) && void 0 !== mb ? mb : void 0
+        }
+      return Lb.customAttributes = Yb, Lb
+    }
+    Qb.d(Lb, {
+      d: () => Yb
+    })
+  },
+  41807: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => zb,
+      e: () => ib,
+      f: () => fb,
+      g: () => Fb,
+      j: () => Pb
+    });
+    var Yb = Qb(11506),
+      Vb = Qb(11526),
+      Hb = Qb(41814);
+    const Sb = (0, Yb.j)("Noticeboard"),
+      rb = (0, Yb.j)("Standing Noticeboard|meta|rot4|lrud");
+
+    function fb(bb) {
+      return Sb <= bb && bb <= rb
+    }
+    const mb = new Uint8Array(rb - Sb + 1);
+    for (let gb = Sb; gb <= rb; gb++) mb[gb - Sb] = (0, Vb.u)(Yb.f[gb].meta.metaStr);
+    const Ab = 64,
+      Fb = Ab * Ab,
+      [wb, Xb, Gb, Tb] = [0, 1, 2, 3];
+
+    function kb(bb) {
+      var Lb, Qb;
+      return "string" === typeof(null === bb || void 0 === bb || null === (Lb = bb.persisted) || void 0 === Lb || null === (Qb = Lb.shared) || void 0 === Qb ? void 0 : Qb.text)
+    }
+
+    function ib(bb) {
+      return kb(bb) && "" !== bb.persisted.shared.text.trim()
+    }
+
+    function ab(bb, Lb) {
+      let [Qb, , Yb] = Lb;
+      const [Hb, , Sb] = Vb.w[bb][Xb];
+      return Qb * Hb + Yb * Sb
+    }
+
+    function lb(bb, Lb, Qb) {
+      return Qb[1] - Lb[1] || ab(bb, Lb) - ab(bb, Qb)
+    }
+
+    function Nb(bb, Lb, Qb, Hb, rb) {
+      var fb;
+      let Ab = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : bb(Lb[0], Lb[1], Lb[2]);
+      if (!(mb[Ab - Sb] & 1 << Qb)) return null;
+      const [Fb, wb, Xb] = Vb.w[rb][Qb], Gb = [Lb[0] + Fb, Lb[1] + wb, Lb[2] + Xb], Tb = bb(Gb[0], Gb[1], Gb[2]), kb = null === (fb = Yb.f[Tb]) || void 0 === fb ? void 0 : fb.meta;
+      return (null === kb || void 0 === kb ? void 0 : kb.rootId) === Hb && kb.rot === rb && mb[Tb - Sb] & 1 << (1 ^ Qb) ? Gb : null
+    }
+
+    function sb(bb, Lb, Qb, Hb) {
+      const Sb = bb(Lb, Qb, Hb);
+      if (!fb(Sb)) return null;
+      const {
+        rootId: rb,
+        rot: mb
+      } = Yb.f[Sb].meta, Fb = (Lb, Qb) => {
+        let Yb = Lb,
+          Vb = 1;
+        for (let Hb = Nb(bb, Yb, Qb, rb, mb); Hb && Vb < Ab; Hb = Nb(bb, Yb, Qb, rb, mb)) Yb = Hb, Vb++;
+        return {
+          end: Yb,
+          cells: Vb
+        }
+      }, kb = Fb(Fb([Lb, Qb, Hb], wb).end, Gb).end, ib = Fb(kb, Xb).cells, [ab, , lb] = Vb.w[mb][Xb];
+      let sb = 1;
+      bb: for (; sb < Ab; sb++)
+        for (let Lb = 0; Lb < ib; Lb++)
+          if (!Nb(bb, [kb[0] + ab * Lb, kb[1] - sb + 1, kb[2] + lb * Lb], Tb, rb, mb)) break bb;
+      return {
+        anchor: kb,
+        rootId: rb,
+        rot: mb,
+        width: ib,
+        height: sb
+      }
+    }
+
+    function xb(bb, Lb) {
+      for (const Qb of function(bb) {
+          let {
+            anchor: Lb,
+            rot: Qb,
+            width: Yb,
+            height: Hb
+          } = bb;
+          const [Sb, , rb] = Vb.w[Qb][Xb], fb = [];
+          for (let Vb = 0; Vb < Hb; Vb++)
+            for (let bb = 0; bb < Yb; bb++) fb.push([Lb[0] + Sb * bb, Lb[1] - Vb, Lb[2] + rb * bb]);
+          return fb
+        }(bb))
+        if (kb(Lb(Qb[0], Qb[1], Qb[2]))) return Qb;
+      return null
+    }
+
+    function zb(bb, Lb, Qb, Vb, Hb) {
+      const Sb = bb(Qb, Vb, Hb);
+      if (!fb(Sb)) return null;
+      const {
+        rootId: rb,
+        rot: mb
+      } = Yb.f[Sb].meta, Ab = [
+        [Qb, Vb, Hb]
+      ], wb = new Set([Ab[0].join()]);
+      let Xb = Ab[0],
+        Gb = null;
+      for (let Yb = 0; Yb < Ab.length; Yb++) {
+        const Qb = Ab[Yb];
+        if (lb(mb, Qb, Xb) < 0 && (Xb = Qb), kb(Lb(Qb[0], Qb[1], Qb[2]))) {
+          const Lb = sb(bb, Qb[0], Qb[1], Qb[2]);
+          (!Gb || lb(mb, Lb.anchor, Gb.anchor) < 0) && (Gb = Lb)
+        }
+        for (let Lb = 0; Lb < 4 && Ab.length < Fb; Lb++) {
+          const Yb = Nb(bb, Qb, Lb, rb, mb);
+          Yb && !wb.has(Yb.join()) && (wb.add(Yb.join()), Ab.push(Yb))
+        }
+      }
+      return Gb ??= sb(bb, Xb[0], Xb[1], Xb[2]), {
+        cells: Ab,
+        topLeft: Xb,
+        rect: Gb,
+        textCell: xb(Gb, Lb)
+      }
+    }
+
+    function Pb(bb, Lb, Qb, Sb, rb) {
+      if (null !== Qb && fb(Qb)) {
+        const {
+          rootName: bb,
+          rot: Lb
+        } = Yb.f[Qb].meta;
+        if (Vb.w[Lb].some((bb => {
+            let [Lb, Qb, Yb] = bb;
+            return Lb === Sb[0] && Qb === Sb[1] && Yb === Sb[2]
+          }))) return {
+          root: bb,
+          rot: Lb
+        }
+      }
+      const [mb, Ab] = Vb.n[rb], Fb = bb(Lb[0] - mb, Lb[1], Lb[2] - Ab);
+      return {
+        root: (0, Hb.f)(Fb) ? Vb.y : Vb.x,
+        rot: rb
+      }
+    }
+  },
+  41232: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => gb,
+      d: () => Pb,
+      f: () => pb,
+      e: () => Kb,
+      h: () => Mb,
+      i: () => Jb,
+      m: () => jb,
+      n: () => ob
+    });
+    var Yb = Qb(8465),
+      Vb = Qb(41237),
+      Hb = Qb(445);
+    const Sb = {
+        MS: .25,
+        fluidDrag: 2,
+        fluidDragHorizontal: 0,
+        fluidDragVertical: 2,
+        gravityMultiplier: 2,
+        width: .5,
+        height: 1.2,
+        canRun: !1,
+        jumpMultiplier: 0,
+        canAutoStep: !1,
+        canAutoStepByBlock: Object.fromEntries(Hb.Cc.map((bb => [bb, !0]))),
+        pose: "sitting",
+        effect: {
+          name: "Boating",
+          icon: "Boating"
+        },
+        speedMultiplier: .25,
+        fluidSpeedMultiplier: 40,
+        airSpeedMultiplier: 32,
+        speedMultiplierByBlock: Object.fromEntries(Hb.Cc.map((bb => [bb, 40]))),
+        movementForceMultiplier: .03,
+        maxPushDistance: 7.3,
+        standingFriction: .4,
+        disableFootstepSounds: !0
+      },
+      rb = {
+        [Yb.e.WOOD]: {},
+        [Yb.e.OBSIDIAN]: {
+          effect: {
+            name: "Boating",
+            icon: "Obsidian Boating"
+          }
+        },
+        [Yb.e.SPEED]: {
+          fluidSpeedMultiplier: 60,
+          airSpeedMultiplier: 56,
+          movementForceMultiplier: .07,
+          steering: {
+            turnRate: 1.6,
+            corneringSpeedDamping: .2,
+            gripStrength: 4.5,
+            gripInFluid: !0
+          },
+          horizontalBounciness: .2,
+          fluidDragVertical: 1,
+          fluidSkip: {
+            minSpeed: 11,
+            launchSpeedFraction: .4,
+            launchApproachRate: 25
+          }
+        }
+      },
+      fb = {
+        turnRate: 3,
+        corneringSpeedDamping: .25,
+        gripStrength: 10,
+        gripInFluid: !1
+      },
+      mb = {
+        MS: 2.5,
+        fluidDrag: 1,
+        fluidDragHorizontal: 1,
+        fluidDragVertical: 0,
+        gravityMultiplier: 3,
+        width: .25,
+        height: 1.1,
+        canRun: !1,
+        jumpMultiplier: 2.25,
+        canAutoStep: !0,
+        riderOffset: [0, .25, -.5],
+        pose: "driving",
+        effect: {
+          name: "Driving",
+          icon: "Red Kart"
+        },
+        speedMultiplier: 12,
+        fluidSpeedMultiplier: .4 / 12,
+        movementForceMultiplier: .5,
+        maxPushDistance: 10,
+        standingFriction: 2,
+        disableFootstepSounds: !0,
+        horizontalBounciness: .6,
+        steering: fb
+      },
+      Ab = {
+        ...fb,
+        gripStrength: 5,
+        turnRate: 2.2
+      },
+      Fb = {
+        MS: 3,
+        gravityMultiplier: 4,
+        jumpMultiplier: 3,
+        speedMultiplier: 10,
+        fluidSpeedMultiplier: .04,
+        riderOffset: [0, .25, -.2],
+        effect: {
+          name: "Driving",
+          icon: "Off Roader"
+        },
+        horizontalBounciness: .3,
+        verticalBounciness: .4,
+        steering: Ab,
+        minVerticalSpeedToBounce: 2,
+        verticalImpactCameraShake: {
+          minSpeed: 4,
+          intensityPerSpeed: .025,
+          maxIntensity: .5,
+          durationMs: 250
+        }
+      };
+
+    function wb(bb, Lb) {
+      return {
+        ...Fb,
+        speedMultiplier: Lb,
+        fluidSpeedMultiplier: .02,
+        effect: {
+          name: "Driving",
+          icon: bb
+        },
+        horizontalBounciness: 0,
+        steering: {
+          ...Ab,
+          turnRate: 1.65
+        }
+      }
+    }
+    const Xb = {
+      [Yb.g.KART]: {},
+      [Yb.g.OFF_ROADER]: Fb,
+      [Yb.g.CAR]: {
+        MS: 2.75,
+        gravityMultiplier: 3.5,
+        jumpMultiplier: 2.625,
+        speedMultiplier: 11,
+        fluidSpeedMultiplier: .0367,
+        riderOffset: [0, 0, -.25],
+        effect: {
+          name: "Driving",
+          icon: "Light Blue Car"
+        },
+        horizontalBounciness: .45,
+        steering: {
+          ...fb,
+          gripStrength: 7.5,
+          turnRate: 2.6
+        },
+        minVerticalSpeedToBounce: 2,
+        verticalImpactCameraShake: {
+          minSpeed: 4,
+          intensityPerSpeed: .0125,
+          maxIntensity: .25,
+          durationMs: 250
+        },
+        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((bb => [bb, .6])))
+      },
+      [Yb.g.GOLD_MINING_DRILL]: wb("Gold Mining Drill", 5),
+      [Yb.g.IRON_MINING_DRILL]: wb("Iron Mining Drill", 4),
+      [Yb.g.DIAMOND_MINING_DRILL]: wb("Diamond Mining Drill", 6),
+      [Yb.g.MOONSTONE_MINING_DRILL]: wb("Moonstone Mining Drill", 7),
+      [Yb.g.ARMORED_CAR]: {
+        MS: 4.5,
+        gravityMultiplier: 4,
+        jumpMultiplier: 2.5,
+        speedMultiplier: 9,
+        fluidSpeedMultiplier: .4 / 9,
+        riderOffset: [0, .25, -.2],
+        effect: {
+          name: "Driving",
+          icon: "Armored Car"
+        },
+        standingFriction: 1.6,
+        horizontalBounciness: .15,
+        verticalBounciness: .15,
+        steering: {
+          ...fb,
+          gripStrength: 6,
+          turnRate: 1.6,
+          corneringSpeedDamping: .35
+        },
+        minVerticalSpeedToBounce: 2,
+        verticalImpactCameraShake: {
+          minSpeed: 4,
+          intensityPerSpeed: .03,
+          maxIntensity: .5,
+          durationMs: 300
+        }
+      }
+    };
+
+    function Gb(bb) {
+      return {
+        model: "cameraDirection",
+        maxSpeed: bb,
+        minSpeed: .5,
+        pitchAcceleration: .0125,
+        friction: 0,
+        impulseDecayTicks: 100,
+        biasMagnitude: 1.5,
+        excessVelocityBleedPerTick: .5
+      }
+    }
+    const Tb = {
+        gravityMultiplier: 0,
+        width: .5,
+        height: 1.4,
+        canRun: !0,
+        canAutoStep: !0,
+        pose: "gliding",
+        effect: {
+          name: "Gliding",
+          icon: "Gliding"
+        },
+        airborneMode: {
+          activeMovementType: Yb.l.GLIDING,
+          durationMs: null,
+          exitsVehicleOnEnd: !1
+        },
+        airborneMovement: Gb(13)
+      },
+      kb = {
+        [Yb.h.WOOD]: {},
+        [Yb.h.IRON]: {
+          airborneMovement: Gb(17)
+        },
+        [Yb.h.GOLD]: {
+          airborneMovement: Gb(21)
+        },
+        [Yb.h.DIAMOND]: {
+          airborneMovement: Gb(25)
+        }
+      },
+      ib = {
+        gravityMultiplier: 0,
+        upwardImpulseOnUse: 20,
+        ...lb("Red"),
+        airborneMode: {
+          activeMovementType: Yb.l.FLOATING,
+          durationMs: 16e3,
+          exitsVehicleOnEnd: !0
+        },
+        airborneMovement: {
+          model: "heading"
+        },
+        airborneFallSpeedLimit: {
+          maxFallSpeed: 3,
+          slowDownSeconds: .15,
+          compensateGravity: !0
+        }
+      },
+      ab = {
+        [Yb.d.YELLOW]: lb("Yellow"),
+        [Yb.d.WHITE]: lb("White"),
+        [Yb.d.RED]: lb("Red"),
+        [Yb.d.PURPLE]: lb("Purple"),
+        [Yb.d.PINK]: lb("Pink"),
+        [Yb.d.ORANGE]: lb("Orange"),
+        [Yb.d.MAGENTA]: lb("Magenta"),
+        [Yb.d.LIME]: lb("Lime"),
+        [Yb.d.LIGHT_GRAY]: lb("Light Gray"),
+        [Yb.d.LIGHT_BLUE]: lb("Light Blue"),
+        [Yb.d.GREEN]: lb("Green"),
+        [Yb.d.GRAY]: lb("Gray"),
+        [Yb.d.CYAN]: lb("Cyan"),
+        [Yb.d.BROWN]: lb("Brown"),
+        [Yb.d.BLUE]: lb("Blue"),
+        [Yb.d.BLACK]: lb("Black")
+      };
+
+    function lb(bb) {
+      return {
+        effect: {
+          name: "Floating",
+          icon: `${bb} Balloon`,
+          duration: 16e3
+        }
+      }
+    }
+    const Nb = {
+      [Yb.r.ROTATION_1]: {
+        fixedHeading: 0
+      },
+      [Yb.r.ROTATION_2]: {
+        fixedHeading: Math.PI / 2
+      },
+      [Yb.r.ROTATION_3]: {
+        fixedHeading: Math.PI
+      },
+      [Yb.r.ROTATION_4]: {
+        fixedHeading: -Math.PI / 2
+      }
+    };
+    var sb = Qb(11506),
+      xb = function(bb) {
+        return bb[bb.Unset = 0] = "Unset", bb[bb.Off = 1] = "Off", bb[bb.On = 2] = "On", bb
+      }(xb || {});
+    class zb {
+      constructor(bb, Lb) {
+        this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
+          ...Vb.c,
+          ...bb
+        };
+        const Qb = {};
+        for (const Vb in Lb) {
+          const bb = Number(Vb);
+          Qb[bb] = {
+            ...this.baseSettings,
+            ...Lb[bb]
+          }
+        }
+        this.tierSettings = {
+          ...Qb
+        };
+        const Yb = {},
+          Hb = {};
+        for (const Vb in this.baseSettings) {
+          const bb = this.baseSettings[Vb];
+          if ("number" !== typeof bb) continue;
+          let Lb = bb,
+            Qb = bb;
+          for (const Yb in this.tierSettings) {
+            const bb = this.tierSettings[Yb][Vb];
+            "number" === typeof bb && (bb > Qb && (Qb = bb), bb < Lb && (Lb = bb))
+          }
+          Yb[Vb] = Lb, Hb[Vb] = Qb
+        }
+        this.minSettings = {
+          ...Yb
+        }, this.maxSettings = {
+          ...Hb
+        };
+        const Sb = this.buildTierLookups((bb => bb.speedMultiplierByBlock), Pb),
+          rb = this.buildTierLookups((bb => bb.canAutoStepByBlock), gb);
+        this.baseBlockLookups = {
+          speedMultiplier: Sb.base,
+          canAutoStep: rb.base
+        };
+        const fb = {};
+        for (const Vb in this.tierSettings) {
+          const bb = Number(Vb);
+          fb[bb] = {
+            speedMultiplier: Sb.tiers[bb],
+            canAutoStep: rb.tiers[bb]
+          }
+        }
+        this.tierBlockLookups = fb
+      }
+      getAllSettingsForTier(bb) {
+        return null === bb ? this.baseSettings : this.tierSettings[bb]
+      }
+      getBlockLookupsForTier(bb) {
+        return null === bb ? this.baseBlockLookups : this.tierBlockLookups[bb]
+      }
+      getMinSetting(bb) {
+        return this.minSettings[bb]
+      }
+      getMaxSetting(bb) {
+        return this.maxSettings[bb]
+      }
+      buildTierLookups(bb, Lb) {
+        const Qb = bb(this.baseSettings),
+          Yb = Lb(Qb),
+          Vb = {};
+        for (const Hb in this.tierSettings) {
+          const Sb = Number(Hb),
+            rb = bb(this.tierSettings[Sb]);
+          Vb[Sb] = rb === Qb ? Yb : Lb(rb)
+        }
+        return {
+          base: Yb,
+          tiers: Vb
+        }
+      }
+    }
+
+    function Pb(bb) {
+      return (0, Hb.Fc)(bb) ? null : (0, Hb.db)(sb.l, (Lb => {
+        var Qb;
+        return null !== (Qb = bb[(0, sb.c)(Lb)]) && void 0 !== Qb ? Qb : 1
+      }), Float64Array)
+    }
+
+    function gb(bb) {
+      return (0, Hb.Fc)(bb) ? null : (0, Hb.db)(sb.l, (Lb => {
+        const Qb = bb[(0, sb.c)(Lb)];
+        return void 0 === Qb ? xb.Unset : Qb ? xb.On : xb.Off
+      }), Uint8Array)
+    }
+
+    function Jb(bb, Lb, Qb) {
+      if (bb) {
+        let Qb = !1;
+        for (let Yb = 0; Yb < Lb.length; Yb++) {
+          const Vb = bb[Lb[Yb]];
+          if (Vb === xb.On) return !0;
+          Vb === xb.Off && (Qb = !0)
+        }
+        if (Qb) return !1
+      }
+      return Qb
+    }
+    const eb = {
+      [Yb.p.DEFAULT]: new zb(Vb.c, {}),
+      [Yb.p.BOAT]: new zb(Sb, rb),
+      [Yb.p.GLIDER]: new zb(Tb, kb),
+      [Yb.p.BALLOON]: new zb(ib, ab),
+      [Yb.p.SLEEPING]: new zb({
+        canRun: !1,
+        jumpMultiplier: 0,
+        speedMultiplier: 0,
+        pose: "sleeping",
+        effect: {
+          name: "Sleeping",
+          icon: "Red Bed"
+        },
+        movementForceMultiplier: 0,
+        disableBaseMovement: !0
+      }, Nb),
+      [Yb.p.RIDING_MOB]: new zb({
+        MS: 1,
+        fluidDrag: 4,
+        gravityMultiplier: 6,
+        canRun: !0,
+        jumpMultiplier: 1,
+        canAutoStep: !0,
+        height: 1.5,
+        pose: "riding",
+        effect: {
+          name: "Riding",
+          icon: "Riding"
+        },
+        speedMultiplier: 2.25,
+        movementForceMultiplier: .9
+      }, {}),
+      [Yb.p.CAR]: new zb(mb, Xb),
+      [Yb.p.HOVERCRAFT]: new zb({
+        MS: .5,
+        fluidDrag: 2,
+        fluidDragHorizontal: 0,
+        fluidDragVertical: 2,
+        gravityMultiplier: 3,
+        width: .5,
+        height: 1.2,
+        canRun: !1,
+        jumpMultiplier: .7,
+        canAutoStep: !0,
+        riderOffset: [0, .25, -.25],
+        pose: "driving",
+        effect: {
+          name: "Hovering",
+          icon: "Hovercraft"
+        },
+        speedMultiplier: 9,
+        movementForceMultiplier: .11,
+        maxPushDistance: 6,
+        standingFriction: .4,
+        disableFootstepSounds: !0
+      }, {})
+    };
+
+    function Kb(bb) {
+      return eb[bb]
+    }
+
+    function pb(bb, Lb) {
+      return eb[bb].getAllSettingsForTier(Lb)
+    }
+
+    function* Mb() {
+      for (const bb in eb) {
+        const Lb = Number(bb);
+        yield Lb
+      }
+    }
+
+    function ob(bb, Lb, Qb) {
+      const Yb = Lb ? bb.fluidSpeedMultiplier : Qb ? bb.landSpeedMultiplier : bb.airSpeedMultiplier;
+      return bb.speedMultiplier * Yb
+    }
+
+    function jb(bb, Lb, Qb) {
+      return null !== bb.fixedHeading ? bb.fixedHeading : bb.steering ? Lb : Qb
+    }
+  },
+  41240: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb
+    });
+    var Yb = Qb(453),
+      Vb = Qb.n(Yb),
+      Hb = Qb(2364);
+    let Sb;
+    var rb, fb, mb, Ab, Fb, wb, Xb, Gb, Tb;
+    const kb = [1, 237, 0, 185, "c", 9, "g", "e", "f", 4, 8, 255, "length", "d", 3, "undefined", void 0, 2, 63, 6, "fromCodePoint", 7, 12, "push", "a", 119, "b", 91, 115, 8191, 88, 13, 14, 167, 146, 46, 79, 193, 127, 128, 126, 137, 138, 139, null, 143, 144, 145, 133, 134, 135, 136, 155, 156, 112, 212, 5, "RT", 183, "h", 248, "i", 105, 34, 168, 228, 67, 186, 10, 244, "on"];
+
+    function ib(...bb) {
+      return bb[kb[12]] = kb[0], typeof rb[bb[kb[2]]] === kb[15] ? rb[bb[kb[2]]] = function(...bb) {
+        for (Kb(bb[kb[12]] = kb[0], bb[kb[0]] = 'u1,valDcP+)$O;|y%KA/7.#WbJ*H{<2E3r6_R=Tsg5!0`&jS>n[Ndt}F"]q^9IG@Bx8:CwkYLMVQ~p4mzZeX?if(hUo', bb[-kb[1]] = "" + (bb[kb[2]] || ""), bb[kb[4]] = bb[-kb[1]].length, bb[kb[9]] = [], bb[kb[7]] = kb[2], bb[kb[8]] = kb[2], bb[kb[6]] = -kb[0]), bb[kb[3]] = kb[2]; bb[kb[3]] < bb[kb[4]]; bb[kb[3]]++)
+          if (bb[kb[5]] = bb[kb[0]].indexOf(bb[-kb[1]][bb[kb[3]]]), bb[kb[5]] !== -kb[0])
+            if (bb[kb[6]] < kb[2]) bb[kb[6]] = bb[kb[5]];
+            else {
+              Kb(bb[kb[6]] += bb[kb[5]] * kb[27], bb[kb[7]] |= bb[kb[6]] << bb[kb[8]], bb[kb[8]] += (bb[kb[6]] & kb[29]) > kb[30] ? kb[31] : kb[32]);
+              do {
+                Kb(bb[kb[9]].push(bb[kb[7]] & kb[11]), bb[kb[7]] >>= kb[10], bb[kb[8]] -= kb[10])
+              } while (bb[kb[8]] > kb[21]);
+              bb[kb[6]] = -kb[0]
+            } return bb[kb[6]] > -kb[0] && bb[kb[9]].push((bb[kb[7]] | bb[kb[6]] << bb[kb[8]]) & kb[11]), ab(bb[kb[9]])
+      }(fb[bb[kb[2]]]) : rb[bb[kb[2]]]
+    }
+
+    function ab(...bb) {
+      return bb[kb[12]] = kb[0], typeof Ab !== kb[15] && Ab ? (new Ab).decode(new Fb(bb[kb[2]])) : typeof wb !== kb[15] && wb ? wb.from(bb[kb[2]]).toString("utf-8") : Tb(bb[kb[2]])
+    }
+
+    function lb() {}
+    Kb(rb = {}, fb = ["y+HLDGkq/+h]BX^!WYZN0}Q1", "bCi~uLlJA@Nw>vRE}>MNV>S]Ox%x?^pH;gY~gn$;n+Ga:|$7vWv", "57a[jIgOvBCy~^u0D}t~5_c/VGB{}J)", "c_r21>ZcNBLj7^yH46a)*Mvtn+", '(&63B>gdV$#D=>"{9|x}.[|,&AN', "+@~pkZ5c%AmP;R0/57V3G9U1a+Z$[;CJtvv32i!BJxx$izz*EC,", "&Y:txm,23AxMP??6B{C*QGFc!^$H^|h#", "[O9)2g}qa+M1hS@<i|T{g@tW_+T", "13fE}=m<wqhRIbo_7<WdhraA;.v}F|mso{<EvZS;_9Ga$[6=1.kcBs7Rl", "l],p2SDdc", "UxSdyF,2;8bF$T@<3}>nCm~D>9G|Zb^WA+$<GskAl/q", '_=({MmI5o|F8#l{WM^>HEMcZj">dendHQD+Q8Zv59tg^_,', "9^4nX[I;X/e1;>zs_<u+", 'QCG+)GE@./[._qkA19t~?Y"z+x6w2nGR!<Yd99M1+qp@BXe6|AJD>?{,', "ZkTM%R1_u.yF`Y#5)jnP[jx<:}>$xb%gWVTd6dy5H74VTnaT}C2M/YfOP)", "PA+41>8A&t#7/TV*<7C)+R5cr]:3xLdg+j:)&N_S}/lCHTc=jGaFz[(5[y3~1", 'N=u}z~1;OKY{"Xl0+n<V*Xkq~"5ds,uKHj4{0@Aju]n^t>Q/e6O)', "j=!HRIWwX]c}zy}5m=TdfwgO6O+26II_8DG{ewE<a]+vTJYTEg+}wL/<F;Fd1", 'IE+HW]KcBA(/q=._?xx3gzM;%yEw<=3!U$3nIqgj"K&dm,}Hzv12L6u', '(^*QU49b9Ki]veuWL&`)bdgj`Pk3n>PTw+K4)T|P^"Dq1', '.xCcsngbcB@jjJvR/DW{q?N_!K{q.RI_n}7)qL?j@"t_=%NgMGaV!n}ArOj{1', 'QG8<?[5Zr+v,"H[{7<w[PV4b#/o*NeS*3v?*YZUKa;xzA*PE.VX<j"F<9^R', 'jEf{CRx]p^SFt%:bZ"2EatNQ<.bF;9v=?{>}g}_c/]>a|ZRbx+c+&_S]8@.;1', '_C<F`"3B/]D6p9F<,ye3|~q,1};KewgA;gIF4wN;}B/;"HvK>+l[/GYcl)VVu', "LWv<p>X5S9Z3eJ2bDCp~8ZBqi}*", "@D+4E^_]rA}8p9O", "P*CpTn!bSyxku%C=g>j{yXCOh;7mPLB!i>EaH_T,A@Zl`SGKG+tFE4{Pv", "$goPr^6O=}*", "b}#+hT2bB+)HqnY=!WbM!M3fx]KK;%M*kM4EDw@@P)lqz_d{)OzD*]5/l", "X7R)zGv5S.?A4J,Ai>VpgM51", "I+l)=ic5tBOxZ9)", "zMfETn51!K.m1", "0NFD[nu", "Jgsn,fN;/]4JtawTgYT~hYGzSt[_q=b{p&~E{_ubZO?kQXf#Xu", ".YidEMu", "BCPH3gG,7//D%^s/H}NV[=u", "qKWaTMVDC;", 'L}>n"j#P/++xRS%s5C$)/w#Ry9kp#=t_r]~<xRncd]De+9iHpu', "{=3}TSi_K9JF*lsTcn%Q}6BAB9*q4ZDJ1gbr_SX;IA8M.=@K", '[N4Y["DR19(#.9O7ZEGaa6)dpGh<yTD=r0v', "e{4Y8L46q$%vsqo5#jaFRQ=w`P=m5J)/Y!1Q#T01", "T+Hpb4.;19Y$F|{5WY1", 'U>@}@q*RR}RLN|>6[]wVW]BD,+CJMb62+A5H"s51', "PO5DP[bz[}xMkk0JZ^Wr!IU1", '&NAQZ&xws;q"JaS*=>.cNQ~f6OW6BX6=t7}a', "_>(+1><S>9CMbSfgR=i[96I5=}2ms|#_NN(+", "MNvVzXLbKy$Q~>z*Uxo<JYZ1", 'ikS+1R"qa};6%X3R&]|c4[=/I$SnFe32]WW~bYQ5=qHqy|?gbxzD<ii1', "1AIc{X__v", "&ELMV]scjtj|I>(#8E$34T#fq7@.4w~s8{/3JMgb=qD;j;vEP1", "&DX3QFI@CBfVbRQTikw~RgGz?}xMmXcAL}}n*", "8}]}e]ObA}Uk!eu!<Of~zY!O=}PLU9:E39n}X]/1lq$WF|REt}_V3_t;j$", "<9D~P>/tz]Yk6kDT_+>nGqHcK+", "YCQt+fhC0$ALcy&*0CH3!zl11AuQn>v0=DRV`N3R=B,e1", '$3eNi[R2p"two*YA]|KD2ifga+!wnLv2)]dc', "@6UN}k@<)^;K#Z~/[xHL,69,LK4A1", '#9<Fk9t_Vx@kVT0/o"g2uV1tx@8zsY;/t&`E[""V!Gol2lE<', '{xgN*g7bk;{Lk|yHCMWn!k<5DqZ"Osd{u0T~snFS4@6m1', "G|%ryFaq&$9nFTH!3NC)", "/A1}eXWcB94#pL]W[Ysd4w(mJxqc@|Z*wWtV<", ";g;F$G(1", '`E~Vh432]Gk{eJ<Rr<Q<=iWSU7M"KLf{v@3N*^Oq@@.;+Lz6nvwVW^#,', ">NNVVwAbl;xnLvh_g0Y+6Ix1", ":K=VmG#f7}7bLX2R+*:lse.tx9VjxL,K=}Tamw6bk/#>eJ>*_0yrxju", "T}nHmwWZbqSM]a|", "4GnNAR827+itAZJ5(s+Qa>Jc*GN{7H$/4NdVATu", "&7C<%Z&c8/TM/v@=7YG+b]`2V|UkU9aA", "_N[NzV*Bgq1+[IlbZMzDuR+/oxaLsTmH{0Ta8jM;&8j^xbE2MN[<0=W1", ">}vl]m+tC+5FY|ERLGrLkwZ]~P!)iRuR3vd)KR3V./@d1", ":KJ4Ym5QPq3m^^9W(kPre4$;QPPQiz`s(s5Q&ei]r@V3C^h%{1", "_>W{|~BD1O;QJ%,08K+}aVW<l", "6NsD<SRqR/2HgYT=kC*HLGM<[/:3CX~siskE1Zu", "FYb2@V)k:]@_PHF{,VEdmZVbqGxMu", "4K2F4Z`OC;.EOyL=@gma", "NNS+vGm<C/ipl?f{", '#Cw)}pm1L;OmuY>sqY[3^p>do|,;t>7g">`Vt=7Vq7', "9ED~lZU5l", "A*gMBLD2>y]", 'Z";E~[(_Jx9zILaEuA/37XaPo7}{,ZKs(N|+Ne8j0$', "(^(~RCKJWBr~aRKHk!m{4>qAG$S{fZ@<1ALnZX22C/~j4J#6.xhnBFqq/O", "LK>}SqIW}qMj%XD=}Cb+DZdAz9p@Ma$7w!6QuRX;p$]a1", "@GTEU]1(z9?9xbj*;ar}+9R,", "QCS{<X7P~$tzu", "g*8N|]Ec:}$m8kKsanTaedK<!^ZAp>_AR>!p;", 'pJ"D>N|PN/;2?ysJz=jEeXAq";', "cnp[4>32O.GA/|vK8{W+", "L=#drnX_h7hkQY@=2Wk{od$1H7", "Pn.~0}&cfB`Ena)", "7YRVqLLd>yKQvTo#IG5}dq)f(;Z:Se*ROjQP0}hg+)[K8wI_", "NOb}h4U_`$okn%u=@D2a*d{,&GYn>y[g]&9F<z@S6yHw3Y$Ts+Dd^t3RPK*F1", '}goNw>9jm9u%q;<2!x2d$V7j>]7;NqQJ,}CE/w`g"KBA,l]W73,H.]I1c', "#}IE>k>dy9Vzl>iHg]Gn7", "{*AH1jhjGy{Fy,", ".9ePyY*,", ";]bHtp`d2AlCG;o5i>z}<M;15|}", 'U{k{:V516+N"1', 'J0b2"q}2SAK=1', 'tgZDG9m;&A<d3HlJm7#FlZ)jIPHD#ZJ5U"uHoM[qMxmA>S5E', "j0l)Z]<@t;jG?vGKnxi~6Mich7.>sq._>+bMdQi_^|*Hmk1KRW,", 'Zx1}["U_<8}Ej=U52ymdorTRr}sMye1WwDJ4Dmdd8O<F0*b{[>acH', "%jTag}t;&G#xE|I_%}B}UM+t+xoBVJ)*lVm{L9g2wB[_zyF_DCv", "os{)[C@;R}xp}JpT}*@dY[=wUK", "ZM}ErCX;Q7OCk|e{3gV399x_JGcC@y)", ")YiENeTd0PN~u", "%}CFvGUiv]Yz{>aT0G[H&_@<(7K>H,jHm&REY[(mDB#e)I]WOav", "mMsd7X_@,9V:.L)", 'QN13RSuzK]U1{S&HjY`VR_Ab;.b77y"{ay[H*', "z^E}8L2d[O=duyl0_y>}(~nSG^(V7vYbPnbQb~i5o^$xaH2R,8=)", 'g=#aWiVd%y5^1>A6B{}d&"&cE9O6OXEK|1', "r}I)nsLdJqOx=aD", "u@S+B?*R0Ps)T=ps}>WrSpu", "+YZ3O[tcy8m$19Gb]^wF,jt<$^WxOYfgRWpEFt^;s70", "L7iVid1t9Kj~pJU6z^,<BjBA#qnEpa", "v9^)%Z{2Gt)L{v", "`Y2c5Q4jB]4A*l9!PY$pU~Z]v}6)Pv", '8!;EWY2AcB)6?ypsxE=Ft"ySv}vqCH;7jEcr&C?qI$OCnnRbP]0VLF!OD', "M^E+ewh6_/3mo*zHGG4n{gNcSP", '.O|c&"|RUqAL$yU6_<,', "T*1Hf[*b*^4$(*[{?7H3YR$;7}!_hXvK}NLDZY~gzA:|,I%H", "8NTEpZ7,", "MVZ<<:#u", "=Z`r(!cu", "[{*@", ",~`@81A", "[ZD<", "9(O9K@?,", "|yRk[KA", "%*CT~|!,", "]*9HlQ!,", "**vT", "%*)x&8EP9", "c!Wv3f{n9", "44mk*fPO9", "%*)x!|6,", "GeCT]nb,", "FisudQ%,", "nGsddhF,", "KZEdUx%,", "_ZQ|xO6,", "Hexf?)y,", "%*)x!|e^_P", "i.pdHKBPgb", 'c!}9OO"V_P', "oi9Hcn6,", "dIQ|[xa/", "`77dY", "^*CT", "v*)fP", "i4od^", "HJ{ZCp.,", 'E["kY', "%*)x&8F,", "0*z|!|6,", "Ge)x}hp,", "d4bx6", "oiZd15~,", "dkZu^QA", "oiZdYhw^_P", "d[!xrhEP|B", "3jZu*fPO9", "oiZdYh],", "Gesd}|4/", "Heqd+nJ,", "^IQ|[xA", "S[oh", "i<vH", "?%jl", "QsvH", "cA*Sj_6u", ":UpH#N[9", "8{d_loZZ", "#DNhi", "eu2l", "Tw5h", "z[qu", "l*bxhOi,", "/(@T.`w,", "]!K|OO!,", "qkSu", 'ti"k', "_4Zdt)y,", "EfSu", "]4Sd8|b,", '4I"14n~,', "U_6TnO6,", "{yKz+nA", "]4Sd.=e,", "jkSu", "zA|2hf./", ",D52K;E/", "0pHV^!j", "c*^z1aJ;", "[~e=2Bt;", "T.0Hm]j", '_v".no}+', "a0w:|", "5ZQ|xO6,", "]4SdqxD,"]), Kb(mb = function(...bb) {
+      Kb(bb[kb[12]] = kb[2], bb[kb[4]] = [function() {
+        return globalThis
+      }, function() {
+        return global
+      }, function() {
+        return window
+      }, function() {
+        return new Function("return this")()
+      }], bb[kb[13]] = kb[16], bb[kb[7]] = []);
+      try {
+        Kb(bb[kb[13]] = Object, bb[kb[7]][kb[23]]("".__proto__.constructor.name))
+      } catch (fb) {}
+      bb: for (bb[kb[14]] = kb[2]; bb[kb[14]] < bb[kb[4]][kb[12]]; bb[kb[14]]++) try {
+        for (bb[kb[13]] = bb[kb[4]][bb[kb[14]]](), bb[kb[9]] = kb[2]; bb[kb[9]] < bb[kb[7]][kb[12]]; bb[kb[9]]++)
+          if (typeof bb[kb[13]][bb[kb[7]][bb[kb[9]]]] === kb[15]) continue bb;
+        return bb[kb[13]]
+      } catch (fb) {}
+      return bb[kb[13]] || this
+    }() || {}, Ab = mb.TextDecoder, Fb = mb.Uint8Array, wb = mb.VF, Xb = mb.String || String, Gb = mb.Array || Array, Tb = function(...bb) {
+      return Kb(bb[kb[12]] = kb[2], bb[kb[24]] = new Gb(kb[39]), bb[kb[0]] = Xb[kb[20]] || Xb.fromCharCode, bb[kb[17]] = []),
+        function(...Lb) {
+          for (Kb(Lb[kb[12]] = kb[0], Lb[kb[0]] = kb[16], Lb[kb[17]] = kb[16], Lb[kb[4]] = Lb[kb[2]][kb[12]], bb[kb[17]][kb[12]] = kb[2]), Lb[kb[13]] = kb[2]; Lb[kb[13]] < Lb[kb[4]];) Kb(Lb[kb[17]] = Lb[kb[2]][Lb[kb[13]]++], Lb[kb[17]] <= kb[38] ? Lb[kb[0]] = Lb[kb[17]] : Lb[kb[17]] <= 223 ? Lb[kb[0]] = (31 & Lb[kb[17]]) << kb[19] | Lb[kb[2]][Lb[kb[13]]++] & kb[18] : Lb[kb[17]] <= 239 ? Lb[kb[0]] = (15 & Lb[kb[17]]) << kb[22] | (Lb[kb[2]][Lb[kb[13]]++] & kb[18]) << kb[19] | Lb[kb[2]][Lb[kb[13]]++] & kb[18] : Xb[kb[20]] ? Lb[kb[0]] = (Lb[kb[17]] & kb[21]) << 18 | (Lb[kb[2]][Lb[kb[13]]++] & kb[18]) << kb[22] | (Lb[kb[2]][Lb[kb[13]]++] & kb[18]) << kb[19] | Lb[kb[2]][Lb[kb[13]]++] & kb[18] : (Lb[kb[0]] = kb[18], Lb[kb[13]] += kb[14]), bb[kb[17]][kb[23]](bb[kb[24]][Lb[kb[0]]] || (bb[kb[24]][Lb[kb[0]]] = bb[kb[0]](Lb[kb[0]]))));
+          return bb[kb[17]].join("")
+        }
+    }());
+    const Nb = Vb()[ib(kb[25])](),
+      sb = Vb()[ib(kb[25])](),
+      xb = Vb()[ib(kb[25])](),
+      zb = Vb()[ib(kb[25])](),
+      Pb = Vb()[ib(kb[25])](),
+      gb = Vb()[ib(kb[25])](),
+      Jb = Vb()[ib(kb[25])](),
+      eb = (...bb) => {
+        function Lb(...bb) {
+          return bb[kb[12]] = kb[0], typeof rb[bb[kb[2]]] === kb[15] ? rb[bb[kb[2]]] = function(...bb) {
+            for (Kb(bb[kb[12]] = kb[0], bb[kb[0]] = 'A.uBq+;?@~<Q"ChvMSUwfDxgOEN[0s8Wr5cte=dojn$Zi)p(Yb]`#m4>I}&F^2|V,7Jk!y%16R{/lTX39:L*PHz_aKG', bb[kb[26]] = "" + (bb[kb[2]] || ""), bb[kb[14]] = bb[kb[26]].length, bb[kb[13]] = [], bb[kb[7]] = kb[2], bb[-kb[28]] = kb[2], bb[kb[21]] = -kb[0]), bb[kb[10]] = kb[2]; bb[kb[10]] < bb[kb[14]]; bb[kb[10]]++)
+              if (bb[kb[5]] = bb[kb[0]].indexOf(bb[kb[26]][bb[kb[10]]]), bb[kb[5]] !== -kb[0])
+                if (bb[kb[21]] < kb[2]) bb[kb[21]] = bb[kb[5]];
+                else {
+                  Kb(bb[kb[21]] += bb[kb[5]] * kb[27], bb[kb[7]] |= bb[kb[21]] << bb[-kb[28]], bb[-kb[28]] += (bb[kb[21]] & kb[29]) > kb[30] ? kb[31] : kb[32]);
+                  do {
+                    Kb(bb[kb[13]].push(bb[kb[7]] & kb[11]), bb[kb[7]] >>= kb[10], bb[-kb[28]] -= kb[10])
+                  } while (bb[-kb[28]] > kb[21]);
+                  bb[kb[21]] = -kb[0]
+                } return bb[kb[21]] > -kb[0] && bb[kb[13]].push((bb[kb[7]] | bb[kb[21]] << bb[-kb[28]]) & kb[11]), ab(bb[kb[13]])
+          }(fb[bb[kb[2]]]) : rb[bb[kb[2]]]
+        }
+        bb[kb[12]] = kb[14], Lb(120) + "S" in lb && function(...bb) {
+          bb[kb[12]] = kb[2]
+        }();
+        const Qb = gb;
+        return Vb()[Lb(121) + Lb(122)](Qb, bb[kb[17]]), Vb()[Lb(123)](bb[kb[2]], Qb, Vb()[Lb(124)](Qb, bb[kb[0]]))
+      };
+
+    function Kb() {
+      Kb = function() {}
+    }
+    Sb = (...bb) => {
+      function Lb(...bb) {
+        return bb[kb[12]] = kb[0], typeof rb[bb[kb[2]]] === kb[15] ? rb[bb[kb[2]]] = function(...bb) {
+          for (Kb(bb[kb[12]] = kb[0], bb[-kb[35]] = 'A/,7(v9#ukT:!30*~B%PbCrlDYiE6&^zdcyo]_FXe+g4?G.tw=pZ$@JH2I<q[>Uj"NLs)5KQR1fa|xhmnO`SW8VM;}{', bb[kb[33]] = "" + (bb[kb[2]] || ""), bb[kb[14]] = bb[kb[33]].length, bb[kb[13]] = [], bb[kb[7]] = kb[2], bb[kb[8]] = kb[2], bb[kb[6]] = -kb[0]), bb[-kb[34]] = kb[2]; bb[-kb[34]] < bb[kb[14]]; bb[-kb[34]]++)
+            if (bb[kb[36]] = bb[-kb[35]].indexOf(bb[kb[33]][bb[-kb[34]]]), bb[kb[36]] !== -kb[0])
+              if (bb[kb[6]] < kb[2]) bb[kb[6]] = bb[kb[36]];
+              else {
+                Kb(bb[kb[6]] += bb[kb[36]] * kb[27], bb[kb[7]] |= bb[kb[6]] << bb[kb[8]], bb[kb[8]] += (bb[kb[6]] & kb[29]) > kb[30] ? kb[31] : kb[32]);
+                do {
+                  Kb(bb[kb[13]].push(bb[kb[7]] & kb[11]), bb[kb[7]] >>= kb[10], bb[kb[8]] -= kb[10])
+                } while (bb[kb[8]] > kb[21]);
+                bb[kb[6]] = -kb[0]
+              } return bb[kb[6]] > -kb[0] && bb[kb[13]].push((bb[kb[7]] | bb[kb[6]] << bb[kb[8]]) & kb[11]), ab(bb[kb[13]])
+        }(fb[bb[kb[2]]]) : rb[bb[kb[2]]]
+      }
+      bb[kb[12]] = kb[10], Lb(125) in lb && function(...bb) {
+        bb[kb[12]] = kb[2]
+      }();
+      const Qb = bb[kb[2]][Lb(kb[40])][Lb(kb[38]) + Lb(kb[39]) + Lb(129)](bb[kb[0]]);
+      bb[kb[24]] = bb[kb[2]][Lb(kb[40])][Lb(130) + Lb(131) + Lb(132) + "s"](Qb);
+      const Yb = bb[kb[24]] === kb[44] ? bb[kb[2]][Lb(kb[40])][Lb(kb[48]) + Lb(kb[49]) + Lb(kb[50]) + Lb(kb[51])](bb[kb[0]], Lb(kb[41]) + Lb(kb[42]) + Lb(kb[43]) + kb[7]) : bb[kb[24]][Lb(kb[41]) + Lb(kb[42]) + Lb(kb[43]) + kb[7]],
+        Sb = bb[kb[24]] === kb[44] ? bb[kb[2]][Lb(kb[40])][Lb(140) + Lb(141) + Lb(142)](bb[kb[0]], Lb(kb[45]) + Lb(kb[46]) + Lb(kb[47])) : bb[kb[24]][Lb(kb[45]) + Lb(kb[46]) + Lb(kb[47])];
+      Kb(Vb()[Lb(kb[34])](Nb, kb[2], kb[2], bb[kb[56]]), Vb().Lk(Nb, Nb, Vb()[Lb(147)], bb[kb[14]].heading), Vb()[Lb(148)](Jb, bb[kb[9]].Xk), Jb[kb[0]] = kb[2]);
+      const mb = bb[kb[17]][Lb(149) + Lb(150)]();
+      if (Kb(bb[kb[24]] = bb[kb[2]][Lb(kb[40])][Lb(151) + Lb(152) + Lb(153) + Lb(154)](Qb), bb[kb[5]] = bb[kb[24]] === kb[44] ? bb[kb[2]][Lb(kb[40])][Lb(kb[48]) + Lb(kb[49]) + Lb(kb[50]) + Lb(kb[51])](bb[kb[0]], Lb(kb[52]) + Lb(kb[53])) : bb[kb[24]][Lb(kb[52]) + Lb(kb[53])]), !mb && Vb()[kb[57]](Jb) && (bb[kb[24]] === kb[44] ? bb[kb[2]][Lb(kb[40])][Lb(kb[48]) + Lb(kb[49]) + Lb(kb[50]) + Lb(kb[51])](bb[kb[0]], Lb(157) + Lb(158) + Lb(159)) : bb[kb[24]][Lb(160) + Lb(161) + Lb(162) + Lb(163)])) {
+        function Gb(...bb) {
+          for (Kb(bb[kb[12]] = kb[0], bb[kb[54]] = 'ne9xuCzphHl]wfq<GK1V+j:iLPs?/TdS{@7#mWJIR,Z%yFBQ;UY.k2"gr~co[aXEvO0_t6N$D8M5=!A|43()>`}&*b^', bb[kb[26]] = "" + (bb[kb[2]] || ""), bb[kb[4]] = bb[kb[26]].length, bb[kb[9]] = [], bb[kb[7]] = kb[2], bb[kb[8]] = kb[2], bb[kb[55]] = -kb[0]), bb[kb[10]] = kb[2]; bb[kb[10]] < bb[kb[4]]; bb[kb[10]]++)
+            if (bb[-kb[5]] = bb[kb[54]].indexOf(bb[kb[26]][bb[kb[10]]]), bb[-kb[5]] !== -kb[0])
+              if (bb[kb[55]] < kb[2]) bb[kb[55]] = bb[-kb[5]];
+              else {
+                Kb(bb[kb[55]] += bb[-kb[5]] * kb[27], bb[kb[7]] |= bb[kb[55]] << bb[kb[8]], bb[kb[8]] += (bb[kb[55]] & kb[29]) > kb[30] ? kb[31] : kb[32]);
+                do {
+                  Kb(bb[kb[9]].push(bb[kb[7]] & kb[11]), bb[kb[7]] >>= kb[10], bb[kb[8]] -= kb[10])
+                } while (bb[kb[8]] > kb[21]);
+                bb[kb[55]] = -kb[0]
+              } return bb[kb[55]] > -kb[0] && bb[kb[9]].push((bb[kb[7]] | bb[kb[55]] << bb[kb[8]]) & kb[11]), ab(bb[kb[9]])
+        }
+
+        function Tb(...bb) {
+          return bb[kb[12]] = kb[0], typeof rb[bb[kb[2]]] === kb[15] ? rb[bb[kb[2]]] = Gb(fb[bb[kb[2]]]) : rb[bb[kb[2]]]
+        }
+        Kb(eb(sb, Nb, Jb), eb(xb, Jb, Nb), Vb()[Tb(164)](zb, Jb, xb));
+        const ib = Vb()[Tb(165)](Jb),
+          gb = Vb()[Tb(166)](Nb, Jb) / bb[kb[56]] / ib,
+          pb = Math[Tb(kb[33])](gb, kb[2]) + kb[0];
+        if (bb[kb[56]] * bb[kb[56]] < Vb()[kb[57]](xb)) {
+          function Mb(...bb) {
+            for (Kb(bb[kb[12]] = kb[0], bb[kb[24]] = 'pJuMUNARtzhP%gnD6*I/)L.#8,V4ib0l2:F_Od5Gvf|jB9Q]Z{3S}?YEa+HT@Xw`KCm(xq^[c7=er;W<&y>so1k!~$"', bb[-kb[58]] = "" + (bb[kb[2]] || ""), bb[kb[60]] = bb[-kb[58]].length, bb[kb[13]] = [], bb[kb[62]] = kb[2], bb[kb[19]] = kb[2], bb[kb[25]] = -kb[0]), bb[kb[59]] = kb[2]; bb[kb[59]] < bb[kb[60]]; bb[kb[59]]++)
+              if (bb[kb[61]] = bb[kb[24]].indexOf(bb[-kb[58]][bb[kb[59]]]), bb[kb[61]] !== -kb[0])
+                if (bb[kb[25]] < kb[2]) bb[kb[25]] = bb[kb[61]];
+                else {
+                  Kb(bb[kb[25]] += bb[kb[61]] * kb[27], bb[kb[62]] |= bb[kb[25]] << bb[kb[19]], bb[kb[19]] += (bb[kb[25]] & kb[29]) > kb[30] ? kb[31] : kb[32]);
+                  do {
+                    Kb(bb[kb[13]].push(bb[kb[62]] & kb[11]), bb[kb[62]] >>= kb[10], bb[kb[19]] -= kb[10])
+                  } while (bb[kb[19]] > kb[21]);
+                  bb[kb[25]] = -kb[0]
+                } return bb[kb[25]] > -kb[0] && bb[kb[13]].push((bb[kb[62]] | bb[kb[25]] << bb[kb[19]]) & kb[11]), ab(bb[kb[13]])
+          }
+
+          function ob(...bb) {
+            return bb[kb[12]] = kb[0], typeof rb[bb[kb[2]]] === kb[15] ? rb[bb[kb[2]]] = Mb(fb[bb[kb[2]]]) : rb[bb[kb[2]]]
+          }
+
+          function jb(...bb) {
+            function Lb(...bb) {
+              return bb[kb[12]] = kb[0], typeof rb[bb[kb[2]]] === kb[15] ? rb[bb[kb[2]]] = function(...bb) {
+                for (Kb(bb[kb[12]] = kb[0], bb[kb[24]] = 'GZ9gQK~An{2=TrpjSi[3vPI6mk1X,;O#_Rt?b7*U+.`}^>8]zH(0/@ylx4JqfB"%VaYd&$oNeM!FCuWL5:<DhEs)|wc', bb[kb[26]] = "" + (bb[kb[2]] || ""), bb[kb[4]] = bb[kb[26]].length, bb[kb[0]] = [], bb[kb[63]] = kb[2], bb[kb[19]] = kb[2], bb[kb[21]] = -kb[0]), bb[kb[10]] = kb[2]; bb[kb[10]] < bb[kb[4]]; bb[kb[10]]++)
+                  if (bb[kb[5]] = bb[kb[24]].indexOf(bb[kb[26]][bb[kb[10]]]), bb[kb[5]] !== -kb[0])
+                    if (bb[kb[21]] < kb[2]) bb[kb[21]] = bb[kb[5]];
+                    else {
+                      Kb(bb[kb[21]] += bb[kb[5]] * kb[27], bb[kb[63]] |= bb[kb[21]] << bb[kb[19]], bb[kb[19]] += (bb[kb[21]] & kb[29]) > kb[30] ? kb[31] : kb[32]);
+                      do {
+                        Kb(bb[kb[0]].push(bb[kb[63]] & kb[11]), bb[kb[63]] >>= kb[10], bb[kb[19]] -= kb[10])
+                      } while (bb[kb[19]] > kb[21]);
+                      bb[kb[21]] = -kb[0]
+                    } return bb[kb[21]] > -kb[0] && bb[kb[0]].push((bb[kb[63]] | bb[kb[21]] << bb[kb[19]]) & kb[11]), ab(bb[kb[0]])
+              }(fb[bb[kb[2]]]) : rb[bb[kb[2]]]
+            }
+            bb[kb[12]] = kb[2];
+            const Qb = require("path"),
+              {
+                version: Yb
+              } = require("../../package"),
+              {
+                version: Vb
+              } = require("@redacted/enterprise-plugin/package"),
+              {
+                version: Hb
+              } = require("@redacted/components/package"),
+              {
+                sdkVersion: Sb
+              } = require("@redacted/enterprise-plugin");
+            require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), Qb.resolve(__dirname, Lb(169) + Lb(170) + "js")
+          }
+          ob(kb[64]) + "4" in lb && jb(), Vb()[ob(171)](Nb, Nb, xb, pb)
+        }
+        Kb(bb[kb[5]] = (0, Hb.w)(bb[kb[5]], 1, Math[Tb(kb[33])](kb[0], Math[Tb(172)](kb[2], -gb, kb[0] - ib / bb[kb[56]]))), Vb()[Tb(173)](Nb, Nb, zb))
+      }
+      const Ab = Pb;
+      Kb(Vb()[Lb(174)](Ab, Nb, Jb), Ab[kb[0]] = kb[2], bb[kb[4]] = Vb()[Lb(175)](Ab)), mb || (bb[kb[4]] *= bb[kb[5]]);
+      const Fb = bb[kb[19]][Lb(176) + Lb(177) + Lb(178)],
+        wb = Fb ? Math[Lb(179)](Fb, bb[kb[4]]) : bb[kb[4]];
+      Vb()[Lb(180) + Lb(181)](Ab, Ab);
+      const Xb = bb[kb[21]] !== kb[44] && void 0 !== bb[kb[21]] ? bb[kb[21]] : bb[kb[19]][Lb(182) + Lb(kb[58]) + Lb(184) + Lb(kb[3])];
+      if (wb > kb[2]) {
+        function Ib(...bb) {
+          for (Kb(bb[kb[12]] = kb[0], bb[-kb[37]] = 'j+;Xl/G_H.zdR^#*F8xrtgwW`|~7Vcm:=q1?n$J>(L&kiOvEh}S0![Z9u%2)@s4<T{,DUCI]f3K65Bay"pYeNoPQbAM', bb[kb[64]] = "" + (bb[kb[2]] || ""), bb[kb[4]] = bb[kb[64]].length, bb[kb[9]] = [], bb[kb[7]] = kb[2], bb[kb[8]] = kb[2], bb[kb[65]] = -kb[0]), bb[kb[59]] = kb[2]; bb[kb[59]] < bb[kb[4]]; bb[kb[59]]++)
+            if (bb[kb[61]] = bb[-kb[37]].indexOf(bb[kb[64]][bb[kb[59]]]), bb[kb[61]] !== -kb[0])
+              if (bb[kb[65]] < kb[2]) bb[kb[65]] = bb[kb[61]];
+              else {
+                Kb(bb[kb[65]] += bb[kb[61]] * kb[27], bb[kb[7]] |= bb[kb[65]] << bb[kb[8]], bb[kb[8]] += (bb[kb[65]] & kb[29]) > kb[30] ? kb[31] : kb[32]);
+                do {
+                  Kb(bb[kb[9]].push(bb[kb[7]] & kb[11]), bb[kb[7]] >>= kb[10], bb[kb[8]] -= kb[10])
+                } while (bb[kb[8]] > kb[21]);
+                bb[kb[65]] = -kb[0]
+              } return bb[kb[65]] > -kb[0] && bb[kb[9]].push((bb[kb[7]] | bb[kb[65]] << bb[kb[8]]) & kb[11]), ab(bb[kb[9]])
+        }
+
+        function Eb(...bb) {
+          return bb[kb[12]] = kb[0], typeof rb[bb[kb[2]]] === kb[15] ? rb[bb[kb[2]]] = Ib(fb[bb[kb[2]]]) : rb[bb[kb[2]]]
+        }
+        let Ob = bb[kb[17]][Lb(kb[67]) + Lb(187)] * Xb;
+        if (!mb) {
+          function hb(...bb) {
+            for (Kb(bb[kb[12]] = kb[0], bb[kb[24]] = 'j4/)Icaxg=VOS1&Wo(?LAqP:%KDwH#$M2n8,epYkQm{~.Bs<RhU5zTE}@b[Cl]0ZN+v6fFJt`i3|"G;u^!_*X97dyr>', bb[kb[17]] = "" + (bb[kb[2]] || ""), bb[kb[14]] = bb[kb[17]].length, bb[kb[9]] = [], bb[-kb[36]] = kb[2], bb[-kb[66]] = kb[2], bb[kb[21]] = -kb[0]), bb[kb[59]] = kb[2]; bb[kb[59]] < bb[kb[14]]; bb[kb[59]]++)
+              if (bb[kb[5]] = bb[kb[24]].indexOf(bb[kb[17]][bb[kb[59]]]), bb[kb[5]] !== -kb[0])
+                if (bb[kb[21]] < kb[2]) bb[kb[21]] = bb[kb[5]];
+                else {
+                  Kb(bb[kb[21]] += bb[kb[5]] * kb[27], bb[-kb[36]] |= bb[kb[21]] << bb[-kb[66]], bb[-kb[66]] += (bb[kb[21]] & kb[29]) > kb[30] ? kb[31] : kb[32]);
+                  do {
+                    Kb(bb[kb[9]].push(bb[-kb[36]] & kb[11]), bb[-kb[36]] >>= kb[10], bb[-kb[66]] -= kb[10])
+                  } while (bb[-kb[66]] > kb[21]);
+                  bb[kb[21]] = -kb[0]
+                } return bb[kb[21]] > -kb[0] && bb[kb[9]].push((bb[-kb[36]] | bb[kb[21]] << bb[-kb[66]]) & kb[11]), ab(bb[kb[9]])
+          }
+
+          function tb(...bb) {
+            return bb[kb[12]] = kb[0], typeof rb[bb[kb[2]]] === kb[15] ? rb[bb[kb[2]]] = hb(fb[bb[kb[2]]]) : rb[bb[kb[2]]]
+          }
+
+          function Cb(...bb) {
+            function Lb() {}
+            bb[kb[12]] = kb[2], Kb(bb[kb[69]] = function(...bb) {
+              for (Kb(bb[kb[12]] = kb[17], bb[kb[24]] = kb[2], bb[kb[54]] = kb[2], bb[kb[4]] = new Lb(kb[2]), bb[kb[56]] = bb[kb[4]], bb[kb[19]] = bb[kb[2]], bb[-kb[67]] = bb[kb[0]]); bb[kb[19]] !== kb[44] || bb[-kb[67]] !== kb[44];) Kb(bb[kb[54]] = (bb[kb[19]] ? bb[kb[19]].val : kb[2]) + (bb[-kb[67]] ? bb[-kb[67]].val : kb[2]) + bb[kb[24]], bb[kb[24]] = Math.floor(bb[kb[54]] / kb[68]), bb[kb[56]].next = new Lb(bb[kb[54]] % kb[68]), bb[kb[56]] = bb[kb[56]].next, bb[kb[19]] = bb[kb[19]] ? bb[kb[19]].next : kb[44], bb[-kb[67]] = bb[-kb[67]] ? bb[-kb[67]].next : kb[44]);
+              return bb[kb[24]] && (bb[kb[56]].next = new Lb(bb[kb[24]])), bb[kb[4]].next
+            }, console.log(bb[kb[69]]))
+          }
+          tb(188) + "U" in lb && Cb(), Ob *= bb[kb[17]][tb(189) + tb(190)]
+        }
+        let Bb = bb[kb[17]][Eb(191) + Eb(192) + "ss"] * wb;
+        wb < .3 && (Bb *= wb), Ob > Bb && (Ob = Bb), Kb(Vb()[Eb(kb[37])](Ab, Ab, Ob), bb[kb[9]][Eb(194) + Eb(195)](Ab))
+      }
+      bb[kb[9]][Lb(196) + kb[70]] = bb[kb[17]][Lb(197) + Lb(kb[42]) + kb[70]] * (mb ? Yb : Sb)
+    }
+  },
+  41237: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => fb,
+      c: () => rb
+    });
+    var Yb = Qb(41240),
+      Vb = Qb(2364);
+    const Hb = 2,
+      Sb = 1,
+      rb = {
+        MS: 1,
+        fluidDrag: -1,
+        fluidDragHorizontal: -1,
+        fluidDragVertical: -1,
+        gravityMultiplier: 2,
+        width: .5,
+        height: 1.8,
+        canRun: !0,
+        jumpMultiplier: 1,
+        upwardImpulseOnUse: 0,
+        canAutoStep: !0,
+        canAutoStepByBlock: {},
+        riderOffset: [0, 0, 0],
+        pose: "standing",
+        effect: null,
+        standingFriction: 5,
+        maxPushDistance: 0,
+        movementForceMultiplier: 1,
+        disableBaseMovement: !1,
+        speedMultiplier: 1,
+        landSpeedMultiplier: 1,
+        fluidSpeedMultiplier: 1,
+        airSpeedMultiplier: 1,
+        speedMultiplierByBlock: {},
+        disableFootstepSounds: !1,
+        horizontalBounciness: 0,
+        verticalBounciness: 0,
+        minHorizontalSpeedToBounce: 0,
+        minVerticalSpeedToBounce: 0,
+        horizontalImpactCameraShake: null,
+        verticalImpactCameraShake: null,
+        steering: null,
+        fixedHeading: null,
+        fluidSkip: null,
+        airborneMode: null,
+        airborneMovement: null,
+        airborneFallSpeedLimit: null
+      };
+
+    function fb(bb, Lb, Qb, rb, fb, mb, Ab) {
+      if (fb.speed) return (0, Yb.d)(Lb, Qb, rb, fb, mb, Ab, bb), void(fb.ticksToReachMaxIdleFriction = Hb);
+      const Fb = rb.isOnGround(),
+        wb = Lb.bloxd.getSyncedClientOptions(Lb.bloxd.getPlayerReader(Qb)),
+        Xb = null === wb ? Lb.bloxd.getClientPredictedOption(Qb, "groundFrictionScale") : wb.groundFrictionScale,
+        Gb = null === wb ? Lb.bloxd.getClientPredictedOption(Qb, "airFrictionScale") : wb.airFrictionScale,
+        Tb = Fb ? Xb : Gb,
+        kb = Math.max(Sb, Tb),
+        ib = fb.ticksToReachMaxIdleFriction / Hb,
+        ab = (0, Vb.w)(kb, Tb, ib);
+      mb.friction = bb.standingFriction * ((null === wb ? Lb.bloxd.getClientPredictedOption(Qb, "airMomentumConservation") : wb.airMomentumConservation) ? ab : Tb), fb.ticksToReachMaxIdleFriction > 0 && fb.ticksToReachMaxIdleFriction--
+    }
+  },
+  41798: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      A: () => pb,
+      C: () => Gb,
+      d: () => lb,
+      g: () => zb,
+      i: () => xb,
+      m: () => Jb,
+      n: () => eb,
+      o: () => kb,
+      r: () => Xb,
+      v: () => Tb,
+      y: () => Kb
+    });
+    var Yb = Qb(8465),
+      Vb = Qb(40575),
+      Hb = Qb(11506),
+      Sb = Qb(41232);
+    const rb = (0, Hb.j)("Water"),
+      fb = (0, Hb.j)("Lava"),
+      mb = (0, Hb.j)("Air"),
+      Ab = {
+        physicsState: {
+          type: Yb.p.CAR,
+          tier: Yb.g.KART
+        },
+        validBlockIds: "solidBlocks",
+        meshSize: 4,
+        placeSound: null
+      },
+      Fb = {
+        validBlockIds: "solidBlocks",
+        meshSize: 4,
+        placeSound: null,
+        seats: [{
+          role: "driver",
+          localOffset: [0, .75, -.35]
+        }]
+      };
+
+    function wb(bb, Lb, Qb) {
+      return {
+        meshItemName: `INTERNAL_MESH_${bb}`,
+        physicsState: {
+          type: Yb.p.CAR,
+          tier: Lb
+        },
+        validBlockIds: "solidBlocks",
+        meshSize: 4,
+        placeSound: null,
+        seats: [{
+          role: "driver",
+          localOffset: [0, .25, -.2]
+        }],
+        settings: {
+          effect: {
+            name: "Driving",
+            icon: bb
+          },
+          ...Qb
+        }
+      }
+    }
+    const Xb = {
+        Boat: {
+          meshItemName: "INTERNAL_MESH_Boat",
+          physicsState: {
+            type: Yb.p.BOAT,
+            tier: Yb.e.WOOD
+          },
+          validBlockIds: [rb, fb],
+          meshSize: 1.2,
+          placeSound: "splash1"
+        },
+        "Obsidian Boat": {
+          meshItemName: "INTERNAL_MESH_Obsidian Boat",
+          physicsState: {
+            type: Yb.p.BOAT,
+            tier: Yb.e.OBSIDIAN
+          },
+          validBlockIds: [rb, fb],
+          meshSize: 1.2,
+          placeSound: "splash1"
+        },
+        Speedboat: {
+          meshItemName: "INTERNAL_MESH_Speedboat",
+          physicsState: {
+            type: Yb.p.BOAT,
+            tier: Yb.e.SPEED
+          },
+          validBlockIds: [rb],
+          meshSize: 1.2,
+          placeSound: "splash1"
+        },
+        Hovercraft: {
+          meshItemName: "INTERNAL_MESH_Hovercraft",
+          physicsState: {
+            type: Yb.p.HOVERCRAFT,
+            tier: null
+          },
+          validBlockIds: "solidBlocksOrFluid",
+          meshSize: 4,
+          placeSound: null
+        },
+        "Yellow Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Yellow Kart"
+        },
+        "White Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_White Kart"
+        },
+        "Red Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Red Kart"
+        },
+        "Purple Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Purple Kart"
+        },
+        "Pink Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Pink Kart"
+        },
+        "Orange Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Orange Kart"
+        },
+        "Magenta Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Magenta Kart"
+        },
+        "Lime Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Lime Kart"
+        },
+        "Light Gray Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Light Gray Kart"
+        },
+        "Light Blue Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Light Blue Kart"
+        },
+        "Green Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Green Kart"
+        },
+        "Gray Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Gray Kart"
+        },
+        "Cyan Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Cyan Kart"
+        },
+        "Brown Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Brown Kart"
+        },
+        "Blue Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Blue Kart"
+        },
+        "Black Kart": {
+          ...Ab,
+          meshItemName: "INTERNAL_MESH_Black Kart"
+        },
+        "Off Roader": {
+          meshItemName: "INTERNAL_MESH_Off Roader",
+          physicsState: {
+            type: Yb.p.CAR,
+            tier: Yb.g.OFF_ROADER
+          },
+          validBlockIds: "solidBlocks",
+          meshSize: 4,
+          placeSound: null,
+          seats: [{
+            role: "driver",
+            localOffset: [0, .25, -.2]
+          }, {
+            role: "passenger",
+            localOffset: [0, .25, -1.2]
+          }]
+        },
+        "Gold Mining Drill": {
+          ...Fb,
+          meshItemName: "INTERNAL_MESH_Gold Mining Drill",
+          physicsState: {
+            type: Yb.p.CAR,
+            tier: Yb.g.GOLD_MINING_DRILL
+          }
+        },
+        "Iron Mining Drill": {
+          ...Fb,
+          meshItemName: "INTERNAL_MESH_Iron Mining Drill",
+          physicsState: {
+            type: Yb.p.CAR,
+            tier: Yb.g.IRON_MINING_DRILL
+          }
+        },
+        "Diamond Mining Drill": {
+          ...Fb,
+          meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
+          physicsState: {
+            type: Yb.p.CAR,
+            tier: Yb.g.DIAMOND_MINING_DRILL
+          }
+        },
+        "Moonstone Mining Drill": {
+          ...Fb,
+          meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
+          physicsState: {
+            type: Yb.p.CAR,
+            tier: Yb.g.MOONSTONE_MINING_DRILL
+          }
+        },
+        "Armored Car": {
+          meshItemName: "INTERNAL_MESH_Armored Car",
+          physicsState: {
+            type: Yb.p.CAR,
+            tier: Yb.g.ARMORED_CAR
+          },
+          validBlockIds: "solidBlocks",
+          meshSize: 4,
+          placeSound: null,
+          seats: [{
+            role: "driver",
+            localOffset: [0, .25, -.2]
+          }, {
+            role: "passenger",
+            localOffset: [0, .25, -1.2]
+          }]
+        },
+        "Light Blue Car": {
+          meshItemName: "INTERNAL_MESH_Car",
+          physicsState: {
+            type: Yb.p.CAR,
+            tier: Yb.g.CAR
+          },
+          validBlockIds: "solidBlocks",
+          meshSize: 4,
+          placeSound: null
+        },
+        "City Mini": wb("City Mini", Yb.g.CAR),
+        "Muscle Car": wb("Muscle Car", Yb.g.CAR),
+        "Police Car": wb("Police Car", Yb.g.CAR),
+        "F1 Racer": wb("F1 Racer", Yb.g.KART),
+        Truck: wb("Truck", Yb.g.ARMORED_CAR),
+        "Monster Truck": wb("Monster Truck", Yb.g.OFF_ROADER),
+        "Amphibious Buggy": {
+          ...wb("Amphibious Buggy", Yb.g.OFF_ROADER, {
+            MS: .5,
+            fluidDragVertical: 2,
+            fluidDragHorizontal: .5,
+            fluidSpeedMultiplier: .6,
+            steering: {
+              ...(0, Sb.f)(Yb.p.CAR, Yb.g.OFF_ROADER).steering,
+              gripInFluid: !0
+            }
+          }),
+          validBlockIds: "solidBlocksOrFluid",
+          parkedBodySize: {
+            width: .5,
+            height: 1.2
+          }
+        },
+        Motorcycle: wb("Motorcycle", Yb.g.KART)
+      },
+      Gb = Object.values(Xb).map((bb => bb.meshItemName));
+
+    function Tb(bb) {
+      for (const Lb of Vb.b)
+        if (Xb[Lb].meshItemName === bb) return Lb;
+      return null
+    }
+
+    function kb(bb, Lb) {
+      const Qb = bb.validBlockIds;
+      if (Array.isArray(Qb)) return Qb.includes(Lb);
+      if (Lb === mb) return !1;
+      if ("solidBlocks" === Qb) return !0 !== Hb.f[Lb].lX;
+      if ("solidBlocksOrFluid" === Qb) return !0;
+      throw new Error(`Unsupported validBlockIds for ${Lb}: ${JSON.stringify(Qb)}`)
+    }
+    const ib = {
+        meshAttachment: {
+          size: .12,
+          offset: [0, 1.8, -.24],
+          rotation: [0, 0, 0]
+        }
+      },
+      ab = {
+        "Yellow Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.YELLOW
+          }
+        },
+        "White Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.WHITE
+          }
+        },
+        "Red Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.RED
+          }
+        },
+        "Purple Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.PURPLE
+          }
+        },
+        "Pink Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.PINK
+          }
+        },
+        "Orange Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.ORANGE
+          }
+        },
+        "Magenta Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.MAGENTA
+          }
+        },
+        "Lime Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.LIME
+          }
+        },
+        "Light Gray Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.LIGHT_GRAY
+          }
+        },
+        "Light Blue Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.LIGHT_BLUE
+          }
+        },
+        "Green Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.GREEN
+          }
+        },
+        "Gray Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.GRAY
+          }
+        },
+        "Cyan Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.CYAN
+          }
+        },
+        "Brown Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.BROWN
+          }
+        },
+        "Blue Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.BLUE
+          }
+        },
+        "Black Balloon": {
+          ...ib,
+          physicsState: {
+            type: Yb.p.BALLOON,
+            tier: Yb.d.BLACK
+          }
+        }
+      };
+
+    function lb(bb) {
+      var Lb;
+      return null === bb || void 0 === bb ? null : null !== (Lb = ab[bb]) && void 0 !== Lb ? Lb : null
+    }
+    const Nb = {
+        meshAttachment: {
+          size: 3,
+          offset: [0, .72, .3],
+          rotation: [-Math.PI / 2, Math.PI, Math.PI]
+        }
+      },
+      sb = {
+        "Wood Hang Glider": {
+          ...Nb,
+          physicsState: {
+            type: Yb.p.GLIDER,
+            tier: Yb.h.WOOD
+          }
+        },
+        "Iron Hang Glider": {
+          ...Nb,
+          physicsState: {
+            type: Yb.p.GLIDER,
+            tier: Yb.h.IRON
+          }
+        },
+        "Gold Hang Glider": {
+          ...Nb,
+          physicsState: {
+            type: Yb.p.GLIDER,
+            tier: Yb.h.GOLD
+          }
+        },
+        "Diamond Hang Glider": {
+          ...Nb,
+          physicsState: {
+            type: Yb.p.GLIDER,
+            tier: Yb.h.DIAMOND
+          }
+        }
+      };
+
+    function xb(bb, Lb) {
+      return null === bb ? `none:${Lb}` : `${bb.physicsState.type}:${bb.physicsState.tier}:${Lb}`
+    }
+
+    function zb(bb) {
+      var Lb;
+      return null === bb || void 0 === bb ? null : null !== (Lb = sb[bb]) && void 0 !== Lb ? Lb : null
+    }
+    const Pb = new Set(Object.values(ab).map((bb => bb.physicsState.type))),
+      gb = new Set(Object.values(sb).map((bb => bb.physicsState.type)));
+
+    function Jb(bb) {
+      return Pb.has(bb)
+    }
+
+    function eb(bb) {
+      return gb.has(bb)
+    }
+
+    function Kb(bb) {
+      return bb === Yb.p.DEFAULT || function(bb) {
+        return Pb.has(bb) || gb.has(bb)
+      }(bb)
+    }
+
+    function pb(bb) {
+      return !Kb(bb) && bb !== Yb.p.SLEEPING
+    }
+  },
+  8465: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb,
+      e: () => Vb,
+      g: () => fb,
+      h: () => Hb,
+      l: () => mb,
+      p: () => Yb,
+      r: () => rb
+    });
+    let Yb = function(bb) {
+        return bb[bb.DEFAULT = 0] = "DEFAULT", bb[bb.BOAT = 1] = "BOAT", bb[bb.GLIDER = 2] = "GLIDER", bb[bb.BALLOON = 3] = "BALLOON", bb[bb.SLEEPING = 4] = "SLEEPING", bb[bb.RIDING_MOB = 5] = "RIDING_MOB", bb[bb.CAR = 6] = "CAR", bb[bb.HOVERCRAFT = 7] = "HOVERCRAFT", bb
+      }({}),
+      Vb = function(bb) {
+        return bb[bb.WOOD = 0] = "WOOD", bb[bb.OBSIDIAN = 1] = "OBSIDIAN", bb[bb.SPEED = 2] = "SPEED", bb
+      }({}),
+      Hb = function(bb) {
+        return bb[bb.WOOD = 0] = "WOOD", bb[bb.IRON = 1] = "IRON", bb[bb.GOLD = 2] = "GOLD", bb[bb.DIAMOND = 3] = "DIAMOND", bb
+      }({}),
+      Sb = function(bb) {
+        return bb[bb.YELLOW = 0] = "YELLOW", bb[bb.WHITE = 1] = "WHITE", bb[bb.RED = 2] = "RED", bb[bb.PURPLE = 3] = "PURPLE", bb[bb.PINK = 4] = "PINK", bb[bb.ORANGE = 5] = "ORANGE", bb[bb.MAGENTA = 6] = "MAGENTA", bb[bb.LIME = 7] = "LIME", bb[bb.LIGHT_GRAY = 8] = "LIGHT_GRAY", bb[bb.LIGHT_BLUE = 9] = "LIGHT_BLUE", bb[bb.GREEN = 10] = "GREEN", bb[bb.GRAY = 11] = "GRAY", bb[bb.CYAN = 12] = "CYAN", bb[bb.BROWN = 13] = "BROWN", bb[bb.BLUE = 14] = "BLUE", bb[bb.BLACK = 15] = "BLACK", bb
+      }({}),
+      rb = function(bb) {
+        return bb[bb.ROTATION_1 = 0] = "ROTATION_1", bb[bb.ROTATION_2 = 1] = "ROTATION_2", bb[bb.ROTATION_3 = 2] = "ROTATION_3", bb[bb.ROTATION_4 = 3] = "ROTATION_4", bb
+      }({}),
+      fb = function(bb) {
+        return bb[bb.KART = 0] = "KART", bb[bb.OFF_ROADER = 1] = "OFF_ROADER", bb[bb.CAR = 2] = "CAR", bb[bb.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", bb[bb.ARMORED_CAR = 4] = "ARMORED_CAR", bb[bb.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", bb[bb.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", bb[bb.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", bb
+      }({});
+    Yb.DEFAULT, Yb.BOAT, Vb.SPEED, Yb.GLIDER, Hb.DIAMOND, Yb.BALLOON, Sb.BLACK, Yb.SLEEPING, rb.ROTATION_4, Yb.RIDING_MOB, Yb.CAR, fb.MOONSTONE_MINING_DRILL, Yb.HOVERCRAFT;
+    let mb = function(bb) {
+      return bb[bb.NORMAL = 0] = "NORMAL", bb[bb.GLIDING = 1] = "GLIDING", bb[bb.FLOATING = 2] = "FLOATING", bb
+    }({})
+  },
+  41817: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Hb,
+      d: () => Sb,
+      h: () => Vb,
+      k: () => rb
+    });
+    var Yb = Qb(448);
+    const Vb = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...Qb(740).v.map((bb => `${bb} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...Yb.g, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      Hb = ["Obby RPG"];
+
+    function Sb(bb) {
+      const Lb = bb.indexOf("|");
+      return -1 === Lb ? {
+        item: bb,
+        clientPredictedThrower: null
+      } : {
+        item: bb.slice(0, Lb),
+        clientPredictedThrower: bb.slice(Lb + 1)
+      }
+    }
+    const rb = [...Vb, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

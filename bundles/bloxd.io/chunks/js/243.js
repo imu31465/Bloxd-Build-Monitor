@@ -1,1961 +1,577 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  36572: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps
+  36673: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => fb
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(1516);
+    var Yb = Qb(5872),
+      Vb = Qb(1477),
+      Hb = Qb(4687),
+      Sb = Qb(1811),
+      rb = Qb(1569);
 
-    function Ps(ss) {
+    function fb(bb) {
       let {
-        owned: Cs,
-        total: ts
-      } = ss;
-      return ts <= 1 ? null : (0, Es.jsx)("span", {
-        className: "TierPips",
-        children: Array.from({
-          length: ts
-        }, ((ss, ts) => (0, Es.jsx)("span", {
-          className: os()("TierPip", {
-            Filled: ts < Cs
-          })
-        }, ts)))
-      })
-    }
-  },
-  42580: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      default: () => Dt
-    });
-    var ks = ts(49);
-    var os = ts(12),
-      Es = ts(2472),
-      Ps = ts(14),
-      Os = ts(3865),
-      zs = ts(1325),
-      hs = ts.n(zs),
-      ps = ts(1762),
-      xs = ts(1428),
-      Ds = ts(5972),
-      qs = ts(1786),
-      fs = ts(1766),
-      Hs = ts(2477),
-      Ts = ts(1649),
-      Ms = ts(2295),
-      ws = ts(2418),
-      Xs = ts(110);
-    const As = ts(42588),
-      Ss = Object.fromEntries(As.keys().map((ss => [ss.replace(/^\.\/(.*)\.webp$/, "$1"), As(ss)]))),
-      us = new Set;
-
-    function ns(ss, Cs) {
-      const ts = Cs ? ss : `${ss}-uncaught`,
-        ks = (0, Xs.b)(Ss, ts);
-      return void 0 !== ks || us.has(ts) || (us.add(ts), console.warn(`Containment Breach has no mugshot ${ts}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), ks
-    }
-    var vs = ts(1516);
-    const ls = "containmentBreach",
-      Vs = "Gold Coin";
-
-    function Gs(ss) {
-      let {
-        open: Cs,
-        onDismiss: ts,
-        title: ks,
-        className: os,
-        decor: Es,
-        headerExtra: Ps,
-        status: Os,
-        statusRefused: zs = !1,
-        children: ps
-      } = ss;
-      const xs = `${os}Title`;
-      return (0, vs.jsx)(Ds.c, {
-        show: Cs,
-        close: ts,
-        togglePointerLock: !1,
-        className: "ContainmentBoardOverlay",
-        children: (0, vs.jsxs)("section", {
-          className: hs()("ContainmentBoardPanel", os),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": xs,
-          children: [Es && (0, vs.jsx)("div", {
-            className: "BoardDecor",
-            "aria-hidden": "true",
-            children: Es
-          }), (0, vs.jsxs)("header", {
-            className: "BoardHeader",
-            children: [(0, vs.jsx)("h2", {
-              id: xs,
-              className: "VisuallyHidden",
-              children: ks
-            }), Ps, (0, vs.jsx)(fs.e, {
-              onClick: ts
-            })]
-          }), (0, vs.jsx)("div", {
-            className: "BoardBody",
-            children: ps
-          }), void 0 !== Os && (0, vs.jsx)("footer", {
-            className: hs()("BoardStatus", {
-              Refused: zs
-            }),
-            children: Os
-          })]
-        })
-      })
-    }
-
-    function as(ss) {
-      let {
-        itemName: Cs
-      } = ss;
-      return (0, vs.jsx)(Hs.c, {
-        itemName: Cs,
-        amount: 0
-      })
-    }
-
-    function Fs(ss) {
-      let {
-        anomalyId: Cs,
-        caught: ts
-      } = ss;
-      const os = (0, ks.useRef)(null);
-      return (0, qs.c)(os, !ts), (0, vs.jsx)("span", {
-        ref: os,
-        className: hs()("BoardMugshot", {
-          Uncaught: !ts
-        }),
-        children: (0, vs.jsx)("img", {
-          src: ns(Cs, ts),
-          alt: "",
-          draggable: !1
-        })
-      })
-    }
-
-    function Bs(ss) {
-      let {
-        itemName: Cs,
-        amount: ts,
-        hO: ks,
-        inTile: os = !1
-      } = ss;
-      return (0, vs.jsx)(Ts.g, {
-        delayShow: 200,
-        hoverOnly: os,
-        placement: "top",
-        tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, vs.jsx)(cs, {
-          itemName: Cs,
-          amount: ts,
-          hO: ks
-        }),
-        children: (0, vs.jsxs)("span", {
-          className: hs()("BoardChip", {
-            Short: void 0 !== ks && ks < ts
-          }),
-          children: [(0, vs.jsx)("span", {
-            className: "BoardChipIcon",
-            children: (0, vs.jsx)(as, {
-              itemName: Cs
-            })
-          }), ts.toLocaleString()]
-        })
-      })
-    }
-    const bs = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
-
-    function cs(ss) {
-      var Cs;
-      let {
-        itemName: ts,
-        amount: ks,
-        hO: os
-      } = ss;
+        text: Lb,
+        shareLabel: Qb
+      } = bb;
       const {
-        t: Es
-      } = (0, xs.F)(), Ps = (0, ws.d)("itemInfo", (ss => ss[ts])), {
-        lore: Os,
-        droppedBy: zs
-      } = function(ss) {
-        if ("string" !== typeof ss) return {
-          lore: ss,
-          droppedBy: null
-        };
-        const Cs = bs.exec(ss);
-        return null === Cs ? {
-          lore: ss,
-          droppedBy: null
-        } : {
-          lore: "" === Cs[1] ? void 0 : Cs[1],
-          droppedBy: Cs[2]
-        }
-      }(null === Ps || void 0 === Ps ? void 0 : Ps.description);
-      return (0, vs.jsxs)("div", {
-        className: "BoardChipTooltip",
-        children: [(0, vs.jsxs)("div", {
-          className: "BoardChipTooltipHeader",
-          children: [(0, vs.jsx)("span", {
-            className: "BoardChipTooltipIcon",
-            children: (0, vs.jsx)(as, {
-              itemName: ts
-            })
-          }), (0, vs.jsx)(Ms.c, {
-            text: null !== (Cs = null === Ps || void 0 === Ps ? void 0 : Ps.displayName) && void 0 !== Cs ? Cs : ts,
-            className: "BoardChipTooltipName"
-          })]
-        }), (void 0 !== Os || null !== zs) && (0, vs.jsxs)("div", {
-          className: "BoardChipTooltipBody",
-          children: [void 0 !== Os && (0, vs.jsx)(Ms.c, {
-            text: Os,
-            className: "BoardChipTooltipDescription"
-          }), null !== zs && (0, vs.jsxs)("span", {
-            className: "BoardChipTooltipSource",
-            children: [(0, vs.jsx)("span", {
-              className: "BoardChipTooltipLabel",
-              children: Es(`${ls}:chipDroppedBy`)
-            }), zs]
-          })]
-        }), void 0 !== os && (0, vs.jsxs)("div", {
-          className: hs()("BoardChipTooltipHeld", {
-            Short: os < ks
-          }),
-          children: [(0, vs.jsx)("span", {
-            className: "BoardChipTooltipLabel",
-            children: Es(`${ls}:chipYouHave`)
-          }), (0, vs.jsxs)("span", {
-            className: "BoardChipTooltipCount",
-            children: [(0, vs.jsx)("span", {
-              className: "BoardChipTooltipHeldAmount",
-              children: os.toLocaleString()
-            }), ` / ${ks.toLocaleString()}`]
-          }), (0, vs.jsx)("span", {
-            className: "BoardChipTooltipMeter",
-            children: (0, vs.jsx)("span", {
-              style: {
-                width: (ks > 0 ? 100 * Math.min(1, os / ks) : 100) + "%"
+        t: fb
+      } = (0, Vb.F)(), [mb, Ab] = (0, Hb.k)(), Fb = void 0 !== Qb && (0, Hb.c)();
+      return (0, rb.jsxs)("div", {
+        className: "CopyTextRow",
+        children: [(0, rb.jsx)("div", {
+          className: "CopyTextRowText",
+          children: Lb
+        }), (0, rb.jsx)(Sb.e, {
+          className: "CopyTextRowButton",
+          onClick: () => {
+            Fb ? (0, Hb.g)(Lb, {
+              useShareSheet: !0,
+              onOutcome: bb => {
+                "copied" === bb && Ab()
               }
-            })
-          })]
-        })]
-      })
-    }
-
-    function Ks(ss) {
-      let {
-        icon: Cs,
-        name: ts,
-        selected: ks,
-        locked: os,
-        className: Es,
-        buttonRef: Ps,
-        onSelect: Os,
-        children: zs
-      } = ss;
-      return (0, vs.jsxs)("button", {
-        ref: Ps,
-        type: "button",
-        className: hs()("BoardTile", Es, {
-          Selected: ks,
-          Locked: os
-        }),
-        onClick: Os,
-        children: [(0, vs.jsx)("span", {
-          className: "BoardTileIcon",
-          children: Cs
-        }), (0, vs.jsx)("span", {
-          className: "BoardTileName",
-          children: ts
-        }), zs]
-      })
-    }
-
-    function Rs(ss) {
-      let {
-        icon: Cs,
-        name: ts,
-        children: ks
-      } = ss;
-      return (0, vs.jsxs)("header", {
-        className: "BoardDetailHeader",
-        children: [(0, vs.jsx)("span", {
-          className: "BoardDetailIcon",
-          children: Cs
-        }), (0, vs.jsxs)("div", {
-          className: "BoardDetailHeading",
-          children: [(0, vs.jsx)("h3", {
-            children: ts
-          }), (0, vs.jsx)("span", {
-            className: "BoardDetailStatus",
-            children: ks
-          })]
-        })]
-      })
-    }
-
-    function Ls(ss) {
-      let {
-        coins: Cs,
-        children: ts
-      } = ss;
-      return (0, vs.jsxs)("div", {
-        className: "BoardWallet",
-        children: [(0, vs.jsx)(Bs, {
-          itemName: Vs,
-          amount: Cs
-        }), ts]
-      })
-    }
-    var gs = ts(41675);
-    const Us = "containmentCodexView";
-    class ys extends gs.e {
-      constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = ss => {
-          this.selectedId = ss, this.emit()
-        }
-      }
-      sD(ss) {
-        this.entries = ss.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
-      }
-      buildSnapshot() {
-        return {
-          open: this.open,
-          entries: this.entries,
-          selectedId: this.selectedId
-        }
-      }
-    }
-    const Ws = {
-        codexAnyDifficulty: `${ls}:codexNeedsAny`,
-        codexNormalOnly: `${ls}:codexNeedsNormal`,
-        codexHardOnly: `${ls}:codexNeedsHard`
-      },
-      is = {
-        codexContained: "Contained",
-        codexEncountered: "Sighted",
-        codexUnidentified: "Unknown"
-      },
-      rs = {
-        codexContained: `${ls}:codexContainedBadge`,
-        codexEncountered: `${ls}:codexEncounteredBadge`,
-        codexUnidentified: `${ls}:codexUnidentifiedBadge`
-      },
-      Zs = ["94%", "81%", "88%", "46%", "72%"];
-
-    function Qs(ss) {
-      let {
-        entry: Cs
-      } = ss;
-      const {
-        t: ts
-      } = (0, xs.F)();
-      return (0, vs.jsx)("span", {
-        className: hs()("BoardBadge", is[Cs.codexEntryState]),
-        children: ts(rs[Cs.codexEntryState])
-      })
-    }
-
-    function Is(ss) {
-      const {
-        t: Cs
-      } = (0, xs.F)();
-      return "codexUnidentified" === ss.codexEntryState ? Cs(`${ls}:codexUnidentifiedName`) : ss.codexEntryName
-    }
-
-    function Ys(ss) {
-      let {
-        entry: Cs
-      } = ss;
-      return "codexUnidentified" === Cs.codexEntryState ? (0, vs.jsx)(as, {
-        itemName: "Book"
-      }) : (0, vs.jsxs)("span", {
-        className: "CodexPhoto",
-        children: [(0, vs.jsx)(Fs, {
-          anomalyId: Cs.codexEntryId,
-          caught: "codexContained" === Cs.codexEntryState
-        }), (0, vs.jsx)("img", {
-          className: "CodexPaperclip",
-          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
-          alt: "",
-          draggable: !1
-        })]
-      })
-    }
-
-    function ds(ss) {
-      let {
-        entry: Cs,
-        selected: ts,
-        onSelect: ks
-      } = ss;
-      const os = "codexUnidentified" === Cs.codexEntryState;
-      return (0, vs.jsxs)(Ks, {
-        icon: (0, vs.jsx)(Ys, {
-          entry: Cs
-        }),
-        name: Is(Cs),
-        selected: ts,
-        locked: os,
-        className: hs()("CodexFolder", is[Cs.codexEntryState]),
-        onSelect: () => {
-          ks(Cs.codexEntryId)
-        },
-        children: [!os && (0, vs.jsx)(Qs, {
-          entry: Cs
-        }), os && (0, vs.jsx)("img", {
-          className: "CodexSeal",
-          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
-          alt: "",
-          draggable: !1
-        })]
-      })
-    }
-
-    function es(ss) {
-      let {
-        count: Cs
-      } = ss;
-      const ts = [];
-      for (let ks = Math.min(Cs, 25); ks > 0; ks -= 5) ts.push(Math.min(ks, 5));
-      return (0, vs.jsx)("span", {
-        className: "CodexTallyMarks",
-        "aria-hidden": "true",
-        children: ts.map(((ss, Cs) => (0, vs.jsx)("span", {
-          className: hs()("CodexTallyGroup", {
-            Gate: 5 === ss
-          }),
-          children: Array.from({
-            length: Math.min(ss, 4)
-          }, ((ss, Cs) => (0, vs.jsx)("span", {
-            className: "CodexTallyMark"
-          }, Cs)))
-        }, Cs)))
-      })
-    }
-
-    function Ns(ss) {
-      let {
-        contained: Cs,
-        total: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, xs.F)();
-      return (0, vs.jsxs)("div", {
-        className: "CodexProgress",
-        children: [ks(`${ls}:codexProgress`, {
-          contained: String(Cs),
-          total: String(ts)
-        }), (0, vs.jsx)("span", {
-          className: "CodexProgressMeter",
-          children: (0, vs.jsx)("span", {
-            style: {
-              width: Cs / ts * 100 + "%"
-            }
-          })
-        })]
-      })
-    }
-
-    function ms(ss) {
-      let {
-        entry: Cs,
-        fileNumber: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, xs.F)(), os = "codexContained" === Cs.codexEntryState;
-      return (0, vs.jsx)("section", {
-        className: "BoardDetail",
-        children: (0, vs.jsxs)("article", {
-          className: hs()("CodexDossier", is[Cs.codexEntryState]),
-          children: [(0, vs.jsx)("span", {
-            className: "CodexFileNumber",
-            children: ks(`${ls}:codexFileNumber`, {
-              number: String(ts).padStart(3, "0")
-            })
-          }), (0, vs.jsx)(Rs, {
-            icon: (0, vs.jsx)(Ys, {
-              entry: Cs
-            }),
-            name: Is(Cs),
-            children: (0, vs.jsx)(Qs, {
-              entry: Cs
-            })
-          }), os && (0, vs.jsxs)(vs.Fragment, {
-            children: [(0, vs.jsx)("p", {
-              className: "BoardDescription",
-              children: Cs.codexEntryLore
-            }), (0, vs.jsxs)("p", {
-              className: "CodexTally",
-              children: [ks(`${ls}:codexContainments`, {
-                count: String(Cs.codexEntryContainedCount)
-              }), (0, vs.jsx)(es, {
-                count: Cs.codexEntryContainedCount
-              })]
-            }), (0, vs.jsx)("span", {
-              className: "CodexClosedStamp",
-              "aria-hidden": "true",
-              children: ks(`${ls}:codexContainedBadge`)
-            })]
-          }), !os && (0, vs.jsxs)(vs.Fragment, {
-            children: [(0, vs.jsxs)("div", {
-              className: "CodexRedaction",
-              children: [Zs.map((ss => (0, vs.jsx)("span", {
-                className: "CodexRedactedLine",
-                style: {
-                  width: ss
-                }
-              }, ss))), (0, vs.jsx)("p", {
-                className: "CodexRedacted",
-                children: ks(`${ls}:codexRedacted`)
-              })]
-            }), "" !== Cs.codexEntryHint && (0, vs.jsxs)("aside", {
-              className: "CodexNote",
-              children: [(0, vs.jsx)("h4", {
-                children: ks(`${ls}:codexHintLabel`)
-              }), (0, vs.jsx)("p", {
-                children: Cs.codexEntryHint
-              })]
-            }), (0, vs.jsx)("p", {
-              className: "CodexClearance",
-              children: ks(Ws[Cs.codexEntryDifficulty])
-            })]
-          })]
-        })
-      })
-    }
-
-    function sC(ss) {
-      let {
-        controller: Cs
-      } = ss;
-      const ts = (0, ps.g)(Us, Cs.getSnapshot()),
-        {
-          t: ks
-        } = (0, xs.F)();
-      if (0 === ts.entries.length) return null;
-      const os = ts.entries.find((ss => ss.codexEntryId === ts.selectedId)),
-        Es = ts.entries.filter((ss => "codexContained" === ss.codexEntryState)).length,
-        Ps = ts.entries.map((ss => ss.codexEntryId)).sort().indexOf(os.codexEntryId) + 1;
-      return (0, vs.jsxs)(Gs, {
-        open: ts.open,
-        onDismiss: Cs.dismiss,
-        title: ks(`${ls}:codexTitle`),
-        className: "ContainmentCodexPanel",
-        headerExtra: (0, vs.jsx)(Ns, {
-          contained: Es,
-          total: ts.entries.length
-        }),
-        children: [(0, vs.jsx)("div", {
-          className: "BoardTiles",
-          children: ts.entries.map((ss => (0, vs.jsx)(ds, {
-            entry: ss,
-            selected: ss === os,
-            onSelect: Cs.select
-          }, ss.codexEntryId)))
-        }), (0, vs.jsx)(ms, {
-          entry: os,
-          fileNumber: Ps
-        })]
-      })
-    }
-    var CC = ts(404),
-      tC = ts(36572);
-    class kC extends gs.e {
-      constructor(ss, Cs, ts, ks, os, Es) {
-        super(ss, Cs, ts), this.requests = ks, this.toRequest = os, this.predict = Es, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = ss => {
-          this.selectedId = ss, this.emit()
-        }, this.act = (ss, Cs) => {
-          if (!this.open || null === this.board || !this.requests.send(this.toRequest(ss, Cs), this.rollBack)) return;
-          const ts = this.predict(this.board, ss, Cs);
-          null !== ts && (this.board = ts.board, this.notice = ts.notice, this.emit())
-        }, this.rollBack = () => {
-          this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribeRequests = ks.subscribe((() => {
-          this.emit()
-        }))
-      }
-      sD(ss) {
-        const Cs = this.messageOpens(ss);
-        if (Cs && this.open) return this.board === this.confirmed && (this.board = ss), this.confirmed = ss, void this.emit();
-        this.board = ss, this.confirmed = ss;
-        const ts = this.requests.settle();
-        if (Cs) return this.notice = null, this.selectedId = this.openingSelection(ss), void this.show();
-        const ks = this.messageNotice(ss);
-        (null !== ks || ts) && (this.notice = ks), this.emit()
-      }
-      dispose() {
-        this.unsubscribeRequests(), super.dispose()
-      }
-      onClosed() {
-        this.notice = null
-      }
-    }
-
-    function oC(ss, Cs) {
-      return ss.loadoutCoins >= Cs.loadoutCostCoins && Cs.loadoutCostParts.every((Cs => function(ss, Cs) {
-        return EC(ss, Cs).loadoutHeldPartAmount
-      }(ss, Cs.loadoutPartCurrency) >= Cs.loadoutPartAmount))
-    }
-
-    function EC(ss, Cs) {
-      return ss.loadoutHeldParts.find((ss => ss.loadoutHeldPartCurrency === Cs))
-    }
-
-    function PC(ss, Cs) {
-      return ss.loadoutSlots.find((ss => ss.loadoutSlotKind === Cs))
-    }
-
-    function OC(ss) {
-      return ss.loadoutPerks.filter((ss => ss.loadoutPerkEquipped)).length >= ss.loadoutMaxPerks
-    }
-
-    function zC(ss, Cs, ts) {
-      for (const os of ss.loadoutSlots) {
-        const ks = os.loadoutSlotOptions.find((ss => ss.loadoutOptionId === ts));
-        if (ks) return "loadoutArmour" === os.loadoutSlotKind ? pC(ss, os, ks, Cs) : hC(ss, os, ks, Cs)
-      }
-      const ks = ss.loadoutPerks.find((ss => ss.loadoutPerkId === ts));
-      return ks ? function(ss, Cs, ts) {
-        const ks = Cs.loadoutPerkOwned,
-          os = Cs.loadoutPerkEquipped,
-          Es = Cs.loadoutPerkName,
-          Ps = OC(ss);
-        if ("loadoutUnlock" === ts) {
-          if (ks || !oC(ss, Cs.loadoutPerkCost)) return null;
-          const ts = {
-            ...Cs,
-            loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !Ps
-          };
-          return {
-            board: DC(qC(ss, Cs.loadoutPerkCost), ts),
-            notice: fC(Ps ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", Es)
-          }
-        }
-        if ("loadoutUpgrade" === ts || !ks || "loadoutEquip" === ts === os || !os && Ps) return null;
-        return {
-          board: DC(ss, {
-            ...Cs,
-            loadoutPerkEquipped: !os
-          }),
-          notice: fC(os ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", Es)
-        }
-      }(ss, ks, Cs) : null
-    }
-
-    function hC(ss, Cs, ts, ks) {
-      const os = ts.loadoutOptionOwnedTier,
-        Es = ts.loadoutOptionName;
-      if ("loadoutEquip" === ks) return 0 === os ? null : {
-        board: xC(ss, Cs, ts.loadoutOptionId, null),
-        notice: fC("loadoutNoticeEquipped", Es)
-      };
-      const Ps = "loadoutUnlock" === ks;
-      if (Ps && 0 !== os || "loadoutUpgrade" === ks && (0 === os || os >= ts.loadoutOptionTiers.length) || "loadoutUnequip" === ks) return null;
-      const Os = ts.loadoutOptionTiers[os].loadoutTierCost;
-      if (!oC(ss, Os)) return null;
-      const zs = {
-          ...ts,
-          loadoutOptionOwnedTier: os + 1
-        },
-        hs = Ps ? ts.loadoutOptionId : Cs.loadoutSlotEquippedId;
-      return {
-        board: xC(qC(ss, Os), Cs, hs, zs),
-        notice: Ps ? fC("loadoutNoticeUnlocked", Es) : fC("loadoutNoticeUpgraded", Es, os + 1)
-      }
-    }
-
-    function pC(ss, Cs, ts, ks) {
-      const os = ts.loadoutOptionOwnedTier > 0,
-        Es = ts.loadoutOptionName;
-      if ("loadoutEquip" === ks && os) return {
-        board: xC(ss, Cs, ts.loadoutOptionId, null),
-        notice: fC("loadoutNoticeEquipped", Es)
-      };
-      const Ps = ts.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== ks || os || !oC(ss, Ps) ? null : {
-        board: xC(qC(ss, Ps), Cs, ts.loadoutOptionId, {
-          ...ts,
-          loadoutOptionOwnedTier: 1
-        }),
-        notice: fC("loadoutNoticeUnlocked", Es)
-      }
-    }
-
-    function xC(ss, Cs, ts, ks) {
-      const os = {
-        ...Cs,
-        loadoutSlotEquippedId: ts,
-        loadoutSlotOptions: Cs.loadoutSlotOptions.map((ss => null !== ks && ss.loadoutOptionId === ks.loadoutOptionId ? ks : ss))
-      };
-      return {
-        ...ss,
-        loadoutSlots: ss.loadoutSlots.map((ss => ss === Cs ? os : ss))
-      }
-    }
-
-    function DC(ss, Cs) {
-      return {
-        ...ss,
-        loadoutPerks: ss.loadoutPerks.map((ss => ss.loadoutPerkId === Cs.loadoutPerkId ? Cs : ss))
-      }
-    }
-
-    function qC(ss, Cs) {
-      return {
-        ...ss,
-        loadoutCoins: ss.loadoutCoins - Cs.loadoutCostCoins,
-        loadoutHeldParts: ss.loadoutHeldParts.map((ss => {
-          const ts = Cs.loadoutCostParts.find((Cs => Cs.loadoutPartCurrency === ss.loadoutHeldPartCurrency));
-          return ts ? {
-            ...ss,
-            loadoutHeldPartAmount: ss.loadoutHeldPartAmount - ts.loadoutPartAmount
-          } : ss
-        }))
-      }
-    }
-
-    function fC(ss, Cs) {
-      return {
-        loadoutNoticeKey: ss,
-        loadoutNoticeRefused: !1,
-        loadoutNoticeName: Cs,
-        loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
-      }
-    }
-    const HC = "containmentLoadoutView";
-    class TC extends kC {
-      constructor(ss, Cs, ts, ks) {
-        super(ss, Cs, ts, ks, ((ss, Cs) => ({
-          messageType: "containmentLoadoutAction",
-          data: {
-            loadoutAction: ss,
-            loadoutOptionId: Cs
-          }
-        })), zC), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = ss => {
-          this.slot = ss, this.selectedId = MC(this.board, ss), this.emit()
-        }
-      }
-      messageOpens(ss) {
-        return ss.loadoutMessageOpens
-      }
-      messageNotice(ss) {
-        return ss.loadoutNotice
-      }
-      openingSelection(ss) {
-        return MC(ss, this.slot)
-      }
-      buildSnapshot() {
-        return {
-          open: this.open,
-          loadout: this.board,
-          slot: this.slot,
-          selectedId: this.selectedId,
-          pending: this.requests.isPending(),
-          notice: this.notice
-        }
-      }
-    }
-
-    function MC(ss, Cs) {
-      if ("loadoutPerks" === Cs) {
-        var ts;
-        const Cs = ss.loadoutPerks;
-        return (null !== (ts = Cs.find((ss => ss.loadoutPerkEquipped))) && void 0 !== ts ? ts : Cs[0]).loadoutPerkId
-      }
-      return PC(ss, Cs).loadoutSlotEquippedId
-    }
-    const wC = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var XC = ts(39972),
-      AC = ts(1489);
-    const SC = {
-        loadoutPrimary: `${ls}:loadoutSlotPrimary`,
-        loadoutSecondary: `${ls}:loadoutSlotSecondary`,
-        loadoutOffensive: `${ls}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${ls}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${ls}:loadoutSlotArmour`,
-        loadoutPerks: `${ls}:loadoutSlotPerks`
-      },
-      uC = {
-        section: "right",
-        Uq: "bottom",
-        act: "top"
-      },
-      nC = (0, ks.createContext)({
-        step: null,
-        targetRef: () => {}
-      });
-
-    function vC() {
-      const {
-        step: ss,
-        targetRef: Cs
-      } = (0, ks.useContext)(nC);
-      return (ts, ks) => (null === ss || void 0 === ss ? void 0 : ss.kind) === ts && ss.id === ks ? Cs : void 0
-    }
-
-    function lC(ss, Cs) {
-      const ts = Cs.loadoutTargetId;
-      if ("loadoutPerks" === Cs.loadoutTargetSection) {
-        const Cs = ss.loadoutPerks.find((ss => ss.loadoutPerkId === ts));
-        return {
-          name: Cs.loadoutPerkName,
-          owned: Cs.loadoutPerkOwned,
-          equipped: Cs.loadoutPerkEquipped
-        }
-      }
-      const ks = PC(ss, Cs.loadoutTargetSection),
-        os = ks.loadoutSlotOptions.find((ss => ss.loadoutOptionId === ts));
-      return {
-        name: os.loadoutOptionName,
-        owned: os.loadoutOptionOwnedTier > 0,
-        equipped: ks.loadoutSlotEquippedId === ts
-      }
-    }
-
-    function VC(ss, Cs, ts, ks) {
-      const [os, Es] = ss(`${ls}:${Cs}`, {
-        [ts]: "\x01"
-      }).split("\x01");
-      return (0, vs.jsxs)(vs.Fragment, {
-        children: [os, (0, vs.jsx)("span", {
-          className: "LoadoutWalkthroughName",
-          children: ks
-        }), Es]
-      })
-    }
-
-    function GC(ss) {
-      let {
-        view: Cs,
-        onDismiss: ts,
-        children: os
-      } = ss;
-      const {
-        t: Es
-      } = (0, xs.F)(), Ps = Cs.loadout, Os = Cs.open ? Ps.loadoutWalkthrough.map((ss => ({
-        target: ss,
-        info: lC(Ps, ss)
-      }))).find((ss => {
-        let {
-          info: Cs
-        } = ss;
-        return !Cs.equipped
-      })) : void 0;
-      let zs = null,
-        hs = null;
-      if (void 0 !== Os) {
-        const {
-          target: ss,
-          info: ts
-        } = Os;
-        Cs.slot !== ss.loadoutTargetSection ? (zs = {
-          kind: "section",
-          id: ss.loadoutTargetSection
-        }, hs = VC(Es, "loadoutWalkthroughSection", "section", Es(SC[ss.loadoutTargetSection]))) : Cs.selectedId !== ss.loadoutTargetId ? (zs = {
-          kind: "Uq",
-          id: ss.loadoutTargetId
-        }, hs = VC(Es, "loadoutWalkthroughPick", "name", ts.name)) : (zs = {
-          kind: "act",
-          id: ss.loadoutTargetId
-        }, hs = VC(Es, ts.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", ts.name))
-      }
-      const ps = null === zs ? null : function(ss) {
-          return `${ss.kind}:${ss.id}`
-        }(zs),
-        [Ds, qs] = (0, ks.useState)(null),
-        fs = (0, ks.useCallback)((ss => {
-          qs((Cs => null !== ss ? {
-            key: ps,
-            node: ss
-          } : (null === Cs || void 0 === Cs ? void 0 : Cs.key) === ps ? null : Cs))
-        }), [ps]),
-        Hs = null !== ps && (null === Ds || void 0 === Ds ? void 0 : Ds.key) === ps ? Ds.node : null;
-      return (0, vs.jsxs)(nC.Provider, {
-        value: {
-          step: zs,
-          targetRef: fs
-        },
-        children: [os, null !== zs && null !== Hs && (0, vs.jsx)(aC, {
-          target: Hs,
-          placement: uC[zs.kind],
-          onDismiss: ts,
-          children: hs
-        }, ps)]
-      })
-    }
-
-    function aC(ss) {
-      let {
-        target: Cs,
-        placement: ts,
-        onDismiss: os,
-        children: Es
-      } = ss;
-      const {
-        t: Ps
-      } = (0, xs.F)(), Os = (0, ks.useRef)(Cs);
-      return Os.current = Cs, (0, AC.n)("popup", Os, os), (0, vs.jsxs)(XC.e, {
-        target: Cs,
-        placement: ts,
-        className: "LoadoutWalkthroughStep",
-        spotlightMargin: 10,
-        children: [(0, vs.jsxs)("div", {
-          className: "LoadoutWalkthroughHeader",
-          children: [(0, vs.jsx)("img", {
-            className: "LoadoutWalkthroughPortrait",
-            src: wC,
-            alt: "",
-            draggable: !1
-          }), (0, vs.jsx)("span", {
-            className: "LoadoutWalkthroughSpeaker",
-            children: Ps(`${ls}:operatorName`)
-          }), (0, vs.jsx)(fs.e, {
-            onClick: os,
-            ariaLabel: Ps(`${ls}:loadoutWalkthroughClose`),
-            padIgnore: !0
-          })]
-        }), (0, vs.jsx)("p", {
-          className: "LoadoutWalkthroughText",
-          children: Es
-        })]
-      })
-    }
-    const FC = new Set(["loadoutStatReload", "loadoutStatResupply"]);
-
-    function BC(ss) {
-      let {
-        cost: Cs,
-        loadout: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, xs.F)();
-      return Cs.loadoutCostCoins <= 0 && 0 === Cs.loadoutCostParts.length ? (0, vs.jsx)("span", {
-        className: "LoadoutCost",
-        children: ks(`${ls}:loadoutFree`)
-      }) : (0, vs.jsxs)("span", {
-        className: "LoadoutCost",
-        children: [Cs.loadoutCostCoins > 0 && (0, vs.jsx)(Bs, {
-          itemName: Vs,
-          amount: Cs.loadoutCostCoins,
-          hO: ts.loadoutCoins
-        }), Cs.loadoutCostParts.map((ss => {
-          const Cs = EC(ts, ss.loadoutPartCurrency);
-          return (0, vs.jsx)(Bs, {
-            itemName: Cs.loadoutHeldPartItem,
-            amount: ss.loadoutPartAmount,
-            hO: Cs.loadoutHeldPartAmount
-          }, ss.loadoutPartCurrency)
-        }))]
-      })
-    }
-    const bC = {
-      loadoutStatFireRate: `${ls}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${ls}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${ls}:loadoutUnitSeconds`
-    };
-
-    function cC(ss) {
-      return "loadoutStatPotency" === ss.loadoutStatKind ? (0, CC.T)(ss.loadoutStatValue) : String(ss.loadoutStatValue)
-    }
-
-    function KC(ss) {
-      var Cs;
-      let {
-        option: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, xs.F)(), os = ts.loadoutOptionTiers, Es = null === (Cs = os[0]) || void 0 === Cs ? void 0 : Cs.loadoutTierStats.map((ss => ss.loadoutStatKind));
-      if (!Es || 0 === Es.length) return null;
-      const Ps = ts.loadoutOptionOwnedTier,
-        Os = (ss, Cs) => {
-          var ts;
-          return null === (ts = os[ss]) || void 0 === ts ? void 0 : ts.loadoutTierStats.find((ss => ss.loadoutStatKind === Cs))
-        };
-      return (0, vs.jsxs)("table", {
-        className: "LoadoutTierTable",
-        children: [(0, vs.jsx)("thead", {
-          children: (0, vs.jsxs)("tr", {
-            children: [(0, vs.jsx)("th", {}), os.map(((ss, Cs) => (0, vs.jsx)("th", {
-              className: hs()({
-                Current: Cs + 1 === Ps,
-                Next: Cs === Ps
-              }),
-              children: ks(`${ls}:loadoutTier`, {
-                tier: (0, CC.T)(Cs + 1)
-              })
-            }, Cs)))]
-          })
-        }), (0, vs.jsx)("tbody", {
-          children: Es.map((ss => {
-            const Cs = bC[ss];
-            return (0, vs.jsxs)("tr", {
-              children: [(0, vs.jsxs)("th", {
-                scope: "row",
-                children: [ks(`${ls}:${ss}`), Cs && (0, vs.jsx)("span", {
-                  className: "LoadoutStatUnit",
-                  children: ks(Cs)
-                })]
-              }), os.map(((Cs, ts) => {
-                const ks = Os(ts, ss),
-                  os = ts > 0 ? Os(ts - 1, ss) : void 0,
-                  Es = ks && os ? ks.loadoutStatValue - os.loadoutStatValue : 0,
-                  zs = FC.has(ss) ? Es < 0 : Es > 0,
-                  ps = ts === Ps;
-                return (0, vs.jsxs)("td", {
-                  className: hs()({
-                    Current: ts + 1 === Ps,
-                    Next: ps,
-                    Gain: zs,
-                    Owned: ts < Ps
-                  }),
-                  children: [ps && zs && (0, vs.jsx)("span", {
-                    className: "LoadoutGainArrow",
-                    "aria-hidden": "true",
-                    children: Es < 0 ? "\u25bc" : "\u25b2"
-                  }), ks ? cC(ks) : "-"]
-                }, ts)
-              }))]
-            }, ss)
-          }))
-        })]
-      })
-    }
-
-    function RC(ss) {
-      let {
-        view: Cs,
-        controller: ts,
-        slot: ks,
-        option: os
-      } = ss;
-      const {
-        t: Es
-      } = (0, xs.F)(), Ps = Cs.loadout, Os = os.loadoutOptionOwnedTier, zs = os.loadoutOptionTiers.length, hs = ks.loadoutSlotEquippedId === os.loadoutOptionId, ps = Os < zs ? os.loadoutOptionTiers[Os].loadoutTierCost : null, Ds = null !== ps && oC(Ps, ps), qs = os.loadoutOptionId, Hs = vC();
-      return (0, vs.jsxs)(vs.Fragment, {
-        children: [(0, vs.jsx)(gC, {
-          icon: os.loadoutOptionIcon,
-          name: os.loadoutOptionName,
-          status: 0 === Os ? Es(`${ls}:loadoutLocked`) : zs > 1 ? Es(`${ls}:loadoutTier`, {
-            tier: (0, CC.T)(Os)
-          }) : null,
-          locked: 0 === Os,
-          equipped: hs
-        }), (0, vs.jsx)("p", {
-          className: "BoardDescription",
-          children: os.loadoutOptionDescription
-        }), (0, vs.jsx)(KC, {
-          option: os
-        }), (0, vs.jsxs)("div", {
-          ref: Hs("act", qs),
-          className: "BoardActions",
-          children: [null !== ps && (0, vs.jsxs)("div", {
-            className: "LoadoutBuy",
-            children: [(0, vs.jsx)(BC, {
-              cost: ps,
-              loadout: Ps
-            }), (0, vs.jsx)(fs.h, {
-              disabled: !Ds || Cs.pending,
-              onClick: () => {
-                ts.act(0 === Os ? "loadoutUnlock" : "loadoutUpgrade", qs)
-              },
-              children: 0 === Os ? Es(`${ls}:loadoutUnlock`) : Es(`${ls}:loadoutUpgrade`, {
-                tier: (0, CC.T)(Os + 1)
-              })
-            })]
-          }), null === ps && zs > 1 && (0, vs.jsx)("span", {
-            className: "BoardHint",
-            children: Es(`${ls}:loadoutMaxed`)
-          }), Os > 0 && !hs && (0, vs.jsx)(fs.c, {
-            disabled: Cs.pending,
-            onClick: () => {
-              ts.act("loadoutEquip", qs)
-            },
-            children: Es(`${ls}:loadoutEquip`)
-          })]
-        })]
-      })
-    }
-
-    function LC(ss) {
-      let {
-        view: Cs,
-        controller: ts,
-        perk: ks
-      } = ss;
-      const {
-        t: os
-      } = (0, xs.F)(), Es = Cs.loadout, Ps = OC(Es), Os = ks.loadoutPerkId, zs = vC();
-      return (0, vs.jsxs)(vs.Fragment, {
-        children: [(0, vs.jsx)(gC, {
-          icon: ks.loadoutPerkIcon,
-          name: ks.loadoutPerkName,
-          status: ks.loadoutPerkOwned ? null : os(`${ls}:loadoutLocked`),
-          locked: !ks.loadoutPerkOwned,
-          equipped: ks.loadoutPerkEquipped
-        }), (0, vs.jsx)("p", {
-          className: "BoardDescription",
-          children: ks.loadoutPerkDescription
-        }), (0, vs.jsxs)("div", {
-          ref: zs("act", Os),
-          className: "BoardActions",
-          children: [!ks.loadoutPerkOwned && (0, vs.jsxs)("div", {
-            className: "LoadoutBuy",
-            children: [(0, vs.jsx)(BC, {
-              cost: ks.loadoutPerkCost,
-              loadout: Es
-            }), (0, vs.jsx)(fs.h, {
-              disabled: !oC(Es, ks.loadoutPerkCost) || Cs.pending,
-              onClick: () => {
-                ts.act("loadoutUnlock", Os)
-              },
-              children: os(`${ls}:loadoutUnlock`)
-            })]
-          }), ks.loadoutPerkOwned && !ks.loadoutPerkEquipped && (0, vs.jsx)(fs.c, {
-            disabled: Ps || Cs.pending,
-            onClick: () => {
-              ts.act("loadoutEquip", Os)
-            },
-            children: os(`${ls}:loadoutEquip`)
-          }), ks.loadoutPerkOwned && !ks.loadoutPerkEquipped && Ps && (0, vs.jsx)("span", {
-            className: "BoardHint",
-            children: os(`${ls}:loadoutSocketsFullHint`)
-          }), ks.loadoutPerkEquipped && (0, vs.jsx)(fs.P, {
-            disabled: Cs.pending,
-            onClick: () => {
-              ts.act("loadoutUnequip", Os)
-            },
-            children: os(`${ls}:loadoutUnequip`)
-          })]
-        })]
-      })
-    }
-
-    function gC(ss) {
-      let {
-        icon: Cs,
-        name: ts,
-        status: ks,
-        locked: os,
-        equipped: Es
-      } = ss;
-      const {
-        t: Ps
-      } = (0, xs.F)();
-      return (0, vs.jsxs)(Rs, {
-        icon: (0, vs.jsx)(as, {
-          itemName: Cs
-        }),
-        name: ts,
-        children: [null !== ks && (0, vs.jsx)("span", {
-          className: hs()("LoadoutStatusText", {
-            Locked: os
-          }),
-          children: ks
-        }), Es && (0, vs.jsx)("span", {
-          className: "BoardBadge",
-          children: Ps(`${ls}:loadoutEquippedBadge`)
-        })]
-      })
-    }
-
-    function UC(ss) {
-      let {
-        view: Cs,
-        controller: ts
-      } = ss;
-      const ks = Cs.loadout;
-      if ("loadoutPerks" === Cs.slot) {
-        const ss = ks.loadoutPerks.find((ss => ss.loadoutPerkId === Cs.selectedId));
-        return (0, vs.jsx)("section", {
-          className: "BoardDetail",
-          children: ss && (0, vs.jsx)(LC, {
-            view: Cs,
-            controller: ts,
-            perk: ss
-          })
-        })
-      }
-      const os = PC(ks, Cs.slot),
-        Es = os.loadoutSlotOptions.find((ss => ss.loadoutOptionId === Cs.selectedId));
-      return (0, vs.jsx)("section", {
-        className: "BoardDetail",
-        children: Es && (0, vs.jsx)(RC, {
-          view: Cs,
-          controller: ts,
-          slot: os,
-          option: Es
-        })
-      })
-    }
-
-    function yC(ss) {
-      let {
-        view: Cs,
-        controller: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, xs.F)(), os = Cs.loadout, Es = vC();
-      return (0, vs.jsxs)("nav", {
-        className: "LoadoutKit",
-        "aria-label": ks(`${ls}:loadoutKit`),
-        children: [os.loadoutSlots.map((ss => {
-          const os = ss.loadoutSlotOptions.find((Cs => Cs.loadoutOptionId === ss.loadoutSlotEquippedId));
-          return (0, vs.jsxs)("button", {
-            ref: Es("section", ss.loadoutSlotKind),
-            type: "button",
-            className: hs()("LoadoutKitSlot", {
-              Selected: Cs.slot === ss.loadoutSlotKind
-            }),
-            onClick: () => {
-              ts.selectSlot(ss.loadoutSlotKind)
-            },
-            children: [(0, vs.jsx)("span", {
-              className: "LoadoutKitIcon",
-              children: os && (0, vs.jsx)(as, {
-                itemName: os.loadoutOptionIcon
-              })
-            }), (0, vs.jsxs)("span", {
-              className: "LoadoutKitText",
-              children: [(0, vs.jsxs)("span", {
-                className: "LoadoutKitTop",
-                children: [(0, vs.jsx)("span", {
-                  className: "LoadoutKitLabel",
-                  children: ks(SC[ss.loadoutSlotKind])
-                }), os && (0, vs.jsx)(tC.e, {
-                  owned: os.loadoutOptionOwnedTier,
-                  total: os.loadoutOptionTiers.length
-                })]
-              }), (0, vs.jsx)("span", {
-                className: "LoadoutKitName",
-                children: null === os || void 0 === os ? void 0 : os.loadoutOptionName
-              })]
-            })]
-          }, ss.loadoutSlotKind)
-        })), (0, vs.jsx)(WC, {
-          view: Cs,
-          controller: ts
-        })]
-      })
-    }
-
-    function WC(ss) {
-      let {
-        view: Cs,
-        controller: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, xs.F)(), os = Cs.loadout, Es = os.loadoutPerks.filter((ss => ss.loadoutPerkEquipped)), Ps = vC();
-      return (0, vs.jsxs)("button", {
-        ref: Ps("section", "loadoutPerks"),
-        type: "button",
-        className: hs()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === Cs.slot
-        }),
-        onClick: () => {
-          ts.selectSlot("loadoutPerks")
-        },
-        children: [(0, vs.jsxs)("span", {
-          className: "LoadoutKitTop",
-          children: [(0, vs.jsx)("span", {
-            className: "LoadoutKitLabel",
-            children: ks(SC.loadoutPerks)
-          }), (0, vs.jsx)("span", {
-            className: "LoadoutPerkCount",
-            children: ks(`${ls}:loadoutPerkCount`, {
-              equipped: String(Es.length),
-              max: String(os.loadoutMaxPerks)
-            })
-          })]
-        }), (0, vs.jsx)("span", {
-          className: "LoadoutSockets",
-          children: Array.from({
-            length: os.loadoutMaxPerks
-          }, ((ss, Cs) => {
-            const ts = Es[Cs];
-            return (0, vs.jsxs)("span", {
-              className: hs()("LoadoutSocket", {
-                Filled: ts,
-                Empty: !ts
-              }),
-              children: [(0, vs.jsx)("span", {
-                className: "LoadoutSocketWell",
-                children: ts && (0, vs.jsx)(as, {
-                  itemName: ts.loadoutPerkIcon
-                })
-              }), (0, vs.jsx)("span", {
-                className: "LoadoutSocketName",
-                children: ts ? ts.loadoutPerkName : ks(`${ls}:loadoutPerkSocketEmpty`)
-              })]
-            }, Cs)
-          }))
-        })]
-      })
-    }
-
-    function iC(ss) {
-      let {
-        icon: Cs,
-        name: ts,
-        selected: ks,
-        equipped: os,
-        locked: Es,
-        ownedTier: Ps,
-        tiers: Os,
-        buttonRef: zs,
-        onSelect: hs
-      } = ss;
-      const {
-        t: ps
-      } = (0, xs.F)();
-      return (0, vs.jsxs)(Ks, {
-        icon: (0, vs.jsx)(as, {
-          itemName: Cs
-        }),
-        name: ts,
-        selected: ks,
-        locked: Es,
-        buttonRef: zs,
-        onSelect: hs,
-        children: [os && (0, vs.jsx)("span", {
-          className: "BoardBadge",
-          children: ps(`${ls}:loadoutEquippedBadge`)
-        }), Es && (0, vs.jsx)("span", {
-          className: "BoardBadge Muted",
-          children: ps(`${ls}:loadoutLocked`)
-        }), !Es && (0, vs.jsx)(tC.e, {
-          owned: Ps,
-          total: Os
-        })]
-      })
-    }
-
-    function rC(ss) {
-      let {
-        view: Cs,
-        controller: ts
-      } = ss;
-      const ks = Cs.loadout,
-        os = vC();
-      if ("loadoutPerks" === Cs.slot) return (0, vs.jsx)("div", {
-        className: "BoardTiles",
-        children: ks.loadoutPerks.map((ss => (0, vs.jsx)(iC, {
-          icon: ss.loadoutPerkIcon,
-          name: ss.loadoutPerkName,
-          selected: Cs.selectedId === ss.loadoutPerkId,
-          equipped: ss.loadoutPerkEquipped,
-          locked: !ss.loadoutPerkOwned,
-          ownedTier: 0,
-          tiers: 0,
-          buttonRef: os("Uq", ss.loadoutPerkId),
-          onSelect: () => {
-            ts.select(ss.loadoutPerkId)
-          }
-        }, ss.loadoutPerkId)))
-      });
-      const Es = PC(ks, Cs.slot);
-      return (0, vs.jsx)("div", {
-        className: "BoardTiles",
-        children: Es.loadoutSlotOptions.map((ss => (0, vs.jsx)(iC, {
-          icon: ss.loadoutOptionIcon,
-          name: ss.loadoutOptionName,
-          selected: Cs.selectedId === ss.loadoutOptionId,
-          equipped: Es.loadoutSlotEquippedId === ss.loadoutOptionId,
-          locked: 0 === ss.loadoutOptionOwnedTier,
-          ownedTier: ss.loadoutOptionOwnedTier,
-          tiers: ss.loadoutOptionTiers.length,
-          buttonRef: os("Uq", ss.loadoutOptionId),
-          onSelect: () => {
-            ts.select(ss.loadoutOptionId)
-          }
-        }, ss.loadoutOptionId)))
-      })
-    }
-
-    function ZC(ss) {
-      let {
-        loadout: Cs
-      } = ss;
-      return (0, vs.jsx)(Ls, {
-        coins: Cs.loadoutCoins,
-        children: Cs.loadoutHeldParts.filter((ss => ss.loadoutHeldPartAmount > 0)).map((ss => (0, vs.jsx)(Bs, {
-          itemName: ss.loadoutHeldPartItem,
-          amount: ss.loadoutHeldPartAmount
-        }, ss.loadoutHeldPartCurrency)))
-      })
-    }
-
-    function QC(ss) {
-      let {
-        controller: Cs
-      } = ss;
-      const ts = (0, ps.g)(HC, Cs.getSnapshot()),
-        {
-          t: ks
-        } = (0, xs.F)();
-      if (null === ts.loadout) return null;
-      const os = ts.notice;
-      return (0, vs.jsx)(GC, {
-        view: ts,
-        onDismiss: Cs.dismiss,
-        children: (0, vs.jsxs)(Gs, {
-          open: ts.open,
-          onDismiss: Cs.dismiss,
-          title: ks(`${ls}:loadoutTitle`),
-          className: "ContainmentLoadoutPanel",
-          headerExtra: (0, vs.jsx)(ZC, {
-            loadout: ts.loadout
-          }),
-          statusRefused: null === os || void 0 === os ? void 0 : os.loadoutNoticeRefused,
-          status: (0, vs.jsxs)(vs.Fragment, {
-            children: [(0, vs.jsx)("span", {
-              className: "LoadoutRadioBadge",
-              children: ks(`${ls}:loadoutRadioBadge`)
-            }), null !== os && ks(`${ls}:${os.loadoutNoticeKey}`, {
-              name: os.loadoutNoticeName,
-              tier: (0, CC.T)(os.loadoutNoticeTier),
-              max: String(ts.loadout.loadoutMaxPerks)
-            })]
-          }),
-          children: [(0, vs.jsx)(yC, {
-            view: ts,
-            controller: Cs
-          }), (0, vs.jsx)(rC, {
-            view: ts,
-            controller: Cs
-          }), (0, vs.jsx)(UC, {
-            view: ts,
-            controller: Cs
-          })]
-        })
-      })
-    }
-
-    function JC(ss, Cs, ts) {
-      const ks = ss.locatorEntries.find((ss => ss.locatorEntryId === ts));
-      if (!ks) return null;
-      const os = ks.locatorEntryName;
-      if ("locatorDisarm" === Cs) return ks.locatorEntryArmed ? {
-        board: IC(ss, null),
-        notice: YC("locatorNoticeDisarmed", os)
-      } : null;
-      if ("locatorArm" === Cs) return ks.locatorEntryOwned && !ks.locatorEntryArmed ? {
-        board: IC(ss, ts),
-        notice: YC("locatorNoticeArmed", os)
-      } : null;
-      if (ks.locatorEntryOwned || ss.locatorCoins < ks.locatorEntryPrice) return null;
-      const Es = IC({
-        ...ss,
-        locatorCoins: ss.locatorCoins - ks.locatorEntryPrice
-      }, ts);
-      return {
-        board: {
-          ...Es,
-          locatorEntries: Es.locatorEntries.map((ss => ss.locatorEntryId === ts ? {
-            ...ss,
-            locatorEntryOwned: !0
-          } : ss))
-        },
-        notice: YC("locatorNoticeBought", os)
-      }
-    }
-
-    function IC(ss, Cs) {
-      return {
-        ...ss,
-        locatorEntries: ss.locatorEntries.map((ss => {
-          const ts = ss.locatorEntryId === Cs;
-          return ss.locatorEntryArmed === ts ? ss : {
-            ...ss,
-            locatorEntryArmed: ts
-          }
-        }))
-      }
-    }
-
-    function YC(ss, Cs) {
-      return {
-        locatorNoticeKey: ss,
-        locatorNoticeRefused: !1,
-        locatorNoticeName: Cs
-      }
-    }
-    const dC = "containmentLocatorView";
-    class eC extends kC {
-      constructor(ss, Cs, ts, ks) {
-        super(ss, Cs, ts, ks, ((ss, Cs) => ({
-          messageType: "containmentLocatorAction",
-          data: {
-            locatorAction: ss,
-            locatorAnomalyId: Cs
-          }
-        })), JC), this.snapshot = this.buildSnapshot()
-      }
-      messageOpens(ss) {
-        return ss.locatorMessageOpens
-      }
-      messageNotice(ss) {
-        return ss.locatorNotice
-      }
-      openingSelection(ss) {
-        var Cs;
-        const ts = ss.locatorEntries;
-        return (null !== (Cs = ts.find((ss => ss.locatorEntryArmed))) && void 0 !== Cs ? Cs : ts[0]).locatorEntryId
-      }
-      buildSnapshot() {
-        return {
-          open: this.open,
-          locators: this.board,
-          selectedId: this.selectedId,
-          pending: this.requests.isPending(),
-          notice: this.notice
-        }
-      }
-    }
-    const NC = {
-        locatorContained: `${ls}:locatorFlavourContained`,
-        locatorEncountered: `${ls}:locatorFlavourEncountered`,
-        locatorUnseen: `${ls}:locatorFlavourUnseen`
-      },
-      mC = {
-        codexAnyDifficulty: null,
-        codexNormalOnly: `${ls}:locatorAttunedNormal`,
-        codexHardOnly: `${ls}:locatorAttunedHard`
-      };
-
-    function jC() {
-      return (0, vs.jsx)(vs.Fragment, {
-        children: Array.from({
-          length: 5
-        }, ((ss, Cs) => (0, vs.jsx)("span", {
-          className: "LocatorFly",
-          children: (0, vs.jsx)("img", {
-            src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
-            alt: "",
-            draggable: !1
-          })
-        }, Cs)))
-      })
-    }
-
-    function st(ss) {
-      let {
-        entry: Cs
-      } = ss;
-      const {
-        t: ts
-      } = (0, xs.F)();
-      return Cs.locatorEntryArmed ? (0, vs.jsx)("span", {
-        className: "BoardBadge Armed",
-        children: ts(`${ls}:locatorArmedBadge`)
-      }) : Cs.locatorEntryOwned ? (0, vs.jsx)("span", {
-        className: "BoardBadge",
-        children: ts(`${ls}:locatorOwnedBadge`)
-      }) : null
-    }
-
-    function Ct(ss) {
-      let {
-        entry: Cs,
-        coins: ts,
-        inTile: ks = !1
-      } = ss;
-      return (0, vs.jsx)(Bs, {
-        itemName: Vs,
-        amount: Cs.locatorEntryPrice,
-        hO: ts,
-        inTile: ks
-      })
-    }
-
-    function tt(ss) {
-      let {
-        view: Cs,
-        controller: ts,
-        entry: ks
-      } = ss;
-      const {
-        t: os
-      } = (0, xs.F)(), Es = ks.locatorEntryId, Ps = Cs.locators.locatorEntries.find((ss => ss.locatorEntryArmed && ss !== ks));
-      return (0, vs.jsxs)("div", {
-        className: "BoardActions",
-        children: [ks.locatorEntryArmed && (0, vs.jsx)(fs.P, {
-          disabled: Cs.pending,
-          onClick: () => {
-            ts.act("locatorDisarm", Es)
+            }) : ((0, Yb.c)(Lb).catch((bb => {
+              console.error("Failed to copy text:", bb)
+            })), Ab())
           },
-          children: os(`${ls}:locatorDisarm`)
-        }), ks.locatorEntryOwned && !ks.locatorEntryArmed && (0, vs.jsx)(fs.c, {
-          disabled: Cs.pending,
-          onClick: () => {
-            ts.act("locatorArm", Es)
-          },
-          children: os(`${ls}:locatorArm`)
-        }), !ks.locatorEntryOwned && (0, vs.jsxs)("div", {
-          className: "LocatorBuy",
-          children: [(0, vs.jsx)(Ct, {
-            entry: ks,
-            coins: Cs.locators.locatorCoins
-          }), (0, vs.jsx)(fs.h, {
-            disabled: Cs.locators.locatorCoins < ks.locatorEntryPrice || Cs.pending,
-            onClick: () => {
-              ts.act("locatorBuy", Es)
-            },
-            children: os(`${ls}:locatorBuy`)
-          })]
-        }), Ps && !ks.locatorEntryArmed && (0, vs.jsx)("span", {
-          className: "BoardHint",
-          children: os(`${ls}:locatorReplacesHint`, {
-            name: Ps.locatorEntryName
-          })
+          disabled: mb,
+          children: mb ? fb("general:copied") : Fb ? Qb : fb("general:copy")
         })]
       })
     }
-
-    function kt(ss) {
-      let {
-        entry: Cs
-      } = ss;
-      return "locatorUnseen" === Cs.locatorEntryStanding ? (0, vs.jsx)(as, {
-        itemName: "Compass"
-      }) : (0, vs.jsx)(Fs, {
-        anomalyId: Cs.locatorEntryId,
-        caught: "locatorContained" === Cs.locatorEntryStanding
-      })
-    }
-
-    function ot(ss) {
-      let {
-        view: Cs,
-        controller: ts,
-        entry: ks
-      } = ss;
-      const {
-        t: os
-      } = (0, xs.F)(), Es = mC[ks.locatorEntryDifficulty];
-      return (0, vs.jsxs)("section", {
-        className: "BoardDetail",
-        children: [(0, vs.jsxs)("div", {
-          className: hs()("LocatorLabel", {
-            Armed: ks.locatorEntryArmed
-          }),
-          children: [(0, vs.jsx)(Rs, {
-            icon: (0, vs.jsx)(kt, {
-              entry: ks
-            }),
-            name: os(`${ls}:locatorName`, {
-              name: ks.locatorEntryName
-            }),
-            children: (0, vs.jsx)(st, {
-              entry: ks
-            })
-          }), (0, vs.jsx)("p", {
-            className: "BoardDescription",
-            children: os(ks.locatorEntryArmed ? `${ls}:locatorFlavourArmed` : NC[ks.locatorEntryStanding])
-          }), null !== Es && (0, vs.jsx)("p", {
-            className: "LocatorAttuned",
-            children: os(Es)
-          }), (0, vs.jsx)("p", {
-            className: "BoardDescription LocatorUsage",
-            children: os(`${ls}:locatorUsage`)
-          })]
-        }), (0, vs.jsx)(tt, {
-          view: Cs,
-          controller: ts,
-          entry: ks
-        })]
-      })
-    }
-
-    function Et(ss) {
-      let {
-        controller: Cs
-      } = ss;
-      const ts = (0, ps.g)(dC, Cs.getSnapshot()),
-        {
-          t: ks
-        } = (0, xs.F)(),
-        os = ts.locators;
-      if (null === os) return null;
-      const Es = os.locatorEntries.find((ss => ss.locatorEntryId === ts.selectedId)),
-        Ps = ts.notice;
-      return (0, vs.jsxs)(Gs, {
-        open: ts.open,
-        onDismiss: Cs.dismiss,
-        title: ks(`${ls}:locatorTitle`),
-        className: "ContainmentLocatorPanel",
-        decor: (0, vs.jsx)(jC, {}),
-        headerExtra: (0, vs.jsx)(Ls, {
-          coins: os.locatorCoins
-        }),
-        statusRefused: null === Ps || void 0 === Ps ? void 0 : Ps.locatorNoticeRefused,
-        status: (0, vs.jsxs)(vs.Fragment, {
-          children: [(0, vs.jsx)("span", {
-            className: "LocatorKeeperBadge",
-            children: ks(`${ls}:locatorKeeperName`)
-          }), null !== Ps && ks(`${ls}:${Ps.locatorNoticeKey}`, {
-            name: Ps.locatorNoticeName
-          })]
-        }),
-        children: [(0, vs.jsx)("div", {
-          className: "BoardTiles",
-          children: os.locatorEntries.map((ss => (0, vs.jsxs)(Ks, {
-            icon: (0, vs.jsx)(kt, {
-              entry: ss
-            }),
-            name: ss.locatorEntryName,
-            selected: ss === Es,
-            locked: !1,
-            className: hs()("LocatorTag", {
-              Armed: ss.locatorEntryArmed
-            }),
-            onSelect: () => {
-              Cs.select(ss.locatorEntryId)
-            },
-            children: [(0, vs.jsx)(st, {
-              entry: ss
-            }), !ss.locatorEntryOwned && (0, vs.jsx)(Ct, {
-              entry: ss,
-              coins: os.locatorCoins,
-              inTile: !0
-            })]
-          }, ss.locatorEntryId)))
-        }), (0, vs.jsx)(ot, {
-          view: ts,
-          controller: Cs,
-          entry: Es
-        })]
-      })
-    }
-
-    function Pt(ss) {
-      let {
-        loadout: Cs,
-        codex: ts,
-        locator: ks
-      } = ss;
-      return (0, vs.jsxs)(vs.Fragment, {
-        children: [(0, vs.jsx)(QC, {
-          controller: Cs
-        }), (0, vs.jsx)(sC, {
-          controller: ts
-        }), (0, vs.jsx)(Et, {
-          controller: ks
-        })]
-      })
-    }
-    var Ot = ts(41608);
-    class zt {
-      constructor(ss) {
-        this.sendMessageToServer = ss, this.replyTimer = null, this.listeners = new Set
+  },
+  37012: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      DevPhoneTestOverlay: () => Zb
+    });
+    var Yb = Qb(73),
+      Vb = (bb => (bb[bb.Border = -1] = "Border", bb[bb.Data = 0] = "Data", bb[bb.Function = 1] = "Function", bb[bb.Position = 2] = "Position", bb[bb.Timing = 3] = "Timing", bb[bb.Alignment = 4] = "Alignment", bb))(Vb || {});
+    const Hb = [1, 0],
+      Sb = [2, 3],
+      rb = [3, 2],
+      fb = {
+        L: [0, 1],
+        M: Hb,
+        Q: Sb,
+        H: rb
+      },
+      mb = /^\d*$/,
+      Ab = /^[A-Z0-9 $%*+./:-]*$/,
+      Fb = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      wb = 1,
+      Xb = 40,
+      Gb = [
+        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
+        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
+        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
+        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
+      ],
+      Tb = [
+        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
+        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
+        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
+        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
+      ];
+    class kb {
+      constructor(bb, Lb, Qb, Yb) {
+        if (this.version = bb, this.ecc = Lb, bb < wb || bb > Xb) throw new RangeError("Version value out of range");
+        if (Yb < -1 || Yb > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * bb + 17;
+        const Vb = Array.from({
+          length: this.size
+        }).fill(!1);
+        for (let Sb = 0; Sb < this.size; Sb++) this.modules.push(Vb.slice()), this.types.push(Vb.map((() => 0)));
+        this.drawFunctionPatterns();
+        const Hb = this.addEccAndInterleave(Qb);
+        if (this.drawCodewords(Hb), -1 === Yb) {
+          let bb = 1e9;
+          for (let Lb = 0; Lb < 8; Lb++) {
+            this.applyMask(Lb), this.drawFormatBits(Lb);
+            const Qb = this.getPenaltyScore();
+            Qb < bb && (Yb = Lb, bb = Qb), this.applyMask(Lb)
+          }
+        }
+        this.mask = Yb, this.applyMask(Yb), this.drawFormatBits(Yb)
       }
-      isPending() {
-        return null !== this.replyTimer
+      size;
+      mask;
+      modules = [];
+      types = [];
+      getModule(bb, Lb) {
+        return bb >= 0 && bb < this.size && Lb >= 0 && Lb < this.size && this.modules[Lb][bb]
       }
-      send(ss, Cs) {
-        return !this.isPending() && (this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, Cs(), this.notify()
-        }), Ot.d), this.sendMessageToServer(ss), this.notify(), !0)
+      drawFunctionPatterns() {
+        for (let Qb = 0; Qb < this.size; Qb++) this.setFunctionModule(6, Qb, Qb % 2 === 0, Vb.Timing), this.setFunctionModule(Qb, 6, Qb % 2 === 0, Vb.Timing);
+        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
+        const bb = this.getAlignmentPatternPositions(),
+          Lb = bb.length;
+        for (let Qb = 0; Qb < Lb; Qb++)
+          for (let Yb = 0; Yb < Lb; Yb++) 0 === Qb && 0 === Yb || 0 === Qb && Yb === Lb - 1 || Qb === Lb - 1 && 0 === Yb || this.drawAlignmentPattern(bb[Qb], bb[Yb]);
+        this.drawFormatBits(0), this.drawVersion()
       }
-      settle() {
-        return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
+      drawFormatBits(bb) {
+        const Lb = this.ecc[1] << 3 | bb;
+        let Qb = Lb;
+        for (let Vb = 0; Vb < 10; Vb++) Qb = Qb << 1 ^ 1335 * (Qb >>> 9);
+        const Yb = 21522 ^ (Lb << 10 | Qb);
+        for (let Vb = 0; Vb <= 5; Vb++) this.setFunctionModule(8, Vb, ab(Yb, Vb));
+        this.setFunctionModule(8, 7, ab(Yb, 6)), this.setFunctionModule(8, 8, ab(Yb, 7)), this.setFunctionModule(7, 8, ab(Yb, 8));
+        for (let Vb = 9; Vb < 15; Vb++) this.setFunctionModule(14 - Vb, 8, ab(Yb, Vb));
+        for (let Vb = 0; Vb < 8; Vb++) this.setFunctionModule(this.size - 1 - Vb, 8, ab(Yb, Vb));
+        for (let Vb = 8; Vb < 15; Vb++) this.setFunctionModule(8, this.size - 15 + Vb, ab(Yb, Vb));
+        this.setFunctionModule(8, this.size - 8, !0)
       }
-      subscribe(ss) {
-        return this.listeners.add(ss), () => {
-          this.listeners.delete(ss)
+      drawVersion() {
+        if (this.version < 7) return;
+        let bb = this.version;
+        for (let Qb = 0; Qb < 12; Qb++) bb = bb << 1 ^ 7973 * (bb >>> 11);
+        const Lb = this.version << 12 | bb;
+        for (let Qb = 0; Qb < 18; Qb++) {
+          const bb = ab(Lb, Qb),
+            Yb = this.size - 11 + Qb % 3,
+            Vb = Math.floor(Qb / 3);
+          this.setFunctionModule(Yb, Vb, bb), this.setFunctionModule(Vb, Yb, bb)
         }
       }
-      dispose() {
-        this.settle(), this.listeners.clear()
+      drawFinderPattern(bb, Lb) {
+        for (let Qb = -4; Qb <= 4; Qb++)
+          for (let Yb = -4; Yb <= 4; Yb++) {
+            const Hb = Math.max(Math.abs(Yb), Math.abs(Qb)),
+              Sb = bb + Yb,
+              rb = Lb + Qb;
+            Sb >= 0 && Sb < this.size && rb >= 0 && rb < this.size && this.setFunctionModule(Sb, rb, 2 !== Hb && 4 !== Hb, Vb.Position)
+          }
       }
-      notify() {
-        for (const ss of this.listeners) ss()
+      drawAlignmentPattern(bb, Lb) {
+        for (let Qb = -2; Qb <= 2; Qb++)
+          for (let Yb = -2; Yb <= 2; Yb++) this.setFunctionModule(bb + Yb, Lb + Qb, 1 !== Math.max(Math.abs(Yb), Math.abs(Qb)), Vb.Alignment)
       }
-    }
-    var ht = ts(41708);
-    const pt = new Map([
-      ["npc_general", wC],
-      ["npc_tentacle_guy", ht]
-    ]);
-
-    function xt(ss) {
-      const Cs = pt.get(ss);
-      if (void 0 === Cs) return null;
-      const ts = document.createElement("img");
-      return ts.src = Cs, ts.alt = "", ts.draggable = !1, ts.style.imageRendering = "pixelated", ts
-    }
-    const Dt = function() {
-      let ss, Cs = !1,
-        ts = null,
-        zs = null;
-      const hs = [],
-        ps = ss => {
-          for (const Cs of hs) Cs !== ss && Cs.close();
-          (0, Os.F)()
-        },
-        xs = ss => {
-          ss && (0, Os.r)()
-        },
-        Ds = new zt((Cs => {
-          ss.sendMessageToServer(Cs.messageType, Cs.data)
-        })),
-        qs = new TC((ss => {
-          Ps.j.vx(HC, ss, !0)
-        }), ps, xs, Ds),
-        fs = new ys((ss => {
-          Ps.j.vx(Us, ss, !0)
-        }), ps, xs),
-        Hs = new eC((ss => {
-          Ps.j.vx(dC, ss, !0)
-        }), ps, xs, Ds);
-      hs.push(qs, fs, Hs);
-      return {
-        onCreate: Cs => {
-          ss = Cs, ts = (0, Os.S)(null, {
-            content: (0, ks.createElement)(Pt, {
-              loadout: qs,
-              codex: fs,
-              locator: Hs
-            }),
-            onClose: () => {
-              for (const ss of hs) ss.close()
+      setFunctionModule(bb, Lb, Qb) {
+        let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Vb.Function;
+        this.modules[Lb][bb] = Qb, this.types[Lb][bb] = Yb
+      }
+      addEccAndInterleave(bb) {
+        const Lb = this.version,
+          Qb = this.ecc;
+        if (bb.length !== jb(Lb, Qb)) throw new RangeError("Invalid argument");
+        const Yb = Tb[Qb[0]][Lb],
+          Vb = Gb[Qb[0]][Lb],
+          Hb = Math.floor(ob(Lb) / 8),
+          Sb = Yb - Hb % Yb,
+          rb = Math.floor(Hb / Yb),
+          fb = [],
+          mb = function(bb) {
+            if (bb < 1 || bb > 255) throw new RangeError("Degree out of range");
+            const Lb = [];
+            for (let Yb = 0; Yb < bb - 1; Yb++) Lb.push(0);
+            Lb.push(1);
+            let Qb = 1;
+            for (let Yb = 0; Yb < bb; Yb++) {
+              for (let bb = 0; bb < Lb.length; bb++) Lb[bb] = Eb(Lb[bb], Qb), bb + 1 < Lb.length && (Lb[bb] ^= Lb[bb + 1]);
+              Qb = Eb(Qb, 2)
             }
-          }), zs = (0, Es.h)(xt)
-        },
-        onReceivedMessageFromServer: (ss, Cs) => {
-          "containmentLoadout" === ss ? qs.sD(Cs) : "containmentLoadoutClose" === ss ? qs.isOpen() && (qs.close(), (0, Os.o)()) : "containmentCodex" === ss ? fs.sD(Cs) : "containmentLocator" === ss && Hs.sD(Cs)
-        },
-        kD: () => {
-          Cs || os.c.get("loadingOverlayVisible") || (Cs = !0, ss.sendMessageToServer("containmentEntered", null))
-        },
-        onClose: () => {
-          var ss, Cs;
-          null === (ss = ts) || void 0 === ss || ss(), ts = null, null === (Cs = zs) || void 0 === Cs || Cs(), zs = null;
-          for (const ts of hs) ts.dispose();
-          Ds.dispose()
+            return Lb
+          }(Vb);
+        for (let Fb = 0, wb = 0; Fb < Yb; Fb++) {
+          const Lb = bb.slice(wb, wb + rb - Vb + (Fb < Sb ? 0 : 1));
+          wb += Lb.length;
+          const Qb = Ib(Lb, mb);
+          Fb < Sb && Lb.push(0), fb.push(Lb.concat(Qb))
+        }
+        const Ab = [];
+        for (let Fb = 0; Fb < fb[0].length; Fb++) fb.forEach(((bb, Lb) => {
+          (Fb !== rb - Vb || Lb >= Sb) && Ab.push(bb[Fb])
+        }));
+        return Ab
+      }
+      drawCodewords(bb) {
+        if (bb.length !== Math.floor(ob(this.version) / 8)) throw new RangeError("Invalid argument");
+        let Lb = 0;
+        for (let Qb = this.size - 1; Qb >= 1; Qb -= 2) {
+          6 === Qb && (Qb = 5);
+          for (let Yb = 0; Yb < this.size; Yb++)
+            for (let Vb = 0; Vb < 2; Vb++) {
+              const Hb = Qb - Vb,
+                Sb = 0 === (Qb + 1 & 2) ? this.size - 1 - Yb : Yb;
+              !this.types[Sb][Hb] && Lb < 8 * bb.length && (this.modules[Sb][Hb] = ab(bb[Lb >>> 3], 7 - (7 & Lb)), Lb++)
+            }
         }
       }
-    }
-  },
-  42588: (ss, Cs, ts) => {
-    var ks = {
-      "./breach-zero-uncaught.webp": 42595,
-      "./breach-zero.webp": 42604,
-      "./brood-father-uncaught.webp": 42610,
-      "./brood-father.webp": 42612,
-      "./carousel-uncaught.webp": 42617,
-      "./carousel.webp": 42619,
-      "./deadlock-uncaught.webp": 42626,
-      "./deadlock.webp": 42631,
-      "./doom-warlord-uncaught.webp": 42637,
-      "./doom-warlord.webp": 42642,
-      "./frost-revenant-uncaught.webp": 42649,
-      "./frost-revenant.webp": 42658,
-      "./hollow-choir-uncaught.webp": 42660,
-      "./hollow-choir.webp": 42662,
-      "./magma-warden-uncaught.webp": 42669,
-      "./magma-warden.webp": 42674,
-      "./patient-zero-uncaught.webp": 42677,
-      "./patient-zero.webp": 42680,
-      "./siege-engine-uncaught.webp": 42685,
-      "./siege-engine.webp": 42693,
-      "./warp-stalker-uncaught.webp": 42695,
-      "./warp-stalker.webp": 42704
-    };
-
-    function os(ss) {
-      var Cs = Es(ss);
-      return ts(Cs)
-    }
-
-    function Es(ss) {
-      if (!ts.o(ks, ss)) {
-        var Cs = new Error("Cannot find module '" + ss + "'");
-        throw Cs.code = "MODULE_NOT_FOUND", Cs
+      applyMask(bb) {
+        if (bb < 0 || bb > 7) throw new RangeError("Mask value out of range");
+        for (let Lb = 0; Lb < this.size; Lb++)
+          for (let Qb = 0; Qb < this.size; Qb++) {
+            let Yb;
+            switch (bb) {
+              case 0:
+                Yb = (Qb + Lb) % 2 === 0;
+                break;
+              case 1:
+                Yb = Lb % 2 === 0;
+                break;
+              case 2:
+                Yb = Qb % 3 === 0;
+                break;
+              case 3:
+                Yb = (Qb + Lb) % 3 === 0;
+                break;
+              case 4:
+                Yb = (Math.floor(Qb / 3) + Math.floor(Lb / 2)) % 2 === 0;
+                break;
+              case 5:
+                Yb = Qb * Lb % 2 + Qb * Lb % 3 === 0;
+                break;
+              case 6:
+                Yb = (Qb * Lb % 2 + Qb * Lb % 3) % 2 === 0;
+                break;
+              case 7:
+                Yb = ((Qb + Lb) % 2 + Qb * Lb % 3) % 2 === 0;
+                break;
+              default:
+                throw new Error("Unreachable")
+            }!this.types[Lb][Qb] && Yb && (this.modules[Lb][Qb] = !this.modules[Lb][Qb])
+          }
       }
-      return ks[ss]
+      getPenaltyScore() {
+        let bb = 0;
+        for (let Yb = 0; Yb < this.size; Yb++) {
+          let Lb = !1,
+            Qb = 0;
+          const Vb = [0, 0, 0, 0, 0, 0, 0];
+          for (let Hb = 0; Hb < this.size; Hb++) this.modules[Yb][Hb] === Lb ? (Qb++, 5 === Qb ? bb += 3 : Qb > 5 && bb++) : (this.finderPenaltyAddHistory(Qb, Vb), Lb || (bb += 40 * this.finderPenaltyCountPatterns(Vb)), Lb = this.modules[Yb][Hb], Qb = 1);
+          bb += 40 * this.finderPenaltyTerminateAndCount(Lb, Qb, Vb)
+        }
+        for (let Yb = 0; Yb < this.size; Yb++) {
+          let Lb = !1,
+            Qb = 0;
+          const Vb = [0, 0, 0, 0, 0, 0, 0];
+          for (let Hb = 0; Hb < this.size; Hb++) this.modules[Hb][Yb] === Lb ? (Qb++, 5 === Qb ? bb += 3 : Qb > 5 && bb++) : (this.finderPenaltyAddHistory(Qb, Vb), Lb || (bb += 40 * this.finderPenaltyCountPatterns(Vb)), Lb = this.modules[Hb][Yb], Qb = 1);
+          bb += 40 * this.finderPenaltyTerminateAndCount(Lb, Qb, Vb)
+        }
+        for (let Yb = 0; Yb < this.size - 1; Yb++)
+          for (let Lb = 0; Lb < this.size - 1; Lb++) {
+            const Qb = this.modules[Yb][Lb];
+            Qb === this.modules[Yb][Lb + 1] && Qb === this.modules[Yb + 1][Lb] && Qb === this.modules[Yb + 1][Lb + 1] && (bb += 3)
+          }
+        let Lb = 0;
+        for (const Yb of this.modules) Lb = Yb.reduce(((bb, Lb) => bb + (Lb ? 1 : 0)), Lb);
+        const Qb = this.size * this.size;
+        return bb += 10 * (Math.ceil(Math.abs(20 * Lb - 10 * Qb) / Qb) - 1), bb
+      }
+      getAlignmentPatternPositions() {
+        if (1 === this.version) return [];
+        {
+          const bb = Math.floor(this.version / 7) + 2,
+            Lb = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * bb - 2)),
+            Qb = [6];
+          for (let Yb = this.size - 7; Qb.length < bb; Yb -= Lb) Qb.splice(1, 0, Yb);
+          return Qb
+        }
+      }
+      finderPenaltyCountPatterns(bb) {
+        const Lb = bb[1],
+          Qb = Lb > 0 && bb[2] === Lb && bb[3] === 3 * Lb && bb[4] === Lb && bb[5] === Lb;
+        return (Qb && bb[0] >= 4 * Lb && bb[6] >= Lb ? 1 : 0) + (Qb && bb[6] >= 4 * Lb && bb[0] >= Lb ? 1 : 0)
+      }
+      finderPenaltyTerminateAndCount(bb, Lb, Qb) {
+        return bb && (this.finderPenaltyAddHistory(Lb, Qb), Lb = 0), Lb += this.size, this.finderPenaltyAddHistory(Lb, Qb), this.finderPenaltyCountPatterns(Qb)
+      }
+      finderPenaltyAddHistory(bb, Lb) {
+        0 === Lb[0] && (bb += this.size), Lb.pop(), Lb.unshift(bb)
+      }
     }
-    os.keys = function() {
-      return Object.keys(ks)
-    }, os.resolve = Es, ss.exports = os, os.id = 42588
-  },
-  42595: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
-  },
-  42604: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
-  },
-  42610: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
-  },
-  42612: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/brood-father.e48391955a574c1155fa.webp"
-  },
-  42617: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
-  },
-  42619: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
-  },
-  42626: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
-  },
-  42631: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
-  },
-  42637: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
-  },
-  42642: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
-  },
-  42649: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
-  },
-  42658: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
-  },
-  42660: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
-  },
-  42662: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
-  },
-  42669: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
-  },
-  42674: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
-  },
-  42677: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
-  },
-  42680: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
-  },
-  42685: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
-  },
-  42693: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
-  },
-  42695: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
-  },
-  42704: (ss, Cs, ts) => {
-    ss.exports = ts.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
+
+    function ib(bb, Lb, Qb) {
+      if (Lb < 0 || Lb > 31 || bb >>> Lb !== 0) throw new RangeError("Value out of range");
+      for (let Yb = Lb - 1; Yb >= 0; Yb--) Qb.push(bb >>> Yb & 1)
+    }
+
+    function ab(bb, Lb) {
+      return 0 !== (bb >>> Lb & 1)
+    }
+    class lb {
+      constructor(bb, Lb, Qb) {
+        if (this.mode = bb, this.numChars = Lb, this.bitData = Qb, Lb < 0) throw new RangeError("Invalid argument");
+        this.bitData = Qb.slice()
+      }
+      getData() {
+        return this.bitData.slice()
+      }
+    }
+    const Nb = [1, 10, 12, 14],
+      sb = [2, 9, 11, 13],
+      xb = [4, 8, 16, 16];
+
+    function zb(bb, Lb) {
+      return bb[Math.floor((Lb + 7) / 17) + 1]
+    }
+
+    function Pb(bb) {
+      const Lb = [];
+      for (const Qb of bb) ib(Qb, 8, Lb);
+      return new lb(xb, bb.length, Lb)
+    }
+
+    function gb(bb) {
+      if (!eb(bb)) throw new RangeError("String contains non-numeric characters");
+      const Lb = [];
+      for (let Qb = 0; Qb < bb.length;) {
+        const Yb = Math.min(bb.length - Qb, 3);
+        ib(Number.parseInt(bb.substring(Qb, Qb + Yb), 10), 3 * Yb + 1, Lb), Qb += Yb
+      }
+      return new lb(Nb, bb.length, Lb)
+    }
+
+    function Jb(bb) {
+      if (!Kb(bb)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const Lb = [];
+      let Qb;
+      for (Qb = 0; Qb + 2 <= bb.length; Qb += 2) {
+        let Yb = 45 * Fb.indexOf(bb.charAt(Qb));
+        Yb += Fb.indexOf(bb.charAt(Qb + 1)), ib(Yb, 11, Lb)
+      }
+      return Qb < bb.length && ib(Fb.indexOf(bb.charAt(Qb)), 6, Lb), new lb(sb, bb.length, Lb)
+    }
+
+    function eb(bb) {
+      return mb.test(bb)
+    }
+
+    function Kb(bb) {
+      return Ab.test(bb)
+    }
+
+    function pb(bb, Lb) {
+      let Qb = 0;
+      for (const Yb of bb) {
+        const bb = zb(Yb.mode, Lb);
+        if (Yb.numChars >= 1 << bb) return Number.POSITIVE_INFINITY;
+        Qb += 4 + bb + Yb.bitData.length
+      }
+      return Qb
+    }
+
+    function Mb(bb) {
+      bb = encodeURI(bb);
+      const Lb = [];
+      for (let Qb = 0; Qb < bb.length; Qb++) "%" !== bb.charAt(Qb) ? Lb.push(bb.charCodeAt(Qb)) : (Lb.push(Number.parseInt(bb.substring(Qb + 1, Qb + 3), 16)), Qb += 2);
+      return Lb
+    }
+
+    function ob(bb) {
+      if (bb < wb || bb > Xb) throw new RangeError("Version number out of range");
+      let Lb = (16 * bb + 128) * bb + 64;
+      if (bb >= 2) {
+        const Qb = Math.floor(bb / 7) + 2;
+        Lb -= (25 * Qb - 10) * Qb - 55, bb >= 7 && (Lb -= 36)
+      }
+      return Lb
+    }
+
+    function jb(bb, Lb) {
+      return Math.floor(ob(bb) / 8) - Gb[Lb[0]][bb] * Tb[Lb[0]][bb]
+    }
+
+    function Ib(bb, Lb) {
+      const Qb = Lb.map((bb => 0));
+      for (const Yb of bb) {
+        const bb = Yb ^ Qb.shift();
+        Qb.push(0), Lb.forEach(((Lb, Yb) => Qb[Yb] ^= Eb(Lb, bb)))
+      }
+      return Qb
+    }
+
+    function Eb(bb, Lb) {
+      if (bb >>> 8 !== 0 || Lb >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let Qb = 0;
+      for (let Yb = 7; Yb >= 0; Yb--) Qb = Qb << 1 ^ 285 * (Qb >>> 7), Qb ^= (Lb >>> Yb & 1) * bb;
+      return Qb
+    }
+
+    function Ob(bb, Lb) {
+      const {
+        ecc: Qb = "L",
+        boostEcc: Yb = !1,
+        minVersion: mb = 1,
+        maxVersion: Ab = 40,
+        maskPattern: Fb = -1,
+        border: Gb = 1
+      } = Lb || {}, Tb = "string" === typeof bb ? "" === (ab = bb) ? [] : eb(ab) ? [gb(ab)] : Kb(ab) ? [Jb(ab)] : [Pb(Mb(ab))] : Array.isArray(bb) ? [Pb(bb)] : void 0;
+      var ab;
+      if (!Tb) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof bb);
+      const lb = function(bb, Lb) {
+          let Qb, Yb, Vb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            fb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            mb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            Ab = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(wb <= Vb && Vb <= fb && fb <= Xb) || mb < -1 || mb > 7) throw new RangeError("Invalid value");
+          for (Qb = Vb;; Qb++) {
+            const Vb = 8 * jb(Qb, Lb),
+              Hb = pb(bb, Qb);
+            if (Hb <= Vb) {
+              Yb = Hb;
+              break
+            }
+            if (Qb >= fb) throw new RangeError("Data too long")
+          }
+          for (const wb of [Hb, Sb, rb]) Ab && Yb <= 8 * jb(Qb, wb) && (Lb = wb);
+          const Fb = [];
+          for (const Hb of bb) {
+            ib(Hb.mode[0], 4, Fb), ib(Hb.numChars, zb(Hb.mode, Qb), Fb);
+            for (const bb of Hb.getData()) Fb.push(bb)
+          }
+          const Gb = 8 * jb(Qb, Lb);
+          ib(0, Math.min(4, Gb - Fb.length), Fb), ib(0, (8 - Fb.length % 8) % 8, Fb);
+          for (let Hb = 236; Fb.length < Gb; Hb ^= 253) ib(Hb, 8, Fb);
+          const Tb = Array.from({
+            length: Math.ceil(Fb.length / 8)
+          }, (() => 0));
+          return Fb.forEach(((bb, Lb) => Tb[Lb >>> 3] |= bb << 7 - (7 & Lb))), new kb(Qb, Lb, Tb, mb)
+        }(Tb, fb[Qb], mb, Ab, Fb, Yb),
+        Nb = function(bb) {
+          let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!Lb) return bb;
+          const {
+            size: Qb
+          } = bb, Yb = Qb + 2 * Lb;
+          bb.size = Yb, bb.data.forEach((bb => {
+            for (let Qb = 0; Qb < Lb; Qb++) bb.unshift(!1), bb.push(!1)
+          }));
+          for (let Vb = 0; Vb < Lb; Vb++) bb.data.unshift(Array.from({
+            length: Yb
+          }, (bb => !1))), bb.data.push(Array.from({
+            length: Yb
+          }, (bb => !1)));
+          const Hb = Vb.Border;
+          bb.types.forEach((bb => {
+            for (let Qb = 0; Qb < Lb; Qb++) bb.unshift(Hb), bb.push(Hb)
+          }));
+          for (let Vb = 0; Vb < Lb; Vb++) bb.types.unshift(Array.from({
+            length: Yb
+          }, (bb => Hb))), bb.types.push(Array.from({
+            length: Yb
+          }, (bb => Hb)));
+          return bb
+        }({
+          version: lb.version,
+          maskPattern: lb.mask,
+          size: lb.size,
+          data: lb.modules,
+          types: lb.types
+        }, Gb);
+      return Lb?.invert && (Nb.data = Nb.data.map((bb => bb.map((bb => !bb))))), Lb?.onEncoded?.(Nb), Nb
+    }
+    var Bb = Qb(852),
+      hb = Qb(391),
+      tb = Qb(36673),
+      Cb = Qb(5184),
+      qb = Qb(1577),
+      ub = Qb(5211),
+      cb = Qb(5220),
+      yb = Qb(1569);
+    const Wb = "DevPhoneTest";
+
+    function Db() {
+      const [bb, Lb] = (0, Yb.useState)((() => (0, cb.k)(window.location.hostname, (0, ub.j)()) ? window.location.href : void 0));
+      return (0, Yb.useEffect)((() => {
+        if (void 0 !== bb) return;
+        let Qb = !0;
+        return async function() {
+          if ((0, Bb.j)(hb.d.localDomain)) return hb.d.localDomain;
+          try {
+            const bb = await fetch(Bb.e, {
+                cache: "no-store"
+              }),
+              {
+                addresses: Lb
+              } = await bb.json();
+            return Array.isArray(Lb) && "string" === typeof Lb[0] ? Lb[0] : null
+          } catch (bb) {
+            return console.warn("The dev server gave no LAN address for the phone link", bb), null
+          }
+        }().then((bb => {
+          Qb && Lb((0, cb.m)(window.location.href, bb, (0, ub.j)()))
+        })), () => {
+          Qb = !1
+        }
+      }), [bb]), bb
+    }
+
+    function Ub(bb) {
+      let {
+        text: Lb
+      } = bb;
+      const {
+        data: Qb,
+        size: Vb
+      } = (0, Yb.useMemo)((() => Ob(Lb, {
+        ecc: "M",
+        border: 4
+      })), [Lb]), Hb = Qb.flatMap(((bb, Lb) => bb.map(((bb, Qb) => bb ? `M${Qb} ${Lb}h1v1h-1z` : "")))).join("");
+      return (0, yb.jsxs)("svg", {
+        className: "DevPhoneTestQr",
+        viewBox: `0 0 ${Vb} ${Vb}`,
+        shapeRendering: "crispEdges",
+        role: "img",
+        "aria-label": Lb,
+        children: [(0, yb.jsx)("rect", {
+          width: Vb,
+          height: Vb,
+          fill: "white"
+        }), (0, yb.jsx)("path", {
+          d: Hb,
+          fill: "black"
+        })]
+      })
+    }
+
+    function Zb(bb) {
+      let {
+        onDismiss: Lb
+      } = bb;
+      const Qb = Db(),
+        Vb = (0, Yb.useRef)({
+          run: 0,
+          at: -1 / 0
+        });
+      (0, Cb.e)("skipped"), (0, Yb.useEffect)((() => ((0, qb.A)(Wb, {
+        overridesPause: !0
+      }), () => {
+        (0, qb.y)(Wb)
+      })), []);
+      return (0, yb.jsxs)("div", {
+        className: "DevPhoneTestOverlay",
+        children: [(0, yb.jsxs)("h1", {
+          className: "DevPhoneTestTitle",
+          children: ["Test on your ", (0, yb.jsx)("span", {
+            onClick: () => {
+              const bb = performance.now();
+              Vb.current = {
+                run: (0, cb.i)(Vb.current.run, Vb.current.at, bb),
+                at: bb
+              }, Vb.current.run >= cb.d && ((0, ub.e)(), Lb())
+            },
+            children: "p"
+          }), "hone"]
+        }), null === Qb && (0, yb.jsx)("p", {
+          className: "DevPhoneTestBody",
+          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100)."
+        }), null !== Qb && void 0 !== Qb && (0, yb.jsxs)(yb.Fragment, {
+          children: [(0, yb.jsx)("p", {
+            className: "DevPhoneTestBody",
+            children: "Scan to open this page."
+          }), (0, yb.jsx)(Ub, {
+            text: Qb
+          }), (0, yb.jsx)(tb.c, {
+            text: Qb,
+            shareLabel: "Send to phone"
+          })]
+        })]
+      })
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,19 +1,62 @@
 export const id = 718;
 export const ids = [718];
 export const modules = {
-  67331: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      lodCubePixelShader: () => Ps
+  68144: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      applyLightFoOffset: () => Sb,
+      getFloatingOriginOffset: () => Vb,
+      lightFoVersion: () => Hb,
+      wrapRenderableForFO: () => rb
     });
-    var ks = ts(43442);
-    const os = "lodCubePixelShader",
-      Es = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform samplerCube textureSampler;uniform float lod;uniform int gamma;void main(void)\n{vec2 uv=vUV*2.0-1.0;\n#ifdef POSITIVEX\ngl_FragColor=textureCube(textureSampler,vec3(1.001,uv.y,uv.x),lod);\n#endif\n#ifdef NEGATIVEX\ngl_FragColor=textureCube(textureSampler,vec3(-1.001,uv.y,uv.x),lod);\n#endif\n#ifdef POSITIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,1.001,uv.x),lod);\n#endif\n#ifdef NEGATIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,-1.001,uv.x),lod);\n#endif\n#ifdef POSITIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,1.001),lod);\n#endif\n#ifdef NEGATIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,-1.001),lod);\n#endif\nif (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    ks.e.ShadersStore[os] || (ks.e.ShadersStore[os] = Es);
-    const Ps = {
-      name: os,
-      shader: Es
+    var Yb = Qb(57363);
+
+    function Vb(bb) {
+      const Lb = bb.camera;
+      if (!Lb) return {
+        x: 0,
+        y: 0,
+        z: 0
+      };
+      const Qb = Lb.worldMatrix;
+      return {
+        x: Qb[12],
+        y: Qb[13],
+        z: Qb[14]
+      }
+    }
+
+    function Hb(bb) {
+      return bb.camera ? bb.camera.worldMatrixVersion : 0
+    }
+
+    function Sb(bb, Lb) {
+      const Qb = Lb.camera?.worldMatrix;
+      if (!Qb) return;
+      const Vb = Qb[12],
+        Hb = Qb[13],
+        Sb = Qb[14];
+      let rb = 0;
+      for (const fb of Lb.lights) {
+        if (rb >= Yb.e) break;
+        if (!fb._writeLightUbo) continue;
+        const Lb = 4 + 16 * rb,
+          Qb = bb[Lb + 3];
+        if (0 === Qb || 2 === Qb) {
+          const Qb = fb.worldMatrix;
+          bb[Lb] = Qb[12] - Vb, bb[Lb + 1] = Qb[13] - Hb, bb[Lb + 2] = Qb[14] - Sb
+        }
+        rb++
+      }
+    }
+
+    function rb(bb, Lb, Qb) {
+      let Yb = -1;
+      return () => {
+        const Vb = Lb.camera ? Lb.camera.worldMatrixVersion : -1;
+        Vb !== Yb && (Qb(), Yb = Vb), bb()
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

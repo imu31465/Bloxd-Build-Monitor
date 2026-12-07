@@ -1,521 +1,702 @@
 export const id = 118;
 export const ids = [118];
 export const modules = {
-  53950: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      CLASSIC_MAX_PLAYERS: () => cs.c,
-      DOCS_AGENT_PART_CHARS: () => WC.c,
-      DOCS_LLMS_FULL_TXT_PATH: () => WC.f,
-      DOCS_LLMS_TXT_PATH: () => WC.i,
-      DOCS_LLMS_TXT_URL: () => WC.j,
-      ROOT_LLMS_TXT_PATH: () => WC.l,
-      allGamemodeSettings: () => ks.d,
-      arcadeModeStaticConfig: () => Hs.c,
-      arenaStaticConfig: () => zC,
-      backroomsStaticConfig: () => OC.e,
-      battleBoxStaticConfig: () => DC,
-      bedwarsStaticConfig: () => Fs.b,
-      bloxdAggregatorConfig: () => Os.d,
-      bloxdPreprodAggregatorConfig: () => zs.e,
-      bloxdStagingAggregatorConfig: () => hs.d,
-      bridgeBattleStaticConfig: () => Ws.e,
-      captureTheFlagStaticConfig: () => MC,
-      carDashStaticConfig: () => Ys.c,
-      classicStaticConfig: () => cs.e,
-      clutchStaticConfig: () => Ns.d,
-      conquerorStaticConfig: () => TC,
-      containmentBreachStaticConfig: () => oC.c,
-      cookingStaticConfig: () => Zs.c,
-      coolMathGamesAggregatorConfig: () => ps.c,
-      coreDefendersStaticConfig: () => kC.d,
-      crazyGamesNinetyNineNightsBundle: () => xs.b,
-      ctfStaticConfig: () => HC,
-      customGameSettings: () => ks.h,
-      customGamesListingHeading: () => UC.c,
-      customGamesListingPath: () => UC.g,
-      defusalStaticConfig: () => fC,
-      docsPageHtmlPath: () => WC.n,
-      docsPageMarkdownPath: () => WC.r,
-      docsPagePartPath: () => WC.s,
-      docsPageTitles: () => FC.e,
-      docsSitePageMarkdownPath: () => WC.w,
-      dodgeBowStaticConfig: () => xC,
-      doodleStaticConfig: () => Gs.d,
-      dressUpStaticConfig: () => ms.b,
-      eatToGrowStaticConfig: () => PC.b,
-      escapeHtml: () => FC.g,
-      eviltowerStaticConfig: () => ws.d,
-      exampleStaticConfig: () => Ts.e,
-      extractionStaticConfig: () => Qs.e,
-      firstPartyStudioGames: () => Es.d,
-      fishingStaticConfig: () => fs.d,
-      gameImageVariantHeights: () => GC.b,
-      gameImageVariantsEncoding: () => VC.e,
-      getAllAggregatorGameNames: () => Ps.c,
-      getConfiguredGameImagePaths: () => aC.e,
-      getCustomGameFromPath: () => FC.k,
-      getCustomGameListingPage: () => UC.h,
-      getCustomGamePagePath: () => FC.l,
-      getCustomGamePageRedirectPath: () => FC.m,
-      getCustomGameSchematicIdFromPath: () => FC.o,
-      getCustomGameThumbnailCandidates: () => nC.c,
-      getCustomGameThumbnailUrls: () => nC.d,
-      getCustomGameUrlIdFromPath: () => FC.q,
-      getFirstPartyStudioGameName: () => Es.g,
-      getGameCanonicalUrl: () => FC.t,
-      getGameImageBlurhash: () => vC.b,
-      getGameImagePath: () => aC.h,
-      getGameImageVariantPath: () => GC.j,
-      getGameImageVariantSource: () => lC.e,
-      getGameImageVariants: () => lC.i,
-      getGamePage: () => FC.B,
-      getGamePageContentHeadings: () => BC.h,
-      getGamePagePath: () => FC.x,
-      getGamePageRedirectPath: () => FC.z,
-      getGameSeoMetadata: () => FC.C,
-      getGameTileImagePaths: () => lC.k,
-      getIndexedCustomGameListingPaths: () => UC.i,
-      getIndexedGamePages: () => FC.D,
-      getJsonLdScriptText: () => FC.F,
-      getPathGamePageContentGame: () => FC.I,
-      getPathSeoMetadata: () => FC.M,
-      getPlayableGame: () => os.c,
-      getPlayerSeoMetadata: () => FC.P,
-      getSeoMetaTagAttributes: () => FC.R,
-      getShaderPackPolicy: () => ks.j,
-      getShaderPackSeoMetadata: () => FC.S,
-      getStaticGameConfig: () => ks.l,
-      getStaticPageSeoMetadata: () => FC.U,
-      getUndescribedPageSeoMetadata: () => FC.V,
-      goalRushStaticConfig: () => CC.d,
-      goldrushStaticConfig: () => hC,
-      greenvilleStaticConfig: () => as.d,
-      heroesvbrainrotsStaticConfig: () => tC.d,
-      hideseekStaticConfig: () => bs.c,
-      infectionStaticConfig: () => Ks.d,
-      isGameIndexed: () => FC.X,
-      knockoutStaticConfig: () => es.d,
-      lastStandStaticConfig: () => Us.e,
-      loadGamePageContent: () => BC.i,
-      luckyBattlegroundsStaticConfig: () => Vs.d,
-      luckyTowersStaticConfig: () => ls.d,
-      murderMysteryStaticConfig: () => Bs.d,
-      naturalDisasterStaticConfig: () => Ls.c,
-      ninetyNineNightsStaticConfig: () => gs.c,
-      normaliseFirstPartyGameNames: () => Es.k,
-      oneBlockStaticConfig: () => Xs.c,
-      paintballStaticConfig: () => Rs.d,
-      parkourStaticConfig: () => Ds.e,
-      petSimulatorStaticConfig: () => qC,
-      piratesStaticConfig: () => ns.d,
-      plotsStaticConfig: () => us.b,
-      prisonStaticConfig: () => uC,
-      pvpCivStaticConfig: () => EC.c,
-      racingStaticConfig: () => SC,
-      rankedStaticConfig: () => is.e,
-      readDocsPageMarkdownPath: () => WC.x,
-      renderGamePageContentHtml: () => gC,
-      renderSeoMetaTags: () => FC.Z,
-      rocketParkourStaticConfig: () => ys.e,
-      rocketSpleefStaticConfig: () => vs.e,
-      seoSiteOrigin: () => yC.c,
-      shootingStaticConfig: () => qs.b,
-      simonSaysStaticConfig: () => ds.e,
-      skyIslandsStaticConfig: () => sC.b,
-      skyblockStaticConfig: () => As.c,
-      skywarsStaticConfig: () => Ss.b,
-      snowballFortsStaticConfig: () => Is.c,
-      survivalRoyaleStaticConfig: () => wC,
-      testGymStaticConfig: () => Ms.e,
-      thePitStaticConfig: () => AC,
-      tsunamiStaticConfig: () => rs.d,
-      uchStaticConfig: () => XC,
-      wallsStaticConfig: () => pC
+  6805: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      A: () => eb,
+      B: () => Kb,
+      E: () => ab,
+      G: () => Sb,
+      K: () => rb,
+      N: () => gb,
+      c: () => Pb,
+      f: () => Nb,
+      g: () => Mb,
+      j: () => pb,
+      k: () => ib,
+      n: () => xb,
+      o: () => lb,
+      s: () => sb,
+      w: () => Jb
     });
-    var ks = ts(108),
-      os = ts(39568),
-      Es = ts(1294),
-      Ps = ts(1317),
-      Os = ts(1287),
-      zs = ts(1269),
-      hs = ts(1278),
-      ps = ts(1267),
-      xs = ts(1259),
-      Ds = ts(112),
-      qs = ts(143),
-      fs = ts(118),
-      Hs = ts(121),
-      Ts = ts(128),
-      Ms = ts(136),
-      ws = ts(150),
-      Xs = ts(156),
-      As = ts(164),
-      Ss = ts(169),
-      us = ts(173),
-      ns = ts(182),
-      vs = ts(188),
-      ls = ts(197),
-      Vs = ts(199),
-      Gs = ts(207),
-      as = ts(211),
-      Fs = ts(213),
-      Bs = ts(219),
-      bs = ts(226),
-      cs = ts(233),
-      Ks = ts(235),
-      Rs = ts(239),
-      Ls = ts(241),
-      gs = ts(250),
-      Us = ts(256),
-      ys = ts(260),
-      Ws = ts(265),
-      is = ts(274),
-      rs = ts(278),
-      Zs = ts(284),
-      Qs = ts(293),
-      Is = ts(298),
-      Ys = ts(304),
-      ds = ts(306),
-      es = ts(311),
-      Ns = ts(313),
-      ms = ts(318),
-      sC = ts(323),
-      CC = ts(330),
-      tC = ts(333),
-      kC = ts(337),
-      oC = ts(345),
-      EC = ts(347),
-      PC = ts(349),
-      OC = ts(351);
-    const zC = {
-        type: "Arena",
-        title: "Battle Arena",
-        description: "Fight for glory in a 2v2v2v2v2v2v2v2 arena!",
-        smallPicture: "battle_arena",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      hC = {
-        type: "Arena",
-        title: "Goldrush",
-        description: "Who is the best miner?\nMine gold and deposit it at your spawn, but beware of others killing you",
-        smallPicture: "goldrushThumbnail",
-        largePicture: "goldrushThumbnailLarge",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      pC = {
-        type: "Arena",
-        title: "Walls",
-        description: "Prepare with your team before the walls comes down and you need to fight to the death!",
-        smallPicture: "wallsThumbnail2",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      xC = {
-        type: "Arena",
-        title: "Dodge Bow",
-        description: "Runners use speed and cover to survive until the timer ends. Hunters use bows, trying to eliminate all runners before time runs out.",
-        smallPicture: "image-c",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:65e726de81c0cd0bf02d97",
-          measurementId: "G-KYV287K7XD"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      DC = {
-        type: "Arena",
-        title: "BattleBox",
-        description: "Battle other teams in rounds!",
-        largePicture: "bloxd_battlebox_thumbnail_large",
-        smallPicture: "bloxd_battlebox_thumbnail_small",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        countdownInformation: {
-          type: "releaseCountdown",
-          previewText: "general:comingSoon",
-          countdownStartTime: new Date("2025-08-13T12:00:00Z"),
-          countdownToTime: new Date("2025-08-18T13:30:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: ""
-      },
-      qC = {
-        type: "Simulator",
-        title: "game:petSim",
-        description: "game:petSimDescription",
-        smallPicture: "bloxd_pet_sim_thumbnail_small_1",
-        largePicture: "bloxd_pet_sim_thumbnail_large_1",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      fC = {
-        type: "Shooting",
-        title: "Defusal",
-        description: "Defuse or detonate the spike!",
-        smallPicture: "thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      HC = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Classic 'Capture the Flag' with kits.",
-        smallPicture: "ctf",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
-      },
-      TC = {
-        type: "Arena",
-        title: "Conqueror",
-        description: "Make tactical choices to conquer your enemies!",
-        smallPicture: "duos_combined_pic",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:c3d095738f8bde05f02d97",
-          measurementId: "G-SCYFMGGGEW"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      MC = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Capture the flag to win! It's that simple!",
-        smallPicture: "bloxd_capture_the_flag_thumbnail_small",
-        largePicture: "bloxd_capture_the_flag_thumbnail_large",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
-      },
-      wC = {
-        type: "Survival",
-        title: "Survival Royale",
-        description: "Fortnite but way better ofc ;)",
-        smallPicture: "survivalRoyale",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      XC = {
-        type: "Parkour",
-        title: "Parkour Builder",
-        description: "Race through a parkour map with a twist - each round, you get to add a new block to the course!",
-        smallPicture: "uchThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        visibleBetweenDates: {
-          startDate: new Date("2025-10-24T14:00:00Z"),
-          endDate: new Date("2025-10-25T14:00:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      AC = {
-        type: "Arena",
-        title: "The Pit",
-        description: "Jump in the pit, beat everyone else!",
-        smallPicture: "thePitThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      SC = {
-        type: "Racing",
-        title: "Rush Racing",
-        description: "Compete against other players in a fast-paced racing game!",
-        smallPicture: "racing_thumbnail_compressed",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      uC = {
-        title: "Prison",
-        type: "Roleplay",
-        description: "Survive in maximum security prison!",
-        smallPicture: "prison_thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:bd6d1461bd147389f02d97",
-          measurementId: "G-3NHZG8TJSS"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      };
-    var nC = ts(1923),
-      vC = ts(1933),
-      lC = ts(5458),
-      VC = ts(5466),
-      GC = ts(1927),
-      aC = ts(4450),
-      FC = ts(1879),
-      BC = ts(1942);
+    var Yb = Qb(6811);
+    const Vb = {
+      lockPointer: () => !1,
+      unlockPointer: () => {},
+      leaveGame: () => {}
+    };
+    let Hb = Vb;
 
-    function bC(ss, Cs, ts) {
-      return `<${ss}><h2>${(0,FC.g)(Cs)}</h2>${ts}</${ss}>`
+    function Sb(bb) {
+      Hb = null !== bb && void 0 !== bb ? bb : Vb
     }
 
-    function cC(ss) {
-      return ss.map((ss => `<p>${(0,FC.g)(ss)}</p>`)).join("")
+    function rb() {
+      return Hb
     }
+    const fb = new Set,
+      mb = new Set;
+    let Ab = -1;
+    const Fb = new Set,
+      wb = new Set;
+    let Xb = 0,
+      Gb = 0;
+    const Tb = new Set,
+      kb = new Set;
 
-    function KC(ss) {
-      return `<ul>${ss.map((ss=>`<li>${ss}</li>`)).join("")}</ul>`
-    }
-
-    function RC(ss) {
-      return KC(ss.map(FC.g))
-    }
-
-    function LC(ss, Cs) {
-      return KC(ss.similarGames.map((ss => {
-        var ts, os;
-        const Es = null !== (ts = null === (os = BC.e[ss]) || void 0 === os ? void 0 : os.name) && void 0 !== ts ? ts : Cs(ks.d[ss].title);
-        return `<a href="${(0,FC.g)((0,FC.x)(ss))}">${(0,FC.g)(Es)}</a>`
-      })))
-    }
-    async function gC(ss, Cs) {
-      const ts = (0, FC.B)(ss);
-      if (!ts) return null;
-      const ks = await (0, BC.i)(ts),
-        os = (0, BC.h)(ks),
-        Es = ks.faq.map((ss => {
-          let {
-            question: Cs,
-            answer: ts
-          } = ss;
-          return `<h3>${(0,FC.g)(Cs)}</h3><p>${(0,FC.g)(ts)}</p>`
-        })).join("");
-      return `<main style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><article>${[`<header><h1>${(0,FC.g)(ks.name)}</h1><p>${(0,FC.g)(ks.description)}</p></header>`,bC("section",os.whatIs,cC(ks.whatIs)),bC("section",os.howToPlay,cC(ks.howToPlay)),bC("section",os.features,RC(ks.features)),bC("aside",os.tips,RC(ks.tips)),bC("section",os.faq,Es),bC("nav",os.similarGames,LC(ks,Cs))].join("")}</article></main>`
-    }
-    var UC = ts(1939),
-      yC = ts(733),
-      WC = ts(6698)
-  },
-  6698: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => os,
-      f: () => zs,
-      i: () => Es,
-      j: () => Ps,
-      l: () => Os,
-      n: () => Ts,
-      r: () => ps,
-      s: () => xs,
-      w: () => Hs,
-      x: () => qs
-    });
-    var ks = ts(733);
-    const os = 24e3,
-      Es = "/docs/llms.txt",
-      Ps = `${ks.c}${Es}`,
-      Os = "/llms.txt",
-      zs = "/docs/llms-full.txt";
-
-    function hs(ss) {
-      return ss || "index"
-    }
-
-    function ps(ss) {
-      return `/docs/${hs(ss)}.md`
-    }
-
-    function xs(ss, Cs) {
-      return `/docs/${hs(ss)}/${Cs+1}.md`
-    }
-    const Ds = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
-
-    function qs(ss) {
-      const Cs = Ds.exec(ss);
-      return null === Cs ? null : {
-        name: Cs[1],
-        part: void 0 === Cs[2] ? null : Number(Cs[2])
+    function ib(bb) {
+      return fb.add(bb), () => {
+        fb.delete(bb)
       }
     }
-    const fs = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
 
-    function Hs(ss) {
-      const Cs = fs.exec(ss);
-      if (null === Cs) return null;
-      const [, ts = "", ks] = Cs;
-      return void 0 === ks ? ps(ts) : xs(ts, Number(ks) - 1)
+    function ab(bb, Lb) {
+      for (const Yb of fb) try {
+        Yb(bb)
+      } catch (Qb) {
+        Lb(Qb)
+      }
     }
 
-    function Ts(ss) {
-      return `/docsHtml/${hs(ss)}.html`
+    function lb(bb) {
+      return mb.add(bb), () => {
+        mb.delete(bb)
+      }
+    }
+
+    function Nb(bb, Lb) {
+      const Qb = Ab < 0 ? 0 : bb - Ab;
+      Ab = bb;
+      for (const Vb of mb) try {
+        Vb(Qb)
+      } catch (Yb) {
+        Lb(Yb)
+      }
+    }
+
+    function sb(bb) {
+      return Fb.add(bb), () => {
+        Fb.delete(bb)
+      }
+    }
+
+    function xb(bb) {
+      return wb.add(bb), () => {
+        wb.delete(bb)
+      }
+    }
+    let zb = 0;
+
+    function Pb(bb) {
+      zb += bb
+    }
+
+    function gb() {
+      const bb = zb;
+      return zb = 0, bb
+    }
+
+    function Jb(bb) {
+      return Tb.add(bb), () => {
+        Tb.delete(bb)
+      }
+    }
+
+    function eb(bb) {
+      return kb.add(bb), () => {
+        kb.delete(bb)
+      }
+    }
+
+    function Kb() {
+      Xb = 0, Gb = 0, Ab = -1
+    }
+
+    function pb(bb, Lb) {
+      if ("paced" === bb) return Gb += Lb, null;
+      if ("drawn" !== bb && "skipped" !== bb) return null;
+      const Qb = Lb + Gb;
+      return Gb = 0, Qb
+    }
+
+    function Mb(bb, Lb, Qb, Vb) {
+      const Hb = (0, Yb.j)(Lb),
+        Sb = bb > 0 ? performance.now() : 0;
+      for (let Yb = 0; Yb < bb; Yb++)
+        for (const bb of Tb) try {
+          bb()
+        } catch (rb) {
+          Vb(rb)
+        }
+      if (bb > 0 && Pb(performance.now() - Sb), null !== Qb) {
+        for (const bb of Fb) try {
+          bb(Qb)
+        } catch (rb) {
+          Vb(rb)
+        }
+        Xb += Qb
+      }
+      if ("drawn" === Lb) {
+        const bb = Xb;
+        Xb = 0;
+        for (const Lb of wb) try {
+          Lb(bb)
+        } catch (rb) {
+          Vb(rb)
+        }
+      }
+      for (const Yb of kb) try {
+        Yb(bb, Hb)
+      } catch (rb) {
+        Vb(rb)
+      }
     }
   },
-  39568: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => os
+  6830: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      h: () => Hb,
+      i: () => Sb,
+      k: () => Yb,
+      n: () => rb
     });
-    var ks = ts(108);
+    const Yb = {
+        Mouse1: 1,
+        Mouse2: 2,
+        Mouse3: 3,
+        "Alt+Left Click": 4,
+        F2: 5,
+        F4: 6,
+        F5: 7,
+        F8: 8,
+        F9: 9,
+        Digit0: 10,
+        Digit1: 11,
+        Digit2: 12,
+        Digit3: 13,
+        Digit4: 14,
+        Digit5: 15,
+        Digit6: 16,
+        Digit7: 17,
+        Digit8: 18,
+        Digit9: 19,
+        KeyQ: 20,
+        KeyW: 21,
+        KeyE: 22,
+        KeyR: 23,
+        KeyT: 24,
+        KeyY: 25,
+        KeyU: 26,
+        KeyI: 27,
+        KeyO: 28,
+        KeyP: 29,
+        KeyA: 30,
+        KeyS: 31,
+        KeyD: 32,
+        KeyF: 33,
+        KeyG: 34,
+        KeyH: 35,
+        KeyJ: 36,
+        KeyK: 37,
+        KeyL: 38,
+        KeyZ: 39,
+        KeyX: 40,
+        KeyC: 41,
+        KeyV: 42,
+        KeyB: 43,
+        KeyN: 44,
+        KeyM: 45,
+        ArrowUp: 46,
+        ArrowLeft: 47,
+        ArrowRight: 48,
+        ArrowDown: 49,
+        ShiftLeft: 50,
+        ShiftRight: 51,
+        ControlLeft: 52,
+        ControlRight: 53,
+        Minus: 54,
+        Equal: 55,
+        BracketLeft: 56,
+        BracketRight: 57,
+        Tab: 58,
+        Space: 59,
+        CapsLock: 60,
+        Backslash: 61,
+        IntlBackslash: 62,
+        PageUp: 63,
+        PageDown: 64,
+        Backquote: 65,
+        Comma: 66,
+        IntlRo: 67,
+        IntlYen: 68,
+        Period: 69,
+        Quote: 70,
+        Semicolon: 71,
+        Slash: 72,
+        AltLeft: 73,
+        AltRight: 74,
+        Backspace: 75,
+        ContextMenu: 76,
+        Enter: 77,
+        MetaLeft: 78,
+        MetaRight: 79,
+        Convert: 80,
+        KanaMode: 81,
+        Lang1: 82,
+        Lang2: 83,
+        Lang3: 84,
+        Lang4: 85,
+        Lang5: 86,
+        NonConvert: 87,
+        Delete: 88,
+        End: 89,
+        Help: 90,
+        Home: 91,
+        Insert: 92,
+        NumLock: 93,
+        Numpad0: 94,
+        Numpad1: 95,
+        Numpad2: 96,
+        Numpad3: 97,
+        Numpad4: 98,
+        Numpad5: 99,
+        Numpad6: 100,
+        Numpad7: 101,
+        Numpad8: 102,
+        Numpad9: 103,
+        NumpadAdd: 104,
+        NumpadBackspace: 105,
+        NumpadClear: 106,
+        NumpadClearEntry: 107,
+        NumpadComma: 108,
+        NumpadDecimal: 109,
+        NumpadDivide: 110,
+        NumpadEnter: 111,
+        NumpadEqual: 112,
+        NumpadHash: 113,
+        NumpadMemoryAdd: 114,
+        NumpadMemoryClear: 115,
+        NumpadMemoryRecall: 116,
+        NumpadMemoryStore: 117,
+        NumpadMemorySubtract: 118,
+        NumpadMultiply: 119,
+        NumpadParenLeft: 120,
+        NumpadParenRight: 121,
+        NumpadStar: 122,
+        NumpadSubtract: 123,
+        Escape: 124,
+        F1: 125,
+        F3: 126,
+        F6: 127,
+        F7: 128,
+        F10: 129,
+        F11: 130,
+        F12: 131,
+        F13: 132,
+        F14: 133,
+        F15: 134,
+        F16: 135,
+        F17: 136,
+        F18: 137,
+        F19: 138,
+        F20: 139,
+        F21: 140,
+        F22: 141,
+        F23: 142,
+        F24: 143,
+        Fn: 144,
+        FnLock: 145,
+        PrintScreen: 146,
+        ScrollLock: 147,
+        Pause: 148,
+        BrowserBack: 149,
+        BrowserFavorites: 150,
+        BrowserForward: 151,
+        BrowserHome: 152,
+        BrowserRefresh: 153,
+        BrowserSearch: 154,
+        BrowserStop: 155,
+        Eject: 156,
+        LaunchApp1: 157,
+        LaunchApp2: 158,
+        LaunchMail: 159,
+        MediaPlayPause: 160,
+        MediaSelect: 161,
+        MediaStop: 162,
+        MediaTrackNext: 163,
+        MediaTrackPrevious: 164,
+        Power: 165,
+        Sleep: 166,
+        AudioVolumeDown: 167,
+        AudioVolumeMute: 168,
+        AudioVolumeUp: 169,
+        WakeUp: 170,
+        Hyper: 171,
+        Super: 172,
+        Turbo: 173,
+        Abort: 174,
+        Resume: 175,
+        Suspend: 176,
+        Again: 177,
+        Copy: 178,
+        Cut: 179,
+        Find: 180,
+        Open: 181,
+        Paste: 182,
+        Props: 183,
+        Select: 184,
+        Undo: 185,
+        Hiragana: 186,
+        Katakana: 187,
+        TouchJump: 188,
+        TouchCrouch: 189,
+        TouchPov: 190,
+        TouchZoom: 191,
+        TouchAction1: 192,
+        TouchAction2: 193,
+        TouchAction3: 194,
+        TouchAttack: 195,
+        TouchUse: 196
+      },
+      Vb = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      Hb = {
+        forward: [21, 46],
+        backward: [31, 49],
+        left: [30, 47],
+        right: [32, 48],
+        sprint: [50, 51],
+        jump: [59],
+        crouch: [52, 41, 60, 61, 62, 53],
+        "primary-fire": [1],
+        "alt-fire": [3, 22],
+        SpecialAction1: [23],
+        SpecialAction2: [33],
+        ReloadGun: [23],
+        DropItem: [20],
+        "mid-fire": [2, 4],
+        Zoom: [42],
+        SwapCameraZoom: [29, 7],
+        OpenInventory: [58],
+        OpenLobbyLeaderboard: [34],
+        OpenShop: [43],
+        OpenCharacterCustomization: [44],
+        OpenSettings: [28],
+        OpenInviteLink: [27],
+        OpenTasksAndLeaderboard: [45],
+        OpenCodeEditor: [8],
+        OpenEmoteWheel: [39, 2],
+        HideUi: [6],
+        ShowDebugOverlay: [5],
+        HotBarSlot1: [11],
+        HotBarSlot2: [12],
+        HotBarSlot3: [13],
+        HotBarSlot4: [14],
+        HotBarSlot5: [15],
+        HotBarSlot6: [16],
+        HotBarSlot7: [17],
+        HotBarSlot8: [18],
+        HotBarSlot9: [19],
+        HotBarSlot10: [10],
+        toggleFreeCam: [9],
+        freeCamForward: [46],
+        freeCamBackward: [49],
+        freeCamLeft: [47],
+        freeCamRight: [48],
+        freeCamUp: [63],
+        freeCamDown: [64],
+        recordGame: [56],
+        recordClip: [35],
+        replayViewerOpen: [26],
+        replayPlayPause: [42, 58],
+        replaySkipBack: [20],
+        replaySkipForward: [22],
+        replayChangeCameraMode: [23],
+        replayLoad: [38],
+        replaySave: [37],
+        replaySaveAs: [36],
+        replayExit: [29],
+        replaySpeedUp: [55],
+        replaySpeedDown: [54],
+        replayTimelineZoomIn: [10],
+        replayTimelineZoomOut: [19],
+        replayRecordKeyframe: [24],
+        replayExportVideo: [40]
+      },
+      Sb = {
+        jump: [188],
+        crouch: [189],
+        SwapCameraZoom: [190],
+        Zoom: [191],
+        "primary-fire": [195],
+        "alt-fire": [196]
+      },
+      rb = [16]
+  },
+  44832: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Sb,
+      i: () => Hb,
+      j: () => Vb
+    });
+    let Yb = null;
 
-    function os(ss) {
-      var Cs, ts;
-      return null !== (Cs = null === (ts = (0, ks.l)(ss)) || void 0 === ts ? void 0 : ts.defaultListedVariation) && void 0 !== Cs ? Cs : ss
+    function Vb(bb) {
+      Yb = bb
+    }
+
+    function Hb(bb) {
+      Yb === bb && (Yb = null)
+    }
+
+    function Sb() {
+      var bb;
+      null === (bb = Yb) || void 0 === bb || bb()
+    }
+  },
+  6832: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb,
+      e: () => Sb,
+      i: () => mb
+    });
+    var Yb = Qb(3789),
+      Vb = Qb(3796);
+    const Hb = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+
+    function Sb(bb) {
+      return bb instanceof HTMLElement && (!!(bb.isContentEditable || bb instanceof HTMLTextAreaElement || bb instanceof HTMLSelectElement) || bb instanceof HTMLInputElement && !Hb.has(bb.type))
+    }
+
+    function rb(bb) {
+      let Lb = null;
+      const Qb = Qb => {
+          const Vb = Sb(Qb);
+          Vb !== Lb && (Lb = Vb, bb(Yb.f.UiCapture, Yb.t.Keyboard, 0, 0, Vb ? Yb.t.Keyboard : 0))
+        },
+        Vb = bb => {
+          Qb(bb.target)
+        },
+        Hb = bb => {
+          Qb(bb.relatedTarget)
+        },
+        rb = () => {
+          Qb(document.activeElement)
+        },
+        fb = {
+          capture: !0,
+          passive: !0
+        };
+      return document.addEventListener("focusin", Vb, fb), document.addEventListener("focusout", Hb, fb), document.addEventListener("keydown", rb, fb), Qb(document.activeElement), () => {
+        document.removeEventListener("focusin", Vb, fb), document.removeEventListener("focusout", Hb, fb), document.removeEventListener("keydown", rb, fb)
+      }
+    }
+    const fb = new Map;
+
+    function mb(bb, Lb) {
+      var Qb;
+      let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      fb.set(Yb, (null !== (Qb = fb.get(Yb)) && void 0 !== Qb ? Qb : 0) & ~bb | Lb & bb);
+      let Hb = 0;
+      for (const Vb of fb.values()) Hb |= Vb;
+      return (0, Vb.x)(bb, Hb & bb)
+    }
+  },
+  44786: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      $: () => Ob,
+      C: () => gb,
+      E: () => zb,
+      G: () => pb,
+      K: () => Nb,
+      O: () => sb,
+      S: () => kb,
+      T: () => Jb,
+      X: () => ob,
+      Y: () => Gb,
+      cb: () => ab,
+      e: () => Vb,
+      gb: () => ib,
+      h: () => Ib,
+      i: () => jb,
+      ib: () => lb,
+      jb: () => xb,
+      k: () => Mb,
+      m: () => Xb,
+      o: () => Tb,
+      r: () => Kb,
+      t: () => Pb,
+      v: () => Eb,
+      z: () => eb
+    });
+    var Yb = Qb(3493);
+    const Vb = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
+    };
+
+    function Hb(bb, Lb) {
+      return !ArrayBuffer.isView(bb) || bb instanceof DataView ? Array.isArray(bb) ? bb.map((bb => Lb(bb))) : bb : Array.from(bb, (bb => Lb(bb)))
+    }
+
+    function Sb(bb) {
+      if ("string" !== typeof bb) return bb;
+      for (let Lb = 0; Lb < bb.length; Lb++) {
+        const Qb = bb.charCodeAt(Lb);
+        if (Qb >= 55296 && Qb <= 57343) return fb.decode(rb.encode(bb))
+      }
+      return bb
+    }
+    const rb = new TextEncoder,
+      fb = new TextDecoder;
+
+    function mb(bb) {
+      return bb
+    }
+    let Ab;
+
+    function Fb(bb) {
+      return null === bb || "object" !== typeof bb ? bb : [Sb(bb.policy), Sb(bb.Pm)]
+    }
+
+    function wb(bb) {
+      return null === bb || "object" !== typeof bb ? bb : [Hb(bb.QL, mb), Hb(bb.sr, mb)]
+    }
+
+    function Xb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Sb(Lb.Nm), Sb(Lb.sm)];
+      var Lb
+    }
+
+    function Gb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Lb.id, Lb.sA];
+      var Lb
+    }
+
+    function Tb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Lb.XL, Sb(Lb.GL), Lb.TL, Sb(Lb.aL), Lb.xL, Lb.zL, Lb.SS, Sb(Lb.rS), Sb(Lb.fS)];
+      var Lb
+    }
+
+    function kb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Hb(Lb.FA, mb), Lb.wA];
+      var Lb
+    }
+
+    function ib(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Hb(Lb.iA, (bb => Sb(bb))), Sb(Lb.aA), Lb.lA];
+      var Lb
+    }
+
+    function ab(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Hb(Lb.uS, mb), Sb(Lb.cS), Sb(Lb.yS), Lb.WS];
+      var Lb
+    }
+
+    function lb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Sb(Lb.qV), Sb(Lb.uV)];
+      var Lb
+    }
+
+    function Nb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Sb(Lb.PA)];
+      var Lb
+    }
+
+    function sb(bb) {
+      return Sb(bb)
+    }
+
+    function xb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Sb(Lb.xm), Sb(Lb.zm), Sb(Lb.policy), Sb(Lb.Pm), Hb(Lb.gm, (bb => Sb(bb)))];
+      var Lb
+    }
+
+    function zb(bb) {
+      return Fb(bb)
+    }
+
+    function Pb(bb) {
+      return Fb(bb)
+    }
+
+    function gb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Sb(Lb.ir)];
+      var Lb
+    }
+
+    function Jb(bb) {
+      return bb
+    }
+
+    function eb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Sb(Lb.JA), Sb(Lb.eA)];
+      var Lb
+    }
+
+    function Kb(bb) {
+      return Sb(bb)
+    }
+
+    function pb(bb) {
+      return wb(bb)
+    }
+
+    function Mb(bb) {
+      return wb(bb)
+    }
+
+    function ob(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Sb(Lb.aS)];
+      var Lb
+    }
+
+    function jb(bb) {
+      return (Ab ??= (0, Yb.d)().map((bb => bb.name)), Ab).map((Lb => {
+        return "string" === typeof(Qb = bb[Lb]) ? Sb(Qb) : Hb(Qb, mb);
+        var Qb
+      }))
+    }
+
+    function Ib(bb) {
+      return Sb(bb)
+    }
+
+    function Eb(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Sb(Lb.dA), Sb(Lb.bF)];
+      var Lb
+    }
+
+    function Ob(bb) {
+      return null === (Lb = bb) || "object" !== typeof Lb ? Lb : [Lb.vS, Lb.RS, Lb.dS];
+      var Lb
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

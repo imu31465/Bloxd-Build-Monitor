@@ -1,479 +1,479 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ss = __webpack_require__.u,
-        Cs = __webpack_require__.e,
-        ts = {},
-        ks = {};
-      __webpack_require__.u = function(Cs) {
-        return ss(Cs) + (ts.hasOwnProperty(Cs) ? "?" + ts[Cs] : "")
-      }, __webpack_require__.e = function(os) {
-        return Cs(os).catch((function(Cs) {
-          var Es = ks.hasOwnProperty(os) ? ks[os] : 4;
-          if (Es < 1) {
-            var Ps = ss(os);
-            if (Cs.message = "Loading chunk " + os + " failed after 4 retries.\n(" + Ps + ")", Cs.request = Ps, ts[os] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete ks[os]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Cs.code) {
-              var Os = __webpack_require__.miniCssF(os);
-              Cs.message = Cs.message.replace("Loading chunk", "Loading CSS chunk").replace(Ps, Os), Cs.request = Os, "function" === typeof reportError ? reportError(Cs) : console.error(Cs);
-              var zs = [];
-              return __webpack_require__.f.j(os, zs), Promise.all(zs)
+      var bb = __webpack_require__.u,
+        Lb = __webpack_require__.e,
+        Qb = {},
+        Yb = {};
+      __webpack_require__.u = function(Lb) {
+        return bb(Lb) + (Qb.hasOwnProperty(Lb) ? "?" + Qb[Lb] : "")
+      }, __webpack_require__.e = function(Vb) {
+        return Lb(Vb).catch((function(Lb) {
+          var Hb = Yb.hasOwnProperty(Vb) ? Yb[Vb] : 4;
+          if (Hb < 1) {
+            var Sb = bb(Vb);
+            if (Lb.message = "Loading chunk " + Vb + " failed after 4 retries.\n(" + Sb + ")", Lb.request = Sb, Qb[Vb] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Yb[Vb]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Lb.code) {
+              var rb = __webpack_require__.miniCssF(Vb);
+              Lb.message = Lb.message.replace("Loading chunk", "Loading CSS chunk").replace(Sb, rb), Lb.request = rb, "function" === typeof reportError ? reportError(Lb) : console.error(Lb);
+              var fb = [];
+              return __webpack_require__.f.j(Vb, fb), Promise.all(fb)
             }
-            throw Cs
+            throw Lb
           }
-          return new Promise((function(ss) {
-            var Cs = 4 - Es + 1;
+          return new Promise((function(bb) {
+            var Lb = 4 - Hb + 1;
             setTimeout((function() {
-              var Cs = "cache-bust=" + Date.now();
-              ts[os] = Cs, ks[os] = Es - 1, ss(__webpack_require__.e(os))
-            }), function(ss) {
-              return 500 * Math.pow(2, ss)
-            }(Cs))
+              var Lb = "cache-bust=" + Date.now();
+              Qb[Vb] = Lb, Yb[Vb] = Hb - 1, bb(__webpack_require__.e(Vb))
+            }), function(bb) {
+              return 500 * Math.pow(2, bb)
+            }(Lb))
           }))
         }))
       }
     }
   })();
 
-  function ss(ss) {
-    return ss instanceof Error ? ss.message : String(ss)
+  function bb(bb) {
+    return bb instanceof Error ? bb.message : String(bb)
   }
-  const Cs = ArrayBuffer,
-    ts = Uint8Array,
-    ks = Uint16Array,
-    os = Int16Array,
-    Es = Int32Array,
-    Ps = (ss, Cs, ks) => {
-      if (ts.prototype.slice) return ts.prototype.slice.call(ss, Cs, ks);
-      (null == Cs || Cs < 0) && (Cs = 0), (null == ks || ks > ss.length) && (ks = ss.length);
-      const os = new ts(ks - Cs);
-      return os.set(ss.subarray(Cs, ks)), os
+  const Lb = ArrayBuffer,
+    Qb = Uint8Array,
+    Yb = Uint16Array,
+    Vb = Int16Array,
+    Hb = Int32Array,
+    Sb = (bb, Lb, Yb) => {
+      if (Qb.prototype.slice) return Qb.prototype.slice.call(bb, Lb, Yb);
+      (null == Lb || Lb < 0) && (Lb = 0), (null == Yb || Yb > bb.length) && (Yb = bb.length);
+      const Vb = new Qb(Yb - Lb);
+      return Vb.set(bb.subarray(Lb, Yb)), Vb
     },
-    Os = (ss, Cs, ks, os) => {
-      if (ts.prototype.fill) return ts.prototype.fill.call(ss, Cs, ks, os);
-      for ((null == ks || ks < 0) && (ks = 0), (null == os || os > ss.length) && (os = ss.length); ks < os; ++ks) ss[ks] = Cs;
-      return ss
+    rb = (bb, Lb, Yb, Vb) => {
+      if (Qb.prototype.fill) return Qb.prototype.fill.call(bb, Lb, Yb, Vb);
+      for ((null == Yb || Yb < 0) && (Yb = 0), (null == Vb || Vb > bb.length) && (Vb = bb.length); Yb < Vb; ++Yb) bb[Yb] = Lb;
+      return bb
     },
-    zs = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    hs = (ss, Cs, ts) => {
-      const ks = new Error(Cs || zs[ss]);
-      if (ks.code = ss, Error.captureStackTrace && Error.captureStackTrace(ks, hs), !ts) throw ks;
-      return ks
+    fb = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    mb = (bb, Lb, Qb) => {
+      const Yb = new Error(Lb || fb[bb]);
+      if (Yb.code = bb, Error.captureStackTrace && Error.captureStackTrace(Yb, mb), !Qb) throw Yb;
+      return Yb
     },
-    ps = (ss, Cs, ts) => {
-      let ks = 0,
-        os = 0;
-      for (; ks < ts; ++ks) os |= ss[Cs++] << (ks << 3);
-      return os
+    Ab = (bb, Lb, Qb) => {
+      let Yb = 0,
+        Vb = 0;
+      for (; Yb < Qb; ++Yb) Vb |= bb[Lb++] << (Yb << 3);
+      return Vb
     },
-    xs = (ss, Cs) => {
-      const ks = ss[0] | ss[1] << 8 | ss[2] << 16;
-      if (3126568 == ks && 253 == ss[3]) {
-        const ks = ss[4],
-          os = ks >> 5 & 1,
-          Ps = ks >> 2 & 1,
-          Os = 3 & ks,
-          zs = ks >> 6;
-        8 & ks && hs(0);
-        let xs = 6 - os;
-        const Ds = 3 == Os ? 4 : Os,
-          qs = ps(ss, xs, Ds);
-        xs += Ds;
-        const fs = zs ? 1 << zs : os,
-          Hs = ps(ss, xs, fs) + (1 == zs && 256);
-        let Ts = Hs;
-        if (!os) {
-          const Cs = 1 << 10 + (ss[5] >> 3);
-          Ts = Cs + (Cs >> 3) * (7 & ss[5])
+    Fb = (bb, Lb) => {
+      const Yb = bb[0] | bb[1] << 8 | bb[2] << 16;
+      if (3126568 == Yb && 253 == bb[3]) {
+        const Yb = bb[4],
+          Vb = Yb >> 5 & 1,
+          Sb = Yb >> 2 & 1,
+          rb = 3 & Yb,
+          fb = Yb >> 6;
+        8 & Yb && mb(0);
+        let Fb = 6 - Vb;
+        const wb = 3 == rb ? 4 : rb,
+          Xb = Ab(bb, Fb, wb);
+        Fb += wb;
+        const Gb = fb ? 1 << fb : Vb,
+          Tb = Ab(bb, Fb, Gb) + (1 == fb && 256);
+        let kb = Tb;
+        if (!Vb) {
+          const Lb = 1 << 10 + (bb[5] >> 3);
+          kb = Lb + (Lb >> 3) * (7 & bb[5])
         }
-        Ts > 2145386496 && hs(1);
-        const Ms = new ts((1 == Cs ? Hs || Ts : Cs ? 0 : Ts) + 12);
-        return Ms[0] = 1, Ms[4] = 4, Ms[8] = 8, {
-          b: xs + fs,
+        kb > 2145386496 && mb(1);
+        const ib = new Qb((1 == Lb ? Tb || kb : Lb ? 0 : kb) + 12);
+        return ib[0] = 1, ib[4] = 4, ib[8] = 8, {
+          b: Fb + Gb,
           y: 0,
           l: 0,
-          d: qs,
-          w: Cs && 1 != Cs ? Cs : Ms.subarray(12),
-          e: Ts,
-          o: new Es(Ms.buffer, 0, 3),
-          u: Hs,
-          c: Ps,
-          m: Math.min(131072, Ts)
+          d: Xb,
+          w: Lb && 1 != Lb ? Lb : ib.subarray(12),
+          e: kb,
+          o: new Hb(ib.buffer, 0, 3),
+          u: Tb,
+          c: Sb,
+          m: Math.min(131072, kb)
         }
       }
-      if (25481893 == (ks >> 4 | ss[3] << 20)) return 8 + (((os = ss)[Ps = 4] | os[Ps + 1] << 8 | os[Ps + 2] << 16 | os[Ps + 3] << 24) >>> 0);
-      var os, Ps;
-      hs(0)
+      if (25481893 == (Yb >> 4 | bb[3] << 20)) return 8 + (((Vb = bb)[Sb = 4] | Vb[Sb + 1] << 8 | Vb[Sb + 2] << 16 | Vb[Sb + 3] << 24) >>> 0);
+      var Vb, Sb;
+      mb(0)
     },
-    Ds = ss => {
-      let Cs = 0;
-      for (; 1 << Cs <= ss; ++Cs);
-      return Cs - 1
+    wb = bb => {
+      let Lb = 0;
+      for (; 1 << Lb <= bb; ++Lb);
+      return Lb - 1
     },
-    qs = (ss, Es, Ps) => {
-      let Os = 4 + (Es << 3);
-      const zs = 5 + (15 & ss[Es]);
-      zs > Ps && hs(3);
-      const ps = 1 << zs;
-      let xs = ps,
-        qs = -1,
-        fs = -1,
-        Hs = -1,
-        Ts = ps;
-      const Ms = new Cs(512 + (ps << 2)),
-        ws = new os(Ms, 0, 256),
-        Xs = new ks(Ms, 0, 256),
-        As = new ks(Ms, 512, ps),
-        Ss = 512 + (ps << 1),
-        us = new ts(Ms, Ss, ps),
-        ns = new ts(Ms, Ss + ps);
-      for (; qs < 255 && xs > 0;) {
-        const Cs = Ds(xs + 1),
-          ts = Os >> 3,
-          ks = (1 << Cs + 1) - 1;
-        let os = (ss[ts] | ss[ts + 1] << 8 | ss[ts + 2] << 16) >> (7 & Os) & ks;
-        const Es = (1 << Cs) - 1,
-          Ps = ks - xs - 1,
-          zs = os & Es;
-        if (zs < Ps ? (Os += Cs, os = zs) : (Os += Cs + 1, os > Es && (os -= Ps)), ws[++qs] = --os, -1 == os ? (xs += os, us[--Ts] = qs) : xs -= os, !os)
+    Xb = (bb, Hb, Sb) => {
+      let rb = 4 + (Hb << 3);
+      const fb = 5 + (15 & bb[Hb]);
+      fb > Sb && mb(3);
+      const Ab = 1 << fb;
+      let Fb = Ab,
+        Xb = -1,
+        Gb = -1,
+        Tb = -1,
+        kb = Ab;
+      const ib = new Lb(512 + (Ab << 2)),
+        ab = new Vb(ib, 0, 256),
+        lb = new Yb(ib, 0, 256),
+        Nb = new Yb(ib, 512, Ab),
+        sb = 512 + (Ab << 1),
+        xb = new Qb(ib, sb, Ab),
+        zb = new Qb(ib, sb + Ab);
+      for (; Xb < 255 && Fb > 0;) {
+        const Lb = wb(Fb + 1),
+          Qb = rb >> 3,
+          Yb = (1 << Lb + 1) - 1;
+        let Vb = (bb[Qb] | bb[Qb + 1] << 8 | bb[Qb + 2] << 16) >> (7 & rb) & Yb;
+        const Hb = (1 << Lb) - 1,
+          Sb = Yb - Fb - 1,
+          fb = Vb & Hb;
+        if (fb < Sb ? (rb += Lb, Vb = fb) : (rb += Lb + 1, Vb > Hb && (Vb -= Sb)), ab[++Xb] = --Vb, -1 == Vb ? (Fb += Vb, xb[--kb] = Xb) : Fb -= Vb, !Vb)
           do {
-            const Cs = Os >> 3;
-            fs = (ss[Cs] | ss[Cs + 1] << 8) >> (7 & Os) & 3, Os += 2, qs += fs
-          } while (3 == fs)
-      }(qs > 255 || xs) && hs(0);
-      let vs = 0;
-      const ls = (ps >> 1) + (ps >> 3) + 3,
-        Vs = ps - 1;
-      for (let Cs = 0; Cs <= qs; ++Cs) {
-        const ss = ws[Cs];
-        if (ss < 1) Xs[Cs] = -ss;
+            const Lb = rb >> 3;
+            Gb = (bb[Lb] | bb[Lb + 1] << 8) >> (7 & rb) & 3, rb += 2, Xb += Gb
+          } while (3 == Gb)
+      }(Xb > 255 || Fb) && mb(0);
+      let Pb = 0;
+      const gb = (Ab >> 1) + (Ab >> 3) + 3,
+        Jb = Ab - 1;
+      for (let Lb = 0; Lb <= Xb; ++Lb) {
+        const bb = ab[Lb];
+        if (bb < 1) lb[Lb] = -bb;
         else
-          for (Hs = 0; Hs < ss; ++Hs) {
-            us[vs] = Cs;
+          for (Tb = 0; Tb < bb; ++Tb) {
+            xb[Pb] = Lb;
             do {
-              vs = vs + ls & Vs
-            } while (vs >= Ts)
+              Pb = Pb + gb & Jb
+            } while (Pb >= kb)
           }
       }
-      for (vs && hs(0), Hs = 0; Hs < ps; ++Hs) {
-        const ss = Xs[us[Hs]]++,
-          Cs = ns[Hs] = zs - Ds(ss);
-        As[Hs] = (ss << Cs) - ps
+      for (Pb && mb(0), Tb = 0; Tb < Ab; ++Tb) {
+        const bb = lb[xb[Tb]]++,
+          Lb = zb[Tb] = fb - wb(bb);
+        Nb[Tb] = (bb << Lb) - Ab
       }
-      return [Os + 7 >> 3, {
-        b: zs,
-        s: us,
-        n: ns,
-        t: As
+      return [rb + 7 >> 3, {
+        b: fb,
+        s: xb,
+        n: zb,
+        t: Nb
       }]
     },
-    fs = qs(new ts([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    Hs = qs(new ts([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Ts = qs(new ts([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    Ms = (ss, Cs) => {
-      const ts = ss.length,
-        ks = new Es(ts);
-      for (let os = 0; os < ts; ++os) ks[os] = Cs, Cs += 1 << ss[os];
-      return ks
+    Gb = Xb(new Qb([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    Tb = Xb(new Qb([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    kb = Xb(new Qb([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    ib = (bb, Lb) => {
+      const Qb = bb.length,
+        Yb = new Hb(Qb);
+      for (let Vb = 0; Vb < Qb; ++Vb) Yb[Vb] = Lb, Lb += 1 << bb[Vb];
+      return Yb
     },
-    ws = new ts(new Es([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    Xs = Ms(ws, 0),
-    As = new ts(new Es([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Ss = Ms(As, 3),
-    us = (ss, Cs, ts) => {
-      const ks = ss.length,
-        os = Cs.length,
-        Es = ss[ks - 1],
-        Ps = (1 << ts.b) - 1,
-        Os = -ts.b;
-      Es || hs(0);
-      let zs = 0,
-        ps = ts.b,
-        xs = (ks << 3) - 8 + Ds(Es) - ps,
-        qs = -1;
-      for (; xs > Os && qs < os;) {
-        const ks = xs >> 3;
-        zs = (zs << ps | (ss[ks] | ss[ks + 1] << 8 | ss[ks + 2] << 16) >> (7 & xs)) & Ps, Cs[++qs] = ts.s[zs], xs -= ps = ts.n[zs]
+    ab = new Qb(new Hb([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    lb = ib(ab, 0),
+    Nb = new Qb(new Hb([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    sb = ib(Nb, 3),
+    xb = (bb, Lb, Qb) => {
+      const Yb = bb.length,
+        Vb = Lb.length,
+        Hb = bb[Yb - 1],
+        Sb = (1 << Qb.b) - 1,
+        rb = -Qb.b;
+      Hb || mb(0);
+      let fb = 0,
+        Ab = Qb.b,
+        Fb = (Yb << 3) - 8 + wb(Hb) - Ab,
+        Xb = -1;
+      for (; Fb > rb && Xb < Vb;) {
+        const Yb = Fb >> 3;
+        fb = (fb << Ab | (bb[Yb] | bb[Yb + 1] << 8 | bb[Yb + 2] << 16) >> (7 & Fb)) & Sb, Lb[++Xb] = Qb.s[fb], Fb -= Ab = Qb.n[fb]
       }
-      xs == Os && qs + 1 == os || hs(0)
+      Fb == rb && Xb + 1 == Vb || mb(0)
     },
-    ns = (ss, Cs, ts) => {
-      let ks = 6;
-      const os = Cs.length + 3 >> 2,
-        Es = os << 1,
-        Ps = os + Es;
-      us(ss.subarray(ks, ks += ss[0] | ss[1] << 8), Cs.subarray(0, os), ts), us(ss.subarray(ks, ks += ss[2] | ss[3] << 8), Cs.subarray(os, Es), ts), us(ss.subarray(ks, ks += ss[4] | ss[5] << 8), Cs.subarray(Es, Ps), ts), us(ss.subarray(ks), Cs.subarray(Ps), ts)
+    zb = (bb, Lb, Qb) => {
+      let Yb = 6;
+      const Vb = Lb.length + 3 >> 2,
+        Hb = Vb << 1,
+        Sb = Vb + Hb;
+      xb(bb.subarray(Yb, Yb += bb[0] | bb[1] << 8), Lb.subarray(0, Vb), Qb), xb(bb.subarray(Yb, Yb += bb[2] | bb[3] << 8), Lb.subarray(Vb, Hb), Qb), xb(bb.subarray(Yb, Yb += bb[4] | bb[5] << 8), Lb.subarray(Hb, Sb), Qb), xb(bb.subarray(Yb), Lb.subarray(Sb), Qb)
     },
-    vs = (ss, Cs, os) => {
-      let Es = Cs.b;
-      const zs = ss[Es],
-        ps = zs >> 1 & 3;
-      Cs.l = 1 & zs;
-      const xs = zs >> 3 | ss[Es + 1] << 5 | ss[Es + 2] << 13,
-        Ms = (Es += 3) + xs;
-      if (1 == ps) {
-        if (Es >= ss.length) return;
-        return Cs.b = Es + 1, os ? (Os(os, ss[Es], Cs.y, Cs.y += xs), os) : Os(new ts(xs), ss[Es])
+    Pb = (bb, Lb, Vb) => {
+      let Hb = Lb.b;
+      const fb = bb[Hb],
+        Ab = fb >> 1 & 3;
+      Lb.l = 1 & fb;
+      const Fb = fb >> 3 | bb[Hb + 1] << 5 | bb[Hb + 2] << 13,
+        ib = (Hb += 3) + Fb;
+      if (1 == Ab) {
+        if (Hb >= bb.length) return;
+        return Lb.b = Hb + 1, Vb ? (rb(Vb, bb[Hb], Lb.y, Lb.y += Fb), Vb) : rb(new Qb(Fb), bb[Hb])
       }
-      if (!(Ms > ss.length)) {
-        if (0 == ps) return Cs.b = Ms, os ? (os.set(ss.subarray(Es, Ms), Cs.y), Cs.y += xs, os) : Ps(ss, Es, Ms);
-        if (2 == ps) {
-          const zs = ss[Es],
-            ps = 3 & zs,
-            xs = zs >> 2 & 3;
-          let vs = zs >> 4,
-            ls = 0,
-            Vs = 0;
-          ps < 2 ? 1 & xs ? vs |= ss[++Es] << 4 | (2 & xs && ss[++Es] << 12) : vs = zs >> 3 : (Vs = xs, xs < 2 ? (vs |= (63 & ss[++Es]) << 4, ls = ss[Es] >> 6 | ss[++Es] << 2) : 2 == xs ? (vs |= ss[++Es] << 4 | (3 & ss[++Es]) << 12, ls = ss[Es] >> 2 | ss[++Es] << 6) : (vs |= ss[++Es] << 4 | (63 & ss[++Es]) << 12, ls = ss[Es] >> 6 | ss[++Es] << 2 | ss[++Es] << 10)), ++Es;
-          let Gs = os ? os.subarray(Cs.y, Cs.y + Cs.m) : new ts(Cs.m),
-            as = Gs.length - vs;
-          if (as < 0 && hs(0), 0 == ps) Gs.set(ss.subarray(Es, Es += vs), as);
-          else if (1 == ps) Os(Gs, ss[Es++], as);
+      if (!(ib > bb.length)) {
+        if (0 == Ab) return Lb.b = ib, Vb ? (Vb.set(bb.subarray(Hb, ib), Lb.y), Lb.y += Fb, Vb) : Sb(bb, Hb, ib);
+        if (2 == Ab) {
+          const fb = bb[Hb],
+            Ab = 3 & fb,
+            Fb = fb >> 2 & 3;
+          let Pb = fb >> 4,
+            gb = 0,
+            Jb = 0;
+          Ab < 2 ? 1 & Fb ? Pb |= bb[++Hb] << 4 | (2 & Fb && bb[++Hb] << 12) : Pb = fb >> 3 : (Jb = Fb, Fb < 2 ? (Pb |= (63 & bb[++Hb]) << 4, gb = bb[Hb] >> 6 | bb[++Hb] << 2) : 2 == Fb ? (Pb |= bb[++Hb] << 4 | (3 & bb[++Hb]) << 12, gb = bb[Hb] >> 2 | bb[++Hb] << 6) : (Pb |= bb[++Hb] << 4 | (63 & bb[++Hb]) << 12, gb = bb[Hb] >> 6 | bb[++Hb] << 2 | bb[++Hb] << 10)), ++Hb;
+          let eb = Vb ? Vb.subarray(Lb.y, Lb.y + Lb.m) : new Qb(Lb.m),
+            Kb = eb.length - Pb;
+          if (Kb < 0 && mb(0), 0 == Ab) eb.set(bb.subarray(Hb, Hb += Pb), Kb);
+          else if (1 == Ab) rb(eb, bb[Hb++], Kb);
           else {
-            let os = Cs.h;
-            if (2 == ps) {
-              const Ps = ((ss, Cs) => {
-                let os = 0,
-                  Es = -1;
-                const Ps = new ts(292),
-                  zs = ss[Cs],
-                  ps = Ps.subarray(0, 256),
-                  xs = Ps.subarray(256, 268),
-                  fs = new ks(Ps.buffer, 268);
-                if (zs < 128) {
-                  const [ts, ks] = qs(ss, Cs + 1, 6), os = ts << 3, Ps = ss[Cs += zs];
-                  Ps || hs(0);
-                  let Os = 0,
-                    xs = 0,
-                    fs = ks.b,
-                    Hs = fs,
-                    Ts = (++Cs << 3) - 8 + Ds(Ps);
-                  for (; Es > 254 && hs(0), Ts -= fs, !(Ts < os);) {
-                    let Cs = Ts >> 3;
-                    if (Os += (ss[Cs] | ss[Cs + 1] << 8) >> (7 & Ts) & (1 << fs) - 1, ps[++Es] = ks.s[Os], Ts -= Hs, Ts < os) break;
-                    Cs = Ts >> 3, xs += (ss[Cs] | ss[Cs + 1] << 8) >> (7 & Ts) & (1 << Hs) - 1, ps[++Es] = ks.s[xs], fs = ks.n[Os], Os = ks.t[Os], Hs = ks.n[xs], xs = ks.t[xs]
-                  }++Es > 255 && hs(0)
+            let Vb = Lb.h;
+            if (2 == Ab) {
+              const Sb = ((bb, Lb) => {
+                let Vb = 0,
+                  Hb = -1;
+                const Sb = new Qb(292),
+                  fb = bb[Lb],
+                  Ab = Sb.subarray(0, 256),
+                  Fb = Sb.subarray(256, 268),
+                  Gb = new Yb(Sb.buffer, 268);
+                if (fb < 128) {
+                  const [Qb, Yb] = Xb(bb, Lb + 1, 6), Vb = Qb << 3, Sb = bb[Lb += fb];
+                  Sb || mb(0);
+                  let rb = 0,
+                    Fb = 0,
+                    Gb = Yb.b,
+                    Tb = Gb,
+                    kb = (++Lb << 3) - 8 + wb(Sb);
+                  for (; Hb > 254 && mb(0), kb -= Gb, !(kb < Vb);) {
+                    let Lb = kb >> 3;
+                    if (rb += (bb[Lb] | bb[Lb + 1] << 8) >> (7 & kb) & (1 << Gb) - 1, Ab[++Hb] = Yb.s[rb], kb -= Tb, kb < Vb) break;
+                    Lb = kb >> 3, Fb += (bb[Lb] | bb[Lb + 1] << 8) >> (7 & kb) & (1 << Tb) - 1, Ab[++Hb] = Yb.s[Fb], Gb = Yb.n[rb], rb = Yb.t[rb], Tb = Yb.n[Fb], Fb = Yb.t[Fb]
+                  }++Hb > 255 && mb(0)
                 } else {
-                  for (Es = zs - 127; os < Es; os += 2) {
-                    const ts = ss[++Cs];
-                    ps[os] = ts >> 4, ps[os + 1] = 15 & ts
-                  }++Cs
+                  for (Hb = fb - 127; Vb < Hb; Vb += 2) {
+                    const Qb = bb[++Lb];
+                    Ab[Vb] = Qb >> 4, Ab[Vb + 1] = 15 & Qb
+                  }++Lb
                 }
-                let Hs = 0;
-                for (os = 0; os < Es; ++os) {
-                  const ss = ps[os];
-                  ss > 11 && hs(0), Hs += ss && 1 << ss - 1
+                let Tb = 0;
+                for (Vb = 0; Vb < Hb; ++Vb) {
+                  const bb = Ab[Vb];
+                  bb > 11 && mb(0), Tb += bb && 1 << bb - 1
                 }
-                const Ts = Ds(Hs) + 1,
-                  Ms = 1 << Ts,
-                  ws = Ms - Hs;
-                for (ws & ws - 1 && hs(0), ps[Es++] = Ds(ws) + 1, os = 0; os < Es; ++os) {
-                  const ss = ps[os];
-                  ++xs[ps[os] = ss && Ts + 1 - ss]
+                const kb = wb(Tb) + 1,
+                  ib = 1 << kb,
+                  ab = ib - Tb;
+                for (ab & ab - 1 && mb(0), Ab[Hb++] = wb(ab) + 1, Vb = 0; Vb < Hb; ++Vb) {
+                  const bb = Ab[Vb];
+                  ++Fb[Ab[Vb] = bb && kb + 1 - bb]
                 }
-                const Xs = new ts(Ms << 1),
-                  As = Xs.subarray(0, Ms),
-                  Ss = Xs.subarray(Ms);
-                for (fs[Ts] = 0, os = Ts; os > 0; --os) {
-                  const ss = fs[os];
-                  Os(Ss, os, ss, fs[os - 1] = ss + xs[os] * (1 << Ts - os))
+                const lb = new Qb(ib << 1),
+                  Nb = lb.subarray(0, ib),
+                  sb = lb.subarray(ib);
+                for (Gb[kb] = 0, Vb = kb; Vb > 0; --Vb) {
+                  const bb = Gb[Vb];
+                  rb(sb, Vb, bb, Gb[Vb - 1] = bb + Fb[Vb] * (1 << kb - Vb))
                 }
-                for (fs[0] != Ms && hs(0), os = 0; os < Es; ++os) {
-                  const ss = ps[os];
-                  if (ss) {
-                    const Cs = fs[ss];
-                    Os(As, os, Cs, fs[ss] = Cs + (1 << Ts - ss))
+                for (Gb[0] != ib && mb(0), Vb = 0; Vb < Hb; ++Vb) {
+                  const bb = Ab[Vb];
+                  if (bb) {
+                    const Lb = Gb[bb];
+                    rb(Nb, Vb, Lb, Gb[bb] = Lb + (1 << kb - bb))
                   }
                 }
-                return [Cs, {
-                  n: Ss,
-                  b: Ts,
-                  s: As
+                return [Lb, {
+                  n: sb,
+                  b: kb,
+                  s: Nb
                 }]
-              })(ss, Es);
-              ls += Es - (Es = Ps[0]), Cs.h = os = Ps[1]
-            } else os || hs(0);
-            (Vs ? ns : us)(ss.subarray(Es, Es += ls), Gs.subarray(as), os)
+              })(bb, Hb);
+              gb += Hb - (Hb = Sb[0]), Lb.h = Vb = Sb[1]
+            } else Vb || mb(0);
+            (Jb ? zb : xb)(bb.subarray(Hb, Hb += gb), eb.subarray(Kb), Vb)
           }
-          let Fs = ss[Es++];
-          if (Fs) {
-            255 == Fs ? Fs = 32512 + (ss[Es++] | ss[Es++] << 8) : Fs > 127 && (Fs = Fs - 128 << 8 | ss[Es++]);
-            const Os = ss[Es++];
-            3 & Os && hs(0);
-            const zs = [Hs, Ts, fs];
-            for (let os = 2; os > -1; --os) {
-              const Ps = Os >> 2 + (os << 1) & 3;
-              if (1 == Ps) {
-                const Cs = new ts([0, 0, ss[Es++]]);
-                zs[os] = {
-                  s: Cs.subarray(2, 3),
-                  n: Cs.subarray(0, 1),
-                  t: new ks(Cs.buffer, 0, 1),
+          let pb = bb[Hb++];
+          if (pb) {
+            255 == pb ? pb = 32512 + (bb[Hb++] | bb[Hb++] << 8) : pb > 127 && (pb = pb - 128 << 8 | bb[Hb++]);
+            const rb = bb[Hb++];
+            3 & rb && mb(0);
+            const fb = [Tb, kb, Gb];
+            for (let Vb = 2; Vb > -1; --Vb) {
+              const Sb = rb >> 2 + (Vb << 1) & 3;
+              if (1 == Sb) {
+                const Lb = new Qb([0, 0, bb[Hb++]]);
+                fb[Vb] = {
+                  s: Lb.subarray(2, 3),
+                  n: Lb.subarray(0, 1),
+                  t: new Yb(Lb.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == Ps ? [Es, zs[os]] = qs(ss, Es, 9 - (1 & os)) : 3 == Ps && (Cs.t || hs(0), zs[os] = Cs.t[os])
+              } else 2 == Sb ? [Hb, fb[Vb]] = Xb(bb, Hb, 9 - (1 & Vb)) : 3 == Sb && (Lb.t || mb(0), fb[Vb] = Lb.t[Vb])
             }
-            const [ps, xs, us] = Cs.t = zs, ns = ss[Ms - 1];
-            ns || hs(0);
-            let vs = (Ms << 3) - 8 + Ds(ns) - us.b,
-              ls = vs >> 3,
-              Vs = 0,
-              Bs = (ss[ls] | ss[ls + 1] << 8) >> (7 & vs) & (1 << us.b) - 1;
-            ls = (vs -= xs.b) >> 3;
-            let bs = (ss[ls] | ss[ls + 1] << 8) >> (7 & vs) & (1 << xs.b) - 1;
-            ls = (vs -= ps.b) >> 3;
-            let cs = (ss[ls] | ss[ls + 1] << 8) >> (7 & vs) & (1 << ps.b) - 1;
-            for (++Fs; --Fs;) {
-              const ts = us.s[Bs],
-                ks = us.n[Bs],
-                os = ps.s[cs],
-                Es = ps.n[cs],
-                Ps = xs.s[bs],
-                Os = xs.n[bs];
-              ls = (vs -= Ps) >> 3;
-              const zs = 1 << Ps;
-              let Ds = zs + ((ss[ls] | ss[ls + 1] << 8 | ss[ls + 2] << 16 | ss[ls + 3] << 24) >>> (7 & vs) & zs - 1);
-              ls = (vs -= As[os]) >> 3;
-              let qs = Ss[os] + ((ss[ls] | ss[ls + 1] << 8 | ss[ls + 2] << 16) >> (7 & vs) & (1 << As[os]) - 1);
-              ls = (vs -= ws[ts]) >> 3;
-              const fs = Xs[ts] + ((ss[ls] | ss[ls + 1] << 8 | ss[ls + 2] << 16) >> (7 & vs) & (1 << ws[ts]) - 1);
-              if ((vs < 0 || as + fs > Gs.length || Vs + fs + qs > Gs.length) && hs(0), ls = (vs -= ks) >> 3, Bs = us.t[Bs] + ((ss[ls] | ss[ls + 1] << 8) >> (7 & vs) & (1 << ks) - 1), ls = (vs -= Es) >> 3, cs = ps.t[cs] + ((ss[ls] | ss[ls + 1] << 8) >> (7 & vs) & (1 << Es) - 1), ls = (vs -= Os) >> 3, bs = xs.t[bs] + ((ss[ls] | ss[ls + 1] << 8) >> (7 & vs) & (1 << Os) - 1), Ds > 3) Cs.o[2] = Cs.o[1], Cs.o[1] = Cs.o[0], Cs.o[0] = Ds -= 3;
+            const [Ab, Fb, xb] = Lb.t = fb, zb = bb[ib - 1];
+            zb || mb(0);
+            let Pb = (ib << 3) - 8 + wb(zb) - xb.b,
+              gb = Pb >> 3,
+              Jb = 0,
+              Mb = (bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << xb.b) - 1;
+            gb = (Pb -= Fb.b) >> 3;
+            let ob = (bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << Fb.b) - 1;
+            gb = (Pb -= Ab.b) >> 3;
+            let jb = (bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << Ab.b) - 1;
+            for (++pb; --pb;) {
+              const Qb = xb.s[Mb],
+                Yb = xb.n[Mb],
+                Vb = Ab.s[jb],
+                Hb = Ab.n[jb],
+                Sb = Fb.s[ob],
+                rb = Fb.n[ob];
+              gb = (Pb -= Sb) >> 3;
+              const fb = 1 << Sb;
+              let wb = fb + ((bb[gb] | bb[gb + 1] << 8 | bb[gb + 2] << 16 | bb[gb + 3] << 24) >>> (7 & Pb) & fb - 1);
+              gb = (Pb -= Nb[Vb]) >> 3;
+              let Xb = sb[Vb] + ((bb[gb] | bb[gb + 1] << 8 | bb[gb + 2] << 16) >> (7 & Pb) & (1 << Nb[Vb]) - 1);
+              gb = (Pb -= ab[Qb]) >> 3;
+              const Gb = lb[Qb] + ((bb[gb] | bb[gb + 1] << 8 | bb[gb + 2] << 16) >> (7 & Pb) & (1 << ab[Qb]) - 1);
+              if ((Pb < 0 || Kb + Gb > eb.length || Jb + Gb + Xb > eb.length) && mb(0), gb = (Pb -= Yb) >> 3, Mb = xb.t[Mb] + ((bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << Yb) - 1), gb = (Pb -= Hb) >> 3, jb = Ab.t[jb] + ((bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << Hb) - 1), gb = (Pb -= rb) >> 3, ob = Fb.t[ob] + ((bb[gb] | bb[gb + 1] << 8) >> (7 & Pb) & (1 << rb) - 1), wb > 3) Lb.o[2] = Lb.o[1], Lb.o[1] = Lb.o[0], Lb.o[0] = wb -= 3;
               else {
-                const ss = Ds - (0 != fs);
-                ss ? (Ds = 3 == ss ? Cs.o[0] - 1 : Cs.o[ss], ss > 1 && (Cs.o[2] = Cs.o[1]), Cs.o[1] = Cs.o[0], Cs.o[0] = Ds) : Ds = Cs.o[0]
+                const bb = wb - (0 != Gb);
+                bb ? (wb = 3 == bb ? Lb.o[0] - 1 : Lb.o[bb], bb > 1 && (Lb.o[2] = Lb.o[1]), Lb.o[1] = Lb.o[0], Lb.o[0] = wb) : wb = Lb.o[0]
               }
-              for (let ss = 0; ss < fs; ++ss) Gs[Vs + ss] = Gs[as + ss];
-              Vs += fs, as += fs;
-              let Hs = Vs - Ds;
-              if (Hs < 0) {
-                let ss = -Hs;
-                const ts = Cs.e + Hs;
-                ts < 0 && hs(4), ss > qs && (ss = qs);
-                for (let ks = 0; ks < ss; ++ks) Gs[Vs + ks] = Cs.w[ts + ks];
-                Vs += ss, qs -= ss, Hs = 0
+              for (let bb = 0; bb < Gb; ++bb) eb[Jb + bb] = eb[Kb + bb];
+              Jb += Gb, Kb += Gb;
+              let Tb = Jb - wb;
+              if (Tb < 0) {
+                let bb = -Tb;
+                const Qb = Lb.e + Tb;
+                Qb < 0 && mb(4), bb > Xb && (bb = Xb);
+                for (let Yb = 0; Yb < bb; ++Yb) eb[Jb + Yb] = Lb.w[Qb + Yb];
+                Jb += bb, Xb -= bb, Tb = 0
               }
-              for (let ss = 0; ss < qs; ++ss) Gs[Vs + ss] = Gs[Hs + ss];
-              Vs += qs
+              for (let bb = 0; bb < Xb; ++bb) eb[Jb + bb] = eb[Tb + bb];
+              Jb += Xb
             }
-            if (Vs != as)
-              for (; as < Gs.length;) Gs[Vs++] = Gs[as++];
-            else Vs = Gs.length;
-            os ? Cs.y += Vs : Gs = Ps(Gs, 0, Vs)
-          } else if (os) {
-            if (Cs.y += vs, as)
-              for (let ss = 0; ss < vs; ++ss) Gs[ss] = Gs[as + ss]
-          } else as && (Gs = Ps(Gs, as));
-          return Cs.b = Ms, Gs
+            if (Jb != Kb)
+              for (; Kb < eb.length;) eb[Jb++] = eb[Kb++];
+            else Jb = eb.length;
+            Vb ? Lb.y += Jb : eb = Sb(eb, 0, Jb)
+          } else if (Vb) {
+            if (Lb.y += Pb, Kb)
+              for (let bb = 0; bb < Pb; ++bb) eb[bb] = eb[Kb + bb]
+          } else Kb && (eb = Sb(eb, Kb));
+          return Lb.b = ib, eb
         }
-        hs(2)
+        mb(2)
       }
     };
-  class ls {
+  class gb {
     output = null;
     decoded = 0;
     done = !1;
     st = null;
     parts = [];
-    hO = 0;
+    zA = 0;
     needed = 18;
     size;
-    constructor(ss) {
-      this.size = ss
+    constructor(bb) {
+      this.size = bb
     }
-    push(ss) {
+    push(bb) {
       if (this.done) return;
-      if (this.parts.push(ss), this.hO += ss.length, this.hO < this.needed) return;
-      const Cs = ((ss, Cs) => {
-        if (1 == ss.length) return ss[0];
-        const ks = new ts(Cs);
-        for (let ts = 0, os = 0; ts < ss.length; ++ts) {
-          const Cs = ss[ts];
-          ks.set(Cs, os), os += Cs.length
+      if (this.parts.push(bb), this.zA += bb.length, this.zA < this.needed) return;
+      const Lb = ((bb, Lb) => {
+        if (1 == bb.length) return bb[0];
+        const Yb = new Qb(Lb);
+        for (let Qb = 0, Vb = 0; Qb < bb.length; ++Qb) {
+          const Lb = bb[Qb];
+          Yb.set(Lb, Vb), Vb += Lb.length
         }
-        return ks
-      })(this.parts, this.hO);
-      let ks = this.st;
-      if (!ks) {
-        const ss = xs(Cs, new ts(0));
-        "number" != typeof ss && ss.u === this.size || hs(0, `not a zstd frame of ${this.size} bytes`), ks = this.st = xs(Cs, 1), ks.e = 0, this.output = ks.w
+        return Yb
+      })(this.parts, this.zA);
+      let Yb = this.st;
+      if (!Yb) {
+        const bb = Fb(Lb, new Qb(0));
+        "number" != typeof bb && bb.u === this.size || mb(0, `not a zstd frame of ${this.size} bytes`), Yb = this.st = Fb(Lb, 1), Yb.e = 0, this.output = Yb.w
       }
       for (;;) {
-        const ss = Cs.length - ks.b;
-        if (ss < 3) {
+        const bb = Lb.length - Yb.b;
+        if (bb < 3) {
           this.needed = 3;
           break
         }
-        const ts = Cs[ks.b],
-          os = ts >> 1 & 3;
-        3 == os && hs(2);
-        const Es = ts >> 3 | Cs[ks.b + 1] << 5 | Cs[ks.b + 2] << 13;
-        Es > ks.m && hs(0), 0 == os && ks.y + Es > ks.u && hs(0);
-        const Ps = 1 == os ? 4 : 3 + Es;
-        if (ss < Ps) {
-          this.needed = Ps;
+        const Qb = Lb[Yb.b],
+          Vb = Qb >> 1 & 3;
+        3 == Vb && mb(2);
+        const Hb = Qb >> 3 | Lb[Yb.b + 1] << 5 | Lb[Yb.b + 2] << 13;
+        Hb > Yb.m && mb(0), 0 == Vb && Yb.y + Hb > Yb.u && mb(0);
+        const Sb = 1 == Vb ? 4 : 3 + Hb;
+        if (bb < Sb) {
+          this.needed = Sb;
           break
         }
-        if (vs(Cs, ks, ks.w) || hs(5), ks.e = ks.y, (ks.y > ks.u || ks.l && ks.y != ks.u) && hs(0), ks.l) {
+        if (Pb(Lb, Yb, Yb.w) || mb(5), Yb.e = Yb.y, (Yb.y > Yb.u || Yb.l && Yb.y != Yb.u) && mb(0), Yb.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = ks.y;
-      const os = Cs.subarray(ks.b);
-      this.parts = os.length ? [os] : [], this.hO = os.length, ks.b = 0
+      this.decoded = Yb.y;
+      const Vb = Lb.subarray(Yb.b);
+      this.parts = Vb.length ? [Vb] : [], this.zA = Vb.length, Yb.b = 0
     }
   }
-  class Vs {
+  class Jb {
     post;
     href = "";
-    Lx = null;
+    wF = null;
     given = 0;
     stopped = !1;
-    constructor(ss) {
-      this.post = ss
+    constructor(bb) {
+      this.post = bb
     }
-    take(Cs) {
+    take(Lb) {
       if (!this.stopped) try {
-        this.answer(Cs)
-      } catch (ts) {
-        this.stop(ts instanceof RangeError ? `out of memory decoding ${this.href}: ${ss(ts)}` : `${this.href} did not decode: ${ss(ts)}`)
+        this.answer(Lb)
+      } catch (Qb) {
+        this.stop(Qb instanceof RangeError ? `out of memory decoding ${this.href}: ${bb(Qb)}` : `${this.href} did not decode: ${bb(Qb)}`)
       }
     }
-    answer(ss) {
-      if (null === this.Lx) {
-        const [Cs, ts] = ss;
-        return this.href = Cs, void(this.Lx = new ls(ts))
+    answer(bb) {
+      if (null === this.wF) {
+        const [Lb, Qb] = bb;
+        return this.href = Lb, void(this.wF = new gb(Qb))
       }
-      if (null === ss) return void this.stop(`${this.href} ended before its module did`);
-      const Cs = this.Lx;
-      Cs.push(ss);
+      if (null === bb) return void this.stop(`${this.href} ended before its module did`);
+      const Lb = this.wF;
+      Lb.push(bb);
       const {
-        output: ts,
-        decoded: ks
-      } = Cs;
-      if (null !== ts && ks > this.given) {
-        const ss = ts.slice(this.given, ks).buffer;
-        this.given = ks, this.post(ss, [ss])
+        output: Qb,
+        decoded: Yb
+      } = Lb;
+      if (null !== Qb && Yb > this.given) {
+        const bb = Qb.slice(this.given, Yb).buffer;
+        this.given = Yb, this.post(bb, [bb])
       }
-      Cs.done && this.stop(!0)
+      Lb.done && this.stop(!0)
     }
-    stop(ss) {
-      this.stopped = !0, this.post(ss)
+    stop(bb) {
+      this.stopped = !0, this.post(bb)
     }
   }
-  const Gs = globalThis.WorkerGlobalScope;
-  if (void 0 !== Gs && globalThis instanceof Gs) {
-    const ss = globalThis,
-      Cs = new Vs((function(Cs) {
-        let ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        ss.postMessage(Cs, ts)
+  const eb = globalThis.WorkerGlobalScope;
+  if (void 0 !== eb && globalThis instanceof eb) {
+    const bb = globalThis,
+      Lb = new Jb((function(Lb) {
+        let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        bb.postMessage(Lb, Qb)
       }));
-    ss.addEventListener("message", (ss => {
+    bb.addEventListener("message", (bb => {
       let {
-        data: ts
-      } = ss;
-      Cs.take(ts)
+        data: Qb
+      } = bb;
+      Lb.take(Qb)
     }))
   }
 })();

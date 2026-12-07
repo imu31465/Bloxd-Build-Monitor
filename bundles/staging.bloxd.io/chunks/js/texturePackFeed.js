@@ -1,30 +1,30 @@
-export const id = 74;
-export const ids = [74];
+export const id = 75;
+export const ids = [75];
 export const modules = {
-  57492: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      startPageTexturePackFeed: () => Ps
+  58242: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      startPageTexturePackFeed: () => Sb
     });
-    var ks = ts(1438),
-      os = ts(21),
-      Es = ts(57483);
+    var Yb = Qb(1484),
+      Vb = Qb(40),
+      Hb = Qb(58227);
 
-    function Ps(ss, Cs) {
-      const ts = new Es.b({
-        store: os.f,
-        warn: ss,
-        oneShot: Cs,
-        fetchLatest: async ss => {
-          const Cs = await fetch(`${ks.clientSideServerUrls.texturePackUrl}/${ss}.json`, {
+    function Sb(bb, Lb) {
+      const Qb = new Hb.c({
+        store: Vb.f,
+        warn: bb,
+        oneShot: Lb,
+        fetchLatest: async bb => {
+          const Lb = await fetch(`${Yb.clientSideServerUrls.texturePackUrl}/${bb}.json`, {
             cache: "reload"
           });
-          if (!Cs.ok) throw new Error(`fetching texture pack ${ss} answered HTTP ${Cs.status}`);
-          return await Cs.json()
+          if (!Lb.ok) throw new Error(`fetching texture pack ${bb} answered HTTP ${Lb.status}`);
+          return await Lb.json()
         }
       });
-      return (0, Es.e)(ts), ts
+      return (0, Hb.d)(Qb), Qb
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

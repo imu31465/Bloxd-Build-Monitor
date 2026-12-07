@@ -1,172 +1,198 @@
 export const id = 22;
 export const ids = [22];
 export const modules = {
-  36505: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Es
+  36801: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb
     });
-    var ks = ts(5974),
-      os = ts(5982);
+    var Yb = Qb(6108),
+      Vb = Qb(6116);
 
-    function Es(ss) {
+    function Hb(bb) {
       let {
-        children: Cs,
-        showing: ts,
-        globallyUniqueKey: Es,
-        alwaysMountChildren: Ps = !1,
-        doGameplayStartStopOnShow: Os = !0,
-        keepsMovement: zs = !1
-      } = ss;
-      return (0, os.e)(!0, ts, Es, zs), (0, ks.b)(Os, ts), ts || Ps ? Cs : null
+        children: Lb,
+        showing: Qb,
+        globallyUniqueKey: Hb,
+        alwaysMountChildren: Sb = !1,
+        doGameplayStartStopOnShow: rb = !0,
+        keepsMovement: fb = !1
+      } = bb;
+      return (0, Vb.c)(!0, Qb, Hb, fb), (0, Yb.b)(rb, Qb), Qb || Sb ? Lb : null
     }
   },
-  36715: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Os,
-      e: () => zs,
-      f: () => hs,
-      j: () => ps,
-      l: () => Hs
+  37009: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => fb,
+      h: () => mb,
+      i: () => Ab,
+      k: () => Fb,
+      l: () => wb,
+      m: () => lb
     });
-    var ks = ts(49),
-      os = ts(5037),
-      Es = ts(3959),
-      Ps = ts(14);
-    const Os = 8,
-      zs = "InGameHeaderContainer",
-      hs = "TopRightElements";
+    var Yb = Qb(73),
+      Vb = Qb(4409),
+      Hb = Qb(3961),
+      Sb = Qb(30),
+      rb = Qb(5724);
+    const fb = 8,
+      mb = "InGameHeaderContainer",
+      Ab = "TopRightElements",
+      Fb = "TopRightAlerts";
 
-    function ps(ss) {
-      const [Cs] = (0, os.b)(), [ts, Es] = (0, ks.useState)(!1);
-      return (0, ks.useLayoutEffect)((() => {
-        if (!ss) return;
-        const Cs = document.querySelector(`.${zs}`),
-          ts = document.querySelector(`.${hs}`),
-          ks = () => {
-            const ks = ss.getBoundingClientRect(),
-              os = Cs ? Cs.getBoundingClientRect().right : 0,
-              Ps = ts ? ts.getBoundingClientRect().left : window.innerWidth,
-              zs = ks.left < os + Os,
-              hs = ks.right > Ps - Os;
-            Es(zs || hs)
+    function wb(bb) {
+      const [Lb] = (0, Vb.e)(), [Qb, Hb] = (0, Yb.useState)(!1);
+      return (0, Yb.useLayoutEffect)((() => {
+        if (!bb) return;
+        const Lb = document.querySelector(`.${mb}`),
+          Qb = document.querySelector(`.${Ab}`),
+          Yb = () => {
+            const Yb = bb.getBoundingClientRect(),
+              Vb = Lb ? Lb.getBoundingClientRect().right : 0,
+              Sb = Qb ? Qb.getBoundingClientRect().left : window.innerWidth,
+              rb = Yb.left < Vb + fb,
+              mb = Yb.right > Sb - fb;
+            Hb(rb || mb)
           };
-        ks();
-        const os = new ResizeObserver(ks);
-        return os.observe(ss), Cs && os.observe(Cs), ts && os.observe(ts), () => {
-          os.disconnect()
+        Yb();
+        const Vb = new ResizeObserver(Yb);
+        return Vb.observe(bb), Lb && Vb.observe(Lb), Qb && Vb.observe(Qb), () => {
+          Vb.disconnect()
         }
-      }), [ss, Cs]), ts
+      }), [bb, Lb]), Qb
     }
-    const xs = `.InGameUi .${zs}`,
-      Ds = [xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      qs = 1e3,
-      fs = {
+    const Xb = `.InGameUi .${mb}`,
+      Gb = [Xb, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      Tb = `.InGameUi .${Ab}`,
+      kb = `${Tb} .${rb.e}`,
+      ib = 1e3,
+      ab = {
         top: null,
-        bottom: null
+        bottom: null,
+        belowToasts: null
       };
 
-    function Hs(ss) {
-      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
-        ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [os, zs] = (0, ks.useState)(fs), hs = (0, ks.useRef)(null);
-      return (0, ks.useLayoutEffect)((() => {
-        if (!ss) return;
-        const ks = new ResizeObserver((() => {
-          fs()
+    function lb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
+        Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [rb, mb] = (0, Yb.useState)(ab), Ab = (0, Yb.useRef)(null);
+      return (0, Yb.useLayoutEffect)((() => {
+        if (!bb) return;
+        const Yb = new ResizeObserver((() => {
+          Nb()
         }));
-        ks.observe(ss), Cs && Cs !== ss && ks.observe(Cs);
-        let os = [];
+        Yb.observe(bb), Lb && Lb !== bb && Yb.observe(Lb);
+        let rb = [],
+          wb = null;
 
-        function ps(ss, Cs) {
-          zs((ts => ts.top === ss && ts.bottom === Cs ? ts : {
-            top: ss,
-            bottom: Cs
+        function ab(bb, Lb, Qb) {
+          mb((Yb => Yb.top === bb && Yb.bottom === Lb && Yb.belowToasts === Qb ? Yb : {
+            top: bb,
+            bottom: Lb,
+            belowToasts: Qb
           }))
         }
 
-        function fs() {
-          var Es, Ps, zs;
-          const hs = ss.getBoundingClientRect(),
-            qs = Math.ceil(hs.bottom),
-            fs = function() {
-              const ss = Ds.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
-              for (const Cs of ss) os.includes(Cs) || ks.observe(Cs);
-              for (const Cs of os) ss.includes(Cs) || ks.unobserve(Cs);
-              return os = ss, ss
+        function lb(bb) {
+          var Qb, Yb;
+          const Vb = null !== (Qb = null === Lb || void 0 === Lb || null === (Yb = Lb.offsetParent) || void 0 === Yb ? void 0 : Yb.getBoundingClientRect().top) && void 0 !== Qb ? Qb : 0;
+          return Math.ceil(bb + fb / 2) - Math.round(Vb)
+        }
+
+        function Nb() {
+          var Lb;
+          const Hb = bb.getBoundingClientRect(),
+            Sb = Math.ceil(Hb.bottom),
+            mb = function() {
+              var bb, Lb;
+              const Qb = Gb.map((bb => document.querySelector(bb))).filter((bb => null !== bb));
+              wb = Vb ? document.querySelector(kb) : null;
+              const Hb = null === (bb = wb) || void 0 === bb ? void 0 : bb.closest(Tb),
+                Sb = null === (Lb = wb) || void 0 === Lb ? void 0 : Lb.closest(`.${Fb}`),
+                fb = wb && Hb && Sb ? [...Qb, wb, Hb, Sb] : Qb;
+              for (const Vb of fb) rb.includes(Vb) || Yb.observe(Vb);
+              for (const Vb of rb) fb.includes(Vb) || Yb.unobserve(Vb);
+              return rb = fb, Qb
             }(),
-            Hs = fs.filter((ss => {
-              const Cs = ss.getBoundingClientRect();
-              return Cs.width > 0 && Cs.height > 0 && hs.left < Cs.right + Os && hs.right > Cs.left - Os
+            Ab = function(bb) {
+              if (!wb) return null;
+              const Lb = wb.getBoundingClientRect();
+              return Lb.height <= 0 ? null : Array.from(wb.querySelectorAll(".NotificationToast")).some((Lb => {
+                const Qb = Lb.getBoundingClientRect();
+                return Qb.width > 0 && bb.left < Qb.right + fb && bb.right > Qb.left - fb
+              })) ? lb(Lb.bottom) : null
+            }(Hb),
+            ib = mb.filter((bb => {
+              const Lb = bb.getBoundingClientRect();
+              return Lb.width > 0 && Lb.height > 0 && Hb.left < Lb.right + fb && Hb.right > Lb.left - fb
             }));
-          if (0 === Hs.length && !ts) return void ps(null, qs);
-          const Ts = fs.find((ss => ss.matches(xs))),
-            Ms = Math.max(null !== (Es = null === Ts || void 0 === Ts ? void 0 : Ts.getBoundingClientRect().bottom) && void 0 !== Es ? Es : 0, ...Hs.map((ss => ss.getBoundingClientRect().bottom))),
-            ws = null !== (Ps = null === Cs || void 0 === Cs || null === (zs = Cs.offsetParent) || void 0 === zs ? void 0 : zs.getBoundingClientRect().top) && void 0 !== Ps ? Ps : 0;
-          ps(Math.ceil(Ms + Os / 2) - Math.round(ws), qs)
+          if (0 === ib.length && !Qb) return void ab(null, Sb, Ab);
+          const Nb = mb.find((bb => bb.matches(Xb)));
+          ab(lb(Math.max(null !== (Lb = null === Nb || void 0 === Nb ? void 0 : Nb.getBoundingClientRect().bottom) && void 0 !== Lb ? Lb : 0, ...ib.map((bb => bb.getBoundingClientRect().bottom)))), Sb, Ab)
         }
-        hs.current = fs;
-        const Hs = setInterval(fs, qs);
-        fs(), window.addEventListener("resize", fs);
-        const Ts = (0, Ps.l)(Es.g, fs);
+        Ab.current = Nb;
+        const sb = setInterval(Nb, ib);
+        Nb(), window.addEventListener("resize", Nb);
+        const xb = (0, Sb.j)(Hb.f, Nb);
         return () => {
-          hs.current = null, ks.disconnect(), clearInterval(Hs), window.removeEventListener("resize", fs), Ts()
+          Ab.current = null, Yb.disconnect(), clearInterval(sb), window.removeEventListener("resize", Nb), xb()
         }
-      }), [ss, Cs, ts]), (0, ks.useLayoutEffect)((() => {
-        var ss;
-        null === (ss = hs.current) || void 0 === ss || ss.call(hs)
-      }), [os.top]), os
+      }), [bb, Lb, Qb, Vb]), (0, Yb.useLayoutEffect)((() => {
+        var bb;
+        null === (bb = Ab.current) || void 0 === bb || bb.call(Ab)
+      }), [rb.top, rb.belowToasts]), rb
     }
   },
-  39738: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps,
-      i: () => os,
-      l: () => Es
+  40198: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb,
+      g: () => Vb,
+      h: () => Hb
     });
-    var ks = ts(49);
+    var Yb = Qb(73);
 
-    function os(ss) {
-      return Os(ss, zs)
+    function Vb(bb) {
+      return rb(bb, fb)
     }
 
-    function Es(ss) {
-      return Os(ss, hs)
+    function Hb(bb) {
+      return rb(bb, mb)
     }
 
-    function Ps(ss) {
-      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
+    function Sb(bb) {
+      return `${Math.floor(bb/60)}:${String(bb%60).padStart(2,"0")}`
     }
 
-    function Os(ss, Cs) {
-      const [, ts] = (0, ks.useState)(null);
-      return (0, ks.useEffect)((() => {
-        if (0 === ss) return;
-        const ks = window.setInterval((() => {
-          const ks = Cs(ss);
-          ts((Cs => (null === Cs || void 0 === Cs ? void 0 : Cs.endsAt) === ss && Cs.value === ks ? Cs : {
-            endsAt: ss,
-            value: ks
+    function rb(bb, Lb) {
+      const [, Qb] = (0, Yb.useState)(null);
+      return (0, Yb.useEffect)((() => {
+        if (0 === bb) return;
+        const Yb = window.setInterval((() => {
+          const Yb = Lb(bb);
+          Qb((Lb => (null === Lb || void 0 === Lb ? void 0 : Lb.endsAt) === bb && Lb.value === Yb ? Lb : {
+            endsAt: bb,
+            value: Yb
           }))
         }), 250);
         return () => {
-          window.clearInterval(ks)
+          window.clearInterval(Yb)
         }
-      }), [ss, Cs]), Cs(ss)
+      }), [bb, Lb]), Lb(bb)
     }
 
-    function zs(ss) {
-      return (ss - performance.now()) / 1e3
+    function fb(bb) {
+      return (bb - performance.now()) / 1e3
     }
 
-    function hs(ss) {
-      return Math.max(0, Math.ceil(zs(ss)))
+    function mb(bb) {
+      return Math.max(0, Math.ceil(fb(bb)))
     }
   },
-  39780: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os
+  40237: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Vb
     });
-    const ks = [{
+    const Yb = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -183,178 +209,178 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function os(ss, Cs, ts) {
-      const os = Math.abs(ss - Cs),
-        Es = Date.now() - ts;
-      for (const Ps of ks)
-        if (ss < Ps.maxDist) return os >= Ps.hardUpdateDist || Es > Ps.timeBetweenSoftChecks && os >= Ps.softUpdateDist;
+    function Vb(bb, Lb, Qb) {
+      const Vb = Math.abs(bb - Lb),
+        Hb = Date.now() - Qb;
+      for (const Sb of Yb)
+        if (bb < Sb.maxDist) return Vb >= Sb.hardUpdateDist || Hb > Sb.timeBetweenSoftChecks && Vb >= Sb.softUpdateDist;
       return !1
     }
   },
-  41655: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => zs,
-      d: () => Ps,
-      h: () => Os,
-      k: () => hs,
-      m: () => xs,
-      q: () => Ds,
-      r: () => ps
+  42140: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => fb,
+      f: () => Sb,
+      h: () => rb,
+      j: () => mb,
+      n: () => Fb,
+      p: () => wb,
+      r: () => Ab
     });
-    const ks = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      os = [0, 1, 2, 0, 2, 3],
-      Es = [4, 5];
+    const Yb = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Vb = [0, 1, 2, 0, 2, 3],
+      Hb = [4, 5];
 
-    function Ps(ss, Cs, ts, ks, os) {
-      for (let Ps = 0; Ps < 6; Ps++) Es.includes(Ps) === os && qs(ss, Cs, ts, ks, Ps)
+    function Sb(bb, Lb, Qb, Yb, Vb) {
+      for (let Sb = 0; Sb < 6; Sb++) Hb.includes(Sb) === Vb && Xb(bb, Lb, Qb, Yb, Sb)
     }
 
-    function Os(ss, Cs, ts, ks) {
-      for (let os = 0; os < 6; os++) qs(ss, Cs, ts, ks, os)
+    function rb(bb, Lb, Qb, Yb) {
+      for (let Vb = 0; Vb < 6; Vb++) Xb(bb, Lb, Qb, Yb, Vb)
     }
 
-    function zs(ss, Cs, ts, ks, os) {
-      for (let Es = 0; Es < 3; Es++) {
-        const [Ps, zs] = [(Es + 1) % 3, (Es + 2) % 3];
-        for (const hs of [-1, 1])
-          for (const ps of [-1, 1]) {
-            const xs = [ts[0], ts[1], ts[2]];
-            xs[Ps] += hs * ks[Ps] / 2, xs[zs] += ps * ks[zs] / 2;
-            const Ds = [os, os, os];
-            Ds[Es] = ks[Es] + os, Os(ss, Cs, xs, Ds)
+    function fb(bb, Lb, Qb, Yb, Vb) {
+      for (let Hb = 0; Hb < 3; Hb++) {
+        const [Sb, fb] = [(Hb + 1) % 3, (Hb + 2) % 3];
+        for (const mb of [-1, 1])
+          for (const Ab of [-1, 1]) {
+            const Fb = [Qb[0], Qb[1], Qb[2]];
+            Fb[Sb] += mb * Yb[Sb] / 2, Fb[fb] += Ab * Yb[fb] / 2;
+            const wb = [Vb, Vb, Vb];
+            wb[Hb] = Yb[Hb] + Vb, rb(bb, Lb, Fb, wb)
           }
       }
     }
 
-    function hs(ss, Cs, ts, Es, Ps) {
-      for (let Os = 0; Os < 6; Os++)
-        for (const zs of [0, 1]) {
-          const [hs, ps, xs] = [zs + 2, zs + 1, (zs + 3) % 4], Ds = ss.length / 3;
-          for (const [Cs, os] of [
-              [zs, ps],
-              [hs, ps],
-              [hs, xs],
-              [zs, xs]
+    function mb(bb, Lb, Qb, Hb, Sb) {
+      for (let rb = 0; rb < 6; rb++)
+        for (const fb of [0, 1]) {
+          const [mb, Ab, Fb] = [fb + 2, fb + 1, (fb + 3) % 4], wb = bb.length / 3;
+          for (const [Lb, Vb] of [
+              [fb, Ab],
+              [mb, Ab],
+              [mb, Fb],
+              [fb, Fb]
             ])
-            for (let zs = 0; zs < 3; zs++) {
-              const hs = ks[3 * (4 * Os + Cs) + zs],
-                ps = ks[3 * (4 * Os + os) + zs];
-              ss.push((hs + (ps - hs) * Ps) * Es / 2 + ts[zs])
+            for (let fb = 0; fb < 3; fb++) {
+              const mb = Yb[3 * (4 * rb + Lb) + fb],
+                Ab = Yb[3 * (4 * rb + Vb) + fb];
+              bb.push((mb + (Ab - mb) * Sb) * Hb / 2 + Qb[fb])
             }
-          for (const ss of os) Cs.push(Ds + ss)
+          for (const bb of Vb) Lb.push(wb + bb)
         }
     }
 
-    function ps(ss, Cs, ts) {
-      const ks = [Cs[0] - ss[0], Cs[1] - ss[1], Cs[2] - ss[2]],
-        os = [(ss[0] + Cs[0]) / 2, (ss[1] + Cs[1]) / 2, (ss[2] + Cs[2]) / 2],
-        Es = [];
-      for (let Ps = 0; Ps < 3; Ps++) {
-        const Os = (Ps + 1) % 3,
-          zs = (Ps + 2) % 3;
-        for (const hs of [ss[Os], Cs[Os]])
-          for (const ps of [ss[zs], Cs[zs]]) {
-            const ss = [0, 0, 0],
-              Cs = [ts, ts, ts];
-            ss[Ps] = os[Ps], Cs[Ps] = ks[Ps] + ts, ss[Os] = hs, ss[zs] = ps, Es.push([ss, Cs])
+    function Ab(bb, Lb, Qb) {
+      const Yb = [Lb[0] - bb[0], Lb[1] - bb[1], Lb[2] - bb[2]],
+        Vb = [(bb[0] + Lb[0]) / 2, (bb[1] + Lb[1]) / 2, (bb[2] + Lb[2]) / 2],
+        Hb = [];
+      for (let Sb = 0; Sb < 3; Sb++) {
+        const rb = (Sb + 1) % 3,
+          fb = (Sb + 2) % 3;
+        for (const mb of [bb[rb], Lb[rb]])
+          for (const Ab of [bb[fb], Lb[fb]]) {
+            const bb = [0, 0, 0],
+              Lb = [Qb, Qb, Qb];
+            bb[Sb] = Vb[Sb], Lb[Sb] = Yb[Sb] + Qb, bb[rb] = mb, bb[fb] = Ab, Hb.push([bb, Lb])
           }
       }
-      return Es
+      return Hb
     }
 
-    function xs(ss, Cs, ts) {
-      const ks = Cs[0][0],
-        os = [],
-        Es = [];
-      for (const [Ps, zs] of Cs) Os(os, Es, [Ps[0] - ks[0], Ps[1] - ks[1], Ps[2] - ks[2]], zs);
-      return ss.createGameMesh({
-        positions: os,
-        indices: Es
-      }, ts, ks)
+    function Fb(bb, Lb, Qb) {
+      const Yb = Lb[0][0],
+        Vb = [],
+        Hb = [];
+      for (const [Sb, fb] of Lb) rb(Vb, Hb, [Sb[0] - Yb[0], Sb[1] - Yb[1], Sb[2] - Yb[2]], fb);
+      return bb.createGameMesh({
+        positions: Vb,
+        indices: Hb
+      }, Qb, Yb)
     }
 
-    function Ds(ss, Cs, ts, ks) {
-      const os = [],
-        Es = [];
-      for (const [Ps, zs, hs, ps, xs, Ds] of Cs) Os(os, Es, [ps + .5, xs + .5, Ds + .5], [Ps, zs, hs]);
-      return ss.createGameMesh({
-        positions: os,
-        indices: Es
-      }, ts, ks)
+    function wb(bb, Lb, Qb, Yb) {
+      const Vb = [],
+        Hb = [];
+      for (const [Sb, fb, mb, Ab, Fb, wb] of Lb) rb(Vb, Hb, [Ab + .5, Fb + .5, wb + .5], [Sb, fb, mb]);
+      return bb.createGameMesh({
+        positions: Vb,
+        indices: Hb
+      }, Qb, Yb)
     }
 
-    function qs(ss, Cs, ts, Es, Ps) {
-      let [Os, zs, hs] = ts, [ps, xs, Ds] = Es;
-      const qs = ss.length / 3;
-      for (let os = 4 * Ps; os < 4 * Ps + 4; os++) ss.push(ks[3 * os] * ps / 2 + Os, ks[3 * os + 1] * xs / 2 + zs, ks[3 * os + 2] * Ds / 2 + hs);
-      for (const ks of os) Cs.push(qs + ks)
-    }
-  },
-  41617: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Ps,
-      h: () => Os
-    });
-    var ks = ts(404),
-      os = ts(36541),
-      Es = ts(5215);
-
-    function Ps(ss) {
-      const Cs = (0, Es.b)(ss);
-      return (0, ks.qc)(ss, void 0 === Cs ? void 0 : (0, os.displayNameOf)(Cs))
-    }
-
-    function Os(ss, Cs) {
-      return ss(Ps(Cs))
+    function Xb(bb, Lb, Qb, Hb, Sb) {
+      let [rb, fb, mb] = Qb, [Ab, Fb, wb] = Hb;
+      const Xb = bb.length / 3;
+      for (let Vb = 4 * Sb; Vb < 4 * Sb + 4; Vb++) bb.push(Yb[3 * Vb] * Ab / 2 + rb, Yb[3 * Vb + 1] * Fb / 2 + fb, Yb[3 * Vb + 2] * wb / 2 + mb);
+      for (const Yb of Vb) Lb.push(Xb + Yb)
     }
   },
-  41621: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Es,
-      f: () => Os,
-      g: () => Ps
+  42091: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb,
+      g: () => rb
     });
-    var ks = ts(1186);
-    const os = "(max-height: 420px), (max-width: 650px)";
+    var Yb = Qb(445),
+      Vb = Qb(36829),
+      Hb = Qb(5354);
 
-    function Es() {
-      return (0, ks.b)(os)
+    function Sb(bb) {
+      const Lb = (0, Hb.c)(bb);
+      return (0, Yb.ec)(bb, void 0 === Lb ? void 0 : (0, Vb.displayNameOf)(Lb))
     }
 
-    function Ps(ss) {
-      return (0, ks.d)(os, ss)
-    }
-
-    function Os() {
-      return (0, ks.c)(os)
+    function rb(bb, Lb) {
+      return bb(Sb(Lb))
     }
   },
-  41629: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Ps,
-      f: () => Es
+  42097: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Hb,
+      d: () => rb,
+      f: () => Sb
     });
-    const ks = new WeakMap;
+    var Yb = Qb(1243);
+    const Vb = "(max-height: 420px), (max-width: 650px)";
 
-    function os(ss) {
-      let Cs = ks.get(ss);
-      return Cs || (Cs = {
-        hidden: ss.hidden,
+    function Hb() {
+      return (0, Yb.c)(Vb)
+    }
+
+    function Sb(bb) {
+      return (0, Yb.h)(Vb, bb)
+    }
+
+    function rb() {
+      return (0, Yb.g)(Vb)
+    }
+  },
+  42103: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb,
+      h: () => Hb
+    });
+    const Yb = new WeakMap;
+
+    function Vb(bb) {
+      let Lb = Yb.get(bb);
+      return Lb || (Lb = {
+        hidden: bb.hidden,
         x: NaN,
         y: NaN
-      }, ks.set(ss, Cs)), Cs
+      }, Yb.set(bb, Lb)), Lb
     }
 
-    function Es(ss, Cs) {
-      const ts = os(ss);
-      ts.hidden !== Cs && (ts.hidden = Cs, ss.hidden = Cs)
+    function Hb(bb, Lb) {
+      const Qb = Vb(bb);
+      Qb.hidden !== Lb && (Qb.hidden = Lb, bb.hidden = Lb)
     }
 
-    function Ps(ss, Cs, ts) {
-      const ks = os(ss);
-      ks.x === Cs && ks.y === ts || (ks.x = Cs, ks.y = ts, ss.style.translate = `${Cs}vw ${ts}vh`)
+    function Sb(bb, Lb, Qb) {
+      const Yb = Vb(bb);
+      Yb.x === Lb && Yb.y === Qb || (Yb.x = Lb, Yb.y = Qb, bb.style.translate = `${Lb}vw ${Qb}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,462 +1,1383 @@
 export const id = 665;
 export const ids = [665];
 export const modules = {
-  56732: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      _KTXTextureLoader: () => fs
+  57344: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Hb
     });
-    var ks = ts(41872);
-    class os {
-      constructor(ss, Cs) {
-        if (this.data = ss, this.isInvalid = !1, !os.IsValid(ss)) return this.isInvalid = !0, void ks.e.Error("texture missing KTX identifier");
-        const ts = Uint32Array.BYTES_PER_ELEMENT,
-          Es = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * ts),
-          Ps = 67305985 === Es.getUint32(0, !0);
-        return this.glType = Es.getUint32(1 * ts, Ps), this.glTypeSize = Es.getUint32(2 * ts, Ps), this.glFormat = Es.getUint32(3 * ts, Ps), this.glInternalFormat = Es.getUint32(4 * ts, Ps), this.glBaseInternalFormat = Es.getUint32(5 * ts, Ps), this.pixelWidth = Es.getUint32(6 * ts, Ps), this.pixelHeight = Es.getUint32(7 * ts, Ps), this.pixelDepth = Es.getUint32(8 * ts, Ps), this.numberOfArrayElements = Es.getUint32(9 * ts, Ps), this.numberOfFaces = Es.getUint32(10 * ts, Ps), this.numberOfMipmapLevels = Es.getUint32(11 * ts, Ps), this.bytesOfKeyValueData = Es.getUint32(12 * ts, Ps), 0 !== this.glType ? (ks.e.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (ks.e.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (ks.e.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== Cs ? (ks.e.Error("number of faces expected" + Cs + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = os.COMPRESSED_2D))
-      }
-      uploadLevels(ss, Cs) {
-        switch (this.loadType) {
-          case os.COMPRESSED_2D:
-            this._upload2DCompressedLevels(ss, Cs);
-          case os.TEX_2D:
-          case os.COMPRESSED_3D:
-          case os.TEX_3D:
-        }
-      }
-      _upload2DCompressedLevels(ss, Cs) {
-        let ts = os.HEADER_LEN + this.bytesOfKeyValueData,
-          ks = this.pixelWidth,
-          Es = this.pixelHeight;
-        const Ps = Cs ? this.numberOfMipmapLevels : 1;
-        for (let os = 0; os < Ps; os++) {
-          const Cs = new Int32Array(this.data.buffer, this.data.byteOffset + ts, 1)[0];
-          ts += 4;
-          for (let Ps = 0; Ps < this.numberOfFaces; Ps++) {
-            const Os = new Uint8Array(this.data.buffer, this.data.byteOffset + ts, Cs);
-            ss.zH()._uploadCompressedDataToTextureDirectly(ss, ss.format, ks, Es, Os, Ps, os), ts += Cs, ts += 3 - (Cs + 3) % 4
-          }
-          ks = Math.max(1, .5 * ks), Es = Math.max(1, .5 * Es)
-        }
-      }
-      static IsValid(ss) {
-        if (ss.byteLength >= 12) {
-          const Cs = new Uint8Array(ss.buffer, ss.byteOffset, 12);
-          if (171 === Cs[0] && 75 === Cs[1] && 84 === Cs[2] && 88 === Cs[3] && 32 === Cs[4] && 49 === Cs[5] && 49 === Cs[6] && 187 === Cs[7] && 13 === Cs[8] && 10 === Cs[9] && 26 === Cs[10] && 10 === Cs[11]) return !0
-        }
-        return !1
-      }
-    }
-    os.HEADER_LEN = 64, os.COMPRESSED_2D = 0, os.COMPRESSED_3D = 1, os.TEX_2D = 2, os.TEX_3D = 3;
-    var Es, Ps, Os, zs = ts(56737),
-      hs = ts(43686);
+    var Yb = Qb(57331),
+      Vb = Qb(57347);
 
-    function ps(ss, Cs) {
-      const ts = Cs?.jsDecoderModule || KTX2DECODER;
-      ss && (ss.wasmBaseUrl && (ts.Transcoder.WasmBaseUrl = ss.wasmBaseUrl), ss.wasmUASTCToASTC && (ts.LiteTranscoder_UASTC_ASTC.WasmModuleURL = ss.wasmUASTCToASTC), ss.wasmUASTCToBC7 && (ts.LiteTranscoder_UASTC_BC7.WasmModuleURL = ss.wasmUASTCToBC7), ss.wasmUASTCToRGBA_UNORM && (ts.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = ss.wasmUASTCToRGBA_UNORM), ss.wasmUASTCToRGBA_SRGB && (ts.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = ss.wasmUASTCToRGBA_SRGB), ss.wasmUASTCToR8_UNORM && (ts.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = ss.wasmUASTCToR8_UNORM), ss.wasmUASTCToRG8_UNORM && (ts.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = ss.wasmUASTCToRG8_UNORM), ss.jsMSCTranscoder && (ts.MSCTranscoder.JSModuleURL = ss.jsMSCTranscoder), ss.wasmMSCTranscoder && (ts.MSCTranscoder.WasmModuleURL = ss.wasmMSCTranscoder), ss.wasmZSTDDecoder && (ts.ZSTDDecoder.WasmModuleURL = ss.wasmZSTDDecoder)), Cs && (Cs.wasmUASTCToASTC && (ts.LiteTranscoder_UASTC_ASTC.WasmBinary = Cs.wasmUASTCToASTC), Cs.wasmUASTCToBC7 && (ts.LiteTranscoder_UASTC_BC7.WasmBinary = Cs.wasmUASTCToBC7), Cs.wasmUASTCToRGBA_UNORM && (ts.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = Cs.wasmUASTCToRGBA_UNORM), Cs.wasmUASTCToRGBA_SRGB && (ts.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = Cs.wasmUASTCToRGBA_SRGB), Cs.wasmUASTCToR8_UNORM && (ts.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = Cs.wasmUASTCToR8_UNORM), Cs.wasmUASTCToRG8_UNORM && (ts.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = Cs.wasmUASTCToRG8_UNORM), Cs.jsMSCTranscoder && (ts.MSCTranscoder.JSModule = Cs.jsMSCTranscoder), Cs.wasmMSCTranscoder && (ts.MSCTranscoder.WasmBinary = Cs.wasmMSCTranscoder), Cs.wasmZSTDDecoder && (ts.ZSTDDecoder.WasmBinary = Cs.wasmZSTDDecoder))
-    }
-
-    function xs(ss) {
-      let Cs;
-      "undefined" === typeof ss && "undefined" !== typeof KTX2DECODER && (ss = KTX2DECODER), onmessage = ts => {
-        if (ts.data) switch (ts.data.action) {
-          case "init": {
-            const ks = ts.data.urls;
-            ks && (ks.jsDecoderModule && "undefined" === typeof ss && (importScripts(ks.jsDecoderModule), ss = KTX2DECODER), ps(ks)), ts.data.wasmBinaries && ps(void 0, {
-              ...ts.data.wasmBinaries,
-              jsDecoderModule: ss
-            }), Cs = new ss.KTX2Decoder, postMessage({
-              action: "init"
-            });
-            break
-          }
-          case "setDefaultDecoderOptions":
-            ss.KTX2Decoder.DefaultDecoderOptions = ts.data.options;
-            break;
-          case "decode":
-            Cs.decode(ts.data.data, ts.data.caps, ts.data.options).then((ss => {
-              const Cs = [];
-              for (let ts = 0; ts < ss.mipmaps.length; ++ts) {
-                const ks = ss.mipmaps[ts];
-                ks && ks.data && Cs.push(ks.data.buffer)
-              }
-              postMessage({
-                action: "decoded",
-                success: !0,
-                decodedData: ss
-              }, Cs)
-            })).catch((ss => {
-              postMessage({
-                action: "decoded",
-                success: !1,
-                zx: ss
-              })
-            }))
-        }
-      }
-    }! function(ss) {
-      ss[ss.ETC1S = 0] = "ETC1S", ss[ss.UASTC4x4 = 1] = "UASTC4x4", ss[ss.RGBA32 = 2] = "RGBA32"
-    }(Es || (Es = {})),
-    function(ss) {
-      ss[ss.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", ss[ss.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", ss[ss.BC7_RGBA = 1] = "BC7_RGBA", ss[ss.BC3_RGBA = 2] = "BC3_RGBA", ss[ss.BC1_RGB = 3] = "BC1_RGB", ss[ss.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", ss[ss.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", ss[ss.ETC2_RGBA = 6] = "ETC2_RGBA", ss[ss.ETC1_RGB = 7] = "ETC1_RGB", ss[ss.RGBA32 = 8] = "RGBA32", ss[ss.R8 = 9] = "R8", ss[ss.RG8 = 10] = "RG8"
-    }(Ps || (Ps = {})),
-    function(ss) {
-      ss[ss.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", ss[ss.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", ss[ss.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", ss[ss.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", ss[ss.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", ss[ss.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", ss[ss.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", ss[ss.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", ss[ss.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", ss[ss.RGBA8Format = 32856] = "RGBA8Format", ss[ss.R8Format = 33321] = "R8Format", ss[ss.RG8Format = 33323] = "RG8Format"
-    }(Os || (Os = {}));
-    class Ds {
-      static GetDefaultNumWorkers() {
-        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
-      }
-      static _Initialize(ss) {
-        if (Ds._WorkerPoolPromise || Ds._DecoderModulePromise) return;
-        const Cs = {
-          wasmBaseUrl: hs.h.ScriptBaseUrl,
-          jsDecoderModule: hs.h.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
-          wasmUASTCToASTC: hs.h.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
-          wasmUASTCToBC7: hs.h.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
-          wasmUASTCToRGBA_UNORM: hs.h.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
-          wasmUASTCToRGBA_SRGB: hs.h.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
-          wasmUASTCToR8_UNORM: hs.h.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
-          wasmUASTCToRG8_UNORM: hs.h.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
-          jsMSCTranscoder: hs.h.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
-          wasmMSCTranscoder: hs.h.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
-          wasmZSTDDecoder: hs.h.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
-        };
-        ss && "function" === typeof Worker && "undefined" !== typeof URL ? Ds._WorkerPoolPromise = new Promise((ts => {
-          const ks = `${ps}(${xs})()`,
-            os = URL.createObjectURL(new Blob([ks], {
-              type: "application/javascript"
-            }));
-          ts(new zs.b(ss, (async () => await async function(ss, Cs, ts) {
-            return await new Promise(((ks, os) => {
-              const Es = Cs => {
-                  ss.removeEventListener("error", Es), ss.removeEventListener("message", Ps), os(Cs)
-                },
-                Ps = Cs => {
-                  "init" === Cs.data.action && (ss.removeEventListener("error", Es), ss.removeEventListener("message", Ps), ks(ss))
-                };
-              ss.addEventListener("error", Es), ss.addEventListener("message", Ps), ss.postMessage({
-                action: "init",
-                urls: ts,
-                wasmBinaries: Cs
-              })
-            }))
-          }(new Worker(os), void 0, Cs))))
-        })) : "undefined" === typeof Ds._KTX2DecoderModule ? Ds._DecoderModulePromise = hs.h.LoadBabylonScriptAsync(Cs.jsDecoderModule).then((() => (Ds._KTX2DecoderModule = KTX2DECODER, Ds._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Ds._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, ps(Cs, Ds._KTX2DecoderModule), new Ds._KTX2DecoderModule.KTX2Decoder))) : (Ds._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Ds._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, Ds._DecoderModulePromise = Promise.resolve(new Ds._KTX2DecoderModule.KTX2Decoder))
-      }
-      constructor(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ds.DefaultNumWorkers;
-        this._engine = ss;
-        const ts = "object" === typeof Cs && Cs.workerPool || Ds.WorkerPool;
-        if (ts) Ds._WorkerPoolPromise = Promise.resolve(ts);
-        else {
-          "object" === typeof Cs ? Ds._KTX2DecoderModule = Cs?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (Ds._KTX2DecoderModule = KTX2DECODER);
-          const ss = "number" === typeof Cs ? Cs : Cs.numWorkers ?? Ds.DefaultNumWorkers;
-          Ds._Initialize(ss)
-        }
-      }
-      async _uploadAsync(ss, Cs, ts) {
-        const ks = await this._decodeAsync(ss, ts);
-        this._createTexture(ks, Cs, ts)
-      }
-      async _decodeAsync(ss, Cs) {
-        const ts = this._engine.getCaps(),
-          ks = {
-            astc: !!ts.astc,
-            bptc: !!ts.bptc,
-            s3tc: !!ts.s3tc,
-            pvrtc: !!ts.pvrtc,
-            etc2: !!ts.etc2,
-            etc1: !!ts.etc1
-          };
-        if (Ds._WorkerPoolPromise) {
-          const ts = await Ds._WorkerPoolPromise;
-          return await new Promise(((os, Es) => {
-            ts.push(((ts, Ps) => {
-              const Os = ss => {
-                  ts.removeEventListener("error", Os), ts.removeEventListener("message", zs), Es(ss), Ps()
-                },
-                zs = ss => {
-                  "decoded" === ss.data.action && (ts.removeEventListener("error", Os), ts.removeEventListener("message", zs), ss.data.success ? os(ss.data.decodedData) : Es({
-                    message: ss.data.zx
-                  }), Ps())
-                };
-              ts.addEventListener("error", Os), ts.addEventListener("message", zs), ts.postMessage({
-                action: "setDefaultDecoderOptions",
-                options: Ds.DefaultDecoderOptions._getKTX2DecoderOptions()
-              });
-              const hs = new Uint8Array(ss.byteLength);
-              hs.set(new Uint8Array(ss.buffer, ss.byteOffset, ss.byteLength)), ts.postMessage({
-                action: "decode",
-                data: hs,
-                caps: ks,
-                options: Cs
-              }, [hs.buffer])
-            }))
-          }))
-        }
-        if (Ds._DecoderModulePromise) {
-          const ks = await Ds._DecoderModulePromise;
-          return Ds.DefaultDecoderOptions.isDirty && (Ds._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = Ds.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((os, Es) => {
-            ks.decode(ss, ts, Cs).then((ss => {
-              os(ss)
-            })).catch((ss => {
-              Es({
-                message: ss
-              })
-            }))
-          }))
-        }
-        throw new Error("KTX2 decoder module is not available")
-      }
-      _createTexture(ss, Cs, ts) {
-        if ((ss.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
-        this._engine._bindTextureDirectly(3553, Cs), ts && (ts.transcodedFormat = ss.transcodedFormat, ts.isInGammaSpace = ss.isInGammaSpace, ts.hasAlpha = ss.hasAlpha, ts.transcoderName = ss.transcoderName);
-        let ks = !0;
-        switch (ss.transcodedFormat) {
-          case 32856:
-            Cs.type = 0, Cs.format = 5;
-            break;
-          case 33321:
-            Cs.type = 0, Cs.format = 6;
-            break;
-          case 33323:
-            Cs.type = 0, Cs.format = 7;
-            break;
-          default:
-            Cs.format = ss.transcodedFormat, ks = !1
-        }
-        if (Cs._gammaSpace = ss.isInGammaSpace, Cs.generateMipMaps = ss.mipmaps.length > 1, Cs.width = ss.mipmaps[0].width, Cs.height = ss.mipmaps[0].height, ss.errors) throw new Error("KTX2 container - could not transcode the data. " + ss.errors);
-        for (let os = 0; os < ss.mipmaps.length; ++os) {
-          const ts = ss.mipmaps[os];
-          if (!ts || !ts.data) throw new Error("KTX2 container - could not transcode one of the image");
-          ks ? (Cs.width = ts.width, Cs.height = ts.height, this._engine._uploadDataToTextureDirectly(Cs, ts.data, 0, os, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(Cs, ss.transcodedFormat, ts.width, ts.height, ts.data, 0, os)
-        }
-        Cs._extension = ".ktx2", Cs.isReady = !0, this._engine._bindTextureDirectly(3553, null)
-      }
-      static IsValid(ss) {
-        if (ss.byteLength >= 12) {
-          const Cs = new Uint8Array(ss.buffer, ss.byteOffset, 12);
-          if (171 === Cs[0] && 75 === Cs[1] && 84 === Cs[2] && 88 === Cs[3] && 32 === Cs[4] && 50 === Cs[5] && 48 === Cs[6] && 187 === Cs[7] && 13 === Cs[8] && 10 === Cs[9] && 26 === Cs[10] && 10 === Cs[11]) return !0
-        }
-        return !1
-      }
-    }
-
-    function qs(ss) {
-      switch (ss) {
-        case 35916:
-          return 33776;
-        case 35918:
-          return 33778;
-        case 35919:
-          return 33779;
-        case 37493:
-          return 37492;
-        case 37497:
-          return 37496;
-        case 37495:
-          return 37494;
-        case 37840:
-          return 37808;
-        case 37841:
-          return 37809;
-        case 37842:
-          return 37810;
-        case 37843:
-          return 37811;
-        case 37844:
-          return 37812;
-        case 37845:
-          return 37813;
-        case 37846:
-          return 37814;
-        case 37847:
-          return 37815;
-        case 37848:
-          return 37816;
-        case 37849:
-          return 37817;
-        case 37850:
-          return 37818;
-        case 37851:
-          return 37819;
-        case 37852:
-          return 37820;
-        case 37853:
-          return 37821;
-        case 36493:
-          return 36492
-      }
-      return null
-    }
-    Ds.URLConfig = {
-      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
-      wasmUASTCToASTC: null,
-      wasmUASTCToBC7: null,
-      wasmUASTCToRGBA_UNORM: null,
-      wasmUASTCToRGBA_SRGB: null,
-      wasmUASTCToR8_UNORM: null,
-      wasmUASTCToRG8_UNORM: null,
-      jsMSCTranscoder: null,
-      wasmMSCTranscoder: null,
-      wasmZSTDDecoder: null
-    }, Ds.DefaultNumWorkers = Ds.GetDefaultNumWorkers(), Ds.DefaultDecoderOptions = new class {
-      constructor() {
-        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
-      }
-      get isDirty() {
-        return this._isDirty
-      }
-      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
-        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
-      }
-      set useRGBAIfASTCBC7NotAvailableWhenUASTC(ss) {
-        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== ss && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = ss, this._isDirty = !0)
-      }
-      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
-        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
-      }
-      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(ss) {
-        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== ss && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = ss, this._isDirty = !0)
-      }
-      get forceRGBA() {
-        return this._forceRGBA
-      }
-      set forceRGBA(ss) {
-        this._forceRGBA !== ss && (this._forceRGBA = ss, this._isDirty = !0)
-      }
-      get forceR8() {
-        return this._forceR8
-      }
-      set forceR8(ss) {
-        this._forceR8 !== ss && (this._forceR8 = ss, this._isDirty = !0)
-      }
-      get forceRG8() {
-        return this._forceRG8
-      }
-      set forceRG8(ss) {
-        this._forceRG8 !== ss && (this._forceRG8 = ss, this._isDirty = !0)
-      }
-      get bypassTranscoders() {
-        return this._bypassTranscoders
-      }
-      set bypassTranscoders(ss) {
-        this._bypassTranscoders !== ss && (this._bypassTranscoders = ss, this._isDirty = !0)
-      }
-      _getKTX2DecoderOptions() {
-        if (!this._isDirty) return this._ktx2DecoderOptions;
-        this._isDirty = !1;
-        const ss = {};
-        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (ss.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (ss.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (ss.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (ss.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (ss.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (ss.transcodeFormatDecisionTree = {
-          UASTC: {
-            transcodeFormat: [Ps.BC1_RGB, Ps.BC3_RGBA],
-            yes: {
-              transcodeFormat: Ps.RGBA32,
-              engineFormat: 32856,
-              roundToMultiple4: !1
-            }
-          }
-        }), this._ktx2DecoderOptions = ss, ss
-      }
-    };
-    class fs {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(ss, Cs, ts, ks) {
-        if (Array.isArray(ss)) return;
-        Cs._invertVScale = !Cs.invertY;
-        const Es = Cs.zH(),
-          Ps = new os(ss, 6),
-          Os = qs(Ps.glInternalFormat);
-        null !== Os ? (Cs.format = Os, Cs._useSRGBBuffer = Es._getUseSRGBBuffer(!0, !Cs.generateMipMaps), Cs._gammaSpace = !0) : Cs.format = Ps.glInternalFormat;
-        const zs = Ps.numberOfMipmapLevels > 1 && Cs.generateMipMaps;
-        Es._unpackFlipY(!0), Ps.uploadLevels(Cs, Cs.generateMipMaps), Cs.width = Ps.pixelWidth, Cs.height = Ps.pixelHeight, Es._setCubeMapTextureParams(Cs, zs, Ps.numberOfMipmapLevels - 1), Cs.isReady = !0, Cs.onLoadedObservable.notifyObservers(Cs), Cs.onLoadedObservable.clear(), ks && ks()
-      }
-      loadData(ss, Cs, ts, Es) {
-        if (os.IsValid(ss)) {
-          Cs._invertVScale = !Cs.invertY;
-          const ks = new os(ss, 1),
-            Es = qs(ks.glInternalFormat);
-          null !== Es ? (Cs.format = Es, Cs._useSRGBBuffer = Cs.zH()._getUseSRGBBuffer(!0, !Cs.generateMipMaps), Cs._gammaSpace = !0) : Cs.format = ks.glInternalFormat, ts(ks.pixelWidth, ks.pixelHeight, Cs.generateMipMaps, !0, (() => {
-            ks.uploadLevels(Cs, Cs.generateMipMaps)
-          }), ks.isInvalid)
-        } else if (Ds.IsValid(ss)) {
-          new Ds(Cs.zH())._uploadAsync(ss, Cs, Es).then((() => {
-            ts(Cs.width, Cs.height, Cs.generateMipMaps, !0, (() => {}), !1)
-          }), (ss => {
-            ks.e.Warn(`Failed to load KTX2 texture data: ${ss.message}`), ts(0, 0, !1, !1, (() => {}), !0)
-          }))
-        } else ks.e.Error("texture missing KTX identifier"), ts(0, 0, !1, !1, (() => {}), !0)
+    function Hb(bb) {
+      (0, Vb.d)(bb), (0, Yb.r)(bb);
+      const Lb = bb._surfaces;
+      for (const Qb of Lb) Qb._renderingContexts.length = 0, Qb._ro?.disconnect(), Qb._context.unconfigure();
+      Lb.length = 0;
+      try {
+        bb._disposeManagedResources?.(), bb._disposeStorageBuffers?.()
+      } finally {
+        bb._device.destroy()
       }
     }
   },
-  56737: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os
+  57331: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => wb,
+      f: () => ib,
+      h: () => Xb,
+      l: () => Gb,
+      m: () => Nb,
+      q: () => ab,
+      r: () => lb
     });
-    class ks {
-      constructor(ss) {
-        this._pendingActions = new Array, this._workerInfos = ss.map((ss => ({
-          workerPromise: Promise.resolve(ss),
-          idle: !0
-        })))
-      }
-      dispose() {
-        for (const ss of this._workerInfos) ss.workerPromise.then((ss => {
-          ss.terminate()
-        }));
-        this._workerInfos.length = 0, this._pendingActions.length = 0
-      }
-      push(ss) {
-        this._executeOnIdleWorker(ss) || this._pendingActions.push(ss)
-      }
-      _executeOnIdleWorker(ss) {
-        for (const Cs of this._workerInfos)
-          if (Cs.idle) return this._execute(Cs, ss), !0;
-        return !1
-      }
-      _execute(ss, Cs) {
-        ss.idle = !1, ss.workerPromise.then((ts => {
-          Cs(ts, (() => {
-            const Cs = this._pendingActions.shift();
-            Cs ? this._execute(ss, Cs) : ss.idle = !0
-          }))
-        }))
+    var Yb = Qb(57278);
+    var Vb = "Babylon Lite v1.32.0",
+      Hb = Qb(57338);
+
+    function Sb(bb) {
+      return "clientWidth" in bb
+    }
+    var rb = 1;
+
+    function fb(bb, Lb, Qb) {
+      const fb = Lb.getContext("webgpu");
+      fb || (0, Yb.c)(54), Sb(Lb) && Lb.setAttribute("data-engine", Vb);
+      const mb = Qb?.format ?? navigator.gpu.getPreferredCanvasFormat(),
+        Ab = Qb?.srgb ? (Fb = mb).endsWith("-srgb") ? Fb : `${Fb}-srgb` : mb;
+      var Fb;
+      const wb = Qb?.alphaMode ?? "opaque";
+      fb.configure({
+        device: bb._device,
+        format: mb,
+        alphaMode: wb,
+        viewFormats: [Ab]
+      });
+      const Xb = 1 === Qb?.msaaSamples ? 1 : 4,
+        Gb = (0, Hb.d)({
+          lbl: "swapchain",
+          format: Ab,
+          samples: 1,
+          size: {
+            width: 0,
+            height: 0
+          }
+        });
+      return Gb._eager = !0, {
+        engine: bb,
+        canvas: Lb,
+        format: Ab,
+        msaaSamples: Xb,
+        scRT: Gb,
+        maxDevicePixelRatio: Qb?.maxDevicePixelRatio ?? 1 / 0,
+        _uniqueId: rb++,
+        _context: fb,
+        _configureFormat: mb,
+        _alphaMode: wb,
+        _renderingContexts: []
       }
     }
-    class os extends ks {
-      constructor(ss, Cs) {
-        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : os.DefaultOptions;
-        super([]), this._maxWorkers = ss, this._createWorkerAsync = Cs, this._options = ts
-      }
-      push(ss) {
-        if (!this._executeOnIdleWorker(ss))
-          if (this._workerInfos.length < this._maxWorkers) {
-            const Cs = {
-              workerPromise: this._createWorkerAsync(),
-              idle: !1
-            };
-            this._workerInfos.push(Cs), this._execute(Cs, ss)
-          } else this._pendingActions.push(ss)
-      }
-      _execute(ss, Cs) {
-        ss.timeoutId && (clearTimeout(ss.timeoutId), delete ss.timeoutId), super._execute(ss, ((ts, ks) => {
-          Cs(ts, (() => {
-            ks(), ss.idle && (ss.timeoutId = setTimeout((() => {
-              ss.workerPromise.then((ss => {
-                ss.terminate()
-              }));
-              const Cs = this._workerInfos.indexOf(ss); - 1 !== Cs && this._workerInfos.splice(Cs, 1)
-            }), this._options.idleTimeElapsedBeforeRelease))
-          }))
-        }))
+
+    function mb(bb) {
+      const Lb = bb._context.getCurrentTexture(),
+        Qb = bb.scRT;
+      Qb._colorTexture = Lb, Qb._colorView = Lb.createView({
+        format: bb.format
+      }), Qb._width = Lb.width, Qb._height = Lb.height
+    }
+
+    function Ab(bb) {
+      const Lb = bb.canvas;
+      if (!Sb(Lb)) return;
+      const Qb = bb._w ?? Lb.clientWidth,
+        Yb = bb._h ?? Lb.clientHeight;
+      if (!(Qb > 0 && Yb > 0)) return;
+      const Vb = Math.min(globalThis.devicePixelRatio || 1, bb.maxDevicePixelRatio);
+      Fb(bb, Qb * Vb | 0, Yb * Vb | 0)
+    }
+
+    function Fb(bb, Lb, Qb) {
+      const Yb = bb.canvas,
+        Vb = 0 | Lb,
+        Hb = 0 | Qb;
+      if (Vb > 0 && Hb > 0 && (Vb !== Yb.width || Hb !== Yb.height)) {
+        Yb.width = Vb, Yb.height = Hb, bb.scRT._width = Vb, bb.scRT._height = Hb;
+        for (const Lb of bb._renderingContexts) Lb._resize?.()
       }
     }
-    os.DefaultOptions = {
-      idleTimeElapsedBeforeRelease: 1e3
+    var wb = 0;
+
+    function Xb(bb, Lb) {
+      return -1 !== bb._renderingContexts.indexOf(Lb)
+    }
+
+    function Gb(bb, Lb) {
+      return -1 === bb._renderingContexts.indexOf(Lb) && (bb._renderingContexts.push(Lb), !0)
+    }
+    var Tb = null;
+    var kb = ["float32-filterable", "texture-compression-astc", "texture-compression-bc", "texture-compression-etc2", "texture-compression-unaligned", "timestamp-query", "primitive-index"];
+    async function ib(bb, Lb) {
+      const Hb = await navigator.gpu.requestAdapter({
+        powerPreference: "high-performance",
+        ...Tb ? Tb() : {}
+      });
+      Hb || (0, Yb.c)(47);
+      const Sb = Tb?.deviceFeatures?.(Hb, Lb) ?? function(bb) {
+          return kb.filter((Lb => bb.features.has(Lb)))
+        }(Hb),
+        rb = await Hb.requestDevice({
+          requiredFeatures: Sb,
+          requiredLimits: Lb?.requiredLimits
+        });
+      console.log(`${Vb} - WebGPU engine`);
+      const Fb = !!Lb?.useHighPrecisionMatrix,
+        wb = !!Lb?.useFloatingOrigin;
+      if (wb && !Fb && (0, Yb.c)(48), Fb) {
+        const {
+          allocateF64Mat4: bb
+        } = await Qb.e(717).then((() => Qb(68138)));
+        0
+      }
+      let Xb, Gb, ib, ab;
+      if (wb) {
+        const [{
+          wrapRenderableForFO: bb,
+          lightFoVersion: Lb,
+          applyLightFoOffset: Yb
+        }, {
+          makePackMeshWorld: Vb
+        }] = await Promise.all([Qb.e(718).then((() => Qb(68144))), Qb.e(719).then((() => Qb(68152)))]);
+        Xb = bb, Gb = Vb, ib = Lb, ab = Yb
+      }
+      const lb = {
+          _device: rb
+        },
+        Nb = [lb];
+      return Object.assign(lb, {
+        engine: lb,
+        surfaces: Nb,
+        _surfaces: Nb,
+        _device: rb,
+        _options: Lb,
+        drawCallCount: 0,
+        gpuFrameTimeMs: 0,
+        useHighPrecisionMatrix: Fb,
+        useFloatingOrigin: wb,
+        _animFrameId: 0,
+        _renderFn: null,
+        _currentEncoder: void 0,
+        _currentDelta: 0,
+        _cbs: [],
+        _wrapRenderableForFO: Xb,
+        _makePackMeshWorld: Gb,
+        _lightFoVersion: ib,
+        _applyLightFoOffset: ab
+      }, fb(lb, bb, Lb)), Ab(lb), mb(lb), lb
+    }
+
+    function ab(bb, Lb, Qb) {
+      Fb(bb, Lb, Qb)
+    }
+
+    function lb(bb) {
+      bb._animFrameId && cancelAnimationFrame(bb._animFrameId), bb._animFrameId = 0, bb._renderFn = null, bb._flushGpuRetirements?.(bb)
+    }
+
+    function Nb(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bb.surfaces;
+      if (Qb !== bb.surfaces)
+        for (let Vb = Qb.length; Vb--;) Qb[Vb].engine !== bb && (0, Yb.c)(49);
+      sb(bb, Lb, Qb)
+    }
+
+    function sb(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bb._surfaces,
+        Yb = 0;
+      for (let Hb = Qb.length; Hb--;) Yb += Qb[Hb]._renderingContexts.length;
+      if (!Yb) return bb.drawCallCount = 0, bb._flushGpuRetirements?.(bb);
+      const Vb = bb._device.createCommandEncoder({
+        label: "frame"
+      });
+      bb._currentEncoder = Vb, bb._currentDelta = Lb;
+      try {
+        bb._gpuTimerBegin?.(Vb), Yb = 0;
+        for (let bb = 0; bb < Qb.length; bb++) {
+          const Lb = Qb[bb];
+          Lb._capturePreFrame?.(Lb), mb(Lb);
+          const Vb = Lb._renderingContexts;
+          for (let bb = 0; bb < Vb.length; bb++) {
+            const Lb = Vb[bb];
+            Lb._update(), Yb += Lb._drawCallsPre + Lb._record()
+          }
+        }
+        const Lb = bb._currentEncoder;
+        for (let bb = 0; bb < Qb.length; bb++) {
+          const Yb = Qb[bb];
+          Yb._captureService?.(Yb, Lb)
+        }
+        bb._gpuTimerEnd?.(Lb), bb._cbs[0] = Lb.finish(), bb._device.queue.submit(bb._cbs), bb._flushGpuRetirements?.(bb), bb.drawCallCount = Yb, bb._gpuTimerResolve?.()
+      } finally {
+        bb._currentEncoder = void 0
+      }
+    }
+  },
+  57285: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Vb,
+      f: () => Hb,
+      j: () => Yb
+    });
+    var Yb = globalThis.GPUTextureUsage,
+      Vb = globalThis.GPUBufferUsage,
+      Hb = globalThis.GPUShaderStage;
+    globalThis.GPUColorWrite
+  },
+  57347: (bb, Lb, Qb) => {
+    function Yb(bb) {
+      Vb(bb.splice(0))
+    }
+
+    function Vb(bb) {
+      for (const Qb of bb) try {
+        Qb()
+      } catch (Lb) {
+        console.error("GPU resource retirement failed.", Lb)
+      }
+    }
+
+    function Hb(bb, Lb) {
+      bb._flushGpuRetirements ??= Sb, (bb._retirements ??= []).push(Lb)
+    }
+
+    function Sb(bb) {
+      const Lb = bb._retirements;
+      if (!Lb) return;
+      bb._retirements = null;
+      const Qb = bb._retiring ??= new Set;
+      Qb.add(Lb), queueMicrotask((() => {
+        bb._device.queue.onSubmittedWorkDone().then((() => {
+          Qb.delete(Lb), Yb(Lb)
+        })).catch((() => {}))
+      }))
+    }
+
+    function rb(bb) {
+      const Lb = bb._retirements,
+        Qb = bb._retiring;
+      bb._retirements = null, bb._retiring = null, Lb && Yb(Lb), Qb?.forEach(Yb)
+    }
+    Qb.d(Lb, {
+      d: () => rb,
+      f: () => Hb
+    })
+  },
+  57338: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb,
+      g: () => Sb,
+      h: () => rb
+    });
+    var Yb = Qb(57285);
+
+    function Vb(bb) {
+      const Lb = bb.size;
+      return "canvas" in Lb ? Lb.canvas : Lb
+    }
+
+    function Hb(bb) {
+      return {
+        _descriptor: bb,
+        _resolveSize: Vb,
+        _colorTexture: null,
+        _colorView: null,
+        _depthTexture: null,
+        _depthView: null,
+        _width: 0,
+        _height: 0
+      }
+    }
+
+    function Sb(bb, Lb) {
+      if (bb._eager) return void bb._syncEager?.(Lb);
+      rb(bb);
+      const Qb = bb._descriptor,
+        {
+          width: Hb,
+          height: Sb
+        } = (bb._resolveSize ?? Vb)(Qb);
+      bb._width = Hb, bb._height = Sb;
+      const fb = Lb._device;
+      Qb.format && (bb._colorTexture = fb.createTexture({
+        label: Qb.lbl,
+        size: {
+          width: Hb,
+          height: Sb
+        },
+        format: Qb.format,
+        sampleCount: Qb.samples,
+        usage: Yb.j.RENDER_ATTACHMENT | Yb.j.TEXTURE_BINDING | Yb.j.COPY_SRC | Yb.j.COPY_DST
+      }), bb._colorView = bb._colorTexture.createView()), Qb.dFormat && (bb._depthTexture = fb.createTexture({
+        label: Qb.lbl,
+        size: {
+          width: Hb,
+          height: Sb
+        },
+        format: Qb.dFormat,
+        sampleCount: Qb.samples,
+        usage: Yb.j.RENDER_ATTACHMENT | Yb.j.TEXTURE_BINDING
+      }), bb._depthView = bb._depthTexture.createView())
+    }
+
+    function rb(bb) {
+      if (!bb || bb._eager && !bb._disposeAttachments) return;
+      const Lb = bb._colorTexture,
+        Qb = bb._depthTexture;
+      if (bb._colorTexture = bb._depthTexture = null, bb._colorView = bb._depthView = null, bb._width = bb._height = 0, bb._disposeAttachments) bb._disposeAttachments(Lb, Qb);
+      else try {
+        Lb?.destroy()
+      } finally {
+        !1 !== bb._ownsDepthTexture && Qb?.destroy()
+      }
+    }
+  },
+  57357: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Yb,
+      i: () => Vb,
+      m: () => Hb
+    });
+    var Yb = Float32Array,
+      Vb = Float64Array,
+      Hb = Uint32Array
+  },
+  57363: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Yb
+    });
+    var Yb = 16
+  },
+  57278: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Vb
+    });
+    var Yb = null;
+
+    function Vb(bb) {
+      for (var Lb = arguments.length, Qb = new Array(Lb > 1 ? Lb - 1 : 0), Vb = 1; Vb < Lb; Vb++) Qb[Vb - 1] = arguments[Vb];
+      const Hb = new Error(Yb?.(bb, Qb) ?? `#${bb}`);
+      throw Hb.lite = Qb, Hb
+    }
+  },
+  57311: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Vb
+    });
+    var Yb = Qb(57292);
+
+    function Vb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const Qb = Lb.compare,
+        Vb = Lb.lodMinClamp ?? 0,
+        Hb = Lb.lodMaxClamp ?? 32,
+        Sb = void 0 !== Qb || 0 !== Vb || 32 !== Hb ? `${Qb??""}:${Vb}:${Hb}` : "";
+      return (0, Yb.b)(bb, Lb, Sb)
+    }
+  },
+  57287: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb
+    });
+    var Yb = null;
+
+    function Vb(bb) {
+      const Lb = Yb ??= new WeakMap;
+      Lb.set(bb, (Lb.get(bb) ?? 0) + 1)
+    }
+
+    function Hb(bb) {
+      Vb(bb.texture)
+    }
+  },
+  57292: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb
+    });
+    var Yb = null,
+      Vb = "nearest",
+      Hb = "clamp-to-edge",
+      Sb = {
+        minFilter: Vb,
+        magFilter: Vb,
+        mipmapFilter: Vb,
+        addressModeU: Hb,
+        addressModeV: Hb,
+        addressModeW: Hb,
+        maxAnisotropy: 1
+      };
+
+    function rb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      const Vb = bb._device,
+        Hb = Yb ??= new WeakMap;
+      let rb = Hb.get(Vb);
+      rb || Hb.set(Vb, rb = new Map);
+      let fb = Qb;
+      for (const Yb in Sb) {
+        const bb = Yb;
+        fb += `:${Lb[bb]??Sb[bb]}`
+      }
+      let mb = rb.get(fb);
+      return mb || rb.set(fb, mb = Vb.createSampler(Lb)), mb
+    }
+  },
+  57355: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Bb,
+      f: () => Cb
+    });
+    var Yb = Qb(57338),
+      Vb = Qb(57331);
+
+    function Hb(bb, Lb) {
+      Lb._passes.length = 0, bb._currentProcessedTask = Lb;
+      try {
+        Lb.record()
+      } finally {
+        bb._currentProcessedTask = null
+      }
+    }
+    var Sb = Qb(57357);
+
+    function rb(bb) {
+      const Lb = bb.worldMatrixVersion;
+      if (bb._viewVer === Lb) return bb._viewCache;
+      const Qb = bb._viewCache,
+        Yb = bb.worldMatrix,
+        Vb = bb._useFloatingOrigin,
+        Hb = Vb ? 0 : Yb[12],
+        Sb = Vb ? 0 : Yb[13],
+        rb = Vb ? 0 : Yb[14];
+      return Qb[0] = Yb[0], Qb[1] = Yb[4], Qb[2] = Yb[8], Qb[3] = 0, Qb[4] = Yb[1], Qb[5] = Yb[5], Qb[6] = Yb[9], Qb[7] = 0, Qb[8] = Yb[2], Qb[9] = Yb[6], Qb[10] = Yb[10], Qb[11] = 0, Qb[12] = -(Yb[0] * Hb + Yb[1] * Sb + Yb[2] * rb), Qb[13] = -(Yb[4] * Hb + Yb[5] * Sb + Yb[6] * rb), Qb[14] = -(Yb[8] * Hb + Yb[9] * Sb + Yb[10] * rb), Qb[15] = 1, bb._viewVer = Lb, Qb
+    }
+    var fb = null;
+
+    function mb(bb) {
+      return bb._projFov === bb.fov && bb._projNear === bb.nearPlane && bb._projFar === bb.farPlane || (bb._projFov = bb.fov, bb._projNear = bb.nearPlane, bb._projFar = bb.farPlane, bb._projRev = (bb._projRev ?? 0) + 1), bb.worldMatrixVersion + (bb._projRev ?? 0)
+    }
+
+    function Ab(bb, Lb) {
+      const Qb = mb(bb);
+      if (bb._projVer === Qb && bb._projAspect === Lb) return bb._projCache;
+      const Yb = bb._projCache;
+      return null !== fb && bb.ortho ? fb(bb, Lb, Yb) : function(bb, Lb, Qb, Yb, Vb) {
+        const Hb = 1 / Math.tan(.5 * Lb),
+          Sb = Vb - Yb;
+        bb[0] = Hb / Qb, bb[5] = Hb, bb[10] = -Yb / Sb, bb[11] = 1, bb[14] = Vb * Yb / Sb
+      }(Yb, bb.fov, Lb, bb.nearPlane, bb.farPlane), bb._projVer = Qb, bb._projAspect = Lb, Yb
+    }
+    var Fb = Qb(57285);
+
+    function wb(bb, Lb, Qb) {
+      return bb._device.createBuffer({
+        label: Qb,
+        size: (Yb = Lb, Vb = 16, Math.ceil(Yb / Vb) * Vb),
+        usage: Fb.c.UNIFORM | Fb.c.COPY_DST
+      });
+      var Yb, Vb
+    }
+    var Xb = Qb(57347),
+      Gb = null;
+
+    function Tb(bb) {
+      const Lb = bb._device,
+        Qb = Gb ??= new WeakMap;
+      let Yb = Qb.get(Lb);
+      return Yb || (Yb = Lb.createBindGroupLayout({
+        label: "hT",
+        entries: [{
+          binding: 0,
+          visibility: Fb.f.VERTEX | Fb.f.FRAGMENT,
+          buffer: {
+            type: "uniform"
+          }
+        }, {
+          binding: 1,
+          visibility: Fb.f.FRAGMENT,
+          buffer: {
+            type: "uniform"
+          }
+        }]
+      }), Qb.set(Lb, Yb)), Yb
+    }
+
+    function kb(bb, Lb, Qb) {
+      const Yb = bb._device,
+        Vb = wb(bb, Lb.byteLength, Qb);
+      try {
+        Yb.queue.writeBuffer(Vb, 0, Lb.buffer, Lb.byteOffset, Lb.byteLength)
+      } catch (Hb) {
+        throw Vb.destroy(), Hb
+      }
+      return Vb
+    }
+    var ib = Qb(57363),
+      ab = new Sb.m(1),
+      lb = new Sb.e(ab.buffer);
+
+    function Nb(bb) {
+      let Lb = 0;
+      for (const Qb of bb) Lb += Qb._lightVersion ?? 0;
+      return Lb
+    }
+
+    function sb(bb, Lb) {
+      bb.fill(0);
+      let Qb = 0;
+      for (const Yb of Lb) {
+        if (Qb >= ib.e) break;
+        Yb._writeLightUbo && (Yb._writeLightUbo(bb, 4 + 16 * Qb), Qb++)
+      }
+      ab[0] = Qb, bb[0] = lb[0]
+    }
+
+    function xb(bb, Lb) {
+      let Qb = Lb._lightGpuState;
+      const Yb = 16 + 16 * ib.e * 4;
+      if (Qb && Qb._byteSize === Yb) return Qb;
+      const Vb = !Qb;
+      Qb?._buffer.destroy();
+      const Hb = new Sb.e(Yb / 4);
+      return sb(Hb, Lb.lights), bb._applyLightFoOffset?.(Hb, Lb), Qb = {
+        _buffer: kb(bb, Hb),
+        _scratch: Hb,
+        jbb: Nb(Lb.lights) + (bb._lightFoVersion?.(Lb) ?? 0),
+        _listVersion: Lb._lightListVersion ?? 0,
+        _lightCount: Lb.lights.length,
+        _byteSize: Yb
+      }, Lb._lightGpuState = Qb, Vb && Lb._disposables.push((() => {
+        Lb._lightGpuState?._buffer.destroy(), Lb._lightGpuState = void 0
+      })), Qb
+    }
+
+    function zb(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const Vb = Lb;
+      if (0 === Yb && 16 === Vb.length) return void bb.set(Vb, Qb);
+      const Hb = Yb,
+        Sb = Qb;
+      bb[Sb + 0] = Vb[Hb + 0], bb[Sb + 1] = Vb[Hb + 1], bb[Sb + 2] = Vb[Hb + 2], bb[Sb + 3] = Vb[Hb + 3], bb[Sb + 4] = Vb[Hb + 4], bb[Sb + 5] = Vb[Hb + 5], bb[Sb + 6] = Vb[Hb + 6], bb[Sb + 7] = Vb[Hb + 7], bb[Sb + 8] = Vb[Hb + 8], bb[Sb + 9] = Vb[Hb + 9], bb[Sb + 10] = Vb[Hb + 10], bb[Sb + 11] = Vb[Hb + 11], bb[Sb + 12] = Vb[Hb + 12], bb[Sb + 13] = Vb[Hb + 13], bb[Sb + 14] = Vb[Hb + 14], bb[Sb + 15] = Vb[Hb + 15]
+    }
+
+    function Pb(bb, Lb, Qb, Yb, Vb) {
+      bb.fill(0);
+      const Hb = function(bb, Lb) {
+          const Qb = mb(bb);
+          if (bb._vpVer === Qb && bb._vpAspect === Lb) return bb._vpCache;
+          const Yb = bb._vpCache;
+          return function(bb, Lb, Qb, Yb, Vb, Hb) {
+            const Sb = Qb[Yb],
+              rb = Qb[Yb + 1],
+              fb = Qb[Yb + 2],
+              mb = Qb[Yb + 3],
+              Ab = Qb[Yb + 4],
+              Fb = Qb[Yb + 5],
+              wb = Qb[Yb + 6],
+              Xb = Qb[Yb + 7],
+              Gb = Qb[Yb + 8],
+              Tb = Qb[Yb + 9],
+              kb = Qb[Yb + 10],
+              ib = Qb[Yb + 11],
+              ab = Qb[Yb + 12],
+              lb = Qb[Yb + 13],
+              Nb = Qb[Yb + 14],
+              sb = Qb[Yb + 15];
+            let xb = Vb[Hb],
+              zb = Vb[Hb + 1],
+              Pb = Vb[Hb + 2],
+              gb = Vb[Hb + 3];
+            bb[Lb] = Sb * xb + Ab * zb + Gb * Pb + ab * gb, bb[Lb + 1] = rb * xb + Fb * zb + Tb * Pb + lb * gb, bb[Lb + 2] = fb * xb + wb * zb + kb * Pb + Nb * gb, bb[Lb + 3] = mb * xb + Xb * zb + ib * Pb + sb * gb, xb = Vb[Hb + 4], zb = Vb[Hb + 5], Pb = Vb[Hb + 6], gb = Vb[Hb + 7], bb[Lb + 4] = Sb * xb + Ab * zb + Gb * Pb + ab * gb, bb[Lb + 5] = rb * xb + Fb * zb + Tb * Pb + lb * gb, bb[Lb + 6] = fb * xb + wb * zb + kb * Pb + Nb * gb, bb[Lb + 7] = mb * xb + Xb * zb + ib * Pb + sb * gb, xb = Vb[Hb + 8], zb = Vb[Hb + 9], Pb = Vb[Hb + 10], gb = Vb[Hb + 11], bb[Lb + 8] = Sb * xb + Ab * zb + Gb * Pb + ab * gb, bb[Lb + 9] = rb * xb + Fb * zb + Tb * Pb + lb * gb, bb[Lb + 10] = fb * xb + wb * zb + kb * Pb + Nb * gb, bb[Lb + 11] = mb * xb + Xb * zb + ib * Pb + sb * gb, xb = Vb[Hb + 12], zb = Vb[Hb + 13], Pb = Vb[Hb + 14], gb = Vb[Hb + 15], bb[Lb + 12] = Sb * xb + Ab * zb + Gb * Pb + ab * gb, bb[Lb + 13] = rb * xb + Fb * zb + Tb * Pb + lb * gb, bb[Lb + 14] = fb * xb + wb * zb + kb * Pb + Nb * gb, bb[Lb + 15] = mb * xb + Xb * zb + ib * Pb + sb * gb
+          }(Yb, 0, Ab(bb, Lb), 0, rb(bb), 0), bb._vpVer = Qb, bb._vpAspect = Lb, Yb
+        }(Yb, Vb),
+        Sb = rb(Yb),
+        fb = Yb.worldMatrix;
+      zb(bb, Hb, 0), zb(bb, Sb, 16), Lb.useFloatingOrigin ? (bb[32] = 0, bb[33] = 0, bb[34] = 0) : (bb[32] = fb[12], bb[33] = fb[13], bb[34] = fb[14]), bb[87] = Lb.canvas.width;
+      const Fb = Qb.imageProcessing;
+      bb[76] = Fb.exposure, bb[77] = Fb.contrast, bb[78] = Qb._envTextures?.lodGenerationScale ?? .8, bb[79] = +Fb.toneMappingEnabled, bb[37] = Lb.canvas.height
+    }
+
+    function gb(bb, Lb) {
+      return {
+        _renderables: bb,
+        _opaqueBindings: [],
+        _directBindings: [],
+        _transparentBindings: [],
+        _ob: [],
+        _lastVersion: Lb
+      }
+    }
+
+    function Jb(bb, Lb, Qb) {
+      bb.clr ??= !0;
+      const Vb = bb.rt._descriptor,
+        Hb = bb.depth?._descriptor,
+        fb = {
+          _colorFormat: Vb.format,
+          _depthStencilFormat: Hb?.dFormat ?? Vb.dFormat,
+          _depthCompare: Vb.depthCompare ?? Hb?.depthCompare,
+          _sampleCount: Vb.samples
+        },
+        Ab = {
+          loadOp: "clear",
+          storeOp: "store"
+        },
+        Fb = {
+          ...gb([], -1),
+          name: bb.name,
+          _config: bb,
+          _ownsTargets: !bb.sharedRt,
+          engine: Lb,
+          hT: Qb,
+          _passes: [],
+          _renderPassDescriptor: {
+            colorAttachments: [Ab]
+          },
+          _colorAttachment: Ab,
+          _sceneUBO: wb(Lb, 368),
+          _suData: new Sb.e(92),
+          _sceneUboCacheKey: [],
+          _targetSignature: fb,
+          _updateContext: {
+            targetWidth: 0,
+            targetHeight: 0
+          },
+          record() {
+            if (Fb._disposed) throw new Error("RenderTask has been disposed.");
+            Fb._recordExplicit ? Fb._recordExplicit(Fb, !0) : pb(Fb, !1 !== bb.autoMirror ? Qb._renderables.slice() : Fb._renderables, !0)
+          },
+          execute: () => function(bb, Lb, Qb) {
+            if (!1 === bb.enabled) return 0;
+            const Yb = bb.hT;
+            ! function(bb, Lb, Qb) {
+              const Yb = bb.hT;
+              !1 !== bb._config.autoMirror && bb._lastVersion !== Yb._renderableVersion && pb(bb, Yb._renderables.slice());
+              ob(bb, Lb);
+              const Vb = bb._updateContext,
+                Hb = bb._config.cam ?? Yb.camera;
+              Qb._colorFormat && (bb._config._skipClusteredLights || Yb._clusteredLightUpdater?.(Hb, Vb.targetWidth, Vb.targetHeight), function(bb, Lb) {
+                const Qb = xb(bb, Lb),
+                  Yb = Nb(Lb.lights) + (bb._lightFoVersion?.(Lb) ?? 0),
+                  Vb = Lb._lightListVersion ?? 0;
+                Yb === Qb.jbb && Vb === Qb._listVersion && Lb.lights.length === Qb._lightCount || (Qb.jbb = Yb, Qb._listVersion = Vb, Qb._lightCount = Lb.lights.length, sb(Qb._scratch, Lb.lights), bb._applyLightFoOffset?.(Qb._scratch, Lb), bb._device.queue.writeBuffer(Qb._buffer, 0, Qb._scratch)), Qb._buffer
+              }(Lb, Yb));
+              (function(bb, Lb, Qb, Yb) {
+                if (!Yb) return;
+                const Vb = Yb.viewport,
+                  Hb = bb._config.rt,
+                  Sb = (bb._config.cs ? Lb.canvas.width / Lb.canvas.height : Hb._width / Hb._height) * (Vb ? Vb.width / Vb.height : 1),
+                  rb = Qb.fog,
+                  fb = Qb.imageProcessing,
+                  Ab = mb(Yb),
+                  Fb = Qb._envTextures,
+                  wb = bb._sceneUboCacheKey;
+                if (wb[0] === Yb && wb[1] === rb && wb[2] === Ab && wb[3] === Sb && wb[4] === fb.exposure && wb[5] === fb.contrast && wb[6] === Fb) return;
+                wb[0] = Yb, wb[1] = rb, wb[2] = Ab, wb[3] = Sb, wb[4] = fb.exposure, wb[5] = fb.contrast, wb[6] = Fb;
+                const Xb = bb._suData;
+                Pb(Xb, Lb, Qb, Yb, Sb);
+                const Gb = Qb._sceneUboContributors;
+                if (Gb)
+                  for (const mb of Gb) mb(Xb, Qb);
+                Lb._device.queue.writeBuffer(bb._sceneUBO, 0, Xb)
+              })(bb, Lb, Yb, Hb), Vb.TQb = Hb, bb._batchState?._reset(), jb(bb._opaqueBindings, Vb), jb(bb._directBindings, Vb), jb(bb._transparentBindings, Vb), bb._batchState?._flush(Lb),
+                function(bb, Lb) {
+                  const Qb = bb._transparentBindings;
+                  if (Qb.length <= 1 || !Lb) return;
+                  const Yb = rb(Lb);
+                  for (const Vb of Qb) {
+                    const bb = Vb.renderable._worldCenter;
+                    Vb._sortDistance = bb ? bb[0] * Yb[2] + bb[1] * Yb[6] + bb[2] * Yb[10] + Yb[14] : 0
+                  }
+                  Qb.sort(eb)
+                }(bb, Hb)
+            }(bb, Lb, Qb);
+            const Vb = bb._colorAttachment,
+              Hb = bb._config;
+            Hb.rt._colorView && (Hb.rt === Yb.surface.scRT && (Vb.view = Hb.rt._colorView), Vb.resolveTarget = Hb.rst?._colorView ?? void 0, Vb.clearValue = Hb.clrColor ?? Yb.clearColor, Vb.loadOp = Hb.clr ? "clear" : "load");
+            if (bb._executeWithTransmission) return bb._executeWithTransmission(Qb._sampleCount);
+            const Sb = Lb._currentEncoder.beginRenderPass(bb._renderPassDescriptor),
+              fb = Mb(bb, Sb);
+            return Sb.end(), fb
+          }(Fb, Lb, fb),
+          dispose() {
+            if (Fb._disposed) return;
+            Fb._disposed = !0;
+            const Lb = Fb._pendingMeshes;
+            Lb && (Lb.length = 0);
+            for (const bb of Fb._renderables) Fb._retireRenderable?.(Fb.engine, bb);
+            Fb._passes.length = Fb._opaqueBindings.length = Fb._directBindings.length = 0, Fb._transparentBindings.length = Fb._renderables.length = Fb._ob.length = 0, Fb._ownsTargets && ((0, Yb.h)(bb.rt), (0, Yb.h)(bb.rst)), bb.depth?._eager || (0, Yb.h)(bb.depth);
+            const Qb = Fb._sceneUBO;
+            (0, Xb.f)(Fb.engine, (() => Qb.destroy())), Fb._batchState?._release(Fb.engine), Fb._batchState = void 0
+          }
+        };
+      return Fb
+    }
+
+    function eb(bb, Lb) {
+      return Lb._sortDistance - bb._sortDistance || bb.renderable.order - Lb.renderable.order
+    }
+
+    function Kb(bb, Lb) {
+      return bb.renderable.order - Lb.renderable.order
+    }
+
+    function pb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb._renderables,
+        Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Vb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+        Hb = arguments.length > 4 ? arguments[4] : void 0;
+      const Sb = bb._config,
+        rb = Sb.rt,
+        fb = bb._batchState,
+        mb = gb(Lb, bb.hT._renderableVersion);
+      if (Qb) {
+        const Lb = (Lb, Qb) => {
+          Lb && (Qb || bb._ownsTargets || Lb._eager) && (0, Yb.g)(Lb, bb.engine)
+        };
+        Lb(rb), rb._descriptor.samples > 1 && Lb(Sb.rst), Lb(Sb.depth, !0)
+      }
+      const {
+        _opaqueBindings: Ab,
+        _directBindings: Fb,
+        _transparentBindings: wb
+      } = mb;
+      try {
+        for (const Qb of Lb) {
+          const Lb = Qb.bind(bb.engine, bb._targetSignature);
+          mb._batchState = bb._targetSignature._collectBatches?.(mb._batchState, Lb), Qb.isTransparent || Qb._transmissive ? wb.push(Lb) : Qb._direct ? Fb.push(Lb) : Ab.push(Lb)
+        }
+        Ab.sort(Kb), Fb.sort(Kb), Qb && ob(bb, bb.engine, !1)
+      } catch (Xb) {
+        throw mb._batchState?._release(void 0, Hb ?? [fb]), Xb
+      }
+      return Qb && (! function(bb, Lb) {
+        const Qb = bb._config,
+          Yb = bb._colorAttachment;
+        Yb.view = Lb._colorView, bb._renderPassDescriptor.colorAttachments = Lb._colorView ? [Yb] : [];
+        const Vb = Qb.depth ?? Lb,
+          Hb = Vb._depthView;
+        let Sb;
+        if (Hb) {
+          const bb = Vb._descriptor,
+            Lb = (Qb.depth ? Vb._eager : !1 === Qb.depthClear) ? "load" : "clear";
+          Sb = {
+            view: Hb,
+            depthClearValue: bb.depthClearValue ?? 0,
+            depthLoadOp: Lb,
+            depthStoreOp: "store"
+          }, bb.dFormat?.includes("stencil") && (Sb.stencilClearValue = 0, Sb.stencilLoadOp = Lb, Sb.stencilStoreOp = "store")
+        }
+        bb._renderPassDescriptor.depthStencilAttachment = Sb
+      }(bb, rb), bb._updateContext.targetWidth = rb._width, bb._updateContext.targetHeight = rb._height), Vb && (Object.assign(bb, mb), fb?._release(bb.engine, [mb._batchState])), mb
+    }
+
+    function Mb(bb, Lb) {
+      const Qb = bb.engine,
+        Yb = bb._config,
+        Hb = Yb.rt,
+        Sb = bb.hT,
+        rb = bb._opaqueBindings,
+        fb = bb._ob,
+        mb = bb._sceneBG;
+      if (function(bb, Lb, Qb, Yb) {
+          const Vb = Lb?.viewport;
+          if (!Vb) return;
+          const Hb = Math.floor(Vb.x * Qb),
+            Sb = Math.floor((1 - Vb.y - Vb.height) * Yb),
+            rb = Math.ceil((Vb.x + Vb.width) * Qb) - Hb,
+            fb = Math.ceil((1 - Vb.y) * Yb) - Sb;
+          bb.setViewport(Hb, Sb, rb, fb, 0, 1), bb.setScissorRect(Hb, Sb, rb, fb)
+        }(Lb, Yb.cam ?? Sb.camera, Hb._width, Hb._height), Lb.setBindGroup(0, mb), bb._lastVis !== Vb.d || !fb.length) {
+        const Lb = Hb._descriptor,
+          Yb = Qb._device.createRenderBundleEncoder({
+            colorFormats: Lb.format ? [Lb.format] : [],
+            depthStencilFormat: bb._targetSignature._depthStencilFormat,
+            sampleCount: Lb.samples
+          });
+        Yb.setBindGroup(0, mb), Ib(Yb, rb, Qb), fb[0] = Yb.finish(), bb._lastVis = Vb.d
+      }
+      let Ab = rb.length;
+      return Lb.executeBundles(fb), Lb.setBindGroup(0, mb), Ab += Ib(Lb, bb._directBindings, Qb), Ab += Ib(Lb, bb._transparentBindings, Qb), Ab
+    }
+
+    function ob(bb, Lb) {
+      let Qb = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      const Yb = xb(Lb, bb.hT)._buffer;
+      if (Yb === bb._lightsUBO) return;
+      const Vb = Lb._device.createBindGroup({
+        layout: Tb(Lb),
+        entries: [{
+          binding: 0,
+          resource: {
+            buffer: bb._sceneUBO
+          }
+        }, {
+          binding: 1,
+          resource: {
+            buffer: Yb
+          }
+        }]
+      });
+      bb._lightsUBO = Yb, bb._sceneBG = Vb, Qb && (bb._ob = [])
+    }
+
+    function jb(bb, Lb) {
+      for (const Qb of bb) Qb.update?.(Lb)
+    }
+
+    function Ib(bb, Lb, Qb) {
+      let Yb = null,
+        Vb = 0;
+      for (const Hb of Lb) {
+        const Lb = Hb.renderable.mesh;
+        Lb && !1 === Lb.visible || (Hb.pipeline !== Yb && (bb.setPipeline(Hb.pipeline), Yb = Hb.pipeline), Vb += Hb.draw(bb, Qb))
+      }
+      return Vb
+    }
+
+    function Eb(bb) {
+      const Lb = bb._materialSwapQueue;
+      if (!Lb[0] || bb._runtimeBuilds?.w) return;
+      let Yb, Vb, Hb;
+      const Sb = bb._renderables;
+      for (const Qb of Lb) {
+        const Lb = Qb.material;
+        if (!Lb) continue;
+        const rb = Qb._runtimeThinBuild;
+        if (rb) {
+          Vb = rb(bb, Qb, Vb);
+          continue
+        }
+        const fb = bb._groups.get(Lb._buildGroup),
+          mb = fb?.r;
+        if (!mb) {
+          (Hb ??= []).push(Qb);
+          continue
+        }
+        if (fb._w?.(Qb)) {
+          (Hb ??= []).push([Qb, Lb]);
+          continue
+        }
+        const Ab = bb._meshDisposables.get(Qb);
+        Ab && (bb._meshDisposables.delete(Qb), (0, Xb.f)(bb.surface.engine, (() => Ab.forEach((bb => bb())))));
+        const Fb = fb.o;
+        let wb;
+        for (let bb = Sb.length; bb--;) Sb[bb].mesh === Qb && (wb = Sb.splice(bb, 1)[0]);
+        Lb._csmGen = -~Lb._csmGen;
+        const Gb = mb(bb, Qb);
+        if (Fb) {
+          const bb = Fb.indexOf(wb);
+          bb < 0 ? Fb.push(Gb) : Fb[bb] = Gb
+        }
+        Yb = Sb.push(Gb)
+      }
+      if (Yb && (Sb.sort(((bb, Lb) => bb.order - Lb.order)), bb._renderableVersion++, bb._materialEpoch++), Lb.length = 0, !Hb) return Vb;
+      const rb = Hb;
+      return Qb.e(723).then((() => Qb(68167))).then((Lb => {
+        let {
+          C: Qb
+        } = Lb;
+        return Qb(bb, rb, Vb)
+      }), (Lb => {
+        const Qb = bb._runtimeBuilds;
+        Qb ? Qb._x(Lb) : console.error(Lb)
+      }))
+    }
+    var Ob = null;
+
+    function Bb(bb, Lb) {
+      const Qb = bb.engine,
+        Vb = {
+          _kind: "hT",
+          surface: bb,
+          clearColor: {
+            r: .2,
+            g: .2,
+            b: .3,
+            a: 1
+          },
+          camera: null,
+          lights: [],
+          meshes: [],
+          animationGroups: [],
+          fog: null,
+          clipPlane: null,
+          shadowGenerators: [],
+          imageProcessing: {
+            exposure: 1,
+            contrast: 1,
+            toneMappingEnabled: !1
+          },
+          _renderables: [],
+          _prePasses: [],
+          _pickSources: [],
+          _uniformUpdaters: [],
+          fixedDeltaMs: 0,
+          _beforeRender: [],
+          _deferredBuilders: [],
+          _groups: new Map,
+          _disposables: [],
+          _meshDisposables: new Map,
+          _materialSwapQueue: [],
+          _renderableVersion: 0,
+          _materialEpoch: 0,
+          _built: !1,
+          _drawCallsPre: 0,
+          _update() {
+            Qb.useFloatingOrigin && Vb.camera && !Vb.camera._useFloatingOrigin && (Vb.camera._useFloatingOrigin = !0, Vb.camera._viewVer = -1, Vb.camera._vpVer = -1);
+            const bb = Vb.fixedDeltaMs > 0 ? Vb.fixedDeltaMs : Qb._currentDelta,
+              Lb = Qb._currentEncoder;
+            let Yb = 0;
+            for (const Qb of Vb._beforeRender) Qb(bb);
+            Vb._materialSwapQueue.length && Eb(Vb);
+            for (const Hb of Vb._prePasses) Yb += Hb.execute(Lb, Qb);
+            for (const Hb of Vb._uniformUpdaters) Hb.update(Qb);
+            Vb._drawCallsPre = Yb
+          },
+          _record: () => Vb._frameGraph.execute(),
+          _resize() {
+            Vb._frameGraph.build()
+          }
+        },
+        Sb = function() {
+          const bb = {
+            _tasks: [],
+            _currentProcessedTask: null,
+            build() {
+              for (let Lb = 0; Lb < bb._tasks.length; Lb++) Hb(bb, bb._tasks[Lb]);
+              for (const Lb of bb._tasks)
+                for (const bb of Lb._passes) bb._initialize()
+            },
+            execute() {
+              let Lb = 0;
+              for (const Qb of bb._tasks)
+                if (!1 !== Qb.executionEnabled)
+                  if (Qb.execute) Lb += Qb.execute();
+                  else
+                    for (const bb of Qb._passes) Lb += bb._execute();
+              return Lb
+            },
+            dispose() {
+              for (const Lb of bb._tasks) Lb.dispose();
+              bb._tasks.length = 0, bb._currentProcessedTask = null
+            }
+          };
+          return bb
+        }();
+      if (Vb._frameGraph = Sb, !1 !== Lb?.defaultRenderTask) {
+        const Lb = bb.msaaSamples > 1,
+          Hb = Lb ? (0, Yb.d)({
+            lbl: "scene-color",
+            format: bb.format,
+            dFormat: "depth24plus-stencil8",
+            samples: bb.msaaSamples,
+            size: bb
+          }) : bb.scRT,
+          rb = Lb ? void 0 : (0, Yb.d)({
+            lbl: "scene-depth",
+            dFormat: "depth24plus-stencil8",
+            samples: 1,
+            size: bb
+          });
+        ! function(bb, Lb) {
+          bb._tasks.push(Lb)
+        }(Sb, Jb({
+          name: "hT",
+          rt: Hb,
+          rst: Lb ? bb.scRT : void 0,
+          depth: rb
+        }, Qb, Vb))
+      }
+      return Vb._disposables.push((() => Sb.dispose())), Vb
+    }
+    async function hb(bb) {
+      const Lb = bb;
+      for (Lb._built || (Lb._materialSwapQueue.length = 0); Lb._deferredBuilders.length;) {
+        const bb = Lb._deferredBuilders.splice(0);
+        await Promise.all(bb.map((bb => bb())))
+      }
+      await Eb(Lb), Ob?.get(Lb)?.() || (Lb._runtimeBuilds?._e(), Lb._renderableVersion++, Lb._built = !0), await (Lb._rebuildHook?.(Lb))
+    }
+    var tb = null;
+    async function Cb(bb) {
+      const Lb = bb,
+        Yb = Lb.surface;
+      (0, Vb.h)(Yb, Lb) || (await hb(bb), Lb._renderables.sort(qb), await Promise.all(Lb._frameGraph._tasks.map((bb => bb._preload?.()))), tb && await tb(Lb), Lb._frameGraph.build(), Yb._renderingContexts[0] && (await Qb.e(721).then((() => Qb(68157)))).configureSwapchainOverlayScene(Yb, Lb), Ob?.get(Lb)?.() || (0, Vb.l)(Yb, Lb))
+    }
+    var qb = (bb, Lb) => bb.order - Lb.order
+  },
+  57325: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => mb,
+      g: () => Ab
+    });
+    var Yb = Qb(57278),
+      Vb = Qb(57285),
+      Hb = Qb(57287),
+      Sb = Qb(57292),
+      rb = Qb(57295),
+      fb = Qb(57304);
+
+    function mb(bb, Lb, Qb) {
+      let rb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      (Lb < 1 || Qb < 1) && (0, Yb.c)(676, Lb, Qb);
+      const mb = bb._device,
+        Ab = rb.mipMaps ?? !1,
+        Fb = rb.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+        wb = Ab ? (0, fb.e)(Lb, Qb) : 1,
+        Xb = mb.createTexture({
+          size: {
+            width: Lb,
+            height: Qb
+          },
+          format: Fb,
+          mipLevelCount: wb,
+          usage: Vb.j.TEXTURE_BINDING | Vb.j.COPY_DST | Vb.j.RENDER_ATTACHMENT
+        }),
+        Gb = {
+          addressModeU: rb.addressModeU ?? "clamp-to-edge",
+          addressModeV: rb.addressModeV ?? "clamp-to-edge",
+          minFilter: rb.minFilter ?? "linear",
+          magFilter: rb.magFilter ?? "linear",
+          mipmapFilter: Ab ? "linear" : "nearest"
+        },
+        Tb = (0, Sb.b)(bb, Gb),
+        kb = {
+          texture: Xb,
+          view: Xb.createView(),
+          sampler: Tb,
+          width: Lb,
+          height: Qb
+        };
+      return (0, Hb.d)(kb), bb._dlr && bb._dlr.t(kb, {
+        kind: "dynamic",
+        width: Lb,
+        height: Qb,
+        format: Fb,
+        levels: wb,
+        samplerDesc: Gb,
+        source: null,
+        flipY: !0,
+        premultipliedAlpha: !1
+      }), kb
+    }
+
+    function Ab(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const Vb = Yb.invertY ?? !0,
+        Hb = Yb.premultiplyAlpha ?? !1;
+      bb._device.queue.copyExternalImageToTexture({
+        source: Qb,
+        flipY: Vb
+      }, {
+        texture: Lb.texture,
+        premultipliedAlpha: Hb
+      }, [Lb.width, Lb.height]);
+      const Sb = Lb._recoverySource;
+      Sb && "dynamic" === Sb.kind && (Sb.source = Qb, Sb.flipY = Vb, Sb.premultipliedAlpha = Hb), Lb.texture.mipLevelCount > 1 && (0, rb.generateMipmaps)(bb, Lb.texture)
+    }
+  },
+  57316: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => fb
+    });
+    var Yb = Qb(57278),
+      Vb = Qb(57285),
+      Hb = Qb(57287),
+      Sb = Qb(57292),
+      rb = Qb(57304);
+    async function fb(bb, Lb) {
+      let fb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const [mb, Ab] = function(bb) {
+        const Lb = bb,
+          Qb = [
+            [Lb.displayWidth, Lb.displayHeight],
+            [Lb.videoWidth, Lb.videoHeight],
+            [Lb.naturalWidth, Lb.naturalHeight],
+            [Lb.width, Lb.height]
+          ];
+        for (const [Yb, Vb] of Qb)
+          if (void 0 !== Yb && void 0 !== Vb && Number.isInteger(Yb) && Number.isInteger(Vb) && Yb > 0 && Vb > 0) return [Yb, Vb];
+        throw new TypeError("createTexture2DFromExternalImage: source has no supported positive intrinsic dimensions")
+      }(Lb), [Fb, wb] = function(bb, Lb, Qb) {
+        if (void 0 === Qb) return [bb, Lb];
+        if (!Number.isInteger(Qb) || Qb < 1) throw new TypeError(`createTexture2DFromExternalImage: maxDimension must be a positive integer (got ${Qb})`);
+        if (Math.max(bb, Lb) <= Qb) return [bb, Lb];
+        const Yb = Qb / Math.max(bb, Lb);
+        return bb >= Lb ? [Qb, Math.max(1, Math.round(Lb * Yb))] : [Math.max(1, Math.round(bb * Yb)), Qb]
+      }(mb, Ab, fb.maxDimension), Xb = fb.mipMaps ?? !0, Gb = fb.premultiplyAlpha ?? !1;
+      let Tb = Lb,
+        kb = null;
+      const ib = {
+        texture: null
+      };
+      try {
+        Fb === mb && wb === Ab || (kb = await createImageBitmap(Lb, {
+          resizeWidth: Fb,
+          resizeHeight: wb,
+          resizeQuality: "high",
+          premultiplyAlpha: Gb ? "premultiply" : "none",
+          colorSpaceConversion: "none"
+        }), Tb = kb);
+        const ab = bb._device,
+          lb = fb.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+          Nb = Xb ? (0, rb.e)(Fb, wb) : 1,
+          sb = Nb > 1 ? (await Promise.resolve().then((() => Qb(57295)))).generateMipmaps : null,
+          xb = {
+            addressModeU: fb.addressModeU ?? "repeat",
+            addressModeV: fb.addressModeV ?? "repeat",
+            minFilter: fb.minFilter ?? "linear",
+            magFilter: fb.magFilter ?? "linear",
+            mipmapFilter: Xb ? "linear" : "nearest"
+          };
+        xb.maxAnisotropy = "linear" === xb.minFilter && "linear" === xb.magFilter && "linear" === xb.mipmapFilter ? 4 : 1;
+        const zb = fb.invertY ?? !0,
+          Pb = async Lb => {
+            let Qb;
+            ab.pushErrorScope("validation"), ab.pushErrorScope("out-of-memory");
+            let Hb = null;
+            try {
+              const Qb = ib.texture = ab.createTexture({
+                size: {
+                  width: Fb,
+                  height: wb
+                },
+                format: lb,
+                mipLevelCount: Nb,
+                usage: Vb.j.TEXTURE_BINDING | Vb.j.COPY_DST | Vb.j.RENDER_ATTACHMENT
+              });
+              ab.queue.copyExternalImageToTexture({
+                source: Lb,
+                flipY: zb
+              }, {
+                texture: Qb,
+                premultipliedAlpha: Gb
+              }, {
+                width: Fb,
+                height: wb
+              }), sb && sb(bb, Qb), Hb = (0, Sb.b)(bb, xb)
+            } catch (Xb) {
+              Qb = Xb
+            }
+            const [rb, fb] = await Promise.all([ab.popErrorScope(), ab.popErrorScope()]);
+            if (Qb) throw Qb;
+            const mb = fb ?? rb;
+            if (mb) throw new Error(`createTexture2DFromExternalImage: GPU upload failed: ${mb.message}`, {
+              cause: mb
+            });
+            const Ab = ib.texture;
+            return Ab && Hb || (0, Yb.c)(677), {
+              texture: Ab,
+              view: Ab.createView(),
+              sampler: Hb,
+              width: Fb,
+              height: wb
+            }
+          }, gb = await (bb._dlr?.x(Tb, Fb, wb, lb, Nb, xb, zb, Gb, Pb)) ?? await Pb(Tb);
+        return (0, Hb.d)(gb), gb
+      } catch (ab) {
+        throw ib.texture?.destroy(), ab
+      } finally {
+        kb?.close()
+      }
+    }
+  },
+  57295: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      generateMipmaps: () => Xb,
+      recordMipmaps: () => Gb
+    });
+    var Yb = Qb(57285),
+      Vb = Qb(57292),
+      Hb = {
+        magFilter: "linear",
+        minFilter: "linear"
+      };
+    var Sb = "@group(0)@binding(0)var t:texture_2d<f32>;@group(0)@binding(1)var s:sampler;struct V{@builtin(position)p:vec4f,@location(0)u:vec2f};@vertex fn vs(@builtin(vertex_index)i:u32)->V{let p=array<vec2f,3>(vec2f(-1,-1),vec2f(3,-1),vec2f(-1,3))[i];return V(vec4f(p,0,1),p*vec2f(.5,-.5)+.5);}@fragment fn fs(v:V)->@location(0)vec4f{return textureSample(t,s,v.u);}",
+      rb = null,
+      fb = null,
+      mb = null,
+      Ab = null,
+      Fb = null;
+
+    function wb(bb) {
+      const Lb = bb._device;
+      Lb !== Fb && (rb?.clear(), rb = null, fb = null, mb = null, Ab = null, Fb = null, Fb = Lb), fb ??= Lb.createShaderModule({
+        code: Sb
+      }), mb ??= function(bb) {
+        return (0, Vb.b)(bb, Hb)
+      }(bb), Ab ??= Lb.createBindGroupLayout({
+        entries: [{
+          binding: 0,
+          visibility: Yb.f.FRAGMENT,
+          texture: {
+            sampleType: "float"
+          }
+        }, {
+          binding: 1,
+          visibility: Yb.f.FRAGMENT,
+          sampler: {}
+        }]
+      })
+    }
+
+    function Xb(bb, Lb, Qb) {
+      const Yb = bb._device,
+        Vb = Yb.createCommandEncoder();
+      Gb(bb, Lb, Vb, Qb), Yb.queue.submit([Vb.finish()])
+    }
+
+    function Gb(bb, Lb, Qb, Yb) {
+      if (Lb.mipLevelCount <= 1) return;
+      const Vb = bb._device,
+        Hb = function(bb, Lb) {
+          const Qb = bb._device;
+          wb(bb), rb ??= new Map;
+          let Yb = rb.get(Lb);
+          return Yb || (Yb = Qb.createRenderPipeline({
+            layout: Qb.createPipelineLayout({
+              bindGroupLayouts: [Ab]
+            }),
+            vertex: {
+              module: fb,
+              entryPoint: "vs"
+            },
+            fragment: {
+              module: fb,
+              entryPoint: "fs",
+              targets: [{
+                format: Lb
+              }]
+            },
+            primitive: {
+              topology: "triangle-list"
+            }
+          }), rb.set(Lb, Yb)), Yb
+        }(bb, Lb.format),
+        Sb = null != Yb ? {
+          dimension: "2d",
+          baseArrayLayer: Yb,
+          arrayLayerCount: 1
+        } : {};
+      for (let rb = 1; rb < Lb.mipLevelCount; rb++) {
+        const bb = Lb.createView({
+            baseMipLevel: rb - 1,
+            mipLevelCount: 1,
+            ...Sb
+          }),
+          Yb = Lb.createView({
+            baseMipLevel: rb,
+            mipLevelCount: 1,
+            ...Sb
+          }),
+          fb = Vb.createBindGroup({
+            layout: Ab,
+            entries: [{
+              binding: 0,
+              resource: bb
+            }, {
+              binding: 1,
+              resource: mb
+            }]
+          }),
+          Fb = Qb.beginRenderPass({
+            colorAttachments: [{
+              view: Yb,
+              loadOp: "clear",
+              storeOp: "store",
+              clearValue: {
+                r: 0,
+                g: 0,
+                b: 0,
+                a: 0
+              }
+            }]
+          });
+        Fb.setPipeline(Hb), Fb.setBindGroup(0, fb), Fb.draw(3), Fb.end()
+      }
+    }
+  },
+  57304: (bb, Lb, Qb) => {
+    function Yb(bb, Lb) {
+      return Math.floor(Math.log2(Math.max(bb, Lb))) + 1
+    }
+    Qb.d(Lb, {
+      e: () => Yb
+    })
+  },
+  57275: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => mb,
+      e: () => Ab
+    });
+    var Yb = Qb(57278),
+      Vb = Qb(57285),
+      Hb = Qb(57287),
+      Sb = Qb(57292),
+      rb = Qb(57295),
+      fb = Qb(57304);
+
+    function mb(bb, Lb, Qb, rb) {
+      let mb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      (Lb < 1 || Qb < 1 || rb < 1) && (0, Yb.c)(722, Lb, Qb, rb);
+      const Ab = bb._device,
+        Fb = mb.mipMaps ?? !0,
+        wb = mb.srgb ? "rgba8unorm-srgb" : "rgba8unorm",
+        Xb = Ab.createTexture({
+          size: {
+            width: Lb,
+            height: Qb,
+            depthOrArrayLayers: rb
+          },
+          dimension: "2d",
+          format: wb,
+          mipLevelCount: Fb ? (0, fb.e)(Lb, Qb) : 1,
+          usage: Vb.j.TEXTURE_BINDING | Vb.j.COPY_DST | Vb.j.RENDER_ATTACHMENT
+        }),
+        Gb = (0, Sb.b)(bb, {
+          addressModeU: mb.addressModeU ?? "repeat",
+          addressModeV: mb.addressModeV ?? "repeat",
+          minFilter: mb.minFilter ?? "linear",
+          magFilter: mb.magFilter ?? "linear",
+          mipmapFilter: Fb ? "linear" : "nearest"
+        }),
+        Tb = {
+          texture: Xb,
+          view: Xb.createView({
+            dimension: "2d-array"
+          }),
+          sampler: Gb,
+          width: Lb,
+          height: Qb,
+          layers: rb
+        };
+      return (0, Hb.d)(Tb), Tb
+    }
+
+    function Ab(bb, Lb, Qb, Vb) {
+      let Hb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      (Qb < 0 || Qb >= Lb.layers || (0 | Qb) !== Qb) && (0, Yb.c)(723, Lb.layers, Qb);
+      const Sb = Hb.invertY ?? !0,
+        fb = Hb.premultiplyAlpha ?? !1;
+      bb._device.queue.copyExternalImageToTexture({
+        source: Vb,
+        flipY: Sb
+      }, {
+        texture: Lb.texture,
+        origin: [0, 0, Qb],
+        premultipliedAlpha: fb
+      }, [Lb.width, Lb.height, 1]), Lb.texture.mipLevelCount > 1 && (0, rb.generateMipmaps)(bb, Lb.texture, Qb)
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

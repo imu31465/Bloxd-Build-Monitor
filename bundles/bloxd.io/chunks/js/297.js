@@ -1,1130 +1,2921 @@
 export const id = 297;
-export const ids = [297, 298];
+export const ids = [297];
 export const modules = {
-  43808: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => ps,
-      h: () => Ds
+  40647: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb
     });
-    var ks = ts(43585),
-      os = ts(43588),
-      Es = ts(40170),
-      Ps = ts(40282),
-      Os = ts(43814),
-      zs = ts(43787),
-      hs = ts(40220);
-    let ps = (() => {
-        var ss;
-        let Cs, ts, zs = Os.c,
-          hs = [],
-          ps = [],
-          xs = [],
-          Ds = [];
-        return ss = class extends zs {
-          constructor(ss, Cs, ts, os) {
-            super(ss, ts, os), this.groundColor = (0, ks.k)(this, hs, new Ps.c(0, 0, 0)), this.direction = ((0, ks.k)(this, ps), (0, ks.k)(this, xs, void 0)), (0, ks.k)(this, Ds), this.direction = Cs || Es.r.Up()
+    var Yb = Qb(40655);
+    class Vb {
+      static get LastCreatedEngine() {
+        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
+      }
+      static get LastCreatedScene() {
+        return this._LastCreatedScene
+      }
+    }
+    Vb.Instances = [], Vb.OnEnginesDisposedObservable = new Yb.c, Vb._LastCreatedScene = null, Vb.UseFallbackTexture = !0, Vb.FallbackTexture = ""
+  },
+  40642: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Yb
+    });
+    class Yb {
+      static SetMatrixPrecision(bb) {
+        if (Yb.MatrixTrackPrecisionChange = !1, bb && !Yb.MatrixUse64Bits && Yb.MatrixTrackedMatrices)
+          for (let Lb = 0; Lb < Yb.MatrixTrackedMatrices.length; ++Lb) {
+            const bb = Yb.MatrixTrackedMatrices[Lb],
+              Qb = bb._m;
+            bb._m = new Array(16);
+            for (let Lb = 0; Lb < 16; ++Lb) bb._m[Lb] = Qb[Lb]
           }
-          _buildUniformLayout() {
-            this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
-          }
-          getClassName() {
-            return "HemisphericLight"
-          }
-          setDirectionToTarget(ss) {
-            return this.direction = Es.r.Normalize(ss.subtract(Es.r.Zero())), this.direction
-          }
-          getShadowGenerator() {
-            return null
-          }
-          transferToEffect(ss, Cs) {
-            const ts = Es.r.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", ts.x, ts.y, ts.z, 0, Cs), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), Cs), this
-          }
-          transferToNodeMaterialEffect(ss, Cs) {
-            const ts = Es.r.Normalize(this.direction);
-            return ss.setFloat3(Cs, ts.x, ts.y, ts.z), this
-          }
-          computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = Es.b.Identity()), this._worldMatrix
-          }
-          getTypeID() {
-            return Os.c.LIGHTTYPEID_HEMISPHERICLIGHT
-          }
-          prepareLightSpecificDefines(ss, Cs) {
-            ss["HEMILIGHT" + Cs] = !0
-          }
-        }, (() => {
-          const Es = "function" === typeof Symbol && Symbol.metadata ? Object.create(zs[Symbol.metadata] ?? null) : void 0;
-          Cs = [(0, os.f)()], ts = [(0, os.A)()], (0, ks.h)(null, null, Cs, {
-            kind: "field",
-            name: "groundColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: ss => "groundColor" in ss,
-              get: ss => ss.groundColor,
-              set: (ss, Cs) => {
-                ss.groundColor = Cs
-              }
-            },
-            metadata: Es
-          }, hs, ps), (0, ks.h)(null, null, ts, {
-            kind: "field",
-            name: "direction",
-            static: !1,
-            private: !1,
-            access: {
-              has: ss => "direction" in ss,
-              get: ss => ss.direction,
-              set: (ss, Cs) => {
-                ss.direction = Cs
-              }
-            },
-            metadata: Es
-          }, xs, Ds), Es && Object.defineProperty(ss, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: Es
-          })
-        })(), ss
-      })(),
-      xs = !1;
+        Yb.MatrixUse64Bits = bb, Yb.MatrixCurrentType = Yb.MatrixUse64Bits ? Array : Float32Array, Yb.MatrixTrackedMatrices = null
+      }
+    }
+    Yb.MatrixUse64Bits = !1, Yb.MatrixTrackPrecisionChange = !0, Yb.MatrixCurrentType = Float32Array, Yb.MatrixTrackedMatrices = []
+  },
+  40665: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb,
+      d: () => mb,
+      f: () => fb,
+      h: () => Yb,
+      j: () => Hb,
+      m: () => Sb
+    });
+    class Yb {}
 
-    function Ds() {
-      xs || (xs = !0, zs.e.AddNodeConstructor("Light_Type_3", ((ss, Cs) => () => new ps(ss, Es.r.Zero(), Cs))), (0, hs.g)("BABYLON.HemisphericLight", ps))
+    function Vb(bb) {
+      bb.updateFlag = Yb._UpdateFlagSeed++
     }
-  },
-  40833: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => os
-    });
-    var ks = ts(40841);
-    class os {
-      static GetPlanes(ss) {
-        const Cs = [];
-        for (let ts = 0; ts < 6; ts++) Cs.push(new ks.c(0, 0, 0, 0));
-        return os.GetPlanesToRef(ss, Cs), Cs
-      }
-      static GetNearPlaneToRef(ss, Cs) {
-        const ts = ss.m;
-        Cs.normal.x = ts[3] + ts[2], Cs.normal.y = ts[7] + ts[6], Cs.normal.z = ts[11] + ts[10], Cs.d = ts[15] + ts[14], Cs.normalize()
-      }
-      static GetFarPlaneToRef(ss, Cs) {
-        const ts = ss.m;
-        Cs.normal.x = ts[3] - ts[2], Cs.normal.y = ts[7] - ts[6], Cs.normal.z = ts[11] - ts[10], Cs.d = ts[15] - ts[14], Cs.normalize()
-      }
-      static GetLeftPlaneToRef(ss, Cs) {
-        const ts = ss.m;
-        Cs.normal.x = ts[3] + ts[0], Cs.normal.y = ts[7] + ts[4], Cs.normal.z = ts[11] + ts[8], Cs.d = ts[15] + ts[12], Cs.normalize()
-      }
-      static GetRightPlaneToRef(ss, Cs) {
-        const ts = ss.m;
-        Cs.normal.x = ts[3] - ts[0], Cs.normal.y = ts[7] - ts[4], Cs.normal.z = ts[11] - ts[8], Cs.d = ts[15] - ts[12], Cs.normalize()
-      }
-      static GetTopPlaneToRef(ss, Cs) {
-        const ts = ss.m;
-        Cs.normal.x = ts[3] - ts[1], Cs.normal.y = ts[7] - ts[5], Cs.normal.z = ts[11] - ts[9], Cs.d = ts[15] - ts[13], Cs.normalize()
-      }
-      static GetBottomPlaneToRef(ss, Cs) {
-        const ts = ss.m;
-        Cs.normal.x = ts[3] + ts[1], Cs.normal.y = ts[7] + ts[5], Cs.normal.z = ts[11] + ts[9], Cs.d = ts[15] + ts[13], Cs.normalize()
-      }
-      static GetPlanesToRef(ss, Cs) {
-        os.GetNearPlaneToRef(ss, Cs[0]), os.GetFarPlaneToRef(ss, Cs[1]), os.GetLeftPlaneToRef(ss, Cs[2]), os.GetRightPlaneToRef(ss, Cs[3]), os.GetTopPlaneToRef(ss, Cs[4]), os.GetBottomPlaneToRef(ss, Cs[5])
-      }
-      static IsPointInFrustum(ss, Cs) {
-        for (let ts = 0; ts < 6; ts++)
-          if (Cs[ts].dotCoordinate(ss) < 0) return !1;
-        return !0
-      }
+
+    function Hb(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const Vb = bb.hrb(),
+        Hb = Lb.hrb(),
+        Sb = Vb[0],
+        rb = Vb[1],
+        fb = Vb[2],
+        mb = Vb[3],
+        Ab = Vb[4],
+        Fb = Vb[5],
+        wb = Vb[6],
+        Xb = Vb[7],
+        Gb = Vb[8],
+        Tb = Vb[9],
+        kb = Vb[10],
+        ib = Vb[11],
+        ab = Vb[12],
+        lb = Vb[13],
+        Nb = Vb[14],
+        sb = Vb[15],
+        xb = Hb[0],
+        zb = Hb[1],
+        Pb = Hb[2],
+        gb = Hb[3],
+        Jb = Hb[4],
+        eb = Hb[5],
+        Kb = Hb[6],
+        pb = Hb[7],
+        Mb = Hb[8],
+        ob = Hb[9],
+        jb = Hb[10],
+        Ib = Hb[11],
+        Eb = Hb[12],
+        Ob = Hb[13],
+        Bb = Hb[14],
+        hb = Hb[15];
+      Qb[Yb] = Sb * xb + rb * Jb + fb * Mb + mb * Eb, Qb[Yb + 1] = Sb * zb + rb * eb + fb * ob + mb * Ob, Qb[Yb + 2] = Sb * Pb + rb * Kb + fb * jb + mb * Bb, Qb[Yb + 3] = Sb * gb + rb * pb + fb * Ib + mb * hb, Qb[Yb + 4] = Ab * xb + Fb * Jb + wb * Mb + Xb * Eb, Qb[Yb + 5] = Ab * zb + Fb * eb + wb * ob + Xb * Ob, Qb[Yb + 6] = Ab * Pb + Fb * Kb + wb * jb + Xb * Bb, Qb[Yb + 7] = Ab * gb + Fb * pb + wb * Ib + Xb * hb, Qb[Yb + 8] = Gb * xb + Tb * Jb + kb * Mb + ib * Eb, Qb[Yb + 9] = Gb * zb + Tb * eb + kb * ob + ib * Ob, Qb[Yb + 10] = Gb * Pb + Tb * Kb + kb * jb + ib * Bb, Qb[Yb + 11] = Gb * gb + Tb * pb + kb * Ib + ib * hb, Qb[Yb + 12] = ab * xb + lb * Jb + Nb * Mb + sb * Eb, Qb[Yb + 13] = ab * zb + lb * eb + Nb * ob + sb * Ob, Qb[Yb + 14] = ab * Pb + lb * Kb + Nb * jb + sb * Bb, Qb[Yb + 15] = ab * gb + lb * pb + Nb * Ib + sb * hb
     }
+
+    function Sb(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      Hb(bb, Lb, Qb.hrb(), Yb), Vb(Qb)
+    }
+
+    function rb(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const Yb = bb.hrb();
+      Lb[Qb] = Yb[0], Lb[Qb + 1] = Yb[1], Lb[Qb + 2] = Yb[2], Lb[Qb + 3] = Yb[3], Lb[Qb + 4] = Yb[4], Lb[Qb + 5] = Yb[5], Lb[Qb + 6] = Yb[6], Lb[Qb + 7] = Yb[7], Lb[Qb + 8] = Yb[8], Lb[Qb + 9] = Yb[9], Lb[Qb + 10] = Yb[10], Lb[Qb + 11] = Yb[11], Lb[Qb + 12] = Yb[12], Lb[Qb + 13] = Yb[13], Lb[Qb + 14] = Yb[14], Lb[Qb + 15] = Yb[15]
+    }
+
+    function fb(bb, Lb) {
+      const Qb = mb(bb, Lb.hrb());
+      return Qb && Vb(Lb), Qb
+    }
+
+    function mb(bb, Lb) {
+      const Qb = bb.hrb(),
+        Yb = Qb[0],
+        Vb = Qb[1],
+        Hb = Qb[2],
+        Sb = Qb[3],
+        rb = Qb[4],
+        fb = Qb[5],
+        mb = Qb[6],
+        Ab = Qb[7],
+        Fb = Qb[8],
+        wb = Qb[9],
+        Xb = Qb[10],
+        Gb = Qb[11],
+        Tb = Qb[12],
+        kb = Qb[13],
+        ib = Qb[14],
+        ab = Qb[15],
+        lb = Xb * ab - ib * Gb,
+        Nb = wb * ab - kb * Gb,
+        sb = wb * ib - kb * Xb,
+        xb = Fb * ab - Tb * Gb,
+        zb = Fb * ib - Xb * Tb,
+        Pb = Fb * kb - Tb * wb,
+        gb = +(fb * lb - mb * Nb + Ab * sb),
+        Jb = -(rb * lb - mb * xb + Ab * zb),
+        eb = +(rb * Nb - fb * xb + Ab * Pb),
+        Kb = -(rb * sb - fb * zb + mb * Pb),
+        pb = Yb * gb + Vb * Jb + Hb * eb + Sb * Kb;
+      if (0 === pb) return !1;
+      const Mb = 1 / pb,
+        ob = mb * ab - ib * Ab,
+        jb = fb * ab - kb * Ab,
+        Ib = fb * ib - kb * mb,
+        Eb = rb * ab - Tb * Ab,
+        Ob = rb * ib - Tb * mb,
+        Bb = rb * kb - Tb * fb,
+        hb = mb * Gb - Xb * Ab,
+        tb = fb * Gb - wb * Ab,
+        Cb = fb * Xb - wb * mb,
+        qb = rb * Gb - Fb * Ab,
+        ub = rb * Xb - Fb * mb,
+        cb = rb * wb - Fb * fb,
+        yb = -(Vb * lb - Hb * Nb + Sb * sb),
+        Wb = +(Yb * lb - Hb * xb + Sb * zb),
+        Db = -(Yb * Nb - Vb * xb + Sb * Pb),
+        Ub = +(Yb * sb - Vb * zb + Hb * Pb),
+        Zb = +(Vb * ob - Hb * jb + Sb * Ib),
+        nb = -(Yb * ob - Hb * Eb + Sb * Ob),
+        vb = +(Yb * jb - Vb * Eb + Sb * Bb),
+        Rb = -(Yb * Ib - Vb * Ob + Hb * Bb),
+        db = -(Vb * hb - Hb * tb + Sb * Cb),
+        bL = +(Yb * hb - Hb * qb + Sb * ub),
+        LL = -(Yb * tb - Vb * qb + Sb * cb),
+        QL = +(Yb * Cb - Vb * ub + Hb * cb);
+      return Lb[0] = gb * Mb, Lb[1] = yb * Mb, Lb[2] = Zb * Mb, Lb[3] = db * Mb, Lb[4] = Jb * Mb, Lb[5] = Wb * Mb, Lb[6] = nb * Mb, Lb[7] = bL * Mb, Lb[8] = eb * Mb, Lb[9] = Db * Mb, Lb[10] = vb * Mb, Lb[11] = LL * Mb, Lb[12] = Kb * Mb, Lb[13] = Ub * Mb, Lb[14] = Rb * Mb, Lb[15] = QL * Mb, !0
+    }
+    Yb._UpdateFlagSeed = 0
   },
-  40841: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => os
+  40628: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Tb,
+      d: () => Gb,
+      g: () => Nb,
+      h: () => ib,
+      i: () => Fb,
+      l: () => wb,
+      m: () => Xb
     });
-    var ks = ts(40170);
-    class os {
-      constructor(ss, Cs, ts, os) {
-        this.normal = new ks.r(ss, Cs, ts), this.d = os
+    var Yb = Qb(40630),
+      Vb = Qb(40638),
+      Hb = Qb(40642),
+      Sb = Qb(40647),
+      rb = Qb(40659),
+      fb = Qb(40665),
+      mb = Qb(40674);
+    const Ab = bb => parseInt(bb.toString().replace(/\W/g, ""));
+    class Fb {
+      constructor() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.x = bb, this.y = Lb
       }
-      xOs() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new os(this.normal.x, this.normal.y, this.normal.z, this.d)
+      toString() {
+        return `{X: ${this.x} Y: ${this.y}}`
       }
       getClassName() {
-        return "Plane"
+        return "Vector2"
       }
       getHashCode() {
-        let ss = this.normal.getHashCode();
-        return ss = 397 * ss ^ this.d, ss
+        let bb = Ab(this.x);
+        return bb = 397 * bb ^ Ab(this.y), bb
+      }
+      toArray(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return bb[Lb] = this.x, bb[Lb + 1] = this.y, this
+      }
+      HF(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Fb.FromArrayToRef(bb, Lb, this), this
+      }
+      hrb() {
+        return [this.x, this.y]
+      }
+      qD(bb) {
+        return this.x = bb.x, this.y = bb.y, this
+      }
+      vYb(bb, Lb) {
+        return this.x = bb, this.y = Lb, this
+      }
+      set(bb, Lb) {
+        return this.vYb(bb, Lb)
+      }
+      sYb(bb) {
+        return this.vYb(bb, bb)
+      }
+      add(bb) {
+        return new Fb(this.x + bb.x, this.y + bb.y)
+      }
+      addToRef(bb, Lb) {
+        return Lb.x = this.x + bb.x, Lb.y = this.y + bb.y, Lb
+      }
+      addInPlace(bb) {
+        return this.x += bb.x, this.y += bb.y, this
+      }
+      addInPlaceFromFloats(bb, Lb) {
+        return this.x += bb, this.y += Lb, this
+      }
+      addVector3(bb) {
+        return new Fb(this.x + bb.x, this.y + bb.y)
+      }
+      subtract(bb) {
+        return new Fb(this.x - bb.x, this.y - bb.y)
+      }
+      subtractToRef(bb, Lb) {
+        return Lb.x = this.x - bb.x, Lb.y = this.y - bb.y, Lb
+      }
+      EAb(bb) {
+        return this.x -= bb.x, this.y -= bb.y, this
+      }
+      multiplyInPlace(bb) {
+        return this.x *= bb.x, this.y *= bb.y, this
+      }
+      multiply(bb) {
+        return new Fb(this.x * bb.x, this.y * bb.y)
+      }
+      multiplyToRef(bb, Lb) {
+        return Lb.x = this.x * bb.x, Lb.y = this.y * bb.y, Lb
+      }
+      multiplyByFloats(bb, Lb) {
+        return new Fb(this.x * bb, this.y * Lb)
+      }
+      divide(bb) {
+        return new Fb(this.x / bb.x, this.y / bb.y)
+      }
+      divideToRef(bb, Lb) {
+        return Lb.x = this.x / bb.x, Lb.y = this.y / bb.y, Lb
+      }
+      divideInPlace(bb) {
+        return this.x = this.x / bb.x, this.y = this.y / bb.y, this
+      }
+      minimizeInPlace(bb) {
+        return this.minimizeInPlaceFromFloats(bb.x, bb.y)
+      }
+      maximizeInPlace(bb) {
+        return this.maximizeInPlaceFromFloats(bb.x, bb.y)
+      }
+      minimizeInPlaceFromFloats(bb, Lb) {
+        return this.x = Math.min(bb, this.x), this.y = Math.min(Lb, this.y), this
+      }
+      maximizeInPlaceFromFloats(bb, Lb) {
+        return this.x = Math.max(bb, this.x), this.y = Math.max(Lb, this.y), this
+      }
+      subtractFromFloats(bb, Lb) {
+        return new Fb(this.x - bb, this.y - Lb)
+      }
+      subtractFromFloatsToRef(bb, Lb, Qb) {
+        return Qb.x = this.x - bb, Qb.y = this.y - Lb, Qb
+      }
+      dT() {
+        return new Fb(-this.x, -this.y)
+      }
+      negateInPlace() {
+        return this.x *= -1, this.y *= -1, this
+      }
+      negateToRef(bb) {
+        return bb.x = -this.x, bb.y = -this.y, bb
+      }
+      scaleInPlace(bb) {
+        return this.x *= bb, this.y *= bb, this
+      }
+      scale(bb) {
+        return new Fb(this.x * bb, this.y * bb)
+      }
+      scaleToRef(bb, Lb) {
+        return Lb.x = this.x * bb, Lb.y = this.y * bb, Lb
+      }
+      scaleAndAddToRef(bb, Lb) {
+        return Lb.x += this.x * bb, Lb.y += this.y * bb, Lb
+      }
+      equals(bb) {
+        return bb && this.x === bb.x && this.y === bb.y
+      }
+      equalsWithEpsilon(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yb.b;
+        return bb && (0, rb.WithinEpsilon)(this.x, bb.x, Lb) && (0, rb.WithinEpsilon)(this.y, bb.y, Lb)
+      }
+      wFb(bb, Lb) {
+        return this.x === bb && this.y === Lb
+      }
+      floor() {
+        return new Fb(Math.floor(this.x), Math.floor(this.y))
+      }
+      floorToRef(bb) {
+        return bb.x = Math.floor(this.x), bb.y = Math.floor(this.y), bb
+      }
+      fract() {
+        return new Fb(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
+      }
+      fractToRef(bb) {
+        return bb.x = this.x - Math.floor(this.x), bb.y = this.y - Math.floor(this.y), bb
+      }
+      rotate(bb) {
+        return this.rotateToRef(bb, new Fb)
+      }
+      rotateToRef(bb, Lb) {
+        const Qb = Math.cos(bb),
+          Yb = Math.sin(bb);
+        return Lb.x = Qb * this.x - Yb * this.y, Lb.y = Yb * this.x + Qb * this.y, Lb
+      }
+      length() {
+        return Math.sqrt(this.x * this.x + this.y * this.y)
+      }
+      lengthSquared() {
+        return this.x * this.x + this.y * this.y
       }
       normalize() {
-        const ss = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let Cs = 0;
-        return 0 !== ss && (Cs = 1 / ss), this.normal.x *= Cs, this.normal.y *= Cs, this.normal.z *= Cs, this.d *= Cs, this
+        return this.normalizeFromLength(this.length())
       }
-      transform(ss) {
-        const Cs = os._TmpMatrix;
-        ss.invertToRef(Cs);
-        const ts = Cs.m,
-          ks = this.normal.x,
-          Es = this.normal.y,
-          Ps = this.normal.z,
-          Os = this.d,
-          zs = ks * ts[0] + Es * ts[1] + Ps * ts[2] + Os * ts[3],
-          hs = ks * ts[4] + Es * ts[5] + Ps * ts[6] + Os * ts[7],
-          ps = ks * ts[8] + Es * ts[9] + Ps * ts[10] + Os * ts[11],
-          xs = ks * ts[12] + Es * ts[13] + Ps * ts[14] + Os * ts[15];
-        return new os(zs, hs, ps, xs)
+      normalizeFromLength(bb) {
+        return 0 === bb || 1 === bb ? this : this.scaleInPlace(1 / bb)
       }
-      dotCoordinate(ss) {
-        return this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z + this.d
+      normalizeToNew() {
+        const bb = new Fb;
+        return this.normalizeToRef(bb), bb
       }
-      copyFromPoints(ss, Cs, ts) {
-        const ks = Cs.x - ss.x,
-          os = Cs.y - ss.y,
-          Es = Cs.z - ss.z,
-          Ps = ts.x - ss.x,
-          Os = ts.y - ss.y,
-          zs = ts.z - ss.z,
-          hs = os * zs - Es * Os,
-          ps = Es * Ps - ks * zs,
-          xs = ks * Os - os * Ps,
-          Ds = Math.sqrt(hs * hs + ps * ps + xs * xs);
-        let qs;
-        return qs = 0 !== Ds ? 1 / Ds : 0, this.normal.x = hs * qs, this.normal.y = ps * qs, this.normal.z = xs * qs, this.d = -(this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z), this
-      }
-      isFrontFacingTo(ss, Cs) {
-        return ks.r.Dot(this.normal, ss) <= Cs
-      }
-      signedDistanceTo(ss) {
-        return ks.r.Dot(ss, this.normal) + this.d
-      }
-      static FromArray(ss) {
-        return new os(ss[0], ss[1], ss[2], ss[3])
-      }
-      static FromPoints(ss, Cs, ts) {
-        const ks = new os(0, 0, 0, 0);
-        return ks.copyFromPoints(ss, Cs, ts), ks
-      }
-      static FromPositionAndNormal(ss, Cs) {
-        const ts = new os(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(ss, Cs, ts)
-      }
-      static FromPositionAndNormalToRef(ss, Cs, ts) {
-        return ts.normal.UW(Cs), ts.normal.normalize(), ts.d = -ss.dot(ts.normal), ts
-      }
-      static SignedDistanceToPlaneFromPositionAndNormal(ss, Cs, ts) {
-        const os = -(Cs.x * ss.x + Cs.y * ss.y + Cs.z * ss.z);
-        return ks.r.Dot(ts, Cs) + os
-      }
-    }
-    os._TmpMatrix = ks.b.Identity()
-  },
-  41185: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => ks
-    });
-    class ks {
-      constructor(ss, Cs, ts, ks) {
-        this.x = ss, this.y = Cs, this.width = ts, this.height = ks
-      }
-      toGlobal(ss, Cs) {
-        return new ks(this.x * ss, this.y * Cs, this.width * ss, this.height * Cs)
-      }
-      toGlobalToRef(ss, Cs, ts) {
-        return ts.x = this.x * ss, ts.y = this.y * Cs, ts.width = this.width * ss, ts.height = this.height * Cs, this
+      normalizeToRef(bb) {
+        const Lb = this.length();
+        return 0 === Lb || 1 === Lb ? (bb.x = this.x, bb.y = this.y, bb) : this.scaleToRef(1 / Lb, bb)
       }
       clone() {
-        return new ks(this.x, this.y, this.width, this.height)
+        return new Fb(this.x, this.y)
+      }
+      dot(bb) {
+        return this.x * bb.x + this.y * bb.y
+      }
+      static Zero() {
+        return new Fb(0, 0)
+      }
+      static One() {
+        return new Fb(1, 1)
+      }
+      static Random() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Fb((0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb))
+      }
+      static RandomToRef() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).vYb((0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb))
+      }
+      static get ZeroReadOnly() {
+        return Fb._ZeroReadOnly
+      }
+      static FromArray(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Fb(bb[Lb], bb[Lb + 1])
+      }
+      static FromArrayToRef(bb, Lb, Qb) {
+        return Qb.x = bb[Lb], Qb.y = bb[Lb + 1], Qb
+      }
+      static FromFloatsToRef(bb, Lb, Qb) {
+        return Qb.vYb(bb, Lb), Qb
+      }
+      static CatmullRom(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Vb * Vb,
+          Sb = Vb * Hb,
+          rb = .5 * (2 * Lb.x + (-bb.x + Qb.x) * Vb + (2 * bb.x - 5 * Lb.x + 4 * Qb.x - Yb.x) * Hb + (-bb.x + 3 * Lb.x - 3 * Qb.x + Yb.x) * Sb),
+          fb = .5 * (2 * Lb.y + (-bb.y + Qb.y) * Vb + (2 * bb.y - 5 * Lb.y + 4 * Qb.y - Yb.y) * Hb + (-bb.y + 3 * Lb.y - 3 * Qb.y + Yb.y) * Sb);
+        return new Fb(rb, fb)
+      }
+      static ClampToRef(bb, Lb, Qb, Yb) {
+        return Yb.x = (0, rb.Clamp)(bb.x, Lb.x, Qb.x), Yb.y = (0, rb.Clamp)(bb.y, Lb.y, Qb.y), Yb
+      }
+      static Clamp(bb, Lb, Qb) {
+        const Yb = (0, rb.Clamp)(bb.x, Lb.x, Qb.x),
+          Vb = (0, rb.Clamp)(bb.y, Lb.y, Qb.y);
+        return new Fb(Yb, Vb)
+      }
+      static Hermite(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Vb * Vb,
+          Sb = Vb * Hb,
+          rb = 2 * Sb - 3 * Hb + 1,
+          fb = -2 * Sb + 3 * Hb,
+          mb = Sb - 2 * Hb + Vb,
+          Ab = Sb - Hb,
+          wb = bb.x * rb + Qb.x * fb + Lb.x * mb + Yb.x * Ab,
+          Xb = bb.y * rb + Qb.y * fb + Lb.y * mb + Yb.y * Ab;
+        return new Fb(wb, Xb)
+      }
+      static Hermite1stDerivative(bb, Lb, Qb, Yb, Vb) {
+        return this.Hermite1stDerivativeToRef(bb, Lb, Qb, Yb, Vb, new Fb)
+      }
+      static Hermite1stDerivativeToRef(bb, Lb, Qb, Yb, Vb, Hb) {
+        const Sb = Vb * Vb;
+        return Hb.x = 6 * (Sb - Vb) * bb.x + (3 * Sb - 4 * Vb + 1) * Lb.x + 6 * (-Sb + Vb) * Qb.x + (3 * Sb - 2 * Vb) * Yb.x, Hb.y = 6 * (Sb - Vb) * bb.y + (3 * Sb - 4 * Vb + 1) * Lb.y + 6 * (-Sb + Vb) * Qb.y + (3 * Sb - 2 * Vb) * Yb.y, Hb
+      }
+      static Lerp(bb, Lb, Qb) {
+        return Fb.LerpToRef(bb, Lb, Qb, new Fb)
+      }
+      static LerpToRef(bb, Lb, Qb, Yb) {
+        return Yb.x = bb.x + (Lb.x - bb.x) * Qb, Yb.y = bb.y + (Lb.y - bb.y) * Qb, Yb
+      }
+      static Dot(bb, Lb) {
+        return bb.x * Lb.x + bb.y * Lb.y
+      }
+      static Normalize(bb) {
+        return Fb.NormalizeToRef(bb, new Fb)
+      }
+      static NormalizeToRef(bb, Lb) {
+        return bb.normalizeToRef(Lb), Lb
+      }
+      static Minimize(bb, Lb) {
+        const Qb = bb.x < Lb.x ? bb.x : Lb.x,
+          Yb = bb.y < Lb.y ? bb.y : Lb.y;
+        return new Fb(Qb, Yb)
+      }
+      static Maximize(bb, Lb) {
+        const Qb = bb.x > Lb.x ? bb.x : Lb.x,
+          Yb = bb.y > Lb.y ? bb.y : Lb.y;
+        return new Fb(Qb, Yb)
+      }
+      static Transform(bb, Lb) {
+        return Fb.TransformToRef(bb, Lb, new Fb)
+      }
+      static TransformToRef(bb, Lb, Qb) {
+        const Yb = Lb.m,
+          Vb = bb.x * Yb[0] + bb.y * Yb[4] + Yb[12],
+          Hb = bb.x * Yb[1] + bb.y * Yb[5] + Yb[13];
+        return Qb.x = Vb, Qb.y = Hb, Qb
+      }
+      static PointInTriangle(bb, Lb, Qb, Yb) {
+        const Vb = .5 * (-Qb.y * Yb.x + Lb.y * (-Qb.x + Yb.x) + Lb.x * (Qb.y - Yb.y) + Qb.x * Yb.y),
+          Hb = Vb < 0 ? -1 : 1,
+          Sb = (Lb.y * Yb.x - Lb.x * Yb.y + (Yb.y - Lb.y) * bb.x + (Lb.x - Yb.x) * bb.y) * Hb,
+          rb = (Lb.x * Qb.y - Lb.y * Qb.x + (Lb.y - Qb.y) * bb.x + (Qb.x - Lb.x) * bb.y) * Hb;
+        return Sb > 0 && rb > 0 && Sb + rb < 2 * Vb * Hb
+      }
+      static Distance(bb, Lb) {
+        return Math.sqrt(Fb.DistanceSquared(bb, Lb))
+      }
+      static DistanceSquared(bb, Lb) {
+        const Qb = bb.x - Lb.x,
+          Yb = bb.y - Lb.y;
+        return Qb * Qb + Yb * Yb
+      }
+      static Center(bb, Lb) {
+        return Fb.CenterToRef(bb, Lb, new Fb)
+      }
+      static CenterToRef(bb, Lb, Qb) {
+        return Qb.vYb((bb.x + Lb.x) / 2, (bb.y + Lb.y) / 2)
+      }
+      static DistanceOfPointFromSegment(bb, Lb, Qb) {
+        const Yb = Fb.DistanceSquared(Lb, Qb);
+        if (0 === Yb) return Fb.Distance(bb, Lb);
+        const Vb = Qb.subtract(Lb),
+          Hb = Math.max(0, Math.min(1, Fb.Dot(bb.subtract(Lb), Vb) / Yb)),
+          Sb = Lb.add(Vb.multiplyByFloats(Hb, Hb));
+        return Fb.Distance(bb, Sb)
       }
     }
-  },
-  41868: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Es
-    });
-    var ks = ts(41872);
-    const os = (ss, Cs, ts) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : ts && "object" === typeof ss ? {
-      ...ss
-    } : null : ss.clone(Cs) : null;
-    class Es {
-      static DeepCopy(ss, Cs, ts, Es) {
-        let Ps = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const Os = function(ss) {
-          const Cs = [];
-          do {
-            const ts = Object.getOwnPropertyNames(ss);
-            for (const ss of ts) - 1 === Cs.indexOf(ss) && Cs.push(ss)
-          } while (ss = Object.getPrototypeOf(ss));
-          return Cs
-        }(ss);
-        for (const hs of Os) {
-          if ("_" === hs[0] && (!Es || -1 === Es.indexOf(hs))) continue;
-          if (hs.endsWith("Observable")) continue;
-          if (ts && -1 !== ts.indexOf(hs)) continue;
-          const Os = ss[hs],
-            ps = typeof Os;
-          if ("function" !== ps) try {
-            if ("object" === ps)
-              if (Os instanceof Uint8Array) Cs[hs] = Uint8Array.from(Os);
-              else if (Os instanceof Array) {
-              if (Cs[hs] = [], Os.length > 0)
-                if ("object" == typeof Os[0])
-                  for (let ss = 0; ss < Os.length; ss++) {
-                    const ts = os(Os[ss], Cs, Ps); - 1 === Cs[hs].indexOf(ts) && Cs[hs].push(ts)
-                  } else Cs[hs] = Os.slice(0)
-            } else Cs[hs] = os(Os, Cs, Ps);
-            else Cs[hs] = Os
-          } catch (zs) {
-            ks.e.Warn(zs.message)
-          }
+    Fb._V8PerformanceHack = new Fb(.5, .5), Fb._ZeroReadOnly = Fb.Zero();
+    class wb {
+      get x() {
+        return this._x
+      }
+      set x(bb) {
+        this._x = bb, this._isDirty = !0
+      }
+      get y() {
+        return this._y
+      }
+      set y(bb) {
+        this._y = bb, this._isDirty = !0
+      }
+      get z() {
+        return this._z
+      }
+      set z(bb) {
+        this._z = bb, this._isDirty = !0
+      }
+      constructor() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this._isDirty = !0, this._x = bb, this._y = Lb, this._z = Qb
+      }
+      toString() {
+        return `{X: ${this._x} Y: ${this._y} Z: ${this._z}}`
+      }
+      getClassName() {
+        return "jG"
+      }
+      getHashCode() {
+        let bb = Ab(this._x);
+        return bb = 397 * bb ^ Ab(this._y), bb = 397 * bb ^ Ab(this._z), bb
+      }
+      hrb() {
+        return [this._x, this._y, this._z]
+      }
+      toArray(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return bb[Lb] = this._x, bb[Lb + 1] = this._y, bb[Lb + 2] = this._z, this
+      }
+      HF(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return wb.FromArrayToRef(bb, Lb, this), this
+      }
+      toQuaternion() {
+        return Gb.RotationYawPitchRoll(this._y, this._x, this._z)
+      }
+      addInPlace(bb) {
+        return this._x += bb._x, this._y += bb._y, this._z += bb._z, this._isDirty = !0, this
+      }
+      addInPlaceFromFloats(bb, Lb, Qb) {
+        return this._x += bb, this._y += Lb, this._z += Qb, this._isDirty = !0, this
+      }
+      add(bb) {
+        return new wb(this._x + bb._x, this._y + bb._y, this._z + bb._z)
+      }
+      addToRef(bb, Lb) {
+        return Lb._x = this._x + bb._x, Lb._y = this._y + bb._y, Lb._z = this._z + bb._z, Lb._isDirty = !0, Lb
+      }
+      EAb(bb) {
+        return this._x -= bb._x, this._y -= bb._y, this._z -= bb._z, this._isDirty = !0, this
+      }
+      subtract(bb) {
+        return new wb(this._x - bb._x, this._y - bb._y, this._z - bb._z)
+      }
+      subtractToRef(bb, Lb) {
+        return this.subtractFromFloatsToRef(bb._x, bb._y, bb._z, Lb)
+      }
+      subtractFromFloats(bb, Lb, Qb) {
+        return new wb(this._x - bb, this._y - Lb, this._z - Qb)
+      }
+      subtractFromFloatsToRef(bb, Lb, Qb, Yb) {
+        return Yb._x = this._x - bb, Yb._y = this._y - Lb, Yb._z = this._z - Qb, Yb._isDirty = !0, Yb
+      }
+      dT() {
+        return new wb(-this._x, -this._y, -this._z)
+      }
+      negateInPlace() {
+        return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
+      }
+      negateToRef(bb) {
+        return bb._x = -1 * this._x, bb._y = -1 * this._y, bb._z = -1 * this._z, bb._isDirty = !0, bb
+      }
+      scaleInPlace(bb) {
+        return this._x *= bb, this._y *= bb, this._z *= bb, this._isDirty = !0, this
+      }
+      scale(bb) {
+        return new wb(this._x * bb, this._y * bb, this._z * bb)
+      }
+      scaleToRef(bb, Lb) {
+        return Lb._x = this._x * bb, Lb._y = this._y * bb, Lb._z = this._z * bb, Lb._isDirty = !0, Lb
+      }
+      getNormalToRef(bb) {
+        const Lb = this.length();
+        let Qb = Math.acos(this._y / Lb);
+        const Yb = Math.atan2(this._z, this._x);
+        Qb > Math.PI / 2 ? Qb -= Math.PI / 2 : Qb += Math.PI / 2;
+        const Vb = Lb * Math.sin(Qb) * Math.cos(Yb),
+          Hb = Lb * Math.cos(Qb),
+          Sb = Lb * Math.sin(Qb) * Math.sin(Yb);
+        return bb.set(Vb, Hb, Sb), bb
+      }
+      applyRotationQuaternionToRef(bb, Lb) {
+        const Qb = this._x,
+          Yb = this._y,
+          Vb = this._z,
+          Hb = bb._x,
+          Sb = bb._y,
+          rb = bb._z,
+          fb = bb._w,
+          mb = 2 * (Sb * Vb - rb * Yb),
+          Ab = 2 * (rb * Qb - Hb * Vb),
+          Fb = 2 * (Hb * Yb - Sb * Qb);
+        return Lb._x = Qb + fb * mb + Sb * Fb - rb * Ab, Lb._y = Yb + fb * Ab + rb * mb - Hb * Fb, Lb._z = Vb + fb * Fb + Hb * Ab - Sb * mb, Lb._isDirty = !0, Lb
+      }
+      applyRotationQuaternionInPlace(bb) {
+        return this.applyRotationQuaternionToRef(bb, this)
+      }
+      applyRotationQuaternion(bb) {
+        return this.applyRotationQuaternionToRef(bb, new wb)
+      }
+      scaleAndAddToRef(bb, Lb) {
+        return Lb._x += this._x * bb, Lb._y += this._y * bb, Lb._z += this._z * bb, Lb._isDirty = !0, Lb
+      }
+      projectOnPlane(bb, Lb) {
+        return this.projectOnPlaneToRef(bb, Lb, new wb)
+      }
+      projectOnPlaneToRef(bb, Lb, Qb) {
+        const Yb = bb.normal,
+          Vb = bb.d,
+          Hb = kb.jG[0];
+        this.subtractToRef(Lb, Hb), Hb.normalize();
+        const Sb = wb.Dot(Hb, Yb);
+        if (Math.abs(Sb) < 1e-10) Qb.sYb(1 / 0);
+        else {
+          const bb = -(wb.Dot(Lb, Yb) + Vb) / Sb,
+            rb = Hb.scaleInPlace(bb);
+          Lb.addToRef(rb, Qb)
+        }
+        return Qb
+      }
+      equals(bb) {
+        return bb && this._x === bb._x && this._y === bb._y && this._z === bb._z
+      }
+      equalsWithEpsilon(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yb.b;
+        return bb && (0, rb.WithinEpsilon)(this._x, bb._x, Lb) && (0, rb.WithinEpsilon)(this._y, bb._y, Lb) && (0, rb.WithinEpsilon)(this._z, bb._z, Lb)
+      }
+      wFb(bb, Lb, Qb) {
+        return this._x === bb && this._y === Lb && this._z === Qb
+      }
+      multiplyInPlace(bb) {
+        return this._x *= bb._x, this._y *= bb._y, this._z *= bb._z, this._isDirty = !0, this
+      }
+      multiply(bb) {
+        return this.multiplyByFloats(bb._x, bb._y, bb._z)
+      }
+      multiplyToRef(bb, Lb) {
+        return Lb._x = this._x * bb._x, Lb._y = this._y * bb._y, Lb._z = this._z * bb._z, Lb._isDirty = !0, Lb
+      }
+      multiplyByFloats(bb, Lb, Qb) {
+        return new wb(this._x * bb, this._y * Lb, this._z * Qb)
+      }
+      divide(bb) {
+        return new wb(this._x / bb._x, this._y / bb._y, this._z / bb._z)
+      }
+      divideToRef(bb, Lb) {
+        return Lb._x = this._x / bb._x, Lb._y = this._y / bb._y, Lb._z = this._z / bb._z, Lb._isDirty = !0, Lb
+      }
+      divideInPlace(bb) {
+        return this._x = this._x / bb._x, this._y = this._y / bb._y, this._z = this._z / bb._z, this._isDirty = !0, this
+      }
+      minimizeInPlace(bb) {
+        return this.minimizeInPlaceFromFloats(bb._x, bb._y, bb._z)
+      }
+      maximizeInPlace(bb) {
+        return this.maximizeInPlaceFromFloats(bb._x, bb._y, bb._z)
+      }
+      minimizeInPlaceFromFloats(bb, Lb, Qb) {
+        return bb < this._x && (this.x = bb), Lb < this._y && (this.y = Lb), Qb < this._z && (this.z = Qb), this
+      }
+      maximizeInPlaceFromFloats(bb, Lb, Qb) {
+        return bb > this._x && (this.x = bb), Lb > this._y && (this.y = Lb), Qb > this._z && (this.z = Qb), this
+      }
+      isNonUniformWithinEpsilon(bb) {
+        const Lb = Math.abs(this._x),
+          Qb = Math.abs(this._y);
+        if (!(0, rb.WithinEpsilon)(Lb, Qb, bb)) return !0;
+        const Yb = Math.abs(this._z);
+        return !(0, rb.WithinEpsilon)(Lb, Yb, bb) || !(0, rb.WithinEpsilon)(Qb, Yb, bb)
+      }
+      get isNonUniform() {
+        const bb = Math.abs(this._x);
+        if (bb !== Math.abs(this._y)) return !0;
+        return bb !== Math.abs(this._z)
+      }
+      floorToRef(bb) {
+        return bb._x = Math.floor(this._x), bb._y = Math.floor(this._y), bb._z = Math.floor(this._z), bb._isDirty = !0, bb
+      }
+      floor() {
+        return new wb(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
+      }
+      fractToRef(bb) {
+        return bb._x = this._x - Math.floor(this._x), bb._y = this._y - Math.floor(this._y), bb._z = this._z - Math.floor(this._z), bb._isDirty = !0, bb
+      }
+      fract() {
+        return new wb(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
+      }
+      length() {
+        return Math.sqrt(this.lengthSquared())
+      }
+      lengthSquared() {
+        return this._x * this._x + this._y * this._y + this._z * this._z
+      }
+      get hasAZeroComponent() {
+        return this._x * this._y * this._z === 0
+      }
+      normalize() {
+        return this.normalizeFromLength(this.length())
+      }
+      reorderInPlace(bb) {
+        if ("xyz" === (bb = bb.toLowerCase())) return this;
+        const Lb = kb.jG[0].qD(this);
+        return this.x = Lb[bb[0]], this.y = Lb[bb[1]], this.z = Lb[bb[2]], this
+      }
+      rotateByQuaternionToRef(bb, Lb) {
+        return bb.toRotationMatrix(kb.Matrix[0]), wb.TransformCoordinatesToRef(this, kb.Matrix[0], Lb), Lb
+      }
+      rotateByQuaternionAroundPointToRef(bb, Lb, Qb) {
+        return this.subtractToRef(Lb, kb.jG[0]), kb.jG[0].rotateByQuaternionToRef(bb, kb.jG[0]), Lb.addToRef(kb.jG[0], Qb), Qb
+      }
+      cross(bb) {
+        return wb.CrossToRef(this, bb, new wb)
+      }
+      normalizeFromLength(bb) {
+        return 0 === bb || 1 === bb ? this : this.scaleInPlace(1 / bb)
+      }
+      normalizeToNew() {
+        return this.normalizeToRef(new wb)
+      }
+      normalizeToRef(bb) {
+        const Lb = this.length();
+        return 0 === Lb || 1 === Lb ? (bb._x = this._x, bb._y = this._y, bb._z = this._z, bb._isDirty = !0, bb) : this.scaleToRef(1 / Lb, bb)
+      }
+      clone() {
+        return new wb(this._x, this._y, this._z)
+      }
+      qD(bb) {
+        return this.vYb(bb._x, bb._y, bb._z)
+      }
+      vYb(bb, Lb, Qb) {
+        return this._x = bb, this._y = Lb, this._z = Qb, this._isDirty = !0, this
+      }
+      set(bb, Lb, Qb) {
+        return this.vYb(bb, Lb, Qb)
+      }
+      sYb(bb) {
+        return this._x = this._y = this._z = bb, this._isDirty = !0, this
+      }
+      static GetClipFactor(bb, Lb, Qb, Yb) {
+        const Vb = wb.Dot(bb, Qb);
+        return (Vb - Yb) / (Vb - wb.Dot(Lb, Qb))
+      }
+      static GetAngleBetweenVectors(bb, Lb, Qb) {
+        const Yb = bb.normalizeToRef(kb.jG[1]),
+          Vb = Lb.normalizeToRef(kb.jG[2]);
+        let Hb = wb.Dot(Yb, Vb);
+        Hb = (0, rb.Clamp)(Hb, -1, 1);
+        const Sb = Math.acos(Hb),
+          fb = kb.jG[3];
+        return wb.CrossToRef(Yb, Vb, fb), wb.Dot(fb, Qb) > 0 ? isNaN(Sb) ? 0 : Sb : isNaN(Sb) ? -Math.PI : -Math.acos(Hb)
+      }
+      static GetAngleBetweenVectorsOnPlane(bb, Lb, Qb) {
+        kb.jG[0].qD(bb);
+        const Yb = kb.jG[0];
+        kb.jG[1].qD(Lb);
+        const Vb = kb.jG[1];
+        kb.jG[2].qD(Qb);
+        const Hb = kb.jG[2],
+          Sb = kb.jG[3],
+          fb = kb.jG[4];
+        Yb.normalize(), Vb.normalize(), Hb.normalize(), wb.CrossToRef(Hb, Yb, Sb), wb.CrossToRef(Sb, Hb, fb);
+        const mb = Math.atan2(wb.Dot(Vb, Sb), wb.Dot(Vb, fb));
+        return (0, rb.NormalizeRadians)(mb)
+      }
+      static PitchYawRollToMoveBetweenPointsToRef(bb, Lb, Qb) {
+        const Yb = ib.jG[0];
+        return Lb.subtractToRef(bb, Yb), Qb._y = Math.atan2(Yb.x, Yb.z) || 0, Qb._x = Math.atan2(Math.sqrt(Yb.x ** 2 + Yb.z ** 2), Yb.y) || 0, Qb._z = 0, Qb._isDirty = !0, Qb
+      }
+      static PitchYawRollToMoveBetweenPoints(bb, Lb) {
+        const Qb = wb.Zero();
+        return wb.PitchYawRollToMoveBetweenPointsToRef(bb, Lb, Qb)
+      }
+      static SlerpToRef(bb, Lb, Qb, Vb) {
+        Qb = (0, rb.Clamp)(Qb, 0, 1);
+        const Hb = kb.jG[0],
+          Sb = kb.jG[1];
+        Hb.qD(bb);
+        const fb = Hb.length();
+        Hb.normalizeFromLength(fb), Sb.qD(Lb);
+        const mb = Sb.length();
+        Sb.normalizeFromLength(mb);
+        const Ab = wb.Dot(Hb, Sb);
+        let Fb, Xb;
+        if (Ab < 1 - Yb.b) {
+          const bb = Math.acos(Ab),
+            Lb = 1 / Math.sin(bb);
+          Fb = Math.sin((1 - Qb) * bb) * Lb, Xb = Math.sin(Qb * bb) * Lb
+        } else Fb = 1 - Qb, Xb = Qb;
+        return Hb.scaleInPlace(Fb), Sb.scaleInPlace(Xb), Vb.qD(Hb).addInPlace(Sb), Vb.scaleInPlace((0, rb.Lerp)(fb, mb, Qb)), Vb
+      }
+      static SmoothToRef(bb, Lb, Qb, Yb, Vb) {
+        return wb.SlerpToRef(bb, Lb, 0 === Yb ? 1 : Qb / Yb, Vb), Vb
+      }
+      static FromArray(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new wb(bb[Lb], bb[Lb + 1], bb[Lb + 2])
+      }
+      static FromFloatArray(bb, Lb) {
+        return wb.FromArray(bb, Lb)
+      }
+      static FromArrayToRef(bb, Lb, Qb) {
+        return Qb._x = bb[Lb], Qb._y = bb[Lb + 1], Qb._z = bb[Lb + 2], Qb._isDirty = !0, Qb
+      }
+      static FromFloatArrayToRef(bb, Lb, Qb) {
+        return wb.FromArrayToRef(bb, Lb, Qb)
+      }
+      static FromFloatsToRef(bb, Lb, Qb, Yb) {
+        return Yb.vYb(bb, Lb, Qb), Yb
+      }
+      static Zero() {
+        return new wb(0, 0, 0)
+      }
+      static One() {
+        return new wb(1, 1, 1)
+      }
+      static Up() {
+        return new wb(0, 1, 0)
+      }
+      static get UpReadOnly() {
+        return wb._UpReadOnly
+      }
+      static get DownReadOnly() {
+        return wb._DownReadOnly
+      }
+      static get RightReadOnly() {
+        return wb._RightReadOnly
+      }
+      static get LeftReadOnly() {
+        return wb._LeftReadOnly
+      }
+      static get LeftHandedForwardReadOnly() {
+        return wb._LeftHandedForwardReadOnly
+      }
+      static get RightHandedForwardReadOnly() {
+        return wb._RightHandedForwardReadOnly
+      }
+      static get LeftHandedBackwardReadOnly() {
+        return wb._LeftHandedBackwardReadOnly
+      }
+      static get RightHandedBackwardReadOnly() {
+        return wb._RightHandedBackwardReadOnly
+      }
+      static get ZeroReadOnly() {
+        return wb._ZeroReadOnly
+      }
+      static get OneReadOnly() {
+        return wb._OneReadOnly
+      }
+      static Down() {
+        return new wb(0, -1, 0)
+      }
+      static Forward() {
+        return new wb(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
+      }
+      static Backward() {
+        return new wb(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
+      }
+      static Right() {
+        return new wb(1, 0, 0)
+      }
+      static Left() {
+        return new wb(-1, 0, 0)
+      }
+      static Random() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new wb((0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb))
+      }
+      static RandomToRef() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).vYb((0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb))
+      }
+      static TransformCoordinates(bb, Lb) {
+        const Qb = wb.Zero();
+        return wb.TransformCoordinatesToRef(bb, Lb, Qb), Qb
+      }
+      static TransformCoordinatesToRef(bb, Lb, Qb) {
+        return wb.TransformCoordinatesFromFloatsToRef(bb._x, bb._y, bb._z, Lb, Qb), Qb
+      }
+      static TransformCoordinatesFromFloatsToRef(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Yb.m,
+          Sb = bb * Hb[0] + Lb * Hb[4] + Qb * Hb[8] + Hb[12],
+          rb = bb * Hb[1] + Lb * Hb[5] + Qb * Hb[9] + Hb[13],
+          fb = bb * Hb[2] + Lb * Hb[6] + Qb * Hb[10] + Hb[14],
+          mb = 1 / (bb * Hb[3] + Lb * Hb[7] + Qb * Hb[11] + Hb[15]);
+        return Vb._x = Sb * mb, Vb._y = rb * mb, Vb._z = fb * mb, Vb._isDirty = !0, Vb
+      }
+      static TransformNormal(bb, Lb) {
+        const Qb = wb.Zero();
+        return wb.TransformNormalToRef(bb, Lb, Qb), Qb
+      }
+      static TransformNormalToRef(bb, Lb, Qb) {
+        return this.TransformNormalFromFloatsToRef(bb._x, bb._y, bb._z, Lb, Qb), Qb
+      }
+      static TransformNormalFromFloatsToRef(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Yb.m;
+        return Vb._x = bb * Hb[0] + Lb * Hb[4] + Qb * Hb[8], Vb._y = bb * Hb[1] + Lb * Hb[5] + Qb * Hb[9], Vb._z = bb * Hb[2] + Lb * Hb[6] + Qb * Hb[10], Vb._isDirty = !0, Vb
+      }
+      static CatmullRom(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Vb * Vb,
+          Sb = Vb * Hb,
+          rb = .5 * (2 * Lb._x + (-bb._x + Qb._x) * Vb + (2 * bb._x - 5 * Lb._x + 4 * Qb._x - Yb._x) * Hb + (-bb._x + 3 * Lb._x - 3 * Qb._x + Yb._x) * Sb),
+          fb = .5 * (2 * Lb._y + (-bb._y + Qb._y) * Vb + (2 * bb._y - 5 * Lb._y + 4 * Qb._y - Yb._y) * Hb + (-bb._y + 3 * Lb._y - 3 * Qb._y + Yb._y) * Sb),
+          mb = .5 * (2 * Lb._z + (-bb._z + Qb._z) * Vb + (2 * bb._z - 5 * Lb._z + 4 * Qb._z - Yb._z) * Hb + (-bb._z + 3 * Lb._z - 3 * Qb._z + Yb._z) * Sb);
+        return new wb(rb, fb, mb)
+      }
+      static Clamp(bb, Lb, Qb) {
+        const Yb = new wb;
+        return wb.ClampToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static ClampToRef(bb, Lb, Qb, Yb) {
+        let Vb = bb._x;
+        Vb = Vb > Qb._x ? Qb._x : Vb, Vb = Vb < Lb._x ? Lb._x : Vb;
+        let Hb = bb._y;
+        Hb = Hb > Qb._y ? Qb._y : Hb, Hb = Hb < Lb._y ? Lb._y : Hb;
+        let Sb = bb._z;
+        return Sb = Sb > Qb._z ? Qb._z : Sb, Sb = Sb < Lb._z ? Lb._z : Sb, Yb.vYb(Vb, Hb, Sb), Yb
+      }
+      static CheckExtends(bb, Lb, Qb) {
+        Lb.minimizeInPlace(bb), Qb.maximizeInPlace(bb)
+      }
+      static Hermite(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Vb * Vb,
+          Sb = Vb * Hb,
+          rb = 2 * Sb - 3 * Hb + 1,
+          fb = -2 * Sb + 3 * Hb,
+          mb = Sb - 2 * Hb + Vb,
+          Ab = Sb - Hb,
+          Fb = bb._x * rb + Qb._x * fb + Lb._x * mb + Yb._x * Ab,
+          Xb = bb._y * rb + Qb._y * fb + Lb._y * mb + Yb._y * Ab,
+          Gb = bb._z * rb + Qb._z * fb + Lb._z * mb + Yb._z * Ab;
+        return new wb(Fb, Xb, Gb)
+      }
+      static Hermite1stDerivative(bb, Lb, Qb, Yb, Vb) {
+        const Hb = new wb;
+        return this.Hermite1stDerivativeToRef(bb, Lb, Qb, Yb, Vb, Hb), Hb
+      }
+      static Hermite1stDerivativeToRef(bb, Lb, Qb, Yb, Vb, Hb) {
+        const Sb = Vb * Vb;
+        return Hb._x = 6 * (Sb - Vb) * bb._x + (3 * Sb - 4 * Vb + 1) * Lb._x + 6 * (-Sb + Vb) * Qb._x + (3 * Sb - 2 * Vb) * Yb._x, Hb._y = 6 * (Sb - Vb) * bb._y + (3 * Sb - 4 * Vb + 1) * Lb._y + 6 * (-Sb + Vb) * Qb._y + (3 * Sb - 2 * Vb) * Yb._y, Hb._z = 6 * (Sb - Vb) * bb._z + (3 * Sb - 4 * Vb + 1) * Lb._z + 6 * (-Sb + Vb) * Qb._z + (3 * Sb - 2 * Vb) * Yb._z, Hb._isDirty = !0, Hb
+      }
+      static Lerp(bb, Lb, Qb) {
+        const Yb = new wb(0, 0, 0);
+        return wb.LerpToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static LerpToRef(bb, Lb, Qb, Yb) {
+        return Yb._x = bb._x + (Lb._x - bb._x) * Qb, Yb._y = bb._y + (Lb._y - bb._y) * Qb, Yb._z = bb._z + (Lb._z - bb._z) * Qb, Yb._isDirty = !0, Yb
+      }
+      static Dot(bb, Lb) {
+        return bb._x * Lb._x + bb._y * Lb._y + bb._z * Lb._z
+      }
+      dot(bb) {
+        return this._x * bb._x + this._y * bb._y + this._z * bb._z
+      }
+      static Cross(bb, Lb) {
+        const Qb = new wb;
+        return wb.CrossToRef(bb, Lb, Qb), Qb
+      }
+      static CrossToRef(bb, Lb, Qb) {
+        const Yb = bb._y * Lb._z - bb._z * Lb._y,
+          Vb = bb._z * Lb._x - bb._x * Lb._z,
+          Hb = bb._x * Lb._y - bb._y * Lb._x;
+        return Qb.vYb(Yb, Vb, Hb), Qb
+      }
+      static Normalize(bb) {
+        const Lb = wb.Zero();
+        return wb.NormalizeToRef(bb, Lb), Lb
+      }
+      static NormalizeToRef(bb, Lb) {
+        return bb.normalizeToRef(Lb), Lb
+      }
+      static Project(bb, Lb, Qb, Yb) {
+        const Vb = new wb;
+        return wb.ProjectToRef(bb, Lb, Qb, Yb, Vb), Vb
+      }
+      static ProjectToRef(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Yb.width,
+          rb = Yb.height,
+          fb = Yb.x,
+          mb = Yb.y,
+          Ab = kb.Matrix[1],
+          Fb = Sb.e.LastCreatedEngine?.isNDCHalfZRange,
+          Xb = Fb ? 1 : .5,
+          Gb = Fb ? 0 : .5;
+        Tb.FromValuesToRef(Hb / 2, 0, 0, 0, 0, -rb / 2, 0, 0, 0, 0, Xb, 0, fb + Hb / 2, rb / 2 + mb, Gb, 1, Ab);
+        const ib = kb.Matrix[0];
+        return Lb.multiplyToRef(Qb, ib), ib.multiplyToRef(Ab, ib), wb.TransformCoordinatesToRef(bb, ib, Vb), Vb
+      }
+      static Reflect(bb, Lb) {
+        return this.ReflectToRef(bb, Lb, new wb)
+      }
+      static ReflectToRef(bb, Lb, Qb) {
+        const Yb = ib.jG[0];
+        return Yb.qD(Lb).scaleInPlace(2 * wb.Dot(bb, Lb)), Qb.qD(bb).EAb(Yb)
+      }
+      static UnprojectFromTransform(bb, Lb, Qb, Yb, Vb) {
+        return this.Unproject(bb, Lb, Qb, Yb, Vb, Tb.IdentityReadOnly)
+      }
+      static Unproject(bb, Lb, Qb, Yb, Vb, Hb) {
+        const Sb = new wb;
+        return wb.UnprojectToRef(bb, Lb, Qb, Yb, Vb, Hb, Sb), Sb
+      }
+      static UnprojectToRef(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
+        return wb.UnprojectFloatsToRef(bb._x, bb._y, bb._z, Lb, Qb, Yb, Vb, Hb, Sb), Sb
+      }
+      static UnprojectFloatsToRef(bb, Lb, Qb, Yb, Vb, Hb, rb, fb, mb) {
+        const Ab = kb.Matrix[0];
+        Hb.multiplyToRef(rb, Ab), Ab.multiplyToRef(fb, Ab), Ab.invert();
+        const Fb = kb.jG[0];
+        return Fb.x = bb / Yb * 2 - 1, Fb.y = -(Lb / Vb * 2 - 1), Sb.e.LastCreatedEngine?.isNDCHalfZRange ? Fb.z = Qb : Fb.z = 2 * Qb - 1, wb.TransformCoordinatesToRef(Fb, Ab, mb), mb
+      }
+      static Minimize(bb, Lb) {
+        const Qb = new wb;
+        return Qb.qD(bb), Qb.minimizeInPlace(Lb), Qb
+      }
+      static Maximize(bb, Lb) {
+        const Qb = new wb;
+        return Qb.qD(bb), Qb.maximizeInPlace(Lb), Qb
+      }
+      static Distance(bb, Lb) {
+        return Math.sqrt(wb.DistanceSquared(bb, Lb))
+      }
+      static DistanceSquared(bb, Lb) {
+        const Qb = bb._x - Lb._x,
+          Yb = bb._y - Lb._y,
+          Vb = bb._z - Lb._z;
+        return Qb * Qb + Yb * Yb + Vb * Vb
+      }
+      static ProjectOnTriangleToRef(bb, Lb, Qb, Vb, Hb) {
+        const Sb = kb.jG[0],
+          fb = kb.jG[1],
+          mb = kb.jG[2],
+          Ab = kb.jG[3],
+          Fb = kb.jG[4];
+        Qb.subtractToRef(Lb, Sb), Vb.subtractToRef(Lb, fb), Vb.subtractToRef(Qb, mb);
+        const Xb = Sb.length(),
+          Gb = fb.length(),
+          Tb = mb.length();
+        if (Xb < Yb.b || Gb < Yb.b || Tb < Yb.b) return Hb.qD(Lb), wb.Distance(bb, Lb);
+        bb.subtractToRef(Lb, Fb), wb.CrossToRef(Sb, fb, Ab);
+        const ib = Ab.length();
+        if (ib < Yb.b) return Hb.qD(Lb), wb.Distance(bb, Lb);
+        Ab.normalizeFromLength(ib);
+        let ab = Fb.length();
+        if (ab < Yb.b) return Hb.qD(Lb), 0;
+        Fb.normalizeFromLength(ab);
+        const lb = wb.Dot(Ab, Fb),
+          Nb = kb.jG[5],
+          sb = kb.jG[6];
+        Nb.qD(Ab).scaleInPlace(-ab * lb), sb.qD(bb).addInPlace(Nb);
+        const xb = kb.jG[4],
+          zb = kb.jG[5],
+          Pb = kb.jG[7],
+          gb = kb.jG[8];
+        xb.qD(Sb).scaleInPlace(1 / Xb), gb.qD(fb).scaleInPlace(1 / Gb), xb.addInPlace(gb).scaleInPlace(-1), zb.qD(Sb).scaleInPlace(-1 / Xb), gb.qD(mb).scaleInPlace(1 / Tb), zb.addInPlace(gb).scaleInPlace(-1), Pb.qD(mb).scaleInPlace(-1 / Tb), gb.qD(fb).scaleInPlace(-1 / Gb), Pb.addInPlace(gb).scaleInPlace(-1);
+        const Jb = kb.jG[9];
+        let eb;
+        Jb.qD(sb).EAb(Lb), wb.CrossToRef(xb, Jb, gb), eb = wb.Dot(gb, Ab);
+        const Kb = eb;
+        Jb.qD(sb).EAb(Qb), wb.CrossToRef(zb, Jb, gb), eb = wb.Dot(gb, Ab);
+        const pb = eb;
+        Jb.qD(sb).EAb(Vb), wb.CrossToRef(Pb, Jb, gb), eb = wb.Dot(gb, Ab);
+        const Mb = eb,
+          ob = kb.jG[10];
+        let jb, Ib;
+        Kb > 0 && pb < 0 ? (ob.qD(Sb), jb = Lb, Ib = Qb) : pb > 0 && Mb < 0 ? (ob.qD(mb), jb = Qb, Ib = Vb) : (ob.qD(fb).scaleInPlace(-1), jb = Vb, Ib = Lb);
+        const Eb = kb.jG[9],
+          Ob = kb.jG[4];
+        jb.subtractToRef(sb, gb), Ib.subtractToRef(sb, Eb), wb.CrossToRef(gb, Eb, Ob);
+        if (!(wb.Dot(Ob, Ab) < 0)) return Hb.qD(sb), Math.abs(ab * lb);
+        const Bb = kb.jG[5];
+        wb.CrossToRef(ob, Ob, Bb), Bb.normalize();
+        const hb = kb.jG[9];
+        hb.qD(jb).EAb(sb);
+        const tb = hb.length();
+        if (tb < Yb.b) return Hb.qD(jb), wb.Distance(bb, jb);
+        hb.normalizeFromLength(tb);
+        const Cb = wb.Dot(Bb, hb),
+          qb = kb.jG[7];
+        qb.qD(sb).addInPlace(Bb.scaleInPlace(tb * Cb)), gb.qD(qb).EAb(jb), ab = ob.length(), ob.normalizeFromLength(ab);
+        let ub = wb.Dot(gb, ob) / Math.max(ab, Yb.b);
+        return ub = (0, rb.Clamp)(ub, 0, 1), qb.qD(jb).addInPlace(ob.scaleInPlace(ub * ab)), Hb.qD(qb), wb.Distance(bb, qb)
+      }
+      static Center(bb, Lb) {
+        return wb.CenterToRef(bb, Lb, wb.Zero())
+      }
+      static CenterToRef(bb, Lb, Qb) {
+        return Qb.vYb((bb._x + Lb._x) / 2, (bb._y + Lb._y) / 2, (bb._z + Lb._z) / 2)
+      }
+      static RotationFromAxis(bb, Lb, Qb) {
+        const Yb = new wb;
+        return wb.RotationFromAxisToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static RotationFromAxisToRef(bb, Lb, Qb, Yb) {
+        const Vb = kb.Quaternion[0];
+        return Gb.RotationQuaternionFromAxisToRef(bb, Lb, Qb, Vb), Vb.toEulerAnglesToRef(Yb), Yb
+      }
+    }
+    wb._V8PerformanceHack = new wb(.5, .5, .5), wb._UpReadOnly = wb.Up(), wb._DownReadOnly = wb.Down(), wb._LeftHandedForwardReadOnly = wb.Forward(!1), wb._RightHandedForwardReadOnly = wb.Forward(!0), wb._LeftHandedBackwardReadOnly = wb.Backward(!1), wb._RightHandedBackwardReadOnly = wb.Backward(!0), wb._RightReadOnly = wb.Right(), wb._LeftReadOnly = wb.Left(), wb._ZeroReadOnly = wb.Zero(), wb._OneReadOnly = wb.One();
+    class Xb {
+      get x() {
+        return this._x
+      }
+      set x(bb) {
+        this._x = bb, this._isDirty = !0
+      }
+      get y() {
+        return this._y
+      }
+      set y(bb) {
+        this._y = bb, this._isDirty = !0
+      }
+      get z() {
+        return this._z
+      }
+      set z(bb) {
+        this._z = bb, this._isDirty = !0
+      }
+      get w() {
+        return this._w
+      }
+      set w(bb) {
+        this._w = bb, this._isDirty = !0
+      }
+      constructor() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this._isDirty = !0, this._x = bb, this._y = Lb, this._z = Qb, this._w = Yb
+      }
+      toString() {
+        return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
+      }
+      getClassName() {
+        return "Vector4"
+      }
+      getHashCode() {
+        let bb = Ab(this._x);
+        return bb = 397 * bb ^ Ab(this._y), bb = 397 * bb ^ Ab(this._z), bb = 397 * bb ^ Ab(this._w), bb
+      }
+      hrb() {
+        return [this._x, this._y, this._z, this._w]
+      }
+      toArray(bb, Lb) {
+        return void 0 === Lb && (Lb = 0), bb[Lb] = this._x, bb[Lb + 1] = this._y, bb[Lb + 2] = this._z, bb[Lb + 3] = this._w, this
+      }
+      HF(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Xb.FromArrayToRef(bb, Lb, this), this
+      }
+      addInPlace(bb) {
+        return this.x += bb._x, this.y += bb._y, this.z += bb._z, this.w += bb._w, this
+      }
+      addInPlaceFromFloats(bb, Lb, Qb, Yb) {
+        return this.x += bb, this.y += Lb, this.z += Qb, this.w += Yb, this
+      }
+      add(bb) {
+        return new Xb(this._x + bb.x, this._y + bb.y, this._z + bb.z, this._w + bb.w)
+      }
+      addToRef(bb, Lb) {
+        return Lb.x = this._x + bb.x, Lb.y = this._y + bb.y, Lb.z = this._z + bb.z, Lb.w = this._w + bb.w, Lb
+      }
+      EAb(bb) {
+        return this.x -= bb.x, this.y -= bb.y, this.z -= bb.z, this.w -= bb.w, this
+      }
+      subtract(bb) {
+        return new Xb(this._x - bb.x, this._y - bb.y, this._z - bb.z, this._w - bb.w)
+      }
+      subtractToRef(bb, Lb) {
+        return Lb.x = this._x - bb.x, Lb.y = this._y - bb.y, Lb.z = this._z - bb.z, Lb.w = this._w - bb.w, Lb
+      }
+      subtractFromFloats(bb, Lb, Qb, Yb) {
+        return new Xb(this._x - bb, this._y - Lb, this._z - Qb, this._w - Yb)
+      }
+      subtractFromFloatsToRef(bb, Lb, Qb, Yb, Vb) {
+        return Vb.x = this._x - bb, Vb.y = this._y - Lb, Vb.z = this._z - Qb, Vb.w = this._w - Yb, Vb
+      }
+      dT() {
+        return new Xb(-this._x, -this._y, -this._z, -this._w)
+      }
+      negateInPlace() {
+        return this.x *= -1, this.y *= -1, this.z *= -1, this.w *= -1, this
+      }
+      negateToRef(bb) {
+        return bb.x = -this._x, bb.y = -this._y, bb.z = -this._z, bb.w = -this._w, bb
+      }
+      scaleInPlace(bb) {
+        return this.x *= bb, this.y *= bb, this.z *= bb, this.w *= bb, this
+      }
+      scale(bb) {
+        return new Xb(this._x * bb, this._y * bb, this._z * bb, this._w * bb)
+      }
+      scaleToRef(bb, Lb) {
+        return Lb.x = this._x * bb, Lb.y = this._y * bb, Lb.z = this._z * bb, Lb.w = this._w * bb, Lb
+      }
+      scaleAndAddToRef(bb, Lb) {
+        return Lb.x += this._x * bb, Lb.y += this._y * bb, Lb.z += this._z * bb, Lb.w += this._w * bb, Lb
+      }
+      equals(bb) {
+        return bb && this._x === bb.x && this._y === bb.y && this._z === bb.z && this._w === bb.w
+      }
+      equalsWithEpsilon(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yb.b;
+        return bb && (0, rb.WithinEpsilon)(this._x, bb.x, Lb) && (0, rb.WithinEpsilon)(this._y, bb.y, Lb) && (0, rb.WithinEpsilon)(this._z, bb.z, Lb) && (0, rb.WithinEpsilon)(this._w, bb.w, Lb)
+      }
+      wFb(bb, Lb, Qb, Yb) {
+        return this._x === bb && this._y === Lb && this._z === Qb && this._w === Yb
+      }
+      multiplyInPlace(bb) {
+        return this.x *= bb.x, this.y *= bb.y, this.z *= bb.z, this.w *= bb.w, this
+      }
+      multiply(bb) {
+        return new Xb(this._x * bb.x, this._y * bb.y, this._z * bb.z, this._w * bb.w)
+      }
+      multiplyToRef(bb, Lb) {
+        return Lb.x = this._x * bb.x, Lb.y = this._y * bb.y, Lb.z = this._z * bb.z, Lb.w = this._w * bb.w, Lb
+      }
+      multiplyByFloats(bb, Lb, Qb, Yb) {
+        return new Xb(this._x * bb, this._y * Lb, this._z * Qb, this._w * Yb)
+      }
+      divide(bb) {
+        return new Xb(this._x / bb.x, this._y / bb.y, this._z / bb.z, this._w / bb.w)
+      }
+      divideToRef(bb, Lb) {
+        return Lb.x = this._x / bb.x, Lb.y = this._y / bb.y, Lb.z = this._z / bb.z, Lb.w = this._w / bb.w, Lb
+      }
+      divideInPlace(bb) {
+        return this.divideToRef(bb, this)
+      }
+      minimizeInPlace(bb) {
+        return bb.x < this._x && (this.x = bb.x), bb.y < this._y && (this.y = bb.y), bb.z < this._z && (this.z = bb.z), bb.w < this._w && (this.w = bb.w), this
+      }
+      maximizeInPlace(bb) {
+        return bb.x > this._x && (this.x = bb.x), bb.y > this._y && (this.y = bb.y), bb.z > this._z && (this.z = bb.z), bb.w > this._w && (this.w = bb.w), this
+      }
+      minimizeInPlaceFromFloats(bb, Lb, Qb, Yb) {
+        return this.x = Math.min(bb, this._x), this.y = Math.min(Lb, this._y), this.z = Math.min(Qb, this._z), this.w = Math.min(Yb, this._w), this
+      }
+      maximizeInPlaceFromFloats(bb, Lb, Qb, Yb) {
+        return this.x = Math.max(bb, this._x), this.y = Math.max(Lb, this._y), this.z = Math.max(Qb, this._z), this.w = Math.max(Yb, this._w), this
+      }
+      floorToRef(bb) {
+        return bb.x = Math.floor(this._x), bb.y = Math.floor(this._y), bb.z = Math.floor(this._z), bb.w = Math.floor(this._w), bb
+      }
+      floor() {
+        return new Xb(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
+      }
+      fractToRef(bb) {
+        return bb.x = this._x - Math.floor(this._x), bb.y = this._y - Math.floor(this._y), bb.z = this._z - Math.floor(this._z), bb.w = this._w - Math.floor(this._w), bb
+      }
+      fract() {
+        return new Xb(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
+      }
+      length() {
+        return Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w)
+      }
+      lengthSquared() {
+        return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
+      }
+      normalize() {
+        return this.normalizeFromLength(this.length())
+      }
+      normalizeFromLength(bb) {
+        return 0 === bb || 1 === bb ? this : this.scaleInPlace(1 / bb)
+      }
+      normalizeToNew() {
+        return this.normalizeToRef(new Xb)
+      }
+      normalizeToRef(bb) {
+        const Lb = this.length();
+        return 0 === Lb || 1 === Lb ? (bb.x = this._x, bb.y = this._y, bb.z = this._z, bb.w = this._w, bb) : this.scaleToRef(1 / Lb, bb)
+      }
+      toVector3() {
+        return new wb(this._x, this._y, this._z)
+      }
+      clone() {
+        return new Xb(this._x, this._y, this._z, this._w)
+      }
+      qD(bb) {
+        return this.x = bb.x, this.y = bb.y, this.z = bb.z, this.w = bb.w, this
+      }
+      vYb(bb, Lb, Qb, Yb) {
+        return this.x = bb, this.y = Lb, this.z = Qb, this.w = Yb, this
+      }
+      set(bb, Lb, Qb, Yb) {
+        return this.vYb(bb, Lb, Qb, Yb)
+      }
+      sYb(bb) {
+        return this.x = this.y = this.z = this.w = bb, this
+      }
+      dot(bb) {
+        return this._x * bb.x + this._y * bb.y + this._z * bb.z + this._w * bb.w
+      }
+      static FromArray(bb, Lb) {
+        return Lb || (Lb = 0), new Xb(bb[Lb], bb[Lb + 1], bb[Lb + 2], bb[Lb + 3])
+      }
+      static FromArrayToRef(bb, Lb, Qb) {
+        return Qb.x = bb[Lb], Qb.y = bb[Lb + 1], Qb.z = bb[Lb + 2], Qb.w = bb[Lb + 3], Qb
+      }
+      static FromFloatArrayToRef(bb, Lb, Qb) {
+        return Xb.FromArrayToRef(bb, Lb, Qb), Qb
+      }
+      static FromFloatsToRef(bb, Lb, Qb, Yb, Vb) {
+        return Vb.x = bb, Vb.y = Lb, Vb.z = Qb, Vb.w = Yb, Vb
+      }
+      static Zero() {
+        return new Xb(0, 0, 0, 0)
+      }
+      static One() {
+        return new Xb(1, 1, 1, 1)
+      }
+      static Random() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Xb((0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb))
+      }
+      static RandomToRef() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          Qb = arguments.length > 2 ? arguments[2] : void 0;
+        return Qb.x = (0, rb.RandomRange)(bb, Lb), Qb.y = (0, rb.RandomRange)(bb, Lb), Qb.z = (0, rb.RandomRange)(bb, Lb), Qb.w = (0, rb.RandomRange)(bb, Lb), Qb
+      }
+      static Clamp(bb, Lb, Qb) {
+        return Xb.ClampToRef(bb, Lb, Qb, new Xb)
+      }
+      static ClampToRef(bb, Lb, Qb, Yb) {
+        return Yb.x = (0, rb.Clamp)(bb.x, Lb.x, Qb.x), Yb.y = (0, rb.Clamp)(bb.y, Lb.y, Qb.y), Yb.z = (0, rb.Clamp)(bb.z, Lb.z, Qb.z), Yb.w = (0, rb.Clamp)(bb.w, Lb.w, Qb.w), Yb
+      }
+      static CheckExtends(bb, Lb, Qb) {
+        Lb.minimizeInPlace(bb), Qb.maximizeInPlace(bb)
+      }
+      static get ZeroReadOnly() {
+        return Xb._ZeroReadOnly
+      }
+      static Normalize(bb) {
+        return Xb.NormalizeToRef(bb, new Xb)
+      }
+      static NormalizeToRef(bb, Lb) {
+        return bb.normalizeToRef(Lb), Lb
+      }
+      static Minimize(bb, Lb) {
+        const Qb = new Xb;
+        return Qb.qD(bb), Qb.minimizeInPlace(Lb), Qb
+      }
+      static Maximize(bb, Lb) {
+        const Qb = new Xb;
+        return Qb.qD(bb), Qb.maximizeInPlace(Lb), Qb
+      }
+      static Distance(bb, Lb) {
+        return Math.sqrt(Xb.DistanceSquared(bb, Lb))
+      }
+      static DistanceSquared(bb, Lb) {
+        const Qb = bb.x - Lb.x,
+          Yb = bb.y - Lb.y,
+          Vb = bb.z - Lb.z,
+          Hb = bb.w - Lb.w;
+        return Qb * Qb + Yb * Yb + Vb * Vb + Hb * Hb
+      }
+      static Center(bb, Lb) {
+        return Xb.CenterToRef(bb, Lb, new Xb)
+      }
+      static CenterToRef(bb, Lb, Qb) {
+        return Qb.x = (bb.x + Lb.x) / 2, Qb.y = (bb.y + Lb.y) / 2, Qb.z = (bb.z + Lb.z) / 2, Qb.w = (bb.w + Lb.w) / 2, Qb
+      }
+      static TransformCoordinates(bb, Lb) {
+        return Xb.TransformCoordinatesToRef(bb, Lb, new Xb)
+      }
+      static TransformCoordinatesToRef(bb, Lb, Qb) {
+        return Xb.TransformCoordinatesFromFloatsToRef(bb._x, bb._y, bb._z, Lb, Qb), Qb
+      }
+      static TransformCoordinatesFromFloatsToRef(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Yb.m,
+          Sb = bb * Hb[0] + Lb * Hb[4] + Qb * Hb[8] + Hb[12],
+          rb = bb * Hb[1] + Lb * Hb[5] + Qb * Hb[9] + Hb[13],
+          fb = bb * Hb[2] + Lb * Hb[6] + Qb * Hb[10] + Hb[14],
+          mb = bb * Hb[3] + Lb * Hb[7] + Qb * Hb[11] + Hb[15];
+        return Vb.x = Sb, Vb.y = rb, Vb.z = fb, Vb.w = mb, Vb
+      }
+      static TransformNormal(bb, Lb) {
+        return Xb.TransformNormalToRef(bb, Lb, new Xb)
+      }
+      static TransformNormalToRef(bb, Lb, Qb) {
+        const Yb = Lb.m,
+          Vb = bb.x * Yb[0] + bb.y * Yb[4] + bb.z * Yb[8],
+          Hb = bb.x * Yb[1] + bb.y * Yb[5] + bb.z * Yb[9],
+          Sb = bb.x * Yb[2] + bb.y * Yb[6] + bb.z * Yb[10];
+        return Qb.x = Vb, Qb.y = Hb, Qb.z = Sb, Qb.w = bb.w, Qb
+      }
+      static TransformNormalFromFloatsToRef(bb, Lb, Qb, Yb, Vb, Hb) {
+        const Sb = Vb.m;
+        return Hb.x = bb * Sb[0] + Lb * Sb[4] + Qb * Sb[8], Hb.y = bb * Sb[1] + Lb * Sb[5] + Qb * Sb[9], Hb.z = bb * Sb[2] + Lb * Sb[6] + Qb * Sb[10], Hb.w = Yb, Hb
+      }
+      static FromVector3(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Xb(bb._x, bb._y, bb._z, Lb)
+      }
+      static Dot(bb, Lb) {
+        return bb.x * Lb.x + bb.y * Lb.y + bb.z * Lb.z + bb.w * Lb.w
+      }
+    }
+    Xb._V8PerformanceHack = new Xb(.5, .5, .5, .5), Xb._ZeroReadOnly = Xb.Zero();
+    class Gb {
+      get x() {
+        return this._x
+      }
+      set x(bb) {
+        this._x = bb, this._isDirty = !0
+      }
+      get y() {
+        return this._y
+      }
+      set y(bb) {
+        this._y = bb, this._isDirty = !0
+      }
+      get z() {
+        return this._z
+      }
+      set z(bb) {
+        this._z = bb, this._isDirty = !0
+      }
+      get w() {
+        return this._w
+      }
+      set w(bb) {
+        this._w = bb, this._isDirty = !0
+      }
+      constructor() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this._isDirty = !0, this._x = bb, this._y = Lb, this._z = Qb, this._w = Yb
+      }
+      toString() {
+        return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
+      }
+      getClassName() {
+        return "Quaternion"
+      }
+      getHashCode() {
+        let bb = Ab(this._x);
+        return bb = 397 * bb ^ Ab(this._y), bb = 397 * bb ^ Ab(this._z), bb = 397 * bb ^ Ab(this._w), bb
+      }
+      hrb() {
+        return [this._x, this._y, this._z, this._w]
+      }
+      toArray(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return bb[Lb] = this._x, bb[Lb + 1] = this._y, bb[Lb + 2] = this._z, bb[Lb + 3] = this._w, this
+      }
+      HF(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Gb.FromArrayToRef(bb, Lb, this)
+      }
+      equals(bb) {
+        return bb && this._x === bb._x && this._y === bb._y && this._z === bb._z && this._w === bb._w
+      }
+      equalsWithEpsilon(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yb.b;
+        return bb && (0, rb.WithinEpsilon)(this._x, bb._x, Lb) && (0, rb.WithinEpsilon)(this._y, bb._y, Lb) && (0, rb.WithinEpsilon)(this._z, bb._z, Lb) && (0, rb.WithinEpsilon)(this._w, bb._w, Lb)
+      }
+      isApprox(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Yb.b;
+        return bb && ((0, rb.WithinEpsilon)(this._x, bb._x, Lb) && (0, rb.WithinEpsilon)(this._y, bb._y, Lb) && (0, rb.WithinEpsilon)(this._z, bb._z, Lb) && (0, rb.WithinEpsilon)(this._w, bb._w, Lb) || (0, rb.WithinEpsilon)(this._x, -bb._x, Lb) && (0, rb.WithinEpsilon)(this._y, -bb._y, Lb) && (0, rb.WithinEpsilon)(this._z, -bb._z, Lb) && (0, rb.WithinEpsilon)(this._w, -bb._w, Lb))
+      }
+      clone() {
+        return new Gb(this._x, this._y, this._z, this._w)
+      }
+      qD(bb) {
+        return this._x = bb._x, this._y = bb._y, this._z = bb._z, this._w = bb._w, this._isDirty = !0, this
+      }
+      vYb(bb, Lb, Qb, Yb) {
+        return this._x = bb, this._y = Lb, this._z = Qb, this._w = Yb, this._isDirty = !0, this
+      }
+      set(bb, Lb, Qb, Yb) {
+        return this.vYb(bb, Lb, Qb, Yb)
+      }
+      sYb(bb) {
+        return this.vYb(bb, bb, bb, bb)
+      }
+      add(bb) {
+        return new Gb(this._x + bb._x, this._y + bb._y, this._z + bb._z, this._w + bb._w)
+      }
+      addInPlace(bb) {
+        return this._x += bb._x, this._y += bb._y, this._z += bb._z, this._w += bb._w, this._isDirty = !0, this
+      }
+      addToRef(bb, Lb) {
+        return Lb._x = this._x + bb._x, Lb._y = this._y + bb._y, Lb._z = this._z + bb._z, Lb._w = this._w + bb._w, Lb._isDirty = !0, Lb
+      }
+      addInPlaceFromFloats(bb, Lb, Qb, Yb) {
+        return this._x += bb, this._y += Lb, this._z += Qb, this._w += Yb, this._isDirty = !0, this
+      }
+      subtractToRef(bb, Lb) {
+        return Lb._x = this._x - bb._x, Lb._y = this._y - bb._y, Lb._z = this._z - bb._z, Lb._w = this._w - bb._w, Lb._isDirty = !0, Lb
+      }
+      subtractFromFloats(bb, Lb, Qb, Yb) {
+        return this.subtractFromFloatsToRef(bb, Lb, Qb, Yb, new Gb)
+      }
+      subtractFromFloatsToRef(bb, Lb, Qb, Yb, Vb) {
+        return Vb._x = this._x - bb, Vb._y = this._y - Lb, Vb._z = this._z - Qb, Vb._w = this._w - Yb, Vb._isDirty = !0, Vb
+      }
+      subtract(bb) {
+        return new Gb(this._x - bb._x, this._y - bb._y, this._z - bb._z, this._w - bb._w)
+      }
+      EAb(bb) {
+        return this._x -= bb._x, this._y -= bb._y, this._z -= bb._z, this._w -= bb._w, this._isDirty = !0, this
+      }
+      scale(bb) {
+        return new Gb(this._x * bb, this._y * bb, this._z * bb, this._w * bb)
+      }
+      scaleToRef(bb, Lb) {
+        return Lb._x = this._x * bb, Lb._y = this._y * bb, Lb._z = this._z * bb, Lb._w = this._w * bb, Lb._isDirty = !0, Lb
+      }
+      scaleInPlace(bb) {
+        return this._x *= bb, this._y *= bb, this._z *= bb, this._w *= bb, this._isDirty = !0, this
+      }
+      scaleAndAddToRef(bb, Lb) {
+        return Lb._x += this._x * bb, Lb._y += this._y * bb, Lb._z += this._z * bb, Lb._w += this._w * bb, Lb._isDirty = !0, Lb
+      }
+      multiply(bb) {
+        const Lb = new Gb(0, 0, 0, 1);
+        return this.multiplyToRef(bb, Lb), Lb
+      }
+      multiplyToRef(bb, Lb) {
+        const Qb = this._x * bb._w + this._y * bb._z - this._z * bb._y + this._w * bb._x,
+          Yb = -this._x * bb._z + this._y * bb._w + this._z * bb._x + this._w * bb._y,
+          Vb = this._x * bb._y - this._y * bb._x + this._z * bb._w + this._w * bb._z,
+          Hb = -this._x * bb._x - this._y * bb._y - this._z * bb._z + this._w * bb._w;
+        return Lb.vYb(Qb, Yb, Vb, Hb), Lb
+      }
+      multiplyInPlace(bb) {
+        return this.multiplyToRef(bb, this)
+      }
+      multiplyByFloats(bb, Lb, Qb, Yb) {
+        return this._x *= bb, this._y *= Lb, this._z *= Qb, this._w *= Yb, this._isDirty = !0, this
+      }
+      divide(bb) {
+        throw new ReferenceError("Can not divide a quaternion")
+      }
+      divideToRef(bb, Lb) {
+        throw new ReferenceError("Can not divide a quaternion")
+      }
+      divideInPlace(bb) {
+        throw new ReferenceError("Can not divide a quaternion")
+      }
+      minimizeInPlace() {
+        throw new ReferenceError("Can not minimize a quaternion")
+      }
+      minimizeInPlaceFromFloats() {
+        throw new ReferenceError("Can not minimize a quaternion")
+      }
+      maximizeInPlace() {
+        throw new ReferenceError("Can not maximize a quaternion")
+      }
+      maximizeInPlaceFromFloats() {
+        throw new ReferenceError("Can not maximize a quaternion")
+      }
+      dT() {
+        return this.negateToRef(new Gb)
+      }
+      negateInPlace() {
+        return this._x = -this._x, this._y = -this._y, this._z = -this._z, this._w = -this._w, this._isDirty = !0, this
+      }
+      negateToRef(bb) {
+        return bb._x = -this._x, bb._y = -this._y, bb._z = -this._z, bb._w = -this._w, bb._isDirty = !0, bb
+      }
+      wFb(bb, Lb, Qb, Yb) {
+        return this._x === bb && this._y === Lb && this._z === Qb && this._w === Yb
+      }
+      floorToRef(bb) {
+        throw new ReferenceError("Can not floor a quaternion")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a quaternion")
+      }
+      fractToRef(bb) {
+        throw new ReferenceError("Can not fract a quaternion")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a quaternion")
+      }
+      conjugateToRef(bb) {
+        return bb.vYb(-this._x, -this._y, -this._z, this._w), bb
+      }
+      conjugateInPlace() {
+        return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
+      }
+      conjugate() {
+        return new Gb(-this._x, -this._y, -this._z, this._w)
+      }
+      invert() {
+        const bb = this.conjugate(),
+          Lb = this.lengthSquared();
+        return 0 == Lb || 1 == Lb || bb.scaleInPlace(1 / Lb), bb
+      }
+      invertInPlace() {
+        this.conjugateInPlace();
+        const bb = this.lengthSquared();
+        return 0 == bb || 1 == bb || this.scaleInPlace(1 / bb), this
+      }
+      lengthSquared() {
+        return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
+      }
+      length() {
+        return Math.sqrt(this.lengthSquared())
+      }
+      normalize() {
+        return this.normalizeFromLength(this.length())
+      }
+      normalizeFromLength(bb) {
+        return 0 === bb || 1 === bb ? this : this.scaleInPlace(1 / bb)
+      }
+      normalizeToNew() {
+        const bb = new Gb(0, 0, 0, 1);
+        return this.normalizeToRef(bb), bb
+      }
+      normalizeToRef(bb) {
+        const Lb = this.length();
+        return 0 === Lb || 1 === Lb ? bb.vYb(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / Lb, bb)
+      }
+      toEulerAngles() {
+        const bb = wb.Zero();
+        return this.toEulerAnglesToRef(bb), bb
+      }
+      toEulerAnglesToRef(bb) {
+        const Lb = this._z,
+          Qb = this._x,
+          Yb = this._y,
+          Vb = this._w,
+          Hb = Yb * Lb - Qb * Vb,
+          Sb = .4999999;
+        if (Hb < -Sb) bb._y = 2 * Math.atan2(Yb, Vb), bb._x = Math.PI / 2, bb._z = 0, bb._isDirty = !0;
+        else if (Hb > Sb) bb._y = 2 * Math.atan2(Yb, Vb), bb._x = -Math.PI / 2, bb._z = 0, bb._isDirty = !0;
+        else {
+          const Sb = Vb * Vb,
+            rb = Lb * Lb,
+            fb = Qb * Qb,
+            mb = Yb * Yb;
+          bb._z = Math.atan2(2 * (Qb * Yb + Lb * Vb), -rb - fb + mb + Sb), bb._x = Math.asin(-2 * Hb), bb._y = Math.atan2(2 * (Lb * Qb + Yb * Vb), rb - fb - mb + Sb), bb._isDirty = !0
+        }
+        return bb
+      }
+      toAlphaBetaGammaToRef(bb) {
+        const Lb = this._z,
+          Qb = this._x,
+          Yb = this._y,
+          Vb = this._w,
+          Hb = Math.sqrt(Qb * Qb + Yb * Yb),
+          Sb = Math.sqrt(Lb * Lb + Vb * Vb),
+          rb = 2 * Math.atan2(Hb, Sb),
+          fb = 2 * Math.atan2(Lb, Vb),
+          mb = 2 * Math.atan2(Yb, Qb),
+          Ab = (fb + mb) / 2,
+          Fb = (fb - mb) / 2;
+        return bb.set(Fb, rb, Ab), bb
+      }
+      toRotationMatrix(bb) {
+        return Tb.FromQuaternionToRef(this, bb), bb
+      }
+      fromRotationMatrix(bb) {
+        return Gb.FromRotationMatrixToRef(bb, this), this
+      }
+      dot(bb) {
+        return this._x * bb._x + this._y * bb._y + this._z * bb._z + this._w * bb._w
+      }
+      toAxisAngle() {
+        const bb = wb.Zero();
+        return {
+          axis: bb,
+          angle: this.toAxisAngleToRef(bb)
         }
       }
-    }
-  },
-  40984: (ss, Cs, ts) => {
-    function ks() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
-        const Cs = 16 * Math.random() | 0;
-        return ("x" === ss ? Cs : 3 & Cs | 8).toString(16)
-      }))
-    }
-    ts.d(Cs, {
-      d: () => ks
-    })
-  },
-  41872: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => ks
-    });
-    class ks {
-      static _CheckLimit(ss, Cs) {
-        let ts = ks._LogLimitOutputs[ss];
-        return ts ? ts.current++ : (ts = {
-          limit: Cs,
-          current: 1
-        }, ks._LogLimitOutputs[ss] = ts), ts.current <= ts.limit
+      toAxisAngleToRef(bb) {
+        let Lb;
+        const Qb = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
+          Yb = this._w;
+        return Qb > 0 ? (Lb = 2 * Math.atan2(Qb, Yb), bb.set(this._x / Qb, this._y / Qb, this._z / Qb)) : (Lb = 0, bb.set(1, 0, 0)), Lb
       }
-      static _GenerateLimitMessage(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const ts = ks._LogLimitOutputs[ss];
-        if (!ts || !ks.MessageLimitReached) return;
-        const os = this._Levels[Cs];
-        ts.current === ts.limit && ks[os.name](ks.MessageLimitReached.replace(/%LIMIT%/g, "" + ts.limit).replace(/%TYPE%/g, os.name ?? ""))
+      static FromRotationMatrix(bb) {
+        const Lb = new Gb;
+        return Gb.FromRotationMatrixToRef(bb, Lb), Lb
       }
-      static _AddLogEntry(ss) {
-        ks._LogCache = ss + ks._LogCache, ks.OnNewCacheEntry && ks.OnNewCacheEntry(ss)
+      static FromRotationMatrixToRef(bb, Lb) {
+        const Qb = bb.m,
+          Yb = Qb[0],
+          Vb = Qb[4],
+          Hb = Qb[8],
+          Sb = Qb[1],
+          rb = Qb[5],
+          fb = Qb[9],
+          mb = Qb[2],
+          Ab = Qb[6],
+          Fb = Qb[10],
+          wb = Yb + rb + Fb;
+        let Xb;
+        return wb > 0 ? (Xb = .5 / Math.sqrt(wb + 1), Lb._w = .25 / Xb, Lb._x = (Ab - fb) * Xb, Lb._y = (Hb - mb) * Xb, Lb._z = (Sb - Vb) * Xb, Lb._isDirty = !0) : Yb > rb && Yb > Fb ? (Xb = 2 * Math.sqrt(1 + Yb - rb - Fb), Lb._w = (Ab - fb) / Xb, Lb._x = .25 * Xb, Lb._y = (Vb + Sb) / Xb, Lb._z = (Hb + mb) / Xb, Lb._isDirty = !0) : rb > Fb ? (Xb = 2 * Math.sqrt(1 + rb - Yb - Fb), Lb._w = (Hb - mb) / Xb, Lb._x = (Vb + Sb) / Xb, Lb._y = .25 * Xb, Lb._z = (fb + Ab) / Xb, Lb._isDirty = !0) : (Xb = 2 * Math.sqrt(1 + Fb - Yb - rb), Lb._w = (Sb - Vb) / Xb, Lb._x = (Hb + mb) / Xb, Lb._y = (fb + Ab) / Xb, Lb._z = .25 * Xb, Lb._isDirty = !0), Lb
       }
-      static _FormatMessage(ss) {
-        const Cs = ss => ss < 10 ? "0" + ss : "" + ss,
-          ts = new Date;
-        return "[" + Cs(ts.getHours()) + ":" + Cs(ts.getMinutes()) + ":" + Cs(ts.getSeconds()) + "]: " + ss
+      static Dot(bb, Lb) {
+        return bb._x * Lb._x + bb._y * Lb._y + bb._z * Lb._z + bb._w * Lb._w
       }
-      static _LogDisabled(ss, Cs) {}
-      static _LogEnabled() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Cs = arguments.length > 1 ? arguments[1] : void 0,
-          ts = arguments.length > 2 ? arguments[2] : void 0;
-        const os = Array.isArray(Cs) ? Cs[0] : Cs;
-        if (void 0 !== ts && !ks._CheckLimit(os, ts)) return;
-        const Es = ks._FormatMessage(os),
-          Ps = this._Levels[ss],
-          Os = Array.isArray(Cs) ? Cs.slice(1) : [];
-        Ps.logFunc && Ps.logFunc("BJS - " + Es, ...Os);
-        const zs = `<div style='color:${Ps.color}'>${Es}</div><br>`;
-        ks._AddLogEntry(zs), ks._GenerateLimitMessage(os, ss)
+      static AreClose(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
+        const Yb = Gb.Dot(bb, Lb);
+        return 1 - Yb * Yb <= Qb
       }
-      static get LogCache() {
-        return ks._LogCache
+      static SmoothToRef(bb, Lb, Qb, Yb, Vb) {
+        let Hb = 0 === Yb ? 1 : Qb / Yb;
+        return Hb = (0, rb.Clamp)(Hb, 0, 1), Gb.SlerpToRef(bb, Lb, Hb, Vb), Vb
       }
-      static ClearLogCache() {
-        ks._LogCache = "", ks._LogLimitOutputs = {}, ks.errorsCount = 0
+      static Zero() {
+        return new Gb(0, 0, 0, 0)
       }
-      static set LogLevels(ss) {
-        ks.Log = ks._LogDisabled, ks.Warn = ks._LogDisabled, ks.Error = ks._LogDisabled;
-        const Cs = [ks.MessageLogLevel, ks.WarningLogLevel, ks.ErrorLogLevel];
-        for (const ts of Cs)
-          if ((ss & ts) === ts) {
-            const ss = this._Levels[ts];
-            ks[ss.name] = ks._LogEnabled.bind(ks, ts)
-          }
+      static Inverse(bb) {
+        return new Gb(-bb._x, -bb._y, -bb._z, bb._w)
       }
-    }
-    ks.NoneLogLevel = 0, ks.MessageLogLevel = 1, ks.WarningLogLevel = 2, ks.ErrorLogLevel = 4, ks.AllLogLevel = 7, ks.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", ks._LogCache = "", ks._LogLimitOutputs = {}, ks._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], ks.errorsCount = 0, ks.Log = ks._LogEnabled.bind(ks, ks.MessageLogLevel), ks.Warn = ks._LogEnabled.bind(ks, ks.WarningLogLevel), ks.Error = ks._LogEnabled.bind(ks, ks.ErrorLogLevel)
-  },
-  67145: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      CreateScreenshot: () => Ls,
-      CreateScreenshotAsync: () => gs,
-      CreateScreenshotForFrameGraphAsync: () => is,
-      CreateScreenshotUsingRenderTarget: () => ys,
-      CreateScreenshotUsingRenderTargetAsync: () => Ws,
-      CreateScreenshotWithResizeAsync: () => Us,
-      RegisterScreenshotTools: () => Is,
-      ScreenshotTools: () => Zs
-    });
-    var ks = ts(44036),
-      os = ts(56701),
-      Es = ts(56679),
-      Ps = ts(43608),
-      Os = ts(56683),
-      zs = ts(40194),
-      hs = ts(40170);
-    class ps extends Os.c {
-      static _GetDefines(ss) {
-        if (!ss) return null;
-        return ss.extractDriverInfo().toLowerCase().indexOf("mali") > -1 ? "#define MALI 1\n" : null
+      static InverseToRef(bb, Lb) {
+        return Lb.set(-bb._x, -bb._y, -bb._z, bb._w), Lb
       }
-      _gatherImports(ss, Cs) {
-        ss ? (this._webGPUReady = !0, Cs.push(Promise.all([ts.e(727).then((() => ts(67386))), ts.e(728).then((() => ts(67388)))]))) : Cs.push(Promise.all([ts.e(729).then((() => ts(67391))), ts.e(730).then((() => ts(67395)))]))
+      static Identity() {
+        return new Gb(0, 0, 0, 1)
       }
-      constructor(ss) {
-        const Cs = {
-          ...arguments.length > 2 ? arguments[2] : void 0,
-          name: ss,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || zs.e.LastCreatedEngine,
-          useShaderStore: !0,
-          useAsPostProcess: !0,
-          vertexShader: ps.VertexUrl,
-          fragmentShader: ps.FragmentUrl,
-          uniforms: ps.Uniforms
-        };
-        super({
-          ...Cs,
-          defines: ps._GetDefines(Cs.engine)
-        }), this.texelSize = new hs.n(0, 0)
+      static IsIdentity(bb) {
+        return bb && 0 === bb._x && 0 === bb._y && 0 === bb._z && 1 === bb._w
       }
-      bind() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        super.bind(ss), this._drawWrapper.effect.setFloat2("texelSize", this.texelSize.x, this.texelSize.y)
+      static RotationAxis(bb, Lb) {
+        return Gb.RotationAxisToRef(bb, Lb, new Gb)
       }
-    }
-    ps.VertexUrl = "fxaa", ps.FragmentUrl = "fxaa", ps.Uniforms = ["texelSize"];
-    class xs extends Es.d {
-      getClassName() {
-        return "FxaaPostProcess"
+      static RotationAxisToRef(bb, Lb, Qb) {
+        Qb._w = Math.cos(Lb / 2);
+        const Yb = Math.sin(Lb / 2) / bb.length();
+        return Qb._x = bb._x * Yb, Qb._y = bb._y * Yb, Qb._z = bb._z * Yb, Qb._isDirty = !0, Qb
       }
-      constructor(ss, Cs) {
-        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          os = arguments.length > 3 ? arguments[3] : void 0,
-          Es = arguments.length > 4 ? arguments[4] : void 0,
-          Ps = arguments.length > 5 ? arguments[5] : void 0,
-          Os = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        const zs = {
-          uniforms: ps.Uniforms,
-          size: "number" === typeof Cs ? Cs : void 0,
-          camera: ts,
-          samplingMode: os || ks.f.BILINEAR_SAMPLINGMODE,
-          engine: Es,
-          reusable: Ps,
-          textureType: Os,
-          ...Cs
-        };
-        super(ss, ps.FragmentUrl, {
-          effectWrapper: "number" !== typeof Cs && Cs.effectWrapper ? void 0 : new ps(ss, Es, zs),
-          ...zs
-        }), this.onApplyObservable.add((ss => {
-          this._effectWrapper.texelSize = this.texelSize
-        }))
+      static FromArray(bb, Lb) {
+        return Lb || (Lb = 0), new Gb(bb[Lb], bb[Lb + 1], bb[Lb + 2], bb[Lb + 3])
       }
-      static _Parse(ss, Cs, ts, ks) {
-        return Ps.c.Parse((() => new xs(ss.name, ss.options, Cs, ss.renderTargetSamplingMode, ts.zH(), ss.reusable)), ss, ts, ks)
+      static FromArrayToRef(bb, Lb, Qb) {
+        return Qb._x = bb[Lb], Qb._y = bb[Lb + 1], Qb._z = bb[Lb + 2], Qb._w = bb[Lb + 3], Qb._isDirty = !0, Qb
       }
-    }
-    var Ds = ts(41872),
-      qs = ts(43686),
-      fs = ts(56713),
-      Hs = ts(56694),
-      Ts = ts(43478);
-    const Ms = 0;
-    class ws {
-      constructor(ss, Cs, ts) {
-        this.name = ss, this._parentTask = Cs, this._context = ts, this.disabled = !1
+      static FromFloatsToRef(bb, Lb, Qb, Yb, Vb) {
+        return Vb.vYb(bb, Lb, Qb, Yb), Vb
       }
-      setInitializeFunc(ss) {
-        this._initFunc = ss
+      static FromEulerAngles(bb, Lb, Qb) {
+        const Yb = new Gb;
+        return Gb.RotationYawPitchRollToRef(Lb, bb, Qb, Yb), Yb
       }
-      setExecuteFunc(ss) {
-        this._executeFunc = ss
+      static FromEulerAnglesToRef(bb, Lb, Qb, Yb) {
+        return Gb.RotationYawPitchRollToRef(Lb, bb, Qb, Yb), Yb
       }
-      _execute() {
-        this.disabled || this._executeFunc(this._context)
+      static FromEulerVector(bb) {
+        const Lb = new Gb;
+        return Gb.RotationYawPitchRollToRef(bb._y, bb._x, bb._z, Lb), Lb
       }
-      _initialize() {
-        this._initFunc?.(this._context)
+      static FromEulerVectorToRef(bb, Lb) {
+        return Gb.RotationYawPitchRollToRef(bb._y, bb._x, bb._z, Lb), Lb
       }
-      _isValid() {
-        return void 0 !== this._executeFunc ? null : "Execute function is not set (call setExecuteFunc to set it)"
+      static FromUnitVectorsToRef(bb, Lb, Qb) {
+        let Vb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Yb.b;
+        const Hb = wb.Dot(bb, Lb) + 1;
+        return Hb < Vb ? Math.abs(bb.x) > Math.abs(bb.z) ? Qb.set(-bb.y, bb.x, 0, 0) : Qb.set(0, -bb.z, bb.y, 0) : (wb.CrossToRef(bb, Lb, ib.jG[0]), Qb.set(ib.jG[0].x, ib.jG[0].y, ib.jG[0].z, Hb)), Qb.normalize()
       }
-      _dispose() {}
-    }
-    class Xs extends ws {
-      static IsObjectListPass(ss) {
-        return void 0 !== ss.setObjectList
+      static RotationYawPitchRoll(bb, Lb, Qb) {
+        const Yb = new Gb;
+        return Gb.RotationYawPitchRollToRef(bb, Lb, Qb, Yb), Yb
       }
-      get objectList() {
-        return this._objectList
+      static RotationYawPitchRollToRef(bb, Lb, Qb, Yb) {
+        const Vb = .5 * Qb,
+          Hb = .5 * Lb,
+          Sb = .5 * bb,
+          rb = Math.sin(Vb),
+          fb = Math.cos(Vb),
+          mb = Math.sin(Hb),
+          Ab = Math.cos(Hb),
+          Fb = Math.sin(Sb),
+          wb = Math.cos(Sb);
+        return Yb._x = wb * mb * fb + Fb * Ab * rb, Yb._y = Fb * Ab * fb - wb * mb * rb, Yb._z = wb * Ab * rb - Fb * mb * fb, Yb._w = wb * Ab * fb + Fb * mb * rb, Yb._isDirty = !0, Yb
       }
-      setObjectList(ss) {
-        this._objectList = ss
+      static RotationAlphaBetaGamma(bb, Lb, Qb) {
+        const Yb = new Gb;
+        return Gb.RotationAlphaBetaGammaToRef(bb, Lb, Qb, Yb), Yb
       }
-      constructor(ss, Cs, ts, ks) {
-        super(ss, Cs, ts), this._engine = ks
+      static RotationAlphaBetaGammaToRef(bb, Lb, Qb, Yb) {
+        const Vb = .5 * (Qb + bb),
+          Hb = .5 * (Qb - bb),
+          Sb = .5 * Lb;
+        return Yb._x = Math.cos(Hb) * Math.sin(Sb), Yb._y = Math.sin(Hb) * Math.sin(Sb), Yb._z = Math.sin(Vb) * Math.cos(Sb), Yb._w = Math.cos(Vb) * Math.cos(Sb), Yb._isDirty = !0, Yb
       }
-      _isValid() {
-        const ss = super._isValid();
-        return ss || (void 0 !== this._objectList ? null : "Object list is not set (call setObjectList to set it)")
+      static RotationQuaternionFromAxis(bb, Lb, Qb) {
+        const Yb = new Gb(0, 0, 0, 0);
+        return Gb.RotationQuaternionFromAxisToRef(bb, Lb, Qb, Yb), Yb
       }
-    }
-    class As extends ws {
-      static IsRenderPass(ss) {
-        return void 0 !== ss.setRenderTarget
+      static RotationQuaternionFromAxisToRef(bb, Lb, Qb, Yb) {
+        const Vb = kb.Matrix[0];
+        return bb = bb.normalizeToRef(kb.jG[0]), Lb = Lb.normalizeToRef(kb.jG[1]), Qb = Qb.normalizeToRef(kb.jG[2]), Tb.FromXYZAxesToRef(bb, Lb, Qb, Vb), Gb.FromRotationMatrixToRef(Vb, Yb), Yb
       }
-      get renderTarget() {
-        return this._renderTarget
+      static FromLookDirectionLH(bb, Lb) {
+        const Qb = new Gb;
+        return Gb.FromLookDirectionLHToRef(bb, Lb, Qb), Qb
       }
-      get renderTargetDepth() {
-        return this._renderTargetDepth
+      static FromLookDirectionLHToRef(bb, Lb, Qb) {
+        const Yb = kb.Matrix[0];
+        return Tb.LookDirectionLHToRef(bb, Lb, Yb), Gb.FromRotationMatrixToRef(Yb, Qb), Qb
       }
-      get frameGraphRenderTarget() {
-        return this._frameGraphRenderTarget
+      static FromLookDirectionRH(bb, Lb) {
+        const Qb = new Gb;
+        return Gb.FromLookDirectionRHToRef(bb, Lb, Qb), Qb
       }
-      constructor(ss, Cs, ts, ks) {
-        super(ss, Cs, ts), this._dependencies = new Set, this.depthReadOnly = !1, this.stencilReadOnly = !1, this._engine = ks
+      static FromLookDirectionRHToRef(bb, Lb, Qb) {
+        const Yb = kb.Matrix[0];
+        return Tb.LookDirectionRHToRef(bb, Lb, Yb), Gb.FromRotationMatrixToRef(Yb, Qb)
       }
-      setRenderTarget(ss) {
-        this._renderTarget = ss
+      static Slerp(bb, Lb, Qb) {
+        const Yb = Gb.Identity();
+        return Gb.SlerpToRef(bb, Lb, Qb, Yb), Yb
       }
-      setRenderTargetDepth(ss) {
-        this._renderTargetDepth = ss
+      static SlerpToRef(bb, Lb, Qb, Yb) {
+        let Vb, Hb, Sb = bb._x * Lb._x + bb._y * Lb._y + bb._z * Lb._z + bb._w * Lb._w,
+          rb = !1;
+        if (Sb < 0 && (rb = !0, Sb = -Sb), Sb > .999999) Hb = 1 - Qb, Vb = rb ? -Qb : Qb;
+        else {
+          const bb = Math.acos(Sb),
+            Lb = 1 / Math.sin(bb);
+          Hb = Math.sin((1 - Qb) * bb) * Lb, Vb = rb ? -Math.sin(Qb * bb) * Lb : Math.sin(Qb * bb) * Lb
+        }
+        return Yb._x = Hb * bb._x + Vb * Lb._x, Yb._y = Hb * bb._y + Vb * Lb._y, Yb._z = Hb * bb._z + Vb * Lb._z, Yb._w = Hb * bb._w + Vb * Lb._w, Yb._isDirty = !0, Yb
       }
-      addDependencies(ss) {
-        if (void 0 !== ss)
-          if (Array.isArray(ss))
-            for (const Cs of ss) this._dependencies.add(Cs);
-          else this._dependencies.add(ss)
+      static Hermite(bb, Lb, Qb, Yb, Vb) {
+        const Hb = Vb * Vb,
+          Sb = Vb * Hb,
+          rb = 2 * Sb - 3 * Hb + 1,
+          fb = -2 * Sb + 3 * Hb,
+          mb = Sb - 2 * Hb + Vb,
+          Ab = Sb - Hb,
+          Fb = bb._x * rb + Qb._x * fb + Lb._x * mb + Yb._x * Ab,
+          wb = bb._y * rb + Qb._y * fb + Lb._y * mb + Yb._y * Ab,
+          Xb = bb._z * rb + Qb._z * fb + Lb._z * mb + Yb._z * Ab,
+          Tb = bb._w * rb + Qb._w * fb + Lb._w * mb + Yb._w * Ab;
+        return new Gb(Fb, wb, Xb, Tb)
       }
-      collectDependencies(ss) {
-        const Cs = this._dependencies.keys();
-        for (let ts = Cs.next(); !0 !== ts.done; ts = Cs.next()) ss.add(ts.value);
-        if (void 0 !== this._renderTarget)
-          if (Array.isArray(this._renderTarget))
-            for (const ts of this._renderTarget) void 0 !== ts && ss.add(ts);
-          else ss.add(this._renderTarget);
-        void 0 !== this._renderTargetDepth && ss.add(this._renderTargetDepth)
+      static Hermite1stDerivative(bb, Lb, Qb, Yb, Vb) {
+        const Hb = new Gb;
+        return this.Hermite1stDerivativeToRef(bb, Lb, Qb, Yb, Vb, Hb), Hb
       }
-      setOutputLayerAndFaceIndices(ss) {
-        const Cs = this.frameGraphRenderTarget.renderTargetWrapper;
-        if (Cs)
-          for (const ts of ss) Cs.setLayerAndFaceIndex(ts.targetIndex, ts.layerIndex, ts.faceIndex)
+      static Hermite1stDerivativeToRef(bb, Lb, Qb, Yb, Vb, Hb) {
+        const Sb = Vb * Vb;
+        return Hb._x = 6 * (Sb - Vb) * bb._x + (3 * Sb - 4 * Vb + 1) * Lb._x + 6 * (-Sb + Vb) * Qb._x + (3 * Sb - 2 * Vb) * Yb._x, Hb._y = 6 * (Sb - Vb) * bb._y + (3 * Sb - 4 * Vb + 1) * Lb._y + 6 * (-Sb + Vb) * Qb._y + (3 * Sb - 2 * Vb) * Yb._y, Hb._z = 6 * (Sb - Vb) * bb._z + (3 * Sb - 4 * Vb + 1) * Lb._z + 6 * (-Sb + Vb) * Qb._z + (3 * Sb - 2 * Vb) * Yb._z, Hb._w = 6 * (Sb - Vb) * bb._w + (3 * Sb - 4 * Vb + 1) * Lb._w + 6 * (-Sb + Vb) * Qb._w + (3 * Sb - 2 * Vb) * Yb._w, Hb._isDirty = !0, Hb
       }
-      _initialize() {
-        this._frameGraphRenderTarget = this._context.createRenderTarget(this.name, this._renderTarget, this._renderTargetDepth, this.depthReadOnly, this.stencilReadOnly), super._initialize()
+      static Normalize(bb) {
+        const Lb = Gb.Zero();
+        return Gb.NormalizeToRef(bb, Lb), Lb
       }
-      _execute() {
-        this._context.bindRenderTarget(this._frameGraphRenderTarget), super._execute(), this._context.restoreDefaultFramebuffer()
+      static NormalizeToRef(bb, Lb) {
+        return bb.normalizeToRef(Lb), Lb
       }
-      _isValid() {
-        const ss = super._isValid();
-        return ss || (void 0 !== this._renderTarget || void 0 !== this.renderTargetDepth ? null : "Render target and render target depth cannot both be undefined.")
+      static Clamp(bb, Lb, Qb) {
+        const Yb = new Gb;
+        return Gb.ClampToRef(bb, Lb, Qb, Yb), Yb
       }
-      _dispose() {
-        this._frameGraphRenderTarget?.dispose()
+      static ClampToRef(bb, Lb, Qb, Yb) {
+        return Yb.vYb((0, rb.Clamp)(bb.x, Lb.x, Qb.x), (0, rb.Clamp)(bb.y, Lb.y, Qb.y), (0, rb.Clamp)(bb.z, Lb.z, Qb.z), (0, rb.Clamp)(bb.w, Lb.w, Qb.w))
+      }
+      static Random() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Gb((0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb))
+      }
+      static RandomToRef() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).vYb((0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb), (0, rb.RandomRange)(bb, Lb))
+      }
+      static Minimize() {
+        throw new ReferenceError("Quaternion.Minimize does not make sense")
+      }
+      static Maximize() {
+        throw new ReferenceError("Quaternion.Maximize does not make sense")
+      }
+      static Distance(bb, Lb) {
+        return Math.sqrt(Gb.DistanceSquared(bb, Lb))
+      }
+      static DistanceSquared(bb, Lb) {
+        const Qb = bb.x - Lb.x,
+          Yb = bb.y - Lb.y,
+          Vb = bb.z - Lb.z,
+          Hb = bb.w - Lb.w;
+        return Qb * Qb + Yb * Yb + Vb * Vb + Hb * Hb
+      }
+      static Center(bb, Lb) {
+        return Gb.CenterToRef(bb, Lb, Gb.Zero())
+      }
+      static CenterToRef(bb, Lb, Qb) {
+        return Qb.vYb((bb.x + Lb.x) / 2, (bb.y + Lb.y) / 2, (bb.z + Lb.z) / 2, (bb.w + Lb.w) / 2)
       }
     }
-    var Ss = ts(40199);
-    class us {
-      get name() {
-        return this._name
+    Gb._V8PerformanceHack = new Gb(.5, .5, .5, .5);
+    class Tb {
+      static get Use64Bits() {
+        return Hb.d.MatrixUse64Bits
       }
-      set name(ss) {
-        this._name = ss
+      get m() {
+        return this._m
       }
-      get disabled() {
-        return this._disabled
+      markAsUpdated() {
+        this.updateFlag = fb.h._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
       }
-      set disabled(ss) {
-        this._disabled = ss
+      _updateIdentityStatus(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          Yb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._isIdentity = bb, this._isIdentity3x2 = bb || Qb, this._isIdentityDirty = !this._isIdentity && Lb, this._isIdentity3x2Dirty = !this._isIdentity3x2 && Yb
       }
-      get passes() {
-        return this._passes
+      constructor() {
+        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, Hb.d.MatrixTrackPrecisionChange && Hb.d.MatrixTrackedMatrices.push(this), this._m = new Hb.d.MatrixCurrentType(16), this.markAsUpdated()
       }
-      get passesDisabled() {
-        return this._passesDisabled
+      isIdentity() {
+        if (this._isIdentityDirty) {
+          this._isIdentityDirty = !1;
+          const bb = this._m;
+          this._isIdentity = 1 === bb[0] && 0 === bb[1] && 0 === bb[2] && 0 === bb[3] && 0 === bb[4] && 1 === bb[5] && 0 === bb[6] && 0 === bb[7] && 0 === bb[8] && 0 === bb[9] && 1 === bb[10] && 0 === bb[11] && 0 === bb[12] && 0 === bb[13] && 0 === bb[14] && 1 === bb[15]
+        }
+        return this._isIdentity
       }
-      getClassName() {
-        return "FrameGraphTask"
+      isIdentityAs3x2() {
+        return this._isIdentity3x2Dirty && (this._isIdentity3x2Dirty = !1, 1 !== this._m[0] || 1 !== this._m[5] || 1 !== this._m[15] || 0 !== this._m[1] || 0 !== this._m[2] || 0 !== this._m[3] || 0 !== this._m[4] || 0 !== this._m[6] || 0 !== this._m[7] || 0 !== this._m[8] || 0 !== this._m[9] || 0 !== this._m[10] || 0 !== this._m[11] || 0 !== this._m[12] || 0 !== this._m[13] || 0 !== this._m[14] ? this._isIdentity3x2 = !1 : this._isIdentity3x2 = !0), this._isIdentity3x2
       }
-      initAsync() {
-        return Promise.resolve()
+      determinant() {
+        if (!0 === this._isIdentity) return 1;
+        const bb = this._m,
+          Lb = bb[0],
+          Qb = bb[1],
+          Yb = bb[2],
+          Vb = bb[3],
+          Hb = bb[4],
+          Sb = bb[5],
+          rb = bb[6],
+          fb = bb[7],
+          mb = bb[8],
+          Ab = bb[9],
+          Fb = bb[10],
+          wb = bb[11],
+          Xb = bb[12],
+          Gb = bb[13],
+          Tb = bb[14],
+          kb = bb[15],
+          ib = Fb * kb - Tb * wb,
+          ab = Ab * kb - Gb * wb,
+          lb = Ab * Tb - Gb * Fb,
+          Nb = mb * kb - Xb * wb,
+          sb = mb * Tb - Fb * Xb,
+          xb = mb * Gb - Xb * Ab;
+        return Lb * +(Sb * ib - rb * ab + fb * lb) + Qb * -(Hb * ib - rb * Nb + fb * sb) + Yb * +(Hb * ab - Sb * Nb + fb * xb) + Vb * -(Hb * lb - Sb * sb + rb * xb)
       }
-      isReady() {
+      toString() {
+        return `{${this.m[0]}, ${this.m[1]}, ${this.m[2]}, ${this.m[3]}\n${this.m[4]}, ${this.m[5]}, ${this.m[6]}, ${this.m[7]}\n${this.m[8]}, ${this.m[9]}, ${this.m[10]}, ${this.m[11]}\n${this.m[12]}, ${this.m[13]}, ${this.m[14]}, ${this.m[15]}}`
+      }
+      toArray() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (!bb) return this._m;
+        const Qb = this._m;
+        for (let Yb = 0; Yb < 16; Yb++) bb[Lb + Yb] = Qb[Yb];
+        return this
+      }
+      hrb() {
+        return this._m
+      }
+      HF(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Tb.FromArrayToRef(bb, Lb, this)
+      }
+      vYb() {
+        for (var bb = arguments.length, Lb = new Array(bb), Qb = 0; Qb < bb; Qb++) Lb[Qb] = arguments[Qb];
+        return Tb.FromArrayToRef(Lb, 0, this)
+      }
+      set() {
+        const bb = this._m;
+        for (let Lb = 0; Lb < 16; Lb++) bb[Lb] = Lb < 0 || arguments.length <= Lb ? void 0 : arguments[Lb];
+        return this.markAsUpdated(), this
+      }
+      sYb(bb) {
+        const Lb = this._m;
+        for (let Qb = 0; Qb < 16; Qb++) Lb[Qb] = bb;
+        return this.markAsUpdated(), this
+      }
+      invert() {
+        return this.invertToRef(this), this
+      }
+      reset() {
+        return Tb.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
+      }
+      add(bb) {
+        const Lb = new Tb;
+        return this.addToRef(bb, Lb), Lb
+      }
+      addToRef(bb, Lb) {
+        const Qb = this._m,
+          Yb = Lb._m,
+          Vb = bb.m;
+        for (let Hb = 0; Hb < 16; Hb++) Yb[Hb] = Qb[Hb] + Vb[Hb];
+        return Lb.markAsUpdated(), Lb
+      }
+      addToSelf(bb) {
+        const Lb = this._m,
+          Qb = bb.m;
+        return Lb[0] += Qb[0], Lb[1] += Qb[1], Lb[2] += Qb[2], Lb[3] += Qb[3], Lb[4] += Qb[4], Lb[5] += Qb[5], Lb[6] += Qb[6], Lb[7] += Qb[7], Lb[8] += Qb[8], Lb[9] += Qb[9], Lb[10] += Qb[10], Lb[11] += Qb[11], Lb[12] += Qb[12], Lb[13] += Qb[13], Lb[14] += Qb[14], Lb[15] += Qb[15], this.markAsUpdated(), this
+      }
+      addInPlace(bb) {
+        const Lb = this._m,
+          Qb = bb.m;
+        for (let Yb = 0; Yb < 16; Yb++) Lb[Yb] += Qb[Yb];
+        return this.markAsUpdated(), this
+      }
+      addInPlaceFromFloats() {
+        const bb = this._m;
+        for (let Lb = 0; Lb < 16; Lb++) bb[Lb] += Lb < 0 || arguments.length <= Lb ? void 0 : arguments[Lb];
+        return this.markAsUpdated(), this
+      }
+      subtract(bb) {
+        const Lb = this._m,
+          Qb = bb.m;
+        for (let Yb = 0; Yb < 16; Yb++) Lb[Yb] -= Qb[Yb];
+        return this.markAsUpdated(), this
+      }
+      subtractToRef(bb, Lb) {
+        const Qb = this._m,
+          Yb = bb.m,
+          Vb = Lb._m;
+        for (let Hb = 0; Hb < 16; Hb++) Vb[Hb] = Qb[Hb] - Yb[Hb];
+        return Lb.markAsUpdated(), Lb
+      }
+      EAb(bb) {
+        const Lb = this._m,
+          Qb = bb.m;
+        for (let Yb = 0; Yb < 16; Yb++) Lb[Yb] -= Qb[Yb];
+        return this.markAsUpdated(), this
+      }
+      subtractFromFloats() {
+        for (var bb = arguments.length, Lb = new Array(bb), Qb = 0; Qb < bb; Qb++) Lb[Qb] = arguments[Qb];
+        return this.subtractFromFloatsToRef(...Lb, new Tb)
+      }
+      subtractFromFloatsToRef() {
+        for (var bb = arguments.length, Lb = new Array(bb), Qb = 0; Qb < bb; Qb++) Lb[Qb] = arguments[Qb];
+        const Yb = Lb.pop(),
+          Vb = this._m,
+          Hb = Yb._m,
+          Sb = Lb;
+        for (let rb = 0; rb < 16; rb++) Hb[rb] = Vb[rb] - Sb[rb];
+        return Yb.markAsUpdated(), Yb
+      }
+      invertToRef(bb) {
+        return !0 === this._isIdentity ? (Tb.IdentityToRef(bb), bb) : ((0, fb.d)(this, bb.hrb()) ? bb.markAsUpdated() : bb.qD(this), bb)
+      }
+      addAtIndex(bb, Lb) {
+        return this._m[bb] += Lb, this.markAsUpdated(), this
+      }
+      multiplyAtIndex(bb, Lb) {
+        return this._m[bb] *= Lb, this.markAsUpdated(), this
+      }
+      setTranslationFromFloats(bb, Lb, Qb) {
+        return this._m[12] = bb, this._m[13] = Lb, this._m[14] = Qb, this.markAsUpdated(), this
+      }
+      addTranslationFromFloats(bb, Lb, Qb) {
+        return this._m[12] += bb, this._m[13] += Lb, this._m[14] += Qb, this.markAsUpdated(), this
+      }
+      setTranslation(bb) {
+        return this.setTranslationFromFloats(bb._x, bb._y, bb._z)
+      }
+      getTranslation() {
+        return new wb(this._m[12], this._m[13], this._m[14])
+      }
+      getTranslationToRef(bb) {
+        return bb.x = this._m[12], bb.y = this._m[13], bb.z = this._m[14], bb
+      }
+      removeRotationAndScaling() {
+        const bb = this.m;
+        return Tb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, bb[12], bb[13], bb[14], bb[15], this), this._updateIdentityStatus(0 === bb[12] && 0 === bb[13] && 0 === bb[14] && 1 === bb[15]), this
+      }
+      qD(bb) {
+        bb.copyToArray(this._m);
+        const Lb = bb;
+        return this.updateFlag = Lb.updateFlag, this._updateIdentityStatus(Lb._isIdentity, Lb._isIdentityDirty, Lb._isIdentity3x2, Lb._isIdentity3x2Dirty), this
+      }
+      copyToArray(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return (0, fb.b)(this, bb, Lb), this
+      }
+      multiply(bb) {
+        const Lb = new Tb;
+        return this.multiplyToRef(bb, Lb), Lb
+      }
+      multiplyInPlace(bb) {
+        const Lb = this._m,
+          Qb = bb.m;
+        for (let Yb = 0; Yb < 16; Yb++) Lb[Yb] *= Qb[Yb];
+        return this.markAsUpdated(), this
+      }
+      multiplyByFloats() {
+        const bb = this._m;
+        for (let Lb = 0; Lb < 16; Lb++) bb[Lb] *= Lb < 0 || arguments.length <= Lb ? void 0 : arguments[Lb];
+        return this.markAsUpdated(), this
+      }
+      multiplyByFloatsToRef() {
+        for (var bb = arguments.length, Lb = new Array(bb), Qb = 0; Qb < bb; Qb++) Lb[Qb] = arguments[Qb];
+        const Yb = Lb.pop(),
+          Vb = this._m,
+          Hb = Yb._m,
+          Sb = Lb;
+        for (let rb = 0; rb < 16; rb++) Hb[rb] = Vb[rb] * Sb[rb];
+        return Yb.markAsUpdated(), Yb
+      }
+      multiplyToRef(bb, Lb) {
+        return this._isIdentity ? (Lb.qD(bb), Lb) : bb._isIdentity ? (Lb.qD(this), Lb) : (this.multiplyToArray(bb, Lb._m, 0), Lb.markAsUpdated(), Lb)
+      }
+      multiplyToArray(bb, Lb, Qb) {
+        return (0, fb.j)(this, bb, Lb, Qb), this
+      }
+      divide(bb) {
+        return this.divideToRef(bb, new Tb)
+      }
+      divideToRef(bb, Lb) {
+        const Qb = this._m,
+          Yb = bb.m,
+          Vb = Lb._m;
+        for (let Hb = 0; Hb < 16; Hb++) Vb[Hb] = Qb[Hb] / Yb[Hb];
+        return Lb.markAsUpdated(), Lb
+      }
+      divideInPlace(bb) {
+        const Lb = this._m,
+          Qb = bb.m;
+        for (let Yb = 0; Yb < 16; Yb++) Lb[Yb] /= Qb[Yb];
+        return this.markAsUpdated(), this
+      }
+      minimizeInPlace(bb) {
+        const Lb = this._m,
+          Qb = bb.m;
+        for (let Yb = 0; Yb < 16; Yb++) Lb[Yb] = Math.min(Lb[Yb], Qb[Yb]);
+        return this.markAsUpdated(), this
+      }
+      minimizeInPlaceFromFloats() {
+        const bb = this._m;
+        for (let Lb = 0; Lb < 16; Lb++) bb[Lb] = Math.min(bb[Lb], Lb < 0 || arguments.length <= Lb ? void 0 : arguments[Lb]);
+        return this.markAsUpdated(), this
+      }
+      maximizeInPlace(bb) {
+        const Lb = this._m,
+          Qb = bb.m;
+        for (let Yb = 0; Yb < 16; Yb++) Lb[Yb] = Math.max(Lb[Yb], Qb[Yb]);
+        return this.markAsUpdated(), this
+      }
+      maximizeInPlaceFromFloats() {
+        const bb = this._m;
+        for (let Lb = 0; Lb < 16; Lb++) bb[Lb] = Math.max(bb[Lb], Lb < 0 || arguments.length <= Lb ? void 0 : arguments[Lb]);
+        return this.markAsUpdated(), this
+      }
+      dT() {
+        return this.negateToRef(new Tb)
+      }
+      negateInPlace() {
+        const bb = this._m;
+        for (let Lb = 0; Lb < 16; Lb++) bb[Lb] = -bb[Lb];
+        return this.markAsUpdated(), this
+      }
+      negateToRef(bb) {
+        const Lb = this._m,
+          Qb = bb._m;
+        for (let Yb = 0; Yb < 16; Yb++) Qb[Yb] = -Lb[Yb];
+        return bb.markAsUpdated(), bb
+      }
+      equals(bb) {
+        const Lb = bb;
+        if (!Lb) return !1;
+        if ((this._isIdentity || Lb._isIdentity) && !this._isIdentityDirty && !Lb._isIdentityDirty) return this._isIdentity && Lb._isIdentity;
+        const Qb = this.m,
+          Yb = Lb.m;
+        return Qb[0] === Yb[0] && Qb[1] === Yb[1] && Qb[2] === Yb[2] && Qb[3] === Yb[3] && Qb[4] === Yb[4] && Qb[5] === Yb[5] && Qb[6] === Yb[6] && Qb[7] === Yb[7] && Qb[8] === Yb[8] && Qb[9] === Yb[9] && Qb[10] === Yb[10] && Qb[11] === Yb[11] && Qb[12] === Yb[12] && Qb[13] === Yb[13] && Qb[14] === Yb[14] && Qb[15] === Yb[15]
+      }
+      equalsWithEpsilon(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Qb = this._m,
+          Yb = bb.m;
+        for (let Vb = 0; Vb < 16; Vb++)
+          if (!(0, rb.WithinEpsilon)(Qb[Vb], Yb[Vb], Lb)) return !1;
         return !0
       }
-      dispose() {
-        this._reset(), this.onTexturesAllocatedObservable.clear(), this.onBeforeTaskExecute.clear(), this.onAfterTaskExecute.clear()
-      }
-      constructor(ss, Cs) {
-        this._passes = [], this._passesDisabled = [], this._disabled = !1, this.onTexturesAllocatedObservable = new Ss.e, this.onBeforeTaskExecute = new Ss.e, this.onAfterTaskExecute = new Ss.e, this.name = ss, this._frameGraph = Cs, this._reset()
-      }
-      _reset() {
-        for (const ss of this._passes) ss._dispose();
-        for (const ss of this._passesDisabled) ss._dispose();
-        this._passes.length = 0, this._passesDisabled.length = 0
-      }
-      _addPass(ss, Cs) {
-        Cs ? this._passesDisabled.push(ss) : this._passes.push(ss)
-      }
-      _checkTask() {
-        let ss, Cs = null,
-          ts = null;
-        for (const Os of this._passes) {
-          const ks = Os._isValid();
-          if (ks) throw new Error(`Pass "${Os.name}" is not valid. ${ks}`);
-          if (As.IsRenderPass(Os)) {
-            const ss = Array.isArray(Os.renderTarget) ? Os.renderTarget : [Os.renderTarget];
-            Cs = [];
-            for (const ts of ss) void 0 !== ts && Cs.push(this._frameGraph.textureManager.getTextureFromHandle(ts));
-            ts = void 0 !== Os.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(Os.renderTargetDepth) : null
-          } else Xs.IsObjectListPass(Os) && (ss = Os.objectList)
-        }
-        let ks, os = null,
-          Es = [],
-          Ps = null;
-        for (const Os of this._passesDisabled) {
-          const ss = Os._isValid();
-          if (ss) throw new Error(`Pass "${Os.name}" is not valid. ${ss}`);
-          if (As.IsRenderPass(Os)) {
-            const ss = Array.isArray(Os.renderTarget) ? Os.renderTarget : [Os.renderTarget];
-            os = [];
-            for (const Cs of ss) void 0 !== Cs && os.push(this._frameGraph.textureManager.getTextureFromHandle(Cs));
-            Es = ss, Ps = void 0 !== Os.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(Os.renderTargetDepth) : null
-          } else Xs.IsObjectListPass(Os) && (ks = Os.objectList)
-        }
-        if (this._passesDisabled.length > 0) {
-          if (!this._checkSameRenderTarget(Cs, os)) {
-            let ss = !0;
-            for (const Cs of Es)
-              if (void 0 !== Cs && !this._frameGraph.textureManager.isHistoryTexture(Cs)) {
-                ss = !1;
-                break
-              } if (!ss) throw new Error(`The output texture of the task "${this.name}" is different when it is enabled or disabled.`)
-          }
-          if (ts !== Ps && null !== Ps) throw new Error(`The output depth texture of the task "${this.name}" is different when it is enabled or disabled.`);
-          if (ss !== ks && null !== ks) throw new Error(`The output object list of the task "${this.name}" is different when it is enabled or disabled.`)
-        }
-      }
-      _execute() {
-        const ss = this._disabled && this._passesDisabled.length > 0 ? this._passesDisabled : this._passes;
-        this.onBeforeTaskExecute.notifyObservers(this), this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
-        try {
-          for (const Cs of ss) Cs._execute()
-        } finally {
-          this._frameGraph.engine._debugPopGroup?.()
-        }
-        this.onAfterTaskExecute.notifyObservers(this)
-      }
-      _initializePasses() {
-        this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
-        try {
-          for (const ss of this._passes) ss._initialize();
-          for (const ss of this._passesDisabled) ss._initialize()
-        } finally {
-          this._frameGraph.engine._debugPopGroup?.()
-        }
-      }
-      _checkSameRenderTarget(ss, Cs) {
-        if (null === ss || null === Cs) return ss === Cs;
-        if (ss.length !== Cs.length) return !1;
-        for (let ts = 0; ts < ss.length; ts++)
-          if (ss[ts] !== Cs[ts]) return !1;
+      wFb() {
+        const bb = this._m;
+        for (let Lb = 0; Lb < 16; Lb++)
+          if (bb[Lb] != (Lb < 0 || arguments.length <= Lb ? void 0 : arguments[Lb])) return !1;
         return !0
       }
-    }
-    class ns extends us {
-      get alphaMode() {
-        return this.postProcess.alphaMode
+      floor() {
+        return this.floorToRef(new Tb)
       }
-      set alphaMode(ss) {
-        this.postProcess.alphaMode = ss
+      floorToRef(bb) {
+        const Lb = this._m,
+          Qb = bb._m;
+        for (let Yb = 0; Yb < 16; Yb++) Qb[Yb] = Math.floor(Lb[Yb]);
+        return bb.markAsUpdated(), bb
       }
-      get drawWrapper() {
-        return this._postProcessDrawWrapper
+      fract() {
+        return this.fractToRef(new Tb)
       }
-      constructor(ss, Cs, ts) {
-        super(ss, Cs), this.sourceSamplingMode = 2, this.depthReadOnly = !1, this.stencilReadOnly = !1, this.disableColorWrite = !1, this.drawBackFace = !1, this.depthTest = !0, this.postProcess = ts, this._postProcessDrawWrapper = this.postProcess.drawWrapper, this.outputTexture = this._frameGraph.textureManager.createDanglingHandle(), this.outputDepthAttachmentTexture = this._frameGraph.textureManager.createDanglingHandle()
+      fractToRef(bb) {
+        const Lb = this._m,
+          Qb = bb._m;
+        for (let Yb = 0; Yb < 16; Yb++) Qb[Yb] = Lb[Yb] - Math.floor(Lb[Yb]);
+        return bb.markAsUpdated(), bb
       }
-      isReady() {
-        return this.postProcess.isReady()
-      }
-      getClassName() {
-        return "FrameGraphPostProcessTask"
-      }
-      record() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Cs = arguments.length > 1 ? arguments[1] : void 0,
-          ts = arguments.length > 2 ? arguments[2] : void 0;
-        if (void 0 === this.sourceTexture && void 0 === this.targetTexture) throw new Error(`FrameGraphPostProcessTask "${this.name}": sourceTexture or targetTexture is required`);
-        const ks = void 0 !== this.sourceTexture ? this._frameGraph.textureManager.getTextureCreationOptions(this.sourceTexture) : void 0;
-        if (ks && (ks.options.samples = 1), this._frameGraph.textureManager.resolveDanglingHandle(this.outputTexture, this.targetTexture, this.name, ks), void 0 !== this.depthAttachmentTexture && this._frameGraph.textureManager.resolveDanglingHandle(this.outputDepthAttachmentTexture, this.depthAttachmentTexture), ks) {
-          const ss = this._frameGraph.textureManager.getTextureAbsoluteDimensions(ks);
-          this._sourceWidth = ss.width, this._sourceHeight = ss.height
-        }
-        const os = this._frameGraph.textureManager.getTextureDescription(this.outputTexture);
-        this._outputWidth = os.size.width, this._outputHeight = os.size.height;
-        const Es = this._frameGraph.addRenderPass(this.name);
-        if (Es.depthReadOnly = this.depthReadOnly, Es.stencilReadOnly = this.stencilReadOnly, Es.addDependencies(this.sourceTexture), Es.setRenderTarget(this.outputTexture), Es.setRenderTargetDepth(this.depthAttachmentTexture), Es.setExecuteFunc((ss => {
-            ss.pushDebugGroup(`Apply post-process (${this.name})`), void 0 !== this.sourceTexture && ss.setTextureSamplingMode(this.sourceTexture, this.sourceSamplingMode), Cs?.(ss), this.viewport && ss.setViewport(this.viewport), ss.applyFullScreenEffect(this._postProcessDrawWrapper, (() => {
-              void 0 !== this.sourceTexture && ss.bindTextureHandle(this._postProcessDrawWrapper.effect, "textureSampler", this.sourceTexture), ts?.(ss), this.postProcess.bind()
-            }), this.stencilState, this.disableColorWrite, this.drawBackFace, this.depthTest, void 0 !== this.viewport), ss.restoreDefaultFramebuffer(), ss.popDebugGroup()
-          })), !ss) {
-          const ss = this._frameGraph.addRenderPass(this.name + "_disabled", !0);
-          ss.depthReadOnly = this.depthReadOnly, ss.stencilReadOnly = this.stencilReadOnly, ss.addDependencies(this.sourceTexture), ss.setRenderTarget(this.outputTexture), ss.setRenderTargetDepth(this.depthAttachmentTexture), ss.setExecuteFunc((ss => {
-            void 0 !== this.sourceTexture && 0 === this.alphaMode && (this.viewport && ss.setViewport(this.viewport), ss.copyTexture(this.sourceTexture, void 0, void 0 !== this.viewport))
-          }))
-        }
-        return Es
-      }
-      dispose() {
-        this.postProcess.dispose(), super.dispose()
-      }
-    }
-    class vs extends ns {
-      constructor(ss, Cs, ts) {
-        super(ss, Cs, ts || new ps(ss, Cs.engine))
+      clone() {
+        const bb = new Tb;
+        return bb.qD(this), bb
       }
       getClassName() {
-        return "FrameGraphFXAATask"
+        return "Matrix"
       }
-      record() {
-        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Cs = arguments.length > 1 ? arguments[1] : void 0,
-          ts = arguments.length > 2 ? arguments[2] : void 0;
-        const ks = super.record(ss, Cs, ts);
-        return this.postProcess.texelSize.x = 1 / this._sourceWidth, this.postProcess.texelSize.y = 1 / this._sourceHeight, ks
+      getHashCode() {
+        let bb = Ab(this._m[0]);
+        for (let Lb = 1; Lb < 16; Lb++) bb = 397 * bb ^ Ab(this._m[Lb]);
+        return bb
       }
-    }
-    var ls = ts(56705);
-    class Vs extends ns {
-      constructor(ss, Cs, ts) {
-        super(ss, Cs, ts || new ls.e(ss, Cs.engine))
+      decomposeToTransformNode(bb) {
+        return bb.rotationQuaternion = bb.rotationQuaternion || new Gb, this.decompose(bb.gF, bb.rotationQuaternion, bb.position)
       }
-      getClassName() {
-        return "FrameGraphPassTask"
-      }
-    }
-    var Gs = ts(43680),
-      as = ts(43744),
-      Fs = ts(43714),
-      Bs = ts(43808),
-      bs = ts(40282);
-    class cs {
-      getRenderCamera(ss) {
-        if (this._renderCamera) return this._renderCamera;
-        {
-          let Cs;
-          return Cs = this.originalScene.activeCameras && this.originalScene.activeCameras.length > 1 ? this.originalScene.activeCameras[this.originalScene.activeCameras.length - 1] : this.originalScene.activeCamera, ss && Cs && Cs.isRigCamera ? Cs.rigParent : Cs
+      decompose(bb, Lb, Qb, Yb) {
+        let Vb = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        if (this._isIdentity) return Qb && Qb.sYb(0), bb && bb.sYb(1), Lb && Lb.vYb(0, 0, 0, 1), !0;
+        const Hb = this._m;
+        if (Qb && Qb.vYb(Hb[12], Hb[13], Hb[14]), (bb = bb || kb.jG[0]).x = Math.sqrt(Hb[0] * Hb[0] + Hb[1] * Hb[1] + Hb[2] * Hb[2]), bb.y = Math.sqrt(Hb[4] * Hb[4] + Hb[5] * Hb[5] + Hb[6] * Hb[6]), bb.z = Math.sqrt(Hb[8] * Hb[8] + Hb[9] * Hb[9] + Hb[10] * Hb[10]), Yb) {
+          const Lb = (Vb ? Yb.absoluteScaling.x : Yb.gF.x) < 0 ? -1 : 1,
+            Qb = (Vb ? Yb.absoluteScaling.y : Yb.gF.y) < 0 ? -1 : 1,
+            Hb = (Vb ? Yb.absoluteScaling.z : Yb.gF.z) < 0 ? -1 : 1;
+          bb.x *= Lb, bb.y *= Qb, bb.z *= Hb
+        } else this.determinant() <= 0 && (bb.y *= -1);
+        if (0 === bb._x || 0 === bb._y || 0 === bb._z) return Lb && Lb.vYb(0, 0, 0, 1), !1;
+        if (Lb) {
+          const Qb = 1 / bb._x,
+            Yb = 1 / bb._y,
+            Vb = 1 / bb._z;
+          Tb.FromValuesToRef(Hb[0] * Qb, Hb[1] * Qb, Hb[2] * Qb, 0, Hb[4] * Yb, Hb[5] * Yb, Hb[6] * Yb, 0, Hb[8] * Vb, Hb[9] * Vb, Hb[10] * Vb, 0, 0, 0, 0, 1, kb.Matrix[0]), Gb.FromRotationMatrixToRef(kb.Matrix[0], Lb)
         }
+        return !0
       }
-      setRenderCamera(ss) {
-        this._renderCamera = ss
+      getRow(bb) {
+        if (bb < 0 || bb > 3) return null;
+        const Lb = 4 * bb;
+        return new Xb(this._m[Lb + 0], this._m[Lb + 1], this._m[Lb + 2], this._m[Lb + 3])
       }
-      _getSharedGizmoLight() {
-        return this._sharedGizmoLight || (this._sharedGizmoLight = new Bs.e("shared gizmo light", new hs.r(0, 1, 0), this.utilityLayerScene), this._sharedGizmoLight.intensity = 2, this._sharedGizmoLight.groundColor = bs.c.Gray()), this._sharedGizmoLight
-      }
-      static get DefaultUtilityLayer() {
-        return null == cs._DefaultUtilityLayer ? cs._CreateDefaultUtilityLayerFromScene(zs.e.LastCreatedScene) : cs._DefaultUtilityLayer
-      }
-      static _CreateDefaultUtilityLayerFromScene(ss) {
-        return cs._DefaultUtilityLayer = new cs(ss), cs._DefaultUtilityLayer.originalScene.mY.addOnce((() => {
-          cs._DefaultUtilityLayer = null
-        })), cs._DefaultUtilityLayer
-      }
-      static get DefaultKeepDepthUtilityLayer() {
-        return null == cs._DefaultKeepDepthUtilityLayer ? cs._CreateDefaultKeepUtilityLayerFromScene(zs.e.LastCreatedScene) : cs._DefaultKeepDepthUtilityLayer
-      }
-      static _CreateDefaultKeepUtilityLayerFromScene(ss) {
-        return cs._DefaultKeepDepthUtilityLayer = new cs(ss), cs._DefaultKeepDepthUtilityLayer.utilityLayerScene.autoClearDepthAndStencil = !1, cs._DefaultKeepDepthUtilityLayer.originalScene.mY.addOnce((() => {
-          cs._DefaultKeepDepthUtilityLayer = null
-        })), cs._DefaultKeepDepthUtilityLayer
-      }
-      constructor(ss) {
-        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.originalScene = ss, this.handleEvents = Cs, this._pointerCaptures = {}, this._lastPointerEvents = {}, this._sharedGizmoLight = null, this._renderCamera = null, this.pickUtilitySceneFirst = !0, this.shouldRender = !0, this.onlyCheckPointerDownEvents = !0, this.processAllEvents = !1, this.pickingEnabled = !0, this.onPointerOutObservable = new Ss.e, this.utilityLayerScene = new Gs.h(ss.zH(), {
-          virtual: !0,
-          useFloatingOrigin: ss.floatingOriginMode
-        }), this.utilityLayerScene.useRightHandedSystem = ss.useRightHandedSystem, this.utilityLayerScene._allowPostProcessClearColor = !1, this.utilityLayerScene.postProcessesEnabled = !1, this.utilityLayerScene.detachControl(), Cs && (this._originalPointerObserver = ss.onPrePointerObservable.add((Cs => {
-          if (!this.utilityLayerScene.activeCamera) return;
-          if (!this.pickingEnabled) return;
-          if (!this.processAllEvents && Cs.type !== as.c.POINTERMOVE && Cs.type !== as.c.POINTERUP && Cs.type !== as.c.POINTERDOWN && Cs.type !== as.c.POINTERDOUBLETAP) return;
-          this.utilityLayerScene.pointerX = ss.pointerX, this.utilityLayerScene.pointerY = ss.pointerY;
-          const ts = Cs.event;
-          if (ss.isPointerCaptured(ts.pointerId)) return void(this._pointerCaptures[ts.pointerId] = !1);
-          const ks = ts => {
-              let ks;
-              if (Cs.nearInteractionPickingInfo) ks = Cs.nearInteractionPickingInfo.pickedMesh.JY() == ts ? Cs.nearInteractionPickingInfo : new Fs.c;
-              else if (ts !== this.utilityLayerScene && Cs.originalPickingInfo) ks = Cs.originalPickingInfo;
-              else {
-                let os = null;
-                this._renderCamera && (os = ts._activeCamera, ts._activeCamera = this._renderCamera, Cs.ray = null), ks = Cs.ray ? ts.pickWithRay(Cs.ray) : ts.Uq(ss.pointerX, ss.pointerY), os && (ts._activeCamera = os)
-              }
-              return ks
-            },
-            os = ks(this.utilityLayerScene);
-          if (!Cs.ray && os && (Cs.ray = os.ray), Cs.originalPickingInfo?.aimTransform && os && (os.aimTransform = Cs.originalPickingInfo.aimTransform, os.gripTransform = Cs.originalPickingInfo.gripTransform), this.utilityLayerScene.onPrePointerObservable.notifyObservers(Cs), this.onlyCheckPointerDownEvents && Cs.type != as.c.POINTERDOWN) return Cs.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new as.h(Cs.type, Cs.event, os), Cs.type), void(Cs.type === as.c.POINTERUP && this._pointerCaptures[ts.pointerId] && (this._pointerCaptures[ts.pointerId] = !1));
-          if (this.utilityLayerScene.autoClearDepthAndStencil || this.pickUtilitySceneFirst) os && os.hit && (Cs.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new as.h(Cs.type, Cs.event, os), Cs.type), Cs.skipOnPointerObservable = !0);
-          else {
-            const ts = ks(ss),
-              Es = Cs.event;
-            ts && os && (0 === os.distance && ts.pickedMesh ? this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(ts.pickedMesh) ? (this._notifyObservers(Cs, ts, Es), Cs.skipOnPointerObservable = !0) : Cs.type === as.c.POINTERDOWN ? (this._pointerCaptures[Es.pointerId] = !0, this._notifyObservers(Cs, ts, Es)) : Cs.type !== as.c.POINTERMOVE && Cs.type !== as.c.POINTERUP || (this._lastPointerEvents[Es.pointerId] && (this.onPointerOutObservable.notifyObservers(Es.pointerId), delete this._lastPointerEvents[Es.pointerId]), this._notifyObservers(Cs, ts, Es)) : !this._pointerCaptures[Es.pointerId] && (os.distance < ts.distance || 0 === ts.distance) ? (this._notifyObservers(Cs, os, Es), Cs.skipOnPointerObservable || (Cs.skipOnPointerObservable = os.distance > 0)) : !this._pointerCaptures[Es.pointerId] && os.distance >= ts.distance && (this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(ts.pickedMesh) ? (this._notifyObservers(Cs, ts, Es), Cs.skipOnPointerObservable = !0) : (Cs.type !== as.c.POINTERMOVE && Cs.type !== as.c.POINTERUP || this._lastPointerEvents[Es.pointerId] && (this.onPointerOutObservable.notifyObservers(Es.pointerId), delete this._lastPointerEvents[Es.pointerId]), this._notifyObservers(Cs, os, Es))), Cs.type === as.c.POINTERUP && this._pointerCaptures[Es.pointerId] && (this._pointerCaptures[Es.pointerId] = !1))
-          }
-        })), this._originalPointerObserver && ss.onPrePointerObservable.makeObserverTopPriority(this._originalPointerObserver)), this.utilityLayerScene.autoClear = !1, ts || (this._afterRenderObserver = this.originalScene.onAfterRenderCameraObservable.add((ss => {
-          this.shouldRender && ss == this.getRenderCamera() && this.render()
-        }))), this._sceneDisposeObserver = this.originalScene.mY.add((() => {
-          this.dispose()
-        })), this._updateCamera()
-      }
-      _notifyObservers(ss, Cs, ts) {
-        ss.skipOnPointerObservable || (this.utilityLayerScene.onPointerObservable.notifyObservers(new as.h(ss.type, ss.event, Cs), ss.type), this._lastPointerEvents[ts.pointerId] = !0)
-      }
-      render() {
-        if (this._updateCamera(), this.utilityLayerScene.activeCamera) {
-          const ss = this.utilityLayerScene.activeCamera.JY(),
-            Cs = this.utilityLayerScene.activeCamera;
-          Cs._scene = this.utilityLayerScene, Cs.leftCamera && (Cs.leftCamera._scene = this.utilityLayerScene), Cs.rightCamera && (Cs.rightCamera._scene = this.utilityLayerScene), this.utilityLayerScene.render(!1), Cs._scene = ss, Cs.leftCamera && (Cs.leftCamera._scene = ss), Cs.rightCamera && (Cs.rightCamera._scene = ss)
+      getRowToRef(bb, Lb) {
+        if (bb >= 0 && bb <= 3) {
+          const Qb = 4 * bb;
+          Lb.x = this._m[Qb + 0], Lb.y = this._m[Qb + 1], Lb.z = this._m[Qb + 2], Lb.w = this._m[Qb + 3]
         }
+        return Lb
       }
-      dispose() {
-        this.onPointerOutObservable.clear(), this._afterRenderObserver && this.originalScene.onAfterRenderCameraObservable.remove(this._afterRenderObserver), this._sceneDisposeObserver && this.originalScene.mY.remove(this._sceneDisposeObserver), this._originalPointerObserver && this.originalScene.onPrePointerObservable.remove(this._originalPointerObserver), this.utilityLayerScene.dispose()
+      setRow(bb, Lb) {
+        return this.setRowFromFloats(bb, Lb.x, Lb.y, Lb.z, Lb.w)
       }
-      _updateCamera() {
-        this.utilityLayerScene.cameraToUseForPointers = this.getRenderCamera(), this.utilityLayerScene.activeCamera = this.getRenderCamera()
+      transpose() {
+        const bb = new Tb;
+        return Tb.TransposeToRef(this, bb), bb
+      }
+      transposeToRef(bb) {
+        return Tb.TransposeToRef(this, bb), bb
+      }
+      setRowFromFloats(bb, Lb, Qb, Yb, Vb) {
+        if (bb < 0 || bb > 3) return this;
+        const Hb = 4 * bb;
+        return this._m[Hb + 0] = Lb, this._m[Hb + 1] = Qb, this._m[Hb + 2] = Yb, this._m[Hb + 3] = Vb, this.markAsUpdated(), this
+      }
+      scale(bb) {
+        const Lb = new Tb;
+        return this.scaleToRef(bb, Lb), Lb
+      }
+      scaleToRef(bb, Lb) {
+        for (let Qb = 0; Qb < 16; Qb++) Lb._m[Qb] = this._m[Qb] * bb;
+        return Lb.markAsUpdated(), Lb
+      }
+      scaleAndAddToRef(bb, Lb) {
+        for (let Qb = 0; Qb < 16; Qb++) Lb._m[Qb] += this._m[Qb] * bb;
+        return Lb.markAsUpdated(), Lb
+      }
+      scaleInPlace(bb) {
+        const Lb = this._m;
+        for (let Qb = 0; Qb < 16; Qb++) Lb[Qb] *= bb;
+        return this.markAsUpdated(), this
+      }
+      toNormalMatrix(bb) {
+        const Lb = kb.Matrix[0];
+        this.invertToRef(Lb), Lb.transposeToRef(bb);
+        const Qb = bb._m;
+        return Tb.FromValuesToRef(Qb[0], Qb[1], Qb[2], 0, Qb[4], Qb[5], Qb[6], 0, Qb[8], Qb[9], Qb[10], 0, 0, 0, 0, 1, bb), bb
+      }
+      getRotationMatrix() {
+        const bb = new Tb;
+        return this.getRotationMatrixToRef(bb), bb
+      }
+      getRotationMatrixToRef(bb) {
+        const Lb = kb.jG[0];
+        if (!this.decompose(Lb)) return Tb.IdentityToRef(bb), bb;
+        const Qb = this._m,
+          Yb = 1 / Lb._x,
+          Vb = 1 / Lb._y,
+          Hb = 1 / Lb._z;
+        return Tb.FromValuesToRef(Qb[0] * Yb, Qb[1] * Yb, Qb[2] * Yb, 0, Qb[4] * Vb, Qb[5] * Vb, Qb[6] * Vb, 0, Qb[8] * Hb, Qb[9] * Hb, Qb[10] * Hb, 0, 0, 0, 0, 1, bb), bb
+      }
+      toggleModelMatrixHandInPlace() {
+        const bb = this._m;
+        return bb[2] *= -1, bb[6] *= -1, bb[8] *= -1, bb[9] *= -1, bb[14] *= -1, this.markAsUpdated(), this
+      }
+      toggleProjectionMatrixHandInPlace() {
+        const bb = this._m;
+        return bb[8] *= -1, bb[9] *= -1, bb[10] *= -1, bb[11] *= -1, this.markAsUpdated(), this
+      }
+      _convertProjectionToHalfZRangeInPlace() {
+        return this.multiplyToRef(ab, this), this
+      }
+      static FromArray(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const Qb = new Tb;
+        return Tb.FromArrayToRef(bb, Lb, Qb), Qb
+      }
+      static FromArrayToRef(bb, Lb, Qb) {
+        for (let Yb = 0; Yb < 16; Yb++) Qb._m[Yb] = bb[Yb + Lb];
+        return Qb.markAsUpdated(), Qb
+      }
+      static FromFloat32ArrayToRefScaled(bb, Lb, Qb, Yb) {
+        return Yb._m[0] = bb[0 + Lb] * Qb, Yb._m[1] = bb[1 + Lb] * Qb, Yb._m[2] = bb[2 + Lb] * Qb, Yb._m[3] = bb[3 + Lb] * Qb, Yb._m[4] = bb[4 + Lb] * Qb, Yb._m[5] = bb[5 + Lb] * Qb, Yb._m[6] = bb[6 + Lb] * Qb, Yb._m[7] = bb[7 + Lb] * Qb, Yb._m[8] = bb[8 + Lb] * Qb, Yb._m[9] = bb[9 + Lb] * Qb, Yb._m[10] = bb[10 + Lb] * Qb, Yb._m[11] = bb[11 + Lb] * Qb, Yb._m[12] = bb[12 + Lb] * Qb, Yb._m[13] = bb[13 + Lb] * Qb, Yb._m[14] = bb[14 + Lb] * Qb, Yb._m[15] = bb[15 + Lb] * Qb, Yb.markAsUpdated(), Yb
+      }
+      static get IdentityReadOnly() {
+        return Tb._IdentityReadOnly
+      }
+      static FromValuesToRef(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab, Fb, wb, Xb, Gb, Tb, kb) {
+        const ib = kb._m;
+        ib[0] = bb, ib[1] = Lb, ib[2] = Qb, ib[3] = Yb, ib[4] = Vb, ib[5] = Hb, ib[6] = Sb, ib[7] = rb, ib[8] = fb, ib[9] = mb, ib[10] = Ab, ib[11] = Fb, ib[12] = wb, ib[13] = Xb, ib[14] = Gb, ib[15] = Tb, kb.markAsUpdated()
+      }
+      static FromValues(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab, Fb, wb, Xb, Gb, kb) {
+        const ib = new Tb,
+          ab = ib._m;
+        return ab[0] = bb, ab[1] = Lb, ab[2] = Qb, ab[3] = Yb, ab[4] = Vb, ab[5] = Hb, ab[6] = Sb, ab[7] = rb, ab[8] = fb, ab[9] = mb, ab[10] = Ab, ab[11] = Fb, ab[12] = wb, ab[13] = Xb, ab[14] = Gb, ab[15] = kb, ib.markAsUpdated(), ib
+      }
+      static Compose(bb, Lb, Qb) {
+        const Yb = new Tb;
+        return Tb.ComposeToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static ComposeToRef(bb, Lb, Qb, Yb) {
+        const Vb = Yb._m,
+          Hb = Lb._x,
+          Sb = Lb._y,
+          rb = Lb._z,
+          fb = Lb._w,
+          mb = Hb + Hb,
+          Ab = Sb + Sb,
+          Fb = rb + rb,
+          wb = Hb * mb,
+          Xb = Hb * Ab,
+          Gb = Hb * Fb,
+          Tb = Sb * Ab,
+          kb = Sb * Fb,
+          ib = rb * Fb,
+          ab = fb * mb,
+          lb = fb * Ab,
+          Nb = fb * Fb,
+          sb = bb._x,
+          xb = bb._y,
+          zb = bb._z;
+        return Vb[0] = (1 - (Tb + ib)) * sb, Vb[1] = (Xb + Nb) * sb, Vb[2] = (Gb - lb) * sb, Vb[3] = 0, Vb[4] = (Xb - Nb) * xb, Vb[5] = (1 - (wb + ib)) * xb, Vb[6] = (kb + ab) * xb, Vb[7] = 0, Vb[8] = (Gb + lb) * zb, Vb[9] = (kb - ab) * zb, Vb[10] = (1 - (wb + Tb)) * zb, Vb[11] = 0, Vb[12] = Qb._x, Vb[13] = Qb._y, Vb[14] = Qb._z, Vb[15] = 1, Yb.markAsUpdated(), Yb
+      }
+      static Identity() {
+        const bb = Tb.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+        return bb._updateIdentityStatus(!0), bb
+      }
+      static IdentityToRef(bb) {
+        return Tb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, bb), bb._updateIdentityStatus(!0), bb
+      }
+      static Zero() {
+        const bb = Tb.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+        return bb._updateIdentityStatus(!1), bb
+      }
+      static RotationX(bb) {
+        const Lb = new Tb;
+        return Tb.RotationXToRef(bb, Lb), Lb
+      }
+      static Invert(bb) {
+        const Lb = new Tb;
+        return bb.invertToRef(Lb), Lb
+      }
+      static RotationXToRef(bb, Lb) {
+        const Qb = Math.sin(bb),
+          Yb = Math.cos(bb);
+        return Tb.FromValuesToRef(1, 0, 0, 0, 0, Yb, Qb, 0, 0, -Qb, Yb, 0, 0, 0, 0, 1, Lb), Lb._updateIdentityStatus(1 === Yb && 0 === Qb), Lb
+      }
+      static RotationY(bb) {
+        const Lb = new Tb;
+        return Tb.RotationYToRef(bb, Lb), Lb
+      }
+      static RotationYToRef(bb, Lb) {
+        const Qb = Math.sin(bb),
+          Yb = Math.cos(bb);
+        return Tb.FromValuesToRef(Yb, 0, -Qb, 0, 0, 1, 0, 0, Qb, 0, Yb, 0, 0, 0, 0, 1, Lb), Lb._updateIdentityStatus(1 === Yb && 0 === Qb), Lb
+      }
+      static RotationZ(bb) {
+        const Lb = new Tb;
+        return Tb.RotationZToRef(bb, Lb), Lb
+      }
+      static RotationZToRef(bb, Lb) {
+        const Qb = Math.sin(bb),
+          Yb = Math.cos(bb);
+        return Tb.FromValuesToRef(Yb, Qb, 0, 0, -Qb, Yb, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, Lb), Lb._updateIdentityStatus(1 === Yb && 0 === Qb), Lb
+      }
+      static RotationAxis(bb, Lb) {
+        const Qb = new Tb;
+        return Tb.RotationAxisToRef(bb, Lb, Qb), Qb
+      }
+      static RotationAxisToRef(bb, Lb, Qb) {
+        const Yb = Math.sin(-Lb),
+          Vb = Math.cos(-Lb),
+          Hb = 1 - Vb;
+        bb = bb.normalizeToRef(kb.jG[0]);
+        const Sb = Qb._m;
+        return Sb[0] = bb._x * bb._x * Hb + Vb, Sb[1] = bb._x * bb._y * Hb - bb._z * Yb, Sb[2] = bb._x * bb._z * Hb + bb._y * Yb, Sb[3] = 0, Sb[4] = bb._y * bb._x * Hb + bb._z * Yb, Sb[5] = bb._y * bb._y * Hb + Vb, Sb[6] = bb._y * bb._z * Hb - bb._x * Yb, Sb[7] = 0, Sb[8] = bb._z * bb._x * Hb - bb._y * Yb, Sb[9] = bb._z * bb._y * Hb + bb._x * Yb, Sb[10] = bb._z * bb._z * Hb + Vb, Sb[11] = 0, Sb[12] = 0, Sb[13] = 0, Sb[14] = 0, Sb[15] = 1, Qb.markAsUpdated(), Qb
+      }
+      static RotationAlignToRef(bb, Lb, Qb) {
+        let Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const Hb = wb.Dot(Lb, bb),
+          Sb = Qb._m;
+        if (Hb < -1 + Yb.b) Sb[0] = -1, Sb[1] = 0, Sb[2] = 0, Sb[3] = 0, Sb[4] = 0, Sb[5] = Vb ? 1 : -1, Sb[6] = 0, Sb[7] = 0, Sb[8] = 0, Sb[9] = 0, Sb[10] = Vb ? -1 : 1, Sb[11] = 0;
+        else {
+          const Qb = wb.Cross(Lb, bb),
+            Yb = 1 / (1 + Hb);
+          Sb[0] = Qb._x * Qb._x * Yb + Hb, Sb[1] = Qb._y * Qb._x * Yb - Qb._z, Sb[2] = Qb._z * Qb._x * Yb + Qb._y, Sb[3] = 0, Sb[4] = Qb._x * Qb._y * Yb + Qb._z, Sb[5] = Qb._y * Qb._y * Yb + Hb, Sb[6] = Qb._z * Qb._y * Yb - Qb._x, Sb[7] = 0, Sb[8] = Qb._x * Qb._z * Yb - Qb._y, Sb[9] = Qb._y * Qb._z * Yb + Qb._x, Sb[10] = Qb._z * Qb._z * Yb + Hb, Sb[11] = 0
+        }
+        return Sb[12] = 0, Sb[13] = 0, Sb[14] = 0, Sb[15] = 1, Qb.markAsUpdated(), Qb
+      }
+      static RotationYawPitchRoll(bb, Lb, Qb) {
+        const Yb = new Tb;
+        return Tb.RotationYawPitchRollToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static RotationYawPitchRollToRef(bb, Lb, Qb, Yb) {
+        return Gb.RotationYawPitchRollToRef(bb, Lb, Qb, kb.Quaternion[0]), kb.Quaternion[0].toRotationMatrix(Yb), Yb
+      }
+      static Scaling(bb, Lb, Qb) {
+        const Yb = new Tb;
+        return Tb.ScalingToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static ScalingToRef(bb, Lb, Qb, Yb) {
+        return Tb.FromValuesToRef(bb, 0, 0, 0, 0, Lb, 0, 0, 0, 0, Qb, 0, 0, 0, 0, 1, Yb), Yb._updateIdentityStatus(1 === bb && 1 === Lb && 1 === Qb), Yb
+      }
+      static Translation(bb, Lb, Qb) {
+        const Yb = new Tb;
+        return Tb.TranslationToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static TranslationToRef(bb, Lb, Qb, Yb) {
+        return Tb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, bb, Lb, Qb, 1, Yb), Yb._updateIdentityStatus(0 === bb && 0 === Lb && 0 === Qb), Yb
+      }
+      static Lerp(bb, Lb, Qb) {
+        const Yb = new Tb;
+        return Tb.LerpToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static LerpToRef(bb, Lb, Qb, Yb) {
+        const Vb = Yb._m,
+          Hb = bb.m,
+          Sb = Lb.m;
+        for (let rb = 0; rb < 16; rb++) Vb[rb] = Hb[rb] * (1 - Qb) + Sb[rb] * Qb;
+        return Yb.markAsUpdated(), Yb
+      }
+      static DecomposeLerp(bb, Lb, Qb) {
+        const Yb = new Tb;
+        return Tb.DecomposeLerpToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static DecomposeLerpToRef(bb, Lb, Qb, Yb) {
+        const Vb = kb.jG[0],
+          Hb = kb.Quaternion[0],
+          Sb = kb.jG[1];
+        bb.decompose(Vb, Hb, Sb);
+        const rb = kb.jG[2],
+          fb = kb.Quaternion[1],
+          mb = kb.jG[3];
+        Lb.decompose(rb, fb, mb);
+        const Ab = kb.jG[4];
+        wb.LerpToRef(Vb, rb, Qb, Ab);
+        const Fb = kb.Quaternion[2];
+        Gb.SlerpToRef(Hb, fb, Qb, Fb);
+        const Xb = kb.jG[5];
+        return wb.LerpToRef(Sb, mb, Qb, Xb), Tb.ComposeToRef(Ab, Fb, Xb, Yb), Yb
+      }
+      static LookAtLH(bb, Lb, Qb) {
+        const Yb = new Tb;
+        return Tb.LookAtLHToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static LookAtLHToRef(bb, Lb, Qb, Yb) {
+        const Vb = kb.jG[0],
+          Hb = kb.jG[1],
+          Sb = kb.jG[2];
+        Lb.subtractToRef(bb, Sb), Sb.normalize(), wb.CrossToRef(Qb, Sb, Vb);
+        const rb = Vb.lengthSquared();
+        0 === rb ? Vb.x = 1 : Vb.normalizeFromLength(Math.sqrt(rb)), wb.CrossToRef(Sb, Vb, Hb), Hb.normalize();
+        const fb = -wb.Dot(Vb, bb),
+          mb = -wb.Dot(Hb, bb),
+          Ab = -wb.Dot(Sb, bb);
+        return Tb.FromValuesToRef(Vb._x, Hb._x, Sb._x, 0, Vb._y, Hb._y, Sb._y, 0, Vb._z, Hb._z, Sb._z, 0, fb, mb, Ab, 1, Yb), Yb
+      }
+      static LookAtRH(bb, Lb, Qb) {
+        const Yb = new Tb;
+        return Tb.LookAtRHToRef(bb, Lb, Qb, Yb), Yb
+      }
+      static LookAtRHToRef(bb, Lb, Qb, Yb) {
+        const Vb = kb.jG[0],
+          Hb = kb.jG[1],
+          Sb = kb.jG[2];
+        bb.subtractToRef(Lb, Sb), Sb.normalize(), wb.CrossToRef(Qb, Sb, Vb);
+        const rb = Vb.lengthSquared();
+        0 === rb ? Vb.x = 1 : Vb.normalizeFromLength(Math.sqrt(rb)), wb.CrossToRef(Sb, Vb, Hb), Hb.normalize();
+        const fb = -wb.Dot(Vb, bb),
+          mb = -wb.Dot(Hb, bb),
+          Ab = -wb.Dot(Sb, bb);
+        return Tb.FromValuesToRef(Vb._x, Hb._x, Sb._x, 0, Vb._y, Hb._y, Sb._y, 0, Vb._z, Hb._z, Sb._z, 0, fb, mb, Ab, 1, Yb), Yb
+      }
+      static LookDirectionLH(bb, Lb) {
+        const Qb = new Tb;
+        return Tb.LookDirectionLHToRef(bb, Lb, Qb), Qb
+      }
+      static LookDirectionLHToRef(bb, Lb, Qb) {
+        const Yb = kb.jG[0];
+        Yb.qD(bb), Yb.scaleInPlace(-1);
+        const Vb = kb.jG[1];
+        return wb.CrossToRef(Lb, Yb, Vb), Tb.FromValuesToRef(Vb._x, Vb._y, Vb._z, 0, Lb._x, Lb._y, Lb._z, 0, Yb._x, Yb._y, Yb._z, 0, 0, 0, 0, 1, Qb), Qb
+      }
+      static LookDirectionRH(bb, Lb) {
+        const Qb = new Tb;
+        return Tb.LookDirectionRHToRef(bb, Lb, Qb), Qb
+      }
+      static LookDirectionRHToRef(bb, Lb, Qb) {
+        const Yb = kb.jG[2];
+        return wb.CrossToRef(Lb, bb, Yb), Tb.FromValuesToRef(Yb._x, Yb._y, Yb._z, 0, Lb._x, Lb._y, Lb._z, 0, bb._x, bb._y, bb._z, 0, 0, 0, 0, 1, Qb), Qb
+      }
+      static OrthoLH(bb, Lb, Qb, Yb, Vb) {
+        const Hb = new Tb;
+        return Tb.OrthoLHToRef(bb, Lb, Qb, Yb, Hb, Vb), Hb
+      }
+      static OrthoLHToRef(bb, Lb, Qb, Yb, Vb, Hb) {
+        const Sb = 2 / bb,
+          rb = 2 / Lb,
+          fb = 2 / (Yb - Qb),
+          mb = -(Yb + Qb) / (Yb - Qb);
+        return Tb.FromValuesToRef(Sb, 0, 0, 0, 0, rb, 0, 0, 0, 0, fb, 0, 0, 0, mb, 1, Vb), Hb && Vb.multiplyToRef(ab, Vb), Vb._updateIdentityStatus(1 === Sb && 1 === rb && 1 === fb && 0 === mb), Vb
+      }
+      static OrthoOffCenterLH(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
+        const rb = new Tb;
+        return Tb.OrthoOffCenterLHToRef(bb, Lb, Qb, Yb, Vb, Hb, rb, Sb), rb
+      }
+      static OrthoOffCenterLHToRef(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb) {
+        const fb = 2 / (Lb - bb),
+          mb = 2 / (Yb - Qb),
+          Ab = 2 / (Hb - Vb),
+          Fb = -(Hb + Vb) / (Hb - Vb),
+          wb = (bb + Lb) / (bb - Lb),
+          Xb = (Yb + Qb) / (Qb - Yb);
+        return Tb.FromValuesToRef(fb, 0, 0, 0, 0, mb, 0, 0, 0, 0, Ab, 0, wb, Xb, Fb, 1, Sb), rb && Sb.multiplyToRef(ab, Sb), Sb.markAsUpdated(), Sb
+      }
+      static ObliqueOffCenterLHToRef(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab) {
+        const Fb = -Sb * Math.cos(rb),
+          wb = -Sb * Math.sin(rb);
+        return Tb.TranslationToRef(0, 0, -fb, kb.Matrix[1]), Tb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Fb, wb, 1, 0, 0, 0, 0, 1, kb.Matrix[0]), kb.Matrix[1].multiplyToRef(kb.Matrix[0], kb.Matrix[0]), Tb.TranslationToRef(0, 0, fb, kb.Matrix[1]), kb.Matrix[0].multiplyToRef(kb.Matrix[1], kb.Matrix[0]), Tb.OrthoOffCenterLHToRef(bb, Lb, Qb, Yb, Vb, Hb, mb, Ab), kb.Matrix[0].multiplyToRef(mb, mb), mb
+      }
+      static OrthoOffCenterRH(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
+        const rb = new Tb;
+        return Tb.OrthoOffCenterRHToRef(bb, Lb, Qb, Yb, Vb, Hb, rb, Sb), rb
+      }
+      static OrthoOffCenterRHToRef(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb) {
+        return Tb.OrthoOffCenterLHToRef(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb), Sb._m[10] *= -1, Sb
+      }
+      static ObliqueOffCenterRHToRef(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab) {
+        const Fb = Sb * Math.cos(rb),
+          wb = Sb * Math.sin(rb);
+        return Tb.TranslationToRef(0, 0, fb, kb.Matrix[1]), Tb.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Fb, wb, 1, 0, 0, 0, 0, 1, kb.Matrix[0]), kb.Matrix[1].multiplyToRef(kb.Matrix[0], kb.Matrix[0]), Tb.TranslationToRef(0, 0, -fb, kb.Matrix[1]), kb.Matrix[0].multiplyToRef(kb.Matrix[1], kb.Matrix[0]), Tb.OrthoOffCenterRHToRef(bb, Lb, Qb, Yb, Vb, Hb, mb, Ab), kb.Matrix[0].multiplyToRef(mb, mb), mb
+      }
+      static PerspectiveLH(bb, Lb, Qb, Yb, Vb) {
+        let Hb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const Sb = new Tb,
+          rb = 2 * Qb / bb,
+          fb = 2 * Qb / Lb,
+          mb = (Yb + Qb) / (Yb - Qb),
+          Ab = -2 * Yb * Qb / (Yb - Qb),
+          Fb = Math.tan(Hb);
+        return Tb.FromValuesToRef(rb, 0, 0, 0, 0, fb, 0, Fb, 0, 0, mb, 1, 0, 0, Ab, 0, Sb), Vb && Sb.multiplyToRef(ab, Sb), Sb._updateIdentityStatus(!1), Sb
+      }
+      static PerspectiveFovLH(bb, Lb, Qb, Yb, Vb) {
+        let Hb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Sb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const rb = new Tb;
+        return Tb.PerspectiveFovLHToRef(bb, Lb, Qb, Yb, rb, !0, Vb, Hb, Sb), rb
+      }
+      static PerspectiveFovLHToRef(bb, Lb, Qb, Yb, Vb) {
+        let Hb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Sb = arguments.length > 6 ? arguments[6] : void 0,
+          rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          fb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const mb = Qb,
+          Ab = Yb,
+          Fb = 1 / Math.tan(.5 * bb),
+          wb = Hb ? Fb / Lb : Fb,
+          Xb = Hb ? Fb : Fb * Lb,
+          Gb = fb && 0 === mb ? -1 : 0 !== Ab ? (Ab + mb) / (Ab - mb) : 1,
+          kb = fb && 0 === mb ? 2 * Ab : 0 !== Ab ? -2 * Ab * mb / (Ab - mb) : -2 * mb,
+          ib = Math.tan(rb);
+        return Tb.FromValuesToRef(wb, 0, 0, 0, 0, Xb, 0, ib, 0, 0, Gb, 1, 0, 0, kb, 0, Vb), Sb && Vb.multiplyToRef(ab, Vb), Vb._updateIdentityStatus(!1), Vb
+      }
+      static PerspectiveFovReverseLHToRef(bb, Lb, Qb, Yb, Vb) {
+        let Hb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Sb = arguments.length > 6 ? arguments[6] : void 0,
+          rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const fb = 1 / Math.tan(.5 * bb),
+          mb = Hb ? fb / Lb : fb,
+          Ab = Hb ? fb : fb * Lb,
+          Fb = Math.tan(rb);
+        return Tb.FromValuesToRef(mb, 0, 0, 0, 0, Ab, 0, Fb, 0, 0, -Qb, 1, 0, 0, 1, 0, Vb), Sb && Vb.multiplyToRef(ab, Vb), Vb._updateIdentityStatus(!1), Vb
+      }
+      static PerspectiveFovRH(bb, Lb, Qb, Yb, Vb) {
+        let Hb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Sb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const rb = new Tb;
+        return Tb.PerspectiveFovRHToRef(bb, Lb, Qb, Yb, rb, !0, Vb, Hb, Sb), rb
+      }
+      static PerspectiveFovRHToRef(bb, Lb, Qb, Yb, Vb) {
+        let Hb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Sb = arguments.length > 6 ? arguments[6] : void 0,
+          rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          fb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const mb = Qb,
+          Ab = Yb,
+          Fb = 1 / Math.tan(.5 * bb),
+          wb = Hb ? Fb / Lb : Fb,
+          Xb = Hb ? Fb : Fb * Lb,
+          Gb = fb && 0 === mb ? 1 : 0 !== Ab ? -(Ab + mb) / (Ab - mb) : -1,
+          kb = fb && 0 === mb ? 2 * Ab : 0 !== Ab ? -2 * Ab * mb / (Ab - mb) : -2 * mb,
+          ib = Math.tan(rb);
+        return Tb.FromValuesToRef(wb, 0, 0, 0, 0, Xb, 0, ib, 0, 0, Gb, -1, 0, 0, kb, 0, Vb), Sb && Vb.multiplyToRef(ab, Vb), Vb._updateIdentityStatus(!1), Vb
+      }
+      static PerspectiveFovReverseRHToRef(bb, Lb, Qb, Yb, Vb) {
+        let Hb = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Sb = arguments.length > 6 ? arguments[6] : void 0,
+          rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const fb = 1 / Math.tan(.5 * bb),
+          mb = Hb ? fb / Lb : fb,
+          Ab = Hb ? fb : fb * Lb,
+          Fb = Math.tan(rb);
+        return Tb.FromValuesToRef(mb, 0, 0, 0, 0, Ab, 0, Fb, 0, 0, -Qb, -1, 0, 0, -1, 0, Vb), Sb && Vb.multiplyToRef(ab, Vb), Vb._updateIdentityStatus(!1), Vb
+      }
+      static GetFinalMatrix(bb, Lb, Qb, Yb, Vb, Hb) {
+        const Sb = bb.width,
+          rb = bb.height,
+          fb = bb.x,
+          mb = bb.y,
+          Ab = Tb.FromValues(Sb / 2, 0, 0, 0, 0, -rb / 2, 0, 0, 0, 0, Hb - Vb, 0, fb + Sb / 2, rb / 2 + mb, Vb, 1),
+          Fb = new Tb;
+        return Lb.multiplyToRef(Qb, Fb), Fb.multiplyToRef(Yb, Fb), Fb.multiplyToRef(Ab, Fb)
+      }
+      static GetAsMatrix2x2(bb) {
+        const Lb = bb.m,
+          Qb = [Lb[0], Lb[1], Lb[4], Lb[5]];
+        return Hb.d.MatrixUse64Bits ? Qb : new Float32Array(Qb)
+      }
+      static GetAsMatrix3x3(bb) {
+        const Lb = bb.m,
+          Qb = [Lb[0], Lb[1], Lb[2], Lb[4], Lb[5], Lb[6], Lb[8], Lb[9], Lb[10]];
+        return Hb.d.MatrixUse64Bits ? Qb : new Float32Array(Qb)
+      }
+      static Transpose(bb) {
+        const Lb = new Tb;
+        return Tb.TransposeToRef(bb, Lb), Lb
+      }
+      static TransposeToRef(bb, Lb) {
+        const Qb = bb.m,
+          Yb = Qb[0],
+          Vb = Qb[4],
+          Hb = Qb[8],
+          Sb = Qb[12],
+          rb = Qb[1],
+          fb = Qb[5],
+          mb = Qb[9],
+          Ab = Qb[13],
+          Fb = Qb[2],
+          wb = Qb[6],
+          Xb = Qb[10],
+          Gb = Qb[14],
+          Tb = Qb[3],
+          kb = Qb[7],
+          ib = Qb[11],
+          ab = Qb[15],
+          lb = Lb._m;
+        return lb[0] = Yb, lb[1] = Vb, lb[2] = Hb, lb[3] = Sb, lb[4] = rb, lb[5] = fb, lb[6] = mb, lb[7] = Ab, lb[8] = Fb, lb[9] = wb, lb[10] = Xb, lb[11] = Gb, lb[12] = Tb, lb[13] = kb, lb[14] = ib, lb[15] = ab, Lb.markAsUpdated(), Lb._updateIdentityStatus(bb._isIdentity, bb._isIdentityDirty), Lb
+      }
+      static Reflection(bb) {
+        const Lb = new Tb;
+        return Tb.ReflectionToRef(bb, Lb), Lb
+      }
+      static ReflectionToRef(bb, Lb) {
+        bb.normalize();
+        const Qb = bb.normal.x,
+          Yb = bb.normal.y,
+          Vb = bb.normal.z,
+          Hb = -2 * Qb,
+          Sb = -2 * Yb,
+          rb = -2 * Vb;
+        return Tb.FromValuesToRef(Hb * Qb + 1, Sb * Qb, rb * Qb, 0, Hb * Yb, Sb * Yb + 1, rb * Yb, 0, Hb * Vb, Sb * Vb, rb * Vb + 1, 0, Hb * bb.d, Sb * bb.d, rb * bb.d, 1, Lb), Lb
+      }
+      static FromXYZAxesToRef(bb, Lb, Qb, Yb) {
+        return Tb.FromValuesToRef(bb._x, bb._y, bb._z, 0, Lb._x, Lb._y, Lb._z, 0, Qb._x, Qb._y, Qb._z, 0, 0, 0, 0, 1, Yb), Yb
+      }
+      static FromQuaternionToRef(bb, Lb) {
+        const Qb = bb._x * bb._x,
+          Yb = bb._y * bb._y,
+          Vb = bb._z * bb._z,
+          Hb = bb._x * bb._y,
+          Sb = bb._z * bb._w,
+          rb = bb._z * bb._x,
+          fb = bb._y * bb._w,
+          mb = bb._y * bb._z,
+          Ab = bb._x * bb._w;
+        return Lb._m[0] = 1 - 2 * (Yb + Vb), Lb._m[1] = 2 * (Hb + Sb), Lb._m[2] = 2 * (rb - fb), Lb._m[3] = 0, Lb._m[4] = 2 * (Hb - Sb), Lb._m[5] = 1 - 2 * (Vb + Qb), Lb._m[6] = 2 * (mb + Ab), Lb._m[7] = 0, Lb._m[8] = 2 * (rb + fb), Lb._m[9] = 2 * (mb - Ab), Lb._m[10] = 1 - 2 * (Yb + Qb), Lb._m[11] = 0, Lb._m[12] = 0, Lb._m[13] = 0, Lb._m[14] = 0, Lb._m[15] = 1, Lb.markAsUpdated(), Lb
       }
     }
-    cs._DefaultUtilityLayer = null, cs._DefaultKeepDepthUtilityLayer = null;
-    const Ks = {
-      FindMainCamera: function(ss) {
-        return ss.findMainCamera()
-      },
-      FindMainObjectRenderer: function(ss) {
-        return ss.findMainObjectRenderer()
-      },
-      CreateUtilityLayerRenderer: function(ss) {
-        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const ts = ss.fT,
-          ks = new cs(ts, Cs, !0);
-        ks.utilityLayerScene.activeCamera = ts.activeCamera;
-        let os = Ks.FindMainCamera(ts.frameGraph);
-        !os && ts.cameras.length > 0 && (os = ts.cameras[0]), os && (ks.setRenderCamera(os), ks.utilityLayerScene.activeCamera = os);
-        const Es = ts.onAfterRenderObservable.add((() => {
-          ks.render()
-        }));
-        return ks.utilityLayerScene.mY.addOnce((() => {
-          ts.onAfterRenderObservable.remove(Es)
-        })), ks
-      }
-    };
-    let Rs = null;
+    Tb._IdentityReadOnly = Tb.Identity();
+    class kb {}
+    kb.jG = (0, Vb.c)(11, wb.Zero), kb.Matrix = (0, Vb.c)(2, Tb.Identity), kb.Quaternion = (0, Vb.c)(3, Gb.Zero);
+    class ib {}
+    ib.Vector2 = (0, Vb.c)(3, Fb.Zero), ib.jG = (0, Vb.c)(13, wb.Zero), ib.Vector4 = (0, Vb.c)(3, Xb.Zero), ib.Quaternion = (0, Vb.c)(3, Gb.Zero), ib.Matrix = (0, Vb.c)(8, Tb.Identity);
+    const ab = Tb.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
+    let lb = !1;
 
-    function Ls(ss, Cs, ts, ks) {
-      let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Ps = arguments.length > 6 ? arguments[6] : void 0,
-        Os = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        zs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-      const {
-        height: hs,
-        width: ps
-      } = rs(ss, Cs, ts);
-      if (!hs || !ps) return void Ds.e.Error("Invalid 'size' parameter !");
-      const xs = Cs.JY();
-      let fs = xs.activeCamera !== Cs;
-      if (xs.frameGraph) {
-        const ss = Ks.FindMainObjectRenderer(xs.frameGraph);
-        ss && (fs = ss.camera !== Cs)
+    function Nb() {
+      lb || (lb = !0, Object.defineProperties(Fb.prototype, {
+        dimension: {
+          value: [2]
+        },
+        rank: {
+          value: 1
+        }
+      }), Object.defineProperties(wb.prototype, {
+        dimension: {
+          value: [3]
+        },
+        rank: {
+          value: 1
+        }
+      }), Object.defineProperties(Xb.prototype, {
+        dimension: {
+          value: [4]
+        },
+        rank: {
+          value: 1
+        }
+      }), Object.defineProperties(Gb.prototype, {
+        dimension: {
+          value: [4]
+        },
+        rank: {
+          value: 1
+        }
+      }), Object.defineProperties(Tb.prototype, {
+        dimension: {
+          value: [4, 4]
+        },
+        rank: {
+          value: 2
+        }
+      }), (0, mb.e)("BABYLON.Vector2", Fb), (0, mb.e)("BABYLON.Vector3", wb), (0, mb.e)("BABYLON.Vector4", Xb), (0, mb.e)("BABYLON.Matrix", Tb))
+    }
+  },
+  40655: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb
+    });
+    const Yb = "undefined" !== typeof WeakRef;
+    class Vb {
+      constructor(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Qb = arguments.length > 2 ? arguments[2] : void 0,
+          Yb = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(bb, Lb, Qb, Yb)
       }
-      fs ? ys(ss, Cs, ts, (ss => {
-        if (Es) {
-          const Cs = new Blob([ss]);
-          qs.h.DownloadBlob(Cs), ks && ks("")
-        } else ks && ks(ss)
-      }), os, 1, ss.getCreationOptions().antialias, void 0, void 0, void 0, void 0, Ps) : ss.onEndFrameObservable.addOnce((() => {
-        Rs || (Rs = document.createElement("canvas")), Rs.width = ps, Rs.height = hs;
-        const Cs = Rs.getContext("2d"),
-          ts = ss.getRenderingCanvas();
-        if (!Cs || !ts) return void Ds.e.Error("Failed to create screenshot. Rendering context or rendering canvas is not available.");
-        const fs = ts.width,
-          Hs = ts.height,
-          Ts = Rs.width,
-          Ms = Rs.height,
-          ws = Ts / fs,
-          Xs = Ms / Hs,
-          As = Os ? Math.max(ws, Xs) : Math.min(ws, Xs),
-          Ss = fs * As,
-          us = Hs * As,
-          ns = (Ts - Ss) / 2,
-          vs = (Ms - us) / 2;
-        Cs.save(), Cs.fillStyle = zs ? xs.clearColor.toHexString() : "rgba(0, 0, 0, 0)", Cs.fillRect(0, 0, ps, hs), Cs.restore(), Cs.drawImage(ts, 0, 0, fs, Hs, ns, vs, Ss, us), Es ? (qs.h.EncodeScreenshotCanvasData(Rs, void 0, os, void 0, Ps), ks && ks("")) : qs.h.EncodeScreenshotCanvasData(Rs, ks, os, void 0, Ps)
-      }))
+      initialize(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Qb = arguments.length > 2 ? arguments[2] : void 0,
+          Yb = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = bb, this.skipNextObservers = Lb, this.target = Qb, this.currentTarget = Yb, this
+      }
     }
-    async function gs(ss, Cs, ts) {
-      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        os = arguments.length > 4 ? arguments[4] : void 0,
-        Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Ps = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        Os = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      return await new Promise(((zs, hs) => {
-        Ls(ss, Cs, ts, (ss => {
-          "undefined" !== typeof ss ? zs(ss) : hs(new Error("Data is undefined"))
-        }), ks, Os, os, Es, Ps)
-      }))
+    class Hb {
+      constructor(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = bb, this.mask = Lb, this.scope = Qb, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+      }
+      remove() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(bb)
+      }
     }
-    async function Us(ss, Cs, ts, ks) {
-      let os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        Es = arguments.length > 5 ? arguments[5] : void 0,
-        Ps = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return await new Promise((Os => {
-        Ls(ss, Cs, {
-          width: ts,
-          height: ks
-        }, (() => {
-          Os()
-        }), os, !0, Es, Ps)
-      }))
-    }
-
-    function ys(ss, Cs, Es, Ps) {
-      let Os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        zs = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-        hs = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        ps = arguments.length > 7 ? arguments[7] : void 0,
-        qs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        Ms = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-        ws = !(arguments.length > 10 && void 0 !== arguments[10]) || arguments[10],
-        Xs = arguments.length > 11 ? arguments[11] : void 0,
-        As = arguments.length > 12 ? arguments[12] : void 0,
-        Ss = arguments.length > 13 ? arguments[13] : void 0,
-        us = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 3e4,
-        ns = arguments.length > 15 ? arguments[15] : void 0;
-      const vs = Cs.JY();
-      if (vs.frameGraph) return void is(vs.frameGraph, Cs, Es, Os, zs, hs, ps, Xs, Ss, !Ps).then((ss => {
-        Ps && Ps(ss)
-      }));
-      const {
-        height: ls,
-        width: Vs,
-        finalWidth: Gs,
-        finalHeight: as
-      } = rs(ss, Cs, Es), Fs = {
-        width: Vs,
-        height: ls
-      };
-      if (!ls || !Vs) return void Ds.e.Error("Invalid 'size' parameter !");
-      ss.skipFrameRender = !0;
-      const Bs = ss.getRenderWidth,
-        bs = ss.getRenderHeight;
-      ss.getRenderWidth = function() {
-        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && ss._currentRenderTarget ? ss._currentRenderTarget.width : Vs
-      }, ss.getRenderHeight = function() {
-        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && ss._currentRenderTarget ? ss._currentRenderTarget.height : ls
-      }, ss.onResizeObservable.hasObservers() && ss.onResizeObservable.notifyObservers(ss);
-      const cs = new os.b("screenShot", Fs, vs, !1, !1, 0, !1, ks.f.BILINEAR_SAMPLINGMODE, void 0, Ms, void 0, void 0, void 0, zs);
-      cs.renderList = vs.meshes.slice(), cs.samples = zs, cs.renderSprites = qs, cs.activeCamera = Cs, cs.forceLayerMaskCheck = ws, As?.(cs);
-      const Ks = Ss || fs.DumpData,
-        Rs = () => {
-          vs.incrementRenderId(), vs.resetCachedMaterial(), (0, Ts.e)((() => cs.isReadyForRendering() && Cs.isReady(!0)), (() => {
-            ss.onEndFrameObservable.addOnce((() => {
-              Gs === Vs && as === ls ? cs.readPixels(void 0, void 0, void 0, !1).then((ss => {
-                Ks(Vs, ls, ss, Ps, Os, ps, !0, void 0, Xs), cs.dispose()
-              })) : (ss.isWebGPU ? ts.e(723).then((() => ts(67345))) : ts.e(724).then((() => ts(67353)))).then((async () => await (0, Hs.d)("pass", cs.getInternalTexture(), vs, void 0, void 0, void 0, Gs, as).then((Cs => {
-                ss._readTexturePixels(Cs, Gs, as, -1, 0, null, !0, !1, 0, 0).then((ss => {
-                  Ks(Gs, as, ss, Ps, Os, ps, !0, void 0, Xs), Cs.dispose()
-                }))
-              }))))
-            })), vs.incrementRenderId(), vs.resetCachedMaterial();
-            const ks = vs.activeCamera,
-              os = vs.activeCameras,
-              Es = Cs.outputRenderTarget,
-              zs = vs.spritesEnabled;
-            vs.activeCamera = Cs, vs.activeCameras = null, Cs.outputRenderTarget = cs, vs.spritesEnabled = qs;
-            const hs = vs.meshes;
-            vs.meshes = cs.renderList || vs.meshes;
-            try {
-              vs.render()
-            } finally {
-              vs.activeCamera = ks, vs.activeCameras = os, Cs.outputRenderTarget = Es, vs.spritesEnabled = zs, vs.meshes = hs, ss.getRenderWidth = Bs, ss.getRenderHeight = bs, ss.onResizeObservable.hasObservers() && ss.onResizeObservable.notifyObservers(ss), Cs.getProjectionMatrix(!0), ss.skipFrameRender = !1
-            }
-          }), (() => {
-            ss.skipFrameRender = !1, ss.getRenderWidth = Bs, ss.getRenderHeight = bs, ns?.()
-          }), void 0, us)
+    class Sb {
+      static FromPromise(bb, Lb) {
+        const Qb = new Sb;
+        return bb.then((bb => {
+          Qb.notifyObservers(bb)
+        })).catch((bb => {
+          if (!Lb) throw bb;
+          Lb.notifyObservers(bb)
+        })), Qb
+      }
+      get observers() {
+        return this._observers
+      }
+      constructor(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = Lb, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Vb(0), bb && (this._onObserverAdded = bb)
+      }
+      add(bb) {
+        let Lb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          Qb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!bb) return null;
+        const Vb = new Hb(bb, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        Vb.unregisterOnNextCall = Qb, Lb ? this._observers.unshift(Vb) : this._observers.push(Vb), this._onObserverAdded && this._onObserverAdded(Vb), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Vb, this._lastNotifiedValue);
+        const Sb = Yb ? new WeakRef(this) : {
+          deref: () => this
         };
-      if (hs) {
-        const ss = new xs("antialiasing", 1, vs.activeCamera);
-        cs.addPostProcess(ss), ss.autoClear = !0, ss.onEffectCreatedObservable.addOnce((ss => {
-          ss.isReady() ? Rs() : ss.onCompiled = () => {
-            Rs()
-          }
-        }))
-      } else Rs()
-    }
-    async function Ws(ss, Cs, ts) {
-      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Ps = arguments.length > 6 ? arguments[6] : void 0,
-        Os = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        zs = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        hs = !(arguments.length > 9 && void 0 !== arguments[9]) || arguments[9],
-        ps = arguments.length > 10 ? arguments[10] : void 0,
-        xs = arguments.length > 11 ? arguments[11] : void 0,
-        Ds = arguments.length > 12 ? arguments[12] : void 0;
-      return await new Promise(((qs, fs) => {
-        ys(ss, Cs, ts, (ss => {
-          "undefined" !== typeof ss ? qs(ss) : fs(new Error("Data is undefined"))
-        }), ks, os, Es, Ps, Os, zs, hs, ps, xs, Ds)
-      }))
-    }
-    async function is(ss, Cs, ts) {
-      let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        os = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        Es = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Ps = arguments.length > 6 ? arguments[6] : void 0,
-        Os = arguments.length > 7 ? arguments[7] : void 0,
-        zs = arguments.length > 8 ? arguments[8] : void 0,
-        hs = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-        ps = arguments.length > 10 ? arguments[10] : void 0;
-      const xs = ss.engine,
-        Ds = ss.textureManager,
-        {
-          height: qs,
-          width: Hs,
-          finalWidth: Ts,
-          finalHeight: ws
-        } = rs(xs, Cs, ts),
-        Xs = {
-          width: Hs,
-          height: qs
-        },
-        As = zs || fs.DumpData,
-        Ss = ss.tasks,
-        us = Ss.length,
-        ns = ss.pausedExecution,
-        ls = xs.getCaps().parallelShaderCompile;
-      Ds.setBackBufferTextures(0, 0, {
-        size: Xs,
-        options: {
-          createMipMaps: !1,
-          samples: os,
-          types: [0],
-          formats: [5],
-          useSRGBBuffers: [!1],
-          creationFlags: [0],
-          labels: ["screenshot color"]
-        },
-        sizeIsPercentage: !1
-      }, {
-        size: Xs,
-        options: {
-          createMipMaps: !1,
-          samples: os,
-          types: [0],
-          formats: [xs.isStencilEnable ? 13 : 14],
-          useSRGBBuffers: [!1],
-          creationFlags: [0],
-          labels: ["screenshot depth"]
-        },
-        sizeIsPercentage: !1
-      });
-      let Gs = Ms;
-      if (Es) {
-        const Cs = new vs("fxaa", ss);
-        Cs.sourceTexture = Gs, Gs = Cs.outputTexture, ss.addTask(Cs)
+        return Vb._remove = function() {
+          let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const Lb = Sb.deref();
+          Lb && (bb ? Lb.remove(Vb) : Lb._remove(Vb))
+        }, Vb
       }
-      if (Ts !== Hs || ws !== qs) {
-        const Cs = new Vs("pass", ss);
-        Cs.sourceTexture = Gs, Cs.targetTexture = ss.textureManager.createRenderTargetTexture("pass_output", {
-          size: {
-            width: Ts,
-            height: ws
-          },
-          options: {
-            createMipMaps: !1,
-            types: [0],
-            formats: [5],
-            samples: 1,
-            labels: ["screenshot_final_texture"],
-            useSRGBBuffers: [!1]
-          },
-          sizeIsPercentage: !1
-        }), Gs = Cs.outputTexture, ss.addTask(Cs)
+      addOnce(bb) {
+        return this.add(bb, void 0, void 0, void 0, !0)
       }
-      const as = Ks.FindMainObjectRenderer(ss);
-      let Fs = null;
-      as && (Fs = as.camera, as.camera = Cs), xs.getCaps().parallelShaderCompile = void 0, await ss.buildAsync();
-      const Bs = ps ?? (Ds.hasHistoryTextures ? 32 : 1);
-      for (let fs = 0; fs < Bs; ++fs) ss.execute();
-      ss.pausedExecution = !0, xs.getCaps().parallelShaderCompile = ls;
-      for (let fs = us; fs < Ss.length; ++fs) ss.tasks[fs].dispose();
-      ss.tasks.length = us, as && Fs && (as.camera = Fs);
-      const bs = ss.textureManager.getTextureFromHandle(Gs);
-      return bs.incrementReferences(), Ds.resetBackBufferTextures(), await ss.buildAsync(), ss.pausedExecution = ns, new Promise((ss => {
-        xs._readTexturePixels(bs, Ts, ws, -1, 0, null, !0, !1, 0, 0).then((async Cs => {
-          bs.dispose(), As(Ts, ws, Cs, hs ? void 0 : Cs => ss(Cs), ks, Ps, !0, void 0, Os), hs && ss(null)
-        }))
-      }))
-    }
-
-    function rs(ss, Cs, ts) {
-      let ks = 0,
-        os = 0,
-        Es = 0,
-        Ps = 0;
-      if ("object" === typeof ts) {
-        const Os = ts.precision ? Math.abs(ts.precision) : 1;
-        ts.width && ts.height ? (ks = ts.height * Os, os = ts.width * Os) : ts.width && !ts.height ? (os = ts.width * Os, ks = Math.round(os / ss.getAspectRatio(Cs))) : ts.height && !ts.width ? (ks = ts.height * Os, os = Math.round(ks * ss.getAspectRatio(Cs))) : (os = Math.round(ss.getRenderWidth() * Os), ks = Math.round(os / ss.getAspectRatio(Cs))), ts.finalWidth && ts.finalHeight ? (Ps = ts.finalHeight, Es = ts.finalWidth) : ts.finalWidth && !ts.finalHeight ? (Es = ts.finalWidth, Ps = Math.round(Es / ss.getAspectRatio(Cs))) : ts.finalHeight && !ts.finalWidth ? (Ps = ts.finalHeight, Es = Math.round(Ps * ss.getAspectRatio(Cs))) : (Es = os, Ps = ks)
-      } else isNaN(ts) || (ks = ts, os = ts, Es = ts, Ps = ts);
-      return os && (os = Math.floor(os)), ks && (ks = Math.floor(ks)), Es && (Es = Math.floor(Es)), Ps && (Ps = Math.floor(Ps)), {
-        height: 0 | ks,
-        width: 0 | os,
-        finalWidth: 0 | Es,
-        finalHeight: 0 | Ps
+      remove(bb) {
+        if (!bb) return !1;
+        bb._remove = null;
+        return -1 !== this._observers.indexOf(bb) && (this._deferUnregister(bb), !0)
+      }
+      removeCallback(bb, Lb) {
+        for (let Qb = 0; Qb < this._observers.length; Qb++) {
+          const Yb = this._observers[Qb];
+          if (!Yb._willBeUnregistered && (Yb.callback === bb && (!Lb || Lb === Yb.scope))) return this._deferUnregister(Yb), !0
+        }
+        return !1
+      }
+      _deferUnregister(bb) {
+        bb._willBeUnregistered || (this._numObserversMarkedAsDeleted++, bb.unregisterOnNextCall = !1, bb._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(bb)
+        }), 0))
+      }
+      _remove(bb) {
+        let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!bb) return !1;
+        const Qb = this._observers.indexOf(bb);
+        return -1 !== Qb && (Lb && this._numObserversMarkedAsDeleted--, this._observers.splice(Qb, 1), !0)
+      }
+      makeObserverTopPriority(bb) {
+        this._remove(bb, !1), this._observers.unshift(bb)
+      }
+      makeObserverBottomPriority(bb) {
+        this._remove(bb, !1), this._observers.push(bb)
+      }
+      notifyObservers(bb) {
+        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          Qb = arguments.length > 2 ? arguments[2] : void 0,
+          Yb = arguments.length > 3 ? arguments[3] : void 0,
+          Vb = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = bb), !this._observers.length) return !0;
+        const Hb = this._eventState;
+        Hb.mask = Lb, Hb.target = Qb, Hb.currentTarget = Yb, Hb.skipNextObservers = !1, Hb.lastReturnValue = bb, Hb.userInfo = Vb;
+        for (const Sb of this._observers)
+          if (!Sb._willBeUnregistered && (Sb.mask & Lb && (Sb.unregisterOnNextCall && this._deferUnregister(Sb), Sb.scope ? Hb.lastReturnValue = Sb.callback.apply(Sb.scope, [bb, Hb]) : Hb.lastReturnValue = Sb.callback(bb, Hb)), Hb.skipNextObservers)) return !1;
+        return !0
+      }
+      notifyObserver(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Lb), bb._willBeUnregistered) return;
+        const Yb = this._eventState;
+        Yb.mask = Qb, Yb.skipNextObservers = !1, bb.unregisterOnNextCall && this._deferUnregister(bb), bb.callback(Lb, Yb)
+      }
+      hasObservers() {
+        return this._observers.length - this._numObserversMarkedAsDeleted > 0
+      }
+      clear() {
+        for (; this._observers.length;) {
+          const bb = this._observers.pop();
+          bb && (bb._remove = null)
+        }
+        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
+      }
+      cleanLastNotifiedState() {
+        this._hasNotified = !1, this._lastNotifiedValue = void 0
+      }
+      clone() {
+        const bb = new Sb;
+        return bb._observers = this._observers.slice(0), bb
+      }
+      hasSpecificMask() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const Lb of this._observers)
+          if (Lb.mask & bb || Lb.mask === bb) return !0;
+        return !1
       }
     }
-    const Zs = {
-      CreateScreenshot: Ls,
-      CreateScreenshotAsync: gs,
-      CreateScreenshotWithResizeAsync: Us,
-      CreateScreenshotUsingRenderTarget: ys,
-      CreateScreenshotUsingRenderTargetAsync: Ws,
-      CreateScreenshotForFrameGraphAsync: is
-    };
-    let Qs = !1;
-
-    function Is() {
-      if (Qs) return;
-      Qs = !0;
-      qs.h.CreateScreenshot = Ls, qs.h.CreateScreenshotAsync = gs, qs.h.CreateScreenshotUsingRenderTarget = ys, qs.h.CreateScreenshotUsingRenderTargetAsync = Ws
-    }
-    Is()
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,351 +1,317 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  8646: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      BloxdDiscordActivitySdk: () => ns
+  8654: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => eb,
+      f: () => Kb,
+      i: () => Pb,
+      k: () => zb
     });
-    var ks = ts(8651),
-      os = ts(389),
-      Es = ts(707),
-      Ps = ts(2083),
-      Os = ts(1619),
-      zs = ts(12),
-      hs = ts(1440),
-      ps = ts(108),
-      xs = ts(1428),
-      Ds = ts(1464),
-      qs = ts(3730);
-    const fs = {
-        Minigames: "Playing",
-        Puzzle: "Solving",
-        Escape: "Escaping",
-        Parkour: "Parkouring",
-        "Cool Parkour": "Parkouring",
-        "Two Player Parkour": "Parkouring",
-        "Clutch Parkour": "Parkouring",
-        "Challenging Parkour": "Parkouring",
-        "Progressive Parkour": "Parkouring",
-        "Themed Parkour": "Parkouring",
-        Obby: "Parkouring",
-        Tower: "Climbing",
-        Roleplay: "Roleplaying",
-        Arena: "Battling",
-        Duels: "Duelling",
-        Shooting: "Shooting",
-        Survival: "Surviving",
-        Simulator: "Grinding",
-        Tycoon: "Building",
-        Clicker: "Clicking",
-        PvE: "Battling",
-        Building: "Building",
-        Horror: "Surviving",
-        "Lucky Block": "Battling",
-        Racing: "Racing",
-        Driving: "Driving",
-        "Cool Build": "Building",
-        Holiday: "Celebrating",
-        Adventure: "Adventuring",
-        Other: "Being mischievous"
-      },
-      Hs = {
-        goalRush: "Playing",
-        heroesvbrainrots: "Battling",
-        hideseek: "Playing",
-        bingo: "Playing"
+    var Yb = Qb(8663);
+    const Vb = 8,
+      Hb = 3,
+      Sb = 1,
+      rb = 2,
+      fb = 4,
+      mb = 8,
+      Ab = 16,
+      Fb = 32,
+      wb = 64,
+      Xb = 128,
+      Gb = 256,
+      Tb = 512,
+      kb = 1024,
+      ib = 2048,
+      ab = 16384,
+      lb = 32768,
+      Nb = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Yb.l, Yb.h];
+
+    function sb(bb) {
+      if (!bb) return 0;
+      const Lb = Nb.indexOf(bb);
+      if (Lb <= 0) throw new Error(`"${bb}" is not a shader pack hook function`);
+      return Lb
+    }
+
+    function xb(bb) {
+      if (0 === bb) return null;
+      const Lb = Nb[bb];
+      if (void 0 === Lb) throw new Error(`${bb} is not a shader pack hook function id`);
+      return Lb
+    }
+
+    function zb(bb) {
+      const Lb = Yb.c.length;
+      return {
+        strict: bb >= Lb,
+        program: Yb.c[bb % Lb]
+      }
+    }
+
+    function Pb(bb) {
+      return Number(bb.strict) * Yb.c.length + Yb.c.indexOf(bb.program)
+    }
+
+    function gb(bb) {
+      return "" === bb ? [] : bb.split(" ")
+    }
+
+    function Jb(bb) {
+      if (null === bb) return 0;
+      if (bb === Yb.l) return Gb;
+      if (bb === Yb.h) return Tb;
+      throw new Error(`"${bb}" is not what bloxdSky calls`)
+    }
+
+    function eb(bb) {
+      const Lb = {
+        variantFlags: new Uint16Array(Vb),
+        hooks: new Uint8Array(Vb * Hb),
+        moduleCodes: Array(Vb).fill(""),
+        reads: Array(2 * Vb).fill("")
       };
-    async function Ts() {
-      const ss = (0, Os.b)(),
-        {
-          verb: Cs,
-          title: ts
-        } = await async function(ss) {
-          var Cs;
-          const ts = "Playing";
-          if ((0, Es.N)(ss)) return {
-            verb: ts,
-            title: "Bloxd"
-          };
-          const ks = (0, ps.l)(ss);
-          var os;
-          if (null !== ks) return {
-            verb: null !== (os = Hs[ss]) && void 0 !== os ? os : fs[ks.type],
-            title: await (0, xs.B)(Ds.c.ENGLISH, ks.title)
-          };
-          const Ps = await (0, qs.d)(ss);
-          return {
-            verb: null !== (Cs = Ps && fs[Ps.gameCategory]) && void 0 !== Cs ? Cs : ts,
-            title: (null === Ps || void 0 === Ps ? void 0 : Ps.name) || "a Custom World"
-          }
-        }(ss.requestedGameNameWithVariation);
-      if ((0, Os.h)(ss)) return {
-        primary: `${Cs} in a Discord World`
-      };
-      const ks = `${Cs} in ${ts}`;
-      return (0, Es.N)(ss.lobbyName) ? {
-        primary: ks
-      } : {
-        primary: ks,
-        secondary: `Lobby ${ss.lobbyName}`
+      for (const Qb of bb) {
+        const bb = Pb(Qb.key),
+          Yb = (bb, Lb) => null === Qb.hooks.surface || Qb.reads.fragment.includes(bb) ? 0 : Lb;
+        Lb.variantFlags[bb] = (Qb.sceneDepth ? Sb : 0) | (Qb.movesVertices ? rb : 0) | (Qb.sunShadow ? fb : 0) | (Qb.airShadow ? mb : 0) | (Qb.discards ? Ab : 0) | Yb("localPosition", Fb) | Yb("enchantSpeed", wb) | Yb("enchantTier", Xb) | Jb(Qb.sky) | (Qb.noise ? kb : 0) | (Qb.stars ? ib : 0) | (Qb.texel ? ab : 0) | (Qb.skyCells ? lb : 0), Lb.hooks[bb * Hb] = sb(Qb.hooks.vertex), Lb.hooks[bb * Hb + 1] = sb(Qb.hooks.surface), Lb.hooks[bb * Hb + 2] = sb(Qb.hooks.light), Lb.moduleCodes[bb] = Qb.moduleCode, Lb.reads[2 * bb] = Qb.reads.vertex.join(" "), Lb.reads[2 * bb + 1] = Qb.reads.fragment.join(" ")
       }
+      if (bb.some((bb => void 0 !== bb.retryModuleCode))) {
+        const Qb = Array(Vb).fill("");
+        for (const Lb of bb) Qb[Pb(Lb.key)] = Lb.retryModuleCode ?? "";
+        Lb.moduleCodes.push(...Qb)
+      }
+      return Lb
     }
-    var Ms = ts(233);
-    class ws {
-      constructor(ss, Cs, ts) {
-        this.fetchCount = ss, this.subscribeToCount = Cs, this.onChange = ts, this.count = null
-      }
-      async start() {
-        this.subscribeToCount((ss => {
-          this.set(ss)
-        })).catch((ss => {
-          console.error("Failed to follow the Discord Activity's participants:", ss)
-        }));
-        try {
-          const ss = await this.fetchCount();
-          null === this.count && (this.count = ss)
-        } catch (ss) {
-          console.error("Failed to get the Discord Activity's participants:", ss)
-        }
-      }
-      getCount() {
-        return this.count
-      }
-      set(ss) {
-        ss !== this.count && (this.count = ss, this.onChange())
-      }
-    }
-    var Xs = ts(2214);
-    async function As(ss, Cs) {
-      try {
-        return await Cs
-      } catch (ts) {
-        if ("object" === typeof ts && null !== ts && "message" in ts && "string" === typeof ts.message) throw new Xs.b(ss, "code" in ts && "number" === typeof ts.code ? ts.code : null, ts.message);
-        throw new Xs.b(ss, null, String(ts))
-      }
-    }
-    var Ss = function(ss) {
-        return ss.APPLICATION_COMMANDS = "applications.commands", ss.IDENTIFY = "identify", ss.GUILDS = "guilds", ss.READ_DM_CHANNELS = "dm_channels.read", ss.WRITE_ACTIVITIES = "rpc.activities.write", ss
-      }(Ss || {}),
-      us = function(ss) {
-        return ss[ss.PLAYING = 0] = "PLAYING", ss
-      }(us || {});
-    class ns {
-      constructor(ss) {
-        this.discordSdk = ss, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticated = !1, this.presence = null, this.participants = new ws((async () => {
-          const {
-            participants: ss
-          } = await As("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
-          return ss.length
-        }), (ss => As("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (Cs => {
-          let {
-            participants: ts
-          } = Cs;
-          ss(ts.length)
-        })))), (() => {
-          null !== this.presence && null !== this.presence.partyCap && this.sendPresence()
-        }))
-      }
-      static async setup() {
-        console.log("Setting up Discord SDK with client id", hs.d.discordClientID);
-        const ss = new ks.b(hs.d.discordClientID, {
-          disableConsoleLogOverride: !0
-        });
-        let Cs = !1;
-        setTimeout((() => {
-          Cs || (console.warn("Discord SDK took too long to initialize"), (0, Ps.reloadBloxd)())
-        }), 15e3), await ss.ready(), Cs = !0;
-        const ts = new ns(ss);
-        return ts.isMobilePlatform() ? (ts.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
-          ts.applyDiscordSafeAreaNotch()
-        }))) : await ts.encourageHardwareAcceleration(), ts
-      }
-      async encourageHardwareAcceleration() {
-        try {
-          const {
-            enabled: ss
-          } = await As("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
-          ss || console.warn("Hardware acceleration not enabled in the Discord client")
-        } catch (ss) {
-          console.error("Failed to encourage hardware acceleration in the Discord client", ss)
-        }
-      }
-      async updateActivityDescription(ss) {
-        const Cs = ++this.activityUpdateId,
-          {
-            primary: ts,
-            secondary: ks
-          } = "homePage" === ss ? {
-            primary: "Chilling in the Main Menu",
-            secondary: void 0
-          } : await Ts();
-        var os, Es;
-        Cs === this.activityUpdateId && (this.presence = {
-          details: ts,
-          state: ks,
-          partyCap: (os = "homePage" === ss, Es = (0, Os.h)((0, Os.b)()), os || Es ? Ms.c : null)
-        }, await this.sendPresence())
-      }
-      async sendPresence() {
-        if (!this.authenticated || null === this.presence) return;
-        const {
-          details: ss,
-          state: Cs,
-          partyCap: ts
-        } = this.presence, ks = (os = this.participants.getCount(), Es = ts, null === os || null === Es ? null : [Math.min(os, Es), Es]);
-        var os, Es;
-        await As("setActivity", this.discordSdk.commands.setActivity({
-          activity: {
-            type: us.PLAYING,
-            details: ss,
-            state: Cs,
-            assets: {
-              large_image: "icon",
-              large_text: ss
-            },
-            timestamps: {
-              start: this.startTime
-            },
-            party: null === ks ? void 0 : {
-              size: ks
-            }
-          }
-        })).catch((Cs => {
-          console.error(`Failed to update Discord activity rich presence with description="${ss}":`, Cs)
-        }))
-      }
-      async invite(ss, Cs) {
-        try {
-          return await As("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
-        } catch (ks) {
-          console.log("Discord's invite dialog didn't open, so sharing a link instead:", ks)
-        }
-        const {
-          success: ts
-        } = await As("shareLink", this.discordSdk.commands.shareLink({
-          message: Cs,
-          custom_id: null !== ss && void 0 !== ss ? ss : void 0
-        }));
-        return ts ? "share_link" : "share_link_closed"
-      }
-      getLaunchCustomId() {
-        return this.discordSdk.customId
-      }
-      getCurrentChannelType() {
-        const {
-          channelId: ss,
-          guildId: Cs
-        } = this.getCurrentChannelAndGuild();
-        return null !== Cs ? os.e.GUILD : null !== ss ? os.e.DM : null
-      }
-      getRequiredScopeForCurrentChannel() {
-        const ss = this.getCurrentChannelType(),
-          Cs = [Ss.APPLICATION_COMMANDS, Ss.IDENTIFY, Ss.GUILDS, Ss.WRITE_ACTIVITIES];
-        switch (ss) {
-          case os.e.DM:
-          case os.e.GUILD:
-            return [...Cs];
-          default:
-            throw new Error(`Unknown Discord channel type: ${ss}`)
-        }
-      }
-      getCurrentChannelAndGuild() {
-        const {
-          channelId: ss,
-          guildId: Cs
-        } = this.discordSdk;
+
+    function Kb(bb) {
+      const {
+        hooks: Lb,
+        moduleCodes: Qb,
+        reads: Fb
+      } = bb;
+      return Array.from(bb.variantFlags, ((bb, wb) => {
+        const Xb = wb * Hb,
+          Nb = Qb[Vb + wb];
         return {
-          channelId: null !== ss && void 0 !== ss ? ss : null,
-          guildId: null !== Cs && void 0 !== Cs ? Cs : null
+          key: zb(wb),
+          hooks: {
+            vertex: xb(Lb[Xb]),
+            surface: xb(Lb[Xb + 1]),
+            light: xb(Lb[Xb + 2])
+          },
+          moduleCode: Qb[wb],
+          sceneDepth: 0 !== (bb & Sb),
+          sunShadow: 0 !== (bb & fb),
+          airShadow: 0 !== (bb & mb),
+          movesVertices: 0 !== (bb & rb),
+          discards: 0 !== (bb & Ab),
+          sky: 0 !== (bb & Gb) ? Yb.l : 0 !== (bb & Tb) ? Yb.h : null,
+          noise: 0 !== (bb & kb),
+          stars: 0 !== (bb & ib),
+          texel: 0 !== (bb & ab),
+          skyCells: 0 !== (bb & lb),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Qb[wb]),
+          reads: {
+            vertex: gb(Fb[2 * wb]),
+            fragment: gb(Fb[2 * wb + 1])
+          },
+          ...Nb ? {
+            retryModuleCode: Nb
+          } : {}
         }
-      }
-      async askDiscordUserForAuthorization() {
-        const ss = this.getRequiredScopeForCurrentChannel(),
-          {
-            code: Cs
-          } = await As("authorize", this.discordSdk.commands.authorize({
-            client_id: hs.d.discordClientID,
-            response_type: "code",
-            state: "",
-            prompt: "none",
-            scope: ss
-          }));
-        return Cs
-      }
-      getCachedAccessToken() {
-        return this.cachedAccessToken
-      }
-      setCachedAccessToken(ss) {
-        this.cachedAccessToken = ss
-      }
-      registerGuild(ss, Cs) {
-        this.guildNameCache[ss] = Cs
-      }
-      async authenticate(ss) {
-        await As("authenticate", this.discordSdk.commands.authenticate({
-          access_token: ss
-        })), this.authenticated || (this.authenticated = !0, this.participants.start().then((() => this.sendPresence())))
-      }
-      async getUserLocale() {
-        try {
-          const {
-            locale: ss
-          } = await As("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
-          return ss
-        } catch (ss) {
-          return console.error("Failed to get user locale from Discord:", ss), null
-        }
-      }
-      async getChannelName(ss) {
-        return As("getChannel", this.discordSdk.commands.getChannel({
-          channel_id: ss
-        })).then((ss => ss.name)).catch((() => "Your Current Discord Chat"))
-      }
-      async getDiscordContextFromChannelId(ss) {
-        const Cs = await this.getChannelName(ss);
-        return os.m.from({
-          type: os.e.DM,
-          channelId: ss,
-          channelName: Cs
-        })
-      }
-      getDiscordContextFromGuildId(ss) {
-        const Cs = this.guildNameCache[ss];
-        return (0, Es.N)(Cs) ? null : os.i.from({
-          type: os.e.GUILD,
-          guildId: ss,
-          guildName: Cs
-        })
-      }
-      async getCurrentDiscordContext() {
-        const {
-          channelId: ss,
-          guildId: Cs
-        } = this.getCurrentChannelAndGuild();
-        return null !== Cs ? this.getDiscordContextFromGuildId(Cs) : null !== ss ? this.getDiscordContextFromChannelId(ss) : null
-      }
-      exit(ss) {
-        console.log("Exiting Discord Activity:", ss), this.discordSdk.close(ks.g.CLOSE_NORMAL, ss)
-      }
-      isMobilePlatform() {
-        return this.discordSdk.platform === ks.d.MOBILE
-      }
-      applyDiscordSafeAreaNotch() {
-        const ss = getComputedStyle(document.documentElement),
-          Cs = (Cs, ts) => {
-            const ks = parseFloat(ss.getPropertyValue(`--discord-safe-area-inset-${Cs}`));
-            return isNaN(ks) || 0 === ts ? 0 : ks / ts * 100
-          };
-        zs.c.set({
-          notchSize: {
-            top: Cs("top", window.innerHeight),
-            right: Math.max(Cs("right", window.innerWidth), 7),
-            bottom: 0,
-            left: Cs("left", window.innerWidth)
-          }
-        })
-      }
+      }))
     }
+  },
+  39531: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      B: () => fb,
+      F: () => Sb,
+      I: () => lb,
+      M: () => kb,
+      Q: () => ib,
+      S: () => ab,
+      d: () => Vb,
+      h: () => Yb,
+      i: () => Tb,
+      m: () => Xb,
+      n: () => Nb,
+      q: () => Ab,
+      r: () => Fb,
+      v: () => Hb,
+      x: () => mb,
+      y: () => rb
+    });
+    const Yb = 3,
+      Vb = 0,
+      Hb = 1,
+      Sb = 2,
+      rb = {
+        uniform: 3,
+        Uw: 4,
+        special: 5,
+        volume: 6,
+        sampler: 7,
+        entities: 8,
+        entityGrids: 9
+      },
+      fb = 10,
+      mb = {
+        uniform: 11,
+        cube: 12,
+        sampler: 13,
+        lookup: 22,
+        lookupSampler: 23
+      },
+      Ab = {
+        texture: 14,
+        sampler: 15
+      },
+      Fb = 256,
+      wb = "BloxdPackInputs",
+      Xb = "bloxdPackInputs",
+      Gb = [{
+        name: "seconds",
+        type: "f32",
+        offset: 0
+      }, {
+        name: "lit",
+        type: "u32",
+        offset: 4
+      }, {
+        name: "renderOffset",
+        type: "vec3i",
+        offset: 16
+      }, {
+        name: "sunDirection",
+        type: "vec3f",
+        offset: 32
+      }, {
+        name: "eyePosition",
+        type: "vec3f",
+        offset: 48
+      }, {
+        name: "shadowDirection",
+        type: "vec3f",
+        offset: 64
+      }],
+      Tb = 80;
+
+    function kb() {
+      const bb = Gb.map((bb => {
+          let {
+            name: Lb,
+            type: Qb
+          } = bb;
+          return `    ${Lb}: ${Qb},\n`
+        })).join(""),
+        Lb = `@group(${Yb})`,
+        Qb = Ab;
+      return `struct ${wb} {\n${bb}}\n${Lb} @binding(${Vb}) var<uniform> ${Xb}: ${wb};\n${Lb} @binding(${Qb.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Lb} @binding(${Qb.sampler}) var bloxdNoiseSampler: sampler;\n`
+    }
+
+    function ib() {
+      const bb = new Uint8Array(Fb * Fb * 4);
+      for (let Lb = 0; Lb < bb.length; Lb++) {
+        let Qb = Lb ^ Lb >>> 16;
+        Qb = Math.imul(Qb, 2146121005), Qb ^= Qb >>> 15, Qb = Math.imul(Qb, 2221713035), bb[Lb] = (Qb ^ Qb >>> 16) >>> 24
+      }
+      return bb
+    }
+
+    function ab(bb, Lb) {
+      const Qb = new DataView(bb, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Tb),
+        [Yb, Vb, Hb, Sb, rb, fb] = Gb;
+      Qb.setFloat32(Yb.offset, Lb.seconds, !0), Qb.setUint32(Vb.offset, Lb.lit ? 1 : 0, !0);
+      for (let mb = 0; mb < 3; mb++) Qb.setInt32(Hb.offset + 4 * mb, Lb.renderOffset[mb], !0), Qb.setFloat32(Sb.offset + 4 * mb, Lb.sunDirection[mb], !0), Qb.setFloat32(rb.offset + 4 * mb, Lb.eyePosition[mb], !0), Qb.setFloat32(fb.offset + 4 * mb, Lb.shadowDirection[mb], !0)
+    }
+
+    function lb(bb) {
+      const Lb = new Uint32Array(Math.max(1, bb.length));
+      return bb.forEach(((bb, Qb) => {
+        let {
+          id: Yb,
+          rotation: Vb
+        } = bb;
+        Lb[Qb] = 65535 & Yb | (3 & Vb) << 16
+      })), Lb
+    }
+    const Nb = {
+      off: 0,
+      strict: 1,
+      allow: 2
+    }
+  },
+  8663: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Yb,
+      g: () => Hb,
+      h: () => Sb,
+      l: () => Vb,
+      n: () => mb,
+      o: () => Ab,
+      p: () => rb,
+      t: () => fb
+    });
+    const Yb = ["terrain", "liquid", "model", "sky"],
+      Vb = "bloxdSkyLight",
+      Hb = "bloxdSky",
+      Sb = "bloxdDefaultSkyLight";
+
+    function rb() {
+      const bb = [];
+      for (const Lb of [!1, !0])
+        for (const Qb of Yb) bb.push({
+          strict: Lb,
+          program: Qb
+        });
+      return bb
+    }
+
+    function fb(bb) {
+      return `${bb.strict?"strict":"allow"}.${bb.program}`
+    }
+
+    function mb(bb) {
+      return !bb.hooks.vertex && !bb.hooks.surface && !bb.hooks.light
+    }
+
+    function Ab(bb, Lb) {
+      return "off" !== Lb && (null === bb || bb.some((bb => bb.key.strict === ("strict" === Lb) && !mb(bb))))
+    }
+  },
+  56716: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      SHADER_PACK_INPUTS_BINDING: () => Hb.d,
+      SHADER_PACK_INPUTS_GROUP: () => Hb.h,
+      SHADER_PACK_INPUTS_SIZE: () => Hb.i,
+      SHADER_PACK_INPUTS_VAR: () => Hb.m,
+      SHADER_PACK_MODES: () => Hb.n,
+      SHADER_PACK_NOISE_BINDINGS: () => Hb.q,
+      SHADER_PACK_NOISE_SIZE: () => Hb.r,
+      SHADER_PACK_PROGRAMS: () => Yb.c,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => Hb.v,
+      SHADER_PACK_SKY_BINDINGS: () => Hb.x,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Hb.y,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Hb.B,
+      SHADER_PACK_TEXTURES_BINDING: () => Hb.F,
+      SKY_ACCESSOR: () => Yb.g,
+      SKY_DEFAULT_ACCESSOR: () => Yb.h,
+      SKY_HOOK: () => Yb.l,
+      encodeTextureLayers: () => Hb.I,
+      flattenVariants: () => Vb.c,
+      isVariantOff: () => Yb.n,
+      packRunsIn: () => Yb.o,
+      shaderPackInputsWgsl: () => Hb.M,
+      shaderPackNoiseTexels: () => Hb.Q,
+      shaderPackVariantKeys: () => Yb.p,
+      variantKeyId: () => Yb.t,
+      writeShaderPackInputs: () => Hb.S
+    });
+    var Yb = Qb(8663),
+      Vb = Qb(8654),
+      Hb = Qb(39531)
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

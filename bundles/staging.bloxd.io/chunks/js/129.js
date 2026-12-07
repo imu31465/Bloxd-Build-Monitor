@@ -1,398 +1,489 @@
 export const id = 129;
 export const ids = [129];
 export const modules = {
-  39266: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => zs
+  6921: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => wb
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(49),
-      Ps = ts(6018),
-      Os = ts(1516);
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(1729),
+      Sb = Qb(1821),
+      rb = Qb(4551),
+      fb = Qb(810),
+      mb = Qb(4515),
+      Ab = Qb(5607),
+      Fb = Qb(1569);
 
-    function zs(ss) {
+    function wb(bb) {
       let {
-        locked: Cs,
-        children: ts
-      } = ss;
-      const ks = (0, Es.useRef)(null),
-        zs = (0, Ps.e)(ks, "y");
-      return (0, Os.jsx)("div", {
-        ref: ks,
-        className: os()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: zs.before,
-          CreateCustomLobbyBodyMoreBelow: zs.after
-        }),
-        "data-pad-ignore": Cs || void 0,
-        children: ts
+        game: Lb
+      } = bb;
+      const Qb = (0, fb.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Yb = (0, mb.g)(Lb, Qb),
+        wb = (0, rb.c)(Yb),
+        Xb = void 0 !== wb.blurhash;
+      return (0, Fb.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [wb.isLoading && !Xb && (0, Fb.jsx)(Sb.c, {
+          loaderType: "Secondary"
+        }), !wb.failed && (null !== wb.src || Xb) && (0, Fb.jsx)("div", {
+          className: Vb()("SchematicImage", Ab.e, {
+            SchematicImageFadeIn: wb.fadeIn && !Xb
+          }),
+          style: (0, Ab.d)(wb),
+          children: (0, Fb.jsx)(Ab.b, {
+            image: wb
+          })
+        }), wb.failed && (0, Fb.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, Fb.jsx)(Hb.b, {
+            name: "face-dizzy"
+          })
+        })]
       })
     }
   },
-  39513: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      showFirstWorldSetupPopup: () => Ts
+  8521: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      default: () => hb
     });
-    ts(6796), ts(39245);
-    var ks = ts(6071),
-      os = ts(49),
-      Es = ts(6027),
-      Ps = ts(1428),
-      Os = ts(1636),
-      zs = ts(39266),
-      hs = ts(1679),
-      ps = ts(6803),
-      xs = ts(1766),
-      Ds = ts(2693),
-      qs = ts(39257),
-      fs = ts(6067),
-      Hs = ts(1516);
-
-    function Ts(ss) {
-      const Cs = {
-        requested: !1,
-        closed: !1,
-        requestClose: () => {}
+    Qb(6917);
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(430),
+      rb = Qb(1360),
+      fb = Qb(424),
+      mb = Qb(1353),
+      Ab = Qb(1477),
+      Fb = Qb(1868),
+      wb = Qb(5640),
+      Xb = Qb(1400),
+      Gb = Qb(6921),
+      Tb = Qb(4343),
+      kb = Qb(1811),
+      ib = Qb(6148),
+      ab = Qb(6928),
+      lb = Qb(1821),
+      Nb = Qb(1889),
+      sb = Qb(6142),
+      xb = Qb(4014),
+      zb = Qb(6934),
+      Pb = Qb(8409),
+      gb = Qb(1916),
+      Jb = Qb(1569);
+    const eb = [{
+        scope: "customGames",
+        title: "studio:leaderboardCustomGames"
+      }, {
+        scope: "allGames",
+        title: "studio:leaderboardAllGames"
+      }, {
+        scope: "dormantGames",
+        title: "studio:leaderboardDormantGames"
+      }],
+      Kb = 25,
+      pb = "scope",
+      Mb = "category",
+      ob = "customGames";
+    const jb = 7,
+      Ib = {
+        playsPerDay: null,
+        avgPlaytimeMinutes: null,
+        retention: null
       };
-      Os.NotificationProvider.showCustomPopup({
-        body: ts => (0, Hs.jsx)(Ms, {
-          flow: Cs,
-          close: ts,
-          ...ss
+
+    function Eb(bb) {
+      let {
+        position: Lb
+      } = bb;
+      const Qb = Pb.e[Lb];
+      return (0, Jb.jsxs)("td", {
+        className: Hb()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== Qb,
+          [`StudioLeaderboardTopPosition${Lb}`]: void 0 !== Qb
         }),
-        middleScreenPopupClassName: "CreateCustomLobbyPopup",
-        ignoreBackgroundPress: !0,
-        onExitButton: () => {
-          Cs.requestClose("x")
-        },
-        dismiss: () => {
-          Cs.requestClose("back")
-        },
-        onClose: () => {
-          Cs.closed = !0, Cs.requested || (0, fs.k)("none")
-        }
+        children: [void 0 !== Qb && (0, Jb.jsx)("img", {
+          className: "StudioLeaderboardPositionItem",
+          src: Qb,
+          alt: ""
+        }), Lb]
       })
     }
 
-    function Ms(ss) {
+    function Ob(bb) {
       let {
-        flow: Cs,
-        close: ts,
-        onCreating: Os,
-        onCreated: Ts,
-        onFailedClosed: Ms,
-        join: ws
-      } = ss;
+        discoverability: Lb
+      } = bb;
       const {
-        t: Xs
-      } = (0, Ps.F)(), [As, Ss] = (0, os.useState)(ks.C), [us, ns] = (0, os.useState)(!1), [vs, ls] = (0, os.useState)(!1), [Vs, Gs] = (0, os.useState)(""), as = (0, os.useRef)(performance.now()), Fs = (0, Ds.e)();
-      (0, os.useEffect)((() => {
-        (0, fs.u)()
-      }), []);
-      const Bs = () => (performance.now() - as.current) / 1e3,
-        bs = ss => ({
-          isEnabled: () => As.plugins[ss],
-          wG: Cs => {
-            (0, fs.n)({
-              plugin: ss,
-              enabled: Cs
-            }), Ss({
-              ...As,
-              plugins: {
-                ...As.plugins,
-                [ss]: Cs
+        playsPerDay: Qb,
+        avgPlaytimeMinutes: Vb,
+        retention: Hb
+      } = null === Lb ? Ib : (0, wb.m)(Lb);
+      return (0, Jb.jsxs)(Yb.Fragment, {
+        children: [(0, Jb.jsx)("td", {
+          children: null !== Qb ? (0, wb.e)(Qb) : "-"
+        }), (0, Jb.jsx)("td", {
+          children: null !== Vb ? (0, wb.h)(Vb) : "-"
+        }), (0, Jb.jsx)("td", {
+          children: null !== Hb ? (0, wb.l)(Hb) : "-"
+        })]
+      })
+    }
+
+    function Bb(bb) {
+      let {
+        discoverability: Lb
+      } = bb;
+      return (0, Jb.jsx)("td", {
+        className: "StudioLeaderboardEngagementScore",
+        children: void 0 !== (null === Lb || void 0 === Lb ? void 0 : Lb.engagementScore) ? (0, fb.N)(Math.round(Lb.engagementScore)) : "-"
+      })
+    }
+
+    function hb() {
+      var bb, Lb;
+      const {
+        t: Qb
+      } = (0, Ab.F)(), Vb = (0, Nb.useNavigatePreserveSearch)(), {
+        userContext: Hb,
+        isUserContextUpdating: Pb
+      } = (0, Xb.e)(), Ib = (0, xb.j)(), [hb, tb] = (0, sb.k)(), Cb = (qb = hb.get(pb), eb.some((bb => bb.scope === qb)) ? qb : ob);
+      var qb;
+      const ub = function(bb) {
+          return Sb.W.includes(bb) ? bb : null
+        }(hb.get(Mb)),
+        cb = (0, sb.e)(hb.get(sb.d)),
+        [yb, Wb] = (0, Yb.useState)(null),
+        [Db, Ub] = (0, Yb.useState)(!1);
+
+      function Zb(bb) {
+        tb((Lb => {
+          (0, sb.g)(Lb, pb, bb.scope === ob ? null : bb.scope), (0, sb.g)(Lb, Mb, bb.category), (0, sb.j)(Lb, bb.page)
+        }))
+      }
+      const nb = !Pb && Hb.playerHasRank("developer"),
+        vb = nb && "allGames" === Cb,
+        Rb = nb && "dormantGames" === Cb;
+      (0, Yb.useEffect)((() => {
+        if (Pb) return;
+        let bb = !1;
+        return Wb(null), Ub(!1), Fb.c.getPublishedGamePreviews(Hb, {
+          searchQuery: null,
+          pageNumber: cb,
+          pageSize: Kb,
+          onlyFavouriteGames: !1,
+          onlyOwnedGames: !1,
+          onlyApprovedGames: !1,
+          schematicIdsToExclude: [],
+          gameCategories: null !== ub ? [ub] : [],
+          upAndComing: !1,
+          dormantGames: Rb,
+          sortByEngagementScore: !0,
+          firstPartyGameNames: vb ? mb.c : void 0,
+          includeOwners: !0
+        }).then((Lb => {
+          bb || Wb(Lb)
+        })).catch((Lb => {
+          console.error("Failed to load the studio leaderboard", Lb), bb || Ub(!0)
+        })), () => {
+          bb = !0
+        }
+      }), [Pb, vb, Rb, ub, cb, Hb]);
+      const db = null !== (bb = null === yb || void 0 === yb ? void 0 : yb.results) && void 0 !== bb ? bb : null,
+        bL = function(bb, Lb, Qb) {
+          const [Vb, Hb] = (0, Yb.useState)({}), Sb = Qb ? (null !== bb && void 0 !== bb ? bb : []).flatMap((bb => "firstPartyGame" === bb.type ? [(0, rb.e)(bb.gameNameWithVariation, !0)] : [])).join(",") : "", fb = (0, Yb.useMemo)((() => "" === Sb ? [] : Sb.split(",")), [Sb]);
+          return (0, Yb.useEffect)((() => {
+            if (0 === fb.length) return void Hb({});
+            let bb = !1;
+            return Fb.c.getGamesByAnalyticsIds(Lb, fb).then((Lb => {
+              bb || Hb(Lb)
+            })).catch((bb => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", bb)
+            })), () => {
+              bb = !0
+            }
+          }), [fb, Lb]), Vb
+        }(db, Hb, nb),
+        LL = null !== db ? function(bb, Lb, Qb, Yb, Vb) {
+          return bb.map(((bb, Hb) => {
+            var Sb;
+            const fb = Yb + Hb + 1;
+            if ("customGame" === bb.type) {
+              const Lb = bb.preview;
+              return {
+                key: Lb.schematicId,
+                position: fb,
+                thumbnail: (0, Jb.jsx)(Gb.d, {
+                  game: Lb
+                }),
+                name: Lb.name,
+                owner: bb.owner,
+                category: Lb.gameCategory,
+                ccu: Lb.ccu,
+                favourites: Lb.favourites,
+                discoverability: (0, wb.p)(Lb) ? Lb : null,
+                url: (0, gb.p)((0, rb.c)(Lb.schematicId))
               }
+            }
+            const mb = bb.gameNameWithVariation,
+              Ab = (0, rb.e)(mb, !0);
+            return {
+              key: mb,
+              position: fb,
+              thumbnail: (0, Jb.jsx)(zb.d, {
+                game: mb
+              }),
+              name: (0, gb.o)(mb, Vb),
+              owner: null,
+              category: (0, gb.g)(mb),
+              ccu: (0, xb.c)(mb, Lb),
+              favourites: null,
+              discoverability: null !== (Sb = Qb[Ab]) && void 0 !== Sb ? Sb : null,
+              url: (0, gb.p)(Ab)
+            }
+          }))
+        }(db, Ib, bL, (cb - 1) * Kb, Qb) : [],
+        QL = !Db && null === yb,
+        YL = !QL && !Db && 0 === LL.length,
+        VL = null !== (Lb = null === yb || void 0 === yb ? void 0 : yb.totalPages) && void 0 !== Lb ? Lb : 1;
+      return (0, Jb.jsxs)("div", {
+        className: "StudioPage StudioLeaderboard",
+        children: [(0, Jb.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, Jb.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: Qb("studio:leaderboard")
+          })
+        }), (0, Jb.jsxs)("div", {
+          className: "StudioLeaderboardBanner",
+          children: [!Rb && (0, Jb.jsx)("div", {
+            children: Qb("studio:leaderboardBanner")
+          }), Rb && (0, Jb.jsx)("div", {
+            children: Qb("studio:leaderboardDormantBanner")
+          }), (0, Jb.jsx)("div", {
+            children: Qb("studio:leaderboardMetricsBanner", {
+              days: jb
+            })
+          })]
+        }), nb && (0, Jb.jsx)("div", {
+          className: "StudioLeaderboardScopes",
+          children: eb.map((bb => (0, Jb.jsx)(kb.ab, {
+            active: Cb === bb.scope,
+            onClick: () => {
+              Zb({
+                scope: bb.scope,
+                category: ub,
+                page: 1
+              })
+            },
+            children: Qb(bb.title)
+          }, bb.scope)))
+        }), (0, Jb.jsxs)("div", {
+          className: "StudioLeaderboardCategories",
+          children: [(0, Jb.jsx)(kb.ab, {
+            active: null === ub,
+            onClick: () => {
+              Zb({
+                scope: Cb,
+                category: null,
+                page: 1
+              })
+            },
+            children: Qb("studio:leaderboardAllCategories")
+          }), Sb.W.map((bb => (0, Jb.jsx)(kb.ab, {
+            active: ub === bb,
+            onClick: () => {
+              Zb({
+                scope: Cb,
+                category: bb,
+                page: 1
+              })
+            },
+            children: (0, Sb.kb)(bb)
+          }, bb)))]
+        }), QL && (0, Jb.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, Jb.jsx)(lb.c, {})
+        }), Db && (0, Jb.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: Qb("studio:failedToLoadLeaderboard")
+        }), YL && (0, Jb.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: Qb("studio:leaderboardEmpty")
+        }), !QL && !Db && !YL && (0, Jb.jsx)("div", {
+          className: "StudioLeaderboardTableScroll AnimFadeIn",
+          children: (0, Jb.jsx)(ab.e, {
+            className: "StudioTable",
+            columns: [{
+              key: "position",
+              header: "#"
+            }, {
+              key: "game",
+              header: Qb("general:game")
+            }, {
+              key: "owner",
+              header: Qb("general:owner")
+            }, ...null === ub ? [{
+              key: "category",
+              header: Qb("general:category")
+            }] : [], ...nb ? [{
+              key: "engagementScore",
+              header: "engagementScore"
+            }] : [], {
+              key: "playsPerDay",
+              header: Qb("studio:leaderboardPlaysPerDay")
+            }, {
+              key: "sessionLength",
+              header: Qb("studio:leaderboardSessionLength")
+            }, {
+              key: "retention",
+              header: Qb("studio:leaderboardSessionsPerPlayer")
+            }, ...Rb ? [] : [{
+              key: "ccu",
+              header: Qb("studio:metricCcu")
+            }], {
+              key: "favourites",
+              header: Qb("general:favourites")
+            }],
+            rows: LL,
+            getRowKey: bb => bb.key,
+            renderRow: bb => (0, Jb.jsxs)("tr", {
+              onClick: () => {
+                Vb(bb.url)
+              },
+              children: [(0, Jb.jsx)(Eb, {
+                position: bb.position
+              }), (0, Jb.jsx)("td", {
+                children: (0, Jb.jsx)(zb.f, {
+                  thumbnail: bb.thumbnail,
+                  name: bb.name
+                })
+              }), (0, Jb.jsxs)("td", {
+                className: "StudioLeaderboardOwner",
+                children: [null === bb.owner && "-", null !== bb.owner && (0, Jb.jsx)(Tb.f, {
+                  playerSocialPreview: bb.owner,
+                  showLocation: !1,
+                  opensProfileCard: !1
+                })]
+              }), null === ub && (0, Jb.jsx)("td", {
+                children: (0, Sb.kb)(bb.category)
+              }), nb && (0, Jb.jsx)(Bb, {
+                discoverability: bb.discoverability
+              }), (0, Jb.jsx)(Ob, {
+                discoverability: bb.discoverability
+              }), !Rb && (0, Jb.jsx)("td", {
+                children: null !== bb.ccu ? (0, fb.N)(bb.ccu) : "-"
+              }), (0, Jb.jsx)("td", {
+                children: null !== bb.favourites ? (0, fb.N)(bb.favourites) : "-"
+              })]
+            })
+          })
+        }), !Db && (0, Jb.jsx)(ib.b, {
+          className: "AnimFadeIn",
+          page: cb,
+          totalPages: VL,
+          onSetPage: bb => {
+            Zb({
+              scope: Cb,
+              category: ub,
+              page: bb
             })
           }
-        }),
-        cs = ss => {
-          (0, fs.h)(ss, Bs()), Cs.requested = !0, ls(!0), Os(!0), Gs(""), (0, fs.q)(As), Es.d.createPersonalWorld(As).then((ss => {
-            Os(!1);
-            const ks = Ts(ss);
-            !Cs.closed && Fs.current ? (ts(), ws(ss)) : ks || (0, fs.k)("Gx")
-          }), (ss => {
-            if (console.error("Failed to create personal world:", ss), Os(!1), Cs.requested = !1, Cs.closed || !Fs.current) return (0, fs.k)("none"), void Ms(ss);
-            Gs(ss.message), ls(!1)
-          }))
-        };
-      (0, os.useLayoutEffect)((() => {
-        Cs.requestClose = ss => {
-          if (Cs.requested || Vs) return (0, fs.h)(ss, Bs()), void ts();
-          cs(ss)
-        }
-      }));
-      const Ks = (0, fs.d)(As, Xs);
-      return (0, Hs.jsxs)("div", {
-        className: "CreateCustomLobby FirstWorldSetup",
-        children: [(0, Hs.jsx)("div", {
-          className: "CreateCustomLobbyTitleContainer",
-          children: (0, Hs.jsx)("div", {
-            className: "CreateCustomLobbyTitle",
-            children: Xs("homePage:myWorld")
-          })
-        }), (0, Hs.jsxs)("div", {
-          className: "FirstWorldSetupLead",
-          children: [(0, Hs.jsx)("div", {
-            className: "FirstWorldSetupSummary",
-            children: Ks
-          }), (0, Hs.jsx)(xs.h, {
-            className: "FirstWorldSetupPlay",
-            padDefaultFocus: !0,
-            loading: vs,
-            onClick: () => {
-              cs("play")
-            },
-            children: Xs("general:play")
-          }), Vs && (0, Hs.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: Vs
-          }), (0, Hs.jsxs)("button", {
-            type: "button",
-            className: "FirstWorldSetupCustomise",
-            "aria-expanded": us,
-            disabled: vs,
-            onClick: () => {
-              us || (0, fs.j)(), ns(!us)
-            },
-            children: [Xs("general:customize"), (0, Hs.jsx)(hs.c, {
-              name: us ? "caret-up" : "caret-down"
-            })]
-          })]
-        }), us && (0, Hs.jsx)(zs.c, {
-          locked: vs,
-          children: (0, Hs.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [(0, Hs.jsx)(qs.c, {
-              value: As.defaultGamemode,
-              onChange: ss => {
-                (0, ks.E)(ss) && ss !== As.defaultGamemode && ((0, fs.n)({
-                  defaultGamemode: ss
-                }), Ss({
-                  ...As,
-                  defaultGamemode: ss
-                }))
-              },
-              showAll: !1,
-              disabled: vs
-            }), (0, Hs.jsx)(qs.g, {
-              mapTypes: ks.k,
-              value: As.mapType,
-              onChange: ss => {
-                (0, ks.G)(ss) && ss !== As.mapType && ((0, fs.n)({
-                  mapType: ss
-                }), Ss({
-                  ...As,
-                  mapType: ss
-                }))
-              },
-              showAll: !1,
-              disabled: vs
-            }), (0, Hs.jsx)(ps.d, {
-              callbacks: {
-                dayNight: bs("dayNight"),
-                fallDamage: bs("fallDamage"),
-                survivalGuns: bs("survivalGuns")
-              },
-              disabled: vs,
-              advancedMode: !1
-            })]
-          })
         })]
       })
     }
   },
-  6803: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => hs
+  6934: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb,
+      f: () => Hb
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(6071),
-      Ps = ts(1428),
-      Os = ts(1516);
-    const zs = [...Es.o, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var Yb = Qb(1916),
+      Vb = Qb(1569);
 
-    function hs(ss) {
-      const {
-        disabled: Cs,
-        hideWrapper: ts
-      } = ss, {
-        t: ks
-      } = (0, Ps.F)(), hs = ss.advancedMode ? zs.map((Cs => [Cs, ss.callbacks[Cs]])) : Es.o.map((Cs => [Cs, ss.callbacks[Cs]])), xs = (0, Os.jsx)("div", {
-        className: os()("PluginsGrid", {
-          SectionBody: !ts
-        }),
-        children: hs.map((ss => {
-          let [ts, ks] = ss;
-          return (0, Os.jsx)(ps, {
-            plugin: ts,
-            callbacks: ks,
-            disabled: Cs
-          }, ts)
-        }))
-      });
-      return ts ? xs : (0, Os.jsxs)("div", {
-        className: "BloxdForm",
-        children: [(0, Os.jsx)("div", {
-          className: "SectionTitle",
-          children: ks("worldBuilder:pluginsSection")
-        }), xs]
-      })
-    }
-
-    function ps(ss) {
+    function Hb(bb) {
       let {
-        plugin: Cs,
-        callbacks: {
-          isEnabled: ts,
-          wG: ks
-        },
-        disabled: Es
-      } = ss;
-      const {
-        t: zs
-      } = (0, Ps.F)(), hs = ts();
-      return (0, Os.jsxs)("div", {
-        className: os()("PluginCard", {
-          PluginCardEnabled: hs,
-          PluginCardDisabledForm: Es
-        }),
-        "data-pad-focusable": !0,
-        "aria-disabled": Es || void 0,
-        onClick: () => {
-          Es || ks(!hs)
-        },
-        children: [(0, Os.jsx)("div", {
-          className: "PluginCardIcon",
-          children: (0, Os.jsx)("img", {
-            src: `/textures/games/classic/customGames/${Cs}.png`,
-            alt: Cs
-          })
-        }), (0, Os.jsxs)("div", {
-          className: "PluginCardBody",
-          children: [(0, Os.jsx)("div", {
-            className: "PluginCardTitle",
-            children: zs(xs[Cs])
-          }), (0, Os.jsx)("div", {
-            className: "PluginCardDescription",
-            children: zs(Ds[Cs])
-          })]
-        }), (0, Os.jsx)("span", {
-          className: "PluginCardToggleLabel",
-          children: zs(hs ? "general:on" : "general:off")
+        thumbnail: Lb,
+        name: Qb
+      } = bb;
+      return (0, Vb.jsxs)("div", {
+        className: "StudioTableGameCell",
+        children: [(0, Vb.jsx)("div", {
+          className: "StudioTableThumbnail",
+          children: Lb
+        }), (0, Vb.jsx)("span", {
+          className: "StudioTableGameName",
+          children: Qb
         })]
       })
     }
-    const xs = {
-        fallDamage: "classic:enableFallDamage",
-        tpRequests: "classic:enableTpRequests",
-        spawnProtection: "classic:enableSpawnProtection",
-        spawnReset: "classic:enableSpawnReset",
-        smpMarketplace: "classic:enableSmpMarketplace",
-        survivalGuns: "classic:enableSurvivalGuns",
-        dayNight: "classic:enableDayNight"
-      },
-      Ds = {
-        fallDamage: "classic:enableFallDamageDescription",
-        tpRequests: "classic:enableTpRequestsDescription",
-        spawnProtection: "classic:enableSpawnProtectionDescription",
-        spawnReset: "classic:enableSpawnResetDescription",
-        smpMarketplace: "classic:enableSmpMarketplaceDescription",
-        survivalGuns: "classic:enableSurvivalGunsDescription",
-        dayNight: "classic:enableDayNightDescription"
-      }
+
+    function Sb(bb) {
+      let {
+        game: Lb
+      } = bb;
+      return (0, Vb.jsx)("img", {
+        className: "StudioTableThumbnailImage",
+        src: (0, Yb.n)(Lb),
+        alt: ""
+      })
+    }
   },
-  39257: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => hs,
-      g: () => ps
+  8409: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Yb
     });
-    ts(49);
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(6071),
-      Ps = ts(392),
-      Os = ts(1428),
-      zs = ts(1516);
+    const Yb = {
+      1: Qb(8417),
+      2: Qb(8421),
+      3: Qb(8430)
+    }
+  },
+  6928: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => rb
+    });
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(1569);
 
-    function hs(ss) {
+    function rb(bb) {
       let {
-        value: Cs,
-        onChange: ts,
-        showAll: ks,
-        disabled: hs = !1
-      } = ss;
-      const {
-        t: ps
-      } = (0, Os.F)();
-      return (0, zs.jsxs)("div", {
-        className: os()("BloxdForm GamemodeForm", {
-          BasicOptions: !ks
-        }),
-        children: [(0, zs.jsx)("div", {
-          className: "SectionTitle",
-          children: ps("classic:defaultGamemode")
-        }), (0, zs.jsx)("div", {
-          className: "SectionBody",
-          children: Es.K.map((ss => ks || (0, Es.E)(ss) ? (0, zs.jsx)("button", {
-            type: "button",
-            className: os()("WorldGamemode", {
-              Selected: Cs === ss
-            }),
-            disabled: hs,
-            onClick: () => {
-              ts(ss)
-            },
-            style: {
-              "--background-image": `url(${Ps.r[ss]})`
-            },
-            children: Ps.p[ss]
-          }, ss) : null))
+        columns: Lb,
+        rows: Qb,
+        getRowKey: Vb,
+        renderRow: rb,
+        className: fb
+      } = bb;
+      return (0, Sb.jsxs)("table", {
+        className: Hb()("Table", fb),
+        children: [(0, Sb.jsx)("thead", {
+          children: (0, Sb.jsx)("tr", {
+            children: Lb.map((bb => (0, Sb.jsx)("th", {
+              children: bb.header
+            }, bb.key)))
+          })
+        }), (0, Sb.jsx)("tbody", {
+          children: Qb.map(((bb, Lb) => (0, Sb.jsx)(Yb.Fragment, {
+            children: rb(bb, Lb)
+          }, Vb(bb))))
         })]
       })
     }
-
-    function ps(ss) {
-      let {
-        mapTypes: Cs,
-        value: ts,
-        onChange: ks,
-        showAll: hs,
-        disabled: ps = !1,
-        children: xs
-      } = ss;
-      const {
-        t: Ds
-      } = (0, Os.F)();
-      return (0, zs.jsxs)("div", {
-        className: os()("BloxdForm MapTypeForm", {
-          BasicOptions: !hs
-        }),
-        children: [(0, zs.jsx)("div", {
-          className: "SectionTitle",
-          children: Ds("customLobby:mapType")
-        }), (0, zs.jsx)("div", {
-          className: "SectionBody",
-          children: Cs.map((ss => hs || (0, Es.G)(ss) ? (0, zs.jsx)("button", {
-            type: "button",
-            className: os()("MapType", {
-              Selected: ts === ss
-            }),
-            disabled: ps,
-            onClick: () => {
-              ks(ss)
-            },
-            style: {
-              "--background-image": `url(${Ps.k[ss]})`
-            },
-            children: Ps.h[ss]
-          }, ss) : null))
-        }), xs]
-      })
-    }
   },
-  6796: () => {},
-  39245: () => {}
+  6917: () => {},
+  8417: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  },
+  8421: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  },
+  8430: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

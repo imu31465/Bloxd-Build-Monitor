@@ -1,672 +1,703 @@
 export const id = 31;
 export const ids = [31];
 export const modules = {
-  39694: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Ts,
-      d: () => ws,
-      g: () => qs,
-      k: () => As,
-      o: () => Ds,
-      s: () => Xs,
-      u: () => Ms
+  40172: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => kb,
+      e: () => ab,
+      g: () => Xb,
+      k: () => Nb,
+      n: () => wb,
+      r: () => lb,
+      u: () => ib
     });
-    var ks = ts(36505),
-      os = ts(3865),
-      Es = ts(3873),
-      Ps = ts(10901),
-      Os = ts(1762),
-      zs = ts(39702),
-      hs = ts(49),
-      ps = ts(66),
-      xs = ts(1516);
+    var Yb = Qb(36801),
+      Vb = Qb(3852),
+      Hb = Qb(3861),
+      Sb = Qb(10909),
+      rb = Qb(1804),
+      fb = Qb(39712),
+      mb = Qb(73),
+      Ab = Qb(90),
+      Fb = Qb(1569);
 
-    function Ds() {
-      var ss;
-      return (0, Os.g)(os.i, (0, os.E)()), (0, xs.jsx)(xs.Fragment, {
-        children: null === (ss = (0, os.E)()) || void 0 === ss ? void 0 : ss.content
+    function wb() {
+      var bb;
+      return (0, rb.h)(Vb.h, (0, Vb.x)()), (0, Fb.jsx)(Fb.Fragment, {
+        children: null === (bb = (0, Vb.x)()) || void 0 === bb ? void 0 : bb.content
       })
     }
 
-    function qs(ss) {
-      var Cs;
+    function Xb(bb) {
+      var Lb;
       let {
-        show: ts
-      } = ss;
-      (0, Os.g)(os.i, (0, os.E)());
-      const zs = null === (Cs = (0, os.E)()) || void 0 === Cs ? void 0 : Cs.menu;
-      return (0, hs.useEffect)((() => {
-        var ss;
-        ts || (null === zs || void 0 === zs || null === (ss = zs.onClose) || void 0 === ss || ss.call(zs), (0, Es.p)())
-      }), [ts, zs]), (0, hs.useEffect)((() => ts ? (0, Ps.g)(Es.B, Es.f) : void 0), [ts]), (0, xs.jsx)(ks.b, {
-        showing: ts,
+        show: Qb
+      } = bb;
+      (0, rb.h)(Vb.h, (0, Vb.x)());
+      const fb = null === (Lb = (0, Vb.x)()) || void 0 === Lb ? void 0 : Lb.menu;
+      return (0, mb.useEffect)((() => {
+        var bb;
+        Qb || (null === fb || void 0 === fb || null === (bb = fb.onClose) || void 0 === bb || bb.call(fb), (0, Hb.p)())
+      }), [Qb, fb]), (0, mb.useEffect)((() => Qb ? (0, Sb.g)(Hb.y, Hb.h) : void 0), [Qb]), (0, Fb.jsx)(Yb.d, {
+        showing: Qb,
         globallyUniqueKey: "clientGameMenu",
-        children: null === zs || void 0 === zs ? void 0 : zs.content
+        children: null === fb || void 0 === fb ? void 0 : fb.content
       })
     }
-    const fs = new Map;
+    const Gb = new Map;
 
-    function Hs(ss) {
-      let Cs = fs.get(ss);
-      return Cs || (Cs = new zs.c, fs.set(ss, Cs)), Cs
+    function Tb(bb) {
+      let Lb = Gb.get(bb);
+      return Lb || (Lb = new fb.d, Gb.set(bb, Lb)), Lb
     }
 
-    function Ts(ss) {
+    function kb(bb) {
       let {
-        placement: Cs = "bottom"
-      } = ss;
-      const ts = (0, hs.useRef)(null);
-      return (0, hs.useLayoutEffect)((() => Hs(Cs).claim(ts.current)), [Cs]), (0, xs.jsx)("div", {
-        ref: ts,
-        id: `clientGameHud-${Cs}`,
+        placement: Lb = "bottom"
+      } = bb;
+      const Qb = (0, mb.useRef)(null);
+      return (0, mb.useLayoutEffect)((() => Tb(Lb).claim(Qb.current)), [Lb]), (0, Fb.jsx)("div", {
+        ref: Qb,
+        id: `clientGameHud-${Lb}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Ms(ss) {
-      return (0, zs.d)(Hs(ss))
+    function ib(bb) {
+      return (0, fb.f)(Tb(bb))
     }
 
-    function ws(ss) {
+    function ab(bb) {
       let {
-        children: Cs,
-        placement: ts = "bottom"
-      } = ss;
-      const ks = Ms(ts);
-      return ks ? (0, ps.createPortal)(Cs, ks) : null
+        children: Lb,
+        placement: Qb = "bottom"
+      } = bb;
+      const Yb = ib(Qb);
+      return Yb ? (0, Ab.createPortal)(Lb, Yb) : null
     }
-    const Xs = new zs.c;
+    const lb = new fb.d;
 
-    function As() {
-      const ss = (0, zs.d)(Xs);
-      return (0, xs.jsx)("div", {
+    function Nb() {
+      const bb = (0, fb.f)(lb);
+      return (0, Fb.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ss ? void 0 : {
-          "--top-hud-floor": `${ss}px`
+        style: null === bb ? void 0 : {
+          "--top-hud-floor": `${bb}px`
         },
-        children: (0, xs.jsx)(Ts, {
+        children: (0, Fb.jsx)(kb, {
           placement: "topCentre"
         })
       })
     }
   },
-  6763: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Ds
+  6921: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => wb
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(1679),
-      Ps = ts(1778),
-      Os = ts(5448),
-      zs = ts(763),
-      hs = ts(4445),
-      ps = ts(5469),
-      xs = ts(1516);
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(1729),
+      Sb = Qb(1821),
+      rb = Qb(4551),
+      fb = Qb(810),
+      mb = Qb(4515),
+      Ab = Qb(5607),
+      Fb = Qb(1569);
 
-    function Ds(ss) {
+    function wb(bb) {
       let {
-        game: Cs
-      } = ss;
-      const ts = (0, zs.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        ks = (0, hs.f)(Cs, ts),
-        Ds = (0, Os.f)(ks),
-        qs = void 0 !== Ds.blurhash;
-      return (0, xs.jsxs)("div", {
+        game: Lb
+      } = bb;
+      const Qb = (0, fb.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Yb = (0, mb.g)(Lb, Qb),
+        wb = (0, rb.c)(Yb),
+        Xb = void 0 !== wb.blurhash;
+      return (0, Fb.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Ds.isLoading && !qs && (0, xs.jsx)(Ps.b, {
+        children: [wb.isLoading && !Xb && (0, Fb.jsx)(Sb.c, {
           loaderType: "Secondary"
-        }), !Ds.failed && (null !== Ds.src || qs) && (0, xs.jsx)("div", {
-          className: os()("SchematicImage", ps.l, {
-            SchematicImageFadeIn: Ds.fadeIn && !qs
+        }), !wb.failed && (null !== wb.src || Xb) && (0, Fb.jsx)("div", {
+          className: Vb()("SchematicImage", Ab.e, {
+            SchematicImageFadeIn: wb.fadeIn && !Xb
           }),
-          style: (0, ps.i)(Ds),
-          children: (0, xs.jsx)(ps.e, {
-            image: Ds
+          style: (0, Ab.d)(wb),
+          children: (0, Fb.jsx)(Ab.b, {
+            image: wb
           })
-        }), Ds.failed && (0, xs.jsx)("div", {
+        }), wb.failed && (0, Fb.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xs.jsx)(Es.c, {
+          children: (0, Fb.jsx)(Hb.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  36532: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => hs
+  36823: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Fb
     });
-    var ks = ts(1803),
-      os = ts(1801),
-      Es = ts(2500),
-      Ps = ts(2295),
-      Os = ts(1516);
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(1852),
+      Sb = Qb(1845),
+      rb = Qb(2572),
+      fb = Qb(2367),
+      mb = Qb(1569);
 
-    function zs(ss) {
-      return Array.isArray(ss) ? ss.map((ss => "object" === typeof ss && "style" in ss && ss.style ? {
-        ...ss,
+    function Ab(bb) {
+      return Array.isArray(bb) ? bb.map((bb => "object" === typeof bb && "style" in bb && bb.style ? {
+        ...bb,
         style: {
-          ...ss.style,
+          ...bb.style,
           colour: void 0,
           color: void 0
         }
-      } : ss)) : ss
+      } : bb)) : bb
     }
 
-    function hs(ss) {
-      var Cs, ts;
+    function Fb(bb) {
+      var Lb, Qb;
       let {
-        title: hs,
-        buttonText: ps,
-        onClick: xs,
-        analyticsClick: Ds,
-        touchPressOn: qs
-      } = ss;
-      return (0, Os.jsxs)("div", {
-        className: "ShopHyperOffer",
+        title: Yb,
+        buttonText: Fb,
+        onClick: wb,
+        analyticsClick: Xb,
+        touchPressOn: Gb,
+        compact: Tb = !1
+      } = bb;
+      return (0, mb.jsxs)("div", {
+        className: Vb()("ShopHyperOffer", {
+          Compact: Tb
+        }),
         "data-pad-focusable": !0,
-        ...(0, ks.getAnalyticsClickAttributes)(Ds),
-        ...qs ? (0, os.i)(xs, qs) : {
-          onClick: xs
+        ...(0, Hb.getAnalyticsClickAttributes)(Xb),
+        ...Gb ? (0, Sb.f)(wb, Gb) : {
+          onClick: wb
         },
-        children: [(0, Os.jsx)(Es.c, {
+        children: [(0, mb.jsx)(rb.c, {
           className: "ShopHyperOfferLogo"
-        }), (0, Os.jsx)("div", {
+        }), (0, mb.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, Os.jsx)(Ps.c, {
-            text: null !== (Cs = zs(hs)) && void 0 !== Cs ? Cs : ""
+          children: (0, mb.jsx)(fb.d, {
+            text: null !== (Lb = Ab(Yb)) && void 0 !== Lb ? Lb : ""
           })
-        }), (0, Os.jsx)("div", {
+        }), !Tb && void 0 !== Fb && (0, mb.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, Os.jsx)(Ps.c, {
-            text: null !== (ts = zs(ps)) && void 0 !== ts ? ts : ""
+          children: (0, mb.jsx)(fb.d, {
+            text: null !== (Qb = Ab(Fb)) && void 0 !== Qb ? Qb : ""
           })
         })]
       })
     }
   },
-  36505: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Es
+  36801: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb
     });
-    var ks = ts(5974),
-      os = ts(5982);
+    var Yb = Qb(6108),
+      Vb = Qb(6116);
 
-    function Es(ss) {
+    function Hb(bb) {
       let {
-        children: Cs,
-        showing: ts,
-        globallyUniqueKey: Es,
-        alwaysMountChildren: Ps = !1,
-        doGameplayStartStopOnShow: Os = !0,
-        keepsMovement: zs = !1
-      } = ss;
-      return (0, os.e)(!0, ts, Es, zs), (0, ks.b)(Os, ts), ts || Ps ? Cs : null
+        children: Lb,
+        showing: Qb,
+        globallyUniqueKey: Hb,
+        alwaysMountChildren: Sb = !1,
+        doGameplayStartStopOnShow: rb = !0,
+        keepsMovement: fb = !1
+      } = bb;
+      return (0, Vb.c)(!0, Qb, Hb, fb), (0, Yb.b)(rb, Qb), Qb || Sb ? Lb : null
     }
   },
-  6768: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Os
+  6928: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => rb
     });
-    var ks = ts(49),
-      os = ts(1325),
-      Es = ts.n(os),
-      Ps = ts(1516);
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(1569);
 
-    function Os(ss) {
+    function rb(bb) {
       let {
-        columns: Cs,
-        rows: ts,
-        getRowKey: os,
-        renderRow: Os,
-        className: zs
-      } = ss;
-      return (0, Ps.jsxs)("table", {
-        className: Es()("Table", zs),
-        children: [(0, Ps.jsx)("thead", {
-          children: (0, Ps.jsx)("tr", {
-            children: Cs.map((ss => (0, Ps.jsx)("th", {
-              children: ss.header
-            }, ss.key)))
+        columns: Lb,
+        rows: Qb,
+        getRowKey: Vb,
+        renderRow: rb,
+        className: fb
+      } = bb;
+      return (0, Sb.jsxs)("table", {
+        className: Hb()("Table", fb),
+        children: [(0, Sb.jsx)("thead", {
+          children: (0, Sb.jsx)("tr", {
+            children: Lb.map((bb => (0, Sb.jsx)("th", {
+              children: bb.header
+            }, bb.key)))
           })
-        }), (0, Ps.jsx)("tbody", {
-          children: ts.map(((ss, Cs) => (0, Ps.jsx)(ks.Fragment, {
-            children: Os(ss, Cs)
-          }, os(ss))))
+        }), (0, Sb.jsx)("tbody", {
+          children: Qb.map(((bb, Lb) => (0, Sb.jsx)(Yb.Fragment, {
+            children: rb(bb, Lb)
+          }, Vb(bb))))
         })]
       })
     }
   },
-  36715: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Os,
-      e: () => zs,
-      f: () => hs,
-      j: () => ps,
-      l: () => Hs
+  37009: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => fb,
+      h: () => mb,
+      i: () => Ab,
+      k: () => Fb,
+      l: () => wb,
+      m: () => lb
     });
-    var ks = ts(49),
-      os = ts(5037),
-      Es = ts(3959),
-      Ps = ts(14);
-    const Os = 8,
-      zs = "InGameHeaderContainer",
-      hs = "TopRightElements";
+    var Yb = Qb(73),
+      Vb = Qb(4409),
+      Hb = Qb(3961),
+      Sb = Qb(30),
+      rb = Qb(5724);
+    const fb = 8,
+      mb = "InGameHeaderContainer",
+      Ab = "TopRightElements",
+      Fb = "TopRightAlerts";
 
-    function ps(ss) {
-      const [Cs] = (0, os.b)(), [ts, Es] = (0, ks.useState)(!1);
-      return (0, ks.useLayoutEffect)((() => {
-        if (!ss) return;
-        const Cs = document.querySelector(`.${zs}`),
-          ts = document.querySelector(`.${hs}`),
-          ks = () => {
-            const ks = ss.getBoundingClientRect(),
-              os = Cs ? Cs.getBoundingClientRect().right : 0,
-              Ps = ts ? ts.getBoundingClientRect().left : window.innerWidth,
-              zs = ks.left < os + Os,
-              hs = ks.right > Ps - Os;
-            Es(zs || hs)
+    function wb(bb) {
+      const [Lb] = (0, Vb.e)(), [Qb, Hb] = (0, Yb.useState)(!1);
+      return (0, Yb.useLayoutEffect)((() => {
+        if (!bb) return;
+        const Lb = document.querySelector(`.${mb}`),
+          Qb = document.querySelector(`.${Ab}`),
+          Yb = () => {
+            const Yb = bb.getBoundingClientRect(),
+              Vb = Lb ? Lb.getBoundingClientRect().right : 0,
+              Sb = Qb ? Qb.getBoundingClientRect().left : window.innerWidth,
+              rb = Yb.left < Vb + fb,
+              mb = Yb.right > Sb - fb;
+            Hb(rb || mb)
           };
-        ks();
-        const os = new ResizeObserver(ks);
-        return os.observe(ss), Cs && os.observe(Cs), ts && os.observe(ts), () => {
-          os.disconnect()
+        Yb();
+        const Vb = new ResizeObserver(Yb);
+        return Vb.observe(bb), Lb && Vb.observe(Lb), Qb && Vb.observe(Qb), () => {
+          Vb.disconnect()
         }
-      }), [ss, Cs]), ts
+      }), [bb, Lb]), Qb
     }
-    const xs = `.InGameUi .${zs}`,
-      Ds = [xs, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      qs = 1e3,
-      fs = {
+    const Xb = `.InGameUi .${mb}`,
+      Gb = [Xb, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      Tb = `.InGameUi .${Ab}`,
+      kb = `${Tb} .${rb.e}`,
+      ib = 1e3,
+      ab = {
         top: null,
-        bottom: null
+        bottom: null,
+        belowToasts: null
       };
 
-    function Hs(ss) {
-      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
-        ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [os, zs] = (0, ks.useState)(fs), hs = (0, ks.useRef)(null);
-      return (0, ks.useLayoutEffect)((() => {
-        if (!ss) return;
-        const ks = new ResizeObserver((() => {
-          fs()
+    function lb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
+        Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [rb, mb] = (0, Yb.useState)(ab), Ab = (0, Yb.useRef)(null);
+      return (0, Yb.useLayoutEffect)((() => {
+        if (!bb) return;
+        const Yb = new ResizeObserver((() => {
+          Nb()
         }));
-        ks.observe(ss), Cs && Cs !== ss && ks.observe(Cs);
-        let os = [];
+        Yb.observe(bb), Lb && Lb !== bb && Yb.observe(Lb);
+        let rb = [],
+          wb = null;
 
-        function ps(ss, Cs) {
-          zs((ts => ts.top === ss && ts.bottom === Cs ? ts : {
-            top: ss,
-            bottom: Cs
+        function ab(bb, Lb, Qb) {
+          mb((Yb => Yb.top === bb && Yb.bottom === Lb && Yb.belowToasts === Qb ? Yb : {
+            top: bb,
+            bottom: Lb,
+            belowToasts: Qb
           }))
         }
 
-        function fs() {
-          var Es, Ps, zs;
-          const hs = ss.getBoundingClientRect(),
-            qs = Math.ceil(hs.bottom),
-            fs = function() {
-              const ss = Ds.map((ss => document.querySelector(ss))).filter((ss => null !== ss));
-              for (const Cs of ss) os.includes(Cs) || ks.observe(Cs);
-              for (const Cs of os) ss.includes(Cs) || ks.unobserve(Cs);
-              return os = ss, ss
+        function lb(bb) {
+          var Qb, Yb;
+          const Vb = null !== (Qb = null === Lb || void 0 === Lb || null === (Yb = Lb.offsetParent) || void 0 === Yb ? void 0 : Yb.getBoundingClientRect().top) && void 0 !== Qb ? Qb : 0;
+          return Math.ceil(bb + fb / 2) - Math.round(Vb)
+        }
+
+        function Nb() {
+          var Lb;
+          const Hb = bb.getBoundingClientRect(),
+            Sb = Math.ceil(Hb.bottom),
+            mb = function() {
+              var bb, Lb;
+              const Qb = Gb.map((bb => document.querySelector(bb))).filter((bb => null !== bb));
+              wb = Vb ? document.querySelector(kb) : null;
+              const Hb = null === (bb = wb) || void 0 === bb ? void 0 : bb.closest(Tb),
+                Sb = null === (Lb = wb) || void 0 === Lb ? void 0 : Lb.closest(`.${Fb}`),
+                fb = wb && Hb && Sb ? [...Qb, wb, Hb, Sb] : Qb;
+              for (const Vb of fb) rb.includes(Vb) || Yb.observe(Vb);
+              for (const Vb of rb) fb.includes(Vb) || Yb.unobserve(Vb);
+              return rb = fb, Qb
             }(),
-            Hs = fs.filter((ss => {
-              const Cs = ss.getBoundingClientRect();
-              return Cs.width > 0 && Cs.height > 0 && hs.left < Cs.right + Os && hs.right > Cs.left - Os
+            Ab = function(bb) {
+              if (!wb) return null;
+              const Lb = wb.getBoundingClientRect();
+              return Lb.height <= 0 ? null : Array.from(wb.querySelectorAll(".NotificationToast")).some((Lb => {
+                const Qb = Lb.getBoundingClientRect();
+                return Qb.width > 0 && bb.left < Qb.right + fb && bb.right > Qb.left - fb
+              })) ? lb(Lb.bottom) : null
+            }(Hb),
+            ib = mb.filter((bb => {
+              const Lb = bb.getBoundingClientRect();
+              return Lb.width > 0 && Lb.height > 0 && Hb.left < Lb.right + fb && Hb.right > Lb.left - fb
             }));
-          if (0 === Hs.length && !ts) return void ps(null, qs);
-          const Ts = fs.find((ss => ss.matches(xs))),
-            Ms = Math.max(null !== (Es = null === Ts || void 0 === Ts ? void 0 : Ts.getBoundingClientRect().bottom) && void 0 !== Es ? Es : 0, ...Hs.map((ss => ss.getBoundingClientRect().bottom))),
-            ws = null !== (Ps = null === Cs || void 0 === Cs || null === (zs = Cs.offsetParent) || void 0 === zs ? void 0 : zs.getBoundingClientRect().top) && void 0 !== Ps ? Ps : 0;
-          ps(Math.ceil(Ms + Os / 2) - Math.round(ws), qs)
+          if (0 === ib.length && !Qb) return void ab(null, Sb, Ab);
+          const Nb = mb.find((bb => bb.matches(Xb)));
+          ab(lb(Math.max(null !== (Lb = null === Nb || void 0 === Nb ? void 0 : Nb.getBoundingClientRect().bottom) && void 0 !== Lb ? Lb : 0, ...ib.map((bb => bb.getBoundingClientRect().bottom)))), Sb, Ab)
         }
-        hs.current = fs;
-        const Hs = setInterval(fs, qs);
-        fs(), window.addEventListener("resize", fs);
-        const Ts = (0, Ps.l)(Es.g, fs);
+        Ab.current = Nb;
+        const sb = setInterval(Nb, ib);
+        Nb(), window.addEventListener("resize", Nb);
+        const xb = (0, Sb.j)(Hb.f, Nb);
         return () => {
-          hs.current = null, ks.disconnect(), clearInterval(Hs), window.removeEventListener("resize", fs), Ts()
+          Ab.current = null, Yb.disconnect(), clearInterval(sb), window.removeEventListener("resize", Nb), xb()
         }
-      }), [ss, Cs, ts]), (0, ks.useLayoutEffect)((() => {
-        var ss;
-        null === (ss = hs.current) || void 0 === ss || ss.call(hs)
-      }), [os.top]), os
+      }), [bb, Lb, Qb, Vb]), (0, Yb.useLayoutEffect)((() => {
+        var bb;
+        null === (bb = Ab.current) || void 0 === bb || bb.call(Ab)
+      }), [rb.top, rb.belowToasts]), rb
     }
   },
-  39738: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps,
-      i: () => os,
-      l: () => Es
+  40198: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb,
+      g: () => Vb,
+      h: () => Hb
     });
-    var ks = ts(49);
+    var Yb = Qb(73);
 
-    function os(ss) {
-      return Os(ss, zs)
+    function Vb(bb) {
+      return rb(bb, fb)
     }
 
-    function Es(ss) {
-      return Os(ss, hs)
+    function Hb(bb) {
+      return rb(bb, mb)
     }
 
-    function Ps(ss) {
-      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
+    function Sb(bb) {
+      return `${Math.floor(bb/60)}:${String(bb%60).padStart(2,"0")}`
     }
 
-    function Os(ss, Cs) {
-      const [, ts] = (0, ks.useState)(null);
-      return (0, ks.useEffect)((() => {
-        if (0 === ss) return;
-        const ks = window.setInterval((() => {
-          const ks = Cs(ss);
-          ts((Cs => (null === Cs || void 0 === Cs ? void 0 : Cs.endsAt) === ss && Cs.value === ks ? Cs : {
-            endsAt: ss,
-            value: ks
+    function rb(bb, Lb) {
+      const [, Qb] = (0, Yb.useState)(null);
+      return (0, Yb.useEffect)((() => {
+        if (0 === bb) return;
+        const Yb = window.setInterval((() => {
+          const Yb = Lb(bb);
+          Qb((Lb => (null === Lb || void 0 === Lb ? void 0 : Lb.endsAt) === bb && Lb.value === Yb ? Lb : {
+            endsAt: bb,
+            value: Yb
           }))
         }), 250);
         return () => {
-          window.clearInterval(ks)
+          window.clearInterval(Yb)
         }
-      }), [ss, Cs]), Cs(ss)
+      }), [bb, Lb]), Lb(bb)
     }
 
-    function zs(ss) {
-      return (ss - performance.now()) / 1e3
+    function fb(bb) {
+      return (bb - performance.now()) / 1e3
     }
 
-    function hs(ss) {
-      return Math.max(0, Math.ceil(zs(ss)))
+    function mb(bb) {
+      return Math.max(0, Math.ceil(fb(bb)))
     }
   },
-  10901: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Es,
-      g: () => os
+  10909: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Hb,
+      g: () => Vb
     });
-    let ks = null;
-    const os = function(ss) {
-        const Cs = {
-          cycle: ss,
+    let Yb = null;
+    const Vb = function(bb) {
+        const Lb = {
+          cycle: bb,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return ks = Cs, () => {
-          ks === Cs && (ks = null)
+        return Yb = Lb, () => {
+          Yb === Lb && (Yb = null)
         }
       },
-      Es = () => {
-        var ss;
-        return null !== (ss = ks) && void 0 !== ss && ss.canCycle() ? ks.cycle : null
+      Hb = () => {
+        var bb;
+        return null !== (bb = Yb) && void 0 !== bb && bb.canCycle() ? Yb.cycle : null
       }
   },
-  42483: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os
+  42986: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Vb
     });
-    const ks = 1e3;
+    const Yb = 1e3;
 
-    function os(ss, Cs) {
-      const ts = performance.now() + ss;
-      return 0 !== Cs && Math.abs(ts - Cs) < ks ? Cs : ts
+    function Vb(bb, Lb) {
+      const Qb = performance.now() + bb;
+      return 0 !== Lb && Math.abs(Qb - Lb) < Yb ? Lb : Qb
     }
   },
-  39613: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => ps,
-      i: () => Es,
-      k: () => Ds,
-      m: () => Os,
-      o: () => zs,
-      s: () => qs,
-      v: () => hs
+  39984: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Ab,
+      f: () => Hb,
+      h: () => wb,
+      i: () => rb,
+      k: () => fb,
+      o: () => Xb,
+      p: () => mb
     });
-    var ks = ts(14),
-      os = ts(1619);
-    const Es = "clientGameKillfeedChanged";
-    let Ps = null;
+    var Yb = Qb(30),
+      Vb = Qb(1676);
+    const Hb = "clientGameKillfeedChanged";
+    let Sb = null;
 
-    function Os() {
-      return (0, os.d)() ? null : Ps
+    function rb() {
+      return (0, Vb.f)() ? null : Sb
     }
 
-    function zs() {
-      ks.j.vx(Es)
+    function fb() {
+      Yb.i.YF(Hb)
     }
 
-    function hs(ss) {
-      return Ps = ss, zs(), () => {
-        Ps === ss && (Ps = null, zs())
+    function mb(bb) {
+      return Sb = bb, fb(), () => {
+        Sb === bb && (Sb = null, fb())
       }
     }
-    const ps = "clientGameHeldItemLabelChanged";
-    let xs = null;
+    const Ab = "clientGameHeldItemLabelChanged";
+    let Fb = null;
 
-    function Ds() {
-      return (0, os.d)() ? null : xs
+    function wb() {
+      return (0, Vb.f)() ? null : Fb
     }
 
-    function qs(ss) {
-      return xs = ss, ks.j.vx(ps), () => {
-        xs === ss && (xs = null, ks.j.vx(ps))
+    function Xb(bb) {
+      return Fb = bb, Yb.i.YF(Ab), () => {
+        Fb === bb && (Fb = null, Yb.i.YF(Ab))
       }
     }
   },
-  42474: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Es,
-      f: () => Ps
+  42980: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Hb,
+      h: () => Sb
     });
-    var ks = ts(14),
-      os = ts(1707);
-    class Es {
-      constructor(ss, Cs) {
-        this.sliceEvent = ss, this.slices = Cs, this.seq = 0
+    var Yb = Qb(30),
+      Vb = Qb(1750);
+    class Hb {
+      constructor(bb, Lb) {
+        this.sliceEvent = bb, this.slices = Lb, this.seq = 0
       }
-      get(ss) {
-        return this.slices[ss]
+      get(bb) {
+        return this.slices[bb]
       }
-      set(ss, Cs) {
-        this.slices[ss] = Cs, ks.j.vx(this.sliceEvent(ss), Cs, !0)
+      set(bb, Lb) {
+        this.slices[bb] = Lb, Yb.i.YF(this.sliceEvent(bb), Lb, !0)
       }
-      entry(ss) {
+      entry(bb) {
         return {
           seq: ++this.seq,
           at: performance.now(),
-          wire: ss
+          wire: bb
         }
       }
     }
 
-    function Ps(ss, Cs) {
-      return (0, os.d)(ss.sliceEvent(Cs), (() => ss.get(Cs)))
+    function Sb(bb, Lb) {
+      return (0, Vb.c)(bb.sliceEvent(Lb), (() => bb.get(Lb)))
     }
   },
-  42901: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      default: () => JC
+  43428: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      default: () => cL
     });
-    var ks = ts(49);
-    const os = "shootingLobby",
-      Es = {
+    var Yb = Qb(73);
+    const Vb = "shootingLobby",
+      Hb = {
         Red: "#fc6464",
         Blue: "#4f94f1"
       };
-    var Ps = ts(3865),
-      Os = ts(42732),
-      zs = ts(42724),
-      hs = ts(42455),
-      ps = ts(1325),
-      xs = ts.n(ps),
-      Ds = ts(1679),
-      qs = ts(39738),
-      fs = ts(1428),
-      Hs = ts(42465),
-      Ts = ts(42467),
-      Ms = ts(404);
-    const ws = "shootingOverlays:";
+    var Sb = Qb(3852),
+      rb = Qb(43247),
+      fb = Qb(43241),
+      mb = Qb(42953),
+      Ab = Qb(1385),
+      Fb = Qb.n(Ab),
+      wb = Qb(1729),
+      Xb = Qb(40198),
+      Gb = Qb(1477),
+      Tb = Qb(42968),
+      kb = Qb(42974),
+      ib = Qb(445);
+    const ab = "shootingOverlays:";
 
-    function Xs(ss, Cs) {
-      var ts;
-      return "tdm" === Cs && ns(ss) ? Es[ss] : null !== (ts = (0, Ms.Ib)(ss)) && void 0 !== ts ? ts : "#ffffff"
+    function lb(bb, Lb) {
+      var Qb;
+      return "tdm" === Lb && zb(bb) ? Hb[bb] : null !== (Qb = (0, ib.vb)(bb)) && void 0 !== Qb ? Qb : "#ffffff"
     }
 
-    function As(ss, Cs) {
+    function Nb(bb, Lb) {
       return {
-        "--team": Xs(ss, Cs)
+        "--team": lb(bb, Lb)
       }
     }
-    const Ss = {
-        Red: `${ws}teamRed`,
-        Blue: `${ws}teamBlue`
+    const sb = {
+        Red: `${ab}teamRed`,
+        Blue: `${ab}teamBlue`
       },
-      us = {
-        diamonds: `${ws}mutation_diamonds`,
-        explosives: `${ws}mutation_explosives`,
-        gungame: `${ws}mutation_gungame`
+      xb = {
+        diamonds: `${ab}mutation_diamonds`,
+        explosives: `${ab}mutation_explosives`,
+        gungame: `${ab}mutation_gungame`
       };
 
-    function ns(ss) {
-      return Object.hasOwn(Es, ss)
+    function zb(bb) {
+      return Object.hasOwn(Hb, bb)
     }
-    const vs = {
+    const Pb = {
       normal: "streak",
       explosives: "streak",
       diamonds: "diamonds",
       gungame: "kills"
     };
 
-    function ls(ss) {
-      return vs[ss]
+    function gb(bb) {
+      return Pb[bb]
     }
-    var Vs = ts(42474),
-      Gs = ts(1516);
-    const as = ["Red", "Blue"],
-      Fs = {
-        streak: `${ws}scoreIs_streak`,
-        diamonds: `${ws}scoreIs_diamonds`,
-        kills: `${ws}scoreIs_kills`
+    var Jb = Qb(42980),
+      eb = Qb(1569);
+    const Kb = ["Red", "Blue"],
+      pb = {
+        streak: `${ab}scoreIs_streak`,
+        diamonds: `${ab}scoreIs_diamonds`,
+        kills: `${ab}scoreIs_kills`
       };
 
-    function Bs(ss) {
-      var Cs;
+    function Mb(bb) {
+      var Lb;
       let {
-        store: ts,
-        variation: ks
-      } = ss;
+        store: Qb,
+        variation: Yb
+      } = bb;
       const {
-        t: os
-      } = (0, fs.F)(), Es = (0, Vs.f)(ts, "leaderboard"), Ps = (0, Vs.f)(ts, "hud"), [, Os = "lobby", , zs = "normal", , , hs = "", , , ps = null] = null !== (Cs = Ps.wire) && void 0 !== Cs ? Cs : [], Ms = (0, qs.l)("match" === Os ? Ps.endsAt : 0), Xs = (0, Ts.m)(), As = "tdm" === ks, ns = "normal" === zs ? null : us[zs], vs = "Blue" === hs ? [...as].reverse() : as, Bs = ss => "tdm" !== (null === ps || void 0 === ps ? void 0 : ps[0]) ? 0 : "Red" === ss ? ps[1] : ps[2];
-      return (0, Gs.jsxs)(Hs.g, {
+        t: Vb
+      } = (0, Gb.F)(), Hb = (0, Jb.h)(Qb, "leaderboard"), Sb = (0, Jb.h)(Qb, "hud"), [, rb = "lobby", , fb = "normal", , , mb = "", , , Ab = null] = null !== (Lb = Sb.wire) && void 0 !== Lb ? Lb : [], ib = (0, Xb.h)("match" === rb ? Sb.endsAt : 0), lb = (0, kb.l)(), Nb = "tdm" === Yb, zb = "normal" === fb ? null : xb[fb], Pb = "Blue" === mb ? [...Kb].reverse() : Kb, Mb = bb => "tdm" !== (null === Ab || void 0 === Ab ? void 0 : Ab[0]) ? 0 : "Red" === bb ? Ab[1] : Ab[2];
+      return (0, eb.jsxs)(Tb.f, {
         titleId: "shootingBoardTitle",
-        title: os(As ? `${ws}teamDeathmatch` : `${ws}freeForAll`),
-        className: xs()({
-          ShootingBoardFfa: !As
+        title: Vb(Nb ? `${ab}teamDeathmatch` : `${ab}freeForAll`),
+        className: Fb()({
+          ShootingBoardFfa: !Nb
         }),
-        meta: (0, Gs.jsxs)(Gs.Fragment, {
-          children: [ns && (0, Gs.jsx)("span", {
-            children: os(ns)
-          }), "match" === Os && (0, Gs.jsxs)("span", {
-            children: [(0, Gs.jsx)(Ds.c, {
+        meta: (0, eb.jsxs)(eb.Fragment, {
+          children: [zb && (0, eb.jsx)("span", {
+            children: Vb(zb)
+          }), "match" === rb && (0, eb.jsxs)("span", {
+            children: [(0, eb.jsx)(wb.b, {
               name: "stopwatch"
-            }), " ", (0, qs.e)(Ms)]
+            }), " ", (0, Xb.c)(ib)]
           })]
         }),
-        footer: (0, Gs.jsxs)(Gs.Fragment, {
-          children: [(0, Gs.jsx)("span", {
-            children: os(Fs[ls(zs)])
-          }), (0, Gs.jsx)("span", {
-            children: os(`${ws}kdLegend`)
+        footer: (0, eb.jsxs)(eb.Fragment, {
+          children: [(0, eb.jsx)("span", {
+            children: Vb(pb[gb(fb)])
+          }), (0, eb.jsx)("span", {
+            children: Vb(`${ab}kdLegend`)
           })]
         }),
-        children: [As && vs.map((ss => (0, Gs.jsx)(bs, {
-          title: os(Ss[ss]),
+        children: [Nb && Pb.map((bb => (0, eb.jsx)(ob, {
+          title: Vb(sb[bb]),
           team: {
-            id: ss,
-            score: Bs(ss),
-            mine: ss === hs
+            id: bb,
+            score: Mb(bb),
+            mine: bb === mb
           },
-          rows: Es.filter((Cs => Cs[2] === ss)),
-          localId: Xs
-        }, ss))), !As && (0, Gs.jsx)(bs, {
-          title: os(`${ws}players`),
+          rows: Hb.filter((Lb => Lb[2] === bb)),
+          localId: lb
+        }, bb))), !Nb && (0, eb.jsx)(ob, {
+          title: Vb(`${ab}players`),
           team: null,
-          rows: Es,
-          localId: Xs
+          rows: Hb,
+          localId: lb
         })]
       })
     }
 
-    function bs(ss) {
+    function ob(bb) {
       let {
-        title: Cs,
-        team: ts,
-        rows: ks,
-        localId: os
-      } = ss;
+        title: Lb,
+        team: Qb,
+        rows: Yb,
+        localId: Vb
+      } = bb;
       const {
-        t: Es
-      } = (0, fs.F)(), Ps = (0, Ts.o)(), Os = [{
+        t: Hb
+      } = (0, Gb.F)(), Sb = (0, kb.q)(), rb = [{
         key: "name",
-        header: (0, Gs.jsxs)("span", {
+        header: (0, eb.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, Gs.jsxs)("span", {
-            children: [Cs, (null === ts || void 0 === ts ? void 0 : ts.mine) && (0, Gs.jsxs)("span", {
+          children: [(0, eb.jsxs)("span", {
+            children: [Lb, (null === Qb || void 0 === Qb ? void 0 : Qb.mine) && (0, eb.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", Es(`${ws}you`)]
+              children: [" \xb7 ", Hb(`${ab}you`)]
             })]
-          }), ts && (0, Gs.jsx)("b", {
-            children: ts.score
+          }), Qb && (0, eb.jsx)("b", {
+            children: Qb.score
           })]
         })
       }, {
         key: "kills",
-        header: (0, Gs.jsx)("abbr", {
-          title: Es(`${ws}kills`),
-          children: Es(`${ws}killsShort`)
+        header: (0, eb.jsx)("abbr", {
+          title: Hb(`${ab}kills`),
+          children: Hb(`${ab}killsShort`)
         })
       }, {
         key: "deaths",
-        header: (0, Gs.jsx)("abbr", {
-          title: Es(`${ws}deaths`),
-          children: Es(`${ws}deathsShort`)
+        header: (0, eb.jsx)("abbr", {
+          title: Hb(`${ab}deaths`),
+          children: Hb(`${ab}deathsShort`)
         })
       }, {
         key: "score",
-        header: Es(`${ws}score`)
+        header: Hb(`${ab}score`)
       }];
-      return (0, Gs.jsx)(Hs.c, {
-        columns: Os,
-        teamStyle: ts ? As(ts.id, "tdm") : void 0,
-        rows: ks,
-        getRowKey: ss => ss[0],
-        renderRow: (ss, Cs) => {
-          const [ks, Es, Os, zs, hs, ps, Ds] = ss, qs = Cs + 1;
-          return (0, Gs.jsx)(Hs.b, {
-            playerId: ks,
-            name: Ps(Es),
-            mine: ks === os,
-            dead: !Ds,
-            style: ts ? void 0 : As(Os, "ffa"),
-            lead: !ts && (0, Gs.jsx)("span", {
-              className: xs()("ShootingBoardPlace", `Place${qs}`),
-              children: qs
+      return (0, eb.jsx)(Tb.c, {
+        columns: rb,
+        teamStyle: Qb ? Nb(Qb.id, "tdm") : void 0,
+        rows: Yb,
+        getRowKey: bb => bb[0],
+        renderRow: (bb, Lb) => {
+          const [Yb, Hb, rb, fb, mb, Ab, wb] = bb, Xb = Lb + 1;
+          return (0, eb.jsx)(Tb.b, {
+            playerId: Yb,
+            name: Sb(Hb),
+            mine: Yb === Vb,
+            dead: !wb,
+            style: Qb ? void 0 : Nb(rb, "ffa"),
+            lead: !Qb && (0, eb.jsx)("span", {
+              className: Fb()("ShootingBoardPlace", `Place${Xb}`),
+              children: Xb
             }),
-            values: [zs, hs, ps]
+            values: [fb, mb, Ab]
           })
         }
       })
     }
-    var cs = ts(42483);
+    var jb = Qb(42986);
 
-    function Ks(ss) {
-      return `shooting:${ss}`
+    function Ib(bb) {
+      return `shooting:${bb}`
     }
-    class Rs extends Vs.b {
+    class Eb extends Jb.e {
       constructor() {
-        super(Ks, {
+        super(Ib, {
           hud: {
             wire: null,
             endsAt: 0,
@@ -687,703 +718,704 @@ export const modules = {
           death: null
         })
       }
-      sD(ss, Cs) {
-        switch (ss) {
+      JF(bb, Lb) {
+        switch (bb) {
           case "shootingHud":
-            return this.receiveHud(Cs), !0;
-          case os: {
-            const ss = Cs;
+            return this.receiveHud(Lb), !0;
+          case Vb: {
+            const bb = Lb;
             return this.set("lobby", {
-              wire: ss,
-              startsAt: "lobby" === ss[0] ? (0, cs.b)(ss[2], this.get("lobby").startsAt) : 0
+              wire: bb,
+              startsAt: "lobby" === bb[0] ? (0, jb.c)(bb[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "shootingRoundEnd": {
-            const ss = Cs;
+            const bb = Lb;
             return this.set("roundEnd", {
-              wire: ss,
-              lobbyAt: "roundEnd" === ss[0] ? performance.now() + ss[17] : 0
+              wire: bb,
+              lobbyAt: "roundEnd" === bb[0] ? performance.now() + bb[17] : 0
             }), !0
           }
           case "shootingLeaderboard":
-            return this.set("leaderboard", Cs), !0;
+            return this.set("leaderboard", Lb), !0;
           case "shootingKillfeed":
-            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(Cs)]), !0;
+            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(Lb)]), !0;
           case "shootingEvent":
-            return this.receiveEvent(Cs), !0;
+            return this.receiveEvent(Lb), !0;
           default:
             return !1
         }
       }
-      receiveHud(ss) {
-        var Cs;
-        const ts = this.get("hud"),
-          ks = (null === (Cs = ts.wire) || void 0 === Cs ? void 0 : Cs[1]) === ss[1];
-        ts.wire && !ks && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
-          wire: ss,
-          endsAt: (0, cs.b)(ss[4], ks ? ts.endsAt : 0),
-          spawnProtectionEndsAt: 0 === ss[13] ? 0 : (0, cs.b)(ss[13], ts.spawnProtectionEndsAt)
+      receiveHud(bb) {
+        var Lb;
+        const Qb = this.get("hud"),
+          Yb = (null === (Lb = Qb.wire) || void 0 === Lb ? void 0 : Lb[1]) === bb[1];
+        Qb.wire && !Yb && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
+          wire: bb,
+          endsAt: (0, jb.c)(bb[4], Yb ? Qb.endsAt : 0),
+          spawnProtectionEndsAt: 0 === bb[13] ? 0 : (0, jb.c)(bb[13], Qb.spawnProtectionEndsAt)
         })
       }
-      receiveEvent(ss) {
-        switch (ss[0]) {
+      receiveEvent(bb) {
+        switch (bb[0]) {
           case "kill":
-            this.set("kill", this.entry(ss));
+            this.set("kill", this.entry(bb));
             break;
           case "tier":
-            this.set("tier", this.entry(ss));
+            this.set("tier", this.entry(bb));
             break;
           case "death":
-            this.set("death", this.entry(ss))
+            this.set("death", this.entry(bb))
         }
       }
     }
-    var Ls = ts(42485),
-      gs = ts(42490),
-      Us = ts(42497);
+    var Ob = Qb(42993),
+      Bb = Qb(42997),
+      hb = Qb(43002);
 
-    function ys(ss) {
-      var Cs;
+    function tb(bb) {
+      var Lb;
       let {
-        store: ts,
-        votes: ks,
-        variation: os
-      } = ss;
+        store: Qb,
+        votes: Yb,
+        variation: Vb
+      } = bb;
       const {
-        t: Es
-      } = (0, fs.F)(), Ps = (0, Vs.f)(ts, "lobby");
-      if ("lobby" !== Ps.wire[0]) return null;
-      const Os = Ps.wire;
-      return (0, Gs.jsx)(Ls.e, {
-        status: (0, Gs.jsx)(Ws, {
-          wire: Os,
-          startsAt: Ps.startsAt,
-          variation: os
+        t: Hb
+      } = (0, Gb.F)(), Sb = (0, Jb.h)(Qb, "lobby");
+      if ("lobby" !== Sb.wire[0]) return null;
+      const rb = Sb.wire;
+      return (0, eb.jsx)(Ob.e, {
+        status: (0, eb.jsx)(Cb, {
+          wire: rb,
+          startsAt: Sb.startsAt,
+          variation: Vb
         }),
-        cards: Os[9].length > 0 && (0, Gs.jsx)(Us.b, {
-          maps: Os[9],
-          myVoteWeight: null !== (Cs = Os[10]) && void 0 !== Cs ? Cs : 1,
-          votes: ks,
+        cards: rb[9].length > 0 && (0, eb.jsx)(hb.d, {
+          maps: rb[9],
+          myVoteWeight: null !== (Lb = rb[10]) && void 0 !== Lb ? Lb : 1,
+          mapAdd: rb[11],
+          votes: Yb,
           imageDir: "shooting",
-          mutationLabel: ss => "normal" === ss ? null : Es(us[ss])
+          mutationLabel: bb => "normal" === bb ? null : Hb(xb[bb])
         })
       })
     }
-    const Ws = (0, ks.memo)((function(ss) {
+    const Cb = (0, Yb.memo)((function(bb) {
       let {
-        wire: Cs,
-        startsAt: ts,
-        variation: ks
-      } = ss;
+        wire: Lb,
+        startsAt: Qb,
+        variation: Yb
+      } = bb;
       const {
-        t: os
-      } = (0, fs.F)(), [, Es, , Ps, Os, zs, hs, ps, xs] = Cs;
-      return (0, Gs.jsxs)(gs.k, {
-        waiting: "waiting" === Es,
-        startsAt: ts,
-        children: ["tdm" === ks && (0, Gs.jsxs)(Gs.Fragment, {
-          children: [(0, Gs.jsx)(gs.d, {
-            label: os(Ss.Blue),
-            count: hs,
-            cap: ps,
-            mine: "Blue" === xs,
-            style: As("Blue", "tdm")
-          }), (0, Gs.jsx)(gs.o, {
-            onPad: "" !== xs
-          }), (0, Gs.jsx)(gs.d, {
-            label: os(Ss.Red),
-            count: zs,
-            cap: ps,
-            mine: "Red" === xs,
-            style: As("Red", "tdm")
+        t: Vb
+      } = (0, Gb.F)(), [, Hb, , Sb, rb, fb, mb, Ab, Fb] = Lb;
+      return (0, eb.jsxs)(Bb.i, {
+        waiting: "waiting" === Hb,
+        startsAt: Qb,
+        children: ["tdm" === Yb && (0, eb.jsxs)(eb.Fragment, {
+          children: [(0, eb.jsx)(Bb.b, {
+            label: Vb(sb.Blue),
+            count: mb,
+            cap: Ab,
+            mine: "Blue" === Fb,
+            style: Nb("Blue", "tdm")
+          }), (0, eb.jsx)(Bb.l, {
+            onPad: "" !== Fb
+          }), (0, eb.jsx)(Bb.b, {
+            label: Vb(sb.Red),
+            count: fb,
+            cap: Ab,
+            mine: "Red" === Fb,
+            style: Nb("Red", "tdm")
           })]
-        }), "ffa" === ks && (0, Gs.jsx)(gs.g, {
-          count: Ps,
-          max: Os
+        }), "ffa" === Yb && (0, eb.jsx)(Bb.f, {
+          count: Sb,
+          max: rb
         })]
       })
     }));
-    var is = ts(12),
-      rs = ts(1762),
-      Zs = ts(39613),
-      Qs = ts(36715),
-      Is = ts(2477),
-      Ys = ts(42500);
-    const ds = (0, ks.memo)((function(ss) {
+    var qb = Qb(23),
+      ub = Qb(1804),
+      cb = Qb(39984),
+      yb = Qb(37009),
+      Wb = Qb(2556),
+      Db = Qb(43010);
+    const Ub = (0, Yb.memo)((function(bb) {
       let {
-        wire: Cs,
-        endsAt: ts,
-        leaderboard: os
-      } = ss;
+        wire: Lb,
+        endsAt: Qb,
+        leaderboard: Vb
+      } = bb;
       const {
-        t: Es
-      } = (0, fs.F)(), {
-        isTouchScreen: Ps
-      } = (0, is.j)(["isTouchScreen"]), [Os, zs] = (0, ks.useState)(null), [hs, ps] = (0, ks.useState)(null), {
-        top: xs
-      } = (0, Qs.l)(hs, Os, Ps);
-      (0, Ys.b)(Os, xs);
-      const [, , Ds, qs, , Hs, Ts, Ms, ws, Xs, As] = Cs, Ss = Hs > 0 ? Es("cubeWarfareHud:firstTo", {
-        target: Hs
-      }) : Es("cubeWarfareHud:timeLeft");
-      return (0, Gs.jsxs)("div", {
-        ref: zs,
+        t: Hb
+      } = (0, Gb.F)(), {
+        isTouchScreen: Sb
+      } = (0, qb.m)(["isTouchScreen"]), [rb, fb] = (0, Yb.useState)(null), [mb, Ab] = (0, Yb.useState)(null), {
+        top: Fb
+      } = (0, yb.m)(mb, rb, Sb);
+      (0, Db.b)(rb, Fb);
+      const [, , wb, Xb, , Tb, kb, ib, ab, lb, Nb] = Lb, sb = Tb > 0 ? Hb("cubeWarfareHud:firstTo", {
+        target: Tb
+      }) : Hb("cubeWarfareHud:timeLeft");
+      return (0, eb.jsxs)("div", {
+        ref: fb,
         className: "CubeWarfareScoreBarContainer",
-        style: null === xs ? void 0 : {
-          top: xs
+        style: null === Fb ? void 0 : {
+          top: Fb
         },
-        children: [(0, Gs.jsxs)("div", {
-          ref: ps,
+        children: [(0, eb.jsxs)("div", {
+          ref: Ab,
           className: "CubeWarfareScoreBar",
-          children: ["tdm" === Xs[0] && (0, Gs.jsx)(Ns, {
-            myTeam: Ts,
-            redScore: Xs[1],
-            blueScore: Xs[2],
-            leaderboard: os,
-            target: "diamonds" === qs ? Hs : 0,
-            clock: (0, Gs.jsx)(es, {
-              endsAt: ts,
-              label: Ss
+          children: ["tdm" === lb[0] && (0, eb.jsx)(nb, {
+            myTeam: kb,
+            redScore: lb[1],
+            blueScore: lb[2],
+            leaderboard: Vb,
+            target: "diamonds" === Xb ? Tb : 0,
+            clock: (0, eb.jsx)(Zb, {
+              endsAt: Qb,
+              label: sb
             })
-          }), "ffa" === Xs[0] && (0, Gs.jsx)(ms, {
-            myTeam: Ts,
-            myScore: ws,
-            myRank: Xs[1],
-            playerCount: Xs[2],
-            leader: Xs[3],
-            second: Xs[4],
-            spectating: Ms,
-            target: Hs,
-            clock: (0, Gs.jsx)(es, {
-              endsAt: ts,
-              label: Ss
+          }), "ffa" === lb[0] && (0, eb.jsx)(vb, {
+            myTeam: kb,
+            myScore: ab,
+            myRank: lb[1],
+            playerCount: lb[2],
+            leader: lb[3],
+            second: lb[4],
+            spectating: ib,
+            target: Tb,
+            clock: (0, eb.jsx)(Zb, {
+              endsAt: Qb,
+              label: sb
             })
           })]
-        }), null !== As && (0, Gs.jsxs)("div", {
+        }), null !== Nb && (0, eb.jsxs)("div", {
           className: "CubeWarfareScoreLine SmallTextBold",
-          children: [(0, Gs.jsx)("span", {
-            children: Es("cubeWarfareHud:gungameKills", {
-              kills: As[0],
-              target: Hs
+          children: [(0, eb.jsx)("span", {
+            children: Hb("cubeWarfareHud:gungameKills", {
+              kills: Nb[0],
+              target: Tb
             })
-          }), "" !== As[2] && (0, Gs.jsxs)(Gs.Fragment, {
-            children: [(0, Gs.jsx)("span", {
+          }), "" !== Nb[2] && (0, eb.jsxs)(eb.Fragment, {
+            children: [(0, eb.jsx)("span", {
               "aria-hidden": !0,
               children: "\xb7"
-            }), (0, Gs.jsx)("span", {
-              children: Es("cubeWarfareHud:nextWeapon")
-            }), (0, Gs.jsx)("span", {
+            }), (0, eb.jsx)("span", {
+              children: Hb("cubeWarfareHud:nextWeapon")
+            }), (0, eb.jsx)("span", {
               className: "CubeWarfareScoreLineItem",
-              children: (0, Gs.jsx)(Is.c, {
-                itemName: As[2],
+              children: (0, eb.jsx)(Wb.c, {
+                itemName: Nb[2],
                 amount: 0,
                 gunTransform: "none"
               })
             })]
           })]
-        }), null === As && "diamonds" === qs && (0, Gs.jsxs)("div", {
+        }), null === Nb && "diamonds" === Xb && (0, eb.jsxs)("div", {
           className: "CubeWarfareScoreLine SmallTextBold",
-          children: [(0, Gs.jsx)("span", {
+          children: [(0, eb.jsx)("span", {
             className: "CubeWarfareScoreLineItem",
-            children: (0, Gs.jsx)(Is.c, {
+            children: (0, eb.jsx)(Wb.c, {
               itemName: "Diamond",
               amount: 0
             })
-          }), (0, Gs.jsx)("span", {
-            children: Es("cubeWarfareHud:collectDiamonds")
+          }), (0, eb.jsx)("span", {
+            children: Hb("cubeWarfareHud:collectDiamonds")
           })]
-        }), null === As && "diamonds" !== qs && "tdm" === Ds && !Ms && (0, Gs.jsxs)("div", {
+        }), null === Nb && "diamonds" !== Xb && "tdm" === wb && !ib && (0, eb.jsxs)("div", {
           className: "CubeWarfareScoreLine SmallTextBold",
-          children: [(0, Gs.jsx)("span", {
-            children: Es("cubeWarfareHud:yourScore")
-          }), (0, Gs.jsx)("b", {
-            children: ws
+          children: [(0, eb.jsx)("span", {
+            children: Hb("cubeWarfareHud:yourScore")
+          }), (0, eb.jsx)("b", {
+            children: ab
           })]
         })]
       })
     }));
 
-    function es(ss) {
+    function Zb(bb) {
       let {
-        endsAt: Cs,
-        label: ts
-      } = ss;
-      const ks = (0, qs.l)(Cs);
-      return (0, Gs.jsxs)("div", {
+        endsAt: Lb,
+        label: Qb
+      } = bb;
+      const Yb = (0, Xb.h)(Lb);
+      return (0, eb.jsxs)("div", {
         className: "CubeWarfareClock",
-        children: [(0, Gs.jsx)("div", {
-          className: xs()("CubeWarfareClockTime", {
-            Urgent: ks < 60
+        children: [(0, eb.jsx)("div", {
+          className: Fb()("CubeWarfareClockTime", {
+            Urgent: Yb < 60
           }),
-          children: (0, qs.e)(ks)
-        }), (0, Gs.jsx)("div", {
+          children: (0, Xb.c)(Yb)
+        }), (0, eb.jsx)("div", {
           className: "CubeWarfareClockLabel",
-          children: ts
+          children: Qb
         })]
       })
     }
 
-    function Ns(ss) {
+    function nb(bb) {
       const {
-        t: Cs
-      } = (0, fs.F)(), ts = Cs => ss.leaderboard.filter((ss => ss[2] === Cs)), ks = {
+        t: Lb
+      } = (0, Gb.F)(), Qb = Lb => bb.leaderboard.filter((bb => bb[2] === Lb)), Yb = {
         team: "Red",
-        name: Cs(Ss.Red),
-        score: ss.redScore,
-        members: ts("Red")
-      }, os = {
+        name: Lb(sb.Red),
+        score: bb.redScore,
+        members: Qb("Red")
+      }, Vb = {
         team: "Blue",
-        name: Cs(Ss.Blue),
-        score: ss.blueScore,
-        members: ts("Blue")
-      }, [Es, Ps] = "Blue" === ss.myTeam ? [os, ks] : [ks, os], Os = (ts, ks) => (0, Gs.jsxs)("div", {
-        className: xs()("CubeWarfareSide", ks, `Team-${ts.team}`, {
-          Mine: ts.team === ss.myTeam
+        name: Lb(sb.Blue),
+        score: bb.blueScore,
+        members: Qb("Blue")
+      }, [Hb, Sb] = "Blue" === bb.myTeam ? [Vb, Yb] : [Yb, Vb], rb = (Qb, Yb) => (0, eb.jsxs)("div", {
+        className: Fb()("CubeWarfareSide", Yb, `Team-${Qb.team}`, {
+          Mine: Qb.team === bb.myTeam
         }),
-        style: As(ts.team, "tdm"),
-        children: [ts.team === ss.myTeam && (0, Gs.jsx)("span", {
+        style: Nb(Qb.team, "tdm"),
+        children: [Qb.team === bb.myTeam && (0, eb.jsx)("span", {
           className: "CubeWarfareYouTag",
-          children: Cs("shootingOverlays:you")
-        }), (0, Gs.jsx)("div", {
+          children: Lb("shootingOverlays:you")
+        }), (0, eb.jsx)("div", {
           className: "CubeWarfareHeads",
-          children: ts.members.map((ss => {
-            let [Cs, , , , , , ts] = ss;
-            return (0, Gs.jsx)("span", {
-              className: xs()("CubeWarfareHead", {
-                Dead: !ts
+          children: Qb.members.map((bb => {
+            let [Lb, , , , , , Qb] = bb;
+            return (0, eb.jsx)("span", {
+              className: Fb()("CubeWarfareHead", {
+                Dead: !Qb
               }),
-              children: (0, Gs.jsx)(Ts.e, {
-                playerId: Cs
+              children: (0, eb.jsx)(kb.e, {
+                playerId: Lb
               })
-            }, Cs)
+            }, Lb)
           }))
-        }), (0, Gs.jsxs)("div", {
+        }), (0, eb.jsxs)("div", {
           className: "CubeWarfareSideText",
-          children: [(0, Gs.jsx)("div", {
+          children: [(0, eb.jsx)("div", {
             className: "CubeWarfareSideName",
-            children: (0, Gs.jsx)("span", {
+            children: (0, eb.jsx)("span", {
               className: "CubeWarfareSideLabel",
-              children: ts.name
+              children: Qb.name
             })
-          }), (0, Gs.jsx)("div", {
+          }), (0, eb.jsx)("div", {
             className: "CubeWarfareSideScore SmallTextBold",
-            children: ts.score
+            children: Qb.score
           })]
-        }), (0, Gs.jsx)(sC, {
-          score: ts.score,
-          target: ss.target
+        }), (0, eb.jsx)(Rb, {
+          score: Qb.score,
+          target: bb.target
         })]
       });
-      return (0, Gs.jsxs)(Gs.Fragment, {
-        children: [Os(Es, "Left"), ss.clock, Os(Ps, "Right")]
+      return (0, eb.jsxs)(eb.Fragment, {
+        children: [rb(Hb, "Left"), bb.clock, rb(Sb, "Right")]
       })
     }
 
-    function ms(ss) {
-      var Cs;
+    function vb(bb) {
+      var Lb;
       const {
-        t: ts
-      } = (0, fs.F)(), ks = (0, Ts.o)(), os = null !== (Cs = ss.second) && void 0 !== Cs ? Cs : ss.spectating || ss.playerCount > 1 ? ss.leader : null;
-      return (0, Gs.jsxs)(Gs.Fragment, {
-        children: [!ss.spectating && (0, Gs.jsxs)("div", {
-          className: xs()("CubeWarfareSide", "Left", "Mine", "Ffa"),
+        t: Qb
+      } = (0, Gb.F)(), Yb = (0, kb.q)(), Vb = null !== (Lb = bb.second) && void 0 !== Lb ? Lb : bb.spectating || bb.playerCount > 1 ? bb.leader : null;
+      return (0, eb.jsxs)(eb.Fragment, {
+        children: [!bb.spectating && (0, eb.jsxs)("div", {
+          className: Fb()("CubeWarfareSide", "Left", "Mine", "Ffa"),
           style: {
-            "--team": (0, Ms.Ib)(ss.myTeam)
+            "--team": (0, ib.vb)(bb.myTeam)
           },
-          children: [(0, Gs.jsx)("span", {
+          children: [(0, eb.jsx)("span", {
             className: "CubeWarfareYouTag",
-            children: ts("shootingOverlays:you")
-          }), (0, Gs.jsxs)("div", {
+            children: Qb("shootingOverlays:you")
+          }), (0, eb.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, Gs.jsx)("div", {
+            children: [(0, eb.jsx)("div", {
               className: "CubeWarfareSideName",
-              children: (0, Gs.jsx)("span", {
+              children: (0, eb.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: ts("cubeWarfareHud:rank", {
-                  rank: ss.myRank
+                children: Qb("cubeWarfareHud:rank", {
+                  rank: bb.myRank
                 })
               })
-            }), (0, Gs.jsx)("div", {
+            }), (0, eb.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: ss.myScore
+              children: bb.myScore
             })]
-          }), (0, Gs.jsx)(sC, {
-            score: ss.myScore,
-            target: ss.target
+          }), (0, eb.jsx)(Rb, {
+            score: bb.myScore,
+            target: bb.target
           })]
-        }), ss.clock, null !== os && (0, Gs.jsxs)("div", {
-          className: xs()("CubeWarfareSide", "Right", "Ffa"),
-          children: [(0, Gs.jsxs)("div", {
+        }), bb.clock, null !== Vb && (0, eb.jsxs)("div", {
+          className: Fb()("CubeWarfareSide", "Right", "Ffa"),
+          children: [(0, eb.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, Gs.jsxs)("div", {
+            children: [(0, eb.jsxs)("div", {
               className: "CubeWarfareSideName",
-              children: [(0, Gs.jsx)("span", {
+              children: [(0, eb.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: null !== ss.second ? ts("cubeWarfareHud:second") : ts("cubeWarfareHud:leader")
-              }), (0, Gs.jsx)("span", {
+                children: null !== bb.second ? Qb("cubeWarfareHud:second") : Qb("cubeWarfareHud:leader")
+              }), (0, eb.jsx)("span", {
                 className: "CubeWarfareSideWho",
-                children: ks(os[1])
+                children: Yb(Vb[1])
               })]
-            }), (0, Gs.jsx)("div", {
+            }), (0, eb.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: os[2]
+              children: Vb[2]
             })]
-          }), (0, Gs.jsx)(sC, {
-            score: os[2],
-            target: ss.target
+          }), (0, eb.jsx)(Rb, {
+            score: Vb[2],
+            target: bb.target
           })]
         })]
       })
     }
 
-    function sC(ss) {
+    function Rb(bb) {
       let {
-        score: Cs,
-        target: ts
-      } = ss;
-      return (0, Gs.jsx)("div", {
-        className: xs()("CubeWarfareStrip", {
-          Progress: ts > 0
+        score: Lb,
+        target: Qb
+      } = bb;
+      return (0, eb.jsx)("div", {
+        className: Fb()("CubeWarfareStrip", {
+          Progress: Qb > 0
         }),
-        children: ts > 0 && (0, Gs.jsx)("i", {
+        children: Qb > 0 && (0, eb.jsx)("i", {
           style: {
-            transform: `scaleX(${Math.min(1,Cs/ts)})`
+            transform: `scaleX(${Math.min(1,Lb/Qb)})`
           }
         })
       })
     }
-    var CC = ts(39694);
-    const tC = (0, ks.memo)((function(ss) {
+    var db = Qb(40172);
+    const bL = (0, Yb.memo)((function(bb) {
       let {
-        wire: Cs
-      } = ss;
+        wire: Lb
+      } = bb;
       const {
-        isTouchScreen: ts
-      } = (0, is.j)(["isTouchScreen"]);
-      return ts ? (0, Gs.jsx)("div", {
+        isTouchScreen: Qb
+      } = (0, qb.m)(["isTouchScreen"]);
+      return Qb ? (0, eb.jsx)("div", {
         className: "CubeWarfarePerkColumnTouch",
-        children: (0, Gs.jsx)(kC, {
-          wire: Cs,
+        children: (0, eb.jsx)(LL, {
+          wire: Lb,
           touch: !0
         })
-      }) : (0, Gs.jsx)(CC.d, {
+      }) : (0, eb.jsx)(db.e, {
         placement: "bottomLeft",
-        children: (0, Gs.jsx)(kC, {
-          wire: Cs
+        children: (0, eb.jsx)(LL, {
+          wire: Lb
         })
       })
     }));
 
-    function kC(ss) {
+    function LL(bb) {
       let {
-        wire: Cs,
-        touch: ts = !1
-      } = ss;
+        wire: Lb,
+        touch: Qb = !1
+      } = bb;
       const {
-        t: ks
-      } = (0, fs.F)(), os = Cs[11], Es = Cs[12], Ps = Es.findIndex((ss => {
-        let [, Cs] = ss;
-        return os < Cs
+        t: Yb
+      } = (0, Gb.F)(), Vb = Lb[11], Hb = Lb[12], Sb = Hb.findIndex((bb => {
+        let [, Lb] = bb;
+        return Vb < Lb
       }));
-      return (0, Gs.jsxs)("div", {
+      return (0, eb.jsxs)("div", {
         className: "CubeWarfarePerkColumn",
-        children: [(0, Gs.jsxs)("div", {
+        children: [(0, eb.jsxs)("div", {
           className: "CubeWarfarePerkPoints SmallTextBold",
-          children: [(0, Gs.jsx)(Ds.c, {
+          children: [(0, eb.jsx)(wb.b, {
             name: "crosshairs"
-          }), os]
-        }), Es.map(((ss, Cs) => {
-          let [Os, zs, hs, ps, qs] = ss;
-          const fs = os >= zs,
-            Hs = 0 === Cs ? 0 : Es[Cs - 1][1],
-            Ts = fs ? 1 : Cs === Ps ? Math.max(0, (os - Hs) / (zs - Hs)) : 0;
-          return (0, Gs.jsxs)("div", {
-            className: xs()("CubeWarfarePerk", {
-              Active: qs,
-              Reached: fs,
-              Next: Cs === Ps
+          }), Vb]
+        }), Hb.map(((bb, Lb) => {
+          let [rb, fb, mb, Ab, Xb] = bb;
+          const Gb = Vb >= fb,
+            Tb = 0 === Lb ? 0 : Hb[Lb - 1][1],
+            kb = Gb ? 1 : Lb === Sb ? Math.max(0, (Vb - Tb) / (fb - Tb)) : 0;
+          return (0, eb.jsxs)("div", {
+            className: Fb()("CubeWarfarePerk", {
+              Active: Xb,
+              Reached: Gb,
+              Next: Lb === Sb
             }),
-            children: [(0, Gs.jsxs)("div", {
+            children: [(0, eb.jsxs)("div", {
               className: "CubeWarfarePerkTile",
-              children: [!fs && (0, Gs.jsx)("div", {
+              children: [!Gb && (0, eb.jsx)("div", {
                 className: "CubeWarfarePerkFill",
                 style: {
-                  transform: `scaleY(${Ts})`
+                  transform: `scaleY(${kb})`
                 }
-              }), (0, Gs.jsx)(Ds.c, {
-                name: ps || "lock"
+              }), (0, eb.jsx)(wb.b, {
+                name: Ab || "lock"
               })]
-            }), (0, Gs.jsxs)("div", {
+            }), (0, eb.jsxs)("div", {
               className: "CubeWarfarePerkText SmallTextBold",
-              children: [(0, Gs.jsx)("span", {
+              children: [(0, eb.jsx)("span", {
                 className: "CubeWarfarePerkName",
-                children: hs || ks("cubeWarfareHud:tier", {
-                  tier: Os
+                children: mb || Yb("cubeWarfareHud:tier", {
+                  tier: rb
                 })
-              }), (0, Gs.jsxs)("small", {
-                children: [fs && ks(qs ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !fs && !ts && ks("cubeWarfareHud:toGo", {
-                  count: zs - os
-                }), !fs && ts && (0, Gs.jsxs)(Gs.Fragment, {
-                  children: [(0, Gs.jsx)(Ds.c, {
+              }), (0, eb.jsxs)("small", {
+                children: [Gb && Yb(Xb ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !Gb && !Qb && Yb("cubeWarfareHud:toGo", {
+                  count: fb - Vb
+                }), !Gb && Qb && (0, eb.jsxs)(eb.Fragment, {
+                  children: [(0, eb.jsx)(wb.b, {
                     name: "crosshairs"
-                  }), " ", zs]
+                  }), " ", fb]
                 })]
               })]
             })]
-          }, Os)
+          }, rb)
         }))]
       })
     }
-    var oC = ts(42509);
-    const EC = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
+    var QL = Qb(43028);
+    const YL = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
 
-    function PC(ss) {
+    function VL(bb) {
       let {
-        store: Cs
-      } = ss;
-      const ts = pC((0, Vs.f)(Cs, "kill"), 2500),
-        ks = (0, Ts.o)();
-      return ts ? (0, Gs.jsx)(zC, {
-        victimName: ks(ts.wire[2]),
-        headshot: ts.wire[4],
-        killsThisLife: ts.wire[5],
-        gold: ts.wire[6]
-      }, ts.seq) : null
+        store: Lb
+      } = bb;
+      const Qb = fL((0, Jb.h)(Lb, "kill"), 2500),
+        Yb = (0, kb.q)();
+      return Qb ? (0, eb.jsx)(SL, {
+        victimName: Yb(Qb.wire[2]),
+        headshot: Qb.wire[4],
+        killsThisLife: Qb.wire[5],
+        gold: Qb.wire[6]
+      }, Qb.seq) : null
     }
 
-    function OC(ss) {
+    function HL(bb) {
       let {
-        store: Cs
-      } = ss;
-      const ts = pC((0, Vs.f)(Cs, "tier"), 3500);
-      return ts ? (0, Gs.jsx)(hC, {
-        tier: ts.wire[1],
-        perk: ts.wire[2],
-        icon: ts.wire[3]
-      }, ts.seq) : null
+        store: Lb
+      } = bb;
+      const Qb = fL((0, Jb.h)(Lb, "tier"), 3500);
+      return Qb ? (0, eb.jsx)(rL, {
+        tier: Qb.wire[1],
+        perk: Qb.wire[2],
+        icon: Qb.wire[3]
+      }, Qb.seq) : null
     }
 
-    function zC(ss) {
+    function SL(bb) {
       let {
-        victimName: Cs,
-        headshot: ts,
-        killsThisLife: ks,
-        gold: os
-      } = ss;
+        victimName: Lb,
+        headshot: Qb,
+        killsThisLife: Yb,
+        gold: Vb
+      } = bb;
       const {
-        t: Es
-      } = (0, fs.F)(), Ps = EC[Math.min(ks, EC.length - 1)];
-      return (0, Gs.jsxs)("div", {
+        t: Hb
+      } = (0, Gb.F)(), Sb = YL[Math.min(Yb, YL.length - 1)];
+      return (0, eb.jsxs)("div", {
         className: "CubeWarfareKillPop",
-        children: [Ps && (0, Gs.jsx)("div", {
+        children: [Sb && (0, eb.jsx)("div", {
           className: "CubeWarfareMultiKill SmallTextBold",
-          children: Es(Ps)
-        }), (0, Gs.jsxs)("div", {
+          children: Hb(Sb)
+        }), (0, eb.jsxs)("div", {
           className: "CubeWarfareKillLine SmallTextBold",
-          children: [(0, Gs.jsx)("span", {
+          children: [(0, eb.jsx)("span", {
             className: "CubeWarfareKillTag",
-            children: Es("cubeWarfareHud:eliminated")
-          }), (0, Gs.jsx)("span", {
+            children: Hb("cubeWarfareHud:eliminated")
+          }), (0, eb.jsx)("span", {
             className: "CubeWarfareKillName",
-            children: Cs
+            children: Lb
           })]
-        }), (0, Gs.jsxs)("div", {
+        }), (0, eb.jsxs)("div", {
           className: "CubeWarfareKillRewards",
-          children: [os > 0 && (0, Gs.jsxs)("span", {
+          children: [Vb > 0 && (0, eb.jsxs)("span", {
             className: "CubeWarfareReward Gold SmallTextBold",
-            children: [`+${os}`, (0, Gs.jsx)(Ds.c, {
+            children: [`+${Vb}`, (0, eb.jsx)(wb.b, {
               name: "coins",
               className: "CubeWarfareCoin"
             })]
-          }), ts && (0, Gs.jsxs)("span", {
+          }), Qb && (0, eb.jsxs)("span", {
             className: "CubeWarfareReward Headshot SmallTextBold",
-            children: [(0, Gs.jsx)(Ds.c, {
+            children: [(0, eb.jsx)(wb.b, {
               name: "crosshairs"
-            }), Es("shootingOverlays:headshot")]
+            }), Hb("shootingOverlays:headshot")]
           })]
         })]
       })
     }
 
-    function hC(ss) {
+    function rL(bb) {
       let {
-        tier: Cs,
-        perk: ts,
-        icon: ks
-      } = ss;
+        tier: Lb,
+        perk: Qb,
+        icon: Yb
+      } = bb;
       const {
-        t: os
-      } = (0, fs.F)();
-      return (0, Gs.jsxs)("div", {
+        t: Vb
+      } = (0, Gb.F)();
+      return (0, eb.jsxs)("div", {
         className: "CubeWarfareTierBanner",
-        children: [(0, Gs.jsx)("div", {
+        children: [(0, eb.jsx)("div", {
           className: "CubeWarfareTierIcon",
-          children: (0, Gs.jsx)(Ds.c, {
-            name: ks || "crosshairs"
+          children: (0, eb.jsx)(wb.b, {
+            name: Yb || "crosshairs"
           })
-        }), (0, Gs.jsxs)("div", {
-          children: [(0, Gs.jsx)("div", {
+        }), (0, eb.jsxs)("div", {
+          children: [(0, eb.jsx)("div", {
             className: "CubeWarfareTierTitle",
-            children: os("cubeWarfareHud:tierReached", {
-              tier: Cs
+            children: Vb("cubeWarfareHud:tierReached", {
+              tier: Lb
             })
-          }), (0, Gs.jsx)("div", {
+          }), (0, eb.jsx)("div", {
             className: "CubeWarfareTierPerk SmallTextBold",
-            children: ts ? os("cubeWarfareHud:perkActive", {
-              perk: ts
-            }) : os("cubeWarfareHud:noPerk")
+            children: Qb ? Vb("cubeWarfareHud:perkActive", {
+              perk: Qb
+            }) : Vb("cubeWarfareHud:noPerk")
           })]
         })]
       })
     }
 
-    function pC(ss, Cs) {
-      return (0, oC.b)(ss ? ss.at + Cs : 0), ss && performance.now() - ss.at < Cs ? ss : null
+    function fL(bb, Lb) {
+      return (0, QL.b)(bb ? bb.at + Lb : 0), bb && performance.now() - bb.at < Lb ? bb : null
     }
-    var xC = ts(3846);
+    var mL = Qb(3813);
 
-    function DC() {
-      var ss, Cs;
-      const ts = null === (ss = (0, xC.i)("currencyAmounts")) || void 0 === ss || null === (Cs = ss.gold) || void 0 === Cs ? void 0 : Cs.amount,
-        [os, Es] = (0, ks.useState)(0),
-        Ps = (0, ks.useRef)(ts);
-      return (0, ks.useEffect)((() => {
-        void 0 !== ts && void 0 !== Ps.current && ts > Ps.current && Es((ss => ss + 1)), Ps.current = ts
-      }), [ts]), void 0 === ts ? null : (0, Gs.jsx)(CC.d, {
+    function AL() {
+      var bb, Lb;
+      const Qb = null === (bb = (0, mL.j)("currencyAmounts")) || void 0 === bb || null === (Lb = bb.gold) || void 0 === Lb ? void 0 : Lb.amount,
+        [Vb, Hb] = (0, Yb.useState)(0),
+        Sb = (0, Yb.useRef)(Qb);
+      return (0, Yb.useEffect)((() => {
+        void 0 !== Qb && void 0 !== Sb.current && Qb > Sb.current && Hb((bb => bb + 1)), Sb.current = Qb
+      }), [Qb]), void 0 === Qb ? null : (0, eb.jsx)(db.e, {
         placement: "statBars",
-        children: (0, Gs.jsxs)("div", {
-          className: xs()("CubeWarfareWallet SmallTextBold", {
-            Bump: os > 0
+        children: (0, eb.jsxs)("div", {
+          className: Fb()("CubeWarfareWallet SmallTextBold", {
+            Bump: Vb > 0
           }),
-          children: [(0, Gs.jsx)(Ds.c, {
+          children: [(0, eb.jsx)(wb.b, {
             name: "coins",
             className: "CubeWarfareCoin"
-          }), ts]
-        }, os)
+          }), Qb]
+        }, Vb)
       })
     }
 
-    function qC(ss) {
+    function FL(bb) {
       let {
-        endsAt: Cs
-      } = ss;
-      return 0 === Cs ? null : (0, Gs.jsx)(HC, {
-        endsAt: Cs
-      }, Cs)
+        endsAt: Lb
+      } = bb;
+      return 0 === Lb ? null : (0, eb.jsx)(XL, {
+        endsAt: Lb
+      }, Lb)
     }
 
-    function fC(ss) {
+    function wL(bb) {
       let {
-        endsAt: Cs
-      } = ss;
-      return (0, oC.b)(Cs), Cs <= performance.now() ? null : (0, Gs.jsx)("div", {
+        endsAt: Lb
+      } = bb;
+      return (0, QL.b)(Lb), Lb <= performance.now() ? null : (0, eb.jsx)("div", {
         className: "CubeWarfareProtectionEdge"
       })
     }
 
-    function HC(ss) {
+    function XL(bb) {
       let {
-        endsAt: Cs
-      } = ss;
+        endsAt: Lb
+      } = bb;
       const {
-        t: ts
-      } = (0, fs.F)(), [os] = (0, ks.useState)((() => Math.max(0, Cs - performance.now())));
-      return (0, oC.b)(Cs), Cs <= performance.now() ? null : (0, Gs.jsxs)("div", {
+        t: Qb
+      } = (0, Gb.F)(), [Vb] = (0, Yb.useState)((() => Math.max(0, Lb - performance.now())));
+      return (0, QL.b)(Lb), Lb <= performance.now() ? null : (0, eb.jsxs)("div", {
         className: "CubeWarfareProtection",
-        children: [(0, Gs.jsx)(Ds.c, {
+        children: [(0, eb.jsx)(wb.b, {
           name: "shield-halved",
           className: "CubeWarfareProtectionIcon"
-        }), (0, Gs.jsxs)("div", {
+        }), (0, eb.jsxs)("div", {
           className: "CubeWarfareProtectionText SmallTextBold",
-          children: [ts("cubeWarfareHud:spawnProtected"), (0, Gs.jsx)("small", {
-            children: ts("cubeWarfareHud:spawnProtectedHint")
+          children: [Qb("cubeWarfareHud:spawnProtected"), (0, eb.jsx)("small", {
+            children: Qb("cubeWarfareHud:spawnProtectedHint")
           })]
-        }), (0, Gs.jsx)("div", {
+        }), (0, eb.jsx)("div", {
           className: "CubeWarfareProtectionDrain",
           style: {
-            "--cubeWarfareDrainMs": `${os}ms`
+            "--cubeWarfareDrainMs": `${Vb}ms`
           }
         })]
       })
     }
-    var TC = ts(42505),
-      MC = ts(2301);
-    const wC = ss => {
-      var Cs;
-      const ts = null === (Cs = ss.attributes.customAttributes) || void 0 === Cs ? void 0 : Cs.shotsLeft;
-      return "number" === typeof ts && ss.clipSize ? (0, Gs.jsx)(XC, {
-        item: ss,
-        shotsLeft: ts,
-        clipSize: ss.clipSize
+    var GL = Qb(43019),
+      TL = Qb(2370);
+    const kL = bb => {
+      var Lb;
+      const Qb = null === (Lb = bb.attributes.customAttributes) || void 0 === Lb ? void 0 : Lb.shotsLeft;
+      return "number" === typeof Qb && bb.clipSize ? (0, eb.jsx)(iL, {
+        item: bb,
+        shotsLeft: Qb,
+        clipSize: bb.clipSize
       }) : null
     };
 
-    function XC(ss) {
+    function iL(bb) {
       let {
-        item: Cs,
-        shotsLeft: ts,
-        clipSize: os
-      } = ss;
+        item: Lb,
+        shotsLeft: Qb,
+        clipSize: Vb
+      } = bb;
       const {
-        t: Es
-      } = (0, fs.F)(), Ps = function(ss, Cs, ts) {
-        const [os, Es] = (0, ks.useState)(null), Ps = (0, ks.useRef)(ss), Os = (0, ks.useRef)(0);
-        return (0, rs.e)("middleScreenBarInitiate", (ss => {
+        t: Hb
+      } = (0, Gb.F)(), Sb = function(bb, Lb, Qb) {
+        const [Vb, Hb] = (0, Yb.useState)(null), Sb = (0, Yb.useRef)(bb), rb = (0, Yb.useRef)(0);
+        return (0, ub.d)("middleScreenBarInitiate", (bb => {
           let {
-            duration: ts
-          } = ss;
-          ts >= 400 && Ps.current < Cs && Es({
-            key: ++Os.current,
-            ms: ts
+            duration: Qb
+          } = bb;
+          Qb >= 400 && Sb.current < Lb && Hb({
+            key: ++rb.current,
+            ms: Qb
           })
-        })), (0, rs.e)("middleScreenBarRemove", (() => {
-          Es(null)
-        })), (0, ks.useEffect)((() => {
-          const Cs = ss > Ps.current;
-          Ps.current = ss, Cs && Es(null)
-        }), [ss]), (0, ks.useEffect)((() => {
-          Es(null)
-        }), [ts]), (0, ks.useEffect)((() => {
-          if (!os) return;
-          const ss = window.setTimeout((() => {
-            Es(null)
-          }), os.ms);
+        })), (0, ub.d)("middleScreenBarRemove", (() => {
+          Hb(null)
+        })), (0, Yb.useEffect)((() => {
+          const Lb = bb > Sb.current;
+          Sb.current = bb, Lb && Hb(null)
+        }), [bb]), (0, Yb.useEffect)((() => {
+          Hb(null)
+        }), [Qb]), (0, Yb.useEffect)((() => {
+          if (!Vb) return;
+          const bb = window.setTimeout((() => {
+            Hb(null)
+          }), Vb.ms);
           return () => {
-            window.clearTimeout(ss)
+            window.clearTimeout(bb)
           }
-        }), [os]), os
-      }(ts, os, Cs.instance), Os = ts <= Math.ceil(.25 * os);
-      return (0, Gs.jsx)(CC.d, {
+        }), [Vb]), Vb
+      }(Qb, Vb, Lb.instance), rb = Qb <= Math.ceil(.25 * Vb);
+      return (0, eb.jsx)(db.e, {
         placement: "statBars",
-        children: (0, Gs.jsxs)("div", {
-          className: xs()("CubeWarfareAmmo", {
-            Low: Os,
-            Reloading: null !== Ps
+        children: (0, eb.jsxs)("div", {
+          className: Fb()("CubeWarfareAmmo", {
+            Low: rb,
+            Reloading: null !== Sb
           }),
-          children: [null === Ps && (0, Gs.jsxs)(Gs.Fragment, {
-            children: [(0, Gs.jsx)("span", {
+          children: [null === Sb && (0, eb.jsxs)(eb.Fragment, {
+            children: [(0, eb.jsx)("span", {
               className: "CubeWarfareAmmoMag SmallTextBold",
-              children: ts
-            }), (0, Gs.jsx)("span", {
+              children: Qb
+            }), (0, eb.jsx)("span", {
               className: "CubeWarfareAmmoClip SmallTextBold",
-              children: `/ ${os}`
+              children: `/ ${Vb}`
             })]
-          }), null !== Ps && (0, Gs.jsxs)("span", {
+          }), null !== Sb && (0, eb.jsxs)("span", {
             className: "CubeWarfareAmmoReloading SmallTextBold",
-            children: [Es("cubeWarfareHud:reloading"), (0, Gs.jsx)("i", {
+            children: [Hb("cubeWarfareHud:reloading"), (0, eb.jsx)("i", {
               className: "CubeWarfareAmmoReloadBar",
               style: {
-                "--cubeWarfareReloadMs": `${Ps.ms}ms`
+                "--cubeWarfareReloadMs": `${Sb.ms}ms`
               }
-            }, Ps.key)]
-          }), (0, Gs.jsx)("span", {
+            }, Sb.key)]
+          }), (0, eb.jsx)("span", {
             className: "CubeWarfareAmmoGun",
-            children: (0, Gs.jsx)(Is.c, {
-              itemName: Cs.name,
+            children: (0, eb.jsx)(Wb.c, {
+              itemName: Lb.name,
               amount: 0,
               gunTransform: "none"
             })
-          }), Os && null === Ps && (0, Gs.jsx)(MC.e, {
+          }), rb && null === Sb && (0, eb.jsx)(TL.b, {
             noaAction: "ReloadGun",
             className: "CubeWarfareAmmoKey",
             padHidesKey: !0
@@ -1392,636 +1424,644 @@ export const modules = {
       })
     }
 
-    function AC(ss) {
+    function aL(bb) {
       let {
-        store: Cs
-      } = ss;
-      const ts = (0, Vs.f)(Cs, "hud"),
-        os = (0, Vs.f)(Cs, "leaderboard"),
-        Es = (0, Ts.n)();
-      ! function(ss) {
-        (0, ks.useEffect)((() => {
-          const Cs = (0, Zs.v)({
-              headshot: (Cs, ts) => {
-                var ks;
-                const os = performance.now(),
-                  Es = ss.get("killfeed").findLast((ss => {
+        store: Lb
+      } = bb;
+      const Qb = (0, Jb.h)(Lb, "hud"),
+        Vb = (0, Jb.h)(Lb, "leaderboard"),
+        Hb = (0, kb.p)();
+      ! function(bb) {
+        (0, Yb.useEffect)((() => {
+          const Lb = (0, cb.p)({
+              headshot: (Lb, Qb) => {
+                var Yb;
+                const Vb = performance.now(),
+                  Hb = bb.get("killfeed").findLast((bb => {
                     let {
-                      at: ks,
-                      wire: Es
-                    } = ss;
-                    return Es[0] === Cs && Es[1] === ts && os - ks < 3e3
+                      at: Yb,
+                      wire: Hb
+                    } = bb;
+                    return Hb[0] === Lb && Hb[1] === Qb && Vb - Yb < 3e3
                   }));
-                return null !== (ks = null === Es || void 0 === Es ? void 0 : Es.wire[3]) && void 0 !== ks && ks
+                return null !== (Yb = null === Hb || void 0 === Hb ? void 0 : Hb.wire[3]) && void 0 !== Yb && Yb
               },
-              streakLabel: ss => `\xd7${ss}`
+              streakLabel: bb => `\xd7${bb}`
             }),
-            ts = (0, Zs.s)(wC);
+            Qb = (0, cb.o)(kL);
           return () => {
-            Cs(), ts()
+            Lb(), Qb()
           }
-        }), [ss])
-      }(Cs);
-      const Ps = ts.wire;
-      if (!Ps || "match" !== Ps[1] || Es) return null;
-      const Os = !Ps[7];
-      return (0, Gs.jsxs)("div", {
+        }), [bb])
+      }(Lb);
+      const Sb = Qb.wire;
+      if (!Sb || "match" !== Sb[1] || Hb) return null;
+      const rb = !Sb[7];
+      return (0, eb.jsxs)("div", {
         className: "CubeWarfareHud",
-        children: [(0, Gs.jsx)(ds, {
-          wire: Ps,
-          endsAt: ts.endsAt,
-          leaderboard: os
-        }), Os && (0, Gs.jsxs)(Gs.Fragment, {
-          children: [(0, Gs.jsx)(tC, {
-            wire: Ps
-          }), (0, Gs.jsx)(SC, {
-            store: Cs,
-            protectionEndsAt: ts.spawnProtectionEndsAt
-          }), (0, Gs.jsx)(DC, {}), (0, Gs.jsx)(fC, {
-            endsAt: ts.spawnProtectionEndsAt
+        children: [(0, eb.jsx)(Ub, {
+          wire: Sb,
+          endsAt: Qb.endsAt,
+          leaderboard: Vb
+        }), rb && (0, eb.jsxs)(eb.Fragment, {
+          children: [(0, eb.jsx)(bL, {
+            wire: Sb
+          }), (0, eb.jsx)(lL, {
+            store: Lb,
+            protectionEndsAt: Qb.spawnProtectionEndsAt
+          }), (0, eb.jsx)(AL, {}), (0, eb.jsx)(wL, {
+            endsAt: Qb.spawnProtectionEndsAt
           })]
         })]
       })
     }
 
-    function SC(ss) {
+    function lL(bb) {
       let {
-        store: Cs,
-        protectionEndsAt: ts
-      } = ss;
+        store: Lb,
+        protectionEndsAt: Qb
+      } = bb;
       const {
-        isTouchScreen: ks
-      } = (0, is.j)(["isTouchScreen"]), os = (0, rs.g)("aimingOverlay", "none"), Es = (0, Gs.jsx)(qC, {
-        endsAt: ts
-      }), Ps = (0, Gs.jsx)(OC, {
-        store: Cs
-      }), Os = (0, Gs.jsx)(PC, {
-        store: Cs
+        isTouchScreen: Yb
+      } = (0, qb.m)(["isTouchScreen"]), Vb = (0, ub.h)("aimingOverlay", "none"), Hb = (0, eb.jsx)(FL, {
+        endsAt: Qb
+      }), Sb = (0, eb.jsx)(HL, {
+        store: Lb
+      }), rb = (0, eb.jsx)(VL, {
+        store: Lb
       });
-      if (!ks) return (0, Gs.jsxs)(TC.e, {
+      if (!Yb) return (0, eb.jsxs)(GL.c, {
         place: "OverHotbar",
-        children: [Es, Ps, Os]
+        children: [Hb, Sb, rb]
       });
-      const zs = "sniper" === os;
-      return (0, Gs.jsxs)(Gs.Fragment, {
-        children: [(0, Gs.jsxs)(TC.e, {
+      const fb = "sniper" === Vb;
+      return (0, eb.jsxs)(eb.Fragment, {
+        children: [(0, eb.jsxs)(GL.c, {
           place: "AboveCrosshair",
-          hidden: zs,
-          children: [Es, Os]
-        }), (0, Gs.jsx)(TC.e, {
+          hidden: fb,
+          children: [Hb, rb]
+        }), (0, eb.jsx)(GL.c, {
           place: "BelowCrosshair",
-          hidden: zs,
-          children: Ps
+          hidden: fb,
+          children: Sb
         })]
       })
     }
-    var uC = ts(42524),
-      nC = ts(392),
-      vC = ts(1766),
-      lC = ts(42529),
-      VC = ts(42517);
+    var NL = Qb(43038),
+      sL = Qb(430),
+      xL = Qb(1811),
+      zL = Qb(43045),
+      PL = Qb(43034);
 
-    function GC(ss) {
-      var Cs;
+    function gL(bb) {
+      var Lb;
       let {
-        store: ts,
-        variation: ks,
-        state: os
-      } = ss;
+        store: Qb,
+        variation: Yb,
+        state: Vb
+      } = bb;
       const {
-        t: Es
-      } = (0, fs.F)(), Ps = (0, Vs.f)(ts, "death"), Os = (0, Vs.f)(ts, "leaderboard"), zs = (0, Ts.o)(), hs = (0, VC.d)(Ps, os.alive), [, ps, xs, qs, Hs, Ms, As, Ss, us] = null !== hs && void 0 !== hs ? hs : [], ns = "player" === ps && "" !== xs, vs = null === (Cs = Os.find((ss => ss[0] === xs))) || void 0 === Cs ? void 0 : Cs[2];
-      return (0, Gs.jsxs)("div", {
+        t: Hb
+      } = (0, Gb.F)(), Sb = (0, Jb.h)(Qb, "death"), rb = (0, Jb.h)(Qb, "leaderboard"), fb = (0, kb.q)(), mb = (0, PL.e)(Sb, Vb.alive), [, Ab, Fb, Xb, Tb, ib, Nb, sb, xb] = null !== mb && void 0 !== mb ? mb : [], zb = "player" === Ab && "" !== Fb, Pb = null === (Lb = rb.find((bb => bb[0] === Fb))) || void 0 === Lb ? void 0 : Lb[2];
+      return (0, eb.jsxs)("div", {
         className: "ShootingDeathCard MatchDeathCard",
         style: {
-          "--team": ns && vs ? Xs(vs, ks) : void 0
+          "--team": zb && Pb ? lb(Pb, Yb) : void 0
         },
-        children: [(0, Gs.jsx)(lC.c, {
-          killerId: ns && null !== xs && void 0 !== xs ? xs : null,
-          eyebrow: ns && Es(`${ws}killedBy`),
-          title: ns ? zs(null !== qs && void 0 !== qs ? qs : "") : Es(aC(ps)),
-          detail: Hs && (0, Gs.jsxs)(Gs.Fragment, {
-            children: [(0, Gs.jsx)("span", {
+        children: [(0, eb.jsx)(zL.b, {
+          killerId: zb && null !== Fb && void 0 !== Fb ? Fb : null,
+          eyebrow: zb && Hb(`${ab}killedBy`),
+          title: zb ? fb(null !== Xb && void 0 !== Xb ? Xb : "") : Hb(JL(Ab)),
+          detail: Tb && (0, eb.jsxs)(eb.Fragment, {
+            children: [(0, eb.jsx)("span", {
               className: "ShootingDeathGun",
-              children: (0, Gs.jsx)(Is.c, {
-                itemName: Hs,
+              children: (0, eb.jsx)(Wb.c, {
+                itemName: Tb,
                 amount: 0,
                 gunTransform: "none"
               })
-            }), (0, Gs.jsx)("span", {
-              children: Hs
-            }), Ms && (0, Gs.jsxs)("span", {
+            }), (0, eb.jsx)("span", {
+              children: Tb
+            }), ib && (0, eb.jsxs)("span", {
               className: "ShootingDeathHeadshot",
-              children: [(0, Gs.jsx)(Ds.c, {
+              children: [(0, eb.jsx)(wb.b, {
                 name: "crosshairs"
-              }), " ", Es(`${ws}headshot`)]
+              }), " ", Hb(`${ab}headshot`)]
             })]
           }),
-          state: os
-        }), hs && (0, Gs.jsxs)("div", {
+          state: Vb
+        }), mb && (0, eb.jsxs)("div", {
           className: "ShootingDeathLife",
-          children: [(0, Gs.jsx)(Ts.k, {
-            value: String(As),
-            label: Es(`${ws}killsThisLife`)
-          }), (0, Gs.jsx)(Ts.k, {
-            icon: (0, Gs.jsx)(Ds.c, {
+          children: [(0, eb.jsx)(kb.i, {
+            value: String(Nb),
+            label: Hb(`${ab}killsThisLife`)
+          }), (0, eb.jsx)(kb.i, {
+            icon: (0, eb.jsx)(wb.b, {
               name: "crosshairs"
             }),
-            value: String(Ss),
-            label: Es(`${ws}streakPoints`)
-          }), (0, Gs.jsx)(Ts.k, {
-            icon: (0, Gs.jsx)(Ds.c, {
+            value: String(sb),
+            label: Hb(`${ab}streakPoints`)
+          }), (0, eb.jsx)(kb.i, {
+            icon: (0, eb.jsx)(wb.b, {
               name: "coins"
             }),
-            value: `+${us}`,
-            label: Es(`${ws}goldEarned`),
+            value: `+${xb}`,
+            label: Hb(`${ab}goldEarned`),
             gold: !0
           })]
-        }), (0, Gs.jsxs)("div", {
+        }), (0, eb.jsxs)("div", {
           className: "ShootingDeathActions",
-          children: [(0, Gs.jsx)(vC.c, {
+          children: [(0, eb.jsx)(xL.e, {
             className: "ShootingDeathLoadout",
             onClick: () => {
-              is.c.set({
-                openEverythingMenuName: nC.l.SHOP
+              qb.c.set({
+                openEverythingMenuName: sL.p.SHOP
               })
             },
             touchPressOn: "pointerup",
-            children: (0, Gs.jsxs)("span", {
+            children: (0, eb.jsxs)("span", {
               className: "ShootingDeathLoadoutText",
-              children: [Es(`${ws}changeLoadout`), (0, Gs.jsx)(MC.e, {
+              children: [Hb(`${ab}changeLoadout`), (0, eb.jsx)(TL.b, {
                 noaAction: "OpenShop",
                 padHidesKey: !0
               })]
             })
-          }), (0, Gs.jsx)("div", {
+          }), (0, eb.jsx)("div", {
             className: "ShootingDeathStatus FullyFancyText",
-            children: os.status
+            children: Vb.status
           })]
         })]
       })
     }
 
-    function aC(ss) {
-      switch (ss) {
+    function JL(bb) {
+      switch (bb) {
         case "self":
-          return `${ws}diedSelf`;
+          return `${ab}diedSelf`;
         case "void":
-          return `${ws}diedVoid`;
+          return `${ab}diedVoid`;
         default:
           return "respawnPage:youDied"
       }
     }
-    var FC = ts(2418);
-    const BC = [1, 0, 2],
-      bC = [`${ws}place1`, `${ws}place2`, `${ws}place3`],
-      cC = [`${ws}place1Short`, `${ws}place2Short`, `${ws}place3Short`],
-      KC = {
-        streak: `${ws}reasonTimeUp_streak`,
-        diamonds: `${ws}reasonTimeUp_diamonds`,
-        kills: `${ws}reasonTimeUp_kills`
+    var eL = Qb(2476);
+    const KL = [1, 0, 2],
+      pL = [`${ab}place1`, `${ab}place2`, `${ab}place3`],
+      ML = [`${ab}place1Short`, `${ab}place2Short`, `${ab}place3Short`],
+      oL = {
+        streak: `${ab}reasonTimeUp_streak`,
+        diamonds: `${ab}reasonTimeUp_diamonds`,
+        kills: `${ab}reasonTimeUp_kills`
       },
-      RC = {
+      jL = {
         streak: null,
-        diamonds: `${ws}reasonTarget_diamonds`,
-        kills: `${ws}reasonTarget_kills`
+        diamonds: `${ab}reasonTarget_diamonds`,
+        kills: `${ab}reasonTarget_kills`
       };
 
-    function LC(ss) {
+    function IL(bb) {
       let {
-        store: Cs
-      } = ss;
-      const ts = (0, Vs.f)(Cs, "roundEnd"),
-        ks = (0, Vs.f)(Cs, "hud").wire,
-        os = (0, FC.g)("localPlayerAlive"),
-        Es = (0, qs.l)(ts.lobbyAt),
-        Ps = (0, Ts.n)();
-      return "roundEnd" !== ts.wire[0] || !ks || !os || Es <= 0 || Ps ? null : (0, Gs.jsx)(gC, {
-        wire: ts.wire,
-        hud: ks,
-        lobbyAt: ts.lobbyAt,
-        secondsLeft: Es
-      }, ts.lobbyAt)
+        store: Lb
+      } = bb;
+      const Qb = (0, Jb.h)(Lb, "roundEnd"),
+        Yb = (0, Jb.h)(Lb, "hud").wire,
+        Vb = (0, eL.g)("localPlayerAlive"),
+        Hb = (0, Xb.h)(Qb.lobbyAt),
+        Sb = (0, kb.p)();
+      return "roundEnd" !== Qb.wire[0] || !Yb || !Vb || Hb <= 0 || Sb ? null : (0, eb.jsx)(EL, {
+        wire: Qb.wire,
+        hud: Yb,
+        lobbyAt: Qb.lobbyAt,
+        secondsLeft: Hb
+      }, Qb.lobbyAt)
     }
-    const gC = (0, ks.memo)((function(ss) {
+    const EL = (0, Yb.memo)((function(bb) {
       let {
-        wire: Cs,
-        hud: ts,
-        lobbyAt: os,
-        secondsLeft: Es
-      } = ss;
+        wire: Lb,
+        hud: Qb,
+        lobbyAt: Vb,
+        secondsLeft: Hb
+      } = bb;
       const {
-        t: Ps
-      } = (0, fs.F)(), [Os] = (0, ks.useState)((() => Math.max(0, os - performance.now()))), zs = (0, Ts.o)(), [, hs, ps, qs, , Hs, Ms, Xs, us, ns, , vs, Vs, as, Fs, Bs, bs, cs] = Cs, [, , Ks, Rs, , Ls, gs, Us] = ts, ys = "tdm" === Ks, Ws = ss => ss === gs ? Ps(`${ws}teamYours`, {
-        team: Ps(Ss[ss])
-      }) : Ps(Ss[ss]);
-      return (0, Gs.jsxs)("div", {
-        className: xs()("ShootingResults", "win" === hs ? "Won" : "Lost"),
+        t: Sb
+      } = (0, Gb.F)(), [rb] = (0, Yb.useState)((() => Math.max(0, Vb - performance.now()))), fb = (0, kb.q)(), [, mb, Ab, Xb, , Tb, ib, lb, xb, zb, , Pb, Jb, Kb, pb, Mb, ob, jb] = Lb, [, , Ib, Eb, , Ob, Bb, hb] = Qb, tb = "tdm" === Ib, Cb = bb => bb === Bb ? Sb(`${ab}teamYours`, {
+        team: Sb(sb[bb])
+      }) : Sb(sb[bb]);
+      return (0, eb.jsxs)("div", {
+        className: Fb()("ShootingResults", "win" === mb ? "Won" : "Lost"),
         style: {
-          "--lobbyMs": `${cs}ms`,
-          "--lobbyElapsedMs": `${Math.max(0,cs-Os)}ms`
+          "--lobbyMs": `${jb}ms`,
+          "--lobbyElapsedMs": `${Math.max(0,jb-rb)}ms`
         },
-        children: [(0, Gs.jsx)(Ts.h, {
-          children: UC(Ps, Cs, ys, Us, zs)
-        }), (0, Gs.jsxs)("div", {
+        children: [(0, eb.jsx)(kb.f, {
+          children: OL(Sb, Lb, tb, hb, fb)
+        }), (0, eb.jsxs)("div", {
           className: "ShootingResultsScore FullyFancyText",
-          children: [ys && (0, Gs.jsxs)(Gs.Fragment, {
-            children: [(0, Gs.jsx)("span", {
+          children: [tb && (0, eb.jsxs)(eb.Fragment, {
+            children: [(0, eb.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: Ws("Red")
-            }), (0, Gs.jsx)("b", {
-              style: As("Red", "tdm"),
-              children: Xs
-            }), (0, Gs.jsx)("span", {
+              children: Cb("Red")
+            }), (0, eb.jsx)("b", {
+              style: Nb("Red", "tdm"),
+              children: lb
+            }), (0, eb.jsx)("span", {
               className: "ShootingResultsDash",
               children: "\u2013"
-            }), (0, Gs.jsx)("b", {
-              style: As("Blue", "tdm"),
-              children: us
-            }), (0, Gs.jsx)("span", {
+            }), (0, eb.jsx)("b", {
+              style: Nb("Blue", "tdm"),
+              children: xb
+            }), (0, eb.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: Ws("Blue")
+              children: Cb("Blue")
             })]
-          }), !ys && ("win" === hs || "" !== Hs) && (0, Gs.jsxs)(Gs.Fragment, {
-            children: [(0, Gs.jsx)("span", {
+          }), !tb && ("win" === mb || "" !== Tb) && (0, eb.jsxs)(eb.Fragment, {
+            children: [(0, eb.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: "win" === hs ? Ps(`${ws}youWonWith`) : Ps(`${ws}playerWonWith`, {
-                name: zs(Hs)
+              children: "win" === mb ? Sb(`${ab}youWonWith`) : Sb(`${ab}playerWonWith`, {
+                name: fb(Tb)
               })
-            }), (0, Gs.jsx)("b", {
-              style: As(qs, "ffa"),
-              children: ns
+            }), (0, eb.jsx)("b", {
+              style: Nb(Xb, "ffa"),
+              children: zb
             })]
           })]
-        }), (0, Gs.jsx)("div", {
+        }), (0, eb.jsx)("div", {
           className: "ShootingResultsWhy SmallTextBold",
-          children: yC(Ps, Ms, ys, ls(Rs), Ls)
-        }), vs.length > 0 && (0, Gs.jsx)("div", {
+          children: BL(Sb, ib, tb, gb(Eb), Ob)
+        }), Pb.length > 0 && (0, eb.jsx)("div", {
           className: "ShootingResultsPodium",
-          children: BC.filter((ss => ss < vs.length)).map((ss => (0, Gs.jsx)(WC, {
-            entry: vs[ss],
-            place: ss,
-            mvp: vs[ss][0] === Vs,
-            tdm: ys
-          }, ss)))
-        }), !Us && (0, Gs.jsxs)("div", {
+          children: KL.filter((bb => bb < Pb.length)).map((bb => (0, eb.jsx)(hL, {
+            entry: Pb[bb],
+            place: bb,
+            mvp: Pb[bb][0] === Jb,
+            tdm: tb
+          }, bb)))
+        }), !hb && (0, eb.jsxs)("div", {
           className: "ShootingResultsYou",
-          children: [(0, Gs.jsx)(Ts.k, {
-            value: String(as),
-            label: Ps(`${ws}kills`)
-          }), (0, Gs.jsx)(Ts.k, {
-            value: String(Fs),
-            label: Ps(`${ws}deaths`)
-          }), (0, Gs.jsx)(Ts.k, {
-            icon: (0, Gs.jsx)(Ds.c, {
+          children: [(0, eb.jsx)(kb.i, {
+            value: String(Kb),
+            label: Sb(`${ab}kills`)
+          }), (0, eb.jsx)(kb.i, {
+            value: String(pb),
+            label: Sb(`${ab}deaths`)
+          }), (0, eb.jsx)(kb.i, {
+            icon: (0, eb.jsx)(wb.b, {
               name: "crosshairs"
             }),
-            value: String(Bs),
-            label: Ps(`${ws}bestStreak`)
-          }), (0, Gs.jsx)(Ts.k, {
-            icon: (0, Gs.jsx)(Ds.c, {
+            value: String(Mb),
+            label: Sb(`${ab}bestStreak`)
+          }), (0, eb.jsx)(kb.i, {
+            icon: (0, eb.jsx)(wb.b, {
               name: "coins"
             }),
-            value: `+${bs}`,
-            label: Ps(`${ws}goldEarned`),
+            value: `+${ob}`,
+            label: Sb(`${ab}goldEarned`),
             gold: !0
           })]
-        }), (0, Gs.jsxs)("div", {
+        }), (0, eb.jsxs)("div", {
           className: "ShootingResultsNext SmallTextBold",
-          children: [(0, Gs.jsx)("span", {
-            children: Ps(`${ws}backToLobby`, {
-              seconds: String(Es)
+          children: [(0, eb.jsx)("span", {
+            children: Sb(`${ab}backToLobby`, {
+              seconds: String(Hb)
             })
-          }), (0, Gs.jsx)("span", {
+          }), (0, eb.jsx)("span", {
             className: "ShootingResultsBar",
-            children: (0, Gs.jsx)("i", {})
+            children: (0, eb.jsx)("i", {})
           })]
         })]
       })
     }));
 
-    function UC(ss, Cs, ts, ks, os) {
-      const [, Es, Ps, Os, , zs] = Cs;
-      return ks && ts ? ss(`${ws}teamWins`, {
-        team: ns(Os) ? ss(Ss[Os]) : Os
-      }) : ks ? "" === zs ? ss(`${ws}matchOver`) : ss(`${ws}playerWins`, {
-        name: os(zs)
-      }) : "win" === Es ? ss(`${ws}victory`) : ts || 0 === Ps ? ss(`${ws}defeat`) : Ps <= bC.length ? ss(bC[Ps - 1]) : ss(`${ws}placeNth`, {
-        place: String(Ps)
+    function OL(bb, Lb, Qb, Yb, Vb) {
+      const [, Hb, Sb, rb, , fb] = Lb;
+      return Yb && Qb ? bb(`${ab}teamWins`, {
+        team: zb(rb) ? bb(sb[rb]) : rb
+      }) : Yb ? "" === fb ? bb(`${ab}matchOver`) : bb(`${ab}playerWins`, {
+        name: Vb(fb)
+      }) : "win" === Hb ? bb(`${ab}victory`) : Qb || 0 === Sb ? bb(`${ab}defeat`) : Sb <= pL.length ? bb(pL[Sb - 1]) : bb(`${ab}placeNth`, {
+        place: String(Sb)
       })
     }
 
-    function yC(ss, Cs, ts, ks, os) {
-      switch (Cs) {
+    function BL(bb, Lb, Qb, Yb, Vb) {
+      switch (Lb) {
         case "timeUp":
-          return ss(KC[ks]);
+          return bb(oL[Yb]);
         case "target": {
-          const Cs = RC[ks];
-          return Cs && os > 0 ? ss(Cs, {
-            target: String(os)
-          }) : ss(`${ws}reasonTarget`)
+          const Lb = jL[Yb];
+          return Lb && Vb > 0 ? bb(Lb, {
+            target: String(Vb)
+          }) : bb(`${ab}reasonTarget`)
         }
         case "lastTeam":
-          return ss(ts ? `${ws}reasonLastTeam` : `${ws}reasonLastPlayer`)
+          return bb(Qb ? `${ab}reasonLastTeam` : `${ab}reasonLastPlayer`)
       }
     }
 
-    function WC(ss) {
+    function hL(bb) {
       let {
-        entry: Cs,
-        place: ts,
-        mvp: ks,
-        tdm: os
-      } = ss;
+        entry: Lb,
+        place: Qb,
+        mvp: Yb,
+        tdm: Vb
+      } = bb;
       const {
-        t: Es
-      } = (0, fs.F)(), Ps = (0, Ts.o)(), [Os, zs, hs, ps, qs] = Cs, Hs = (0, Ts.m)();
-      return (0, Gs.jsxs)("div", {
-        className: xs()("ShootingPodiumCard", `Place${ts+1}`, {
-          Mvp: ks,
-          Mine: Os === Hs,
-          Team: os
+        t: Hb
+      } = (0, Gb.F)(), Sb = (0, kb.q)(), [rb, fb, mb, Ab, Xb] = Lb, Tb = (0, kb.l)();
+      return (0, eb.jsxs)("div", {
+        className: Fb()("ShootingPodiumCard", `Place${Qb+1}`, {
+          Mvp: Yb,
+          Mine: rb === Tb,
+          Team: Vb
         }),
-        style: os ? As(hs, "tdm") : void 0,
-        children: [ks && (0, Gs.jsx)("span", {
+        style: Vb ? Nb(mb, "tdm") : void 0,
+        children: [Yb && (0, eb.jsx)("span", {
           className: "ShootingPodiumCrown",
-          children: (0, Gs.jsx)(Ds.c, {
+          children: (0, eb.jsx)(wb.b, {
             name: "crown"
           })
-        }), (0, Gs.jsx)("div", {
+        }), (0, eb.jsx)("div", {
           className: "ShootingPodiumHead",
-          children: (0, Gs.jsx)(Ts.e, {
-            playerId: Os
+          children: (0, eb.jsx)(kb.e, {
+            playerId: rb
           })
-        }), (0, Gs.jsxs)("div", {
+        }), (0, eb.jsxs)("div", {
           className: "ShootingPodiumPlace SmallTextBold",
-          children: [Es(cC[ts]), ks && ` \xb7 ${Es(`${ws}mvp`)}`]
-        }), (0, Gs.jsx)("div", {
+          children: [Hb(ML[Qb]), Yb && ` \xb7 ${Hb(`${ab}mvp`)}`]
+        }), (0, eb.jsx)("div", {
           className: "ShootingPodiumName SmallTextBold",
-          children: Ps(zs)
-        }), (0, Gs.jsx)("div", {
+          children: Sb(fb)
+        }), (0, eb.jsx)("div", {
           className: "ShootingPodiumStats SmallTextBold",
-          children: Es(`${ws}podiumStats`, {
-            kills: String(ps),
-            score: String(qs)
+          children: Hb(`${ab}podiumStats`, {
+            kills: String(Ab),
+            score: String(Xb)
           })
         })]
       })
     }
 
-    function iC(ss) {
-      var Cs, ts;
+    function tL(bb) {
+      var Lb, Qb;
       let {
-        store: os,
-        variation: Es
-      } = ss;
-      const Os = "lobby" !== (null !== (Cs = null === (ts = (0, Vs.f)(os, "hud").wire) || void 0 === ts ? void 0 : ts[1]) && void 0 !== Cs ? Cs : "lobby");
-      return (0, uC.c)(Os), (0, ks.useEffect)((() => (0, Ps.P)((ss => (0, Gs.jsx)(GC, {
-        store: os,
-        variation: Es,
-        state: ss
-      })))), [os, Es]), (0, Gs.jsx)(LC, {
-        store: os
+        store: Vb,
+        variation: Hb
+      } = bb;
+      const rb = "lobby" !== (null !== (Lb = null === (Qb = (0, Jb.h)(Vb, "hud").wire) || void 0 === Qb ? void 0 : Qb[1]) && void 0 !== Lb ? Lb : "lobby");
+      return (0, NL.c)(rb), (0, Yb.useEffect)((() => (0, Sb.I)((bb => (0, eb.jsx)(gL, {
+        store: Vb,
+        variation: Hb,
+        state: bb
+      })))), [Vb, Hb]), (0, eb.jsx)(IL, {
+        store: Vb
       })
     }
 
-    function rC(ss) {
-      return (0, Gs.jsxs)(Gs.Fragment, {
-        children: [(0, Gs.jsx)(AC, {
-          ...ss
-        }), (0, Gs.jsx)(iC, {
-          ...ss
-        }), (0, Gs.jsx)(ys, {
-          ...ss
+    function CL(bb) {
+      return (0, eb.jsxs)(eb.Fragment, {
+        children: [(0, eb.jsx)(aL, {
+          ...bb
+        }), (0, eb.jsx)(tL, {
+          ...bb
+        }), (0, eb.jsx)(tb, {
+          ...bb
         })]
       })
     }
-    const ZC = "CubeWarfareUi",
-      QC = "CubeWarfareFfa",
-      JC = function(ss, Cs, ts, Es) {
+    const qL = "CubeWarfareUi",
+      uL = "CubeWarfareFfa",
+      cL = function(bb, Lb, Qb, Hb) {
         let {
-          localPlayerId: ps
-        } = Es;
-        const xs = new Rs,
-          Ds = "tdm" === ts ? "tdm" : "ffa";
-        let qs = null,
-          fs = null,
-          Hs = null;
+          localPlayerId: Ab
+        } = Hb;
+        const Fb = new Eb,
+          wb = "tdm" === Qb ? "tdm" : "ffa";
+        let Xb = null,
+          Gb = null,
+          Tb = null;
         return {
-          onCreate: ss => {
-            document.body.classList.add(ZC), document.body.classList.toggle(QC, "ffa" === Ds), fs = new zs.b(ss, ps), Hs = (0, hs.e)(ss), qs = (0, Ps.S)((0, ks.createElement)(ks.Fragment, null, (0, ks.createElement)(Os.b, {
-              controller: fs
-            }), (0, ks.createElement)(rC, {
-              store: xs,
-              votes: Hs,
-              variation: Ds
+          onCreate: bb => {
+            document.body.classList.add(qL), document.body.classList.toggle(uL, "ffa" === wb), Gb = new fb.e(bb, Ab), Tb = (0, mb.f)(bb), Xb = (0, Sb.J)((0, Yb.createElement)(Yb.Fragment, null, (0, Yb.createElement)(rb.d, {
+              controller: Gb
+            }), (0, Yb.createElement)(CL, {
+              store: Fb,
+              votes: Tb,
+              variation: wb
             })), {
-              content: (0, ks.createElement)(Bs, {
-                store: xs,
-                variation: Ds
+              content: (0, Yb.createElement)(Mb, {
+                store: Fb,
+                variation: wb
               })
             })
           },
           onClose: () => {
-            var ss, Cs, ts;
-            document.body.classList.remove(ZC, QC), null === (ss = qs) || void 0 === ss || ss(), qs = null, null === (Cs = fs) || void 0 === Cs || Cs.dispose(), fs = null, null === (ts = Hs) || void 0 === ts || ts.dispose(), Hs = null
+            var bb, Lb, Qb;
+            document.body.classList.remove(qL, uL), null === (bb = Xb) || void 0 === bb || bb(), Xb = null, null === (Lb = Gb) || void 0 === Lb || Lb.dispose(), Gb = null, null === (Qb = Tb) || void 0 === Qb || Qb.dispose(), Tb = null
           },
-          onAfterRender: (ss, Cs) => {
-            var ts;
-            null === (ts = fs) || void 0 === ts || ts.frame(Cs.cameraHeading)
+          onAfterRender: (bb, Lb) => {
+            var Qb;
+            null === (Qb = Gb) || void 0 === Qb || Qb.frame(Lb.cameraHeading)
           },
-          onReceivedMessageFromServer: (ss, Cs) => {
-            if (xs.sD(ss, Cs), ss === os) {
-              var ts;
-              const ss = xs.get("lobby").wire;
-              null === (ts = Hs) || void 0 === ts || ts.onCards("lobby" === ss[0] ? ss[9] : [])
+          onReceivedMessageFromServer: (bb, Lb) => {
+            if (Fb.JF(bb, Lb), bb === Vb) {
+              var Qb;
+              const bb = Fb.get("lobby").wire;
+              null === (Qb = Tb) || void 0 === Qb || Qb.onCards("lobby" === bb[0] ? bb[9] : [])
             }
           }
         }
       }
   },
-  42505: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Os
+  43019: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => rb
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(39694),
-      Ps = ts(1516);
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(40172),
+      Sb = Qb(1569);
 
-    function Os(ss) {
+    function rb(bb) {
       let {
-        place: Cs,
-        hidden: ts = !1,
-        children: ks
-      } = ss;
-      return "OverHotbar" !== Cs ? (0, Ps.jsx)("div", {
-        className: os()("ClientGameCentreSlot", Cs, {
-          Hidden: ts
+        place: Lb,
+        hidden: Qb = !1,
+        children: Yb
+      } = bb;
+      return "OverHotbar" !== Lb ? (0, Sb.jsx)("div", {
+        className: Vb()("ClientGameCentreSlot", Lb, {
+          Hidden: Qb
         }),
-        children: ks
-      }) : (0, Ps.jsx)(Es.d, {
-        children: (0, Ps.jsx)("div", {
+        children: Yb
+      }) : (0, Sb.jsx)(Hb.e, {
+        children: (0, Sb.jsx)("div", {
           className: "ClientGameOverHotbar",
-          children: (0, Ps.jsx)("div", {
+          children: (0, Sb.jsx)("div", {
             className: "ClientGameCentreSlot OverHotbar",
-            children: ks
+            children: Yb
           })
         })
       })
     }
   },
-  42732: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Es
+  43247: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb
     });
-    var ks = ts(49),
-      os = ts(1516);
-    const Es = (0, ks.memo)((function(ss) {
+    var Yb = Qb(73),
+      Vb = Qb(1569);
+    const Hb = (0, Yb.memo)((function(bb) {
       let {
-        controller: Cs
-      } = ss;
-      return (0, os.jsxs)("div", {
+        controller: Lb
+      } = bb;
+      return (0, Vb.jsxs)("div", {
         className: "DamageFeedback",
-        ref: Cs.bindElement,
-        children: [(0, os.jsx)("div", {
+        ref: Lb.bindElement,
+        children: [(0, Vb.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, os.jsx)("div", {
+          children: (0, Vb.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, os.jsx)("div", {
+        }), (0, Vb.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  42724: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Os
+  43241: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => fb
     });
-    var ks = ts(14);
-    const os = "DamageFeedbackArcsShown",
-      Es = .45,
-      Ps = .2;
-    class Os {
-      constructor(ss, Cs) {
+    var Yb = Qb(3830),
+      Vb = Qb(30);
+    const Hb = "DamageFeedbackArcsShown",
+      Sb = .45,
+      rb = .2;
+    class fb {
+      constructor(bb, Lb) {
         let {
-          arcs: ts = !0,
-          edgeGlow: os = !0,
-          lowHealthShade: Es = !0,
-          enabled: Ps = !0
+          arcs: Qb = !0,
+          edgeGlow: Yb = !0,
+          lowHealthShade: Hb = !0,
+          enabled: Sb = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = ss, this.localPlayerId = Cs, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = bb, this.localPlayerId = Lb, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.nE = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = ss => {
-          var Cs, ts;
-          this.clearHits(), this.root = ss, this.lowLayer = null !== (Cs = null === ss || void 0 === ss ? void 0 : ss.querySelector(".DamageFeedbackLow")) && void 0 !== Cs ? Cs : null, this.arcLayer = null !== (ts = null === ss || void 0 === ss ? void 0 : ss.querySelector(".DamageFeedbackArcs")) && void 0 !== ts ? ts : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.hb = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = bb => {
+          var Lb, Qb;
+          this.clearHits(), this.root = bb, this.lowLayer = null !== (Lb = null === bb || void 0 === bb ? void 0 : bb.querySelector(".DamageFeedbackLow")) && void 0 !== Lb ? Lb : null, this.arcLayer = null !== (Qb = null === bb || void 0 === bb ? void 0 : bb.querySelector(".DamageFeedbackArcs")) && void 0 !== Qb ? Qb : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: ts,
-          edgeGlow: os,
-          lowHealthShade: Es
-        }, this.enabled = Ps, this.token = ks.j.subscribe("damagedByOtherPlayer", (ss => {
+          arcs: Qb,
+          edgeGlow: Yb,
+          lowHealthShade: Hb
+        }, this.enabled = Sb, this.token = Vb.i.subscribe("damagedByOtherPlayer", (bb => {
           let {
-            direction: Cs,
-            SE: ts
-          } = ss;
-          this.onHurt(Cs, ts)
+            direction: Lb,
+            Ob: Qb
+          } = bb;
+          this.onHurt(Lb, Qb)
         })), this.syncHealth(), this.showCustomDamage()
       }
-      wG(ss) {
-        ss !== this.enabled && (this.enabled = ss, this.showCustomDamage(), ss || this.clearHits(), this.showRoot())
+      NK(bb) {
+        bb !== this.enabled && (this.enabled = bb, this.showCustomDamage(), bb || this.clearHits(), this.showRoot())
       }
-      frame(ss) {
-        this.syncHealth(), this.cameraHeading = ss;
-        for (const Cs of this.arcs) this.drawArcAngle(Cs)
+      frame(bb) {
+        this.syncHealth(), this.cameraHeading = bb;
+        for (const Lb of this.arcs) this.drawArcAngle(Lb)
       }
       dispose() {
-        ks.j.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(os)
+        Vb.i.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(Hb)
       }
       showCustomDamage() {
-        document.body.classList.toggle(os, this.enabled && this.parts.arcs)
+        document.body.classList.toggle(Hb, this.enabled && this.parts.arcs)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        const ss = this.api.getClientOption(this.localPlayerId, "_health"),
-          Cs = this.api.getClientOption(this.localPlayerId, "_shield"),
-          ts = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
-        if (Object.is(ss, this.readHealth) && Object.is(Cs, this.readShield) && Object.is(ts, this.readMaxHealth)) return;
-        if (this.readHealth = ss, this.readShield = Cs, this.readMaxHealth = ts, null === ss || void 0 === ss || !ts) return this.lastHealthPool = null, this.maxHealth = null, this.nE = 1, this.dead = !1, void this.drawLow();
-        const ks = ss + (null !== Cs && void 0 !== Cs ? Cs : 0);
-        if (null !== this.lastHealthPool && ks < this.lastHealthPool) {
-          const ss = performance.now(),
-            Cs = (this.lastHealthPool - ks) / ts;
-          this.lastDrop = ss - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + Cs,
+        var bb;
+        const Lb = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          Qb = null !== (bb = null === Lb || void 0 === Lb ? void 0 : Lb.watchingId) && void 0 !== bb ? bb : null;
+        Qb !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+          frac: 0,
+          at: -1 / 0
+        }, this.clearHits()), this.readWatching = Qb);
+        const Vb = (0, Yb.f)(Lb, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          Hb = (0, Yb.f)(Lb, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          Sb = (0, Yb.f)(Lb, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(Vb, this.readHealth) && Object.is(Hb, this.readShield) && Object.is(Sb, this.readMaxHealth)) return;
+        if (this.readHealth = Vb, this.readShield = Hb, this.readMaxHealth = Sb, null === Vb || void 0 === Vb || !Sb) return this.lastHealthPool = null, this.maxHealth = null, this.hb = 1, this.dead = !1, void this.drawLow();
+        const rb = Vb + (null !== Hb && void 0 !== Hb ? Hb : 0);
+        if (null !== this.lastHealthPool && rb < this.lastHealthPool) {
+          const bb = performance.now(),
+            Lb = (this.lastHealthPool - rb) / Sb;
+          this.lastDrop = bb - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + Lb,
             at: this.lastDrop.at
           } : {
-            frac: Cs,
-            at: ss
+            frac: Lb,
+            at: bb
           }
         }
-        this.dead = ss <= 0, this.dead && this.clearHits(), this.lastHealthPool = ks, this.maxHealth = ts, this.nE = ss > 0 ? ss / ts : 1, this.drawLow()
+        this.dead = Vb <= 0, this.dead && this.clearHits(), this.lastHealthPool = rb, this.maxHealth = Sb, this.hb = Vb > 0 ? Vb / Sb : 1, this.drawLow()
       }
-      onHurt(ss, Cs) {
+      onHurt(bb, Lb) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const ts = Math.min(1, this.takeDamageFrac(Cs) / .3);
-        null !== ss && this.parts.arcs && this.showArc(ss, ts), this.parts.edgeGlow && this.flashEdge(null === ss ? null : ss - this.cameraHeading, .4 + .6 * ts)
+        const Qb = Math.min(1, this.takeDamageFrac(Lb) / .3);
+        null !== bb && this.parts.arcs && this.showArc(bb, Qb), this.parts.edgeGlow && this.flashEdge(null === bb ? null : bb - this.cameraHeading, .4 + .6 * Qb)
       }
-      takeDamageFrac(ss) {
-        if (void 0 !== ss && this.maxHealth) return ss / this.maxHealth;
+      takeDamageFrac(bb) {
+        if (void 0 !== bb && this.maxHealth) return bb / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: Cs
+          frac: Lb
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, Cs
+        }, Lb
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const ss = hs((Es - this.nE) / .25),
-          Cs = hs((Ps - this.nE) / .15000000000000002),
-          ts = this.nE < Es;
-        this.lowLayer.classList.toggle("Active", ts), this.lowLayer.classList.toggle("Critical", this.nE < Ps), this.lowLayer.style.opacity = String(ts ? .55 + .3 * ss + .15 * Cs : 0)
+        const bb = Ab((Sb - this.hb) / .25),
+          Lb = Ab((rb - this.hb) / .15000000000000002),
+          Qb = this.hb < Sb;
+        this.lowLayer.classList.toggle("Active", Qb), this.lowLayer.classList.toggle("Critical", this.hb < rb), this.lowLayer.style.opacity = String(Qb ? .55 + .3 * bb + .15 * Lb : 0)
       }
-      showArc(ss, Cs) {
-        var ts, ks;
+      showArc(bb, Lb) {
+        var Qb, Yb;
         if (!this.arcLayer) return;
-        let os = this.arcs.find((Cs => zs(Cs.direction, ss) < .6));
-        if (!os) {
-          const Cs = document.createElement("div");
-          Cs.className = "DamageFeedbackArc", Cs.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(Cs), os = {
-            element: Cs,
-            direction: ss,
+        let Vb = this.arcs.find((Lb => mb(Lb.direction, bb) < .6));
+        if (!Vb) {
+          const Lb = document.createElement("div");
+          Lb.className = "DamageFeedbackArc", Lb.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(Lb), Vb = {
+            element: Lb,
+            direction: bb,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(os)
+          }, this.arcs.push(Vb)
         }
-        os.direction = ss, this.drawArcAngle(os);
-        const Es = os.fade ? Number(getComputedStyle(os.element).opacity) : 0;
-        null === (ts = os.fade) || void 0 === ts || ts.cancel(), null === (ks = os.pop) || void 0 === ks || ks.cancel(), os.element.style.opacity = "1";
-        const Ps = os.element.animate([{
-          opacity: Es
+        Vb.direction = bb, this.drawArcAngle(Vb);
+        const Hb = Vb.fade ? Number(getComputedStyle(Vb.element).opacity) : 0;
+        null === (Qb = Vb.fade) || void 0 === Qb || Qb.cancel(), null === (Yb = Vb.pop) || void 0 === Yb || Yb.cancel(), Vb.element.style.opacity = "1";
+        const Sb = Vb.element.animate([{
+          opacity: Hb
         }, {
           opacity: 1
         }], 144);
-        os.fade = Ps, os.pop = os.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * Cs
+        Vb.fade = Sb, Vb.pop = Vb.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * Lb
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const Os = os;
-        Ps.onfinish = () => {
-          if (Os.fade !== Ps) return;
-          const ss = Os.element.animate([{
+        const rb = Vb;
+        Sb.onfinish = () => {
+          if (rb.fade !== Sb) return;
+          const bb = rb.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -2031,316 +2071,325 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          ss.startTime = Ps.startTime, Os.fade = ss, ss.onfinish = () => {
-            Os.fade === ss && (Os.element.remove(), ps(this.arcs, Os))
+          bb.startTime = Sb.startTime, rb.fade = bb, bb.onfinish = () => {
+            rb.fade === bb && (rb.element.remove(), Fb(this.arcs, rb))
           }
         }
       }
-      drawArcAngle(ss) {
-        const Cs = ss.direction - this.cameraHeading;
-        (null === ss.drawnAngle || Math.abs(Cs - ss.drawnAngle) > .005) && (ss.drawnAngle = Cs, ss.element.style.rotate = `${Cs}rad`)
+      drawArcAngle(bb) {
+        const Lb = bb.direction - this.cameraHeading;
+        (null === bb.drawnAngle || Math.abs(Lb - bb.drawnAngle) > .005) && (bb.drawnAngle = Lb, bb.element.style.rotate = `${Lb}rad`)
       }
-      flashEdge(ss, Cs) {
-        var ts, ks, os;
+      flashEdge(bb, Lb) {
+        var Qb, Yb, Vb;
         if (!this.root) return;
-        let Es = this.flashes.find((Cs => null === Cs.angle || null === ss ? Cs.angle === ss : zs(Cs.angle, ss) < .5));
-        if (!Es) {
-          const Cs = document.createElement("div");
-          Cs.className = "DamageFeedbackFlash";
-          const ts = Cs.appendChild(document.createElement("div"));
-          ts.className = "DamageFeedbackFlashGlow", this.root.insertBefore(Cs, this.arcLayer), Es = {
-            element: Cs,
-            glow: ts,
-            angle: ss,
+        let Hb = this.flashes.find((Lb => null === Lb.angle || null === bb ? Lb.angle === bb : mb(Lb.angle, bb) < .5));
+        if (!Hb) {
+          const Lb = document.createElement("div");
+          Lb.className = "DamageFeedbackFlash";
+          const Qb = Lb.appendChild(document.createElement("div"));
+          Qb.className = "DamageFeedbackFlashGlow", this.root.insertBefore(Lb, this.arcLayer), Hb = {
+            element: Lb,
+            glow: Qb,
+            angle: bb,
             level: 0,
             animation: null
-          }, this.flashes.push(Es)
+          }, this.flashes.push(Hb)
         }
-        const Ps = null === (ts = Es.animation) || void 0 === ts || null === (ks = ts.effect) || void 0 === ks ? void 0 : ks.getComputedTiming().progress,
-          Os = null === Ps || void 0 === Ps ? 0 : Es.level * (1 - Ps);
-        Es.level = Math.min(1, Math.max(Cs, Os + .6 * Cs)), Es.angle = ss;
+        const Sb = null === (Qb = Hb.animation) || void 0 === Qb || null === (Yb = Qb.effect) || void 0 === Yb ? void 0 : Yb.getComputedTiming().progress,
+          rb = null === Sb || void 0 === Sb ? 0 : Hb.level * (1 - Sb);
+        Hb.level = Math.min(1, Math.max(Lb, rb + .6 * Lb)), Hb.angle = bb;
         const {
-          x: hs,
-          y: xs,
-          rx: Ds,
-          ry: qs
-        } = function(ss, Cs) {
-          const ts = window.innerWidth,
-            ks = window.innerHeight;
-          if (null === ss) return {
-            x: ts / 2,
-            y: ks / 2,
+          x: fb,
+          y: Ab,
+          rx: wb,
+          ry: Xb
+        } = function(bb, Lb) {
+          const Qb = window.innerWidth,
+            Yb = window.innerHeight;
+          if (null === bb) return {
+            x: Qb / 2,
+            y: Yb / 2,
             rx: 0,
             ry: 0
           };
-          const os = Math.sin(ss),
-            Es = -Math.cos(ss),
-            Ps = ts / 2 / Math.max(1e-6, Math.abs(os)),
-            Os = ks / 2 / Math.max(1e-6, Math.abs(Es)),
-            zs = Math.min(Ps, Os),
-            hs = Math.round(ts / 2 + os * zs),
-            ps = Math.round(ks / 2 + Es * zs),
-            xs = ks / 100 * (.85 + .25 * Cs),
-            Ds = Ps <= Os,
-            qs = Math.round((Ds ? 30 : 74) * xs),
-            fs = Math.round((Ds ? 58 : 26) * xs);
+          const Vb = Math.sin(bb),
+            Hb = -Math.cos(bb),
+            Sb = Qb / 2 / Math.max(1e-6, Math.abs(Vb)),
+            rb = Yb / 2 / Math.max(1e-6, Math.abs(Hb)),
+            fb = Math.min(Sb, rb),
+            mb = Math.round(Qb / 2 + Vb * fb),
+            Ab = Math.round(Yb / 2 + Hb * fb),
+            Fb = Yb / 100 * (.85 + .25 * Lb),
+            wb = Sb <= rb,
+            Xb = Math.round((wb ? 30 : 74) * Fb),
+            Gb = Math.round((wb ? 58 : 26) * Fb);
           return {
-            x: hs,
-            y: ps,
-            rx: qs,
-            ry: fs
+            x: mb,
+            y: Ab,
+            rx: Xb,
+            ry: Gb
           }
-        }(ss, Es.level), {
-          style: fs
-        } = Es.glow;
-        Es.glow.classList.toggle("Everywhere", null === ss), fs.setProperty("--glowX", `${hs}px`), fs.setProperty("--glowY", `${xs}px`), fs.setProperty("--glowRx", `${Ds}px`), fs.setProperty("--glowRy", `${qs}px`), Es.element.style.transformOrigin = `${hs}px ${xs}px`, null === (os = Es.animation) || void 0 === os || os.cancel();
-        const Hs = Es.element.animate([{
+        }(bb, Hb.level), {
+          style: Gb
+        } = Hb.glow;
+        Hb.glow.classList.toggle("Everywhere", null === bb), Gb.setProperty("--glowX", `${fb}px`), Gb.setProperty("--glowY", `${Ab}px`), Gb.setProperty("--glowRx", `${wb}px`), Gb.setProperty("--glowRy", `${Xb}px`), Hb.element.style.transformOrigin = `${fb}px ${Ab}px`, null === (Vb = Hb.animation) || void 0 === Vb || Vb.cancel();
+        const Tb = Hb.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: Es.level,
+          opacity: Hb.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * Es.level,
+          opacity: .8 * Hb.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * Es.level
+          duration: 520 + 180 * Hb.level
         });
-        Es.animation = Hs;
-        const Ts = Es;
-        Hs.onfinish = () => {
-          Ts.animation === Hs && (Ts.element.remove(), ps(this.flashes, Ts))
+        Hb.animation = Tb;
+        const kb = Hb;
+        Tb.onfinish = () => {
+          kb.animation === Tb && (kb.element.remove(), Fb(this.flashes, kb))
         }
       }
       clearHits() {
-        for (const ks of this.arcs) {
-          var ss, Cs;
-          null === (ss = ks.fade) || void 0 === ss || ss.cancel(), ks.fade = null, null === (Cs = ks.pop) || void 0 === Cs || Cs.cancel(), ks.element.remove()
+        for (const Yb of this.arcs) {
+          var bb, Lb;
+          null === (bb = Yb.fade) || void 0 === bb || bb.cancel(), Yb.fade = null, null === (Lb = Yb.pop) || void 0 === Lb || Lb.cancel(), Yb.element.remove()
         }
         this.arcs.length = 0;
-        for (const ks of this.flashes) {
-          var ts;
-          null === (ts = ks.animation) || void 0 === ts || ts.cancel(), ks.element.remove()
+        for (const Yb of this.flashes) {
+          var Qb;
+          null === (Qb = Yb.animation) || void 0 === Qb || Qb.cancel(), Yb.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function zs(ss, Cs) {
-      return Math.abs(Math.atan2(Math.sin(ss - Cs), Math.cos(ss - Cs)))
+    function mb(bb, Lb) {
+      return Math.abs(Math.atan2(Math.sin(bb - Lb), Math.cos(bb - Lb)))
     }
 
-    function hs(ss) {
-      return Math.max(0, Math.min(1, ss))
+    function Ab(bb) {
+      return Math.max(0, Math.min(1, bb))
     }
 
-    function ps(ss, Cs) {
-      const ts = ss.indexOf(Cs); - 1 !== ts && ss.splice(ts, 1)
+    function Fb(bb, Lb) {
+      const Qb = bb.indexOf(Lb); - 1 !== Qb && bb.splice(Qb, 1)
     }
   },
-  42485: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps
+  42993: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Sb
     });
-    var ks = ts(2418),
-      os = ts(42467),
-      Es = ts(1516);
+    var Yb = Qb(2476),
+      Vb = Qb(42974),
+      Hb = Qb(1569);
 
-    function Ps(ss) {
+    function Sb(bb) {
       let {
-        status: Cs,
-        cards: ts
-      } = ss;
-      const Ps = (0, ks.g)("localPlayerAlive");
-      return (0, os.n)() ? null : (0, Es.jsxs)(Es.Fragment, {
-        children: [Cs, Ps && ts]
+        status: Lb,
+        cards: Qb
+      } = bb;
+      const Sb = (0, Yb.g)("localPlayerAlive");
+      return (0, Vb.p)() ? null : (0, Hb.jsxs)(Hb.Fragment, {
+        children: [Lb, Sb && Qb]
       })
     }
   },
-  42490: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Hs,
-      g: () => Ms,
-      k: () => qs,
-      o: () => Ts
+  42997: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Tb,
+      f: () => ib,
+      i: () => Xb,
+      l: () => kb
     });
-    var ks = ts(49),
-      os = ts(1325),
-      Es = ts.n(os),
-      Ps = ts(1679),
-      Os = ts(36715),
-      zs = ts(39738),
-      hs = ts(12),
-      ps = ts(1428),
-      xs = ts(1516);
-    const Ds = 10;
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(1729),
+      rb = Qb(37009),
+      fb = Qb(40198),
+      mb = Qb(23),
+      Ab = Qb(1477),
+      Fb = Qb(1569);
+    const wb = 10;
 
-    function qs(ss) {
+    function Xb(bb) {
       let {
-        waiting: Cs,
-        startsAt: ts,
-        children: os
-      } = ss;
-      const [Es, Ps] = (0, ks.useState)(null), [zs, hs] = (0, ks.useState)(null), {
-        top: ps
-      } = (0, Os.l)(Es, zs);
-      return (0, xs.jsx)("div", {
-        ref: hs,
+        waiting: Lb,
+        startsAt: Qb,
+        children: Vb
+      } = bb;
+      const [Hb, Sb] = (0, Yb.useState)(null), [fb, mb] = (0, Yb.useState)(null), {
+        top: Ab
+      } = (0, rb.m)(Hb, fb);
+      return (0, Fb.jsx)("div", {
+        ref: mb,
         className: "LobbyStatusContainer",
-        style: null === ps ? void 0 : {
-          top: ps
+        style: null === Ab ? void 0 : {
+          top: Ab
         },
-        children: (0, xs.jsxs)("div", {
-          ref: Ps,
+        children: (0, Fb.jsxs)("div", {
+          ref: Sb,
           className: "LobbyStatus",
-          children: [(0, xs.jsx)(fs, {
-            waiting: Cs,
-            startsAt: ts
-          }), void 0 !== os && (0, xs.jsx)("div", {
+          children: [(0, Fb.jsx)(Gb, {
+            waiting: Lb,
+            startsAt: Qb
+          }), void 0 !== Vb && (0, Fb.jsx)("div", {
             className: "LobbyStatusRow",
-            children: os
+            children: Vb
           })]
         })
       })
     }
 
-    function fs(ss) {
+    function Gb(bb) {
       let {
-        waiting: Cs,
-        startsAt: ts
-      } = ss;
+        waiting: Lb,
+        startsAt: Qb
+      } = bb;
       const {
-        t: ks
-      } = (0, ps.F)(), os = (0, zs.l)(Cs ? 0 : ts);
-      return (0, xs.jsxs)("div", {
+        t: Yb
+      } = (0, Ab.F)(), Vb = (0, fb.h)(Lb ? 0 : Qb);
+      return (0, Fb.jsxs)("div", {
         className: "LobbyCountdown",
-        children: [Cs && (0, xs.jsx)("span", {
+        children: [Lb && (0, Fb.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: ks("clientGameLobby:waiting")
-        }), !Cs && (0, xs.jsxs)(xs.Fragment, {
-          children: [(0, xs.jsx)("span", {
+          children: Yb("clientGameLobby:waiting")
+        }), !Lb && (0, Fb.jsxs)(Fb.Fragment, {
+          children: [(0, Fb.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: ks("clientGameLobby:startingIn")
-          }), (0, xs.jsx)("span", {
-            className: Es()("LobbyCountdownTime", {
-              Soon: os < Ds
+            children: Yb("clientGameLobby:startingIn")
+          }), (0, Fb.jsx)("span", {
+            className: Hb()("LobbyCountdownTime", {
+              Soon: Vb < wb
             }),
-            children: (0, zs.e)(os)
+            children: (0, fb.c)(Vb)
           })]
         })]
       })
     }
 
-    function Hs(ss) {
+    function Tb(bb) {
       let {
-        count: Cs,
-        cap: ts,
-        mine: ks,
-        style: os,
-        label: Ps,
-        className: Os,
-        title: zs
-      } = ss;
+        count: Lb,
+        cap: Qb,
+        mine: Yb,
+        style: Vb,
+        label: Sb,
+        className: rb,
+        title: fb
+      } = bb;
       const {
-        t: hs
-      } = (0, ps.F)();
-      return (0, xs.jsxs)("span", {
-        className: Es()("LobbyPad", Os, {
-          Mine: ks,
-          Full: Cs >= ts
+        t: mb
+      } = (0, Ab.F)();
+      return (0, Fb.jsxs)("span", {
+        className: Hb()("LobbyPad", rb, {
+          Mine: Yb,
+          Full: Lb >= Qb
         }),
-        style: os,
-        title: zs,
-        children: [Ps, (0, xs.jsx)("span", {
+        style: Vb,
+        title: fb,
+        children: [Sb, (0, Fb.jsx)("span", {
           className: "LobbyPadCount",
-          children: hs("clientGameLobby:teamCount", {
-            count: Cs,
-            cap: ts
+          children: mb("clientGameLobby:teamCount", {
+            count: Lb,
+            cap: Qb
           })
         })]
       })
     }
 
-    function Ts(ss) {
+    function kb(bb) {
       let {
-        onPad: Cs
-      } = ss;
+        onPad: Lb
+      } = bb;
       const {
-        t: ts
-      } = (0, ps.F)(), {
-        isTouchScreen: ks
-      } = (0, hs.j)(["isTouchScreen"]);
-      return (0, xs.jsx)("span", {
+        t: Qb
+      } = (0, Ab.F)(), {
+        isTouchScreen: Yb
+      } = (0, mb.m)(["isTouchScreen"]);
+      return (0, Fb.jsx)("span", {
         className: "LobbyTeamHint",
-        children: ts(ks ? "clientGameLobby:teamHintTouch" : Cs ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: Qb(Yb ? "clientGameLobby:teamHintTouch" : Lb ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function Ms(ss) {
+    function ib(bb) {
       let {
-        count: Cs,
-        max: ts
-      } = ss;
+        count: Lb,
+        max: Qb
+      } = bb;
       const {
-        t: ks
-      } = (0, ps.F)();
-      return (0, xs.jsxs)("span", {
+        t: Yb
+      } = (0, Ab.F)();
+      return (0, Fb.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, xs.jsx)(Ps.c, {
+        children: [(0, Fb.jsx)(Sb.b, {
           name: "user-group"
-        }), ks("clientGameLobby:players", {
-          count: Cs,
-          max: ts
+        }), Yb("clientGameLobby:players", {
+          count: Lb,
+          max: Qb
         })]
       })
     }
   },
-  42455: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Ps,
-      e: () => zs
+  42953: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb,
+      f: () => fb
     });
-    var ks = ts(42460),
-      os = ts(41608),
-      Es = ts(14);
-    const Ps = "clientGame:mapVote";
-    class Os {
-      constructor(ss, Cs) {
-        this.vx = ss, this.api = Cs, this.view = {
+    var Yb = Qb(42960),
+      Vb = Qb(42085),
+      Hb = Qb(30);
+    const Sb = "clientGame:mapVote";
+    class rb {
+      constructor(bb, Lb) {
+        this.YF = bb, this.api = Lb, this.view = {
           hidden: !1,
           pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ss => {
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = bb => {
           this.unsent = !0, this.set({
             hidden: !0,
-            pending: ss
+            pending: bb
           }), this.flush()
-        }, this.setHidden = ss => {
+        }, this.addMap = (bb, Lb) => {
+          this.api.sendMessageToServer(Yb.c, {
+            lobbyMapKey: bb,
+            shownPrice: Lb
+          })
+        }, this.showAddMap = bb => {
+          this.api.sendMessageToServer(Yb.g, {
+            shown: bb
+          })
+        }, this.setHidden = bb => {
           this.set({
             ...this.view,
-            hidden: ss
+            hidden: bb
           })
         }
       }
       getView() {
         return this.view
       }
-      onCards(ss) {
-        const Cs = ss.map((ss => ss[0])).join("\n");
-        if (Cs !== this.cardsKey) return this.cardsKey = Cs, this.unsent = !1, void this.set({
+      onCards(bb) {
+        const Lb = bb.map((bb => bb[0])).join("\n");
+        if (Lb !== this.cardsKey) return this.cardsKey = Lb, this.unsent = !1, void this.set({
           hidden: !1,
           pending: null
         });
-        const ts = this.view.pending;
-        if (null === ts) return;
-        const ks = ss.find((ss => ss[0] === ts));
-        (!ks || ks[6] && !this.unsent) && (this.unsent = !1, this.set({
+        const Qb = this.view.pending;
+        if (null === Qb) return;
+        const Yb = bb.find((bb => bb[0] === Qb));
+        (!Yb || Yb[6] && !this.unsent) && (this.unsent = !1, this.set({
           ...this.view,
           pending: null
         }))
@@ -2349,776 +2398,1036 @@ export const modules = {
         this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
       }
       flush() {
-        const ss = this.view.pending;
-        this.unsent && null !== ss && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(ks.b, {
-          lobbyMapKey: ss
+        const bb = this.view.pending;
+        this.unsent && null !== bb && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(Yb.k, {
+          lobbyMapKey: bb
         }), this.spacingTimer = setTimeout((() => {
           this.spacingTimer = null, this.flush()
         }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== ss || this.set({
+          this.pendingTimer = null, this.unsent || this.view.pending !== bb || this.set({
             ...this.view,
             pending: null
           })
-        }), os.d))
+        }), Vb.d))
       }
       clearPendingTimer() {
         null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
       }
-      set(ss) {
-        this.view = ss, this.vx(ss)
+      set(bb) {
+        this.view = bb, this.YF(bb)
       }
     }
 
-    function zs(ss) {
-      return new Os((ss => {
-        Es.j.vx(Ps, ss, !0)
-      }), ss)
+    function fb(bb) {
+      return new rb((bb => {
+        Hb.i.YF(Sb, bb, !0)
+      }), bb)
     }
   },
-  42497: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => rs
+  43002: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => mL
     });
-    var ks = ts(49),
-      os = ts(1325),
-      Es = ts.n(os),
-      Ps = ts(42460),
-      Os = ts(39694),
-      zs = ts(1679),
-      hs = ts(36532),
-      ps = ts(2438),
-      xs = ts(2429),
-      Ds = ts(6763),
-      qs = ts(3733),
-      fs = ts(2301),
-      Hs = ts(5982),
-      Ts = ts(4159),
-      Ms = ts(1762),
-      ws = ts(1528),
-      Xs = ts(1540),
-      As = ts(12),
-      Ss = ts(2418),
-      us = ts(1428),
-      ns = ts(1801),
-      vs = ts(42455),
-      ls = ts(3959),
-      Vs = ts(2491),
-      Gs = ts(5334),
-      as = ts(1334),
-      Fs = ts(14);
-    const Bs = 4,
-      bs = 1e3,
-      cs = [".LobbyStatus"],
-      Ks = [...cs, ".ChatIconWrapper", ".ChatInputWrapper"],
-      Rs = [...Ks, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Ls = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      gs = [...Ls, ".HotBarContainer.Touch .TouchInventoryKey"];
-    var Us = ts(1516);
-    const ys = "mapVoteStrip",
-      Ws = 8;
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(42960),
+      rb = Qb(40172),
+      fb = Qb(1729),
+      mb = Qb(36823),
+      Ab = Qb(2506),
+      Fb = Qb(2493),
+      wb = Qb(6921),
+      Xb = Qb(3772),
+      Gb = Qb(2370),
+      Tb = Qb(6116),
+      kb = Qb(4639),
+      ib = Qb(1804),
+      ab = Qb(1577),
+      lb = Qb(1589),
+      Nb = Qb(23),
+      sb = Qb(2476),
+      xb = Qb(1477),
+      zb = Qb(1845),
+      Pb = Qb(42953),
+      gb = Qb(999),
+      Jb = Qb(134);
+    const eb = {
+      [Sb.b]: {
+        price: 150,
+        games: ["bedwars", "shooting"],
+        liveFlag: gb.u
+      }
+    };
+    new RegExp("^[A-Za-z0-9_-]{1,64}$");
 
-    function is() {
-      const ss = (0, ws.l)();
-      return 1 === ss.length && ss[0] === ys && ((0, ws.p)(ys), !0)
+    function Kb(bb) {
+      var Lb;
+      let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eb;
+      return null !== (Lb = (0, Jb.b)(Qb, bb)) && void 0 !== Lb ? Lb : null
+    }
+    var pb = Qb(42085),
+      Mb = Qb(4221);
+    var ob = Qb(3785),
+      jb = Qb(2415),
+      Ib = Qb(1642),
+      Eb = Qb(1529),
+      Ob = Qb(1569);
+    const Bb = 1e4,
+      hb = 6e4;
+    let tb = null;
+
+    function Cb(bb, Lb, Qb, Vb) {
+      const {
+        t: Hb
+      } = (0, xb.F)(), [rb, fb] = (0, Yb.useState)(!1), [mb, Ab] = (0, Yb.useState)(!1), Fb = Vb && "open" === (null === bb || void 0 === bb ? void 0 : bb[0]) ? bb[1] : null, wb = Vb && "pending" === (null === bb || void 0 === bb ? void 0 : bb[0]);
+      (0, Yb.useEffect)((() => {
+        if (!Vb) return;
+        Lb.showAddMap(!0);
+        const bb = setInterval((() => {
+          Lb.showAddMap(!0)
+        }), Bb);
+        return () => {
+          clearInterval(bb), Lb.showAddMap(!1)
+        }
+      }), [Vb, Lb]), (0, Yb.useEffect)((() => {
+        if (!mb) return;
+        const bb = setTimeout((() => {
+          Ab(!1)
+        }), pb.d);
+        return () => {
+          clearTimeout(bb)
+        }
+      }), [mb, bb]);
+      const Xb = wb || void 0 !== bb && null !== bb && "open" !== bb[0];
+      (0, Yb.useEffect)((() => {
+        Xb && mb && Ab(!1)
+      }), [Xb, mb]), (0, Yb.useEffect)((() => {
+        null === Fb && fb(!1)
+      }), [Fb]);
+      return {
+        maps: Fb,
+        adding: wb || mb,
+        pickerOpen: rb && null !== Fb,
+        setPickerOpen: fb,
+        buy: bb => {
+          const [Yb, Vb, rb] = bb;
+          (async function(bb, Lb, Qb) {
+            const Yb = Kb(bb);
+            return null === Yb ? null : await (0, Mb.k)(Lb, Qb, Yb.price, `inGameItem:${bb}`) ? Yb.price : null
+          })(Sb.b, Hb("mapPick:confirmTitle", {
+            map: Vb
+          }), (0, Ob.jsx)(qb, {
+            name: Vb,
+            src: `/textures/games/${Qb}/${rb}`
+          })).then((bb => {
+            null !== bb && (fb(!1), Ab(!0), Lb.addMap(Yb, bb))
+          }))
+        }
+      }
     }
 
-    function rs(ss) {
-      var Cs, ts, os, Ds, qs;
+    function qb(bb) {
       let {
-        maps: ws,
-        myVoteWeight: Ss,
-        votes: Ws,
-        imageDir: rs,
-        mutationLabel: Qs,
-        className: Is
-      } = ss;
+        name: Lb,
+        src: Qb
+      } = bb;
       const {
-        t: Ys
-      } = (0, us.F)(), ds = Ss > 1, es = (0, ps.c)(), Ns = !ds && es, [ms, sC] = (0, ks.useState)(null), CC = (0, Ms.g)(vs.c, Ws.getView()), {
-        isTouchScreen: tC,
-        openInGameMenuName: kC,
-        openEverythingMenuName: oC,
-        loadingOverlayVisible: EC
-      } = (0, As.j)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), PC = function(ss, Cs) {
-        const [ts, os] = (0, ks.useState)(null);
-        return (0, ks.useLayoutEffect)((() => {
-          if (!ss) return;
-          const ts = () => {
-            const ts = ss.getBoundingClientRect(),
-              ks = ss => [...document.querySelectorAll(ss.join(","))].flatMap((ss => {
-                const Cs = ss.getBoundingClientRect(),
-                  ks = (Cs.left + Cs.right) / 2,
-                  os = (0, Vs.c)(ss) && !ss.closest(".HudPreviewStage");
-                return Cs.width > 0 && Cs.height > 0 && ks > ts.left && ks < ts.right && os ? [Cs] : []
+        t: Yb
+      } = (0, xb.F)();
+      return (0, Ob.jsxs)("div", {
+        className: "MapAddConfirmCard",
+        children: [(0, Ob.jsx)("img", {
+          alt: "",
+          src: Qb
+        }), (0, Ob.jsx)("div", {
+          className: "MapAddConfirmName",
+          children: Lb
+        }), (0, Ob.jsx)("div", {
+          className: "MapAddConfirmText",
+          children: Yb("mapPick:confirmText")
+        })]
+      })
+    }
+
+    function ub(bb) {
+      let {
+        price: Lb
+      } = bb;
+      return (0, Ob.jsxs)("span", {
+        className: "MapAddPrice",
+        children: [(0, Ob.jsx)(ob.h, {}), Lb]
+      })
+    }
+
+    function cb(bb) {
+      let {
+        adding: Lb,
+        price: Qb,
+        onOpen: Yb
+      } = bb;
+      const {
+        t: Vb
+      } = (0, xb.F)();
+      return (0, Ob.jsxs)("button", {
+        type: "button",
+        className: "MapAddHeaderButton",
+        disabled: Lb,
+        ...(0, zb.f)(Yb, "pointerup"),
+        children: [(0, Ob.jsx)(fb.b, {
+          name: "plus"
+        }), Vb(Lb ? "mapPick:adding" : "mapPick:addMapShort"), !Lb && (0, Ob.jsx)(ub, {
+          price: Qb
+        })]
+      })
+    }
+
+    function yb(bb) {
+      let {
+        maps: Lb,
+        imageDir: Qb,
+        onPick: Yb,
+        onBack: Vb
+      } = bb;
+      const {
+        t: Hb
+      } = (0, xb.F)();
+      return (0, Ob.jsxs)("div", {
+        className: "MapAddPicker",
+        children: [(0, Ob.jsxs)("div", {
+          className: "MapVoteHeader MapAddPickerHeader",
+          children: [(0, Ob.jsx)("span", {
+            className: "MapVoteTitle",
+            children: Hb("mapPick:pickTitle")
+          }), (0, Ob.jsxs)("button", {
+            type: "button",
+            className: "MapVoteHide",
+            ...(0, zb.f)(Vb, "pointerup"),
+            children: [(0, Ob.jsx)(fb.b, {
+              name: "arrow-left"
+            }), Hb("mapPick:back")]
+          })]
+        }), (0, Ob.jsx)("div", {
+          className: "MapAddPickerMaps",
+          children: Lb.map((bb => {
+            const [Lb, Vb, Hb] = bb;
+            return (0, Ob.jsx)(Wb, {
+              name: Vb,
+              src: `/textures/games/${Qb}/${Hb}`,
+              onPick: () => {
+                Yb(bb)
+              }
+            }, Lb)
+          }))
+        })]
+      })
+    }
+
+    function Wb(bb) {
+      let {
+        name: Lb,
+        src: Qb,
+        onPick: Vb
+      } = bb;
+      const [Hb, Sb] = (0, Yb.useState)(!1);
+      return (0, Ob.jsxs)("button", {
+        type: "button",
+        className: "MapAddPickerMap",
+        ...(0, zb.f)(Vb, "pointerup"),
+        children: [(0, Ob.jsx)("span", {
+          className: "MapAddPickerMapImage",
+          children: !Hb && (0, Ob.jsx)("img", {
+            alt: "",
+            src: Qb,
+            onError: () => {
+              Sb(!0)
+            }
+          })
+        }), (0, Ob.jsx)("span", {
+          className: "MapAddPickerMapName",
+          children: Lb
+        })]
+      })
+    }
+
+    function Db(bb) {
+      var Lb;
+      let {
+        addedBy: Qb
+      } = bb;
+      const {
+        t: Yb
+      } = (0, xb.F)(), Vb = null === (Lb = (0, sb.g)("players").byId[Qb]) || void 0 === Lb ? void 0 : Lb.name, Hb = Vb ? Yb("mapPick:addedBy", {
+        player: (0, Eb.g)(Vb, jb.gameBridge.latest("hiddenPlayerNames"))
+      }) : Yb("mapPick:addedTag");
+      return (0, Ob.jsxs)("span", {
+        className: "MapVoteCardAdded",
+        children: [(0, Ob.jsx)(fb.b, {
+          name: "plus"
+        }), (0, Ob.jsx)("span", {
+          className: "MapVoteCardAddedText",
+          children: Hb
+        })]
+      })
+    }
+    var Ub = Qb(3961),
+      Zb = Qb(2570),
+      nb = Qb(5472),
+      vb = Qb(1395),
+      Rb = Qb(30);
+    const db = 4,
+      bL = 1e3,
+      LL = [".LobbyStatus"],
+      QL = [...LL, ".ChatIconWrapper", ".ChatInputWrapper"],
+      YL = [...QL, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      VL = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      HL = [...VL, ".HotBarContainer.Touch .TouchInventoryKey"];
+    const SL = "mapVoteStrip",
+      rL = 8;
+
+    function fL() {
+      const bb = (0, ab.v)();
+      return 1 === bb.length && bb[0] === SL && ((0, ab.y)(SL), !0)
+    }
+
+    function mL(bb) {
+      var Lb, Qb, Vb, wb, Xb;
+      let {
+        maps: ab,
+        myVoteWeight: sb,
+        votes: Jb,
+        imageDir: eb,
+        mutationLabel: pb,
+        className: Mb,
+        mapAdd: ob
+      } = bb;
+      const {
+        t: jb
+      } = (0, xb.F)(), Eb = sb > 1, Bb = (0, Ab.i)(), qb = !Eb && Bb, [ub, Wb] = (0, Yb.useState)(null), Db = (0, ib.h)(Pb.c, Jb.getView()), {
+        isTouchScreen: rL,
+        openInGameMenuName: mL,
+        openEverythingMenuName: FL,
+        loadingOverlayVisible: wL
+      } = (0, Nb.m)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), XL = function(bb, Lb) {
+        const [Qb, Vb] = (0, Yb.useState)(null);
+        return (0, Yb.useLayoutEffect)((() => {
+          if (!bb) return;
+          const Qb = () => {
+            const Qb = bb.getBoundingClientRect(),
+              Yb = bb => [...document.querySelectorAll(bb.join(","))].flatMap((bb => {
+                const Lb = bb.getBoundingClientRect(),
+                  Yb = (Lb.left + Lb.right) / 2,
+                  Vb = (0, Zb.e)(bb) && !bb.closest(".HudPreviewStage");
+                return Lb.width > 0 && Lb.height > 0 && Yb > Qb.left && Yb < Qb.right && Vb ? [Lb] : []
               })),
-              Es = Cs && matchMedia("(orientation: portrait)").matches,
-              Ps = Cs && ((0, as.h)(window.innerWidth, window.innerHeight) || matchMedia(as.c).matches);
-            let Os = Es ? Ks : cs;
-            Ps && (Os = Rs);
-            let zs = 0;
-            for (const ss of ks(Os)) zs = Math.max(zs, ss.bottom);
-            let hs = Es && !Ps ? window.innerHeight / 2 : window.innerHeight;
-            for (const ss of ks(Ps ? Ls : gs)) hs = Math.min(hs, ss.top);
-            const ps = {
-              top: zs + Bs,
-              bottom: Math.max(zs + Bs, hs - Bs)
+              Hb = Lb && matchMedia("(orientation: portrait)").matches,
+              Sb = Lb && ((0, vb.h)(window.innerWidth, window.innerHeight) || matchMedia(vb.d).matches);
+            let rb = Hb ? QL : LL;
+            Sb && (rb = YL);
+            let fb = 0;
+            for (const bb of Yb(rb)) fb = Math.max(fb, bb.bottom);
+            let mb = Hb && !Sb ? window.innerHeight / 2 : window.innerHeight;
+            for (const bb of Yb(Sb ? VL : HL)) mb = Math.min(mb, bb.top);
+            const Ab = {
+              top: fb + db,
+              bottom: Math.max(fb + db, mb - db)
             };
-            os((ss => (null === ss || void 0 === ss ? void 0 : ss.top) === ps.top && ss.bottom === ps.bottom ? ss : ps))
+            Vb((bb => (null === bb || void 0 === bb ? void 0 : bb.top) === Ab.top && bb.bottom === Ab.bottom ? bb : Ab))
           };
-          let ks = 0;
-          const Es = () => {
-            cancelAnimationFrame(ks), ks = requestAnimationFrame(ts)
+          let Yb = 0;
+          const Hb = () => {
+            cancelAnimationFrame(Yb), Yb = requestAnimationFrame(Qb)
           };
-          ts();
-          const Ps = setInterval(ts, bs);
-          window.addEventListener("resize", Es);
-          const Os = [(0, Fs.l)(ls.g, Es), (0, Fs.l)(Gs.d, Es)];
+          Qb();
+          const Sb = setInterval(Qb, bL);
+          window.addEventListener("resize", Hb);
+          const rb = [(0, Rb.j)(Ub.f, Hb), (0, Rb.j)(nb.e, Hb)];
           return () => {
-            clearInterval(Ps), cancelAnimationFrame(ks), window.removeEventListener("resize", Es);
-            for (const ss of Os) ss()
+            clearInterval(Sb), cancelAnimationFrame(Yb), window.removeEventListener("resize", Hb);
+            for (const bb of rb) bb()
           }
-        }), [ss, Cs]), ts
-      }(ms, tC), OC = null !== kC || null !== oC, zC = (0, Ts.b)(), hC = !tC && !CC.hidden && !OC && !zC;
-      (0, Hs.e)(!0, hC, ys, !0);
-      const pC = hC && !EC;
-      (0, ks.useEffect)((() => {
-        if (!pC) return;
-        const ss = ss => {
-          var Cs;
-          ss.isTrusted && "mouse" === ss.pointerType && ss.target === (null === (Cs = (0, Xs.V)().gameRender()) || void 0 === Cs ? void 0 : Cs.canvas) && is() && Ws.setHidden(!0)
+        }), [bb, Lb]), Qb
+      }(ub, rL), GL = function() {
+        const bb = !1,
+          [Lb, Qb] = (0, Yb.useState)(!0 === tb);
+        return (0, Yb.useEffect)((() => {
+          let bb = !0;
+          return (0, Ib.g)(gb.u, {
+            maxAgeMs: hb
+          }).catch((() => null)).then((Lb => {
+            tb = null !== Lb && void 0 !== Lb ? Lb : tb, bb && Qb(!0 === tb)
+          })), () => {
+            bb = !1
+          }
+        }), [bb]), Lb
+      }(), TL = Cb(ob, Jb, eb, GL), kL = function() {
+        var bb, Lb;
+        return null !== (bb = null === (Lb = Kb(Sb.b)) || void 0 === Lb ? void 0 : Lb.price) && void 0 !== bb ? bb : null
+      }(), iL = GL && null !== kL && (null !== TL.maps || TL.adding), aL = null !== mL || null !== FL, lL = (0, kb.e)(), NL = !rL && !Db.hidden && !aL && !lL;
+      (0, Tb.c)(!0, NL, SL, !0);
+      const sL = NL && !wL;
+      (0, Yb.useEffect)((() => {
+        if (!sL) return;
+        const bb = bb => {
+          var Lb;
+          bb.isTrusted && "mouse" === bb.pointerType && bb.target === (null === (Lb = (0, lb.ib)().gameRender()) || void 0 === Lb ? void 0 : Lb.canvas) && fL() && Jb.setHidden(!0)
         };
-        return window.addEventListener("pointerdown", ss, {
+        return window.addEventListener("pointerdown", bb, {
           capture: !0
         }), () => {
-          window.removeEventListener("pointerdown", ss, {
+          window.removeEventListener("pointerdown", bb, {
             capture: !0
           })
         }
-      }), [pC, Ws]);
-      const xC = Ns && !EC;
-      (0, ks.useEffect)((() => {
-        xC && (0, xs.d)()
-      }), [xC]);
-      const DC = null !== (Cs = null !== (ts = CC.pending) && void 0 !== ts ? ts : null === (os = ws.find((ss => ss[6]))) || void 0 === os ? void 0 : os[0]) && void 0 !== Cs ? Cs : null,
-        qC = null !== (Ds = null === (qs = ws.find((ss => ss[0] === DC))) || void 0 === qs ? void 0 : qs[1]) && void 0 !== Ds ? Ds : null;
-      return EC ? null : CC.hidden ? (0, Us.jsx)(Os.d, {
-        children: (0, Us.jsxs)("button", {
+      }), [sL, Jb]);
+      const xL = qb && !wL;
+      (0, Yb.useEffect)((() => {
+        xL && (0, Fb.f)()
+      }), [xL]);
+      const zL = null !== (Lb = null !== (Qb = Db.pending) && void 0 !== Qb ? Qb : null === (Vb = ab.find((bb => bb[6]))) || void 0 === Vb ? void 0 : Vb[0]) && void 0 !== Lb ? Lb : null,
+        PL = null !== (wb = null === (Xb = ab.find((bb => bb[0] === zL))) || void 0 === Xb ? void 0 : Xb[1]) && void 0 !== wb ? wb : null;
+      return wL ? null : Db.hidden ? (0, Ob.jsx)(rb.e, {
+        children: (0, Ob.jsxs)("button", {
           type: "button",
           className: "MapVoteChip",
           "data-over-keys": "",
-          ...(0, ns.i)((() => {
-            Ws.setHidden(!1)
+          ...(0, zb.f)((() => {
+            Jb.setHidden(!1)
           }), "pointerup"),
-          children: [(0, Us.jsx)("span", {
+          children: [(0, Ob.jsx)("span", {
             className: "MapVoteChipLabel",
-            children: Ys("clientGameLobby:mapVote")
-          }), (0, Us.jsx)("span", {
+            children: jb("clientGameLobby:mapVote")
+          }), (0, Ob.jsx)("span", {
             className: "MapVoteChipVote",
-            children: null !== qC && void 0 !== qC ? qC : Ys("clientGameLobby:notVoted")
-          }), !tC && (0, Us.jsxs)("span", {
+            children: null !== PL && void 0 !== PL ? PL : jb("clientGameLobby:notVoted")
+          }), !rL && (0, Ob.jsxs)("span", {
             className: "MapVoteChipShop",
-            children: [Ys("clientGameLobby:voteInShop"), (0, Us.jsx)(fs.e, {
+            children: [jb("clientGameLobby:voteInShop"), (0, Ob.jsx)(Gb.b, {
               noaAction: "OpenShop",
               padHidesKey: !0
             })]
-          }), (0, Us.jsx)(zs.c, {
+          }), (0, Ob.jsx)(fb.b, {
             name: "angle-up"
           })]
         })
-      }) : (0, Us.jsx)("div", {
-        className: Es()("MapVoteOverlay", {
-          Touch: tC
+      }) : (0, Ob.jsx)("div", {
+        className: Hb()("MapVoteOverlay", {
+          Touch: rL
         }),
-        style: null === PC ? void 0 : {
-          top: PC.top,
-          height: PC.bottom - PC.top
+        style: null === XL ? void 0 : {
+          top: XL.top,
+          height: XL.bottom - XL.top
         },
-        children: (0, Us.jsxs)("div", {
-          ref: sC,
-          className: Es()("MapVoteStrip", Is, {
-            Touch: tC
+        children: (0, Ob.jsxs)("div", {
+          ref: Wb,
+          className: Hb()("MapVoteStrip", Mb, {
+            Touch: rL
           }),
-          children: [(0, Us.jsxs)("div", {
+          children: [(0, Ob.jsxs)("div", {
             className: "MapVoteHeader",
-            children: [(0, Us.jsx)("span", {
+            children: [(0, Ob.jsx)("span", {
               className: "MapVoteTitle",
-              children: Ys("clientGameLobby:voteTitle")
-            }), (0, Us.jsx)("span", {
+              children: jb("clientGameLobby:voteTitle")
+            }), (0, Ob.jsx)("span", {
               className: "MapVoteHint",
-              children: Ys("clientGameLobby:voteHint")
-            }), (0, Us.jsxs)("button", {
-              type: "button",
-              className: "MapVoteHide",
-              ...(0, ns.i)((() => {
-                Ws.setHidden(!0)
-              }), "pointerup"),
-              children: [Ys("clientGameLobby:hide"), (0, Us.jsx)(zs.c, {
-                name: "angle-down"
-              })]
-            })]
-          }), ds && (0, Us.jsx)("div", {
-            className: "MapVoteHyperLine",
-            children: Ys("hyperMapVote:yourVoteCounts")
-          }), (0, Us.jsxs)("div", {
-            className: "MapVoteCards",
-            style: {
-              "--map-cards": ws.length
-            },
-            children: [ws.map(((ss, Cs) => (0, Us.jsx)(Zs, {
-              map: ss,
-              chance: (0, Ps.d)(ws, Cs),
-              mine: DC === ss[0],
-              onVote: ss => {
-                Ws.vote(ss), is()
-              },
-              showHeads: !tC,
-              imageDir: rs,
-              mutationLabel: Qs(ss[3])
-            }, ss[0]))), Ns && (0, Us.jsx)(hs.c, {
-              title: Ys("hyperMapVote:popupTitle"),
-              buttonText: Ys("homePage:getHyperRank"),
+              children: jb("clientGameLobby:voteHint")
+            }), qb && (0, Ob.jsx)(mb.e, {
+              title: jb("hyperMapVote:popupTitle"),
+              compact: !0,
               analyticsClick: {
                 id: "map_vote.get_hyper",
                 value: "strip"
               },
               touchPressOn: "pointerup",
               onClick: () => {
-                (0, xs.b)()
+                (0, Fb.b)()
               }
+            }), iL && (0, Ob.jsx)(cb, {
+              adding: TL.adding,
+              price: kL,
+              onOpen: () => {
+                TL.adding || TL.setPickerOpen(!0)
+              }
+            }), (0, Ob.jsxs)("button", {
+              type: "button",
+              className: "MapVoteHide",
+              ...(0, zb.f)((() => {
+                Jb.setHidden(!0)
+              }), "pointerup"),
+              children: [jb("clientGameLobby:hide"), (0, Ob.jsx)(fb.b, {
+                name: "angle-down"
+              })]
             })]
+          }), Eb && (0, Ob.jsx)("div", {
+            className: "MapVoteHyperLine",
+            children: jb("hyperMapVote:yourVoteCounts")
+          }), TL.pickerOpen && null !== TL.maps && (0, Ob.jsx)(yb, {
+            maps: TL.maps,
+            imageDir: eb,
+            onPick: TL.buy,
+            onBack: () => {
+              TL.setPickerOpen(!1)
+            }
+          }), (0, Ob.jsx)("div", {
+            className: "MapVoteCards",
+            hidden: TL.pickerOpen,
+            style: {
+              "--map-cards": ab.length
+            },
+            children: ab.map(((bb, Lb) => (0, Ob.jsx)(AL, {
+              map: bb,
+              chance: (0, Sb.n)(ab, Lb),
+              mine: zL === bb[0],
+              onVote: bb => {
+                Jb.vote(bb), fL()
+              },
+              showHeads: !rL,
+              imageDir: eb,
+              mutationLabel: pb(bb[3]),
+              addShown: GL
+            }, bb[0])))
           })]
         })
       })
     }
 
-    function Zs(ss) {
+    function AL(bb) {
       let {
-        map: Cs,
-        chance: ts,
-        mine: os,
-        onVote: Ps,
-        showHeads: Os,
-        imageDir: hs,
-        mutationLabel: ps
-      } = ss;
+        map: Lb,
+        chance: Qb,
+        mine: Vb,
+        onVote: Sb,
+        showHeads: rb,
+        imageDir: mb,
+        mutationLabel: Ab,
+        addShown: Fb
+      } = bb;
       const {
-        t: xs
-      } = (0, us.F)(), [qs, fs, Hs, , Ts, , , Ms, ws] = Cs, [Xs, As] = (0, ks.useState)(!1);
-      return (0, Us.jsxs)("button", {
+        t: Xb
+      } = (0, xb.F)(), [Gb, Tb, kb, , ib, , , ab, lb, Nb] = Lb, [sb, Pb] = (0, Yb.useState)(!1);
+      return (0, Ob.jsxs)("button", {
         type: "button",
-        className: Es()("MapVoteCard", {
-          Mine: os
+        className: Hb()("MapVoteCard", {
+          Mine: Vb
         }),
-        "aria-pressed": os,
-        ...(0, ns.i)((() => {
-          os || Ps(qs)
+        "aria-pressed": Vb,
+        ...(0, zb.f)((() => {
+          Vb || Sb(Gb)
         }), "pointerup"),
-        children: [(0, Us.jsxs)("div", {
+        children: [(0, Ob.jsxs)("div", {
           className: "MapVoteCardImage",
-          children: [null !== ws && (0, Us.jsx)(Ds.c, {
+          children: [null !== lb && (0, Ob.jsx)(wb.d, {
             game: {
-              schematicId: ws
+              schematicId: lb
             }
-          }), null === ws && !Xs && (0, Us.jsx)("img", {
+          }), null === lb && !sb && (0, Ob.jsx)("img", {
             alt: "",
-            src: `/textures/games/${hs}/${Hs}`,
+            src: `/textures/games/${mb}/${kb}`,
             onError: () => {
-              As(!0)
+              Pb(!0)
             }
-          }), Ts && (0, Us.jsx)("span", {
+          }), ib && (0, Ob.jsx)("span", {
             className: "MapVoteCardNew",
-            children: xs("clientGameLobby:new")
-          }), null !== ps && (0, Us.jsx)("span", {
+            children: Xb("clientGameLobby:new")
+          }), Nb && Fb && (0, Ob.jsx)(Db, {
+            addedBy: Nb
+          }), null !== Ab && (0, Ob.jsx)("span", {
             className: "MapVoteCardMutation",
-            children: ps
-          }), !os && (0, Us.jsx)("span", {
+            children: Ab
+          }), !Vb && (0, Ob.jsx)("span", {
             className: "MapVoteCardVoteLabel",
-            children: xs("clientGameLobby:vote")
-          }), os && (0, Us.jsx)("span", {
+            children: Xb("clientGameLobby:vote")
+          }), Vb && (0, Ob.jsx)("span", {
             className: "MapVoteCardCheck",
-            children: (0, Us.jsx)(zs.c, {
+            children: (0, Ob.jsx)(fb.b, {
               name: "check"
             })
           })]
-        }), (0, Us.jsxs)("div", {
+        }), (0, Ob.jsxs)("div", {
           className: "MapVoteCardInfo",
-          children: [(0, Us.jsx)("span", {
+          children: [(0, Ob.jsx)("span", {
             className: "MapVoteCardName",
-            children: fs
-          }), (0, Us.jsxs)("span", {
+            children: Tb
+          }), (0, Ob.jsxs)("span", {
             className: "MapVoteCardVotes",
-            children: [Ms.length, (0, Us.jsx)(zs.c, {
+            children: [ab.length, (0, Ob.jsx)(fb.b, {
               name: "user"
             })]
           })]
-        }), (0, Us.jsx)("div", {
+        }), (0, Ob.jsx)("div", {
           className: "MapVoteCardBar",
-          children: (0, Us.jsx)("i", {
+          children: (0, Ob.jsx)("i", {
             style: {
-              width: `${ts}%`
+              width: `${Qb}%`
             }
           })
-        }), (0, Us.jsxs)("div", {
+        }), (0, Ob.jsxs)("div", {
           className: "MapVoteCardFooter",
-          children: [Os && (0, Us.jsx)(Qs, {
-            voters: Ms
-          }), (0, Us.jsx)("span", {
+          children: [rb && (0, Ob.jsx)(FL, {
+            voters: ab
+          }), (0, Ob.jsx)("span", {
             className: "MapVoteCardChance",
-            children: xs("clientGameLobby:chance", {
-              percent: ts
+            children: Xb("clientGameLobby:chance", {
+              percent: Qb
             })
           })]
         })]
       })
     }
 
-    function Qs(ss) {
+    function FL(bb) {
       let {
-        voters: Cs
-      } = ss;
-      const ts = (0, Ss.g)("players");
-      return (0, Us.jsx)("span", {
+        voters: Lb
+      } = bb;
+      const Qb = (0, sb.g)("players");
+      return (0, Ob.jsx)("span", {
         className: "MapVoteCardHeads",
-        children: Cs.slice(0, Ws).map((ss => {
-          var Cs;
-          const ks = null === (Cs = ts.byId[ss]) || void 0 === Cs ? void 0 : Cs.cosmetics;
-          return ks && (0, Us.jsx)(qs.b, {
-            cosmetics: ks
-          }, ss)
+        children: Lb.slice(0, rL).map((bb => {
+          var Lb;
+          const Yb = null === (Lb = Qb.byId[bb]) || void 0 === Lb ? void 0 : Lb.cosmetics;
+          return Yb && (0, Ob.jsx)(Xb.c, {
+            cosmetics: Yb
+          }, bb)
         }))
       })
     }
   },
-  42465: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      g: () => Ds,
-      b: () => fs,
-      c: () => qs
+  42968: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      f: () => wb,
+      b: () => Gb,
+      c: () => Xb
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(1679),
-      Ps = ts(1766),
-      Os = ts(5972),
-      zs = ts(6768),
-      hs = ts(3865),
-      ps = ts(42467),
-      xs = ts(1516);
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(1729),
+      Sb = Qb(1811),
+      rb = Qb(6106),
+      fb = Qb(6928),
+      mb = Qb(3852),
+      Ab = Qb(42974),
+      Fb = Qb(1569);
 
-    function Ds(ss) {
+    function wb(bb) {
       let {
-        titleId: Cs,
-        title: ts,
-        meta: ks,
-        leading: zs,
-        className: ps,
-        children: Ds,
-        footer: qs
-      } = ss;
-      return (0, xs.jsx)(Os.c, {
-        close: hs.r,
+        titleId: Lb,
+        title: Qb,
+        meta: Yb,
+        leading: fb,
+        className: Ab,
+        children: wb,
+        footer: Xb
+      } = bb;
+      return (0, Fb.jsx)(rb.d, {
+        close: mb.o,
         togglePointerLock: !1,
         className: "MatchBoardOverlay",
-        children: (0, xs.jsxs)("section", {
-          className: os()("MatchBoard", ps),
+        children: (0, Fb.jsxs)("section", {
+          className: Vb()("MatchBoard", Ab),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": Cs,
-          children: [(0, xs.jsxs)("header", {
+          "aria-labelledby": Lb,
+          children: [(0, Fb.jsxs)("header", {
             className: "MatchBoardHeader",
-            children: [zs, (0, xs.jsxs)("h2", {
-              id: Cs,
+            children: [fb, (0, Fb.jsxs)("h2", {
+              id: Lb,
               className: "SmallTextBold",
-              children: [(0, xs.jsx)(Es.c, {
+              children: [(0, Fb.jsx)(Hb.b, {
                 name: "list"
-              }), ts]
-            }), (0, xs.jsx)("div", {
+              }), Qb]
+            }), (0, Fb.jsx)("div", {
               className: "MatchBoardMeta SmallTextBold",
-              children: ks
-            }), (0, xs.jsx)(Ps.e, {
+              children: Yb
+            }), (0, Fb.jsx)(Sb.j, {
               className: "MatchBoardClose",
-              onClick: hs.r
+              onClick: mb.o
             })]
-          }), (0, xs.jsx)("div", {
+          }), (0, Fb.jsx)("div", {
             className: "MatchBoardColumns",
-            children: Ds
-          }), qs && (0, xs.jsx)("footer", {
+            children: wb
+          }), Xb && (0, Fb.jsx)("footer", {
             className: "MatchBoardFooter SmallTextBold",
-            children: qs
+            children: Xb
           })]
         })
       })
     }
 
-    function qs(ss) {
+    function Xb(bb) {
       let {
-        columns: Cs,
-        teamStyle: ts,
-        rows: ks,
-        getRowKey: Es,
-        renderRow: Ps,
-        className: Os
-      } = ss;
-      return (0, xs.jsx)("div", {
-        className: os()("MatchBoardColumn", Os),
-        style: ts,
-        children: (0, xs.jsx)(zs.d, {
-          className: os()("MatchBoardTable", {
-            Team: void 0 !== ts
+        columns: Lb,
+        teamStyle: Qb,
+        rows: Yb,
+        getRowKey: Hb,
+        renderRow: Sb,
+        className: rb
+      } = bb;
+      return (0, Fb.jsx)("div", {
+        className: Vb()("MatchBoardColumn", rb),
+        style: Qb,
+        children: (0, Fb.jsx)(fb.e, {
+          className: Vb()("MatchBoardTable", {
+            Team: void 0 !== Qb
           }),
-          columns: Cs,
-          rows: ks,
-          getRowKey: Es,
-          renderRow: Ps
+          columns: Lb,
+          rows: Yb,
+          getRowKey: Hb,
+          renderRow: Sb
         })
       })
     }
 
-    function fs(ss) {
+    function Gb(bb) {
       let {
-        playerId: Cs,
-        name: ts,
-        mine: ks,
-        dead: Es,
-        values: Ps,
-        lead: Os,
-        note: zs,
-        style: hs
-      } = ss;
-      return (0, xs.jsxs)("tr", {
-        className: os()({
-          Mine: ks,
-          Dead: Es
+        playerId: Lb,
+        name: Qb,
+        mine: Yb,
+        dead: Hb,
+        values: Sb,
+        lead: rb,
+        note: fb,
+        style: mb
+      } = bb;
+      return (0, Fb.jsxs)("tr", {
+        className: Vb()({
+          Mine: Yb,
+          Dead: Hb
         }),
-        style: hs,
-        children: [(0, xs.jsx)("td", {
-          children: (0, xs.jsxs)("span", {
+        style: mb,
+        children: [(0, Fb.jsx)("td", {
+          children: (0, Fb.jsxs)("span", {
             className: "MatchBoardName",
-            children: [Os, (0, xs.jsx)(ps.e, {
-              playerId: Cs
-            }), (0, xs.jsx)("span", {
+            children: [rb, (0, Fb.jsx)(Ab.e, {
+              playerId: Lb
+            }), (0, Fb.jsx)("span", {
               className: "MatchBoardNameText",
-              children: ts
-            }), zs && (0, xs.jsx)("small", {
+              children: Qb
+            }), fb && (0, Fb.jsx)("small", {
               className: "MatchBoardNote",
-              children: zs
+              children: fb
             })]
           })
-        }), Ps.map(((ss, Cs) => (0, xs.jsx)("td", {
-          children: ss
-        }, Cs)))]
+        }), Sb.map(((bb, Lb) => (0, Fb.jsx)("td", {
+          children: bb
+        }, Lb)))]
       })
     }
   },
-  42534: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => hs
+  43053: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => mb
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(1679),
-      Ps = ts(1516);
-    const Os = 19,
-      zs = 2 * Math.PI * Os;
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(1729),
+      Sb = Qb(1569);
+    const rb = 19,
+      fb = 2 * Math.PI * rb;
 
-    function hs(ss) {
+    function mb(bb) {
       let {
-        secondsLeft: Cs,
-        totalSeconds: ts,
-        done: ks,
-        className: hs
-      } = ss;
-      const ps = ts > 0 ? Math.min(1, Cs / ts) : 0;
-      return (0, Ps.jsxs)("div", {
-        className: os()("MatchCountdownRing", hs),
-        children: [(0, Ps.jsxs)("svg", {
+        secondsLeft: Lb,
+        totalSeconds: Qb,
+        done: Yb,
+        className: mb
+      } = bb;
+      const Ab = Qb > 0 ? Math.min(1, Lb / Qb) : 0;
+      return (0, Sb.jsxs)("div", {
+        className: Vb()("MatchCountdownRing", mb),
+        children: [(0, Sb.jsxs)("svg", {
           viewBox: "0 0 44 44",
-          children: [(0, Ps.jsx)("circle", {
+          children: [(0, Sb.jsx)("circle", {
             className: "MatchCountdownRingTrack",
             cx: "22",
             cy: "22",
-            r: Os
-          }), (0, Ps.jsx)("circle", {
+            r: rb
+          }), (0, Sb.jsx)("circle", {
             className: "MatchCountdownRingFill",
             cx: "22",
             cy: "22",
-            r: Os,
-            strokeDasharray: zs,
-            strokeDashoffset: zs * (1 - (ks ? 0 : ps))
+            r: rb,
+            strokeDasharray: fb,
+            strokeDashoffset: fb * (1 - (Yb ? 0 : Ab))
           })]
-        }), (0, Ps.jsxs)("b", {
+        }), (0, Sb.jsxs)("b", {
           className: "FullyFancyText",
-          children: [ks && (0, Ps.jsx)(Es.c, {
+          children: [Yb && (0, Sb.jsx)(Hb.b, {
             name: "check"
-          }), !ks && Cs]
+          }), !Yb && Lb]
         })]
       })
     }
   },
-  42529: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Os
+  43045: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb
     });
-    var ks = ts(1679),
-      os = ts(42534),
-      Es = ts(42467),
-      Ps = ts(1516);
+    var Yb = Qb(1729),
+      Vb = Qb(43053),
+      Hb = Qb(42974),
+      Sb = Qb(1569);
 
-    function Os(ss) {
+    function rb(bb) {
       let {
-        killerId: Cs,
-        eyebrow: ts,
-        title: Os,
-        detail: zs,
-        state: hs
-      } = ss;
-      return (0, Ps.jsxs)("div", {
+        killerId: Lb,
+        eyebrow: Qb,
+        title: rb,
+        detail: fb,
+        state: mb
+      } = bb;
+      return (0, Sb.jsxs)("div", {
         className: "MatchDeathKiller",
-        children: [null !== Cs && (0, Ps.jsx)("div", {
+        children: [null !== Lb && (0, Sb.jsx)("div", {
           className: "MatchDeathHead",
-          children: (0, Ps.jsx)(Es.e, {
-            playerId: Cs
+          children: (0, Sb.jsx)(Hb.e, {
+            playerId: Lb
           })
-        }), null === Cs && (0, Ps.jsx)("div", {
+        }), null === Lb && (0, Sb.jsx)("div", {
           className: "MatchDeathHead MatchDeathSkull",
-          children: (0, Ps.jsx)(ks.c, {
+          children: (0, Sb.jsx)(Yb.b, {
             name: "skull"
           })
-        }), (0, Ps.jsxs)("div", {
+        }), (0, Sb.jsxs)("div", {
           className: "MatchDeathWho",
-          children: [ts && (0, Ps.jsx)("div", {
+          children: [Qb && (0, Sb.jsx)("div", {
             className: "MatchDeathEyebrow SmallTextBold",
-            children: ts
-          }), (0, Ps.jsx)("div", {
+            children: Qb
+          }), (0, Sb.jsx)("div", {
             className: "MatchDeathName FullyFancyText",
-            children: Os
-          }), zs && (0, Ps.jsx)("div", {
+            children: rb
+          }), fb && (0, Sb.jsx)("div", {
             className: "MatchDeathDetail SmallTextBold",
-            children: zs
+            children: fb
           })]
-        }), (0, Ps.jsx)(os.c, {
-          secondsLeft: hs.secondsLeft,
-          totalSeconds: hs.totalSeconds,
-          done: hs.alive || hs.secondsLeft <= 0
+        }), (0, Sb.jsx)(Vb.e, {
+          secondsLeft: mb.secondsLeft,
+          totalSeconds: mb.totalSeconds,
+          done: mb.alive || mb.secondsLeft <= 0
         })]
       })
     }
   },
-  42467: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => xs,
-      h: () => Hs,
-      k: () => fs,
-      m: () => Ds,
-      n: () => qs,
-      o: () => ps
+  42974: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Fb,
+      f: () => Tb,
+      i: () => Gb,
+      l: () => wb,
+      p: () => Xb,
+      q: () => Ab
     });
-    var ks = ts(49),
-      os = ts(1325),
-      Es = ts.n(os),
-      Ps = ts(2418),
-      Os = ts(3733),
-      zs = ts(1469),
-      hs = ts(1516);
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(2476),
+      rb = Qb(3772),
+      fb = Qb(1529),
+      mb = Qb(1569);
 
-    function ps() {
-      const ss = (0, Ps.g)("hiddenPlayerNames");
-      return (0, ks.useCallback)((Cs => "" === Cs ? "" : (0, zs.e)(Cs, ss)), [ss])
+    function Ab() {
+      const bb = (0, Sb.g)("hiddenPlayerNames");
+      return (0, Yb.useCallback)((Lb => "" === Lb ? "" : (0, fb.g)(Lb, bb)), [bb])
     }
 
-    function xs(ss) {
-      var Cs;
+    function Fb(bb) {
+      var Lb;
       let {
-        playerId: ts
-      } = ss;
-      const ks = null === (Cs = (0, Ps.g)("players").byId[ts]) || void 0 === Cs ? void 0 : Cs.cosmetics;
-      return (0, hs.jsx)(Os.b, {
-        cosmetics: null !== ks && void 0 !== ks ? ks : {}
+        playerId: Qb
+      } = bb;
+      const Yb = null === (Lb = (0, Sb.g)("players").byId[Qb]) || void 0 === Lb ? void 0 : Lb.cosmetics;
+      return (0, mb.jsx)(rb.c, {
+        cosmetics: null !== Yb && void 0 !== Yb ? Yb : {}
       })
     }
 
-    function Ds() {
-      return (0, Ps.d)("players", (ss => ss.localId))
+    function wb() {
+      return (0, Sb.f)("players", (bb => bb.localId))
     }
 
-    function qs() {
-      return (0, Ps.d)("connectedGame", (ss => ss.replay))
+    function Xb() {
+      return (0, Sb.f)("connectedGame", (bb => bb.replay))
     }
 
-    function fs(ss) {
+    function Gb(bb) {
       let {
-        icon: Cs,
-        value: ts,
-        label: ks,
-        gold: os = !1
-      } = ss;
-      return (0, hs.jsxs)("div", {
+        icon: Lb,
+        value: Qb,
+        label: Yb,
+        gold: Vb = !1
+      } = bb;
+      return (0, mb.jsxs)("div", {
         className: "MatchStat",
-        children: [(0, hs.jsxs)("b", {
-          className: Es()("FullyFancyText", {
-            Gold: os
+        children: [(0, mb.jsxs)("b", {
+          className: Hb()("FullyFancyText", {
+            Gold: Vb
           }),
-          children: [Cs, ts]
-        }), (0, hs.jsx)("span", {
+          children: [Lb, Qb]
+        }), (0, mb.jsx)("span", {
           className: "SmallTextBold",
-          children: ks
+          children: Yb
         })]
       })
     }
 
-    function Hs(ss) {
+    function Tb(bb) {
       let {
-        children: Cs
-      } = ss;
-      return (0, hs.jsx)("div", {
+        children: Lb
+      } = bb;
+      return (0, mb.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: Cs
+        children: Lb
       })
     }
   },
-  42524: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Es
+  43038: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Hb
     });
-    var ks = ts(49),
-      os = ts(3865);
+    var Yb = Qb(73),
+      Vb = Qb(3852);
 
-    function Es(ss) {
-      (0, ks.useEffect)((() => {
-        if (!ss) return;
-        const Cs = (0, os.I)(os.F);
+    function Hb(bb) {
+      (0, Yb.useEffect)((() => {
+        if (!bb) return;
+        const Lb = (0, Vb.G)(Vb.B);
         return () => {
-          Cs(), (0, os.o)()
+          Lb(), (0, Vb.m)()
         }
-      }), [ss])
+      }), [bb])
     }
   },
-  42517: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Es,
-      d: () => Ps
+  43034: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Hb,
+      e: () => Sb
     });
-    var ks = ts(49);
-    const os = 3e3;
+    var Yb = Qb(73);
+    const Vb = 3e3;
 
-    function Es(ss, Cs) {
-      return ss >= Cs - os
+    function Hb(bb, Lb) {
+      return bb >= Lb - Vb
     }
 
-    function Ps(ss, Cs) {
-      var ts;
-      const os = (0, ks.useRef)(performance.now()),
-        Ps = (0, ks.useRef)(Cs);
-      !Cs && Ps.current && (os.current = performance.now()), Ps.current = Cs;
-      const Os = (0, ks.useRef)(null);
-      return ss && Es(ss.at, os.current) && (Os.current = {
-        diedAt: os.current,
-        wire: ss.wire
-      }), (null === (ts = Os.current) || void 0 === ts ? void 0 : ts.diedAt) === os.current ? Os.current.wire : null
+    function Sb(bb, Lb) {
+      var Qb;
+      const Vb = (0, Yb.useRef)(performance.now()),
+        Sb = (0, Yb.useRef)(Lb);
+      !Lb && Sb.current && (Vb.current = performance.now()), Sb.current = Lb;
+      const rb = (0, Yb.useRef)(null);
+      return bb && Hb(bb.at, Vb.current) && (rb.current = {
+        diedAt: Vb.current,
+        wire: bb.wire
+      }), (null === (Qb = rb.current) || void 0 === Qb ? void 0 : Qb.diedAt) === Vb.current ? rb.current.wire : null
     }
   },
-  42500: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => zs
+  43010: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => fb
     });
-    var ks = ts(49),
-      os = ts(36715),
-      Es = ts(2083);
-    const Ps = "--clientGameKillfeedOffset",
-      Os = .3;
+    var Yb = Qb(73),
+      Vb = Qb(37009),
+      Hb = Qb(2169);
+    const Sb = "--clientGameKillfeedOffset",
+      rb = .3;
 
-    function zs(ss, Cs) {
-      (0, ks.useLayoutEffect)((() => {
-        if (!ss || null === Cs) return;
-        let ts = null;
-        const ks = ss => {
-            ts = ss, null === ss ? document.body.style.removeProperty(Ps) : document.body.style.setProperty(Ps, `${ss}px`)
+    function fb(bb, Lb) {
+      (0, Yb.useLayoutEffect)((() => {
+        if (!bb || null === Lb) return;
+        let Qb = null;
+        const Yb = bb => {
+            Qb = bb, null === bb ? document.body.style.removeProperty(Sb) : document.body.style.setProperty(Sb, `${bb}px`)
           },
-          zs = () => {
-            var Cs;
-            const Ps = document.querySelector(".InGameUi .Killfeed");
-            if (!Ps) return void ks(null);
-            const zs = Os * (0, Es.getRemInPx)(),
-              hs = Ps.getBoundingClientRect().top - (null !== (Cs = ts) && void 0 !== Cs ? Cs : zs);
-            ks(Math.max(Math.ceil(zs), Math.ceil(ss.getBoundingClientRect().bottom + os.d - hs)))
+          fb = () => {
+            var Lb;
+            const Sb = document.querySelector(".InGameUi .Killfeed");
+            if (!Sb) return void Yb(null);
+            const fb = rb * (0, Hb.getRemInPx)(),
+              mb = Sb.getBoundingClientRect().top - (null !== (Lb = Qb) && void 0 !== Lb ? Lb : fb);
+            Yb(Math.max(Math.ceil(fb), Math.ceil(bb.getBoundingClientRect().bottom + Vb.d - mb)))
           },
-          hs = new ResizeObserver(zs);
-        hs.observe(ss);
-        const ps = document.querySelector(`.InGameUi .${os.f}`);
-        return ps && hs.observe(ps), zs(), window.addEventListener("resize", zs), () => {
-          hs.disconnect(), window.removeEventListener("resize", zs), ks(null)
+          mb = new ResizeObserver(fb);
+        mb.observe(bb);
+        const Ab = document.querySelector(`.InGameUi .${Vb.i}`);
+        return Ab && mb.observe(Ab), fb(), window.addEventListener("resize", fb), () => {
+          mb.disconnect(), window.removeEventListener("resize", fb), Yb(null)
         }
-      }), [ss, Cs])
+      }), [bb, Lb])
     }
   },
-  42509: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os
+  43028: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Vb
     });
-    var ks = ts(49);
+    var Yb = Qb(73);
 
-    function os(ss) {
-      const [Cs, ts] = (0, ks.useReducer)((ss => ss + 1), 0);
-      (0, ks.useEffect)((() => {
-        const Cs = ss - performance.now();
-        if (0 === ss || Cs <= 0) return;
-        const ks = window.setTimeout(ts, Math.ceil(Cs));
+    function Vb(bb) {
+      const [Lb, Qb] = (0, Yb.useReducer)((bb => bb + 1), 0);
+      (0, Yb.useEffect)((() => {
+        const Lb = bb - performance.now();
+        if (0 === bb || Lb <= 0) return;
+        const Yb = window.setTimeout(Qb, Math.ceil(Lb));
         return () => {
-          window.clearTimeout(ks)
+          window.clearTimeout(Yb)
         }
-      }), [ss, Cs])
+      }), [bb, Lb])
     }
   },
-  39702: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => os,
-      d: () => Es
+  39712: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      f: () => Hb
     });
-    var ks = ts(49);
-    class os {
+    var Yb = Qb(73);
+    class Vb {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(ss) {
-        if (ss !== this.value) {
-          this.value = ss;
-          for (const ss of this.listeners) ss()
+      set(bb) {
+        if (bb !== this.value) {
+          this.value = bb;
+          for (const bb of this.listeners) bb()
         }
       }
-      claim(ss) {
-        return this.set(ss), () => {
-          this.value === ss && this.set(null)
+      claim(bb) {
+        return this.set(bb), () => {
+          this.value === bb && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(ss) {
-        return this.listeners.add(ss), () => {
-          this.listeners.delete(ss)
+      subscribe(bb) {
+        return this.listeners.add(bb), () => {
+          this.listeners.delete(bb)
         }
       }
     }
 
-    function Es(ss) {
-      const [Cs, ts] = (0, ks.useState)((() => ss.get()));
-      return (0, ks.useEffect)((() => (ts(ss.get()), ss.subscribe((() => {
-        ts(ss.get())
-      })))), [ss]), Cs
+    function Hb(bb) {
+      const [Lb, Qb] = (0, Yb.useState)((() => bb.get()));
+      return (0, Yb.useEffect)((() => (Qb(bb.get()), bb.subscribe((() => {
+        Qb(bb.get())
+      })))), [bb]), Lb
     }
   },
-  42460: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => ks,
-      d: () => os
+  42960: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb,
+      c: () => Hb,
+      g: () => Sb,
+      k: () => Yb,
+      n: () => Vb
     });
-    const ks = "lobbyMapVote";
+    const Yb = "lobbyMapVote";
 
-    function os(ss, Cs) {
-      const ts = ss.reduce(((ss, Cs) => ss + Cs[5]), 0);
-      return 0 === ts ? 0 === ss.length ? 0 : Math.round(100 / ss.length) : Math.round(ss[Cs][5] / ts * 100)
+    function Vb(bb, Lb) {
+      const Qb = bb.reduce(((bb, Lb) => bb + Lb[5]), 0);
+      return 0 === Qb ? 0 === bb.length ? 0 : Math.round(100 / bb.length) : Math.round(bb[Lb][5] / Qb * 100)
     }
+    const Hb = "lobbyMapAdd",
+      Sb = "lobbyMapAddShown",
+      rb = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,1133 +1,755 @@
 export const id = 226;
 export const ids = [226];
 export const modules = {
-  43010: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => ks,
-      g: () => os
+  40224: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => kb,
+      h: () => ib
     });
-    const ks = "The world isn't loaded, so no blocks can be seen.",
-      os = "The world isn't loaded, so nothing in it can be seen."
-  },
-  42268: (ss, Cs, ts) => {
-    function ks(ss) {
-      return !(!ss.lobbyLeaderboardInfo && !ss.lobbyManage)
-    }
-    ts.d(Cs, {
-      b: () => ks
-    })
-  },
-  39865: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os,
-      e: () => ks
-    });
-    const ks = 3,
-      os = {
-        recording: !1,
-        clipping: !1,
-        hasClipBuffer: !1,
-        seconds: 0
+    var Yb = Qb(73),
+      Vb = Qb(1804),
+      Hb = Qb(2476),
+      Sb = Qb(40217),
+      rb = Qb(10920),
+      fb = Qb(745),
+      mb = Qb(1385),
+      Ab = Qb.n(mb),
+      Fb = Qb(1569);
+    const wb = [Xb()];
+
+    function Xb() {
+      return {
+        source: null,
+        direction: null,
+        Gbb: null,
+        timeout: void 0,
+        writtenAngle: null
       }
+    }
+
+    function Gb(bb) {
+      return wb.find((Lb => null !== Lb.source && Lb.source === bb))
+    }
+
+    function Tb(bb) {
+      clearTimeout(bb.timeout), bb.source = null, bb.direction = null, bb.writtenAngle = null, bb.Gbb && (bb.Gbb.style.rotate = "")
+    }
+    const kb = (0, Yb.memo)((function() {
+      const [, bb] = (0, Yb.useReducer)((bb => bb + 1), 0);
+      return (0, Vb.d)("damagedByOtherPlayer", (Lb => {
+        let {
+          MQ: Qb,
+          direction: Yb
+        } = Lb;
+        const Vb = Qb || "nonDirectional",
+          Hb = function(bb) {
+            var Lb;
+            const Qb = null !== (Lb = Gb(bb)) && void 0 !== Lb ? Lb : wb.find((bb => null === bb.source));
+            if (Qb) return Qb;
+            const Yb = {
+              source: null,
+              direction: null,
+              Gbb: null,
+              timeout: void 0,
+              writtenAngle: null
+            };
+            return wb.push(Yb), Yb
+          }(Vb);
+        clearTimeout(Hb.timeout), Hb.source = Vb, Hb.direction = Yb, Hb.timeout = setTimeout((() => {
+          Tb(Hb), bb()
+        }), 800), bb()
+      })), (0, Hb.c)("kill", (Lb => {
+        let {
+          killer: Qb,
+          victim: Yb
+        } = Lb;
+        const Vb = (0, rb.c)(Qb.id, (() => Qb.local)) && Gb(Yb.id);
+        Vb && (Tb(Vb), bb())
+      })), (0, Yb.useEffect)((() => {
+        const bb = (0, Sb.g)("turnDamageIndicators", ib);
+        return () => {
+          bb(), wb.forEach(Tb)
+        }
+      }), []), (0, Fb.jsx)("div", {
+        className: "DirectionalDamage",
+        children: wb.map(((bb, Lb) => (0, Fb.jsx)("div", {
+          ref: Lb => {
+            bb.Gbb = Lb
+          },
+          className: Ab()("DamageIndicator", {
+            DamageIndicatorFullCircle: (0, fb.I)(bb.direction),
+            DamageIndicatorIdle: null === bb.source
+          })
+        }, Lb)))
+      })
+    }));
+
+    function ib(bb) {
+      for (const Lb of wb) {
+        if (null === Lb.source || (0, fb.I)(Lb.direction)) continue;
+        const Qb = Lb.direction - bb;
+        Qb !== Lb.writtenAngle && (Lb.writtenAngle = Qb, Lb.Gbb.style.rotate = `${Qb}rad`)
+      }
+    }
   },
-  39872: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Es,
-      g: () => os
+  40230: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => eb,
+      f: () => gb
     });
-    let ks = () => null;
+    var Yb = Qb(73),
+      Vb = Qb(23),
+      Hb = Qb(40217),
+      Sb = Qb(40235),
+      rb = Qb(39821),
+      fb = Qb(39968),
+      mb = Qb(2415),
+      Ab = Qb(2476),
+      Fb = Qb(1569);
+    const wb = 20 * Math.PI / 180,
+      Xb = new Map,
+      Gb = 25 * Math.PI / 180,
+      Tb = Array.from({
+        length: 6
+      }, (() => ({
+        kind: null,
+        direction: 0,
+        shownAt: 0,
+        Gbb: null,
+        fade: null,
+        timeout: void 0,
+        writtenAngle: null,
+        away: !1
+      })));
+    let kb = null,
+      ib = null,
+      ab = [];
+    const lb = 2;
 
-    function os(ss) {
-      ks = ss
+    function Nb(bb) {
+      const Lb = "combat" === bb.kind || "explosion" === bb.kind,
+        Qb = null !== ib && null !== bb.writtenAngle && function(bb, Lb, Qb, Yb) {
+          const Vb = Lb.width / 3.8,
+            Hb = (Yb ? .7 : .35) * Vb + 1,
+            Sb = (Yb ? .175 : .1) * Vb + 1,
+            rb = Lb.width / 2 - Sb,
+            fb = Math.sin(bb),
+            mb = Math.cos(bb),
+            Ab = Lb.left + Lb.width / 2 + fb * rb,
+            Fb = Lb.top + Lb.height / 2 - mb * rb,
+            wb = Math.abs(mb) * Hb + Math.abs(fb) * Sb,
+            Xb = Math.abs(fb) * Hb + Math.abs(mb) * Sb;
+          return Qb.some((bb => Ab + wb > bb.left - lb && Ab - wb < bb.right + lb && Fb + Xb > bb.top - lb && Fb - Xb < bb.bottom + lb))
+        }(bb.writtenAngle, ib, ab, Lb);
+      Qb !== bb.away && bb.Gbb && (bb.away = Qb, bb.Gbb.classList.toggle("SoundCueAway", Qb))
+    }
+    let sb = 0;
+
+    function xb(bb) {
+      var Lb;
+      clearTimeout(bb.timeout), null === (Lb = bb.fade) || void 0 === Lb || Lb.cancel(), bb.fade = null, bb.kind = null, bb.writtenAngle = null, bb.away = !1, bb.Gbb && (bb.Gbb.className = "SoundCue SoundCueIdle", bb.Gbb.style.rotate = "")
     }
 
-    function Es(ss, Cs) {
-      return ks(ss, Cs)
-    }
-  },
-  44153: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Hs,
-      e: () => Xs,
-      f: () => ws,
-      g: () => Ts
-    });
-    var ks = ts(14),
-      os = ts(44158),
-      Es = ts(39159),
-      Ps = ts(44166),
-      Os = ts(44149),
-      zs = ts(44172),
-      hs = ts(44191);
-
-    function ps(ss) {
-      var Cs, ts;
-      const ks = (0, Es.h)();
-      return ks ? null === (Cs = (0, os.e)(ks.api, ss[0], ss[1], ss[2])) || void 0 === Cs || null === (ts = Cs.persisted) || void 0 === ts ? void 0 : ts.shared : void 0
-    }
-
-    function xs(ss) {
-      return `${ss[0]},${ss[1]},${ss[2]}`
-    }
-    const Ds = new Map;
-    let qs = null,
-      fs = 0;
-
-    function Hs() {
-      return fs
+    function zb(bb, Lb) {
+      var Qb, Yb, Vb;
+      const Hb = performance.now();
+      if (Math.abs((0, Sb.w)(sb, Lb)) < wb || Hb - (null !== (Qb = Xb.get(bb)) && void 0 !== Qb ? Qb : -1 / 0) < 250) return;
+      Xb.set(bb, Hb), null === (Yb = kb) || void 0 === Yb || Yb();
+      const rb = function(bb, Lb) {
+          const Qb = Tb.find((Qb => Qb.kind === bb && Math.abs((0, Sb.w)(Qb.direction, Lb)) < Gb));
+          if (Qb) return Qb;
+          return Tb.find((bb => null === bb.kind)) || Tb.reduce(((bb, Lb) => Lb.shownAt < bb.shownAt ? Lb : bb))
+        }(bb, Lb),
+        fb = rb.Gbb;
+      fb && (clearTimeout(rb.timeout), null === (Vb = rb.fade) || void 0 === Vb || Vb.cancel(), rb.kind = bb, rb.direction = Lb, rb.shownAt = Hb, fb.className = `SoundCue SoundCue-${bb}`, rb.away = !1, Pb(rb, sb), Nb(rb), rb.fade = fb.animate([{
+        opacity: 1
+      }, {
+        opacity: 1,
+        offset: .5
+      }, {
+        opacity: 0
+      }], {
+        duration: 1200,
+        fill: "forwards"
+      }), rb.timeout = setTimeout((() => {
+        xb(rb)
+      }), 1200))
     }
 
-    function Ts(ss) {
-      const Cs = null !== qs && qs.key === xs(ss.pos) ? qs.type : null;
-      if (null === Cs) return ss;
-      let ts = null;
-      if ("Iron" === Cs) {
+    function Pb(bb, Lb) {
+      const Qb = bb.direction - Lb;
+      Qb !== bb.writtenAngle && bb.Gbb && (bb.writtenAngle = Qb, bb.Gbb.style.rotate = `${Qb}rad`, Nb(bb))
+    }
+
+    function gb(bb) {
+      sb = bb;
+      for (const Lb of Tb) null !== Lb.kind && Pb(Lb, bb)
+    }
+    const Jb = (0, Yb.memo)((function() {
+        const bb = (0, Yb.useRef)(null);
+        return (0, Yb.useEffect)((() => {
+          const Lb = bb.current,
+            Qb = () => {
+              const {
+                anywhere: bb,
+                boxes: Qb
+              } = (0, fb.e)();
+              Lb.classList.toggle("SoundDirectionsHidden", bb), ib = Lb.getBoundingClientRect(), ab = Qb;
+              for (const Lb of Tb) Nb(Lb)
+            };
+          let Yb = 0;
+          const Vb = () => {
+            cancelAnimationFrame(Yb), Yb = requestAnimationFrame((() => {
+              Yb = requestAnimationFrame(Qb)
+            }))
+          };
+          Qb(), kb = Qb, window.addEventListener("resize", Vb);
+          const Hb = (0, fb.k)(Qb),
+            Sb = new ResizeObserver(Qb);
+          return Sb.observe(Lb), () => {
+            Sb.disconnect(), Hb(), window.removeEventListener("resize", Vb), cancelAnimationFrame(Yb), kb = null, ib = null, ab = []
+          }
+        }), []), (0, Yb.useEffect)((() => {
+          const bb = (0, Hb.g)("turnSoundCues", gb),
+            Lb = (0, rb.b)(zb);
+          return () => {
+            Lb(), bb(), Tb.forEach(xb), Xb.clear()
+          }
+        }), []), (0, Fb.jsx)("div", {
+          ref: bb,
+          className: "SoundDirections",
+          children: Tb.map(((bb, Lb) => (0, Fb.jsx)("div", {
+            ref: Lb => {
+              bb.Gbb = Lb
+            },
+            className: "SoundCue SoundCueIdle"
+          }, Lb)))
+        })
+      })),
+      eb = (0, Yb.memo)((function() {
         const {
-          cachedPasskey: Cs,
-          ...ks
-        } = Ms(ss.pos);
-        ts = {
-          gP: null !== Cs && void 0 !== Cs ? Cs : [0, 0, 0, 0],
-          ...ks
-        }
-      }
-      return {
-        ...ss,
-        type: Cs,
-        ironChest: ts
-      }
-    }
-
-    function Ms(ss) {
-      const Cs = ps(ss),
-        ts = null === Cs || void 0 === Cs ? void 0 : Cs.ownerDbId,
-        ks = function(ss) {
-          var Cs;
-          let ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ps(ss);
-          const ks = xs(ss),
-            os = Ds.get(ks);
-          return os ? os.lastOpened < (null !== (Cs = null === ts || void 0 === ts ? void 0 : ts.passkeyLastUpdated) && void 0 !== Cs ? Cs : 0) ? (Ds.delete(ks), null) : [...os.gP] : null
-        }(ss, Cs);
-      return void 0 === ts ? {
-        cachedPasskey: ks
-      } : {
-        ownerDbId: ts,
-        cachedPasskey: ks
-      }
-    }(0, hs.j)(Ps.b, (ss => {
-      const Cs = (0, zs.e)(Ps.b, ss);
-      if (!(0, zs.b)(Cs) || Cs.WC) return;
-      if (fs++, !Cs.KC || null === Cs.UC) return void(qs = null);
-      const ts = xs(Cs.UC);
-      qs = {
-        key: ts,
-        type: Cs.gC
-      }, null !== Cs.yC && Ds.set(ts, {
-        gP: [...Cs.yC],
-        lastOpened: Date.now()
-      })
-    })), (0, hs.f)((() => {
-      Ds.clear(), qs = null, fs++
-    })), (0, hs.g)((() => {
-      null !== qs && (qs = null, fs++, ks.j.vx("chestToggleFromServer", !1, !0))
-    }));
-    const ws = {
-        boardEditRequested: {
-          watch: ss => (0, ks.l)("EditBoard", (Cs => {
-            let {
-              pos: ts
-            } = Cs;
-            if (null === ts) return void ss(null);
-            const ks = (0, Es.h)(),
-              os = (0, Es.v)();
-            ks && os && ss(os.readBoardToEdit(ks.api, ks.chunks, ts))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: ss => (0, ks.l)("OpenIronChest", (Cs => {
-            let {
-              pos: ts
-            } = Cs;
-            ss(function(ss) {
-              return {
-                pos: ss,
-                ...Ms(ss)
-              }
-            }(ts))
-          }))
-        }
-      },
-      Xs = {
-        writeOnBoard(ss) {
-          var Cs;
-          let {
-            pos: ts,
-            text: ks,
-            pz: os,
-            textSize: Ps
-          } = ss;
-          null === (Cs = (0, Es.h)()) || void 0 === Cs || Cs.send(Os.e.UpdateBoard, (0, Os.Q)({
-            zz: ts,
-            hz: ks,
-            pz: os,
-            xz: Ps
-          }))
-        },
-        writeBook(ss) {
-          var Cs;
-          let {
-            pages: ts,
-            title: ks,
-            published: os
-          } = ss;
-          null === (Cs = (0, Es.h)()) || void 0 === Cs || Cs.send(Os.e.UpdateBook, (0, Os.R)({
-            nO: ts,
-            vO: ks,
-            lO: os
-          }))
-        },
-        writeNameTag(ss) {
-          var Cs;
-          null === (Cs = (0, Es.h)()) || void 0 === Cs || Cs.send(Os.e.UpdateNameTag, ss)
-        },
-        setCustomLobbyBlock(ss) {
-          let {
-            pos: Cs,
-            blockName: ts
-          } = ss;
-          const ks = (0, Es.v)(),
-            os = (0, Es.h)();
-          ks && os && os.send(Os.e.SetCustomLobbyBlock, (0, Os.H)({
-            Yp: ks.blockIdOf(ts),
-            Ip: Cs
-          }))
-        }
-      }
-  },
-  44201: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => zs,
-      f: () => Ps,
-      g: () => Os
-    });
-    var ks = ts(44137),
-      os = ts(6644),
-      Es = ts(39159);
-
-    function Ps() {
-      var ss;
-      const Cs = null === (ss = (0, Es.h)()) || void 0 === ss ? void 0 : ss.api.localId;
-      return void 0 === Cs || Cs === ks.Qc ? null : String(Cs)
-    }
-
-    function Os(ss) {
-      const Cs = (0, Es.h)();
-      if (null !== Cs) return ss(Cs);
-      let ts = null;
-      const ks = (0, os.y)((() => {
-        const Cs = (0, Es.h)();
-        null !== Cs && null === ts && (ks(), ts = ss(Cs))
-      }));
-      return () => {
-        var ss;
-        ks(), null === (ss = ts) || void 0 === ss || ss()
-      }
-    }
-
-    function zs(ss, Cs, ts) {
-      return {
-        current: () => {
-          const ts = (0, Es.h)();
-          return null === ts ? Cs : ss(ts)()
-        },
-        watch: Cs => Os((ks => {
-          const os = ss(ks);
-          let Es = os();
-          return Cs(Es), ts((() => {
-            const ss = os();
-            ss !== Es && (Es = ss, Cs(ss))
-          }))
-        }))
-      }
-    }
-  },
-  44198: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => hs
-    });
-    var ks = ts(39159),
-      os = ts(44201),
-      Es = ts(44208);
-
-    function Ps() {
-      var ss, Cs;
-      return null !== (ss = null === (Cs = (0, ks.h)()) || void 0 === Cs ? void 0 : Cs.itemBridgeSources) && void 0 !== ss ? ss : Es.e
-    }
-
-    function Os(ss) {
-      return {
-        current: () => Ps().states[ss].current(),
-        watch: Cs => (0, os.g)((ts => {
-          const ks = ts.itemBridgeSources.states[ss];
-          return Cs(ks.current()), ks.watch(Cs)
-        }))
-      }
-    }
-
-    function zs(ss) {
-      return {
-        watch: Cs => (0, os.g)((ts => ts.itemBridgeSources.events[ss].watch(Cs)))
-      }
-    }
-    const hs = {
-      states: {
-        inventory: Os("inventory"),
-        hotbar: Os("hotbar"),
-        crafting: Os("crafting"),
-        heldItemAim: Os("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: zs("hotbarSlotRequested"),
-        hotbarScrolled: zs("hotbarScrolled"),
-        numberKeyPressed: zs("numberKeyPressed"),
-        inventoryDropRequested: zs("inventoryDropRequested"),
-        chestToggled: zs("chestToggled"),
-        chestRefreshed: zs("chestRefreshed"),
-        inventorySynced: zs("inventorySynced"),
-        enchantingTableOpened: zs("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: ss => Ps().commands.selectHotbarSlot(ss),
-        removeInventoryItem: ss => Ps().commands.removeInventoryItem(ss),
-        swapInventorySlots: ss => Ps().commands.swapInventorySlots(ss),
-        moveInventoryItem: ss => Ps().commands.moveInventoryItem(ss),
-        quickMoveInventoryItem: ss => Ps().commands.quickMoveInventoryItem(ss),
-        closeChest: ss => Ps().commands.closeChest(ss),
-        focusCrafting: ss => Ps().commands.focusCrafting(ss),
-        craftRecipe: ss => Ps().commands.craftRecipe(ss),
-        salvageItem: ss => Ps().commands.salvageItem(ss),
-        enchantItem: ss => Ps().commands.enchantItem(ss)
-      },
-      queries: {
-        enchantingOffer: ss => Ps().queries.enchantingOffer(ss)
-      }
-    }
-  },
-  44208: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => zs
-    });
-    var ks = ts(43010),
-      os = ts(39865);
-
-    function Es(ss) {
-      return {
-        current: () => ss,
-        watch: () => () => {}
-      }
-    }
-
-    function Ps() {}
-    const Os = Object.freeze([0, 0, 0]),
-      zs = {
-        states: {
-          health: Es({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: Es({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: Es({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: Es({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: Es({}),
-          creativeVisibility: Es({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: Es(null),
-          heldItemAim: Es({
-            gun: !1,
-            aimable: !1,
-            chargeName: null
-          }),
-          crouching: Es(!1),
-          gliderBoostFuel: Es(0),
-          flight: Es({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: Es({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: Es({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: Es({}),
-          fullInventory: Es(!1),
-          crosshairTarget: Es({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: Es(!0),
-          freeCamera: Es({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: Es(null),
-          replayEdits: Es(null),
-          replayRecorder: Es(os.b),
-          replayVideoExporting: Es(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: Ps,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: Ps,
-          setInventoryOpen: Ps,
-          changeIronChestPasskey: Ps,
-          dragReplayCamera: Ps,
-          applyTemporaryThirdPerson: Ps,
-          holdEmoteWheel: Ps,
-          recordFlyingMiddleText: Ps,
-          focusCrafting: Ps,
-          craftRecipe: () => ({
-            kO: 0,
-            Kz: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: Ps,
-          setShopOpen: Ps,
-          buyShopItem: Ps,
-          saveBedwarsQuickBuy: Ps,
-          lobbyManage: Ps,
-          sendChatMessage: () => !1,
-          ignorePlayer: Ps,
-          reportPlayer: Ps,
-          reportWorldCodeChat: Ps,
-          requestDiscordReportKey: Ps,
-          reportLobbyOrGame: Ps,
-          playEmote: Ps,
-          updateMyCosmetic: Ps,
-          writeOnBoard: Ps,
-          writeBook: Ps,
-          writeNameTag: Ps,
-          setCustomLobbyBlock: Ps,
-          openIronChest: Ps,
-          sendCodeCollab: Ps,
-          clickCodeBlock: Ps,
-          bindCustomButtonKeys: Ps,
-          pressCustomButton: Ps,
-          moveReplayFreecam: Ps,
-          holdReplayFreecamVertical: Ps,
-          respawn: Ps,
-          wakeUp: Ps,
-          requestLeaderboard: Ps,
-          completeTask: Ps,
-          setServerCookie: Ps,
-          achievementRequest: Ps,
-          answerUiRequest: Ps,
-          chooseRewardedAd: Ps,
-          setCameraZoom: Ps,
-          setFreeCameraMovesFly: Ps,
-          setBlockHighlight: Ps,
-          setCrosshairInteractPrompt: Ps,
-          setLookSensitivity: Ps,
-          replayAction: Ps,
-          setReplayPlaying: Ps,
-          seekReplay: Ps,
-          setReplayCameraMode: Ps,
-          syncReplayCameraMode: Ps,
-          setReplayCameraKeyframe: Ps,
-          moveReplayCameraKeyframe: Ps,
-          deleteReplayCameraKeyframes: Ps,
-          setReplayPlaybackMark: Ps,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Ps,
-          exportReplayVideo: Ps,
-          toggleRecording: Ps,
-          saveClip: Ps,
-          setRecorderPrefs: Ps,
-          setReplayViewerOpen: Ps
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => ks.c,
-          worldCodeAiGameState: () => ks.g
-        },
-        lookups: {
-          localPos: () => Os,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  44144: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => ls,
-      d: () => vs,
-      g: () => Vs,
-      k: () => ns,
-      o: () => Ss
-    });
-    var ks = ts(42436),
-      os = ts(380),
-      Es = ts(2380),
-      Ps = ts(2398),
-      Os = ts(5215),
-      zs = ts(39872),
-      hs = ts(1619),
-      ps = ts(39159),
-      xs = ts(6691),
-      Ds = ts(3811),
-      qs = ts(44149),
-      fs = ts(44153),
-      Hs = ts(44198);
-    let Ts = null;
-
-    function Ms(ss) {
-      const Cs = new Map,
-        ts = ts => {
-          if ("string" !== typeof ts) return;
-          let ks = Cs.get(ts);
-          return void 0 === ks && (ks = ss(ts), void 0 !== ks && Cs.set(ts, ks)), ks
-        };
-      return new Proxy({}, {
-        get: (ss, Cs) => ts(Cs),
-        has: (ss, Cs) => void 0 !== ts(Cs)
-      })
-    }
-
-    function ws(ss) {
-      const Cs = (0, Os.b)(ss);
-      return void 0 !== Cs && (0, Os.e)(Cs) === ss
-    }
-
-    function Xs(ss) {
-      var Cs;
-      const ts = null === (Cs = (0, ps.h)()) || void 0 === Cs ? void 0 : Cs.tables;
-      if (void 0 === ts || !ws(ss)) return;
-      const ks = {
-          displayName: ts.getDisplayName(ss)
-        },
-        os = ts.getItemStat(ss, "description");
-      void 0 !== os && null !== os && (ks.description = os);
-      const {
-        rootName: Es
-      } = ts.getMetaInfo(ss);
-      Es !== ss && (ks.rootName = Es);
-      const Ps = ts.getItemStat(ss, "armourReduction");
-      return void 0 !== Ps && null !== Ps && (ks.armourReduction = Ps), ks
-    }(0, ps.y)((ss => {
-      Ts = ss
-    }));
-    const As = (0, Ps.f)("DisplayName", "Description");
-
-    function Ss() {
-      return Boolean(Es.e.get("useInventory") && Es.e.get("useFullInventory"))
-    }
-    let us = null;
-    const ns = {
-        inventory: function() {
-          const ss = Hs.d.states.inventory;
-          let Cs = null;
-          const ts = ss => {
-            var ts;
-            return null === ss.chest ? ss : ((null === (ts = Cs) || void 0 === ts ? void 0 : ts.from) === ss && Cs.chestVersion === (0, fs.c)() || (Cs = {
-              from: ss,
-              chestVersion: (0, fs.c)(),
-              view: {
-                ...ss,
-                chest: (0, fs.g)(ss.chest)
-              }
-            }), Cs.view)
-          };
-          return {
-            current: () => ts(ss.current()),
-            watch: Cs => ss.watch((ss => {
-              Cs(ts(ss))
-            }))
-          }
-        }(),
-        crafting: Hs.d.states.crafting,
-        stationItems: {
-          current() {
-            var ss;
-            return (null === (ss = us) || void 0 === ss ? void 0 : ss.namesVersion) !== (0, Os.g)() && (us = {
-              namesVersion: (0, Os.g)(),
-              items: {
-                enchantable: Ms((ss => {
-                  const Cs = (0, Os.b)(ss);
-                  return void 0 !== Cs && null !== Ts && Ts.enchantmentPerksOf(Cs).length > 0 || void 0
-                })),
-                salvageable: Ms((ss => !(!ws(ss) || null === (0, zs.c)(ss)) || void 0))
-              }
-            }), us.items
-          },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let ss = null;
-          const Cs = () => {
-            var Cs;
-            return (null === (Cs = ss) || void 0 === Cs ? void 0 : Cs.namesVersion) !== (0, Os.g)() && (ss = {
-              namesVersion: (0, Os.g)(),
-              infos: Ms(Xs)
-            }), ss.infos
-          };
-          return {
-            current: Cs,
-            watch: ts => (0, Ps.o)((ks => {
-              ks.some(As) && (ss = null, ts(Cs()))
-            }))
-          }
-        }(),
-        creativeVisibility: (0, Ps.j)((function() {
-          const ss = {};
-          for (const os of null !== (Cs = null === (ts = Ts) || void 0 === ts ? void 0 : ts.creativeItemIds()) && void 0 !== Cs ? Cs : []) {
-            var Cs, ts, Ps, zs;
-            const hs = (0, Os.e)(os);
-            if (void 0 === hs) continue;
-            const ps = null !== (Ps = Es.e.get((0, ks.f)(hs, "showInCreativeInven"))) && void 0 !== Ps ? Ps : null === (zs = Ts) || void 0 === zs ? void 0 : zs.showInCreativeInvenOf(os);
-            "boolean" === typeof ps && (ss[hs] = ps)
-          }
-          return {
-            publicLobby: (0, os.z)((0, hs.b)().lobbyName),
-            shownInGame: ss
-          }
-        }), ["connectedGameChanged"], (0, Ps.f)("ShowInCreativeInven")),
-        fullInventory: (0, Ps.j)(Ss, [], (0, Ps.i)("useInventory", "useFullInventory"))
-      },
-      vs = {
-        inventoryDropRequested: Hs.d.events.inventoryDropRequested,
-        chestToggled: Hs.d.events.chestToggled,
-        chestRefreshed: Hs.d.events.chestRefreshed,
-        inventorySynced: Hs.d.events.inventorySynced,
-        enchantingTableOpened: Hs.d.events.enchantingTableOpened
-      },
-      ls = {
-        removeInventoryItem: Hs.d.commands.removeInventoryItem,
-        swapInventorySlots: Hs.d.commands.swapInventorySlots,
-        moveInventoryItem: Hs.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: Hs.d.commands.quickMoveInventoryItem,
-        closeChest: Hs.d.commands.closeChest,
-        setInventoryOpen(ss) {
-          (0, xs.j)(Ds.v.InventoryOpen, ss ? Ds.v.InventoryOpen : 0)
-        },
-        focusCrafting: Hs.d.commands.focusCrafting,
-        craftRecipe: Hs.d.commands.craftRecipe,
-        salvageItem: Hs.d.commands.salvageItem,
-        enchantItem: Hs.d.commands.enchantItem,
-        changeIronChestPasskey(ss) {
-          var Cs;
-          let {
-            pos: ts,
-            gP: ks
-          } = ss;
-          null === (Cs = (0, ps.h)()) || void 0 === Cs || Cs.send(qs.e.ChangeIronChestPasskey, (0, qs.k)({
-            UC: ts,
-            gP: ks
-          }))
-        },
-        openIronChest(ss) {
-          var Cs;
-          let {
-            pos: ts,
-            gP: ks
-          } = ss;
-          null === (Cs = (0, ps.h)()) || void 0 === Cs || Cs.send(qs.e.OpenIronChest, (0, qs.z)({
-            UC: ts,
-            gP: ks
-          }))
-        }
-      },
-      Vs = {
-        enchantingOffer: Hs.d.queries.enchantingOffer
-      }
-  },
-  44158: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => hs,
-      f: () => zs,
-      j: () => Os
-    });
-    var ks = ts(1478),
-      os = ts(44137);
-    const Es = new TextDecoder,
-      Ps = new TextEncoder;
-
-    function Os(ss, Cs) {
-      const ts = ss.queries.entityName(Cs);
-      if (ts === os.Fc) return;
-      const Ps = ss.memoryData(ss.scratch(), 4 + ts, 4, "entity_name's answer");
-      if (!Ps) return;
-      const Os = Ps.getUint32(0, !0),
-        zs = Es.decode(new Uint8Array(Ps.buffer, Ps.byteOffset + 4, ts));
-      return (0, ks.d)(zs, !1, Os === os.Kd ? null : Os)
-    }
-
-    function zs(ss, Cs, ts) {
-      const ks = Ps.encode(ts);
-      if (ks.length > os.Db) return !1;
-      const Es = ss.memoryView(Uint8Array, ss.scratch(), ks.length, "has_effect's name");
-      return !!Es && (Es.set(ks), 1 === ss.queries.hasEffect(Cs, ks.length))
-    }
-
-    function hs(ss, Cs, ts, ks) {
-      const Ps = ss.queries.blockData(Cs, ts, ks);
-      if (Ps === os.Fc) return;
-      const Os = ss.memoryView(Uint8Array, ss.scratch(), Ps, "block_data's answer");
-      return Os ? JSON.parse(Es.decode(Os)) : void 0
-    }
-  },
-  39123: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => ks,
-      c: () => ps,
-      g: () => Ps,
-      k: () => os,
-      n: () => Os,
-      o: () => hs
-    });
-    class ks extends Error {
-      constructor() {
-        super(...arguments), this.name = "CoreCorruption"
-      }
-    }
-
-    function os(ss) {
-      return ss instanceof RangeError && /call stack/i.test(ss.message) || ss instanceof Error && "InternalError" === ss.name && /recursion/i.test(ss.message)
-    }
-    const Es = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function Ps(ss) {
-      var Cs;
-      return ss instanceof WebAssembly.RuntimeError || ss instanceof ks || os(ss) && Es.test(null !== (Cs = ss.stack) && void 0 !== Cs ? Cs : "")
-    }
-
-    function Os(ss, Cs) {
-      if (Ps(ss)) throw ss;
-      console.error(Cs, ss)
-    }
-
-    function zs(ss, Cs, ts, os, Es) {
-      if (Cs % os !== 0 || Cs + ts > ss.byteLength) throw new ks(`${Es}: ${ts} bytes at ${Cs}, ${os}-aligned, outside ${ss.byteLength} bytes of memory`)
-    }
-
-    function hs(ss, Cs, ts, ks, os) {
-      return 0 === ts ? null : (zs(Cs, ts, ks * ss.BYTES_PER_ELEMENT, ss.BYTES_PER_ELEMENT, os), new ss(Cs, ts, ks))
-    }
-
-    function ps(ss, Cs, ts, ks, os) {
-      return 0 === Cs ? null : (zs(ss, Cs, ts, ks, os), new DataView(ss, Cs, ts))
-    }
-  },
-  39159: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => ks,
-      g: () => Ms,
-      h: () => Hs,
-      k: () => Ts,
-      o: () => Ds,
-      s: () => qs,
-      v: () => ps,
-      y: () => xs,
-      z: () => fs
-    });
-    class ks extends Error {
-      constructor(ss) {
-        super(`the join's code did not load: ${ss instanceof Error?ss.message:String(ss)}`, {
-          cause: ss
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ss || void 0 === ss ? void 0 : ss.request
-      }
-    }
-    let os = null,
-      Es = null,
-      Ps = null;
-    const Os = [];
-    let zs = null;
-
-    function hs(ss, Cs) {
-      try {
-        ss(Cs)
-      } catch (ts) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", ts)
-      }
-    }
-
-    function ps() {
-      return zs
-    }
-
-    function xs(ss) {
-      Os.push(ss), null !== zs && hs(ss, zs)
-    }
-
-    function Ds(ss) {
-      return os ??= Promise.all([ts.e(92), ts.e(123), ts.e(95), ts.e(176), ts.e(99), ts.e(242), ts.e(280), ts.e(122), ts.e(266), ts.e(140), ts.e(269), ts.e(102), ts.e(333), ts.e(241), ts.e(334), ts.e(101), ts.e(55), ts.e(191), ts.e(229), ts.e(114), ts.e(141), ts.e(306), ts.e(76)]).then((() => ts(45401))).then((Cs => {
-        Cs.loadAudio(ss), zs = Cs;
-        for (const ss of Os) hs(ss, Cs);
-        return Cs
-      })).catch((ss => {
-        throw os = null, ss
-      })), os
-    }
-    async function qs(ss, Cs) {
-      try {
-        const ts = await Ds(ss);
-        await ts.loadClientGame(Cs)
-      } catch (ts) {
-        throw new ks(ts)
-      }
-    }
-
-    function fs(ss, Cs) {
-      Es = {
-        running: ss,
-        shell: Cs
-      }
-    }
-
-    function Hs() {
-      return Ps
-    }
-    async function Ts(ss) {
-      const Cs = Es;
-      if ((null === Cs || void 0 === Cs ? void 0 : Cs.running) !== ss) throw new Error("the core's session has ended");
-      const ts = await Ds(Cs.shell.audio).catch((ss => {
-        throw new ks(ss)
-      }));
-      if (null !== Ps) return Ps;
-      if (Es !== Cs || ss.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Ps = ts.startGameHost(ss, Cs.shell), null === Ps) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Ps
-    }
-
-    function Ms() {
-      null !== Ps && (null !== zs ? zs.endGameHost(Ps) : Ps.closeGame()), Ps = null, Es = null
-    }
-  },
-  44149: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      B: () => As,
-      E: () => Ss,
-      H: () => Ts,
-      K: () => Vs,
-      L: () => bs,
-      M: () => fs,
-      N: () => Ls,
-      Q: () => ws,
-      R: () => Ms,
-      T: () => Xs,
-      X: () => us,
-      e: () => os,
-      f: () => Ks,
-      h: () => cs,
-      k: () => Bs,
-      n: () => qs,
-      o: () => Hs,
-      q: () => as,
-      r: () => vs,
-      t: () => Rs,
-      u: () => Gs,
-      v: () => ls,
-      y: () => ns,
-      z: () => Fs
-    });
-    var ks = ts(3369);
-    const os = {
-      Chat: 49,
-      UiRequestResponded: 91,
-      CodeCollab: 89,
-      SetCustomLobbyBlock: 60,
-      UpdateBook: 56,
-      UpdateBoard: 33,
-      UpdateMyCosmetic: 45,
-      PlayEmote: 90,
-      ReqDiscordReportKey: 9,
-      UserReport: 11,
-      LobbyReport: 12,
-      CustomGameReport: 13,
-      IgnoreUser: 34,
-      ShopMenuChanged: 26,
-      GeneralCookieSet: 72,
-      CompleteTask: 69,
-      OpenIronChest: 80,
-      ChangeIronChestPasskey: 81,
-      StopSleeping: 78,
-      AnalyticsUpdate: 3,
-      AchievementRequest: 97,
-      GameCodeMessage: 98,
-      UiRequestResp: 15,
-      QteResponse: 16,
-      ItemBought: 25,
-      LeaderboardRequest: 40,
-      UpdateNameTag: 53,
-      LobbyManage: 96
-    };
-
-    function Es(ss, Cs) {
-      return !ArrayBuffer.isView(ss) || ss instanceof DataView ? Array.isArray(ss) ? ss.map((ss => Cs(ss))) : ss : Array.from(ss, (ss => Cs(ss)))
-    }
-
-    function Ps(ss) {
-      if ("string" !== typeof ss) return ss;
-      for (let Cs = 0; Cs < ss.length; Cs++) {
-        const ts = ss.charCodeAt(Cs);
-        if (ts >= 55296 && ts <= 57343) return zs.decode(Os.encode(ss))
-      }
-      return ss
-    }
-    const Os = new TextEncoder,
-      zs = new TextDecoder;
-
-    function hs(ss) {
-      return ss
-    }
-    let ps;
-
-    function xs(ss) {
-      return null === ss || "object" !== typeof ss ? ss : [Ps(ss.policy), Ps(ss.az)]
-    }
-
-    function Ds(ss) {
-      return null === ss || "object" !== typeof ss ? ss : [Es(ss.UC, hs), Es(ss.gP, hs)]
-    }
-
-    function qs(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Ps(Cs.zx), Ps(Cs.hx)];
-      var Cs
-    }
-
-    function fs(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Cs.id, Cs.wz];
-      var Cs
-    }
-
-    function Hs(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Cs.GE, Ps(Cs.aE), Cs.FE, Ps(Cs.KE), Cs.UE, Cs.yE, Cs.Zp, Ps(Cs.Qp), Ps(Cs.Jp)];
-      var Cs
-    }
-
-    function Ts(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Es(Cs.Ip, hs), Cs.Yp];
-      var Cs
-    }
-
-    function Ms(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Es(Cs.nO, (ss => Ps(ss))), Ps(Cs.vO), Cs.lO];
-      var Cs
-    }
-
-    function ws(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Es(Cs.zz, hs), Ps(Cs.hz), Ps(Cs.pz), Cs.xz];
-      var Cs
-    }
-
-    function Xs(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Ps(Cs.sk), Ps(Cs.Ck)];
-      var Cs
-    }
-
-    function As(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Ps(Cs.iO)];
-      var Cs
-    }
-
-    function Ss(ss) {
-      return Ps(ss)
-    }
-
-    function us(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Ps(Cs.Sx), Ps(Cs.ux), Ps(Cs.policy), Ps(Cs.az), Es(Cs.nx, (ss => Ps(ss)))];
-      var Cs
-    }
-
-    function ns(ss) {
-      return xs(ss)
-    }
-
-    function vs(ss) {
-      return xs(ss)
-    }
-
-    function ls(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Ps(Cs.Mz)];
-      var Cs
-    }
-
-    function Vs(ss) {
-      return ss
-    }
-
-    function Gs(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Ps(Cs.Mx), Ps(Cs.wx)];
-      var Cs
-    }
-
-    function as(ss) {
-      return Ps(ss)
-    }
-
-    function Fs(ss) {
-      return Ds(ss)
-    }
-
-    function Bs(ss) {
-      return Ds(ss)
-    }
-
-    function bs(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Ps(Cs.Xz)];
-      var Cs
-    }
-
-    function cs(ss) {
-      return (ps ??= (0, ks.d)().map((ss => ss.name)), ps).map((Cs => {
-        return "string" === typeof(ts = ss[Cs]) ? Ps(ts) : Es(ts, hs);
-        var ts
+          clientEscMenuOptions: bb
+        } = (0, Vb.m)(["clientEscMenuOptions"]);
+        return bb.showSoundDirections ? (0, Fb.jsxs)(Fb.Fragment, {
+          children: [(0, Fb.jsx)(Jb, {}), (0, Fb.jsx)(Kb, {})]
+        }) : null
+      })),
+      Kb = (0, Yb.memo)((function() {
+        const [bb, Lb] = (0, Yb.useState)((() => {
+          var bb;
+          return null === (bb = mb.gameBridge.latest("localPlayerAlive")) || void 0 === bb || bb
+        }));
+        return (0, Ab.c)("localPlayerAliveSet", Lb), (0, fb.g)(!bb), null
       }))
+  },
+  39968: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => fb,
+      g: () => rb,
+      k: () => mb
+    });
+    var Yb = Qb(73);
+    const Vb = new Set,
+      Hb = new Set;
+
+    function Sb() {
+      for (const bb of Hb) bb()
     }
 
-    function Ks(ss) {
-      return Ps(ss)
+    function rb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, Yb.useEffect)((() => bb ? function() {
+        const bb = {
+          element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
+        };
+        return Vb.add(bb), Sb(), () => {
+          Vb.delete(bb) && Sb()
+        }
+      }(Lb) : void 0), [bb, Lb]), (0, Yb.useEffect)((() => {
+        bb && Sb()
+      }), [bb, Qb])
     }
 
-    function Rs(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Ps(Cs.Rz), Ps(Cs.Lz)];
-      var Cs
+    function fb() {
+      const bb = [];
+      for (const {
+          element: Qb
+        }
+        of Vb) {
+        var Lb;
+        if (null === Qb) return {
+          anywhere: !0,
+          boxes: []
+        };
+        const Yb = null === (Lb = Qb.current) || void 0 === Lb ? void 0 : Lb.getBoundingClientRect();
+        Yb && Yb.width > 0 && bb.push(Yb)
+      }
+      return {
+        anywhere: !1,
+        boxes: bb
+      }
     }
 
-    function Ls(ss) {
-      return null === (Cs = ss) || "object" !== typeof Cs ? Cs : [Cs.uz, Cs.nz, Cs.vz];
-      var Cs
+    function mb(bb) {
+      return Hb.add(bb), () => {
+        Hb.delete(bb)
+      }
     }
   },
-  11671: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => os,
-      e: () => Es
+  39945: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Hb,
+      g: () => Sb,
+      j: () => rb
     });
-    var ks = ts(11597);
-    const os = "Air",
-      Es = Object.freeze(new ks.e(os, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
-  },
-  42436: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Es,
-      f: () => Os
-    });
-    var ks = ts(404),
-      os = ts(5893);
-    const Es = new Set(os.n),
-      Ps = new Map;
+    let Yb = !1;
+    const Vb = [];
 
-    function Os(ss, Cs) {
-      let ts = Ps.get(Cs);
-      void 0 === ts && (ts = new Map, Ps.set(Cs, ts));
-      let os = ts.get(ss);
-      return void 0 === os && (os = `${ss}${(0,ks.y)(Cs)}`, ts.set(ss, os)), os
+    function Hb() {
+      return Yb
+    }
+
+    function Sb(bb) {
+      if (Yb === bb) return !1;
+      Yb = bb;
+      for (const Lb of Vb) Lb();
+      return !0
+    }
+
+    function rb(bb) {
+      Vb.push(bb)
+    }
+  },
+  44841: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      startPadGameplay: () => sb
+    });
+    Qb(44738);
+    var Yb = Qb(44740),
+      Vb = Qb(3067),
+      Hb = Qb(23),
+      Sb = Qb(42749),
+      rb = Qb(2943),
+      fb = Qb(42784),
+      mb = Qb(30),
+      Ab = Qb(2962),
+      Fb = Qb(42008),
+      wb = Qb(11034),
+      Xb = Qb(44742);
+    const Gb = {
+      yawRadPerSec: 0,
+      pitchRadPerSec: 0
+    };
+    var Tb = Qb(44763),
+      kb = Qb(11014),
+      ib = Qb(42789);
+    const ab = bb => bb.padSneakToggled || !!Hb.c.get("clientEscMenuOptions").crouchIsToggle && bb.crouchToggled,
+      lb = () => {
+        const bb = (() => {
+          const bb = (0, wb.c)();
+          let Lb = Gb;
+          const Qb = new Xb.e;
+          let Yb = !1,
+            Vb = 0;
+          const Hb = () => {
+            const Qb = performance.now(),
+              Hb = 0 === Vb ? 0 : Qb - Vb;
+            if (Vb = Qb, !Yb) return bb.discardPending(), null;
+            const Sb = (0, Xb.n)(Lb, Hb),
+              rb = bb.drainLookDelta(),
+              fb = (0, Fb.m)();
+            return {
+              Qv: (Sb.Qv + rb.Qv) * fb,
+              bR: (Sb.bR + rb.bR) * fb
+            }
+          };
+          return {
+            update: (bb, Vb, Sb, rb) => {
+              bb.camera.DLb !== Hb && (bb.camera.DLb = Hb), Yb = !0, Lb = (0, Xb.p)(Qb, Vb, Sb, rb, performance.now())
+            },
+            release: () => {
+              Yb = !1, Lb = Gb, Qb.reset()
+            },
+            uninstall: bb => {
+              bb.camera.DLb === Hb && (bb.camera.DLb = null)
+            }
+          }
+        })();
+        return {
+          update: (Lb, Qb, Yb) => {
+            bb.update((0, Ab.i)(), Lb, Qb, Yb)
+          },
+          release: bb.release,
+          uninstall: () => {
+            const Lb = (0, Ab.i)();
+            Lb && bb.uninstall(Lb)
+          }
+        }
+      };
+    var Nb = Qb(44754);
+    Qb(41276), Qb(10927);
+    Qb(10935).c;
+    const sb = () => {
+      const bb = (0, Nb.c)((() => {
+          const bb = {
+            x: 0,
+            y: 0,
+            magnitude: 0,
+            headingOffset: 0,
+            jumpHeld: !1,
+            jumpPressedSinceTick: !1,
+            crouchHeld: !1,
+            running: !1,
+            sprintHeld: !1
+          };
+          return {
+            bodies: () => (0, Sb.e)(),
+            look: lb(),
+            move: (Lb, Qb) => {
+              const Yb = (0, Ab.i)(),
+                Vb = Yb.OE.dHb();
+              if (bb.x = Lb.x, bb.y = Lb.y, bb.magnitude = Lb.magnitude, bb.headingOffset = Lb.headingOffset, bb.jumpHeld = Lb.jumpHeld, Lb.jumpPressed && (bb.jumpPressedSinceTick = !0), bb.running = Lb.running, bb.sprintHeld = Lb.sprintHeld, Qb) {
+                const Lb = (0, Tb.e)({
+                  ...Qb,
+                  descending: Yb.OE.YHb(Yb.i_).shouldIgnoreCrouchingSpeedReduction(),
+                  canCrouch: !!Yb.dJ.canCrouch,
+                  toggled: ab(Vb)
+                });
+                bb.crouchHeld = Lb.crouchHeld, Vb.padSneakToggled = Lb.toggled, Vb.crouchToggled = !1, (0, kb.i)(Lb.toggled)
+              }
+              Vb.gamepad = bb
+            },
+            stopMoving: () => {
+              var Lb;
+              Object.assign(bb, {
+                x: 0,
+                y: 0,
+                magnitude: 0,
+                headingOffset: 0,
+                jumpHeld: !1,
+                jumpPressedSinceTick: !1,
+                crouchHeld: !1,
+                running: !1,
+                sprintHeld: !1
+              });
+              const Qb = null === (Lb = (0, Ab.i)()) || void 0 === Lb ? void 0 : Lb.OE.dHb();
+              (null === Qb || void 0 === Qb ? void 0 : Qb.gamepad) === bb && (Qb.gamepad = null)
+            },
+            uninstall: () => {},
+            deviceChanged: bb => {
+              const Lb = (0, Ab.i)(),
+                Qb = null === Lb || void 0 === Lb ? void 0 : Lb.OE.dHb();
+              "touch" === bb ? ((0, kb.i)(!1), null !== Qb && void 0 !== Qb && Qb.padSneakToggled && (Qb.padSneakToggled = !1, Qb.isTouchscreen && !Qb.gamepad && Lb.OE.zHb(Lb.i_).setCrouching(!!Lb.dJ.canCrouch && Qb.touchCrouch))) : "gamepad" === bb && Qb && (0, kb.i)(ab(Qb))
+            },
+            hasPlayer: () => {
+              var bb;
+              return !(null === (bb = (0, Ab.i)()) || void 0 === bb || !bb.i_)
+            },
+            isPlayerDead: () => {
+              var bb;
+              const Lb = (0, Ab.i)();
+              return !1 === (null === (bb = Lb.OE.WHb(Lb.i_)) || void 0 === bb ? void 0 : bb.isAlive)
+            },
+            isReplayMode: () => {
+              var bb, Lb;
+              return !(null === (bb = (0, Ab.e)()) || void 0 === bb || null === (Lb = bb.client) || void 0 === Lb || !Lb.isReplayMode())
+            },
+            isFreeCameraOn: () => {
+              var bb, Lb, Qb;
+              return !(null === (bb = (0, Ab.e)()) || void 0 === bb || null === (Lb = bb.client) || void 0 === Lb || null === (Qb = Lb.freeCameraController) || void 0 === Qb || !Qb.isEnabled())
+            },
+            targetsBlock: () => !!(0, Ab.i)().PVb,
+            selectedSlotEmpty: () => {
+              var bb;
+              const Lb = (0, Ab.i)();
+              return !(null !== (bb = Lb.OE.gHb(Lb.i_)) && void 0 !== bb && bb.getItemAtSelectedSlot())
+            },
+            pickBlockAllowed: () => {
+              const bb = (0, Ab.i)().dJ;
+              return !!bb.creative && !!bb.canPickBlocks
+            },
+            zoomAllowed: () => !!(0, Ab.i)().dJ.canUseZoomKey,
+            scrollHotbar: bb => {
+              mb.i.YF("ScrollInventorySlot", bb)
+            },
+            hasFullInventory: () => (0, fb.d)((0, Ab.i)()),
+            hasLobbyTab: () => (0, ib.d)((0, Ab.i)().dJ),
+            contextActionInputs: () => {
+              var bb, Lb, Qb, Yb;
+              const Vb = (0, Ab.i)();
+              return {
+                holdingGun: !(null === (bb = Vb.OE.DHb(Vb.i_)) || void 0 === bb || null === (Lb = bb.TE) || void 0 === Lb || !Lb.isGun()),
+                customButtons: null !== (Qb = Vb.dJ.customButtons) && void 0 !== Qb ? Qb : null,
+                touchscreenActionButton: null !== (Yb = Vb.dJ.touchscreenActionButton) && void 0 !== Yb ? Yb : null
+              }
+            },
+            pressTouchButton: bb => {
+              (0, rb.sendColyMessage)(Vb.dk, bb)
+            }
+          }
+        })()),
+        Lb = (0, Yb.e)(),
+        Qb = null,
+        Hb = null;
+      return () => {
+        bb(), Lb(), null === Qb || void 0 === Qb || Qb(), null === Hb || void 0 === Hb || Hb()
+      }
+    }
+  },
+  40235: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Yb,
+      d: () => Vb,
+      h: () => Gb,
+      i: () => Xb,
+      l: () => rb,
+      n: () => kb,
+      o: () => wb,
+      q: () => mb,
+      r: () => ib,
+      s: () => Ab,
+      w: () => fb,
+      x: () => Fb
+    });
+    const Yb = Math.PI / 2 - .001,
+      Vb = .0066 * Math.PI / 180,
+      Hb = 2 * Math.PI,
+      Sb = 1e-9;
+
+    function rb(bb, Lb) {
+      Lb.heading = bb.heading, Lb.pitch = bb.pitch
+    }
+
+    function fb(bb, Lb) {
+      const Qb = Lb - bb;
+      return Qb - Hb * Math.floor((Qb + Math.PI) / Hb)
+    }
+
+    function mb(bb, Lb, Qb) {
+      return bb + fb(bb, Lb) * Qb
+    }
+
+    function Ab(bb) {
+      if (!Number.isFinite(bb)) return bb;
+      const Lb = bb - Hb * Math.floor(bb / Hb);
+      return Lb < Hb ? Lb : 0
+    }
+
+    function Fb(bb, Lb) {
+      return bb + fb(bb, Lb)
+    }
+
+    function wb(bb) {
+      return bb < .5 ? 4 * bb * bb * bb : 1 - (-2 * bb + 2) ** 3 / 2
+    }
+
+    function Xb(bb) {
+      return Math.max(-Yb, Math.min(Yb, bb))
+    }
+
+    function Gb(bb, Lb, Qb) {
+      const Yb = Math.cos(Lb);
+      return Qb[0] = Yb * Math.sin(bb), Qb[1] = -Math.sin(Lb), Qb[2] = Yb * Math.cos(bb), Qb
+    }
+
+    function Tb(bb, Lb, Qb, Yb) {
+      const Vb = Math.sqrt(bb * bb + Qb * Qb);
+      return Vb < Sb && Math.abs(Lb) < Sb || (Vb >= Sb && (Yb.heading = Math.atan2(bb, Qb)), Yb.pitch = Xb(Math.atan2(-Lb, Vb) + 0)), Yb
+    }
+
+    function kb(bb, Lb) {
+      return Tb(bb[0], bb[1], bb[2], Lb)
+    }
+
+    function ib(bb, Lb, Qb) {
+      return Tb(Lb[0] - bb[0], Lb[1] - bb[1], Lb[2] - bb[2], Qb)
+    }
+  },
+  39942: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => fb
+    });
+    var Yb = Qb(430),
+      Vb = Qb(23),
+      Hb = Qb(39945),
+      Sb = Qb(2025),
+      rb = Qb(2383);
+
+    function fb(bb, Lb) {
+      var Qb, fb, mb;
+      if (!Vb.c.get("isKeydownEnabled") || bb.repeat) return;
+      const Ab = bb.code;
+      "Escape" === bb.key ? (0, Sb.g)(bb) : null !== (Qb = rb.p.OpenSettings) && void 0 !== Qb && Qb.includes(Ab) ? (0, Sb.D)(bb, Yb.p.SETTINGS) : null !== (fb = rb.p.OpenCharacterCustomization) && void 0 !== fb && fb.includes(Ab) ? (0, Hb.e)() || (0, Sb.D)(bb, Yb.p.CUSTOMISATION, Lb()) : null !== (mb = rb.p.ShowDebugOverlay) && void 0 !== mb && mb.includes(Ab) && Vb.c.set({
+        showDebugOverlay: !Vb.c.get("showDebugOverlay")
+      })
+    }
+  },
+  40346: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Xb,
+      f: () => wb,
+      h: () => Ab,
+      j: () => Fb
+    });
+    const Yb = "Plugin|SeasonPass|RewardsCredited",
+      Vb = 40;
+    var Hb = Qb(11500),
+      Sb = Qb(40351),
+      rb = Qb(4e3),
+      fb = Qb(30);
+    let mb = null;
+
+    function Ab(bb) {
+      mb = bb
+    }
+
+    function Fb() {
+      const bb = mb;
+      return mb = null, bb
+    }
+
+    function wb(bb) {
+      return "refetchCode" === bb || "devDownloadJson" === bb || bb.startsWith("Plugin")
+    }
+
+    function Xb(bb, Lb) {
+      if ("refetchCode" !== bb)
+        if ("Plugin|WorldBuilder|WorldLinked" !== bb)
+          if ("Plugin|MobAiPlugin|ShowPetUi" !== bb)
+            if (bb !== Sb.h)
+              if (bb !== Yb)
+                if (bb !== Hb.g) Promise.all([Qb.e(134), Qb.e(135), Qb.e(130), Qb.e(131), Qb.e(279)]).then((() => Qb(57128))).then((Qb => {
+                  let {
+                    runClientGameMessage: Yb
+                  } = Qb;
+                  Yb(bb, Lb)
+                })).catch((Lb => {
+                  console.error(`Game message ${bb} failed`, Lb)
+                }));
+                else {
+                  const Yb = (0, Hb.b)(Lb);
+                  if (null === Yb) return;
+                  Qb.e(225).then((() => Qb(11496))).then((bb => {
+                    let {
+                      openRankBenefitPopup: Lb
+                    } = bb;
+                    Lb(Yb)
+                  })).catch((Lb => {
+                    console.error(`Game message ${bb} failed`, Lb)
+                  }))
+                }
+      else {
+        const Yb = function(bb) {
+          if (!Array.isArray(bb)) return null;
+          const Lb = bb.filter((bb => "string" === typeof(null === bb || void 0 === bb ? void 0 : bb.name) && "number" === typeof(null === bb || void 0 === bb ? void 0 : bb.amount))).slice(0, Vb).map((bb => {
+            let {
+              name: Lb,
+              amount: Qb
+            } = bb;
+            return {
+              name: Lb,
+              amount: Qb
+            }
+          }));
+          return Lb.length > 0 ? Lb : null
+        }(Lb);
+        if (null === Yb) return;
+        Qb.e(662).then((() => Qb(57120))).then((bb => {
+          let {
+            openSeasonPassRewardsCreditedPopup: Lb
+          } = bb;
+          Lb(Yb)
+        })).catch((Lb => {
+          console.error(`Game message ${bb} failed`, Lb)
+        }))
+      } else(0, rb.c)() && Promise.all([Qb.e(283), Qb.e(344), Qb.e(253)]).then((() => Qb(45032))).then((bb => {
+        let {
+          achievementClientState: Qb
+        } = bb;
+        Qb.applyServerMessage(Lb)
+      })).catch((bb => {
+        console.error("Achievements message failed", bb)
+      }));
+      else fb.i.YF("showPetUi", Lb);
+      else fb.i.YF("WorldLinkedSchematic", Lb);
+      else fb.i.YF("refetchCode")
+    }
+  },
+  40351: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      h: () => Yb,
+      l: () => rb
+    });
+    const Yb = "Plugin|Achievements",
+      Vb = 8,
+      Hb = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+
+    function Sb(bb) {
+      return "object" === typeof bb && null !== bb && !Array.isArray(bb)
+    }
+
+    function rb(bb) {
+      return Sb(bb) && Hb.includes(bb.achKind) ? bb : (console.warn("Ignored a malformed achievements message"), null)
+    }
+  },
+  11500: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => fb,
+      e: () => Sb,
+      g: () => Yb
+    });
+    const Yb = "Plugin|RankBenefits|Popup",
+      Vb = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      Hb = 32,
+      Sb = 4e3,
+      rb = 200;
+
+    function fb(bb) {
+      if ("object" !== typeof bb || null === bb) return null;
+      const {
+        benefit: Lb,
+        titleKey: Qb,
+        textKey: Yb,
+        params: Sb,
+        lapsed: fb,
+        textKeyNoPurchase: mb,
+        details: Ab,
+        noteKey: Fb,
+        onlyWhereSold: wb,
+        limitLine: Xb
+      } = bb;
+      if (Gb = Lb, !Vb.includes(Gb) || "string" !== typeof Qb || "string" !== typeof Yb || "boolean" !== typeof fb) return null;
+      var Gb;
+      const Tb = {};
+      if ("object" === typeof Sb && null !== Sb)
+        for (const [Vb, Hb] of Object.entries(Sb)) "string" !== typeof Hb && "number" !== typeof Hb || (Tb[Vb] = Hb);
+      const kb = Array.isArray(Ab) ? Ab.filter((bb => "string" === typeof bb)).slice(0, Hb) : [];
+      return {
+        benefit: Lb,
+        titleKey: Qb,
+        textKey: Yb,
+        params: Tb,
+        lapsed: fb,
+        ..."string" === typeof mb ? {
+          textKeyNoPurchase: mb
+        } : {},
+        ...kb.length > 0 ? {
+          details: kb
+        } : {},
+        ..."string" === typeof Fb ? {
+          noteKey: Fb
+        } : {},
+        ...!0 === wb ? {
+          onlyWhereSold: wb
+        } : {},
+        ..."string" === typeof Xb && "" !== Xb ? {
+          limitLine: Xb.slice(0, rb)
+        } : {}
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

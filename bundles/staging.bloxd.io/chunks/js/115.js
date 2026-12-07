@@ -1,378 +1,556 @@
 export const id = 115;
 export const ids = [115];
 export const modules = {
-  44101: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      startWasmPadGameplay: () => ys
+  6799: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Nb,
+      e: () => ib
     });
-    ts(44103);
-    var ks = ts(44109),
-      os = ts(44124),
-      Es = ts(2380),
-      Ps = ts(44137),
-      Os = ts(6665),
-      zs = ts(6644),
-      hs = ts(44144),
-      ps = ts(39159),
-      xs = ts(6683),
-      Ds = ts(44213),
-      qs = ts(3816),
-      fs = ts(11046),
-      Hs = ts(44112),
-      Ts = ts(11018),
-      Ms = ts(42268);
-    const ws = ss => {
-        const Cs = xs.e.indexOf(ss);
-        if (Cs < 0) throw new Error(`No core action "${ss}"`);
-        return Cs
-      },
-      Xs = ws("primary-fire"),
-      As = ws("alt-fire"),
-      Ss = ws("mid-fire"),
-      us = ws("jump"),
-      ns = ws("ReloadGun"),
-      vs = ws("SwapCameraZoom"),
-      ls = ws("Zoom"),
-      Vs = ws("TouchAction1"),
-      Gs = {
-        SpecialAction1: ws("SpecialAction1"),
-        SpecialAction2: ws("SpecialAction2")
-      },
-      as = (ss, Cs) => {
-        (0, qs.w)(Os.J.PadAction, ss, 0, 0, (0, qs.v)(Cs, performance.now()))
-      },
-      Fs = ss => {
-        as(ss, Ps.ld.Down)
-      },
-      Bs = ss => {
-        as(ss, 0)
-      },
-      bs = ss => {
-        Fs(ss), Bs(ss)
-      },
-      cs = () => {
-        const ss = (0, ps.h)();
-        return null !== ss && void 0 !== ss && ss.isCoreRunning ? ss : null
-      },
-      Ks = ss => Ps.z.playerFlags(ss.api.apiView, 0),
-      Rs = ss => null !== ss && Ps.z.targetBlockId(ss.api.apiView, 0) !== Ps.Uc,
-      Ls = () => {
-        const ss = (0, fs.e)(),
-          Cs = new Hs.b;
-        let ts = !1;
-        const ks = (ss, Cs) => {
-            (0, qs.w)(Os.J.PadLook, Ps.ud.Rate, ss, Cs, 0)
-          },
-          os = () => {
-            ts = !1, Cs.reset(), ks(0, 0)
-          };
-        return {
-          update: (os, Es, zs) => {
-            ts || (ss.discardPending(), ts = !0);
-            const hs = (0, Hs.p)(Cs, os, Es, zs, performance.now());
-            ks(hs.yawRadPerSec, hs.pitchRadPerSec);
-            const ps = ss.drainLookDelta();
-            0 === ps.gJ && 0 === ps.WJ || (0, qs.w)(Os.J.PadLook, Ps.ud.Gyro, ps.gJ, ps.WJ, 0)
-          },
-          release: os,
-          uninstall: os
+    var Yb = Qb(1660),
+      Vb = Qb(30);
+    var Hb = Qb(445);
+    var Sb = Qb(745);
+    var rb = Qb(3789),
+      fb = Qb(6805),
+      mb = Qb(6824),
+      Ab = Qb(6832);
+    class Fb {
+      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
+        this.id = bb, this.type = Lb, this.parameters = Qb, this.tearDownNotification = Yb, this.onDonePromise = Vb, this.resolveRequest = Hb
+      }
+    }
+    const wb = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class Xb {
+      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
+        this.id = bb, this.type = Lb, this.parameters = Qb, this.resolveRequest = Yb, this.onDonePromise = Vb, this.tearDownNotification = Hb, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const Sb = ib[Lb];
+        if (!Sb) throw console.error(`No QTE implementation registered for type: ${Lb}`), new Error(`No QTE implementation registered for type: ${Lb}`);
+        this.implementation = new Sb(Qb, (bb => {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }), this.tearDownNotification), this.setupInputHandlers()
+      }
+      setupInputHandlers() {
+        this.mouseSub = Vb.i.subscribe("QTEMouseState", (bb => {
+          let {
+            isDown: Lb
+          } = bb;
+          this.isCompleted || this.implementation.handleMouseInput(Lb)
+        })), this.stopInputActions = (0, mb.k)((bb => {
+          this.isCompleted || !wb.has(bb.action) && !(0, mb.i)(bb) || this.implementation.handleMouseInput(bb.down)
+        })), this.tickSub = Vb.i.subscribe("noaTick", (bb => {
+          if (this.isCompleted) return;
+          const Lb = bb / 1e3;
+          this.implementation.handleTick(Lb)
+        })), this.stopShellTicks = (0, fb.w)((() => {
+          this.isCompleted || this.implementation.handleTick(rb.p / 1e3)
+        }))
+      }
+      cleanup() {
+        var bb, Lb;
+        this.mouseSub && (Vb.i.unsubscribe(this.mouseSub), this.mouseSub = null), null === (bb = this.stopInputActions) || void 0 === bb || bb.call(this), this.stopInputActions = null, null === (Lb = this.stopShellTicks) || void 0 === Lb || Lb.call(this), this.stopShellTicks = null, this.tickSub && (Vb.i.unsubscribe(this.tickSub), this.tickSub = null)
+      }
+      async waitUntilDone() {
+        await this.onDonePromise
+      }
+      getState() {
+        return this.implementation.getState()
+      }
+      tearDown() {
+        this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
+      }
+    }
+    const Gb = new Yb.c,
+      Tb = new Map;
+    let kb = null;
+    const ib = {
+      progressBar: class {
+        constructor(bb, Lb, Qb) {
+          var Yb, Vb, Hb, Sb;
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.progress = 0, this.VQ = void 0, this.SQ = void 0, this.rQ = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const rb = bb;
+          this.VQ = null !== (Yb = rb.VQ) && void 0 !== Yb ? Yb : .075, this.SQ = null !== (Vb = rb.SQ) && void 0 !== Vb ? Vb : 1, this.progress = null !== (Hb = rb.YQ) && void 0 !== Hb ? Hb : 30, this.rQ = null !== (Sb = rb.rQ) && void 0 !== Sb && Sb, this.parameters = rb
         }
-      },
-      gs = () => {
-        const ss = cs();
-        return null !== ss && 0 !== (Ks(ss) & Ps.zd.PadSneakToggled)
-      },
-      Us = () => {
-        const ss = (ss => {
-          const Cs = ss => function() {
-            return (0, Ds.c)(), ss(...arguments)
-          };
+        handleMouseInput(bb) {
+          bb && !this.isCompleted && (this.clickCount++, this.progress += this.SQ, this.progress >= 100 && this.complete(!0))
+        }
+        handleTick() {
+          if (!this.isCompleted)
+            if (this.progress -= this.VQ, this.rQ && this.progress <= 0) this.complete(!1);
+            else if (this.progress <= 0) this.progress = 0;
+          else if (this.progress >= 100) return void this.complete(!0)
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
           return {
-            primaryFireDown: Cs((ss => (as(Xs, Ps.ld.Down | (ss ? Ps.ld.Repeat : 0)), 0))),
-            primaryFireUp: Cs((() => {
-              Bs(Xs)
-            })),
-            altFireDown: Cs((() => (Fs(As), 0))),
-            altFireUp: Cs((() => {
-              Bs(As)
-            })),
-            jumpDown: Cs((() => {
-              bs(us)
-            })),
-            specialActionDown: Cs((ss => {
-              Fs(Gs[ss])
-            })),
-            specialActionUp: Cs((ss => {
-              Bs(Gs[ss])
-            })),
-            reloadGun: Cs((() => {
-              bs(ns)
-            })),
-            dropItem: Cs((ss => {
-              as(Ps.pd.Drop, Ps.ld.Down | (ss ? Ps.ld.Stack : 0))
-            })),
-            swapCameraZoom: Cs((() => {
-              bs(vs)
-            })),
-            zoom: Cs((ss => {
-              ss ? Fs(ls) : Bs(ls)
-            })),
-            pickBlock: Cs((() => (bs(Ss), Rs(ss()))))
-          }
-        })(cs);
-        let Cs = !1,
-          ts = null;
-        const ks = () => {
-          var ss;
-          null === (ss = ts) || void 0 === ss || ss(), ts = null
-        };
-        return {
-          bodies: () => ss,
-          look: Ls(),
-          move: (ss, ts) => {
-            var os;
-            ks();
-            const {
-              bits: Es,
-              flips: Os
-            } = (ss => {
-              if (null === ss) return {
-                bits: Ps.sd.Peek,
-                flips: 0
-              };
-              const Cs = ss.sneakHeld ? Ps.sd.SneakHeld : 0;
-              return "hold" === ss.mode ? {
-                bits: Cs | Ps.sd.SneakHoldMode,
-                flips: ss.sneakTogglePressed ? 1 : 0
-              } : {
-                bits: Cs,
-                flips: ss.sneakPressed || ss.sneakTogglePressed ? 1 : 0
-              }
-            })(ts);
-            null !== (os = cs()) && void 0 !== os && os.padMove(ss.x, ss.y, ss.magnitude, ss.headingOffset, (ss => Ps.sd.Active | (ss.jumpHeld ? Ps.sd.JumpHeld : 0) | (ss.jumpPressed ? Ps.sd.JumpPressed : 0) | (ss.running ? Ps.sd.Running : 0) | (ss.sprintHeld ? Ps.sd.SprintHeld : 0))(ss) | Es, Os) && (Cs = !0), (0, Ts.g)(gs())
-          },
-          stopMoving: () => {
-            var ss;
-            Cs && (Cs = !(null !== (ss = cs()) && void 0 !== ss && ss.padMove(0, 0, 0, 0, 0, 0)), ks(), ts = (0, zs.z)((() => {
-              ks(), (0, Ts.g)(gs())
-            })))
-          },
-          uninstall: ks,
-          deviceChanged: ss => {
-            var ts;
-            "touch" === ss ? ((0, Ts.g)(!1), null !== (ts = cs()) && void 0 !== ts && ts.padMove(0, 0, 0, 0, Ps.sd.EndToggle, 0) && (Cs = !1)) : "gamepad" === ss && (0, Ts.g)(gs())
-          },
-          hasPlayer: () => null !== cs(),
-          isPlayerDead: () => {
-            var ss;
-            return !1 === (null === (ss = cs()) || void 0 === ss ? void 0 : ss.localPlayerAlive())
-          },
-          isReplayMode: () => {
-            const ss = cs();
-            return null !== ss && 0 !== (Ks(ss) & Ps.zd.Replay)
-          },
-          isFreeCameraOn: () => {
-            const ss = cs();
-            return null !== ss && 0 !== (Ks(ss) & Ps.zd.FreeCam)
-          },
-          targetsBlock: () => Rs(cs()),
-          selectedSlotEmpty: () => {
-            var ss;
-            return !(null !== (ss = cs()) && void 0 !== ss && ss.items.hO())
-          },
-          pickBlockAllowed: () => !!Es.e.get("creative") && !!Es.e.get("canPickBlocks"),
-          zoomAllowed: () => !!Es.e.get("canUseZoomKey"),
-          scrollHotbar: ss => {
-            as(Ps.pd.Hotbar, Ps.ld.Down | (ss > 0 ? Ps.ld.Next : 0))
-          },
-          hasFullInventory: hs.o,
-          hasLobbyTab: () => (0, Ms.b)({
-            lobbyLeaderboardInfo: Es.e.get("lobbyLeaderboardInfo"),
-            lobbyManage: Es.e.get("lobbyManage")
-          }),
-          contextActionInputs: () => {
-            var ss, Cs, ts, ks;
-            const os = cs();
-            return {
-              holdingGun: !1 !== (null === os || void 0 === os ? void 0 : os.localPlayerAlive()) && "Gun" === (null === os || void 0 === os || null === (ss = os.items.hO()) || void 0 === ss || null === (Cs = ss.typeObj) || void 0 === Cs ? void 0 : Cs.type),
-              customButtons: null !== (ts = Es.e.get("customButtons")) && void 0 !== ts ? ts : null,
-              touchscreenActionButton: null !== (ks = Es.e.get("touchscreenActionButton")) && void 0 !== ks ? ks : null
-            }
-          },
-          pressTouchButton: ss => {
-            ss ? Fs(Vs) : Bs(Vs)
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              progress: this.progress,
+              clickCount: this.clickCount
+            },
+            isActive: !0
           }
         }
+        tearDown() {
+          this.tearDownNotification()
+        }
       },
-      ys = () => {
-        const ss = (0, os.e)(Us()),
-          Cs = (0, ks.c)(),
-          ts = null;
-        return () => {
-          ss(), Cs(), null === ts || void 0 === ts || ts()
+      timedClick: class {
+        constructor(bb, Lb, Qb) {
+          var Yb;
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = bb, this.timeWindowMs = null !== (Yb = this.parameters.AQ) && void 0 !== Yb ? Yb : 3e3, this.startTime = Date.now()
+        }
+        handleMouseInput(bb) {
+          if (!bb || this.isCompleted) return;
+          Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
+          const bb = Date.now() - this.startTime,
+            Lb = Math.max(0, this.timeWindowMs - bb);
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              timeRemaining: Lb,
+              AQ: this.timeWindowMs
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      gravityBar: class {
+        constructor(bb, Lb, Qb) {
+          var Yb;
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const Vb = bb;
+          this.parameters = {
+            ...Vb,
+            TQ: Hb.b.clamp(Vb.TQ, .05, 1)
+          }, this.progress = null !== (Yb = Vb.YQ) && void 0 !== Yb ? Yb : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        handleMouseInput(bb) {
+          this.isMouseDown = bb
+        }
+        handleTick(bb) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(bb))
+        }
+        updateMover() {
+          this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
+          const bb = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += bb * this.parameters.kQ * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+        }
+        pickNewMoverTarget() {
+          this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        randomNumTicksUntilDirectionChange() {
+          const bb = Hb.b.clamp(1 - .7 * this.parameters.iQ, 0, 1.4);
+          return Math.floor(60 * bb + 40 * Math.random())
+        }
+        updateCatchZone() {
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.aQ : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = Hb.b.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const bb = this.parameters.TQ / 2,
+            Lb = bb,
+            Qb = 1 - bb;
+          this.catchZonePosition <= Lb ? (this.catchZonePosition = Lb, this.catchZoneVelocity = 0) : this.catchZonePosition >= Qb && (this.catchZonePosition = Qb, this.catchZoneVelocity = 0)
+        }
+        isMoverInCatchZone() {
+          const bb = this.parameters.TQ / 2;
+          return this.moverPosition >= this.catchZonePosition - bb && this.moverPosition <= this.catchZonePosition + bb
+        }
+        updateProgress(bb) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.lQ * bb : this.progress -= this.parameters.NQ * bb, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.rQ && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              catchZonePosition: this.catchZonePosition,
+              TQ: this.parameters.TQ,
+              moverPosition: this.moverPosition,
+              progress: this.progress,
+              isCatching: this.isMoverInCatchZone()
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      precisionBar: class {
+        constructor(bb, Lb, Qb) {
+          var Yb, Vb, Sb, rb, fb;
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.startTime = void 0, this.speed = void 0, this.xQ = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const mb = bb;
+          this.parameters = {
+            ...mb,
+            speed: null !== (Yb = mb.speed) && void 0 !== Yb ? Yb : .5,
+            xQ: Hb.b.clamp(mb.xQ, .05, 1),
+            label: null !== (Vb = mb.label) && void 0 !== Vb ? Vb : [{
+              str: "Click when the marker is within the green zone."
+            }],
+            icon: null !== (Sb = mb.icon) && void 0 !== Sb ? Sb : null,
+            scale: null !== (rb = mb.scale) && void 0 !== rb ? rb : 1,
+            rotation: null !== (fb = mb.rotation) && void 0 !== fb ? fb : 0
+          }, this.speed = this.parameters.speed, this.xQ = this.parameters.xQ, this.startTime = Date.now()
+        }
+        handleMouseInput(bb) {
+          if (bb) {
+            this.updateMarkerPosition();
+            const bb = Math.abs(this.markerPosition - .5) <= this.xQ / 2;
+            this.complete(bb)
+          }
+        }
+        handleTick() {
+          this.isCompleted || this.updateMarkerPosition()
+        }
+        updateMarkerPosition() {
+          const bb = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = bb <= .5 ? 2 * bb : 2 - 2 * bb
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
+          return this.updateMarkerPosition(), {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              markerPosition: this.markerPosition
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      rhythmClick: class {
+        constructor(bb, Lb, Qb) {
+          this.resolveRequest = Lb, this.tearDownNotification = Qb, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = bb, this.shrinkStartTime = Date.now()
+        }
+        handleMouseInput(bb) {
+          if (!bb || this.isCompleted) return;
+          const Lb = this.getOuterCircleProgress();
+          if (Lb <= this.parameters.eQ && Lb >= -this.parameters.eQ) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.gQ) return void this.complete(!0)
+          } else this.handleMiss();
+          this.shrinkStartTime = Date.now()
+        }
+        handleMiss() {
+          this.misses++, this.lastClickResult = !1, !(0, Sb.I)(this.parameters.KQ) && this.misses > this.parameters.KQ ? this.complete(!1) : this.shrinkStartTime = Date.now()
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          this.getOuterCircleProgress() < -this.parameters.eQ && this.handleMiss()
+        }
+        getOuterCircleProgress() {
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.JQ
+        }
+        complete(bb) {
+          this.isCompleted = !0, this.resolveRequest(bb)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              outerCircleProgress: this.getOuterCircleProgress(),
+              successes: this.successes,
+              gQ: this.parameters.gQ,
+              misses: this.misses,
+              lastClickResult: this.lastClickResult
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
         }
       }
+    };
+
+    function ab() {
+      (0, Ab.i)(rb.t.Qte, kb ? rb.t.Qte : 0), kb ? Vb.i.YF("qteStateUpdated", kb.getState()) : Vb.i.YF("qteStateUpdated", {
+        type: null,
+        typeSpecificParameters: null,
+        isActive: !1
+      })
+    }
+    class lb {
+      constructor(bb, Lb) {
+        this.resultPromise = bb, this.tearDownQTE = Lb
+      }
+      static create(bb, Lb, Qb) {
+        const Yb = Promise.race([bb, Lb]);
+        return new lb(Yb, Qb)
+      }
+      async getResult() {
+        return await this.resultPromise
+      }
+    }
+    class Nb {
+      static queueQTE(bb, Lb, Qb) {
+        let Yb, Vb;
+        const Hb = new Promise((bb => {
+            Yb = bb
+          })),
+          Sb = new Promise((bb => {
+            Vb = () => {
+              bb("qteTornDown")
+            }
+          })),
+          rb = Promise.race([Hb, Sb]).then((() => {})),
+          fb = new Fb(bb, Lb, Qb, Vb, rb, Yb);
+        return Tb.set(bb, fb), Gb.enqueue(fb), kb || this.processNextQTE(), lb.create(Hb, Sb, Vb)
+      }
+      static async processNextQTE() {
+        if (kb || Gb.sF()) return void(Gb.sF() && kb && (kb = null, ab()));
+        const bb = await Gb.dequeue();
+        if (!Tb.has(bb.id)) return void await this.processNextQTE();
+        Tb.delete(bb.id);
+        const Lb = new Xb(bb.id, bb.type, bb.parameters, bb.resolveRequest, bb.onDonePromise, bb.tearDownNotification);
+        kb = Lb, ab();
+        try {
+          await Lb.waitUntilDone()
+        } catch (Qb) {
+          console.error("Error while waiting for QTE to resolve:", Qb.stack)
+        }
+        kb === Lb && (kb.cleanup(), kb = null, ab()), await this.processNextQTE()
+      }
+      static cancelQTE(bb) {
+        if (kb && kb.id === bb) return kb.tearDown(), kb = null, ab(), void this.processNextQTE();
+        const Lb = Tb.get(bb);
+        Lb && (Tb.delete(bb), Lb.tearDownNotification())
+      }
+      static getCurrentState() {
+        return kb ? kb.getState() : {
+          type: null,
+          parameters: null,
+          state: null,
+          isActive: !1
+        }
+      }
+      static reset() {
+        kb && (kb.tearDown(), kb = null), Tb.forEach(((bb, Lb) => {
+          this.cancelQTE(Lb)
+        })), Gb.emptyQueue(), Tb.clear(), ab()
+      }
+    }
   },
-  6644: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      D: () => Gs,
-      H: () => as,
-      J: () => ws,
-      K: () => Ps,
-      L: () => Os,
-      N: () => ls,
-      e: () => vs,
-      i: () => As,
-      l: () => Bs,
-      n: () => Fs,
-      p: () => Ms,
-      s: () => us,
-      u: () => Xs,
-      y: () => Ss,
-      z: () => Vs
+  6805: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      A: () => eb,
+      B: () => Kb,
+      E: () => ab,
+      G: () => Sb,
+      K: () => rb,
+      N: () => gb,
+      c: () => Pb,
+      f: () => Nb,
+      g: () => Mb,
+      j: () => pb,
+      k: () => ib,
+      n: () => xb,
+      o: () => lb,
+      s: () => sb,
+      w: () => Jb
     });
-    var ks = ts(6651);
-    const os = {
+    var Yb = Qb(6811);
+    const Vb = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let Es = os;
+    let Hb = Vb;
 
-    function Ps(ss) {
-      Es = null !== ss && void 0 !== ss ? ss : os
+    function Sb(bb) {
+      Hb = null !== bb && void 0 !== bb ? bb : Vb
     }
 
-    function Os() {
-      return Es
+    function rb() {
+      return Hb
     }
-    const zs = new Set,
-      hs = new Set;
-    let ps = -1;
-    const xs = new Set,
-      Ds = new Set;
-    let qs = 0,
-      fs = 0;
-    const Hs = new Set,
-      Ts = new Set;
+    const fb = new Set,
+      mb = new Set;
+    let Ab = -1;
+    const Fb = new Set,
+      wb = new Set;
+    let Xb = 0,
+      Gb = 0;
+    const Tb = new Set,
+      kb = new Set;
 
-    function Ms(ss) {
-      return zs.add(ss), () => {
-        zs.delete(ss)
+    function ib(bb) {
+      return fb.add(bb), () => {
+        fb.delete(bb)
       }
     }
 
-    function ws(ss, Cs) {
-      for (const ks of zs) try {
-        ks(ss)
-      } catch (ts) {
-        Cs(ts)
+    function ab(bb, Lb) {
+      for (const Yb of fb) try {
+        Yb(bb)
+      } catch (Qb) {
+        Lb(Qb)
       }
     }
 
-    function Xs(ss) {
-      return hs.add(ss), () => {
-        hs.delete(ss)
+    function lb(bb) {
+      return mb.add(bb), () => {
+        mb.delete(bb)
       }
     }
 
-    function As(ss, Cs) {
-      const ts = ps < 0 ? 0 : ss - ps;
-      ps = ss;
-      for (const os of hs) try {
-        os(ts)
-      } catch (ks) {
-        Cs(ks)
+    function Nb(bb, Lb) {
+      const Qb = Ab < 0 ? 0 : bb - Ab;
+      Ab = bb;
+      for (const Vb of mb) try {
+        Vb(Qb)
+      } catch (Yb) {
+        Lb(Yb)
       }
     }
 
-    function Ss(ss) {
-      return xs.add(ss), () => {
-        xs.delete(ss)
+    function sb(bb) {
+      return Fb.add(bb), () => {
+        Fb.delete(bb)
       }
     }
 
-    function us(ss) {
-      return Ds.add(ss), () => {
-        Ds.delete(ss)
+    function xb(bb) {
+      return wb.add(bb), () => {
+        wb.delete(bb)
       }
     }
-    let ns = 0;
+    let zb = 0;
 
-    function vs(ss) {
-      ns += ss
+    function Pb(bb) {
+      zb += bb
     }
 
-    function ls() {
-      const ss = ns;
-      return ns = 0, ss
+    function gb() {
+      const bb = zb;
+      return zb = 0, bb
     }
 
-    function Vs(ss) {
-      return Hs.add(ss), () => {
-        Hs.delete(ss)
-      }
-    }
-
-    function Gs(ss) {
-      return Ts.add(ss), () => {
-        Ts.delete(ss)
+    function Jb(bb) {
+      return Tb.add(bb), () => {
+        Tb.delete(bb)
       }
     }
 
-    function as() {
-      qs = 0, fs = 0, ps = -1
+    function eb(bb) {
+      return kb.add(bb), () => {
+        kb.delete(bb)
+      }
     }
 
-    function Fs(ss, Cs) {
-      if ("paced" === ss) return fs += Cs, null;
-      if ("drawn" !== ss && "skipped" !== ss) return null;
-      const ts = Cs + fs;
-      return fs = 0, ts
+    function Kb() {
+      Xb = 0, Gb = 0, Ab = -1
     }
 
-    function Bs(ss, Cs, ts, os) {
-      const Es = (0, ks.f)(Cs),
-        Ps = ss > 0 ? performance.now() : 0;
-      for (let ks = 0; ks < ss; ks++)
-        for (const ss of Hs) try {
-          ss()
-        } catch (Os) {
-          os(Os)
+    function pb(bb, Lb) {
+      if ("paced" === bb) return Gb += Lb, null;
+      if ("drawn" !== bb && "skipped" !== bb) return null;
+      const Qb = Lb + Gb;
+      return Gb = 0, Qb
+    }
+
+    function Mb(bb, Lb, Qb, Vb) {
+      const Hb = (0, Yb.j)(Lb),
+        Sb = bb > 0 ? performance.now() : 0;
+      for (let Yb = 0; Yb < bb; Yb++)
+        for (const bb of Tb) try {
+          bb()
+        } catch (rb) {
+          Vb(rb)
         }
-      if (ss > 0 && vs(performance.now() - Ps), null !== ts) {
-        for (const ss of xs) try {
-          ss(ts)
-        } catch (Os) {
-          os(Os)
+      if (bb > 0 && Pb(performance.now() - Sb), null !== Qb) {
+        for (const bb of Fb) try {
+          bb(Qb)
+        } catch (rb) {
+          Vb(rb)
         }
-        qs += ts
+        Xb += Qb
       }
-      if ("drawn" === Cs) {
-        const ss = qs;
-        qs = 0;
-        for (const Cs of Ds) try {
-          Cs(ss)
-        } catch (Os) {
-          os(Os)
+      if ("drawn" === Lb) {
+        const bb = Xb;
+        Xb = 0;
+        for (const Lb of wb) try {
+          Lb(bb)
+        } catch (rb) {
+          Vb(rb)
         }
       }
-      for (const ks of Ts) try {
-        ks(ss, Es)
-      } catch (Os) {
-        os(Os)
+      for (const Yb of kb) try {
+        Yb(bb, Hb)
+      } catch (rb) {
+        Vb(rb)
       }
     }
   },
-  6683: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => os,
-      g: () => Es,
-      k: () => Ps,
-      l: () => ks,
-      p: () => Os
+  6824: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => fb,
+      i: () => Hb,
+      k: () => rb
     });
-    const ks = {
+    var Yb = Qb(3789),
+      Vb = Qb(6830);
+
+    function Hb(bb) {
+      let {
+        action: Lb,
+        flags: Qb
+      } = bb;
+      return "mid-fire" === Lb && 0 !== (Qb & Yb.b.AltLeftClick)
+    }
+    const Sb = new Set;
+
+    function rb(bb) {
+      return Sb.add(bb), () => {
+        Sb.delete(bb)
+      }
+    }
+
+    function fb(bb) {
+      const Lb = Vb.d[255 & bb];
+      if (void 0 === Lb) return;
+      const Qb = bb >>> 8 & 255,
+        Hb = {
+          action: Lb,
+          down: 0 !== (Qb & Yb.b.Down),
+          flags: Qb,
+          press: bb >>> 16
+        };
+      for (const Yb of Sb) Yb(Hb)
+    }
+  },
+  6830: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      h: () => Hb,
+      i: () => Sb,
+      k: () => Yb,
+      n: () => rb
+    });
+    const Yb = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +748,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      os = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      Es = {
+      Vb = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      Hb = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +812,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      Ps = {
+      Sb = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +820,56 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      Os = [16]
+      rb = [16]
   },
-  44213: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Ps,
-      e: () => Es,
-      h: () => os
+  6832: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb,
+      e: () => Sb,
+      i: () => mb
     });
-    let ks = null;
+    var Yb = Qb(3789),
+      Vb = Qb(3796);
+    const Hb = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function os(ss) {
-      ks = ss
+    function Sb(bb) {
+      return bb instanceof HTMLElement && (!!(bb.isContentEditable || bb instanceof HTMLTextAreaElement || bb instanceof HTMLSelectElement) || bb instanceof HTMLInputElement && !Hb.has(bb.type))
     }
 
-    function Es(ss) {
-      ks === ss && (ks = null)
-    }
-
-    function Ps() {
-      var ss;
-      null === (ss = ks) || void 0 === ss || ss()
-    }
-  },
-  6691: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Os,
-      f: () => Ps,
-      j: () => hs
-    });
-    var ks = ts(3811),
-      os = ts(3816);
-    const Es = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
-
-    function Ps(ss) {
-      return ss instanceof HTMLElement && (!!(ss.isContentEditable || ss instanceof HTMLTextAreaElement || ss instanceof HTMLSelectElement) || ss instanceof HTMLInputElement && !Es.has(ss.type))
-    }
-
-    function Os(ss) {
-      let Cs = null;
-      const ts = ts => {
-          const os = Ps(ts);
-          os !== Cs && (Cs = os, ss(ks.e.UiCapture, ks.v.Keyboard, 0, 0, os ? ks.v.Keyboard : 0))
+    function rb(bb) {
+      let Lb = null;
+      const Qb = Qb => {
+          const Vb = Sb(Qb);
+          Vb !== Lb && (Lb = Vb, bb(Yb.f.UiCapture, Yb.t.Keyboard, 0, 0, Vb ? Yb.t.Keyboard : 0))
         },
-        os = ss => {
-          ts(ss.target)
+        Vb = bb => {
+          Qb(bb.target)
         },
-        Es = ss => {
-          ts(ss.relatedTarget)
+        Hb = bb => {
+          Qb(bb.relatedTarget)
         },
-        Os = () => {
-          ts(document.activeElement)
+        rb = () => {
+          Qb(document.activeElement)
         },
-        zs = {
+        fb = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", os, zs), document.addEventListener("focusout", Es, zs), document.addEventListener("keydown", Os, zs), ts(document.activeElement), () => {
-        document.removeEventListener("focusin", os, zs), document.removeEventListener("focusout", Es, zs), document.removeEventListener("keydown", Os, zs)
+      return document.addEventListener("focusin", Vb, fb), document.addEventListener("focusout", Hb, fb), document.addEventListener("keydown", rb, fb), Qb(document.activeElement), () => {
+        document.removeEventListener("focusin", Vb, fb), document.removeEventListener("focusout", Hb, fb), document.removeEventListener("keydown", rb, fb)
       }
     }
-    const zs = new Map;
+    const fb = new Map;
 
-    function hs(ss, Cs) {
-      var ts;
-      let ks = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      zs.set(ks, (null !== (ts = zs.get(ks)) && void 0 !== ts ? ts : 0) & ~ss | Cs & ss);
-      let Es = 0;
-      for (const os of zs.values()) Es |= os;
-      return (0, os.H)(ss, Es & ss)
+    function mb(bb, Lb) {
+      var Qb;
+      let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      fb.set(Yb, (null !== (Qb = fb.get(Yb)) && void 0 !== Qb ? Qb : 0) & ~bb | Lb & bb);
+      let Hb = 0;
+      for (const Vb of fb.values()) Hb |= Vb;
+      return (0, Vb.x)(bb, Hb & bb)
     }
-  },
-  40022: (ss, Cs, ts) => {
-    function ks(ss) {
-      return ss.includes("Leaf Bed")
-    }
-
-    function os(ss) {
-      return / Bed(?: Head)?(?:\||$)/.test(ss) && !ks(ss)
-    }
-
-    function Es(ss) {
-      return ss.includes(" Strongbed")
-    }
-
-    function Ps(ss) {
-      return ks(ss) || os(ss) || Es(ss)
-    }
-    ts.d(Cs, {
-      e: () => Ps,
-      i: () => ks,
-      k: () => Es,
-      n: () => os
-    })
-  },
-  40020: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => hs
-    });
-    var ks = ts(40022),
-      os = ts(11557);
-    const Es = [],
-      Ps = [],
-      Os = [],
-      zs = [];
-    for (const ps of Object.keys(os.l))(0, ks.i)(ps) ? Es.push(ps) : (0, ks.n)(ps) && Ps.push(ps), (0, ks.k)(ps) && Os.push(ps), (ps.includes(" Bed Head") || ps.includes(" Strongbed Head")) && zs.push(ps);
-    const hs = {
-      leafBeds: Es,
-      woolBeds: Ps,
-      strongBeds: Os,
-      beds: [...Es, ...Ps, ...Os],
-      bedHeads: zs,
-      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
-    }
-  },
-  8381: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Ps,
-      e: () => os,
-      h: () => zs,
-      l: () => Es,
-      n: () => hs,
-      q: () => ks,
-      t: () => Os
-    });
-    let ks = function(ss) {
-        return ss[ss.DEFAULT = 0] = "DEFAULT", ss[ss.BOAT = 1] = "BOAT", ss[ss.GLIDER = 2] = "GLIDER", ss[ss.BALLOON = 3] = "BALLOON", ss[ss.SLEEPING = 4] = "SLEEPING", ss[ss.RIDING_MOB = 5] = "RIDING_MOB", ss[ss.CAR = 6] = "CAR", ss[ss.HOVERCRAFT = 7] = "HOVERCRAFT", ss
-      }({}),
-      os = function(ss) {
-        return ss[ss.WOOD = 0] = "WOOD", ss[ss.OBSIDIAN = 1] = "OBSIDIAN", ss[ss.SPEED = 2] = "SPEED", ss
-      }({}),
-      Es = function(ss) {
-        return ss[ss.WOOD = 0] = "WOOD", ss[ss.IRON = 1] = "IRON", ss[ss.GOLD = 2] = "GOLD", ss[ss.DIAMOND = 3] = "DIAMOND", ss
-      }({}),
-      Ps = function(ss) {
-        return ss[ss.YELLOW = 0] = "YELLOW", ss[ss.WHITE = 1] = "WHITE", ss[ss.RED = 2] = "RED", ss[ss.PURPLE = 3] = "PURPLE", ss[ss.PINK = 4] = "PINK", ss[ss.ORANGE = 5] = "ORANGE", ss[ss.MAGENTA = 6] = "MAGENTA", ss[ss.LIME = 7] = "LIME", ss[ss.LIGHT_GRAY = 8] = "LIGHT_GRAY", ss[ss.LIGHT_BLUE = 9] = "LIGHT_BLUE", ss[ss.GREEN = 10] = "GREEN", ss[ss.GRAY = 11] = "GRAY", ss[ss.CYAN = 12] = "CYAN", ss[ss.BROWN = 13] = "BROWN", ss[ss.BLUE = 14] = "BLUE", ss[ss.BLACK = 15] = "BLACK", ss
-      }({}),
-      Os = function(ss) {
-        return ss[ss.ROTATION_1 = 0] = "ROTATION_1", ss[ss.ROTATION_2 = 1] = "ROTATION_2", ss[ss.ROTATION_3 = 2] = "ROTATION_3", ss[ss.ROTATION_4 = 3] = "ROTATION_4", ss
-      }({}),
-      zs = function(ss) {
-        return ss[ss.KART = 0] = "KART", ss[ss.OFF_ROADER = 1] = "OFF_ROADER", ss[ss.CAR = 2] = "CAR", ss[ss.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ss[ss.ARMORED_CAR = 4] = "ARMORED_CAR", ss[ss.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ss[ss.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ss[ss.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ss
-      }({});
-    ks.DEFAULT, ks.BOAT, os.SPEED, ks.GLIDER, Es.DIAMOND, ks.BALLOON, Ps.BLACK, ks.SLEEPING, Os.ROTATION_4, ks.RIDING_MOB, ks.CAR, zs.MOONSTONE_MINING_DRILL, ks.HOVERCRAFT;
-    let hs = function(ss) {
-      return ss[ss.NORMAL = 0] = "NORMAL", ss[ss.GLIDING = 1] = "GLIDING", ss[ss.FLOATING = 2] = "FLOATING", ss
-    }({})
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

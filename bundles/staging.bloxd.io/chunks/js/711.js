@@ -1,27 +1,68 @@
 export const id = 711;
 export const ids = [711];
 export const modules = {
-  67266: (ss, Cs, ts) => {
-    function ks(ss, Cs, ts, ks, os, Es, Ps) {
-      const Os = Cs,
-        zs = ks,
-        hs = ts;
-      ss[hs + 0] = Os[zs + 0], ss[hs + 1] = Os[zs + 1], ss[hs + 2] = Os[zs + 2], ss[hs + 3] = Os[zs + 3], ss[hs + 4] = Os[zs + 4], ss[hs + 5] = Os[zs + 5], ss[hs + 6] = Os[zs + 6], ss[hs + 7] = Os[zs + 7], ss[hs + 8] = Os[zs + 8], ss[hs + 9] = Os[zs + 9], ss[hs + 10] = Os[zs + 10], ss[hs + 11] = Os[zs + 11], ss[hs + 12] = Os[zs + 12] - os, ss[hs + 13] = Os[zs + 13] - Es, ss[hs + 14] = Os[zs + 14] - Ps, ss[hs + 15] = Os[zs + 15]
+  58136: (bb, Lb, Qb) => {
+    function Yb(bb) {
+      return Math.floor(bb / 8)
     }
 
-    function os(ss) {
-      return (Cs, ts, os, Es) => {
-        const Ps = ss.camera;
-        if (!Ps) return void ks(Cs, ts, os, Es, 0, 0, 0);
-        const Os = Ps.worldMatrix;
-        ks(Cs, ts, os, Es, Os[12], Os[13], Os[14])
+    function Vb(bb) {
+      return 1 << bb % 8
+    }
+    Qb.d(Lb, {
+      OptimizeIndices: () => Sb
+    });
+    class Hb {
+      constructor(bb) {
+        this.size = bb, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(bb) {
+        if (bb >= this.size) throw new RangeError("Bit index out of range");
+        const Lb = Yb(bb),
+          Qb = Vb(bb);
+        return 0 !== (this._byteArray[Lb] & Qb)
+      }
+      set(bb, Lb) {
+        if (bb >= this.size) throw new RangeError("Bit index out of range");
+        const Qb = Yb(bb),
+          Hb = Vb(bb);
+        Lb ? this._byteArray[Qb] |= Hb : this._byteArray[Qb] &= ~Hb
       }
     }
-    ts.r(Cs), ts.d(Cs, {
-      makePackMeshWorld: () => os,
-      packMat4IntoF32WithOffset: () => ks
-    })
+
+    function Sb(bb) {
+      const Lb = [],
+        Qb = bb.length / 3;
+      for (let Hb = 0; Hb < Qb; Hb++) Lb.push([bb[3 * Hb], bb[3 * Hb + 1], bb[3 * Hb + 2]]);
+      const Yb = new Map;
+      for (let Hb = 0; Hb < Lb.length; Hb++) {
+        const bb = Lb[Hb];
+        for (const Lb of bb) {
+          let bb = Yb.get(Lb);
+          bb || Yb.set(Lb, bb = []), bb.push(Hb)
+        }
+      }
+      const Vb = new Hb(Qb),
+        Sb = [],
+        rb = bb => {
+          const Qb = [bb];
+          for (; Qb.length > 0;) {
+            const bb = Qb.pop();
+            if (!Vb.get(bb)) {
+              Vb.set(bb, !0), Sb.push(Lb[bb]);
+              for (const Hb of Lb[bb]) {
+                const bb = Yb.get(Hb);
+                if (!bb) return;
+                for (const Lb of bb) Vb.get(Lb) || Qb.push(Lb)
+              }
+            }
+          }
+        };
+      for (let Hb = 0; Hb < Qb; Hb++) Vb.get(Hb) || rb(Hb);
+      let fb = 0;
+      for (const Hb of Sb) bb[fb++] = Hb[0], bb[fb++] = Hb[1], bb[fb++] = Hb[2]
+    }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

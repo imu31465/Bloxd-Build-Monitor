@@ -1,431 +1,338 @@
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  39667: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps,
-      i: () => Es
+  44730: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      startWasmPadGameplay: () => tb
     });
-    var ks = ts(2083);
-    let os = !1;
-
-    function Es(ss) {
-      os = ss
-    }
-
-    function Ps() {
-      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return os || (0, ks.isTextEntry)(ss)
-    }
-  },
-  10930: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Ps,
-      e: () => Es
-    });
-    var ks = ts(2324);
-    const os = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      Es = ss => "string" === typeof ss.icon && "" !== ss.icon && "string" === typeof ss.keycode && os.test(ss.keycode),
-      Ps = ss => "Space" === ss ? "_" : ks.f[ss]
-  },
-  39584: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os,
-      c: () => Es
-    });
-    let ks = !1;
-
-    function os() {
-      return ks
-    }
-
-    function Es(ss) {
-      return ks !== ss && (ks = ss, !0)
-    }
-  },
-  43125: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => ks
-    });
-    class ks {
-      constructor(ss) {
-        this.events = ss, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
-      }
-      addSample(ss, Cs) {
-        if (null === ss) return this.recent.length = 0, void this.endEpisode(Cs);
-        if (this.sampleSum += ss, this.sampleCount++, this.recent.push(ss), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, ss), this.episode.sum += ss, this.episode.count++), this.recent.length < 5) return;
-        const ts = function(ss) {
-          let Cs = 0;
-          for (const ts of ss) Cs += ts;
-          return Cs / ss.length
-        }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? ts : Math.min(this.minWindowAvg, ts), null === this.episode && ts < 20 ? (this.episode = {
-          startedAtMs: Cs - 5e3,
-          minFps: Math.min(...this.recent),
-          sum: 5 * ts,
-          count: 5
-        }, this.events.onEpisodeStarted(ts)) : null !== this.episode && ts >= 25 && this.endEpisode(Cs)
-      }
-      endEpisode(ss) {
-        if (null === this.episode) return;
-        const {
-          startedAtMs: Cs,
-          minFps: ts,
-          sum: ks,
-          count: os
-        } = this.episode;
-        this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: Cs,
-          durationMs: ss - Cs,
-          minFps: Es(ts),
-          avgFps: Es(ks / os)
-        })
-      }
-      getTags() {
-        return null === this.minWindowAvg ? null : {
-          fps_min_bucket: os(this.minWindowAvg),
-          fps_avg_bucket: os(this.sampleSum / this.sampleCount)
+    Qb(44738);
+    var Yb = Qb(44740),
+      Vb = Qb(44754),
+      Hb = Qb(2454),
+      Sb = Qb(44771),
+      rb = Qb(6817),
+      fb = Qb(6805),
+      mb = Qb(44780),
+      Ab = Qb(39482),
+      Fb = Qb(6830),
+      wb = Qb(44832),
+      Xb = Qb(3796),
+      Gb = Qb(11034),
+      Tb = Qb(44742),
+      kb = Qb(11014),
+      ib = Qb(42789);
+    const ab = bb => {
+        const Lb = Fb.d.indexOf(bb);
+        if (Lb < 0) throw new Error(`No core action "${bb}"`);
+        return Lb
+      },
+      lb = ab("primary-fire"),
+      Nb = ab("alt-fire"),
+      sb = ab("mid-fire"),
+      xb = ab("jump"),
+      zb = ab("ReloadGun"),
+      Pb = ab("SwapCameraZoom"),
+      gb = ab("Zoom"),
+      Jb = ab("TouchAction1"),
+      eb = {
+        SpecialAction1: ab("SpecialAction1"),
+        SpecialAction2: ab("SpecialAction2")
+      },
+      Kb = (bb, Lb) => {
+        (0, Xb.r)(rb.J.PadAction, bb, 0, 0, (0, Xb.n)(Lb, performance.now()))
+      },
+      pb = bb => {
+        Kb(bb, Sb.Dd.Down)
+      },
+      Mb = bb => {
+        Kb(bb, 0)
+      },
+      ob = bb => {
+        pb(bb), Mb(bb)
+      },
+      jb = () => {
+        const bb = (0, Ab.e)();
+        return null !== bb && void 0 !== bb && bb.isCoreRunning ? bb : null
+      },
+      Ib = bb => Sb.s.playerFlags(bb.api.apiView, 0),
+      Eb = bb => null !== bb && Sb.s.targetBlockId(bb.api.apiView, 0) !== Sb.md,
+      Ob = () => {
+        const bb = (0, Gb.c)(),
+          Lb = new Tb.e;
+        let Qb = !1;
+        const Yb = (bb, Lb) => {
+            (0, Xb.r)(rb.J.PadLook, Sb.Id.Rate, bb, Lb, 0)
+          },
+          Vb = () => {
+            Qb = !1, Lb.reset(), Yb(0, 0)
+          };
+        return {
+          update: (Vb, Hb, fb) => {
+            Qb || (bb.discardPending(), Qb = !0);
+            const mb = (0, Tb.p)(Lb, Vb, Hb, fb, performance.now());
+            Yb(mb.yawRadPerSec, mb.pitchRadPerSec);
+            const Ab = bb.drainLookDelta();
+            0 === Ab.Qv && 0 === Ab.bR || (0, Xb.r)(rb.J.PadLook, Sb.Id.Gyro, Ab.Qv, Ab.bR, 0)
+          },
+          release: Vb,
+          uninstall: Vb
         }
-      }
-    }
-
-    function os(ss) {
-      return ss < 15 ? "<15" : ss < 30 ? "15-30" : ss < 50 ? "30-50" : "50+"
-    }
-
-    function Es(ss) {
-      return Math.round(10 * ss) / 10
-    }
-  },
-  43107: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os
-    });
-    var ks = ts(1551);
-
-    function os(ss) {
-      if ("error" === ss.type) {
-        const {
-          error: Cs,
-          filename: ts
-        } = ss;
-        return Cs instanceof Error && (ts.startsWith(window.location.origin) || ts.startsWith("wasm://"))
-      }
-      const Cs = ss.reason;
-      if (Cs instanceof Error) {
-        var ts;
-        const ss = `${Cs.name}: ${Cs.message}`;
-        return !(0, ks.m)(null !== (ts = Cs.stack) && void 0 !== ts ? ts : "") && !(0, ks.j)(ss) && !(0, ks.l)(ss)
-      }
-      return "string" === typeof Cs && !(0, ks.j)(Cs)
-    }
-  },
-  43114: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Gs
-    });
-    var ks = ts(12),
-      os = ts(2380),
-      Es = ts(39584),
-      Ps = ts(14),
-      Os = ts(1974),
-      zs = ts(42832),
-      hs = ts(39667),
-      ps = ts(10930),
-      xs = ts(2312),
-      Ds = ts(21),
-      qs = ts(43043),
-      fs = ts(2319),
-      Hs = ts(8435),
-      Ts = ts(4482);
-    const Ms = [...Object.values(fs.i).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      ws = [
-        [1, "Mouse1"],
-        [4, "Mouse2"],
-        [2, "Mouse3"],
-        [8, "Mouse4"],
-        [16, "Mouse5"]
-      ],
-      Xs = {
-        forward: "forward",
-        backward: "backward",
-        left: "left",
-        right: "right",
-        jump: "jump",
-        sprint: "sprint",
-        crouch: "crouch",
-        "primary-fire": "primary",
-        "alt-fire": "secondary",
-        "mid-fire": "middle"
-      };
-    class As {
-      constructor(ss) {
-        this.source = ss, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.hO = new Uint8Array(Hs.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.buttonsDownWhileTyping = 0, this.pointersDown = new Map, this.keyTable = null, ss.onBindingsChanged((() => {
-          this.keyTable = null
-        }))
-      }
-      onKey(ss) {
-        return us(this.keyListeners, ss)
-      }
-      onUnboundKey(ss) {
-        return this.onKey(((Cs, ts, ks, os, Es, Ps) => {
-          ts && os && !ks && ss(Cs, Ps)
-        }))
-      }
-      onActions(ss) {
-        return us(this.actionsListeners, ss)
-      }
-      onPointerLock(ss) {
-        return us(this.pointerLockListeners, ss)
-      }
-      getActionBits() {
-        return this.actionBits
-      }
-      isPointerLocked() {
-        return this.pointerLocked
-      }
-      isHeld() {
-        if (0 !== this.actionBits) return !0;
-        const ss = this.source.now();
-        for (const [Cs, ts] of this.pointersDown) {
-          if (ss - ts < Ts.n) return !0;
-          this.pointersDown.delete(Cs)
-        }
-        return !1
-      }
-      listen(ss, Cs) {
-        this.typingTarget = Cs.activeElement, this.typing = this.source.isTyping(Cs.activeElement), this.pointerLocked = null !== Cs.pointerLockElement;
-        const ts = {
-          capture: !0,
-          passive: !0
-        };
-        ss.addEventListener("keydown", (ss => {
-          this.updateTyping(Ss(ss)), ss.isComposing || this.typing || this.keyDown(ss.code, ss.altKey || ss.ctrlKey || ss.metaKey)
-        }), ts), ss.addEventListener("keyup", (ss => {
-          this.typing || ("MetaLeft" === ss.code || "MetaRight" === ss.code ? this.releaseAll() : this.keyUp((0, Hs.f)(ss.code)))
-        }), ts);
-        const ks = ss => {
-          "pointerdown" === ss.type ? this.pointersDown.set(ss.pointerId, this.source.now()) : "pointerup" === ss.type && this.pointersDown.delete(ss.pointerId), "mouse" === ss.pointerType && ss.isTrusted && (this.typing && this.updateTyping(this.typingTarget), this.setMouseButtons(ss.buttons, ss.altKey || ss.ctrlKey || ss.metaKey))
-        };
-        ss.addEventListener("pointerdown", ks, ts), ss.addEventListener("pointermove", ks, ts), ss.addEventListener("pointerup", ks, ts), ss.addEventListener("pointercancel", (ss => {
-          this.pointersDown.delete(ss.pointerId)
-        }), ts), ss.addEventListener("focusin", (ss => {
-          this.updateTyping(Ss(ss))
-        }), ts), ss.addEventListener("focusout", (ss => {
-          this.updateTyping(ss.relatedTarget)
-        }), ts), ss.addEventListener("blur", (Cs => {
-          Cs.target === ss && this.releaseAll()
-        }), ts), Cs.addEventListener("visibilitychange", (() => {
-          Cs.hidden && this.releaseAll()
-        })), Cs.addEventListener("pointerlockchange", (() => {
-          const ss = null !== Cs.pointerLockElement;
-          if (ss !== this.pointerLocked) {
-            this.pointerLocked = ss;
-            const Cs = this.source.now();
-            for (const ts of this.pointerLockListeners) ts(ss, Cs)
-          }
-        }))
-      }
-      keyDown(ss, Cs) {
-        const ts = (0, Hs.f)(ss);
-        if (0 !== this.hO[ts]) return;
-        const ks = this.source.isInPlay(),
-          os = ks ? this.getKeyTable() : null,
-          Es = null === os || Cs || 1 === os.bound[ts],
-          Ps = null !== os && 0 !== os.actionBits[ts];
-        this.hO[ts] = 1 + (Es ? 1 : 0) + (ks ? 2 : 0) + (Ps ? 4 : 0), this.heldCount++, this.emit(ts, !0, Es, ks, Ps), Ps && this.updateActionBits()
-      }
-      keyUp(ss) {
-        this.release(ss) && this.updateActionBits()
-      }
-      setMouseButtons(ss, Cs) {
-        const ts = this.typing ? 0 : this.buttonsDownWhileTyping & ss;
-        this.buttonsDownWhileTyping &= this.typing ? ss : 0;
-        const ks = ss ^ this.mouseButtons | ts;
-        if (0 !== ks) {
-          this.mouseButtons = ss;
-          for (const [ts, os] of ws) 0 !== (ks & ts) && (0 === (ss & ts) ? this.keyUp((0, Hs.f)(os)) : this.typing ? this.buttonsDownWhileTyping |= ts : this.source.isInPlay() && this.keyDown(os, Cs))
-        }
-      }
-      releaseAll() {
-        this.pointersDown.clear();
-        let ss = !1;
-        for (let Cs = 0; this.heldCount > 0 && Cs < this.hO.length; Cs++) ss = this.release(Cs) || ss;
-        this.mouseButtons = 0, this.buttonsDownWhileTyping = 0, ss && this.updateActionBits()
-      }
-      release(ss) {
-        const Cs = this.hO[ss];
-        if (0 === Cs) return !1;
-        this.hO[ss] = 0, this.heldCount--;
-        const ts = 0 !== (Cs - 1 & 2);
-        return this.emit(ss, !1, 0 !== (Cs - 1 & 1), ts, 0 !== (Cs - 1 & 4)), ts
-      }
-      updateActionBits() {
-        let ss = 0;
-        if (this.heldCount > 0) {
-          const Cs = this.getKeyTable().actionBits;
-          for (let ts = 0; ts < this.hO.length; ts++) {
-            const ks = this.hO[ts];
-            0 !== ks && 0 !== (ks - 1 & 2) && (ss |= Cs[ts])
-          }
-        }
-        if (ss === this.actionBits) return;
-        this.actionBits = ss;
-        const Cs = this.source.now();
-        for (const ts of this.actionsListeners) ts(ss, Cs)
-      }
-      getKeyTable() {
-        return this.keyTable ??= function(ss, Cs) {
-          const ts = new Uint8Array(Hs.c.length),
-            ks = new Uint16Array(Hs.c.length);
-          ts[0] = 1;
-          for (const os of Ms) ts[(0, Hs.f)(os)] = 1;
-          for (const [os, Es] of Object.entries(ss)) {
-            if (Cs.has(os)) continue;
-            const ss = Xs[os],
-              Ps = void 0 === ss ? 0 : (0, Hs.m)(ss);
-            for (const Cs of Es) {
-              const ss = (0, Hs.f)(Cs);
-              ts[ss] = 1, 0 !== ss && (ks[ss] |= Ps)
-            }
-          }
+      },
+      Bb = () => {
+        const bb = jb();
+        return null !== bb && 0 !== (Ib(bb) & Sb.Kd.PadSneakToggled)
+      },
+      hb = () => {
+        const bb = (bb => {
+          const Lb = bb => function() {
+            return (0, wb.e)(), bb(...arguments)
+          };
           return {
-            bound: ts,
-            actionBits: ks
+            primaryFireDown: Lb((bb => (Kb(lb, Sb.Dd.Down | (bb ? Sb.Dd.Repeat : 0)), 0))),
+            primaryFireUp: Lb((() => {
+              Mb(lb)
+            })),
+            altFireDown: Lb((() => (pb(Nb), 0))),
+            altFireUp: Lb((() => {
+              Mb(Nb)
+            })),
+            jumpDown: Lb((() => {
+              ob(xb)
+            })),
+            specialActionDown: Lb((bb => {
+              pb(eb[bb])
+            })),
+            specialActionUp: Lb((bb => {
+              Mb(eb[bb])
+            })),
+            reloadGun: Lb((() => {
+              ob(zb)
+            })),
+            dropItem: Lb((bb => {
+              Kb(Sb.Gd.Drop, Sb.Dd.Down | (bb ? Sb.Dd.Stack : 0))
+            })),
+            swapCameraZoom: Lb((() => {
+              ob(Pb)
+            })),
+            zoom: Lb((bb => {
+              bb ? pb(gb) : Mb(gb)
+            })),
+            pickBlock: Lb((() => (ob(sb), Eb(bb()))))
           }
-        }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
+        })(jb);
+        let Lb = !1,
+          Qb = null;
+        const Yb = () => {
+          var bb;
+          null === (bb = Qb) || void 0 === bb || bb(), Qb = null
+        };
+        return {
+          bodies: () => bb,
+          look: Ob(),
+          move: (bb, Qb) => {
+            var Vb;
+            Yb();
+            const {
+              bits: Hb,
+              flips: rb
+            } = (bb => {
+              if (null === bb) return {
+                bits: Sb.Hd.Peek,
+                flips: 0
+              };
+              const Lb = bb.sneakHeld ? Sb.Hd.SneakHeld : 0;
+              return "hold" === bb.mode ? {
+                bits: Lb | Sb.Hd.SneakHoldMode,
+                flips: bb.sneakTogglePressed ? 1 : 0
+              } : {
+                bits: Lb,
+                flips: bb.sneakPressed || bb.sneakTogglePressed ? 1 : 0
+              }
+            })(Qb);
+            null !== (Vb = jb()) && void 0 !== Vb && Vb.padMove(bb.x, bb.y, bb.magnitude, bb.headingOffset, (bb => Sb.Hd.Active | (bb.jumpHeld ? Sb.Hd.JumpHeld : 0) | (bb.jumpPressed ? Sb.Hd.JumpPressed : 0) | (bb.running ? Sb.Hd.Running : 0) | (bb.sprintHeld ? Sb.Hd.SprintHeld : 0))(bb) | Hb, rb) && (Lb = !0), (0, kb.i)(Bb())
+          },
+          stopMoving: () => {
+            var bb;
+            Lb && (Lb = !(null !== (bb = jb()) && void 0 !== bb && bb.padMove(0, 0, 0, 0, 0, 0)), Yb(), Qb = (0, fb.w)((() => {
+              Yb(), (0, kb.i)(Bb())
+            })))
+          },
+          uninstall: Yb,
+          deviceChanged: bb => {
+            var Qb;
+            "touch" === bb ? ((0, kb.i)(!1), null !== (Qb = jb()) && void 0 !== Qb && Qb.padMove(0, 0, 0, 0, Sb.Hd.EndToggle, 0) && (Lb = !1)) : "gamepad" === bb && (0, kb.i)(Bb())
+          },
+          hasPlayer: () => null !== jb(),
+          isPlayerDead: () => {
+            var bb;
+            return !1 === (null === (bb = jb()) || void 0 === bb ? void 0 : bb.localPlayerAlive())
+          },
+          isReplayMode: () => {
+            const bb = jb();
+            return null !== bb && 0 !== (Ib(bb) & Sb.Kd.Replay)
+          },
+          isFreeCameraOn: () => {
+            const bb = jb();
+            return null !== bb && 0 !== (Ib(bb) & Sb.Kd.FreeCam)
+          },
+          targetsBlock: () => Eb(jb()),
+          selectedSlotEmpty: () => {
+            var bb;
+            return !(null !== (bb = jb()) && void 0 !== bb && bb.items.zA())
+          },
+          pickBlockAllowed: () => !!Hb.b.get("creative") && !!Hb.b.get("canPickBlocks"),
+          zoomAllowed: () => !!Hb.b.get("canUseZoomKey"),
+          scrollHotbar: bb => {
+            Kb(Sb.Gd.Hotbar, Sb.Dd.Down | (bb > 0 ? Sb.Dd.Next : 0))
+          },
+          hasFullInventory: mb.r,
+          hasLobbyTab: () => (0, ib.d)({
+            lobbyLeaderboardInfo: Hb.b.get("lobbyLeaderboardInfo"),
+            lobbyManage: Hb.b.get("lobbyManage")
+          }),
+          contextActionInputs: () => {
+            var bb, Lb, Qb, Yb;
+            const Vb = jb();
+            return {
+              holdingGun: !1 !== (null === Vb || void 0 === Vb ? void 0 : Vb.localPlayerAlive()) && "Gun" === (null === Vb || void 0 === Vb || null === (bb = Vb.items.zA()) || void 0 === bb || null === (Lb = bb.typeObj) || void 0 === Lb ? void 0 : Lb.type),
+              customButtons: null !== (Qb = Hb.b.get("customButtons")) && void 0 !== Qb ? Qb : null,
+              touchscreenActionButton: null !== (Yb = Hb.b.get("touchscreenActionButton")) && void 0 !== Yb ? Yb : null
+            }
+          },
+          pressTouchButton: bb => {
+            bb ? pb(Jb) : Mb(Jb)
+          }
+        }
+      },
+      tb = () => {
+        const bb = (0, Vb.c)(hb()),
+          Lb = (0, Yb.e)(),
+          Qb = null;
+        return () => {
+          bb(), Lb(), null === Qb || void 0 === Qb || Qb()
+        }
       }
-      updateTyping(ss) {
-        this.typingTarget = ss, this.setTyping(this.source.isTyping(ss))
-      }
-      setTyping(ss) {
-        ss && !this.typing && (this.typing = !0, this.releaseAll()), this.typing = ss
-      }
-      emit(ss, Cs, ts, ks, os) {
-        const Es = Hs.c[ss],
-          Ps = this.source.now();
-        for (const Os of this.keyListeners) Os(Es, Cs, ts, ks, os, Ps)
-      }
+  },
+  44794: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => mb,
+      f: () => fb,
+      i: () => rb
+    });
+    var Yb = Qb(1534),
+      Vb = Qb(44771);
+    const Hb = new TextDecoder,
+      Sb = new TextEncoder;
+
+    function rb(bb, Lb) {
+      const Qb = bb.queries.entityName(Lb);
+      if (Qb === Vb.Uc) return;
+      const Sb = bb.memoryData(bb.scratch(), 4 + Qb, 4, "entity_name's answer");
+      if (!Sb) return;
+      const rb = Sb.getUint32(0, !0),
+        fb = Hb.decode(new Uint8Array(Sb.buffer, Sb.byteOffset + 4, Qb));
+      return (0, Yb.d)(fb, !1, rb === Vb.Wd ? null : rb)
     }
 
-    function Ss(ss) {
-      var Cs;
-      return null !== (Cs = ss.composedPath()[0]) && void 0 !== Cs ? Cs : ss.target
+    function fb(bb, Lb, Qb) {
+      const Yb = Sb.encode(Qb);
+      if (Yb.length > Vb.Fb) return !1;
+      const Hb = bb.memoryView(Uint8Array, bb.scratch(), Yb.length, "has_effect's name");
+      return !!Hb && (Hb.set(Yb), 1 === bb.queries.hasEffect(Lb, Yb.length))
     }
 
-    function us(ss, Cs) {
-      return ss.push(Cs), () => {
-        const ts = ss.indexOf(Cs); - 1 !== ts && ss.splice(ts, 1)
-      }
-    }
-    const ns = "replayInput",
-      vs = new Set([...xs.z, ...xs.j].filter((ss => "replayViewerOpen" !== ss && "toggleFreeCam" !== ss)));
-    let ls = null;
-
-    function Vs() {
-      var ss;
-      return (null !== (ss = os.e.get("customButtons")) && void 0 !== ss ? ss : []).filter(ps.e).map((ss => ss.keycode))
-    }
-
-    function Gs() {
-      return null === ls && "0" !== String(Ds.i.getItem(ns)) && (ls = new As({
-        isInPlay: () => "inGame" === ks.c.get("gameState") && !(0, Os.p)() && !(0, Es.b)(),
-        isTyping: hs.e,
-        getBindings: () => ({
-          ...xs.p,
-          customButtons: Vs(),
-          pageKeys: (0, zs.h)()
-        }),
-        ignoredActions: vs,
-        onBindingsChanged: ss => {
-          Ps.j.subscribe("customBindingsChanged", ss), os.e.subscribe("customButtons", ss), os.e.subscribeReset(ss), (0, zs.j)(ss)
-        },
-        now: qs.d
-      }), ls.listen(window, document)), ls
+    function mb(bb, Lb, Qb, Yb) {
+      const Sb = bb.queries.blockData(Lb, Qb, Yb);
+      if (Sb === Vb.Uc) return;
+      const rb = bb.memoryView(Uint8Array, bb.scratch(), Sb, "block_data's answer");
+      return rb ? JSON.parse(Hb.decode(rb)) : void 0
     }
   },
-  42832: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps,
-      h: () => Os,
-      j: () => zs
+  11602: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb,
+      h: () => Hb
     });
-    const ks = new Map,
-      os = [];
-
-    function Es() {
-      for (const ss of os) ss()
+    var Yb = Qb(11533);
+    const Vb = "Air",
+      Hb = Object.freeze(new Yb.d(Vb, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+  },
+  40465: (bb, Lb, Qb) => {
+    function Yb(bb) {
+      return bb.includes("Leaf Bed")
     }
 
-    function Ps(ss) {
-      var Cs;
-      return ks.set(ss, (null !== (Cs = ks.get(ss)) && void 0 !== Cs ? Cs : 0) + 1), Es(), () => {
-        const Cs = ks.get(ss) - 1;
-        0 === Cs ? ks.delete(ss) : ks.set(ss, Cs), Es()
-      }
+    function Vb(bb) {
+      return / Bed(?: Head)?(?:\||$)/.test(bb) && !Yb(bb)
     }
 
-    function Os() {
-      return [...ks.keys()]
+    function Hb(bb) {
+      return bb.includes(" Strongbed")
     }
 
-    function zs(ss) {
-      os.push(ss)
+    function Sb(bb) {
+      return Yb(bb) || Vb(bb) || Hb(bb)
+    }
+    Qb.d(Lb, {
+      c: () => Sb,
+      e: () => Yb,
+      i: () => Hb,
+      l: () => Vb
+    })
+  },
+  40458: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => mb
+    });
+    var Yb = Qb(40465),
+      Vb = Qb(11506);
+    const Hb = [],
+      Sb = [],
+      rb = [],
+      fb = [];
+    for (const Ab of Object.keys(Vb.l))(0, Yb.e)(Ab) ? Hb.push(Ab) : (0, Yb.l)(Ab) && Sb.push(Ab), (0, Yb.i)(Ab) && rb.push(Ab), (Ab.includes(" Bed Head") || Ab.includes(" Strongbed Head")) && fb.push(Ab);
+    const mb = {
+      leafBeds: Hb,
+      woolBeds: Sb,
+      strongBeds: rb,
+      beds: [...Hb, ...Sb, ...rb],
+      bedHeads: fb,
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8422: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => ks,
-      e: () => Es,
-      h: () => os,
-      k: () => Ps,
-      o: () => zs,
-      q: () => Os
+  8465: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb,
+      e: () => Vb,
+      g: () => fb,
+      h: () => Hb,
+      l: () => mb,
+      p: () => Yb,
+      r: () => rb
     });
-    const ks = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      os = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      Es = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      Ps = 3;
-
-    function Os(ss) {
-      return void 0 === ss ? -1 : os.indexOf(ss)
-    }
-
-    function zs(ss, Cs) {
-      return Os(Cs) > Os(ss) ? Cs : ss
-    }
-  },
-  8435: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => ks,
-      f: () => Es,
-      j: () => Os,
-      m: () => hs
-    });
-    const ks = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((ss => `Key${ss}`)), ...Array.from({
-        length: 10
-      }, ((ss, Cs) => `Digit${Cs}`)), ...Array.from({
-        length: 12
-      }, ((ss, Cs) => `F${Cs+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
-        length: 10
-      }, ((ss, Cs) => `Numpad${Cs}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      os = new Map(ks.map(((ss, Cs) => [ss, Cs])));
-
-    function Es(ss) {
-      var Cs;
-      return null !== (Cs = os.get(ss)) && void 0 !== Cs ? Cs : 0
-    }
-    const Ps = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
-
-    function Os(ss) {
-      return /^Key[A-Z]$/.test(ss) ? "letter" : /^(Digit|Numpad)\d$/.test(ss) ? "digit" : Ps.has(ss) ? "symbol" : null
-    }
-    const zs = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
-
-    function hs(ss) {
-      return 1 << zs.indexOf(ss)
-    }
+    let Yb = function(bb) {
+        return bb[bb.DEFAULT = 0] = "DEFAULT", bb[bb.BOAT = 1] = "BOAT", bb[bb.GLIDER = 2] = "GLIDER", bb[bb.BALLOON = 3] = "BALLOON", bb[bb.SLEEPING = 4] = "SLEEPING", bb[bb.RIDING_MOB = 5] = "RIDING_MOB", bb[bb.CAR = 6] = "CAR", bb[bb.HOVERCRAFT = 7] = "HOVERCRAFT", bb
+      }({}),
+      Vb = function(bb) {
+        return bb[bb.WOOD = 0] = "WOOD", bb[bb.OBSIDIAN = 1] = "OBSIDIAN", bb[bb.SPEED = 2] = "SPEED", bb
+      }({}),
+      Hb = function(bb) {
+        return bb[bb.WOOD = 0] = "WOOD", bb[bb.IRON = 1] = "IRON", bb[bb.GOLD = 2] = "GOLD", bb[bb.DIAMOND = 3] = "DIAMOND", bb
+      }({}),
+      Sb = function(bb) {
+        return bb[bb.YELLOW = 0] = "YELLOW", bb[bb.WHITE = 1] = "WHITE", bb[bb.RED = 2] = "RED", bb[bb.PURPLE = 3] = "PURPLE", bb[bb.PINK = 4] = "PINK", bb[bb.ORANGE = 5] = "ORANGE", bb[bb.MAGENTA = 6] = "MAGENTA", bb[bb.LIME = 7] = "LIME", bb[bb.LIGHT_GRAY = 8] = "LIGHT_GRAY", bb[bb.LIGHT_BLUE = 9] = "LIGHT_BLUE", bb[bb.GREEN = 10] = "GREEN", bb[bb.GRAY = 11] = "GRAY", bb[bb.CYAN = 12] = "CYAN", bb[bb.BROWN = 13] = "BROWN", bb[bb.BLUE = 14] = "BLUE", bb[bb.BLACK = 15] = "BLACK", bb
+      }({}),
+      rb = function(bb) {
+        return bb[bb.ROTATION_1 = 0] = "ROTATION_1", bb[bb.ROTATION_2 = 1] = "ROTATION_2", bb[bb.ROTATION_3 = 2] = "ROTATION_3", bb[bb.ROTATION_4 = 3] = "ROTATION_4", bb
+      }({}),
+      fb = function(bb) {
+        return bb[bb.KART = 0] = "KART", bb[bb.OFF_ROADER = 1] = "OFF_ROADER", bb[bb.CAR = 2] = "CAR", bb[bb.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", bb[bb.ARMORED_CAR = 4] = "ARMORED_CAR", bb[bb.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", bb[bb.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", bb[bb.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", bb
+      }({});
+    Yb.DEFAULT, Yb.BOAT, Vb.SPEED, Yb.GLIDER, Hb.DIAMOND, Yb.BALLOON, Sb.BLACK, Yb.SLEEPING, rb.ROTATION_4, Yb.RIDING_MOB, Yb.CAR, fb.MOONSTONE_MINING_DRILL, Yb.HOVERCRAFT;
+    let mb = function(bb) {
+      return bb[bb.NORMAL = 0] = "NORMAL", bb[bb.GLIDING = 1] = "GLIDING", bb[bb.FLOATING = 2] = "FLOATING", bb
+    }({})
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -1,201 +1,37 @@
 export const id = 221;
 export const ids = [221];
 export const modules = {
-  11512: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      openRankBenefitPopup: () => ys
+  11346: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      pageBody: () => Yb
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(49),
-      Ps = ts(3704),
-      Os = ts(4873),
-      zs = ts(676),
-      hs = ts(1907),
-      ps = ts(1803),
-      xs = ts(2445),
-      Ds = ts(4954),
-      qs = ts(1528),
-      fs = ts(1428),
-      Hs = ts(1636),
-      Ts = ts(4117),
-      Ms = ts(1645),
-      ws = ts(4821),
-      Xs = ts(3790),
-      As = ts(1766),
-      Ss = ts(1343),
-      us = ts(11518),
-      ns = ts(2438),
-      vs = ts(2500),
-      ls = ts(3426),
-      Vs = ts(4992),
-      Gs = ts(5e3),
-      as = ts(11547),
-      Fs = ts(2380),
-      Bs = ts(4327);
-    let bs = null;
-    var cs = ts(1516);
-    let Ks = null;
-    const Rs = 4,
-      Ls = "rankBenefitBuy";
-    let gs = !1;
-
-    function Us(ss) {
-      var Cs, ts;
-      let {
-        popup: ks,
-        closePopup: as
-      } = ss;
-      const {
-        t: Fs
-      } = (0, fs.F)(), {
-        userContext: Bs
-      } = (0, Ss.b)(), bs = (0, ns.c)(), Ks = Bs.getPlayerRanks().includes(zs.g.rank), Us = (0, Es.useRef)(Ks), [ys, Ws] = (0, Es.useState)(xs.subscriptionsSold), is = bs && (0, xs.subscriptionsSold)() && ys, rs = null !== (Cs = ks.noteKey) && void 0 !== Cs ? Cs : bs ? function(ss) {
-        return "homes" !== ss.benefit ? null : "rankBenefit:homeLockedTitle" === ss.titleKey ? "rankBenefit:homeLockedHint" : ss.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(ks) : null, Zs = bs && (0, hs.e)(zs.g.id, Date.now()), Qs = `rankBenefitPopup:${ks.benefit}`, Is = bs ? is || !Zs ? "cancel" : "content" : "confirm";
-      return (0, Es.useEffect)((() => {
-        Ks && !Us.current && as(), Us.current = Ks
-      }), [Ks, as]), (0, cs.jsxs)(Ms.g, {
-        className: "RankBenefitPopup",
-        title: ks.titleKey,
-        subtitle: bs ? ks.textKey : null !== (ts = ks.textKeyNoPurchase) && void 0 !== ts ? ts : ks.textKey,
-        textOpts: {
-          title: ks.params,
-          subtitle: ks.params
-        },
-        confirm: bs ? void 0 : {
-          text: "general:ok",
-          onClick: as
-        },
-        padStartsOn: Is,
-        cancel: bs ? {
-          text: "rankBenefit:notNow",
-          onClick: as
-        } : void 0,
-        footer: bs && (0, cs.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            as(), (0, ls.s)(ks.benefit, "rankBenefitPopup")
-          },
-          children: Fs("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, cs.jsx)(vs.c, {
-          className: "RankBenefitPopupLogo"
-        }), ks.details && (0, cs.jsx)("ul", {
-          className: os()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: ks.details.length > Rs
-          }),
-          children: ks.details.map((ss => (0, cs.jsx)("li", {
-            children: ss
-          }, ss)))
-        }), rs && (0, cs.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: Fs(rs, ks.params)
-        }), bs && (0, cs.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, cs.jsx)(us.b, {
-            onOfferedChange: Ws,
-            labelKey: ks.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue",
-            gold: !0,
-            source: Qs
-          }), Zs && (0, cs.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, cs.jsxs)(As.d, {
-              padDefaultFocus: "content" === Is,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: function() {
-                gs ? as() : ((0, qs.t)(Ls), as(), async function(ss, Cs) {
-                  gs = !0;
-                  try {
-                    const ts = Ps.l.id,
-                      ks = await (0, ws.c)(ts, null, ss, Cs);
-                    if (!ks) return;
-                    const os = await Ts.premiumCurrencyWalletStore.purchase(ts, null, ks, Cs);
-                    if (null !== os) return os === Os.e.rankTierNotSold && (0, Vs.b)(ts), void Hs.NotificationProvider.showAlertPopup({
-                      title: os,
-                      confirmText: "general:ok",
-                      unlockPointerKey: "rankBenefitBuyFailed"
-                    });
-                    (0, ps.reportAnalyticsClick)({
-                      id: "store.purchase_done",
-                      value: "self:superRank"
-                    }), (0, Gs.b)(ts)
-                  } finally {
-                    gs = !1, (0, qs.p)(Ls)
-                  }
-                }(((ss, Cs) => {
-                  (0, ls.s)(ks.benefit, "rankBenefitPopup"), (0, Ds.h)(ss, Cs)
-                }), Qs))
-              },
-              children: [(0, cs.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: Fs("store:buyDays", {
-                  days: Ps.l.product.days
-                })
-              }), (0, cs.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, cs.jsx)(Xs.b, {
-                  amount: Ps.l.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
-    }
-
-    function ys(ss) {
-      const Cs = function(ss, Cs, ts) {
-        return null !== Cs || ss.onlyWhereSold && !ts() ? void 0 !== ss.limitLine && Cs !== ss.benefit ? {
-          kind: "line",
-          line: ss.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
-        }
-      }(ss, Ks, ns.b);
-      if ("open" !== Cs.kind) return void("line" === Cs.kind && function(ss) {
-        var Cs;
-        Bs.b.addMessage({
-          content: [ss]
-        });
-        const ts = null !== (Cs = Fs.e.get("middleTextLower")) && void 0 !== Cs ? Cs : "";
-        let ks = ts;
-        null !== bs && (clearTimeout(bs.timer), ts === bs.line && (ks = bs.replaced)), Fs.e.apply({
-          middleTextLower: ss
-        });
-        const os = setTimeout((() => {
-          bs = null, Fs.e.get("middleTextLower") === ss && Fs.e.apply({
-            middleTextLower: ks
-          })
-        }), as.c);
-        bs = {
-          line: ss,
-          replaced: ks,
-          timer: os
-        }
-      }(Cs.line));
-      Ks = ss.benefit, (0, ps.reportAnalyticsClick)({
-        id: "rank_benefit.shown",
-        value: ss.benefit
-      });
-      Hs.NotificationProvider.showCustomPopup({
-        body: Cs => (0, cs.jsx)(Us, {
-          popup: ss,
-          closePopup: Cs
-        }),
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        Ks = null
-      }))
+    const Yb = {
+      whatIs: ["Something's broken loose in an abandoned research lab, and your squad has been sent in to deal with it. Bloxd Containment Breach is a co-op PvE survival horror shooter. You fight through the infested halls, contain the anomaly before the breach spreads, and then try to get out alive. Grab some friends and see if you can make it."],
+      howToPlay: ["Get your squad together in the lobby and visit the Loadout NPC. That's where you choose a primary gun, a secondary, throwables, healing items, armour and a perk. Then step onto a queue pad: Normal takes up to 6 players and Hard takes up to 4. You need at least 2 to start. Every run builds a fresh chain of lab rooms full of infected scientists and failed experiments. Sealed doors open as you push on, and an objective arrow shows you the way.", "Clear each room, open the loot chests and track down the anomaly. Each anomaly is a different boss.", "Go down and you turn into a ghost. Mobs ignore ghosts and ghosts can't shoot, but you can still help out with ghost actions like Open Path. A teammate can revive you with a splash healing potion, and you'll get your inventory back. If the whole squad ends up as ghosts, the run's over. Contain the anomaly and you earn a boss part, which you can spend along with the gold from your kills on better gear."],
+      features: ["Normal (Up to 6 Players) and Hard (Up to 4 Players) Difficulties", "A New Chain of Lab Rooms Every Run", "9 Anomaly Bosses to Find and Contain", "Encounters That Adapt as You Play", "Loadouts with Guns, Throwables, Healing, Armour and Perks", "Upgrade Your Gear with Gold and Boss Parts", "Ghost Mode and Team Revives", "Locators to Choose Which Anomaly You Face", "A Codex to Track Every Anomaly You've Met and Contained"],
+      tips: ["Stick with your squad. Being alone in the dark is how you go down", "Carry splash healing potions so you can revive teammates", "Open every loot chest you come across", "Turned into a ghost? Use Open Path to help your team", "Contain anomalies to earn boss parts for higher-tier gear", "Arm a Locator before deploying if you need parts from a particular anomaly", "Try Normal before you take on Hard"],
+      similarGames: ["ninetyNineNights", "horrorHotel", "infection", "backrooms"],
+      faq: [{
+        question: "What is Bloxd Containment Breach?",
+        answer: "A co-op PvE horror shooter. Your squad fights through an abandoned research lab to find and contain a dangerous anomaly."
+      }, {
+        question: "How many players can play Containment Breach?",
+        answer: "Up to 6 on Normal, or up to 4 on Hard."
+      }, {
+        question: "Can I play Containment Breach solo?",
+        answer: "Not on your own, sorry. A run needs at least 2 players, so bring a friend or team up with someone in the lobby."
+      }, {
+        question: "What happens when you go down in Containment Breach?",
+        answer: "You become a ghost until a teammate revives you with a splash healing potion. If everyone ends up as a ghost, the run is lost."
+      }, {
+        question: "How do I upgrade guns in Containment Breach?",
+        answer: "Go to the Loadout NPC and spend gold and boss parts there. Gold comes from kills, and your squad gets a boss part every time it contains an anomaly."
+      }, {
+        question: "Can I choose which anomaly I fight?",
+        answer: "Yes. Buy a Locator from the Locator NPC and arm it before you deploy. It shatters after one use."
+      }]
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

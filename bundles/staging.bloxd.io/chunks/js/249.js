@@ -1,662 +1,369 @@
 export const id = 249;
 export const ids = [249];
 export const modules = {
-  39366: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      default: () => oC
+  56767: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Hb
     });
-    var ks = ts(49);
-    const os = "newPlayerDeal",
-      Es = 36e5,
-      Ps = [4, 12, 20, 20, 30];
-    const Os = 12 * Es;
+    var Yb = Qb(73),
+      Vb = Qb(4805);
 
-    function zs(ss) {
-      return ss - Os
-    }
-
-    function hs(ss, Cs, ts) {
-      const ks = zs(ts);
-      return Cs >= ks && Cs < ts && (null === ss.lastShownAt || ss.lastShownAt < ks)
-    }
-
-    function ps(ss, Cs) {
-      const {
-        arrival: ts,
-        now: ks,
-        endsAt: os,
-        playedOnDevice: Os
-      } = Cs;
-      return !(ks >= os || !Os) && (!(!hs(ss, ks, os) && 0 !== ss.shownCount && null !== ss.lastShownAt) || "open" === ts && ks - ss.lastShownAt >= (zs = ss.shownCount, Ps[Math.min(Math.max(zs, 1), Ps.length) - 1] * Es));
-      var zs
-    }
-    var xs = ts(392),
-      Ds = ts(1803),
-      qs = ts(12),
-      fs = ts(2445),
-      Hs = ts(4833),
-      Ts = ts(4359),
-      Ms = ts(2372),
-      ws = ts(1438),
-      Xs = ts(1350);
-    var As = ts(1636),
-      Ss = ts(21),
-      us = ts(1016),
-      ns = ts(4034),
-      vs = ts(1645),
-      ls = ts(4039),
-      Vs = ts(3432),
-      Gs = ts(1343),
-      as = ts(5706),
-      Fs = ts(4076),
-      Bs = ts(4081),
-      bs = ts(1428),
-      cs = ts(1766),
-      Ks = ts(4886),
-      Rs = ts(36621),
-      Ls = ts(4085),
-      gs = ts(36627),
-      Us = ts(1516);
-
-    function ys(ss) {
-      let {
-        shownView: Cs,
-        close: ts,
-        shownAt: os
-      } = ss;
-      const {
-        t: Es
-      } = (0, bs.F)(), Ps = (0, Fs.F)(), {
-        purchaseUnderWay: Os,
-        notice: zs,
-        needsLogin: hs,
-        buyPack: ps
-      } = (0, gs.d)("popup", (() => {
-        ts(!1)
-      })), xs = null === Ps;
-      (0, ks.useEffect)((() => {
-        xs && ts(!1)
-      }), [xs, ts]);
-      const Ds = null !== Ps && void 0 !== Ps ? Ps : Cs;
-      (0, ks.useLayoutEffect)((() => {
-        os.current = performance.now()
-      }), [os]);
-      const qs = ss => {
-        (0, Ls.i)(os.current, performance.now()) || ss()
-      };
-      return (0, Us.jsxs)("div", {
-        className: "NewPlayerDealPopup",
-        children: [(0, Us.jsx)("div", {
-          className: "NewPlayerDealPopupTitle",
-          children: Es("newPlayerDeal:title")
-        }), (0, Us.jsx)("div", {
-          className: "NewPlayerDealPopupSub",
-          children: Es("newPlayerDeal:samePrice")
-        }), (0, Us.jsx)(Rs.d, {
-          className: "NewPlayerDealClockBig",
-          endsAt: Ds.endsAt,
-          children: (0, Us.jsx)("span", {
-            className: "NewPlayerDealClockLimit",
-            children: Es("newPlayerDeal:limit")
-          })
-        }), (0, Us.jsx)(Rs.f, {
-          view: Ds,
-          needsLogin: hs,
-          busy: Os,
-          highlight: null,
-          lit: !0,
-          limitBelow: !1,
-          onBuy: ss => {
-            qs((() => {
-              ps(Ds, ss)
-            }))
-          }
-        }), (0, Us.jsx)(Ks.i, {
-          notice: zs,
-          className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, Us.jsx)(cs.d, {
-          className: "NewPlayerDealNoThanks",
-          padDestructive: !0,
-          onClick: () => {
-            qs((() => {
-              ts(!0)
-            }))
-          },
-          children: Es("newPlayerDeal:noThanks")
-        })]
-      })
-    }
-
-    function Ws(ss) {
-      let {
-        arm: Cs,
-        children: ts
-      } = ss;
-      return (0, ks.useEffect)((() => {
-        (0, Fs.z)(!0)
-      }), []), (0, Fs.I)(Cs, "popup"), ts
-    }
-
-    function is(ss) {
-      let Cs = null;
-      const ts = {
-        current: 1 / 0
-      };
-      let ks = () => {};
-      As.NotificationProvider.showCustomPopup({
-        body: os => (ks = os, (0, Us.jsx)(Ws, {
-          arm: ss.arm,
-          children: (0, Us.jsx)(ys, {
-            shownView: ss,
-            close: ss => {
-              Cs ??= ss, os()
-            },
-            shownAt: ts
-          })
-        })),
-        middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
-        middleScreenPopupClassName: "NewPlayerDealPopupPanel",
-        dismiss: () => {
-          (0, Ls.i)(ts.current, performance.now()) || ks()
-        },
-        unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((ts => {
-        (0, Fs.z)(!1), !1 !== Cs && "notificationTornDown" !== ts && (0, Fs.u)("new_player_deal.close", (0, Ls.d)(ss.arm, "popup"))
-      }))
-    }
-    const rs = 2500,
-      Zs = 6e4;
-    const Qs = 500,
-      Is = 6e4;
-
-    function Ys(ss) {
-      const Cs = Date.now() + Is;
-      return new Promise((ts => {
-        const ks = () => {
-          ss() ? (0, ls.h)() || As.NotificationProvider.hasPopup() || (0, vs.i)() || (0, Fs.o)() || null !== qs.c.get("openEverythingMenuName") ? Date.now() > Cs ? ts(!1) : setTimeout(ks, Qs) : ts(!0) : ts(!1)
-        };
-        ks()
-      }))
-    }
-    const ds = "newPlayerDealPointerDeferred_";
-    let es = !1,
-      Ns = null;
-
-    function ms(ss, Cs) {
-      var ts;
-      return (null === (ts = Ns) || void 0 === ts ? void 0 : ts.accountId) === Cs && Ns.shownCount === ss.shownCount
-    }
-
-    function sC(ss, Cs, ts) {
-      return !!ms(Cs, ts) && (Ns = null, (0, Fs.q)(ts), is(ss), !0)
-    }
-    async function CC(ss, Cs, ts, ks) {
-      if (es) return !1;
-      let os;
-      es = !0;
-      try {
-        os = await async function(ss) {
-          const {
-            newPlayerDeal: Cs,
-            counted: ts
-          } = await (0, Xs.postJsonWithMetricsCookiesAndJsonResponse)(`${ws.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: ss
-          }, {
-            retries: 1
-          });
-          return {
-            newPlayerDeal: Cs,
-            counted: !0 === ts
-          }
-        }(Cs.shownCount)
-      } catch (Es) {
-        return console.error("New player deal: counting a showing of its popup failed", Es), !1
-      } finally {
-        es = !1
-      }
-      return (0, Fs.C)(ts, os.newPlayerDeal), os.counted && null !== os.newPlayerDeal && (Ns = {
-        accountId: ks,
-        shownCount: os.newPlayerDeal.shownCount
-      }, "landingPage" === qs.c.get("gameState") && sC(ss, os.newPlayerDeal, ks)), !0
-    }
-    let tC = null;
-
-    function kC(ss, Cs, ts, os, Es) {
-      var Ps;
-      const {
-        gameState: Os
-      } = (0, qs.j)(["gameState"]), Ds = "landingPage" === Os, {
-        pointing: fs
-      } = (0, ns.i)(), Hs = (0, ks.useRef)(fs);
-      Hs.current = fs;
-      const Ts = (0, ks.useRef)(ss);
-      Ts.current = ss;
-      const ws = (0, ks.useRef)(Cs);
-      ws.current = Cs;
-      const Xs = (0, ks.useRef)(ts);
-      Xs.current = ts;
-      const [As, vs] = (0, ks.useState)(null), ls = (0, ks.useRef)(0), Vs = (0, ks.useRef)(0), Gs = (0, ks.useRef)(!1), as = (0, ks.useCallback)((ss => {
-        "open" === function(ss) {
-          const Cs = ss ? (0, us.getVisitSessionId)() : (0, us.peekVisitSessionId)(),
-            ts = null !== Cs && Cs === tC ? "return" : "open";
-          return tC = Cs, ts
-        }(ss) && (Gs.current = !0), ls.current++, vs({
-          seq: ls.current,
-          kind: Gs.current ? "open" : "return"
-        })
-      }), []);
-      (0, ks.useEffect)((() => {
-        if (!Ds) return void vs(null);
-        as(!0);
-        const ss = () => {
-          "visible" === document.visibilityState && as(!0)
-        };
-        return document.addEventListener("visibilitychange", ss), () => {
-          document.removeEventListener("visibilitychange", ss)
+    function Hb(bb, Lb, Qb) {
+      const Hb = (0, Yb.useRef)(null),
+        {
+          width: Sb,
+          height: rb
+        } = (0, Vb.c)(bb);
+      (0, Yb.useEffect)((() => {
+        const Qb = Lb(bb.current);
+        return Hb.current = Qb, () => {
+          Qb.close(), Hb.current = null
         }
-      }), [Ds, as]);
-      const Fs = null !== (Ps = null === ss || void 0 === ss ? void 0 : ss.endsAt) && void 0 !== Ps ? Ps : null;
-      (0, ks.useEffect)((() => {
-        if (!Ds || null === Fs) return;
-        const ss = zs(Fs) - Date.now();
-        if (ss <= 0 || ss > Ms.e) return;
-        const Cs = setTimeout((() => {
-          as(!1)
-        }), ss);
-        return () => {
-          clearTimeout(Cs)
-        }
-      }), [Ds, Fs, as]);
-      const Bs = null !== ss && null !== os && null === Es;
-      (0, ks.useEffect)((() => {
-        if (null === As || !Bs || Vs.current >= As.seq) return;
-        const ss = () => ls.current === As.seq && "landingPage" === qs.c.get("gameState"),
-          Cs = setTimeout((() => {
-            const Cs = Ts.current,
-              ts = ws.current;
-            if (null === Cs || null === ts || !ss()) return;
-            Vs.current = As.seq;
-            const ks = Date.now(),
-              Es = ms(ts, os);
-            if (!(Es || ps(ts, {
-                arrival: As.kind,
-                now: ks,
-                endsAt: Cs.endsAt,
-                playedOnDevice: Ss.i.getItem(xs.Qb) > 0
-              }))) return void(Gs.current = !1);
-            const Ps = hs(ts, ks, Cs.endsAt);
-            Ys(ss).then((async ss => {
-              const Cs = Ts.current;
-              ss && null !== Cs && ws.current === ts && (!Hs.current || Ps || function(ss, Cs) {
-                return Ss.i.getItem(ds + ss) === Cs
-              }(os, ts.shownCount) ? Es ? sC(Cs, ts, os) && (Gs.current = !1) : await CC(Cs, ts, Xs.current, os) && (Gs.current = !1) : function(ss, Cs) {
-                Ss.i.setItem(ds + ss, Cs)
-              }(os, ts.shownCount))
-            }))
-          }), rs);
-        return () => {
-          clearTimeout(Cs)
-        }
-      }), [As, Bs, os])
-    }
-
-    function oC() {
-      const {
-        userContext: ss
-      } = (0, Gs.b)(), Cs = (0, fs.usePurchasesAllowed)(), [ts, Es] = (0, ks.useState)(Bs.j);
-      (0, ks.useEffect)((() => (Es((0, Bs.j)()), (0, Bs.k)(Es))), []);
-      const Ps = (0, Fs.d)(ss);
-      ! function(ss, Cs, ts) {
-        const [Es, Ps] = (0, ks.useState)(0);
-        (0, ks.useEffect)((() => {
-          if (!Cs || null === ss) return;
-          if (null !== ts) return void(0, Fs.x)(ss, (0, Bs.c)());
-          if (null !== (0, Fs.g)(ss)) return;
-          let ks, Es = !1;
-          return (0, Ts.getBillingClient)().getOfferings(os).then((Cs => {
-            let {
-              offering: ts
-            } = Cs;
-            (0, Fs.x)(ss, null === ts ? [] : ts.packages.filter(Hs.isPricedPackage))
-          }), (ss => {
-            console.error("New player deal: loading its prices failed", ss), Es || (ks = setTimeout((() => {
-              Ps((ss => ss + 1))
-            }), Zs))
-          })), () => {
-            Es = !0, clearTimeout(ks)
-          }
-        }), [ss, Cs, ts, Es])
-      }(Ps, null !== (0, Fs.k)(ss) && (Cs || null !== ts), ts);
-      const Os = (0, Fs.F)();
-      return kC(Os, (0, Fs.k)(ss), ss, Ps, ts),
-        function() {
-          const {
-            userContext: ss
-          } = (0, Gs.b)(), {
-            gameState: Cs
-          } = (0, qs.j)(["gameState"]);
-          (0, ks.useEffect)((() => {
-            if ("landingPage" !== Cs || !ss.isLoggedIn()) return;
-            const ts = (0, Fs.e)(ss),
-              ks = (0, Vs.y)((ss => ts.includes(ss.item)));
-            null !== ks && ((0, Ds.reportAnalyticsClick)({
-              id: "store.login_resume",
-              value: ks.item
-            }), (0, Vs.m)({
-              mode: "self",
-              source: "loginResume",
-              highlight: ks.item
-            }))
-          }), [ss, Cs])
-        }(),
-        function(ss, Cs, ts) {
-          const os = (0, ks.useRef)(null);
-          (0, ks.useEffect)((() => {
-            if (null === ts || null === ss || null === Cs || os.current === ts) return;
-            os.current = ts;
-            const ks = ss.packs[0].pack;
-            switch (ts.show) {
-              case "popup":
-                (0, Fs.q)(Cs), is(ss);
-                break;
-              case "store":
-                (0, Vs.m)({
-                  mode: "self",
-                  source: "newPlayerDeal"
-                });
-                break;
-              case "resume":
-                (0, Vs.m)({
-                  mode: "self",
-                  source: "loginResume",
-                  highlight: ks.packageId
-                });
-                break;
-              case "bought":
-                (0, Vs.m)({
-                  mode: "self",
-                  source: "newPlayerDeal"
-                }), (0, Fs.p)(Cs), (0, gs.c)(ks.gems);
-                break;
-              case "gift":
-                (0, Vs.m)({
-                  mode: "gift",
-                  source: "newPlayerDeal",
-                  giftRecipientName: "Friend"
-                });
-                break;
-              case "notNew":
-                (0, as.i)()
-            }
-          }), [ts, ss, Cs])
-        }(Os, Ps, ts), null
+      }), [bb, Lb]), (0, Yb.useEffect)((() => {
+        Sb <= 0 || rb <= 0 || Hb.current.resize(Sb, rb)
+      }), [Sb, rb]), (0, Yb.useEffect)((() => {
+        Hb.current.show(Qb)
+      }), [Qb])
     }
   },
-  36621: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => fs,
-      f: () => Ts
+  56758: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => wb,
+      e: () => Fb,
+      f: () => fb
     });
-    ts(36624);
-    var ks = ts(49),
-      os = ts(1325),
-      Es = ts.n(os),
-      Ps = ts(1428),
-      Os = ts(1766),
-      zs = ts(4093),
-      hs = ts(1679),
-      ps = ts(3790),
-      xs = ts(4884),
-      Ds = ts(3435),
-      qs = ts(1516);
+    var Yb = Qb(40692),
+      Vb = Qb(42316);
 
-    function fs(ss) {
-      let {
-        endsAt: Cs,
-        className: ts,
-        children: ks
-      } = ss;
-      return (0, qs.jsxs)("span", {
-        className: Es()("NewPlayerDealClock", ts),
-        children: [(0, qs.jsx)(hs.c, {
-          name: "hourglass"
-        }), (0, qs.jsx)(zs.g, {
-          toTime: Cs
-        }), ks]
-      })
+    function Hb(bb, Lb) {
+      let [Qb, Yb, Vb] = bb;
+      return [0, .5, 1].map((bb => ({
+        timeFraction: bb,
+        rotation: {
+          AV: "catmull-rom-spline",
+          point: [Qb, Yb, Vb + (.5 === bb ? Lb : 0)]
+        }
+      })))
     }
 
-    function Hs(ss) {
-      let {
-        offered: Cs,
-        needsLogin: ts,
-        busy: ks,
-        highlight: os,
-        lit: zs,
-        onBuy: hs
-      } = ss;
-      const {
-        t: fs
-      } = (0, Ps.F)(), {
-        pack: Hs
-      } = Cs, Ts = (0, xs.f)(Cs.package);
-      return (0, qs.jsxs)("div", {
-        className: Es()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: os
-        }),
-        children: [(0, qs.jsxs)("div", {
-          className: "NewPlayerDealPackArt",
-          children: [zs && (0, qs.jsxs)("span", {
-            className: "NewPlayerDealPackLight",
-            "aria-hidden": !0,
-            children: [(0, qs.jsx)("span", {
-              className: "NewPlayerDealPackRays"
-            }), (0, qs.jsx)("i", {
-              className: "NewPlayerDealPackSparkle"
-            }), (0, qs.jsx)("i", {
-              className: "NewPlayerDealPackSparkle"
-            }), (0, qs.jsx)("i", {
-              className: "NewPlayerDealPackSparkle"
-            })]
-          }), (0, qs.jsx)("img", {
-            src: Ds.c[Cs.tier],
-            alt: "",
-            draggable: !1
-          }), (0, qs.jsx)("span", {
-            className: "NewPlayerDealTag",
-            children: fs("newPlayerDeal:tag")
-          })]
-        }), (0, qs.jsxs)("div", {
-          className: "NewPlayerDealPackText",
-          children: [(0, qs.jsx)(ps.b, {
-            className: "NewPlayerDealPackAmount",
-            amount: Hs.gems
-          }), (0, qs.jsx)("span", {
-            className: "NewPlayerDealSplit",
-            children: fs("newPlayerDeal:split", {
-              usual: Hs.usualGems.toLocaleString(),
-              bonus: (Hs.gems - Hs.usualGems).toLocaleString()
-            })
-          })]
-        }), (0, qs.jsx)(Os.h, {
-          className: "NewPlayerDealBuy",
-          loading: ks,
-          onClick: hs,
-          ariaLabel: fs("newPlayerDeal:buyLabel", {
-            amount: Hs.gems.toLocaleString(),
-            price: Ts
-          }),
-          children: fs(ts ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: Ts
-          })
-        })]
-      })
-    }
-
-    function Ts(ss) {
-      let {
-        view: Cs,
-        needsLogin: ts,
-        busy: os,
-        highlight: Os,
-        lit: zs = !1,
-        limitBelow: hs = !0,
-        onBuy: ps
-      } = ss;
-      const {
-        t: xs
-      } = (0, Ps.F)();
-      return (0, qs.jsxs)("div", {
-        className: Es()("NewPlayerDealPacks", Cs.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [Cs.packs.map(((ss, Cs) => (0, qs.jsxs)(ks.Fragment, {
-          children: [Cs > 0 && (0, qs.jsx)("div", {
-            className: "NewPlayerDealDivider",
-            "aria-hidden": !0,
-            children: (0, qs.jsx)("i", {})
-          }), (0, qs.jsx)(Hs, {
-            offered: ss,
-            needsLogin: ts,
-            busy: os,
-            highlight: Os === ss.pack.packageId,
-            lit: zs,
-            onBuy: () => {
-              ps(ss)
-            }
-          })]
-        }, ss.pack.packageId))), hs && (0, qs.jsx)("div", {
-          className: "NewPlayerDealUnder",
-          children: (0, qs.jsx)("span", {
-            className: "NewPlayerDealLimit",
-            children: xs("newPlayerDeal:limit")
-          })
-        })]
-      })
-    }
-  },
-  36627: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => us,
-      d: () => vs
-    });
-    ts(36624);
-    var ks = ts(4873),
-      os = ts(1803),
-      Es = ts(4862),
-      Ps = ts(4839),
-      Os = ts(4345),
-      zs = ts(4359),
-      hs = ts(1428),
-      ps = ts(1636),
-      xs = ts(1343),
-      Ds = ts(1766),
-      qs = ts(1679),
-      fs = ts(3790),
-      Hs = ts(4117),
-      Ts = ts(4076),
-      Ms = ts(4081),
-      ws = ts(4085),
-      Xs = ts(1516);
-    const As = new Os.d(zs.getBillingClient, zs.addPurchaseRecordListener);
-
-    function Ss(ss, Cs) {
-      null !== ss && (0, Ts.m)(ss) || ((0, os.reportAnalyticsClick)({
-        id: "store.purchase_done",
-        value: `self:${Cs.pack.packageId}`
-      }), null !== ss && (0, Ts.p)(ss), us(Cs.pack.gems))
-    }
-
-    function us(ss) {
-      ps.NotificationProvider.showCustomPopup({
-        body: Cs => (0, Xs.jsx)(ns, {
-          gems: ss,
-          close: Cs
-        }),
-        middleScreenPopupClassName: "NewPlayerDealAddedPopup",
-        disableExitButton: !0
-      })
-    }
-
-    function ns(ss) {
-      let {
-        gems: Cs,
-        close: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, hs.F)();
-      return (0, Xs.jsxs)("div", {
-        className: "NewPlayerDealAdded",
-        children: [(0, Xs.jsxs)("div", {
-          className: "NewPlayerDealAddedHead",
-          children: [(0, Xs.jsx)(qs.c, {
-            name: "circle-check"
-          }), (0, Xs.jsx)(fs.b, {
-            amount: Cs
-          }), (0, Xs.jsx)("span", {
-            children: ks("newPlayerDeal:added")
-          })]
-        }), (0, Xs.jsx)(Ds.h, {
-          className: "NewPlayerDealAddedOk",
-          onClick: ts,
-          children: ks("general:ok")
-        })]
-      })
-    }
-
-    function vs(ss) {
-      let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
-      const {
-        userContext: ts
-      } = (0, xs.b)(), os = (ss, ts) => {
-        Cs(), (0, Es.b)(ss, ts, {
-          newPlayerDeal: !0
-        })
-      }, {
-        purchaseUnderWay: Os,
-        notice: hs,
-        buy: ps
-      } = (0, Ps.c)(os), Ds = (0, zs.usePageBillingEligible)(ts), qs = (0, Ms.j)(), fs = null === qs ? !Ds : qs.guest && !ts.isLoggedIn();
+    function Sb(bb, Lb, Qb) {
       return {
-        purchaseUnderWay: Os,
-        notice: hs,
-        needsLogin: fs,
-        buyPack: function(Cs, Es) {
-          (0, Ts.u)("new_player_deal.buy", (0, ws.d)(Cs.arm, ss, Es.pack.packageId)), null === qs ? ps(function(ss) {
-            return {
-              sku: ss.pack.packageId,
-              tier: ss.tier,
-              amount: ss.pack.gems,
-              bonusPercent: 0,
-              package: ss.package
-            }
-          }(Es), null, "newPlayerDeal", {
-            followPending: !1
-          }).then((ss => {
-            ! function(ss, Cs, ts) {
-              const os = (0, Ts.d)(Cs);
-              switch (ss.kind) {
-                case "completed":
-                  Ss(os, ts);
-                  break;
-                case "pending":
-                case "blocked":
-                  As.followForPage(ss.intentId, (() => {
-                    Hs.premiumCurrencyWalletStore.refresh(), Ss(os, ts)
-                  }));
-                  break;
-                case "unknownPackage":
-                  (0, Ts.C)(Cs, null);
-                  break;
-                case "failed":
-                  ss.errorKey === ks.e.newPlayerDealUnavailable && (0, Ts.C)(Cs, null)
+        HV: 3200,
+        loop: !0,
+        rV: {
+          Root: {
+            timeline: [0, .5, 1].map((bb => ({
+              timeFraction: bb,
+              position: {
+                AV: "catmull-rom-spline",
+                point: [0, .5 === bb ? .18 : 0, 0]
               }
-            }(ss, ts, Es)
-          })) : fs ? os(Es.pack.packageId, null) : Ss((0, Ts.d)(ts), Es)
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((bb => ({
+              timeFraction: bb,
+              rotation: {
+                AV: "catmull-rom-spline",
+                point: [0, .25 === bb ? .12 : .75 === bb ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: Hb(bb, Qb)
+          },
+          ArmRightMesh: {
+            timeline: Hb(Lb, -Qb)
+          }
         }
       }
     }
+    const rb = Sb([0, 0, 0], [0, 0, 0], .07),
+      fb = (0, Vb.d)((0, Yb.g)(rb), "mobIdle"),
+      mb = Sb([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Ab = Sb([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Fb = (0, Vb.d)((0, Yb.g)(mb), "gunReady"),
+      wb = (0, Vb.d)((0, Yb.g)(Ab), "gunAimed")
   },
-  36624: () => {}
+  36893: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Hb
+    });
+    const Yb = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      Vb = {
+        ...Yb,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      Hb = {
+        player: Yb,
+        store: Vb,
+        showcase: {
+          ...Vb,
+          target: [0, 1.9, 0]
+        }
+      }
+  },
+  42316: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      e: () => Hb
+    });
+    const Yb = new WeakMap;
+
+    function Vb(bb, Lb) {
+      return Yb.set(bb, Lb), bb
+    }
+
+    function Hb(bb) {
+      var Lb;
+      return null !== (Lb = Yb.get(bb)) && void 0 !== Lb ? Lb : null
+    }
+  },
+  36889: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Hb,
+      f: () => mb
+    });
+    var Yb = Qb(1933),
+      Vb = Qb(36893);
+
+    function Hb(bb) {
+      var Lb;
+      return {
+        ...Vb.c.store,
+        yaw: Vb.c.store.yaw + (null !== (Lb = Yb.d[bb].previewYaw) && void 0 !== Lb ? Lb : 0)
+      }
+    }
+
+    function Sb(bb, Lb) {
+      bb instanceof Promise ? bb.then(Lb).catch((bb => {
+        console.error("Couldn't open the preview", bb)
+      })) : Lb(bb)
+    }
+    class rb {
+      constructor(bb) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Sb(bb, (bb => {
+          this.closed ? bb.close() : (this.opened = bb, null !== this.size && bb.resize(this.size.width, this.size.height), null !== this.view && bb.show(this.view))
+        }))
+      }
+      show(bb) {
+        var Lb;
+        this.view = bb, null === (Lb = this.opened) || void 0 === Lb || Lb.show(bb)
+      }
+      resize(bb, Lb) {
+        var Qb;
+        this.size = {
+          width: bb,
+          height: Lb
+        }, null === (Qb = this.opened) || void 0 === Qb || Qb.resize(bb, Lb)
+      }
+      close() {
+        var bb;
+        this.closed = !0, null === (bb = this.opened) || void 0 === bb || bb.close(), this.opened = null
+      }
+    }
+    class fb {
+      constructor(bb) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(bb).then((bb => bb.ready)), Sb(bb, (bb => {
+          if (this.closed) bb.close();
+          else {
+            this.opened = bb, null !== this.size && bb.resize(...this.size);
+            for (const [Lb, Qb] of this.cosmetics) bb.setCosmetic(Lb, Qb);
+            null !== this.armour && bb.setArmour(this.armour), this.still && bb.setStill(!0), this.parked && bb.setParked(!0)
+          }
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var bb, Lb;
+        return null !== (bb = null === (Lb = this.opened) || void 0 === Lb ? void 0 : Lb.isReady()) && void 0 !== bb && bb
+      }
+      setCosmetic(bb, Lb) {
+        var Qb;
+        this.cosmetics.set(bb, Lb), null === (Qb = this.opened) || void 0 === Qb || Qb.setCosmetic(bb, Lb)
+      }
+      setNametag(bb) {
+        var Lb;
+        null === (Lb = this.opened) || void 0 === Lb || Lb.setNametag(bb)
+      }
+      playEmote(bb) {
+        var Lb;
+        null === (Lb = this.opened) || void 0 === Lb || Lb.playEmote(bb)
+      }
+      setArmour(bb) {
+        var Lb;
+        this.armour = bb, null === (Lb = this.opened) || void 0 === Lb || Lb.setArmour(bb)
+      }
+      setParked(bb) {
+        var Lb;
+        this.parked = bb, null === (Lb = this.opened) || void 0 === Lb || Lb.setParked(bb)
+      }
+      setStill(bb) {
+        var Lb;
+        this.still = bb, null === (Lb = this.opened) || void 0 === Lb || Lb.setStill(bb)
+      }
+      setOrbit(bb) {
+        var Lb;
+        null === (Lb = this.opened) || void 0 === Lb || Lb.setOrbit(bb)
+      }
+      resetCamera() {
+        var bb;
+        null === (bb = this.opened) || void 0 === bb || bb.resetCamera()
+      }
+      async untilDrawn(bb) {
+        var Lb;
+        await this.ready, await (null === (Lb = this.opened) || void 0 === Lb ? void 0 : Lb.untilDrawn(bb))
+      }
+      resize() {
+        for (var bb, Lb = arguments.length, Qb = new Array(Lb), Yb = 0; Yb < Lb; Yb++) Qb[Yb] = arguments[Yb];
+        this.size = Qb, null === (bb = this.opened) || void 0 === bb || bb.resize(...Qb)
+      }
+      close() {
+        var bb;
+        this.closed = !0, null === (bb = this.opened) || void 0 === bb || bb.close(), this.opened = null
+      }
+    }
+    const mb = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(bb) {
+        this.host = bb
+      }
+      setDefaultHost(bb) {
+        this.makeDefault = bb
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(bb) {
+        return new rb(this.current().openMob(bb))
+      }
+      openPet(bb) {
+        return new rb(this.current().openPet(bb))
+      }
+      openMobLineup(bb) {
+        return new rb(this.current().openMobLineup(bb))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(bb, Lb) {
+        return new fb(this.current().openCharacter(bb, Lb))
+      }
+    }
+  },
+  36881: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Yb.e,
+      e: () => Yb.f
+    });
+    var Yb = Qb(36889);
+    class Vb {
+      constructor(bb) {
+        this.load = bb, this.loaded = null, this.loading = null
+      }
+      run(bb) {
+        return null !== this.loaded ? bb(this.loaded) : (this.loading ??= this.load().then((bb => (this.loaded = bb, bb)), (bb => {
+          throw this.loading = null, bb
+        })), this.loading.then(bb))
+      }
+    }
+    class Hb {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Vb((() => Promise.all([Qb.e(93), Qb.e(126), Qb.e(298), Qb.e(297), Qb.e(322), Qb.e(323), Qb.e(97), Qb.e(94), Qb.e(98), Qb.e(320), Qb.e(95), Qb.e(96), Qb.e(330), Qb.e(324), Qb.e(329), Qb.e(327), Qb.e(319), Qb.e(348), Qb.e(294), Qb.e(311), Qb.e(325), Qb.e(328), Qb.e(100), Qb.e(285), Qb.e(124), Qb.e(300), Qb.e(227), Qb.e(145), Qb.e(99), Qb.e(191)]).then((() => Qb(45183))))), this.characterScene = new Vb((() => Promise.all([Qb.e(93), Qb.e(126), Qb.e(298), Qb.e(297), Qb.e(322), Qb.e(323), Qb.e(97), Qb.e(94), Qb.e(98), Qb.e(320), Qb.e(95), Qb.e(96), Qb.e(330), Qb.e(324), Qb.e(329), Qb.e(327), Qb.e(319), Qb.e(180), Qb.e(348), Qb.e(294), Qb.e(311), Qb.e(325), Qb.e(328), Qb.e(100), Qb.e(285), Qb.e(124), Qb.e(300), Qb.e(227), Qb.e(273), Qb.e(145), Qb.e(99), Qb.e(312), Qb.e(189)]).then((() => Qb(45288)))))
+      }
+      openMob(bb) {
+        return this.mobScene.run((Lb => Lb.openMobPreview(bb)))
+      }
+      openPet(bb) {
+        return this.mobScene.run((Lb => Lb.openPetPreview(bb)))
+      }
+      openMobLineup(bb) {
+        return this.mobScene.run((Lb => Lb.openMobLineupPreview(bb)))
+      }
+      openCharacter(bb, Lb) {
+        return this.characterScene.run((Qb => Qb.openCharacterPreview(bb, Lb)))
+      }
+    }
+    Yb.f.setDefaultHost((() => new Hb))
+  },
+  57384: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      FrontlineMvpLineup: () => Fb
+    });
+    var Yb = Qb(73),
+      Vb = Qb(1385),
+      Hb = Qb.n(Vb),
+      Sb = Qb(36881),
+      rb = Qb(56758),
+      fb = Qb(56767),
+      mb = Qb(1569);
+
+    function Ab(bb) {
+      return Sb.e.openMobLineup(bb)
+    }
+    const Fb = (0, Yb.memo)((function(bb) {
+      let {
+        players: Lb,
+        className: Qb
+      } = bb;
+      const Vb = (0, Yb.useRef)(null),
+        Sb = (0, Yb.useMemo)((() => Lb.map((bb => {
+          let {
+            cosmetics: Lb,
+            size: Qb,
+            heldGun: Yb
+          } = bb;
+          return {
+            cosmetics: Lb,
+            size: Qb,
+            TE: Yb.name,
+            animation: Yb.aimed ? rb.c : rb.e
+          }
+        }))), [Lb]),
+        Fb = function(bb) {
+          const [Lb, Qb] = (0, Yb.useState)([]);
+          return (0, Yb.useEffect)((() => {
+            Qb(bb.map((() => !1)));
+            const Lb = bb.map(((bb, Lb) => {
+              let {
+                showAfterMs: Yb
+              } = bb;
+              return window.setTimeout((() => {
+                Qb((bb => bb.map(((bb, Qb) => bb || Qb === Lb))))
+              }), Yb)
+            }));
+            return () => {
+              for (const bb of Lb) window.clearTimeout(bb)
+            }
+          }), [bb]), Lb
+        }(Lb),
+        wb = (0, Yb.useMemo)((() => ({
+          figures: Sb,
+          shown: Fb
+        })), [Sb, Fb]);
+      return (0, fb.e)(Vb, Ab, wb), (0, mb.jsx)("div", {
+        className: Hb()("MobPreview", Qb),
+        ref: Vb
+      })
+    }))
+  }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

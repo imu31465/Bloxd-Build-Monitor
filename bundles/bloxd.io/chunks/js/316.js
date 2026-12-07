@@ -1,617 +1,825 @@
 export const id = 316;
 export const ids = [316];
 export const modules = {
-  43689: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Es
+  43670: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => mb
     });
-    var ks = ts(41872),
-      os = ts(40220);
-    class Es {
-      static Instantiate(ss) {
-        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[ss]) return this.RegisteredExternalClasses[ss];
-        const Cs = (0, os.e)(ss);
-        if (Cs) return Cs;
-        ks.e.Warn(ss + " not found, you may have missed an import.");
-        const ts = ss.split(".");
-        let Es = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
-        for (let ks = 0, os = ts.length; ks < os; ks++) Es = Es[ts[ks]];
-        return "function" !== typeof Es ? null : Es
-      }
-    }
-    Es.RegisteredExternalClasses = {}
-  },
-  43492: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os
-    });
-    var ks = ts(43456);
-    class os {
-      static get Now() {
-        return (0, ks.h)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
-      }
-    }
-  },
-  43524: (ss, Cs, ts) => {
-    function ks(ss) {
-      let Cs = 1;
-      do {
-        Cs *= 2
-      } while (Cs < ss);
-      return Cs === ss
+    var Yb = Qb(6334);
+    const Vb = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+
+    function Hb(bb) {
+      return new Promise(((Lb, Qb) => {
+        bb.onsuccess = () => {
+          Lb(bb.result)
+        }, bb.onerror = () => {
+          Qb(bb.error)
+        }
+      }))
     }
 
-    function os(ss, Cs, ts) {
-      return ss * (1 - ts) + Cs * ts
+    function Sb(bb) {
+      return new Promise(((Lb, Qb) => {
+        bb.oncomplete = () => {
+          Lb()
+        }, bb.onerror = () => {
+          Qb(bb.error)
+        }, bb.onabort = () => {
+          var Lb;
+          Qb(null !== (Lb = bb.error) && void 0 !== Lb ? Lb : new Error("IndexedDB transaction aborted"))
+        }
+      }))
     }
 
-    function Es(ss) {
-      const Cs = Ps(ss),
-        ts = Os(ss);
-      return Cs - ss > ss - ts ? ts : Cs
+    function rb(bb) {
+      return IDBKeyRange.bound([bb], [bb, []])
     }
 
-    function Ps(ss) {
-      return ss--, ss |= ss >> 1, ss |= ss >> 2, ss |= ss >> 4, ss |= ss >> 8, ss |= ss >> 16, ++ss
+    function fb(bb, Lb) {
+      return IDBKeyRange.bound([bb, Lb], [bb, Lb, []])
     }
-
-    function Os(ss) {
-      return ss |= ss >> 1, ss |= ss >> 2, ss |= ss >> 4, ss |= ss >> 8, (ss |= ss >> 16) - (ss >> 1)
-    }
-
-    function zs(ss, Cs) {
-      let ts;
-      switch (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2) {
-        case 1:
-          ts = Os(ss);
-          break;
-        case 2:
-          ts = Es(ss);
-          break;
-        default:
-          ts = Ps(ss)
+    class mb {
+      constructor() {
+        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
       }
-      return Math.min(ts, Cs)
-    }
-    ts.d(Cs, {
-      c: () => Os,
-      e: () => zs,
-      h: () => ks,
-      i: () => os,
-      k: () => Es
-    })
-  },
-  43686: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Xs,
-      g: () => Ss,
-      h: () => Ms,
-      i: () => ws
-    });
-    var ks, os = ts(40199),
-      Es = ts(43456),
-      Ps = ts(41872),
-      Os = ts(41868),
-      zs = ts(43492),
-      hs = ts(43468),
-      ps = ts(43640),
-      xs = ts(40194),
-      Ds = ts(43632),
-      qs = ts(43478),
-      fs = ts(43689),
-      Hs = ts(40984),
-      Ts = ts(43524);
-    class Ms {
-      static get BaseUrl() {
-        return Ds.i.BaseUrl
+      get working() {
+        return !this.failed
       }
-      static set BaseUrl(ss) {
-        Ds.i.BaseUrl = ss
+      static get supported() {
+        try {
+          return "undefined" !== typeof indexedDB
+        } catch {
+          return !1
+        }
       }
-      static get CleanUrl() {
-        return Ds.i.CleanUrl
+      putRecording(bb) {
+        this.write(["recordings"], (Lb => {
+          Lb.objectStore("recordings").put(bb)
+        }))
       }
-      static set CleanUrl(ss) {
-        Ds.i.CleanUrl = ss
+      putVideoSequence(bb, Lb, Qb) {
+        this.write(["recordings", "videoSequences"], (Yb => {
+          Yb.objectStore("recordings").put(bb), Yb.objectStore("videoSequences").put({
+            recordingId: bb.recordingId,
+            segmentId: Lb,
+            sequence: Qb
+          })
+        }))
       }
-      static IsAbsoluteUrl(ss) {
-        return 0 === ss.indexOf("//") || -1 !== ss.indexOf("://") && (-1 !== ss.indexOf(".") && (-1 !== ss.indexOf("/") && (!(ss.indexOf(":") > ss.indexOf("/")) && (ss.indexOf("://") < ss.indexOf(".") || (0 === ss.indexOf("data:") || 0 === ss.indexOf("blob:"))))))
+      appendVideo(bb, Lb) {
+        this.write(["videoHeaders", "videoChunks"], (Qb => {
+          Qb.objectStore("videoHeaders").put(bb);
+          const Yb = Qb.objectStore("videoChunks");
+          for (const bb of Lb) Yb.put(bb)
+        }))
       }
-      static set ScriptBaseUrl(ss) {
-        Ds.i.ScriptBaseUrl = ss
+      putVideoProgress(bb, Lb) {
+        this.write(["videoProgress", "videoChunks"], (Qb => {
+          if (Qb.objectStore("videoProgress").put(bb), Lb > 0) {
+            const {
+              recordingId: Yb,
+              segmentId: Vb
+            } = bb;
+            Qb.objectStore("videoChunks").delete(IDBKeyRange.bound([Yb, Vb, 0], [Yb, Vb, Lb], !1, !0))
+          }
+        }))
       }
-      static get ScriptBaseUrl() {
-        return Ds.i.ScriptBaseUrl
+      removeVideoChunks(bb, Lb) {
+        this.write(["videoChunks"], (Qb => {
+          Qb.objectStore("videoChunks").delete(fb(bb, Lb))
+        }))
       }
-      static set CDNBaseUrl(ss) {
-        ks.ScriptBaseUrl = ss, ks.AssetBaseUrl = ss
+      removeVideo(bb, Lb) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (Qb => {
+          Qb.objectStore("videoHeaders").delete([bb, Lb]), Qb.objectStore("videoChunks").delete(fb(bb, Lb)), Qb.objectStore("videoSequences").delete([bb, Lb]), Qb.objectStore("videoProgress").delete([bb, Lb])
+        }))
       }
-      static set ScriptPreprocessUrl(ss) {
-        Ds.i.ScriptPreprocessUrl = ss
+      putTelemetry(bb) {
+        this.write(["telemetry"], (Lb => {
+          Lb.objectStore("telemetry").put(bb)
+        }))
       }
-      static get ScriptPreprocessUrl() {
-        return Ds.i.ScriptPreprocessUrl
+      removeTelemetry(bb, Lb) {
+        this.write(["telemetry"], (Qb => {
+          Qb.objectStore("telemetry").delete([bb, Lb])
+        }))
       }
-      static get DefaultRetryStrategy() {
-        return Ds.i.DefaultRetryStrategy
+      putDom(bb) {
+        this.write(["dom"], (Lb => {
+          Lb.objectStore("dom").put(bb)
+        }))
       }
-      static set DefaultRetryStrategy(ss) {
-        Ds.i.DefaultRetryStrategy = ss
-      }
-      static get CorsBehavior() {
-        return Ds.i.CorsBehavior
-      }
-      static set CorsBehavior(ss) {
-        Ds.i.CorsBehavior = ss
-      }
-      static get UseFallbackTexture() {
-        return xs.e.UseFallbackTexture
-      }
-      static set UseFallbackTexture(ss) {
-        xs.e.UseFallbackTexture = ss
-      }
-      static get RegisteredExternalClasses() {
-        return fs.c.RegisteredExternalClasses
-      }
-      static set RegisteredExternalClasses(ss) {
-        fs.c.RegisteredExternalClasses = ss
-      }
-      static get fallbackTexture() {
-        return xs.e.FallbackTexture
-      }
-      static set fallbackTexture(ss) {
-        xs.e.FallbackTexture = ss
-      }
-      static FetchToRef(ss, Cs, ts, ks, os, Es) {
-        const Ps = 4 * ((Math.abs(ss) * ts % ts | 0) + (Math.abs(Cs) * ks % ks | 0) * ts);
-        Es.r = os[Ps] / 255, Es.g = os[Ps + 1] / 255, Es.b = os[Ps + 2] / 255, Es.a = os[Ps + 3] / 255
-      }
-      static Mix(ss, Cs, ts) {
-        return 0
-      }
-      static Instantiate(ss) {
-        return fs.c.Instantiate(ss)
-      }
-      static SetImmediate(ss) {
-        qs.b.SetImmediate(ss)
-      }
-      static IsExponentOfTwo(ss) {
-        return !0
-      }
-      static FloatRound(ss) {
-        return Math.fround(ss)
-      }
-      static GetFilename(ss) {
-        const Cs = ss.lastIndexOf("/");
-        return Cs < 0 ? ss : ss.substring(Cs + 1)
-      }
-      static GetFolderPath(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const ts = ss.lastIndexOf("/");
-        return ts < 0 ? Cs ? ss : "" : ss.substring(0, ts + 1)
-      }
-      static ToDegrees(ss) {
-        return 180 * ss / Math.PI
-      }
-      static ToRadians(ss) {
-        return ss * Math.PI / 180
-      }
-      static SmoothAngleChange(ss, Cs) {
-        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
-        const ks = this.ToRadians(ss),
-          os = this.ToRadians(Cs);
-        return this.ToDegrees(Math.atan2((1 - ts) * Math.sin(os) + ts * Math.sin(ks), (1 - ts) * Math.cos(os) + ts * Math.cos(ks)))
-      }
-      static MakeArray(ss, Cs) {
-        return !0 === Cs || void 0 !== ss && null != ss ? Array.isArray(ss) ? ss : [ss] : null
-      }
-      static GetPointerPrefix(ss) {
-        return (0, Es.h)() && !window.PointerEvent ? "mouse" : "pointer"
-      }
-      static SetCorsBehavior(ss, Cs) {
-        (0, Ds.z)(ss, Cs)
-      }
-      static SetReferrerPolicyBehavior(ss, Cs) {
-        Cs.referrerPolicy = ss
-      }
-      static get PreprocessUrl() {
-        return Ds.i.PreprocessUrl
-      }
-      static set PreprocessUrl(ss) {
-        Ds.i.PreprocessUrl = ss
-      }
-      static LoadImage(ss, Cs, ts, ks, os, Es) {
-        return (0, Ds.q)(ss, Cs, ts, ks, os, Es)
-      }
-      static LoadFile(ss, Cs, ts, ks, os, Es) {
-        return (0, Ds.n)(ss, Cs, ts, ks, os, Es)
-      }
-      static async LoadFileAsync(ss) {
-        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return await new Promise(((ts, ks) => {
-          (0, Ds.n)(ss, (ss => {
-            ts(ss)
-          }), void 0, void 0, Cs, ((ss, Cs) => {
-            ks(Cs)
+      queueDom(bb, Lb, Qb) {
+        this.write(["recordings", "dom", "domTail"], (Yb => {
+          Yb.objectStore("recordings").put(bb), Yb.objectStore("dom").put(Lb), Yb.objectStore("domTail").delete(fb(Lb.recordingId, Qb))
+        }), (Yb => {
+          console.warn(`Session replay couldn't journal page recording chunk ${Lb.sequence}; a closing tab may lose it.`, Yb), this.write(["recordings", "domTail"], (Yb => {
+            Yb.objectStore("recordings").put(bb), Yb.objectStore("domTail").delete(fb(Lb.recordingId, Qb))
           }))
         }))
       }
-      static GetAssetUrl(ss) {
-        if (!ss) return "";
-        if (ks.AssetBaseUrl && ss.startsWith(ks._DefaultAssetsUrl)) {
-          const Cs = ks.AssetBaseUrl.endsWith("/") ? ks.AssetBaseUrl.slice(0, -1) : ks.AssetBaseUrl;
-          return ss.replace(ks._DefaultAssetsUrl, Cs)
-        }
-        return ss
+      putDomTail(bb) {
+        this.tailRecordings.add(bb.recordingId), this.write(["domTail"], (Lb => {
+          Lb.objectStore("domTail").put(bb)
+        }))
       }
-      static GetBabylonScriptURL(ss, Cs) {
-        if (!ss) return "";
-        if (ss.startsWith(ks._DefaultCdnUrl))
-          if (ks.ScriptBaseUrl) {
-            const Cs = ks.ScriptBaseUrl.endsWith("/") ? ks.ScriptBaseUrl.slice(0, -1) : ks.ScriptBaseUrl;
-            ss = ss.replace(ks._DefaultCdnUrl, Cs)
-          } else if (ks._CdnVersion) {
-          const Cs = `${ks._DefaultCdnUrl}/v${ks._CdnVersion}`;
-          ss.startsWith(Cs) || (ss = ss.replace(ks._DefaultCdnUrl, Cs))
-        }
-        return ss = ks.ScriptPreprocessUrl(ss), Cs && !ks.IsAbsoluteUrl(ss) && (ss = ks.GetAbsoluteUrl(ss)), ss
+      removeDomTail(bb, Lb) {
+        this.write(["domTail"], (Qb => {
+          Qb.objectStore("domTail").delete(fb(bb, Lb))
+        }))
       }
-      static LoadBabylonScript(ss, Cs, ts, os) {
-        ss = ks.GetBabylonScriptURL(ss), ks.LoadScript(ss, Cs, ts)
+      removeDom(bb, Lb) {
+        this.write(["dom"], (Qb => {
+          Qb.objectStore("dom").delete([bb, Lb])
+        }))
       }
-      static async LoadBabylonScriptAsync(ss) {
-        return ss = ks.GetBabylonScriptURL(ss), await ks.LoadScriptAsync(ss)
+      putTimeline(bb) {
+        this.write(["timeline"], (Lb => {
+          Lb.objectStore("timeline").put(bb)
+        }))
       }
-      static _LoadScriptNative(ss, Cs, ts, os) {
-        if (_native) {
-          if (arguments.length > 4 && void 0 !== arguments[4] && arguments[4]) {
-            const ss = "Loading a script as an ES module is not supported in Babylon Native";
-            return void ts?.(ss, new Error(ss))
-          }
-          ks.LoadFile(ss, (ss => {
-            try {
-              Function(ss).apply(null), Cs && Cs()
-            } catch (ks) {
-              ts && ts("LoadScript Error", ks)
+      removeTimeline(bb, Lb) {
+        0 !== Lb.length && this.write(["timeline"], (Qb => {
+          const Yb = Qb.objectStore("timeline");
+          for (const Vb of Lb) Yb.delete([bb, Vb])
+        }))
+      }
+      async listRecordings() {
+        const bb = await this.open();
+        return await Hb(bb.transaction("recordings", "readonly").objectStore("recordings").getAll())
+      }
+      async read(bb) {
+        const Lb = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          Qb = rb(bb.recordingId),
+          Yb = bb => Hb(Lb.objectStore(bb).getAll(Qb)),
+          [Vb, Sb, fb, mb, Ab, Fb, wb, Xb] = await Promise.all([Yb("videoHeaders"), Yb("videoChunks"), Yb("videoSequences"), Yb("videoProgress"), Yb("telemetry"), Yb("dom"), Yb("domTail"), Yb("timeline")]);
+        return {
+          recording: bb,
+          telemetry: Ab,
+          dom: Fb,
+          domTails: wb,
+          timeline: Xb,
+          video: Vb.map((bb => {
+            var Lb, Qb, Yb;
+            return {
+              header: bb,
+              sequence: null !== (Lb = null === (Qb = fb.find((Lb => Lb.segmentId === bb.segmentId))) || void 0 === Qb ? void 0 : Qb.sequence) && void 0 !== Lb ? Lb : null,
+              progress: null !== (Yb = mb.find((Lb => Lb.segmentId === bb.segmentId))) && void 0 !== Yb ? Yb : null,
+              chunks: Sb.filter((Lb => Lb.segmentId === bb.segmentId))
             }
-          }), void 0, void 0, !1, ((ss, Cs) => {
-            ts && ts("LoadScript Error", Cs)
           }))
         }
       }
-      static _LoadScriptWeb(ss, Cs, ts, ks) {
-        let os = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if ("function" === typeof importScripts) {
+      async deleteRecording(bb) {
+        const Lb = (await this.open()).transaction([...Vb], "readwrite");
+        Lb.objectStore("recordings").delete(bb);
+        for (const Qb of Vb.slice(1)) Lb.objectStore(Qb).delete(rb(bb));
+        await Sb(Lb)
+      }
+      async forgetSent(bb, Lb) {
+        const Qb = (await this.open()).transaction([...Vb], "readwrite"),
+          {
+            recordingId: Yb
+          } = bb;
+        Qb.objectStore("recordings").put(bb);
+        for (const Vb of Lb.videoSegmentIds) Qb.objectStore("videoHeaders").delete([Yb, Vb]), Qb.objectStore("videoChunks").delete(fb(Yb, Vb)), Qb.objectStore("videoSequences").delete([Yb, Vb]), Qb.objectStore("videoProgress").delete([Yb, Vb]);
+        for (const Vb of Lb.telemetrySequences) Qb.objectStore("telemetry").delete([Yb, Vb]);
+        for (const Vb of Lb.domSequences) Qb.objectStore("dom").delete([Yb, Vb]);
+        for (const Vb of Lb.domTailChunks) Qb.objectStore("domTail").delete(fb(Yb, Vb));
+        for (const Vb of Lb.timelineUuids) Qb.objectStore("timeline").delete([Yb, Vb]);
+        await Sb(Qb)
+      }
+      write(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bb => {
+          this.fail(bb)
+        };
+        if (this.failed) return;
+        const Yb = Yb => {
           try {
-            importScripts(ss), Cs && Cs()
-          } catch (zs) {
-            ts?.(`Unable to load script '${ss}' in worker`, zs)
+            var Vb;
+            const Hb = Yb.transaction(bb, "readwrite");
+            Lb(Hb), null === (Vb = Hb.commit) || void 0 === Vb || Vb.call(Hb), Sb(Hb).catch(Qb)
+          } catch (Hb) {
+            Qb(Hb)
           }
-          return
+        };
+        null === this.db ? this.open().then(Yb, (bb => {
+          this.fail(bb)
+        })) : Yb(this.db)
+      }
+      fail(bb) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", bb), this.dropTails())
+      }
+      dropTails() {
+        if (null === this.db || 0 === this.tailRecordings.size) return;
+        const bb = bb => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", bb)
+        };
+        try {
+          const Lb = this.db.transaction(["domTail"], "readwrite");
+          for (const bb of this.tailRecordings) Lb.objectStore("domTail").delete(rb(bb));
+          Sb(Lb).catch(bb)
+        } catch (Lb) {
+          bb(Lb)
         }
-        if (!(0, Es.h)()) return void ts?.(`Cannot load script '${ss}' outside of a window or a worker`);
-        const Ps = document.getElementsByTagName("head")[0],
-          Os = document.createElement("script");
-        os ? (Os.setAttribute("type", "module"), Os.innerText = ss) : (Os.setAttribute("type", "text/javascript"), Os.setAttribute("src", ss)), ks && (Os.id = ks), Os.onload = () => {
-          Cs && Cs()
-        }, Os.onerror = Cs => {
-          ts && ts(`Unable to load script '${ss}'`, Cs)
-        }, Ps.appendChild(Os)
       }
-      static async LoadScriptAsync(ss, Cs) {
-        return await new Promise(((ts, ks) => {
-          this.LoadScript(ss, (() => {
-            ts()
-          }), ((ss, Cs) => {
-            ks(Cs || new Error(ss))
-          }), Cs)
-        }))
-      }
-      static ReadFileAsDataURL(ss, Cs, ts) {
-        const ks = new FileReader,
-          Es = {
-            onCompleteObservable: new os.e,
-            abort: () => ks.abort()
+      open() {
+        return this.opening ??= new Promise(((bb, Lb) => {
+          const Qb = indexedDB.open(Yb.i, 5);
+          Qb.onupgradeneeded = bb => {
+            const Lb = Qb.result;
+            bb.oldVersion < 1 && (Lb.createObjectStore("recordings", {
+              keyPath: "recordingId"
+            }), Lb.createObjectStore("videoHeaders", {
+              keyPath: ["recordingId", "segmentId"]
+            }), Lb.createObjectStore("videoChunks", {
+              keyPath: ["recordingId", "segmentId", "index"]
+            }), Lb.createObjectStore("videoSequences", {
+              keyPath: ["recordingId", "segmentId"]
+            }), Lb.createObjectStore("telemetry", {
+              keyPath: ["recordingId", "sequence"]
+            })), bb.oldVersion < 2 && Lb.createObjectStore("videoProgress", {
+              keyPath: ["recordingId", "segmentId"]
+            }), bb.oldVersion < 3 && Lb.createObjectStore("dom", {
+              keyPath: ["recordingId", "sequence"]
+            }), bb.oldVersion < 4 && Lb.createObjectStore("domTail", {
+              keyPath: ["recordingId", "chunkIndex", "fromChar"]
+            }), Lb.createObjectStore("timeline", {
+              keyPath: ["recordingId", "uuid"]
+            })
           };
-        return ks.onloadend = () => {
-          Es.onCompleteObservable.notifyObservers(Es)
-        }, ks.onload = ss => {
-          Cs(ss.target.result)
-        }, ks.onprogress = ts, ks.readAsDataURL(ss), Es
-      }
-      static ReadFile(ss, Cs, ts, ks, os) {
-        return (0, Ds.r)(ss, Cs, ts, ks, os)
-      }
-      static FileAsURL(ss) {
-        const Cs = new Blob([ss]);
-        return window.URL.createObjectURL(Cs)
-      }
-      static Format(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        return ss.toFixed(Cs)
-      }
-      static DeepCopy(ss, Cs, ts, ks) {
-        Os.c.DeepCopy(ss, Cs, ts, ks)
-      }
-      static IsEmpty(ss) {
-        for (const Cs in ss)
-          if (Object.prototype.hasOwnProperty.call(ss, Cs)) return !1;
-        return !0
-      }
-      static RegisterTopRootEvents(ss, Cs) {
-        for (let ks = 0; ks < Cs.length; ks++) {
-          const os = Cs[ks];
-          ss.addEventListener(os.name, os.handler, !1);
-          try {
-            window.parent && window.parent.addEventListener(os.name, os.handler, !1)
-          } catch (ts) {}
-        }
-      }
-      static UnregisterTopRootEvents(ss, Cs) {
-        for (let ks = 0; ks < Cs.length; ks++) {
-          const os = Cs[ks];
-          ss.removeEventListener(os.name, os.handler);
-          try {
-            ss.parent && ss.parent.removeEventListener(os.name, os.handler)
-          } catch (ts) {}
-        }
-      }
-      static async DumpFramebuffer(ss, Cs, ts, ks) {
-        throw (0, hs.j)("DumpTools")
-      }
-      static DumpData(ss, Cs, ts, ks) {
-        throw (0, hs.j)("DumpTools")
-      }
-      static async DumpDataAsync(ss, Cs, ts) {
-        throw (0, hs.j)("DumpTools")
-      }
-      static _IsOffScreenCanvas(ss) {
-        return void 0 !== ss.convertToBlob
-      }
-      static ToBlob(ss, Cs) {
-        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          os = arguments.length > 3 ? arguments[3] : void 0;
-        ks._IsOffScreenCanvas(ss) || ss.toBlob || (ss.toBlob = function(ss, Cs, ts) {
-          setTimeout((() => {
-            const ks = atob(this.toDataURL(Cs, ts).split(",")[1]),
-              os = ks.length,
-              Es = new Uint8Array(os);
-            for (let ss = 0; ss < os; ss++) Es[ss] = ks.charCodeAt(ss);
-            ss(new Blob([Es]))
-          }))
-        }), ks._IsOffScreenCanvas(ss) ? ss.convertToBlob({
-          type: ts,
-          quality: os
-        }).then((ss => Cs(ss))) : ss.toBlob((function(ss) {
-          Cs(ss)
-        }), ts, os)
-      }
-      static DownloadBlob(ss, Cs) {
-        if ("download" in document.createElement("a")) {
-          if (!Cs) {
-            const ss = new Date;
-            Cs = "screenshot_" + ((ss.getFullYear() + "-" + (ss.getMonth() + 1)).slice(2) + "-" + ss.getDate() + "_" + ss.getHours() + "-" + ("0" + ss.getMinutes()).slice(-2)) + ".png"
+          let Vb = !1;
+          Qb.onblocked = () => {
+            Vb = !0, Lb(new Error("An older tab holds the upload journal at an earlier version"))
+          }, Qb.onsuccess = () => {
+            Vb ? Qb.result.close() : (this.db = Qb.result, this.db.onversionchange = () => {
+              var bb;
+              this.dropTails(), null === (bb = this.db) || void 0 === bb || bb.close(), this.db = null, this.opening = null
+            }, bb(Qb.result))
+          }, Qb.onerror = () => {
+            Lb(Qb.error)
           }
-          ks.Download(ss, Cs)
-        } else if (ss && "undefined" !== typeof URL) {
-          const Cs = URL.createObjectURL(ss),
-            ts = window.open("");
-          if (!ts) return;
-          const ks = ts.document.createElement("img");
-          ks.onload = function() {
-            URL.revokeObjectURL(Cs)
-          }, ks.src = Cs, ts.document.body.appendChild(ks)
+        })), this.opening
+      }
+    }
+  },
+  43633: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => fb,
+      g: () => Hb,
+      k: () => rb
+    });
+    var Yb = Qb(43608);
+    const Vb = new TextEncoder;
+
+    function Hb(bb, Lb) {
+      return new Blob([Vb.encode(`${JSON.stringify(bb)}\n`), Lb], {
+        type: "text/plain"
+      })
+    }
+    class Sb {
+      constructor(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = bb, this.relay = Lb, this.nowMs = Qb, this.refused = !1, this.skipUntilMs = 0
+      }
+      async send(bb, Lb, Qb, Vb, Sb) {
+        if (this.goesDirect(Lb, Qb)) return null;
+        const rb = Hb({
+            token: this.token,
+            contentType: Qb,
+            target: bb
+          }, Lb),
+          fb = {
+            method: "POST",
+            headers: {
+              "Content-Type": "text/plain"
+            },
+            body: rb,
+            signal: Vb
+          };
+        let mb;
+        try {
+          const bb = Lb.byteLength <= Yb.e ? await Yb.i.fetch(this.relay.url, fb, rb.size, Qb) : await fetch(this.relay.url, fb);
+          if (!bb.ok) throw new Error(`HTTP ${bb.status}`);
+          if (mb = await bb.json(), "refused" !== mb.outcome && ("forwarded" !== mb.outcome || !Number.isInteger(mb.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(mb)}`)
+        } catch (Ab) {
+          if (!0 === (null === Sb || void 0 === Sb ? void 0 : Sb.aborted)) throw Ab;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Ab), this.skipUntilMs = this.nowMs() + 12e4, null
+        }
+        return "refused" === mb.outcome ? (console.info(`Session replay's part joiner refused to relay (${mb.reason}); uploading straight to storage.`), this.refused = !0, null) : mb.status
+      }
+      beacon(bb, Lb, Qb, Yb) {
+        if (this.goesDirect(Lb, Qb)) return null;
+        const Vb = Hb({
+          token: this.token,
+          contentType: Qb,
+          target: bb
+        }, Lb);
+        return Yb.sendUploadBeacon(this.relay.url, Vb, Vb.size)
+      }
+      goesDirect(bb, Lb) {
+        return this.refused || this.nowMs() < this.skipUntilMs || bb.byteLength > this.relay.maxBytes || "video/mp4" === Lb
+      }
+    }
+
+    function rb(bb) {
+      return void 0 === (null === bb || void 0 === bb ? void 0 : bb.relay) ? null : new Sb(bb.token, bb.relay)
+    }
+    class fb {
+      constructor() {
+        this.relays = new Map
+      }
+      for (bb) {
+        let Lb = this.relays.get(bb.recordingId);
+        return void 0 === Lb && (Lb = rb(bb.partJoiner), this.relays.set(bb.recordingId, Lb)), Lb
+      }
+    }
+  },
+  43647: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Gb,
+      e: () => Xb,
+      f: () => fb
+    });
+    var Yb = Qb(43608),
+      Vb = Qb(1497),
+      Hb = Qb(43642);
+    const Sb = 1024;
+
+    function rb(bb) {
+      return 6e4 + Math.ceil(bb / 16384 * 1e3)
+    }
+
+    function fb(bb, Lb, Qb) {
+      const Vb = new FormData;
+      let Hb = Lb.byteLength + Sb;
+      for (const [Sb, rb] of Object.entries(bb.fields)) Vb.append(Sb, rb), Hb += (0, Yb.k)(Sb) + (0, Yb.k)(rb);
+      return Vb.append("file", new Blob([Lb], {
+        type: Qb
+      })), {
+        form: Vb,
+        byteLength: Hb
+      }
+    }
+
+    function mb(bb, Lb, Qb) {
+      return new Hb.d(`Segment ${bb} failed with ${Lb}${null===Qb?"":` (${Qb})`}`, Lb, Qb)
+    }
+
+    function Ab(bb) {
+      if (bb < 200 || bb > 299) throw mb("POST", bb, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    }
+
+    function Fb(bb, Lb) {
+      if ((bb < 200 || bb > 299) && (!Lb || 412 !== bb)) throw mb("PUT", bb, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    }
+    async function wb(bb) {
+      var Lb, Qb;
+      if (bb.ok) return null;
+      let Yb;
+      try {
+        Yb = await bb.text()
+      } catch (Vb) {
+        return console.warn("Session replay couldn't read storage's error answer", Vb), null
+      }
+      return null !== (Lb = null === (Qb = /<Code>([^<]+)<\/Code>/.exec(Yb)) || void 0 === Qb ? void 0 : Qb[1]) && void 0 !== Lb ? Lb : null
+    }
+    class Xb {
+      constructor(bb) {
+        var Lb;
+        let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = bb, this.deadline = void 0, this.relay = void 0, this.deadline = Qb.deadline, this.relay = null !== (Lb = Qb.relay) && void 0 !== Lb ? Lb : null
+      }
+      requestPutUrl(bb) {
+        return this.presign(bb)
+      }
+      requestPostTargets(bb) {
+        return this.presign(bb)
+      }
+      async presign(bb) {
+        const Lb = await fetch(this.segmentUploadUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify(bb),
+          signal: this.signal(6e4)
+        });
+        if (!Lb.ok) throw new Hb.d(`Segment presign failed with ${Lb.status}`, Lb.status);
+        return await Lb.json()
+      }
+      async put(bb, Lb, Qb, Vb) {
+        const Hb = await this.sendThroughRelay({
+          method: "PUT",
+          url: bb,
+          ifNoneMatch: Vb
+        }, Lb, Qb);
+        if (null !== Hb) return void Fb(Hb, Vb);
+        const Sb = {
+            method: "PUT",
+            headers: {
+              "Content-Type": Qb,
+              ...Vb ? {
+                "If-None-Match": "*"
+              } : {}
+            },
+            body: Lb,
+            signal: this.signal(rb(Lb.byteLength))
+          },
+          fb = Lb.byteLength <= Yb.e ? await Yb.i.fetch(bb, Sb, Lb.byteLength, Qb) : await fetch(bb, Sb);
+        Fb(fb.status, Vb, await wb(fb))
+      }
+      async post(bb, Lb, Qb) {
+        const Vb = await this.sendThroughRelay({
+          method: "POST",
+          url: bb.url,
+          fields: bb.fields
+        }, Lb, Qb);
+        if (null !== Vb) return void Ab(Vb);
+        const {
+          form: Hb,
+          byteLength: Sb
+        } = fb(bb, Lb, Qb), mb = {
+          method: "POST",
+          body: Hb,
+          signal: this.signal(rb(Sb))
+        }, Fb = Sb <= Yb.e ? await Yb.i.fetch(bb.url, mb, Sb, Qb) : await fetch(bb.url, mb);
+        Ab(Fb.status, await wb(Fb))
+      }
+      async sendThroughRelay(bb, Lb, Qb) {
+        return null === this.relay ? null : await this.relay.send(bb, Lb, Qb, this.signal(rb(Lb.byteLength)), this.deadline)
+      }
+      signal(bb) {
+        const Lb = (0, Vb.w)(bb);
+        return void 0 === this.deadline ? Lb : (0, Vb.n)([this.deadline, Lb])
+      }
+    }
+    class Gb {
+      async requestPutUrl(bb) {
+        return {
+          uploadUrl: "",
+          ifNoneMatch: !1
         }
       }
-      static EncodeScreenshotCanvasData(ss, Cs) {
-        let ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          os = arguments.length > 3 ? arguments[3] : void 0,
-          Es = arguments.length > 4 ? arguments[4] : void 0;
-        if ("string" !== typeof os && Cs) {
-          if (Cs) {
-            if (ks._IsOffScreenCanvas(ss)) return void ss.convertToBlob({
-              type: ts,
-              quality: Es
-            }).then((ss => {
-              const ts = new FileReader;
-              ts.readAsDataURL(ss), ts.onloadend = () => {
-                const ss = ts.result;
-                Cs(ss)
-              }
-            }));
-            const os = ss.toDataURL(ts, Es);
-            Cs(os)
-          }
-        } else this.ToBlob(ss, (function(ss) {
-          ss && ks.DownloadBlob(ss, os), Cs && Cs("")
-        }), ts, Es)
-      }
-      static Download(ss, Cs) {
-        if ("undefined" === typeof URL) return;
-        const ts = window.URL.createObjectURL(ss),
-          ks = document.createElement("a");
-        document.body.appendChild(ks), ks.style.display = "none", ks.href = ts, ks.download = Cs, ks.addEventListener("click", (() => {
-          ks.parentElement && ks.parentElement.removeChild(ks)
-        })), ks.click(), window.URL.revokeObjectURL(ts)
-      }
-      static BackCompatCameraNoPreventDefault(ss) {
-        return "boolean" === typeof ss[0] ? ss[0] : "boolean" === typeof ss[1] && ss[1]
-      }
-      static CreateScreenshot(ss, Cs, ts, ks) {
-        throw (0, hs.j)("ScreenshotTools")
-      }
-      static async CreateScreenshotAsync(ss, Cs, ts) {
-        throw (0, hs.j)("ScreenshotTools")
-      }
-      static CreateScreenshotUsingRenderTarget(ss, Cs, ts, ks) {
-        throw (0, hs.j)("ScreenshotTools")
-      }
-      static async CreateScreenshotUsingRenderTargetAsync(ss, Cs, ts) {
-        throw (0, hs.j)("ScreenshotTools")
-      }
-      static RandomId() {
-        return (0, Hs.d)()
-      }
-      static IsBase64(ss) {
-        return (0, Ds.l)(ss)
-      }
-      static DecodeBase64(ss) {
-        return (0, Ds.e)(ss)
-      }
-      static get errorsCount() {
-        return Ps.e.errorsCount
-      }
-      static Log(ss) {
-        Ps.e.Log(ss)
-      }
-      static Warn(ss) {
-        Ps.e.Warn(ss)
-      }
-      static Error(ss) {
-        Ps.e.Error(ss)
-      }
-      static get LogCache() {
-        return Ps.e.LogCache
-      }
-      static ClearLogCache() {
-        Ps.e.ClearLogCache()
-      }
-      static set LogLevels(ss) {
-        Ps.e.LogLevels = ss
-      }
-      static set PerformanceLogLevel(ss) {
-        (ss & ks.PerformanceUserMarkLogLevel) !== ks.PerformanceUserMarkLogLevel ? (ss & ks.PerformanceConsoleLogLevel) !== ks.PerformanceConsoleLogLevel ? (ks.StartPerformanceCounter = ks._StartPerformanceCounterDisabled, ks.EndPerformanceCounter = ks._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), ks.StartPerformanceCounter = ks._StartMarkNative, ks.EndPerformanceCounter = ks._EndMarkNative) : (ks.StartPerformanceCounter = ks._StartPerformanceConsole, ks.EndPerformanceCounter = ks._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), ks.StartPerformanceCounter = ks._StartMarkNative, ks.EndPerformanceCounter = ks._EndMarkNative) : (ks.StartPerformanceCounter = ks._StartUserMark, ks.EndPerformanceCounter = ks._EndUserMark)
-      }
-      static _StartPerformanceCounterDisabled(ss, Cs) {}
-      static _EndPerformanceCounterDisabled(ss, Cs) {}
-      static _StartUserMark(ss) {
-        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!ks._Performance) {
-          if (!(0, Es.h)()) return;
-          ks._Performance = window.performance
-        }
-        Cs && ks._Performance.mark && ks._Performance.mark(ss + "-Begin")
-      }
-      static _EndUserMark(ss) {
-        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && ks._Performance.mark && (ks._Performance.mark(ss + "-End"), ks._Performance.measure(ss, ss + "-Begin", ss + "-End"))
-      }
-      static _StartPerformanceConsole(ss) {
-        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        Cs && (ks._StartUserMark(ss, Cs), console.time && console.time(ss))
-      }
-      static _EndPerformanceConsole(ss) {
-        let Cs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        Cs && (ks._EndUserMark(ss, Cs), console.timeEnd(ss))
-      }
-      static _StartMarkNative(ss) {
-        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.startPerformanceCounter)
-          if (ks._NativePerformanceCounterHandles.has(ss)) ks.Warn(`Performance counter with name ${ss} is already started.`);
-          else {
-            const Cs = _native.startPerformanceCounter(ss);
-            ks._NativePerformanceCounterHandles.set(ss, Cs)
-          }
-      }
-      static _EndMarkNative(ss) {
-        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.endPerformanceCounter) {
-          const Cs = ks._NativePerformanceCounterHandles.get(ss);
-          Cs ? (_native.endPerformanceCounter(Cs), ks._NativePerformanceCounterHandles.delete(ss)) : ks.Warn(`Performance counter with name ${ss} was not started.`)
+      async requestPostTargets(bb) {
+        return {
+          targets: Array.from({
+            length: bb.parts.count
+          }, (() => ({
+            url: "",
+            fields: {}
+          }))),
+          expiresInSecs: 900
         }
       }
-      static get Now() {
-        return zs.b.Now
+      put() {
+        return Promise.resolve()
       }
-      static GetClassName(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ts = null;
-        if (!Cs && ss.getClassName) ts = ss.getClassName();
-        else {
-          if (ss instanceof Object) {
-            ts = (Cs ? ss : Object.getPrototypeOf(ss)).constructor.__bjsclassName__
-          }
-          ts || (ts = typeof ss)
-        }
-        return ts
+      post() {
+        return Promise.resolve()
       }
-      static First(ss, Cs) {
-        for (const ts of ss)
-          if (Cs(ts)) return ts;
-        return null
+    }
+  },
+  43584: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Sb
+    });
+    var Yb = Qb(39088),
+      Vb = Qb.n(Yb);
+
+    function Hb() {
+      return Vb()('(()=>{var bb={16:(bb,Lb,Qb)=>{function Yb(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function Vb(bb){return bb instanceof Uint8Array&&(!Yb()||!Buffer.isBuffer(bb))}function Hb(bb){return bb instanceof ArrayBuffer}function Sb(bb){return!!Yb()&&Buffer.isBuffer(bb)}var rb=Qb(18).b,fb=Qb(22).b,mb="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";Lb.b=function(bb){if(!Vb(bb)&&!Hb(bb)&&!Sb(bb))throw new TypeError(mb);var Lb=!1,Qb=!1;Vb(bb)?Lb=!0:Hb(bb)&&(Qb=!0,bb=new Uint8Array(bb));var Yb,rb,Ab,Fb=new fb(bb),wb=Fb.maxCompressedLength();if(Lb?(Yb=new Uint8Array(wb),Ab=Fb.compressToBuffer(Yb)):Qb?(Yb=new ArrayBuffer(wb),rb=new Uint8Array(Yb),Ab=Fb.compressToBuffer(rb)):(Yb=Buffer.alloc(wb),Ab=Fb.compressToBuffer(Yb)),!Yb.slice){var Xb=new Uint8Array(Array.prototype.slice.call(Yb,0,Ab));if(Lb)return Xb;if(Qb)return Xb.buffer;throw new Error("Not implemented")}return Yb.slice(0,Ab)}},22:(bb,Lb)=>{var Qb=new Array(15);function Yb(bb,Lb){return 506832829*bb>>>Lb}function Vb(bb,Lb){return bb[Lb]+(bb[Lb+1]<<8)+(bb[Lb+2]<<16)+(bb[Lb+3]<<24)}function Hb(bb,Lb,Qb){return bb[Lb]===bb[Qb]&&bb[Lb+1]===bb[Qb+1]&&bb[Lb+2]===bb[Qb+2]&&bb[Lb+3]===bb[Qb+3]}function Sb(bb,Lb,Qb,Yb,Vb){return Qb<=60?(Yb[Vb]=Qb-1<<2,Vb+=1):Qb<256?(Yb[Vb]=240,Yb[Vb+1]=Qb-1,Vb+=2):(Yb[Vb]=244,Yb[Vb+1]=Qb-1&255,Yb[Vb+2]=Qb-1>>>8,Vb+=3),function(bb,Lb,Qb,Yb,Vb){var Hb;for(Hb=0;Hb<Vb;Hb++)Qb[Yb+Hb]=bb[Lb+Hb]}(bb,Lb,Yb,Vb,Qb),Vb+Qb}function rb(bb,Lb,Qb,Yb){return Yb<12&&Qb<2048?(bb[Lb]=1+(Yb-4<<2)+(Qb>>>8<<5),bb[Lb+1]=255&Qb,Lb+2):(bb[Lb]=2+(Yb-1<<2),bb[Lb+1]=255&Qb,bb[Lb+2]=Qb>>>8,Lb+3)}function fb(bb,Lb,Qb,Yb){for(;Yb>=68;)Lb=rb(bb,Lb,Qb,64),Yb-=64;return Yb>64&&(Lb=rb(bb,Lb,Qb,60),Yb-=60),rb(bb,Lb,Qb,Yb)}function mb(bb,Lb,rb,mb,Ab){for(var Fb=1;1<<Fb<=rb&&Fb<=14;)Fb+=1;var wb=32-(Fb-=1);"undefined"===typeof Qb[Fb]&&(Qb[Fb]=new Uint16Array(1<<Fb));var Xb,Gb=Qb[Fb];for(Xb=0;Xb<Gb.length;Xb++)Gb[Xb]=0;var Tb,kb,ib,ab,lb,Nb,sb,xb,zb,Pb,gb=Lb+rb,Jb=Lb,eb=Lb,Kb=!0;if(rb>=15)for(Tb=gb-15,ib=Yb(Vb(bb,Lb+=1),wb);Kb;){Nb=32,ab=Lb;do{if(kb=ib,sb=Nb>>>5,Nb+=1,ab=(Lb=ab)+sb,Lb>Tb){Kb=!1;break}ib=Yb(Vb(bb,ab),wb),lb=Jb+Gb[kb],Gb[kb]=Lb-Jb}while(!Hb(bb,Lb,lb));if(!Kb)break;Ab=Sb(bb,eb,Lb-eb,mb,Ab);do{for(xb=Lb,zb=4;Lb+zb<gb&&bb[Lb+zb]===bb[lb+zb];)zb+=1;if(Lb+=zb,Ab=fb(mb,Ab,xb-lb,zb),eb=Lb,Lb>=Tb){Kb=!1;break}Gb[Yb(Vb(bb,Lb-1),wb)]=Lb-1-Jb,lb=Jb+Gb[Pb=Yb(Vb(bb,Lb),wb)],Gb[Pb]=Lb-Jb}while(Hb(bb,Lb,lb));if(!Kb)break;ib=Yb(Vb(bb,Lb+=1),wb)}return eb<gb&&(Ab=Sb(bb,eb,gb-eb,mb,Ab)),Ab}function Ab(bb){this.array=bb}Ab.prototype.maxCompressedLength=function(){var bb=this.array.length;return 32+bb+Math.floor(bb/6)},Ab.prototype.compressToBuffer=function(bb){var Lb,Qb=this.array,Yb=Qb.length,Vb=0,Hb=0;for(Hb=function(bb,Lb,Qb){do{Lb[Qb]=127&bb,(bb>>>=7)>0&&(Lb[Qb]+=128),Qb+=1}while(bb>0);return Qb}(Yb,bb,Hb);Vb<Yb;)Hb=mb(Qb,Vb,Lb=Math.min(Yb-Vb,65536),bb,Hb),Vb+=Lb;return Hb},Lb.b=Ab},18:(bb,Lb)=>{var Qb=[0,255,65535,16777215,4294967295];function Yb(bb,Lb,Qb,Yb,Vb){var Hb;for(Hb=0;Hb<Vb;Hb++)Qb[Yb+Hb]=bb[Lb+Hb]}function Vb(bb,Lb,Qb,Yb){var Vb;for(Vb=0;Vb<Yb;Vb++)bb[Lb+Vb]=bb[Lb-Qb+Vb]}function Hb(bb){this.array=bb,this.pos=0}Hb.prototype.readUncompressedLength=function(){for(var bb,Lb,Qb=0,Yb=0;Yb<32&&this.pos<this.array.length;){if(bb=this.array[this.pos],this.pos+=1,(Lb=127&bb)<<Yb>>>Yb!==Lb)return-1;if(Qb|=Lb<<Yb,bb<128)return Qb;Yb+=7}return-1},Hb.prototype.uncompressToBuffer=function(bb){for(var Lb,Hb,Sb,rb,fb=this.array,mb=fb.length,Ab=this.pos,Fb=0;Ab<fb.length;)if(Lb=fb[Ab],Ab+=1,0===(3&Lb)){if((Hb=1+(Lb>>>2))>60){if(Ab+3>=mb)return!1;Sb=Hb-60,Hb=1+((Hb=fb[Ab]+(fb[Ab+1]<<8)+(fb[Ab+2]<<16)+(fb[Ab+3]<<24))&Qb[Sb]),Ab+=Sb}if(Ab+Hb>mb)return!1;Yb(fb,Ab,bb,Fb,Hb),Ab+=Hb,Fb+=Hb}else{switch(3&Lb){case 1:Hb=4+(Lb>>>2&7),rb=fb[Ab]+(Lb>>>5<<8),Ab+=1;break;case 2:if(Ab+1>=mb)return!1;Hb=1+(Lb>>>2),rb=fb[Ab]+(fb[Ab+1]<<8),Ab+=2;break;case 3:if(Ab+3>=mb)return!1;Hb=1+(Lb>>>2),rb=fb[Ab]+(fb[Ab+1]<<8)+(fb[Ab+2]<<16)+(fb[Ab+3]<<24),Ab+=4}if(0===rb||rb>Fb)return!1;Vb(bb,Fb,rb,Hb),Fb+=Hb}return!0},Lb.b=Hb}},Lb={};var Qb=function Qb(Yb){var Vb=Lb[Yb];if(void 0!==Vb)return Vb.exports;var Hb=Lb[Yb]={exports:{}};return bb[Yb](Hb,Hb.exports,Qb),Hb.exports}(16);function Yb(bb){const Lb=(new TextEncoder).encode(bb);return{bytes:(0,Qb.b)(Lb),inflatedBytes:Lb.byteLength}}const Vb=self;self.onmessage=bb=>{const{id:Lb,text:Qb}=bb.data,Hb={id:Lb,...Yb(Qb)};Vb.postMessage(Hb,[Hb.bytes.buffer])}})();', "Worker", void 0, Qb.p + "replayDomChunk.worker.b45c83c2.worker.js")
+    }
+    class Sb {
+      constructor() {
+        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = bb, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
       }
-      static getFullClassName(ss) {
-        let Cs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          ts = null,
-          ks = null;
-        if (!Cs && ss.getClassName) ts = ss.getClassName();
-        else {
-          if (ss instanceof Object) {
-            const os = Cs ? ss : Object.getPrototypeOf(ss);
-            ts = os.constructor.__bjsclassName__, ks = os.constructor.__bjsmoduleName__
-          }
-          ts || (ts = typeof ss)
-        }
-        return ts ? (null != ks ? ks + "." : "") + ts : null
-      }
-      static async DelayAsync(ss) {
-        await new Promise((Cs => {
-          setTimeout((() => {
-            Cs()
-          }), ss)
+      pack(bb) {
+        return new Promise(((Lb, Qb) => {
+          var Yb;
+          const Vb = null !== (Yb = this.worker) && void 0 !== Yb ? Yb : this.start();
+          if (null === Vb) return void Qb(this.failure);
+          const Hb = this.nextId++;
+          this.waiting.set(Hb, {
+            resolve: Lb,
+            reject: Qb
+          });
+          const Sb = {
+            id: Hb,
+            text: bb
+          };
+          Vb.postMessage(Sb), this.watchdog ??= this.startWatchdog()
         }))
       }
-      static IsSafari() {
-        return !!(0, Es.e)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
+      forgetWaiting() {
+        this.waiting.clear(), this.stopWatchdog()
       }
+      close() {
+        this.fail(new Error("page recording packer closed"))
+      }
+      start() {
+        if (null !== this.failure) return null;
+        try {
+          this.worker = new Hb
+        } catch (bb) {
+          return this.broke(`didn't start: ${String(bb)}`), null
+        }
+        return this.worker.onmessage = bb => {
+          const {
+            id: Lb,
+            bytes: Qb,
+            inflatedBytes: Yb
+          } = bb.data, Vb = this.waiting.get(Lb);
+          this.waiting.delete(Lb), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === Vb || void 0 === Vb || Vb.resolve({
+            bytes: Qb,
+            inflatedBytes: Yb
+          })
+        }, this.worker.onerror = bb => {
+          this.broke(bb.message || "it didn't load")
+        }, this.worker.onmessageerror = () => {
+          this.broke("a reply couldn't be read")
+        }, this.worker
+      }
+      startWatchdog() {
+        const bb = performance.now();
+        return setTimeout((() => {
+          if (!this.rearmed && performance.now() - bb > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
+        }), this.quietMs)
+      }
+      stopWatchdog() {
+        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
+      }
+      broke(bb) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${bb}`), this.fail(new Error(`page recording worker failed: ${bb}`))
+      }
+      fail(bb) {
+        var Lb;
+        this.failure ??= bb, this.stopWatchdog(), null === (Lb = this.worker) || void 0 === Lb || Lb.terminate(), this.worker = null;
+        for (const {
+            reject: Qb
+          }
+          of this.waiting.values()) Qb(bb);
+        this.waiting.clear()
+      }
+    }
+  },
+  43557: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb
+    });
+    var Yb = Qb(43566);
+
+    function Vb(bb) {
+      const Lb = (new TextEncoder).encode(bb);
+      return {
+        bytes: (0, Yb.b)(Lb),
+        inflatedBytes: Lb.byteLength
+      }
+    }
+  },
+  43589: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Hb
+    });
+    const Yb = 20;
+    let Vb = Date.now() - performance.now();
+
+    function Hb() {
+      const bb = performance.now(),
+        Lb = Date.now();
+      return Math.abs(Lb - (bb + Vb)) > Yb && (Vb = Lb - bb), bb + Vb
+    }
+  },
+  43593: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Sb
+    });
+    var Yb = Qb(43597),
+      Vb = Qb(43606),
+      Hb = Qb(1484);
+
+    function Sb() {
+      return {
+        segmentUploadUrl: `${Hb.clientSideServerUrls.indexUrl}${Yb.o}`,
+        manifestUrl: `${Hb.clientSideServerUrls.indexUrl}${Yb.i}`,
+        timeline: {
+          url: `${Hb.clientSideServerUrls.indexUrl}${Vb.n}`,
+          maxEvents: Vb.h,
+          maxBodyBytes: Vb.d
+        }
+      }
+    }
+  },
+  43608: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb,
+      i: () => Sb,
+      k: () => Hb
+    });
+    var Yb = Qb(2067);
+    const Vb = 32768;
+
+    function Hb(bb) {
+      return (new TextEncoder).encode(bb).byteLength
+    }
+    const Sb = new class {
+      constructor() {
+        this.inFlightBytes = 0, this.inFlightLabels = new Map
+      }
+      async fetch(bb, Lb, Qb, Vb, Hb) {
+        if (this.inFlightBytes + Qb > 49152) return await fetch(bb, Lb);
+        this.inFlightBytes += Qb, this.countLabel(Vb, 1), null === Hb || void 0 === Hb || Hb(!0);
+        const Sb = () => {
+          this.inFlightBytes -= Qb, this.countLabel(Vb, -1)
+        };
+        let rb;
+        try {
+          rb = await fetch(bb, {
+            ...Lb,
+            keepalive: !0
+          })
+        } catch (mb) {
+          var fb;
+          if (Sb(), null !== (fb = Lb.signal) && void 0 !== fb && fb.aborted || (0, Yb.d)()) throw mb;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", mb), null === Hb || void 0 === Hb || Hb(!1), await fetch(bb, Lb)
+        }
+        return Sb(), rb
+      }
+      isInFlight(bb) {
+        var Lb;
+        return (null !== (Lb = this.inFlightLabels.get(bb)) && void 0 !== Lb ? Lb : 0) > 0
+      }
+      sendBeacon(bb, Lb) {
+        const Qb = Hb(Lb);
+        return !(this.inFlightBytes + Qb > 57344) && this.beaconSent(navigator.sendBeacon(bb, new Blob([Lb], {
+          type: "text/plain"
+        })), Qb)
+      }
+      sendUploadBeacon(bb, Lb, Qb) {
+        return !(this.inFlightBytes + Qb > 40960) && this.beaconSent(navigator.sendBeacon(bb, Lb), Qb)
+      }
+      countLabel(bb, Lb) {
+        var Qb;
+        void 0 !== bb && this.inFlightLabels.set(bb, (null !== (Qb = this.inFlightLabels.get(bb)) && void 0 !== Qb ? Qb : 0) + Lb)
+      }
+      beaconSent(bb, Lb) {
+        return bb && (this.inFlightBytes += Lb, setTimeout((() => {
+          this.inFlightBytes -= Lb
+        }), 1e4)), bb
+      }
+    }
+  },
+  43617: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Sb
+    });
+    var Yb = Qb(43608),
+      Vb = Qb(1497);
+    const Hb = 6e4;
+    async function Sb(bb, Lb) {
+      const Qb = JSON.stringify(Lb);
+      try {
+        const Lb = await Yb.i.fetch(bb, {
+          method: "POST",
+          headers: {
+            "Content-Type": "text/plain"
+          },
+          body: Qb,
+          signal: (0, Vb.w)(Hb)
+        }, (0, Yb.k)(Qb));
+        return await async function(bb) {
+          if (!bb.ok) return 413 === bb.status ? "refused" : "retryLater";
+          const Lb = await bb.json();
+          return "rejected" in Lb ? (console.warn(`Session replay manifest refused: ${Lb.reason}`), Lb.retryable ? "retryLater" : "refused") : "uploaded"
+        }(Lb)
+      } catch (Sb) {
+        return console.warn("Session replay manifest upload failed.", Sb), "retryLater"
+      }
+    }
+  },
+  43626: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => rb,
+      h: () => fb
+    });
+    var Yb = Qb(43608);
+    const Vb = 16384,
+      Hb = 100,
+      Sb = (0, Yb.k)(',"domSegments":[]');
+
+    function rb(bb, Lb) {
+      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Vb;
+      const {
+        domSegments: rb,
+        ...fb
+      } = bb.manifest, mb = () => ({
+        ...bb,
+        manifest: {
+          ...fb,
+          videoSegments: [],
+          telemetrySegments: [],
+          games: []
+        },
+        creatorGrants: []
+      }), Ab = (0, Yb.k)(JSON.stringify(mb())), Fb = [];
+      let wb = {
+          request: mb(),
+          items: []
+        },
+        Xb = Ab;
+      const Gb = (bb, Lb) => {
+          var Qb;
+          return "domSegments" === Lb ? null !== (Qb = bb.manifest.domSegments) && void 0 !== Qb ? Qb : [] : "creatorGrants" === Lb ? bb.creatorGrants : bb.manifest[Lb]
+        },
+        Tb = (bb, Lb, Qb) => Qb + (bb.length > 0 ? 1 : "domSegments" === Lb.list ? Sb : 0);
+      for (const Vb of Lb) {
+        const bb = (0, Yb.k)(JSON.stringify(Vb.value));
+        let Lb = Gb(wb.request, Vb.list);
+        wb.items.length > 0 && (Xb + Tb(Lb, Vb, bb) > Qb || Lb.length >= Hb) && (Fb.push(wb), wb = {
+          request: mb(),
+          items: []
+        }, Xb = Ab, Lb = Gb(wb.request, Vb.list)), Xb += Tb(Lb, Vb, bb), "domSegments" === Vb.list && (wb.request.manifest.domSegments = Lb), Lb.push(Vb.value), wb.items.push(Vb)
+      }
+      return Fb.push(wb), Fb
     }
 
-    function ws(ss, Cs) {
-      return ts => {
-        ts.__bjsclassName__ = ss, ts.__bjsmoduleName__ = null != Cs ? Cs : null
+    function fb(bb) {
+      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vb;
+      return rb(bb, function(bb) {
+        var Lb;
+        return [...bb.creatorGrants.map((bb => ({
+          list: "creatorGrants",
+          value: bb
+        }))), ...bb.manifest.games.map((bb => ({
+          list: "games",
+          value: bb
+        }))), ...bb.manifest.videoSegments.map((bb => ({
+          list: "videoSegments",
+          value: bb
+        }))), ...bb.manifest.telemetrySegments.map((bb => ({
+          list: "telemetrySegments",
+          value: bb
+        }))), ...(null !== (Lb = bb.manifest.domSegments) && void 0 !== Lb ? Lb : []).map((bb => ({
+          list: "domSegments",
+          value: bb
+        })))]
+      }(bb), Lb).map((bb => {
+        let {
+          request: Lb
+        } = bb;
+        return Lb
+      }))
+    }
+  },
+  43642: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Yb
+    });
+    class Yb extends Error {
+      constructor(bb, Lb) {
+        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(bb), this.status = Lb, this.storageCode = Qb
       }
     }
-    ks = Ms, Ms.AssetBaseUrl = "", Ms.UseCustomRequestHeaders = !1, Ms.CustomRequestHeaders = ps.e.CustomRequestHeaders, Ms.GetDOMTextContent = Es.c, Ms._DefaultCdnUrl = "https://cdn.babylonjs.com", Ms._CdnVersion = "9.28.0", Ms._DefaultAssetsUrl = "https://assets.babylonjs.com/core", Ms.LoadScript = "undefined" === typeof _native ? ks._LoadScriptWeb : ks._LoadScriptNative, Ms.GetAbsoluteUrl = "object" === typeof document ? ss => {
-      const Cs = document.createElement("a");
-      return Cs.href = ss, Cs.href
-    } : "function" === typeof URL && "object" === typeof location ? ss => new URL(ss, location.origin).href : () => {
-      throw new Error("Unable to get absolute URL. Override BABYLON.Tools.GetAbsoluteUrl to a custom implementation for the current context.")
-    }, Ms.NoneLogLevel = Ps.e.NoneLogLevel, Ms.MessageLogLevel = Ps.e.MessageLogLevel, Ms.WarningLogLevel = Ps.e.WarningLogLevel, Ms.ErrorLogLevel = Ps.e.ErrorLogLevel, Ms.AllLogLevel = Ps.e.AllLogLevel, Ms.IsWindowObjectExist = Es.h, Ms.PerformanceNoneLogLevel = 0, Ms.PerformanceUserMarkLogLevel = 1, Ms.PerformanceConsoleLogLevel = 2, Ms._NativePerformanceCounterHandles = new Map, Ms.StartPerformanceCounter = ks._StartPerformanceCounterDisabled, Ms.EndPerformanceCounter = ks._EndPerformanceCounterDisabled;
-    class Xs {
-      constructor(ss, Cs, ts) {
-        let ks = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.iterations = ss, this.index = ks - 1, this._done = !1, this._fn = Cs, this._successCallback = ts
-      }
-      executeNext() {
-        this._done || (this.index + 1 < this.iterations ? (++this.index, this._fn(this)) : this.breakLoop())
-      }
-      breakLoop() {
-        this._done = !0, this._successCallback()
-      }
-      static Run(ss, Cs, ts) {
-        const ks = new Xs(ss, Cs, ts, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return ks.executeNext(), ks
-      }
-      static SyncAsyncForLoop(ss, Cs, ts, ks, os) {
-        let Es = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        return Xs.Run(Math.ceil(ss / Cs), (ks => {
-          os && os() ? ks.breakLoop() : setTimeout((() => {
-            for (let Es = 0; Es < Cs; ++Es) {
-              const Ps = ks.index * Cs + Es;
-              if (Ps >= ss) break;
-              if (ts(Ps), os && os()) {
-                ks.breakLoop();
-                break
-              }
-            }
-            ks.executeNext()
-          }), Es)
-        }), ks)
-      }
-    }
-    let As = !1;
+  },
+  43606: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      h: () => Hb,
+      j: () => Sb,
+      k: () => rb,
+      n: () => Yb
+    });
+    const Yb = "/index/replay/timeline",
+      Vb = 102400,
+      Hb = 100,
+      Sb = 64,
+      rb = 32768
+  },
+  43597: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => rb,
+      g: () => fb,
+      i: () => Vb,
+      k: () => Hb,
+      o: () => Yb,
+      p: () => Sb
+    });
+    const Yb = "/index/replay/segment-upload-url",
+      Vb = "/index/replay/manifest";
+    const Hb = 65536;
 
-    function Ss() {
-      As || (As = !0, Ms.Mix = Ts.i, Ms.IsExponentOfTwo = Ts.h, xs.e.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
+    function Sb(bb) {
+      return {
+        count: Math.ceil(bb.segmentDurationMs / bb.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * bb.bitrate / 8 * (bb.partDurationMs / 1e3)) + 32768
+      }
     }
+    const rb = 24576,
+      fb = (Math.ceil(rb / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

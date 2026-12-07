@@ -1,370 +1,370 @@
 export const id = 33;
 export const ids = [33];
 export const modules = {
-  6708: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ts,
-      h: () => Ms
+  6861: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => kb,
+      d: () => ib
     });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(49),
-      Ps = ts(1428),
-      Os = ts(6712),
-      zs = ts(2295),
-      hs = ts(3846),
-      ps = ts(6714),
-      xs = ts(1516);
-    const Ds = new WeakMap;
-    let qs = 0;
+    var Yb = Qb(1385),
+      Vb = Qb.n(Yb),
+      Hb = Qb(73),
+      Sb = Qb(1477),
+      rb = Qb(6864),
+      fb = Qb(2367),
+      mb = Qb(3813),
+      Ab = Qb(6870),
+      Fb = Qb(1569);
+    const wb = new WeakMap;
+    let Xb = 0;
 
-    function fs(ss) {
-      let Cs = Ds.get(ss);
-      return void 0 === Cs && (Cs = qs++, Ds.set(ss, Cs)), Cs
+    function Gb(bb) {
+      let Lb = wb.get(bb);
+      return void 0 === Lb && (Lb = Xb++, wb.set(bb, Lb)), Lb
     }
 
-    function Hs(ss) {
+    function Tb(bb) {
       let {
-        piece: Cs
-      } = ss;
-      return "space" === Cs.kind ? (0, xs.jsx)(xs.Fragment, {
-        children: Cs.text
-      }) : (0, xs.jsx)("span", {
+        piece: Lb
+      } = bb;
+      return "space" === Lb.kind ? (0, Fb.jsx)(Fb.Fragment, {
+        children: Lb.text
+      }) : (0, Fb.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${Cs.delayMs}ms`
+          "--word-delay": `${Lb.delayMs}ms`
         },
-        children: (0, xs.jsx)(Os.b, {
-          text: "icon" === Cs.kind ? `[[${Cs.icon}]]` : Cs.text
+        children: (0, Fb.jsx)(rb.e, {
+          text: "icon" === Lb.kind ? `[[${Lb.icon}]]` : Lb.text
         })
       })
     }
 
-    function Ts(ss) {
+    function kb(bb) {
       let {
-        display: Cs
-      } = ss;
+        display: Lb
+      } = bb;
       const {
-        selectedLanguage: ts
-      } = (0, Ps.F)(), ks = (0, Es.useMemo)((() => (0, ps.c)((0, ps.g)(Cs).plan.pieces)), [Cs, ts.code]);
-      return (0, xs.jsxs)("div", {
-        className: os()("Dialogue", {
-          DialogueAnimateIn: !1 !== Cs.animateIn
+        selectedLanguage: Qb
+      } = (0, Sb.F)(), Yb = (0, Hb.useMemo)((() => (0, Ab.e)((0, Ab.h)(Lb).plan.pieces)), [Lb, Qb.code]);
+      return (0, Fb.jsxs)("div", {
+        className: Vb()("Dialogue", {
+          DialogueAnimateIn: !1 !== Lb.animateIn
         }),
-        children: [Cs.speakerName && (0, xs.jsx)(zs.c, {
-          text: Cs.speakerName,
+        children: [Lb.speakerName && (0, Fb.jsx)(fb.d, {
+          text: Lb.speakerName,
           className: "DialogueSpeaker"
-        }), (0, xs.jsx)("p", {
+        }), (0, Fb.jsx)("p", {
           className: "DialogueLine",
-          children: ks.map(((ss, Cs) => 1 === ss.length && "space" === ss[0].kind ? ss[0].text : (0, xs.jsx)("span", {
+          children: Yb.map(((bb, Lb) => 1 === bb.length && "space" === bb[0].kind ? bb[0].text : (0, Fb.jsx)("span", {
             className: "DialogueGlue",
-            children: ss.map(((ss, Cs) => (0, xs.jsx)(Hs, {
-              piece: ss
-            }, Cs)))
-          }, Cs)))
+            children: bb.map(((bb, Lb) => (0, Fb.jsx)(Tb, {
+              piece: bb
+            }, Lb)))
+          }, Lb)))
         })]
       })
     }
-    const Ms = (0, Es.memo)((function() {
-      const ss = (0, hs.i)("dialogue");
-      return (0, xs.jsx)("div", {
+    const ib = (0, Hb.memo)((function() {
+      const bb = (0, mb.j)("dialogue");
+      return (0, Fb.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: ss && (0, xs.jsx)(Ts, {
-          display: ss
-        }, fs(ss))
+        children: bb && (0, Fb.jsx)(kb, {
+          display: bb
+        }, Gb(bb))
       })
     }))
   },
-  6712: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Os
+  6864: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => rb
     });
-    var ks = ts(49),
-      os = ts(392),
-      Es = ts(2477),
-      Ps = ts(1516);
+    var Yb = Qb(73),
+      Vb = Qb(430),
+      Hb = Qb(2556),
+      Sb = Qb(1569);
 
-    function Os(ss) {
+    function rb(bb) {
       let {
-        text: Cs
-      } = ss;
-      const ts = [];
-      let Os = "";
-      return (0, os.pc)(Cs).forEach(((ss, Cs) => {
-        if ("string" === typeof ss || !(0, Es.g)(ss.icon)) return void(Os += "string" === typeof ss ? ss : ss.icon);
-        const os = Math.max(0, Os.trimEnd().search(/\S{1,12}$/));
-        ts.push((0, Ps.jsxs)(ks.Fragment, {
-          children: [Os.slice(0, os), (0, Ps.jsxs)("span", {
+        text: Lb
+      } = bb;
+      const Qb = [];
+      let rb = "";
+      return (0, Vb.lc)(Lb).forEach(((bb, Lb) => {
+        if ("string" === typeof bb || !(0, Hb.g)(bb.icon)) return void(rb += "string" === typeof bb ? bb : bb.icon);
+        const Vb = Math.max(0, rb.trimEnd().search(/\S{1,12}$/));
+        Qb.push((0, Sb.jsxs)(Yb.Fragment, {
+          children: [rb.slice(0, Vb), (0, Sb.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [Os.slice(os), (0, Ps.jsx)("span", {
+            children: [rb.slice(Vb), (0, Sb.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": ss.icon,
-              children: (0, Ps.jsx)(Es.c, {
-                itemName: ss.icon,
+              "aria-label": bb.icon,
+              children: (0, Sb.jsx)(Hb.c, {
+                itemName: bb.icon,
                 amount: 0
               })
             })]
           })]
-        }, Cs)), Os = ""
-      })), ts.push(Os), (0, Ps.jsx)(Ps.Fragment, {
-        children: ts
+        }, Lb)), rb = ""
+      })), Qb.push(rb), (0, Sb.jsx)(Sb.Fragment, {
+        children: Qb
       })
     }
   },
-  36505: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Es
+  36801: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Hb
     });
-    var ks = ts(5974),
-      os = ts(5982);
+    var Yb = Qb(6108),
+      Vb = Qb(6116);
 
-    function Es(ss) {
+    function Hb(bb) {
       let {
-        children: Cs,
-        showing: ts,
-        globallyUniqueKey: Es,
-        alwaysMountChildren: Ps = !1,
-        doGameplayStartStopOnShow: Os = !0,
-        keepsMovement: zs = !1
-      } = ss;
-      return (0, os.e)(!0, ts, Es, zs), (0, ks.b)(Os, ts), ts || Ps ? Cs : null
+        children: Lb,
+        showing: Qb,
+        globallyUniqueKey: Hb,
+        alwaysMountChildren: Sb = !1,
+        doGameplayStartStopOnShow: rb = !0,
+        keepsMovement: fb = !1
+      } = bb;
+      return (0, Vb.c)(!0, Qb, Hb, fb), (0, Yb.b)(rb, Qb), Qb || Sb ? Lb : null
     }
   },
-  6714: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Ks,
-      g: () => cs
+  6870: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Ib,
+      h: () => jb
     });
-    var ks = ts(6716),
-      os = ts(392);
-    const Es = 120,
-      Ps = 260,
-      Os = 1.15,
-      zs = 1.2,
-      hs = 2,
-      ps = 1.08,
-      xs = .8,
-      Ds = .95,
-      qs = 8,
-      fs = "[\"')\\]\u300d\u300f\uff09]*",
-      Hs = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${fs}$`),
-      Ts = new RegExp(`[?\uff1f]${fs}$`),
-      Ms = new RegExp(`[!\uff01]${fs}$`),
-      ws = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      Xs = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      As = new RegExp(`[${Xs}]`),
-      Ss = new RegExp(`[${Xs}]|[^${Xs}]+`, "g"),
-      us = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var Yb = Qb(6878),
+      Vb = Qb(430);
+    const Hb = 120,
+      Sb = 260,
+      rb = 1.15,
+      fb = 1.2,
+      mb = 2,
+      Ab = 1.08,
+      Fb = .8,
+      wb = .95,
+      Xb = 8,
+      Gb = "[\"')\\]\u300d\u300f\uff09]*",
+      Tb = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Gb}$`),
+      kb = new RegExp(`[?\uff1f]${Gb}$`),
+      ib = new RegExp(`[!\uff01]${Gb}$`),
+      ab = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      lb = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      Nb = new RegExp(`[${lb}]`),
+      sb = new RegExp(`[${lb}]|[^${lb}]+`, "g"),
+      xb = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function ns(ss) {
-      let Cs = 2166136261;
-      for (let ts = 0; ts < ss.length; ts++) Cs ^= ss.charCodeAt(ts), Cs = Math.imul(Cs, 16777619);
-      return (Cs >>> 0) / 4294967295 * 2 - 1
+    function zb(bb) {
+      let Lb = 2166136261;
+      for (let Qb = 0; Qb < bb.length; Qb++) Lb ^= bb.charCodeAt(Qb), Lb = Math.imul(Lb, 16777619);
+      return (Lb >>> 0) / 4294967295 * 2 - 1
     }
 
-    function vs(ss) {
-      var Cs;
-      if (As.test(ss)) return 1;
-      const ts = ss.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        ks = ts.replace(/[^0-9]/g, "");
-      if (ks.length > 0 && !/\p{L}/u.test(ts)) return Math.min(ks.length, 4);
-      const os = null !== (Cs = ts.match(us)) && void 0 !== Cs ? Cs : [];
-      if (0 === os.length) {
-        var Es, Ps;
-        const ss = null !== (Es = null === (Ps = ts.match(/\p{L}/gu)) || void 0 === Ps ? void 0 : Ps.length) && void 0 !== Es ? Es : 0;
-        return 0 === ss ? 0 : Math.min(Math.max(1, Math.round(ss / 2.5)), qs)
+    function Pb(bb) {
+      var Lb;
+      if (Nb.test(bb)) return 1;
+      const Qb = bb.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        Yb = Qb.replace(/[^0-9]/g, "");
+      if (Yb.length > 0 && !/\p{L}/u.test(Qb)) return Math.min(Yb.length, 4);
+      const Vb = null !== (Lb = Qb.match(xb)) && void 0 !== Lb ? Lb : [];
+      if (0 === Vb.length) {
+        var Hb, Sb;
+        const bb = null !== (Hb = null === (Sb = Qb.match(/\p{L}/gu)) || void 0 === Sb ? void 0 : Sb.length) && void 0 !== Hb ? Hb : 0;
+        return 0 === bb ? 0 : Math.min(Math.max(1, Math.round(bb / 2.5)), Xb)
       }
-      const Os = ts.replace(/[^\p{L}]/gu, ""),
-        zs = os.length > 1 && "e" === os.at(-1) && Os.endsWith("e") && !Os.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ss.replace(/[^\p{L}]/gu, ""));
-      return Math.min(os.length - (zs ? 1 : 0), qs)
+      const rb = Qb.replace(/[^\p{L}]/gu, ""),
+        fb = Vb.length > 1 && "e" === Vb.at(-1) && rb.endsWith("e") && !rb.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(bb.replace(/[^\p{L}]/gu, ""));
+      return Math.min(Vb.length - (fb ? 1 : 0), Xb)
     }
 
-    function ls(ss) {
-      return ss.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function gb(bb) {
+      return bb.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function Vs(ss) {
-      const Cs = ss.replace(/[^\p{L}]/gu, "");
-      return Cs.length >= 2 && Cs === Cs.toUpperCase() && Cs !== Cs.toLowerCase()
+    function Jb(bb) {
+      const Lb = bb.replace(/[^\p{L}]/gu, "");
+      return Lb.length >= 2 && Lb === Lb.toUpperCase() && Lb !== Lb.toLowerCase()
     }
 
-    function Gs(ss, Cs) {
-      var ts;
-      const qs = Cs && (0, ks.h)(Cs),
-        fs = null !== (ts = null === qs || void 0 === qs ? void 0 : qs.syllableMs) && void 0 !== ts ? ts : ks.e,
-        Xs = function(ss) {
-          const Cs = [];
-          for (const ks of (0, os.pc)(ss))
-            if ("string" === typeof ks)
-              for (const ss of ks.split(/(\s+)/)) {
-                if ("" === ss) continue;
-                if (/^\s+$/.test(ss)) {
-                  Cs.push({
+    function eb(bb, Lb) {
+      var Qb;
+      const Xb = Lb && (0, Yb.l)(Lb),
+        Gb = null !== (Qb = null === Xb || void 0 === Xb ? void 0 : Xb.syllableMs) && void 0 !== Qb ? Qb : Yb.e,
+        lb = function(bb) {
+          const Lb = [];
+          for (const Yb of (0, Vb.lc)(bb))
+            if ("string" === typeof Yb)
+              for (const bb of Yb.split(/(\s+)/)) {
+                if ("" === bb) continue;
+                if (/^\s+$/.test(bb)) {
+                  Lb.push({
                     kind: "space",
-                    text: ss
+                    text: bb
                   });
                   continue
                 }
-                if (!As.test(ss)) {
-                  Cs.push({
+                if (!Nb.test(bb)) {
+                  Lb.push({
                     kind: "word",
-                    text: ss,
+                    text: bb,
                     delayMs: 0
                   });
                   continue
                 }
-                let ks = !0;
-                for (const os of null !== (ts = ss.match(Ss)) && void 0 !== ts ? ts : []) {
-                  var ts;
-                  const ss = Cs.at(-1);
-                  ks || "word" !== (null === ss || void 0 === ss ? void 0 : ss.kind) || As.test(os) || /[\p{L}\p{N}]/u.test(os) ? (ks || Cs.push({
+                let Yb = !0;
+                for (const Vb of null !== (Qb = bb.match(sb)) && void 0 !== Qb ? Qb : []) {
+                  var Qb;
+                  const bb = Lb.at(-1);
+                  Yb || "word" !== (null === bb || void 0 === bb ? void 0 : bb.kind) || Nb.test(Vb) || /[\p{L}\p{N}]/u.test(Vb) ? (Yb || Lb.push({
                     kind: "space",
                     text: "\u200b"
-                  }), Cs.push({
+                  }), Lb.push({
                     kind: "word",
-                    text: os,
+                    text: Vb,
                     delayMs: 0
-                  }), ks = !1) : ss.text += os
+                  }), Yb = !1) : bb.text += Vb
                 }
-              } else Cs.push({
+              } else Lb.push({
                 kind: "icon",
-                text: ks.icon,
+                text: Yb.icon,
                 delayMs: 0
               });
-          return Cs
-        }(ss),
-        us = [];
-      let Gs = [];
-      for (const ks of Xs) "space" !== ks.kind && (Gs.push(ks), Hs.test(ks.text) && (us.push(Gs), Gs = []));
-      us.push(Gs);
-      const as = [];
-      let Fs = 0;
-      for (const ks of us) {
-        var Bs, bs;
-        const ss = null !== (Bs = null === (bs = ks.at(-1)) || void 0 === bs ? void 0 : bs.text) && void 0 !== Bs ? Bs : "",
-          Cs = Ts.test(ss),
-          ts = Ms.test(ss),
-          os = ks.map((ss => "word" === ss.kind ? vs(ss.text) : 1)),
-          Xs = os.findLastIndex((ss => ss > 0));
-        for (const [Ts, Ms] of ks.entries()) {
-          const ss = "word" === Ms.kind,
-            ks = os[Ts];
-          Ms.delayMs = Fs;
-          for (let os = 0; qs && os < ks; os++) {
+          return Lb
+        }(bb),
+        xb = [];
+      let eb = [];
+      for (const Yb of lb) "space" !== Yb.kind && (eb.push(Yb), Tb.test(Yb.text) && (xb.push(eb), eb = []));
+      xb.push(eb);
+      const Kb = [];
+      let pb = 0;
+      for (const Yb of xb) {
+        var Mb, ob;
+        const bb = null !== (Mb = null === (ob = Yb.at(-1)) || void 0 === ob ? void 0 : ob.text) && void 0 !== Mb ? Mb : "",
+          Lb = kb.test(bb),
+          Qb = ib.test(bb),
+          Vb = Yb.map((bb => "word" === bb.kind ? Pb(bb.text) : 1)),
+          lb = Vb.findLastIndex((bb => bb > 0));
+        for (const [kb, ib] of Yb.entries()) {
+          const bb = "word" === ib.kind,
+            Yb = Vb[kb];
+          ib.delayMs = pb;
+          for (let Vb = 0; Xb && Vb < Yb; Vb++) {
             const {
-              intonation: Es
-            } = qs;
-            let Ps = Xs > 0 ? -Es.declineSemitones * (Ts / Xs) : 0;
-            Ps += ns(`${ls(Ms.text)}|${os}`) * Es.variationSemitones;
-            const Hs = Math.min(1, Es.variationSemitones);
-            let ws = qs.glideSemitones,
-              As = 1;
-            ts && (Ps += Es.exclaimLiftSemitones, As *= Os), Cs && Ts === Xs && (Ps += Es.questionRiseSemitones * (ks > 1 ? .5 + .5 * os / (ks - 1) : 1), os === ks - 1 && (ws = Math.abs(ws) + Es.questionRiseSemitones / 2)), ss && Vs(Ms.text) && (Ps += hs * Hs, As *= zs), ks > 1 && 0 === os && (Ps += xs * Hs, As *= ps), as.push({
-              atMs: Fs + os * fs,
-              semitones: Ps,
-              glideSemitones: ws,
-              durationMs: os < ks - 1 ? Math.min(qs.durationMs, fs * Ds) : qs.durationMs,
-              level: As
+              intonation: Hb
+            } = Xb;
+            let Sb = lb > 0 ? -Hb.declineSemitones * (kb / lb) : 0;
+            Sb += zb(`${gb(ib.text)}|${Vb}`) * Hb.variationSemitones;
+            const Tb = Math.min(1, Hb.variationSemitones);
+            let ab = Xb.glideSemitones,
+              Nb = 1;
+            Qb && (Sb += Hb.exclaimLiftSemitones, Nb *= rb), Lb && kb === lb && (Sb += Hb.questionRiseSemitones * (Yb > 1 ? .5 + .5 * Vb / (Yb - 1) : 1), Vb === Yb - 1 && (ab = Math.abs(ab) + Hb.questionRiseSemitones / 2)), bb && Jb(ib.text) && (Sb += mb * Tb, Nb *= fb), Yb > 1 && 0 === Vb && (Sb += Fb * Tb, Nb *= Ab), Kb.push({
+              atMs: pb + Vb * Gb,
+              semitones: Sb,
+              glideSemitones: ab,
+              durationMs: Vb < Yb - 1 ? Math.min(Xb.durationMs, Gb * wb) : Xb.durationMs,
+              level: Nb
             })
           }
-          Fs += ks * fs + (Hs.test(Ms.text) ? Ps : ws.test(Ms.text) ? Es : 0)
+          pb += Yb * Gb + (Tb.test(ib.text) ? Sb : ab.test(ib.text) ? Hb : 0)
         }
       }
       return {
-        pieces: Xs.map((ss => "space" === ss.kind ? ss : "icon" === ss.kind ? {
+        pieces: lb.map((bb => "space" === bb.kind ? bb : "icon" === bb.kind ? {
           kind: "icon",
-          icon: ss.text,
-          delayMs: ss.delayMs
+          icon: bb.text,
+          delayMs: bb.delayMs
         } : {
           kind: "word",
-          text: ss.text,
-          delayMs: ss.delayMs
+          text: bb.text,
+          delayMs: bb.delayMs
         })),
-        blips: as
+        blips: Kb
       }
     }
-    var as = ts(1428),
-      Fs = ts(1464),
-      Bs = ts(2354);
+    var Kb = Qb(1477),
+      pb = Qb(1518),
+      Mb = Qb(2421);
 
-    function bs(ss) {
-      if ("string" === typeof ss) return ss;
-      const Cs = Fs.g.get().getCurrentLanguageCode();
-      return (0, as.v)(Cs, ss.translationKey, (0, as.s)(ss.params, Bs.c.shown))
+    function ob(bb) {
+      if ("string" === typeof bb) return bb;
+      const Lb = pb.f.get().getCurrentLanguageCode();
+      return (0, Kb.w)(Lb, bb.translationKey, (0, Kb.t)(bb.params, Mb.c.shown))
     }
 
-    function cs(ss) {
-      const Cs = void 0 === ss.voice ? null : (0, ks.l)(ss.voice),
-        ts = Cs && (0, ks.h)(Cs);
+    function jb(bb) {
+      const Lb = void 0 === bb.voice ? null : (0, Yb.o)(bb.voice),
+        Qb = Lb && (0, Yb.l)(Lb);
       return {
-        plan: Gs(bs(ss.line), ts),
-        synth: ts
+        plan: eb(ob(bb.line), Qb),
+        synth: Qb
       }
     }
 
-    function Ks(ss) {
-      const Cs = [];
-      let ts = [];
-      for (const [os, Es] of ss.entries()) {
-        var ks;
-        "space" === Es.kind && (" " !== Es.text || "icon" !== (null === (ks = ss[os + 1]) || void 0 === ks ? void 0 : ks.kind)) ? (ts.length > 0 && Cs.push(ts), Cs.push([Es]), ts = []) : ts.push(Es)
+    function Ib(bb) {
+      const Lb = [];
+      let Qb = [];
+      for (const [Vb, Hb] of bb.entries()) {
+        var Yb;
+        "space" === Hb.kind && (" " !== Hb.text || "icon" !== (null === (Yb = bb[Vb + 1]) || void 0 === Yb ? void 0 : Yb.kind)) ? (Qb.length > 0 && Lb.push(Qb), Lb.push([Hb]), Qb = []) : Qb.push(Hb)
       }
-      return ts.length > 0 && Cs.push(ts), Cs
+      return Qb.length > 0 && Lb.push(Qb), Lb
     }
   },
-  41650: (ss, Cs, ts) => {
-    function ks(ss, Cs, ts) {
-      const ks = new Set,
-        os = new ResizeObserver(ts),
-        Es = () => {
-          const Cs = new Set(document.querySelectorAll(ss));
-          let Es = !1;
-          for (const ss of ks) Cs.has(ss) || (os.unobserve(ss), ks.delete(ss), Es = !0);
-          for (const ss of Cs) ks.has(ss) || (os.observe(ss), Ps.observe(ss, {
+  42131: (bb, Lb, Qb) => {
+    function Yb(bb, Lb, Qb) {
+      const Yb = new Set,
+        Vb = new ResizeObserver(Qb),
+        Hb = () => {
+          const Lb = new Set(document.querySelectorAll(bb));
+          let Hb = !1;
+          for (const bb of Yb) Lb.has(bb) || (Vb.unobserve(bb), Yb.delete(bb), Hb = !0);
+          for (const bb of Lb) Yb.has(bb) || (Vb.observe(bb), Sb.observe(bb, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), ks.add(ss));
-          Es && ts()
+          }), Yb.add(bb));
+          Hb && Qb()
         },
-        Ps = new MutationObserver((Cs => {
-          Cs.some((ss => "attributes" === ss.type)) && ts(), Cs.some((Cs => function(ss, Cs, ts) {
-            if ("childList" !== ss.type) return !1;
-            for (const ks of ss.addedNodes)
-              if (ks instanceof Element && (ks.matches(Cs) || ks.querySelector(Cs))) return !0;
-            for (const ks of ss.removedNodes)
-              if (ks instanceof Element)
-                for (const ss of ts)
-                  if (ks.contains(ss)) return !0;
+        Sb = new MutationObserver((Lb => {
+          Lb.some((bb => "attributes" === bb.type)) && Qb(), Lb.some((Lb => function(bb, Lb, Qb) {
+            if ("childList" !== bb.type) return !1;
+            for (const Yb of bb.addedNodes)
+              if (Yb instanceof Element && (Yb.matches(Lb) || Yb.querySelector(Lb))) return !0;
+            for (const Yb of bb.removedNodes)
+              if (Yb instanceof Element)
+                for (const bb of Qb)
+                  if (Yb.contains(bb)) return !0;
             return !1
-          }(Cs, ss, ks))) && Es()
+          }(Lb, bb, Yb))) && Hb()
         }));
-      Ps.observe(document.body, {
+      Sb.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const Os of Cs) os.observe(Os);
-      return window.addEventListener("resize", ts), Es(), ts(), () => {
-        os.disconnect(), Ps.disconnect(), window.removeEventListener("resize", ts)
+      for (const rb of Lb) Vb.observe(rb);
+      return window.addEventListener("resize", Qb), Hb(), Qb(), () => {
+        Vb.disconnect(), Sb.disconnect(), window.removeEventListener("resize", Qb)
       }
     }
-    ts.d(Cs, {
-      b: () => ks
+    Qb.d(Lb, {
+      e: () => Yb
     })
   },
-  11087: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Os,
-      e: () => zs
+  11067: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => rb,
+      e: () => fb
     });
-    var ks = ts(12),
-      os = ts(1619),
-      Es = ts(91);
-    const Ps = {
+    var Yb = Qb(23),
+      Vb = Qb(1676),
+      Hb = Qb(111);
+    const Sb = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -412,39 +412,39 @@ export const modules = {
       }
     };
 
-    function Os() {
-      return (0, Es.isMobile)() && "function" === typeof navigator.vibrate
+    function rb() {
+      return (0, Hb.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const zs = new class {
-      constructor(ss) {
-        this.deps = ss, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const fb = new class {
+      constructor(bb) {
+        this.deps = bb, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(ss, Cs) {
-        var ts;
+      play(bb, Lb) {
+        var Qb;
         if (!this.deps.enabled()) return;
-        const ks = Ps[ss],
-          os = null !== Cs && void 0 !== Cs ? Cs : ks.pattern;
-        if (null === os) return void console.warn("No vibration pattern for", ss);
-        const Es = this.deps.now();
-        Es - this.lastAnyAt < 40 && ks.priority < this.playingPriority || Es - (null !== (ts = this.lastAt.get(ss)) && void 0 !== ts ? ts : -1 / 0) < ks.minGapMs || Es < this.playingUntil && ks.priority < this.playingPriority || (this.lastAt.set(ss, Es), this.lastAnyAt = Es, this.playingUntil = Es + os.reduce(((ss, Cs) => ss + Cs), 0), this.playingPriority = ks.priority, this.deps.vibrate(os))
+        const Yb = Sb[bb],
+          Vb = null !== Lb && void 0 !== Lb ? Lb : Yb.pattern;
+        if (null === Vb) return void console.warn("No vibration pattern for", bb);
+        const Hb = this.deps.now();
+        Hb - this.lastAnyAt < 40 && Yb.priority < this.playingPriority || Hb - (null !== (Qb = this.lastAt.get(bb)) && void 0 !== Qb ? Qb : -1 / 0) < Yb.minGapMs || Hb < this.playingUntil && Yb.priority < this.playingPriority || (this.lastAt.set(bb, Hb), this.lastAnyAt = Hb, this.playingUntil = Hb + Vb.reduce(((bb, Lb) => bb + Lb), 0), this.playingPriority = Yb.priority, this.deps.vibrate(Vb))
       }
     }({
-      vibrate: ss => {
-        navigator.vibrate([...ss])
+      vibrate: bb => {
+        navigator.vibrate([...bb])
       },
       now: () => performance.now(),
-      enabled: () => Os() && ks.c.get("isTouchScreen") && ks.c.get("clientEscMenuOptions").vibration && !(0, os.d)()
+      enabled: () => rb() && Yb.c.get("isTouchScreen") && Yb.c.get("clientEscMenuOptions").vibration && !(0, Vb.f)()
     })
   },
-  41576: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Es,
-      f: () => fs
+  42060: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Hb,
+      e: () => Gb
     });
-    var ks = ts(831),
-      os = ts(40721);
-    const Es = 1.2,
-      Ps = {
+    var Yb = Qb(901),
+      Vb = Qb(41237);
+    const Hb = 1.2,
+      Sb = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -456,10 +456,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        YP: .5,
-        MEs: !1
+        MS: .5,
+        eHb: !1
       },
-      Os = {
+      rb = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -470,24 +470,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        YP: .5,
-        MEs: !1
+        MS: .5,
+        eHb: !1
       },
-      zs = {
+      fb = {
         physicsBodyDimensions: {
-          width: ks.f.gM,
-          height: ks.f.yM
+          width: Yb.f.wi,
+          height: Yb.f.Xi
         },
         hitBoxDimensions: {
-          width: ks.f.gM + .4,
-          height: ks.f.yM + .6
+          width: Yb.f.wi + .4,
+          height: Yb.f.Xi + .6
         },
-        eyeHeight: ks.f.yM * ks.f.playerEyeToHeightRatio,
-        rideHeight: ks.f.yM - .3,
-        YP: .5,
-        MEs: !1
+        eyeHeight: Yb.f.Xi * Yb.f.playerEyeToHeightRatio,
+        rideHeight: Yb.f.Xi - .3,
+        MS: .5,
+        eHb: !1
       },
-      hs = {
+      mb = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -498,10 +498,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        YP: .5,
-        MEs: !1
+        MS: .5,
+        eHb: !1
       },
-      ps = {
+      Ab = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -512,10 +512,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        YP: .5,
-        MEs: !1
+        MS: .5,
+        eHb: !1
       },
-      xs = {
+      Fb = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -526,10 +526,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        YP: .5,
-        MEs: !1
+        MS: .5,
+        eHb: !1
       },
-      Ds = {
+      wb = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -540,24 +540,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        YP: .5,
-        MEs: !1
+        MS: .5,
+        eHb: !1
       },
-      qs = {
+      Xb = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: ks.f.gM,
-            height: ks.f.yM
+            width: Yb.f.wi,
+            height: Yb.f.Xi
           },
           hitBoxDimensions: {
-            width: ks.f.gM + .4,
-            height: ks.f.yM + .6
+            width: Yb.f.wi + .4,
+            height: Yb.f.Xi + .6
           },
-          eyeHeight: ks.f.yM * ks.f.playerEyeToHeightRatio,
-          rideHeight: ks.f.yM - .1,
-          YP: os.d.YP,
-          MEs: !0
+          eyeHeight: Yb.f.Xi * Yb.f.playerEyeToHeightRatio,
+          rideHeight: Yb.f.Xi - .1,
+          MS: Vb.c.MS,
+          eHb: !0
         },
         Pig: {
           poseNameRise: {
@@ -573,8 +573,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -587,8 +587,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -601,8 +601,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -615,23 +615,23 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         Camel: {
-          modelScale: Es,
+          modelScale: Hb,
           physicsBodyDimensions: {
-            width: .5 * Es,
-            height: 2.1 * Es
+            width: .5 * Hb,
+            height: 2.1 * Hb
           },
           hitBoxDimensions: {
-            width: 1.6 * Es,
-            height: 2.3 * Es
+            width: 1.6 * Hb,
+            height: 2.3 * Hb
           },
-          eyeHeight: 2.1 * Es,
-          rideHeight: 1.5 * Es,
-          YP: .5,
-          MEs: !1
+          eyeHeight: 2.1 * Hb,
+          rideHeight: 1.5 * Hb,
+          MS: .5,
+          eHb: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -644,37 +644,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
-        "Cave Golem": Ps,
+        "Cave Golem": Sb,
         "Draugr Zombie": {
-          ...zs,
+          ...fb,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": zs,
-        "Frost Golem": Ps,
+        "Draugr Skeleton": fb,
+        "Frost Golem": Sb,
         "Frost Zombie": {
-          ...zs,
+          ...fb,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": zs,
+        "Frost Skeleton": fb,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: ks.f.gM,
-            height: ks.f.yM
+            width: Yb.f.wi,
+            height: Yb.f.Xi
           },
           hitBoxDimensions: {
-            width: ks.f.gM + .4,
+            width: Yb.f.wi + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
-        Wolf: hs,
-        Bear: ps,
+        Wolf: mb,
+        Bear: Ab,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -686,10 +686,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
-        Stag: xs,
+        Stag: Fb,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -701,10 +701,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
-        Gorilla: Ds,
+        Gorilla: wb,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -716,16 +716,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
-        "Draugr Huntress": zs,
-        "Magma Golem": Ps,
-        "Spirit Golem": Ps,
-        "Spirit Wolf": hs,
-        "Spirit Bear": ps,
-        "Spirit Stag": xs,
-        "Spirit Gorilla": Ds,
+        "Draugr Huntress": fb,
+        "Magma Golem": Sb,
+        "Spirit Golem": Sb,
+        "Spirit Wolf": mb,
+        "Spirit Bear": Ab,
+        "Spirit Stag": Fb,
+        "Spirit Gorilla": wb,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -737,8 +737,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -752,8 +752,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -766,22 +766,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: ks.f.gM,
-            height: ks.f.yM
+            width: Yb.f.wi,
+            height: Yb.f.Xi
           },
           hitBoxDimensions: {
-            width: ks.f.gM + .4,
-            height: ks.f.yM + .6
+            width: Yb.f.wi + .4,
+            height: Yb.f.Xi + .6
           },
-          eyeHeight: ks.f.yM * ks.f.playerEyeToHeightRatio,
-          rideHeight: ks.f.yM - .1,
-          YP: .5,
-          MEs: !1
+          eyeHeight: Yb.f.Xi * Yb.f.playerEyeToHeightRatio,
+          rideHeight: Yb.f.Xi - .1,
+          MS: .5,
+          eHb: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -794,22 +794,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: ks.f.gM,
-            height: ks.f.yM
+            width: Yb.f.wi,
+            height: Yb.f.Xi
           },
           hitBoxDimensions: {
-            width: ks.f.gM + .4,
-            height: ks.f.yM + .6
+            width: Yb.f.wi + .4,
+            height: Yb.f.Xi + .6
           },
-          eyeHeight: ks.f.yM * ks.f.playerEyeToHeightRatio,
-          rideHeight: ks.f.yM - .1,
-          YP: .5,
-          MEs: !1
+          eyeHeight: Yb.f.Xi * Yb.f.playerEyeToHeightRatio,
+          rideHeight: Yb.f.Xi - .1,
+          MS: .5,
+          eHb: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -822,8 +822,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -836,8 +836,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -850,8 +850,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -864,8 +864,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -878,8 +878,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -892,8 +892,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -906,8 +906,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -920,16 +920,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         Zombie: {
-          ...zs,
+          ...fb,
           defaultPose: "zombie"
         },
-        Skeleton: zs,
+        Skeleton: fb,
         Mummy: {
-          ...zs,
+          ...fb,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -943,8 +943,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -957,8 +957,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -971,8 +971,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -985,8 +985,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -999,8 +999,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -1014,17 +1014,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         },
-        "Iron Guardian": Os,
-        "Gold Guardian": Os,
-        "Diamond Guardian": Os,
-        "Moonstone Guardian": Os,
-        "Iron Goofy Golem": Os,
-        "Gold Goofy Golem": Os,
-        "Diamond Goofy Golem": Os,
-        "Moonstone Goofy Golem": Os,
+        "Iron Guardian": rb,
+        "Gold Guardian": rb,
+        "Diamond Guardian": rb,
+        "Moonstone Guardian": rb,
+        "Iron Goofy Golem": rb,
+        "Gold Goofy Golem": rb,
+        "Diamond Goofy Golem": rb,
+        "Moonstone Goofy Golem": rb,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -1037,20 +1037,20 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          YP: .5,
-          MEs: !1
+          MS: .5,
+          eHb: !1
         }
       };
 
-    function fs(ss) {
-      return qs[ss]
+    function Gb(bb) {
+      return Xb[bb]
     }
   },
-  40139: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => ks
+  40584: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Yb
     });
-    const ks = {
+    const Yb = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1210,17 +1210,115 @@ export const modules = {
       }
     }
   },
-  6716: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => os,
-      f: () => ks,
-      g: () => Es,
-      h: () => zs,
-      l: () => Ps
+  41369: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => kb,
+      d: () => Tb,
+      e: () => lb,
+      f: () => Xb,
+      g: () => Fb,
+      i: () => rb,
+      k: () => ib,
+      l: () => fb,
+      o: () => wb
     });
-    const ks = ["sine", "triangle", "square", "sawtooth"],
-      os = 55,
-      Es = {
+    var Yb = Qb(11577),
+      Vb = Qb(11506);
+    const Hb = Yb.s.map((bb => {
+        const Lb = (0, Yb.l)(bb.source, bb.reach).map((bb => Vb.f[bb].id)),
+          Qb = "water" === bb.family;
+        return Object.freeze({
+          name: bb.kind,
+          family: bb.family,
+          reach: bb.reach,
+          stepTicks: Qb ? 5 : 10,
+          slopeDistance: Qb ? 4 : 2,
+          sourceId: Vb.f[bb.source].id,
+          fallingId: Vb.f[(0, Yb.i)(bb.source)].id,
+          flowingIds: Object.freeze(Lb),
+          makesSources: Qb,
+          stillId: Vb.f[bb.still].id
+        })
+      })),
+      Sb = new Map;
+    for (const Nb of Hb) Sb.set(Nb.sourceId, Object.freeze({
+      kind: Nb,
+      state: "source",
+      distance: 0
+    })), Sb.set(Nb.fallingId, Object.freeze({
+      kind: Nb,
+      state: "falling",
+      distance: 0
+    })), Nb.flowingIds.forEach(((bb, Lb) => {
+      Sb.set(bb, Object.freeze({
+        kind: Nb,
+        state: "flowing",
+        distance: Lb + 1
+      }))
+    }));
+
+    function rb(bb) {
+      return Hb.find((Lb => Lb.name === bb))
+    }
+
+    function fb(bb) {
+      return null === bb ? void 0 : Sb.get(bb)
+    }
+    const mb = new Uint8Array(65536);
+    for (const [Nb, sb] of Sb) mb[Nb] = "source" === sb.state ? 1 : 2;
+    const Ab = new Map;
+    for (const Nb of Hb) Ab.set(Nb.stillId, Nb.family);
+
+    function Fb(bb) {
+      var Lb, Qb;
+      return null !== (Lb = null === (Qb = fb(bb)) || void 0 === Qb ? void 0 : Qb.kind.family) && void 0 !== Lb ? Lb : wb(bb)
+    }
+
+    function wb(bb) {
+      var Lb;
+      return null === bb ? null : null !== (Lb = Ab.get(bb)) && void 0 !== Lb ? Lb : null
+    }
+    Vb.f.Obsidian.id, Vb.f["Messy Stone"].id;
+
+    function Xb(bb) {
+      return Hb.filter((Lb => Lb.family === bb)).flatMap((bb => [bb.stillId, bb.sourceId, bb.fallingId, ...bb.flowingIds]))
+    }
+    const Gb = 64,
+      Tb = 48,
+      kb = 15;
+
+    function ib() {
+      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
+        let bb = 0;
+        for (const Lb of Hb) bb = Math.max(bb, Lb.stillId, Lb.sourceId, Lb.fallingId, ...Lb.flowingIds);
+        return bb
+      }() + 1;
+      const Lb = new Uint8Array(bb);
+      for (const Yb of Hb) {
+        const Vb = ("water" === Yb.family ? 1 : 2) << 4;
+        for (const Qb of [Yb.stillId, Yb.sourceId]) Qb < bb && (Lb[Qb] = Vb);
+        for (const Hb of [Yb.fallingId, ...Yb.flowingIds]) Hb < bb && (Lb[Hb] = Vb | Gb | ("flowing" !== (Qb = Sb.get(Hb)).state ? 0 : 2 + Math.round(12 * Qb.distance / Qb.kind.reach)))
+      }
+      var Qb;
+      return Lb
+    }
+    let ab = null;
+
+    function lb() {
+      return ab ??= ib(), ab
+    }
+  },
+  6878: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb,
+      g: () => Yb,
+      k: () => Hb,
+      l: () => fb,
+      o: () => Sb
+    });
+    const Yb = ["sine", "triangle", "square", "sawtooth"],
+      Vb = 55,
+      Hb = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1359,39 +1457,39 @@ export const modules = {
         }
       };
 
-    function Ps(ss) {
-      return "string" !== typeof ss ? ss : Object.hasOwn(Es, ss) ? Es[ss] : null
+    function Sb(bb) {
+      return "string" !== typeof bb ? bb : Object.hasOwn(Hb, bb) ? Hb[bb] : null
     }
 
-    function Os(ss, Cs, ts) {
-      return Math.min(ts, Math.max(Cs, ss))
+    function rb(bb, Lb, Qb) {
+      return Math.min(Qb, Math.max(Lb, bb))
     }
 
-    function zs(ss) {
-      const Cs = Os(ss.durationMs, 10, 500),
-        ts = Os(ss.attackMs, 0, Cs),
+    function fb(bb) {
+      const Lb = rb(bb.durationMs, 10, 500),
+        Qb = rb(bb.attackMs, 0, Lb),
         {
-          intonation: os
-        } = ss;
+          intonation: Vb
+        } = bb;
       return {
-        waveform: ks.includes(ss.waveform) ? ss.waveform : "sine",
-        pitchHz: Os(ss.pitchHz, 20, 4e3),
-        glideSemitones: Os(ss.glideSemitones, -24, 24),
-        durationMs: Cs,
-        attackMs: ts,
-        releaseMs: Os(ss.releaseMs, 0, Cs - ts),
-        lowpassHz: null === ss.lowpassHz ? null : Os(ss.lowpassHz, 20, 2e4),
-        volume: Os(ss.volume, 0, 2),
+        waveform: Yb.includes(bb.waveform) ? bb.waveform : "sine",
+        pitchHz: rb(bb.pitchHz, 20, 4e3),
+        glideSemitones: rb(bb.glideSemitones, -24, 24),
+        durationMs: Lb,
+        attackMs: Qb,
+        releaseMs: rb(bb.releaseMs, 0, Lb - Qb),
+        lowpassHz: null === bb.lowpassHz ? null : rb(bb.lowpassHz, 20, 2e4),
+        volume: rb(bb.volume, 0, 2),
         intonation: {
-          variationSemitones: Os(os.variationSemitones, 0, 6),
-          declineSemitones: Os(os.declineSemitones, 0, 12),
-          questionRiseSemitones: Os(os.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: Os(os.exclaimLiftSemitones, 0, 12)
+          variationSemitones: rb(Vb.variationSemitones, 0, 6),
+          declineSemitones: rb(Vb.declineSemitones, 0, 12),
+          questionRiseSemitones: rb(Vb.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: rb(Vb.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: Os(ss.syllableMs, 25, 200)
+        syllableMs: rb(bb.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

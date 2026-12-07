@@ -1,84 +1,70 @@
 export const id = 174;
 export const ids = [174];
 export const modules = {
-  8677: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      AditudeSdkAdaptor: () => Ps
+  8760: (bb, Lb, Qb) => {
+    Qb.r(Lb), Qb.d(Lb, {
+      GameDistributionSdkAdaptor: () => Hb
     });
-    var ks = ts(1614),
-      os = ts(1407);
-    const Es = {
-      video: "pb-slot-interstitial-video",
-      rewarded: "pb-slot-rewarded-video"
-    };
-    class Ps extends ks.e {
-      constructor() {
-        super(), this.name = "aditude"
+    var Yb = Qb(1669),
+      Vb = Qb(1452);
+    class Hb extends Yb.e {
+      constructor(bb) {
+        super(), this.setOnEndCb = bb, this.name = "gamedistribution"
       }
       static async setup() {
-        return window.tude = window.tude || {
-          cmd: []
-        }, await (0, os.d)("https://edge.aditude.io/site/bloxd-Jf9xJheMSn/bloxd-longform/bloxd.io/prod/load.js"), new Ps
-      }
-      playVideoAd(ss, Cs) {
-        this.playVideoOrRewarded("video", ss, ss)
-      }
-      playRewarded(ss, Cs) {
-        this.playVideoOrRewarded("rewarded", ss, Cs)
-      }
-      renderBanner(ss) {
-        const Cs = this.getBaseDivId(ss.adId, ss.width, ss.height);
-        window.tude.cmd.push((function() {
-          window.tude.refreshAdsViaDivMappings([{
-            divId: ss.divId,
-            baseDivId: Cs
-          }])
-        }))
-      }
-      getBaseDivId(ss, Cs, ts) {
-        return `pb-slot-bloxdio-${Cs}-${ts}${ss>1?`-${ss}`:""}`
-      }
-      playVideoOrRewarded(ss, Cs, ts) {
-        var ks;
-        let os = !1;
-        const Ps = () => {
-            document.getElementById("GenericVideoWrapper").style.display = "none", os = !0
-          },
-          Os = (ss, Cs) => {
-            console.error(`AD: Error while playing Aditude video ad: ${ss}:`, Cs), Ps(), ts()
-          };
-        if (console.log(`AD: Requesting Aditude ${ss} ad`), void 0 === (null === (ks = window.tude) || void 0 === ks ? void 0 : ks.requestInstreamPlayer)) return console.log(`AD: Aditude ad lib not loaded, no ${ss} ad playing`), void Os("Aditude ad lib not loaded", null);
-        document.getElementById("GenericVideoWrapper").style.display = "flex", document.getElementById("GenericVideoInner").classList.add("AditudeVideo"), window.tude.cmd.push((function() {
-          console.log("AD: Inside Aditude window.tude.cmd.push");
-          try {
-            window.tude.requestInstreamPlayer({
-              code: Es[ss],
-              divId: "GenericVideoInner",
-              mode: "adOnly"
-            }).then((ts => {
-              console.log("AD: Inside Aditude window.tude.requestInstreamPlayer.then"), ts.on("playerClose", ((ts, ks) => {
-                console.log("AD: Inside Aditude player.on playerClose"), console.log(`AD: Successfully finished Aditude ${ss} ad`), Ps(), Cs()
-              })).on("adPrefetchError", ((ss, Cs) => {
-                console.log("AD: Inside Aditude player.on adPrefetchError"), Os("Prefetch error", Cs)
-              })).on("adError", ((ss, Cs) => {
-                console.log("AD: Inside Aditude player.on adError"), Os("Generic error", Cs)
-              }));
-              const ks = ss => {
-                setTimeout((() => {
-                  os || ts.setVideoVolume(.5)
-                }), ss)
-              };
-              ks(500), ks(1e3), ks(1500), ks(2e3)
-            })).catch((ss => {
-              Os("Error occurred while requesting instream player", ss)
-            }))
-          } catch (ts) {
-            Os("Failed to request instream player", ts)
+        let bb;
+        let Lb;
+        return window.GD_OPTIONS = {
+          gameId: "b35b336d21654aa5a378480d13ed7225",
+          onEvent: Qb => {
+            const Yb = () => {
+              Lb && (window.adCompleteSoResume(), Lb = !1), bb && (bb(), bb = null)
+            };
+            switch (Qb.name) {
+              case "SDK_GAME_START":
+                console.log("Gamedis SDK_GAME_START"), Lb = !1, bb ? (bb(), bb = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
+                break;
+              case "SDK_GAME_PAUSE":
+                console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
+                  preventMovement: !0
+                }), Lb = !0;
+                break;
+              case "SDK_ERROR":
+                console.error("Gamedis SDK_ERROR fired"), Yb();
+                break;
+              case "SDK_GDPR_TRACKING":
+              case "SDK_GDPR_TARGETING":
+              default:
+                break;
+              case "AD_ERROR":
+                console.error("Gamedis AD_ERROR fired"), Yb();
+                break;
+              case "AD_IS_ALREADY_RUNNING":
+                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), Yb();
+                break;
+              case "DISPLAYAD_ERROR":
+                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(Qb)
+            }
           }
+        }, await (0, Vb.b)("https://html5.api.gamedistribution.com/main.min.js", {
+          id: "gamedistribution-jssdk"
+        }), new Hb((Lb => {
+          bb = Lb
         }))
+      }
+      playVideoAd(bb, Lb) {
+        this.setOnEndCb(bb), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
+      }
+      willRequestBanner() {
+        return void 0 !== window.gdsdk.AdType.Display
+      }
+      renderBanner(bb) {
+        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(bb.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, bb.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
+          containerId: bb.divId
+        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((bb => console.info(bb)))) : console.error("window.gdsdk.AdType.Display is undefined")
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

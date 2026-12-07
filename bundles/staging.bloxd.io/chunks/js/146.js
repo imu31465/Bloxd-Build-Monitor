@@ -1,68 +1,182 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  8459: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      WorldCodeAiChatGptNotice: () => qs,
-      WorldCodeAiDeepSeekNotice: () => Ds,
-      WorldCodeAiMistralNotice: () => xs,
-      d: () => Ps,
-      e: () => ps,
-      f: () => hs,
-      h: () => zs,
-      l: () => Os
+  8467: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Yb
     });
-    var ks = ts(1428),
-      os = ts(8462),
-      Es = ts(1516);
-    const Ps = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      Os = "https://openai.com/policies/terms-of-use/",
-      zs = "https://openai.com/policies/privacy-policy/",
-      hs = "https://openai.com/enterprise-privacy/",
-      ps = "https://legal.mistral.ai/terms/privacy-policy";
-
-    function xs() {
-      const {
-        t: ss
-      } = (0, ks.F)();
-      return (0, Es.jsxs)(Es.Fragment, {
-        children: [ss("aiHelperSafetyCheck:notice"), " ", (0, Es.jsx)(os.c, {
-          href: hs,
-          children: ss("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, Es.jsx)(os.c, {
-          href: ps,
-          children: ss("aiHelperSafetyCheck:privacyPolicy")
-        })]
-      })
-    }
-
-    function Ds() {
-      const {
-        t: ss
-      } = (0, ks.F)();
-      return (0, Es.jsxs)(Es.Fragment, {
-        children: [ss("superBotXd:deepSeekNotice"), " ", (0, Es.jsx)(os.c, {
-          href: Ps,
-          children: ss("superBotXd:deepSeekPrivacyPolicy")
-        })]
-      })
-    }
-
-    function qs() {
-      const {
-        t: ss
-      } = (0, ks.F)();
-      return (0, Es.jsxs)(Es.Fragment, {
-        children: [ss("aiHelperChatGpt:notice"), " ", (0, Es.jsx)(os.c, {
-          href: Os,
-          children: ss("aiHelperChatGpt:terms")
-        }), " ", (0, Es.jsx)(os.c, {
-          href: zs,
-          children: ss("aiHelperChatGpt:privacyPolicy")
-        })]
-      })
+    const Yb = {
+      canChange: !0,
+      blockReach: 6,
+      ezBridging: !0,
+      ezBridgingGrowMs: null,
+      ezTowering: !0,
+      ezToweringGrowMs: null,
+      speedMultiplier: 1,
+      crouchingSpeed: 2,
+      walkingSpeed: 4,
+      runningSpeed: 7,
+      jumpAmount: 8,
+      airJumpCount: 0,
+      jumpHoldThrust: null,
+      bunnyhopMaxMultiplier: 1.3,
+      music: null,
+      musicVolumeLevel: .6,
+      skyBox: "default",
+      minChunkAddDist: [2, 2],
+      showPlayersInUnloadedChunks: !1,
+      useInventory: !0,
+      useFullInventory: !0,
+      inventoryColourOverride: null,
+      highlightedHotbarSlots: [],
+      canCraft: !0,
+      canFish: !0,
+      canPickUpItems: !0,
+      predictDroppedItems: !1,
+      playerZoom: 0,
+      zoomOutDistance: 3,
+      maxPlayerZoom: 15,
+      holdThirdPerson: !1,
+      currencyAmounts: null,
+      shopInfo: null,
+      seasonPassLiveXp: null,
+      lobbyManage: null,
+      lobbyLeaderboardInfo: {
+        name: {
+          displayName: "Name",
+          sortPriority: 0
+        }
+      },
+      canCustomiseChar: !0,
+      defaultBlock: "Block of Gold",
+      cantChangeError: "You cannot modify this block",
+      cantBreakError: null,
+      cantBuildError: null,
+      touchscreenActionButton: null,
+      strictFluidBuckets: !0,
+      strictLavaBuckets: !1,
+      preserveProtectedFluidSources: !1,
+      fillBrokenBlocksWithWater: !1,
+      fluidFlow: !1,
+      canUseZoomKey: !0,
+      canAltAction: !0,
+      canSeeNametagsThroughWalls: !0,
+      showBasicMovementControls: !0,
+      survivalOnboarding: null,
+      middleTextTop: "",
+      middleTextUpper: "",
+      middleTextLower: "",
+      headerChips: [],
+      customVariationTitle: "",
+      RightInfoText: "",
+      crosshairText: "",
+      numClosestPlayersVisible: null,
+      showProgressBar: !1,
+      showKillfeed: !0,
+      showChatBubbles: !1,
+      dialogue: null,
+      chatChannels: null,
+      creative: !1,
+      flySpeedMultiplier: 1.5,
+      canPickBlocks: !0,
+      compassTarget: [0, 0, 0],
+      ttbMultiplier: 1,
+      inventoryItemsMoveable: !0,
+      invincible: !1,
+      maxShield: 100,
+      initialShield: 0,
+      maxHealth: 100,
+      initialHealth: 100,
+      healthRegenAmount: .05,
+      healthRegenInterval: 4e3,
+      healthRegenStartAfter: 5e3,
+      effectDamageDuration: 8e3,
+      effectSpeedDuration: 8e3,
+      effectDamageReductionDuration: 13e3,
+      effectHealthRegenDuration: 5e3,
+      potionEffectDuration: 12e3,
+      splashPotionEffectDuration: 8e3,
+      arrowPotionEffectDuration: 6e3,
+      cameraTint: null,
+      fogChunkDistanceOverride: null,
+      fogBlockDistanceOverride: null,
+      fogColourOverride: null,
+      fogOnSkybox: !1,
+      secsToRespawn: 5,
+      usePlayAgainButton: !1,
+      postMatchReport: null,
+      matchReplay: null,
+      autoRespawn: !1,
+      respawnButtonText: "general:respawn",
+      useRespawnButton: !0,
+      killstreakDuration: 2e8,
+      dealingDamageMultiplier: 1,
+      dealingDamageHeadMultiplier: 1.75,
+      dealingDamageLegMultiplier: 1,
+      dealingDamageDefaultMultiplier: 1,
+      gunshotOrigin: "default",
+      receivingDamageMultiplier: 1,
+      isReceivingDamageCooldownGlobal: !0,
+      horizontalKnockbackMultiplier: 1,
+      verticalKnockbackMultiplier: 1,
+      stompDamageMultiplier: 0,
+      stompDamageRadius: 0,
+      crouchMobDetectionRadiusMultiplier: 2,
+      droppedItemScale: 1,
+      movementBasedFovScale: 1,
+      airFrictionScale: 1,
+      groundFrictionScale: 1,
+      airAccScale: 1,
+      airMomentumConservation: !1,
+      gravityMultiplier: 1,
+      bounciness: 0,
+      canClimbWalls: !1,
+      canCrouch: !0,
+      fallDamage: !1,
+      canEditCode: !1,
+      canUseDevCreativeItems: !1,
+      auraPerLevel: 100,
+      maxAuraLevel: 0,
+      proximityFadeDistance: .625,
+      proximityFadeMinOpacity: .5,
+      forcedCameraDirection: null,
+      forcedCameraDirectionTransitionMs: 0,
+      cameraRoll: 0,
+      cameraRollTransitionMs: 0,
+      cameraRotationOffset: [0, 0, 0],
+      cameraPositionOffset: [0, 0, 0],
+      gameCamera: {
+        mode: "default"
+      },
+      spectatingPlayer: null,
+      lightingOverride: null,
+      skyLightColourOverride: null,
+      ambientLightColourOverride: null,
+      visionMinLightColour: null,
+      heldLightColourOverride: null,
+      heldLightRangeOverride: null,
+      heldLightConeAngleOverride: null,
+      dayNightSunOpacity: null,
+      dayNightMoonOpacity: null,
+      dayNightStarOpacity: null,
+      hideCoordinates: !1,
+      canRecordReplays: !0,
+      groundArrowPath: null,
+      _aura: 0,
+      _shield: 0,
+      _health: null,
+      _tasks: null,
+      _availableLeaderboards: null,
+      _shopVersion: Qb(2457).b,
+      _canSeeWorldCode: !1,
+      _pendingSpawn: null,
+      _totalMaxHealth: null,
+      _ignoreBasicBoards: !0,
+      _spectatorHud: null,
+      _spectatorItems: null,
+      customButtons: null
     }
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

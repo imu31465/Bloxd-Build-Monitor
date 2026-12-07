@@ -1,2700 +1,888 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  36532: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => hs
+  40172: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => kb,
+      e: () => ab,
+      g: () => Xb,
+      k: () => Nb,
+      n: () => wb,
+      r: () => lb,
+      u: () => ib
     });
-    var ks = ts(1803),
-      os = ts(1801),
-      Es = ts(2500),
-      Ps = ts(2295),
-      Os = ts(1516);
+    var Yb = Qb(36801),
+      Vb = Qb(3852),
+      Hb = Qb(3861),
+      Sb = Qb(10909),
+      rb = Qb(1804),
+      fb = Qb(39712),
+      mb = Qb(73),
+      Ab = Qb(90),
+      Fb = Qb(1569);
 
-    function zs(ss) {
-      return Array.isArray(ss) ? ss.map((ss => "object" === typeof ss && "style" in ss && ss.style ? {
-        ...ss,
+    function wb() {
+      var bb;
+      return (0, rb.h)(Vb.h, (0, Vb.x)()), (0, Fb.jsx)(Fb.Fragment, {
+        children: null === (bb = (0, Vb.x)()) || void 0 === bb ? void 0 : bb.content
+      })
+    }
+
+    function Xb(bb) {
+      var Lb;
+      let {
+        show: Qb
+      } = bb;
+      (0, rb.h)(Vb.h, (0, Vb.x)());
+      const fb = null === (Lb = (0, Vb.x)()) || void 0 === Lb ? void 0 : Lb.menu;
+      return (0, mb.useEffect)((() => {
+        var bb;
+        Qb || (null === fb || void 0 === fb || null === (bb = fb.onClose) || void 0 === bb || bb.call(fb), (0, Hb.p)())
+      }), [Qb, fb]), (0, mb.useEffect)((() => Qb ? (0, Sb.g)(Hb.y, Hb.h) : void 0), [Qb]), (0, Fb.jsx)(Yb.d, {
+        showing: Qb,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === fb || void 0 === fb ? void 0 : fb.content
+      })
+    }
+    const Gb = new Map;
+
+    function Tb(bb) {
+      let Lb = Gb.get(bb);
+      return Lb || (Lb = new fb.d, Gb.set(bb, Lb)), Lb
+    }
+
+    function kb(bb) {
+      let {
+        placement: Lb = "bottom"
+      } = bb;
+      const Qb = (0, mb.useRef)(null);
+      return (0, mb.useLayoutEffect)((() => Tb(Lb).claim(Qb.current)), [Lb]), (0, Fb.jsx)("div", {
+        ref: Qb,
+        id: `clientGameHud-${Lb}`,
         style: {
-          ...ss.style,
-          colour: void 0,
-          color: void 0
+          display: "contents"
         }
-      } : ss)) : ss
+      })
     }
 
-    function hs(ss) {
-      var Cs, ts;
+    function ib(bb) {
+      return (0, fb.f)(Tb(bb))
+    }
+
+    function ab(bb) {
       let {
-        title: hs,
-        buttonText: ps,
-        onClick: xs,
-        analyticsClick: Ds,
-        touchPressOn: qs
-      } = ss;
-      return (0, Os.jsxs)("div", {
-        className: "ShopHyperOffer",
-        "data-pad-focusable": !0,
-        ...(0, ks.getAnalyticsClickAttributes)(Ds),
-        ...qs ? (0, os.i)(xs, qs) : {
-          onClick: xs
+        children: Lb,
+        placement: Qb = "bottom"
+      } = bb;
+      const Yb = ib(Qb);
+      return Yb ? (0, Ab.createPortal)(Lb, Yb) : null
+    }
+    const lb = new fb.d;
+
+    function Nb() {
+      const bb = (0, fb.f)(lb);
+      return (0, Fb.jsx)("div", {
+        className: "ClientGameTopCentre",
+        style: null === bb ? void 0 : {
+          "--top-hud-floor": `${bb}px`
         },
-        children: [(0, Os.jsx)(Es.c, {
-          className: "ShopHyperOfferLogo"
-        }), (0, Os.jsx)("div", {
-          className: "ShopHyperOfferTitle",
-          children: (0, Os.jsx)(Ps.c, {
-            text: null !== (Cs = zs(hs)) && void 0 !== Cs ? Cs : ""
-          })
-        }), (0, Os.jsx)("div", {
-          className: "ShopHyperOfferButton",
-          children: (0, Os.jsx)(Ps.c, {
-            text: null !== (ts = zs(ps)) && void 0 !== ts ? ts : ""
-          })
-        })]
-      })
-    }
-  },
-  11031: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => zs
-    });
-    var ks = ts(12),
-      os = ts(2701),
-      Es = ts(1636),
-      Ps = ts(1705),
-      Os = ts(5625);
-    const zs = async () => {
-      if ((0, Ps.m)()) {
-        if (!0 !== await Es.NotificationProvider.showPromptPopup({
-            title: "controller:menusLeaveGameTitle",
-            confirmText: "controller:menusLeaveGameLeave",
-            cancelText: "controller:menusLeaveGameStay",
-            destructive: !0
-          }).getResult() || "inGame" !== ks.c.get("gameState")) return
-      }
-      const ss = await (0, Os.c)();
-      "stay" !== ss && "inGame" === ks.c.get("gameState") && ("save" === ss && (0, Os.k)(), (0, os.f)())
-    }
-  },
-  42483: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os
-    });
-    const ks = 1e3;
-
-    function os(ss, Cs) {
-      const ts = performance.now() + ss;
-      return 0 !== Cs && Math.abs(ts - Cs) < ks ? Cs : ts
-    }
-  },
-  42474: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => Es,
-      f: () => Ps
-    });
-    var ks = ts(14),
-      os = ts(1707);
-    class Es {
-      constructor(ss, Cs) {
-        this.sliceEvent = ss, this.slices = Cs, this.seq = 0
-      }
-      get(ss) {
-        return this.slices[ss]
-      }
-      set(ss, Cs) {
-        this.slices[ss] = Cs, ks.j.vx(this.sliceEvent(ss), Cs, !0)
-      }
-      entry(ss) {
-        return {
-          seq: ++this.seq,
-          at: performance.now(),
-          wire: ss
-        }
-      }
-    }
-
-    function Ps(ss, Cs) {
-      return (0, os.d)(ss.sliceEvent(Cs), (() => ss.get(Cs)))
-    }
-  },
-  42447: (ss, Cs, ts) => {
-    ts.r(Cs), ts.d(Cs, {
-      default: () => JC
-    });
-    var ks = ts(49);
-    const os = "bedwarsLobby";
-    var Es = ts(3865),
-      Ps = ts(41110),
-      Os = ts(42455),
-      zs = ts(1325),
-      hs = ts.n(zs),
-      ps = ts(392),
-      xs = ts(380),
-      Ds = ts(685),
-      qs = ts(12),
-      fs = ts(11031),
-      Hs = ts(2418),
-      Ts = ts(1679),
-      Ms = ts(2295),
-      ws = ts(1766),
-      Xs = ts(1428),
-      As = ts(42465),
-      Ss = ts(42467),
-      us = ts(2477),
-      ns = ts(39738),
-      vs = ts(42474),
-      ls = ts(36582),
-      Vs = ts(1516);
-    const Gs = "bedwarsOverlays:",
-      as = {
-        void: `${Gs}diedVoid`,
-        fall: `${Gs}diedFall`,
-        mob: `${Gs}diedMob`,
-        other: "respawnPage:youDied"
-      };
-
-    function Fs(ss, Cs) {
-      return ss(as["player" === Cs ? "other" : Cs])
-    }
-
-    function Bs(ss, Cs) {
-      const [, ts, ks, os, Es] = Cs;
-      return "spectated" === ts ? "" === os ? ss(`${Gs}matchOver`) : ss(`${Gs}teamWins`, {
-        team: (0, ls.i)(ss, os)
-      }) : "win" === ts ? ss(`${Gs}victory`) : 0 === ks || Es.length <= 2 ? ss(`${Gs}defeat`) : ss(`${Gs}placeTitle`, {
-        place: String(ks)
-      })
-    }
-
-    function bs(ss) {
-      var Cs;
-      const ts = null === (Cs = (0, vs.f)(ss, "hud").wire) || void 0 === Cs ? void 0 : Cs[0],
-        {
-          wire: ks,
-          lobbyAt: os
-        } = (0, vs.f)(ss, "roundEnd"),
-        Es = (0, ns.l)(os) > 0;
-      return "ended" === ts && "roundEnd" === ks[0] && "spectated" !== ks[1] && Es ? ks : null
-    }
-
-    function cs(ss) {
-      let {
-        result: Cs
-      } = ss;
-      const {
-        t: ts
-      } = (0, Xs.F)(), ks = Cs[3];
-      return (0, Vs.jsxs)("div", {
-        className: hs()("BedwarsResultHeading", {
-          Won: "win" === Cs[1]
-        }),
-        children: [(0, Vs.jsx)("div", {
-          className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: Bs(ts, Cs)
-        }), "" !== ks && (0, Vs.jsx)("div", {
-          className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, ls.j)(ks),
-          children: ts(`${Gs}teamWins`, {
-            team: (0, ls.i)(ts, ks)
-          })
-        })]
-      })
-    }
-
-    function Ks(ss) {
-      let {
-        team: Cs,
-        gone: ts = !1
-      } = ss;
-      return (0, Vs.jsx)("span", {
-        className: hs()("BedwarsBedIcon", {
-          Gone: ts
-        }),
-        children: (0, Vs.jsx)(us.c, {
-          itemName: (0, ls.f)(Cs),
-          amount: 0
+        children: (0, Fb.jsx)(kb, {
+          placement: "topCentre"
         })
       })
     }
+  },
+  10909: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      c: () => Hb,
+      g: () => Vb
+    });
+    let Yb = null;
+    const Vb = function(bb) {
+        const Lb = {
+          cycle: bb,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return Yb = Lb, () => {
+          Yb === Lb && (Yb = null)
+        }
+      },
+      Hb = () => {
+        var bb;
+        return null !== (bb = Yb) && void 0 !== bb && bb.canCycle() ? Yb.cycle : null
+      }
+  },
+  42309: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Sb
+    });
+    var Yb = Qb(42301),
+      Vb = Qb(1569);
+    const Hb = 1.5;
 
-    function Rs(ss) {
-      var Cs;
+    function Sb(bb) {
       let {
-        store: ts,
-        variation: ks
-      } = ss;
-      const {
-        t: os
-      } = (0, Xs.F)(), Ps = (0, vs.f)(ts, "leaderboard"), Os = (0, vs.f)(ts, "spectators"), zs = (0, Ss.o)(), [, xs = "", Ds = "", Hs = "", , Ms = []] = null !== (Cs = (0, vs.f)(ts, "hud").wire) && void 0 !== Cs ? Cs : [], us = Ms.filter((ss => ss[3] > 0)), ns = (0, ls.A)(us, Hs);
-      return (0, Vs.jsx)(As.g, {
-        titleId: "bedwarsBoardTitle",
-        title: os(`${Gs}mode_${null!==ks&&void 0!==ks?ks:"4v4v4v4"}`),
-        className: hs()("BedwarsBoard", {
-          BedwarsBoardCols3: gs(Ms.length)
-        }),
-        leading: (0, Vs.jsxs)(ws.H, {
-          className: "BedwarsBoardLeave",
+        zoom: Lb,
+        zoomInLabel: Qb,
+        zoomOutLabel: Sb
+      } = bb;
+      return (0, Vb.jsxs)("div", {
+        className: "ClientGameMapZoomControls",
+        children: [(0, Vb.jsx)("button", {
+          type: "button",
+          "aria-label": Qb,
+          disabled: Lb.view.zoom >= Yb.d,
           onClick: () => {
-            (0, fs.b)()
+            Lb.zoomBy(Hb)
           },
-          children: [(0, Vs.jsx)(Ts.c, {
-            name: "arrow-left"
-          }), " ", os(`${Gs}leave`)]
-        }),
-        meta: (0, Vs.jsxs)(Vs.Fragment, {
-          children: [xs && (0, Vs.jsx)("span", {
-            children: xs
-          }), Ds && (0, Vs.jsx)("span", {
-            className: "BedwarsBoardMutation",
-            children: Ds
-          })]
-        }),
-        footer: (0, Vs.jsxs)(Vs.Fragment, {
-          children: [(0, Vs.jsx)("span", {
-            className: "BedwarsBoardWatching",
-            children: Os.length > 0 && (0, Vs.jsxs)(Vs.Fragment, {
-              children: [(0, Vs.jsx)(Ts.c, {
-                name: "eye"
-              }), " ", os(`${Gs}watching`, {
-                count: Os.length
-              }), " ", (0, Vs.jsx)("span", {
-                className: "BedwarsBoardWatchingNames",
-                children: Os.map(zs).join(", ")
-              })]
-            })
-          }), (0, Vs.jsx)(ws.c, {
-            onClick: () => {
-              (0, Es.o)(), qs.c.set({
-                openEverythingMenuName: ps.l.LOBBY_LEADERBOARD
-              })
-            },
-            children: os(`${Gs}lobbyAndPlayers`)
-          })]
-        }),
-        children: ns.map((ss => (0, Vs.jsx)(Ls, {
-          team: ss,
-          mine: ss[0] === Hs,
-          rows: Ps.filter((Cs => Cs[2] === ss[0]))
-        }, ss[0])))
-      })
-    }
-
-    function Ls(ss) {
-      let {
-        team: [Cs, ts, ks, , os],
-        mine: Es,
-        rows: Ps
-      } = ss;
-      const {
-        t: Os
-      } = (0, Xs.F)(), zs = (0, Ss.o)(), ps = (0, Ss.m)(), xs = (0, Hs.g)("lobbyLeaderboardRows"), Ds = (0, Hs.g)("players"), qs = [{
-        key: "name",
-        header: (0, Vs.jsxs)("span", {
-          className: "MatchBoardTeam",
-          children: [(0, Vs.jsxs)("span", {
-            className: "BedwarsBoardTeamName",
-            children: [(0, Vs.jsx)(Ks, {
-              team: Cs,
-              gone: "gone" === ts
-            }), (0, ls.i)(Os, Cs), Es && (0, Vs.jsxs)("span", {
-              className: "MatchBoardYou",
-              children: [" \xb7 ", Os(`${Gs}you`)]
-            })]
-          }), (0, Vs.jsxs)("span", {
-            className: "BedwarsBoardBed",
-            children: ["gone" !== ts && (0, Vs.jsxs)(Vs.Fragment, {
-              children: [(0, Vs.jsx)(Ts.c, {
-                name: "check"
-              }), " ", Os(`${Gs}bed`)]
-            }), "gone" === ts && !os && Os(`${Gs}alive`, {
-              players: String(ks)
-            }), "gone" === ts && os && Os(`${Gs}out`)]
-          })]
-        })
-      }, {
-        key: "kills",
-        header: (0, Vs.jsx)("abbr", {
-          title: Os(`${Gs}kills`),
-          children: Os(`${Gs}killsShort`)
-        })
-      }, {
-        key: "finalKills",
-        header: (0, Vs.jsx)("abbr", {
-          title: Os(`${Gs}finalKills`),
-          children: Os(`${Gs}finalKillsShort`)
-        })
-      }, {
-        key: "beds",
-        header: (0, Vs.jsx)("abbr", {
-          title: Os(`${Gs}bedsBroken`),
-          children: Os(`${Gs}bedsShort`)
-        })
-      }];
-      return (0, Vs.jsx)(As.c, {
-        className: hs()("BedwarsBoardCard", {
-          Mine: Es
-        }),
-        columns: qs,
-        teamStyle: (0, ls.j)(Cs),
-        rows: Ps,
-        getRowKey: ss => ss[0],
-        renderRow: ss => {
-          let [Cs, ts, , ks, os, Es, Ps] = ss;
-          return (0, Vs.jsx)(As.b, {
-            playerId: Cs,
-            name: Us(Ds.byId[Cs], zs(ts)),
-            mine: Cs === ps,
-            dead: "alive" !== Ps,
-            note: ys(xs[Cs]),
-            values: [ks, os, Es]
-          })
-        }
-      })
-    }
-
-    function gs(ss) {
-      return 3 === ss || 5 === ss || 6 === ss
-    }
-
-    function Us(ss, Cs) {
-      var ts;
-      if ((null === ss || void 0 === ss ? void 0 : ss.name) !== Cs) return Cs;
-      const ks = null === (ts = ss.cosmetics) || void 0 === ts ? void 0 : ts.nameColour;
-      return (0, Vs.jsx)(Ms.c, {
-        text: (0, xs.q)(ss.ranks, Cs, ks === Ds.b ? void 0 : ks)
-      })
-    }
-
-    function ys(ss) {
-      var Cs, ts;
-      const ks = null === ss || void 0 === ss || null === (Cs = ss.values) || void 0 === Cs ? void 0 : Cs.rank,
-        os = null === ss || void 0 === ss || null === (ts = ss.values) || void 0 === ts ? void 0 : ts.mmrDisplay;
-      return void 0 === ks || void 0 === os ? null : (0, Vs.jsxs)(Vs.Fragment, {
-        children: [(0, Vs.jsx)(Ms.c, {
-          text: ks
-        }), " \xb7 ", (0, Vs.jsx)(Ms.c, {
-          text: os
-        })]
-      })
-    }
-    var Ws = ts(42483);
-    const is = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
-
-    function rs(ss) {
-      return `bedwars:${ss}`
-    }
-    class Zs extends vs.b {
-      constructor() {
-        super(rs, {
-          hud: {
-            wire: null,
-            scheduleAt: [],
-            shrinkAt: 0
+          children: "+"
+        }), (0, Vb.jsx)("button", {
+          type: "button",
+          "aria-label": Sb,
+          disabled: Lb.view.zoom <= 1,
+          onClick: () => {
+            Lb.zoomBy(1 / Hb)
           },
-          lobby: {
-            wire: ["none"],
-            startsAt: 0
-          },
-          roundEnd: {
-            wire: ["none"],
-            lobbyAt: 0
-          },
-          leaderboard: [],
-          spectators: [],
-          finalKills: [],
-          bedDestroyed: null,
-          teamEliminated: null,
-          eliminations: [],
-          upgrade: null,
-          alarm: null,
-          death: null
-        })
-      }
-      sD(ss, Cs) {
-        switch (ss) {
-          case "bedwarsHud":
-            return this.receiveHud(Cs), !0;
-          case os: {
-            const ss = Cs;
-            return this.set("lobby", {
-              wire: ss,
-              startsAt: "lobby" === ss[0] ? (0, Ws.b)(ss[2], this.get("lobby").startsAt) : 0
-            }), !0
-          }
-          case "bedwarsRoundEnd": {
-            const ss = Cs;
-            return this.set("roundEnd", {
-              wire: ss,
-              lobbyAt: "roundEnd" === ss[0] ? performance.now() + ss[9] : 0
-            }), !0
-          }
-          case "bedwarsLeaderboard": {
-            const [ss, ts] = Cs;
-            return this.set("leaderboard", ss), this.set("spectators", ts), !0
-          }
-          case "bedwarsEvent":
-            return this.receiveEvent(Cs), !0;
-          default:
-            return !1
-        }
-      }
-      receiveHud(ss) {
-        var Cs;
-        const ts = this.get("hud"),
-          ks = (null === (Cs = ts.wire) || void 0 === Cs ? void 0 : Cs[0]) === ss[0];
-        if (ts.wire && !ks && "lobby" === ss[0]) {
-          for (const ss of is) this.set(ss, null);
-          this.set("eliminations", [])
-        }
-        const os = new Map(ks && ts.wire ? ts.wire[6].map(((ss, Cs) => {
-            let [ks] = ss;
-            return [ks, ts.scheduleAt[Cs]]
-          })) : []),
-          [Es, Ps] = ss[7];
-        this.set("hud", {
-          wire: ss,
-          scheduleAt: ss[6].map((ss => {
-            var Cs;
-            let [ts, ks] = ss;
-            return (0, Ws.b)(ks, null !== (Cs = os.get(ts)) && void 0 !== Cs ? Cs : 0)
-          })),
-          shrinkAt: "scheduled" === Es ? (0, Ws.b)(Ps, ts.shrinkAt) : 0
-        })
-      }
-      receiveEvent(ss) {
-        switch (ss[0]) {
-          case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(ss)]);
-            break;
-          case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(ss));
-            break;
-          case "teamEliminated": {
-            const Cs = this.entry(ss);
-            this.set("teamEliminated", Cs), this.set("eliminations", [...this.get("eliminations"), Cs]);
-            break
-          }
-          case "upgrade":
-            this.set("upgrade", this.entry(ss));
-            break;
-          case "alarm":
-            this.set("alarm", this.entry(ss));
-            break;
-          case "death":
-            this.set("death", this.entry(ss))
-        }
-      }
-    }
-    var Qs = ts(42485),
-      Is = ts(42490),
-      Ys = ts(42497);
-
-    function ds(ss) {
-      let {
-        store: Cs,
-        votes: ts
-      } = ss;
-      const ks = (0, vs.f)(Cs, "lobby");
-      if ("lobby" !== ks.wire[0]) return null;
-      const os = ks.wire;
-      return (0, Vs.jsx)(Qs.e, {
-        status: (0, Vs.jsx)(es, {
-          wire: os,
-          startsAt: ks.startsAt
-        }),
-        cards: os[7].length > 0 && (0, Vs.jsx)(Ys.b, {
-          maps: os[7],
-          myVoteWeight: os[8],
-          votes: ts,
-          imageDir: "bedwars",
-          className: "BedwarsVoteStrip",
-          mutationLabel: ss => "" === ss ? null : ss
-        })
-      })
-    }
-    const es = (0, ks.memo)((function(ss) {
-      let {
-        wire: Cs,
-        startsAt: ts
-      } = ss;
-      const [, ks, , os, Es, Ps, Os] = Cs, {
-        t: zs
-      } = (0, Xs.F)();
-      return (0, Vs.jsxs)(Is.k, {
-        waiting: "waiting" === ks,
-        startsAt: ts,
-        children: [Ps.length > 0 && (0, Vs.jsxs)("span", {
-          className: "BedwarsLobbyTeams",
-          children: [(0, Vs.jsx)("span", {
-            className: "BedwarsLobbyPads",
-            children: Ps.map((ss => {
-              let [Cs, ts, ks] = ss;
-              return (0, Vs.jsx)(Is.d, {
-                className: "BedwarsLobbyPad",
-                label: Os === Cs ? (0, ls.i)(zs, Cs) : void 0,
-                title: (0, ls.i)(zs, Cs),
-                count: ts,
-                cap: ks,
-                mine: Os === Cs,
-                style: (0, ls.j)(Cs)
-              }, Cs)
-            }))
-          }), (0, Vs.jsx)(Is.o, {
-            onPad: "" !== Os
-          })]
-        }), 0 === Ps.length && (0, Vs.jsx)(Is.g, {
-          count: os,
-          max: Es
+          children: "\u2212"
         })]
       })
-    }));
-    var Ns = ts(1762),
-      ms = ts(39613),
-      sC = ts(36715),
-      CC = ts(42500),
-      tC = ts(42505);
-
-    function kC(ss) {
-      let {
-        moments: Cs
-      } = ss;
+    }
+  },
+  42185: (bb, Lb, Qb) => {
+    function Yb(bb, Lb, Qb) {
+      var Yb;
       const {
-        t: ts
-      } = (0, Xs.F)(), {
-        isTouchScreen: ks
-      } = (0, qs.j)(["isTouchScreen"]), {
-        bedLost: os,
-        stamp: Es
-      } = Cs;
-      return (0, Vs.jsxs)(Vs.Fragment, {
-        children: [null !== os && (0, Vs.jsx)("div", {
-          className: "BedwarsBedLostEdge"
-        }, os), null !== Es && (0, Vs.jsx)(tC.e, {
-          place: ks ? "BelowCrosshair" : "OverHotbar",
-          children: (0, Vs.jsxs)("div", {
-            className: "BedwarsFinalKillStamp",
-            children: [(0, Vs.jsxs)("b", {
-              className: "SmallTextBold",
-              children: [(0, Vs.jsx)(Ts.c, {
-                name: "skull"
-              }), ts(`${ls.d}finalKill`)]
-            }), (0, Vs.jsx)("span", {
-              className: "SmallTextBold",
-              children: Es.victimName
-            })]
-          }, Es.id)
-        })]
-      })
-    }
-
-    function oC(ss) {
-      let {
-        myTeam: Cs
-      } = ss;
-      const {
-        t: ts
-      } = (0, Xs.F)();
-      return (0, Vs.jsxs)("div", {
-        className: "BedwarsBedLostBanner",
-        children: [(0, Vs.jsxs)("div", {
-          className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, Vs.jsx)("span", {
-            className: "BedwarsBedLostItem",
-            children: (0, Vs.jsx)(us.c, {
-              itemName: (0, ls.f)(Cs),
-              amount: 0
-            })
-          }), ts(`${ls.d}yourBedDestroyed`)]
-        }), (0, Vs.jsx)("div", {
-          className: "BedwarsBedLostSub SmallTextBold",
-          children: ts(`${ls.d}noMoreRespawns`)
-        })]
-      })
-    }
-
-    function EC(ss) {
-      let {
-        hud: Cs,
-        wire: ts,
-        moments: os
-      } = ss;
-      const [Es, Ps] = (0, ks.useState)(null), [Os, zs] = (0, ks.useState)(null), {
-        top: hs
-      } = (0, sC.l)(Os, Es);
-      (0, CC.b)(Os, hs);
-      const [, , , ps, , xs, Ds, qs] = ts, fs = "scheduled" === qs[0] && (0 === Ds.length || Cs.shrinkAt < Cs.scheduleAt[0]);
-      return (0, Vs.jsxs)("div", {
-        ref: Ps,
-        className: "BedwarsTopHud",
-        style: null === hs ? void 0 : {
-          top: hs
-        },
-        children: [(0, Vs.jsxs)("div", {
-          ref: zs,
-          className: "BedwarsTopStatus",
-          children: [(0, Vs.jsx)("div", {
-            className: "BedwarsTeamStrip",
-            children: (0, ls.A)(xs, ps).map((ss => (0, Vs.jsx)(PC, {
-              team: ss,
-              mine: ss[0] === ps,
-              flashing: os.flashes.has(ss[0])
-            }, ss[0])))
-          }), (0, Vs.jsxs)("div", {
-            className: "BedwarsPhaseRow",
-            children: [Ds.length > 0 && !fs && (0, Vs.jsx)(OC, {
-              phase: Ds[0][0],
-              endsAt: Cs.scheduleAt[0]
-            }), "collapsing" === qs[0] && (0, Vs.jsx)(zC, {
-              endsAt: 0
-            }), fs && (0, Vs.jsx)(zC, {
-              endsAt: Cs.shrinkAt
-            })]
-          })]
-        }), null !== os.bedLost && (0, Vs.jsx)(oC, {
-          myTeam: ps
-        }, os.bedLost), null !== os.toast && (0, Vs.jsx)(hC, {
-          toast: os.toast
-        }, os.toast.id)]
-      })
-    }
-
-    function PC(ss) {
-      let {
-        team: Cs,
-        mine: ts,
-        flashing: ks
-      } = ss;
-      const {
-        t: os
-      } = (0, Xs.F)(), {
-        isTouchScreen: Es
-      } = (0, qs.j)(["isTouchScreen"]), [Ps, Os, zs, ps, xs] = Cs, Ds = "gone" !== Os;
-      return (0, Vs.jsxs)("div", {
-        className: hs()("BedwarsTeamChip", {
-          Mine: ts,
-          Out: xs,
-          NoBed: !Ds && !xs,
-          Flash: ks
-        }),
-        style: (0, ls.j)(Ps),
-        children: [xs && (0, Vs.jsx)(Ts.c, {
-          name: "xmark",
-          className: "BedwarsTeamChipX"
-        }), !xs && Ds && (0, Vs.jsx)("span", {
-          className: "BedwarsTeamChipBed",
-          children: (0, Vs.jsx)(us.c, {
-            itemName: (0, ls.f)(Ps),
-            amount: 0
-          })
-        }), !xs && !Ds && (0, Vs.jsx)("span", {
-          className: "BedwarsTeamChipCount",
-          children: zs
-        }), !xs && ps > 1 && (0, Vs.jsx)("span", {
-          className: "BedwarsTeamChipPips",
-          children: Array.from({
-            length: ps
-          }, ((ss, Cs) => (0, Vs.jsx)("i", {
-            className: hs()({
-              On: Cs < zs
-            })
-          }, Cs)))
-        }), ts && !Es && (0, Vs.jsx)("span", {
-          className: "BedwarsYouTag",
-          children: os(`${ls.d}you`)
-        })]
-      })
-    }
-
-    function OC(ss) {
-      let {
-        phase: Cs,
-        endsAt: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, Xs.F)(), os = (0, ns.l)(ts), Es = (0, ls.u)(Cs);
-      return (0, Vs.jsxs)("div", {
-        className: hs()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === Cs,
-          Pulse: os <= 10
-        }),
-        children: [null !== Es && (0, Vs.jsx)("span", {
-          className: "BedwarsPhaseItem",
-          children: (0, Vs.jsx)(us.c, {
-            itemName: Es,
-            amount: 0
-          })
-        }), null === Es && (0, Vs.jsx)(Ts.c, {
-          name: "shield-halved",
-          className: "BedwarsPhaseIcon"
-        }), (0, Vs.jsx)("span", {
-          children: (0, ls.g)(ks, Cs)
-        }), (0, Vs.jsx)("b", {
-          children: (0, ns.e)(os)
-        })]
-      })
-    }
-
-    function zC(ss) {
-      let {
-        endsAt: Cs
-      } = ss;
-      const {
-        t: ts
-      } = (0, Xs.F)(), ks = (0, ns.l)(Cs);
-      return (0, Vs.jsxs)("div", {
-        className: hs()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== Cs && ks <= 10
-        }),
-        children: [(0, Vs.jsx)(Ts.c, {
-          name: "triangle-exclamation",
-          className: "BedwarsPhaseIcon"
-        }), (0, Vs.jsx)("span", {
-          children: ts(0 === Cs ? `${ls.d}arenaCollapsing` : `${ls.d}arenaCollapse`)
-        }), 0 !== Cs && (0, Vs.jsx)("b", {
-          children: (0, ns.e)(ks)
-        })]
-      })
-    }
-
-    function hC(ss) {
-      let {
-        toast: Cs
-      } = ss;
-      const {
-        accent: ts,
-        iconItem: ks,
-        icon: os = "arrow-up",
-        title: Es,
-        sub: Ps
-      } = Cs, Os = "team" in ts ? ts.team : null;
-      return (0, Vs.jsxs)("div", {
-        className: hs()("BedwarsToast SmallTextBold", "tone" in ts ? ts.tone : "Team"),
-        style: null === Os ? void 0 : (0, ls.j)(Os),
-        children: [null !== ks && (0, Vs.jsx)("span", {
-          className: "BedwarsToastItem",
-          children: (0, Vs.jsx)(us.c, {
-            itemName: ks,
-            amount: 0
-          })
-        }), null === ks && (0, Vs.jsx)(Ts.c, {
-          name: os,
-          className: "BedwarsToastIcon"
-        }), (0, Vs.jsx)("span", {
-          className: "BedwarsToastTitle",
-          children: Es
-        }), "" !== Ps && (0, Vs.jsx)("span", {
-          className: "BedwarsToastSub",
-          children: Ps
-        })]
-      })
-    }
-    var pC = ts(3846),
-      xC = ts(39694),
-      DC = ts(42509);
-    const qC = "BedwarsWalletAboveBars";
-    let fC = 1;
-
-    function HC() {
-      const ss = (0, pC.i)("currencyAmounts");
-      return ss ? (0, Vs.jsx)(xC.d, {
-        placement: "statBars",
-        children: (0, Vs.jsx)(TC, {
-          currencies: ss
-        })
-      }) : null
-    }
-
-    function TC(ss) {
-      let {
-        currencies: Cs
-      } = ss;
-      const [ts, os] = (0, ks.useState)(null), [Es, Ps] = (0, ks.useState)(null), Os = function(ss, Cs) {
-        const [ts, os] = (0, ks.useState)(!1);
-        return (0, ks.useLayoutEffect)((() => {
-          const ts = null === ss || void 0 === ss ? void 0 : ss.closest(".BottomScreenStatBarList");
-          if (!ss || !Cs || !ts) return;
-          const ks = () => {
-            const ks = ts.getBoundingClientRect(),
-              Es = ts.querySelector(".BottomScreenStatBarWrapper"),
-              Ps = ks.left + Cs.getBoundingClientRect().width,
-              Os = Es ? Es.getBoundingClientRect().left - 8 : ks.right;
-            os(Os - Ps < ss.scrollWidth)
-          };
-          ks();
-          const Es = new ResizeObserver(ks);
-          Es.observe(ts), Es.observe(ss), Es.observe(Cs);
-          const Ps = new MutationObserver(ks);
-          return Ps.observe(ts, {
-            childList: !0
-          }), () => {
-            Es.disconnect(), Ps.disconnect()
-          }
-        }), [ss, Cs]), (0, ks.useEffect)((() => (document.body.classList.toggle(qC, ts), () => {
-          document.body.classList.remove(qC)
-        })), [ts]), ts
-      }(ts, Es), zs = function(ss) {
-        const Cs = (0, Hs.d)("inventory", ls.n),
-          ts = (0, ks.useRef)(!1);
-        null === Cs ? ts.current = !1 : !ts.current && (0, ls.q)(ss, Cs) && (ts.current = !0);
-        const os = ts.current ? Cs : null;
-        return (0, ks.useMemo)((() => (0, ls.C)(ss, os)), [ss, os])
-      }(Cs), xs = function(ss) {
-        var Cs, ts;
-        const {
-          openEverythingMenuName: os
-        } = (0, qs.j)(["openEverythingMenuName"]), Es = os === ps.l.SHOP, [Ps, Os] = (0, ks.useState)([]), zs = (0, ks.useRef)({}), hs = (0, ks.useRef)({}), xs = (0, ks.useRef)(0);
-        (0, ks.useEffect)((() => {
-          let Cs = !1;
-          for (const ks of ls.c) {
-            const os = ss[ks],
-              Ps = zs.current[ks];
-            var ts;
-            if (zs.current[ks] = os, void 0 !== Ps && os > Ps && !Es) hs.current[ks] = (null !== (ts = hs.current[ks]) && void 0 !== ts ? ts : 0) + os - Ps, Cs = !0
-          }
-          Cs && (window.clearTimeout(xs.current), xs.current = window.setTimeout((() => {
-            const ss = performance.now(),
-              Cs = ls.c.flatMap((Cs => {
-                var ts;
-                const ks = null !== (ts = hs.current[Cs]) && void 0 !== ts ? ts : 0;
-                return ks > 0 ? [{
-                  id: fC++,
-                  currency: Cs,
-                  amount: ks,
-                  until: ss + 1200
-                }] : []
-              }));
-            hs.current = {}, Os((ts => [...ts.filter((Cs => {
-              let {
-                until: ts
-              } = Cs;
-              return ts > ss
-            })), ...Cs]))
-          }), 600))
-        }), [ss, Es]), (0, ks.useEffect)((() => () => {
-          window.clearTimeout(xs.current)
-        }), []);
-        const Ds = performance.now(),
-          fs = Ps.filter((ss => {
-            let {
-              until: Cs
-            } = ss;
-            return Cs > Ds
-          }));
-        return (0, DC.b)(null !== (Cs = null === (ts = fs[0]) || void 0 === ts ? void 0 : ts.until) && void 0 !== Cs ? Cs : 0), fs
-      }((0, ks.useMemo)((() => (0, ls.C)(Cs, null)), [Cs]));
-      return (0, Vs.jsxs)(Vs.Fragment, {
-        children: [(0, Vs.jsx)("span", {
-          ref: Ps,
-          className: "BedwarsWalletReach"
-        }), (0, Vs.jsx)("div", {
-          ref: os,
-          className: hs()("BedwarsWallet", {
-            AboveBars: Os
-          }),
-          children: ls.c.map((ss => {
-            const Cs = zs[ss];
-            return (0, Vs.jsxs)("div", {
-              className: hs()("BedwarsWalletChip", {
-                Zero: 0 === Cs
-              }),
-              children: [(0, Vs.jsx)("span", {
-                className: "BedwarsWalletIcon",
-                children: (0, Vs.jsx)(us.c, {
-                  itemName: ss,
-                  amount: 0
-                })
-              }), (0, Vs.jsx)("span", {
-                className: "BedwarsWalletAmount SmallTextBold",
-                children: Cs
-              }), xs.filter((Cs => Cs.currency === ss)).map((ss => (0, Vs.jsx)("span", {
-                className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${ss.amount}`
-              }, ss.id)))]
-            }, ss)
-          }))
-        })]
-      })
-    }
-    var MC = ts(39789),
-      wC = ts(42517);
-    const XC = {
-      shown: null,
-      waiting: []
-    };
-    let AC = 1;
-
-    function SC(ss) {
-      var Cs, ts;
-      const {
-        t: os
-      } = (0, Xs.F)(), Es = (0, Ss.o)(), Ps = (0, Ss.m)(), [Os, zs] = (0, ks.useState)(XC), hs = (0, ks.useRef)(0), [, ps] = (0, ks.useReducer)((ss => ss + 1), 0), [xs, Ds] = (0, ks.useState)(new Map), [qs, fs] = (0, ks.useState)(null), [Ts, Ms] = (0, ks.useState)(null), ws = (0, ks.useRef)(null);
-      ws.current ??= uC(ss.get("hud"));
-      const As = ss => {
-        const Cs = performance.now();
-        zs((ts => function(ss, Cs) {
-          return {
-            ...ss,
-            waiting: [...ss.waiting, Cs].slice(-4)
-          }
-        }(ts, {
-          ...ss,
-          id: AC++,
-          at: Cs
-        })))
+        width: Vb,
+        height: Hb
+      } = Qb, Sb = null !== (Yb = bb.text) && void 0 !== Yb ? Yb : bb, rb = (Sb.x / 100 - .5) * Vb, fb = (Sb.y / 100 - .5) * Hb, mb = Vb / 2 - Lb.x;
+      if (null !== bb.text && Math.abs(rb) <= mb && fb >= Lb.top - Hb / 2 && fb <= Hb / 2 - Lb.bottom) return {
+        x: Sb.x,
+        y: Sb.y
       };
-      (0, MC.e)((() => {
-        const ss = performance.now(),
-          Cs = hs.current <= ss;
-        hs.current = ss + 4e3, Cs && ps()
-      }));
-      const us = ss => {
-          Ds((Cs => new Map(Cs).set(ss, performance.now() + 1600)))
-        },
-        ns = (0, ks.useRef)(null);
-      (0, Hs.c)("localPlayerAliveSet", (Cs => {
-        var ts;
-        if (!Cs) return void(ns.current ??= performance.now());
-        const ks = ss.get("death"),
-          Ps = ns.current;
-        if (ns.current = null, null === Ps || !ks || !(0, wC.c)(ks.at, Ps)) return;
-        const [, Os, ps, xs, Ds, qs, , , fs] = ks.wire;
-        if (fs || "match" !== (null === (ts = ss.get("hud").wire) || void 0 === ts ? void 0 : ts[0])) return;
-        const Hs = "player" === Os && "" !== ps,
-          Ts = {
-            id: AC++,
-            at: performance.now(),
-            accent: Hs ? {
-              team: Ds
-            } : {
-              tone: "Red"
-            },
-            iconItem: Hs && "" !== qs ? qs : null,
-            icon: "skull",
-            title: Hs ? os("respawnPage:killedBy", {
-              name: Es(xs)
-            }) : Fs(os, Os),
-            sub: Hs ? qs : "" === xs ? "" : os(`${Gs}lastHitBy`, {
-              name: Es(xs)
-            })
-          };
-        hs.current = 0, zs((ss => function(ss, Cs) {
-          return {
-            shown: {
-              toast: Cs,
-              until: Cs.at + 3e3
-            },
-            waiting: ss.waiting
-          }
-        }(ss, Ts)))
-      })), (0, Ns.e)(rs("bedDestroyed"), (ss => {
-        if (!ss) return;
-        const [, Cs, ts, , ks, , Ps] = ss.wire;
-        Ps ? fs({
-          until: performance.now() + 2500,
-          value: ss.seq
-        }) : (us(Cs), "phase" !== ts && As({
-          accent: {
-            team: Cs
-          },
-          iconItem: (0, ls.f)(Cs),
-          title: os(`${ls.d}bedDestroyed`, {
-            team: (0, ls.i)(os, Cs)
-          }),
-          sub: "" === ks ? "" : os(`${ls.d}byPlayer`, {
-            name: Es(ks)
-          })
-        }))
-      })), (0, Ns.e)(rs("teamEliminated"), (Cs => {
-        var ts;
-        const ks = null === (ts = ss.get("hud").wire) || void 0 === ts ? void 0 : ts[3];
-        if (!Cs || Cs.wire[1] === ks) return;
-        const Es = Cs.wire[1];
-        us(Es), As({
-          accent: {
-            team: Es
-          },
-          iconItem: (0, ls.f)(Es),
-          title: os(`${ls.d}teamEliminated`, {
-            team: (0, ls.i)(os, Es)
-          }),
-          sub: ""
-        })
-      })), (0, Ns.e)(rs("finalKills"), (ss => {
-        const Cs = ss.at(-1);
-        Cs && Cs.wire[1] === Ps && Ms({
-          until: performance.now() + 1800,
-          value: {
-            id: Cs.seq,
-            victimName: Es(Cs.wire[5])
-          }
-        })
-      })), (0, Ns.e)(rs("upgrade"), (ss => {
-        if (!ss) return;
-        const [, Cs, ts, ks, Os] = ss.wire;
-        if (Cs === Ps) return;
-        const zs = (0, ls.m)(os, ks, Os);
-        As({
-          accent: {
-            tone: "Cyan"
-          },
-          iconItem: null,
-          title: "" === Cs ? os(`${ls.d}upgradeFree`, {
-            upgrade: zs
-          }) : os(`${ls.d}upgradeBought`, {
-            name: Es(ts),
-            upgrade: zs
-          }),
-          sub: ""
-        })
-      })), (0, Ns.e)(rs("hud"), (ss => {
-        var Cs;
-        const ts = uC(ss),
-          ks = performance.now();
-        if ("match" === (null === (Cs = ss.wire) || void 0 === Cs ? void 0 : Cs[0]))
-          for (const [Ps, Os] of null !== (Es = ws.current) && void 0 !== Es ? Es : []) {
-            var Es;
-            !ts.has(Ps) && Os <= ks + 2e3 && As({
-              accent: {
-                tone: "bedsGone" === Ps ? "Red" : "Cyan"
-              },
-              iconItem: (0, ls.u)(Ps),
-              title: (0, ls.g)(os, Ps),
-              sub: os(`${ls.d}phaseReached_${Ps}`)
-            })
-          }
-        ws.current = ts
-      }));
-      const vs = performance.now(),
-        Vs = hs.current > vs,
-        {
-          shown: as
-        } = Os,
-        Bs = null !== as && as.until > vs;
-      (0, ks.useEffect)((() => {
-        const ss = performance.now();
-        zs((Cs => function(ss, Cs, ts) {
-          const {
-            shown: ks,
-            waiting: os
-          } = ss, Es = null !== ks && ks.until > Cs;
-          if (ts > Cs) return Es ? {
-            shown: null,
-            waiting: os.length < 4 ? [ks.toast, ...os] : os
-          } : ss;
-          if (Es) return ss;
-          const Ps = os.filter((ss => {
-            let {
-              at: ks
-            } = ss;
-            return Cs - Math.max(ks, ts) < 15e3
-          }));
-          if (0 === Ps.length) return null === ks && 0 === os.length ? ss : XC;
-          const [Os, ...zs] = Ps;
-          return {
-            shown: {
-              toast: Os,
-              until: Cs + (zs.length > 0 ? 2e3 : 3e3)
-            },
-            waiting: zs
-          }
-        }(Cs, ss, hs.current)))
-      }), [Os, Bs, Vs]);
-      const bs = new Map([...xs].filter((ss => {
-          let [, Cs] = ss;
-          return Cs > vs
-        }))),
-        cs = [Bs ? as.until : 0, ...bs.values(), null !== (Cs = null === qs || void 0 === qs ? void 0 : qs.until) && void 0 !== Cs ? Cs : 0, null !== (ts = null === Ts || void 0 === Ts ? void 0 : Ts.until) && void 0 !== ts ? ts : 0, Vs && Os.waiting.length > 0 ? hs.current : 0].filter((ss => ss > vs));
-      return (0, DC.b)(cs.length > 0 ? Math.min(...cs) : 0), {
-        toast: Bs ? as.toast : null,
-        flashes: bs,
-        bedLost: qs && qs.until > vs ? qs.value : null,
-        stamp: Ts && Ts.until > vs ? Ts.value : null
+      const Ab = Math.min(0 === rb ? 1 / 0 : mb / Math.abs(rb), fb > 0 ? (Hb / 2 - Lb.bottom) / fb : fb < 0 ? (Lb.top - Hb / 2) / fb : 1 / 0);
+      return !Number.isFinite(Ab) || Ab < 0 ? {
+        x: 50,
+        y: 50
+      } : {
+        x: 50 + rb * Ab / Vb * 100,
+        y: 50 + fb * Ab / Hb * 100
       }
     }
-
-    function uC(ss) {
-      var Cs, ts;
-      return new Map((null !== (Cs = null === (ts = ss.wire) || void 0 === ts ? void 0 : ts[6]) && void 0 !== Cs ? Cs : []).map(((Cs, ts) => {
-        let [ks] = Cs;
-        return [ks, ss.scheduleAt[ts]]
-      })))
-    }
-
-    function nC(ss) {
-      let {
-        store: Cs
-      } = ss;
-      const ts = (0, vs.f)(Cs, "hud"),
-        os = (0, Ss.n)(),
-        Es = SC(Cs),
-        {
-          t: Ps
-        } = (0, Xs.F)();
-      ! function(ss, Cs) {
-        (0, ks.useEffect)((() => (0, ms.v)({
-          mark: (ts, ks) => function(ss, Cs, ts, ks) {
-            const os = null === Cs.victim.id ? (0, ls.w)(Cs.withItem) : null;
-            if (null !== os) return {
-              tag: null,
-              className: "BedwarsBedRow",
-              victimName: ks(`${ls.d}bedRow`, {
-                team: (0, ls.i)(ks, os)
-              })
-            };
-            const Es = Cs.killer.id !== Cs.victim.id && ss.get("leaderboard").some((ss => {
-              let [ts] = ss;
-              return ts === Cs.killer.id
-            }));
-            return ss.get("finalKills").some((ss => {
-              let {
-                at: ks,
-                wire: os
-              } = ss;
-              return os[4] === Cs.victim.id && (!Es || os[1] === Cs.killer.id) && Math.abs(ks - ts) < 1e3
-            })) ? {
-              tag: ks(`${ls.d}finalTag`),
-              className: null,
-              victimName: null
-            } : null
-          }(ss, ts, ks, Cs)
-        })), [ss, Cs]), (0, Ns.e)(rs("finalKills"), ms.o)
-      }(Cs, Ps);
-      const Os = ts.wire;
-      if (!Os || "match" !== Os[0] || os) return null;
-      const zs = Os[4];
-      return (0, Vs.jsxs)("div", {
-        className: "BedwarsHud",
-        children: [(0, Vs.jsx)(EC, {
-          hud: ts,
-          wire: Os,
-          moments: Es
-        }), !zs && (0, Vs.jsxs)(Vs.Fragment, {
-          children: [(0, Vs.jsx)(HC, {}), (0, Vs.jsx)(kC, {
-            moments: Es
-          })]
-        })]
-      })
-    }
-    var vC = ts(42524),
-      lC = ts(36709),
-      VC = ts(42529);
-
-    function GC(ss) {
-      var Cs;
-      let {
-        store: ts,
-        state: ks
-      } = ss;
-      const {
-        t: os
-      } = (0, Xs.F)(), Es = (0, Ss.o)(), Ps = (0, wC.d)((0, vs.f)(ts, "death"), ks.alive), Os = (0, vs.f)(ts, "hud").wire, zs = bs(ts);
-      (0, lC.i)(ks.showing);
-      const [, ps = "other", xs = "", Ds = "", qs = "", fs = "", Hs = []] = null !== Ps && void 0 !== Ps ? Ps : [], Ts = "player" === ps && "" !== xs, Ms = null === Os || void 0 === Os || null === (Cs = Os[5].find((ss => {
-        let [Cs] = ss;
-        return Cs === Os[3]
-      }))) || void 0 === Cs ? void 0 : Cs[1], ws = Ts && (0, Vs.jsxs)(Vs.Fragment, {
-        children: [fs && (0, Vs.jsxs)(Vs.Fragment, {
-          children: [(0, Vs.jsx)("span", {
-            className: "BedwarsDeathItem",
-            children: (0, Vs.jsx)(us.c, {
-              itemName: fs,
-              amount: 0
-            })
-          }), (0, Vs.jsx)("span", {
-            children: fs
-          }), (0, Vs.jsx)("span", {
-            children: "\xb7"
-          })]
-        }), (0, Vs.jsx)(Ks, {
-          team: qs
-        }), (0, Vs.jsx)("span", {
-          children: (0, ls.i)(os, qs)
-        })]
-      }), As = !Ts && "" !== Ds && os(`${Gs}lastHitBy`, {
-        name: Es(Ds)
-      });
-      return (0, Vs.jsxs)("div", {
-        className: "BedwarsDeathCard MatchDeathCard",
-        style: Ts ? (0, ls.j)(qs) : void 0,
-        children: [zs && (0, Vs.jsx)("div", {
-          className: "BedwarsDeathResult",
-          children: (0, Vs.jsx)(cs, {
-            result: zs
-          })
-        }), (0, Vs.jsx)(VC.c, {
-          killerId: Ts ? xs : null,
-          eyebrow: Ts && os(`${Gs}killedBy`),
-          title: Ts ? Es(Ds) : Fs(os, ps),
-          detail: ws || As,
-          state: ks
-        }), (0, Vs.jsxs)("div", {
-          className: "BedwarsDeathLife",
-          children: [Os && Ms && (0, Vs.jsxs)("span", {
-            className: hs()("BedwarsDeathChip SmallTextBold", "gone" === Ms ? "Bad" : "Good"),
-            children: [(0, Vs.jsx)(Ks, {
-              team: Os[3],
-              gone: "gone" === Ms
-            }), os("gone" === Ms ? `${Gs}bedGoneLastLife` : `${Gs}bedSafe`)]
-          }), Ps && Hs.map((ss => (0, Vs.jsx)(aC, {
-            loss: ss
-          }, ss[0]))), Ps && 0 === Hs.length && (0, Vs.jsx)("span", {
-            className: "BedwarsDeathChip SmallTextBold Dim",
-            children: os(`${Gs}nothingLost`)
-          })]
-        }), (0, Vs.jsx)("div", {
-          className: "BedwarsDeathStatus FullyFancyText",
-          children: ks.status
-        })]
-      })
-    }
-
-    function aC(ss) {
-      let {
-        loss: [Cs, ts, ks]
-      } = ss;
-      const {
-        t: os
-      } = (0, Xs.F)();
-      return (0, Vs.jsxs)("span", {
-        className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== ks && (0, Vs.jsx)("span", {
-          className: "BedwarsDeathItem",
-          children: (0, Vs.jsx)(us.c, {
-            itemName: `${ks} ${Cs}`,
-            amount: 0
-          })
-        }), os(`${Gs}tool_${Cs}`), ": ", (0, Vs.jsx)("s", {
-          children: ts
-        }), "" !== ks && ` \u2192 ${ks}`]
-      })
-    }
-
-    function FC(ss) {
-      var Cs;
-      let {
-        store: ts,
-        actions: ks,
-        showing: os
-      } = ss;
-      const {
-        t: Es
-      } = (0, Xs.F)(), Ps = (0, vs.f)(ts, "hud").wire, Os = (0, vs.f)(ts, "eliminations"), zs = (0, vs.f)(ts, "leaderboard"), hs = bs(ts), ps = (0, Ss.m)(), xs = null !== Ps && (null !== hs || "match" === Ps[0] && Ps[4]) && "" !== Ps[3];
-      if ((0, lC.i)(os && xs), !Ps || !xs) return (0, Vs.jsx)(Vs.Fragment, {
-        children: ks
-      });
-      const Ds = Ps[3],
-        qs = null === (Cs = Os.find((ss => ss.wire[1] === Ds))) || void 0 === Cs ? void 0 : Cs.wire,
-        fs = zs.find((ss => ss[0] === ps));
-      return (0, Vs.jsxs)("div", {
-        className: "BedwarsEliminated",
-        children: [(0, Vs.jsxs)("div", {
-          className: "BedwarsEliminatedCard",
-          children: [hs && (0, Vs.jsx)(cs, {
-            result: hs
-          }), !hs && (0, Vs.jsxs)(Vs.Fragment, {
-            children: [(0, Vs.jsxs)("div", {
-              className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, Vs.jsx)(Ts.c, {
-                name: "skull"
-              }), Es(`${Gs}eliminated`)]
-            }), (0, Vs.jsxs)("div", {
-              className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [qs && (0, Vs.jsxs)(Vs.Fragment, {
-                children: ["#", qs[2], " ", (0, Vs.jsx)("span", {
-                  children: Es(`${Gs}ofTeams`, {
-                    teams: String(qs[3])
-                  })
-                })]
-              }), !qs && (0, Vs.jsx)("span", {
-                children: Es(`${Gs}teamPlaysOn`)
-              })]
-            })]
-          }), fs && (0, Vs.jsxs)("div", {
-            className: "BedwarsEliminatedStats",
-            children: [(0, Vs.jsx)(Ss.k, {
-              value: String(fs[4]),
-              label: Es(`${Gs}finalKills`)
-            }), (0, Vs.jsx)(Ss.k, {
-              value: String(fs[5]),
-              label: Es(`${Gs}bedsBroken`)
-            }), (0, Vs.jsx)(Ss.k, {
-              value: String(fs[3]),
-              label: Es(`${Gs}kills`)
-            })]
-          })]
-        }), (0, Vs.jsx)("div", {
-          className: "BedwarsEliminatedActions",
-          children: ks
-        })]
-      })
-    }
-    var BC = ts(2701),
-      bC = ts(36664),
-      cC = ts(39708),
-      KC = ts(39710),
-      RC = ts(36505),
-      LC = ts(5972),
-      gC = ts(42534);
-
-    function UC(ss) {
-      var Cs;
-      let {
-        store: ts
-      } = ss;
-      const os = (0, vs.f)(ts, "roundEnd"),
-        [Es, , , Ps = ""] = null !== (Cs = (0, vs.f)(ts, "hud").wire) && void 0 !== Cs ? Cs : [],
-        Os = (0, Hs.g)("localPlayerAlive"),
-        zs = (0, ns.l)(os.lobbyAt),
-        hs = (0, Ss.n)(),
-        [ps, xs] = (0, ks.useState)(0),
-        {
-          isUiHidden: Ds
-        } = (0, qs.j)(["isUiHidden"]),
-        fs = !1 === (0, cC.i)(),
-        Ts = "roundEnd" === os.wire[0] && "ended" === Es && Os && zs > 0 && !hs && ps !== os.lobbyAt && !Ds && fs;
-      return (0, lC.q)(Ts), (0, Vs.jsx)(RC.b, {
-        showing: Ts,
-        globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === os.wire[0] && (0, Vs.jsx)(yC, {
-          wire: os.wire,
-          myTeam: Ps,
-          secondsLeft: zs,
-          close: () => {
-            xs(os.lobbyAt)
-          }
-        })
-      })
-    }
-
-    function yC(ss) {
-      let {
-        wire: Cs,
-        myTeam: ts,
-        secondsLeft: os,
-        close: Es
-      } = ss;
-      const {
-        t: Ps
-      } = (0, Xs.F)(), Os = (0, KC.b)(), zs = (0, bC.l)(), [ps] = (0, ks.useState)((() => performance.now())), xs = (0, lC.n)(ps), [, Ds, , qs, fs, Hs, Ms, As, us, ns] = Cs;
-      return (0, Vs.jsx)(LC.c, {
-        close: Es,
-        togglePointerLock: !1,
-        closeOnPressBackground: !1,
-        className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, Vs.jsxs)("section", {
-          className: hs()("BedwarsResults", "win" === Ds ? "Won" : "Lost"),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, Vs.jsxs)("header", {
-            id: "bedwarsResultsTitle",
-            className: "BedwarsResultsTop",
-            children: [(0, Vs.jsx)(Ss.h, {
-              children: Bs(Ps, Cs)
-            }), "spectated" !== Ds && "" !== qs && (0, Vs.jsx)("div", {
-              className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, ls.j)(qs),
-              children: Ps(`${Gs}teamWins`, {
-                team: (0, ls.i)(Ps, qs)
-              })
-            })]
-          }), (0, Vs.jsxs)("div", {
-            className: "BedwarsResultsMid",
-            children: [Hs && (0, Vs.jsx)(WC, {
-              mvp: Hs
-            }), "spectated" !== Ds && (0, Vs.jsxs)("div", {
-              className: "BedwarsResultsYou",
-              children: [(0, Vs.jsx)(Ss.k, {
-                value: String(As),
-                label: Ps(`${Gs}finalKills`)
-              }), (0, Vs.jsx)(Ss.k, {
-                value: String(us),
-                label: Ps(`${Gs}bedsBroken`)
-              }), (0, Vs.jsx)(Ss.k, {
-                value: String(Ms),
-                label: Ps(`${Gs}kills`)
-              })]
-            }), fs.length > 0 && (0, Vs.jsx)("ol", {
-              className: "BedwarsResultsPlaces",
-              children: fs.map((ss => (0, Vs.jsx)(iC, {
-                entry: ss,
-                mine: ss[0] === ts && "spectated" !== Ds
-              }, ss[0])))
-            })]
-          }), (0, Vs.jsxs)("div", {
-            className: "BedwarsResultsActions",
-            children: [(0, Vs.jsxs)(ws.H, {
-              onClick: BC.f,
-              disabled: !xs,
-              touchPressOn: "pointerup",
-              children: [(0, Vs.jsx)(Ts.c, {
-                name: "door-open"
-              }), " ", Ps(`${Gs}leave`)]
-            }), (0, Vs.jsx)(ws.c, {
-              onClick: Es,
-              disabled: !xs,
-              touchPressOn: "pointerup",
-              children: Ps("sessionBasedGame:stayInLobby")
-            }), (0, Vs.jsxs)(ws.h, {
-              className: "BedwarsResultsPlayAgain",
-              onClick: Os,
-              disabled: !xs,
-              padDefaultFocus: !0,
-              touchPressOn: "pointerup",
-              children: [(0, Vs.jsx)(gC.c, {
-                secondsLeft: os,
-                totalSeconds: Math.round(ns / 1e3),
-                done: !1
-              }), Ps("respawnPage:playAgain")]
-            })]
-          }), null !== zs && (0, Vs.jsx)(bC.i, {
-            offer: zs
-          })]
-        })
-      })
-    }
-
-    function WC(ss) {
-      let {
-        mvp: [Cs, ts, ks, , , os, Es]
-      } = ss;
-      const {
-        t: Ps
-      } = (0, Xs.F)(), Os = (0, Ss.o)();
-      return (0, Vs.jsxs)("div", {
-        className: "BedwarsResultsMvp",
-        style: (0, ls.j)(ks),
-        children: [(0, Vs.jsx)("span", {
-          className: "BedwarsResultsCrown",
-          children: (0, Vs.jsx)(Ts.c, {
-            name: "crown"
-          })
-        }), (0, Vs.jsx)("div", {
-          className: "BedwarsResultsMvpHead",
-          children: (0, Vs.jsx)(Ss.e, {
-            playerId: Cs
-          })
-        }), (0, Vs.jsx)("div", {
-          className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: Ps(`${Gs}mvp`)
-        }), (0, Vs.jsx)("div", {
-          className: "BedwarsResultsMvpName SmallTextBold",
-          children: Os(ts)
-        }), (0, Vs.jsx)("div", {
-          className: "BedwarsResultsMvpStats SmallTextBold",
-          children: Ps(`${Gs}mvpStats`, {
-            finalKills: String(os),
-            beds: String(Es)
-          })
-        })]
-      })
-    }
-
-    function iC(ss) {
-      let {
-        entry: [Cs, ts],
-        mine: ks
-      } = ss;
-      const {
-        t: os
-      } = (0, Xs.F)();
-      return (0, Vs.jsxs)("li", {
-        className: hs()("BedwarsResultsPlace SmallTextBold", {
-          Mine: ks
-        }),
-        style: (0, ls.j)(Cs),
-        children: [(0, Vs.jsxs)("span", {
-          className: "BedwarsResultsPlaceNumber",
-          children: ["#", ts]
-        }), (0, Vs.jsx)(Ks, {
-          team: Cs
-        }), (0, Vs.jsx)("span", {
-          className: "BedwarsResultsPlaceTeam",
-          children: (0, ls.i)(os, Cs)
-        })]
-      })
-    }
-
-    function rC(ss) {
-      var Cs, ts;
-      let {
-        store: os
-      } = ss;
-      const Ps = "lobby" !== (null !== (Cs = null === (ts = (0, vs.f)(os, "hud").wire) || void 0 === ts ? void 0 : ts[0]) && void 0 !== Cs ? Cs : "lobby");
-      return (0, vC.c)(Ps), (0, ks.useEffect)((() => {
-        const ss = (0, Es.P)((ss => (0, Vs.jsx)(GC, {
-            store: os,
-            state: ss
-          })), {
-            closesOnRespawn: !0
-          }),
-          Cs = (0, Es.G)(((ss, Cs) => (0, Vs.jsx)(FC, {
-            store: os,
-            actions: ss,
-            showing: Cs
-          })));
-        return () => {
-          ss(), Cs()
-        }
-      }), [os]), (0, Vs.jsx)(UC, {
-        store: os
-      })
-    }
-
-    function ZC(ss) {
-      return (0, Vs.jsxs)(Vs.Fragment, {
-        children: [(0, Vs.jsx)(nC, {
-          ...ss
-        }), (0, Vs.jsx)(rC, {
-          ...ss
-        }), (0, Vs.jsx)(ds, {
-          ...ss
-        })]
-      })
-    }
-    const QC = "BedwarsUi",
-      JC = function(ss, Cs, ts) {
-        let zs;
-        const hs = new Zs;
-        let ps = null,
-          xs = null;
-        return {
-          plugins: {
-            placeAgainstBeds: (0, Ps.d)()
-          },
-          onCreate: ss => {
-            zs = ss, document.body.classList.add(QC), xs = (0, Os.e)(zs), ps = (0, Es.S)((0, ks.createElement)(ZC, {
-              store: hs,
-              votes: xs
-            }), {
-              content: (0, ks.createElement)(Rs, {
-                store: hs,
-                variation: ts
-              })
-            })
-          },
-          onClose: () => {
-            var ss, Cs;
-            document.body.classList.remove(QC), null === (ss = ps) || void 0 === ss || ss(), ps = null, null === (Cs = xs) || void 0 === Cs || Cs.dispose(), xs = null
-          },
-          onReceivedMessageFromServer: (ss, Cs) => {
-            if (hs.sD(ss, Cs), ss === os) {
-              var ts;
-              const ss = hs.get("lobby").wire;
-              null === (ts = xs) || void 0 === ts || ts.onCards("lobby" === ss[0] ? ss[7] : [])
-            }
-          },
-          onPlayerAltAction: (ss, Cs, ts, ks, os, Es) => {
-            ((ss, Cs) => {
-              if (!Cs || "Mesh" !== zs.getEntityType(Cs)) return;
-              const ts = zs.getEntityName(Cs);
-              "Upgrades" === ts ? zs.openShop(ss, !1, "Upgrades") : "Items" === ts && zs.openShop(ss, !1, "Recommended")
-            })(ss, Es)
-          }
-        }
-      }
+    Qb.d(Lb, {
+      b: () => Yb
+    })
   },
-  36582: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      A: () => ps,
-      C: () => Ms,
-      c: () => Es,
-      d: () => os,
-      f: () => Os,
-      g: () => xs,
-      i: () => hs,
-      j: () => Ps,
-      m: () => fs,
-      n: () => Hs,
-      q: () => ws,
-      u: () => Ds,
-      w: () => zs
+  42301: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      g: () => Yb,
+      j: () => fb,
+      k: () => Ab,
+      m: () => wb,
+      q: () => Fb
     });
-    var ks = ts(404);
-    const os = "bedwarsHud:",
-      Es = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    const Yb = {
+        zoom: 1,
+        x: 0,
+        y: 0
+      },
+      Vb = 12,
+      Hb = {
+        x0: 0,
+        y0: 0,
+        x1: 1,
+        y1: 1
+      },
+      Sb = .45;
 
-    function Ps(ss) {
-      if ("" !== ss) return {
-        "--team": (0, ks.db)(ss),
-        "--teamText": (0, ks.fb)(ss)
-      }
+    function rb(bb, Lb, Qb) {
+      return Math.min(Qb, Math.max(Lb, bb))
     }
 
-    function Os(ss) {
-      return `${(0,ks.ab)(ss)} Bed`
-    }
-
-    function zs(ss) {
-      const Cs = /^_?(\w+) Bed$/.exec(ss);
-      return Cs ? (0, ks.P)(Cs[1]) : null
-    }
-
-    function hs(ss, Cs) {
-      return ss(`${os}team_${Cs}`)
-    }
-
-    function ps(ss, Cs) {
-      return [...ss.filter((ss => {
-        let [ts] = ss;
-        return ts === Cs
-      })), ...ss.filter((ss => {
-        let [ts] = ss;
-        return ts !== Cs
-      }))]
-    }
-
-    function xs(ss, Cs) {
-      return ss(`${os}phase_${Cs}`)
-    }
-
-    function Ds(ss) {
-      switch (ss) {
-        case "moonstone2":
-        case "moonstone3":
-          return "Moonstone";
-        case "diamond2":
-        case "diamond3":
-          return "Diamond";
-        case "bedsGone":
-          return "Red Bed";
-        case "unfortifyBeds":
-          return null
-      }
-    }
-    const qs = new Set(["armour", "damage", "generator"]);
-
-    function fs(ss, Cs, ts) {
-      return qs.has(Cs) ? ss(`${os}upgrade_${Cs}`, {
-        level: (0, ks.T)(ts)
-      }) : ss("alarm" === Cs && ts >= 2 ? `${os}upgrade_recallAlarm` : `${os}upgrade_${Cs}`)
-    }
-
-    function Hs(ss) {
-      return ss.chest ? null : Es.map((Cs => {
-        let ts = 0;
-        for (const os of ss.player) {
-          var ks;
-          if ((null === os || void 0 === os ? void 0 : os.name) === Cs) ts += null !== (ks = os.amount) && void 0 !== ks ? ks : 1
-        }
-        return ts
-      })).join(",")
-    }
-
-    function Ts(ss) {
-      return ss.split(",").map(Number)
-    }
-
-    function Ms(ss, Cs) {
-      const ts = null === Cs ? void 0 : Ts(Cs);
-      return Object.fromEntries(Es.map(((Cs, ks) => {
-        var os;
-        const Es = ss[Cs],
-          Ps = null !== (os = null === Es || void 0 === Es ? void 0 : Es.amount) && void 0 !== os ? os : 0,
-          Os = null === Es || void 0 === Es ? void 0 : Es.inventoryAmount;
-        return [Cs, ts && void 0 !== Os ? Math.max(0, Ps + ts[ks] - Os) : Ps]
-      })))
-    }
-
-    function ws(ss, Cs) {
-      const ts = Ts(Cs);
-      return Es.every(((Cs, ks) => {
-        var os;
-        return (null === (os = ss[Cs]) || void 0 === os ? void 0 : os.inventoryAmount) === ts[ks]
-      }))
-    }
-  },
-  41110: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Os
-    });
-    var ks = ts(404),
-      os = ts(40022),
-      Es = ts(5914);
-    const Ps = ["Leaf Bed", "_Leaf Bed Head", ...ks.ed.flatMap((ss => [`${ss} Bed`, `_${ss} Bed Head`, `${ss} Strongbed`, `_${ss} Strongbed Head`]))];
-
-    function Os() {
-      let ss;
+    function fb(bb, Lb, Qb) {
+      const Yb = Math.min(1, Qb * Lb / bb),
+        Vb = Math.min(1, bb / (Qb * Lb));
       return {
-        onCreate(Cs) {
-          ss = Cs
-        },
-        altVetoBlocks: Ps,
-        onPlayerAttemptAltAction(Cs, ts, ks, Ps, Os, zs) {
-          var hs;
-          if ((0, os.e)(ss.getMetaInfo(Os).rootName) && !ss.isEntityInteractable(zs) && (0, Es.e)(null === (hs = ss.LEs(Cs)) || void 0 === hs ? void 0 : hs.typeObj.type)) return "preventAction"
-        }
+        x0: (1 - Yb) / 2,
+        y0: (1 - Vb) / 2,
+        x1: (1 + Yb) / 2,
+        y1: (1 + Vb) / 2
       }
     }
-  },
-  42505: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Os
-    });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(39694),
-      Ps = ts(1516);
 
-    function Os(ss) {
-      let {
-        place: Cs,
-        hidden: ts = !1,
-        children: ks
-      } = ss;
-      return "OverHotbar" !== Cs ? (0, Ps.jsx)("div", {
-        className: os()("ClientGameCentreSlot", Cs, {
-          Hidden: ts
-        }),
-        children: ks
-      }) : (0, Ps.jsx)(Es.d, {
-        children: (0, Ps.jsx)("div", {
-          className: "ClientGameOverHotbar",
-          children: (0, Ps.jsx)("div", {
-            className: "ClientGameCentreSlot OverHotbar",
-            children: ks
-          })
-        })
-      })
-    }
-  },
-  42485: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => Ps
-    });
-    var ks = ts(2418),
-      os = ts(42467),
-      Es = ts(1516);
-
-    function Ps(ss) {
-      let {
-        status: Cs,
-        cards: ts
-      } = ss;
-      const Ps = (0, ks.g)("localPlayerAlive");
-      return (0, os.n)() ? null : (0, Es.jsxs)(Es.Fragment, {
-        children: [Cs, Ps && ts]
-      })
-    }
-  },
-  42490: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      d: () => Hs,
-      g: () => Ms,
-      k: () => qs,
-      o: () => Ts
-    });
-    var ks = ts(49),
-      os = ts(1325),
-      Es = ts.n(os),
-      Ps = ts(1679),
-      Os = ts(36715),
-      zs = ts(39738),
-      hs = ts(12),
-      ps = ts(1428),
-      xs = ts(1516);
-    const Ds = 10;
-
-    function qs(ss) {
-      let {
-        waiting: Cs,
-        startsAt: ts,
-        children: os
-      } = ss;
-      const [Es, Ps] = (0, ks.useState)(null), [zs, hs] = (0, ks.useState)(null), {
-        top: ps
-      } = (0, Os.l)(Es, zs);
-      return (0, xs.jsx)("div", {
-        ref: hs,
-        className: "LobbyStatusContainer",
-        style: null === ps ? void 0 : {
-          top: ps
-        },
-        children: (0, xs.jsxs)("div", {
-          ref: Ps,
-          className: "LobbyStatus",
-          children: [(0, xs.jsx)(fs, {
-            waiting: Cs,
-            startsAt: ts
-          }), void 0 !== os && (0, xs.jsx)("div", {
-            className: "LobbyStatusRow",
-            children: os
-          })]
-        })
-      })
+    function mb(bb, Lb, Qb, Yb) {
+      const Vb = Lb * (Yb - Qb);
+      if (Vb <= 1) return .5 - Lb * (Qb + Yb) / 2;
+      const Hb = Sb * Math.min(1, Vb - 1);
+      return rb(bb, 1 - Lb * Yb - Hb, Hb - Lb * Qb)
     }
 
-    function fs(ss) {
-      let {
-        waiting: Cs,
-        startsAt: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, ps.F)(), os = (0, zs.l)(Cs ? 0 : ts);
-      return (0, xs.jsxs)("div", {
-        className: "LobbyCountdown",
-        children: [Cs && (0, xs.jsx)("span", {
-          className: "LobbyCountdownLabel",
-          children: ks("clientGameLobby:waiting")
-        }), !Cs && (0, xs.jsxs)(xs.Fragment, {
-          children: [(0, xs.jsx)("span", {
-            className: "LobbyCountdownLabel",
-            children: ks("clientGameLobby:startingIn")
-          }), (0, xs.jsx)("span", {
-            className: Es()("LobbyCountdownTime", {
-              Soon: os < Ds
-            }),
-            children: (0, zs.e)(os)
-          })]
-        })]
-      })
-    }
-
-    function Hs(ss) {
-      let {
-        count: Cs,
-        cap: ts,
-        mine: ks,
-        style: os,
-        label: Ps,
-        className: Os,
-        title: zs
-      } = ss;
-      const {
-        t: hs
-      } = (0, ps.F)();
-      return (0, xs.jsxs)("span", {
-        className: Es()("LobbyPad", Os, {
-          Mine: ks,
-          Full: Cs >= ts
-        }),
-        style: os,
-        title: zs,
-        children: [Ps, (0, xs.jsx)("span", {
-          className: "LobbyPadCount",
-          children: hs("clientGameLobby:teamCount", {
-            count: Cs,
-            cap: ts
-          })
-        })]
-      })
-    }
-
-    function Ts(ss) {
-      let {
-        onPad: Cs
-      } = ss;
-      const {
-        t: ts
-      } = (0, ps.F)(), {
-        isTouchScreen: ks
-      } = (0, hs.j)(["isTouchScreen"]);
-      return (0, xs.jsx)("span", {
-        className: "LobbyTeamHint",
-        children: ts(ks ? "clientGameLobby:teamHintTouch" : Cs ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
-      })
-    }
-
-    function Ms(ss) {
-      let {
-        count: Cs,
-        max: ts
-      } = ss;
-      const {
-        t: ks
-      } = (0, ps.F)();
-      return (0, xs.jsxs)("span", {
-        className: "LobbyPlayers",
-        children: [(0, xs.jsx)(Ps.c, {
-          name: "user-group"
-        }), ks("clientGameLobby:players", {
-          count: Cs,
-          max: ts
-        })]
-      })
-    }
-  },
-  42455: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Ps,
-      e: () => zs
-    });
-    var ks = ts(42460),
-      os = ts(41608),
-      Es = ts(14);
-    const Ps = "clientGame:mapVote";
-    class Os {
-      constructor(ss, Cs) {
-        this.vx = ss, this.api = Cs, this.view = {
-          hidden: !1,
-          pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ss => {
-          this.unsent = !0, this.set({
-            hidden: !0,
-            pending: ss
-          }), this.flush()
-        }, this.setHidden = ss => {
-          this.set({
-            ...this.view,
-            hidden: ss
-          })
-        }
+    function Ab(bb, Lb) {
+      const Qb = rb(bb.zoom, 1, Vb);
+      return {
+        zoom: Qb,
+        x: mb(bb.x, Qb, Lb.x0, Lb.x1),
+        y: mb(bb.y, Qb, Lb.y0, Lb.y1)
       }
-      getView() {
-        return this.view
+    }
+
+    function Fb(bb, Lb, Qb, Yb) {
+      let Sb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Hb;
+      const fb = rb(bb.zoom * Lb, 1, Vb),
+        mb = fb / bb.zoom;
+      return Ab({
+        zoom: fb,
+        x: Qb - (Qb - bb.x) * mb,
+        y: Yb - (Yb - bb.y) * mb
+      }, Sb)
+    }
+
+    function wb(bb, Lb, Qb) {
+      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Hb;
+      return Ab({
+        zoom: bb.zoom,
+        x: bb.x + Lb,
+        y: bb.y + Qb
+      }, Yb)
+    }
+  },
+  42211: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Sb
+    });
+    var Yb = Qb(73),
+      Vb = Qb(42187),
+      Hb = Qb(1569);
+
+    function Sb(bb) {
+      let {
+        icon: Lb
+      } = bb;
+      const Qb = (0, Yb.useCallback)((bb => {
+        null === bb || void 0 === bb || bb.replaceChildren((0, Vb.e)(Lb))
+      }), [Lb]);
+      return (0, Hb.jsx)("span", {
+        className: "SkyblockMapIconSlot",
+        ref: Qb
+      })
+    }
+  },
+  42187: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => zb,
+      g: () => xb
+    });
+    const Yb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      Vb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      Hb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var Sb = Qb(42189);
+    const rb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var fb = Qb(42197);
+    var mb = Qb(42201);
+    var Ab = Qb(42204);
+    const Fb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    Qb(73);
+    const wb = Qb.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const Xb = Qb.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      Gb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var Tb = Qb(20521),
+      kb = Qb(22596),
+      ib = Qb(24969),
+      ab = Qb(26632),
+      lb = Qb(28328);
+    const Nb = {
+      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
+      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
+      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
+      carrot: Tb,
+      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
+      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
+      combat_1: kb,
+      cow: rb,
+      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
+      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
+      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
+      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
+      farm: Qb(28341),
+      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
+      fishing: Yb,
+      fishing_1: Yb,
+      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
+      guardian_gold: Vb,
+      guardian_iron: Hb,
+      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
+      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
+      melon: ib,
+      mines: ab,
+      mining_1: ab,
+      npc: Sb,
+      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
+      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
+      npc_cow: rb,
+      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
+      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
+      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
+      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
+      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
+      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
+      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
+      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
+      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
+      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
+      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
+      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
+      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
+      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
+      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
+      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
+      npc_gold_guardian: Vb,
+      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
+      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
+      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
+      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
+      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
+      npc_iron_guardian: Hb,
+      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
+      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
+      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
+      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
+      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
+      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
+      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
+      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
+      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
+      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
+      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
+      npc_portal_mage: fb,
+      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
+      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
+      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
+      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
+      npc_tentacle_guy: mb,
+      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
+      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
+      npc_wolf_security: Ab,
+      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
+      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
+      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
+      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
+      quest_search: wb,
+      quest_talk: Xb,
+      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
+      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
+      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
+      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
+      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
+      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
+      unknown: Gb,
+      watermelon: lb
+    };
+
+    function sb(bb, Lb) {
+      const Qb = document.createElement("img");
+      return Qb.className = Lb, Qb.src = bb, Qb.alt = "", Qb.draggable = !1, Qb
+    }
+
+    function xb(bb) {
+      return Object.hasOwn(Nb, bb) || bb.startsWith("npc_")
+    }
+
+    function zb(bb) {
+      var Lb;
+      const Qb = null !== (Lb = Nb[bb]) && void 0 !== Lb ? Lb : bb.startsWith("npc_") ? Sb : Gb;
+      if ("portal" !== bb) return sb(Qb, "SkyblockMapIcon");
+      const Yb = document.createElement("span");
+      Yb.className = "SkyblockMapIcon Portal";
+      const Vb = document.createElement("span");
+      return Vb.className = "SkyblockMapIconTint", Vb.style.maskImage = Vb.style.webkitMaskImage = `url("${Fb}")`, Yb.append(sb(Qb, "SkyblockMapIconLayer"), Vb, sb(Fb, "SkyblockMapIconLayer SkyblockMapIconShade")), Yb
+    }
+  },
+  42176: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Yb,
+      e: () => Hb
+    });
+    const Yb = 1 / .6,
+      Vb = {
+        kind: "smokePuff"
+      };
+    class Hb {
+      constructor(bb, Lb, Qb) {
+        this.style = bb, this.capacity = Lb, this.half = Qb, this.particles = null, this.lastFrame = -1, this.hidden = !1
       }
-      onCards(ss) {
-        const Cs = ss.map((ss => ss[0])).join("\n");
-        if (Cs !== this.cardsKey) return this.cardsKey = Cs, this.unsent = !1, void this.set({
-          hidden: !1,
-          pending: null
-        });
-        const ts = this.view.pending;
-        if (null === ts) return;
-        const ks = ss.find((ss => ss[0] === ts));
-        (!ks || ks[6] && !this.unsent) && (this.unsent = !1, this.set({
-          ...this.view,
-          pending: null
-        }))
+      emit(bb, Lb, Qb) {
+        let Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return Qb !== this.lastFrame && (this.lastFrame = Qb, this.hidden || (this.particles || (this.particles = bb.createParticles(function(bb, Lb) {
+          var Qb;
+          const [
+            [Hb, Sb, rb],
+            [fb, mb, Ab]
+          ] = bb.colours, [Fb, wb] = "number" === typeof bb.alpha ? [bb.alpha, bb.alpha] : bb.alpha;
+          return {
+            texture: null !== (Qb = bb.texture) && void 0 !== Qb ? Qb : bb.soft ? Vb : "square_particle",
+            capacity: Lb,
+            minLifeTime: bb.life[0] / Yb,
+            maxLifeTime: bb.life[1] / Yb,
+            minEmitPower: bb.power[0] * Yb,
+            maxEmitPower: bb.power[1] * Yb,
+            minSize: bb.size[0],
+            maxSize: bb.size[1],
+            emitRate: 0,
+            gravity: [0, bb.lift * Yb * Yb, 0],
+            dir1: [-bb.spread, 1, -bb.spread],
+            dir2: [bb.spread, 1, bb.spread],
+            colorGradients: [{
+              timeFraction: 0,
+              minColor: [Hb, Sb, rb, Fb],
+              maxColor: [fb, mb, Ab, wb]
+            }, {
+              timeFraction: 1,
+              minColor: [Hb, Sb, rb, 0],
+              maxColor: [fb, mb, Ab, 0]
+            }],
+            blendMode: bb.blendMode
+          }
+        }(this.style, this.capacity), {
+          pos: Lb,
+          half: this.half
+        })), this.particles.moveTo(Lb, this.half), this.particles.emit(Hb)), !0)
+      }
+      hide() {
+        this.hidden = !0, this.dispose()
       }
       dispose() {
-        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
+        var bb;
+        null === (bb = this.particles) || void 0 === bb || bb.stop(), this.particles = null
       }
-      flush() {
-        const ss = this.view.pending;
-        this.unsent && null !== ss && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(ks.b, {
-          lobbyMapKey: ss
-        }), this.spacingTimer = setTimeout((() => {
-          this.spacingTimer = null, this.flush()
-        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== ss || this.set({
-            ...this.view,
-            pending: null
-          })
-        }), os.d))
-      }
-      clearPendingTimer() {
-        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
-      }
-      set(ss) {
-        this.view = ss, this.vx(ss)
-      }
-    }
-
-    function zs(ss) {
-      return new Os((ss => {
-        Es.j.vx(Ps, ss, !0)
-      }), ss)
     }
   },
-  42497: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => rs
+  42323: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Hb
     });
-    var ks = ts(49),
-      os = ts(1325),
-      Es = ts.n(os),
-      Ps = ts(42460),
-      Os = ts(39694),
-      zs = ts(1679),
-      hs = ts(36532),
-      ps = ts(2438),
-      xs = ts(2429),
-      Ds = ts(6763),
-      qs = ts(3733),
-      fs = ts(2301),
-      Hs = ts(5982),
-      Ts = ts(4159),
-      Ms = ts(1762),
-      ws = ts(1528),
-      Xs = ts(1540),
-      As = ts(12),
-      Ss = ts(2418),
-      us = ts(1428),
-      ns = ts(1801),
-      vs = ts(42455),
-      ls = ts(3959),
-      Vs = ts(2491),
-      Gs = ts(5334),
-      as = ts(1334),
-      Fs = ts(14);
-    const Bs = 4,
-      bs = 1e3,
-      cs = [".LobbyStatus"],
-      Ks = [...cs, ".ChatIconWrapper", ".ChatInputWrapper"],
-      Rs = [...Ks, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Ls = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      gs = [...Ls, ".HotBarContainer.Touch .TouchInventoryKey"];
-    var Us = ts(1516);
-    const ys = "mapVoteStrip",
-      Ws = 8;
+    var Yb = Qb(4801),
+      Vb = Qb(1477);
 
-    function is() {
-      const ss = (0, ws.l)();
-      return 1 === ss.length && ss[0] === ys && ((0, ws.p)(ys), !0)
-    }
-
-    function rs(ss) {
-      var Cs, ts, os, Ds, qs;
-      let {
-        maps: ws,
-        myVoteWeight: Ss,
-        votes: Ws,
-        imageDir: rs,
-        mutationLabel: Qs,
-        className: Is
-      } = ss;
+    function Hb(bb, Lb, Qb) {
       const {
-        t: Ys
-      } = (0, us.F)(), ds = Ss > 1, es = (0, ps.c)(), Ns = !ds && es, [ms, sC] = (0, ks.useState)(null), CC = (0, Ms.g)(vs.c, Ws.getView()), {
-        isTouchScreen: tC,
-        openInGameMenuName: kC,
-        openEverythingMenuName: oC,
-        loadingOverlayVisible: EC
-      } = (0, As.j)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), PC = function(ss, Cs) {
-        const [ts, os] = (0, ks.useState)(null);
-        return (0, ks.useLayoutEffect)((() => {
-          if (!ss) return;
-          const ts = () => {
-            const ts = ss.getBoundingClientRect(),
-              ks = ss => [...document.querySelectorAll(ss.join(","))].flatMap((ss => {
-                const Cs = ss.getBoundingClientRect(),
-                  ks = (Cs.left + Cs.right) / 2,
-                  os = (0, Vs.c)(ss) && !ss.closest(".HudPreviewStage");
-                return Cs.width > 0 && Cs.height > 0 && ks > ts.left && ks < ts.right && os ? [Cs] : []
-              })),
-              Es = Cs && matchMedia("(orientation: portrait)").matches,
-              Ps = Cs && ((0, as.h)(window.innerWidth, window.innerHeight) || matchMedia(as.c).matches);
-            let Os = Es ? Ks : cs;
-            Ps && (Os = Rs);
-            let zs = 0;
-            for (const ss of ks(Os)) zs = Math.max(zs, ss.bottom);
-            let hs = Es && !Ps ? window.innerHeight / 2 : window.innerHeight;
-            for (const ss of ks(Ps ? Ls : gs)) hs = Math.min(hs, ss.top);
-            const ps = {
-              top: zs + Bs,
-              bottom: Math.max(zs + Bs, hs - Bs)
-            };
-            os((ss => (null === ss || void 0 === ss ? void 0 : ss.top) === ps.top && ss.bottom === ps.bottom ? ss : ps))
-          };
-          let ks = 0;
-          const Es = () => {
-            cancelAnimationFrame(ks), ks = requestAnimationFrame(ts)
-          };
-          ts();
-          const Ps = setInterval(ts, bs);
-          window.addEventListener("resize", Es);
-          const Os = [(0, Fs.l)(ls.g, Es), (0, Fs.l)(Gs.d, Es)];
-          return () => {
-            clearInterval(Ps), cancelAnimationFrame(ks), window.removeEventListener("resize", Es);
-            for (const ss of Os) ss()
-          }
-        }), [ss, Cs]), ts
-      }(ms, tC), OC = null !== kC || null !== oC, zC = (0, Ts.b)(), hC = !tC && !CC.hidden && !OC && !zC;
-      (0, Hs.e)(!0, hC, ys, !0);
-      const pC = hC && !EC;
-      (0, ks.useEffect)((() => {
-        if (!pC) return;
-        const ss = ss => {
-          var Cs;
-          ss.isTrusted && "mouse" === ss.pointerType && ss.target === (null === (Cs = (0, Xs.V)().gameRender()) || void 0 === Cs ? void 0 : Cs.canvas) && is() && Ws.setHidden(!0)
-        };
-        return window.addEventListener("pointerdown", ss, {
-          capture: !0
-        }), () => {
-          window.removeEventListener("pointerdown", ss, {
-            capture: !0
-          })
-        }
-      }), [pC, Ws]);
-      const xC = Ns && !EC;
-      (0, ks.useEffect)((() => {
-        xC && (0, xs.d)()
-      }), [xC]);
-      const DC = null !== (Cs = null !== (ts = CC.pending) && void 0 !== ts ? ts : null === (os = ws.find((ss => ss[6]))) || void 0 === os ? void 0 : os[0]) && void 0 !== Cs ? Cs : null,
-        qC = null !== (Ds = null === (qs = ws.find((ss => ss[0] === DC))) || void 0 === qs ? void 0 : qs[1]) && void 0 !== Ds ? Ds : null;
-      return EC ? null : CC.hidden ? (0, Us.jsx)(Os.d, {
-        children: (0, Us.jsxs)("button", {
-          type: "button",
-          className: "MapVoteChip",
-          "data-over-keys": "",
-          ...(0, ns.i)((() => {
-            Ws.setHidden(!1)
-          }), "pointerup"),
-          children: [(0, Us.jsx)("span", {
-            className: "MapVoteChipLabel",
-            children: Ys("clientGameLobby:mapVote")
-          }), (0, Us.jsx)("span", {
-            className: "MapVoteChipVote",
-            children: null !== qC && void 0 !== qC ? qC : Ys("clientGameLobby:notVoted")
-          }), !tC && (0, Us.jsxs)("span", {
-            className: "MapVoteChipShop",
-            children: [Ys("clientGameLobby:voteInShop"), (0, Us.jsx)(fs.e, {
-              noaAction: "OpenShop",
-              padHidesKey: !0
-            })]
-          }), (0, Us.jsx)(zs.c, {
-            name: "angle-up"
-          })]
-        })
-      }) : (0, Us.jsx)("div", {
-        className: Es()("MapVoteOverlay", {
-          Touch: tC
-        }),
-        style: null === PC ? void 0 : {
-          top: PC.top,
-          height: PC.bottom - PC.top
-        },
-        children: (0, Us.jsxs)("div", {
-          ref: sC,
-          className: Es()("MapVoteStrip", Is, {
-            Touch: tC
-          }),
-          children: [(0, Us.jsxs)("div", {
-            className: "MapVoteHeader",
-            children: [(0, Us.jsx)("span", {
-              className: "MapVoteTitle",
-              children: Ys("clientGameLobby:voteTitle")
-            }), (0, Us.jsx)("span", {
-              className: "MapVoteHint",
-              children: Ys("clientGameLobby:voteHint")
-            }), (0, Us.jsxs)("button", {
-              type: "button",
-              className: "MapVoteHide",
-              ...(0, ns.i)((() => {
-                Ws.setHidden(!0)
-              }), "pointerup"),
-              children: [Ys("clientGameLobby:hide"), (0, Us.jsx)(zs.c, {
-                name: "angle-down"
-              })]
-            })]
-          }), ds && (0, Us.jsx)("div", {
-            className: "MapVoteHyperLine",
-            children: Ys("hyperMapVote:yourVoteCounts")
-          }), (0, Us.jsxs)("div", {
-            className: "MapVoteCards",
-            style: {
-              "--map-cards": ws.length
-            },
-            children: [ws.map(((ss, Cs) => (0, Us.jsx)(Zs, {
-              map: ss,
-              chance: (0, Ps.d)(ws, Cs),
-              mine: DC === ss[0],
-              onVote: ss => {
-                Ws.vote(ss), is()
-              },
-              showHeads: !tC,
-              imageDir: rs,
-              mutationLabel: Qs(ss[3])
-            }, ss[0]))), Ns && (0, Us.jsx)(hs.c, {
-              title: Ys("hyperMapVote:popupTitle"),
-              buttonText: Ys("homePage:getHyperRank"),
-              analyticsClick: {
-                id: "map_vote.get_hyper",
-                value: "strip"
-              },
-              touchPressOn: "pointerup",
-              onClick: () => {
-                (0, xs.b)()
+        t: Hb
+      } = (0, Vb.F)();
+      (0, Yb.b)(15e3, Qb);
+      const Sb = Math.ceil((Lb - Date.now()) / 6e4);
+      return Sb <= 0 ? Hb(bb.rotatesSoon) : Sb < 60 ? Hb(bb.rotatesMinutes, {
+        minutes: String(Sb)
+      }) : Hb(bb.rotatesHours, {
+        hours: String(Math.floor(Sb / 60)),
+        minutes: String(Sb % 60)
+      })
+    }
+  },
+  42331: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      b: () => Vb
+    });
+    var Yb = Qb(39763);
+
+    function Vb(bb, Lb) {
+      bb.playSound(Lb, (0, Yb.e)("rpgHandleSmallLeather"), 1, 1), bb.playSound(Lb, "chestOpen", .6, 1)
+    }
+  },
+  42297: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => rb
+    });
+    var Yb = Qb(73),
+      Vb = Qb(42301);
+    const Hb = 4,
+      Sb = .0015;
+
+    function rb(bb, Lb, Qb, rb) {
+      const [fb, mb] = (0, Yb.useState)(Vb.g);
+      (0, Yb.useEffect)((() => {
+        mb(Vb.g)
+      }), [Qb]), (0, Yb.useEffect)((() => {
+        const Qb = bb.current;
+        if (!Lb || !Qb) return;
+        const Yb = () => (0, Vb.j)(Qb.clientWidth, Qb.clientHeight, rb),
+          fb = bb => {
+            const Lb = Qb.getBoundingClientRect();
+            return {
+              x: (bb.clientX - Lb.left) / Lb.width,
+              y: (bb.clientY - Lb.top) / Lb.height
+            }
+          },
+          Ab = new Map;
+        let Fb = {
+            x: 0,
+            y: 0
+          },
+          wb = !1,
+          Xb = 0;
+        const Gb = bb => {
+            bb.preventDefault();
+            const Lb = bb.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * bb.deltaY : bb.deltaY,
+              Qb = fb(bb);
+            mb((bb => (0, Vb.q)(bb, Math.exp(-Lb * Sb), Qb.x, Qb.y, Yb())))
+          },
+          Tb = bb => {
+            "mouse" === bb.pointerType && 0 !== bb.button || (Ab.set(bb.pointerId, fb(bb)), 1 === Ab.size && (Fb = {
+              x: bb.clientX,
+              y: bb.clientY
+            }, wb = !1), Xb = 0)
+          },
+          kb = bb => {
+            const Lb = Ab.get(bb.pointerId);
+            if (!Lb) return;
+            const Sb = fb(bb);
+            if (Ab.set(bb.pointerId, Sb), 2 === Ab.size) {
+              const [bb, Lb] = [...Ab.values()], Qb = Math.hypot(bb.x - Lb.x, bb.y - Lb.y);
+              if (Xb > 0) {
+                const Hb = Qb / Xb;
+                mb((Qb => (0, Vb.q)(Qb, Hb, (bb.x + Lb.x) / 2, (bb.y + Lb.y) / 2, Yb())))
               }
-            })]
-          })]
-        })
-      })
+              return Xb = Qb, void(wb = !0)
+            }!wb && Math.hypot(bb.clientX - Fb.x, bb.clientY - Fb.y) < Hb || (wb || (wb = !0, Qb.setPointerCapture(bb.pointerId)), mb((bb => (0, Vb.m)(bb, Sb.x - Lb.x, Sb.y - Lb.y, Yb()))))
+          },
+          ib = bb => {
+            Ab.delete(bb.pointerId), Xb = 0
+          },
+          ab = bb => {
+            wb && (bb.stopPropagation(), bb.preventDefault(), wb = !1)
+          },
+          lb = new ResizeObserver((() => {
+            mb((bb => (0, Vb.k)(bb, Yb())))
+          }));
+        return lb.observe(Qb), Qb.addEventListener("wheel", Gb, {
+          passive: !1
+        }), Qb.addEventListener("pointerdown", Tb), Qb.addEventListener("pointermove", kb), Qb.addEventListener("pointerup", ib), Qb.addEventListener("pointercancel", ib), Qb.addEventListener("click", ab, !0), () => {
+          lb.disconnect(), Qb.removeEventListener("wheel", Gb), Qb.removeEventListener("pointerdown", Tb), Qb.removeEventListener("pointermove", kb), Qb.removeEventListener("pointerup", ib), Qb.removeEventListener("pointercancel", ib), Qb.removeEventListener("click", ab, !0)
+        }
+      }), [bb, Lb, Qb, rb]);
+      return {
+        view: fb,
+        zoomBy: Lb => {
+          const Qb = bb.current;
+          Qb && mb((bb => (0, Vb.q)(bb, Lb, .5, .5, (0, Vb.j)(Qb.clientWidth, Qb.clientHeight, rb))))
+        }
+      }
+    }
+  },
+  39712: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      d: () => Vb,
+      f: () => Hb
+    });
+    var Yb = Qb(73);
+    class Vb {
+      constructor() {
+        this.value = null, this.listeners = new Set
+      }
+      set(bb) {
+        if (bb !== this.value) {
+          this.value = bb;
+          for (const bb of this.listeners) bb()
+        }
+      }
+      claim(bb) {
+        return this.set(bb), () => {
+          this.value === bb && this.set(null)
+        }
+      }
+      get() {
+        return this.value
+      }
+      subscribe(bb) {
+        return this.listeners.add(bb), () => {
+          this.listeners.delete(bb)
+        }
+      }
     }
 
-    function Zs(ss) {
-      let {
-        map: Cs,
-        chance: ts,
-        mine: os,
-        onVote: Ps,
-        showHeads: Os,
-        imageDir: hs,
-        mutationLabel: ps
-      } = ss;
+    function Hb(bb) {
+      const [Lb, Qb] = (0, Yb.useState)((() => bb.get()));
+      return (0, Yb.useEffect)((() => (Qb(bb.get()), bb.subscribe((() => {
+        Qb(bb.get())
+      })))), [bb]), Lb
+    }
+  },
+  36869: (bb, Lb, Qb) => {
+    Qb.d(Lb, {
+      e: () => Vb,
+      i: () => Sb
+    });
+    const Yb = [{
+      threshold: 10n ** 180n,
+      suffix: "NoQig"
+    }, {
+      threshold: 10n ** 177n,
+      suffix: "OcQig"
+    }, {
+      threshold: 10n ** 174n,
+      suffix: "SpQig"
+    }, {
+      threshold: 10n ** 171n,
+      suffix: "SQig"
+    }, {
+      threshold: 10n ** 168n,
+      suffix: "QiQig"
+    }, {
+      threshold: 10n ** 165n,
+      suffix: "QaQig"
+    }, {
+      threshold: 10n ** 162n,
+      suffix: "TQig"
+    }, {
+      threshold: 10n ** 159n,
+      suffix: "DQig"
+    }, {
+      threshold: 10n ** 156n,
+      suffix: "UQig"
+    }, {
+      threshold: 10n ** 153n,
+      suffix: "Qig"
+    }, {
+      threshold: 10n ** 150n,
+      suffix: "NoQag"
+    }, {
+      threshold: 10n ** 147n,
+      suffix: "OcQag"
+    }, {
+      threshold: 10n ** 144n,
+      suffix: "SpQag"
+    }, {
+      threshold: 10n ** 141n,
+      suffix: "SQag"
+    }, {
+      threshold: 10n ** 138n,
+      suffix: "QiQag"
+    }, {
+      threshold: 10n ** 135n,
+      suffix: "QaQag"
+    }, {
+      threshold: 10n ** 132n,
+      suffix: "TQag"
+    }, {
+      threshold: 10n ** 129n,
+      suffix: "DQag"
+    }, {
+      threshold: 10n ** 126n,
+      suffix: "UQag"
+    }, {
+      threshold: 10n ** 123n,
+      suffix: "Qag"
+    }, {
+      threshold: 10n ** 120n,
+      suffix: "NoTg"
+    }, {
+      threshold: 10n ** 117n,
+      suffix: "OcTg"
+    }, {
+      threshold: 10n ** 114n,
+      suffix: "SpTg"
+    }, {
+      threshold: 10n ** 111n,
+      suffix: "STg"
+    }, {
+      threshold: 10n ** 108n,
+      suffix: "QiTg"
+    }, {
+      threshold: 10n ** 105n,
+      suffix: "QaTg"
+    }, {
+      threshold: 10n ** 102n,
+      suffix: "TTg"
+    }, {
+      threshold: 10n ** 99n,
+      suffix: "DTg"
+    }, {
+      threshold: 10n ** 96n,
+      suffix: "UTg"
+    }, {
+      threshold: 10n ** 93n,
+      suffix: "Tg"
+    }, {
+      threshold: 10n ** 90n,
+      suffix: "NoVg"
+    }, {
+      threshold: 10n ** 87n,
+      suffix: "OcVg"
+    }, {
+      threshold: 10n ** 84n,
+      suffix: "SpVg"
+    }, {
+      threshold: 10n ** 81n,
+      suffix: "SVg"
+    }, {
+      threshold: 10n ** 78n,
+      suffix: "QiVg"
+    }, {
+      threshold: 10n ** 75n,
+      suffix: "QaVg"
+    }, {
+      threshold: 10n ** 72n,
+      suffix: "TVg"
+    }, {
+      threshold: 10n ** 69n,
+      suffix: "DVg"
+    }, {
+      threshold: 10n ** 66n,
+      suffix: "UVg"
+    }, {
+      threshold: 10n ** 63n,
+      suffix: "Vg"
+    }, {
+      threshold: 10n ** 60n,
+      suffix: "NoD"
+    }, {
+      threshold: 10n ** 57n,
+      suffix: "OcD"
+    }, {
+      threshold: 10n ** 54n,
+      suffix: "SpD"
+    }, {
+      threshold: 10n ** 51n,
+      suffix: "SD"
+    }, {
+      threshold: 10n ** 48n,
+      suffix: "QiD"
+    }, {
+      threshold: 10n ** 45n,
+      suffix: "QaD"
+    }, {
+      threshold: 10n ** 42n,
+      suffix: "TD"
+    }, {
+      threshold: 10n ** 39n,
+      suffix: "DD"
+    }, {
+      threshold: 10n ** 36n,
+      suffix: "UD"
+    }, {
+      threshold: 10n ** 33n,
+      suffix: "D"
+    }, {
+      threshold: 10n ** 30n,
+      suffix: "No"
+    }, {
+      threshold: 10n ** 27n,
+      suffix: "Oc"
+    }, {
+      threshold: 10n ** 24n,
+      suffix: "Sep"
+    }, {
+      threshold: 10n ** 21n,
+      suffix: "S"
+    }, {
+      threshold: 10n ** 18n,
+      suffix: "Qi"
+    }, {
+      threshold: 10n ** 15n,
+      suffix: "Qa"
+    }, {
+      threshold: 10n ** 12n,
+      suffix: "T"
+    }, {
+      threshold: 10n ** 9n,
+      suffix: "B"
+    }, {
+      threshold: 10n ** 6n,
+      suffix: "M"
+    }, {
+      threshold: 1000n,
+      suffix: "K"
+    }];
+
+    function Vb(bb) {
+      let Lb, Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof bb) {
+        if (!Number.isFinite(bb)) return "0";
+        if (Math.abs(bb) < 100) {
+          const Lb = bb < 0 ? "-" : "",
+            Qb = Math.abs(bb);
+          return Qb >= 10 ? `${Lb}${Qb.toFixed(1).replace(/\.0$/,"")}` : `${Lb}${Qb.toFixed(2).replace(/\.?0+$/,"")}`
+        }
+        Lb = BigInt(Math.floor(bb))
+      } else Lb = bb;
+      const Vb = Lb < 0n ? -Lb : Lb,
+        Hb = Lb < 0n ? "-" : "",
+        Sb = Vb.toString();
+      if (Sb.length <= Qb) return `${Hb}${Sb}`;
+      const rb = 3 * Math.floor((Sb.length - 1) / 3);
+      if (rb < 3) return `${Hb}${Sb}`;
+      if (rb > 3 * Yb.length) {
+        const bb = Sb[0],
+          Lb = Sb.slice(1, 3).replace(/0+$/, "");
+        return `${Hb}${Lb?`${bb}.${Lb}`:bb}e${Sb.length-1}`
+      }
       const {
-        t: xs
-      } = (0, us.F)(), [qs, fs, Hs, , Ts, , , Ms, ws] = Cs, [Xs, As] = (0, ks.useState)(!1);
-      return (0, Us.jsxs)("button", {
-        type: "button",
-        className: Es()("MapVoteCard", {
-          Mine: os
-        }),
-        "aria-pressed": os,
-        ...(0, ns.i)((() => {
-          os || Ps(qs)
-        }), "pointerup"),
-        children: [(0, Us.jsxs)("div", {
-          className: "MapVoteCardImage",
-          children: [null !== ws && (0, Us.jsx)(Ds.c, {
-            game: {
-              schematicId: ws
-            }
-          }), null === ws && !Xs && (0, Us.jsx)("img", {
-            alt: "",
-            src: `/textures/games/${hs}/${Hs}`,
-            onError: () => {
-              As(!0)
-            }
-          }), Ts && (0, Us.jsx)("span", {
-            className: "MapVoteCardNew",
-            children: xs("clientGameLobby:new")
-          }), null !== ps && (0, Us.jsx)("span", {
-            className: "MapVoteCardMutation",
-            children: ps
-          }), !os && (0, Us.jsx)("span", {
-            className: "MapVoteCardVoteLabel",
-            children: xs("clientGameLobby:vote")
-          }), os && (0, Us.jsx)("span", {
-            className: "MapVoteCardCheck",
-            children: (0, Us.jsx)(zs.c, {
-              name: "check"
-            })
-          })]
-        }), (0, Us.jsxs)("div", {
-          className: "MapVoteCardInfo",
-          children: [(0, Us.jsx)("span", {
-            className: "MapVoteCardName",
-            children: fs
-          }), (0, Us.jsxs)("span", {
-            className: "MapVoteCardVotes",
-            children: [Ms.length, (0, Us.jsx)(zs.c, {
-              name: "user"
-            })]
-          })]
-        }), (0, Us.jsx)("div", {
-          className: "MapVoteCardBar",
-          children: (0, Us.jsx)("i", {
-            style: {
-              width: `${ts}%`
-            }
-          })
-        }), (0, Us.jsxs)("div", {
-          className: "MapVoteCardFooter",
-          children: [Os && (0, Us.jsx)(Qs, {
-            voters: Ms
-          }), (0, Us.jsx)("span", {
-            className: "MapVoteCardChance",
-            children: xs("clientGameLobby:chance", {
-              percent: ts
-            })
-          })]
-        })]
-      })
+        threshold: fb,
+        suffix: mb
+      } = Yb[Yb.length - rb / 3], Ab = Vb / fb, Fb = Number(1000n * (Vb % fb) / fb), wb = Number(Ab) + Fb / 1e3;
+      let Xb;
+      return Xb = wb >= 100 ? Math.floor(wb).toString() : wb >= 10 ? wb.toFixed(1).replace(/\.0$/, "") : wb.toFixed(2).replace(/\.?0+$/, ""), `${Hb}${Xb}${mb}`
     }
-
-    function Qs(ss) {
+    const Hb = Yb.map((bb => {
       let {
-        voters: Cs
-      } = ss;
-      const ts = (0, Ss.g)("players");
-      return (0, Us.jsx)("span", {
-        className: "MapVoteCardHeads",
-        children: Cs.slice(0, Ws).map((ss => {
-          var Cs;
-          const ks = null === (Cs = ts.byId[ss]) || void 0 === Cs ? void 0 : Cs.cosmetics;
-          return ks && (0, Us.jsx)(qs.b, {
-            cosmetics: ks
-          }, ss)
-        }))
-      })
-    }
-  },
-  42465: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      g: () => Ds,
-      b: () => fs,
-      c: () => qs
-    });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(1679),
-      Ps = ts(1766),
-      Os = ts(5972),
-      zs = ts(6768),
-      hs = ts(3865),
-      ps = ts(42467),
-      xs = ts(1516);
-
-    function Ds(ss) {
+        threshold: Lb,
+        suffix: Qb
+      } = bb;
+      return {
+        threshold: Number(Lb),
+        suffix: Qb
+      }
+    })).filter((bb => {
       let {
-        titleId: Cs,
-        title: ts,
-        meta: ks,
-        leading: zs,
-        className: ps,
-        children: Ds,
-        footer: qs
-      } = ss;
-      return (0, xs.jsx)(Os.c, {
-        close: hs.r,
-        togglePointerLock: !1,
-        className: "MatchBoardOverlay",
-        children: (0, xs.jsxs)("section", {
-          className: os()("MatchBoard", ps),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": Cs,
-          children: [(0, xs.jsxs)("header", {
-            className: "MatchBoardHeader",
-            children: [zs, (0, xs.jsxs)("h2", {
-              id: Cs,
-              className: "SmallTextBold",
-              children: [(0, xs.jsx)(Es.c, {
-                name: "list"
-              }), ts]
-            }), (0, xs.jsx)("div", {
-              className: "MatchBoardMeta SmallTextBold",
-              children: ks
-            }), (0, xs.jsx)(Ps.e, {
-              className: "MatchBoardClose",
-              onClick: hs.r
-            })]
-          }), (0, xs.jsx)("div", {
-            className: "MatchBoardColumns",
-            children: Ds
-          }), qs && (0, xs.jsx)("footer", {
-            className: "MatchBoardFooter SmallTextBold",
-            children: qs
-          })]
-        })
-      })
-    }
+        threshold: Lb
+      } = bb;
+      return Number.isFinite(Lb)
+    }));
 
-    function qs(ss) {
-      let {
-        columns: Cs,
-        teamStyle: ts,
-        rows: ks,
-        getRowKey: Es,
-        renderRow: Ps,
-        className: Os
-      } = ss;
-      return (0, xs.jsx)("div", {
-        className: os()("MatchBoardColumn", Os),
-        style: ts,
-        children: (0, xs.jsx)(zs.d, {
-          className: os()("MatchBoardTable", {
-            Team: void 0 !== ts
-          }),
-          columns: Cs,
-          rows: ks,
-          getRowKey: Es,
-          renderRow: Ps
-        })
-      })
-    }
-
-    function fs(ss) {
-      let {
-        playerId: Cs,
-        name: ts,
-        mine: ks,
-        dead: Es,
-        values: Ps,
-        lead: Os,
-        note: zs,
-        style: hs
-      } = ss;
-      return (0, xs.jsxs)("tr", {
-        className: os()({
-          Mine: ks,
-          Dead: Es
-        }),
-        style: hs,
-        children: [(0, xs.jsx)("td", {
-          children: (0, xs.jsxs)("span", {
-            className: "MatchBoardName",
-            children: [Os, (0, xs.jsx)(ps.e, {
-              playerId: Cs
-            }), (0, xs.jsx)("span", {
-              className: "MatchBoardNameText",
-              children: ts
-            }), zs && (0, xs.jsx)("small", {
-              className: "MatchBoardNote",
-              children: zs
-            })]
-          })
-        }), Ps.map(((ss, Cs) => (0, xs.jsx)("td", {
-          children: ss
-        }, Cs)))]
-      })
-    }
-  },
-  42534: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => hs
-    });
-    var ks = ts(1325),
-      os = ts.n(ks),
-      Es = ts(1679),
-      Ps = ts(1516);
-    const Os = 19,
-      zs = 2 * Math.PI * Os;
-
-    function hs(ss) {
-      let {
-        secondsLeft: Cs,
-        totalSeconds: ts,
-        done: ks,
-        className: hs
-      } = ss;
-      const ps = ts > 0 ? Math.min(1, Cs / ts) : 0;
-      return (0, Ps.jsxs)("div", {
-        className: os()("MatchCountdownRing", hs),
-        children: [(0, Ps.jsxs)("svg", {
-          viewBox: "0 0 44 44",
-          children: [(0, Ps.jsx)("circle", {
-            className: "MatchCountdownRingTrack",
-            cx: "22",
-            cy: "22",
-            r: Os
-          }), (0, Ps.jsx)("circle", {
-            className: "MatchCountdownRingFill",
-            cx: "22",
-            cy: "22",
-            r: Os,
-            strokeDasharray: zs,
-            strokeDashoffset: zs * (1 - (ks ? 0 : ps))
-          })]
-        }), (0, Ps.jsxs)("b", {
-          className: "FullyFancyText",
-          children: [ks && (0, Ps.jsx)(Es.c, {
-            name: "check"
-          }), !ks && Cs]
-        })]
-      })
-    }
-  },
-  42529: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Os
-    });
-    var ks = ts(1679),
-      os = ts(42534),
-      Es = ts(42467),
-      Ps = ts(1516);
-
-    function Os(ss) {
-      let {
-        killerId: Cs,
-        eyebrow: ts,
-        title: Os,
-        detail: zs,
-        state: hs
-      } = ss;
-      return (0, Ps.jsxs)("div", {
-        className: "MatchDeathKiller",
-        children: [null !== Cs && (0, Ps.jsx)("div", {
-          className: "MatchDeathHead",
-          children: (0, Ps.jsx)(Es.e, {
-            playerId: Cs
-          })
-        }), null === Cs && (0, Ps.jsx)("div", {
-          className: "MatchDeathHead MatchDeathSkull",
-          children: (0, Ps.jsx)(ks.c, {
-            name: "skull"
-          })
-        }), (0, Ps.jsxs)("div", {
-          className: "MatchDeathWho",
-          children: [ts && (0, Ps.jsx)("div", {
-            className: "MatchDeathEyebrow SmallTextBold",
-            children: ts
-          }), (0, Ps.jsx)("div", {
-            className: "MatchDeathName FullyFancyText",
-            children: Os
-          }), zs && (0, Ps.jsx)("div", {
-            className: "MatchDeathDetail SmallTextBold",
-            children: zs
-          })]
-        }), (0, Ps.jsx)(os.c, {
-          secondsLeft: hs.secondsLeft,
-          totalSeconds: hs.totalSeconds,
-          done: hs.alive || hs.secondsLeft <= 0
-        })]
-      })
-    }
-  },
-  42467: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      e: () => xs,
-      h: () => Hs,
-      k: () => fs,
-      m: () => Ds,
-      n: () => qs,
-      o: () => ps
-    });
-    var ks = ts(49),
-      os = ts(1325),
-      Es = ts.n(os),
-      Ps = ts(2418),
-      Os = ts(3733),
-      zs = ts(1469),
-      hs = ts(1516);
-
-    function ps() {
-      const ss = (0, Ps.g)("hiddenPlayerNames");
-      return (0, ks.useCallback)((Cs => "" === Cs ? "" : (0, zs.e)(Cs, ss)), [ss])
-    }
-
-    function xs(ss) {
-      var Cs;
-      let {
-        playerId: ts
-      } = ss;
-      const ks = null === (Cs = (0, Ps.g)("players").byId[ts]) || void 0 === Cs ? void 0 : Cs.cosmetics;
-      return (0, hs.jsx)(Os.b, {
-        cosmetics: null !== ks && void 0 !== ks ? ks : {}
-      })
-    }
-
-    function Ds() {
-      return (0, Ps.d)("players", (ss => ss.localId))
-    }
-
-    function qs() {
-      return (0, Ps.d)("connectedGame", (ss => ss.replay))
-    }
-
-    function fs(ss) {
-      let {
-        icon: Cs,
-        value: ts,
-        label: ks,
-        gold: os = !1
-      } = ss;
-      return (0, hs.jsxs)("div", {
-        className: "MatchStat",
-        children: [(0, hs.jsxs)("b", {
-          className: Es()("FullyFancyText", {
-            Gold: os
-          }),
-          children: [Cs, ts]
-        }), (0, hs.jsx)("span", {
-          className: "SmallTextBold",
-          children: ks
-        })]
-      })
-    }
-
-    function Hs(ss) {
-      let {
-        children: Cs
-      } = ss;
-      return (0, hs.jsx)("div", {
-        className: "MatchResultsTitle FullyFancyText",
-        children: Cs
-      })
-    }
-  },
-  42524: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Es
-    });
-    var ks = ts(49),
-      os = ts(3865);
-
-    function Es(ss) {
-      (0, ks.useEffect)((() => {
-        if (!ss) return;
-        const Cs = (0, os.I)(os.F);
-        return () => {
-          Cs(), (0, os.o)()
+    function Sb(bb) {
+      const Lb = Math.abs(bb),
+        Qb = bb < 0 ? "-" : "";
+      for (const {
+          threshold: Yb,
+          suffix: Vb
         }
-      }), [ss])
+        of Hb)
+        if (Lb >= Yb) {
+          const bb = Lb / Yb;
+          if (bb >= 1e3) return `${Qb}${Lb.toExponential(2).replace("e+","e")}`;
+          let Hb;
+          return Hb = bb >= 100 ? Math.floor(bb).toString() : bb >= 10 ? bb.toFixed(1).replace(/\.0$/, "") : bb.toFixed(2).replace(/\.?0+$/, ""), `${Qb}${Hb}${Vb}`
+        } return `${Qb}${Lb}`
     }
   },
-  42517: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      c: () => Es,
-      d: () => Ps
-    });
-    var ks = ts(49);
-    const os = 3e3;
-
-    function Es(ss, Cs) {
-      return ss >= Cs - os
-    }
-
-    function Ps(ss, Cs) {
-      var ts;
-      const os = (0, ks.useRef)(performance.now()),
-        Ps = (0, ks.useRef)(Cs);
-      !Cs && Ps.current && (os.current = performance.now()), Ps.current = Cs;
-      const Os = (0, ks.useRef)(null);
-      return ss && Es(ss.at, os.current) && (Os.current = {
-        diedAt: os.current,
-        wire: ss.wire
-      }), (null === (ts = Os.current) || void 0 === ts ? void 0 : ts.diedAt) === os.current ? Os.current.wire : null
-    }
+  20521: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
   },
-  42500: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => zs
-    });
-    var ks = ts(49),
-      os = ts(36715),
-      Es = ts(2083);
-    const Ps = "--clientGameKillfeedOffset",
-      Os = .3;
-
-    function zs(ss, Cs) {
-      (0, ks.useLayoutEffect)((() => {
-        if (!ss || null === Cs) return;
-        let ts = null;
-        const ks = ss => {
-            ts = ss, null === ss ? document.body.style.removeProperty(Ps) : document.body.style.setProperty(Ps, `${ss}px`)
-          },
-          zs = () => {
-            var Cs;
-            const Ps = document.querySelector(".InGameUi .Killfeed");
-            if (!Ps) return void ks(null);
-            const zs = Os * (0, Es.getRemInPx)(),
-              hs = Ps.getBoundingClientRect().top - (null !== (Cs = ts) && void 0 !== Cs ? Cs : zs);
-            ks(Math.max(Math.ceil(zs), Math.ceil(ss.getBoundingClientRect().bottom + os.d - hs)))
-          },
-          hs = new ResizeObserver(zs);
-        hs.observe(ss);
-        const ps = document.querySelector(`.InGameUi .${os.f}`);
-        return ps && hs.observe(ps), zs(), window.addEventListener("resize", zs), () => {
-          hs.disconnect(), window.removeEventListener("resize", zs), ks(null)
-        }
-      }), [ss, Cs])
-    }
+  22596: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
   },
-  42509: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => os
-    });
-    var ks = ts(49);
-
-    function os(ss) {
-      const [Cs, ts] = (0, ks.useReducer)((ss => ss + 1), 0);
-      (0, ks.useEffect)((() => {
-        const Cs = ss - performance.now();
-        if (0 === ss || Cs <= 0) return;
-        const ks = window.setTimeout(ts, Math.ceil(Cs));
-        return () => {
-          window.clearTimeout(ks)
-        }
-      }), [ss, Cs])
-    }
+  24969: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
   },
-  42460: (ss, Cs, ts) => {
-    ts.d(Cs, {
-      b: () => ks,
-      d: () => os
-    });
-    const ks = "lobbyMapVote";
-
-    function os(ss, Cs) {
-      const ts = ss.reduce(((ss, Cs) => ss + Cs[5]), 0);
-      return 0 === ts ? 0 === ss.length ? 0 : Math.round(100 / ss.length) : Math.round(ss[Cs][5] / ts * 100)
-    }
+  26632: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
+  },
+  28328: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
+  },
+  28341: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
+  },
+  42189: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
+  },
+  42197: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  },
+  42201: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  },
+  42204: bb => {
+    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const ss in modules) Object.freeze(modules[ss]);
+for (const bb in modules) Object.freeze(modules[bb]);

@@ -755,6 +755,17 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
   transform: translate(-50%, -50%)
 }
 
+.EmoteWheelOverlay.EmoteWheelPrewarm {
+  opacity: .004;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 19
+}
+
+.EmoteWheelOverlay.EmoteWheelPrewarm * {
+  pointer-events: none
+}
+
 .EmoteWheelOverlay.PadRadialWheel {
   pointer-events: none;
   z-index: 9
