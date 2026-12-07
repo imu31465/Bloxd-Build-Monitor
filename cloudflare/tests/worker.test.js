@@ -329,7 +329,7 @@ test("dispatchIfNeeded POSTs repository_dispatch to imu31465/Bloxd-Data (rename 
   globalThis.fetch = async (input, options = {}) => {
     const url = String(input);
     const method = options.method || "GET";
-    if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/actions/runs?event=repository_dispatch&per_page=10") {
+    if (url === "https://api.github.com/repos/imu31465/Bloxd-Data/actions/runs?event=repository_dispatch&per_page=50") {
       gets.push(url);
       return new Response(JSON.stringify({ workflow_runs: [] }), { status: 200 });
     }
